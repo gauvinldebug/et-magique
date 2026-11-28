@@ -14,45 +14,70 @@ pdf:
 suivant: voix-active-et-passive
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-« Je meurs de faim. » « Ce n'est pas mauvais. » « Un silence assourdissant. » Ces phrases ne disent pas les choses directement. Elles jouent avec les mots pour produire un effet. Comment repérer ces jeux et les expliquer ?
+Les écrivains ne disent pas toujours les choses directement. Ils comparent, exagèrent, répètent, opposent. Ces façons de travailler la langue pour produire un effet s'appellent des **figures de style**. Ce chapitre présente les principales, classées par familles, avec pour chacune un exemple célèbre et l'effet qu'elle produit. Au brevet, nommer une figure ne suffit pas : il faut dire à quoi elle sert.
 
-## L'idée : la boîte à effets spéciaux
+## L'idée : les filtres photo
 
-Au cinéma, les effets spéciaux servent à faire ressentir : grossir une explosion, ralentir une chute, mettre en couleur un souvenir. Les **figures de style** sont les effets spéciaux de l'écrivain. Chacune a une fonction : grossir, adoucir, opposer, insister, faire voir.
-
-## Les figures d'analogie (rapprocher)
+Une figure de style est un **filtre** posé sur une phrase. La photo reste la même, mais le filtre la rend plus intense, plus sombre, plus drôle. Ton travail, c'est de reconnaître le filtre et de dire **ce qu'il change**.
 
 <div class="encadre">
 
-- **Comparaison** : rapproche deux éléments avec un outil (comme, tel, pareil à). « Il est rusé comme un renard. »
-- **Métaphore** : sans outil. « Cet homme est un renard. »
+**Figure de style** : procédé d'écriture qui s'écarte de l'expression ordinaire pour produire un effet (frapper, émouvoir, faire rire, convaincre).
+**Analyser une figure** : la nommer, citer le passage, expliquer son effet.
+
+</div>
+
+## Les figures d'analogie (rapprocher)
+
+<div class="etape o">
+
+- **Comparaison** : rapproche deux éléments avec un **outil** (comme, tel, pareil à, ressembler). « Ses yeux brillaient comme des étoiles. »
+- **Métaphore** : rapproche sans outil. « Ses yeux étaient des étoiles. » Si elle se prolonge sur plusieurs lignes, c'est une métaphore filée.
 - **Personnification** : donne des traits humains à une chose ou un animal. « La ville s'éveille. »
 
 </div>
 
-## Les figures d'insistance ou d'atténuation
+## Les figures d'insistance
 
-- **Hyperbole** : exagérer. « Je te l'ai dit mille fois. »
-- **Litote** : dire moins pour suggérer plus. « Va, je ne te hais point » (= je t'aime).
-- **Euphémisme** : adoucir une réalité dure. « Il nous a quittés » (= il est mort).
-- **Gradation** : termes de plus en plus forts. « Va, cours, vole. »
-- **Énumération** : liste qui donne une impression d'abondance.
-- **Anaphore** : répétition en début de phrase ou de vers. « Paris outragé, Paris brisé, Paris martyrisé… »
+- **Hyperbole** : exagération. « Je t'ai attendu mille ans. »
+- **Anaphore** : répétition d'un mot en début de vers ou de phrase. Éluard répète « J'écris ton nom » dans *Liberté*.
+- **Gradation** : mots rangés en intensité croissante. « Va, cours, vole. » (Corneille, *Le Cid*)
+- **Accumulation** : énumération de nombreux termes.
 
 ## Les figures d'opposition
 
-- **Antithèse** : oppose deux idées dans une phrase. « Il est petit par la taille, grand par le cœur. »
-- **Oxymore** : réunit deux mots contraires. « Une obscure clarté. »
+- **Antithèse** : deux termes opposés rapprochés. « Je vis, je meurs. » (Louise Labé)
+- **Oxymore** : deux termes contradictoires collés dans une même expression. « Cette obscure clarté qui tombe des étoiles. » (Corneille)
 
-## Et aussi
+## Les figures d'atténuation
 
-- **Allitération** (consonne) et **assonance** (voyelle) : répétition de sons.
-- **Ironie** : dire le contraire de ce qu'on pense pour se moquer. « Bravo, quelle belle réussite ! » devant un échec.
+- **Litote** : dire moins pour faire entendre plus.
+- **Euphémisme** : adoucir une réalité dure. « Il nous a quittés » pour « il est mort ».
+
+## Les figures de sonorité
+
+- **Allitération** : répétition d'un son de consonne. « Pour qui sont ces serpents qui sifflent sur vos têtes ? » (Racine) Le son « s » imite le sifflement.
+- **Assonance** : répétition d'un son de voyelle.
+
+## Document : la litote de Chimène
+
+> « Va, je ne te hais point. »
+> <cite>Pierre Corneille, Le Cid, acte III, scène 4 (1637)</cite>
+
+**Ce que montre ce document** : Rodrigue a tué le père de Chimène en duel pour venger l'honneur de sa famille. Chimène doit demander sa mort, mais elle l'aime. Elle ne peut pas dire « je t'aime » : ce serait trahir son père. Elle dit donc « je ne te hais point », ce qui signifie beaucoup plus. C'est une **litote** : dire moins pour faire entendre plus. Le spectateur comprend la force de son amour justement parce qu'elle le retient.
+
+## Exemple guidé
+
+Analyse : « La Nature est un temple où de vivants piliers / Laissent parfois sortir de confuses paroles. » (Baudelaire, *Correspondances*, 1857)
+
+1. Nomme : métaphore (la nature est un temple, sans outil) et personnification (des piliers qui parlent).
+2. Cite : « est un temple », « vivants piliers », « paroles ».
+3. Effet : la nature devient un lieu sacré et mystérieux, qui envoie des messages au poète.
 
 ## Les pièges
 
-- Toujours expliquer l'effet.
-- Oxymore : deux mots collés ; antithèse : deux idées opposées dans la phrase.
-- Litote (dire moins pour suggérer plus) et euphémisme (adoucir) ne sont pas identiques.
+- Comparaison et métaphore : cherche l'outil de comparaison. Pas d'outil, métaphore.
+- Antithèse : deux termes opposés dans la phrase ; oxymore : collés dans le même groupe.
+- Ne t'arrête jamais au nom de la figure : explique toujours son effet.

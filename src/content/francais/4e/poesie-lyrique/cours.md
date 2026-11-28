@@ -14,47 +14,63 @@ pdf:
 suivant: informer-s-informer
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-« Mignonne, allons voir si la rose… » Ronsard a écrit ce poème il y a plus de 450 ans, et il parle encore à des lecteurs d'aujourd'hui. Comment des sentiments aussi personnels deviennent-ils universels ?
+Depuis l'Antiquité, les poètes parlent d'amour : l'amour heureux, l'amour perdu, l'absence, le temps qui passe. Cette poésie qui exprime les sentiments du poète s'appelle la poésie **lyrique**. Ce chapitre explique d'où vient ce mot, comment on reconnaît un texte lyrique, quelles formes et quelles images il utilise, et quels poètes connaître.
 
-## L'idée : la lettre d'amour mise en musique
+## L'idée : le journal intime en musique
 
-Une lettre d'amour dit des sentiments. Mise en musique, elle devient une chanson que tout le monde peut chanter et ressentir. La **poésie lyrique**, c'est ça : des émotions personnelles (amour, chagrin, joie, nostalgie) mises en rythme et en images, pour que chacun les reconnaisse.
-
-## Le lyrisme
+Un poème lyrique est un **journal intime mis en musique**. Le poète dit « je », livre ce qu'il ressent, mais avec un rythme, des sonorités et des images qui transforment une émotion personnelle en quelque chose que chacun peut reconnaître.
 
 <div class="encadre">
 
-Le **lyrisme** est l'expression des sentiments personnels. Le nom vient de la **lyre**, l'instrument qui accompagnait les poètes grecs.
+**Lyrisme** : expression des sentiments personnels du poète (amour, joie, tristesse, nostalgie). Le mot vient de la **lyre**, l'instrument d'Orphée, poète de la mythologie grecque qui chantait en s'accompagnant.
+**Registre lyrique** : ton d'un texte qui exprime des émotions intimes, avec la première personne, des exclamations, des images.
+**Sonnet** : poème de quatorze vers, deux quatrains et deux tercets.
 
 </div>
 
-Indices : la 1re personne, l'adresse à l'être aimé (« ô », « toi »), les exclamations, le vocabulaire des sentiments.
+## Reconnaître le lyrisme
 
-## Le sonnet
+<div class="etape o">
 
-<div class="encadre">
-
-Le **sonnet** est un poème de **14 vers** : deux **quatrains** (4 vers) puis deux **tercets** (3 vers), souvent en alexandrins ou en décasyllabes. Le dernier vers, la **chute**, est souvent le plus fort.
+- **La première personne** : je, me, mon, nous.
+- **Le vocabulaire des sentiments** : aimer, souffrir, regretter, cœur, larmes.
+- **La ponctuation expressive** : exclamations, interrogations, apostrophes (« Ô mon amour ! »).
+- **Des images** : comparaisons et métaphores, souvent tirées de la nature (fleur, rose, saisons).
+- **La musique** : rimes, répétitions, allitérations.
 
 </div>
 
-## Les images
+## Les grands thèmes
 
-- **Comparaison** : avec un outil (comme, tel, pareil à) : « belle comme une rose ».
-- **Métaphore** : sans outil : « tes yeux sont des étoiles ».
-- **Anaphore** : répétition en début de vers.
+- **L'amour** et la personne aimée.
+- **La fuite du temps** : la beauté passe, il faut profiter du présent. C'est le thème du *carpe diem*, « cueille le jour », formule du poète latin Horace.
+- **L'absence** et le deuil.
+- **La nature**, qui reflète les sentiments.
 
-## Quelques poètes de l'amour
+## Quelques poètes
 
-- Ronsard, Louise Labé (XVIe siècle) : le temps qui passe, la beauté fragile.
-- Victor Hugo, Marceline Desbordes-Valmore (XIXe) : l'amour et le deuil.
-- Verlaine, Baudelaire : la mélancolie.
-- Apollinaire (Le Pont Mirabeau), Éluard, Aragon (XXe) : l'amour perdu, l'amour et l'engagement.
+**Louise Labé** et **Pierre de Ronsard** au XVIe siècle, **Marceline Desbordes-Valmore**, **Victor Hugo** et **Paul Verlaine** au XIXe, **Paul Éluard** et **Louis Aragon** au XXe. Louise Labé résume les contradictions de l'amour en un vers : « Je vis, je meurs : je me brûle et me noie. »
+
+## Document : Ronsard
+
+> « Mignonne, allons voir si la rose / Qui ce matin avait déclose / Sa robe de pourpre au soleil, / A point perdu cette vêprée / Les plis de sa robe pourprée, / Et son teint au vôtre pareil. »
+> <cite>Pierre de Ronsard, Ode à Cassandre (1553), orthographe modernisée</cite>
+
+**Ce que montre ce document** : le poète invite une jeune femme (« Mignonne ») à regarder une rose qui s'est ouverte (« déclose ») le matin. A-t-elle déjà perdu sa beauté le soir (« cette vêprée ») ? La rose est comparée à la jeune femme : même couleur, même « teint ». Plus loin dans le poème, la rose est fanée, et la leçon tombe : profitez de votre jeunesse, elle passera aussi vite. C'est le *carpe diem*, exprimé par une image de la nature.
+
+## Exemple guidé
+
+Question : montre que ce passage de Ronsard est lyrique.
+
+1. Destinataire et voix : « allons » associe le poète et la jeune femme.
+2. Image : la rose personnifiée, avec une « robe ».
+3. Comparaison : « son teint au vôtre pareil ».
+4. Thème : la beauté fragile et le temps qui passe.
 
 ## Les pièges
 
-- Le je poétique n'est pas l'auteur.
-- Métaphore : sans outil de comparaison.
-- Un sonnet : 14 vers, 4 + 4 + 3 + 3.
+- Le « je » lyrique n'est pas forcément l'auteur réel : c'est une voix qui exprime des émotions.
+- Lyrique ne veut pas dire triste : la joie d'aimer est aussi lyrique.
+- Un sonnet compte quatorze vers, ni plus ni moins.

@@ -14,39 +14,65 @@ pdf:
 suivant: poesie-engagee
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Comment raconter l'horreur de 1914-1918 à ceux qui ne l'ont pas vécue ? Et un livre peut-il changer le regard des gens sur la guerre ?
+Le XXe siècle a connu deux guerres mondiales. Des écrivains, souvent anciens soldats ou témoins, ont voulu raconter ce qu'ils avaient vu pour que personne n'oublie, et pour que cela ne recommence pas. Ce chapitre explique comment la littérature dénonce la guerre, quels procédés elle utilise, et quelles œuvres connaître.
 
-## L'idée : la lettre du front
+## L'idée : le zoom
 
-Un soldat écrit à sa famille depuis la tranchée. Il peut décrire la boue, le froid, la peur, les camarades tombés. Sa lettre témoigne. Mais s'il ajoute : « Comment peut-on envoyer des hommes mourir pour quelques mètres de terre ? », sa lettre dénonce. Les écrivains de guerre font les deux.
-
-## Témoigner
+Les livres d'histoire montrent la guerre **de loin** : des dates, des fronts, des millions de morts. Les écrivains font un **zoom** : un soldat, une tranchée, une lettre, un visage. Un chiffre ne fait pas pleurer, un nom oui. C'est ainsi que la littérature rend la guerre insupportable.
 
 <div class="encadre">
 
-Le **témoignage** raconte une expérience vécue, souvent à la 1re personne, avec des détails concrets : la boue, les rats, le bruit des obus, la faim. Il veut que la mémoire ne se perde pas.
+**Dénoncer** : montrer qu'une chose est inacceptable pour pousser le lecteur à la refuser.
+**Témoignage** : récit de quelqu'un qui a vécu les faits.
+**Registre pathétique** : ton qui cherche à émouvoir, à provoquer la pitié.
+**Ironie** : dire le contraire de ce qu'on pense pour faire réagir le lecteur.
 
 </div>
 
-Œuvres : Barbusse, **Le Feu** (1916) ; Dorgelès, **Les Croix de bois** (1919) ; Remarque, **À l'Ouest rien de nouveau** (1929, côté allemand) ; Genevoix, **Ceux de 14**.
+## Les grandes œuvres
 
-## Dénoncer
+<div class="etape o">
 
-Pour dénoncer, les écrivains utilisent :
+- **Henri Barbusse**, *Le Feu* (1916) : écrit pendant la guerre par un soldat, il décrit la boue, les rats, la mort dans les tranchées. Prix Goncourt 1916.
+- **Erich Maria Remarque**, *À l'Ouest rien de nouveau* (1929) : un jeune soldat allemand raconte la même horreur, vue de l'autre côté.
+- **Jean Giono**, *Le Grand Troupeau* (1931), et **Roland Dorgelès**, *Les Croix de bois* (1919).
+- **Primo Levi**, *Si c'est un homme* (1947) : le témoignage d'un déporté à Auschwitz.
+- **Elie Wiesel**, *La Nuit* (1958), sur la déportation.
 
-- le **registre pathétique** : faire naître la pitié (blessés, mères en deuil, jeunesse sacrifiée) ;
-- le **registre ironique** : se moquer de la propagande, des discours héroïques ;
-- le **contraste** entre l'idéal guerrier et la réalité ;
-- l'**interpellation** du lecteur.
+</div>
 
-## La poésie de guerre
+## Les procédés de la dénonciation
 
-Apollinaire écrit dans les tranchées. Pendant la Seconde Guerre mondiale, des poètes résistants comme Éluard (**Liberté**) ou Aragon publient sous des faux noms pour encourager la résistance.
+- **Le réalisme cru** : détails physiques, boue, blessures, faim. On refuse d'embellir.
+- **Le point de vue d'un simple soldat** : pas de héros, des hommes ordinaires qui subissent.
+- **Le pathétique** : la mort d'un jeune, la lettre à une mère.
+- **L'ironie** : décrire la guerre avec des mots joyeux pour montrer son absurdité.
+- **L'image de l'ennemi humain** : quand le soldat découvre que l'ennemi lui ressemble.
+
+## Document : une bataille vue par Voltaire
+
+> « Rien n'était si beau, si leste, si brillant, si bien ordonné que les deux armées. Les trompettes, les fifres, les hautbois, les tambours, les canons, formaient une harmonie telle qu'il n'y en eut jamais en enfer. »
+> <cite>Voltaire, Candide, chapitre 3 (1759)</cite>
+
+**Ce que montre ce document** : Voltaire décrit une bataille comme un spectacle magnifique : « beau », « brillant », « harmonie ». Mais il glisse les « canons » au milieu des instruments de musique, et termine par « en enfer ». Le lecteur comprend l'**ironie** : cette belle harmonie est celle de la mort. Juste après, Voltaire compte les morts comme des chiffres, et appelle le massacre une « boucherie héroïque ». Deux siècles avant les tranchées, la dénonciation est déjà là.
+
+## Dénoncer par l'image
+
+La guerre est aussi dénoncée par la peinture. *Guernica* de Pablo Picasso (1937) représente le bombardement d'une ville espagnole : des corps déformés, une mère qui hurle avec son enfant mort, un cheval qui agonise, le tout en noir, blanc et gris. Pas de soldats victorieux : seulement des victimes.
+
+## Exemple guidé
+
+Question : comment ce passage de Candide dénonce-t-il la guerre ?
+
+1. Repère le vocabulaire positif : beau, brillant, harmonie.
+2. Repère le contraste : « canons », « enfer ».
+3. Nomme le procédé : l'ironie.
+4. Conclus : en faisant semblant d'admirer la guerre, Voltaire la rend absurde et cruelle.
 
 ## Les pièges
 
-- Témoigner : raconter. Dénoncer : condamner.
-- Pathétique : pitié. Tragique : fatalité. Ironique : moquerie.
-- Remarque était allemand : la souffrance des soldats est la même des deux côtés.
+- Dénoncer la guerre ne veut pas dire mépriser les soldats : souvent, au contraire, on les montre comme des victimes.
+- Un témoignage n'est pas un roman : il raconte ce que l'auteur a réellement vécu.
+- L'ironie se repère au contraste entre les mots et la réalité décrite.

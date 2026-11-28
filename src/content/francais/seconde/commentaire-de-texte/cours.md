@@ -14,47 +14,66 @@ pdf:
 suivant: contraction-et-essai
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-« Commenter un texte », cela veut dire quoi au juste ? Beaucoup d'élèves résument, d'autres listent des figures de style sans rien en dire. Ni l'un ni l'autre ne suffit.
+Le commentaire est l'exercice central du français au lycée. Il ne s'agit pas de résumer ni de paraphraser, mais de montrer **comment** un texte produit son sens et ses effets. Ce chapitre explique les étapes du commentaire, de la première lecture au devoir rédigé : annoter, formuler un projet de lecture, construire des axes, analyser, rédiger l'introduction et la conclusion.
 
 ## L'idée : le guide de musée
 
-Devant un tableau, un bon guide ne dit pas « on voit une femme qui sourit ». Il dit : « Regardez comme la lumière vient de la gauche et laisse le visage à moitié dans l'ombre : on hésite sur ce qu'elle pense. » Il **montre** un détail, le **nomme**, et dit **ce qu'il produit**. Le commentaire fait exactement ça avec un texte.
-
-## Étape 1 : lire et annoter
-
-Lire plusieurs fois, situer le texte (auteur, œuvre, genre, époque), souligner les mots forts, repérer les champs lexicaux, les temps, les figures, le rythme.
-
-## Étape 2 : le projet de lecture
+Tout le monde peut regarder un tableau. Le **guide de musée** fait plus : il te montre la lumière qui tombe sur un visage, la ligne qui conduit le regard, le détail caché. À la fin, tu vois ce que tu n'avais pas vu. Le commentaire, c'est cela : guider le lecteur dans le texte.
 
 <div class="encadre">
 
-Le **projet de lecture** (ou problématique) est la question à laquelle le commentaire répond : en quoi ce texte est-il original, émouvant, inquiétant ? « Comment ce portrait fait-il d'un personnage ordinaire un être inquiétant ? »
+**Commentaire** : devoir organisé qui analyse un texte selon des axes de lecture, en s'appuyant sur des citations et des procédés.
+**Projet de lecture** (ou problématique) : question qui guide l'analyse, sur ce que le texte cherche à faire et comment.
+**Axe** : grande partie du commentaire, qui développe une idée sur le texte.
+**Paraphrase** : répétition du texte avec d'autres mots, sans analyse. C'est le défaut à éviter.
 
 </div>
 
-## Étape 3 : les axes
+## Les étapes
 
-Deux ou trois **axes** (grandes parties), chacun avec deux ou trois **sous-parties**. Chaque sous-partie analyse des procédés précis.
+<div class="etape o">
 
-## Étape 4 : l'analyse
-
-<div class="encadre">
-
-Une analyse = **citation** + **procédé** + **interprétation**.
-
-« La gradation « il marcha, courut, vola » accélère le rythme et traduit la panique du personnage. »
+- **Lire et annoter** : situer le texte (auteur, date, genre, mouvement), repérer le thème, le registre, l'énonciation, puis surligner les procédés par couleur.
+- **Formuler le projet de lecture** : « Comment ce poème transforme-t-il un paysage d'automne en image de la mélancolie ? »
+- **Construire deux ou trois axes** qui répondent au projet, du plus évident au plus profond.
+- **Organiser l'analyse** : dans chaque axe, deux ou trois sous-parties ; chaque sous-partie suit le schéma idée, citation, procédé, interprétation.
 
 </div>
+
+## Le paragraphe d'analyse
+
+Le cœur du commentaire est le paragraphe :
+
+1. **Une idée**, annoncée dès la première phrase.
+2. **Une citation**, courte, entre guillemets.
+3. **Un procédé nommé** : figure, lexique, rythme, temps.
+4. **Une interprétation** : que produit ce procédé ? Pourquoi l'auteur l'a-t-il choisi ?
 
 ## L'introduction et la conclusion
 
-- **Introduction** : amorce, présentation du texte, projet de lecture, annonce des axes.
-- **Conclusion** : bilan qui répond au projet, ouverture vers une autre œuvre.
+- **Introduction** : une amorce (contexte du texte), la présentation du texte (auteur, titre, date, sujet), le projet de lecture, l'annonce des axes.
+- **Conclusion** : bilan de la réponse au projet, puis une ouverture vers une autre œuvre ou une autre question.
+
+## Document : Chanson d'automne
+
+> « Les sanglots longs / Des violons / De l'automne / Blessent mon cœur / D'une langueur / Monotone. »
+> <cite>Paul Verlaine, Chanson d'automne, Poèmes saturniens (1866)</cite>
+
+**Ce que montre ce document** : un commentaire partirait de l'écart entre la légèreté apparente (vers très courts, comme une chanson) et la tristesse du sens. Procédés : les **sonorités nasales** (« longs », « violons », « blessent mon cœur », « langueur », « monotone ») créent un son prolongé, comme une plainte. Les « violons » sont une **métaphore** du vent d'automne. Les « sanglots » **personnifient** le paysage. Le « je » lyrique apparaît dans « mon cœur ». Projet possible : comment Verlaine fait-il entendre la mélancolie par la musique même du poème ?
+
+## Exemple guidé
+
+Rédige un paragraphe sur ce passage :
+
+1. Idée : le poème fait entendre la tristesse avant de la dire.
+2. Citation : « Les sanglots longs / Des violons ».
+3. Procédé : assonance en « on » et métaphore des violons.
+4. Interprétation : le son traînant imite le vent et une plainte humaine, et le paysage devient le miroir de l'âme du poète.
 
 ## Les pièges
 
-- Ne pas paraphraser : toujours analyser l'effet.
-- Pas de procédé sans citation.
-- Les axes répondent au projet de lecture.
+- Paraphraser : si tu peux enlever le procédé et que ta phrase reste vraie, tu paraphrases.
+- Citer sans analyser ne rapporte rien.
+- Un axe doit être une idée, pas une catégorie (« les figures de style » n'est pas un axe).

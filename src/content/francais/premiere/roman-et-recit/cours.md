@@ -14,40 +14,62 @@ pdf:
 suivant: theatre
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Un roman du XVIIIe siècle, un roman de Balzac et un récit de Colette ne racontent pas de la même façon. Pour les comparer, il faut regarder qui raconte, d'où, et ce que le lecteur voit.
+Le roman est né au Moyen Âge, en vers, pour raconter les aventures des chevaliers. Il est devenu le genre majeur de la littérature moderne. Ce chapitre retrace ses grandes étapes, du roman de chevalerie au roman contemporain, présente les outils d'analyse indispensables (narration, focalisation, temps, personnage, description), et montre comment le personnage évolue au fil des siècles.
 
 ## L'idée : la caméra qu'on déplace
 
-Le romancier tient une caméra. Il peut la poser sur l'épaule d'un personnage (on ne voit que ce qu'il voit), la placer en hauteur pour tout montrer, ou la garder à distance comme un témoin. Changer la place de la caméra, c'est changer l'histoire.
-
-## Les grandes étapes
+Chaque époque déplace la caméra. Le roman médiéval filme des héros de loin, en plan large. Le roman réaliste fait des plans détaillés de la société. Le roman du XXe siècle colle la caméra dans la tête du personnage, au point parfois de brouiller l'image. Analyser un roman, c'est d'abord se demander **où est la caméra**.
 
 <div class="encadre">
 
-- **XVIIIe** : roman-mémoires et roman épistolaire. **Prévost**, Manon Lescaut (1731) : Des Grieux raconte sa passion ruineuse. Laclos, Les Liaisons dangereuses.
-- **XIXe, le réalisme** : **Balzac** (La Comédie humaine, La Peau de chagrin), **Stendhal**, **Flaubert** (Madame Bovary) : peindre la société, l'argent, l'ambition.
-- **Naturalisme** : **Zola**, l'hérédité et le milieu, la méthode presque scientifique.
-- **XXe et XXIe** : le personnage se brouille (Proust, Camus, Nouveau Roman), le récit de soi (**Colette**, Sido : l'enfance, la mère, la nature), l'autofiction.
+**Narrateur** : voix qui raconte, distincte de l'auteur.
+**Focalisation** : point de vue adopté (zéro, interne, externe).
+**Personnage** : être de fiction construit par le texte (nom, portrait, actions, paroles, pensées).
+**Réalisme** : volonté de représenter fidèlement la société. **Naturalisme** : réalisme qui étudie scientifiquement l'influence du milieu et de l'hérédité.
+
+</div>
+
+## Les grandes étapes
+
+<div class="etape o">
+
+- **Moyen Âge** : le roman de chevalerie en vers (Chrétien de Troyes, *Lancelot ou le Chevalier de la charrette*, vers 1180), avec le merveilleux et l'amour courtois.
+- **XVIe-XVIIe** : Rabelais et le rire ; puis le roman d'analyse avec *La Princesse de Clèves* de Madame de La Fayette (1678), qui scrute les sentiments.
+- **XVIIIe** : roman épistolaire, roman libertin, conte philosophique. Le genre gagne en liberté et en audace.
+- **XIXe** : le grand siècle du roman. Balzac (*La Comédie humaine*), Stendhal, Flaubert, Zola (*Les Rougon-Macquart*). Le personnage incarne une classe sociale.
+- **XXe** : Proust (*À la recherche du temps perdu*), Camus, Céline, le Nouveau Roman (Nathalie Sarraute, Alain Robbe-Grillet) qui conteste le personnage et l'intrigue.
+- **XXIe** : roman de soi, roman de l'histoire, voix venues de toute la francophonie (Simone Schwarz-Bart, Maryse Condé, Alain Mabanckou).
 
 </div>
 
 ## Les outils d'analyse
 
-- **Narrateur** : interne au récit (je) ou externe (il).
-- **Point de vue** : interne (par les yeux d'un personnage), externe (seulement ce qui se voit), omniscient (le narrateur sait tout, même les pensées).
-- **Rythme** : scène (temps du récit proche du temps de l'histoire), sommaire (on résume), ellipse (on saute), pause (description).
-- **Discours** : direct, indirect, indirect libre (les pensées du personnage glissées dans la voix du narrateur, très utilisé par Flaubert).
+- **La narration** : qui raconte ? à quelle personne ? le narrateur juge-t-il ?
+- **La focalisation** : que sait le narrateur, à travers quels yeux voit-on ?
+- **Le temps** : ordre (analepse, prolepse), vitesse (scène, sommaire, ellipse, pause).
+- **Le personnage** : comment il est présenté, ce qu'il désire, comment il évolue.
+- **La description** : elle n'est jamais gratuite, elle caractérise, annonce, crée une atmosphère.
+- **Le discours rapporté** : direct, indirect, indirect libre (très fréquent chez Flaubert, il fait entendre la pensée du personnage dans la voix du narrateur).
 
-<div class="etape o">
+## Document : la préface de Thérèse Raquin
 
-Pour un extrait : qui raconte, par les yeux de qui, à quel rythme, et quel portrait du personnage en sort.
+> « J'ai voulu étudier des tempéraments et non des caractères. »
+> <cite>Émile Zola, préface de la deuxième édition de Thérèse Raquin (1868)</cite>
 
-</div>
+**Ce que montre ce document** : Zola répond aux critiques qui ont trouvé son roman immoral. Il oppose deux mots. Un **caractère** est une personnalité morale, avec une conscience et des choix. Un **tempérament** est un ensemble de nerfs et de sang, déterminé par le corps. Zola observe ses personnages comme un médecin : Thérèse et Laurent tuent le mari, puis sont rongés par le remords, non par morale, mais par une sorte de maladie nerveuse. C'est l'idée de départ du **naturalisme**.
+
+## Exemple guidé
+
+Question : comment le personnage évolue-t-il entre Balzac et Sarraute ?
+
+1. Chez Balzac, le personnage a un nom, un portrait détaillé, une fortune, une place dans la société.
+2. Chez Sarraute, il perd souvent son nom et son portrait : ce qui compte, ce sont les mouvements infimes de la conscience, qu'elle appelle les « tropismes ». Dans son théâtre, *Pour un oui ou pour un non* oppose simplement H.1 et H.2.
+3. Le roman est passé de la description du monde à l'exploration de l'intérieur.
 
 ## Les pièges
 
-- Narrateur et auteur sont distincts.
-- Réalisme ne veut pas dire « tout est vrai » : c'est une illusion de réel construite par le texte.
-- Ne pas raconter l'histoire au lieu de l'analyser.
+- Le roman médiéval est en vers : « roman » désigne d'abord la langue romane.
+- Réalisme et naturalisme ne sont pas synonymes.
+- Le Nouveau Roman n'est pas « un roman récent » : c'est un mouvement des années 1950.

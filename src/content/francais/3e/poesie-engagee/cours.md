@@ -14,39 +14,63 @@ pdf:
 suivant: reussir-la-redaction
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Un poème peut-il changer quelque chose ? Victor Hugo a écrit contre l'empereur depuis l'exil, des poètes ont été publiés en cachette pendant l'Occupation. Pourquoi les mots du poète inquiètent-ils les pouvoirs ?
+Un poème peut aussi être une arme. Pendant les guerres, l'occupation ou face à l'injustice, des poètes ont écrit pour résister, dénoncer, donner du courage. Ce chapitre explique ce qu'est l'engagement en poésie, comment ces textes circulaient sous l'Occupation, quels procédés ils utilisent pour toucher le plus grand nombre, et quels poètes connaître.
 
-## L'idée : le porte-voix
+## L'idée : le tract en vers
 
-Le poète engagé prend un porte-voix. Sa voix porte plus loin parce qu'elle est rythmée, imagée, facile à retenir et à répéter. Un slogan, une chanson, un poème appris par cœur passent de bouche en bouche et réveillent les consciences.
-
-## L'engagement
+Un poème engagé est un **tract** écrit en vers. Comme un tract, il doit être court, facile à retenir, facile à recopier. Mais il utilise la musique des vers pour rester dans la tête : on oublie un slogan, on se souvient d'un poème qu'on a récité.
 
 <div class="encadre">
 
-Un poète **engagé** met son écriture au service d'une **cause** : dénoncer une injustice, une guerre, une oppression, ou défendre la liberté, la dignité, la paix.
+**Engagement** : fait, pour un écrivain, de mettre son œuvre au service d'une cause (liberté, paix, justice).
+**Poésie engagée** : poésie qui prend position sur un fait politique ou social et cherche à faire réagir.
+**Poésie de la Résistance** : poèmes écrits en France sous l'occupation allemande (1940-1944), souvent publiés clandestinement.
 
 </div>
 
-## Quelques poèmes
+## La poésie dans la Résistance
 
-- **Victor Hugo**, Les Châtiments (1853) : depuis l'exil, il attaque Napoléon III.
-- **Rimbaud**, Le Dormeur du val (1870) : un jeune soldat semble dormir dans la nature ; il est mort.
-- **Éluard**, Liberté (1942), et **Aragon** : poèmes de la Résistance.
-- **Aimé Césaire**, Cahier d'un retour au pays natal : contre le colonialisme et le racisme.
+Sous l'Occupation, la presse est contrôlée et la censure interdit toute critique. Des poètes publient alors en secret, sous des **pseudonymes** : Éluard signe Jean du Haut, Aragon signe François la Colère. Les Éditions de Minuit, fondées clandestinement en 1941, publient des recueils. Certains poèmes sont **parachutés** par les avions britanniques au-dessus de la France.
 
-## Les procédés
+## Les procédés de la poésie engagée
 
-- **Interpeller** le lecteur (impératifs, questions).
-- **Opposer** (antithèse) : la beauté de la nature et la mort.
-- **Répéter** (anaphore) pour marteler.
-- **Chute** : un dernier vers qui renverse tout.
-- **Éloge** de ce qu'on défend, **blâme** de ce qu'on combat.
+<div class="etape o">
+
+- **Des vers simples et réguliers**, faciles à mémoriser.
+- **Des répétitions** (anaphores, refrains) qui martèlent le message.
+- **Le vocabulaire de la lutte** et des valeurs : liberté, espoir, nuit et lumière.
+- **L'apostrophe** : le poète s'adresse directement au lecteur ou à l'ennemi.
+- **Les images symboliques** : la nuit pour l'oppression, l'aube pour la libération.
+
+</div>
+
+## Les poètes à connaître
+
+- **Paul Éluard**, *Liberté* (1942), et **Louis Aragon**, *La Rose et le Réséda* (1943), qui unit « celui qui croyait au ciel » et « celui qui n'y croyait pas » dans la même résistance.
+- **Robert Desnos**, résistant mort en déportation en 1945.
+- **Victor Hugo**, *Les Châtiments* (1853), écrit en exil contre Napoléon III : l'engagement existe bien avant le XXe siècle.
+- **Aimé Césaire**, *Cahier d'un retour au pays natal* (1939), contre le colonialisme et le racisme.
+
+## Document : Liberté
+
+> « Sur mes cahiers d'écolier / Sur mon pupitre et les arbres / Sur le sable sur la neige / J'écris ton nom »
+> <cite>Paul Éluard, Liberté, dans Poésie et vérité 1942</cite>
+
+**Ce que montre ce document** : le poème est construit sur une **anaphore** : « Sur », répété à chaque vers, puis le refrain « J'écris ton nom ». On ne sait pas encore à qui s'adresse ce « ton ». Il faut attendre la toute fin du poème, après plus de vingt strophes, pour lire le dernier mot : « Liberté ». L'absence de ponctuation et la simplicité des mots rendent le texte accessible à tous, même à un enfant. Le poème a été parachuté par la Royal Air Force au-dessus de la France occupée.
+
+## Exemple guidé
+
+Question : pourquoi ce poème est-il efficace pour la Résistance ?
+
+1. Simplicité : vers courts, vocabulaire de tous les jours (cahiers, pupitre).
+2. Répétition : l'anaphore se retient facilement.
+3. Suspense : le mot « Liberté » arrive à la fin, comme une révélation.
+4. Universalité : chacun peut s'y reconnaître.
 
 ## Les pièges
 
-- Lire jusqu'au bout : la chute change souvent le sens.
-- Engagé ne veut pas dire seulement triste : c'est un appel à réagir.
-- Identifier la cause défendue et la cible attaquée.
+- Engagé ne veut pas dire violent : un poème peut résister par l'espoir.
+- Sous l'Occupation, publier était dangereux : d'où les pseudonymes.
+- Le poème engagé reste un poème : analyse aussi ses images et sa musique.
