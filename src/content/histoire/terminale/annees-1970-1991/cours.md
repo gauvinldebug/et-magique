@@ -14,48 +14,72 @@ pdf:
 suivant: monde-depuis-1990
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-En 1970, le monde semble stable : croissance, deux blocs, États-providence. En 1991, la croissance s'est brisée, le néolibéralisme domine, l'URSS a disparu. Que s'est-il passé ?
+Entre 1973 et 1991, le monde de l'après-guerre se défait. La croissance des Trente Glorieuses s'arrête, de nouvelles idées économiques s'imposent, des dictatures tombent, une révolution islamique triomphe en Iran, et le bloc soviétique s'effondre. Ce chapitre explique ces **remises en cause** économiques, politiques et géopolitiques, et leurs effets sur la France.
 
-## L'idée : le paysage qui bascule
+## L'idée : le tremblement de terre en plusieurs secousses
 
-Un paysage qu'on croyait immobile : des montagnes, une vallée prospère. En vingt ans, un séisme économique, des glissements politiques, et une montagne entière s'effondre. Les années 1970-1991 bouleversent l'ordre du monde.
+Ce n'est pas un séisme unique, mais une série de **secousses** : 1973 (le pétrole), 1979 (Iran, Thatcher, deuxième choc pétrolier), 1981 (alternance en France), 1989 (chute du mur), 1991 (fin de l'URSS). À la fin, le paysage n'est plus le même.
 
-## Les ruptures économiques
-
-<div class="encadre">
-
-- **1971** : fin de la convertibilité du dollar en or.
-- **Chocs pétroliers** (1973, 1979) : fin des Trente Glorieuses, chômage, inflation (stagflation).
-- **Néolibéralisme** : Thatcher (1979), Reagan (1981) : moins d'État, privatisations, dérégulation.
-
-</div>
-
-## Les ruptures politiques
-
-- **Fin des dictatures** en Europe du Sud : Portugal (1974), Grèce (1974), Espagne (1975-1977).
-- **Révolution iranienne** (1979) : république islamique, essor de l'islamisme politique.
-- Guerre d'Afghanistan (1979-1989).
-
-## En France
+## La fin de la croissance
 
 <div class="etape o">
 
-- Transformations sociales : majorité à 18 ans (1974), loi Veil (1975), immigration de peuplement, désindustrialisation.
-- **1981** : alternance, Mitterrand, abolition de la peine de mort, décentralisation (1982), tournant de la rigueur (1983).
-- Cohabitation (1986).
+- **1971** : les États-Unis mettent fin à la convertibilité du dollar en or. Les monnaies flottent ; le système monétaire de l'après-guerre (Bretton Woods, 1944) disparaît.
+- **1973, premier choc pétrolier** : après la guerre du Kippour entre Israël et des pays arabes, les pays exportateurs de pétrole (**OPEP**) multiplient le prix du baril par quatre environ.
+- **1979, deuxième choc pétrolier**, lié à la révolution iranienne.
 
 </div>
 
-## La fin du bloc soviétique
+Conséquence : **stagflation**, c'est-à-dire stagnation de la croissance et forte inflation en même temps. Le chômage monte : en France, il passe d'environ 3 % au début des années 1970 à plus de 10 % à la fin des années 1980. Les industries anciennes (sidérurgie, mines, textile) ferment.
 
-- **Gorbatchev** (1985) : perestroïka, glasnost.
-- Pologne (Solidarność), **chute du mur de Berlin** (9 novembre 1989), réunification allemande (3 octobre 1990).
-- **Dissolution de l'URSS** (décembre 1991).
+## Le tournant néolibéral
+
+<div class="encadre">
+
+**Définition.** Le **néolibéralisme** est une doctrine économique qui veut réduire le rôle de l'État : privatisations, baisse des impôts, déréglementation des marchés, lutte prioritaire contre l'inflation.
+
+</div>
+
+**Margaret Thatcher** (Première ministre du Royaume-Uni à partir de 1979) et **Ronald Reagan** (président des États-Unis à partir de 1981) appliquent ces idées : privatisations, affrontement avec les syndicats (grève des mineurs britanniques en 1984-1985), dérégulation financière. Ces politiques se diffusent dans le monde dans les années 1980-1990.
+
+## Des remises en cause politiques
+
+- **Fin des dictatures en Europe du Sud** : Portugal (révolution des Œillets, 1974), Grèce (1974), Espagne (mort de Franco en 1975, Constitution démocratique en 1978). Ces pays rejoignent ensuite la CEE.
+- **Révolution iranienne (1979)** : le chah, allié des États-Unis, est renversé ; l'ayatollah **Khomeiny** instaure une **République islamique**. L'islam politique devient une force géopolitique ; les États-Unis perdent un allié majeur.
+- **Afghanistan (1979-1989)** : l'URSS intervient pour soutenir un régime communiste ; elle s'enlise face aux moudjahidines soutenus par les États-Unis.
+
+## La France des années 1970-1980
+
+<div class="etape o">
+
+- **Valéry Giscard d'Estaing** (1974-1981) : majorité à 18 ans, loi Veil sur l'IVG (1975), divorce par consentement mutuel.
+- **1981, l'alternance** : **François Mitterrand** est le premier président de gauche de la Ve République. Abolition de la **peine de mort** (1981, loi défendue par Robert Badinter), lois de **décentralisation** (1982), nationalisations, cinquième semaine de congés payés.
+- **1983, le tournant de la rigueur** : face à l'inflation et au déficit, le gouvernement change de politique économique et reste dans le système monétaire européen.
+- **1986** : première **cohabitation** (Mitterrand président, Jacques Chirac Premier ministre).
+
+</div>
+
+## L'effondrement du bloc soviétique
+
+- L'économie soviétique est en crise, l'armée enlisée en Afghanistan.
+- **Mikhaïl Gorbatchev** (au pouvoir en 1985) lance la **perestroïka** (restructuration) et la **glasnost** (transparence).
+- En Pologne, le syndicat **Solidarność** (fondé en 1980) obtient des élections partiellement libres en juin 1989.
+- **9 novembre 1989** : chute du **mur de Berlin**. Les régimes communistes tombent en cascade.
+- **3 octobre 1990** : réunification allemande.
+- **25 décembre 1991** : Gorbatchev démissionne ; l'**URSS disparaît**.
+
+## Document : le discours de Robert Badinter
+
+> « J'ai l'honneur, au nom du gouvernement de la République, de demander à l'Assemblée nationale l'abolition de la peine de mort en France. »
+>
+> <cite>Robert Badinter, garde des Sceaux, Assemblée nationale, 17 septembre 1981</cite>
+
+**Ce que montre ce document** : l'abolition est l'une des premières grandes lois de l'alternance de 1981, alors qu'une majorité de Français y était encore favorable dans les sondages. Elle montre que la gauche au pouvoir transforme aussi la société par le droit, et place la France dans le mouvement européen d'abolition.
 
 ## Les pièges
 
-- Mur (1989) ≠ fin de l'URSS (1991).
-- Les chocs pétroliers ne sont pas la seule cause de la crise.
-- Néolibéralisme ≠ libéralisme politique.
+- Les chocs pétroliers ne sont pas la seule cause de la crise : la croissance ralentissait déjà, et la concurrence internationale s'intensifiait.
+- Le néolibéralisme n'est pas appliqué partout de la même manière : la France garde un État-providence important.
+- 1989 (chute du mur) ≠ 1991 (fin de l'URSS).
