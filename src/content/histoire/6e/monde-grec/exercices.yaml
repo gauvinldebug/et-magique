@@ -1,0 +1,40 @@
+exercices:
+- titre: Citoyen ou non ?
+  difficulte: 1
+  type: application
+  enonce: |
+    Un riche marchand né à Corinthe vit à Athènes depuis vingt ans. Peut-il voter à l'Ecclésia ?
+  indice: Ses parents sont-ils athéniens ?
+  etapes:
+  - type: calcul
+    titre: Son statut
+    texte: C'est un métèque, un étranger résidant à Athènes.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : seuls les citoyens nés de parents athéniens votent.</mark>'
+- titre: Montrer l'unité grecque
+  difficulte: 2
+  type: methode
+  enonce: |
+    Donner trois éléments qui montrent que les Grecs forment un même monde.
+  indice: Langue, religion, fêtes.
+  etapes:
+  - type: calcul
+    titre: Les éléments
+    texte: La langue grecque, les dieux de l'Olympe, les Jeux olympiques.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les cités sont indépendantes, mais partagent langue, religion, récits d'Homère et grandes fêtes.</mark>
+- titre: Une démocratie pour tous ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    « À Athènes, tout le monde votait. » Corriger.
+  indice: Qui était exclu ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Une grande partie de la population était exclue.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Seuls les citoyens (hommes, libres, de parents athéniens) votaient : pas les femmes, ni les esclaves, ni les métèques.</mark>'

@@ -1,0 +1,40 @@
+exercices:
+- titre: Classer des mobilités
+  difficulte: 1
+  type: application
+  enonce: |
+    Classer : un ingénieur indien à Dubaï, une famille syrienne en Turquie, un couple allemand en Crète l'été.
+  indice: Travail, refuge, loisir.
+  etapes:
+  - type: calcul
+    titre: Le tri
+    texte: Migration de travail Sud-Sud, réfugiés, tourisme.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Trois mobilités différentes : travail, refuge, tourisme.</mark>'
+- titre: Effets du tourisme
+  difficulte: 2
+  type: methode
+  enonce: |
+    Présenter des effets positifs et négatifs du tourisme à Venise.
+  indice: Économie et habitants.
+  etapes:
+  - type: calcul
+    titre: Les effets
+    texte: Emplois et revenus ; mais surtourisme, hausse des loyers, départ des habitants.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le tourisme fait vivre la ville mais la vide de ses habitants : Venise a instauré une taxe d''entrée pour les visiteurs à la journée.</mark>'
+- titre: Tous vers l'Europe
+  difficulte: 2
+  type: piege
+  enonce: |
+    « La plupart des réfugiés vont en Europe. » Corriger.
+  indice: Pays d'accueil principaux.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Vision européocentrée.
+  - type: conc
+    titre: Correction
+    texte: <mark>La majorité est accueillie dans des pays voisins à revenu faible ou intermédiaire (Turquie, Iran, Ouganda…).</mark>

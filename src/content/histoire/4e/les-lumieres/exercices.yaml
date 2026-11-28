@@ -1,0 +1,40 @@
+exercices:
+- titre: Associer auteur et idée
+  difficulte: 1
+  type: application
+  enonce: |
+    « Pour qu'on ne puisse abuser du pouvoir, il faut que le pouvoir arrête le pouvoir. » Qui ?
+  indice: Séparation des pouvoirs.
+  etapes:
+  - type: calcul
+    titre: L'idée
+    texte: Diviser le pouvoir pour éviter le despotisme.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Montesquieu, De l'esprit des lois (1748).</mark>
+- titre: Expliquer l'Encyclopédie
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi l'Encyclopédie est-elle une arme des Lumières ?
+  indice: Savoir et critique.
+  etapes:
+  - type: calcul
+    titre: Le rôle
+    texte: Elle diffuse les connaissances et glisse des critiques du pouvoir et de l'Église.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>En rendant le savoir accessible, elle aide chacun à juger par la raison : c''est pour cela qu''elle est censurée.</mark>'
+- titre: Les philosophes révolutionnaires
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Voltaire voulait abolir la monarchie. » Nuancer.
+  indice: Ses relations avec Frédéric II.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Anachronisme.
+  - type: conc
+    titre: Correction
+    texte: <mark>Voltaire voulait un roi éclairé et tolérant, pas la fin de la monarchie ; ce sont ses idées qui seront reprises plus tard.</mark>

@@ -1,0 +1,40 @@
+exercices:
+- titre: Repérer la gentrification
+  difficulte: 1
+  type: application
+  enonce: |
+    Un quartier ouvrier voit arriver cafés branchés, ateliers d'artistes, hausse des loyers. Quel processus ?
+  indice: Changement de population.
+  etapes:
+  - type: calcul
+    titre: Les indices
+    texte: Arrivée de catégories aisées, prix en hausse.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La gentrification : les habitants modestes sont progressivement remplacés.</mark>'
+- titre: Effets sur les territoires
+  difficulte: 2
+  type: methode
+  enonce: |
+    Montrer que la métropolisation crée des inégalités territoriales en France.
+  indice: Métropoles et villes moyennes.
+  etapes:
+  - type: calcul
+    titre: Les écarts
+    texte: Les métropoles attirent emplois qualifiés et investissements ; certaines villes moyennes et campagnes déclinent.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La concentration dans les métropoles accroît l'écart avec les territoires moins connectés, ce qui nourrit des politiques de rééquilibrage.</mark>
+- titre: Grandir, c'est se métropoliser
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Lagos, très peuplée, est forcément une grande ville mondiale. » Nuancer.
+  indice: Fonctions de commandement.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion taille et fonctions.
+  - type: conc
+    titre: Correction
+    texte: <mark>Lagos est une mégapole ; son rôle de commandement mondial reste bien inférieur à celui de Londres ou New York.</mark>

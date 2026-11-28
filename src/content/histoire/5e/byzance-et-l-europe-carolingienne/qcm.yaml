@@ -1,0 +1,46 @@
+questions:
+- question: La capitale de l'Empire byzantin est…
+  choix:
+  - Constantinople
+  - Rome
+  - Aix-la-Chapelle
+  - Paris
+  bonne: 0
+  explication: Aujourd'hui Istanbul.
+  revoir: cours
+- question: Charlemagne est couronné empereur en…
+  choix:
+  - '800'
+  - '476'
+  - '1054'
+  - '1453'
+  bonne: 0
+  explication: Par le pape, à Rome.
+  revoir: cours
+- question: Le schisme de 1054 sépare…
+  choix:
+  - catholiques et orthodoxes
+  - chrétiens et musulmans
+  - Francs et Romains
+  - juifs et chrétiens
+  bonne: 0
+  explication: Rome et Constantinople.
+  revoir: cours
+- question: Sainte-Sophie a été construite sous…
+  choix:
+  - Justinien
+  - Charlemagne
+  - Clovis
+  - Auguste
+  bonne: 0
+  explication: VIe siècle.
+  revoir: cours
+- question: Les missi dominici…
+  choix:
+  - contrôlent les comtes pour l'empereur
+  - sont des moines copistes
+  - dirigent Byzance
+  - sont des marchands
+  bonne: 0
+  explication: Les envoyés du maître.
+  revoir: cours

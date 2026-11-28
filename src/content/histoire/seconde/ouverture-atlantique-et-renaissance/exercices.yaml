@@ -1,0 +1,40 @@
+exercices:
+- titre: Le traité de Tordesillas
+  difficulte: 1
+  type: application
+  enonce: |
+    Que décide le traité de Tordesillas (1494) ?
+  indice: Deux puissances ibériques.
+  etapes:
+  - type: calcul
+    titre: Le contenu
+    texte: Une ligne partage les terres à découvrir entre l'Espagne et le Portugal.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le partage du monde extra-européen entre Espagnols et Portugais, sous l'arbitrage du pape.</mark>
+- titre: Mesurer les conséquences
+  difficulte: 2
+  type: methode
+  enonce: |
+    Présenter deux conséquences de l'ouverture atlantique pour les Amériques.
+  indice: Population, travail.
+  etapes:
+  - type: calcul
+    titre: Les conséquences
+    texte: Effondrement des populations amérindiennes ; traite des Africains.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les Amérindiens disparaissent en masse (épidémies, violences), et les Européens déportent des Africains réduits en esclavage pour les remplacer.</mark>
+- titre: La fin de la Méditerranée
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Dès 1500, la Méditerranée ne compte plus. » Nuancer.
+  indice: Venise, Ottomans.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Rupture trop brutale.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Venise et Gênes restent prospères et l''Empire ottoman y domine : le basculement vers l''Atlantique se fait sur plus d''un siècle.</mark>'

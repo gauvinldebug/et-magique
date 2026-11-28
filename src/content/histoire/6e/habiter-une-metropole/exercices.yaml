@@ -1,0 +1,40 @@
+exercices:
+- titre: Identifier un quartier
+  difficulte: 1
+  type: application
+  enonce: |
+    Un quartier de tours de bureaux, de sièges de banques et de grands hôtels. Comment s'appelle-t-il ?
+  indice: Les affaires.
+  etapes:
+  - type: calcul
+    titre: Les indices
+    texte: Bureaux, banques, sièges sociaux.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le quartier d'affaires, ou CBD (comme La Défense à Paris).</mark>
+- titre: Expliquer les embouteillages
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi les habitants des périphéries passent-ils beaucoup de temps dans les transports ?
+  indice: Où sont les emplois, où sont les logements ?
+  etapes:
+  - type: calcul
+    titre: Le décalage
+    texte: Emplois concentrés au centre, logements moins chers en périphérie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ils font de longs trajets domicile-travail, souvent saturés aux heures de pointe.</mark>
+- titre: Grande ville ou métropole ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Une ville de 200 000 habitants sans sièges d'entreprises ni rayonnement est une métropole. » Corriger.
+  indice: Qu'est-ce qui définit une métropole ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: La taille ne suffit pas.
+  - type: conc
+    titre: Correction
+    texte: <mark>Une métropole concentre aussi des fonctions de commandement et rayonne au-delà de sa région.</mark>

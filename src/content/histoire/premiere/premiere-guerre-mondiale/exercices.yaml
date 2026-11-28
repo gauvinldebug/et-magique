@@ -1,0 +1,40 @@
+exercices:
+- titre: Expliquer le titre
+  difficulte: 1
+  type: application
+  enonce: |
+    Pourquoi parler de « suicide de l'Europe » ?
+  indice: Qui sort renforcé ?
+  etapes:
+  - type: calcul
+    titre: L'idée
+    texte: Les puissances européennes se ruinent mutuellement ; les États-Unis s'affirment.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'Europe perd des millions d'hommes, s'endette et voit son hégémonie mondiale reculer au profit des États-Unis.</mark>
+- titre: Analyser le traité
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi le traité de Versailles est-il vécu comme un « diktat » en Allemagne ?
+  indice: Négociation, clauses.
+  etapes:
+  - type: calcul
+    titre: Les éléments
+    texte: Imposé sans négociation, responsabilité de la guerre, réparations, pertes territoriales.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les Allemands y voient une paix imposée et humiliante, ce qui alimente le ressentiment exploité ensuite par les nationalistes.</mark>
+- titre: La paix durable
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Les traités de 1919 instaurent une paix solide. » Nuancer.
+  indice: Ressentiments, minorités.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Vision trop positive.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Ils laissent l''Allemagne humiliée et des minorités mécontentes : vingt ans plus tard, une nouvelle guerre éclate.</mark>'

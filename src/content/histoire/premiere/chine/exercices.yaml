@@ -1,0 +1,40 @@
+exercices:
+- titre: Les ZES
+  difficulte: 1
+  type: application
+  enonce: |
+    Pourquoi la Chine crée-t-elle des zones économiques spéciales sur son littoral ?
+  indice: Capitaux étrangers.
+  etapes:
+  - type: calcul
+    titre: Le but
+    texte: Attirer entreprises et capitaux étrangers avec des avantages fiscaux.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elles servent de vitrines et de laboratoires de l'ouverture, près des routes maritimes.</mark>
+- titre: Les mingong
+  difficulte: 2
+  type: methode
+  enonce: |
+    Qui sont les mingong et quelle est leur situation ?
+  indice: Migrants intérieurs, hukou.
+  etapes:
+  - type: calcul
+    titre: Les éléments
+    texte: Paysans partis travailler en ville ; sans hukou urbain, ils ont un accès limité aux services.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ces centaines de millions de migrants ont construit la croissance urbaine, mais restent souvent des citoyens de seconde zone dans les villes.</mark>
+- titre: Une Chine riche partout
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Toute la Chine est aussi riche que Shanghai. » Corriger.
+  indice: Intérieur, ouest.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Généralisation.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les littoraux concentrent la richesse ; l'intérieur et l'ouest restent bien plus pauvres.</mark>

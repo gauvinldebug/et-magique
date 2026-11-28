@@ -1,0 +1,40 @@
+exercices:
+- titre: Associer roi et action
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : Philippe Auguste, Saint Louis, Charles VII.
+  indice: Bouvines, justice, Jeanne d'Arc.
+  etapes:
+  - type: calcul
+    titre: Les associations
+    texte: 'Philippe Auguste : Bouvines ; Saint Louis : justice ; Charles VII : sacré grâce à Jeanne d''Arc.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Philippe Auguste gagne Bouvines (1214), Saint Louis rend la justice, Charles VII est sacré à Reims en 1429.</mark>
+- titre: Montrer le renforcement
+  difficulte: 2
+  type: methode
+  enonce: |
+    Montrer que la guerre de Cent Ans renforce l'État royal.
+  indice: Ce qui devient permanent.
+  etapes:
+  - type: calcul
+    titre: Les nouveautés
+    texte: Impôt permanent, armée permanente.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Pour payer la guerre, le roi obtient un impôt permanent et crée une armée permanente : il devient plus puissant.</mark>'
+- titre: Le roi tout-puissant de 987
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Dès 987, Hugues Capet règne sur toute la France. » Corriger.
+  indice: Taille du domaine royal.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Le domaine royal est minuscule.
+  - type: conc
+    titre: Correction
+    texte: <mark>Hugues Capet contrôle un petit domaine ; ses grands vassaux sont souvent plus puissants que lui.</mark>

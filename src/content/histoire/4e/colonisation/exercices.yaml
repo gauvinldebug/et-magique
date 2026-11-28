@@ -1,0 +1,40 @@
+exercices:
+- titre: Classer les motivations
+  difficulte: 1
+  type: application
+  enonce: |
+    « Nos usines ont besoin de coton et de nouveaux marchés. » Quel type de motivation ?
+  indice: Usines, marchés.
+  etapes:
+  - type: calcul
+    titre: Le mot clé
+    texte: Matières premières et débouchés.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une motivation économique.</mark>
+- titre: Décrire une inégalité
+  difficulte: 2
+  type: methode
+  enonce: |
+    Montrer que la société coloniale est inégalitaire.
+  indice: Droits, terres, travail.
+  etapes:
+  - type: calcul
+    titre: Les éléments
+    texte: Les colons possèdent terres et pouvoir ; les colonisés subissent l'indigénat et le travail forcé.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Deux catégories de population avec des droits différents : une minorité domine la majorité.</mark>'
+- titre: Le bilan civilisateur
+  difficulte: 2
+  type: piege
+  enonce: |
+    « La colonisation avait pour but d'aider les peuples colonisés. » Nuancer.
+  indice: Qui en profite d'abord ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Prendre la justification pour la réalité.
+  - type: conc
+    titre: Correction
+    texte: <mark>C'est l'argument des colonisateurs ; la colonisation sert d'abord leurs intérêts économiques et politiques et repose sur la domination.</mark>

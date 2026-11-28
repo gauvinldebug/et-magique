@@ -1,0 +1,40 @@
+exercices:
+- titre: Dater et ordonner
+  difficulte: 1
+  type: application
+  enonce: |
+    Ranger dans l'ordre : Auguste empereur, fondation légendaire, édit de Caracalla, Alésia.
+  indice: -753, -52, -27, 212.
+  etapes:
+  - type: calcul
+    titre: Les dates
+    texte: -753, -52, -27, 212.
+  - type: conc
+    titre: Ordre
+    texte: <mark>Fondation légendaire, Alésia, Auguste empereur, édit de Caracalla.</mark>
+- titre: Repérer la romanisation
+  difficulte: 2
+  type: methode
+  enonce: |
+    À Nîmes, on trouve des arènes, un temple et un aqueduc (le pont du Gard). Qu'est-ce que cela montre ?
+  indice: Ces monuments sont-ils gaulois ?
+  etapes:
+  - type: calcul
+    titre: Les indices
+    texte: Monuments typiquement romains en Gaule.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La romanisation : les Gaulois adoptent le mode de vie et l''architecture des Romains.</mark>'
+- titre: L'empereur César
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Jules César fut le premier empereur romain. » Corriger.
+  indice: Que se passe-t-il en -44 et en -27 ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: César meurt assassiné en -44 sans avoir été empereur.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le premier empereur est Auguste, en -27.</mark>

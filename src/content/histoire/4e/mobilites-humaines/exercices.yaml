@@ -1,0 +1,40 @@
+exercices:
+- titre: Identifier un type de migrant
+  difficulte: 1
+  type: application
+  enonce: |
+    Une famille fuit les bombardements et demande l'asile dans un pays voisin. Quel statut ?
+  indice: Guerre, persécution.
+  etapes:
+  - type: calcul
+    titre: La cause
+    texte: Fuite d'un conflit.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ce sont des réfugiés (demandeurs d'asile).</mark>
+- titre: Expliquer les remises
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi les transferts d'argent des migrants comptent-ils pour certains pays ?
+  indice: Montants, familles.
+  etapes:
+  - type: calcul
+    titre: L'effet
+    texte: Les migrants envoient une partie de leur salaire à leur famille.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ces sommes font vivre des millions de familles et pèsent parfois plus que l'aide internationale.</mark>
+- titre: Tous vers le Nord
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Tous les migrants vont vers l'Europe et les États-Unis. » Corriger.
+  indice: Pays du Golfe, Afrique.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Oubli des migrations Sud-Sud.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les flux Sud-Sud (vers le Golfe, entre pays africains) sont aussi importants ; la plupart des réfugiés restent dans les pays voisins.</mark>

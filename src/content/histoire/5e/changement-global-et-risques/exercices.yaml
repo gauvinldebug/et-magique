@@ -1,0 +1,40 @@
+exercices:
+- titre: Aléa ou risque ?
+  difficulte: 1
+  type: application
+  enonce: |
+    Un cyclone traverse l'océan loin de toute terre habitée. Aléa ou risque ?
+  indice: Y a-t-il des enjeux ?
+  etapes:
+  - type: calcul
+    titre: Les enjeux
+    texte: Personne n'est exposé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est un aléa ; il n'y a pas de risque tant qu'il ne menace pas de population.</mark>
+- titre: Comparer deux pays
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi un séisme de même force fait-il moins de victimes au Japon qu'à Haïti ?
+  indice: Vulnérabilité.
+  etapes:
+  - type: calcul
+    titre: Les différences
+    texte: Normes parasismiques, secours, alertes au Japon ; pauvreté et constructions fragiles à Haïti.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La vulnérabilité est bien plus faible au Japon, pays riche et préparé.</mark>
+- titre: Le même mot
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Le séisme est un risque. » Préciser.
+  indice: Distinguer phénomène et menace.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Le séisme est l'aléa.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le séisme est un aléa ; le risque sismique existe quand il menace une population vulnérable.</mark>

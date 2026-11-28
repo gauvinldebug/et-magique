@@ -1,0 +1,40 @@
+exercices:
+- titre: Atouts de la France
+  difficulte: 1
+  type: application
+  enonce: |
+    Citer trois atouts qui font de la France une puissance mondiale.
+  indice: Diplomatie, armée, culture.
+  etapes:
+  - type: calcul
+    titre: La liste
+    texte: Siège permanent au Conseil de sécurité, arme nucléaire, francophonie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un rôle diplomatique (Conseil de sécurité), militaire (nucléaire) et culturel (francophonie, tourisme).</mark>
+- titre: Une région transfrontalière
+  difficulte: 2
+  type: brevet
+  enonce: |
+    Pourquoi des milliers de Lorrains travaillent-ils au Luxembourg ?
+  indice: Libre circulation, salaires.
+  etapes:
+  - type: calcul
+    titre: Les raisons
+    texte: Emplois et salaires plus élevés au Luxembourg, frontière ouverte.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''UE permet de vivre dans un pays et de travailler dans un autre : ce sont des travailleurs frontaliers.</mark>'
+- titre: Superpuissance
+  difficulte: 2
+  type: piege
+  enonce: |
+    « La France est une superpuissance comme les États-Unis. » Nuancer.
+  indice: Comparer les poids.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Surestimation.
+  - type: conc
+    titre: Correction
+    texte: <mark>La France est une puissance d'influence mondiale, mais son poids économique et démographique reste bien inférieur à celui des États-Unis ou de la Chine.</mark>

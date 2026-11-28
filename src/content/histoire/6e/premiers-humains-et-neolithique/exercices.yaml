@@ -1,0 +1,40 @@
+exercices:
+- titre: Nomade ou sédentaire ?
+  difficulte: 1
+  type: application
+  enonce: |
+    Un groupe vit dans des abris temporaires et se déplace selon les migrations des rennes. Paléolithique ou Néolithique ?
+  indice: Le groupe produit-il sa nourriture ?
+  etapes:
+  - type: calcul
+    titre: Les indices
+    texte: Déplacements, chasse, abris temporaires.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Paléolithique : des chasseurs-cueilleurs nomades.</mark>'
+- titre: Expliquer une conséquence
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi l'agriculture fait-elle augmenter la population ?
+  indice: Pense aux réserves de nourriture.
+  etapes:
+  - type: calcul
+    titre: L'enchaînement
+    texte: On produit plus de nourriture, on peut la stocker, on reste au même endroit.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Avec des récoltes et des troupeaux, on nourrit plus de personnes, donc la population augmente.</mark>
+- titre: Le grand-père chimpanzé
+  difficulte: 2
+  type: piege
+  enonce: |
+    « L'homme descend du singe, donc le chimpanzé est notre ancêtre. » Corriger.
+  indice: Le chimpanzé vit aujourd'hui, comme nous.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Une espèce actuelle ne peut pas être l'ancêtre d'une autre espèce actuelle.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Humains et chimpanzés ont des ancêtres communs : ce sont des cousins.</mark>'

@@ -1,0 +1,40 @@
+exercices:
+- titre: Définir l'exode rural
+  difficulte: 1
+  type: application
+  enonce: |
+    Un paysan breton part travailler à l'usine à Paris. Comment appelle-t-on ce phénomène ?
+  indice: Campagne vers ville.
+  etapes:
+  - type: calcul
+    titre: Le mouvement
+    texte: Départ massif des campagnes vers les villes industrielles.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'exode rural.</mark>
+- titre: Décrire la condition ouvrière
+  difficulte: 2
+  type: methode
+  enonce: |
+    Décrire en trois points les conditions de vie des ouvriers au XIXe siècle.
+  indice: Temps, salaire, logement.
+  etapes:
+  - type: calcul
+    titre: Les points
+    texte: Journées très longues, salaires faibles, logements insalubres, travail des enfants.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Travail épuisant et dangereux, pauvreté, logements surpeuplés : la condition ouvrière est très dure.</mark>'
+- titre: La révolution d'un jour
+  difficulte: 2
+  type: piege
+  enonce: |
+    « La révolution industrielle a eu lieu en 1850 en France. » Nuancer.
+  indice: Où et quand commence-t-elle ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Vision trop courte et trop française.
+  - type: conc
+    titre: Correction
+    texte: <mark>Elle commence en Angleterre fin XVIIIe et se diffuse lentement en Europe pendant tout le XIXe siècle.</mark>

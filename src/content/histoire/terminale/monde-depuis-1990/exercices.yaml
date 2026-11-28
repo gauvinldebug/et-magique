@@ -1,0 +1,40 @@
+exercices:
+- titre: Élargir ou approfondir ?
+  difficulte: 1
+  type: application
+  enonce: |
+    Classer : entrée de la Pologne en 2004, création de l'euro, traité de Lisbonne, entrée de la Croatie en 2013.
+  indice: Nouveaux membres ou compétences ?
+  etapes:
+  - type: calcul
+    titre: Le tri
+    texte: 'Pologne et Croatie : élargissement. Euro et Lisbonne : approfondissement.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux élargissements, deux approfondissements.</mark>
+- titre: Nouvelles conflictualités
+  difficulte: 2
+  type: bac
+  enonce: |
+    Présenter les nouvelles formes de conflictualité depuis 1990.
+  indice: Acteurs, méthodes.
+  etapes:
+  - type: calcul
+    titre: Les formes
+    texte: Guerres civiles, terrorisme international, acteurs non étatiques, cyberattaques, retour de guerres interétatiques (Ukraine).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les conflits se diversifient : moins de guerres classiques entre États, plus de guerres civiles et d''acteurs non étatiques, avant le retour d''une guerre de haute intensité en Ukraine.</mark>'
+- titre: La fin de l'histoire
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Depuis 1991, le monde est pacifié sous l'égide de l'ONU. » Corriger.
+  indice: Rwanda, Irak, Ukraine.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Optimisme démenti.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les conflits se multiplient et l'ONU est souvent impuissante (Rwanda, Srebrenica, Ukraine).</mark>

@@ -1,0 +1,46 @@
+questions:
+- question: Les moines appartiennent au…
+  choix:
+  - clergé régulier
+  - clergé séculier
+  - tiers état
+  - monde laïc
+  bonne: 0
+  explication: Ils suivent une règle.
+  revoir: cours
+- question: La croisée d'ogives caractérise l'art…
+  choix:
+  - gothique
+  - roman
+  - grec
+  - byzantin
+  bonne: 0
+  explication: Permet de monter haut.
+  revoir: cours
+- question: La première croisade est lancée en…
+  choix:
+  - '1095'
+  - '800'
+  - '1453'
+  - '622'
+  bonne: 0
+  explication: Vers Jérusalem.
+  revoir: cours
+- question: Une charte de franchise donne…
+  choix:
+  - des libertés aux habitants d'une ville
+  - une terre à un vassal
+  - un titre de roi
+  - le droit de prier
+  bonne: 0
+  explication: Communes.
+  revoir: cours
+- question: Les foires de Champagne sont…
+  choix:
+  - de grands rendez-vous commerciaux
+  - des fêtes religieuses
+  - des batailles
+  - des universités
+  bonne: 0
+  explication: Entre Italie et Flandre.
+  revoir: cours

@@ -1,0 +1,40 @@
+exercices:
+- titre: Les tournants
+  difficulte: 1
+  type: application
+  enonce: |
+    Citer trois tournants de 1942-1943.
+  indice: Pacifique, Afrique, URSS.
+  etapes:
+  - type: calcul
+    titre: Les batailles
+    texte: Midway, El-Alamein, Stalingrad.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Midway (Pacifique), El-Alamein (Afrique du Nord), Stalingrad (URSS).</mark>
+- titre: Guerre d'anéantissement
+  difficulte: 2
+  type: bac
+  enonce: |
+    Montrer que la Seconde Guerre mondiale est une guerre d'anéantissement.
+  indice: Civils, génocides, armes.
+  etapes:
+  - type: calcul
+    titre: Les éléments
+    texte: Guerre raciale à l'Est, Shoah, bombardements de villes, bombe atomique.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les belligérants visent la destruction de populations entières : génocides, massacres, bombardements stratégiques ; les civils sont la majorité des morts.</mark>'
+- titre: Un effet de la guerre
+  difficulte: 2
+  type: piege
+  enonce: |
+    « La Shoah est une conséquence accidentelle de la guerre. » Corriger.
+  indice: Wannsee.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Négation de l'intention.
+  - type: conc
+    titre: Correction
+    texte: <mark>C'est un projet idéologique, décidé et organisé par l'État nazi ; la guerre en a fourni le cadre.</mark>

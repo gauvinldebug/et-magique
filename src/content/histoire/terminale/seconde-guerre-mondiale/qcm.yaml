@@ -1,0 +1,46 @@
+questions:
+- question: La conférence de Wannsee a lieu en…
+  choix:
+  - janvier 1942
+  - juin 1941
+  - '1945'
+  - '1939'
+  bonne: 0
+  explication: Solution finale.
+  revoir: cours
+- question: Pearl Harbor est attaqué en…
+  choix:
+  - décembre 1941
+  - juin 1944
+  - septembre 1939
+  - août 1945
+  bonne: 0
+  explication: Entrée en guerre des États-Unis.
+  revoir: cours
+- question: Le crime contre l'humanité est défini…
+  choix:
+  - au procès de Nuremberg
+  - à Wannsee
+  - à Munich
+  - à Yalta
+  bonne: 0
+  explication: 1945-1946.
+  revoir: cours
+- question: L'ONU est créée en…
+  choix:
+  - '1945'
+  - '1919'
+  - '1948'
+  - '1939'
+  bonne: 0
+  explication: Charte de San Francisco.
+  revoir: cours
+- question: Le nombre total de morts de la guerre est d'environ…
+  choix:
+  - 60 millions
+  - 10 millions
+  - 600 000
+  - 200 millions
+  bonne: 0
+  explication: Majorité de civils.
+  revoir: cours

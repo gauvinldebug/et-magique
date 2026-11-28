@@ -1,0 +1,46 @@
+questions:
+- question: Environ quelle part des marchandises voyage par mer ?
+  choix:
+  - 90 %
+  - 10 %
+  - 50 %
+  - 25 %
+  bonne: 0
+  explication: Porte-conteneurs.
+  revoir: cours
+- question: Une firme transnationale…
+  choix:
+  - produit et vend dans de nombreux pays
+  - ne travaille que dans sa ville
+  - est une ONG
+  - est un État
+  bonne: 0
+  explication: Apple, Toyota…
+  revoir: cours
+- question: Le premier port mondial par le trafic est…
+  choix:
+  - Shanghai
+  - Marseille
+  - New York
+  - Le Havre
+  bonne: 0
+  explication: Chine.
+  revoir: cours
+- question: 'Un détroit stratégique :'
+  choix:
+  - Malacca
+  - le Rhône
+  - le lac Léman
+  - la Seine
+  bonne: 0
+  explication: Entre océan Indien et Pacifique.
+  revoir: cours
+- question: Les trois grands pôles de la mondialisation sont…
+  choix:
+  - Amérique du Nord, Europe, Asie de l'Est
+  - Afrique, Amérique du Sud, Océanie
+  - Sahara, Sibérie, Antarctique
+  - Inde, Brésil, Nigeria
+  bonne: 0
+  explication: La Triade élargie.
+  revoir: cours

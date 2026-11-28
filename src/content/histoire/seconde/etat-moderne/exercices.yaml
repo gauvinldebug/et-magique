@@ -1,0 +1,40 @@
+exercices:
+- titre: Lire le Bill of Rights
+  difficulte: 1
+  type: application
+  enonce: |
+    « Lever de l'argent pour la Couronne sans le consentement du Parlement est illégal. » Que montre cet article ?
+  indice: Qui contrôle l'impôt ?
+  etapes:
+  - type: calcul
+    titre: Le sens
+    texte: Le roi ne peut plus lever d'impôts seul.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le Parlement limite le pouvoir royal : c''est le principe de la monarchie parlementaire.</mark>'
+- titre: Comparer deux modèles
+  difficulte: 2
+  type: methode
+  enonce: |
+    Comparer le pouvoir de Louis XIV et celui du roi d'Angleterre après 1689.
+  indice: Impôts, lois, armée.
+  etapes:
+  - type: calcul
+    titre: La comparaison
+    texte: Louis XIV décide seul ; le roi anglais doit obtenir l'accord du Parlement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>En France, un pouvoir absolu qui ne rend compte qu'à Dieu ; en Angleterre, un pouvoir partagé avec le Parlement.</mark>
+- titre: Une démocratie anglaise
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Après 1689, l'Angleterre devient une démocratie. » Corriger.
+  indice: Qui vote ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Anachronisme.
+  - type: conc
+    titre: Correction
+    texte: '<mark>C''est une monarchie parlementaire : le Parlement est élu par une petite minorité de propriétaires.</mark>'

@@ -1,0 +1,46 @@
+questions:
+- question: L'accroissement naturel est…
+  choix:
+  - naissances − décès
+  - naissances + décès
+  - immigration − émigration
+  - décès − naissances
+  bonne: 0
+  explication: Sans les migrations.
+  revoir: cours
+- question: L'IDH prend en compte…
+  choix:
+  - santé, éducation, revenu
+  - seulement le revenu
+  - la superficie
+  - le nombre d'habitants
+  bonne: 0
+  explication: Indice de développement humain.
+  revoir: cours
+- question: Dans la transition démographique, baisse d'abord…
+  choix:
+  - la mortalité
+  - la natalité
+  - la population
+  - l'espérance de vie
+  bonne: 0
+  explication: Médecine, hygiène.
+  revoir: cours
+- question: 'Un pays à très forte natalité :'
+  choix:
+  - le Niger
+  - le Japon
+  - l'Allemagne
+  - l'Italie
+  bonne: 0
+  explication: Plus de 6 enfants par femme.
+  revoir: cours
+- question: 'Un pays émergent :'
+  choix:
+  - le Brésil
+  - le Tchad
+  - la Norvège
+  - le Niger
+  bonne: 0
+  explication: Forte croissance économique.
+  revoir: cours

@@ -1,0 +1,40 @@
+exercices:
+- titre: Mécanisme de la crise
+  difficulte: 1
+  type: application
+  enonce: |
+    Expliquer comment un krach boursier devient une crise mondiale.
+  indice: Banques, production, capitaux.
+  etapes:
+  - type: calcul
+    titre: L'enchaînement
+    texte: Faillites bancaires, baisse du crédit et de la production, chômage, retrait des capitaux américains d'Europe.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La crise financière devient économique puis sociale, et se diffuse au monde par le rapatriement des capitaux et le protectionnisme.</mark>
+- titre: Comparer des régimes
+  difficulte: 2
+  type: bac
+  enonce: |
+    Comparer l'Allemagne nazie et l'URSS stalinienne.
+  indice: Points communs et différences.
+  etapes:
+  - type: calcul
+    titre: La comparaison
+    texte: 'Communs : parti unique, culte du chef, terreur, propagande. Différences : idéologie raciale contre idéologie de classe, économie privée encadrée contre collectivisation.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Deux totalitarismes aux méthodes proches mais aux idéologies opposées : la race pour les nazis, la lutte des classes pour les communistes.</mark>'
+- titre: Mussolini et la crise
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Mussolini arrive au pouvoir grâce à la crise de 1929. » Corriger.
+  indice: Date de la marche sur Rome.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Chronologie.
+  - type: conc
+    titre: Correction
+    texte: <mark>Mussolini est au pouvoir dès 1922 ; c'est Hitler qui profite de la crise.</mark>

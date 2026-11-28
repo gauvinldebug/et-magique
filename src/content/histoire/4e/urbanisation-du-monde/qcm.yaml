@@ -1,0 +1,46 @@
+questions:
+- question: Une mégapole compte plus de…
+  choix:
+  - 10 millions d'habitants
+  - 1 million
+  - 100 000
+  - 100 millions
+  bonne: 0
+  explication: Critère de taille.
+  revoir: cours
+- question: Le taux d'urbanisation mondial dépasse…
+  choix:
+  - 55 %
+  - 10 %
+  - 90 %
+  - 25 %
+  bonne: 0
+  explication: Plus de la moitié.
+  revoir: cours
+- question: La croissance urbaine la plus rapide se situe en…
+  choix:
+  - Afrique et Asie
+  - Europe
+  - Amérique du Nord
+  - Océanie
+  bonne: 0
+  explication: Exode rural et natalité.
+  revoir: cours
+- question: La périurbanisation, c'est…
+  choix:
+  - l'extension de la ville sur les campagnes proches
+  - la destruction des villes
+  - le retour à la campagne
+  - la construction de tours au centre
+  bonne: 0
+  explication: Étalement urbain.
+  revoir: cours
+- question: 'Un exemple de ville durable :'
+  choix:
+  - développer le tramway et les écoquartiers
+  - multiplier les autoroutes urbaines
+  - étaler la ville
+  - supprimer les transports en commun
+  bonne: 0
+  explication: Réduire la voiture.
+  revoir: cours

@@ -1,0 +1,40 @@
+exercices:
+- titre: Reconstituer le circuit
+  difficulte: 1
+  type: application
+  enonce: |
+    Remettre dans l'ordre : vente des esclaves aux Antilles, achat de captifs en Afrique, retour avec du sucre, départ de Nantes.
+  indice: Le circuit part d'Europe.
+  etapes:
+  - type: calcul
+    titre: L'ordre
+    texte: Départ de Nantes, achat de captifs, vente aux Antilles, retour avec du sucre.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Europe, Afrique, Amériques, Europe.</mark>
+- titre: Expliquer la richesse de Bordeaux
+  difficulte: 2
+  type: methode
+  enonce: |
+    Comment Bordeaux s'enrichit-elle au XVIIIe siècle ?
+  indice: Commerce colonial.
+  etapes:
+  - type: calcul
+    titre: Les sources
+    texte: Commerce des produits coloniaux, traite, armement de navires.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Grâce au commerce colonial et à la traite : la richesse repose sur le travail des esclaves.</mark>'
+- titre: Une seule date
+  difficulte: 2
+  type: piege
+  enonce: |
+    « La France a aboli l'esclavage en 1794 une fois pour toutes. » Corriger.
+  indice: Que fait Napoléon ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Oubli du rétablissement.
+  - type: conc
+    titre: Correction
+    texte: <mark>Aboli en 1794, rétabli par Bonaparte en 1802, aboli définitivement en 1848.</mark>

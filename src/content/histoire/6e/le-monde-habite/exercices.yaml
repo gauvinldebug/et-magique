@@ -1,0 +1,40 @@
+exercices:
+- titre: Localiser un foyer
+  difficulte: 1
+  type: application
+  enonce: |
+    Citer les trois grands foyers de peuplement.
+  indice: Deux en Asie, un en Europe.
+  etapes:
+  - type: calcul
+    titre: Le repérage
+    texte: Asie de l'Est, Asie du Sud, Europe.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chine et Asie de l'Est, Inde et Asie du Sud, Europe.</mark>
+- titre: Expliquer un vide
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi le Sahara est-il très peu peuplé ?
+  indice: Le facteur le plus important.
+  etapes:
+  - type: calcul
+    titre: La contrainte
+    texte: Très peu d'eau, chaleur extrême.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La sécheresse empêche l''agriculture : on vit surtout dans les oasis.</mark>'
+- titre: Tout est naturel
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Les régions peuplées sont simplement celles où il fait beau. » Nuancer.
+  indice: Pense aux vallées agricoles anciennes et aux villes.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Explication seulement naturelle.
+  - type: conc
+    titre: Correction
+    texte: <mark>L'histoire (agriculture ancienne) et l'économie (villes, emplois) expliquent aussi le peuplement.</mark>

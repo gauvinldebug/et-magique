@@ -1,0 +1,40 @@
+exercices:
+- titre: Suivre un produit
+  difficulte: 1
+  type: application
+  enonce: |
+    Un jean : coton d'Inde, tissage au Bangladesh, vente en France, marque américaine. Que montre ce trajet ?
+  indice: Plusieurs pays pour un seul produit.
+  etapes:
+  - type: calcul
+    titre: Les étapes
+    texte: Matière première, fabrication, vente, conception dans des pays différents.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La mondialisation de la production : chaque étape est placée là où elle coûte le moins ou rapporte le plus.</mark>'
+- titre: Expliquer un passage stratégique
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi le blocage du canal de Suez en 2021 a-t-il perturbé le commerce mondial ?
+  indice: Route Asie-Europe.
+  etapes:
+  - type: calcul
+    titre: Le rôle
+    texte: Suez est le raccourci maritime entre l'Asie et l'Europe.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Des centaines de navires ont été bloqués : un seul point de passage peut freiner toute la toile.</mark>'
+- titre: Le monde uniforme
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Avec la mondialisation, tous les pays profitent également des échanges. » Nuancer.
+  indice: Pôles et marges.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Vision trop optimiste.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les pôles concentrent les richesses ; certaines régions restent en marge, et des inégalités apparaissent même dans les pays riches.</mark>

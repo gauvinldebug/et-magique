@@ -1,0 +1,46 @@
+questions:
+- question: La machine à vapeur est améliorée par…
+  choix:
+  - James Watt
+  - Karl Marx
+  - Napoléon
+  - Gutenberg
+  bonne: 0
+  explication: '1769.'
+  revoir: cours
+- question: La principale source d'énergie au XIXe est…
+  choix:
+  - le charbon
+  - le pétrole
+  - le nucléaire
+  - le solaire
+  bonne: 0
+  explication: Première révolution industrielle.
+  revoir: cours
+- question: La révolution industrielle commence en…
+  choix:
+  - Angleterre
+  - France
+  - Allemagne
+  - Russie
+  bonne: 0
+  explication: Fin XVIIIe.
+  revoir: cours
+- question: Les syndicats sont autorisés en France en…
+  choix:
+  - '1884'
+  - '1789'
+  - '1848'
+  - '1936'
+  bonne: 0
+  explication: Loi Waldeck-Rousseau.
+  revoir: cours
+- question: Le Manifeste du parti communiste est écrit par…
+  choix:
+  - Marx (et Engels)
+  - Watt
+  - Zola
+  - Hugo
+  bonne: 0
+  explication: '1848.'
+  revoir: cours

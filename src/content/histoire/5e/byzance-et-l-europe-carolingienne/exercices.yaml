@@ -1,0 +1,40 @@
+exercices:
+- titre: Dater et associer
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : 800, 1054, 1453.
+  indice: Couronnement, schisme, prise d'une ville.
+  etapes:
+  - type: calcul
+    titre: Les associations
+    texte: 800 Charlemagne empereur ; 1054 schisme ; 1453 prise de Constantinople.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>800 : Charlemagne ; 1054 : schisme ; 1453 : fin de l''Empire byzantin.</mark>'
+- titre: Expliquer le couronnement
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi est-il important que Charlemagne soit couronné par le pape ?
+  indice: Qui donne la légitimité ?
+  etapes:
+  - type: calcul
+    titre: Le sens
+    texte: Le pape affirme que le pouvoir de l'empereur vient de Dieu.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le couronnement donne une légitimité religieuse à Charlemagne et lie l'empire à l'Église de Rome.</mark>
+- titre: La fin de Rome
+  difficulte: 2
+  type: piege
+  enonce: |
+    « En 476, l'Empire romain disparaît complètement. » Corriger.
+  indice: Et l'Orient ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Seul l'Occident tombe.
+  - type: conc
+    titre: Correction
+    texte: <mark>L'Empire romain d'Orient (byzantin) continue jusqu'en 1453.</mark>

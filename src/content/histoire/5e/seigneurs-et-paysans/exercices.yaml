@@ -1,0 +1,40 @@
+exercices:
+- titre: Vassal ou serf ?
+  difficulte: 1
+  type: application
+  enonce: |
+    Un chevalier s'agenouille devant un comte, place ses mains dans les siennes et jure fidélité. Qui est-il ?
+  indice: Hommage.
+  etapes:
+  - type: calcul
+    titre: L'indice
+    texte: Cérémonie de l'hommage entre nobles.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est un vassal ; le comte est son seigneur.</mark>
+- titre: Expliquer les obligations
+  difficulte: 2
+  type: methode
+  enonce: |
+    Quelles obligations un paysan a-t-il envers son seigneur ?
+  indice: Travail et taxes.
+  etapes:
+  - type: calcul
+    titre: La liste
+    texte: Corvées, redevances en argent ou en nature, banalités.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il travaille gratuitement sur la réserve, paie des redevances et des taxes pour le moulin ou le four.</mark>
+- titre: Le vassal paysan
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Le vassal est un paysan qui cultive la terre du seigneur. » Corriger.
+  indice: Qui reçoit un fief ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion avec le serf ou le tenancier.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le vassal est un noble qui reçoit un fief en échange de sa fidélité et de son aide militaire.</mark>

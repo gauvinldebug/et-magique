@@ -1,0 +1,46 @@
+questions:
+- question: Une aire d'attraction comprend…
+  choix:
+  - un pôle et une couronne
+  - seulement la ville-centre
+  - seulement des campagnes
+  - une région entière
+  bonne: 0
+  explication: INSEE.
+  revoir: cours
+- question: Les mobilités pendulaires sont…
+  choix:
+  - des trajets quotidiens domicile-travail
+  - des migrations internationales
+  - des déménagements
+  - des voyages touristiques
+  bonne: 0
+  explication: Aller-retour.
+  revoir: cours
+- question: La seule ville mondiale française est…
+  choix:
+  - Paris
+  - Lyon
+  - Marseille
+  - Lille
+  bonne: 0
+  explication: Fonctions de commandement.
+  revoir: cours
+- question: La périurbanisation est…
+  choix:
+  - l'installation de population loin du centre, dans la couronne
+  - la construction de tours au centre
+  - le retour au centre-ville
+  - l'abandon des villes
+  bonne: 0
+  explication: Maisons individuelles.
+  revoir: cours
+- question: 'Un objectif de la ville durable :'
+  choix:
+  - développer les transports en commun
+  - étaler la ville
+  - multiplier les voies rapides
+  - supprimer les espaces verts
+  bonne: 0
+  explication: Tramways, RER.
+  revoir: cours

@@ -1,0 +1,46 @@
+questions:
+- question: Le coup d'État de Bonaparte a lieu en…
+  choix:
+  - '1799'
+  - '1789'
+  - '1804'
+  - '1815'
+  bonne: 0
+  explication: 18 Brumaire.
+  revoir: cours
+- question: Le Code civil date de…
+  choix:
+  - '1804'
+  - '1789'
+  - '1801'
+  - '1815'
+  bonne: 0
+  explication: Base du droit français.
+  revoir: cours
+- question: Le Concordat est signé avec…
+  choix:
+  - le pape
+  - l'Angleterre
+  - la Russie
+  - l'Autriche
+  bonne: 0
+  explication: '1801.'
+  revoir: cours
+- question: Napoléon est définitivement battu à…
+  choix:
+  - Waterloo
+  - Austerlitz
+  - Valmy
+  - Iéna
+  bonne: 0
+  explication: '1815.'
+  revoir: cours
+- question: Les préfets…
+  choix:
+  - représentent l'État dans chaque département
+  - sont des généraux
+  - sont élus par le peuple
+  - dirigent l'Église
+  bonne: 0
+  explication: Créés en 1800.
+  revoir: cours

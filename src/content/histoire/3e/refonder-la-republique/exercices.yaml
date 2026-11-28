@@ -1,0 +1,40 @@
+exercices:
+- titre: Associer réforme et date
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : Sécurité sociale, droit de vote des femmes, Constitution de la IVe République.
+  indice: 1944, 1945, 1946.
+  etapes:
+  - type: calcul
+    titre: Les dates
+    texte: Vote des femmes 1944, Sécurité sociale 1945, IVe République 1946.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>1944 : droit de vote des femmes ; 1945 : Sécurité sociale ; 1946 : IVe République.</mark>'
+- titre: Expliquer une refondation
+  difficulte: 2
+  type: brevet
+  enonce: |
+    Montrer que la République est refondée et enrichie entre 1944 et 1947.
+  indice: Rétablir et ajouter.
+  etapes:
+  - type: calcul
+    titre: Les éléments
+    texte: Libertés rétablies, droit de vote des femmes, Sécurité sociale, nationalisations, nouvelle Constitution.
+  - type: conc
+    titre: Réponse
+    texte: <mark>On rétablit la démocratie et on y ajoute des droits politiques (vote des femmes) et sociaux (Sécurité sociale), inspirés du programme du CNR.</mark>
+- titre: Une date de trop
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Les femmes obtiennent le droit de vote en 1945. » Préciser.
+  indice: Ordonnance et premier scrutin.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion entre obtention et exercice.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le droit est accordé en avril 1944 ; elles votent pour la première fois en avril 1945.</mark>

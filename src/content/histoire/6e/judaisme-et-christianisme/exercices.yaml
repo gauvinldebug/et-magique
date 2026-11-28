@@ -1,0 +1,40 @@
+exercices:
+- titre: Définir le monothéisme
+  difficulte: 1
+  type: application
+  enonce: |
+    Les Grecs prient Zeus, Athéna, Apollon. Les Hébreux prient un seul dieu. Comment nomme-t-on ces deux croyances ?
+  indice: Mono = un, poly = plusieurs.
+  etapes:
+  - type: calcul
+    titre: Les Grecs
+    texte: 'Plusieurs dieux : polythéisme.'
+  - type: conc
+    titre: Les Hébreux
+    texte: '<mark>Un seul dieu : monothéisme.</mark>'
+- titre: Expliquer les persécutions
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi certains empereurs persécutent-ils les chrétiens ?
+  indice: Que refusent les chrétiens ?
+  etapes:
+  - type: calcul
+    titre: La cause
+    texte: Ils refusent d'honorer l'empereur comme un dieu.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ce refus est vu comme une menace pour l'unité de l'Empire, d'où les persécutions.</mark>
+- titre: Constantin ou Théodose ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Constantin fait du christianisme la religion obligatoire en 313. » Corriger.
+  indice: Autoriser ou imposer ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: En 313, Constantin autorise seulement.
+  - type: conc
+    titre: Correction
+    texte: <mark>C'est Théodose, en 392, qui en fait la seule religion autorisée.</mark>

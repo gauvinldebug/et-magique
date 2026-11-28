@@ -1,0 +1,46 @@
+questions:
+- question: La guerre commence le…
+  choix:
+  - 1er septembre 1939
+  - 6 juin 1944
+  - 28 juin 1914
+  - 8 mai 1945
+  bonne: 0
+  explication: Invasion de la Pologne.
+  revoir: cours
+- question: La bataille de Stalingrad est…
+  choix:
+  - un tournant de la guerre
+  - le début de la guerre
+  - un débarquement
+  - une conférence
+  bonne: 0
+  explication: Défaite allemande.
+  revoir: cours
+- question: Auschwitz-Birkenau est…
+  choix:
+  - un centre d'extermination
+  - un ghetto
+  - une ville française
+  - un camp de prisonniers alliés
+  bonne: 0
+  explication: Chambres à gaz.
+  revoir: cours
+- question: Environ combien de Juifs sont assassinés pendant la Shoah ?
+  choix:
+  - 6 millions
+  - 600 000
+  - 60 millions
+  - 1 million
+  bonne: 0
+  explication: Génocide.
+  revoir: cours
+- question: Le Débarquement en Normandie a lieu le…
+  choix:
+  - 6 juin 1944
+  - 8 mai 1945
+  - 18 juin 1940
+  - 11 novembre 1918
+  bonne: 0
+  explication: Opération Overlord.
+  revoir: cours

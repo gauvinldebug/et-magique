@@ -1,0 +1,40 @@
+exercices:
+- titre: Les ordres
+  difficulte: 1
+  type: application
+  enonce: |
+    Un riche armateur nantais appartient à quel ordre ?
+  indice: Il n'est ni prêtre ni noble.
+  etapes:
+  - type: calcul
+    titre: Le classement
+    texte: Il ne fait partie ni du clergé ni de la noblesse.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Au tiers état, dans sa composante bourgeoise.</mark>
+- titre: Les Lumières et l'esclavage
+  difficulte: 2
+  type: methode
+  enonce: |
+    Montrer que les Lumières ont une position ambiguë sur l'esclavage.
+  indice: Dénonciations et silences.
+  etapes:
+  - type: calcul
+    titre: Les positions
+    texte: Montesquieu ironise, Condorcet et l'Encyclopédie dénoncent ; d'autres profitent du commerce.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'esclavage est dénoncé par certains philosophes, mais toléré ou ignoré par d'autres, et la traite atteint son maximum au XVIIIe siècle.</mark>
+- titre: Tous abolitionnistes
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Tous les philosophes des Lumières voulaient abolir l'esclavage. » Nuancer.
+  indice: Voltaire investit-il dans le commerce colonial ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Généralisation.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les positions varient ; la critique existe mais reste minoritaire, et l'abolition n'arrive qu'en 1794 puis 1848.</mark>

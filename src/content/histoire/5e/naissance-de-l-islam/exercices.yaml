@@ -1,0 +1,40 @@
+exercices:
+- titre: Définir l'hégire
+  difficulte: 1
+  type: application
+  enonce: |
+    Que se passe-t-il en 622 ?
+  indice: Un départ.
+  etapes:
+  - type: calcul
+    titre: L'événement
+    texte: Mahomet quitte La Mecque pour Médine.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est l'hégire, l'an 1 du calendrier musulman.</mark>
+- titre: Expliquer la richesse de Bagdad
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi Bagdad devient-elle une grande capitale du savoir ?
+  indice: Commerce et traductions.
+  etapes:
+  - type: calcul
+    titre: Les facteurs
+    texte: Carrefour commercial, califes mécènes, traduction des savants grecs et perses.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Bagdad concentre richesses et savants : on y traduit et développe les connaissances anciennes.</mark>'
+- titre: Arabe ou musulman ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Tous les musulmans sont arabes. » Corriger.
+  indice: Pense à la Turquie ou à l'Indonésie.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion entre langue et religion.
+  - type: conc
+    titre: Correction
+    texte: <mark>Musulman désigne une religion pratiquée par des peuples très variés ; arabe désigne une langue et une culture.</mark>

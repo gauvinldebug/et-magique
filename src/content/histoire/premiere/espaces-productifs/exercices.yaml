@@ -1,0 +1,40 @@
+exercices:
+- titre: Définir une délocalisation
+  difficulte: 1
+  type: application
+  enonce: |
+    Une entreprise ferme une usine en France et ouvre la même en Roumanie. Quel phénomène ?
+  indice: Transfert.
+  etapes:
+  - type: calcul
+    titre: Le mécanisme
+    texte: Production transférée pour réduire les coûts.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une délocalisation.</mark>
+- titre: Expliquer un cluster
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi la Silicon Valley attire-t-elle les entreprises du numérique ?
+  indice: Recherche, capitaux, réseaux.
+  etapes:
+  - type: calcul
+    titre: Les atouts
+    texte: Universités (Stanford), capital-risque, ingénieurs, réseau d'entreprises.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La concentration d'universités, d'investisseurs et d'entreprises crée un milieu innovant qui attire de nouvelles entreprises.</mark>
+- titre: Tout est délocalisé
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Si la France a perdu des emplois industriels, c'est uniquement à cause des délocalisations. » Nuancer.
+  indice: Robots, services.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Cause unique.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les gains de productivité et l'externalisation vers les services expliquent aussi une grande partie de la baisse.</mark>

@@ -1,0 +1,40 @@
+exercices:
+- titre: Identifier un espace
+  difficulte: 1
+  type: application
+  enonce: |
+    Une vaste plaine aux immenses champs de blé, cultivés par de grosses machines. Quel espace productif ?
+  indice: La Beauce.
+  etapes:
+  - type: calcul
+    titre: Les indices
+    texte: Céréales, mécanisation, grandes exploitations.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un espace agricole productiviste, comme la Beauce.</mark>
+- titre: Expliquer la réussite de Toulouse
+  difficulte: 2
+  type: brevet
+  enonce: |
+    Pourquoi Toulouse est-elle un grand espace industriel ?
+  indice: Airbus, recherche, universités.
+  etapes:
+  - type: calcul
+    titre: Les atouts
+    texte: Siège d'Airbus, sous-traitants, universités et laboratoires, main-d'œuvre qualifiée.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Toulouse est une technopole : l''aéronautique y profite de la recherche et d''emplois qualifiés, et elle est reliée au monde entier.</mark>'
+- titre: La fin de l'industrie
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Il n'y a plus d'industrie en France. » Nuancer.
+  indice: Aéronautique, luxe.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Généralisation.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les industries anciennes ont décliné, mais des industries de pointe se développent ; l'industrie se transforme et se déplace.</mark>

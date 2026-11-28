@@ -1,0 +1,46 @@
+questions:
+- question: La densité de population se calcule…
+  choix:
+  - habitants ÷ superficie
+  - superficie ÷ habitants
+  - habitants × superficie
+  - habitants + superficie
+  bonne: 0
+  explication: En habitants par km².
+  revoir: cours
+- question: 'Un exemple d''espace de faible densité :'
+  choix:
+  - une région de montagne
+  - le centre de Paris
+  - Tokyo
+  - un quartier d'affaires
+  bonne: 0
+  explication: Peu d'habitants au km².
+  revoir: cours
+- question: Une contrainte humaine est…
+  choix:
+  - l'éloignement des services
+  - le relief
+  - le froid
+  - la sécheresse
+  bonne: 0
+  explication: Médecin, école loin.
+  revoir: cours
+- question: Une oasis est…
+  choix:
+  - un lieu avec de l'eau et de la végétation dans le désert
+  - une montagne
+  - une ville côtière
+  - un glacier
+  bonne: 0
+  explication: On peut y cultiver.
+  revoir: cours
+- question: 'Une ressource des espaces de faible densité :'
+  choix:
+  - le tourisme
+  - les embouteillages
+  - les gratte-ciel
+  - le métro
+  bonne: 0
+  explication: Ski, randonnée.
+  revoir: cours

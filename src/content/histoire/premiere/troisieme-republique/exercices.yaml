@@ -1,0 +1,40 @@
+exercices:
+- titre: Les libertés
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer chaque liberté à sa date : presse, syndicats, associations.
+  indice: 1881, 1884, 1901.
+  etapes:
+  - type: calcul
+    titre: Les dates
+    texte: Presse 1881, syndicats 1884, associations 1901.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1881 presse, 1884 syndicats, 1901 associations.</mark>
+- titre: L'affaire Dreyfus
+  difficulte: 2
+  type: methode
+  enonce: |
+    Montrer que l'affaire Dreyfus renforce finalement la République.
+  indice: Issue de l'affaire.
+  etapes:
+  - type: calcul
+    titre: Les effets
+    texte: Mobilisation pour la vérité, réhabilitation de Dreyfus, victoire des républicains.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'affaire divise le pays, mais la réhabilitation de Dreyfus et la victoire des dreyfusards affirment les valeurs républicaines de justice et de droits.</mark>
+- titre: République dès 1870
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Dès 1870, les républicains dirigent la France. » Corriger.
+  indice: L'Assemblée de 1871.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Chronologie trop rapide.
+  - type: conc
+    titre: Correction
+    texte: <mark>L'Assemblée de 1871 est monarchiste ; les républicains ne contrôlent les institutions qu'en 1879.</mark>

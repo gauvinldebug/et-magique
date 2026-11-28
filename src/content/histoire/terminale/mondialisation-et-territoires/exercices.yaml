@@ -1,0 +1,40 @@
+exercices:
+- titre: Centre ou marge ?
+  difficulte: 1
+  type: application
+  enonce: |
+    Classer : Singapour, le Sahel, Shenzhen.
+  indice: Intégration aux flux.
+  etapes:
+  - type: calcul
+    titre: Le tri
+    texte: 'Singapour : centre ; Shenzhen : périphérie intégrée devenue centre ; Sahel : marge.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Singapour est un centre, Shenzhen une périphérie très intégrée, le Sahel une marge.</mark>
+- titre: Mondialisation et tensions
+  difficulte: 2
+  type: bac
+  enonce: |
+    Montrer que la mondialisation s'accompagne de tensions.
+  indice: Commerce, États.
+  etapes:
+  - type: calcul
+    titre: Les tensions
+    texte: Guerre commerciale sino-américaine, sanctions contre la Russie, relocalisations, contestation sociale.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les États défendent leurs intérêts par le protectionnisme et les sanctions, et les perdants de la mondialisation contestent ses effets.</mark>
+- titre: Un monde sans frontières
+  difficulte: 2
+  type: piege
+  enonce: |
+    « La mondialisation fait disparaître les frontières. » Nuancer.
+  indice: Douanes, murs.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Vision simpliste.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les flux augmentent, mais les frontières se renforcent parfois (murs, contrôles, droits de douane).</mark>

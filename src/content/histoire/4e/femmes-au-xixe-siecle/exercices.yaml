@@ -1,0 +1,40 @@
+exercices:
+- titre: Lire le Code civil
+  difficulte: 1
+  type: application
+  enonce: |
+    « La femme doit obéissance à son mari. » Que montre cet article ?
+  indice: Égalité ou hiérarchie ?
+  etapes:
+  - type: calcul
+    titre: Le sens
+    texte: Le mari a autorité sur l'épouse.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'infériorité juridique de la femme mariée, placée sous l'autorité du mari.</mark>
+- titre: Montrer une inégalité au travail
+  difficulte: 2
+  type: methode
+  enonce: |
+    Une ouvrière du textile gagne 1 franc par jour, un ouvrier 2 francs. Que montrer ?
+  indice: Comparer.
+  etapes:
+  - type: calcul
+    titre: La comparaison
+    texte: Pour un travail comparable, elle gagne moitié moins.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les femmes travaillent mais subissent une forte inégalité de salaire.</mark>
+- titre: La femme au foyer
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Au XIXe siècle, les femmes restaient à la maison. » Nuancer.
+  indice: Paysannes, ouvrières.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Généraliser le modèle bourgeois.
+  - type: conc
+    titre: Correction
+    texte: <mark>Ce modèle concerne surtout la bourgeoisie ; la majorité des femmes travaille dans les champs, les usines ou comme domestiques.</mark>

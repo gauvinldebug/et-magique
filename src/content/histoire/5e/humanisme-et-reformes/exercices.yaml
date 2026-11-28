@@ -1,0 +1,40 @@
+exercices:
+- titre: Rôle de l'imprimerie
+  difficulte: 1
+  type: application
+  enonce: |
+    Pourquoi l'imprimerie aide-t-elle la Réforme de Luther ?
+  indice: Combien d'exemplaires ?
+  etapes:
+  - type: calcul
+    titre: Le mécanisme
+    texte: Ses textes et la Bible traduite sont imprimés en grand nombre.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les idées de Luther se diffusent très vite dans toute l'Europe.</mark>
+- titre: Comparer deux confessions
+  difficulte: 2
+  type: methode
+  enonce: |
+    Donner deux différences entre catholiques et protestants.
+  indice: Autorité et salut.
+  etapes:
+  - type: calcul
+    titre: Les différences
+    texte: Autorité du pape contestée ; salut par la foi seule.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les protestants rejettent l'autorité du pape et pensent que seule la foi sauve, la Bible étant la seule référence.</mark>
+- titre: Les non-chrétiens
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Les protestants ont abandonné le christianisme. » Corriger.
+  indice: En quoi croient-ils ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion entre chrétien et catholique.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les protestants sont chrétiens ; ils contestent seulement l'Église catholique et le pape.</mark>
