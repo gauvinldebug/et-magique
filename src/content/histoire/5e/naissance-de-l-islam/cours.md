@@ -14,46 +14,63 @@ pdf:
 suivant: seigneurs-et-paysans
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Au début du VIIe siècle, l'Arabie est peuplée de tribus. Un siècle plus tard, un immense empire s'étend de l'Espagne à l'Inde. Que s'est-il passé ?
+Au VIIe siècle, en Arabie, naît une nouvelle religion : l'islam. En un siècle, ses fidèles construisent un immense empire, de l'Espagne à l'Asie centrale. Ce chapitre explique les débuts de l'islam, ses croyances, comment l'empire des califes se forme et pourquoi ses grandes villes deviennent des centres de savoir.
 
-## L'idée : la rivière qui grossit
+## L'idée : une petite source qui devient un fleuve
 
-Une source jaillit dans le désert. Elle devient ruisseau, puis rivière, et grossit en recevant des affluents de chaque région traversée. L'islam naît en Arabie, puis s'enrichit des savoirs perses, grecs, indiens au fil de son expansion.
-
-## La naissance de l'islam
+L'islam part d'une **petite source** : un homme, Mahomet, et quelques fidèles à La Mecque. En un siècle, il devient un **fleuve** qui traverse trois continents, grâce aux conquêtes et aux échanges.
 
 <div class="encadre">
 
-- **Mahomet** (Muhammad), marchand de **La Mecque**, dit recevoir la révélation de Dieu (Allah) vers **610**.
-- En **622**, il part pour Médine : c'est l'**hégire**, début du calendrier musulman.
-- Il meurt en 632 ; l'Arabie est alors unifiée.
-- Les révélations sont réunies dans le **Coran**.
+**Islam** : religion monothéiste (un seul Dieu, Allah en arabe) fondée par le prophète **Mahomet**.
+**Musulman** : fidèle de l'islam.
+**Coran** : livre sacré de l'islam, qui rassemble selon les musulmans les paroles de Dieu révélées à Mahomet.
+**Calife** : successeur de Mahomet, chef politique et religieux des musulmans.
 
 </div>
 
-## Les cinq piliers
-
-Profession de foi, prière (cinq fois par jour), aumône, jeûne du ramadan, pèlerinage à La Mecque.
-
-## L'empire des califes
-
-- Les **califes** (successeurs du Prophète) dirigent à la fois la religion et la politique.
-- Conquêtes rapides : Proche-Orient, Perse, Afrique du Nord, Espagne (711).
-- Divisions : sunnites et chiites.
-- Les **Abbassides** fondent **Bagdad** en 762, grande capitale.
-
-## Une civilisation brillante
+## Mahomet et les débuts de l'islam
 
 <div class="etape o">
 
-Commerce entre trois continents, traduction des savants grecs (Maison de la sagesse à Bagdad), progrès en mathématiques (l'algèbre, les chiffres dits « arabes » venus d'Inde), médecine, astronomie. Les juifs et les chrétiens, « gens du Livre », sont tolérés en échange d'un impôt.
+- Vers **570**, Mahomet naît à **La Mecque**, ville commerçante d'Arabie où l'on adore plusieurs dieux.
+- Vers **610**, il dit recevoir des révélations de Dieu par l'intermédiaire de l'ange Gabriel.
+- Mal accueilli à La Mecque, il part en **622** pour Médine avec ses fidèles. C'est l'**Hégire**, qui marque le début du calendrier musulman.
+- En **630**, il revient à La Mecque, qui devient la ville sainte de l'islam.
+- Il meurt en **632**.
 
 </div>
 
+## Les croyances et les pratiques
+
+L'islam reconnaît les prophètes de la Bible (Abraham, Moïse, Jésus) et se présente comme la dernière révélation. Les musulmans doivent respecter **cinq piliers** :
+
+- la **profession de foi** (« Il n'y a de dieu que Dieu et Mahomet est son prophète ») ;
+- la **prière**, cinq fois par jour, tourné vers La Mecque ;
+- l'**aumône** aux pauvres ;
+- le **jeûne** du mois de **ramadan** ;
+- le **pèlerinage** à La Mecque au moins une fois dans sa vie, si on le peut.
+
+## L'empire des califes
+
+Après la mort de Mahomet, les califes mènent des conquêtes rapides : Syrie, Égypte, Perse, Afrique du Nord, puis l'Espagne en 711. Les chrétiens et les juifs peuvent garder leur religion en payant un impôt spécial : ce sont les **dhimmis** (« protégés »).
+
+Des désaccords sur la succession de Mahomet divisent les musulmans entre **sunnites** (majoritaires) et **chiites**.
+
+## Des villes de savoir
+
+- **Damas**, puis **Bagdad**, fondée en 762, sont les capitales des califes. Bagdad devient l'une des plus grandes villes du monde.
+- À Bagdad, des savants traduisent en arabe les livres grecs, perses et indiens. Le mathématicien **Al-Khwarizmi** y travaille ; de son nom vient le mot « algorithme ».
+- **Cordoue**, en Espagne, a une immense bibliothèque et une grande mosquée.
+
+**Document : la salle de prière de la Grande Mosquée de Cordoue (VIIIe-Xe siècle).** Des centaines de colonnes soutiennent des arcs à deux étages, rayés de pierre blanche et de brique rouge, qui forment une véritable forêt de pierre.
+
+**Ce que montre ce document** : la mosquée est immense, ce qui montre la richesse et la puissance des califes de Cordoue. Les colonnes viennent en partie de bâtiments romains plus anciens : la civilisation musulmane réutilise l'héritage de l'Antiquité.
+
 ## Les pièges
 
-- Arabe = langue et culture ; musulman = religion.
-- Les chiffres « arabes » viennent d'Inde et ont été transmis par les Arabes.
-- L'hégire n'est pas la naissance de Mahomet, c'est son départ pour Médine.
+- **Musulman** désigne le fidèle ; **islam** désigne la religion. **Arabe** est une langue et un peuple : tous les musulmans ne sont pas arabes.
+- L'Hégire (622) n'est pas la naissance de Mahomet : c'est son départ pour Médine.
+- L'islam, le judaïsme et le christianisme sont trois religions **monothéistes**.

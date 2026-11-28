@@ -14,44 +14,64 @@ pdf:
 suivant: ressources-limitees
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-La population mondiale a été multipliée par huit en deux siècles. Pourquoi augmente-t-elle si vite, et pourquoi certains pays se développent-ils plus que d'autres ?
+En 1950, la Terre comptait environ 2,5 milliards d'habitants. En novembre 2022, l'ONU a annoncé que nous étions 8 milliards. Ce chapitre explique pourquoi la population a autant augmenté, pourquoi elle augmente très vite dans certains pays et plus du tout dans d'autres, et quel lien il y a avec le développement.
 
-## L'idée : la baignoire
+## L'idée : une baignoire
 
-Une baignoire se remplit par le robinet (les **naissances**) et se vide par la bonde (les **décès**). Si le robinet coule plus fort que la bonde, l'eau monte : la population augmente. La **transition démographique**, c'est l'histoire de ces deux débits qui changent.
-
-## La croissance démographique
+La population est comme une **baignoire**. Les **naissances** sont le robinet qui la remplit, les **décès** sont l'écoulement qui la vide. Si le robinet coule plus vite que l'eau ne s'écoule, le niveau monte. Pendant longtemps, robinet et écoulement coulaient fort tous les deux ; puis l'écoulement a ralenti grâce aux progrès de la médecine, et la baignoire s'est remplie très vite.
 
 <div class="encadre">
 
-- **Accroissement naturel** = naissances − décès.
-- **Taux de natalité** et **taux de mortalité** (pour 1 000 habitants).
-- **Transition démographique** : d'abord la mortalité baisse (médecine, hygiène) alors que la natalité reste forte, donc la population explose ; puis la natalité baisse à son tour et la croissance ralentit.
+**Croissance démographique** : augmentation de la population.
+**Taux de natalité** : nombre de naissances pour 1 000 habitants en un an.
+**Taux de mortalité** : nombre de décès pour 1 000 habitants en un an.
+**Fécondité** : nombre moyen d'enfants par femme.
+**Développement** : amélioration des conditions de vie de toute la population (santé, éducation, revenus).
 
 </div>
 
-## Des situations différentes
-
-- Pays qui ont fini leur transition : population vieillissante (Japon, Europe).
-- Pays en pleine transition : croissance forte (Inde, mais la natalité y baisse déjà).
-- Pays en début de transition : natalité très forte (Niger, plus de 6 enfants par femme).
-
-## L'inégal développement
+## Pourquoi la population a augmenté
 
 <div class="etape o">
 
-- Le **développement** = amélioration des conditions de vie (santé, éducation, revenus).
-- On le mesure avec l'**IDH** (indice de développement humain) : espérance de vie, scolarisation, revenu. Entre 0 et 1.
-- Pays très développés (Norvège, Japon), pays émergents (Brésil, Chine, Inde), pays les moins avancés (Niger, Tchad).
+- **La mortalité a baissé** grâce aux vaccins, aux antibiotiques, à l'eau potable et à une meilleure alimentation. Les enfants meurent beaucoup moins qu'avant.
+- **La natalité est restée forte** pendant un temps, surtout dans les pays pauvres.
+- **Ensuite, la natalité baisse** quand les filles vont à l'école plus longtemps, quand les femmes travaillent et ont accès à la contraception.
 
 </div>
 
-Il existe aussi des inégalités à l'intérieur d'un même pays.
+Ce passage, d'une forte natalité et forte mortalité à une faible natalité et faible mortalité, s'appelle la **transition démographique**.
+
+## Des situations très différentes
+
+- **En Afrique subsaharienne**, la population est très jeune et augmente vite. Au **Niger**, une femme a en moyenne plus de 6 enfants, et la moitié des habitants a moins de 15 ans.
+- **En Europe et au Japon**, la fécondité est faible (environ 1,2 enfant par femme au Japon). La population **vieillit** et commence à diminuer.
+- **En Inde**, la population a dépassé celle de la Chine en 2023 : plus de 1,4 milliard d'habitants.
+
+**Document : deux pyramides des âges, Niger et Japon.** Une pyramide des âges montre la population d'un pays par âge et par sexe. Celle du Niger a une base très large et un sommet très étroit, comme un triangle. Celle du Japon a une base étroite et un haut large, comme un champignon.
+
+**Ce que montre ce document** : au Niger, il y a beaucoup d'enfants et peu de personnes âgées : la population est jeune et augmente. Au Japon, c'est l'inverse : il y a peu d'enfants et beaucoup de personnes âgées. Les besoins ne sont pas les mêmes : des écoles d'un côté, des maisons de retraite et des soins de l'autre.
+
+## Mesurer le développement
+
+On ne mesure pas le développement seulement avec la richesse. L'ONU utilise l'**IDH** (indice de développement humain), qui va de 0 à 1 et combine :
+
+- **l'espérance de vie** (la santé) ;
+- **la durée des études** (l'éducation) ;
+- **le revenu par habitant** (le niveau de vie).
+
+La Suisse et la Norvège sont en tête avec plus de 0,96. Des pays d'Afrique comme le Tchad ou le Niger sont sous 0,4.
+
+## Les défis
+
+- **Nourrir** une population plus nombreuse, lui donner de l'eau potable et un logement.
+- **Scolariser** tous les enfants et créer des emplois pour les jeunes.
+- **Prendre soin des personnes âgées** dans les pays vieillissants.
 
 ## Les pièges
 
-- Croissance démographique et développement ne sont pas opposés automatiquement.
-- La transition fait d'abord baisser la mortalité, puis la natalité.
-- L'IDH ne mesure pas que la richesse.
+- La population n'augmente pas parce que les gens font plus d'enfants qu'avant : c'est surtout parce qu'on **meurt moins**, et moins jeune.
+- Le développement, ce n'est pas seulement l'argent : c'est aussi la santé et l'éducation.
+- Tous les pays pauvres ne se ressemblent pas : certains, comme le Bangladesh, ont fortement baissé leur fécondité.

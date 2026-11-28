@@ -14,44 +14,59 @@ pdf:
 suivant: eglise-et-villes-au-moyen-age
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Vers l'an mil, les rois sont faibles. Qui protège les populations, et comment la société s'organise-t-elle ?
+Au Moyen Âge, en Occident, presque tout le monde est paysan. Les paysans vivent sur les terres d'un seigneur, qui les protège mais les domine. Ce chapitre explique comment fonctionne la seigneurie, comment vivent les paysans, et comment les campagnes se transforment à partir de l'an mil.
 
-## L'idée : l'immeuble où chaque étage protège l'autre
+## L'idée : la protection contre le travail
 
-Imagine un immeuble : au dernier étage, le roi ; en dessous, les grands seigneurs ; puis les chevaliers ; tout en bas, les paysans qui travaillent pour nourrir tout le monde. Chaque étage promet protection à celui du dessous, qui lui doit services et fidélité.
-
-## Les liens d'homme à homme
+Le système repose sur un **échange inégal**. Le seigneur offre sa **protection** (il a un château et des chevaliers) ; en échange, les paysans lui donnent une partie de leur **travail** et de leurs récoltes. Mais c'est le seigneur qui fixe les règles.
 
 <div class="encadre">
 
-- Un **vassal** prête **hommage** à un **seigneur** (son suzerain) : il jure fidélité.
-- En échange, le seigneur lui donne un **fief** (souvent une terre) et sa protection.
-- Le vassal doit l'aider à la guerre et le conseiller.
+**Seigneur** : noble qui possède des terres et exerce un pouvoir sur les paysans qui y vivent.
+**Seigneurie** : territoire dominé par un seigneur.
+**Corvée** : travail gratuit que les paysans doivent faire pour le seigneur.
+**Serf** : paysan non libre, attaché à la terre de son seigneur.
 
 </div>
 
 ## La seigneurie
 
-- Le seigneur vit dans un **château fort** (d'abord en bois sur une motte, puis en pierre).
-- Il possède des terres : la **réserve** (exploitée pour lui) et les **tenures** (confiées aux paysans).
-- Il exerce un pouvoir sur les paysans : justice, impôts, **corvées** (journées de travail gratuit), **banalités** (taxes pour utiliser le moulin, le four).
+- **Le château** : d'abord en bois sur une butte de terre (la motte castrale), il est construit en pierre à partir du XIe siècle. Il domine le paysage et abrite le seigneur, sa famille et ses chevaliers.
+- **La réserve** : terres que le seigneur garde pour lui et que les paysans cultivent pendant les corvées.
+- **Les tenures** : terres confiées aux paysans, qui doivent en échange payer des redevances.
 
-## Les paysans
+## Les obligations des paysans
 
 <div class="etape o">
 
-L'immense majorité de la population. Certains sont libres (vilains), d'autres sont **serfs**. Entre le XIe et le XIIIe siècle, les paysans **défrichent** des forêts, les techniques progressent (charrue, assolement triennal), la population augmente.
+- Payer le **cens**, une redevance en argent ou en nature (blé, poules, œufs).
+- Faire des **corvées** : labourer, moissonner, réparer le château.
+- Payer les **banalités** pour utiliser le moulin, le four et le pressoir du seigneur.
+- Payer la **dîme** à l'Église, environ un dixième des récoltes.
+- Obéir à la **justice** du seigneur.
 
 </div>
 
-## Les trois ordres
+## La vie au village
 
-Ceux qui prient (clergé), ceux qui combattent (nobles), ceux qui travaillent (paysans).
+Les paysans vivent dans des maisons de bois et de torchis, avec un toit de chaume. Ils cultivent surtout des céréales (blé, seigle, orge) avec des outils simples. Une mauvaise récolte suffit à provoquer une **famine**. Le village s'organise autour de l'**église** et du cimetière, et la vie suit le rythme des saisons et des fêtes religieuses.
+
+**Document : le mois d'octobre des *Très Riches Heures du duc de Berry*, peint par les frères de Limbourg vers 1411-1416.** Au premier plan, un paysan à cheval tire une herse dans un champ, un autre sème des grains à la volée, des oiseaux picorent les semences. À l'arrière-plan, de l'autre côté de la Seine, se dresse le château du Louvre.
+
+**Ce que montre ce document** : les paysans travaillent sous le regard du château, symbole du pouvoir. Cette image a été peinte pour un grand seigneur, le duc de Berry : elle montre une campagne idéale et ordonnée, pas la misère des paysans.
+
+## Les campagnes se transforment (XIe-XIIIe siècle)
+
+- **Les défrichements** : on coupe des forêts pour gagner des terres cultivables, et de nouveaux villages sont fondés.
+- **Les progrès techniques** : la **charrue** à roues et à versoir, le collier d'épaule qui permet d'atteler les chevaux, le **moulin à eau**.
+- **L'assolement triennal** : on divise les terres en trois parties et on alterne les cultures, ce qui laisse moins de terres au repos.
+
+Les récoltes augmentent, la population de l'Occident double environ entre l'an mil et 1300. Peu à peu, beaucoup de paysans obtiennent des seigneurs des **chartes de franchise** qui limitent leurs obligations.
 
 ## Les pièges
 
-- Vassal (noble) et serf (paysan non libre) sont différents.
-- Le fief est donné en échange de la fidélité, pas acheté.
-- Le seigneur protège mais exploite aussi.
+- Tous les paysans ne sont pas des serfs : beaucoup sont libres, mais ils doivent quand même des redevances au seigneur.
+- Le seigneur n'est pas forcément un roi : c'est un noble qui domine un territoire, parfois petit.
+- La **dîme** est payée à l'Église, pas au seigneur.
