@@ -1,0 +1,37 @@
+exercices:
+- titre: Suus ou eius
+  difficulte: 1
+  type: application
+  enonce: 'Complète : *Marcus amicum ... (son propre ami) videt* ; *Marcus amicum ... (l''ami de Paul) videt*.'
+  indice: Le sujet est Marcus.
+  etapes:
+  - type: calcul
+    titre: Réponses
+    texte: Marcus amicum suum videt ; Marcus amicum eius videt.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Suus renvoie au sujet, eius à un autre.</mark>
+- titre: Décliner is
+  difficulte: 2
+  type: application
+  enonce: 'Donne la forme de *is, ea, id* qui convient : *Video (le, masculin)* ; *Do librum (à elle)* ; *Templum (d''eux)*.'
+  indice: Accusatif, datif, génitif pluriel.
+  etapes:
+  - type: calcul
+    titre: Formes
+    texte: eum ; ei ; eorum.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Video eum, do librum ei, templum eorum.</mark>
+- titre: Hic et ille
+  difficulte: 3
+  type: methode
+  enonce: 'Traduis : *Hic liber bonus est, ille malus.* (malus, a, um : mauvais)'
+  indice: Proche et lointain.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Hic : ce livre-ci, proche. Ille : celui-là, lointain, avec liber sous-entendu.'
+  - type: conc
+    titre: Traduction
+    texte: <mark>Ce livre-ci est bon, celui-là est mauvais.</mark>

@@ -1,0 +1,37 @@
+questions:
+- question: Le père légendaire de Romulus et Rémus est…
+  choix:
+  - Mars
+  - Jupiter
+  - Neptune
+  - Amulius
+  bonne: 0
+  explication: Le dieu de la guerre.
+  revoir: cours
+- question: La date traditionnelle de la fondation de Rome est…
+  choix:
+  - 753 av. J.-C.
+  - 509 av. J.-C.
+  - 476 ap. J.-C.
+  - 44 av. J.-C.
+  bonne: 0
+  explication: 21 avril 753.
+  revoir: cours
+- question: Le dernier roi de Rome est…
+  choix:
+  - Tarquin le Superbe
+  - Romulus
+  - Numa
+  - Auguste
+  bonne: 0
+  explication: Chassé en 509.
+  revoir: cours
+- question: L'impluvium est…
+  choix:
+  - un bassin qui recueille l'eau de pluie
+  - la chambre du père
+  - un immeuble collectif
+  - un dieu de la maison
+  bonne: 0
+  explication: Dans l'atrium.
+  revoir: cours

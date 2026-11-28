@@ -1,0 +1,43 @@
+exercices:
+- titre: Trouver le radical
+  difficulte: 1
+  type: application
+  enonce: Donne le radical et l'accusatif singulier de *miles, militis* ; *lex, legis* ; *pater, patris*.
+  indice: Enlève -is au génitif.
+  etapes:
+  - type: calcul
+    titre: Radicaux
+    texte: milit-, leg-, patr-.
+  - type: calcul
+    titre: Accusatifs
+    texte: militem, legem, patrem.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le génitif donne toujours le radical.</mark>
+- titre: Décliner un neutre
+  difficulte: 2
+  type: application
+  enonce: Décline *nomen, nominis, n.* au singulier et au pluriel.
+  indice: Modèle corpus.
+  etapes:
+  - type: calcul
+    titre: Singulier
+    texte: nomen, nomen, nomen, nominis, nomini, nomine.
+  - type: calcul
+    titre: Pluriel
+    texte: nomina, nomina, nomina, nominum, nominibus, nominibus.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le neutre pluriel est en -a.</mark>
+- titre: Traduire
+  difficulte: 3
+  type: methode
+  enonce: 'Traduis : *Consul leges civibus dat.* (do, as, are : donner)'
+  indice: Reges et leges se ressemblent, attention au sens.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Consul : nominatif, sujet. Leges : accusatif pluriel, COD. Civibus : datif pluriel.'
+  - type: conc
+    titre: Traduction
+    texte: <mark>Le consul donne des lois aux citoyens.</mark>

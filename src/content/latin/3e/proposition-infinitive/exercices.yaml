@@ -1,0 +1,37 @@
+exercices:
+- titre: Traduire
+  difficulte: 1
+  type: application
+  enonce: 'Traduis : *Puto Romanos fortes esse.*'
+  indice: Romanos est le sujet de esse.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: 'Puto : verbe introducteur. Romanos : sujet à l''accusatif. Esse : infinitif présent. Fortes : attribut accordé.'
+  - type: conc
+    titre: Traduction
+    texte: <mark>Je pense que les Romains sont courageux.</mark>
+- titre: Le rapport de temps
+  difficulte: 2
+  type: methode
+  enonce: 'Traduis : *Scimus Caesarem Gallos vicisse.*'
+  indice: Infinitif parfait.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Vicisse : infinitif parfait, antériorité. Caesarem : sujet ; Gallos : COD.'
+  - type: conc
+    titre: Traduction
+    texte: <mark>Nous savons que César a vaincu les Gaulois.</mark>
+- titre: Se ou eum
+  difficulte: 3
+  type: piege
+  enonce: 'Traduis : *Marcus dicit se aegrum esse* et *Marcus dicit eum aegrum esse*. (aeger, gra, grum : malade)'
+  indice: Qui est malade ?
+  etapes:
+  - type: piege
+    titre: Le piège
+    texte: Traduire les deux phrases de la même manière.
+  - type: conc
+    titre: Traduction
+    texte: <mark>Marcus dit qu'il (lui-même) est malade ; Marcus dit qu'il (un autre) est malade.</mark>

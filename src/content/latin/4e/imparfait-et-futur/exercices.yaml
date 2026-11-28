@@ -1,0 +1,40 @@
+exercices:
+- titre: Conjuguer
+  difficulte: 1
+  type: application
+  enonce: Conjugue *laudo, as, are* à l'imparfait et au futur.
+  indice: 1re conjugaison.
+  etapes:
+  - type: calcul
+    titre: Imparfait
+    texte: laudabam, laudabas, laudabat, laudabamus, laudabatis, laudabant.
+  - type: calcul
+    titre: Futur
+    texte: laudabo, laudabis, laudabit, laudabimus, laudabitis, laudabunt.
+  - type: conc
+    titre: Réponse
+    texte: <mark>-ba- pour l'imparfait, -bo/-bi/-bu pour le futur.</mark>
+- titre: Identifier le temps
+  difficulte: 2
+  type: methode
+  enonce: 'Donne le temps de : *dicet* (dico, is, ere), *videt* (video, es, ere), *veniebat* (venio, is, ire), *erunt*.'
+  indice: Vérifie la conjugaison.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Dicet : futur de la 3e. Videt : présent de la 2e. Veniebat : imparfait de la 4e. Erunt : futur d''esse.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le e de dicet est un signe de futur, celui de videt appartient au radical.</mark>
+- titre: Le faux futur
+  difficulte: 3
+  type: piege
+  enonce: 'Un élève écrit le futur de *mitto, is, ere* (envoyer) : *mittebo*. Corrige.'
+  indice: Quelle famille ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Il a appliqué le futur en -bo à un verbe de la 3e conjugaison.
+  - type: conc
+    titre: Correction
+    texte: <mark>Mittam, mittes, mittet, mittemus, mittetis, mittent.</mark>

@@ -1,0 +1,37 @@
+exercices:
+- titre: Conjuguer
+  difficulte: 1
+  type: application
+  enonce: Conjugue *laudo, as, are* au présent passif.
+  indice: Désinences -or, -ris, -tur…
+  etapes:
+  - type: calcul
+    titre: Formes
+    texte: laudor, laudaris, laudatur, laudamur, laudamini, laudantur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Je suis loué, tu es loué…</mark>
+- titre: Mettre au passif
+  difficulte: 2
+  type: methode
+  enonce: 'Mets au passif : *Romani urbem deleverunt.* (deleo, es, ere, delevi, deletum : détruire)'
+  indice: Parfait actif, donc parfait passif.
+  etapes:
+  - type: methode
+    titre: Transformation
+    texte: Urbem devient urbs ; deleverunt devient deleta est (féminin singulier) ; Romani devient a Romanis.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Urbs a Romanis deleta est : la ville fut détruite par les Romains.</mark>'
+- titre: Le temps du passif
+  difficulte: 3
+  type: piege
+  enonce: 'Traduis : *Puer laudatur ; puella laudata est.*'
+  indice: Deux temps différents.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Traduire les deux par « est loué(e) ».
+  - type: conc
+    titre: Traduction
+    texte: <mark>L'enfant est loué ; la jeune fille a été louée.</mark>

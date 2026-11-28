@@ -1,0 +1,37 @@
+exercices:
+- titre: Prononcer
+  difficulte: 1
+  type: application
+  enonce: 'Écris la prononciation restituée de : *Caesar*, *via*, *murus*, *gloria*.'
+  indice: c = [k], v = [w], u = [ou], ae = [aï].
+  etapes:
+  - type: calcul
+    titre: Prononciation
+    texte: '[kaïsar], [wia], [mourous], [gloria].'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Toutes les lettres se prononcent, avec les valeurs latines.</mark>
+- titre: Quel cas ?
+  difficulte: 2
+  type: application
+  enonce: Dans « Le maître donne un livre à l'élève dans la classe », indique quel cas aurait chaque groupe en latin.
+  indice: Sujet, COD, attribution, lieu.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: 'Le maître : nominatif. Un livre : accusatif. À l''élève : datif. Dans la classe : ablatif.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque fonction correspond à un cas.</mark>
+- titre: L'ordre des mots
+  difficulte: 3
+  type: piege
+  enonce: Un élève traduit *Puellam agricola videt* par « La jeune fille voit le paysan ». Corrige.
+  indice: Regarde les terminaisons.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Il a suivi l'ordre des mots latins.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Agricola est au nominatif, puellam à l''accusatif : « Le paysan voit la jeune fille ».</mark>'

@@ -1,0 +1,40 @@
+exercices:
+- titre: Conjuguer
+  difficulte: 1
+  type: application
+  enonce: Conjugue au présent *laboro, as, are* (travailler) et *dico, is, ere* (dire).
+  indice: 1re et 3e conjugaisons.
+  etapes:
+  - type: calcul
+    titre: Laboro
+    texte: laboro, laboras, laborat, laboramus, laboratis, laborant.
+  - type: calcul
+    titre: Dico
+    texte: dico, dicis, dicit, dicimus, dicitis, dicunt.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La 3e conjugaison ajoute un i, puis un u à la 3e personne du pluriel.</mark>
+- titre: Identifier la conjugaison
+  difficulte: 2
+  type: methode
+  enonce: À quelle conjugaison appartiennent *video, es, ere*, *mitto, is, ere*, *venio, is, ire* ?
+  indice: Regarde la 1re personne et l'infinitif.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Video : e avant o et infinitif -ere, 2e. Mitto : pas de e, -ere, 3e. Venio : -ire, 4e.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>2e, 3e et 4e conjugaisons.</mark>
+- titre: Traduire avec esse
+  difficulte: 3
+  type: piege
+  enonce: 'Traduis : *Agricolae laeti sunt.* Un élève écrit « Les paysans sont des joies ». Corrige.'
+  indice: Laeti est un adjectif attribut.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Il a pris laeti pour un nom.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Laeti est l''attribut du sujet au nominatif : « Les paysans sont joyeux ».</mark>'

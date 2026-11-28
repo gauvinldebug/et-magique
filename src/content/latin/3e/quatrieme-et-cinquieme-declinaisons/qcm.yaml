@@ -1,0 +1,37 @@
+questions:
+- question: Le génitif de manus est…
+  choix:
+  - manus
+  - mani
+  - manui
+  - manuum
+  bonne: 0
+  explication: 4e déclinaison.
+  revoir: cours
+- question: Res publica signifie…
+  choix:
+  - l'État
+  - la chose publiée
+  - la république française
+  - les affaires privées
+  bonne: 0
+  explication: La chose publique.
+  revoir: cours
+- question: Le génitif pluriel de dies est…
+  choix:
+  - dierum
+  - dieum
+  - dies
+  - diebus
+  bonne: 0
+  explication: 5e déclinaison.
+  revoir: cours
+- question: Domum ire signifie…
+  choix:
+  - rentrer à la maison
+  - sortir de la maison
+  - être à la maison
+  - vendre la maison
+  bonne: 0
+  explication: 'Domum : avec mouvement vers.'
+  revoir: cours
