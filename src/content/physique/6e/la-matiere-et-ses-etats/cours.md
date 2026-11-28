@@ -69,6 +69,18 @@ La **vapeur d'eau est invisible**. Le petit nuage blanc au-dessus d'une casserol
 
 Quand l'eau change d'état, sa **masse ne change pas** : 100 g de glace donnent 100 g d'eau. En revanche, la glace prend un peu plus de place que l'eau liquide : c'est pour cela que les glaçons flottent.
 
+## Exemple guidé
+
+Comment prouver que l'air est de la matière, alors qu'on ne le voit pas ?
+
+1. **Il a un volume** : retourne un verre et enfonce-le dans l'eau. L'eau ne monte pas dedans : l'air occupe la place.
+2. **Il a une masse** : pèse un ballon dégonflé, puis gonflé avec une pompe. Le ballon gonflé est un peu plus lourd. Un litre d'air pèse environ 1,2 g.
+3. **On peut le comprimer** : bouche une seringue et appuie sur le piston, l'air se tasse. On ne peut pas faire pareil avec de l'eau.
+
+## Retour au problème
+
+<mark>Le caillou, l'eau et l'air sont tous de la matière</mark>, sous trois états : solide (forme propre), liquide (prend la forme du récipient, surface plane et horizontale au repos), gaz (occupe tout l'espace disponible, compressible).
+
 ## Les pièges
 
 - L'air est de la matière : il a une **masse**.

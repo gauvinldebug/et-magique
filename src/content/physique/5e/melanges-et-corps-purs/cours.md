@@ -68,6 +68,18 @@ Deux liquides sont **miscibles** s'ils se mélangent pour donner un mélange hom
 
 Un corps pur se reconnaît à ses températures de changement d'état constantes : l'eau pure gèle à 0 °C et bout à 100 °C.
 
+## Exemple guidé
+
+Comment savoir si un liquide incolore est de l'eau pure ?
+
+1. **Évaporation** : on en fait évaporer une goutte sur une lame de verre propre. Une eau minérale laisse des traces blanches (les sels minéraux) ; l'eau pure ne laisse rien.
+2. **Température de changement d'état** : on la fait bouillir. L'eau pure bout à 100 °C (au niveau de la mer) et sa température reste constante pendant l'ébullition. Une eau salée bout à une température plus élevée.
+3. **Test au sulfate de cuivre anhydre** : il devient bleu en présence d'eau. Il dit qu'il y a de l'eau, pas qu'elle est pure.
+
+## Retour au problème
+
+<mark>Seule l'eau distillée est de l'eau pure</mark> : elle ne contient qu'une seule espèce chimique. L'eau du robinet et l'eau minérale sont des mélanges homogènes (sels dissous), l'eau boueuse un mélange hétérogène.
+
 ## Les pièges
 
 - Limpide ne veut pas dire **pur**.

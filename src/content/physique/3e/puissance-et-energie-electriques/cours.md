@@ -74,6 +74,18 @@ Si on branche trop d'appareils sur la même prise multiple, l'intensité devient
 
 Pour trouver l'intensité dans un appareil : $I = \dfrac{P}{U}$.
 
+## Exemple guidé
+
+Compare, sur un mois de 30 jours, un sèche-cheveux de 2 000 W utilisé 10 minutes par jour et une ampoule LED de 8 W allumée 5 heures par jour. Le kWh coûte environ 0,25 €.
+
+1. **Sèche-cheveux** : 10 min $= \dfrac{1}{6}$ h. Par jour : $2 \times \dfrac{1}{6} \approx 0{,}33$ kWh. Par mois : $0{,}33 \times 30 = 10$ kWh, soit 2,50 €.
+2. **LED** : par jour $0{,}008 \times 5 = 0{,}04$ kWh. Par mois : $1{,}2$ kWh, soit 0,30 €.
+3. Le sèche-cheveux est 250 fois plus puissant, mais fonctionne bien moins longtemps.
+
+## Retour au problème
+
+Les watts indiquent la **puissance**, c'est-à-dire la vitesse à laquelle l'appareil consomme l'énergie. <mark>Ce qu'on paie, c'est l'énergie, en kWh</mark> : la puissance multipliée par la durée d'utilisation, $E = P \times t$.
+
 ## Les pièges
 
 - **W** pour la puissance, **J** ou **kWh** pour l'énergie.

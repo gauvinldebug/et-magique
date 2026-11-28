@@ -67,6 +67,18 @@ La lumière va à environ **300 000 km par seconde** : elle arrive presque insta
 
 Le son a besoin d'air (ou d'eau, ou d'un solide) pour voyager. La lumière et les ondes radio, elles, traversent le vide de l'espace : c'est ainsi que les satellites communiquent avec la Terre.
 
+## Exemple guidé
+
+Pour chaque situation, trouve l'émetteur, le signal et le récepteur.
+
+1. **La sonnerie** : émetteur, la sonnerie ; signal **sonore** ; récepteur, les oreilles des élèves.
+2. **Le feu rouge** : émetteur, le feu ; signal **lumineux** ; récepteur, les yeux du conducteur.
+3. **Le message sur le téléphone** : émetteur, l'antenne-relais ; signal **électromagnétique** (ondes radio) ; récepteur, l'antenne du téléphone. Entre les continents, l'information voyage souvent sous forme de lumière dans des câbles sous-marins en fibre optique.
+
+## Retour au problème
+
+<mark>L'information voyage grâce à un signal</mark> : sonore, lumineux, électrique ou électromagnétique. Il faut toujours un émetteur, un récepteur, et un code que les deux comprennent (rouge veut dire stop).
+
 ## Les pièges
 
 - Le signal n'est pas l'information : c'est son **transport**.

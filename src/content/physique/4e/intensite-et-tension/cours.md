@@ -68,6 +68,18 @@ Les dipôles sont dans des branches différentes, reliées en deux points, les *
 
 Si un dipôle grille, les autres branches fonctionnent encore. C'est le montage des installations électriques des maisons.
 
+## Exemple guidé
+
+Deux lampes identiques sont branchées sur une pile de 6 V. On mesure l'intensité.
+
+1. **En série** : une seule boucle. L'intensité est la même partout, par exemple 0,2 A. La tension se partage : 3 V aux bornes de chaque lampe.
+2. **En dérivation** : deux boucles. Chaque lampe reçoit toute la tension, 6 V. L'intensité dans la branche principale est la **somme** des intensités des branches.
+3. Si on dévisse une lampe en série, l'autre s'éteint ; en dérivation, l'autre reste allumée.
+
+## Retour au problème
+
+<mark>La guirlande bon marché est montée en série</mark> : une seule boucle, une lampe grillée ouvre le circuit pour toutes. Dans la maison, les prises et les lampes sont **en dérivation** : chacune a sa propre boucle et reçoit 230 V.
+
 ## Les pièges
 
 - Ampèremètre **en série**, voltmètre **en dérivation**.

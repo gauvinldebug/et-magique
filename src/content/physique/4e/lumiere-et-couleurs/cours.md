@@ -75,6 +75,18 @@ Un objet éclairé **absorbe** certaines couleurs et **diffuse** les autres. Sa 
 
 Un objet **blanc** diffuse toutes les couleurs, un objet **noir** les absorbe toutes (c'est pour cela qu'un t-shirt noir chauffe au soleil).
 
+## Exemple guidé
+
+Quelle couleur paraît une feuille verte éclairée en lumière blanche, en lumière verte, puis en lumière rouge ?
+
+1. **Lumière blanche** : elle contient toutes les couleurs. La feuille absorbe surtout le rouge et le bleu, et **diffuse le vert** : elle paraît verte.
+2. **Lumière verte** : elle diffuse cette lumière, elle paraît verte.
+3. **Lumière rouge** : elle l'absorbe presque entièrement, rien n'est renvoyé vers l'œil : elle paraît **noire**.
+
+## Retour au problème
+
+<mark>La lumière blanche est un mélange de toutes les couleurs</mark> : les gouttes de pluie la décomposent comme un prisme, d'où l'arc-en-ciel. La couleur d'un objet dépend de la lumière qu'il diffuse : sous un éclairage rouge, un objet vert n'a rien à renvoyer, il paraît noir.
+
 ## Les pièges
 
 - La Lune n'est **pas** une source primaire.
