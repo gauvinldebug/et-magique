@@ -13,7 +13,7 @@ import {
   store, json, erreur, type NomStore, empreinte, limiter, nettoyer, estAdmin, creerJeton, motDePasseOk,
   toutesLesDemandes, cleDemande, reconstruireTableau, type Demande, type Statut,
 } from '../lib/outils';
-import { envoyer, lienDesinscription, emailConfirmation } from '../lib/emails';
+import { envoyer, lienDesinscription, emailConfirmation, expediteur as adresseExpediteur } from '../lib/emails';
 import { NEWSLETTERS, newsletter, bienvenue, type Inscrit, type Email } from '../lib/newsletters';
 
 const STATUTS: Statut[] = ['nouvelle', 'prevu', 'en-cours', 'fait', 'refusee'];
@@ -86,8 +86,8 @@ export default async (req: Request, ctx: Context) => {
     }
     if (req.method === 'POST') {
       const b = await req.json();
-      const expediteur = process.env.BREVO_EXPEDITEUR;
-      if (!process.env.BREVO_API_KEY || !expediteur) return erreur('Brevo non configuré.', 500);
+      const expediteur = adresseExpediteur();
+      if (!process.env.BREVO_API_KEY) return erreur("BREVO_API_KEY n'est pas lue par le site : vérifie qu'elle est dans Variables and Secrets du Worker (pas dans les variables de build).", 500);
       const t = TESTS.find((x) => x.id === b.id);
       const n = newsletter(String(b.id));
       if (!t && !n) return erreur('E-mail inconnu.', 404);

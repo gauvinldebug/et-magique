@@ -77,7 +77,7 @@ export function gabarit(o: { preheader: string; corps: string; origine: string; 
 /** Envoie un e-mail. Avec `desinscription`, ajoute l'en-tête de désinscription en un clic (Gmail, Apple Mail…). */
 export async function envoyer(m: { email: string; sujet: string; html: string; tag: string; desinscription?: string }) {
   const r = await brevo('smtp/email', {
-    sender: { name: 'Astrolab Cours', email: process.env.BREVO_EXPEDITEUR },
+    sender: { name: 'Astrolab Cours', email: expediteur() },
     to: [{ email: m.email }],
     subject: m.sujet,
     htmlContent: m.html,
@@ -113,10 +113,13 @@ export function emailConfirmation(origine: string, p0: { cle: string; prenom: st
 }
 
 export async function envoyerConfirmation(req: Request, p0: { cle: string; email: string; prenom: string; moins15: boolean }) {
-  if (!process.env.BREVO_API_KEY || !process.env.BREVO_EXPEDITEUR) {
-    console.error('Brevo non configuré : BREVO_API_KEY et BREVO_EXPEDITEUR manquent');
+  if (!process.env.BREVO_API_KEY) {
+    console.error('Brevo non configuré : BREVO_API_KEY manque');
     return { ok: false, detail: 'Brevo non configuré', message: '' };
   }
   const m = emailConfirmation(new URL(req.url).origin, p0);
   return envoyer({ email: p0.email, sujet: m.sujet, html: m.html, tag: 'confirmation' });
 }
+
+/** L'adresse d'envoi validée dans Brevo. BREVO_EXPEDITEUR (Cloudflare) peut la remplacer. */
+export const expediteur = () => process.env.BREVO_EXPEDITEUR || 'gauvinl@icloud.com';
