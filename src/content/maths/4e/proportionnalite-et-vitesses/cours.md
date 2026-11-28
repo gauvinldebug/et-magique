@@ -16,7 +16,7 @@ suivant: translations
 
 ## Le problème
 
-Un TGV parcourt 450 km en 1 h 30 min. Quelle est sa vitesse moyenne ? Et combien de temps lui faut-il pour 600 km ?
+Un TGV parcourt 450 km en 1 h 30 min. Quelle est sa vitesse moyenne ? Combien de temps lui faut-il pour 600 km ? Et le billet, à 80 €, augmente de 5 % : quel est le nouveau prix ?
 
 ## L'idée : le tapis roulant
 
@@ -26,43 +26,66 @@ Sur un tapis roulant d'aéroport qui avance à vitesse constante, chaque seconde
 
 <div class="encadre">
 
-Deux grandeurs sont proportionnelles si et seulement si leur représentation graphique est formée de points **alignés avec l'origine** du repère.
+Deux grandeurs sont proportionnelles si et seulement si leur représentation graphique est une **droite passant par l'origine**.
 
 </div>
 
-Une droite qui ne passe pas par l'origine : pas de proportionnalité (exemple : un abonnement avec une part fixe).
+Si la droite ne passe pas par l'origine (un abonnement de 10 € plus 2 € par film), ou si ce n'est pas une droite, il n'y a pas proportionnalité.
 
 ## La quatrième proportionnelle
 
-Dans un tableau de proportionnalité, si $\dfrac{a}{b} = \dfrac{c}{d}$, alors $a \times d = b \times c$ (égalité des produits en croix). On trouve la valeur manquante : $d = \dfrac{b \times c}{a}$.
-
-## Augmenter ou baisser d'un pourcentage
-
 <div class="encadre">
 
-- Augmenter de $t$ % : multiplier par $1 + \dfrac{t}{100}$.
-- Baisser de $t$ % : multiplier par $1 - \dfrac{t}{100}$.
+**Produit en croix** : si $\dfrac{a}{b} = \dfrac{c}{d}$, alors $a \times d = b \times c$. On trouve ainsi la valeur manquante :
+$$d = \frac{b \times c}{a}$$
 
 </div>
 
-Un prix de 80 € augmenté de 15 % : $80 \times 1{,}15 = 92$ €.
+Exemple : 3 kg de pommes coûtent 7,20 €. Pour 5 kg : $\dfrac{5 \times 7{,}20}{3} = 12$ €.
+
+## Augmenter ou baisser d'un pourcentage
+
+<div class="etape o">
+
+- Augmenter de $t\,\%$, c'est multiplier par $\corange{1 + \dfrac{t}{100}}$. Augmenter de 5 % : multiplier par 1,05.
+- Baisser de $t\,\%$, c'est multiplier par $\corange{1 - \dfrac{t}{100}}$. Baisser de 20 % : multiplier par 0,8.
+
+</div>
+
+Cette méthode fait le calcul en une seule étape et évite d'oublier d'ajouter ou de retirer.
 
 ## La vitesse moyenne
 
 <div class="encadre">
 
-$$v = \frac{d}{t} \qquad d = v \times t \qquad t = \frac{d}{v}$$
+$$v = \frac{\cbleu{d}}{\corange{t}} \qquad d = v \times t \qquad t = \frac{d}{v}$$
+La vitesse s'exprime en km/h (kilomètres par heure) ou en m/s (mètres par seconde).
 
 </div>
 
-Le TGV : $t = 1{,}5$ h, $v = \dfrac{450}{1{,}5} = 300$ km/h. Pour 600 km : $t = \dfrac{600}{300} = 2$ h.
+C'est une **moyenne** : le TGV ralentit en gare et accélère en ligne droite, mais on fait comme s'il roulait toujours à la même vitesse.
+
+**Attention aux durées** : 1 h 30 min $= 1{,}5$ h, et non 1,30 h. 1 h 15 min $= 1{,}25$ h ; 20 min $= \dfrac{1}{3}$ h.
 
 ## Convertir une vitesse
 
-$1$ km/h $= \dfrac{1\,000 \text{ m}}{3\,600 \text{ s}}$. Pour passer de km/h à m/s, on divise par 3,6 : $90$ km/h $= 25$ m/s.
+1 km/h, c'est 1 000 m en 3 600 s, soit $\dfrac{1}{3{,}6}$ m/s. Pour passer de m/s à km/h, on **multiplie par 3,6** ; dans l'autre sens, on **divise par 3,6**. Un piéton à 1,5 m/s marche à $1{,}5 \times 3{,}6 = 5{,}4$ km/h.
+
+## Exemple guidé
+
+Une cycliste roule à 18 km/h pendant 40 min. Quelle distance ?
+
+1. Durée en heures : 40 min $= \dfrac{40}{60} = \dfrac{2}{3}$ h.
+2. $d = v \times t = 18 \times \dfrac{2}{3} = 12$ km.
+
+## Retour au problème
+
+- Vitesse : $v = \dfrac{450}{1{,}5} =$ <mark>300 km/h</mark>.
+- Pour 600 km : $t = \dfrac{600}{300} = 2$ h.
+- Billet : $80 \times 1{,}05 = 84$ €.
 
 ## Les pièges
 
-- Les durées sont en base 60.
-- Une droite qui ne passe pas par l'origine n'est pas de la proportionnalité.
-- Vitesse moyenne : distance totale divisée par durée totale, pas moyenne des vitesses.
+- 1 h 30 min ne s'écrit pas 1,30 h.
+- Une hausse de 10 % puis une baisse de 10 % ne ramènent pas au prix de départ : $\times 1{,}1 \times 0{,}9 = \times 0{,}99$.
+- Vérifie que la droite passe par l'origine avant de conclure à la proportionnalité.

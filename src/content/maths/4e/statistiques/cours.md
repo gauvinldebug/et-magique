@@ -15,17 +15,18 @@ pdf:
 
 ## Le problème
 
-Sur ton bulletin, tu as 12 en contrôle coefficient 3, et 18 et 15 en devoirs maison coefficient 1. Pourquoi ta moyenne n'est-elle pas $\frac{12 + 18 + 15}{3} = 15$ ?
+Sur ton bulletin, tu as 12 en contrôle coefficient 3, et 18 et 15 en devoirs maison coefficient 1. Pourquoi ta moyenne n'est-elle pas $\dfrac{12 + 18 + 15}{3} = 15$ ? Et que dit la médiane que la moyenne ne dit pas ?
 
 ## L'idée : le bulletin et ses coefficients
 
-Un coefficient dit combien de fois une note compte. Le 12 coefficient 3 compte comme si tu avais eu trois fois 12. Tu as donc l'équivalent de 5 notes : 12, 12, 12, 18 et 15. Ta moyenne est $\frac{36 + 18 + 15}{5} = 13{,}8$.
+Un coefficient dit combien de fois une note compte. Le 12 coefficient 3 compte comme si tu avais eu trois fois 12. Tu as donc l'équivalent de 5 notes : 12, 12, 12, 18 et 15. Ta moyenne est $\dfrac{36 + 18 + 15}{5} = 13{,}8$.
 
 ## Effectifs et fréquences
 
 <div class="encadre">
 
-L'**effectif** d'une valeur est le nombre de fois qu'elle apparaît. La **fréquence** est l'effectif divisé par l'effectif total ; elle s'exprime en fraction, en décimal ou en pourcentage.
+L'**effectif** d'une valeur est le nombre de fois où elle apparaît ; l'**effectif total** est le nombre de données.
+La **fréquence** est $\dfrac{\text{effectif}}{\text{effectif total}}$, entre 0 et 1, souvent en pourcentage.
 
 </div>
 
@@ -33,36 +34,51 @@ L'**effectif** d'une valeur est le nombre de fois qu'elle apparaît. La **fréqu
 
 <div class="encadre">
 
-- Moyenne simple : somme des valeurs divisée par le nombre de valeurs.
-- **Moyenne pondérée** :
-
-$$\bar{x} = \frac{n_1 x_1 + n_2 x_2 + \cdots + n_p x_p}{n_1 + n_2 + \cdots + n_p}$$
-
-où les $n_i$ sont les effectifs ou les coefficients.
+**Moyenne simple** : $\dfrac{\text{somme des valeurs}}{\text{nombre de valeurs}}$.
+**Moyenne pondérée** : chaque valeur est multipliée par son effectif (ou coefficient) :
+$$\bar{x} = \frac{\cbleu{n_1} x_1 + \cbleu{n_2} x_2 + \dots}{\cbleu{n_1} + \cbleu{n_2} + \dots}$$
 
 </div>
+
+La moyenne est sensible aux **valeurs extrêmes** : dans une entreprise où neuf salariés gagnent 1 800 € et le patron 20 000 €, la moyenne est 3 620 €, alors que presque personne ne gagne autant.
 
 ## La médiane
 
 <div class="encadre">
 
-La **médiane** partage la série **rangée dans l'ordre croissant** en deux groupes de même effectif : au moins la moitié des valeurs sont inférieures ou égales à elle, au moins la moitié sont supérieures ou égales.
+La **médiane** partage la série, **rangée dans l'ordre croissant**, en deux groupes de même effectif : au moins la moitié des valeurs lui sont inférieures ou égales, au moins la moitié supérieures ou égales.
 
 </div>
 
-- Effectif impair (7 valeurs) : c'est la 4e valeur.
-- Effectif pair (8 valeurs) : c'est la moyenne des 4e et 5e valeurs.
+<div class="etape o">
+
+- **Range** les valeurs dans l'ordre croissant.
+- **Effectif impair** $N$ : la médiane est la valeur de rang $\dfrac{N + 1}{2}$.
+- **Effectif pair** $N$ : on prend la moyenne des valeurs de rangs $\dfrac{N}{2}$ et $\dfrac{N}{2} + 1$.
+
+</div>
+
+Dans l'entreprise, la médiane est 1 800 € : elle résiste aux valeurs extrêmes.
 
 ## L'étendue
 
-L'**étendue** est la différence entre la plus grande et la plus petite valeur. Elle mesure la dispersion.
+L'**étendue** est la différence entre la plus grande et la plus petite valeur. Elle mesure la **dispersion** : deux classes peuvent avoir la même moyenne, l'une avec des notes toutes proches de 10, l'autre avec des 2 et des 18.
 
-## Comparer deux séries
+## Exemple guidé
 
-Deux classes peuvent avoir la même moyenne mais des étendues très différentes : l'une est homogène, l'autre a des écarts importants. La médiane, elle, n'est pas influencée par une valeur extrême.
+Notes d'un élève : 8, 14, 11, 17, 9, 13.
+
+1. Ordre croissant : 8, 9, 11, 13, 14, 17. Effectif : 6.
+2. Moyenne : $\dfrac{72}{6} = 12$.
+3. Médiane : moyenne des 3e et 4e valeurs, $\dfrac{11 + 13}{2} = 12$.
+4. Étendue : $17 - 8 = 9$.
+
+## Retour au problème
+
+Somme pondérée : $12 \times 3 + 18 \times 1 + 15 \times 1 = 69$. Somme des coefficients : 5. <mark>Moyenne : 13,8</mark>. Le contrôle pèse plus lourd, donc la moyenne se rapproche de 12.
 
 ## Les pièges
 
-- Ranger la série avant de chercher la médiane.
-- Moyenne pondérée : diviser par la somme des coefficients.
-- Une valeur extrême fait bouger la moyenne, pas la médiane.
+- Pour la médiane, **range** d'abord les valeurs.
+- Dans une moyenne pondérée, divise par la somme des **coefficients**, pas par le nombre de notes.
+- Une même moyenne peut cacher des séries très différentes : regarde aussi l'étendue.
