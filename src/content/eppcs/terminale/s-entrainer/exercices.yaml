@@ -1,0 +1,25 @@
+exercices:
+- titre: Spécificité
+  difficulte: 1
+  type: application
+  enonce: Un footballeur veut être plus explosif sur ses démarrages. Que doit-il travailler ?
+  indice: Ce qu'il veut améliorer.
+  etapes:
+  - type: calcul
+    titre: Réponse
+    texte: Des sprints courts et des départs arrêtés, avec récupération complète.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un travail spécifique de vitesse.</mark>
+- titre: Surentraînement
+  difficulte: 2
+  type: methode
+  enonce: Une élève s'entraîne tous les jours, dort mal et ses temps baissent. Que conseiller ?
+  indice: Le ressort.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Elle ne laisse pas le temps à la récupération : signes de surentraînement.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Réduire la charge et intégrer des jours de repos.</mark>

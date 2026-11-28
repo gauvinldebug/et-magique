@@ -1,0 +1,25 @@
+exercices:
+- titre: Identifier
+  difficulte: 1
+  type: application
+  enonce: '*O tempora, o mores !* Quel procédé ?'
+  indice: Ponctuation et répétition.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: Exclamation avec répétition du « o ».
+  - type: conc
+    titre: Réponse
+    texte: <mark>Exclamation indignée.</mark>
+- titre: Les trois buts
+  difficulte: 2
+  type: methode
+  enonce: Un avocat raconte les faits clairement, plaisante un peu, puis évoque la douleur de la victime. Quels buts vise-t-il ?
+  indice: Docere, delectare, movere.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Raconter : docere. Plaisanter : delectare. Évoquer la douleur : movere.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les trois buts de l'orateur.</mark>

@@ -1,0 +1,25 @@
+exercices:
+- titre: Identifier un procédé
+  difficulte: 1
+  type: application
+  enonce: Un discours répète « We shall… » au début de cinq phrases. Procédé ?
+  indice: Répétition en début de phrase.
+  etapes:
+  - type: calcul
+    titre: Réponse
+    texte: Une anaphore.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle crée un rythme et une force collective.</mark>
+- titre: Lire la satire
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi *A Modest Proposal* n'est-il pas un vrai projet ?
+  indice: Ton et exagération.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'La proposition est monstrueuse, mais présentée calmement : l''écart révèle l''ironie.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Swift dénonce l'indifférence envers les pauvres.</mark>

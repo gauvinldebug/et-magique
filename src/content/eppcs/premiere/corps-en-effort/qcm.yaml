@@ -1,0 +1,28 @@
+questions:
+- question: La filière qui utilise l'oxygène est…
+  choix:
+  - aérobie
+  - alactique
+  - lactique
+  - explosive
+  bonne: 0
+  explication: Efforts longs.
+  revoir: cours
+- question: La molécule qui fournit directement l'énergie au muscle est…
+  choix:
+  - l'ATP
+  - l'oxygène
+  - le lactate
+  - l'eau
+  bonne: 0
+  explication: Régénérée en permanence.
+  revoir: cours
+- question: Un 400 mètres sollicite surtout la filière…
+  choix:
+  - lactique
+  - aérobie
+  - alactique seule
+  - aucune
+  bonne: 0
+  explication: Intense, moins de deux minutes.
+  revoir: cours

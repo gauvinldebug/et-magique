@@ -1,0 +1,25 @@
+exercices:
+- titre: Traduire
+  difficulte: 1
+  type: application
+  enonce: Traduis *Caesar Gallos vicit.*
+  indice: 'Vicit : parfait de vinco.'
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: 'Caesar : sujet. Gallos : COD, accusatif pluriel. Vicit : vainquit.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>« César vainquit les Gaulois. »</mark>
+- titre: L'ordre des mots
+  difficulte: 2
+  type: methode
+  enonce: '*Pueros lupa invenit* et *Lupa pueros invenit* ont-elles le même sens ?'
+  indice: Les terminaisons.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: 'Les cas ne changent pas : lupa reste sujet, pueros reste COD. Seule la mise en valeur change.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Même sens ; le premier mot est mis en relief.</mark>

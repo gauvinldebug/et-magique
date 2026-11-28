@@ -1,0 +1,25 @@
+exercices:
+- titre: Connecteurs
+  difficulte: 1
+  type: application
+  enonce: 'Relie deux idées opposées : le document A montre l''espoir, le document B la peur.'
+  indice: Opposition.
+  etapes:
+  - type: calcul
+    titre: Phrase
+    texte: Document A conveys hope, whereas document B focuses on fear.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Whereas marque l'opposition.</mark>
+- titre: Construire un axe
+  difficulte: 2
+  type: methode
+  enonce: Deux documents parlent de la ville la nuit, l'un avec admiration, l'autre avec angoisse. Quel axe ?
+  indice: Comparer les regards.
+  etapes:
+  - type: methode
+    titre: Proposition
+    texte: The city at night as a place of both fascination and anxiety.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un axe qui croise les deux points de vue.</mark>

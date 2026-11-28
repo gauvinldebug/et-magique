@@ -1,0 +1,25 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe chaque héros à son père divin et à l''auteur qui le raconte : Énée, Romulus.'
+  indice: Vénus, Mars.
+  etapes:
+  - type: calcul
+    titre: Réponses
+    texte: 'Énée : fils de Vénus, chez Virgile. Romulus : fils de Mars, chez Tite-Live.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux origines divines.</mark>
+- titre: Mythe et pouvoir
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi l'*Énéide* plaît-elle à Auguste ?
+  indice: La famille Julia.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: Auguste dit descendre d'Énée par son fils Ascagne, aussi appelé Iule.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le poème donne une origine divine à son pouvoir.</mark>

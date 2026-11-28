@@ -1,0 +1,28 @@
+questions:
+- question: Énée est le fils de…
+  choix:
+  - Vénus
+  - Mars
+  - Junon
+  - Jupiter
+  bonne: 0
+  explication: Héros troyen.
+  revoir: cours
+- question: La date traditionnelle de fondation de Rome est…
+  choix:
+  - 753 av. J.-C.
+  - 509 av. J.-C.
+  - 44 av. J.-C.
+  - 476 apr. J.-C.
+  bonne: 0
+  explication: Romulus.
+  revoir: cours
+- question: La pietas désigne…
+  choix:
+  - le respect des dieux, de la famille et de la patrie
+  - la pitié pour les ennemis
+  - la richesse
+  - le courage seul
+  bonne: 0
+  explication: Valeur d'Énée.
+  revoir: cours

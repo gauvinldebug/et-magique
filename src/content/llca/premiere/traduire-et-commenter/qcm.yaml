@@ -1,0 +1,28 @@
+questions:
+- question: Le sujet d'un verbe latin est au…
+  choix:
+  - nominatif
+  - accusatif
+  - génitif
+  - ablatif
+  bonne: 0
+  explication: Cas sujet.
+  revoir: cours
+- question: Pour traduire, on repère d'abord…
+  choix:
+  - les verbes conjugués
+  - le premier mot
+  - le dernier mot
+  - les noms propres seulement
+  bonne: 0
+  explication: Ils ouvrent les propositions.
+  revoir: cours
+- question: '*Urbem* est à l''accusatif : sa fonction probable est…'
+  choix:
+  - COD
+  - sujet
+  - complément du nom
+  - apostrophe
+  bonne: 0
+  explication: Accusatif.
+  revoir: cours

@@ -1,0 +1,25 @@
+exercices:
+- titre: Sport moderne
+  difficulte: 1
+  type: application
+  enonce: Cite deux caractéristiques du sport moderne.
+  indice: Règles et institutions.
+  etapes:
+  - type: calcul
+    titre: Réponses
+    texte: Règles écrites identiques partout, fédérations, compétitions officielles, records.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le sport moderne est codifié et institutionnalisé.</mark>
+- titre: Inégalités
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi la pratique sportive en club baisse-t-elle chez beaucoup d'adolescentes ?
+  indice: Facteurs sociaux.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Moins d'offres adaptées, stéréotypes, manque de modèles médiatisés, contraintes de temps.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Des facteurs sociaux, pas des limites physiques.</mark>
