@@ -1221,3 +1221,11 @@ a.dos-puce:hover small { color: #1A1A40; }
   :root:not([data-theme="light"]) .dos-onglets button[aria-selected="true"] { background: var(--jaune); border-color: var(--jaune); color: #1A1A40; box-shadow: none; }
   :root:not([data-theme="light"]) .dos-onglets button[aria-selected="true"] small { color: #1A1A40; }
 }
+
+/* « Effacer les filtres » : visible partout où le profil apparaît */
+.mat-tete { align-items: center; }
+.mat-tete h2 { margin-right: auto; }
+.perso-eff { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 12px; border: 0; border-radius: 999px; background: none; color: var(--encre); font: inherit; font-weight: 700; font-size: .92rem; text-decoration: underline; text-decoration-color: var(--rose); text-decoration-thickness: 3px; text-underline-offset: 3px; cursor: pointer; }
+.perso-eff:hover { background: var(--trait); }
+.perso-eff svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; }
+.pt-resume .perso-eff { min-height: 32px; padding: 0 8px; vertical-align: middle; }
