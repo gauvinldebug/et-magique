@@ -10,12 +10,30 @@ import { MATIERES, SITE } from '../data/site';
 import Recherche from '../components/Recherche.astro';
 import PourToi from '../components/PourToi.astro';
 import DerniereVideo from '../components/DerniereVideo.astro';
-import { AFFICHES } from '../data/affiches';
+import DosPuce from '../components/DosPuce.astro';
+import DosPoster from '../components/DosPoster.astro';
 import { chapitresPublies } from '../lib/contenu';
 
 const principale = MATIERES.find((m) => m.active)!;
 const publies = await chapitresPublies();
-const nb = (slug: string) => publies.filter((c) => c.matiere === slug).length;
+// Les dossiers de l'accueil : collège, lycée général (spécialités et tronc commun), puis les voies à venir.
+const NIV_COLLEGE = ['6e', '5e', '4e', '3e'];
+const NIV_LYCEE = ['seconde', 'premiere', 'terminale', 'premiere-tronc-commun', 'maths-complementaires', 'maths-expertes', 'ens-scientifique-premiere', 'ens-scientifique-terminale'];
+const TOUS = ['6e', '5e', '4e', '3e', 'seconde', 'premiere', 'terminale'];
+const a = (m: (typeof MATIERES)[number], niv: string[]) => (m.niveaux ?? TOUS).some((n) => niv.includes(n));
+const DOSSIERS = [
+  { id: 'college', nom: 'Collège', sous: '6e à 3e' },
+  { id: 'lycee', nom: 'Lycée général', sous: '2de à Tle' },
+  { id: 'techno', nom: 'Voie technologique', bientot: true, texte: 'STMG, STI2D, ST2S, STL… les matières propres à chaque série arriveront plus tard.' },
+  { id: 'pro', nom: 'Voie professionnelle', bientot: true, texte: 'les enseignements généraux du bac pro arriveront plus tard.' },
+  { id: 'agricole', nom: 'Lycée agricole', bientot: true, texte: 'la biologie-écologie et les matières des lycées agricoles arriveront plus tard.' },
+];
+const college = { actives: MATIERES.filter((m) => m.active && a(m, NIV_COLLEGE)), bientot: MATIERES.filter((m) => !m.active && a(m, NIV_COLLEGE)) };
+const lycee = { actives: MATIERES.filter((m) => m.active && m.specialite), bientot: MATIERES.filter((m) => !m.active && m.specialite) };
+const SECONDE = MATIERES.filter((m) => m.active && (m.niveaux ?? TOUS).includes('seconde'));
+const tronc = MATIERES.filter((m) => !m.active && !m.specialite && a(m, ['seconde', 'premiere', 'terminale']));
+const nbDans = (slug: string, niv: string[]) => publies.filter((c) => c.matiere === slug && niv.includes(c.niveau)).length;
+const texte = (m: (typeof MATIERES)[number], niv: string[], plage: string) => `${nbDans(m.slug, niv)} chapitres, ${m.slug === 'nsi' ? 'SNT en seconde, puis spécialité' : plage}`;
 const abonnement = principale.youtube ? `${principale.youtube}?sub_confirmation=1` : '';
 const qr = abonnement ? await QRCode.toString(abonnement, { type: 'svg', margin: 1, errorCorrectionLevel: 'M', color: { dark: '#000000', light: '#FFFFFF' } }) : '';
 
@@ -62,26 +80,40 @@ const qr = abonnement ? await QRCode.toString(abonnement, { type: 'svg', margin:
           <button type="button" class="perso-b" data-profil-ouvrir><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" /><circle cx="16" cy="7" r="2" /><circle cx="10" cy="17" r="2" /></svg><span data-profil-libelle>Personnaliser</span></button>
         </div>
         <PourToi />
-        <div class="bloc-c" data-profil-groupe><ul class="p-affiches">
-          {MATIERES.map((m, i) => {
-            const a = AFFICHES[m.slug] ?? { fond: 'var(--ink)', txt: '#fff', forme: '' };
-            const style = `--fond:${a.fond};--txt:${a.txt};--i:${i}`;
-            const contenu = (
-              <>
-                <span class="poster-forme" aria-hidden="true"><Fragment set:html={a.forme} /></span>
-                <span class="poster-txt"><b>{m.nom}</b><span>{m.active ? `${nb(m.slug)} chapitres en ligne, ${({ nsi: 'de la seconde à la terminale', technologie: 'de la 5e à la 3e' } as Record<string, string>)[m.slug] ?? 'de la 6e à la terminale'}.` : 'Bientôt'}</span></span>
-              </>
-            );
-            return (
-              <li data-rv style={`--i:${i}`} data-matiere={m.slug}>
-                {m.active
-                  ? <a class:list={['poster', { grand: i === 0 }]} href={`/${m.slug}/`} style={style}>{contenu}</a>
-                  : <div class="poster" style={style}>{contenu}</div>}
-              </li>
-            );
-          })}
-        </ul>
-        <button type="button" class="profil-tout-b" data-profil-tout hidden>Tout afficher</button>
+        <div class="dos" data-dossiers>
+          <div class="dos-onglets" role="tablist" aria-label="Dossiers">
+            {DOSSIERS.map((d, i) => (
+              <button type="button" role="tab" id={`dos-t-${d.id}`} aria-controls={`dos-${d.id}`} aria-selected={i === 1 ? 'true' : 'false'} data-dos={d.id} class:list={{ bientot: d.bientot }}>
+                <b>{d.nom}</b><small>{d.bientot ? 'Bientôt' : d.sous}</small>
+              </button>
+            ))}
+          </div>
+
+          <div class="dos-panneau" role="tabpanel" id="dos-college" aria-labelledby="dos-t-college" data-panneau="college" data-profil-groupe hidden>
+            <ul class="dos-affiches">{college.actives.map((m, i) => <DosPoster slug={m.slug} nom={m.nom} i={i} texte={texte(m, NIV_COLLEGE, 'de la 6e à la 3e')} />)}</ul>
+            <p class="dos-k">Bientôt</p>
+            <ul class="dos-puces">{college.bientot.map((m) => <DosPuce slug={m.slug} nom={m.nom} />)}</ul>
+            <button type="button" class="profil-tout-b" data-profil-tout hidden>Tout afficher</button>
+          </div>
+
+          <div class="dos-panneau" role="tabpanel" id="dos-lycee" aria-labelledby="dos-t-lycee" data-panneau="lycee" data-profil-groupe>
+            <h3 class="dos-k">Spécialités</h3>
+            <ul class="dos-affiches">{lycee.actives.map((m, i) => <DosPoster slug={m.slug} nom={m.nom} i={i} texte={texte(m, NIV_LYCEE, 'de la seconde à la terminale')} />)}</ul>
+            <ul class="dos-puces">{lycee.bientot.map((m) => <DosPuce slug={m.slug} nom={m.nom} />)}</ul>
+            <h3 class="dos-k">Tronc commun</h3>
+            <ul class="dos-puces">
+              {SECONDE.map((m) => <DosPuce slug={m.slug} nom={m.slug === 'nsi' ? 'SNT' : m.nom} href={`/${m.slug}/seconde/`} detail="2de" />)}
+              {tronc.map((m) => <DosPuce slug={m.slug} nom={m.nom} />)}
+            </ul>
+            <button type="button" class="profil-tout-b" data-profil-tout hidden>Tout afficher</button>
+          </div>
+
+          {DOSSIERS.filter((d) => d.bientot).map((d) => (
+            <div class="dos-panneau dos-vide" role="tabpanel" id={`dos-${d.id}`} aria-labelledby={`dos-t-${d.id}`} data-panneau={d.id} hidden>
+              <p><b>{d.nom}</b> : {d.texte}</p>
+              <p>En attendant, les matières communes avec le lycée général sont déjà dans le dossier <button type="button" class="dos-lien" data-aller="lycee">Lycée général</button>.</p>
+            </div>
+          ))}
         </div>
       </section>
 
@@ -108,4 +140,26 @@ const qr = abonnement ? await QRCode.toString(abonnement, { type: 'svg', margin:
     </div>
   </div>
   <Pied />
+<script>
+    import { lire } from '../scripts/profil';
+    document.querySelectorAll<HTMLElement>('[data-dossiers]').forEach((racine) => {
+      const onglets = [...racine.querySelectorAll<HTMLButtonElement>('[data-dos]')];
+      const panneaux = [...racine.querySelectorAll<HTMLElement>('[data-panneau]')];
+      const ouvrir = (id: string, focus = false) => {
+        onglets.forEach((o) => { const oui = o.dataset.dos === id; o.setAttribute('aria-selected', String(oui)); o.tabIndex = oui ? 0 : -1; if (oui && focus) o.focus(); });
+        panneaux.forEach((p) => (p.hidden = p.dataset.panneau !== id));
+      };
+      onglets.forEach((o, i) => {
+        o.addEventListener('click', () => ouvrir(o.dataset.dos!));
+        o.addEventListener('keydown', (e) => {
+          const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+          if (d) { e.preventDefault(); ouvrir(onglets[(i + d + onglets.length) % onglets.length].dataset.dos!, true); }
+        });
+      });
+      racine.querySelectorAll<HTMLElement>('[data-aller]').forEach((b) => b.addEventListener('click', () => ouvrir(b.dataset.aller!, true)));
+      const selonProfil = () => { const p = lire(); ouvrir(p && ['6e', '5e', '4e', '3e'].includes(p.classe) ? 'college' : 'lycee'); };
+      selonProfil();
+      addEventListener('profil-change', selonProfil);
+    });
+  </script>
 </Base>
