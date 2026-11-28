@@ -14,40 +14,64 @@ pdf:
 suivant: temps-de-l-indicatif
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-« Les enfants de ma voisine jou... dans la cour. » Faut-il écrire « joue » ou « jouent » ? Le mot juste avant le verbe est « voisine », au singulier. Pourtant, ce n'est pas lui qui commande.
+Le verbe s'accorde avec son **sujet** : *il chante, ils chantent*. C'est l'une des règles les plus importantes de l'orthographe française, et l'une des plus faciles à oublier, car beaucoup de terminaisons ne s'entendent pas à l'oral. Ce chapitre explique comment trouver le sujet à coup sûr, et les cas difficiles : sujet éloigné, sujet inversé, plusieurs sujets.
 
-## L'idée : le chef d'orchestre
+## L'idée : le chef d'équipe
 
-Dans un orchestre, c'est le chef qui donne le ton, et tous les musiciens le suivent, même s'il est loin d'eux. Dans la phrase, le **sujet** est le chef : il décide de la terminaison du verbe, même s'il est placé loin, ou après lui.
-
-## Trouver le verbe et le sujet
+Le **sujet** est le **chef d'équipe** du verbe : c'est lui qui décide de la terminaison. Si le chef est au singulier, le verbe est au singulier ; s'il est au pluriel, le verbe suit. Le problème, c'est que le chef ne se trouve pas toujours juste avant le verbe.
 
 <div class="encadre">
 
-1. Trouver le **verbe conjugué** : c'est le mot qui change si on change le temps (je joue, je jouais, je jouerai).
-2. Poser la question **« Qui est-ce qui + verbe ? »** ou **« Qu'est-ce qui + verbe ? »**. La réponse est le sujet.
-3. On peut encadrer le sujet par **« c'est… qui »** : « Ce sont les enfants de ma voisine qui jouent. »
+**Le sujet** est le mot ou le groupe de mots qui indique **qui fait l'action** ou **de qui on parle**.
+Le verbe s'accorde avec lui en **personne** (1re, 2e, 3e) et en **nombre** (singulier, pluriel).
 
 </div>
 
-## L'accord
+## Trouver le sujet : deux méthodes
 
-Le verbe s'accorde en **personne** et en **nombre** avec son sujet :
+<div class="etape o">
 
-- un sujet au singulier (il, elle, le chat) : verbe au singulier ;
-- un sujet au pluriel (ils, elles, les chats) : verbe au pluriel.
+- **Poser la question « qui est-ce qui ? »** (ou « qu'est-ce qui ? ») devant le verbe. *Les enfants jouent dans la cour.* Qui est-ce qui joue ? **Les enfants**. C'est le sujet.
+- **Encadrer par « c'est… qui »** (ou « ce sont… qui »). *Ce sont **les enfants** qui jouent.* Le groupe encadré est le sujet.
+
+</div>
+
+## Ce qui peut être sujet
+
+- **Un nom** ou un groupe nominal : ***Le chien** aboie. **Mes deux cousines** arrivent.*
+- **Un pronom** : ***Nous** partons. **Personne** ne répond.*
+- **Un verbe à l'infinitif** : ***Nager** est bon pour la santé.*
 
 ## Les cas difficiles
 
-- **Sujet éloigné** : « Les oiseaux, au printemps, chantent. »
-- **Sujet inversé** (après le verbe) : « Dans la forêt vivent des loups. » Qui est-ce qui vit ? des loups : pluriel.
-- **Plusieurs sujets** : « Paul et Léa partent. » Deux sujets singuliers font un pluriel.
-- **Pronom écran** : « Je les regarde. » Le sujet est je, pas les.
+<div class="etape o">
+
+- **Le sujet est éloigné du verbe** : *Les **enfants** de ma voisine **jouent** dans le jardin.* Ce n'est pas *ma voisine* qui joue, ce sont *les enfants* : pluriel.
+- **Un pronom s'intercale** : *Mes amis **les** regard**ent**.* *Les* est un complément, pas le sujet : le verbe s'accorde avec *mes amis*.
+- **Le sujet est placé après le verbe** (inversé) : *Dans la forêt vivaient **des loups**.* Qui est-ce qui vivait ? Des loups : pluriel.
+- **Plusieurs sujets** : le verbe se met au **pluriel**. *Léa et Tom **partent**.* Avec *toi et moi*, on utilise *nous* : *Toi et moi **partons**.*
+- **Le sujet est « qui »** : le verbe s'accorde avec le mot que *qui* remplace. *C'est moi qui **suis** venu. C'est toi qui **as** gagné.*
+
+</div>
+
+## Les terminaisons à connaître au présent
+
+- Avec **je** : souvent *-e* ou *-s* (*je chante, je finis*).
+- Avec **tu** : presque toujours **-s** (*tu chantes, tu finis*), sauf *tu peux, tu veux, tu vaux* (-x).
+- Avec **il, elle, on** : *-e, -t* ou *-d* (*il chante, il finit, il prend*).
+- Avec **ils, elles** : toujours **-nt** (*ils chantent, ils finissent*).
+
+## Exemple guidé
+
+*Chaque matin, les élèves de la classe de Mme Martin arrivent à huit heures. Dans la cour les attendent leurs camarades. Léa et moi courons les rejoindre.*
+- *arrivent* : sujet *les élèves* (pas *Mme Martin*), pluriel.
+- *attendent* : sujet inversé *leurs camarades*, pluriel ; *les* est un complément.
+- *courons* : deux sujets dont *moi* → *nous*.
 
 ## Les pièges
 
-- Ne pas accorder avec le mot le plus proche.
-- Le pronom « les » placé devant le verbe n'est pas le sujet.
-- Deux sujets singuliers reliés par « et » donnent un verbe au pluriel.
+- Ne pas accorder le verbe avec le mot **juste avant** : vérifie toujours avec « qui est-ce qui ? ».
+- *Les* devant un verbe est souvent un **pronom complément**, pas le sujet.
+- *On* se conjugue toujours à la 3e personne du **singulier** : *on chante*.
