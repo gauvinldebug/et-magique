@@ -58,6 +58,22 @@ Le soleil ne brille pas la nuit, le vent ne souffle pas toujours. Pour suivre la
 
 Chaque choix pèse plusieurs critères à la fois : émissions, coût, sécurité d'approvisionnement, déchets, emprise au sol, acceptation par les habitants. La science fournit les chiffres ; la décision finale est un choix de société.
 
+## Exemple guidé
+
+Un foyer consomme 5 000 kWh d'électricité par an. Calcule ses émissions de CO₂ selon que cette électricité vient du charbon, du gaz, du photovoltaïque ou du nucléaire, avec les ordres de grandeur du tableau.
+
+1. **La méthode** : émissions = énergie × émissions par kWh.
+2. **Charbon** : $5\,000 \times 1\,000\ \mathrm{g} = 5\,000\ \mathrm{kg}$, soit 5 tonnes.
+3. **Gaz** : $5\,000 \times 450\ \mathrm{g} = 2\,250\ \mathrm{kg}$, environ 2,3 tonnes.
+4. **Photovoltaïque** : $5\,000 \times 40\ \mathrm{g} = 200\ \mathrm{kg}$.
+5. **Nucléaire** : $5\,000 \times 10\ \mathrm{g} = 50\ \mathrm{kg}$.
+
+Il y a un facteur 100 entre la source la plus émettrice et la moins émettrice.
+
+## Retour au problème
+
+<mark>On compare les sources sur plusieurs critères à la fois</mark> : émissions de CO₂, disponibilité à toute heure, coût, déchets, place occupée. Le soir d'hiver sans vent, il faut des sources pilotables ou du stockage : c'est là que se jouent les choix.
+
 ## Les pièges
 
 - Renouvelable ne veut pas dire zéro impact.

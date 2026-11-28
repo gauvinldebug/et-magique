@@ -96,6 +96,21 @@ La deuxième loi est le pont entre les causes (les forces) et le mouvement (l'ac
 3. écrire $\sum \vec{F} = m\vec{a}$ et projeter sur les axes ;
 4. intégrer deux fois avec les conditions initiales.
 
+## Exemple guidé
+
+Un mobile de 0,50 kg se déplace en ligne droite selon $x(t) = 2t^2 + 3t$ (en mètres). Calcule sa vitesse, son accélération et la force totale. Puis une voiture prend un virage de rayon 50 m à 20 m/s constants : que vaut son accélération ?
+
+1. **La vitesse** est la dérivée de la position : $v(t) = 4t + 3$. À $t = 2\ \mathrm{s}$, $v = 11\ \mathrm{m/s}$.
+2. **L'accélération** est la dérivée de la vitesse : $a = 4\ \mathrm{m/s^2}$, constante. Le mouvement est rectiligne uniformément accéléré.
+3. **La deuxième loi de Newton** : $\sum F = ma = 0{,}50 \times 4 = 2{,}0\ \mathrm{N}$.
+4. **Dans le virage** : la vitesse est constante en valeur, mais elle change de direction. Dans le repère de Frenet, $a_t = 0$ et $a_n = \dfrac{v^2}{R} = \dfrac{20^2}{50} = 8{,}0\ \mathrm{m/s^2}$, vers le centre du virage.
+
+Une vitesse constante en valeur ne veut pas dire une accélération nulle : dans un virage, c'est la direction qui change.
+
+## Retour au problème
+
+<mark>La dérivée donne la vitesse et l'accélération à chaque instant</mark>, et la deuxième loi de Newton relie cette accélération aux forces. Dans l'autre sens, connaissant les forces, on remonte à l'accélération, puis à la vitesse et à la position.
+
 ## Les pièges
 
 - Accélération nulle ne veut pas dire vitesse nulle : un objet peut aller vite à vitesse constante, en ligne droite.

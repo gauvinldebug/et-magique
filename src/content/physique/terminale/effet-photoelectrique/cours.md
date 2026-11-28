@@ -84,6 +84,21 @@ avec l'éclairement énergétique $E$ en $\mathrm{W \cdot m^{-2}}$ et la surface
 
 Le rendement des panneaux courants est de l'ordre de 15 à 22 %. Une cellule a une **caractéristique** $I = f(U)$ ; le point où le produit $U \times I$ est maximal est le **point de puissance maximale**.
 
+## Exemple guidé
+
+On éclaire la plaque de zinc ($W = 4{,}3\ \mathrm{eV}$) avec un ultraviolet de 250 nm, puis avec une lumière rouge de 650 nm. Que se passe-t-il ?
+
+1. **L'énergie d'un photon** : $E = \dfrac{hc}{\lambda}$. Pour 250 nm, $E = \dfrac{6{,}63 \times 10^{-34} \times 3{,}00 \times 10^8}{250 \times 10^{-9}} \approx 7{,}96 \times 10^{-19}\ \mathrm{J}$, soit environ 4,97 eV.
+2. **Comparaison avec $W$** : $4{,}97 > 4{,}3$, l'électron peut sortir.
+3. **Son énergie cinétique maximale** : $E_{c,\max} = 4{,}97 - 4{,}3 \approx 0{,}7\ \mathrm{eV}$.
+4. **Pour 650 nm** : $E \approx 1{,}91\ \mathrm{eV} < 4{,}3\ \mathrm{eV}$. <mark>Aucun électron ne sort, quelle que soit l'intensité.</mark>
+
+Augmenter l'intensité, c'est envoyer plus de photons, pas des photons plus énergétiques. Chaque photon agit seul.
+
+## Retour au problème
+
+Le photon est une pièce unique, glissée une par une dans le distributeur : <mark>s'il n'a pas la valeur suffisante, en envoyer mille ne change rien</mark>. C'est ce qu'Einstein a proposé en 1905, et c'est ce qui lui a valu le prix Nobel.
+
 ## Les pièges
 
 - L'intensité lumineuse joue sur le **nombre** d'électrons, la fréquence sur leur **énergie**.

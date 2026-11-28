@@ -103,6 +103,21 @@ $$
 
 Le café refroidit vite au début, puis de plus en plus lentement, et sa température tend vers celle de la pièce. On retrouve l'exponentielle de la [cinétique](/physique/terminale/cinetique-chimique/cours/) et de la [radioactivité](/physique/terminale/decroissance-radioactive/cours/).
 
+## Exemple guidé
+
+Un mur de $10\ \mathrm{m^2}$ sépare une pièce à 20 °C de l'extérieur à 0 °C. Compare le flux thermique à travers 20 cm de béton ($\lambda = 1{,}75\ \mathrm{W \cdot m^{-1} \cdot K^{-1}}$) et à travers 10 cm de polystyrène ($\lambda = 0{,}040$).
+
+1. **La résistance thermique** d'une paroi plane : $R_{th} = \dfrac{e}{\lambda S}$.
+2. **Le béton** : $R_{th} = \dfrac{0{,}20}{1{,}75 \times 10} \approx 0{,}011\ \mathrm{K/W}$.
+3. **Le polystyrène** : $R_{th} = \dfrac{0{,}10}{0{,}040 \times 10} = 0{,}25\ \mathrm{K/W}$.
+4. **Les flux** : $\Phi = \dfrac{\Delta T}{R_{th}}$. Béton seul : $\dfrac{20}{0{,}011} \approx 1\,750\ \mathrm{W}$. Polystyrène : $\dfrac{20}{0{,}25} = 80\ \mathrm{W}$.
+
+En plaçant les deux couches l'une derrière l'autre, les résistances s'additionnent, et c'est l'isolant qui fait presque tout le travail.
+
+## Retour au problème
+
+Le café refroidit vite au début parce que <mark>le flux de chaleur est proportionnel à l'écart de température</mark>, qui diminue ensuite. La pompe chauffe parce qu'on fournit un travail au gaz, qui augmente son énergie interne. La maison mal isolée a une faible résistance thermique : elle laisse fuir des kilowatts.
+
 ## Les pièges
 
 - Températures en **kelvins** dans $PV = nRT$ ; volumes en $\mathrm{m^3}$.

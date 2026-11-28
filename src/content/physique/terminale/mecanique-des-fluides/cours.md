@@ -87,6 +87,21 @@ Dans un tube qui se rétrécit (un **tube de Venturi**), le fluide accélère da
 
 Un autre résultat classique, la **formule de Torricelli** : l'eau qui sort par un petit trou à une profondeur $h$ sous la surface libre d'un grand réservoir a une vitesse $v = \sqrt{2 g h}$, la même que si elle était tombée en chute libre de la hauteur $h$.
 
+## Exemple guidé
+
+Un tuyau d'arrosage de 2,0 cm de diamètre intérieur débite de l'eau à $1{,}0\ \mathrm{m/s}$. Avec ton pouce, tu réduis la sortie à $0{,}50\ \mathrm{cm^2}$. À quelle vitesse l'eau sort-elle ?
+
+1. **La section du tuyau** : $S_1 = \pi r^2 = \pi \times (0{,}010)^2 \approx 3{,}1 \times 10^{-4}\ \mathrm{m^2}$.
+2. **Le débit** : $D = S_1 \times v_1 \approx 3{,}1 \times 10^{-4}\ \mathrm{m^3/s}$, soit environ 0,31 L par seconde.
+3. **La conservation du débit** : $S_1v_1 = S_2v_2$, avec $S_2 = 0{,}50 \times 10^{-4}\ \mathrm{m^2}$.
+4. **La vitesse de sortie** : $v_2 = \dfrac{3{,}1 \times 10^{-4}}{5{,}0 \times 10^{-5}} \approx 6{,}3\ \mathrm{m/s}$, six fois plus vite.
+
+On suppose le débit inchangé quand on bouche à moitié : c'est à peu près vrai avec la pression du réseau.
+
+## Retour au problème
+
+<mark>Le paquebot flotte car il déplace un volume d'eau dont le poids égale le sien</mark> : c'est la poussée d'Archimède. Le pouce réduit la section, l'eau accélère. Entre la voiture et le camion, l'air s'engouffre plus vite, sa pression baisse : c'est l'effet Venturi, qui pousse la voiture vers le camion.
+
 ## Les pièges
 
 - Le volume dans $\Pi$ est le volume **immergé**, et la masse volumique celle du **fluide**, pas de l'objet.

@@ -103,6 +103,21 @@ On s'en sert pour mesurer des vitesses : radars routiers, échographie Doppler d
 
 <div class="labo" data-labo="doppler"></div>
 
+## Exemple guidé
+
+Une enceinte produit 70 dB à l'endroit où tu te trouves. On en ajoute une seconde identique. Puis une ambulance émet un son de 440 Hz et s'approche à 20 m/s. Que perçois-tu dans les deux cas ? Célérité du son : 340 m/s.
+
+1. **Deux enceintes** : l'intensité sonore double. $L = 70 + 10\log 2 \approx 73\ \mathrm{dB}$. Doubler l'intensité ajoute seulement 3 dB.
+2. **L'effet Doppler** à l'approche : $f_R = \dfrac{f_E}{1 - \frac{v}{c}} = \dfrac{440}{1 - \frac{20}{340}} \approx 468\ \mathrm{Hz}$.
+3. **À l'éloignement** : $f_R = \dfrac{440}{1 + \frac{20}{340}} \approx 416\ \mathrm{Hz}$.
+4. **Le saut perçu** au passage : de 468 à 416 Hz, soit environ 50 Hz, assez pour que l'oreille l'entende nettement.
+
+Les décibels ne s'additionnent pas : 70 dB plus 70 dB ne font pas 140 dB, mais 73 dB.
+
+## Retour au problème
+
+<mark>La sirène paraît plus aiguë quand elle approche, plus grave quand elle s'éloigne</mark> : c'est l'effet Doppler. La voix passe par la porte entrouverte grâce à la diffraction, car sa longueur d'onde (de l'ordre du mètre) est comparable à l'ouverture. La bulle se colore par interférences entre les lumières réfléchies par ses deux faces.
+
 ## Les pièges
 
 - Les décibels ne s'additionnent pas : on additionne les **intensités**, puis on recalcule $L$.

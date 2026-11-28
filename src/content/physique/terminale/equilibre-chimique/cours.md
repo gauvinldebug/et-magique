@@ -76,6 +76,21 @@ Le **taux d'avancement final** $\tau = \dfrac{x_f}{x_{\max}}$ dit si la transfor
 
 Ordre de grandeur utile : si $K > 10^4$, la transformation peut généralement être considérée comme **totale** ; si $K < 10^{-4}$, elle est très peu avancée. Entre les deux, on a un équilibre avec des quantités notables de réactifs et de produits. Ce critère reste indicatif, $\tau$ dépend aussi des quantités initiales.
 
+## Exemple guidé
+
+On mélange 1,0 mol d'acide éthanoïque et 1,0 mol d'éthanol : $\text{acide} + \text{alcool} \rightleftharpoons \text{ester} + \text{eau}$, avec $K = 4{,}0$. Dans quel sens évolue le système ? Quel avancement à l'équilibre ? Puis on ajoute 1,0 mol d'eau.
+
+1. **Au départ**, il n'y a ni ester ni eau : $Q_{r,i} = 0 < K$. Le système évolue dans le **sens direct**.
+2. **À l'équilibre**, avec un avancement $x$ : $\dfrac{x \times x}{(1 - x)(1 - x)} = 4{,}0$, donc $\dfrac{x}{1 - x} = 2$, soit $x = \dfrac{2}{3} \approx 0{,}67\ \mathrm{mol}$.
+3. **Le rendement** : 67 %, la réaction n'est pas totale.
+4. **On ajoute 1,0 mol d'eau** : $Q_r = \dfrac{\frac{2}{3} \times \frac{5}{3}}{\frac{1}{3} \times \frac{1}{3}} = 10 > K$. Le système évolue dans le **sens inverse** : une partie de l'ester est hydrolysée.
+
+La comparaison de $Q_r$ et de $K$ suffit toujours à prévoir le sens. Le système avance jusqu'à ce que $Q_r$ atteigne $K$.
+
+## Retour au problème
+
+La réaction ne s'arrête pas en route : <mark>elle continue dans les deux sens, à la même vitesse</mark>. Les deux salles échangent autant de monde dans chaque direction. Ajouter un réactif ou un produit modifie $Q_r$, et le système repart dans le sens qui le ramène vers $K$.
+
 ## Les pièges
 
 - L'eau (solvant) et les solides ne figurent **pas** dans $Q_r$.

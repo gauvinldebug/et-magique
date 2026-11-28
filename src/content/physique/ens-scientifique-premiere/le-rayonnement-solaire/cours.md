@@ -56,6 +56,19 @@ Pour le Soleil, $\lambda_{\max} \approx 500$ nm, d'où une température de surfa
 
 Le spectre du Soleil présente aussi des raies sombres : ce sont les éléments de son atmosphère qui absorbent certaines longueurs d'onde. On y a découvert l'hélium avant de le trouver sur Terre.
 
+## Exemple guidé
+
+Le Soleil perd environ $4{,}3 \times 10^9\ \mathrm{kg}$ de masse chaque seconde. Quelle puissance rayonne-t-il ? Puis, sa surface est à 5 800 K : à quelle longueur d'onde émet-il le plus ? (Loi de Wien : $\lambda_{\max} \times T = 2{,}9 \times 10^{-3}\ \mathrm{m \cdot K}$.)
+
+1. **L'énergie libérée en une seconde** : $E = \Delta m \times c^2 = 4{,}3 \times 10^9 \times (3{,}0 \times 10^8)^2 \approx 3{,}9 \times 10^{26}\ \mathrm{J}$.
+2. **La puissance** : cette énergie est libérée chaque seconde, donc $P \approx 3{,}9 \times 10^{26}\ \mathrm{W}$.
+3. **La loi de Wien** : $\lambda_{\max} = \dfrac{2{,}9 \times 10^{-3}}{5\,800} = 5{,}0 \times 10^{-7}\ \mathrm{m}$, soit 500 nm.
+4. **L'interprétation** : 500 nm est au milieu du visible, dans le vert-bleu. Le Soleil émet aussi beaucoup dans les autres couleurs : le mélange paraît blanc.
+
+## Retour au problème
+
+<mark>Le Soleil brille par fusion nucléaire</mark> : dans son cœur, des noyaux d'hydrogène fusionnent en hélium, et une petite partie de la masse devient énergie. Il perd des milliards de kilogrammes par seconde, mais sa masse est si grande qu'il peut continuer ainsi pendant des milliards d'années.
+
 ## Les pièges
 
 - Pas de combustion dans le Soleil : c'est de la fusion.

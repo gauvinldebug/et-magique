@@ -78,6 +78,20 @@ Quand l'intensité est multipliée par 10, le niveau augmente de 10 dB. Quand el
 
 Le pavillon capte le son, le tympan vibre, les osselets amplifient la vibration, et dans la cochlée, des cellules ciliées la transforment en message nerveux. Ces cellules ne repoussent pas : un son trop fort trop longtemps les détruit pour toujours.
 
+## Exemple guidé
+
+Une corde de guitare joue un la de fréquence fondamentale $220\ \mathrm{Hz}$. Calcule la période et les fréquences des trois premiers harmoniques. À quelle distance est-on du musicien si le son met 0,50 s pour arriver ?
+
+1. **La période** : $T = \dfrac{1}{f} = \dfrac{1}{220} \approx 4{,}5 \times 10^{-3}\ \mathrm{s}$, soit 4,5 ms.
+2. **Les harmoniques** : $2f_1 = 440\ \mathrm{Hz}$, $3f_1 = 660\ \mathrm{Hz}$, $4f_1 = 880\ \mathrm{Hz}$.
+3. **La distance** : le son se propage dans l'air à environ $340\ \mathrm{m/s}$, donc $d = 340 \times 0{,}50 = 170\ \mathrm{m}$.
+
+Un piano qui joue la même note a les mêmes fréquences, mais pas avec les mêmes amplitudes : son spectre n'a pas la même forme.
+
+## Retour au problème
+
+<mark>Ce qui voyage, c'est une vibration de l'air, de proche en proche</mark> : dans le vide, il n'y a rien à faire vibrer. La guitare et le piano ont la même fondamentale, mais leurs harmoniques n'ont pas la même importance : c'est le timbre.
+
 ## Les pièges
 
 - Ce n'est pas l'air qui voyage, c'est la vibration.

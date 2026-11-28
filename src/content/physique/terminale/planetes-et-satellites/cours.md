@@ -92,6 +92,21 @@ Un satellite **géostationnaire** reste immobile pour un observateur terrestre. 
 
 La troisième loi impose alors le rayon de l'orbite : $r \approx 42\,200$ km, soit une altitude d'environ 35 800 km.
 
+## Exemple guidé
+
+La Station spatiale internationale tourne à 400 km d'altitude. Calcule sa vitesse et sa période. Données : $G = 6{,}67 \times 10^{-11}\ \mathrm{SI}$, $M_T = 5{,}97 \times 10^{24}\ \mathrm{kg}$, $R_T = 6\,370\ \mathrm{km}$.
+
+1. **Le rayon de l'orbite** : $r = R_T + h = 6{,}77 \times 10^6\ \mathrm{m}$.
+2. **La deuxième loi de Newton** pour un mouvement circulaire uniforme : $\dfrac{GM_Tm}{r^2} = m\dfrac{v^2}{r}$, donc $v = \sqrt{\dfrac{GM_T}{r}}$.
+3. **La vitesse** : $v = \sqrt{\dfrac{6{,}67 \times 10^{-11} \times 5{,}97 \times 10^{24}}{6{,}77 \times 10^6}} \approx 7{,}67 \times 10^3\ \mathrm{m/s}$, soit près de 28 000 km/h.
+4. **La période** : $T = \dfrac{2\pi r}{v} \approx 5\,550\ \mathrm{s}$, soit environ 92 minutes.
+
+La masse de la Station disparaît du calcul : un boulon et la Station, sur la même orbite, vont à la même vitesse.
+
+## Retour au problème
+
+<mark>Plus un satellite est loin, plus il va lentement et plus sa période est longue.</mark> À 400 km, la Station fait le tour en 92 minutes ; à 35 800 km, la période atteint un jour et le satellite reste au-dessus du même point. Aucun ne tombe : ils tombent en permanence, mais vont assez vite pour toujours manquer la Terre.
+
 ## Les pièges
 
 - $r$ est la distance **entre les centres** : rayon de l'astre + altitude.

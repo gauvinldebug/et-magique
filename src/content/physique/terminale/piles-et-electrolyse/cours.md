@@ -95,6 +95,20 @@ La relation $Q = I\,\Delta t = n(\mathrm{e^-})\,\mathcal{F}$ s'applique aussi : 
 
 Un **accumulateur** (batterie de téléphone, de voiture) fonctionne en pile quand il se décharge, et en électrolyseur quand on le recharge : on fait remonter la luge pour pouvoir redescendre. L'énergie électrique est ainsi **stockée** sous forme chimique.
 
+## Exemple guidé
+
+Une pile Daniell contient 0,65 g de zinc, réactif limitant. Quelle charge peut-elle débiter ? Combien de temps à $I = 0{,}10\ \mathrm{A}$ ? Données : $M(\mathrm{Zn}) = 65{,}4\ \mathrm{g/mol}$, $F = 96\,500\ \mathrm{C/mol}$.
+
+1. **La réaction à l'anode** : $\mathrm{Zn} \rightarrow \mathrm{Zn^{2+}} + 2\,e^-$. Chaque atome de zinc libère 2 électrons.
+2. **La quantité de zinc** : $n = \dfrac{0{,}65}{65{,}4} \approx 9{,}9 \times 10^{-3}\ \mathrm{mol}$.
+3. **La quantité d'électrons** : $2n \approx 1{,}99 \times 10^{-2}\ \mathrm{mol}$.
+4. **La capacité** : $Q = n(e^-) \times F \approx 1{,}99 \times 10^{-2} \times 96\,500 \approx 1\,900\ \mathrm{C}$.
+5. **La durée** : $\Delta t = \dfrac{Q}{I} = \dfrac{1\,900}{0{,}10} = 19\,000\ \mathrm{s}$, environ 5 h 20.
+
+## Retour au problème
+
+<mark>On sépare les deux demi-réactions dans deux compartiments</mark> : les électrons cédés par le zinc doivent passer par le fil pour atteindre les ions cuivre, et ce passage est le courant. Recharger une batterie, c'est imposer un courant en sens inverse avec un générateur : l'électrolyse force la réaction dans le sens non spontané.
+
 ## Les pièges
 
 - Anode = **oxydation**, cathode = **réduction**, dans tous les cas. Ce sont les signes des bornes qui s'inversent entre pile et électrolyseur.

@@ -87,6 +87,21 @@ On fait l'inventaire des ions avant et après l'équivalence. Exemple : acide ch
 - **Avant** : chaque $\mathrm{HO^-}$ ajouté détruit un $\mathrm{H_3O^+}$ et apporte un $\mathrm{Na^+}$. Or $\lambda(\mathrm{H_3O^+})$ est bien plus grand que $\lambda(\mathrm{Na^+})$ : $\sigma$ **diminue**.
 - **Après** : on ajoute des $\mathrm{Na^+}$ et des $\mathrm{HO^-}$ qui ne réagissent plus : $\sigma$ **augmente**.
 
+## Exemple guidé
+
+On dilue un vinaigre 10 fois. On titre $10{,}0\ \mathrm{mL}$ de cette solution par de la soude à $0{,}100\ \mathrm{mol/L}$ : l'équivalence est atteinte pour $V_E = 10{,}0\ \mathrm{mL}$. Le vinaigre est-il bien « à 6 % » ?
+
+1. **La réaction** : $\mathrm{CH_3COOH} + \mathrm{HO^-} \rightarrow \mathrm{CH_3COO^-} + \mathrm{H_2O}$, une mole pour une mole.
+2. **À l'équivalence** : $c_{\text{dilué}} \times 10{,}0 = 0{,}100 \times 10{,}0$, donc $c_{\text{dilué}} = 0{,}100\ \mathrm{mol/L}$.
+3. **Le vinaigre** : il était 10 fois plus concentré, $c = 1{,}00\ \mathrm{mol/L}$.
+4. **En masse** : avec $M = 60\ \mathrm{g/mol}$, cela fait $60\ \mathrm{g}$ d'acide par litre, environ 6 g pour 100 g de vinaigre (sa masse volumique est proche de celle de l'eau).
+
+On dilue avant de titrer pour que le volume équivalent reste dans la burette et se lise avec précision.
+
+## Retour au problème
+
+<mark>Le titrage du vinaigre retrouve bien 6 g d'acide pour 100 g.</mark> Pour le sérum physiologique, sans réaction simple à exploiter, on peut mesurer sa conductivité et la comparer à une gamme étalon de solutions de sel.
+
 ## Les pièges
 
 - L'équivalence porte sur les **quantités de matière**, avec les coefficients stœchiométriques.

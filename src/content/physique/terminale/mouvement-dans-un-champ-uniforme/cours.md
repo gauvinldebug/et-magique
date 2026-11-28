@@ -85,6 +85,21 @@ Partant du repos, un électron accéléré sous une tension de quelques milliers
 
 En chute libre, la seule force est le poids, force conservative : l'énergie mécanique $E_m = \frac{1}{2}mv^2 + mgy$ se conserve. On retrouve ainsi une vitesse sans passer par les équations horaires.
 
+## Exemple guidé
+
+Un ballon est lancé depuis 2,0 m de haut, à $v_0 = 10\ \mathrm{m/s}$, avec un angle de $45°$. On néglige l'air. Établis les équations horaires et la hauteur maximale.
+
+1. **La deuxième loi de Newton** : seul le poids agit, donc $\vec{a} = \vec{g}$. Soit $a_x = 0$ et $a_y = -g$.
+2. **On intègre une fois** : $v_x = v_0\cos\alpha \approx 7{,}07\ \mathrm{m/s}$ (constante) et $v_y = -gt + v_0\sin\alpha$.
+3. **On intègre encore** : $x(t) = v_0\cos\alpha\,t$ et $y(t) = -\frac{1}{2}gt^2 + v_0\sin\alpha\,t + 2{,}0$.
+4. **Le sommet** : $v_y = 0$ pour $t_S = \dfrac{v_0\sin\alpha}{g} \approx 0{,}72\ \mathrm{s}$. On y trouve $y_S = 2{,}0 + \dfrac{(v_0\sin\alpha)^2}{2g} \approx 2{,}0 + 2{,}55 = 4{,}55\ \mathrm{m}$.
+
+En éliminant $t$ entre $x$ et $y$, on obtient l'équation de la trajectoire, une parabole.
+
+## Retour au problème
+
+<mark>Connaissant la vitesse et l'angle de tir, on calcule toute la trajectoire</mark>, et donc si le ballon passe dans le cercle. L'électron, dans un champ électrique uniforme, subit une force constante comme le ballon subit son poids : sa trajectoire est aussi une parabole.
+
 ## Les pièges
 
 - Au sommet, $v_y = 0$ mais $v_x = v_0\cos\alpha$ : la vitesse **n'est pas nulle**.

@@ -62,6 +62,21 @@ $E = P \times \Delta t$. En joules si $P$ est en watts et $\Delta t$ en secondes
 
 <mark>Une puissance, c'est un débit d'énergie</mark> : un radiateur de 2 kW allumé 3 h consomme 6 kWh.
 
+## Exemple guidé
+
+Un panneau photovoltaïque de $1{,}7\ \mathrm{m^2}$ reçoit $1\,000\ \mathrm{W/m^2}$ en plein soleil. Son rendement est de 20 %. Quelle puissance électrique fournit-il ? Quelle énergie en une journée équivalente à 4 h de plein soleil ?
+
+1. **La puissance reçue** : $1\,000 \times 1{,}7 = 1\,700\ \mathrm{W}$.
+2. **La puissance utile** : $\eta \times P_{\text{reçue}} = 0{,}20 \times 1\,700 = 340\ \mathrm{W}$.
+3. **L'énergie** : $E = P \times \Delta t = 0{,}34\ \mathrm{kW} \times 4\ \mathrm{h} \approx 1{,}4\ \mathrm{kWh}$.
+4. **Pour comparer** : une centrale thermique avec un rendement de 33 % et un alternateur à 95 % ont un rendement global de $0{,}33 \times 0{,}95 \approx 0{,}31$.
+
+Le rendement global d'une chaîne est toujours plus petit que le plus petit des rendements qui la composent.
+
+## Retour au problème
+
+<mark>Le barrage, l'éolienne et la centrale font tous tourner un alternateur</mark>, qui transforme une rotation en courant. Le panneau solaire convertit directement la lumière en électricité. À chaque étape, une partie de l'énergie part en chaleur : c'est le rendement qui dit combien.
+
 ## Les pièges
 
 - $\eta \le 1$, toujours.

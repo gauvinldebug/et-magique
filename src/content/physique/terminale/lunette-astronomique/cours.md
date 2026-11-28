@@ -76,6 +76,21 @@ L'image finale est **renversée** : c'est sans importance pour observer le ciel,
 
 Tous les rayons qui traversent l'objectif et ressortent de l'oculaire passent par un petit disque : l'image de l'objectif donnée par l'oculaire. C'est le **cercle oculaire**, l'endroit où placer l'œil pour recueillir le maximum de lumière.
 
+## Exemple guidé
+
+Une lunette a un objectif de focale $f'_1 = 900\ \mathrm{mm}$ et un oculaire de focale $f'_2 = 20\ \mathrm{mm}$. Calcule sa longueur et son grossissement. Sous quel angle voit-on la Lune, qui apparaît à l'œil nu sous $0{,}5°$ ?
+
+1. **Lunette afocale** : le foyer image de l'objectif est confondu avec le foyer objet de l'oculaire. La distance entre les lentilles vaut $f'_1 + f'_2 = 920\ \mathrm{mm}$.
+2. **Le grossissement** : $G = \dfrac{f'_1}{f'_2} = \dfrac{900}{20} = 45$.
+3. **L'angle** : $\theta' = G \times \theta = 45 \times 0{,}5° = 22{,}5°$.
+4. **Pour grossir plus** : on change d'oculaire. Avec $f'_2 = 10\ \mathrm{mm}$, $G = 90$.
+
+L'objectif donne une image intermédiaire réelle et renversée de la Lune, dans son plan focal ; l'oculaire l'observe comme une loupe.
+
+## Retour au problème
+
+<mark>La lunette ne rapproche pas la Lune : elle agrandit l'angle sous lequel on la voit.</mark> Sous 22°, les cratères deviennent visibles. L'image est à l'envers parce que l'image intermédiaire formée par l'objectif est renversée, et l'oculaire ne la retourne pas.
+
 ## Les pièges
 
 - Afocale : $F'_1 = F_2$. Ne pas confondre avec $F_1 = F'_2$.
