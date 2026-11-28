@@ -1,11 +1,15 @@
 ---
-// astrolabcours.fr : l'accueil. Le titre et la recherche, puis « Tu es en » (la classe) et les matières
-// de cette classe, la nouvelle vidéo et le défi du jour. Toutes les matières sont sur /matieres/.
+// astrolabcours.fr : l'accueil. Le grand titre animé, la nouvelle vidéo, l'histoire qui défile (un chapitre
+// en quatre temps), puis « Tu es en » et les affiches des matières de cette classe, et la chaîne.
+// Toutes les matières, rangées par dossiers, sont sur /matieres/.
 import Base from '../layouts/Base.astro';
 import Recherche from '../components/Recherche.astro';
 import DerniereVideo from '../components/DerniereVideo.astro';
+import Histoire from '../components/Histoire.astro';
+import Reseaux from '../components/Reseaux.astro';
+import DosPoster from '../components/DosPoster.astro';
+import QRCode from 'qrcode';
 import { MATIERES, SITE } from '../data/site';
-import { AFFICHES } from '../data/affiches';
 import { chapitresPublies } from '../lib/contenu';
 
 const publies = await chapitresPublies();
@@ -15,76 +19,103 @@ const CLASSES = [
 ];
 const actives = MATIERES.filter((m) => m.active);
 // Pour chaque matière : le nombre de chapitres en ligne par classe.
-const tuiles = actives.map((m) => {
+const affiches = actives.map((m) => {
   const par: Record<string, number> = {};
   for (const c of CLASSES) par[c.slug] = publies.filter((p) => p.matiere === m.slug && p.niveau === c.slug).length;
   const total = publies.filter((p) => p.matiere === m.slug).length;
-  const a = AFFICHES[m.slug] ?? { fond: 'var(--ink)', txt: '#fff', forme: '' };
-  return { m, par, total, a };
+  return { m, par, total };
 }).filter((t) => t.total > 0);
 const principale = actives.find((m) => m.youtube)!;
 const abonnement = principale.youtube ? `${principale.youtube}?sub_confirmation=1` : '';
+const qr = abonnement ? await QRCode.toString(abonnement, { type: 'svg', margin: 1, errorCorrectionLevel: 'M', color: { dark: '#000000', light: '#FFFFFF' } }) : '';
 ---
 <Base titre={`${SITE.nom} : les cours de la 6e à la terminale, enfin clairs`} description={`${SITE.nom} : vidéos, cours, exercices corrigés et QCM gratuits, de la 6e à la terminale et pour le bac. Sans compte, sans publicité.`} actif="accueil">
-  <section class="h-hero">
-    <svg class="h-formes" viewBox="0 0 400 300" preserveAspectRatio="xMaxYMin slice" aria-hidden="true">
-      <circle cx="330" cy="40" r="120" fill="#F2E94E" />
-      <polygon points="250,300 300,210 350,300" fill="#FF7AA8" />
+  <header class="ah ah-accueil" data-scroll>
+    <svg class="ah-formes" viewBox="0 0 800 760" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+      <circle class="f-rond" cx="540" cy="250" r="330" fill="#F2E94E" />
+      <polygon class="f-tri" points="120,760 370,330 620,760" fill="#FF7AA8" />
+      <path class="f-courbe" d="M0 800 Q 360 -260 840 640" fill="none" stroke="#fff" stroke-width="10" pathLength="1" />
+      <rect class="f-carre" x="600" y="520" width="150" height="150" fill="#1A1A40" />
     </svg>
-    <div class="wrap h-hero-in">
-      <h1>Les cours de la 6e à la terminale, enfin clairs.</h1>
-      <div class="h-rq"><Recherche id="rq-site" matiere="toutes" placeholder="Un chapitre, une notion…" /></div>
-      <p class="h-sous">Gratuit, sans compte, sans publicité.</p>
-    </div>
-  </section>
-
-  <section class="wrap h-mat" aria-labelledby="t-mat" data-accueil>
-    <div class="h-classe">
-      <p class="k" id="t-classe">Tu es en</p>
-      <div class="b-chips" role="group" aria-labelledby="t-classe">
-        {CLASSES.map((c) => <button type="button" class="b-chip" aria-pressed="false" data-classe={c.slug}>{c.court}</button>)}
+    <div class="wrap">
+      <div class="ah-corps">
+        <h1>Les cours de la 6e à la terminale, enfin clairs.</h1>
+        <div class="ah-cta">
+          <a class="btn jaune grand" href="#matieres">Choisir ma matière</a>
+          <span>Gratuit, sans compte, sans publicité.</span>
+        </div>
+        <div class="ah-rq"><Recherche id="rq-site" matiere="toutes" placeholder="Un chapitre, une notion…" /></div>
       </div>
     </div>
-    <h2 class="b-h2" id="t-mat"><span data-titre-mat>Les matières</span></h2>
-    <ul class="h-tuiles">
-      {tuiles.map((t) => (
-        <li data-matiere={t.m.slug} data-par={JSON.stringify(t.par)} data-total={t.total}>
-          <a class="h-tuile" href={`/${t.m.slug}/`} style={`--fond:${t.a.fond};--txt:${t.a.txt}`}>
-            <span class="h-tuile-forme" aria-hidden="true"><Fragment set:html={t.a.forme} /></span>
-            <b>{t.m.nom}</b>
-            <small data-nb>{t.total} chapitres</small>
-          </a>
-        </li>
-      ))}
-    </ul>
-    <p class="h-vide" hidden data-vide>Pas encore de matière en ligne pour cette classe. <a href="/demandes/">Dis-nous ce que tu veux en premier.</a></p>
-    <a class="b-plus" href="/matieres/">Toutes les matières ({MATIERES.length}), collège, lycée, spécialités <span aria-hidden="true">→</span></a>
-  </section>
+  </header>
 
   {principale.youtube && (
-    <section class="h-video" aria-labelledby="t-nv">
-      <div class="wrap h-video-in">
-        <div>
-          <div class="h-video-tete">
-            <h2 class="b-h2" id="t-nv">Nouvelle vidéo</h2>
-            <a class="btn noir" href={abonnement} target="_blank" rel="noopener" data-umami-event="chaine-accueil">S'abonner à la chaîne</a>
-          </div>
-          <DerniereVideo matiere={principale.slug} compact />
+    <section class="nv-accueil" aria-labelledby="t-nv">
+      <div class="wrap">
+        <div class="h-video-tete">
+          <p class="profil-k" id="t-nv">Nouvelle vidéo</p>
+          <a class="btn noir" href={abonnement} target="_blank" rel="noopener" data-umami-event="chaine-accueil">S'abonner à la chaîne</a>
         </div>
-        <aside class="h-cote">
-          <a class="b-carte rose" href="/maths/#defi" data-defi-lien>
-            <span class="k">Défi du jour</span>
-            <b>Une question par jour, une série à tenir.</b>
-            <span class="btn jaune">Jouer</span>
-          </a>
-          <div class="b-carte">
-            <span class="k">Dans chaque chapitre</span>
-            <ul class="h-quoi"><li>La vidéo</li><li>Le cours</li><li>Les exercices corrigés</li><li>Le QCM et la fiche</li></ul>
-          </div>
-        </aside>
+        <DerniereVideo matiere={principale.slug} />
       </div>
     </section>
   )}
+
+  <Histoire />
+
+  <div class="portail-p">
+    <div class="wrap">
+      <section class="bloc h-mat" id="matieres" aria-labelledby="t-mat" data-accueil>
+        <h2 id="t-mat"><span data-titre-mat>Choisis ta matière.</span></h2>
+        <div class="h-classe">
+          <p class="k" id="t-classe">Tu es en</p>
+          <div class="b-chips" role="group" aria-labelledby="t-classe">
+            {CLASSES.map((c) => <button type="button" class="b-chip" aria-pressed="false" data-classe={c.slug}>{c.court}</button>)}
+          </div>
+        </div>
+        <ul class="dos-affiches h-affiches">
+          {affiches.map((t, i) => (
+            <DosPoster slug={t.m.slug} nom={t.m.nom} i={i} texte={`${t.total} chapitres`} par={t.par} total={t.total} />
+          ))}
+        </ul>
+        <p class="h-vide" hidden data-vide>Pas encore de matière en ligne pour cette classe. <a href="/demandes/">Dis-nous ce que tu veux en premier.</a></p>
+        <a class="b-plus" href="/matieres/">Toutes les matières ({MATIERES.length}), collège, lycée, spécialités <span aria-hidden="true">→</span></a>
+      </section>
+
+      <section class="h-duo" aria-label="Chaque jour">
+        <a class="b-carte rose h-defi" href="/maths/#defi" data-defi-lien>
+          <span class="k">Défi du jour</span>
+          <b>Une question par jour, une série à tenir.</b>
+          <span class="btn jaune">Jouer</span>
+        </a>
+        <div class="b-carte h-quoi-carte">
+          <span class="k">Dans chaque chapitre</span>
+          <ul class="h-quoi"><li>La vidéo</li><li>Le cours</li><li>Les exercices corrigés</li><li>Le QCM et la fiche</li></ul>
+        </div>
+      </section>
+
+      {principale.youtube && (
+        <section class="p-chaine" id="chaine" aria-labelledby="t-chaine" data-scroll>
+          <svg class="p-chaine-formes" viewBox="0 0 400 300" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+            <circle class="f-rond" cx="330" cy="250" r="120" fill="#FF7AA8" />
+            <rect class="f-carre" x="200" y="200" width="80" height="80" fill="#2B2BD9" />
+          </svg>
+          <div class="p-chaine-txt">
+            <h2 id="t-chaine">Ne rate aucun nouveau chapitre.</h2>
+            <p>Abonne-toi à {SITE.nom} sur YouTube pour être prévenu dès qu'une vidéo sort.</p>
+            <div class="a-cta">
+              <a class="btn" href={abonnement} target="_blank" rel="noopener" data-umami-event="chaine-portail">S'abonner sur YouTube</a>
+            </div>
+            <div class="portail-reseaux"><span>Aussi sur</span><Reseaux matiere={principale.slug} libelles /></div>
+          </div>
+          <figure class="chaine-qr">
+            <Fragment set:html={qr} />
+            <figcaption>Scanne avec ton téléphone</figcaption>
+          </figure>
+        </section>
+      )}
+    </div>
+  </div>
 </Base>
 
 <script>
@@ -93,27 +124,27 @@ const abonnement = principale.youtube ? `${principale.youtube}?sub_confirmation=
   if (racine) {
     const NOMS: Record<string, string> = { '6e': 'de 6e', '5e': 'de 5e', '4e': 'de 4e', '3e': 'de 3e', seconde: 'de seconde', premiere: 'de première', terminale: 'de terminale' };
     const chips = [...racine.querySelectorAll<HTMLButtonElement>('[data-classe]')];
-    const tuiles = [...racine.querySelectorAll<HTMLElement>('li[data-matiere]')];
+    const affiches = [...racine.querySelectorAll<HTMLElement>('li[data-par]')];
     const defi = document.querySelector<HTMLAnchorElement>('[data-defi-lien]');
     const montrer = () => {
       const p = lire();
       const classe = p?.classe ?? '';
       chips.forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.classe === classe)));
       let n = 0;
-      tuiles.forEach((li) => {
+      affiches.forEach((li) => {
         const par: Record<string, number> = JSON.parse(li.dataset.par || '{}');
         const a = li.querySelector<HTMLAnchorElement>('a')!;
         const nb = li.querySelector<HTMLElement>('[data-nb]')!;
         const m = li.dataset.matiere!;
-        if (!classe) {
-          li.hidden = false; a.href = `/${m}/`; nb.textContent = `${li.dataset.total} chapitres`; n++;
-          return;
-        }
-        const k = par[classe] ?? 0;
+        const k = classe ? par[classe] ?? 0 : Number(li.dataset.total);
         li.hidden = k === 0;
-        if (k) { n++; a.href = `/${m}/${classe}/`; nb.textContent = `${k} chapitre${k > 1 ? 's' : ''}`; }
+        if (!k) return;
+        li.style.setProperty('--i', String(Math.min(n, 8)));
+        n++;
+        a.href = classe ? `/${m}/${classe}/` : `/${m}/`;
+        nb.textContent = `${k} chapitre${k > 1 ? 's' : ''}`;
       });
-      racine.querySelector('[data-titre-mat]')!.textContent = classe ? `Tes matières ${NOMS[classe]}` : 'Les matières';
+      racine.querySelector('[data-titre-mat]')!.textContent = classe ? `Tes matières ${NOMS[classe]}.` : 'Choisis ta matière.';
       racine.querySelector<HTMLElement>('[data-vide]')!.hidden = n > 0;
       if (defi) defi.href = classe ? `/maths/${classe}/#defi` : '/maths/#defi';
     };
@@ -121,7 +152,7 @@ const abonnement = principale.youtube ? `${principale.youtube}?sub_confirmation=
       const p = lire();
       const classe = c.dataset.classe!;
       if (p?.classe === classe) ecrire(null);
-      else ecrire({ classe, specialites: p?.classe === classe ? p.specialites : [], difficultes: [], tout: false });
+      else ecrire({ classe, specialites: [], difficultes: [], tout: false });
       dispatchEvent(new Event('profil-change'));
     }));
     montrer();
