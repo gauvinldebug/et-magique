@@ -30,7 +30,8 @@ const ld = {
     { '@type': 'WebSite', '@id': `${site.origin}/#site`, name: SITE.nom, alternateName: SITE.autresNoms, url: site.origin, inLanguage: 'fr-FR', publisher: { '@id': `${site.origin}/#org` } },
   ],
 };
-const umamiId = import.meta.env.PUBLIC_UMAMI_ID;
+// Identifiant public du site dans Umami Cloud (compte de Louison). Une variable de build peut le remplacer.
+const umamiId = import.meta.env.PUBLIC_UMAMI_ID || '168bb0b3-64a6-4454-b62a-f9d588df3aa4';
 const umamiSrc = import.meta.env.PUBLIC_UMAMI_SRC || 'https://cloud.umami.is/script.js';
 const pleinTitre = titre.toLowerCase().includes(SITE.nom.toLowerCase()) ? titre : `${titre} · ${marque(getMatiere(matiere) ? matiere : 'maths')}`;
 ---
