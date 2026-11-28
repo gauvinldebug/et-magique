@@ -1,0 +1,25 @@
+exercices:
+- titre: Repérer les indices
+  difficulte: 1
+  type: application
+  enonce: Dans un paysage, une maison cache en partie une colline, et des montagnes bleutées sont au fond. Quels indices de profondeur sont utilisés ?
+  indice: Liste du cours.
+  etapes:
+  - type: calcul
+    titre: Réponse
+    texte: Superposition (la maison devant la colline) et perspective atmosphérique (montagnes bleutées).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux indices suffisent déjà à créer la profondeur.</mark>
+- titre: Corriger un dessin
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève dessine une plage : le bateau au loin est aussi grand et détaillé que le seau au premier plan. Que conseiller ?'
+  indice: Taille et détails.
+  etapes:
+  - type: piege
+    titre: Le problème
+    texte: Le bateau semble flotter au même plan que le seau.
+  - type: conc
+    titre: Conseil
+    texte: <mark>Réduire le bateau, le placer près de l'horizon et simplifier ses détails.</mark>

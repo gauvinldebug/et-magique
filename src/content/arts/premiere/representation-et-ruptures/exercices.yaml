@@ -1,0 +1,25 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe un mouvement : un visage peint en vert et orange ; une guitare en facettes vue de plusieurs côtés ; un carré noir.'
+  indice: Couleur, forme, abstraction.
+  etapes:
+  - type: calcul
+    titre: Réponses
+    texte: Fauvisme ; cubisme ; abstraction (Malevitch).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque rupture libère un moyen de la peinture.</mark>
+- titre: Argumenter
+  difficulte: 2
+  type: methode
+  enonce: 'Réponds à : « Un carré noir, mon petit frère peut le faire. »'
+  indice: Idée, contexte, choix.
+  etapes:
+  - type: methode
+    titre: Arguments
+    texte: 'Le geste est simple, mais l''idée est neuve en son temps : réduire la peinture à l''essentiel et rompre avec l''imitation.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La valeur de l'œuvre tient à sa proposition, pas seulement à la difficulté technique.</mark>

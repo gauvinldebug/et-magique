@@ -1,0 +1,25 @@
+exercices:
+- titre: Choisir le plan
+  difficulte: 1
+  type: application
+  enonce: 'Quel plan choisir pour : montrer la peur d''un personnage ; présenter une ville ; montrer une clé qui tombe ?'
+  indice: Échelle du cadrage.
+  etapes:
+  - type: calcul
+    titre: Réponses
+    texte: Gros plan sur le visage ; plan d'ensemble ; très gros plan sur la clé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque plan a sa fonction.</mark>
+- titre: Point de vue
+  difficulte: 2
+  type: methode
+  enonce: Comment montrer un géant effrayant face à un enfant ?
+  indice: Où placer la caméra ?
+  etapes:
+  - type: methode
+    titre: Choix
+    texte: Contre-plongée sur le géant, vu par les yeux de l'enfant ; plongée sur l'enfant, vu par le géant.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le point de vue crée le rapport de force.</mark>

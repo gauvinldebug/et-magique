@@ -1,0 +1,28 @@
+questions:
+- question: Une œuvre in situ est…
+  choix:
+  - conçue pour un lieu précis
+  - exposée dans un musée
+  - forcément en plein air
+  - une peinture murale
+  bonne: 0
+  explication: Liée au lieu.
+  revoir: cours
+- question: Le Pont-Neuf a été emballé par…
+  choix:
+  - Christo et Jeanne-Claude
+  - Duchamp
+  - Buren
+  - Picasso
+  bonne: 0
+  explication: '1985.'
+  revoir: cours
+- question: Une sculpture en ronde-bosse…
+  choix:
+  - se regarde en tournant autour
+  - est attachée à un mur
+  - est plate
+  - est éphémère
+  bonne: 0
+  explication: Tous les côtés.
+  revoir: cours

@@ -1,0 +1,25 @@
+exercices:
+- titre: Vocabulaire
+  difficulte: 1
+  type: application
+  enonce: Une spirale de pierres sur une plage, emportée par la marée. Quels mots du cours s'appliquent ?
+  indice: Nature, temps.
+  etapes:
+  - type: calcul
+    titre: Réponse
+    texte: Land art, éphémère, in situ.
+  - type: conc
+    titre: Réponse
+    texte: <mark>On la connaîtra par la photographie.</mark>
+- titre: Le spectateur
+  difficulte: 2
+  type: methode
+  enonce: Explique la différence entre regarder un tableau et vivre une installation.
+  indice: Position du corps.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Tableau : vu de face, à distance. Installation : on y entre, on s''y déplace, on la découvre par étapes.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le spectateur devient acteur.</mark>

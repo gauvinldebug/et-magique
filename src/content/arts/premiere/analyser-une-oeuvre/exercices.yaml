@@ -1,0 +1,25 @@
+exercices:
+- titre: Remettre en ordre
+  difficulte: 1
+  type: application
+  enonce: 'Remets dans l''ordre : interpréter, décrire, identifier, analyser les choix plastiques.'
+  indice: Entonnoir.
+  etapes:
+  - type: calcul
+    titre: Ordre
+    texte: Identifier, décrire, analyser, interpréter.
+  - type: conc
+    titre: Réponse
+    texte: <mark>On va du visible vers le sens.</mark>
+- titre: Justifier
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Ce tableau est triste. » Comment améliorer cette phrase ?'
+  indice: Appui sur l'observation.
+  etapes:
+  - type: piege
+    titre: Le problème
+    texte: C'est une impression sans preuve.
+  - type: conc
+    titre: Amélioration
+    texte: <mark>« La gamme de gris et de bleus froids, et le personnage tête baissée dans un grand espace vide, créent une impression de solitude. »</mark>

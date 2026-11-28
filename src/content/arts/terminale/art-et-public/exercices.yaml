@@ -1,0 +1,25 @@
+exercices:
+- titre: Lieux et publics
+  difficulte: 1
+  type: application
+  enonce: Compare le public d'une fresque sur un mur d'école et celui d'un tableau dans un grand musée.
+  indice: Qui voit, comment ?
+  etapes:
+  - type: calcul
+    titre: Comparaison
+    texte: 'Fresque : élèves et passants, tous les jours, sans le choisir. Musée : visiteurs venus exprès, pour un temps court.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le lieu définit le public et la relation à l'œuvre.</mark>
+- titre: La performance
+  difficulte: 2
+  type: methode
+  enonce: Comment une performance peut-elle continuer d'exister après avoir eu lieu ?
+  indice: Traces.
+  etapes:
+  - type: methode
+    titre: Réponse
+    texte: Par des photographies, des vidéos, des objets utilisés, des récits de témoins, parfois par une nouvelle exécution.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les traces transmettent l'œuvre, sans la remplacer.</mark>
