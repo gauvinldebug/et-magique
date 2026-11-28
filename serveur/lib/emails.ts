@@ -1,5 +1,5 @@
 // Envoi des e-mails par Brevo (gratuit jusqu'à 300 e-mails par jour).
-// Réglages Netlify : BREVO_API_KEY, BREVO_EXPEDITEUR (adresse validée dans Brevo), BREVO_LIST_ID (facultatif).
+// Réglages (secrets Cloudflare) : BREVO_API_KEY, BREVO_EXPEDITEUR (adresse validée dans Brevo), BREVO_LIST_ID (facultatif).
 // Les textes des e-mails (bienvenue, annonces, planning) sont dans ./newsletters.ts.
 import { createHmac } from 'node:crypto';
 

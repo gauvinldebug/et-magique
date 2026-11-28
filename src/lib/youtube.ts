@@ -1,7 +1,7 @@
 // Les vidéos de la chaîne, lues dans son flux RSS public au moment de construire le site.
 // Une vidéo est rattachée à un chapitre si sa description contient le lien du chapitre
 // (astrolabcours.fr/r/terminale/suites-et-recurrence, /qr/… ou /maths/…), sinon si son titre contient le titre du chapitre.
-// Une fonction planifiée (netlify/functions/verifier-youtube.ts) relance la construction quand une vidéo sort.
+// La vidéo du moment est aussi relue en direct par /api/video, sans reconstruire le site.
 import { MATIERES } from '../data/site';
 
 export type VideoYT = { id: string; titre: string; description: string; date: string };

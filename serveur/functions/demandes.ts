@@ -1,5 +1,5 @@
 // POST /api/demandes : un élève envoie une demande (sans compte).
-import type { Config, Context } from '@netlify/functions';
+import type { Config, Context } from '../lib/outils';
 import { store, json, erreur, empreinte, limiter, nettoyer, emailValide, cleDemande, type Demande } from '../lib/outils';
 
 const TYPES = ['chapitre', 'erreur', 'question', 'autre'] as const;

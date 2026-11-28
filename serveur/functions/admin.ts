@@ -8,7 +8,7 @@
 //   POST  /api/admin/emails  { id, test } test = envoi à BREVO_EXPEDITEUR seulement ; sinon envoi aux inscrits
 //   GET   /api/admin/transfert           toutes les données (demandes, inscrits, envois) pour changer d'hébergeur
 //   POST  /api/admin/transfert { source } recopie ici les données de l'ancien site (même ADMIN_SECRET des deux côtés)
-import type { Config, Context } from '@netlify/functions';
+import type { Config, Context } from '../lib/outils';
 import {
   store, json, erreur, type NomStore, empreinte, limiter, nettoyer, estAdmin, creerJeton, motDePasseOk,
   toutesLesDemandes, cleDemande, reconstruireTableau, type Demande, type Statut,
@@ -26,7 +26,7 @@ export default async (req: Request, ctx: Context) => {
     if (!(await limiter(`login/${empreinte(req, ctx)}`, 10, 60))) return erreur('Trop de tentatives.', 429);
     let mdp = '';
     try { mdp = String((await req.json()).motDePasse ?? ''); } catch { /* vide */ }
-    if (!process.env.ADMIN_PASSWORD) return erreur("ADMIN_PASSWORD n'est pas configuré sur Netlify.", 500);
+    if (!process.env.ADMIN_PASSWORD) return erreur("ADMIN_PASSWORD n'est pas configuré sur Cloudflare.", 500);
     if (!motDePasseOk(mdp)) return erreur('Mot de passe incorrect.', 401);
     return json({ ok: true, jeton: creerJeton() });
   }
@@ -118,7 +118,7 @@ export default async (req: Request, ctx: Context) => {
     }
   }
 
-  // Changement d'hébergeur (Netlify -> Cloudflare) : on recopie les données une fois.
+  // Changement d'hébergeur : on recopie les données une fois (déjà fait de Netlify vers Cloudflare le 28/11/2026).
   if (route === 'transfert') {
     const NOMS: NomStore[] = ['demandes', 'inscriptions', 'limites'];
     const ephemere = /^(login|dem|ins|vote)\//; // compteurs anti-spam : inutile de les recopier

@@ -1,6 +1,6 @@
 // GET ou POST /api/desinscription?c=…&s=… : le lien « Me désinscrire » en bas de chaque e-mail.
 // POST = désinscription en un clic depuis Gmail ou Apple Mail (en-tête List-Unsubscribe-Post).
-import type { Config } from '@netlify/functions';
+import type { Config } from '../lib/outils';
 import { store } from '../lib/outils';
 import { desinscriptionValide, brevo } from '../lib/emails';
 
