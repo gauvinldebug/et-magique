@@ -14,48 +14,60 @@ pdf:
 suivant: urbanisation-du-monde
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Au XIXe siècle, la France proclame l'égalité et étend le droit de vote. Mais les femmes restent à l'écart. Quelle est leur place dans la société, et comment certaines luttent-elles ?
+Au XIXe siècle, les femmes n'ont presque aucun droit : elles ne votent pas, doivent obéir à leur mari et ont peu accès aux études. Pourtant, elles travaillent beaucoup, dans les champs, les usines ou comme domestiques. Ce chapitre explique leur situation, les différences selon leur milieu, et les premières luttes pour l'égalité.
 
-## L'idée : jouer en demandant la permission
+## L'idée : deux mondes séparés
 
-Imagine une partie où une joueuse doit demander l'accord d'un autre joueur pour chaque coup : ouvrir un compte, signer un contrat, travailler. Elle joue, elle travaille même plus que les autres, mais elle ne décide pas. C'est la situation juridique de la femme mariée.
-
-## Une infériorité juridique
+À l'époque, on pense que le monde est coupé en deux. Aux hommes, le **monde extérieur** : la politique, le travail, l'argent. Aux femmes, le **monde intérieur** : la maison, les enfants, le ménage. Cette séparation est présentée comme naturelle, mais elle est fixée par la loi.
 
 <div class="encadre">
 
-- Le **Code civil** (1804) : « Le mari doit protection à sa femme, la femme obéissance à son mari. »
-- L'épouse est juridiquement **mineure** : elle ne peut ni travailler, ni ouvrir un compte, ni gérer ses biens sans l'autorisation de son mari.
-- Le divorce est supprimé en 1816, rétabli en 1884.
-- Les femmes ne votent pas.
+**Mineure juridique** : personne qui ne peut pas prendre seule de décisions légales (signer un contrat, gérer son argent). La femme mariée l'est au XIXe siècle.
+**Féminisme** : mouvement qui lutte pour l'égalité des droits entre les femmes et les hommes.
+**Suffragette** : militante qui réclame le droit de vote pour les femmes, surtout en Angleterre.
 
 </div>
 
-## Des femmes au travail
+## Ce que dit la loi
 
-- **Paysannes** : travaux des champs et de la ferme.
-- **Ouvrières** : textile, souvent payées moitié moins que les hommes.
-- **Domestiques**, couturières, commerçantes.
-- Dans la bourgeoisie, la femme est cantonnée au foyer, modèle de « la femme au foyer ».
+Le **Code civil** de 1804 organise l'inégalité. La femme mariée doit habiter avec son mari, ne peut pas travailler, ouvrir un compte en banque ou signer un contrat sans son autorisation. Le divorce, autorisé en 1792, est supprimé en 1816 et rétabli seulement en 1884.
 
-## L'éducation des filles
+> « Le mari doit protection à sa femme, la femme obéissance à son mari. »
+> <cite>Code civil, article 213, 1804</cite>
+
+**Ce que montre ce document** : la loi place la femme sous l'autorité de son mari. Cet article ne disparaît qu'en **1938**. Il faut attendre **1965** pour qu'une femme puisse travailler et ouvrir un compte sans l'accord de son mari.
+
+## Des vies très différentes
 
 <div class="etape o">
 
-Les lois Ferry rendent l'école primaire obligatoire pour les filles comme pour les garçons (1882). La **loi Camille Sée** (1880) crée des lycées de jeunes filles, sans le baccalauréat au départ. Julie-Victoire Daubié est la première bachelière (1861).
+- **Les paysannes** (la majorité) travaillent aux champs, élèvent les enfants et s'occupent de la ferme.
+- **Les ouvrières** travaillent dans les usines textiles, souvent 12 heures par jour, pour un salaire environ deux fois plus faible que celui des hommes.
+- **Les domestiques**, souvent venues de la campagne, servent dans les familles bourgeoises des villes.
+- **Les bourgeoises** ne travaillent pas : elles tiennent la maison, reçoivent et éduquent les enfants.
 
 </div>
 
+## L'éducation des filles
+
+Longtemps, les filles vont peu à l'école. Les **lois Ferry** (1881-1882) rendent l'école primaire **gratuite, obligatoire et laïque** pour les filles comme pour les garçons. En 1880, la **loi Camille Sée** crée des lycées de jeunes filles. En 1861, **Julie-Victoire Daubié** est la première femme à obtenir le baccalauréat en France.
+
 ## Les premières luttes
 
-- **Louise Michel** pendant la Commune de Paris (1871).
-- **Hubertine Auclert** réclame le droit de vote (suffragettes françaises).
-- Journaux féministes, associations.
+- En 1791 déjà, **Olympe de Gouges** avait écrit la *Déclaration des droits de la femme et de la citoyenne*.
+- En **1848**, **Jeanne Deroin** réclame le droit de vote et tente de se présenter aux élections.
+- Pendant la **Commune de Paris** (1871), **Louise Michel** se bat aux côtés des insurgés.
+- À la fin du siècle, **Hubertine Auclert** fonde une association pour le droit de vote des femmes.
+- En Angleterre, les **suffragettes** d'**Emmeline Pankhurst** manifestent à partir de 1903.
+
+## Ce qui change à la fin du siècle
+
+De nouveaux métiers s'ouvrent aux femmes : institutrices, infirmières, employées de bureau, téléphonistes. **Marie Curie** reçoit le prix Nobel de physique en 1903, puis de chimie en 1911. Mais en France, les femmes n'obtiennent le droit de vote qu'en **1944**.
 
 ## Les pièges
 
-- Les femmes travaillent, mais avec moins de droits et de salaire.
-- Égalité proclamée en 1789 ≠ égalité réelle.
-- Le droit de vote arrive en 1944, pas au XIXe.
+- Les femmes ne sont pas « inactives » au XIXe siècle : la plupart travaillent, mais ce travail est peu reconnu.
+- Le droit de vote des femmes en France date de **1944** (premier vote en 1945), pas du XIXe siècle.
+- La situation des femmes dépend beaucoup de leur **milieu social**.

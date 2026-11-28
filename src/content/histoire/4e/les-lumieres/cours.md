@@ -14,42 +14,60 @@ pdf:
 suivant: revolution-francaise
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Au XVIIIe siècle, en Europe, des écrivains critiquent le pouvoir absolu, l'intolérance religieuse et l'esclavage. Quelles sont leurs idées, et comment se répandent-elles ?
+Au XVIIIe siècle, des écrivains et des savants critiquent le pouvoir absolu du roi, l'intolérance religieuse et les privilèges. Ils veulent que chacun utilise sa raison pour comprendre le monde et pour juger ce qui est juste. On les appelle les philosophes des Lumières. Ce chapitre présente leurs idées, comment elles se diffusent, et pourquoi elles ont changé l'histoire.
 
-## L'idée : la lampe dans la cave
+## L'idée : allumer la lumière dans une pièce sombre
 
-Dans une cave obscure, on se cogne, on a peur des ombres. Une lampe ne change rien aux objets, mais on les voit enfin tels qu'ils sont. Les **Lumières** veulent éclairer les esprits par la **raison** pour chasser les préjugés.
-
-## Les idées des Lumières
+Pour les philosophes, beaucoup de gens vivent dans une **pièce sombre** : ils croient sans réfléchir ce qu'on leur dit. Les philosophes veulent **allumer la lumière**, c'est-à-dire la raison, pour que chacun voie clair et pense par lui-même.
 
 <div class="encadre">
 
-- **La raison** : examiner tout par l'esprit critique, l'expérience, la science.
-- **Montesquieu** (De l'esprit des lois, 1748) : **séparation des pouvoirs** (législatif, exécutif, judiciaire) pour éviter le despotisme.
-- **Voltaire** : **tolérance** religieuse, liberté d'expression, critique de l'Église et des injustices (affaire Calas).
-- **Rousseau** (Du contrat social, 1762) : la **souveraineté** appartient au peuple.
-- Critique de l'esclavage, de la torture, des privilèges.
+**Lumières** : mouvement d'idées du XVIIIe siècle qui défend la raison, la liberté et la tolérance.
+**Monarchie absolue** : régime où le roi a tous les pouvoirs.
+**Tolérance** : le fait d'accepter que les autres aient une religion ou des opinions différentes.
+**Censure** : contrôle par le pouvoir de ce qui est publié, pour interdire les idées qui le dérangent.
 
 </div>
 
-## La diffusion des idées
-
-- L'**Encyclopédie** de **Diderot** et d'Alembert (1751-1772) rassemble les savoirs de l'époque.
-- **Salons**, cafés, académies, journaux, correspondances.
-- La **censure** existe : des livres sont interdits, des auteurs emprisonnés ou exilés.
-
-## Sciences et despotes éclairés
+## Les grands philosophes et leurs idées
 
 <div class="etape o">
 
-Progrès scientifiques (Newton, Lavoisier, Buffon). Certains souverains, les **despotes éclairés** (Frédéric II de Prusse, Catherine II de Russie), s'inspirent des philosophes tout en gardant un pouvoir absolu.
+- **Montesquieu** veut éviter qu'un seul homme ait tous les pouvoirs. Il propose de séparer le pouvoir de faire les lois, celui de les appliquer et celui de juger.
+- **Voltaire** combat l'intolérance. En 1762, il défend la mémoire de **Jean Calas**, un protestant de Toulouse exécuté à tort, et obtient sa réhabilitation.
+- **Rousseau** pense que le pouvoir doit venir du peuple et que les lois doivent exprimer la volonté générale.
+- **Diderot** et **d'Alembert** dirigent l'**Encyclopédie**, un énorme ouvrage qui rassemble les connaissances de l'époque (sciences, métiers, techniques).
 
 </div>
 
+> « Pour qu'on ne puisse abuser du pouvoir, il faut que, par la disposition des choses, le pouvoir arrête le pouvoir. »
+> <cite>Montesquieu, *De l'esprit des lois*, 1748</cite>
+
+**Ce que montre ce document** : si un seul homme a tous les pouvoirs, il risque de devenir un tyran. Il faut donc partager le pouvoir entre plusieurs institutions qui se surveillent. C'est la **séparation des pouvoirs**, qui existe aujourd'hui dans notre Constitution.
+
+## Comment les idées circulent
+
+- **Les livres et les journaux**, souvent imprimés à l'étranger pour échapper à la censure.
+- **Les salons** : des réunions chez de riches femmes cultivées, comme **Madame Geoffrin**, où l'on discute des idées nouvelles.
+- **Les cafés** (le café Procope à Paris) et les **académies** de province.
+- **Les voyages** : Voltaire vit en Angleterre et à la cour du roi de Prusse.
+
+## Les progrès des sciences
+
+Au XVIIIe siècle, on veut comprendre le monde par l'**expérience**. Le chimiste **Lavoisier** montre que, dans une réaction chimique, « rien ne se perd, rien ne se crée ». **Buffon** étudie la nature. Les sciences attirent un large public, qui assiste à des démonstrations.
+
+## Les Lumières et les souverains
+
+Certains rois, comme **Frédéric II** de Prusse ou **Catherine II** de Russie, invitent des philosophes à leur cour et font quelques réformes. On les appelle les **despotes éclairés**, mais ils gardent tous les pouvoirs.
+
+## Pourquoi c'est important
+
+Les idées des Lumières inspirent la **Déclaration d'indépendance des États-Unis** (1776) et la **Déclaration des droits de l'homme et du citoyen** (1789) en France. Elles sont à la base de la démocratie moderne.
+
 ## Les pièges
 
-- Réformer n'est pas renverser.
-- Séparation des pouvoirs : Montesquieu ; souveraineté du peuple : Rousseau.
-- Les idées circulent malgré la censure.
+- Les philosophes ne sont pas forcément contre le roi : beaucoup veulent un roi qui respecte les lois, pas une république.
+- Les Lumières ne sont pas seulement françaises : il y a des philosophes en Angleterre, en Allemagne, en Italie.
+- Ne pas confondre les philosophes des Lumières avec les **humanistes** de la Renaissance (XVIe siècle).
