@@ -18,8 +18,11 @@ const CLASSES = [
   { slug: 'seconde', court: '2de' }, { slug: 'premiere', court: '1re' }, { slug: 'terminale', court: 'Tle' },
 ];
 const actives = MATIERES.filter((m) => m.active);
+// Sur l'accueil, seulement les grandes matières, dans cet ordre. Les autres (langues 2, NSI, technologie…)
+// sont sur /matieres/. Philosophie et SES apparaissent d'elles-mêmes dès qu'elles ont des chapitres en ligne.
+const POPULAIRES = ['maths', 'francais', 'physique', 'svt', 'histoire', 'anglais', 'philosophie', 'ses'];
 // Pour chaque matière : le nombre de chapitres en ligne par classe.
-const affiches = actives.map((m) => {
+const affiches = POPULAIRES.map((slug) => actives.find((m) => m.slug === slug)).filter((m) => m !== undefined).map((m) => {
   const par: Record<string, number> = {};
   for (const c of CLASSES) par[c.slug] = publies.filter((p) => p.matiere === m.slug && p.niveau === c.slug).length;
   const total = publies.filter((p) => p.matiere === m.slug).length;

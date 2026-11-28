@@ -22,40 +22,61 @@ Tu t'écorches le genou : quelques jours plus tard, c'est guéri, sans médicame
 
 Ton corps est une ville. Des remparts (la peau, les muqueuses) arrêtent la plupart des envahisseurs. Si un microbe passe, une première patrouille l'avale tout de suite. Si ça ne suffit pas, une police spécialisée arrive, fabrique des armes sur mesure, et garde la photo de l'envahisseur pour la prochaine fois.
 
-## Les barrières
-
-La **peau** et les **muqueuses** (bouche, nez, intestin) empêchent les microbes d'entrer. Le mucus, les larmes, l'acidité de l'estomac complètent la protection. Une plaie ouvre une brèche : c'est une **contamination**.
-
-## La première réponse
-
 <div class="encadre">
 
-Au niveau de la plaie, une **réaction inflammatoire** se déclenche : rougeur, chaleur, gonflement, douleur. Des globules blancs, les **phagocytes**, arrivent et avalent les microbes : c'est la **phagocytose**.
+**Microorganisme pathogène** : microbe qui peut provoquer une maladie (certaines bactéries, les virus).
+**Antigène** : molécule propre à un microbe, que le système immunitaire reconnaît comme étrangère.
+**Système immunitaire** : ensemble des organes, cellules et molécules qui défendent l'organisme.
+**Leucocytes** : globules blancs, les cellules du système immunitaire.
 
 </div>
 
-## La réponse spécialisée
+## Les barrières
 
-Si les microbes se multiplient, d'autres globules blancs entrent en action, les **lymphocytes** :
+La **peau** forme un rempart étanche. Les **muqueuses** (nez, bouche, intestin) sont protégées par du mucus, des cils, des larmes, de l'acidité. Tant qu'elles sont intactes, la plupart des microbes ne peuvent pas entrer. Une **plaie** ouvre une brèche : c'est pourquoi on la nettoie et on la désinfecte.
 
-- certains fabriquent des **anticorps**, des molécules qui se fixent spécifiquement sur un microbe et aident à l'éliminer ;
-- d'autres détruisent les cellules infectées.
+## La première réponse : rapide et générale
 
-Cette réponse prend plusieurs jours. Ensuite, des **lymphocytes mémoire** restent dans le corps.
+Si des microbes entrent, une **réaction inflammatoire** se déclenche en quelques minutes : rougeur, chaleur, gonflement, douleur. Des leucocytes appelés **phagocytes** arrivent par le sang, entourent les microbes et les **digèrent** : c'est la **phagocytose**. Le pus est fait de phagocytes morts et de débris. Cette réponse agit contre tous les microbes, de la même façon.
+
+## La réponse spécialisée : lente et ciblée
+
+<div class="etape o">
+
+- Des leucocytes appelés **lymphocytes** reconnaissent un antigène précis.
+- Certains, les **lymphocytes B**, produisent des **anticorps** : des molécules qui se fixent sur cet antigène et neutralisent le microbe. Ils facilitent ensuite la phagocytose.
+- D'autres, les **lymphocytes T**, détruisent les cellules infectées par un virus.
+- Il faut plusieurs jours pour que cette réponse soit efficace.
+- Après la guérison, des **lymphocytes mémoire** restent. Au prochain contact avec le même microbe, la réponse sera beaucoup plus **rapide** et plus **forte**.
+
+</div>
 
 ## La vaccination
 
-<mark>Un vaccin contient un microbe rendu inoffensif, ou un morceau de microbe.</mark> Le corps fabrique une réponse et une mémoire, sans être malade. Si le vrai microbe arrive plus tard, la réponse est rapide et forte : on ne tombe pas malade, ou peu.
+<div class="encadre">
 
-Quand beaucoup de gens sont vaccinés, le microbe circule mal : il protège aussi ceux qui ne peuvent pas être vaccinés.
+**Vacciner**, c'est introduire dans l'organisme un microbe **rendu inoffensif**, ou une partie de lui, ou l'information pour fabriquer un de ses antigènes. Le système immunitaire réagit et fabrique des **lymphocytes mémoire**, sans que la personne tombe malade.
+
+</div>
+
+Quand une grande partie de la population est vaccinée, le microbe ne circule plus : même les personnes qui ne peuvent pas être vaccinées sont protégées. C'est l'**immunité collective**. Grâce à la vaccination, la **variole** a été déclarée éradiquée par l'OMS en 1980.
+
+## Document : Jenner et la vaccine
+
+En 1796, le médecin anglais Edward Jenner remarque que les fermières qui ont attrapé la **vaccine** (une maladie bénigne de la vache) ne contractent pas la variole, maladie souvent mortelle. Il prélève du liquide dans une pustule de vaccine et l'introduit dans le bras d'un garçon de huit ans, James Phipps. Quelques semaines plus tard, il l'expose à la variole : l'enfant ne tombe pas malade.
+
+**Ce que montre ce document** : un premier contact avec un microbe proche et inoffensif prépare le corps à se défendre. Le mot « vaccin » vient de « vacca », la vache en latin. Un siècle plus tard, Louis Pasteur généralise le principe et met au point en 1885 un vaccin contre la rage.
 
 ## Les antibiotiques
 
-Ce sont des médicaments qui tuent les bactéries. Ils ne marchent pas contre les virus. Les utiliser trop favorise les bactéries résistantes.
+Les **antibiotiques** sont des médicaments qui tuent les **bactéries** ou bloquent leur multiplication. Le premier, la pénicilline, a été découvert par Alexander Fleming en 1928. Ils sont **inefficaces contre les virus** (grippe, rhume, Covid). Utilisés trop souvent, ils favorisent l'apparition de bactéries **résistantes**.
+
+## Retour au problème
+
+<mark>Le genou guérit grâce à la réaction inflammatoire et à la phagocytose</mark>. Si tu ne rattrapes pas la varicelle, c'est que tes lymphocytes mémoire reconnaissent le virus et l'éliminent avant que la maladie se déclare.
 
 ## Les pièges
 
-- Le vaccin prévient, il ne guérit pas.
-- Les antibiotiques n'agissent pas sur les virus.
-- Un anticorps est spécifique : un anticorps contre la grippe ne marche pas contre la rougeole.
-- La rougeur d'une plaie n'est pas forcément mauvaise : c'est le signe que la défense travaille.
+- Les antibiotiques ne soignent pas les maladies virales.
+- Un vaccin prévient, il ne soigne pas une maladie déjà déclarée.
+- Un anticorps est spécifique d'un antigène : celui de la varicelle ne protège pas de la rougeole.

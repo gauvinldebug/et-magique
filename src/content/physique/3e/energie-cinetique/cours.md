@@ -72,6 +72,19 @@ $$
 
 Le temps de réaction s'allonge avec la fatigue, l'alcool, le téléphone. La distance de freinage s'allonge sur route mouillée, avec des pneus usés.
 
+## Exemple guidé
+
+Compare l'énergie cinétique d'une voiture de 1 000 kg à 50 km/h et à 60 km/h.
+
+1. **Conversion** : 50 km/h $\approx 13{,}9$ m/s ; 60 km/h $\approx 16{,}7$ m/s.
+2. **À 50 km/h** : $E_c = \dfrac{1}{2} \times 1\,000 \times 13{,}9^2 \approx 96\,600$ J.
+3. **À 60 km/h** : $E_c = \dfrac{1}{2} \times 1\,000 \times 16{,}7^2 \approx 139\,400$ J.
+4. **Rapport** : $\dfrac{139\,400}{96\,600} \approx 1{,}44$. La vitesse augmente de 20 %, l'énergie de 44 %.
+
+## Retour au problème
+
+Comme l'énergie cinétique dépend du **carré** de la vitesse, <mark>une petite hausse de vitesse donne une forte hausse d'énergie</mark>. Lors d'un choc ou d'un freinage, c'est toute cette énergie qu'il faut dissiper : la distance de freinage et la violence de l'impact augmentent beaucoup.
+
 ## Les pièges
 
 - La vitesse est **au carré** et doit être en **m/s**.

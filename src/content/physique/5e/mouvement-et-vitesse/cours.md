@@ -89,6 +89,19 @@ $$
 | TGV | 300 km/h, 83 m/s |
 | son dans l'air | 340 m/s |
 
+## Exemple guidé
+
+Classe du plus rapide au plus lent : un coureur (100 m en 10 s), un cycliste (30 km/h), un escargot (3 mm/s).
+
+1. **Coureur** : $v = \dfrac{100}{10} = 10$ m/s.
+2. **Cycliste** : 30 km/h $= \dfrac{30\,000 \text{ m}}{3\,600 \text{ s}} \approx 8{,}3$ m/s.
+3. **Escargot** : 3 mm/s $= 0{,}003$ m/s.
+4. Même unité partout : on peut comparer.
+
+## Retour au problème
+
+<mark>Le coureur est le plus rapide</mark> (10 m/s, soit 36 km/h sur la course), devant le cycliste (8,3 m/s), et l'escargot est plus de trois mille fois plus lent. Et ces vitesses sont mesurées par rapport au sol : par rapport à un autre cycliste qui roule à côté de lui, le cycliste est immobile.
+
 ## Les pièges
 
 - Toujours dire **par rapport à quoi** l'objet bouge.

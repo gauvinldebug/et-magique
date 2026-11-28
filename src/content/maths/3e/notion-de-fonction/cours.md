@@ -16,7 +16,7 @@ suivant: statistiques
 
 ## Le problème
 
-La hauteur d'une balle lancée dépend du temps. Le prix d'un trajet dépend de la distance. Comment écrire « ceci dépend de cela » avec précision, et comment le lire sur un graphique ?
+On lance une balle vers le haut. Sa hauteur, en mètres, après $t$ secondes, est donnée par $h(t) = -5t^2 + 10t$. Quelle hauteur atteint-elle après 1 seconde ? Quand retombe-t-elle au sol ? Comment le voir sur un graphique ?
 
 ## L'idée : le distributeur de boissons
 
@@ -26,41 +26,69 @@ Tu tapes un numéro sur un distributeur, il te donne une boisson. Un numéro don
 
 <div class="encadre">
 
-Une **fonction** $f$ associe à chaque nombre $x$ un unique nombre noté $f(x)$, appelé **image** de $x$. On écrit $f : x \mapsto f(x)$.
+Une **fonction** $f$ est un procédé qui, à un nombre $x$, associe **un unique** nombre noté $f(x)$.
+On écrit $f : x \mapsto f(x)$, qu'on lit « $f$ qui à $x$ associe $f(x)$ ».
+$f(x)$ est l'**image** de $x$ par $f$. Si $f(x) = y$, on dit que $x$ est **un antécédent** de $y$.
 
-Si $f(a) = b$, on dit que $b$ est l'**image** de $a$, et que $a$ est **un antécédent** de $b$.
+</div>
+
+Un nombre a **une seule** image, mais peut avoir **zéro, un ou plusieurs** antécédents.
+
+## Trois façons de donner une fonction
+
+<div class="etape o">
+
+- **Par une formule** : $f(x) = x^2 - 3$.
+- **Par un tableau de valeurs** : on y lit des images et des antécédents.
+- **Par une courbe** : chaque point $(x\,;\,f(x))$ de la courbe relie un nombre à son image.
 
 </div>
 
 ## Calculer une image
 
-Avec $f(x) = 2x^2 - 3$ :
+On **remplace** $x$ par le nombre, en respectant les priorités. Avec $f(x) = x^2 - 3$ :
 
-$$f(4) = 2 \times 4^2 - 3 = 2 \times 16 - 3 = 29$$
+- $f(2) = 2^2 - 3 = 1$ ;
+- $f(-2) = (-2)^2 - 3 = 1$ ;
+- $f(0) = -3$.
 
-29 est l'image de 4, et 4 est un antécédent de 29.
+Ici, 1 a deux antécédents : 2 et $-2$.
 
 ## Le tableau de valeurs
 
-| $x$ | $-2$ | $-1$ | $0$ | $1$ | $2$ |
-|---|---|---|---|---|---|
-| $f(x)$ | $5$ | $-1$ | $-3$ | $-1$ | $5$ |
+| $x$ | $-2$ | $0$ | $2$ | $3$ |
+|---|---|---|---|---|
+| $f(x)$ | $1$ | $-3$ | $1$ | $6$ |
 
-On lit une image en face de $x$ ; on lit les antécédents d'un nombre en cherchant ce nombre dans la deuxième ligne.
+Un tableur peut le remplir automatiquement : on écrit la formule une fois, puis on l'étire.
 
 ## La courbe représentative
 
 <div class="encadre">
 
-La **courbe** de $f$ est formée des points de coordonnées $(x\,;f(x))$.
-
-- Lire une **image** : partir de $x$ sur l'axe horizontal, monter jusqu'à la courbe, lire sur l'axe vertical.
-- Lire des **antécédents** : partir de la valeur sur l'axe vertical, aller horizontalement jusqu'à la courbe, lire sur l'axe horizontal.
+La **courbe** de $f$ est l'ensemble des points de coordonnées $(x\,;\,f(x))$. L'abscisse est le nombre de départ, l'ordonnée son image.
 
 </div>
 
+- **Lire une image** : on part de $x$ sur l'axe horizontal, on monte jusqu'à la courbe, on lit l'ordonnée.
+- **Lire des antécédents** : on part de $y$ sur l'axe vertical, on va horizontalement jusqu'à la courbe (elle peut être coupée plusieurs fois), on lit les abscisses.
+
+## Exemple guidé
+
+Avec $f(x) = 3x - 4$, cherche l'antécédent de 11.
+
+1. On cherche $x$ tel que $3x - 4 = 11$.
+2. $3x = 15$, donc $x = 5$.
+3. Vérification : $f(5) = 15 - 4 = 11$.
+
+## Retour au problème
+
+- $h(1) = -5 \times 1^2 + 10 \times 1 = 5$ : <mark>la balle est à 5 m après 1 s</mark>.
+- $h(2) = -5 \times 4 + 20 = 0$ : elle retombe au sol après 2 s.
+- La courbe est une arche : elle monte de 0 à 1 s, puis redescend. Son point le plus haut est $(1\,;\,5)$.
+
 ## Les pièges
 
-- Une image est unique ; les antécédents peuvent être plusieurs, ou aucun.
-- $f(x)$ se lit « $f$ de $x$ », ce n'est pas $f \times x$.
-- Image : axe vertical ; antécédent : axe horizontal.
+- $f(x)$ est un **nombre** (l'image), $f$ est la fonction.
+- Pour une image, on lit sur l'axe vertical ; pour un antécédent, sur l'axe horizontal.
+- « L'antécédent » est souvent faux : il peut y en avoir plusieurs, dis « un antécédent ».

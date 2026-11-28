@@ -60,6 +60,18 @@ C'est ainsi que fonctionnent les **marais salants** : l'eau de mer s'évapore au
 
 L'eau du robinet a été traitée : décantée, filtrée, désinfectée. Elle est limpide et contient des sels minéraux dissous, utiles au corps. Une eau **limpide** n'est pas forcément **pure** : elle peut contenir des choses dissoutes qu'on ne voit pas.
 
+## Exemple guidé
+
+Comment récupérer le sel d'une eau boueuse et salée ?
+
+1. **Décantation** : on laisse reposer. La terre, plus lourde, tombe au fond.
+2. **Filtration** : on verse le liquide sur un filtre. Il retient les particules restantes : on obtient un liquide **limpide**, mais toujours salé.
+3. **Évaporation** : on chauffe doucement ou on laisse au soleil. L'eau s'évapore, le **sel** reste au fond. C'est ainsi que fonctionnent les marais salants de Guérande.
+
+## Retour au problème
+
+L'eau de la flaque est un **mélange hétérogène** : on voit ses constituants, une décantation et une filtration suffisent. L'eau de mer est un **mélange homogène** : le sel est **dissous**, invisible. <mark>Pour le récupérer, il faut évaporer l'eau</mark> ; un filtre ne l'arrête pas.
+
 ## Les pièges
 
 - **Fondre** et **dissoudre** sont deux choses différentes.

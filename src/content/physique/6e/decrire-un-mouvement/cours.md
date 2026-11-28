@@ -71,6 +71,18 @@ Une voiture qui parcourt 100 km en 2 heures roule en moyenne à $100 \div 2 = 50
 | voiture sur l'autoroute | 130 km/h |
 | avion de ligne | environ 900 km/h |
 
+## Exemple guidé
+
+Décris le mouvement d'une valve de roue de vélo quand le vélo roule, vue par deux personnes : le cycliste, et un piéton immobile sur le trottoir.
+
+1. **Pour le cycliste**, qui avance avec le vélo : la valve tourne autour de l'axe de la roue. Sa trajectoire est un **cercle**.
+2. **Pour le piéton** : la valve tourne et avance en même temps. Sa trajectoire est une courbe en arches successives.
+3. **Conclusion** : la trajectoire dépend de l'objet de référence. Il faut toujours dire « par rapport à quoi ».
+
+## Retour au problème
+
+Pour décrire un mouvement sans ambiguïté, on précise trois choses : <mark>l'objet de référence, la trajectoire (rectiligne, circulaire, quelconque) et l'évolution de la vitesse</mark> (elle augmente, reste constante ou diminue). La balle qui roule droit a un mouvement rectiligne, le manège un mouvement circulaire, la feuille un mouvement quelconque.
+
 ## Les pièges
 
 - Toujours dire **pour quel observateur** on décrit le mouvement.

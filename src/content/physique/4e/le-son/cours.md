@@ -72,6 +72,20 @@ Le niveau sonore se mesure avec un **sonomètre**, en **décibels** (dB).
 
 Au-delà de 85 dB, l'oreille peut être abîmée **pour toujours** : acouphènes (sifflements), perte d'audition. Pour se protéger : s'éloigner des enceintes, faire des pauses, porter des bouchons d'oreilles, baisser le volume du casque.
 
+## Exemple guidé
+
+Pendant un orage, tu vois l'éclair et tu entends le tonnerre 6 secondes plus tard. À quelle distance est l'orage ?
+
+1. La lumière arrive presque instantanément : on néglige son temps de trajet.
+2. Le son a mis 6 s, à environ 340 m/s.
+3. $d = v \times t = 340 \times 6 = 2\,040$ m, soit environ **2 km**.
+
+Une règle pratique : compte les secondes et divise par 3, tu obtiens la distance en kilomètres.
+
+## Retour au problème
+
+<mark>Le son se propage grâce à la matière</mark> : les molécules se transmettent la vibration. Dans le bois de la table, elles sont serrées, le son passe mieux et plus vite. Sous la cloche vidée de son air, il n'y a presque plus rien pour le transmettre : on n'entend plus le réveil, même si on le voit vibrer.
+
 ## Les pièges
 
 - Pas de son dans le **vide**.

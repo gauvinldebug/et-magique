@@ -75,6 +75,18 @@ Un astronaute de 80 kg pèse $80 \times 9{,}8 = 784\ \mathrm{N}$ sur Terre et $8
 
 Le poids et la masse sont **proportionnels** : si on trace $P$ en fonction de $m$, on obtient une droite qui passe par l'origine, de coefficient directeur $g$.
 
+## Exemple guidé
+
+Un astronaute a une masse de 120 kg avec sa combinaison. Calcule son poids sur Terre et sur la Lune ($g_{\text{Terre}} = 9{,}8$ N/kg, $g_{\text{Lune}} = 1{,}6$ N/kg).
+
+1. **Sur Terre** : $P = m \times g = 120 \times 9{,}8 = 1\,176$ N.
+2. **Sur la Lune** : $P = 120 \times 1{,}6 = 192$ N.
+3. **Rapport** : $\dfrac{1\,176}{192} \approx 6$. Son poids est environ six fois plus faible sur la Lune.
+
+## Retour au problème
+
+<mark>La masse de l'astronaute n'a pas changé</mark> : c'est toujours la même quantité de matière, 120 kg. Mais la Lune, moins massive que la Terre, l'attire environ six fois moins fort. Ses muscles, habitués à la Terre, le propulsent donc beaucoup plus haut.
+
 ## Les pièges
 
 - **Masse** en kg, avec une balance. **Poids** en N, avec un dynamomètre.

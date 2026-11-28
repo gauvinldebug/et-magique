@@ -76,6 +76,18 @@ La masse volumique $\rho$ (lettre grecque « rhô ») est la masse d'un objet di
 
 Un objet **flotte** sur l'eau si sa masse volumique est **plus petite** que celle de l'eau, et **coule** si elle est plus grande. L'huile flotte sur l'eau, le fer coule.
 
+## Exemple guidé
+
+Un objet de 54 g a un volume de 20 cm³. Est-il en aluminium (2,7 g/cm³) ou en fer (7,9 g/cm³) ?
+
+1. **Masse volumique** : $\rho = \dfrac{m}{V} = \dfrac{54}{20} = 2{,}7$ g/cm³.
+2. Ça correspond à l'**aluminium**.
+3. **Mesurer le volume** d'un objet de forme compliquée : on le plonge dans une éprouvette graduée remplie d'eau, et on lit de combien le niveau monte.
+
+## Retour au problème
+
+Un kilo de plumes et un kilo de plomb ont la **même masse**. <mark>C'est leur volume qui diffère</mark> : le plomb a une masse volumique d'environ 11,3 g/cm³, des milliers de fois plus que les plumes en vrac. Le même kilo de plomb tient donc dans un cube d'environ 4,5 cm de côté.
+
 ## Les pièges
 
 - Masse (g, kg) et volume (mL, L) : deux grandeurs différentes.

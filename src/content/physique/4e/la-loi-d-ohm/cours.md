@@ -64,6 +64,19 @@ La loi d'Ohm ne s'applique **qu'aux conducteurs ohmiques**. Une lampe ou une dio
 
 Une résistance traversée par un courant **chauffe**. C'est l'**effet Joule**. Il est utile dans un grille-pain, un radiateur, une bouilloire. Il est gênant dans les câbles, qui perdent de l'énergie et peuvent s'échauffer dangereusement.
 
+## Exemple guidé
+
+On veut alimenter une LED rouge avec une pile de 9 V. La LED supporte 2 V à ses bornes et un courant de 20 mA. Quelle résistance mettre en série ?
+
+1. **Tension aux bornes de la résistance** : dans un circuit en série, les tensions s'additionnent. $U_R = 9 - 2 = 7$ V.
+2. **Intensité** : la même partout en série, $I = 20 \text{ mA} = 0{,}020$ A.
+3. **Loi d'Ohm** : $R = \dfrac{U}{I} = \dfrac{7}{0{,}020} = 350\ \Omega$.
+4. On choisit la valeur standard juste au-dessus, par exemple 390 Ω, pour ne pas dépasser 20 mA.
+
+## Retour au problème
+
+Sans résistance, la LED reçoit toute la tension de la pile, le courant devient énorme et elle grille. <mark>La résistance limite l'intensité du courant</mark> : elle « prend » une partie de la tension, selon la loi $U = R \times I$, et protège la LED.
+
 ## Les pièges
 
 - Intensité en **ampères** : 20 mA = 0,020 A.
