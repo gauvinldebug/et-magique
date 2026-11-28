@@ -14,44 +14,77 @@ pdf:
 suivant: present-reguliers
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-En espagnol, tout se prononce, mais pas comme en français. Et dans chaque mot, une syllabe est plus forte que les autres : si tu la déplaces, le mot devient incompréhensible, ou change de sens.
+L'espagnol a une grande qualité : il se prononce presque toujours comme il s'écrit. Si tu connais une quinzaine de règles, tu peux lire à voix haute n'importe quel mot, même inconnu. Ce chapitre explique les sons qui diffèrent du français, la règle de l'accent tonique (la syllabe qu'on appuie) et le rôle de l'accent écrit.
 
-## L'idée : la syllabe sur scène
+## L'idée : une partition qu'on lit telle quelle
 
-Dans chaque mot, une syllabe **monte sur scène** : on la prononce plus fort. *ca-SA, re-LOJ, MÚ-si-ca*.
+Un mot espagnol est une **partition** : chaque lettre se joue, et toujours de la même façon. Contrairement au français, il n'y a presque pas de lettres muettes. Il reste seulement à savoir **sur quelle note appuyer** : c'est l'accent tonique.
 
-## Les sons à connaître
+## Les sons qui changent du français
 
 <div class="encadre">
 
-| Lettre | Son | Exemple |
-|---|---|---|
-| j, g + e/i | jota, raclé | *jamón, gente* |
-| c + e/i, z | th anglais (Espagne) | *cielo, zapato* |
-| ñ | gn | *España* |
-| ll, y | proche de « y » | *llamar* |
-| rr, r initial | roulé | *perro, Roma* |
-| u, ou | ou | *luna* |
-| que, qui | u muet | *queso* (késo) |
-| h | muet | *hola* |
-| v | proche de b | *vino* |
+- **u** se prononce « ou » : *luna* [louna].
+- **e** se prononce « é » : *leche* [létché]. Jamais muet.
+- **j** et **g** devant *e, i* : son raclé du fond de la gorge, comme un « r » très râpeux : *jamón, gente, girasol*.
+- **ll** et **y** : comme « y » dans « yeux » : *llamar, playa*.
+- **ñ** : comme « gn » dans « montagne » : *España, niño*.
+- **ch** : « tch » : *chico* [tchico].
+- **z**, et **c** devant *e, i* : en Espagne, comme le « th » anglais de *think*, la langue entre les dents : *zapato, cine*. En Amérique latine et dans le sud de l'Espagne, on dit simplement « s ».
+- **r** roulé une fois ; **rr** (et **r** en début de mot) roulé fortement : *pero* (mais) / *perro* (chien).
+- **h** est **muet** : *hola* [ola].
+- **v** et **b** se prononcent presque pareil, entre le « b » et le « v » : *vaca, bueno*.
+- **qu** devant *e, i* : « k » : *queso* [késo].
+- Les nasales n'existent pas : *pan* se dit [pann], pas [pan] comme en français.
 
 </div>
 
-## La règle de l'accent tonique
+## L'accent tonique : la règle
+
+Dans chaque mot espagnol, une syllabe est **plus forte** que les autres. Il y a une règle simple :
 
 <div class="etape o">
 
-- Mot terminé par **voyelle, n ou s** : accent sur l'**avant-dernière** syllabe → *ca-sa, jo-ven, li-bros*.
-- Autre consonne : accent sur la **dernière** → *re-loj, ha-blar, es-pa-ñol*.
-- Si le mot ne suit pas la règle : **accent écrit** → *ca-fé, lá-piz, mú-si-ca*.
+- Si le mot se termine par une **voyelle**, un **-n** ou un **-s** : on appuie sur l'**avant-dernière** syllabe. *ca-**sa**, **jo**-ven, **li**-bros, ha-**blan***.
+- Si le mot se termine par une **autre consonne** : on appuie sur la **dernière** syllabe. *ha-**blar**, ciu-**dad**, es-pa-**ñol**, re-**loj***.
 
 </div>
 
+## L'accent écrit : quand le mot désobéit
+
+Quand un mot **ne suit pas** la règle, on met un **accent écrit** sur la syllabe forte. Il indique simplement où appuyer.
+- *ca-**fé*** : finit par une voyelle, mais on appuie sur la dernière, donc accent.
+- *ár-bol* : finit par *-l*, mais on appuie sur l'avant-dernière, donc accent.
+- *mú-si-ca, te-**lé**-fo-no* : syllabe forte plus loin, toujours un accent.
+
+L'accent écrit est **toujours aigu** (*á, é, í, ó, ú*) et ne change pas le son de la voyelle.
+
+## L'accent qui distingue deux mots
+
+Certains petits mots portent un accent pour ne pas être confondus :
+- *el* (le) / *él* (il, lui)
+- *tu* (ton) / *tú* (toi)
+- *si* (si) / *sí* (oui)
+- *mi* (mon) / *mí* (moi)
+- *que* (que) / *¿qué?* (quoi ?)
+
+## La ponctuation à l'envers
+
+En espagnol, les questions et les exclamations s'ouvrent par un signe **renversé** : *¿Cómo te llamas? ¡Qué bonito!* Il prévient le lecteur du ton de la phrase dès le début.
+
+## Exemple guidé
+
+Lis à voix haute : *Me llamo Lucía, tengo doce años y vivo en Málaga, cerca de la playa.*
+- *lla-mo* : « ll » = « y », appui sur *lla*.
+- *Lu-cí-a* : l'accent écrit place l'appui sur *cí*.
+- *Má-la-ga* : accent écrit sur *Má*.
+- *cer-ca* : *c* devant *e* se dit « th » (ou « s »).
+- *pla-ya* : « y » comme dans « yeux ».
+
 ## Les pièges
 
-- *Tú* (toi) ≠ *tu* (ton).
-- Les mots interrogatifs portent un accent : *¿Qué?, ¿Dónde?*
-- Les points d'exclamation et d'interrogation s'écrivent aussi au début : *¿…? ¡…!*
+- Le **u** se dit « ou » : *Uruguay* [ourougouaï].
+- Le **e** n'est jamais muet : *grande* [grandé].
+- Un accent écrit oublié peut changer le sens : *papa* (pomme de terre, en Amérique) / *papá* (papa).

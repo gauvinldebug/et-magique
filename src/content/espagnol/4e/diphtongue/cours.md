@@ -14,45 +14,61 @@ pdf:
 suivant: estar-gerondif
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-*Quiero* (je veux) vient de *querer*, *puedo* (je peux) de *poder*. Le radical change. Pourquoi, et quand ?
+Certains verbes espagnols changent de voyelle à l'intérieur du radical quand on les conjugue : *querer* donne *quiero*, *poder* donne *puedo*. On les appelle les verbes à diphtongue. Ils sont très fréquents, et une seule règle permet de les conjuguer tous. Ce chapitre explique cette règle, la « botte » qui aide à la retenir, et les verbes à connaître.
 
 ## L'idée : la botte
 
-Si on écrit la conjugaison en tableau et qu'on entoure les personnes qui diphtonguent, on dessine une **botte** : yo, tú, él, ellos. Nosotros et vosotros restent en dehors.
-
-## Les deux diphtongues
+Écris les six personnes du présent en deux colonnes (singulier à gauche, pluriel à droite). Les personnes qui changent dessinent une **botte** : les trois du singulier et la 3e du pluriel. *Nosotros* et *vosotros* restent **hors de la botte** et gardent la voyelle d'origine.
 
 <div class="encadre">
 
-| | e → ie (querer) | o → ue (poder) |
+**Diphtongue** : deux voyelles prononcées dans la même syllabe (*ie*, *ue*).
+**La règle** : quand l'accent tonique tombe sur le **e** ou le **o** du radical, ils deviennent :
+- **e → ie** : *querer → quiero* ;
+- **o → ue** : *poder → puedo*.
+À *nosotros* et *vosotros*, l'accent tonique tombe sur la terminaison : pas de changement.
+
+</div>
+
+## Les deux modèles
+
+| Pronom | querer (e → ie) | poder (o → ue) |
 |---|---|---|
 | yo | qu**ie**ro | p**ue**do |
 | tú | qu**ie**res | p**ue**des |
-| él | qu**ie**re | p**ue**de |
+| él, ella, usted | qu**ie**re | p**ue**de |
 | nosotros | queremos | podemos |
 | vosotros | queréis | podéis |
-| ellos | qu**ie**ren | p**ue**den |
+| ellos, ustedes | qu**ie**ren | p**ue**den |
 
-</div>
-
-## Les verbes fréquents
+## Les verbes à connaître
 
 <div class="etape o">
 
-- e → ie : *pensar, empezar, entender, preferir, cerrar, tener (tengo, tienes)*.
-- o → ue : *poder, dormir, volver, contar, encontrar, costar*.
-- u → ue : *jugar → juego*.
-- e → i (affaiblissement) : *pedir → pido, servir → sirvo, repetir → repito*.
+- **e → ie** : *querer* (vouloir, aimer), *pensar* (penser), *empezar* (commencer), *cerrar* (fermer), *entender* (comprendre), *preferir* (préférer), *sentir* (ressentir), *despertarse* (se réveiller).
+- **o → ue** : *poder* (pouvoir), *dormir* (dormir), *volver* (revenir), *contar* (compter, raconter), *encontrar* (trouver), *costar* (coûter), *recordar* (se souvenir), *acostarse* (se coucher), *soler* (avoir l'habitude de).
+- Cas spécial : **jugar** (jouer) fait **u → ue** : *juego, juegas, juega, jugamos, jugáis, juegan*.
 
 </div>
 
-## Pourquoi
+## Un troisième groupe : e → i
 
-La diphtongue apparaît quand la voyelle du radical porte l'accent tonique : *QUIE-ro* mais *que-RE-mos*.
+Quelques verbes en **-ir** changent **e** en **i** (sans diphtongue), avec la même botte : *pedir* (demander) → *pido, pides, pide, pedimos, pedís, piden*. De même : *servir, repetir, vestirse* (s'habiller), *seguir* (suivre).
+
+## Comment savoir si un verbe diphtongue ?
+
+On ne peut pas le deviner : *comer* ne change pas, *volver* oui. Les dictionnaires l'indiquent souvent entre parenthèses : *poder (ue)*, *pensar (ie)*. Il faut les apprendre au fur et à mesure, en retenant l'infinitif **avec** la première personne : *poder, puedo ; querer, quiero*.
+
+## Exemple guidé
+
+*Los sábados, duermo hasta las diez. Después, juego al fútbol con mis amigos. Mi hermana prefiere leer. Por la tarde volvemos a casa y mis padres piensan qué cenar. ¿Y tú? ¿Qué quieres hacer este fin de semana? ¿Puedes venir?*
+
+*Duermo, juego, prefiere, piensan, quieres, puedes* sont dans la botte. *Volvemos* (nosotros) est en dehors : pas de diphtongue.
 
 ## Les pièges
 
-- *Tener* et *venir* : *tengo, vengo* à la 1re personne, puis diphtongue.
-- Le dictionnaire signale souvent ces verbes : *poder (ue)*.
+- *Podemos*, pas *puedemos* : à *nosotros*, pas de diphtongue.
+- *Jugar* fait *juego* (u → ue), c'est le seul de son genre.
+- *Quiero* veut dire « je veux », mais aussi « j'aime » une personne : *Te quiero.*

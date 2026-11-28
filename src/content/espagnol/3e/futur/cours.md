@@ -14,50 +14,67 @@ pdf:
 suivant: comparatif
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Pour parler de l'avenir lointain, des prédictions ou des promesses, l'espagnol a un futur simple. Bonne nouvelle : il est très régulier.
+Le futur simple espagnol (*futuro*) sert à parler de l'avenir, à faire des prédictions et des promesses, et même à faire des suppositions sur le présent. Sa formation est l'une des plus simples de la langue : on ajoute les terminaisons à l'infinitif entier. Ce chapitre explique sa conjugaison, ses quelques irréguliers et ses usages.
 
-## L'idée : la rampe de lancement
+## L'idée : l'infinitif + une terminaison
 
-L'**infinitif** est la rampe de lancement : on garde l'infinitif entier et on ajoute la terminaison. *hablar + é = hablaré.*
+Pour former le futur, on garde l'**infinitif complet** (*hablar, comer, vivir*) et on lui **colle** une terminaison. C'est la même chose qu'en français : « parler » + « -ai » = « parlerai ». *Hablar* + *-é* = *hablaré*.
 
-## Les terminaisons
+## La conjugaison
 
 <div class="encadre">
 
-Les mêmes pour tous les verbes : **é, ás, á, emos, éis, án**.
-
-| | hablar |
-|---|---|
-| yo | hablar**é** |
-| tú | hablar**ás** |
-| él | hablar**á** |
-| nosotros | hablar**emos** |
-| vosotros | hablar**éis** |
-| ellos | hablar**án** |
+Les **mêmes terminaisons** pour les trois groupes, ajoutées à l'infinitif :
+*-é, -ás, -á, -emos, -éis, -án.*
 
 </div>
+
+| Pronom | hablar | vivir |
+|---|---|---|
+| yo | hablar**é** | vivir**é** |
+| tú | hablar**ás** | vivir**ás** |
+| él, ella, usted | hablar**á** | vivir**á** |
+| nosotros | hablar**emos** | vivir**emos** |
+| vosotros | hablar**éis** | vivir**éis** |
+| ellos, ustedes | hablar**án** | vivir**án** |
+
+Toutes les personnes ont un **accent écrit**, sauf *nosotros*.
 
 ## Les irréguliers
 
+Une douzaine de verbes ont un radical modifié, mais **les terminaisons restent les mêmes**.
+
 <div class="etape o">
 
-| Infinitif | Radical | yo |
-|---|---|---|
-| tener, poner, salir, venir | tendr-, pondr-, saldr-, vendr- | tendré |
-| poder, saber, haber, querer | podr-, sabr-, habr-, querr- | podré |
-| hacer, decir | har-, dir- | haré, diré |
+- Le **e** de l'infinitif disparaît : *poder → podré, querer → querré, saber → sabré, haber → habrá* (il y aura).
+- Un **d** remplace la voyelle : *tener → tendré, poner → pondré, salir → saldré, venir → vendré.*
+- Formes propres : *hacer → haré, decir → diré.*
 
 </div>
 
-## Les emplois
+## Les usages
 
-- Prédiction : *Mañana lloverá.*
-- Promesse : *Te llamaré.*
-- Supposition au présent : *Serán las diez* (il doit être dix heures).
+- **Une action future**, une prédiction : *El año que viene viviré en Madrid. En 2050, habrá más coches eléctricos.*
+- **Une promesse** : *Te llamaré mañana. No lo diré a nadie.*
+- **Une supposition sur le présent** : *¿Dónde está Ana? – Estará en casa.* (Elle doit être chez elle.) *Serán las diez.* (Il doit être dix heures.)
+
+## Futur simple ou ir a ?
+
+- **Ir a** + infinitif : projet proche, décidé, très courant à l'oral. *Voy a estudiar esta tarde.*
+- **Futur simple** : avenir plus lointain ou incertain, promesses, prédictions, écrit. *Algún día seré médico.*
+
+## Cuando + subjonctif, pas futur
+
+Après **cuando** pour parler du futur, l'espagnol n'utilise **pas** le futur, mais le **subjonctif présent** : *Cuando sea mayor, seré piloto.* (Quand je serai grand, je serai pilote.) C'est une grosse différence avec le français.
+
+## Exemple guidé
+
+*Dentro de diez años, tendré veinticinco años. Viviré en una gran ciudad, quizás Buenos Aires. Trabajaré como periodista y podré viajar por todo el mundo. Tendré un perro y saldré a correr cada mañana. ¿Y tú? ¿Cómo será tu vida?*
 
 ## Les pièges
 
-- Accent écrit partout sauf à *nosotros*.
-- *Haré* (je ferai) ≠ *hare* (n'existe pas).
+- *Teneré* et *poderé* n'existent pas : **tendré**, **podré**.
+- L'accent écrit est obligatoire : *hablaré*, pas *hablare*.
+- *Cuando seré mayor* est faux : après *cuando*, **subjonctif** : *cuando sea mayor*.

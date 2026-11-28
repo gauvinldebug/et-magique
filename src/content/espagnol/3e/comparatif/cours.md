@@ -13,43 +13,59 @@ pdf:
   exercices: /pdf/espagnol/3e/comparatif-exercices.pdf
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Comparer deux choses, dire qui est le meilleur, insister sur une qualité : l'espagnol a des formes proches du français, avec quelques pièges.
+Pour comparer deux personnes ou deux choses (« plus grand que », « aussi gentil que ») et pour dire qui est « le plus » ou « le moins », l'espagnol utilise des structures simples mais un peu différentes du français. Ce chapitre explique les comparatifs de supériorité, d'infériorité et d'égalité, le superlatif et les formes irrégulières.
 
 ## L'idée : la balance
 
-Le comparatif pose deux choses sur une **balance** : elle penche d'un côté (más, menos) ou reste à l'équilibre (tan… como).
+Comparer, c'est poser deux choses sur une **balance**. Elle penche d'un côté (*más*, plus), de l'autre (*menos*, moins), ou reste à l'équilibre (*tan… como*, aussi… que).
 
-## Le comparatif
+## Supériorité et infériorité
 
 <div class="encadre">
 
-| | Structure | Exemple |
-|---|---|---|
-| supériorité | más + adj. + que | más alto que |
-| infériorité | menos + adj. + que | menos caro que |
-| égalité (adj.) | tan + adj. + como | tan rápido como |
-| égalité (nom) | tanto/a/os/as + nom + como | tantos libros como |
-| égalité (verbe) | verbe + tanto como | trabaja tanto como tú |
+- **más** + adjectif + **que** : plus… que. *Madrid es más grande que Sevilla.*
+- **menos** + adjectif + **que** : moins… que. *El tren es menos caro que el avión.*
+- Avec un nom ou un verbe, même structure : *Tengo más libros que tú. Trabajo menos que mi hermano.*
+- Avec un **nombre**, *que* devient **de** : *Hay más de cien personas.* (plus de cent)
+
+</div>
+
+## L'égalité
+
+<div class="etape o">
+
+- **tan** + adjectif ou adverbe + **como** : aussi… que. *Eres tan alto como tu padre.*
+- **tanto / tanta / tantos / tantas** + nom + **como** : autant de… que. Il s'accorde avec le nom. *Tengo tantos amigos como tú. Bebe tanta agua como yo.*
+- **verbe + tanto como** : autant que. *Estudio tanto como tú.*
 
 </div>
 
 ## Les irréguliers
 
-<div class="etape o">
+| Adjectif | Comparatif | Sens |
+|---|---|---|
+| bueno | mejor | meilleur |
+| malo | peor | pire |
+| grande (âge) | mayor | plus âgé |
+| pequeño (âge) | menor | plus jeune |
 
-*bueno → mejor, malo → peor, grande → mayor (âge), pequeño → menor (âge)*.
-*Mi hermano mayor* = mon grand frère.
-
-</div>
+*Mi hermano mayor* (mon grand frère), *mi hermana menor* (ma petite sœur). Pour la taille physique, on dit plutôt *más grande, más pequeño*.
+Avec les adverbes : *bien → mejor*, *mal → peor* : *Cantas mejor que yo.*
 
 ## Le superlatif
 
-- Relatif : *el/la más… de* → *Es el chico más alto de la clase.*
-- Absolu : **-ísimo** → *guapísimo, rapidísimo, muchísimo*.
+- **Superlatif relatif** : **el / la / los / las + más / menos + adjectif + de**. *Es la chica más simpática de la clase.* (la plus sympathique de la classe) Attention : l'article ne se répète pas, et « de » se dit **de**.
+- **Superlatif absolu** : on ajoute **-ísimo / -ísima** à l'adjectif, pour dire « très, extrêmement ». *Es guapísimo. La película es larguísima. Estoy cansadísimo.*
+- Le *-ísimo* entraîne parfois un changement d'orthographe : *rico → riquísimo, largo → larguísimo, feliz → felicísimo.*
+
+## Exemple guidé
+
+Comparer deux villes : *Barcelona es más grande que Valencia, pero Valencia es menos cara. Las playas de Valencia son tan bonitas como las de Barcelona. Para mí, la mejor ciudad de España es Valencia: ¡la paella es riquísima!*
 
 ## Les pièges
 
-- *de* après le superlatif : *de la clase*, pas *en la clase*.
-- *Más bueno* existe pour la bonté morale, mais *mejor* est la forme normale.
+- *Más bueno* se dit **mejor**, *más malo* se dit **peor**.
+- *Tan… que* est faux pour l'égalité : **tan… como**.
+- *El más alto del mundo* : « de » pour le groupe, pas *en*.

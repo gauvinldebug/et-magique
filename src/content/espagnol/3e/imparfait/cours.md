@@ -14,46 +14,63 @@ pdf:
 suivant: futur
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Pour raconter, il faut deux temps : un pour le décor (« il faisait beau, j'avais dix ans »), un pour les événements (« soudain, le téléphone sonna »).
+L'imparfait espagnol (*pretérito imperfecto*) ressemble beaucoup à l'imparfait français, dans sa forme comme dans ses usages : il sert à décrire le passé, à raconter les habitudes d'autrefois et à planter le décor d'un récit. C'est aussi l'un des temps les plus réguliers de l'espagnol : seulement trois verbes irréguliers. Ce chapitre explique sa conjugaison et ses usages.
 
-## L'idée : le décor de théâtre
+## L'idée : le décor d'un film
 
-L'imparfait plante le **décor** : description, habitudes, ce qui durait. Le passé simple fait **entrer les acteurs** : les actions qui font avancer l'histoire.
+Quand un film commence, on voit d'abord le **décor** : il faisait nuit, il pleuvait, les rues étaient vides. C'est l'imparfait. Puis il se passe quelque chose : c'est un autre temps du passé, le passé simple (*pretérito indefinido*).
 
-## Les terminaisons
+## La conjugaison
 
-<div class="encadre">
-
-| | -ar (hablar) | -er / -ir (comer) |
+| Pronom | hablar | comer / vivir |
 |---|---|---|
 | yo | habl**aba** | com**ía** |
 | tú | habl**abas** | com**ías** |
-| él | habl**aba** | com**ía** |
+| él, ella, usted | habl**aba** | com**ía** |
 | nosotros | habl**ábamos** | com**íamos** |
 | vosotros | habl**abais** | com**íais** |
-| ellos | habl**aban** | com**ían** |
+| ellos, ustedes | habl**aban** | com**ían** |
+
+- Les verbes en **-er** et **-ir** ont les mêmes terminaisons (*vivía, vivías…*).
+- **Accents** : *-ábamos* à *nosotros* pour les verbes en *-ar*, et **í** à toutes les personnes pour *-er/-ir*.
+- La 1re et la 3e personne du singulier sont **identiques** : on ajoute le pronom si besoin (*yo comía, él comía*).
+
+## Les trois seuls irréguliers
+
+<div class="encadre">
+
+- **ser** : *era, eras, era, éramos, erais, eran.*
+- **ir** : *iba, ibas, iba, íbamos, ibais, iban.*
+- **ver** : *veía, veías, veía, veíamos, veíais, veían.*
 
 </div>
 
-## Seulement trois irréguliers
+## Les usages
 
 <div class="etape o">
 
-- *ser* : era, eras, era, éramos, erais, eran.
-- *ir* : iba, ibas, iba, íbamos, ibais, iban.
-- *ver* : veía, veías, veía…
+- **Décrire** des personnes, des lieux, des situations passées : *Mi abuela era muy alta y tenía los ojos verdes.*
+- **Raconter des habitudes** passées : *Cuando era pequeño, iba a la playa todos los veranos.* (Quand j'étais petit, j'allais à la plage tous les étés.)
+- **Planter le décor** d'un récit : *Hacía sol y los pájaros cantaban.*
+- **L'heure et l'âge** dans le passé : *Eran las diez. Tenía ocho años.*
+- **Une action en cours** interrompue (avec *estar* à l'imparfait + gérondif) : *Estaba durmiendo cuando sonó el teléfono.*
 
 </div>
 
-## Les emplois
+## Les mots qui annoncent l'imparfait
 
-- Description : *La casa era grande.*
-- Habitude : *Cuando era niño, jugaba al fútbol todos los días.*
-- Action interrompue : *Leía cuando sonó el teléfono.*
+*antes* (avant, autrefois), *cuando era niño* (quand j'étais enfant), *siempre, a menudo* (souvent), *todos los días, cada verano, de pequeño* (quand j'étais petit), *en aquella época* (à cette époque).
+
+## Exemple guidé
+
+*Cuando tenía diez años, vivía en un pueblo de Andalucía. Mi casa era pequeña pero tenía un patio con flores. Todos los días iba al colegio en bicicleta. Por las tardes, mis amigos y yo jugábamos en la plaza y mi abuelo nos contaba historias.*
+
+Tout est au décor et aux habitudes : *tenía, vivía, era, iba, jugábamos, contaba*.
 
 ## Les pièges
 
-- *Yo* et *él* ont la même forme : le contexte décide.
-- Accent sur *ábamos* et *íamos*.
+- *Íbamos* et *éramos* portent un **accent écrit**.
+- *Comíamos*, pas *comíabamos* : la terminaison *-ábamos* est réservée aux verbes en *-ar*.
+- L'imparfait décrit ; pour une action ponctuelle et terminée, on utilise le **passé simple** (*indefinido*).

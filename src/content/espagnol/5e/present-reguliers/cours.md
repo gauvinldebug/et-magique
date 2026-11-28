@@ -14,42 +14,67 @@ pdf:
 suivant: ser-et-estar
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-En français, on a besoin de « je, tu, il » parce que les terminaisons se prononcent souvent pareil. En espagnol, chaque terminaison est différente : elle dit à elle seule qui agit.
+En espagnol, les verbes se rangent en trois groupes selon leur terminaison : **-ar**, **-er** et **-ir**. Au présent, les verbes réguliers suivent un modèle très simple, et la terminaison suffit à savoir qui fait l'action : on n'a donc presque jamais besoin du pronom sujet. Ce chapitre explique les trois modèles et leur utilisation.
 
-## L'idée : la terminaison fait le travail
+## L'idée : la terminaison dit qui parle
 
-La terminaison est une **étiquette** collée au verbe : *-o* = moi, *-as* = toi, *-amos* = nous.
+En français, on dit « je parle, tu parles, il parle » : les terminaisons se ressemblent à l'oral, donc on a besoin du pronom. En espagnol, chaque terminaison est **différente**. Elle suffit à dire **qui** fait l'action : *hablo* (je parle), *hablas* (tu parles). Le pronom devient inutile.
 
-## Les terminaisons
+## Les trois modèles
 
-<div class="encadre">
+| Pronom | hablar (parler) | comer (manger) |
+|---|---|---|
+| yo | habl**o** | com**o** |
+| tú | habl**as** | com**es** |
+| él, ella, usted | habl**a** | com**e** |
+| nosotros | habl**amos** | com**emos** |
+| vosotros | habl**áis** | com**éis** |
+| ellos, ustedes | habl**an** | com**en** |
 
-| | hablar | comer | vivir |
-|---|---|---|---|
-| yo | habl**o** | com**o** | viv**o** |
-| tú | habl**as** | com**es** | viv**es** |
-| él, ella, usted | habl**a** | com**e** | viv**e** |
-| nosotros | habl**amos** | com**emos** | viv**imos** |
-| vosotros | habl**áis** | com**éis** | viv**ís** |
-| ellos, ustedes | habl**an** | com**en** | viv**en** |
+Les verbes en **-ir** (*vivir*, vivre) se conjuguent comme *comer*, sauf à deux personnes : **vivimos** (nous) et **vivís** (vous). *Vivo, vives, vive, vivimos, vivís, viven.*
 
-</div>
-
-## Usted et ustedes
+## Comment conjuguer
 
 <div class="etape o">
 
-Le vouvoiement utilise **usted** (une personne) et **ustedes** (plusieurs), avec le verbe à la **3e personne** : *¿Usted habla francés?* En Amérique latine, *ustedes* remplace aussi *vosotros*.
+- On enlève **-ar, -er** ou **-ir** pour trouver le **radical** : *habl-, com-, viv-*.
+- On ajoute la **terminaison** qui correspond à la personne.
+- On ne met le pronom que pour **insister** ou **opposer** : *Yo trabajo y tú no haces nada.* (Moi, je travaille, et toi tu ne fais rien.)
 
 </div>
 
-## Irréguliers à la 1re personne
+## Tú, usted, vosotros, ustedes
 
-*tener → tengo, hacer → hago, salir → salgo, poner → pongo, conocer → conozco*. Le reste est régulier (sauf *tener*, voir les diphtongues).
+<div class="encadre">
+
+- **tú** : tu, quand on parle à un ami, à un membre de sa famille.
+- **usted** (abrégé *Ud.*) : vous de politesse, pour une seule personne. Le verbe se conjugue comme **él** : *¿Usted habla inglés?*
+- **vosotros** : vous, pour plusieurs amis (en Espagne).
+- **ustedes** (*Uds.*) : vous de politesse au pluriel ; en Amérique latine, il remplace aussi *vosotros*. Le verbe se conjugue comme **ellos**.
+
+</div>
+
+## Quelques verbes réguliers à connaître
+
+- En **-ar** : *hablar, estudiar, trabajar, escuchar* (écouter), *mirar* (regarder), *cantar, bailar* (danser), *llegar* (arriver), *tomar* (prendre).
+- En **-er** : *comer, beber* (boire), *leer* (lire), *aprender* (apprendre), *correr* (courir), *vender* (vendre).
+- En **-ir** : *vivir, escribir* (écrire), *abrir* (ouvrir), *recibir, subir* (monter).
+
+## La négation et la question
+
+- **Négation** : *no* devant le verbe. *No hablo alemán.*
+- **Question** : même ordre que l'affirmation, avec l'intonation et les points d'interrogation : *¿Hablas francés?* On peut aussi inverser : *¿Habla tu madre español?*
+
+## Exemple guidé
+
+*Me llamo Pablo. Vivo en Sevilla con mi familia. Estudio en el colegio Cervantes. Por la tarde, escucho música y leo cómics. Mi hermana Ana baila flamenco. ¿Y tú? ¿Dónde vives?*
+
+Aucun pronom : *vivo, estudio, escucho, leo* suffisent à dire « je ». *Baila* (3e personne) correspond à *Ana*.
 
 ## Les pièges
 
-- *Vivir* : *vivimos* (nous), pas *vivemos*.
-- Pas de pronom sujet sans raison.
+- Ne pas mettre le pronom à chaque phrase : *Yo me llamo, yo vivo, yo estudio* sonne lourd et peu naturel.
+- *Usted* se conjugue à la 3e personne : *¿Usted vive aquí?*, pas *¿Usted vives?*
+- Les verbes en **-ir** ont *-imos* et *-ís* : *vivimos*, pas *vivemos*.
