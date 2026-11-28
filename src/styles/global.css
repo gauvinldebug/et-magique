@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Et Magique : la charte « Affiche » (2026-11).
+   Astrolab Cours : la charte « Affiche » (2026-11).
    Des aplats vifs et des formes géométriques simples (rond, triangle, carré, courbe),
    une seule famille (Bricolage Grotesque, condensée pour les titres), un bleu, un jaune, un rose.
    Les couleurs de repérage (bleu, orange, vert, rouge) restent réservées aux maths elles-mêmes.
@@ -458,7 +458,7 @@ a.thumb:hover .play i { transform: scale(1.06); }
 .reseaux a:hover { border-color: var(--encre-2); }
 .reseaux svg { width: 20px; height: 20px; flex: none; }
 
-/* ---------- Portail etmagique.fr : occupe tout l'écran ---------- */
+/* ---------- Portail : occupe tout l'écran ---------- */
 .portail > .feuille { min-height: calc(100vh - 60px); min-height: calc(100dvh - 60px); align-content: space-between; }
 .portail-grille { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 64px); align-items: start; }
 .portail-gauche { display: grid; gap: 22px; align-content: start; }
@@ -533,6 +533,8 @@ mark, .hl { background: none; color: inherit; padding: 0 .05em; box-shadow: inse
 .wordmark .mat, .wordmark .et { color: inherit; }
 .wordmark .et { font-weight: 500; }
 .wordmark .spark { display: none; }
+.wordmark .lg-mark { width: 1.15em; height: 1.3em; flex: none; margin-right: .12em; }
+.wordmark .mat { font-size: .66em; font-weight: 700; letter-spacing: -.01em; margin-left: .3em; padding-left: .55em; border-left: 2px solid currentColor; line-height: 1.2; }
 
 /* Barre des matières, en haut de chaque site de matière */
 .gbar { background: var(--nuit); color: #fff; font-size: .86rem; }
@@ -657,7 +659,7 @@ mark, .hl { background: none; color: inherit; padding: 0 .05em; box-shadow: inse
 .dv .thumb img { transition: opacity .2s var(--ease); }
 .dv .thumb:hover img { opacity: .9; }
 
-/* ---------- Portail etmagique.fr ---------- */
+/* ---------- Portail ---------- */
 .portail-p { background: var(--feuille); color: var(--encre); }
 .portail-p > .wrap { max-width: var(--maxw); display: grid; gap: clamp(72px, 9vw, 120px); padding-top: clamp(56px, 7vw, 96px); padding-bottom: 104px; }
 .ah { position: relative; overflow: visible; background: var(--bleu); color: #fff; min-height: min(760px, 92vh); display: flex; flex-direction: column; }

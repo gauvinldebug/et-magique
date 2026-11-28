@@ -3,7 +3,7 @@
 import QRCode from 'qrcode';
 import Reseaux from './Reseaux.astro';
 interface Props { url: string; nom?: string }
-const { url, nom = 'Maths et Magique' } = Astro.props;
+const { url, nom = 'Astrolab Cours' } = Astro.props; // « Les vidéos de maths », ou le nom de la chaîne
 const abonnement = `${url}${url.includes('?') ? '&' : '?'}sub_confirmation=1`;
 const qr = await QRCode.toString(abonnement, { type: 'svg', margin: 1, errorCorrectionLevel: 'M', color: { dark: '#000000', light: '#FFFFFF' } });
 ---

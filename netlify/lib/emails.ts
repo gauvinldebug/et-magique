@@ -12,7 +12,7 @@ export const lienDesinscription = (origine: string, cle: string) => `${origine}/
 export const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 
 export const RESEAUX = {
-  youtube: 'https://www.youtube.com/@mathsetmagique',
+  youtube: 'https://www.youtube.com/channel/UChNsi3Kbyr6fey6cAJy6I5A',
   instagram: 'https://www.instagram.com/maths_et_magique/',
 };
 
@@ -77,7 +77,7 @@ export function gabarit(o: { preheader: string; corps: string; origine: string; 
 /** Envoie un e-mail. Avec `desinscription`, ajoute l'en-tête de désinscription en un clic (Gmail, Apple Mail…). */
 export async function envoyer(m: { email: string; sujet: string; html: string; tag: string; desinscription?: string }) {
   const r = await brevo('smtp/email', {
-    sender: { name: 'Maths et Magique', email: process.env.BREVO_EXPEDITEUR },
+    sender: { name: 'Astrolab Cours', email: process.env.BREVO_EXPEDITEUR },
     to: [{ email: m.email }],
     subject: m.sujet,
     htmlContent: m.html,
@@ -99,8 +99,8 @@ export function emailConfirmation(origine: string, p0: { cle: string; prenom: st
   const lien = `${origine}/api/confirmer?c=${p0.cle}&s=${signer(p0.cle)}`;
   const bonjour = p0.prenom ? `Bonjour ${esc(p0.prenom)},` : 'Bonjour,';
   const pour = p0.moins15
-    ? `Tu as inscrit ton enfant au planning de révision de Maths et Magique. Comme il a moins de 15 ans, ${surligne('ton accord est nécessaire')} : clique sur le bouton pour le confirmer.`
-    : `Tu viens de demander le planning de révision de Maths et Magique. Il reste ${surligne('une seule étape')} : confirmer ton adresse.`;
+    ? `Tu as inscrit ton enfant au planning de révision de Astrolab Cours. Comme il a moins de 15 ans, ${surligne('ton accord est nécessaire')} : clique sur le bouton pour le confirmer.`
+    : `Tu viens de demander le planning de révision de Astrolab Cours. Il reste ${surligne('une seule étape')} : confirmer ton adresse.`;
   const corps =
     p(bonjour) +
     p(pour) +

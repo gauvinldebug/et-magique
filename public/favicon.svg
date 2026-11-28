@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#1B2433"/><path transform="translate(4 4)" d="M12 1.5 C12.9 8 16 11.1 22.5 12 C16 12.9 12.9 16 12 22.5 C11.1 16 8 12.9 1.5 12 C8 11.1 11.1 8 12 1.5Z" fill="#FFE066"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800"><rect width="800" height="800" fill="#2B2BD9"/>
+<circle cx="400" cy="470" r="280" fill="#F2E94E"/>
+<circle cx="400" cy="150" r="44" fill="none" stroke="#F2E94E" stroke-width="30"/>
+<polygon points="378,190 422,190 600,660 540,660 400,300 260,660 200,660" fill="#1A1A40"/>
+<circle cx="400" cy="520" r="62" fill="#FF7AA8"/></svg>

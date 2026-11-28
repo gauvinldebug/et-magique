@@ -62,7 +62,7 @@ const ld = { '@context': 'https://schema.org', '@graph': graphe };
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   <div class="page-feuille cahier">
     <div class="feuille">
-      <EnteteImpression niveau={niveau.slug} niveauNom={matiere.slug === 'maths' ? niveau.nom : `${matiere.nom} · ${niveau.nom}`} matiere={matiere.slug} type={{ video: 'Cours', cours: 'Cours', exercices: 'Exercices corrigés', qcm: 'QCM' }[onglet]} titre={chapitre.data.titre} adresse={`etmagique.fr${base}/`} />
+      <EnteteImpression niveau={niveau.slug} niveauNom={matiere.slug === 'maths' ? niveau.nom : `${matiere.nom} · ${niveau.nom}`} matiere={matiere.slug} type={{ video: 'Cours', cours: 'Cours', exercices: 'Exercices corrigés', qcm: 'QCM' }[onglet]} titre={chapitre.data.titre} adresse={`astrolabcours.fr${base}/`} />
       <Bandeau niveau={niveau.slug} petit>
         <div class="crumb"><a href={`/${matiere.slug}/${niveau.slug}/`}>{niveau.nom}</a> › <b>{chapitre.data.court}</b></div>
         <h1 data-pagefind-meta="title">{chapitre.data.titre}</h1>

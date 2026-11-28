@@ -16,7 +16,7 @@ export type Email = { sujet: string; html: string };
 
 const bonjour = (i: Inscrit) => p(i.prenom ? `Bonjour ${esc(i.prenom)},` : 'Bonjour,');
 const parent = (i: Inscrit) => i.age === 'moins15';
-const raison = 'Tu reçois cet e-mail parce que cette adresse est inscrite au planning de révision de Maths et Magique.';
+const raison = 'Tu reçois cet e-mail parce que cette adresse est inscrite au planning de révision de Astrolab Cours.';
 
 /** Chapitres déjà en ligne, par niveau (à compléter à chaque nouveau chapitre). */
 export const EN_LIGNE: Record<string, { titre: string; chemin: string }[]> = {
@@ -45,7 +45,7 @@ export function bienvenue(origine: string, i: Inscrit): Email {
 
   const corps =
     bonjour(i) +
-    p(`C'est confirmé : ton inscription au planning de révision de Maths et Magique est validée. ${surligne('Bienvenue.')}`) +
+    p(`C'est confirmé : ton inscription au planning de révision de Astrolab Cours est validée. ${surligne('Bienvenue.')}`) +
     pourParent +
     titre('Ce qui va se passer') +
     liste([
@@ -57,7 +57,7 @@ export function bienvenue(origine: string, i: Inscrit): Email {
     commencer +
     titre('Une astuce') +
     p(`Ajoute cette adresse à tes contacts. Sinon, le planning risque de finir dans les spams, et c'est le seul endroit où il ne sert à rien.`) +
-    p(`À lundi,<br>Maths et Magique`);
+    p(`À lundi,<br>Astrolab Cours`);
 
   return {
     sujet: "C'est confirmé : ton planning arrive chaque lundi",
@@ -104,7 +104,7 @@ export const NEWSLETTERS: Newsletter[] = [
         piege(`«&nbsp;Croissante et majorée par 5&nbsp;» ne veut pas dire «&nbsp;tend vers 5&nbsp;». La suite converge, oui, mais vers une limite qui peut être plus petite que 5. <b>La barrière n'est pas le drapeau.</b>`) +
         p(`Sur le site, tu trouves aussi le cours, 8 exercices corrigés, un QCM de 10 questions et la fiche à imprimer.`) +
         `<p style="margin:0 0 22px">${bouton('Ouvrir le chapitre', chapitre, false)}</p>` +
-        p(`Bon visionnage,<br>Maths et Magique`);
+        p(`Bon visionnage,<br>Astrolab Cours`);
       return {
         sujet: 'Nouvelle vidéo : les limites de suites',
         html: gabarit({ preheader: 'Une fourmi, un drapeau, et les formes indéterminées deviennent claires.', corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
@@ -132,7 +132,7 @@ export const NEWSLETTERS: Newsletter[] = [
           `Fais le QCM ${a(ch('suites-et-recurrence', 'qcm/'), 'Suites et récurrence')} et le QCM ${a(ch('limites-de-suites', 'qcm/'), 'Limites de suites')}, puis l'${a(ch('limites-de-suites', 'exercices/'), 'exercice 5')} (les gendarmes). Chaque question ratée, tu la notes dans la marge de ton cahier : c'est ta liste de la semaine prochaine.`) +
         titre('Le point méthode') +
         piege(`Une forme indéterminée n'est pas une réponse. Si tu écris «&nbsp;∞&nbsp;−&nbsp;∞&nbsp;», c'est le signal pour <b>factoriser par le terme le plus fort</b>, pas pour conclure.`) +
-        p(`Bonne semaine,<br>Maths et Magique`);
+        p(`Bonne semaine,<br>Astrolab Cours`);
       return {
         sujet: 'Ton planning de la semaine : les suites',
         html: gabarit({ preheader: '3 séances de 30 minutes pour consolider les suites.', corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
