@@ -1,0 +1,25 @@
+exercices:
+- titre: Remplir la carte
+  difficulte: 1
+  type: application
+  enonce: Décris le son d'un tambour frappé doucement une seule fois.
+  indice: Quatre paramètres.
+  etapes:
+  - type: calcul
+    titre: Carte
+    texte: 'Hauteur : plutôt grave. Durée : courte. Intensité : douce. Timbre : percussion à peau.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les quatre paramètres sont remplis.</mark>
+- titre: Le crescendo
+  difficulte: 2
+  type: methode
+  enonce: Un orchestre joue la même note de plus en plus fort. Quel paramètre change ? Lequel ne change pas ?
+  indice: Fort, ce n'est pas aigu.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'L''intensité augmente : c''est un crescendo. La hauteur reste la même.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Seule l'intensité change.</mark>

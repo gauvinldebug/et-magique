@@ -1,0 +1,25 @@
+exercices:
+- titre: Noter une forme
+  difficulte: 1
+  type: application
+  enonce: 'Un morceau fait : refrain, couplet 1, refrain, couplet 2, refrain. Note-le en lettres.'
+  indice: Le refrain est A.
+  etapes:
+  - type: calcul
+    titre: Notation
+    texte: A B A C A.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est un rondo.</mark>
+- titre: Variations
+  difficulte: 2
+  type: methode
+  enonce: Le même air est joué au piano, puis plus vite, puis en mineur, puis à la flûte. Quelle forme ?
+  indice: L'air reste reconnaissable.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: Le thème est conservé mais transformé à chaque fois.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Thème et variations : A A1 A2 A3.</mark>'

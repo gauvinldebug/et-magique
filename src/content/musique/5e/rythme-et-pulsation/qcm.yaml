@@ -1,0 +1,28 @@
+questions:
+- question: La valse est à…
+  choix:
+  - 3 temps
+  - 2 temps
+  - 4 temps
+  - 5 temps
+  bonne: 0
+  explication: UN-deux-trois.
+  revoir: cours
+- question: Une noire vaut…
+  choix:
+  - deux croches
+  - deux blanches
+  - une ronde
+  - un demi-temps
+  bonne: 0
+  explication: Une croche dure un demi-temps.
+  revoir: cours
+- question: Le tempo désigne…
+  choix:
+  - la vitesse de la pulsation
+  - le volume
+  - le timbre
+  - la hauteur
+  bonne: 0
+  explication: En BPM.
+  revoir: cours

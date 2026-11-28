@@ -1,0 +1,25 @@
+exercices:
+- titre: Le contexte
+  difficulte: 1
+  type: application
+  enonce: Pourquoi *Le Déserteur* a-t-il été interdit de radio en 1954 ?
+  indice: Pense à la date.
+  etapes:
+  - type: calcul
+    titre: Contexte
+    texte: La France est en guerre en Indochine ; la chanson refuse de partir combattre.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle était jugée contraire à l'effort de guerre.</mark>
+- titre: La musique au service du texte
+  difficulte: 2
+  type: methode
+  enonce: Comment le rythme de *La Marseillaise* sert-il son message ?
+  indice: Un chant de marche.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Rythme pointé énergique, mélodie qui monte : on avance, on se lève.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La musique donne l'élan d'une marche collective.</mark>

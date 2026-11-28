@@ -1,0 +1,25 @@
+exercices:
+- titre: Comparer deux versions
+  difficulte: 1
+  type: application
+  enonce: 'Version A : lente, très douce. Version B : rapide, contrastée. Que peut-on dire ?'
+  indice: Ce sont des choix.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: A privilégie l'intimité et la retenue ; B l'énergie et le contraste.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux interprétations, deux intentions différentes.</mark>
+- titre: Justifier un projet
+  difficulte: 2
+  type: methode
+  enonce: Tu composes une pièce sur l'angoisse. Cite trois choix musicaux et leur justification.
+  indice: Paramètres du son.
+  etapes:
+  - type: methode
+    titre: Choix
+    texte: 'Mode mineur et dissonances : malaise. Notes graves tenues : menace. Crescendo progressif : tension qui monte.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque choix sert l'intention.</mark>

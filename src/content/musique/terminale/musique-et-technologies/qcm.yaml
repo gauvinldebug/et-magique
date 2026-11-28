@@ -1,0 +1,28 @@
+questions:
+- question: La musique concrète a été inventée par…
+  choix:
+  - Pierre Schaeffer
+  - Thomas Edison
+  - Bob Dylan
+  - Debussy
+  bonne: 0
+  explication: En 1948.
+  revoir: cours
+- question: Prélever un extrait sonore pour le réutiliser, c'est…
+  choix:
+  - échantillonner
+  - moduler
+  - amplifier
+  - transposer
+  bonne: 0
+  explication: Un sample.
+  revoir: cours
+- question: La MAO, c'est…
+  choix:
+  - la musique assistée par ordinateur
+  - une forme musicale
+  - un instrument à vent
+  - une cadence
+  bonne: 0
+  explication: Un studio dans l'ordinateur.
+  revoir: cours

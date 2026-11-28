@@ -1,0 +1,25 @@
+exercices:
+- titre: Construire un accord
+  difficulte: 1
+  type: application
+  enonce: Construis l'accord parfait sur fa en do majeur. Est-il majeur ou mineur ?
+  indice: Tierce puis quinte.
+  etapes:
+  - type: calcul
+    titre: Notes
+    texte: 'Fa, la, do. Fa-la : tierce majeure.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Fa-la-do, accord parfait majeur (IV).</mark>
+- titre: Nommer une cadence
+  difficulte: 2
+  type: methode
+  enonce: En do majeur, on entend sol-si-ré puis la-do-mi. Quelle cadence ?
+  indice: Après V, on attend I.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: V puis VI au lieu de I.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cadence rompue, effet de surprise.</mark>

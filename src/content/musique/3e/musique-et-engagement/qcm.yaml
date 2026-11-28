@@ -1,0 +1,28 @@
+questions:
+- question: '*La Marseillaise* a été écrite en…'
+  choix:
+  - '1792'
+  - '1789'
+  - '1848'
+  - '1914'
+  bonne: 0
+  explication: Chant de guerre de l'armée du Rhin.
+  revoir: cours
+- question: '*Strange Fruit* dénonce…'
+  choix:
+  - les lynchages
+  - la guerre du Vietnam
+  - la censure en URSS
+  - la Révolution
+  bonne: 0
+  explication: Billie Holiday, 1939.
+  revoir: cours
+- question: Pour analyser une chanson engagée, on étudie aussi…
+  choix:
+  - la musique et le contexte
+  - seulement les paroles
+  - seulement le refrain
+  - seulement le titre
+  bonne: 0
+  explication: Le son porte le message.
+  revoir: cours

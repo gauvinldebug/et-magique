@@ -1,0 +1,28 @@
+questions:
+- question: De do au do suivant, l'intervalle est…
+  choix:
+  - une octave
+  - une quinte
+  - une tierce
+  - une seconde
+  bonne: 0
+  explication: Huit notes.
+  revoir: cours
+- question: La clé de sol place le sol sur…
+  choix:
+  - la 2e ligne
+  - la 1re ligne
+  - la 3e ligne
+  - le 1er interligne
+  bonne: 0
+  explication: En partant du bas.
+  revoir: cours
+- question: Une mélodie qui avance par petites marches est…
+  choix:
+  - conjointe
+  - disjointe
+  - mineure
+  - syncopée
+  bonne: 0
+  explication: Notes voisines.
+  revoir: cours

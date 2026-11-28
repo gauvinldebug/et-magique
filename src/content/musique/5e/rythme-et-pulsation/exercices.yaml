@@ -1,0 +1,25 @@
+exercices:
+- titre: Compter les durées
+  difficulte: 1
+  type: application
+  enonce: Dans une mesure à 4 temps, on a une blanche puis deux noires. La mesure est-elle complète ?
+  indice: Additionne.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: Blanche 2 + noire 1 + noire 1 = 4 temps.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Oui, la mesure fait bien 4 temps.</mark>
+- titre: Reconnaître la mesure
+  difficulte: 2
+  type: methode
+  enonce: Une marche militaire fait « GAUCHE-droite, GAUCHE-droite ». Quelle mesure ?
+  indice: Compte entre deux temps forts.
+  etapes:
+  - type: methode
+    titre: Méthode
+    texte: Le temps fort revient toutes les deux pulsations.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Mesure à 2 temps.</mark>
