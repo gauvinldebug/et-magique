@@ -14,39 +14,61 @@ pdf:
 suivant: por-et-para
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-« Si j'étais riche, je voyagerais » : le français utilise l'imparfait après si. L'espagnol utilise un subjonctif, ce qui piège beaucoup d'élèves.
+Les phrases avec *si* servent à exprimer une condition et sa conséquence. En espagnol, comme en français, les temps dépendent du degré de réalité : une condition réalisable, une situation imaginaire, ou un passé qui n'a pas eu lieu. Mais les temps à utiliser ne sont pas tous les mêmes qu'en français. Ce chapitre explique les trois cas.
 
-## L'idée : les trois portes
+## L'idée : trois degrés de réalité
 
-Trois portes : **ouverte** (c'est possible), **entrouverte** (on imagine), **fermée** (c'est trop tard).
+- **Possible** : ça peut arriver. *Si llueve, me quedo en casa.*
+- **Irréel au présent** : on imagine. *Si fuera rico, compraría un barco.*
+- **Irréel au passé** : c'est trop tard. *Si hubiera estudiado, habría aprobado.*
 
-## Le conditionnel
+## Les trois constructions
 
-<div class="encadre">
-
-Infinitif + **ía, ías, ía, íamos, íais, ían**, avec les radicaux irréguliers du futur : *tendría, haría, diría, podría, saldría, vendría*.
-
-</div>
-
-## Les trois types
+| Degré | Après si | Conséquence |
+|---|---|---|
+| possible | présent | présent, futur, impératif |
+| irréel présent | subjonctif imparfait | conditionnel |
+| irréel passé | subjonctif plus-que-parfait | conditionnel passé |
 
 <div class="etape o">
 
-| Porte | Si + | Conséquence | Exemple |
-|---|---|---|---|
-| ouverte | présent | présent, futur, impératif | Si llueve, me quedo. |
-| entrouverte | subj. imparfait | conditionnel | Si tuviera tiempo, te ayudaría. |
-| fermée | subj. plus-que-parfait | conditionnel passé | Si hubiera sabido, habría venido. |
+- **Possible** : *Si tienes tiempo, ven a verme. Si estudias, aprobarás.*
+- **Irréel au présent** : *Si tuviera un perro, lo sacaría todos los días.* (Je n'en ai pas.)
+- **Irréel au passé** : *Si me hubieras llamado, habría venido.* (Tu ne m'as pas appelé.)
 
 </div>
 
-## Como si
+## Les formes à connaître
 
-*Como si* + subjonctif imparfait : *Habla como si fuera el jefe* (comme s'il était le chef).
+<div class="encadre">
+
+**Conditionnel** : infinitif + **-ía, -ías, -ía, -íamos, -íais, -ían**. *hablaría, comería.* Mêmes irréguliers que le futur : *tendría, podría, haría, diría, saldría, vendría.*
+**Subjonctif plus-que-parfait** : *hubiera* + participe. *hubiera hablado, hubieras comido.*
+**Conditionnel passé** : *habría* + participe. *habría venido.*
+
+</div>
+
+## La grande différence avec le français
+
+En français, après « si », on met l'**imparfait de l'indicatif** : « si j'avais ». En espagnol, on met le **subjonctif imparfait** : *si **tuviera***. Et jamais le conditionnel après *si* : *si tendría* est une faute.
+
+## Les autres façons d'exprimer la condition
+
+- **De + infinitif** : *De haberlo sabido, no habría venido.* (Si j'avais su…)
+- **En caso de que** + subjonctif : au cas où. *En caso de que llueva, cancelaremos el partido.*
+- **Con tal de que / siempre que** + subjonctif : à condition que.
+- **A menos que** + subjonctif : à moins que.
+
+## Exemple guidé
+
+*Si pudiera vivir en otro país, elegiría Argentina. Si viviera en Buenos Aires, aprendería a bailar tango y comería asado cada domingo. El año pasado tuve la oportunidad de ir, pero no la aproveché. Si hubiera ahorrado más, habría podido pagar el viaje. Si encuentro trabajo este verano, iré el año que viene.*
+
+On passe de l'irréel présent (*pudiera… elegiría*), à l'irréel passé (*hubiera ahorrado… habría podido*), au possible (*encuentro… iré*).
 
 ## Les pièges
 
-- Jamais de futur ni de conditionnel après *si*.
-- Jamais de subjonctif présent après *si*.
+- *Si tendría* est faux : **si tuviera**.
+- *Si habría sabido* est faux : **si hubiera sabido**.
+- Avec une condition possible, après *si*, jamais de futur : *si llueve*, pas *si lloverá*.

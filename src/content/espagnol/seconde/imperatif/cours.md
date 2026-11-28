@@ -14,45 +14,68 @@ pdf:
 suivant: perfecto-ou-indefinido
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Donner un ordre, un conseil ou une recette, c'est l'impératif. Mais en espagnol, l'ordre positif et l'ordre négatif ne se forment pas pareil.
+L'impératif sert à donner un ordre, un conseil, une consigne : « viens », « mangez », « ne crie pas ». En espagnol, il a une particularité importante : l'**ordre négatif** (la « défense ») ne se forme pas comme l'ordre positif, mais avec le subjonctif. Ce chapitre explique les deux formes, les irréguliers et la place des pronoms.
 
-## L'idée : le feu vert et le feu rouge
+## L'idée : deux portes différentes
 
-Le **feu vert** (fais-le) utilise l'impératif. Le **feu rouge** (ne le fais pas) passe par le subjonctif.
+Pour dire « fais », on passe par une **porte** : l'impératif. Pour dire « ne fais pas », on passe par une **autre porte** : le subjonctif présent. En français, on garde le même verbe (« mange / ne mange pas ») ; en espagnol, on change de forme (*come / no comas*).
 
-## L'impératif affirmatif
+## L'impératif positif
 
 <div class="encadre">
 
-| | hablar | comer |
-|---|---|---|
-| tú | habla (= él au présent) | come |
-| usted | hable (subjonctif) | coma |
-| nosotros | hablemos (subjonctif) | comamos |
-| vosotros | hablad (infinitif : r → d) | comed |
-| ustedes | hablen (subjonctif) | coman |
+- **tú** : comme la 3e personne du présent. *hablar → habla, comer → come, escribir → escribe.*
+- **vosotros** : infinitif, on remplace le **-r** par **-d**. *hablad, comed, escribid.*
+- **usted, ustedes, nosotros** : on utilise le **subjonctif présent**. *hable (usted), hablen (ustedes), hablemos (nosotros, « parlons »).*
 
 </div>
 
-## Les irréguliers à tú
+## Les huit irréguliers à tú
+
+| Infinitif | Impératif tú |
+|---|---|
+| decir | di |
+| hacer | haz |
+| ir | ve |
+| poner | pon |
+| salir | sal |
+| ser | sé |
+| tener | ten |
+| venir | ven |
+
+Une phrase pour les retenir : *Di, haz, ve, pon, sal, sé, ten, ven.*
+
+## La défense : l'ordre négatif
 
 <div class="etape o">
 
-*decir → di, hacer → haz, ir → ve, poner → pon, salir → sal, ser → sé, tener → ten, venir → ven*.
+- On utilise **no + subjonctif présent**, à **toutes** les personnes.
+- *Habla* (parle) → **No hables** (ne parle pas).
+- *Come* (mange) → **No comas**.
+- *Haz* (fais) → **No hagas**.
+- *Ven* (viens) → **No vengas**.
+- *Hablad* (parlez) → **No habléis**.
 
 </div>
 
-## Les pronoms
+## La place des pronoms
 
-À l'affirmatif, ils s'accrochent derrière le verbe (enclise), avec un accent si besoin : *dime, siéntate, dámelo*. À la défense, ils restent devant : *no me digas*.
+- À l'impératif **positif**, les pronoms se **collent à la fin** du verbe, avec un accent écrit si besoin : *Dime* (dis-moi), *Levántate* (lève-toi), *Cómelo* (mange-le), *Dámelo* (donne-le-moi).
+- À la **défense**, les pronoms se placent **avant** le verbe : *No me digas. No te levantes. No lo comas.*
+- Avec *vosotros* et un verbe pronominal, le **-d** tombe : *levantad + os → levantaos.*
 
-## La défense
+## Usted : l'impératif de politesse
 
-**no + subjonctif** à toutes les personnes : *no hables, no comas, no vengáis*.
+*Siéntese, por favor.* (Asseyez-vous.) *Pase.* (Entrez.) *No se preocupe.* (Ne vous inquiétez pas.) C'est la forme utilisée avec un adulte qu'on vouvoie.
+
+## Exemple guidé
+
+Une recette : *Corta las patatas en rodajas. Pon aceite en la sartén y caliéntalo. Añade las patatas y remuévelas para que no se quemen. Después, bate los huevos, mézclalos con las patatas y espera cinco minutos. ¡No te olvides de la sal!*
 
 ## Les pièges
 
-- *vosotros* + pronominal : *sentaos* (le d tombe).
-- *Ve* (va, de ir) ≠ *ve* (il voit).
+- *No habla* est faux pour une défense : **No hables** (subjonctif).
+- *Me dime* et *Dime no* sont faux : **Dime** / **No me digas**.
+- Ne pas oublier l'accent : *cómelo, levántate, dámelo*.
