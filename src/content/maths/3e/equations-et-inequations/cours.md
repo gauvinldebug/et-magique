@@ -22,50 +22,72 @@ Un forfait de téléphone coûte 12 € par mois, un autre 5 € plus 0,10 € p
 
 Une équation, c'est une balance en équilibre : tout ce que tu fais d'un côté, tu le fais de l'autre, et elle reste en équilibre. Une inéquation, c'est une balance qui penche : ajouter le même poids des deux côtés ne change pas le côté qui penche. Mais si on retourne la balance (multiplier par un négatif), elle penche de l'autre côté.
 
-## Les équations du premier degré
-
 <div class="encadre">
 
-On isole l'inconnue en faisant la même opération des deux côtés :
-
-$$3x - 5 = 7 \;\Longrightarrow\; 3x = 12 \;\Longrightarrow\; x = 4$$
+**Équation** : égalité contenant une inconnue. **Résoudre**, c'est trouver toutes les valeurs de l'inconnue qui la rendent vraie : ce sont les **solutions**.
+**Inéquation** : inégalité contenant une inconnue ($<$, $>$, $\le$, $\ge$). Elle a souvent une infinité de solutions.
 
 </div>
+
+## Les équations du premier degré
+
+On isole $x$ en faisant la même opération des deux côtés.
+
+<div class="etape o">
+
+- On peut **ajouter ou soustraire** le même nombre aux deux membres.
+- On peut **multiplier ou diviser** les deux membres par le même nombre **non nul**.
+
+</div>
+
+Exemple : $5x - 7 = 2x + 8$. On soustrait $2x$ : $3x - 7 = 8$. On ajoute 7 : $3x = 15$. On divise par 3 : $x = 5$. Vérification : $5 \times 5 - 7 = 18$ et $2 \times 5 + 8 = 18$.
 
 ## L'équation produit nul
 
 <div class="encadre">
 
-Un produit est nul si et seulement si l'un au moins de ses facteurs est nul.
-
-$$(x - 2)(2x + 6) = 0 \iff x - 2 = 0 \text{ ou } 2x + 6 = 0 \iff x = 2 \text{ ou } x = -3$$
+Un produit est nul si et seulement si **l'un au moins** de ses facteurs est nul :
+$$A \times B = 0 \iff A = 0 \text{ ou } B = 0$$
 
 </div>
 
+$(x - 3)(2x + 4) = 0$ : $x - 3 = 0$ ou $2x + 4 = 0$, donc $x = 3$ ou $x = -2$. Deux solutions.
+
+Si l'équation n'est pas déjà factorisée, on **factorise** d'abord : $x^2 - 9 = 0$ s'écrit $(x - 3)(x + 3) = 0$.
+
 ## L'équation $x^2 = a$
 
-- Si $a > 0$ : deux solutions, $\sqrt{a}$ et $-\sqrt{a}$.
+- Si $a > 0$ : deux solutions, $\sqrt{a}$ et $-\sqrt{a}$. ($x^2 = 25$ : $x = 5$ ou $x = -5$.)
 - Si $a = 0$ : une solution, 0.
 - Si $a < 0$ : aucune solution, car un carré est toujours positif.
 
 ## Les inéquations
 
+Mêmes règles que pour les équations, **avec une exception** :
+
 <div class="encadre">
 
-On résout comme une équation, sauf une règle : **multiplier ou diviser par un nombre négatif change le sens** de l'inégalité.
-
-$$-2x + 1 > 7 \;\Longrightarrow\; -2x > 6 \;\Longrightarrow\; x < -3$$
+Quand on multiplie ou divise les deux membres par un nombre **négatif**, on **change le sens** de l'inégalité.
 
 </div>
 
-Sur une droite graduée, les solutions forment une demi-droite. Le crochet est tourné vers les solutions si la borne est incluse ($\leqslant$), vers l'extérieur sinon.
+$-2x < 6$ : on divise par $-2$, donc $x > -3$. On représente les solutions sur une droite graduée par un crochet : ici, tous les nombres strictement supérieurs à $-3$, crochet tourné vers l'extérieur en $-3$.
 
 ## Mettre en équation
 
-Le forfait : $5 + 0{,}1x > 12$ donne $0{,}1x > 7$, soit $x > 70$. Au-delà de 70 minutes, le forfait à 12 € est le plus avantageux.
+1. **Choisis l'inconnue** et dis ce qu'elle représente.
+2. **Traduis** l'énoncé en équation ou inéquation.
+3. **Résous**.
+4. **Vérifie** et **réponds** par une phrase.
+
+## Retour au problème
+
+Soit $x$ le nombre de minutes. Le second forfait coûte $5 + 0{,}1x$. Le premier est plus avantageux quand $5 + 0{,}1x > 12$.
+
+$0{,}1x > 7$, donc $x > 70$. <mark>Au-delà de 70 minutes par mois</mark>, le forfait à 12 € est le meilleur. À 70 minutes pile, les deux coûtent 12 €.
 
 ## Les pièges
 
-- Changer le sens avec un négatif.
-- $x^2 = 9$ a deux solutions : 3 et $-3$.
-- Toujours vérifier en remplaçant.
+- Divise par un négatif, **retourne** le signe de l'inégalité.
+- $x^2 = 16$ a **deux** solutions : 4 et $-4$.
+- On ne divise jamais par une expression qui contient $x$ (on risque de perdre une solution) : on factorise.
