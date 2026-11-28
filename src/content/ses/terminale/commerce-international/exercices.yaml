@@ -1,0 +1,49 @@
+exercices:
+- titre: Spécialisation
+  difficulte: 2
+  type: application
+  enonce: 'Pays A : 10 h pour un vélo, 20 h pour une table. Pays B : 30 h pour un vélo, 40 h pour une table. Qui doit se spécialiser dans quoi ?'
+  indice: Compare les coûts relatifs.
+  etapes:
+  - type: calcul
+    titre: Coûts relatifs
+    texte: En A, un vélo coûte 0,5 table ; en B, 0,75 table. Une table coûte 2 vélos en A, 1,33 en B.
+  - type: conc
+    titre: Réponse
+    texte: <mark>A se spécialise dans les vélos, B dans les tables.</mark>
+- titre: Intrabranche
+  difficulte: 1
+  type: application
+  enonce: Pourquoi la France importe-t-elle des voitures allemandes alors qu'elle en produit ?
+  indice: Variété.
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: Les consommateurs veulent choisir entre des marques et des modèles différents ; chaque constructeur profite d'économies d'échelle.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le commerce intrabranche répond au goût pour la variété.</mark>
+- titre: La chaîne de valeur
+  difficulte: 2
+  type: methode
+  enonce: Une marque conçoit ses chaussures en France, fabrique les semelles au Vietnam, assemble au Portugal. Pourquoi ce découpage ?
+  indice: Coûts et compétences.
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: Chaque étape est réalisée là où elle est la moins coûteuse ou là où se trouvent les compétences.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est une chaîne de valeur mondiale organisée par une firme multinationale.</mark>
+- titre: Le pays moins efficace
+  difficulte: 3
+  type: piege
+  enonce: « Un pays moins productif dans tout n'a rien à gagner au commerce. » Discuter.
+  indice: Ricardo.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre avantage absolu et comparatif.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il gagne en se spécialisant là où son désavantage est le plus faible.</mark>

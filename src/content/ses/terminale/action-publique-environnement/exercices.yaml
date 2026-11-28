@@ -1,0 +1,52 @@
+exercices:
+- titre: Quel instrument ?
+  difficulte: 1
+  type: application
+  enonce: 'Classer : interdiction d''un pesticide ; taxe sur le kérosène ; prime à la rénovation thermique ; système d''échange de droits d''émission.'
+  indice: Quatre instruments.
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Interdiction : réglementation. Taxe : taxation. Prime : subvention. Échange de droits : marché de quotas.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les pouvoirs publics disposent de quatre grands types d'instruments.</mark>
+- titre: Coût de réduction
+  difficulte: 2
+  type: application
+  enonce: 'Usine A : 10 €/tonne. Usine B : 30 €/tonne. Objectif : réduire de 20 tonnes au total. Comparer une norme de 10 tonnes chacune et un marché de quotas.'
+  indice: Où réduire est-il le moins cher ?
+  etapes:
+  - type: calcul
+    titre: Norme
+    texte: 10 × 10 + 10 × 30 = 400 €.
+  - type: calcul
+    titre: Quotas
+    texte: 'A réduit 20 tonnes : 200 €.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le marché de quotas divise le coût par deux pour la même réduction.</mark>
+- titre: Passager clandestin
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi un pays peut-il être tenté de ne pas réduire ses émissions même s'il souffre du réchauffement ?
+  indice: Bien commun mondial.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Il supporte seul le coût de ses efforts, mais le bénéfice est partagé par tous ; il peut espérer profiter des efforts des autres.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est le problème du passager clandestin, qui rend nécessaire la coopération internationale.</mark>
+- titre: La taxe juste
+  difficulte: 3
+  type: piege
+  enonce: « La taxe carbone est l'instrument parfait, il suffit de l'augmenter. » Discuter.
+  indice: Gilets jaunes, redistribution.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Ignorer l'effet sur les ménages modestes et l'acceptabilité.
+  - type: conc
+    titre: Correction
+    texte: <mark>Efficace en théorie, la taxe doit être accompagnée de compensations et d'alternatives pour être acceptée.</mark>

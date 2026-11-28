@@ -1,0 +1,49 @@
+exercices:
+- titre: Rapport interdécile
+  difficulte: 1
+  type: application
+  enonce: D1 = 11 000 € ; D9 = 38 500 €. Calculer et interpréter le rapport interdécile.
+  indice: D9 / D1.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 38 500 / 11 000 = 3,5.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le seuil des 10 % les plus aisés est 3,5 fois celui des 10 % les plus modestes.</mark>
+- titre: Quelle égalité ?
+  difficulte: 1
+  type: application
+  enonce: 'Classer : le suffrage universel ; les bourses scolaires ; le RSA.'
+  indice: Droits, chances, situations.
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Suffrage universel : égalité des droits. Bourses : égalité des chances. RSA : égalité des situations.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les politiques ne visent pas toutes la même égalité.</mark>
+- titre: Rawls
+  difficulte: 2
+  type: methode
+  enonce: Un médecin gagne beaucoup plus qu'un caissier. Selon Rawls, à quelles conditions est-ce juste ?
+  indice: Deux principes.
+  etapes:
+  - type: methode
+    titre: Conditions
+    texte: Les études de médecine doivent être accessibles à tous selon leurs capacités, et l'inégalité doit profiter aux plus défavorisés (bons soins, impôts redistribués).
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'écart est juste s'il respecte l'égalité des chances et le principe de différence.</mark>
+- titre: L'impôt est un vol
+  difficulte: 3
+  type: piege
+  enonce: « Tout impôt redistributif est injuste. » Discuter.
+  indice: Conceptions de la justice.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Présenter la position libertarienne comme la seule possible.
+  - type: conc
+    titre: Correction
+    texte: <mark>C'est la thèse de Nozick ; pour Rawls ou les utilitaristes, la redistribution peut être exigée par la justice.</mark>

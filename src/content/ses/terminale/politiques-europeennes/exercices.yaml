@@ -1,0 +1,55 @@
+exercices:
+- titre: Le multiplicateur
+  difficulte: 1
+  type: application
+  enonce: Les ménages dépensent 75 % de chaque revenu supplémentaire dans le pays. Calculer le multiplicateur et l'effet de 4 milliards de dépenses publiques.
+  indice: 1 / (1 − 0,75).
+  etapes:
+  - type: calcul
+    titre: Multiplicateur
+    texte: 1 / 0,25 = 4.
+  - type: calcul
+    titre: Effet
+    texte: 4 × 4 = 16 milliards.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La relance augmente la demande de 16 milliards.</mark>
+- titre: Les critères
+  difficulte: 1
+  type: application
+  enonce: Un pays a un PIB de 2 500 milliards, un déficit de 100 milliards et une dette de 2 750 milliards. Respecte-t-il les repères du Pacte ?
+  indice: Rapporter au PIB.
+  etapes:
+  - type: calcul
+    titre: Déficit
+    texte: 100 / 2 500 = 4 % > 3 %.
+  - type: calcul
+    titre: Dette
+    texte: 2 750 / 2 500 = 110 % > 60 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il dépasse les deux repères.</mark>
+- titre: Choc asymétrique
+  difficulte: 2
+  type: methode
+  enonce: Une crise touristique frappe un seul pays de la zone euro. Quels outils lui restent ?
+  indice: Monnaie, taux, budget.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Il ne peut ni dévaluer ni baisser les taux seul. Il peut utiliser son budget, dans le cadre des règles, et compter sur la solidarité européenne.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le budget national et la coordination européenne sont ses principaux leviers.</mark>
+- titre: La BCE et l'Espagne
+  difficulte: 3
+  type: piege
+  enonce: « La BCE n'a qu'à baisser ses taux pour l'Espagne et les monter pour l'Allemagne. » Discuter.
+  indice: Politique monétaire unique.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Oublier que le taux directeur est le même pour toute la zone.
+  - type: conc
+    titre: Correction
+    texte: '<mark>La BCE fixe un taux unique pour la zone : c''est pourquoi les chocs asymétriques sont un défi.</mark>'

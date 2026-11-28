@@ -1,0 +1,46 @@
+questions:
+- question: Le « jeudi noir » de 1929 a eu lieu le…
+  choix:
+  - 24 octobre
+  - 15 septembre
+  - 11 novembre
+  - 1er janvier
+  bonne: 0
+  explication: Krach de Wall Street.
+  revoir: cours
+- question: Lehman Brothers a fait faillite en…
+  choix:
+  - '2008'
+  - '1929'
+  - '2001'
+  - '2020'
+  bonne: 0
+  explication: Le 15 septembre.
+  revoir: cours
+- question: En Europe, les dépôts bancaires sont garantis jusqu'à…
+  choix:
+  - 100 000 €
+  - 10 000 €
+  - 1 million d'€
+  - sans limite
+  bonne: 0
+  explication: Par client et par banque.
+  revoir: cours
+- question: Le prêteur en dernier ressort est…
+  choix:
+  - la banque centrale
+  - l'État
+  - le FMI
+  - les ménages
+  bonne: 0
+  explication: Il fournit des liquidités aux banques.
+  revoir: cours
+- question: La titrisation consiste à…
+  choix:
+  - transformer des crédits en titres financiers
+  - interdire les crédits
+  - garantir les dépôts
+  - fixer les taux
+  bonne: 0
+  explication: Au cœur de la crise de 2008.
+  revoir: cours

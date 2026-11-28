@@ -1,0 +1,46 @@
+questions:
+- question: Comparer la position d'un individu à celle de ses parents, c'est la mobilité…
+  choix:
+  - intergénérationnelle
+  - intragénérationnelle
+  - géographique
+  - structurelle
+  bonne: 0
+  explication: Entre générations.
+  revoir: cours
+- question: La table de destinée se lit…
+  choix:
+  - en pourcentage de l'origine
+  - en pourcentage de la position actuelle
+  - en euros
+  - en années
+  bonne: 0
+  explication: Que deviennent les enfants de… ?
+  revoir: cours
+- question: Le paradoxe d'Anderson date de…
+  choix:
+  - '1961'
+  - '1789'
+  - '2008'
+  - '1936'
+  bonne: 0
+  explication: Diplôme plus élevé, position pas plus élevée.
+  revoir: cours
+- question: La fluidité sociale mesure…
+  choix:
+  - l'égalité des chances relatives
+  - le nombre de déménagements
+  - la mobilité structurelle
+  - le taux de chômage
+  bonne: 0
+  explication: Odds ratios.
+  revoir: cours
+- question: Le déclassement est une mobilité…
+  choix:
+  - descendante
+  - ascendante
+  - horizontale
+  - structurelle
+  bonne: 0
+  explication: Position inférieure à celle des parents.
+  revoir: cours

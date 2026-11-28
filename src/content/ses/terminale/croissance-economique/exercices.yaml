@@ -1,0 +1,52 @@
+exercices:
+- titre: Calculer la PGF
+  difficulte: 1
+  type: application
+  enonce: 'Croissance : 2,5 %. Contribution du travail : 0,3 point, du capital : 0,9 point. Calculer la PGF et sa part.'
+  indice: Croissance − facteurs.
+  etapes:
+  - type: calcul
+    titre: PGF
+    texte: 2,5 − 0,3 − 0,9 = 1,3 point.
+  - type: calcul
+    titre: Part
+    texte: 1,3 / 2,5 = 52 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La PGF explique un peu plus de la moitié de la croissance.</mark>
+- titre: Croissance endogène
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi l'État a-t-il intérêt à financer la recherche fondamentale, selon la théorie de la croissance endogène ?
+  indice: Externalités.
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: Une connaissance profite à beaucoup d'autres que celui qui la produit. Le marché en produit trop peu.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'État corrige cette externalité positive et soutient la croissance de long terme.</mark>
+- titre: Les institutions
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi un pays où les brevets ne sont pas protégés innove-t-il moins ?
+  indice: Droits de propriété.
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: 'L''inventeur ne peut pas récupérer le fruit de son investissement : il est copié sans payer.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Sans droits de propriété protégés, l'incitation à innover disparaît.</mark>
+- titre: La croissance verte
+  difficulte: 3
+  type: piege
+  enonce: « Le progrès technique résoudra tout seul le problème climatique. » Discuter.
+  indice: Effet rebond, soutenabilité forte.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Supposer que tout capital naturel est remplaçable et ignorer l'effet rebond.
+  - type: conc
+    titre: Correction
+    texte: <mark>L'innovation aide, mais sans règles (prix du carbone, normes), les gains d'efficacité peuvent être annulés par une consommation accrue.</mark>
