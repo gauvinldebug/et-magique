@@ -14,41 +14,63 @@ pdf:
 suivant: discours-indirect
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-« La voiture **du professeur** », « la fin **du film** » : l'allemand a un cas pour le complément du nom. À l'oral, il recule devant *von* + datif, mais à l'écrit il reste indispensable.
+Le génitif est le quatrième cas de l'allemand. Il exprime surtout l'**appartenance** (« la voiture **de mon père** ») et suit certaines prépositions comme *wegen* (à cause de) ou *trotz* (malgré). Il est surtout utilisé à l'écrit et dans un registre soutenu ; à l'oral, on le remplace souvent par *von* + datif. Ce chapitre explique ses formes et ses usages.
 
 ## L'idée : l'étiquette du propriétaire
 
-Le génitif colle une **étiquette** sur l'objet : à qui il appartient, de quoi il fait partie. Il se place **après** le nom qu'il complète.
+Le génitif colle une **étiquette** au nom pour dire à qui ou à quoi il appartient. *Das Auto **meines Vaters*** : la voiture « étiquetée » mon père.
 
-## Le tableau
+## Les formes
+
+| Cas | M | F | N | Pl |
+|---|---|---|---|---|
+| article défini | des | der | des | der |
+| article indéfini | eines | einer | eines | – |
+| possessif | meines | meiner | meines | meiner |
 
 <div class="encadre">
 
-| | m | f | n | pl |
-|---|---|---|---|---|
-| article défini | des …**(e)s** | der | des …**(e)s** | der |
-| article indéfini | eines …(e)s | einer | eines …(e)s | – |
-
-*das Ende des Film**s**, die Farbe der Tür, die Zimmer der Kinder.*
+Au **masculin** et au **neutre**, le nom prend aussi un **-s** ou un **-es** :
+- **-es** pour les noms d'une syllabe ou en *-s, -ß, -z* : *des Mannes, des Hauses, des Kindes*.
+- **-s** pour les autres : *des Vaters, des Lehrers, des Autos*.
+Le féminin et le pluriel ne changent pas : *der Mutter, der Kinder*.
 
 </div>
 
-## Le génitif saxon
+## Les noms propres
 
-<div class="etape o">
-
-Noms propres : **-s** sans apostrophe, placé **avant** : *Annas Buch, Deutschlands Hauptstadt*. Après s, x, z : apostrophe → *Max' Fahrrad*.
-
-</div>
+Pour une personne, on ajoute simplement **-s**, **sans apostrophe**, et on place le nom **avant** : *Annas Fahrrad, Goethes Gedichte, Deutschlands Hauptstadt.* Si le nom finit par *-s, -x, -z*, on met une apostrophe : *Hans' Auto.*
 
 ## Les prépositions + génitif
 
-*wegen* (à cause de), *trotz* (malgré), *während* (pendant), *statt* (au lieu de), *innerhalb, außerhalb*.
-*Wegen des Regens bleiben wir zu Hause.*
+<div class="etape o">
+
+- **wegen** : à cause de. *Wegen des Regens bleiben wir zu Hause.*
+- **trotz** : malgré. *Trotz des schlechten Wetters gehen wir spazieren.*
+- **während** : pendant. *Während der Ferien arbeite ich.*
+- **statt / anstatt** : au lieu de. *Statt eines Autos kauft er ein Fahrrad.*
+- **innerhalb / außerhalb** : à l'intérieur de / à l'extérieur de. *außerhalb der Stadt.*
+
+</div>
+
+À l'oral, *wegen* et *trotz* sont souvent suivis du datif : *wegen dem Regen*. C'est courant, mais à l'écrit le génitif reste la norme.
+
+## Von + datif : l'alternative orale
+
+À l'oral, on remplace souvent le génitif par **von** + datif : *das Auto von meinem Vater*. C'est aussi obligatoire devant un nom pluriel **sans article**, dont le génitif ne se verrait pas : *der Preis von Häusern* (le prix des maisons).
+
+## L'adjectif au génitif
+
+L'adjectif après un article prend **-en** au génitif : *die Farbe des alten Hauses, das Ende eines langen Tages, die Werke berühmter Maler* (sans article, au pluriel : *-er*).
+
+## Exemple guidé
+
+*Berlin ist die Hauptstadt Deutschlands. Während des Kalten Krieges war die Stadt geteilt. Die Mauer, ein Symbol der Teilung Europas, fiel am 9. November 1989. Trotz der vielen Veränderungen erinnern heute noch Reste der Mauer an diese Zeit. Wegen ihrer Geschichte zieht die Stadt viele Touristen an.*
 
 ## Les pièges
 
-- Nom d'une syllabe : souvent *-es* (*des Mannes, des Kindes*).
-- À l'oral : *das Auto von meinem Vater*.
+- *Das Auto des Vater* est faux : il faut le **-s** : *des Vaters*.
+- *Anna's Fahrrad* avec apostrophe est faux en allemand : **Annas Fahrrad**.
+- Le génitif féminin est *der*, comme le datif : *die Tasche der Frau*.

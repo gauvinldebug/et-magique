@@ -13,44 +13,64 @@ pdf:
   exercices: /pdf/allemand/seconde/relatives-exercices.pdf
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-« L'homme que je vois », « la femme à qui je parle », « l'enfant dont le père est médecin » : en allemand, un seul pronom fait tout cela, mais il change de forme.
+Les propositions relatives (« l'homme **qui** parle », « le livre **que** je lis ») sont introduites en allemand par un **pronom relatif** qui ressemble à l'article défini. Ce pronom prend le genre et le nombre du nom qu'il remplace, mais son **cas** dépend de sa fonction dans la relative. Et comme toute subordonnée, la relative rejette le verbe à la fin. Ce chapitre explique comment choisir le pronom et construire la phrase.
 
-## L'idée : le double badge
+## L'idée : deux questions à se poser
 
-Le pronom relatif porte un **double badge** : le badge du **genre et du nombre** (copié sur l'antécédent) et le badge du **cas** (sa fonction dans la relative).
+Pour choisir le pronom relatif, il faut se poser **deux questions** :
+1. **De qui ou de quoi** parle-t-on ? Cela donne le **genre et le nombre** (regarde le nom avant la virgule).
+2. **Quel rôle** joue le pronom **dans la relative** ? Cela donne le **cas**.
 
-## Le tableau
+## Les pronoms relatifs
 
-<div class="encadre">
-
-| | m | f | n | pl |
+| Cas | M | F | N | Pl |
 |---|---|---|---|---|
-| nom. | der | die | das | die |
-| acc. | den | die | das | die |
-| dat. | dem | der | dem | **denen** |
-| gén. | **dessen** | **deren** | **dessen** | **deren** |
+| Nom. | der | die | das | die |
+| Acc. | den | die | das | die |
+| Dat. | dem | der | dem | denen |
+| Gén. | dessen | deren | dessen | deren |
 
-</div>
+Ils sont presque identiques aux articles définis, sauf au **datif pluriel** (*denen*) et au **génitif** (*dessen, deren*).
 
-## Exemples
+## Choisir le cas
 
 <div class="etape o">
 
-- *Der Mann, **der** dort steht* (sujet → nominatif).
-- *Der Mann, **den** ich kenne* (COD → accusatif).
-- *Der Mann, **dem** ich helfe* (helfen → datif).
-- *Der Mann, **dessen** Auto rot ist* (dont la voiture).
-- *Die Stadt, **in der** ich wohne* (préposition + relatif).
+- **Sujet** de la relative → **nominatif**. *Der Mann, **der** dort steht, ist mein Onkel.*
+- **COD** de la relative → **accusatif**. *Der Mann, **den** ich gestern gesehen habe, ist mein Onkel.*
+- **Complément au datif** (verbe ou préposition) → **datif**. *Der Mann, **dem** ich helfe, ist mein Onkel. Die Freunde, mit **denen** ich spiele…*
+- **Possession** (« dont le ») → **génitif**. *Der Mann, **dessen** Auto rot ist, …* (l'homme dont la voiture est rouge)
 
 </div>
 
-## Was
+## La construction
 
-Après *alles, etwas, nichts, das* et un superlatif neutre : *Alles, **was** du sagst, ist wahr.*
+<div class="encadre">
+
+- La relative est **entre virgules**.
+- Le pronom est en **tête** de la relative (ou juste après une préposition).
+- Le verbe conjugué va **à la fin**.
+*Das ist das Buch, das ich gestern gekauft **habe**.*
+
+</div>
+
+## Avec une préposition
+
+La préposition se place **devant** le pronom, et c'est elle qui impose le cas : *Die Stadt, **in der** ich wohne, ist schön.* (*wohnen in* + datif) *Das ist der Freund, **mit dem** ich nach Spanien fahre.*
+
+## Was et wo
+
+- **was** après *alles, nichts, etwas, das* et après une phrase entière : *Alles, was du sagst, ist richtig. Er hat gewonnen, was mich überrascht.*
+- **wo** pour un lieu, à la place de *in dem* : *die Stadt, wo ich wohne.*
+
+## Exemple guidé
+
+*Berlin ist eine Stadt, die ich sehr liebe. Mein Cousin, der dort studiert, hat mir die Stadt gezeigt. Die Mauer, die die Stadt bis 1989 teilte, ist heute fast verschwunden. Wir haben ein Museum besucht, dessen Ausstellung über die DDR sehr interessant war. Die Leute, mit denen ich gesprochen habe, waren sehr freundlich.*
 
 ## Les pièges
 
-- Virgules autour de la relative, verbe à la fin.
-- Datif pluriel : *denen*, pas *den*.
+- *Der Mann, den dort steht* est faux : le pronom est sujet, **der**.
+- *Die Freunde, mit den ich spiele* est faux : datif pluriel **denen**.
+- Le verbe va **à la fin** de la relative : *…, das ich habe gekauft* est faux.

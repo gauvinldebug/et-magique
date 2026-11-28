@@ -13,50 +13,65 @@ pdf:
   exercices: /pdf/allemand/terminale/expression-ecrite-exercices.pdf
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Écrire en allemand demande de penser à beaucoup de choses en même temps : les idées, le genre, le cas, la place du verbe. Mieux vaut une méthode stable.
+À l'écrit en allemand, on te demande de rédiger un texte argumenté, une lettre, un article ou la suite d'un récit. Pour réussir, il faut comprendre la consigne, organiser ses idées, maîtriser la place du verbe et enrichir son texte avec des connecteurs et des structures variées. Ce chapitre donne une méthode complète et une liste de relecture adaptée à l'allemand.
 
-## L'idée : la liste de contrôle du pilote
+## L'idée : le plan, puis les briques, puis la vérification
 
-Avant de décoller, le pilote suit une **liste de contrôle**. Avant de rendre une copie, on vérifie les mêmes points dans le même ordre.
+Comme pour une maison : d'abord le **plan** (les idées et leur ordre), puis les **briques** (les phrases), enfin la **vérification** (la grammaire). Un texte simple et bien construit vaut mieux qu'un texte compliqué plein d'erreurs.
 
-## Le plan
-
-<div class="encadre">
-
-1. **Einleitung** : *In diesem Text geht es um… Die Frage ist, ob…*
-2. **Hauptteil** : deux ou trois paragraphes, une idée chacun.
-3. **Schluss** : *Zusammenfassend kann man sagen, dass… Meiner Meinung nach…*
-
-</div>
-
-## Les expressions utiles
+## Étape 1 : analyser la consigne
 
 <div class="etape o">
 
-| Fonction | Expressions |
-|---|---|
-| avis | Meiner Meinung nach…, Ich bin der Ansicht, dass… |
-| ajout | Außerdem…, Darüber hinaus… |
-| opposition | Einerseits… andererseits…, Jedoch… |
-| conséquence | Deshalb…, Daher… |
-| exemple | Zum Beispiel…, Ein gutes Beispiel dafür ist… |
+- Le **type de texte** : *Brief* (lettre), *Artikel, Stellungnahme* (prise de position), *Dialog, Erzählung*.
+- Le **destinataire** et le **registre** : *du* (un ami) ou *Sie* (un inconnu, un journal). Une lettre formelle commence par *Sehr geehrte Damen und Herren* et finit par *Mit freundlichen Grüßen*.
+- Le **nombre de mots** à respecter.
+- La **question** posée.
 
 </div>
 
-## Les structures valorisées
+## Étape 2 : chercher et organiser les idées
 
-Subordonnées (*obwohl, damit*), subjonctif II (*Es wäre besser, wenn…*), passif (*Es wird oft gesagt, dass…*), infinitives (*Es ist wichtig, … zu …*).
+Note des mots-clés **en allemand** au brouillon, au moins **deux arguments** avec un **exemple** chacun. Puis fais un plan :
 
-## La liste de relecture
+<div class="encadre">
 
-1. Verbe conjugué : 2e place, ou fin de subordonnée.
-2. Genre et cas des articles.
-3. Majuscules aux noms.
-4. Terminaisons des adjectifs.
+**Einleitung** (introduction) : amène le sujet, pose la question. *Heutzutage … Aber ist das wirklich …?*
+**Hauptteil** (développement) : deux ou trois paragraphes, un argument chacun.
+**Schluss** (conclusion) : réponds à la question. *Zusammenfassend kann man sagen, dass …*
+
+</div>
+
+## Étape 3 : enrichir
+
+- **Donner son avis** : *Meiner Meinung nach* (+ inversion), *Ich bin der Meinung, dass …, Ich finde, dass …*
+- **Articuler** : *Einerseits … andererseits* (d'un côté… de l'autre), *außerdem, deshalb, trotzdem, obwohl, weil*.
+- **Illustrer** : *zum Beispiel, wie zum Beispiel*.
+- **Des structures variées** : une relative, un subjonctif II (*Es wäre besser, wenn …*), une infinitive (*Es ist wichtig, … zu …*), un passif.
+
+## Étape 4 : la relecture spéciale allemand
+
+<div class="etape o">
+
+- **Le verbe en position 2** dans chaque principale, avec l'inversion après un élément en tête : *Meiner Meinung nach **ist** das…*
+- **Le verbe à la fin** dans les subordonnées (*weil, dass, obwohl, wenn*).
+- **Les majuscules** à tous les noms.
+- **Les cas** : accusatif après les COD et *für, ohne* ; datif après *mit, bei, zu, von, helfen*.
+- **Les terminaisons** des adjectifs.
+- **Les virgules** avant chaque subordonnée.
+
+</div>
+
+## Exemple guidé : un début de prise de position
+
+Sujet : *Sollte man in der Stadt auf das Auto verzichten?*
+
+*Heutzutage gibt es in vielen Städten zu viel Verkehr. Deshalb fragen sich immer mehr Menschen, ob man auf das Auto verzichten sollte. Einerseits ist die Luft in den Städten oft schlecht, weil zu viele Autos fahren. Außerdem gibt es mit Bussen, Straßenbahnen und Fahrrädern gute Alternativen. Andererseits brauchen viele Menschen ihr Auto, um zur Arbeit zu kommen. Meiner Meinung nach sollten die Städte den öffentlichen Verkehr stärker fördern.*
 
 ## Les pièges
 
-- *Meiner Meinung nach* est suivi du verbe : *Meiner Meinung nach **ist** das falsch.*
-- *Ich denke, dass…* : verbe à la fin.
+- *Meiner Meinung nach das ist wichtig* est faux : **Meiner Meinung nach ist das wichtig**.
+- Oublier les majuscules des noms : c'est une faute d'orthographe en allemand.
+- Une conclusion qui ne répond pas clairement à la question posée.
