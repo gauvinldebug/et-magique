@@ -1,0 +1,40 @@
+exercices:
+- titre: Analyser un sujet
+  difficulte: 1
+  type: application
+  enonce: |
+    Sujet : *Le travail nous rend-il libres ?* Repérer les termes et le paradoxe.
+  indice: Deux sens du travail.
+  etapes:
+  - type: calcul
+    titre: L'analyse
+    texte: 'Travail : contrainte (étymologie *tripalium*) et transformation de la nature et de soi. Libre : absence de contrainte ou maîtrise de soi.'
+  - type: conc
+    titre: Paradoxe
+    texte: <mark>Le travail est une contrainte, mais c'est aussi par lui que l'homme se forme et se libère du besoin.</mark>
+- titre: Problématiser
+  difficulte: 2
+  type: methode
+  enonce: |
+    Sujet : *Faut-il toujours dire la vérité ?* Rédiger une problématique.
+  indice: Devoir et conséquences.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Opposer le devoir de vérité et les cas où dire vrai peut nuire.
+  - type: conc
+    titre: Exemple
+    texte: <mark>Le mensonge semble toujours une faute morale ; pourtant, dire la vérité peut parfois causer un mal. Le devoir de vérité est-il absolu, ou dépend-il de ses conséquences ?</mark>
+- titre: Le catalogue
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève écrit trois paragraphes : « Descartes pense que…, Kant pense que…, Sartre pense que… ». Problème ?
+  indice: Argumenter.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Juxtaposition d'auteurs sans argument propre.
+  - type: conc
+    titre: Correction
+    texte: <mark>Chaque paragraphe doit défendre une idée ; l'auteur vient appuyer l'argument, pas le remplacer.</mark>

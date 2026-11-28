@@ -1,0 +1,40 @@
+exercices:
+- titre: Réfutable
+  difficulte: 1
+  type: application
+  enonce: |
+    « Demain, il pleuvra ou il ne pleuvra pas. » Est-ce scientifique selon Popper ?
+  indice: Peut-on la contredire ?
+  etapes:
+  - type: calcul
+    titre: L'analyse
+    texte: Aucune observation ne peut la contredire.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : elle est toujours vraie, donc infalsifiable ; elle n''apprend rien.</mark>'
+- titre: Sujet de bac
+  difficulte: 2
+  type: bac
+  enonce: |
+    *La science peut-elle tout démontrer ?* Proposer un plan.
+  indice: Méthode, induction, limites.
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: I. La science prouve par l'expérience et le calcul. II. Mais l'induction n'est jamais certaine (Hume), et les théories sont réfutables (Popper). III. Elle ne répond pas aux questions de sens et de valeur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La science établit des connaissances solides mais révisables, dans un domaine qui n'est pas celui des fins.</mark>
+- titre: Les cygnes
+  difficulte: 2
+  type: piege
+  enonce: |
+    « J'ai vu mille cygnes blancs, donc tous les cygnes sont blancs : c'est prouvé. » Corriger.
+  indice: Induction.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Une généralisation n'est pas une preuve.
+  - type: conc
+    titre: Correction
+    texte: <mark>Un seul cygne noir suffit à réfuter la thèse (il en existe en Australie).</mark>

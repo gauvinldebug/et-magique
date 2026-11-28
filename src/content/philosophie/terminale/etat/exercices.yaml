@@ -1,0 +1,40 @@
+exercices:
+- titre: L'état de nature
+  difficulte: 1
+  type: application
+  enonce: |
+    Résumer la différence entre Hobbes et Rousseau sur l'état de nature.
+  indice: Guerre ou paix.
+  etapes:
+  - type: calcul
+    titre: La comparaison
+    texte: 'Hobbes : violence et peur. Rousseau : homme naturellement paisible.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Hobbes voit dans l'état de nature une guerre de tous contre tous ; Rousseau un état paisible que la société a corrompu.</mark>
+- titre: Sujet de bac
+  difficulte: 2
+  type: bac
+  enonce: |
+    *L'État est-il l'ennemi de la liberté ?* Proposer un plan.
+  indice: Contrainte, protection, contrôle.
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: I. L'État contraint et peut opprimer (Marx, anarchisme). II. Mais il protège la liberté contre la loi du plus fort (Hobbes, Locke). III. Il garantit la liberté quand le pouvoir est limité et légitime (Rousseau, Montesquieu).
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'État est la condition de la liberté civile, à condition que son pouvoir soit contrôlé.</mark>
+- titre: État et gouvernement
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Quand le gouvernement change, l'État change. » Corriger.
+  indice: Continuité.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion des deux notions.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le gouvernement change ; l'État (institutions, territoire, lois) demeure.</mark>

@@ -1,0 +1,40 @@
+exercices:
+- titre: Définir
+  difficulte: 1
+  type: application
+  enonce: |
+    Distinguer liberté et licence.
+  indice: Règles.
+  etapes:
+  - type: calcul
+    titre: Les définitions
+    texte: 'Licence : agir sans règle. Liberté : agir selon des règles qu''on reconnaît.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La licence ignore toute règle ; la liberté s'exerce par des règles choisies ou acceptées.</mark>
+- titre: Sujet de bac
+  difficulte: 2
+  type: bac
+  enonce: |
+    *Être libre, est-ce faire ce que l'on veut ?* Proposer un plan.
+  indice: Désir, causes, autonomie.
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: 'I. Le sens courant : absence d''obstacle. II. Mais nos désirs sont déterminés (Spinoza) et peuvent nous asservir. III. La liberté comme autonomie : se donner sa loi (Rousseau, Kant).'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Être libre, c'est moins faire ce que l'on veut que vouloir ce que l'on fait en connaissance de cause.</mark>
+- titre: Spinoza
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Spinoza pense que nous sommes libres de tout choisir. » Corriger.
+  indice: La pierre.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Contresens sur le libre arbitre.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Spinoza nie le libre arbitre : la liberté est la connaissance des causes qui nous déterminent.</mark>'

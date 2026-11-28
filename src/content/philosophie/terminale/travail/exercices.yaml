@@ -1,0 +1,53 @@
+exercices:
+- titre: Travail ou activité
+  difficulte: 1
+  type: application
+  enonce: |
+    L'abeille construit des alvéoles parfaites. Pourquoi Marx refuse-t-il d'y voir un travail au sens humain ?
+  indice: Ce que l'architecte fait avant de construire.
+  etapes:
+  - type: calcul
+    titre: L'analyse
+    texte: L'architecte a construit la cellule dans sa tête avant de la bâtir. L'abeille suit son instinct.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le travail humain réalise un projet conçu d'avance ; l'activité animale n'en a pas.</mark>
+- titre: Le maître et l'esclave
+  difficulte: 2
+  type: methode
+  enonce: |
+    Chez Hegel, pourquoi l'esclave finit-il par être plus libre que le maître ?
+  indice: Qui transforme les choses ?
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: Le maître consomme sans produire et dépend de l'esclave. L'esclave transforme la matière, voit son intelligence dans l'objet et apprend à se maîtriser.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Par le travail, l'esclave prend conscience de lui-même ; le maître, lui, reste dépendant.</mark>
+- titre: Sujet de bac
+  difficulte: 2
+  type: bac
+  enonce: |
+    *Le travail nous rend-il plus humains ?* Proposer un plan.
+  indice: Hegel, Marx, Simone Weil.
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: I. Le travail est une nécessité pénible, que l'homme libre cherchait à fuir (Aristote). II. Il transforme pourtant l'homme et lui donne conscience de soi (Hegel, Marx). III. Il ne l'humanise qu'à certaines conditions ; morcelé, il aliène (Marx, Simone Weil).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le travail peut humaniser, mais pas n'importe quel travail.</mark>
+- titre: Plus de travail
+  difficulte: 3
+  type: piege
+  enonce: |
+    « Si les machines faisaient tout, nous serions enfin libres. » Discuter.
+  indice: Arendt, et ce que le chômage fait souffrir.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Réduire le travail à une peine et la liberté à l'absence de travail.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Libérés du travail pénible, encore faut-il savoir quoi faire de ce temps : œuvrer, agir, penser.</mark>'

@@ -1,0 +1,46 @@
+questions:
+- question: '« La guerre de tous contre tous » :'
+  choix:
+  - Hobbes
+  - Rousseau
+  - Locke
+  - Montesquieu
+  bonne: 0
+  explication: Léviathan.
+  revoir: cours
+- question: La volonté générale est chez…
+  choix:
+  - Rousseau
+  - Hobbes
+  - Weber
+  - Marx
+  bonne: 0
+  explication: Contrat social.
+  revoir: cours
+- question: 'Monopole de la violence physique légitime :'
+  choix:
+  - Weber
+  - Marx
+  - Locke
+  - Platon
+  bonne: 0
+  explication: Le savant et le politique.
+  revoir: cours
+- question: '« Le pouvoir arrête le pouvoir » :'
+  choix:
+  - Montesquieu
+  - Rousseau
+  - Hobbes
+  - Kant
+  bonne: 0
+  explication: Séparation.
+  revoir: cours
+- question: Pour Locke, si l'État viole les droits naturels…
+  choix:
+  - le peuple peut résister
+  - il faut obéir quand même
+  - l'état de nature est meilleur
+  - le roi devient dieu
+  bonne: 0
+  explication: Droit de résistance.
+  revoir: cours

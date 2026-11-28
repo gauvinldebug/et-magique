@@ -1,0 +1,40 @@
+exercices:
+- titre: Universaliser
+  difficulte: 1
+  type: application
+  enonce: |
+    Tester la maxime « je peux faire une promesse sans l'intention de la tenir » avec Kant.
+  indice: Si tout le monde le faisait.
+  etapes:
+  - type: calcul
+    titre: Le test
+    texte: 'Si tout le monde mentait en promettant, personne ne croirait aux promesses : la promesse disparaîtrait.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La maxime se détruit en s''universalisant : elle est immorale.</mark>'
+- titre: Sujet de bac
+  difficulte: 2
+  type: bac
+  enonce: |
+    *Faire son devoir, est-ce renoncer à sa liberté ?* Proposer un plan.
+  indice: Contrainte, autonomie.
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: I. Le devoir semble limiter ce que je veux. II. Mais une obligation suppose la liberté (je pourrais désobéir). III. Pour Kant, obéir à la loi morale que ma raison se donne, c'est l'autonomie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le devoir accompli par raison est une forme supérieure de liberté.</mark>
+- titre: Le commerçant
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un commerçant ne vole pas ses clients pour garder sa réputation. Est-il moral selon Kant ?
+  indice: Le motif.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Juger seulement l'acte.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Non : il agit conformément au devoir, mais par intérêt, pas par devoir.</mark>'

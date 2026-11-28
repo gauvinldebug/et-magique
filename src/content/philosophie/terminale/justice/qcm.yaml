@@ -1,0 +1,46 @@
+questions:
+- question: Le voile d'ignorance est chez…
+  choix:
+  - Rawls
+  - Aristote
+  - Platon
+  - Hobbes
+  bonne: 0
+  explication: Théorie de la justice.
+  revoir: cours
+- question: L'équité…
+  choix:
+  - corrige l'application stricte de la loi
+  - est l'égalité stricte
+  - est la loi du plus fort
+  - supprime les lois
+  bonne: 0
+  explication: Aristote.
+  revoir: cours
+- question: Le droit positif est…
+  choix:
+  - l'ensemble des lois en vigueur
+  - le droit idéal
+  - la morale personnelle
+  - le droit divin
+  bonne: 0
+  explication: Écrit.
+  revoir: cours
+- question: '« Le plus fort n''est jamais assez fort… » :'
+  choix:
+  - Rousseau
+  - Pascal
+  - Kant
+  - Marx
+  bonne: 0
+  explication: Du contrat social.
+  revoir: cours
+- question: 'Justice distributive :'
+  choix:
+  - à chacun selon son mérite ou ses besoins
+  - égalité stricte dans l'échange
+  - vengeance
+  - loi du talion
+  bonne: 0
+  explication: Proportion.
+  revoir: cours

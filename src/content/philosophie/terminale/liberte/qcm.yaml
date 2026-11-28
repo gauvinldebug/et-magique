@@ -1,0 +1,46 @@
+questions:
+- question: '« L''homme est condamné à être libre » :'
+  choix:
+  - Sartre
+  - Spinoza
+  - Descartes
+  - Hobbes
+  bonne: 0
+  explication: Existentialisme.
+  revoir: cours
+- question: L'image de la pierre est chez…
+  choix:
+  - Spinoza
+  - Kant
+  - Rousseau
+  - Platon
+  bonne: 0
+  explication: Illusion de liberté.
+  revoir: cours
+- question: L'autonomie signifie…
+  choix:
+  - obéir à la loi qu'on se donne
+  - vivre seul
+  - faire ce qu'on veut
+  - n'avoir aucune règle
+  bonne: 0
+  explication: Auto + nomos.
+  revoir: cours
+- question: Le libre arbitre est…
+  choix:
+  - le pouvoir de choisir entre plusieurs possibles
+  - l'absence de lois
+  - la soumission au destin
+  - un droit politique
+  bonne: 0
+  explication: Descartes.
+  revoir: cours
+- question: Pour Montesquieu, la liberté est…
+  choix:
+  - le droit de faire tout ce que les lois permettent
+  - l'absence de lois
+  - le pouvoir du roi
+  - la vie sauvage
+  bonne: 0
+  explication: Liberté politique.
+  revoir: cours
