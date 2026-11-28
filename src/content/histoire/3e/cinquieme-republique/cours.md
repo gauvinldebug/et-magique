@@ -14,44 +14,61 @@ pdf:
 suivant: societe-1950-1980
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-La IVe République, instable, s'effondre en 1958 avec la guerre d'Algérie. Le nouveau régime, la Ve République, dure toujours. Pourquoi est-il plus stable ?
+Les institutions qui gouvernent la France aujourd'hui datent de 1958 : c'est la **Ve République**. Dans ce chapitre, tu vas comprendre dans quelles circonstances elle est née, comment fonctionnent ses institutions (président, gouvernement, Parlement), et comment elle a évolué depuis, avec l'élection du président au suffrage universel et l'alternance.
 
-## L'idée : le capitaine aux pouvoirs renforcés
+## L'idée : le capitaine renforcé
 
-Un navire dont l'équipage changeait de capitaine tous les six mois n'avançait plus. On choisit un capitaine solide et on lui donne des pouvoirs pour tenir le cap. C'est le choix de **1958** : un **exécutif fort**.
+Sous la IVe République, le navire changeait de capitaine sans cesse : les gouvernements tombaient tous les six mois. La Ve République donne au **capitaine**, le président, un pouvoir beaucoup plus fort, pour que le bateau garde le cap.
 
-## La naissance
+## La naissance : la crise de 1958
+
+En **mai 1958**, la guerre d'Algérie dure depuis quatre ans. À Alger, des partisans de l'Algérie française et des militaires se révoltent : ils craignent que Paris négocie avec les indépendantistes. La France est au bord de la guerre civile. La IVe République, instable, ne peut pas faire face.
+
+On fait appel au **général de Gaulle**, retiré de la vie politique depuis 1946. Il devient chef du gouvernement en juin 1958 et fait rédiger une nouvelle Constitution, adoptée par **référendum** le **28 septembre 1958** avec environ 80 % de oui. De Gaulle est élu président en décembre 1958.
+
+## Les institutions
 
 <div class="encadre">
 
-- **Mai 1958** : crise en Algérie, De Gaulle rappelé au pouvoir.
-- **Constitution** approuvée par référendum (septembre 1958).
-- **1962** : élection du président au **suffrage universel direct** (référendum).
-- Le président nomme le Premier ministre, peut dissoudre l'Assemblée, recourir au référendum, a des pouvoirs exceptionnels (article 16).
+| Pouvoir | Institution | Rôle |
+|---|---|---|
+| exécutif | **Président de la République** | élu pour 5 ans (7 ans jusqu'en 2002), nomme le Premier ministre, peut dissoudre l'Assemblée, organiser un référendum, chef des armées |
+| exécutif | **Gouvernement** (Premier ministre et ministres) | « détermine et conduit la politique de la nation », responsable devant l'Assemblée |
+| législatif | **Parlement** : Assemblée nationale et Sénat | vote les lois et le budget, contrôle le gouvernement |
+| judiciaire | juges et tribunaux | appliquent la loi |
 
 </div>
 
-## De Gaulle et ses successeurs
+Le **Conseil constitutionnel** vérifie que les lois respectent la Constitution.
 
-- **De Gaulle** (1958-1969) : fin de la guerre d'Algérie, politique d'indépendance nationale.
-- **Mai 1968** : révolte étudiante et grève générale.
-- **1969** : départ de De Gaulle après un référendum perdu.
-- Pompidou, Giscard d'Estaing (majorité à 18 ans en 1974, loi Veil sur l'IVG en 1975).
+## L'élection du président au suffrage universel
 
-## Alternance et cohabitation
+En **1962**, de Gaulle fait adopter par référendum l'**élection du président au suffrage universel direct** : tous les citoyens votent directement. Avant, il était élu par un collège de grands électeurs. Cette réforme donne au président une très grande légitimité. La première élection a lieu en **1965** : de Gaulle est réélu face à François Mitterrand.
+
+## Les évolutions de la Ve République
 
 <div class="etape o">
 
-- **1981** : **François Mitterrand** élu, première **alternance** (la gauche au pouvoir). Abolition de la **peine de mort** (1981).
-- **Cohabitation** : président et Premier ministre de bords opposés (1986, 1993, 1997).
-- **2000** : **quinquennat** (mandat de 5 ans au lieu de 7).
+- **1969** : de Gaulle démissionne après l'échec d'un référendum. La Ve République lui survit, preuve de sa solidité.
+- **1981 : l'alternance**. Pour la première fois sous la Ve République, la gauche arrive au pouvoir avec **François Mitterrand**. Les institutions fonctionnent même quand la majorité change de camp.
+- **1986, 1993, 1997 : la cohabitation**. Le président et la majorité de l'Assemblée sont de bords opposés ; le président doit nommer un Premier ministre de l'autre camp, qui gouverne.
+- **2000** : un référendum réduit le mandat présidentiel à **cinq ans** (quinquennat), appliqué dès 2002.
+- **2008** : une révision constitutionnelle renforce les droits du Parlement et permet aux citoyens de saisir le Conseil constitutionnel (question prioritaire de constitutionnalité).
 
 </div>
 
+## Document : la Constitution de 1958
+
+> « La France est une République indivisible, laïque, démocratique et sociale. »
+>
+> <cite>Article 1er de la Constitution du 4 octobre 1958</cite>
+
+**Ce que montre ce document** : en une phrase, la Constitution fixe les principes de la République. **Indivisible** : un seul peuple, une seule loi pour tous. **Laïque** : l'État est neutre vis-à-vis des religions. **Démocratique** : le pouvoir vient du peuple. **Sociale** : l'État doit protéger les plus fragiles. Ces principes reprennent l'héritage de 1789 et de 1946.
+
 ## Les pièges
 
-- Suffrage universel direct depuis 1962, pas 1958.
-- Alternance (changement de majorité) ≠ cohabitation (partage du pouvoir).
-- Le quinquennat date de 2000, appliqué en 2002.
+- La Ve République date de **1958**, mais l'élection du président au suffrage universel direct date de **1962**.
+- Le Premier ministre est **nommé** par le président, il n'est pas élu.
+- En cohabitation, c'est surtout le Premier ministre qui gouverne.

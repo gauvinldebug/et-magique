@@ -14,43 +14,61 @@ pdf:
 suivant: amenager-le-territoire
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Une grande partie du territoire français est peu peuplée : moins de 30 habitants au km² dans certaines régions. Ces espaces sont-ils condamnés au vide, ou trouvent-ils de nouvelles ressources ?
+Une grande partie du territoire français est peu peuplée : montagnes, plateaux du Massif central, campagnes éloignées des grandes villes. On les appelle **espaces de faible densité**. Ils ont longtemps perdu des habitants. Dans ce chapitre, tu vas comprendre à quoi ressemblent ces espaces, quelles difficultés ils rencontrent, et comment certains retrouvent aujourd'hui de l'attractivité.
 
-## L'idée : le village qui se vide puis se remplit autrement
+## L'idée : la maison de campagne qu'on rouvre
 
-Un village a perdu ses jeunes partis en ville, son école, son café. Puis arrivent des retraités, une famille en télétravail, un gîte, un marché de producteurs. Ce n'est plus le village d'avant, mais il revit.
-
-## Où sont-ils ?
+Pendant des décennies, ces espaces ressemblaient à une **maison de famille fermée** : les jeunes partaient en ville, les volets restaient clos. Depuis quelques années, certains rouvrent la maison : retraités, télétravailleurs, touristes, néo-ruraux. Mais tous les espaces ne connaissent pas ce renouveau.
 
 <div class="encadre">
 
-- Une large bande du nord-est au sud-ouest, parfois appelée « **diagonale du vide** » (ou des faibles densités) : Meuse, Haute-Marne, Massif central, Creuse…
-- Les montagnes (Alpes du Sud, Pyrénées), certaines régions de Corse et de Guyane.
+**Définition.** Un **espace de faible densité** est un territoire où la population est peu nombreuse par rapport à la surface : moins de 30 habitants par km² environ. La moyenne française est d'environ 120 habitants par km².
 
 </div>
 
-## Des difficultés
+## Où sont-ils ?
 
-- **Exode rural** ancien, vieillissement.
-- **Services publics** éloignés : médecins, écoles, gares, commerces.
-- Faible accès au numérique dans certaines zones.
+On les trouve surtout dans la **« diagonale des faibles densités »**, qui traverse la France des Ardennes et de la Meuse jusqu'aux Landes et aux Pyrénées, en passant par la Champagne, la Bourgogne et le **Massif central**. Les **montagnes** (Alpes, Pyrénées) et une partie de la Corse sont aussi peu peuplées.
 
-## Des atouts et des dynamiques
+## Des espaces qui ont perdu des habitants
+
+Pendant l'**exode rural** du XIXe siècle et des Trente Glorieuses, les habitants des campagnes sont partis travailler en ville. Les conséquences restent visibles :
+- **Population âgée** : beaucoup de retraités, peu de jeunes.
+- **Services qui ferment** : écoles, bureaux de poste, commerces, médecins. On parle de **déserts médicaux** quand il devient difficile de trouver un médecin.
+- **Isolement** : routes longues, peu de transports en commun, couverture internet ou téléphone parfois insuffisante.
+
+## Des activités variées
 
 <div class="etape o">
 
-- **Agriculture** et produits de qualité (AOP).
-- **Tourisme vert** : randonnée, parcs naturels (Cévennes, Vercors).
-- **Néoruraux** et retraités qui s'installent.
-- **Télétravail** et arrivée de la fibre.
-- Politiques publiques : maisons France Services, aides à l'installation des médecins.
+- **L'agriculture** reste importante : élevage dans le Massif central, céréales en Champagne, vignes. Elle s'appuie souvent sur des **produits de qualité** (fromages AOP, viande, vins).
+- **Le tourisme** : stations de ski dans les Alpes, tourisme vert, randonnée, parcs naturels.
+- **L'industrie** : certaines petites villes conservent des usines spécialisées (par exemple la lunetterie dans le Jura).
+- **Les énergies renouvelables** : éoliennes, centrales solaires, souvent installées dans des espaces peu peuplés.
 
 </div>
 
+## Un renouveau inégal
+
+Depuis les années 1990, de nombreuses communes rurales regagnent des habitants. Les **néo-ruraux** (citadins qui s'installent à la campagne), les retraités et, depuis 2020, des **télétravailleurs** cherchent un cadre de vie plus calme et un logement moins cher. Mais ce renouveau concerne surtout les espaces proches des villes, des littoraux ou bien desservis. Les espaces les plus isolés continuent parfois de perdre des habitants.
+
+## Les politiques publiques
+
+L'État, les Régions et l'Union européenne aident ces territoires :
+- **Parcs naturels** (nationaux et régionaux) qui protègent et valorisent les paysages.
+- **Maisons France Services** qui regroupent plusieurs services publics en un même lieu.
+- Aides à l'installation des médecins, déploiement de la fibre.
+
+## Document : la carte des densités
+
+> Une carte de France des densités de population montre en couleur foncée l'Île-de-France, les régions lyonnaise, lilloise, marseillaise et les littoraux, et en couleur très claire une large bande allant du nord-est au sud-ouest du pays, ainsi que les massifs montagneux.
+
+**Ce que montre ce document** : la population française est concentrée dans les grandes métropoles, les vallées et sur les littoraux. La bande claire est la diagonale des faibles densités. Lire une carte de densité, c'est repérer où se concentrent les hommes et en chercher les raisons (relief, histoire, emploi).
+
 ## Les pièges
 
-- Pas toutes en déclin.
-- « Diagonale du vide » est une image : elle n'est pas vide.
-- La faible densité se mesure (habitants par km²).
+- Faible densité ne veut pas dire désert ou abandon : des millions de Français y vivent et travaillent.
+- Tous les espaces ruraux ne sont pas en déclin : certains gagnent des habitants.
+- La diagonale des faibles densités n'est pas une ligne précise, mais une large bande.

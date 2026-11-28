@@ -14,46 +14,70 @@ pdf:
 suivant: france-occupee
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-La Seconde Guerre mondiale fait environ 60 millions de morts, dont une majorité de civils. Pourquoi parle-t-on de guerre d'anéantissement ?
+La Seconde Guerre mondiale (1939-1945) est le conflit le plus meurtrier de l'histoire : environ **60 millions de morts**, dont une majorité de civils. Dans ce chapitre, tu vas comprendre pourquoi on parle de **guerre d'anéantissement**, comment elle se déroule, et ce qu'est la **Shoah**, le génocide des Juifs d'Europe.
 
-## L'idée : deux mots qu'il ne faut pas confondre
+## L'idée : détruire l'ennemi, pas seulement le vaincre
 
-Concentration et extermination. Le premier enferme, le second tue. Cette distinction précise est indispensable pour comprendre la **Shoah** : un projet d'assassinat de tout un peuple, organisé par un État.
+Dans une guerre classique, on veut vaincre l'armée adverse. Dans une **guerre d'anéantissement**, on veut **détruire** l'ennemi, y compris sa population. Cette logique explique les bombardements de villes, les massacres de civils et le génocide.
 
-## Les grandes étapes
+## Le contexte : vers la guerre
 
-<div class="encadre">
+Dès 1933, Hitler veut effacer le traité de Versailles et conquérir un « espace vital » à l'est.
+- En 1936, il remilitarise la Rhénanie, à la frontière française.
+- En **1938**, il annexe l'**Autriche** (l'Anschluss), puis réclame les **Sudètes**, région de Tchécoslovaquie peuplée d'Allemands. Aux **accords de Munich** (septembre 1938), la France et le Royaume-Uni acceptent, pour éviter la guerre.
+- En **août 1939**, Hitler et Staline signent un **pacte de non-agression** : ils se partagent secrètement la Pologne.
+- Le **1er septembre 1939**, l'Allemagne envahit la Pologne. Le 3 septembre, la France et le Royaume-Uni déclarent la guerre à l'Allemagne.
 
-- **1er septembre 1939** : l'Allemagne envahit la Pologne.
-- **1939-1942** : victoires de l'**Axe** (Allemagne, Italie, Japon) ; défaite de la France (1940) ; attaque de l'URSS (juin 1941) ; **Pearl Harbor** (décembre 1941), les États-Unis entrent en guerre.
-- **1942-1943** : tournants : **Stalingrad** (fin 1942-février 1943), El-Alamein, Midway.
-- **6 juin 1944** : **Débarquement** en Normandie.
-- **8 mai 1945** : capitulation de l'Allemagne.
-- **Août 1945** : bombes atomiques sur **Hiroshima** et Nagasaki ; capitulation du Japon le 2 septembre.
+## Les grandes phases
+
+<div class="etape o">
+
+1. **1939-1941 : les victoires de l'Axe.** L'Allemagne écrase la Pologne, puis la France en six semaines (mai-juin 1940). Le Royaume-Uni résiste seul pendant la **bataille d'Angleterre** (1940). L'Italie de Mussolini et le Japon sont alliés de l'Allemagne : c'est l'**Axe**.
+2. **1941 : la guerre devient mondiale.** En juin 1941, Hitler attaque l'**URSS**. Le **7 décembre 1941**, le Japon bombarde la base américaine de **Pearl Harbor** (Hawaï) : les **États-Unis** entrent en guerre.
+3. **1942-1943 : le tournant.** Les Soviétiques gagnent la **bataille de Stalingrad** (fin en février 1943), les Américains battent le Japon à **Midway** (juin 1942) dans le Pacifique, les Alliés gagnent en Afrique du Nord.
+4. **1944-1945 : la victoire des Alliés.** Le **6 juin 1944**, débarquement en **Normandie**. L'Allemagne est prise en étau entre les Alliés à l'ouest et l'Armée rouge à l'est. Elle capitule le **8 mai 1945**. Le Japon capitule le **2 septembre 1945**, après les bombes atomiques sur **Hiroshima** (6 août) et **Nagasaki** (9 août).
 
 </div>
 
 ## Une guerre d'anéantissement
 
-- On veut détruire l'ennemi, y compris les civils : bombardements de villes, massacres, famine.
-- À l'Est, les nazis mènent une guerre raciale contre les Slaves.
+### Contre les civils
 
-## La Shoah
+- À l'est, l'armée allemande et les SS massacrent des civils, affament les prisonniers soviétiques (environ 3 millions meurent).
+- Les villes sont bombardées : Londres, Coventry, puis Hambourg, Dresde par les Alliés, Tokyo, et les bombes atomiques, qui tuent plus de 200 000 personnes.
+- En Asie, l'armée japonaise commet des massacres, comme à **Nankin** en Chine (1937).
 
-<div class="etape o">
+### La Shoah
 
-- Les Juifs sont exclus, puis enfermés dans des **ghettos** (Varsovie).
-- À partir de 1941, les **Einsatzgruppen** fusillent en masse à l'Est (la « Shoah par balles »).
-- **Conférence de Wannsee** (janvier 1942) : organisation de la « solution finale ».
-- **Centres d'extermination** en Pologne : Auschwitz-Birkenau, Treblinka, Sobibor… chambres à gaz.
-- Environ **6 millions de Juifs** assassinés. Les **Tsiganes** sont aussi victimes d'un génocide.
+<div class="encadre">
+
+**Définition.** La **Shoah** (« catastrophe » en hébreu) désigne le génocide des Juifs d'Europe par les nazis : environ **6 millions** de victimes. Un **génocide** est l'extermination volontaire et organisée d'un peuple.
 
 </div>
 
+Le génocide se fait par étapes :
+- **Persécutions** dès 1933 en Allemagne, puis enfermement dans des **ghettos** en Pologne (comme celui de Varsovie).
+- **Fusillades de masse** à l'est après juin 1941 : des unités mobiles, les **Einsatzgruppen**, tuent plus d'un million de Juifs, par exemple à Babi Yar (Ukraine) en septembre 1941.
+- **Centres de mise à mort** : à partir de fin 1941-1942, les Juifs de toute l'Europe sont déportés en train vers des camps équipés de chambres à gaz (**Auschwitz-Birkenau**, Treblinka, Sobibor…). La **conférence de Wannsee** (janvier 1942) organise cette « solution finale ».
+
+Les nazis exterminent aussi les **Tsiganes** (Roms et Sinti), ainsi que des handicapés.
+
+## Document : la photographie de l'entrée de Birkenau
+
+> La photographie la plus connue d'Auschwitz-Birkenau montre la voie ferrée qui passe sous une tour de garde en brique, puis se prolonge à l'intérieur du camp.
+
+**Ce que montre ce document** : les trains de déportés de toute l'Europe arrivaient directement dans le camp. À la descente des wagons, des médecins SS faisaient une **sélection** : une minorité était envoyée au travail forcé, la majorité, dont les enfants et les personnes âgées, était conduite immédiatement aux chambres à gaz. Les témoignages des survivants, comme **Simone Veil**, déportée en 1944, ou **Primo Levi** (*Si c'est un homme*), sont essentiels, car les nazis ont cherché à effacer les preuves.
+
+## Le bilan et l'après-guerre
+
+- Environ 60 millions de morts, dont environ 20 millions en URSS.
+- Le **procès de Nuremberg** (1945-1946) juge des dirigeants nazis. Il crée la notion de **crime contre l'humanité**.
+- En **1945** naît l'**ONU** (Organisation des Nations unies) pour maintenir la paix.
+
 ## Les pièges
 
-- Concentration (enfermer) ≠ extermination (tuer).
-- Le 8 mai 1945 n'est pas la fin de la guerre dans le Pacifique.
-- La Shoah est un génocide : vouloir détruire un peuple entier.
+- La Shoah n'est pas une conséquence « accidentelle » de la guerre : c'est un **projet idéologique** organisé.
+- Camp de concentration (travail forcé, mort lente) ≠ centre de mise à mort (assassinat immédiat), même si Auschwitz réunit les deux.
+- La guerre est aussi asiatique et pacifique, pas seulement européenne.

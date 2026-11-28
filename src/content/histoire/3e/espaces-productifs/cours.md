@@ -14,45 +14,60 @@ pdf:
 suivant: espaces-de-faible-densite
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Blé de la Beauce, avions de Toulouse, stations de ski des Alpes, tours de La Défense : la France produit de multiples façons. Comment ces espaces s'organisent-ils, et comment la mondialisation les transforme-t-elle ?
+Un espace productif, c'est un lieu où l'on produit des richesses : une plaine agricole, un port industriel, un quartier d'affaires, une station de ski. Dans ce chapitre, tu vas comprendre comment ces espaces se transforment en France, sous l'effet de la **mondialisation** et de l'innovation, et pourquoi certains territoires gagnent quand d'autres perdent.
 
-## L'idée : l'atelier aux postes spécialisés
+## L'idée : la carte qui se redessine
 
-Dans un grand atelier, chaque poste a sa spécialité : l'un découpe, l'autre assemble, un troisième vend. Le territoire français fonctionne comme cet atelier, avec des espaces spécialisés reliés entre eux et au monde.
-
-## Les espaces agricoles
+Si l'on posait côte à côte la carte des espaces productifs français de 1960 et celle d'aujourd'hui, elles ne se ressembleraient pas. Les mines du Nord et de Lorraine ont fermé ; les technopôles de Toulouse ou de Grenoble ont grandi ; les ports et les zones touristiques ont pris de l'importance. La carte se **redessine** en permanence.
 
 <div class="encadre">
 
-- Agriculture **productiviste** : grandes exploitations mécanisées, céréales en **Beauce**, élevage intensif en Bretagne.
-- La France est une grande puissance agricole (premier producteur de l'UE).
-- Développement de l'agriculture biologique et des circuits courts.
+**Définitions.**
+- **Espace productif** : espace aménagé et organisé pour produire des richesses (agricoles, industrielles, de services).
+- **Mondialisation** : mise en relation croissante des différentes parties du monde par les échanges de marchandises, de capitaux, d'informations et de personnes.
 
 </div>
+
+## Les espaces agricoles
+
+La France est la première puissance agricole de l'Union européenne. Les grandes plaines du **Bassin parisien** produisent des céréales sur de très grandes exploitations, très mécanisées. La Bretagne est spécialisée dans l'élevage intensif (porcs, volailles, lait). Les vignobles (Bordeaux, Champagne, Bourgogne) exportent dans le monde entier.
+
+L'agriculture s'est **modernisée** : moins d'agriculteurs (environ 400 000 exploitations aujourd'hui), mais une production bien plus forte. Elle s'oriente aussi vers la **qualité** (labels, appellations d'origine) et le **bio**. Elle fait face à des défis : revenus faibles, pollution des sols et de l'eau, changement climatique.
 
 ## Les espaces industriels
 
-- Déclin des vieilles régions industrielles (Nord, Lorraine) : **désindustrialisation**, reconversions.
-- Essor des industries de pointe : **aéronautique** à **Toulouse** (Airbus), technopoles (Sophia Antipolis, Grenoble).
-- **Zones industrialo-portuaires** : Le Havre, Marseille-Fos, Dunkerque.
-
-## Les espaces de services et touristiques
-
 <div class="etape o">
 
-- Les **services** emploient environ 3 actifs sur 4 ; ils se concentrent dans les métropoles (La Défense).
-- La France est l'un des premiers pays touristiques au monde : littoraux, montagnes (stations des Alpes), villes (Paris), patrimoine.
+- **Les anciennes régions industrielles** (Nord, Lorraine) ont connu la **désindustrialisation** à partir des années 1970 : fermeture des mines de charbon et des usines sidérurgiques, concurrence de pays où les salaires sont plus bas. Elles se reconvertissent (logistique, services, tourisme de mémoire comme le Louvre-Lens).
+- **Les espaces industriels dynamiques** sont aujourd'hui liés aux **technologies de pointe** : aéronautique à **Toulouse** (Airbus) et Bordeaux, nanotechnologies à Grenoble.
+- **Les zones industrialo-portuaires (ZIP)**, comme **Le Havre**, **Marseille-Fos** ou Dunkerque, accueillent raffineries, chimie, sidérurgie, grâce aux importations par la mer.
 
 </div>
 
-## Les effets de la mondialisation
+<div class="encadre">
 
-Ouverture aux marchés mondiaux, délocalisations, concurrence, mais aussi attractivité pour les investisseurs étrangers.
+**Définition.** Un **technopôle** regroupe sur un même site des entreprises de haute technologie, des centres de recherche et des universités, pour favoriser l'**innovation**. Exemple : **Sophia-Antipolis**, près de Nice, créé en 1969.
+
+</div>
+
+## Les espaces de services
+
+Les services représentent environ trois quarts des emplois en France. Ils se concentrent dans les grandes villes, surtout à **Paris** : le quartier de **La Défense** est l'un des premiers quartiers d'affaires d'Europe. Le **tourisme** est aussi une activité majeure : la France est le pays le plus visité au monde (environ 100 millions de touristes étrangers par an). Littoraux, montagnes, Paris, châteaux de la Loire sont des espaces productifs touristiques.
+
+## Gagnants et perdants
+
+Les espaces **ouverts sur le monde** (métropoles, ports, technopôles, régions frontalières) profitent de la mondialisation. Les espaces **plus isolés** ou spécialisés dans des industries anciennes ont plus de difficultés. L'État et les Régions aident à la reconversion et à l'innovation.
+
+## Document : le site d'Airbus à Toulouse
+
+> Une photographie aérienne montre, à Blagnac près de Toulouse, d'immenses halls d'assemblage blancs, une piste d'aéroport, des parkings, et des avions en cours de finition. À proximité, des entreprises sous-traitantes et des écoles d'ingénieurs.
+
+**Ce que montre ce document** : l'aéronautique est un espace productif **mondialisé**. Des pièces fabriquées dans plusieurs pays européens arrivent à Toulouse pour l'assemblage final ; les avions sont vendus dans le monde entier. Le site rassemble industrie, recherche et formation : c'est un exemple de **pôle de compétitivité**.
 
 ## Les pièges
 
-- L'industrie se transforme plus qu'elle ne disparaît.
-- Les services sont majoritaires dans l'emploi.
-- Un espace peut combiner plusieurs activités.
+- La désindustrialisation ne veut pas dire que la France ne produit plus rien : elle produit autrement, avec moins d'ouvriers et plus de haute technologie.
+- Le tourisme est un espace **productif** à part entière : il crée des richesses et des emplois.
+- Une région peut combiner plusieurs types d'espaces productifs.
