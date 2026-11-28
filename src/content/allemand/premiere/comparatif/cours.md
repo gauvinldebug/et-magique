@@ -13,34 +13,43 @@ pdf:
   exercices: /pdf/allemand/premiere/comparatif-exercices.pdf
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-En français, « plus intéressant » se forme avec un mot. En allemand, tous les adjectifs prennent une terminaison, quelle que soit leur longueur.
+Pour comparer en allemand (« plus grand que », « aussi rapide que », « le plus beau »), on ajoute des terminaisons à l'adjectif, comme en anglais, et non des petits mots comme « plus » en français. Certains adjectifs prennent en plus une inflexion. Ce chapitre explique le comparatif, l'égalité, le superlatif, les formes irrégulières et la déclinaison quand l'adjectif est devant un nom.
 
-## L'idée : l'escalier
+## L'idée : on allonge l'adjectif
 
-Trois marches : **positif** (*schnell*), **comparatif** (*schneller*), **superlatif** (*am schnellsten*). On monte l'escalier en ajoutant des terminaisons.
+En allemand, on ne dit pas « plus grand », on **allonge** l'adjectif : *groß → größer → am größten*. Une terminaison pour comparer, une autre pour le superlatif.
 
-## La formation
+## Le comparatif de supériorité
 
 <div class="encadre">
 
-| Positif | Comparatif | Superlatif |
-|---|---|---|
-| schnell | schnell**er** | am schnell**sten** |
-| interessant | interessant**er** | am interessant**esten** |
-| alt | **ä**lter | am **ä**ltesten |
-| groß | gr**ö**ßer | am gr**ö**ßten |
+Adjectif + **-er** + **als** (que).
+*Berlin ist größer als München. Der Zug ist schneller als der Bus.*
+Beaucoup d'adjectifs courts prennent une **inflexion** : *alt → älter, jung → jünger, groß → größer, lang → länger, warm → wärmer, kalt → kälter, stark → stärker.*
 
-Inflexion fréquente pour les adjectifs courts en a, o, u.
+</div>
+
+## L'égalité et l'infériorité
+
+- **Égalité** : **so** + adjectif + **wie**. *Anna ist so groß wie ihr Bruder.*
+- **Négation de l'égalité** : *nicht so … wie*. *Der Film ist nicht so gut wie das Buch.* C'est la façon la plus naturelle de dire « moins… que ».
+- **Infériorité** : *weniger … als* existe, mais il est moins courant.
+
+## Le superlatif
+
+<div class="etape o">
+
+- **Après un verbe** (attribut, adverbe) : **am** + adjectif + **-sten**. *Dieses Auto ist am schnellsten. Sie läuft am schnellsten.*
+- **Devant un nom** : article + adjectif + **-st-** + terminaison de déclinaison. *der schnellste Zug, die schönste Stadt, das größte Haus.*
+- Adjectifs en *-d, -t, -s, -ß, -z* : on ajoute un **e** : *am ältesten, am kürzesten, der heißeste Tag.*
 
 </div>
 
 ## Les irréguliers
 
-<div class="etape o">
-
-| | | |
+| Adjectif | Comparatif | Superlatif |
 |---|---|---|
 | gut | besser | am besten |
 | viel | mehr | am meisten |
@@ -48,15 +57,23 @@ Inflexion fréquente pour les adjectifs courts en a, o, u.
 | hoch | höher | am höchsten |
 | nah | näher | am nächsten |
 
-</div>
+*Gern, lieber, am liebsten* sert à exprimer les préférences : *Ich spiele gern Tennis, lieber Fußball und am liebsten Basketball.*
 
-## Comparer
+## Devant un nom : il faut décliner
 
-- Supériorité : *als* → *Er ist größer **als** ich.*
-- Égalité : *so … wie* → *Sie ist **so** alt **wie** du.*
-- Épithète : déclinaison normale → *der schnellere Zug, das beste Buch.*
+Le comparatif et le superlatif placés devant un nom se déclinent comme tout adjectif : *ein schnelleres Auto, mit dem besten Freund, die größten Städte.*
+
+## Les constructions utiles
+
+- **immer** + comparatif : de plus en plus. *Es wird immer kälter.*
+- **je … desto** : plus… plus. *Je mehr ich lerne, desto besser verstehe ich.* (Le verbe après *je* va à la fin ; après *desto*, il suit.)
+
+## Exemple guidé
+
+*Hamburg ist die zweitgrößte Stadt Deutschlands. Sie ist kleiner als Berlin, aber größer als München. Das Wetter ist nicht so warm wie in Süddeutschland, aber im Sommer wird es immer heißer. Am liebsten gehe ich an den Hafen: Für mich ist er der schönste Ort der Stadt.*
 
 ## Les pièges
 
-- *als* (que) ≠ *wie* (comme).
-- *Ich trinke lieber Tee* = je préfère le thé.
+- *Mehr groß* est faux : **größer**.
+- *Größer wie* est faux en allemand soigné : **größer als**. *Wie* est réservé à l'égalité.
+- *Am gutesten* est faux : **am besten**.

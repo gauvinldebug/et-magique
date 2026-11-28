@@ -14,43 +14,80 @@ pdf:
 suivant: passif
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-« Un grand chien », « le grand chien », « avec un grand chien » : en allemand, la terminaison de « grand » change à chaque fois.
+En allemand, un adjectif placé **devant un nom** prend une terminaison qui dépend du genre, du nombre, du cas et de l'article qui le précède : *der große Hund, ein großer Hund, große Hunde*. Cela paraît compliqué, mais une seule logique explique tout. Ce chapitre l'explique, avec les trois tableaux de déclinaison et une méthode pour ne plus se tromper.
 
-## L'idée : le relais
+## L'idée : le relais de la marque
 
-Le genre et le cas doivent être **marqués une fois**, comme un témoin dans une course de relais. Si l'article le porte déjà (*der*), l'adjectif se repose avec une petite terminaison. Sinon (*ein*), l'adjectif prend le témoin.
-
-## Après der, die, das (et dieser, jeder)
+Dans un groupe nominal, il faut que **quelqu'un** indique clairement le genre et le cas. C'est un **relais** : si l'article porte déjà la marque (*der, dem, den*), l'adjectif se repose et prend une terminaison faible (**-e** ou **-en**). Si l'article ne la porte pas (*ein*, ou pas d'article), c'est l'adjectif qui prend le relais et porte la marque forte (**-er, -es**…).
 
 <div class="encadre">
 
-| | m | f | n | pl |
-|---|---|---|---|---|
-| nom. | der klein**e** | die klein**e** | das klein**e** | die klein**en** |
-| acc. | den klein**en** | die klein**e** | das klein**e** | die klein**en** |
-| dat. | dem klein**en** | der klein**en** | dem klein**en** | den klein**en** |
-
-Seulement **-e** ou **-en**.
+Un adjectif **attribut** (après *sein, werden, bleiben*) ne se décline **jamais** : *Der Hund ist groß.*
+Seul l'adjectif **épithète**, placé devant le nom, se décline : *der große Hund.*
 
 </div>
 
-## Après ein, kein, mein
+## Après der, die, das (déclinaison faible)
+
+L'article porte la marque : l'adjectif ne prend que **-e** ou **-en**.
+
+| Cas | M | F | N | Pl |
+|---|---|---|---|---|
+| Nom. | -e | -e | -e | -en |
+| Acc. | -en | -e | -e | -en |
+| Dat. | -en | -en | -en | -en |
+| Gén. | -en | -en | -en | -en |
+
+*der alte Mann, die alte Frau, das alte Haus ; mit dem alten Mann ; die alten Häuser.*
+Même chose après *dieser, jeder, welcher*, et après *kein, mein* au pluriel.
+
+## Après ein, kein, mein (déclinaison mixte)
+
+*Ein* n'a pas de marque au masculin nominatif et au neutre nominatif et accusatif : l'adjectif la prend à sa place.
+
+| Cas | M | F | N |
+|---|---|---|---|
+| Nom. | -er | -e | -es |
+| Acc. | -en | -e | -es |
+| Dat. | -en | -en | -en |
+| Gén. | -en | -en | -en |
+
+*ein alter Mann, eine alte Frau, ein altes Haus ; ich habe einen alten Hund.*
+
+## Sans article (déclinaison forte)
+
+Personne ne porte la marque : l'adjectif prend les terminaisons de l'**article défini** (sauf au génitif masculin et neutre).
+
+| Cas | M | F | N | Pl |
+|---|---|---|---|---|
+| Nom. | -er | -e | -es | -e |
+| Acc. | -en | -e | -es | -e |
+| Dat. | -em | -er | -em | -en |
+
+*kalter Kaffee, frische Milch, kaltes Wasser, mit kaltem Wasser, deutsche Autos.*
+
+## La méthode
 
 <div class="etape o">
 
-Là où *ein* n'a pas de terminaison, l'adjectif prend la marque :
-- *ein klein**er** Hund* (m. nom.), *ein klein**es** Haus* (n. nom. et acc.).
-- Ailleurs, comme après der : *einen klein**en** Hund, einer klein**en** Katze*.
+- Trouve le **genre**, le **nombre** et le **cas** du nom.
+- Regarde l'**article** : porte-t-il la marque (*der, dem, den, des, die*) ?
+- **Oui** → l'adjectif prend **-e** ou **-en**.
+- **Non** (*ein* au nominatif, rien) → l'adjectif porte la marque : **-er** (M), **-es** (N), **-e** (F).
+- Au **datif** et au **génitif**, et après un article au pluriel, c'est presque toujours **-en**.
 
 </div>
 
-## Sans article
+## Exemple guidé
 
-L'adjectif prend la terminaison de l'article : *kalt**es** Wasser, mit groß**er** Freude, frisch**e** Brötchen*.
+*In einer kleinen Stadt in Bayern steht ein altes Schloss. Der neue Besitzer ist ein reicher Amerikaner. Er hat einen großen Garten mit hohen Bäumen und frischen Blumen. Im Winter trinkt er heißen Tee mit dem freundlichen Gärtner.*
+
+Analyse : *einer kleinen* (datif F, -en), *ein altes* (nom. N avec *ein*, -es), *der neue* (nom. M avec *der*, -e), *ein reicher* (nom. M avec *ein*, -er), *einen großen* (acc. M, -en), *heißen Tee* (acc. M sans article, -en).
 
 ## Les pièges
 
-- Attribut invariable : *Das Haus ist schön.*
-- *hoch → hohe* : le c tombe.
+- *Ein große Hund* est faux : **ein großer Hund** (l'adjectif porte la marque masculine).
+- *Der Hund ist großer* est faux : un attribut ne se décline pas : **groß**.
+- Au datif, c'est **-en** dès qu'il y a un article : *mit einem guten Freund*.

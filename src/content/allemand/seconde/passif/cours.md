@@ -14,41 +14,65 @@ pdf:
 suivant: subjonctif-2
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-« La maison est construite » : l'allemand distingue la maison **en train d'être construite** et la maison **déjà construite**.
+La voix passive met en avant **ce qui subit l'action**, plutôt que celui qui la fait : « la maison est construite », « le voleur a été arrêté ». En allemand, elle se forme avec **werden** et le participe passé. Elle est très fréquente dans la presse, les textes scientifiques et les modes d'emploi. Ce chapitre explique sa formation à tous les temps, le complément d'agent, et la différence avec le passif d'état.
 
-## L'idée : le chantier et la maison finie
+## L'idée : on retourne la phrase
 
-**Werden** + participe montre le **chantier** : l'action en cours (*das Haus wird gebaut*). **Sein** + participe montre la **maison finie** : le résultat (*das Haus ist gebaut*).
+À l'actif, le sujet **agit** : *Die Polizei verhaftet den Dieb.* (La police arrête le voleur.) Au passif, on **retourne** la phrase : le COD devient sujet et subit l'action : *Der Dieb wird von der Polizei verhaftet.* L'auteur de l'action passe au second plan, avec *von*, ou disparaît.
 
-## Le passif avec werden
+## La forme
 
 <div class="encadre">
 
-| Temps | Forme |
-|---|---|
-| présent | Das Haus **wird** gebaut. |
-| prétérit | Das Haus **wurde** 1900 gebaut. |
-| parfait | Das Haus **ist** 1900 gebaut **worden**. |
-| avec modal | Das Haus **muss** gebaut **werden**. |
+**werden** conjugué + **participe passé** à la fin.
+*Das Haus wird gebaut.* (La maison est construite, en ce moment.)
+Le COD à l'accusatif devient sujet au **nominatif** : *den Dieb → der Dieb*.
 
 </div>
 
-## L'agent
+## Le passif à tous les temps
+
+| Temps | Exemple |
+|---|---|
+| présent | Das Auto wird repariert. |
+| prétérit | Das Auto wurde repariert. |
+| parfait | Das Auto ist repariert worden. |
+| futur | Das Auto wird repariert werden. |
+| avec un modal | Das Auto muss repariert werden. |
+
+Au **parfait**, le participe de *werden* devient **worden** (et non *geworden*), et l'auxiliaire est toujours **sein**.
+
+## Le complément d'agent
 
 <div class="etape o">
 
-- **von** + datif pour une personne : *Das Buch wurde von Kafka geschrieben.*
-- **durch** + accusatif pour une cause, un moyen : *Die Stadt wurde durch ein Erdbeben zerstört.*
+- **von** + datif : la personne ou la chose qui fait l'action. *Das Bild wurde von Dürer gemalt.*
+- **durch** + accusatif : le moyen ou l'intermédiaire. *Die Stadt wurde durch ein Erdbeben zerstört.*
+- Souvent, on ne le mentionne pas : *Hier wird Deutsch gesprochen.* (On parle allemand ici.)
 
 </div>
 
 ## Le passif impersonnel
 
-*Hier wird nicht geraucht* (on ne fume pas ici). *Es wird viel gelacht* (on rit beaucoup). Il traduit souvent le « on » français.
+L'allemand peut mettre au passif un verbe **sans COD**, pour décrire une activité en général. On utilise alors *es* en tête, ou on commence par un autre élément : *Es wird viel gelacht.* / *Hier wird viel gelacht.* (On rit beaucoup ici.) *Sonntags wird nicht gearbeitet.* (Le dimanche, on ne travaille pas.)
+
+## Passif d'action et passif d'état
+
+- **werden** + participe : l'**action** en train de se faire. *Die Tür wird geöffnet.* (On ouvre la porte.)
+- **sein** + participe : l'**état** qui en résulte. *Die Tür ist geöffnet.* (La porte est ouverte.)
+
+## Traduire « on »
+
+Le passif traduit souvent le « on » français : *On a volé ma voiture* → *Mein Auto wurde gestohlen.* Autre solution : **man** + verbe actif. *Man hat mein Auto gestohlen.*
+
+## Exemple guidé : un article de presse
+
+*In der Nacht zu Samstag wurde in einem Museum in Dresden ein wertvolles Gemälde gestohlen. Die Alarmanlage wurde vorher ausgeschaltet. Bisher ist niemand verhaftet worden. Das Museum wird bis Montag geschlossen. Zeugen werden gebeten, sich bei der Polizei zu melden.*
 
 ## Les pièges
 
-- *worden* au parfait passif, *geworden* pour devenir.
-- Ordre : participe avant *werden* en fin de phrase.
+- *Ist repariert geworden* est faux au passif : **ist repariert worden**.
+- Ne pas confondre *wird gebaut* (passif) et *wird bauen* (futur actif).
+- *Von* + datif pour la personne, *durch* + accusatif pour le moyen.

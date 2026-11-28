@@ -14,41 +14,61 @@ pdf:
 suivant: comparatif
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-« Pour réussir », « sans dire un mot », « il est important de dormir » : l'allemand construit l'infinitif avec *zu*, placé tout au bout.
+En allemand, beaucoup de verbes et d'expressions sont suivis d'un infinitif précédé de **zu** : *Ich habe keine Lust, zu arbeiten.* Pour exprimer le but (« pour faire »), on utilise **um … zu** ou **damit**. Ce chapitre explique quand utiliser *zu*, la place de l'infinitif, et comment choisir entre *um … zu* et *damit*.
 
-## L'idée : la flèche
+## L'idée : un petit pont vers l'infinitif
 
-*Um … zu* est une **flèche** vers un but. Elle part du sujet de la phrase et va vers l'infinitif à la fin. Si la flèche vise quelqu'un d'autre, on prend *damit*.
+*Zu* est un **petit pont** qui relie une phrase à un infinitif placé à la fin. *Es ist schwer, **Deutsch zu lernen**.* Sans ce pont, l'infinitif resterait isolé.
 
-## L'infinitif avec zu
+## Quand faut-il zu ?
 
 <div class="encadre">
 
-- *Es ist wichtig, genug **zu schlafen**.*
-- *Ich habe keine Lust, **aufzustehen*** (verbe séparable : zu intercalé).
-- *Er versucht, Deutsch **zu lernen**.*
-- Pas de zu après les modaux, *werden, lassen, sehen, hören*.
+**Avec zu** : après la plupart des verbes et des expressions : *versuchen* (essayer), *beginnen, anfangen* (commencer), *vergessen, hoffen, vorhaben* (projeter), *Lust haben* (avoir envie), *Zeit haben, es ist wichtig / schwer / schön*.
+*Ich versuche, früher aufzustehen. Es ist wichtig, viel zu lesen.*
+
+**Sans zu** : après les **verbes de modalité** (*können, müssen, wollen…*), *werden*, et *lassen, sehen, hören, gehen, bleiben*.
+*Ich kann schwimmen. Ich gehe einkaufen.*
 
 </div>
 
-## But : um … zu ou damit
+## La place
 
 <div class="etape o">
 
-| | Même sujet | Sujets différents |
-|---|---|---|
-| construction | um … zu + infinitif | damit + sujet + verbe à la fin |
-| exemple | Ich spare, um ein Auto zu kaufen. | Ich spare, damit meine Kinder studieren können. |
+- La proposition infinitive est souvent séparée par une **virgule**.
+- **zu** + infinitif vont **à la fin**. *Ich habe vergessen, dir das Buch zu geben.*
+- Avec un **verbe séparable**, *zu* se place **entre** la particule et le verbe : *anrufen → anzurufen, aufstehen → aufzustehen*.
 
 </div>
 
-## Ohne … zu, statt … zu
+## Le but : um … zu ou damit
 
-*Er ging, **ohne** ein Wort **zu sagen**.* *Statt **zu arbeiten**, spielt er.*
+**Um … zu** + infinitif : pour (faire), quand le **sujet est le même** dans les deux propositions.
+*Ich lerne Deutsch, **um** in Berlin **zu studieren**.* (C'est moi qui apprends et moi qui étudierai.)
+
+**damit** + verbe conjugué à la fin : pour que, quand les **sujets sont différents**.
+*Ich erkläre es dir, **damit** du es **verstehst**.* (Moi j'explique, toi tu comprends.)
+
+| um … zu | damit |
+|---|---|
+| un seul sujet | deux sujets |
+| infinitif à la fin | verbe conjugué à la fin |
+| pour (faire) | pour que |
+
+## Les autres constructions
+
+- **ohne … zu** : sans (faire). *Er ging, ohne Tschüss zu sagen.*
+- **statt … zu** : au lieu de. *Statt zu lernen, spielt er.*
+
+## Exemple guidé
+
+*Ich habe vor, nach dem Abitur ein Jahr in Wien zu verbringen. Um die Sprache besser zu lernen, möchte ich bei einer Familie wohnen. Meine Eltern sparen Geld, damit ich die Reise bezahlen kann. Es ist nicht leicht, eine Wohnung zu finden, aber ich habe Lust, es zu versuchen.*
 
 ## Les pièges
 
-- Virgule devant l'infinitive avec complément.
-- *um zu* n'est jamais séparé du but : *um* au début, *zu* + infinitif à la fin.
+- *Ich kann zu schwimmen* est faux : pas de *zu* après un modal.
+- *Um dass du verstehst* est faux : sujets différents, **damit du verstehst**.
+- Verbe séparable : **anzurufen**, pas *zu anrufen*.

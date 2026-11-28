@@ -14,45 +14,68 @@ pdf:
 suivant: relatives
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-« Si j'avais le temps, je viendrais », « j'aimerais bien », « pourriez-vous… ? » : pour imaginer et être poli, l'allemand a le subjonctif II.
+Le subjonctif II (*Konjunktiv II*) correspond au conditionnel français : il sert à exprimer l'irréel (« si j'étais riche »), le souhait (« j'aimerais »), le conseil (« tu devrais ») et la politesse (« pourriez-vous »). Il se forme le plus souvent avec **würde** + infinitif, mais quelques verbes très fréquents ont une forme propre. Ce chapitre explique sa formation et ses usages.
 
-## L'idée : le rêve
+## L'idée : le monde imaginaire
 
-Le subjonctif II, c'est le monde du **rêve** : ce qui n'est pas, mais qu'on imagine, qu'on souhaite ou qu'on demande avec douceur.
+L'indicatif décrit le **monde réel** : *Ich habe Zeit.* Le subjonctif II ouvre la porte d'un **monde imaginaire** : *Wenn ich Zeit hätte…* (Si j'avais le temps…). Tout ce qui n'est pas réel, ou qu'on présente avec prudence, passe par lui.
 
-## Les formes
+## La forme la plus courante : würde + infinitif
 
 <div class="encadre">
 
-| Verbe | Subjonctif II |
-|---|---|
-| la plupart | würde + infinitif (*ich würde spielen*) |
-| sein | wäre |
-| haben | hätte |
-| können, müssen, dürfen | könnte, müsste, dürfte |
-| werden | würde |
-| wissen, geben, kommen (soutenu) | wüsste, gäbe, käme |
+**würde** conjugué + **infinitif** à la fin.
+*ich würde, du würdest, er würde, wir würden, ihr würdet, sie würden.*
+*Ich würde gern nach Japan reisen.* (J'aimerais voyager au Japon.)
 
 </div>
 
-## Les emplois
+## Les formes propres à connaître
+
+Pour quelques verbes très courants, on utilise plutôt leur forme propre, construite sur le **prétérit avec inflexion** :
+
+| Infinitif | Prétérit | Subjonctif II |
+|---|---|---|
+| sein | war | wäre |
+| haben | hatte | hätte |
+| werden | wurde | würde |
+| können | konnte | könnte |
+| müssen | musste | müsste |
+| dürfen | durfte | dürfte |
+| mögen | mochte | möchte |
+| wissen | wusste | wüsste |
+
+Terminaisons : *ich wäre, du wärst, er wäre, wir wären, ihr wärt, sie wären.*
+
+## Les usages
 
 <div class="etape o">
 
-- Hypothèse : *Wenn ich reich **wäre**, **würde** ich reisen.*
-- Souhait : *Ich **hätte** gern einen Kaffee. Wenn ich nur mehr Zeit **hätte**!*
-- Politesse : ***Könnten** Sie mir helfen?*
-- Conseil : *Du **solltest** mehr schlafen.*
+- **L'hypothèse irréelle** avec *wenn* : *Wenn ich reich wäre, würde ich ein Haus am Meer kaufen.*
+- **Le souhait** avec *gern* ou *wenn … nur* : *Ich hätte gern einen Hund. Wenn ich nur mehr Zeit hätte!*
+- **Le conseil** : *Du solltest mehr schlafen. An deiner Stelle würde ich…* (À ta place…)
+- **La politesse** : *Könnten Sie mir helfen? Ich hätte gern einen Kaffee.*
 
 </div>
 
-## L'irréel du passé
+## Sans wenn
 
-**hätte / wäre + participe** : *Wenn ich das gewusst **hätte**, **wäre** ich **gekommen**.*
+On peut supprimer *wenn* et placer le verbe en **tête** de la subordonnée : *Hätte ich Zeit, würde ich kommen.* (= *Wenn ich Zeit hätte…*)
+
+## Le subjonctif II passé
+
+Pour un irréel dans le passé (« si j'avais su, je serais venu ») : **hätte / wäre + participe passé**.
+*Wenn ich das gewusst hätte, wäre ich gekommen.*
+*Ich hätte dir helfen können.* (J'aurais pu t'aider.) Avec un modal, on met les deux infinitifs à la fin.
+
+## Exemple guidé
+
+*Wenn ich ein Jahr frei hätte, würde ich um die Welt reisen. Ich würde zuerst nach Neuseeland fliegen, denn dort könnte ich wandern und surfen. Es wäre toll, wenn mein bester Freund mitkommen könnte. Letztes Jahr hätte ich die Chance gehabt, aber ich hatte kein Geld.*
 
 ## Les pièges
 
-- *wenn* envoie le verbe à la fin.
-- *als ob* + subjonctif II : *Er tut, als ob er krank wäre.*
+- *Wenn ich würde haben* est lourd : dis **wenn ich hätte**.
+- *Würde* et *wurde* : l'inflexion change tout (« ferait » / « devint »).
+- *Ich möchte* est un subjonctif II : c'est déjà la forme polie de *ich will*.
