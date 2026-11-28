@@ -77,6 +77,19 @@ On représente le trajet de l'énergie par une **chaîne d'énergie** : la sourc
 - Baisser un peu le chauffage et bien fermer les fenêtres.
 - Préférer la marche, le vélo ou les transports en commun pour les petits trajets.
 
+## Exemple guidé
+
+Pour chaque objet, trouve la source d'énergie et la forme d'énergie utile.
+
+1. **Une éolienne** : source, le vent (renouvelable). Elle transforme l'énergie du mouvement de l'air en énergie électrique.
+2. **Une voiture à essence** : source, le pétrole (non renouvelable). Le moteur produit du mouvement, mais aussi beaucoup de chaleur perdue.
+3. **Un panneau solaire** : source, le Soleil (renouvelable). Il produit de l'électricité.
+4. **Ton corps** : source, les aliments. Tes muscles produisent du mouvement et de la chaleur.
+
+## Retour au problème
+
+L'énergie vient de **sources** : <mark>certaines se renouvellent à l'échelle d'une vie humaine</mark> (Soleil, vent, eau, bois si on replante), d'autres se sont formées en millions d'années et s'épuiseront (charbon, pétrole, gaz, uranium). Choisir, c'est aussi tenir compte de la pollution et du climat.
+
 ## Les pièges
 
 - L'électricité est une **forme** d'énergie, pas une source.

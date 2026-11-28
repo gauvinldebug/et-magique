@@ -77,6 +77,19 @@ L'acide chlorhydrique réagit aussi avec le zinc (qui donne des ions $\mathrm{Zn
 - Le dihydrogène est **inflammable** et forme avec l'air un mélange explosif : jamais de flamme près d'un grand volume de gaz.
 - Les aliments acides ne se conservent pas dans des récipients métalliques non protégés.
 
+## Exemple guidé
+
+On verse de l'acide chlorhydrique sur de la poudre de fer dans un tube. Que se passe-t-il, et comment identifier le gaz produit ?
+
+1. **Observation** : des bulles se forment, le fer disparaît peu à peu, la solution devient verdâtre.
+2. **Test du gaz** : on approche une allumette enflammée de l'ouverture du tube. Une petite détonation retentit : c'est le **dihydrogène**.
+3. **Test de la solution** : quelques gouttes de soude font apparaître un précipité vert, signe des ions fer II.
+4. **Bilan** : fer + acide chlorhydrique → ions fer II + dihydrogène (+ ions chlorure, spectateurs).
+
+## Retour au problème
+
+<mark>L'acide attaquerait le métal</mark> : il le ronge en le transformant en ions dissous, et libère du dihydrogène. Le récipient serait percé, et l'aliment contaminé par des ions métalliques. D'où le plastique ou le verre pour les produits acides.
+
 ## Les pièges
 
 - Le gaz est du **dihydrogène**, pas du dioxygène ni de la vapeur d'eau.

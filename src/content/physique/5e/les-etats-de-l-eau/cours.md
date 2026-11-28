@@ -67,6 +67,20 @@ Pendant un palier, on chauffe toujours, mais la température ne monte pas : l'é
 - La **masse** se conserve : 100 g de glace donnent 100 g d'eau liquide.
 - Le **volume** change : l'eau est une exception, elle **augmente** de volume en gelant (environ 10 %). C'est pour cela que la bouteille éclate au congélateur, et que les glaçons flottent.
 
+## Exemple guidé
+
+On chauffe des glaçons sortis du congélateur (−10 °C) et on relève la température chaque minute.
+
+1. De −10 °C à 0 °C, la température **monte** : la glace se réchauffe.
+2. À 0 °C, elle reste **constante** pendant plusieurs minutes alors qu'on chauffe toujours : c'est la **fusion**, glace et eau liquide coexistent. On parle de **palier**.
+3. Quand toute la glace a fondu, la température remonte jusqu'à 100 °C, où un nouveau palier apparaît : l'**ébullition**.
+
+La masse ne change pas pendant un changement d'état, mais le volume, si : la glace occupe environ 9 % de volume de plus que l'eau liquide.
+
+## Retour au problème
+
+<mark>La bouteille éclate parce que l'eau augmente de volume en gelant</mark>. La flaque disparaît par **évaporation**, et la buée est de la vapeur d'eau qui se **liquéfie** au contact de la vitre froide.
+
 ## Les pièges
 
 - La vapeur d'eau est **invisible**.

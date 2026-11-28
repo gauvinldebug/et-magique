@@ -46,7 +46,7 @@ On peut l'écrire en fraction, en décimal ou en pourcentage : $\dfrac{1}{4} = 0
 <div class="encadre">
 
 Quand toutes les issues ont la même chance de se produire (**équiprobabilité**) :
-$$P(\text{événement}) = \frac{\cbleu{\text{nombre d'issues favorables}}}{\corange{\text{nombre total d'issues}}}$$
+$$P(A) = \frac{\cbleu{\text{issues favorables}}}{\corange{\text{issues possibles}}}$$
 
 </div>
 

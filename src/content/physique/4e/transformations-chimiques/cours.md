@@ -86,6 +86,19 @@ $$
 m(\text{réactifs consommés}) = m(\text{produits formés})
 $$
 
+## Exemple guidé
+
+On brûle 12 g de carbone dans du dioxygène. On obtient 44 g de dioxyde de carbone. Quelle masse de dioxygène a été consommée ?
+
+1. **Conservation de la masse** : la masse des réactifs est égale à la masse des produits.
+2. $m_{\text{carbone}} + m_{\text{dioxygène}} = m_{\text{dioxyde de carbone}}$.
+3. $12 + m_{\text{dioxygène}} = 44$, donc $m_{\text{dioxygène}} = 32$ g.
+4. **Équation** : $\text{C} + \text{O}_2 \rightarrow \text{CO}_2$. Il y a un atome de carbone et deux atomes d'oxygène de chaque côté : rien ne se perd.
+
+## Retour au problème
+
+Le charbon (surtout du carbone) <mark>a réagi avec le dioxygène de l'air</mark> pour former du dioxyde de carbone, un gaz invisible qui s'est dispersé. Les atomes sont tous encore là, simplement réarrangés : si on recueillait tout le gaz, on retrouverait la masse.
+
 ## Les pièges
 
 - On ajuste avec les nombres **devant**, jamais en modifiant $\mathrm{H_2O}$ en $\mathrm{H_2O_2}$.

@@ -70,6 +70,20 @@ La Lune ne produit pas de lumière : elle est éclairée par le Soleil, qui illu
 
 Il ne faut **jamais regarder le Soleil directement**, même pendant une éclipse : on risque des brûlures définitives de la rétine. On utilise des lunettes spéciales d'éclipse.
 
+## Exemple guidé
+
+Un bâton vertical de 1 m projette une ombre de 1,5 m. Au même moment, l'ombre d'un arbre mesure 12 m. Quelle est la hauteur de l'arbre ?
+
+1. Les rayons du Soleil arrivent **parallèles** et **en ligne droite**.
+2. Le bâton et son ombre, l'arbre et son ombre forment deux triangles de même forme : les longueurs sont **proportionnelles**.
+3. L'ombre est 1,5 fois plus longue que l'objet. Hauteur de l'arbre : $12 \div 1{,}5 = 8$ m.
+
+C'est une méthode attribuée à Thalès, qui aurait mesuré ainsi la hauteur d'une pyramide d'Égypte.
+
+## Retour au problème
+
+<mark>On voit un objet quand de la lumière venant de lui entre dans notre œil</mark> : sans source, rien à voir. La lumière se propage en ligne droite, d'où les ombres qui ont la forme des objets. Et la Lune ne brille pas : elle est éclairée par le Soleil, et on voit une partie plus ou moins grande de sa face éclairée selon sa position autour de la Terre.
+
 ## Les pièges
 
 - La Lune est un objet **diffusant**, pas une source.
