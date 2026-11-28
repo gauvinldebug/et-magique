@@ -1,0 +1,46 @@
+questions:
+- question: 'Participe de *hacer* :'
+  choix:
+  - hecho
+  - hacido
+  - hizo
+  - hacho
+  bonne: 0
+  explication: Irrégulier.
+  revoir: cours
+- question: '*Este año …* :'
+  choix:
+  - he viajado mucho
+  - viajé mucho la semana pasada
+  - viajaba
+  - viajaré ayer
+  bonne: 0
+  explication: Période ouverte.
+  revoir: cours
+- question: 'Ordre correct :'
+  choix:
+  - Lo he visto.
+  - He lo visto.
+  - He visto lo.
+  - Lo visto he.
+  bonne: 0
+  explication: Pronom devant haber.
+  revoir: cours
+- question: '*todavía no* signifie…'
+  choix:
+  - pas encore
+  - jamais
+  - déjà
+  - toujours
+  bonne: 0
+  explication: Perfecto.
+  revoir: cours
+- question: 'Participe de *volver* :'
+  choix:
+  - vuelto
+  - volvido
+  - vuelvido
+  - volvado
+  bonne: 0
+  explication: Irrégulier.
+  revoir: cours

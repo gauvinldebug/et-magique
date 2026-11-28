@@ -1,0 +1,46 @@
+questions:
+- question: '*hablar* avec *nosotros* :'
+  choix:
+  - hablamos
+  - hablemos
+  - hablimos
+  - hablan
+  bonne: 0
+  explication: -amos.
+  revoir: cours
+- question: '*vivir* avec *nosotros* :'
+  choix:
+  - vivimos
+  - vivemos
+  - vivamos
+  - viven
+  bonne: 0
+  explication: -imos.
+  revoir: cours
+- question: 'Vouvoiement d''une personne :'
+  choix:
+  - usted + 3e personne
+  - vosotros
+  - tú + 2e personne
+  - nosotros
+  bonne: 0
+  explication: usted.
+  revoir: cours
+- question: '*tener* à la 1re personne :'
+  choix:
+  - tengo
+  - teno
+  - tieno
+  - tenzo
+  bonne: 0
+  explication: Irrégulier.
+  revoir: cours
+- question: '*comes* signifie…'
+  choix:
+  - tu manges
+  - il mange
+  - je mange
+  - nous mangeons
+  bonne: 0
+  explication: -es = tú.
+  revoir: cours

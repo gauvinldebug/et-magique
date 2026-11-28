@@ -1,0 +1,40 @@
+exercices:
+- titre: Projets
+  difficulte: 1
+  type: application
+  enonce: |
+    Mettre au futur proche : *(nosotros) viajar a México.*
+  indice: ir + a + infinitif.
+  etapes:
+  - type: calcul
+    titre: La forme
+    texte: nosotros → vamos a.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Vamos a viajar a México.</mark>
+- titre: Le week-end
+  difficulte: 2
+  type: methode
+  enonce: |
+    Écrire deux projets pour samedi.
+  indice: Marqueur + futur proche.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Un marqueur de temps, ir a + infinitif.
+  - type: conc
+    titre: Exemple
+    texte: <mark>El sábado voy a jugar al fútbol y por la noche voy a ver una película.</mark>
+- titre: Le a oublié
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Mañana voy visitar a mi abuela.*
+  indice: Préposition.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: a manquant.
+  - type: conc
+    titre: Correction
+    texte: <mark>Mañana voy a visitar a mi abuela.</mark>

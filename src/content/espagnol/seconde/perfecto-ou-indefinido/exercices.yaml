@@ -1,0 +1,40 @@
+exercices:
+- titre: Choisir
+  difficulte: 1
+  type: application
+  enonce: |
+    *Esta mañana (yo) (desayunar) tarde. Ayer (yo) (desayunar) temprano.*
+  indice: Période ouverte ou close.
+  etapes:
+  - type: calcul
+    titre: Le choix
+    texte: esta mañana → he desayunado. ayer → desayuné.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Esta mañana he desayunado tarde. Ayer desayuné temprano.</mark>
+- titre: Participes
+  difficulte: 2
+  type: methode
+  enonce: |
+    *¿(tú) (hacer) los deberes? Sí, ya los (escribir).*
+  indice: Participes irréguliers.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: hacer → hecho, escribir → escrito.
+  - type: conc
+    titre: Réponse
+    texte: <mark>¿Has hecho los deberes? Sí, ya los he escrito.</mark>
+- titre: L'accord
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Las fotos, las he sacadas ayer.*
+  indice: Deux erreurs.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Accord du participe et marqueur ayer.
+  - type: conc
+    titre: Correction
+    texte: <mark>Las fotos, las saqué ayer.</mark>

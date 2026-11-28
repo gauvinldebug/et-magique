@@ -1,0 +1,40 @@
+exercices:
+- titre: 'On'
+  difficulte: 1
+  type: application
+  enonce: |
+    Traduire : *On dit que ce film est génial. On mange à 14 h en Espagne.*
+  indice: Les gens, impersonnel.
+  etapes:
+  - type: calcul
+    titre: Les outils
+    texte: On dit → dicen. Impersonnel → se come.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Dicen que esta película es genial. En España se come a las dos.</mark>
+- titre: Devenir
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : *Il est devenu rouge. Elle est devenue avocate.*
+  indice: Passager, métier.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: ponerse pour une couleur, hacerse pour un métier.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Se puso rojo. Se hizo abogada.</mark>
+- titre: L'accord avec se
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Se vende coches de segunda mano.*
+  indice: Pluriel.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Verbe au singulier.
+  - type: conc
+    titre: Correction
+    texte: <mark>Se venden coches de segunda mano.</mark>

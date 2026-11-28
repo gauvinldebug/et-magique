@@ -1,0 +1,40 @@
+exercices:
+- titre: Remplacer
+  difficulte: 1
+  type: application
+  enonce: |
+    Remplacer le complément : *Compro el pan. Veo a mis amigas.*
+  indice: COD masculin, féminin pluriel.
+  etapes:
+  - type: calcul
+    titre: Les pronoms
+    texte: el pan → lo. mis amigas → las.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Lo compro. Las veo.</mark>
+- titre: Deux pronoms
+  difficulte: 2
+  type: methode
+  enonce: |
+    *Doy el regalo a mi madre.* Remplacer les deux compléments.
+  indice: le + lo.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: le devient se, puis lo.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Se lo doy.</mark>
+- titre: Le lo
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Le lo explico a Pedro.*
+  indice: Deux l.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: le devant lo.
+  - type: conc
+    titre: Correction
+    texte: <mark>Se lo explico (a Pedro).</mark>

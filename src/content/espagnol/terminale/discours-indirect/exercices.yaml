@@ -1,0 +1,40 @@
+exercices:
+- titre: Rapporter
+  difficulte: 1
+  type: application
+  enonce: |
+    *Ana: "Estoy cansada."* → *Ana dijo que…*
+  indice: Présent → imparfait.
+  etapes:
+  - type: calcul
+    titre: La transformation
+    texte: estoy → estaba.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ana dijo que estaba cansada.</mark>
+- titre: Futur
+  difficulte: 2
+  type: methode
+  enonce: |
+    *Pablo: "Mañana iré a la playa."* → *Pablo dijo que…*
+  indice: Futur, repère.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: iré → iría, mañana → al día siguiente.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pablo dijo que al día siguiente iría a la playa.</mark>
+- titre: L'ordre
+  difficulte: 2
+  type: piege
+  enonce: |
+    *Mi madre: "¡Ordena tu cuarto!"* Un élève écrit *Mi madre me dijo que ordenaba mi cuarto.* Corriger.
+  indice: Un ordre.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: 'Indicatif : rapporte un fait, pas un ordre.'
+  - type: conc
+    titre: Correction
+    texte: <mark>Mi madre me dijo que ordenara mi cuarto.</mark>

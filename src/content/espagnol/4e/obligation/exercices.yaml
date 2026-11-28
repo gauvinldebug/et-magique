@@ -1,0 +1,40 @@
+exercices:
+- titre: Choisir
+  difficulte: 1
+  type: application
+  enonce: |
+    *En la biblioteca … hablar bajo. Yo … hacer mis deberes.*
+  indice: Règle générale, obligation personnelle.
+  etapes:
+  - type: calcul
+    titre: Le choix
+    texte: Règle → hay que. Moi → tengo que.
+  - type: conc
+    titre: Réponse
+    texte: <mark>En la biblioteca hay que hablar bajo. Yo tengo que hacer mis deberes.</mark>
+- titre: Conseiller
+  difficulte: 2
+  type: methode
+  enonce: |
+    Conseiller à un ami de dormir plus.
+  indice: deber.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: deber au conditionnel pour adoucir.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deberías dormir más.</mark>
+- titre: Yo hay que
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Yo hay que salir.*
+  indice: Impersonnel.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Sujet avec hay que.
+  - type: conc
+    titre: Correction
+    texte: <mark>Tengo que salir.</mark>

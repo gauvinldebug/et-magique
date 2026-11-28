@@ -1,0 +1,40 @@
+exercices:
+- titre: Ordres
+  difficulte: 1
+  type: application
+  enonce: |
+    Mettre à l'impératif (tú) : *hacer los deberes, venir aquí.*
+  indice: Irréguliers.
+  etapes:
+  - type: calcul
+    titre: Les formes
+    texte: hacer → haz, venir → ven.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Haz los deberes. Ven aquí.</mark>
+- titre: Avec pronom
+  difficulte: 2
+  type: methode
+  enonce: |
+    *Dis-le-moi* (tú), puis *Ne me le dis pas.*
+  indice: Enclise, puis défense.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: 'Affirmatif : pronoms accrochés + accent. Défense : pronoms devant + subjonctif.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Dímelo. No me lo digas.</mark>
+- titre: La défense
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *¡No come tanto!* (adressé à un ami)
+  indice: Feu rouge.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Indicatif au lieu du subjonctif.
+  - type: conc
+    titre: Correction
+    texte: <mark>¡No comas tanto!</mark>

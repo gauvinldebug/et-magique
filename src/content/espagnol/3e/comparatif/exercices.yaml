@@ -1,0 +1,40 @@
+exercices:
+- titre: Comparer
+  difficulte: 1
+  type: application
+  enonce: |
+    Traduire : *Paris est plus grand que Lyon.*
+  indice: más … que.
+  etapes:
+  - type: calcul
+    titre: La structure
+    texte: más grande que.
+  - type: conc
+    titre: Réponse
+    texte: <mark>París es más grande que Lyon.</mark>
+- titre: Superlatif
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : *C'est le meilleur restaurant de la ville, et il est très bon marché.*
+  indice: mejor, -ísimo.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: el mejor … de, baratísimo.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Es el mejor restaurante de la ciudad, y es baratísimo.</mark>
+- titre: Tan que
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Soy tan alto que mi padre.*
+  indice: Égalité.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: que au lieu de como.
+  - type: conc
+    titre: Correction
+    texte: <mark>Soy tan alto como mi padre.</mark>

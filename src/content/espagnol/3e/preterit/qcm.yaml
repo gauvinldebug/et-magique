@@ -1,0 +1,46 @@
+questions:
+- question: '*hablar*, él, passé simple :'
+  choix:
+  - habló
+  - habla
+  - hablé
+  - hablaba
+  bonne: 0
+  explication: -ó.
+  revoir: cours
+- question: '*ir*, yo, passé simple :'
+  choix:
+  - fui
+  - fue
+  - iba
+  - voy
+  bonne: 0
+  explication: Comme ser.
+  revoir: cours
+- question: '*tener*, yo :'
+  choix:
+  - tuve
+  - tení
+  - tuvo
+  - tenía
+  bonne: 0
+  explication: Irrégulier.
+  revoir: cours
+- question: 'Marqueur du passé simple :'
+  choix:
+  - el año pasado
+  - siempre
+  - ahora
+  - mañana
+  bonne: 0
+  explication: Moment terminé.
+  revoir: cours
+- question: '*hicieron* vient de…'
+  choix:
+  - hacer
+  - decir
+  - ir
+  - haber
+  bonne: 0
+  explication: hice, hizo, hicieron.
+  revoir: cours

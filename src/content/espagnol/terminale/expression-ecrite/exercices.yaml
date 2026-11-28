@@ -1,0 +1,40 @@
+exercices:
+- titre: Connecteurs
+  difficulte: 1
+  type: application
+  enonce: |
+    Relier : *Las redes sociales son útiles. Pueden ser peligrosas.*
+  indice: Opposition.
+  etapes:
+  - type: calcul
+    titre: Le connecteur
+    texte: sin embargo.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Las redes sociales son útiles. Sin embargo, pueden ser peligrosas.</mark>
+- titre: Une phrase riche
+  difficulte: 2
+  type: methode
+  enonce: |
+    Écrire une phrase avec une hypothèse sur l'écologie.
+  indice: si + subjonctif imparfait.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: si + subj. imparfait, conditionnel.
+  - type: conc
+    titre: Exemple
+    texte: <mark>Si todos usáramos menos el coche, la contaminación disminuiría.</mark>
+- titre: Aunque
+  difficulte: 2
+  type: piege
+  enonce: |
+    *Aunque es caro, lo compraré* et *Aunque sea caro, lo compraré* : quelle différence ?
+  indice: Fait ou hypothèse.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Les croire identiques.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Es : je sais que c''est cher. Sea : même si c''est cher (je ne sais pas encore).</mark>'

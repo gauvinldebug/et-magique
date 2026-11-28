@@ -1,0 +1,46 @@
+questions:
+- question: '« Il faut boire de l''eau » :'
+  choix:
+  - Hay que beber agua.
+  - Tengo que beber agua.
+  - Hay beber agua.
+  - Es que beber agua.
+  bonne: 0
+  explication: Général.
+  revoir: cours
+- question: '« Tu dois partir » :'
+  choix:
+  - Tienes que irte.
+  - Hay que irte.
+  - Tenes que irte.
+  - Tienes irte.
+  bonne: 0
+  explication: Personnel.
+  revoir: cours
+- question: '*Deberías* exprime…'
+  choix:
+  - un conseil
+  - un ordre militaire
+  - un souvenir
+  - une possibilité passée
+  bonne: 0
+  explication: Conditionnel.
+  revoir: cours
+- question: '« Tu n''es pas obligé de venir » :'
+  choix:
+  - No tienes que venir.
+  - No hay venir.
+  - No debes venir.
+  - No tienes venir.
+  bonne: 0
+  explication: Absence d'obligation.
+  revoir: cours
+- question: '*Hay que* est…'
+  choix:
+  - impersonnel
+  - conjugué avec yo
+  - au pluriel
+  - au passé
+  bonne: 0
+  explication: Pour tous.
+  revoir: cours

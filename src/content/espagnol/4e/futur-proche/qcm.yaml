@@ -1,0 +1,46 @@
+questions:
+- question: '« Je vais dormir » :'
+  choix:
+  - Voy a dormir.
+  - Voy dormir.
+  - Vo a dormir.
+  - Voy de dormir.
+  bonne: 0
+  explication: ir + a.
+  revoir: cours
+- question: '*ir* avec *ellos* :'
+  choix:
+  - van
+  - vamos
+  - vais
+  - ven
+  bonne: 0
+  explication: Présent.
+  revoir: cours
+- question: '*el año que viene* :'
+  choix:
+  - l'année prochaine
+  - l'année dernière
+  - cette année
+  - l'année qui vient de passer
+  bonne: 0
+  explication: Marqueur.
+  revoir: cours
+- question: '*Voy a la playa* :'
+  choix:
+  - déplacement
+  - futur proche
+  - passé
+  - obligation
+  bonne: 0
+  explication: Lieu.
+  revoir: cours
+- question: '« Nous allons le faire » :'
+  choix:
+  - Lo vamos a hacer.
+  - Vamos lo a hacer.
+  - Vamos a lo hacer.
+  - Lo vamos hacer.
+  bonne: 0
+  explication: Pronom avant ir.
+  revoir: cours

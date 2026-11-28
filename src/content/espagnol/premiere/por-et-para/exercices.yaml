@@ -1,0 +1,40 @@
+exercices:
+- titre: Choisir
+  difficulte: 1
+  type: application
+  enonce: |
+    *Trabajo … ganar dinero. Pasamos … el centro.*
+  indice: But, lieu traversé.
+  etapes:
+  - type: calcul
+    titre: Le choix
+    texte: but → para. traverser → por.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trabajo para ganar dinero. Pasamos por el centro.</mark>
+- titre: Nuance
+  difficulte: 2
+  type: methode
+  enonce: |
+    Expliquer la différence : *Lo hago por ti / Lo hago para ti.*
+  indice: Cause ou destinataire.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: por = à cause de toi, pour toi (motivation). para = c'est destiné à toi.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Por ti : tu es la raison. Para ti : tu es le destinataire.</mark>'
+- titre: Gracias para
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Gracias para el regalo.*
+  indice: Cause.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: para au lieu de por.
+  - type: conc
+    titre: Correction
+    texte: <mark>Gracias por el regalo.</mark>

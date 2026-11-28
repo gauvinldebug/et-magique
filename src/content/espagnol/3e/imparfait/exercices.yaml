@@ -1,0 +1,40 @@
+exercices:
+- titre: Souvenirs
+  difficulte: 1
+  type: application
+  enonce: |
+    *Cuando (yo) (ser) pequeño, (vivir) en el campo.*
+  indice: Description, habitude.
+  etapes:
+  - type: calcul
+    titre: Les formes
+    texte: ser → era, vivir → vivía.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cuando era pequeño, vivía en el campo.</mark>
+- titre: Les deux temps
+  difficulte: 2
+  type: methode
+  enonce: |
+    *(yo) (dormir) cuando el perro (empezar) a ladrar.*
+  indice: Décor et événement.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Action en cours → imparfait. Interruption → passé simple.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Dormía cuando el perro empezó a ladrar.</mark>
+- titre: Ser à l'imparfait
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Mi abuelo seía muy alto.*
+  indice: Irrégulier.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Forme régulière inventée.
+  - type: conc
+    titre: Correction
+    texte: <mark>Mi abuelo era muy alto.</mark>

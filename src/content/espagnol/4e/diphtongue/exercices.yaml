@@ -1,0 +1,40 @@
+exercices:
+- titre: Conjuguer
+  difficulte: 1
+  type: application
+  enonce: |
+    *(yo) poder, (ellos) querer, (nosotros) dormir.*
+  indice: Botte.
+  etapes:
+  - type: calcul
+    titre: Les formes
+    texte: yo → puedo. ellos → quieren. nosotros → dormimos (hors botte).
+  - type: conc
+    titre: Réponse
+    texte: <mark>puedo, quieren, dormimos.</mark>
+- titre: Commander
+  difficulte: 2
+  type: methode
+  enonce: |
+    Au restaurant, dire : *Je demande une salade.*
+  indice: pedir, e → i.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: yo pido.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pido una ensalada.</mark>
+- titre: Puedemos
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Nosotros puedemos venir.*
+  indice: Hors de la botte.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Diphtongue à nosotros.
+  - type: conc
+    titre: Correction
+    texte: <mark>Nosotros podemos venir.</mark>

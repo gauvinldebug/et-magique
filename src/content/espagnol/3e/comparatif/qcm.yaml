@@ -1,0 +1,46 @@
+questions:
+- question: '« Aussi intelligent que » :'
+  choix:
+  - tan inteligente como
+  - tan inteligente que
+  - más inteligente como
+  - tanto inteligente que
+  bonne: 0
+  explication: Égalité.
+  revoir: cours
+- question: 'Comparatif de *bueno* :'
+  choix:
+  - mejor
+  - más bueno que
+  - buenísimo
+  - peor
+  bonne: 0
+  explication: Irrégulier.
+  revoir: cours
+- question: '*mi hermana menor* :'
+  choix:
+  - ma petite sœur
+  - ma sœur la plus petite en taille
+  - ma grande sœur
+  - ma sœur aînée
+  bonne: 0
+  explication: Âge.
+  revoir: cours
+- question: 'Superlatif absolu de *rápido* :'
+  choix:
+  - rapidísimo
+  - más rápido
+  - muy rapidísimo
+  - rapidamente
+  bonne: 0
+  explication: -ísimo.
+  revoir: cours
+- question: '« Autant de livres que » :'
+  choix:
+  - tantos libros como
+  - tan libros como
+  - tantos libros que
+  - más libros como
+  bonne: 0
+  explication: tanto accordé.
+  revoir: cours

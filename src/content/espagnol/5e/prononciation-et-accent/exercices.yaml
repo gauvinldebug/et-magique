@@ -1,0 +1,40 @@
+exercices:
+- titre: Trouver la syllabe
+  difficulte: 1
+  type: application
+  enonce: |
+    Souligner la syllabe accentuée : *mesa, hablar, examen.*
+  indice: Regarder la dernière lettre.
+  etapes:
+  - type: calcul
+    titre: La règle
+    texte: mesa (voyelle) → ME. hablar (r) → BLAR. examen (n) → XA.
+  - type: conc
+    titre: Réponse
+    texte: <mark>ME-sa, ha-BLAR, e-XA-men.</mark>
+- titre: Faut-il un accent ?
+  difficulte: 2
+  type: methode
+  enonce: |
+    On prononce *ar-BOL* ou *AR-bol* ? Le mot s'écrit-il avec un accent ? (*árbol*)
+  indice: Terminé par l.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: 'Mot en l → accent attendu sur la dernière. Or on dit AR-bol : exception.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Accent écrit sur le a : árbol.</mark>'
+- titre: Tu ou tú
+  difficulte: 2
+  type: piege
+  enonce: |
+    *¿Tu eres Pablo? Sí, y este es tú hermano.* Corriger.
+  indice: Toi ou ton ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Accents inversés.
+  - type: conc
+    titre: Correction
+    texte: <mark>¿Tú eres Pablo? Sí, y este es tu hermano.</mark>

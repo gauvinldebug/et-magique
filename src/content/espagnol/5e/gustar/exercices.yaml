@@ -1,0 +1,40 @@
+exercices:
+- titre: Accorder
+  difficulte: 1
+  type: application
+  enonce: |
+    Compléter : *Me (gustar) las fresas. Nos (gustar) nadar.*
+  indice: Pluriel, infinitif.
+  etapes:
+  - type: calcul
+    titre: L'accord
+    texte: las fresas → gustan. nadar → gusta.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Me gustan las fresas. Nos gusta nadar.</mark>
+- titre: Mal de tête
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : *J'ai mal aux pieds.*
+  indice: doler comme gustar.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Les pieds = sujet pluriel → duelen.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Me duelen los pies.</mark>
+- titre: Yo gusto
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Yo gusto los videojuegos.*
+  indice: Qui plaît ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Construction à la française.
+  - type: conc
+    titre: Correction
+    texte: <mark>Me gustan los videojuegos.</mark>

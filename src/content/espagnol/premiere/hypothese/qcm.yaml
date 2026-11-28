@@ -1,0 +1,46 @@
+questions:
+- question: '*Si tuviera dinero, …*'
+  choix:
+  - compraría un coche
+  - compraré un coche
+  - compre un coche
+  - compraba un coche
+  bonne: 0
+  explication: Conditionnel.
+  revoir: cours
+- question: 'Conditionnel de *hacer*, yo :'
+  choix:
+  - haría
+  - hacería
+  - hiciera
+  - haré
+  bonne: 0
+  explication: Radical du futur.
+  revoir: cours
+- question: Après *si* hypothétique, jamais…
+  choix:
+  - de subjonctif présent
+  - de présent de l'indicatif
+  - de subjonctif imparfait
+  - de subjonctif plus-que-parfait
+  bonne: 0
+  explication: Règle.
+  revoir: cours
+- question: '*Como si fuera* :'
+  choix:
+  - comme s'il était
+  - comme il est
+  - si c'était
+  - comme il sera
+  bonne: 0
+  explication: Comparaison irréelle.
+  revoir: cours
+- question: '*Si llueve, …*'
+  choix:
+  - no salgo
+  - no saldría
+  - no hubiera salido
+  - no saliera
+  bonne: 0
+  explication: Porte ouverte.
+  revoir: cours

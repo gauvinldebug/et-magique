@@ -1,0 +1,46 @@
+questions:
+- question: 'Gérondif de *comer* :'
+  choix:
+  - comiendo
+  - comando
+  - comendo
+  - comiento
+  bonne: 0
+  explication: -iendo.
+  revoir: cours
+- question: 'Gérondif de *dormir* :'
+  choix:
+  - durmiendo
+  - dormiendo
+  - duermiendo
+  - dormando
+  bonne: 0
+  explication: Affaiblissement.
+  revoir: cours
+- question: '*Sigo trabajando* :'
+  choix:
+  - je continue à travailler
+  - je suis le travail
+  - j'ai travaillé
+  - je vais travailler
+  bonne: 0
+  explication: seguir.
+  revoir: cours
+- question: '« Il pleut (en ce moment) » :'
+  choix:
+  - Está lloviendo.
+  - Es lloviendo.
+  - Está llover.
+  - Llueviendo.
+  bonne: 0
+  explication: estar + gér.
+  revoir: cours
+- question: '*Llevo una hora esperando* :'
+  choix:
+  - ça fait une heure que j'attends
+  - j'attendrai une heure
+  - j'ai attendu une heure hier
+  - j'apporte une heure
+  bonne: 0
+  explication: Depuis.
+  revoir: cours
