@@ -103,6 +103,20 @@ Le rendement est toujours **inférieur à 1**. Un bon moteur électrique dépass
 
 Pour la pile : elle convertit l'énergie chimique. Puissance totale $E I$, puissance perdue $r I^2$, puissance utile fournie au circuit $U_{PN} I$. On vérifie que $E I = U_{PN} I + r I^2$.
 
+## Exemple guidé
+
+Une pile a une force électromotrice $E = 4{,}5\ \mathrm{V}$ et une résistance interne $r = 2{,}0\ \Omega$. Elle débite $I = 0{,}25\ \mathrm{A}$ dans une lampe. Calcule la tension aux bornes de la pile et son rendement.
+
+1. **La tension** : $U = E - rI = 4{,}5 - 2{,}0 \times 0{,}25 = 4{,}0\ \mathrm{V}$.
+2. **La puissance fournie à la lampe** : $P_{\text{utile}} = UI = 4{,}0 \times 0{,}25 = 1{,}0\ \mathrm{W}$.
+3. **La puissance perdue par effet Joule** dans la pile : $rI^2 = 2{,}0 \times 0{,}25^2 = 0{,}125\ \mathrm{W}$.
+4. **La puissance totale** produite : $EI = 1{,}125\ \mathrm{W}$. On vérifie : $1{,}0 + 0{,}125 = 1{,}125$.
+5. **Le rendement** : $\eta = \dfrac{1{,}0}{1{,}125} \approx 0{,}89$, soit 89 %.
+
+## Retour au problème
+
+Les 0,5 V qui manquent sont perdus dans la résistance interne de la pile. <mark>Cette énergie part en chaleur, par effet Joule</mark>, comme celle qui fait chauffer le chargeur ou le moteur. Aucun convertisseur n'a un rendement de 100 %.
+
 ## Les pièges
 
 - $P = UI$ pour tout dipôle, $P = RI^2$ seulement pour la puissance dissipée par effet Joule.

@@ -78,6 +78,21 @@ Exemple : une balle en chute libre ne subit que son poids $\vec{P} = m\vec{g}$. 
 
 En terminale, cette relation devient exacte et prend le nom de **deuxième loi de Newton**.
 
+## Exemple guidé
+
+Une voiture de 1 200 kg passe de 0 à 14 m/s en 7,0 s, en ligne droite. Quelle est la force totale qui s'exerce sur elle ?
+
+1. **La variation de vitesse** : $\Delta v = 14 - 0 = 14\ \mathrm{m/s}$, dans le sens du mouvement.
+2. **Par seconde** : $\dfrac{\Delta v}{\Delta t} = \dfrac{14}{7{,}0} = 2{,}0\ \mathrm{m/s}$ chaque seconde.
+3. **La relation** : $\sum \vec{F} = m\dfrac{\Delta \vec{v}}{\Delta t}$, donc $\sum F = 1\,200 \times 2{,}0 = 2\,400\ \mathrm{N}$.
+4. **Le sens** : la somme des forces a la direction et le sens de $\Delta \vec{v}$, donc vers l'avant.
+
+Pour une même force, une voiture deux fois plus lourde gagnerait sa vitesse deux fois moins vite : la masse s'oppose aux changements de vitesse.
+
+## Retour au problème
+
+<mark>La variation de vitesse a toujours le sens de la force totale.</mark> Le ballon lancé en l'air ne subit que son poids, vers le bas : sa vitesse diminue en montant, s'annule, puis augmente en descendant, de 9,8 m/s chaque seconde.
+
 ## Les pièges
 
 - Un système en mouvement **n'a pas besoin** d'une force dans le sens du mouvement.

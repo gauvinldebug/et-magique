@@ -71,6 +71,21 @@ $$
 
 En pratique : un premier titrage rapide pour encadrer $V_E$, puis un titrage précis, goutte à goutte, près de l'équivalence.
 
+## Exemple guidé
+
+On brûle $0{,}20\ \mathrm{mol}$ de méthane avec $0{,}30\ \mathrm{mol}$ de dioxygène : $\mathrm{CH_4} + 2\,\mathrm{O_2} \rightarrow \mathrm{CO_2} + 2\,\mathrm{H_2O}$. Quel réactif s'épuise, et que reste-t-il ?
+
+1. **En cours de réaction**, pour un avancement $x$ : il reste $0{,}20 - x$ de méthane et $0{,}30 - 2x$ de dioxygène. Il s'est formé $x$ de $\mathrm{CO_2}$ et $2x$ d'eau.
+2. **Si le méthane s'épuise** : $0{,}20 - x = 0$, donc $x = 0{,}20$. **Si le dioxygène s'épuise** : $0{,}30 - 2x = 0$, donc $x = 0{,}15$.
+3. **On garde la plus petite valeur** : $x_{\max} = 0{,}15\ \mathrm{mol}$. <mark>Le dioxygène est le réactif limitant.</mark>
+4. **L'état final** : $0{,}05\ \mathrm{mol}$ de méthane en excès, plus de dioxygène, $0{,}15\ \mathrm{mol}$ de $\mathrm{CO_2}$ et $0{,}30\ \mathrm{mol}$ d'eau.
+
+Le réactif limitant n'est pas forcément celui qu'on a en plus petite quantité : il faut tenir compte des coefficients.
+
+## Retour au problème
+
+Le tableau d'avancement dit qui s'épuise et combien on obtient. Pour le titrage, on s'arrête à l'**équivalence**, quand les réactifs ont été introduits dans les proportions de l'équation. Avec une réaction 1 pour 1, $10{,}0\ \mathrm{mL}$ de solution inconnue et $12{,}5\ \mathrm{mL}$ versés d'une solution à $0{,}100\ \mathrm{mol/L}$ : <mark>$c = \dfrac{0{,}100 \times 12{,}5}{10{,}0} = 0{,}125\ \mathrm{mol/L}$</mark>.
+
 ## Les pièges
 
 - Réactif limitant : comparer $n_A/a$ et $n_B/b$, pas $n_A$ et $n_B$.

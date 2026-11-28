@@ -98,6 +98,21 @@ Exemple : une balle lâchée sans vitesse d'une hauteur $h$, sans frottement. En
 
 <div class="labo" data-labo="energie"></div>
 
+## Exemple guidé
+
+Un skateur de 50 kg part sans vitesse du haut d'une rampe de 3,0 m. On néglige d'abord les frottements. Quelle est sa vitesse en bas ? Puis il ne remonte qu'à 2,7 m de l'autre côté : quelle énergie a-t-il perdue ?
+
+1. **En haut** : $E_c = 0$ et $E_{pp} = mgh = 50 \times 9{,}8 \times 3{,}0 = 1\,470\ \mathrm{J}$.
+2. **En bas**, sans frottements, l'énergie mécanique se conserve : $\frac{1}{2}mv^2 = mgh$, donc $v = \sqrt{2gh} = \sqrt{2 \times 9{,}8 \times 3{,}0} \approx 7{,}7\ \mathrm{m/s}$.
+3. **De l'autre côté**, il s'arrête à 2,7 m : son énergie mécanique vaut $50 \times 9{,}8 \times 2{,}7 = 1\,323\ \mathrm{J}$.
+4. **L'énergie perdue** : $1\,470 - 1\,323 = 147\ \mathrm{J}$. C'est le travail des frottements.
+
+La masse disparaît du calcul de la vitesse : sans frottements, un skateur léger et un lourd arrivent en bas à la même vitesse.
+
+## Retour au problème
+
+<mark>L'énergie potentielle se transforme en énergie cinétique, puis l'inverse.</mark> Ce qui se perd à chaque aller-retour part en chaleur à cause des frottements des roues et de l'air : l'énergie mécanique diminue, et il remonte un peu moins haut.
+
 ## Les pièges
 
 - La vitesse est **au carré** dans $E_c$ et doit être en $\mathrm{m \cdot s^{-1}}$.

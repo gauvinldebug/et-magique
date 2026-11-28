@@ -96,6 +96,21 @@ $$
 
 Il est perpendiculaire aux plaques et dirigé de la plaque **positive** vers la plaque **négative**. Les lignes de champ sont des droites parallèles.
 
+## Exemple guidé
+
+Calcule le champ de gravitation de la Terre à l'altitude de la Station spatiale internationale, 400 km. Données : $G = 6{,}67 \times 10^{-11}\ \mathrm{N \cdot m^2 \cdot kg^{-2}}$, $M_T = 5{,}97 \times 10^{24}\ \mathrm{kg}$, $R_T = 6\,370\ \mathrm{km}$.
+
+1. **La distance au centre de la Terre** : $d = R_T + h = 6\,370 + 400 = 6\,770\ \mathrm{km} = 6{,}77 \times 10^6\ \mathrm{m}$.
+2. **La formule** : $\mathcal{G} = \dfrac{GM_T}{d^2}$.
+3. **Le calcul** : $\mathcal{G} = \dfrac{6{,}67 \times 10^{-11} \times 5{,}97 \times 10^{24}}{(6{,}77 \times 10^6)^2} \approx 8{,}7\ \mathrm{N/kg}$.
+4. **La comparaison** : au sol, la même formule donne $9{,}8\ \mathrm{N/kg}$.
+
+<mark>À bord de la Station, la gravité vaut encore 89 % de celle du sol.</mark> Les astronautes flottent parce qu'ils tombent en même temps que la Station, pas parce qu'il n'y a plus de pesanteur.
+
+## Retour au problème
+
+La Terre modifie l'espace autour d'elle : elle crée un **champ de gravitation**. La Lune, plongée dans ce champ, subit une force sans contact. Le ballon frotté crée de même un champ électrique qui agit sur les cheveux.
+
 ## Les pièges
 
 - $d^2$ au dénominateur : distance doublée, force divisée par 4.

@@ -96,6 +96,21 @@ On mesure la force d'un son avec un sonomètre, en **décibels** (dB). L'échell
 
 À partir de **85 dB**, une exposition prolongée abîme l'oreille, de façon définitive. Les cellules de l'oreille interne ne repoussent pas.
 
+## Exemple guidé
+
+Pendant un orage, 6 secondes séparent l'éclair et le tonnerre. Puis on enregistre une note : 4 motifs complets du signal durent 10 ms. Calcule la distance de l'orage et la fréquence de la note.
+
+1. **La lumière** arrive presque instantanément : $3{,}0 \times 10^8\ \mathrm{m/s}$, elle met quelques microsecondes.
+2. **Le son** voyage à environ $340\ \mathrm{m/s}$ dans l'air : $d = v \times \Delta t = 340 \times 6 = 2\,040\ \mathrm{m}$. L'orage est à environ 2 km.
+3. **La période** : 4 motifs en 10 ms, donc $T = \dfrac{10}{4} = 2{,}5\ \mathrm{ms}$.
+4. **La fréquence** : $f = \dfrac{1}{T} = \dfrac{1}{2{,}5 \times 10^{-3}} = 400\ \mathrm{Hz}$.
+
+On mesure la période sur plusieurs motifs plutôt qu'un seul : l'erreur de lecture est divisée d'autant.
+
+## Retour au problème
+
+Le tonnerre arrive après l'éclair parce que <mark>le son est presque un million de fois plus lent que la lumière</mark>. Le violon et la flûte jouent la même fréquence, mais leurs signaux n'ont pas la même forme : c'est le timbre. Dans l'espace, il n'y a pas de milieu matériel pour transmettre la vibration, donc aucun son.
+
 ## Les pièges
 
 - **Hauteur** = fréquence, **intensité** = amplitude.

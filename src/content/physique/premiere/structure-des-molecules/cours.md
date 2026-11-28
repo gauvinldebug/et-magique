@@ -78,6 +78,19 @@ Les doublets d'électrons autour d'un atome central se repoussent : ils s'écart
 
 L'eau, coudée, est polaire : les deux $\delta^+$ des hydrogènes sont du même côté. Le dioxyde de carbone, linéaire, est apolaire : les deux tirs à la corde sont égaux et opposés. On verra au [chapitre suivant](/physique/premiere/cohesion-et-dissolution/cours/) pourquoi cette différence change tout pour dissoudre.
 
+## Exemple guidé
+
+Établis le schéma de Lewis de l'ammoniac $\mathrm{NH_3}$, puis prévois sa géométrie et sa polarité.
+
+1. **Les électrons de valence** : l'azote ($Z = 7$, $1s^2\,2s^2\,2p^3$) en a 5, chaque hydrogène en a 1. Total : 8 électrons, soit 4 doublets.
+2. **Le schéma** : l'azote forme 3 liaisons avec les hydrogènes et garde **1 doublet non liant**. Il est entouré de 8 électrons, comme le néon.
+3. **La géométrie** : 4 doublets autour de l'azote se repoussent. Le doublet non liant pousse les trois liaisons vers le bas : la molécule est **pyramidale**.
+4. **La polarité** : l'azote est plus électronégatif que l'hydrogène, chaque liaison est polarisée. Avec la forme pyramidale, les effets ne se compensent pas : <mark>l'ammoniac est une molécule polaire</mark>.
+
+## Retour au problème
+
+L'eau est **coudée** : ses deux liaisons polarisées s'additionnent, la molécule est polaire, elle attire les ions du sel et forme des liaisons hydrogène. Le dioxyde de carbone est **linéaire** : <mark>ses deux liaisons polarisées s'annulent exactement</mark>, la molécule est apolaire.
+
 ## Les pièges
 
 - Ne pas oublier les doublets **non liants** : ils déterminent la géométrie.

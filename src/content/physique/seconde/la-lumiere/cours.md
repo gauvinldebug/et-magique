@@ -80,6 +80,21 @@ La dispersion par un prisme vient de là : l'indice du verre dépend légèremen
 
 <div class="labo" data-labo="refraction"></div>
 
+## Exemple guidé
+
+Un rayon passe de l'air ($n_1 = 1{,}00$) à l'eau ($n_2 = 1{,}33$) avec un angle d'incidence de $40°$. Calcule l'angle de réfraction.
+
+1. **La loi de Snell-Descartes** : $n_1 \sin i_1 = n_2 \sin i_2$.
+2. **On isole** : $\sin i_2 = \dfrac{n_1 \sin i_1}{n_2} = \dfrac{1{,}00 \times \sin 40°}{1{,}33} \approx 0{,}483$.
+3. **On en déduit l'angle** : $i_2 = \arcsin(0{,}483) \approx 28{,}9°$.
+4. **On vérifie le sens** : l'eau est plus réfringente que l'air, le rayon se rapproche de la normale. $28{,}9° < 40°$, c'est cohérent.
+
+Les angles se mesurent toujours par rapport à la **normale**, la droite perpendiculaire à la surface, jamais par rapport à la surface elle-même.
+
+## Retour au problème
+
+Les rayons qui partent de la partie immergée de la paille sont déviés en sortant de l'eau. <mark>L'œil les prolonge en ligne droite</mark> et voit la paille plus haut qu'elle n'est : elle paraît cassée. Le prisme, lui, dévie chaque couleur d'un angle différent, et la couleur du métal chauffé renseigne sur sa température.
+
 ## Les pièges
 
 - Angles par rapport à la **normale**.

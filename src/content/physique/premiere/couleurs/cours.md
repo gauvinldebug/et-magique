@@ -80,6 +80,21 @@ Pour prévoir la couleur perçue :
 
 Exemple : une banane jaune diffuse le rouge et le vert. Éclairée en lumière rouge, elle paraît **rouge**. Éclairée en lumière bleue, elle paraît **noire**.
 
+## Exemple guidé
+
+Un ballon jaune est éclairé successivement en lumière blanche, rouge, puis bleue. Quelle couleur paraît-il avoir ?
+
+1. **Ce que fait un objet jaune** : il diffuse le rouge et le vert (rouge + vert = jaune en synthèse additive) et absorbe le bleu.
+2. **En lumière blanche** : il diffuse le rouge et le vert, il paraît jaune.
+3. **En lumière rouge** : il n'y a que du rouge à diffuser, il paraît rouge.
+4. **En lumière bleue** : il absorbe tout ce qu'il reçoit, <mark>il paraît noir</mark>.
+
+La méthode : lister les lumières reçues, retirer celles que l'objet absorbe, puis additionner celles qui restent.
+
+## Retour au problème
+
+Sur l'écran, rouge et vert sont des lumières qui **s'ajoutent** : on voit du jaune. Les pigments de peinture, eux, **retirent** chacun des couleurs à la lumière, et le mélange en retire presque toutes. <mark>Le t-shirt blanc diffuse toutes les couleurs qu'il reçoit</mark> : sous une lumière bleue, il n'a que du bleu à renvoyer.
+
 ## Les pièges
 
 - Rouge + vert = **jaune** pour des lumières, pas pour des peintures.

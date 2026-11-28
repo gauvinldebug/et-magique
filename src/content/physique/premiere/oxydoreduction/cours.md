@@ -84,6 +84,21 @@ $$
 
 Vérification finale : les éléments **et** les charges sont conservés ($-1 + 8 + 10 = 17$ à gauche, $2 + 15 = 17$ à droite).
 
+## Exemple guidé
+
+Les ions permanganate $\mathrm{MnO_4^-}$ (violets) réagissent avec les ions fer(II) $\mathrm{Fe^{2+}}$ en milieu acide. Écris l'équation de la réaction.
+
+1. **Couple $\mathrm{MnO_4^-/Mn^{2+}}$** : on équilibre Mn (déjà fait), puis O avec de l'eau, $\mathrm{MnO_4^-} = \mathrm{Mn^{2+}} + 4\,\mathrm{H_2O}$.
+2. **On équilibre H** avec $\mathrm{H^+}$, puis les charges avec des électrons : $\mathrm{MnO_4^-} + 8\,\mathrm{H^+} + 5\,e^- = \mathrm{Mn^{2+}} + 4\,\mathrm{H_2O}$.
+3. **Couple $\mathrm{Fe^{3+}/Fe^{2+}}$** : $\mathrm{Fe^{2+}} = \mathrm{Fe^{3+}} + e^-$. On multiplie par 5 pour échanger 5 électrons.
+4. **On additionne**, les électrons disparaissent : $\mathrm{MnO_4^-} + 8\,\mathrm{H^+} + 5\,\mathrm{Fe^{2+}} \rightarrow \mathrm{Mn^{2+}} + 4\,\mathrm{H_2O} + 5\,\mathrm{Fe^{3+}}$.
+
+On vérifie les charges : $-1 + 8 + 10 = 17$ à gauche, $2 + 15 = 17$ à droite.
+
+## Retour au problème
+
+Dans la rouille, la pile ou la Bétadine, <mark>un réducteur cède des électrons et un oxydant les capte</mark>. La vitamine C cède deux électrons au diiode de la Bétadine, qui devient des ions iodure incolores : la couleur disparaît.
+
 ## Les pièges
 
 - Le **réducteur** s'**oxyde**, l'**oxydant** se **réduit**.

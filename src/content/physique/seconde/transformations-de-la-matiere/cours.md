@@ -92,6 +92,20 @@ $$
 
 Pour un kilogramme de matière : fondre de la glace demande environ $3 \times 10^{5}\ \mathrm{J}$, brûler du méthane libère environ $5 \times 10^{7}\ \mathrm{J}$, la fission de l'uranium libère environ $8 \times 10^{13}\ \mathrm{J}$. <mark>Le nucléaire est un million de fois plus énergétique que le chimique.</mark>
 
+## Exemple guidé
+
+Écris et ajuste l'équation de chacune des trois transformations : fusion de la glace, combustion du méthane, fusion de deux noyaux d'hydrogène.
+
+1. **Physique** : $\mathrm{H_2O(s)} \rightarrow \mathrm{H_2O(\ell)}$. Les molécules restent les mêmes, seul l'état change.
+2. **Chimique** : $\mathrm{CH_4} + \mathrm{O_2} \rightarrow \mathrm{CO_2} + \mathrm{H_2O}$ n'est pas ajustée. Il y a 4 H à gauche : on met $2\,\mathrm{H_2O}$. Il y a alors 4 O à droite : on met $2\,\mathrm{O_2}$. On obtient $\mathrm{CH_4} + 2\,\mathrm{O_2} \rightarrow \mathrm{CO_2} + 2\,\mathrm{H_2O}$.
+3. **Nucléaire** : $^{2}_{1}\mathrm{H} + {}^{3}_{1}\mathrm{H} \rightarrow {}^{4}_{2}\mathrm{He} + {}^{1}_{0}\mathrm{n}$. On vérifie la conservation : $2 + 3 = 4 + 1$ pour $A$, et $1 + 1 = 2 + 0$ pour $Z$.
+
+En chimie, on conserve les **éléments**. En nucléaire, on conserve le **nombre de nucléons** et la **charge**, mais les éléments changent.
+
+## Retour au problème
+
+<mark>Le glaçon change d'état, la bûche change de molécules, le Soleil change de noyaux.</mark> Plus on descend profond dans la matière, plus l'énergie en jeu est grande : quelques kilojoules par mole pour fondre, des centaines pour brûler, des milliards pour fusionner.
+
 ## Les pièges
 
 - Fondre n'est pas dissoudre : le sucre se **dissout** dans le café, il ne fond pas.

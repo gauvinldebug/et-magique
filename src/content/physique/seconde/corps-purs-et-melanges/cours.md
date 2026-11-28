@@ -86,6 +86,21 @@ Pour trouver la concentration inconnue d'une solution colorée, on prépare une 
 
 On peut faire mieux avec une grandeur mesurable, comme la masse volumique : on trace la courbe d'étalonnage (masse volumique en fonction de la concentration), on mesure la grandeur pour la solution inconnue, et on lit sa concentration sur la courbe.
 
+## Exemple guidé
+
+On dispose de sérum physiologique à $9{,}0\ \mathrm{g/L}$ de chlorure de sodium. On veut préparer $250\ \mathrm{mL}$ d'une solution 5 fois moins concentrée.
+
+1. **La concentration visée** : $\dfrac{9{,}0}{5} = 1{,}8\ \mathrm{g/L}$. Le facteur de dilution vaut $F = 5$.
+2. **Le volume de solution mère** : $V_{\text{mère}} = \dfrac{V_{\text{fille}}}{F} = \dfrac{250}{5} = 50\ \mathrm{mL}$.
+3. **Le geste** : on prélève 50 mL avec une **pipette jaugée**, on les verse dans une **fiole jaugée** de 250 mL, on complète avec de l'eau distillée jusqu'au trait, puis on bouche et on agite.
+4. **On vérifie** que la masse de soluté n'a pas changé : $9{,}0 \times 0{,}050 = 0{,}45\ \mathrm{g}$ avant, et $1{,}8 \times 0{,}250 = 0{,}45\ \mathrm{g}$ après.
+
+Diluer ajoute du solvant, jamais du soluté : la masse dissoute reste la même, elle se répartit dans un plus grand volume.
+
+## Retour au problème
+
+« 9 g/L » signifie <mark>9 grammes de sel dissous dans un litre de solution</mark>. Pour le sirop, 1 volume dans 7 volumes d'eau donne 8 volumes en tout : il est dilué 8 fois. L'eau minérale, elle, est un mélange homogène dont l'étiquette donne la concentration de chaque ion.
+
 ## Les pièges
 
 - Dans $C_m = m/V$, $V$ est le volume de la **solution**, pas le volume d'eau ajouté.

@@ -87,6 +87,20 @@ Trois familles à connaître :
 | 17 | halogènes | 7 | fluor, chlore, brome |
 | 18 | gaz nobles | 8 (2 pour l'hélium) | hélium, néon, argon |
 
+## Exemple guidé
+
+Le noyau de carbone 12 s'écrit $^{12}_{\ 6}\mathrm{C}$. Donne sa composition, sa configuration électronique et sa place dans le tableau périodique.
+
+1. **Composition** : $Z = 6$ protons, $A - Z = 6$ neutrons, et 6 électrons, car l'atome est neutre.
+2. **Masse de l'atome** : les électrons sont négligeables, $m \approx 12 \times 1{,}67 \times 10^{-27} \approx 2{,}0 \times 10^{-26}\ \mathrm{kg}$.
+3. **Configuration** : on remplit $1s$, puis $2s$, puis $2p$. On obtient $1s^2\,2s^2\,2p^2$.
+4. **Électrons de valence** : la dernière couche (couche 2) en contient $2 + 2 = 4$.
+5. **Position** : couche 2, donc **2ᵉ période**. Quatre électrons de valence, donc **14ᵉ colonne**.
+
+## Retour au problème
+
+Le carbone a 4 électrons de valence : <mark>il peut former 4 liaisons</mark> et s'enchaîner avec lui-même presque sans limite. Ce sont ces chaînes qui donnent le diamant, le sucre et l'ADN. Avec une centaine d'éléments, les combinaisons sont innombrables, comme 26 lettres suffisent à écrire tous les livres.
+
 ## Les pièges
 
 - $N = A - Z$, pas $A$.

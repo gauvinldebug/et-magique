@@ -78,6 +78,22 @@ On l'affecte d'un signe moins quand l'image est renversée. Pour un objet placé
 
 L'image sur la rétine est **réelle et renversée**. C'est le cerveau qui la remet à l'endroit. Pour voir net de près comme de loin, le cristallin se bombe plus ou moins : c'est l'**accommodation**.
 
+## Exemple guidé
+
+Une lentille convergente a une distance focale de 5 cm. Un objet $AB$ de 2 cm est placé à 15 cm devant elle. Construis son image.
+
+1. **Le rayon qui passe par le centre optique** $O$ n'est pas dévié.
+2. **Le rayon parallèle à l'axe** issu de $B$ ressort en passant par le foyer image $F'$.
+3. **Le rayon qui passe par le foyer objet** $F$ ressort parallèle à l'axe.
+4. **L'image $B'$** est à l'intersection de ces rayons. On trouve $A'$ à 7,5 cm derrière la lentille, et une image $A'B'$ de 1 cm, **renversée**.
+5. **Le grandissement** : $\dfrac{A'B'}{AB} = \dfrac{1}{2}$, l'image est deux fois plus petite que l'objet.
+
+Deux rayons suffisent pour placer $B'$ : le troisième sert à vérifier la construction.
+
+## Retour au problème
+
+Les rayons du Soleil arrivent parallèles, <mark>la loupe les concentre tous au foyer</mark> : la chaleur s'y accumule. Placée devant une fenêtre lointaine, elle en forme une image réelle et renversée qu'on recueille sur un mur. Dans l'œil, le cristallin fait de même sur la rétine.
+
 ## Les pièges
 
 - F' est du côté de la **sortie** de la lumière.

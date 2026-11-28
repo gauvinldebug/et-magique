@@ -105,6 +105,21 @@ Un ion carboxylate à longue chaîne, comme $\mathrm{C_{17}H_{35}COO^-}$, a deux
 
 Une telle espèce est dite **amphiphile**. Dans l'eau, les queues se plantent dans la tache de graisse, les têtes restent tournées vers l'eau : la graisse est emprisonnée dans de petites sphères, les **micelles**, que l'eau de rinçage emporte.
 
+## Exemple guidé
+
+On dissout $2{,}22\ \mathrm{g}$ de chlorure de calcium $\mathrm{CaCl_2}$ dans de l'eau pour obtenir $100\ \mathrm{mL}$ de solution ($M = 111\ \mathrm{g/mol}$). Quelles sont les concentrations des ions ?
+
+1. **L'équation de dissolution** : $\mathrm{CaCl_2(s)} \rightarrow \mathrm{Ca^{2+}(aq)} + 2\,\mathrm{Cl^-(aq)}$.
+2. **La quantité de soluté** : $n = \dfrac{m}{M} = \dfrac{2{,}22}{111} = 0{,}0200\ \mathrm{mol}$.
+3. **La concentration apportée** : $c = \dfrac{0{,}0200}{0{,}100} = 0{,}200\ \mathrm{mol/L}$.
+4. **Les ions** : $[\mathrm{Ca^{2+}}] = 0{,}200\ \mathrm{mol/L}$, mais <mark>$[\mathrm{Cl^-}] = 0{,}400\ \mathrm{mol/L}$</mark>, car chaque unité libère deux ions chlorure.
+
+L'eau, molécule polaire, entoure chaque ion : c'est la solvatation. Elle les sépare et les empêche de se recombiner.
+
+## Retour au problème
+
+<mark>Plus la force de cohésion est grande, plus il faut chauffer pour la vaincre.</mark> Dans le sel, des ions de charges opposées s'attirent fortement : il fond à 801 °C. La glace est tenue par des liaisons hydrogène, plus faibles. La cire, par des interactions de Van der Waals, plus faibles encore.
+
 ## Les pièges
 
 - La fusion d'un solide moléculaire ne casse **aucune liaison covalente**.

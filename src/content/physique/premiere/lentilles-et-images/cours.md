@@ -93,6 +93,20 @@ Lire le résultat :
 
 La distance entre le cristallin et la rétine est **fixe**, environ 17 mm. Pour que l'image d'un objet se forme toujours sur la rétine, le cristallin change de courbure, donc de distance focale : c'est l'**accommodation**. Au repos, l'œil voit net à l'infini. Pour un objet proche, les muscles bombent le cristallin, sa distance focale diminue.
 
+## Exemple guidé
+
+L'objectif d'un appareil photo a une distance focale $f' = 50\ \mathrm{mm}$. On photographie une personne de 1,80 m placée à 2,0 m. Où se forme l'image, et quelle est sa taille ?
+
+1. **La relation de conjugaison** : $\dfrac{1}{\overline{OA'}} - \dfrac{1}{\overline{OA}} = \dfrac{1}{f'}$, avec $\overline{OA} = -2{,}0\ \mathrm{m}$ (l'objet est avant la lentille).
+2. **On isole** : $\dfrac{1}{\overline{OA'}} = \dfrac{1}{0{,}050} + \dfrac{1}{-2{,}0} = 20 - 0{,}5 = 19{,}5\ \mathrm{m^{-1}}$.
+3. **La position** : $\overline{OA'} \approx 0{,}0513\ \mathrm{m}$, soit 51,3 mm. Le capteur doit être un peu plus loin que le foyer.
+4. **Le grandissement** : $\gamma = \dfrac{\overline{OA'}}{\overline{OA}} = \dfrac{0{,}0513}{-2{,}0} \approx -0{,}026$.
+5. **La taille** : $1{,}80 \times 0{,}026 \approx 0{,}046\ \mathrm{m}$. L'image mesure 4,6 cm et elle est renversée, puisque $\gamma < 0$.
+
+## Retour au problème
+
+<mark>Quand l'objet est au-delà du foyer objet, l'image est réelle et renversée</mark> : c'est l'appareil photo et le vidéoprojecteur. Quand il est entre le foyer et la lentille, l'image est droite, agrandie, et on ne peut pas la recueillir sur un écran : c'est la loupe.
+
 ## Les pièges
 
 - Le **signe** de $\overline{OA}$ : négatif pour un objet avant la lentille.

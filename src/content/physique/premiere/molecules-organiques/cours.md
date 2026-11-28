@@ -100,6 +100,19 @@ $$
 
 où $n_{\text{max}}$ est la quantité de produit si le réactif limitant avait été entièrement consommé. Le rendement est toujours inférieur à 1 : il y a des pertes au filtrage, au transvasement, à la purification.
 
+## Exemple guidé
+
+Nomme les trois molécules $\mathrm{CH_3{-}CH_2{-}CH_2{-}OH}$, $\mathrm{CH_3{-}CO{-}CH_3}$ et $\mathrm{CH_3{-}CH_2{-}COOH}$, puis dis comment les distinguer en infrarouge.
+
+1. **La chaîne** : trois carbones dans les trois cas, donc le préfixe « prop ».
+2. **Les groupes** : un hydroxyle $\mathrm{{-}OH}$ en bout de chaîne donne le **propan-1-ol**. Un carbonyle au milieu de la chaîne donne la **propanone**. Un carboxyle $\mathrm{{-}COOH}$ donne l'**acide propanoïque**.
+3. **En infrarouge** : l'alcool montre une large bande $\mathrm{O{-}H}$ vers $3\,200$ à $3\,400\ \mathrm{cm^{-1}}$. La cétone montre une bande fine et intense $\mathrm{C{=}O}$ vers $1\,700\ \mathrm{cm^{-1}}$, sans bande $\mathrm{O{-}H}$.
+4. **L'acide** montre les deux : une bande $\mathrm{C{=}O}$ et une très large bande $\mathrm{O{-}H}$, entre $2\,500$ et $3\,200\ \mathrm{cm^{-1}}$.
+
+## Retour au problème
+
+<mark>Le préfixe donne la longueur de la chaîne, la terminaison donne le groupe.</mark> Éthanol (-ol, un alcool), éthanal (-al, un aldéhyde), acide éthanoïque (un acide carboxylique) : même squelette à deux carbones, groupes différents, donc propriétés différentes.
+
 ## Les pièges
 
 - Dans une formule topologique, **chaque sommet est un carbone**, même sans lettre.
