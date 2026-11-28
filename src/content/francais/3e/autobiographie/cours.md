@@ -14,48 +14,68 @@ pdf:
 suivant: ecrire-la-guerre
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Pourquoi écrire sa propre vie ? Et comment être sûr de bien se souvenir, quand on raconte ce qu'on a vécu à cinq ans ?
+Raconter sa propre vie, c'est simple en apparence. Mais dès qu'on écrit, des questions se posent : se souvient-on vraiment ? Peut-on tout dire ? Pourquoi écrire sur soi ? Ce chapitre explique ce qu'est l'autobiographie, ce qui la distingue des genres voisins, ce qu'on appelle le pacte autobiographique, et pourquoi des écrivains choisissent de se raconter.
 
 ## L'idée : l'album photo commenté
 
-Feuilleter un vieil album, c'est revoir l'enfant qu'on était, et le commenter avec le regard d'aujourd'hui : « Là, j'avais peur ; maintenant je comprends pourquoi. » Il y a deux « je » : celui de la photo et celui qui commente. L'autobiographie fonctionne avec ces deux voix.
-
-## L'autobiographie
+Une autobiographie est un **album photo commenté par l'adulte que l'enfant est devenu**. Les photos sont les souvenirs. Les commentaires sont ce que l'adulte en pense aujourd'hui. Il y a donc toujours deux « je » : celui qui a vécu et celui qui écrit.
 
 <div class="encadre">
 
-Une **autobiographie** est le récit qu'une personne réelle fait de sa propre vie. L'**auteur**, le **narrateur** et le **personnage** principal sont la même personne.
+**Autobiographie** : récit rétrospectif en prose qu'une personne réelle fait de sa propre existence, en mettant l'accent sur sa vie personnelle et la formation de sa personnalité.
+**Pacte autobiographique** : engagement de l'auteur à dire la vérité sur lui-même. L'auteur, le narrateur et le personnage principal ont le même nom. La notion a été définie par Philippe Lejeune en 1975.
+**Rétrospectif** : qui regarde vers le passé.
 
 </div>
 
-Par le **pacte autobiographique**, l'auteur promet au lecteur de dire la vérité, autant qu'il le peut.
+## Le « je » qui écrit et le « je » qui a vécu
 
-## Les deux « je »
+<div class="etape o">
 
-- Le **je narrant** : l'adulte qui écrit, au présent, avec du recul.
-- Le **je narré** : l'enfant ou le jeune qu'il était, au passé.
+- **Le je narrant** : l'adulte qui écrit. Il commente, il juge, il utilise souvent le **présent** : « Je comprends aujourd'hui que… ».
+- **Le je narré** : l'enfant ou le jeune qu'il était. Ses actions sont racontées au **passé** (passé simple, imparfait, passé composé).
 
-Les passages au présent montrent souvent le jugement de l'adulte sur ce qu'il a vécu.
+</div>
 
-## Pourquoi écrire sa vie ?
+Le passage de l'un à l'autre est ce qui fait la richesse du genre : l'auteur revit ses émotions d'enfant tout en les regardant avec le recul de l'adulte.
 
-Se comprendre, laisser une trace, se justifier, témoigner d'une époque, rendre hommage à quelqu'un.
+## Les genres voisins
 
-## Les limites de la mémoire
+- **Les mémoires** : l'auteur raconte surtout les événements historiques dont il a été témoin.
+- **Le journal intime** : écrit au jour le jour, sans recul.
+- **Le roman autobiographique** : inspiré de la vie de l'auteur, mais les noms changent et il n'y a pas d'engagement à dire vrai.
+- **L'autoportrait** : description de soi, sans récit chronologique.
 
-L'auteur reconnaît parfois qu'il oublie, qu'il réinvente, qu'il n'est pas sûr. Ces doutes rendent le récit plus honnête.
+## Pourquoi se raconter ?
 
-## Quelques œuvres
+- **Se comprendre** : chercher dans l'enfance l'origine de ce qu'on est.
+- **Se justifier** : répondre à des critiques.
+- **Témoigner** : transmettre une expérience (la guerre, la déportation, l'exil).
+- **Garder une trace** : sauver les souvenirs et les personnes disparues.
 
-- Rousseau, **Les Confessions** (XVIIIe) : « Je veux montrer à mes semblables un homme dans toute la vérité de la nature. »
-- Sartre, **Les Mots** (1964) : son enfance de lecteur.
-- Perec, **W ou le souvenir d'enfance** (1975) : une enfance marquée par la guerre et l'absence.
-- Annie Ernaux, **La Place** (1983) : la vie de son père.
+## Les limites
+
+La mémoire est **sélective** : on oublie, on reconstruit, on embellit sans le vouloir. Beaucoup d'autobiographes l'avouent eux-mêmes. Georges Perec, dans *W ou le Souvenir d'enfance* (1975), écrit qu'il n'a « pas de souvenirs d'enfance », et reconstitue son passé à partir de photos et de traces.
+
+## Document : l'ouverture des Confessions
+
+> « Je forme une entreprise qui n'eut jamais d'exemple et dont l'exécution n'aura point d'imitateur. Je veux montrer à mes semblables un homme dans toute la vérité de la nature ; et cet homme, ce sera moi. »
+> <cite>Jean-Jacques Rousseau, Les Confessions (écrites vers 1765-1770)</cite>
+
+**Ce que montre ce document** : Rousseau annonce un projet qu'il croit unique (« n'eut jamais d'exemple »). Il s'engage à dire la vérité (« toute la vérité de la nature ») : c'est un pacte autobiographique avant l'heure. La phrase finale, courte, met en valeur « moi ». Rousseau veut se montrer tel qu'il est, avec ses fautes. Il racontera par exemple qu'enfant, il a accusé une servante d'un vol qu'il avait commis.
+
+## Exemple guidé
+
+Question : repère les deux « je » dans cette phrase : « J'avais huit ans et je croyais que la mer finissait à l'horizon ; je souris encore de cette naïveté. »
+
+1. « J'avais », « je croyais » : imparfait, c'est l'enfant, le je narré.
+2. « Je souris encore » : présent, c'est l'adulte qui commente, le je narrant.
+3. « Naïveté » est un jugement de l'adulte sur l'enfant.
 
 ## Les pièges
 
-- 1re personne ne suffit pas : il faut identité auteur, narrateur, personnage.
-- Le présent de l'adulte et le passé de l'enfant cohabitent.
-- Autobiographie et biographie (vie d'un autre) sont différentes.
+- Un récit à la première personne n'est pas forcément une autobiographie : il faut que l'auteur et le narrateur soient la même personne réelle.
+- Le pacte promet la sincérité, pas l'exactitude parfaite.
+- Les mémoires parlent surtout de l'histoire ; l'autobiographie parle surtout de soi.
