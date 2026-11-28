@@ -14,43 +14,54 @@ pdf:
 suivant: rome-de-la-republique-a-l-empire
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Il n'y a jamais eu de « pays » grec dans l'Antiquité. Pourtant les Grecs se sentaient un même peuple. Qu'est-ce qui les rassemblait ?
+Il y a environ 2 800 ans, les Grecs vivent dans des dizaines de petites cités indépendantes, souvent rivales. Pourtant, ils ont le sentiment de former un seul peuple. Ce chapitre explique ce qui les sépare, ce qui les unit (la langue, les dieux, les Jeux olympiques), et comment la cité d'Athènes invente la démocratie.
 
-## L'idée : des voisins qui se ressemblent
+## L'idée : des voisins qui se disputent mais qui partagent tout
 
-Imagine des immeubles voisins. Chacun a son règlement, son syndic, ses fêtes. Mais tous parlent la même langue, prient les mêmes dieux et se retrouvent pour de grandes fêtes communes. Les **cités grecques** fonctionnaient ainsi.
-
-## Les cités grecques
+Les cités grecques sont comme des **voisins** d'un même quartier. Ils se disputent souvent, et parfois se font la guerre. Mais ils parlent la même langue, croient aux mêmes dieux et se retrouvent pour de **grandes fêtes communes**.
 
 <div class="encadre">
 
-- Une **cité** (polis) = une ville et ses campagnes, indépendante, avec ses lois.
-- Exemples : **Athènes**, **Sparte**, Corinthe.
-- Dès le VIIIe siècle av. J.-C., les Grecs fondent des **colonies** autour de la Méditerranée (Marseille, Massalia, vers -600).
+**Cité** : petit État indépendant formé d'une ville et des campagnes qui l'entourent (Athènes, Sparte, Corinthe…).
+**Colonie** : nouvelle cité fondée par des Grecs loin de chez eux.
+**Polythéisme** : croyance en plusieurs dieux.
+**Citoyen** : membre de la cité qui a le droit de participer à la vie politique.
 
 </div>
+
+## Un monde de cités
+
+- La Grèce est un pays de montagnes et d'îles. Il est difficile de circuler à l'intérieur des terres : chaque vallée forme une cité.
+- À partir du **VIIIe siècle av. J.-C.**, les Grecs fondent des **colonies** tout autour de la Méditerranée et de la mer Noire. **Marseille** (*Massalia*) est fondée vers **600 av. J.-C.** par des Grecs venus de Phocée, en Asie Mineure.
 
 ## Ce qui unit les Grecs
 
-- Une même **langue** et un même alphabet.
-- Les mêmes **dieux** : Zeus, Athéna, Apollon… qui vivent sur l'Olympe et ressemblent aux humains.
-- Les mêmes **récits** : l'**Iliade** et l'**Odyssée** d'**Homère** (VIIIe siècle av. J.-C.).
-- Les grands **sanctuaires** et les **Jeux olympiques** (à partir de -776), en l'honneur de Zeus.
-
-## Athènes et la démocratie
-
 <div class="etape o">
 
-Au Ve siècle av. J.-C., Athènes devient une **démocratie** (« pouvoir du peuple »). Les citoyens votent les lois à l'**Ecclésia** (l'assemblée), sur la colline de la Pnyx. Beaucoup de magistrats sont tirés au sort.
+- **La langue grecque**. Ceux qui ne la parlent pas sont appelés « **barbares** ».
+- **Les dieux** : les Grecs croient en de nombreux dieux qui vivent, selon eux, sur le mont **Olympe**. **Zeus** est le roi des dieux, **Athéna** la déesse de la sagesse, **Poséidon** le dieu de la mer.
+- **Les récits** : les poèmes d'**Homère**, l'***Iliade*** (la guerre de Troie) et l'***Odyssée*** (le voyage d'Ulysse), sont connus de tous les Grecs.
+- **Les sanctuaires communs** : à **Delphes**, on consulte l'oracle d'Apollon ; à **Olympie**, on honore Zeus.
+- **Les Jeux olympiques** : depuis **776 av. J.-C.**, selon la tradition, tous les quatre ans, les athlètes de toutes les cités viennent concourir à Olympie. Pendant les Jeux, une trêve suspend les guerres.
 
 </div>
 
-Mais seuls les **citoyens** votent : hommes, libres, nés de parents athéniens, majeurs. Les femmes, les **esclaves** et les **métèques** (étrangers) sont exclus.
+## Athènes et la démocratie
+
+Au **Ve siècle av. J.-C.**, Athènes est la cité la plus puissante. Elle invente la **démocratie** (« le pouvoir du peuple »).
+
+- Les citoyens se réunissent à l'**Ecclésia**, l'assemblée, sur la colline de la **Pnyx**. Ils votent les lois, décident de la guerre et de la paix.
+- Les citoyens sont les **hommes** de plus de 18 ans, nés d'un père et d'une mère athéniens. Les **femmes**, les **esclaves** et les **métèques** (étrangers) ne sont pas citoyens. Sur environ 300 000 habitants, il y a seulement 40 000 citoyens environ.
+- **Périclès** dirige Athènes pendant une trentaine d'années.
+
+**Document : le Parthénon, sur l'Acropole d'Athènes, construit entre 447 et 432 av. J.-C.** Ce grand temple de marbre blanc est entouré de 46 colonnes. Il se dresse au sommet de l'Acropole, une colline qui domine la ville. À l'intérieur se trouvait une statue géante d'Athéna, recouverte d'or et d'ivoire.
+
+**Ce que montre ce document** : le Parthénon est dédié à **Athéna**, protectrice de la cité, qui a donné son nom à Athènes. Construit sous Périclès, il montre la richesse et la fierté de la cité.
 
 ## Les pièges
 
-- Pas d'État grec unique : des cités indépendantes.
-- Démocratie athénienne : une minorité de la population vote.
-- Les Jeux olympiques antiques sont une fête religieuse.
+- La Grèce antique n'est pas un seul pays uni : c'est un ensemble de cités indépendantes.
+- La démocratie athénienne exclut la majorité des habitants (femmes, esclaves, étrangers).
+- Les Jeux olympiques antiques sont une fête **religieuse**, en l'honneur de Zeus.

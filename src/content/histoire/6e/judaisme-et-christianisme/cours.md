@@ -14,43 +14,57 @@ pdf:
 suivant: habiter-une-metropole
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Le judaïsme et le christianisme sont nés au Proche-Orient. Comment ces croyances, d'abord minoritaires, sont-elles devenues si importantes dans l'histoire du monde ?
+Le judaïsme et le christianisme sont deux religions nées au Proche-Orient, dans une petite région au bord de la Méditerranée. Elles croient toutes les deux en un seul Dieu. Ce chapitre explique comment est né le judaïsme, qui était Jésus, et comment le christianisme se diffuse dans l'Empire romain jusqu'à en devenir la religion officielle.
 
-## L'idée : la bibliothèque qu'on complète
+## L'idée : un seul Dieu, quand tous les autres en ont plusieurs
 
-Imagine une bibliothèque commencée par des auteurs anciens, puis complétée par d'autres qui ajoutent leurs livres sans retirer les premiers. La **Bible hébraïque** est le premier rayon ; les chrétiens y ajoutent le **Nouveau Testament**.
-
-## Le judaïsme
+Autour de la Méditerranée, presque tous les peuples croient en **plusieurs dieux** : les Égyptiens, les Grecs, les Romains. Les Hébreux, eux, croient en **un seul Dieu**. C'est une idée nouvelle, qui va marquer toute l'histoire.
 
 <div class="encadre">
 
-- Les **Hébreux** vivent au Proche-Orient (royaumes d'Israël et de Juda, Ier millénaire av. J.-C.).
-- Ils croient en un **dieu unique** : c'est le **monothéisme**.
-- Leurs textes sont réunis dans la **Bible hébraïque**, dont la Torah. Récits importants : Abraham, Moïse, l'Exode.
-- Après la destruction du Temple de Jérusalem par les Romains (**70**), les juifs se dispersent : la **diaspora**.
+**Monothéisme** : croyance en un seul Dieu.
+**Hébreux** : peuple du Proche-Orient qui croit en un seul Dieu. On les appellera plus tard les **juifs**.
+**Bible hébraïque** : livre sacré des juifs, écrit au fil des siècles.
+**Chrétiens** : ceux qui croient que Jésus est le fils de Dieu et le Messie.
 
 </div>
 
-## Le christianisme
+## Le judaïsme
 
-- **Jésus**, un juif de Palestine, prêche au Ier siècle. Il est crucifié vers **30** sous l'autorité romaine. Ses disciples affirment qu'il est ressuscité et qu'il est le **Christ** (le Messie).
-- **Paul** diffuse le christianisme dans l'Empire, au-delà des juifs.
-- Les textes chrétiens forment le **Nouveau Testament** (Évangiles).
+- Les Hébreux vivent dans la région de la **Palestine** actuelle. Leurs récits racontent qu'**Abraham** a fait une alliance avec Dieu, et que **Moïse** a reçu de lui les **Dix Commandements**.
+- Leurs rois, comme **David** et **Salomon**, règnent depuis **Jérusalem**, où Salomon aurait construit le **Temple**.
+- En **587 av. J.-C.**, le roi de Babylone détruit le Temple et emmène une partie des Hébreux en exil. C'est à cette époque que beaucoup de textes de la Bible sont écrits ou rassemblés.
 
-## Du christianisme persécuté à la religion officielle
+> « Tu n'auras pas d'autres dieux devant moi. »
+> <cite>Bible hébraïque, livre de l'Exode, chapitre 20, premier des Dix Commandements</cite>
+
+**Ce que montre ce document** : le premier commandement affirme qu'il n'y a qu'un seul Dieu. C'est le cœur du **monothéisme**.
+
+- En **70 après J.-C.**, les Romains détruisent à nouveau le Temple de Jérusalem. Les juifs se dispersent autour de la Méditerranée : c'est la **diaspora**. Ils prient désormais dans des **synagogues**.
+
+## Jésus et la naissance du christianisme
 
 <div class="etape o">
 
-- Les chrétiens refusent le culte de l'empereur : ils sont parfois **persécutés**.
-- **313** : l'empereur **Constantin** autorise le christianisme (édit de Milan).
-- **392** : **Théodose** en fait la seule religion autorisée de l'Empire.
+- **Jésus** est un juif qui vit en Palestine, alors province de l'Empire romain, au début du Ier siècle. On sait peu de choses sur lui par des sources extérieures aux textes chrétiens.
+- Il prêche l'amour du prochain et le pardon. Ses disciples pensent qu'il est le **Messie**, l'envoyé de Dieu annoncé dans la Bible hébraïque.
+- Vers **30**, il est condamné et **crucifié** à Jérusalem par le gouverneur romain Ponce Pilate.
+- Ses disciples affirment qu'il est **ressuscité**. Ils commencent à répandre son message.
+- Son histoire est racontée dans les **Évangiles**, qui forment avec d'autres textes le **Nouveau Testament**.
 
 </div>
 
+## Le christianisme dans l'Empire romain
+
+- **Paul de Tarse** voyage autour de la Méditerranée et fonde des communautés chrétiennes.
+- Les chrétiens refusent de rendre un culte à l'empereur. Ils sont parfois **persécutés** : certains sont livrés aux bêtes dans les amphithéâtres.
+- En **313**, l'empereur **Constantin** autorise le christianisme (édit de Milan).
+- En **392**, l'empereur **Théodose** en fait la **religion officielle** de l'Empire et interdit les cultes païens.
+
 ## Les pièges
 
-- Un récit religieux n'est pas une source historique comme une autre : on le croise avec l'archéologie.
-- Constantin autorise, Théodose impose.
-- Jésus est juif : le christianisme naît dans le judaïsme.
+- Jésus était **juif** : le christianisme est né à l'intérieur du judaïsme avant de s'en séparer.
+- Le judaïsme et le christianisme sont deux religions différentes, mais toutes les deux **monothéistes**.
+- Les chrétiens n'ont pas toujours été persécutés : les persécutions ont eu lieu à certains moments seulement.

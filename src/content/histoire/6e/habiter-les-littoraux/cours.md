@@ -14,45 +14,55 @@ pdf:
 suivant: le-monde-habite
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Une grande partie de l'humanité vit à moins de 100 km d'une côte. Pourquoi les littoraux attirent-ils autant, et quels problèmes cela pose-t-il ?
+Les littoraux, c'est-à-dire les bords de mer, attirent beaucoup d'habitants et d'activités. Environ 40 % de l'humanité vit à moins de 100 km d'une côte. On y trouve des ports, des usines, des plages et des stations touristiques. Ce chapitre explique pourquoi les littoraux attirent autant, comment on y vit et quels risques les menacent.
 
-## L'idée : la plage où chacun veut sa place
+## L'idée : une vitrine sur la mer
 
-Sur une plage en plein été, tout le monde veut sa serviette au bord de l'eau : vacanciers, pêcheurs, vendeurs, sauveteurs. La place manque et il faut partager. Les littoraux du monde vivent la même chose à grande échelle.
-
-## Un espace attractif
+Le littoral est la **vitrine** d'un pays sur le monde : c'est par la mer qu'arrivent et partent les marchandises, et c'est vers la mer que viennent les touristes. Comme tout le monde veut être dans la vitrine, la place manque et les usages se disputent l'espace.
 
 <div class="encadre">
 
-Le **littoral** est la zone de contact entre la terre et la mer. Il attire :
-
-- les **ports** et le commerce maritime (90 % des marchandises voyagent par mer) ;
-- l'**industrie** (raffineries, aciéries près des ports) ;
-- le **tourisme** (plages, soleil) ;
-- les habitants (climat, paysages).
+**Littoral** : zone de contact entre la terre et la mer.
+**Littoralisation** : concentration des habitants et des activités sur les littoraux.
+**Port** : lieu aménagé pour accueillir les navires et décharger les marchandises.
+**Station balnéaire** : ville aménagée pour le tourisme au bord de la mer.
 
 </div>
 
-## Deux types de littoraux
-
-- **Littoral industrialo-portuaire** : ports immenses, conteneurs, usines. Exemple : **Rotterdam** (Pays-Bas), premier port d'Europe.
-- **Littoral touristique** : hôtels, marinas, résidences. Exemples : la **Côte d'Azur**, Cancún au Mexique.
-
-## Les problèmes et les solutions
+## Des littoraux qui attirent
 
 <div class="etape o">
 
-- **Concurrence** pour l'espace entre activités.
-- **Pollutions** et **bétonisation** des côtes.
-- **Risques** : érosion, tempêtes, montée du niveau de la mer.
-- **Solutions** : protéger des espaces naturels (en France, le **Conservatoire du littoral**, la **loi Littoral** de 1986), digues, aménagements raisonnés.
+- **Le commerce** : environ 80 % des marchandises du monde voyagent par bateau. Les grands ports, comme **Shanghai** (Chine) ou **Rotterdam** (Pays-Bas), sont parmi les plus actifs du monde.
+- **L'industrie** : des usines s'installent près des ports pour recevoir directement les matières premières (pétrole, minerais).
+- **Le tourisme** : les plages et le soleil attirent des millions de vacanciers.
+- **Les villes** : beaucoup de grandes villes du monde sont sur la côte (New York, Tokyo, Rio de Janeiro, Marseille).
 
 </div>
 
+## Les littoraux touristiques
+
+En France, dans les années 1960, l'État décide d'aménager le littoral du **Languedoc**, presque vide et infesté de moustiques, pour éviter que les Français partent tous en Espagne.
+
+**Document : La Grande-Motte (Hérault), station construite à partir des années 1960.** Sur une photographie aérienne, on voit de grands immeubles blancs en forme de pyramides, un port de plaisance rempli de bateaux, et une longue plage couverte de parasols.
+
+**Ce que montre ce document** : La Grande-Motte a été créée de toutes pièces sur une côte de marais. L'architecte **Jean Balladur** a imaginé ces pyramides. La ville compte environ 9 000 habitants l'hiver, mais elle peut accueillir plus de 100 000 personnes en été. C'est l'exemple d'un littoral transformé par le tourisme.
+
+## Les problèmes des littoraux
+
+- **Le manque de place** : ports, usines, immeubles, routes et plages se disputent les mêmes espaces. Les prix des logements montent.
+- **La pollution** : rejets des usines, plastiques, marées noires. En 1999, le pétrolier **Erika** a fait naufrage au large de la Bretagne et a souillé des centaines de kilomètres de côtes.
+- **L'érosion** : la mer grignote certaines côtes. En Gironde, l'immeuble **Le Signal**, à Soulac-sur-Mer, a dû être évacué en 2014 car la dune avait reculé jusqu'à ses fondations. Il a été démoli en 2023.
+- **La montée du niveau de la mer**, due au réchauffement climatique, menace les côtes basses.
+
+## Protéger les littoraux
+
+En France, la **loi Littoral** (1986) limite les constructions au bord de la mer. Le **Conservatoire du littoral** achète des terrains pour les protéger : il en possède aujourd'hui plus de 200 000 hectares. On construit aussi des digues, ou au contraire on laisse la mer reprendre certaines zones.
+
 ## Les pièges
 
-- Un littoral peut être industriel, touristique ou naturel.
-- La montée des eaux menace d'abord les littoraux bas.
-- Protéger ne veut pas dire interdire toute activité.
+- Tous les littoraux ne sont pas peuplés : certaines côtes, comme celles du Groenland ou du désert de Namibie, sont presque vides.
+- Un port n'est pas seulement un lieu pour les bateaux de plaisance : les grands ports sont d'abord des lieux de commerce et d'industrie.
+- Le tourisme apporte des emplois, mais aussi de la pollution et des logements vides une partie de l'année.

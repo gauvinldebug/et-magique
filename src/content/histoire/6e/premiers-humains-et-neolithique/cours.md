@@ -14,43 +14,60 @@ pdf:
 suivant: premiers-etats-et-ecritures
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Il n'existe aucun écrit sur les premiers humains. Comment sait-on où ils vivaient, ce qu'ils mangeaient, comment ils sont devenus agriculteurs ?
+Les humains n'ont pas toujours vécu dans des maisons, en cultivant des champs. Pendant des centaines de milliers d'années, ils ont vécu de la chasse et de la cueillette, en se déplaçant sans cesse. Puis, il y a environ 12 000 ans, certains ont commencé à cultiver et à élever des animaux. Ce chapitre raconte l'histoire des premiers humains et ce grand changement qu'on appelle la révolution néolithique.
 
-## L'idée : l'album de famille sans légende
+## L'idée : passer de la cueillette au jardin
 
-Imagine un album de famille très ancien, sans aucune légende. Pour reconstituer l'histoire, tu observes les objets sur les photos, les lieux, les vêtements. Les préhistoriens font pareil avec les **fossiles**, les **outils**, les **foyers** et les **peintures** retrouvés lors de fouilles.
-
-## L'origine de l'humanité
+Imagine que, pour manger, tu doives chaque jour **chercher** des fruits et chasser des animaux, et partir ailleurs quand il n'y en a plus. C'est la vie des premiers humains. Un jour, ils comprennent qu'ils peuvent **planter des graines** et garder des animaux près d'eux : ils créent un **jardin**. Ils n'ont plus besoin de partir.
 
 <div class="encadre">
 
-- Les plus anciens fossiles du genre humain (**Homo**) sont trouvés en **Afrique**, il y a environ 2,8 millions d'années.
-- **Homo sapiens**, notre espèce, apparaît en Afrique il y a environ 300 000 ans.
-- Il se répand ensuite sur tous les continents : Asie, Europe (vers -45 000), Australie, puis Amérique.
-- D'autres espèces humaines ont existé en même temps, comme **Néandertal** en Europe.
+**Préhistoire** : période qui va de l'apparition des premiers humains à l'invention de l'écriture.
+**Paléolithique** : « âge de la pierre ancienne », la plus longue période de la Préhistoire. Les humains sont chasseurs-cueilleurs.
+**Néolithique** : « âge de la pierre nouvelle », période où les humains commencent à cultiver et à élever.
+**Nomade** : qui se déplace sans cesse. Le contraire est **sédentaire** (qui reste au même endroit).
 
 </div>
 
-## Le Paléolithique : des chasseurs-cueilleurs
+## Les premiers humains
 
-- Les humains sont **nomades** : ils suivent le gibier et les saisons.
-- Ils taillent la pierre, maîtrisent le **feu** (il y a environ 400 000 ans).
-- Ils peignent dans les grottes : **Lascaux** (vers -18 000), **Chauvet** (vers -36 000).
+- Les plus anciens fossiles du genre humain ont été trouvés en **Afrique de l'Est** ; ils ont plus de 2 millions d'années. Avant eux, il y a eu des espèces proches, comme **Lucy**, une australopithèque qui vivait en Éthiopie il y a environ 3,2 millions d'années.
+- Plusieurs espèces humaines ont existé, comme l'**homme de Néandertal** en Europe. Notre espèce, ***Homo sapiens***, apparaît en Afrique il y a environ 300 000 ans, puis se répand sur toute la Terre.
+- Les humains apprennent à **tailler la pierre** pour fabriquer des outils, et à **maîtriser le feu**, il y a environ 400 000 ans. Le feu sert à se chauffer, à cuire la viande et à se protéger des animaux.
 
-## Le Néolithique : la grande transformation
+## La vie au Paléolithique
+
+Les humains vivent en petits groupes. Ils chassent (mammouths, rennes, chevaux), pêchent et cueillent des plantes. Ils se déplacent en suivant les animaux et les saisons, et s'abritent dans des tentes en peaux ou à l'entrée des grottes.
+
+**Document : les peintures de la grotte de Lascaux (Dordogne), vers 18 000 ans avant notre époque.** Sur les parois de la grotte, des chevaux, des taureaux et des cerfs sont peints en rouge, noir et jaune. Certains animaux mesurent plus de 5 mètres de long.
+
+**Ce que montre ce document** : les humains du Paléolithique sont de vrais artistes. Ils fabriquent des couleurs avec de la terre et du charbon, et peignent à la lumière de lampes à graisse. On ne sait pas exactement pourquoi ils peignaient : peut-être pour des raisons religieuses ou magiques.
+
+## La révolution néolithique
 
 <div class="etape o">
 
-Vers **-10 000**, au **Proche-Orient** (le Croissant fertile), puis ailleurs dans le monde, les humains commencent à **cultiver** des plantes et à **élever** des animaux. Ils deviennent **sédentaires** et construisent des **villages**. On parle de **révolution néolithique**.
+- Il y a environ **12 000 ans**, au **Proche-Orient**, dans une région appelée le « Croissant fertile » (Irak, Syrie, Turquie actuels), des humains commencent à **cultiver** le blé et l'orge.
+- Ils **domestiquent** des animaux : chèvres, moutons, porcs, bœufs. Le chien avait déjà été domestiqué avant.
+- Ils deviennent **sédentaires** et construisent les premiers **villages**.
+- Ils inventent la **poterie** pour conserver les graines, polissent la pierre pour faire des haches, et tissent.
+- L'agriculture arrive en Europe et en France il y a environ 7 000 ans.
 
 </div>
 
-Conséquences : plus de nourriture, la population augmente, apparaissent la poterie, le tissage, les premiers échanges et les premières inégalités.
+L'agriculture apparaît aussi, à d'autres moments, ailleurs dans le monde : en Chine (le riz), en Amérique (le maïs), en Afrique.
+
+## Ce que change le Néolithique
+
+- La nourriture est plus abondante, la **population augmente**.
+- On peut faire des **réserves**, ce qui crée des différences entre ceux qui possèdent beaucoup et ceux qui ont peu.
+- Les villages se protègent, et des **conflits** apparaissent pour les terres.
+- Les humains construisent des monuments en grosses pierres, les **mégalithes**, comme les alignements de **Carnac** en Bretagne.
 
 ## Les pièges
 
-- L'humain ne descend pas du chimpanzé : ils ont des ancêtres communs.
-- Le Néolithique n'apparaît pas partout en même temps.
-- Paléolithique = pierre taillée, nomades ; Néolithique = agriculture, villages.
+- Les humains n'ont jamais vécu en même temps que les dinosaures : ceux-ci ont disparu il y a 66 millions d'années.
+- La révolution néolithique n'a pas eu lieu en un jour : elle s'est étalée sur des milliers d'années.
+- Le Néolithique n'est pas la fin de la pierre : on continue d'utiliser des outils en pierre, mais **polie**.

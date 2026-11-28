@@ -14,45 +14,55 @@ pdf:
 suivant: monde-grec
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Une ville de milliers d'habitants doit nourrir tout le monde, stocker les récoltes, lever des impôts, organiser des travaux. Comment s'y retrouver sans rien noter ?
+Il y a environ 5 000 ans, en Mésopotamie et en Égypte, les humains inventent l'écriture. Au même moment apparaissent les premières villes, les premiers rois et les premiers États. Ce chapitre explique comment et pourquoi ces grandes inventions sont nées, et à quoi servait l'écriture.
 
-## L'idée : le grand magasin qui tient ses comptes
+## L'idée : une mémoire qui ne s'efface pas
 
-Un petit commerçant retient tout dans sa tête. Un grand magasin, lui, a besoin de registres, de comptables et d'un chef. Les premières villes ont vécu la même chose : quand tout devient trop grand, on invente l'écriture et l'administration.
-
-## Les premières villes et les premiers États
+Imagine que tu doives retenir combien de sacs de blé chaque paysan a donnés au roi, sur des milliers de paysans. Impossible ! L'écriture est une **mémoire qui ne s'efface pas** : on note, et on peut relire plus tard. C'est pour cela qu'elle est si utile aux rois.
 
 <div class="encadre">
 
-- Vers **-3500**, en **Mésopotamie** (entre le Tigre et l'Euphrate, l'Irak actuel), naissent des **cités-États** comme Uruk.
-- Vers **-3100**, l'**Égypte** est unifiée sous l'autorité d'un **pharaon**, le long du **Nil**.
-- Un **État** : un territoire, un chef (roi, pharaon), des lois, des impôts, une armée, une administration.
+**Histoire** : période qui commence avec l'invention de l'écriture, vers 3300 avant Jésus-Christ.
+**État** : territoire organisé, dirigé par un pouvoir (un roi) qui fait les lois, lève des impôts et commande une armée.
+**Cité-État** : ville qui forme à elle seule un État, avec ses campagnes autour.
+**Scribe** : personne dont le métier est d'écrire.
 
 </div>
 
-## L'invention de l'écriture
+## La Mésopotamie
 
-- Vers **-3300** en Mésopotamie : l'écriture **cunéiforme**, des signes en forme de clous gravés sur des tablettes d'argile.
-- En Égypte, à la même période : les **hiéroglyphes**.
-- Les **scribes** savent lire et écrire : ils comptent les récoltes, notent les impôts, les lois et les prières.
-- L'écriture marque, pour les historiens, la fin de la préhistoire et le début de l'**histoire**.
+La **Mésopotamie** (« pays entre les fleuves ») se trouve entre le **Tigre** et l'**Euphrate**, dans l'Irak actuel. Grâce à l'eau des fleuves, les paysans irriguent leurs champs et produisent beaucoup.
 
-## Le pouvoir et les dieux
+- Vers **3500 av. J.-C.**, de grandes villes apparaissent, comme **Uruk**, qui compte peut-être 40 000 habitants.
+- Chaque ville est une **cité-État** dirigée par un roi, qui se dit choisi par les dieux. Au centre de la ville se dresse un grand temple en forme de tour à étages, la **ziggourat**.
+- Vers **3300 av. J.-C.**, les scribes inventent l'écriture **cunéiforme** (« en forme de clous ») : ils gravent des signes sur des tablettes d'argile avec un roseau taillé.
+
+## À quoi sert l'écriture ?
 
 <div class="etape o">
 
-Le roi ou le pharaon se dit choisi par les dieux, voire dieu lui-même. Il fait construire temples, palais, pyramides. Le **code de Hammurabi** (vers -1750, Babylone) est l'un des premiers recueils de lois écrits.
+- **Compter** : noter les récoltes, les impôts, les troupeaux.
+- **Faire connaître les lois** à tout le royaume.
+- **Garder la mémoire** des exploits des rois et des récits religieux.
+- **Raconter** : le premier grand récit connu est l'*Épopée de Gilgamesh*, un roi d'Uruk.
 
 </div>
 
-## Le Nil, une ressource
+**Document : le Code de Hammurabi, vers 1750 av. J.-C., musée du Louvre.** C'est une grande pierre noire de plus de 2 mètres de haut. En haut, le roi **Hammurabi** de Babylone est debout devant le dieu Shamash, assis sur un trône. En dessous sont gravées près de 300 lois. L'une d'elles dit : « Si quelqu'un a crevé l'œil d'un homme libre, on lui crèvera l'œil. »
 
-Chaque année, la **crue** du Nil dépose du limon fertile. Il faut organiser les canaux et les réserves : un pouvoir fort s'en charge.
+**Ce que montre ce document** : le roi montre qu'il reçoit son pouvoir des dieux. Il fixe les lois par écrit pour que tous les connaissent. La punition est la même que le mal causé : c'est la **loi du talion** (« œil pour œil »). Mais elle dépend du rang : un esclave n'a pas les mêmes droits qu'un homme libre.
+
+## L'Égypte des pharaons
+
+- L'Égypte s'est développée le long du **Nil**. Chaque année, la **crue** du fleuve dépose un limon noir très fertile sur les champs. L'historien grec Hérodote disait que l'Égypte est « un don du Nil ».
+- Vers **3100 av. J.-C.**, l'Égypte est unifiée par un roi, le **pharaon**, considéré comme un dieu vivant.
+- Le pharaon possède toutes les terres, lève les impôts et commande des travaux immenses, comme les **pyramides de Gizeh** (vers 2500 av. J.-C.), qui sont ses tombeaux.
+- Les Égyptiens inventent les **hiéroglyphes**, une écriture faite de dessins, qu'ils écrivent sur du **papyrus**. En 1822, le Français **Champollion** parvient à les déchiffrer grâce à la pierre de Rosette.
 
 ## Les pièges
 
-- L'écriture sert d'abord à compter et à administrer.
-- La Mésopotamie n'est pas en Égypte : c'est l'Irak actuel.
-- La préhistoire finit avec l'écriture, à des dates différentes selon les régions.
+- L'écriture marque la fin de la **Préhistoire** et le début de l'**Histoire**.
+- La Mésopotamie n'est pas un pays actuel : c'est une région, aujourd'hui en Irak.
+- Les pyramides ne sont pas des temples : ce sont des **tombeaux**.

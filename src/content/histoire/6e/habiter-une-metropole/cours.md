@@ -14,42 +14,54 @@ pdf:
 suivant: habiter-un-espace-de-faible-densite
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Plus de la moitié des humains vivent en ville. Les plus grandes villes attirent toujours plus d'habitants. Comment vit-on dans ces métropoles, et pourquoi tout le monde n'y vit pas de la même façon ?
+Aujourd'hui, plus de la moitié des humains vivent en ville, et beaucoup dans de très grandes villes : les métropoles. Ce chapitre explique ce qu'est une métropole, comment elle est organisée, comment on y vit et y circule, et quels sont ses défis.
 
-## L'idée : l'aimant et la limaille
+## L'idée : une cible
 
-Pose un aimant sur une table couverte de limaille de fer : la limaille se resserre autour de l'aimant. Une **métropole** fait pareil : elle attire habitants, emplois, entreprises, touristes, qui se concentrent autour d'elle.
-
-## Qu'est-ce qu'une métropole ?
+Une métropole ressemble à une **cible**. Au **centre**, le cœur : les bureaux, les monuments, les magasins. Autour, des **cercles** : les quartiers d'habitation, puis les banlieues, puis des maisons qui s'étendent dans la campagne. Chaque matin, des millions de personnes se déplacent des cercles extérieurs vers le centre.
 
 <div class="encadre">
 
-Une **métropole** est une grande ville qui concentre population, activités, pouvoirs et fonctions de commandement (sièges d'entreprises, ministères, universités, bourses). Elle rayonne sur une région, un pays ou le monde. Exemples : Paris, Londres, New York, Tokyo, Mumbai, Lagos.
+**Métropole** : très grande ville qui concentre beaucoup d'habitants, d'emplois et de pouvoirs, et qui est reliée au reste du monde.
+**Centre-ville** : cœur historique et économique de la ville.
+**Banlieue** : ensemble des communes autour de la ville-centre.
+**Espace périurbain** : zone à la limite de la ville et de la campagne, où vivent des personnes qui travaillent en ville.
 
 </div>
 
 ## L'organisation d'une métropole
 
-- Le **centre** (CBD, quartier d'affaires) : bureaux, commerces, monuments.
-- Les **banlieues** et les **périphéries** : logements, zones commerciales, zones industrielles.
-- L'**étalement urbain** : la ville grignote les campagnes alentour.
-
-## Habiter une métropole
-
 <div class="etape o">
 
-- **Se loger** : logements chers dans le centre, quartiers aisés et quartiers pauvres, bidonvilles dans certaines métropoles des pays pauvres (Dharavi à Mumbai).
-- **Se déplacer** : métro, bus, voiture, embouteillages, longs trajets domicile-travail.
-- **Travailler, se divertir** : emplois nombreux, offre culturelle.
+- **Le centre** : il regroupe les monuments, les grands magasins, les sièges d'entreprises, les musées. Les logements y sont chers.
+- **Les quartiers d'affaires** : des tours de bureaux, comme **La Défense** près de Paris ou **Manhattan** à New York.
+- **Les banlieues** : des immeubles, des maisons, des zones commerciales et industrielles. Certaines sont riches, d'autres pauvres.
+- **L'espace périurbain** : des lotissements de maisons individuelles avec jardin, au milieu des champs.
 
 </div>
 
-Les inégalités y sont fortes : les plus riches et les plus pauvres vivent parfois à quelques kilomètres.
+## Vivre et circuler dans une métropole
+
+- **Les avantages** : beaucoup d'**emplois**, des écoles, des universités, des hôpitaux, des loisirs (cinémas, stades, musées).
+- **Les difficultés** : des logements chers et petits, des **embouteillages**, la **pollution** de l'air, le bruit.
+- **Se déplacer** : chaque jour, des millions d'habitants font des **migrations pendulaires** (aller-retour entre le domicile et le travail). Les métropoles développent les transports en commun : métro, RER, tramway, bus, pistes cyclables.
+
+**Document : le carrefour de Shibuya, à Tokyo (Japon).** Sur cette photographie, des centaines de piétons traversent en même temps un grand carrefour dans tous les sens, entourés d'immeubles couverts d'écrans géants et de publicités lumineuses.
+
+**Ce que montre ce document** : l'agglomération de Tokyo est la plus peuplée du monde, avec environ 37 millions d'habitants. À certains moments, jusqu'à 3 000 personnes traversent ce carrefour à chaque feu vert. On y voit l'animation, la foule et la puissance économique d'une métropole.
+
+## Des inégalités dans la métropole
+
+Dans une même métropole, on trouve des quartiers très riches et des quartiers très pauvres. Dans certaines villes d'Afrique, d'Asie et d'Amérique latine, comme **Lagos** au Nigeria ou **Rio de Janeiro** au Brésil, une partie des habitants vit dans des **bidonvilles** (au Brésil, on dit des *favelas*) : des maisons construites sans autorisation, souvent sans eau courante ni égouts.
+
+## Vers une ville durable
+
+Les métropoles cherchent à devenir plus agréables et moins polluantes : plus d'espaces verts, plus de transports en commun et de vélos, des bâtiments qui consomment moins d'énergie, le recyclage des déchets. Une **ville durable** veut offrir une bonne qualité de vie à tous ses habitants, aujourd'hui et demain.
 
 ## Les pièges
 
-- Métropole = concentration de fonctions de commandement, pas seulement de population.
-- Toutes les métropoles ne se ressemblent pas : Mumbai et New York ne sont pas organisées pareil.
-- Habiter, ce n'est pas seulement se loger : c'est aussi travailler, se déplacer, se divertir.
+- Une métropole n'est pas seulement une ville très peuplée : elle **commande** (entreprises, pouvoirs) et elle est **reliée** au monde.
+- Tous les habitants d'une métropole ne vivent pas au centre : la plupart vivent dans les banlieues et le périurbain.
+- La **banlieue** n'est pas forcément pauvre : il existe des banlieues très riches.
