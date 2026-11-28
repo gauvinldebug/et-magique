@@ -13,43 +13,61 @@ pdf:
   exercices: /pdf/allemand/3e/verbes-separables-exercices.pdf
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-*Aufstehen* veut dire « se lever ». Pourtant on dit *ich stehe auf* : le verbe se coupe en deux.
+Beaucoup de verbes allemands sont composés d'une **particule** et d'un verbe de base : *aufstehen* (se lever), *einkaufen* (faire les courses), *anrufen* (téléphoner). Dans la phrase, cette particule se **détache** et part à la fin. Ce chapitre explique comment reconnaître ces verbes, où placer la particule selon le temps et la phrase, et les distinguer des préfixes inséparables.
 
-## L'idée : le verbe coupé en deux
+## L'idée : un verbe en deux morceaux
 
-Le verbe séparable est **coupé en deux** : la partie conjuguée prend la 2e place, la particule va au bout de la phrase. Les deux bornes encadrent la phrase.
+Un verbe séparable est comme une **fermeture éclair** ouverte : les deux morceaux encadrent la phrase. *Ich **stehe** jeden Tag um sieben Uhr **auf**.* Le verbe conjugué en position 2, la particule tout au bout.
 
-## Au présent et au prétérit
+## Reconnaître un verbe séparable
 
 <div class="encadre">
 
-- *Ich **stehe** um sieben Uhr **auf**.*
-- *Er **rief** mich gestern **an**.*
-- *Kommst du **mit**?*
+Les particules séparables les plus fréquentes : **ab, an, auf, aus, ein, mit, nach, vor, weg, zu, zurück, fern**.
+*abfahren* (partir), *anrufen* (téléphoner), *aufstehen* (se lever), *aussehen* (avoir l'air), *einkaufen* (faire les courses), *mitkommen* (venir avec), *fernsehen* (regarder la télé), *zurückkommen* (revenir).
+À l'oral, l'**accent** tombe sur la particule : ***auf**stehen, **an**rufen*.
 
 </div>
 
-## Particules fréquentes
+## La place de la particule
 
 <div class="etape o">
 
-*ab, an, auf, aus, ein, mit, nach, vor, weg, zu, zurück, fern*.
-*anrufen, einkaufen, mitkommen, fernsehen, aufräumen, zumachen, zurückkommen*.
+- **Présent et prétérit, phrase principale** : particule **à la fin**. *Der Zug fährt um acht Uhr ab. Ich rief ihn gestern an.*
+- **Question** : particule à la fin. *Kommst du mit?*
+- **Impératif** : particule à la fin. *Steh auf! Ruf mich an!*
+- **Avec un modal** (infinitif à la fin) : le verbe reste **collé**. *Ich muss früh aufstehen.*
+- **Subordonnée** (verbe à la fin) : le verbe se **recolle**. *…, weil ich früh aufstehe.*
 
 </div>
 
-## Le parfait et zu
+## Au parfait et avec zu
 
-- Participe : particule + **ge** + verbe → *aufgestanden, eingekauft, angerufen*.
-- Infinitif avec zu : *Ich habe keine Lust, aufzuräumen.*
+- **Participe passé** : *ge* se place **entre** la particule et le verbe. *aufstehen → aufgestanden, einkaufen → eingekauft, anrufen → angerufen.* *Ich bin um sieben Uhr aufgestanden.*
+- **Infinitif avec zu** : *zu* se place aussi **entre** les deux. *Ich habe keine Lust, früh aufzustehen.*
 
-## Les inséparables
+## Séparable ou inséparable ?
 
-Les préfixes *be-, ge-, er-, ver-, zer-, ent-, emp-, miss-* ne se séparent jamais et ne prennent pas *ge-* : *verstehen → verstanden, besuchen → besucht*.
+Certains préfixes ne se séparent **jamais** : **be-, emp-, ent-, er-, ge-, miss-, ver-, zer-**. Ils ne sont jamais accentués et leur participe n'a **pas de ge-**.
+*besuchen → Ich besuche meine Oma. → Ich habe sie besucht.*
+*verstehen → Ich verstehe nicht. → Ich habe nicht verstanden.*
+
+| Séparable | Inséparable |
+|---|---|
+| ich stehe auf | ich verstehe |
+| aufgestanden | verstanden |
+| aufzustehen | zu verstehen |
+
+## Exemple guidé : une journée
+
+*Ich stehe um halb sieben auf und ziehe mich schnell an. Um acht Uhr fährt mein Bus ab. Nach der Schule kaufe ich mit meiner Mutter ein. Am Abend sehe ich ein bisschen fern. Gestern hat meine Freundin angerufen: Sie will am Wochenende mitkommen.*
+
+Repère chaque verbe et sa particule : *stehe… auf, ziehe… an, fährt… ab, kaufe… ein, sehe… fern, angerufen, mitkommen*.
 
 ## Les pièges
 
-- Subordonnée : verbe recollé à la fin.
-- L'accent tombe sur la particule séparable : *AUF-stehen* ; jamais sur un préfixe inséparable.
+- *Ich aufstehe* est faux en phrase principale : **Ich stehe auf**.
+- *Geaufstanden* est faux : **aufgestanden**.
+- Dans une subordonnée, le verbe se recolle : *…, wenn der Zug abfährt*.

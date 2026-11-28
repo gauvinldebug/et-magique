@@ -13,38 +13,65 @@ pdf:
   exercices: /pdf/allemand/4e/parfait-exercices.pdf
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-À l'oral, les Allemands racontent le passé surtout au parfait. Il faut choisir l'auxiliaire, former le participe et le placer à la fin.
+Le parfait (*Perfekt*) est le temps du passé le plus utilisé à l'oral en allemand. Il correspond au passé composé français : « j'ai joué », « je suis allé ». Il se forme avec un auxiliaire, *haben* ou *sein*, et un participe passé placé à la fin de la phrase. Ce chapitre explique comment former le participe, choisir l'auxiliaire et construire la phrase.
 
-## L'idée : le sandwich
+## L'idée : la parenthèse
 
-Le parfait est un **sandwich** : l'auxiliaire (haben ou sein) en 2e place, le participe passé tout au bout, et la garniture au milieu. *Ich **habe** gestern einen Film **gesehen**.*
+Au parfait, le verbe se coupe en deux et forme une **parenthèse** qui enferme le reste de la phrase. L'**auxiliaire** conjugué ouvre la parenthèse en **position 2** ; le **participe passé** la ferme **à la fin**. *Ich **habe** gestern mit meinen Freunden Fußball **gespielt**.*
 
-## Le participe passé
+## Former le participe passé
 
 <div class="encadre">
 
-| Type | Formation | Exemples |
-|---|---|---|
-| faible | ge- + radical + -t | spielen → gespielt, kaufen → gekauft |
-| fort | ge- + radical (souvent modifié) + -en | sehen → gesehen, trinken → getrunken |
-| séparable | particule + ge + … | aufstehen → aufgestanden |
-| en -ieren | sans ge- | studieren → studiert |
-| préfixe inséparable | sans ge- | besuchen → besucht, verstehen → verstanden |
+- **Verbes faibles** (réguliers) : **ge-** + radical + **-t**. *spielen → gespielt, machen → gemacht, kaufen → gekauft.* Radical en *-t* ou *-d* : *-et* : *arbeiten → gearbeitet.*
+- **Verbes forts** (irréguliers) : **ge-** + radical (souvent modifié) + **-en**. *sehen → gesehen, schreiben → geschrieben, trinken → getrunken, gehen → gegangen.* Il faut les apprendre.
+- **Verbes à particule séparable** : *ge* se place **entre** la particule et le radical. *einkaufen → eingekauft, aufstehen → aufgestanden.*
+- **Pas de ge-** : verbes à préfixe inséparable (*be-, ver-, er-, ent-, zer-*) et verbes en **-ieren**. *besuchen → besucht, verstehen → verstanden, telefonieren → telefoniert.*
 
 </div>
 
-## Haben ou sein
+## Haben ou sein ?
 
 <div class="etape o">
 
-- **sein** : déplacement (*gehen, fahren, kommen, fliegen*), changement d'état (*aufwachen, einschlafen, werden*), et *sein, bleiben*.
-- **haben** : tous les autres.
+- La grande majorité des verbes utilisent **haben** : *Ich habe gegessen. Wir haben gelesen.*
+- On utilise **sein** avec les verbes de **déplacement** (changer de lieu) : *gehen, fahren, kommen, fliegen, laufen, reisen*. *Ich bin nach Berlin gefahren.*
+- Et avec les verbes de **changement d'état** : *aufstehen* (se lever), *einschlafen* (s'endormir), *werden* (devenir), *sterben* (mourir).
+- Et avec **sein**, **bleiben** (rester) et **passieren** (se passer) : *Ich bin zu Hause geblieben. Was ist passiert?*
 
 </div>
 
+## Les participes forts les plus utiles
+
+| Infinitif | Participe |
+|---|---|
+| essen | gegessen |
+| trinken | getrunken |
+| schreiben | geschrieben |
+| lesen | gelesen |
+| finden | gefunden |
+| nehmen | genommen |
+| gehen | (ist) gegangen |
+| kommen | (ist) gekommen |
+| fahren | (ist) gefahren |
+| sein | (ist) gewesen |
+
+## La place des éléments
+
+- Phrase simple : auxiliaire en **position 2**, participe **à la fin**. *Gestern **habe** ich einen Film **gesehen**.*
+- Question : *Hast du den Film gesehen?*
+- Négation : *nicht* avant le participe. *Ich habe ihn nicht gesehen.*
+
+## Exemple guidé
+
+*Letztes Wochenende bin ich mit meiner Familie nach München gefahren. Am Samstag haben wir das Deutsche Museum besucht. Ich habe viele Fotos gemacht. Am Abend haben wir in einem Restaurant gegessen. Am Sonntag sind wir lange im Englischen Garten geblieben.*
+
+*Fahren* et *bleiben* prennent *sein* ; *besuchen* n'a pas de *ge-* (préfixe *be-*).
+
 ## Les pièges
 
-- *Ich bin geblieben* (je suis resté) : sein.
-- Les participes forts s'apprennent avec la liste des verbes forts.
+- *Ich habe gegangen* est faux : verbe de déplacement, **Ich bin gegangen**.
+- *Gebesucht* est faux : préfixe inséparable, **besucht**.
+- Ne pas oublier de mettre le participe **à la fin** : *Ich habe gespielt gestern* est faux.

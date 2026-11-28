@@ -14,41 +14,70 @@ pdf:
 suivant: verbes-de-modalite
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-« Je donne le livre **à mon frère** » : en allemand, le destinataire prend un cas à part, le datif.
+Le datif est le troisième cas de l'allemand. C'est surtout le cas du **complément d'objet indirect**, la personne à qui l'on donne, montre ou dit quelque chose : « je donne un livre **à mon frère** ». Il est aussi imposé par certains verbes et certaines prépositions très fréquentes. Ce chapitre explique les articles et les pronoms au datif, et quand l'utiliser.
 
 ## L'idée : le destinataire du colis
 
-Dans une phrase avec un don, il y a le **colis** (accusatif) et le **destinataire** (datif). *Ich gebe **dem Bruder** **das Buch**.*
+Imagine que tu envoies un colis. Le **colis** est le COD, à l'**accusatif**. Le **destinataire**, celui qui le reçoit, est au **datif**. *Ich gebe **dem Kind** einen Ball.* (Je donne un ballon à l'enfant.) *Dem Kind* est le destinataire ; *einen Ball* est le colis.
 
-## Le tableau
+## Les articles au datif
+
+| Cas | M | F | N | Pl |
+|---|---|---|---|---|
+| Nom. | der | die | das | die |
+| Acc. | den | die | das | die |
+| Dat. | dem | der | dem | den (+n) |
+| Dat. | einem | einer | einem | – |
 
 <div class="encadre">
 
-| | masculin | féminin | neutre | pluriel |
-|---|---|---|---|---|
-| datif | **dem / einem** | **der / einer** | **dem / einem** | **den** + nom en -n |
+- Masculin et neutre : **dem, einem, meinem, keinem**.
+- Féminin : **der, einer, meiner**.
+- Pluriel : **den**, et on ajoute un **-n** au nom s'il n'en a pas déjà : *die Kinder → den Kindern, die Freunde → den Freunden*.
 
 </div>
 
-## Les pronoms
+## Les pronoms au datif
+
+| Nominatif | Accusatif | Datif |
+|---|---|---|
+| ich | mich | mir |
+| du | dich | dir |
+| er | ihn | ihm |
+| sie | sie | ihr |
+| es | es | ihm |
+| wir | uns | uns |
+| ihr | euch | euch |
+| sie, Sie | sie, Sie | ihnen, Ihnen |
+
+## Quand utiliser le datif
 
 <div class="etape o">
 
-| nom. | ich | du | er | sie | es | wir | ihr | sie / Sie |
-|---|---|---|---|---|---|---|---|---|
-| dat. | mir | dir | ihm | ihr | ihm | uns | euch | ihnen / Ihnen |
+- **Le destinataire** (COI) avec les verbes de don et de communication : *geben, schenken* (offrir), *zeigen* (montrer), *sagen, erklären* (expliquer), *schreiben*. *Ich schenke meiner Mutter Blumen.*
+- **Certains verbes** qui se construisent avec le datif seul : *helfen* (aider), *danken* (remercier), *gefallen* (plaire), *gehören* (appartenir), *antworten* (répondre), *gratulieren*. *Ich helfe dir. Das Buch gehört mir.*
+- **Certaines expressions** : *Wie geht es dir?* (Comment vas-tu ?) *Mir ist kalt.* (J'ai froid.) *Es tut mir leid.* (Je suis désolé.)
+- **Après certaines prépositions** (voir le chapitre sur les prépositions) : *aus, bei, mit, nach, seit, von, zu*. *Ich fahre mit dem Bus.*
 
 </div>
 
-## Les verbes au datif
+## L'ordre des compléments
 
-*geben, schenken, zeigen* (destinataire), et *helfen, danken, gehören, gefallen, antworten, gratulieren*.
-*Das Buch gehört mir. Der Film gefällt mir* (le film me plaît).
+Quand il y a un datif et un accusatif :
+- deux **noms** : le **datif avant** l'accusatif. *Ich gebe dem Kind den Ball.*
+- un **pronom à l'accusatif** : il passe **devant**. *Ich gebe ihn dem Kind.*
+- deux **pronoms** : l'**accusatif avant** le datif. *Ich gebe ihn ihm.*
+
+## Exemple guidé
+
+*Morgen hat meine Schwester Geburtstag. Ich schenke ihr ein Buch, und meine Eltern geben ihr ein Fahrrad. Mein Bruder hilft mir beim Einpacken. Ich hoffe, das Geschenk gefällt ihr. Nach der Party danke ich den Gästen.*
+
+*Ihr* (à elle), *mir* (à moi) et *den Gästen* (aux invités) sont au datif ; *ein Buch, ein Fahrrad, das Geschenk* (sujet de *gefällt*) ne le sont pas.
 
 ## Les pièges
 
-- Pluriel : *den Kindern* (n ajouté).
-- *Wie geht es dir?* : datif.
-- Ordre : datif avant accusatif nom, mais pronom accusatif avant datif : *Ich gebe es dir.*
+- *Ich helfe dich* est faux : *helfen* prend le **datif** : *Ich helfe dir*.
+- Au datif pluriel, ne pas oublier le **-n** : *mit den Kindern*.
+- *Mir ist kalt* (j'ai froid) : on ne dit pas *ich bin kalt*, qui voudrait dire « je suis froid » (de caractère).
