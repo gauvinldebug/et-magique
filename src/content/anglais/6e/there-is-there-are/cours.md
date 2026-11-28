@@ -13,41 +13,62 @@ pdf:
   exercices: /pdf/anglais/6e/there-is-there-are-exercices.pdf
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Pour décrire ta chambre ou une image, tu dis sans arrêt « il y a ». En anglais, il y a deux formes, et il faut aussi dire où sont les choses.
+Pour dire qu'une chose existe ou se trouve quelque part (« il y a »), l'anglais utilise *there is* et *there are*. C'est indispensable pour décrire ta chambre, ta ville ou une image. Ce chapitre explique comment choisir entre les deux, comment dire non, poser une question et décrire un lieu avec les bonnes prépositions.
 
-## L'idée : le plan de la chambre
+## L'idée : on compte avant de parler
 
-Imagine que tu dessines le plan de ta chambre : tu listes ce qu'il y a (*there is, there are*), puis tu places chaque objet (*on the desk, under the bed*).
-
-## There is, there are
+En français, on dit « il y a » pour une chose comme pour dix. En anglais, il faut **compter avant de parler** : un seul objet, ou plusieurs ?
 
 <div class="encadre">
 
-- Singulier ou indénombrable : **there is** (*there's*) → *There's a lamp. There's some milk.*
-- Pluriel : **there are** → *There are three posters.*
-- Négation : *there isn't a TV, there aren't any chairs*.
-- Question : *Is there a garden? Are there any shops?*
+**There is** (contracté **there's**) + **singulier** : *There's a bed in my room.*
+**There are** + **pluriel** : *There are two windows in my room.*
+Avec un nom qu'on ne compte pas (*water, milk, money, bread*), on utilise **there is** : *There's some milk in the fridge.*
 
 </div>
 
-## Les prépositions de lieu
+## Dire non et poser une question
+
+| | Singulier | Pluriel |
+|---|---|---|
+| Affirmation | There's a cat. | There are three cats. |
+| Négation | There isn't a cat. | There aren't any cats. |
+| Question | Is there a cat? | Are there any cats? |
+| Réponse courte | Yes, there is. / No, there isn't. | Yes, there are. / No, there aren't. |
+
+Dans les questions et les négations au pluriel, on ajoute souvent **any** : *Are there any shops in your village? No, there aren't any shops.*
+
+Pour demander un nombre : **How many** + pluriel + *are there*? *How many students are there in your class? There are twenty-six.*
+
+## Situer les choses : les prépositions de lieu
 
 <div class="etape o">
 
-- *in* (dans), *on* (sur), *under* (sous)
-- *next to* (à côté de), *behind* (derrière), *in front of* (devant)
-- *between* (entre), *opposite* (en face de)
+- **in** : dans. *There's a book in my bag.*
+- **on** : sur. *There's a lamp on the desk.*
+- **under** : sous. *There's a cat under the bed.*
+- **next to** : à côté de. *There's a chair next to the window.*
+- **behind** : derrière. *in front of* : devant.
+- **between** : entre. *There's a table between the two beds.*
+- **opposite** : en face de.
 
 </div>
 
-## Décrire
+## Exemple guidé
 
-*There's a bed next to the window. There are some books on the shelf. My cat is under the bed.*
+Décrire ta chambre : *My bedroom is small but I like it. There's a bed next to the window and there's a big poster on the wall. There are some books on the shelf. There isn't a TV, but there's a computer on my desk. Under the bed, there are a lot of shoes!*
+
+À chaque fois, regarde ce qui suit : *a bed, a poster* (singulier) → *there's* ; *some books, a lot of shoes* (pluriel) → *there are*.
+
+## Ne pas confondre
+
+- **There is** = il y a (une chose existe). **It is** = c'est, il est (on parle d'une chose déjà connue). *There's a dog in the garden. It's very big.*
+- **There** (là) ne se confond pas avec **their** (leur) ni **they're** (ils sont), qui se prononcent pareil.
 
 ## Les pièges
 
-- *In front of* = devant ; *opposite* = en face, de l'autre côté.
-- « Il y a + durée » = *ago*.
-- *Any* dans les questions et négations.
+- *There is two chairs* est faux : avec un pluriel, **there are**.
+- « Il y a » pour le temps passé (« il y a deux ans ») ne se dit pas *there is* : on dit *two years ago*.
+- Au pluriel, on écrit **there are**, pas *there're* à l'écrit.

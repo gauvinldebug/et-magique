@@ -14,38 +14,65 @@ pdf:
 suivant: comparatif-superlatif
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-« Je sais nager », « tu peux sortir », « tu dois faire tes devoirs » : ces phrases demandent des petits verbes spéciaux, les modaux.
+*Can* et *must* sont deux **modaux** : de petits verbes qui ajoutent une nuance à un autre verbe. *Can* exprime la capacité et la permission, *must* l'obligation. Ils fonctionnent tous les deux de façon très particulière, ce qui les rend en fait très simples. Ce chapitre explique leur forme, leurs sens, et comment dire « ne pas être obligé de ».
 
-## L'idée : les panneaux
+## L'idée : un petit chapeau posé sur le verbe
 
-Imagine des panneaux : **can** = feu vert (c'est possible, tu sais le faire, c'est permis). **must** = panneau obligatoire. **mustn't** = sens interdit.
-
-## La forme des modaux
+Un modal est comme un **chapeau** posé sur le verbe. Le verbe reste tel quel, à la base ; c'est le chapeau qui change le sens. *I swim* (je nage). *I can swim* (je sais nager). *I must swim* (je dois nager).
 
 <div class="encadre">
 
-- Modal + **base verbale**, sans *to* : *I can swim*.
-- Pas de -s à la 3e personne : *She can swim*.
-- Négation : *can't* (cannot), *mustn't*.
-- Question : inversion → *Can you help me?*
+**Les règles des modaux** :
+- ils sont suivis de la **base verbale**, sans *to* : *I can swim*, jamais *I can to swim* ;
+- ils ne prennent **jamais de -s** : *She can swim*, jamais *She cans* ;
+- pas de *do* : **négation** avec *not*, **question** par inversion. *I can't swim. Can you swim?*
 
 </div>
 
-## Les sens
+## Can
 
 <div class="etape o">
 
-- **can** : capacité (*I can speak English*), permission (*Can I go out?*).
-- **must** : obligation forte (*You must wear a helmet*).
-- **mustn't** : interdiction (*You mustn't use your phone in class*).
-- **don't have to** : pas obligatoire (*You don't have to come*).
+- **La capacité** (savoir, pouvoir faire) : *I can play the guitar. Penguins can't fly.*
+- **La permission** : *Can I go to the toilet, please? You can use my pen.*
+- **La possibilité** : *You can see the sea from my window.*
+- **Une demande polie** : *Can you help me?* (Plus poli : *Could you help me?*)
 
 </div>
 
+Formes : *can* / **can't** (ou *cannot*, en un seul mot). Au passé : **could** (*When I was five, I could read*).
+
+## Must
+
+- **L'obligation** décidée par celui qui parle, ou une règle forte : *I must finish my homework. You must wear a helmet.*
+- **Mustn't** exprime l'**interdiction** : *You mustn't smoke here.* (Il est interdit de fumer ici.)
+
+## Have to : l'obligation venue de l'extérieur
+
+*Have to* exprime aussi l'obligation, surtout quand elle vient d'une règle extérieure. Ce n'est pas un modal : il se conjugue comme un verbe ordinaire, avec *do*.
+
+| Affirmation | Négation | Question |
+|---|---|---|
+| I have to wear a uniform. | I don't have to wear a uniform. | Do you have to wear a uniform? |
+| She has to get up early. | She doesn't have to get up early. | Does she have to get up early? |
+
+## Le piège principal : mustn't ou don't have to ?
+
+| mustn't | don't have to |
+|---|---|
+| C'est **interdit**. | Ce n'est **pas obligatoire**. |
+| *You mustn't run in the corridor.* Tu ne dois pas courir. | *You don't have to come.* Tu n'es pas obligé de venir. |
+
+Ces deux formes ont un sens très différent, alors qu'en français on dit « tu ne dois pas » dans les deux cas.
+
+## Exemple guidé
+
+Les règles d'un club de piscine : *You must take a shower before swimming. You mustn't run near the pool. Children under eight can't swim alone. You don't have to bring a towel: we can lend you one. Can you swim? Great, you can join us!*
+
 ## Les pièges
 
-- *She cans* et *I can to swim* sont faux.
-- *Mustn't* ≠ *don't have to*.
-- Au passé, *can* devient *could* : *I could swim when I was five.*
+- *She can speaks* et *She cans speak* sont faux : **She can speak**.
+- *I must to go* est faux : **I must go**.
+- *Mustn't* = interdiction ; *don't have to* = absence d'obligation.
