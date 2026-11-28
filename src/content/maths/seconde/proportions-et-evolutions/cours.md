@@ -65,6 +65,17 @@ Exemples : $+15\,\%$ donne $\corange{CM} = 1{,}15$ ; $-30\,\%$ donne $\corange{C
 
 <div class="labo" data-labo="evolution"></div>
 
+## Exemple guidé
+
+Une ville de 2 000 habitants gagne 10 % d'habitants deux années de suite. Quelle est l'évolution globale ? Et quelle baisse ramènerait ensuite à 2 000 ?
+
+1. **Coefficient multiplicateur** d'une hausse de 10 % : $1 + \dfrac{10}{100} = 1{,}1$.
+2. **Deux hausses successives** : on multiplie les coefficients, $1{,}1 \times 1{,}1 = 1{,}21$. La ville passe à $2\,000 \times 1{,}21 = 2\,420$ habitants.
+3. <mark>L'évolution globale est de $+21$ %, pas de $+20$ %</mark> : la seconde hausse s'applique à une population déjà plus grande.
+4. **Évolution réciproque** : il faut un coefficient $c$ tel que $1{,}21 \times c = 1$, soit $c = \dfrac{1}{1{,}21} \approx 0{,}826$. C'est une baisse d'environ 17,4 %.
+
+Les pourcentages successifs ne s'additionnent pas : ils se multiplient, sous forme de coefficients.
+
 ## Retour au problème
 
 - Hausse puis baisse de 20 % : $\corange{CM} = 1{,}2 \times 0{,}8 = 0{,}96$. Le pull coûte $50 \times 0{,}96 = 48$ €. <mark>Il a perdu 4 %</mark>, il ne revient pas à 50 €.

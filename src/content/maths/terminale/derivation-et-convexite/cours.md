@@ -94,3 +94,14 @@ $$
 $$
 
 C'est une inégalité qui revient souvent au bac.
+
+## Exemple guidé
+
+Étudie la convexité de $\cbleu{f}(\corange{x}) = \mathrm{e}^{-\corange{x}^2}$ sur $\mathbb{R}$.
+
+1. **Dérivée d'une composée** : $(\mathrm{e}^{u})' = u'\mathrm{e}^{u}$ avec $u = -\corange{x}^2$. Donc $\cbleu{f}'(\corange{x}) = -2\corange{x}\,\mathrm{e}^{-\corange{x}^2}$.
+2. **Dérivée seconde** (produit) : $\cbleu{f}''(\corange{x}) = -2\mathrm{e}^{-\corange{x}^2} + (-2\corange{x})(-2\corange{x})\mathrm{e}^{-\corange{x}^2} = (4\corange{x}^2 - 2)\,\mathrm{e}^{-\corange{x}^2}$.
+3. **Le signe** : l'exponentielle est positive, $\cbleu{f}''$ a le signe de $4\corange{x}^2 - 2$, qui s'annule en $\pm\frac{\sqrt{2}}{2}$.
+4. **Conclusion** : $\cbleu{f}$ est convexe sur $\left]-\infty\,;-\frac{\sqrt{2}}{2}\right]$ et sur $\left[\frac{\sqrt{2}}{2}\,;+\infty\right[$, concave entre les deux. <mark>La courbe a deux points d'inflexion, en $\pm\frac{\sqrt{2}}{2}$</mark>.
+
+C'est la courbe en cloche : bombée vers le haut au centre, elle se creuse sur les côtés en approchant de l'axe.

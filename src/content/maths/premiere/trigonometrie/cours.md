@@ -97,3 +97,16 @@ Leurs courbes sont des vagues qui se répètent tous les $2\pi$ : c'est le fil q
 ## Résoudre une équation simple
 
 Pour résoudre $\cos \corange{x} = \frac{1}{2}$ dans $]-\pi\,;\pi]$ : on place $\frac{1}{2}$ sur l'axe des abscisses, on trace la verticale, elle coupe le cercle en **deux** points, ceux de $\frac{\pi}{3}$ et $-\frac{\pi}{3}$. Les solutions sont <mark>$-\frac{\pi}{3}$ et $\frac{\pi}{3}$</mark>.
+
+## Exemple guidé
+
+Trouve la mesure principale de $\dfrac{17\pi}{4}$, puis calcule $\cos\dfrac{5\pi}{6}$ et $\sin\dfrac{5\pi}{6}$.
+
+1. **Mesure principale** : on retire des tours complets ($2\pi = \frac{8\pi}{4}$) jusqu'à tomber dans $]-\pi\,;\pi]$. $\dfrac{17\pi}{4} - 2 \times \dfrac{8\pi}{4} = \dfrac{\pi}{4}$.
+2. **Angle associé** : $\dfrac{5\pi}{6} = \pi - \dfrac{\pi}{6}$. Le point est le symétrique de celui de $\frac{\pi}{6}$ par rapport à l'axe des ordonnées.
+3. **On en déduit** : $\cos\dfrac{5\pi}{6} = -\cos\dfrac{\pi}{6} = -\dfrac{\sqrt{3}}{2}$ et $\sin\dfrac{5\pi}{6} = \sin\dfrac{\pi}{6} = \dfrac{1}{2}$.
+4. **Une équation** : $\sin \corange{x} = \frac{\sqrt{2}}{2}$ dans $]-\pi\,;\pi]$. L'horizontale d'ordonnée $\frac{\sqrt{2}}{2}$ coupe le cercle en $\frac{\pi}{4}$ et $\frac{3\pi}{4}$.
+
+## Retour au problème
+
+Un angle de 200° mesure $\dfrac{200\pi}{180} = \dfrac{10\pi}{9}$ radians, et son cosinus est négatif car le point est à gauche du cercle. <mark>$-3$ tours, c'est $-6\pi$ : on revient au point de départ</mark>, donc $\cos(-6\pi) = 1$.

@@ -81,6 +81,16 @@ $\cbleu{f}(\corange{x}) = \dfrac{1}{\corange{x}}$, définie sur $\mathbb{R}^* = 
 
 <div class="labo" data-labo="reference"></div>
 
+## Exemple guidé
+
+On sait que $2 \leq x \leq 3$. Encadre $x^2$ et $\dfrac{1}{x}$, puis compare $(-3)^2$ et $(-2{,}5)^2$ sans calculer.
+
+1. **Carré sur $[0\,;+\infty[$** : la fonction est croissante, elle garde l'ordre. $2^2 \leq x^2 \leq 3^2$, soit $4 \leq x^2 \leq 9$.
+2. **Inverse sur $]0\,;+\infty[$** : la fonction est décroissante, elle inverse l'ordre. $\dfrac{1}{3} \leq \dfrac{1}{x} \leq \dfrac{1}{2}$.
+3. **Carré sur $]-\infty\,;0]$** : la fonction est décroissante. Comme $-3 < -2{,}5$, l'ordre s'inverse : <mark>$(-3)^2 > (-2{,}5)^2$</mark>. On vérifie : $9 > 6{,}25$.
+
+La méthode est toujours la même : repérer l'intervalle, se rappeler le sens de variation, puis garder ou inverser l'ordre.
+
 ## Retour au problème
 
 - $0 < 2{,}7 < 2{,}71$ et le carré est croissant sur $[0\,;+\infty[$ : <mark>$2{,}7^2 < 2{,}71^2$</mark>.

@@ -98,3 +98,15 @@ P(X \ge 1) = 1 - P(X = 0) = 1 - 0{,}3^{n} \ge 0{,}999 \iff 0{,}3^{n} \le 0{,}001
 $$
 
 Il faut donc <mark>au moins 6 lancers</mark>. Attention : $\ln 0{,}3 < 0$, le sens de l'inégalité change quand on divise.
+
+## Exemple guidé
+
+Un QCM a 10 questions, chacune avec 4 réponses dont une seule juste. Un élève répond au hasard. $X$ est le nombre de bonnes réponses.
+
+1. **Reconnaître la loi** : 10 épreuves identiques et indépendantes, deux issues (juste ou faux), succès de probabilité $\frac{1}{4}$. Donc $X$ suit $\mathcal{B}(10\,;0{,}25)$.
+2. **Aucune bonne réponse** : $P(X = 0) = 0{,}75^{10} \approx 0{,}056$.
+3. **Au moins une** : $P(X \geq 1) = 1 - P(X = 0) \approx 0{,}944$.
+4. **Exactement 5** : $P(X = 5) = \dbinom{10}{5} \times 0{,}25^5 \times 0{,}75^5 \approx 0{,}058$.
+5. **En moyenne** : $E(X) = 10 \times 0{,}25 = 2{,}5$ bonnes réponses.
+
+<mark>Répondre au hasard donne la moyenne dans moins de 8 % des cas</mark> : $P(X \geq 5) \approx 0{,}078$, à la calculatrice.

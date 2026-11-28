@@ -68,6 +68,17 @@ $$\left[\cvert{p} - \frac{1}{\sqrt{n}}\,;\cvert{p} + \frac{1}{\sqrt{n}}\right].$
 
 Une simulation (au tableur ou en Python, voir [Algorithmique](/maths/premiere/algorithmique/cours/)) permet de voir ce phénomène : on répète l'expérience, on calcule les fréquences, et elles se resserrent autour de $\cvert{p}$.
 
+## Exemple guidé
+
+On lance un dé équilibré à six faces. $A$ : « obtenir un nombre pair ». $B$ : « obtenir au moins 5 ». Calcule $P(A \cup B)$.
+
+1. **Les issues** : $A = \{2, 4, 6\}$ et $B = \{5, 6\}$. Chaque face a une probabilité $\frac{1}{6}$.
+2. $P(A) = \dfrac{3}{6} = \dfrac{1}{2}$ et $P(B) = \dfrac{2}{6} = \dfrac{1}{3}$.
+3. **L'intersection** : $A \cap B = \{6\}$, donc $P(A \cap B) = \dfrac{1}{6}$.
+4. **La formule** : $P(A \cup B) = P(A) + P(B) - P(A \cap B) = \dfrac{3}{6} + \dfrac{2}{6} - \dfrac{1}{6} = \dfrac{4}{6} = \dfrac{2}{3}$.
+
+On vérifie en listant : $A \cup B = \{2, 4, 5, 6\}$, soit 4 issues sur 6. Le 6 a été compté dans $A$ et dans $B$ : c'est pour ça qu'on retire $P(A \cap B)$ une fois.
+
 ## Retour au problème
 
 - Coeur ou roi : 8 coeurs, 4 rois, dont 1 roi de coeur. $P = \frac{8}{32} + \frac{4}{32} - \frac{1}{32} = \frac{11}{32}$. <mark>$P(C \cup R) = \frac{11}{32} \approx 0{,}34$</mark>.

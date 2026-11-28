@@ -88,6 +88,17 @@ Quand $\corange{n}$ devient très grand :
 
 Les limites seront étudiées en détail en Terminale, dans le chapitre [Limites de suites](/maths/terminale/limites-de-suites/cours/).
 
+## Exemple guidé
+
+$(u_n)$ est arithmétique avec $u_0 = 5$ et une raison 3. $(v_n)$ est géométrique avec $v_0 = 2$ et une raison 3. Calcule $u_{10}$, $v_5$, puis la somme des premiers termes.
+
+1. **Terme général arithmétique** : $u_n = u_0 + nr = 5 + 3n$, donc $u_{10} = 35$.
+2. **Somme arithmétique** : $u_0 + \dots + u_{10}$ compte 11 termes, elle vaut $11 \times \dfrac{5 + 35}{2} = 220$.
+3. **Terme général géométrique** : $v_n = v_0 \times q^n = 2 \times 3^n$, donc $v_5 = 2 \times 243 = 486$.
+4. **Somme géométrique** : $v_0 + \dots + v_5 = 2 \times \dfrac{3^6 - 1}{3 - 1} = 3^6 - 1 = 728$.
+
+Même raison, comportements opposés : l'une ajoute 3 à chaque pas, l'autre multiplie par 3. Au rang 10, $u_{10} = 35$ alors que $v_{10} = 118\,098$.
+
 ## Retour au problème
 
 Escalier : $a_{\corange{n}} = 1\,000 + 50\corange{n}$. Photocopieuse : $b_{\corange{n}} = 1\,000 \times 1{,}04^{\corange{n}}$.

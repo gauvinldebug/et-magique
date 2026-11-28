@@ -112,3 +112,14 @@ Exemple : $\int_0^1 \corange{x}\,\mathrm{e}^{\corange{x}}\,\mathrm{d}\corange{x}
 $$
 \int_0^1 \corange{x}\,\mathrm{e}^{\corange{x}}\,\mathrm{d}\corange{x} = \Big[\corange{x}\,\mathrm{e}^{\corange{x}}\Big]_0^1 - \int_0^1 \mathrm{e}^{\corange{x}}\,\mathrm{d}\corange{x} = \mathrm{e} - (\mathrm{e} - 1) = \cvert{1}.
 $$
+
+## Exemple guidé
+
+Calcule l'aire comprise entre les courbes de $f(\corange{x}) = \corange{x}$ et $g(\corange{x}) = \corange{x}^2$ sur $[0\,;1]$, puis la valeur moyenne de $g$ sur $[0\,;3]$.
+
+1. **Qui est au-dessus ?** Sur $[0\,;1]$, $\corange{x}^2 \leq \corange{x}$ : la droite est au-dessus de la parabole.
+2. **L'aire** : $\displaystyle\int_0^1 (\corange{x} - \corange{x}^2)\,\mathrm{d}\corange{x} = \left[\frac{\corange{x}^2}{2} - \frac{\corange{x}^3}{3}\right]_0^1 = \frac{1}{2} - \frac{1}{3} = \frac{1}{6}$.
+3. <mark>L'aire vaut $\frac{1}{6}$ d'unité d'aire.</mark>
+4. **Valeur moyenne** : $\dfrac{1}{3 - 0}\displaystyle\int_0^3 \corange{x}^2\,\mathrm{d}\corange{x} = \frac{1}{3} \times \left[\frac{\corange{x}^3}{3}\right]_0^3 = \frac{1}{3} \times 9 = 3$.
+
+La valeur moyenne, c'est la hauteur du rectangle de même base qui aurait la même aire que sous la courbe : $3 \times 3 = 9$.

@@ -84,6 +84,17 @@ Donc $|x - 3| \le 2$ veut dire « $x$ est à moins de 2 de 3 », soit $x \in [1\
 
 Exemple : $\sqrt{50} = \sqrt{25 \times 2} = 5\sqrt{2}$.
 
+## Exemple guidé
+
+Écris avec des intervalles l'ensemble des réels $x$ tels que $|x - 3| \leq 2$, puis son intersection avec $]4\,;8]$.
+
+1. **Lire la valeur absolue comme une distance** : $|x - 3|$ est la distance entre $x$ et $3$ sur la droite.
+2. Être à distance au plus 2 de 3, c'est être entre $3 - 2 = 1$ et $3 + 2 = 5$, bornes comprises : $x \in [1\,;5]$.
+3. **Intersection** : les réels qui sont à la fois dans $[1\,;5]$ et dans $]4\,;8]$ forment $]4\,;5]$. Le 4 est exclu car il n'est pas dans le second intervalle.
+4. **Réunion**, pour comparer : $[1\,;5] \cup\, ]4\,;8] = [1\,;8]$.
+
+Au passage, une simplification de racine : $\sqrt{50} = \sqrt{25 \times 2} = 5\sqrt{2}$.
+
 ## Retour au problème
 
 - $\frac{1}{3}$ est dans $\mathbb{Q}$ mais pas dans $\cbleu{\mathbb{D}}$ : son écriture décimale ne s'arrête pas.

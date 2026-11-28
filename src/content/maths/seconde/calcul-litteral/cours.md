@@ -83,6 +83,17 @@ Exemple : $3 - 2\corange{x} \ge 7 \iff -2\corange{x} \ge 4 \iff \corange{x} \le 
 
 Pour une inéquation produit, comme $(\corange{x} - 1)(\corange{x} + 3) > 0$, on fait un **tableau de signes** : une ligne par facteur, et la règle des signes.
 
+## Exemple guidé
+
+Résoudre $(\corange{x} + 1)(\corange{x} - 2) = 2(\corange{x} + 1)$.
+
+1. **Tout passer du même côté** : $(x + 1)(x - 2) - 2(x + 1) = 0$.
+2. **Repérer le facteur commun** $(x + 1)$ et factoriser : $(x + 1)\big[(x - 2) - 2\big] = 0$, soit $(x + 1)(x - 4) = 0$.
+3. **Produit nul** : un produit est nul si et seulement si l'un des facteurs est nul. $x + 1 = 0$ ou $x - 4 = 0$.
+4. <mark>Les solutions sont $-1$ et $4$.</mark>
+
+Le réflexe à éviter : diviser les deux membres par $(x + 1)$. On obtient $x - 2 = 2$, donc $x = 4$, et on perd la solution $-1$, pour laquelle on aurait divisé par zéro.
+
 ## Retour au problème
 
 $(2\corange{x} - 1)^2 = 9 \iff (2\corange{x} - 1)^2 - 3^2 = 0$. C'est $a^2 - b^2$, on emballe :

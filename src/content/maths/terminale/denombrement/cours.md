@@ -102,3 +102,14 @@ La relation de Pascal permet de construire le **triangle de Pascal**, ligne apr�
 | oui | oui | $k$-uplets | $n^k$ |
 | oui | non | arrangements | $\frac{n!}{(n-k)!}$ |
 | non | non | combinaisons | $\binom{n}{k}$ |
+
+## Exemple guidé
+
+Une classe compte 30 élèves, 12 filles et 18 garçons. Combien de façons d'élire un délégué et un suppléant ? De former un groupe de 3 ? Un groupe de 3 avec au moins une fille ?
+
+1. **Délégué puis suppléant** : l'ordre compte et on ne répète pas. C'est un arrangement, $30 \times 29 = 870$.
+2. **Groupe de 3** : l'ordre ne compte pas. C'est une combinaison, $\dbinom{30}{3} = \dfrac{30 \times 29 \times 28}{3 \times 2 \times 1} = 4\,060$.
+3. **Au moins une fille** : on passe par le contraire, « aucune fille », c'est-à-dire 3 garçons parmi 18 : $\dbinom{18}{3} = 816$.
+4. <mark>Il reste $4\,060 - 816 = 3\,244$ groupes avec au moins une fille.</mark>
+
+Les deux questions à se poser avant tout calcul : l'ordre compte-t-il ? peut-on répéter ? Et dès qu'on lit « au moins un », on pense au contraire.

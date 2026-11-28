@@ -80,6 +80,17 @@ Deux méthodes : **substitution** (on isole une inconnue et on la remplace) ou *
 
 </div>
 
+## Exemple guidé
+
+Trouve l'équation réduite de la droite $(AB)$ avec $A(1\,;3)$ et $B(4\,;9)$. Le point $C(-2\,;-3)$ est-il sur cette droite ?
+
+1. **Coefficient directeur** : $\corange{m} = \dfrac{y_B - y_A}{x_B - x_A} = \dfrac{9 - 3}{4 - 1} = 2$.
+2. **Ordonnée à l'origine** : $A$ est sur la droite, donc $3 = 2 \times 1 + \cbleu{p}$, d'où $\cbleu{p} = 1$. L'équation est $y = 2x + 1$.
+3. **Vérification avec $B$** : $2 \times 4 + 1 = 9$. C'est bien son ordonnée.
+4. **Le point $C$** : $2 \times (-2) + 1 = -3$. <mark>$C$ est sur la droite $(AB)$</mark> : $A$, $B$ et $C$ sont alignés.
+
+La parallèle à $(AB)$ qui passe par $D(0\,;5)$ a le même coefficient directeur : $y = 2x + 5$.
+
 ## Retour au problème
 
 Avec $x$ gigas : forfait A, $y = 2x + 10$ ; forfait B, $y = 0{,}5x + 25$. Le carrefour :
