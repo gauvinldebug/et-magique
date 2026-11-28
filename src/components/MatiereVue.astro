@@ -19,8 +19,22 @@ const montrees = niveau ? listes.filter((x) => x.n.slug === niveau) : listes;
 const a = AFFICHES[m.slug] ?? { fond: 'var(--bleu)', txt: '#fff', forme: '' };
 const abonnement = m.youtube ? `${m.youtube}?sub_confirmation=1` : '';
 const LIMITE = 15;
+// Le trait qui se dessine au défilement, propre à chaque matière.
+const COURBES: Record<string, string> = {
+  svt: 'M600 0 C 600 120, 820 120, 820 220 S 600 320, 600 440',
+  nsi: 'M520 260 L 620 260 L 620 120 L 760 120 L 760 300 L 900 300',
+  technologie: 'M480 330 L 580 330 L 580 230 L 700 230 L 700 330 L 820 330 L 820 230 L 1000 230',
+  physique: 'M480 300 Q 560 140 640 300 T 800 300 T 960 300',
+};
+const courbe = COURBES[m.slug] ?? 'M420 470 Q 760 -160 1240 380';
 ---
-<section class="mv-hero" style={`--fond:${a.fond};--txt:${a.txt}`}>
+<section class="mv-hero" data-scroll style={`--fond:${a.fond};--txt:${a.txt}`}>
+  <svg class="mv-deco" viewBox="0 0 1200 420" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+    <circle class="f-rond" cx="1010" cy="60" r="210" fill="currentColor" opacity=".13" style="--d:0" />
+    <polygon class="f-tri" points="640,440 760,250 880,440" fill="currentColor" opacity=".16" style="--d:2" />
+    <path class="f-courbe" d={courbe} fill="none" stroke="currentColor" stroke-width="7" opacity=".5" pathLength="1" style="--d:1" />
+    <rect class="f-carre" x="1080" y="300" width="70" height="70" fill="#1A1A40" style="--d:3" />
+  </svg>
   <span class="mv-forme" aria-hidden="true"><Fragment set:html={a.forme} /></span>
   <div class="wrap mv-hero-in">
     <h1>{h1}</h1>

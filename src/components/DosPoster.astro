@@ -1,13 +1,13 @@
 ---
-// Une matière en ligne, en affiche (accueil, dossiers).
+// Une matière en ligne, en affiche (accueil, dossiers). Sur l'accueil, `par` donne les chapitres par classe.
 import { AFFICHES } from '../data/affiches';
-interface Props { slug: string; nom: string; i: number; texte: string }
-const { slug, nom, i, texte } = Astro.props;
+interface Props { slug: string; nom: string; i: number; texte: string; par?: Record<string, number>; total?: number }
+const { slug, nom, i, texte, par, total } = Astro.props;
 const x = AFFICHES[slug] ?? { fond: 'var(--ink)', txt: '#fff', forme: '' };
 ---
-<li data-rv style={`--i:${i}`} data-matiere={slug}>
+<li style={`--i:${i}`} data-matiere={slug} data-par={par ? JSON.stringify(par) : undefined} data-total={total}>
   <a class="poster" href={`/${slug}/`} style={`--fond:${x.fond};--txt:${x.txt};--i:${i}`}>
     <span class="poster-forme" aria-hidden="true"><Fragment set:html={x.forme} /></span>
-    <span class="poster-txt"><b>{nom}</b><span>{texte}</span></span>
+    <span class="poster-txt"><b>{nom}</b><span data-nb>{texte}</span></span>
   </a>
 </li>
