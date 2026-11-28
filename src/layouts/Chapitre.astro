@@ -36,7 +36,7 @@ const titresSeo: Record<Onglet, string> = {
 };
 const titre = titrePage ?? titresSeo[onglet];
 // Données structurées : fil d'Ariane, ressource pédagogique, quiz, vidéo.
-const site = Astro.site ?? new URL('https://et-magique.etmagique.workers.dev');
+const site = Astro.site ?? new URL('https://astrolabcours.fr');
 const abs = (h: string) => new URL(h, site).href;
 const brut = (t: string) => t.replace(/\$/g, '').replace(/\*\*/g, '').replace(/<[^>]+>/g, '').trim();
 const types: Record<Onglet, string> = { video: 'Vidéo', cours: 'Cours', exercices: 'Exercices corrigés', qcm: 'Quiz' };
