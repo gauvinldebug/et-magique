@@ -14,44 +14,59 @@ pdf:
 suivant: espaces-ruraux
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Un même produit est conçu dans un pays, fabriqué dans un autre, vendu partout. Comment la mondialisation redessine-t-elle les espaces où l'on produit ?
+Un espace productif, c'est un lieu où l'on crée des richesses : une usine, un champ, une station de ski, un quartier de bureaux. En France, ces espaces ont beaucoup changé depuis cinquante ans : des usines ont fermé, d'autres activités sont apparues. Ce chapitre explique comment ils se diversifient et pourquoi certains territoires y gagnent quand d'autres y perdent.
 
-## L'idée : le smartphone aux pièces venues d'ailleurs
+## L'idée : le territoire qui change de métier
 
-Un smartphone : écran coréen, puce taïwanaise, assemblage chinois, logiciels américains, métaux africains. Chaque étape est placée là où elle est la plus rentable. C'est la **chaîne de valeur mondiale**.
-
-## Les acteurs
+Comme une personne qui se reconvertit, un territoire peut **changer de métier**. Une ancienne région minière devient un lieu touristique ou logistique, une campagne accueille des entreprises du numérique. Ceux qui réussissent leur reconversion s'en sortent ; les autres décrochent.
 
 <div class="encadre">
 
-- **Firmes transnationales** : organisent la production à l'échelle mondiale.
-- **États** et **collectivités** : attirent les entreprises (infrastructures, fiscalité, formation).
-- **Chaînes de valeur** : conception, production, assemblage, vente répartis dans le monde.
+**Secteur primaire** : agriculture, pêche, mines.
+**Secteur secondaire** : industrie.
+**Secteur tertiaire** : services (commerce, santé, banques, tourisme, numérique). Il représente environ 80 % des emplois en France.
+**Désindustrialisation** : recul de l'industrie dans l'emploi et dans l'économie.
 
 </div>
 
-## La diversification des espaces
+## La fin d'un modèle industriel
 
-- **Industriels** : zones portuaires, technopoles, vieilles régions en reconversion.
-- **Agricoles** : productivistes, spécialisés, mais aussi circuits courts et labels.
-- **Services** : concentrés dans les métropoles.
-- **Touristiques** : littoraux, montagnes, villes patrimoniales.
-- **Innovation** : **Silicon Valley**, clusters de recherche (Saclay).
+Jusqu'aux années 1970, l'industrie lourde (charbon, acier, textile) fait vivre le **Nord** et la **Lorraine**. La concurrence de pays où les salaires sont plus bas, la fin du charbon et la crise de 1973 entraînent la fermeture des mines et de nombreuses usines. La dernière mine de charbon du Nord-Pas-de-Calais ferme en 1990. Des villes entières perdent leurs emplois.
 
-## Délocalisations et relocalisations
+## Les espaces productifs d'aujourd'hui
 
 <div class="etape o">
 
-- **Délocalisation** : transfert d'une production vers un pays à coûts plus faibles.
-- **Relocalisation** : retour, encouragé depuis le Covid (médicaments, semi-conducteurs).
-- **Désindustrialisation** en France : délocalisations, mais aussi productivité et externalisation des services.
+- **L'industrie de pointe** : aéronautique à **Toulouse** et Bordeaux (Airbus, sous-traitants), industrie spatiale, pharmacie. Elle s'appuie sur la recherche et les ingénieurs.
+- **Les pôles de compétitivité** : depuis 2005, l'État soutient des réseaux qui associent entreprises, universités et laboratoires sur un même territoire, comme **Minalogic** à Grenoble (micro-électronique).
+- **Les espaces tertiaires** : quartiers d'affaires des métropoles, technopoles comme **Sophia Antipolis** près de Nice.
+- **La logistique** : des entrepôts géants le long des autoroutes et près des grandes villes, liés au commerce en ligne.
+- **Le tourisme** : la France est le pays le plus visité au monde (environ 100 millions de touristes internationaux en 2023). Le littoral, la montagne et Paris en vivent.
+- **L'agriculture** : la France est la première puissance agricole de l'Union européenne.
 
 </div>
 
+## Ce qui fait réussir un territoire
+
+- **Être connecté** : autoroutes, TGV, aéroports, ports, fibre optique.
+- **Avoir des travailleurs qualifiés** et des universités.
+- **Être proche d'une métropole**.
+- **Avoir une image attractive** : soleil, littoral, cadre de vie.
+
+C'est pour cela que l'Ouest et le Sud attirent davantage que le Nord-Est, longtemps industriel.
+
+**Document : le Louvre-Lens.** En 2012, une antenne du musée du Louvre ouvre à **Lens**, sur le site d'une ancienne fosse de mine, au cœur de l'ancien bassin minier. La même année, le bassin minier est inscrit au patrimoine mondial de l'UNESCO.
+
+**Ce que montre ce document** : un territoire touché par la désindustrialisation tente de se reconvertir par la culture et le tourisme, en faisant de son passé minier un patrimoine.
+
+## Les acteurs
+
+L'**État** (aides, infrastructures), les **régions** (développement économique), les **entreprises** (qui choisissent où s'installer) et l'**Union européenne** (fonds pour les régions en difficulté) agissent ensemble.
+
 ## Les pièges
 
-- Désindustrialisation ≠ seulement délocalisations.
-- Un espace productif peut combiner plusieurs activités.
-- Les services sont aussi des activités productives.
+- La désindustrialisation ne veut pas dire qu'il n'y a plus d'industrie : la France produit encore des avions, des voitures, des médicaments, mais avec moins d'ouvriers grâce à l'automatisation.
+- Le tertiaire n'est pas seulement les bureaux : il comprend le commerce, la santé, l'enseignement et le tourisme.
+- Un espace productif peut être **rural** (vignobles, agroalimentaire).

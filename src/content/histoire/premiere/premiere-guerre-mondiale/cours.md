@@ -14,50 +14,63 @@ pdf:
 suivant: metropolisation
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-En 1914, l'Europe domine le monde. En 1918, elle sort ruinée, endeuillée, avec quatre empires disparus. Pourquoi parle-t-on de « suicide de l'Europe » ?
+De 1914 à 1918, l'Europe se déchire dans une guerre d'une violence jamais vue : environ 10 millions de soldats meurent. On l'appelle « le suicide de l'Europe » parce que les grandes puissances européennes sortent toutes affaiblies d'un conflit qu'elles ont elles-mêmes déclenché. Ce chapitre explique comment la guerre éclate, pourquoi elle dure, comment elle mobilise toute la société et ce que laisse la paix.
 
-## L'idée : le suicide collectif
+## L'idée : une étincelle dans une poudrière
 
-Les puissances européennes, qui dominaient la planète, se détruisent entre elles pendant quatre ans. Les grands gagnants à long terme sont ailleurs : les États-Unis. L'Europe s'est infligé ses propres blessures.
-
-## Une guerre de position
+L'Europe de 1914 est une **poudrière** : rivalités entre puissances, nationalismes, course aux armements. L'**étincelle** est un attentat dans les Balkans. Le jeu des **alliances** transforme un conflit local en guerre européenne en quelques jours.
 
 <div class="encadre">
 
-- Échec de la guerre de mouvement (bataille de la Marne, septembre 1914).
-- **Tranchées** de la mer du Nord à la Suisse.
-- **Verdun** (février-décembre 1916), **la Somme** (juillet-novembre 1916) : batailles d'usure.
-- Armes industrielles : artillerie, gaz, mitrailleuses, chars, avions.
+**Triple-Entente** : France, Royaume-Uni, Russie.
+**Triple-Alliance** (puis « Empires centraux ») : Allemagne, Autriche-Hongrie, rejointes par l'Empire ottoman.
+**Guerre totale** : guerre qui mobilise toutes les ressources d'un pays (hommes, économie, opinion) et qui touche aussi les civils.
 
 </div>
 
-## Une guerre totale
-
-- Mobilisation de toute la société : économie de guerre, femmes au travail, emprunts, propagande, censure.
-- Les **empires coloniaux** fournissent soldats (tirailleurs sénégalais) et travailleurs.
-- **Génocide des Arméniens** (1915-1916) par le gouvernement jeune-turc.
-
-## Les tournants de 1917-1918
+## L'engrenage de l'été 1914
 
 <div class="etape o">
 
-- Mutineries dans l'armée française (1917).
-- **Révolutions russes** (février et octobre 1917) : les bolcheviks prennent le pouvoir, la Russie se retire (Brest-Litovsk, mars 1918).
-- Entrée en guerre des **États-Unis** (avril 1917).
-- **Armistice** du 11 novembre 1918.
+- **28 juin** : l'archiduc **François-Ferdinand**, héritier de l'Autriche-Hongrie, est assassiné à **Sarajevo** par un nationaliste serbe.
+- **28 juillet** : l'Autriche-Hongrie déclare la guerre à la Serbie. La Russie, protectrice des Serbes, mobilise.
+- **1er-4 août** : l'Allemagne déclare la guerre à la Russie puis à la France, envahit la Belgique neutre. Le Royaume-Uni entre en guerre.
 
 </div>
 
-## Les traités et le bilan
+Tout le monde croit à une guerre courte. En France, les partis s'unissent dans l'**Union sacrée**.
 
-- **Traité de Versailles** (1919) : l'Allemagne responsable, réparations, perte de l'Alsace-Moselle, armée limitée.
-- Disparition des empires allemand, austro-hongrois, russe et ottoman ; nouveaux États.
-- Environ 10 millions de morts militaires ; **SDN** créée.
+## Pourquoi la guerre dure
+
+- **1914, guerre de mouvement** : l'armée allemande fonce vers Paris, elle est arrêtée lors de la **bataille de la Marne** (septembre).
+- **1915-1917, guerre de position** : les armées s'enterrent dans des **tranchées** de la mer du Nord à la Suisse. Les offensives coûtent des centaines de milliers de morts pour quelques kilomètres.
+- **Verdun (1916)** : l'Allemagne attaque pour « saigner à blanc » l'armée française. Dix mois de combats, plus de 300 000 morts au total. La même année, la bataille de la **Somme** fait plus d'un million de victimes (tués, blessés, disparus).
+- **1917, l'année trouble** : mutineries dans l'armée française après l'échec du Chemin des Dames ; révolution en Russie, qui sort du conflit ; entrée en guerre des **États-Unis**.
+- **1918** : dernières offensives, puis **armistice le 11 novembre**.
+
+## Une guerre totale
+
+- **Les soldats** : la vie dans les tranchées (boue, rats, froid, obus), les nouvelles armes (mitrailleuses, artillerie lourde, gaz à partir de 1915, chars en 1916-1917). On appelle les soldats français les « **poilus** ».
+- **L'économie** : les usines produisent des obus ; les **femmes** remplacent les hommes dans les champs et les usines (les « munitionnettes »).
+- **Les colonies** : environ 600 000 soldats coloniaux sont mobilisés par la France (tirailleurs « sénégalais », Maghrébins, Indochinois).
+- **L'opinion** : censure de la presse et **propagande** pour maintenir le moral.
+- **Les civils victimes** : en 1915, le **génocide des Arméniens** par l'Empire ottoman fait environ 1,2 million de morts.
+
+## La paix de 1919
+
+Le **traité de Versailles** (28 juin 1919) est imposé à l'Allemagne sans négociation : elle perd l'Alsace-Moselle, ses colonies, son armée est limitée à 100 000 hommes et elle doit payer des **réparations**.
+
+> « Les Gouvernements alliés et associés déclarent et l'Allemagne reconnaît que l'Allemagne et ses alliés sont responsables, pour les avoir causés, de toutes les pertes et de tous les dommages subis par les Gouvernements alliés et associés et leurs nationaux en conséquence de la guerre. »
+> <cite>Traité de Versailles, article 231, 1919</cite>
+
+**Ce que montre ce document** : l'Allemagne est déclarée seule responsable de la guerre, ce qui justifie les réparations. Les Allemands parlent de « **diktat** » (paix imposée), et ce ressentiment sera exploité par Hitler.
+
+Les empires allemand, austro-hongrois, russe et ottoman disparaissent ; de nouveaux États naissent (Pologne, Tchécoslovaquie, Yougoslavie). La **Société des Nations** (SDN) est créée pour éviter une nouvelle guerre.
 
 ## Les pièges
 
-- Traités = paix fragile.
-- Révolution russe et Grande Guerre sont liées.
-- Guerre totale = mobilisation de toute la société.
+- L'**armistice** (11 novembre 1918) arrête les combats ; le **traité** (1919) fixe la paix. Ce sont deux choses différentes.
+- Verdun n'est pas la bataille la plus meurtrière : c'est la Somme.
+- Le génocide arménien a lieu pendant la guerre mais ce n'est pas un fait de combat : c'est l'extermination organisée d'un peuple.
