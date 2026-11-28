@@ -1,0 +1,25 @@
+exercices:
+- titre: Classer
+  difficulte: 1
+  type: application
+  enonce: 'Classe dans la bonne fonction : batterie, capteur de fin de course, variateur, moteur, Arduino, engrenages.'
+  indice: Deux chaînes.
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Information : capteur (acquérir), Arduino (traiter). Puissance : batterie (alimenter), variateur (distribuer), moteur (convertir), engrenages (transmettre).'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Six fonctions, six composants.</mark>
+- titre: Nature de l'énergie
+  difficulte: 2
+  type: methode
+  enonce: Dans une trottinette électrique, donne la nature de l'énergie entre batterie et variateur, entre moteur et roue.
+  indice: Électrique puis mécanique.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Batterie → variateur : électrique (U, I). Moteur → roue : mécanique de rotation (C, ω).'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le moteur convertit l'électrique en mécanique.</mark>

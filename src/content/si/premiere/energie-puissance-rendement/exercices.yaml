@@ -1,0 +1,25 @@
+exercices:
+- titre: Rendement de chaîne
+  difficulte: 1
+  type: application
+  enonce: Moteur η = 0,85, réducteur η = 0,95, poulies η = 0,9. Rendement total ?
+  indice: Produit.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 0,85 × 0,95 × 0,9 ≈ 0,73.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Environ 73 % : 27 % de la puissance est perdue.</mark>'
+- titre: Autonomie
+  difficulte: 2
+  type: methode
+  enonce: Batterie 36 V, 10 Ah. Le moteur absorbe 180 W. Autonomie ?
+  indice: E = U × capacité.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: E = 36 × 10 = 360 Wh ; t = 360 / 180 = 2 h.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 heures, en négligeant les autres pertes.</mark>

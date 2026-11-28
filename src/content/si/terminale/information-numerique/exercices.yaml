@@ -1,0 +1,25 @@
+exercices:
+- titre: Binaire
+  difficulte: 1
+  type: application
+  enonce: Combien de valeurs sur 12 bits ? Convertis 1010 0011 en décimal et en hexadécimal.
+  indice: 2ⁿ ; poids des bits.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 2¹² = 4 096 valeurs. 1010 0011 = 128 + 32 + 2 + 1 = 163 = A3.
+  - type: conc
+    titre: Réponse
+    texte: <mark>4 096 valeurs ; 163 ; A3.</mark>
+- titre: Quantum
+  difficulte: 2
+  type: methode
+  enonce: CAN 8 bits sur 0-3,3 V. Quantum ? Quelle tension pour N = 200 ?
+  indice: q = plage / 2ⁿ.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: q = 3,3 / 256 ≈ 12,9 mV ; U ≈ 200 × 12,9 ≈ 2,58 V.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 12,9 mV par pas et 2,58 V.</mark>

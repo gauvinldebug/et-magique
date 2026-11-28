@@ -97,7 +97,7 @@ export const MATIERES: Matiere[] = [
   { slug: 'ses', nom: 'SES', nomLong: 'SES', couleur: '#8BC34A', active: true, specialite: true, niveaux: ['seconde', 'premiere', 'terminale'] },
   { slug: 'hggsp', nom: 'HGGSP', nomLong: 'HGGSP', couleur: '#004E64', active: true, specialite: true, niveaux: ['premiere', 'terminale'] },
   { slug: 'hlp', nom: 'HLP', nomLong: 'HLP', couleur: '#E8D3B0', active: true, specialite: true, niveaux: ['premiere', 'terminale'] },
-  { slug: 'si', nom: 'Sciences de l\'ingénieur', nomLong: 'sciences de l\'ingénieur', couleur: '#6D4C41', active: false, specialite: true, niveaux: ['premiere', 'terminale'] },
+  { slug: 'si', nom: 'Sciences de l\'ingénieur', nomLong: 'sciences de l\'ingénieur', couleur: '#6D4C41', active: true, specialite: true, niveaux: ['premiere', 'terminale'] },
   { slug: 'llcer', nom: 'LLCER', nomLong: 'LLCER', couleur: '#D8DCE3', active: false, specialite: true, niveaux: ['premiere', 'terminale'] },
   { slug: 'llca', nom: 'LLCA', nomLong: 'LLCA', couleur: '#E09F3E', active: false, specialite: true, niveaux: ['premiere', 'terminale'] },
   { slug: 'biologie-ecologie', nom: 'Biologie-écologie', couleur: '#556B2F', active: false, specialite: true, niveaux: ['premiere', 'terminale'] },

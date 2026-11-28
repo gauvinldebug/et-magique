@@ -1,0 +1,28 @@
+questions:
+- question: Un nombre sur 8 bits peut prendre…
+  choix:
+  - 256 valeurs
+  - 8 valeurs
+  - 255 valeurs
+  - 1 024 valeurs
+  bonne: 0
+  explication: 2⁸.
+  revoir: cours
+- question: Le quantum d'un CAN 10 bits sur 5 V vaut environ…
+  choix:
+  - 4,9 mV
+  - 5 mV
+  - 0,5 V
+  - 50 mV
+  bonne: 0
+  explication: 5 / 1 024.
+  revoir: cours
+- question: Selon le critère de Shannon, on échantillonne…
+  choix:
+  - au moins deux fois plus vite que la fréquence max du signal
+  - à la même fréquence
+  - deux fois moins vite
+  - une fois par seconde
+  bonne: 0
+  explication: Pour ne rien rater.
+  revoir: cours

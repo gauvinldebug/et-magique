@@ -822,4 +822,18 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'amour-et-poesie', titre: "L'amour et la poésie" },
     ],
   },
+  si: {
+    premiere: [
+      { slug: 'analyse-fonctionnelle', titre: "La démarche de l'ingénieur et l'analyse d'un système" },
+      { slug: 'chaines-puissance-information', titre: "Chaîne de puissance et chaîne d'information" },
+      { slug: 'energie-puissance-rendement', titre: 'Énergie, puissance et rendement' },
+      { slug: 'statique', titre: 'La statique : actions mécaniques et équilibre' },
+    ],
+    terminale: [
+      { slug: 'cinematique', titre: 'La cinématique : décrire les mouvements' },
+      { slug: 'dynamique', titre: 'La dynamique : le principe fondamental' },
+      { slug: 'asservissement', titre: 'Les systèmes asservis' },
+      { slug: 'information-numerique', titre: "Acquérir et traiter l'information numérique" },
+    ],
+  },
 };

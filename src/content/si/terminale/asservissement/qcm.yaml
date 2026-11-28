@@ -1,0 +1,28 @@
+questions:
+- question: L'écart est la différence entre…
+  choix:
+  - la consigne et la mesure
+  - la sortie et la perturbation
+  - deux capteurs
+  - la commande et la consigne
+  bonne: 0
+  explication: Comparateur.
+  revoir: cours
+- question: Le temps de réponse à 5 % mesure…
+  choix:
+  - la rapidité
+  - la précision
+  - la stabilité
+  - le rendement
+  bonne: 0
+  explication: Bande de ± 5 %.
+  revoir: cours
+- question: Augmenter le gain d'un correcteur proportionnel…
+  choix:
+  - rend le système plus rapide mais moins stable
+  - rend tout meilleur
+  - ralentit le système
+  - supprime le capteur
+  bonne: 0
+  explication: Compromis.
+  revoir: cours

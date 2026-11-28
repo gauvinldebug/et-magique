@@ -1,0 +1,25 @@
+exercices:
+- titre: Rapport de réduction
+  difficulte: 1
+  type: application
+  enonce: Pignon menant 12 dents, roue menée 48 dents, puis pignon 15 dents sur roue 45 dents. Rapport total ?
+  indice: Produit des rapports.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: k = (12/48) × (15/45) = 0,25 × 0,333 ≈ 1/12.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La vitesse de sortie est 12 fois plus faible.</mark>
+- titre: Profil trapèze
+  difficulte: 2
+  type: methode
+  enonce: Un chariot accélère en 2 s jusqu'à 0,5 m/s, roule 6 s à cette vitesse, puis freine en 2 s. Distance ?
+  indice: Aire du trapèze.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Phase 1 : ½ × 2 × 0,5 = 0,5 m. Phase 2 : 6 × 0,5 = 3 m. Phase 3 : 0,5 m.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>4 m au total.</mark>
