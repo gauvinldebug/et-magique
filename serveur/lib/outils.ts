@@ -1,11 +1,14 @@
 // Outils partagés par les fonctions de l'API du site.
-// Elles tournent sur Netlify (Netlify Blobs) et sur Cloudflare Pages (Cloudflare KV, voir functions/_outils.ts).
-import { getStore } from '@netlify/blobs';
+// Elles tournent sur Cloudflare Workers ; les données sont dans Cloudflare KV (voir cloudflare/adaptateur.ts).
 import { createHmac, createHash, timingSafeEqual } from 'node:crypto';
+
+/** Réglages d'une fonction (adresse) et contexte de la requête. */
+export type Config = { path?: string | string[] };
+export type Context = { ip?: string };
 
 export type NomStore = 'demandes' | 'inscriptions' | 'limites';
 
-/** Le minimum de Netlify Blobs utilisé par l'API, que l'adaptateur KV de Cloudflare imite. */
+/** Un magasin de clés et de valeurs, posé sur Cloudflare KV. */
 export interface Magasin {
   get(cle: string): Promise<string | null>;
   get(cle: string, o: { type: 'text' }): Promise<string | null>;
@@ -16,7 +19,7 @@ export interface Magasin {
   list(o?: { prefix?: string }): Promise<{ blobs: { key: string }[] }>;
 }
 
-/** Espace KV de Cloudflare (renseigné à chaque requête par functions/_outils.ts). Absent sur Netlify. */
+/** Espace KV de Cloudflare (renseigné à chaque requête par cloudflare/adaptateur.ts). */
 export interface EspaceKV {
   get(cle: string, type?: 'text' | 'json'): Promise<any>;
   put(cle: string, valeur: string): Promise<void>;
@@ -47,8 +50,10 @@ function magasinKV(espace: EspaceKV, nom: NomStore): Magasin {
   } as Magasin;
 }
 
-export const store = (nom: NomStore): Magasin =>
-  kv ? magasinKV(kv, nom) : (getStore({ name: nom, consistency: 'strong' }) as unknown as Magasin);
+export const store = (nom: NomStore): Magasin => {
+  if (!kv) throw new Error('Espace KV DONNEES absent.');
+  return magasinKV(kv, nom);
+};
 
 export const json = (data: unknown, status = 200) =>
   new Response(JSON.stringify(data), {
@@ -62,7 +67,7 @@ const secret = () => process.env.ADMIN_SECRET || process.env.ADMIN_PASSWORD || '
 
 /** Empreinte anonyme d'un visiteur (IP + secret, hachée) : on ne stocke jamais l'IP. */
 export function empreinte(req: Request, ctx?: { ip?: string }) {
-  const ip = ctx?.ip || req.headers.get('x-nf-client-connection-ip') || req.headers.get('cf-connecting-ip') || req.headers.get('x-forwarded-for') || 'inconnu';
+  const ip = ctx?.ip || req.headers.get('cf-connecting-ip') || req.headers.get('x-forwarded-for') || 'inconnu';
   return createHash('sha256').update(`${ip}|${secret()}`).digest('hex').slice(0, 24);
 }
 

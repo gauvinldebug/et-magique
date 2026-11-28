@@ -1,6 +1,6 @@
 // GET /api/tableau : le tableau public des chapitres demandés.
 // POST /api/tableau { id } : « moi aussi » (une fois par visiteur et par demande).
-import type { Config, Context } from '@netlify/functions';
+import type { Config, Context } from '../lib/outils';
 import { store, json, erreur, empreinte, limiter, cleDemande, reconstruireTableau, type Demande } from '../lib/outils';
 
 export default async (req: Request, ctx: Context) => {

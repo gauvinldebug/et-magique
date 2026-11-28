@@ -444,12 +444,6 @@ a.thumb:hover .play i { transform: scale(1.06); }
   .btn-yt svg { width: 26px; height: 19px; }
 }
 
-/* Badge Netlify (offre gratuite, non masquable) : on lui réserve une bande sous la barre du bas */
-@media (max-width: 760px) {
-  .nf-badge .tabbar { padding-bottom: calc(66px + env(safe-area-inset-bottom, 0px)); }
-  .nf-badge body { padding-bottom: calc(var(--tabbar-h) + 56px + env(safe-area-inset-bottom, 0px)); }
-}
-.nf-badge .pied { padding-bottom: 72px; }
 @media (max-width: 360px) { .s-nav .wordmark { font-size: 1.15rem; } }
 
 /* ---------- Réseaux sociaux ---------- */

@@ -1,5 +1,5 @@
 // GET /api/confirmer?c=…&s=… : le lien de l'e-mail de confirmation.
-import type { Config } from '@netlify/functions';
+import type { Config } from '../lib/outils';
 import { store } from '../lib/outils';
 import { signer, brevo, envoyer, lienDesinscription } from '../lib/emails';
 import { bienvenue } from '../lib/newsletters';

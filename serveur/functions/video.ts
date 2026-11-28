@@ -3,8 +3,8 @@
 // Cherche dans le flux RSS de la chaîne la vidéo d'un chapitre (lien du chapitre dans la description, sinon titre).
 // Les Shorts sont ignorés : seule la vidéo longue est rattachée au chapitre.
 // Sert aux pages construites avant la sortie de la vidéo : la vignette apparaît dès que la vidéo est en ligne,
-// sans attendre une reconstruction du site. Réponse mise en cache 30 min par le CDN de Netlify.
-import type { Config } from '@netlify/functions';
+// sans attendre une reconstruction du site. Réponse mise en cache 30 min par le CDN.
+import type { Config } from '../lib/outils';
 
 const CHAINES: Record<string, string> = { maths: 'UChNsi3Kbyr6fey6cAJy6I5A' };
 const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
@@ -50,7 +50,6 @@ export default async (req: Request) => {
     headers: {
       'content-type': 'application/json; charset=utf-8',
       'cache-control': 'public, max-age=0, must-revalidate',
-      'netlify-cdn-cache-control': 'public, durable, s-maxage=900, stale-while-revalidate=600',
     },
   });
 };

@@ -1,13 +1,13 @@
 // Point d'entrée du site sur Cloudflare Workers (projet « et-magique » créé en Workers, pas en Pages).
 // Les pages viennent de dist/ (Workers Static Assets, avec public/_redirects et public/_headers) ;
-// seules les adresses /api/* passent par ce code, qui réutilise les fonctions de netlify/functions/.
-import admin from '../netlify/functions/admin';
-import confirmer from '../netlify/functions/confirmer';
-import demandes from '../netlify/functions/demandes';
-import desinscription from '../netlify/functions/desinscription';
-import inscription from '../netlify/functions/inscription';
-import tableau from '../netlify/functions/tableau';
-import video from '../netlify/functions/video';
+// seules les adresses /api/* passent par ce code, qui réutilise les fonctions de serveur/functions/.
+import admin from '../serveur/functions/admin';
+import confirmer from '../serveur/functions/confirmer';
+import demandes from '../serveur/functions/demandes';
+import desinscription from '../serveur/functions/desinscription';
+import inscription from '../serveur/functions/inscription';
+import tableau from '../serveur/functions/tableau';
+import video from '../serveur/functions/video';
 import { adapter } from './adaptateur';
 
 const ROUTES: Record<string, ReturnType<typeof adapter>> = {

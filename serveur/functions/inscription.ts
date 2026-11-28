@@ -1,7 +1,7 @@
 // POST /api/inscription : inscription au planning de révision par e-mail.
 // Moins de 15 ans : c'est un parent qui s'inscrit avec son adresse et confirme (RGPD, art. 8 ; loi française : 15 ans).
 // Double confirmation : un e-mail avec un lien à cliquer (envoyé par Brevo, voir ../lib/emails.ts).
-import type { Config, Context } from '@netlify/functions';
+import type { Config, Context } from '../lib/outils';
 import { createHash } from 'node:crypto';
 import { store, json, erreur, empreinte, limiter, nettoyer, emailValide } from '../lib/outils';
 import { envoyerConfirmation } from '../lib/emails';

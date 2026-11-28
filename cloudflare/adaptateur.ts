@@ -1,9 +1,9 @@
-// Fait tourner les fonctions de netlify/functions/ sur Cloudflare Pages Functions, sans les réécrire.
+// Fait tourner les fonctions de serveur/functions/ sur Cloudflare Workers.
 // Réglages Cloudflare (projet Pages > Settings) :
 //   - Runtime > Compatibility flags : nodejs_compat (node:crypto, Buffer, process.env)
-//   - Bindings > KV namespace : nom de variable DONNEES (remplace Netlify Blobs)
+//   - Bindings > KV namespace : nom de variable DONNEES
 //   - Variables and Secrets : ADMIN_PASSWORD, ADMIN_SECRET, BREVO_API_KEY, BREVO_EXPEDITEUR… (voir .env.example)
-import { utiliserKV, type EspaceKV } from '../netlify/lib/outils';
+import { utiliserKV, type EspaceKV } from '../serveur/lib/outils';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type Gestionnaire = (req: Request, ctx: any) => Promise<Response> | Response; // ctx : seule l'IP est lue
@@ -18,7 +18,7 @@ declare const caches: { default: { match(r: Request): Promise<Response | undefin
 export function adapter(h: Gestionnaire, o: { stockage?: boolean; cacheSecondes?: number } = {}) {
   const { stockage = true, cacheSecondes = 0 } = o;
   return async (c: ContexteCF) => {
-    // Les variables du projet Cloudflare arrivent dans env : on les recopie dans process.env, comme sur Netlify.
+    // Les variables du projet Cloudflare arrivent dans env : on les recopie dans process.env.
     for (const [k, v] of Object.entries(c.env)) if (typeof v === 'string') process.env[k] = v;
     if (stockage) {
       if (!c.env.DONNEES) {
@@ -31,7 +31,7 @@ export function adapter(h: Gestionnaire, o: { stockage?: boolean; cacheSecondes?
     const ctx = { ip: c.request.headers.get('cf-connecting-ip') ?? undefined };
     if (!cacheSecondes || c.request.method !== 'GET') return h(c.request, ctx);
 
-    // Cache du CDN de Cloudflare (équivalent de netlify-cdn-cache-control).
+    // Cache du CDN de Cloudflare.
     const cache = caches.default;
     const deja = await cache.match(c.request);
     if (deja) return deja;
