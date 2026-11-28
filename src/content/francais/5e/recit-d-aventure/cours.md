@@ -14,42 +14,70 @@ pdf:
 suivant: heros-et-chevaliers
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Pourquoi a-t-on envie de tourner la page dans un roman d'aventure ? Qu'est-ce qui crée ce besoin de savoir la suite ?
+Une île au trésor, un sous-marin, un tour du monde contre la montre : le récit d'aventure t'emmène loin et te fait tourner les pages. Ce chapitre explique ce qui définit ce genre, comment l'auteur crée le suspense, comment le héros évolue, et quels sont les grands romans d'aventure à connaître. Tu apprendras aussi à décrire un lieu lointain dans tes propres récits.
 
-## L'idée : le grand huit
+## L'idée : les montagnes russes
 
-Un récit d'aventure est un grand huit. On monte lentement (on prépare le danger), on bascule (l'action), on reprend son souffle, puis on remonte. L'auteur joue avec le **rythme** : il ralentit avant le danger pour faire monter le **suspense**, puis il accélère.
-
-## Le héros et l'aventure
+Un récit d'aventure fonctionne comme des montagnes russes. On monte lentement (le départ), puis tout s'accélère : chute, virage, nouvelle montée, nouvelle chute. Le lecteur ne sait jamais quand viendra la prochaine descente, et c'est ce qui le tient.
 
 <div class="encadre">
 
-Le **récit d'aventure** emmène un héros loin de son quotidien, dans un lieu inconnu (île déserte, mer, jungle, espace), où il affronte des **dangers** : tempêtes, pirates, bêtes sauvages, trahisons. Il en sort transformé.
+**Récit d'aventure** : récit dans lequel un héros quitte son monde habituel et affronte des dangers dans un lieu inconnu.
+**Péripétie** : événement qui relance l'action et modifie la situation du héros.
+**Suspense** : attente inquiète du lecteur, qui veut savoir ce qui va arriver.
+**Exotisme** : goût pour les pays lointains et différents.
 
 </div>
 
-Exemples : Robinson Crusoé (Defoe), L'Île au trésor (Stevenson), Vingt mille lieues sous les mers et Le Tour du monde en quatre-vingts jours (Jules Verne).
+## Les ingrédients du genre
 
-## Le narrateur
+<div class="etape o">
 
-- Récit à la **3e personne** : le narrateur est extérieur à l'histoire.
-- Récit à la **1re personne** : le narrateur est un personnage (Robinson raconte sa propre histoire).
+- **Un départ** : le héros quitte sa maison, par choix ou par force (un naufrage, une carte trouvée, un pari).
+- **Un ailleurs** : océan, île déserte, jungle, fond des mers, désert.
+- **Des dangers** : tempêtes, pirates, bêtes sauvages, trahisons.
+- **Une transformation** : le héros revient changé, plus courageux ou plus sage.
 
-## Le rythme
+</div>
 
-- **Scène** : le temps du récit est proche du temps de l'histoire (dialogue, combat raconté en détail).
-- **Sommaire** : on résume beaucoup de temps en peu de mots (« Trois semaines passèrent »).
-- **Ellipse** : on saute un moment (« Le lendemain… »).
-- **Pause** : l'histoire s'arrête pour une description.
+## Les grands romans d'aventure
 
-## Le suspense
+- **Daniel Defoe**, *Robinson Crusoé* (1719) : un naufragé survit seul pendant des années sur une île.
+- **Robert Louis Stevenson**, *L'Île au trésor* (1883) : le jeune Jim Hawkins part chercher un trésor avec un équipage où se cache le pirate Long John Silver.
+- **Jules Verne**, *Vingt mille lieues sous les mers* (1870) et *Le Tour du monde en quatre-vingts jours* (1872) : la science et le voyage se mêlent.
+- **Jack London**, *L'Appel de la forêt* (1903) : un chien vit l'aventure du Grand Nord.
 
-L'auteur crée le suspense en retardant l'action, en multipliant les indices inquiétants, en coupant le chapitre au moment critique.
+## Comment l'auteur crée le suspense
+
+- Il **coupe** un chapitre au moment critique.
+- Il **retarde** l'information : un bruit, une ombre, puis seulement après la révélation.
+- Il fait **parler un narrateur** qui en sait plus et laisse entendre que le pire arrive : « Si j'avais su ce qui m'attendait… ».
+- Il **accélère le rythme** : phrases courtes, verbes d'action, passé simple.
+
+## Le héros et le narrateur
+
+Souvent, le héros raconte lui-même son aventure à la **première personne**, des années plus tard : c'est le cas de Jim Hawkins ou de Robinson. Le lecteur vit les dangers avec lui, mais sait qu'il a survécu. Le suspense porte donc sur **comment** il s'en sort, pas sur **si** il s'en sort.
+
+## Document : le début de Vingt mille lieues sous les mers
+
+> « L'année 1866 fut marquée par un événement bizarre, un phénomène inexpliqué et inexplicable que personne n'a sans doute oublié. »
+> <cite>Jules Verne, Vingt mille lieues sous les mers (1870)</cite>
+
+**Ce que montre ce document** : dès la première phrase, Verne lance le mystère. Les adjectifs « bizarre », « inexpliqué », « inexplicable » s'accumulent et on ne sait toujours pas de quoi il s'agit. Le narrateur, le professeur Aronnax, affirme que « personne n'a oublié » : il donne l'impression d'un fait réel. Le lecteur veut savoir ce qu'est ce phénomène, et c'est ce qui lance la lecture.
+
+## Exemple guidé
+
+Consigne : écris le début d'une péripétie en mer.
+
+1. Pose le calme : « La mer était plate depuis trois jours. »
+2. Introduis un signe : « Vers midi, le ciel devint jaune. »
+3. Accélère : « Le vent tomba. Puis il revint, d'un coup. Le mât craqua. »
+4. Coupe au pire moment : « C'est alors que je vis la vague. »
 
 ## Les pièges
 
-- Narrateur et auteur sont deux personnes différentes.
-- Une ellipse saute du temps, un sommaire le résume.
-- Le héros d'aventure n'est pas forcément sans peur : il apprend à la dominer.
+- Une péripétie n'est pas un détail : elle change la situation du héros.
+- L'exotisme n'est pas seulement un décor : il met le héros face à l'inconnu.
+- Le récit d'aventure n'est pas forcément du merveilleux : chez Verne, tout s'appuie sur la science.
