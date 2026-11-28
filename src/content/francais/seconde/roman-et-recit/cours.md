@@ -14,45 +14,67 @@ pdf:
 suivant: theatre
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Dans un même roman, on entre parfois dans la tête d'un personnage, puis on survole la ville entière, puis on ne voit qu'une silhouette de loin. Qui voit, et pourquoi le narrateur change-t-il de regard ?
+Le roman est le genre le plus lu, et le plus libre : il peut raconter une vie entière ou une seule journée, adopter la voix d'un personnage ou d'un narrateur extérieur. Ce chapitre donne les outils pour analyser un récit : narrateur et points de vue, organisation du temps, description et portrait. Il retrace aussi les grandes étapes du roman du XVIIIe au XXIe siècle.
 
 ## L'idée : les trois caméras
 
-Un réalisateur peut filmer une scène avec trois caméras. Une caméra sur l'épaule d'un personnage : on voit ce qu'il voit, on entend ses pensées (**point de vue interne**). Une caméra fixe dans un coin : on voit les gestes, sans rien savoir des pensées (**point de vue externe**). Une caméra qui vole partout et sait tout, même le passé et l'avenir (**point de vue omniscient**).
-
-## Narrateur et points de vue
+Un réalisateur peut filmer une scène de trois façons : avec une **caméra au-dessus de tout**, qui voit tout et entre dans tous les esprits ; avec une **caméra sur l'épaule** d'un personnage, qui ne montre que ce qu'il voit ; avec une **caméra de surveillance**, qui montre les gestes mais jamais les pensées. Ce sont les trois points de vue du roman.
 
 <div class="encadre">
 
-| Point de vue | Le narrateur… |
-|---|---|
-| omniscient | sait tout, pensées de tous, passé, avenir |
-| interne | voit à travers un personnage, ne sait que ce qu'il sait |
-| externe | voit de l'extérieur, comme un témoin |
+**Auteur** : personne réelle qui écrit. **Narrateur** : voix qui raconte, à l'intérieur du livre. Ce ne sont pas la même chose.
+**Focalisation zéro** (ou point de vue omniscient) : le narrateur sait tout, passé, avenir, pensées de chacun.
+**Focalisation interne** : on voit à travers les yeux d'un personnage.
+**Focalisation externe** : on voit de l'extérieur, sans accès aux pensées.
 
 </div>
 
-Le **narrateur** peut être un personnage (récit à la 1re personne) ou extérieur à l'histoire (3e personne).
+## Le narrateur
+
+- **Narrateur personnage**, à la première personne : il raconte sa propre histoire ou celle qu'il a vue.
+- **Narrateur extérieur**, à la troisième personne : il ne fait pas partie de l'histoire.
+- Le narrateur peut **intervenir** pour juger ou commenter, ou au contraire s'effacer.
 
 ## Le temps du récit
 
-- **Ordre** : chronologique, ou avec retours en arrière (**analepse**) et anticipations (**prolepse**).
-- **Vitesse** : scène, sommaire, ellipse, pause descriptive.
+<div class="etape o">
+
+- **Ordre** : récit chronologique, ou avec des **retours en arrière** (analepses) et des **anticipations** (prolepses).
+- **Vitesse** : une **ellipse** saute des années ; un **sommaire** résume ; une **scène** raconte en temps réel, souvent avec des dialogues ; une **pause** arrête l'action pour une description.
+- **Temps verbaux** : passé simple pour les actions, imparfait pour l'arrière-plan.
+
+</div>
 
 ## Description et portrait
 
-La description situe, crée une atmosphère, et révèle souvent le caractère d'un personnage ou son milieu social.
+La description n'est pas un décor décoratif. Elle **situe** l'action, **caractérise** un personnage par ce qui l'entoure (la pension Vauquer dans *Le Père Goriot* annonce la misère de ses habitants), crée une **atmosphère**, ou **annonce** la suite.
 
 ## Les grands repères
 
-- XVIIIe : roman épistolaire, roman philosophique (Voltaire, Candide).
-- XIXe : **réalisme** (Balzac, Stendhal, Flaubert) et **naturalisme** (Zola, qui étudie l'influence du milieu et de l'hérédité).
-- XXe et XXIe : le roman se renouvelle (Proust, Camus, Duras, le Nouveau Roman), récits fragmentés, narrateurs peu fiables.
+- **XVIIIe** : le roman se libère, avec le roman épistolaire (Laclos, *Les Liaisons dangereuses*, 1782) et le conte philosophique (Voltaire, *Candide*).
+- **XIXe** : le **réalisme** (Balzac, *Le Père Goriot*, 1835 ; Stendhal, *Le Rouge et le Noir*, 1830 ; Flaubert, *Madame Bovary*, 1857) et le **naturalisme** (Zola, *Germinal*, 1885), qui étudie l'influence du milieu et de l'hérédité.
+- **XXe** : remise en question du personnage et de l'intrigue (Proust, Camus, *L'Étranger*, 1942 ; le Nouveau Roman).
+- **XXIe** : récits de soi, romans de l'enquête et de l'histoire (Annie Ernaux, Laurent Mauvignier).
+
+## Document : le roman comme miroir
+
+> « Un roman est un miroir qui se promène sur une grande route. »
+> <cite>Stendhal, Le Rouge et le Noir, livre II, chapitre 19 (1830)</cite>
+
+**Ce que montre ce document** : Stendhal définit le roman réaliste par une image. Le miroir reflète ce qu'il croise, beau ou laid : le romancier montre la société telle qu'elle est. Il ajoute aussitôt qu'on ne doit pas accuser le miroir de refléter la boue de la route. Autrement dit, si le roman montre l'ambition, l'hypocrisie ou la misère, ce n'est pas la faute de l'écrivain, mais celle de la société.
+
+## Exemple guidé
+
+Question : quel est le point de vue dans « Julien regardait la salle immense ; il lui semblait que tous les yeux se tournaient vers lui » ?
+
+1. On a accès à ce que **perçoit** Julien (« il lui semblait ») : c'est sa vision.
+2. Rien n'indique ce que pensent réellement les autres.
+3. C'est une **focalisation interne**.
 
 ## Les pièges
 
-- Point de vue interne n'est pas forcément « je ».
-- Analepse (retour en arrière) et prolepse (anticipation).
-- Naturalisme : réalisme poussé, avec une ambition presque scientifique.
+- Ne confonds jamais auteur et narrateur.
+- Un roman à la troisième personne peut être en focalisation interne.
+- Réalisme et naturalisme sont proches, mais le naturalisme insiste sur l'hérédité et le milieu.
