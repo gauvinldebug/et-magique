@@ -1,0 +1,37 @@
+exercices:
+- titre: Frise
+  difficulte: 1
+  type: application
+  enonce: 'Classe : Zama, Cannes, destruction de Carthage, début de la première guerre punique.'
+  indice: Du plus ancien au plus récent.
+  etapes:
+  - type: calcul
+    titre: Ordre
+    texte: 264, 216, 202, 146 av. J.-C.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Plus d'un siècle de guerres.</mark>
+- titre: Analyser
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi le vers d'Horace emploie-t-il deux fois le verbe capere ?
+  indice: Deux sens du verbe prendre.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Capta : prise par les armes. Cepit : a séduit, a conquis par la culture.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le jeu de mots montre le renversement : le vaincu devient vainqueur.</mark>'
+- titre: Une conquête à sens unique ?
+  difficulte: 3
+  type: piege
+  enonce: « Rome a imposé sa culture aux peuples conquis. » Nuance cette phrase.
+  indice: Pense à la Grèce et aux dieux orientaux.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Ne voir que la romanisation.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Rome a aussi adopté la culture grecque et des cultes orientaux (Isis, Mithra) : les échanges vont dans les deux sens.</mark>'

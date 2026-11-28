@@ -1,0 +1,37 @@
+exercices:
+- titre: Les thèses de Lucrèce
+  difficulte: 1
+  type: application
+  enonce: Résume en trois phrases ce que Lucrèce dit des atomes, des dieux et de la mort.
+  indice: Épicurisme.
+  etapes:
+  - type: calcul
+    titre: Résumé
+    texte: Tout est fait d'atomes et de vide. Les dieux vivent loin et ne s'occupent pas de nous. L'âme se disperse à la mort, donc la mort n'est pas à craindre.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le savoir délivre de la peur.</mark>
+- titre: Religion et superstition
+  difficulte: 2
+  type: methode
+  enonce: Comment Cicéron distingue-t-il religio et superstitio ?
+  indice: Utilité pour la cité, peur irrationnelle.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La religion est un ensemble de rites utiles à la cité ; la superstition est une crainte excessive et irrationnelle des dieux.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cicéron critique la divination mais garde la religion civique.</mark>
+- titre: Les chrétiens
+  difficulte: 3
+  type: piege
+  enonce: « Pline persécute les chrétiens à cause de leurs crimes. » Corrige.
+  indice: Que dit Pline ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Inventer des crimes que Pline ne trouve pas.
+  - type: conc
+    titre: Correction
+    texte: <mark>Pline ne trouve pas de crimes ; il punit le refus obstiné de sacrifier aux dieux et à l'empereur.</mark>

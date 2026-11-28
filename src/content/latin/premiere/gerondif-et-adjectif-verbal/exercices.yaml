@@ -1,0 +1,37 @@
+exercices:
+- titre: Former
+  difficulte: 1
+  type: application
+  enonce: Donne le génitif du gérondif et l'adjectif verbal de *video*, *dico*, *audio*.
+  indice: Radical + -nd- ou -end-.
+  etapes:
+  - type: calcul
+    titre: Formes
+    texte: videndi, videndus ; dicendi, dicendus ; audiendi, audiendus.
+  - type: conc
+    titre: Réponse
+    texte: <mark>-end- pour la 3e et la 4e conjugaison.</mark>
+- titre: Le but
+  difficulte: 2
+  type: methode
+  enonce: 'Traduis : *Milites ad oppidum oppugnandum venerunt.* (oppugno, as, are : attaquer)'
+  indice: Adjectif verbal accordé.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Oppugnandum : adjectif verbal accordé avec oppidum (accusatif neutre), après ad : but.'
+  - type: conc
+    titre: Traduction
+    texte: <mark>Les soldats vinrent pour attaquer la ville.</mark>
+- titre: L'obligation
+  difficulte: 3
+  type: piege
+  enonce: 'Traduis : *Patria nobis defendenda est.* Un élève écrit « La patrie a été défendue par nous ». Corrige.'
+  indice: Adjectif verbal avec esse.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Il a pris l'adjectif verbal pour un participe parfait.
+  - type: conc
+    titre: Correction
+    texte: <mark>« Nous devons défendre la patrie. »</mark>

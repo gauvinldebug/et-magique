@@ -1,0 +1,37 @@
+questions:
+- question: Un dactyle est formé de…
+  choix:
+  - une longue et deux brèves
+  - deux longues
+  - une brève et une longue
+  - trois brèves
+  bonne: 0
+  explication: – ∪ ∪.
+  revoir: cours
+- question: Dans l'hexamètre, le cinquième pied est presque toujours…
+  choix:
+  - un dactyle
+  - un spondée
+  - un trochée
+  - un iambe
+  bonne: 0
+  explication: Règle de l'hexamètre.
+  revoir: cours
+- question: Une syllabe est longue par position quand…
+  choix:
+  - sa voyelle est suivie de deux consonnes
+  - elle finit un mot
+  - elle commence le vers
+  - elle a un accent
+  bonne: 0
+  explication: Arma.
+  revoir: cours
+- question: Le distique élégiaque associe…
+  choix:
+  - un hexamètre et un pentamètre
+  - deux hexamètres
+  - deux alexandrins
+  - un hexamètre et un trochée
+  bonne: 0
+  explication: Poésie amoureuse.
+  revoir: cours

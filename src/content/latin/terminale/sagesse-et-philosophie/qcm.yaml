@@ -1,0 +1,37 @@
+questions:
+- question: Sénèque est un philosophe…
+  choix:
+  - stoïcien
+  - épicurien
+  - platonicien
+  - sceptique
+  bonne: 0
+  explication: Lettres à Lucilius.
+  revoir: cours
+- question: Carpe diem est d'…
+  choix:
+  - Horace
+  - Sénèque
+  - Lucrèce
+  - Cicéron
+  bonne: 0
+  explication: Odes.
+  revoir: cours
+- question: Carpe signifie…
+  choix:
+  - cueille
+  - profite
+  - mange
+  - oublie
+  bonne: 0
+  explication: Comme un fruit.
+  revoir: cours
+- question: Sénèque meurt en 65 sur ordre de…
+  choix:
+  - Néron
+  - Auguste
+  - Caligula
+  - Trajan
+  bonne: 0
+  explication: Conjuration de Pison.
+  revoir: cours

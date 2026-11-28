@@ -1,0 +1,37 @@
+exercices:
+- titre: Identifier la valeur
+  difficulte: 1
+  type: application
+  enonce: 'Donne la valeur : *Si vales, bene est* ; *Si adesses, laetus essem* ; *Si dicas, credam*.'
+  indice: Mode et temps.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: Réel ; irréel du présent ; potentiel.
+  - type: conc
+    titre: Traduction
+    texte: <mark>Si tu vas bien, c'est bien ; si tu étais là, je serais heureux ; si tu le disais, je le croirais.</mark>
+- titre: Concessive
+  difficulte: 2
+  type: methode
+  enonce: 'Traduis : *Quamquam hostes plures erant, Romani tamen vicerunt.*'
+  indice: Quamquam + indicatif, tamen.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Quamquam erant : fait réel. Plures : plus nombreux. Tamen : cependant.'
+  - type: conc
+    titre: Traduction
+    texte: <mark>Bien que les ennemis fussent plus nombreux, les Romains vainquirent cependant.</mark>
+- titre: L'irréel
+  difficulte: 3
+  type: piege
+  enonce: Un élève traduit *Si Cicero viveret, rem publicam defenderet* par « Si Cicéron vivait (autrefois), il défendait la République ». Corrige.
+  indice: Subjonctif imparfait.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Il a pris l'irréel du présent pour un passé.
+  - type: conc
+    titre: Correction
+    texte: <mark>« Si Cicéron vivait (aujourd'hui), il défendrait la République. »</mark>

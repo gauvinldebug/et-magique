@@ -1,0 +1,37 @@
+exercices:
+- titre: Traduire Phèdre
+  difficulte: 1
+  type: application
+  enonce: 'Traduis : *Ad rivum eundem lupus et agnus venerant, siti compulsi.* (rivus, i : le ruisseau ; idem, eadem, idem : le même ; sitis, is : la soif ; compello, compulsum : pousser)'
+  indice: Venerant est un plus-que-parfait.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: 'Lupus et agnus : sujets. Venerant : plus-que-parfait de venio. Siti : ablatif de cause. Compulsi : participe accordé avec les sujets.'
+  - type: conc
+    titre: Traduction
+    texte: <mark>Un loup et un agneau étaient venus au même ruisseau, poussés par la soif.</mark>
+- titre: La morale
+  difficulte: 2
+  type: methode
+  enonce: Explique pourquoi les arguments de l'agneau ne servent à rien.
+  indice: Le loup cherche-t-il la vérité ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le loup a décidé de manger l'agneau ; il change d'accusation à chaque réponse.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La force n''a pas besoin de raisons : elle cherche seulement des prétextes.</mark>'
+- titre: Les deux Pline
+  difficulte: 3
+  type: piege
+  enonce: « Pline l'Ancien a décrit dans une lettre l'éruption du Vésuve où il est mort. » Corrige.
+  indice: Qui a écrit la lettre ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre l'oncle et le neveu.
+  - type: conc
+    titre: Correction
+    texte: <mark>C'est son neveu, Pline le Jeune, qui raconte dans une lettre la mort de son oncle lors de l'éruption de 79.</mark>

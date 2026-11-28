@@ -1,0 +1,37 @@
+exercices:
+- titre: Former
+  difficulte: 1
+  type: application
+  enonce: Donne le comparatif et le superlatif de *longus*, *acer*, *facilis*, *bonus*.
+  indice: Attention aux adjectifs en -er, -ilis et aux irréguliers.
+  etapes:
+  - type: calcul
+    titre: Formes
+    texte: longior, longissimus ; acrior, acerrimus ; facilior, facillimus ; melior, optimus.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois règles et des irréguliers à connaître.</mark>
+- titre: Le complément
+  difficulte: 2
+  type: methode
+  enonce: 'Traduis : *Lux clarior est igne.* (lux, lucis : la lumière ; ignis, is : le feu ; clarus : brillant)'
+  indice: Ablatif sans quam.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Clarior : comparatif. Igne : ablatif, complément du comparatif.'
+  - type: conc
+    titre: Traduction
+    texte: <mark>La lumière est plus brillante que le feu.</mark>
+- titre: Superlatif absolu
+  difficulte: 3
+  type: piege
+  enonce: 'Traduis : *Caesar dux fortissimus erat.* Un élève écrit « César était le chef le plus courageux ». Discute.'
+  indice: Y a-t-il un complément ?
+  etapes:
+  - type: piege
+    titre: Le piège
+    texte: Sans complément, le superlatif est souvent absolu.
+  - type: conc
+    titre: Traduction
+    texte: <mark>« César était un chef très courageux. »</mark>

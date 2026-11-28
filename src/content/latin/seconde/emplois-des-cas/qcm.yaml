@@ -1,0 +1,37 @@
+questions:
+- question: Romae signifie…
+  choix:
+  - à Rome (sans mouvement)
+  - vers Rome
+  - de Rome
+  - les Romains
+  bonne: 0
+  explication: Locatif.
+  revoir: cours
+- question: Mihi est equus signifie…
+  choix:
+  - j'ai un cheval
+  - le cheval est moi
+  - je suis un cheval
+  - donne-moi un cheval
+  bonne: 0
+  explication: Datif de possession.
+  revoir: cours
+- question: 'Gladio pugnat : gladio est un ablatif…'
+  choix:
+  - de moyen
+  - de temps
+  - de lieu
+  - d'accompagnement
+  bonne: 0
+  explication: Avec une épée.
+  revoir: cours
+- question: Tres annos exprime…
+  choix:
+  - la durée
+  - le moment
+  - la direction
+  - la cause
+  bonne: 0
+  explication: Accusatif de durée.
+  revoir: cours

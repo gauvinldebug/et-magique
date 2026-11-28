@@ -799,5 +799,27 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'subjonctif-ut-et-cum', titre: 'Le subjonctif, ut et cum' },
       { slug: 'empire-romain-et-heritage', titre: "L'Empire romain et son héritage" },
     ],
+    seconde: [
+      { slug: 'emplois-des-cas', titre: 'Les emplois des cas' },
+      { slug: 'comparatif-et-superlatif', titre: 'Le comparatif et le superlatif' },
+      { slug: 'relatif-et-interrogatif', titre: "Le pronom relatif et l'interrogatif" },
+      { slug: 'homme-et-animal', titre: "L'homme et l'animal" },
+      { slug: 'mediterranee-conflits-echanges', titre: 'Méditerranée : conflits, influences et échanges' },
+      { slug: 'dieux-et-hommes', titre: 'Dieux et hommes' },
+    ],
+    premiere: [
+      { slug: 'subjonctif-et-concordance', titre: 'Le subjonctif et la concordance des temps' },
+      { slug: 'discours-indirect', titre: "L'interrogative indirecte et le discours indirect" },
+      { slug: 'gerondif-et-adjectif-verbal', titre: "Le gérondif et l'adjectif verbal" },
+      { slug: 'voyager-explorer-decouvrir', titre: 'Voyager, explorer, découvrir' },
+      { slug: 'croire-savoir-douter', titre: 'Croire, savoir, douter' },
+    ],
+    terminale: [
+      { slug: 'conditionnelles-et-concessives', titre: 'Les propositions conditionnelles et concessives' },
+      { slug: 'metrique-hexametre', titre: "La métrique : l'hexamètre et le distique" },
+      { slug: 'pouvoir-et-cite', titre: 'Le pouvoir et la cité' },
+      { slug: 'sagesse-et-philosophie', titre: 'Sagesse et philosophie à Rome' },
+      { slug: 'amour-et-poesie', titre: "L'amour et la poésie" },
+    ],
   },
 };

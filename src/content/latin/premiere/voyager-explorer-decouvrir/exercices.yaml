@@ -1,0 +1,37 @@
+exercices:
+- titre: Traduire
+  difficulte: 1
+  type: application
+  enonce: 'Traduis : *Troiae qui primus ab oris Italiam venit.* (ora, ae : le rivage ; primus : le premier)'
+  indice: Qui reprend virum.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: 'Qui : relatif, sujet de venit. Ab oris Troiae : depuis les rivages de Troie. Italiam : accusatif de direction.'
+  - type: conc
+    titre: Traduction
+    texte: <mark>Qui, le premier, vint des rivages de Troie en Italie.</mark>
+- titre: Didon
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi Énée quitte-t-il Didon ?
+  indice: Le destin et les dieux.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Mercure, envoyé par Jupiter, rappelle à Énée qu'il doit fonder l'origine de Rome en Italie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le devoir (pietas) envers le destin passe avant l'amour.</mark>
+- titre: Un regard neutre ?
+  difficulte: 3
+  type: piege
+  enonce: « César décrit les Gaulois de manière objective. » Discute.
+  indice: Qui écrit, et pourquoi ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Oublier que César est le conquérant.
+  - type: conc
+    titre: Correction
+    texte: <mark>César observe, mais il écrit aussi pour justifier sa guerre et sa gloire. Son regard n'est pas neutre.</mark>

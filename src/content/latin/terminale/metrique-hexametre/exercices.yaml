@@ -1,0 +1,37 @@
+exercices:
+- titre: Longue ou brève
+  difficulte: 1
+  type: application
+  enonce: 'Indique si la première syllabe est longue et pourquoi : *arma*, *rosae* (2e syllabe), *pater*, *lux*.'
+  indice: Nature ou position.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: 'Ar- : longue par position (r + m). -ae : longue par nature (diphtongue). Pa- : brève. Lux : longue par position (x = deux consonnes).'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux consonnes ou une diphtongue rendent la syllabe longue.</mark>
+- titre: Scander
+  difficulte: 2
+  type: methode
+  enonce: 'Scande : *Arma virumque cano, Troiae qui primus ab oris.*'
+  indice: 'Commence par la fin : les deux derniers pieds.'
+  etapes:
+  - type: methode
+    titre: Découpage
+    texte: Ar-ma vi | rum-que ca | nō Trō | iae quī | prī-mus ab | ō-ris.
+  - type: conc
+    titre: Schéma
+    texte: <mark>Dactyle, dactyle, spondée, spondée, dactyle, spondée.</mark>
+- titre: L'élision
+  difficulte: 3
+  type: piege
+  enonce: Un élève compte 17 syllabes dans *Odi et amo. Quare id faciam, fortasse requiris* et n'arrive pas à scander. Pourquoi ?
+  indice: Voyelle devant voyelle.
+  etapes:
+  - type: piege
+    titre: L'oubli
+    texte: Il n'a pas fait les élisions odi et et quare id.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Après élision, il reste 15 syllabes, qui se répartissent en six pieds : dactyle, spondée, dactyle, spondée, dactyle, spondée.</mark>'

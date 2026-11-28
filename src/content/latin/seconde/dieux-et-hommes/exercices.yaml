@@ -1,0 +1,37 @@
+exercices:
+- titre: Grecs et Romains
+  difficulte: 1
+  type: application
+  enonce: 'Donne le nom romain de : Zeus, Athéna, Arès, Aphrodite, Poséidon.'
+  indice: Tableau du cours.
+  etapes:
+  - type: calcul
+    titre: Réponses
+    texte: Jupiter, Minerve, Mars, Vénus, Neptune.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les Romains ont assimilé les dieux grecs.</mark>
+- titre: Do ut des
+  difficulte: 2
+  type: methode
+  enonce: Explique la formule *do ut des* et ce qu'elle dit de la religion romaine.
+  indice: Ut + subjonctif.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Do : je donne. Ut des : pour que tu donnes, but.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La religion est un échange : l''homme offre des rites, les dieux accordent leur protection.</mark>'
+- titre: La piété
+  difficulte: 3
+  type: piege
+  enonce: « Les Romains étaient pieux parce qu'ils avaient une foi très profonde. » Nuance.
+  indice: Qu'est-ce que la pietas ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Projeter sur Rome une idée moderne de la foi.
+  - type: conc
+    titre: Correction
+    texte: <mark>La pietas romaine consiste à accomplir exactement les rites et ses devoirs envers les dieux, la patrie et la famille.</mark>

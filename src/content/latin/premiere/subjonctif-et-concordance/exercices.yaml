@@ -1,0 +1,37 @@
+exercices:
+- titre: Former
+  difficulte: 1
+  type: application
+  enonce: Donne la 3e personne du singulier des quatre temps du subjonctif actif de *capio, is, ere, cepi*.
+  indice: Présent en -a-, imparfait sur l'infinitif, parfait en -erit, plus-que-parfait en -isset.
+  etapes:
+  - type: calcul
+    titre: Formes
+    texte: capiat, caperet, ceperit, cepisset.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux temps sur l'infectum, deux sur le perfectum.</mark>
+- titre: La concordance
+  difficulte: 2
+  type: methode
+  enonce: 'Traduis : *Scio quid feceris* et *Sciebam quid faceres*.'
+  indice: Primaire ou secondaire ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Scio : présent, feceris : antériorité. Sciebam : imparfait, faceres : simultanéité.'
+  - type: conc
+    titre: Traduction
+    texte: <mark>Je sais ce que tu as fait ; je savais ce que tu faisais.</mark>
+- titre: Principale au subjonctif
+  difficulte: 3
+  type: piege
+  enonce: 'Traduis : *Ne desperaveris !* Un élève écrit « Tu n''as pas désespéré ». Corrige.'
+  indice: Ne + subjonctif parfait.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Il a pris le subjonctif parfait pour un indicatif passé.
+  - type: conc
+    titre: Correction
+    texte: '<mark>« Ne désespère pas ! » : c''est une défense.</mark>'
