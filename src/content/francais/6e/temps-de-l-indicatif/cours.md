@@ -14,63 +14,58 @@ pdf:
 suivant: le-conte
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-« Hier, je regardais la télévision quand le téléphone a sonné. Demain, je rappellerai. » Quatre verbes, quatre façons de situer une action dans le temps. Comment les former et quand les employer ?
+L'**indicatif** est le mode des faits réels, de ce qui est, a été ou sera. Il comprend plusieurs temps : présent, imparfait, passé simple, futur, passé composé… Chacun sert à situer l'action dans le temps et à la présenter d'une certaine façon. Ce chapitre présente les principaux temps de l'indicatif, leur formation et leur emploi.
 
-## L'idée : la frise et l'appareil photo
+## L'idée : la ligne du temps
 
-Imagine une frise avec le moment présent au milieu. Le futur est à droite, le passé à gauche. Dans le passé, il y a deux façons de raconter : le **film** qui dure (l'imparfait : je regardais) et la **photo** d'un instant précis (le passé composé : le téléphone a sonné).
-
-## Les trois groupes
+Imagine une **ligne du temps**. Au milieu, le **présent** : maintenant. À gauche, le **passé** : imparfait, passé simple, passé composé. À droite, le **futur**. Chaque temps de l'indicatif place l'action à un endroit précis de cette ligne.
 
 <div class="encadre">
 
-- **1er groupe** : verbes en -er (sauf aller) : chanter, jouer.
-- **2e groupe** : verbes en -ir qui font -issons avec nous : finir (nous finissons).
-- **3e groupe** : tous les autres : aller, prendre, venir, voir, faire, partir…
+**Temps simple** : le verbe est en un seul mot. *Je chante, je chantais, je chanterai.*
+**Temps composé** : le verbe est formé d'un **auxiliaire** (*avoir* ou *être*) et d'un **participe passé**. *J'ai chanté, je suis venu.*
+Les verbes se rangent en trois **groupes** : 1er groupe (*-er*, sauf *aller*), 2e groupe (*-ir* avec *-issons* : *finir, finissons*), 3e groupe (tous les autres).
 
 </div>
 
 ## Le présent
 
-| | 1er groupe | 2e groupe | 3e groupe (courir) |
-|---|---|---|---|
-| je | chante | finis | cours |
-| tu | chantes | finis | cours |
-| il, elle | chante | finit | court |
-| nous | chantons | finissons | courons |
-| vous | chantez | finissez | courez |
-| ils, elles | chantent | finissent | courent |
+Il exprime ce qui se passe **maintenant**, une **habitude** ou une **vérité générale**.
+- 1er groupe : *-e, -es, -e, -ons, -ez, -ent* : *je chante, nous chantons*.
+- 2e groupe : *-is, -is, -it, -issons, -issez, -issent* : *je finis, nous finissons*.
+- *Être* : *je suis, tu es, il est, nous sommes, vous êtes, ils sont.* *Avoir* : *j'ai, tu as, il a, nous avons, vous avez, ils ont.*
 
-Être : je suis, tu es, il est, nous sommes, vous êtes, ils sont. Avoir : j'ai, tu as, il a, nous avons, vous avez, ils ont.
+## Les temps du passé
 
-## L'imparfait et le futur
+<div class="etape o">
 
-<div class="encadre">
-
-- **Imparfait** : mêmes terminaisons pour tous les verbes : **-ais, -ais, -ait, -ions, -iez, -aient** (je chantais, nous finissions).
-- **Futur simple** : **-rai, -ras, -ra, -rons, -rez, -ront** (je chanterai, je finirai, je prendrai). Certains verbes changent de radical : j'irai, je ferai, je verrai, je serai, j'aurai.
+- **L'imparfait** : pour décrire, raconter une habitude, une action qui dure. Terminaisons : *-ais, -ais, -ait, -ions, -iez, -aient*, pour tous les verbes. *Je chantais, nous finissions, il était.*
+- **Le passé simple** : pour une action **courte et terminée**, dans un récit écrit. 1er groupe : *-ai, -as, -a, -âmes, -âtes, -èrent* (*il chanta*). 2e groupe : *-is, -is, -it, -îmes, -îtes, -irent* (*il finit*).
+- **Le passé composé** : pour une action terminée, surtout à l'oral ou dans un récit au présent. Auxiliaire *avoir* ou *être* au présent + participe. *J'ai chanté, elle est partie.*
 
 </div>
 
-## Le passé composé
+## Le futur
 
-<div class="encadre">
+Il exprime une action **à venir**. On ajoute à l'**infinitif** les terminaisons *-ai, -as, -a, -ons, -ez, -ont* : *je chanterai, nous finirons*. Certains verbes ont un radical irrégulier : *être → je serai, avoir → j'aurai, aller → j'irai, faire → je ferai, venir → je viendrai, voir → je verrai*.
 
-Auxiliaire **être** ou **avoir** au présent + **participe passé** : j'ai chanté, elle est partie, nous avons pris.
+## Imparfait ou passé simple dans un récit ?
 
-</div>
+Dans un récit au passé, les deux temps travaillent ensemble :
+- l'**imparfait** pour le **décor**, les descriptions, ce qui dure : *Il faisait nuit. Le vent soufflait.*
+- le **passé simple** pour les **actions principales**, qui font avancer l'histoire : *Soudain, la porte s'ouvrit. Un homme entra.*
 
-## Les valeurs
+## Exemple guidé
 
-- Présent : ce qui se passe maintenant, une vérité générale (« La Terre tourne »).
-- Imparfait : action qui dure, habitude, description dans le passé.
-- Passé composé : action terminée, ponctuelle.
-- Futur : action à venir.
+*Le Petit Poucet était le plus jeune de sept frères. Ses parents vivaient dans la misère. Un soir, il entendit leur conversation : ils voulaient abandonner les enfants dans la forêt. Le lendemain, il remplit ses poches de petits cailloux blancs. Aujourd'hui encore, on raconte cette histoire aux enfants, et on la racontera longtemps.*
+- Imparfait : *était, vivaient, voulaient* (décor et situation).
+- Passé simple : *entendit, remplit* (actions).
+- Présent : *on raconte* (aujourd'hui) ; futur : *on la racontera*.
 
 ## Les pièges
 
-- Futur -rai, conditionnel -rais.
-- Le 1er groupe au présent : -e, -es, -e (pas de s à je).
-- Il a chanté (avoir) mais il est venu (être).
+- *Il chantat* est faux : au passé simple, le 1er groupe fait **il chanta**.
+- *Je chanterais* (conditionnel) et *je chanterai* (futur) ne s'écrivent pas pareil : remplace par *nous* pour vérifier (*nous chanterions / nous chanterons*).
+- L'imparfait prend **-ions, -iez** à *nous* et *vous* : *nous étudiions*.
