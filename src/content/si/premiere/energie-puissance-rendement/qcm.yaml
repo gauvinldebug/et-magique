@@ -1,0 +1,28 @@
+questions:
+- question: La puissance mécanique de rotation s'écrit…
+  choix:
+  - P = C × ω
+  - P = U × I
+  - P = F × v
+  - P = C / ω
+  bonne: 0
+  explication: Couple × vitesse angulaire.
+  revoir: cours
+- question: Deux composants de rendement 0,8 donnent…
+  choix:
+  - 0,64
+  - 0,8
+  - 1,6
+  - 0,4
+  bonne: 0
+  explication: Produit.
+  revoir: cours
+- question: 1 Wh vaut…
+  choix:
+  - 3 600 J
+  - 1 000 J
+  - 60 J
+  - 3,6 J
+  bonne: 0
+  explication: 1 W pendant 3 600 s.
+  revoir: cours

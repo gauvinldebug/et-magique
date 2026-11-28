@@ -1,0 +1,25 @@
+exercices:
+- titre: Écrire une exigence
+  difficulte: 1
+  type: application
+  enonce: 'Réécris de façon vérifiable : « la trottinette doit être légère ».'
+  indice: Critère et niveau.
+  etapes:
+  - type: calcul
+    titre: Réécriture
+    texte: 'Masse de la trottinette : inférieure ou égale à 12 kg.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une exigence a un critère et une valeur.</mark>
+- titre: Calculer un écart
+  difficulte: 2
+  type: methode
+  enonce: 'Autonomie mesurée : 52 km ; simulée : 58 km ; attendue : 60 km. Conclus.'
+  indice: Deux comparaisons.
+  etapes:
+  - type: methode
+    titre: Calculs
+    texte: 'Attendu : 52 < 60, non conforme. Écart mesuré/simulé : (52 − 58) / 52 ≈ −11,5 %.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le système ne respecte pas l''exigence et le modèle surestime l''autonomie de plus de 10 % : il faut l''affiner.</mark>'

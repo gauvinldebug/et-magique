@@ -1,0 +1,28 @@
+questions:
+- question: Le capteur fait partie de…
+  choix:
+  - la chaîne d'information
+  - la chaîne de puissance
+  - l'alimentation
+  - le transmetteur
+  bonne: 0
+  explication: Acquérir.
+  revoir: cours
+- question: Un réducteur assure la fonction…
+  choix:
+  - transmettre
+  - convertir
+  - distribuer
+  - traiter
+  bonne: 0
+  explication: Adapter le mouvement.
+  revoir: cours
+- question: Le préactionneur…
+  choix:
+  - distribue l'énergie
+  - crée l'énergie
+  - mesure
+  - programme
+  bonne: 0
+  explication: Sur ordre.
+  revoir: cours

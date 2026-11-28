@@ -1,0 +1,25 @@
+exercices:
+- titre: PFD translation
+  difficulte: 1
+  type: application
+  enonce: Un chariot de 50 kg doit accélérer à 2 m/s² sur sol horizontal, frottements 20 N. Force motrice ?
+  indice: ΣF = m a.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: F − 20 = 50 × 2 ; F = 120 N.
+  - type: conc
+    titre: Réponse
+    texte: <mark>120 N.</mark>
+- titre: PFD rotation
+  difficulte: 2
+  type: methode
+  enonce: Un volant d'inertie J = 0,4 kg·m² doit passer de 0 à 100 rad/s en 2 s. Couple nécessaire (sans frottement) ?
+  indice: α = Δω / Δt.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: α = 100 / 2 = 50 rad/s² ; C = 0,4 × 50 = 20 N·m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>20 N·m.</mark>

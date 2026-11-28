@@ -1,0 +1,28 @@
+questions:
+- question: Une exigence doit comporter…
+  choix:
+  - un critère et un niveau mesurable
+  - une solution technique
+  - un prix
+  - un schéma
+  bonne: 0
+  explication: Pour être vérifiable.
+  revoir: cours
+- question: L'écart entre mesuré et simulé renseigne sur…
+  choix:
+  - la fidélité du modèle
+  - le respect du cahier des charges
+  - le prix
+  - le besoin
+  bonne: 0
+  explication: Modèle.
+  revoir: cours
+- question: Le diagramme de blocs internes montre…
+  choix:
+  - les échanges entre composants
+  - les utilisateurs
+  - les exigences
+  - le coût
+  bonne: 0
+  explication: Énergie, information, matière.
+  revoir: cours

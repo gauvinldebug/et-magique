@@ -1,0 +1,25 @@
+exercices:
+- titre: Calculer un moment
+  difficulte: 1
+  type: application
+  enonce: Une clé de 25 cm, force de 80 N perpendiculaire au manche. Moment de serrage ?
+  indice: M = F × d, d en mètres.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: M = 80 × 0,25 = 20 N·m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>20 N·m.</mark>
+- titre: Équilibre
+  difficulte: 2
+  type: methode
+  enonce: 'Une balançoire : enfant de 30 kg à 2 m de l''axe. À quelle distance doit s''asseoir un adulte de 75 kg ?'
+  indice: Moments égaux.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 30 × 9,81 × 2 = 75 × 9,81 × d ; d = 60 / 75 = 0,8 m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>À 0,8 m de l'axe, de l'autre côté.</mark>

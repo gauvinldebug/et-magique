@@ -1,0 +1,28 @@
+questions:
+- question: Le PFD en translation s'écrit…
+  choix:
+  - ΣF = m × a
+  - ΣF = 0
+  - F = m × v
+  - P = F × v
+  bonne: 0
+  explication: Newton.
+  revoir: cours
+- question: Le moment d'inertie s'exprime en…
+  choix:
+  - kg·m²
+  - kg
+  - N·m
+  - rad/s²
+  bonne: 0
+  explication: Inertie en rotation.
+  revoir: cours
+- question: Le couple maximal d'un moteur est fixé par…
+  choix:
+  - la phase d'accélération
+  - la phase à vitesse constante
+  - l'arrêt
+  - le rendement
+  bonne: 0
+  explication: Effort supplémentaire.
+  revoir: cours

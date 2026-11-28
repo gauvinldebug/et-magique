@@ -1,0 +1,25 @@
+exercices:
+- titre: Ouverte ou fermée
+  difficulte: 1
+  type: application
+  enonce: 'Classe : lave-linge à programme fixe, régulateur de vitesse, chauffage avec thermostat, minuteur de cuisine.'
+  indice: Y a-t-il une mesure de la sortie ?
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Boucle ouverte : lave-linge à programme fixe, minuteur. Boucle fermée : régulateur de vitesse, thermostat.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La boucle fermée mesure la sortie.</mark>
+- titre: Lire une réponse
+  difficulte: 2
+  type: methode
+  enonce: Consigne 1 000 tr/min. Le moteur monte à 1 150 tr/min, puis se stabilise à 980 tr/min. Analyse.
+  indice: Dépassement et écart.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Dépassement : (1 150 − 980) / 980 ≈ 17 %. Écart statique : 20 tr/min, soit 2 %.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Stable, précis à 2 %, avec un dépassement notable : le gain est peut-être un peu fort.</mark>'

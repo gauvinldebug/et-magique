@@ -1,0 +1,28 @@
+questions:
+- question: Le moment d'une force s'exprime en…
+  choix:
+  - N·m
+  - N
+  - W
+  - J/s
+  bonne: 0
+  explication: Force × distance.
+  revoir: cours
+- question: Le poids d'un objet de 10 kg vaut environ…
+  choix:
+  - 98 N
+  - 10 N
+  - 1 N
+  - 9,81 kg
+  bonne: 0
+  explication: P = m × g.
+  revoir: cours
+- question: À l'équilibre, la somme des moments…
+  choix:
+  - est nulle
+  - est égale au poids
+  - est maximale
+  - dépend du point
+  bonne: 0
+  explication: PFS.
+  revoir: cours

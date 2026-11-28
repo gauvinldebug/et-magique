@@ -1,0 +1,28 @@
+questions:
+- question: La vitesse d'un point d'un tambour de rayon R vaut…
+  choix:
+  - R × ω
+  - ω / R
+  - R / ω
+  - R + ω
+  bonne: 0
+  explication: v = Rω.
+  revoir: cours
+- question: 1 500 tr/min valent environ…
+  choix:
+  - 157 rad/s
+  - 25 rad/s
+  - 1 500 rad/s
+  - 9 425 rad/s
+  bonne: 0
+  explication: × 2π / 60.
+  revoir: cours
+- question: Un réducteur de rapport 1/10 multiplie le couple par environ…
+  choix:
+  - '10'
+  - 1/10
+  - '1'
+  - '100'
+  bonne: 0
+  explication: Conservation de la puissance.
+  revoir: cours
