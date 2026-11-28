@@ -14,39 +14,68 @@ pdf:
 suivant: nuancer
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-*Look* veut dire regarder, mais *look after* veut dire s'occuper de, et *look up* chercher un mot. Les phrasal verbs sont partout à l'oral, et leur sens n'est pas toujours devinable.
+Les *phrasal verbs* sont des verbes composés d'un verbe et d'une particule (*up, out, off, on, down…*) : *give up, look for, turn off*. Ils sont partout dans l'anglais courant, et leur sens est souvent difficile à deviner. Ce chapitre explique comment ils fonctionnent, comment placer le complément, et donne les plus fréquents classés par particule.
 
-## L'idée : la flèche
+## L'idée : la particule change la direction
 
-La particule est une **flèche** qui donne une direction au verbe : *up* (vers le haut, jusqu'au bout), *down* (vers le bas, refus), *out* (vers l'extérieur, découverte), *off* (séparation, arrêt), *on* (continuation).
+Le verbe donne l'action de base ; la **particule** lui donne une **direction**, comme une flèche. *Look* (regarder) : *look **up*** (lever les yeux, ou chercher dans un dictionnaire), *look **after*** (s'occuper de), *look **for*** (chercher), *look **forward to*** (avoir hâte de).
 
-## Les plus fréquents
-
-<div class="encadre">
-
-| Particule | Exemples |
-|---|---|
-| up | give up (abandonner), grow up (grandir), make up (inventer) |
-| down | turn down (refuser), calm down (se calmer), break down (tomber en panne) |
-| out | find out (découvrir), run out of (manquer de), work out (résoudre, faire du sport) |
-| off | take off (décoller), turn off (éteindre), put off (repousser) |
-| on | carry on (continuer), go on (se passer, continuer) |
-| autres | look after (s'occuper de), get over (se remettre de), come across (tomber sur) |
-
-</div>
-
-## La place du complément
+## Ce que signifient souvent les particules
 
 <div class="etape o">
 
-- Séparables : *turn off the TV / turn the TV off / turn it off*.
-- Inséparables : *look after my sister / look after her*.
+- **up** : vers le haut, ou jusqu'au bout. *stand up, give up* (abandonner), *eat up* (finir de manger), *grow up* (grandir).
+- **down** : vers le bas, ou réduction. *sit down, calm down, turn down* (baisser, refuser).
+- **out** : vers l'extérieur, ou trouver. *go out, find out* (découvrir), *run out of* (manquer de), *work out* (calculer, s'entraîner).
+- **off** : départ, séparation, arrêt. *take off* (décoller, enlever), *turn off* (éteindre), *set off* (partir en voyage).
+- **on** : continuer, mettre en marche. *carry on, go on* (continuer), *turn on* (allumer), *put on* (mettre un vêtement).
+- **back** : retour. *come back, give back* (rendre), *call back* (rappeler).
 
 </div>
 
+Ces tendances aident à deviner, mais beaucoup de phrasal verbs ont un sens **figuré** à apprendre.
+
+## Où placer le complément ?
+
+<div class="encadre">
+
+**Verbes séparables** (la plupart avec *up, off, on, out, down, back*) :
+- le complément nom peut aller **avant ou après** la particule : *Turn off the light* / *Turn the light off* ;
+- un **pronom** se place **obligatoirement entre** le verbe et la particule : *Turn it off*, jamais *Turn off it*.
+
+**Verbes inséparables** (souvent avec une préposition : *look after, look for, get over, come across*) : le complément est **toujours après**. *I'm looking for my keys. I'm looking for them.*
+
+</div>
+
+## Les phrasal verbs à trois éléments
+
+Verbe + particule + préposition, toujours inséparables :
+*look forward to* (avoir hâte de), *get on with* (bien s'entendre avec), *put up with* (supporter), *run out of* (manquer de), *come up with* (trouver une idée), *catch up with* (rattraper).
+*I can't put up with this noise any more. She came up with a great idea.*
+
+## Les plus utiles pour l'oral et l'écrit
+
+| Phrasal verb | Sens |
+|---|---|
+| bring up | élever (un enfant), soulever (un sujet) |
+| carry out | réaliser, mener (une étude) |
+| deal with | traiter, gérer |
+| find out | découvrir |
+| give up | abandonner, arrêter |
+| point out | souligner, faire remarquer |
+| set up | créer, mettre en place |
+| turn out | s'avérer |
+
+*The study was carried out in 2020. It turned out that…* Ces verbes sont précieux dans un essai.
+
+## Exemple guidé
+
+*When I was growing up, my grandmother looked after me every Wednesday. She brought me up with stories about the war. Last year, I found out that she had kept a diary. I couldn't put it down! Now I'm looking forward to setting up a blog to share it.*
+
 ## Les pièges
 
-- Ne pas traduire mot à mot : *put up with* = supporter.
-- Un même verbe peut avoir plusieurs sens : *take off* (décoller, enlever un vêtement).
+- *Turn off it* est faux : avec un pronom, **turn it off**.
+- *Look forward to* est suivi de **-ing** : *I look forward to hearing from you*.
+- Un phrasal verb peut avoir plusieurs sens : *take off* = décoller (avion) ou enlever (vêtement).

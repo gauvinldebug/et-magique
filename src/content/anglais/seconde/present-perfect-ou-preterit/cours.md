@@ -14,39 +14,65 @@ pdf:
 suivant: pluperfect
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Le français utilise le passé composé dans les deux cas. L'anglais oblige à choisir : l'action est-elle coupée du présent, ou compte-t-elle encore ?
+Choisir entre le present perfect (*I have seen*) et le prétérit (*I saw*) est l'une des difficultés majeures de l'anglais pour un francophone, car le français utilise souvent le passé composé dans les deux cas. Ce chapitre explique la logique de chaque temps, les indices qui permettent de choisir, et les cas où le français et l'anglais ne se correspondent pas.
 
-## L'idée : le pont et le fossé
+## L'idée : la boîte fermée et le pont
 
-Le **prétérit** creuse un fossé entre le passé et maintenant : c'est fini, daté. Le **present perfect** construit un pont : le résultat, l'expérience ou la durée arrive jusqu'à aujourd'hui.
+- Le **prétérit** est une **boîte fermée** : l'action est rangée dans un passé **coupé** du présent, à un moment daté ou identifiable. *I saw him yesterday.*
+- Le **present perfect** est un **pont** : il relie une action passée au **moment présent**. Ce qui compte n'est pas « quand », mais « et alors, maintenant ? ». *I've seen this film* (je le connais, inutile de me le raconter).
 
-## Les marqueurs
+## Les indices qui imposent le prétérit
 
 <div class="encadre">
 
-| Prétérit | Present perfect |
-|---|---|
-| yesterday, last…, ago | ever, never, already, yet, just |
-| in 2010, when I was a child | for, since |
-| une date précise | so far, recently, lately |
+Un marqueur qui situe l'action dans un passé **terminé** :
+*yesterday, last week, in 2019, two years ago, when I was a child, at 5 o'clock, on Monday*.
+Une question en **when** : *When did you arrive?* (et non *When have you arrived?*).
+Une personne **décédée** ou une période **terminée** : *Shakespeare wrote 39 plays.*
 
 </div>
 
-## Present perfect be + -ing
+## Les indices qui appellent le present perfect
 
 <div class="etape o">
 
-Pour une activité qui dure jusqu'à maintenant, souvent visible : *I've been waiting for an hour! You look tired: have you been running?*
+- **Une expérience**, sans date : *ever, never, before, once, three times*. *Have you ever been to India?*
+- **Un résultat présent** : *I've lost my keys* (je ne les ai toujours pas). *Someone has eaten my sandwich!*
+- **Une période non terminée** : *today, this week, this year, so far, recently*. *I've drunk three coffees today* (la journée continue).
+- **Une durée jusqu'à maintenant** : *for, since, how long*. *I've lived here for ten years.*
+- **already, yet, just** : *She's just left. Have you finished yet?*
 
 </div>
 
-## Le cas des personnes décédées
+## Comparer
 
-On parle d'une vie terminée au prétérit : *Shakespeare wrote 37 plays.* Mais *J.K. Rowling has written* (elle écrit encore).
+| Prétérit | Present perfect |
+|---|---|
+| *I lived in Rome for two years.* (je n'y vis plus) | *I've lived in Rome for two years.* (j'y vis encore) |
+| *Did you see Tom this morning?* (on est l'après-midi) | *Have you seen Tom this morning?* (c'est encore le matin) |
+| *She wrote three novels.* (elle est morte) | *She's written three novels.* (elle écrit encore) |
+
+## Le schéma d'une conversation
+
+Très souvent, une conversation **commence** au present perfect (on introduit le sujet sans date), puis **passe au prétérit** dès qu'on donne des détails datés.
+*– Have you ever been to New York? – Yes, I have. I went there in 2022. It was amazing.*
+
+## Ce que le français trompe
+
+- « J'ai vu Tom hier » → *I **saw** Tom yesterday* (prétérit, à cause de *yesterday*).
+- « J'habite ici depuis 2015 » → *I'**ve lived** here since 2015* (present perfect, et non présent).
+- « Ça fait trois ans que je joue du piano » → *I've been playing the piano for three years.* (La forme *have been + -ing* insiste sur l'activité qui dure.)
+
+## Exemple guidé
+
+*I've always wanted to visit Scotland, and last summer I finally went there. I stayed in Edinburgh for a week. Since then, I've read a lot about Scottish history and I've started learning a few words of Gaelic. Have you ever been?*
+
+Repère la bascule : *I've always wanted* (expérience reliée au présent) → *I went, I stayed* (dates) → *Since then, I've read* (de ce moment jusqu'à maintenant).
 
 ## Les pièges
 
-- *How long have you lived here?* (depuis combien de temps) ≠ *How long did you live there?* (combien de temps, c'est fini).
-- *This is the first time I've seen…* : present perfect après *the first time*.
+- *I have seen him yesterday* : impossible, un marqueur daté impose le **prétérit**.
+- « Depuis » + situation qui continue : **present perfect**, jamais le présent simple.
+- *When have you…?* est presque toujours faux : **When did you…?**

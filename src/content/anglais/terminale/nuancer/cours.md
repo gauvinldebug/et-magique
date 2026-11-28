@@ -14,42 +14,69 @@ pdf:
 suivant: emphase
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Au lycée, on attend des nuances : affirmer moins, supposer, concéder. C'est ce qui distingue une copie moyenne d'une bonne copie.
+Un bon texte argumenté ou une bonne prise de parole ne se contente pas d'affirmer : il **nuance**. Il distingue ce qui est certain, probable ou seulement possible, il concède des points à l'adversaire et il évite les généralisations. Ce chapitre donne les outils pour exprimer la probabilité, la concession et la prudence en anglais.
 
-## L'idée : le curseur
+## L'idée : le thermomètre de la certitude
 
-Imagine un **curseur** entre 0 % et 100 % de certitude. Chaque mot correspond à une position.
+Imagine un **thermomètre**. En bas, « c'est impossible » ; en haut, « c'est certain ». Entre les deux, toutes les nuances. Savoir placer chaque affirmation à la bonne température, c'est montrer qu'on pense avec précision.
 
-## Les degrés
+## La probabilité avec les modaux
 
-<div class="encadre">
+| Certitude | Modal | Exemple |
+|---|---|---|
+| quasi certain | must | *He must be at home.* |
+| probable | should | *The results should be good.* |
+| possible | may | *It may rain later.* |
+| peu sûr | might, could | *She might accept.* |
+| quasi impossible | can't | *That can't be true.* |
 
-| Certitude | Expressions |
-|---|---|
-| 100 % | will, certainly, be bound to |
-| 90 % | must, definitely, be very likely to |
-| 70 % | should, probably, be likely to |
-| 50 % | may, perhaps, maybe |
-| 30 % | might, could, be unlikely to |
-| 0 % | can't, there's no way |
+Au passé : **modal + have + participe** : *He must have forgotten. She might have left.*
 
-</div>
-
-## Nuancer un avis
+## La probabilité avec d'autres mots
 
 <div class="etape o">
 
-- *It seems that, It appears that.*
-- *To some extent, up to a point* (dans une certaine mesure).
-- *Admittedly, … However, …* (certes… cependant).
-- *Not necessarily.*
+- **Adverbes** : *certainly, definitely* (sans aucun doute), *probably, likely* (vraisemblablement), *possibly, perhaps, maybe*.
+- **Structures avec be** : *be bound to* (être sûr de), *be likely to* (être susceptible de), *be unlikely to*. *Prices are likely to rise. He's bound to win.*
+- **Expressions** : *There's a good chance that…, It's highly unlikely that…, I doubt whether…*
 
 </div>
 
+Attention à l'ordre : *He will probably come* mais *He probably won't come* (*probably* avant *won't*).
+
+## Concéder : reconnaître un point avant de le dépasser
+
+<div class="encadre">
+
+*Admittedly,* (certes,) *It is true that…, Of course…, I must admit that…* suivis de *but / however / yet*.
+*It is true that social media can be addictive. However, they also help people stay in touch.*
+*Although / Even though* + proposition, *despite / in spite of* + nom ou -ing : *Despite its advantages, the plan has serious flaws.*
+
+</div>
+
+## Éviter les généralisations
+
+Au lieu de *All young people are addicted to their phones*, préfère :
+- *Many / most / a majority of young people…*
+- *Young people **tend to** spend a lot of time…*
+- *To some extent, …* (dans une certaine mesure), *In some cases, …*
+- *It seems that…, It appears that…, Studies suggest that…*
+
+## Donner son opinion avec nuance
+
+- Fort : *I am convinced that…, There is no doubt that…*
+- Moyen : *I believe that…, In my view…*
+- Prudent : *I tend to think that…, I'm not entirely sure, but…*
+
+## Exemple guidé
+
+Question : *Will artificial intelligence replace teachers?*
+*It is unlikely that AI will completely replace teachers in the near future. Admittedly, it can already correct exercises and explain lessons. However, a teacher does much more than give information: he or she motivates students and adapts to each of them. AI will probably change the job, and some tasks might disappear, but human contact is bound to remain essential.*
+
 ## Les pièges
 
-- *be likely to* + base : *Prices are likely to rise.*
-- *may be* (verbe) ≠ *maybe* (adverbe).
-- Place de *probably* : *will probably*, *probably won't*.
+- *Maybe* est surtout oral ; à l'écrit, préfère *perhaps* ou *possibly*.
+- *It's possible that he will come* est correct, mais *He may come* est plus naturel.
+- Une concession n'est pas un changement d'avis : elle prépare un **contre-argument**.
