@@ -2,7 +2,7 @@
 // Un QCM : celui d'un chapitre, ou « 10 questions au hasard » sur tout un niveau (tirage = 10).
 // Le score reste sur l'appareil. À la fin : record, image du score à partager, abonnement à la chaîne.
 import { md } from '../lib/markdown';
-import { matiere as getMatiere } from '../data/site';
+import { CHAINE } from '../data/site';
 
 export interface QuestionQcm {
   question: string;
@@ -24,7 +24,7 @@ interface Props {
 const { questions, cle, matiere, titreImage, sousTitreImage, refaire, tirage } = Astro.props;
 const total = tirage ? Math.min(tirage, questions.length) : questions.length;
 const lettres = 'ABCDE';
-const chaine = getMatiere(matiere)?.youtube;
+const chaine = CHAINE;
 ---
 <div class="qcm" data-qcm={cle} data-total={total} data-tirage={tirage} data-titre-image={titreImage} data-sous-titre-image={sousTitreImage} data-matiere={matiere}>
   <div>

@@ -66,8 +66,8 @@ const groupes = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycl
     </nav>
     <div class="b-rq"><Recherche id="rq-entete" placeholder={m ? `Chercher en ${m.nom.toLowerCase()}` : 'Chercher un chapitre'} compact matiere={m ? m.slug : 'toutes'} /></div>
     {yt && (
-      <a class="b-yt" href={yt} target="_blank" rel="noopener" data-umami-event="chaine-entete" aria-label={`La chaîne YouTube ${SITE.nom} (nouvel onglet)`}>
-        <svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0033"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg><span>YouTube</span>
+      <a class="b-yt" href={`${yt}?sub_confirmation=1`} target="_blank" rel="noopener" data-umami-event="chaine-entete" aria-label={`S'abonner à la chaîne YouTube ${SITE.nom} (nouvel onglet)`}>
+        <svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0033"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg><span>S'abonner</span>
       </a>
     )}
     <button type="button" class="b-burger" aria-expanded="false" aria-controls="ph-menu" aria-label="Ouvrir le menu" data-burger><span></span></button>
@@ -152,6 +152,11 @@ const groupes = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycl
   <a href={`/${m ? m.slug : 'maths'}/recherche/`} aria-current={actif === 'recherche' ? 'page' : undefined}>
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>Chercher
   </a>
+  {yt && (
+    <a class="tb-yt" href={`${yt}?sub_confirmation=1`} target="_blank" rel="noopener" data-umami-event="chaine-tabbar" aria-label="S'abonner à la chaîne YouTube (nouvel onglet)">
+      <svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5"/><path d="M11 5.5v9l8-4.5z"/></svg>YouTube
+    </a>
+  )}
 </nav>
 
 <script>

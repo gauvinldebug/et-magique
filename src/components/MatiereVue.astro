@@ -4,7 +4,8 @@
 // Sur /maths/, toutes les listes sont dans la page : la classe du profil s'ouvre, sinon la première en ligne.
 import Recherche from './Recherche.astro';
 import DefiDuJour from './DefiDuJour.astro';
-import { niveauxDe, type Matiere } from '../data/site';
+import ChaineAppel from './ChaineAppel.astro';
+import { niveauxDe, CHAINE, ABONNEMENT, type Matiere } from '../data/site';
 import { AFFICHES } from '../data/affiches';
 import { programmeNiveau } from '../lib/contenu';
 
@@ -17,7 +18,7 @@ const avec = listes.filter((x) => x.liste.some((c) => c.dispo));
 const ouvert = niveau ?? (avec.find((x) => x.n.slug === 'terminale') ?? avec[0] ?? listes[0])?.n.slug;
 const montrees = niveau ? listes.filter((x) => x.n.slug === niveau) : listes;
 const a = AFFICHES[m.slug] ?? { fond: 'var(--bleu)', txt: '#fff', forme: '' };
-const abonnement = m.youtube ? `${m.youtube}?sub_confirmation=1` : '';
+const abonnement = ABONNEMENT;
 const LIMITE = 15;
 // Le trait qui se dessine au défilement, propre à chaque matière.
 const COURBES: Record<string, string> = {
@@ -40,7 +41,7 @@ const courbe = COURBES[m.slug] ?? 'M420 470 Q 760 -160 1240 380';
     <h1>{h1}</h1>
     <p>{chapeau}</p>
     <div class="mv-actions">
-      {m.youtube && <a class="btn jaune" href={m.youtube} target="_blank" rel="noopener" data-umami-event="chaine-matiere">La chaîne YouTube</a>}
+      {CHAINE && <a class="btn jaune" href={CHAINE} target="_blank" rel="noopener" data-umami-event="chaine-matiere">La chaîne YouTube</a>}
       <div class="mv-rq"><Recherche id="rq-matiere" matiere={m.slug} compact placeholder={`Chercher en ${m.nom.toLowerCase()}`} /></div>
     </div>
   </div>
@@ -86,7 +87,7 @@ const courbe = COURBES[m.slug] ?? 'M420 470 Q 760 -160 1240 380';
   </div>
 
   <aside class="mv-cote">
-    {m.youtube && (
+    {CHAINE && (
       <div class="b-carte jaune">
         <span class="k">La chaîne</span>
         <b>Une vidéo par chapitre.</b>
@@ -116,6 +117,8 @@ const courbe = COURBES[m.slug] ?? 'M420 470 Q 760 -160 1240 380';
       : <DefiDuJour matiere={m.slug} niveaux={avec.map((x) => ({ slug: x.n.slug, court: x.n.court }))} />}
   </div>
 )}
+
+<div class="wrap mv-chaine"><ChaineAppel evenement="chaine-matiere-bas" /></div>
 
 <script>
   import { lire } from '../scripts/profil';

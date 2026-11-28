@@ -1,0 +1,34 @@
+---
+// Le relais vers la chaîne YouTube, en bas des pages de chapitre et des pages matières :
+// la dernière vidéo (elle se lance ici), le bouton S'abonner et le lien vers la chaîne.
+import { CHAINE, ABONNEMENT, SITE } from '../data/site';
+import { derniereVideo } from '../lib/contenu';
+interface Props { titre?: string; texte?: string; evenement?: string }
+const { titre = 'Une vidéo par chapitre. Abonne-toi.', texte = 'Les cours en vidéo de la 6e à la terminale, et un Short chaque jour pour réviser en trente secondes.', evenement = 'chaine-appel' } = Astro.props;
+const v = await derniereVideo('maths');
+---
+{CHAINE && (
+  <section class="ca no-print" aria-label="La chaîne YouTube" data-scroll>
+    <svg class="ca-formes" viewBox="0 0 400 300" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+      <circle class="f-rond" cx="350" cy="40" r="110" fill="#F2E94E" />
+    </svg>
+    <div class="ca-txt">
+      <p class="ca-k"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#fff"/><path d="M11 5.5v9l8-4.5z" fill="#D9002A"/></svg>La chaîne {SITE.nom}</p>
+      <h2>{titre}</h2>
+      <p>{texte}</p>
+      <div class="ca-actions">
+        <a class="ca-abo" href={ABONNEMENT} target="_blank" rel="noopener" data-umami-event={evenement}>S'abonner</a>
+        <a class="ca-voir" href={CHAINE} target="_blank" rel="noopener" data-umami-event={`${evenement}-voir`}>Voir toutes les vidéos <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    {v && (
+      <figure class="ca-video">
+        <a class="thumb" href={`https://www.youtube.com/watch?v=${v.id}`} target="_blank" rel="noopener" aria-label={`Regarder : ${v.titre}`} data-umami-event={`${evenement}-video`}>
+          <img src={`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`} alt="" loading="lazy" referrerpolicy="no-referrer" />
+          <span class="play"><i></i></span>
+        </a>
+        <figcaption>Dernière vidéo : {v.titre}</figcaption>
+      </figure>
+    )}
+  </section>
+)}

@@ -1,6 +1,7 @@
 ---
 import Base from './Base.astro';
 import EnteteImpression from '../components/EnteteImpression.astro';
+import ChaineAppel from '../components/ChaineAppel.astro';
 import { programmeNiveau } from '../lib/contenu';
 import { existe } from '../lib/fichiers';
 import type { ChapitreProps } from '../lib/routes';
@@ -93,6 +94,7 @@ const ld = { '@context': 'https://schema.org', '@graph': graphe };
           {apres ? <a class="d" href={`/${matiere.slug}/${niveau.slug}/${apres.slug}/`}><small>Suivant</small>{apres.titre} →</a> : <a class="d" href={`/${matiere.slug}/${niveau.slug}/`}><small>Classe</small>Tous les chapitres →</a>}
         </nav>
       </section>
+      <ChaineAppel evenement="chaine-chapitre" titre={v.youtube ? 'La suite sur la chaîne. Abonne-toi.' : 'La vidéo de ce chapitre arrive. Abonne-toi pour la voir.'} />
       <p class="aide no-print">Une erreur dans cette page ? <a href={`/demandes/?type=erreur&niveau=${niveau.slug}&page=${encodeURIComponent(Astro.url.pathname)}`}>Signale-la</a>, je corrige vite.</p>
     </div>
   </div>
