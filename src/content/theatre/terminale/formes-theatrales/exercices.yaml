@@ -1,0 +1,25 @@
+exercices:
+- titre: Situer
+  difficulte: 1
+  type: application
+  enonce: Une pièce en vers se déroule en un seul lieu, en une journée, autour d'une seule intrigue, sans meurtre montré. Époque ?
+  indice: Les règles.
+  etapes:
+  - type: calcul
+    titre: Indices
+    texte: Trois unités et bienséance.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Théâtre classique, XVIIe siècle.</mark>
+- titre: La bataille d'Hernani
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi la première d'*Hernani* en 1830 a-t-elle déclenché une bataille ?
+  indice: Les règles.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Hugo rompt avec les règles classiques ; partisans et adversaires s'affrontent dans la salle.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est le combat du drame romantique contre le classicisme.</mark>

@@ -1,0 +1,25 @@
+exercices:
+- titre: Nommer la forme
+  difficulte: 1
+  type: application
+  enonce: Un personnage seul dans sa chambre hésite à voix haute entre deux décisions. Forme ?
+  indice: Est-il seul ?
+  etapes:
+  - type: calcul
+    titre: Réponse
+    texte: Seul en scène, il parle pour lui-même.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un monologue, souvent délibératif.</mark>
+- titre: L'objectif
+  difficulte: 2
+  type: methode
+  enonce: Une fille demande à son père la permission de sortir. Formule son objectif et l'obstacle.
+  indice: Ce qu'elle veut obtenir.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Objectif : obtenir l''autorisation. Obstacle : la méfiance du père.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'objectif et l'obstacle guident le jeu.</mark>
