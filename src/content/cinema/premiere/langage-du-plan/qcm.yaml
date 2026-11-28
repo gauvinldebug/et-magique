@@ -1,0 +1,28 @@
+questions:
+- question: Un visage qui remplit le cadre est filmé en…
+  choix:
+  - gros plan
+  - plan moyen
+  - plan d'ensemble
+  - plan américain
+  bonne: 0
+  explication: Plan serré.
+  revoir: cours
+- question: La caméra qui se déplace sur des rails fait…
+  choix:
+  - un travelling
+  - un zoom
+  - un panoramique
+  - une plongée
+  bonne: 0
+  explication: Déplacement.
+  revoir: cours
+- question: Ce qui existe hors du cadre s'appelle…
+  choix:
+  - le hors-champ
+  - le contrechamp
+  - la profondeur
+  - la focale
+  bonne: 0
+  explication: Hors des limites de l'image.
+  revoir: cours

@@ -1,0 +1,25 @@
+exercices:
+- titre: Nommer le plan
+  difficulte: 1
+  type: application
+  enonce: On voit un personnage coupé à mi-cuisse, revolver à la ceinture. Quelle échelle ?
+  indice: Typique du western.
+  etapes:
+  - type: calcul
+    titre: Réponse
+    texte: 'Coupé à mi-cuisse : plan américain.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Plan américain.</mark>
+- titre: Zoom ou travelling ?
+  difficulte: 2
+  type: methode
+  enonce: L'image se resserre sur un visage, mais les objets du fond ne changent pas de position par rapport à lui. Zoom ou travelling ?
+  indice: Le point de vue bouge-t-il ?
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: 'Sans déplacement de la caméra, la perspective reste la même : seule la focale change.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est un zoom.</mark>

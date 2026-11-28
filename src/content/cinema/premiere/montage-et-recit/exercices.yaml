@@ -1,0 +1,25 @@
+exercices:
+- titre: Identifier
+  difficulte: 1
+  type: application
+  enonce: On voit tour à tour un train qui fonce et une voiture bloquée sur les rails. Quel montage ?
+  indice: Deux actions en même temps.
+  etapes:
+  - type: calcul
+    titre: Réponse
+    texte: Les deux actions sont simultanées et alternent.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Montage alterné, qui crée du suspense.</mark>
+- titre: L'effet Koulechov
+  difficulte: 2
+  type: methode
+  enonce: Un même visage neutre est monté après un cercueil, puis après un gâteau d'anniversaire. Qu'en conclut-on ?
+  indice: Le plan précédent oriente.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le spectateur lit tristesse puis joie, alors que le visage n'a pas changé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le sens vient de la juxtaposition des plans.</mark>

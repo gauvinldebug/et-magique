@@ -1,0 +1,25 @@
+exercices:
+- titre: Rapport scène-salle
+  difficulte: 1
+  type: application
+  enonce: Les spectateurs sont assis en cercle autour d'un ring où se joue la pièce. Quel dispositif, quel effet ?
+  indice: Où est le public ?
+  etapes:
+  - type: calcul
+    titre: Réponse
+    texte: Dispositif en arène.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Proximité et impression d'assister à un combat.</mark>
+- titre: Lire un choix
+  difficulte: 2
+  type: methode
+  enonce: '*Le Misanthrope* est joué dans un open space d''entreprise. Quelle lecture ?'
+  indice: Ce qui rapproche les deux mondes.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La cour de Louis XIV devient un monde de bureau où chacun soigne son image.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La pièce parle de l'hypocrisie sociale d'aujourd'hui.</mark>

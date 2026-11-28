@@ -1,0 +1,25 @@
+exercices:
+- titre: Reconnaître un genre
+  difficulte: 1
+  type: application
+  enonce: Une ville la nuit, la pluie, un détective solitaire, une femme mystérieuse, des ombres marquées. Genre ?
+  indice: Années 1940 américaines.
+  etapes:
+  - type: calcul
+    titre: Indices
+    texte: Atmosphère sombre, enquête, personnages types.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Film noir.</mark>
+- titre: Rupture ou erreur ?
+  difficulte: 2
+  type: methode
+  enonce: Dans *À bout de souffle*, des coupes sautent à l'intérieur d'un même plan. Erreur ?
+  indice: Pense à la Nouvelle Vague.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: Godard rompt volontairement avec la continuité classique pour donner une énergie nerveuse.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un choix de mise en scène, pas une erreur.</mark>

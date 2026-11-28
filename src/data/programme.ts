@@ -888,4 +888,24 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'interpreter-et-creer', titre: 'Interpréter, arranger, créer' },
     ],
   },
+  cinema: {
+    premiere: [
+      { slug: 'langage-du-plan', titre: 'Le langage du plan : cadre, échelle, angle, mouvement' },
+      { slug: 'montage-et-recit', titre: 'Le montage et le récit' },
+    ],
+    terminale: [
+      { slug: 'genres-et-auteurs', titre: 'Genres, auteurs et grands mouvements' },
+      { slug: 'analyser-une-sequence', titre: 'Analyser une séquence' },
+    ],
+  },
+  theatre: {
+    premiere: [
+      { slug: 'du-texte-a-la-scene', titre: 'Du texte à la scène' },
+      { slug: 'espace-et-mise-en-scene', titre: 'L\'espace et la mise en scène' },
+    ],
+    terminale: [
+      { slug: 'le-jeu-de-l-acteur', titre: 'Le jeu de l\'acteur' },
+      { slug: 'formes-theatrales', titre: 'Les grandes formes du théâtre' },
+    ],
+  },
 };
