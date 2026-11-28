@@ -14,48 +14,74 @@ pdf:
 suivant: accord-du-participe-passe
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-« Le soleil brillait, les oiseaux chantaient. Soudain, un cri retentit. » Pourquoi deux temps différents dans le même récit ?
+Dans un récit au passé, deux temps se partagent le travail : l'imparfait et le passé simple. Les mélanger au hasard rend un texte confus. Ce chapitre explique à quoi sert chacun, comment ils se conjuguent, et comment les faire travailler ensemble. C'est indispensable pour réussir une rédaction.
 
 ## L'idée : le décor et les acteurs
 
-Au théâtre, il y a le **décor** qui reste en place (la forêt, le château) et les **acteurs** qui bougent devant, l'un après l'autre. Dans un récit au passé, l'**imparfait** peint le décor : descriptions, habitudes, actions qui durent. Le **passé simple** fait avancer l'histoire : actions brèves, successives, qui se détachent.
-
-## Former le passé simple
+Imagine une scène de théâtre. Le **décor** reste en place pendant toute la scène : c'est l'**imparfait**. Les **acteurs** entrent, parlent, sortent, et chaque geste fait avancer l'histoire : c'est le **passé simple**.
 
 <div class="encadre">
 
-| | 1er groupe (-a) | 2e groupe et beaucoup du 3e (-i) | certains du 3e (-u) |
-|---|---|---|---|
-| je | chantai | finis | courus |
-| tu | chantas | finis | courus |
-| il, elle | chanta | finit | courut |
-| nous | chantâmes | finîmes | courûmes |
-| vous | chantâtes | finîtes | courûtes |
-| ils, elles | chantèrent | finirent | coururent |
+**Imparfait** : temps de l'arrière-plan. Il décrit, il explique, il dit ce qui durait ou se répétait.
+**Passé simple** : temps du premier plan. Il raconte les actions principales, limitées dans le temps, qui se succèdent.
 
 </div>
 
-Être : il fut, ils furent. Avoir : il eut, ils eurent. Venir, tenir : il vint, ils vinrent. Faire : il fit. Voir : il vit. Prendre : il prit.
+## Les emplois de l'imparfait
 
-## Former l'imparfait
+- **Description** : « La nuit était froide. Le vent soufflait. »
+- **Habitude** : « Chaque matin, il allait au marché. »
+- **Action en cours** interrompue : « Je lisais quand le téléphone sonna. »
 
-Radical de « nous » au présent + -ais, -ais, -ait, -ions, -iez, -aient. Nous finissons → je finissais.
+## Les emplois du passé simple
 
-## Employer les deux temps
+- **Action unique et terminée** : « Il ouvrit la porte. »
+- **Succession d'actions** : « Elle entra, posa son sac et s'assit. »
+- **Action soudaine** qui interrompt l'imparfait : « …quand le téléphone sonna. »
 
-<div class="encadre">
+## Conjuguer l'imparfait
 
-- **Imparfait** : arrière-plan, description, habitude, action en cours. « Il faisait nuit. Chaque soir, il lisait. »
-- **Passé simple** : premier plan, actions qui se succèdent et font avancer l'histoire. « Il se leva, ouvrit la porte et sortit. »
+C'est le plus simple : on part du radical du présent avec « nous », et on ajoute **-ais, -ais, -ait, -ions, -iez, -aient**. Nous finissons, donc je finissais. Seule exception : être (j'étais).
+
+## Conjuguer le passé simple
+
+Il y a trois séries de terminaisons.
+
+| Verbes | il / elle | ils / elles |
+|---|---|---|
+| en -er (chanter) | chanta | chantèrent |
+| en -i (finir, prendre) | finit, prit | finirent, prirent |
+| en -u (courir, vouloir) | courut, voulut | coururent, voulurent |
+
+<div class="etape o">
+
+- **Verbes en -er** : -ai, -as, -a, -âmes, -âtes, -èrent. Il alla, nous allâmes.
+- **Série en -i** : -is, -is, -it, -îmes, -îtes, -irent. Il fit, il dit, il vit.
+- **Série en -u** : -us, -us, -ut, -ûmes, -ûtes, -urent. Il fut, il eut, il put.
+- **Venir et tenir** sont à part : il vint, ils vinrent ; il tint, ils tinrent.
 
 </div>
 
-Une action en cours (imparfait) peut être interrompue par une action brève (passé simple) : « Il lisait quand on frappa. »
+## Document : une ouverture de conte
+
+> « Il était une fois une petite fille de Village, la plus jolie qu'on eût su voir ; sa mère en était folle, et sa mère-grand plus folle encore. »
+> <cite>Charles Perrault, Le Petit Chaperon rouge (1697)</cite>
+
+**Ce que montre ce document** : tout est à l'imparfait (« était », « était folle »). Perrault pose le décor et présente les personnages, rien n'a encore commencé. Un peu plus loin, quand l'histoire démarre, le passé simple arrive : « Sa mère lui dit… ». L'imparfait installe, le passé simple lance l'action.
+
+## Exemple guidé
+
+Mets les verbes au bon temps : « Il (pleuvoir) depuis une heure. Soudain, quelqu'un (frapper) à la porte. Marie (se lever) et (ouvrir). »
+
+1. « pleuvoir depuis une heure » dure et sert de décor : **pleuvait**.
+2. « Soudain » annonce une action brève : **frappa**.
+3. Deux actions qui se suivent : **se leva**, **ouvrit**.
 
 ## Les pièges
 
-- Je chantai (passé simple), je chantais (imparfait) : tester avec « il » : il chanta, il chantait.
-- Pas d'accent circonflexe à « il finit » au passé simple (il est à l'imparfait du subjonctif : qu'il finît).
-- Ils chantèrent, pas « ils chantairent ».
+- **-ai ou -ais ?** « Je chantai » est au passé simple, « je chantais » à l'imparfait. Pour vérifier, remplace par « il » : il chanta (passé simple), il chantait (imparfait).
+- Les verbes en -er ne prennent jamais -is au passé simple : on écrit « il alla », pas « il allit ».
+- Le passé simple sert à l'écrit ; à l'oral, on utilise le passé composé.
+- Ne mets pas tout à l'imparfait : sans passé simple, il ne se passe rien.
