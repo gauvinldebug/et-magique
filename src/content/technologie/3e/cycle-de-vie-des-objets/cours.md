@@ -54,6 +54,24 @@ Un objet devient **obsolète** quand on le remplace alors qu'il pourrait encore 
 
 L'ordre d'efficacité : d'abord ne pas acheter ou garder plus longtemps, puis réparer et réemployer, enfin recycler. Le recyclage récupère une partie des matériaux mais consomme aussi de l'énergie.
 
+## Étude de cas : le jean
+
+<div class="etape o">
+
+- **Extraction et production des matières** : la culture du coton demande beaucoup d'eau et souvent des pesticides. Les Nations unies estiment qu'il faut environ 7 500 litres d'eau pour produire un jean.
+- **Fabrication** : filage, tissage, teinture (souvent polluante pour les rivières), couture, parfois dans plusieurs pays.
+- **Transport** : par bateau, camion, avion, sur des milliers de kilomètres.
+- **Utilisation** : lavages et séchages consomment eau et électricité. Laver à 30 °C et sécher à l'air libre réduit beaucoup l'impact.
+- **Fin de vie** : jeté, il finit enfoui ou incinéré ; donné ou revendu, il prolonge sa vie ; recyclé, il peut devenir isolant pour les maisons.
+
+</div>
+
+L'étape la plus lourde n'est pas la même pour tous les objets. Pour un jean ou un smartphone, c'est la **fabrication** ; pour un réfrigérateur, c'est plutôt l'**utilisation** (il consomme de l'électricité pendant quinze ans).
+
+## Retour au problème
+
+Pour mesurer l'impact réel d'un objet, on fait son **analyse du cycle de vie** : on additionne les matières, l'eau, l'énergie et les pollutions de toutes les étapes, de l'extraction à la fin de vie. <mark>Pour un smartphone, l'essentiel de l'impact vient de sa fabrication</mark> : le garder plus longtemps est le geste le plus efficace.
+
 ## Les pièges
 
 - Pour un appareil électronique, la fabrication pèse plus que l'utilisation.

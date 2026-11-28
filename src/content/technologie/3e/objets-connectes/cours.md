@@ -60,6 +60,24 @@ Les objets connectés collectent des données personnelles : présence à la mai
 
 </div>
 
+## Étude de cas : le thermostat connecté
+
+<div class="etape o">
+
+- **Acquérir** : un capteur mesure la température de la pièce, par exemple 18 °C.
+- **Traiter** : le programme compare à la consigne choisie, 20 °C. C'est trop froid.
+- **Communiquer** : il envoie la mesure par Wi-Fi à un serveur sur Internet, qui la transmet à l'application du téléphone.
+- **Agir** : il commande la chaudière, qui chauffe.
+- **Recevoir des ordres** : depuis le bus, tu passes la consigne à 21 °C ; l'ordre fait le chemin inverse.
+
+</div>
+
+Le thermostat ne parle pas directement à ton téléphone : les deux passent par un serveur de l'entreprise. Celle-ci stocke donc les données, et peut savoir à quelle heure la maison est vide.
+
+## Retour au problème
+
+<mark>Ces objets communiquent par des ondes</mark> (Bluetooth pour la montre et le téléphone, Wi-Fi ou réseau mobile pour le thermostat et la poubelle) et passent souvent par des serveurs sur Internet. Leurs données y sont stockées : il faut savoir qui les garde, pourquoi, et protéger ses comptes par des mots de passe solides.
+
 ## Les pièges
 
 - Bluetooth : courte portée.

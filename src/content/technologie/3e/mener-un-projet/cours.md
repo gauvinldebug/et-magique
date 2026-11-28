@@ -51,6 +51,21 @@ On peut utiliser un tableau : en ligne les solutions, en colonne les critères d
 
 Une bonne présentation rappelle le besoin, montre les solutions envisagées, justifie le choix, montre le prototype et les résultats des tests, et dit ce qu'on améliorerait.
 
+## Étude de cas : un distributeur de croquettes
+
+Le besoin : nourrir un chat quand la famille s'absente un week-end.
+
+1. **Cahier des charges** : distribuer 50 g de croquettes deux fois par jour, réservoir de 3 jours, budget de 30 €, sans danger pour l'animal.
+2. **Recherche de solutions** : une vis sans fin qui pousse les croquettes, un plateau tournant, une trappe qui s'ouvre. On fait un croquis de chacune.
+3. **Choix** : un tableau compare les solutions (coût, simplicité, fiabilité). La trappe avec servomoteur l'emporte.
+4. **Planning** : on découpe en tâches (structure, électronique, programme, essais) avec des dates et un responsable pour chacune.
+5. **Prototype et essais** : on teste avec de vraies croquettes. Elles se coincent ? On élargit la trappe et on retest.
+6. **Bilan** : le distributeur respecte-t-il le cahier des charges ? On le présente avec ses limites.
+
+## Retour au problème
+
+<mark>On commence par le besoin et le cahier des charges</mark>, pas par la fabrication. Un planning avec des étapes datées et des essais réguliers évite de tout découvrir la veille. Prévoir une marge de temps à la fin fait partie du projet.
+
 ## Les pièges
 
 - Ne pas fabriquer avant d'avoir comparé.

@@ -57,6 +57,20 @@ Exemple : un plateau de 40 dents entraîne un pignon de 10 dents : $r = 4$. Un t
 - **Came** : une roue de forme irrégulière qui soulève une tige à chaque tour.
 - **Vis et écrou** : la vis tourne, l'écrou avance (étau, cric).
 
+## Exemple guidé : calculer un rapport
+
+Sur un vélo, le plateau avant a 48 dents et le pignon arrière 16 dents. Combien de tours fait la roue pour un tour de pédale ?
+
+1. **Rapport de transmission** : $\dfrac{\text{dents du menant}}{\text{dents du mené}} = \dfrac{48}{16} = 3$.
+2. Un tour de pédale fait faire **3 tours** à la roue.
+3. Avec un pignon de 24 dents, le rapport est $\dfrac{48}{24} = 2$ : la roue tourne moins vite, mais l'effort est plus facile en côte.
+
+Quand la vitesse augmente, l'effort transmis diminue, et inversement : on ne gagne pas des deux côtés.
+
+## Retour au problème
+
+La perceuse utilise un **réducteur** (engrenages avec une petite roue qui entraîne une grande) : elle tourne moins vite mais avec plus de force. <mark>La porte de garage transforme la rotation du moteur en translation</mark>, grâce à une chaîne, une courroie ou un système vis-écrou.
+
 ## Les pièges
 
 - Engrenage : sens inversé ; courroie ou chaîne : même sens.
