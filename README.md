@@ -38,4 +38,4 @@ Le projet Cloudflare « et-magique » est un **Worker** relié au dépôt GitHub
 
 Les fonctions de l'API sont dans `serveur/functions/` ; `cloudflare/worker.ts` les appelle via `cloudflare/adaptateur.ts`, avec Cloudflare KV pour les données. Les liens courts `/r/` et `/qr/` et les en-têtes sont dans `public/_redirects` et `public/_headers`. Chaque fusion dans `main` est mise en ligne.
 
-Le site n'est plus hébergé sur Netlify (fermé le 28/11/2026) : aucune configuration Netlify ne doit revenir dans le dépôt.
+Le site n’est plus hébergé sur Netlify (site supprimé le 28/11/2026) : aucune configuration Netlify ne doit revenir dans le dépôt.
