@@ -7,15 +7,16 @@ import { existe } from '../lib/fichiers';
 import type { ChapitreProps } from '../lib/routes';
 import { nomDans } from '../data/site';
 
-type Onglet = 'video' | 'cours' | 'exercices' | 'qcm';
+type Onglet = 'video' | 'cours' | 'exercices' | 'qcm' | 'flashcards';
 interface Props extends ChapitreProps { onglet: Onglet; titrePage?: string }
-const { chapitre, niveau, matiere, exercices, qcm, onglet, titrePage } = Astro.props;
+const { chapitre, niveau, matiere, exercices, qcm, cartes, onglet, titrePage } = Astro.props;
 const base = `/${matiere.slug}/${niveau.slug}/${chapitre.slug}`;
 const onglets: { id: Onglet; href: string; titre: string; n?: number }[] = [
   { id: 'video', href: `${base}/`, titre: 'Vidéo' },
   { id: 'cours', href: `${base}/cours/`, titre: 'Cours' },
   { id: 'exercices', href: `${base}/exercices/`, titre: 'Exercices', n: exercices.length },
   { id: 'qcm', href: `${base}/qcm/`, titre: 'QCM', n: qcm.length },
+  ...(cartes.length >= 4 ? [{ id: 'flashcards' as Onglet, href: `${base}/flashcards/`, titre: 'Flashcards', n: cartes.length }] : []),
 ];
 const i = onglets.findIndex((o) => o.id === onglet);
 // La fiche : le PDF s'il existe, sinon la page à imprimer.
@@ -34,13 +35,14 @@ const titresSeo: Record<Onglet, string> = {
   cours: `${chapitre.data.titre} : cours de ${niveauTxt}`,
   exercices: `${chapitre.data.court} : exercices corrigés, ${niveauTxt}`,
   qcm: `${chapitre.data.court} : QCM corrigé, ${niveauTxt}`,
+  flashcards: `${chapitre.data.court} : flashcards de révision, ${niveauTxt}`,
 };
 const titre = titrePage ?? titresSeo[onglet];
 // Données structurées : fil d'Ariane, ressource pédagogique, quiz, vidéo.
 const site = Astro.site ?? new URL('https://astrolabcours.fr');
 const abs = (h: string) => new URL(h, site).href;
 const brut = (t: string) => t.replace(/\$/g, '').replace(/\*\*/g, '').replace(/<[^>]+>/g, '').trim();
-const types: Record<Onglet, string> = { video: 'Vidéo', cours: 'Cours', exercices: 'Exercices corrigés', qcm: 'Quiz' };
+const types: Record<Onglet, string> = { video: 'Vidéo', cours: 'Cours', exercices: 'Exercices corrigés', qcm: 'Quiz', flashcards: 'Flashcards' };
 const graphe: object[] = [
   { '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: matiere.nom, item: abs(`/${matiere.slug}/`) },
@@ -63,7 +65,7 @@ const ld = { '@context': 'https://schema.org', '@graph': graphe };
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   <div class="page-feuille cahier">
     <div class="feuille">
-      <EnteteImpression niveau={niveau.slug} niveauNom={matiere.slug === 'maths' ? niveau.nom : `${matiere.nom} · ${niveau.nom}`} matiere={matiere.slug} type={{ video: 'Cours', cours: 'Cours', exercices: 'Exercices corrigés', qcm: 'QCM' }[onglet]} titre={chapitre.data.titre} adresse={`astrolabcours.fr${base}/`} />
+      <EnteteImpression niveau={niveau.slug} niveauNom={matiere.slug === 'maths' ? niveau.nom : `${matiere.nom} · ${niveau.nom}`} matiere={matiere.slug} type={{ video: 'Cours', cours: 'Cours', exercices: 'Exercices corrigés', qcm: 'QCM', flashcards: 'Flashcards' }[onglet]} titre={chapitre.data.titre} adresse={`astrolabcours.fr${base}/`} />
       <header class="c-tete no-print">
         <p class="c-fil"><a href={`/${matiere.slug}/`}>{matiere.nom}</a> › <a href={`/${matiere.slug}/${niveau.slug}/`}>{niveau.nom}</a>{rang >= 0 && <> › Chapitre {rang + 1}</>}</p>
         <h1 data-pagefind-meta="title">{chapitre.data.titre}</h1>
@@ -80,7 +82,7 @@ const ld = { '@context': 'https://schema.org', '@graph': graphe };
       <section class="c-suite no-print" aria-label="Ensuite">
         <p class="k">Ensuite</p>
         {prochain ? (
-          <a class="btn grand c-go" href={prochain.href}>{prochain.id === 'cours' ? 'Lire le cours' : prochain.id === 'exercices' ? 'Faire les exercices' : 'Faire le QCM'} <span aria-hidden="true">→</span></a>
+          <a class="btn grand c-go" href={prochain.href}>{{ video: '', cours: 'Lire le cours', exercices: 'Faire les exercices', qcm: 'Faire le QCM', flashcards: 'Réviser avec les flashcards' }[prochain.id]} <span aria-hidden="true">→</span></a>
         ) : apres ? (
           <a class="btn grand c-go" href={`/${matiere.slug}/${niveau.slug}/${apres.slug}/`}>Chapitre suivant : {apres.titre} <span aria-hidden="true">→</span></a>
         ) : (
@@ -100,6 +102,10 @@ const ld = { '@context': 'https://schema.org', '@graph': graphe };
   </div>
 </Base>
 <script>
+  // Téléphone : l'onglet ouvert reste visible dans la rangée qui défile.
+  const actif = document.querySelector<HTMLElement>('.c-onglets [aria-current="page"]');
+  const rangee = actif?.parentElement;
+  if (actif && rangee && rangee.scrollWidth > rangee.clientWidth) rangee.scrollLeft = actif.offsetLeft - (rangee.clientWidth - actif.offsetWidth) / 2;
   // L'élève coche lui-même le chapitre quand il l'a terminé. Rien n'est coché à la simple ouverture.
   const bloc = document.querySelector<HTMLElement>('[data-fini]');
   if (bloc) {

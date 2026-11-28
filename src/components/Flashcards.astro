@@ -1,0 +1,256 @@
+---
+// Les flashcards d'un chapitre : on lit le recto, on retourne, on dit si on savait.
+// « À revoir » remet la carte un peu plus loin dans la pile : la série se termine quand tout est su.
+// Ce qu'on sait déjà reste sur l'appareil (localStorage), rien n'est envoyé.
+import { md } from '../lib/markdown';
+import type { Carte } from '../lib/cartes';
+interface Props { cartes: Carte[]; cle: string; refaire?: { href: string; t: string } }
+const { cartes, cle, refaire } = Astro.props;
+const id = (t: string) => t.toLowerCase().replace(/[^a-z0-9à-ÿ]+/g, '').slice(0, 60);
+---
+<div class="fc" data-fc={cle} data-total={cartes.length}>
+  <div class="fc-top">
+    <span>Reste <b data-reste>{cartes.length}</b> sur {cartes.length}</span>
+    <span class="fc-btns">
+      <button type="button" class="fc-mini" data-passer hidden></button>
+      <button type="button" class="fc-mini" data-melanger>Mélanger</button>
+    </span>
+  </div>
+  <div class="prog"><i data-prog></i></div>
+
+  <div class="fc-pile" data-pile>
+    {cartes.map((c, n) => (
+      <div class="fc-carte" data-carte={n} data-id={id(c.recto)} hidden={n > 0} role="button" tabindex="0" aria-label="Retourner la carte">
+        <div class="fc-in">
+          <div class={`fc-face fc-recto${c.recto.length > 90 ? ' long' : ''}`}>
+            <span class="fc-tag">{c.type}</span>
+            <div class="fc-txt" set:html={md(c.recto, true)} />
+            <span class="fc-aide" aria-hidden="true">Touche pour retourner</span>
+            <i class="fc-forme f1" aria-hidden="true"></i><i class="fc-forme f2" aria-hidden="true"></i>
+          </div>
+          <div class={`fc-face fc-verso${c.verso.length < 70 ? ' court' : ''}`} aria-hidden="true">
+            <span class="fc-tag">Réponse</span>
+            <div class="fc-txt" set:html={md(c.verso)} />
+            <i class="fc-forme f3" aria-hidden="true"></i>
+          </div>
+        </div>
+      </div>
+    ))}
+  </div>
+
+  <div class="fc-actions">
+    <button type="button" class="btn grand fc-voir" data-voir>Voir la réponse</button>
+    <div class="fc-choix" data-choix hidden>
+      <button type="button" class="btn grand fc-non" data-non><span aria-hidden="true">←</span> À revoir</button>
+      <button type="button" class="btn grand fc-oui" data-oui>Je sais <span aria-hidden="true">→</span></button>
+    </div>
+  </div>
+  <p class="aide fc-clavier">Sur ordinateur : espace pour retourner, flèches pour répondre. Sur téléphone : glisse la carte.</p>
+
+  <section class="fc-fin" data-fin hidden>
+    <span class="k">Série terminée</span>
+    <div class="score"><span data-premier></span> / {cartes.length}</div>
+    <p data-message></p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      <button type="button" class="btn jaune" data-rates hidden></button>
+      <button type="button" class="btn ghost" data-recommencer>Tout recommencer</button>
+      {refaire && <a class="btn" href={refaire.href}>{refaire.t}</a>}
+    </div>
+    <p class="aide">Ce que tu sais reste sur ton appareil. Rien n'est envoyé.</p>
+  </section>
+</div>
+
+<script>
+  const track = (e: string, d?: object) => (window as any).umami?.track(e, d);
+  const calme = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const melanger = <T,>(t: T[]) => { for (let i = t.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [t[i], t[j]] = [t[j], t[i]]; } return t; };
+
+  document.querySelectorAll<HTMLElement>('[data-fc]').forEach((root) => {
+    const cle = 'cartes:' + root.dataset.fc;
+    const total = Number(root.dataset.total);
+    const cartes = [...root.querySelectorAll<HTMLElement>('[data-carte]')];
+    const $ = <T extends HTMLElement>(s: string) => root.querySelector<T>(s)!;
+    const reste = $('[data-reste]'), prog = $('[data-prog]'), voir = $<HTMLButtonElement>('[data-voir]'), choix = $('[data-choix]');
+    const fin = $('[data-fin]'), passer = $<HTMLButtonElement>('[data-passer]'), rates = $<HTMLButtonElement>('[data-rates]');
+    const pile = $('[data-pile]'), actions = $('.fc-actions'), clavier = $('.fc-clavier'), top = $('.fc-top');
+
+    // Les cartes sues du premier coup, d'une fois sur l'autre.
+    const lire = (): string[] => { try { return JSON.parse(localStorage.getItem(cle) || '[]'); } catch { return []; } };
+    const ecrire = (v: string[]) => { try { localStorage.setItem(cle, JSON.stringify(v)); } catch { /* navigation privée */ } };
+    let sues = new Set(lire());
+
+    let file: HTMLElement[] = [], vues = new Set<HTMLElement>(), ratees = new Set<HTMLElement>(), serie: HTMLElement[] = [];
+    const cur = () => file[0];
+
+    const afficher = () => {
+      cartes.forEach((c) => { c.hidden = c !== cur(); c.classList.remove('retournee', 'part-g', 'part-d'); c.style.transform = ''; });
+      const c = cur();
+      reste.textContent = String(file.length);
+      prog.style.width = `${((serie.length - file.length) / serie.length) * 100}%`;
+      voir.hidden = false; choix.hidden = true;
+      if (c) {
+        c.querySelector('.fc-verso')!.setAttribute('aria-hidden', 'true');
+        c.classList.add('arrive'); setTimeout(() => c.classList.remove('arrive'), 300);
+      }
+      const deja = cartes.filter((x) => sues.has(x.dataset.id!) && file.includes(x)).length;
+      passer.hidden = !deja || vues.size > 0 || deja === file.length;
+      passer.textContent = `Passer les ${deja} que je sais`;
+    };
+
+    const lancer = (liste: HTMLElement[]) => {
+      serie = liste; file = [...liste]; vues = new Set(); ratees = new Set();
+      fin.hidden = true; pile.hidden = actions.hidden = clavier.hidden = top.hidden = false;
+      afficher();
+    };
+
+    const retourner = () => {
+      const c = cur(); if (!c) return;
+      const oui = !c.classList.contains('retournee');
+      c.classList.toggle('retournee', oui);
+      c.querySelector('.fc-verso')!.setAttribute('aria-hidden', String(!oui));
+      c.querySelector('.fc-recto')!.setAttribute('aria-hidden', String(oui));
+      voir.hidden = oui; choix.hidden = !oui;
+    };
+
+    const repondre = (sait: boolean) => {
+      const c = cur(); if (!c || !c.classList.contains('retournee')) return;
+      const premiere = !vues.has(c);
+      vues.add(c);
+      if (premiere) { if (sait) sues.add(c.dataset.id!); else { sues.delete(c.dataset.id!); ratees.add(c); } ecrire([...sues]); }
+      if (!sait) ratees.add(c);
+      const suite = () => {
+        file.shift();
+        // À revoir : la carte revient trois cartes plus loin (ou à la fin).
+        if (!sait) file.splice(Math.min(3, file.length), 0, c);
+        if (file.length) afficher(); else terminer();
+        // Sur téléphone, la nouvelle carte doit être en vue.
+        if (root.getBoundingClientRect().top < 120) root.scrollIntoView({ block: 'start', behavior: calme() ? 'auto' : 'smooth' });
+      };
+      if (calme()) return suite();
+      c.classList.add(sait ? 'part-d' : 'part-g');
+      setTimeout(suite, 220);
+    };
+
+    const terminer = () => {
+      pile.hidden = actions.hidden = clavier.hidden = top.hidden = true;
+      prog.style.width = '100%';
+      const premier = serie.length - [...ratees].filter((c) => serie.includes(c)).length;
+      $('[data-premier]').textContent = String(premier);
+      $('[data-message]').textContent = premier === serie.length
+        ? 'Tout du premier coup. Tu peux passer au QCM.'
+        : `${serie.length - premier} carte${serie.length - premier > 1 ? 's' : ''} t'ont résisté. Refais-les maintenant, puis demain : c'est en revenant dessus qu'on retient.`;
+      rates.hidden = !ratees.size;
+      rates.textContent = `Revoir les ${ratees.size} carte${ratees.size > 1 ? 's' : ''} ratée${ratees.size > 1 ? 's' : ''}`;
+      fin.hidden = false;
+      if (root.getBoundingClientRect().top < 120) root.scrollIntoView({ block: 'start', behavior: calme() ? 'auto' : 'smooth' });
+      track('flashcards-fin', { chapitre: root.dataset.fc, score: `${premier}/${serie.length}` });
+    };
+
+    voir.addEventListener('click', retourner);
+    $('[data-oui]').addEventListener('click', () => repondre(true));
+    $('[data-non]').addEventListener('click', () => repondre(false));
+    $('[data-melanger]').addEventListener('click', () => { lancer(melanger([...file])); });
+    passer.addEventListener('click', () => lancer(file.filter((c) => !sues.has(c.dataset.id!))));
+    $('[data-recommencer]').addEventListener('click', () => lancer([...cartes]));
+    rates.addEventListener('click', () => lancer(cartes.filter((c) => ratees.has(c))));
+
+    // Toucher, glisser, clavier.
+    cartes.forEach((c) => {
+      let x0 = 0, y0 = 0, dx = 0, actif = false;
+      c.addEventListener('pointerdown', (e) => { x0 = e.clientX; y0 = e.clientY; dx = 0; actif = true; });
+      c.addEventListener('pointermove', (e) => {
+        if (!actif || !c.classList.contains('retournee')) return;
+        dx = e.clientX - x0;
+        if (Math.abs(dx) > 8 && Math.abs(dx) > Math.abs(e.clientY - y0)) {
+          c.style.transform = `translateX(${dx}px) rotate(${dx / 25}deg)`;
+          c.classList.toggle('vers-d', dx > 40); c.classList.toggle('vers-g', dx < -40);
+        }
+      });
+      const lacher = () => {
+        if (!actif) return; actif = false;
+        c.classList.remove('vers-d', 'vers-g');
+        if (Math.abs(dx) > 80 && c.classList.contains('retournee')) { c.style.transform = ''; repondre(dx > 0); }
+        else { c.style.transform = ''; if (Math.abs(dx) < 8) retourner(); }
+      };
+      c.addEventListener('pointerup', lacher);
+      c.addEventListener('pointercancel', () => { actif = false; c.style.transform = ''; c.classList.remove('vers-d', 'vers-g'); });
+      c.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); retourner(); } });
+    });
+    document.addEventListener('keydown', (e) => {
+      if (fin.hidden === false || (e.target as HTMLElement).closest('input, textarea, select')) return;
+      if (e.key === 'ArrowRight') repondre(true);
+      else if (e.key === 'ArrowLeft') repondre(false);
+      else if (e.key === ' ' && !(e.target as HTMLElement).closest('button, a, [role="button"]')) { e.preventDefault(); retourner(); }
+    });
+
+    lancer([...cartes]);
+    if (total) track('flashcards-ouvertes', { chapitre: root.dataset.fc });
+  });
+</script>
+
+<style is:global>
+  .fc { display: grid; gap: 18px; max-width: 680px; scroll-margin-top: 130px; }
+  .fc-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: .92rem; color: var(--encre-2); }
+  .fc-top b { color: var(--encre); font-variant-numeric: tabular-nums; }
+  .fc-btns { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+  .fc-mini { font: inherit; font-size: .85rem; font-weight: 700; color: var(--encre); background: transparent; border: 2px solid var(--encre); border-radius: 999px; padding: 4px 12px; min-height: 36px; cursor: pointer; }
+  .fc-mini:hover { background: var(--encre); color: var(--feuille); }
+
+  .fc-pile { perspective: 1400px; padding: 0 8px 8px 0; }
+  .fc-carte { display: block; cursor: pointer; touch-action: pan-y; user-select: none; -webkit-tap-highlight-color: transparent; outline: none; transition: transform .22s var(--ease), opacity .22s var(--ease); }
+  .fc-carte:focus-visible .fc-face { outline: 3px solid var(--rose); outline-offset: 3px; }
+  .fc-in { display: grid; transition: transform .45s cubic-bezier(.3, .7, .2, 1); transform-style: preserve-3d; }
+  .fc-carte.retournee .fc-in { transform: rotateY(180deg); }
+  .fc-face { grid-area: 1 / 1; position: relative; overflow: hidden; min-height: min(56vh, 340px); display: grid; align-content: center; gap: 14px; padding: 46px 26px 40px; border: 2px solid var(--encre); backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+  .fc-recto { background: var(--carte); color: var(--encre); box-shadow: 8px 8px 0 var(--jaune); }
+  .fc-verso { background: var(--jaune); color: var(--ink); box-shadow: 8px 8px 0 var(--bleu); transform: rotateY(180deg); }
+  .fc-tag { position: absolute; top: 14px; left: 16px; z-index: 1; background: var(--rose); color: var(--ink); font-weight: 800; font-size: .7rem; letter-spacing: .09em; text-transform: uppercase; padding: 3px 10px; line-height: 18px; max-width: calc(100% - 80px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .fc-verso .fc-tag { background: var(--ink); color: var(--jaune); }
+  .fc-txt { position: relative; z-index: 1; min-width: 0; overflow-wrap: anywhere; }
+  .fc-recto .fc-txt { font-family: var(--f-titre); font-stretch: 75%; font-weight: 800; font-size: clamp(1.6rem, 6.4vw, 2.3rem); line-height: 1.08; letter-spacing: -.02em; }
+  .fc-recto.long .fc-txt { font-size: clamp(1.2rem, 4.6vw, 1.55rem); line-height: 1.2; letter-spacing: -.01em; }
+  .fc-recto .fc-txt .katex { font-size: 1em; }
+  .fc-verso .fc-txt { font-size: 1.06rem; line-height: 1.55; }
+  .fc-verso.court .fc-txt { font-size: 1.4rem; line-height: 1.35; }
+  .fc-verso.court .fc-txt .katex { font-size: 1.25em; }
+  .fc-verso .fc-txt > :first-child { margin-top: 0; }
+  .fc-verso .fc-txt > :last-child { margin-bottom: 0; }
+  .fc-verso .fc-txt p { margin: 0 0 .6em; }
+  .fc-verso .fc-txt strong { font-weight: 800; }
+  .fc-verso .fc-txt p:first-child strong:only-child { font-family: var(--f-titre); font-stretch: 75%; font-size: 1.35em; line-height: 1.15; letter-spacing: -.01em; }
+  .fc-verso .fc-txt .katex-display { margin: .4em 0; overflow-x: auto; overflow-y: hidden; }
+  .fc-aide { position: absolute; left: 16px; bottom: 12px; font-size: .78rem; color: var(--encre-2); }
+  /* Les formes de l'affiche */
+  .fc-forme { position: absolute; pointer-events: none; }
+  .fc-forme.f1 { width: 120px; height: 120px; border-radius: 50%; background: var(--jaune); right: -38px; bottom: -42px; }
+  .fc-forme.f2 { width: 0; height: 0; border-left: 26px solid transparent; border-right: 26px solid transparent; border-bottom: 44px solid var(--bleu); right: 18px; top: 14px; transform: rotate(12deg); }
+  .fc-forme.f3 { width: 70px; height: 70px; background: var(--rose); right: -18px; top: -18px; transform: rotate(18deg); }
+
+  .fc-carte.arrive { animation: fc-arrive .28s var(--ease); }
+  @keyframes fc-arrive { from { opacity: 0; transform: translateY(14px) scale(.98); } }
+  .fc-carte.part-d { transform: translateX(110%) rotate(8deg) !important; opacity: 0; }
+  .fc-carte.part-g { transform: translateX(-110%) rotate(-8deg) !important; opacity: 0; }
+  .fc-carte.vers-d .fc-verso { box-shadow: 8px 8px 0 var(--ok); }
+  .fc-carte.vers-g .fc-verso { box-shadow: 8px 8px 0 var(--rose); }
+
+  .fc-actions { display: grid; }
+  .fc-choix { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .fc-choix[hidden] { display: none; }
+  .fc-voir { width: 100%; }
+  .fc-non { background: var(--rose); color: var(--ink); }
+  .fc-oui { background: var(--bleu); color: #fff; }
+  .fc-clavier { margin: 0; }
+  .fc-fin .score { font-family: var(--f-titre); font-stretch: 75%; font-weight: 800; font-size: 3rem; line-height: 1; }
+  @media (hover: none) { .fc-clavier { display: none; } }
+  @media (max-width: 560px) {
+    .fc-face { padding: 44px 18px 36px; box-shadow: 5px 5px 0 var(--jaune); min-height: 270px; }
+    .fc-verso { box-shadow: 5px 5px 0 var(--bleu); }
+    .fc-pile { padding: 0 5px 5px 0; }
+    .fc-choix .btn { padding-inline: 12px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .fc-in, .fc-carte { transition: none; }
+    .fc-carte.arrive { animation: none; }
+  }
+  @media print { .fc { display: none; } }
+</style>
