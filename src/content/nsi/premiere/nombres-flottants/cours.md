@@ -64,6 +64,20 @@ abs((0.1 + 0.2) - 0.3) < 1e-9   # True
 
 Pour l'argent, on compte souvent en **centimes entiers** pour éviter tout arrondi.
 
+## Exemple guidé
+
+Écris 0,375 en binaire, puis explique pourquoi 0,1 ne s'écrit pas exactement.
+
+1. **0,375** : on multiplie par 2 et on garde la partie entière à chaque fois. $0{,}375 \times 2 = 0{,}75$ (0), $0{,}75 \times 2 = 1{,}5$ (1), $0{,}5 \times 2 = 1$ (1). Donc $0{,}375 = 0{,}011_2$, car $\frac{1}{4} + \frac{1}{8} = 0{,}375$.
+2. **0,1** : $0{,}2$ (0), $0{,}4$ (0), $0{,}8$ (0), $1{,}6$ (1), $1{,}2$ (1), puis on retombe sur $0{,}2$ : le motif $0011$ se répète **à l'infini**.
+3. Un flottant n'a qu'un nombre fini de bits (52 pour la mantisse en double précision) : on doit **arrondir**.
+
+Conséquence en Python : on ne teste jamais `x == 0.3`, mais `abs(x - 0.3) < 1e-9`.
+
+## Retour au problème
+
+<mark>0,1 a une écriture binaire infinie</mark>, comme $\frac{1}{3} = 0{,}333\ldots$ en décimal. L'ordinateur en garde une valeur approchée, et les petites erreurs de 0,1 et de 0,2 s'ajoutent.
+
 ## Les pièges
 
 - Croire que l'erreur vient de Python : tous les langages ont le même comportement.

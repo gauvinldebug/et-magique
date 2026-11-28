@@ -72,6 +72,35 @@ Il sert à savoir si un chemin existe, à détecter un cycle ou à explorer un l
 | un chemin existe-t-il ? | l'un ou l'autre |
 | explorer à fond une branche, détecter un cycle | profondeur |
 
+## Exemple guidé
+
+Graphe : `g = {"A": ["B", "C"], "B": ["D"], "C": ["D", "E"], "D": [], "E": []}`. Distance de A à chaque sommet par un parcours en largeur.
+
+```python
+from collections import deque
+
+def distances(g, depart):
+    dist = {depart: 0}
+    file = deque([depart])
+    while file:
+        s = file.popleft()
+        for v in g[s]:
+            if v not in dist:
+                dist[v] = dist[s] + 1
+                file.append(v)
+    return dist
+
+distances(g, "A")
+# {'A': 0, 'B': 1, 'C': 1, 'D': 2, 'E': 2}
+```
+
+1. On visite d'abord les voisins de A (distance 1), puis leurs voisins (distance 2).
+2. Le dictionnaire `dist` sert aussi de liste des **déjà vus** : on ne visite jamais deux fois un sommet.
+
+## Retour au problème
+
+<mark>Le parcours en largeur donne le plus petit nombre d'intermédiaires</mark> entre deux personnes. Pour un labyrinthe, un parcours en largeur ou en profondeur dit s'il existe un chemin vers la sortie.
+
 ## Les pièges
 
 - Oublier de marquer les sommets visités : boucle infinie dès qu'il y a un cycle.

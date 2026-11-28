@@ -63,6 +63,29 @@ Les **métadonnées** sont des données qui décrivent d'autres données : la da
 
 Dans le **cloud**, les données sont stockées dans des **centres de données** : des bâtiments remplis de serveurs, qui consomment beaucoup d'électricité, surtout pour les refroidir. Stocker n'est donc pas sans impact sur l'environnement.
 
+## Exemple guidé
+
+Voici le début du fichier `absences.csv` du lycée.
+
+```
+nom,classe,jour,heures
+Sami,2nde3,lundi,2
+Léa,2nde1,mardi,1
+Inès,2nde3,lundi,4
+Tom,2nde2,jeudi,2
+```
+
+1. **Les descripteurs** sont sur la première ligne : `nom`, `classe`, `jour`, `heures`. Chaque ligne suivante est une donnée, avec une valeur par descripteur.
+2. **Filtrer** : on garde les lignes où `jour` vaut `lundi`. On obtient Sami et Inès.
+3. **Trier** : par `heures` décroissantes, Inès (4) passe avant Sami (2).
+4. **Croiser** : avec un second fichier des notes qui a aussi un descripteur `nom`, on rapproche absences et résultats d'un même élève.
+
+Dans un tableur, le filtre se fait en deux clics sur la colonne `jour`.
+
+## Retour au problème
+
+<mark>Ranger chaque information sous un descripteur précis rend la recherche immédiate</mark>, que le fichier ait quatre lignes ou des milliers.
+
 ## Les pièges
 
 - Une ligne = un objet, une colonne = un descripteur, pas l'inverse.

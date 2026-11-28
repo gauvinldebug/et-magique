@@ -56,6 +56,20 @@ L'asymétrique est sûr mais lent ; le symétrique est rapide. HTTPS combine les
 
 Un attaquant peut se placer entre toi et le site et t'envoyer **sa** clé publique en se faisant passer pour le site. Le certificat sert à l'empêcher : il prouve que la clé publique appartient bien au site.
 
+## Exemple guidé
+
+Un exemple de chiffrement asymétrique avec de petits nombres (le principe de RSA). La clé publique est $(n, e) = (55, 3)$, la clé privée $d = 27$.
+
+1. **Chiffrer** le message $m = 7$ avec la clé publique : $7^3 = 343$, et $343 \bmod 55 = 13$. On envoie 13.
+2. **Déchiffrer** avec la clé privée : $13^{27} \bmod 55 = 7$. En Python, `pow(13, 27, 55)` donne 7.
+3. Pour trouver $d$, il faut connaître les deux nombres premiers dont le produit fait $n$ (ici $5 \times 11$). Avec 55, c'est immédiat. Avec un $n$ de plus de 600 chiffres, aucun ordinateur actuel n'y arrive en un temps raisonnable.
+
+En pratique, ce calcul lent ne sert qu'à échanger une **clé symétrique**, avec laquelle la suite de la conversation est chiffrée, beaucoup plus vite.
+
+## Retour au problème
+
+<mark>Le site envoie sa clé publique, ton navigateur s'en sert pour lui transmettre une clé secrète que lui seul peut lire.</mark> Le mot de passe voyage ensuite chiffré avec cette clé : les routeurs ne voient passer que du bruit.
+
 ## Les pièges
 
 - Chiffrer avec sa propre clé publique : seul soi-même pourra déchiffrer.

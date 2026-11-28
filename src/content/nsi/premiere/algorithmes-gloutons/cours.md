@@ -55,6 +55,32 @@ rendu(68, [50, 20, 10, 5, 2, 1])   # [50, 10, 5, 2, 1]
 
 Un sac supporte 10 kg. Objets : A (7 kg, valeur 42), B (5 kg, 30), C (5 kg, 30). Stratégie gloutonne : prendre d'abord les objets de meilleur rapport valeur/poids. Les trois ont un rapport de 6. Si on prend A en premier, il reste 3 kg : valeur totale 42. Mais B + C donnent 60.
 
+## Exemple guidé
+
+Rendre 8 € avec des pièces de 1, 4 et 6 € en utilisant l'algorithme glouton.
+
+```python
+def rendu(somme, pieces):
+    res = []
+    for p in sorted(pieces, reverse=True):
+        while somme >= p:
+            res.append(p)
+            somme = somme - p
+    return res
+
+rendu(8, [1, 4, 6])   # [6, 1, 1]
+```
+
+1. Le glouton prend d'abord la plus grosse pièce possible : 6, il reste 2.
+2. Puis 1 et 1 : **3 pièces**.
+3. Or $4 + 4$ fait 8 avec **2 pièces** : le glouton n'a pas trouvé l'optimum.
+
+Avec les euros (1, 2, 5, 10, 20, 50…), le glouton donne toujours le minimum : le système est dit **canonique**.
+
+## Retour au problème
+
+<mark>Le glouton est un raccourci</mark> : à chaque étape, il fait le meilleur choix immédiat, sans revenir en arrière. C'est très rapide, mais pas toujours optimal. Il faut vérifier, ou prouver, qu'il convient au problème.
+
 ## Les pièges
 
 - Croire que le glouton est toujours optimal.

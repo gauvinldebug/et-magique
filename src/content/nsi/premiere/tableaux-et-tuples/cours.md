@@ -77,6 +77,33 @@ grille[1][1]   # ligne 1, colonne 1 : vaut 1
 
 <mark>`b = a` ne crée pas de nouveau tableau : `a` et `b` sont deux noms pour le même.</mark> Pour copier : `b = a.copy()`. Et pour une grille, `[[0] * 3] * 3` crée trois fois la **même** ligne : on écrit `[[0] * 3 for _ in range(3)]`.
 
+## Exemple guidé
+
+Écrire une fonction qui renvoie à la fois la plus petite et la plus grande note d'un tableau non vide.
+
+```python
+def min_max(notes):
+    mini = notes[0]
+    maxi = notes[0]
+    for n in notes:
+        if n < mini:
+            mini = n
+        if n > maxi:
+            maxi = n
+    return (mini, maxi)
+
+bas, haut = min_max([14, 9, 17, 11])
+# bas vaut 9, haut vaut 17
+```
+
+1. **Le tableau** `notes` regroupe autant de valeurs qu'on veut, accessibles par leur indice.
+2. On part de la première note, puis on parcourt le tableau en mettant à jour le minimum et le maximum.
+3. **Le tuple** `(mini, maxi)` permet de renvoyer deux valeurs. On les récupère d'un coup avec `bas, haut = ...`.
+
+## Retour au problème
+
+<mark>Les 30 notes tiennent dans un seul tableau, et le tuple renvoie le minimum et le maximum ensemble.</mark> Ajouter un 31e élève ne change pas une ligne de la fonction.
+
 ## Les pièges
 
 - Le dernier indice est `len(t) - 1`, pas `len(t)`.

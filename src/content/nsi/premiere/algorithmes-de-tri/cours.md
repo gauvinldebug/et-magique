@@ -70,6 +70,24 @@ Les deux tris font, dans le pire des cas, environ $\frac{n^2}{2}$ comparaisons :
 
 Le tri par insertion a un avantage : sur un tableau **presque trié**, il est très rapide.
 
+## Exemple guidé
+
+Trie `[7, 3, 9, 1]` par sélection, en comptant les comparaisons.
+
+| Partie non triée | Minimum | Après échange |
+|---|---|---|
+| 7, 3, 9, 1 | 1 | 1, 3, 9, 7 |
+| 3, 9, 7 | 3 | 1, 3, 9, 7 |
+| 9, 7 | 7 | 1, 3, 7, 9 |
+
+1. À chaque étape, on cherche le minimum de la partie non triée et on l'échange avec sa première case.
+2. On fait 3 comparaisons, puis 2, puis 1 : $3 + 2 + 1 = 6$, soit $\frac{n(n-1)}{2}$ pour $n = 4$.
+3. Le tri par insertion sur le même tableau prend 3, puis 3 et 1 dans sa main de cartes : il fait moins de comparaisons quand le tableau est déjà presque trié.
+
+## Retour au problème
+
+Pour un million de valeurs, $\frac{n(n-1)}{2}$ dépasse $5 \times 10^{11}$ comparaisons. <mark>Les tris par sélection et par insertion sont quadratiques</mark> : parfaits pour 30 copies, trop lents pour un million. C'est pour ça que `sort` en Python utilise un algorithme plus rapide.
+
 ## Les pièges
 
 - Ces fonctions modifient le tableau reçu et ne renvoient rien.

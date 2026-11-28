@@ -51,6 +51,20 @@ $$
 
 Une liaison à 100 Mbit/s coûte 1, une liaison à 10 Mbit/s coûte 10. <mark>On additionne les coûts des liaisons et on prend la route de coût total minimal.</mark>
 
+## Exemple guidé
+
+Réseau : A relié à B (coût 1), B à D (coût 10), A à C (coût 1), C à D (coût 1), et A relié directement à D (coût 20). Quel chemin de A vers D avec RIP, puis avec OSPF ?
+
+1. **RIP** compte les **sauts** (routeurs traversés). A → D direct : 1 saut. RIP choisit le lien direct.
+2. **OSPF** additionne les **coûts** (liés au débit des liaisons). A → D : 20. A → B → D : 11. A → C → D : 2. OSPF choisit **A → C → D**.
+3. Si la liaison C-D tombe en panne, les routeurs s'échangent l'information et recalculent : OSPF passe par A → B → D.
+
+Le coût OSPF est souvent $\dfrac{10^8}{\text{débit en bit/s}}$ : une liaison à 100 Mbit/s coûte 1, une à 10 Mbit/s coûte 10.
+
+## Retour au problème
+
+<mark>Chaque routeur ne connaît que le prochain saut</mark>, grâce à sa table de routage. Les protocoles comme RIP et OSPF remplissent et mettent à jour ces tables automatiquement.
+
 ## Les pièges
 
 - RIP compte des routeurs, OSPF additionne des coûts : les deux choix peuvent différer.

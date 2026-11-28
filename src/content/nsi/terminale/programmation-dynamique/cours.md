@@ -75,6 +75,29 @@ def rendu(pieces, somme):
 
 <mark>On essaie toutes les pièces pour chaque somme, mais chaque sous-somme n'est calculée qu'une fois.</mark>
 
+## Exemple guidé
+
+On monte un escalier de 5 marches, une ou deux marches à la fois. Combien y a-t-il de façons de monter ?
+
+1. **Découper** : pour arriver à la marche $n$, le dernier pas vient de $n - 1$ ou de $n - 2$. Donc $w(n) = w(n - 1) + w(n - 2)$, avec $w(1) = 1$ et $w(2) = 2$.
+2. **Remplir le tableau** dans l'ordre croissant : $w(3) = 2 + 1 = 3$, $w(4) = 3 + 2 = 5$, $w(5) = 5 + 3 = 8$. Il y a 8 façons.
+
+3. **En Python** :
+
+```python
+def escalier(n):
+    w = [0, 1, 2] + [0] * n
+    for k in range(3, n + 1):
+        w[k] = w[k - 1] + w[k - 2]
+    return w[n]
+```
+
+Chaque case est calculée une seule fois, à partir de deux cases déjà remplies.
+
+## Retour au problème
+
+La récursion directe recalcule sans cesse les mêmes valeurs : pour $F_5$, elle fait déjà 15 appels. <mark>En notant chaque résultat, $F_{100}$ ne demande que 100 additions</mark>, exactement comme à la main.
+
 ## Les pièges
 
 - Appliquer la mémoïsation à un problème dont les sous-problèmes ne se répètent pas : aucun gain.

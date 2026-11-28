@@ -51,6 +51,29 @@ En Python, `and` et `or` sont **paresseux** : dans `a and b`, si `a` est faux, `
 
 En Python : `ord("A")` donne 65, `chr(233)` donne `"é"`, et `"é".encode("utf-8")` donne deux octets.
 
+## Exemple guidé
+
+Un site accepte la connexion si `mdp_ok and not bloque`. Puis il enregistre le prénom « Léa ».
+
+| mdp_ok | bloque | Connexion |
+|---|---|---|
+| True | False | True |
+| True | True | False |
+| False | False | False |
+| False | True | False |
+
+1. Un seul cas sur quatre ouvre le compte : bon mot de passe **et** compte non bloqué.
+2. En UTF-8, « L » et « a » prennent un octet chacun (codes 76 et 97, comme en ASCII). Le « é » (point de code U+00E9) en prend deux.
+
+```python
+"Léa".encode("utf-8")   # b'L\xc3\xa9a'
+len("Léa".encode("utf-8"))   # 4 octets pour 3 caractères
+```
+
+## Retour au problème
+
+<mark>Les décisions se ramènent à des opérations sur True et False, et chaque caractère à un nombre codé en binaire.</mark> UTF-8 garde un octet pour les lettres simples et en utilise jusqu'à quatre pour les accents, les autres alphabets et les emojis.
+
 ## Les pièges
 
 - `a or b and c` : `and` est prioritaire sur `or`. Mettre des parenthèses.

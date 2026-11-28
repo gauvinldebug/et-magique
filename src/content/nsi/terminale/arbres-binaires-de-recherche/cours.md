@@ -71,6 +71,21 @@ Gauche, racine, droit : on visite d'abord les plus petites valeurs, puis la raci
 
 Un arbre **équilibré** de $n$ nœuds a une hauteur proche de $\log_2 n$ : environ 20 pour un million de valeurs. Mais en insérant 1, 2, 3, 4… dans cet ordre, chaque valeur va à droite de la précédente : l'arbre est **filiforme**, de hauteur $n$.
 
+## Exemple guidé
+
+On insère dans un arbre vide, dans cet ordre : 8, 3, 10, 1, 6, 14, 4. Puis on cherche 4.
+
+1. **8** devient la racine. **3** < 8 : à gauche. **10** > 8 : à droite.
+2. **1** : plus petit que 8, puis que 3, il va à gauche de 3. **6** : à gauche de 8, à droite de 3.
+3. **14** : à droite de 8, puis de 10. **4** : gauche de 8, droite de 3, gauche de 6.
+4. **Chercher 4** : 4 < 8 on descend à gauche, 4 > 3 à droite, 4 < 6 à gauche, trouvé. Quatre comparaisons, au lieu de sept en lisant tout.
+
+Le parcours infixe (gauche, racine, droite) donne 1, 3, 4, 6, 8, 10, 14 : la liste triée.
+
+## Retour au problème
+
+Dans un arbre équilibré d'un million de noms, la hauteur est d'environ 20. <mark>Chercher ou insérer coûte une vingtaine de comparaisons</mark>, sans rien décaler : on ajoute juste une feuille au bon endroit.
+
 ## Les pièges
 
 - La propriété porte sur **tout** le sous-arbre, pas seulement sur les fils directs.
