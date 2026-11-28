@@ -14,43 +14,57 @@ pdf:
 suivant: judaisme-et-christianisme
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Rome n'est d'abord qu'une petite ville d'Italie. Quelques siècles plus tard, elle domine tout le pourtour de la Méditerranée. Comment, et avec quel régime politique ?
+Rome n'était au départ qu'un petit village d'Italie. En quelques siècles, elle devient la maîtresse d'un immense empire autour de la Méditerranée. Ce chapitre raconte la fondation de Rome, explique comment elle passe d'une république à un empire, et comment elle unit des peuples très différents.
 
-## L'idée : la petite entreprise devenue multinationale
+## L'idée : une petite maison qui devient un palais
 
-Une boutique de quartier grandit, rachète ses voisins, ouvre des filiales partout. Au début, plusieurs associés dirigent ensemble. Un jour, un seul patron prend tout en main. C'est l'histoire de Rome : de la **République** à l'**Empire**.
-
-## Les débuts et la République
+Rome commence comme une **petite maison** sur une colline. Pièce après pièce, conquête après conquête, elle devient un **immense palais** qui entoure toute la Méditerranée. Les peuples conquis finissent par vivre à la romaine.
 
 <div class="encadre">
 
-- **Légende** : Romulus fonde Rome en **-753**.
-- **-509** : les Romains chassent leur roi et fondent la **République**.
-- Le pouvoir est partagé : deux **consuls** élus pour un an, le **Sénat** (anciens magistrats), les assemblées de citoyens.
-- Rome conquiert l'Italie, puis la Méditerranée (guerres contre Carthage), puis la Gaule (**César**, Alésia, **-52**).
+**République** : à Rome, régime où le pouvoir est partagé entre des magistrats élus pour un an et le **Sénat**.
+**Empire** : régime où un seul homme, l'**empereur**, détient le pouvoir. Le mot désigne aussi l'ensemble des territoires dominés par Rome.
+**Romanisation** : diffusion de la façon de vivre des Romains dans les territoires conquis.
+**Légion** : unité de l'armée romaine, d'environ 5 000 soldats.
 
 </div>
 
-## De la République à l'Empire
+## La fondation de Rome : la légende et l'histoire
 
-- César prend un pouvoir personnel, il est assassiné en **-44**.
-- **-27** : Octave reçoit le titre d'**Auguste**. Il devient le premier **empereur**, tout en gardant les apparences de la République.
-- L'empereur commande l'armée, fait les lois, est honoré comme un dieu (culte impérial).
+**La légende** : selon les Romains, la ville est fondée en **753 av. J.-C.** par **Romulus**, qui, avec son frère jumeau **Rémus**, aurait été nourri par une louve. Romulus tue Rémus et devient le premier roi de Rome.
 
-## L'Empire romain
+**L'histoire** : les archéologues ont retrouvé des traces de villages de cabanes sur les collines de Rome au VIIIe siècle av. J.-C. La date de la légende n'est donc pas si loin de la réalité.
+
+## La République romaine (509-27 av. J.-C.)
 
 <div class="etape o">
 
-- La **paix romaine** (Ier et IIe siècles) : routes, commerce, villes.
-- La **romanisation** : les peuples conquis adoptent le latin, les thermes, les amphithéâtres, le droit romain.
-- **212** : l'empereur **Caracalla** donne la citoyenneté à tous les hommes libres de l'Empire.
+- En **509 av. J.-C.**, les Romains chassent leur dernier roi et fondent la **République**.
+- Le pouvoir est partagé : deux **consuls** élus pour un an dirigent la ville et l'armée ; le **Sénat**, composé de riches et anciens magistrats, les conseille.
+- Rome conquiert l'Italie, puis bat **Carthage** (dans l'actuelle Tunisie) lors des guerres puniques. Le général carthaginois **Hannibal** traverse même les Alpes avec des éléphants.
+- **Jules César** conquiert la **Gaule** entre **58 et 51 av. J.-C.** Il bat le chef gaulois **Vercingétorix** à **Alésia** en 52 av. J.-C.
 
 </div>
 
+## L'Empire romain
+
+- César prend trop de pouvoir ; il est assassiné en **44 av. J.-C.**
+- Son fils adoptif, **Octave**, l'emporte sur ses rivaux. En **27 av. J.-C.**, il reçoit le titre d'**Auguste**. Il devient le premier **empereur**, même s'il garde l'apparence de la République.
+- L'empereur commande l'armée, fait les lois et est honoré comme un dieu après sa mort.
+- Pendant deux siècles, l'Empire connaît la **paix romaine** (*pax romana*). Il s'étend de l'Écosse à l'Égypte et compte peut-être 60 millions d'habitants.
+
+## Vivre à la romaine
+
+Dans les provinces conquises, comme la Gaule, les villes sont construites sur le modèle de Rome, avec un **forum** (la grande place), des **thermes** (bains publics), un **amphithéâtre** et un théâtre. Les routes et les **aqueducs** relient les villes. On parle latin, et en **212**, l'empereur **Caracalla** donne la citoyenneté romaine à presque tous les hommes libres de l'Empire.
+
+**Document : le pont du Gard, près de Nîmes, construit vers 50 après J.-C.** Ce pont de pierre, haut de près de 50 mètres, a trois étages d'arches. Tout en haut, un canal transportait l'eau d'une source jusqu'à la ville de Nîmes, à environ 50 km.
+
+**Ce que montre ce document** : les Romains sont de grands ingénieurs. Ils apportent l'eau dans les villes pour les fontaines et les thermes. Cet ouvrage montre que la Gaule est devenue romaine : c'est la **romanisation**.
+
 ## Les pièges
 
-- César n'est pas empereur ; Auguste est le premier.
-- République romaine ne veut pas dire démocratie : les riches dominent.
-- Romanisation : adopter le mode de vie romain, souvent volontairement.
+- La République romaine n'est pas une démocratie comme aujourd'hui : les plus riches ont beaucoup plus de pouvoir.
+- Jules César n'a jamais été empereur : le premier empereur est **Auguste**.
+- Romulus et Rémus appartiennent à la **légende**, pas à l'histoire.
