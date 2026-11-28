@@ -1,0 +1,37 @@
+exercices:
+- titre: Traduire Catulle
+  difficulte: 1
+  type: application
+  enonce: 'Traduis : *Vivamus, mea Lesbia, atque amemus.*'
+  indice: Subjonctif d'exhortation.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: 'Vivamus, amemus : subjonctifs présents à la 1re personne du pluriel, exhortation. Lesbia : vocatif.'
+  - type: conc
+    titre: Traduction
+    texte: <mark>Vivons, ma Lesbie, et aimons.</mark>
+- titre: Le servitium amoris
+  difficulte: 2
+  type: methode
+  enonce: Explique en quoi l'image du poète esclave de sa maîtresse renverse les valeurs romaines.
+  indice: Qui commande d'habitude ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Dans la société romaine, l'homme libre commande, la femme et l'esclave obéissent. Le poète se dit esclave d'une femme.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'élégie inverse la hiérarchie sociale et préfère l'amour aux devoirs du citoyen.</mark>
+- titre: L'exil d'Ovide
+  difficulte: 3
+  type: piege
+  enonce: « Ovide a été exilé à cause de l'Art d'aimer. » Nuance.
+  indice: Que dit Ovide lui-même ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Présenter une seule cause comme certaine.
+  - type: conc
+    titre: Correction
+    texte: <mark>Ovide évoque un poème et une erreur. Le poème est sans doute l'Art d'aimer, mais l'erreur reste mystérieuse.</mark>

@@ -1,0 +1,37 @@
+exercices:
+- titre: Choisir la forme
+  difficulte: 1
+  type: application
+  enonce: 'Complète : *Urbs ... (que) vides* ; *Vir ... (dont) filium laudo* ; *Amici ... (à qui) librum do*.'
+  indice: Genre et nombre de l'antécédent, cas de la fonction.
+  etapes:
+  - type: calcul
+    titre: Formes
+    texte: quam (fém. sing., COD) ; cuius (génitif) ; quibus (datif pluriel).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Urbs quam vides ; vir cuius filium laudo ; amici quibus librum do.</mark>
+- titre: Traduire
+  difficulte: 2
+  type: methode
+  enonce: 'Traduis : *Templum in quo deos colimus magnum est.* (colo, is, ere : honorer)'
+  indice: In + ablatif.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Quo : neutre singulier comme templum, ablatif après in.'
+  - type: conc
+    titre: Traduction
+    texte: <mark>Le temple dans lequel nous honorons les dieux est grand.</mark>
+- titre: Les questions
+  difficulte: 3
+  type: piege
+  enonce: 'Traduis : *Num putas Caesarem victum esse ?* Un élève écrit « Penses-tu que César a été vaincu ? ». Que manque-t-il ?'
+  indice: Num attend une réponse négative.
+  etapes:
+  - type: piege
+    titre: L'oubli
+    texte: La nuance de num disparaît.
+  - type: conc
+    titre: Traduction
+    texte: <mark>« Penses-tu par hasard que César a été vaincu ? » (on attend non)</mark>

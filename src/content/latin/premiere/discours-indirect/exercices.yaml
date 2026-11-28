@@ -1,0 +1,37 @@
+exercices:
+- titre: Interrogative indirecte
+  difficulte: 1
+  type: application
+  enonce: 'Transpose : *Ubi est Marcus ?* après *Quaero…* puis après *Quaerebam…*.'
+  indice: Subjonctif présent puis imparfait.
+  etapes:
+  - type: calcul
+    titre: Formes
+    texte: Quaero ubi sit Marcus ; quaerebam ubi esset Marcus.
+  - type: conc
+    titre: Traduction
+    texte: <mark>Je demande où est Marcus ; je demandais où était Marcus.</mark>
+- titre: Passer au discours indirect
+  difficulte: 2
+  type: methode
+  enonce: 'Mets au discours indirect après *Caesar dixit* : *Hostes victi sunt ; castra movete !* (castra movere : lever le camp)'
+  indice: Affirmation et ordre.
+  etapes:
+  - type: methode
+    titre: Transposition
+    texte: Hostes victos esse (infinitive) ; castra moverent (subjonctif).
+  - type: conc
+    titre: Traduction
+    texte: <mark>César dit que les ennemis avaient été vaincus ; qu'ils lèvent le camp.</mark>
+- titre: Qui est se ?
+  difficulte: 3
+  type: piege
+  enonce: 'Traduis : *Legati dixerunt Caesarem se adiuturum esse.* (legatus, i : l''ambassadeur ; adiuvo, adiutum : aider)'
+  indice: Qui parle ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Penser que se désigne César.
+  - type: conc
+    titre: Traduction
+    texte: <mark>Les ambassadeurs dirent que César les aiderait (eux, les ambassadeurs).</mark>

@@ -1,0 +1,37 @@
+questions:
+- question: Le comparatif neutre de altus est…
+  choix:
+  - altius
+  - altior
+  - altum
+  - altissimum
+  bonne: 0
+  explication: -ius au neutre.
+  revoir: cours
+- question: Le superlatif de pulcher est…
+  choix:
+  - pulcherrimus
+  - pulchrissimus
+  - pulchrimus
+  - pulchillimus
+  bonne: 0
+  explication: -errimus.
+  revoir: cours
+- question: Melior est le comparatif de…
+  choix:
+  - bonus
+  - malus
+  - magnus
+  - multus
+  bonne: 0
+  explication: Bonus, melior, optimus.
+  revoir: cours
+- question: 'Altior Petro : Petro est…'
+  choix:
+  - un ablatif complément du comparatif
+  - un datif d'attribution
+  - un sujet
+  - un génitif
+  bonne: 0
+  explication: Sans quam.
+  revoir: cours

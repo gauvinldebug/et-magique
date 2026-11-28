@@ -1,0 +1,37 @@
+exercices:
+- titre: Traduire
+  difficulte: 1
+  type: application
+  enonce: 'Traduis : *O tempora ! O mores !*'
+  indice: Vocatifs ou nominatifs exclamatifs.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: 'Tempora : pluriel de tempus, les temps, l''époque. Mores : pluriel de mos, les mœurs.'
+  - type: conc
+    titre: Traduction
+    texte: <mark>Ô temps ! Ô mœurs ! Cicéron déplore la corruption de son époque.</mark>
+- titre: Roi ou tyran
+  difficulte: 2
+  type: methode
+  enonce: Selon Sénèque, qu'est-ce qui distingue le roi du tyran ?
+  indice: De clementia.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Les deux ont le même pouvoir. Le roi se gouverne lui-même et pardonne ; le tyran use de son pouvoir sans mesure.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La clémence est la vertu du bon prince.</mark>
+- titre: Sine ira et studio
+  difficulte: 3
+  type: piege
+  enonce: « Tacite affirme écrire sans colère ni parti pris, donc son récit est objectif. » Discute.
+  indice: Quand et sous qui écrit-il ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Prendre une déclaration d'intention pour une preuve.
+  - type: conc
+    titre: Correction
+    texte: <mark>Tacite écrit sous Trajan et juge sévèrement les empereurs précédents ; il dénonce la perte de la liberté. Son récit est engagé.</mark>

@@ -1,0 +1,37 @@
+exercices:
+- titre: Traduire Horace
+  difficulte: 1
+  type: application
+  enonce: 'Traduis : *carpe diem, quam minimum credula postero.* (carpo, is, ere : cueillir ; credulus, a, um + datif : qui se fie à ; posterus : le lendemain)'
+  indice: 'Quam minimum : le moins possible.'
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: 'Carpe : impératif. Diem : accusatif, COD. Credula : accordé avec la jeune femme. Postero : datif.'
+  - type: conc
+    titre: Traduction
+    texte: <mark>Cueille le jour, en te fiant le moins possible au lendemain.</mark>
+- titre: Ce qui dépend de nous
+  difficulte: 2
+  type: methode
+  enonce: 'Classe selon Sénèque : la richesse, mon jugement, la santé, mes désirs, la réputation.'
+  indice: Ce que je peux maîtriser.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: 'Dépend de nous : mon jugement, mes désirs. Ne dépend pas de nous : richesse, santé, réputation.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le sage ne s'attache qu'à ce qui dépend de lui.</mark>
+- titre: Carpe diem
+  difficulte: 3
+  type: piege
+  enonce: '« Carpe diem : il faut profiter de chaque instant sans se soucier de rien. » Corrige.'
+  indice: Horace est épicurien.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Faire du carpe diem un éloge de l'excès.
+  - type: conc
+    titre: Correction
+    texte: <mark>Horace invite à goûter le présent avec mesure, sans compter sur un avenir incertain.</mark>

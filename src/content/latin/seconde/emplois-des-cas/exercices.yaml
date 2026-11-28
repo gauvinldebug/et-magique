@@ -1,0 +1,37 @@
+exercices:
+- titre: Identifier l'emploi
+  difficulte: 1
+  type: application
+  enonce: 'Donne l''emploi de l''ablatif : *sagittis vulneratus* ; *eo die* ; *cum patre* ; *summa cum laude*.'
+  indice: Moyen, temps, accompagnement, manière.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: Moyen (blessé par des flèches) ; temps (ce jour-là) ; accompagnement (avec son père) ; manière (avec les plus grands éloges).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le sens du nom guide le choix.</mark>
+- titre: Datif de possession
+  difficulte: 2
+  type: methode
+  enonce: 'Traduis : *Agricolae erant duo filii.*'
+  indice: Le possesseur est au datif.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Agricolae : datif singulier, possesseur. Duo filii : nominatif, chose possédée. Erant : imparfait d''esse.'
+  - type: conc
+    titre: Traduction
+    texte: <mark>Le paysan avait deux fils.</mark>
+- titre: Les noms de villes
+  difficulte: 3
+  type: piege
+  enonce: 'Un élève traduit « Il va à Athènes » par *In Athenas it.* Corrige. (Athenae, arum : Athènes)'
+  indice: Les noms de villes n'ont pas de préposition.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Il a mis in devant un nom de ville.
+  - type: conc
+    titre: Correction
+    texte: <mark>Athenas it.</mark>
