@@ -25,7 +25,7 @@ type Env = Record<string, unknown> & { ASSETS: { fetch(r: Request): Promise<Resp
 export default {
   async fetch(request: Request, env: Env, ctx: { waitUntil(p: Promise<unknown>): void }) {
     const url = new URL(request.url);
-    // Domaine principal (variable DOMAINE dans wrangler.jsonc, ex. astrolabeedu.fr) : toute autre adresse
+    // Domaine principal (variable DOMAINE dans wrangler.jsonc, ex. astrolabcours.fr) : toute autre adresse
     // (www., *.workers.dev) renvoie en 301 vers lui, en gardant le chemin. Les appels /api/ ne sont pas redirigés.
     if (env.DOMAINE && url.hostname !== env.DOMAINE && !url.pathname.startsWith('/api/')) {
       return Response.redirect(`https://${env.DOMAINE}${url.pathname}${url.search}`, 301);
