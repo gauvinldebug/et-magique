@@ -14,46 +14,61 @@ pdf:
 suivant: nationalites-et-industrialisation
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-En 1815, les monarques vainqueurs veulent effacer la Révolution. Pourtant, en 1830 puis en 1848, l'Europe s'embrase. Pourquoi les idées révolutionnaires ne disparaissent-elles pas ?
+Après la chute de Napoléon, les monarchies victorieuses veulent effacer la Révolution et restaurer l'ordre ancien. Mais les idées de liberté et de nation, diffusées dans toute l'Europe, ne disparaissent pas. Ce chapitre explique le Congrès de Vienne, les tentatives de **restauration**, les révolutions de 1830 et 1848, et la naissance de nouvelles aspirations nationales.
 
-## L'idée : le couvercle sur la casserole
+## L'idée : la marmite sous couvercle
 
-Une casserole bout. On remet le couvercle et on appuie fort. La pression monte, et le couvercle saute régulièrement. Le **congrès de Vienne** est ce couvercle ; 1830 et 1848 sont les explosions.
+Les monarques posent un **couvercle** sur la marmite européenne. Mais le feu des idées libérales et nationales continue de chauffer. Régulièrement, la pression fait sauter le couvercle : en 1830, puis en 1848.
 
-## L'ordre de Vienne
+## Le Congrès de Vienne (1814-1815)
+
+Les vainqueurs de Napoléon (Autriche, Russie, Prusse, Royaume-Uni), sous la direction du chancelier autrichien **Metternich**, redessinent la carte de l'Europe. Leurs principes :
+- **La légitimité** : rétablir les dynasties renversées (les Bourbons en France).
+- **L'équilibre** entre grandes puissances.
+- **Ignorer les nations** : les peuples sont répartis sans les consulter (Polonais partagés, Italiens sous domination autrichienne, Allemands en 39 États dans une **Confédération germanique**).
+
+La **Sainte-Alliance** (1815) unit les monarchies pour écraser les révolutions.
 
 <div class="encadre">
 
-- **1815** : congrès de Vienne (Metternich), retour des monarchies, équilibre des puissances.
-- **Sainte-Alliance** : les souverains s'engagent à réprimer les révolutions.
-- En France, **Restauration** : Louis XVIII (Charte de 1814), Charles X.
+**Définitions.**
+- **Libéralisme politique** : défense des libertés individuelles, d'une Constitution, d'un Parlement élu.
+- **Nationalisme** (au XIXe siècle) : volonté d'un peuple, uni par une langue, une culture, une histoire, de former un État indépendant et unifié.
 
 </div>
 
-## Les forces de contestation
-
-- **Libéraux** : constitution, libertés, parlement.
-- **Nationalistes** : peuples dispersés ou dominés (Italiens, Allemands, Polonais, Grecs).
-- **Indépendance de la Grèce** (1830) contre l'Empire ottoman, soutenue par les romantiques.
-
-## 1830
-
-Les **Trois Glorieuses** (juillet 1830) : Charles X renversé, **Louis-Philippe** roi (monarchie de Juillet). Indépendance de la **Belgique**. Révolte polonaise écrasée.
-
-## 1848, le printemps des peuples
+## La France de la Restauration
 
 <div class="etape o">
 
-- **Février 1848** : révolution à Paris, **IIe République**, suffrage universel masculin, abolition de l'esclavage.
-- Révolutions à Vienne, Berlin, Milan, Budapest : libéralisme et nationalisme.
-- Échec presque partout en 1849 : retour à l'ordre. Mais les idées se sont diffusées.
+- **Louis XVIII** (1814-1824) accorde une **Charte** : une Constitution limitée, avec un suffrage censitaire (seuls les plus riches votent, moins de 100 000 électeurs).
+- **Charles X** (1824-1830) veut revenir à l'Ancien Régime. En juillet 1830, il suspend la liberté de la presse : Paris se soulève pendant les **Trois Glorieuses** (27-29 juillet 1830).
+- **Louis-Philippe** devient « roi des Français » : c'est la **monarchie de Juillet** (1830-1848), plus libérale, mais toujours censitaire.
 
 </div>
 
+## Les mouvements nationaux
+
+- **La Grèce** se soulève contre l'Empire ottoman (1821) ; elle obtient son indépendance en 1830, soutenue par l'opinion européenne (Byron, Delacroix).
+- **La Belgique** se sépare des Pays-Bas en 1830.
+- **La Pologne** se révolte contre la Russie (1830-1831), mais est écrasée.
+
+## Le printemps des peuples (1848)
+
+En **février 1848**, une révolution renverse Louis-Philippe. La **IIe République** est proclamée : **suffrage universel masculin**, **abolition définitive de l'esclavage** (27 avril 1848, décret préparé par **Victor Schœlcher**), liberté de la presse. Mais les ouvriers parisiens sont réprimés en juin 1848 après la fermeture des Ateliers nationaux.
+
+La révolution gagne l'Europe : Vienne, Berlin, Milan, Budapest. Partout, on réclame des constitutions et l'unité ou l'indépendance nationale. C'est le **printemps des peuples**. En 1849, les monarchies ont presque partout repris le contrôle, mais les idées ont progressé : le servage est aboli en Autriche, et les nationalismes allemand et italien sont lancés.
+
+## Document : *La Liberté guidant le peuple*
+
+> Le tableau d'**Eugène Delacroix** (1830) montre une femme coiffée d'un bonnet phrygien, drapeau tricolore à la main, qui entraîne sur une barricade des insurgés de toutes conditions (un bourgeois en haut-de-forme, un ouvrier, un enfant armé de pistolets) au-dessus de corps de soldats tombés.
+
+**Ce que montre ce document** : peint juste après les Trois Glorieuses, le tableau célèbre la révolution de 1830 comme un soulèvement de tout le peuple uni. La femme est une **allégorie** de la Liberté. Le drapeau tricolore, interdit sous la Restauration (qui avait le drapeau blanc), est le symbole du retour aux idéaux de 1789.
+
 ## Les pièges
 
-- Libéralisme ≠ nationalisme.
-- 1848 échoue presque partout, sauf quelques acquis durables.
-- La Restauration n'efface pas toute la Révolution (Code civil maintenu).
+- La Restauration n'est pas un retour complet à l'Ancien Régime : la Charte garde l'égalité civile et le Code civil.
+- Le printemps des peuples échoue à court terme, mais pas à long terme.
+- L'abolition de l'esclavage de 1794 a été annulée en 1802 ; celle de **1848** est définitive.

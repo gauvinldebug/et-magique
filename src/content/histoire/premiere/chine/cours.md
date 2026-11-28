@@ -13,43 +13,56 @@ pdf:
   exercices: /pdf/histoire/premiere/chine-exercices.pdf
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-En quarante ans, la Chine est passée d'un pays pauvre et rural à la deuxième économie mondiale, majoritairement urbaine. Comment son territoire a-t-il été transformé ?
+En quarante ans, la Chine est passée d'un pays pauvre et rural à la deuxième puissance économique du monde. Ce bouleversement a transformé son territoire : des villes immenses sont apparues, des centaines de millions de paysans ont migré, et les écarts entre les régions se sont creusés. Ce chapitre explique comment et pourquoi.
 
-## L'idée : la façade illuminée et l'arrière-pays
+## L'idée : une usine géante qui ouvre ses portes sur la mer
 
-Imagine une immense maison dont la façade sur la mer est illuminée, pleine de vie et de commerce, tandis que les pièces du fond restent dans la pénombre. La Chine littorale et la Chine intérieure ressemblent à ça.
-
-## L'ouverture et la croissance
+Pendant des décennies, la Chine est fermée et contrôle tout. À partir de 1978, elle **ouvre une porte sur la mer** : sa façade littorale devient l'usine du monde. Tout ce qui est près de cette porte s'enrichit ; l'intérieur du pays reste en arrière.
 
 <div class="encadre">
 
-- **1978** : réformes de **Deng Xiaoping**, ouverture progressive à l'économie de marché.
-- **Zones économiques spéciales** (Shenzhen, 1980) : attirer les capitaux étrangers.
-- « Atelier du monde », puis montée en gamme (technologie, numérique, véhicules électriques).
-- Entrée à l'**OMC** (2001).
+**Économie socialiste de marché** : système chinois qui mêle la direction du Parti communiste et la libre entreprise.
+**Zone économique spéciale (ZES)** : territoire où les entreprises étrangères peuvent s'installer avec des avantages fiscaux.
+**Littoralisation** : concentration des hommes et des activités sur les côtes.
 
 </div>
 
-## Les recompositions spatiales
+## Le tournant de 1978
 
-- **Littoraux** : mégalopoles (delta de la rivière des Perles, delta du Yangzi, Pékin-Tianjin), ports géants (Shanghai, Ningbo).
-- **Urbanisation** massive : plus de 65 % de citadins.
-- **Mingong** : centaines de millions de migrants des campagnes vers les villes, souvent sans les droits des urbains (hukou).
-- Politiques pour l'intérieur : « développement de l'Ouest », lignes à grande vitesse.
+Après la mort de **Mao Zedong** (1976), le dirigeant **Deng Xiaoping** lance les « réformes et l'ouverture ». Les paysans peuvent vendre une partie de leur récolte, les entreprises privées sont autorisées et le pays s'ouvre aux capitaux étrangers.
 
-## Puissance mondiale et défis
+> « Peu importe qu'un chat soit noir ou blanc, pourvu qu'il attrape les souris. »
+> <cite>Deng Xiaoping, 1962, phrase reprise pour résumer sa politique</cite>
+
+**Ce que montre ce document** : pour Deng, ce qui compte est l'efficacité économique, pas la pureté de l'idéologie communiste. Le Parti garde le pouvoir politique, mais il accepte le marché pour développer le pays.
+
+## Une ouverture qui part du littoral
 
 <div class="etape o">
 
-- **Nouvelles routes de la soie** (2013) : infrastructures en Asie, Afrique, Europe.
-- **Défis** : inégalités territoriales et sociales, pollution, vieillissement, baisse de la population depuis 2022, tensions géopolitiques (Taïwan, mer de Chine).
+- **1980** : création des premières **ZES**, dont **Shenzhen**, près de Hong Kong. Ce village de pêcheurs devient une métropole de plus de 17 millions d'habitants, spécialisée dans l'électronique.
+- **Années 1990** : l'ouverture s'étend aux grandes villes côtières, comme **Shanghai**, avec le quartier d'affaires de Pudong.
+- **2001** : la Chine entre à l'**OMC** (Organisation mondiale du commerce). Elle devient le premier exportateur mondial.
+- **2013** : lancement des **nouvelles routes de la soie**, un programme d'infrastructures (ports, chemins de fer) pour relier la Chine au reste du monde.
 
 </div>
 
+## Des villes géantes et des migrations massives
+
+Environ 65 % des Chinois vivent aujourd'hui en ville, contre moins de 20 % en 1978. Des centaines de millions de paysans de l'intérieur sont partis travailler dans les usines du littoral : ce sont les **mingong** (travailleurs migrants). Le système du **hukou**, un enregistrement de résidence, les prive souvent des mêmes droits que les citadins (école des enfants, santé).
+
+Les grandes villes forment des ensembles immenses, comme le **delta de la rivière des Perles** (Canton, Shenzhen, Hong Kong) ou le **delta du Yangzi** autour de Shanghai.
+
+## Des déséquilibres territoriaux
+
+- **La façade littorale** concentre la richesse, les ports (Shanghai est le premier port à conteneurs du monde) et les industries.
+- **L'intérieur et l'Ouest** (Tibet, Xinjiang) restent plus pauvres et ruraux. L'État y investit depuis 2000 (politique de « développement de l'Ouest ») : routes, voies ferrées, barrages comme celui des **Trois-Gorges**.
+- **L'environnement** souffre : pollution de l'air dans les villes, rivières polluées, charbon encore très utilisé.
+
 ## Les pièges
 
-- Inégalités fortes entre littoral et intérieur.
-- La Chine n'est plus le pays le plus peuplé.
-- Ouverture économique ≠ ouverture politique (parti unique).
+- La Chine n'est pas devenue une démocratie en s'ouvrant au marché : le Parti communiste garde le contrôle total du pouvoir.
+- L'ouverture est **progressive** et **sélective** : elle commence par quelques zones littorales, pas par tout le pays.
+- Shenzhen n'est pas une ville ancienne : elle est née de la politique d'ouverture.

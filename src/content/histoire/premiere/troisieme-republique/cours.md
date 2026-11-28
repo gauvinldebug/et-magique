@@ -14,47 +14,72 @@ pdf:
 suivant: colonisation
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Proclamée dans la défaite en 1870, la République semble fragile. Elle devient pourtant le régime le plus long de l'histoire de France depuis 1789. Comment ?
+Proclamée en 1870 dans la défaite, la IIIe République dure jusqu'en 1940, soixante-dix ans, plus longtemps que tous les régimes depuis 1789. Avant 1914, elle s'enracine dans la société grâce à l'école, aux libertés et à la laïcité, malgré de graves crises comme l'affaire Dreyfus. Ce chapitre explique comment la République s'installe, ce qu'elle fonde, et ses limites.
 
-## L'idée : le jeune arbre qu'on protège
+## L'idée : la greffe qui prend
 
-Un jeune arbre planté dans un terrain hostile. On le protège des vents, on l'arrose, on le tuteure. Peu à peu ses racines s'enfoncent et il résiste aux tempêtes. La République s'enracine ainsi, par des lois, l'école, les symboles, et en surmontant des crises.
+En 1870, la République est une **greffe** sur un pays encore majoritairement rural, catholique et monarchiste. Les républicains vont la faire **prendre** en s'appuyant sur l'école, les symboles, les libertés, jusqu'à ce qu'elle devienne la normalité pour les Français.
 
 ## L'installation (1870-1879)
 
+- La République est proclamée le **4 septembre 1870**, après la défaite de Sedan.
+- L'Assemblée élue en 1871 est majoritairement **monarchiste** : elle écrase la Commune. Mais les monarchistes sont divisés entre deux prétendants.
+- En **1875**, des **lois constitutionnelles** sont votées : le mot « République » y est adopté à une voix de majorité (amendement Wallon). Le pouvoir est surtout entre les mains du **Parlement** (Chambre des députés et Sénat).
+- En **1879**, les républicains contrôlent la Chambre, le Sénat et la présidence.
+
+## Les symboles et les libertés
+
 <div class="encadre">
 
-- Assemblée majoritairement **monarchiste** en 1871.
-- **Lois constitutionnelles de 1875** (amendement Wallon, la République adoptée à une voix de majorité).
-- **1879** : les républicains contrôlent la présidence, la Chambre et le Sénat.
+- **Symboles** : *La Marseillaise* hymne national (1879), le **14 juillet** fête nationale (1880), la devise « Liberté, Égalité, Fraternité » sur les bâtiments publics, **Marianne** dans les mairies.
+- **Libertés** : liberté de réunion (1881), liberté de la **presse** (1881), liberté **syndicale** (1884), liberté d'**association** (1901).
 
 </div>
 
-## Les grandes lois
+## L'école de Jules Ferry
 
-- Symboles : 14 Juillet, Marseillaise, Marianne.
-- **Lois Ferry** (1881-1882) : école gratuite, laïque, obligatoire.
-- Libertés : réunion et presse (1881), syndicats (1884), associations (1901).
-- **Loi de séparation des Églises et de l'État** (**1905**).
+Les lois **Jules Ferry** (1881-1882) rendent l'école primaire **gratuite**, **obligatoire** (de 6 à 13 ans) et **laïque**. Les **instituteurs**, surnommés les « hussards noirs de la République », enseignent la lecture, le calcul, l'histoire de France, la morale civique. L'école doit former des citoyens attachés à la République et à la patrie.
+
+## La laïcité
+
+La République affronte l'Église catholique, souvent hostile à elle. La **loi du 9 décembre 1905** de **séparation des Églises et de l'État** pose deux principes :
+- l'État garantit la **liberté de conscience** et le libre exercice des cultes ;
+- il ne reconnaît ni ne finance aucun culte.
+
+<div class="encadre">
+
+**Définition.** La **laïcité** est le principe de neutralité de l'État vis-à-vis des religions, qui garantit à chacun la liberté de croire ou de ne pas croire.
+
+</div>
 
 ## Les crises
 
 <div class="etape o">
 
-- **Boulangisme** (1886-1889) : menace autoritaire.
-- **Affaire Dreyfus** (1894-1906) : antisémitisme, mobilisation des intellectuels (Zola), naissance de la Ligue des droits de l'homme.
-- Mouvement ouvrier, socialisme (SFIO, 1905, Jaurès), grèves.
+- **Le boulangisme** (1886-1889) : le général Boulanger, populaire, rassemble des mécontents ; on craint un coup d'État qui n'a pas lieu.
+- **Le scandale de Panama** (1892) : des parlementaires sont accusés de corruption.
+- **L'affaire Dreyfus** (1894-1906) : le capitaine **Alfred Dreyfus**, officier juif, est condamné à tort pour espionnage au profit de l'Allemagne. La France se divise entre **dreyfusards** (défenseurs de la justice et des droits de l'homme) et **antidreyfusards** (au nom de l'honneur de l'armée, souvent avec un antisémitisme virulent). En 1898, **Émile Zola** publie « **J'accuse…!** ». Dreyfus est réhabilité en **1906**.
 
 </div>
 
 ## Les limites
 
-Les femmes ne votent pas ; les colonisés n'ont pas les droits des citoyens ; inégalités sociales.
+- Les **femmes** n'ont pas le droit de vote ; le Code civil les soumet à leur mari.
+- Les **ouvriers** vivent souvent dans des conditions dures ; les grèves sont parfois réprimées dans le sang (Fourmies, 1891).
+- Dans les **colonies**, les populations n'ont pas les droits des citoyens.
+
+## Document : « J'accuse…! »
+
+> « Mon devoir est de parler, je ne veux pas être complice. »
+>
+> <cite>Émile Zola, « J'accuse…! », lettre au président de la République, *L'Aurore*, 13 janvier 1898</cite>
+
+**Ce que montre ce document** : un écrivain célèbre utilise la **liberté de la presse** (loi de 1881) pour dénoncer une injustice d'État. Zola accuse nommément des officiers d'avoir couvert le vrai coupable. Il est condamné pour diffamation, mais son article relance l'affaire. C'est la naissance de la figure de l'**intellectuel engagé**.
 
 ## Les pièges
 
-- 1870 : proclamation ; 1879 : contrôle républicain.
-- Laïcité : neutralité de l'État, liberté de culte.
-- La République coloniale contredit ses principes.
+- La IIIe République est fondée en **1870**, mais ses lois constitutionnelles datent de **1875**.
+- La loi de 1905 ne combat pas les religions : elle garantit la liberté de culte.
+- Le suffrage reste **universel masculin** : les femmes votent seulement en 1945.
