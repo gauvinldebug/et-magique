@@ -1,0 +1,25 @@
+exercices:
+- titre: Pourquoi un cercle ?
+  difficulte: 1
+  type: application
+  enonce: Pourquoi la piste de Philip Astley est-elle circulaire ?
+  indice: Pense au cheval.
+  etapes:
+  - type: calcul
+    titre: Raisonnement
+    texte: Le cheval galope en rond, et la force centrifuge aide l'écuyer à tenir debout.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le cercle vient des exercices équestres.</mark>
+- titre: Comparer
+  difficulte: 2
+  type: methode
+  enonce: Cite deux différences entre cirque traditionnel et nouveau cirque.
+  indice: Animaux, structure.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: 'Traditionnel : numéros séparés, animaux. Nouveau : fil conducteur, pas d''animaux sauvages, mise en scène.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le nouveau cirque met la prouesse au service d'un propos.</mark>

@@ -1,0 +1,25 @@
+exercices:
+- titre: Classer un service
+  difficulte: 1
+  type: application
+  enonce: 'La pollinisation des pommiers par les abeilles : quel type de service ?'
+  indice: Elle régule un processus.
+  etapes:
+  - type: calcul
+    titre: Réponse
+    texte: C'est un service de régulation qui permet la production de fruits.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Service de régulation.</mark>
+- titre: Rôles d'une haie
+  difficulte: 2
+  type: methode
+  enonce: Cite trois rôles d'une haie autour d'un champ.
+  indice: Vent, sol, faune.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: Abri pour les auxiliaires, brise-vent, frein à l'érosion, stockage de carbone.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La haie rend plusieurs services à la fois.</mark>

@@ -1,0 +1,28 @@
+questions:
+- question: Le biotope désigne…
+  choix:
+  - le milieu physique
+  - les êtres vivants
+  - les prédateurs
+  - les décomposeurs
+  bonne: 0
+  explication: Sol, eau, climat.
+  revoir: cours
+- question: Les décomposeurs transforment la matière morte en…
+  choix:
+  - matière minérale
+  - énergie lumineuse
+  - oxygène uniquement
+  - matière plastique
+  bonne: 0
+  explication: Retour au sol.
+  revoir: cours
+- question: À chaque niveau trophique, la part d'énergie transmise est d'environ…
+  choix:
+  - 10 %
+  - 50 %
+  - 90 %
+  - 100 %
+  bonne: 0
+  explication: Le reste se perd en chaleur.
+  revoir: cours

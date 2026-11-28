@@ -1,0 +1,25 @@
+exercices:
+- titre: Ordonner
+  difficulte: 1
+  type: application
+  enonce: 'Tu as trois figures : facile, moyenne, très difficile. Dans quel ordre les placer ?'
+  indice: Courbe de tension.
+  etapes:
+  - type: calcul
+    titre: Ordre
+    texte: Facile, moyenne, puis très difficile vers la fin.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La difficulté monte jusqu'au sommet.</mark>
+- titre: Le faux échec
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi un jongleur fait-il parfois semblant de rater une figure avant de la réussir ?
+  indice: Effet sur le public.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le public mesure la difficulté, la tension monte, la réussite devient plus forte.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le faux échec renforce la prouesse.</mark>
