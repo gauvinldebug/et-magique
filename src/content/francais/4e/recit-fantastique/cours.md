@@ -14,46 +14,71 @@ pdf:
 suivant: poesie-lyrique
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Un homme sent chaque nuit une présence près de son lit. L'eau de sa carafe disparaît. Est-il fou, ou y a-t-il vraiment quelqu'un ? Le récit ne répond pas. C'est voulu.
+Un objet qui bouge tout seul, un portrait dont les yeux suivent le visiteur, une présence invisible dans une chambre : le fantastique fait naître la peur au milieu de la vie ordinaire. Ce chapitre explique ce qui définit ce genre, ce qui le distingue du merveilleux, comment l'auteur crée le doute et la peur, et quels récits célèbres connaître.
 
-## L'idée : le bruit dans la maison
+## L'idée : le bruit dans la maison la nuit
 
-La nuit, tu entends un craquement dans le couloir. Ton cerveau hésite : c'est le parquet qui travaille, ou quelqu'un marche ? Tant que tu ne sais pas, tu as peur. Le récit fantastique te garde dans ce moment précis d'hésitation.
-
-## Le fantastique
+Tu es seul, la nuit, et tu entends un craquement. Est-ce le bois qui travaille, ou quelqu'un dans l'escalier ? Tant que tu ne sais pas, tu as peur. Le fantastique, c'est **ce moment-là**, étiré sur toute une histoire.
 
 <div class="encadre">
 
-Le **fantastique** fait surgir un événement **étrange** dans un monde **réaliste**. Le personnage, et le lecteur avec lui, **hésite** entre une explication rationnelle (rêve, folie, hasard) et une explication surnaturelle.
+**Fantastique** : genre où un événement apparemment surnaturel surgit dans le monde réel, et où le personnage (et le lecteur) **hésite** entre une explication rationnelle et une explication surnaturelle.
+**Merveilleux** : univers où le surnaturel est normal et accepté (fées, magie des contes).
+**Surnaturel** : ce qui échappe aux lois de la nature.
+
+</div>
+
+Le théoricien Tzvetan Todorov a défini le fantastique par cette **hésitation** : si l'on finit par tout expliquer, ou si l'on accepte la magie sans question, on sort du fantastique.
+
+## Fantastique et merveilleux
+
+Dans un conte, une fée apparaît et personne ne s'étonne. Dans un récit fantastique, un fantôme apparaît et le personnage doute de sa raison. Le merveilleux se passe « il était une fois », dans un pays lointain ; le fantastique se passe ici, maintenant, dans une maison qui ressemble à la tienne.
+
+## La construction du récit
+
+<div class="etape o">
+
+- **Un cadre réaliste** : lieu, date, détails ordinaires. Le lecteur se sent en terrain connu.
+- **Un premier signe étrange**, discret.
+- **Une montée du malaise** : les phénomènes se répètent et s'aggravent.
+- **Une fin ouverte** : on ne sait pas vraiment ce qui s'est passé.
 
 </div>
 
 ## Les procédés
 
-- Un **narrateur à la 1re personne**, souvent un témoin, qui raconte ce qu'il a vu et dont on ne sait s'il est fiable.
-- Des **modalisateurs** qui marquent le doute : il me sembla, peut-être, comme si, je crus voir.
-- Un cadre **réaliste** (une maison, une date précise) pour que l'étrange surprenne.
-- Une montée progressive de la **peur**.
-- Une fin **ouverte**.
+- **Le narrateur à la première personne**, souvent témoin ou victime. Il raconte ce qu'il croit voir, et on ne peut pas vérifier.
+- **Les modalisateurs** : sembler, paraître, croire, peut-être, comme si. Ils maintiennent le doute.
+- **La nuit, l'obscurité, la solitude**, la maladie ou la fatigue du personnage.
+- **Le vocabulaire de la peur** : frisson, angoisse, terreur, glacé.
 
-## Les auteurs
+## Les grands récits
 
-- **Maupassant**, Le Horla (1887) : un homme se croit habité par un être invisible.
-- **Mérimée**, La Vénus d'Ille (1837) : une statue semble prendre vie.
-- **Gautier**, La Morte amoureuse.
+- **Prosper Mérimée**, *La Vénus d'Ille* (1837) : une statue de bronze semble prendre vie.
+- **Théophile Gautier**, *La Cafetière* (1831) : des objets s'animent dans une chambre la nuit.
+- **Guy de Maupassant**, *Le Horla* (1887) : un homme écrit son journal et sent une présence invisible qui boit son eau et prend possession de lui.
+- **Edgar Allan Poe**, *Le Chat noir* (1843), traduit par Baudelaire.
 
-## Fantastique, merveilleux, science-fiction
+## Document : le début du Horla
 
-| Genre | Le surnaturel est… |
-|---|---|
-| merveilleux (conte) | accepté, normal |
-| fantastique | source de doute et de peur |
-| science-fiction | expliqué par la science |
+> « 8 mai. — Quelle journée admirable ! J'ai passé toute la matinée étendu sur l'herbe, devant ma maison. »
+> <cite>Guy de Maupassant, Le Horla (1887)</cite>
+
+**Ce que montre ce document** : le récit commence comme un journal heureux. Une date, une maison, l'herbe, le soleil : rien d'inquiétant. C'est le cadre réaliste. Quelques jours plus tard, le narrateur a de la fièvre, fait des cauchemars, et découvre que sa carafe d'eau a été vidée pendant la nuit. A-t-il bu en dormant, ou quelqu'un est-il entré ? Le contraste avec ce début paisible rend la suite plus effrayante.
+
+## Exemple guidé
+
+Question : pourquoi *Le Horla* est-il fantastique ?
+
+1. Cadre réel : la Normandie, une maison, un journal daté.
+2. Phénomène étrange : la carafe vidée.
+3. Hésitation : le narrateur se demande s'il devient fou.
+4. Fin ouverte : on ne saura jamais si le Horla existe.
 
 ## Les pièges
 
-- Pas d'hésitation, pas de fantastique.
-- Le cadre est réaliste, l'événement étrange.
-- Les modalisateurs ne sont pas du remplissage : ils créent le doute.
+- Fantastique et merveilleux ne sont pas synonymes.
+- Un récit d'horreur avec un monstre certain n'est pas fantastique : il n'y a pas d'hésitation.
+- Le doute doit durer jusqu'au bout, ou presque.
