@@ -41,6 +41,22 @@ Le livre est divisé en **soirs**. Chaque soir, la conversation avance : le Sole
 - **Une femme savante** : la marquise est intelligente et critique, ce qui est audacieux.
 - **Le doute raisonné** : imaginer des hypothèses sans les prendre pour des certitudes.
 
+## Document : la nature comme un opéra
+
+> « Je me figure toujours que la nature est un grand spectacle qui ressemble à celui de l'opéra. Du lieu où vous êtes à l'opéra, vous ne voyez pas le théâtre tout à fait comme il est. »
+> <cite>Fontenelle, Entretiens sur la pluralité des mondes, premier soir (1686)</cite>
+
+**Ce que montre ce document** : le philosophe explique l'astronomie à la marquise en partant de quelque chose qu'elle connaît, l'opéra de l'époque, avec ses machines cachées qui font voler les acteurs. Le spectateur voit Phaéton s'envoler, mais il ne voit pas les cordes et les contrepoids. Les savants sont ceux qui veulent voir les **machines** de la nature. La comparaison rend accessible une idée difficile : les apparences (le Soleil qui semble tourner autour de la Terre) ne disent pas la vérité. C'est le principe de la **vulgarisation** : expliquer la science sans jargon, par des images.
+
+## Les soirs, un à un
+
+- **Premier soir** : la Terre tourne sur elle-même et autour du Soleil (le système de Copernic).
+- **Deuxième soir** : la Lune pourrait être une terre habitée.
+- **Troisième soir** : les particularités de la Lune, et l'idée que les autres planètes pourraient aussi être habitées.
+- **Quatrième soir** : les autres planètes, Vénus, Mercure, Mars, Jupiter, Saturne.
+- **Cinquième soir** : les étoiles fixes sont d'autres soleils, entourés d'autres mondes.
+- Un **sixième soir**, ajouté plus tard, reprend et complète.
+
 ## Le parcours : Le goût de la science
 
 <div class="etape o">

@@ -47,6 +47,13 @@ La **servitude** (l'état d'esclave) est **volontaire** : les peuples se soumett
 
 </div>
 
+## Document : un tyran n'est qu'un homme
+
+> « Celui qui vous maîtrise tant n'a que deux yeux, n'a que deux mains, n'a qu'un corps, et n'a autre chose que ce qu'a le moindre homme du grand et infini nombre de vos villes. »
+> <cite>Étienne de La Boétie, Discours de la servitude volontaire (écrit vers 1548), orthographe modernisée</cite>
+
+**Ce que montre ce document** : La Boétie s'adresse directement aux peuples soumis. L'**anaphore** « n'a que » réduit le tyran à un corps ordinaire : deux yeux, deux mains. L'opposition entre « un » et « grand et infini nombre » met en évidence l'absurdité de la situation : des millions obéissent à un seul. La conclusion est implicite : si le tyran est puissant, c'est que les autres lui prêtent leurs yeux, leurs mains, leurs bras. Le pouvoir n'existe que par l'obéissance.
+
 ## Le parcours : « Défendre » et « entretenir » la liberté
 
 La liberté ne se gagne pas une fois pour toutes : il faut la défendre contre ce qui la menace et l'entretenir par l'éducation, l'amitié, l'esprit critique. Le parcours rapproche La Boétie d'autres textes qui réfléchissent au pouvoir et à la liberté (humanistes, Lumières).

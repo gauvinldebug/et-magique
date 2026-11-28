@@ -46,6 +46,18 @@ La reine Guenièvre est enlevée. Un chevalier inconnu se lance à sa poursuite 
 - **Le merveilleux** : lieux et objets enchantés.
 - **Le nom** : Lancelot reste longtemps anonyme ; son nom n'apparaît que tard dans le récit.
 
+## Document : la scène de la charrette
+
+Lancelot a perdu son cheval et cherche la reine Guenièvre, enlevée par Méléagant. Un nain conduit une charrette. À l'époque, la charrette sert à exhiber les condamnés : y monter, c'est être couvert de honte. Le nain promet des nouvelles de la reine si Lancelot accepte de monter. Raison lui dit de refuser, Amour lui dit d'accepter. Lancelot hésite le temps de **deux pas**, puis monte.
+
+**Ce que montre ce document** : toute l'œuvre est dans cette scène. Le chevalier doit choisir entre l'**honneur** (valeur de la chevalerie) et l'**amour** (valeur de la courtoisie). Il choisit l'amour, et accepte d'être humilié. Plus tard, quand il délivre la reine, elle l'accueille froidement : elle lui reproche ces deux pas d'hésitation. Dans l'amour courtois, même un instant de doute est une faute.
+
+## Les passages à connaître
+
+- **Le pont de l'Épée** : pour entrer dans le royaume de Gorre, Lancelot traverse une épée tranchante, pieds et mains nus. Il se blesse, mais passe.
+- **Le peigne de Guenièvre** : Lancelot trouve un peigne où sont restés quelques cheveux de la reine. Il les garde contre son cœur comme une relique.
+- **Le tournoi** : Guenièvre lui fait dire de combattre « au pire ». Il obéit et se laisse ridiculiser, puis, sur un nouvel ordre, combat « au mieux » et triomphe. L'amour exige une soumission totale.
+
 ## Le parcours : Le roman et l'invention de l'amour
 
 <div class="etape o">

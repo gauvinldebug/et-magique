@@ -44,6 +44,20 @@ Dorante arrive à Paris et ment comme il respire : il se dit héros de guerre, i
 - **Le père et le fils** : l'honneur de la famille contre la liberté du jeune homme.
 - **Le théâtre lui-même** : mentir, c'est jouer un rôle, comme un acteur.
 
+## Document : la fête sur l'eau
+
+À l'acte I, scène 5, Dorante entend son ami Alcippe se plaindre : on lui a dit que sa fiancée a assisté la veille à une fête nocturne donnée sur la Seine. Dorante, qui vient d'arriver à Paris, prétend aussitôt que c'est lui qui a offert cette fête. Il la décrit avec un luxe de détails : des bateaux, des musiciens, un repas, des feux d'artifice. Tout est inventé.
+
+**Ce que montre ce document** : Dorante ne ment pas par intérêt, mais par **plaisir de l'invention**. Il improvise comme un poète, et le spectateur, qui sait la vérité, admire son talent tout en riant de l'effet produit : Alcippe, jaloux, devient furieux. Le mensonge est un **spectacle dans le spectacle**. Corneille interroge ainsi le théâtre lui-même : l'acteur aussi fait croire à ce qui n'existe pas.
+
+## Les personnages
+
+- **Dorante** : jeune homme qui revient de Poitiers, où il a étudié le droit, et s'invente un passé de soldat pour briller.
+- **Cliton** : son valet, qui commente ses mensonges et tente de suivre.
+- **Géronte** : son père, qui veut le marier et finit trompé lui aussi.
+- **Clarice** et **Lucrèce** : les deux jeunes femmes. Dorante confond leurs noms, ce qui crée le quiproquo central.
+- **Alcippe** : l'ami jaloux, fiancé de Clarice.
+
 ## Le parcours : Mensonge et comédie
 
 <div class="etape o">
