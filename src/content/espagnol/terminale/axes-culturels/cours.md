@@ -14,46 +14,53 @@ pdf:
 suivant: expression-ecrite
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-En première et terminale, les documents se rattachent aux mêmes huit axes que dans les autres langues. En espagnol, il faut des exemples du monde hispanique, des deux côtés de l'Atlantique.
+En première et en terminale, les documents étudiés en espagnol se rattachent aux **huit axes culturels** communs à toutes les langues. Il faut savoir les illustrer avec des exemples du **monde hispanique**, en Espagne et en Amérique latine. Ce chapitre présente chaque axe avec des repères précis et une méthode pour s'en servir face à un document.
 
-## L'idée : la carte
+## L'idée : la carte et la boussole
 
-Les axes sont une **carte** : chaque document a sa place, et chaque région a ses exemples de référence.
-
-## Les axes et des exemples
+Les axes forment une **carte** du monde hispanique en huit régions. Devant un document, tu cherches d'abord où il se situe sur la carte, puis tu utilises l'axe comme **boussole** : il oriente ton analyse vers une problématique.
 
 <div class="encadre">
 
-| Axe | Exemples hispaniques |
-|---|---|
-| Identités et échanges | migrations vers les États-Unis, Spanglish |
-| Espace privé et espace public | mouvement Ni una menos, féminisme |
-| Art et pouvoir | Guernica de Picasso, les muralistes mexicains |
-| Citoyenneté et mondes virtuels | réseaux sociaux et mobilisations (15-M en 2011) |
-| Fictions et réalités | réalisme magique (García Márquez), Don Quichotte |
-| Innovations et responsabilité | écologie, Amazonie, extraction minière |
-| Diversité et inclusion | peuples autochtones, droits des femmes |
-| Territoire et mémoire | dictatures (Franco, Pinochet, Argentine), loi de mémoire démocratique |
+Un **axe** n'est pas un chapitre de vocabulaire : c'est une **question de société**.
+Une **problématique** la formule à partir du document : *¿En qué medida el arte puede denunciar la violencia?* (Dans quelle mesure l'art peut-il dénoncer la violence ?)
 
 </div>
 
-## Méthode
+## Les huit axes et des repères hispaniques
 
 <div class="etape o">
 
-1. Identifier le thème et l'aire géographique.
-2. Choisir l'axe le plus pertinent et formuler une question : *¿Puede el arte cambiar la sociedad?*
-3. Mobiliser un exemple précis (œuvre, date, lieu).
+- **Identités et échanges** : les migrations latino-américaines vers les États-Unis (plus de 60 millions d'Hispaniques y vivent aujourd'hui), le *Spanglish*, l'émigration espagnole des années 1960 vers la France et l'Allemagne.
+- **Espace privé et espace public** : le mouvement **Ni una menos**, né en Argentine en 2015 contre les violences faites aux femmes ; la place de la famille et de la religion.
+- **Art et pouvoir** : ***Guernica*** de **Picasso** (1937), qui dénonce le bombardement de la ville basque pendant la guerre civile ; les **muralistes mexicains** (Diego Rivera) au service de la révolution ; la censure sous Franco.
+- **Citoyenneté et mondes virtuels** : le mouvement des *Indignados* ou **15-M**, né en 2011 sur la Puerta del Sol à Madrid et organisé par les réseaux sociaux.
+- **Fictions et réalités** : le **réalisme magique** de **Gabriel García Márquez** (*Cien años de soledad*, 1967) ; ***Don Quijote*** de Cervantès (1605), personnage qui confond fiction et réalité.
+- **Innovations scientifiques et responsabilité** : la déforestation de l'**Amazonie**, l'exploitation du lithium en Bolivie et au Chili, les serres d'Almería en Andalousie.
+- **Diversité et inclusion** : les **peuples autochtones** (Mapuches au Chili, Mayas au Guatemala ; **Rigoberta Menchú**, prix Nobel de la paix en 1992) ; la loi sur le mariage homosexuel en Espagne (2005).
+- **Territoire et mémoire** : les dictatures et leur mémoire : **Franco** en Espagne (1939-1975), **Pinochet** au Chili (coup d'État du 11 septembre 1973), la dictature argentine (1976-1983) et les **Mères de la place de Mai** ; la loi espagnole de mémoire démocratique (2022).
 
 </div>
 
-## Vocabulaire
+## Utiliser un axe face à un document
 
-*la memoria, la dictadura, los desaparecidos, la reivindicación, denunciar, la desigualdad, los pueblos originarios, la frontera.*
+<div class="etape o">
+
+- **Présenter** le document : nature, auteur, date, pays. *Se trata de un artículo publicado en El País en…*
+- **Le rattacher** à un axe : *Este documento ilustra el eje "Arte y poder".*
+- **Formuler** une problématique : *¿Cómo puede una obra de arte convertirse en símbolo político?*
+- **Mobiliser** un exemple vu en classe.
+
+</div>
+
+## Vocabulaire utile
+
+*la identidad, las raíces* (les racines), *denunciar, reivindicar* (revendiquer), *la memoria histórica, los desaparecidos, la dictadura, la desigualdad, los pueblos indígenas, la frontera, la emigración, el exilio.*
 
 ## Les pièges
 
-- *Desaparecidos* : terme historique précis (Argentine, Chili), à employer avec exactitude.
-- Ne pas plaquer une liste de mots : un axe est une question.
+- Ne pas oublier l'**Amérique latine** : la majorité des hispanophones vivent hors d'Espagne.
+- Un exemple **précis** (une œuvre, une date, un lieu) vaut mieux qu'une généralité.
+- Un même document peut relever de plusieurs axes : choisis celui qui éclaire le mieux son message.
