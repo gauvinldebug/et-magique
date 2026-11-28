@@ -116,3 +116,23 @@ print(len(L))     # affiche 4, le nombre d'éléments
 ```
 
 On peut construire une liste en compréhension : `[k**2 for k in range(5)]` donne `[0, 1, 4, 9, 16]`.
+
+## Exemple guidé
+
+Transforme l'algorithme des bactéries en une fonction qui marche pour n'importe quelle population de départ et n'importe quel seuil.
+
+```python
+def seuil(p0, s):
+    p = p0
+    n = 0
+    while p <= s:
+        p = 2 * p
+        n = n + 1
+    return n
+```
+
+1. **Les paramètres** `p0` et `s` remplacent les nombres écrits en dur : on ne réécrit plus le programme pour chaque cas.
+2. **Faire tourner à la main** `seuil(1000, 5000)` : `p` vaut 1 000, puis 2 000 (`n = 1`), 4 000 (`n = 2`), 8 000 (`n = 3`). Comme $8\,000 > 5\,000$, la boucle s'arrête et la fonction renvoie 3.
+3. **Réutiliser** : `seuil(1000, 1000000)` renvoie 10, et `seuil(10000, 10**9)` renvoie 17, car $10\,000 \times 2^{17} = 1\,310\,720\,000$ est le premier à dépasser un milliard.
+
+Pour garder les populations successives, on peut les stocker dans une liste : `[1000 * 2**k for k in range(5)]` donne `[1000, 2000, 4000, 8000, 16000]`.

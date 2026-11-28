@@ -90,3 +90,18 @@ Exemple : $b = 5$, $c = 3$, $\hat{A} = 60°$. Alors $a^2 = 25 + 9 - 2 \times 5 \
 </div>
 
 Le dernier résultat dit que, vu depuis n'importe quel point du cercle, un diamètre est vu sous un **angle droit**.
+
+## Exemple guidé
+
+On donne $A(1\,;2)$, $B(4\,;3)$ et $C(0\,;5)$. Montre que le triangle $ABC$ est rectangle en $A$, puis donne une équation de son cercle circonscrit.
+
+1. **Les vecteurs** : $\overrightarrow{AB}(3\,;1)$ et $\overrightarrow{AC}(-1\,;3)$.
+2. **Le produit scalaire** : $\overrightarrow{AB} \cdot \overrightarrow{AC} = 3 \times (-1) + 1 \times 3 = 0$. Les vecteurs sont orthogonaux : <mark>le triangle est rectangle en $A$</mark>.
+3. **Le cercle** : l'hypoténuse $[BC]$ est un diamètre du cercle circonscrit. Son centre est le milieu $\Omega(2\,;4)$, et $r^2 = \Omega B^2 = (4 - 2)^2 + (3 - 4)^2 = 5$.
+4. **L'équation** : $(x - 2)^2 + (y - 4)^2 = 5$.
+
+On vérifie avec $A$ : $(1 - 2)^2 + (2 - 4)^2 = 1 + 4 = 5$. Le point $A$ est bien sur le cercle.
+
+## Retour au problème
+
+Deux droites sont perpendiculaires quand <mark>le produit scalaire de leurs vecteurs directeurs est nul</mark>. Les trois côtés d'un triangle donnent un angle par Al-Kashi, et un cercle s'écrit $(x - x_0)^2 + (y - y_0)^2 = r^2$. Un seul outil, trois réponses.

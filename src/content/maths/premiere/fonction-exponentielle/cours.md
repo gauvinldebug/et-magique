@@ -91,3 +91,14 @@ Pour tout entier $\corange{n}$, $\mathrm{e}^{\corange{n}a} = (\mathrm{e}^{a})^{\
 Exemple : $\mathrm{e}^{2\corange{x} - 1} = \mathrm{e}^{\corange{x} + 3}$. Comme l'exponentielle est strictement croissante, $2\corange{x} - 1 = \corange{x} + 3$, soit <mark>$\corange{x} = 4$</mark>.
 
 Exemple : $\mathrm{e}^{\corange{x}^2} \ge \mathrm{e}^{4}$. On compare les exposants : $\corange{x}^2 \ge 4$, soit $\corange{x} \le -2$ ou $\corange{x} \ge 2$.
+
+## Exemple guidé
+
+Étudie les variations de $f(\corange{x}) = (\corange{x} - 1)\mathrm{e}^{\corange{x}}$ sur $\mathbb{R}$.
+
+1. **Dériver un produit** : avec $u = \corange{x} - 1$ et $v = \mathrm{e}^{\corange{x}}$, on a $u' = 1$ et $v' = \mathrm{e}^{\corange{x}}$. Donc $f'(\corange{x}) = 1 \times \mathrm{e}^{\corange{x}} + (\corange{x} - 1)\mathrm{e}^{\corange{x}} = \corange{x}\,\mathrm{e}^{\corange{x}}$.
+2. **Le signe** : $\mathrm{e}^{\corange{x}} > 0$ pour tout $\corange{x}$, donc $f'(\corange{x})$ a le signe de $\corange{x}$.
+3. **Les variations** : $f$ est décroissante sur $]-\infty\,;0]$ et croissante sur $[0\,;+\infty[$.
+4. <mark>Le minimum vaut $f(0) = (0 - 1) \times \mathrm{e}^0 = -1$.</mark>
+
+C'est la méthode type : on factorise par $\mathrm{e}^{\corange{x}}$, qui est toujours positif, et il ne reste qu'un facteur simple à étudier.

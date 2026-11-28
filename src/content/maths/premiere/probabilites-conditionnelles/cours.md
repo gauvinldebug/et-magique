@@ -71,6 +71,17 @@ Sur l'arbre : on additionne les probabilités de **tous les chemins** qui mènen
 
 <div class="labo" data-labo="arbre"></div>
 
+## Exemple guidé
+
+Dans un lycée, 60 % des élèves sont des filles. 30 % des filles et 20 % des garçons font du latin. On choisit un latiniste au hasard : quelle est la probabilité que ce soit une fille ?
+
+1. **L'arbre** : premier niveau $F$ (0,6) et $\bar{F}$ (0,4). Deuxième niveau : $P_F(L) = 0{,}3$ et $P_{\bar{F}}(L) = 0{,}2$.
+2. **Les chemins** : $P(F \cap L) = 0{,}6 \times 0{,}3 = 0{,}18$ et $P(\bar{F} \cap L) = 0{,}4 \times 0{,}2 = 0{,}08$.
+3. **Probabilités totales** : $P(L) = 0{,}18 + 0{,}08 = 0{,}26$.
+4. **On inverse le conditionnement** : $P_L(F) = \dfrac{P(F \cap L)}{P(L)} = \dfrac{0{,}18}{0{,}26} \approx 0{,}69$.
+
+Environ 69 % des latinistes sont des filles. On ne lit pas ce nombre sur l'arbre : on le calcule à partir de deux de ses chemins.
+
 ## Retour au problème
 
 On note $M$ « être malade » et $T$ « le test est positif ». $P(M) = 0{,}01$, $P_M(T) = 0{,}99$, $P_{\bar{M}}(T) = 0{,}02$.

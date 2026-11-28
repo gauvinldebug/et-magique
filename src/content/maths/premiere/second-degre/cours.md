@@ -78,6 +78,18 @@ Quand on connaît une racine évidente ($1$, $-1$, $2$…), on peut trouver l'au
 
 </div>
 
+## Exemple guidé
+
+Résous $2\corange{x}^2 - 3\corange{x} - 2 \leq 0$.
+
+1. **Les coefficients** : $a = 2$, $b = -3$, $c = -2$.
+2. **Le discriminant** : $\Delta = b^2 - 4ac = 9 + 16 = 25 > 0$. Il y a deux racines.
+3. **Les racines** : $\corange{x}_1 = \dfrac{3 - 5}{4} = -\dfrac{1}{2}$ et $\corange{x}_2 = \dfrac{3 + 5}{4} = 2$.
+4. **Le signe** : $a > 0$, le trinôme est positif à l'extérieur des racines et négatif entre elles.
+5. <mark>Les solutions forment l'intervalle $\left[-\frac{1}{2}\,;2\right]$.</mark>
+
+La forme canonique donne le sommet : $2\left(\corange{x} - \frac{3}{4}\right)^2 - \frac{25}{8}$. Le minimum vaut $-\frac{25}{8}$, atteint en $\corange{x} = \frac{3}{4}$, au milieu des deux racines.
+
 ## Retour au problème
 
 $h(\corange{x}) = -5\corange{x}^2 + 10\corange{x} + 15$, avec $a = -5$, $b = 10$, $c = 15$.

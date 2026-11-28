@@ -83,6 +83,18 @@ $$\det(\vec{u}, \vec{v}) = xy' - x'y = 0.$$
 
 Applications : $A$, $B$, $C$ sont **alignés** si et seulement si $\vec{AB}$ et $\vec{AC}$ sont colinéaires. Les droites $(AB)$ et $(CD)$ sont **parallèles** si et seulement si $\vec{AB}$ et $\vec{CD}$ sont colinéaires.
 
+## Exemple guidé
+
+On donne $A(2\,;1)$, $B(5\,;3)$ et $C(4\,;6)$. Trouve les coordonnées de $D$ pour que $ABCD$ soit un parallélogramme.
+
+1. **Traduire** : $ABCD$ est un parallélogramme si et seulement si $\overrightarrow{AB} = \overrightarrow{DC}$.
+2. **Calculer** $\overrightarrow{AB}$ : $(5 - 2\,;3 - 1) = (3\,;2)$.
+3. **Écrire** $\overrightarrow{DC}$ avec $D(x\,;y)$ : $(4 - x\,;6 - y)$.
+4. **Égaler les coordonnées** : $4 - x = 3$ et $6 - y = 2$, donc <mark>$D(1\,;4)$</mark>.
+5. **Vérifier** : $\overrightarrow{AD} = (-1\,;3)$ et $\overrightarrow{BC} = (-1\,;3)$, égaux aussi.
+
+Pour la colinéarité, on calcule le déterminant. Avec $\vec{u}(3\,;2)$ et $\vec{v}(-6\,;-4)$ : $3 \times (-4) - 2 \times (-6) = 0$, donc les vecteurs sont colinéaires.
+
 ## Retour au problème
 
 $\cbleu{\vec{AB}}\begin{pmatrix} 3 \\ 1 \end{pmatrix}$ et $\corange{\vec{DC}}\begin{pmatrix} 3 \\ 1 \end{pmatrix}$. Ils sont égaux, donc <mark>$ABCD$ est un parallélogramme</mark>.

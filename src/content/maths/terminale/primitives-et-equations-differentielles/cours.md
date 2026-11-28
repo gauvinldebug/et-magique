@@ -82,6 +82,18 @@ La fonction constante $-\frac{b}{a}$ est la **solution d'équilibre** : si on pa
 
 <div class="labo" data-labo="eq-diff"></div>
 
+## Exemple guidé
+
+Résous l'équation différentielle $y' = -2y + 6$ avec la condition $y(0) = 1$.
+
+1. **La forme** : c'est $y' = ay + b$ avec $a = -2$ et $b = 6$.
+2. **La solution constante** : $y = -\frac{b}{a} = 3$. En effet, si $y = 3$, $y' = 0$ et $-2 \times 3 + 6 = 0$.
+3. **Toutes les solutions** : $y(\corange{x}) = C\mathrm{e}^{-2\corange{x}} + 3$, avec $C$ réel.
+4. **La condition initiale** : $y(0) = C + 3 = 1$, donc $C = -2$.
+5. <mark>La solution est $y(\corange{x}) = 3 - 2\mathrm{e}^{-2\corange{x}}$.</mark>
+
+On vérifie : $y'(\corange{x}) = 4\mathrm{e}^{-2\corange{x}}$ et $-2y + 6 = -6 + 4\mathrm{e}^{-2\corange{x}} + 6$. Les deux membres sont égaux. La fonction part de 1 et se rapproche de 3 : c'est un café qui se réchauffe jusqu'à la température de la pièce.
+
 ## Retour au problème
 
 Une population de bactéries $N(t)$ (en milliers) vérifie $N' = 0{,}3\,N$ et $N(0) = 2$.

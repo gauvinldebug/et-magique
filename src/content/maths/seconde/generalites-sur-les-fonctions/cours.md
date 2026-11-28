@@ -66,6 +66,18 @@ On résume tout dans un **tableau de variations** : une flèche qui monte, une f
 
 Le **signe** de $\cbleu{f}$ : $\cbleu{f}(\corange{x}) > 0$ quand la courbe est au-dessus de l'axe des abscisses (au-dessus du niveau de la mer), négatif en dessous. On le résume dans un **tableau de signes**.
 
+## Exemple guidé
+
+Soit $f(x) = x^2 - 4x$ sur $[0\,;5]$. Calcule l'image de 1, trouve les antécédents de 0, puis décris les variations à partir d'un tableau de valeurs.
+
+1. **Image de 1** : on remplace $x$ par 1. $f(1) = 1 - 4 = -3$.
+2. **Antécédents de 0** : on résout $x^2 - 4x = 0$, soit $x(x - 4) = 0$. Les antécédents sont $0$ et $4$.
+3. **Tableau de valeurs** : $f(0) = 0$, $f(1) = -3$, $f(2) = -4$, $f(3) = -3$, $f(4) = 0$, $f(5) = 5$.
+
+4. **Variations** : les valeurs descendent jusqu'à $x = 2$, puis remontent. $f$ est décroissante sur $[0\,;2]$ et croissante sur $[2\,;5]$. <mark>Son minimum vaut $-4$, atteint en $x = 2$.</mark>
+
+Un tableau de valeurs suggère les variations, la courbe les confirme. En Première, la dérivée permettra de les démontrer.
+
 ## Retour au problème
 
 - Pour 12 km : <mark>$\cbleu{f}(12) = 4 + 18 = 22$ €</mark>.

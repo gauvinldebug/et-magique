@@ -56,6 +56,18 @@ $$\sigma = \sqrt{\dfrac{n_1(x_1 - \cbleu{\bar{x}})^2 + \dots + n_p(x_p - \cbleu{
 
 On associe la médiane avec l'écart interquartile (peu sensibles aux valeurs extrêmes), et la moyenne avec l'écart-type. En pratique, l'écart-type se calcule à la calculatrice ou au tableur.
 
+## Exemple guidé
+
+Notes d'un groupe de 10 élèves : 8 (2 élèves), 10 (3 élèves), 12 (4 élèves), 15 (1 élève). Calcule la moyenne, la médiane et les quartiles.
+
+1. **Moyenne** : $\cbleu{\bar{x}} = \dfrac{2 \times 8 + 3 \times 10 + 4 \times 12 + 1 \times 15}{10} = \dfrac{109}{10} = 10{,}9$.
+2. **Série rangée** : 8, 8, 10, 10, 10, 12, 12, 12, 12, 15.
+3. **Médiane** : $N = 10$ est pair, on prend la moyenne des 5ᵉ et 6ᵉ valeurs, $\corange{Me} = \dfrac{10 + 12}{2} = 11$.
+4. **Quartiles** : $\frac{10}{4} = 2{,}5$, donc $Q_1$ est la 3ᵉ valeur, $Q_1 = 10$. $\frac{3 \times 10}{4} = 7{,}5$, donc $Q_3$ est la 8ᵉ valeur, $Q_3 = 12$.
+5. **Dispersion** : étendue $15 - 8 = 7$, écart interquartile $12 - 10 = 2$.
+
+La moitié centrale du groupe a entre 10 et 12 : les notes sont plutôt serrées.
+
 ## Retour au problème
 
 La série rangée a 7 valeurs : la 4ᵉ est la médiane, <mark>$\corange{Me} = 2\,000$ €</mark>. Le patron fait monter la moyenne à 3 000 €, alors que **6 salariés sur 7 gagnent au plus 2 200 €**.

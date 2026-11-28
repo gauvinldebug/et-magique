@@ -105,6 +105,17 @@ Quand la chorale devient immense, la probabilité d'entendre une note éloignée
 
 <div class="labo" data-labo="grands-nombres"></div>
 
+## Exemple guidé
+
+Combien de lancers de dé faut-il pour que la moyenne $M_n$ s'écarte de 3,5 d'au moins 0,1 avec une probabilité au plus 0,05 ?
+
+1. **La variance d'un lancer** : $V(X) = \dfrac{35}{12} \approx 2{,}92$.
+2. **L'inégalité de concentration** : $P(|M_n - 3{,}5| \geq 0{,}1) \leq \dfrac{V(X)}{n \times 0{,}1^2}$.
+3. **On impose** $\dfrac{35/12}{n \times 0{,}01} \leq 0{,}05$, soit $n \geq \dfrac{35/12}{0{,}0005} \approx 5\,833{,}3$.
+4. <mark>Avec 5 834 lancers, la garantie est atteinte.</mark>
+
+Cette borne est prudente : en réalité, moins de lancers suffisent. Mais elle a l'avantage d'être démontrée, sans rien supposer sur la forme de la loi.
+
 ## Retour au problème
 
 Pour un dé, $\mu = 3{,}5$ et $V = \frac{35}{12} \approx 2{,}92$. Avec $n = 10\,000$ lancers et $\delta = 0{,}1$ :

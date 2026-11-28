@@ -109,3 +109,15 @@ Par composition, $\lim\limits_{\corange{x} \to +\infty} \mathrm{e}^{-\corange{x}
 Exemple : $-1 \le \cos \corange{x} \le 1$, donc pour $\corange{x} > 0$, $-\frac{1}{\corange{x}} \le \frac{\cos \corange{x}}{\corange{x}} \le \frac{1}{\corange{x}}$. Les deux bornes tendent vers 0, donc $\lim\limits_{+\infty} \frac{\cos \corange{x}}{\corange{x}} = \cvert{0}$ : le train oscille, mais il se colle quand même au rail $y = 0$.
 
 <div class="labo" data-labo="gendarmes"></div>
+
+## Exemple guidé
+
+Étudie les limites de $f(\corange{x}) = \dfrac{2\corange{x} + 1}{\corange{x} - 3}$ en $+\infty$ et en 3.
+
+1. **En $+\infty$** : forme indéterminée $\frac{\infty}{\infty}$. On factorise par $\corange{x}$ : $f(\corange{x}) = \dfrac{2 + \frac{1}{\corange{x}}}{1 - \frac{3}{\corange{x}}}$, qui tend vers $\frac{2}{1} = 2$.
+2. **Asymptote horizontale** : <mark>la droite $y = 2$ est asymptote en $+\infty$</mark>.
+3. **En 3 par la droite** : le numérateur tend vers 7, le dénominateur tend vers 0 en restant positif. Donc $f(\corange{x}) \to +\infty$.
+4. **En 3 par la gauche** : le dénominateur tend vers 0 en restant négatif, donc $f(\corange{x}) \to -\infty$.
+5. **Asymptote verticale** : la droite $\corange{x} = 3$.
+
+Près d'une valeur interdite, le signe du dénominateur décide de tout : on étudie toujours les deux côtés séparément.

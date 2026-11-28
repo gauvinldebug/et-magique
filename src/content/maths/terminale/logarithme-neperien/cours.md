@@ -113,3 +113,14 @@ $$
 Autrement dit, face à une puissance de $\corange{x}$, <mark>le logarithme perd toujours</mark>. C'est l'inverse de l'exponentielle, qui gagne toujours.
 
 Une dernière limite, qui vient du nombre dérivé de $\ln$ en 1 : $\lim\limits_{\corange{x} \to 0} \dfrac{\ln(1 + \corange{x})}{\corange{x}} = 1$.
+
+## Exemple guidé
+
+Résous l'inéquation $\ln(2\corange{x} - 1) \leq \ln(\corange{x} + 3)$, puis l'équation $3\mathrm{e}^{2\corange{x}} = 12$.
+
+1. **Domaine** : il faut $2\corange{x} - 1 > 0$ et $\corange{x} + 3 > 0$, soit $\corange{x} > \frac{1}{2}$.
+2. **On compare les arguments** : $\ln$ est strictement croissante, donc l'inéquation équivaut à $2\corange{x} - 1 \leq \corange{x} + 3$, soit $\corange{x} \leq 4$.
+3. **Avec le domaine** : <mark>les solutions forment $\left]\frac{1}{2}\,;4\right]$</mark>.
+4. **L'équation** : $\mathrm{e}^{2\corange{x}} = 4$, donc $2\corange{x} = \ln 4 = 2\ln 2$, et $\corange{x} = \ln 2$.
+
+Le domaine se cherche toujours en premier : oublier cette étape ferait garder des solutions où le logarithme n'existe pas.

@@ -92,3 +92,14 @@ Si le forain double tous les gains et ajoute 1 € de bonus à chaque partie, le
 ## Répéter l'expérience
 
 Simule le stand 10 000 fois à l'ordinateur et calcule le gain moyen : tu trouveras un nombre très proche de $-0{,}33$. C'est le sens concret de l'espérance, que la [loi des grands nombres](/maths/terminale/loi-des-grands-nombres/cours/) rendra précis en Terminale.
+
+## Exemple guidé
+
+Une urne contient 5 boules : 1 rouge (on gagne 10 €), 2 vertes (on gagne 2 €), 2 noires (on perd 3 €). $X$ est le gain. Calcule $E(X)$, $V(X)$ et $\sigma(X)$.
+
+1. **La loi** : $P(X = 10) = \frac{1}{5}$, $P(X = 2) = \frac{2}{5}$, $P(X = -3) = \frac{2}{5}$. La somme fait bien 1.
+2. **L'espérance** : $E(X) = 10 \times \frac{1}{5} + 2 \times \frac{2}{5} - 3 \times \frac{2}{5} = \frac{10 + 4 - 6}{5} = 1{,}6$.
+3. **La variance** : $V(X) = \frac{1}{5}(10 - 1{,}6)^2 + \frac{2}{5}(2 - 1{,}6)^2 + \frac{2}{5}(-3 - 1{,}6)^2 = 14{,}112 + 0{,}064 + 8{,}464 = 22{,}64$.
+4. **L'écart type** : $\sigma(X) = \sqrt{22{,}64} \approx 4{,}76$ €.
+
+Le jeu est favorable au joueur : <mark>il gagne 1,60 € par partie en moyenne</mark>. Mais l'écart type élevé dit que les gains varient beaucoup d'une partie à l'autre.

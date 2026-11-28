@@ -118,3 +118,14 @@ v_{\corange{n}+1} &= \unn - 3 = \tfrac{1}{3}\un + 2 - 3 && \text{on remplace} \\
 $$
 
 $v$ est géométrique de raison $\frac{1}{3}$ et $v_0 = -1$, donc $v_{\corange{n}} = -\left(\frac{1}{3}\right)^{\corange{n}}$ et $\un = 3 - \left(\frac{1}{3}\right)^{\corange{n}}$. Comme $-1 < \frac{1}{3} < 1$, $\left(\frac{1}{3}\right)^{\corange{n}} \to 0$, donc <mark>$\lim \un = 3$</mark>.
+
+## Exemple guidé
+
+Trouve la limite de $u_n = \dfrac{3n^2 + 1}{n^2 + n}$ et de $v_n = \dfrac{(-1)^n}{n}$.
+
+1. **$u_n$, forme indéterminée** $\frac{\infty}{\infty}$ : on factorise par $n^2$, $u_n = \dfrac{3 + \frac{1}{n^2}}{1 + \frac{1}{n}}$.
+2. $\frac{1}{n^2}$ et $\frac{1}{n}$ tendent vers 0, donc <mark>$u_n$ tend vers 3</mark>.
+3. **$v_n$ oscille** entre positif et négatif : aucune opération ne s'applique. On encadre : $-\dfrac{1}{n} \leq v_n \leq \dfrac{1}{n}$.
+4. Les deux suites qui encadrent tendent vers 0 : d'après le théorème des gendarmes, $v_n$ tend vers 0.
+
+Factoriser par le terme dominant règle la plupart des quotients. Quand la suite oscille, on pense à l'encadrement.

@@ -62,6 +62,18 @@ Le corollaire marche aussi sur un intervalle ouvert ou infini, en remplaçant $\
 
 <div class="labo" data-labo="tvi"></div>
 
+## Exemple guidé
+
+Montre que l'équation $\mathrm{e}^{\corange{x}} + \corange{x} = 0$ a une unique solution $\alpha$ sur $[-1\,;0]$, puis encadre-la à $0{,}1$ près.
+
+1. **La fonction** : $f(\corange{x}) = \mathrm{e}^{\corange{x}} + \corange{x}$ est continue sur $[-1\,;0]$, comme somme de fonctions continues.
+2. **Strictement croissante** : $f'(\corange{x}) = \mathrm{e}^{\corange{x}} + 1 > 0$.
+3. **Les valeurs aux bornes** : $f(-1) = \mathrm{e}^{-1} - 1 \approx -0{,}63 < 0$ et $f(0) = 1 > 0$. Le nombre 0 est entre les deux.
+4. **Conclusion** : d'après le corollaire du théorème des valeurs intermédiaires, <mark>l'équation a une unique solution $\alpha$ dans $]-1\,;0[$</mark>.
+5. **Balayage** : $f(-0{,}6) \approx -0{,}05$ et $f(-0{,}5) \approx 0{,}11$. Donc $-0{,}6 < \alpha < -0{,}5$.
+
+Les trois hypothèses servent chacune : la continuité pour l'existence, la stricte monotonie pour l'unicité, le changement de signe pour savoir que 0 est atteint.
+
 ## Retour au problème
 
 Soit $\cbleu{f}(\corange{x}) = \corange{x}^3 + \corange{x} - 1$ sur $[0\,;1]$.

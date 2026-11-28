@@ -96,3 +96,15 @@ Exemple : le plan passant par $A(1\,;0\,;2)$ et de vecteur normal $\vec{n}(2\,;-
 ## Projeté orthogonal et distance
 
 Le **projeté orthogonal** d'un point $M$ sur un plan $\mathcal{P}$ est le point $H$ de $\mathcal{P}$ tel que $\overrightarrow{MH}$ est colinéaire au vecteur normal. C'est l'endroit où tombe le drone s'il descend à la verticale du mât. La distance de $M$ au plan, c'est $MH$ : c'est la plus courte distance entre $M$ et un point du plan.
+
+## Exemple guidé
+
+On donne $A(1\,;0\,;2)$, $B(3\,;1\,;0)$ et le plan $\mathcal{P}$ d'équation $x + y + z - 6 = 0$. Trouve le point où la droite $(AB)$ traverse $\mathcal{P}$.
+
+1. **Vecteur directeur** : $\overrightarrow{AB}(2\,;1\,;-2)$.
+2. **Représentation paramétrique** de $(AB)$ : $x = 1 + 2t$, $y = t$, $z = 2 - 2t$, avec $t \in \mathbb{R}$.
+3. **On remplace dans l'équation du plan** : $(1 + 2t) + t + (2 - 2t) - 6 = 0$, soit $t - 3 = 0$, donc $t = 3$.
+4. **Le point** : $x = 7$, $y = 3$, $z = -4$. <mark>La droite traverse le plan en $I(7\,;3\,;-4)$.</mark>
+5. **Vérification** : $7 + 3 - 4 - 6 = 0$.
+
+Si l'équation en $t$ n'avait pas eu de solution, la droite aurait été parallèle au plan. Si elle était vraie pour tout $t$, la droite aurait été contenue dans le plan.

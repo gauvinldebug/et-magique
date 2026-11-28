@@ -117,3 +117,18 @@ $$
 $$
 
 $\cbleu{f}$ est croissante sur $]-\infty\,;-1]$, décroissante sur $[-1\,;1]$, croissante sur $[1\,;+\infty[$. Maximum local $2$ en $-1$, minimum local $-2$ en $1$.
+
+## Exemple guidé
+
+Trouve l'équation de la tangente à la courbe de $\cbleu{f}(\corange{x}) = \corange{x}^3 - 2\corange{x}$ au point d'abscisse 1.
+
+1. **Le point** : $\cbleu{f}(1) = 1 - 2 = -1$. La tangente passe par $(1\,;-1)$.
+2. **La pente** : $\cbleu{f}'(\corange{x}) = 3\corange{x}^2 - 2$, donc $\cbleu{f}'(1) = 1$.
+3. **La formule** : $y = \cbleu{f}'(a)(\corange{x} - a) + \cbleu{f}(a)$, soit $y = 1 \times (\corange{x} - 1) - 1$.
+4. <mark>La tangente a pour équation $y = \corange{x} - 2$.</mark>
+
+On vérifie avec la loupe : près de $\corange{x} = 1$, par exemple en $1{,}1$, la courbe donne $\cbleu{f}(1{,}1) = 1{,}331 - 2{,}2 = -0{,}869$, et la tangente $1{,}1 - 2 = -0{,}9$. Les deux sont très proches.
+
+## Retour au problème
+
+Le taux d'accroissement de $d$ entre $3$ et $3 + h$ vaut $\dfrac{(3 + h)^2 - 9}{h} = \dfrac{6h + h^2}{h} = 6 + h$. Quand $h$ tend vers 0, il tend vers 6. <mark>À $t = 3$, le compteur affiche 6 m/s</mark>, ce que confirme la formule $d'(t) = 2t$.

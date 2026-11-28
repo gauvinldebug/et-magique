@@ -97,3 +97,14 @@ On a transformé l'hypothèse pas à pas, jusqu'à faire apparaître la formule 
 - Une suite est **croissante** si, pour tout $\corange{n}$, $\un \le \unn$. Ça se démontre souvent par récurrence (exercice 3).
 - Elle est **majorée par 3** si, pour tout $\corange{n}$, $\un \le 3$.
 - Une suite croissante et majorée **converge**. On verra vers quoi dans le chapitre sur les limites.
+
+## Exemple guidé
+
+La suite $(u_n)$ est définie par $u_0 = 0$ et $u_{n+1} = 2u_n + 1$. Montre que $u_n = 2^n - 1$ pour tout entier naturel $n$.
+
+1. **On écrit la propriété** : $\mathcal{P}(n)$ : « $u_n = 2^n - 1$ ».
+2. **Initialisation** : $2^0 - 1 = 0 = u_0$. $\mathcal{P}(0)$ est vraie.
+3. **Hérédité** : on suppose $\mathcal{P}(n)$ vraie pour un entier $n$. Alors $u_{n+1} = 2u_n + 1 = 2(2^n - 1) + 1 = 2^{n+1} - 2 + 1 = 2^{n+1} - 1$. $\mathcal{P}(n + 1)$ est vraie.
+4. **Conclusion** : <mark>$\mathcal{P}(n)$ est vraie pour tout $n$</mark>.
+
+On contrôle sur les premiers termes : $u_1 = 1$, $u_2 = 3$, $u_3 = 7$, et $2^3 - 1 = 7$. La récurrence transforme cette impression en preuve.

@@ -88,3 +88,15 @@ $\sin \corange{x} = \sin a \iff \corange{x} = a + 2k\pi$ ou $\corange{x} = \pi -
 Exemple : $\cos \corange{x} = \frac{1}{2}$ sur $]-\pi\,;\pi]$. Comme $\frac{1}{2} = \cos \frac{\pi}{3}$, les solutions sont <mark>$\frac{\pi}{3}$ et $-\frac{\pi}{3}$</mark> : deux nacelles à la même position horizontale, l'une en haut, l'autre en bas.
 
 Le **cercle trigonométrique** est le meilleur outil pour ne rien oublier : place la valeur sur l'axe, trace la droite, et lis les deux points d'intersection.
+
+## Exemple guidé
+
+Étudie $f(\corange{x}) = \cos(2\corange{x})$ sur $[0\,;\pi]$, puis résous $f(\corange{x}) = \frac{1}{2}$ sur cet intervalle.
+
+1. **Période** : $\cos(2(\corange{x} + \pi)) = \cos(2\corange{x} + 2\pi) = \cos(2\corange{x})$. La fonction est $\pi$-périodique, l'intervalle $[0\,;\pi]$ suffit.
+2. **Dérivée** : $f'(\corange{x}) = -2\sin(2\corange{x})$.
+3. **Signe** : sur $\left[0\,;\frac{\pi}{2}\right]$, $2\corange{x} \in [0\,;\pi]$, donc $\sin(2\corange{x}) \geq 0$ et $f$ décroît de 1 à $-1$. Sur $\left[\frac{\pi}{2}\,;\pi\right]$, $\sin(2\corange{x}) \leq 0$ et $f$ remonte jusqu'à 1.
+4. **Équation** : $2\corange{x} \in [0\,;2\pi]$ et $\cos(2\corange{x}) = \frac{1}{2}$ donne $2\corange{x} = \frac{\pi}{3}$ ou $2\corange{x} = \frac{5\pi}{3}$.
+5. <mark>Les solutions sont $\frac{\pi}{6}$ et $\frac{5\pi}{6}$.</mark>
+
+Le piège : résoudre pour $2\corange{x}$ sur $[0\,;\pi]$ seulement. Quand $\corange{x}$ parcourt $[0\,;\pi]$, $2\corange{x}$ fait un tour complet.
