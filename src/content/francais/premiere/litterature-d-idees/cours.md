@@ -14,40 +14,65 @@ pdf:
 suivant: roman-et-recit
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Rabelais fait rire avec des géants, La Bruyère dessine des portraits, Voltaire écrit des contes. Pourtant ce sont des textes d'idées. Comment un récit drôle peut-il défendre une thèse sérieuse ?
+Du XVIe au XVIIIe siècle, des écrivains interrogent le pouvoir, la religion, la justice, la nature humaine. Ils le font dans des essais, des fables, des contes, des lettres fictives. Ce chapitre présente les trois grands moments de cette littérature d'idées (humanisme, moralistes classiques, Lumières), les formes de l'argumentation directe et indirecte, et les armes du texte argumentatif.
 
 ## L'idée : la lampe dans la pièce sombre
 
-Les Lumières se pensent comme une lampe qu'on allume dans une pièce longtemps restée dans le noir : préjugés, superstitions, abus de pouvoir. On ne crie pas sur ceux qui sont dans l'obscurité, on éclaire. Souvent en racontant une histoire, parce qu'une histoire se lit plus volontiers qu'un sermon.
-
-## Trois siècles d'idées
+La littérature d'idées, c'est une **lampe** qu'on allume dans une pièce sombre. Ce qu'on croyait normal (l'esclavage, la torture, l'obéissance aveugle au roi) apparaît soudain pour ce qu'il est. Le siècle des « Lumières » tire d'ailleurs son nom de cette image : éclairer les esprits par la raison.
 
 <div class="encadre">
 
-- **XVIe, l'humanisme** : confiance dans l'éducation et la raison. **Rabelais** (Gargantua, 1534 : l'éducation idéale, l'abbaye de Thélème « Fais ce que voudras »), **Montaigne** (Essais : « Chaque homme porte la forme entière de l'humaine condition »).
-- **XVIIe, les moralistes** : observer l'homme et la société de cour. **La Bruyère** (Les Caractères), La Rochefoucauld (Maximes), La Fontaine.
-- **XVIIIe, les Lumières** : combattre l'intolérance, l'esclavage, l'arbitraire. **Voltaire** (Candide, Traité sur la tolérance), **Montesquieu** (Lettres persanes, De l'esprit des lois), **Diderot** (l'Encyclopédie), **Rousseau**, **Olympe de Gouges** (Déclaration des droits de la femme et de la citoyenne, 1791).
+**Humanisme** : mouvement du XVIe siècle qui place l'homme au centre, redécouvre les textes antiques et croit en l'éducation.
+**Moraliste** : écrivain du XVIIe siècle qui observe et décrit les mœurs et les passions humaines.
+**Lumières** : mouvement du XVIIIe siècle qui combat les préjugés, l'intolérance et l'arbitraire au nom de la raison.
+**Argumentation indirecte** : on défend une idée à travers un récit (fable, conte, lettre fictive).
+
+</div>
+
+## Trois siècles d'idées
+
+<div class="etape o">
+
+- **XVIe : l'humanisme.** Rabelais (*Gargantua*, 1534) imagine une éducation idéale. Montaigne (*Essais*, 1580) s'interroge sur lui-même et sur l'autre. Étienne de La Boétie écrit le *Discours de la servitude volontaire* : pourquoi les peuples obéissent-ils à un seul homme ?
+- **XVIIe : les moralistes.** La Fontaine (*Fables*), La Rochefoucauld (*Maximes*), La Bruyère (*Les Caractères*) peignent l'orgueil, l'hypocrisie, la flatterie à la cour. Pascal réfléchit à la condition humaine.
+- **XVIIIe : les Lumières.** Montesquieu (*Lettres persanes*, 1721), Voltaire (*Candide*, 1759, *Traité sur la tolérance*, 1763), Diderot et d'Alembert (l'*Encyclopédie*), Rousseau, Olympe de Gouges (*Déclaration des droits de la femme et de la citoyenne*, 1791).
 
 </div>
 
 ## Les formes de l'argumentation
 
-- **Directe** : essai, traité, discours, lettre ouverte, déclaration.
-- **Indirecte**, par l'**apologue** : fable, conte philosophique, utopie, regard étranger (les Persans de Montesquieu découvrent Paris).
-- Le **portrait** satirique (La Bruyère) : un personnage type qui fait voir un défaut.
+- **Directe** : l'auteur expose sa thèse (essai, traité, discours, article de l'*Encyclopédie*).
+- **Indirecte** : il passe par une fiction. La **fable** (La Fontaine), le **conte philosophique** (*Candide*), le **roman épistolaire** (*Lettres persanes*, où deux Persans découvrent la France et en révèlent les absurdités), l'**utopie** (l'Eldorado de *Candide*).
+
+L'intérêt de l'argumentation indirecte : elle **plaît** et elle **protège**. À une époque de censure, une fiction permet de critiquer le roi ou l'Église sans les nommer.
 
 ## Les armes du texte
 
-<div class="etape o">
+- **L'ironie** : dire le contraire de ce qu'on pense, pour que le lecteur le découvre lui-même.
+- **Le regard étranger** : un personnage naïf ou venu d'ailleurs rend étrange ce qui nous semble normal.
+- **L'exemple frappant**, l'anecdote.
+- **L'interpellation** du lecteur, la question rhétorique.
+- **La maxime** : formule brève et générale, facile à retenir.
 
-**Ironie** (dire le contraire pour faire comprendre), **satire** (se moquer pour dénoncer), **antiphrase**, **hyperbole**, **regard naïf** (Candide, l'étranger) qui rend l'absurde visible.
+## Document : La Boétie
 
-</div>
+> « Soyez résolus de ne servir plus, et vous voilà libres. »
+> <cite>Étienne de La Boétie, Discours de la servitude volontaire (écrit vers 1548), orthographe modernisée</cite>
+
+**Ce que montre ce document** : La Boétie part d'une question : comment un seul tyran peut-il dominer des millions d'hommes ? Sa réponse est que le pouvoir du tyran vient de ceux qui lui obéissent. Il n'est donc pas nécessaire de le combattre : il suffit de **cesser de servir**. La phrase est construite comme une maxime, à l'**impératif**, avec une conséquence immédiate (« et vous voilà libres »). La simplicité de la formule rend l'idée vertigineuse : la liberté dépend d'une décision.
+
+## Exemple guidé
+
+Question : pourquoi Voltaire choisit-il un conte, *Candide*, pour critiquer l'optimisme ?
+
+1. Le récit fait vivre au héros des catastrophes (guerre, tremblement de terre, esclavage).
+2. Chaque malheur contredit la formule de Pangloss, « tout est au mieux ».
+3. Le lecteur tire lui-même la leçon, par l'ironie, sans traité abstrait.
 
 ## Les pièges
 
-- Lire l'ironie au premier degré : contresens garanti.
-- Ne pas confondre l'auteur et le personnage (Pangloss n'est pas Voltaire, c'est sa cible).
-- Un apologue a toujours une thèse, même si elle n'est pas écrite.
+- Lumières au pluriel : un mouvement, pas un auteur.
+- L'ironie ne se repère que par le contexte : cite ce qui révèle le décalage.
+- L'argumentation indirecte reste une argumentation : cherche toujours la thèse.
