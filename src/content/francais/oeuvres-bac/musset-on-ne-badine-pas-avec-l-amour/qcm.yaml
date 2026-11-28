@@ -1,0 +1,46 @@
+questions:
+- question: La pièce est publiée en…
+  choix:
+  - '1834'
+  - '1644'
+  - '1982'
+  - '1857'
+  bonne: 0
+  explication: Romantisme.
+  revoir: cours
+- question: Camille a été élevée…
+  choix:
+  - au couvent
+  - à la cour
+  - à la campagne avec Rosette
+  - en Italie
+  bonne: 0
+  explication: D'où sa méfiance.
+  revoir: cours
+- question: Rosette est…
+  choix:
+  - une paysanne, sœur de lait de Camille
+  - la mère de Perdican
+  - une religieuse
+  - une marquise
+  bonne: 0
+  explication: Elle sert de pion.
+  revoir: cours
+- question: Maître Blazius est…
+  choix:
+  - le gouverneur de Perdican, personnage ridicule
+  - le père de Camille
+  - un amoureux de Rosette
+  - un prêtre tragique
+  bonne: 0
+  explication: Un fantoche.
+  revoir: cours
+- question: Le parcours associé s'intitule…
+  choix:
+  - Les jeux du cœur et de la parole
+  - Mensonge et comédie
+  - Théâtre et dispute
+  - Le roman et l'invention de l'amour
+  bonne: 0
+  explication: L'amour passe par le langage.
+  revoir: cours

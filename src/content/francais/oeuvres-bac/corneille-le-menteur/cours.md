@@ -1,0 +1,72 @@
+---
+titre: "Corneille, Le Menteur"
+court: "Le Menteur"
+description: "Le Menteur de Pierre Corneille pour le bac de français 2027 : Dorante, jeune homme qui invente sans cesse, son valet Cliton, Clarice et Lucrèce, le père Géronte, une comédie en alexandrins de 1644, le plaisir du mensonge et ses limites, le parcours Mensonge et comédie, sujets et oral. Français première."
+ordre: 12
+publie: 2026-11-28T17:51:00
+video:
+  youtube: ""
+piege: "**Dorante n'est pas puni comme dans une fable morale.** Il se trompe de nom, se fait gronder par son père, mais il finit marié et heureux. Corneille ne condamne pas simplement le menteur : il montre aussi le talent et le plaisir de l'invention."
+pdf:
+  cours: /pdf/francais/oeuvres-bac/corneille-le-menteur-cours.pdf
+  fiche: /pdf/francais/oeuvres-bac/corneille-le-menteur-fiche.pdf
+  exercices: /pdf/francais/oeuvres-bac/corneille-le-menteur-exercices.pdf
+suivant: musset-on-ne-badine-pas-avec-l-amour
+---
+
+## En deux mots
+
+Dorante arrive à Paris et ment comme il respire : il se dit héros de guerre, invente une fête somptueuse, s'invente même un mariage. Les mensonges s'empilent, se contredisent, et la comédie naît de cette mécanique qui menace de tout faire s'effondrer.
+
+## Le contexte
+
+<div class="encadre">
+
+- **Pierre Corneille** (1606-1684), connu pour ses tragédies (Le Cid, 1637).
+- **Le Menteur** est une **comédie** en cinq actes et en **alexandrins**, créée en **1644**, inspirée d'une pièce espagnole.
+- Molière dira que cette pièce lui a donné envie d'écrire des comédies.
+
+</div>
+
+## L'histoire
+
+- **Dorante**, jeune homme sorti de ses études à Poitiers, arrive à Paris avec son valet **Cliton**.
+- Il aborde deux jeunes femmes, **Clarice** et **Lucrèce**, et se fait passer pour un vétéran des guerres d'Allemagne.
+- Il se trompe sur leurs noms : il croit aimer Lucrèce alors que c'est Clarice qui lui a parlé.
+- Pour échapper au mariage que veut son père **Géronte**, il invente qu'il est déjà marié à Poitiers.
+- Géronte découvre la vérité et lui fait des reproches sévères (« Êtes-vous gentilhomme ? »).
+- À la fin, Dorante décide d'aimer Lucrèce et l'épouse.
+
+## Les grands thèmes
+
+- **Le mensonge comme art** : Dorante improvise avec talent, c'est un poète de l'instant.
+- **Le comique** : de situation (quiproquos), de mots, de répétition.
+- **Le père et le fils** : l'honneur de la famille contre la liberté du jeune homme.
+- **Le théâtre lui-même** : mentir, c'est jouer un rôle, comme un acteur.
+
+## Le parcours : Mensonge et comédie
+
+<div class="etape o">
+
+La comédie repose souvent sur des masques, des ruses, des tromperies. Le parcours rapproche Le Menteur d'autres comédies (Molière, Marivaux, Beaumarchais) pour se demander si le mensonge est l'ennemi ou le moteur du théâtre.
+
+</div>
+
+## Pour la dissertation
+
+Sujets possibles :
+
+- « Le Menteur condamne-t-il le mensonge ? »
+- « Le mensonge est-il le moteur de la comédie ? »
+
+Pistes : la pièce montre les dangers du mensonge (honte, confusion), mais elle fait aussi admirer l'imagination de Dorante ; sans ses mensonges, il n'y aurait pas de pièce.
+
+## Pour l'oral
+
+Pour un extrait, repère les signes du mensonge : récits trop détaillés, apartés de Cliton qui commentent, réactions des autres personnages. Montre la double énonciation : le public sait que Dorante ment.
+
+## Les pièges
+
+- Dorante n'est pas puni sévèrement.
+- C'est une comédie, pas une tragédie, même si Corneille est connu pour ses tragédies.
+- Clarice et Lucrèce : retenir qui est qui.

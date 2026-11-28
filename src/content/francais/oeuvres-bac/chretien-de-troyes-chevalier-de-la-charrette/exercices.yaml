@@ -1,0 +1,40 @@
+exercices:
+- titre: Le sens de la charrette
+  difficulte: 1
+  type: application
+  enonce: |
+    Pourquoi monter dans la charrette est-il une honte ?
+  indice: Qui transporte-t-on dans ces charrettes ?
+  etapes:
+  - type: calcul
+    titre: Le symbole
+    texte: Elle servait à exhiber les criminels condamnés.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Y monter, c''est être traité comme un criminel : Lancelot sacrifie son honneur de chevalier à son amour.</mark>'
+- titre: Construire un argument
+  difficulte: 2
+  type: bac
+  enonce: |
+    Sujet : « L'amour est-il une force ou une faiblesse pour Lancelot ? » Proposer un argument « force ».
+  indice: Pense au pont de l'Épée.
+  etapes:
+  - type: calcul
+    titre: L'idée
+    texte: L'amour lui permet de surmonter des épreuves impossibles.
+  - type: conc
+    titre: Argument
+    texte: '<mark>Lancelot traverse le pont de l''Épée les mains et les pieds blessés : la pensée de la reine lui donne une force surhumaine.</mark>'
+- titre: La faute de Lancelot
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Guenièvre en veut à Lancelot parce qu'il est monté dans la charrette. » Corriger.
+  indice: Combien de pas a-t-il faits ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Contresens sur le reproche.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Elle lui reproche d''avoir hésité deux pas avant d''y monter : son amour aurait dû l''emporter immédiatement sur l''honneur.</mark>'

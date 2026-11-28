@@ -1,0 +1,40 @@
+exercices:
+- titre: Le symbole de l'immeuble
+  difficulte: 1
+  type: application
+  enonce: |
+    Que symbolisent le grand escalier et la cour de service ?
+  indice: Qui les emprunte ?
+  etapes:
+  - type: calcul
+    titre: L'opposition
+    texte: Escalier des maîtres, propre et silencieux ; cour des bonnes, où l'on dit tout.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La façade respectable et la vérité cachée : l''immeuble entier dit l''hypocrisie bourgeoise.</mark>'
+- titre: Construire un argument
+  difficulte: 2
+  type: bac
+  enonce: |
+    Sujet : « Le roman naturaliste montre-t-il la réalité ou la caricature-t-il ? » Proposer un argument « caricature ».
+  indice: L'accumulation des vices.
+  etapes:
+  - type: calcul
+    titre: L'idée
+    texte: 'Toutes les familles sont corrompues : l''effet est volontairement grossi.'
+  - type: conc
+    titre: Argument
+    texte: <mark>En multipliant adultères et calculs dans un seul immeuble, Zola force le trait pour rendre la satire visible.</mark>
+- titre: Un roman ouvrier
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Pot-Bouille, comme Germinal, raconte la misère ouvrière. » Corriger.
+  indice: Quel milieu social est décrit ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion entre romans des Rougon-Macquart.
+  - type: conc
+    titre: Correction
+    texte: <mark>Pot-Bouille dénonce la bourgeoisie parisienne ; Germinal parle des mineurs.</mark>

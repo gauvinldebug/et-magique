@@ -1,0 +1,40 @@
+exercices:
+- titre: Analyser la phrase clé
+  difficulte: 1
+  type: application
+  enonce: |
+    Pourquoi « C'est bien… ça » blesse-t-il H2 ?
+  indice: Que fait le silence entre les deux mots ?
+  etapes:
+  - type: calcul
+    titre: L'effet
+    texte: Le suspens transforme le compliment en condescendance.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>H2 y entend du mépris : le ton dit le contraire des mots, et c''est ce sous-texte qui blesse.</mark>'
+- titre: Construire un argument
+  difficulte: 2
+  type: bac
+  enonce: |
+    Sujet : « La dispute est-elle dérisoire ? » Proposer un argument « non ».
+  indice: Ce que la dispute révèle.
+  etapes:
+  - type: calcul
+    titre: L'idée
+    texte: La brouille fait apparaître une opposition profonde entre deux façons de vivre.
+  - type: conc
+    titre: Argument
+    texte: '<mark>Derrière l''intonation, H1 et H2 découvrent qu''ils se jugent depuis longtemps : la querelle minuscule révèle une fracture réelle.</mark>'
+- titre: Le secret caché
+  difficulte: 2
+  type: piege
+  enonce: |
+    « H2 doit avoir une vraie raison grave, comme une trahison. » Corriger.
+  indice: Que dit H2 ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Chercher un motif extérieur.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Il n''y a pas de trahison : seulement une intonation. Sarraute montre que les mots, et leur ton, suffisent à blesser.</mark>'

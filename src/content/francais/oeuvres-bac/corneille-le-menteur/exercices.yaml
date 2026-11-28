@@ -1,0 +1,40 @@
+exercices:
+- titre: Le rôle du valet
+  difficulte: 1
+  type: application
+  enonce: |
+    À quoi sert Cliton quand Dorante ment ?
+  indice: Il sait la vérité.
+  etapes:
+  - type: calcul
+    titre: Le rôle
+    texte: Il commente, s'étonne, souligne le mensonge pour le public.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Il fait rire en révélant au spectateur l''énormité des mensonges : il joue le témoin lucide.</mark>'
+- titre: Construire un argument
+  difficulte: 2
+  type: bac
+  enonce: |
+    Sujet : « Le Menteur condamne-t-il le mensonge ? » Proposer un argument « non ».
+  indice: Comment finit Dorante ?
+  etapes:
+  - type: calcul
+    titre: L'idée
+    texte: La pièce valorise aussi l'imagination de Dorante.
+  - type: conc
+    titre: Argument
+    texte: '<mark>Les récits inventés de Dorante sont brillants et applaudis par le public : Corneille fait du menteur un artiste, et la pièce se termine par un mariage heureux.</mark>'
+- titre: Une pièce tragique
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Corneille écrit des tragédies, donc Le Menteur est une tragédie. » Corriger.
+  indice: Fin heureuse, quiproquos.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion auteur et genre.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Le Menteur est une comédie : quiproquos, valet comique, dénouement heureux.</mark>'

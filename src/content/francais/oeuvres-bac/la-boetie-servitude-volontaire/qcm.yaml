@@ -1,0 +1,46 @@
+questions:
+- question: La Boétie est l'ami de…
+  choix:
+  - Montaigne
+  - Voltaire
+  - Rabelais
+  - Rousseau
+  bonne: 0
+  explication: Les Essais en parlent.
+  revoir: cours
+- question: Selon La Boétie, le pouvoir du tyran vient…
+  choix:
+  - de ceux qui lui obéissent
+  - de Dieu
+  - de sa force physique
+  - de son intelligence
+  bonne: 0
+  explication: Servitude volontaire.
+  revoir: cours
+- question: Les divertissements servent au tyran à…
+  choix:
+  - endormir le peuple
+  - éduquer le peuple
+  - enrichir le peuple
+  - armer le peuple
+  bonne: 0
+  explication: Jeux et spectacles.
+  revoir: cours
+- question: Le remède proposé est…
+  choix:
+  - cesser de servir
+  - prendre les armes
+  - fuir le pays
+  - prier
+  bonne: 0
+  explication: Le tyran s'effondre.
+  revoir: cours
+- question: Le parcours associé s'intitule…
+  choix:
+  - « Défendre » et « entretenir » la liberté
+  - Le goût de la science
+  - Un nouvel univers s'est offert à mes yeux
+  - Dévoiler les rouages de la société
+  bonne: 0
+  explication: La liberté se protège.
+  revoir: cours

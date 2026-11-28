@@ -1,0 +1,40 @@
+exercices:
+- titre: Rôle de la marquise
+  difficulte: 1
+  type: application
+  enonce: |
+    Pourquoi Fontenelle choisit-il une marquise comme interlocutrice ?
+  indice: Qui sont les lecteurs visés ?
+  etapes:
+  - type: calcul
+    titre: Le choix
+    texte: Une personne cultivée mais non savante, qui représente le public mondain.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle permet de toucher un large public, et ses questions font avancer l'explication ; c'est aussi un hommage à l'intelligence des femmes.</mark>
+- titre: Construire un argument
+  difficulte: 2
+  type: bac
+  enonce: |
+    Sujet : « Le dialogue est-il la meilleure forme pour transmettre un savoir ? » Proposer un argument favorable.
+  indice: Que permet l'échange ?
+  etapes:
+  - type: calcul
+    titre: L'idée
+    texte: Les objections de la marquise anticipent celles du lecteur.
+  - type: conc
+    titre: Argument
+    texte: '<mark>Le dialogue rend le savoir vivant : chaque question de la marquise reprend un doute du lecteur, et la réponse s''adapte à lui.</mark>'
+- titre: La Lune habitée
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Fontenelle prouve qu'il y a des habitants sur la Lune. » Corriger.
+  indice: Comment présente-t-il cette idée ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion entre hypothèse et preuve.
+  - type: conc
+    titre: Correction
+    texte: '<mark>C''est une hypothèse qu''il examine avec prudence et humour : l''enjeu est d''apprendre à raisonner.</mark>'
