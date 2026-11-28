@@ -1,0 +1,52 @@
+exercices:
+- titre: Classer les biens
+  difficulte: 1
+  type: application
+  enonce: 'Classer : un phare ; les poissons de la Méditerranée ; un sandwich ; la défense nationale.'
+  indice: Rival ? Excluable ?
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Phare et défense : biens collectifs. Poissons : bien commun. Sandwich : bien privé (rival et excluable).'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Deux critères suffisent : rivalité et exclusion.</mark>'
+- titre: Le passager clandestin
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi un feu d'artifice tiré au-dessus d'une ville ne peut-il pas être financé par la vente de billets ?
+  indice: Peut-on exclure les spectateurs ?
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: Tout le monde voit le feu d'artifice depuis sa fenêtre. Chacun est tenté de ne pas payer.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>C''est un bien collectif : il est financé par la commune, donc par l''impôt.</mark>'
+- titre: La taxe
+  difficulte: 2
+  type: application
+  enonce: Une entreprise vend un produit 50 €, avec un coût de 40 €. Sa pollution coûte 15 € par unité à la collectivité. Que change une taxe de 15 € ?
+  indice: Compare prix et coût.
+  etapes:
+  - type: calcul
+    titre: Avant
+    texte: Profit 10 € par unité, mais coût social 55 € > 50 €.
+  - type: calcul
+    titre: Après
+    texte: 'Coût 55 € : perte de 5 € par unité.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La taxe internalise la pollution : l''entreprise doit réduire sa pollution ou cesser de produire à ce prix.</mark>'
+- titre: L'assurance
+  difficulte: 3
+  type: piege
+  enonce: « Avec une franchise, l'assureur cherche juste à payer moins. » Discuter.
+  indice: Aléa moral.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Ne voir qu'un intérêt financier.
+  - type: conc
+    titre: Correction
+    texte: '<mark>La franchise laisse une part du risque à l''assuré, ce qui l''incite à rester prudent : elle limite l''aléa moral.</mark>'

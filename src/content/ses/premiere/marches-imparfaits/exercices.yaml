@@ -1,0 +1,49 @@
+exercices:
+- titre: Quel marché ?
+  difficulte: 1
+  type: application
+  enonce: 'Classer : le réseau de distribution d''eau d''une ville ; les avions de ligne dans le monde ; les boulangeries d''une grande ville.'
+  indice: Combien de vendeurs ?
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Eau : monopole (naturel). Avions : oligopole. Boulangeries : marché proche de la concurrence.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le nombre de vendeurs et les barrières à l'entrée définissent la structure du marché.</mark>
+- titre: Le brevet
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi l'État accorde-t-il un monopole temporaire aux inventeurs de médicaments ?
+  indice: Coût de la recherche.
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: La recherche coûte très cher. Sans protection, les concurrents copieraient sans payer ces coûts, et personne n'investirait.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le brevet sacrifie un peu de concurrence aujourd'hui pour encourager l'innovation.</mark>
+- titre: Le dilemme
+  difficulte: 3
+  type: methode
+  enonce: Deux stations-service voisines gagnent 8 chacune avec des prix hauts, 5 chacune avec des prix bas. Si l'une baisse seule, elle gagne 10 et l'autre 2. Que vont-elles faire sans accord ?
+  indice: Raisonne pour chacune.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: 'Si l''autre reste haute : baisser rapporte 10 au lieu de 8. Si l''autre baisse : baisser rapporte 5 au lieu de 2.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Chacune baisse son prix : elles obtiennent 5, moins que les 8 d''une entente.</mark>'
+- titre: Le monopole tout-puissant
+  difficulte: 2
+  type: piege
+  enonce: « Un monopole peut fixer le prix qu'il veut. » Discuter.
+  indice: La demande.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Oublier que les acheteurs peuvent renoncer.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le monopole choisit le prix qui maximise son profit en tenant compte de la demande.</mark>

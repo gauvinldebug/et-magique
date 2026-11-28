@@ -1,0 +1,46 @@
+questions:
+- question: La monnaie scripturale, c'est…
+  choix:
+  - les sommes inscrites sur les comptes
+  - les billets
+  - les pièces
+  - l'or
+  bonne: 0
+  explication: Utilisée par carte, virement, chèque.
+  revoir: cours
+- question: Qui crée l'essentiel de la monnaie ?
+  choix:
+  - Les banques commerciales
+  - L'État
+  - Les ménages
+  - Les entreprises
+  bonne: 0
+  explication: En accordant des crédits.
+  revoir: cours
+- question: L'objectif d'inflation de la BCE est proche de…
+  choix:
+  - 2 %
+  - 0 %
+  - 5 %
+  - 10 %
+  bonne: 0
+  explication: À moyen terme.
+  revoir: cours
+- question: Quand la BCE relève ses taux, le crédit…
+  choix:
+  - devient plus cher
+  - devient gratuit
+  - augmente
+  - ne change pas
+  bonne: 0
+  explication: La création monétaire ralentit.
+  revoir: cours
+- question: Comparer un vélo et des chaussures en euros, c'est la fonction…
+  choix:
+  - d'unité de compte
+  - de réserve de valeur
+  - d'intermédiaire
+  - de crédit
+  bonne: 0
+  explication: Commune mesure.
+  revoir: cours

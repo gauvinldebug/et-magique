@@ -1,0 +1,49 @@
+exercices:
+- titre: Les fonctions
+  difficulte: 1
+  type: application
+  enonce: 'Identifier la fonction : « je garde 200 € pour mes vacances d''été » ; « ce livre coûte 18 € » ; « je paie mon pain ».'
+  indice: Trois fonctions.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: 'Garder 200 € : réserve de valeur. 18 € : unité de compte. Payer le pain : intermédiaire des échanges.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une même monnaie remplit les trois fonctions.</mark>
+- titre: Création et destruction
+  difficulte: 2
+  type: methode
+  enonce: Une banque accorde 50 000 € de crédits dans le mois et reçoit 35 000 € de remboursements. Comment varie la masse monétaire ?
+  indice: Création − destruction.
+  etapes:
+  - type: calcul
+    titre: Solde
+    texte: 50 000 − 35 000 = 15 000 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La masse monétaire augmente de 15 000 €.</mark>
+- titre: La BCE face à l'inflation
+  difficulte: 2
+  type: methode
+  enonce: L'inflation atteint 6 % dans la zone euro. Que va probablement faire la BCE, et avec quel effet ?
+  indice: Taux directeur.
+  etapes:
+  - type: methode
+    titre: Le mécanisme
+    texte: Elle relève ses taux directeurs, les banques empruntent plus cher et relèvent leurs taux, le crédit ralentit, la demande baisse.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La hausse des taux freine la création monétaire et l'inflation.</mark>
+- titre: L'argent des déposants
+  difficulte: 3
+  type: piege
+  enonce: « Une banque ne peut prêter que l'argent que ses clients ont déposé. » Discuter.
+  indice: Les crédits font les dépôts.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Voir la banque comme un simple intermédiaire.
+  - type: conc
+    titre: Correction
+    texte: <mark>En accordant un crédit, la banque crée de la monnaie nouvelle, dans la limite de ses réserves et des règles prudentielles.</mark>

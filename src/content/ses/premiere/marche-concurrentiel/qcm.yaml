@@ -1,0 +1,46 @@
+questions:
+- question: Un preneur de prix…
+  choix:
+  - ne peut pas influencer le prix
+  - fixe le prix
+  - est toujours un monopole
+  - ne vend rien
+  bonne: 0
+  explication: Il est trop petit face au marché.
+  revoir: cours
+- question: Une élasticité-prix de −0,3 signifie que la demande est…
+  choix:
+  - peu élastique
+  - très élastique
+  - croissante avec le prix
+  - nulle
+  bonne: 0
+  explication: Elle est comprise entre 0 et −1.
+  revoir: cours
+- question: Le surplus du consommateur, c'est…
+  choix:
+  - prix de réserve − prix payé
+  - prix payé − coût
+  - prix × quantité
+  - coût marginal − prix
+  bonne: 0
+  explication: Le gain de l'acheteur.
+  revoir: cours
+- question: Une taxe sur un marché concurrentiel…
+  choix:
+  - réduit la quantité échangée
+  - augmente la quantité
+  - ne change rien
+  - supprime le marché
+  bonne: 0
+  explication: Et crée une perte sèche.
+  revoir: cours
+- question: Le producteur produit tant que le prix couvre…
+  choix:
+  - le coût marginal
+  - le coût total de l'entreprise
+  - le salaire du dirigeant
+  - la taxe
+  bonne: 0
+  explication: Coût de la dernière unité.
+  revoir: cours

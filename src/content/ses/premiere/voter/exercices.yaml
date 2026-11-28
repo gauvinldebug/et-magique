@@ -1,0 +1,52 @@
+exercices:
+- titre: Les taux
+  difficulte: 1
+  type: application
+  enonce: 20 000 inscrits, 12 000 votants, 500 blancs et nuls. Calculer la participation et les suffrages exprimés.
+  indice: Votants / inscrits.
+  etapes:
+  - type: calcul
+    titre: Participation
+    texte: 12 000 / 20 000 = 60 %.
+  - type: calcul
+    titre: Exprimés
+    texte: 12 000 − 500 = 11 500.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Participation 60 %, 11 500 suffrages exprimés.</mark>
+- titre: Hors du jeu, dans le jeu
+  difficulte: 2
+  type: methode
+  enonce: Une étudiante en science politique, militante associative, s'abstient au second tour. Quel type d'abstention ?
+  indice: Intérêt pour la politique.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Elle est intégrée et intéressée : son abstention exprime un refus de l''offre.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est une abstention « dans le jeu ».</mark>
+- titre: Les modèles
+  difficulte: 2
+  type: methode
+  enonce: Un électeur vote toujours comme ses parents, pour le même parti. Un autre change à chaque élection selon les programmes. Quels modèles les décrivent ?
+  indice: Michigan, enjeux.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: 'Le premier : identification partisane. Le second : vote sur enjeux, volatilité.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les deux logiques coexistent, la seconde progresse.</mark>
+- titre: Élu par la majorité
+  difficulte: 3
+  type: piege
+  enonce: « Avec 55 % des voix, le maire a été élu par la majorité des habitants. » Discuter.
+  indice: Exprimés, inscrits, habitants.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre exprimés, inscrits et habitants.
+  - type: conc
+    titre: Correction
+    texte: <mark>55 % des exprimés peut représenter un tiers des inscrits, et moins encore des habitants (mineurs, étrangers, non-inscrits).</mark>

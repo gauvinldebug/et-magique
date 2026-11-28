@@ -1,0 +1,49 @@
+exercices:
+- titre: Les quatre liens
+  difficulte: 1
+  type: application
+  enonce: 'Associer : un club de théâtre ; un frère ; une collègue de bureau ; le droit de vote.'
+  indice: Paugam.
+  etapes:
+  - type: calcul
+    titre: Associations
+    texte: 'Club : participation élective. Frère : filiation. Collègue : participation organique. Droit de vote : citoyenneté.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque lien apporte protection et reconnaissance.</mark>
+- titre: Durkheim
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi Durkheim dit-il que la division du travail renforce le lien social ?
+  indice: Complémentarité.
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: En se spécialisant, chacun dépend des autres pour tout ce qu'il ne produit pas.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La différence crée l''interdépendance : c''est la solidarité organique.</mark>'
+- titre: Le numérique
+  difficulte: 2
+  type: methode
+  enonce: Les réseaux sociaux affaiblissent-ils les liens sociaux ? Donner un argument pour et un argument contre.
+  indice: Compléter ou remplacer.
+  etapes:
+  - type: methode
+    titre: Arguments
+    texte: 'Contre l''affaiblissement : ils maintiennent les liens à distance, créent des communautés. Pour : ils peuvent réduire les rencontres réelles et enfermer dans l''entre-soi.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ils transforment les liens plus qu'ils ne les détruisent.</mark>
+- titre: Seul ou isolé
+  difficulte: 3
+  type: piege
+  enonce: '« Un tiers des logements de grandes villes n''abritent qu''une personne : la solitude explose. » Discuter.'
+  indice: Vivre seul n'est pas être isolé.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre la forme du ménage et la richesse des relations.
+  - type: conc
+    titre: Correction
+    texte: <mark>On peut vivre seul et avoir beaucoup de relations ; l'isolement se mesure par le nombre de contacts.</mark>

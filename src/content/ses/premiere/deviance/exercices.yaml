@@ -1,0 +1,52 @@
+exercices:
+- titre: Déviant ou délinquant
+  difficulte: 1
+  type: application
+  enonce: 'Classer : arriver en pyjama à un entretien d''embauche ; voler dans un magasin ; tricher à un jeu entre amis ; conduire sans permis.'
+  indice: Norme sociale ou loi ?
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Déviants non délinquants : pyjama, triche entre amis. Délinquants : vol, conduite sans permis.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Toute délinquance est déviance, l'inverse n'est pas vrai.</mark>
+- titre: Merton
+  difficulte: 2
+  type: methode
+  enonce: Comment Merton expliquerait-il le trafic de drogue dans un quartier où le chômage des jeunes est très élevé ?
+  indice: Buts et moyens.
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: La société valorise l'argent et la consommation ; les moyens légitimes (emploi) manquent ; certains choisissent des moyens illégitimes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La déviance naît du décalage entre buts valorisés et moyens disponibles.</mark>
+- titre: Le chiffre noir
+  difficulte: 2
+  type: application
+  enonce: Une enquête estime 10 000 cambriolages, la police en enregistre 7 500. Calculer le taux de plainte et le chiffre noir.
+  indice: Déclarés / total.
+  etapes:
+  - type: calcul
+    titre: Taux
+    texte: 7 500 / 10 000 = 75 %.
+  - type: calcul
+    titre: Chiffre noir
+    texte: 2 500 faits.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les cambriolages sont souvent déclarés, car l'assurance l'exige.</mark>
+- titre: La hausse
+  difficulte: 3
+  type: piege
+  enonce: '« Les plaintes pour violences conjugales ont fortement augmenté : ces violences explosent. » Discuter.'
+  indice: Propension à porter plainte.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre faits et déclarations.
+  - type: conc
+    titre: Correction
+    texte: <mark>La hausse peut traduire une plus grande libération de la parole et un meilleur accueil des plaintes, pas forcément plus de faits.</mark>

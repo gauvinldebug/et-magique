@@ -1,0 +1,58 @@
+exercices:
+- titre: Calculer l'équilibre
+  difficulte: 1
+  type: application
+  enonce: 'Demande : Qd = 200 − 4P. Offre : Qs = 6P − 50. Calculer le prix et la quantité d''équilibre.'
+  indice: Égalise les deux.
+  etapes:
+  - type: calcul
+    titre: Équation
+    texte: 200 − 4P = 6P − 50, donc 10P = 250, P = 25.
+  - type: calcul
+    titre: Quantité
+    texte: 200 − 100 = 100.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Prix 25 €, quantité 100.</mark>
+- titre: Élasticité
+  difficulte: 2
+  type: application
+  enonce: Le prix d'un abonnement passe de 20 à 22 €. Le nombre d'abonnés passe de 5 000 à 4 750. Calculer l'élasticité-prix.
+  indice: Deux pourcentages.
+  etapes:
+  - type: calcul
+    titre: Variations
+    texte: 'Prix : +10 %. Quantité : (4 750 − 5 000) / 5 000 = −5 %.'
+  - type: calcul
+    titre: Élasticité
+    texte: −5 / 10 = −0,5.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La demande est peu élastique : −0,5.</mark>'
+- titre: Le surplus
+  difficulte: 2
+  type: methode
+  enonce: Léa est prête à payer 80 € une paire de baskets, elle la paie 60 €. Le vendeur aurait accepté de la vendre 45 €. Calculer les surplus.
+  indice: Prix de réserve − prix.
+  etapes:
+  - type: calcul
+    titre: Surplus de Léa
+    texte: 80 − 60 = 20 €.
+  - type: calcul
+    titre: Surplus du vendeur
+    texte: 60 − 45 = 15 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'échange crée 35 € de surplus total.</mark>
+- titre: Qui paie la taxe ?
+  difficulte: 3
+  type: piege
+  enonce: « La taxe sur le carburant est versée par les stations-service, donc ce sont elles qui la paient. » Discuter.
+  indice: Élasticité de la demande de carburant.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre celui qui verse la taxe et celui qui la supporte.
+  - type: conc
+    titre: Correction
+    texte: '<mark>La demande de carburant est peu élastique : l''essentiel de la taxe est répercuté sur les automobilistes.</mark>'

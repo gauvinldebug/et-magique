@@ -1,0 +1,49 @@
+exercices:
+- titre: Les trois capitaux
+  difficulte: 1
+  type: application
+  enonce: 'Classer : un appartement en propriété ; un diplôme de master ; un oncle chef d''entreprise qui peut aider à trouver un stage.'
+  indice: Bourdieu.
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Appartement : capital économique. Master : capital culturel. Oncle : capital social.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les trois capitaux se transmettent et se combinent.</mark>
+- titre: L'habitus
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi un élève peut-il se sentir mal à l'aise lors d'un oral, même s'il connaît son sujet ?
+  indice: Les codes intériorisés.
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: L'oral demande des codes (vocabulaire, posture, aisance) que certains ont intériorisés en famille et d'autres non.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'habitus façonne l'aisance face aux attentes scolaires.</mark>
+- titre: Lahire
+  difficulte: 2
+  type: methode
+  enonce: Une avocate écoute du rap, joue au football et collectionne des livres anciens. Comment l'expliquer ?
+  indice: Plusieurs instances.
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: 'Elle a été socialisée par des milieux variés : famille, amis, études, club.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'individu est pluriel, ses goûts viennent de plusieurs socialisations.</mark>
+- titre: Le destin
+  difficulte: 3
+  type: piege
+  enonce: « Un enfant d'ouvrier ne fera jamais d'études longues, c'est sociologique. » Discuter.
+  indice: Probabilité, trajectoires improbables.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Transformer une probabilité en certitude.
+  - type: conc
+    titre: Correction
+    texte: <mark>L'origine rend certains parcours moins probables, pas impossibles ; la sociologie étudie aussi les trajectoires improbables.</mark>
