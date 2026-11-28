@@ -248,6 +248,9 @@ mark, .hl { background: linear-gradient(transparent 52%, var(--surligneur) 52%, 
 .prose table { border-collapse: collapse; font-size: .92rem; background: var(--carte); }
 .prose th, .prose td { border: 1px solid var(--trait); padding: 9px 12px 10px; text-align: left; line-height: 20px; }
 .prose th { background: var(--papier); }
+.prose blockquote { margin: 0; padding: 14px 18px; border-left: 4px solid var(--rose); background: var(--carte); font-style: italic; display: grid; gap: 10px; }
+.prose blockquote > * { margin: 0; }
+.prose blockquote cite { font-style: normal; font-size: .88rem; color: var(--doux, inherit); }
 .encadre { border: 2px solid var(--terme); border-radius: 0; padding: 18px 18px; background: var(--carte); display: grid; gap: 20px; }
 .etape { padding-left: 14px; border-left: 4px solid currentColor; }
 .etape > * { color: var(--encre); }

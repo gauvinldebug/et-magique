@@ -14,49 +14,77 @@ pdf:
 suivant: seconde-guerre-mondiale
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Après 1918, la démocratie semble triompher en Europe. Vingt ans plus tard, de nombreux pays sont devenus des dictatures. Comment des régimes peuvent-ils prétendre contrôler toute la vie d'un peuple ?
+Après la Première Guerre mondiale, beaucoup espèrent que la démocratie va triompher en Europe. Vingt ans plus tard, une grande partie du continent est gouvernée par des dictatures. Dans ce chapitre, tu vas comprendre ce qu'est un **régime totalitaire**, à travers l'URSS de Staline et l'Allemagne de Hitler, et comment la France, démocratie, traverse cette période.
 
-## L'idée : la maison où un seul décide de tout
+## L'idée : la société sous cloche
 
-Imagine une maison où le chef décide non seulement des règles, mais de ce que chacun lit, pense, aime ou déteste. Les enfants sont élevés pour l'admirer, les voisins surveillent, la moindre critique est punie. C'est un régime **totalitaire** : il veut contrôler la totalité de la vie.
+Un régime totalitaire, c'est comme placer toute une société sous une **cloche de verre** : l'État contrôle tout ce qui s'y passe, l'économie, l'école, la culture, la vie privée. Rien ne doit échapper au regard du chef et du parti.
 
-## Les caractéristiques du totalitarisme
+## Le contexte : une Europe déstabilisée
+
+La Grande Guerre a laissé des pays ruinés, des millions de morts et beaucoup de colère. En **1929**, une grave crise économique part des États-Unis : la Bourse de New York s'effondre (le **krach** d'octobre 1929), les banques font faillite, les usines ferment. La crise atteint l'Europe au début des années 1930. Des millions de personnes se retrouvent au chômage. Dans ce climat, certains se tournent vers des chefs qui promettent l'ordre et la grandeur nationale.
 
 <div class="encadre">
 
-- Un **parti unique** et un **chef** vénéré (culte de la personnalité).
-- Une **idéologie** officielle qui veut créer un « homme nouveau ».
-- La **propagande** et l'**embrigadement** de la jeunesse.
-- La **terreur** : police politique, camps, élimination des opposants.
+**Définition.** Un **régime totalitaire** est une dictature qui cherche à contrôler totalement la société et les individus, grâce à un parti unique, un chef tout-puissant, la propagande, la terreur et l'embrigadement, au service d'une idéologie qui veut créer un « homme nouveau ».
 
 </div>
 
 ## L'URSS de Staline
 
-- Après la révolution de 1917, Lénine fonde un État communiste ; **Staline** domine à partir de 1924.
-- **Collectivisation** forcée des terres, famine (notamment en Ukraine, 1932-1933).
-- **Goulag** : camps de travail forcé. Grandes purges (1936-1938).
+### Origines
 
-## L'Allemagne nazie
+En **1917**, pendant la guerre, la **révolution russe** renverse le tsar. Les **bolcheviks**, dirigés par **Lénine**, prennent le pouvoir en octobre 1917. Ils veulent construire une société **communiste**, sans classes sociales ni propriété privée. En 1922 naît l'**URSS** (Union des républiques socialistes soviétiques). À la mort de Lénine (1924), **Staline** élimine ses rivaux et s'impose.
+
+### Les méthodes
 
 <div class="etape o">
 
-- La **crise de 1929** frappe l'Allemagne : chômage de masse.
-- **Hitler** est nommé chancelier en **janvier 1933**, légalement.
-- Il supprime les libertés, les partis, crée la **Gestapo** et les premiers **camps de concentration** (Dachau, 1933).
-- Idéologie raciste et **antisémite** : **lois de Nuremberg** (1935), **Nuit de Cristal** (1938).
-- Projet d'expansion : l'« espace vital ».
+- **Collectivisation** des terres (à partir de 1929) : les paysans doivent rejoindre des fermes collectives, les **kolkhozes**. Ceux qui résistent, appelés **koulaks**, sont déportés ou tués. La collectivisation provoque des famines, notamment en Ukraine en 1932-1933, qui font des millions de morts.
+- **Planification** : l'État fixe des objectifs de production par des **plans quinquennaux** (sur cinq ans), priorité à l'industrie lourde.
+- **Terreur** : la police politique arrête les opposants réels ou imaginaires. Pendant la **Grande Terreur** (1936-1938), environ 700 000 personnes sont exécutées. Des millions sont envoyées dans les camps de travail forcé du **goulag**.
+- **Culte de la personnalité** : Staline est présenté partout comme le « petit père des peuples ».
 
 </div>
 
-## Les démocraties fragilisées
+## L'Allemagne nazie
 
-En France, la crise et les ligues d'extrême droite (6 février 1934) inquiètent. Le **Front populaire** (1936, Léon Blum) défend la République et obtient des avancées sociales : **congés payés**, semaine de 40 heures.
+### L'arrivée au pouvoir
+
+Après 1918, l'Allemagne devient une démocratie, la **république de Weimar**. Mais elle est fragile : humiliation du traité de Versailles, crise, chômage massif (6 millions de chômeurs en 1932). **Adolf Hitler**, chef du **parti nazi** (NSDAP), promet de rendre sa grandeur à l'Allemagne. Le parti progresse aux élections et devient le premier parti au Reichstag en 1932. Le **30 janvier 1933**, Hitler est **nommé chancelier** de façon légale par le président Hindenburg.
+
+### La mise en place de la dictature
+
+En quelques mois, il supprime les libertés : les autres partis sont interdits, les syndicats dissous, les opposants envoyés dans les premiers **camps de concentration** (Dachau, mars 1933). À la mort de Hindenburg en 1934, il devient le **Führer** (le guide), seul maître du pays.
+
+### L'idéologie nazie
+
+<div class="etape o">
+
+- **Racisme** : les nazis croient à une hiérarchie des « races », avec au sommet les « Aryens ».
+- **Antisémitisme** : les Juifs sont désignés comme responsables de tous les malheurs. Les **lois de Nuremberg** (1935) leur retirent la citoyenneté allemande et interdisent les mariages mixtes. En novembre 1938, la **Nuit de cristal** voit des synagogues incendiées et des magasins juifs pillés.
+- **Espace vital** : l'Allemagne doit conquérir des territoires à l'est.
+
+</div>
+
+### L'embrigadement
+
+La jeunesse est enrôlée dans les **Jeunesses hitlériennes**, la propagande de **Goebbels** contrôle la presse, la radio et le cinéma, et la **Gestapo** (police secrète) surveille la population.
+
+## Document : une affiche de propagande
+
+> Une affiche nazie des années 1930 montre un jeune homme blond en uniforme, regard tourné vers l'horizon, avec le slogan « La jeunesse sert le Führer ».
+
+**Ce que montre ce document** : la propagande veut créer un « homme nouveau » obéissant, au service du chef. L'image idéalisée (jeunesse, force, uniformité) sert l'idéologie raciste et l'embrigadement.
+
+## La France : une démocratie qui résiste
+
+La France est touchée par la crise plus tard. Le **6 février 1934**, des ligues d'extrême droite manifestent violemment à Paris. En réaction, les partis de gauche s'unissent dans le **Front populaire**, qui gagne les élections en **1936**. **Léon Blum** devient chef du gouvernement. Les **accords de Matignon** et les lois de 1936 apportent les **congés payés** (deux semaines), la **semaine de 40 heures** et des hausses de salaire. La démocratie française tient, malgré les tensions.
 
 ## Les pièges
 
-- Hitler arrive au pouvoir légalement, puis détruit la démocratie.
-- Totalitaire ≠ simple dictature : il veut contrôler aussi les esprits.
-- Staline et Hitler ont des idéologies opposées mais des méthodes proches.
+- Hitler arrive au pouvoir **légalement** (nommé chancelier), puis détruit la démocratie.
+- Totalitarisme ne veut pas dire seulement dictature : c'est le **contrôle total** de la société, avec une idéologie.
+- Les idéologies sont opposées (communisme, nazisme), mais les **méthodes** se ressemblent.

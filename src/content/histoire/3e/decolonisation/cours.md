@@ -14,47 +14,63 @@ pdf:
 suivant: construction-europeenne
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-En 1945, l'Europe domine encore une grande partie de l'Afrique et de l'Asie. En 1975, presque tous ces territoires sont indépendants. Comment et pourquoi ?
+En 1945, l'Europe domine encore une grande partie du monde à travers ses colonies. Trente ans plus tard, presque toutes sont devenues indépendantes. Dans ce chapitre, tu vas comprendre pourquoi les peuples colonisés réclament leur indépendance, comment ils l'obtiennent, parfois pacifiquement, parfois par une guerre, et à travers deux exemples : l'**Inde** et l'**Algérie**.
 
-## L'idée : reprendre les clés de sa maison
+## L'idée : le barrage qui cède
 
-Quelqu'un occupe ta maison depuis longtemps et y fait la loi. Un jour, affaibli, il ne peut plus la garder. Parfois il rend les clés après discussion, parfois il faut des années de lutte. La **décolonisation**, c'est la reprise des clés.
+Les empires coloniaux sont comme un **barrage** qui retient l'eau depuis longtemps. Après la Seconde Guerre mondiale, la pression monte de partout, les fissures se multiplient, et le barrage finit par céder. Selon les endroits, l'eau passe doucement ou en torrent.
 
-## Pourquoi la décolonisation ?
+## Pourquoi la décolonisation après 1945 ?
 
 <div class="encadre">
 
-- Les puissances coloniales sont **affaiblies** par la guerre.
-- Les colonisés ont participé à la guerre et réclament leurs droits.
-- Les **mouvements nationalistes** se renforcent.
-- L'**ONU**, les États-Unis et l'URSS sont hostiles à la colonisation.
+**Définitions.**
+- **Colonie** : territoire dominé et exploité par un État étranger, qui y impose son pouvoir.
+- **Décolonisation** : processus par lequel les colonies obtiennent leur **indépendance**.
 
 </div>
 
-## Deux voies
+- **Les puissances coloniales sont affaiblies** : la France a été vaincue en 1940, le Royaume-Uni est épuisé. Le Japon a montré en Asie qu'on pouvait battre les Européens.
+- **Les colonisés ont participé à la guerre** : des centaines de milliers de soldats coloniaux ont combattu ; ils réclament en retour l'égalité.
+- **Les nationalistes s'organisent** : des partis et des leaders réclament l'indépendance.
+- **Les deux Grands et l'ONU sont hostiles à la colonisation** : la Charte de l'ONU (1945) affirme le **droit des peuples à disposer d'eux-mêmes**.
 
-- **Négociée** : l'**Inde** devient indépendante en **1947**, après la lutte non violente de **Gandhi** (partition avec le Pakistan, violences terribles). La plupart des colonies d'Afrique noire française deviennent indépendantes en **1960**.
-- **Par la guerre** : **Indochine** (1946-1954, défaite française à Diên Biên Phu) ; **Algérie** (1954-1962).
+## L'Inde : une indépendance négociée
 
-## La guerre d'Algérie
+L'Inde est la plus grande colonie britannique. Depuis les années 1920, le **Parti du Congrès** et **Gandhi** mènent une lutte **non violente** : boycott des produits anglais, désobéissance civile (comme la **marche du sel** en 1930, contre l'impôt britannique sur le sel).
+
+Après 1945, le Royaume-Uni accepte de partir. Mais les tensions entre **hindous** et **musulmans** sont fortes. Le **15 août 1947**, l'ancien empire est divisé en deux États : l'**Inde** (majorité hindoue) et le **Pakistan** (majorité musulmane). Cette **partition** provoque des violences terribles : environ un million de morts et plus de dix millions de déplacés. Gandhi est assassiné en 1948 par un extrémiste hindou.
+
+## L'Algérie : une indépendance par la guerre
+
+L'Algérie est française depuis **1830**. C'est une colonie de peuplement : environ **un million d'Européens** (les « pieds-noirs ») y vivent, aux côtés de neuf millions d'Algériens musulmans, qui n'ont pas les mêmes droits.
 
 <div class="etape o">
 
-- **1er novembre 1954** : attentats du **FLN**, début de la guerre.
-- Guerre très violente : attentats, torture, déplacements de populations.
-- 1958 : la crise ramène De Gaulle au pouvoir.
-- **Accords d'Évian** (mars 1962) : indépendance en **juillet 1962**. Départ de près d'un million de pieds-noirs, drame des harkis.
+1. **1945** : le jour de la victoire, le 8 mai 1945, des manifestations nationalistes à **Sétif** et Guelma sont réprimées dans le sang (des milliers de morts).
+2. **1er novembre 1954** : le **FLN** (Front de libération nationale) lance une série d'attentats. C'est le début de la **guerre d'Algérie**.
+3. La France envoie des centaines de milliers de soldats, dont les jeunes du contingent. La guerre est très violente : attentats, **torture** pratiquée par l'armée française, villages détruits, massacres des deux côtés.
+4. **1958** : la crise en Algérie fait tomber la IVe République ; **de Gaulle** revient au pouvoir. Il finit par accepter l'idée de l'indépendance.
+5. **Mars 1962** : les **accords d'Évian** mettent fin à la guerre. Par référendum, les Algériens choisissent l'indépendance, proclamée le **5 juillet 1962**.
 
 </div>
 
+Bilan : des centaines de milliers de morts algériens, environ 25 000 soldats français. Les pieds-noirs, environ 800 000, quittent l'Algérie pour la France. Les **harkis**, Algériens qui avaient combattu dans l'armée française, sont massacrés en grand nombre ; une partie seulement est accueillie en France, dans des conditions difficiles.
+
 ## Le tiers-monde
 
-**Conférence de Bandung** (1955) : les pays nouvellement indépendants d'Asie et d'Afrique affirment leur volonté de ne s'aligner sur aucun des deux blocs (**non-alignement**).
+En **1955**, à **Bandung** (Indonésie), 29 pays d'Asie et d'Afrique nouvellement indépendants se réunissent. Ils dénoncent le colonialisme et refusent de choisir entre les États-Unis et l'URSS. On parle de **tiers-monde**, puis du mouvement des **non-alignés**. Ces pays restent souvent pauvres et dépendants économiquement de leurs anciennes métropoles.
+
+## Document : la marche du sel
+
+> En mars-avril 1930, Gandhi marche environ 390 km jusqu'à la mer, à Dandi, suivi par des milliers de personnes. Arrivé sur la plage, il ramasse une poignée de sel, défiant ainsi le monopole britannique.
+
+**Ce que montre ce document** : un geste simple et pacifique devient un symbole. En refusant de payer l'impôt sur le sel, produit indispensable à tous, Gandhi montre que la domination britannique repose sur la coopération des Indiens. S'ils refusent tous d'obéir, elle ne peut plus fonctionner. C'est le principe de la **non-violence**.
 
 ## Les pièges
 
-- Préciser : indépendance négociée ou par la guerre.
-- 1960 : « année de l'Afrique », pas de toutes les colonies.
-- Indépendance politique ne signifie pas fin des difficultés économiques.
+- La décolonisation n'est pas toujours pacifique : l'Inde (partition sanglante) et l'Algérie (guerre de huit ans) en sont deux exemples.
+- L'Algérie n'était pas une colonie comme les autres : elle était divisée en **départements** français.
+- Indépendance politique ne veut pas dire fin de toute dépendance économique.
