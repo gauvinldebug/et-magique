@@ -1,0 +1,28 @@
+questions:
+- question: Le paramètre qui permet de reconnaître un instrument est…
+  choix:
+  - le timbre
+  - la hauteur
+  - la durée
+  - l'intensité
+  bonne: 0
+  explication: La couleur du son.
+  revoir: cours
+- question: Une corde courte et tendue donne un son…
+  choix:
+  - aigu
+  - grave
+  - doux
+  - long
+  bonne: 0
+  explication: Elle vibre vite.
+  revoir: cours
+- question: Un crescendo, c'est un son qui devient…
+  choix:
+  - plus fort
+  - plus aigu
+  - plus court
+  - plus grave
+  bonne: 0
+  explication: Intensité qui monte.
+  revoir: cours

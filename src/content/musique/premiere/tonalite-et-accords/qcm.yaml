@@ -1,0 +1,28 @@
+questions:
+- question: La cadence parfaite enchaîne…
+  choix:
+  - V → I
+  - IV → I
+  - I → V
+  - V → VI
+  bonne: 0
+  explication: Point final.
+  revoir: cours
+- question: En do majeur, la sensible est…
+  choix:
+  - si
+  - sol
+  - fa
+  - ré
+  bonne: 0
+  explication: Un demi-ton sous do.
+  revoir: cours
+- question: Changer de tonalité en cours de morceau s'appelle…
+  choix:
+  - moduler
+  - cadencer
+  - transposer une note
+  - syncoper
+  bonne: 0
+  explication: Changer de maison.
+  revoir: cours

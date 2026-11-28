@@ -1,0 +1,28 @@
+questions:
+- question: Dans un rondo, ce qui revient est…
+  choix:
+  - le refrain
+  - le couplet
+  - la coda
+  - le pont
+  bonne: 0
+  explication: A B A C A.
+  revoir: cours
+- question: La forme ABA se termine par…
+  choix:
+  - le retour de A
+  - une partie C
+  - le pont
+  - un nouveau thème
+  bonne: 0
+  explication: Le retour rassure.
+  revoir: cours
+- question: La partie qui termine un morceau s'appelle…
+  choix:
+  - la coda
+  - l'introduction
+  - le thème
+  - le couplet
+  bonne: 0
+  explication: Hors du plan principal.
+  revoir: cours

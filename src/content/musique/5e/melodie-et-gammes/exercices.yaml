@@ -1,0 +1,25 @@
+exercices:
+- titre: Nommer un intervalle
+  difficulte: 1
+  type: application
+  enonce: Quel intervalle sépare do et fa ?
+  indice: Compte do, ré, mi, fa.
+  etapes:
+  - type: calcul
+    titre: Comptage
+    texte: do (1), ré (2), mi (3), fa (4).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une quarte.</mark>
+- titre: Décrire une mélodie
+  difficulte: 2
+  type: methode
+  enonce: Une mélodie fait do, sol, do (aigu), sol. Comment la décrire ?
+  indice: Mesure les écarts.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Do-sol : quinte ; sol-do : quarte ; do-sol : quarte. Que des grands sauts.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Mélodie disjointe.</mark>

@@ -862,4 +862,30 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'art-et-public', titre: 'L\'art et son public' },
     ],
   },
+  musique: {
+    '6e': [
+      { slug: 'parametres-du-son', titre: 'Les quatre paramètres du son' },
+      { slug: 'voix-et-instruments', titre: 'La voix et les familles d\'instruments' },
+    ],
+    '5e': [
+      { slug: 'rythme-et-pulsation', titre: 'Le rythme, la pulsation et la mesure' },
+      { slug: 'melodie-et-gammes', titre: 'La mélodie, les notes et les gammes' },
+    ],
+    '4e': [
+      { slug: 'forme-musicale', titre: 'La forme d\'un morceau' },
+      { slug: 'musique-et-image', titre: 'La musique et l\'image' },
+    ],
+    '3e': [
+      { slug: 'grandes-periodes', titre: 'Les grandes périodes de la musique' },
+      { slug: 'musique-et-engagement', titre: 'Musique, société et engagement' },
+    ],
+    premiere: [
+      { slug: 'commentaire-d-ecoute', titre: 'Le commentaire d\'écoute' },
+      { slug: 'tonalite-et-accords', titre: 'La tonalité, les accords et les cadences' },
+    ],
+    terminale: [
+      { slug: 'musique-et-technologies', titre: 'La musique et les technologies' },
+      { slug: 'interpreter-et-creer', titre: 'Interpréter, arranger, créer' },
+    ],
+  },
 };

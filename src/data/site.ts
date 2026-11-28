@@ -103,7 +103,7 @@ export const MATIERES: Matiere[] = [
   { slug: 'biologie-ecologie', nom: 'Biologie-écologie', couleur: '#556B2F', active: false, specialite: true, niveaux: ['premiere', 'terminale'] },
   { slug: 'eppcs', nom: 'EPPCS', nomLong: 'EPPCS', couleur: '#FFB5A7', active: false, specialite: true, niveaux: ['premiere', 'terminale'] },
   { slug: 'arts', nom: 'Arts plastiques', couleur: '#FF4FD8', active: true, specialite: true, niveaux: ['6e', '5e', '4e', '3e', 'premiere', 'terminale'] },
-  { slug: 'musique', nom: 'Musique', couleur: '#3FA9F5', active: false, specialite: true, niveaux: ['6e', '5e', '4e', '3e', 'premiere', 'terminale'] },
+  { slug: 'musique', nom: 'Musique', couleur: '#3FA9F5', active: true, specialite: true, niveaux: ['6e', '5e', '4e', '3e', 'premiere', 'terminale'] },
   { slug: 'cinema', nom: 'Cinéma-audiovisuel', couleur: '#B39DFF', active: false, specialite: true, niveaux: ['premiere', 'terminale'] },
   { slug: 'theatre', nom: 'Théâtre', couleur: '#8E1B3A', active: false, specialite: true, niveaux: ['premiere', 'terminale'] },
   { slug: 'danse', nom: 'Danse', couleur: '#3DDC97', active: false, specialite: true, niveaux: ['premiere', 'terminale'] },
