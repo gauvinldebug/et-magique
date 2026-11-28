@@ -75,6 +75,14 @@ const fiches = defineCollection({
   schema: z.object({ titre: z.string() }),
 });
 
+// Flashcards écrites à la main (facultatif) : elles passent avant celles tirées du cours.
+const cartes = defineCollection({
+  loader: glob({ base: './src/content', pattern: '*/*/*/cartes.yaml', generateId: dossier }),
+  schema: z.object({
+    cartes: z.array(z.object({ recto: z.string(), verso: z.string(), type: z.string().default('À retenir') })),
+  }),
+});
+
 const annales = defineCollection({
   loader: glob({ base: './src/content-annales', pattern: '**/*.md' }),
   schema: z.object({
@@ -88,5 +96,5 @@ const annales = defineCollection({
   }),
 });
 
-export const collections = { chapitres, exercices, qcm, fiches, annales };
+export const collections = { chapitres, exercices, qcm, fiches, cartes, annales };
 

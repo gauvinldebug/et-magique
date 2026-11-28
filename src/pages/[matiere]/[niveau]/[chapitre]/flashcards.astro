@@ -1,0 +1,13 @@
+---
+import Chapitre from '../../../../layouts/Chapitre.astro';
+import Flashcards from '../../../../components/Flashcards.astro';
+import { cheminsChapitres } from '../../../../lib/routes';
+export async function getStaticPaths() {
+  return (await cheminsChapitres()).filter((c) => c.props.cartes.length >= 4);
+}
+const p = Astro.props;
+const base = `/${p.matiere.slug}/${p.niveau.slug}/${p.chapitre.slug}`;
+---
+<Chapitre {...p} onglet="flashcards">
+  <Flashcards cartes={p.cartes} cle={p.chapitre.id} refaire={p.qcm.length ? { href: `${base}/qcm/`, t: 'Faire le QCM' } : undefined} />
+</Chapitre>

@@ -3,6 +3,7 @@ import { getCollection, getEntry } from 'astro:content';
 import { PROGRAMME } from '../data/programme';
 import { NIVEAUX, niveauxDe } from '../data/site';
 import { videoDuChapitre } from './youtube';
+import { cartesDuChapitre } from './cartes';
 
 export const cleChapitre = (matiere: string, niveau: string, chapitre: string) => `${matiere}/${niveau}/${chapitre}`;
 
@@ -46,15 +47,19 @@ export async function menuMatiere(matiere: string) {
 }
 
 export async function complements(id: string) {
-  const [exercices, qcm, fiche] = await Promise.all([
+  const [exercices, qcm, fiche, main, cours] = await Promise.all([
     getEntry('exercices', id),
     getEntry('qcm', id),
     getEntry('fiches', id),
+    getEntry('cartes', id),
+    getEntry('chapitres', id),
   ]);
+  const questions = qcm?.data.questions ?? [];
   return {
     exercices: exercices?.data.exercices ?? [],
-    qcm: qcm?.data.questions ?? [],
+    qcm: questions,
     fiche,
+    cartes: cartesDuChapitre({ cours: cours?.body, fiche: fiche?.body, qcm: questions, main: main?.data.cartes }),
   };
 }
 
