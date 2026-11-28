@@ -1,0 +1,15 @@
+---
+// Une matière en petite pastille (accueil, dossiers). Lien si href, sinon « Bientôt » grisé.
+import { AFFICHES } from '../data/affiches';
+interface Props { slug: string; nom: string; href?: string; detail?: string }
+const { slug, nom, href, detail } = Astro.props;
+const x = AFFICHES[slug];
+const Tag = href ? 'a' : 'span';
+---
+<li data-matiere={slug}>
+  <Tag class:list={['dos-puce', { bientot: !href }]} href={href}>
+    <span class="gbar-mini" style={`--fond:${x?.fond ?? 'var(--ink)'}`} aria-hidden="true"><Fragment set:html={x?.forme ?? ''} /></span>
+    <span>{nom}</span>
+    {detail && <small>{detail}</small>}
+  </Tag>
+</li>
