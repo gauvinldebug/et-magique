@@ -1,0 +1,40 @@
+exercices:
+- titre: Le regard étranger
+  difficulte: 1
+  type: application
+  enonce: |
+    Zilia s'étonne que les Français dépensent des fortunes en bijoux tandis que des pauvres meurent de faim. Quel procédé et quel effet ?
+  indice: Qui juge, et comment ?
+  etapes:
+  - type: calcul
+    titre: Le procédé
+    texte: Le regard étranger rend étrange une habitude française.
+  - type: conc
+    titre: L'effet
+    texte: <mark>Le lecteur voit l'absurdité et l'injustice du luxe qu'il ne remarquait plus.</mark>
+- titre: Construire un argument
+  difficulte: 2
+  type: bac
+  enonce: |
+    Sujet : « Roman d'amour ou roman d'idées ? » Proposer un argument montrant que l'amour sert les idées.
+  indice: Que dit la fin ?
+  etapes:
+  - type: calcul
+    titre: L'idée
+    texte: Le dénouement amoureux devient une affirmation de liberté.
+  - type: conc
+    titre: Argument
+    texte: '<mark>En refusant d''épouser Déterville, Zilia montre qu''une femme peut choisir sa vie : l''intrigue amoureuse débouche sur une thèse.</mark>'
+- titre: Une fin heureuse classique
+  difficulte: 2
+  type: piege
+  enonce: |
+    « À la fin, Zilia épouse Déterville. » Corriger.
+  indice: Que choisit-elle ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Contresens sur le dénouement.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Elle refuse ce mariage et lui offre son amitié : elle choisit l''indépendance.</mark>'

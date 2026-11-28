@@ -26,6 +26,7 @@ export type Matiere = {
   accroche?: string; // grand titre de l'accueil de la matière : « Le français, expliqué simplement. »
   chapeau?: string; // phrase sous le titre de l'accueil
   exemples?: string; // exemples de recherche : « figures de style, conte… »
+  encart?: { titre: string; texte: string; lien: string; bouton: string }; // bandeau sous le sommaire de la matière
 };
 
 export const MATIERES: Matiere[] = [
@@ -51,11 +52,12 @@ export const MATIERES: Matiere[] = [
   },
   {
     slug: 'francais', nom: 'Français', nomLong: 'français', couleur: 'var(--francais)', active: true,
-    niveaux: ['6e', '5e', '4e', '3e', 'seconde', 'premiere'],
+    niveaux: ['6e', '5e', '4e', '3e', 'seconde', 'premiere', 'oeuvres-bac'],
     sousTitres: { '3e': 'brevet', premiere: 'bac de français' },
     accroche: 'Le français, expliqué simplement.',
     chapeau: 'Grammaire, lecture et méthodes du brevet et du bac, avec des exercices corrigés pour chaque chapitre.',
     exemples: 'figures de style, subjonctif, commentaire…',
+    encart: { titre: 'Bac 2027 : les œuvres au programme', texte: 'Rimbaud, Zola, Musset, Sarraute… Une page par œuvre : résumé, thèmes, passages clés, sujets de dissertation et oral.', lien: '/francais/oeuvres-bac/', bouton: 'Voir les œuvres' },
   },
   // Matières à venir : affichées « Bientôt » (pictogramme et couleur dans affiches.ts).
   { slug: 'histoire', nom: 'Histoire-géo', nomLong: 'histoire-géo', couleur: 'var(--histoire)', active: false, niveaux: ['6e', '5e', '4e', '3e', 'seconde', 'premiere', 'terminale'] },
@@ -113,6 +115,7 @@ export const NIVEAUX: Niveau[] = [
   { slug: 'premiere-tronc-commun', court: '1re TC', nom: 'Maths de 1re (tronc commun)', sousTitre: 'sans la spécialité', cycle: 'Options' },
   { slug: 'maths-complementaires', court: 'Compl.', nom: 'Maths complémentaires', sousTitre: 'option de terminale', cycle: 'Options' },
   { slug: 'maths-expertes', court: 'Expertes', nom: 'Maths expertes', sousTitre: 'option de terminale', cycle: 'Options' },
+  { slug: 'oeuvres-bac', court: 'Œuvres', nom: 'Œuvres du bac 2027', sousTitre: 'une page par œuvre', cycle: 'Options', examen: 'bac' },
   { slug: 'ens-scientifique-premiere', court: 'ES 1re', nom: 'Enseignement scientifique 1re', sousTitre: 'partie maths', cycle: 'Ens. scientifique' },
   { slug: 'ens-scientifique-terminale', court: 'ES Tle', nom: 'Enseignement scientifique Tle', sousTitre: 'partie maths', cycle: 'Ens. scientifique' },
 ];

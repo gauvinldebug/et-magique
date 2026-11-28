@@ -1,0 +1,40 @@
+exercices:
+- titre: Associer œuvre et objet d'étude
+  difficulte: 1
+  type: application
+  enonce: |
+    Classer : Le Menteur, Mes forêts, Pot-Bouille, Lettres d'une Péruvienne.
+  indice: Théâtre, poésie, roman, idées.
+  etapes:
+  - type: calcul
+    titre: Le tri
+    texte: 'Le Menteur : théâtre ; Mes forêts : poésie ; Pot-Bouille : roman ; Lettres d''une Péruvienne : littérature d''idées.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une œuvre par objet d''étude : chacune appartient à une seule des quatre catégories.</mark>'
+- titre: Préparer une fiche d'œuvre
+  difficulte: 2
+  type: methode
+  enonce: |
+    Que doit contenir une bonne fiche d'œuvre pour le bac ?
+  indice: Pense à l'écrit et à l'oral.
+  etapes:
+  - type: calcul
+    titre: Le contenu
+    texte: Résumé, contexte, thèmes, parcours, citations courtes, passages étudiés.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une fiche utile pour la dissertation (thèmes, exemples précis) et pour l'oral (place des extraits, raisons de son choix).</mark>
+- titre: Tout réviser
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève apprend les résumés des douze œuvres. Est-ce une bonne stratégie ?
+  indice: Combien en étudie ta classe ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Il disperse son effort.
+  - type: conc
+    titre: Correction
+    texte: <mark>Mieux vaut connaître à fond les quatre œuvres choisies par son professeur, avec leur parcours, en les ayant lues.</mark>

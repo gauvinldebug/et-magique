@@ -77,6 +77,12 @@ const niveauxDefi = niveauxDe(matiere.slug).filter((n) => publiesIci.some((c) =>
         </div>
       </div>
       <Sommaire matiere={matiere.slug} />
+      {matiere.encart && (
+      <div class="band">
+        <div><h2>{matiere.encart.titre}</h2><p>{matiere.encart.texte}</p></div>
+        <a class="btn" href={matiere.encart.lien}>{matiere.encart.bouton}</a>
+      </div>
+      )}
       {niveauxDefi.length > 0 && <DefiDuJour matiere={matiere.slug} niveaux={niveauxDefi} />}
       {matiere.youtube && (
       <section class="bloc" aria-labelledby="t-video">

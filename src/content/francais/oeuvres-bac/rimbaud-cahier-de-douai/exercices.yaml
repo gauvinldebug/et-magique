@@ -1,0 +1,40 @@
+exercices:
+- titre: Analyser une chute
+  difficulte: 1
+  type: application
+  enonce: |
+    Pourquoi la fin du « Dormeur du val » produit-elle un choc ?
+  indice: Comparer les vers précédents et le dernier.
+  etapes:
+  - type: calcul
+    titre: Le contraste
+    texte: Tout le poème décrit un paysage lumineux et un jeune homme paisible, comme endormi.
+  - type: conc
+    titre: L'effet
+    texte: '<mark>Le dernier vers révèle qu''il est mort : la beauté de la nature rend la violence de la guerre plus scandaleuse.</mark>'
+- titre: Construire un argument
+  difficulte: 2
+  type: bac
+  enonce: |
+    Sujet : « La poésie de Rimbaud est-elle seulement une révolte ? » Proposer un argument de deuxième partie.
+  indice: Tout n'est pas colère dans le cahier.
+  etapes:
+  - type: calcul
+    titre: L'idée
+    texte: Le cahier exprime aussi la joie de vivre et de créer.
+  - type: conc
+    titre: Argument
+    texte: '<mark>Dans « Ma Bohème », la fugue devient bonheur : le poète pauvre transforme la route en poème, ses lacets en lyre. La liberté se vit aussi comme une fête.</mark>'
+- titre: Le recueil publié
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Rimbaud publie le Cahier de Douai en 1870 pour devenir célèbre. » Corriger.
+  indice: À qui confie-t-il ses poèmes ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Le cahier n'est pas une publication.
+  - type: conc
+    titre: Correction
+    texte: <mark>Ce sont des poèmes recopiés et confiés à Paul Demeny à l'automne 1870 ; ils ne sont pas publiés par Rimbaud sous ce titre.</mark>

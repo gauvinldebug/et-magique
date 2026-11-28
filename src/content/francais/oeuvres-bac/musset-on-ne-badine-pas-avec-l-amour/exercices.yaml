@@ -1,0 +1,40 @@
+exercices:
+- titre: Le rôle des fantoches
+  difficulte: 1
+  type: application
+  enonce: |
+    À quoi servent Blazius, Bridaine et Dame Pluche ?
+  indice: Registre comique.
+  etapes:
+  - type: calcul
+    titre: Le rôle
+    texte: 'Ils sont ridicules : gourmands, vaniteux, ivrognes.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ils apportent le comique et font contraste avec le drame des jeunes gens, qui paraît d'autant plus grave.</mark>
+- titre: Construire un argument
+  difficulte: 2
+  type: bac
+  enonce: |
+    Sujet : « La parole sert-elle à aimer ou à blesser ? » Proposer un argument « blesser ».
+  indice: Que fait Perdican avec Rosette ?
+  etapes:
+  - type: calcul
+    titre: L'idée
+    texte: Il se sert de déclarations à Rosette pour atteindre Camille.
+  - type: conc
+    titre: Argument
+    texte: '<mark>Les mots deviennent des armes : Perdican courtise Rosette pour provoquer Camille, et ce jeu de paroles finit par tuer l''innocente.</mark>'
+- titre: Une comédie légère
+  difficulte: 2
+  type: piege
+  enonce: |
+    « C'est une comédie, puisqu'il y a des personnages ridicules. » Nuancer.
+  indice: Comment finit la pièce ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Oubli du dénouement.
+  - type: conc
+    titre: Correction
+    texte: '<mark>La pièce mêle comique et tragique : elle se termine par la mort de Rosette et la séparation des amants.</mark>'

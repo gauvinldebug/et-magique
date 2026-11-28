@@ -1,0 +1,40 @@
+exercices:
+- titre: Expliquer le titre
+  difficulte: 1
+  type: application
+  enonce: |
+    Que représentent « pluie et vent » dans le titre ?
+  indice: Ce qui frappe une vie.
+  etapes:
+  - type: calcul
+    titre: L'image
+    texte: Les épreuves, les malheurs qui s'abattent.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les intempéries de la vie ; le surnom Miracle dit que Télumée y a résisté.</mark>
+- titre: Construire un argument
+  difficulte: 2
+  type: bac
+  enonce: |
+    Sujet : « Le récit d'une vie ou celui d'une communauté ? » Proposer un argument « communauté ».
+  indice: Le rôle de Reine Sans Nom et du village.
+  etapes:
+  - type: calcul
+    titre: L'idée
+    texte: La voix de Télumée porte celle de sa lignée.
+  - type: conc
+    titre: Argument
+    texte: '<mark>Télumée raconte d''abord l''histoire de ses aïeules Lougandor : sa vie s''inscrit dans une chaîne de femmes et dans la mémoire du village.</mark>'
+- titre: Un roman de victime
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Télumée n'est qu'une victime de la misère. » Nuancer.
+  indice: Comment le village la voit-il à la fin ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Oublier la résistance.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Elle subit beaucoup, mais se tient debout et devient une figure respectée : le roman célèbre sa force.</mark>'

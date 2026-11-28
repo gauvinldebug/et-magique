@@ -1,0 +1,40 @@
+exercices:
+- titre: Lire un possessif
+  difficulte: 1
+  type: application
+  enonce: |
+    Que suggère le possessif dans le titre « Mes forêts » ?
+  indice: Les forêts appartiennent-elles vraiment à la poète ?
+  etapes:
+  - type: calcul
+    titre: Le sens
+    texte: 'Ce ne sont pas des propriétés : ce sont les forêts qu''elle porte en elle.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le titre annonce une forêt intérieure autant qu''extérieure : paysage et intimité se confondent.</mark>'
+- titre: Construire un argument
+  difficulte: 2
+  type: bac
+  enonce: |
+    Sujet : « La nature est-elle un miroir de la poète ? » Proposer un argument de nuance.
+  indice: La forêt existe-t-elle aussi pour elle-même ?
+  etapes:
+  - type: calcul
+    titre: L'idée
+    texte: La poète observe le vivant avec précision, sans tout ramener à elle.
+  - type: conc
+    titre: Argument
+    texte: '<mark>Dorion décrit écorces, racines, saisons avec une attention concrète : la forêt reste un être à part entière, que la poète écoute plus qu''elle ne s''y regarde.</mark>'
+- titre: Un recueil militant
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Mes forêts est un tract écologiste. » Nuancer.
+  indice: Où est l'intime ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Réduction à un message.
+  - type: conc
+    titre: Correction
+    texte: <mark>L'inquiétude écologique est présente, mais le recueil est d'abord une méditation sur le temps, la mémoire et le lien entre soi et le vivant.</mark>

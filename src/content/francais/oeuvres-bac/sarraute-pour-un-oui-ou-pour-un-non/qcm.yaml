@@ -1,0 +1,46 @@
+questions:
+- question: La pièce est d'abord…
+  choix:
+  - une pièce radiophonique
+  - un roman
+  - un film
+  - un poème
+  bonne: 0
+  explication: '1982.'
+  revoir: cours
+- question: Les personnages principaux s'appellent…
+  choix:
+  - H1 et H2
+  - Perdican et Camille
+  - Dorante et Cliton
+  - Vladimir et Estragon
+  bonne: 0
+  explication: Désignations neutres.
+  revoir: cours
+- question: Les tropismes sont…
+  choix:
+  - des mouvements intérieurs presque invisibles
+  - des figures de style
+  - des décors
+  - des personnages secondaires
+  bonne: 0
+  explication: Notion clé de Sarraute.
+  revoir: cours
+- question: La brouille naît…
+  choix:
+  - d'une intonation
+  - d'un vol
+  - d'une trahison amoureuse
+  - d'une dette
+  bonne: 0
+  explication: « C'est bien… ça ».
+  revoir: cours
+- question: Le parcours associé s'intitule…
+  choix:
+  - Théâtre et dispute
+  - Mensonge et comédie
+  - Les jeux du cœur et de la parole
+  - Anatomie des passions
+  bonne: 0
+  explication: La querelle sur scène.
+  revoir: cours

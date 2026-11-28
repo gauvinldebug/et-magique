@@ -1,0 +1,40 @@
+exercices:
+- titre: Le rôle du décor
+  difficulte: 1
+  type: application
+  enonce: |
+    Pourquoi le passage du Pont-Neuf est-il décrit comme sombre et humide ?
+  indice: Le décor reflète-t-il les personnages ?
+  etapes:
+  - type: calcul
+    titre: Le lien
+    texte: Lieu fermé, sans lumière, comme la vie étouffée de Thérèse.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le décor annonce l''enfermement et le drame : le milieu agit sur les personnages.</mark>'
+- titre: Construire un argument
+  difficulte: 2
+  type: bac
+  enonce: |
+    Sujet : « Thérèse et Laurent sont-ils responsables de leur destin ? » Proposer un argument « non ».
+  indice: Que dit la préface ?
+  etapes:
+  - type: calcul
+    titre: L'idée
+    texte: Zola les présente comme des tempéraments poussés par leur corps et leur milieu.
+  - type: conc
+    titre: Argument
+    texte: '<mark>Zola étudie « des tempéraments et non des caractères » : ses personnages obéissent à leurs nerfs et à leur sang plus qu''à une décision morale.</mark>'
+- titre: Un roman policier
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Thérèse Raquin est un roman policier : on cherche le coupable. » Corriger.
+  indice: Le lecteur sait-il qui a tué ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Mauvais genre.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Le lecteur connaît le crime dès le début : le roman étudie ses conséquences sur les corps et les esprits.</mark>'

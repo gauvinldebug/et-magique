@@ -1,0 +1,40 @@
+exercices:
+- titre: Expliquer le titre
+  difficulte: 1
+  type: application
+  enonce: |
+    Expliquer le titre « La Rage de l'expression ».
+  indice: Rage = colère, mais aussi passion.
+  etapes:
+  - type: calcul
+    titre: Les sens
+    texte: Colère contre les mots approximatifs, passion acharnée de bien dire.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le titre annonce une quête obstinée du mot juste, qui ne se satisfait d'aucune facilité.</mark>
+- titre: Construire un argument
+  difficulte: 2
+  type: bac
+  enonce: |
+    Sujet : « Le poème doit-il montrer son travail ? » Proposer un argument favorable avec Ponge.
+  indice: Que gagne le lecteur ?
+  etapes:
+  - type: calcul
+    titre: L'idée
+    texte: Voir le chantier rend le lecteur témoin et presque complice de la création.
+  - type: conc
+    titre: Argument
+    texte: '<mark>Dans « Le Carnet du bois de pins », les entrées datées et les reprises font sentir la difficulté de dire : le lecteur comprend que la justesse se conquiert.</mark>'
+- titre: Un livre raté
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Ponge n'a pas réussi à finir ses poèmes. » Corriger.
+  indice: Pourquoi publie-t-il ses notes ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Contresens sur le projet.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Ponge choisit de publier ses essais successifs : montrer la recherche fait partie de son art.</mark>'

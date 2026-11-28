@@ -1,0 +1,40 @@
+exercices:
+- titre: Expliquer un paradoxe
+  difficulte: 1
+  type: application
+  enonce: |
+    Pourquoi l'expression « servitude volontaire » est-elle paradoxale ?
+  indice: Un esclave choisit-il de l'être ?
+  etapes:
+  - type: calcul
+    titre: Le paradoxe
+    texte: Servitude = contrainte ; volontaire = choix.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle associe deux idées contraires pour montrer que les peuples participent eux-mêmes à leur soumission.</mark>
+- titre: Construire un argument
+  difficulte: 2
+  type: bac
+  enonce: |
+    Sujet : « La Boétie se contente-t-il de dénoncer ? » Proposer un argument de deuxième partie.
+  indice: Le texte propose-t-il une solution ?
+  etapes:
+  - type: calcul
+    titre: L'idée
+    texte: Il propose le refus d'obéir comme remède.
+  - type: conc
+    titre: Argument
+    texte: '<mark>La Boétie ne fait pas que constater : il montre que le pouvoir repose sur l''obéissance et en déduit qu''il suffit de la retirer pour être libre.</mark>'
+- titre: Le révolutionnaire armé
+  difficulte: 2
+  type: piege
+  enonce: |
+    « La Boétie appelle le peuple à tuer le tyran. » Corriger.
+  indice: Que suffit-il de faire ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Contresens sur le remède.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Il appelle à ne plus servir : sans soutien, le tyran tombe de lui-même.</mark>'
