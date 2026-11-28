@@ -1,0 +1,46 @@
+questions:
+- question: '« Il … parti à huit heures » :'
+  choix:
+  - est
+  - et
+  - ai
+  - es
+  bonne: 0
+  explication: Il était parti.
+  revoir: cours
+- question: '« … chats dorment dans leur panier » (les siens) :'
+  choix:
+  - ces
+  - ses
+  - c'est
+  - sait
+  bonne: 1
+  explication: Les siens.
+  revoir: cours
+- question: '« Ils … faim » :'
+  choix:
+  - ont
+  - 'on'
+  - sont
+  - son
+  bonne: 0
+  explication: Ils avaient faim.
+  revoir: cours
+- question: '« Elle … est levée tôt » :'
+  choix:
+  - c'
+  - s'
+  - ces
+  - ses
+  bonne: 1
+  explication: Elle s'est levée.
+  revoir: cours
+- question: '« Je … ai téléphoné » (à eux) :'
+  choix:
+  - leur
+  - leurs
+  - l'heure
+  - leurre
+  bonne: 0
+  explication: Devant un verbe.
+  revoir: cours

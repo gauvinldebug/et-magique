@@ -1,0 +1,46 @@
+questions:
+- question: Une contraction réduit le texte à environ…
+  choix:
+  - la moitié
+  - un quart
+  - un dixième
+  - trois quarts
+  bonne: 1
+  explication: Avec une marge de 10 %.
+  revoir: cours
+- question: Dans une contraction, on peut…
+  choix:
+  - donner son avis
+  - citer le texte
+  - reformuler les idées
+  - ajouter des exemples
+  bonne: 2
+  explication: Avec ses propres mots.
+  revoir: cours
+- question: Dans l'essai, on…
+  choix:
+  - défend un avis argumenté
+  - résume le texte
+  - recopie l'œuvre
+  - évite tout exemple
+  bonne: 0
+  explication: Avec des exemples précis.
+  revoir: cours
+- question: Si l'auteur écrit « je », la contraction…
+  choix:
+  - garde le « je »
+  - passe au « il »
+  - passe au « nous »
+  - évite les pronoms
+  bonne: 0
+  explication: Même énonciation.
+  revoir: cours
+- question: La contraction doit respecter…
+  choix:
+  - l'ordre logique du texte
+  - l'ordre alphabétique
+  - l'avis du lecteur
+  - les citations
+  bonne: 0
+  explication: L'enchaînement des idées.
+  revoir: cours

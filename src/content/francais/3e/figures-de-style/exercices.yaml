@@ -1,0 +1,40 @@
+exercices:
+- titre: Identifier
+  difficulte: 1
+  type: application
+  enonce: |
+    Nommer la figure : « Un soleil noir. » « Elle pleura des torrents de larmes. » « Il n'est pas bête. »
+  indice: Contraires collés, exagération, dire moins.
+  etapes:
+  - type: calcul
+    titre: Les deux premières
+    texte: '« Un soleil noir » : oxymore. « Des torrents de larmes » : hyperbole.'
+  - type: conc
+    titre: La dernière
+    texte: '<mark>« Il n''est pas bête » : litote (il est intelligent).</mark>'
+- titre: Interpréter
+  difficulte: 2
+  type: methode
+  enonce: |
+    « Je suis le ténébreux, le veuf, l'inconsolé » (Nerval). Nommer le procédé et son effet.
+  indice: Comment s'enchaînent les trois termes ?
+  etapes:
+  - type: calcul
+    titre: Procédé
+    texte: 'Énumération de trois termes de plus en plus forts : une gradation.'
+  - type: conc
+    titre: Effet
+    texte: <mark>Elle montre une douleur qui s'approfondit jusqu'à l'impossibilité d'être consolé.</mark>
+- titre: Nommer ne suffit pas
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève écrit seulement : « Il y a une anaphore. » Compléter avec « Paris outragé ! Paris brisé ! Paris martyrisé ! mais Paris libéré ! » (de Gaulle).
+  indice: Que produit la répétition de « Paris » ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Il ne dit rien de l'effet.
+  - type: conc
+    titre: Correction
+    texte: <mark>L'anaphore de « Paris » martèle le nom de la ville, accumule ses souffrances pour mieux faire éclater la joie de la libération au dernier terme.</mark>

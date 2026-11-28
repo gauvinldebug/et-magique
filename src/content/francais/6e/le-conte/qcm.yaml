@@ -1,0 +1,55 @@
+questions:
+- question: « Il était une fois » est…
+  choix:
+  - une formule d'ouverture
+  - une morale
+  - un élément perturbateur
+  - une péripétie
+  bonne: 0
+  explication: Elle place l'histoire hors du temps.
+  revoir: cours
+- question: Celui qui aide le héros est…
+  choix:
+  - l'opposant
+  - l'adjuvant
+  - le narrateur
+  - le lecteur
+  bonne: 1
+  explication: Le schéma actantiel.
+  revoir: cours
+- question: Qui a écrit Le Petit Chaperon rouge en français au XVIIe siècle ?
+  choix:
+  - Perrault
+  - Hugo
+  - Molière
+  - La Fontaine
+  bonne: 0
+  explication: Avec une morale à la fin.
+  revoir: cours
+- question: Dans un conte, la magie…
+  choix:
+  - fait peur et on doute
+  - est acceptée par tous
+  - n'existe pas
+  - est expliquée par la science
+  bonne: 1
+  explication: C'est le merveilleux.
+  revoir: cours
+- question: La conteuse des Mille et Une Nuits est…
+  choix:
+  - Cendrillon
+  - Shéhérazade
+  - Blanche-Neige
+  - Gretel
+  bonne: 1
+  explication: Elle raconte pour survivre.
+  revoir: cours
+- question: Les péripéties sont…
+  choix:
+  - les épreuves du héros
+  - la fin du conte
+  - le début
+  - la morale
+  bonne: 0
+  explication: Entre le problème et sa résolution.
+  revoir: cours

@@ -1,0 +1,53 @@
+exercices:
+- titre: Les dieux
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer chaque dieu à son domaine : Poséidon, Athéna, Hadès, Zeus.
+  indice: Le roi, la mer, la sagesse, les morts.
+  etapes:
+  - type: calcul
+    titre: Deux premiers
+    texte: 'Poséidon : la mer. Athéna : la sagesse.'
+  - type: conc
+    titre: Deux derniers
+    texte: '<mark>Hadès : le monde des morts. Zeus : le roi des dieux, la foudre.</mark>'
+- titre: Ulysse et le Cyclope
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi Ulysse dit-il au Cyclope qu'il s'appelle « Personne » ? Quelle qualité cela montre-t-il ?
+  indice: Que crie le Cyclope blessé à ses voisins ?
+  etapes:
+  - type: calcul
+    titre: La ruse
+    texte: 'Blessé, le Cyclope crie : « Personne me tue ! » Les autres Cyclopes croient que personne ne l''attaque et ne viennent pas l''aider.'
+  - type: conc
+    titre: La qualité
+    texte: '<mark>Ulysse montre sa ruse : il gagne par l''intelligence, pas par la force.</mark>'
+- titre: Un mensonge ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Les mythes, c'est des mensonges, puisque les dieux n'existent pas. » Que répondre ?
+  indice: À quoi servait un mythe ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Juger un mythe comme un article de science.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Le mythe ne cherche pas à tromper : il donnait aux Grecs une explication du monde et des valeurs, et il nous reste comme un héritage culturel.</mark>'
+- titre: Les expressions
+  difficulte: 2
+  type: application
+  enonce: |
+    Expliquer « ouvrir la boîte de Pandore » et « avoir un talon d'Achille ».
+  indice: Pense aux récits.
+  etapes:
+  - type: calcul
+    titre: Pandore
+    texte: Provoquer une série de malheurs qu'on ne peut plus arrêter, comme Pandore en ouvrant la jarre.
+  - type: conc
+    titre: Achille
+    texte: '<mark>Avoir un point faible : Achille était invincible sauf au talon.</mark>'

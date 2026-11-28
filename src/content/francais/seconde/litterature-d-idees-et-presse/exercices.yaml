@@ -1,0 +1,40 @@
+exercices:
+- titre: Thèse et arguments
+  difficulte: 1
+  type: application
+  enonce: |
+    « Il faut limiter les écrans avant 3 ans, car le jeune enfant a besoin d'interactions réelles pour apprendre à parler. » Repérer la thèse et l'argument.
+  indice: Ce qui est défendu, et pourquoi.
+  etapes:
+  - type: calcul
+    titre: Thèse
+    texte: Il faut limiter les écrans avant 3 ans.
+  - type: conc
+    titre: Argument
+    texte: <mark>Le jeune enfant a besoin d'interactions réelles pour apprendre à parler (introduit par « car »).</mark>
+- titre: Convaincre ou persuader ?
+  difficulte: 2
+  type: methode
+  enonce: |
+    « Regardez cet homme qu'on va tuer : il a une mère, il a des enfants ! » Quelle stratégie ?
+  indice: Raison ou émotion ?
+  etapes:
+  - type: calcul
+    titre: Les procédés
+    texte: Impératif, exclamations, évocation de la famille.
+  - type: conc
+    titre: Stratégie
+    texte: '<mark>Persuader : le texte cherche la pitié du lecteur.</mark>'
+- titre: L'exemple pris pour argument
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève résume un texte : « L'argument de Zola est le capitaine Dreyfus. » Corriger.
+  indice: Dreyfus est-il une raison ou un cas ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Dreyfus est l'exemple, pas l'argument.
+  - type: conc
+    titre: Correction
+    texte: <mark>L'argument est qu'un innocent a été condamné sur des preuves fausses et que la justice a été manipulée ; Dreyfus en est le cas concret.</mark>

@@ -1,0 +1,46 @@
+questions:
+- question: Le chapeau d'un article…
+  choix:
+  - résume l'essentiel
+  - est la dernière phrase
+  - donne l'avis du lecteur
+  - est une image
+  bonne: 0
+  explication: Il est sous le titre.
+  revoir: cours
+- question: Un éditorial donne…
+  choix:
+  - seulement des faits
+  - l'opinion du journal
+  - la météo
+  - une publicité
+  bonne: 1
+  explication: C'est un texte d'opinion.
+  revoir: cours
+- question: Pour vérifier une info, on commence par…
+  choix:
+  - chercher la source
+  - compter les likes
+  - la partager
+  - lire seulement le titre
+  bonne: 0
+  explication: Qui a publié en premier ?
+  revoir: cours
+- question: « Il fait 30 °C à Lyon » est…
+  choix:
+  - un fait
+  - une opinion
+  - une rumeur forcément
+  - un éditorial
+  bonne: 0
+  explication: Il se vérifie.
+  revoir: cours
+- question: Une infox est…
+  choix:
+  - une info de dernière minute
+  - une fausse information
+  - un reportage
+  - une brève
+  bonne: 1
+  explication: Faite pour tromper.
+  revoir: cours

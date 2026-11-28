@@ -1,0 +1,46 @@
+questions:
+- question: Une didascalie est…
+  choix:
+  - une indication de l'auteur sur le jeu ou le décor
+  - une longue réplique
+  - une scène d'exposition
+  - un aparté
+  bonne: 0
+  explication: Souvent en italique.
+  revoir: cours
+- question: La règle des trois unités porte sur…
+  choix:
+  - le temps, le lieu et l'action
+  - l'auteur, le public, l'acteur
+  - le début, le milieu, la fin
+  - le rire, les larmes, la peur
+  bonne: 0
+  explication: Théâtre classique.
+  revoir: cours
+- question: Un aparté est…
+  choix:
+  - un échange rapide
+  - une réplique que les autres personnages n'entendent pas
+  - un décor
+  - le dénouement
+  bonne: 1
+  explication: Dit pour le public.
+  revoir: cours
+- question: Le théâtre de l'absurde est associé à…
+  choix:
+  - Ionesco et Beckett
+  - Molière et Racine
+  - Hugo et Musset
+  - Marivaux et Beaumarchais
+  bonne: 0
+  explication: XXe siècle.
+  revoir: cours
+- question: La double énonciation signifie que…
+  choix:
+  - le personnage parle à un autre et l'auteur au public en même temps
+  - deux acteurs parlent en même temps
+  - la pièce a deux fins
+  - on joue en deux langues
+  bonne: 0
+  explication: Deux destinataires.
+  revoir: cours

@@ -1,0 +1,40 @@
+exercices:
+- titre: Analyser une consigne
+  difficulte: 1
+  type: brevet
+  enonce: |
+    « Vous êtes le personnage du texte. Dix ans plus tard, vous racontez à un ami ce jour qui a changé votre vie. Votre récit mêlera souvenirs et sentiments. » Relever les contraintes.
+  indice: Personne, temps, destinataire, contenu.
+  etapes:
+  - type: calcul
+    titre: Forme
+    texte: 1re personne (vous êtes le personnage), récit au passé, adressé à un ami (on peut l'interpeller).
+  - type: conc
+    titre: Contenu
+    texte: <mark>Raconter un jour précis, dix ans après, en mêlant souvenirs (événements) et sentiments (émotions passées et présentes).</mark>
+- titre: Un paragraphe argumenté
+  difficulte: 2
+  type: brevet
+  enonce: |
+    « La lecture est-elle encore utile aujourd'hui ? » Rédiger un paragraphe avec un argument et un exemple.
+  indice: Annoncer l'idée, l'expliquer, l'illustrer.
+  etapes:
+  - type: calcul
+    titre: Argument
+    texte: La lecture développe l'imagination et la capacité à se mettre à la place des autres.
+  - type: conc
+    titre: Paragraphe
+    texte: <mark>« Tout d'abord, lire permet de vivre d'autres vies. En suivant le parcours d'un personnage, on ressent ses peurs et ses espoirs. Par exemple, dans Le Journal d'Anne Frank, le lecteur comprend de l'intérieur ce que signifiait se cacher pendant la guerre. »</mark>
+- titre: Le hors-sujet
+  difficulte: 2
+  type: piege
+  enonce: |
+    La consigne demande un récit à la 3e personne au passé. Un élève écrit une très belle lettre au présent. Que risque-t-il ?
+  indice: Qu'évalue d'abord le correcteur ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Il ne respecte ni la forme ni la personne.
+  - type: conc
+    titre: Conséquence
+    texte: '<mark>Son texte est hors sujet : même bien écrit, il perd une grande partie des points.</mark>'

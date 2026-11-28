@@ -1,0 +1,55 @@
+questions:
+- question: Qui vole le feu aux dieux ?
+  choix:
+  - Prométhée
+  - Ulysse
+  - Hercule
+  - Zeus
+  bonne: 0
+  explication: Il est puni par Zeus.
+  revoir: cours
+- question: Le dieu de la mer est…
+  choix:
+  - Zeus
+  - Poséidon
+  - Apollon
+  - Hadès
+  bonne: 1
+  explication: Avec son trident.
+  revoir: cours
+- question: L'Odyssée raconte…
+  choix:
+  - la création du monde
+  - le retour d'Ulysse à Ithaque
+  - les travaux d'Hercule
+  - la vie de Zeus
+  bonne: 1
+  explication: Dix ans de voyage.
+  revoir: cours
+- question: Un mythe sert à…
+  choix:
+  - expliquer le monde
+  - faire peur seulement
+  - vendre un livre
+  - donner une recette
+  bonne: 0
+  explication: Origine du feu, des saisons…
+  revoir: cours
+- question: Hercule est surtout connu pour…
+  choix:
+  - sa ruse
+  - sa force et ses douze travaux
+  - sa musique
+  - sa sagesse
+  bonne: 1
+  explication: Ulysse est le rusé.
+  revoir: cours
+- question: L'auteur de l'Odyssée est…
+  choix:
+  - Perrault
+  - Homère
+  - Grimm
+  - Molière
+  bonne: 1
+  explication: Un poète grec.
+  revoir: cours

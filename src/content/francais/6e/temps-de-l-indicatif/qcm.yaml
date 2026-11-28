@@ -1,0 +1,55 @@
+questions:
+- question: « Nous finissons » est au…
+  choix:
+  - présent
+  - futur
+  - imparfait
+  - passé composé
+  bonne: 0
+  explication: 2e groupe au présent.
+  revoir: cours
+- question: L'imparfait de « chanter » à la 1re personne du pluriel est…
+  choix:
+  - nous chantons
+  - nous chantions
+  - nous chanterons
+  - nous avons chanté
+  bonne: 1
+  explication: Terminaison -ions.
+  revoir: cours
+- question: « Aller » appartient au…
+  choix:
+  - 1er groupe
+  - 2e groupe
+  - 3e groupe
+  - aucun
+  bonne: 2
+  explication: C'est l'exception des verbes en -er.
+  revoir: cours
+- question: Le futur de « faire » à la 1re personne est…
+  choix:
+  - je fairai
+  - je ferai
+  - je faisai
+  - je fais
+  bonne: 1
+  explication: Radical irrégulier.
+  revoir: cours
+- question: Le passé composé se forme avec…
+  choix:
+  - un auxiliaire et un participe passé
+  - un seul mot
+  - l'infinitif
+  - le futur
+  bonne: 0
+  explication: Être ou avoir au présent.
+  revoir: cours
+- question: Pour une description dans un récit au passé, on utilise…
+  choix:
+  - l'imparfait
+  - le futur
+  - le passé composé uniquement
+  - l'infinitif
+  bonne: 0
+  explication: Il dure, comme un film.
+  revoir: cours

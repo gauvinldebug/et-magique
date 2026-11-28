@@ -1,0 +1,53 @@
+exercices:
+- titre: Le rythme
+  difficulte: 1
+  type: application
+  enonce: |
+    Identifier : « Les mois passèrent sans qu'aucun navire n'apparaisse. »
+  indice: Beaucoup de temps en une phrase.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: Plusieurs mois sont racontés en une seule phrase.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est un sommaire.</mark>
+- titre: Le narrateur
+  difficulte: 2
+  type: methode
+  enonce: |
+    « Je pris mon fusil et m'avançai vers la grotte. » Qui raconte ? Quel effet ?
+  indice: Quelle personne ?
+  etapes:
+  - type: calcul
+    titre: La personne
+    texte: '1re personne : le narrateur est le personnage.'
+  - type: conc
+    titre: L'effet
+    texte: <mark>Le lecteur vit l'aventure de l'intérieur, avec les peurs du héros, sans savoir plus que lui.</mark>
+- titre: Auteur et narrateur
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Dans Robinson Crusoé, Defoe raconte qu'il a vécu 28 ans sur une île. » Corriger.
+  indice: Qui dit « je » ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Il confond l'auteur et le narrateur.
+  - type: conc
+    titre: Correction
+    texte: <mark>C'est Robinson, le personnage-narrateur, qui raconte. Defoe a inventé cette histoire.</mark>
+- titre: Écrire le suspense
+  difficulte: 3
+  type: methode
+  enonce: |
+    Écrire 5 lignes qui créent du suspense avant l'apparition d'un danger dans une jungle.
+  indice: Ralentir, multiplier les signes inquiétants.
+  etapes:
+  - type: calcul
+    titre: Exemple
+    texte: « Le silence tomba d'un coup. Plus un oiseau. Une branche craqua derrière nous. Je retins mon souffle. Quelque chose respirait, tout près. »
+  - type: conc
+    titre: Les procédés
+    texte: <mark>Phrases courtes, sensations (silence, craquement, souffle), danger qui n'est pas encore nommé.</mark>

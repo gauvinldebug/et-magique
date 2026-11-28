@@ -1,0 +1,40 @@
+exercices:
+- titre: Comparaison ou métaphore ?
+  difficulte: 1
+  type: application
+  enonce: |
+    « Ton sourire est un soleil. » « Ton sourire brille comme un soleil. » Nommer chaque image.
+  indice: Y a-t-il un outil ?
+  etapes:
+  - type: calcul
+    titre: Première
+    texte: 'Pas d''outil : métaphore.'
+  - type: conc
+    titre: Seconde
+    texte: '<mark>Outil « comme » : comparaison.</mark>'
+- titre: Le sonnet
+  difficulte: 2
+  type: methode
+  enonce: |
+    Un poème a 14 vers : 4, 4, 3, 3. Comment s'appelle-t-il et comment nomme-t-on ses strophes ?
+  indice: Strophes de 4 et de 3 vers.
+  etapes:
+  - type: calcul
+    titre: Forme
+    texte: C'est un sonnet.
+  - type: conc
+    titre: Strophes
+    texte: <mark>Deux quatrains puis deux tercets.</mark>
+- titre: Le poète malheureux
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Dans ce poème, l'auteur dit qu'il est triste, donc il était malheureux quand il l'a écrit. » Nuancer.
+  indice: Qui parle dans un poème ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre l'auteur et le je poétique.
+  - type: conc
+    titre: Correction
+    texte: '<mark>C''est un je poétique : le poème exprime une tristesse que le lecteur peut partager, sans qu''on sache si l''auteur vivait exactement cela.</mark>'

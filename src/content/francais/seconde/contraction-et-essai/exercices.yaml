@@ -1,0 +1,40 @@
+exercices:
+- titre: Calculer la longueur
+  difficulte: 1
+  type: application
+  enonce: |
+    Un texte fait 840 mots. Quelle longueur viser pour la contraction ?
+  indice: Un quart, avec 10 % de marge.
+  etapes:
+  - type: calcul
+    titre: Quart
+    texte: $840 \div 4 = 210$ mots.
+  - type: conc
+    titre: Marge
+    texte: <mark>Entre 189 et 231 mots environ.</mark>
+- titre: Reformuler
+  difficulte: 2
+  type: methode
+  enonce: |
+    Contracter : « Nombreux sont ceux qui pensent que les jeux vidéo isolent les jeunes. Pourtant, beaucoup de jeux se jouent à plusieurs, en ligne ou dans la même pièce, et créent des amitiés durables. »
+  indice: Garder l'idée adverse et la réfutation.
+  etapes:
+  - type: calcul
+    titre: Idées
+    texte: 'Idée reçue : les jeux isolent. Réfutation : ils se jouent souvent à plusieurs et créent des liens.'
+  - type: conc
+    titre: Contraction
+    texte: <mark>« Contrairement à une idée répandue, les jeux vidéo, souvent collectifs, rapprochent les joueurs. »</mark>
+- titre: L'auteur pense
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève commence sa contraction par « Dans ce texte, l'auteur explique que… ». Pourquoi est-ce une erreur ?
+  indice: Qui parle dans une contraction ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: La contraction ne parle pas du texte, elle le réécrit en plus court.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il faut reprendre directement les idées, à la place de l'auteur, avec la même énonciation.</mark>

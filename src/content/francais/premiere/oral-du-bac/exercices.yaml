@@ -1,0 +1,40 @@
+exercices:
+- titre: Formuler un projet de lecture
+  difficulte: 1
+  type: application
+  enonce: |
+    Texte : une scène où deux personnages se disputent sans jamais dire ce qui les blesse vraiment. Proposer un projet de lecture.
+  indice: Une question sur le comment.
+  etapes:
+  - type: calcul
+    titre: L'enjeu
+    texte: Le non-dit au cœur du dialogue.
+  - type: conc
+    titre: Proposition
+    texte: <mark>« Comment cette dispute révèle-t-elle ce que les personnages n'arrivent pas à se dire ? »</mark>
+- titre: Découper en mouvements
+  difficulte: 2
+  type: methode
+  enonce: |
+    Un poème de trois strophes : la première décrit un paysage calme, la deuxième l'arrivée d'un orage, la troisième la peur du poète. Proposer les mouvements.
+  indice: Où le texte change-t-il ?
+  etapes:
+  - type: calcul
+    titre: Les ruptures
+    texte: Calme, bouleversement, émotion intime.
+  - type: conc
+    titre: Mouvements
+    texte: <mark>1. Un paysage paisible ; 2. La menace qui surgit ; 3. Le paysage devient le reflet de l'angoisse du poète.</mark>
+- titre: L'entretien trop court
+  difficulte: 2
+  type: piege
+  enonce: |
+    À la question « Pourquoi avoir choisi cette œuvre ? », un candidat répond : « Parce qu'elle était au programme. » Que faire ?
+  indice: L'examinateur veut un lecteur.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Réponse sans contenu personnel.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Donner une vraie raison et un passage précis : « J''ai été frappé par la scène finale, où… »</mark>'

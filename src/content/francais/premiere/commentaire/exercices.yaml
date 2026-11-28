@@ -1,0 +1,40 @@
+exercices:
+- titre: Repérer la paraphrase
+  difficulte: 1
+  type: application
+  enonce: |
+    « Le poète dit qu'il est triste et qu'il pleut. » Paraphrase ou analyse ?
+  indice: Y a-t-il un procédé et un effet ?
+  etapes:
+  - type: calcul
+    titre: Le constat
+    texte: La phrase redit le contenu, sans procédé ni effet.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Paraphrase. Analyse possible : « Le parallèle entre la pluie et les larmes fait du paysage le miroir de l''âme du poète. »</mark>'
+- titre: Construire un paragraphe
+  difficulte: 2
+  type: methode
+  enonce: |
+    Idée : la ville est hostile. Citation : « les rues froides aux yeux de pierre ». Rédiger l'analyse.
+  indice: Quel procédé dans « yeux de pierre » ?
+  etapes:
+  - type: calcul
+    titre: Le procédé
+    texte: Personnification (la rue a des yeux) et adjectif « froides ».
+  - type: conc
+    titre: Paragraphe
+    texte: '<mark>La ville est présentée comme hostile : dans « les rues froides aux yeux de pierre », la personnification donne aux rues un regard dur et indifférent, qui accentue la solitude du promeneur.</mark>'
+- titre: La fausse problématique
+  difficulte: 2
+  type: piege
+  enonce: |
+    « De quoi parle ce texte ? » Un élève en fait sa problématique. Corriger.
+  indice: Une problématique porte sur le comment.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: La question appelle un simple résumé.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Par exemple : « Comment ce texte fait-il partager au lecteur l''angoisse du narrateur ? »</mark>'

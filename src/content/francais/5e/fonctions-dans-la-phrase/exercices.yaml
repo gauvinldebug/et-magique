@@ -1,0 +1,40 @@
+exercices:
+- titre: Les fonctions
+  difficulte: 1
+  type: application
+  enonce: |
+    Donner la fonction des mots en gras : « **Mon oncle** répare **la voiture** **dans le garage**. »
+  indice: Qui ? quoi ? où ?
+  etapes:
+  - type: calcul
+    titre: Les deux premiers
+    texte: 'Mon oncle : sujet. la voiture : COD.'
+  - type: conc
+    titre: Le dernier
+    texte: '<mark>dans le garage : complément circonstanciel de lieu.</mark>'
+- titre: COD ou COI ?
+  difficulte: 2
+  type: methode
+  enonce: |
+    « Nous pensons à nos vacances. » « Nous préparons nos vacances. » Donner la fonction de « nos vacances » dans chaque phrase.
+  indice: Y a-t-il une préposition ?
+  etapes:
+  - type: calcul
+    titre: Première
+    texte: '« penser à » : préposition, donc COI.'
+  - type: conc
+    titre: Seconde
+    texte: '<mark>« préparer quoi ? » sans préposition : COD.</mark>'
+- titre: Le verbe être
+  difficulte: 2
+  type: piege
+  enonce: |
+    Dans « Ce gâteau semble délicieux », un élève dit que « délicieux » est COD. Corriger.
+  indice: « Sembler » est-il un verbe d'action ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Sembler est un verbe d'état.
+  - type: conc
+    titre: Correction
+    texte: <mark>« Délicieux » est attribut du sujet « ce gâteau ».</mark>

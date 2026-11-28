@@ -1,0 +1,46 @@
+questions:
+- question: Dans « Il mange une pomme », « une pomme » est…
+  choix:
+  - COD
+  - COI
+  - attribut
+  - sujet
+  bonne: 0
+  explication: Il mange quoi ?
+  revoir: cours
+- question: Dans « Elle parle à sa mère », « à sa mère » est…
+  choix:
+  - COD
+  - COI
+  - attribut
+  - CC de lieu
+  bonne: 1
+  explication: Préposition « à ».
+  revoir: cours
+- question: Lequel est un verbe d'état ?
+  choix:
+  - courir
+  - devenir
+  - manger
+  - penser
+  bonne: 1
+  explication: Être, sembler, devenir, rester…
+  revoir: cours
+- question: Un complément circonstanciel peut souvent être…
+  choix:
+  - supprimé et déplacé
+  - seulement après le verbe
+  - accordé avec le sujet
+  - remplacé par « le »
+  bonne: 0
+  explication: Il indique les circonstances.
+  revoir: cours
+- question: Dans « Mes amis sont fatigués », « fatigués » est…
+  choix:
+  - COD
+  - attribut du sujet
+  - COI
+  - CC
+  bonne: 1
+  explication: Après le verbe d'état « être ».
+  revoir: cours

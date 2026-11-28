@@ -1,0 +1,40 @@
+exercices:
+- titre: La chute
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi le dernier vers du Dormeur du val est-il si fort ?
+  indice: Que croit le lecteur pendant tout le poème ?
+  etapes:
+  - type: calcul
+    titre: Le contraste
+    texte: 'Pendant 13 vers, tout évoque le calme : la nature, le sommeil, la lumière.'
+  - type: conc
+    titre: L'effet
+    texte: '<mark>Les « deux trous rouges » révèlent la mort : le choc dénonce la guerre qui tue la jeunesse au milieu de la beauté du monde.</mark>'
+- titre: L'anaphore
+  difficulte: 1
+  type: application
+  enonce: |
+    Dans Liberté d'Éluard, chaque strophe commence par « Sur ». Quel est l'effet ?
+  indice: Que fait une répétition ?
+  etapes:
+  - type: calcul
+    titre: Le procédé
+    texte: C'est une anaphore.
+  - type: conc
+    titre: L'effet
+    texte: <mark>Elle martèle le désir d'écrire le mot liberté partout, et rend le poème facile à retenir et à transmettre.</mark>
+- titre: Triste ou engagé ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Ce poème est triste, donc il est engagé. » Corriger.
+  indice: Qu'est-ce qui fait l'engagement ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: La tristesse ne suffit pas.
+  - type: conc
+    titre: Correction
+    texte: <mark>Un poème est engagé s'il défend une cause ou dénonce une injustice, et cherche à faire réagir le lecteur.</mark>

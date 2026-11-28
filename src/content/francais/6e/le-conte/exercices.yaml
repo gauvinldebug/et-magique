@@ -1,0 +1,53 @@
+exercices:
+- titre: Le schéma narratif
+  difficulte: 1
+  type: application
+  enonce: |
+    Dans Le Petit Poucet, retrouver la situation initiale et l'élément perturbateur.
+  indice: Que se passe-t-il au tout début ? Qu'est-ce qui change ?
+  etapes:
+  - type: calcul
+    titre: Situation initiale
+    texte: Une famille pauvre de bûcherons avec sept enfants.
+  - type: conc
+    titre: Élément perturbateur
+    texte: <mark>La famine pousse les parents à abandonner leurs enfants dans la forêt.</mark>
+- titre: Les rôles
+  difficulte: 2
+  type: methode
+  enonce: |
+    Dans Cendrillon, donner le héros, son but, un adjuvant et un opposant.
+  indice: Qui aide ? Qui empêche ?
+  etapes:
+  - type: calcul
+    titre: Héros et but
+    texte: Cendrillon veut aller au bal et échapper à sa condition.
+  - type: conc
+    titre: Les rôles
+    texte: '<mark>Adjuvant : la marraine fée. Opposants : la belle-mère et ses filles.</mark>'
+- titre: Merveilleux ou fantastique ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève dit que Le Chat botté est un récit fantastique parce qu'un chat parle. Corriger.
+  indice: Les personnages sont-ils surpris ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Le fantastique suppose une hésitation, un malaise.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Personne ne s''étonne qu''un chat parle : c''est du merveilleux, typique du conte.</mark>'
+- titre: Écrire un début
+  difficulte: 3
+  type: methode
+  enonce: |
+    Écrire la situation initiale et l'élément perturbateur d'un conte (5 à 6 lignes), avec une formule d'ouverture.
+  indice: Un lieu, un personnage, puis un problème.
+  etapes:
+  - type: calcul
+    titre: Ouverture
+    texte: « Il était une fois, au bord d'un lac gelé, une meunière qui vivait seule avec sa chèvre. »
+  - type: conc
+    titre: Perturbation
+    texte: <mark>« Un matin, la chèvre disparut, et sur la neige on ne voyait que les traces d'un renard immense. » On a un lieu, une héroïne, et un problème à résoudre.</mark>

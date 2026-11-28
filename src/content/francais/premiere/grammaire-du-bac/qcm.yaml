@@ -1,0 +1,46 @@
+questions:
+- question: « Personne n'est venu » contient une négation…
+  choix:
+  - totale
+  - partielle
+  - restrictive
+  - lexicale
+  bonne: 1
+  explication: Elle porte sur les personnes.
+  revoir: cours
+- question: « Je me demande où il est » contient une interrogation…
+  choix:
+  - indirecte
+  - directe totale
+  - directe partielle
+  - restrictive
+  bonne: 0
+  explication: Dans une subordonnée.
+  revoir: cours
+- question: Dans « la ville où je suis né », la subordonnée est…
+  choix:
+  - relative
+  - complétive
+  - circonstancielle de lieu
+  - interrogative
+  bonne: 0
+  explication: Antécédent « la ville ».
+  revoir: cours
+- question: '« Bien qu''il pleuve, je sors » : la subordonnée exprime…'
+  choix:
+  - la cause
+  - le but
+  - la concession
+  - la condition
+  bonne: 2
+  explication: Bien que.
+  revoir: cours
+- question: « Il ne boit que de l'eau » est…
+  choix:
+  - une négation totale
+  - une négation partielle
+  - une tournure restrictive
+  - une interrogation
+  bonne: 2
+  explication: Seulement de l'eau.
+  revoir: cours

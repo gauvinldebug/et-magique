@@ -1,0 +1,40 @@
+exercices:
+- titre: Repérer l'ironie
+  difficulte: 1
+  type: application
+  enonce: |
+    Voltaire décrit une bataille : « Rien n'était si beau, si leste, si brillant, si bien ordonné que les deux armées. » Quelques lignes plus loin, des milliers de morts. Que pense vraiment l'auteur ?
+  indice: Compare le ton et les faits.
+  etapes:
+  - type: calcul
+    titre: Le décalage
+    texte: Vocabulaire élogieux pour décrire un massacre.
+  - type: conc
+    titre: Le sens
+    texte: '<mark>C''est de l''ironie : Voltaire dénonce l''absurdité et l''horreur de la guerre.</mark>'
+- titre: Identifier l'apologue
+  difficulte: 2
+  type: methode
+  enonce: |
+    Montesquieu fait écrire deux Persans qui découvrent Paris et s'étonnent du pouvoir du roi et du pape. Pourquoi ce choix ?
+  indice: Qu'apporte un regard étranger ?
+  etapes:
+  - type: calcul
+    titre: Le procédé
+    texte: Le regard naïf rend étrange ce qui paraît normal aux Français.
+  - type: conc
+    titre: L'intérêt
+    texte: <mark>Critiquer la société française sans l'attaquer de front, et échapper en partie à la censure.</mark>
+- titre: Confondre auteur et personnage
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève écrit : « Voltaire pense que tout est au mieux dans le meilleur des mondes. » Corriger.
+  indice: Qui dit cette phrase dans Candide ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: C'est Pangloss qui la répète, et le conte la ridiculise.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Voltaire se moque de cet optimisme : les malheurs du conte le démentent sans cesse.</mark>'

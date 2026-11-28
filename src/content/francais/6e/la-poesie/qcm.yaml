@@ -1,0 +1,55 @@
+questions:
+- question: Un vers de 12 syllabes est…
+  choix:
+  - un octosyllabe
+  - un alexandrin
+  - un décasyllabe
+  - une strophe
+  bonne: 1
+  explication: '8 : octosyllabe ; 10 : décasyllabe.'
+  revoir: cours
+- question: Le schéma ABBA correspond aux rimes…
+  choix:
+  - plates
+  - croisées
+  - embrassées
+  - libres
+  bonne: 2
+  explication: B est entouré par A.
+  revoir: cours
+- question: « Ses yeux brillent comme des étoiles » contient…
+  choix:
+  - une comparaison
+  - une personnification
+  - une allitération
+  - un calligramme
+  bonne: 0
+  explication: L'outil est « comme ».
+  revoir: cours
+- question: Un calligramme est…
+  choix:
+  - un poème sans rime
+  - un poème qui forme un dessin
+  - une strophe
+  - un conte
+  bonne: 1
+  explication: Apollinaire en a écrit.
+  revoir: cours
+- question: Une strophe est…
+  choix:
+  - une ligne
+  - un groupe de vers
+  - une rime
+  - une syllabe
+  bonne: 1
+  explication: Séparée par un blanc.
+  revoir: cours
+- question: La répétition d'un même son de consonne s'appelle…
+  choix:
+  - une allitération
+  - une assonance
+  - une rime
+  - une comparaison
+  bonne: 0
+  explication: 'Assonance : les voyelles.'
+  revoir: cours

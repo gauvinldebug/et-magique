@@ -1,0 +1,55 @@
+questions:
+- question: Dans « un ciel bleu », bleu est…
+  choix:
+  - un nom
+  - un adjectif
+  - un verbe
+  - un adverbe
+  bonne: 1
+  explication: Il précise le nom ciel.
+  revoir: cours
+- question: Lequel est invariable ?
+  choix:
+  - chanter
+  - grand
+  - demain
+  - elle
+  bonne: 2
+  explication: C'est un adverbe.
+  revoir: cours
+- question: « Elle » dans « Elle chante » est…
+  choix:
+  - un pronom
+  - un nom
+  - un déterminant
+  - un adjectif
+  bonne: 0
+  explication: Il remplace un nom.
+  revoir: cours
+- question: Quelle est une conjonction de coordination ?
+  choix:
+  - avec
+  - donc
+  - très
+  - leur
+  bonne: 1
+  explication: Mais, ou, et, donc, or, ni, car.
+  revoir: cours
+- question: Le mot « sur » est…
+  choix:
+  - un adverbe
+  - une préposition
+  - un adjectif
+  - un nom
+  bonne: 1
+  explication: Il introduit un complément.
+  revoir: cours
+- question: Le verbe se reconnaît parce qu'il…
+  choix:
+  - se termine en -ment
+  - se conjugue
+  - est toujours au début
+  - a un déterminant
+  bonne: 1
+  explication: Je dors, tu dors.
+  revoir: cours

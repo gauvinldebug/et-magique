@@ -1,0 +1,46 @@
+questions:
+- question: La préparation de l'oral dure…
+  choix:
+  - 10 minutes
+  - 30 minutes
+  - 1 heure
+  - 2 heures
+  bonne: 1
+  explication: Puis 20 minutes de passage.
+  revoir: cours
+- question: L'explication linéaire…
+  choix:
+  - suit le texte dans l'ordre en l'analysant
+  - résume le texte
+  - suit un plan par thèmes
+  - se fait sans citation
+  bonne: 0
+  explication: Mouvement par mouvement.
+  revoir: cours
+- question: La première partie est notée sur…
+  choix:
+  - 8 points
+  - 12 points
+  - 20 points
+  - 5 points
+  bonne: 1
+  explication: Explication et grammaire.
+  revoir: cours
+- question: La deuxième partie porte sur…
+  choix:
+  - l'œuvre choisie par le candidat et un entretien
+  - un texte inconnu
+  - une dissertation orale
+  - la grammaire seulement
+  bonne: 0
+  explication: 8 points.
+  revoir: cours
+- question: Le projet de lecture est…
+  choix:
+  - la question qui guide l'explication
+  - le résumé du texte
+  - la biographie de l'auteur
+  - la liste des procédés
+  bonne: 0
+  explication: Annoncé en introduction.
+  revoir: cours

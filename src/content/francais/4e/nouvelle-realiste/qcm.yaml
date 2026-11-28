@@ -1,0 +1,46 @@
+questions:
+- question: Une chute est…
+  choix:
+  - une fin inattendue
+  - le début de la nouvelle
+  - une description
+  - un personnage
+  bonne: 0
+  explication: Elle éclaire toute l'histoire.
+  revoir: cours
+- question: Le réalisme est un mouvement du…
+  choix:
+  - XVIIe siècle
+  - XIXe siècle
+  - Moyen Âge
+  - XXIe siècle
+  bonne: 1
+  explication: Balzac, Flaubert, Maupassant.
+  revoir: cours
+- question: Qui a écrit La Parure ?
+  choix:
+  - Maupassant
+  - Molière
+  - Perrault
+  - Hugo
+  bonne: 0
+  explication: En 1884.
+  revoir: cours
+- question: Un « effet de réel » est créé par…
+  choix:
+  - des détails concrets
+  - de la magie
+  - des vers
+  - des dialogues seulement
+  bonne: 0
+  explication: Le lecteur y croit.
+  revoir: cours
+- question: Les personnages réalistes sont souvent…
+  choix:
+  - des dieux
+  - des gens ordinaires
+  - des chevaliers
+  - des animaux qui parlent
+  bonne: 1
+  explication: Employés, paysans, bourgeois.
+  revoir: cours

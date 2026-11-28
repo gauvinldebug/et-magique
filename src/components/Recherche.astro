@@ -1,9 +1,10 @@
 ---
 // Barre de recherche rapide : suggestions pendant la frappe, recherches récentes avant de taper,
 // Entrée = va directement au premier chapitre trouvé.
+import { matiere as getMatiere } from '../data/site';
 interface Props { placeholder?: string; id: string; autofocus?: boolean; compact?: boolean; matiere?: string }
 const { id, autofocus = false, compact = false, matiere = 'maths' } = Astro.props;
-const placeholder = Astro.props.placeholder ?? (matiere === 'physique' ? 'Cherche un chapitre : ondes, pH, forces…' : matiere === 'svt' ? 'Cherche un chapitre : méiose, immunité, climat…' : matiere === 'nsi' ? 'Cherche un chapitre : récursivité, SQL, graphes…' : matiere === 'technologie' ? 'Cherche un chapitre : énergie, capteurs, réseau…' : 'Cherche un chapitre : récurrence, fractions…');
+const placeholder = Astro.props.placeholder ?? (matiere === 'physique' ? 'Cherche un chapitre : ondes, pH, forces…' : matiere === 'svt' ? 'Cherche un chapitre : méiose, immunité, climat…' : matiere === 'nsi' ? 'Cherche un chapitre : récursivité, SQL, graphes…' : matiere === 'technologie' ? 'Cherche un chapitre : énergie, capteurs, réseau…' : getMatiere(matiere)?.exemples ? `Cherche un chapitre : ${getMatiere(matiere)!.exemples}` : 'Cherche un chapitre : récurrence, fractions…');
 ---
 <div class:list={['rq', { compact }]} data-rq data-matiere={matiere === 'toutes' ? '' : matiere}>
   <form class="s-search" role="search" action={`/${matiere === 'toutes' ? 'maths' : matiere}/recherche/`} method="get" style="margin:0">

@@ -1,0 +1,40 @@
+exercices:
+- titre: Le pacte
+  difficulte: 1
+  type: application
+  enonce: |
+    Qu'est-ce que le pacte autobiographique ?
+  indice: Que promet l'auteur ?
+  etapes:
+  - type: calcul
+    titre: Définition
+    texte: Un engagement de l'auteur envers le lecteur.
+  - type: conc
+    titre: Contenu
+    texte: <mark>Il promet que l'auteur, le narrateur et le personnage sont la même personne, et qu'il dira la vérité autant qu'il le peut.</mark>
+- titre: Les deux je
+  difficulte: 2
+  type: methode
+  enonce: |
+    « J'avais sept ans et je croyais que mon père savait tout. Aujourd'hui, je mesure combien il doutait. » Repérer les deux « je ».
+  indice: Quels temps ?
+  etapes:
+  - type: calcul
+    titre: Je narré
+    texte: '« J''avais sept ans et je croyais » : l''enfant, au passé.'
+  - type: conc
+    titre: Je narrant
+    texte: '<mark>« Aujourd''hui, je mesure » : l''adulte qui écrit, au présent, avec le recul.</mark>'
+- titre: Roman ou autobiographie ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Ce roman est écrit au je, c'est donc une autobiographie. » Corriger.
+  indice: Que faut-il de plus ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: La 1re personne ne suffit pas.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il faut que le narrateur soit l'auteur réel et qu'il raconte sa vraie vie. Un personnage inventé qui dit je, c'est un roman.</mark>

@@ -1,0 +1,46 @@
+questions:
+- question: '« Elle est ven... » :'
+  choix:
+  - venu
+  - venue
+  - venus
+  - venir
+  bonne: 1
+  explication: Avec être, accord avec le sujet.
+  revoir: cours
+- question: '« Ils ont fini... leurs devoirs » :'
+  choix:
+  - fini
+  - finis
+  - finit
+  - finir
+  bonne: 0
+  explication: COD après le verbe.
+  revoir: cours
+- question: '« La robe que j''ai mis... » :'
+  choix:
+  - mis seulement
+  - mise
+  - mit
+  - mi
+  bonne: 1
+  explication: COD « que » (la robe) placé avant.
+  revoir: cours
+- question: Pour trouver la lettre muette de « pris », on…
+  choix:
+  - 'met au féminin : prise'
+  - met au pluriel
+  - conjugue au futur
+  - met à l'infinitif
+  bonne: 0
+  explication: Le féminin la fait entendre.
+  revoir: cours
+- question: Avec avoir, le participe ne s'accorde jamais avec…
+  choix:
+  - le sujet
+  - le COD placé avant
+  - rien
+  - le COD placé après si féminin
+  bonne: 0
+  explication: C'est la règle de base.
+  revoir: cours

@@ -1,0 +1,40 @@
+exercices:
+- titre: Le point de vue
+  difficulte: 1
+  type: application
+  enonce: |
+    « Emma regardait la pluie. Elle pensait que jamais rien ne changerait. » Quel point de vue ?
+  indice: Connaît-on ses pensées ? Celles des autres ?
+  etapes:
+  - type: calcul
+    titre: Indices
+    texte: On connaît les pensées d'Emma, et seulement les siennes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Point de vue interne, à la 3e personne.</mark>
+- titre: L'ordre du récit
+  difficulte: 2
+  type: methode
+  enonce: |
+    « Dix ans plus tard, il se souviendrait de ce matin-là. » Comment s'appelle ce procédé ? Quel effet ?
+  indice: Le récit va-t-il vers le passé ou vers l'avenir ?
+  etapes:
+  - type: calcul
+    titre: Procédé
+    texte: 'Le récit annonce un moment futur : une prolepse.'
+  - type: conc
+    titre: Effet
+    texte: <mark>Elle souligne l'importance de la scène et crée une attente chez le lecteur.</mark>
+- titre: Je mais externe
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Le récit est à la 1re personne, donc le point de vue est forcément interne. » Nuancer.
+  indice: Un narrateur-témoin connaît-il les pensées du héros ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre personne et point de vue.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Un narrateur-témoin qui dit « je » peut décrire un autre personnage de l''extérieur, sans accès à ses pensées : point de vue externe sur ce personnage.</mark>'

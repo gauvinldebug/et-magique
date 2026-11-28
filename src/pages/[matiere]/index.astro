@@ -5,7 +5,7 @@ import Recherche from '../../components/Recherche.astro';
 import Chaine from '../../components/Chaine.astro';
 import Sommaire from '../../components/Sommaire.astro';
 import DefiDuJour from '../../components/DefiDuJour.astro';
-import { niveauxDe } from '../../data/site';
+import { niveauxDe, etendueTexte, nomDans } from '../../data/site';
 import { chapitresPublies } from '../../lib/contenu';
 import { cheminsMatieres } from '../../lib/matieres-paths';
 export const getStaticPaths = cheminsMatieres;
@@ -43,7 +43,12 @@ const TEXTES: Record<string, { titre: string; description: string; h1: string; c
     chapeau: 'De la 5e à la 3e : objets techniques, énergie, programmation et réseaux. Cours, exercices corrigés et QCM pour chaque chapitre. Gratuit, sans compte, sans publicité.',
   },
 };
-const tx = TEXTES[matiere.slug] ?? TEXTES.maths;
+const tx = TEXTES[matiere.slug] ?? {
+  titre: `${matiere.nom} et Magique : cours, exercices corrigés et QCM ${etendueTexte(matiere.slug)}`,
+  description: `Le programme de ${nomDans(matiere.slug)} ${etendueTexte(matiere.slug)} : cours clairs, exercices corrigés pas à pas, QCM et fiches à imprimer. Gratuit, sans compte, sans publicité.`,
+  h1: matiere.accroche ?? `${matiere.nom}, expliqué simplement.`,
+  chapeau: matiere.chapeau ?? `Tout le programme, ${etendueTexte(matiere.slug)}. Cours, exercices corrigés et QCM pour chaque chapitre. Gratuit, sans compte, sans publicité.`,
+};
 const publiesIci = (await chapitresPublies()).filter((c) => c.matiere === matiere.slug);
 const niveauxDefi = niveauxDe(matiere.slug).filter((n) => publiesIci.some((c) => c.niveau === n.slug)).map((n) => ({ slug: n.slug, court: n.court }));
 ---

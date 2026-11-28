@@ -1,0 +1,55 @@
+questions:
+- question: Pour trouver le sujet, on pose la question…
+  choix:
+  - qui est-ce qui + verbe ?
+  - quoi ?
+  - où ?
+  - quand ?
+  bonne: 0
+  explication: Ou « qu'est-ce qui ».
+  revoir: cours
+- question: '« Les élèves de la classe travaill... » :'
+  choix:
+  - travaille
+  - travaillent
+  - travailles
+  - travaillons
+  bonne: 1
+  explication: 'Sujet : les élèves.'
+  revoir: cours
+- question: Dans « Je les vois », le sujet est…
+  choix:
+  - je
+  - les
+  - vois
+  - il n'y en a pas
+  bonne: 0
+  explication: « les » est un pronom complément.
+  revoir: cours
+- question: '« Au loin brill... les étoiles » :'
+  choix:
+  - brille
+  - brillent
+  - brilles
+  - brillez
+  bonne: 1
+  explication: Sujet inversé pluriel.
+  revoir: cours
+- question: '« Ma sœur et moi ... au cinéma » :'
+  choix:
+  - va
+  - allons
+  - vont
+  - vais
+  bonne: 1
+  explication: Ma sœur et moi = nous.
+  revoir: cours
+- question: Le sujet commande au verbe…
+  choix:
+  - son temps
+  - sa personne et son nombre
+  - son infinitif
+  - sa place
+  bonne: 1
+  explication: Il s'accorde avec lui.
+  revoir: cours

@@ -1,0 +1,40 @@
+exercices:
+- titre: Les valeurs
+  difficulte: 1
+  type: application
+  enonce: |
+    Citer quatre valeurs du chevalier et donner un exemple d'action pour chacune.
+  indice: Courage, loyauté…
+  etapes:
+  - type: calcul
+    titre: Courage et loyauté
+    texte: 'Courage : affronter un géant. Loyauté : tenir sa promesse à son seigneur.'
+  - type: conc
+    titre: Générosité et courtoisie
+    texte: '<mark>Générosité : protéger une veuve. Courtoisie : servir sa dame avec respect.</mark>'
+- titre: La quête
+  difficulte: 2
+  type: methode
+  enonce: |
+    Qu'est-ce qu'une quête ? Donner l'exemple de Perceval.
+  indice: Que cherche-t-il ?
+  etapes:
+  - type: calcul
+    titre: Définition
+    texte: Une mission longue et difficile qui donne un sens aux aventures du héros.
+  - type: conc
+    titre: Exemple
+    texte: <mark>Perceval cherche le Graal ; en chemin, il apprend à devenir un vrai chevalier.</mark>
+- titre: Le plus fort
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Le meilleur chevalier est celui qui gagne tous ses combats. » Discuter.
+  indice: Pense au code d'honneur.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Réduire le chevalier à la force.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Un chevalier doit aussi être loyal, généreux et courtois : un vainqueur déloyal perd son honneur.</mark>'

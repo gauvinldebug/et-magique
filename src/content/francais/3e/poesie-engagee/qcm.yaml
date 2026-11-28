@@ -1,0 +1,46 @@
+questions:
+- question: Le Dormeur du val est de…
+  choix:
+  - Rimbaud
+  - Hugo
+  - Éluard
+  - Ronsard
+  bonne: 0
+  explication: '1870.'
+  revoir: cours
+- question: Hugo écrit Les Châtiments contre…
+  choix:
+  - Louis XIV
+  - Napoléon III
+  - Charlemagne
+  - de Gaulle
+  bonne: 1
+  explication: Depuis son exil.
+  revoir: cours
+- question: Un poète engagé…
+  choix:
+  - défend une cause
+  - parle seulement d'amour
+  - refuse toute émotion
+  - écrit sans rimes
+  bonne: 0
+  explication: Il veut faire réagir.
+  revoir: cours
+- question: Aimé Césaire a combattu…
+  choix:
+  - le colonialisme et le racisme
+  - la monarchie
+  - le réalisme
+  - les fables
+  bonne: 0
+  explication: Cahier d'un retour au pays natal.
+  revoir: cours
+- question: La chute d'un poème est…
+  choix:
+  - son dernier vers, souvent surprenant
+  - son titre
+  - sa première strophe
+  - sa rime
+  bonne: 0
+  explication: Elle peut renverser le sens.
+  revoir: cours
