@@ -14,7 +14,7 @@ const yt = CHAINE;
 const lien = ch ? `/${matiere}/${ch.niveau}/${ch.slug}/` : '';
 ---
 {v && (
-  <article class:list={['dv', { 'dv-grand': grand, 'dv-compact': compact }]} data-derniere={matiere} data-id={v.id}>
+  <article class:list={['dv', { 'dv-grand': grand, 'dv-compact': compact }]} data-derniere={matiere} data-id={v.id} data-date={v.date}>
     <a class="thumb" href={`https://www.youtube.com/watch?v=${v.id}`} target="_blank" rel="noopener" data-umami-event="derniere-video" data-dv-lien>
       <img src={`https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg`} alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" data-dv-img />
       <span class="play"><i></i></span>
@@ -38,11 +38,13 @@ const lien = ch ? `/${matiere}/${ch.niveau}/${ch.slug}/` : '';
       const m = el.dataset.derniere!;
       const r = await (await fetch(`/api/video?m=${m}&derniere=1`)).json();
       if (!r.id || !/^[\w-]{11}$/.test(r.id) || r.id === el.dataset.id) return;
+      // On ne remplace la vidéo connue que par une plus récente (la date écrite à la main l'emporte sur le flux).
+      if (el.dataset.date && !(Date.parse(r.date) > Date.parse(el.dataset.date))) return;
       el.dataset.id = r.id;
       const url = `https://www.youtube.com/watch?v=${r.id}`;
       el.querySelectorAll<HTMLAnchorElement>('[data-dv-lien]').forEach((a) => (a.href = url));
       const img = el.querySelector<HTMLImageElement>('[data-dv-img]');
-      if (img) img.src = `https://i.ytimg.com/vi/${r.id}/hqdefault.jpg`;
+      if (img) { img.onerror = () => { img.onerror = null; img.src = `https://i.ytimg.com/vi/${r.id}/hqdefault.jpg`; }; img.src = `https://i.ytimg.com/vi/${r.id}/maxresdefault.jpg`; }
       const t = el.querySelector('[data-dv-titre]');
       if (t && r.titre) t.textContent = r.titre;
       const d = el.querySelector<HTMLTimeElement>('[data-dv-date]');

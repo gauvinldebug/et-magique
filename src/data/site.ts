@@ -20,6 +20,7 @@ export type Matiere = {
   youtube?: string; // URL de la chaîne
   youtubeId?: string; // identifiant de la chaîne (UC…), pour lire son flux RSS
   instagram?: string; // URL du compte Instagram
+  tiktok?: string; // URL du compte TikTok
   active: boolean;
   nomLong?: string; // « physique-chimie » dans les phrases (sinon nom en minuscules)
   niveaux?: string[]; // niveaux proposés (par défaut : tous)
@@ -33,7 +34,7 @@ export type Matiere = {
 };
 
 export const MATIERES: Matiere[] = [
-  { slug: 'maths', nom: 'Maths', couleur: 'var(--terme)', specialite: true, youtube: 'https://www.youtube.com/channel/UChNsi3Kbyr6fey6cAJy6I5A', youtubeId: 'UChNsi3Kbyr6fey6cAJy6I5A', instagram: 'https://www.instagram.com/maths_et_magique/', active: true, bac: true },
+  { slug: 'maths', nom: 'Maths', couleur: 'var(--terme)', specialite: true, youtube: 'https://www.youtube.com/channel/UChNsi3Kbyr6fey6cAJy6I5A', youtubeId: 'UChNsi3Kbyr6fey6cAJy6I5A', instagram: 'https://www.instagram.com/maths_et_magique/', tiktok: 'https://www.tiktok.com/@astrolabcours', active: true, bac: true },
   {
     slug: 'physique', specialite: true, nom: 'Physique-chimie', nomLong: 'physique-chimie', couleur: 'var(--physique)', active: true,
     niveaux: ['6e', '5e', '4e', '3e', 'seconde', 'premiere', 'terminale', 'ens-scientifique-premiere', 'ens-scientifique-terminale'],
