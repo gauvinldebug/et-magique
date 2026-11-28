@@ -1,0 +1,25 @@
+exercices:
+- titre: Formuler une intention
+  difficulte: 1
+  type: application
+  enonce: 'Rends plus précise : « Je veux parler de la nature. »'
+  indice: Question, effet.
+  etapes:
+  - type: calcul
+    titre: Réécriture
+    texte: « Je veux montrer comment la ville recouvre la nature, et comment la nature reprend sa place dans les fissures. »
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une intention précise oriente les recherches.</mark>
+- titre: Préparer l'oral
+  difficulte: 2
+  type: methode
+  enonce: Quelles sont les quatre parties d'une présentation de projet ?
+  indice: Du début à la fin du voyage.
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: Intention ; démarche et essais ; choix et références ; présentation finale et bilan.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'oral raconte le voyage, pas seulement l'arrivée.</mark>

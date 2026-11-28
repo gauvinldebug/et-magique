@@ -1,0 +1,25 @@
+exercices:
+- titre: Classer
+  difficulte: 1
+  type: application
+  enonce: 'Classe : un tableau de fruits ; un urinoir exposé ; une selle et un guidon réunis.'
+  indice: Nature morte, ready-made, assemblage.
+  etapes:
+  - type: calcul
+    titre: Réponses
+    texte: Nature morte ; ready-made ; assemblage.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois façons de faire entrer l'objet dans l'art.</mark>
+- titre: La question de Duchamp
+  difficulte: 2
+  type: methode
+  enonce: Quelle question pose Fontaine ?
+  indice: Main ou idée ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Duchamp n''a pas fabriqué l''objet : il l''a choisi, retourné, signé, exposé.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Il demande ce qui fait une œuvre : le travail de la main ou le choix de l''artiste et le regard du public.</mark>'

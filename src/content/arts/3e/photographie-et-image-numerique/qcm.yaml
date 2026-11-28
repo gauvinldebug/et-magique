@@ -1,0 +1,28 @@
+questions:
+- question: Le hors-champ est…
+  choix:
+  - ce qui existe en dehors du cadre
+  - le flou de l'image
+  - le fond de l'image
+  - le titre
+  bonne: 0
+  explication: Imaginé par le spectateur.
+  revoir: cours
+- question: Un pixel est…
+  choix:
+  - le plus petit point d'une image numérique
+  - un appareil photo
+  - un filtre
+  - un format de papier
+  bonne: 0
+  explication: Grille de nombres.
+  revoir: cours
+- question: Les premières images photographiques datent…
+  choix:
+  - des années 1820
+  - de l'Antiquité
+  - de 1950
+  - de la Renaissance
+  bonne: 0
+  explication: Niépce.
+  revoir: cours

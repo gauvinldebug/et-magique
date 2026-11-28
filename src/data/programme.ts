@@ -836,4 +836,30 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'information-numerique', titre: "Acquérir et traiter l'information numérique" },
     ],
   },
+  arts: {
+    '6e': [
+      { slug: 'couleurs-et-melanges', titre: 'Les couleurs et leurs mélanges' },
+      { slug: 'representer-l-espace', titre: 'Représenter l\'espace sur une feuille' },
+    ],
+    '5e': [
+      { slug: 'matiere-et-geste', titre: 'La matière et le geste' },
+      { slug: 'image-et-narration', titre: 'Raconter en images' },
+    ],
+    '4e': [
+      { slug: 'perspective-et-point-de-vue', titre: 'La perspective linéaire' },
+      { slug: 'objet-dans-l-art', titre: 'L\'objet dans l\'art' },
+    ],
+    '3e': [
+      { slug: 'oeuvre-et-espace', titre: 'L\'œuvre, l\'espace et le spectateur' },
+      { slug: 'photographie-et-image-numerique', titre: 'La photographie et l\'image numérique' },
+    ],
+    premiere: [
+      { slug: 'analyser-une-oeuvre', titre: 'Analyser une œuvre plastique' },
+      { slug: 'representation-et-ruptures', titre: 'La représentation et ses ruptures' },
+    ],
+    terminale: [
+      { slug: 'projet-plastique', titre: 'Conduire un projet plastique' },
+      { slug: 'art-et-public', titre: 'L\'art et son public' },
+    ],
+  },
 };

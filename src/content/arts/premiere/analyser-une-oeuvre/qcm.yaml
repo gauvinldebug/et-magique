@@ -1,0 +1,28 @@
+questions:
+- question: Le cartel indique…
+  choix:
+  - auteur, titre, date, technique, taille
+  - le prix
+  - l'avis du critique
+  - le nombre de visiteurs
+  bonne: 0
+  explication: Étiquette.
+  revoir: cours
+- question: Impression, soleil levant est de…
+  choix:
+  - Monet
+  - Van Gogh
+  - Picasso
+  - Cézanne
+  bonne: 0
+  explication: '1872.'
+  revoir: cours
+- question: L'interprétation doit…
+  choix:
+  - s'appuyer sur des observations
+  - être un avis personnel
+  - venir en premier
+  - éviter le contexte
+  bonne: 0
+  explication: Preuves visibles.
+  revoir: cours

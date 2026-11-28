@@ -1,0 +1,28 @@
+questions:
+- question: La complémentaire du bleu est…
+  choix:
+  - l'orange
+  - le vert
+  - le violet
+  - le jaune
+  bonne: 0
+  explication: Opposée sur le cercle.
+  revoir: cours
+- question: Le vert est une couleur…
+  choix:
+  - secondaire
+  - primaire
+  - chaude
+  - complémentaire du bleu
+  bonne: 0
+  explication: Jaune + cyan.
+  revoir: cours
+- question: Les couleurs chaudes semblent…
+  choix:
+  - avancer vers nous
+  - reculer
+  - disparaître
+  - devenir grises
+  bonne: 0
+  explication: Effet de profondeur.
+  revoir: cours

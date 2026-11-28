@@ -1,0 +1,25 @@
+exercices:
+- titre: Le hors-champ
+  difficulte: 1
+  type: application
+  enonce: Une photo montre un footballeur qui lève les bras, seul dans le cadre. Imagine deux hors-champs différents.
+  indice: Ce qui est autour.
+  etapes:
+  - type: calcul
+    titre: Exemples
+    texte: Un stade en liesse qui l'acclame ; un stade vide après une défaite de son équipe.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le hors-champ change complètement le sens de l'image.</mark>
+- titre: Douter d'une image
+  difficulte: 2
+  type: methode
+  enonce: Quels réflexes avoir devant une photo spectaculaire partagée sur un réseau social ?
+  indice: Source, date, retouche.
+  etapes:
+  - type: methode
+    titre: Réflexes
+    texte: Chercher qui l'a prise et quand, vérifier si d'autres sources la montrent, repérer des détails incohérents.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une image se vérifie comme une information.</mark>

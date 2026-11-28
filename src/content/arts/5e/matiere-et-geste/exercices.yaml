@@ -1,0 +1,25 @@
+exercices:
+- titre: Outils et traces
+  difficulte: 1
+  type: application
+  enonce: 'Associe un effet à chaque outil : éponge, couteau, pinceau fin, doigts.'
+  indice: Imagine la trace.
+  etapes:
+  - type: calcul
+    titre: Réponses
+    texte: 'Éponge : texture tachetée. Couteau : aplats épais et arêtes. Pinceau fin : lignes précises. Doigts : traces arrondies, empreintes.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque outil laisse une trace qui lui est propre.</mark>
+- titre: Analyser
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi dit-on que les tableaux de Pollock gardent la trace de son corps ?
+  indice: Comment peignait-il ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Il tournait autour de la toile posée au sol et laissait couler la peinture : chaque trait enregistre un mouvement.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le tableau est l'empreinte d'une action.</mark>

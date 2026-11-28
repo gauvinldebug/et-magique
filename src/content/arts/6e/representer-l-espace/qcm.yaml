@@ -1,0 +1,28 @@
+questions:
+- question: La ligne d'horizon se place…
+  choix:
+  - à hauteur des yeux
+  - toujours en haut
+  - toujours au milieu
+  - en bas de la feuille
+  bonne: 0
+  explication: Point de vue.
+  revoir: cours
+- question: Au loin, les couleurs deviennent…
+  choix:
+  - plus pâles et bleutées
+  - plus vives
+  - plus rouges
+  - plus foncées
+  bonne: 0
+  explication: Perspective atmosphérique.
+  revoir: cours
+- question: Un objet qui en cache un autre est…
+  choix:
+  - devant
+  - derrière
+  - au même plan
+  - plus loin
+  bonne: 0
+  explication: Superposition.
+  revoir: cours

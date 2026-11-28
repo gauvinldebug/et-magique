@@ -1,0 +1,25 @@
+exercices:
+- titre: Mélanges
+  difficulte: 1
+  type: application
+  enonce: Quelles primaires faut-il pour obtenir le vert, l'orange et le violet ?
+  indice: Regarde le cercle.
+  etapes:
+  - type: calcul
+    titre: Réponses
+    texte: 'Vert : jaune + cyan. Orange : jaune + magenta. Violet : magenta + cyan.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque secondaire mélange deux primaires.</mark>
+- titre: Ambiance
+  difficulte: 2
+  type: methode
+  enonce: Tu veux peindre une forêt la nuit qui fait un peu peur. Quelle gamme choisis-tu ?
+  indice: Chaudes ou froides ?
+  etapes:
+  - type: methode
+    titre: Choix
+    texte: 'Une gamme froide et sombre : bleus, verts foncés, violets, avec du noir.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les couleurs froides et foncées créent une ambiance inquiétante.</mark>

@@ -1,0 +1,25 @@
+exercices:
+- titre: Un ou deux points
+  difficulte: 1
+  type: application
+  enonce: 'Quelle perspective pour : une route droite vue du milieu ; une maison vue par son angle ?'
+  indice: Face ou biais ?
+  etapes:
+  - type: calcul
+    titre: Réponses
+    texte: 'Route : un point de fuite. Maison par l''angle : deux points de fuite.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le nombre de points dépend de l'orientation.</mark>
+- titre: Hauteur de l'horizon
+  difficulte: 2
+  type: methode
+  enonce: Que change le fait de placer l'horizon très bas sur la feuille ?
+  indice: Hauteur des yeux.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'On regarde depuis un point bas : les bâtiments semblent plus hauts, vus en contre-plongée.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La place de l'horizon fixe le point de vue du spectateur.</mark>
