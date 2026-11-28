@@ -80,6 +80,7 @@ const chaine = getMatiere(matiere)?.youtube;
 
 <script>
   import { imageScore } from '../scripts/score-image';
+  import { melangerChoix, bouton } from '../scripts/melange';
   const track = (e: string, d?: object) => (window as any).umami?.track(e, d);
   // Bonne réponse : une poignée de formes de l'affiche jaillit du bouton.
   const eclat = (el: HTMLElement, n = 9) => {
@@ -141,6 +142,8 @@ const chaine = getMatiere(matiere)?.youtube;
       track(tirage ? 'hasard-termine' : 'qcm-termine', { score, total });
     };
 
+    const melangerTout = () => toutes.forEach((q) => melangerChoix(q.querySelector<HTMLElement>('.ans')!));
+    melangerTout();
     toutes.forEach((q) => {
       const bonne = Number(q.dataset.bonne);
       const btns = [...q.querySelectorAll<HTMLButtonElement>('[data-c]')];
@@ -149,7 +152,7 @@ const chaine = getMatiere(matiere)?.youtube;
           const ok = Number(b.dataset.c) === bonne;
           if (ok) score++;
           btns.forEach((x) => { x.disabled = true; });
-          btns[bonne].classList.add('good');
+          bouton(btns, bonne)?.classList.add('good');
           if (!ok) b.classList.add('bad'); else eclat(b);
           const fb = q.querySelector<HTMLElement>('[data-fb]')!;
           fb.hidden = false;
@@ -178,7 +181,7 @@ const chaine = getMatiere(matiere)?.youtube;
         q.querySelector<HTMLElement>('[data-fb-revoir]')?.setAttribute('hidden', '');
         q.querySelector<HTMLElement>('[data-suivante]')!.hidden = true;
       });
-      tirer(); libelles(); go(0);
+      melangerTout(); tirer(); libelles(); go(0);
       root.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
 

@@ -27,6 +27,7 @@ const { matiere, niveaux, fixe } = Astro.props;
 </section>
 
 <script>
+  import { melangerChoix, bouton } from '../scripts/melange';
   const track = (e: string, d?: object) => (window as any).umami?.track(e, d);
   type Q = { q: string; c: string[]; b: number; e: string; h: string; t: string; m: string };
   type Etat = { niveaux?: Record<string, string>; dernier?: number; serie?: number; record?: number; jour?: number; faits?: Record<string, number>; questions?: Record<string, Q> };
@@ -66,12 +67,14 @@ const { matiere, niveaux, fixe } = Astro.props;
         <div class="ans">${q.c.map((c, i) => `<button type="button" data-c="${i}"><span class="lt">${lettres[i]}</span><span>${c}</span></button>`).join('')}</div>
         <div class="fb" data-fb hidden><b data-fb-titre></b><div>${q.e}</div><a href="${q.h}cours/">Revoir le chapitre →</a></div>
         <p class="dj-fin" data-fin hidden></p>`;
+      // Ordre des réponses mélangé, mais le même toute la journée pour cette question.
+      melangerChoix(carte.querySelector<HTMLElement>('.ans')!, jour * 31 + [...cle].reduce((a, ch) => a * 33 + ch.charCodeAt(0), 7));
       const btns = [...carte.querySelectorAll<HTMLButtonElement>('[data-c]')];
       const montrer = (choix: number, anime: boolean) => {
         const ok = choix === q.b;
         btns.forEach((x) => { x.disabled = true; });
-        btns[q.b].classList.add('good');
-        if (!ok) btns[choix].classList.add('bad');
+        bouton(btns, q.b)?.classList.add('good');
+        if (!ok) bouton(btns, choix)?.classList.add('bad');
         const fb = carte.querySelector<HTMLElement>('[data-fb]')!;
         fb.hidden = false; fb.classList.add(ok ? 'ok' : 'ko');
         carte.querySelector<HTMLElement>('[data-fb-titre]')!.textContent = ok ? 'Bien joué !' : 'Pas tout à fait.';
