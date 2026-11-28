@@ -1,0 +1,46 @@
+questions:
+- question: '*mit* est suivi…'
+  choix:
+  - du datif
+  - de l'accusatif
+  - du nominatif
+  - des deux
+  bonne: 0
+  explication: Toujours datif.
+  revoir: cours
+- question: '*ohne* est suivi…'
+  choix:
+  - de l'accusatif
+  - du datif
+  - du génitif
+  - du nominatif
+  bonne: 0
+  explication: Toujours accusatif.
+  revoir: cours
+- question: '« Je pose le livre sur la table » :'
+  choix:
+  - auf den Tisch
+  - auf dem Tisch
+  - auf der Tisch
+  - auf des Tisches
+  bonne: 0
+  explication: Mouvement.
+  revoir: cours
+- question: '*in dem* se contracte en…'
+  choix:
+  - im
+  - ins
+  - am
+  - in
+  bonne: 0
+  explication: im.
+  revoir: cours
+- question: '« Je vais à Munich » :'
+  choix:
+  - Ich fahre nach München.
+  - Ich fahre zu München.
+  - Ich fahre in München.
+  - Ich fahre bei München.
+  bonne: 0
+  explication: nach + ville.
+  revoir: cours

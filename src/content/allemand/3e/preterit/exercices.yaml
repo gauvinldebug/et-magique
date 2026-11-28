@@ -1,0 +1,40 @@
+exercices:
+- titre: Raconter
+  difficulte: 1
+  type: application
+  enonce: |
+    Mettre au prétérit : *Er geht in den Wald und findet einen Schatz.*
+  indice: Verbes forts.
+  etapes:
+  - type: calcul
+    titre: Les formes
+    texte: gehen → ging, finden → fand.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Er ging in den Wald und fand einen Schatz.</mark>
+- titre: Faibles et forts
+  difficulte: 2
+  type: methode
+  enonce: |
+    *Wir (wohnen) in Bonn und (haben) einen Hund.*
+  indice: wohnen faible, haben.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: wohnten, hatten.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Wir wohnten in Bonn und hatten einen Hund.</mark>
+- titre: Ich ginge
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Gestern ginge ich ins Kino.*
+  indice: ich, verbe fort.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Terminaison ajoutée (forme de subjonctif).
+  - type: conc
+    titre: Correction
+    texte: <mark>Gestern ging ich ins Kino.</mark>

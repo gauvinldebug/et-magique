@@ -1,0 +1,46 @@
+questions:
+- question: '*der … Tisch* (groß, nominatif) :'
+  choix:
+  - große
+  - großer
+  - großen
+  - großes
+  bonne: 0
+  explication: Après der.
+  revoir: cours
+- question: '*ein … Hund* (klein, nominatif) :'
+  choix:
+  - kleiner
+  - kleine
+  - kleinen
+  - kleines
+  bonne: 0
+  explication: ein sans marque.
+  revoir: cours
+- question: '*mit dem … Auto* (rot) :'
+  choix:
+  - roten
+  - rote
+  - rotem
+  - rotes
+  bonne: 0
+  explication: Datif.
+  revoir: cours
+- question: '*… Wasser* (kalt, sans article) :'
+  choix:
+  - kaltes
+  - kalte
+  - kalten
+  - kalter
+  bonne: 0
+  explication: Neutre.
+  revoir: cours
+- question: '*Die Blume ist …* (schön) :'
+  choix:
+  - schön
+  - schöne
+  - schönen
+  - schöner
+  bonne: 0
+  explication: Attribut.
+  revoir: cours

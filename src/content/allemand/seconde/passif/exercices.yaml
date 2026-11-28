@@ -1,0 +1,40 @@
+exercices:
+- titre: Mettre au passif
+  difficulte: 1
+  type: application
+  enonce: |
+    *Man repariert das Auto.*
+  indice: werden + participe.
+  etapes:
+  - type: calcul
+    titre: La transformation
+    texte: das Auto devient sujet, wird repariert.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Das Auto wird repariert.</mark>
+- titre: Avec agent
+  difficulte: 2
+  type: methode
+  enonce: |
+    *Goethe schrieb „Faust".*
+  indice: Prétérit passif + von.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: wurde + participe, von + datif.
+  - type: conc
+    titre: Réponse
+    texte: <mark>„Faust" wurde von Goethe geschrieben.</mark>
+- titre: Geworden
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Die Brücke ist 2010 gebaut geworden.*
+  indice: Parfait passif.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: geworden au lieu de worden.
+  - type: conc
+    titre: Correction
+    texte: <mark>Die Brücke ist 2010 gebaut worden.</mark>

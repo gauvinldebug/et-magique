@@ -1,0 +1,46 @@
+questions:
+- question: Après *Meiner Meinung nach*, on place…
+  choix:
+  - le verbe
+  - le sujet
+  - un complément
+  - dass
+  bonne: 0
+  explication: 1re place occupée.
+  revoir: cours
+- question: '*Darüber hinaus* :'
+  choix:
+  - en outre
+  - cependant
+  - donc
+  - par exemple
+  bonne: 0
+  explication: Ajout.
+  revoir: cours
+- question: 'Première vérification à la relecture :'
+  choix:
+  - la place du verbe
+  - la longueur des mots
+  - la ponctuation finale
+  - le titre
+  bonne: 0
+  explication: Priorité.
+  revoir: cours
+- question: '*Zusammenfassend* sert à…'
+  choix:
+  - conclure
+  - introduire un exemple
+  - opposer
+  - donner une cause
+  bonne: 0
+  explication: Conclusion.
+  revoir: cours
+- question: '*Es wäre besser, wenn…* utilise…'
+  choix:
+  - le subjonctif II
+  - le passif
+  - le génitif
+  - le futur
+  bonne: 0
+  explication: Structure valorisée.
+  revoir: cours

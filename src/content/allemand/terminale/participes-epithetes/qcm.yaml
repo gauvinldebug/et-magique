@@ -1,0 +1,46 @@
+questions:
+- question: 'Participe I de *spielen* :'
+  choix:
+  - spielend
+  - gespielt
+  - spielte
+  - spielen
+  bonne: 0
+  explication: infinitif + d.
+  revoir: cours
+- question: '*die singenden Vögel* :'
+  choix:
+  - les oiseaux qui chantent
+  - les oiseaux chantés
+  - les oiseaux ont chanté
+  - le chant des oiseaux
+  bonne: 0
+  explication: Actif.
+  revoir: cours
+- question: '*das geschriebene Wort* :'
+  choix:
+  - le mot écrit
+  - le mot qui écrit
+  - le mot à écrire
+  - l'écriture du mot
+  bonne: 0
+  explication: Participe II.
+  revoir: cours
+- question: Pour comprendre un groupe étendu, on repère d'abord…
+  choix:
+  - l'article et le nom
+  - le participe
+  - le premier complément
+  - le verbe principal
+  bonne: 0
+  explication: La valise.
+  revoir: cours
+- question: Le participe épithète…
+  choix:
+  - se décline
+  - reste invariable
+  - se met à la fin
+  - prend toujours -s
+  bonne: 0
+  explication: Comme un adjectif.
+  revoir: cours

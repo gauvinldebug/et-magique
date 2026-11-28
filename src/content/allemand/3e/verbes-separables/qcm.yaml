@@ -1,0 +1,46 @@
+questions:
+- question: '« Je regarde la télé » :'
+  choix:
+  - Ich sehe fern.
+  - Ich fernsehe.
+  - Ich sehe fern zu.
+  - Ich fern sehe.
+  bonne: 0
+  explication: Séparé.
+  revoir: cours
+- question: 'Participe de *aufstehen* :'
+  choix:
+  - aufgestanden
+  - geaufstanden
+  - aufstanden
+  - aufgestehen
+  bonne: 0
+  explication: ge intercalé.
+  revoir: cours
+- question: 'Participe de *verstehen* :'
+  choix:
+  - verstanden
+  - vergestanden
+  - geverstanden
+  - verstehen
+  bonne: 0
+  explication: Inséparable.
+  revoir: cours
+- question: 'Infinitif avec zu de *anrufen* :'
+  choix:
+  - anzurufen
+  - zu anrufen
+  - anrufen zu
+  - angerufen zu
+  bonne: 0
+  explication: zu intercalé.
+  revoir: cours
+- question: '*…, weil er mitkommt.* Le verbe est…'
+  choix:
+  - recollé à la fin
+  - séparé
+  - en 2e place
+  - à l'infinitif
+  bonne: 0
+  explication: Subordonnée.
+  revoir: cours

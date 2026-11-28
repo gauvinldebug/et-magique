@@ -1,0 +1,40 @@
+exercices:
+- titre: Relier
+  difficulte: 1
+  type: application
+  enonce: |
+    *Das ist die Frau. Ich habe sie gestern gesehen.*
+  indice: Féminin, accusatif.
+  etapes:
+  - type: calcul
+    titre: Le pronom
+    texte: die (fém., acc.), verbe à la fin.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Das ist die Frau, die ich gestern gesehen habe.</mark>
+- titre: Préposition
+  difficulte: 2
+  type: methode
+  enonce: |
+    *Das ist das Haus. Ich wohne in dem Haus.*
+  indice: in + datif neutre.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Préposition + relatif au datif.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Das ist das Haus, in dem ich wohne.</mark>
+- titre: Recopier l'article
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Der Junge, der ich helfe, ist mein Bruder.*
+  indice: helfen + datif.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Cas recopié de l'antécédent.
+  - type: conc
+    titre: Correction
+    texte: <mark>Der Junge, dem ich helfe, ist mein Bruder.</mark>

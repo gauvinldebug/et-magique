@@ -1,0 +1,40 @@
+exercices:
+- titre: Complément du nom
+  difficulte: 1
+  type: application
+  enonce: |
+    Traduire : *la fin de l'histoire, le titre du livre.*
+  indice: Geschichte (f), Buch (n).
+  etapes:
+  - type: calcul
+    titre: Les formes
+    texte: der Geschichte ; des Buch(e)s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>das Ende der Geschichte, der Titel des Buches.</mark>
+- titre: Préposition
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : *Malgré le froid, nous sortons.*
+  indice: trotz + génitif.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: der Kälte (féminin).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trotz der Kälte gehen wir hinaus.</mark>
+- titre: Le -s oublié
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Das Büro des Direktor ist hier.*
+  indice: Masculin.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: -s manquant.
+  - type: conc
+    titre: Correction
+    texte: <mark>Das Büro des Direktors ist hier.</mark>

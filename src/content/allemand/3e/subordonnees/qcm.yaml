@@ -1,0 +1,46 @@
+questions:
+- question: 'Place du verbe dans une subordonnée :'
+  choix:
+  - à la fin
+  - en 2e place
+  - en 1re place
+  - après la conjonction
+  bonne: 0
+  explication: Wagon de queue.
+  revoir: cours
+- question: 'Phrase correcte :'
+  choix:
+  - Ich glaube, dass er recht hat.
+  - Ich glaube, dass er hat recht.
+  - Ich glaube, dass hat er recht.
+  - Ich glaube dass er recht hat (sans virgule).
+  bonne: 0
+  explication: Verbe à la fin.
+  revoir: cours
+- question: '*denn* :'
+  choix:
+  - ne modifie pas l'ordre des mots
+  - envoie le verbe à la fin
+  - se place en fin de phrase
+  - est toujours suivi de dass
+  bonne: 0
+  explication: Coordination.
+  revoir: cours
+- question: '« Je me demande s''il vient » :'
+  choix:
+  - Ich frage mich, ob er kommt.
+  - Ich frage mich, wenn er kommt.
+  - Ich frage mich, ob kommt er.
+  - Ich frage mich, dass er kommt.
+  bonne: 0
+  explication: ob.
+  revoir: cours
+- question: '*Wenn es regnet, …*'
+  choix:
+  - bleibe ich zu Hause
+  - ich bleibe zu Hause
+  - zu Hause ich bleibe
+  - ich zu Hause bleibe
+  bonne: 0
+  explication: Verbe d'abord.
+  revoir: cours

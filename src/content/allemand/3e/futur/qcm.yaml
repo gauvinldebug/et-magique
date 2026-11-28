@@ -1,0 +1,46 @@
+questions:
+- question: '*werden*, du :'
+  choix:
+  - wirst
+  - werdest
+  - wird
+  - werdst
+  bonne: 0
+  explication: Irrégulier.
+  revoir: cours
+- question: 'Place de l''infinitif :'
+  choix:
+  - à la fin
+  - en 2e place
+  - avant werden
+  - au début
+  bonne: 0
+  explication: Panneau.
+  revoir: cours
+- question: '*Es wird kalt* :'
+  choix:
+  - il commence à faire froid
+  - il fera froid demain sûrement
+  - il faisait froid
+  - il fait froid depuis longtemps
+  bonne: 0
+  explication: Devenir.
+  revoir: cours
+- question: '*Morgen fahre ich nach Bonn* exprime…'
+  choix:
+  - le futur avec le présent
+  - le passé
+  - une habitude passée
+  - une hypothèse
+  bonne: 0
+  explication: Marqueur.
+  revoir: cours
+- question: 'Subordonnée au futur :'
+  choix:
+  - …, dass er kommen wird.
+  - …, dass er wird kommen.
+  - …, dass wird er kommen.
+  - …, dass kommen er wird.
+  bonne: 0
+  explication: werden à la fin.
+  revoir: cours

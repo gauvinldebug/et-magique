@@ -1,0 +1,46 @@
+questions:
+- question: 'Après *denn* :'
+  choix:
+  - ordre normal
+  - verbe à la fin
+  - inversion
+  - infinitif
+  bonne: 0
+  explication: Coordination.
+  revoir: cours
+- question: 'Après *trotzdem* :'
+  choix:
+  - verbe puis sujet
+  - verbe à la fin
+  - ordre normal
+  - pas de verbe
+  bonne: 0
+  explication: Adverbe.
+  revoir: cours
+- question: '« Pas moi, mais mon frère » :'
+  choix:
+  - Nicht ich, sondern mein Bruder.
+  - Nicht ich, aber mein Bruder.
+  - Nicht ich, denn mein Bruder.
+  - Nicht ich, obwohl mein Bruder.
+  bonne: 0
+  explication: sondern.
+  revoir: cours
+- question: '*obwohl* signifie…'
+  choix:
+  - bien que
+  - parce que
+  - donc
+  - pendant que
+  bonne: 0
+  explication: Concession.
+  revoir: cours
+- question: '*also* signifie…'
+  choix:
+  - donc
+  - aussi
+  - alors que
+  - ainsi que
+  bonne: 0
+  explication: Faux ami.
+  revoir: cours

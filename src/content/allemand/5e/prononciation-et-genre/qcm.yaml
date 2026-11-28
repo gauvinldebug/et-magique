@@ -1,0 +1,46 @@
+questions:
+- question: '*ei* se prononce…'
+  choix:
+  - aï
+  - i
+  - é
+  - eï
+  bonne: 0
+  explication: mein.
+  revoir: cours
+- question: '*w* se prononce…'
+  choix:
+  - v
+  - w anglais
+  - ou
+  - f
+  bonne: 0
+  explication: Wasser.
+  revoir: cours
+- question: 'Genre de *Mädchen* :'
+  choix:
+  - neutre
+  - féminin
+  - masculin
+  - aucun
+  bonne: 0
+  explication: -chen.
+  revoir: cours
+- question: Les noms allemands s'écrivent…
+  choix:
+  - avec une majuscule
+  - en minuscules
+  - avec un accent
+  - sans article
+  bonne: 0
+  explication: Tous.
+  revoir: cours
+- question: 'Article de *Freiheit* :'
+  choix:
+  - die
+  - der
+  - das
+  - den
+  bonne: 0
+  explication: -heit.
+  revoir: cours

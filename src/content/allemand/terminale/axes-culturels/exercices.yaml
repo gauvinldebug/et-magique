@@ -1,0 +1,40 @@
+exercices:
+- titre: Rattacher
+  difficulte: 1
+  type: application
+  enonce: |
+    Document : une photo de la chute du mur de Berlin. Quel axe ?
+  indice: Mémoire.
+  etapes:
+  - type: calcul
+    titre: Le rattachement
+    texte: Événement fondateur, souvenir collectif.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Territoire et mémoire.</mark>
+- titre: Problématiser
+  difficulte: 2
+  type: methode
+  enonce: |
+    Document : un article sur la sortie du nucléaire en Allemagne. Formuler une question en allemand.
+  indice: Innovations et responsabilité.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Question ouverte, verbe à la bonne place.
+  - type: conc
+    titre: Exemple
+    texte: <mark>Kann die Energiewende ein Vorbild für Europa sein?</mark>
+- titre: Les dates
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève écrit : *Die Wiedervereinigung war am 9. November 1989.* Corriger.
+  indice: Deux événements.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion chute du mur et réunification.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le mur tombe le 9 novembre 1989 ; la réunification a lieu le 3 octobre 1990.</mark>

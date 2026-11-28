@@ -1,0 +1,40 @@
+exercices:
+- titre: Prononcer
+  difficulte: 1
+  type: application
+  enonce: |
+    Comment se prononcent *Wein, Wien, Zeit* ?
+  indice: ei, ie, z.
+  etapes:
+  - type: calcul
+    titre: Les sons
+    texte: Wein → vaïn. Wien → vin. Zeit → tsaït.
+  - type: conc
+    titre: Réponse
+    texte: <mark>vaïn (vin), vîne (Vienne), tsaït (temps).</mark>
+- titre: Deviner le genre
+  difficulte: 2
+  type: methode
+  enonce: |
+    Donner l'article : *Zeitung, Brötchen, Montag.*
+  indice: Les terminaisons.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: -ung → die. -chen → das. jour → der.
+  - type: conc
+    titre: Réponse
+    texte: <mark>die Zeitung, das Brötchen, der Montag.</mark>
+- titre: Le genre français
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève écrit *der Sonne* parce que « le soleil » est masculin. Corriger.
+  indice: Genre allemand.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Calque du genre français.
+  - type: conc
+    titre: Correction
+    texte: <mark>die Sonne (féminin en allemand).</mark>

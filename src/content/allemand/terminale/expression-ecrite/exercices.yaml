@@ -1,0 +1,40 @@
+exercices:
+- titre: Donner son avis
+  difficulte: 1
+  type: application
+  enonce: |
+    Commencer par *Meiner Meinung nach* : *Soziale Netzwerke sind gefährlich.*
+  indice: Inversion.
+  etapes:
+  - type: calcul
+    titre: La phrase
+    texte: Meiner Meinung nach = 1re place, sind en 2e.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Meiner Meinung nach sind soziale Netzwerke gefährlich.</mark>
+- titre: Nuancer
+  difficulte: 2
+  type: methode
+  enonce: |
+    Écrire une phrase avec *einerseits … andererseits* sur les écrans.
+  indice: Deux inversions.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Chaque adverbe prend la 1re place.
+  - type: conc
+    titre: Exemple
+    texte: <mark>Einerseits sind Bildschirme praktisch, andererseits verbringen wir zu viel Zeit davor.</mark>
+- titre: Place du verbe
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Ich denke, dass Sport ist wichtig.*
+  indice: Subordonnée.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Verbe en 2e place après dass.
+  - type: conc
+    titre: Correction
+    texte: <mark>Ich denke, dass Sport wichtig ist.</mark>
