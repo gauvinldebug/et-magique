@@ -14,46 +14,60 @@ pdf:
 suivant: humanisme-et-reformes
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-À la fin du XVe siècle, des marins européens traversent des océans inconnus. Quelles sont leurs raisons, et quelles conséquences pour le reste du monde ?
+À la fin du XVe siècle, des navigateurs européens traversent l'Atlantique, contournent l'Afrique et font le tour du monde. Ils atteignent un continent dont ils ignoraient l'existence : l'Amérique. Ce chapitre explique pourquoi ils partent, ce qu'ils trouvent, et les terribles conséquences pour les peuples d'Amérique et d'Afrique.
 
-## L'idée : le raccourci vers le magasin lointain
+## L'idée : agrandir la carte
 
-Les épices d'Asie arrivent en Europe après de nombreux intermédiaires qui prennent chacun leur part : elles coûtent une fortune. Les Européens cherchent un **raccourci par la mer** pour aller les acheter directement. En cherchant ce raccourci, ils tombent sur un continent qu'ils ne connaissaient pas.
-
-## Pourquoi partir ?
+En 1450, la **carte du monde** des Européens s'arrête à l'Europe, à l'Afrique du Nord et à une partie de l'Asie. En un siècle, elle s'**agrandit** d'un coup : ils découvrent des océans et des terres nouvelles pour eux. Mais ces terres étaient habitées par des millions de personnes.
 
 <div class="encadre">
 
-- Trouver de l'**or** et des **épices** sans passer par les intermédiaires.
-- Répandre le **christianisme**.
-- Grâce à de nouveaux outils : la **caravelle**, la **boussole**, l'**astrolabe**, de meilleures cartes.
+**Grandes découvertes** : voyages d'exploration européens des XVe et XVIe siècles.
+**Caravelle** : navire léger, capable de naviguer contre le vent.
+**Conquistador** : conquérant espagnol de l'Amérique.
+**Amérindiens** : premiers habitants de l'Amérique.
 
 </div>
+
+## Pourquoi partir ?
+
+- **Les épices** (poivre, cannelle) viennent d'Asie et coûtent très cher. Les Européens veulent aller les chercher directement, sans passer par les marchands musulmans et italiens.
+- **L'or** et l'argent.
+- **La religion** : convertir de nouveaux peuples au christianisme.
+- **Les progrès techniques** : la caravelle, la **boussole**, l'**astrolabe** (pour mesurer la latitude), de meilleures cartes.
 
 ## Les grands voyages
 
-- **1492** : **Christophe Colomb**, pour l'Espagne, atteint les Antilles en croyant arriver en Inde.
-- **1498** : **Vasco de Gama**, pour le Portugal, contourne l'Afrique et atteint l'Inde.
-- **1519-1522** : l'expédition de **Magellan** fait le premier tour du monde.
-
-## La conquête de l'Amérique
-
 <div class="etape o">
 
-- Les **conquistadors** détruisent l'Empire **aztèque** (Cortés, 1521) et l'Empire **inca** (Pizarro, 1532).
-- Les populations amérindiennes s'effondrent : guerres, travail forcé, surtout **épidémies** (variole) contre lesquelles elles ne sont pas immunisées.
-- Pour remplacer cette main-d'œuvre, les Européens déportent des **esclaves africains** : début de la traite atlantique.
+- **1492** : **Christophe Colomb**, pour les rois d'Espagne, part vers l'ouest pour atteindre l'Asie. Il arrive aux **Antilles** et croit être en Inde : c'est pourquoi il appelle les habitants « Indiens ».
+- **1498** : le Portugais **Vasco de Gama** contourne l'Afrique et arrive en **Inde**.
+- **1519-1522** : l'expédition de **Magellan** fait le premier **tour du monde**. Magellan meurt en route, aux Philippines.
+- Le nom « Amérique » vient du navigateur **Amerigo Vespucci**, qui comprend qu'il s'agit d'un nouveau continent.
 
 </div>
 
-## Le monde au temps de Charles Quint et Soliman
+**Document : le planisphère dit « de Cantino », 1502.** Cette carte portugaise montre les côtes de l'Afrique dessinées avec précision, l'Inde, et à l'ouest, un morceau des côtes du Brésil et des Antilles. Une ligne verticale traverse l'Atlantique de haut en bas.
 
-Au XVIe siècle, **Charles Quint** règne sur l'Espagne, une partie de l'Europe et l'Amérique ; **Soliman le Magnifique** dirige l'Empire ottoman, qui s'étend jusqu'aux portes de Vienne (1529).
+**Ce que montre ce document** : en dix ans, la carte du monde change. La ligne est celle du **traité de Tordesillas** (1494) : l'Espagne (à l'ouest) et le Portugal (à l'est) se partagent les terres nouvelles, avec l'accord du pape. C'est pourquoi on parle portugais au Brésil aujourd'hui.
+
+## La conquête de l'Amérique
+
+- **Hernán Cortés** détruit l'**Empire aztèque** (Mexique) entre 1519 et 1521 ; **Francisco Pizarro** conquiert l'**Empire inca** (Pérou) à partir de 1532.
+- Les Espagnols ont des chevaux, des armes à feu et des alliés amérindiens ennemis des Aztèques.
+- Les Amérindiens meurent en masse : surtout à cause des **maladies** apportées par les Européens (variole, grippe), mais aussi des massacres et du travail forcé dans les mines d'argent.
+- Le moine **Bartolomé de Las Casas** dénonce ces violences auprès du roi d'Espagne.
+
+## Les conséquences
+
+- **La traite des Africains** : pour remplacer les Amérindiens morts, les Européens déportent des Africains réduits en esclavage vers l'Amérique.
+- **Les échanges** : la pomme de terre, la tomate, le maïs, le cacao arrivent en Europe ; le blé, le cheval, la vache arrivent en Amérique.
+- **La richesse** : l'or et l'argent d'Amérique enrichissent l'Espagne et le Portugal.
 
 ## Les pièges
 
-- L'Amérique était peuplée et organisée.
-- Colomb meurt en croyant avoir atteint l'Asie.
-- Les maladies tuent plus que les armes.
+- Colomb n'a jamais su qu'il avait atteint un nouveau continent : il pensait être en Asie.
+- Les Amérindiens sont surtout morts des **maladies**, même si la violence de la conquête est bien réelle.
+- On parle de « découvertes » du point de vue des Européens : les Amérindiens, eux, vivaient là depuis des millénaires.

@@ -14,42 +14,63 @@ pdf:
 suivant: du-prince-au-roi-absolu
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Au XVIe siècle, des savants relisent les textes antiques, des artistes inventent une nouvelle manière de peindre, et l'Église se divise. Qu'est-ce qui déclenche ce bouillonnement ?
+Aux XVe et XVIe siècles, l'Europe vit un grand renouveau : les savants redécouvrent les textes de l'Antiquité, les artistes inventent de nouvelles façons de peindre, et l'imprimerie diffuse les idées à toute vitesse. Au même moment, la chrétienté occidentale se divise entre catholiques et protestants. Ce chapitre explique l'humanisme, la Renaissance et les réformes religieuses.
 
-## L'idée : le photocopieur qui change tout
+## L'idée : redécouvrir un trésor oublié
 
-Imagine que les livres, copiés à la main en quelques exemplaires, deviennent soudain reproductibles par milliers. Les idées circulent plus vite, chacun peut lire la Bible ou les auteurs anciens et se faire son avis. L'**imprimerie** joue ce rôle.
-
-## L'humanisme
+Les humanistes ont l'impression de **redécouvrir un trésor** caché depuis des siècles : les livres et les œuvres d'art de la Grèce et de la Rome antiques. Ce trésor leur donne envie de mieux comprendre l'être humain et le monde, et même de relire la Bible autrement.
 
 <div class="encadre">
 
-- Vers **1450**, **Gutenberg** met au point l'**imprimerie** à caractères mobiles.
-- Les **humanistes** (Érasme, Rabelais, Montaigne) relisent les textes grecs et latins, placent l'homme au centre de leur réflexion, ont confiance dans l'éducation.
+**Humanisme** : mouvement de pensée qui place l'être humain au centre et s'inspire des textes antiques.
+**Renaissance** : renouveau des arts et des sciences en Europe aux XVe et XVIe siècles.
+**Réforme** : mouvement religieux qui veut transformer l'Église et donne naissance au **protestantisme**.
+**Mécène** : personne riche qui protège et finance des artistes.
 
 </div>
 
-## La Renaissance artistique
+## L'imprimerie change tout
 
-- Née en **Italie** (Florence), elle s'inspire de l'Antiquité : perspective, corps humain réaliste, proportions.
-- **Léonard de Vinci** (La Joconde), **Michel-Ange** (chapelle Sixtine), Raphaël.
-- En France, **François Ier** invite Léonard et fait construire des châteaux (Chambord).
+Vers **1450**, à Mayence, en Allemagne, **Gutenberg** invente l'**imprimerie** à caractères mobiles en métal. Avant, les livres étaient recopiés à la main, ce qui prenait des mois. Désormais, on peut imprimer des centaines d'exemplaires. En 1500, environ 20 millions de livres ont déjà été imprimés en Europe. Les idées circulent beaucoup plus vite.
 
-## Les réformes religieuses
+## Les humanistes
+
+- **Érasme** (vers 1467-1536), né à Rotterdam, est le plus célèbre. Il étudie la Bible dans sa langue d'origine (le grec) et défend la paix et la tolérance.
+- **Rabelais** (vers 1494-1553), médecin et écrivain français, imagine dans *Pantagruel* et *Gargantua* une éducation idéale, où l'on apprend tout.
+- **Montaigne** (1533-1592) réfléchit à la nature humaine dans ses *Essais*.
+
+> « Science sans conscience n'est que ruine de l'âme. »
+> <cite>François Rabelais, *Pantagruel*, 1532, lettre de Gargantua à son fils</cite>
+
+**Ce que montre ce document** : pour Rabelais, apprendre beaucoup ne suffit pas. Le savoir doit être guidé par la morale. C'est l'idéal humaniste : former un homme à la fois savant et bon.
+
+## Les artistes de la Renaissance
 
 <div class="etape o">
 
-- **1517** : **Luther** critique la vente des indulgences. Pour lui, seule la foi sauve, et la Bible est la seule autorité. Naissance du **protestantisme**.
-- **Calvin** diffuse la Réforme depuis Genève.
-- L'Église catholique réagit : **concile de Trente** (1545-1563), réforme catholique.
-- En France, **guerres de Religion** (massacre de la Saint-Barthélemy, 1572), puis **édit de Nantes** (1598) d'Henri IV : liberté de culte limitée pour les protestants.
+- La Renaissance commence en **Italie**, à **Florence**, où la riche famille des **Médicis** joue le rôle de mécène.
+- Les peintres utilisent la **perspective** pour donner l'illusion de la profondeur.
+- **Léonard de Vinci** peint *La Joconde* et étudie l'anatomie, les machines et la nature.
+- **Michel-Ange** peint le plafond de la **chapelle Sixtine** à Rome (1508-1512).
+- En France, **François Ier** invite Léonard de Vinci et fait construire le château de **Chambord**.
 
 </div>
 
+## Les réformes religieuses
+
+- **Les critiques** : beaucoup reprochent à l'Église sa richesse et la vente des **indulgences**, des papiers qui promettent de réduire la punition des péchés après la mort, contre de l'argent.
+- **Luther** : en **1517**, le moine allemand **Martin Luther** publie 95 thèses contre les indulgences. Pour lui, seule la foi sauve, et la Bible est la seule autorité. Il traduit la Bible en allemand. Le pape l'excommunie en 1521.
+- **Calvin** diffuse la Réforme à **Genève** et en France.
+- **La réponse catholique** : au **concile de Trente** (1545-1563), l'Église catholique réaffirme ses croyances, forme mieux ses prêtres et crée de nouveaux ordres comme les **Jésuites**.
+
+## Les guerres de religion en France
+
+Catholiques et protestants s'affrontent en France de **1562** à 1598. Le **massacre de la Saint-Barthélemy**, le 24 août **1572**, fait des milliers de morts protestants à Paris et en province. En **1598**, le roi **Henri IV** signe l'**édit de Nantes**, qui autorise le culte protestant dans certains lieux.
+
 ## Les pièges
 
-- Protestants et catholiques sont tous chrétiens.
-- La Renaissance commence en Italie, pas en France.
-- L'édit de Nantes apporte une tolérance, pas une égalité totale.
+- L'humanisme n'est pas contre la religion : les humanistes sont chrétiens, ils veulent relire la Bible avec plus de rigueur.
+- Les **protestants** sont des chrétiens, comme les catholiques et les orthodoxes.
+- La Renaissance commence en **Italie**, pas en France.

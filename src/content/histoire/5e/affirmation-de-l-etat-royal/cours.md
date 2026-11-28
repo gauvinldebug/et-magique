@@ -14,44 +14,51 @@ pdf:
 suivant: grandes-decouvertes
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-En 987, le roi de France est presque un seigneur comme les autres. Cinq siècles plus tard, il domine tout le royaume. Comment a-t-il fait ?
+Vers l'an mil, le roi de France ne contrôle qu'un petit territoire autour de Paris : les grands seigneurs sont souvent plus puissants que lui. Trois siècles plus tard, il domine tout le royaume. Ce chapitre explique comment les rois capétiens agrandissent leur domaine et renforcent leur pouvoir, par la guerre, la justice et l'administration.
 
-## L'idée : le jardin agrandi parcelle par parcelle
+## L'idée : un petit jardin qui devient un grand domaine
 
-Un propriétaire possède un petit jardin entouré de voisins plus riches. Par héritages, mariages, achats et parfois par la force, il agrandit son terrain. À la fin, il possède tout le quartier et fixe les règles. C'est le **domaine royal** qui grandit.
-
-## Des débuts modestes
+Le roi capétien commence avec un **petit jardin** (le domaine royal, autour de Paris et d'Orléans). Par les guerres, les mariages et les héritages, il agrandit peu à peu ce jardin jusqu'à en faire un **grand domaine** qui couvre presque tout le royaume.
 
 <div class="encadre">
 
-- **987** : **Hugues Capet** est élu roi. Début de la dynastie des **Capétiens**.
-- Le domaine royal est petit (Île-de-France, Orléans).
-- Le roi a un avantage : il est **sacré** à Reims, il a un caractère religieux.
+**Capétiens** : dynastie de rois de France qui commence avec **Hugues Capet** en 987.
+**Domaine royal** : terres qui appartiennent directement au roi.
+**Vassal** : noble qui a juré fidélité à un seigneur plus puissant (son suzerain), en échange d'une terre (un fief).
+**Sacre** : cérémonie religieuse à Reims où le roi reçoit l'onction de l'huile sainte, qui fait de lui un roi choisi par Dieu.
 
 </div>
 
-## Les rois agrandissent leur pouvoir
+## Un roi d'abord faible
 
-- **Philippe Auguste** (1180-1223) conquiert la Normandie, bat ses ennemis à **Bouvines (1214)**.
-- **Saint Louis** (Louis IX, 1226-1270) rend la justice (l'appel au roi), fait frapper une monnaie royale.
-- **Philippe le Bel** (1285-1314) s'entoure de juristes, s'oppose au pape, lève des impôts.
+En **987**, **Hugues Capet** est élu roi par les grands seigneurs. Son pouvoir est surtout symbolique : il est sacré, ce qui le place au-dessus des autres, mais les ducs de Normandie ou d'Aquitaine ont plus de terres et de soldats que lui. Les Capétiens prennent l'habitude de faire sacrer leur fils de leur vivant, pour que la couronne reste dans la famille.
 
-## La guerre de Cent Ans (1337-1453)
+## Agrandir le domaine
 
 <div class="etape o">
 
-Conflit entre les rois de France et d'Angleterre pour la couronne. Grandes défaites françaises, puis **Jeanne d'Arc** (fait sacrer Charles VII à Reims en 1429). À la fin, la France a un **impôt permanent** (la taille) et une **armée permanente** : l'État royal sort renforcé.
+- **Philippe Auguste** (1180-1223) prend la **Normandie** au roi d'Angleterre Jean sans Terre, qui est aussi son vassal. En **1214**, il remporte la bataille de **Bouvines** contre l'empereur germanique et ses alliés. C'est l'une des premières grandes victoires « nationales ».
+- **Louis IX**, appelé **Saint Louis** (1226-1270), récupère des terres dans le Midi.
+- **Philippe le Bel** (1285-1314) agrandit encore le domaine et s'oppose même au pape.
 
 </div>
 
-## Les outils de l'État
+## Gouverner et rendre la justice
 
-Un territoire (domaine royal agrandi), des fonctionnaires (baillis, sénéchaux), des impôts, une armée, une justice, une monnaie.
+- **L'administration** : le roi s'entoure de conseillers. Il crée des **baillis** et des **sénéchaux** qui le représentent dans les provinces, rendent la justice et lèvent les impôts.
+- **La justice** : le roi devient le juge suprême. Tout le monde peut faire appel de la justice d'un seigneur auprès de la justice royale, au **Parlement** de Paris.
+- **L'impôt** : sous Philippe le Bel, le roi commence à lever des impôts réguliers. En 1302, il réunit les premiers **états généraux** pour obtenir l'accord des trois ordres.
+- **La monnaie** : Saint Louis impose une monnaie royale valable dans tout le royaume.
+
+> « Maintes fois il advint qu'en été il allait s'asseoir au bois de Vincennes après la messe, et s'adossait à un chêne, et nous faisait asseoir autour de lui. Et tous ceux qui avaient affaire venaient lui parler, sans empêchement d'huissier ni d'autres gens. »
+> <cite>Jean de Joinville, *Vie de Saint Louis*, vers 1309</cite>
+
+**Ce que montre ce document** : Joinville, un ami de Louis IX, présente le roi comme un juge juste et proche de son peuple. Ce récit construit l'image du **roi justicier**. Joinville écrit après la mort du roi, devenu saint en 1297 : il cherche aussi à glorifier sa mémoire.
 
 ## Les pièges
 
-- Hugues Capet est faible ; la puissance royale se construit lentement.
-- La guerre de Cent Ans dure en réalité 116 ans, avec des trêves.
-- Le sacre donne au roi un caractère religieux, pas un pouvoir illimité au départ.
+- Hugues Capet est **élu** par les grands seigneurs : au début, le roi n'est pas plus fort qu'eux.
+- Le roi d'Angleterre est aussi **vassal** du roi de France pour ses terres en France : c'est la source de nombreux conflits.
+- Les états généraux de 1302 ne sont pas une assemblée élue par le peuple : ils réunissent des représentants des trois ordres.

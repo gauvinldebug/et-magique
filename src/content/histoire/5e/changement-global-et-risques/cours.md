@@ -13,47 +13,55 @@ pdf:
   exercices: /pdf/histoire/5e/changement-global-et-risques-exercices.pdf
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Un même séisme fait peu de victimes au Japon et des milliers ailleurs. Pourquoi, et comment les sociétés se protègent-elles dans un climat qui change ?
+Le climat de la Terre se réchauffe, et les catastrophes comme les inondations, les tempêtes ou les canicules touchent de plus en plus de personnes. Ce chapitre explique ce qu'est le changement climatique, ce qu'est un risque, pourquoi certaines populations sont plus menacées que d'autres, et comment on peut se protéger et s'adapter.
 
-## L'idée : le vase au bord de la table
+## L'idée : une couverture trop épaisse
 
-Un chat qui saute sur la table, c'est l'**aléa**. Un vase posé au bord, c'est l'**enjeu** **vulnérable**. Le **risque**, c'est la possibilité que le chat fasse tomber le vase. Pour le réduire, on peut éloigner le vase, le fixer, ou éduquer le chat.
-
-## Les mots du risque
+L'atmosphère entoure la Terre comme une **couverture** qui garde la chaleur. C'est grâce à elle que la vie est possible. Mais en brûlant du pétrole, du charbon et du gaz, les humains rendent cette couverture **trop épaisse** : la Terre a de plus en plus chaud.
 
 <div class="encadre">
 
-- **Aléa** : phénomène naturel ou technologique possible (séisme, inondation, explosion d'usine).
-- **Enjeux** : personnes, biens, activités exposés.
-- **Vulnérabilité** : fragilité face à l'aléa (constructions, pauvreté, absence d'alerte).
-- **Risque** = aléa × vulnérabilité des enjeux.
+**Changement climatique** : modification durable du climat de la Terre, aujourd'hui surtout causée par les activités humaines.
+**Effet de serre** : phénomène naturel où certains gaz retiennent la chaleur du soleil près de la Terre. Les humains le renforcent.
+**Aléa** : phénomène qui peut se produire (une crue, un séisme, une tempête).
+**Vulnérabilité** : fragilité des personnes et des biens face à un aléa.
+**Risque** : danger qui menace une population lorsqu'un aléa peut toucher des personnes vulnérables.
 
 </div>
-
-## Des sociétés inégales face aux risques
-
-- Le **Japon** : séismes fréquents, mais normes parasismiques, exercices, alertes.
-- Le **Bangladesh** : cyclones et inondations, population nombreuse et pauvre, mais abris anticycloniques qui ont beaucoup réduit le nombre de morts.
-- Les pays pauvres sont plus vulnérables.
 
 ## Le changement climatique
 
+- Depuis la révolution industrielle, la température moyenne de la Terre a augmenté d'environ **1,1 °C**, selon le GIEC, le groupe d'experts du climat de l'ONU.
+- Les principales causes : les **gaz à effet de serre** (surtout le dioxyde de carbone, CO₂) rejetés par les voitures, les usines, le chauffage, l'élevage et la déforestation.
+- Les conséquences : canicules, sécheresses, fonte des glaciers, montée du niveau de la mer, tempêtes plus violentes.
+
+**Document : deux photographies de la Mer de Glace, à Chamonix, prises à un siècle d'écart.** Sur la photo ancienne, le glacier remplit toute la vallée. Sur la photo récente, il a beaucoup diminué : on voit des parois de roche nue et un escalier de plusieurs centaines de marches pour descendre jusqu'à la glace.
+
+**Ce que montre ce document** : le plus grand glacier de France fond très vite, signe concret du réchauffement. Chaque année, des marches supplémentaires sont ajoutées pour que les visiteurs puissent atteindre la grotte de glace.
+
+## Les risques : qui est le plus exposé ?
+
 <div class="etape o">
 
-- Réchauffement d'environ 1,2 °C depuis l'ère préindustrielle, causé surtout par les **gaz à effet de serre** des activités humaines.
-- Conséquences : montée du niveau des mers, sécheresses, canicules, pluies extrêmes.
-- **Atténuer** (réduire les émissions) et **s'adapter** (digues, cultures adaptées, villes plus vertes).
+- Un **risque** = un **aléa** + des personnes **vulnérables**. Un ouragan au milieu de l'océan n'est pas un risque ; un ouragan sur une ville en est un.
+- Les populations pauvres sont souvent plus vulnérables : maisons fragiles, pas de système d'alerte, peu d'argent pour reconstruire.
+- Exemple : le **Bangladesh**, pays très peuplé et très bas, est régulièrement inondé par les crues et les cyclones. La montée de la mer menace des millions d'habitants.
+- Les pays riches sont aussi touchés : en **2021**, des inondations en Allemagne et en Belgique ont fait plus de 200 morts.
 
 </div>
 
-## Prévenir
+## Se protéger et s'adapter
 
-Information, cartes des risques, normes de construction, alertes, exercices, plans d'urgence.
+- **Prévoir** : surveiller la météo, prévenir la population (en France, la **vigilance météo** de Météo-France, avec ses couleurs jaune, orange et rouge).
+- **Prévenir** : interdire de construire dans les zones inondables ; construire des bâtiments qui résistent aux séismes.
+- **Protéger** : digues, bassins de rétention, reboisement.
+- **S'adapter** : végétaliser les villes pour lutter contre la chaleur, économiser l'eau, changer certaines cultures.
+- **Réduire les causes** : en **2015**, à Paris, presque tous les pays du monde ont signé l'**accord de Paris** pour limiter le réchauffement.
 
 ## Les pièges
 
-- Aléa ≠ risque.
-- La pauvreté augmente la vulnérabilité.
-- Atténuer et s'adapter sont deux réponses complémentaires.
+- Le **climat** n'est pas la **météo** : la météo, c'est le temps qu'il fait un jour donné ; le climat, c'est la moyenne sur 30 ans.
+- L'effet de serre est d'abord **naturel** et nécessaire à la vie : c'est son renforcement par les humains qui pose problème.
+- Un risque n'existe que s'il y a des personnes ou des biens menacés.

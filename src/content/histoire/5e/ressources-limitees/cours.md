@@ -14,46 +14,58 @@ pdf:
 suivant: changement-global-et-risques
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Plus de 8 milliards d'humains ont besoin d'eau, d'énergie et de nourriture. Ces ressources sont-elles suffisantes, et pourquoi tout le monde n'y a-t-il pas accès ?
+Pour vivre, les humains ont besoin d'eau, de nourriture et d'énergie. Mais ces ressources ne sont pas illimitées, et elles sont très mal réparties entre les pays et entre les habitants. Ce chapitre explique pourquoi l'accès à l'eau, à l'alimentation et à l'énergie est un défi, et comment on peut mieux les gérer.
 
-## L'idée : le gâteau à partager
+## L'idée : un gâteau qui ne grossit pas
 
-Un gâteau à partager entre des invités toujours plus nombreux. Certains se servent de grosses parts, d'autres n'ont que des miettes. Et une partie du gâteau ne repousse pas. La question n'est pas seulement la taille du gâteau, mais aussi la façon de le partager et d'en refaire.
-
-## L'eau
+Les ressources de la Terre sont comme un **gâteau** qui ne grossit pas, ou très peu. Plus on est nombreux autour de la table, plus il faut partager. Aujourd'hui, certains prennent une très grosse part, d'autres presque rien. Et si l'on mange trop vite, il n'en restera plus pour ceux qui viennent après.
 
 <div class="encadre">
 
-- L'eau douce est inégalement répartie : abondante en Amazonie, rare au Sahel ou au Moyen-Orient.
-- Plus de 2 milliards de personnes n'ont pas accès à une eau potable sûre.
-- Usages : agriculture (environ 70 %), industrie, foyers.
+**Ressource** : ce que les humains utilisent pour vivre et produire (eau, terres, bois, pétrole…).
+**Ressource renouvelable** : qui se reconstitue (le vent, le soleil, l'eau des pluies, la forêt si on la replante).
+**Ressource non renouvelable** : qui s'épuise (pétrole, charbon, gaz, minerais).
+**Développement durable** : développement qui répond aux besoins d'aujourd'hui sans empêcher les générations futures de répondre aux leurs.
 
 </div>
 
-## L'énergie
+## L'eau
 
-- Énergies **non renouvelables** : pétrole, gaz, charbon (fossiles), uranium. Elles s'épuisent et les fossiles réchauffent le climat.
-- Énergies **renouvelables** : solaire, éolien, hydraulique, biomasse.
-- Les pays riches consomment beaucoup plus que les pays pauvres (un Américain consomme bien plus qu'un Nigérien).
+- Il y a beaucoup d'eau sur Terre, mais **97 % est salée**. L'eau douce facilement utilisable est rare.
+- Selon l'OMS et l'UNICEF, environ **2,2 milliards de personnes** n'avaient pas accès en 2022 à une eau potable sûre à domicile.
+- **L'agriculture** utilise environ 70 % de l'eau douce prélevée dans le monde, pour irriguer les champs.
+- L'eau peut provoquer des **tensions** entre pays qui partagent un même fleuve, comme l'Égypte et l'Éthiopie autour du **Nil**, à cause d'un grand barrage construit par l'Éthiopie.
+
+**Document : les bateaux échoués de la mer d'Aral.** Sur ces photographies prises en Ouzbékistan et au Kazakhstan, de vieux bateaux de pêche rouillés sont posés sur le sable, au milieu d'un désert, à des dizaines de kilomètres de l'eau.
+
+**Ce que montre ce document** : la mer d'Aral était l'un des plus grands lacs du monde. À partir des années 1960, l'eau des fleuves qui l'alimentaient a été détournée pour irriguer des champs de coton. La mer a perdu la plus grande partie de sa surface. Les pêcheurs ont perdu leur travail et la région est devenue polluée. C'est un exemple de ressource **mal gérée**.
 
 ## L'alimentation
 
 <div class="etape o">
 
-- Environ **700 millions** de personnes souffrent de la faim, surtout en Afrique et en Asie du Sud.
-- Causes : pauvreté, guerres, aléas climatiques, gaspillage.
-- Solutions : agriculture plus productive et durable, aide alimentaire, réduction du gaspillage.
+- La planète produit assez de nourriture pour tous, mais selon l'ONU, environ **730 millions** de personnes souffraient de la faim en 2023, surtout en Afrique et en Asie du Sud.
+- Les causes : la pauvreté, les guerres, les sécheresses, et le **gaspillage** (environ un tiers de la nourriture produite est perdu ou jeté).
+- Dans les pays riches, beaucoup mangent trop, et l'**obésité** devient un problème de santé.
 
 </div>
 
-## Le développement durable
+## L'énergie
 
-Répondre aux besoins d'aujourd'hui sans compromettre ceux des générations futures : économie, société, environnement.
+- Le monde dépend encore surtout du **pétrole**, du **charbon** et du **gaz**. Ce sont des ressources non renouvelables, et leur combustion réchauffe le climat.
+- Un habitant des États-Unis consomme en moyenne beaucoup plus d'énergie qu'un habitant d'Afrique subsaharienne.
+- Beaucoup de pays développent les **énergies renouvelables** : éoliennes, panneaux solaires, barrages.
+
+## Mieux gérer les ressources
+
+- **Économiser** : irrigation goutte-à-goutte, lutte contre les fuites dans les canalisations, réduction du gaspillage alimentaire.
+- **Recycler** : réutiliser les eaux usées après les avoir nettoyées, recycler les métaux.
+- **Partager** : accords entre pays sur l'utilisation des fleuves, aide internationale.
 
 ## Les pièges
 
-- La faim vient plus de l'inégale répartition que du manque global.
-- Renouvelable ne veut pas dire sans impact.
-- L'agriculture est le premier consommateur d'eau, pas les ménages.
+- Il n'y a pas « trop d'humains pour la nourriture » : le problème vient surtout de la répartition et du gaspillage.
+- L'eau n'est pas une ressource infinie, même si la Terre est appelée la « planète bleue ».
+- Une ressource renouvelable peut s'épuiser si on l'exploite trop vite (une forêt coupée sans être replantée).
