@@ -40,6 +40,20 @@ Des poèmes en **vers libres**, souvent courts, sans ponctuation forte, avec bea
 - **La fragilité et l'écologie** : coupes, tempêtes, menaces sur le vivant.
 - **La consolation** : malgré tout, quelque chose repousse.
 
+## Méthode : lire un poème de Mes forêts
+
+Les poèmes d'Hélène Dorion sont souvent brefs, avec des vers courts et beaucoup de blanc sur la page. Pour les expliquer :
+
+1. **Repère ce qui est décrit** : un arbre, une saison, une lumière, un sol. Le poème part presque toujours du concret.
+2. **Cherche le glissement** : à un moment, la forêt devient autre chose (la mémoire, le corps, le temps, la blessure). C'est là que se trouve le sens.
+3. **Regarde la forme** : la longueur des vers, les retours à la ligne, les silences. Le rythme imite souvent la respiration ou la marche.
+4. **Repère les pronoms** : qui parle, et à qui ? Le « je » et le « nous » disent le lien entre l'intime et le monde.
+5. **Relie au parcours** : la nature n'est pas un décor, elle est un miroir et un appel à la protéger.
+
+## Pourquoi une poétesse québécoise ?
+
+Hélène Dorion est née à Québec en 1958. Au Québec, la forêt boréale couvre des territoires immenses : elle fait partie de l'histoire, de l'économie et de l'imaginaire collectif. Dans *Mes forêts* (2021), le possessif « mes » dit qu'il s'agit d'un paysage intérieur autant que réel. Le recueil s'inscrit aussi dans une inquiétude contemporaine : celle de la fragilité du vivant et de l'avenir de la planète.
+
 ## Le parcours : La poésie, la nature, l'intime
 
 <div class="etape o">

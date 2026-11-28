@@ -44,6 +44,12 @@ Un jeune homme ambitieux s'installe dans un bel immeuble parisien. Façade impec
 - **L'immeuble comme microcosme** : chaque étage, un niveau social.
 - **La satire** : Zola est souvent drôle, d'une ironie féroce.
 
+## Document : l'immeuble de la rue de Choiseul
+
+Octave Mouret, jeune homme ambitieux venu de Plassans, s'installe dans un immeuble bourgeois de la rue de Choiseul, à Paris. Le grand escalier est somptueux, ciré, silencieux : tout respire la respectabilité. Mais derrière, une **cour intérieure** donne sur les cuisines. Là, les bonnes se parlent par les fenêtres et déversent, avec les ordures, tous les secrets de leurs maîtres : adultères, dettes, mensonges.
+
+**Ce que montre ce document** : l'immeuble est une **image de la société**. La façade et l'escalier représentent l'apparence bourgeoise ; la cour de service, ce qu'elle cache. Zola démonte l'hypocrisie : les familles honorables marchandent les mariages de leurs filles et trompent leurs conjoints, tout en méprisant les domestiques qui en savent tout. Le titre, « pot-bouille », désigne la cuisine ordinaire : c'est la vie quotidienne de la bourgeoisie, vue de près, et elle n'est pas belle.
+
 ## Le parcours : Dévoiler les rouages de la société
 
 <div class="etape o">

@@ -41,6 +41,13 @@ Vingt-deux poèmes, de « Première soirée » à « Ma Bohème ». Beaucoup de 
 - **La satire des bourgeois** : « À la musique » se moque des notables sur la place de Charleville.
 - **La création** : le poète joue avec les formes héritées.
 
+## Document : Le Dormeur du val
+
+> « C'est un trou de verdure où chante une rivière »
+> <cite>Arthur Rimbaud, Le Dormeur du val, Cahier de Douai (1870)</cite>
+
+**Ce que montre ce document** : le sonnet s'ouvre sur un paysage paisible, presque joyeux : la rivière « chante », la lumière ruisselle. Un jeune soldat semble dormir dans l'herbe. Tout le poème entretient cette illusion, avec quelques signes inquiétants (il est « pâle », il « a froid »). Le dernier vers révèle la vérité : « Il a deux trous rouges au côté droit. » Le soldat est mort. Écrit pendant la guerre de 1870, le poème dénonce la guerre par le **contraste** entre la nature vivante et le corps sans vie, et par une **chute** brutale. Le mot « trou » revient au début et à la fin : le « trou de verdure » devient les « trous rouges ».
+
 ## Le parcours : Émancipations créatrices
 
 <div class="etape o">

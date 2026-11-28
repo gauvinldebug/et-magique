@@ -44,6 +44,12 @@ Deux vieux amis se voient. L'un demande à l'autre pourquoi il s'éloigne. La r�
 - **Deux manières de vivre** qui ne se comprennent pas.
 - **L'humour** : l'absurdité d'une brouille pour presque rien.
 
+## Document : « C'est bien... ça »
+
+Toute la pièce part d'une phrase minuscule. Un jour, H.2 a raconté un succès à son ami H.1. Celui-ci a répondu : « C'est bien... ça », avec un suspens entre les mots et un accent sur « ça ». H.2 a ressenti cette intonation comme une marque de condescendance. Depuis, il s'est éloigné.
+
+**Ce que montre ce document** : Sarraute fait d'un détail de langage le sujet d'un drame. Les mots eux-mêmes sont aimables, c'est le **ton** qui blesse. C'est ce qu'elle appelle les **tropismes** : des mouvements intérieurs infimes, presque imperceptibles, qui se produisent sous la surface des conversations. Sur scène, ces mouvements deviennent visibles. Les deux amis essaient de s'expliquer, appellent des voisins comme témoins, mais chaque nouvelle phrase relance la dispute. Le titre le dit : on se brouille « pour un oui ou pour un non ».
+
 ## Le parcours : Théâtre et dispute
 
 <div class="etape o">

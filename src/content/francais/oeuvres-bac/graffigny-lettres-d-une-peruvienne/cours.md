@@ -43,6 +43,16 @@ Zilia, jeune princesse inca, est enlevée le jour de son mariage par les conquis
 - **L'apprentissage** : de la langue, d'un monde, de soi.
 - **La perte et la reconstruction** : exil, deuil d'un amour, nouvelle vie.
 
+## Document : écrire avec des nœuds
+
+Au début du roman, Zilia n'a ni papier ni plume. Elle écrit à Aza avec des **quipus**, les cordons noués que les Incas utilisaient pour garder des informations. Plus tard, en France, elle apprend la langue française et l'écriture alphabétique, et ses lettres changent : elle peut désormais nommer, analyser, juger.
+
+**Ce que montre ce document** : le roman raconte une **émancipation par l'écriture**. Zilia passe d'un langage qu'elle partage avec son peuple à une langue étrangère qu'elle conquiert. Cette langue lui sert ensuite à observer la France avec un regard neuf : elle s'étonne de l'importance donnée aux apparences, de l'argent, de l'éducation négligée des filles. Le **regard étranger** devient une arme critique, comme dans les *Lettres persanes* de Montesquieu.
+
+## Le dénouement
+
+Zilia retrouve enfin Aza, mais il s'est converti et doit épouser une Espagnole. Déterville, l'officier français qui l'a sauvée, l'aime et lui propose le mariage. Elle refuse. Elle choisit de vivre seule, dans une maison achetée avec l'or des Incas, et propose à Déterville son **amitié**. À une époque où une femme ne vivait guère hors du mariage, cette fin a surpris les lecteurs. Certains ont même écrit des suites où Zilia finit par épouser Déterville.
+
 ## Le parcours : Un nouvel univers s'est offert à mes yeux
 
 <div class="etape o">

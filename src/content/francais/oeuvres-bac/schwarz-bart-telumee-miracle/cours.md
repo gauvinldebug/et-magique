@@ -44,6 +44,21 @@ Une vieille femme de Guadeloupe raconte sa vie : son enfance auprès de sa grand
 - **La nature antillaise** : mornes, rivières, végétation, saisons.
 - **La langue** : un français nourri de créole, de proverbes, d'images, qui fait entendre la voix orale.
 
+## Document : la première phrase
+
+> « Le pays dépend bien souvent du cœur de l'homme : il est minuscule si le cœur est petit, et immense si le cœur est grand. »
+> <cite>Simone Schwarz-Bart, Pluie et vent sur Télumée Miracle (1972)</cite>
+
+**Ce que montre ce document** : Télumée, vieille femme, ouvre le récit de sa vie par une phrase qui ressemble à un proverbe. La Guadeloupe est une petite île, mais elle peut être « immense » pour qui l'habite avec un grand cœur. L'**antithèse** « minuscule » et « immense » donne le ton du roman : la grandeur ne vient pas du lieu ni de la richesse, mais de la façon de vivre. Le style mêle le français et des tournures inspirées du créole et de la parole orale des conteurs.
+
+## Les personnages
+
+- **Télumée**, la narratrice, de la lignée des femmes **Lougandor**.
+- **Reine Sans Nom**, sa grand-mère, qui l'élève et lui transmet la force de « porter » les malheurs.
+- **Élie**, son premier amour, qui sombre dans la violence.
+- **Amboise**, son deuxième compagnon, militant tué lors d'une grève.
+- **Man Cia**, guérisseuse et sorcière, amie de Reine Sans Nom.
+
 ## Le parcours : Tisser les mémoires, habiter le monde
 
 <div class="etape o">

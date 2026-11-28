@@ -52,6 +52,18 @@ La tirade de Perdican (acte II, scène 5) : « On est souvent trompé en amour, 
 
 </div>
 
+## Les personnages
+
+- **Perdican** : vingt et un ans, il revient docteur de Paris. Charmant, généreux, mais orgueilleux.
+- **Camille** : dix-huit ans, sa cousine, élevée au couvent. Les religieuses lui ont appris à se méfier des hommes.
+- **Rosette** : sœur de lait de Camille, jeune paysanne naïve. Perdican la courtise pour rendre Camille jalouse.
+- **Le Baron** : père de Perdican, qui veut marier les deux cousins.
+- **Maître Blazius** et **Maître Bridaine** : le gouverneur de Perdican et le curé, deux ivrognes grotesques.
+- **Dame Pluche** : la gouvernante de Camille, sèche et ridicule.
+- **Le Chœur** : groupe de paysans qui commente l'action, héritage du théâtre grec.
+
+Le mélange des personnages dit le mélange des registres : les fantoches comiques encadrent un drame qui finit par une mort.
+
 ## Le parcours : Les jeux du cœur et de la parole
 
 Au théâtre, l'amour passe par le langage : aveux, refus, provocations, sous-entendus. Le parcours compare Musset à d'autres dramaturges (Marivaux surtout) pour voir comment la parole fait naître, cacher ou détruire l'amour.

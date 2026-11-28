@@ -45,6 +45,13 @@ Thérèse s'ennuie à mourir dans une mercerie obscure, mariée à son cousin ma
 - **Le regard** : celui de Mme Raquin, immobile et accusateur.
 - **La méthode naturaliste** : observer comment des tempéraments réagissent dans un milieu.
 
+## Document : le passage du Pont-Neuf
+
+> « Au bout de la rue Guénégaud, lorsqu'on vient des quais, on trouve le passage du Pont-Neuf, une sorte de corridor étroit et sombre qui va de la rue Mazarine à la rue de Seine. »
+> <cite>Émile Zola, Thérèse Raquin, chapitre 1 (1867)</cite>
+
+**Ce que montre ce document** : le roman s'ouvre comme un guide de Paris, avec des noms de rues réels : c'est la précision **réaliste**. Mais aussitôt, le lieu est qualifié d'« étroit et sombre ». La suite de la description parle de dalles humides, d'une lumière blafarde, de boutiques obscures : le passage ressemble à un tombeau. Pour Zola, le **milieu** agit sur les êtres : enfermée dans cet endroit, Thérèse étouffe, et son désir éclate avec d'autant plus de violence. Le décor annonce le drame.
+
 ## Le parcours : Anatomie des passions
 
 <div class="etape o">
