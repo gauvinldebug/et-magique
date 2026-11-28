@@ -88,6 +88,21 @@ Un mouvement **rectiligne uniforme** est le seul pour lequel le **vecteur** vite
 
 <div class="labo" data-labo="chrono"></div>
 
+## Exemple guidé
+
+Une chronophotographie montre une bille qui roule : les positions sont alignées, espacées de $6{,}0\ \mathrm{cm}$, prises toutes les $\tau = 0{,}10\ \mathrm{s}$. Décris son mouvement dans le référentiel du sol.
+
+1. **La trajectoire** : les points sont alignés, le mouvement est **rectiligne**.
+2. **L'espacement** : il est constant, la bille parcourt la même distance pendant chaque intervalle. Le mouvement est **uniforme**.
+3. **La vitesse** au point $M_4$ : $v_4 \approx \dfrac{M_3M_5}{2\tau} = \dfrac{0{,}12}{0{,}20} = 0{,}60\ \mathrm{m/s}$.
+4. **Le vecteur vitesse** : il a la direction de la trajectoire, le sens du mouvement, et une longueur de 3 cm si l'échelle est $1\ \mathrm{cm}$ pour $0{,}20\ \mathrm{m/s}$.
+
+Le même calcul en chaque point donne $0{,}60\ \mathrm{m/s}$ : les vecteurs vitesse sont tous identiques, c'est la signature d'un mouvement rectiligne uniforme.
+
+## Retour au problème
+
+Dans le référentiel du train, <mark>le passager est immobile</mark>, et son café aussi. Dans le référentiel du sol, il file à 300 km/h, soit environ 83 m/s. Les deux descriptions sont justes : un mouvement n'a de sens que par rapport à un référentiel.
+
 ## Les pièges
 
 - Toujours **préciser le référentiel** avant de décrire un mouvement.

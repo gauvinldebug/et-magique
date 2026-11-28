@@ -101,6 +101,22 @@ Une mole de méthane pèse 16 g. On retrouve le pouvoir calorifique : $804 / 0{,
 
 Toute combustion d'un combustible carboné rejette du $\mathrm{CO_2}$, gaz à effet de serre. Brûler du pétrole, du gaz ou du charbon libère du carbone stocké sous terre depuis des millions d'années. Brûler de la biomasse (bois, biocarburant) rejette du carbone que la plante avait capté récemment, ce qui pèse moins sur le bilan, à condition de replanter.
 
+## Exemple guidé
+
+Calcule l'énergie molaire de combustion de l'éthanol, $\mathrm{C_2H_6O} + 3\,\mathrm{O_2} \rightarrow 2\,\mathrm{CO_2} + 3\,\mathrm{H_2O}$, avec les énergies de liaison du tableau.
+
+1. **Les liaisons de l'éthanol** $\mathrm{CH_3{-}CH_2{-}OH}$ : 5 $\mathrm{C{-}H}$, 1 $\mathrm{C{-}C}$, 1 $\mathrm{C{-}O}$, 1 $\mathrm{O{-}H}$.
+2. **Liaisons cassées** : $5 \times 415 + 348 + 358 + 463 + 3 \times 498 = 4\,738\ \mathrm{kJ}$.
+3. **Liaisons formées** : 4 $\mathrm{C{=}O}$ et 6 $\mathrm{O{-}H}$, soit $4 \times 804 + 6 \times 463 = 5\,994\ \mathrm{kJ}$.
+4. **Le bilan** : $E_r = 4\,738 - 5\,994 = -1\,256\ \mathrm{kJ \cdot mol^{-1}}$. La réaction est exothermique.
+5. **Le pouvoir calorifique** : $\dfrac{1\,256}{0{,}046} \approx 27\ 000\ \mathrm{kJ \cdot kg^{-1}}$, environ $27\ \mathrm{MJ \cdot kg^{-1}}$.
+
+L'éthanol libère près de deux fois moins d'énergie par kilogramme que le méthane : sa molécule contient déjà un atome d'oxygène, elle est « à moitié brûlée ».
+
+## Retour au problème
+
+<mark>L'énergie vient de la différence entre les liaisons cassées et les liaisons formées.</mark> Les liaisons de $\mathrm{CO_2}$ et de l'eau sont plus solides que celles du combustible et du dioxygène : en les formant, on libère plus d'énergie qu'on en a dépensé pour casser les autres.
+
 ## Les pièges
 
 - Équilibrer **O en dernier**.

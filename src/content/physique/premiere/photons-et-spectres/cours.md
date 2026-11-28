@@ -93,6 +93,19 @@ $$
 
 C'est ainsi qu'on sait de quoi sont faites les étoiles : leur lumière traverse leur atmosphère, et les raies noires du spectre disent quels atomes s'y trouvent.
 
+## Exemple guidé
+
+La lampe au sodium émet une raie à $\lambda = 589\ \mathrm{nm}$. Calcule l'énergie d'un photon, en joules puis en électronvolts. Données : $h = 6{,}63 \times 10^{-34}\ \mathrm{J \cdot s}$, $c = 3{,}00 \times 10^8\ \mathrm{m/s}$, $1\ \mathrm{eV} = 1{,}60 \times 10^{-19}\ \mathrm{J}$.
+
+1. **La formule** : $E = \dfrac{hc}{\lambda}$, avec $\lambda$ en mètres, $589 \times 10^{-9}\ \mathrm{m}$.
+2. **Le calcul** : $E = \dfrac{6{,}63 \times 10^{-34} \times 3{,}00 \times 10^8}{589 \times 10^{-9}} \approx 3{,}38 \times 10^{-19}\ \mathrm{J}$.
+3. **En électronvolts** : $\dfrac{3{,}38 \times 10^{-19}}{1{,}60 \times 10^{-19}} \approx 2{,}11\ \mathrm{eV}$.
+4. **La transition** : dans l'atome de sodium, le niveau fondamental est à $-5{,}14\ \mathrm{eV}$ et le premier niveau excité à $-3{,}03\ \mathrm{eV}$. L'écart vaut exactement $2{,}11\ \mathrm{eV}$.
+
+## Retour au problème
+
+<mark>L'électron ne peut descendre que d'une marche précise de l'escalier</mark> : le photon émis a toujours la même énergie, donc la même couleur. Chaque élément a son propre escalier, et donc ses propres raies : un spectre est la signature d'un atome.
+
 ## Les pièges
 
 - $\lambda$ en **mètres** dans $E = hc/\lambda$ : $500\ \mathrm{nm} = 5{,}00 \times 10^{-7}\ \mathrm{m}$.

@@ -91,6 +91,20 @@ Pour utiliser un capteur, on réalise d'abord un **étalonnage** : on mesure sa 
 
 </div>
 
+## Exemple guidé
+
+Un générateur de $6{,}0\ \mathrm{V}$ alimente, en série, une résistance $R = 100\ \Omega$ et une lampe. On mesure $2{,}0\ \mathrm{V}$ aux bornes de la résistance. Trouve l'intensité et la tension aux bornes de la lampe.
+
+1. **La loi d'Ohm** pour la résistance : $\cvert{I} = \dfrac{\cbleu{U}}{\corange{R}} = \dfrac{2{,}0}{100} = 0{,}020\ \mathrm{A}$, soit 20 mA.
+2. **En série**, l'intensité est la même partout : la lampe est aussi traversée par 20 mA.
+3. **La loi des mailles** : la tension du générateur se partage, $U_{\text{lampe}} = 6{,}0 - 2{,}0 = 4{,}0\ \mathrm{V}$.
+
+On ne peut pas appliquer la loi d'Ohm à la lampe : sa caractéristique n'est pas une droite.
+
+## Retour au problème
+
+Une **thermistance** est une résistance qui change avec la température. Placée dans le circuit, elle modifie la tension à ses bornes quand la pièce refroidit. <mark>Le thermostat lit cette tension et allume le chauffage</mark>. Le lampadaire fait pareil avec une photorésistance, sensible à la lumière.
+
 ## Les pièges
 
 - Ampèremètre **en série**, voltmètre **en dérivation**.

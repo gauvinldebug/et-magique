@@ -75,6 +75,21 @@ L'absorbance est **proportionnelle** à la concentration de l'espèce colorée.
 
 <div class="labo" data-labo="beer"></div>
 
+## Exemple guidé
+
+Une recette demande $0{,}050\ \mathrm{mol}$ d'éthanol liquide ($M = 46\ \mathrm{g/mol}$, masse volumique $0{,}79\ \mathrm{g/mL}$). Quel volume prélever ? Puis une solution colorée a une absorbance de 0,30 ; une solution étalon à $2{,}0 \times 10^{-3}\ \mathrm{mol/L}$ donne 0,40. Quelle est sa concentration ?
+
+1. **La masse** : $m = n \times M = 0{,}050 \times 46 = 2{,}3\ \mathrm{g}$.
+2. **Le volume** : $V = \dfrac{m}{\rho} = \dfrac{2{,}3}{0{,}79} \approx 2{,}9\ \mathrm{mL}$, qu'on prélève à la pipette graduée.
+3. **La loi de Beer-Lambert** : l'absorbance est proportionnelle à la concentration, $A = k \times c$. L'étalon donne $k = \dfrac{0{,}40}{2{,}0 \times 10^{-3}} = 200\ \mathrm{L/mol}$.
+4. **La concentration inconnue** : $c = \dfrac{0{,}30}{200} = 1{,}5 \times 10^{-3}\ \mathrm{mol/L}$.
+
+En pratique, on trace une droite d'étalonnage avec plusieurs solutions, plutôt qu'avec une seule : on repère ainsi une mesure aberrante.
+
+## Retour au problème
+
+<mark>La masse molaire fait le lien entre la balance et le nombre de moles</mark>, comme le poids d'une vis permet de compter un sac de vis. Pour une solution colorée, le spectrophotomètre mesure l'absorbance, et la droite d'étalonnage donne la concentration sans rien peser.
+
 ## Les pièges
 
 - $n = m/M$ : la masse en **grammes** si $M$ est en $\mathrm{g \cdot mol^{-1}}$.

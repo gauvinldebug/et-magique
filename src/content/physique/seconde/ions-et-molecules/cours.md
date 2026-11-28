@@ -87,6 +87,21 @@ $$
 
 Un verre de 200 g d'eau contient $N = 0{,}200 / 3{,}0 \times 10^{-26} \approx 6{,}7 \times 10^{24}$ molécules, soit $n \approx 11\ \mathrm{mol}$.
 
+## Exemple guidé
+
+Une cuillère contient $5{,}0\ \mathrm{g}$ de sucre (saccharose, $\mathrm{C_{12}H_{22}O_{11}}$). Combien de molécules, et quelle quantité de matière ?
+
+1. **Les nucléons d'une molécule** : $12 \times 12 + 22 \times 1 + 11 \times 16 = 342$.
+2. **La masse d'une molécule** : $m = 342 \times 1{,}67 \times 10^{-27} \approx 5{,}71 \times 10^{-25}\ \mathrm{kg}$.
+3. **Le nombre de molécules** : $N = \dfrac{5{,}0 \times 10^{-3}}{5{,}71 \times 10^{-25}} \approx 8{,}8 \times 10^{21}$.
+4. **La quantité de matière** : $n = \dfrac{N}{N_A} = \dfrac{8{,}8 \times 10^{21}}{6{,}02 \times 10^{23}} \approx 1{,}5 \times 10^{-2}\ \mathrm{mol}$.
+
+Attention aux unités : la masse de l'échantillon doit être en kilogrammes, comme celle de la molécule.
+
+## Retour au problème
+
+Le sodium ($Z = 11$) perd son électron de la couche 3 et devient $\mathrm{Na^+}$, avec la configuration du néon. Le chlore ($Z = 17$) gagne un électron et devient $\mathrm{Cl^-}$, comme l'argon. <mark>Dans le sel, chaque ion a la stabilité d'un gaz noble</mark> : c'est pour ça qu'il ne réagit plus.
+
 ## Les pièges
 
 - **Perdre** des électrons donne un ion **positif**.

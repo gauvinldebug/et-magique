@@ -86,6 +86,19 @@ Conséquences :
 - Deux points à la **même profondeur** dans le même liquide ont la **même pression**, quelle que soit la forme du récipient.
 - La surface libre d'un liquide au repos est **horizontale**, et le niveau est le même dans des vases reliés entre eux (vases communicants).
 
+## Exemple guidé
+
+Quelle est la pression au fond d'une piscine de 4,0 m ? Puis un paquet de chips de 1,0 L, fermé au niveau de la mer ($1\,013\ \mathrm{hPa}$), monte en montagne où la pression vaut $800\ \mathrm{hPa}$. Quel volume prendrait l'air qu'il contient, à température constante ?
+
+1. **La loi de la statique des fluides** : $p_B - p_A = \rho g (z_A - z_B)$. Avec $\rho = 1\,000\ \mathrm{kg/m^3}$ et 4,0 m de profondeur : $\Delta p = 1\,000 \times 9{,}8 \times 4{,}0 = 39\,200\ \mathrm{Pa}$.
+2. **La pression au fond** : $p = 101\,300 + 39\,200 \approx 1{,}41 \times 10^5\ \mathrm{Pa}$, presque 1,4 fois la pression de surface.
+3. **La loi de Mariotte** : $p_1V_1 = p_2V_2$, donc $V_2 = \dfrac{1\,013 \times 1{,}0}{800} \approx 1{,}27\ \mathrm{L}$.
+4. **Conclusion** : l'air du paquet voudrait occuper 27 % de volume en plus.
+
+## Retour au problème
+
+<mark>Sous l'eau, chaque mètre ajoute le poids d'une colonne d'eau</mark> au-dessus de tes oreilles : à 4 m, la pression a augmenté de près de 40 %. En montagne, il y a moins d'air au-dessus du paquet : la pression extérieure baisse, et l'air enfermé pousse sur les parois.
+
 ## Les pièges
 
 - Les pressions en **pascals** dans les formules, pas en bars ni en hectopascals.

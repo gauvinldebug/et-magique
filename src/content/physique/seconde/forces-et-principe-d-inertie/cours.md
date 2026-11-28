@@ -66,6 +66,22 @@ Conséquences :
 - Un livre posé sur une table : poids et réaction se compensent, $\vec{R} = -\vec{P}$.
 - Un parachutiste qui descend à vitesse constante : son poids est compensé par les frottements de l'air.
 
+## Exemple guidé
+
+Un livre de masse $m = 0{,}50\ \mathrm{kg}$ est posé, immobile, sur une table. Quelles forces s'exercent sur lui, et que vaut chacune ?
+
+1. **Le système** : le livre. Le référentiel : la table, considérée comme fixe.
+2. **Les actions** : la Terre agit à distance (le **poids** $\vec{P}$), la table agit par contact (la **réaction** $\vec{R}$).
+3. **Le poids** : vertical, vers le bas, $P = mg = 0{,}50 \times 9{,}8 = 4{,}9\ \mathrm{N}$.
+4. **Le principe d'inertie** : le livre est immobile, donc les forces se compensent, $\vec{P} + \vec{R} = \vec{0}$.
+5. **La réaction** : verticale, vers le haut, et $R = 4{,}9\ \mathrm{N}$.
+
+On représente les deux vecteurs avec la même longueur, en sens opposés, partant du centre du livre.
+
+## Retour au problème
+
+La boîte s'arrête parce que <mark>le frottement du sol la freine</mark> : ce n'est pas l'absence de poussée. La sonde, loin de tout astre, ne subit presque aucune force. D'après le principe d'inertie, elle garde un mouvement rectiligne uniforme, sans moteur.
+
 ## Les pièges
 
 - Masse (kg) et poids (N) : ce n'est pas la même grandeur. La masse ne change pas sur la Lune, le poids si.

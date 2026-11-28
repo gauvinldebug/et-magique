@@ -85,6 +85,21 @@ Il ne faut jamais confondre :
 | élongation d'un **point** en fonction du temps | $t$ | la période $T$ |
 | aspect du **milieu** à un instant donné | $x$ | la longueur d'onde $\lambda$ |
 
+## Exemple guidé
+
+Des vagues de fréquence $f = 2{,}0\ \mathrm{Hz}$ ont une longueur d'onde $\lambda = 0{,}30\ \mathrm{m}$. Une feuille flotte à 1,2 m du point d'impact. Calcule la célérité, puis le retard avec lequel la feuille se met à bouger.
+
+1. **La célérité** : $v = \lambda \times f = 0{,}30 \times 2{,}0 = 0{,}60\ \mathrm{m/s}$.
+2. **Le retard** : $\tau = \dfrac{d}{v} = \dfrac{1{,}2}{0{,}60} = 2{,}0\ \mathrm{s}$.
+3. **La période** : $T = \dfrac{1}{f} = 0{,}50\ \mathrm{s}$. Une fois atteinte, la feuille monte et descend deux fois par seconde.
+4. **Ce que montrent les deux graphes** : en fonction du temps, on lit la période $T$ ; en fonction de la position, on lit la longueur d'onde $\lambda$.
+
+Le retard dépend de la distance, la période non : tous les points touchés vibrent au même rythme que la source.
+
+## Retour au problème
+
+La feuille danse sur place, elle n'est pas emportée. <mark>Ce qui voyage, c'est la perturbation et son énergie, pas la matière.</mark> De même, l'air de ta bouche reste près de toi : seule la compression se transmet de proche en proche jusqu'à l'oreille du voisin.
+
 ## Les pièges
 
 - Une onde ne déplace pas la matière : le bouchon reste sur place.
