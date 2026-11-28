@@ -17,7 +17,7 @@ const NOMS = Object.fromEntries(MATIERES.map((m) => [m.slug, m.nom]));
     <div class="perso-choix" data-choix role="group" aria-labelledby="perso-q"></div>
     <div class="perso-pied">
       <button type="button" class="perso-retour" data-retour>Retour</button>
-      <button type="button" class="perso-effacer" data-effacer hidden>Effacer mes réponses</button>
+      <button type="button" class="perso-effacer" data-effacer hidden>Effacer les filtres</button>
       <button type="button" class="btn" data-suivant>Suivant</button>
     </div>
   </div>
@@ -65,7 +65,7 @@ const NOMS = Object.fromEntries(MATIERES.map((m) => [m.slug, m.nom]));
       choix.classList.toggle('serre', q === 'specialites');
       $<HTMLElement>('[data-barre]').innerHTML = liste.map((_, i) => `<i class="${i <= etape ? 'fait' : ''}"></i>`).join('');
       $<HTMLElement>('[data-retour]').hidden = etape === 0;
-      $<HTMLElement>('[data-effacer]').hidden = etape !== 0 || !lire();
+      $<HTMLElement>('[data-effacer]').hidden = !lire();
       $<HTMLElement>('.perso-pied').hidden = etape === 0 && !lire();
       if (q === 'classe') {
         $<HTMLElement>('[data-q]').textContent = 'Tu es en quelle classe ?';
@@ -118,6 +118,7 @@ const NOMS = Object.fromEntries(MATIERES.map((m) => [m.slug, m.nom]));
       document.querySelectorAll<HTMLElement>('[data-profil-libelle]').forEach((e) => {
         e.textContent = p ? `Mon profil : ${COURT[p.classe] ?? p.classe}` : 'Personnaliser';
       });
+      document.querySelectorAll<HTMLElement>('[data-profil-effacer]').forEach((e) => (e.hidden = !p));
     }
 
     $<HTMLButtonElement>('[data-suivant]').addEventListener('click', () => {
@@ -137,7 +138,11 @@ const NOMS = Object.fromEntries(MATIERES.map((m) => [m.slug, m.nom]));
     dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
     document.addEventListener('click', (e) => {
       const b = (e.target as HTMLElement).closest('[data-profil-ouvrir]');
-      if (b) { e.preventDefault(); ouvrir(); }
+      if (b) { e.preventDefault(); ouvrir(); return; }
+      if ((e.target as HTMLElement).closest('[data-profil-effacer]')) {
+        ecrire(null);
+        dispatchEvent(new Event('profil-change'));
+      }
     });
     addEventListener('profil-change', libelles);
     libelles();
