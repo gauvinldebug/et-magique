@@ -1,10 +1,10 @@
 // Toutes les heures : si une nouvelle vidéo est sortie sur la chaîne, on reconstruit le site
 // (le build lit le flux de la chaîne et rattache la vidéo à son chapitre, voir src/lib/youtube.ts).
-// Réglages Netlify : BUILD_HOOK_URL (Build hook du site), YOUTUBE_CHANNEL_ID (facultatif, sinon trouvé via @mathsetmagique).
+// Réglages Netlify : BUILD_HOOK_URL (Build hook du site), YOUTUBE_CHANNEL_ID (facultatif, sinon trouvé via l'adresse de la chaîne).
 import type { Config } from '@netlify/functions';
 import { store } from '../lib/outils';
 
-const HANDLE = 'https://www.youtube.com/@mathsetmagique';
+const HANDLE = 'https://www.youtube.com/channel/UChNsi3Kbyr6fey6cAJy6I5A';
 
 export default async () => {
   const hook = process.env.BUILD_HOOK_URL;

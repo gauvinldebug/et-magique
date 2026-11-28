@@ -1,6 +1,6 @@
 // Les vidéos de la chaîne, lues dans son flux RSS public au moment de construire le site.
 // Une vidéo est rattachée à un chapitre si sa description contient le lien du chapitre
-// (etmagique.fr/r/terminale/suites-et-recurrence, /qr/… ou /maths/…), sinon si son titre contient le titre du chapitre.
+// (astrolabcours.fr/r/terminale/suites-et-recurrence, /qr/… ou /maths/…), sinon si son titre contient le titre du chapitre.
 // Une fonction planifiée (netlify/functions/verifier-youtube.ts) relance la construction quand une vidéo sort.
 import { MATIERES } from '../data/site';
 

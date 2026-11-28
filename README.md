@@ -1,6 +1,6 @@
-# Et Magique · le site
+# Astrolab Cours · le site
 
-Le site des chaînes YouTube « … et Magique », en commençant par **Maths et Magique** : `etmagique.fr/maths/…`.
+Le site de la chaîne YouTube **Astrolab Cours** (@astrolabcours) : `astrolabcours.fr/maths/…`. En attendant le domaine, le site tourne sur `et-magique.etmagique.workers.dev`.
 Gratuit, sans compte, sans publicité, sans cookie de suivi.
 
 ## Ce qu'il y a dedans
@@ -41,8 +41,8 @@ Le projet Cloudflare « et-magique » est un **Worker** relié au dépôt GitHub
 1. dash.cloudflare.com → *Workers & Pages* → *Create* → *Pages* → *Connect to Git* → `et-magique`. Preset Astro, build `npm run build`, dossier `dist`, variable `NODE_VERSION=22`.
 2. *Settings → Runtime → Compatibility flags* : `nodejs_compat` (production et preview).
 3. *Storage & Databases → KV* : créer un espace (par ex. `et-magique-donnees`), puis *Settings → Bindings → KV namespace* : nom de variable `DONNEES`.
-4. *Settings → Variables and Secrets* : les variables de `.env.example` (clés en « Secret »), dont `SITE_URL=https://etmagique.fr`.
-5. *Custom domains* : `etmagique.fr` et `www.etmagique.fr` (redirection www → racine : *Rules → Redirect Rules*, modèle « WWW to root »).
+4. *Settings → Variables and Secrets* : les variables de `.env.example` (clés en « Secret »), dont `SITE_URL=https://astrolabcours.fr`.
+5. *Custom domains* : `astrolabcours.fr` et `www.astrolabcours.fr` (redirection www → racine : *Rules → Redirect Rules*, modèle « WWW to root »).
 6. Données de l'ancien site : se connecter à `/admin` sur la nouvelle adresse, onglet Inscrits, bouton « Récupérer les données de l'ancien site » (même `ADMIN_SECRET` des deux côtés).
 
 Les fonctions de l'API restent écrites dans `netlify/functions/` ; `functions/api/` (Cloudflare) les appelle via `cloudflare/adaptateur.ts`, et Cloudflare KV remplace Netlify Blobs. Les liens courts `/r/` et `/qr/` et les en-têtes sont dans `public/_redirects` et `public/_headers`. Chaque fusion dans `main` est mise en ligne (500 constructions gratuites par mois).

@@ -3,7 +3,7 @@ layout: ../layouts/Texte.astro
 titre: À propos
 ---
 
-**Et Magique**, c'est une chaîne YouTube et ce site, pour comprendre les cours de la 6e à la terminale : les maths d'abord, puis la physique-chimie et les SVT.
+**Astrolab Cours**, c'est une chaîne YouTube et ce site, pour comprendre les cours de la 6e à la terminale : les maths d'abord, puis la physique-chimie et les SVT.
 
 Chaque chapitre suit le même chemin : une **vidéo** qui explique avec des images (des dominos pour la récurrence, par exemple), le **cours** écrit, des **exercices corrigés étape par étape**, et un **QCM** pour vérifier que c'est compris.
 

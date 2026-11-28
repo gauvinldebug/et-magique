@@ -13,38 +13,38 @@ const { matiere } = Astro.props;
 // Les textes de l'accueil d'une matière.
 const TEXTES: Record<string, { titre: string; description: string; h1: string; chapeau: string }> = {
   maths: {
-    titre: 'Maths et Magique : les maths de la 6e à la terminale, enfin claires',
-    description: 'Maths et Magique : tout le programme de maths de la 6e à la terminale en vidéo, avec cours, exercices corrigés pas à pas, QCM, fiches et annales du bac. Gratuit, sans compte, sans publicité.',
+    titre: 'Maths : de la 6e à la terminale, enfin claires · Astrolab Cours',
+    description: 'Astrolab Cours : tout le programme de maths de la 6e à la terminale en vidéo, avec cours, exercices corrigés pas à pas, QCM, fiches et annales du bac. Gratuit, sans compte, sans publicité.',
     h1: 'Tout le programme de maths, expliqué simplement.',
     chapeau: 'De la 6e à la terminale, options comprises. Vidéo, cours, exercices corrigés et QCM pour chaque chapitre. Gratuit, sans compte, sans publicité.',
   },
   physique: {
-    titre: 'Physique-chimie et Magique : la physique-chimie de la 6e à la terminale, enfin claire',
+    titre: 'Physique-chimie : de la 6e à la terminale, enfin claire · Astrolab Cours',
     description: 'Tout le programme de physique-chimie de la 6e à la terminale : cours avec une image pour chaque notion, exercices corrigés pas à pas, QCM et fiches à imprimer. Gratuit, sans compte, sans publicité.',
     h1: 'Toute la physique-chimie, expliquée simplement.',
     chapeau: 'De la 6e (sciences et technologie) à la terminale spécialité, avec la partie physique-chimie de l\'enseignement scientifique. Cours, exercices corrigés et QCM pour chaque chapitre. Gratuit, sans compte, sans publicité.',
   },
   svt: {
-    titre: 'SVT et Magique : les SVT du lycée, enfin claires',
+    titre: 'SVT : le lycée, enfin clair · Astrolab Cours',
     description: 'Le programme de SVT du lycée, seconde, spécialité de première et terminale, enseignement scientifique : cours avec une image pour chaque notion, exercices corrigés pas à pas, QCM et fiches à imprimer. Gratuit, sans compte, sans publicité.',
     h1: 'Les SVT, expliquées simplement.',
     chapeau: 'De la 6e à la terminale spécialité, avec la partie SVT de l\'enseignement scientifique. Cours, exercices corrigés et QCM pour chaque chapitre. Gratuit, sans compte, sans publicité.',
   },
   nsi: {
-    titre: 'NSI et Magique : SNT et NSI au lycée, enfin claires',
+    titre: 'SNT et NSI au lycée, enfin claires · Astrolab Cours',
     description: 'SNT de seconde et spécialité NSI de première et terminale : cours avec du code Python commenté, exercices corrigés pas à pas, QCM et fiches à imprimer. Gratuit, sans compte, sans publicité.',
     h1: 'L\'informatique, expliquée simplement.',
     chapeau: 'SNT en seconde, spécialité NSI en première et en terminale. Cours, code Python commenté, exercices corrigés et QCM pour chaque chapitre. Gratuit, sans compte, sans publicité.',
   },
   technologie: {
-    titre: 'Techno et Magique : la technologie au collège, enfin claire',
+    titre: 'Technologie au collège, enfin claire · Astrolab Cours',
     description: 'Le programme de technologie du collège, de la 5e à la 3e : objets techniques, énergie, programmation, réseaux. Cours, exercices corrigés pas à pas, QCM et fiches à imprimer. Gratuit, sans compte, sans publicité.',
     h1: 'La technologie, expliquée simplement.',
     chapeau: 'De la 5e à la 3e : objets techniques, énergie, programmation et réseaux. Cours, exercices corrigés et QCM pour chaque chapitre. Gratuit, sans compte, sans publicité.',
   },
 };
 const tx = TEXTES[matiere.slug] ?? {
-  titre: `${matiere.nom} et Magique : cours, exercices corrigés et QCM ${etendueTexte(matiere.slug)}`,
+  titre: `${matiere.nom} : cours, exercices corrigés et QCM ${etendueTexte(matiere.slug)} · Astrolab Cours`,
   description: `Le programme de ${nomDans(matiere.slug)} ${etendueTexte(matiere.slug)} : cours clairs, exercices corrigés pas à pas, QCM et fiches à imprimer. Gratuit, sans compte, sans publicité.`,
   h1: matiere.accroche ?? `${matiere.nom}, expliqué simplement.`,
   chapeau: matiere.chapeau ?? `Tout le programme, ${etendueTexte(matiere.slug)}. Cours, exercices corrigés et QCM pour chaque chapitre. Gratuit, sans compte, sans publicité.`,
@@ -96,7 +96,7 @@ const niveauxDefi = niveauxDe(matiere.slug).filter((n) => publiesIci.some((c) =>
         <a class="btn" href={`/${matiere.slug}/planning-bac/`}>Recevoir mon planning</a>
       </div>
       )}
-      {matiere.youtube && <Chaine url={matiere.youtube} nom={`${matiere.nom} et Magique`} />}
+      {matiere.youtube && <Chaine url={matiere.youtube} nom={`de ${matiere.nomLong ?? matiere.nom.toLowerCase()}`} />}
     </div>
   </div>
 </Base>

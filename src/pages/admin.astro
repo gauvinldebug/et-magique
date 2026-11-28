@@ -47,7 +47,7 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL;
             <h2>Brancher les statistiques (gratuit, 10 minutes)</h2>
             <ol class="adm-etapes">
               <li>Crée un compte gratuit sur <a href="https://cloud.umami.is/signup" target="_blank" rel="noopener">cloud.umami.is</a> (offre Hobby).</li>
-              <li><b>Settings › Websites › Add website</b> : nom « Et Magique », domaine <code>etmagique.fr</code>. Copie le <b>Website ID</b>.</li>
+              <li><b>Settings › Websites › Add website</b> : nom « Astrolab Cours », domaine <code>astrolabcours.fr</code>. Copie le <b>Website ID</b>.</li>
               <li>Dans ce site Umami : <b>Edit › Share URL</b>, active le partage et copie le lien.</li>
               <li>Cloudflare › Workers › <b>et-magique</b> › Settings › <b>Build › Variables</b> : ajoute <code>PUBLIC_UMAMI_ID</code> (le Website ID) et <code>PUBLIC_UMAMI_SHARE_URL</code> (le lien de partage). Type texte, pas secret.</li>
               <li>Relance un déploiement (Deployments › Retry). Le tableau s'affiche ici.</li>

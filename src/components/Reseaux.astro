@@ -1,6 +1,6 @@
 ---
 // Liens vers les réseaux de la matière (YouTube, Instagram). TikTok s'ajoutera ici quand le compte existera.
-import { matiere as getMatiere } from '../data/site';
+import { matiere as getMatiere, SITE } from '../data/site';
 interface Props { matiere?: string; libelles?: boolean }
 const { matiere = 'maths', libelles = false } = Astro.props;
 const m = getMatiere(matiere);
@@ -11,7 +11,7 @@ const liens = [
 ---
 <div class="reseaux">
   {liens.map((l) => (
-    <a href={l.href} target="_blank" rel="noopener" data-umami-event={`reseau-${l.nom.toLowerCase()}`} aria-label={`${m?.nom} et Magique sur ${l.nom} (nouvel onglet)`}>
+    <a href={l.href} target="_blank" rel="noopener" data-umami-event={`reseau-${l.nom.toLowerCase()}`} aria-label={`${SITE.nom} sur ${l.nom} (nouvel onglet)`}>
       <svg viewBox="0 0 24 24" aria-hidden="true" set:html={l.icone} />
       {libelles && <span>{l.nom}</span>}
     </a>

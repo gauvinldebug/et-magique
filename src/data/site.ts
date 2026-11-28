@@ -2,17 +2,20 @@
 
 export const SITE = {
   // Nom du site : le changer ici suffit pour l'accueil, le pied de page, les titres et les partages.
-  nom: 'Et Magique',
-  autresNoms: ['Maths et Magique', 'Maths & Magique', 'mathsetmagique'],
-  domaine: 'etmagique.fr',
-  url: 'https://etmagique.fr',
+  nom: 'Astrolab Cours',
+  autresNoms: ['Astrolab', 'astrolabcours', 'Maths et Magique', 'Et Magique'],
+  // Domaine à venir : tant qu'il n'est pas acheté, le site reste sur l'adresse workers.dev (astro.config.mjs).
+  domaine: 'astrolabcours.fr',
+  url: 'https://astrolabcours.fr',
+  // Même identifiant partout : YouTube, Instagram, TikTok.
+  handle: 'astrolabcours',
   // Contact affiché dans les mentions légales.
   contact: 'gauvinl@icloud.com',
 };
 
 export type Matiere = {
   slug: string;
-  nom: string; // premier mot du logo : « Maths » et Magique
+  nom: string; // nom de la matière, affiché à côté du logo
   couleur: string; // variable CSS de la matière
   youtube?: string; // URL de la chaîne
   youtubeId?: string; // identifiant de la chaîne (UC…), pour lire son flux RSS
@@ -30,7 +33,7 @@ export type Matiere = {
 };
 
 export const MATIERES: Matiere[] = [
-  { slug: 'maths', nom: 'Maths', couleur: 'var(--terme)', specialite: true, youtube: 'https://www.youtube.com/@mathsetmagique', youtubeId: 'UChNsi3Kbyr6fey6cAJy6I5A', instagram: 'https://www.instagram.com/maths_et_magique/', active: true, bac: true },
+  { slug: 'maths', nom: 'Maths', couleur: 'var(--terme)', specialite: true, youtube: 'https://www.youtube.com/channel/UChNsi3Kbyr6fey6cAJy6I5A', youtubeId: 'UChNsi3Kbyr6fey6cAJy6I5A', instagram: 'https://www.instagram.com/maths_et_magique/', active: true, bac: true },
   {
     slug: 'physique', specialite: true, nom: 'Physique-chimie', nomLong: 'physique-chimie', couleur: 'var(--physique)', active: true,
     niveaux: ['6e', '5e', '4e', '3e', 'seconde', 'premiere', 'terminale', 'ens-scientifique-premiere', 'ens-scientifique-terminale'],
@@ -149,7 +152,8 @@ export const niveauxDe = (slug: string): Niveau[] => {
   );
 };
 export const niveauDe = (matiereSlug: string, niveauSlug: string) => niveauxDe(matiereSlug).find((n) => n.slug === niveauSlug);
-/** « Maths et Magique », « Physique-chimie et Magique ». */
-export const marque = (slug: string) => `${matiere(slug)?.nom ?? 'Maths'} et Magique`;
+/** Le nom du site, le même pour toutes les matières : « Astrolab Cours ». */
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
+export const marque = (_slug?: string) => SITE.nom;
 /** « maths », « physique-chimie ». */
 export const nomDans = (slug: string) => { const m = matiere(slug); return m?.nomLong ?? m?.nom.toLowerCase() ?? 'maths'; };

@@ -1,5 +1,5 @@
 ---
-// etmagique.fr : la porte d'entrée. Une matière = une chaîne YouTube = un site.
+// astrolabcours.fr : la porte d'entrée. Une matière = une chaîne YouTube = un site.
 // Charte « Sommaire » : un manuel suisse, noir, blanc et un rouge ; l'accueil est le sommaire du programme.
 import Base from '../layouts/Base.astro';
 import Reseaux from '../components/Reseaux.astro';
@@ -128,7 +128,7 @@ const qr = abonnement ? await QRCode.toString(abonnement, { type: 'svg', margin:
           </svg>
           <div class="p-chaine-txt">
             <h2 id="t-chaine">Ne rate aucun nouveau chapitre.</h2>
-            <p>Abonne-toi à {principale.nom} et Magique sur YouTube pour être prévenu dès qu'une vidéo sort.</p>
+            <p>Abonne-toi à Astrolab Cours sur YouTube pour être prévenu dès qu'une vidéo sort.</p>
             <div class="a-cta">
               <a class="btn" href={abonnement} target="_blank" rel="noopener" data-umami-event="chaine-portail">S'abonner sur YouTube</a>
             </div>
