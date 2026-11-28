@@ -1045,10 +1045,11 @@ html[data-matiere="nsi"] .s-nav { --nav-fond: #1A1A40; }
 html[data-matiere="technologie"] .s-nav { --nav-fond: #C2185B; }
 .s-nav::after { content: ""; position: absolute; left: 0; right: 0; bottom: -8px; height: 8px; pointer-events: none;
   background: linear-gradient(90deg, var(--jaune) 0 22%, var(--rose) 22% 31%, #1A1A40 31% 34%, transparent 34% 66%, var(--jaune) 66% 69%, var(--rose) 69% 100%); }
+.s-nav .mega { color: var(--encre); }
 .s-nav .wordmark { color: #fff; }
-.s-nav nav a, .s-nav nav button { color: #fff; }
-.s-nav nav a:hover, .s-nav nav button:hover { background: rgba(255, 255, 255, .16); color: #fff; }
-.s-nav nav [aria-expanded="true"], .s-nav nav [aria-current="page"] { background: var(--jaune); color: #1A1A40; }
+.s-nav > .wrap > nav > a, .s-nav > .wrap > nav > button { color: #fff; }
+.s-nav > .wrap > nav > a:hover, .s-nav > .wrap > nav > button:hover { background: rgba(255, 255, 255, .16); color: #fff; }
+.s-nav > .wrap > nav > [aria-expanded="true"], .s-nav > .wrap > nav > [aria-current="page"] { background: var(--jaune); color: #1A1A40; }
 .s-nav .chev { border-color: currentColor; }
 .s-nav .burger span { background: #fff; box-shadow: 0 -5px 0 #fff, 0 5px 0 #fff; }
 .s-nav .btn-yt { background: #fff; color: #1A1A40; border-color: #fff; }

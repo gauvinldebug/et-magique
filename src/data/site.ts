@@ -125,7 +125,7 @@ export const niveau = (slug: string) => NIVEAUX.find((n) => n.slug === slug);
 /** Les niveaux d'une matière, avec ses sous-titres propres (6e : « sciences et technologie » en physique-chimie). */
 export const niveauxDe = (slug: string): Niveau[] => {
   const m = matiere(slug);
-  return NIVEAUX.filter((n) => !m?.niveaux || m.niveaux.includes(n.slug)).map((n) =>
+  return NIVEAUX.filter((n) => (m?.niveaux ? m.niveaux.includes(n.slug) : n.slug !== 'oeuvres-bac')).map((n) =>
     m?.sousTitres?.[n.slug] ? { ...n, sousTitre: m.sousTitres[n.slug] } : n,
   );
 };
