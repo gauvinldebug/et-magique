@@ -1,0 +1,144 @@
+---
+// Page d'une matière (et d'une classe dans cette matière) : un bandeau court, les classes en onglets,
+// la liste des chapitres de la classe choisie avec la progression, et à côté la chaîne, « Réviser » et le défi.
+// Sur /maths/, toutes les listes sont dans la page : la classe du profil s'ouvre, sinon la première en ligne.
+import Recherche from './Recherche.astro';
+import DefiDuJour from './DefiDuJour.astro';
+import { niveauxDe, type Matiere } from '../data/site';
+import { AFFICHES } from '../data/affiches';
+import { programmeNiveau } from '../lib/contenu';
+
+interface Props { matiere: Matiere; niveau?: string; h1: string; chapeau: string }
+const { matiere: m, niveau, h1, chapeau } = Astro.props;
+const base = `/${m.slug}`;
+const NIV = niveauxDe(m.slug);
+const listes = await Promise.all(NIV.map(async (n) => ({ n, liste: await programmeNiveau(m.slug, n.slug) })));
+const avec = listes.filter((x) => x.liste.some((c) => c.dispo));
+const ouvert = niveau ?? (avec.find((x) => x.n.slug === 'terminale') ?? avec[0] ?? listes[0])?.n.slug;
+const montrees = niveau ? listes.filter((x) => x.n.slug === niveau) : listes;
+const a = AFFICHES[m.slug] ?? { fond: 'var(--bleu)', txt: '#fff', forme: '' };
+const abonnement = m.youtube ? `${m.youtube}?sub_confirmation=1` : '';
+const LIMITE = 15;
+---
+<section class="mv-hero" style={`--fond:${a.fond};--txt:${a.txt}`}>
+  <span class="mv-forme" aria-hidden="true"><Fragment set:html={a.forme} /></span>
+  <div class="wrap mv-hero-in">
+    <h1>{h1}</h1>
+    <p>{chapeau}</p>
+    <div class="mv-actions">
+      {m.youtube && <a class="btn jaune" href={m.youtube} target="_blank" rel="noopener" data-umami-event="chaine-matiere">La chaîne YouTube</a>}
+      <div class="mv-rq"><Recherche id="rq-matiere" matiere={m.slug} compact placeholder={`Chercher en ${m.nom.toLowerCase()}`} /></div>
+    </div>
+  </div>
+</section>
+
+<nav class="mv-classes" aria-label="Classes">
+  <div class="wrap b-chips" data-mv-chips>
+    {NIV.map((n) => {
+      const vide = !avec.some((x) => x.n.slug === n.slug);
+      return <a class:list={['b-chip', { mute: vide }]} href={`${base}/${n.slug}/`} data-niv={n.slug} aria-current={n.slug === niveau ? 'page' : undefined}>{n.court}</a>;
+    })}
+  </div>
+</nav>
+
+<div class="wrap mv-corps" data-mv data-matiere={m.slug} data-fixe={niveau}>
+  <div class="mv-listes">
+    {montrees.map(({ n, liste }) => {
+      const dispo = liste.filter((c) => c.dispo);
+      return (
+        <section class="mv-liste" data-liste={n.slug} hidden={n.slug !== ouvert} aria-labelledby={`t-${n.slug}`}>
+          <div class="mv-tete">
+            {niveau ? <h2 class="b-h2" id={`t-${n.slug}`}>{n.nom}{n.sousTitre ? <span class="mv-sous"> · {n.sousTitre}</span> : null}</h2>
+                    : <h2 class="b-h2" id={`t-${n.slug}`}><a href={`${base}/${n.slug}/`}>{n.nom}</a>{n.sousTitre ? <span class="mv-sous"> · {n.sousTitre}</span> : null}</h2>}
+            {dispo.length > 0 && <span class="k" data-mv-compte={`${m.slug}/${n.slug}`} data-total={dispo.length}>{dispo.length} chapitre{dispo.length > 1 ? 's' : ''}</span>}
+          </div>
+          {dispo.length > 0 && <div class="mv-barre" aria-hidden="true"><i data-mv-barre={`${m.slug}/${n.slug}`}></i></div>}
+          <ol class="mv-ch" data-faits={`${m.slug}/${n.slug}`}>
+            {liste.map((c, i) => (
+              <li data-c={c.dispo ? c.slug : undefined} class:list={{ plus: !niveau && i >= LIMITE }}>
+                {c.dispo ? (
+                  <a href={`${base}/${n.slug}/${c.slug}/`}><em>{i + 1}</em><span>{c.titre}</span>{c.nouveau ? <small class="badge">Nouveau</small> : c.video ? <small>▶ vidéo</small> : null}</a>
+                ) : (
+                  <div class="later"><em>{i + 1}</em><span>{c.titre}</span><small>bientôt</small></div>
+                )}
+              </li>
+            ))}
+          </ol>
+          {!niveau && liste.length > LIMITE && <a class="mv-tout" href={`${base}/${n.slug}/`}>Les {liste.length} chapitres de {n.nom} →</a>}
+          {dispo.length === 0 && <p class="mv-vide">Les chapitres arrivent bientôt. <a href={`/demandes/?niveau=${n.slug}`}>Dis-nous lequel tu veux en premier.</a></p>}
+        </section>
+      );
+    })}
+  </div>
+
+  <aside class="mv-cote">
+    {m.youtube && (
+      <div class="b-carte jaune">
+        <span class="k">La chaîne</span>
+        <b>Une vidéo par chapitre.</b>
+        <a class="btn noir" href={abonnement} target="_blank" rel="noopener" data-umami-event="abonne-matiere">S'abonner</a>
+      </div>
+    )}
+    <div class="b-carte">
+      <span class="k">Réviser</span>
+      <ul class="mv-reviser">
+        {(niveau ? [niveau] : avec.map((x) => x.n.slug)).length > 0 && (
+          <li><a href={`${base}/${niveau ?? ouvert}/hasard/`} data-mv-hasard>10 questions au hasard</a></li>
+        )}
+        <li><a href={`${base}/fiches/`}>Fiches à imprimer</a></li>
+        {m.bac && <li><a href={`${base}/annales/`}>Annales du bac</a></li>}
+        {m.bac && <li><a href={`${base}/planning-bac/`}>Planning du bac par e‑mail</a></li>}
+        {m.encart && <li><a href={m.encart.lien}>{m.encart.bouton}</a></li>}
+      </ul>
+    </div>
+    <p class="mv-aide">Un chapitre te manque ? <a href={`/demandes/${niveau ? `?niveau=${niveau}` : ''}`}>Demande-le.</a></p>
+  </aside>
+</div>
+
+{avec.length > 0 && (
+  <div class="wrap mv-defi">
+    {niveau
+      ? (avec.some((x) => x.n.slug === niveau) && <DefiDuJour matiere={m.slug} niveaux={[{ slug: niveau, court: NIV.find((n) => n.slug === niveau)!.court }]} fixe={niveau} />)
+      : <DefiDuJour matiere={m.slug} niveaux={avec.map((x) => ({ slug: x.n.slug, court: x.n.court }))} />}
+  </div>
+)}
+
+<script>
+  import { lire } from '../scripts/profil';
+  const racine = document.querySelector<HTMLElement>('[data-mv]');
+  if (racine) {
+    const m = racine.dataset.matiere!;
+    // Progression : les chapitres cochés « terminé » sur cet appareil.
+    racine.querySelectorAll<HTMLElement>('[data-faits]').forEach((ol) => {
+      let faits: string[] = [];
+      try { faits = JSON.parse(localStorage.getItem('faits:' + ol.dataset.faits) || '[]'); } catch { /* rien */ }
+      ol.querySelectorAll<HTMLElement>('li[data-c]').forEach((li) => li.classList.toggle('fait', faits.includes(li.dataset.c!)));
+      const total = ol.querySelectorAll('li[data-c]').length;
+      const n = ol.querySelectorAll('li.fait').length;
+      const barre = racine.querySelector<HTMLElement>(`[data-mv-barre="${ol.dataset.faits}"]`);
+      if (barre) barre.style.width = total ? `${(100 * n) / total}%` : '0';
+      const compte = racine.querySelector<HTMLElement>(`[data-mv-compte="${ol.dataset.faits}"]`);
+      if (compte && n) compte.textContent = `${n} / ${total} faits`;
+    });
+    // Sur la page de la matière : ouvrir la classe du profil si elle a des chapitres.
+    if (!racine.dataset.fixe) {
+      const listes = [...racine.querySelectorAll<HTMLElement>('[data-liste]')];
+      const ouvrir = (niv: string) => {
+        const cible = listes.find((l) => l.dataset.liste === niv && l.querySelector('li[data-c]'));
+        if (!cible) return false;
+        listes.forEach((l) => (l.hidden = l !== cible));
+        document.querySelectorAll<HTMLAnchorElement>('[data-mv-chips] [data-niv]').forEach((a) => a.toggleAttribute('data-ouvert', a.dataset.niv === niv));
+        const h = document.querySelector<HTMLAnchorElement>('[data-mv-hasard]');
+        if (h) h.href = `/${m}/${niv}/hasard/`;
+        return true;
+      };
+      const p = lire();
+      const ouvert = listes.find((l) => !l.hidden)?.dataset.liste;
+      if (!(p && ouvrir(p.classe)) && ouvert) ouvrir(ouvert);
+    }
+    // La classe ouverte reste visible dans la rangée des classes (téléphone).
+    const actif = document.querySelector<HTMLElement>('[data-mv-chips] [aria-current], [data-mv-chips] [data-ouvert]');
+    const rangee = document.querySelector<HTMLElement>('[data-mv-chips]');
+    if (actif && rangee) rangee.scrollLeft = actif.offsetLeft - rangee.clientWidth / 2 + actif.clientWidth / 2;
+  }
+</script>

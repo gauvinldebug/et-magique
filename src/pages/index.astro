@@ -1,168 +1,130 @@
 ---
-// astrolabcours.fr : la porte d'entrée. Une matière = une chaîne YouTube = un site.
-// Charte « Sommaire » : un manuel suisse, noir, blanc et un rouge ; l'accueil est le sommaire du programme.
+// astrolabcours.fr : l'accueil. Le titre et la recherche, puis « Tu es en » (la classe) et les matières
+// de cette classe, la nouvelle vidéo et le défi du jour. Toutes les matières sont sur /matieres/.
 import Base from '../layouts/Base.astro';
-import Reseaux from '../components/Reseaux.astro';
-import Histoire from '../components/Histoire.astro';
-import Pied from '../components/Pied.astro';
-import QRCode from 'qrcode';
-import { MATIERES, SITE, etendueTexte } from '../data/site';
 import Recherche from '../components/Recherche.astro';
-import PourToi from '../components/PourToi.astro';
 import DerniereVideo from '../components/DerniereVideo.astro';
-import DosPuce from '../components/DosPuce.astro';
-import DosPoster from '../components/DosPoster.astro';
+import { MATIERES, SITE } from '../data/site';
+import { AFFICHES } from '../data/affiches';
 import { chapitresPublies } from '../lib/contenu';
 
-const principale = MATIERES.find((m) => m.active)!;
 const publies = await chapitresPublies();
-// Les dossiers de l'accueil : collège, lycée général (spécialités et tronc commun), puis les voies à venir.
-const NIV_COLLEGE = ['6e', '5e', '4e', '3e'];
-const NIV_LYCEE = ['seconde', 'premiere', 'terminale', 'premiere-tronc-commun', 'maths-complementaires', 'maths-expertes', 'ens-scientifique-premiere', 'ens-scientifique-terminale'];
-const TOUS = ['6e', '5e', '4e', '3e', 'seconde', 'premiere', 'terminale'];
-const a = (m: (typeof MATIERES)[number], niv: string[]) => (m.niveaux ?? TOUS).some((n) => niv.includes(n));
-const DOSSIERS = [
-  { id: 'college', nom: 'Collège', sous: '6e à 3e' },
-  { id: 'lycee', nom: 'Lycée général', sous: '2de à Tle' },
-  { id: 'techno', nom: 'Voie technologique', bientot: true, texte: 'STMG, STI2D, ST2S, STL… les matières propres à chaque série arriveront plus tard.' },
-  { id: 'pro', nom: 'Voie professionnelle', bientot: true, texte: 'les enseignements généraux du bac pro arriveront plus tard.' },
-  { id: 'agricole', nom: 'Lycée agricole', bientot: true, texte: 'la biologie-écologie et les matières des lycées agricoles arriveront plus tard.' },
+const CLASSES = [
+  { slug: '6e', court: '6e' }, { slug: '5e', court: '5e' }, { slug: '4e', court: '4e' }, { slug: '3e', court: '3e' },
+  { slug: 'seconde', court: '2de' }, { slug: 'premiere', court: '1re' }, { slug: 'terminale', court: 'Tle' },
 ];
-const college = { actives: MATIERES.filter((m) => m.active && a(m, NIV_COLLEGE)), bientot: MATIERES.filter((m) => !m.active && a(m, NIV_COLLEGE)) };
-const lycee = { actives: MATIERES.filter((m) => m.active && m.specialite), bientot: MATIERES.filter((m) => !m.active && m.specialite) };
-const SECONDE = MATIERES.filter((m) => m.active && m.specialite && (m.niveaux ?? TOUS).includes('seconde'));
-const troncActives = MATIERES.filter((m) => m.active && !m.specialite && a(m, ['seconde', 'premiere', 'terminale']));
-const tronc = MATIERES.filter((m) => !m.active && !m.specialite && a(m, ['seconde', 'premiere', 'terminale']));
-const nbDans = (slug: string, niv: string[]) => publies.filter((c) => c.matiere === slug && niv.includes(c.niveau)).length;
-const texte = (m: (typeof MATIERES)[number], niv: string[], plage: string) => `${nbDans(m.slug, niv)} chapitres, ${m.slug === 'nsi' ? 'SNT en seconde, puis spécialité' : m.slug === 'technologie' ? 'de la 5e à la 3e' : plage}`;
+const actives = MATIERES.filter((m) => m.active);
+// Pour chaque matière : le nombre de chapitres en ligne par classe.
+const tuiles = actives.map((m) => {
+  const par: Record<string, number> = {};
+  for (const c of CLASSES) par[c.slug] = publies.filter((p) => p.matiere === m.slug && p.niveau === c.slug).length;
+  const total = publies.filter((p) => p.matiere === m.slug).length;
+  const a = AFFICHES[m.slug] ?? { fond: 'var(--ink)', txt: '#fff', forme: '' };
+  return { m, par, total, a };
+}).filter((t) => t.total > 0);
+const principale = actives.find((m) => m.youtube)!;
 const abonnement = principale.youtube ? `${principale.youtube}?sub_confirmation=1` : '';
-const qr = abonnement ? await QRCode.toString(abonnement, { type: 'svg', margin: 1, errorCorrectionLevel: 'M', color: { dark: '#000000', light: '#FFFFFF' } }) : '';
-
 ---
-<Base titre={`${SITE.nom} : les cours de la 6e à la terminale, enfin clairs`} description={`${SITE.nom} : vidéos, cours, exercices corrigés et QCM de maths gratuits, de la 6e à la terminale et pour le bac. Sans compte, sans publicité.`} sansEntete>
-  <header class="ah" data-scroll>
-    <svg class="ah-formes" viewBox="0 0 800 760" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
-      <circle class="f-rond" cx="540" cy="250" r="330" fill="#F2E94E" />
-      <polygon class="f-tri" points="120,760 370,330 620,760" fill="#FF7AA8" />
-      <path class="f-courbe" d="M0 800 Q 360 -260 840 640" fill="none" stroke="#fff" stroke-width="10" pathLength="1" />
-      <rect class="f-carre" x="600" y="520" width="150" height="150" fill="#1A1A40" />
+<Base titre={`${SITE.nom} : les cours de la 6e à la terminale, enfin clairs`} description={`${SITE.nom} : vidéos, cours, exercices corrigés et QCM gratuits, de la 6e à la terminale et pour le bac. Sans compte, sans publicité.`} actif="accueil">
+  <section class="h-hero">
+    <svg class="h-formes" viewBox="0 0 400 300" preserveAspectRatio="xMaxYMin slice" aria-hidden="true">
+      <circle cx="330" cy="40" r="120" fill="#F2E94E" />
+      <polygon points="250,300 300,210 350,300" fill="#FF7AA8" />
     </svg>
-    <div class="wrap">
-      <div class="ah-tete">
-        <a class="wordmark" href="/" aria-label={`${SITE.nom}, accueil`}>{SITE.nom}</a>
-        <nav aria-label="Matières">
-          {MATIERES.filter((m) => m.active).map((m) => <a href={`/${m.slug}/`}>{m.nom}</a>)}
-        </nav>
-      </div>
-      <div class="ah-corps">
-        <h1>Les cours de la 6e à la terminale, enfin clairs.</h1>
-        <div class="ah-cta">
-          <a class="btn jaune grand" href="#matieres">Choisir ma matière</a>
-          <span>Gratuit, sans compte, sans publicité.</span>
-        </div>
-        <div class="ah-rq"><Recherche id="rq-site" matiere="toutes" placeholder="Cherche un chapitre dans toutes les matières" /></div>
+    <div class="wrap h-hero-in">
+      <h1>Les cours de la 6e à la terminale, enfin clairs.</h1>
+      <div class="h-rq"><Recherche id="rq-site" matiere="toutes" placeholder="Un chapitre, une notion…" /></div>
+      <p class="h-sous">Gratuit, sans compte, sans publicité.</p>
+    </div>
+  </section>
+
+  <section class="wrap h-mat" aria-labelledby="t-mat" data-accueil>
+    <div class="h-classe">
+      <p class="k" id="t-classe">Tu es en</p>
+      <div class="b-chips" role="group" aria-labelledby="t-classe">
+        {CLASSES.map((c) => <button type="button" class="b-chip" aria-pressed="false" data-classe={c.slug}>{c.court}</button>)}
       </div>
     </div>
-  </header>
+    <h2 class="b-h2" id="t-mat"><span data-titre-mat>Les matières</span></h2>
+    <ul class="h-tuiles">
+      {tuiles.map((t) => (
+        <li data-matiere={t.m.slug} data-par={JSON.stringify(t.par)} data-total={t.total}>
+          <a class="h-tuile" href={`/${t.m.slug}/`} style={`--fond:${t.a.fond};--txt:${t.a.txt}`}>
+            <span class="h-tuile-forme" aria-hidden="true"><Fragment set:html={t.a.forme} /></span>
+            <b>{t.m.nom}</b>
+            <small data-nb>{t.total} chapitres</small>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p class="h-vide" hidden data-vide>Pas encore de matière en ligne pour cette classe. <a href="/demandes/">Dis-nous ce que tu veux en premier.</a></p>
+    <a class="b-plus" href="/matieres/">Toutes les matières ({MATIERES.length}), collège, lycée, spécialités <span aria-hidden="true">→</span></a>
+  </section>
+
   {principale.youtube && (
-    <section class="nv-accueil" aria-labelledby="t-nv">
-      <div class="wrap">
-        <p class="profil-k" id="t-nv">Nouvelle vidéo</p>
-        <DerniereVideo matiere={principale.slug} />
+    <section class="h-video" aria-labelledby="t-nv">
+      <div class="wrap h-video-in">
+        <div>
+          <div class="h-video-tete">
+            <h2 class="b-h2" id="t-nv">Nouvelle vidéo</h2>
+            <a class="btn noir" href={abonnement} target="_blank" rel="noopener" data-umami-event="chaine-accueil">S'abonner à la chaîne</a>
+          </div>
+          <DerniereVideo matiere={principale.slug} compact />
+        </div>
+        <aside class="h-cote">
+          <a class="b-carte rose" href="/maths/#defi" data-defi-lien>
+            <span class="k">Défi du jour</span>
+            <b>Une question par jour, une série à tenir.</b>
+            <span class="btn jaune">Jouer</span>
+          </a>
+          <div class="b-carte">
+            <span class="k">Dans chaque chapitre</span>
+            <ul class="h-quoi"><li>La vidéo</li><li>Le cours</li><li>Les exercices corrigés</li><li>Le QCM et la fiche</li></ul>
+          </div>
+        </aside>
       </div>
     </section>
   )}
-  <Histoire />
-  <div class="portail-p">
-    <div class="wrap">
-      <section class="bloc" id="matieres" aria-labelledby="t-matieres">
-        <div class="mat-tete" data-rv>
-          <h2 id="t-matieres">Choisis ta matière.</h2>
-          <button type="button" class="perso-b" data-profil-ouvrir><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" /><circle cx="16" cy="7" r="2" /><circle cx="10" cy="17" r="2" /></svg><span data-profil-libelle>Personnaliser</span></button>
-          <button type="button" class="perso-eff" data-profil-effacer hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>Effacer les filtres</button>
-        </div>
-        <PourToi />
-        <div class="dos" data-dossiers>
-          <div class="dos-onglets" role="tablist" aria-label="Dossiers">
-            {DOSSIERS.map((d, i) => (
-              <button type="button" role="tab" id={`dos-t-${d.id}`} aria-controls={`dos-${d.id}`} aria-selected={i === 1 ? 'true' : 'false'} data-dos={d.id} class:list={{ bientot: d.bientot }}>
-                <b>{d.nom}</b><small>{d.bientot ? 'Bientôt' : d.sous}</small>
-              </button>
-            ))}
-          </div>
-
-          <div class="dos-panneau" role="tabpanel" id="dos-college" aria-labelledby="dos-t-college" data-panneau="college" data-profil-groupe hidden>
-            <ul class="dos-affiches">{college.actives.map((m, i) => <DosPoster slug={m.slug} nom={m.nom} i={i} texte={texte(m, NIV_COLLEGE, 'de la 6e à la 3e')} />)}</ul>
-            <p class="dos-k">Bientôt</p>
-            <ul class="dos-puces">{college.bientot.map((m) => <DosPuce slug={m.slug} nom={m.nom} />)}</ul>
-            <button type="button" class="profil-tout-b" data-profil-tout hidden>Tout afficher</button>
-          </div>
-
-          <div class="dos-panneau" role="tabpanel" id="dos-lycee" aria-labelledby="dos-t-lycee" data-panneau="lycee" data-profil-groupe>
-            <h3 class="dos-k">Spécialités</h3>
-            <ul class="dos-affiches">{lycee.actives.map((m, i) => <DosPoster slug={m.slug} nom={m.nom} i={i} texte={texte(m, NIV_LYCEE, 'de la seconde à la terminale')} />)}</ul>
-            <ul class="dos-puces">{lycee.bientot.map((m) => <DosPuce slug={m.slug} nom={m.nom} />)}</ul>
-            <h3 class="dos-k">Tronc commun</h3>
-            {troncActives.length > 0 && <ul class="dos-affiches">{troncActives.map((m, i) => <DosPoster slug={m.slug} nom={m.nom} i={i} texte={texte(m, NIV_LYCEE, (m.niveaux ?? TOUS).includes('terminale') ? 'de la seconde à la terminale' : 'en seconde et en première')} />)}</ul>}
-            <ul class="dos-puces">
-              {SECONDE.map((m) => <DosPuce slug={m.slug} nom={m.slug === 'nsi' ? 'SNT' : m.nom} href={`/${m.slug}/seconde/`} detail="2de" />)}
-              {tronc.map((m) => <DosPuce slug={m.slug} nom={m.nom} />)}
-            </ul>
-            <button type="button" class="profil-tout-b" data-profil-tout hidden>Tout afficher</button>
-          </div>
-
-          {DOSSIERS.filter((d) => d.bientot).map((d) => (
-            <div class="dos-panneau dos-vide" role="tabpanel" id={`dos-${d.id}`} aria-labelledby={`dos-t-${d.id}`} data-panneau={d.id} hidden>
-              <p><b>{d.nom}</b> : {d.texte}</p>
-              <p>En attendant, les matières communes avec le lycée général sont déjà dans le dossier <button type="button" class="dos-lien" data-aller="lycee">Lycée général</button>.</p>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {principale.youtube && (
-        <section class="p-chaine" id="chaine" aria-labelledby="t-chaine" data-rv data-scroll>
-          <svg class="p-chaine-formes" viewBox="0 0 400 300" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
-            <circle class="f-rond" cx="330" cy="250" r="120" fill="#FF7AA8" />
-            <rect class="f-carre" x="200" y="200" width="80" height="80" fill="#2B2BD9" />
-          </svg>
-          <div class="p-chaine-txt">
-            <h2 id="t-chaine">Ne rate aucun nouveau chapitre.</h2>
-            <p>Abonne-toi à Astrolab Cours sur YouTube pour être prévenu dès qu'une vidéo sort.</p>
-            <div class="a-cta">
-              <a class="btn" href={abonnement} target="_blank" rel="noopener" data-umami-event="chaine-portail">S'abonner sur YouTube</a>
-            </div>
-            <div class="portail-reseaux"><span>Aussi sur</span><Reseaux matiere={principale.slug} libelles /></div>
-          </div>
-          <figure class="chaine-qr">
-            <Fragment set:html={qr} />
-            <figcaption>Scanne avec ton téléphone</figcaption>
-          </figure>
-        </section>
-      )}
-    </div>
-  </div>
-  <Pied />
-<script>
-    import { lire } from '../scripts/profil';
-    document.querySelectorAll<HTMLElement>('[data-dossiers]').forEach((racine) => {
-      const onglets = [...racine.querySelectorAll<HTMLButtonElement>('[data-dos]')];
-      const panneaux = [...racine.querySelectorAll<HTMLElement>('[data-panneau]')];
-      const ouvrir = (id: string, focus = false) => {
-        onglets.forEach((o) => { const oui = o.dataset.dos === id; o.setAttribute('aria-selected', String(oui)); o.tabIndex = oui ? 0 : -1; if (oui && focus) o.focus(); });
-        panneaux.forEach((p) => (p.hidden = p.dataset.panneau !== id));
-      };
-      onglets.forEach((o, i) => {
-        o.addEventListener('click', () => ouvrir(o.dataset.dos!));
-        o.addEventListener('keydown', (e) => {
-          const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
-          if (d) { e.preventDefault(); ouvrir(onglets[(i + d + onglets.length) % onglets.length].dataset.dos!, true); }
-        });
-      });
-      racine.querySelectorAll<HTMLElement>('[data-aller]').forEach((b) => b.addEventListener('click', () => ouvrir(b.dataset.aller!, true)));
-      const selonProfil = () => { const p = lire(); ouvrir(p && ['6e', '5e', '4e', '3e'].includes(p.classe) ? 'college' : 'lycee'); };
-      selonProfil();
-      addEventListener('profil-change', selonProfil);
-    });
-  </script>
 </Base>
+
+<script>
+  import { lire, ecrire } from '../scripts/profil';
+  const racine = document.querySelector<HTMLElement>('[data-accueil]');
+  if (racine) {
+    const NOMS: Record<string, string> = { '6e': 'de 6e', '5e': 'de 5e', '4e': 'de 4e', '3e': 'de 3e', seconde: 'de seconde', premiere: 'de première', terminale: 'de terminale' };
+    const chips = [...racine.querySelectorAll<HTMLButtonElement>('[data-classe]')];
+    const tuiles = [...racine.querySelectorAll<HTMLElement>('li[data-matiere]')];
+    const defi = document.querySelector<HTMLAnchorElement>('[data-defi-lien]');
+    const montrer = () => {
+      const p = lire();
+      const classe = p?.classe ?? '';
+      chips.forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.classe === classe)));
+      let n = 0;
+      tuiles.forEach((li) => {
+        const par: Record<string, number> = JSON.parse(li.dataset.par || '{}');
+        const a = li.querySelector<HTMLAnchorElement>('a')!;
+        const nb = li.querySelector<HTMLElement>('[data-nb]')!;
+        const m = li.dataset.matiere!;
+        if (!classe) {
+          li.hidden = false; a.href = `/${m}/`; nb.textContent = `${li.dataset.total} chapitres`; n++;
+          return;
+        }
+        const k = par[classe] ?? 0;
+        li.hidden = k === 0;
+        if (k) { n++; a.href = `/${m}/${classe}/`; nb.textContent = `${k} chapitre${k > 1 ? 's' : ''}`; }
+      });
+      racine.querySelector('[data-titre-mat]')!.textContent = classe ? `Tes matières ${NOMS[classe]}` : 'Les matières';
+      racine.querySelector<HTMLElement>('[data-vide]')!.hidden = n > 0;
+      if (defi) defi.href = classe ? `/maths/${classe}/#defi` : '/maths/#defi';
+    };
+    chips.forEach((c) => c.addEventListener('click', () => {
+      const p = lire();
+      const classe = c.dataset.classe!;
+      if (p?.classe === classe) ecrire(null);
+      else ecrire({ classe, specialites: p?.classe === classe ? p.specialites : [], difficultes: [], tout: false });
+      dispatchEvent(new Event('profil-change'));
+    }));
+    montrer();
+    addEventListener('profil-change', montrer);
+  }
+</script>

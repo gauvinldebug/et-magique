@@ -1,0 +1,95 @@
+---
+// Toutes les matières, rangées en dossiers : collège, lycée général (spécialités et tronc commun), voies à venir.
+import Base from '../layouts/Base.astro';
+import { MATIERES, SITE, etendueTexte } from '../data/site';
+import DosPuce from '../components/DosPuce.astro';
+import DosPoster from '../components/DosPoster.astro';
+import { chapitresPublies } from '../lib/contenu';
+
+const publies = await chapitresPublies();
+// Les dossiers de l'accueil : collège, lycée général (spécialités et tronc commun), puis les voies à venir.
+const NIV_COLLEGE = ['6e', '5e', '4e', '3e'];
+const NIV_LYCEE = ['seconde', 'premiere', 'terminale', 'premiere-tronc-commun', 'maths-complementaires', 'maths-expertes', 'ens-scientifique-premiere', 'ens-scientifique-terminale'];
+const TOUS = ['6e', '5e', '4e', '3e', 'seconde', 'premiere', 'terminale'];
+const a = (m: (typeof MATIERES)[number], niv: string[]) => (m.niveaux ?? TOUS).some((n) => niv.includes(n));
+const DOSSIERS = [
+  { id: 'college', nom: 'Collège', sous: '6e à 3e' },
+  { id: 'lycee', nom: 'Lycée général', sous: '2de à Tle' },
+  { id: 'techno', nom: 'Voie technologique', bientot: true, texte: 'STMG, STI2D, ST2S, STL… les matières propres à chaque série arriveront plus tard.' },
+  { id: 'pro', nom: 'Voie professionnelle', bientot: true, texte: 'les enseignements généraux du bac pro arriveront plus tard.' },
+  { id: 'agricole', nom: 'Lycée agricole', bientot: true, texte: 'la biologie-écologie et les matières des lycées agricoles arriveront plus tard.' },
+];
+const college = { actives: MATIERES.filter((m) => m.active && a(m, NIV_COLLEGE)), bientot: MATIERES.filter((m) => !m.active && a(m, NIV_COLLEGE)) };
+const lycee = { actives: MATIERES.filter((m) => m.active && m.specialite), bientot: MATIERES.filter((m) => !m.active && m.specialite) };
+const SECONDE = MATIERES.filter((m) => m.active && m.specialite && (m.niveaux ?? TOUS).includes('seconde'));
+const troncActives = MATIERES.filter((m) => m.active && !m.specialite && a(m, ['seconde', 'premiere', 'terminale']));
+const tronc = MATIERES.filter((m) => !m.active && !m.specialite && a(m, ['seconde', 'premiere', 'terminale']));
+const nbDans = (slug: string, niv: string[]) => publies.filter((c) => c.matiere === slug && niv.includes(c.niveau)).length;
+const texte = (m: (typeof MATIERES)[number], niv: string[], plage: string) => `${nbDans(m.slug, niv)} chapitres, ${m.slug === 'nsi' ? 'SNT en seconde, puis spécialité' : m.slug === 'technologie' ? 'de la 5e à la 3e' : plage}`;
+
+---
+<Base titre="Toutes les matières, de la 6e à la terminale" description="Toutes les matières d'Astrolab Cours, du collège au lycée : spécialités, tronc commun, et celles qui arrivent bientôt.">
+  <div class="wrap b-page">
+    <h1 class="b-h1">Toutes les matières</h1>
+    <p class="b-chapeau">Les matières en couleur sont en ligne. Les autres arrivent bientôt.</p>
+    <div class="dos" data-dossiers>
+          <div class="dos-onglets" role="tablist" aria-label="Dossiers">
+            {DOSSIERS.map((d, i) => (
+              <button type="button" role="tab" id={`dos-t-${d.id}`} aria-controls={`dos-${d.id}`} aria-selected={i === 1 ? 'true' : 'false'} data-dos={d.id} class:list={{ bientot: d.bientot }}>
+                <b>{d.nom}</b><small>{d.bientot ? 'Bientôt' : d.sous}</small>
+              </button>
+            ))}
+          </div>
+
+          <div class="dos-panneau" role="tabpanel" id="dos-college" aria-labelledby="dos-t-college" data-panneau="college" data-profil-groupe hidden>
+            <ul class="dos-affiches">{college.actives.map((m, i) => <DosPoster slug={m.slug} nom={m.nom} i={i} texte={texte(m, NIV_COLLEGE, 'de la 6e à la 3e')} />)}</ul>
+            <p class="dos-k">Bientôt</p>
+            <ul class="dos-puces">{college.bientot.map((m) => <DosPuce slug={m.slug} nom={m.nom} />)}</ul>
+            <button type="button" class="profil-tout-b" data-profil-tout hidden>Tout afficher</button>
+          </div>
+
+          <div class="dos-panneau" role="tabpanel" id="dos-lycee" aria-labelledby="dos-t-lycee" data-panneau="lycee" data-profil-groupe>
+            <h3 class="dos-k">Spécialités</h3>
+            <ul class="dos-affiches">{lycee.actives.map((m, i) => <DosPoster slug={m.slug} nom={m.nom} i={i} texte={texte(m, NIV_LYCEE, 'de la seconde à la terminale')} />)}</ul>
+            <ul class="dos-puces">{lycee.bientot.map((m) => <DosPuce slug={m.slug} nom={m.nom} />)}</ul>
+            <h3 class="dos-k">Tronc commun</h3>
+            {troncActives.length > 0 && <ul class="dos-affiches">{troncActives.map((m, i) => <DosPoster slug={m.slug} nom={m.nom} i={i} texte={texte(m, NIV_LYCEE, (m.niveaux ?? TOUS).includes('terminale') ? 'de la seconde à la terminale' : 'en seconde et en première')} />)}</ul>}
+            <ul class="dos-puces">
+              {SECONDE.map((m) => <DosPuce slug={m.slug} nom={m.slug === 'nsi' ? 'SNT' : m.nom} href={`/${m.slug}/seconde/`} detail="2de" />)}
+              {tronc.map((m) => <DosPuce slug={m.slug} nom={m.nom} />)}
+            </ul>
+            <button type="button" class="profil-tout-b" data-profil-tout hidden>Tout afficher</button>
+          </div>
+
+          {DOSSIERS.filter((d) => d.bientot).map((d) => (
+            <div class="dos-panneau dos-vide" role="tabpanel" id={`dos-${d.id}`} aria-labelledby={`dos-t-${d.id}`} data-panneau={d.id} hidden>
+              <p><b>{d.nom}</b> : {d.texte}</p>
+              <p>En attendant, les matières communes avec le lycée général sont déjà dans le dossier <button type="button" class="dos-lien" data-aller="lycee">Lycée général</button>.</p>
+            </div>
+          ))}
+        </div>
+      
+  </div>
+<script>
+    import { lire } from '../scripts/profil';
+    document.querySelectorAll<HTMLElement>('[data-dossiers]').forEach((racine) => {
+      const onglets = [...racine.querySelectorAll<HTMLButtonElement>('[data-dos]')];
+      const panneaux = [...racine.querySelectorAll<HTMLElement>('[data-panneau]')];
+      const ouvrir = (id: string, focus = false) => {
+        onglets.forEach((o) => { const oui = o.dataset.dos === id; o.setAttribute('aria-selected', String(oui)); o.tabIndex = oui ? 0 : -1; if (oui && focus) o.focus(); });
+        panneaux.forEach((p) => (p.hidden = p.dataset.panneau !== id));
+      };
+      onglets.forEach((o, i) => {
+        o.addEventListener('click', () => ouvrir(o.dataset.dos!));
+        o.addEventListener('keydown', (e) => {
+          const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+          if (d) { e.preventDefault(); ouvrir(onglets[(i + d + onglets.length) % onglets.length].dataset.dos!, true); }
+        });
+      });
+      racine.querySelectorAll<HTMLElement>('[data-aller]').forEach((b) => b.addEventListener('click', () => ouvrir(b.dataset.aller!, true)));
+      const selonProfil = () => { const p = lire(); ouvrir(p && ['6e', '5e', '4e', '3e'].includes(p.classe) ? 'college' : 'lycee'); };
+      selonProfil();
+      addEventListener('profil-change', selonProfil);
+    });
+  </script>
+</Base>
