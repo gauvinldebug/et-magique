@@ -1,0 +1,25 @@
+exercices:
+- titre: Roman ou gothique ?
+  difficulte: 1
+  type: application
+  enonce: Une église a des murs très épais, de petites fenêtres et une voûte en berceau. Style ?
+  indice: Peu de lumière.
+  etapes:
+  - type: calcul
+    titre: Indices
+    texte: Murs porteurs épais, peu d'ouvertures.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Style roman.</mark>
+- titre: Les cinq points
+  difficulte: 2
+  type: methode
+  enonce: Une maison posée sur des poteaux, avec un toit plat et une longue fenêtre horizontale. Qui s'en inspire ?
+  indice: Béton armé.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Pilotis, toit-terrasse, fenêtre en bandeau : trois des cinq points.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le Corbusier.</mark>

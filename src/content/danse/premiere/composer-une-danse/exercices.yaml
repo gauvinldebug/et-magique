@@ -1,0 +1,25 @@
+exercices:
+- titre: Nommer le procédé
+  difficulte: 1
+  type: application
+  enonce: Quatre danseurs font le même motif, chacun commençant deux temps après le précédent. Procédé ?
+  indice: Décalage.
+  etapes:
+  - type: calcul
+    titre: Réponse
+    texte: Le même motif est repris en décalé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un canon.</mark>
+- titre: Varier un motif
+  difficulte: 2
+  type: methode
+  enonce: Propose deux variations d'un motif « tourner sur soi bras ouverts ».
+  indice: Change un fondamental.
+  etapes:
+  - type: methode
+    titre: Propositions
+    texte: Au sol, en roulant (espace). Très lentement, bras tendus et tremblants (temps, énergie).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque variation change un bouton.</mark>

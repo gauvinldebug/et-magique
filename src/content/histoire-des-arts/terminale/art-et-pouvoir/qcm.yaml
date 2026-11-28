@@ -1,0 +1,28 @@
+questions:
+- question: '*Guernica* a été peint en…'
+  choix:
+  - '1937'
+  - '1914'
+  - '1945'
+  - '1968'
+  bonne: 0
+  explication: Après le bombardement.
+  revoir: cours
+- question: Le réalisme socialiste est l'art officiel de…
+  choix:
+  - l'URSS
+  - la France de Louis XIV
+  - l'Italie de la Renaissance
+  - les États-Unis
+  bonne: 0
+  explication: Propagande.
+  revoir: cours
+- question: Le commanditaire est…
+  choix:
+  - celui qui demande et paie l'œuvre
+  - l'artiste
+  - le musée
+  - le critique
+  bonne: 0
+  explication: Commande.
+  revoir: cours
