@@ -1,0 +1,55 @@
+exercices:
+- titre: Taux et coefficient
+  difficulte: 1
+  type: application
+  enonce: Le prix d'un ticket de cinéma passe de 8 € à 10 €. Calculer le taux de variation et le coefficient multiplicateur.
+  indice: Divise par la valeur de départ.
+  etapes:
+  - type: calcul
+    titre: Taux
+    texte: (10 − 8) / 8 × 100 = 25 %.
+  - type: calcul
+    titre: Coefficient
+    texte: 10 / 8 = 1,25.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le prix augmente de 25 %, il est multiplié par 1,25.</mark>
+- titre: Points ou pourcentage
+  difficulte: 2
+  type: piege
+  enonce: 'Le taux d''abstention passe de 40 % à 50 %. Un journal titre : « l''abstention augmente de 10 % ». Corriger.'
+  indice: Distingue points et pourcentage.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Il y a une hausse de 10 points.
+  - type: calcul
+    titre: Le vrai taux
+    texte: (50 − 40) / 40 × 100 = 25 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'abstention gagne 10 points, soit une hausse de 25 %.</mark>
+- titre: Glaces et coups de soleil
+  difficulte: 2
+  type: methode
+  enonce: Dans une ville, les ventes de glaces et les coups de soleil augmentent ensemble. Peut-on dire que les glaces donnent des coups de soleil ?
+  indice: Cherche un troisième facteur.
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: Les deux augmentent quand il fait beau et chaud. Aucun mécanisme ne relie la glace à la peau.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>C''est une corrélation, expliquée par un troisième facteur : l''ensoleillement.</mark>'
+- titre: Hausses successives
+  difficulte: 3
+  type: application
+  enonce: Un loyer augmente de 10 % une année, puis de 10 % l'année suivante. De combien a-t-il augmenté en tout ?
+  indice: Multiplie les coefficients.
+  etapes:
+  - type: calcul
+    titre: Coefficients
+    texte: 1,1 × 1,1 = 1,21.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le loyer a augmenté de 21 %, pas de 20 %.</mark>

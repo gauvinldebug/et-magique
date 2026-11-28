@@ -1,0 +1,49 @@
+exercices:
+- titre: Qui fait quoi
+  difficulte: 1
+  type: application
+  enonce: 'Associer chaque action à une institution : voter une loi ; nommer le Premier ministre ; annuler une loi contraire à la Constitution ; renverser le Gouvernement.'
+  indice: Il y a quatre institutions différentes.
+  etapes:
+  - type: calcul
+    titre: Associations
+    texte: 'Voter une loi : le Parlement. Nommer le Premier ministre : le Président. Annuler une loi : le Conseil constitutionnel. Renverser le Gouvernement : l''Assemblée nationale.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque pouvoir est confié à une institution distincte.</mark>
+- titre: Trois légitimités
+  difficulte: 2
+  type: methode
+  enonce: 'Classer selon Weber : un roi héritier ; un chef de révolte admiré pour son courage ; un maire élu.'
+  indice: Tradition, charisme, légalité.
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Roi héritier : tradition. Chef de révolte : charisme. Maire élu : légalité.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La démocratie repose surtout sur la légitimité légale.</mark>
+- titre: Montesquieu
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi Montesquieu ne fait-il pas confiance à la vertu des gouvernants ?
+  indice: « La disposition des choses ».
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: Tout homme qui a du pouvoir est tenté d'en abuser. On ne peut pas compter sur les qualités morales de chacun.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est l'organisation des institutions, non la vertu, qui protège la liberté.</mark>
+- titre: Le Président et la loi
+  difficulte: 3
+  type: piege
+  enonce: « Le Président a été élu, il peut donc imposer la loi qu'il veut. » Discuter.
+  indice: Qui vote ? Qui contrôle ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Oublier le Parlement et le Conseil constitutionnel.
+  - type: conc
+    titre: Correction
+    texte: <mark>L'élection donne une légitimité, pas un pouvoir sans limite.</mark>

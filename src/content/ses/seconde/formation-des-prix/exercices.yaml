@@ -1,0 +1,49 @@
+exercices:
+- titre: Lire l'équilibre
+  difficulte: 1
+  type: application
+  enonce: 'Prix 2 € : demande 800, offre 200. Prix 4 € : demande 600, offre 400. Prix 5 € : demande 500, offre 500. Prix 6 € : demande 400, offre 600. Quel est l''équilibre ?'
+  indice: Cherche l'égalité.
+  etapes:
+  - type: calcul
+    titre: Lecture
+    texte: À 5 €, offre et demande valent 500.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Prix d'équilibre 5 €, quantité 500.</mark>
+- titre: Une mauvaise récolte
+  difficulte: 2
+  type: methode
+  enonce: Une sécheresse réduit la récolte de blé. Que deviennent le prix et la quantité échangée ?
+  indice: Quelle courbe se déplace ?
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: 'L''offre diminue : la courbe d''offre se déplace vers la gauche. Au prix ancien, il y a pénurie, le prix monte.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le prix d'équilibre augmente, la quantité échangée baisse.</mark>
+- titre: Le prix plancher
+  difficulte: 3
+  type: methode
+  enonce: Avec les données de l'exercice 1, l'État impose un prix minimum de 6 €. Que se passe-t-il ?
+  indice: Compare offre et demande à 6 €.
+  etapes:
+  - type: calcul
+    titre: À 6 €
+    texte: Offre 600, demande 400.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Un excédent de 200 unités apparaît : 400 seulement sont vendues.</mark>'
+- titre: La courbe qui bouge
+  difficulte: 2
+  type: piege
+  enonce: « Le prix des glaces baisse, donc la courbe de demande de glaces se déplace vers la droite. » Corriger.
+  indice: Le prix est sur l'axe.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Une baisse du prix fait glisser le long de la courbe, elle ne la déplace pas.
+  - type: conc
+    titre: Correction
+    texte: <mark>La quantité demandée augmente, mais la courbe reste la même.</mark>

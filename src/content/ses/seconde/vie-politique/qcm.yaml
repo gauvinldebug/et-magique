@@ -1,0 +1,46 @@
+questions:
+- question: Qui vote les lois en France ?
+  choix:
+  - Le Parlement
+  - Le Président
+  - Le Premier ministre
+  - Le Conseil constitutionnel
+  bonne: 0
+  explication: Assemblée nationale et Sénat.
+  revoir: cours
+- question: Combien y a-t-il de députés ?
+  choix:
+  - '577'
+  - '348'
+  - '100'
+  - '925'
+  bonne: 0
+  explication: Élus au suffrage universel direct.
+  revoir: cours
+- question: '« Le pouvoir arrête le pouvoir » :'
+  choix:
+  - Montesquieu
+  - Rousseau
+  - Weber
+  - Tocqueville
+  bonne: 0
+  explication: De l'esprit des lois, 1748.
+  revoir: cours
+- question: La motion de censure permet…
+  choix:
+  - de renverser le Gouvernement
+  - de dissoudre l'Assemblée
+  - d'annuler une loi
+  - d'élire le Président
+  bonne: 0
+  explication: Elle est votée par l'Assemblée nationale.
+  revoir: cours
+- question: La légitimité d'un élu selon des règles connues est…
+  choix:
+  - légale
+  - traditionnelle
+  - charismatique
+  - religieuse
+  bonne: 0
+  explication: Selon Weber.
+  revoir: cours

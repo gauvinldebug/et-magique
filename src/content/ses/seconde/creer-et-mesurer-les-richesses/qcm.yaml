@@ -1,0 +1,46 @@
+questions:
+- question: La valeur ajoutée est égale à…
+  choix:
+  - production − consommations intermédiaires
+  - chiffre d'affaires − salaires
+  - production + consommations intermédiaires
+  - profit − impôts
+  bonne: 0
+  explication: On retire ce qui a été acheté à d'autres producteurs.
+  revoir: cours
+- question: Un cours dans un lycée public est une production…
+  choix:
+  - non marchande
+  - marchande
+  - domestique
+  - intermédiaire
+  bonne: 0
+  explication: Gratuit, financé par l'impôt.
+  revoir: cours
+- question: Le PIB de la France en 2023 est d'environ…
+  choix:
+  - 2 800 milliards d'euros
+  - 280 milliards d'euros
+  - 28 000 milliards d'euros
+  - 2 800 millions d'euros
+  bonne: 0
+  explication: 'Source : Insee.'
+  revoir: cours
+- question: La croissance en volume…
+  choix:
+  - retire l'effet de la hausse des prix
+  - inclut la hausse des prix
+  - mesure le bien-être
+  - ne concerne que l'industrie
+  bonne: 0
+  explication: On parle aussi de PIB réel.
+  revoir: cours
+- question: Lequel n'est pas compté dans le PIB ?
+  choix:
+  - Le bénévolat
+  - Les services publics
+  - Les associations
+  - Les réparations après une tempête
+  bonne: 0
+  explication: Le bénévolat n'a ni prix ni coût salarial.
+  revoir: cours

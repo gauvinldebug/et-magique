@@ -702,4 +702,14 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'temps', titre: 'Le temps' },
     ],
   },
+  ses: {
+    seconde: [
+      { slug: 'raisonner-en-ses', titre: 'Comment raisonnent l\'économiste, le sociologue et le politiste ?' },
+      { slug: 'creer-et-mesurer-les-richesses', titre: 'Comment crée-t-on des richesses et comment les mesure-t-on ?' },
+      { slug: 'formation-des-prix', titre: 'Comment se forment les prix sur un marché ?' },
+      { slug: 'devenir-acteur-social', titre: 'Comment devenons-nous des acteurs sociaux ?' },
+      { slug: 'vie-politique', titre: 'Comment s\'organise la vie politique ?' },
+      { slug: 'diplome-emploi-salaire', titre: 'Quelles relations entre le diplôme, l\'emploi et le salaire ?' },
+    ],
+  },
 };

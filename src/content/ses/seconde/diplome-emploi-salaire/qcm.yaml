@@ -1,0 +1,46 @@
+questions:
+- question: La théorie du capital humain est associée à…
+  choix:
+  - Gary Becker
+  - Michael Spence
+  - Max Weber
+  - Émile Durkheim
+  bonne: 0
+  explication: '1964.'
+  revoir: cours
+- question: Le taux de chômage se calcule par rapport…
+  choix:
+  - aux actifs
+  - à toute la population
+  - aux inactifs
+  - aux salariés seulement
+  bonne: 0
+  explication: 'Actifs : en emploi + chômeurs.'
+  revoir: cours
+- question: Pour Spence, le diplôme est surtout…
+  choix:
+  - un signal
+  - une garantie d'emploi
+  - un capital financier
+  - une norme
+  bonne: 0
+  explication: Il informe l'employeur.
+  revoir: cours
+- question: Occuper un emploi inférieur à son niveau de diplôme, c'est…
+  choix:
+  - le déclassement
+  - la mobilité
+  - le chômage
+  - l'inactivité
+  bonne: 0
+  explication: Il augmente quand les diplômés sont plus nombreux que les emplois qualifiés.
+  revoir: cours
+- question: Par rapport aux diplômés du supérieur, les non-diplômés ont un taux de chômage…
+  choix:
+  - environ trois fois plus élevé
+  - identique
+  - plus faible
+  - dix fois plus faible
+  bonne: 0
+  explication: 'Source : Insee.'
+  revoir: cours
