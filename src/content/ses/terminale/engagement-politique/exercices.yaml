@@ -1,0 +1,49 @@
+exercices:
+- titre: Les formes
+  difficulte: 1
+  type: application
+  enonce: 'Classer : signer une pétition en ligne ; adhérer à un parti ; refuser d''acheter une marque ; faire grève.'
+  indice: Militantisme, protestation, consommation engagée.
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Pétition et grève : protestation. Adhésion : militantisme. Refus d''achat : boycott, consommation engagée.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le répertoire d'action est varié.</mark>
+- titre: Incitations sélectives
+  difficulte: 2
+  type: methode
+  enonce: Un syndicat offre à ses adhérents une assistance juridique gratuite. Pourquoi, selon Olson ?
+  indice: Passager clandestin.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Cet avantage n''est accessible qu''aux membres : il incite à adhérer malgré la tentation du passager clandestin.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est une incitation sélective.</mark>
+- titre: Rétributions
+  difficulte: 2
+  type: methode
+  enonce: Une militante associative explique qu'elle y a trouvé ses meilleurs amis et appris à parler en public. Quelle notion ?
+  indice: Gaxie.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Elle retire des bénéfices sociaux et symboliques de son engagement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ce sont des rétributions du militantisme.</mark>
+- titre: La jeunesse dépolitisée
+  difficulte: 3
+  type: piege
+  enonce: '« Les jeunes votent moins : ils ne s''intéressent pas à la politique. » Discuter.'
+  indice: Autres formes d'engagement.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Réduire la politique au vote.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Les jeunes participent davantage aux manifestations, pétitions et engagements en ligne : leur engagement change de forme.</mark>'

@@ -1,0 +1,46 @@
+questions:
+- question: L'euro a été créé en…
+  choix:
+  - '1999'
+  - '1992'
+  - '2002'
+  - '2008'
+  bonne: 0
+  explication: Billets et pièces en 2002.
+  revoir: cours
+- question: Le Pacte de stabilité fixe un plafond de déficit de…
+  choix:
+  - 3 % du PIB
+  - 60 % du PIB
+  - 10 % du PIB
+  - 1 % du PIB
+  bonne: 0
+  explication: Et une dette de 60 % du PIB.
+  revoir: cours
+- question: La politique de la concurrence dans l'UE est conduite par…
+  choix:
+  - la Commission européenne
+  - la BCE
+  - chaque État seul
+  - le Parlement national
+  bonne: 0
+  explication: Ententes, abus, aides d'État.
+  revoir: cours
+- question: Un choc asymétrique…
+  choix:
+  - touche un pays plus que les autres
+  - touche tous les pays également
+  - n'existe pas en zone euro
+  - est toujours positif
+  bonne: 0
+  explication: Difficile avec un taux unique.
+  revoir: cours
+- question: NextGenerationEU est…
+  choix:
+  - un plan de relance européen de 2020
+  - un traité de 1957
+  - une banque
+  - un accord commercial
+  bonne: 0
+  explication: 750 milliards, emprunt commun.
+  revoir: cours

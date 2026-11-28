@@ -1,0 +1,49 @@
+exercices:
+- titre: Classer des professions
+  difficulte: 1
+  type: application
+  enonce: 'Classer en PCS : une infirmière ; un boulanger à son compte ; un caissier ; une ingénieure.'
+  indice: Six groupes.
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Infirmière : profession intermédiaire. Boulanger : artisan. Caissier : employé. Ingénieure : cadre.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Profession, statut et qualification déterminent la PCS.</mark>
+- titre: Weber
+  difficulte: 2
+  type: methode
+  enonce: 'Un gagnant du loto sans diplôme et une professeure d''université au salaire moyen : comment Weber les situerait-il ?'
+  indice: Trois ordres.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le gagnant est haut dans l'ordre économique, pas dans l'ordre social. La professeure a un prestige élevé et un revenu moyen.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les dimensions de la hiérarchie ne coïncident pas toujours.</mark>
+- titre: En soi, pour soi
+  difficulte: 2
+  type: methode
+  enonce: Des livreurs à vélo, aux mêmes conditions de travail, créent un collectif pour défendre leurs droits. Que dirait Marx ?
+  indice: Conscience.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Ils partagent une position (classe en soi) et prennent conscience d'intérêts communs en se mobilisant.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ils deviennent une classe pour soi.</mark>
+- titre: Tous classe moyenne
+  difficulte: 3
+  type: piege
+  enonce: '« Aujourd''hui, tout le monde a un smartphone et part en vacances : les classes sociales ont disparu. » Discuter.'
+  indice: Mendras, Chauvel.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Conclure du rapprochement de certaines consommations à la disparition des écarts.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les modes de vie se rapprochent en partie, mais les écarts de patrimoine, de diplôme et de quartier persistent.</mark>

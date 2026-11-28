@@ -1,0 +1,46 @@
+questions:
+- question: Les Héritiers est un livre de…
+  choix:
+  - Bourdieu et Passeron
+  - Boudon
+  - Merle
+  - Durkheim
+  bonne: 0
+  explication: '1964.'
+  revoir: cours
+- question: Pour Boudon, les inégalités d'orientation viennent surtout…
+  choix:
+  - de choix rationnels différents selon la position
+  - de l'hérédité
+  - du hasard
+  - des seuls enseignants
+  bonne: 0
+  explication: L'Inégalité des chances, 1973.
+  revoir: cours
+- question: La démocratisation ségrégative est une notion de…
+  choix:
+  - Pierre Merle
+  - Raymond Boudon
+  - Louis Chauvel
+  - Henri Mendras
+  bonne: 0
+  explication: Accès ouvert mais filières inégales.
+  revoir: cours
+- question: Aujourd'hui, environ quelle part d'une génération obtient le bac ?
+  choix:
+  - près de 80 %
+  - 20 %
+  - 50 %
+  - 100 %
+  bonne: 0
+  explication: Contre environ 5 % dans les années 1950.
+  revoir: cours
+- question: La massification désigne…
+  choix:
+  - la hausse du nombre d'élèves et d'étudiants
+  - la réduction des inégalités
+  - la baisse du niveau
+  - la fin de la sélection
+  bonne: 0
+  explication: Démocratisation quantitative.
+  revoir: cours

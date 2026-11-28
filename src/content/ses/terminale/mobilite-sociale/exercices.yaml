@@ -1,0 +1,55 @@
+exercices:
+- titre: Lire une table
+  difficulte: 1
+  type: application
+  enonce: Sur 1 000 fils d'agriculteurs, 220 sont agriculteurs. Calculer la part de reproduction et interpréter.
+  indice: Table de destinée.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 220 / 1 000 = 22 %.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>22 % des fils d''agriculteurs sont agriculteurs : 78 % ont changé de groupe, surtout parce que les emplois agricoles ont reculé.</mark>'
+- titre: Destinée ou recrutement
+  difficulte: 1
+  type: application
+  enonce: « 30 % des cadres sont fils de cadres. » « 50 % des fils de cadres sont cadres. » Laquelle vient d'une table de recrutement ?
+  indice: Lu par origine ou par position ?
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: 'La première part de la position actuelle (les cadres) : recrutement. La seconde part de l''origine : destinée.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La première vient d'une table de recrutement.</mark>
+- titre: Odds ratio
+  difficulte: 3
+  type: application
+  enonce: 'Enfants de cadres : 45 % cadres, 10 % ouvriers. Enfants d''ouvriers : 15 % cadres, 45 % ouvriers. Calculer le rapport de chances relatives.'
+  indice: Rapport de deux rapports.
+  etapes:
+  - type: calcul
+    titre: Cadres
+    texte: 45 / 10 = 4,5.
+  - type: calcul
+    titre: Ouvriers
+    texte: 15 / 45 ≈ 0,33.
+  - type: calcul
+    titre: Rapport
+    texte: 4,5 / 0,33 ≈ 13,5.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un enfant de cadre a environ 13,5 fois plus de chances d'être cadre plutôt qu'ouvrier.</mark>
+- titre: Une société ouverte
+  difficulte: 3
+  type: piege
+  enonce: '« Deux personnes sur trois changent de groupe social : la France est une société très fluide. » Discuter.'
+  indice: Mobilité structurelle.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre mobilité observée et fluidité.
+  - type: conc
+    titre: Correction
+    texte: <mark>Une grande part de cette mobilité est structurelle ; les chances relatives restent très inégales.</mark>

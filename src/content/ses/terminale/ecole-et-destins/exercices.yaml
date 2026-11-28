@@ -1,0 +1,52 @@
+exercices:
+- titre: Points et rapport
+  difficulte: 2
+  type: application
+  enonce: 'Accès aux études longues : enfants de cadres 50 %, enfants d''ouvriers 10 %. Calculer l''écart en points et le rapport de chances.'
+  indice: Différence et quotient.
+  etapes:
+  - type: calcul
+    titre: Écart
+    texte: 50 − 10 = 40 points.
+  - type: calcul
+    titre: Rapport
+    texte: 50 / 10 = 5.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les enfants de cadres ont 5 fois plus de chances d'accéder aux études longues.</mark>
+- titre: Bourdieu ou Boudon
+  difficulte: 2
+  type: methode
+  enonce: Une élève d'origine ouvrière, avec de bonnes notes, choisit un BTS plutôt qu'une classe préparatoire, par peur du coût et de l'échec. Quelle explication ?
+  indice: Choix rationnel.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: À résultats égaux, elle évalue coûts, risques et bénéfices selon sa position.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est l'explication de Boudon par les stratégies familiales.</mark>
+- titre: Le capital culturel
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi un enfant qui va souvent au musée avec ses parents peut-il mieux réussir en histoire de l'art, sans avoir travaillé davantage ?
+  indice: Bourdieu.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Il possède déjà des références et une aisance que l'École valorise.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Son capital culturel hérité se transforme en réussite scolaire.</mark>
+- titre: Le bac pour tous
+  difficulte: 3
+  type: piege
+  enonce: « Puisque 80 % d'une génération a le bac, l'École a réalisé l'égalité des chances. » Discuter.
+  indice: Filières, établissements.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre massification et démocratisation qualitative.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les écarts se sont déplacés vers les filières, les établissements et le supérieur sélectif.</mark>

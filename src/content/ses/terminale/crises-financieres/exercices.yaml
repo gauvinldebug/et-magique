@@ -1,0 +1,52 @@
+exercices:
+- titre: Effet de levier
+  difficulte: 1
+  type: application
+  enonce: Un investisseur achète un appartement 200 000 € avec 20 000 € d'apport et 180 000 € de crédit. Le prix monte de 10 %. Quel gain sur son apport ?
+  indice: Gain / apport.
+  etapes:
+  - type: calcul
+    titre: Gain
+    texte: 10 % de 200 000 = 20 000 €.
+  - type: calcul
+    titre: Rapporté à l'apport
+    texte: 20 000 / 20 000 = 100 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Son apport double ; une baisse de 10 % l'aurait entièrement effacé.</mark>
+- titre: Panique bancaire
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi une rumeur peut-elle faire tomber une banque solide ?
+  indice: Prophétie autoréalisatrice.
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: Une banque ne garde qu'une petite partie des dépôts en liquide. Si tous retirent en même temps, elle ne peut pas payer, même solide.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La croyance en la faillite provoque la faillite : la garantie des dépôts évite ce scénario.</mark>'
+- titre: Transmission
+  difficulte: 2
+  type: methode
+  enonce: Expliquer comment une crise bancaire fait monter le chômage.
+  indice: Crédit, demande.
+  etapes:
+  - type: methode
+    titre: Les étapes
+    texte: Banques fragilisées, crédit plus rare, investissement et consommation en baisse, production en baisse, licenciements.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La crise passe par le crédit et la demande.</mark>
+- titre: Trop grande pour faire faillite
+  difficulte: 3
+  type: piege
+  enonce: « Sauver les banques en 2008 était évidemment la bonne solution, sans aucun inconvénient. » Discuter.
+  indice: Aléa moral.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Ignorer les incitations créées par le sauvetage.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Le sauvetage a évité un effondrement, mais il peut encourager les banques à prendre plus de risques : d''où le renforcement de la régulation.</mark>'

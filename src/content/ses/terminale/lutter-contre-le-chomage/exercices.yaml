@@ -1,0 +1,49 @@
+exercices:
+- titre: Le taux
+  difficulte: 1
+  type: application
+  enonce: 'Population active : 25 millions ; chômeurs : 1,5 million. Calculer le taux de chômage.'
+  indice: Chômeurs / actifs.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 1,5 / 25 × 100 = 6 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le taux de chômage est de 6 %.</mark>
+- titre: Chômeur ou non
+  difficulte: 1
+  type: application
+  enonce: Paul, 30 ans, sans emploi, a arrêté de chercher parce qu'il pense ne rien trouver. Est-il chômeur au sens du BIT ?
+  indice: Recherche active.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: Il ne recherche plus activement un emploi.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Il n''est pas chômeur au sens du BIT : il appartient au halo du chômage.</mark>'
+- titre: Diagnostic
+  difficulte: 2
+  type: methode
+  enonce: Dans une région, 20 000 chômeurs et 8 000 offres d'emploi non pourvues dans le soin et le bâtiment. Quel type de chômage, quelle politique ?
+  indice: Appariement.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Des emplois et des chômeurs coexistent : problème d''appariement (qualifications, attractivité).'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Chômage structurel : formation, accompagnement, amélioration des conditions de travail.</mark>'
+- titre: Baisser les salaires
+  difficulte: 3
+  type: piege
+  enonce: « Pour réduire le chômage pendant une récession, il suffit de baisser les salaires. » Discuter.
+  indice: Keynes.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Ignorer l'effet des salaires sur la demande.
+  - type: conc
+    titre: Correction
+    texte: <mark>En récession, baisser les salaires réduit la consommation et peut aggraver le chômage.</mark>

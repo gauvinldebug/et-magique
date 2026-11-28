@@ -1,0 +1,49 @@
+exercices:
+- titre: Travail ou emploi
+  difficulte: 1
+  type: application
+  enonce: 'Classer : une bénévole dans une association ; un infirmier en CDI ; un parent qui fait la cuisine ; une livreuse auto-entrepreneuse.'
+  indice: Activité productive ? Statut ?
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Bénévole et parent : travail sans emploi. Infirmier et livreuse : emploi (salarié pour l''un, indépendant pour l''autre).'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Tout emploi est un travail, l'inverse n'est pas vrai.</mark>
+- titre: Taylorisme
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi le travail dans un grand entrepôt logistique peut-il être qualifié de néo-taylorien ?
+  indice: Gestes, rythme, contrôle.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Les tâches sont découpées, standardisées, chronométrées, et le rythme est fixé par un logiciel.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les principes de Taylor s'y retrouvent, avec un contrôle numérique.</mark>
+- titre: Stock et flux
+  difficulte: 2
+  type: application
+  enonce: Dans un pays, 87 % des salariés sont en CDI, mais 80 % des embauches se font en CDD. Expliquer ce paradoxe apparent.
+  indice: Stock et flux.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: 'Les CDD sont courts et se renouvellent souvent : ils pèsent beaucoup dans les embauches, peu dans l''effectif à un instant donné.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La précarité se concentre à l'entrée dans l'emploi et sur certaines personnes.</mark>
+- titre: Le télétravail pour tous
+  difficulte: 3
+  type: piege
+  enonce: « Avec le numérique, tout le monde peut maintenant télétravailler. » Discuter.
+  indice: Qui télétravaille ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Généraliser à partir des métiers de bureau.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le télétravail concerne surtout les cadres ; ouvriers, soignants, caissiers ne peuvent pas travailler à distance.</mark>
