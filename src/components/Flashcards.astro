@@ -204,6 +204,13 @@ const id = (t: string) => t.toLowerCase().replace(/[^a-z0-9à-ÿ]+/g, '').slice(
   .fc-face { grid-area: 1 / 1; position: relative; overflow: hidden; min-height: min(56vh, 340px); display: grid; align-content: center; gap: 14px; padding: 46px 26px 40px; border: 2px solid var(--encre); backface-visibility: hidden; -webkit-backface-visibility: hidden; }
   .fc-recto { background: var(--carte); color: var(--encre); box-shadow: 8px 8px 0 var(--jaune); }
   .fc-verso { background: var(--jaune); color: var(--ink); box-shadow: 8px 8px 0 var(--bleu); transform: rotateY(180deg); }
+  /* Safari affiche parfois la face arrière malgré backface-visibility (les enfants ont leur propre calque) :
+     on cache la face qui tourne le dos à mi-rotation, ce qui marche partout. */
+  .fc-face * { -webkit-backface-visibility: hidden; backface-visibility: hidden; }
+  .fc-recto { visibility: visible; transition: visibility 0s .2s; }
+  .fc-verso { visibility: hidden; transition: visibility 0s .2s; }
+  .fc-carte.retournee .fc-recto { visibility: hidden; }
+  .fc-carte.retournee .fc-verso { visibility: visible; }
   .fc-tag { position: absolute; top: 14px; left: 16px; z-index: 1; background: var(--rose); color: var(--ink); font-weight: 800; font-size: .7rem; letter-spacing: .09em; text-transform: uppercase; padding: 3px 10px; line-height: 18px; max-width: calc(100% - 80px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .fc-verso .fc-tag { background: var(--ink); color: var(--jaune); }
   .fc-txt { position: relative; z-index: 1; min-width: 0; overflow-wrap: anywhere; }
@@ -249,7 +256,7 @@ const id = (t: string) => t.toLowerCase().replace(/[^a-z0-9à-ÿ]+/g, '').slice(
     .fc-choix .btn { padding-inline: 12px; }
   }
   @media (prefers-reduced-motion: reduce) {
-    .fc-in, .fc-carte { transition: none; }
+    .fc-in, .fc-carte, .fc-recto, .fc-verso { transition: none; }
     .fc-carte.arrive { animation: none; }
   }
   @media print { .fc { display: none; } }
