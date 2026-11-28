@@ -95,7 +95,7 @@ export const MATIERES: Matiere[] = [
   { slug: 'latin', nom: 'Latin', couleur: '#C9A227', active: false, niveaux: ['5e', '4e', '3e', 'seconde', 'premiere', 'terminale'] },
   { slug: 'philosophie', nom: 'Philosophie', couleur: '#5B6B7F', active: true, niveaux: ['terminale'] },
   { slug: 'ses', nom: 'SES', nomLong: 'SES', couleur: '#8BC34A', active: true, specialite: true, niveaux: ['seconde', 'premiere', 'terminale'] },
-  { slug: 'hggsp', nom: 'HGGSP', nomLong: 'HGGSP', couleur: '#004E64', active: false, specialite: true, niveaux: ['premiere', 'terminale'] },
+  { slug: 'hggsp', nom: 'HGGSP', nomLong: 'HGGSP', couleur: '#004E64', active: true, specialite: true, niveaux: ['premiere', 'terminale'] },
   { slug: 'hlp', nom: 'HLP', nomLong: 'HLP', couleur: '#E8D3B0', active: false, specialite: true, niveaux: ['premiere', 'terminale'] },
   { slug: 'si', nom: 'Sciences de l\'ingénieur', nomLong: 'sciences de l\'ingénieur', couleur: '#6D4C41', active: false, specialite: true, niveaux: ['premiere', 'terminale'] },
   { slug: 'llcer', nom: 'LLCER', nomLong: 'LLCER', couleur: '#D8DCE3', active: false, specialite: true, niveaux: ['premiere', 'terminale'] },

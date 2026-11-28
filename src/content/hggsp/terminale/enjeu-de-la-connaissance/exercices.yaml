@@ -1,0 +1,49 @@
+exercices:
+- titre: Bien commun ou puissance
+  difficulte: 1
+  type: application
+  enonce: 'Classer : une encyclopédie en ligne gratuite ; un programme secret de missiles ; une revue scientifique en accès libre ; un vol de données industrielles.'
+  indice: Partage ou rivalité ?
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Bien commun : encyclopédie, revue en accès libre. Puissance : programme secret, vol de données.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La connaissance oscille entre partage et rivalité.</mark>
+- titre: Marie Curie
+  difficulte: 2
+  type: methode
+  enonce: En quoi le parcours de Marie Curie illustre-t-il la circulation des savoirs ?
+  indice: Varsovie, Paris.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Polonaise formée à Paris, elle travaille avec des savants français, publie et reçoit des prix internationaux.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La science se construit par la circulation des personnes et des idées.</mark>
+- titre: Le projet Manhattan
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi de nombreux savants du projet Manhattan venaient-ils d'Europe ?
+  indice: Persécutions.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Beaucoup avaient fui le nazisme et le fascisme, en particulier des savants juifs.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les persécutions ont fait perdre à l'Europe des savants qui ont renforcé la puissance américaine.</mark>
+- titre: La science neutre
+  difficulte: 3
+  type: piege
+  enonce: '« La science est neutre : elle n''a rien à voir avec la politique. » Discuter.'
+  indice: Financement, usages.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Ignorer le financement et les usages de la science.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les États financent, orientent et utilisent la recherche ; la méthode scientifique se veut objective, mais ses usages sont politiques.</mark>

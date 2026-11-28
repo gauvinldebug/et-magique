@@ -1,0 +1,49 @@
+exercices:
+- titre: Les formes de guerre
+  difficulte: 1
+  type: application
+  enonce: 'Classer : guerre de Corée (1950-1953) ; guerre civile syrienne ; invasion de l''Ukraine (2022) ; lutte contre l''État islamique.'
+  indice: Qui combat ?
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Interétatiques : Corée, Ukraine. Irrégulières : Syrie (guerre civile avec interventions), État islamique.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les deux formes coexistent aujourd'hui.</mark>
+- titre: Westphalie
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi les traités de Westphalie sont-ils considérés comme fondateurs ?
+  indice: Souveraineté.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Ils posent la souveraineté des États, leur égalité et la négociation diplomatique comme règles des relations internationales.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ils fondent l'ordre international fondé sur les États souverains.</mark>
+- titre: Clausewitz
+  difficulte: 2
+  type: methode
+  enonce: Que signifie « la guerre est une continuation de la politique par d'autres moyens » ?
+  indice: But politique.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La guerre sert des objectifs politiques ; elle commence et doit finir selon ces objectifs.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La guerre n'est pas une fin en soi, mais un moyen de la politique.</mark>
+- titre: L'ONU inutile
+  difficulte: 3
+  type: piege
+  enonce: « L'ONU n'a jamais empêché aucune guerre, elle est inutile. » Discuter.
+  indice: Succès et limites.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Ignorer ses réussites et le rôle des États membres.
+  - type: conc
+    titre: Correction
+    texte: <mark>Elle a contribué à éviter une guerre mondiale et à pacifier des conflits ; ses échecs viennent souvent du veto des grandes puissances.</mark>

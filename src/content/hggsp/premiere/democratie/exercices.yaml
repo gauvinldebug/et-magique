@@ -1,0 +1,49 @@
+exercices:
+- titre: Directe ou représentative
+  difficulte: 1
+  type: application
+  enonce: 'Classer : l''ecclésia d''Athènes ; l''Assemblée nationale ; un référendum ; le Congrès américain.'
+  indice: Qui décide ?
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Directe : ecclésia, référendum. Représentative : Assemblée nationale, Congrès.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Nos démocraties sont surtout représentatives, avec quelques procédures directes.</mark>
+- titre: Le tirage au sort
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi les Athéniens tiraient-ils au sort la plupart de leurs magistrats ?
+  indice: Égalité entre citoyens.
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: Le tirage au sort donne à chaque citoyen la même chance d'exercer le pouvoir, et évite que les riches ou les orateurs monopolisent les fonctions.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est un moyen de réaliser l'égalité politique entre citoyens.</mark>
+- titre: Tocqueville
+  difficulte: 2
+  type: methode
+  enonce: Quels dangers Tocqueville voit-il dans la démocratie ?
+  indice: Majorité, individualisme.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La tyrannie de la majorité, qui peut opprimer les minorités, et l'individualisme, qui détourne les citoyens de la vie publique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La démocratie a besoin de citoyens actifs et de contre-pouvoirs.</mark>
+- titre: Élu donc démocrate
+  difficulte: 3
+  type: piege
+  enonce: « Hitler a été nommé légalement chancelier en 1933, donc son régime était démocratique. » Discuter.
+  indice: État de droit.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Réduire la démocratie à un mode d'accès au pouvoir.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Arrivé légalement, il a supprimé partis, presse libre et élections : la démocratie suppose aussi l''État de droit.</mark>'

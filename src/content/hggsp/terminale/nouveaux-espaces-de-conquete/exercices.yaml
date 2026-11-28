@@ -1,0 +1,49 @@
+exercices:
+- titre: Chronologie
+  difficulte: 1
+  type: application
+  enonce: 'Ranger : Apollo 11 ; Spoutnik ; ISS ; Gagarine.'
+  indice: 1957, 1961, 1969, 1998.
+  etapes:
+  - type: calcul
+    titre: Ordre
+    texte: Spoutnik (1957), Gagarine (1961), Apollo 11 (1969), ISS (1998).
+  - type: conc
+    titre: Réponse
+    texte: <mark>De la rivalité à la coopération.</mark>
+- titre: Le choc Spoutnik
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi le lancement de Spoutnik a-t-il inquiété les Américains ?
+  indice: Fusées.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La fusée capable de placer un satellite en orbite pouvait aussi porter une bombe nucléaire jusqu'aux États-Unis.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La conquête spatiale était aussi un enjeu militaire.</mark>
+- titre: La ZEE française
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi la France, pays de taille moyenne, possède-t-elle l'une des plus grandes ZEE du monde ?
+  indice: Outre-mer.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Ses territoires d'outre-mer, dispersés dans tous les océans, génèrent chacun une ZEE de 200 milles.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'outre-mer fait de la France une puissance maritime.</mark>
+- titre: Personne ne possède l'espace
+  difficulte: 3
+  type: piege
+  enonce: « Puisque le traité de 1967 interdit l'appropriation, il n'y a plus de rivalité dans l'espace. » Discuter.
+  indice: Militarisation, privés.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre la règle et la pratique.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les États rivalisent par leurs satellites, leurs armes antisatellites et leurs entreprises, sans s'approprier de territoire.</mark>

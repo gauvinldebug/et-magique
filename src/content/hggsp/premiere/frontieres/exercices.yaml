@@ -1,0 +1,49 @@
+exercices:
+- titre: Les espaces maritimes
+  difficulte: 1
+  type: application
+  enonce: Une île est à 150 milles de la côte d'un État voisin. Les ressources du fond marin entre les deux sont-elles à l'un ou à l'autre ?
+  indice: 200 milles chacun.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: 'Les ZEE des deux États se chevauchent : il faut une négociation, souvent une ligne médiane.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les ZEE qui se chevauchent sont partagées par accord, sinon elles deviennent une source de conflit.</mark>
+- titre: Le mur de Berlin
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi la RDA a-t-elle construit le mur en 1961 ?
+  indice: Fuite vers l'Ouest.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Des centaines de milliers d'Allemands de l'Est fuyaient vers l'Ouest par Berlin, vidant le pays de ses travailleurs qualifiés.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le mur empêchait les départs : une frontière construite pour enfermer.</mark>'
+- titre: Ouverte et fermée
+  difficulte: 2
+  type: methode
+  enonce: Montrer que la frontière États-Unis–Mexique est à la fois ouverte et fermée.
+  indice: Marchandises, personnes.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Ouverte aux marchandises (libre-échange, maquiladoras), fermée aux migrants (barrières, surveillance).
+  - type: conc
+    titre: Réponse
+    texte: <mark>La frontière trie les flux.</mark>
+- titre: Les Pyrénées
+  difficulte: 3
+  type: piege
+  enonce: « Les Pyrénées sont la frontière naturelle entre la France et l'Espagne. » Discuter.
+  indice: Qui a fixé le tracé ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Croire qu'un relief fait une frontière par lui-même.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Le tracé a été fixé par des traités (traité des Pyrénées, 1659) : la montagne n''est devenue frontière que par décision politique.</mark>'

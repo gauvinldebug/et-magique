@@ -740,4 +740,21 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'action-publique-environnement', titre: 'Quelle action publique pour l\'environnement ?' },
     ],
   },
+  hggsp: {
+    premiere: [
+      { slug: 'democratie', titre: 'Comprendre un régime politique : la démocratie' },
+      { slug: 'puissances-internationales', titre: 'Analyser les dynamiques des puissances internationales' },
+      { slug: 'frontieres', titre: 'Étudier les divisions politiques du monde : les frontières' },
+      { slug: 's-informer', titre: 'S\'informer : un regard critique sur les sources et modes de communication' },
+      { slug: 'etats-et-religions', titre: 'Analyser les relations entre États et religions' },
+    ],
+    terminale: [
+      { slug: 'nouveaux-espaces-de-conquete', titre: 'De nouveaux espaces de conquête : océans et espace' },
+      { slug: 'guerre-et-paix', titre: 'Faire la guerre, faire la paix : formes de conflits et modes de résolution' },
+      { slug: 'histoire-et-memoires', titre: 'Histoire et mémoires' },
+      { slug: 'patrimoine', titre: 'Identifier, protéger et valoriser le patrimoine : enjeux géopolitiques' },
+      { slug: 'environnement-enjeu-planetaire', titre: 'L\'environnement, entre exploitation et protection : un enjeu planétaire' },
+      { slug: 'enjeu-de-la-connaissance', titre: 'L\'enjeu de la connaissance' },
+    ],
+  },
 };

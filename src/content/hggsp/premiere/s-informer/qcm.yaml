@@ -1,0 +1,46 @@
+questions:
+- question: « J'accuse… ! » paraît dans…
+  choix:
+  - L'Aurore
+  - Le Figaro
+  - Le Monde
+  - Libération
+  bonne: 0
+  explication: 13 janvier 1898.
+  revoir: cours
+- question: La loi sur la liberté de la presse date de…
+  choix:
+  - '1881'
+  - '1789'
+  - '1905'
+  - '1945'
+  bonne: 0
+  explication: Le 29 juillet.
+  revoir: cours
+- question: Gutenberg met au point l'imprimerie vers…
+  choix:
+  - '1450'
+  - '1250'
+  - '1650'
+  - '1789'
+  bonne: 0
+  explication: Caractères mobiles.
+  revoir: cours
+- question: Retrouver la première publication d'une image, c'est…
+  choix:
+  - remonter à la source
+  - recouper
+  - interpréter
+  - censurer
+  bonne: 0
+  explication: Recherche d'image inversée.
+  revoir: cours
+- question: Les bulles de filtre enferment l'utilisateur…
+  choix:
+  - dans des contenus proches de ses opinions
+  - dans un seul média
+  - hors d'Internet
+  - dans la censure d'État
+  bonne: 0
+  explication: Effet des algorithmes.
+  revoir: cours

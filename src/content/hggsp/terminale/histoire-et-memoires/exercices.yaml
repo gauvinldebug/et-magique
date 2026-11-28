@@ -1,0 +1,49 @@
+exercices:
+- titre: Histoire ou mémoire
+  difficulte: 1
+  type: application
+  enonce: 'Classer : un monument aux morts ; un livre d''historien fondé sur les archives ; un témoignage de survivant ; une commémoration nationale.'
+  indice: Souvenir ou savoir critique ?
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Mémoire : monument, témoignage, commémoration. Histoire : livre fondé sur les archives.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le témoignage est aussi une source pour l'historien, qui le confronte à d'autres.</mark>
+- titre: Le discours de 1995
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi le discours de Jacques Chirac du 16 juillet 1995 est-il un tournant ?
+  indice: Responsabilité de l'État.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Avant, l'État considérait que Vichy n'était pas la République. Chirac reconnaît que l'État français a participé à la déportation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La mémoire officielle reconnaît la responsabilité de l'État.</mark>
+- titre: Les mémoires algériennes
+  difficulte: 2
+  type: methode
+  enonce: Citer quatre groupes porteurs de mémoires différentes de la guerre d'Algérie.
+  indice: Qui l'a vécue ?
+  etapes:
+  - type: calcul
+    titre: Réponse
+    texte: Les appelés, les pieds-noirs, les harkis, les Algériens indépendantistes (et les immigrés algériens en France).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ces mémoires concurrentes rendent la réconciliation difficile.</mark>
+- titre: Le devoir de mémoire suffit
+  difficulte: 3
+  type: piege
+  enonce: « Le devoir de mémoire suffit, les historiens ne sont pas nécessaires. » Discuter.
+  indice: Rôle de l'histoire.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Croire que la mémoire est exacte et complète.
+  - type: conc
+    titre: Correction
+    texte: <mark>La mémoire est sélective ; l'histoire établit les faits, les explique, et protège contre les mythes et le négationnisme.</mark>

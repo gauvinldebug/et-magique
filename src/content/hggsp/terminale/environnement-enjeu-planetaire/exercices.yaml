@@ -1,0 +1,49 @@
+exercices:
+- titre: Chronologie
+  difficulte: 1
+  type: application
+  enonce: 'Ranger : Accord de Paris ; Yellowstone ; rapport Meadows ; ordonnance de Colbert.'
+  indice: 1669, 1872, 1972, 2015.
+  etapes:
+  - type: calcul
+    titre: Ordre
+    texte: Colbert (1669), Yellowstone (1872), Meadows (1972), Paris (2015).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La protection change d''échelle : du royaume au monde.</mark>'
+- titre: Préservation ou conservation
+  difficulte: 2
+  type: methode
+  enonce: Une forêt est exploitée pour son bois avec replantation obligatoire. Est-ce de la préservation ou de la conservation ?
+  indice: Muir ou Pinchot.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: On exploite la ressource en veillant à son renouvellement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est de la conservation.</mark>
+- titre: Les États-Unis
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi la position des États-Unis sur le climat a-t-elle souvent changé ?
+  indice: Politique intérieure.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Les présidents successifs ont des positions opposées ; le pays est un grand producteur d'énergies fossiles ; une partie de l'opinion refuse les contraintes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La politique climatique dépend des alternances et des intérêts économiques.</mark>
+- titre: La nature intacte
+  difficulte: 3
+  type: piege
+  enonce: « Il faut rendre la nature à son état d'origine, sans aucune intervention humaine. » Discuter.
+  indice: Milieux transformés.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Croire qu'il existe une nature d'origine intacte.
+  - type: conc
+    titre: Correction
+    texte: <mark>Presque tous les milieux ont été transformés ; il s'agit de gérer durablement les relations entre sociétés et milieux.</mark>
