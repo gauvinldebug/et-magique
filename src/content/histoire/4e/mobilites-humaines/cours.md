@@ -14,47 +14,57 @@ pdf:
 suivant: mondialisation
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Environ 280 millions de personnes vivent dans un autre pays que celui où elles sont nées, et des centaines de millions de touristes voyagent chaque année. Qui part, pourquoi, et vers où ?
+Chaque année, des millions de personnes quittent leur pays pour aller vivre ailleurs, et plus d'un milliard voyagent comme touristes. Ce chapitre explique pourquoi les gens partent, où ils vont, et ce que ces déplacements changent pour les pays de départ et d'arrivée.
 
-## L'idée : les vases communicants
+## L'idée : pousser et tirer
 
-Relie deux vases par un tuyau : l'eau passe du plus plein au moins plein. Les humains se déplacent souvent des régions où les chances sont faibles (pauvreté, guerre) vers celles où elles semblent meilleures (emploi, sécurité). Mais des barrages (frontières, visas) freinent le passage.
-
-## Les migrations internationales
+Pour comprendre un départ, il faut deux forces. Ce qui **pousse** à quitter son pays (la guerre, la pauvreté, le chômage, une catastrophe) et ce qui **tire** vers un autre pays (du travail, la sécurité, la famille déjà installée là-bas).
 
 <div class="encadre">
 
-- **Migrant** : personne qui vit dans un autre pays que celui de sa naissance.
-- **Migrants économiques** : cherchent du travail, de meilleurs revenus.
-- **Réfugiés** : fuient la guerre ou les persécutions (Syrie, Afghanistan, Ukraine, Soudan).
-- **Migrants climatiques** : fuient sécheresses, inondations.
+**Migrant** : personne qui quitte son pays pour s'installer dans un autre, au moins un an.
+**Réfugié** : personne qui a fui son pays car sa vie y était menacée (guerre, persécution) et qui est protégée par une convention internationale.
+**Transnational** : qui traverse les frontières entre les pays.
+**Touriste** : personne qui voyage pour ses loisirs, au moins une nuit hors de chez elle.
 
 </div>
 
-## Les grands flux
+## Combien de migrants ?
 
-- **Sud-Nord** : du Mexique vers les États-Unis, de l'Afrique vers l'Europe, de l'Asie du Sud vers l'Europe.
-- **Sud-Sud** : de l'Asie du Sud vers les **pays du Golfe**, entre pays africains.
-- **Nord-Nord** : entre pays riches (étudiants, cadres).
+Selon l'ONU, environ **281 millions** de personnes vivaient hors de leur pays de naissance en 2020, soit environ 1 personne sur 30. Les pays qui accueillent le plus de migrants sont les **États-Unis**, l'Allemagne, l'Arabie saoudite et la Russie.
 
-## Les effets
+## Les raisons du départ
 
 <div class="etape o">
 
-- Pour les pays de départ : **transferts d'argent** (remises) des migrants vers leur famille, parfois plus importants que l'aide internationale ; perte de jeunes diplômés.
-- Pour les pays d'arrivée : main-d'œuvre, diversité, mais aussi débats politiques et contrôles renforcés (murs, garde-côtes).
-- Routes dangereuses : la Méditerranée est l'une des plus meurtrières.
+- **Le travail** : c'est la raison principale. Par exemple, des Indiens et des Népalais partent travailler sur les chantiers des **pays du Golfe** (Qatar, Émirats arabes unis).
+- **La guerre et les persécutions** : depuis 2011, des millions de **Syriens** ont fui la guerre, surtout vers la Turquie, le Liban, la Jordanie et l'Allemagne.
+- **Les études** : des étudiants partent se former à l'étranger.
+- **Le climat** : sécheresses, inondations et montée de la mer poussent aussi des gens à partir.
 
 </div>
 
-## Le tourisme international
+## Des routes parfois mortelles
 
-Plus d'un milliard d'arrivées de touristes par an, surtout entre pays riches et vers les littoraux et grandes villes.
+Pour atteindre l'Europe, beaucoup de migrants traversent la **mer Méditerranée** sur des bateaux surchargés. Selon l'Organisation internationale pour les migrations, plus de 28 000 personnes y sont mortes ou disparues entre 2014 et 2023. D'autres traversent le désert du Sahara ou la frontière entre le Mexique et les États-Unis.
+
+## Les effets des migrations
+
+- **Pour le pays de départ** : les migrants envoient de l'argent à leur famille. Au Népal ou en Haïti, ces envois représentent plus d'un cinquième de la richesse du pays. Mais le pays perd aussi des jeunes et des diplômés.
+- **Pour le pays d'arrivée** : les migrants occupent des emplois dans le bâtiment, les soins, la restauration, l'agriculture. Ils apportent aussi leur culture (cuisine, musique). L'accueil fait parfois l'objet de débats politiques.
+
+## Le tourisme
+
+En 2019, il y a eu environ **1,5 milliard** d'arrivées de touristes internationaux dans le monde. La France est le pays le plus visité. Le tourisme fait vivre de nombreuses régions mais peut aussi les abîmer.
+
+**Document : une photographie de la plage de Barcelone en été.** Le sable disparaît sous les serviettes et les parasols, et des immeubles d'hôtels bordent le front de mer.
+
+**Ce que montre ce document** : le tourisme de masse apporte de l'argent et des emplois, mais il crée aussi des problèmes : hausse des loyers, foule, pollution. À Barcelone, des habitants manifestent contre le **surtourisme**.
 
 ## Les pièges
 
-- Les flux Sud-Sud sont aussi importants que les flux Sud-Nord.
-- Réfugié ≠ migrant économique (statut protégé par le droit international).
-- La plupart des humains ne migrent pas (environ 3,5 %).
+- La plupart des migrants ne vont pas d'Afrique vers l'Europe : beaucoup migrent vers un pays voisin.
+- Un **réfugié** est un migrant particulier, qui a un statut protégé.
+- Le tourisme est aussi une mobilité humaine, même s'il ne dure que quelques jours.

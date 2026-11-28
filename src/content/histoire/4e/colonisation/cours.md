@@ -14,44 +14,63 @@ pdf:
 suivant: voter-de-1815-a-1870
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-En 1914, l'Europe domine une grande partie du monde. Pourquoi et comment les Européens ont-ils conquis ces territoires, et que vivaient les populations colonisées ?
+Au XIXe siècle, les pays européens conquièrent une grande partie de l'Afrique et de l'Asie. En 1914, la France possède le deuxième empire colonial du monde, derrière le Royaume-Uni. Ce chapitre explique pourquoi les Européens colonisent, comment ils conquièrent ces territoires, et comment vivent les populations dominées.
 
-## L'idée : le voisin qui s'installe chez vous
+## L'idée : prendre la maison des voisins et y faire la loi
 
-Un voisin entre chez vous, prend les meilleures pièces, vous fait travailler pour lui et vous explique qu'il le fait pour votre bien. Vous n'avez pas votre mot à dire dans votre propre maison. Voilà la logique coloniale.
-
-## Pourquoi coloniser ?
+Coloniser, c'est **entrer de force chez les voisins**, s'installer et **y imposer ses propres règles**. Ceux qui habitaient là deviennent des étrangers chez eux, avec moins de droits que les nouveaux arrivants.
 
 <div class="encadre">
 
-- **Économiques** : matières premières (coton, caoutchouc, minerais), débouchés pour les produits industriels.
-- **Politiques** : puissance et prestige, rivalités entre pays européens.
-- **Idéologiques** : sentiment de supériorité, prétendue « **mission civilisatrice** », diffusion du christianisme.
-- **Techniques** : armes modernes, bateaux à vapeur, médecine (quinine).
+**Colonie** : territoire conquis et dirigé par un pays étranger, appelé **métropole**.
+**Empire colonial** : ensemble des colonies d'un pays.
+**Colon** : habitant de la métropole venu s'installer dans une colonie.
+**Indigène** : mot utilisé à l'époque pour désigner les habitants d'origine des colonies.
 
 </div>
+
+## Pourquoi coloniser ?
+
+- **Pour l'économie** : trouver des matières premières (coton, caoutchouc, arachide, minerais) pour les usines, et vendre les produits industriels.
+- **Pour la puissance** : après la défaite contre la Prusse en 1870, la France veut montrer qu'elle reste une grande puissance.
+- **Pour des raisons idéologiques** : beaucoup d'Européens se croient supérieurs et parlent de « **mission civilisatrice** » (apporter l'école, la médecine, la religion chrétienne). C'est surtout une justification.
 
 ## Les conquêtes
 
-- La France conquiert l'**Algérie** à partir de **1830** (résistance d'**Abd el-Kader**), puis l'Afrique de l'Ouest, Madagascar, l'Indochine.
-- Le **Royaume-Uni** bâtit le plus grand empire (Inde, Égypte, Afrique australe).
-- **1884-1885** : **conférence de Berlin**, les puissances européennes se partagent l'Afrique.
-
-## La société coloniale
-
 <div class="etape o">
 
-- **Colons** : minorité qui possède terres et pouvoir.
-- **Colonisés** : majorité soumise au **code de l'indigénat** (en Afrique française), privée de droits politiques, soumise au **travail forcé** et à l'impôt.
-- Des écoles, des hôpitaux, des routes, mais d'abord au service de l'exploitation et des colons.
-- Résistances et révoltes, souvent réprimées.
+- **1830** : début de la conquête de l'**Algérie**. L'émir **Abd el-Kader** résiste pendant 17 ans.
+- **1880-1914** : la France conquiert l'**Afrique de l'Ouest** (Sénégal, Mali, Côte d'Ivoire…), **Madagascar**, l'**Indochine** (Vietnam, Laos, Cambodge), puis la Tunisie et le Maroc.
+- **1884-1885** : à la **conférence de Berlin**, les Européens se partagent l'Afrique sans inviter un seul Africain.
 
 </div>
 
+Les conquêtes sont souvent violentes : villages incendiés, populations massacrées, comme lors de la conquête de l'Algérie.
+
+## Un débat en France
+
+> « Races supérieures ! Races inférieures ! c'est bientôt dit. Pour ma part, j'en rabats singulièrement depuis que j'ai vu des savants allemands démontrer scientifiquement que la France devait être vaincue dans la guerre franco-allemande parce que le Français est d'une race inférieure à l'Allemand. »
+> <cite>Georges Clemenceau, discours à la Chambre des députés, 30 juillet 1885</cite>
+
+**Ce que montre ce document** : deux jours plus tôt, **Jules Ferry** a défendu la colonisation en affirmant que les « races supérieures » ont le devoir de « civiliser » les autres. Clemenceau lui répond avec ironie : la prétendue supériorité d'un peuple est une idée dangereuse, que les Allemands ont aussi utilisée contre les Français.
+
+## La vie dans les colonies
+
+- **Inégalité des droits** : les colonisés n'ont pas les droits des citoyens français. Le **code de l'indigénat** (1881) leur impose des punitions sans jugement.
+- **Travail forcé** : on les oblige à construire des routes et des voies ferrées. La construction du chemin de fer Congo-Océan (1921-1934) fait plus de 15 000 morts.
+- **Terres confisquées** : en Algérie, les meilleures terres sont données aux colons.
+- **Écoles et hôpitaux** : il y en a quelques-uns, mais ils ne profitent qu'à une petite minorité.
+
+Les colonisés résistent : révoltes, refus de payer l'impôt, mais aussi adaptation pour survivre dans ce nouveau système.
+
+## La colonisation dans la métropole
+
+Les Français découvrent les colonies par les livres d'école, les affiches publicitaires et les **expositions coloniales**. Celle de Paris en **1931** attire environ 8 millions de visiteurs. On y montre parfois des colonisés comme dans un zoo : on parle de « **zoos humains** ».
+
 ## Les pièges
 
-- « Mission civilisatrice » : un argument, pas un bilan.
-- Toutes les colonies ne sont pas des colonies de peuplement (l'Algérie oui, beaucoup d'autres non).
-- Les colonisés ne sont pas des citoyens égaux.
+- Tous les Français ne sont pas pour la colonisation : Clemenceau et une partie de la gauche s'y opposent.
+- La « mission civilisatrice » n'est pas la vraie cause : les raisons économiques et politiques comptent davantage.
+- L'Algérie est conquise bien avant les autres colonies, dès 1830.

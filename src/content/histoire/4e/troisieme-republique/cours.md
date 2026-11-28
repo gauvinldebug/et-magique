@@ -14,46 +14,59 @@ pdf:
 suivant: femmes-au-xixe-siecle
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Proclamée en 1870, la IIIe République est fragile : beaucoup veulent le retour d'un roi. Comment s'enracine-t-elle durablement ?
+La IIIe République, née en 1870, est le régime qui installe durablement la démocratie en France. Elle dure jusqu'en 1940, plus longtemps que tous les régimes précédents. Ce chapitre explique comment elle s'installe, quelles grandes lois elle vote (école, libertés, laïcité) et quelles crises elle traverse.
 
-## L'idée : la maison construite pierre par pierre
+## L'idée : construire une maison commune solide
 
-On ne construit pas une maison solide en un jour. On pose les fondations (les institutions), les murs (les lois), on accroche des repères au mur (les symboles), et on apprend aux enfants à y vivre (l'école). La République se bâtit ainsi entre 1870 et 1914.
-
-## Les symboles
+Avant 1870, la France a changé de régime presque tous les vingt ans. Les républicains veulent enfin construire une **maison commune solide**, où chaque citoyen se sent chez lui. Pour cela, ils misent sur l'**école** et sur les **libertés**.
 
 <div class="encadre">
 
-- **Marianne** (buste dans les mairies), la **devise** Liberté, Égalité, Fraternité.
-- La **Marseillaise** devient hymne national (1879).
-- Le **14 Juillet** devient fête nationale (1880).
+**République** : régime où le chef de l'État est élu et où le pouvoir vient du peuple.
+**Laïcité** : séparation entre l'État et les religions ; l'État ne favorise aucune religion et garantit la liberté de croire ou de ne pas croire.
+**Libertés fondamentales** : droits essentiels comme s'exprimer, se réunir, publier un journal.
 
 </div>
 
-## Les grandes lois
-
-- **1881-1882** : lois **Jules Ferry**, école primaire **gratuite**, **obligatoire** (6-13 ans) et **laïque**.
-- **1881** : liberté de la presse et de réunion.
-- **1884** : liberté syndicale.
-- **1901** : liberté d'association.
-- **1905** : loi de **séparation des Églises et de l'État**.
-
-## Des crises surmontées
+## La naissance de la République
 
 <div class="etape o">
 
-**L'affaire Dreyfus** (1894-1906) : un officier juif, Alfred Dreyfus, est condamné à tort pour trahison. La France se divise. **Zola** publie « J'accuse… ! » (1898). Dreyfus est réhabilité en 1906. L'affaire montre la force de l'antisémitisme, mais aussi l'attachement à la justice et aux droits.
+- **4 septembre 1870** : après la défaite de Napoléon III contre la Prusse à **Sedan**, la République est proclamée.
+- **1871** : à Paris, une partie du peuple se soulève, c'est la **Commune**. Elle est écrasée par l'armée pendant la « **Semaine sanglante** » (mai 1871), qui fait des milliers de morts.
+- **1875** : des lois constitutionnelles organisent le régime : un **président** et un **Parlement** (Chambre des députés et Sénat).
+- **1879** : les républicains deviennent majoritaires partout. La *Marseillaise* devient l'hymne national (1879) et le **14 juillet** la fête nationale (1880).
 
 </div>
 
+## Les grandes lois républicaines
+
+- **1881** : loi sur la **liberté de la presse** et liberté de réunion.
+- **1881-1882** : lois **Jules Ferry** : l'école primaire est **gratuite**, **obligatoire** de 6 à 13 ans et **laïque**. Les instituteurs, appelés « hussards noirs », enseignent la morale républicaine et l'amour de la patrie.
+- **1884** : les **syndicats** sont autorisés.
+- **1901** : la loi sur les **associations** permet de créer librement une association.
+- **1905** : loi de **séparation des Églises et de l'État**.
+
+> « La République assure la liberté de conscience. […] La République ne reconnaît, ne salarie ni ne subventionne aucun culte. »
+> <cite>Loi du 9 décembre 1905, articles 1 et 2</cite>
+
+**Ce que montre ce document** : chacun est libre de pratiquer la religion de son choix, ou aucune. En échange, l'État ne paie plus les prêtres, les pasteurs ou les rabbins. Cette loi est toujours en vigueur aujourd'hui.
+
+## Les crises de la République
+
+- **Le boulangisme** (1886-1889) : le général **Boulanger**, très populaire, menace de prendre le pouvoir, mais il renonce.
+- **L'affaire Dreyfus** (1894-1906) : le capitaine **Alfred Dreyfus**, juif, est condamné à tort pour espionnage au profit de l'Allemagne. La France se divise entre **dreyfusards**, qui défendent la justice et la vérité, et **antidreyfusards**, souvent antisémites. En 1898, l'écrivain **Émile Zola** publie « **J'accuse…!** » dans le journal *L'Aurore*. Dreyfus est finalement innocenté en 1906.
+
+Ces crises montrent que la République est fragile, mais elle en sort renforcée.
+
 ## Les limites
 
-Les femmes ne votent pas ; les colonisés n'ont pas les mêmes droits.
+Les **femmes** ne votent toujours pas. Dans les colonies, les populations colonisées n'ont pas les droits des citoyens. La République n'est donc pas encore pleinement égalitaire.
 
 ## Les pièges
 
-- Laïcité = neutralité de l'État et liberté de culte, pas interdiction des religions.
-- École laïque : sans enseignement religieux, pas contre les religions.
-- La IIIe République dure jusqu'en 1940.
+- La IIIe République commence en **1870**, mais elle ne s'installe vraiment qu'à la fin des années 1870.
+- La laïcité n'est pas l'interdiction des religions : c'est la **neutralité de l'État** et la liberté de chacun.
+- L'école est obligatoire depuis 1882, mais elle existait avant : ce qui change, c'est qu'elle devient gratuite, obligatoire et laïque.

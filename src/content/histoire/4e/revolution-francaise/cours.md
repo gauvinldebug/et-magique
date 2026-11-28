@@ -14,47 +14,65 @@ pdf:
 suivant: napoleon-et-l-empire
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-En 1789, la France est une monarchie absolue où les privilégiés ne paient presque pas d'impôts. En trois ans, le roi perd son pouvoir et la France devient une République. Comment ?
+En 1789, la France est une monarchie absolue où la société est divisée en ordres inégaux. En quelques années, la Révolution abolit les privilèges, proclame les droits de l'homme et fonde la République. Ce chapitre raconte les grandes étapes de la Révolution, ce qu'elle a changé, et pourquoi elle est aussi une période de violences.
 
-## L'idée : changer les règles en plein match
+## L'idée : on change les règles du jeu
 
-Imagine un match où une équipe a tous les avantages : l'arbitre est de son côté, elle joue à onze contre sept. L'autre équipe finit par refuser de continuer tant qu'on n'a pas réécrit le règlement. Les députés du **tiers état** font cela en 1789.
-
-## Les causes
+Avant 1789, les règles du jeu sont simples : le **roi décide** et la naissance fixe ta place (noble ou non). La Révolution **change les règles** : désormais, c'est la **nation** qui décide, et tous les hommes sont égaux en droits.
 
 <div class="encadre">
 
-- Une société inégale : **clergé** et **noblesse** ont des privilèges, le **tiers état** (plus de 95 % de la population) paie l'essentiel des impôts.
-- Crise financière : l'État est endetté.
-- Mauvaises récoltes, pain cher.
-- Diffusion des idées des Lumières.
+**Ancien Régime** : l'organisation de la France avant 1789 (monarchie absolue, société d'ordres).
+**Privilèges** : avantages réservés au clergé et à la noblesse.
+**Souveraineté nationale** : le pouvoir appartient à la nation, c'est-à-dire à l'ensemble des citoyens.
+**Constitution** : texte qui fixe les règles du fonctionnement d'un État.
 
 </div>
 
-## 1789, l'année des ruptures
+## Pourquoi la Révolution éclate
 
-- **5 mai** : ouverture des **états généraux**.
-- **20 juin** : **serment du Jeu de paume**, les députés du tiers jurent de donner une Constitution à la France.
-- **14 juillet** : **prise de la Bastille**.
-- **4 août** : **abolition des privilèges**.
-- **26 août** : **Déclaration des droits de l'homme et du citoyen** (« Les hommes naissent et demeurent libres et égaux en droits »).
+- **Les inégalités** : le tiers état (98 % de la population) paie l'essentiel des impôts, alors que le clergé et la noblesse ont des privilèges.
+- **La crise financière** : l'État est très endetté. Le roi **Louis XVI** réunit les **états généraux** en mai 1789 pour trouver de l'argent.
+- **La misère** : la mauvaise récolte de 1788 fait monter le prix du pain.
+- **Les idées des Lumières** ont fait réfléchir les gens instruits.
 
-## De la monarchie à la République
+## L'année 1789
 
 <div class="etape o">
 
-- 1791 : **monarchie constitutionnelle** (le roi partage le pouvoir avec une assemblée élue).
-- Juin 1791 : fuite du roi, arrêté à **Varennes**.
-- 1792 : guerre contre l'Autriche ; le **10 août** le roi est renversé ; **21 septembre 1792**, la **République** est proclamée.
-- **Janvier 1793** : exécution de **Louis XVI**.
-- 1793-1794 : la **Terreur** (Robespierre), gouvernement d'exception, nombreuses exécutions.
+- **17 juin** : les députés du tiers état se déclarent **Assemblée nationale**.
+- **14 juillet** : le peuple de Paris prend la **Bastille**, une prison qui symbolise le pouvoir du roi.
+- **Nuit du 4 août** : l'Assemblée **abolit les privilèges**.
+- **26 août** : elle adopte la **Déclaration des droits de l'homme et du citoyen** (DDHC).
 
 </div>
 
+> « Les hommes naissent et demeurent libres et égaux en droits. Les distinctions sociales ne peuvent être fondées que sur l'utilité commune. »
+> <cite>Déclaration des droits de l'homme et du citoyen, article 1, 26 août 1789</cite>
+
+**Ce que montre ce document** : c'est la fin de la société d'ordres. Ce n'est plus la naissance qui donne des droits : tous les hommes ont les mêmes. Une différence entre les gens n'est acceptable que si elle est utile à tous (par exemple, un médecin a des responsabilités particulières).
+
+## De la monarchie à la République
+
+- **1791** : une Constitution fait de la France une **monarchie constitutionnelle** : le roi doit respecter les lois votées par l'Assemblée. Mais en juin, il tente de fuir et il est arrêté à **Varennes**. Les Français n'ont plus confiance.
+- **1792** : la France entre en guerre contre l'Autriche et la Prusse. Le **10 août**, le peuple prend le palais des Tuileries. Le **21 septembre**, la **République** est proclamée.
+- **21 janvier 1793** : Louis XVI est guillotiné.
+
+## La Terreur (1793-1794)
+
+La République est menacée par la guerre à ses frontières et par des révoltes à l'intérieur, comme en **Vendée**. Le gouvernement, dirigé par **Robespierre**, emprisonne et exécute les « suspects ». Environ 17 000 personnes sont guillotinées après un jugement, et la guerre de Vendée fait plus de 150 000 morts. Robespierre est lui-même exécuté en juillet 1794.
+
+## Ce que la Révolution a changé
+
+- La **souveraineté nationale** et l'**égalité des droits**.
+- La division du pays en **départements** (1790), le système métrique.
+- La **liberté de culte** et le mariage civil.
+- La première **abolition de l'esclavage** (1794).
+
 ## Les pièges
 
-- 1789 ≠ République ; la République date de 1792.
-- La Déclaration de 1789 oublie les femmes et les esclaves (Olympe de Gouges le dénonce).
-- La Terreur est une période de la Révolution, pas toute la Révolution.
+- Le 14 juillet 1789 n'est pas le jour où la République est proclamée : elle l'est en **septembre 1792**.
+- La DDHC proclame l'égalité des droits, mais les **femmes** ne votent pas. **Olympe de Gouges** le dénonce en 1791 dans sa *Déclaration des droits de la femme et de la citoyenne*.
+- La Révolution n'est pas un seul événement : c'est une période de dix ans (1789-1799).
