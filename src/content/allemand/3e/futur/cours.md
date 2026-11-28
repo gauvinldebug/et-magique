@@ -14,43 +14,64 @@ pdf:
 suivant: verbes-separables
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-L'allemand a un futur, mais l'utilise moins que le français : le présent avec un marqueur de temps suffit souvent.
+Pour parler de l'avenir, l'allemand utilise souvent le simple **présent** avec un mot de temps. Mais il a aussi un vrai futur, formé avec le verbe **werden** et un infinitif à la fin de la phrase. Ce chapitre explique cette construction, quand l'utiliser, et comment *werden* sert aussi à exprimer une supposition.
 
-## L'idée : le panneau « prochainement »
+## L'idée : l'auxiliaire qui annonce l'avenir
 
-*Werden* + infinitif est un **panneau « prochainement »** : il annonce une action à venir, une prédiction ou une promesse.
+Pour le futur, on reprend la structure du « chef et de l'assistant » des verbes de modalité. Le chef est **werden**, conjugué en position 2 ; l'assistant est l'**infinitif**, à la fin. *Ich **werde** nächstes Jahr in Berlin **studieren**.*
 
 ## La forme
 
-<div class="encadre">
+| Pronom | werden | + infinitif |
+|---|---|---|
+| ich | werde | … spielen |
+| du | wirst | … spielen |
+| er, sie, es | wird | … spielen |
+| wir | werden | … spielen |
+| ihr | werdet | … spielen |
+| sie, Sie | werden | … spielen |
 
-**werden** (2e place) + … + **infinitif** (fin)
+Attention aux formes **du wirst** et **er wird**, irrégulières.
 
-| ich | du | er | wir | ihr | sie |
-|---|---|---|---|---|---|
-| werde | wirst | wird | werden | werdet | werden |
-
-*Morgen **wird** es **regnen**.*
-
-</div>
-
-## Présent ou futur
+## Présent ou futur avec werden ?
 
 <div class="etape o">
 
-- Avec un marqueur clair, le présent suffit : *Morgen fahre ich nach Köln.*
-- Le futur insiste sur la prédiction, la promesse, la résolution : *Ich werde mehr lernen!*
-- Supposition : *Er wird wohl krank sein* (il doit être malade).
+- Le **présent** suffit quand un **mot de temps** indique le futur : *Morgen fahre ich nach Wien.* C'est le plus courant à l'oral.
+- Le **futur avec werden** sert pour une **prévision**, une **intention ferme**, une **promesse** : *Es wird morgen regnen. Ich werde dir helfen, versprochen!*
+- Il sert aussi quand **rien d'autre** n'indique le futur : *Ich werde Arzt werden.* (Je deviendrai médecin.)
 
 </div>
 
-## Werden = devenir
+## Werden pour une supposition
 
-*Es wird dunkel. Sie will Lehrerin werden.*
+*Werden* + infinitif peut exprimer une **supposition sur le présent**, souvent avec *wohl* ou *wahrscheinlich* : *Er wird wohl krank sein.* (Il doit être malade.) *Das wird stimmen.* (Ça doit être vrai.)
+
+## Les trois sens de werden
+
+Le verbe *werden* a plusieurs rôles :
+- **verbe plein** : devenir. *Ich werde Lehrer.* (Je deviens professeur.)
+- **auxiliaire du futur** : *werden* + infinitif. *Ich werde lesen.*
+- **auxiliaire du passif** : *werden* + participe passé. *Das Haus wird gebaut.* (La maison est construite.)
+
+Pour savoir lequel, regarde ce qui est à la fin de la phrase : un **nom ou adjectif** (devenir), un **infinitif** (futur), un **participe** (passif).
+
+## La phrase complexe
+
+Dans une subordonnée, *werden* passe **à la fin**, après l'infinitif : *Ich glaube, dass es morgen regnen **wird**.*
+
+## Les mots de temps
+
+*morgen* (demain), *übermorgen* (après-demain), *bald* (bientôt), *nächste Woche* (la semaine prochaine), *nächstes Jahr*, *in zwei Tagen* (dans deux jours), *später* (plus tard), *in Zukunft* (à l'avenir).
+
+## Exemple guidé
+
+*Nach dem Abitur werde ich ein Jahr in Kanada verbringen. Ich werde in einem Café arbeiten und Englisch lernen. Meine Eltern werden mich im Sommer besuchen. Ich glaube, dass diese Erfahrung mein Leben verändern wird.*
 
 ## Les pièges
 
-- *du wirst, er wird* : irréguliers.
-- Dans une subordonnée, *werden* va à la fin : *…, dass er kommen wird.*
+- *Er werdet* est faux : **er wird**.
+- L'infinitif va **à la fin** : *Ich werde spielen morgen* est faux, il faut *Ich werde morgen spielen*.
+- *Ich werde Lehrer* = je deviens professeur ; *Ich werde Lehrer werden* = je deviendrai professeur.

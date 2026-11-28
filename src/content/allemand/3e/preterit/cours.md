@@ -14,42 +14,73 @@ pdf:
 suivant: futur
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Le parfait sert à l'oral. Mais dans un roman, un conte ou un article, les verbes sont au prétérit. Et même à l'oral, *sein*, *haben* et les modaux s'emploient presque toujours au prétérit.
+Le prétérit (*Präteritum*) est le temps du **récit écrit** en allemand : romans, contes, articles. À l'oral, on lui préfère le parfait, sauf pour quelques verbes très courants (*sein, haben*, les verbes de modalité) qu'on utilise au prétérit partout. Ce chapitre explique la formation du prétérit des verbes faibles et forts, et quand l'utiliser.
 
-## L'idée : le livre de contes
+## L'idée : le temps du conteur
 
-Le prétérit, c'est le temps du **livre de contes** : *Es war einmal…* (il était une fois).
+Le parfait est le temps de la **conversation** : « hier j'ai vu un film ». Le prétérit est le temps du **conteur** : *Es war einmal ein König…* (Il était une fois un roi…). Un même événement passé peut être dit au parfait à l'oral et au prétérit à l'écrit.
 
-## Les verbes faibles
+## Les verbes faibles (réguliers)
 
 <div class="encadre">
 
-radical + **-te** + terminaison
-
-| ich | du | er | wir | ihr | sie |
-|---|---|---|---|---|---|
-| spielte | spieltest | spielte | spielten | spieltet | spielten |
+Radical + **-te** + terminaison : **-te, -test, -te, -ten, -tet, -ten**.
+*spielen → ich spielte, du spieltest, er spielte, wir spielten, ihr spieltet, sie spielten.*
+Radical en *-t* ou *-d* : on ajoute un *e* : *arbeiten → er arbeitete*.
+À *ich* et à *er*, la forme est **identique** : *ich spielte, er spielte*.
 
 </div>
 
-## Les verbes forts
+## Les verbes forts (irréguliers)
+
+Ils changent de **voyelle** au radical, sans *-te*. Les terminaisons sont : **–, -st, –, -en, -t, -en**. *ich* et *er* n'ont **pas** de terminaison.
+
+| Infinitif | Prétérit (er) | Sens |
+|---|---|---|
+| gehen | ging | aller |
+| kommen | kam | venir |
+| sehen | sah | voir |
+| geben | gab | donner |
+| nehmen | nahm | prendre |
+| finden | fand | trouver |
+| schreiben | schrieb | écrire |
+| fahren | fuhr | aller (véhicule) |
+| laufen | lief | courir |
+| sprechen | sprach | parler |
+
+*ich ging, du gingst, er ging, wir gingen, ihr gingt, sie gingen.*
+
+## Les verbes à connaître absolument
 
 <div class="etape o">
 
-Changement de voyelle, **pas de terminaison** à ich et er :
-*gehen → ging, kommen → kam, sehen → sah, finden → fand, schreiben → schrieb, fahren → fuhr, trinken → trank*.
+- **sein** : *ich war, du warst, er war, wir waren, ihr wart, sie waren.*
+- **haben** : *ich hatte, du hattest, er hatte, wir hatten, ihr hattet, sie hatten.*
+- **werden** : *ich wurde, du wurdest, er wurde…*
+- Les **verbes de modalité** perdent leur inflexion : *können → konnte, müssen → musste, dürfen → durfte, wollen → wollte, sollen → sollte, mögen → mochte.*
+- Les **verbes mixtes** prennent *-te* et changent de voyelle : *denken → dachte, bringen → brachte, wissen → wusste, kennen → kannte.*
 
 </div>
 
-## Les incontournables
+## Prétérit ou parfait ?
 
-| sein | haben | werden | können | müssen |
-|---|---|---|---|---|
-| war | hatte | wurde | konnte | musste |
+- **À l'oral** : parfait, sauf pour *sein, haben, werden* et les modaux, qu'on dit presque toujours au prétérit. *Gestern war ich krank und konnte nicht kommen. Ich habe den ganzen Tag geschlafen.*
+- **À l'écrit**, dans un récit : prétérit. *Er stand auf, nahm seinen Mantel und ging hinaus.*
+
+## Les verbes séparables au prétérit
+
+La particule va **à la fin** de la phrase, comme au présent : *aufstehen → Er stand um sieben Uhr auf.*
+
+## Exemple guidé : un conte
+
+*Es war einmal ein armes Mädchen. Es wohnte mit seiner Mutter in einem kleinen Haus am Waldrand. Eines Tages ging es in den Wald, um Holz zu suchen. Plötzlich sah es einen Wolf. Das Mädchen hatte Angst und lief nach Hause. Die Mutter wartete schon vor der Tür.*
+
+Repère les verbes faibles (*wohnte, wartete*), forts (*ging, sah, lief*) et *war, hatte*.
 
 ## Les pièges
 
-- *ich spielte* = je jouais ou je jouai : le prétérit couvre les deux.
-- Verbes mixtes : *denken → dachte, bringen → brachte, wissen → wusste*.
+- *Er gingte* est faux : verbe fort, **er ging**.
+- *Ich konnte*, pas *ich könnte* : *könnte* (avec inflexion) est le subjonctif II, qui veut dire « je pourrais ».
+- À l'oral, *Ich ging ins Kino* est correct mais sonne écrit : préfère *Ich bin ins Kino gegangen*.

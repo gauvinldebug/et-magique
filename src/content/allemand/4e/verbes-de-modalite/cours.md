@@ -14,39 +14,71 @@ pdf:
 suivant: prepositions
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Pouvoir, devoir, vouloir : l'allemand a six verbes pour exprimer ces nuances, et ils envoient l'infinitif à la fin de la phrase.
+Les verbes de modalité (*können, müssen, wollen, dürfen, sollen, mögen*) expriment la capacité, l'obligation, la volonté, la permission ou le conseil. Ils sont accompagnés d'un autre verbe à l'infinitif, placé à la fin de la phrase. Ils ont une conjugaison particulière au singulier. Ce chapitre explique leurs sens, leur conjugaison et la construction de la phrase.
 
-## L'idée : les deux bornes
+## L'idée : le chef et son assistant
 
-La phrase a deux **bornes** : le verbe de modalité en 2e place, l'infinitif tout au bout. Le reste se range entre les deux. *Ich **kann** heute nicht **kommen**.*
+Dans la phrase, le verbe de modalité est le **chef** : il se conjugue et prend la **deuxième position**. L'**infinitif** est son assistant : il ne se conjugue pas et va **tout au bout de la phrase**. *Ich **kann** sehr gut **schwimmen**.*
 
-## Les six verbes
+## Les sens
 
 <div class="encadre">
 
-| | können | dürfen | müssen | sollen | wollen | mögen (möchte) |
-|---|---|---|---|---|---|---|
-| sens | pouvoir, savoir | avoir le droit | devoir (nécessité) | devoir (on me dit de) | vouloir | aimer (voudrais) |
-| ich | kann | darf | muss | soll | will | mag (möchte) |
-| du | kannst | darfst | musst | sollst | willst | magst (möchtest) |
-| er | kann | darf | muss | soll | will | mag (möchte) |
-| wir | können | dürfen | müssen | sollen | wollen | mögen (möchten) |
+- **können** : pouvoir (capacité, possibilité), savoir faire. *Ich kann Gitarre spielen.*
+- **müssen** : devoir (obligation, nécessité). *Ich muss lernen.*
+- **wollen** : vouloir (volonté forte). *Ich will Arzt werden.*
+- **dürfen** : avoir le droit de (permission). *Darf ich gehen?*
+- **sollen** : devoir (un ordre ou un conseil venant de quelqu'un d'autre). *Der Arzt sagt, ich soll mehr schlafen.*
+- **mögen** : aimer ; et sa forme **möchte** : je voudrais (souhait poli). *Ich möchte ein Eis.*
 
 </div>
 
-## Les nuances
+## La conjugaison
+
+La particularité : au **singulier**, la voyelle change souvent, et *ich* et *er* sont **identiques**, sans terminaison.
+
+| Pronom | können | müssen | wollen |
+|---|---|---|---|
+| ich | kann | muss | will |
+| du | kannst | musst | willst |
+| er, sie, es | kann | muss | will |
+| wir | können | müssen | wollen |
+| ihr | könnt | müsst | wollt |
+| sie, Sie | können | müssen | wollen |
+
+| Pronom | dürfen | sollen | möchten |
+|---|---|---|---|
+| ich | darf | soll | möchte |
+| du | darfst | sollst | möchtest |
+| er, sie, es | darf | soll | möchte |
+| wir | dürfen | sollen | möchten |
+| ihr | dürft | sollt | möchtet |
+| sie, Sie | dürfen | sollen | möchten |
+
+## La construction
 
 <div class="etape o">
 
-- *müssen* : nécessité. *sollen* : obligation venant de quelqu'un.
-- *nicht dürfen* : interdiction. *nicht müssen* : pas obligé.
-- *möchte* : souhait poli → *Ich möchte einen Kaffee.*
+- **Phrase simple** : modal en position 2, infinitif à la fin. *Morgen muss ich früh aufstehen.*
+- **Question** : modal en position 1. *Kannst du mir helfen?*
+- **Négation** : *nicht* avant l'infinitif. *Ich kann heute nicht kommen.*
 
 </div>
 
+## Les nuances à connaître
+
+- **nicht müssen** = ne pas être obligé de. *Du musst nicht kommen.* (Tu n'es pas obligé de venir.)
+- **nicht dürfen** = ne pas avoir le droit, interdiction. *Du darfst hier nicht rauchen.* (Tu n'as pas le droit de fumer ici.)
+- **ich will** est direct et peut sembler impoli ; **ich möchte** est la façon polie de demander.
+
+## Exemple guidé
+
+Le règlement d'une auberge de jeunesse : *Hier darf man nicht rauchen. Man muss vor 22 Uhr zurück sein. Man kann in der Küche kochen, aber man soll danach alles sauber machen. Möchten Sie ein Zimmer reservieren? Sie müssen nicht im Voraus bezahlen.*
+
 ## Les pièges
 
-- *ich* et *er* : même forme, sans -t.
-- *Ich will* = je veux (pas « je vais »).
+- *Er kannt* est faux : **er kann** (comme *ich*).
+- *Ich kann schwimmen gut* est faux : l'infinitif va **à la fin** : *Ich kann gut schwimmen*.
+- *Ich muss nicht* = je ne suis pas obligé ; pour l'interdiction, **ich darf nicht**.

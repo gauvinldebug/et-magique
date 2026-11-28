@@ -14,42 +14,77 @@ pdf:
 suivant: parfait
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-En allemand, chaque préposition impose un cas. Certaines en imposent deux, selon qu'il y a mouvement ou non.
+En allemand, chaque préposition impose un cas au nom qui la suit : l'accusatif, le datif, ou, pour certaines, l'un ou l'autre selon le sens. C'est ce qui rend les prépositions allemandes difficiles au début, mais elles se rangent en trois groupes faciles à mémoriser. Ce chapitre présente ces groupes, les contractions et la règle du mouvement.
 
-## L'idée : wo ou wohin
+## L'idée : trois familles
 
-Pour les prépositions mixtes, on pose la question : **wohin ?** (où vas-tu ? changement de lieu) → accusatif. **wo ?** (où es-tu ? sans changement) → datif.
+Les prépositions forment **trois familles**. Il suffit de savoir à quelle famille appartient une préposition pour savoir quel cas mettre derrière.
 
-## Les trois familles
+## Les prépositions + accusatif
 
 <div class="encadre">
 
-| Cas | Prépositions |
-|---|---|
-| accusatif | durch, für, gegen, ohne, um |
-| datif | aus, bei, mit, nach, seit, von, zu (et gegenüber) |
-| mixtes | in, an, auf, über, unter, vor, hinter, neben, zwischen |
+**durch, für, gegen, ohne, um** (moyen mnémotechnique : *DOGFU*).
+- *durch* : à travers. *durch den Wald.*
+- *für* : pour. *für meinen Bruder.*
+- *gegen* : contre. *gegen die Wand.*
+- *ohne* : sans. *ohne dich.*
+- *um* : autour de, à (heure). *um den See, um acht Uhr.*
 
 </div>
 
-## Les mixtes
+## Les prépositions + datif
+
+<div class="encadre">
+
+**aus, bei, mit, nach, seit, von, zu** (et *gegenüber*).
+- *aus* : hors de, venant de. *Ich komme aus der Schweiz.*
+- *bei* : chez, auprès de. *bei meiner Oma.*
+- *mit* : avec. *mit dem Zug.*
+- *nach* : après, vers (villes et pays sans article). *nach dem Essen, nach Berlin.*
+- *seit* : depuis. *seit einem Jahr.*
+- *von* : de. *von meinem Vater.*
+- *zu* : chez, vers (une personne, un lieu). *zum Arzt, zur Schule.*
+
+</div>
+
+## Les prépositions mixtes : accusatif ou datif
+
+**an, auf, hinter, in, neben, über, unter, vor, zwischen** prennent :
 
 <div class="etape o">
 
-- *Ich lege das Buch **auf den** Tisch* (wohin → accusatif).
-- *Das Buch liegt **auf dem** Tisch* (wo → datif).
-- Verbes de mouvement : *legen, stellen, hängen (mettre), gehen* → accusatif.
-- Verbes de position : *liegen, stehen, hängen (être suspendu), sein* → datif.
+- l'**accusatif** quand il y a un **mouvement vers** un lieu (on change de place). Question : *Wohin?* (où, vers où ?). *Ich gehe in den Garten.* (Je vais dans le jardin.)
+- le **datif** quand on est **dans un lieu**, sans changer de place. Question : *Wo?* (où ?). *Ich spiele im Garten.* (Je joue dans le jardin.)
 
 </div>
 
+| Wohin? (accusatif) | Wo? (datif) |
+|---|---|
+| Ich lege das Buch auf den Tisch. | Das Buch liegt auf dem Tisch. |
+| Ich gehe in die Stadt. | Ich bin in der Stadt. |
+| Er hängt das Bild an die Wand. | Das Bild hängt an der Wand. |
+
+Les verbes vont souvent par paires : *legen* (poser) / *liegen* (être posé), *stellen* (mettre debout) / *stehen* (être debout), *hängen* (accrocher / être accroché).
+
 ## Les contractions
 
-*in dem → im, in das → ins, an dem → am, zu dem → zum, zu der → zur, von dem → vom, bei dem → beim*.
+Certaines prépositions fusionnent avec l'article :
+- **im** = in dem, **ins** = in das
+- **am** = an dem, **ans** = an das
+- **zum** = zu dem, **zur** = zu der
+- **vom** = von dem, **beim** = bei dem
+
+## Exemple guidé
+
+*Am Samstag fahre ich mit meinem Vater in die Stadt. Wir gehen zuerst zum Bäcker und dann ins Kino. Nach dem Film essen wir bei meiner Tante. Sie wohnt neben dem Bahnhof. Ohne mein Handy gehe ich nie aus dem Haus!*
+
+*Mit, zum, nach, bei, aus* : datif. *Ohne* : accusatif. *In die Stadt, ins Kino* : mouvement, accusatif. *Neben dem Bahnhof* : position, datif.
 
 ## Les pièges
 
-- *nach* pour les villes et pays sans article : *nach Berlin*. *zu* pour les personnes : *zu meiner Oma*.
-- *seit* + datif : *seit einem Jahr* (depuis un an).
+- *Mit den Bus* est faux : *mit* + datif : **mit dem Bus**.
+- *Ich bin in die Schule* est faux : pas de mouvement, **in der Schule**.
+- « Aller chez le médecin » : **zum Arzt**, pas *bei dem Arzt* (*bei* = être chez, sans mouvement).

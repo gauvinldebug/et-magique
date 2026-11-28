@@ -14,46 +14,67 @@ pdf:
 suivant: preterit
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-« Je sais **qu'il est malade** » : dans une subordonnée allemande, le verbe ne reste pas à sa place, il part tout au bout.
+Dans une subordonnée allemande (introduite par *dass, weil, wenn, ob, als*…), le verbe conjugué se place **à la toute fin**. C'est une règle stricte et très particulière à l'allemand. Ce chapitre explique les principales conjonctions de subordination, la place du verbe, et ce qui se passe quand la subordonnée est en tête de phrase.
 
-## L'idée : le wagon de queue
+## L'idée : le verbe rejeté au bout de la file
 
-Dans la subordonnée, le verbe conjugué devient le **wagon de queue** : la conjonction est la locomotive, le verbe ferme le train.
+Dans une phrase principale, le verbe conjugué est **en deuxième position**. Dans une subordonnée, il est envoyé **tout au bout de la file** : il attend que tout le reste soit passé. *Ich bleibe zu Hause, weil ich krank **bin**.*
 
-## La construction
+## Les conjonctions de subordination
 
 <div class="encadre">
 
-conjonction + sujet + … + **verbe conjugué**
-
-- *Ich weiß, dass er krank **ist**.*
-- *Er kommt nicht, weil er keine Zeit **hat**.*
-- *Ich frage, ob du mitkommen **willst**.*
+- **dass** : que. *Ich weiß, dass du recht hast.*
+- **weil** : parce que. *Ich lerne, weil ich morgen eine Prüfung habe.*
+- **wenn** : si, quand (répétition, présent, futur). *Wenn es regnet, bleibe ich zu Hause.*
+- **als** : quand (une seule fois dans le passé). *Als ich klein war, wohnte ich in Köln.*
+- **ob** : si (question indirecte). *Ich weiß nicht, ob er kommt.*
+- **obwohl** : bien que. *Er spielt, obwohl er müde ist.*
+- **damit** : pour que. **bevor** : avant que. **nachdem** : après que. **während** : pendant que.
 
 </div>
 
-## Les conjonctions
+## La place du verbe
 
 <div class="etape o">
 
-| Conjonction | Sens |
-|---|---|
-| dass | que |
-| weil | parce que |
-| wenn | si, quand (répétition, présent, futur) |
-| als | quand (une fois dans le passé) |
-| ob | si (question indirecte) |
-| obwohl | bien que |
+- Verbe simple : **à la fin**. *…, weil ich Hunger **habe**.*
+- Verbe de modalité + infinitif : l'infinitif, puis le **modal conjugué en dernier**. *…, weil ich lernen **muss**.*
+- Temps composé : le participe, puis l'**auxiliaire en dernier**. *…, weil ich den Film schon gesehen **habe**.*
+- Verbe à particule séparable : il se **recolle**. *aufstehen → …, wenn ich früh **aufstehe**.*
 
 </div>
 
-## Subordonnée en tête
+## La subordonnée en tête de phrase
 
-Si la subordonnée commence la phrase, elle occupe la 1re place : la principale commence par le verbe. ***Wenn** es regnet, **bleibe** ich zu Hause.*
+Une subordonnée placée en tête compte comme **position 1**. Le verbe de la principale vient donc **juste après**, en position 2, et forme le schéma **verbe, verbe** : *Wenn ich Zeit **habe**, **lese** ich.* (Quand j'ai le temps, je lis.)
+
+## Wenn, als ou ob ?
+
+| Conjonction | Emploi |
+|---|---|
+| wenn | si (condition), ou quand (présent, futur, habitude) |
+| als | quand, pour un fait unique du passé |
+| ob | si, dans une question indirecte |
+
+*Als ich in Berlin war…* (une fois). *Immer wenn ich in Berlin war…* (chaque fois). *Ich frage ihn, ob er kommt.* (question)
+
+## La virgule
+
+En allemand, une subordonnée est **toujours** séparée de la principale par une **virgule**.
+
+## Weil ou denn ?
+
+*Weil* et *denn* veulent tous les deux dire « parce que, car ». Mais *weil* rejette le verbe à la fin ; *denn* est une conjonction de coordination, et le verbe reste en position 2. *Ich bleibe zu Hause, **weil** ich krank **bin**. / Ich bleibe zu Hause, **denn** ich **bin** krank.*
+
+## Exemple guidé
+
+*Ich lerne Deutsch, weil ich später in Österreich studieren möchte. Als ich zwölf war, habe ich Wien besucht. Wenn ich an diese Reise denke, bin ich immer noch begeistert. Meine Lehrerin sagt, dass ich gute Fortschritte mache.*
 
 ## Les pièges
 
-- Virgule obligatoire devant la subordonnée.
-- *als* (une fois, passé) ≠ *wenn* (chaque fois) : *Als ich klein war…*
+- *…, weil ich bin krank* est faux : **weil ich krank bin**.
+- *Als* pour une fois dans le passé, *wenn* pour une répétition : *Wenn ich klein war* est faux.
+- Avec un modal : *…, dass ich kommen kann* (le modal en dernier), pas *dass ich kann kommen*.
