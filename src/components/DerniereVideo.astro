@@ -2,7 +2,7 @@
 // La dernière vidéo mise en ligne sur la chaîne (remplace l'ancien encadré « Nouveau chapitre » / « Vidéo bientôt en ligne »).
 // Clic : la vidéo s'ouvre sur YouTube. Au chargement, la page demande à /api/video la dernière vidéo :
 // si une nouvelle est sortie depuis la construction du site, la carte se met à jour toute seule.
-import { NIVEAUX, MATIERES } from '../data/site';
+import { NIVEAUX, CHAINE } from '../data/site';
 import { derniereVideo } from '../lib/contenu';
 interface Props { matiere: string; grand?: boolean; compact?: boolean }
 const { matiere, grand = false, compact = false } = Astro.props;
@@ -10,7 +10,7 @@ const v = await derniereVideo(matiere);
 const jour = (d?: string) => (d ? new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Paris' }) : '');
 const ch = v?.chapitre;
 const nv = ch && NIVEAUX.find((n) => n.slug === ch.niveau);
-const yt = MATIERES.find((m) => m.slug === matiere)?.youtube;
+const yt = CHAINE;
 const lien = ch ? `/${matiere}/${ch.niveau}/${ch.slug}/` : '';
 ---
 {v && (

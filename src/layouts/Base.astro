@@ -72,6 +72,10 @@ const pleinTitre = titre.toLowerCase().includes(SITE.nom.toLowerCase()) ? titre 
     </main>
     {!sansEntete && <Pied />}
     <script>
+      import { brancherLecteurs } from '../scripts/lecteur';
+      brancherLecteurs();
+    </script>
+    <script>
       // Défilement : les blocs apparaissent quand on arrive dessus, les formes des affiches bougent avec la page.
       // Rien ne bouge si l'appareil demande moins d'animations. Seules les zones visibles sont recalculées.
       if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {

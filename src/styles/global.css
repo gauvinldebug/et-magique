@@ -1489,3 +1489,38 @@ a.dos-puce:hover small { color: #1A1A40; }
   .b-pill > span:not(.gbar-mini):not(.sr-only) { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 }
 @media (max-width: 380px) { .b-pill { font-size: .88rem; font-stretch: 80%; gap: 5px; padding-right: 10px; } .b-tete .wordmark { font-size: 1.12rem; } }
+
+/* Tremplin vers la chaîne YouTube (28/11) */
+.tabbar { grid-template-columns: repeat(5, 1fr); }
+.tabbar .tb-yt { color: #D9002A; }
+.tabbar .tb-yt svg { width: 28px; height: 20px; fill: #D9002A; stroke: none; }
+.tabbar .tb-yt svg path { fill: #fff; }
+.ah-yt { display: inline-flex; align-items: center; gap: 10px; height: 52px; padding: 0 22px; border-radius: 999px; background: #D9002A; color: #fff; font-weight: 800; font-size: 1.02rem; text-decoration: none; transition: transform .15s var(--ease), background-color .15s var(--ease); }
+.ah-yt:hover { background: #B80024; color: #fff; transform: translateY(-2px); }
+.ah-yt svg { width: 26px; height: 19px; }
+.thumb.joue { cursor: default; }
+.thumb.joue iframe { width: 100%; height: 100%; display: block; border: 0; }
+
+.ca { position: relative; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(20px, 4vw, 48px); align-items: center; background: var(--ink); color: #fff; border-radius: 4px; padding: clamp(24px, 4.5vw, 52px); margin-top: clamp(32px, 5vw, 56px); }
+.ca-formes { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; opacity: .9; }
+.ca-txt, .ca-video { position: relative; }
+.ca-txt { display: grid; gap: 14px; justify-items: start; }
+.ca-k { display: inline-flex; align-items: center; gap: 10px; margin: 0; font-weight: 800; font-size: .82rem; letter-spacing: .06em; text-transform: uppercase; color: #fff; }
+.ca-k svg { width: 26px; height: 19px; background: #D9002A; border-radius: 5px; }
+.ca-k svg rect { fill: #D9002A; } .ca-k svg path { fill: #fff; }
+.ca h2 { margin: 0; color: #fff; font-family: var(--f-titre); font-weight: 800; font-stretch: 75%; letter-spacing: -.03em; line-height: .92; font-size: clamp(2.1rem, 4.6vw, 3.6rem); max-width: 14ch; }
+.ca-txt > p:not(.ca-k) { margin: 0; max-width: 44ch; font-size: 1.02rem; line-height: 1.5; color: #E4E4F2; }
+.ca-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 6px; }
+.ca-abo { display: inline-flex; align-items: center; height: 50px; padding: 0 26px; border-radius: 999px; background: #D9002A; color: #fff; font-weight: 800; font-size: 1.05rem; text-decoration: none; transition: transform .15s var(--ease), background-color .15s var(--ease); }
+.ca-abo:hover { background: #B80024; color: #fff; transform: translateY(-2px); }
+.ca-voir { color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.ca-voir:hover { color: var(--jaune); }
+.ca-video { margin: 0; display: grid; gap: 10px; }
+.ca-video .thumb { box-shadow: 10px 10px 0 var(--rose); border-color: #fff; }
+.ca-video figcaption { font-size: .9rem; font-weight: 600; color: #E4E4F2; }
+.mv-chaine { margin-bottom: clamp(32px, 5vw, 56px); }
+@media (max-width: 760px) {
+  .ca { grid-template-columns: 1fr; }
+  .ca-formes { opacity: .35; }
+}
+@media (max-width: 760px) { .ca-formes { opacity: 1; } .ca-formes .f-rond { display: none; } }

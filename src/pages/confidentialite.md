@@ -11,7 +11,7 @@ On compte les visites avec Umami, un outil sans cookie qui ne collecte aucune do
 
 ## Vidéos YouTube
 
-Les vidéos se regardent sur YouTube : un clic sur la vignette ouvre la vidéo sur youtube.com. Le site n'intègre aucun lecteur YouTube, donc YouTube ne dépose rien tant que tu restes ici.
+Tant que tu ne cliques pas sur une vidéo, rien n'est chargé depuis YouTube. Au clic sur une vignette, la vidéo se lance ici dans le lecteur de YouTube en mode « confidentialité renforcée » (youtube-nocookie.com) : à partir de ce moment, ce sont les règles de confidentialité de YouTube qui s'appliquent à cette vidéo. Les boutons « S'abonner » et « Voir toutes les vidéos » ouvrent youtube.com dans un nouvel onglet.
 
 ## Le planning de révision par e-mail
 

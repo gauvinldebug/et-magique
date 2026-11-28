@@ -163,3 +163,7 @@ export const niveauDe = (matiereSlug: string, niveauSlug: string) => niveauxDe(m
 export const marque = (_slug?: string) => SITE.nom;
 /** « maths », « physique-chimie ». */
 export const nomDans = (slug: string) => { const m = matiere(slug); return m?.nomLong ?? m?.nom.toLowerCase() ?? 'maths'; };
+
+/** La chaîne YouTube du site (une seule pour toutes les matières) et le lien qui propose l'abonnement. */
+export const CHAINE = MATIERES.find((m) => m.youtube)?.youtube ?? '';
+export const ABONNEMENT = CHAINE ? `${CHAINE}?sub_confirmation=1` : '';

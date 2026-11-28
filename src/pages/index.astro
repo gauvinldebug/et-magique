@@ -45,6 +45,7 @@ const qr = abonnement ? await QRCode.toString(abonnement, { type: 'svg', margin:
         <h1>Les cours de la 6e à la terminale, enfin clairs.</h1>
         <div class="ah-cta">
           <a class="btn jaune grand" href="#matieres">Choisir ma matière</a>
+          <a class="ah-yt" href={abonnement} target="_blank" rel="noopener" data-umami-event="chaine-hero"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#fff"/><path d="M11 5.5v9l8-4.5z" fill="#D9002A"/></svg>S'abonner à la chaîne</a>
           <span>Gratuit, sans compte, sans publicité.</span>
         </div>
         <div class="ah-rq"><Recherche id="rq-site" matiere="toutes" placeholder="Un chapitre, une notion…" /></div>
@@ -57,7 +58,7 @@ const qr = abonnement ? await QRCode.toString(abonnement, { type: 'svg', margin:
       <div class="wrap">
         <div class="h-video-tete">
           <p class="profil-k" id="t-nv">Nouvelle vidéo</p>
-          <a class="btn noir" href={abonnement} target="_blank" rel="noopener" data-umami-event="chaine-accueil">S'abonner à la chaîne</a>
+          <a class="ca-abo" href={abonnement} target="_blank" rel="noopener" data-umami-event="chaine-accueil">S'abonner à la chaîne</a>
         </div>
         <DerniereVideo matiere={principale.slug} />
       </div>

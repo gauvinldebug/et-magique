@@ -5,7 +5,7 @@ description: Les limites de suites expliquées avec une fourmi et un drapeau, le
 ordre: 2
 publie: 2026-11-22
 video:
-  youtube: ""
+  youtube: "bEQsALZIYrY"
   duree: 10 min
   chapitres:
     - { t: "0:00", titre: "Bonjour et objectif" }
