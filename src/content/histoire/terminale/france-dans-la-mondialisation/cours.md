@@ -13,44 +13,68 @@ pdf:
   exercices: /pdf/histoire/terminale/france-dans-la-mondialisation-exercices.pdf
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-La France pèse moins de 1 % de la population mondiale, mais elle reste parmi les dix premières économies. Comment s'insère-t-elle dans la mondialisation, et quels territoires en profitent ?
+La France pèse environ 1 % de la population mondiale, mais elle reste l'une des dix premières économies du monde. Elle profite de la mondialisation dans certains domaines et la subit dans d'autres. Ce chapitre explique les atouts et les faiblesses de la France, les territoires qui gagnent et ceux qui perdent, et les formes de son influence dans le monde.
 
-## L'idée : le joueur moyen qui mise sur la technique
+## L'idée : le joueur de taille moyenne
 
-Dans une équipe, un joueur de taille moyenne ne peut pas gagner tous les duels physiques. Il compte sur sa technique, son placement et son jeu collectif. La France fait de même : elle n'a pas la masse des géants, mais des atouts précis et l'appui de l'UE.
+Dans une équipe où jouent des géants (États-Unis, Chine), la France est un **joueur de taille moyenne** : elle ne domine pas par la force, mais elle compte grâce à sa technique, ses positions et ses alliés (l'UE).
 
-## Les atouts
+## Les atouts économiques
 
 <div class="encadre">
 
-- **Firmes transnationales** : luxe (LVMH), énergie (TotalEnergies), aéronautique (Airbus), agroalimentaire (Danone), services (AXA).
-- **Attractivité** : parmi les premières destinations des investissements étrangers en Europe.
-- **Tourisme** : premier pays au monde par le nombre de touristes internationaux.
-- **Agriculture** et agroalimentaire exportateurs (vins, céréales).
-- Influence : francophonie, culture, siège permanent à l'ONU, outre-mer, deuxième ZEE.
+- **Des firmes mondiales** : luxe (LVMH, Hermès, Kering), aéronautique (Airbus, Safran), énergie (TotalEnergies, EDF), cosmétiques (L'Oréal), agroalimentaire (Danone).
+- **L'attractivité** : la France est l'un des premiers pays européens pour les investissements étrangers créateurs d'emplois.
+- **Le tourisme** : premier pays touristique du monde, environ 100 millions de visiteurs étrangers par an.
+- **L'agriculture** : première puissance agricole de l'UE, exportatrice (vins et spiritueux, céréales, produits laitiers).
 
 </div>
 
 ## Les faiblesses
 
-- **Désindustrialisation**, déficit commercial.
-- Dépendances (énergie fossile, composants).
-- Coûts et dette publique.
+- **La désindustrialisation** : l'industrie ne représente plus qu'environ 10 % du PIB, moins qu'en Allemagne ou en Italie.
+- **Un déficit commercial** important : la France importe plus de biens qu'elle n'en exporte, notamment de l'énergie et des produits manufacturés.
+- **La dépendance** pour certains produits stratégiques (médicaments, composants électroniques), révélée par la pandémie de 2020.
 
-## Des territoires inégaux
+## Des territoires gagnants et perdants
 
 <div class="etape o">
 
-- **Gagnants** : Île-de-France (ville mondiale), grandes métropoles, régions frontalières dynamiques, littoraux touristiques, ports (Le Havre, Marseille-Fos), technopoles (Toulouse, Grenoble, Saclay).
-- **Fragilisés** : anciennes régions industrielles, villes moyennes, espaces ruraux isolés.
-- **Outre-mer** : atouts stratégiques mais économies dépendantes.
+- **Paris, ville mondiale** : quartier d'affaires de La Défense, place financière, sièges sociaux, aéroport de Roissy-Charles-de-Gaulle, rayonnement culturel. L'Île-de-France produit environ 30 % de la richesse nationale.
+- **Les grandes métropoles** (Lyon, Toulouse, Bordeaux, Nantes…) attirent emplois qualifiés et population.
+- **Les espaces frontaliers** profitent de la proximité de la Suisse, du Luxembourg, de l'Allemagne.
+- **Les façades maritimes** : le **Havre** (porte d'entrée de la vallée de la Seine), **Marseille-Fos** (Méditerranée), Dunkerque.
+- **Les territoires en difficulté** : anciennes régions industrielles du Nord et de l'Est, espaces ruraux isolés, certaines villes moyennes qui perdent commerces et services.
 
 </div>
 
+## Les outre-mer
+
+Grâce à ses territoires ultramarins, la France est présente sur tous les océans et possède la **deuxième ZEE du monde** (environ 11 millions de km², dont plus de 95 % en outre-mer), définie selon la convention de **Montego Bay** (1982). La **Guyane** accueille le centre spatial de **Kourou**, d'où partent les fusées Ariane.
+
+## La puissance d'influence
+
+- **Diplomatie** : membre permanent du Conseil de sécurité de l'ONU ; l'un des plus vastes réseaux diplomatiques.
+- **Défense** : puissance nucléaire, présence militaire en Afrique et au Moyen-Orient (en réduction depuis 2022).
+- **Culture et langue** : la **francophonie** (environ 320 millions de locuteurs), les lycées français à l'étranger, le cinéma, la gastronomie inscrite au patrimoine de l'Unesco.
+- **Soft power** : grands événements comme les Jeux olympiques de Paris 2024.
+
+<div class="encadre">
+
+**Définition.** Le **soft power** (puissance douce) est la capacité d'un pays à influencer les autres par l'attraction de sa culture, de ses valeurs et de son image, plutôt que par la contrainte.
+
+</div>
+
+## Document : l'axe Seine
+
+> Une carte montre la vallée de la Seine, du Havre à Paris en passant par Rouen : ports, zones logistiques, raffineries, autoroutes, voie ferrée, et le projet de ligne nouvelle Paris-Normandie.
+
+**Ce que montre ce document** : Paris n'a pas de port maritime, mais elle est reliée à la mer par la Seine. L'aménagement de cet **axe** vise à faire de la vallée la porte d'entrée maritime de la capitale, face à la concurrence de Rotterdam et d'Anvers, par lesquels passent encore beaucoup de conteneurs destinés à la France.
+
 ## Les pièges
 
-- Ni gagnante ni perdante en bloc : des effets inégaux.
-- Le déficit commercial n'empêche pas l'attractivité.
-- Le tourisme est une activité de la mondialisation.
+- La France n'est pas « en déclin » dans tous les domaines : elle reste une puissance moyenne d'envergure mondiale.
+- Les territoires gagnants et perdants existent à toutes les échelles, même au sein d'une même région.
+- La ZEE française vient presque entièrement des outre-mer.
