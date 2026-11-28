@@ -1,0 +1,37 @@
+exercices:
+- titre: Performatif
+  difficulte: 1
+  type: application
+  enonce: 'Lesquelles sont des paroles performatives : « La séance est ouverte » ; « Il pleut » ; « Je te promets de venir » ?'
+  indice: Dire, est-ce faire ?
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: « La séance est ouverte » (prononcé par le président) et « je te promets » accomplissent un acte ; « il pleut » décrit.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux paroles performatives sur trois.</mark>
+- titre: La Boétie
+  difficulte: 2
+  type: methode
+  enonce: Selon La Boétie, pourquoi un tyran seul peut-il dominer tout un peuple ?
+  indice: Consentement.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Par l''habitude, par l''intérêt de ses favoris, par la fascination : les sujets lui donnent eux-mêmes sa force.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La domination repose sur la servitude volontaire.</mark>
+- titre: L'expert a toujours raison
+  difficulte: 3
+  type: piege
+  enonce: « Un scientifique l'a dit à la télévision, c'est donc vrai. » Discuter.
+  indice: Autorité et raisons.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre l'autorité de la personne et la validité de ce qu'elle dit.
+  - type: conc
+    titre: Correction
+    texte: <mark>L'autorité justifie l'attention, mais il faut des raisons et un consensus de la communauté scientifique.</mark>

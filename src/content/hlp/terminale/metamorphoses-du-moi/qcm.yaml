@@ -1,0 +1,37 @@
+questions:
+- question: '« Le moi est haïssable » :'
+  choix:
+  - Pascal
+  - Montaigne
+  - Rousseau
+  - Descartes
+  bonne: 0
+  explication: Pensées.
+  revoir: cours
+- question: « Je est un autre » est écrit par Rimbaud en…
+  choix:
+  - '1871'
+  - '1857'
+  - '1913'
+  - '1789'
+  bonne: 0
+  explication: Lettres à Izambard et Demeny.
+  revoir: cours
+- question: Le mot autofiction est créé par…
+  choix:
+  - Serge Doubrovsky
+  - Philippe Lejeune
+  - Proust
+  - Sartre
+  bonne: 0
+  explication: '1977.'
+  revoir: cours
+- question: Les Mots, récit d'enfance, est de…
+  choix:
+  - Sartre
+  - Camus
+  - Proust
+  - Gide
+  bonne: 0
+  explication: '1964.'
+  revoir: cours

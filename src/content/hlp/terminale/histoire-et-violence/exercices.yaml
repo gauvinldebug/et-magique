@@ -1,0 +1,37 @@
+exercices:
+- titre: Témoignage ou roman
+  difficulte: 1
+  type: application
+  enonce: 'Classer : Si c''est un homme ; À l''ouest rien de nouveau.'
+  indice: Vécu ou fiction ?
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Si c''est un homme : témoignage. À l''ouest rien de nouveau : roman nourri de l''expérience de l''auteur.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les deux transmettent l'expérience, sous des formes différentes.</mark>
+- titre: La banalité du mal
+  difficulte: 2
+  type: methode
+  enonce: Qu'est-ce qui surprend Hannah Arendt au procès Eichmann ?
+  indice: Monstre ou fonctionnaire ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Eichmann n'est pas un monstre sadique, mais un fonctionnaire ordinaire qui n'a pas pensé à ce qu'il faisait.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le mal extrême peut naître de l'absence de pensée.</mark>
+- titre: Le mal banal
+  difficulte: 3
+  type: piege
+  enonce: « Pour Arendt, les crimes d'Eichmann sont banals. » Discuter.
+  indice: Ce qui est banal.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre la banalité de l'homme et celle du crime.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le crime est monstrueux ; c'est son auteur qui est banal, ce qui rend le mal d'autant plus inquiétant.</mark>

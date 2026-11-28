@@ -1,0 +1,37 @@
+exercices:
+- titre: Ethos, pathos, logos
+  difficulte: 1
+  type: application
+  enonce: 'Identifier : « Médecin depuis vingt ans, je peux vous le dire » ; « Pensez à vos enfants » ; « Les chiffres montrent une baisse de 30 % ».'
+  indice: Image de soi, émotion, argument.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: Ethos, pathos, logos.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un discours efficace combine souvent les trois.</mark>
+- titre: Les trois genres
+  difficulte: 2
+  type: application
+  enonce: 'Classer : une plaidoirie d''avocat ; un éloge funèbre ; un discours au Parlement pour une loi.'
+  indice: Tribunal, cérémonie, assemblée.
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: Judiciaire, épidictique, délibératif.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque genre a son lieu et sa visée.</mark>
+- titre: Les sophistes
+  difficulte: 3
+  type: piege
+  enonce: « Les sophistes étaient de simples menteurs. » Discuter.
+  indice: Image donnée par Platon.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Adopter sans recul le point de vue de Platon.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les sophistes ont fondé l'enseignement de l'argumentation ; Platon les critique parce qu'ils séparent l'art de parler de la recherche du vrai.</mark>

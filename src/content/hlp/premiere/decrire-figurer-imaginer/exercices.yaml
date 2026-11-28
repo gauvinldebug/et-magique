@@ -1,0 +1,37 @@
+exercices:
+- titre: Géo ou héliocentrisme
+  difficulte: 1
+  type: application
+  enonce: 'Associer chaque modèle à un auteur : Ptolémée ; Copernic.'
+  indice: Qui est au centre ?
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: 'Ptolémée : géocentrisme. Copernic : héliocentrisme.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La révolution copernicienne déplace l'homme du centre de l'univers.</mark>
+- titre: Le décentrement
+  difficulte: 2
+  type: methode
+  enonce: Comment Swift utilise-t-il les Lilliputiens pour critiquer la société anglaise ?
+  indice: Changement d'échelle.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Les Lilliputiens se font la guerre pour savoir par quel bout casser un œuf : leurs querelles minuscules rappellent les conflits religieux et politiques européens.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le changement d'échelle révèle le ridicule de nos querelles.</mark>
+- titre: La carte vraie
+  difficulte: 3
+  type: piege
+  enonce: « Une carte du monde montre le monde tel qu'il est. » Discuter.
+  indice: Projection.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Oublier que projeter une sphère sur un plan impose des déformations.
+  - type: conc
+    titre: Correction
+    texte: <mark>Toute carte est une représentation construite ; Mercator agrandit les hautes latitudes.</mark>

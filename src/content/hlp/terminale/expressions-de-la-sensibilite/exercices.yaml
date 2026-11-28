@@ -1,0 +1,37 @@
+exercices:
+- titre: Le Lac
+  difficulte: 1
+  type: application
+  enonce: Quel rôle joue la nature dans « Le Lac » de Lamartine ?
+  indice: Confidente, mémoire.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: Le lac a été témoin de l'amour ; le poète lui demande d'en garder le souvenir.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La nature devient la mémoire des sentiments.</mark>
+- titre: Le mal du siècle
+  difficulte: 2
+  type: methode
+  enonce: Selon Musset, pourquoi la jeunesse de 1830 souffre-t-elle ?
+  indice: Après l'Empire.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Née dans la gloire de l'Empire, elle se retrouve dans une société terne, sans idéal ni grande cause.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le mal du siècle est un désenchantement historique.</mark>
+- titre: La faiblesse
+  difficulte: 3
+  type: piege
+  enonce: « Exprimer ses émotions en littérature, c'est facile et sans art. » Discuter.
+  indice: Baudelaire.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre spontanéité et création.
+  - type: conc
+    titre: Correction
+    texte: <mark>Baudelaire travaille la forme avec rigueur ; l'émotion devient art par le travail.</mark>

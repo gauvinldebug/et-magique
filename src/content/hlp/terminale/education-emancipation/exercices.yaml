@@ -1,0 +1,37 @@
+exercices:
+- titre: La minorité
+  difficulte: 1
+  type: application
+  enonce: Selon Kant, pourquoi les hommes restent-ils mineurs ?
+  indice: Paresse, lâcheté.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: 'Par paresse et par manque de courage : il est confortable de laisser d''autres penser pour soi.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La minorité est une tutelle dont l'homme est lui-même responsable.</mark>
+- titre: L'Émile
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi Rousseau fait-il apprendre la géographie à Émile en le perdant dans la forêt ?
+  indice: Expérience.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le savoir acquis par l'expérience et le besoin est compris et retenu ; il vient des choses, pas des mots.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rousseau préfère l'expérience aux leçons livresques.</mark>
+- titre: Les Lumières pour tous
+  difficulte: 3
+  type: piege
+  enonce: « Les Lumières ont voulu émanciper tous les êtres humains. » Discuter.
+  indice: Sophie.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Ignorer les limites des Lumières.
+  - type: conc
+    titre: Correction
+    texte: <mark>Rousseau réserve à Sophie une éducation de dépendance ; c'est Condorcet qui défend l'instruction des filles.</mark>

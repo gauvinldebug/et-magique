@@ -1,0 +1,37 @@
+exercices:
+- titre: Anciens ou Modernes
+  difficulte: 1
+  type: application
+  enonce: 'Classer : Boileau ; Perrault.'
+  indice: Imiter ou dépasser ?
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Boileau : Ancien. Perrault : Moderne.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La querelle porte sur le progrès en art.</mark>
+- titre: Fontaine
+  difficulte: 2
+  type: methode
+  enonce: Que veut montrer Duchamp en exposant un urinoir ?
+  indice: Qu'est-ce qu'une œuvre ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Que l'œuvre d'art peut naître du choix de l'artiste et du contexte d'exposition, sans travail de la main.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il interroge la définition même de l'art.</mark>
+- titre: La rupture totale
+  difficulte: 3
+  type: piege
+  enonce: « Apollinaire a rompu avec toute la poésie qui le précédait. » Discuter.
+  indice: Héritage.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Croire à une rupture sans héritage.
+  - type: conc
+    titre: Correction
+    texte: <mark>Apollinaire supprime la ponctuation mais garde souvent l'alexandrin et la rime ; sa modernité dialogue avec la tradition.</mark>

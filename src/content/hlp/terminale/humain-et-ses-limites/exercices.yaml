@@ -1,0 +1,37 @@
+exercices:
+- titre: Utopie ou dystopie
+  difficulte: 1
+  type: application
+  enonce: 'Classer : L''Utopie de Thomas More ; Le Meilleur des mondes ; 1984.'
+  indice: Rêve ou cauchemar ?
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Utopie : More. Dystopies : Huxley, Orwell.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La dystopie retourne l'utopie en cauchemar.</mark>
+- titre: La faute de Victor
+  difficulte: 2
+  type: methode
+  enonce: Quelle est la vraie faute de Victor Frankenstein ?
+  indice: Abandon.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Il donne la vie puis abandonne sa créature, qui devient violente parce qu'elle est rejetée.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Sa faute est l'irresponsabilité du créateur.</mark>
+- titre: Contre le progrès
+  difficulte: 3
+  type: piege
+  enonce: « Hans Jonas veut arrêter le progrès technique. » Discuter.
+  indice: Responsabilité.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre prudence et refus.
+  - type: conc
+    titre: Correction
+    texte: <mark>Jonas demande d'évaluer les effets à long terme et de préserver la possibilité d'une vie humaine authentique.</mark>

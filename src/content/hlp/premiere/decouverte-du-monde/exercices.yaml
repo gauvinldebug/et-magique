@@ -1,0 +1,37 @@
+exercices:
+- titre: Ethnocentrisme
+  difficulte: 1
+  type: application
+  enonce: Un voyageur trouve « dégoûtant » qu'on mange avec les mains. Quelle attitude illustre-t-il ?
+  indice: Juger d'après ses normes.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: Il juge une coutume d'après les habitudes de sa propre culture.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est de l'ethnocentrisme.</mark>
+- titre: Valladolid
+  difficulte: 2
+  type: methode
+  enonce: Quelles positions s'opposent lors de la controverse de Valladolid ?
+  indice: Las Casas, Sepúlveda.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Las Casas défend l'humanité et les droits des Indiens ; Sepúlveda soutient leur infériorité et la légitimité de la guerre.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le débat porte sur l'égalité de tous les hommes.</mark>
+- titre: Tout se vaut
+  difficulte: 3
+  type: piege
+  enonce: « Selon Montaigne, toutes les coutumes se valent. » Discuter.
+  indice: La torture.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre relativisme et indifférence.
+  - type: conc
+    titre: Correction
+    texte: <mark>Montaigne critique l'ethnocentrisme mais condamne la cruauté, d'où qu'elle vienne.</mark>
