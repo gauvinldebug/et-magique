@@ -14,38 +14,69 @@ pdf:
 suivant: axes-culturels
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Au lycée, les phrases s'allongent : il faut savoir ajouter une précision indispensable ou une information en passant, et traduire « ce que », « ce qui ».
+Au collège, tu as vu *who, which, that* et *whose*. Au lycée, on va plus loin : relatives qui ajoutent une information (avec virgules) ou qui identifient (sans virgules), *what* (ce que), *where, when, why*, et les relatives avec préposition. Ces structures permettent d'écrire des phrases plus précises et plus élégantes. Ce chapitre les explique.
 
-## L'idée : le zoom
+## L'idée : la précision indispensable et le commentaire en passant
 
-Une relative **déterminative** fait un zoom : elle dit de qui on parle. Une relative **explicative** ajoute un commentaire, entre virgules, sur quelqu'un déjà identifié.
+Une relative peut jouer deux rôles très différents.
+- Elle peut être **indispensable** : elle dit **de qui** ou **de quoi** on parle. *The students **who passed the exam** were happy.* (Seulement ceux-là.)
+- Elle peut être **un commentaire en passant**, entre virgules : *My brother, **who lives in London**, is a nurse.* (Je n'ai qu'un frère ; l'information est en plus.)
 
-## Déterminative et explicative
+## Relatives déterminatives et appositives
+
+| Déterminative | Appositive |
+|---|---|
+| sans virgule | entre virgules |
+| identifie le nom | ajoute une information |
+| who, which, that | who, which, jamais that |
+| pronom complément supprimable | pronom jamais supprimé |
+
+*The book (that) I'm reading is great.* / *Hamlet, which Shakespeare wrote around 1600, is a tragedy.*
+
+## Which pour reprendre toute une phrase
+
+Dans une appositive, *which* peut reprendre **toute la proposition précédente** : *He passed his driving test, which surprised everyone.* (ce qui a surpris tout le monde)
+
+## What : ce que, ce qui
 
 <div class="encadre">
 
-- Déterminative : *The students **who passed** got a prize.* (seulement ceux-là). Pas de virgule, *that* possible.
-- Explicative : *My brother, **who lives in Leeds**, is a nurse.* Virgules, jamais *that*, jamais d'omission.
+**What** = *the thing(s) that*, « ce que » ou « ce qui ».
+*What I need is a holiday.* (Ce dont j'ai besoin, c'est de vacances.)
+*I don't understand what she said.* (ce qu'elle a dit)
+Ne pas confondre : après un nom, on utilise *which* ou *that*, jamais *what* : *the film which I saw*.
 
 </div>
 
-## What, which, whom
+## Where, when, why
 
 <div class="etape o">
 
-- **what** = ce que, ce qui : *I don't understand what you mean.*
-- **which** reprend une phrase : *She passed, which surprised everyone.*
-- **whom** : complément, registre soutenu, surtout après préposition : *the person to whom I spoke.*
+- **where** pour un lieu : *the town where I was born*.
+- **when** pour un moment : *the day when we met* (souvent supprimé : *the day we met*).
+- **why** après *reason* : *the reason why he left* (ou *the reason he left*).
 
 </div>
 
-## La préposition
+## Les relatives avec préposition
 
-Soutenu : *the town in which I grew up*. Courant : *the town I grew up in* (préposition rejetée à la fin).
+Deux constructions, une soutenue et une courante :
+- **soutenue** : préposition **devant** *whom* ou *which*. *The person to whom I spoke. The house in which she lives.*
+- **courante** : préposition **à la fin**, pronom souvent supprimé. *The person I spoke to. The house she lives in.*
+Après une préposition, on utilise **whom** (et non *who*) et **which** (et non *that*).
+
+## Les quantifiés
+
+*some of whom, most of which, none of whom* : *I have many friends, most of whom live abroad.* (dont la plupart)
+
+## Exemple guidé
+
+*Dublin, which I visited last year, is a city where history is everywhere. What struck me most was Trinity College, in which the Book of Kells is kept. The guide, whose grandfather had fought in 1916, told us stories that I'll never forget.*
 
 ## Les pièges
 
-- Pas de *that* après une virgule.
-- *All that* / *everything that*, pas *all what*.
+- Pas de *that* dans une appositive : *My mother, that is a doctor* est faux, il faut **who**.
+- *The thing what I want* est faux : **the thing (that) I want**, ou **what I want**.
+- Après une préposition : **whom** / **which**, jamais *that* ni *who*.

@@ -13,42 +13,73 @@ pdf:
   exercices: /pdf/anglais/premiere/expression-ecrite-exercices.pdf
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Un essai en anglais n'est pas une suite d'idées : c'est un raisonnement organisé, avec un vocabulaire et une syntaxe sûrs.
+En première et en terminale, on te demande souvent d'écrire un **essai argumenté** en anglais : donner ton opinion sur une question, avec des arguments et des exemples. Ce n'est pas seulement une question de grammaire : il faut une structure claire et des idées précises. Ce chapitre donne une méthode étape par étape, un plan type et les expressions utiles.
 
-## L'idée : le hamburger
+## L'idée : construire une maison avant de la décorer
 
-Chaque paragraphe est un **hamburger** : le pain du dessus (l'idée), la garniture (l'argument et l'exemple), le pain du dessous (la phrase qui conclut et fait le lien).
+On ne commence pas par les rideaux. On pose d'abord les **fondations** (comprendre le sujet), puis les **murs** (le plan), puis on **décore** (le vocabulaire riche, les connecteurs). Un texte bien construit avec un anglais simple vaut mieux qu'un anglais brillant sans plan.
 
-## Le plan
-
-<div class="encadre">
-
-1. **Introduction** : amorce, reformulation de la question, annonce.
-2. **Paragraphe 1** : un côté du débat.
-3. **Paragraphe 2** : l'autre côté.
-4. **Conclusion** : ton avis nuancé, une ouverture.
-
-</div>
-
-## Expressions utiles
+## Étape 1 : comprendre le sujet
 
 <div class="etape o">
 
-- Avis : *In my opinion, I strongly believe that, As far as I'm concerned.*
-- Ajout : *Moreover, Furthermore, What is more.*
-- Opposition : *However, On the other hand, Although.*
-- Exemple : *For instance, Such as, A case in point is.*
-- Conclusion : *All things considered, To sum up.*
+- Lis la consigne **deux fois**. Souligne les mots-clés et le **type de texte** demandé (essai, lettre, article, discours).
+- Repère la **question** posée : *Do you think…? To what extent…? Discuss.*
+- Note le **nombre de mots** demandé, et respecte-le (environ 10 % de marge).
 
 </div>
 
-## Relire
+## Étape 2 : chercher des idées
 
-Vérifier le -s de la 3e personne, les temps, les accords, les articles (*the* devant un nom général est souvent faux : *Life is hard*).
+Prends cinq minutes au brouillon pour noter **en vrac** des arguments pour et contre, et surtout des **exemples précis** : un fait d'actualité, un film, un livre, un chiffre vu en cours. Un exemple concret rend un argument convaincant.
+
+## Étape 3 : le plan type
+
+<div class="encadre">
+
+**Introduction** : amène le sujet, reformule la question, annonce ton plan. *Nowadays, social media play a huge role in teenagers' lives. But are they really a threat? I will first examine the risks, then the benefits.*
+
+**Paragraphe 1** : un argument + explication + exemple.
+
+**Paragraphe 2** : un autre argument (ou l'argument opposé) + explication + exemple.
+
+**Conclusion** : réponds clairement à la question et ouvre éventuellement. *To conclude, I believe that…*
+
+</div>
+
+Chaque paragraphe commence par une **phrase d'idée** qui annonce ce qu'il va dire.
+
+## Étape 4 : les expressions utiles
+
+- **Donner son avis** : *In my opinion, I strongly believe that, As far as I'm concerned, It seems to me that.*
+- **Ajouter** : *Moreover, What's more, Besides, Not only… but also.*
+- **Opposer** : *However, On the other hand, Although, Whereas, Nevertheless.*
+- **Illustrer** : *For instance, For example, Such as, This is illustrated by.*
+- **Conclure** : *To sum up, All things considered, In conclusion.*
+
+## Étape 5 : se relire
+
+<div class="etape o">
+
+- Les **accords** : le *-s* de la 3e personne, *people are*.
+- Les **temps** : present perfect avec *since / for*, prétérit avec une date.
+- L'**ordre des mots** dans les questions.
+- Les **faux amis** et les mots traduits du français.
+
+</div>
+
+## Exemple guidé : une introduction et un paragraphe
+
+Sujet : *Should cars be banned from city centres?*
+
+*Every day, millions of cars fill the streets of our cities, causing pollution and noise. Some cities, such as Oslo, have already removed most cars from their centre. Should all cities follow this example? First, I will show the benefits of such a decision, then its limits.*
+
+*To begin with, banning cars would greatly improve air quality. Traffic is one of the main sources of air pollution in cities. What's more, streets without cars are quieter and safer for pedestrians and cyclists. For instance, after Oslo transformed many parking spaces into cycle lanes and benches, the city centre became more pleasant and lively.*
 
 ## Les pièges
 
-- *I think that yes* n'existe pas : *I think so*.
-- Respecter le nombre de mots demandé.
+- Un essai sans **exemples précis** reste vague et peu convaincant.
+- Ne pas traduire des phrases entières du français : pense directement avec des structures anglaises simples.
+- La conclusion doit **répondre** à la question, pas seulement résumer.

@@ -14,42 +14,63 @@ pdf:
 suivant: propositions-relatives
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-*I enjoy swimming* mais *I want to swim* : après certains verbes, le second verbe est en -ing, après d'autres il prend *to*.
+Quand un verbe est suivi d'un autre verbe, celui-ci peut prendre la forme **-ing** (*I enjoy swimming*) ou **to + base** (*I want to swim*). Le choix dépend du premier verbe, et parfois du sens. Ce chapitre explique la logique générale, donne les verbes les plus fréquents de chaque groupe, et les verbes qui changent de sens selon la forme.
 
-## L'idée : le rétroviseur et le pare-brise
+## L'idée : -ing regarde vers ce qui est, to regarde vers ce qui vient
 
-Le **-ing** regarde souvent dans le rétroviseur : l'action est réelle, vécue ou en cours. Le **to** regarde par le pare-brise : l'action est à venir, visée.
+C'est une tendance, pas une règle absolue, mais elle aide beaucoup :
+- **-ing** évoque une action **réelle**, déjà vécue ou en cours : *I enjoy reading* (je lis et j'aime ça).
+- **to + base** évoque une action **à venir**, visée, un projet : *I want to read* (je ne lis pas encore, je le veux).
 
-## Les verbes + -ing
+## Les verbes suivis de -ing
 
 <div class="encadre">
 
-enjoy, like, love, hate, avoid, mind, finish, keep, can't stand, suggest, consider, be used to.
-*I don't mind waiting. She suggested going out.*
+*enjoy, like, love, hate, can't stand* (ne pas supporter), *don't mind* (ça ne me dérange pas), *avoid* (éviter), *finish, keep* (continuer), *give up* (abandonner), *suggest, admit, deny* (nier), *imagine, miss* (regretter l'absence de), *practise, risk*.
+*I avoid eating sugar. She kept talking. Would you mind closing the door?*
 
 </div>
 
-## Les verbes + to
+Après une **préposition**, le verbe est **toujours** en -ing : *I'm interested in learning Chinese. Thank you for helping me. Before leaving, she called me.*
+Attention à *look forward to* et *be used to* : ici *to* est une préposition. *I'm looking forward to seeing you.*
 
-<div class="etape o">
+## Les verbes suivis de to + base
 
-want, would like, decide, hope, plan, promise, refuse, manage, need, learn, afford.
-*They decided to leave. I hope to see you.*
+<div class="encadre">
+
+*want, would like, hope, decide, plan, expect* (s'attendre à), *promise, refuse, agree* (accepter), *manage* (réussir à), *learn, offer, seem, afford* (avoir les moyens de), *tend, need*.
+*I decided to stay. He managed to win. They can't afford to buy a house.*
 
 </div>
+
+Avec un **complément** : *want / ask / tell / expect + personne + to + base*. *I want you to come.* (et non *I want that you come*.)
 
 ## Les verbes qui changent de sens
 
-| Verbe | + -ing | + to |
-|---|---|---|
-| stop | arrêter de (*stop smoking*) | s'arrêter pour (*stop to smoke*) |
-| remember | se souvenir d'avoir fait | ne pas oublier de faire |
-| try | essayer pour voir | s'efforcer de |
+<div class="etape o">
+
+- **stop** : *I stopped smoking* (j'ai arrêté de fumer) / *I stopped to smoke* (je me suis arrêté pour fumer).
+- **remember** : *I remember locking the door* (je me souviens de l'avoir fermée) / *Remember to lock the door* (pense à la fermer).
+- **forget** : *I'll never forget meeting her* (souvenir) / *Don't forget to call* (ne pas oublier de faire).
+- **try** : *Try restarting your computer* (essaie, pour voir) / *I tried to open the window, but it was stuck* (j'ai fait l'effort).
+- **regret** : *I regret saying that* (je regrette de l'avoir dit) / *I regret to inform you* (j'ai le regret de vous informer).
+
+</div>
+
+Dans chaque paire, on retrouve l'idée de départ : **-ing** pour ce qui a eu lieu, **to** pour ce qui est à faire.
+
+## Les verbes qui acceptent les deux sans changer de sens
+
+*begin, start, continue* : *It started raining / It started to rain.* Avec *like, love, hate*, les deux sont possibles ; *would like* est toujours suivi de *to*.
+
+## Exemple guidé
+
+*I've always enjoyed travelling, so last year I decided to spend a month in Ireland. I managed to find a job in a café. I'll never forget meeting my colleagues on the first day. Now I'm looking forward to going back, and I've promised to visit them next summer.*
 
 ## Les pièges
 
-- Préposition + -ing : *before leaving, without saying*.
-- *look forward to*, *be used to* : -ing.
-- *used to* + base (habitude passée) ≠ *be used to* + -ing (être habitué à).
+- *I look forward to see you* est faux : **to seeing**.
+- *I want that you come* est faux : **I want you to come**.
+- *I enjoy to swim* est faux : **I enjoy swimming**.

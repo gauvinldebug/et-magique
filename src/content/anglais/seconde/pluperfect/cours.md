@@ -14,42 +14,58 @@ pdf:
 suivant: modaux-du-passe
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-« Quand je suis arrivé, le film avait commencé. » Deux actions passées, l'une avant l'autre. Pour l'indiquer, l'anglais a le pluperfect.
+Le pluperfect (ou *past perfect*) sert à parler d'une action **antérieure** à une autre action passée. Il correspond souvent au plus-que-parfait français (« j'avais mangé »). Il est indispensable pour raconter une histoire de façon claire, et pour le discours indirect et les hypothèses. Ce chapitre explique sa forme, ses usages et les mots qui l'accompagnent.
 
-## L'idée : le flash-back
+## L'idée : le passé du passé
 
-Dans un récit au prétérit, le pluperfect est un **flash-back** : on revient un cran plus loin dans le passé.
+Imagine une ligne du temps. Le prétérit place un point dans le passé. Le pluperfect place un **autre point encore plus loin en arrière**. C'est le « **passé du passé** ». *When I arrived at the station, the train **had** already **left**.* D'abord le train part, ensuite j'arrive.
 
 ## La forme
 
 <div class="encadre">
 
-**had + participe passé**, à toutes les personnes.
-
-- *When I arrived, the film **had started**.*
-- Négation : *I hadn't seen him before.*
-- Question : *Had you met her before?*
+**Had + participe passé**, à toutes les personnes.
+Contraction : **'d** (*I'd finished*). Négation : **hadn't**. Question : *Had you finished?*
+Forme en *be + -ing* : **had been + -ing**, pour une activité qui durait avant un moment passé. *She was tired because she had been running.*
 
 </div>
 
-## Les emplois
+## Les usages
 
 <div class="etape o">
 
-- Antériorité : *After she **had finished**, she went out.*
-- *By the time* : *By the time we arrived, everyone had left.*
-- Discours indirect : *He said he **had lost** his wallet.*
-- Regret : *I wish I **had known**.*
+- **Marquer l'antériorité** dans un récit : *She was sad because her cat had died.*
+- **Avec des connecteurs de temps** : *after, before, when, as soon as, by the time*. *After he had finished his homework, he went out.*
+- **Avec already, never, just** dans le passé : *I had never seen the sea before that trip.*
+- **Au discours indirect**, pour rapporter un prétérit ou un present perfect : *"I lost my keys."* → *He said he had lost his keys.*
+- **Dans les hypothèses sur le passé** et les regrets : *If I had known, I would have helped you. I wish I had studied more.*
 
 </div>
 
-## Comparer
+## Est-il obligatoire ?
 
-*When I arrived, the film started* (il a commencé à mon arrivée). *When I arrived, the film had started* (il avait déjà commencé).
+Quand l'ordre des actions est évident (avec *after* ou *before*), on peut se contenter du prétérit : *After he finished, he went out.* Mais quand l'ordre n'est pas clair, le pluperfect évite l'ambiguïté.
+
+Compare :
+- *When I arrived, she left.* : j'arrive, puis elle part.
+- *When I arrived, she had left.* : elle était déjà partie quand j'arrive.
+
+Le sens est complètement différent.
+
+## By the time
+
+*By the time* (au moment où, le temps que) est un très bon déclencheur du pluperfect : *By the time the police arrived, the thieves had escaped.*
+
+## Exemple guidé : raconter
+
+*It was the first day of the holidays. Emma had planned everything for weeks. She had booked the train, she had packed her bag the night before, and she had set two alarms. But when she arrived at the station, she realised she had left her ticket on the kitchen table.*
+
+Le récit est au prétérit (*was, arrived, realised*). Tout ce qui s'est passé **avant** est au pluperfect.
 
 ## Les pièges
 
-- *had* + participe, jamais *had* + prétérit (*had went* est faux).
-- *I'd* peut être *I had* ou *I would* : *I'd gone* / *I'd go*.
+- Ne pas mettre le pluperfect partout : il ne sert que pour une action **antérieure** à un autre moment passé.
+- *I had went* est faux : **had gone** (participe passé).
+- *'d* peut être *had* ou *would* : *I'd finished* (had), *I'd finish* (would, suivi de la base).
