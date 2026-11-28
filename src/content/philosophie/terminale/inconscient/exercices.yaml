@@ -1,0 +1,40 @@
+exercices:
+- titre: Le lapsus
+  difficulte: 1
+  type: application
+  enonce: |
+    Un président de séance déclare : « Je déclare la séance close » au lieu de « ouverte ». Interpréter avec Freud.
+  indice: Désir caché.
+  etapes:
+  - type: calcul
+    titre: L'analyse
+    texte: 'Le lapsus trahit un désir non avoué : en finir vite.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le lapsus révèle un désir refoulé qui s'exprime malgré la volonté consciente.</mark>
+- titre: Sujet de bac
+  difficulte: 2
+  type: bac
+  enonce: |
+    *L'hypothèse de l'inconscient supprime-t-elle la responsabilité ?* Proposer un plan.
+  indice: Freud, Sartre, cure.
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: I. L'inconscient limite la maîtrise de soi (Freud). II. Mais l'invoquer peut être de la mauvaise foi (Sartre). III. Connaître son inconscient rend responsable de ce qu'on en fait.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'inconscient déplace la responsabilité vers un travail sur soi, sans la supprimer.</mark>
+- titre: L'excuse
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Je n'y peux rien, c'est mon inconscient. » Discuter.
+  indice: Sartre.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Faire de l'inconscient un coupable extérieur.
+  - type: conc
+    titre: Correction
+    texte: '<mark>C''est ce que Sartre appelle la mauvaise foi : se décharger de sa liberté.</mark>'

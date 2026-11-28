@@ -1,0 +1,40 @@
+exercices:
+- titre: Trouver la thèse
+  difficulte: 1
+  type: application
+  enonce: |
+    « L'homme n'est rien d'autre que ce qu'il se fait. » (Sartre) Formuler la thèse.
+  indice: Nature humaine.
+  etapes:
+  - type: calcul
+    titre: Le sens
+    texte: Il n'y a pas de nature humaine donnée à l'avance ; l'homme se définit par ses actes.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''homme n''a pas d''essence fixée d''avance : il se construit par ses choix.</mark>'
+- titre: La thèse adverse
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pour la phrase de Sartre, quelle idée est critiquée ?
+  indice: Ce qu'il refuse.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Chercher l'idée qui serait contredite.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'idée d'une nature humaine fixe (par Dieu ou par la biologie) qui déterminerait ce que nous sommes.</mark>
+- titre: Paraphrase
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève explique : « Sartre dit que l'homme est ce qu'il se fait, c'est-à-dire que l'homme se fait. » Que manque-t-il ?
+  indice: Expliquer.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Reformulation sans explication.
+  - type: conc
+    titre: Correction
+    texte: <mark>Définir « se faire », montrer ce que cela implique (responsabilité, liberté), donner un exemple.</mark>

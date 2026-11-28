@@ -1,0 +1,40 @@
+exercices:
+- titre: Acte de langage
+  difficulte: 1
+  type: application
+  enonce: |
+    « Je te promets de venir. » Que fait cette phrase ?
+  indice: Austin.
+  etapes:
+  - type: calcul
+    titre: L'analyse
+    texte: Elle ne décrit pas une promesse, elle l'accomplit.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>C''est un énoncé performatif : en le disant, je promets.</mark>'
+- titre: Sujet de bac
+  difficulte: 2
+  type: bac
+  enonce: |
+    *Les mots peuvent-ils tout dire ?* Proposer un plan.
+  indice: Hegel, Bergson, art.
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: I. Les mots expriment et clarifient la pensée (Hegel). II. Mais ils sont généraux et manquent le singulier (Bergson). III. La création verbale (poésie) et d'autres langages (art) élargissent ce qui peut se dire.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les mots ne disent pas tout immédiatement, mais le travail du langage repousse sans cesse la limite de l'indicible.</mark>
+- titre: Les abeilles
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Les abeilles parlent, puisqu'elles se transmettent des informations. » Corriger.
+  indice: Benveniste.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre communication et langage.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Elles communiquent un message fixe, sans dialogue ni combinaison libre : ce n''est pas un langage.</mark>'

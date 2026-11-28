@@ -1,0 +1,46 @@
+questions:
+- question: La thèse d'un texte est…
+  choix:
+  - l'idée que l'auteur défend
+  - le thème général
+  - la première phrase
+  - une citation
+  bonne: 0
+  explication: Idée défendue.
+  revoir: cours
+- question: Paraphraser, c'est…
+  choix:
+  - répéter le texte avec d'autres mots
+  - expliquer un argument
+  - définir un concept
+  - discuter une thèse
+  bonne: 0
+  explication: À éviter.
+  revoir: cours
+- question: Les connecteurs servent à…
+  choix:
+  - repérer l'enchaînement des arguments
+  - compter les lignes
+  - trouver l'auteur
+  - deviner la date
+  bonne: 0
+  explication: Structure.
+  revoir: cours
+- question: On discute le texte…
+  choix:
+  - après l'avoir expliqué
+  - avant de le lire
+  - à la place de l'expliquer
+  - jamais
+  bonne: 0
+  explication: Ordre.
+  revoir: cours
+- question: Le problème d'un texte est…
+  choix:
+  - la question à laquelle il répond
+  - une erreur de l'auteur
+  - une difficulté de lecture
+  - le titre
+  bonne: 0
+  explication: Question.
+  revoir: cours

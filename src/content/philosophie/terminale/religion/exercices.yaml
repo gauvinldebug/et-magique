@@ -1,0 +1,53 @@
+exercices:
+- titre: Sacré et profane
+  difficulte: 1
+  type: application
+  enonce: |
+    Un drapeau, un objet de culte : en quoi peuvent-ils être dits « sacrés » au sens de Durkheim ?
+  indice: Mis à part, entouré d'interdits, partagé par un groupe.
+  etapes:
+  - type: calcul
+    titre: L'analyse
+    texte: On ne les traite pas comme des objets ordinaires ; des règles encadrent leur usage ; ils rassemblent une communauté.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le sacré est ce qu'une communauté met à part et respecte.</mark>
+- titre: Le pari
+  difficulte: 2
+  type: methode
+  enonce: |
+    Reconstituer le raisonnement du pari de Pascal.
+  indice: Ce qu'on gagne, ce qu'on perd, dans chaque cas.
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: Si Dieu existe et que je crois, je gagne une vie infinie. S'il n'existe pas, je perds peu. Ne pas croire risque de tout perdre pour presque rien gagner.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Puisqu'on ne peut pas savoir, il est raisonnable de parier que Dieu existe.</mark>
+- titre: Sujet de bac
+  difficulte: 2
+  type: bac
+  enonce: |
+    *La foi s'oppose-t-elle à la raison ?* Proposer un plan.
+  indice: Pascal, Thomas d'Aquin, Kant.
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: I. Oui, la foi adhère sans démontrer, parfois contre ce que la raison établit. II. Non, des philosophes ont cherché à prouver Dieu (Anselme, Thomas d'Aquin). III. Elles ont des domaines différents ; la raison connaît ses limites et laisse une place à la foi (Kant, Pascal).
+  - type: conc
+    titre: Réponse
+    texte: <mark>La foi dépasse la raison sans forcément la contredire.</mark>
+- titre: L'illusion
+  difficulte: 3
+  type: piege
+  enonce: |
+    « Freud a montré que Dieu n'existe pas. » Discuter.
+  indice: Expliquer un désir n'est pas juger de son objet.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre l'origine psychologique d'une croyance et sa vérité.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Freud explique pourquoi on croit ; il ne démontre pas que ce qu''on croit est faux.</mark>'

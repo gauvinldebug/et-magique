@@ -1,0 +1,40 @@
+exercices:
+- titre: Vrai ou réel
+  difficulte: 1
+  type: application
+  enonce: |
+    « Cette table est vraie. » Que corriger ?
+  indice: Jugement.
+  etapes:
+  - type: calcul
+    titre: L'analyse
+    texte: Une table est réelle ; c'est un jugement sur elle qui est vrai ou faux.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Il faut dire : « il est vrai que cette table existe ». La vérité qualifie un jugement.</mark>'
+- titre: Sujet de bac
+  difficulte: 2
+  type: bac
+  enonce: |
+    *La vérité est-elle relative ?* Proposer un plan.
+  indice: Protagoras, contradiction, sciences.
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: I. Les opinions varient selon les cultures et les personnes (Protagoras). II. Mais le relativisme se contredit, et certaines vérités s'imposent (logique, faits). III. Notre accès à la vérité est progressif et révisable, sans être arbitraire.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Nos connaissances sont relatives à nos moyens, mais la vérité visée ne l'est pas.</mark>
+- titre: Le relativisme
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Tout est relatif, c'est absolument vrai. » Montrer le problème.
+  indice: Autoréfutation.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: La phrase prétend à une vérité absolue.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Le relativisme radical se contredit : il affirme absolument qu''il n''y a pas d''absolu.</mark>'

@@ -1,0 +1,46 @@
+questions:
+- question: '*Je pense, donc je suis* est de…'
+  choix:
+  - Descartes
+  - Locke
+  - Freud
+  - Kant
+  bonne: 0
+  explication: Méditations.
+  revoir: cours
+- question: Pour Husserl, toute conscience est…
+  choix:
+  - conscience de quelque chose
+  - inconsciente
+  - morale
+  - illusoire
+  bonne: 0
+  explication: Intentionnalité.
+  revoir: cours
+- question: Pour Locke, l'identité personnelle repose sur…
+  choix:
+  - la conscience et la mémoire
+  - le corps
+  - le nom
+  - la société
+  bonne: 0
+  explication: Souvenir.
+  revoir: cours
+- question: La conscience morale permet…
+  choix:
+  - de juger le bien et le mal
+  - de percevoir les couleurs
+  - de dormir
+  - de calculer
+  bonne: 0
+  explication: Morale.
+  revoir: cours
+- question: '« Roseau pensant » :'
+  choix:
+  - Pascal
+  - Descartes
+  - Spinoza
+  - Rousseau
+  bonne: 0
+  explication: Pensées.
+  revoir: cours

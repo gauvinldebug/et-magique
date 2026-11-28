@@ -1,0 +1,40 @@
+exercices:
+- titre: Rationnel ou raisonnable
+  difficulte: 1
+  type: application
+  enonce: |
+    Une entreprise licencie la moitié de ses salariés pour maximiser ses profits. Rationnel ? Raisonnable ?
+  indice: Moyens et fins.
+  etapes:
+  - type: calcul
+    titre: L'analyse
+    texte: Rationnel par rapport au but (profit) ; on peut juger ce but déraisonnable.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'action est rationnelle dans ses moyens, mais sa raisonnabilité dépend du jugement sur ses fins et ses effets.</mark>
+- titre: Sujet de bac
+  difficulte: 2
+  type: bac
+  enonce: |
+    *La raison peut-elle tout expliquer ?* Proposer un plan.
+  indice: Puissance, limites, autres sources.
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: 'I. La raison explique le monde (sciences, mathématiques). II. Elle a des limites : métaphysique (Kant), passions (Hume). III. D''autres formes de compréhension : cœur (Pascal), art, expérience vécue.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La raison explique beaucoup, mais elle doit reconnaître ses limites pour rester raisonnable.</mark>
+- titre: Hume
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Pour Hume, la raison doit dominer les passions. » Corriger.
+  indice: La citation.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Contresens.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Hume affirme l''inverse : la raison est l''esclave des passions ; elle sert des fins qu''elle ne choisit pas.</mark>'

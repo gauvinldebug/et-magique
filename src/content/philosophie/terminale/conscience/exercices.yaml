@@ -1,0 +1,40 @@
+exercices:
+- titre: Définir
+  difficulte: 1
+  type: application
+  enonce: |
+    Distinguer conscience immédiate et réfléchie avec un exemple.
+  indice: Retour sur soi.
+  etapes:
+  - type: calcul
+    titre: Les définitions
+    texte: 'Immédiate : je lis. Réfléchie : je me rends compte que je lis sans comprendre.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La conscience réfléchie fait un retour sur l'expérience immédiate.</mark>
+- titre: Sujet de bac
+  difficulte: 2
+  type: bac
+  enonce: |
+    *Suffit-il d'être conscient de soi pour se connaître ?* Proposer un plan.
+  indice: Cogito, limites, travail.
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: 'I. La conscience donne une certitude immédiate (Descartes). II. Mais elle est partielle : illusions, inconscient, regard des autres. III. Se connaître est une tâche, par l''action et le dialogue.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La conscience est la condition de la connaissance de soi, pas sa garantie.</mark>
+- titre: Le cogito
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Descartes prouve que j'ai un corps. » Corriger.
+  indice: Ce qui résiste au doute.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Le corps peut encore être mis en doute.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le cogito prouve seulement que je suis une chose qui pense.</mark>

@@ -1,0 +1,40 @@
+exercices:
+- titre: Classer les désirs
+  difficulte: 1
+  type: application
+  enonce: |
+    Classer selon Épicure : boire de l'eau, devenir célèbre, manger du caviar.
+  indice: Trois catégories.
+  etapes:
+  - type: calcul
+    titre: Le tri
+    texte: 'eau : naturel et nécessaire. caviar : naturel non nécessaire. célébrité : ni naturel ni nécessaire.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Seul le premier est indispensable au bonheur du sage.</mark>
+- titre: Sujet de bac
+  difficulte: 2
+  type: bac
+  enonce: |
+    *Le bonheur dépend-il de nous ?* Proposer un plan.
+  indice: Hasard, stoïcisme, Kant.
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: 'I. Le bonheur semble dépendre des circonstances (santé, chance). II. Les stoïciens : il dépend de notre jugement sur les choses. III. Mais le bonheur reste indéterminé (Kant) ; il dépend de nous d''en être digne.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une part du bonheur dépend de notre manière de juger et de désirer, pas de tout contrôler.</mark>
+- titre: Épicure fêtard
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Être épicurien, c'est profiter de tous les plaisirs. » Corriger.
+  indice: Ataraxie.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Contresens courant.
+  - type: conc
+    titre: Correction
+    texte: <mark>Épicure prône la modération des désirs pour atteindre l'ataraxie, l'absence de trouble.</mark>

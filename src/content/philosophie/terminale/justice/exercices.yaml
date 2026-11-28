@@ -1,0 +1,40 @@
+exercices:
+- titre: Égalité ou équité
+  difficulte: 1
+  type: application
+  enonce: |
+    Donner le même temps d'épreuve à un élève dyslexique : égalité ou équité ? Et un tiers-temps ?
+  indice: Corriger un cas particulier.
+  etapes:
+  - type: calcul
+    titre: L'analyse
+    texte: 'Même temps : égalité stricte. Tiers-temps : adaptation au cas.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le tiers-temps relève de l''équité : il corrige une égalité qui serait injuste.</mark>'
+- titre: Sujet de bac
+  difficulte: 2
+  type: bac
+  enonce: |
+    *Peut-il être juste de désobéir à la loi ?* Proposer un plan.
+  indice: Légal, juste.
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: 'I. La loi garantit l''ordre et l''égalité : y obéir semble juste. II. Mais une loi peut être injuste (droit naturel, Antigone, désobéissance civile). III. Désobéir n''est juste que publiquement, au nom de principes universalisables.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La désobéissance peut être juste quand elle défend la justice que la loi trahit.</mark>
+- titre: Le légal
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Puisque c'est la loi, c'est juste. » Discuter.
+  indice: Contre-exemple.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre légalité et justice.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Les lois racistes de l''apartheid étaient légales et injustes : la justice dépasse le droit positif.</mark>'

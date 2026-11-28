@@ -1,0 +1,46 @@
+questions:
+- question: La réfutabilité est un critère de…
+  choix:
+  - Popper
+  - Kuhn
+  - Bachelard
+  - Bernard
+  bonne: 0
+  explication: Démarcation.
+  revoir: cours
+- question: Le problème de l'induction est posé par…
+  choix:
+  - Hume
+  - Descartes
+  - Platon
+  - Marx
+  bonne: 0
+  explication: Généralisation.
+  revoir: cours
+- question: Un paradigme est…
+  choix:
+  - un cadre de pensée partagé par une communauté scientifique
+  - une expérience ratée
+  - une opinion
+  - une loi morale
+  bonne: 0
+  explication: Kuhn.
+  revoir: cours
+- question: '« Rien n''est donné. Tout est construit » :'
+  choix:
+  - Bachelard
+  - Popper
+  - Hume
+  - Comte
+  bonne: 0
+  explication: Rupture.
+  revoir: cours
+- question: 'L''ordre de la méthode expérimentale :'
+  choix:
+  - observation, hypothèse, expérience
+  - expérience, observation, hypothèse
+  - hypothèse, conclusion, observation
+  - conclusion, expérience
+  bonne: 0
+  explication: Claude Bernard.
+  revoir: cours

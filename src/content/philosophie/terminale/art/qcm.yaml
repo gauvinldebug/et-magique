@@ -1,0 +1,46 @@
+questions:
+- question: '« Est beau ce qui plaît universellement sans concept » :'
+  choix:
+  - Kant
+  - Platon
+  - Hegel
+  - Nietzsche
+  bonne: 0
+  explication: Critique de la faculté de juger.
+  revoir: cours
+- question: La catharsis est chez…
+  choix:
+  - Aristote
+  - Platon
+  - Kant
+  - Bergson
+  bonne: 0
+  explication: Poétique.
+  revoir: cours
+- question: '*Fontaine* (1917) est de…'
+  choix:
+  - Duchamp
+  - Picasso
+  - Monet
+  - Warhol
+  bonne: 0
+  explication: Ready-made.
+  revoir: cours
+- question: Pour Bergson, l'artiste…
+  choix:
+  - écarte le voile de l'habitude
+  - copie la nature
+  - trompe le spectateur
+  - obéit à des règles fixes
+  bonne: 0
+  explication: Perception.
+  revoir: cours
+- question: Pour Kant, le génie…
+  choix:
+  - donne ses règles à l'art
+  - suit des recettes
+  - imite les maîtres
+  - n'existe pas
+  bonne: 0
+  explication: Création.
+  revoir: cours

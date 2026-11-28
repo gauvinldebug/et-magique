@@ -1,0 +1,53 @@
+exercices:
+- titre: Naturel ou culturel
+  difficulte: 1
+  type: application
+  enonce: |
+    Avoir faim, manger avec une fourchette : lequel est naturel, lequel est culturel ?
+  indice: Ce qui est universel, ce qui varie.
+  etapes:
+  - type: calcul
+    titre: L'analyse
+    texte: Tous les hommes ont faim ; la manière de manger varie d'une société à l'autre.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le besoin est naturel, sa satisfaction est mise en forme par la culture.</mark>
+- titre: La règle universelle
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi Lévi-Strauss voit-il dans la prohibition de l'inceste le passage de la nature à la culture ?
+  indice: Universelle comme la nature, règle comme la culture.
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: Elle existe dans toutes les sociétés, ce qui est la marque du naturel. Mais c'est une règle, qui varie dans ses formes, ce qui est la marque du culturel.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Elle est à la fois universelle et instituée : c''est le point de jonction.</mark>'
+- titre: Sujet de bac
+  difficulte: 2
+  type: bac
+  enonce: |
+    *Peut-on parler d'une nature humaine ?* Proposer un plan.
+  indice: Aristote, Rousseau, Sartre, Merleau-Ponty.
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: I. Oui, les hommes partagent un corps, des besoins, une raison (Aristote). II. Mais ce qui les distingue est leur capacité à se transformer (Rousseau), au point qu'on peut nier toute essence (Sartre). III. En l'homme, nature et culture ne se séparent pas (Merleau-Ponty).
+  - type: conc
+    titre: Réponse
+    texte: <mark>La nature humaine n'est pas un programme fixe, c'est un fond toujours repris par la culture.</mark>
+- titre: C'est naturel
+  difficulte: 3
+  type: piege
+  enonce: |
+    « C'est naturel, donc c'est bien. » Discuter.
+  indice: La maladie aussi est naturelle.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Passer de ce qui est à ce qui doit être.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Le naturel n''est pas une norme : la médecine combat des maladies parfaitement naturelles.</mark>'

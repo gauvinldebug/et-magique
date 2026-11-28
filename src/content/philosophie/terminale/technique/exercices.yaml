@@ -1,0 +1,40 @@
+exercices:
+- titre: Homo faber
+  difficulte: 1
+  type: application
+  enonce: |
+    Expliquer *homo faber* avec un exemple.
+  indice: Fabriquer des outils.
+  etapes:
+  - type: calcul
+    titre: Le sens
+    texte: L'homme se définit par la fabrication d'outils qui servent à fabriquer.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le forgeron fabrique un marteau pour fabriquer d''autres outils : c''est l''intelligence comme fabrication.</mark>'
+- titre: Sujet de bac
+  difficulte: 2
+  type: bac
+  enonce: |
+    *La technique nous libère-t-elle ?* Proposer un plan.
+  indice: Libération, dépendance, responsabilité.
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: I. Elle libère du besoin et de la peine (Prométhée, Descartes). II. Elle crée des dépendances et des menaces (Heidegger). III. Elle libère si nous en restons responsables (Jonas).
+  - type: conc
+    titre: Réponse
+    texte: <mark>La technique libère à condition d'être pensée et maîtrisée, pas subie.</mark>
+- titre: Descartes
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Descartes veut que l'homme possède la nature. » Nuancer.
+  indice: Le mot « comme ».
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Oublier la nuance.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Descartes écrit « comme maîtres et possesseurs » : l''homme n''est pas Dieu, sa maîtrise reste relative.</mark>'

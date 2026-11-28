@@ -1,0 +1,40 @@
+exercices:
+- titre: Beau ou agréable
+  difficulte: 1
+  type: application
+  enonce: |
+    « J'aime le goût des fraises » et « ce tableau est beau » : quelle différence selon Kant ?
+  indice: Prétention à l'universel.
+  etapes:
+  - type: calcul
+    titre: L'analyse
+    texte: Le premier est personnel ; le second attend l'accord des autres.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'agréable reste privé ; le jugement sur le beau prétend valoir pour tous.</mark>
+- titre: Sujet de bac
+  difficulte: 2
+  type: bac
+  enonce: |
+    *L'art nous détourne-t-il du réel ?* Proposer un plan.
+  indice: Platon, Bergson.
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: I. L'art crée des illusions, imite des apparences (Platon). II. Mais il révèle ce que la perception ordinaire manque (Bergson). III. Il transforme notre rapport au réel en nous faisant voir autrement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'art ne nous détourne pas du réel, il nous y ramène avec un regard neuf.</mark>
+- titre: Les goûts
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Les goûts ne se discutent pas, donc on ne peut rien dire d'une œuvre. » Discuter.
+  indice: Kant.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre agréable et beau.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Le jugement de goût prétend à l''universel : c''est pourquoi on en débat.</mark>'

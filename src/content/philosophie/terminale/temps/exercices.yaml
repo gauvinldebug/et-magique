@@ -1,0 +1,53 @@
+exercices:
+- titre: Le sucre qui fond
+  difficulte: 1
+  type: application
+  enonce: |
+    Que veut montrer Bergson avec l'exemple du verre d'eau sucrée ?
+  indice: L'attente n'est pas un nombre.
+  etapes:
+  - type: calcul
+    titre: L'analyse
+    texte: Le physicien peut accélérer le film par la pensée ; moi, je dois attendre, et cette attente a une couleur, l'impatience.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La durée vécue est qualitative, elle ne se réduit pas au temps mesuré.</mark>
+- titre: Les trois présents
+  difficulte: 2
+  type: methode
+  enonce: |
+    Comment Augustin résout-il l'énigme d'un passé qui n'est plus et d'un avenir qui n'est pas encore ?
+  indice: Mémoire, attention, attente.
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: Le passé existe comme souvenir, le présent comme attention, l'avenir comme attente. Tous trois sont présents dans l'esprit.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le temps est une distension de l'esprit.</mark>
+- titre: Sujet de bac
+  difficulte: 2
+  type: bac
+  enonce: |
+    *Le temps est-il notre ennemi ?* Proposer un plan.
+  indice: Augustin, Pascal, Bergson, Heidegger.
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: I. Le temps nous use, le présent nous échappe, la mort approche (Augustin, Pascal). II. Mais sans temps, ni projet, ni changement, ni création (Bergson). III. La conscience de la finitude peut donner du prix à la vie (Heidegger, carpe diem).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le temps ne devient un ennemi que si nous refusons de l'habiter.</mark>
+- titre: Carpe diem
+  difficulte: 3
+  type: piege
+  enonce: |
+    « Carpe diem : vivre au jour le jour sans penser à demain. » Discuter.
+  indice: Épicure et la prudence.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre l'attention au présent et l'insouciance.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Cueillir le jour, c''est ne pas sacrifier le présent à la crainte et à l''espoir, pas renoncer à réfléchir.</mark>'

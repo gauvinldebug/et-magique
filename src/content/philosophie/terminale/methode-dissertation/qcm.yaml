@@ -1,0 +1,46 @@
+questions:
+- question: 'Première étape d''une dissertation :'
+  choix:
+  - analyser et définir les termes du sujet
+  - écrire l'introduction
+  - chercher des citations
+  - faire la conclusion
+  bonne: 0
+  explication: Analyse.
+  revoir: cours
+- question: Une problématique…
+  choix:
+  - fait apparaître une tension
+  - répète le sujet
+  - donne la réponse
+  - cite un auteur
+  bonne: 0
+  explication: Paradoxe.
+  revoir: cours
+- question: '*Peut-on…* peut interroger…'
+  choix:
+  - la possibilité ou la légitimité
+  - seulement la possibilité technique
+  - seulement le futur
+  - rien de précis
+  bonne: 0
+  explication: Double sens.
+  revoir: cours
+- question: La conclusion…
+  choix:
+  - répond clairement à la question
+  - ouvre un nouvel argument
+  - résume chaque auteur
+  - pose une nouvelle problématique sans répondre
+  bonne: 0
+  explication: Réponse.
+  revoir: cours
+- question: Un plan efficace est…
+  choix:
+  - progressif
+  - un catalogue d'auteurs
+  - oui, non, peut-être sans lien
+  - une seule partie
+  bonne: 0
+  explication: La pensée avance.
+  revoir: cours

@@ -1,0 +1,46 @@
+questions:
+- question: '*Homo faber* est une expression de…'
+  choix:
+  - Bergson
+  - Descartes
+  - Jonas
+  - Platon
+  bonne: 0
+  explication: L'évolution créatrice.
+  revoir: cours
+- question: '« Comme maîtres et possesseurs de la nature » :'
+  choix:
+  - Descartes
+  - Heidegger
+  - Aristote
+  - Marx
+  bonne: 0
+  explication: Discours de la méthode.
+  revoir: cours
+- question: '*Le Principe responsabilité* est de…'
+  choix:
+  - Hans Jonas
+  - Heidegger
+  - Bergson
+  - Rousseau
+  bonne: 0
+  explication: '1979.'
+  revoir: cours
+- question: Prométhée apporte aux hommes…
+  choix:
+  - le feu
+  - l'écriture
+  - la loi
+  - la religion
+  bonne: 0
+  explication: Mythe.
+  revoir: cours
+- question: Pour Aristote, la main est…
+  choix:
+  - l'outil des outils
+  - inutile
+  - inférieure à l'outil
+  - un symbole religieux
+  bonne: 0
+  explication: Parties des animaux.
+  revoir: cours
