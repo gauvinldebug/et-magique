@@ -1,0 +1,25 @@
+exercices:
+- titre: Classer les rôles
+  difficulte: 1
+  type: application
+  enonce: 'Classe : chêne, chevreuil, loup, champignon.'
+  indice: Trois rôles.
+  etapes:
+  - type: calcul
+    titre: Réponses
+    texte: 'Chêne : producteur. Chevreuil : consommateur primaire. Loup : consommateur secondaire. Champignon : décomposeur.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque être vivant a un rôle.</mark>
+- titre: La règle des 10 %
+  difficulte: 2
+  type: methode
+  enonce: Des herbes contiennent 10 000 unités d'énergie. Combien en reste-t-il environ pour les carnivores qui mangent les herbivores ?
+  indice: Deux passages.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 'Herbivores : 10 % de 10 000 = 1 000. Carnivores : 10 % de 1 000 = 100.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 100 unités.</mark>

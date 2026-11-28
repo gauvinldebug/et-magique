@@ -1,0 +1,28 @@
+questions:
+- question: Le trapèze appartient à la famille…
+  choix:
+  - aérienne
+  - de l'équilibre
+  - de la manipulation
+  - du clown
+  bonne: 0
+  explication: En hauteur.
+  revoir: cours
+- question: Le clown au nez rouge et maladroit s'appelle…
+  choix:
+  - l'auguste
+  - le clown blanc
+  - le voltigeur
+  - le porteur
+  bonne: 0
+  explication: Duo traditionnel.
+  revoir: cours
+- question: Dans un porté, celui qui est soulevé est…
+  choix:
+  - le voltigeur
+  - le porteur
+  - l'auguste
+  - le jongleur
+  bonne: 0
+  explication: Le porteur reste au sol.
+  revoir: cours

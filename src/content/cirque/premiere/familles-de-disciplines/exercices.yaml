@@ -1,0 +1,25 @@
+exercices:
+- titre: Classer
+  difficulte: 1
+  type: application
+  enonce: 'Classe : fil-de-fériste, trapèze volant, diabolo, salto sur trampoline.'
+  indice: Rapport à la gravité.
+  etapes:
+  - type: calcul
+    titre: Réponses
+    texte: 'Fil : équilibre. Trapèze volant : aérien. Diabolo : manipulation. Salto : acrobatie.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre familles.</mark>
+- titre: Clown blanc et auguste
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi le duo clown blanc-auguste fonctionne-t-il ?
+  indice: Contraste.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: L'un représente l'ordre et l'autorité, l'autre la maladresse et la liberté.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le comique naît du contraste et du conflit entre eux.</mark>

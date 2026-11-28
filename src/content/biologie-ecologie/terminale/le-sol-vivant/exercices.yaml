@@ -1,0 +1,25 @@
+exercices:
+- titre: Texture
+  difficulte: 1
+  type: application
+  enonce: Un sol très sableux sèche vite après la pluie. Pourquoi ?
+  indice: Taille des particules.
+  etapes:
+  - type: calcul
+    titre: Raisonnement
+    texte: Les grains de sable laissent de grands espaces où l'eau s'écoule.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il retient peu l'eau.</mark>
+- titre: Le tassement
+  difficulte: 2
+  type: methode
+  enonce: Un tracteur lourd passe sur un sol humide. Quelles conséquences ?
+  indice: Pores.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Les agrégats s'écrasent, les pores disparaissent, l'air et l'eau circulent mal, les racines peinent.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le sol tassé perd sa fertilité.</mark>

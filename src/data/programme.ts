@@ -928,4 +928,24 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'patrimoine-et-musee', titre: 'Le patrimoine et le musée' },
     ],
   },
+  cirque: {
+    premiere: [
+      { slug: 'familles-de-disciplines', titre: 'Les familles de disciplines' },
+      { slug: 'du-cirque-traditionnel-au-nouveau-cirque', titre: 'Du cirque traditionnel au nouveau cirque' },
+    ],
+    terminale: [
+      { slug: 'ecrire-un-numero', titre: 'Écrire un numéro ou une pièce de cirque' },
+      { slug: 'analyser-un-spectacle-de-cirque', titre: 'Analyser un spectacle de cirque' },
+    ],
+  },
+  'biologie-ecologie': {
+    premiere: [
+      { slug: 'fonctionnement-ecosysteme', titre: 'Le fonctionnement d\'un écosystème' },
+      { slug: 'agrosysteme', titre: 'L\'agrosystème : un écosystème cultivé' },
+    ],
+    terminale: [
+      { slug: 'le-sol-vivant', titre: 'Le sol, un milieu vivant' },
+      { slug: 'biodiversite-et-agroecologie', titre: 'Biodiversité et agroécologie' },
+    ],
+  },
 };

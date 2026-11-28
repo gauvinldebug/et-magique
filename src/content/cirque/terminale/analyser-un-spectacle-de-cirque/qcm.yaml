@@ -1,0 +1,28 @@
+questions:
+- question: Pour situer un spectacle, on indique…
+  choix:
+  - compagnie, date, courant
+  - le prix du billet
+  - le nombre de spectateurs
+  - la météo
+  bonne: 0
+  explication: Contexte.
+  revoir: cours
+- question: Une prouesse en silence produit souvent…
+  choix:
+  - une tension accrue
+  - un ennui
+  - une pause comique
+  - une erreur
+  bonne: 0
+  explication: Le silence concentre.
+  revoir: cours
+- question: Un groupe d'artistes qui crée ensemble est…
+  choix:
+  - un collectif
+  - un agrès
+  - une piste
+  - un numéro
+  bonne: 0
+  explication: Création collective.
+  revoir: cours

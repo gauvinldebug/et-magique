@@ -1,0 +1,25 @@
+exercices:
+- titre: Comparer
+  difficulte: 1
+  type: application
+  enonce: Cite deux différences entre une forêt et un champ de maïs.
+  indice: Biodiversité, matière.
+  etapes:
+  - type: calcul
+    titre: Réponses
+    texte: 'Forêt : biodiversité élevée, matière recyclée sur place. Champ : une espèce dominante, matière exportée.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Biocénose simplifiée et cycle ouvert.</mark>
+- titre: Les légumineuses
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi alterner le blé avec une culture de luzerne ou de pois ?
+  indice: Elles fixent un élément de l'air.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: Les légumineuses, grâce à des bactéries de leurs racines, fixent l'azote de l'air et enrichissent le sol.
+  - type: conc
+    titre: Réponse
+    texte: <mark>On réduit les besoins en engrais azoté.</mark>
