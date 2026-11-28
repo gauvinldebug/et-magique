@@ -22,33 +22,54 @@ Tu ressembles à tes parents, mais tu n'es pas leur copie. Ton frère ou ta sœu
 
 Chaque cellule contient une bibliothèque de 46 volumes, rangés par paires : 23 paires. Dans chaque paire, un volume vient de ta mère, l'autre de ton père. Les deux volumes d'une paire parlent des mêmes sujets (les mêmes gènes), mais pas toujours avec les mêmes mots (les allèles).
 
-## Les chromosomes
-
 <div class="encadre">
 
-Les cellules humaines contiennent **46 chromosomes**, soit **23 paires**. Les chromosomes sont faits d'**ADN**. La photo classée des chromosomes d'une cellule s'appelle un **caryotype**.
-
-La 23e paire détermine le sexe : XX chez la femme, XY chez l'homme.
+**Chromosome** : filament d'**ADN** situé dans le noyau, qui porte l'information génétique.
+**Gène** : portion de chromosome qui détermine un caractère (groupe sanguin, couleur des yeux…).
+**Allèle** : version d'un gène. Le gène du groupe sanguin existe en allèles A, B et O.
+**Caryotype** : photographie des chromosomes d'une cellule, rangés par paires et par taille.
 
 </div>
 
+## Les chromosomes
+
+<div class="etape o">
+
+- Chaque cellule humaine contient **46 chromosomes**, en **23 paires**.
+- 22 paires sont identiques chez la femme et chez l'homme.
+- La 23e paire détermine le sexe : **XX** chez la femme, **XY** chez l'homme.
+- Les **gamètes** (spermatozoïdes et ovules) n'ont que **23 chromosomes**, un de chaque paire.
+
+</div>
+
+Les chromosomes ne sont visibles qu'au moment où la cellule se divise : l'ADN se condense alors en bâtonnets.
+
 ## Gènes et allèles
 
-Un **gène** est un morceau de chromosome qui contient une information pour un caractère (par exemple le groupe sanguin). Un même gène peut exister sous plusieurs versions : les **allèles** (A, B ou O pour le groupe sanguin).
+Pour chaque gène, tu possèdes **deux allèles**, un sur chaque chromosome de la paire. Ils peuvent être identiques ou différents. Quand ils sont différents, l'un peut s'exprimer plus que l'autre : on dit qu'il est **dominant**. Par exemple, pour le groupe sanguin, une personne qui a les allèles A et O est de groupe A.
+
+Les caractères dépendent aussi souvent de **plusieurs gènes** et de l'**environnement** : la taille dépend des gènes, mais aussi de l'alimentation et de la santé pendant la croissance.
 
 ## La transmission
 
-Les cellules reproductrices (spermatozoïdes et ovules) ne contiennent que **23 chromosomes**, un de chaque paire. À la **fécondation**, un spermatozoïde et un ovule s'unissent : la cellule-œuf retrouve 46 chromosomes.
-
-<mark>Chaque cellule reproductrice reçoit au hasard un chromosome de chaque paire</mark> : c'est pour ça que deux enfants des mêmes parents sont différents (sauf les vrais jumeaux).
+À la fécondation, un spermatozoïde (23 chromosomes) et un ovule (23 chromosomes) s'unissent : la cellule-œuf a **46 chromosomes**, la moitié venant de chaque parent. Comme chaque gamète reçoit au hasard un chromosome de chaque paire, il y a plus de 8 millions de gamètes différents possibles pour une seule personne. C'est pourquoi frères et sœurs sont tous différents (sauf les vrais jumeaux, issus d'une même cellule-œuf).
 
 ## La mitose
 
-Pour grandir, la cellule-œuf se divise : c'est la **mitose**. Avant de se diviser, la cellule copie ses chromosomes. Chaque cellule fille reçoit donc les mêmes 46 chromosomes que la cellule mère.
+Pour grandir et réparer les tissus, les cellules se divisent par **mitose**. Avant de se diviser, la cellule **copie** ses chromosomes ; puis elle sépare les copies en deux cellules filles. Chaque cellule fille reçoit **exactement les mêmes 46 chromosomes** que la cellule mère. Toutes les cellules d'un individu ont donc la même information génétique.
+
+## Document : la découverte de la trisomie 21
+
+En 1959, en France, Jérôme Lejeune, Marthe Gautier et Raymond Turpin publient leur observation du caryotype d'enfants porteurs de ce qu'on appelait alors le « mongolisme ». Ils comptent **47 chromosomes** au lieu de 46 : il y a **trois** chromosomes 21 au lieu de deux.
+
+**Ce que montre ce document** : c'est la première fois qu'une particularité du développement est reliée à une anomalie du **nombre** de chromosomes. Elle survient le plus souvent lors de la formation d'un gamète, quand une paire ne se sépare pas. L'expression « trisomie 21 » vient de là. Le rôle de Marthe Gautier, qui a réalisé les cultures cellulaires, a longtemps été oublié.
+
+## Retour au problème
+
+<mark>Tu reçois la moitié de tes chromosomes de chaque parent</mark>, et donc un allèle de chacun pour chaque gène. Le hasard du tri des chromosomes dans les gamètes fait que chaque enfant reçoit une combinaison unique.
 
 ## Les pièges
 
-- 46 chromosomes dans une cellule normale, 23 dans une cellule reproductrice.
-- Gène et allèle ne sont pas synonymes : l'allèle est une version du gène.
-- La mitose conserve les chromosomes ; la diversité vient de la formation des cellules reproductrices et de la fécondation.
-- Les caractères dépendent aussi de l'environnement (le bronzage, la taille).
+- Un gène n'est pas un caractère : c'est une information qui contribue à le déterminer.
+- Les gamètes ont 23 chromosomes, les autres cellules 46.
+- La mitose donne des cellules identiques ; ce sont les gamètes et la fécondation qui créent la diversité.

@@ -22,37 +22,69 @@ Un fraisier peut faire de nouveaux fraisiers avec ses longues tiges rampantes, s
 
 Faire un enfant par reproduction sexuée, c'est mélanger deux jeux de cartes et en tirer un nouveau jeu : chaque enfant est unique. La reproduction asexuée, c'est photocopier son propre jeu : rapide, facile, mais toutes les copies sont identiques.
 
-## La reproduction sexuée
-
 <div class="encadre">
 
-Elle fait intervenir deux parents. Chacun produit des **gamètes** : gamète mâle (spermatozoïde, grain de pollen) et gamète femelle (ovule). Leur union est la **fécondation** : elle donne une **cellule-œuf**, qui se développe en un nouvel individu.
-
-Les enfants sont différents de leurs parents et entre eux.
+**Reproduction sexuée** : formation d'un nouvel individu à partir de la rencontre de deux **gamètes**, l'un mâle, l'autre femelle. C'est la **fécondation**.
+**Reproduction asexuée** : formation d'un nouvel individu à partir d'une partie d'un seul parent, sans gamètes.
 
 </div>
 
-La fécondation peut être **externe** (dans l'eau, chez beaucoup de poissons et d'amphibiens) ou **interne** (dans le corps de la femelle, chez les mammifères, les oiseaux).
+## La reproduction sexuée
+
+La fécondation peut être :
+
+- **externe** : les gamètes se rencontrent dans l'eau (poissons, grenouilles). Les parents en libèrent des milliers, car beaucoup sont perdus ou mangés ;
+- **interne** : à l'intérieur du corps de la femelle (mammifères, oiseaux, reptiles, insectes). Il y a alors un accouplement.
+
+L'enfant reçoit la moitié de ses caractères de chaque parent : il est **unique**, différent de ses parents et de ses frères et sœurs.
 
 ## Chez les plantes à fleurs
 
-1. La fleur produit le pollen (étamines) et les ovules (pistil).
-2. La **pollinisation** transporte le pollen d'une fleur à une autre, par le vent ou les insectes.
-3. Après la fécondation, l'ovule devient une **graine**, et le pistil devient un **fruit**.
+<div class="etape o">
 
-<mark>Sans pollinisateurs, beaucoup de plantes ne font ni fruits ni graines.</mark> Un tiers de ce que nous mangeons dépend des insectes pollinisateurs.
+- **La fleur** contient les organes reproducteurs : les **étamines** produisent le **pollen** (qui contient les gamètes mâles), le **pistil** contient les **ovules**.
+- **La pollinisation** : le pollen est transporté jusqu'au pistil d'une fleur de la même espèce, par le vent ou par des animaux (abeilles, papillons, oiseaux).
+- **La fécondation** : le gamète mâle rejoint l'ovule.
+- **La fructification** : l'ovule devient **graine**, le pistil devient **fruit**.
+
+</div>
 
 ## La reproduction asexuée
 
-Un seul parent, pas de gamètes : un morceau de l'individu donne un nouvel individu identique. Exemples : stolons du fraisier, tubercules de la pomme de terre, bouturage, bourgeonnement de l'hydre. C'est rapide et efficace pour coloniser un milieu.
+Chez les plantes, on l'appelle souvent **multiplication végétative** :
+
+- **stolons** (fraisier) : tiges rampantes qui s'enracinent plus loin ;
+- **tubercules** (pomme de terre) : un morceau suffit à faire une nouvelle plante ;
+- **bulbes** (tulipe, oignon), **boutures** (géranium).
+
+Chez les animaux, elle existe aussi : bourgeonnement de l'hydre, régénération de l'étoile de mer à partir d'un bras. Les jardiniers l'utilisent pour obtenir des plantes **identiques** à celle qu'ils aiment.
+
+## Avantages et limites
+
+| | Asexuée | Sexuée |
+|---|---|---|
+| Rapidité | rapide | plus lente |
+| Partenaire | inutile | nécessaire |
+| Descendants | identiques | tous différents |
+
+La diversité des descendants est un atout : si le milieu change (une maladie, une sécheresse), certains individus résisteront.
+
+## Document : les pollinisateurs
+
+Selon les grands rapports scientifiques internationaux, environ trois quarts des types de cultures alimentaires dépendent au moins en partie des animaux pollinisateurs, surtout des insectes. Pommes, cerises, courgettes, amandes, café, cacao en ont besoin. Or les populations d'abeilles et d'autres insectes déclinent, à cause des pesticides, de la perte de fleurs sauvages et du changement climatique.
+
+**Ce que montre ce document** : la reproduction sexuée des plantes repose souvent sur des **relations avec des animaux**. Protéger les pollinisateurs, c'est protéger notre propre alimentation.
 
 ## Le milieu compte
 
-Température, humidité, nourriture, présence d'un partenaire ou de pollinisateurs : si le milieu est défavorable, la reproduction échoue. Les pesticides et la disparition des haies réduisent par exemple le nombre de pollinisateurs.
+La reproduction dépend des conditions du milieu : température, lumière, humidité, nourriture. Beaucoup d'animaux se reproduisent au printemps, quand la nourriture est abondante pour les petits. Une pollution peut empêcher la fécondation ou tuer les œufs.
+
+## Retour au problème
+
+<mark>Le fraisier combine les deux stratégies</mark> : les stolons lui permettent de coloniser vite le terrain avec des copies identiques, les graines produisent des descendants variés, capables de s'adapter et d'aller plus loin.
 
 ## Les pièges
 
-- La fleur sert à la reproduction sexuée.
-- Le fruit vient du pistil de la fleur, la graine de l'ovule.
-- Reproduction asexuée : enfants identiques au parent.
-- Pollinisation (transport du pollen) et fécondation (union des gamètes) sont deux étapes différentes.
+- Une fraise n'est pas une graine : ses petits grains jaunes sont les vrais fruits, chacun avec une graine.
+- Pollinisation et fécondation sont deux étapes différentes.
+- Reproduction asexuée ne veut pas dire « sans parent » : il y en a un seul.
