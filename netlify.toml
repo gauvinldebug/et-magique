@@ -1,6 +1,0 @@
-# Le site n'est plus sur Netlify (hébergement : Cloudflare Workers).
-# Tant que le projet Netlify existe encore, ce fichier lui dit de ne JAMAIS construire
-# (ni la production ni les aperçus de PR) pour ne plus consommer de crédits.
-# À supprimer une fois le site supprimé du tableau de bord Netlify.
-[build]
-  ignore = "exit 0"
