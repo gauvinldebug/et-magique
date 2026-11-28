@@ -60,6 +60,27 @@ Pour montrer comment une grandeur **évolue** (souvent au cours du temps) : on p
 
 Avant de conclure, on lit le titre, les unités et l'échelle des axes.
 
+## Exemple guidé : construire un diagramme circulaire
+
+Dans une classe de 24 élèves, 12 viennent à pied, 8 en bus et 4 à vélo.
+
+1. Le disque entier, 360°, représente les 24 élèves. Un élève correspond donc à $360 \div 24 = 15°$.
+2. À pied : $12 \times 15 = 180°$, la moitié du disque.
+3. Bus : $8 \times 15 = 120°$. Vélo : $4 \times 15 = 60°$.
+4. Vérification : $180 + 120 + 60 = 360°$. On trace les secteurs au rapporteur et on ajoute une légende.
+
+## Exemple guidé : lire un graphique cartésien
+
+Un graphique montre la température d'une ville heure par heure. En abscisse, l'heure ; en ordonnée, la température en °C, avec un carreau pour 2 °C.
+
+1. Pour connaître la température à 14 h, on part de 14 sur l'axe horizontal, on monte jusqu'à la courbe, puis on lit l'ordonnée.
+2. Pour savoir quand il fait 10 °C, on part de 10 sur l'axe vertical et on cherche **tous** les points de la courbe à cette hauteur : il peut y en avoir plusieurs (le matin et le soir).
+3. Le point le plus haut de la courbe donne l'heure la plus chaude.
+
+## Retour au problème
+
+Pour une valeur précise, le **tableau** est le plus sûr. Pour voir d'un coup d'œil le jour le plus chaud, le **graphique** est le meilleur : c'est le bâton le plus haut, ou le point le plus haut de la courbe. <mark>Chaque présentation répond à une question différente</mark>.
+
 ## Les pièges
 
 - Toujours lire l'échelle et l'unité.
