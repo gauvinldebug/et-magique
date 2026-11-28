@@ -1,0 +1,40 @@
+exercices:
+- titre: Situer une commune
+  difficulte: 1
+  type: application
+  enonce: |
+    Un village à 30 km de Toulouse, avec des lotissements récents, dont les habitants travaillent à Toulouse. Quel espace ?
+  indice: Loin du centre, dépendant pour l'emploi.
+  etapes:
+  - type: calcul
+    titre: Les indices
+    texte: Commune rurale, emplois dans le pôle.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La couronne périurbaine de l'aire d'attraction de Toulouse.</mark>
+- titre: Décrire les mobilités
+  difficulte: 2
+  type: brevet
+  enonce: |
+    Décrire les mobilités pendulaires et leurs conséquences.
+  indice: Trajets, voiture, embouteillages.
+  etapes:
+  - type: calcul
+    titre: Les faits
+    texte: Allers-retours quotidiens entre couronne et pôle, souvent en voiture.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ces trajets créent des embouteillages et de la pollution ; les villes développent des transports en commun et des parkings relais.</mark>
+- titre: Banlieue et périurbain
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Les communes périurbaines sont des banlieues. » Corriger.
+  indice: Continuité du bâti.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion des espaces.
+  - type: conc
+    titre: Correction
+    texte: <mark>La banlieue est bâtie en continuité avec la ville-centre ; la couronne périurbaine est formée de communes séparées, souvent rurales.</mark>

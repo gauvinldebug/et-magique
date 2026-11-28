@@ -1,0 +1,40 @@
+exercices:
+- titre: Puissance normative
+  difficulte: 1
+  type: application
+  enonce: |
+    Pourquoi une entreprise américaine respecte-t-elle le RGPD européen ?
+  indice: Accès au marché.
+  etapes:
+  - type: calcul
+    titre: La raison
+    texte: Pour vendre ses services aux Européens, elle doit appliquer les règles de l'UE.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>C''est la puissance normative de l''UE : la taille de son marché lui permet d''imposer ses règles.</mark>'
+- titre: Une puissance incomplète
+  difficulte: 2
+  type: bac
+  enonce: |
+    L'UE est-elle une puissance dans la mondialisation ?
+  indice: Économie, défense, unité.
+  etapes:
+  - type: calcul
+    titre: Le bilan
+    texte: Puissance commerciale et normative ; mais dépendances énergétique et militaire, divisions.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une puissance économique et normative majeure, mais une puissance géopolitique incomplète, qui cherche depuis 2022 plus d'autonomie stratégique.</mark>
+- titre: Les États-Unis d'Europe
+  difficulte: 2
+  type: piege
+  enonce: |
+    « L'UE fonctionne comme un État fédéral, comme les États-Unis. » Corriger.
+  indice: Défense, fiscalité.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion des modèles.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les États membres gardent leur souveraineté en matière de défense, de fiscalité et de diplomatie ; l'UE n'exerce que des compétences partagées ou déléguées.</mark>

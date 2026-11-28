@@ -1,0 +1,40 @@
+exercices:
+- titre: Définir le néolibéralisme
+  difficulte: 1
+  type: application
+  enonce: |
+    Quelles mesures caractérisent la politique de Thatcher ?
+  indice: Moins d'État.
+  etapes:
+  - type: calcul
+    titre: Les mesures
+    texte: Privatisations, réduction des dépenses publiques, affaiblissement des syndicats.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une politique néolibérale qui réduit le rôle de l'État dans l'économie.</mark>
+- titre: Expliquer l'effondrement soviétique
+  difficulte: 2
+  type: bac
+  enonce: |
+    Expliquer pourquoi le bloc soviétique s'effondre entre 1985 et 1991.
+  indice: Économie, réformes, peuples.
+  etapes:
+  - type: calcul
+    titre: Les causes
+    texte: Crise économique, coût de la course aux armements et de l'Afghanistan, réformes de Gorbatchev, contestation à l'Est, nationalismes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Affaiblie économiquement, l'URSS tente de se réformer ; les libertés ouvrent la voie aux révolutions de 1989 puis à l'éclatement de l'Union en 1991.</mark>
+- titre: Une seule date
+  difficulte: 2
+  type: piege
+  enonce: |
+    « L'URSS disparaît avec la chute du mur de Berlin en 1989. » Corriger.
+  indice: Décembre 1991.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion de deux événements.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le mur tombe en 1989 ; l'URSS est dissoute en décembre 1991.</mark>

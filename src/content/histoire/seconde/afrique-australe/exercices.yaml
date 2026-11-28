@@ -1,0 +1,40 @@
+exercices:
+- titre: Définir l'apartheid
+  difficulte: 1
+  type: application
+  enonce: |
+    Qu'est-ce que l'apartheid ?
+  indice: Séparer.
+  etapes:
+  - type: calcul
+    titre: La définition
+    texte: Un régime de ségrégation raciale légale en Afrique du Sud.
+  - type: conc
+    titre: Réponse
+    texte: <mark>De 1948 à 1991, les populations étaient séparées et hiérarchisées selon leur couleur de peau, au profit de la minorité blanche.</mark>
+- titre: Puissance et limites
+  difficulte: 2
+  type: methode
+  enonce: |
+    Montrer que l'Afrique du Sud est une puissance régionale aux fortes limites.
+  indice: Atouts et faiblesses.
+  etapes:
+  - type: calcul
+    titre: Les éléments
+    texte: Première économie de la région, BRICS, attire des migrants ; mais chômage, inégalités, crises de l'électricité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle domine économiquement la région, mais reste marquée par le chômage de masse et des inégalités parmi les plus fortes au monde.</mark>
+- titre: Égalité depuis 1994
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Depuis la fin de l'apartheid, les inégalités ont disparu. » Corriger.
+  indice: Townships, revenus.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion égalité juridique et réelle.
+  - type: conc
+    titre: Correction
+    texte: <mark>L'égalité des droits est acquise, mais les inégalités économiques et sociales restent très fortes.</mark>

@@ -1,0 +1,40 @@
+exercices:
+- titre: Repérer une difficulté
+  difficulte: 1
+  type: application
+  enonce: |
+    Dans un village de la Creuse, le médecin le plus proche est à 40 minutes. Quelle difficulté ?
+  indice: Accès aux services.
+  etapes:
+  - type: calcul
+    titre: Le problème
+    texte: Éloignement des services de santé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un désert médical, typique des espaces de faible densité.</mark>
+- titre: Montrer un renouveau
+  difficulte: 2
+  type: brevet
+  enonce: |
+    Montrer que certains espaces de faible densité retrouvent des habitants.
+  indice: Qui arrive ?
+  etapes:
+  - type: calcul
+    titre: Les acteurs
+    texte: Retraités, néoruraux, télétravailleurs, touristes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Grâce au tourisme vert, au télétravail et à l'arrivée de néoruraux, certaines campagnes regagnent des habitants et des activités.</mark>
+- titre: Campagnes mortes
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Toutes les campagnes françaises se vident. » Nuancer.
+  indice: Les dynamiques sont variées.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Généralisation.
+  - type: conc
+    titre: Correction
+    texte: <mark>Certaines perdent des habitants, d'autres en gagnent, notamment près des villes et dans les régions touristiques.</mark>

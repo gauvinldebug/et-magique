@@ -1,0 +1,40 @@
+exercices:
+- titre: Montrer l'absolutisme
+  difficulte: 1
+  type: application
+  enonce: |
+    Citer trois pouvoirs concentrés par Louis XIV.
+  indice: Faire, juger, commander.
+  etapes:
+  - type: calcul
+    titre: Les pouvoirs
+    texte: Il fait les lois, rend la justice, commande l'armée.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Législatif, judiciaire et militaire (plus les impôts) : il ne partage pas son pouvoir.</mark>'
+- titre: Expliquer Versailles
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi Louis XIV fait-il vivre la noblesse à Versailles ?
+  indice: Souvenir de la Fronde.
+  etapes:
+  - type: calcul
+    titre: Le but
+    texte: Surveiller les nobles, les occuper, les rendre dépendants de ses faveurs.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>À la cour, les nobles ne complotent plus : ils cherchent la faveur du roi.</mark>'
+- titre: Édit ou révocation ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    « En 1685, Louis XIV signe l'édit de Nantes. » Corriger.
+  indice: Qui signe l'édit, qui le révoque ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion des dates.
+  - type: conc
+    titre: Correction
+    texte: <mark>Henri IV signe l'édit en 1598 ; Louis XIV le révoque en 1685.</mark>

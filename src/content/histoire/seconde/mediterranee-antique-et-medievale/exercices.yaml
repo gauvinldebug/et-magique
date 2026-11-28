@@ -1,0 +1,40 @@
+exercices:
+- titre: Les trois civilisations
+  difficulte: 1
+  type: application
+  enonce: |
+    Nommer les trois grandes civilisations de la Méditerranée médiévale et leur religion.
+  indice: Est, Sud, Ouest.
+  etapes:
+  - type: calcul
+    titre: La répartition
+    texte: Byzance (chrétienne orthodoxe), monde musulman (islam), Occident (chrétien catholique).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Byzance, l'Islam et l'Occident chrétien se partagent la Méditerranée.</mark>
+- titre: Montrer les échanges
+  difficulte: 2
+  type: methode
+  enonce: |
+    Montrer que la Méditerranée médiévale est aussi un espace d'échanges.
+  indice: Commerce, savoirs.
+  etapes:
+  - type: calcul
+    titre: Les exemples
+    texte: Commerce de Venise et Gênes, traductions de Tolède, transmission de l'algèbre et des chiffres.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Malgré les guerres, les marchandises et les savoirs circulent : les traductions arabes de textes grecs nourrissent l''Occident.</mark>'
+- titre: Le choc permanent
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Entre chrétiens et musulmans, il n'y a eu que des guerres. » Nuancer.
+  indice: Tolède, commerce.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Vision réductrice.
+  - type: conc
+    titre: Correction
+    texte: <mark>Aux croisades s'ajoutent des échanges commerciaux et culturels intenses, comme les traductions faites à Tolède.</mark>

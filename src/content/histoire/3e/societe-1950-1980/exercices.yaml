@@ -1,0 +1,40 @@
+exercices:
+- titre: Repérer la consommation
+  difficulte: 1
+  type: application
+  enonce: |
+    Une famille achète en 1965 une voiture, une télévision et un réfrigérateur. Que montre cet exemple ?
+  indice: Période.
+  etapes:
+  - type: calcul
+    titre: Le contexte
+    texte: Trente Glorieuses, hausse du niveau de vie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'entrée dans la société de consommation.</mark>
+- titre: Montrer l'évolution des femmes
+  difficulte: 2
+  type: brevet
+  enonce: |
+    Montrer que la place des femmes change entre 1950 et 1980.
+  indice: Travail, droits, corps.
+  etapes:
+  - type: calcul
+    titre: Les éléments
+    texte: Travail salarié, loi de 1965, contraception (1967), loi Veil (1975).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les femmes gagnent en autonomie : elles travaillent et gèrent leurs biens sans autorisation, maîtrisent leur fécondité avec la contraception et l''IVG.</mark>'
+- titre: La prospérité pour tous
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Pendant les Trente Glorieuses, tous les Français vivaient bien. » Nuancer.
+  indice: Bidonvilles, immigrés.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Généralisation.
+  - type: conc
+    titre: Correction
+    texte: <mark>Des bidonvilles existent encore (Nanterre) et beaucoup d'immigrés et d'ouvriers vivent dans des conditions difficiles.</mark>

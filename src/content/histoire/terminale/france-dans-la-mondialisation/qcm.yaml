@@ -1,0 +1,46 @@
+questions:
+- question: La France est, par le nombre de touristes internationaux…
+  choix:
+  - le premier pays au monde
+  - le dixième
+  - le cinquantième
+  - absente du classement
+  bonne: 0
+  explication: Tourisme.
+  revoir: cours
+- question: 'Une firme transnationale française du luxe :'
+  choix:
+  - LVMH
+  - Toyota
+  - Amazon
+  - Samsung
+  bonne: 0
+  explication: Luxe.
+  revoir: cours
+- question: 'Une technopole française :'
+  choix:
+  - Grenoble
+  - la Creuse
+  - le Larzac
+  - la Beauce
+  bonne: 0
+  explication: Recherche et industrie.
+  revoir: cours
+- question: 'Un territoire fragilisé par la mondialisation :'
+  choix:
+  - une ancienne région industrielle
+  - l'Île-de-France
+  - La Défense
+  - Toulouse
+  bonne: 0
+  explication: Désindustrialisation.
+  revoir: cours
+- question: Le déficit commercial signifie que la France…
+  choix:
+  - importe plus qu'elle n'exporte
+  - exporte plus qu'elle n'importe
+  - n'a pas de commerce
+  - ne paie pas ses dettes
+  bonne: 0
+  explication: Balance commerciale.
+  revoir: cours

@@ -1,0 +1,40 @@
+exercices:
+- titre: Les non-alignés
+  difficulte: 1
+  type: application
+  enonce: |
+    Que veulent les pays non-alignés ?
+  indice: Ni l'un ni l'autre.
+  etapes:
+  - type: calcul
+    titre: Le principe
+    texte: Ne s'aligner ni sur les États-Unis ni sur l'URSS.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rester indépendants des deux blocs, défendre la décolonisation et le développement.</mark>
+- titre: La France gaullienne
+  difficulte: 2
+  type: bac
+  enonce: |
+    Montrer que De Gaulle cherche à affirmer l'indépendance de la France dans le monde bipolaire.
+  indice: Nucléaire, OTAN, Chine.
+  etapes:
+  - type: calcul
+    titre: Les actes
+    texte: Arme nucléaire (1960), reconnaissance de la Chine (1964), retrait du commandement intégré de l'OTAN (1966).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Sans quitter le camp occidental, De Gaulle refuse la dépendance envers les États-Unis et mène une diplomatie propre.</mark>
+- titre: Un monde à deux
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Entre 1945 et 1970, tous les pays appartiennent à l'un des deux blocs. » Nuancer.
+  indice: Bandung, Chine.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Vision binaire.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Les non-alignés refusent les blocs, et la Chine rompt avec l''URSS : le monde est plus complexe qu''un face-à-face.</mark>'

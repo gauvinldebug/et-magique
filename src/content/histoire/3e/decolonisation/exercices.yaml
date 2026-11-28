@@ -1,0 +1,40 @@
+exercices:
+- titre: Classer les voies
+  difficulte: 1
+  type: application
+  enonce: |
+    Classer : Inde, Algérie, Sénégal.
+  indice: Guerre ou négociation ?
+  etapes:
+  - type: calcul
+    titre: Le tri
+    texte: 'Inde et Sénégal : négociation ; Algérie : guerre.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'Inde (1947) et le Sénégal (1960) par la négociation, l'Algérie (1962) après une guerre.</mark>
+- titre: Raconter la guerre d'Algérie
+  difficulte: 2
+  type: brevet
+  enonce: |
+    Décrire en quelques lignes la guerre d'Algérie.
+  indice: Début, violence, fin.
+  etapes:
+  - type: calcul
+    titre: Les étapes
+    texte: 1954 FLN ; guerre violente, torture ; 1958 De Gaulle ; 1962 Évian.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Commencée en 1954, la guerre oppose le FLN à l'armée française ; marquée par la violence et la torture, elle s'achève par les accords d'Évian et l'indépendance en 1962.</mark>
+- titre: Toujours la guerre
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Toutes les colonies ont dû faire la guerre pour être indépendantes. » Corriger.
+  indice: Gandhi.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Généralisation.
+  - type: conc
+    titre: Correction
+    texte: <mark>Beaucoup d'indépendances sont négociées, comme celle de l'Inde ou de l'Afrique noire française en 1960.</mark>

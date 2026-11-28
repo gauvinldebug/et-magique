@@ -1,0 +1,40 @@
+exercices:
+- titre: Les trois mots de Ferry
+  difficulte: 1
+  type: application
+  enonce: |
+    Quelles sont les trois caractéristiques de l'école de Jules Ferry ?
+  indice: G, O, L.
+  etapes:
+  - type: calcul
+    titre: Les mots
+    texte: Gratuite, obligatoire, laïque.
+  - type: conc
+    titre: Réponse
+    texte: <mark>École primaire gratuite, obligatoire et laïque (1881-1882).</mark>
+- titre: Expliquer l'affaire Dreyfus
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi l'affaire Dreyfus divise-t-elle la France ?
+  indice: Deux camps.
+  etapes:
+  - type: calcul
+    titre: Les camps
+    texte: Dreyfusards (justice, vérité) contre antidreyfusards (armée, nationalisme, antisémitisme).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle oppose ceux qui défendent les droits de l'individu à ceux qui placent l'honneur de l'armée avant la vérité.</mark>
+- titre: La laïcité contre les religions
+  difficulte: 2
+  type: piege
+  enonce: |
+    « La loi de 1905 interdit la pratique religieuse. » Corriger.
+  indice: Que dit l'article 1 ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Contresens sur la laïcité.
+  - type: conc
+    titre: Correction
+    texte: <mark>Elle garantit la liberté de conscience et de culte ; elle sépare seulement l'État des Églises.</mark>

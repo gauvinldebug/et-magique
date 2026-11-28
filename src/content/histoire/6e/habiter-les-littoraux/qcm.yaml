@@ -1,0 +1,46 @@
+questions:
+- question: Rotterdam est…
+  choix:
+  - le premier port d'Europe
+  - une station de ski
+  - une capitale africaine
+  - une île déserte
+  bonne: 0
+  explication: Pays-Bas.
+  revoir: cours
+- question: La loi Littoral française date de…
+  choix:
+  - '1986'
+  - '1789'
+  - '1945'
+  - '2020'
+  bonne: 0
+  explication: Pour limiter la bétonisation.
+  revoir: cours
+- question: Environ quelle part des marchandises voyage par mer ?
+  choix:
+  - 90 %
+  - 10 %
+  - 30 %
+  - 50 %
+  bonne: 0
+  explication: Transport maritime.
+  revoir: cours
+- question: 'Un risque majeur pour les littoraux :'
+  choix:
+  - la montée du niveau de la mer
+  - la baisse des températures
+  - le manque de sable dans les déserts
+  - les avalanches
+  bonne: 0
+  explication: Changement climatique.
+  revoir: cours
+- question: La Côte d'Azur est un littoral…
+  choix:
+  - touristique
+  - industrialo-portuaire
+  - polaire
+  - désert
+  bonne: 0
+  explication: Plages, hôtels.
+  revoir: cours

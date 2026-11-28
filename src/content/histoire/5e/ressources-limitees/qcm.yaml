@@ -1,0 +1,46 @@
+questions:
+- question: 'Une énergie renouvelable :'
+  choix:
+  - le solaire
+  - le pétrole
+  - le charbon
+  - le gaz
+  bonne: 0
+  explication: Ne s'épuise pas.
+  revoir: cours
+- question: Le premier usage de l'eau dans le monde est…
+  choix:
+  - l'agriculture
+  - les ménages
+  - les loisirs
+  - les transports
+  bonne: 0
+  explication: Environ 70 %.
+  revoir: cours
+- question: Environ combien de personnes souffrent de la faim ?
+  choix:
+  - 700 millions
+  - 7 millions
+  - 7 milliards
+  - 70 000
+  bonne: 0
+  explication: Surtout Afrique et Asie du Sud.
+  revoir: cours
+- question: Le développement durable concilie…
+  choix:
+  - économie, société, environnement
+  - seulement l'économie
+  - seulement la nature
+  - seulement les pays riches
+  bonne: 0
+  explication: Trois piliers.
+  revoir: cours
+- question: 'Une région où l''eau est rare :'
+  choix:
+  - le Sahel
+  - l'Amazonie
+  - la Scandinavie
+  - le Canada
+  bonne: 0
+  explication: Climat aride.
+  revoir: cours

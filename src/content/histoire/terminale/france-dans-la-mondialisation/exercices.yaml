@@ -1,0 +1,40 @@
+exercices:
+- titre: Les atouts
+  difficulte: 1
+  type: application
+  enonce: |
+    Citer trois atouts de la France dans la mondialisation.
+  indice: Entreprises, tourisme, influence.
+  etapes:
+  - type: calcul
+    titre: La liste
+    texte: Firmes mondiales, premier pays touristique, influence diplomatique et culturelle.
+  - type: conc
+    titre: Réponse
+    texte: <mark>De grandes firmes, une forte attractivité touristique et une influence diplomatique (ONU, francophonie).</mark>
+- titre: Territoires inégaux
+  difficulte: 2
+  type: bac
+  enonce: |
+    Montrer que la mondialisation a des effets inégaux sur les territoires français.
+  indice: Gagnants et perdants.
+  etapes:
+  - type: calcul
+    titre: Les exemples
+    texte: Île-de-France et métropoles dynamiques ; anciennes régions industrielles et villes moyennes en difficulté.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les espaces connectés (métropoles, littoraux, technopoles) profitent de l'ouverture ; les espaces industriels anciens et isolés en subissent les effets.</mark>
+- titre: La France perdante
+  difficulte: 2
+  type: piege
+  enonce: |
+    « La France est perdante dans la mondialisation. » Nuancer.
+  indice: Investissements, tourisme.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Bilan unilatéral.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Elle a perdu des emplois industriels, mais reste très attractive, avec des firmes mondiales et un tourisme record : les effets dépendent des territoires.</mark>'

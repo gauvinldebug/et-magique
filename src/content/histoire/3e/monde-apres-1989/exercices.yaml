@@ -1,0 +1,40 @@
+exercices:
+- titre: Ordonner
+  difficulte: 1
+  type: application
+  enonce: |
+    Classer : invasion de l'Ukraine, 11 septembre, chute du mur, fin de l'URSS.
+  indice: 1989, 1991, 2001, 2022.
+  etapes:
+  - type: calcul
+    titre: Les dates
+    texte: 1989, 1991, 2001, 2022.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chute du mur, fin de l'URSS, 11 septembre, invasion de l'Ukraine.</mark>
+- titre: Décrire un monde instable
+  difficulte: 2
+  type: brevet
+  enonce: |
+    Montrer que le monde après 1989 reste conflictuel.
+  indice: Trois exemples.
+  etapes:
+  - type: calcul
+    titre: Les exemples
+    texte: Ex-Yougoslavie, Rwanda, 11 septembre et guerres d'Afghanistan et d'Irak, Ukraine.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les guerres civiles, les génocides et le terrorisme montrent que la fin de la guerre froide n'a pas apporté la paix.</mark>
+- titre: La paix universelle
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Depuis 1991, il n'y a plus de grands conflits. » Corriger.
+  indice: Pense à l'Ukraine.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Vision trop optimiste.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Les conflits se poursuivent : génocide au Rwanda, guerres d''Irak, guerre en Ukraine depuis 2022.</mark>'

@@ -1,0 +1,40 @@
+exercices:
+- titre: Censitaire ou universel ?
+  difficulte: 1
+  type: application
+  enonce: |
+    En 1840, un ouvrier ne peut pas voter, un riche propriétaire oui. Quel suffrage ?
+  indice: Le critère est l'argent.
+  etapes:
+  - type: calcul
+    titre: Le critère
+    texte: Il faut payer un impôt élevé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le suffrage censitaire.</mark>
+- titre: Mesurer un changement
+  difficulte: 2
+  type: methode
+  enonce: |
+    Comment le nombre d'électeurs évolue-t-il en 1848 ?
+  indice: Environ 240 000 avant, combien après ?
+  etapes:
+  - type: calcul
+    titre: Les chiffres
+    texte: De 240 000 environ à 9 millions.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il est multiplié par plus de 35 grâce au suffrage universel masculin.</mark>
+- titre: Tout le monde vote
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Depuis 1848, tous les Français votent. » Corriger.
+  indice: Les femmes ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Oubli des femmes.
+  - type: conc
+    titre: Correction
+    texte: <mark>En 1848, seuls les hommes de plus de 21 ans votent ; les femmes obtiennent le droit de vote en 1944.</mark>

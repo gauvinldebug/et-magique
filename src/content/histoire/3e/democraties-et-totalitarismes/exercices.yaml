@@ -1,0 +1,40 @@
+exercices:
+- titre: Reconnaître un totalitarisme
+  difficulte: 1
+  type: application
+  enonce: |
+    Citer quatre caractéristiques d'un régime totalitaire.
+  indice: Chef, parti, propagande, terreur.
+  etapes:
+  - type: calcul
+    titre: La liste
+    texte: Parti unique et chef, idéologie, propagande et embrigadement, terreur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un parti unique dirigé par un chef vénéré, une idéologie imposée, la propagande et la terreur.</mark>
+- titre: Expliquer l'arrivée d'Hitler
+  difficulte: 2
+  type: brevet
+  enonce: |
+    Expliquer comment Hitler arrive au pouvoir.
+  indice: Crise et élections.
+  etapes:
+  - type: calcul
+    titre: Les étapes
+    texte: Crise de 1929, chômage, vote nazi, nomination comme chancelier.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Porté par la crise et le chômage, le parti nazi devient le premier parti ; Hitler est nommé chancelier en janvier 1933, puis supprime les libertés.</mark>
+- titre: Le coup de force
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Hitler prend le pouvoir par un coup d'État en 1933. » Corriger.
+  indice: Nomination légale.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Erreur sur la méthode.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il est nommé légalement chancelier par le président Hindenburg ; c'est ensuite qu'il détruit la démocratie.</mark>

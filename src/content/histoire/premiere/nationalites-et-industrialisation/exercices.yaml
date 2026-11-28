@@ -1,0 +1,40 @@
+exercices:
+- titre: Associer acteurs et unités
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer Cavour, Garibaldi, Bismarck à une unification.
+  indice: Italie ou Allemagne ?
+  etapes:
+  - type: calcul
+    titre: Les associations
+    texte: 'Cavour et Garibaldi : Italie ; Bismarck : Allemagne.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cavour et Garibaldi pour l'unité italienne, Bismarck pour l'unité allemande.</mark>
+- titre: Les conséquences de 1870
+  difficulte: 2
+  type: methode
+  enonce: |
+    Quelles sont les conséquences de la guerre de 1870 pour la France ?
+  indice: Régime, territoire, société.
+  etapes:
+  - type: calcul
+    titre: Les conséquences
+    texte: Chute de l'Empire, IIIe République, perte de l'Alsace-Moselle, Commune.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La défaite renverse l'Empire, ampute le territoire et provoque la Commune ; elle nourrit un désir de revanche.</mark>
+- titre: Berlin 1871
+  difficulte: 2
+  type: piege
+  enonce: |
+    « L'Empire allemand est proclamé à Berlin en 1871. » Corriger.
+  indice: Galerie des Glaces.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Mauvais lieu.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il est proclamé dans la galerie des Glaces du château de Versailles, le 18 janvier 1871.</mark>

@@ -1,0 +1,40 @@
+exercices:
+- titre: Citer les DROM
+  difficulte: 1
+  type: application
+  enonce: |
+    Citer les cinq départements et régions d'outre-mer.
+  indice: Deux aux Antilles.
+  etapes:
+  - type: calcul
+    titre: La liste
+    texte: Guadeloupe, Martinique, Guyane, La Réunion, Mayotte.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Guadeloupe, Martinique, Guyane, La Réunion, Mayotte.</mark>
+- titre: Atouts et défis
+  difficulte: 2
+  type: brevet
+  enonce: |
+    Présenter un atout et un défi de la Guyane.
+  indice: Kourou, forêt ; chômage, immigration.
+  etapes:
+  - type: calcul
+    titre: Les éléments
+    texte: 'Atouts : base spatiale de Kourou, forêt amazonienne. Défis : chômage, manque d''équipements, croissance démographique.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La Guyane possède le centre spatial de Kourou et une biodiversité exceptionnelle, mais souffre d'un fort chômage et d'un retard d'équipements.</mark>
+- titre: Des pays étrangers
+  difficulte: 2
+  type: piege
+  enonce: |
+    « La Réunion est une colonie étrangère à la France. » Corriger.
+  indice: Statut.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Ignorer le statut.
+  - type: conc
+    titre: Correction
+    texte: <mark>La Réunion est un département et une région français, et une région ultrapériphérique de l'Union européenne.</mark>

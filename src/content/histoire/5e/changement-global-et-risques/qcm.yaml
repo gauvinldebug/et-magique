@@ -1,0 +1,46 @@
+questions:
+- question: L'aléa est…
+  choix:
+  - le phénomène possible
+  - la population exposée
+  - les dégâts
+  - l'assurance
+  bonne: 0
+  explication: Séisme, crue…
+  revoir: cours
+- question: La vulnérabilité, c'est…
+  choix:
+  - la fragilité face à un aléa
+  - la force du séisme
+  - la date de l'événement
+  - la richesse d'un pays
+  bonne: 0
+  explication: Constructions, pauvreté.
+  revoir: cours
+- question: Le Japon réduit le risque sismique grâce…
+  choix:
+  - aux normes parasismiques et aux exercices
+  - à l'absence de séismes
+  - à l'interdiction des villes
+  - au hasard
+  bonne: 0
+  explication: Prévention.
+  revoir: cours
+- question: Atténuer le changement climatique, c'est…
+  choix:
+  - réduire les émissions de gaz à effet de serre
+  - construire des digues
+  - déplacer des villages
+  - planter des cultures adaptées
+  bonne: 0
+  explication: S'adapter est l'autre réponse.
+  revoir: cours
+- question: Le réchauffement depuis l'ère préindustrielle est d'environ…
+  choix:
+  - 1,2 °C
+  - 10 °C
+  - 0,01 °C
+  - 5 °C
+  bonne: 0
+  explication: Années 2020.
+  revoir: cours

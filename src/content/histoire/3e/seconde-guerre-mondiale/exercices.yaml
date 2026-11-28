@@ -1,0 +1,40 @@
+exercices:
+- titre: Distinguer deux camps
+  difficulte: 1
+  type: application
+  enonce: |
+    Quelle est la différence entre Dachau et Treblinka ?
+  indice: Enfermer ou tuer ?
+  etapes:
+  - type: calcul
+    titre: Les fonctions
+    texte: 'Dachau : camp de concentration (détention, travail forcé). Treblinka : centre d''extermination (mise à mort immédiate).'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Dachau enferme et fait travailler, Treblinka tue dès l'arrivée.</mark>
+- titre: Expliquer une guerre d'anéantissement
+  difficulte: 2
+  type: brevet
+  enonce: |
+    Montrer que la Seconde Guerre mondiale est une guerre d'anéantissement.
+  indice: Civils, génocides, armes.
+  etapes:
+  - type: calcul
+    titre: Les éléments
+    texte: Bombardements de villes, massacres de civils, génocide des Juifs et des Tsiganes, bombe atomique.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les belligérants cherchent à détruire l''ennemi tout entier, civils compris : les morts civils sont plus nombreux que les morts militaires.</mark>'
+- titre: La fin de la guerre
+  difficulte: 2
+  type: piege
+  enonce: |
+    « La Seconde Guerre mondiale se termine partout le 8 mai 1945. » Corriger.
+  indice: Et le Japon ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Oubli du Pacifique.
+  - type: conc
+    titre: Correction
+    texte: <mark>L'Allemagne capitule le 8 mai 1945 ; le Japon capitule le 2 septembre 1945 après Hiroshima et Nagasaki.</mark>

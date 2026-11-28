@@ -1,0 +1,40 @@
+exercices:
+- titre: Arguments de Ferry
+  difficulte: 1
+  type: application
+  enonce: |
+    Quels sont les trois types d'arguments de Jules Ferry en 1885 ?
+  indice: Économique, politique, « humanitaire ».
+  etapes:
+  - type: calcul
+    titre: Les arguments
+    texte: Débouchés économiques, puissance de la France, prétendu devoir de civiliser.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Économiques, politiques et idéologiques, ces derniers reposant sur une hiérarchie des « races ».</mark>
+- titre: Contradictions républicaines
+  difficulte: 2
+  type: methode
+  enonce: |
+    Montrer que la colonisation contredit les principes républicains.
+  indice: Égalité, droits.
+  etapes:
+  - type: calcul
+    titre: Les contradictions
+    texte: Les colonisés sont des sujets sans droits politiques, soumis à l'indigénat.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La République proclame l'égalité mais impose aux colonisés un statut inférieur, sans citoyenneté et avec des lois d'exception.</mark>
+- titre: L'unanimité coloniale
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Tous les Français soutenaient la colonisation. » Corriger.
+  indice: Clemenceau.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Généralisation.
+  - type: conc
+    titre: Correction
+    texte: <mark>Clemenceau et d'autres s'y opposent, pour des raisons morales, économiques ou parce qu'ils privilégient la revanche contre l'Allemagne.</mark>

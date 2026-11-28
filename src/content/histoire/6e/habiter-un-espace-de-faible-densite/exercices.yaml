@@ -1,0 +1,40 @@
+exercices:
+- titre: Calculer une densité
+  difficulte: 1
+  type: application
+  enonce: |
+    Une commune de montagne compte 400 habitants sur 80 km². Quelle est sa densité ?
+  indice: Habitants ÷ superficie.
+  etapes:
+  - type: calcul
+    titre: Le calcul
+    texte: 400 ÷ 80 = 5.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>5 habitants par km² : une faible densité.</mark>'
+- titre: Contrainte ou ressource ?
+  difficulte: 2
+  type: methode
+  enonce: |
+    En montagne, la neige est-elle une contrainte ou une ressource ?
+  indice: Pense à l'hiver sur les routes et au ski.
+  etapes:
+  - type: calcul
+    titre: Les deux faces
+    texte: Elle bloque les routes, mais permet le ski.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les deux : une contrainte pour circuler, une ressource pour le tourisme.</mark>'
+- titre: L'espace vide
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Le désert est un espace vide, personne n'y vit. » Corriger.
+  indice: Pense aux oasis.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Faible densité ne veut pas dire vide.
+  - type: conc
+    titre: Correction
+    texte: <mark>Des populations vivent dans les oasis, pratiquent l'élevage nomade ou travaillent dans les mines et le tourisme.</mark>

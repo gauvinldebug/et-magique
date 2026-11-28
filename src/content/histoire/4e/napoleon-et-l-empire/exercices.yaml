@@ -1,0 +1,40 @@
+exercices:
+- titre: Classer les réformes
+  difficulte: 1
+  type: application
+  enonce: |
+    Classer : Code civil, censure de la presse, préfets, rétablissement de l'esclavage.
+  indice: Héritage de la Révolution ou recul ?
+  etapes:
+  - type: calcul
+    titre: Le tri
+    texte: 'Code civil et préfets : organisation moderne. Censure et esclavage : reculs.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Code civil et préfets consolident la Révolution ; censure et esclavage la contredisent.</mark>
+- titre: Expliquer le sacre
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi Napoléon fait-il venir le pape à son sacre ?
+  indice: Légitimité.
+  etapes:
+  - type: calcul
+    titre: Le but
+    texte: Donner à son pouvoir une dimension religieuse, comme les anciens rois.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il cherche une légitimité supplémentaire, tout en se couronnant lui-même pour montrer qu'il ne dépend pas du pape.</mark>
+- titre: L'héritier fidèle
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Napoléon a conservé toutes les libertés de 1789. » Corriger.
+  indice: Presse, élections.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Oubli des libertés supprimées.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il garde l'égalité civile mais supprime la liberté de la presse et les élections libres.</mark>

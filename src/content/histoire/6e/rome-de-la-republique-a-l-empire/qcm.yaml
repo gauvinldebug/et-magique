@@ -1,0 +1,46 @@
+questions:
+- question: La République romaine est fondée en…
+  choix:
+  - '-509'
+  - '-753'
+  - '-27'
+  - '212'
+  bonne: 0
+  explication: On chasse le roi.
+  revoir: cours
+- question: Le premier empereur romain est…
+  choix:
+  - Jules César
+  - Auguste
+  - Caracalla
+  - Romulus
+  bonne: 1
+  explication: En -27.
+  revoir: cours
+- question: Sous la République, Rome est dirigée par…
+  choix:
+  - deux consuls et le Sénat
+  - un pharaon
+  - un roi héréditaire
+  - l'empereur
+  bonne: 0
+  explication: Élus pour un an.
+  revoir: cours
+- question: En 212, l'édit de Caracalla…
+  choix:
+  - donne la citoyenneté à tous les hommes libres de l'Empire
+  - fonde Rome
+  - abolit l'esclavage
+  - divise l'Empire
+  bonne: 0
+  explication: Citoyenneté élargie.
+  revoir: cours
+- question: La romanisation désigne…
+  choix:
+  - l'adoption du mode de vie romain par les peuples conquis
+  - la destruction de Rome
+  - la fondation de Rome
+  - l'élection des consuls
+  bonne: 0
+  explication: Latin, villes, droit.
+  revoir: cours

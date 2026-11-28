@@ -1,0 +1,40 @@
+exercices:
+- titre: Calculer un accroissement
+  difficulte: 1
+  type: application
+  enonce: |
+    Un pays compte 30 naissances et 10 décès pour 1 000 habitants par an. Quel accroissement naturel ?
+  indice: Naissances − décès.
+  etapes:
+  - type: calcul
+    titre: Le calcul
+    texte: 30 − 10 = 20 pour 1 000.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>+20 ‰, soit +2 % par an : une croissance forte.</mark>'
+- titre: Situer dans la transition
+  difficulte: 2
+  type: methode
+  enonce: |
+    Natalité très faible, mortalité en hausse, beaucoup de personnes âgées. Quelle situation ?
+  indice: Fin de transition.
+  etapes:
+  - type: calcul
+    titre: Les indices
+    texte: Natalité faible, vieillissement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pays ayant fini sa transition, au vieillissement marqué, comme le Japon.</mark>
+- titre: Trop nombreux pour se développer
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Un pays très peuplé ne peut pas se développer. » Nuancer.
+  indice: Pense à la Chine.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Lien automatique faux.
+  - type: conc
+    titre: Correction
+    texte: <mark>La Chine, très peuplée, a fortement progressé ; le développement dépend surtout de la santé, l'éducation et l'économie.</mark>

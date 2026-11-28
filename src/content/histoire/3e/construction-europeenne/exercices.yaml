@@ -1,0 +1,40 @@
+exercices:
+- titre: Pays fondateurs
+  difficulte: 1
+  type: application
+  enonce: |
+    Citer les six pays fondateurs.
+  indice: Benelux plus trois.
+  etapes:
+  - type: calcul
+    titre: La liste
+    texte: France, RFA, Italie, Belgique, Pays-Bas, Luxembourg.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les Six de la CECA (1951) et du traité de Rome (1957).</mark>
+- titre: Expliquer les motivations
+  difficulte: 2
+  type: brevet
+  enonce: |
+    Pourquoi les Européens commencent-ils à s'unir après 1945 ?
+  indice: Paix, reconstruction, guerre froide.
+  etapes:
+  - type: calcul
+    titre: Les raisons
+    texte: Éviter une nouvelle guerre, reconstruire, peser face aux États-Unis et à l'URSS.
+  - type: conc
+    titre: Réponse
+    texte: <mark>En liant leurs économies, les pays européens rendent la guerre impossible et se renforcent face aux deux Grands.</mark>
+- titre: UE et Europe
+  difficulte: 2
+  type: piege
+  enonce: |
+    « La Suisse fait partie de l'Union européenne puisqu'elle est en Europe. » Corriger.
+  indice: Continent ou organisation ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion des deux notions.
+  - type: conc
+    titre: Correction
+    texte: <mark>La Suisse est en Europe mais n'est pas membre de l'UE (elle participe cependant à Schengen).</mark>

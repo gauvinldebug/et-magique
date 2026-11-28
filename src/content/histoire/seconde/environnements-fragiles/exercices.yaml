@@ -1,0 +1,40 @@
+exercices:
+- titre: Définir une ressource
+  difficulte: 1
+  type: application
+  enonce: |
+    Le pétrole était-il une ressource pour les Gaulois ?
+  indice: Une ressource dépend des techniques.
+  etapes:
+  - type: calcul
+    titre: Le raisonnement
+    texte: Sans moteurs ni raffinage, il n'avait presque pas d'usage.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : une ressource n''existe que lorsqu''une société sait et veut l''utiliser.</mark>'
+- titre: Analyser un cas
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi l'Arctique suscite-t-il des convoitises avec le réchauffement ?
+  indice: Glace, routes, sous-sol.
+  etapes:
+  - type: calcul
+    titre: Les enjeux
+    texte: Fonte de la banquise, ouverture de routes maritimes, accès aux hydrocarbures.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le réchauffement rend accessibles routes et ressources : les États riverains s''y disputent, au risque de fragiliser un milieu déjà menacé.</mark>'
+- titre: La nature vierge
+  difficulte: 2
+  type: piege
+  enonce: |
+    « L'environnement, c'est la nature sans les hommes. » Corriger.
+  indice: Définition géographique.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Définition trop étroite.
+  - type: conc
+    titre: Correction
+    texte: <mark>En géographie, l'environnement est le milieu en relation avec une société qui l'utilise et le transforme.</mark>

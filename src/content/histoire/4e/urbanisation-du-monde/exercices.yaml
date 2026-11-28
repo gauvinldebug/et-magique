@@ -1,0 +1,40 @@
+exercices:
+- titre: Calculer un taux
+  difficulte: 1
+  type: application
+  enonce: |
+    Un pays de 50 millions d'habitants compte 20 millions de citadins. Taux d'urbanisation ?
+  indice: Citadins ÷ population totale × 100.
+  etapes:
+  - type: calcul
+    titre: Le calcul
+    texte: 20 ÷ 50 × 100 = 40.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>40 % : le pays est encore majoritairement rural.</mark>'
+- titre: Comparer deux villes
+  difficulte: 2
+  type: methode
+  enonce: |
+    Comparer la croissance de Lagos et de Paris.
+  indice: Vitesse, causes, problèmes.
+  etapes:
+  - type: calcul
+    titre: Les différences
+    texte: Lagos grandit très vite (exode rural, natalité), avec des bidonvilles ; Paris grandit lentement par étalement périurbain.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Deux dynamiques : explosion urbaine à Lagos, croissance lente et étalée à Paris.</mark>'
+- titre: Mégapole ou métropole ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Lagos a plus d'habitants que Londres, donc c'est une métropole plus importante. » Corriger.
+  indice: Taille ou fonctions ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion taille et rayonnement.
+  - type: conc
+    titre: Correction
+    texte: <mark>Lagos est une mégapole par la taille ; Londres est une métropole mondiale par ses fonctions financières et politiques.</mark>

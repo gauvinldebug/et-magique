@@ -1,0 +1,40 @@
+exercices:
+- titre: Les espaces maritimes
+  difficulte: 1
+  type: application
+  enonce: |
+    Un pêcheur étranger pêche à 100 milles des côtes françaises de Polynésie sans autorisation. Est-ce légal ?
+  indice: Dans quelle zone se trouve-t-il ?
+  etapes:
+  - type: calcul
+    titre: La zone
+    texte: '100 milles : dans la ZEE française.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : la France a les droits exclusifs sur les ressources de sa ZEE, même si la navigation y reste libre.</mark>'
+- titre: Un passage stratégique
+  difficulte: 2
+  type: bac
+  enonce: |
+    Pourquoi le détroit de Malacca est-il stratégique ?
+  indice: Routes, volumes.
+  etapes:
+  - type: calcul
+    titre: Les données
+    texte: Entre océan Indien et Pacifique, passage d'une grande part du commerce Asie-Europe et du pétrole vers l'Asie.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Un blocage y paralyserait une grande partie du commerce mondial : c''est un goulet d''étranglement surveillé par les grandes puissances.</mark>'
+- titre: ZEE et territoire
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Dans sa ZEE, un État peut interdire le passage des navires étrangers. » Corriger.
+  indice: Liberté de navigation.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion des statuts.
+  - type: conc
+    titre: Correction
+    texte: <mark>La navigation reste libre dans la ZEE ; seuls les eaux territoriales relèvent de la pleine souveraineté.</mark>

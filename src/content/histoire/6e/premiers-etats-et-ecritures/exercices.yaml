@@ -1,0 +1,40 @@
+exercices:
+- titre: À quoi sert le scribe ?
+  difficulte: 1
+  type: application
+  enonce: |
+    Une tablette indique « 30 sacs d'orge livrés au temple ». Qui l'a écrite et pourquoi ?
+  indice: Qui sait écrire à cette époque ?
+  etapes:
+  - type: calcul
+    titre: L'auteur
+    texte: Un scribe, l'un des rares à savoir écrire.
+  - type: conc
+    titre: Le but
+    texte: '<mark>Tenir les comptes du temple : l''écriture sert à administrer.</mark>'
+- titre: Expliquer le rôle du Nil
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi l'Égypte a-t-elle besoin d'un pouvoir fort pour profiter du Nil ?
+  indice: Pense aux crues et aux canaux.
+  etapes:
+  - type: calcul
+    titre: Le besoin
+    texte: Il faut creuser des canaux, prévoir les crues, stocker les récoltes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ces grands travaux demandent une organisation commune, assurée par le pharaon et ses administrateurs.</mark>
+- titre: Le premier roman
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Les premiers textes écrits étaient des contes. » Corriger.
+  indice: Que trouve-t-on sur les plus anciennes tablettes ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Les plus anciens textes sont des comptes.
+  - type: conc
+    titre: Correction
+    texte: <mark>L'écriture naît pour noter des quantités et des impôts ; les récits viennent plus tard.</mark>

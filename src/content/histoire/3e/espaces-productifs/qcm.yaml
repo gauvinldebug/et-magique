@@ -1,0 +1,46 @@
+questions:
+- question: L'aéronautique est très présente à…
+  choix:
+  - Toulouse
+  - Brest
+  - Lille
+  - Limoges
+  bonne: 0
+  explication: Airbus.
+  revoir: cours
+- question: La Beauce est spécialisée dans…
+  choix:
+  - les céréales
+  - l'élevage de montagne
+  - la vigne
+  - le ski
+  bonne: 0
+  explication: Agriculture intensive.
+  revoir: cours
+- question: La part des services dans l'emploi est d'environ…
+  choix:
+  - 3 actifs sur 4
+  - 1 actif sur 10
+  - la moitié
+  - 1 actif sur 4
+  bonne: 0
+  explication: Secteur tertiaire.
+  revoir: cours
+- question: 'Une zone industrialo-portuaire :'
+  choix:
+  - Le Havre
+  - Chamonix
+  - La Défense
+  - Carcassonne
+  bonne: 0
+  explication: Port et industries.
+  revoir: cours
+- question: La désindustrialisation touche surtout…
+  choix:
+  - les anciennes régions minières et sidérurgiques
+  - les technopoles
+  - les stations de ski
+  - les quartiers d'affaires
+  bonne: 0
+  explication: Nord, Lorraine.
+  revoir: cours

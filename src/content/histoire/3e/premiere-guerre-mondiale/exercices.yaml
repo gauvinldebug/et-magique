@@ -1,0 +1,40 @@
+exercices:
+- titre: Expliquer l'engrenage
+  difficulte: 1
+  type: application
+  enonce: |
+    Pourquoi l'attentat de Sarajevo déclenche-t-il une guerre européenne ?
+  indice: Les alliances.
+  etapes:
+  - type: calcul
+    titre: Le mécanisme
+    texte: L'Autriche-Hongrie attaque la Serbie, la Russie soutient la Serbie, l'Allemagne la Russie et la France…
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le jeu des alliances entraîne en quelques jours toutes les grandes puissances dans la guerre.</mark>
+- titre: Montrer la guerre totale
+  difficulte: 2
+  type: brevet
+  enonce: |
+    Montrer en quelques lignes que la Première Guerre mondiale est une guerre totale.
+  indice: Front et arrière.
+  etapes:
+  - type: calcul
+    titre: Les éléments
+    texte: Mobilisation des soldats, des économies, des femmes, des colonies, propagande.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Toute la société est engagée : au front, des millions de soldats ; à l''arrière, les femmes travaillent dans les usines d''armement, les civils financent la guerre et subissent la propagande.</mark>'
+- titre: La paix de 1918
+  difficulte: 2
+  type: piege
+  enonce: |
+    « La guerre se termine par le traité de Versailles signé le 11 novembre 1918. » Corriger.
+  indice: Armistice ou traité ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion de deux actes.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le 11 novembre 1918 est l'armistice (arrêt des combats) ; le traité de Versailles est signé en 1919.</mark>

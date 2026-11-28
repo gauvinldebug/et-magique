@@ -1,0 +1,40 @@
+exercices:
+- titre: Comparer deux modèles
+  difficulte: 1
+  type: application
+  enonce: |
+    Comparer le système politique et économique des États-Unis et de l'URSS.
+  indice: Démocratie / parti unique ; marché / plan.
+  etapes:
+  - type: calcul
+    titre: La comparaison
+    texte: 'États-Unis : démocratie, capitalisme. URSS : parti unique, économie planifiée.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux modèles opposés, que chacun veut étendre au monde.</mark>
+- titre: Expliquer la crise de Cuba
+  difficulte: 2
+  type: brevet
+  enonce: |
+    Pourquoi la crise de Cuba est-elle le moment le plus dangereux de la guerre froide ?
+  indice: Missiles nucléaires.
+  etapes:
+  - type: calcul
+    titre: Les faits
+    texte: L'URSS installe des missiles nucléaires à Cuba, près des États-Unis ; Kennedy impose un blocus.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le monde est au bord d'une guerre nucléaire ; Khrouchtchev retire ses missiles, et les deux Grands installent ensuite un « téléphone rouge ».</mark>
+- titre: Une guerre sans morts
+  difficulte: 2
+  type: piege
+  enonce: |
+    « La guerre froide n'a fait aucune victime. » Corriger.
+  indice: Corée, Vietnam.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion entre absence d'affrontement direct et paix.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les conflits indirects (Corée, Vietnam, Afghanistan) ont fait des millions de morts.</mark>

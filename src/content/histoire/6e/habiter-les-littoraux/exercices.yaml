@@ -1,0 +1,40 @@
+exercices:
+- titre: Classer un littoral
+  difficulte: 1
+  type: application
+  enonce: |
+    Grues, porte-conteneurs, raffinerie, entrepôts sur des kilomètres. Quel type de littoral ?
+  indice: Commerce et industrie.
+  etapes:
+  - type: calcul
+    titre: Les indices
+    texte: Port géant et industries.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un littoral industrialo-portuaire, comme Rotterdam.</mark>
+- titre: Expliquer une concurrence
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi un projet d'hôtel peut-il entrer en conflit avec des pêcheurs et des défenseurs de la nature ?
+  indice: Même espace, usages différents.
+  etapes:
+  - type: calcul
+    titre: Les acteurs
+    texte: Promoteurs, pêcheurs, associations veulent le même rivage.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''espace littoral est limité : chaque usage (tourisme, pêche, protection) en réduit un autre.</mark>'
+- titre: Le littoral = la plage
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Le littoral, c'est l'endroit où on se baigne. » Compléter.
+  indice: Pense aux ports.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Définition trop étroite.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Le littoral est la zone de contact terre-mer : ports, usines, villes, espaces naturels, et aussi plages.</mark>'

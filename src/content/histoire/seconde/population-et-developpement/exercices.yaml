@@ -1,0 +1,40 @@
+exercices:
+- titre: Lire une pyramide
+  difficulte: 1
+  type: application
+  enonce: |
+    Une pyramide à base très large et sommet étroit. Quel type de pays ?
+  indice: Beaucoup de jeunes.
+  etapes:
+  - type: calcul
+    titre: L'interprétation
+    texte: Natalité forte, espérance de vie plus faible.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un pays jeune en début ou milieu de transition, comme le Niger.</mark>
+- titre: Expliquer un défi
+  difficulte: 2
+  type: methode
+  enonce: |
+    Quels défis le vieillissement pose-t-il au Japon ?
+  indice: Actifs, retraites, santé.
+  etapes:
+  - type: calcul
+    titre: Les défis
+    texte: Moins d'actifs pour financer retraites et soins, besoin de main-d'œuvre.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le Japon doit financer les retraites et la santé avec moins d''actifs : il mise sur l''automatisation et ouvre un peu l''immigration.</mark>'
+- titre: Le dividende garanti
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Une population jeune garantit la croissance économique. » Nuancer.
+  indice: À quelle condition ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Automatisme.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il faut former les jeunes et créer des emplois ; sinon, la jeunesse se heurte au chômage.</mark>

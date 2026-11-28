@@ -1,0 +1,40 @@
+exercices:
+- titre: Ordonner les événements
+  difficulte: 1
+  type: application
+  enonce: |
+    Classer : République, prise de la Bastille, fuite à Varennes, abolition des privilèges.
+  indice: 1789, 1791, 1792.
+  etapes:
+  - type: calcul
+    titre: Les dates
+    texte: Bastille (juillet 1789), privilèges (août 1789), Varennes (1791), République (1792).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Bastille, abolition des privilèges, Varennes, République.</mark>
+- titre: Expliquer le serment
+  difficulte: 2
+  type: methode
+  enonce: |
+    Que montrent les députés du tiers état en prêtant le serment du Jeu de paume ?
+  indice: Qui détient la souveraineté ?
+  etapes:
+  - type: calcul
+    titre: Le geste
+    texte: Ils se déclarent représentants de la nation et refusent de se séparer.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Ils affirment que la souveraineté vient de la nation, pas du roi : c''est une rupture avec l''absolutisme.</mark>'
+- titre: 1789, année républicaine
+  difficulte: 2
+  type: piege
+  enonce: |
+    « La République est proclamée le 14 juillet 1789. » Corriger.
+  indice: Et la monarchie constitutionnelle ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion des étapes.
+  - type: conc
+    titre: Correction
+    texte: <mark>En 1789, on garde le roi ; la République est proclamée le 21 septembre 1792.</mark>

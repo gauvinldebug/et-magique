@@ -1,0 +1,40 @@
+exercices:
+- titre: Les pouvoirs du président
+  difficulte: 1
+  type: application
+  enonce: |
+    Citer trois pouvoirs du président de la Ve République.
+  indice: Nommer, dissoudre, consulter.
+  etapes:
+  - type: calcul
+    titre: La liste
+    texte: Nommer le Premier ministre, dissoudre l'Assemblée, organiser un référendum.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il nomme le Premier ministre, peut dissoudre l'Assemblée nationale et soumettre un texte au référendum.</mark>
+- titre: Expliquer l'alternance
+  difficulte: 2
+  type: brevet
+  enonce: |
+    Pourquoi l'élection de 1981 est-elle importante ?
+  indice: Première fois.
+  etapes:
+  - type: calcul
+    titre: Le fait
+    texte: Pour la première fois sous la Ve République, la gauche arrive au pouvoir.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'alternance de 1981 montre que les institutions fonctionnent même avec un changement de majorité.</mark>
+- titre: Le vote de 1958
+  difficulte: 2
+  type: piege
+  enonce: |
+    « De Gaulle est élu au suffrage universel direct en 1958. » Corriger.
+  indice: Réforme de 1962.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Mauvaise date.
+  - type: conc
+    titre: Correction
+    texte: <mark>En 1958, il est élu par un collège de grands électeurs ; le suffrage universel direct date de la réforme de 1962.</mark>

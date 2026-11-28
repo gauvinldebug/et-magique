@@ -1,0 +1,46 @@
+questions:
+- question: L'hégire a lieu en…
+  choix:
+  - '622'
+  - '476'
+  - '800'
+  - '1054'
+  bonne: 0
+  explication: Départ pour Médine.
+  revoir: cours
+- question: Le livre sacré de l'islam est…
+  choix:
+  - le Coran
+  - la Torah
+  - l'Évangile
+  - l'Iliade
+  bonne: 0
+  explication: Révélations à Mahomet.
+  revoir: cours
+- question: Le calife est…
+  choix:
+  - le successeur du Prophète, chef religieux et politique
+  - un marchand
+  - un savant grec
+  - un empereur byzantin
+  bonne: 0
+  explication: Califat.
+  revoir: cours
+- question: Bagdad est fondée par…
+  choix:
+  - les Abbassides
+  - les Romains
+  - Charlemagne
+  - les Byzantins
+  bonne: 0
+  explication: En 762.
+  revoir: cours
+- question: Les chiffres dits arabes viennent…
+  choix:
+  - d'Inde
+  - de Rome
+  - de Grèce
+  - de Chine
+  bonne: 0
+  explication: Transmis par les Arabes.
+  revoir: cours

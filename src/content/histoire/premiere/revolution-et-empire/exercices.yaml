@@ -1,0 +1,40 @@
+exercices:
+- titre: Situer une mesure
+  difficulte: 1
+  type: application
+  enonce: |
+    À quelle phase associer : suffrage censitaire, Comité de salut public, Code civil ?
+  indice: 1791, 1793, 1804.
+  etapes:
+  - type: calcul
+    titre: Les phases
+    texte: Monarchie constitutionnelle, Terreur, Consulat.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Suffrage censitaire : 1791 ; Comité de salut public : 1793-1794 ; Code civil : 1804.</mark>'
+- titre: L'Europe et Napoléon
+  difficulte: 2
+  type: methode
+  enonce: |
+    Montrer que les conquêtes napoléoniennes ont des effets contradictoires en Europe.
+  indice: Diffusion et rejet.
+  etapes:
+  - type: calcul
+    titre: Les effets
+    texte: Égalité civile, fin de la féodalité ; mais occupation, impôts, conscription.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Napoléon diffuse des principes révolutionnaires, mais l'occupation fait naître des nationalismes hostiles à la France.</mark>
+- titre: Une révolution uniforme
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Pendant la Révolution, la France était gouvernée par la Terreur. » Corriger.
+  indice: Durée de la Terreur.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Généralisation.
+  - type: conc
+    titre: Correction
+    texte: <mark>La Terreur dure environ un an (1793-1794) ; avant et après, d'autres régimes se succèdent.</mark>

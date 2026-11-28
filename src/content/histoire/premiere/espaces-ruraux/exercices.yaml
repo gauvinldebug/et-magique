@@ -1,0 +1,40 @@
+exercices:
+- titre: Identifier les fonctions
+  difficulte: 1
+  type: application
+  enonce: |
+    Dans un village : une ferme bio, trois gîtes, un parc éolien, des familles qui travaillent en ville. Quelles fonctions ?
+  indice: Productive, récréative, résidentielle.
+  etapes:
+  - type: calcul
+    titre: Le relevé
+    texte: Production agricole et énergétique, tourisme, habitat.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un espace rural multifonctionnel.</mark>
+- titre: Analyser un conflit
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi les projets de « bassines » agricoles créent-ils des conflits ?
+  indice: Qui utilise l'eau ?
+  etapes:
+  - type: calcul
+    titre: Les acteurs
+    texte: Agriculteurs irrigants, associations environnementales, autres usagers.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Ces réserves d''eau opposent ceux qui veulent sécuriser l''irrigation à ceux qui défendent un partage de l''eau et la protection des milieux : un conflit d''usage typique.</mark>'
+- titre: Campagne = agriculture
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Les habitants des campagnes françaises sont surtout des agriculteurs. » Corriger.
+  indice: Part des agriculteurs.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Image ancienne.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les agriculteurs sont une petite minorité ; la plupart des ruraux travaillent dans les services, l'industrie, ou en ville.</mark>

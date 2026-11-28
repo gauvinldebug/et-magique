@@ -1,0 +1,40 @@
+exercices:
+- titre: Roman ou gothique ?
+  difficulte: 1
+  type: application
+  enonce: |
+    Une église aux murs épais, sombre, avec de petites fenêtres. Quel style ?
+  indice: Pas de grands vitraux.
+  etapes:
+  - type: calcul
+    titre: Les indices
+    texte: Murs épais, peu de lumière.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Art roman.</mark>
+- titre: Expliquer l'essor des villes
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi les villes se développent-elles à partir du XIe siècle ?
+  indice: Partir des campagnes.
+  etapes:
+  - type: calcul
+    titre: L'enchaînement
+    texte: Progrès agricoles, population en hausse, surplus vendus, commerce.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les campagnes produisent plus, la population augmente, les échanges reprennent : marchands et artisans s''installent en ville.</mark>'
+- titre: Le riche bourgeois
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Un bourgeois au Moyen Âge est toujours un homme riche. » Corriger.
+  indice: D'où vient le mot ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Sens moderne plaqué sur le Moyen Âge.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le bourgeois est d'abord l'habitant d'un bourg, une ville ; certains sont riches, d'autres non.</mark>

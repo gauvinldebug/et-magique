@@ -1,0 +1,40 @@
+exercices:
+- titre: Libéral ou nationaliste ?
+  difficulte: 1
+  type: application
+  enonce: |
+    Des Italiens réclament un État unifié ; des Parisiens réclament la liberté de la presse. Classer.
+  indice: État-nation ou libertés ?
+  etapes:
+  - type: calcul
+    titre: Le tri
+    texte: 'Unification : nationalisme. Liberté de la presse : libéralisme.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les Italiens sont nationalistes, les Parisiens libéraux (les deux peuvent se combiner).</mark>
+- titre: Bilan de 1848
+  difficulte: 2
+  type: methode
+  enonce: |
+    Le printemps des peuples est-il un échec ?
+  indice: Résultats immédiats et durables.
+  etapes:
+  - type: calcul
+    titre: Le bilan
+    texte: Répression presque partout en 1849 ; mais suffrage universel masculin et abolition de l'esclavage en France, fin du servage en Autriche.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Échec politique à court terme, mais des acquis durables et une diffusion des idées libérales et nationales.</mark>
+- titre: Deux synonymes
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Être libéral au XIXe siècle, c'est être nationaliste. » Corriger.
+  indice: Définitions.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le libéral réclame libertés et constitution ; le nationaliste un État pour son peuple. Les deux s'associent souvent sans se confondre.</mark>

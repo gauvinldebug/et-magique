@@ -1,0 +1,46 @@
+questions:
+- question: L'OTAN est créée en…
+  choix:
+  - '1949'
+  - '1945'
+  - '1961'
+  - '1991'
+  bonne: 0
+  explication: Alliance occidentale.
+  revoir: cours
+- question: Le mur de Berlin est construit en…
+  choix:
+  - '1961'
+  - '1948'
+  - '1989'
+  - '1945'
+  bonne: 0
+  explication: Par la RDA.
+  revoir: cours
+- question: La crise de Cuba a lieu en…
+  choix:
+  - '1962'
+  - '1956'
+  - '1975'
+  - '1989'
+  bonne: 0
+  explication: Missiles soviétiques.
+  revoir: cours
+- question: L'URSS disparaît en…
+  choix:
+  - '1991'
+  - '1989'
+  - '1945'
+  - '2001'
+  bonne: 0
+  explication: Fin de la guerre froide.
+  revoir: cours
+- question: Le premier homme sur la Lune est américain, en…
+  choix:
+  - '1969'
+  - '1957'
+  - '1961'
+  - '1975'
+  bonne: 0
+  explication: Course à l'espace.
+  revoir: cours

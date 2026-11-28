@@ -1,0 +1,40 @@
+exercices:
+- titre: Collaboration ou résistance ?
+  difficulte: 1
+  type: application
+  enonce: |
+    Classer : distribuer un journal clandestin, participer à une rafle, saboter une voie ferrée, dénoncer un voisin juif.
+  indice: Qui aide l'occupant ?
+  etapes:
+  - type: calcul
+    titre: Le tri
+    texte: 'Journal et sabotage : résistance. Rafle et dénonciation : collaboration.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux actes de résistance, deux actes de collaboration.</mark>
+- titre: Le rôle de Jean Moulin
+  difficulte: 2
+  type: brevet
+  enonce: |
+    Expliquer le rôle de Jean Moulin.
+  indice: Unifier.
+  etapes:
+  - type: calcul
+    titre: Les actions
+    texte: Envoyé par De Gaulle, il rassemble les mouvements de résistance intérieure.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il crée le Conseil national de la Résistance en 1943, unifiant la Résistance derrière De Gaulle ; arrêté, il meurt sous la torture.</mark>
+- titre: Vichy contraint
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Vichy a appliqué les lois antisémites uniquement parce que les Allemands l'y forçaient. » Corriger.
+  indice: Date du statut des Juifs.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Minimiser la responsabilité de Vichy.
+  - type: conc
+    titre: Correction
+    texte: <mark>Vichy adopte le statut des Juifs dès octobre 1940, de sa propre initiative, et sa police organise la rafle du Vél d'Hiv.</mark>

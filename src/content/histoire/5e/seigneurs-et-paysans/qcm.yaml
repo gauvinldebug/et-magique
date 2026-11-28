@@ -1,0 +1,46 @@
+questions:
+- question: Un fief est…
+  choix:
+  - une terre donnée à un vassal
+  - un impôt royal
+  - un château
+  - une prière
+  bonne: 0
+  explication: En échange de fidélité.
+  revoir: cours
+- question: La corvée est…
+  choix:
+  - du travail gratuit pour le seigneur
+  - une fête
+  - une arme
+  - un titre de noblesse
+  bonne: 0
+  explication: Sur la réserve.
+  revoir: cours
+- question: Les trois ordres sont…
+  choix:
+  - clergé, nobles, paysans
+  - rois, papes, marchands
+  - Francs, Romains, Gaulois
+  - villes, châteaux, églises
+  bonne: 0
+  explication: Prier, combattre, travailler.
+  revoir: cours
+- question: Le serf est…
+  choix:
+  - un paysan non libre
+  - un noble
+  - un moine
+  - un roi
+  bonne: 0
+  explication: Attaché à la terre.
+  revoir: cours
+- question: Entre le XIe et le XIIIe siècle, les paysans…
+  choix:
+  - défrichent de nouvelles terres
+  - quittent tous les campagnes
+  - deviennent nobles
+  - arrêtent de cultiver
+  bonne: 0
+  explication: Population en hausse.
+  revoir: cours

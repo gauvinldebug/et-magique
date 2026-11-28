@@ -60,7 +60,14 @@ export const MATIERES: Matiere[] = [
     encart: { titre: 'Bac 2027 : les œuvres au programme', texte: 'Rimbaud, Zola, Musset, Sarraute… Une page par œuvre : résumé, thèmes, passages clés, sujets de dissertation et oral.', lien: '/francais/oeuvres-bac/', bouton: 'Voir les œuvres' },
   },
   // Matières à venir : affichées « Bientôt » (pictogramme et couleur dans affiches.ts).
-  { slug: 'histoire', nom: 'Histoire-géo', nomLong: 'histoire-géo', couleur: 'var(--histoire)', active: false, niveaux: ['6e', '5e', '4e', '3e', 'seconde', 'premiere', 'terminale'] },
+  {
+    slug: 'histoire', nom: 'Histoire-géo', nomLong: 'histoire-géo', couleur: 'var(--histoire)', active: true,
+    niveaux: ['6e', '5e', '4e', '3e', 'seconde', 'premiere', 'terminale'],
+    sousTitres: { '3e': 'brevet', premiere: 'tronc commun', terminale: 'tronc commun' },
+    accroche: "L'histoire-géo, expliquée simplement.",
+    chapeau: 'Les repères, les notions et les méthodes du brevet et du bac, avec des exercices corrigés pour chaque chapitre.',
+    exemples: 'Révolution française, guerre froide, mondialisation…',
+  },
   { slug: 'anglais', nom: 'Anglais', couleur: '#E0263C', active: false, niveaux: ['6e', '5e', '4e', '3e', 'seconde', 'premiere', 'terminale'] },
   { slug: 'espagnol', nom: 'Espagnol', couleur: '#F2E94E', active: false, niveaux: ['5e', '4e', '3e', 'seconde', 'premiere', 'terminale'] },
   { slug: 'allemand', nom: 'Allemand', couleur: '#00A6A6', active: false, niveaux: ['5e', '4e', '3e', 'seconde', 'premiere', 'terminale'] },

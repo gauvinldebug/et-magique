@@ -1,0 +1,40 @@
+exercices:
+- titre: Classer les motivations
+  difficulte: 1
+  type: application
+  enonce: |
+    Citer trois raisons qui poussent les Européens à partir.
+  indice: Économique, religieuse, technique.
+  etapes:
+  - type: calcul
+    titre: Les raisons
+    texte: Or et épices, diffusion du christianisme, nouveaux navires et instruments.
+  - type: conc
+    titre: Réponse
+    texte: <mark>S'enrichir, évangéliser, et ils en ont désormais les moyens techniques.</mark>
+- titre: Expliquer l'effondrement
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi la population amérindienne s'effondre-t-elle au XVIe siècle ?
+  indice: Trois causes, une principale.
+  etapes:
+  - type: calcul
+    titre: Les causes
+    texte: Guerres, travail forcé, épidémies.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les épidémies apportées par les Européens (variole) tuent la majorité, aggravées par les guerres et le travail forcé.</mark>
+- titre: La découverte
+  difficulte: 2
+  type: piege
+  enonce: |
+    « En 1492, Colomb découvre une terre inhabitée. » Corriger.
+  indice: Aztèques, Incas.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Point de vue uniquement européen.
+  - type: conc
+    titre: Correction
+    texte: <mark>L'Amérique comptait des millions d'habitants et de grands empires ; 1492 marque le début de la conquête.</mark>

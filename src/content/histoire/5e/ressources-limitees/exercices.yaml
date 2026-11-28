@@ -1,0 +1,40 @@
+exercices:
+- titre: Classer des énergies
+  difficulte: 1
+  type: application
+  enonce: |
+    Classer : pétrole, solaire, charbon, éolien.
+  indice: S'épuise ou se renouvelle ?
+  etapes:
+  - type: calcul
+    titre: Le tri
+    texte: 'Pétrole et charbon : non renouvelables ; solaire et éolien : renouvelables.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Fossiles (pétrole, charbon) d'un côté, renouvelables (solaire, éolien) de l'autre.</mark>
+- titre: Expliquer la faim
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi des famines existent-elles alors que la Terre produit assez de nourriture ?
+  indice: Accès et répartition.
+  etapes:
+  - type: calcul
+    titre: Les causes
+    texte: Pauvreté, guerres, sécheresses, mauvaise répartition.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le problème est l''accès : les plus pauvres et les régions en guerre ne peuvent pas obtenir la nourriture.</mark>'
+- titre: Qui boit toute l'eau ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    « L'eau est surtout consommée par les douches et les robinets des maisons. » Corriger.
+  indice: Quel secteur consomme le plus ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Sous-estimation de l'agriculture.
+  - type: conc
+    titre: Correction
+    texte: <mark>L'agriculture (irrigation) utilise environ 70 % de l'eau douce prélevée.</mark>
