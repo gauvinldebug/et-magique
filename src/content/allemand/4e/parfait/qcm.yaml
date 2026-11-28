@@ -1,0 +1,46 @@
+questions:
+- question: 'Participe de *spielen* :'
+  choix:
+  - gespielt
+  - gespielen
+  - spielt
+  - gespiel
+  bonne: 0
+  explication: Faible.
+  revoir: cours
+- question: 'Participe de *trinken* :'
+  choix:
+  - getrunken
+  - getrinkt
+  - getrankt
+  - trunken
+  bonne: 0
+  explication: Fort.
+  revoir: cours
+- question: 'Auxiliaire de *kommen* :'
+  choix:
+  - sein
+  - haben
+  - werden
+  - les deux
+  bonne: 0
+  explication: Déplacement.
+  revoir: cours
+- question: 'Participe de *studieren* :'
+  choix:
+  - studiert
+  - gestudiert
+  - studieren
+  - gestudieren
+  bonne: 0
+  explication: Sans ge-.
+  revoir: cours
+- question: 'Place du participe :'
+  choix:
+  - à la fin
+  - en 2e place
+  - en 1re place
+  - après le sujet
+  bonne: 0
+  explication: Sandwich.
+  revoir: cours

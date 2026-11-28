@@ -1,0 +1,46 @@
+questions:
+- question: '« Il est difficile d''apprendre l''allemand » :'
+  choix:
+  - Es ist schwer, Deutsch zu lernen.
+  - Es ist schwer, zu Deutsch lernen.
+  - Es ist schwer, Deutsch lernen zu.
+  - Es ist schwer Deutsch lernen.
+  bonne: 0
+  explication: zu à la fin.
+  revoir: cours
+- question: 'Sujets différents :'
+  choix:
+  - damit
+  - um … zu
+  - ohne … zu
+  - statt … zu
+  bonne: 0
+  explication: Autre sujet.
+  revoir: cours
+- question: 'Infinitif avec zu de *einkaufen* :'
+  choix:
+  - einzukaufen
+  - zu einkaufen
+  - einkaufen zu
+  - eingekauft
+  bonne: 0
+  explication: zu intercalé.
+  revoir: cours
+- question: '« Sans rien dire » :'
+  choix:
+  - ohne etwas zu sagen
+  - ohne zu etwas sagen
+  - um nichts zu sagen
+  - damit nichts sagt
+  bonne: 0
+  explication: ohne … zu.
+  revoir: cours
+- question: 'Après *können* :'
+  choix:
+  - infinitif sans zu
+  - zu + infinitif
+  - participe
+  - damit
+  bonne: 0
+  explication: Modal.
+  revoir: cours

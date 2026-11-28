@@ -1,0 +1,46 @@
+questions:
+- question: '*können*, ich :'
+  choix:
+  - kann
+  - könne
+  - kannt
+  - können
+  bonne: 0
+  explication: Pas de -t.
+  revoir: cours
+- question: 'Interdiction :'
+  choix:
+  - Du darfst nicht rauchen.
+  - Du musst nicht rauchen.
+  - Du kannst nicht rauchen.
+  - Du willst nicht rauchen.
+  bonne: 0
+  explication: nicht dürfen.
+  revoir: cours
+- question: 'Place de l''infinitif :'
+  choix:
+  - à la fin
+  - en 2e place
+  - en 1re place
+  - après le sujet
+  bonne: 0
+  explication: Borne.
+  revoir: cours
+- question: '« Je voudrais un thé » :'
+  choix:
+  - Ich möchte einen Tee.
+  - Ich will ein Tee.
+  - Ich mag einen Tee haben.
+  - Ich möchte ein Tee.
+  bonne: 0
+  explication: Accusatif masculin.
+  revoir: cours
+- question: '*sollen* exprime…'
+  choix:
+  - une consigne donnée par quelqu'un
+  - une capacité
+  - une envie
+  - une permission
+  bonne: 0
+  explication: On me dit de.
+  revoir: cours

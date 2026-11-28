@@ -1,0 +1,46 @@
+questions:
+- question: 'Prétérit de *sein*, ich :'
+  choix:
+  - war
+  - bin gewesen
+  - wäre
+  - warte
+  bonne: 0
+  explication: Incontournable.
+  revoir: cours
+- question: 'Prétérit de *spielen*, wir :'
+  choix:
+  - spielten
+  - spielen
+  - spieltet
+  - gespielt
+  bonne: 0
+  explication: -te + en.
+  revoir: cours
+- question: 'Prétérit de *kommen*, er :'
+  choix:
+  - kam
+  - kommte
+  - kamt
+  - kommt
+  bonne: 0
+  explication: Fort.
+  revoir: cours
+- question: 'Prétérit de *denken* :'
+  choix:
+  - dachte
+  - denkte
+  - dank
+  - gedacht
+  bonne: 0
+  explication: Mixte.
+  revoir: cours
+- question: Le prétérit s'emploie surtout…
+  choix:
+  - à l'écrit, dans le récit
+  - dans les ordres
+  - pour le futur
+  - pour les hypothèses
+  bonne: 0
+  explication: Livre de contes.
+  revoir: cours

@@ -1,0 +1,40 @@
+exercices:
+- titre: Weil
+  difficulte: 1
+  type: application
+  enonce: |
+    Relier avec *weil* : *Ich lerne Deutsch. Ich mag die Sprache.*
+  indice: Verbe à la fin.
+  etapes:
+  - type: calcul
+    titre: La phrase
+    texte: weil + sujet + complément + mag.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ich lerne Deutsch, weil ich die Sprache mag.</mark>
+- titre: En tête
+  difficulte: 2
+  type: methode
+  enonce: |
+    Commencer par la subordonnée : *Ich gehe spazieren, wenn das Wetter schön ist.*
+  indice: 'Principale : verbe d''abord.'
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Subordonnée = 1re place, verbe principal en 2e.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Wenn das Wetter schön ist, gehe ich spazieren.</mark>
+- titre: Als ou wenn
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Wenn ich zehn Jahre alt war, wohnte ich in Köln.*
+  indice: Une seule fois dans le passé.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: wenn pour une période unique du passé.
+  - type: conc
+    titre: Correction
+    texte: <mark>Als ich zehn Jahre alt war, wohnte ich in Köln.</mark>

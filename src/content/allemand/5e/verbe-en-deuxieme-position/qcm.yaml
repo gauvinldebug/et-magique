@@ -1,0 +1,46 @@
+questions:
+- question: 'Phrase correcte :'
+  choix:
+  - Heute habe ich keine Zeit.
+  - Heute ich habe keine Zeit.
+  - Ich heute habe keine Zeit.
+  - Heute keine Zeit habe ich.
+  bonne: 0
+  explication: Verbe en 2e.
+  revoir: cours
+- question: 'Question fermée :'
+  choix:
+  - Kommst du mit?
+  - Du kommst mit?
+  - Mit du kommst?
+  - Kommst mit du?
+  bonne: 0
+  explication: Verbe en 1re.
+  revoir: cours
+- question: '« Je n''ai pas de vélo » :'
+  choix:
+  - Ich habe kein Fahrrad.
+  - Ich habe nicht Fahrrad.
+  - Ich habe nicht ein Fahrrad.
+  - Ich kein habe Fahrrad.
+  bonne: 0
+  explication: kein.
+  revoir: cours
+- question: '*Wo wohnst du?* : le verbe est en…'
+  choix:
+  - 2e position
+  - 1re position
+  - dernière position
+  - 3e position
+  bonne: 0
+  explication: Après W-.
+  revoir: cours
+- question: '*nicht* s''emploie…'
+  choix:
+  - quand on ne nie pas un nom avec ein
+  - devant tous les noms
+  - jamais en fin de phrase
+  - seulement avec sein
+  bonne: 0
+  explication: kein sinon.
+  revoir: cours

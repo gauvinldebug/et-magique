@@ -1,0 +1,40 @@
+exercices:
+- titre: Deshalb
+  difficulte: 1
+  type: application
+  enonce: |
+    Relier avec *deshalb* : *Ich habe Hunger. Ich esse einen Apfel.*
+  indice: Inversion.
+  etapes:
+  - type: calcul
+    titre: La phrase
+    texte: deshalb en 1re place, esse, ich.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ich habe Hunger, deshalb esse ich einen Apfel.</mark>
+- titre: Deux versions
+  difficulte: 2
+  type: methode
+  enonce: |
+    Exprimer la concession de deux façons : *Er ist krank. Er geht zur Schule.*
+  indice: obwohl, trotzdem.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: 'obwohl : verbe à la fin. trotzdem : inversion.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Obwohl er krank ist, geht er zur Schule. / Er ist krank, trotzdem geht er zur Schule.</mark>
+- titre: Also
+  difficulte: 2
+  type: piege
+  enonce: |
+    *Ich komme also* : un élève traduit « je viens aussi ». Corriger.
+  indice: Faux ami.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: also = donc.
+  - type: conc
+    titre: Correction
+    texte: <mark>« Je viens donc ». Aussi = auch.</mark>

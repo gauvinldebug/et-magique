@@ -1,0 +1,46 @@
+questions:
+- question: 'Subjonctif II de *sein*, ich :'
+  choix:
+  - wäre
+  - würde sein
+  - war
+  - sei
+  bonne: 0
+  explication: Forme propre.
+  revoir: cours
+- question: '« J''aimerais un thé » :'
+  choix:
+  - Ich hätte gern einen Tee.
+  - Ich habe gern einen Tee.
+  - Ich würde gern Tee haben gewesen.
+  - Ich wäre gern einen Tee.
+  bonne: 0
+  explication: Souhait.
+  revoir: cours
+- question: 'Irréel du passé :'
+  choix:
+  - Wenn ich es gewusst hätte, …
+  - Wenn ich es wüsste würde, …
+  - Wenn ich es wusste, …
+  - Wenn ich es weiß, …
+  bonne: 0
+  explication: hätte + PP.
+  revoir: cours
+- question: '*Du solltest* exprime…'
+  choix:
+  - un conseil
+  - une obligation absolue
+  - une capacité
+  - un souvenir
+  bonne: 0
+  explication: Tu devrais.
+  revoir: cours
+- question: '*als ob* est suivi…'
+  choix:
+  - du subjonctif II
+  - de l'indicatif présent
+  - de l'infinitif
+  - du futur
+  bonne: 0
+  explication: Comparaison irréelle.
+  revoir: cours

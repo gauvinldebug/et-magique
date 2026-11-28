@@ -1,0 +1,46 @@
+questions:
+- question: 'Génitif de *der Vater* :'
+  choix:
+  - des Vaters
+  - des Vater
+  - dem Vater
+  - der Vaters
+  bonne: 0
+  explication: Article + -s.
+  revoir: cours
+- question: 'Génitif de *die Stadt* :'
+  choix:
+  - der Stadt
+  - des Stadts
+  - die Stadt
+  - den Stadt
+  bonne: 0
+  explication: Féminin.
+  revoir: cours
+- question: '*wegen* est suivi…'
+  choix:
+  - du génitif
+  - de l'accusatif
+  - du nominatif
+  - de l'infinitif
+  bonne: 0
+  explication: wegen des Wetters.
+  revoir: cours
+- question: '« Le vélo de Paul » :'
+  choix:
+  - Pauls Fahrrad
+  - Paul's Fahrrad
+  - das Fahrrad Paul
+  - des Pauls Fahrrad
+  bonne: 0
+  explication: Génitif saxon.
+  revoir: cours
+- question: 'Équivalent oral de *das Auto meines Bruders* :'
+  choix:
+  - das Auto von meinem Bruder
+  - das Auto zu meinem Bruder
+  - das Auto für meinen Bruder
+  - das Auto mit meinem Bruder
+  bonne: 0
+  explication: von + datif.
+  revoir: cours

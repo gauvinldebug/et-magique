@@ -1,0 +1,40 @@
+exercices:
+- titre: Rapporter
+  difficulte: 1
+  type: application
+  enonce: |
+    *Lena: „Ich bin krank."* → *Lena sagt, …*
+  indice: sei.
+  etapes:
+  - type: calcul
+    titre: La transformation
+    texte: ich bin → sie sei.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Lena sagt, sie sei krank.</mark>
+- titre: Presse
+  difficulte: 2
+  type: methode
+  enonce: |
+    *Der Trainer: „Wir haben gut gespielt."* → style journalistique.
+  indice: Forme ambiguë à wir/sie.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: sie haben = indicatif → subjonctif II hätten.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Der Trainer sagt, sie hätten gut gespielt.</mark>
+- titre: L'ordre
+  difficulte: 2
+  type: piege
+  enonce: |
+    *Mutter: „Räum dein Zimmer auf!"* Un élève écrit *Sie sagt, ich räume mein Zimmer auf.* Corriger.
+  indice: Ordre rapporté.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Ordre transformé en constat.
+  - type: conc
+    titre: Correction
+    texte: <mark>Sie sagt, ich solle mein Zimmer aufräumen.</mark>

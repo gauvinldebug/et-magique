@@ -13,50 +13,63 @@ pdf:
   exercices: /pdf/histoire/3e/france-et-union-europeenne-exercices.pdf
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-La France compte environ 68 millions d'habitants, la Chine 1,4 milliard. Comment la France reste-t-elle influente dans le monde, et quel rôle joue l'Union européenne ?
+La France est un pays fondateur de l'Union européenne. Son territoire est lié à celui de ses voisins par les routes, les échanges, les règles communes. Dans ce chapitre, tu vas comprendre comment l'UE agit sur le territoire français, quelle place la France occupe dans l'Union, et comment elle rayonne dans le monde.
 
-## L'idée : l'équipe où le collectif pèse plus
+## L'idée : la maison dans un quartier
 
-Un bon joueur peut briller seul, mais il gagne plus de matchs en équipe. La France a ses propres atouts, et en jouant collectif avec l'UE, elle pèse davantage face aux géants.
+La France est comme une **maison dans un quartier** : elle a ses propres règles à l'intérieur, mais elle partage avec ses voisins des rues, des réseaux, un règlement de copropriété. Ce qui se décide dans le quartier change la vie dans la maison.
 
-## L'Union européenne, un territoire
+## La France dans l'UE
 
 <div class="encadre">
 
-- 27 États, environ 450 millions d'habitants.
-- **Libre circulation** des personnes (espace Schengen), des marchandises, des capitaux.
-- **Euro** dans 21 pays (avec la Bulgarie depuis 2026).
-- Des **régions transfrontalières** (Grand Est avec l'Allemagne, le Luxembourg, la Suisse ; Lille avec la Belgique), des **fonds** pour réduire les écarts entre régions.
+- Pays **fondateur** : signataire du traité de Rome (1957).
+- Deuxième économie et deuxième population de l'UE, après l'Allemagne (environ 68 millions d'habitants).
+- Le **Parlement européen** siège à **Strasbourg**.
+- La France utilise l'**euro** et fait partie de l'**espace Schengen**.
+- Ses territoires ultramarins comme la Guadeloupe ou La Réunion sont des **régions ultrapériphériques** de l'UE.
 
 </div>
 
-## L'UE dans le monde
-
-- Une des premières puissances **commerciales**.
-- Influence par les normes, l'aide au développement, la culture.
-- Mais une puissance militaire et politique limitée et divisée.
-
-## La France, puissance mondiale
+## L'UE transforme le territoire français
 
 <div class="etape o">
 
-- **Membre permanent du Conseil de sécurité** de l'ONU, avec droit de veto.
-- Puissance **nucléaire** et armée présente dans le monde.
-- **Francophonie** : plus de 300 millions de francophones.
-- Rayonnement culturel, premier pays touristique.
-- Domaine maritime immense grâce aux **outre-mer**.
-- Puissance économique (environ 7e économie mondiale), grandes entreprises (luxe, aéronautique).
+- **Les régions frontalières** : chaque jour, des centaines de milliers de Français vont travailler dans un pays voisin : au **Luxembourg**, en **Suisse** (Genève), en Allemagne. On parle de **travailleurs frontaliers**. Des espaces transfrontaliers se forment, comme l'**Eurométropole Lille-Kortrijk-Tournai** avec la Belgique.
+- **Les transports** : le **tunnel sous la Manche** (1994) relie la France au Royaume-Uni ; des LGV relient Paris à Bruxelles, Londres, Francfort. L'UE finance des **corridors** de transport européens.
+- **Les aides** : la **Politique agricole commune (PAC)** verse chaque année environ 9 milliards d'euros aux agriculteurs français. Les **fonds régionaux** financent des routes, des lignes de tramway, des formations.
+
+</div>
+
+## La France, puissance mondiale
+
+La France rayonne au-delà de l'Europe :
+- **Diplomatie** : membre permanent du **Conseil de sécurité de l'ONU**, avec droit de veto ; l'un des plus grands réseaux d'ambassades au monde.
+- **Puissance militaire** : elle possède l'arme nucléaire et intervient à l'étranger.
+- **Présence sur tous les océans** grâce aux outre-mer : la France a la **deuxième zone économique exclusive (ZEE)** au monde, environ 11 millions de km², ce qui lui donne des droits sur les ressources de la mer.
+- **Langue et culture** : environ 320 millions de francophones dans le monde ; l'**Organisation internationale de la francophonie** réunit des dizaines d'États.
+- **Économie et tourisme** : grandes entreprises mondiales (luxe, aéronautique, énergie), premier pays touristique du monde.
+
+<div class="encadre">
+
+**Définition.** La **zone économique exclusive (ZEE)** est l'espace maritime, jusqu'à 200 milles marins (environ 370 km) des côtes, où un État a des droits exclusifs sur les ressources (pêche, pétrole, minerais). Elle a été définie par la **convention de Montego Bay** (1982) sur le droit de la mer.
 
 </div>
 
 ## Les limites
 
-Poids démographique et économique moyen, dette, concurrence des émergents.
+La France pèse moins qu'avant face aux États-Unis ou à la Chine. Son influence passe de plus en plus par l'UE. Son modèle et ses interventions sont parfois critiqués, notamment en Afrique.
+
+## Document : la ZEE française
+
+> Une carte du monde montre en couleur les espaces maritimes français : autour de la métropole, mais surtout dans le Pacifique (Polynésie française, Nouvelle-Calédonie), dans l'océan Indien (La Réunion, Mayotte, terres australes) et dans l'Atlantique (Antilles, Guyane, Saint-Pierre-et-Miquelon).
+
+**Ce que montre ce document** : grâce à ses territoires ultramarins, la France est présente sur **tous les océans**. Plus de 95 % de sa ZEE se trouve en outre-mer. C'est un atout pour la pêche, les ressources futures, la recherche scientifique et l'influence stratégique.
 
 ## Les pièges
 
-- Puissance ≠ superpuissance.
-- Euro (21 pays) ≠ UE (27).
-- L'UE n'a pas d'armée commune complète.
+- La France n'est pas « dirigée par Bruxelles » : les décisions européennes sont prises avec les gouvernements et les députés élus.
+- La ZEE n'est pas la mer territoriale (12 milles) : dans la ZEE, les navires étrangers peuvent circuler librement.
+- La deuxième ZEE du monde vient presque entièrement des outre-mer.

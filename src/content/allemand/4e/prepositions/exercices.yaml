@@ -1,0 +1,40 @@
+exercices:
+- titre: Mixtes
+  difficulte: 1
+  type: application
+  enonce: |
+    *Ich gehe in (das) Kino. Ich bin in (das) Kino.*
+  indice: wohin, wo.
+  etapes:
+  - type: calcul
+    titre: Les cas
+    texte: Mouvement → ins. Lieu → im.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ich gehe ins Kino. Ich bin im Kino.</mark>
+- titre: Avec qui
+  difficulte: 2
+  type: methode
+  enonce: |
+    *Ich fahre mit (der) Bus zu (meine) Freundin.*
+  indice: 'mit et zu : datif.'
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Bus masculin → dem. Freundin féminin → meiner.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ich fahre mit dem Bus zu meiner Freundin.</mark>
+- titre: Für + datif
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Das Geschenk ist für dir.*
+  indice: für.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Datif après für.
+  - type: conc
+    titre: Correction
+    texte: <mark>Das Geschenk ist für dich.</mark>

@@ -1,0 +1,46 @@
+questions:
+- question: 'Datif de *die Mutter* :'
+  choix:
+  - der Mutter
+  - die Mutter
+  - dem Mutter
+  - den Mutter
+  bonne: 0
+  explication: Féminin.
+  revoir: cours
+- question: 'Datif de *du* :'
+  choix:
+  - dir
+  - dich
+  - du
+  - dein
+  bonne: 0
+  explication: Pronom.
+  revoir: cours
+- question: '*helfen* appelle…'
+  choix:
+  - le datif
+  - l'accusatif
+  - le nominatif
+  - le génitif
+  bonne: 0
+  explication: Ich helfe dir.
+  revoir: cours
+- question: 'Datif pluriel de *die Kinder* :'
+  choix:
+  - den Kindern
+  - die Kinder
+  - dem Kinder
+  - der Kindern
+  bonne: 0
+  explication: n ajouté.
+  revoir: cours
+- question: '« Ça te plaît ? » :'
+  choix:
+  - Gefällt es dir?
+  - Gefällt es dich?
+  - Gefällst du es?
+  - Gefällt dir es? (pronom en premier)
+  bonne: 0
+  explication: gefallen + datif.
+  revoir: cours

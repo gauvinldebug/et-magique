@@ -1,0 +1,40 @@
+exercices:
+- titre: Le destinataire
+  difficulte: 1
+  type: application
+  enonce: |
+    *Ich schenke (mein Vater) eine Uhr.*
+  indice: Masculin datif.
+  etapes:
+  - type: calcul
+    titre: La forme
+    texte: mein → meinem.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ich schenke meinem Vater eine Uhr.</mark>
+- titre: Pronoms
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : *Ce livre m'appartient. Le film lui plaît (à elle).*
+  indice: gehören, gefallen.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: mir, ihr au datif.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Das Buch gehört mir. Der Film gefällt ihr.</mark>
+- titre: Helfen
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Kannst du mich helfen?*
+  indice: Datif.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Accusatif avec helfen.
+  - type: conc
+    titre: Correction
+    texte: <mark>Kannst du mir helfen?</mark>

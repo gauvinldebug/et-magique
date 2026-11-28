@@ -1,0 +1,40 @@
+exercices:
+- titre: Former
+  difficulte: 1
+  type: application
+  enonce: |
+    Mettre au parfait : *Ich kaufe ein Buch.*
+  indice: Verbe faible.
+  etapes:
+  - type: calcul
+    titre: La forme
+    texte: habe … gekauft.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ich habe ein Buch gekauft.</mark>
+- titre: Raconter
+  difficulte: 2
+  type: methode
+  enonce: |
+    Mettre au parfait : *Wir fliegen nach Wien und besuchen das Museum.*
+  indice: sein, puis sans ge-.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: fliegen → sind geflogen. besuchen → haben besucht.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Wir sind nach Wien geflogen und haben das Museum besucht.</mark>
+- titre: Haben gefahren
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Ich habe nach Paris gefahren.*
+  indice: Déplacement.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Mauvais auxiliaire.
+  - type: conc
+    titre: Correction
+    texte: <mark>Ich bin nach Paris gefahren.</mark>

@@ -1,0 +1,40 @@
+exercices:
+- titre: Séparer
+  difficulte: 1
+  type: application
+  enonce: |
+    Conjuguer : *(ich) einkaufen am Samstag.*
+  indice: Particule à la fin.
+  etapes:
+  - type: calcul
+    titre: La phrase
+    texte: kaufe en 2e, ein à la fin.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ich kaufe am Samstag ein.</mark>
+- titre: Parfait
+  difficulte: 2
+  type: methode
+  enonce: |
+    Mettre au parfait : *Sie ruft ihre Mutter an.*
+  indice: an + ge + rufen.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: haben + angerufen à la fin.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Sie hat ihre Mutter angerufen.</mark>
+- titre: Subordonnée
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Ich bin müde, weil ich stehe früh auf.*
+  indice: weil.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Verbe séparé dans une subordonnée.
+  - type: conc
+    titre: Correction
+    texte: <mark>Ich bin müde, weil ich früh aufstehe.</mark>

@@ -14,47 +14,71 @@ pdf:
 suivant: aires-urbaines
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Entre 1950 et 1980, la vie quotidienne des Français change plus qu'en un siècle : voiture, télévision, électroménager, études longues, nouveaux droits des femmes. Puis la crise arrive. Que s'est-il passé ?
+Entre 1950 et 1980, la vie des Français change plus qu'en un siècle. On quitte la campagne pour la ville, on achète une voiture, un réfrigérateur, une télévision. Les femmes et les jeunes revendiquent de nouvelles libertés. Dans ce chapitre, tu vas comprendre ces transformations, ce qu'on appelle les **Trente Glorieuses**, et le rôle de **Mai 1968**.
 
-## L'idée : la fusée qui décolle puis ralentit
+## L'idée : un pays qui passe en accéléré
 
-Une fusée décolle à toute vitesse pendant trente ans : croissance, emplois, consommation. Puis le moteur s'essouffle, le carburant coûte cher (le pétrole), la montée ralentit. Ce sont les **Trente Glorieuses**, puis la **crise**.
+Imagine un film de la vie quotidienne passé en **accéléré** : en trente ans, les fermes se vident, les grands ensembles poussent autour des villes, les rues se remplissent de voitures et les salons de téléviseurs. La société entière change de rythme.
 
-## Les Trente Glorieuses (1945-1975)
+## Les Trente Glorieuses
 
 <div class="encadre">
 
-- Forte **croissance** économique, plein emploi.
-- **Baby-boom** : forte natalité après la guerre.
-- **Société de consommation** : voiture, télévision, réfrigérateur, supermarchés.
-- **Exode rural**, urbanisation, grands ensembles.
-- **Immigration** de travailleurs (Italie, Espagne, Portugal, Maghreb) pour les usines et les chantiers.
+**Définition.** Les **Trente Glorieuses** (expression de l'économiste Jean Fourastié, 1979) désignent la période de forte croissance économique, d'environ 1945 à 1975, avec plein emploi et hausse du niveau de vie.
 
 </div>
 
-## Les femmes et les jeunes
+- La production augmente d'environ 5 % par an.
+- Le chômage est très faible.
+- Le **baby-boom** : les naissances sont très nombreuses après la guerre (plus de 800 000 par an).
+- Le pays fait appel à des **travailleurs immigrés** (Italiens, Espagnols, Portugais, Algériens, Marocains) pour les usines et les chantiers.
 
-- Les femmes entrent massivement dans le travail salarié et les études.
-- **1965** : une femme mariée peut travailler et ouvrir un compte sans l'accord de son mari.
-- **1967** : loi Neuwirth, la **contraception** autorisée.
-- **1975** : **loi Veil**, dépénalisation de l'**IVG**.
-- **Mai 68** : révolte de la jeunesse et grève générale, contestation de l'autorité.
-- **1974** : majorité à **18 ans**.
+## La société de consommation
 
-## La crise
+Les salaires augmentent, et les ménages s'équipent : en 1954, environ 7 % des foyers ont un réfrigérateur ; en 1975, plus de 90 %. La **voiture** se démocratise (la 2 CV, la 4L), la **télévision** entre dans les foyers, les premiers **supermarchés** ouvrent (le premier hypermarché en 1963). Les **congés payés** passent à quatre semaines en 1969 : les départs en vacances se multiplient.
+
+## Une société qui change
 
 <div class="etape o">
 
-- **Chocs pétroliers** (1973, 1979) : le prix du pétrole flambe.
-- **Chômage** de masse, désindustrialisation (mines, sidérurgie, textile).
-- Nouvelles inquiétudes sociales.
+- **L'exode rural** : les agriculteurs, nombreux en 1950 (environ un actif sur trois), ne sont plus qu'environ un sur dix en 1980. Les campagnes se vident.
+- **L'urbanisation** : pour loger les nouveaux citadins et remplacer les bidonvilles, on construit des **grands ensembles** (tours et barres d'immeubles).
+- **La tertiarisation** : de plus en plus de Français travaillent dans les services (bureaux, commerce, santé).
 
 </div>
 
+## Mai 1968
+
+En **mai 1968**, des étudiants manifestent à Paris contre une société jugée autoritaire et conservatrice. La police réprime, des barricades sont dressées. Le mouvement s'étend aux ouvriers : environ **sept millions de grévistes**, la plus grande grève de l'histoire de France. Les **accords de Grenelle** augmentent le salaire minimum de 35 %. Politiquement, de Gaulle remporte les élections de juin 1968, mais la société, elle, a changé : plus de liberté dans les mœurs, l'école, la famille.
+
+## L'émancipation des femmes
+
+<div class="encadre">
+
+- **1965** : une femme mariée peut travailler et ouvrir un compte en banque sans l'autorisation de son mari.
+- **1967** : la **loi Neuwirth** autorise la pilule contraceptive.
+- **1974** : la majorité passe de 21 à **18 ans**.
+- **1975** : la **loi Veil** autorise l'interruption volontaire de grossesse (IVG), après un débat très violent à l'Assemblée. Simone Veil, ministre de la Santé, la défend.
+- **1975** : le divorce par consentement mutuel est autorisé.
+
+</div>
+
+## La fin des Trente Glorieuses
+
+En **1973**, puis en 1979, le prix du pétrole est multiplié brutalement : ce sont les **chocs pétroliers**. La croissance ralentit, des usines ferment (sidérurgie, textile, mines), le **chômage** augmente et devient durable.
+
+## Document : le discours de Simone Veil
+
+> « Je voudrais tout d'abord vous faire partager une conviction de femme. Je m'excuse de le faire devant cette Assemblée presque exclusivement composée d'hommes. »
+>
+> <cite>Simone Veil, discours à l'Assemblée nationale, 26 novembre 1974</cite>
+
+**Ce que montre ce document** : en 1974, l'Assemblée compte moins de 2 % de femmes. Simone Veil souligne ce décalage : des hommes vont voter une loi qui concerne d'abord les femmes. Son discours montre à la fois les progrès de l'époque et tout ce qui reste à faire pour l'égalité politique.
+
 ## Les pièges
 
-- Croissance pour la majorité, mais pas pour tous.
-- Loi Veil (1975) : IVG ; loi Neuwirth (1967) : contraception.
-- Mai 68 ne renverse pas le régime mais transforme la société.
+- Les Trente Glorieuses ne sont pas glorieuses pour tous : bidonvilles, conditions de travail dures, immigrés mal logés.
+- Mai 68 est à la fois une crise étudiante, sociale (grève générale) et politique.
+- L'expression « Trente Glorieuses » est inventée **après coup**, en 1979.

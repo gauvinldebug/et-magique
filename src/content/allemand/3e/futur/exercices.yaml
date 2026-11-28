@@ -1,0 +1,40 @@
+exercices:
+- titre: Prédire
+  difficulte: 1
+  type: application
+  enonce: |
+    Mettre au futur : *Wir gewinnen das Spiel.*
+  indice: werden + infinitif.
+  etapes:
+  - type: calcul
+    titre: La forme
+    texte: werden, gewinnen à la fin.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Wir werden das Spiel gewinnen.</mark>
+- titre: Résolutions
+  difficulte: 2
+  type: methode
+  enonce: |
+    Écrire deux bonnes résolutions.
+  indice: Futur.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: werde + complément + infinitif.
+  - type: conc
+    titre: Exemple
+    texte: <mark>Ich werde mehr Sport machen. Ich werde weniger am Handy sein.</mark>
+- titre: Devenir
+  difficulte: 2
+  type: piege
+  enonce: |
+    *Sie wird Ärztin* : un élève traduit « elle sera médecin demain ». Nuancer.
+  indice: Pas d'infinitif.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Ignorer le sens de devenir.
+  - type: conc
+    titre: Correction
+    texte: '<mark>« Elle va devenir médecin » : werden + nom = devenir.</mark>'

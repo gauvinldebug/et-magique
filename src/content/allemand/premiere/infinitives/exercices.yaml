@@ -1,0 +1,40 @@
+exercices:
+- titre: Le but
+  difficulte: 1
+  type: application
+  enonce: |
+    Relier avec *um … zu* : *Ich fahre nach Berlin. Ich will meine Oma besuchen.*
+  indice: Même sujet.
+  etapes:
+  - type: calcul
+    titre: La phrase
+    texte: um + complément + zu besuchen.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ich fahre nach Berlin, um meine Oma zu besuchen.</mark>
+- titre: Sujets différents
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : *Je parle lentement pour que tu me comprennes.*
+  indice: damit.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Sujet différent → damit + verbe à la fin.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ich spreche langsam, damit du mich verstehst.</mark>
+- titre: Après un modal
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Ich muss zu arbeiten.*
+  indice: Modal.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: zu après un modal.
+  - type: conc
+    titre: Correction
+    texte: <mark>Ich muss arbeiten.</mark>
