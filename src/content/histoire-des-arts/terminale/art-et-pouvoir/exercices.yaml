@@ -1,0 +1,25 @@
+exercices:
+- titre: Les attributs
+  difficulte: 1
+  type: application
+  enonce: Cite trois attributs du pouvoir royal dans un portrait de souverain.
+  indice: Objets du sacre.
+  etapes:
+  - type: calcul
+    titre: Réponse
+    texte: Couronne, sceptre, manteau d'hermine fleurdelisé, épée.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ils signalent le rang et la légitimité.</mark>
+- titre: Guernica
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi Picasso a-t-il choisi le noir, le blanc et le gris pour *Guernica* ?
+  indice: Pense aux journaux.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: L'absence de couleur évoque les photos de presse et le deuil ; elle refuse tout effet décoratif.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La toile prend la force d'un témoignage.</mark>

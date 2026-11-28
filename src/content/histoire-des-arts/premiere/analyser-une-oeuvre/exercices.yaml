@@ -1,0 +1,25 @@
+exercices:
+- titre: Le cartel
+  difficulte: 1
+  type: application
+  enonce: Que faut-il relever en premier devant une œuvre ?
+  indice: La petite étiquette.
+  etapes:
+  - type: calcul
+    titre: Réponse
+    texte: Auteur, titre, date, technique, dimensions, lieu de conservation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les informations du cartel.</mark>
+- titre: Lire une composition
+  difficulte: 2
+  type: methode
+  enonce: Un tableau de bataille est construit sur de fortes diagonales. Quel effet ?
+  indice: Lignes et mouvement.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Les diagonales créent du déséquilibre et du mouvement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elles traduisent l'agitation et la violence du combat.</mark>

@@ -1,0 +1,28 @@
+questions:
+- question: Le cartel indique notamment…
+  choix:
+  - la technique et les dimensions
+  - le prix de l'œuvre
+  - l'avis du critique
+  - la biographie complète
+  bonne: 0
+  explication: Identité de l'œuvre.
+  revoir: cours
+- question: '*La Liberté guidant le peuple* évoque…'
+  choix:
+  - la révolution de juillet 1830
+  - la prise de la Bastille
+  - la Commune de 1871
+  - la Libération de 1944
+  bonne: 0
+  explication: Les Trois Glorieuses.
+  revoir: cours
+- question: Une composition en diagonales suggère…
+  choix:
+  - le mouvement
+  - le calme
+  - l'immobilité
+  - la symétrie
+  bonne: 0
+  explication: Déséquilibre dynamique.
+  revoir: cours

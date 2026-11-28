@@ -107,8 +107,8 @@ export const MATIERES: Matiere[] = [
   { slug: 'musique', nom: 'Musique', couleur: '#3FA9F5', active: true, specialite: true, niveaux: ['6e', '5e', '4e', '3e', 'premiere', 'terminale'] },
   { slug: 'cinema', nom: 'Cinéma-audiovisuel', couleur: '#B39DFF', active: true, specialite: true, niveaux: ['premiere', 'terminale'] },
   { slug: 'theatre', nom: 'Théâtre', couleur: '#8E1B3A', active: true, specialite: true, niveaux: ['premiere', 'terminale'] },
-  { slug: 'danse', nom: 'Danse', couleur: '#3DDC97', active: false, specialite: true, niveaux: ['premiere', 'terminale'] },
-  { slug: 'histoire-des-arts', nom: 'Histoire des arts', couleur: '#4B1D6B', active: false, specialite: true, niveaux: ['premiere', 'terminale'] },
+  { slug: 'danse', nom: 'Danse', couleur: '#3DDC97', active: true, specialite: true, niveaux: ['premiere', 'terminale'] },
+  { slug: 'histoire-des-arts', nom: 'Histoire des arts', couleur: '#4B1D6B', active: true, specialite: true, niveaux: ['premiere', 'terminale'] },
   { slug: 'cirque', nom: 'Arts du cirque', couleur: '#C1E1FF', active: false, specialite: true, niveaux: ['premiere', 'terminale'] },
 ];
 

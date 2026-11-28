@@ -1,0 +1,25 @@
+exercices:
+- titre: Patrimoine immatériel
+  difficulte: 1
+  type: application
+  enonce: Donne un exemple de patrimoine immatériel.
+  indice: Ce qui ne se touche pas.
+  etapes:
+  - type: calcul
+    titre: Exemples
+    texte: Un savoir-faire artisanal, une fête traditionnelle, une musique, une danse.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le patrimoine immatériel est transmis par la pratique.</mark>
+- titre: Restaurer
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi la flèche de Viollet-le-Duc pose-t-elle une question de restauration ?
+  indice: Elle n'existait pas ainsi.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Il a inventé une flèche nouvelle au lieu de restituer l'état médiéval.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle oppose restauration fidèle et création de l'architecte.</mark>

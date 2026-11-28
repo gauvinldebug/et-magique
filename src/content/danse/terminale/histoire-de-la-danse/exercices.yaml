@@ -1,0 +1,25 @@
+exercices:
+- titre: Situer
+  difficulte: 1
+  type: application
+  enonce: Une danseuse en tutu blanc, sur pointes, incarne un esprit de la forêt. Période ?
+  indice: Illusion d'apesanteur.
+  etapes:
+  - type: calcul
+    titre: Indices
+    texte: Pointes, tutu blanc, surnaturel.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ballet romantique, XIXe siècle.</mark>
+- titre: Pourquoi le français ?
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi le vocabulaire du ballet est-il en français dans le monde entier ?
+  indice: Louis XIV.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: La danse classique a été codifiée à la cour de France, avec l'Académie royale de danse en 1661.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les codes sont nés en France et ont gardé leurs noms.</mark>

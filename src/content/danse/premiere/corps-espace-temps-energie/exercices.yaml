@@ -1,0 +1,25 @@
+exercices:
+- titre: Régler les boutons
+  difficulte: 1
+  type: application
+  enonce: Décris un saut rapide et explosif bras tendus vers le plafond.
+  indice: Les quatre fondamentaux.
+  etapes:
+  - type: calcul
+    titre: Description
+    texte: 'Corps : tout le corps, bras tendus. Espace : niveau haut, direction verticale. Temps : rapide, soudain. Énergie : forte, tonique.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les quatre réglages sont nommés.</mark>
+- titre: Un seul bouton
+  difficulte: 2
+  type: methode
+  enonce: 'Le même geste de bras est fait deux fois : une fois fluide, une fois saccadé. Quel bouton change ?'
+  indice: Ni l'espace ni le corps.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le trajet et la partie du corps sont identiques ; seule la qualité du flux change.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'énergie.</mark>

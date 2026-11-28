@@ -908,4 +908,24 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'formes-theatrales', titre: 'Les grandes formes du théâtre' },
     ],
   },
+  danse: {
+    premiere: [
+      { slug: 'corps-espace-temps-energie', titre: 'Le corps, l\'espace, le temps, l\'énergie' },
+      { slug: 'composer-une-danse', titre: 'Composer une danse' },
+    ],
+    terminale: [
+      { slug: 'histoire-de-la-danse', titre: 'Repères d\'histoire de la danse' },
+      { slug: 'analyser-une-oeuvre-choregraphique', titre: 'Analyser une œuvre chorégraphique' },
+    ],
+  },
+  'histoire-des-arts': {
+    premiere: [
+      { slug: 'analyser-une-oeuvre', titre: 'Analyser une œuvre d\'art' },
+      { slug: 'architecture-et-ville', titre: 'Lire une architecture' },
+    ],
+    terminale: [
+      { slug: 'art-et-pouvoir', titre: 'L\'art et le pouvoir' },
+      { slug: 'patrimoine-et-musee', titre: 'Le patrimoine et le musée' },
+    ],
+  },
 };

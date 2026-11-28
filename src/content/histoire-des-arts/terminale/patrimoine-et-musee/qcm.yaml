@@ -1,0 +1,28 @@
+questions:
+- question: Le Louvre ouvre au public en…
+  choix:
+  - '1793'
+  - '1682'
+  - '1830'
+  - '1900'
+  bonne: 0
+  explication: Pendant la Révolution.
+  revoir: cours
+- question: Rendre une œuvre à son pays d'origine, c'est…
+  choix:
+  - une restitution
+  - une restauration
+  - une exposition
+  - une acquisition
+  bonne: 0
+  explication: Retour.
+  revoir: cours
+- question: Le patrimoine immatériel est reconnu par l'UNESCO en…
+  choix:
+  - '2003'
+  - '1946'
+  - '1972'
+  - '2019'
+  bonne: 0
+  explication: Convention de 2003.
+  revoir: cours
