@@ -1,0 +1,46 @@
+questions:
+- question: La thèse est…
+  choix:
+  - l'opinion défendue
+  - un exemple
+  - une question
+  - la conclusion seulement
+  bonne: 0
+  explication: Le texte la soutient.
+  revoir: cours
+- question: Persuader, c'est s'adresser…
+  choix:
+  - à la raison
+  - aux émotions
+  - au juge seulement
+  - à personne
+  bonne: 1
+  explication: 'Convaincre : la raison.'
+  revoir: cours
+- question: J'accuse… ! a été écrit par…
+  choix:
+  - Zola
+  - Hugo
+  - Voltaire
+  - Camus
+  bonne: 0
+  explication: Affaire Dreyfus, 1898.
+  revoir: cours
+- question: Une lettre ouverte est…
+  choix:
+  - adressée à une personne mais publiée pour tous
+  - une lettre privée
+  - un poème
+  - un roman
+  bonne: 0
+  explication: Comme J'accuse.
+  revoir: cours
+- question: « En effet » introduit souvent…
+  choix:
+  - une opposition
+  - une explication
+  - une conclusion
+  - un exemple contraire
+  bonne: 1
+  explication: Il justifie ce qui précède.
+  revoir: cours

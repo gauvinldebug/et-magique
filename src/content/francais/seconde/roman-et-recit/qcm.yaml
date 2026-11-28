@@ -1,0 +1,46 @@
+questions:
+- question: Un narrateur qui connaît les pensées de tous les personnages adopte un point de vue…
+  choix:
+  - omniscient
+  - interne
+  - externe
+  - lyrique
+  bonne: 0
+  explication: Il sait tout.
+  revoir: cours
+- question: Une analepse est…
+  choix:
+  - un retour en arrière
+  - une anticipation
+  - une description
+  - une ellipse
+  bonne: 0
+  explication: 'Prolepse : anticipation.'
+  revoir: cours
+- question: Le naturalisme est associé à…
+  choix:
+  - Zola
+  - Ronsard
+  - Molière
+  - Voltaire
+  bonne: 0
+  explication: Les Rougon-Macquart.
+  revoir: cours
+- question: Candide est un roman…
+  choix:
+  - naturaliste
+  - philosophique
+  - fantastique
+  - épistolaire
+  bonne: 1
+  explication: Voltaire, XVIIIe.
+  revoir: cours
+- question: Le point de vue externe…
+  choix:
+  - ne donne pas accès aux pensées
+  - révèle tout
+  - est toujours au je
+  - n'existe pas
+  bonne: 0
+  explication: Comme une caméra fixe.
+  revoir: cours

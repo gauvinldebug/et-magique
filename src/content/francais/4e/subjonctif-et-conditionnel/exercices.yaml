@@ -1,0 +1,40 @@
+exercices:
+- titre: Le subjonctif
+  difficulte: 1
+  type: application
+  enonce: |
+    Compléter : « Il faut que tu (faire) tes devoirs et que tu (être) à l'heure. »
+  indice: Faire et être sont irréguliers.
+  etapes:
+  - type: calcul
+    titre: Faire
+    texte: que tu fasses.
+  - type: conc
+    titre: Être
+    texte: <mark>que tu sois.</mark>
+- titre: L'hypothèse
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : « Si j'aurais su, je serais venu. »
+  indice: Quel temps après si ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Conditionnel après si.
+  - type: conc
+    titre: Correction
+    texte: <mark>« Si j'avais su, je serais venu. »</mark>
+- titre: Les valeurs
+  difficulte: 2
+  type: methode
+  enonce: |
+    Donner la valeur du conditionnel : « Le suspect aurait fui à l'étranger. » « Voudrais-tu fermer la fenêtre ? »
+  indice: Information sûre ? Demande polie ?
+  etapes:
+  - type: calcul
+    titre: Première
+    texte: Information non confirmée.
+  - type: conc
+    titre: Seconde
+    texte: <mark>Politesse.</mark>

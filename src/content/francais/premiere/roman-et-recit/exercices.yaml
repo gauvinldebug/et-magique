@@ -1,0 +1,40 @@
+exercices:
+- titre: Identifier le point de vue
+  difficulte: 1
+  type: application
+  enonce: |
+    « Elle pensait qu'il ne reviendrait pas. Lui, à l'autre bout de la ville, hésitait déjà. » Quel point de vue ?
+  indice: Le narrateur entre dans la tête de deux personnages.
+  etapes:
+  - type: calcul
+    titre: L'indice
+    texte: Accès aux pensées de deux personnages, en deux lieux.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Point de vue omniscient.</mark>
+- titre: Repérer l'indirect libre
+  difficulte: 2
+  type: methode
+  enonce: |
+    « Emma regardait la pluie. Comme sa vie était vide ! Jamais rien n'arriverait. » Analyser la deuxième et la troisième phrase.
+  indice: Qui parle ? Y a-t-il des guillemets ?
+  etapes:
+  - type: calcul
+    titre: Les indices
+    texte: Exclamation et pensée d'Emma, mais à la 3e personne et sans guillemets.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Discours indirect libre : les pensées du personnage se mêlent à la voix du narrateur.</mark>'
+- titre: Narrateur et auteur
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Dans Manon Lescaut, Prévost raconte comment il est tombé amoureux. » Corriger.
+  indice: Qui dit « je » dans le roman ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion entre auteur et narrateur.
+  - type: conc
+    titre: Correction
+    texte: <mark>C'est le chevalier Des Grieux, personnage et narrateur, qui raconte sa passion pour Manon.</mark>

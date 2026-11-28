@@ -1,0 +1,46 @@
+questions:
+- question: « Il faut que nous ... »
+  choix:
+  - partons
+  - partions
+  - partirons
+  - partirions
+  bonne: 1
+  explication: 'Subjonctif : -ions.'
+  revoir: cours
+- question: 'Le subjonctif de « avoir » à la 1re personne :'
+  choix:
+  - que j'aie
+  - que j'ai
+  - que j'aurai
+  - que j'avais
+  bonne: 0
+  explication: Avec un e.
+  revoir: cours
+- question: '« Si tu venais, je ... content » :'
+  choix:
+  - serai
+  - serais
+  - suis
+  - sois
+  bonne: 1
+  explication: Conditionnel.
+  revoir: cours
+- question: « Pourriez-vous ... » exprime…
+  choix:
+  - la politesse
+  - le futur
+  - un ordre
+  - le passé
+  bonne: 0
+  explication: Conditionnel de politesse.
+  revoir: cours
+- question: Après « bien que », on emploie…
+  choix:
+  - l'indicatif
+  - le subjonctif
+  - le conditionnel
+  - l'infinitif
+  bonne: 1
+  explication: Bien qu'il soit tard.
+  revoir: cours

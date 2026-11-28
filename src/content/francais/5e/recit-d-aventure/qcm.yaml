@@ -1,0 +1,46 @@
+questions:
+- question: « Le lendemain matin… » marque souvent…
+  choix:
+  - une ellipse
+  - une pause
+  - une scène
+  - un dialogue
+  bonne: 0
+  explication: On saute la nuit.
+  revoir: cours
+- question: Qui a écrit Vingt mille lieues sous les mers ?
+  choix:
+  - Stevenson
+  - Jules Verne
+  - Defoe
+  - Perrault
+  bonne: 1
+  explication: Avec le capitaine Nemo.
+  revoir: cours
+- question: Une description qui arrête l'action est…
+  choix:
+  - une ellipse
+  - un sommaire
+  - une pause
+  - une scène
+  bonne: 2
+  explication: Le temps de l'histoire s'arrête.
+  revoir: cours
+- question: Le suspense consiste à…
+  choix:
+  - retarder ce que le lecteur veut savoir
+  - tout dire dès le début
+  - résumer l'histoire
+  - supprimer le héros
+  bonne: 0
+  explication: Il donne envie de lire la suite.
+  revoir: cours
+- question: Dans un récit à la 1re personne, le narrateur est…
+  choix:
+  - l'auteur toujours
+  - un personnage
+  - absent
+  - le lecteur
+  bonne: 1
+  explication: Il dit « je ».
+  revoir: cours

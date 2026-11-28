@@ -1,0 +1,46 @@
+questions:
+- question: Un malentendu au théâtre s'appelle…
+  choix:
+  - un quiproquo
+  - une didascalie
+  - un monologue
+  - une tirade
+  bonne: 0
+  explication: Un personnage en prend un autre pour un autre.
+  revoir: cours
+- question: Qui a écrit L'Avare ?
+  choix:
+  - Molière
+  - Chrétien de Troyes
+  - Perrault
+  - Hugo
+  bonne: 0
+  explication: Avec Harpagon.
+  revoir: cours
+- question: Une didascalie est…
+  choix:
+  - une réplique
+  - une indication de l'auteur
+  - un personnage
+  - un acte
+  bonne: 1
+  explication: Elle n'est pas dite sur scène.
+  revoir: cours
+- question: Répéter la même réplique pour faire rire, c'est le comique…
+  choix:
+  - de gestes
+  - de répétition
+  - de mots
+  - de caractère
+  bonne: 1
+  explication: « Que diable allait-il faire dans cette galère ? »
+  revoir: cours
+- question: Une nouvelle scène commence quand…
+  choix:
+  - un personnage entre ou sort
+  - le rideau tombe
+  - un acteur parle
+  - il y a une didascalie
+  bonne: 0
+  explication: Le découpage suit les entrées et sorties.
+  revoir: cours

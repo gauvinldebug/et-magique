@@ -1,0 +1,46 @@
+questions:
+- question: L'auteur de Lancelot au XIIe siècle est…
+  choix:
+  - Chrétien de Troyes
+  - Molière
+  - Homère
+  - Perrault
+  bonne: 0
+  explication: Il écrit en vers.
+  revoir: cours
+- question: Le roi des chevaliers de la Table ronde est…
+  choix:
+  - Charlemagne
+  - Arthur
+  - Louis XIV
+  - Merlin
+  bonne: 1
+  explication: Merlin est l'enchanteur.
+  revoir: cours
+- question: L'amour courtois consiste à…
+  choix:
+  - servir sa dame avec respect
+  - se battre pour l'or
+  - fuir les combats
+  - épouser une fée
+  bonne: 0
+  explication: Une valeur du chevalier.
+  revoir: cours
+- question: Le Roman de Renart met en scène…
+  choix:
+  - un chevalier
+  - un renard rusé
+  - un roi
+  - un dragon
+  bonne: 1
+  explication: Il se moque des puissants.
+  revoir: cours
+- question: Qui cherche le Graal ?
+  choix:
+  - Yvain
+  - Perceval
+  - Renart
+  - Ulysse
+  bonne: 1
+  explication: Dans Le Conte du Graal.
+  revoir: cours

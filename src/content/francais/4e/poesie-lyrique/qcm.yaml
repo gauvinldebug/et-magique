@@ -1,0 +1,46 @@
+questions:
+- question: Le mot lyrisme vient de…
+  choix:
+  - la lyre
+  - la lire (monnaie)
+  - le lyrique opéra
+  - le lit
+  bonne: 0
+  explication: Instrument des poètes grecs.
+  revoir: cours
+- question: Un sonnet compte…
+  choix:
+  - 12 vers
+  - 14 vers
+  - 10 vers
+  - 8 vers
+  bonne: 1
+  explication: 4 + 4 + 3 + 3.
+  revoir: cours
+- question: « La terre est bleue comme une orange » (Éluard) est…
+  choix:
+  - une comparaison
+  - une métaphore
+  - une anaphore
+  - une rime
+  bonne: 0
+  explication: 'Outil : comme.'
+  revoir: cours
+- question: Le Pont Mirabeau est d'…
+  choix:
+  - Ronsard
+  - Apollinaire
+  - Hugo
+  - Molière
+  bonne: 1
+  explication: « Sous le pont Mirabeau coule la Seine ».
+  revoir: cours
+- question: Un quatrain est…
+  choix:
+  - une strophe de 4 vers
+  - un vers de 4 syllabes
+  - un poème de 4 strophes
+  - une rime
+  bonne: 0
+  explication: Le tercet a 3 vers.
+  revoir: cours

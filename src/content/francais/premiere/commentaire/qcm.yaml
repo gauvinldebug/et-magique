@@ -1,0 +1,46 @@
+questions:
+- question: Une problématique de commentaire porte sur…
+  choix:
+  - le comment et le pourquoi du texte
+  - la biographie de l'auteur
+  - le résumé du texte
+  - l'avis personnel de l'élève
+  bonne: 0
+  explication: Ce que le texte fait et comment.
+  revoir: cours
+- question: Un paragraphe d'analyse contient…
+  choix:
+  - une idée, une citation, un procédé, un effet
+  - seulement des citations
+  - seulement l'avis de l'élève
+  - un résumé du texte
+  bonne: 0
+  explication: Les quatre ensemble.
+  revoir: cours
+- question: Le plan d'un commentaire suit…
+  choix:
+  - l'ordre des lignes
+  - des idées organisées en axes
+  - l'ordre alphabétique des procédés
+  - la biographie de l'auteur
+  bonne: 1
+  explication: Plan par idées.
+  revoir: cours
+- question: La conclusion doit…
+  choix:
+  - répondre à la problématique puis ouvrir
+  - recopier l'introduction
+  - ajouter une nouvelle partie
+  - donner sa note au texte
+  bonne: 0
+  explication: Réponse et ouverture.
+  revoir: cours
+- question: La paraphrase consiste à…
+  choix:
+  - redire le texte avec d'autres mots
+  - analyser un procédé
+  - citer entre guillemets
+  - poser une problématique
+  bonne: 0
+  explication: Elle ne rapporte rien.
+  revoir: cours

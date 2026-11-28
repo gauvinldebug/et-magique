@@ -1,0 +1,40 @@
+exercices:
+- titre: Identifier un registre
+  difficulte: 1
+  type: application
+  enonce: |
+    « Seul contre mille, il brandit son épée, et la terre trembla sous ses coups. » Quel registre ?
+  indice: Quelle émotion ? Quels procédés ?
+  etapes:
+  - type: calcul
+    titre: Procédés
+    texte: Héros isolé face à une foule, hyperbole (« la terre trembla »).
+  - type: conc
+    titre: Registre
+    texte: '<mark>Épique : le texte veut susciter l''admiration.</mark>'
+- titre: Le champ lexical
+  difficulte: 2
+  type: methode
+  enonce: |
+    Relever le champ lexical dominant : « Les ombres s'allongeaient, la nuit avalait les toits, un froid noir montait des pavés. »
+  indice: Quel thème ?
+  etapes:
+  - type: calcul
+    titre: Relevé
+    texte: ombres, nuit, noir.
+  - type: conc
+    titre: Interprétation
+    texte: <mark>Le champ lexical de l'obscurité, renforcé par des personnifications (la nuit « avalait »), crée une atmosphère menaçante.</mark>
+- titre: Comédie donc comique ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Puisque c'est une comédie, toutes les scènes sont comiques. » Nuancer.
+  indice: Registre et genre sont-ils liés ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre genre et registre.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Une comédie peut contenir des scènes pathétiques ou satiriques : on identifie le registre de chaque passage.</mark>'

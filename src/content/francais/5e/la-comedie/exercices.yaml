@@ -1,0 +1,40 @@
+exercices:
+- titre: Quel comique ?
+  difficulte: 1
+  type: application
+  enonce: |
+    Scapin enferme son maître dans un sac et lui donne des coups de bâton. Quels comiques ?
+  indice: Qu'est-ce qu'on voit ? Qu'est-ce qui est absurde ?
+  etapes:
+  - type: calcul
+    titre: Gestes
+    texte: 'Les coups de bâton : comique de gestes.'
+  - type: conc
+    titre: Situation
+    texte: '<mark>Le maître caché dans un sac, battu par son propre valet : comique de situation.</mark>'
+- titre: Le vocabulaire
+  difficulte: 2
+  type: methode
+  enonce: |
+    Harpagon, seul en scène, se lamente longuement après le vol de sa cassette. Comment appelle-t-on cette réplique ? Quel comique domine ?
+  indice: Seul en scène.
+  etapes:
+  - type: calcul
+    titre: La réplique
+    texte: C'est un monologue.
+  - type: conc
+    titre: Le comique
+    texte: '<mark>Le comique de caractère : son avarice est grossie jusqu''à l''absurde (il se croit volé par tout le monde).</mark>'
+- titre: La didascalie
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève lit à voix haute « (Il se cache sous la table.) » en jouant la scène. Que corriger ?
+  indice: À qui s'adresse ce texte entre parenthèses ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: C'est une didascalie.
+  - type: conc
+    titre: Correction
+    texte: '<mark>On ne la dit pas : on la joue en se cachant sous la table.</mark>'

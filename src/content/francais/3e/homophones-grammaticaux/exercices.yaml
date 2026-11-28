@@ -1,0 +1,40 @@
+exercices:
+- titre: Compléter
+  difficulte: 1
+  type: application
+  enonce: |
+    Compléter avec a ou à, et ou est : « Il … froid … il … rentré … la maison. »
+  indice: Remplace par avait, était.
+  etapes:
+  - type: calcul
+    titre: Tests
+    texte: 'Il avait froid : a. et (pas « était »). Il était rentré : est. rentré à : pas « avait ».'
+  - type: conc
+    titre: Réponse
+    texte: <mark>« Il a froid et il est rentré à la maison. »</mark>
+- titre: Leur ou leurs
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : « Les élèves ont oublié leur cahiers, je leurs ai prêté les miens. »
+  indice: Devant un nom pluriel ou devant un verbe ?
+  etapes:
+  - type: piege
+    titre: Les deux erreurs
+    texte: « cahiers » est pluriel ; « ai prêté » est un verbe.
+  - type: conc
+    titre: Correction
+    texte: <mark>« leurs cahiers » et « je leur ai prêté ».</mark>
+- titre: Le texte piégé
+  difficulte: 3
+  type: methode
+  enonce: |
+    Corriger : « Ces parents son venu le chercher, il c'est dépêché et a oublié s'est clés. »
+  indice: Teste chaque mot.
+  etapes:
+  - type: calcul
+    titre: Premiers tests
+    texte: Ses parents (les siens), sont venus (étaient venus), il s'est dépêché.
+  - type: conc
+    titre: Fin
+    texte: <mark>« Ses parents sont venus le chercher, il s'est dépêché et a oublié ses clés » (les siennes).</mark>

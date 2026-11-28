@@ -32,7 +32,7 @@ export async function imageScore(d: Donnees): Promise<Blob> {
   };
 
   // Le fond et les formes de l'affiche
-  ctx.fillStyle = FONDS[d.matiere] ?? FONDS.maths;
+  ctx.fillStyle = FONDS[d.matiere] ?? ENCRE;
   ctx.fillRect(0, 0, W, H);
   ctx.fillStyle = JAUNE;
   ctx.beginPath(); ctx.arc(990, 1140, 300, 0, Math.PI * 2); ctx.fill();

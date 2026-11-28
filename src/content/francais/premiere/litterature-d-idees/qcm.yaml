@@ -1,0 +1,46 @@
+questions:
+- question: Gargantua est de…
+  choix:
+  - Rabelais
+  - Montaigne
+  - Voltaire
+  - Diderot
+  bonne: 0
+  explication: 1534, l'humanisme.
+  revoir: cours
+- question: Un apologue est…
+  choix:
+  - un récit qui porte une leçon
+  - un poème d'amour
+  - une pièce comique
+  - un article de presse
+  bonne: 0
+  explication: Fable, conte philosophique.
+  revoir: cours
+- question: Les Lettres persanes sont de…
+  choix:
+  - Rousseau
+  - Montesquieu
+  - La Bruyère
+  - Gouges
+  bonne: 1
+  explication: '1721.'
+  revoir: cours
+- question: Olympe de Gouges écrit en 1791…
+  choix:
+  - la Déclaration des droits de la femme et de la citoyenne
+  - l'Encyclopédie
+  - Candide
+  - les Essais
+  bonne: 0
+  explication: Elle réclame l'égalité.
+  revoir: cours
+- question: L'ironie consiste à…
+  choix:
+  - dire le contraire de ce qu'on pense pour le faire comprendre
+  - exagérer une émotion
+  - répéter un mot
+  - comparer deux choses
+  bonne: 0
+  explication: Lire au second degré.
+  revoir: cours

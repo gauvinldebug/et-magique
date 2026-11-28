@@ -1,0 +1,46 @@
+questions:
+- question: Au passif, le COD de l'actif devient…
+  choix:
+  - le sujet
+  - le complément d'agent
+  - l'attribut
+  - le verbe
+  bonne: 0
+  explication: La caméra se tourne vers lui.
+  revoir: cours
+- question: Le complément d'agent est introduit par…
+  choix:
+  - par ou de
+  - que
+  - à
+  - qui
+  bonne: 0
+  explication: « par le chat ».
+  revoir: cours
+- question: '« Le facteur apportera le colis » au passif :'
+  choix:
+  - le colis est apporté
+  - le colis sera apporté par le facteur
+  - le colis a été apporté
+  - le colis apportera
+  bonne: 1
+  explication: 'Futur : sera.'
+  revoir: cours
+- question: Lequel est au passif ?
+  choix:
+  - Il est venu
+  - Le gâteau est préparé par Léo
+  - Elle est contente
+  - Nous sommes partis
+  bonne: 1
+  explication: On peut le retourner à l'actif.
+  revoir: cours
+- question: '« Des erreurs ont été faites » : la voix passive permet ici de…'
+  choix:
+  - taire qui a fait les erreurs
+  - montrer l'auteur
+  - parler au futur
+  - exprimer un ordre
+  bonne: 0
+  explication: Pas de complément d'agent.
+  revoir: cours

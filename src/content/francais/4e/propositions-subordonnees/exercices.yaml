@@ -1,0 +1,40 @@
+exercices:
+- titre: Compter
+  difficulte: 1
+  type: application
+  enonce: |
+    Combien de propositions dans : « Quand il arriva, le chien qui dormait se leva » ?
+  indice: Compte les verbes conjugués.
+  etapes:
+  - type: calcul
+    titre: Verbes
+    texte: 'arriva, dormait, se leva : 3 verbes.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>3 propositions : principale « le chien se leva », circonstancielle « quand il arriva », relative « qui dormait ».</mark>'
+- titre: Relative ou complétive ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Je sais que la lettre que tu attends est arrivée. » Donner la nature de chaque subordonnée.
+  indice: Chaque « que » reprend-il un nom ?
+  etapes:
+  - type: piege
+    titre: Le piège
+    texte: Deux « que » qui ne jouent pas le même rôle.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>« que tu attends » : relative (antécédent lettre). « que la lettre… est arrivée » : complétive, COD de « sais ».</mark>'
+- titre: La circonstancielle
+  difficulte: 2
+  type: methode
+  enonce: |
+    Donner la circonstance exprimée : « Il a couru parce qu'il était en retard. » « Il a couru pour arriver à l'heure. »
+  indice: Cause ou but ?
+  etapes:
+  - type: calcul
+    titre: Première
+    texte: '« parce qu''il était en retard » : cause.'
+  - type: conc
+    titre: Seconde
+    texte: '<mark>« pour arriver à l''heure » n''est pas une proposition (pas de verbe conjugué) : c''est un groupe infinitif complément de but.</mark>'

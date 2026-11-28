@@ -1,0 +1,53 @@
+exercices:
+- titre: Trouver le sujet
+  difficulte: 1
+  type: application
+  enonce: |
+    Souligner le sujet : « Chaque matin, le boulanger ouvre sa boutique. »
+  indice: Qui est-ce qui ouvre ?
+  etapes:
+  - type: calcul
+    titre: Question
+    texte: Qui est-ce qui ouvre ? le boulanger.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le sujet est « le boulanger ».</mark>
+- titre: Le sujet inversé
+  difficulte: 2
+  type: methode
+  enonce: |
+    Accorder le verbe : « Sur la colline se dress... deux vieux moulins. »
+  indice: Le sujet est après le verbe.
+  etapes:
+  - type: calcul
+    titre: Question
+    texte: Qu'est-ce qui se dresse ? deux vieux moulins, au pluriel.
+  - type: conc
+    titre: Accord
+    texte: <mark>« se dressent ».</mark>
+- titre: Le mot trompeur
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève écrit : « Le bruit des voitures empêchent de dormir. » Corriger.
+  indice: Qu'est-ce qui empêche de dormir ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Il accorde avec « voitures », le mot le plus proche.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Le sujet est « le bruit », singulier : « Le bruit des voitures empêche de dormir. »</mark>'
+- titre: Deux sujets
+  difficulte: 2
+  type: application
+  enonce: |
+    Accorder : « Mon cousin et sa sœur arriv... demain. » « Toi et moi part... ensemble. »
+  indice: Deux sujets valent un pluriel. Toi et moi = nous.
+  etapes:
+  - type: calcul
+    titre: Première phrase
+    texte: 'Deux sujets : arrivent.'
+  - type: conc
+    titre: Seconde phrase
+    texte: '<mark>« Toi et moi » équivaut à « nous » : partons.</mark>'

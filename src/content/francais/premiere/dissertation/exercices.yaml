@@ -1,0 +1,40 @@
+exercices:
+- titre: Repérer le mot qui compte
+  difficulte: 1
+  type: application
+  enonce: |
+    Sujet : « Le roman ne sert-il qu'à divertir ? » Quel mot oriente la réflexion ?
+  indice: Cherche la restriction.
+  etapes:
+  - type: calcul
+    titre: Le mot clé
+    texte: '« ne… que » : le sujet demande si le divertissement est la seule fonction.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La restriction invite à un plan dialectique : oui il divertit, mais il fait aussi réfléchir, dénonce, émeut.</mark>'
+- titre: Construire un exemple
+  difficulte: 2
+  type: methode
+  enonce: |
+    Argument : la comédie dénonce les travers. Œuvre : Le Malade imaginaire. Rédiger l'exemple.
+  indice: Quelle cible Molière vise-t-il ?
+  etapes:
+  - type: calcul
+    titre: Le choix
+    texte: Les médecins pédants et la peur maladive d'Argan.
+  - type: conc
+    titre: Exemple
+    texte: '<mark>Dans Le Malade imaginaire, les médecins parlent un latin pompeux et prescrivent saignées et lavements sans soigner : en faisant rire de leur jargon, Molière dénonce une médecine qui exploite la crédulité.</mark>'
+- titre: Le résumé déguisé
+  difficulte: 2
+  type: piege
+  enonce: |
+    Une partie de dissertation raconte l'intrigue de l'œuvre de l'acte I à l'acte V. Pourquoi est-ce un problème ?
+  indice: Que demande une partie de dissertation ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Le résumé ne défend aucune idée.
+  - type: conc
+    titre: Correction
+    texte: <mark>Chaque partie doit avancer un argument qui répond au sujet ; l'œuvre fournit des exemples choisis, pas un récit complet.</mark>

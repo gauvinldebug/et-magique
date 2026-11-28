@@ -1,0 +1,53 @@
+exercices:
+- titre: Conjuguer
+  difficulte: 1
+  type: application
+  enonce: |
+    Conjuguer « jouer » et « finir » à la 3e personne du pluriel au présent, à l'imparfait et au futur.
+  indice: Ils…
+  etapes:
+  - type: calcul
+    titre: Jouer
+    texte: Ils jouent, ils jouaient, ils joueront.
+  - type: conc
+    titre: Finir
+    texte: <mark>Ils finissent, ils finissaient, ils finiront.</mark>
+- titre: Film ou photo ?
+  difficulte: 2
+  type: methode
+  enonce: |
+    Mettre au temps du passé qui convient : « Il (pleuvoir) depuis le matin quand soudain le soleil (apparaître). »
+  indice: Qu'est-ce qui dure ? Qu'est-ce qui arrive d'un coup ?
+  etapes:
+  - type: calcul
+    titre: Ce qui dure
+    texte: 'La pluie dure : imparfait, « il pleuvait ».'
+  - type: conc
+    titre: L'instant
+    texte: '<mark>Le soleil apparaît d''un coup : passé composé, « le soleil est apparu ».</mark>'
+- titre: Futur ou conditionnel ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève écrit : « Demain, je partirais à huit heures. » Corriger.
+  indice: Remplace par nous.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: « Nous partirions » est un conditionnel, alors qu'il s'agit d'une action certaine à venir.
+  - type: conc
+    titre: Correction
+    texte: '<mark>« Demain, je partirai à huit heures » (nous partirons : futur).</mark>'
+- titre: Les groupes
+  difficulte: 1
+  type: application
+  enonce: |
+    Donner le groupe de : grandir, aller, manger, prendre, choisir.
+  indice: '2e groupe : -issons avec nous.'
+  etapes:
+  - type: calcul
+    titre: 1er et 2e
+    texte: 'manger : 1er groupe. grandir, choisir : 2e groupe (nous grandissons, nous choisissons).'
+  - type: conc
+    titre: 3e
+    texte: '<mark>aller et prendre : 3e groupe.</mark>'

@@ -1,0 +1,40 @@
+exercices:
+- titre: Conjuguer
+  difficulte: 1
+  type: application
+  enonce: |
+    Conjuguer au passé simple, 3e personne du singulier et du pluriel : marcher, partir, être.
+  indice: -a pour le 1er groupe, -it ou -ut pour les autres.
+  etapes:
+  - type: calcul
+    titre: Marcher et partir
+    texte: il marcha, ils marchèrent ; il partit, ils partirent.
+  - type: conc
+    titre: Être
+    texte: <mark>il fut, ils furent.</mark>
+- titre: Choisir le temps
+  difficulte: 2
+  type: methode
+  enonce: |
+    Mettre au temps qui convient : « La neige (tomber) depuis des heures. Tout à coup, un loup (surgir) et (traverser) la clairière. »
+  indice: Décor ou action ?
+  etapes:
+  - type: calcul
+    titre: Le décor
+    texte: 'La neige tombait : action qui dure, imparfait.'
+  - type: conc
+    titre: Les actions
+    texte: '<mark>un loup surgit et traversa : actions brèves qui se suivent, passé simple.</mark>'
+- titre: Je chantai ou je chantais ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Hier, pendant que je dormai, l'orage éclata. » Corriger l'erreur.
+  indice: Action en cours ou action brève ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: « Dormir » est une action en cours, donc à l'imparfait.
+  - type: conc
+    titre: Correction
+    texte: '<mark>« pendant que je dormais ». Avec « il » : il dormait.</mark>'

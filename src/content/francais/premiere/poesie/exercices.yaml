@@ -1,0 +1,40 @@
+exercices:
+- titre: Procédé et effet
+  difficulte: 1
+  type: application
+  enonce: |
+    « Les sanglots longs / Des violons / De l'automne » (Verlaine). Repérer un procédé sonore et son effet.
+  indice: Écoute les voyelles nasales.
+  etapes:
+  - type: calcul
+    titre: Le procédé
+    texte: 'Assonance en [ɔ̃] et [ɑ̃] : sanglots, longs, violons.'
+  - type: conc
+    titre: L'effet
+    texte: <mark>Les sons longs et sourds imitent la plainte du violon et installent la mélancolie.</mark>
+- titre: Situer un poème
+  difficulte: 2
+  type: methode
+  enonce: |
+    Un poème en prose décrit une huître avec précision et humour, sans parler des sentiments du poète. À quel courant le rattacher ?
+  indice: Qui a fait des objets son sujet principal ?
+  etapes:
+  - type: calcul
+    titre: Les indices
+    texte: Prose, objet banal, description minutieuse, refus de l'épanchement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>À la poésie des objets de Ponge (Le Parti pris des choses, 1942).</mark>
+- titre: Le résumé qui n'explique rien
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève écrit : « Dans ce poème, Baudelaire parle de son ennui. » Pourquoi la phrase ne suffit-elle pas au bac ?
+  indice: Que demande une explication ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Elle donne le thème mais pas la manière.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Il faut montrer comment le texte rend cet ennui sensible : images d''enfermement, rythme lourd, ciel « bas et lourd » qui pèse « comme un couvercle ».</mark>'

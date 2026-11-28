@@ -1,0 +1,40 @@
+exercices:
+- titre: Repérer le carpe diem
+  difficulte: 1
+  type: application
+  enonce: |
+    « Cueillez dès aujourd'hui les roses de la vie » (Ronsard). Expliquer le sens.
+  indice: Que représentent les roses ?
+  etapes:
+  - type: calcul
+    titre: L'image
+    texte: Les roses symbolisent la beauté et la jeunesse, qui fanent vite.
+  - type: conc
+    titre: Le sens
+    texte: '<mark>Il faut profiter de sa jeunesse maintenant, avant qu''elle passe : c''est le carpe diem.</mark>'
+- titre: Scander un alexandrin
+  difficulte: 2
+  type: methode
+  enonce: |
+    Compter les syllabes : « Heureux qui, comme Ulysse, a fait un beau voyage ».
+  indice: Attention aux e muets devant voyelle.
+  etapes:
+  - type: calcul
+    titre: Découpage
+    texte: Heu/reux/ qui/ com/m(e) U/lys/s(e) a/ fait/ un/ beau/ vo/ya(ge).
+  - type: conc
+    titre: Total
+    texte: '<mark>12 syllabes, césure après « Ulysse » (6/6) : les e de « comme » et « Ulysse » s''élident devant une voyelle.</mark>'
+- titre: Baroque ou classique ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un poème évoque l'eau qui s'écoule, les reflets trompeurs, la vie comme un songe. Un élève le classe dans le classicisme. Corriger.
+  indice: Ordre ou instabilité ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Ces thèmes sont ceux du mouvement et de l'illusion.
+  - type: conc
+    titre: Correction
+    texte: '<mark>C''est l''esthétique baroque : instabilité, illusion, fuite du temps.</mark>'

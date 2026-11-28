@@ -1,0 +1,53 @@
+exercices:
+- titre: Donner la classe
+  difficulte: 1
+  type: application
+  enonce: |
+    Donner la classe de chaque mot : « Mon frère mange rapidement une pomme verte. »
+  indice: Commence par le verbe.
+  etapes:
+  - type: calcul
+    titre: Les premiers mots
+    texte: 'Mon : déterminant. frère : nom. mange : verbe. rapidement : adverbe.'
+  - type: conc
+    titre: La fin
+    texte: '<mark>une : déterminant. pomme : nom. verte : adjectif.</mark>'
+- titre: Le ou le ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    Dans « Le chien aboie. Je le promène », quelle est la classe de chaque « le » ?
+  indice: Que suit chaque « le » ?
+  etapes:
+  - type: piege
+    titre: Le point clé
+    texte: Le même mot n'a pas la même classe.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le premier, devant le nom chien, est un déterminant. Le second, devant le verbe promène, est un pronom qui remplace « le chien ».</mark>
+- titre: Variable ou non ?
+  difficulte: 1
+  type: application
+  enonce: |
+    Classer en mots variables et invariables : souvent, maison, sous, belle, car, ils.
+  indice: Le mot peut-il changer de forme ?
+  etapes:
+  - type: calcul
+    titre: Variables
+    texte: maison (maisons), belle (beau), ils (il).
+  - type: conc
+    titre: Invariables
+    texte: <mark>souvent (adverbe), sous (préposition), car (conjonction).</mark>
+- titre: Changer de classe
+  difficulte: 3
+  type: methode
+  enonce: |
+    Écrire deux phrases où le mot « marche » est d'abord un nom, puis un verbe.
+  indice: Un nom peut avoir un déterminant devant lui.
+  etapes:
+  - type: calcul
+    titre: Nom
+    texte: « La marche nous a fatigués. »
+  - type: conc
+    titre: Verbe
+    texte: '<mark>« Il marche jusqu''à l''école. » On peut le conjuguer : je marche, nous marchons.</mark>'

@@ -1,0 +1,40 @@
+exercices:
+- titre: Repérer les modalisateurs
+  difficulte: 1
+  type: application
+  enonce: |
+    Relever les modalisateurs : « Il me sembla que la statue avait bougé ; peut-être était-ce un effet de la lune. »
+  indice: Les mots qui marquent le doute.
+  etapes:
+  - type: calcul
+    titre: Relevé
+    texte: « Il me sembla », « peut-être ».
+  - type: conc
+    titre: Effet
+    texte: <mark>Ils font hésiter entre une vraie statue qui bouge et une illusion due à la lumière.</mark>
+- titre: Quel genre ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    Une fée transforme une citrouille en carrosse et personne ne s'en étonne. Un élève parle de fantastique. Corriger.
+  indice: Les personnages hésitent-ils ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Aucun doute, aucune peur.
+  - type: conc
+    titre: Correction
+    texte: '<mark>C''est du merveilleux : le surnaturel est accepté comme normal.</mark>'
+- titre: Écrire
+  difficulte: 3
+  type: methode
+  enonce: |
+    Écrire un court paragraphe fantastique (5 lignes) à la première personne, avec deux modalisateurs.
+  indice: Cadre réaliste, événement étrange, doute.
+  etapes:
+  - type: calcul
+    titre: Exemple
+    texte: '« Je rentrais par la rue des Tanneurs, comme chaque soir. Il me sembla que mon ombre avait un temps de retard sur moi. Je m''arrêtai : elle aussi, mais une seconde après. Peut-être étais-je simplement épuisé. »'
+  - type: conc
+    titre: Ce qui marche
+    texte: <mark>Lieu ordinaire et précis, phénomène étrange, deux modalisateurs (« il me sembla », « peut-être ») et aucune explication finale.</mark>

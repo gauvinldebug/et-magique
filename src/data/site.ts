@@ -23,6 +23,9 @@ export type Matiere = {
   sousTitres?: Record<string, string>; // sous-titre d'un niveau propre à la matière
   bac?: boolean; // annales et planning bac disponibles
   specialite?: boolean; // spécialité de 1re et terminale (pour la personnalisation)
+  accroche?: string; // grand titre de l'accueil de la matière : « Le français, expliqué simplement. »
+  chapeau?: string; // phrase sous le titre de l'accueil
+  exemples?: string; // exemples de recherche : « figures de style, conte… »
 };
 
 export const MATIERES: Matiere[] = [
@@ -46,8 +49,15 @@ export const MATIERES: Matiere[] = [
     slug: 'technologie', nom: 'Technologie', nomLong: 'technologie', couleur: 'var(--rose)', active: true,
     niveaux: ['5e', '4e', '3e'],
   },
+  {
+    slug: 'francais', nom: 'Français', nomLong: 'français', couleur: 'var(--francais)', active: true,
+    niveaux: ['6e', '5e', '4e', '3e', 'seconde', 'premiere'],
+    sousTitres: { '3e': 'brevet', premiere: 'bac de français' },
+    accroche: 'Le français, expliqué simplement.',
+    chapeau: 'Grammaire, lecture et méthodes du brevet et du bac, avec des exercices corrigés pour chaque chapitre.',
+    exemples: 'figures de style, subjonctif, commentaire…',
+  },
   // Matières à venir : affichées « Bientôt » (pictogramme et couleur dans affiches.ts).
-  { slug: 'francais', nom: 'Français', couleur: 'var(--francais)', active: false, niveaux: ['6e', '5e', '4e', '3e', 'seconde', 'premiere'] },
   { slug: 'histoire', nom: 'Histoire-géo', nomLong: 'histoire-géo', couleur: 'var(--histoire)', active: false, niveaux: ['6e', '5e', '4e', '3e', 'seconde', 'premiere', 'terminale'] },
   { slug: 'anglais', nom: 'Anglais', couleur: '#E0263C', active: false, niveaux: ['6e', '5e', '4e', '3e', 'seconde', 'premiere', 'terminale'] },
   { slug: 'espagnol', nom: 'Espagnol', couleur: '#F2E94E', active: false, niveaux: ['5e', '4e', '3e', 'seconde', 'premiere', 'terminale'] },
@@ -72,6 +82,16 @@ export const MATIERES: Matiere[] = [
 ];
 
 export const matiere = (slug: string) => MATIERES.find((m) => m.slug === slug);
+
+const NOMS_NIVEAUX: Record<string, string> = { '6e': 'la 6e', '5e': 'la 5e', '4e': 'la 4e', '3e': 'la 3e', seconde: 'la seconde', premiere: 'la première', terminale: 'la terminale' };
+/** « de la 6e à la terminale », « en terminale », d'après les niveaux de la matière. */
+export const etendueTexte = (slug: string) => {
+  const ordre = Object.keys(NOMS_NIVEAUX);
+  const n = (matiere(slug)?.niveaux ?? ordre).filter((x) => ordre.includes(x));
+  if (n.length === 0) return '';
+  if (n.length === 1) return `en ${NOMS_NIVEAUX[n[0]].slice(3)}`;
+  return `de ${NOMS_NIVEAUX[n[0]]} à ${NOMS_NIVEAUX[n[n.length - 1]]}`;
+};
 
 export type Niveau = {
   slug: string;

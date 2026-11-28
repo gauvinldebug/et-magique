@@ -1,0 +1,46 @@
+questions:
+- question: Au brevet, le sujet de réflexion demande…
+  choix:
+  - d'argumenter
+  - d'inventer un conte
+  - de recopier le texte
+  - de faire un résumé
+  bonne: 0
+  explication: Arguments et exemples.
+  revoir: cours
+- question: Un paragraphe correspond à…
+  choix:
+  - une idée ou une étape
+  - une phrase
+  - tout le texte
+  - un mot
+  bonne: 0
+  explication: Avec un alinéa.
+  revoir: cours
+- question: « Cependant » marque…
+  choix:
+  - l'addition
+  - l'opposition
+  - la cause
+  - la conclusion
+  bonne: 1
+  explication: Comme « pourtant ».
+  revoir: cours
+- question: À la fin de l'épreuve, il faut…
+  choix:
+  - relire pour corriger l'orthographe
+  - recopier le sujet
+  - tout réécrire
+  - partir vite
+  bonne: 0
+  explication: Garder 10 minutes.
+  revoir: cours
+- question: Un argument doit être appuyé par…
+  choix:
+  - un exemple
+  - une question
+  - un titre
+  - une rime
+  bonne: 0
+  explication: Sinon il ne convainc pas.
+  revoir: cours

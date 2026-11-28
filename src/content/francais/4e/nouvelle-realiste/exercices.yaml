@@ -1,0 +1,40 @@
+exercices:
+- titre: Les caractéristiques
+  difficulte: 1
+  type: application
+  enonce: |
+    Citer trois caractéristiques d'une nouvelle.
+  indice: Longueur, personnages, fin.
+  etapes:
+  - type: calcul
+    titre: Forme
+    texte: Récit court, peu de personnages.
+  - type: conc
+    titre: Fin
+    texte: <mark>Une action resserrée et souvent une chute.</mark>
+- titre: La chute de La Parure
+  difficulte: 2
+  type: methode
+  enonce: |
+    Expliquer pourquoi la chute de La Parure est cruelle.
+  indice: Qu'a sacrifié Mathilde, et pour quoi ?
+  etapes:
+  - type: calcul
+    titre: Le sacrifice
+    texte: Mathilde a passé dix ans dans la misère pour rembourser un collier de 36 000 francs.
+  - type: conc
+    titre: La cruauté
+    texte: '<mark>Le collier prêté ne valait presque rien : tout ce sacrifice est venu de la peur d''avouer la perte et du goût de l''apparence.</mark>'
+- titre: Une histoire vraie ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    « La Parure est une histoire vraie puisque c'est un texte réaliste. » Corriger.
+  indice: Que veut dire réaliste ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre réaliste et vrai.
+  - type: conc
+    titre: Correction
+    texte: <mark>C'est une fiction inventée par Maupassant ; elle est réaliste parce qu'elle peint fidèlement la société de son époque.</mark>

@@ -1,0 +1,46 @@
+questions:
+- question: « qui » dans « l'ami qui m'appelle » est…
+  choix:
+  - un pronom relatif
+  - une conjonction
+  - un déterminant
+  - un adverbe
+  bonne: 0
+  explication: Il reprend « ami ».
+  revoir: cours
+- question: Une phrase avec trois verbes conjugués contient…
+  choix:
+  - 1 proposition
+  - 2 propositions
+  - 3 propositions
+  - on ne peut pas savoir
+  bonne: 2
+  explication: Un verbe conjugué par proposition.
+  revoir: cours
+- question: '« Je crois qu''il viendra » : la subordonnée est…'
+  choix:
+  - relative
+  - complétive
+  - circonstancielle de temps
+  - juxtaposée
+  bonne: 1
+  explication: Elle est COD de « crois ».
+  revoir: cours
+- question: '« S''il fait beau, nous sortirons » : la subordonnée exprime…'
+  choix:
+  - le temps
+  - la condition
+  - la cause
+  - le but
+  bonne: 1
+  explication: Introduite par si.
+  revoir: cours
+- question: L'antécédent est…
+  choix:
+  - le nom repris par le pronom relatif
+  - le verbe principal
+  - le sujet
+  - la conjonction
+  bonne: 0
+  explication: Il est placé avant le relatif.
+  revoir: cours

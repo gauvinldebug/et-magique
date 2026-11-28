@@ -1,0 +1,53 @@
+exercices:
+- titre: Les rimes
+  difficulte: 1
+  type: application
+  enonce: |
+    Donner la disposition des rimes : « matin / jardin / rose / pose ».
+  indice: Repère les sons de fin.
+  etapes:
+  - type: calcul
+    titre: Les sons
+    texte: 'in, in, ose, ose : AABB.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Des rimes plates.</mark>
+- titre: Compter les syllabes
+  difficulte: 2
+  type: methode
+  enonce: |
+    Compter les syllabes : « Le soleil se couche sur la mer bleue. »
+  indice: Attention au e de « couche » et à celui de « bleue ».
+  etapes:
+  - type: calcul
+    titre: Découpage
+    texte: Le/ so/leil/ se/ cou/che/ sur/ la/ mer/ bleu(e).
+  - type: conc
+    titre: Total
+    texte: '<mark>10 syllabes : le e de « couche » compte (devant une consonne), celui de « bleue » non (fin de vers).</mark>'
+- titre: Comparaison ou personnification ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Les arbres dansent sous l'orage. » Un élève y voit une comparaison. Corriger.
+  indice: Y a-t-il un outil de comparaison ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Il n'y a pas de « comme ».
+  - type: conc
+    titre: Correction
+    texte: '<mark>C''est une personnification : les arbres font une action humaine, danser.</mark>'
+- titre: Écrire
+  difficulte: 3
+  type: methode
+  enonce: |
+    Écrire un quatrain (4 vers) en rimes croisées sur la pluie, avec une comparaison.
+  indice: Schéma ABAB.
+  etapes:
+  - type: calcul
+    titre: Exemple
+    texte: « La pluie tombe sur le toit (A) / Comme des billes de verre (B) / Elle chante sous mes doigts (A) / Et danse sur la terre (B). »
+  - type: conc
+    titre: Vérification
+    texte: '<mark>Rimes oi / erre / oi / erre : ABAB. Comparaison : « comme des billes de verre ». Bonus : « danse » est une personnification.</mark>'

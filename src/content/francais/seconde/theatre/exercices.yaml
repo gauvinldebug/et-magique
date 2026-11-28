@@ -1,0 +1,40 @@
+exercices:
+- titre: Les règles
+  difficulte: 1
+  type: application
+  enonce: |
+    Quelles sont les trois unités du théâtre classique ?
+  indice: Combien d'actions, de lieux, de jours ?
+  etapes:
+  - type: calcul
+    titre: Liste
+    texte: Unité d'action, de lieu, de temps.
+  - type: conc
+    titre: Sens
+    texte: <mark>Une seule intrigue, un seul lieu, en une journée au plus.</mark>
+- titre: La double énonciation
+  difficulte: 2
+  type: methode
+  enonce: |
+    Dans Tartuffe, Orgon est caché sous la table pendant que Tartuffe fait des avances à sa femme. Expliquer l'effet sur le spectateur.
+  indice: Qui sait quoi ?
+  etapes:
+  - type: calcul
+    titre: Ce que sait le public
+    texte: Le spectateur sait qu'Orgon entend tout, Tartuffe l'ignore.
+  - type: conc
+    titre: Effet
+    texte: '<mark>Le décalage crée à la fois le rire et la tension : on attend le moment où l''hypocrite sera démasqué.</mark>'
+- titre: Tragique ou pathétique ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Phèdre est tragique parce qu'elle nous fait pitié. » Préciser.
+  indice: Qu'est-ce que le tragique ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Le tragique ne se réduit pas à la pitié.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Phèdre est tragique parce qu''une passion qu''elle n''a pas choisie la condamne : c''est la fatalité. Qu''elle nous fasse pitié relève du pathétique, qui s''y ajoute.</mark>'

@@ -1,0 +1,40 @@
+exercices:
+- titre: Les registres
+  difficulte: 1
+  type: application
+  enonce: |
+    Quel registre ? « Il avait dix-neuf ans. Sa mère attendait sa lettre chaque matin. Elle ne vint jamais. »
+  indice: Quelle émotion naît chez le lecteur ?
+  etapes:
+  - type: calcul
+    titre: Les indices
+    texte: Jeunesse du soldat, mère qui attend, absence définitive.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Registre pathétique : le texte fait naître la pitié.</mark>'
+- titre: L'ironie
+  difficulte: 2
+  type: methode
+  enonce: |
+    « La guerre, quelle belle aventure ! On y gagne de si jolies médailles, et des jambes de bois. » Analyser le procédé.
+  indice: L'auteur pense-t-il vraiment que c'est beau ?
+  etapes:
+  - type: calcul
+    titre: Le procédé
+    texte: 'Le texte dit l''inverse de ce qu''il pense : c''est l''ironie.'
+  - type: conc
+    titre: L'effet
+    texte: <mark>Le contraste brutal entre « jolies médailles » et « jambes de bois » ridiculise le discours héroïque et dénonce la mutilation des soldats.</mark>
+- titre: Témoigner, dénoncer
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Ce texte décrit la vie dans les tranchées, donc il dénonce la guerre. » Nuancer.
+  indice: Une description suffit-elle ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre témoigner et dénoncer.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Décrire, c''est témoigner. Pour dire qu''il dénonce, il faut repérer des procédés qui condamnent : ironie, pathétique, interpellation, contraste.</mark>'

@@ -1,0 +1,46 @@
+questions:
+- question: Au discours direct, les paroles sont…
+  choix:
+  - entre guillemets
+  - dans une subordonnée
+  - au conditionnel
+  - sans ponctuation
+  bonne: 0
+  explication: Mots exacts.
+  revoir: cours
+- question: « demain » devient au discours indirect passé…
+  choix:
+  - hier
+  - le lendemain
+  - la veille
+  - aujourd'hui
+  bonne: 1
+  explication: Indicateur de temps.
+  revoir: cours
+- question: « Je partirai » devient « il a dit qu'il… »
+  choix:
+  - partira
+  - partirait
+  - partait
+  - était parti
+  bonne: 1
+  explication: Futur → conditionnel.
+  revoir: cours
+- question: Une incise est…
+  choix:
+  - un verbe de parole inséré dans les paroles
+  - un tiret
+  - une question
+  - un guillemet
+  bonne: 0
+  explication: « Viens, dit-il ».
+  revoir: cours
+- question: '« Viens-tu ? » au discours indirect :'
+  choix:
+  - il demanda viens-tu
+  - il demanda si je venais
+  - il demanda que je venais ?
+  - 'il demanda : je viens'
+  bonne: 1
+  explication: Interrogation indirecte avec si.
+  revoir: cours

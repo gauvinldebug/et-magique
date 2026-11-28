@@ -1,0 +1,40 @@
+exercices:
+- titre: Transformer
+  difficulte: 1
+  type: application
+  enonce: |
+    Mettre au passif : « Le jury récompense les gagnants. »
+  indice: Le COD devient sujet.
+  etapes:
+  - type: calcul
+    titre: Les éléments
+    texte: 'Nouveau sujet : les gagnants. Verbe : sont récompensés. Agent : par le jury.'
+  - type: conc
+    titre: Résultat
+    texte: <mark>« Les gagnants sont récompensés par le jury. »</mark>
+- titre: Le temps
+  difficulte: 2
+  type: methode
+  enonce: |
+    Mettre au passif en gardant le temps : « La tempête a abattu trois arbres. »
+  indice: 'Passé composé : a été + participe.'
+  etapes:
+  - type: calcul
+    titre: Temps
+    texte: a abattu → ont été abattus (sujet pluriel).
+  - type: conc
+    titre: Résultat
+    texte: <mark>« Trois arbres ont été abattus par la tempête. »</mark>
+- titre: Passif ou pas ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève dit que « Elle est arrivée hier » est une phrase passive. Corriger.
+  indice: Peut-on la retourner à l'actif ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: « Arriver » n'a pas de COD.
+  - type: conc
+    titre: Correction
+    texte: <mark>C'est un passé composé avec l'auxiliaire être, à la voix active.</mark>

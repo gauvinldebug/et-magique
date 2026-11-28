@@ -1,0 +1,40 @@
+exercices:
+- titre: Être ou avoir
+  difficulte: 1
+  type: application
+  enonce: |
+    Accorder : « Mes cousines sont arrivé... hier. Elles ont apporté... des cadeaux. »
+  indice: Quel auxiliaire ?
+  etapes:
+  - type: calcul
+    titre: Avec être
+    texte: arrivées (sujet féminin pluriel).
+  - type: conc
+    titre: Avec avoir
+    texte: '<mark>apporté : avoir, COD placé après, pas d''accord.</mark>'
+- titre: Le COD placé avant
+  difficulte: 3
+  type: methode
+  enonce: |
+    Accorder : « Les lettres que j'ai écrit... sont parties. »
+  indice: Que remplace « que » ? Où est-il ?
+  etapes:
+  - type: calcul
+    titre: Le COD
+    texte: J'ai écrit quoi ? « que », mis pour « les lettres », placé avant le verbe.
+  - type: conc
+    titre: Accord
+    texte: <mark>« écrites », féminin pluriel.</mark>
+- titre: Le piège du sujet
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève écrit : « Les filles ont chantées. » Corriger.
+  indice: Avec avoir, accord avec le sujet ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Il accorde avec le sujet alors que l'auxiliaire est avoir.
+  - type: conc
+    titre: Correction
+    texte: <mark>« Les filles ont chanté. »</mark>

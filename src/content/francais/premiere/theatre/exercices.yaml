@@ -1,0 +1,40 @@
+exercices:
+- titre: Nommer la forme
+  difficulte: 1
+  type: application
+  enonce: |
+    Un personnage seul sur scène réfléchit à voix haute pendant une page. Comment s'appelle cette forme ?
+  indice: Combien de personnages présents ?
+  etapes:
+  - type: calcul
+    titre: L'indice
+    texte: Un seul personnage, qui parle pour lui-même.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un monologue.</mark>
+- titre: Analyser une double énonciation
+  difficulte: 2
+  type: methode
+  enonce: |
+    Dans une comédie, Dorante dit à Araminte qu'il n'est là que pour son travail. Le public sait qu'il est amoureux d'elle. Quel effet ?
+  indice: Que sait le public que le personnage ignore ?
+  etapes:
+  - type: calcul
+    titre: Le décalage
+    texte: Le spectateur entend la réplique avec ce qu'il sait de plus.
+  - type: conc
+    titre: L'effet
+    texte: '<mark>Ironie dramatique : le public comprend le double sens, ce qui crée de la tension et de l''amusement.</mark>'
+- titre: Tragique ou triste ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève dit qu'une pièce est tragique parce qu'un personnage pleure. Corriger.
+  indice: Qu'est-ce qui définit le tragique ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Le tragique n'est pas une émotion passagère.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le tragique, c'est un personnage pris dans un destin auquel il ne peut pas échapper, quoi qu'il fasse.</mark>

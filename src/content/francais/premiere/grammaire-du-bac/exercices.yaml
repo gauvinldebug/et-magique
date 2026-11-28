@@ -1,0 +1,40 @@
+exercices:
+- titre: Classer une négation
+  difficulte: 1
+  type: application
+  enonce: |
+    « Elle ne parlait plus à personne. » Analyser la négation.
+  indice: Combien de mots négatifs, sur quoi portent-ils ?
+  etapes:
+  - type: calcul
+    titre: Les outils
+    texte: « ne… plus » (temps) et « personne » (pronom).
+  - type: conc
+    titre: Analyse
+    texte: '<mark>Négation partielle, double : elle porte sur le temps (plus) et sur les personnes (personne).</mark>'
+- titre: Relative ou complétive ?
+  difficulte: 2
+  type: methode
+  enonce: |
+    « Je sais que la lettre que tu attends est arrivée. » Analyser les deux « que ».
+  indice: Lequel a un antécédent ?
+  etapes:
+  - type: calcul
+    titre: Le premier
+    texte: '« que la lettre… est arrivée » : conjonction, pas d''antécédent, complétive COD de « sais ».'
+  - type: conc
+    titre: Le second
+    texte: '<mark>« que tu attends » : pronom relatif, antécédent « la lettre », proposition relative complément du nom.</mark>'
+- titre: La fausse négation
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève classe « Il n'a que dix euros » comme négation totale. Corriger.
+  indice: Paraphrase la phrase avec « seulement ».
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: '« Il a seulement dix euros » : rien n''est nié.'
+  - type: conc
+    titre: Correction
+    texte: '<mark>Tournure restrictive : la phrase est affirmative et limite la somme.</mark>'

@@ -1,0 +1,40 @@
+exercices:
+- titre: Transformer
+  difficulte: 2
+  type: methode
+  enonce: |
+    Mettre au discours indirect : Il m'a dit : « Je suis fatigué et je dormirai ici. »
+  indice: Personne, temps, lieu.
+  etapes:
+  - type: calcul
+    titre: Personnes et temps
+    texte: je → il ; suis → était ; dormirai → dormirait.
+  - type: conc
+    titre: Résultat
+    texte: <mark>Il m'a dit qu'il était fatigué et qu'il dormirait là.</mark>
+- titre: La question
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève écrit : « Elle demanda si je venais ? » Corriger.
+  indice: La phrase est-elle encore une question directe ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Il garde le point d'interrogation.
+  - type: conc
+    titre: Correction
+    texte: <mark>« Elle demanda si je venais. »</mark>
+- titre: Reconnaître
+  difficulte: 1
+  type: application
+  enonce: |
+    Quel discours ? « Elle soupira. Encore une journée perdue ! Jamais elle ne finirait à temps. »
+  indice: Y a-t-il des guillemets ? un verbe de parole ?
+  etapes:
+  - type: calcul
+    titre: Indices
+    texte: Pas de guillemets, pas de « dit-elle que », mais ce sont ses pensées.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Discours indirect libre.</mark>

@@ -1,0 +1,40 @@
+exercices:
+- titre: Analyser une phrase
+  difficulte: 2
+  type: methode
+  enonce: |
+    Analyser : « La ville dormait, grise, muette, immobile. »
+  indice: Quel procédé ? Quel effet ?
+  etapes:
+  - type: calcul
+    titre: Procédés
+    texte: Personnification (la ville dort) et accumulation de trois adjectifs.
+  - type: conc
+    titre: Analyse
+    texte: <mark>La personnification et le rythme ternaire des adjectifs créent une atmosphère figée et triste, comme si la ville était sans vie.</mark>
+- titre: Paraphrase ou analyse ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève écrit : « L'auteur dit que la ville dort et qu'elle est grise. » Améliorer.
+  indice: Qu'est-ce qui manque ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Il redit le texte sans l'analyser.
+  - type: conc
+    titre: Correction
+    texte: <mark>Nommer le procédé (personnification, rythme ternaire) et son effet (atmosphère éteinte, sans vie).</mark>
+- titre: Le projet de lecture
+  difficulte: 3
+  type: methode
+  enonce: |
+    Un texte décrit une tempête vue par un enfant terrifié. Proposer un projet de lecture et deux axes.
+  indice: Qu'est-ce qui rend ce texte intéressant ?
+  etapes:
+  - type: calcul
+    titre: Projet
+    texte: Comment la description d'une tempête traduit-elle la peur d'un enfant ?
+  - type: conc
+    titre: Axes
+    texte: <mark>1. Une tempête décrite comme un monstre (personnifications, sons). 2. Le regard d'un enfant terrifié (point de vue interne, phrases courtes, exclamations).</mark>

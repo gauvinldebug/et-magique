@@ -1,0 +1,40 @@
+exercices:
+- titre: Fait ou opinion ?
+  difficulte: 1
+  type: application
+  enonce: |
+    Classer : « Le match a eu lieu samedi. » « L'arbitre a été nul. » « Il y avait 20 000 spectateurs. »
+  indice: Vérifiable ou avis ?
+  etapes:
+  - type: calcul
+    titre: Faits
+    texte: Le match samedi ; 20 000 spectateurs.
+  - type: conc
+    titre: Opinion
+    texte: <mark>« L'arbitre a été nul » est un avis.</mark>
+- titre: Les 5 W
+  difficulte: 2
+  type: methode
+  enonce: |
+    Écrire le chapeau d'un article sur une sortie scolaire au musée, en répondant aux 5 W.
+  indice: Qui, quoi, où, quand, pourquoi.
+  etapes:
+  - type: calcul
+    titre: Les réponses
+    texte: 'Qui : les 4eB. Quoi : une visite. Où : au musée des Beaux-Arts. Quand : jeudi 12 mars. Pourquoi : étudier les portraits.'
+  - type: conc
+    titre: Chapeau
+    texte: <mark>« Jeudi 12 mars, les élèves de 4eB ont visité le musée des Beaux-Arts pour étudier l'art du portrait avant leur exposé. »</mark>
+- titre: La vidéo virale
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Cette info est vraie, elle a été partagée par des milliers de personnes. » Répondre.
+  indice: Que prouve le nombre de partages ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre popularité et fiabilité.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il faut chercher la source d'origine et vérifier si des médias sérieux la confirment.</mark>
