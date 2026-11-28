@@ -14,40 +14,76 @@ pdf:
 suivant: preterit-be-ing
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-L'anglais n'a pas un seul temps du futur. Selon que tu prévois, que tu décides ou que tu as déjà prévu, la forme change.
+L'anglais n'a pas un seul temps du futur, mais plusieurs façons d'en parler. Le choix dépend de ce que tu veux dire : une prédiction, une décision prise à l'instant, un projet déjà décidé ou un rendez-vous fixé. Ce chapitre explique *will*, *be going to* et le présent en *be + -ing*, et comment choisir entre eux.
 
-## L'idée : la boule de cristal et l'agenda
+## L'idée : la boule de cristal, la tête et l'agenda
 
-**Will**, c'est la boule de cristal ou la décision sur le moment. **Be going to**, c'est le projet déjà en tête. **Be + -ing**, c'est ce qui est noté dans l'agenda.
+- **Will**, c'est la **boule de cristal** : on prévoit, on imagine. C'est aussi la décision prise **sur le moment**.
+- **Be going to**, c'est ce qui est **déjà dans ta tête** : un projet, une intention, ou ce qu'on voit arriver.
+- **Be + -ing**, c'est ce qui est **noté dans l'agenda** : un rendez-vous organisé.
 
 ## Will
 
 <div class="encadre">
 
-- Prédiction : *It will be sunny tomorrow.*
-- Décision immédiate : *The phone is ringing. I'll answer it.*
-- Promesse, offre : *I'll help you.*
-- Forme : *will* + base, *won't* à la négation.
+**Forme** : *will* + base verbale, à toutes les personnes. Contraction : **'ll**. Négation : **won't** (*will not*).
+*I'll call you. She won't come. Will they win?*
 
 </div>
+
+On l'utilise pour :
+- une **prédiction**, une opinion sur l'avenir : *I think it will rain tomorrow. In 2050, people will live on Mars.*
+- une **décision immédiate**, prise au moment où l'on parle : *The phone is ringing. – I'll answer it!*
+- une **promesse** ou une **offre** : *I'll help you with your bag. I won't tell anyone.*
+
+Les mots qui l'accompagnent souvent : *I think, probably, maybe, I'm sure, I hope*.
 
 ## Be going to
 
-<div class="etape o">
+<div class="encadre">
 
-- Intention : *I'm going to study medicine.*
-- Ce qui va arriver d'après un indice : *Look at the clouds! It's going to rain.*
+**Forme** : *be* conjugué + *going to* + base verbale.
+*I'm going to visit my aunt. He isn't going to play. Are you going to watch the match?*
 
 </div>
 
-## Be + -ing pour un rendez-vous
+On l'utilise pour :
+- une **intention**, un projet déjà décidé : *Next year, I'm going to learn Spanish.*
+- ce qui **va arriver** d'après un **indice** visible maintenant : *Look at those black clouds! It's going to rain.*
 
-*I'm meeting Tom at six.* L'action est organisée, il y a une heure ou un lieu.
+## Le présent en be + -ing pour un rendez-vous
+
+*I'm meeting Tom at six. We're flying to Dublin on Friday.* L'action est **organisée** : il y a une date, une heure, un billet, un rendez-vous.
+
+## Comment choisir
+
+<div class="etape o">
+
+- Tu **décides maintenant** ? → *will*. *I'm hungry. I'll make a sandwich.*
+- Tu avais **déjà décidé** ? → *be going to*. *I'm going to make pasta tonight: I bought everything this morning.*
+- C'est **organisé**, avec d'autres personnes ou une heure fixe ? → *be + -ing*. *I'm having dinner with my cousins tonight.*
+- Tu **prédis** sans indice précis ? → *will*. *You'll love this film.*
+- Tu prédis **à partir de ce que tu vois** ? → *be going to*. *Be careful, you're going to fall!*
+
+</div>
+
+## Après when, if, as soon as
+
+Dans une subordonnée de temps ou de condition qui parle du futur, l'anglais met le verbe au **présent**, pas au futur.
+*I'll call you when I **arrive**.* (et non *when I will arrive*)
+*If it **rains**, we'll stay at home.*
+*As soon as she **gets** her results, she'll tell us.*
+
+## Exemple guidé
+
+*This summer, I'm going to work in my uncle's café. I'm starting on July 1st. I think it will be hard but I'm sure I'll learn a lot. When I get my first salary, I'll buy a new bike.*
+
+*Going to* pour le projet, *be + -ing* pour la date fixée, *will* pour les prédictions et la décision, et le présent après *when*.
 
 ## Les pièges
 
-- *won't* = *will not*.
-- Après *when, as soon as, if* : présent.
-- *I'll* pour décider maintenant, *I'm going to* pour un projet déjà décidé.
+- *When I will be* est faux après *when* : **when I am**.
+- *I will to go* est faux : *will* + base, sans *to*.
+- Décision immédiate : *I'll* ; projet déjà décidé : *I'm going to*.

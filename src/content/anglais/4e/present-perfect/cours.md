@@ -14,43 +14,69 @@ pdf:
 suivant: futur
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-« J'ai déjà vu ce film », « j'habite ici depuis trois ans » : ces phrases parlent du passé, mais elles comptent pour maintenant. L'anglais a un temps exprès pour ça.
+Le present perfect n'a pas d'équivalent exact en français, et c'est pour cela qu'il pose problème. Il sert à parler d'un passé **qui a un lien avec le présent** : une expérience de vie, un résultat visible maintenant, ou une situation qui dure jusqu'à aujourd'hui. Ce chapitre explique sa forme et ses usages, et les petits mots qui l'accompagnent.
 
-## L'idée : le pont
+## L'idée : un pont entre hier et maintenant
 
-Le prétérit coupe le passé du présent. Le present perfect est un **pont** : une action passée qui a un effet, un bilan ou une durée qui arrive jusqu'à aujourd'hui.
+Le prétérit est une **boîte fermée** dans le passé. Le present perfect est un **pont** : il part du passé et arrive **jusqu'à maintenant**. Ce qui compte, ce n'est pas *quand* c'est arrivé, mais ce que ça change **aujourd'hui**.
 
 ## La forme
 
 <div class="encadre">
 
-**have / has + participe passé**
-
-- *I have seen, she has finished* (*I've seen, she's finished*).
-- Négation : *I haven't seen*.
-- Question : *Have you seen…?*
+**Have / has + participe passé**.
+- Participe des verbes réguliers : **-ed** (*played, visited*).
+- Participe des irréguliers : 3e colonne (*seen, done, been, gone*).
+- Contractions : *I've, you've, she's, they've*. Négation : *haven't / hasn't*. Question : *Have you…? Has she…?*
 
 </div>
 
-## Les emplois
+| Affirmation | Négation | Question |
+|---|---|---|
+| I've finished. | I haven't finished. | Have you finished? |
+| She's lost her keys. | She hasn't lost her keys. | Has she lost her keys? |
+
+## Les trois grands usages
 
 <div class="etape o">
 
-- **Expérience** : *Have you ever been to London? I've never eaten sushi.*
-- **Bilan** : *I've already finished. She hasn't called yet. They've just arrived.*
-- **Durée** : *I've known him for five years* (une durée). *I've lived here since 2020* (un point de départ).
+- **Une expérience de vie**, sans dire quand : *I've been to London three times. Have you ever eaten sushi? I've never seen snow.*
+- **Un résultat visible maintenant** : *I've lost my keys* (je ne peux pas entrer). *She's broken her leg* (elle a un plâtre).
+- **Une situation qui dure jusqu'à maintenant**, avec *for* et *since* : *I've lived here for five years* (et j'y vis toujours).
 
 </div>
 
-## For ou since
+## Les petits mots du present perfect
 
-- **for** + durée : *for two hours, for ten years*.
-- **since** + point de départ : *since Monday, since 2015, since I was a child*.
+- **ever** (déjà, une fois dans ta vie) dans les questions : *Have you ever been to Spain?*
+- **never** (jamais) : *I've never flown.*
+- **already** (déjà) : *I've already done my homework.*
+- **yet** (encore, déjà) en fin de phrase, dans les questions et négations : *Have you finished yet? I haven't finished yet.*
+- **just** (venir de) : *I've just arrived.* (Je viens d'arriver.)
+
+## For et since
+
+| for + durée | since + point de départ |
+|---|---|
+| *for two hours* | *since 9 o'clock* |
+| *for three years* | *since 2021* |
+| *for a long time* | *since I was ten* |
+
+*I've known Tom **for** six years. I've known Tom **since** primary school.* Attention : en français on dit « je connais Tom **depuis** six ans » au présent, mais en anglais il faut le **present perfect**. *I know Tom since six years* est faux.
+
+## Been ou gone ?
+
+- *She has **been** to Rome* : elle y est allée et elle est revenue.
+- *She has **gone** to Rome* : elle y est partie et elle y est encore.
+
+## Exemple guidé
+
+*I've always loved travelling. I've visited eight countries, but I've never been to Asia. My brother has just come back from Japan, and he's shown me hundreds of photos. I've wanted to go there since I was little. Have you ever been?*
 
 ## Les pièges
 
-- Pas de date précise avec le present perfect : *I saw him yesterday* (prétérit).
-- *depuis* + action qui dure → present perfect, pas présent simple.
-- *yet* en fin de phrase négative ou interrogative.
+- On ne met **jamais** le present perfect avec une date passée précise : *I have seen him yesterday* est faux, il faut le prétérit : *I saw him yesterday*.
+- « Depuis » avec une situation qui dure : **present perfect** + *for* ou *since*, pas le présent.
+- *She's* peut vouloir dire *she is* ou *she has* : regarde le verbe qui suit (*she's tired* / *she's finished*).

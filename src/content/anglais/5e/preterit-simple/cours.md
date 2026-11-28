@@ -14,42 +14,65 @@ pdf:
 suivant: verbes-irreguliers
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Pour raconter tes vacances ou ce que tu as fait hier, il faut un temps du passé. En anglais, le plus utilisé est le prétérit.
+Le prétérit simple est le temps du **récit** en anglais : il sert à raconter ce qui s'est passé et qui est **terminé**, à un moment précis du passé. Il correspond souvent au passé composé ou au passé simple français. Ce chapitre explique comment former le prétérit des verbes réguliers, utiliser *did* pour la négation et la question, et reconnaître les mots qui l'annoncent.
 
-## L'idée : la date sur le calendrier
+## L'idée : une boîte fermée
 
-Le prétérit s'emploie quand l'action est **coupée du présent** et qu'on peut la placer sur un calendrier : *yesterday, last week, in 2020, two days ago*.
+Une action au prétérit, c'est une **boîte fermée** et rangée dans le passé. Elle a eu lieu, elle est finie, et on sait quand : *yesterday, last week, in 2020*. Elle n'a plus de lien avec maintenant.
 
-## La forme
+## La forme affirmative
 
 <div class="encadre">
 
-- Verbes réguliers : **base + ed** → *play → played, watch → watched*.
-- e final : **+ d** (*live → lived*).
-- consonne + y : **-ied** (*study → studied*).
-- consonne doublée : *stop → stopped*.
-- Même forme à toutes les personnes.
+**Verbes réguliers** : base + **-ed**, à toutes les personnes. *I played, she played, they played.*
+- verbe en **-e** : on ajoute **-d**. *like → liked, dance → danced* ;
+- **consonne + y** : *-ied*. *study → studied, cry → cried* (mais *play → played*) ;
+- consonne seule après voyelle courte accentuée : on la double. *stop → stopped, plan → planned*.
+
+**Verbes irréguliers** : ils ont une forme à apprendre (*go → went, see → saw, have → had*). Voir le chapitre sur les verbes irréguliers.
 
 </div>
 
-## Négation et question
+La prononciation du **-ed** change : [t] après un son sourd (*walked*, *watched*), [d] après un son sonore (*played*, *lived*), et [ɪd] après *t* ou *d* (*wanted*, *decided*).
+
+## Dire non et poser une question : did
+
+Comme au présent avec *do*, on utilise un assistant : **did**, à toutes les personnes. Le verbe revient alors à la **base**, sans *-ed*, car c'est *did* qui porte le passé.
+
+| Affirmation | Négation | Question |
+|---|---|---|
+| She watched a film. | She didn't watch a film. | Did she watch a film? |
+| They went to Spain. | They didn't go to Spain. | Did they go to Spain? |
+
+Réponses courtes : *Yes, she did. / No, they didn't.*
+Avec un mot interrogatif : *Where did you go? What did you eat?*
+
+## Be au prétérit
+
+*Be* a deux formes : **was** (*I, he, she, it*) et **were** (*you, we, they*). Il n'utilise pas *did* : *I wasn't tired. Were you at home?*
+
+## Les mots qui annoncent le prétérit
 
 <div class="etape o">
 
-- Négation : **didn't** + base → *I didn't watch TV*.
-- Question : **Did** + sujet + base → *Did you watch TV?*
-- Be fait exception : *I was, you were* ; *I wasn't* ; *Were you…?*
+- **yesterday** : hier ; *yesterday morning*.
+- **last** + moment : *last night, last week, last year* (la semaine dernière).
+- durée + **ago** : *two days ago* (il y a deux jours), *a long time ago*.
+- **in** + année : *in 1969*.
+- **when I was a child** : quand j'étais enfant.
 
 </div>
 
-## La prononciation de -ed
+## Exemple guidé
 
-[t] après un son sourd (*watched*), [d] après un son sonore (*played*), [ɪd] après t ou d (*wanted, needed*).
+*Last Saturday, I visited the London Science Museum with my class. We arrived at ten. I really liked the space gallery: we watched a film about the first men on the Moon in 1969. We didn't stay for lunch because the museum was full. Did you visit it too?*
+
+Repère : *visited, arrived, liked, watched* (réguliers), *was* (be), *didn't stay* et *Did you visit* (avec *did*, verbe à la base).
 
 ## Les pièges
 
-- Marqueurs : *yesterday, last, ago, in + date* → prétérit.
-- *did* + base, jamais *did + -ed*.
-- Be n'utilise pas did : *Were you tired?*
+- *I didn't played* est faux : après *didn't*, **base verbale** : *I didn't play*.
+- *Did you went?* est faux : **Did you go?**
+- « Il y a deux ans » se dit **two years ago**, et *ago* se place **après** la durée.

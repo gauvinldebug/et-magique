@@ -14,42 +14,69 @@ pdf:
 suivant: pluriel-et-genitif
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-« Je mange » peut vouloir dire deux choses : je mange tous les jours à midi, ou je suis en train de manger. L'anglais distingue les deux.
+Le présent en *be + -ing* (on l'appelle aussi « présent progressif ») sert à décrire ce qui se passe **en ce moment**, sous tes yeux. Il n'existe pas en français, où l'on dit simplement « je mange » ou « je suis en train de manger ». Ce chapitre explique comment le former, quand l'utiliser et comment ne plus le confondre avec le présent simple.
 
-## L'idée : la photo
+## L'idée : la vidéo en direct
 
-Le présent simple, c'est l'emploi du temps. Le présent **be + -ing**, c'est la **photo** : ce qui se passe au moment où l'on parle. *Look! It's raining.*
+Le présent simple est une **photo** de tes habitudes. Le présent en *be + -ing*, c'est une **vidéo en direct** : on voit l'action en train de se dérouler, maintenant.
 
 ## La forme
 
+On utilise **be** conjugué au présent + le verbe avec **-ing**.
+
+| Affirmation | Négation | Question |
+|---|---|---|
+| I'm reading. | I'm not reading. | Am I reading? |
+| She's sleeping. | She isn't sleeping. | Is she sleeping? |
+| They're playing. | They aren't playing. | Are they playing? |
+
 <div class="encadre">
 
-**be** (am, is, are) + **verbe-ing**
-
-- *I am reading. She is running. They are playing.*
-- Négation : *I'm not reading*.
-- Question : *Are you listening?*
+**Les règles du -ing** :
+- en général, on ajoute **-ing** : *read → reading, play → playing* ;
+- le **-e final** disparaît : *write → writing, dance → dancing* ;
+- une **consonne seule après une voyelle courte** est doublée : *swim → swimming, run → running, sit → sitting* ;
+- **-ie** devient **-y** : *lie → lying*.
 
 </div>
 
-## L'orthographe du -ing
+## Quand l'utiliser
 
 <div class="etape o">
 
-- e final tombe : *dance → dancing*.
-- consonne doublée après voyelle courte accentuée : *swim → swimming, run → running*.
-- *ie → ying* : *lie → lying*.
+- **Ce qui se passe maintenant** : *Be quiet, the baby is sleeping!* (Chut, le bébé dort.)
+- **Décrire une image** : *In this picture, a boy is running and two girls are laughing.*
+- **Une situation temporaire** : *I'm staying at my grandma's this week.*
+- Les mots qui aident : *now* (maintenant), *right now* (en ce moment même), *at the moment*, *Look!*, *Listen!*
 
 </div>
 
-## Décrire une image
+## Présent simple ou présent en be + -ing ?
 
-On utilise be + -ing : *In the picture, a boy is riding a bike and two girls are laughing.*
+| Présent simple : habitude | Be + -ing : maintenant |
+|---|---|
+| *I usually walk to school.* | *Today I'm taking the bus.* |
+| *She plays tennis on Saturdays.* | *Look! She's playing tennis.* |
+| *Dad cooks every evening.* | *Dad is cooking now.* |
+
+Pour choisir, pose-toi la question : **est-ce que c'est une habitude, ou est-ce que ça se passe maintenant ?**
+
+## Les verbes qui refusent le -ing
+
+Certains verbes ne décrivent pas une action mais un **état** (ce qu'on pense, ce qu'on aime, ce qu'on possède). Ils restent au présent simple, même maintenant : *like, love, hate, want, know, understand, believe, need*.
+
+*I want a pizza now*, et non *I'm wanting*. *I understand*, et non *I'm understanding*.
+
+## Exemple guidé
+
+Décris cette scène : c'est dimanche au parc. *It's Sunday. The sun is shining. Some children are playing football. An old man is reading a newspaper on a bench. A dog is running after a ball. I'm eating an ice cream and I love it!*
+
+Tous les verbes d'action sont en *be + -ing*, sauf *love*, verbe d'état, qui reste au présent simple.
 
 ## Les pièges
 
-- Oublier be : *I reading* est faux.
-- Verbes d'état (*like, love, want, know*) : présent simple.
-- Mots-indices : *now, at the moment, look, listen* → be + -ing.
+- Ne pas oublier **be** : *She is reading*, pas *She reading*.
+- *I'm liking* est faux : *like* est un verbe d'état.
+- *Swiming* est faux : on double le *m* : **swimming**.

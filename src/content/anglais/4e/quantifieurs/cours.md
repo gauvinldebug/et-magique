@@ -14,40 +14,54 @@ pdf:
 suivant: pronoms-relatifs
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-« Du pain », « des amis », « beaucoup d'argent », « peu de temps » : l'anglais choisit le mot selon que la chose se compte ou non.
+Les quantifieurs sont les petits mots qui indiquent une quantité : *some, any, much, many, a lot of, a few, a little, no*. Leur choix dépend de deux questions : le nom se compte-t-il ou non ? Et la phrase est-elle affirmative, négative ou interrogative ? Ce chapitre explique comment s'y retrouver.
 
-## L'idée : les billes et l'eau
+## L'idée : ce qu'on compte et ce qu'on verse
 
-Des **billes**, on peut les compter : c'est dénombrable (*apples, friends*). De l'**eau**, on ne la compte pas : c'est indénombrable (*water, money, time, bread*).
-
-## Some, any, no
+Il y a des choses qu'on **compte** une par une (*one apple, two apples*) : ce sont les **dénombrables**. Et des choses qu'on **verse** ou qu'on mesure sans les compter (*water, rice, money, time*) : ce sont les **indénombrables**. Ils n'ont pas de pluriel et ne prennent pas *a*.
 
 <div class="encadre">
 
-- **some** : phrase affirmative → *I've got some friends.*
-- **any** : négation et question → *I haven't got any money. Have you got any brothers?*
-- **no** : négation sans not → *There's no milk.*
-- **some** dans les offres et demandes : *Would you like some cake?*
+**Dénombrables** : *a book, two books ; a friend, many friends.*
+**Indénombrables** : *water, milk, bread, money, time, music, information, advice, furniture, homework*. On dit *some information*, jamais *an information* ni *informations*.
 
 </div>
 
-## Beaucoup, peu
+## Some et any
 
 <div class="etape o">
 
-| | Dénombrable | Indénombrable |
-|---|---|---|
-| beaucoup | many | much |
-| peu | few | little |
-| quelques / un peu | a few | a little |
-| dans tous les cas | a lot of | a lot of |
+- **some** dans les phrases **affirmatives** : *I've got some friends in Spain. There's some milk in the fridge.*
+- **any** dans les **négations** et les **questions** : *I haven't got any money. Are there any eggs?*
+- **some** dans une question qui est une **offre** ou une **demande** : *Would you like some tea? Can I have some water?*
+- **no** = *not any* : *There's no milk* = *There isn't any milk.*
 
 </div>
 
+Les composés suivent la même règle : *something / anything / nothing ; somebody / anybody / nobody ; somewhere / anywhere / nowhere*.
+
+## Beaucoup : much, many, a lot of
+
+- **Phrase affirmative** : **a lot of**, avec tous les noms. *a lot of friends, a lot of money.*
+- **Négation et question** : **many** + dénombrable, **much** + indénombrable. *I haven't got many friends. Have you got much money?*
+
+*How many* et *how much* suivent la même logique : *How many brothers? How much time?*
+*Too many / too much* = trop : *too many people, too much noise.*
+
+## Un peu : a few, a little
+
+- **a few** + dénombrable pluriel : *a few friends* (quelques amis).
+- **a little** + indénombrable : *a little sugar* (un peu de sucre).
+- Sans *a*, le sens devient négatif : *few friends* (peu d'amis, pas assez), *little time* (peu de temps).
+
+## Exemple guidé
+
+Préparer une fête : *We've got a lot of crisps but we haven't got any drinks. How many people are coming? About twenty, so we need some cola and some juice. There isn't much space in my room, but a few friends can sit on the bed. Is there any cake left? No, there's no cake, but there's a little chocolate.*
+
 ## Les pièges
 
-- *much* s'emploie surtout en négation et en question ; à l'affirmatif, on préfère *a lot of*.
-- *few* (peu, presque pas) ≠ *a few* (quelques).
-- *information, advice, news* sont indénombrables.
+- *Informations, advices, furnitures* n'existent pas : ces mots sont **indénombrables**.
+- *I haven't got some money* est faux dans une négation : **any**.
+- *Much people* est faux : *people* se compte, donc **many people** (ou *a lot of people*).

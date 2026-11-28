@@ -14,37 +14,66 @@ pdf:
 suivant: quantifieurs
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Pour raconter une histoire, il faut un décor (ce qui se passait) et des événements (ce qui arrive). L'anglais utilise deux formes de prétérit.
+Le prétérit en *be + -ing* (ou « prétérit progressif ») sert à décrire une action **en cours** à un moment du passé, souvent interrompue par une autre. Il correspond souvent à l'imparfait français. Ce chapitre explique sa forme, ses usages, et surtout comment le combiner avec le prétérit simple pour raconter une histoire.
 
-## L'idée : le film sur pause
+## L'idée : le décor et l'événement
 
-Le prétérit be + -ing, c'est un film **mis sur pause** à un moment du passé : on voit ce qui était en train de se passer. Le prétérit simple, c'est l'événement qui surgit.
+Dans un récit, il y a le **décor** (ce qui était en train de se passer) et l'**événement** (ce qui arrive tout à coup). Le décor est au **prétérit en be + -ing** ; l'événement au **prétérit simple**. *I was reading* (décor) *when the lights went out* (événement).
 
 ## La forme
 
 <div class="encadre">
 
-**was / were + verbe-ing**
-
-- *I was walking, they were talking.*
-- Négation : *she wasn't listening*.
-- Question : *What were you doing at 8?*
+**Was / were + verbe en -ing**.
+- *I / he / she / it* → **was** ; *you / we / they* → **were**.
+- Négation : **wasn't / weren't**. Question : inversion de *was / were* et du sujet.
 
 </div>
 
-## Associer les deux prétérits
+| Affirmation | Négation | Question |
+|---|---|---|
+| I was sleeping. | I wasn't sleeping. | Was I sleeping? |
+| They were playing. | They weren't playing. | Were they playing? |
+
+## Les usages
 
 <div class="etape o">
 
-- Action longue interrompue : *I **was having** a shower **when** the phone **rang**.*
-- Deux actions longues en même temps : ***While** I was cooking, my brother was watching TV.*
-- Décor d'un récit : *It was raining and people were running.*
+- **Une action en cours à un moment précis du passé** : *At 8 pm yesterday, I was having dinner.* (À 20 h hier, j'étais en train de dîner.)
+- **Une action interrompue** : *I was taking a shower when the phone rang.* Le prétérit simple (*rang*) coupe l'action en cours.
+- **Deux actions en même temps**, avec *while* (pendant que) : *While Mum was cooking, Dad was watching TV.*
+- **Le décor d'une histoire** : *It was a dark night. The wind was blowing and the rain was falling…*
 
 </div>
 
+## When ou while ?
+
+- **When** + prétérit simple, pour l'événement court : *I was walking home **when** I saw a fox.*
+- **While** + prétérit en *be + -ing*, pour l'action longue : ***While** I was walking home, I saw a fox.*
+
+Les deux phrases racontent la même chose ; seul l'ordre change.
+
+## Prétérit simple ou prétérit en be + -ing ?
+
+| Prétérit simple | Prétérit en be + -ing |
+|---|---|
+| Action **terminée**, vue en entier | Action **en cours**, vue de l'intérieur |
+| *I read a book yesterday.* (je l'ai lu) | *I was reading a book.* (j'étais en train de lire) |
+| Événements qui **se suivent** | Action **interrompue** ou décor |
+| *She opened the door and went out.* | *She was opening the door when…* |
+
+Les verbes d'état (*know, like, want, understand*) restent au prétérit simple : *I knew the answer*, pas *I was knowing*.
+
+## Exemple guidé
+
+*Last Sunday, I was walking in the forest with my dog. The birds were singing and the sun was shining. Suddenly, my dog started to bark. While I was looking around, a deer jumped out of the trees and ran away. I took my phone, but it was too late!*
+
+Le décor (*was walking, were singing, was shining, was looking*) et les événements (*started, jumped, ran, took*).
+
 ## Les pièges
 
-- *was* avec I, he, she, it ; *were* avec you, we, they.
-- Pas de be + -ing pour les verbes d'état : *I knew*, pas *I was knowing*.
+- *I was play* est faux : il faut **-ing** : *I was playing*.
+- *We was* est faux : **we were**.
+- Les verbes d'état ne se mettent pas en *-ing* : *I wanted*, pas *I was wanting*.
