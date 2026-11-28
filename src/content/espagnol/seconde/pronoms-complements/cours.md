@@ -13,50 +13,61 @@ pdf:
   exercices: /pdf/espagnol/seconde/pronoms-complements-exercices.pdf
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-« Je le vois », « dis-le-moi », « je vais le lui donner » : où mettre les pronoms, et lequel choisir ?
+Les pronoms compléments (*me, te, lo, la, le, nos, os, los, las, les*) remplacent un nom pour éviter de le répéter : « je le vois », « elle lui parle ». En espagnol, leur place change selon le verbe : avant un verbe conjugué, mais collés à un infinitif, un gérondif ou un impératif positif. C'est l'**enclise**. Ce chapitre explique ces pronoms, leur ordre et leur place.
 
-## L'idée : l'aimant
+## L'idée : le pronom qui se colle ou qui précède
 
-Le pronom est un **aimant** : devant un verbe conjugué, il se colle **devant**. Devant un infinitif, un gérondif ou un impératif affirmatif, il se colle **derrière**, en un seul mot.
+Imagine le pronom comme un **aimant**. Devant un verbe conjugué, il se place **juste avant** (*lo veo*). Devant un infinitif, un gérondif ou un ordre positif, il **se colle derrière** (*verlo, viéndolo, míralo*).
 
 ## Les pronoms
 
-<div class="encadre">
-
-| | COD | COI |
+| Personne | COD (le, la) | COI (lui, leur) |
 |---|---|---|
 | moi | me | me |
 | toi | te | te |
 | lui, elle, vous | lo, la | le |
 | nous | nos | nos |
 | vous | os | os |
-| eux, vous | los, las | les |
+| eux, elles, vous | los, las | les |
 
-</div>
+- **COD** (complément d'objet direct, sans préposition) : *Veo a Juan → Lo veo.* *Compro la revista → La compro.*
+- **COI** (complément indirect, avec *a*) : *Hablo a Juan → Le hablo.*
 
-## La place
+## La place du pronom
 
 <div class="etape o">
 
-- Verbe conjugué : *Lo veo. Te lo digo.*
-- Infinitif : *Voy a verlo* (ou *lo voy a ver*).
-- Gérondif : *Estoy leyéndolo* (ou *lo estoy leyendo*).
-- Impératif affirmatif : *Dímelo.*
-- Ordre : **COI avant COD** : *me lo, te la*.
+- **Avant** un verbe conjugué : *Te quiero. Lo he visto. No la conozco.*
+- **Collé à la fin** d'un infinitif : *Quiero verte.* (Ou avant le verbe conjugué : *Te quiero ver.*)
+- **Collé à la fin** d'un gérondif : *Estoy leyéndolo.* (Ou : *Lo estoy leyendo.*)
+- **Collé à la fin** d'un impératif positif : *Míralo. Dímelo.*
+- **Avant** un impératif négatif : *No lo mires.*
 
 </div>
 
-## Le devient se
+Quand un pronom se colle, on ajoute souvent un **accent écrit** pour garder la syllabe forte : *mira → míralo, leyendo → leyéndolo, da → dámelo.*
 
-*Le doy el libro → se lo doy. Les explico la lección → se la explico.*
+## Deux pronoms ensemble
 
-## La préposition a
+<div class="encadre">
 
-Complément de personne : *Veo **a** María. Busco **a** mi hermano.* Pas pour une chose : *Veo la casa.*
+- L'ordre est toujours : **COI avant COD**. *Me lo das* (tu me le donnes). *Te la compro.*
+- Quand **le** ou **les** est suivi de **lo, la, los, las**, il devient **se** : *Le doy el libro → Se lo doy.* (Je le lui donne.) *Les explico la lección → Se la explico.*
+
+</div>
+
+## Le pronom de reprise
+
+L'espagnol aime **répéter** le COI : *Le doy el regalo a mi madre.* (Littéralement « je lui donne le cadeau à ma mère ».) C'est normal, et même obligatoire quand le complément vient en tête : *A mi madre le gusta el café.*
+
+## Exemple guidé
+
+*¿Has visto la última película de Almodóvar? – Sí, la vi el sábado. – ¿Me la recomiendas? – Claro, tienes que verla. Si quieres, te presto el DVD. Mi hermano me lo regaló. Dámelo mañana cuando lo hayas visto.*
 
 ## Les pièges
 
-- Accent écrit quand on accroche deux pronoms : *dámelo, explicándoselo*.
-- *A María la veo* : redoublement fréquent.
+- *Le lo doy* est faux : **Se lo doy**.
+- *Lo quiero lo ver* est faux : le pronom va **avant** ou **après**, une seule fois : *Lo quiero ver* ou *Quiero verlo*.
+- Avec l'enclise, ne pas oublier l'**accent** : *explícamelo*.

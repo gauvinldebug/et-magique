@@ -14,48 +14,65 @@ pdf:
 suivant: hypothese
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-En français, le subjonctif imparfait (« qu'il vînt ») a disparu de la langue courante. En espagnol, il est vivant et obligatoire dès que le verbe principal est au passé ou au conditionnel.
+Le subjonctif imparfait (*hablara*, *comiera*) est un temps que le français n'utilise presque plus, mais qui est très vivant en espagnol. Il est indispensable pour exprimer une hypothèse (« si j'avais »), un souhait irréel, et pour respecter la **concordance des temps** quand le verbe principal est au passé ou au conditionnel. Ce chapitre explique sa formation et ses usages.
 
-## L'idée : l'écho
+## L'idée : le subjonctif qui recule dans le passé
 
-La subordonnée est l'**écho** du verbe principal : si le verbe principal est au présent, l'écho est au subjonctif présent. S'il est au passé, l'écho est au subjonctif imparfait.
+Le subjonctif présent s'emploie quand la phrase est au présent : *Quiero que vengas.* Si l'on recule toute la phrase dans le passé, le subjonctif **recule** aussi : *Quería que vinieras.* (Je voulais que tu viennes.) C'est la **concordance des temps**.
 
 ## La formation
 
 <div class="encadre">
 
-On part de la **3e personne du pluriel du passé simple**, on enlève **-ron**, on ajoute :
-
-| | hablaron → habla- | tuvieron → tuvie- |
-|---|---|---|
-| yo | hablara | tuviera |
-| tú | hablaras | tuvieras |
-| él | hablara | tuviera |
-| nosotros | habláramos | tuviéramos |
-| vosotros | hablarais | tuvierais |
-| ellos | hablaran | tuvieran |
-
-Forme en -se, équivalente : *hablase, tuviese*.
+On part de la **3e personne du pluriel du passé simple** (*indefinido*), on enlève **-ron**, et on ajoute les terminaisons :
+**-ra, -ras, -ra, -ramos, -rais, -ran.**
+*hablaron → habla- → hablara, hablaras, hablara, habláramos, hablarais, hablaran.*
+*comieron → comie- → comiera, comieras…*
 
 </div>
 
-## La concordance
+Comme on part de l'indefinido, **tous les irréguliers** de ce temps se retrouvent :
+
+| Infinitif | Indefinido (ellos) | Subjonctif imparfait |
+|---|---|---|
+| tener | tuvieron | tuviera |
+| ser / ir | fueron | fuera |
+| hacer | hicieron | hiciera |
+| decir | dijeron | dijera |
+| poder | pudieron | pudiera |
+| estar | estuvieron | estuviera |
+| dormir | durmieron | durmiera |
+
+La forme de *nosotros* porte un **accent écrit** : *habláramos, tuviéramos, fuéramos.*
+Il existe une seconde forme en **-se** (*hablase, comiese*), de même sens, plus fréquente à l'écrit en Espagne.
+
+## La concordance des temps
 
 <div class="etape o">
 
-| Principale | Subordonnée |
-|---|---|
-| présent, futur, impératif | subjonctif présent |
-| passé (imparfait, passé simple), conditionnel | subjonctif imparfait |
-
-*Quiero que vengas → Quería que vinieras.*
-*Te lo digo para que lo sepas → Te lo dije para que lo supieras.*
+- Verbe principal au **présent ou futur** → subjonctif **présent**. *Te pido que vengas.*
+- Verbe principal au **passé** (imparfait, indefinido) → subjonctif **imparfait**. *Te pedí que vinieras. Quería que me ayudaras.*
+- Verbe principal au **conditionnel** → subjonctif **imparfait**. *Me gustaría que vinieras.* (J'aimerais que tu viennes.)
 
 </div>
 
+## Les autres usages
+
+- **L'hypothèse irréelle** avec *si* : *Si tuviera dinero, viajaría.* (Si j'avais de l'argent, je voyagerais.) Voir le chapitre sur l'hypothèse.
+- **Comme si** : *como si* + subjonctif imparfait. *Habla como si fuera el jefe.*
+- **Souhait irréel** avec *ojalá* : *¡Ojalá estuvieras aquí!* (Si seulement tu étais là !)
+- **La politesse** : *Quisiera un café, por favor.* (Je voudrais.)
+
+## Exemple guidé
+
+*Cuando era niño, mis padres querían que estudiara medicina. Me pedían que sacara buenas notas y que no saliera entre semana. Pero yo soñaba con que me dejaran ser músico. Hoy me gustaría que comprendieran que hice bien en seguir mi pasión.*
+
+Tous les verbes principaux sont au passé (*querían, pedían, soñaba*) ou au conditionnel (*gustaría*) : le subjonctif est à l'imparfait.
+
 ## Les pièges
 
-- Les irréguliers du passé simple se retrouvent : *fueron → fuera, hicieron → hiciera, dijeron → dijera*.
-- Accent sur *nosotros* : *habláramos*.
+- *Quería que vengas* est faux : avec un verbe au passé, **vinieras**.
+- La formation part toujours de **ellos** à l'indefinido : *tuvieron → tuviera*, pas *tenera*.
+- *Si tendría* est faux en espagnol standard : **si tuviera**.
