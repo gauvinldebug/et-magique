@@ -1,0 +1,37 @@
+exercices:
+- titre: Le cursus honorum
+  difficulte: 1
+  type: application
+  enonce: 'Remets en ordre : préteur, questeur, consul, édile.'
+  indice: Du plus modeste au plus élevé.
+  etapes:
+  - type: calcul
+    titre: Ordre
+    texte: Questeur, édile, préteur, consul.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le consulat couronne la carrière.</mark>
+- titre: SPQR
+  difficulte: 2
+  type: application
+  enonce: Que signifie SPQR ? Analyse les mots.
+  indice: Senatus, populus, -que.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: 'Senatus : le Sénat. Populus : le peuple. -que : et, collé au second mot. Romanus : romain.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le Sénat et le peuple romain.</mark>
+- titre: Démocratie ?
+  difficulte: 3
+  type: piege
+  enonce: « Rome était une démocratie, puisque le peuple votait. » Discute.
+  indice: Qui pèse le plus dans le vote ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre droit de vote et égalité politique.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le vote se fait par groupes où les riches dominent, et seuls les riches exercent les magistratures. C'est une république aristocratique.</mark>

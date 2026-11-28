@@ -1,0 +1,37 @@
+exercices:
+- titre: Accorder
+  difficulte: 1
+  type: application
+  enonce: 'Accorde *magnus, a, um* avec : *rosam*, *templo*, *militum*, *nautae* (nominatif pluriel).'
+  indice: Cherche le genre de chaque nom.
+  etapes:
+  - type: calcul
+    titre: Accords
+    texte: magnam rosam, magno templo, magnorum militum, magni nautae.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Nauta est masculin : magni, pas magnae.</mark>'
+- titre: Décliner
+  difficulte: 2
+  type: application
+  enonce: Décline *fortis, e* au masculin singulier.
+  indice: 3e déclinaison, ablatif -i.
+  etapes:
+  - type: calcul
+    titre: Formes
+    texte: fortis, fortis, fortem, fortis, forti, forti.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ablatif en -i pour les adjectifs de la 2e classe.</mark>
+- titre: Retrouver le nom
+  difficulte: 3
+  type: methode
+  enonce: 'Traduis : *Pulchras puellae rosas habent.* (habeo, es, ere : avoir)'
+  indice: Pulchras est éloigné de son nom.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Pulchras : accusatif féminin pluriel. Il s''accorde avec rosas, pas avec puellae (nominatif).'
+  - type: conc
+    titre: Traduction
+    texte: <mark>Les jeunes filles ont de belles roses.</mark>

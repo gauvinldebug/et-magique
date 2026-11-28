@@ -1,0 +1,37 @@
+exercices:
+- titre: Conjuguer au parfait
+  difficulte: 1
+  type: application
+  enonce: Conjugue *voco, as, are, avi* (appeler) au parfait.
+  indice: Radical vocav-.
+  etapes:
+  - type: calcul
+    titre: Formes
+    texte: vocavi, vocavisti, vocavit, vocavimus, vocavistis, vocaverunt.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Désinences propres au parfait.</mark>
+- titre: Identifier
+  difficulte: 2
+  type: methode
+  enonce: 'Donne le temps de : *monuerat*, *audivero*, *fuistis*, *capiebant*.'
+  indice: Repère le radical puis la terminaison.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Monuerat : plus-que-parfait. Audivero : futur antérieur. Fuistis : parfait d''esse. Capiebant : imparfait.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le radical du parfait signale le perfectum.</mark>
+- titre: Imparfait ou parfait
+  difficulte: 3
+  type: piege
+  enonce: 'Traduis : *Dum Romani dormiebant, Galli Capitolium ascenderunt.* (dum : pendant que ; ascendo, is, ere, ascendi : escalader)'
+  indice: Un temps pour le décor, un pour l'action.
+  etapes:
+  - type: piege
+    titre: Le piège
+    texte: Traduire les deux verbes par des imparfaits.
+  - type: conc
+    titre: Traduction
+    texte: <mark>Pendant que les Romains dormaient, les Gaulois escaladèrent le Capitole.</mark>

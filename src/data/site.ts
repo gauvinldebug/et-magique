@@ -92,7 +92,7 @@ export const MATIERES: Matiere[] = [
     chapeau: 'La grammaire et les méthodes de la 5e à la terminale, expliquées en français, avec des exercices corrigés pour chaque chapitre.',
     exemples: 'cas, place du verbe, subjonctif II…',
   },
-  { slug: 'latin', nom: 'Latin', couleur: '#C9A227', active: false, niveaux: ['5e', '4e', '3e', 'seconde', 'premiere', 'terminale'] },
+  { slug: 'latin', nom: 'Latin', couleur: '#C9A227', active: true, niveaux: ['5e', '4e', '3e'] },
   { slug: 'philosophie', nom: 'Philosophie', couleur: '#5B6B7F', active: true, niveaux: ['terminale'] },
   { slug: 'ses', nom: 'SES', nomLong: 'SES', couleur: '#8BC34A', active: true, specialite: true, niveaux: ['seconde', 'premiere', 'terminale'] },
   { slug: 'hggsp', nom: 'HGGSP', nomLong: 'HGGSP', couleur: '#004E64', active: true, specialite: true, niveaux: ['premiere', 'terminale'] },

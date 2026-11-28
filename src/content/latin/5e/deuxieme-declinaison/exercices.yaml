@@ -1,0 +1,43 @@
+exercices:
+- titre: Décliner
+  difficulte: 1
+  type: application
+  enonce: Décline *amicus, i, m.* et *donum, i, n.* au pluriel.
+  indice: Modèles dominus et templum.
+  etapes:
+  - type: calcul
+    titre: Amicus
+    texte: amici, amici, amicos, amicorum, amicis, amicis.
+  - type: calcul
+    titre: Donum
+    texte: dona, dona, dona, donorum, donis, donis.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le neutre pluriel est en -a aux trois premiers cas.</mark>
+- titre: Reconnaître
+  difficulte: 2
+  type: application
+  enonce: 'Analyse : *bella*, *equo*, *agrorum*, *puere*.'
+  indice: Une de ces formes n'existe pas.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: 'Bella : nom., voc. ou acc. neutre pluriel. Equo : datif ou ablatif singulier. Agrorum : génitif pluriel.'
+  - type: piege
+    titre: Le piège
+    texte: 'Puere n''existe pas : le vocatif de puer est puer.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les noms en -er ont un vocatif identique au nominatif.</mark>
+- titre: Traduire
+  difficulte: 3
+  type: methode
+  enonce: 'Traduis : *Pueri dona amicis dant.* (dant : donnent)'
+  indice: Le verbe est au pluriel.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Pueri : nominatif pluriel, sujet. Dona : accusatif neutre pluriel, COD. Amicis : datif pluriel.'
+  - type: conc
+    titre: Traduction
+    texte: <mark>Les enfants donnent des cadeaux à leurs amis.</mark>

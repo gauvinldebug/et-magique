@@ -1,0 +1,37 @@
+questions:
+- question: Mihi est le datif de…
+  choix:
+  - ego
+  - tu
+  - nos
+  - is
+  bonne: 0
+  explication: À moi.
+  revoir: cours
+- question: Suus renvoie…
+  choix:
+  - au sujet de la phrase
+  - à une autre personne
+  - à la personne qui parle
+  - à la 2e personne
+  bonne: 0
+  explication: Réfléchi.
+  revoir: cours
+- question: Ille Caesar signifie…
+  choix:
+  - le fameux César
+  - César lui-même
+  - ce César-ci
+  - à César
+  bonne: 0
+  explication: Ille peut marquer la célébrité.
+  revoir: cours
+- question: Le génitif de hic est…
+  choix:
+  - huius
+  - hici
+  - hoc
+  - huic
+  bonne: 0
+  explication: Génitif en -ius.
+  revoir: cours

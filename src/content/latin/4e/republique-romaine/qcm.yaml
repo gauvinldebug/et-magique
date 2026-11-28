@@ -1,0 +1,37 @@
+questions:
+- question: Combien de consuls sont élus chaque année ?
+  choix:
+  - deux
+  - un
+  - dix
+  - trois
+  bonne: 0
+  explication: Collégialité.
+  revoir: cours
+- question: Les tribuns de la plèbe peuvent…
+  choix:
+  - s'opposer à une décision (veto)
+  - commander l'armée
+  - nommer les sénateurs
+  - rendre la justice
+  bonne: 0
+  explication: 'Veto : je m''oppose.'
+  revoir: cours
+- question: Le dictateur garde le pouvoir…
+  choix:
+  - six mois au plus
+  - un an
+  - à vie
+  - cinq ans
+  bonne: 0
+  explication: En cas de danger.
+  revoir: cours
+- question: Le Sénat est composé…
+  choix:
+  - d'anciens magistrats
+  - de tous les citoyens
+  - des plébéiens seulement
+  - de prêtres
+  bonne: 0
+  explication: Nommés à vie.
+  revoir: cours

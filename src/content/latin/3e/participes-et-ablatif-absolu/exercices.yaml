@@ -1,0 +1,37 @@
+exercices:
+- titre: Former les participes
+  difficulte: 1
+  type: application
+  enonce: Donne les trois participes de *duco, is, ere, duxi, ductum* (conduire).
+  indice: Présent, parfait, futur.
+  etapes:
+  - type: calcul
+    titre: Formes
+    texte: ducens, ducentis ; ductus, a, um ; ducturus, a, um.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Conduisant ; conduit ; devant conduire.</mark>
+- titre: Repérer l'ablatif absolu
+  difficulte: 2
+  type: methode
+  enonce: 'Traduis : *Signo dato, milites impetum fecerunt.* (signum, i : le signal ; impetum facere : attaquer)'
+  indice: Nom et participe à l'ablatif.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Signo dato : ablatif absolu, participe parfait passif de do, dare.'
+  - type: conc
+    titre: Traduction
+    texte: <mark>Une fois le signal donné, les soldats attaquèrent.</mark>
+- titre: Le contresens
+  difficulte: 3
+  type: piege
+  enonce: Un élève traduit *Urbe capta, hostes fugerunt* par « Ayant pris la ville, les ennemis s'enfuirent ». Corrige.
+  indice: Qui a pris la ville ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Il a rendu le participe passif par un actif, comme si les ennemis avaient pris la ville.
+  - type: conc
+    titre: Correction
+    texte: <mark>« La ville ayant été prise, les ennemis s'enfuirent. »</mark>

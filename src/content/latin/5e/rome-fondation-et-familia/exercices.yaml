@@ -1,0 +1,37 @@
+exercices:
+- titre: Remettre en ordre
+  difficulte: 1
+  type: application
+  enonce: 'Classe : Romulus tue Rémus ; une louve allaite les jumeaux ; Amulius fait jeter les enfants dans le Tibre ; Faustulus recueille les jumeaux.'
+  indice: Suis le récit de Tite-Live.
+  etapes:
+  - type: calcul
+    titre: Ordre
+    texte: Amulius fait jeter les enfants, la louve les allaite, Faustulus les recueille, Romulus tue Rémus.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le meurtre de Rémus a lieu lors de la fondation.</mark>
+- titre: Le vocabulaire
+  difficulte: 2
+  type: application
+  enonce: Quels mots français viennent de *pater*, *mater*, *domus*, *familia* ?
+  indice: Cherche des adjectifs.
+  etapes:
+  - type: calcul
+    titre: Exemples
+    texte: Paternel, patrie ; maternel, maternité ; domicile, domestique ; familial, familier.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le vocabulaire de la famille vient largement du latin.</mark>
+- titre: Légende et histoire
+  difficulte: 3
+  type: piege
+  enonce: « Rome a été fondée le 21 avril 753 av. J.-C. par Romulus. » Que penser de cette phrase ?
+  indice: Distingue tradition et preuves.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Présenter la légende comme un fait établi.
+  - type: conc
+    titre: Correction
+    texte: <mark>C'est la date traditionnelle. L'archéologie montre un regroupement progressif de villages à partir du VIIIe siècle av. J.-C.</mark>

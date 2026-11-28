@@ -1,0 +1,37 @@
+questions:
+- question: Le vocatif singulier de dominus est…
+  choix:
+  - domine
+  - dominus
+  - domini
+  - domino
+  bonne: 0
+  explication: Vocatif en -e.
+  revoir: cours
+- question: Au neutre, le nominatif pluriel se termine par…
+  choix:
+  - -a
+  - -i
+  - -os
+  - -ae
+  bonne: 0
+  explication: Templa, dona, bella.
+  revoir: cours
+- question: Le génitif d'un nom de la 2e déclinaison se termine par…
+  choix:
+  - -i
+  - -ae
+  - -is
+  - -us
+  bonne: 0
+  explication: Dominus, i.
+  revoir: cours
+- question: L'accusatif singulier d'ager, agri est…
+  choix:
+  - agrum
+  - agerum
+  - agrem
+  - agro
+  bonne: 0
+  explication: Il perd le e.
+  revoir: cours

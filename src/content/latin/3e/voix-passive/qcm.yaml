@@ -1,0 +1,37 @@
+questions:
+- question: Amatur signifie…
+  choix:
+  - il est aimé
+  - il aime
+  - il a été aimé
+  - il sera aimé
+  bonne: 0
+  explication: Présent passif.
+  revoir: cours
+- question: Capti sunt signifie…
+  choix:
+  - ils ont été pris
+  - ils sont pris
+  - ils prennent
+  - ils seront pris
+  bonne: 0
+  explication: Parfait passif.
+  revoir: cours
+- question: Le complément d'agent de personne se construit avec…
+  choix:
+  - a/ab + ablatif
+  - l'ablatif seul
+  - ad + accusatif
+  - le datif
+  bonne: 0
+  explication: A Romanis.
+  revoir: cours
+- question: La 2e personne du pluriel du passif se termine par…
+  choix:
+  - -mini
+  - -tis
+  - -mur
+  - -ntur
+  bonne: 0
+  explication: Amamini.
+  revoir: cours

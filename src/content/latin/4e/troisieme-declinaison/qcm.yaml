@@ -1,0 +1,37 @@
+questions:
+- question: Le génitif de rex est…
+  choix:
+  - regis
+  - rexis
+  - rei
+  - regum
+  bonne: 0
+  explication: Rex, regis.
+  revoir: cours
+- question: L'accusatif pluriel de miles est…
+  choix:
+  - milites
+  - militum
+  - militibus
+  - milites ou militis
+  bonne: 0
+  explication: Terminaison -es.
+  revoir: cours
+- question: Le génitif pluriel de civis est…
+  choix:
+  - civium
+  - civum
+  - civorum
+  - civis
+  bonne: 0
+  explication: Parisyllabique.
+  revoir: cours
+- question: Le nominatif pluriel de corpus est…
+  choix:
+  - corpora
+  - corpores
+  - corpusa
+  - corpori
+  bonne: 0
+  explication: Neutre pluriel en -a.
+  revoir: cours
