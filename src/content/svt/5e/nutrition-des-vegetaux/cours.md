@@ -16,37 +16,60 @@ suivant: la-cellule
 
 ## Le problème
 
-Une graine de quelques grammes devient un arbre de plusieurs tonnes. Pourtant, une plante ne mange rien. Où trouve-t-elle sa matière ?
+Un chêne de plusieurs tonnes est né d'un gland de quelques grammes. D'où vient toute cette matière ? Une plante mange-t-elle la terre ?
 
 ## L'idée : la cuisine solaire
 
 Une feuille est une petite cuisine qui marche à l'énergie solaire. Ses ingrédients : l'eau et les sels minéraux montés depuis les racines, et le dioxyde de carbone pris dans l'air. Avec la lumière comme cuisinière, elle fabrique sa propre nourriture : de la matière organique.
 
-## Ce dont la plante a besoin
-
 <div class="encadre">
 
-Une plante verte a besoin de **lumière**, d'**eau**, de **sels minéraux** et de **dioxyde de carbone** (CO₂). Avec eux, elle fabrique sa matière organique dans ses feuilles et rejette du **dioxygène** : c'est la **photosynthèse**.
+**Matière minérale** : eau, sels minéraux, dioxyde de carbone. Elle ne vient pas d'un être vivant.
+**Matière organique** : matière fabriquée par les êtres vivants (sucres, amidon, protéines, graisses).
+**Photosynthèse** : fabrication de matière organique par les parties vertes de la plante, à partir de matière minérale, grâce à la lumière. Elle rejette du dioxygène.
 
 </div>
 
+## Ce dont la plante a besoin
+
+<div class="etape o">
+
+- **De l'eau**, puisée dans le sol par les **poils absorbants** des racines.
+- **Des sels minéraux** (azote, phosphore, potassium), dissous dans l'eau du sol. Ce sont eux qu'on apporte avec les engrais.
+- **Du dioxyde de carbone**, pris dans l'air par de minuscules orifices des feuilles, les **stomates**.
+- **De la lumière**, captée par la **chlorophylle** des chloroplastes.
+
+</div>
+
+Une plante vert pâle et chétive manque souvent de lumière ou de sels minéraux.
+
 ## Le trajet des ingrédients
 
-1. Les **poils absorbants**, tout fins, au bout des racines, absorbent l'eau et les sels minéraux.
-2. Ce mélange, la **sève brute**, monte jusqu'aux feuilles par des vaisseaux.
-3. Dans les feuilles, le CO₂ entre par les **stomates**.
-4. Grâce à la lumière, les cellules vertes (qui contiennent de la **chlorophylle**) fabriquent des sucres, comme l'amidon.
-5. La **sève élaborée**, riche en sucres, part vers toute la plante : tiges, racines, fruits.
-
-<mark>Seules les parties vertes et éclairées fabriquent de la matière.</mark>
+- L'eau et les sels minéraux forment la **sève brute**. Elle monte des racines jusqu'aux feuilles par des vaisseaux.
+- Dans les feuilles, la photosynthèse fabrique des sucres. Ils partent dans la **sève élaborée**, qui les distribue à toute la plante : racines, fruits, graines, où ils sont stockés sous forme d'**amidon**.
 
 ## Le test de l'amidon
 
-On met en évidence l'amidon avec de l'**eau iodée**, qui devient bleu-noir à son contact. Une feuille éclairée en contient ; une feuille gardée deux jours dans le noir, non.
+<div class="encadre">
+
+L'**eau iodée** colore l'amidon en **bleu-noir**.
+
+</div>
+
+Expérience : on cache une partie d'une feuille avec un cache opaque, on laisse la plante au soleil, puis on décolore la feuille et on la plonge dans l'eau iodée. Seule la partie éclairée devient bleu-noir : **sans lumière, pas d'amidon**. Avec une feuille panachée (vert et blanc), seules les zones vertes se colorent : **sans chlorophylle, pas d'amidon**.
+
+## Document : le saule de Van Helmont
+
+Au XVIIe siècle, le médecin flamand Jan Baptist Van Helmont plante une jeune pousse de saule de 5 livres (environ 2 kg) dans un pot contenant 200 livres de terre séchée. Pendant cinq ans, il n'ajoute que de l'eau de pluie. Au bout de cinq ans, le saule pèse environ 169 livres. La terre, séchée et repesée, n'a perdu qu'environ 2 onces, soit une soixantaine de grammes.
+
+**Ce que montre ce document** : la plante n'a pas « mangé » la terre. Van Helmont en conclut, à tort, que toute la matière venait de l'eau. On sait aujourd'hui que l'eau compte, mais que l'essentiel de la masse sèche vient du **dioxyde de carbone de l'air**, transformé par la photosynthèse. La petite perte de terre correspond aux sels minéraux.
+
+## Retour au problème
+
+<mark>La matière du chêne vient surtout de l'air et de l'eau</mark>, transformés grâce à la lumière. Le sol fournit l'eau et une petite quantité de sels minéraux, indispensables mais légers.
 
 ## Les pièges
 
-- La matière de la plante vient surtout de l'air, pas du sol.
-- Sève brute : eau et sels minéraux, vers le haut. Sève élaborée : sucres, vers toute la plante.
-- Une partie non verte (racine, pétale blanc) ne fait pas de photosynthèse.
-- L'eau iodée révèle l'amidon, pas le glucose.
+- Une plante ne se nourrit pas de terre.
+- Seules les parties vertes font la photosynthèse.
+- La plante respire aussi, jour et nuit : elle consomme du dioxygène comme les animaux.

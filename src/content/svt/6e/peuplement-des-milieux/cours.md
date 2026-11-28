@@ -15,42 +15,62 @@ pdf:
 
 ## Le problème
 
-En été, une haie est pleine d'insectes, d'oiseaux et de fleurs. En hiver, on n'y voit presque plus rien. Où sont passés tous ces êtres vivants ?
+Au printemps, une mare grouille de grenouilles, d'insectes et d'oiseaux. En hiver, elle semble vide. Où sont passés tous ces êtres vivants ? Et pourquoi ne trouve-t-on pas les mêmes espèces en montagne et au bord de la mer ?
 
 ## L'idée : la maison de vacances
 
 Certaines familles n'occupent leur maison de vacances qu'en été. L'hiver, elles sont ailleurs, et la maison semble vide. Un milieu naturel est pareil : selon la saison, ses habitants sont là, partis, ou endormis.
 
-## Le milieu décide qui vit où
-
 <div class="encadre">
 
-La répartition des êtres vivants dépend des **conditions du milieu** : lumière, température, humidité, nourriture disponible.
+**Milieu** : endroit où vivent des êtres vivants, caractérisé par ses conditions (température, lumière, humidité, sol).
+**Peuplement** : ensemble des êtres vivants qui habitent un milieu.
+**Facteur du milieu** : condition qui influence la présence des êtres vivants (température, eau, lumière, nourriture).
 
 </div>
 
-Dans une forêt, les plantes qui aiment l'ombre poussent sous les arbres ; dans une prairie, celles qui aiment le soleil. Les cloportes vivent sous les pierres, à l'humidité et à l'ombre.
+## Le milieu décide qui vit où
+
+Chaque espèce ne vit que dans les milieux qui lui conviennent. Le cactus supporte la sécheresse, la fougère aime l'ombre humide, l'edelweiss pousse en altitude. Si l'on modifie un facteur du milieu (on assèche une mare, on coupe une forêt), le peuplement change.
 
 ## Passer l'hiver
 
-| Stratégie | Exemples |
-|---|---|
-| migrer (partir vers un endroit plus chaud) | hirondelle, cigogne |
-| hiberner (dormir, corps au ralenti) | hérisson, marmotte |
-| vie ralentie | graines, bourgeons, œufs d'insectes |
-| rester actif | mésange, renard (en changeant d'alimentation) |
+En hiver, il fait froid et la nourriture manque. Les êtres vivants ont plusieurs stratégies.
 
-Les arbres à feuilles caduques perdent leurs feuilles et gardent des **bourgeons** protégés. Beaucoup d'insectes passent l'hiver sous forme d'œufs ou de larves cachés.
+<div class="etape o">
 
-<mark>Le peuplement d'un milieu change au fil des saisons.</mark>
+- **Partir** : la **migration**. Les hirondelles quittent l'Europe à la fin de l'été pour l'Afrique, à des milliers de kilomètres, et reviennent au printemps.
+- **Ralentir** : l'**hibernation**. La marmotte s'endort dans son terrier. Sa température corporelle descend vers 5 °C, son cœur ne bat que quelques fois par minute, elle vit sur ses réserves de graisse.
+- **S'engourdir** : la **vie ralentie**. Les animaux qui ne règlent pas leur température (grenouilles, serpents, insectes) s'enfouissent et restent immobiles.
+- **Passer l'hiver sous une forme résistante** : œufs, graines, bulbes. Beaucoup d'insectes meurent à l'automne et l'espèce survit grâce aux œufs. Les arbres perdent leurs feuilles et gardent des **bourgeons** protégés.
+- **Rester actif** : le renard, le chevreuil, la mésange trouvent encore de quoi manger.
+
+</div>
 
 ## L'humain change le peuplement
 
-En construisant, en cultivant, en polluant, les humains modifient les conditions du milieu et donc qui peut y vivre. Ils peuvent aussi aider : haies, mares, nichoirs, prairies fleuries laissent revenir les insectes et les oiseaux.
+L'humain **modifie** les milieux : il construit, cultive, pollue, introduit des espèces venues d'ailleurs. Le frelon asiatique, arrivé en France vers 2004, s'attaque aux abeilles. Mais l'humain peut aussi **protéger** : parcs nationaux, haies replantées, mares recréées, passages à faune sous les routes.
+
+## Observation : relevés dans une mare
+
+Une classe compte les êtres vivants d'une mare en avril et en janvier. En avril : têtards, larves de libellules, dytiques, poules d'eau, roseaux verts. En janvier : quelques larves au fond, des roseaux secs, des oiseaux de passage.
+
+**Ce que montre cette observation** : le peuplement **varie avec les saisons**. Les êtres vivants ne disparaissent pas : ils sont partis, cachés, endormis, ou présents sous forme d'œufs et de graines.
+
+## Exemple guidé
+
+Pourquoi trouve-t-on des chênes en plaine mais pas au sommet du mont Blanc ?
+
+1. Facteur du milieu qui change avec l'altitude : la température baisse.
+2. Au-delà d'une certaine altitude, la saison sans gel est trop courte pour les arbres.
+3. Seules des plantes basses, adaptées au froid et au vent, y survivent.
+
+## Retour au problème
+
+<mark>Les habitants de la mare ne sont pas morts</mark> : les oiseaux ont migré, les grenouilles sont en vie ralentie dans la vase, les insectes ont laissé des œufs. Et chaque milieu a ses espèces, selon sa température, son eau et sa lumière.
 
 ## Les pièges
 
-- En hiver, la vie ne disparaît pas : elle est cachée, ralentie ou partie.
-- Hiberner, ce n'est pas seulement dormir : le cœur et la respiration ralentissent beaucoup.
-- Un arbre sans feuilles en hiver n'est pas mort.
-- Le milieu détermine les êtres vivants qu'on y trouve.
+- Hibernation et vie ralentie sont différentes : la marmotte règle encore sa température, la grenouille non.
+- Un milieu qui semble vide en hiver ne l'est pas.
+- Une espèce introduite peut bouleverser tout un milieu.

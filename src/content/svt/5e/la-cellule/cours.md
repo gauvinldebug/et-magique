@@ -16,44 +16,72 @@ suivant: ecosystemes-et-chaines-alimentaires
 
 ## Le problème
 
-Une feuille d'oignon, ta joue, une goutte d'eau de mare : au microscope, on y voit à chaque fois de petites unités. Qu'ont-elles en commun ?
+Une feuille d'oignon, ta joue, une goutte d'eau de mare : au microscope, on y voit à chaque fois de petites unités. Qu'ont-elles en commun ? Et qu'est-ce qui distingue une cellule de plante d'une cellule d'animal ?
 
 ## L'idée : les briques de Lego
 
 Une maison en Lego est faite de briques. Une petite construction a quelques briques ; un château en a des milliers. Les êtres vivants sont construits de la même façon, avec des **cellules**. Certains n'en ont qu'une, d'autres des milliards.
 
-## Ce qu'ont toutes les cellules
-
 <div class="encadre">
 
-Toute cellule possède :
+**Cellule** : plus petite unité vivante. Tous les êtres vivants sont faits d'une ou plusieurs cellules.
+**Unicellulaire** : fait d'une seule cellule (bactérie, levure, paramécie).
+**Pluricellulaire** : fait de nombreuses cellules (humain, chêne, chat). Le corps humain en compte des dizaines de milliers de milliards.
 
-- une **membrane**, qui la limite ;
-- un **cytoplasme**, l'intérieur ;
-- un **noyau**, qui contient l'information génétique (sauf chez les bactéries, qui n'en ont pas).
+</div>
+
+## Ce qu'ont toutes les cellules
+
+<div class="etape o">
+
+- Une **membrane**, fine enveloppe qui la limite et contrôle ce qui entre et sort.
+- Un **cytoplasme**, l'intérieur, où se déroulent les réactions qui font vivre la cellule.
+- Un **noyau**, qui contient l'information génétique (l'ADN). Les bactéries n'ont pas de noyau : leur ADN flotte dans le cytoplasme.
 
 </div>
 
 ## Animale ou végétale ?
 
-| | Cellule animale | Cellule végétale |
+| | Animale | Végétale |
 |---|---|---|
-| membrane, cytoplasme, noyau | oui | oui |
-| paroi rigide | non | oui |
-| chloroplastes (verts) | non | oui, dans les parties vertes |
-| forme | souvent arrondie | souvent rectangulaire |
+| Membrane, cytoplasme, noyau | oui | oui |
+| Paroi rigide | non | oui |
+| Chloroplastes | non | dans les parties vertes |
+| Grande vacuole | non | oui |
 
-## Une ou plusieurs cellules
-
-Une paramécie, une levure, une bactérie sont faites d'une seule cellule : ce sont des êtres **unicellulaires**. Un humain, un chêne, un chat sont **pluricellulaires**. <mark>Tous les êtres vivants sont faits de cellules.</mark>
+La **paroi** rigide donne aux cellules végétales leur forme souvent rectangulaire et soutient la plante. Les **chloroplastes**, verts, captent la lumière pour fabriquer de la matière : on n'en trouve que dans les parties vertes (pas dans l'oignon ni dans les racines).
 
 ## Le microscope
 
-On observe les cellules au microscope. Le **grossissement** est le produit des grossissements de l'oculaire et de l'objectif : un oculaire × 10 et un objectif × 40 donnent un grossissement × 400.
+<div class="encadre">
+
+**Grossissement** = grossissement de l'oculaire × grossissement de l'objectif.
+Un oculaire × 10 et un objectif × 40 donnent un grossissement × 400.
+
+</div>
+
+On prépare une **lame** : un fragment très fin, une goutte d'eau, parfois un colorant (le bleu de méthylène colore le noyau), et une lamelle par-dessus. On commence toujours par le plus faible grossissement.
+
+## Document : les « cellules » de Robert Hooke
+
+En 1665, le savant anglais Robert Hooke observe une fine tranche de **liège** avec un microscope qu'il a construit. Il voit de petites cases vides, serrées les unes contre les autres, comme les alvéoles d'une ruche. Il les appelle *cells*, « petites chambres », dans son livre *Micrographia*.
+
+**Ce que montre ce document** : Hooke voyait en réalité les **parois** de cellules végétales mortes, vidées de leur contenu. Le mot est resté. Il faudra attendre le XIXe siècle pour que les biologistes Schleiden et Schwann affirment que **tous les êtres vivants sont faits de cellules**, et que Virchow ajoute que toute cellule provient d'une autre cellule.
+
+## Exemple guidé
+
+Au microscope, tu observes des cellules rectangulaires, avec une paroi épaisse et de petits grains verts. D'où viennent-elles ?
+
+1. Paroi : c'est une cellule végétale.
+2. Grains verts : ce sont des chloroplastes.
+3. Conclusion : elles viennent d'une partie verte d'une plante, par exemple une feuille d'élodée.
+
+## Retour au problème
+
+<mark>L'oignon, la joue et la paramécie sont faits de cellules</mark> : membrane, cytoplasme, noyau. La cellule d'oignon a en plus une paroi, mais pas de chloroplastes car le bulbe n'est pas vert. La paramécie est à elle seule un être vivant complet.
 
 ## Les pièges
 
 - Pas de paroi ni de chloroplastes dans une cellule animale.
-- Une racine n'a pas de chloroplastes, même si c'est une plante.
+- Une racine ou un bulbe n'ont pas de chloroplastes, même si c'est une plante.
 - Grossissement : on multiplie, on n'additionne pas.
-- Unicellulaire ne veut pas dire non vivant : une bactérie est un être vivant complet.

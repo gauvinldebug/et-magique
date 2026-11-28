@@ -16,37 +16,64 @@ suivant: aliments-et-microorganismes
 
 ## Le problème
 
-Une chenille devient un papillon qui ne lui ressemble pas du tout. Un têtard sans pattes devient une grenouille. Un haricot sort d'une graine sèche. Comment les êtres vivants grandissent-ils et changent-ils ?
+Une chenille ne ressemble pas du tout au papillon qu'elle deviendra. Un têtard n'a pas de pattes, la grenouille en a quatre. Un chaton, lui, ressemble déjà à un chat. Pourquoi certains êtres vivants changent-ils autant en grandissant ?
 
 ## L'idée : le chantier qui change de plan
 
 Certains chantiers construisent une maison en l'agrandissant petit à petit. D'autres démontent presque tout à mi-chemin et reconstruisent quelque chose de très différent. Le développement des êtres vivants suit l'un ou l'autre plan : grandir peu à peu, ou se transformer complètement.
 
-## De la graine à la plante
-
 <div class="encadre">
 
-Une **graine** contient un **embryon** (une plante miniature) et des **réserves**. Elle est en **vie ralentie**.
+**Développement** : ensemble des transformations d'un être vivant, de sa naissance à l'âge adulte.
+**Croissance** : augmentation de la taille et de la masse.
+**Métamorphose** : transformation brutale de la forme du corps au cours du développement.
+**Larve** : forme jeune très différente de l'adulte (chenille, têtard, asticot).
 
-Quand les conditions sont bonnes (**eau**, **dioxygène**, **température** douce), elle **germe** : une racine puis une tige sortent. Pour la germination, la lumière n'est pas nécessaire ; elle le devient ensuite pour que la plante grandisse.
+</div>
+
+## De la graine à la plante
+
+<div class="etape o">
+
+- **La graine** contient une **plantule** (une minuscule plante) et des **réserves** nutritives, protégées par une enveloppe.
+- **La germination** : avec de l'eau, de l'air et une température suffisante, la graine gonfle, une racine sort, puis une tige et des feuilles.
+- **La croissance** : la plante grandit grâce à la lumière, à l'eau et aux sels minéraux du sol. Les réserves de la graine ne servent qu'au tout début.
+- **La floraison**, puis la **fructification** : la fleur fécondée donne un fruit qui contient de nouvelles graines.
 
 </div>
 
 ## De l'œuf à l'adulte
 
-| Développement | Exemple | Ce qui se passe |
-|---|---|---|
-| direct | humain, chat, poule | le jeune ressemble à l'adulte et grandit |
-| par mues | criquet | le jeune change de « carapace » plusieurs fois en grandissant |
-| avec métamorphose | papillon, grenouille | la larve ne ressemble pas à l'adulte et se transforme |
+Chez les animaux, le développement commence presque toujours par un **œuf**, formé par la rencontre d'une cellule mâle et d'une cellule femelle.
 
-Chez le papillon : œuf → chenille (larve) → chrysalide → papillon. Chez la grenouille : œuf → têtard → grenouille.
+- **Développement direct** : le jeune ressemble à l'adulte en plus petit, il grandit progressivement (chat, poule, humain, escargot).
+- **Développement avec métamorphose** : une larve très différente de l'adulte se transforme brutalement.
 
-<mark>La larve et l'adulte d'un même animal peuvent vivre dans des milieux différents et manger des choses différentes</mark> : le têtard dans l'eau, la grenouille aussi sur terre.
+## Deux métamorphoses à connaître
+
+- **Le papillon** : œuf, **chenille** (qui mange et grandit en changeant plusieurs fois de peau : les mues), **chrysalide** (immobile, à l'intérieur le corps se réorganise entièrement), puis **papillon** adulte.
+- **La grenouille** : œuf, **têtard** qui respire par des branchies dans l'eau, puis les pattes arrière apparaissent, puis les pattes avant, la queue régresse, les poumons se forment : la **grenouille** adulte peut vivre hors de l'eau.
+
+## Observation : un élevage de têtards
+
+En classe, on peut élever des têtards dans un aquarium et les mesurer chaque semaine. On voit d'abord la taille augmenter (croissance), puis, en quelques semaines, les pattes arrière apparaître, puis les pattes avant, et la queue raccourcir.
+
+**Ce que montre cette observation** : le têtard ne fait pas que grandir, il **change de forme et de mode de vie**. Il passe de l'eau, où il respire avec des branchies et mange des végétaux, à la vie sur terre avec des poumons et une alimentation d'insectes.
+
+## Exemple guidé
+
+Le criquet sort de l'œuf avec la même forme que l'adulte, mais sans ailes ; il mue plusieurs fois et les ailes apparaissent à la dernière mue. Est-ce une métamorphose ?
+
+1. Le jeune ressemble déjà à l'adulte.
+2. Les changements sont progressifs, à chaque mue.
+3. Il n'y a donc pas de métamorphose complète : on parle de développement **progressif** (avec mues).
+
+## Retour au problème
+
+<mark>La chenille et le têtard sont des larves</mark> qui subissent une métamorphose, alors que le chaton a un développement direct. Ces stades différents permettent souvent aux jeunes et aux adultes de ne pas se disputer la même nourriture.
 
 ## Les pièges
 
-- Une graine sèche est vivante, en vie ralentie.
-- La lumière n'est pas nécessaire à la germination.
-- La chenille n'est pas un autre animal que le papillon : c'est sa larve.
-- La croissance des insectes se fait par mues, car leur enveloppe rigide ne grandit pas.
+- La croissance n'est qu'une partie du développement.
+- La chrysalide n'est pas morte : elle se transforme.
+- Les réserves de la graine ne nourrissent la plante qu'au début.
