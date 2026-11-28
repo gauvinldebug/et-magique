@@ -1,0 +1,46 @@
+questions:
+- question: '« Il y a trois chaises » :'
+  choix:
+  - There are three chairs.
+  - There is three chairs.
+  - It has three chairs.
+  - There have three chairs.
+  bonne: 0
+  explication: Pluriel.
+  revoir: cours
+- question: '*under* signifie…'
+  choix:
+  - sous
+  - sur
+  - devant
+  - entre
+  bonne: 0
+  explication: Préposition de lieu.
+  revoir: cours
+- question: 'Question correcte :'
+  choix:
+  - Are there any shops?
+  - There are any shops?
+  - Is there any shops?
+  - Have there shops?
+  bonne: 0
+  explication: Inversion.
+  revoir: cours
+- question: '« Il y a une semaine » :'
+  choix:
+  - a week ago
+  - there is a week
+  - there was a week
+  - it has a week
+  bonne: 0
+  explication: Ago pour le temps.
+  revoir: cours
+- question: '*between* signifie…'
+  choix:
+  - entre
+  - derrière
+  - à côté de
+  - en face de
+  bonne: 0
+  explication: Entre deux choses.
+  revoir: cours

@@ -1,0 +1,46 @@
+questions:
+- question: 'Forme du passif :'
+  choix:
+  - be + participe passé
+  - have + participe passé
+  - be + -ing
+  - did + base
+  bonne: 0
+  explication: be + PP.
+  revoir: cours
+- question: '« Cette maison a été construite en 1900 » :'
+  choix:
+  - This house was built in 1900.
+  - This house has built in 1900.
+  - This house built in 1900.
+  - This house is building in 1900.
+  bonne: 0
+  explication: Prétérit passif.
+  revoir: cours
+- question: '« On parle français au Québec » :'
+  choix:
+  - French is spoken in Quebec.
+  - One speaks French in Quebec.
+  - French speaks in Quebec.
+  - French is speaking in Quebec.
+  bonne: 0
+  explication: Passif.
+  revoir: cours
+- question: Le complément d'agent est introduit par…
+  choix:
+  - by
+  - of
+  - from
+  - with
+  bonne: 0
+  explication: by.
+  revoir: cours
+- question: '*My phone has been stolen* est…'
+  choix:
+  - au present perfect passif
+  - au prétérit actif
+  - au futur passif
+  - au présent actif
+  bonne: 0
+  explication: has been + PP.
+  revoir: cours

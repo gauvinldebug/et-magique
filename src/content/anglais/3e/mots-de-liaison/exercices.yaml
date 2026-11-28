@@ -1,0 +1,40 @@
+exercices:
+- titre: Relier
+  difficulte: 1
+  type: application
+  enonce: |
+    Relier avec un mot d'opposition : *He was tired. He finished his homework.*
+  indice: although.
+  etapes:
+  - type: calcul
+    titre: La phrase
+    texte: Concession → although en tête.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Although he was tired, he finished his homework.</mark>
+- titre: Organiser
+  difficulte: 2
+  type: methode
+  enonce: |
+    Écrire trois phrases sur ta journée avec trois mots d'ordre.
+  indice: first, then, finally.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Un mot d'ordre par étape.
+  - type: conc
+    titre: Exemple
+    texte: <mark>First, I have breakfast. Then, I take the bus. Finally, I arrive at school.</mark>
+- titre: Les faux amis
+  difficulte: 2
+  type: piege
+  enonce: |
+    *Actually, I live in Nantes* signifie-t-il « actuellement » ?
+  indice: Faux ami.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: actually = en fait.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Non : « En fait, j''habite à Nantes ». Actuellement = currently.</mark>'

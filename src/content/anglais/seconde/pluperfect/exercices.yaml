@@ -1,0 +1,40 @@
+exercices:
+- titre: Conjuguer
+  difficulte: 1
+  type: application
+  enonce: |
+    *When we got to the station, the train (leave).*
+  indice: Le train est parti avant.
+  etapes:
+  - type: calcul
+    titre: La forme
+    texte: Antériorité → had + left.
+  - type: conc
+    titre: Réponse
+    texte: <mark>When we got to the station, the train had left.</mark>
+- titre: Raconter
+  difficulte: 2
+  type: methode
+  enonce: |
+    Relier en une phrase : *She finished her essay. Then she went to bed.* (avec after)
+  indice: L'action d'abord.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: after + pluperfect, puis prétérit.
+  - type: conc
+    titre: Réponse
+    texte: <mark>After she had finished her essay, she went to bed.</mark>
+- titre: Had went
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *They had went home before the storm.*
+  indice: Participe de go.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Prétérit à la place du participe.
+  - type: conc
+    titre: Correction
+    texte: <mark>They had gone home before the storm.</mark>

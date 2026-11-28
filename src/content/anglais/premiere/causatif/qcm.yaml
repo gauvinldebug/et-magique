@@ -1,0 +1,46 @@
+questions:
+- question: '« Je me suis fait couper les cheveux » :'
+  choix:
+  - I had my hair cut.
+  - I cut my hair.
+  - I made my hair cut.
+  - I let my hair cut.
+  bonne: 0
+  explication: Service.
+  revoir: cours
+- question: '*They let me…*'
+  choix:
+  - go out
+  - to go out
+  - going out
+  - went out
+  bonne: 0
+  explication: let + base.
+  revoir: cours
+- question: 'Passif de *They made him leave* :'
+  choix:
+  - He was made to leave.
+  - He was made leave.
+  - He made to leave.
+  - He was making leave.
+  bonne: 0
+  explication: to revient.
+  revoir: cours
+- question: '*I got my brother to help me* signifie…'
+  choix:
+  - j'ai persuadé mon frère de m'aider
+  - mon frère m'a obligé
+  - j'ai aidé mon frère
+  - mon frère m'a laissé faire
+  bonne: 0
+  explication: get sb to do.
+  revoir: cours
+- question: '*The news made her cry* : make signifie…'
+  choix:
+  - provoquer
+  - fabriquer
+  - permettre
+  - empêcher
+  bonne: 0
+  explication: Causer.
+  revoir: cours

@@ -1,0 +1,46 @@
+questions:
+- question: '*find out* :'
+  choix:
+  - découvrir
+  - trouver dehors
+  - perdre
+  - sortir
+  bonne: 0
+  explication: out = découverte.
+  revoir: cours
+- question: '*The plane took off* :'
+  choix:
+  - l'avion a décollé
+  - l'avion a atterri
+  - l'avion est tombé en panne
+  - l'avion a été annulé
+  bonne: 0
+  explication: take off.
+  revoir: cours
+- question: 'Forme correcte :'
+  choix:
+  - Turn it down.
+  - Turn down it.
+  - Turn it downs.
+  - It turn down.
+  bonne: 0
+  explication: Pronom au milieu.
+  revoir: cours
+- question: '*look after* :'
+  choix:
+  - s'occuper de
+  - regarder après
+  - chercher
+  - admirer
+  bonne: 0
+  explication: Garder.
+  revoir: cours
+- question: '*put up with* :'
+  choix:
+  - supporter
+  - installer
+  - monter
+  - ranger
+  bonne: 0
+  explication: Tolérer.
+  revoir: cours

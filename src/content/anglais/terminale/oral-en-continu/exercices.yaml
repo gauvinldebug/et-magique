@@ -1,0 +1,40 @@
+exercices:
+- titre: Annoncer
+  difficulte: 1
+  type: application
+  enonce: |
+    Écrire une phrase d'annonce pour une présentation sur le street art.
+  indice: Thème + plan.
+  etapes:
+  - type: calcul
+    titre: La phrase
+    texte: Sujet, puis les deux parties.
+  - type: conc
+    titre: Exemple
+    texte: '<mark>Today I''m going to talk about street art: first, where it comes from, then how it can challenge power.</mark>'
+- titre: Un mot oublié
+  difficulte: 2
+  type: methode
+  enonce: |
+    Tu as oublié le mot *lighthouse* (phare). Comment t'en sortir ?
+  indice: Décrire.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: 'Paraphrase : fonction, lieu, forme.'
+  - type: conc
+    titre: Exemple
+    texte: <mark>It's a kind of tall tower near the sea, with a light to guide ships.</mark>
+- titre: Répondre en un mot
+  difficulte: 2
+  type: piege
+  enonce: |
+    *Do you like this painting?* — *Yes.* Que manque-t-il ?
+  indice: because + exemple.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Réponse trop courte.
+  - type: conc
+    titre: Correction
+    texte: <mark>Yes, I do, because the colours are striking and it shows the violence of war.</mark>

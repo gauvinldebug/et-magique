@@ -1,0 +1,46 @@
+questions:
+- question: 'Forme du pluperfect :'
+  choix:
+  - had + participe passé
+  - have + participe passé
+  - was + -ing
+  - would + base
+  bonne: 0
+  explication: had + PP.
+  revoir: cours
+- question: '*By the time I arrived, they …*'
+  choix:
+  - had left
+  - left
+  - have left
+  - leave
+  bonne: 0
+  explication: Antériorité.
+  revoir: cours
+- question: '*I''d seen it* signifie…'
+  choix:
+  - I had seen it
+  - I would seen it
+  - I did see it
+  - I should see it
+  bonne: 0
+  explication: had + PP.
+  revoir: cours
+- question: 'Discours indirect de *"I lost my phone"* :'
+  choix:
+  - He said he had lost his phone.
+  - He said he lost his phone yesterday.
+  - He said he has lost his phone.
+  - He said he loses his phone.
+  bonne: 0
+  explication: Prétérit → pluperfect.
+  revoir: cours
+- question: Le pluperfect correspond au…
+  choix:
+  - plus-que-parfait
+  - passé simple
+  - futur antérieur
+  - présent
+  bonne: 0
+  explication: Flash-back.
+  revoir: cours

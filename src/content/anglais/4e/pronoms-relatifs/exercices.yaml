@@ -1,0 +1,40 @@
+exercices:
+- titre: Relier
+  difficulte: 1
+  type: application
+  enonce: |
+    Relier : *I have a friend. She speaks Chinese.*
+  indice: Une personne, relatif sujet.
+  etapes:
+  - type: calcul
+    titre: La jonction
+    texte: she devient who.
+  - type: conc
+    titre: Réponse
+    texte: <mark>I have a friend who speaks Chinese.</mark>
+- titre: Choisir
+  difficulte: 2
+  type: methode
+  enonce: |
+    Compléter : *This is the café … we met. That's the man … car was stolen.*
+  indice: Un lieu, une possession.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: lieu → where. sa voiture → whose.
+  - type: conc
+    titre: Réponse
+    texte: <mark>This is the café where we met. That's the man whose car was stolen.</mark>
+- titre: Who's ou whose
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *The singer who's songs I love.*
+  indice: Possession.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Contraction confondue avec le relatif.
+  - type: conc
+    titre: Correction
+    texte: <mark>The singer whose songs I love.</mark>

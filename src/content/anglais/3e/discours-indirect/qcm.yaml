@@ -1,0 +1,46 @@
+questions:
+- question: '*"I will come."* → He said he…'
+  choix:
+  - would come
+  - will come
+  - comes
+  - had come
+  bonne: 0
+  explication: will → would.
+  revoir: cours
+- question: 'Phrase correcte :'
+  choix:
+  - He told me he was busy.
+  - He said me he was busy.
+  - He told he was busy.
+  - He said to me that he is busy yesterday.
+  bonne: 0
+  explication: tell + personne.
+  revoir: cours
+- question: 'Question rapportée :'
+  choix:
+  - She asked if I liked tea.
+  - She asked did I like tea.
+  - She asked do I like tea.
+  - She asked if did I like tea.
+  bonne: 0
+  explication: if + ordre affirmatif.
+  revoir: cours
+- question: '*"Sit down."* → He told me…'
+  choix:
+  - to sit down
+  - sit down
+  - that sit down
+  - sitting down
+  bonne: 0
+  explication: tell + to.
+  revoir: cours
+- question: '*tomorrow* devient…'
+  choix:
+  - the next day
+  - yesterday
+  - today
+  - the day before
+  bonne: 0
+  explication: Changement de repère.
+  revoir: cours

@@ -1,0 +1,40 @@
+exercices:
+- titre: Le réel
+  difficulte: 1
+  type: application
+  enonce: |
+    Compléter : *If you (study), you (pass) the exam.*
+  indice: Possible.
+  etapes:
+  - type: calcul
+    titre: La forme
+    texte: if + présent, will dans la conséquence.
+  - type: conc
+    titre: Réponse
+    texte: <mark>If you study, you'll pass the exam.</mark>
+- titre: L'hypothèse
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : *Si j'étais toi, je lui dirais.*
+  indice: If I were.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: 'Hypothèse : prétérit (were), would + base.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>If I were you, I would tell him.</mark>
+- titre: Would après if
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *If I would win the lottery, I would buy a house.*
+  indice: Où va would ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: would dans la condition.
+  - type: conc
+    titre: Correction
+    texte: <mark>If I won the lottery, I would buy a house.</mark>

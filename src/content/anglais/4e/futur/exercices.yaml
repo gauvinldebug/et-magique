@@ -1,0 +1,40 @@
+exercices:
+- titre: Choisir
+  difficulte: 1
+  type: application
+  enonce: |
+    Compléter : *I've decided: I (be going to / will) learn the guitar. Oh, I forgot my pen! I (be going to / will) lend you one.*
+  indice: Projet ou décision immédiate ?
+  etapes:
+  - type: calcul
+    titre: Le choix
+    texte: Projet déjà décidé → going to. Décision sur le moment → will.
+  - type: conc
+    titre: Réponse
+    texte: <mark>I'm going to learn the guitar. I'll lend you one.</mark>
+- titre: L'indice
+  difficulte: 2
+  type: methode
+  enonce: |
+    *Watch out! You (fall).* Quelle forme ?
+  indice: On voit ce qui va se passer.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Indice visible → be going to.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Watch out! You're going to fall.</mark>
+- titre: When I will
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *I'll text you when I will be home.*
+  indice: Après when.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Futur après when.
+  - type: conc
+    titre: Correction
+    texte: <mark>I'll text you when I'm home.</mark>

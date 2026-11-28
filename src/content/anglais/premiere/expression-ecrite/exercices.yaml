@@ -1,0 +1,40 @@
+exercices:
+- titre: Un paragraphe
+  difficulte: 1
+  type: application
+  enonce: |
+    Écrire un paragraphe : *Social networks help young people.*
+  indice: Idée, argument, exemple.
+  etapes:
+  - type: calcul
+    titre: La structure
+    texte: Idée générale, explication, exemple concret, phrase de clôture.
+  - type: conc
+    titre: Exemple
+    texte: <mark>Social networks can help young people stay in touch. For instance, students living abroad can talk to their families every day. Therefore, they feel less isolated.</mark>
+- titre: Une introduction
+  difficulte: 2
+  type: methode
+  enonce: |
+    Sujet : *Should school uniforms be compulsory?* Écrire une introduction.
+  indice: Amorce, question, annonce.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Une phrase par élément.
+  - type: conc
+    titre: Exemple
+    texte: <mark>In many countries, students wear uniforms. But should they be compulsory everywhere? We will first look at their advantages, then at their limits.</mark>
+- titre: L'article en trop
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *The nature is important for the humans.*
+  indice: Noms pris en général.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: the devant des noms généraux.
+  - type: conc
+    titre: Correction
+    texte: <mark>Nature is important for humans.</mark>

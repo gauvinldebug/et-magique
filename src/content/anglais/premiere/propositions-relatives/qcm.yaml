@@ -1,0 +1,46 @@
+questions:
+- question: '« Ce que tu dis est vrai » :'
+  choix:
+  - What you say is true.
+  - Which you say is true.
+  - That you say is true.
+  - Whom you say is true.
+  bonne: 0
+  explication: what.
+  revoir: cours
+- question: 'Relative explicative correcte :'
+  choix:
+  - My aunt, who is a doctor, lives in Bath.
+  - My aunt, that is a doctor, lives in Bath.
+  - My aunt who, is a doctor, lives in Bath.
+  - My aunt, is a doctor, lives in Bath.
+  bonne: 0
+  explication: Virgules + who.
+  revoir: cours
+- question: '*He failed, which disappointed his parents* : which reprend…'
+  choix:
+  - toute la proposition
+  - he
+  - his parents
+  - disappointed
+  bonne: 0
+  explication: Reprise de phrase.
+  revoir: cours
+- question: '« Tout ce que je sais » :'
+  choix:
+  - everything I know
+  - everything what I know
+  - all what I know
+  - which I know
+  bonne: 0
+  explication: Pas de what après everything.
+  revoir: cours
+- question: 'Version courante de *the house in which I live* :'
+  choix:
+  - the house I live in
+  - the house where in I live
+  - the house which I live
+  - the house what I live in
+  bonne: 0
+  explication: Préposition à la fin.
+  revoir: cours

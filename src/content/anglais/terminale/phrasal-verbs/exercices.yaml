@@ -1,0 +1,40 @@
+exercices:
+- titre: Trouver le sens
+  difficulte: 1
+  type: application
+  enonce: |
+    *She gave up smoking two years ago.*
+  indice: up = jusqu'au bout.
+  etapes:
+  - type: calcul
+    titre: Le sens
+    texte: give up = renoncer, arrêter.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle a arrêté de fumer il y a deux ans.</mark>
+- titre: Remplacer
+  difficulte: 2
+  type: methode
+  enonce: |
+    Remplacer par un phrasal verb : *The meeting was postponed. We have no more milk.*
+  indice: off, out.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: postpone = put off. have no more = run out of.
+  - type: conc
+    titre: Réponse
+    texte: <mark>The meeting was put off. We've run out of milk.</mark>
+- titre: Le pronom
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *It's cold. Put on it.*
+  indice: Place du pronom.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Pronom après la particule.
+  - type: conc
+    titre: Correction
+    texte: <mark>Put it on.</mark>

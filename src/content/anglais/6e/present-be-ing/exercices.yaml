@@ -1,0 +1,40 @@
+exercices:
+- titre: Décrire
+  difficulte: 1
+  type: application
+  enonce: |
+    Mettre au présent be + -ing : *Look! The children (swim).*
+  indice: be + verbe-ing, consonne doublée.
+  etapes:
+  - type: calcul
+    titre: La forme
+    texte: '*children* = they → *are*. *swim* → *swimming*.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Look! The children are swimming.</mark>
+- titre: Simple ou -ing ?
+  difficulte: 2
+  type: methode
+  enonce: |
+    Choisir : *I usually (walk) to school, but today I (take) the bus.*
+  indice: Repérer *usually* et *today*.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: '*usually* = habitude → présent simple. *today* = cette fois-ci → be + -ing.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>I usually walk to school, but today I'm taking the bus.</mark>
+- titre: I'm wanting
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *I'm wanting a pizza.*
+  indice: Verbe d'état.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: '*want* exprime un désir, pas une action.'
+  - type: conc
+    titre: Correction
+    texte: <mark>I want a pizza.</mark>

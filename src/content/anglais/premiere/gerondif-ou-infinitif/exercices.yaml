@@ -1,0 +1,40 @@
+exercices:
+- titre: Choisir
+  difficulte: 1
+  type: application
+  enonce: |
+    *I enjoy (read). I've decided (learn) Spanish.*
+  indice: Verbe introducteur.
+  etapes:
+  - type: calcul
+    titre: Le choix
+    texte: enjoy + -ing, decide + to.
+  - type: conc
+    titre: Réponse
+    texte: <mark>I enjoy reading. I've decided to learn Spanish.</mark>
+- titre: Changement de sens
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : *N'oublie pas de fermer la porte. / Je me souviens d'avoir fermé la porte.*
+  indice: remember.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Action à faire → to. Souvenir → -ing.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Remember to lock the door. / I remember locking the door.</mark>
+- titre: Look forward to
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *I look forward to hear from you.*
+  indice: to préposition.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Infinitif après une préposition.
+  - type: conc
+    titre: Correction
+    texte: <mark>I look forward to hearing from you.</mark>

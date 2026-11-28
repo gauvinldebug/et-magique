@@ -1,0 +1,46 @@
+questions:
+- question: 'Première étape devant un texte :'
+  choix:
+  - repérer source, titre et type
+  - traduire la première phrase
+  - chercher tous les mots inconnus
+  - résumer
+  bonne: 0
+  explication: Les indices.
+  revoir: cours
+- question: '*library* signifie…'
+  choix:
+  - bibliothèque
+  - librairie
+  - liberté
+  - livre
+  bonne: 0
+  explication: Faux ami.
+  revoir: cours
+- question: '*unhelpful* signifie…'
+  choix:
+  - pas serviable
+  - très serviable
+  - aidé
+  - aide
+  bonne: 0
+  explication: un + help + ful.
+  revoir: cours
+- question: 'Les 5 W :'
+  choix:
+  - who, what, where, when, why
+  - which, what, word, with, would
+  - who, which, while, whose, way
+  - what, want, will, was, were
+  bonne: 0
+  explication: Questions de base.
+  revoir: cours
+- question: '*However* indique…'
+  choix:
+  - une opposition
+  - une cause
+  - un exemple
+  - une conclusion
+  bonne: 0
+  explication: Virage.
+  revoir: cours

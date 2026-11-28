@@ -1,0 +1,46 @@
+questions:
+- question: '« Je suis en train de lire » :'
+  choix:
+  - I'm reading.
+  - I read.
+  - I reading.
+  - I'm read.
+  bonne: 0
+  explication: be + -ing.
+  revoir: cours
+- question: '*run* en -ing :'
+  choix:
+  - running
+  - runing
+  - runeing
+  - runnning
+  bonne: 0
+  explication: Consonne doublée.
+  revoir: cours
+- question: 'Phrase correcte :'
+  choix:
+  - I like this song.
+  - I'm liking this song.
+  - I liking this song.
+  - I am like this song.
+  bonne: 0
+  explication: Verbe d'état.
+  revoir: cours
+- question: 'Indice du be + -ing :'
+  choix:
+  - at the moment
+  - every day
+  - usually
+  - never
+  bonne: 0
+  explication: Le moment présent.
+  revoir: cours
+- question: '*dance* en -ing :'
+  choix:
+  - dancing
+  - danceing
+  - dancking
+  - dancring
+  bonne: 0
+  explication: Le e tombe.
+  revoir: cours

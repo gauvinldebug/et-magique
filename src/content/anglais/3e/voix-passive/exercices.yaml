@@ -1,0 +1,40 @@
+exercices:
+- titre: Mettre au passif
+  difficulte: 1
+  type: application
+  enonce: |
+    *Somebody cleans the room every day.*
+  indice: Présent simple.
+  etapes:
+  - type: calcul
+    titre: La transformation
+    texte: the room devient sujet, is + cleaned, somebody disparaît.
+  - type: conc
+    titre: Réponse
+    texte: <mark>The room is cleaned every day.</mark>
+- titre: Avec l'agent
+  difficulte: 2
+  type: methode
+  enonce: |
+    *Leonardo da Vinci painted the Mona Lisa.*
+  indice: L'agent est important.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Prétérit → was + participe, agent avec by.
+  - type: conc
+    titre: Réponse
+    texte: <mark>The Mona Lisa was painted by Leonardo da Vinci.</mark>
+- titre: Traduire on
+  difficulte: 2
+  type: piege
+  enonce: |
+    Traduire : *On m'a offert un livre.*
+  indice: Pas de one.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Traduire « on » par *one* ou *we*.
+  - type: conc
+    titre: Correction
+    texte: <mark>I was given a book.</mark>

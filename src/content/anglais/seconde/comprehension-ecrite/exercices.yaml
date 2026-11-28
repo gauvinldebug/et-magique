@@ -1,0 +1,40 @@
+exercices:
+- titre: Deviner un mot
+  difficulte: 1
+  type: application
+  enonce: |
+    *The children were starving: they hadn't eaten for three days.* Que signifie *starving* ?
+  indice: Le contexte.
+  etapes:
+  - type: calcul
+    titre: L'indice
+    texte: Pas mangé depuis trois jours.
+  - type: conc
+    titre: Réponse
+    texte: <mark>starving = affamés, mourant de faim.</mark>
+- titre: Les 5 W
+  difficulte: 2
+  type: methode
+  enonce: |
+    *Last Monday, firefighters rescued a cat stuck on a roof in Leeds.* Repérer les 5 W.
+  indice: who, what, where, when, why.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Une information par question.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Who : des pompiers. What : sauvetage d''un chat. Where : Leeds. When : lundi dernier. Why : il était coincé sur un toit.</mark>'
+- titre: Faux ami
+  difficulte: 2
+  type: piege
+  enonce: |
+    *She is a very sensible girl.* Un élève traduit « très sensible ». Corriger.
+  indice: Faux ami.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: sensible = raisonnable.
+  - type: conc
+    titre: Correction
+    texte: <mark>C'est une fille très raisonnable. (sensible en français = sensitive)</mark>

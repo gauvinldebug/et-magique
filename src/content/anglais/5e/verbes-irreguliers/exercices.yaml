@@ -1,0 +1,40 @@
+exercices:
+- titre: Compléter
+  difficulte: 1
+  type: application
+  enonce: |
+    Mettre au prétérit : *Last Saturday we (go) to the beach and I (eat) an ice cream.*
+  indice: Deux irréguliers.
+  etapes:
+  - type: calcul
+    titre: Les formes
+    texte: go → went, eat → ate.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Last Saturday we went to the beach and I ate an ice cream.</mark>
+- titre: Classer
+  difficulte: 2
+  type: methode
+  enonce: |
+    Classer par famille : *think, sing, put, bring, drink, cut.*
+  indice: Trois familles.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Regarder la voyelle et la terminaison.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>-ought : think, bring. i-a-u : sing, drink. A-A-A : put, cut.</mark>'
+- titre: Bought ou brought
+  difficulte: 2
+  type: piege
+  enonce: |
+    *I brought a new phone at the shop.* Corriger.
+  indice: Acheter ou apporter ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confusion de deux verbes proches.
+  - type: conc
+    titre: Correction
+    texte: <mark>I bought a new phone at the shop. (buy, bought, bought)</mark>

@@ -1,0 +1,46 @@
+questions:
+- question: '« Pourquoi » :'
+  choix:
+  - why
+  - who
+  - where
+  - when
+  bonne: 0
+  explication: why.
+  revoir: cours
+- question: 'Question correcte :'
+  choix:
+  - Where do you live?
+  - Where you live?
+  - Where live you?
+  - Where does you live?
+  bonne: 0
+  explication: Aux + sujet + verbe.
+  revoir: cours
+- question: '« Combien de livres ? » :'
+  choix:
+  - How many books?
+  - How much books?
+  - How books?
+  - How many book?
+  bonne: 0
+  explication: Dénombrable.
+  revoir: cours
+- question: '« À qui est ce sac ? » :'
+  choix:
+  - Whose bag is this?
+  - Who's bag is this?
+  - Who bag is this?
+  - Which bag is this?
+  bonne: 0
+  explication: whose.
+  revoir: cours
+- question: 'Question sur le sujet :'
+  choix:
+  - Who called you?
+  - Who did call you?
+  - Who does called you?
+  - Who you called?
+  bonne: 0
+  explication: Pas d'auxiliaire.
+  revoir: cours

@@ -1,0 +1,46 @@
+questions:
+- question: '*You should have told me* exprime…'
+  choix:
+  - un reproche
+  - une obligation présente
+  - une déduction
+  - une capacité
+  bonne: 0
+  explication: Il aurait fallu.
+  revoir: cours
+- question: 'Déduction quasi certaine :'
+  choix:
+  - must have
+  - should have
+  - could have
+  - would have
+  bonne: 0
+  explication: Ça a dû.
+  revoir: cours
+- question: '*He can''t have done it* :'
+  choix:
+  - c'est impossible qu'il l'ait fait
+  - il n'a pas pu le faire faute de temps
+  - il ne devait pas le faire
+  - il ne veut pas le faire
+  bonne: 0
+  explication: Impossibilité.
+  revoir: cours
+- question: 'Obligation passée :'
+  choix:
+  - had to
+  - must have
+  - should have
+  - might have
+  bonne: 0
+  explication: Il a fallu.
+  revoir: cours
+- question: 'Forme écrite correcte :'
+  choix:
+  - could have
+  - could of
+  - could has
+  - could had
+  bonne: 0
+  explication: have + PP.
+  revoir: cours

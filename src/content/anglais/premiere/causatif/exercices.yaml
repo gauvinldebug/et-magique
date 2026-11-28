@@ -1,0 +1,40 @@
+exercices:
+- titre: Faire faire
+  difficulte: 1
+  type: application
+  enonce: |
+    Traduire : *Je vais faire réparer ma voiture.*
+  indice: Un service.
+  etapes:
+  - type: calcul
+    titre: La construction
+    texte: have + objet + participe passé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>I'm going to have my car repaired.</mark>
+- titre: Obliger ou permettre
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : *Le prof nous a fait réécrire l'essai, mais il nous a laissés utiliser un dictionnaire.*
+  indice: make puis let.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Obligation → made + base. Permission → let + base.
+  - type: conc
+    titre: Réponse
+    texte: <mark>The teacher made us rewrite the essay, but he let us use a dictionary.</mark>
+- titre: Le to en trop
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *My mum made me to clean the kitchen.*
+  indice: Actif.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: to après make à l'actif.
+  - type: conc
+    titre: Correction
+    texte: <mark>My mum made me clean the kitchen.</mark>

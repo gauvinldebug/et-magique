@@ -1,0 +1,40 @@
+exercices:
+- titre: Ce que
+  difficulte: 1
+  type: application
+  enonce: |
+    Traduire : *Ce qui m'inquiète, c'est le prix.*
+  indice: what.
+  etapes:
+  - type: calcul
+    titre: La phrase
+    texte: Ce qui → what.
+  - type: conc
+    titre: Réponse
+    texte: <mark>What worries me is the price.</mark>
+- titre: Explicative
+  difficulte: 2
+  type: methode
+  enonce: |
+    Relier : *London is the capital of England. It has nine million inhabitants.*
+  indice: Information en plus.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Virgules + which, pas that.
+  - type: conc
+    titre: Réponse
+    texte: <mark>London, which has nine million inhabitants, is the capital of England.</mark>
+- titre: Which ou what
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *I can't believe which he said.*
+  indice: Ce que.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: which à la place de what.
+  - type: conc
+    titre: Correction
+    texte: <mark>I can't believe what he said.</mark>

@@ -1,0 +1,46 @@
+questions:
+- question: 'Expression d''opposition :'
+  choix:
+  - On the other hand
+  - Furthermore
+  - For instance
+  - To sum up
+  bonne: 0
+  explication: Opposition.
+  revoir: cours
+- question: '« Je pense que oui » :'
+  choix:
+  - I think so.
+  - I think that yes.
+  - I think yes.
+  - I so think.
+  bonne: 0
+  explication: I think so.
+  revoir: cours
+- question: Un paragraphe contient…
+  choix:
+  - une idée, un argument, un exemple
+  - une seule phrase
+  - seulement des exemples
+  - la conclusion générale
+  bonne: 0
+  explication: Le hamburger.
+  revoir: cours
+- question: 'Phrase correcte :'
+  choix:
+  - Life is beautiful.
+  - The life is beautiful.
+  - A life is beautiful.
+  - Lifes are beautiful.
+  bonne: 0
+  explication: Pas d'article.
+  revoir: cours
+- question: 'Pour conclure :'
+  choix:
+  - All things considered
+  - Moreover
+  - For example
+  - Firstly
+  bonne: 0
+  explication: Conclusion.
+  revoir: cours

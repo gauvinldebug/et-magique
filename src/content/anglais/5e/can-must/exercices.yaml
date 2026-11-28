@@ -1,0 +1,40 @@
+exercices:
+- titre: Compléter
+  difficulte: 1
+  type: application
+  enonce: |
+    Compléter avec can ou must : *I … play the guitar. You … be quiet in the library.*
+  indice: Capacité puis obligation.
+  etapes:
+  - type: calcul
+    titre: Les sens
+    texte: Savoir jouer → can. Règle de la bibliothèque → must.
+  - type: conc
+    titre: Réponse
+    texte: <mark>I can play the guitar. You must be quiet in the library.</mark>
+- titre: Le règlement
+  difficulte: 2
+  type: methode
+  enonce: |
+    Écrire deux règles du collège : une obligation, une interdiction.
+  indice: must / mustn't.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: must + base pour l'obligation, mustn't + base pour l'interdit.
+  - type: conc
+    titre: Exemple
+    texte: <mark>You must arrive on time. You mustn't eat in class.</mark>
+- titre: Mustn't ou don't have to
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Tu n'es pas obligé de venir » se traduit *You mustn't come*. Vrai ou faux ?
+  indice: Interdit ou facultatif ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Mustn't interdit.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Faux : You don''t have to come.</mark>'

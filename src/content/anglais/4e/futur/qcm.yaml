@@ -1,0 +1,46 @@
+questions:
+- question: 'Décision prise sur le moment :'
+  choix:
+  - I'll take it.
+  - I'm going to take it.
+  - I take it.
+  - I'm taking it tomorrow.
+  bonne: 0
+  explication: Will.
+  revoir: cours
+- question: '*It''s going to rain* suppose…'
+  choix:
+  - un indice visible
+  - une décision
+  - une promesse
+  - un rendez-vous
+  bonne: 0
+  explication: Les nuages.
+  revoir: cours
+- question: 'Négation de *will* :'
+  choix:
+  - won't
+  - willn't
+  - don't will
+  - will no
+  bonne: 0
+  explication: will not.
+  revoir: cours
+- question: 'Phrase correcte :'
+  choix:
+  - As soon as I get home, I'll call you.
+  - As soon as I will get home, I'll call you.
+  - As soon as I'll get home, I call you.
+  - As soon I get home, I calling you.
+  bonne: 0
+  explication: Présent après as soon as.
+  revoir: cours
+- question: '*I''m seeing the dentist on Friday* exprime…'
+  choix:
+  - un rendez-vous prévu
+  - une prédiction
+  - une habitude
+  - une action passée
+  bonne: 0
+  explication: Be + -ing.
+  revoir: cours

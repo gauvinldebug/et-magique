@@ -1,0 +1,40 @@
+exercices:
+- titre: Croiser
+  difficulte: 1
+  type: application
+  enonce: |
+    Doc A : un article sur la baisse de la lecture chez les ados. Doc B : une photo d'ados lisant sur écran. Trouver une idée commune.
+  indice: Lecture et écrans.
+  etapes:
+  - type: calcul
+    titre: Le croisement
+    texte: 'A : on lit moins de livres. B : on lit autrement.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les deux documents montrent que la lecture change de support plus qu'elle ne disparaît.</mark>
+- titre: Un plan
+  difficulte: 2
+  type: methode
+  enonce: |
+    Question : *How do these documents present the impact of tourism?* Proposer un plan.
+  indice: Par idées.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Deux parties thématiques, chaque document mobilisé plusieurs fois.
+  - type: conc
+    titre: Exemple
+    texte: <mark>I. A source of wealth and exchange (docs A, C). II. A threat to local life and the environment (docs B, C).</mark>
+- titre: Plan par document
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève écrit : *Document 1 says… Document 2 says… Document 3 says…* Problème ?
+  indice: Croiser.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Juxtaposition de résumés.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il faut organiser par idées et faire dialoguer les documents dans chaque paragraphe.</mark>

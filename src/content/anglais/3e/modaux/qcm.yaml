@@ -1,0 +1,46 @@
+questions:
+- question: 'Conseil :'
+  choix:
+  - You should rest.
+  - You might rest.
+  - You would rest.
+  - You must to rest.
+  bonne: 0
+  explication: should.
+  revoir: cours
+- question: '*It might snow* exprime…'
+  choix:
+  - une possibilité
+  - une certitude
+  - une obligation
+  - un conseil
+  bonne: 0
+  explication: might.
+  revoir: cours
+- question: 'Passé de *must* :'
+  choix:
+  - had to
+  - musted
+  - must have
+  - mustn't
+  bonne: 0
+  explication: had to.
+  revoir: cours
+- question: 'Demande polie :'
+  choix:
+  - Could you open the door?
+  - Must you open the door?
+  - Should you open the door?
+  - Have you to open the door?
+  bonne: 0
+  explication: could.
+  revoir: cours
+- question: '*I''d like* ='
+  choix:
+  - I would like
+  - I had like
+  - I did like
+  - I should like to
+  bonne: 0
+  explication: Contraction.
+  revoir: cours

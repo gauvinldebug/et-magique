@@ -1,0 +1,46 @@
+questions:
+- question: 'Comparatif de *big* :'
+  choix:
+  - bigger
+  - biger
+  - more big
+  - biggest
+  bonne: 0
+  explication: Consonne doublée.
+  revoir: cours
+- question: 'Superlatif de *good* :'
+  choix:
+  - the best
+  - the goodest
+  - the better
+  - the most good
+  bonne: 0
+  explication: Irrégulier.
+  revoir: cours
+- question: '« Aussi grand que » :'
+  choix:
+  - as tall as
+  - so tall than
+  - as tall than
+  - more tall as
+  bonne: 0
+  explication: Égalité.
+  revoir: cours
+- question: 'Comparatif de *expensive* :'
+  choix:
+  - more expensive
+  - expensiver
+  - most expensive
+  - expensivest
+  bonne: 0
+  explication: Adjectif long.
+  revoir: cours
+- question: 'Comparatif de *bad* :'
+  choix:
+  - worse
+  - badder
+  - worst
+  - more bad
+  bonne: 0
+  explication: Irrégulier.
+  revoir: cours

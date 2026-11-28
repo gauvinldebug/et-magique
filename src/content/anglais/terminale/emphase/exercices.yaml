@@ -1,0 +1,40 @@
+exercices:
+- titre: Insister
+  difficulte: 1
+  type: application
+  enonce: |
+    Mettre l'accent : *I love this song.*
+  indice: Auxiliaire.
+  etapes:
+  - type: calcul
+    titre: La transformation
+    texte: do accentué + base.
+  - type: conc
+    titre: Réponse
+    texte: <mark>I do love this song.</mark>
+- titre: Phrase clivée
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : *Ce que je ne comprends pas, c'est pourquoi il est parti.*
+  indice: What… is.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: What + proposition + is + élément mis en relief.
+  - type: conc
+    titre: Réponse
+    texte: <mark>What I don't understand is why he left.</mark>
+- titre: L'inversion
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Rarely I have seen such a beautiful place.*
+  indice: Adverbe négatif en tête.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Pas d'inversion.
+  - type: conc
+    titre: Correction
+    texte: <mark>Rarely have I seen such a beautiful place.</mark>

@@ -1,0 +1,40 @@
+exercices:
+- titre: Regret présent
+  difficulte: 1
+  type: application
+  enonce: |
+    Traduire : *J'aimerais savoir nager.*
+  indice: wish + prétérit.
+  etapes:
+  - type: calcul
+    titre: La phrase
+    texte: Situation présente → could.
+  - type: conc
+    titre: Réponse
+    texte: <mark>I wish I could swim.</mark>
+- titre: Regret passé
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : *Si seulement je n'avais pas dit ça !*
+  indice: if only + pluperfect.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Regret d'une action passée → had + PP.
+  - type: conc
+    titre: Réponse
+    texte: <mark>If only I hadn't said that!</mark>
+- titre: Wish ou hope
+  difficulte: 2
+  type: piege
+  enonce: |
+    *I wish you will pass your exam.* Corriger.
+  indice: Vœu réalisable.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: wish pour un espoir réel.
+  - type: conc
+    titre: Correction
+    texte: <mark>I hope you pass (ou will pass) your exam.</mark>

@@ -1,0 +1,40 @@
+exercices:
+- titre: Conseiller
+  difficulte: 1
+  type: application
+  enonce: |
+    Donner un conseil à un ami fatigué.
+  indice: should + base.
+  etapes:
+  - type: calcul
+    titre: La phrase
+    texte: Conseil → should.
+  - type: conc
+    titre: Réponse
+    texte: <mark>You should go to bed earlier.</mark>
+- titre: Must ou have to
+  difficulte: 2
+  type: methode
+  enonce: |
+    Choisir : *At my school, we (must / have to) wear a uniform.*
+  indice: Qui impose ?
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: La règle vient de l'école → have to.
+  - type: conc
+    titre: Réponse
+    texte: <mark>At my school, we have to wear a uniform.</mark>
+- titre: Le passé de must
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Yesterday I musted get up at 6.*
+  indice: must n'a pas de passé.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Modal conjugué.
+  - type: conc
+    titre: Correction
+    texte: <mark>Yesterday I had to get up at 6.</mark>

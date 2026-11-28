@@ -1,0 +1,46 @@
+questions:
+- question: '*I did tell you!* exprime…'
+  choix:
+  - l'insistance
+  - le futur
+  - le doute
+  - une question
+  bonne: 0
+  explication: Auxiliaire accentué.
+  revoir: cours
+- question: 'Inversion correcte :'
+  choix:
+  - Never have I felt so tired.
+  - Never I have felt so tired.
+  - Never I felt so tired have.
+  - Have never I felt so tired.
+  bonne: 0
+  explication: Aux + sujet.
+  revoir: cours
+- question: '« C''est Marie qui a gagné » :'
+  choix:
+  - It was Marie who won.
+  - It was Marie which won.
+  - Is Marie that won.
+  - Marie it was won.
+  bonne: 0
+  explication: Clivée.
+  revoir: cours
+- question: '*Not only … but also* :'
+  choix:
+  - Not only did she sing, but she also danced.
+  - Not only she sang, but also danced she.
+  - Not only sang she, but she danced also.
+  - Not only she did sing but also.
+  bonne: 0
+  explication: Inversion.
+  revoir: cours
+- question: '*What I need is sleep* met en relief…'
+  choix:
+  - sleep
+  - I
+  - need
+  - what
+  bonne: 0
+  explication: Ce dont j'ai besoin.
+  revoir: cours

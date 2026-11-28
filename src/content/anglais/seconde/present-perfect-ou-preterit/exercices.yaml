@@ -1,0 +1,40 @@
+exercices:
+- titre: Choisir
+  difficulte: 1
+  type: application
+  enonce: |
+    *I (lose) my keys. I can't get in.* / *I (lose) my keys last week.*
+  indice: Résultat présent ou date ?
+  etapes:
+  - type: calcul
+    titre: Le choix
+    texte: Conséquence actuelle → present perfect. last week → prétérit.
+  - type: conc
+    titre: Réponse
+    texte: <mark>I've lost my keys. / I lost my keys last week.</mark>
+- titre: Durée
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : *Ça fait deux heures que je révise.*
+  indice: Activité qui dure jusqu'à maintenant.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: present perfect be + -ing + for.
+  - type: conc
+    titre: Réponse
+    texte: <mark>I've been revising for two hours.</mark>
+- titre: Le passé composé
+  difficulte: 2
+  type: piege
+  enonce: |
+    Traduire : *Il a appelé il y a dix minutes.*
+  indice: ago.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Calquer le passé composé.
+  - type: conc
+    titre: Correction
+    texte: <mark>He called ten minutes ago.</mark>

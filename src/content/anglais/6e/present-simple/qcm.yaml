@@ -1,0 +1,46 @@
+questions:
+- question: 'Phrase correcte :'
+  choix:
+  - He plays football.
+  - He play football.
+  - He playes football.
+  - He do play football.
+  bonne: 0
+  explication: -s à la 3e personne.
+  revoir: cours
+- question: La négation de *She likes tea* est…
+  choix:
+  - She doesn't like tea.
+  - She doesn't likes tea.
+  - She don't like tea.
+  - She not likes tea.
+  bonne: 0
+  explication: Doesn't + verbe de base.
+  revoir: cours
+- question: '*study* à la 3e personne :'
+  choix:
+  - studies
+  - studys
+  - studyes
+  - study
+  bonne: 0
+  explication: Consonne + y → ies.
+  revoir: cours
+- question: 'Place de *always* :'
+  choix:
+  - I always get up early.
+  - I get always up early.
+  - Always I get up early.
+  - I get up early always.
+  bonne: 0
+  explication: Avant le verbe.
+  revoir: cours
+- question: Le présent simple sert à exprimer…
+  choix:
+  - une habitude
+  - une action en cours
+  - une action terminée
+  - un projet précis
+  bonne: 0
+  explication: Ce qui revient régulièrement.
+  revoir: cours

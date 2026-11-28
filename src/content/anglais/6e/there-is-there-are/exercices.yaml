@@ -1,0 +1,40 @@
+exercices:
+- titre: Compléter
+  difficulte: 1
+  type: application
+  enonce: |
+    Compléter : *… a desk in my room. … two windows.*
+  indice: Singulier puis pluriel.
+  etapes:
+  - type: calcul
+    titre: Les formes
+    texte: '*a desk* → there is. *two windows* → there are.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>There's a desk in my room. There are two windows.</mark>
+- titre: Décrire une scène
+  difficulte: 2
+  type: methode
+  enonce: |
+    Décrire en deux phrases : un chat sous la table, des livres sur l'étagère.
+  indice: there is / there are + préposition.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Nommer l'objet, puis le situer.
+  - type: conc
+    titre: Réponse
+    texte: <mark>There's a cat under the table. There are some books on the shelf.</mark>
+- titre: Il y a deux ans
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *There is two years, I lived in Paris.*
+  indice: Durée écoulée.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: « Il y a » de temps n'est pas there is.
+  - type: conc
+    titre: Correction
+    texte: <mark>Two years ago, I lived in Paris.</mark>
