@@ -16,41 +16,67 @@ suivant: nutrition-des-vegetaux
 
 ## Le problème
 
-Un poisson sorti de l'eau s'asphyxie, alors qu'il y a beaucoup de dioxygène dans l'air. Et toi, tu ne peux pas respirer sous l'eau. Pourquoi ?
+Un poisson sorti de l'eau meurt asphyxié, alors qu'il y a plus de dioxygène dans l'air que dans l'eau. Un humain se noie dans l'eau. Pourquoi chacun ne peut-il respirer que dans son milieu ?
 
 ## L'idée : le guichet d'échange
 
 Respirer, c'est passer à un guichet : on donne du dioxyde de carbone, on reçoit du dioxygène. Chaque être vivant a son propre guichet, adapté à son milieu : les poumons pour l'air, les branchies pour l'eau. Un guichet fait pour l'eau ne fonctionne pas dans l'air, et l'inverse.
 
-## Respirer, c'est échanger
-
 <div class="encadre">
 
-Tous les êtres vivants respirent : ils **prélèvent du dioxygène** (O₂) dans leur milieu et **rejettent du dioxyde de carbone** (CO₂).
+**Respiration** : échange de gaz entre l'être vivant et son milieu. L'être vivant **prélève du dioxygène** et **rejette du dioxyde de carbone**.
+**Organe respiratoire** : organe où se fait cet échange (poumons, branchies, trachées, peau).
 
-On le montre avec de l'**eau de chaux**, qui se trouble en présence de CO₂.
+</div>
+
+## Respirer, c'est échanger
+
+Tous les êtres vivants respirent : animaux, plantes, champignons, microorganismes. On le prouve avec deux tests :
+
+<div class="etape o">
+
+- L'**eau de chaux** se trouble en présence de dioxyde de carbone : souffle dans de l'eau de chaux avec une paille, elle devient laiteuse.
+- Un **capteur de dioxygène** dans un bocal fermé contenant des grillons ou des graines en germination montre que le taux de dioxygène baisse.
 
 </div>
 
 ## Des organes adaptés au milieu
 
-| Milieu | Organe | Exemples |
+| Organe | Milieu | Exemples |
 |---|---|---|
-| air | poumons | mammifères, oiseaux |
-| air | trachées (tubes) | insectes |
-| eau | branchies | poissons, têtards |
-| air ou eau | peau fine et humide | grenouille, ver de terre |
-| air | stomates (petits trous des feuilles) | plantes |
+| Poumons | air | mammifères, oiseaux |
+| Branchies | eau | poissons, têtards, moules |
+| Trachées | air | insectes |
+| Peau | air ou eau | grenouille, ver de terre |
 
-<mark>Tous ces organes ont une grande surface, une paroi très fine et sont bien irrigués</mark> : ça facilite les échanges.
+Tous ces organes ont un point commun : une **grande surface d'échange**, **fine** et **très irriguée** par le sang. Les poumons humains contiennent des centaines de millions d'alvéoles, dont la surface totale déplierait celle d'un terrain de tennis.
+
+Les **branchies** sont faites de lamelles fines qui flottent dans l'eau. Hors de l'eau, elles se collent les unes aux autres et la surface d'échange s'effondre : le poisson s'asphyxie.
 
 ## Le dioxygène dans l'eau
 
-L'eau contient beaucoup moins de dioxygène que l'air, et d'autant moins qu'elle est chaude ou polluée. Une rivière froide et agitée est riche en dioxygène : on y trouve des truites. Une mare chaude et stagnante en contient peu : seuls des animaux peu exigeants y vivent.
+Un litre d'air contient environ 210 mL de dioxygène ; un litre d'eau, quelques millilitres seulement. Et plus l'eau est **chaude**, moins elle en contient. C'est pourquoi les poissons souffrent en été dans les rivières chaudes et peu profondes, et viennent respirer en surface.
+
+| Température de l'eau | Dioxygène dissous |
+|---|---|
+| 0 °C | environ 14 mg/L |
+| 20 °C | environ 9 mg/L |
+| 30 °C | environ 7,5 mg/L |
+
+## Exemple guidé
+
+On place un poisson rouge dans un bocal d'eau à 20 °C, puis dans le même bocal réchauffé à 28 °C. Ses mouvements de branchies passent de 60 à 110 par minute. Explique.
+
+1. L'eau plus chaude contient moins de dioxygène.
+2. Pour en prélever autant, le poisson fait passer plus d'eau sur ses branchies.
+3. Son rythme respiratoire augmente.
+
+## Retour au problème
+
+<mark>Chaque organe respiratoire est adapté à un milieu</mark>. Les branchies du poisson s'effondrent dans l'air ; les poumons de l'humain ne peuvent pas extraire le dioxygène de l'eau et se remplissent de liquide.
 
 ## Les pièges
 
 - Les plantes respirent aussi, jour et nuit.
-- Le poisson respire le dioxygène dissous, pas l'eau elle-même.
-- Respirer, ce n'est pas seulement inspirer : c'est un échange de gaz.
-- L'eau de chaux détecte le CO₂, pas le dioxygène.
+- La respiration est un échange de gaz : il y a toujours une entrée et une sortie.
+- Plus l'eau est chaude, moins elle contient de dioxygène.
