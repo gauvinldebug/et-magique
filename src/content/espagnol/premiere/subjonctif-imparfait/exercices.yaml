@@ -1,0 +1,40 @@
+exercices:
+- titre: Former
+  difficulte: 1
+  type: application
+  enonce: |
+    Subjonctif imparfait, yo : *hablar, comer, ser.*
+  indice: hablaron, comieron, fueron.
+  etapes:
+  - type: calcul
+    titre: Les formes
+    texte: habla-ra, comie-ra, fue-ra.
+  - type: conc
+    titre: Réponse
+    texte: <mark>hablara, comiera, fuera.</mark>
+- titre: Concordance
+  difficulte: 2
+  type: methode
+  enonce: |
+    Mettre au passé : *Mis padres quieren que estudie medicina.*
+  indice: Écho.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: querían → subjonctif imparfait.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Mis padres querían que estudiara medicina.</mark>
+- titre: Que venga
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Le pedí que me ayude.*
+  indice: Principale au passé simple.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Pas de concordance.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le pedí que me ayudara.</mark>

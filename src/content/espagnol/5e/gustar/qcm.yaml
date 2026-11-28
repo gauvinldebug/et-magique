@@ -1,0 +1,46 @@
+questions:
+- question: '« J''aime les chiens » :'
+  choix:
+  - Me gustan los perros.
+  - Me gusta los perros.
+  - Yo gusto los perros.
+  - Me gustan el perro.
+  bonne: 0
+  explication: Pluriel.
+  revoir: cours
+- question: '« Il aime lire » :'
+  choix:
+  - Le gusta leer.
+  - Le gustan leer.
+  - Él gusta leer.
+  - Se gusta leer.
+  bonne: 0
+  explication: 'Infinitif : gusta.'
+  revoir: cours
+- question: '« Moi non plus » :'
+  choix:
+  - A mí tampoco.
+  - A mí también.
+  - Yo no también.
+  - A mí no.
+  bonne: 0
+  explication: tampoco.
+  revoir: cours
+- question: '« J''adore les films » :'
+  choix:
+  - Me encantan las películas.
+  - Me encanta las películas.
+  - Encanto las películas.
+  - Yo encantan las películas.
+  bonne: 0
+  explication: Comme gustar.
+  revoir: cours
+- question: '*Nos gusta* : à qui ça plaît ?'
+  choix:
+  - à nous
+  - à vous
+  - à eux
+  - à toi
+  bonne: 0
+  explication: nos.
+  revoir: cours

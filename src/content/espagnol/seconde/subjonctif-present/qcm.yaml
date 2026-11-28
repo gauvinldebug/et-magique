@@ -1,0 +1,46 @@
+questions:
+- question: 'Subjonctif de *hablar*, yo :'
+  choix:
+  - hable
+  - habla
+  - hablé
+  - hablo
+  bonne: 0
+  explication: -ar → e.
+  revoir: cours
+- question: 'Subjonctif de *ser*, él :'
+  choix:
+  - sea
+  - es
+  - fuera
+  - sere
+  bonne: 0
+  explication: Irrégulier.
+  revoir: cours
+- question: '*Ojalá* est suivi…'
+  choix:
+  - du subjonctif
+  - de l'indicatif
+  - de l'infinitif
+  - du futur
+  bonne: 0
+  explication: Souhait.
+  revoir: cours
+- question: 'Subjonctif de *tener*, nosotros :'
+  choix:
+  - tengamos
+  - tenemos
+  - tienamos
+  - tenamos
+  bonne: 0
+  explication: Base teng-.
+  revoir: cours
+- question: '« Je ne crois pas qu''il vienne » :'
+  choix:
+  - No creo que venga.
+  - No creo que viene.
+  - No creo que vendrá.
+  - No creo venga.
+  bonne: 0
+  explication: Négation + subjonctif.
+  revoir: cours

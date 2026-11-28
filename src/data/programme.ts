@@ -603,4 +603,42 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'oral-en-continu', titre: 'Méthode : la prise de parole en continu' },
     ],
   },
+  espagnol: {
+    '5e': [
+      { slug: 'prononciation-et-accent', titre: 'La prononciation et l\'accent tonique' },
+      { slug: 'present-reguliers', titre: 'Le présent des verbes réguliers' },
+      { slug: 'ser-et-estar', titre: 'Ser et estar' },
+      { slug: 'gustar', titre: 'Gustar et les goûts' },
+    ],
+    '4e': [
+      { slug: 'diphtongue', titre: 'Les verbes à diphtongue' },
+      { slug: 'estar-gerondif', titre: 'Estar + gérondif' },
+      { slug: 'obligation', titre: 'Exprimer l\'obligation' },
+      { slug: 'futur-proche', titre: 'Le futur proche : ir a' },
+    ],
+    '3e': [
+      { slug: 'preterit', titre: 'Le passé simple (pretérito indefinido)' },
+      { slug: 'imparfait', titre: 'L\'imparfait' },
+      { slug: 'futur', titre: 'Le futur' },
+      { slug: 'comparatif', titre: 'Le comparatif et le superlatif' },
+    ],
+    seconde: [
+      { slug: 'subjonctif-present', titre: 'Le subjonctif présent' },
+      { slug: 'imperatif', titre: 'L\'impératif et la défense' },
+      { slug: 'perfecto-ou-indefinido', titre: 'Passé composé ou passé simple ?' },
+      { slug: 'pronoms-complements', titre: 'Les pronoms compléments et l\'enclise' },
+    ],
+    premiere: [
+      { slug: 'subjonctif-imparfait', titre: 'Le subjonctif imparfait et la concordance' },
+      { slug: 'hypothese', titre: 'L\'hypothèse avec si' },
+      { slug: 'por-et-para', titre: 'Por et para' },
+      { slug: 'traduire-on', titre: 'Traduire « on » et « devenir »' },
+    ],
+    terminale: [
+      { slug: 'cuando-subjonctif', titre: 'Cuando + subjonctif' },
+      { slug: 'discours-indirect', titre: 'Le discours indirect' },
+      { slug: 'axes-culturels', titre: 'Les axes culturels en espagnol' },
+      { slug: 'expression-ecrite', titre: 'Méthode : rédiger en espagnol' },
+    ],
+  },
 };

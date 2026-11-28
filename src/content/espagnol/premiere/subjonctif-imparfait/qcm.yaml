@@ -1,0 +1,46 @@
+questions:
+- question: 'Base du subjonctif imparfait :'
+  choix:
+  - 3e personne du pluriel du passé simple
+  - l'infinitif
+  - le yo du présent
+  - le participe
+  bonne: 0
+  explication: -ron.
+  revoir: cours
+- question: 'Subjonctif imparfait de *tener*, yo :'
+  choix:
+  - tuviera
+  - teniera
+  - tenga
+  - tuvera
+  bonne: 0
+  explication: tuvieron.
+  revoir: cours
+- question: '*Quería que tú …*'
+  choix:
+  - vinieras
+  - vengas
+  - vienes
+  - vendrás
+  bonne: 0
+  explication: Concordance.
+  revoir: cours
+- question: '*nosotros*, *hablar* :'
+  choix:
+  - habláramos
+  - hablaramos
+  - hablaremos
+  - hablemos
+  bonne: 0
+  explication: Accent.
+  revoir: cours
+- question: 'Autre forme de *fuera* :'
+  choix:
+  - fuese
+  - fue
+  - sea
+  - fuere
+  bonne: 0
+  explication: -se.
+  revoir: cours

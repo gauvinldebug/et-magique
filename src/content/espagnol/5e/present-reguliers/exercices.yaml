@@ -1,0 +1,40 @@
+exercices:
+- titre: Conjuguer
+  difficulte: 1
+  type: application
+  enonce: |
+    Conjuguer : *(nosotros) estudiar, (ella) comer, (yo) vivir.*
+  indice: Groupe du verbe.
+  etapes:
+  - type: calcul
+    titre: Les formes
+    texte: '-ar : amos. -er : e. -ir : o.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>estudiamos, come, vivo.</mark>
+- titre: Vouvoyer
+  difficulte: 2
+  type: methode
+  enonce: |
+    Demander poliment à un adulte s'il parle anglais.
+  indice: usted.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: usted + 3e personne.
+  - type: conc
+    titre: Réponse
+    texte: <mark>¿Usted habla inglés?</mark>
+- titre: Le pronom en trop
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève écrit systématiquement *Yo como, yo bebo, yo vivo.* Que corriger ?
+  indice: La terminaison suffit.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Pronom inutile.
+  - type: conc
+    titre: Correction
+    texte: <mark>Como, bebo, vivo. Yo seulement pour insister.</mark>

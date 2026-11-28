@@ -1,0 +1,46 @@
+questions:
+- question: '« Je le lui dis » :'
+  choix:
+  - Se lo digo.
+  - Le lo digo.
+  - Lo le digo.
+  - Se le digo lo.
+  bonne: 0
+  explication: le → se.
+  revoir: cours
+- question: 'Avec un infinitif :'
+  choix:
+  - Quiero comprarlo.
+  - Quiero lo comprar.
+  - Lo quiero compra.
+  - Quiero compralo lo.
+  bonne: 0
+  explication: Enclise.
+  revoir: cours
+- question: '« Je vois Marta » :'
+  choix:
+  - Veo a Marta.
+  - Veo Marta.
+  - La veo a la Marta.
+  - Veo de Marta.
+  bonne: 0
+  explication: a personnel.
+  revoir: cours
+- question: 'Impératif + deux pronoms :'
+  choix:
+  - Dámelo.
+  - Dame lo.
+  - Me lo da.
+  - Dalo me.
+  bonne: 0
+  explication: Accent.
+  revoir: cours
+- question: 'Ordre des pronoms :'
+  choix:
+  - COI puis COD
+  - COD puis COI
+  - indifférent
+  - COD seul
+  bonne: 0
+  explication: me lo.
+  revoir: cours

@@ -1,0 +1,46 @@
+questions:
+- question: '« Je suis français » :'
+  choix:
+  - Soy francés.
+  - Estoy francés.
+  - Es francés.
+  - Estoy de Francia.
+  bonne: 0
+  explication: Origine.
+  revoir: cours
+- question: '« Je suis fatigué » :'
+  choix:
+  - Estoy cansado.
+  - Soy cansado.
+  - Es cansado.
+  - Estás cansado.
+  bonne: 0
+  explication: État passager.
+  revoir: cours
+- question: '« Où es-tu ? » :'
+  choix:
+  - ¿Dónde estás?
+  - ¿Dónde eres?
+  - ¿Dónde es?
+  - ¿Dónde soy?
+  bonne: 0
+  explication: Lieu.
+  revoir: cours
+- question: '*Es aburrido* :'
+  choix:
+  - il est ennuyeux
+  - il s'ennuie
+  - il est malade
+  - il est prêt
+  bonne: 0
+  explication: Caractère.
+  revoir: cours
+- question: '« Il est trois heures » :'
+  choix:
+  - Son las tres.
+  - Están las tres.
+  - Es tres.
+  - Está las tres.
+  bonne: 0
+  explication: 'Heure : ser.'
+  revoir: cours

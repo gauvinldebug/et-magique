@@ -1,0 +1,40 @@
+exercices:
+- titre: Choisir
+  difficulte: 1
+  type: application
+  enonce: |
+    Compléter : *Mi padre … médico. Hoy … cansado. … en el hospital.*
+  indice: Métier, état, lieu.
+  etapes:
+  - type: calcul
+    titre: Le choix
+    texte: métier → es. état → está. lieu → está.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Mi padre es médico. Hoy está cansado. Está en el hospital.</mark>
+- titre: Le sens
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : *Le gâteau est prêt. Ma sœur est intelligente.*
+  indice: listo.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: prêt = estar listo, intelligent = ser listo.
+  - type: conc
+    titre: Réponse
+    texte: <mark>El pastel está listo. Mi hermana es lista.</mark>
+- titre: Le lieu
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Barcelona es en Cataluña.*
+  indice: Lieu.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Lieu avec ser.
+  - type: conc
+    titre: Correction
+    texte: <mark>Barcelona está en Cataluña.</mark>

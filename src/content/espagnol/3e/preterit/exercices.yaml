@@ -1,0 +1,40 @@
+exercices:
+- titre: Raconter
+  difficulte: 1
+  type: application
+  enonce: |
+    *Ayer (yo) (comprar) un libro y (comer) con mis amigos.*
+  indice: Terminaisons de yo.
+  etapes:
+  - type: calcul
+    titre: Les formes
+    texte: -ar → é, -er → í.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ayer compré un libro y comí con mis amigos.</mark>
+- titre: Irréguliers
+  difficulte: 2
+  type: methode
+  enonce: |
+    *El verano pasado (nosotros) (ir) a Perú y (hacer) una excursión.*
+  indice: ir, hacer.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: ir → fuimos, hacer → hicimos.
+  - type: conc
+    titre: Réponse
+    texte: <mark>El verano pasado fuimos a Perú e hicimos una excursión.</mark>
+- titre: Le passé composé
+  difficulte: 2
+  type: piege
+  enonce: |
+    Traduire : *Hier, j'ai vu Laura.* Un élève écrit *Ayer he visto a Laura.*
+  indice: Marqueur ayer.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Calque du passé composé.
+  - type: conc
+    titre: Correction
+    texte: <mark>Ayer vi a Laura.</mark>

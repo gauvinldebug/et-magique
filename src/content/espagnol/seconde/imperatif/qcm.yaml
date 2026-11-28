@@ -1,0 +1,46 @@
+questions:
+- question: 'Impératif de *decir* (tú) :'
+  choix:
+  - di
+  - dice
+  - dime
+  - dé
+  bonne: 0
+  explication: Irrégulier.
+  revoir: cours
+- question: 'Défense de *hablar* (tú) :'
+  choix:
+  - no hables
+  - no habla
+  - no hablas
+  - no hablar
+  bonne: 0
+  explication: no + subjonctif.
+  revoir: cours
+- question: '« Assieds-toi » :'
+  choix:
+  - Siéntate.
+  - Te sienta.
+  - Siéntete.
+  - Te siéntate.
+  bonne: 0
+  explication: Enclise.
+  revoir: cours
+- question: 'Impératif *vosotros* de *comer* :'
+  choix:
+  - comed
+  - comáis
+  - comen
+  - comer
+  bonne: 0
+  explication: r → d.
+  revoir: cours
+- question: '*Ten cuidado* :'
+  choix:
+  - fais attention
+  - tiens soin de lui
+  - tu as fait attention
+  - il a peur
+  bonne: 0
+  explication: tener → ten.
+  revoir: cours

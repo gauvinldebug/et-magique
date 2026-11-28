@@ -1,0 +1,40 @@
+exercices:
+- titre: Hypothèse
+  difficulte: 1
+  type: application
+  enonce: |
+    Traduire : *Si j'étais toi, je partirais.*
+  indice: Porte entrouverte.
+  etapes:
+  - type: calcul
+    titre: La forme
+    texte: si + fuera, conditionnel me iría.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Si yo fuera tú, me iría.</mark>
+- titre: Irréel du passé
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : *Si tu m'avais appelé, je serais venu.*
+  indice: Porte fermée.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: si + hubieras llamado, habría venido.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Si me hubieras llamado, habría venido.</mark>
+- titre: Si tenía
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Si tenía más tiempo, leería más.*
+  indice: Hypothèse.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Imparfait de l'indicatif calqué du français.
+  - type: conc
+    titre: Correction
+    texte: <mark>Si tuviera más tiempo, leería más.</mark>

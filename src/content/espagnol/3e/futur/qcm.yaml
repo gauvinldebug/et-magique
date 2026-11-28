@@ -1,0 +1,46 @@
+questions:
+- question: '*hablar*, ellos, futur :'
+  choix:
+  - hablarán
+  - hablaran
+  - hablerán
+  - hablan
+  bonne: 0
+  explication: -án.
+  revoir: cours
+- question: '*tener*, yo, futur :'
+  choix:
+  - tendré
+  - teneré
+  - tenré
+  - tuvere
+  bonne: 0
+  explication: Irrégulier.
+  revoir: cours
+- question: '*hacer*, nosotros :'
+  choix:
+  - haremos
+  - haceremos
+  - hiceremos
+  - hacemos
+  bonne: 0
+  explication: har-.
+  revoir: cours
+- question: '*Serán las ocho* :'
+  choix:
+  - il doit être huit heures
+  - il sera huit heures demain
+  - il était huit heures
+  - il est exactement huit heures
+  bonne: 0
+  explication: Supposition.
+  revoir: cours
+- question: 'Base du futur régulier :'
+  choix:
+  - l'infinitif
+  - le radical
+  - le gérondif
+  - le participe
+  bonne: 0
+  explication: Rampe de lancement.
+  revoir: cours

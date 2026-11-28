@@ -1,0 +1,46 @@
+questions:
+- question: Dans *joven*, l'accent tonique est sur…
+  choix:
+  - jo
+  - ven
+  - les deux
+  - aucune
+  bonne: 0
+  explication: Terminé par n.
+  revoir: cours
+- question: '*ñ* se prononce…'
+  choix:
+  - gn
+  - n
+  - ni
+  - ng
+  bonne: 0
+  explication: España.
+  revoir: cours
+- question: '*h* en espagnol est…'
+  choix:
+  - muet
+  - aspiré
+  - raclé
+  - comme j
+  bonne: 0
+  explication: hola.
+  revoir: cours
+- question: 'Phrase bien écrite :'
+  choix:
+  - ¿Dónde vives?
+  - Dónde vives?
+  - ¿Donde vives?
+  - Dónde vives¿
+  bonne: 0
+  explication: Accent et ¿ initial.
+  revoir: cours
+- question: '*sí* avec accent signifie…'
+  choix:
+  - oui
+  - si
+  - soi
+  - six
+  bonne: 0
+  explication: Distinction.
+  revoir: cours

@@ -1,0 +1,46 @@
+questions:
+- question: '*"Vendré"* → *Dijo que…*'
+  choix:
+  - vendría
+  - vendrá
+  - venía
+  - viniera
+  bonne: 0
+  explication: Futur → conditionnel.
+  revoir: cours
+- question: '*"Cállate"* → *Me pidió que…*'
+  choix:
+  - me callara
+  - me callo
+  - me calle
+  - me callaba
+  bonne: 0
+  explication: Ordre.
+  revoir: cours
+- question: '*mañana* devient…'
+  choix:
+  - al día siguiente
+  - el día anterior
+  - aquel día
+  - hoy
+  bonne: 0
+  explication: Repère.
+  revoir: cours
+- question: 'Question fermée rapportée :'
+  choix:
+  - Me preguntó si quería café.
+  - Me preguntó que si quiero café.
+  - Me preguntó quería café.
+  - Me preguntó qué quería café.
+  bonne: 0
+  explication: si.
+  revoir: cours
+- question: '*Dice que está enfermo* :'
+  choix:
+  - pas de changement de temps
+  - il faut mettre l'imparfait
+  - il faut mettre le conditionnel
+  - il faut le subjonctif
+  bonne: 0
+  explication: Introducteur au présent.
+  revoir: cours

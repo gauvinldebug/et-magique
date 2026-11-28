@@ -1,0 +1,46 @@
+questions:
+- question: '*hablar*, nosotros, imparfait :'
+  choix:
+  - hablábamos
+  - hablabamos
+  - hablamos
+  - hablíamos
+  bonne: 0
+  explication: Accent.
+  revoir: cours
+- question: '*ir*, yo, imparfait :'
+  choix:
+  - iba
+  - fui
+  - ía
+  - voy
+  bonne: 0
+  explication: Irrégulier.
+  revoir: cours
+- question: L'imparfait sert à…
+  choix:
+  - décrire et dire une habitude passée
+  - dater une action ponctuelle
+  - donner un ordre
+  - parler du futur
+  bonne: 0
+  explication: Le décor.
+  revoir: cours
+- question: '*ver*, ellos :'
+  choix:
+  - veían
+  - vían
+  - vieron
+  - veyan
+  bonne: 0
+  explication: Irrégulier.
+  revoir: cours
+- question: '*Llovía cuando salí* : *salí* est…'
+  choix:
+  - l'événement
+  - le décor
+  - une habitude
+  - un futur
+  bonne: 0
+  explication: Passé simple.
+  revoir: cours

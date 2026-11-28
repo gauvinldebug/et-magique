@@ -1,0 +1,46 @@
+questions:
+- question: '*querer*, yo :'
+  choix:
+  - quiero
+  - quero
+  - quiere
+  - queremos
+  bonne: 0
+  explication: e → ie.
+  revoir: cours
+- question: '*dormir*, nosotros :'
+  choix:
+  - dormimos
+  - duermimos
+  - duermemos
+  - dormemos
+  bonne: 0
+  explication: Hors botte.
+  revoir: cours
+- question: '*jugar*, él :'
+  choix:
+  - juega
+  - juga
+  - jugue
+  - jiega
+  bonne: 0
+  explication: u → ue.
+  revoir: cours
+- question: '*pedir*, tú :'
+  choix:
+  - pides
+  - piedes
+  - pedes
+  - pidas
+  bonne: 0
+  explication: e → i.
+  revoir: cours
+- question: 'Personnes qui ne diphtonguent pas :'
+  choix:
+  - nosotros et vosotros
+  - yo et tú
+  - él et ellos
+  - toutes
+  bonne: 0
+  explication: La botte.
+  revoir: cours

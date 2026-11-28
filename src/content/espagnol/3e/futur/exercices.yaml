@@ -1,0 +1,40 @@
+exercices:
+- titre: Prédire
+  difficulte: 1
+  type: application
+  enonce: |
+    *El año que viene (yo) (estudiar) en Madrid y (vivir) con mi tía.*
+  indice: Infinitif + terminaison.
+  etapes:
+  - type: calcul
+    titre: Les formes
+    texte: estudiaré, viviré.
+  - type: conc
+    titre: Réponse
+    texte: <mark>El año que viene estudiaré en Madrid y viviré con mi tía.</mark>
+- titre: Irréguliers
+  difficulte: 2
+  type: methode
+  enonce: |
+    *Mañana (nosotros) (tener) tiempo y (hacer) los deberes.*
+  indice: tendr-, har-.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Radical irrégulier + emos.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Mañana tendremos tiempo y haremos los deberes.</mark>
+- titre: Une supposition
+  difficulte: 2
+  type: piege
+  enonce: |
+    Traduire : *¿Dónde estará mi móvil?* Un élève écrit « Où sera mon portable ? ».
+  indice: Futur de supposition.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Traduction littérale.
+  - type: conc
+    titre: Correction
+    texte: <mark>Où peut bien être mon portable ?</mark>

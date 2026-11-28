@@ -1,0 +1,46 @@
+questions:
+- question: '*Sin embargo* :'
+  choix:
+  - cependant
+  - en plus
+  - donc
+  - parce que
+  bonne: 0
+  explication: Opposition.
+  revoir: cours
+- question: '*Por lo tanto* :'
+  choix:
+  - par conséquent
+  - pourtant
+  - pour cela (but)
+  - au moins
+  bonne: 0
+  explication: Conséquence.
+  revoir: cours
+- question: '*Es importante que …*'
+  choix:
+  - + subjonctif
+  - + indicatif
+  - + infinitif conjugué
+  - + futur
+  bonne: 0
+  explication: Jugement.
+  revoir: cours
+- question: '*Aunque llueva* :'
+  choix:
+  - même s'il pleut
+  - bien qu'il pleuve (fait certain)
+  - parce qu'il pleut
+  - quand il pleut
+  bonne: 0
+  explication: Hypothèse.
+  revoir: cours
+- question: '*A mi parecer* :'
+  choix:
+  - à mon avis
+  - selon lui
+  - en apparence
+  - pour me plaire
+  bonne: 0
+  explication: Avis.
+  revoir: cours

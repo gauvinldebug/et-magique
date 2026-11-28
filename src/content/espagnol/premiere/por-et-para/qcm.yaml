@@ -1,0 +1,46 @@
+questions:
+- question: '« C''est pour toi » (cadeau) :'
+  choix:
+  - Es para ti.
+  - Es por ti.
+  - Es a ti por.
+  - Es de ti.
+  bonne: 0
+  explication: Destinataire.
+  revoir: cours
+- question: '« Je l''ai acheté pour 5 euros » :'
+  choix:
+  - Lo compré por cinco euros.
+  - Lo compré para cinco euros.
+  - Lo compré de cinco euros.
+  - Lo compré a cinco euros por.
+  bonne: 0
+  explication: Prix.
+  revoir: cours
+- question: '*por la tarde* :'
+  choix:
+  - l'après-midi
+  - pour l'après-midi (échéance)
+  - avant l'après-midi
+  - jusqu'à l'après-midi
+  bonne: 0
+  explication: Moment.
+  revoir: cours
+- question: 'Complément d''agent :'
+  choix:
+  - por
+  - para
+  - de
+  - a
+  bonne: 0
+  explication: escrito por.
+  revoir: cours
+- question: '*Por eso* :'
+  choix:
+  - c'est pourquoi
+  - pour ça (but)
+  - malgré ça
+  - pendant ce temps
+  bonne: 0
+  explication: Conséquence.
+  revoir: cours

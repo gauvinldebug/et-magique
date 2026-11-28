@@ -1,0 +1,40 @@
+exercices:
+- titre: Rattacher
+  difficulte: 1
+  type: application
+  enonce: |
+    Document : une photo des Mères de la place de Mai à Buenos Aires. Quel axe ?
+  indice: Dictature, souvenir.
+  etapes:
+  - type: calcul
+    titre: Le rattachement
+    texte: Mères de disparus sous la dictature argentine (1976-1983).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Territoire et mémoire.</mark>
+- titre: Problématiser
+  difficulte: 2
+  type: methode
+  enonce: |
+    Document : *Guernica* de Picasso. Formuler une problématique en espagnol.
+  indice: Art et pouvoir.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Question ouverte sur le rôle de l'art.
+  - type: conc
+    titre: Exemple
+    texte: <mark>¿Cómo puede una obra de arte denunciar la violencia de un régimen?</mark>
+- titre: Seulement l'Espagne
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève n'utilise que des exemples espagnols pour l'axe « Diversité et inclusion ». Que proposer ?
+  indice: Amérique.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Vision limitée.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Ajouter un exemple américain : les peuples autochtones (mapuches au Chili, mayas au Guatemala).</mark>'

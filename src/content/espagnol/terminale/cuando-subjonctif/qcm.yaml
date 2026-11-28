@@ -1,0 +1,46 @@
+questions:
+- question: '*Cuando … mayor, seré médico.*'
+  choix:
+  - sea
+  - seré
+  - soy
+  - fuera
+  bonne: 0
+  explication: Futur → subjonctif.
+  revoir: cours
+- question: '*Antes de que* est toujours suivi…'
+  choix:
+  - du subjonctif
+  - de l'indicatif
+  - de l'infinitif
+  - du futur
+  bonne: 0
+  explication: Règle.
+  revoir: cours
+- question: '*Al salir* :'
+  choix:
+  - en sortant
+  - avant de sortir
+  - après être sorti
+  - s'il sort
+  bonne: 0
+  explication: Simultanéité.
+  revoir: cours
+- question: '*Cuando era niño, …*'
+  choix:
+  - jugaba mucho
+  - juegue mucho
+  - jugaré mucho
+  - jugara mucho
+  bonne: 0
+  explication: 'Passé : indicatif.'
+  revoir: cours
+- question: '*En cuanto* signifie…'
+  choix:
+  - dès que
+  - tant que
+  - pendant que
+  - avant que
+  bonne: 0
+  explication: Même règle que cuando.
+  revoir: cours

@@ -1,0 +1,40 @@
+exercices:
+- titre: Former
+  difficulte: 1
+  type: application
+  enonce: |
+    *Quiero que tú (estudiar) y que tu hermano (comer) bien.*
+  indice: Échange de voyelles.
+  etapes:
+  - type: calcul
+    titre: Les formes
+    texte: estudiar → estudies, comer → coma.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quiero que tú estudies y que tu hermano coma bien.</mark>
+- titre: Le but
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : *Je parle lentement pour que tu comprennes.*
+  indice: para que.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: 'para que + subjonctif. entender diphtongue : entiendas.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Hablo despacio para que me entiendas.</mark>
+- titre: Cuando + futur
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Cuando tendré dinero, compraré una moto.*
+  indice: Fait futur après cuando.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Futur après cuando.
+  - type: conc
+    titre: Correction
+    texte: <mark>Cuando tenga dinero, compraré una moto.</mark>

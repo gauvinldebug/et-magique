@@ -1,0 +1,46 @@
+questions:
+- question: '« On parle espagnol ici » :'
+  choix:
+  - Aquí se habla español.
+  - Aquí uno hablan español.
+  - Aquí hablamos ellos español.
+  - Aquí se hablan español.
+  bonne: 0
+  explication: se impersonnel.
+  revoir: cours
+- question: '« On y va ? » (nous) :'
+  choix:
+  - ¿Vamos?
+  - ¿Se va?
+  - ¿Van?
+  - ¿Uno va?
+  bonne: 0
+  explication: nosotros.
+  revoir: cours
+- question: '« Il est devenu fou » :'
+  choix:
+  - Se volvió loco.
+  - Se puso loco.
+  - Se hizo loco.
+  - Llegó a ser loco.
+  bonne: 0
+  explication: Changement profond.
+  revoir: cours
+- question: '« Elle est devenue une star » :'
+  choix:
+  - Se convirtió en una estrella.
+  - Se puso una estrella.
+  - Se volvió estrella de.
+  - Hizo estrella.
+  bonne: 0
+  explication: convertirse en.
+  revoir: cours
+- question: '*Llegó a ser ministro* insiste sur…'
+  choix:
+  - l'effort, l'aboutissement
+  - un changement brutal
+  - une émotion
+  - un hasard
+  bonne: 0
+  explication: llegar a ser.
+  revoir: cours

@@ -1,0 +1,40 @@
+exercices:
+- titre: Futur
+  difficulte: 1
+  type: application
+  enonce: |
+    Traduire : *Quand j'aurai mon bac, je partirai en Argentine.*
+  indice: Fait futur.
+  etapes:
+  - type: calcul
+    titre: La forme
+    texte: cuando + subjonctif présent, futur dans la principale.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cuando tenga el bachillerato, me iré a Argentina.</mark>
+- titre: Habitude ou futur
+  difficulte: 2
+  type: methode
+  enonce: |
+    Compléter : *Cuando (hacer) calor, vamos a la playa. Cuando (hacer) calor, iremos a la playa.*
+  indice: Habitude, futur.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Habitude → hace. Futur → haga.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cuando hace calor, vamos a la playa. Cuando haga calor, iremos a la playa.</mark>
+- titre: Cuando + futur
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Te llamaré cuando llegaré.*
+  indice: Pas de futur après cuando.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Futur dans la subordonnée.
+  - type: conc
+    titre: Correction
+    texte: <mark>Te llamaré cuando llegue.</mark>

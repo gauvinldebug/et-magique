@@ -1,0 +1,40 @@
+exercices:
+- titre: Décrire
+  difficulte: 1
+  type: application
+  enonce: |
+    *Mira, los niños (jugar) en el parque.*
+  indice: estar + gérondif.
+  etapes:
+  - type: calcul
+    titre: La forme
+    texte: ellos → están, jugar → jugando.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Mira, los niños están jugando en el parque.</mark>
+- titre: Depuis
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : *Ça fait deux ans que j'apprends l'espagnol.*
+  indice: llevar.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: llevar + durée + gérondif.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Llevo dos años aprendiendo español.</mark>
+- titre: Le gérondif de leer
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Estoy leiendo un libro.*
+  indice: Voyelle + er.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: -iendo après voyelle.
+  - type: conc
+    titre: Correction
+    texte: <mark>Estoy leyendo un libro.</mark>
