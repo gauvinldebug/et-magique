@@ -775,4 +775,29 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'humain-et-ses-limites', titre: "L'humanité en question : l'humain et ses limites" },
     ],
   },
+  latin: {
+    '5e': [
+      { slug: 'langue-a-cas', titre: 'Le latin, une langue à cas' },
+      { slug: 'premiere-declinaison', titre: 'La première déclinaison' },
+      { slug: 'deuxieme-declinaison', titre: 'La deuxième déclinaison' },
+      { slug: 'verbe-esse-et-present', titre: 'Le verbe esse et le présent' },
+      { slug: 'rome-fondation-et-familia', titre: 'Rome : la fondation et la famille' },
+    ],
+    '4e': [
+      { slug: 'troisieme-declinaison', titre: 'La troisième déclinaison' },
+      { slug: 'imparfait-et-futur', titre: "L'imparfait et le futur" },
+      { slug: 'parfait-et-perfectum', titre: 'Le parfait et les temps du perfectum' },
+      { slug: 'adjectifs-et-accord', titre: "Les adjectifs et l'accord" },
+      { slug: 'pronoms-personnels-et-demonstratifs', titre: 'Les pronoms personnels et démonstratifs' },
+      { slug: 'republique-romaine', titre: 'La République romaine et ses institutions' },
+    ],
+    '3e': [
+      { slug: 'quatrieme-et-cinquieme-declinaisons', titre: 'Les quatrième et cinquième déclinaisons' },
+      { slug: 'voix-passive', titre: 'La voix passive' },
+      { slug: 'participes-et-ablatif-absolu', titre: "Les participes et l'ablatif absolu" },
+      { slug: 'proposition-infinitive', titre: 'La proposition infinitive' },
+      { slug: 'subjonctif-ut-et-cum', titre: 'Le subjonctif, ut et cum' },
+      { slug: 'empire-romain-et-heritage', titre: "L'Empire romain et son héritage" },
+    ],
+  },
 };

@@ -1,0 +1,37 @@
+questions:
+- question: L'adjectif s'accorde avec le nom en…
+  choix:
+  - genre, nombre et cas
+  - genre seulement
+  - cas seulement
+  - terminaison
+  bonne: 0
+  explication: Même si les terminaisons diffèrent.
+  revoir: cours
+- question: Le neutre de fortis est…
+  choix:
+  - forte
+  - fortum
+  - fortis
+  - fortia
+  bonne: 0
+  explication: Fortis, e.
+  revoir: cours
+- question: Boni, employé seul, signifie…
+  choix:
+  - les gens de bien
+  - les biens
+  - le bien
+  - bonne
+  bonne: 0
+  explication: Masculin pluriel.
+  revoir: cours
+- question: Magnum peut s'accorder avec…
+  choix:
+  - corpus (acc. neutre)
+  - rosam
+  - militi
+  - urbem
+  bonne: 0
+  explication: Neutre singulier.
+  revoir: cours

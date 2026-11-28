@@ -1,0 +1,37 @@
+exercices:
+- titre: Frise
+  difficulte: 1
+  type: application
+  enonce: 'Classe dans l''ordre : édit de Caracalla, mort de César, fin de l''Empire d''Occident, Auguste.'
+  indice: Du plus ancien au plus récent.
+  etapes:
+  - type: calcul
+    titre: Ordre
+    texte: Mort de César (44 av. J.-C.), Auguste (27 av. J.-C.), édit de Caracalla (212), fin de l'Empire d'Occident (476).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ cinq siècles séparent Auguste de la fin de l'Occident.</mark>
+- titre: Étymologie
+  difficulte: 2
+  type: application
+  enonce: Trouve un mot français populaire et un mot savant venant de *aqua*, *pater*, *caballus*.
+  indice: Pense à eau et aquatique.
+  etapes:
+  - type: calcul
+    titre: Exemples
+    texte: Eau / aquatique ; père / paternel ; cheval / cavalier.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le latin a donné au français des mots par deux voies.</mark>
+- titre: César empereur ?
+  difficulte: 3
+  type: piege
+  enonce: « Jules César, premier empereur romain, fut assassiné en 44 av. J.-C. » Corrige.
+  indice: Quel était son titre ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre dictateur à vie et empereur.
+  - type: conc
+    titre: Correction
+    texte: <mark>César était dictateur à vie. Le premier empereur est Auguste, à partir de 27 av. J.-C.</mark>

@@ -1,0 +1,43 @@
+exercices:
+- titre: Décliner
+  difficulte: 1
+  type: application
+  enonce: Décline *silva, ae, f.* (la forêt) au singulier et au pluriel.
+  indice: Suis le modèle rosa.
+  etapes:
+  - type: calcul
+    titre: Singulier
+    texte: silva, silva, silvam, silvae, silvae, silvā.
+  - type: calcul
+    titre: Pluriel
+    texte: silvae, silvae, silvas, silvarum, silvis, silvis.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Même terminaisons que rosa.</mark>
+- titre: Analyser
+  difficulte: 2
+  type: application
+  enonce: Donne toutes les analyses possibles de *aquae* et de *insulis*.
+  indice: Pense aux terminaisons ambiguës.
+  etapes:
+  - type: calcul
+    titre: Aquae
+    texte: génitif singulier, datif singulier, nominatif ou vocatif pluriel.
+  - type: calcul
+    titre: Insulis
+    texte: datif ou ablatif pluriel.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est la phrase qui permet de choisir.</mark>
+- titre: Traduire
+  difficulte: 3
+  type: methode
+  enonce: 'Traduis : *Agricola in silva aquam puellae dat.* (dat : donne)'
+  indice: Repère le verbe, puis chaque cas.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Agricola : nominatif, sujet. In silva : in + ablatif, lieu. Aquam : accusatif, COD. Puellae : datif, attribution.'
+  - type: conc
+    titre: Traduction
+    texte: <mark>Dans la forêt, le paysan donne de l'eau à la jeune fille.</mark>

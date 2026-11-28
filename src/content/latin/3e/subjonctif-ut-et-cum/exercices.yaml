@@ -1,0 +1,40 @@
+exercices:
+- titre: Former le subjonctif
+  difficulte: 1
+  type: application
+  enonce: Donne la 3e personne du singulier du subjonctif présent et imparfait de *laudo*, *video*, *esse*.
+  indice: E pour la 1re, a pour les autres ; infinitif + désinence.
+  etapes:
+  - type: calcul
+    titre: Présent
+    texte: laudet, videat, sit.
+  - type: calcul
+    titre: Imparfait
+    texte: laudaret, videret, esset.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le subjonctif imparfait se forme sur l'infinitif.</mark>
+- titre: Le but
+  difficulte: 2
+  type: methode
+  enonce: 'Traduis : *Romani muros aedificaverunt ne hostes intrarent.* (murus, i : le mur ; intro, as, are : entrer)'
+  indice: Ne + subjonctif.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Ne intrarent : but négatif, subjonctif imparfait après un parfait.'
+  - type: conc
+    titre: Traduction
+    texte: <mark>Les Romains construisirent des murs pour que les ennemis n'entrent pas.</mark>
+- titre: Quel cum ?
+  difficulte: 3
+  type: piege
+  enonce: 'Traduis : *Cum amicis venit* et *Cum amici venissent, gavisus est.* (gaudeo, gavisus sum : se réjouir)'
+  indice: Préposition ou conjonction ?
+  etapes:
+  - type: piege
+    titre: Le piège
+    texte: Traduire les deux cum de la même façon.
+  - type: conc
+    titre: Traduction
+    texte: <mark>Il vint avec ses amis ; comme ses amis étaient venus, il se réjouit.</mark>

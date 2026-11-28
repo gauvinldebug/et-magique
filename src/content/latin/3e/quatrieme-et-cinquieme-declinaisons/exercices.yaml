@@ -1,0 +1,43 @@
+exercices:
+- titre: Décliner
+  difficulte: 1
+  type: application
+  enonce: Décline *exercitus, us, m.* et *spes, spei, f.* au singulier.
+  indice: Modèles manus et res.
+  etapes:
+  - type: calcul
+    titre: Exercitus
+    texte: exercitus, exercitus, exercitum, exercitus, exercitui, exercitu.
+  - type: calcul
+    titre: Spes
+    texte: spes, spes, spem, spei, spei, spe.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Génitif en -us pour la 4e, en -ei pour la 5e.</mark>
+- titre: Analyser
+  difficulte: 2
+  type: methode
+  enonce: Donne toutes les analyses de *fructus* et de *rei*.
+  indice: Pense aux formes ambiguës.
+  etapes:
+  - type: methode
+    titre: Fructus
+    texte: Nominatif ou vocatif singulier, génitif singulier, nominatif, vocatif ou accusatif pluriel.
+  - type: methode
+    titre: Rei
+    texte: Génitif ou datif singulier.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le verbe et le sens permettent de choisir.</mark>
+- titre: Res
+  difficulte: 3
+  type: piege
+  enonce: Traduis *Augustus res gestas scripsit.* Un élève écrit « Auguste écrivit les choses portées ». Corrige.
+  indice: Res gestae est une expression.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Il a traduit mot à mot.
+  - type: conc
+    titre: Correction
+    texte: <mark>« Auguste écrivit le récit de ses actions (ses exploits). »</mark>
