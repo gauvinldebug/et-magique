@@ -14,48 +14,56 @@ pdf:
 suivant: environnements-fragiles
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Aux XVIIe et XVIIIe siècles, la société reste divisée en ordres, mais la science, le commerce et les idées nouvelles la bousculent. Comment ces dynamiques préparent-elles les révolutions ?
+Aux XVIIe et XVIIIe siècles, la société française est encore organisée en ordres inégaux, et la grande majorité des gens sont des paysans. Mais elle change : la bourgeoisie s'enrichit, les sciences progressent, et les philosophes des Lumières critiquent l'absolutisme et l'intolérance. Ce chapitre explique cette société et les idées nouvelles qui préparent la Révolution française.
 
-## L'idée : la maison dont on conteste les étages
+## L'idée : une lumière qui chasse l'obscurité
 
-Une maison où chacun vit à son étage selon sa naissance. Mais les habitants du bas s'enrichissent, lisent, discutent, et demandent pourquoi les étages ne correspondent pas au mérite. La **société d'ordres** est ainsi remise en question.
-
-## La société d'ordres
+Les philosophes du XVIIIe siècle veulent **éclairer** les esprits par la raison, comme une lumière qui chasse l'obscurité de l'ignorance, des préjugés et de la superstition. D'où leur nom : les **Lumières**.
 
 <div class="encadre">
 
-- Trois ordres : **clergé**, **noblesse**, **tiers état**.
-- Privilèges fiscaux et honorifiques pour les deux premiers.
-- La **bourgeoisie** (marchands, financiers, juristes) s'enrichit et réclame plus de reconnaissance.
-- Les paysans restent la majorité, soumis aux droits seigneuriaux.
+**Société d'ordres** : société divisée en trois groupes inégaux : le clergé (ceux qui prient), la noblesse (ceux qui combattent), le tiers état (tous les autres).
+**Privilèges** : avantages réservés au clergé et à la noblesse (impôts réduits, droits sur les paysans, places réservées).
+**Bourgeoisie** : membres du tiers état enrichis par le commerce, la banque, les métiers du droit.
 
 </div>
 
-## Sciences et Lumières
+## Une société inégale
 
-- **Révolution scientifique** : Galilée, Descartes, **Newton** (gravitation, 1687).
-- **Lumières** : raison, tolérance, séparation des pouvoirs (Montesquieu), souveraineté du peuple (Rousseau), Encyclopédie.
-- Diffusion : salons, académies, journaux.
+- **Le clergé** (environ 130 000 personnes) et **la noblesse** (environ 400 000) sont peu nombreux mais possèdent une grande partie des terres et paient peu d'impôts.
+- **Le tiers état** regroupe environ 98 % de la population : surtout des **paysans**, mais aussi des artisans, des ouvriers et des bourgeois.
+- Les paysans paient l'impôt au roi, la **dîme** au clergé et des droits au seigneur. Les famines restent fréquentes : celle de 1693-1694 tue environ 1,3 million de personnes en France.
 
-## Commerce et colonies
+## Une société qui change
+
+- **L'essor du commerce** : les ports atlantiques (**Bordeaux**, **Nantes**) s'enrichissent grâce au commerce colonial (sucre, café) et à la **traite** des esclaves.
+- **La bourgeoisie** devient riche et instruite, mais elle n'a pas les privilèges des nobles. Beaucoup de bourgeois le vivent comme une injustice.
+- **La révolution scientifique** : **Galilée** observe le ciel à la lunette et défend l'idée que la Terre tourne autour du Soleil ; **Newton** formule la loi de la gravitation universelle (1687). On fonde ses connaissances sur l'observation et l'expérience.
+
+## Les Lumières
 
 <div class="etape o">
 
-- Essor du commerce atlantique et des ports (Nantes, Bordeaux, Liverpool).
-- **Économie de plantation** aux Antilles (sucre de Saint-Domingue) fondée sur l'**esclavage**.
-- **Traite atlantique** massive au XVIIIe siècle.
-- Débats sur l'esclavage : premières sociétés abolitionnistes (Société des amis des Noirs, 1788).
+- **Montesquieu** (*De l'esprit des lois*, 1748) défend la **séparation des pouvoirs** : celui qui fait la loi ne doit pas être celui qui l'applique ou qui juge.
+- **Voltaire** combat l'intolérance religieuse, par exemple dans l'affaire **Calas** (1762), un protestant toulousain exécuté à tort.
+- **Rousseau** (*Du contrat social*, 1762) affirme que le pouvoir doit venir du peuple.
+- **Diderot et d'Alembert** dirigent l'**Encyclopédie** (1751-1772), qui rassemble les connaissances de l'époque et diffuse les idées nouvelles malgré la censure.
 
 </div>
 
-## Vers les révolutions
+> « Sapere aude ! Aie le courage de te servir de ton propre entendement ! Voilà la devise des Lumières. »
+> <cite>Emmanuel Kant, *Qu'est-ce que les Lumières ?*, 1784</cite>
 
-**Révolution américaine** (Déclaration d'indépendance, 1776), crise financière en France, convocation des états généraux (1789).
+**Ce que montre ce document** : pour le philosophe allemand Kant, les Lumières consistent à penser par soi-même, sans se soumettre aveuglément à l'autorité du roi ou de l'Église. Le mouvement est européen, pas seulement français.
+
+## Comment les idées circulent
+
+Les idées nouvelles se diffusent dans les **salons** (réunions chez de riches femmes cultivées comme Madame Geoffrin), les **cafés**, les **académies** de province et par les livres, souvent imprimés à l'étranger (Hollande, Suisse) pour échapper à la censure. Certains souverains, comme Frédéric II de Prusse ou Catherine II de Russie, s'en inspirent : on parle de **despotes éclairés**.
 
 ## Les pièges
 
-- Les Lumières ne sont pas unanimes contre l'esclavage.
-- La bourgeoisie appartient au tiers état.
-- Privilèges : surtout fiscaux et honorifiques.
+- Les philosophes des Lumières ne sont pas tous républicains : Voltaire admire la monarchie anglaise et les despotes éclairés.
+- Les Lumières n'ont pas toutes condamné l'esclavage : certains l'ont fait (Condorcet), d'autres non.
+- La bourgeoisie fait partie du **tiers état**, pas de la noblesse.

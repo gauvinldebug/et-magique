@@ -14,43 +14,56 @@ pdf:
 suivant: espaces-productifs
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-New York, Londres, Tokyo, Paris concentrent une part énorme des richesses et des décisions mondiales. Comment ce processus transforme-t-il les villes et leurs territoires ?
+Aujourd'hui, la majorité des humains vivent en ville, et ce sont les très grandes villes qui concentrent la richesse et le pouvoir. Ce phénomène s'appelle la métropolisation. Ce chapitre explique ce que c'est, pourquoi il se produit, comment il transforme les villes et quelles inégalités il crée, en France comme dans le monde.
 
-## L'idée : l'aimant de plus en plus puissant
+## L'idée : l'aimant
 
-Un aimant attire la limaille ; plus il attire, plus il devient gros et attire fort. Les métropoles fonctionnent ainsi : plus elles concentrent sièges sociaux, chercheurs et capitaux, plus elles en attirent.
-
-## Le processus
+Une métropole est un **aimant** : plus elle est grosse, plus elle attire les entreprises, les étudiants, les touristes et les capitaux. Et plus elle attire, plus elle grossit. Mais tout ce qui est attiré vers l'aimant est retiré ailleurs : les villes moyennes et les campagnes peuvent s'affaiblir.
 
 <div class="encadre">
 
-- **Métropolisation** : concentration des populations, activités et fonctions de commandement dans les grandes villes.
-- **Villes mondiales** : New York, Londres, Tokyo, Paris, Shanghai… reliées entre elles en **réseau**.
-- Fonctions : finance, sièges sociaux, universités, médias, organisations internationales.
+**Métropole** : grande ville qui concentre des fonctions de commandement (sièges d'entreprises, administrations, universités, médias) et qui est connectée au reste du monde.
+**Métropolisation** : concentration de la population, des activités et des richesses dans les métropoles.
+**Aire d'attraction d'une ville** (INSEE) : la ville et toutes les communes dont au moins 15 % des actifs viennent y travailler.
 
 </div>
 
-## Les effets dans les villes
+## Pourquoi les métropoles attirent
 
-- **CBD** et quartiers d'affaires (La Défense, Canary Wharf).
-- **Gentrification** : quartiers populaires investis par des catégories aisées, hausse des loyers.
-- **Fragmentation** : quartiers riches fermés, quartiers pauvres relégués.
-- **Étalement** et mobilités.
+- **Les emplois qualifiés** : sièges sociaux, banques, recherche, conseil, numérique.
+- **Les services rares** : grands hôpitaux, universités, aéroports internationaux, sièges d'institutions.
+- **La connexion** : gares TGV, aéroports, réseaux numériques. Une métropole est un **nœud** dans les réseaux de la mondialisation.
+- **L'effet d'entraînement** : les entreprises s'installent là où se trouvent déjà les autres entreprises et les travailleurs qualifiés.
 
-## La France
+## Les métropoles dans le monde
+
+Les **villes mondiales** (New York, Londres, Tokyo, Paris) dominent l'économie mondiale : elles accueillent les grandes bourses et les sièges des multinationales. Dans les pays en développement, des villes géantes (Lagos, Mumbai, Le Caire) grandissent très vite, souvent avec des **bidonvilles** en périphérie, faute de logements.
+
+## Paris et les métropoles françaises
 
 <div class="etape o">
 
-- **Paris** : ville mondiale, environ un tiers du PIB national en Île-de-France.
-- Métropoles régionales (Lyon, Marseille, Toulouse, Bordeaux, Lille, Nantes…) : statut de **métropole** (loi MAPTAM, 2014).
-- Effets sur les espaces voisins : dynamisme pour certains, marginalisation d'autres (villes moyennes, campagnes éloignées).
+- **Paris** domine : l'aire d'attraction parisienne regroupe environ 13 millions d'habitants, près d'un Français sur cinq, et produit environ 30 % de la richesse nationale.
+- **Les autres métropoles** (Lyon, Marseille, Toulouse, Lille, Bordeaux, Nantes…) grandissent, surtout à l'ouest et au sud. Depuis 2014, la loi crée officiellement des « métropoles », des regroupements de communes avec des pouvoirs renforcés (il y en a 22).
+- **Les villes moyennes** (Nevers, Vierzon…) ont parfois perdu habitants et commerces : c'est le symbole des centres-villes aux vitrines vides.
 
 </div>
 
+## Comment la ville se transforme
+
+- **Le centre** se rénove et devient plus cher. Des habitants aisés remplacent des habitants modestes : c'est la **gentrification**.
+- **Les quartiers d'affaires** comme **La Défense**, à l'ouest de Paris, concentrent des tours de bureaux.
+- **L'étalement urbain** : la ville s'étend sur les campagnes autour d'elle, avec des lotissements et des zones commerciales. On parle de **périurbanisation**. Ceux qui y vivent dépendent souvent de la voiture.
+- **Les grands ensembles** des banlieues, construits dans les années 1960, connaissent souvent chômage et pauvreté ; ils font l'objet de programmes de rénovation.
+
+**Document : une vue de La Défense depuis Paris.** Sur les photos prises depuis l'Arc de triomphe, on voit dans l'axe des Champs-Élysées une forêt de tours de verre, avec la Grande Arche au fond.
+
+**Ce que montre ce document** : La Défense est le premier quartier d'affaires d'Europe par la surface de bureaux. Elle montre la fonction de commandement de Paris dans l'économie mondiale, à quelques kilomètres de quartiers bien plus pauvres.
+
 ## Les pièges
 
-- Métropolisation ≠ simple croissance urbaine.
-- Elle crée des gagnants et des perdants.
-- Gentrification ≠ rénovation : elle déplace les habitants modestes.
+- Une **métropole** n'est pas seulement une ville peuplée : c'est une ville qui **commande** et qui est **connectée**.
+- **Urbanisation** (croissance de la part d'urbains) et **métropolisation** (concentration dans les plus grandes villes) sont deux phénomènes liés mais différents.
+- La périurbanisation n'est pas un retour à la campagne : les périurbains travaillent en ville.

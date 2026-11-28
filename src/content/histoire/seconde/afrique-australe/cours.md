@@ -13,43 +13,57 @@ pdf:
   exercices: /pdf/histoire/seconde/afrique-australe-exercices.pdf
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-L'Afrique australe réunit des pays très différents : une puissance émergente (l'Afrique du Sud), des pays riches en minerais, d'autres très pauvres. Comment cet espace se transforme-t-il ?
+L'Afrique australe est la partie sud du continent africain : Afrique du Sud, Namibie, Botswana, Zimbabwe, Mozambique, Zambie, Angola, Lesotho, Eswatini, Malawi. C'est une région riche en ressources mais très inégale, marquée par l'histoire coloniale et par l'apartheid. Ce chapitre explique comment ses territoires se transforment et quels défis ils affrontent.
 
-## L'idée : l'aîné qui aide et domine
+## L'idée : une maison riche mais mal partagée
 
-Dans une grande famille, l'aîné riche aide les cadets, leur donne du travail, mais décide aussi beaucoup à leur place. L'**Afrique du Sud** joue ce rôle dans la région : moteur et puissance dominante à la fois.
-
-## Un espace en transition
+L'Afrique australe est comme une maison pleine de **richesses** (or, diamants, platine, terres, faune sauvage), mais où quelques pièces sont luxueuses et beaucoup d'autres restent pauvres. L'histoire a organisé ce partage inégal, et il est difficile à défaire.
 
 <div class="encadre">
 
-- Pays : Afrique du Sud, Namibie, Botswana, Zimbabwe, Mozambique, Zambie, Lesotho, Eswatini…
-- **Transition démographique** en cours, forte croissance urbaine (Johannesburg, Le Cap).
-- **Ressources** : or, diamants, platine, charbon, cuivre (Copperbelt en Zambie).
-- Agriculture commerciale et vivrière.
+**Apartheid** : de 1948 à 1991, politique de séparation et de domination raciale en Afrique du Sud, qui réservait le pouvoir, les meilleures terres et les meilleurs emplois à la minorité blanche.
+**Pays émergent** : pays dont l'économie se développe vite et qui prend du poids dans le monde.
+**Ressources minières** : minerais extraits du sous-sol (or, platine, diamants, cuivre, charbon).
 
 </div>
 
-## L'Afrique du Sud
+## Un héritage colonial
 
-- Ancienne colonie britannique, régime d'**apartheid** (1948-1991) : ségrégation raciale légale.
-- **1994** : premières élections libres, **Nelson Mandela** président.
-- Puissance émergente (BRICS), mais chômage élevé, criminalité, inégalités extrêmes, townships.
+Les Néerlandais s'installent au Cap dès 1652, puis les Britanniques au XIXe siècle. La découverte des **diamants** de Kimberley (1867) et de l'**or** du Witwatersrand (1886) attire les capitaux. Les Africains noirs sont dépossédés de leurs terres et deviennent de la main-d'œuvre pour les mines.
 
-## Mobilités et environnement
+## L'apartheid et sa fin
 
 <div class="etape o">
 
-- Migrations de travail vers l'Afrique du Sud (mines, villes) depuis les pays voisins ; tensions xénophobes.
-- Parcs naturels transfrontaliers (Kruger), tourisme.
-- Défis : sécheresses, accès à l'eau (Le Cap, 2018), dépendance au charbon.
+- **1948** : le Parti national, au pouvoir, organise l'apartheid. Les mariages mixtes sont interdits, les populations noires sont regroupées dans des **bantoustans** et des **townships** comme **Soweto**, près de Johannesburg.
+- **1964** : le militant de l'ANC **Nelson Mandela** est condamné à la prison à vie.
+- **1990-1991** : sous la pression des luttes et des sanctions internationales, Mandela est libéré et les lois de l'apartheid sont abolies.
+- **1994** : premières élections au suffrage universel. Mandela devient président.
 
 </div>
 
+> « J'ai chéri l'idéal d'une société libre et démocratique dans laquelle tous vivraient ensemble en harmonie et avec des chances égales. C'est un idéal pour lequel j'espère vivre et que j'espère accomplir. Mais, si nécessaire, c'est un idéal pour lequel je suis prêt à mourir. »
+> <cite>Nelson Mandela, déclaration au procès de Rivonia, 20 avril 1964</cite>
+
+**Ce que montre ce document** : face aux juges qui peuvent le condamner à mort, Mandela défend une société sans discrimination. Ce projet devient celui de l'Afrique du Sud démocratique, la « nation arc-en-ciel ».
+
+## Des territoires très inégaux
+
+- **L'Afrique du Sud** est la première puissance industrielle d'Afrique et fait partie des **BRICS** (avec le Brésil, la Russie, l'Inde et la Chine). Le **Gauteng**, autour de Johannesburg et Pretoria, concentre industries, banques et sièges sociaux.
+- Mais elle est l'un des pays **les plus inégalitaires du monde**. Plus de trente ans après l'apartheid, la pauvreté touche d'abord la population noire, les townships existent toujours et le chômage dépasse 30 %.
+- **Les pays voisins** dépendent souvent d'une ou deux ressources : diamants au **Botswana**, cuivre en **Zambie**. Beaucoup de leurs habitants vont travailler en Afrique du Sud.
+
+## Des espaces convoités et des défis
+
+- **Les ressources** attirent les entreprises étrangères, notamment chinoises.
+- **Le tourisme** se développe autour des grands **parcs nationaux** (Kruger en Afrique du Sud, Okavango au Botswana) et des paysages comme les chutes Victoria.
+- **L'environnement** : sécheresses de plus en plus fortes (Le Cap a frôlé la coupure d'eau totale en 2018), braconnage des rhinocéros, pollution autour des mines.
+- **L'énergie** : l'Afrique du Sud produit encore la plus grande partie de son électricité avec du charbon et subit des coupures de courant fréquentes.
+
 ## Les pièges
 
-- Fin de l'apartheid ≠ fin des inégalités.
-- L'Afrique australe n'est pas homogène.
-- Puissance régionale ne veut pas dire pays riche partout.
+- L'**Afrique australe** est une région ; l'**Afrique du Sud** est un pays de cette région.
+- La fin de l'apartheid a mis fin aux lois racistes, pas aux inégalités économiques, qui restent profondes.
+- Être riche en ressources ne garantit pas le développement : la richesse peut rester entre quelques mains.
