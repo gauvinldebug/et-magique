@@ -1,0 +1,49 @@
+exercices:
+- titre: Matériel ou immatériel
+  difficulte: 1
+  type: application
+  enonce: 'Classer : la tour Eiffel ; le repas gastronomique des Français ; le Mont-Saint-Michel ; le savoir-faire des couvreurs-zingueurs parisiens.'
+  indice: Objet ou pratique ?
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Matériel : tour Eiffel, Mont-Saint-Michel. Immatériel : repas gastronomique, savoir-faire des couvreurs.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le patrimoine comprend des lieux et des pratiques.</mark>
+- titre: Détruire pour frapper
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi l'État islamique a-t-il filmé et diffusé la destruction de Palmyre ?
+  indice: Message.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Effacer une mémoire jugée idolâtre, affirmer sa puissance, provoquer le monde et attirer l'attention.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La destruction du patrimoine est une arme de propagande et une attaque contre l'identité.</mark>
+- titre: Les restitutions
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi la restitution des trésors d'Abomey au Bénin est-elle un enjeu géopolitique ?
+  indice: Colonisation, relations entre États.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Ces œuvres ont été pillées pendant la conquête coloniale ; leur retour touche à la mémoire, à l'identité béninoise et aux relations franco-africaines.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La restitution est un geste diplomatique et mémoriel.</mark>
+- titre: Seulement des pierres
+  difficulte: 3
+  type: piege
+  enonce: « Le patrimoine n'est qu'un ensemble de vieilles pierres, il ne mérite pas qu'on y dépense tant d'argent. » Discuter.
+  indice: Identité, économie.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Réduire le patrimoine à sa matérialité.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Il porte une identité et une mémoire, crée des emplois et attire des visiteurs : sa destruction le montre a contrario.</mark>'

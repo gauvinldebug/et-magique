@@ -1,0 +1,46 @@
+questions:
+- question: De la guerre est l'œuvre de…
+  choix:
+  - Clausewitz
+  - Sun Tzu
+  - Machiavel
+  - Aron
+  bonne: 0
+  explication: Publié en 1832.
+  revoir: cours
+- question: Les traités de Westphalie mettent fin à…
+  choix:
+  - la guerre de Trente Ans
+  - la guerre de Cent Ans
+  - la Première Guerre mondiale
+  - la guerre froide
+  bonne: 0
+  explication: '1648.'
+  revoir: cours
+- question: Combien de membres permanents compte le Conseil de sécurité ?
+  choix:
+  - '5'
+  - '10'
+  - '15'
+  - '193'
+  bonne: 0
+  explication: Avec droit de veto.
+  revoir: cours
+- question: Le génocide des Tutsi au Rwanda a lieu en…
+  choix:
+  - '1994'
+  - '1945'
+  - '2001'
+  - '1915'
+  bonne: 0
+  explication: Échec de l'ONU.
+  revoir: cours
+- question: L'organisation responsable des attentats du 11 septembre 2001 est…
+  choix:
+  - al-Qaida
+  - l'État islamique
+  - le Hamas
+  - le Hezbollah
+  bonne: 0
+  explication: Suivis de la guerre d'Afghanistan.
+  revoir: cours

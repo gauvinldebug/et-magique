@@ -1,0 +1,49 @@
+exercices:
+- titre: Hard ou soft
+  difficulte: 1
+  type: application
+  enonce: 'Classer : des sanctions économiques ; une série télévisée exportée dans le monde ; un porte-avions ; des bourses pour étudiants étrangers.'
+  indice: Contrainte ou attraction ?
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Hard power : sanctions, porte-avions. Soft power : série, bourses.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les deux formes se combinent dans une stratégie de puissance.</mark>
+- titre: Les facteurs
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi l'arme nucléaire et un siège permanent au Conseil de sécurité donnent-ils à la France plus de poids que sa taille ne le laisserait penser ?
+  indice: Facteurs militaires et diplomatiques.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le nucléaire dissuade toute attaque majeure ; le siège permanent donne un droit de veto sur les décisions de l'ONU.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La puissance dépend aussi du statut et de l'influence, pas seulement de la taille.</mark>
+- titre: Les routes de la soie
+  difficulte: 2
+  type: methode
+  enonce: En quoi les Nouvelles routes de la soie servent-elles la puissance chinoise ?
+  indice: Économie et influence.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Elles ouvrent des débouchés aux entreprises chinoises, sécurisent ses approvisionnements, et rendent des pays partenaires dépendants de ses financements.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est un instrument économique au service de l'influence géopolitique.</mark>
+- titre: Le plus riche gagne
+  difficulte: 3
+  type: piege
+  enonce: « Le pays le plus riche est forcément le plus puissant. » Discuter.
+  indice: Facteurs multiples.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Réduire la puissance à la richesse.
+  - type: conc
+    titre: Correction
+    texte: <mark>La puissance combine économie, armée, diplomatie et culture ; la richesse ne suffit pas sans volonté et moyens d'agir.</mark>

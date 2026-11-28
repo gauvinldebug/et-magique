@@ -1,0 +1,49 @@
+exercices:
+- titre: Classer les modèles
+  difficulte: 1
+  type: application
+  enonce: 'Classer : Iran ; France ; Royaume-Uni ; États-Unis.'
+  indice: Théocratie, religion d'État, séparation, laïcité.
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Iran : théocratie. Royaume-Uni : Église établie. États-Unis : séparation. France : laïcité.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les relations entre États et religions prennent des formes très variées.</mark>
+- titre: La loi de 1905
+  difficulte: 2
+  type: methode
+  enonce: Une commune peut-elle financer la construction d'un lieu de culte ?
+  indice: Article 2.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La République ne subventionne aucun culte. Des exceptions existent (entretien des édifices antérieurs à 1905, propriété publique ; Alsace-Moselle).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>En principe non : c''est l''un des fondements de la séparation.</mark>'
+- titre: Les États-Unis
+  difficulte: 2
+  type: methode
+  enonce: Comment expliquer que la religion soit très présente dans la vie publique américaine malgré la séparation ?
+  indice: But de la séparation.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La séparation y vise à protéger les religions de l'État, pas à les écarter de l'espace public ; la société est très croyante.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Séparation institutionnelle ne veut pas dire sécularisation de la société.</mark>
+- titre: La laïcité interdit
+  difficulte: 3
+  type: piege
+  enonce: « La laïcité interdit de porter un signe religieux dans la rue. » Discuter.
+  indice: Neutralité de qui ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Étendre aux citoyens la neutralité imposée à l'État.
+  - type: conc
+    titre: Correction
+    texte: <mark>La neutralité s'impose à l'État et à ses agents ; les citoyens sont libres d'exprimer leur foi, dans les limites de l'ordre public.</mark>

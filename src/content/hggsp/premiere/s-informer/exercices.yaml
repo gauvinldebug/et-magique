@@ -1,0 +1,49 @@
+exercices:
+- titre: Fait ou opinion
+  difficulte: 1
+  type: application
+  enonce: 'Classer : « Le taux de chômage est de 7,4 % selon l''Insee » ; « Le gouvernement a échoué sur l''emploi » ; « Ce ministre est incompétent ».'
+  indice: Vérifiable ou jugement ?
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: Le premier est un fait vérifiable ; les deux autres sont des opinions.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un fait peut être vérifié ; une opinion se discute.</mark>
+- titre: L'affaire Dreyfus
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi « J'accuse… ! » a-t-il eu un tel impact ?
+  indice: Presse de masse.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Un écrivain célèbre, un journal à grand tirage, une accusation directe contre l''armée et le pouvoir : l''affaire devient nationale.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La presse de masse a fait de l'affaire un combat politique pour la justice.</mark>
+- titre: Les algorithmes
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi les fausses informations circulent-elles souvent plus vite que les vraies sur les réseaux sociaux ?
+  indice: Émotion, algorithmes.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Elles sont souvent plus surprenantes et émotionnelles ; les algorithmes favorisent ce qui fait réagir.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La logique de l'attention favorise le spectaculaire sur l'exact.</mark>
+- titre: Tous menteurs
+  difficulte: 3
+  type: piege
+  enonce: « Les médias mentent tous, je m'informe seulement sur les réseaux sociaux. » Discuter.
+  indice: Vérification, source.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Remplacer une défiance générale par une confiance aveugle dans des sources non vérifiées.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le regard critique s'applique à toutes les sources ; les médias professionnels ont au moins des règles de vérification.</mark>

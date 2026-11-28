@@ -1,0 +1,46 @@
+questions:
+- question: Marie Curie reçoit le prix Nobel de chimie en…
+  choix:
+  - '1911'
+  - '1903'
+  - '1921'
+  - '1898'
+  bonne: 0
+  explication: Après celui de physique en 1903.
+  revoir: cours
+- question: Le projet Manhattan vise à fabriquer…
+  choix:
+  - la bombe atomique
+  - le premier satellite
+  - l'ordinateur
+  - Internet
+  bonne: 0
+  explication: À partir de 1942.
+  revoir: cours
+- question: Bangalore est un pôle des technologies de l'information en…
+  choix:
+  - Inde
+  - Chine
+  - Brésil
+  - Corée du Sud
+  bonne: 0
+  explication: Silicon Valley indienne.
+  revoir: cours
+- question: L'Académie des sciences de Paris est fondée en…
+  choix:
+  - '1666'
+  - '1789'
+  - '1903'
+  - '1450'
+  bonne: 0
+  explication: Sous Louis XIV.
+  revoir: cours
+- question: La fuite des cerveaux désigne…
+  choix:
+  - le départ de personnes très qualifiées
+  - la perte de mémoire
+  - la censure
+  - l'espionnage
+  bonne: 0
+  explication: Vers des pays plus attractifs.
+  revoir: cours
