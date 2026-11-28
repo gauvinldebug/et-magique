@@ -120,6 +120,22 @@ De même, une **base forte** capte totalement les protons de l'eau. L'hydroxyde 
 
 Les autres, qui ne lancent le ballon qu'une fois sur dix, ou sur mille, sont des acides **faibles**. C'est le sujet du [chapitre suivant](/physique/terminale/force-des-acides-et-des-bases/cours/).
 
+## Exemple guidé
+
+On verse de la soude (ions hydroxyde $\mathrm{HO^-}$) dans du vinaigre (acide éthanoïque). Écris l'équation de la réaction. Puis calcule le pH d'une solution d'acide chlorhydrique à $5{,}0 \times 10^{-3}\ \mathrm{mol/L}$, et après une dilution par 10.
+
+1. **Les couples** : $\mathrm{CH_3COOH/CH_3COO^-}$ et $\mathrm{H_2O/HO^-}$.
+2. **Qui donne, qui reçoit** : l'acide éthanoïque cède un proton, l'ion hydroxyde le capte. $\mathrm{CH_3COOH} + \mathrm{HO^-} \rightarrow \mathrm{CH_3COO^-} + \mathrm{H_2O}$.
+3. **L'acide chlorhydrique** est un acide fort : il réagit totalement avec l'eau, donc $[\mathrm{H_3O^+}] = 5{,}0 \times 10^{-3}\ \mathrm{mol/L}$.
+4. **Le pH** : $\mathrm{pH} = -\log(5{,}0 \times 10^{-3}) \approx 2{,}3$.
+5. **Après dilution par 10** : $[\mathrm{H_3O^+}]$ est divisée par 10, le pH augmente de 1 et vaut 3,3.
+
+Le pH ne baisse pas avec la dilution d'un acide : il monte, vers 7.
+
+## Retour au problème
+
+<mark>Le vinaigre et le citron cèdent des protons, le savon en capte.</mark> Le calcaire contient des ions carbonate, une base : l'acide du citron leur cède ses protons, et le calcaire se dissout en libérant du dioxyde de carbone.
+
 ## Les pièges
 
 - Le $\mathrm{H^+}$ s'écrit dans les **demi-équations**, jamais dans l'équation de réaction.

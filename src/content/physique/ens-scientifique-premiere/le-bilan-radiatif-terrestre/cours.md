@@ -62,6 +62,19 @@ L'atmosphère laisse passer la plus grande partie de la lumière visible du Sole
 
 <div class="labo" data-labo="bilan-radiatif"></div>
 
+## Exemple guidé
+
+Sans atmosphère, quelle serait la température moyenne de la Terre ? On utilise la loi de Stefan-Boltzmann : un corps à la température $T$ (en kelvins) rayonne $P = \sigma T^4$ par mètre carré, avec $\sigma = 5{,}67 \times 10^{-8}\ \mathrm{W \cdot m^{-2} \cdot K^{-4}}$.
+
+1. **La puissance absorbée** : $0{,}70 \times 340 \approx 240\ \mathrm{W/m^2}$.
+2. **L'équilibre** : la Terre ne chauffe plus quand elle émet autant qu'elle absorbe, $\sigma T^4 = 240$.
+3. **On isole $T$** : $T = \left(\dfrac{240}{5{,}67 \times 10^{-8}}\right)^{1/4} \approx 255\ \mathrm{K}$.
+4. **En degrés Celsius** : $255 - 273 = -18\ \mathrm{°C}$.
+
+## Retour au problème
+
+La Terre ne chauffe pas indéfiniment parce que <mark>plus elle est chaude, plus elle rayonne</mark> : elle trouve un équilibre, comme une baignoire dont la bonde évacue autant que le robinet verse. Les 33 degrés d'écart entre −18 °C et 15 °C viennent de l'effet de serre, qui renvoie vers le sol une partie de l'infrarouge émis.
+
 ## Les pièges
 
 - L'albédo est un nombre sans unité, entre 0 et 1.

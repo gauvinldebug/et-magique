@@ -84,6 +84,21 @@ $$
 
 La capacité d'un condensateur dépend de la surface des armatures, de leur distance et de l'isolant entre elles. Si l'un de ces paramètres varie, $C$ varie, donc aussi la constante de temps $\tau = RC$ : en mesurant $\tau$, on détecte la variation. C'est le principe des **écrans tactiles** (ton doigt modifie la capacité locale), des capteurs d'humidité, de niveau de liquide ou d'accélération.
 
+## Exemple guidé
+
+Un condensateur de $C = 100\ \mu\mathrm{F}$, initialement déchargé, se charge à travers $R = 10\ \mathrm{k\Omega}$ sous $E = 5{,}0\ \mathrm{V}$. Calcule la constante de temps, la tension au bout de $\tau$, et l'énergie stockée en fin de charge.
+
+1. **La constante de temps** : $\tau = RC = 10 \times 10^3 \times 100 \times 10^{-6} = 1{,}0\ \mathrm{s}$.
+2. **Au bout de $\tau$** : $u_C = E(1 - \mathrm{e}^{-1}) \approx 5{,}0 \times 0{,}63 \approx 3{,}2\ \mathrm{V}$.
+3. **En fin de charge** (après environ $5\tau$, soit 5 s) : $u_C \approx E = 5{,}0\ \mathrm{V}$.
+4. **L'énergie stockée** : $\mathcal{E} = \frac{1}{2}CE^2 = \frac{1}{2} \times 100 \times 10^{-6} \times 5{,}0^2 = 1{,}25 \times 10^{-3}\ \mathrm{J}$.
+
+Pour charger plus vite, on diminue $R$ ou $C$ : le réservoir est plus petit, ou le tuyau plus large.
+
+## Retour au problème
+
+Le flash charge lentement son condensateur, puis <mark>le vide d'un coup dans un circuit de très faible résistance</mark> : $\tau$ devient minuscule et toute l'énergie sort en un éclair. Sur l'écran tactile, le doigt modifie la capacité locale, et le téléphone détecte où.
+
 ## Les pièges
 
 - $\tau = RC$ est une **durée** : avec $R$ en ohms et $C$ en farads, on obtient des secondes.

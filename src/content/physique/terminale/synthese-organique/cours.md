@@ -90,6 +90,22 @@ Une synthèse réelle enchaîne souvent plusieurs étapes. Quand une étape risq
 
 Chaque étape a son rendement : le rendement global est le **produit** des rendements. Trois étapes à 80 % donnent $0{,}8^3 \approx 51\ \%$. Une bonne stratégie limite le nombre d'étapes, les solvants toxiques et les déchets : c'est la chimie dite **écoresponsable**.
 
+## Exemple guidé
+
+On synthétise l'arôme de banane (éthanoate de 3-méthylbutyle, $M = 130\ \mathrm{g/mol}$) à partir de 0,10 mol d'alcool et d'un excès d'acide éthanoïque. On récupère 9,1 g d'ester. Calcule le rendement, puis propose deux moyens de l'améliorer.
+
+1. **L'équation** : acide + alcool $\rightleftharpoons$ ester + eau, une mole d'alcool donne au plus une mole d'ester.
+2. **La quantité maximale** : $n_{\max} = 0{,}10\ \mathrm{mol}$, l'alcool étant limitant.
+3. **La quantité obtenue** : $n = \dfrac{9{,}1}{130} = 0{,}070\ \mathrm{mol}$.
+4. **Le rendement** : $\eta = \dfrac{0{,}070}{0{,}10} = 70\ \%$.
+5. **Pour l'améliorer** : mettre encore plus d'acide en excès, ou éliminer l'eau au fur et à mesure (avec un montage de Dean-Stark). Dans les deux cas, l'équilibre est déplacé vers l'ester.
+
+Un catalyseur acide accélère la réaction, mais ne change pas le rendement à l'équilibre.
+
+## Retour au problème
+
+Pour ne transformer qu'un seul site d'une molécule, <mark>on protège temporairement les autres groupes</mark>, comme le peintre pose du ruban sur les bords. On fait la réaction, puis on retire la protection. C'est ainsi qu'on fabrique paracétamol, arômes et polymères comme le nylon.
+
 ## Les pièges
 
 - Catalyseur et température jouent sur la **vitesse**, pas sur le rendement d'un équilibre.

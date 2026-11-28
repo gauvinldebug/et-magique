@@ -121,6 +121,21 @@ Un **indicateur coloré** est un couple dont l'acide et la base n'ont pas la mê
 
 Un mélange d'un acide faible et de sa base conjuguée en quantités proches a un pH voisin de son $\mathrm{p}K_A$. Ce pH **varie peu** quand on ajoute un peu d'acide, un peu de base, ou quand on dilue modérément : c'est une <span class="o">solution tampon</span>. Le sang est tamponné autour de 7,4, ce qui est vital.
 
+## Exemple guidé
+
+Une solution d'acide éthanoïque à $c = 1{,}0 \times 10^{-2}\ \mathrm{mol/L}$ a un pH de 3,4. Calcule le taux d'avancement final et le $\mathrm{p}K_a$ du couple.
+
+1. **La concentration en ions oxonium** : $[\mathrm{H_3O^+}] = 10^{-3{,}4} \approx 4{,}0 \times 10^{-4}\ \mathrm{mol/L}$.
+2. **Le taux d'avancement final** : $\tau = \dfrac{[\mathrm{H_3O^+}]}{c} = \dfrac{4{,}0 \times 10^{-4}}{1{,}0 \times 10^{-2}} = 0{,}04$. Seulement 4 % de l'acide a réagi.
+3. **Les concentrations à l'équilibre** : $[\mathrm{CH_3COO^-}] = 4{,}0 \times 10^{-4}$ et $[\mathrm{CH_3COOH}] = 1{,}0 \times 10^{-2} - 4{,}0 \times 10^{-4} = 9{,}6 \times 10^{-3}\ \mathrm{mol/L}$.
+4. **La constante d'acidité** : $K_a = \dfrac{(4{,}0 \times 10^{-4})^2}{9{,}6 \times 10^{-3}} \approx 1{,}7 \times 10^{-5}$, donc $\mathrm{p}K_a \approx 4{,}8$.
+
+La valeur tabulée est 4,76 : la mesure du pH à 0,1 près suffit pour la retrouver.
+
+## Retour au problème
+
+L'acide chlorhydrique est un acide fort : il réagit totalement avec l'eau. <mark>L'acide éthanoïque est faible : 4 % seulement de ses molécules cèdent leur proton</mark>, d'où 25 fois moins d'ions oxonium à concentration égale.
+
 ## Les pièges
 
 - Petit $\mathrm{p}K_A$ = acide **fort**. Grand $\mathrm{p}K_A$ = base conjuguée forte.

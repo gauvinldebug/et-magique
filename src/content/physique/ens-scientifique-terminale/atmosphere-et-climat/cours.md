@@ -60,6 +60,21 @@ Une **rétroaction** est un effet qui agit en retour sur sa cause.
 
 Le CO₂ émis reste dans l'atmosphère pendant des siècles, et l'océan met des décennies à se mettre en équilibre. Le climat réagit donc avec retard à nos émissions, et la mer continuera de monter longtemps après qu'elles auront baissé.
 
+## Exemple guidé
+
+Les 700 premiers mètres de l'océan se réchauffent de 0,5 °C. L'eau se dilate d'environ $2 \times 10^{-4}$ de son volume par degré. De combien le niveau de la mer monte-t-il, par ce seul effet ?
+
+1. **La variation relative de volume** : $2 \times 10^{-4} \times 0{,}5 = 1 \times 10^{-4}$.
+2. **L'océan ne peut s'étendre que vers le haut** : la hauteur de la couche augmente dans la même proportion.
+3. **La hausse** : $700 \times 1 \times 10^{-4} = 0{,}07\ \mathrm{m}$, soit 7 cm.
+4. **À comparer** : la mer monte aujourd'hui d'environ 4 mm par an, toutes causes confondues.
+
+Une variation de température minuscule, appliquée à une masse d'eau immense, suffit à déplacer des centimètres de mer.
+
+## Retour au problème
+
+Un hiver froid, c'est de la **météo**, sur quelques jours ; le réchauffement est une moyenne sur trente ans. <mark>La mer monte parce que l'océan se dilate et que les glaciers continentaux fondent.</mark> Et l'océan stocke tant de chaleur qu'il continuera à la restituer longtemps après l'arrêt des émissions.
+
 ## Les pièges
 
 - Météo d'un jour et climat sur 30 ans sont deux choses différentes.

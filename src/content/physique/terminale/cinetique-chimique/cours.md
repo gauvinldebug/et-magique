@@ -95,6 +95,21 @@ L'équation de réaction donne le bilan. En réalité, la transformation passe s
 
 Pour décrire un acte élémentaire, on utilise des **flèches courbes** : chacune va d'un **doublet d'électrons** (doublet non liant ou liaison) d'un site **donneur** (riche en électrons) vers un site **accepteur** (pauvre en électrons). Elle représente la formation ou la rupture d'une liaison.
 
+## Exemple guidé
+
+Un réactif disparaît selon une loi d'ordre 1, avec $[\mathrm{R}]_0 = 0{,}080\ \mathrm{mol/L}$ et un temps de demi-réaction de 20 min. Combien en reste-t-il au bout d'une heure ? Que vaut $k$ ?
+
+1. **Par demi-vies** : 60 min, c'est 3 fois 20 min. La concentration est divisée par 2 trois fois : $0{,}080 \rightarrow 0{,}040 \rightarrow 0{,}020 \rightarrow 0{,}010\ \mathrm{mol/L}$.
+2. **Le lien entre $k$ et $t_{1/2}$** : à $t_{1/2}$, $\mathrm{e}^{-kt_{1/2}} = \frac{1}{2}$, donc $k = \dfrac{\ln 2}{t_{1/2}}$.
+3. **Le calcul** : $k = \dfrac{0{,}693}{20} \approx 3{,}5 \times 10^{-2}\ \mathrm{min^{-1}}$.
+4. **On vérifie** avec la loi : $0{,}080 \times \mathrm{e}^{-0{,}0347 \times 60} \approx 0{,}080 \times 0{,}125 = 0{,}010\ \mathrm{mol/L}$.
+
+Au bout d'une heure, il reste encore un huitième du réactif : une réaction d'ordre 1 ralentit sans cesse, elle ne s'arrête jamais nettement.
+
+## Retour au problème
+
+<mark>La température, la concentration des réactifs et la présence d'un catalyseur fixent la vitesse.</mark> Le comprimé effervescent est poreux et se disperse dans l'eau : ses réactifs se rencontrent vite. Le fer, lui, n'est attaqué qu'en surface, lentement.
+
 ## Les pièges
 
 - Un catalyseur ne figure **pas** dans l'équation de réaction et ne modifie pas l'état final.

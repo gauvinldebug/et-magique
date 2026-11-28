@@ -60,6 +60,21 @@ Les étoiles plus massives que le Soleil vont plus loin : carbone, oxygène, né
 
 La matière minérale est surtout faite de cristaux (silicates, carbonates) ; la matière vivante, de molécules organiques construites autour du carbone, avec de l'hydrogène, de l'oxygène et de l'azote.
 
+## Exemple guidé
+
+Dans une étoile âgée, trois noyaux d'hélium 4 fusionnent pour donner un seul noyau. Lequel ? On écrit l'hélium 4 $^{4}_{2}\mathrm{He}$.
+
+1. **Conservation du nombre de nucléons** : $3 \times 4 = 12$.
+2. **Conservation du nombre de protons** : $3 \times 2 = 6$.
+3. **Le noyau obtenu** a $Z = 6$ : c'est du carbone, plus précisément du carbone 12, $^{12}_{\ 6}\mathrm{C}$.
+4. **Une étape de plus** : un carbone 12 qui fusionne avec un hélium 4 donne $A = 16$ et $Z = 8$, c'est-à-dire de l'oxygène 16.
+
+Ces réactions demandent des températures d'environ 100 millions de degrés, bien plus que la fusion de l'hydrogène.
+
+## Retour au problème
+
+<mark>Le carbone, l'oxygène et le calcium ont été fabriqués dans des étoiles</mark>, par fusions successives jusqu'au fer. Les étoiles ont dispersé ces noyaux en mourant, et ils se sont retrouvés dans la nébuleuse qui a donné le Soleil, la Terre et ton corps.
+
 ## Les pièges
 
 - L'élément est fixé par $Z$, pas par $A$ : un isotope reste le même élément.

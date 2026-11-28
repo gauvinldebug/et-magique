@@ -105,6 +105,21 @@ Pour l'os du début, $A_0 / A = 4$, donc $t = 2\,t_{1/2} \approx 11\,500$ ans. L
 
 Les rayonnements ionisants abîment les cellules. On s'en protège par trois moyens : **la distance** à la source, **la durée** d'exposition, et **un écran** (une feuille de papier arrête les particules $\alpha$, quelques millimètres d'aluminium les $\beta$, il faut du plomb ou du béton épais contre les $\gamma$). En médecine, on choisit des noyaux de courte demi-vie, comme le fluor 18 ($t_{1/2} \approx 110$ min) en imagerie, pour que l'activité dans le corps disparaisse vite.
 
+## Exemple guidé
+
+Un morceau de bois ne contient plus que 30 % du carbone 14 qu'il avait à la mort de l'arbre. Quel est son âge ? La demi-vie du carbone 14 vaut 5 730 ans.
+
+1. **La loi de décroissance** : $N(t) = N_0\,\mathrm{e}^{-\lambda t}$, avec $\lambda = \dfrac{\ln 2}{t_{1/2}}$.
+2. **La condition** : $\dfrac{N(t)}{N_0} = 0{,}30$, donc $\mathrm{e}^{-\lambda t} = 0{,}30$.
+3. **On isole $t$** avec le logarithme : $t = \dfrac{\ln(1/0{,}30)}{\lambda} = \dfrac{\ln(1/0{,}30)}{\ln 2} \times t_{1/2}$.
+4. **Le calcul** : $t \approx \dfrac{1{,}20}{0{,}693} \times 5\,730 \approx 9\,950$ ans, soit environ 10 000 ans.
+
+Contrôle rapide : 30 % est entre 50 % (une demi-vie, 5 730 ans) et 25 % (deux demi-vies, 11 460 ans). Le résultat tombe bien entre les deux.
+
+## Retour au problème
+
+Quatre fois moins de carbone 14, c'est deux divisions par deux : <mark>deux demi-vies, soit environ 11 500 ans</mark>. L'os a donc été déposé à la fin de la dernière période glaciaire.
+
 ## Les pièges
 
 - Une désintégration est **aléatoire** pour un noyau, la loi ne vaut que pour un **grand nombre** de noyaux.
