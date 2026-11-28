@@ -14,40 +14,55 @@ pdf:
 suivant: ouverture-atlantique-et-renaissance
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Pendant deux millénaires, la Méditerranée relie trois continents. Qu'est-ce que l'Antiquité y a laissé, et comment trois civilisations se la partagent-elles au Moyen Âge ?
+La mer Méditerranée a été pendant des siècles le centre du monde pour les Européens, les Africains du Nord et les peuples du Proche-Orient. Ce chapitre suit deux moments : l'Antiquité, avec la démocratie athénienne et l'Empire romain, puis le Moyen Âge, quand trois civilisations (l'Occident chrétien, l'Empire byzantin et le monde musulman) s'y côtoient, commercent et se combattent.
 
-## L'idée : la place de marché aux trois quartiers
+## L'idée : un carrefour où l'on se croise sans cesse
 
-Une grande place de marché où se rencontrent trois quartiers, chacun avec sa langue et sa religion. On s'y dispute parfois violemment, mais on y commerce tous les jours, on s'emprunte des recettes, des mots, des savoirs. La Méditerranée médiévale ressemble à cette place.
-
-## Les héritages antiques
+La Méditerranée est un **carrefour** : on y échange des marchandises, des idées, des religions, mais on s'y fait aussi la guerre. Rien n'y reste isolé très longtemps.
 
 <div class="encadre">
 
-- **Athènes au Ve siècle av. J.-C.** : la **démocratie** (Clisthène, Périclès), la citoyenneté réservée aux hommes libres nés de parents athéniens, l'empire maritime d'Athènes (ligue de Délos).
-- **Rome** : de la République à l'**Empire** (Auguste, -27), un empire méditerranéen (« mare nostrum »), le droit romain, la citoyenneté étendue (édit de Caracalla, 212), la christianisation (IVe siècle).
+**Cité** : en Grèce antique, petit État indépendant formé d'une ville et de ses campagnes (Athènes, Sparte).
+**Démocratie** : du grec *dêmos* (le peuple) et *kratos* (le pouvoir) : le pouvoir appartient aux citoyens.
+**Citoyen** : membre de la cité qui a le droit de participer aux décisions politiques.
 
 </div>
 
-## La Méditerranée médiévale : trois civilisations
+## Athènes, l'invention de la démocratie (Ve siècle av. J.-C.)
 
-- **Byzance** : héritière de Rome, chrétienne orthodoxe, capitale Constantinople.
-- **L'Islam** : califats omeyyade et abbasside, puis divisés ; présence en Espagne (al-Andalus) et en Sicile.
-- **L'Occident chrétien** : catholique, papauté, royaumes.
+Après les réformes de **Clisthène** (508 av. J.-C.), les citoyens athéniens votent eux-mêmes les lois à l'**Ecclésia**, l'assemblée qui se réunit sur la colline de la Pnyx. Beaucoup de magistrats sont tirés au sort. Sous **Périclès**, les citoyens pauvres reçoivent une indemnité (le *misthos*) pour pouvoir siéger.
 
-## Conflits et échanges
+> « Notre constitution […] est appelée démocratie, parce que le pouvoir est entre les mains non d'une minorité, mais du plus grand nombre. »
+> <cite>Thucydide, *Histoire de la guerre du Péloponnèse*, discours prêté à Périclès, Ve siècle av. J.-C.</cite>
+
+**Ce que montre ce document** : Athènes est fière de son régime. Mais « le plus grand nombre » est trompeur : seuls les hommes adultes nés de parents athéniens sont citoyens, soit environ 40 000 personnes. Les **femmes**, les **métèques** (étrangers) et les **esclaves** en sont exclus.
+
+## Rome, un empire autour de la mer
+
+Au Ier siècle, l'Empire romain entoure toute la Méditerranée, que les Romains appellent *Mare nostrum* (« notre mer »). Il impose une même langue (le latin, avec le grec à l'Est), des lois, des routes et des villes construites sur le même modèle. En **212**, l'empereur **Caracalla** accorde la citoyenneté romaine à presque tous les hommes libres de l'Empire.
+
+Au IVe siècle, le **christianisme** devient la religion officielle. En 476, l'Empire d'Occident disparaît ; celui d'Orient continue, avec Constantinople pour capitale.
+
+## Trois civilisations au Moyen Âge
 
 <div class="etape o">
 
-- **Conflits** : croisades (à partir de 1095), Reconquista en Espagne (achevée en 1492), prise de Constantinople par les croisés (1204) puis par les Ottomans (1453).
-- **Échanges** : commerce (Venise, Gênes, marchands musulmans et juifs), traductions des savants grecs et arabes à **Tolède**, transmission des chiffres, de l'algèbre, de la médecine.
+- **L'Empire byzantin** : héritier de Rome à l'Est, capitale **Constantinople**, chrétien orthodoxe, de langue grecque. Il dure jusqu'en 1453.
+- **Le monde musulman** : après la mort de Mahomet (632), les conquêtes arabes s'étendent de l'Espagne à l'Asie centrale. Bagdad et Cordoue sont de grandes villes savantes, où l'on traduit les philosophes grecs.
+- **L'Occident chrétien** : morcelé en royaumes, dominé par l'Église catholique et le pape à Rome.
 
 </div>
 
+## Échanges et conflits
+
+- **Les échanges** : les marchands de **Venise** et de **Gênes** commercent avec Alexandrie et Constantinople (épices, soie). Les chiffres « arabes » (venus d'Inde) et le papier arrivent en Europe par le monde musulman.
+- **Les conflits** : les **croisades** (à partir de 1095, appel du pape Urbain II) sont des expéditions militaires chrétiennes pour prendre Jérusalem. En Espagne, les royaumes chrétiens reprennent peu à peu les territoires musulmans : c'est la **Reconquista**, achevée en 1492 avec la prise de Grenade.
+- **La rupture entre chrétiens** : en **1054**, l'Église de Rome et celle de Constantinople se séparent (catholiques et orthodoxes).
+
 ## Les pièges
 
-- Démocratie athénienne : directe et réservée à une minorité.
-- Le Moyen Âge méditerranéen n'est pas seulement un choc de civilisations.
-- Byzance est chrétienne, mais orthodoxe après 1054.
+- La démocratie athénienne est **directe** (les citoyens votent eux-mêmes), pas représentative comme aujourd'hui.
+- « Démocratie » à Athènes ne veut pas dire égalité de tous : la majorité des habitants n'est pas citoyenne.
+- Byzance n'est pas une civilisation musulmane : c'est l'Empire romain chrétien d'Orient.
