@@ -1,0 +1,46 @@
+questions:
+- question: 'Regret présent :'
+  choix:
+  - I wish I had more time.
+  - I wish I have more time.
+  - I wish I will have more time.
+  - I wish I having more time.
+  bonne: 0
+  explication: Prétérit.
+  revoir: cours
+- question: 'Regret passé :'
+  choix:
+  - I wish I had studied.
+  - I wish I studied yesterday.
+  - I wish I study.
+  - I wish I would study.
+  bonne: 0
+  explication: Pluperfect.
+  revoir: cours
+- question: '*I wish you would stop talking* exprime…'
+  choix:
+  - l'agacement
+  - un regret passé
+  - un espoir
+  - une certitude
+  bonne: 0
+  explication: wish + would.
+  revoir: cours
+- question: '*I''d rather stay* ='
+  choix:
+  - je préférerais rester
+  - j'ai dû rester
+  - je suis resté
+  - je resterai sûrement
+  bonne: 0
+  explication: Préférence.
+  revoir: cours
+- question: 'Espoir réaliste :'
+  choix:
+  - I hope you win.
+  - I wish you win.
+  - I wish you would win.
+  - I hope you had won.
+  bonne: 0
+  explication: hope.
+  revoir: cours

@@ -1,0 +1,40 @@
+exercices:
+- titre: Le pluriel
+  difficulte: 1
+  type: application
+  enonce: |
+    Mettre au pluriel : *a box, a baby, a child, a foot.*
+  indice: Deux règles et deux irréguliers.
+  etapes:
+  - type: calcul
+    titre: Les formes
+    texte: box + es, baby → babies, child → children, foot → feet.
+  - type: conc
+    titre: Réponse
+    texte: <mark>boxes, babies, children, feet.</mark>
+- titre: Traduire le génitif
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : *la chambre de mes parents.*
+  indice: Pluriel en -s.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Propriétaire au pluriel en -s → apostrophe seule.
+  - type: conc
+    titre: Réponse
+    texte: <mark>my parents' room.</mark>
+- titre: The book of Tom
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *This is the bike of Lucy.*
+  indice: Pour une personne.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Calque du français.
+  - type: conc
+    titre: Correction
+    texte: <mark>This is Lucy's bike.</mark>

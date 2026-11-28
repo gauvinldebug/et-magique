@@ -1,0 +1,46 @@
+questions:
+- question: 'Phrase correcte :'
+  choix:
+  - I haven't got any money.
+  - I haven't got some money.
+  - I have got any money.
+  - I haven't no money.
+  bonne: 0
+  explication: 'Négation : any.'
+  revoir: cours
+- question: '« Beaucoup de livres » (question) :'
+  choix:
+  - many books
+  - much books
+  - a little books
+  - few book
+  bonne: 0
+  explication: Dénombrable.
+  revoir: cours
+- question: '« Un peu de lait » :'
+  choix:
+  - a little milk
+  - a few milk
+  - many milk
+  - few milks
+  bonne: 0
+  explication: Indénombrable.
+  revoir: cours
+- question: 'Indénombrable :'
+  choix:
+  - advice
+  - chair
+  - apple
+  - friend
+  bonne: 0
+  explication: Pas de pluriel.
+  revoir: cours
+- question: '*There''s no sugar* ='
+  choix:
+  - There isn't any sugar.
+  - There is some sugar.
+  - There aren't sugar.
+  - There's any sugar.
+  bonne: 0
+  explication: no = not any.
+  revoir: cours

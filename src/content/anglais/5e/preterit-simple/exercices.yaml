@@ -1,0 +1,40 @@
+exercices:
+- titre: Raconter
+  difficulte: 1
+  type: application
+  enonce: |
+    Mettre au prétérit : *Yesterday I (visit) my grandparents and we (stay) for lunch.*
+  indice: Verbes réguliers.
+  etapes:
+  - type: calcul
+    titre: Les formes
+    texte: visit + ed, stay + ed.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Yesterday I visited my grandparents and we stayed for lunch.</mark>
+- titre: Poser la question
+  difficulte: 2
+  type: methode
+  enonce: |
+    Transformer en question : *They watched a film last night.*
+  indice: Did + sujet + base.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Ajouter *Did*, retirer le -ed.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Did they watch a film last night?</mark>
+- titre: Did she played
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *She didn't liked the film.*
+  indice: Le passé est déjà dans didn't.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Double marque du passé.
+  - type: conc
+    titre: Correction
+    texte: <mark>She didn't like the film.</mark>

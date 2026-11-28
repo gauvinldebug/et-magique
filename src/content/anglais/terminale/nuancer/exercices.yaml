@@ -1,0 +1,40 @@
+exercices:
+- titre: Classer
+  difficulte: 1
+  type: application
+  enonce: |
+    Classer du plus sûr au moins sûr : *might, will, should, can't.*
+  indice: Le curseur.
+  etapes:
+  - type: calcul
+    titre: Le classement
+    texte: will 100 %, should 70 %, might 30 %, can't 0 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>will, should, might, can't.</mark>
+- titre: Nuancer
+  difficulte: 2
+  type: methode
+  enonce: |
+    Nuancer : *Technology makes people lonely.*
+  indice: To some extent.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Concession puis limite.
+  - type: conc
+    titre: Exemple
+    texte: <mark>To some extent, technology can make people lonely. However, it also helps many people stay in touch.</mark>
+- titre: Probably
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *He won't probably come.*
+  indice: Place de l'adverbe.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Adverbe après won't.
+  - type: conc
+    titre: Correction
+    texte: <mark>He probably won't come.</mark>

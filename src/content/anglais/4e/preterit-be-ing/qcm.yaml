@@ -1,0 +1,46 @@
+questions:
+- question: 'Forme correcte :'
+  choix:
+  - They were watching TV.
+  - They was watching TV.
+  - They were watch TV.
+  - They watched-ing TV.
+  bonne: 0
+  explication: were + -ing.
+  revoir: cours
+- question: '*While* introduit…'
+  choix:
+  - l'action longue
+  - l'action courte
+  - une habitude
+  - un futur
+  bonne: 0
+  explication: While + be + -ing.
+  revoir: cours
+- question: 'Phrase correcte :'
+  choix:
+  - I was sleeping when you called.
+  - I slept when you were calling.
+  - I was sleep when you called.
+  - I sleeping when you called.
+  bonne: 0
+  explication: Action longue + interruption.
+  revoir: cours
+- question: Le prétérit be + -ing sert à…
+  choix:
+  - décrire le décor d'un récit
+  - donner une date
+  - exprimer une obligation
+  - comparer
+  bonne: 0
+  explication: Ce qui était en cours.
+  revoir: cours
+- question: '*What were you doing at 9?* demande…'
+  choix:
+  - ce qui était en cours à 9 h
+  - une habitude
+  - un projet
+  - un souvenir lointain
+  bonne: 0
+  explication: Film sur pause.
+  revoir: cours

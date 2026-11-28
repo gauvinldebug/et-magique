@@ -1,0 +1,46 @@
+questions:
+- question: Pour préparer, on écrit…
+  choix:
+  - des mots-clés
+  - tout le texte
+  - rien
+  - une traduction
+  bonne: 0
+  explication: Notes.
+  revoir: cours
+- question: 'Transition :'
+  choix:
+  - Let's move on to…
+  - To wrap up…
+  - Let me think…
+  - I'm going to talk about…
+  bonne: 0
+  explication: Changer de partie.
+  revoir: cours
+- question: 'Face à un blanc :'
+  choix:
+  - reformuler
+  - se taire
+  - passer au français
+  - s'excuser longuement
+  bonne: 0
+  explication: What I mean is…
+  revoir: cours
+- question: '*To wrap up* :'
+  choix:
+  - pour conclure
+  - pour commencer
+  - par exemple
+  - cependant
+  bonne: 0
+  explication: Conclusion.
+  revoir: cours
+- question: Une bonne réponse à une question…
+  choix:
+  - développe avec un argument et un exemple
+  - tient en un mot
+  - répète la question
+  - change de sujet
+  bonne: 0
+  explication: Développer.
+  revoir: cours

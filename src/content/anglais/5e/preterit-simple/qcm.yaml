@@ -1,0 +1,46 @@
+questions:
+- question: 'Prétérit de *study* :'
+  choix:
+  - studied
+  - studyed
+  - studed
+  - studies
+  bonne: 0
+  explication: Consonne + y.
+  revoir: cours
+- question: 'Phrase correcte :'
+  choix:
+  - Did you see him?
+  - Did you saw him?
+  - Do you saw him?
+  - You did saw him?
+  bonne: 0
+  explication: Did + base.
+  revoir: cours
+- question: 'Prétérit de *be* avec *we* :'
+  choix:
+  - were
+  - was
+  - been
+  - did be
+  bonne: 0
+  explication: We were.
+  revoir: cours
+- question: '*wanted* se prononce avec…'
+  choix:
+  - '[ɪd]'
+  - '[t]'
+  - '[d]'
+  - rien
+  bonne: 0
+  explication: Après t.
+  revoir: cours
+- question: 'Marqueur du prétérit :'
+  choix:
+  - last summer
+  - now
+  - every day
+  - since
+  bonne: 0
+  explication: Moment passé daté.
+  revoir: cours

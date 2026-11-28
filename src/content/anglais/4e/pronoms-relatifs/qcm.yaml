@@ -1,0 +1,46 @@
+questions:
+- question: 'Pour une personne :'
+  choix:
+  - who
+  - which
+  - where
+  - whose
+  bonne: 0
+  explication: who.
+  revoir: cours
+- question: '« La ville où je vis » :'
+  choix:
+  - the city where I live
+  - the city which I live
+  - the city who I live
+  - the city whose I live
+  bonne: 0
+  explication: Lieu.
+  revoir: cours
+- question: '« Le garçon dont la sœur… » :'
+  choix:
+  - the boy whose sister
+  - the boy who's sister
+  - the boy which sister
+  - the boy that's sister
+  bonne: 0
+  explication: Possession.
+  revoir: cours
+- question: 'Relatif qu''on peut omettre :'
+  choix:
+  - the book (that) I read
+  - the boy (who) lives here
+  - the dog (which) barks
+  - the man (who) called
+  bonne: 0
+  explication: Complément.
+  revoir: cours
+- question: '*that* peut remplacer…'
+  choix:
+  - who et which
+  - whose
+  - where
+  - when
+  bonne: 0
+  explication: Personne ou chose.
+  revoir: cours

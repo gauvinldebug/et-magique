@@ -1,0 +1,40 @@
+exercices:
+- titre: Trouver la question
+  difficulte: 1
+  type: application
+  enonce: |
+    Poser la question portant sur le passage souligné : *She lives **in Manchester**.*
+  indice: Lieu.
+  etapes:
+  - type: calcul
+    titre: La question
+    texte: Lieu → where, présent simple 3e personne → does.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Where does she live?</mark>
+- titre: Combien
+  difficulte: 2
+  type: methode
+  enonce: |
+    Choisir : *How (much / many) sugar? How (much / many) pupils?*
+  indice: Dénombrable ou non ?
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: sugar ne se compte pas, pupils se compte.
+  - type: conc
+    titre: Réponse
+    texte: <mark>How much sugar? How many pupils?</mark>
+- titre: Question sur le sujet
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Who did break the vase?*
+  indice: On cherche le sujet.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Auxiliaire inutile.
+  - type: conc
+    titre: Correction
+    texte: <mark>Who broke the vase?</mark>

@@ -1,0 +1,40 @@
+exercices:
+- titre: Comparer
+  difficulte: 1
+  type: application
+  enonce: |
+    Compléter : *My bag is (heavy) than yours. This book is (interesting) than that one.*
+  indice: Court ou long ?
+  etapes:
+  - type: calcul
+    titre: Les formes
+    texte: heavy → heavier. interesting → more interesting.
+  - type: conc
+    titre: Réponse
+    texte: <mark>My bag is heavier than yours. This book is more interesting than that one.</mark>
+- titre: Le podium
+  difficulte: 2
+  type: methode
+  enonce: |
+    Écrire : *Everest / high / mountain / world.*
+  indice: Superlatif + in.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Adjectif court → the -est, groupe introduit par in.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Everest is the highest mountain in the world.</mark>
+- titre: Double marque
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *She is the most smartest girl.*
+  indice: Court ou long ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: most + -est.
+  - type: conc
+    titre: Correction
+    texte: <mark>She is the smartest girl.</mark>

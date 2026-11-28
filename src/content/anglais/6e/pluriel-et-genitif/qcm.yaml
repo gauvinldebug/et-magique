@@ -1,0 +1,46 @@
+questions:
+- question: 'Pluriel de *child* :'
+  choix:
+  - children
+  - childs
+  - childrens
+  - childes
+  bonne: 0
+  explication: Irrégulier.
+  revoir: cours
+- question: '« La voiture de mes parents » :'
+  choix:
+  - my parents' car
+  - my parent's car
+  - my parents's car
+  - the car of my parents
+  bonne: 0
+  explication: 'Pluriel en -s : apostrophe seule.'
+  revoir: cours
+- question: 'Pluriel de *baby* :'
+  choix:
+  - babies
+  - babys
+  - babyes
+  - babis
+  bonne: 0
+  explication: Consonne + y.
+  revoir: cours
+- question: 'Indénombrable :'
+  choix:
+  - homework
+  - book
+  - pen
+  - friend
+  bonne: 0
+  explication: Pas de -s.
+  revoir: cours
+- question: '*the children''s toys* :'
+  choix:
+  - les jouets des enfants
+  - les jouets de l'enfant
+  - l'enfant des jouets
+  - les enfants jouent
+  bonne: 0
+  explication: Pluriel irrégulier + 's.
+  revoir: cours

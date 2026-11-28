@@ -1,0 +1,46 @@
+questions:
+- question: « J'ai douze ans » se dit…
+  choix:
+  - I'm twelve.
+  - I have twelve.
+  - I've got twelve years.
+  - I am have twelve.
+  bonne: 0
+  explication: L'âge se dit avec be.
+  revoir: cours
+- question: La forme correcte est…
+  choix:
+  - She has got a bike.
+  - She have got a bike.
+  - She is got a bike.
+  - She haves a bike.
+  bonne: 0
+  explication: Has à la 3e personne.
+  revoir: cours
+- question: '« Are you French? » Réponse courte correcte :'
+  choix:
+  - Yes, I am.
+  - Yes, I'm.
+  - Yes, I have.
+  - Yes, you are.
+  bonne: 0
+  explication: Pas de contraction en fin de phrase.
+  revoir: cours
+- question: « J'ai faim » se dit…
+  choix:
+  - I'm hungry.
+  - I have hungry.
+  - I've got hunger.
+  - I hungry.
+  bonne: 0
+  explication: 'Sensation : be.'
+  revoir: cours
+- question: Dans *He's got a dog*, *he's* signifie…
+  choix:
+  - he has
+  - he is
+  - he was
+  - his
+  bonne: 0
+  explication: 'Suivi de got : c''est have.'
+  revoir: cours

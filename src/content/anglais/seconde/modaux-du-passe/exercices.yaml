@@ -1,0 +1,40 @@
+exercices:
+- titre: Déduire
+  difficulte: 1
+  type: application
+  enonce: |
+    *The ground is white this morning.* Faire une déduction.
+  indice: must have.
+  etapes:
+  - type: calcul
+    titre: La phrase
+    texte: Indice sûr → must have + participe.
+  - type: conc
+    titre: Réponse
+    texte: <mark>It must have snowed during the night.</mark>
+- titre: Reprocher
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : *Tu aurais dû m'appeler.*
+  indice: Reproche.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: should have + PP.
+  - type: conc
+    titre: Réponse
+    texte: <mark>You should have called me.</mark>
+- titre: Obligation passée
+  difficulte: 2
+  type: piege
+  enonce: |
+    *Il a dû partir tôt (c'était obligatoire).* Un élève écrit *He must have left early.* Corriger.
+  indice: Obligation ou déduction ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: must have = déduction.
+  - type: conc
+    titre: Correction
+    texte: <mark>He had to leave early.</mark>

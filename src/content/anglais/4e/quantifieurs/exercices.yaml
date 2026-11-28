@@ -1,0 +1,40 @@
+exercices:
+- titre: Some ou any
+  difficulte: 1
+  type: application
+  enonce: |
+    Compléter : *There are … eggs, but there isn't … butter.*
+  indice: Affirmatif puis négatif.
+  etapes:
+  - type: calcul
+    titre: Le choix
+    texte: Affirmatif → some. Négatif → any.
+  - type: conc
+    titre: Réponse
+    texte: <mark>There are some eggs, but there isn't any butter.</mark>
+- titre: Much ou many
+  difficulte: 2
+  type: methode
+  enonce: |
+    Compléter : *How … time? How … people?*
+  indice: Compter ou non.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: time ne se compte pas, people se compte.
+  - type: conc
+    titre: Réponse
+    texte: <mark>How much time? How many people?</mark>
+- titre: L'offre
+  difficulte: 2
+  type: piege
+  enonce: |
+    *Would you like any juice?* est-il naturel ?
+  indice: Une offre polie.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Dans une offre, on attend un oui.
+  - type: conc
+    titre: Correction
+    texte: <mark>Would you like some juice?</mark>

@@ -1,0 +1,46 @@
+questions:
+- question: 'Prétérit de *see* :'
+  choix:
+  - saw
+  - seen
+  - seed
+  - sow
+  bonne: 0
+  explication: see, saw, seen.
+  revoir: cours
+- question: 'Participe passé de *go* :'
+  choix:
+  - gone
+  - went
+  - goed
+  - go
+  bonne: 0
+  explication: go, went, gone.
+  revoir: cours
+- question: 'Verbe aux trois formes identiques :'
+  choix:
+  - put
+  - take
+  - write
+  - eat
+  bonne: 0
+  explication: put, put, put.
+  revoir: cours
+- question: 'Prétérit de *think* :'
+  choix:
+  - thought
+  - thinked
+  - thank
+  - thunk
+  bonne: 0
+  explication: Famille -ought.
+  revoir: cours
+- question: Après *did*, on écrit…
+  choix:
+  - la base
+  - le prétérit
+  - le participe
+  - le -ing
+  bonne: 0
+  explication: Did you go?
+  revoir: cours

@@ -1,0 +1,46 @@
+questions:
+- question: 'Forme du present perfect :'
+  choix:
+  - have + participe passé
+  - had + base
+  - be + -ing
+  - did + base
+  bonne: 0
+  explication: I have seen.
+  revoir: cours
+- question: '« Depuis lundi » :'
+  choix:
+  - since Monday
+  - for Monday
+  - from Monday ago
+  - during Monday
+  bonne: 0
+  explication: Point de départ.
+  revoir: cours
+- question: 'Phrase correcte :'
+  choix:
+  - Have you ever been to Spain?
+  - Did you ever be to Spain?
+  - Have you ever went to Spain?
+  - Are you ever been to Spain?
+  bonne: 0
+  explication: Expérience.
+  revoir: cours
+- question: '*I''ve just eaten* signifie…'
+  choix:
+  - je viens de manger
+  - je mange déjà
+  - j'ai juste mangé un peu
+  - je vais manger
+  bonne: 0
+  explication: just.
+  revoir: cours
+- question: Avec *yesterday*, on utilise…
+  choix:
+  - le prétérit
+  - le present perfect
+  - le présent
+  - le futur
+  bonne: 0
+  explication: Date précise.
+  revoir: cours

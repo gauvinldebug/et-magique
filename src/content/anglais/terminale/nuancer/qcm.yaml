@@ -1,0 +1,46 @@
+questions:
+- question: 'Quasi-certitude logique :'
+  choix:
+  - must
+  - might
+  - could
+  - may
+  bonne: 0
+  explication: 90 %.
+  revoir: cours
+- question: '*Prices are likely to rise* :'
+  choix:
+  - les prix vont probablement augmenter
+  - les prix aiment augmenter
+  - les prix ont augmenté
+  - les prix ne peuvent pas augmenter
+  bonne: 0
+  explication: be likely to.
+  revoir: cours
+- question: '*maybe* est…'
+  choix:
+  - un adverbe
+  - un verbe
+  - un modal
+  - une préposition
+  bonne: 0
+  explication: peut-être.
+  revoir: cours
+- question: '*To some extent* :'
+  choix:
+  - dans une certaine mesure
+  - jusqu'au bout
+  - à aucun prix
+  - en fin de compte
+  bonne: 0
+  explication: Nuance.
+  revoir: cours
+- question: 'Position correcte :'
+  choix:
+  - She will probably win.
+  - She probably will win always.
+  - She will win probably surely.
+  - Probably she will wins.
+  bonne: 0
+  explication: Après will.
+  revoir: cours

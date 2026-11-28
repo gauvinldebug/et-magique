@@ -1,0 +1,46 @@
+questions:
+- question: '*If it rains, …*'
+  choix:
+  - I'll take an umbrella.
+  - I would took an umbrella.
+  - I'd taken an umbrella.
+  - I take an umbrella yesterday.
+  bonne: 0
+  explication: 'Réel : will.'
+  revoir: cours
+- question: 'Hypothèse correcte :'
+  choix:
+  - If I had time, I would help you.
+  - If I would have time, I help you.
+  - If I have time, I would helped you.
+  - If I had time, I will help you.
+  bonne: 0
+  explication: Prétérit + would.
+  revoir: cours
+- question: '*If I were you* sert à…'
+  choix:
+  - donner un conseil
+  - parler du passé
+  - exprimer une certitude
+  - donner un ordre
+  bonne: 0
+  explication: Formule de conseil.
+  revoir: cours
+- question: 'Irréel du passé :'
+  choix:
+  - If I had known, I would have come.
+  - If I knew, I would come.
+  - If I know, I will come.
+  - If I would know, I had come.
+  bonne: 0
+  explication: had + PP, would have + PP.
+  revoir: cours
+- question: '*unless* signifie…'
+  choix:
+  - si … ne … pas
+  - parce que
+  - bien que
+  - quand
+  bonne: 0
+  explication: if not.
+  revoir: cours

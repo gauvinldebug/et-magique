@@ -1,0 +1,40 @@
+exercices:
+- titre: Compléter avec be
+  difficulte: 1
+  type: application
+  enonce: |
+    Compléter : *My brother … eleven. We … from Lyon. … you hungry?*
+  indice: Sujet singulier ou pluriel ?
+  etapes:
+  - type: calcul
+    titre: Les formes
+    texte: '*My brother* = he → *is*. *We* → *are*. Question avec *you* → *Are*.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>My brother is eleven. We are from Lyon. Are you hungry?</mark>
+- titre: Décrire quelqu'un
+  difficulte: 2
+  type: methode
+  enonce: |
+    Écrire trois phrases sur un camarade : âge, apparence, possession.
+  indice: Une phrase avec be, une avec have got.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Be pour l'âge et la description, have got pour ce qu'il possède.
+  - type: conc
+    titre: Exemple
+    texte: <mark>Tom is twelve. He's tall and funny. He has got a black cat.</mark>
+- titre: J'ai froid
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève écrit *I have cold*. Corriger.
+  indice: Quel verbe pour les sensations ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Calque du français « j'ai froid ».
+  - type: conc
+    titre: Correction
+    texte: <mark>I'm cold. Les sensations se disent avec be.</mark>

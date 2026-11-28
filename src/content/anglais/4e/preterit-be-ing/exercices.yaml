@@ -1,0 +1,40 @@
+exercices:
+- titre: Conjuguer
+  difficulte: 1
+  type: application
+  enonce: |
+    Mettre aux bons temps : *We (play) football when it (start) to rain.*
+  indice: Action longue, action courte.
+  etapes:
+  - type: calcul
+    titre: Les temps
+    texte: play = en cours → were playing. start = interruption → started.
+  - type: conc
+    titre: Réponse
+    texte: <mark>We were playing football when it started to rain.</mark>
+- titre: Planter le décor
+  difficulte: 2
+  type: methode
+  enonce: |
+    Écrire le début d'une histoire avec deux actions en cours.
+  indice: Prétérit be + -ing.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Décrire ce qui se passait avant l'événement.
+  - type: conc
+    titre: Exemple
+    texte: <mark>It was getting dark and the wind was blowing. Suddenly, someone knocked at the door.</mark>
+- titre: I was knowing
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *I was knowing the answer.*
+  indice: Verbe d'état.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: know ne se met pas en -ing.
+  - type: conc
+    titre: Correction
+    texte: <mark>I knew the answer.</mark>

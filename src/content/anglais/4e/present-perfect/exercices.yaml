@@ -1,0 +1,40 @@
+exercices:
+- titre: For ou since
+  difficulte: 1
+  type: application
+  enonce: |
+    Compléter : *I've had this phone … 2023. She's been ill … three days.*
+  indice: Point de départ ou durée ?
+  etapes:
+  - type: calcul
+    titre: Le choix
+    texte: 2023 = point de départ → since. three days = durée → for.
+  - type: conc
+    titre: Réponse
+    texte: <mark>since 2023 ; for three days.</mark>
+- titre: Traduire depuis
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : *Je connais Sam depuis l'école primaire.*
+  indice: L'action dure encore.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Durée qui continue → present perfect + since.
+  - type: conc
+    titre: Réponse
+    texte: <mark>I've known Sam since primary school.</mark>
+- titre: Une date précise
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *I have seen this film last week.*
+  indice: last week est daté.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Date précise incompatible avec le present perfect.
+  - type: conc
+    titre: Correction
+    texte: <mark>I saw this film last week.</mark>

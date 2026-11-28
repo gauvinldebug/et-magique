@@ -1,0 +1,46 @@
+questions:
+- question: '*I … him since 2019.*'
+  choix:
+  - have known
+  - knew
+  - know
+  - am knowing
+  bonne: 0
+  explication: Durée jusqu'à maintenant.
+  revoir: cours
+- question: '*She … to Japan in 2018.*'
+  choix:
+  - went
+  - has gone
+  - has been
+  - goes
+  bonne: 0
+  explication: Date précise.
+  revoir: cours
+- question: '*I''ve been waiting for ages* exprime…'
+  choix:
+  - une activité qui dure jusqu'à maintenant
+  - une action terminée
+  - une habitude passée
+  - un projet
+  bonne: 0
+  explication: Be + -ing.
+  revoir: cours
+- question: '*This is the first time I … sushi.*'
+  choix:
+  - have eaten
+  - ate
+  - eat
+  - was eating
+  bonne: 0
+  explication: After the first time.
+  revoir: cours
+- question: '*How long did you live in Spain?* sous-entend…'
+  choix:
+  - que tu n'y vis plus
+  - que tu y vis encore
+  - que tu vas y aller
+  - rien
+  bonne: 0
+  explication: 'Prétérit : c''est fini.'
+  revoir: cours

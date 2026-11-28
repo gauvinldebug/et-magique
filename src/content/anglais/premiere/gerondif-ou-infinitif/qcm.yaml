@@ -1,0 +1,46 @@
+questions:
+- question: '*She avoided …*'
+  choix:
+  - answering
+  - to answer
+  - answer
+  - answered
+  bonne: 0
+  explication: avoid + -ing.
+  revoir: cours
+- question: '*They refused …*'
+  choix:
+  - to pay
+  - paying
+  - pay
+  - paid
+  bonne: 0
+  explication: refuse + to.
+  revoir: cours
+- question: '*He stopped smoking* signifie…'
+  choix:
+  - il a arrêté de fumer
+  - il s'est arrêté pour fumer
+  - il fume encore
+  - il va fumer
+  bonne: 0
+  explication: stop + -ing.
+  revoir: cours
+- question: 'Après une préposition :'
+  choix:
+  - -ing
+  - to + base
+  - base
+  - participe passé
+  bonne: 0
+  explication: without saying.
+  revoir: cours
+- question: '*I''m used to getting up early* ='
+  choix:
+  - j'ai l'habitude de me lever tôt
+  - je me levais tôt avant
+  - je dois me lever tôt
+  - je me suis levé tôt
+  bonne: 0
+  explication: be used to + -ing.
+  revoir: cours

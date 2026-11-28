@@ -1,0 +1,40 @@
+exercices:
+- titre: Conjuguer
+  difficulte: 1
+  type: application
+  enonce: |
+    Mettre au présent simple : *She (watch) TV every evening. They (not / like) maths.*
+  indice: '3e personne : -es après ch.'
+  etapes:
+  - type: calcul
+    titre: Les formes
+    texte: '*watch* + es → *watches*. Négation au pluriel : *don''t like*.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>She watches TV every evening. They don't like maths.</mark>
+- titre: Poser la question
+  difficulte: 2
+  type: methode
+  enonce: |
+    Transformer en question : *Tom lives in London.*
+  indice: Does + sujet + verbe de base.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: On ajoute *Does*, on enlève le -s du verbe.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Does Tom live in London?</mark>
+- titre: Le double -s
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Does your sister speaks English?*
+  indice: Où est déjà le -s ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Le -s est sur *does*, il ne doit pas être répété.
+  - type: conc
+    titre: Correction
+    texte: <mark>Does your sister speak English?</mark>

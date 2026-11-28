@@ -1,0 +1,46 @@
+questions:
+- question: 'Phrase correcte :'
+  choix:
+  - She can swim.
+  - She cans swim.
+  - She can to swim.
+  - She can swims.
+  bonne: 0
+  explication: Modal + base.
+  revoir: cours
+- question: '*You mustn''t* exprime…'
+  choix:
+  - une interdiction
+  - une absence d'obligation
+  - une capacité
+  - une permission
+  bonne: 0
+  explication: Sens interdit.
+  revoir: cours
+- question: '« Tu n''es pas obligé » :'
+  choix:
+  - You don't have to
+  - You mustn't
+  - You can't
+  - You must
+  bonne: 0
+  explication: Absence d'obligation.
+  revoir: cours
+- question: 'Passé de *can* :'
+  choix:
+  - could
+  - canned
+  - can't
+  - must
+  bonne: 0
+  explication: I could swim.
+  revoir: cours
+- question: '*Can I open the window?* exprime…'
+  choix:
+  - une demande de permission
+  - une obligation
+  - une interdiction
+  - un ordre
+  bonne: 0
+  explication: Permission.
+  revoir: cours

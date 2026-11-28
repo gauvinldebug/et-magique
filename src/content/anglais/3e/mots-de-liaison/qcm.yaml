@@ -1,0 +1,46 @@
+questions:
+- question: 'Opposition :'
+  choix:
+  - however
+  - therefore
+  - moreover
+  - because
+  bonne: 0
+  explication: Virage.
+  revoir: cours
+- question: 'Conséquence :'
+  choix:
+  - so
+  - although
+  - whereas
+  - besides
+  bonne: 0
+  explication: Résultat.
+  revoir: cours
+- question: '*Despite* est suivi…'
+  choix:
+  - d'un nom ou d'un -ing
+  - d'une proposition
+  - d'un infinitif
+  - d'un adjectif seul
+  bonne: 0
+  explication: Despite the rain.
+  revoir: cours
+- question: '*eventually* signifie…'
+  choix:
+  - finalement
+  - éventuellement
+  - actuellement
+  - rarement
+  bonne: 0
+  explication: Faux ami.
+  revoir: cours
+- question: '*because of* est suivi…'
+  choix:
+  - d'un nom
+  - d'une proposition
+  - d'un verbe conjugué
+  - de to
+  bonne: 0
+  explication: Because of the rain.
+  revoir: cours

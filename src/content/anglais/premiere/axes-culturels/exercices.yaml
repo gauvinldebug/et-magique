@@ -1,0 +1,40 @@
+exercices:
+- titre: Rattacher
+  difficulte: 1
+  type: application
+  enonce: |
+    Un article sur une fresque de Banksy critiquant la guerre. Quel axe ?
+  indice: L'art face au pouvoir.
+  etapes:
+  - type: calcul
+    titre: Le rattachement
+    texte: Œuvre d'art qui critique une décision politique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Art et pouvoir.</mark>
+- titre: Formuler une problématique
+  difficulte: 2
+  type: methode
+  enonce: |
+    Document : un témoignage sur le cyberharcèlement. Formuler une question en anglais.
+  indice: Citoyenneté et mondes virtuels.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Une question ouverte qui appelle des arguments.
+  - type: conc
+    titre: Exemple
+    texte: <mark>Should social media companies be held responsible for online harassment?</mark>
+- titre: Une liste de mots
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève présente l'axe « Diversité et inclusion » en récitant 20 mots de vocabulaire. Qu'est-ce qui manque ?
+  indice: Problématique et exemple.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Pas de question ni d'exemple.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il faut une problématique et un exemple précis (Rosa Parks, 1955, le boycott des bus de Montgomery).</mark>

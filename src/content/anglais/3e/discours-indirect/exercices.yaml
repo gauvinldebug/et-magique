@@ -1,0 +1,40 @@
+exercices:
+- titre: Rapporter
+  difficulte: 1
+  type: application
+  enonce: |
+    Rapporter : *Emma: "I am hungry."*
+  indice: said + prétérit.
+  etapes:
+  - type: calcul
+    titre: La transformation
+    texte: I devient she, am devient was.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Emma said (that) she was hungry.</mark>
+- titre: Une question
+  difficulte: 2
+  type: methode
+  enonce: |
+    Rapporter : *Tom: "Where do you live?"*
+  indice: Ordre affirmatif.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: asked + where + sujet + verbe au prétérit.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Tom asked me where I lived.</mark>
+- titre: Said me
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *She said me to wait.*
+  indice: Un ordre avec une personne.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: say n'a pas de complément de personne.
+  - type: conc
+    titre: Correction
+    texte: <mark>She told me to wait.</mark>
