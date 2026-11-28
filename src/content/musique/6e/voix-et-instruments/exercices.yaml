@@ -1,0 +1,25 @@
+exercices:
+- titre: Classer
+  difficulte: 1
+  type: application
+  enonce: 'Classe : trombone, harpe, hautbois, xylophone.'
+  indice: Qu'est-ce qui vibre ?
+  etapes:
+  - type: calcul
+    titre: Réponses
+    texte: 'Trombone : cuivre. Harpe : corde pincée. Hautbois : bois (anche). Xylophone : percussion.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre familles différentes.</mark>
+- titre: Le piège du saxophone
+  difficulte: 2
+  type: methode
+  enonce: Le saxophone est en métal. Pourquoi est-il classé dans les bois ?
+  indice: Regarde l'embouchure.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: Le son naît d'une anche, comme pour la clarinette, et non des lèvres.
+  - type: conc
+    titre: Réponse
+    texte: <mark>On classe par mode de production du son.</mark>

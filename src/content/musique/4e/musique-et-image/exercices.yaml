@@ -1,0 +1,25 @@
+exercices:
+- titre: Où est la musique ?
+  difficulte: 1
+  type: application
+  enonce: Dans un film, un personnage joue de la guitare près d'un feu. La musique est-elle intra ou extradiégétique ?
+  indice: Les personnages l'entendent-ils ?
+  etapes:
+  - type: calcul
+    titre: Raisonnement
+    texte: La guitare est dans la scène, les autres personnages l'entendent.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Intradiégétique.</mark>
+- titre: Le leitmotiv
+  difficulte: 2
+  type: methode
+  enonce: Chaque fois que le méchant apparaît, on entend le même motif aux cuivres graves. Comment s'appelle ce procédé et à quoi sert-il ?
+  indice: Il revient.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'C''est un leitmotiv : il associe un thème au personnage.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il permet d'annoncer le personnage, même hors champ.</mark>

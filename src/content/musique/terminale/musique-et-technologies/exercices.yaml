@@ -1,0 +1,25 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe chaque invention à un genre : guitare électrique, échantillonneur, bande magnétique et sons d''objets.'
+  indice: Trois genres du XXe siècle.
+  etapes:
+  - type: calcul
+    titre: Réponses
+    texte: 'Guitare électrique : rock. Échantillonneur : hip-hop. Bande et sons d''objets : musique concrète.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque technologie ouvre un genre.</mark>
+- titre: Le streaming
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi beaucoup de chansons récentes ont-elles une introduction très courte ?
+  indice: Pense au geste de l'auditeur.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: Sur les plateformes, l'auditeur passe au titre suivant en quelques secondes.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Il faut accrocher tout de suite : le mode de diffusion modifie la forme.</mark>'
