@@ -51,6 +51,21 @@ Une **cote** indique une dimension réelle, en millimètres, avec une flèche en
 
 Un logiciel de **CAO** (conception assistée par ordinateur) permet de créer un modèle 3D : on dessine une forme en 2D, puis on l'extrude, on perce, on arrondit. Le modèle sert à vérifier l'assemblage, simuler, puis fabriquer, par exemple avec une imprimante 3D.
 
+## Exemple guidé : les vues d'un dé
+
+Un dé à jouer est un cube de 16 mm de côté.
+
+1. **Vue de face** : un carré de 16 mm, avec les points de la face avant.
+2. **Vue de dessus** : un carré, placée **au-dessus** ou **en dessous** de la vue de face, selon la convention, et alignée avec elle.
+3. **Vue de gauche** : un carré, placée à côté de la vue de face, alignée horizontalement.
+4. **Cotation** : on indique « 16 » une seule fois sur une arête, avec des flèches. La cote donne la **vraie** dimension, même si le dessin est à l'échelle 2 (deux fois plus grand).
+
+Pour un objet plus complexe, une arête cachée se trace en **pointillés**.
+
+## Retour au problème
+
+L'inventeur fait d'abord un **croquis** à main levée pour son idée, puis un **dessin technique** avec plusieurs vues alignées et des cotes, ou une **maquette numérique 3D**. <mark>Le fabricant n'a plus besoin de deviner</mark> : toutes les formes et dimensions sont écrites, dans un langage commun.
+
 ## Les pièges
 
 - Les cotes donnent les vraies dimensions, quelle que soit l'échelle.

@@ -55,6 +55,26 @@ Dans un restaurant, le serveur **prend la commande**, la transmet à la cuisine,
 | convertir | moteur électrique |
 | transmettre | bras articulé |
 
+## Exemple guidé : classer les composants
+
+Range chaque composant du portail dans la bonne fonction.
+
+| Composant | Chaîne | Fonction |
+|---|---|---|
+| Récepteur de télécommande | information | acquérir |
+| Carte électronique | information | traiter |
+| Voyant clignotant | information | communiquer |
+| Secteur 230 V | énergie | alimenter |
+| Relais | énergie | distribuer |
+| Moteur | énergie | convertir |
+| Bras articulé | énergie | transmettre |
+
+Le capteur de fin de course appartient à la chaîne d'information : il **acquiert** la position du portail.
+
+## Retour au problème
+
+<mark>C'est la chaîne d'information qui décide de l'arrêt</mark> : le capteur de fin de course signale que le portail est ouvert, et la carte électronique coupe le moteur. La force vient de la chaîne d'énergie : le courant du secteur, converti en mouvement par le moteur, transmis par le bras.
+
 ## Les pièges
 
 - Le capteur fait partie de l'information, le moteur de l'énergie.

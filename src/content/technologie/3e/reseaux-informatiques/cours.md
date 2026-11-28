@@ -52,6 +52,22 @@ Un **serveur** est une machine qui fournit un service (fichiers, pages web, impr
 - Câble en cuivre (Ethernet), fibre optique (lumière), ondes radio (Wi-Fi, 4G, 5G).
 - Le **débit** est la quantité de données transmises par seconde, en bits par seconde (Mbit/s, Gbit/s). Attention : 1 octet = 8 bits.
 
+## Étude de cas : ouvrir une page web
+
+Tu tapes une adresse de site dans le navigateur de ton ordinateur, chez toi.
+
+1. L'ordinateur envoie la demande à la **box**, par câble ou Wi-Fi : c'est le **réseau local**.
+2. La box, qui joue le rôle de **routeur**, transmet la demande sur Internet.
+3. Un **serveur DNS** traduit le nom du site en **adresse IP** (une suite de nombres, comme une adresse postale).
+4. La demande traverse plusieurs routeurs jusqu'au **serveur** du site.
+5. Le serveur renvoie la page, découpée en petits **paquets** qui peuvent emprunter des chemins différents, puis sont réassemblés par ton ordinateur.
+
+Tout cela prend souvent moins d'une seconde.
+
+## Retour au problème
+
+Au collège, les ordinateurs et le serveur forment un **réseau local** : chacun a une adresse, et le **commutateur** (switch) relie les machines entre elles. <mark>Le serveur stocke les fichiers et les envoie à l'ordinateur qui les demande</mark>, quelle que soit la salle. Chez toi, la box partage la connexion Internet entre tous les appareils.
+
 ## Les pièges
 
 - Commutateur : dans un réseau ; routeur : entre réseaux.

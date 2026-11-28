@@ -58,6 +58,21 @@ Une partie de l'énergie est toujours perdue, souvent sous forme de chaleur. Une
 
 Éteindre les appareils en veille, préférer des LED, isoler les logements, choisir des appareils bien classés sur l'étiquette énergie.
 
+## Exemple guidé : la chaîne de conversion d'une lampe de poche
+
+1. **Source** : la pile stocke de l'énergie **chimique**.
+2. **Conversion** : la pile la convertit en énergie **électrique**.
+3. **Transport** : les fils conduisent l'énergie électrique jusqu'à la lampe.
+4. **Conversion** : la LED la convertit en énergie **lumineuse**, et un peu en **chaleur**.
+
+Avec une vieille ampoule à filament, environ 95 % de l'énergie partait en chaleur ; une LED en perd beaucoup moins. C'est ce qu'on appelle un meilleur **rendement**.
+
+Le vélo électrique : énergie chimique de la batterie, électrique, puis mécanique (mouvement) dans le moteur. Le grille-pain : électrique, puis thermique dans les résistances.
+
+## Retour au problème
+
+<mark>L'énergie vient d'une source</mark> (pile, batterie, prise de courant reliée à une centrale) et change de forme dans l'objet. Elle ne disparaît jamais : une partie devient l'énergie utile (lumière, mouvement, chaleur du grille-pain), le reste se perd, surtout en chaleur.
+
 ## Les pièges
 
 - L'énergie ne se crée pas, elle se convertit.

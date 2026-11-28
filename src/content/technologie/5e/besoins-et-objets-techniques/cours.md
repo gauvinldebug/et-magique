@@ -54,6 +54,22 @@ Exemple pour une gourde : contenance (critère) d'au moins 50 cl (niveau) ; mass
 
 Un objet évolue au fil du temps grâce aux progrès techniques (nouveaux matériaux, électronique), aux nouveaux besoins, aux modes, et aux contraintes d'environnement. On peut tracer sa **frise chronologique** : le téléphone fixe, puis le portable, puis le smartphone.
 
+## Étude de cas : la trottinette
+
+<div class="etape o">
+
+- **Besoin** : se déplacer en ville, sur de courtes distances, plus vite qu'à pied.
+- **Fonction d'usage** : déplacer une personne.
+- **Fonctions techniques** : supporter le poids (plateau), rouler (roues), diriger (guidon), freiner (frein arrière), se plier pour être rangée (charnière).
+- **Solutions techniques** : plateau en aluminium (léger et solide), roues en polyuréthane (silencieuses et résistantes), frein à pied ou à levier.
+- **Contraintes du cahier des charges** : supporter 100 kg, peser moins de 4 kg, coûter moins de 100 €, être sûre (normes).
+
+</div>
+
+## Retour au problème
+
+<mark>Un objet existe parce qu'il répond à un besoin</mark>. Sa forme, sa matière et son prix découlent du **cahier des charges** : les fonctions qu'il doit remplir, et les contraintes à respecter (budget, sécurité, poids, environnement). Quand les techniques ou les modes changent, l'objet évolue, mais le besoin reste.
+
 ## Les pièges
 
 - La fonction d'usage dit à quoi sert l'objet, pas comment il fonctionne.

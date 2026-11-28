@@ -55,6 +55,17 @@ Extraire, transformer, transporter un matériau consomme de l'énergie et des re
 
 </div>
 
+## Exemple guidé : choisir le matériau d'une casserole
+
+1. **Fonctions** : contenir les aliments, transmettre la chaleur, résister au feu, se nettoyer facilement.
+2. **Propriétés recherchées** pour le corps : bon **conducteur thermique**, résistant à la chaleur, non toxique. Un **métal** convient : acier inoxydable, aluminium, cuivre.
+3. **Propriétés recherchées** pour la poignée : **isolant thermique**, pour ne pas se brûler. Un **plastique** thermodurcissable (qui ne fond pas) ou du bois.
+4. **Contraintes** : prix, poids, recyclage.
+
+## Retour au problème
+
+<mark>Chaque partie d'un objet a son matériau</mark>, choisi pour ses propriétés. Le métal conduit la chaleur, le plastique l'isole. Le carbone d'un vélo de course est très léger et rigide mais cher et fragile aux chocs ; l'acier d'un vélo de ville est lourd mais solide, réparable et bon marché.
+
 ## Les pièges
 
 - Un composite est un mélange de matériaux, pas une famille à part de plastique.

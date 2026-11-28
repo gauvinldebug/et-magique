@@ -61,6 +61,22 @@ répéter indéfiniment
 
 On teste le programme dans plusieurs situations. Une erreur dans un programme s'appelle un **bug** ; la corriger, c'est **déboguer**.
 
+## Étude de cas : le robot aspirateur
+
+Algorithme simplifié du robot :
+
+1. **Répéter** tant que la batterie est supérieure à 15 % :
+2. avancer tout droit ;
+3. **si** le capteur de choc détecte un obstacle **alors** reculer un peu, tourner d'un angle au hasard ;
+4. **si** le capteur de vide détecte une marche **alors** reculer et tourner.
+5. Quand la batterie passe sous 15 % : chercher le signal infrarouge de la base et y retourner.
+
+Pour le tester, on joue les étapes à la main sur un plan de la pièce, puis on l'essaie en vrai. S'il tombe dans l'escalier, on vérifie la condition sur le capteur de vide.
+
+## Retour au problème
+
+<mark>Le robot suit un algorithme</mark> : une suite d'instructions avec des **boucles** (répéter), des **conditions** (si… alors) et des **capteurs** qui lui donnent des informations. Personne ne le dirige en direct : quelqu'un a tout prévu dans le programme.
+
 ## Les pièges
 
 - Une condition placée hors de la boucle n'est testée qu'une fois.

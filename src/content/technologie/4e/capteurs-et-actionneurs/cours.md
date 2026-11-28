@@ -57,6 +57,24 @@ Un **actionneur** transforme un ordre électrique en action physique.
 
 On choisit un capteur selon la grandeur à mesurer, l'étendue de mesure (de combien à combien), la précision, le prix et l'environnement (pluie, poussière).
 
+## Étude de cas : la porte automatique
+
+<div class="etape o">
+
+- **Capteur** : un détecteur de présence à infrarouge, au-dessus de la porte, repère un mouvement devant lui. Il envoie un signal électrique : présence ou absence.
+- **Traitement** : le programme reçoit « présence ». Il décide d'ouvrir et lance un minuteur de quelques secondes.
+- **Actionneur** : un **moteur électrique** fait coulisser les portes.
+- **Capteurs de fin de course** : quand les portes sont grandes ouvertes, un petit contact le signale, et le programme arrête le moteur.
+- **Sécurité** : une barrière infrarouge entre les portes empêche qu'elles se referment sur quelqu'un.
+
+</div>
+
+Pour le thermostat, le capteur est une **sonde de température**. Le programme compare la mesure à un **seuil** (19 °C) : en dessous, il commande la chaudière.
+
+## Retour au problème
+
+<mark>L'objet sent grâce à des capteurs</mark>, qui transforment une grandeur physique (mouvement, température, lumière) en signal électrique. Il agit grâce à des **actionneurs** (moteur, résistance chauffante, lampe, haut-parleur) qui transforment l'énergie électrique en action.
+
 ## Les pièges
 
 - Logique : deux états ; analogique : une infinité de valeurs.
