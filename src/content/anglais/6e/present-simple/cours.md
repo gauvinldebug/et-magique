@@ -14,40 +14,63 @@ pdf:
 suivant: present-be-ing
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Comment dire en anglais ce que tu fais tous les jours, ce que tu aimes ou ce qui est toujours vrai ? On utilise le présent simple.
+Le présent simple sert à parler de ce qui est **vrai en général** ou de ce que tu fais **d'habitude** : tes goûts, ta routine, des vérités. C'est le temps le plus utilisé pour se présenter. Ce chapitre explique sa forme, le fameux **-s** de la 3e personne, et comment poser une question et dire non avec l'auxiliaire *do*.
 
-## L'idée : l'emploi du temps
+## L'idée : la photo de tes habitudes
 
-Le présent simple, c'est ce qui est écrit dans ton emploi du temps : ce qui revient, ce qui est habituel. *I go to school on Monday.* Ce n'est pas ce que tu fais en ce moment précis.
+Le présent simple, c'est comme une **photo de tes habitudes** : ce que tu fais tous les jours, toutes les semaines, ce que tu aimes. Ce n'est pas ce que tu fais en ce moment précis (ça, c'est le présent en *be + -ing*).
 
-## La forme
+## La forme affirmative
+
+On prend la **base verbale** (le verbe sans *to*). On ajoute seulement un **-s** à la 3e personne du singulier (*he, she, it*).
+
+| Sujet | Verbe | Exemple |
+|---|---|---|
+| I / you / we / they | play | *I play football.* |
+| he / she / it | play**s** | *She plays the piano.* |
 
 <div class="encadre">
 
-- Verbe de base : *I play, you play, we play, they play*.
-- **3e personne du singulier (he, she, it) : + s** → *she plays, he watches, it goes*.
-- Verbes en -o, -ch, -sh, -s, -x : **+ es** (*goes, watches, washes*).
-- Consonne + y : **-ies** (*study → studies*).
+**Les règles du -s** :
+- en général, on ajoute **-s** : *eats, reads, likes* ;
+- après **-s, -sh, -ch, -x, -o**, on ajoute **-es** : *watches, washes, goes, does* ;
+- après une **consonne + y**, le *y* devient **-ies** : *study → studies, fly → flies* (mais *play → plays*, car le *a* est une voyelle) ;
+- *have* devient **has**.
 
 </div>
 
-## Négation et question
+## Dire non et poser une question : l'auxiliaire do
+
+En anglais, pour la négation et la question au présent simple, on a besoin d'un « assistant » : l'auxiliaire **do** (ou **does** à la 3e personne). Le verbe revient alors à la base, **sans -s**, car c'est *does* qui porte le *-s*.
 
 <div class="etape o">
 
-- Négation : **don't / doesn't** + verbe de base. *I don't like fish. He doesn't like fish.*
-- Question : **Do / Does** + sujet + verbe de base. *Do you like music? Does she live here?*
+- **Négation** : *I don't (do not) like fish. He doesn't (does not) like fish.*
+- **Question** : *Do you like fish? Does he like fish?*
+- **Réponse courte** : *Yes, I do. / No, he doesn't.*
+- **Question avec un mot interrogatif** : *Where do you live? What time does she get up?*
 
 </div>
 
-## Les adverbes de fréquence
+## Quand l'utiliser
 
-*always, usually, often, sometimes, never* se placent **avant le verbe** mais **après be** : *I often play tennis. She is always late.*
+- Les **habitudes** : *I get up at seven every day.*
+- Les **goûts** : *I love music. She hates spiders.*
+- Les **vérités générales** : *Water boils at 100 °C. The sun rises in the east.*
+- Les **horaires** : *The bus leaves at 8.*
+
+On le reconnaît souvent grâce aux **adverbes de fréquence** : *always* (toujours), *usually* (d'habitude), *often* (souvent), *sometimes* (parfois), *never* (jamais). Ils se placent **avant** le verbe : *I often play tennis.* Mais **après** *be* : *I'm always late.*
+
+## Exemple guidé
+
+*My sister Emma is fourteen. She gets up at 6:30 every morning. She doesn't like breakfast, so she only drinks orange juice. She goes to school by bike. Does she like school? Yes, she does!*
+
+Repère tous les verbes en **-s** (*gets, drinks, goes*), puis le *doesn't like* (pas de *-s* sur *like*) et le *does she like* (pas de *-s* non plus).
 
 ## Les pièges
 
-- Oublier le -s : *he play* est faux.
-- Garder le -s avec does : *does she plays* est faux.
-- *Have* devient *has* à la 3e personne.
+- *He play* est faux : à la 3e personne, il faut le **-s** : *He plays.*
+- *He doesn't plays* est faux : avec *doesn't*, **pas de -s** sur le verbe.
+- On ne met pas *do* avec *be* : *Are you happy?*, jamais *Do you be happy?*

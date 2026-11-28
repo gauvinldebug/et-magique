@@ -14,48 +14,70 @@ pdf:
 suivant: present-simple
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-En français, on dit « j'ai douze ans » et « j'ai faim ». En anglais, ces deux phrases ne prennent pas le verbe avoir. Pour ne pas se tromper, il faut savoir ce que fait chacun des deux verbes.
+*Be* (être) et *have* (avoir) sont les deux verbes les plus utilisés en anglais. Ils servent à te présenter, à décrire les gens et les choses, et ils sont aussi la base de beaucoup d'autres temps. Ce chapitre explique comment les conjuguer au présent, comment poser une question et dire non, et les cas où l'anglais n'utilise pas le même verbe que le français.
 
-## L'idée : deux boîtes à outils
+## L'idée : les deux briques de base
 
-**Be** sert à décrire : qui tu es, comment tu te sens, où tu es, quel âge tu as. **Have got** sert à posséder : un frère, un chat, les yeux bleus.
+Imagine une construction en briques. *Be* et *have* sont les **deux premières briques** : tout le reste vient s'empiler dessus. Si elles sont mal posées, tout penche. Il faut donc les connaître par cœur.
 
 ## Be au présent
 
+| Forme pleine | Forme contractée | Traduction |
+|---|---|---|
+| I am | I'm | je suis |
+| you are | you're | tu es / vous êtes |
+| he / she / it is | he's / she's / it's | il / elle est |
+| we are | we're | nous sommes |
+| they are | they're | ils / elles sont |
+
+À l'oral et dans les messages, on utilise presque toujours la **forme contractée** : *I'm Léa. I'm eleven.*
+
 <div class="encadre">
 
-| Forme pleine | Contractée | Négation |
-|---|---|---|
-| I am | I'm | I'm not |
-| you are | you're | you aren't |
-| he / she / it is | he's, she's, it's | he isn't |
-| we / you / they are | we're, they're | they aren't |
+**Dire non** : on ajoute *not* après *be*. *I'm not tired. She isn't (is not) here. They aren't (are not) ready.*
+**Poser une question** : on inverse *be* et le sujet. *You are French.* devient *Are you French?*
+**Répondre court** : *Yes, I am. / No, I'm not.* On ne contracte pas dans une réponse courte affirmative : on dit *Yes, I am*, jamais *Yes, I'm*.
 
 </div>
 
-Question : on inverse le sujet et le verbe. *Are you French? Yes, I am.*
+## Be là où le français dit « avoir »
 
-## Have got au présent
+C'est le piège le plus fréquent. Pour l'âge, la faim, la soif, le froid, le chaud et la peur, l'anglais utilise **be** :
 
 <div class="etape o">
 
-- *I have got* → *I've got*, *he has got* → *he's got*.
-- Négation : *I haven't got a dog*, *she hasn't got a bike*.
-- Question : *Have you got a sister? Yes, I have.*
+- **L'âge** : *I'm twelve (years old).* = J'ai douze ans.
+- **La faim** : *I'm hungry.* = J'ai faim.
+- **La soif** : *I'm thirsty.* = J'ai soif.
+- **Le froid, le chaud** : *I'm cold. I'm hot.* = J'ai froid, j'ai chaud.
+- **La peur** : *I'm scared.* = J'ai peur.
+- **Avoir raison, tort** : *You're right. You're wrong.*
 
 </div>
 
-## Be là où le français dit avoir
+## Have got et have
 
-- l'âge : *I'm twelve*.
-- la faim, la soif : *I'm hungry, I'm thirsty*.
-- le froid, le chaud : *I'm cold, I'm hot*.
-- la peur : *I'm scared*.
+Pour la **possession** (ce que tu as), on dit souvent *have got* en anglais britannique.
+
+| Affirmation | Négation | Question |
+|---|---|---|
+| I've got a dog. | I haven't got a dog. | Have you got a dog? |
+| She's got blue eyes. | She hasn't got a phone. | Has she got a sister? |
+
+Attention : à la 3e personne du singulier (*he, she, it*), *have* devient **has**. Et *she's got* = *she has got* (pas *she is*).
+
+On peut aussi utiliser **have** seul, comme un verbe ordinaire, surtout en anglais américain : *I have a dog. Do you have a dog? I don't have a dog.*
+
+## Exemple guidé
+
+Pour te présenter : *Hi! I'm Tom. I'm eleven and I'm from Lyon. I've got a brother and a cat. My cat's name is Pixel. It's black and white.*
+
+On a utilisé *be* pour le nom, l'âge, l'origine et la description, et *have got* pour la famille et l'animal.
 
 ## Les pièges
 
-- *He's* peut être *he is* ou *he has* : c'est la suite qui décide (*he's tall* / *he's got a cat*).
-- À la 3e personne : *she **has** got*, jamais *she have got*.
-- Dans la réponse courte, on ne contracte pas : *Yes, I am*, pas *Yes, I'm*.
+- *J'ai 11 ans* se dit **I'm eleven**, pas *I have eleven*.
+- *He has got* se contracte en **he's got**, comme *he is* : c'est le mot *got* qui permet de les distinguer.
+- Une réponse courte affirmative ne se contracte pas : *Yes, she is.*

@@ -14,41 +14,66 @@ pdf:
 suivant: there-is-there-are
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-« Le vélo de ma sœur », « les jouets des enfants » : en anglais, on ne traduit pas mot à mot avec *of*. On utilise le génitif.
+En anglais, on met la plupart des noms au pluriel en ajoutant un -s, mais il existe des pluriels irréguliers à connaître. Et pour dire à qui appartient quelque chose (« le chat de Tom »), l'anglais utilise une construction très pratique : le génitif, avec 's. Ce chapitre explique les deux.
 
-## L'idée : l'étiquette
+## L'idée : l'étiquette du propriétaire
 
-Le génitif, c'est coller une étiquette au nom du propriétaire : *Tom's* bike, *my sister's* room. Le propriétaire vient d'abord, comme un nom écrit sur l'objet.
+Le génitif, c'est comme coller une **étiquette** avec le nom du propriétaire **avant** l'objet. En français, on dit « le vélo de Sam ». En anglais, on met Sam d'abord, avec une étiquette **'s** : *Sam's bike*.
 
-## Le pluriel
+## Le pluriel des noms
 
 <div class="encadre">
 
-- Règle générale : **+ s** (*cat → cats*).
-- -s, -sh, -ch, -x, -o : **+ es** (*box → boxes, tomato → tomatoes*).
-- consonne + y : **-ies** (*baby → babies*).
-- Irréguliers : *man → men, woman → women, child → children, foot → feet, tooth → teeth, mouse → mice*.
+**Règle générale** : on ajoute **-s**. *a cat → two cats, a book → three books.*
+**Après -s, -sh, -ch, -x, -o** : on ajoute **-es**. *bus → buses, box → boxes, watch → watches, tomato → tomatoes.*
+**Consonne + y** : *y* devient **-ies**. *baby → babies, city → cities* (mais *boy → boys*).
+**-f ou -fe** : souvent **-ves**. *knife → knives, leaf → leaves, wolf → wolves.*
 
 </div>
 
-## Le génitif
+## Les pluriels irréguliers
+
+Certains noms très courants ne suivent pas la règle. Il faut les apprendre par cœur :
+
+| Singulier | Pluriel | Sens |
+|---|---|---|
+| a man | men | homme |
+| a woman | women | femme |
+| a child | children | enfant |
+| a person | people | personne |
+| a tooth | teeth | dent |
+| a foot | feet | pied |
+| a mouse | mice | souris |
+| a sheep | sheep | mouton (invariable) |
+| a fish | fish | poisson (invariable) |
+
+Attention : *people* est un pluriel. On dit *People **are** nice*, pas *People is*.
+
+## Le génitif : 's
 
 <div class="etape o">
 
-- Singulier : **'s** → *my brother's room*.
-- Pluriel en -s : **apostrophe seule** → *my parents' car*.
-- Pluriel irrégulier : **'s** → *the children's toys*.
-- Pas d'article devant l'objet : *Tom's book*, pas *the Tom's book*.
+- **Avec un nom singulier** : on ajoute **'s**. *Tom's dog* (le chien de Tom), *my mother's car* (la voiture de ma mère).
+- **Avec un pluriel en -s** : on ajoute seulement l'**apostrophe**. *my parents' house* (la maison de mes parents), *the girls' bedroom* (la chambre des filles).
+- **Avec un pluriel irrégulier** : on ajoute **'s**. *the children's toys* (les jouets des enfants).
+- **Avec deux personnes** : seul le dernier prend 's. *Tom and Lucy's house* (leur maison commune).
 
 </div>
 
-## Les indénombrables
+L'ordre est toujours : **possesseur + 's + objet**. Le mot *the* devant l'objet disparaît : *the bike of Sam* devient *Sam's bike*.
 
-*information, advice, furniture, homework* ne prennent pas de -s : *some information*.
+Le génitif s'utilise surtout avec les **personnes** et les **animaux**. Pour les objets, on utilise plutôt *of* : *the door of the house*, *the end of the film*.
+
+## Exemple guidé
+
+Présenter ta famille : *This is my family. My father's name is Paul and my mother's name is Inès. My grandparents' house is in Brittany. My little brother's favourite animal is the wolf, and he's got three toy wolves. My sisters' bedroom is bigger than mine!*
+
+Observe la différence entre *my brother's* (un frère) et *my sisters'* (plusieurs sœurs).
 
 ## Les pièges
 
-- *people* est déjà un pluriel : *people are*.
-- *my parents' car* : une seule voiture, deux parents.
+- Ne pas confondre **'s** du génitif (*Tom's bag*) avec **'s** de *is* (*Tom's tired*, Tom est fatigué).
+- *Childs* et *mans* n'existent pas : **children**, **men**.
+- **its** (son, sa, pour une chose ou un animal) n'a pas d'apostrophe ; **it's** veut dire *it is*.

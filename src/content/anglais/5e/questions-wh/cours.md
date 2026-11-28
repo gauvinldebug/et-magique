@@ -13,49 +13,72 @@ pdf:
   exercices: /pdf/anglais/5e/questions-wh-exercices.pdf
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Pour demander où, quand, pourquoi ou combien, il faut un mot interrogatif et un ordre précis des mots.
+Pour poser une question précise (où ? quand ? pourquoi ?), l'anglais utilise des **mots interrogatifs**, presque tous commençant par *wh-*. Ces questions suivent toujours le même ordre des mots. Ce chapitre présente les mots interrogatifs, explique l'ordre de la question, et le cas particulier des questions sur le sujet.
 
-## L'idée : le formulaire
+## L'idée : le mot-clé devant, puis la question habituelle
 
-Chaque mot interrogatif correspond à une case d'un formulaire : nom (*what*), lieu (*where*), date (*when*), raison (*why*). La réponse remplit la case.
+Une question avec un mot interrogatif, c'est une **question normale** (avec *do, does, did*, *be* ou un modal) à laquelle on **ajoute un mot-clé devant**. *Do you live in Paris?* → **Where** *do you live?*
 
 ## Les mots interrogatifs
 
-<div class="encadre">
+| Mot | Sens | Exemple |
+|---|---|---|
+| **What** | que, quoi, quel | *What is your name?* |
+| **Where** | où | *Where do you live?* |
+| **When** | quand | *When is your birthday?* |
+| **Who** | qui | *Who is your teacher?* |
+| **Why** | pourquoi | *Why are you late?* (Réponse : *Because…*) |
+| **How** | comment | *How are you?* |
+| **Which** | lequel, quel (choix limité) | *Which colour do you prefer, red or blue?* |
+| **Whose** | à qui | *Whose bag is this?* |
 
-| Mot | Sens |
-|---|---|
-| what | quoi, quel |
-| where | où |
-| when | quand |
-| who | qui |
-| why | pourquoi |
-| how | comment |
-| which | lequel (choix limité) |
-| whose | à qui |
-| how much / how many | combien (indénombrable / dénombrable) |
-| how old / how often / how long | quel âge / à quelle fréquence / combien de temps |
-
-</div>
+**How** se combine avec d'autres mots :
+- *How old* : quel âge. *How old are you?*
+- *How many* + pluriel : combien. *How many brothers have you got?*
+- *How much* + indénombrable : combien. *How much is it?* (Combien ça coûte ?)
+- *How often* : à quelle fréquence. *How long* : combien de temps.
 
 ## L'ordre des mots
 
-<div class="etape o">
+<div class="encadre">
 
-**Mot interrogatif + auxiliaire + sujet + verbe** :
-- *Where do you live?*
-- *When did she arrive?*
-- *Why are you laughing?*
+**Mot interrogatif + auxiliaire + sujet + verbe + reste**
+*Where* + *do* + *you* + *live*?
+*What* + *did* + *she* + *say*?
+*When* + *can* + *we* + *meet*?
+
+Avec **be**, pas d'autre auxiliaire : *Where* + *is* + *my phone*?
 
 </div>
 
-## Question sur le sujet
+## Les questions sur le sujet
 
-*Who* ou *what* sujet : pas d'auxiliaire. *Who broke the window? What happened?*
+Quand le mot interrogatif est le **sujet** de la phrase (il remplace la personne ou la chose qui fait l'action), on **n'utilise pas** *do/does/did*.
+
+<div class="etape o">
+
+- *Tom broke the window.* On demande qui a fait l'action : **Who broke the window?** (pas *Who did break*).
+- On demande ce que Tom a cassé : c'est le complément : **What did Tom break?**
+- *What happened?* (Que s'est-il passé ?) : *what* est sujet, pas de *did*.
+
+</div>
+
+## Exemple guidé
+
+Une interview pour le journal du collège :
+*What's your name?* – I'm Aya.
+*How old are you?* – I'm twelve.
+*Where do you come from?* – I come from Morocco.
+*When did you arrive in France?* – Two years ago.
+*Which subject do you prefer?* – Science!
+*Who helps you with your homework?* – My big sister.
+
+La dernière question n'a pas de *does* : *who* est le sujet de *helps*.
 
 ## Les pièges
 
-- *How many* + pluriel (*how many brothers*), *how much* + indénombrable (*how much money*).
-- *Whose* (à qui) ≠ *who's* (who is).
+- *Where you live?* est faux : il manque l'auxiliaire : **Where do you live?**
+- *What does she wants?* est faux : après *does*, **base** : *What does she want?*
+- *How much* avec un indénombrable (*money, time*), *how many* avec un pluriel (*students, books*).
