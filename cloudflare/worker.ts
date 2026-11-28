@@ -20,11 +20,17 @@ const ROUTES: Record<string, ReturnType<typeof adapter>> = {
 };
 const ADMIN = adapter(admin);
 
-type Env = Record<string, unknown> & { ASSETS: { fetch(r: Request): Promise<Response> } };
+type Env = Record<string, unknown> & { ASSETS: { fetch(r: Request): Promise<Response> }; DOMAINE?: string };
 
 export default {
   async fetch(request: Request, env: Env, ctx: { waitUntil(p: Promise<unknown>): void }) {
-    const chemin = new URL(request.url).pathname.replace(/\/$/, '');
+    const url = new URL(request.url);
+    // Domaine principal (variable DOMAINE dans wrangler.jsonc, ex. astrolabeedu.fr) : toute autre adresse
+    // (www., *.workers.dev) renvoie en 301 vers lui, en gardant le chemin. Les appels /api/ ne sont pas redirigés.
+    if (env.DOMAINE && url.hostname !== env.DOMAINE && !url.pathname.startsWith('/api/')) {
+      return Response.redirect(`https://${env.DOMAINE}${url.pathname}${url.search}`, 301);
+    }
+    const chemin = url.pathname.replace(/\/$/, '');
     const c = { request, env, waitUntil: (p: Promise<unknown>) => ctx.waitUntil(p) };
     if (chemin.startsWith('/api/admin/')) return ADMIN(c);
     const route = ROUTES[chemin];
