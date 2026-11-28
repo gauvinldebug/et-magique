@@ -4,8 +4,8 @@
 // si une nouvelle est sortie depuis la construction du site, la carte se met à jour toute seule.
 import { NIVEAUX, MATIERES } from '../data/site';
 import { derniereVideo } from '../lib/contenu';
-interface Props { matiere: string; grand?: boolean }
-const { matiere, grand = false } = Astro.props;
+interface Props { matiere: string; grand?: boolean; compact?: boolean }
+const { matiere, grand = false, compact = false } = Astro.props;
 const v = await derniereVideo(matiere);
 const jour = (d?: string) => (d ? new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Paris' }) : '');
 const ch = v?.chapitre;
@@ -14,7 +14,7 @@ const yt = MATIERES.find((m) => m.slug === matiere)?.youtube;
 const lien = ch ? `/${matiere}/${ch.niveau}/${ch.slug}/` : '';
 ---
 {v && (
-  <article class:list={['dv', { 'dv-grand': grand }]} data-derniere={matiere} data-id={v.id}>
+  <article class:list={['dv', { 'dv-grand': grand, 'dv-compact': compact }]} data-derniere={matiere} data-id={v.id}>
     <a class="thumb" href={`https://www.youtube.com/watch?v=${v.id}`} target="_blank" rel="noopener" data-umami-event="derniere-video" data-dv-lien>
       <img src={`https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg`} alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" data-dv-img />
       <span class="play"><i></i></span>

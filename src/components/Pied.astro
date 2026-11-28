@@ -1,58 +1,22 @@
 ---
-// Pied de page en affiche : une frise de formes, puis trois colonnes (la marque, les matières, le site)
-// et la mention des droits sur une ligne à part.
-import Reseaux from './Reseaux.astro';
-import { MATIERES, matiere as getMatiere, marque, SITE } from '../data/site';
-import { AFFICHES } from '../data/affiches';
-interface Props { matiere?: string }
-const { matiere = 'maths' } = Astro.props;
-// Les liens de réseaux suivent la matière de la page ; une matière sans chaîne renvoie à celle des maths.
-const m = getMatiere(matiere)?.youtube ? matiere : 'maths';
-const yt = getMatiere(m)?.youtube;
+// Pied de page compact : le logo, une ligne de liens, les droits.
+import Logo from './Logo.astro';
+import { MATIERES, SITE } from '../data/site';
+const m = MATIERES.find((x) => x.youtube);
 const annee = new Date().getFullYear();
 ---
-<footer class="pied">
-  <svg class="pied-frise" viewBox="0 0 1200 80" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <circle cx="80" cy="80" r="64" fill="#F2E94E" />
-    <polygon points="210,80 260,8 310,80" fill="#FF7AA8" />
-    <rect x="360" y="24" width="56" height="56" fill="#2B2BD9" />
-    <path class="pied-arc" d="M470 80 Q 530 -10 590 80" fill="none" stroke-width="7" />
-    <circle cx="680" cy="80" r="40" fill="#FF8A3D" />
-    <rect x="770" y="40" width="40" height="40" fill="#127C59" />
-    <polygon points="860,80 900,22 940,80" fill="#F2E94E" />
-    <circle cx="1020" cy="80" r="52" fill="#7B3FB8" />
-    <rect x="1110" y="16" width="64" height="64" fill="#FF7AA8" />
-  </svg>
-  <div class="wrap pied-grille">
-    <div class="pied-marque">
-      <a class="pied-logo" href="/" aria-label={`${SITE.nom}, accueil`}>{SITE.nom}</a>
-      <p>Les cours de la 6e à la terminale, enfin clairs. Gratuit, sans compte, sans publicité.</p>
-      <Reseaux libelles matiere={m} />
-    </div>
-    <nav class="pied-col" aria-label="Matières">
-      <h2>Matières</h2>
-      <ul>
-        {MATIERES.filter((m) => m.active).map((m) => {
-          const a = AFFICHES[m.slug];
-          const mini = <span class="gbar-mini" style={`--fond:${a?.fond ?? 'var(--ink)'}`} aria-hidden="true"><Fragment set:html={a?.forme ?? ''} /></span>;
-          return <li><a href={`/${m.slug}/`}>{mini}{m.nom}</a></li>;
-        })}
-        <li><a class="pied-toutes" href="/#matieres">Toutes les matières<small>{MATIERES.filter((m) => !m.active).length} bientôt</small></a></li>
-      </ul>
-    </nav>
-    <nav class="pied-col" aria-label="Le site">
-      <h2>Le site</h2>
-      <ul>
-        {yt && <li><a href={yt} target="_blank" rel="noopener">La chaîne YouTube</a></li>}
-        <li><a href="/maths/planning-bac/">Planning du bac</a></li>
-        <li><a href="/a-propos/">À propos</a></li>
-        <li><a href="/demandes/">Nous écrire</a></li>
-        <li><a href="/confidentialite/">Confidentialité</a></li>
-        <li><a href="/mentions-legales/">Mentions légales</a></li>
-      </ul>
+<footer class="b-pied">
+  <div class="wrap b-pied-ligne">
+    <Logo matiere="" href="/" />
+    <nav aria-label="Le site">
+      {m?.youtube && <a href={m.youtube} target="_blank" rel="noopener">YouTube</a>}
+      {m?.instagram && <a href={m.instagram} target="_blank" rel="noopener">Instagram</a>}
+      <a href="/matieres/">Toutes les matières</a>
+      <a href="/a-propos/">À propos</a>
+      <a href="/demandes/">Nous écrire</a>
+      <a href="/confidentialite/">Confidentialité</a>
+      <a href="/mentions-legales/">Mentions légales</a>
     </nav>
   </div>
-  <div class="wrap pied-droits">
-    <p>© {annee} {marque(getMatiere(matiere) ? matiere : 'maths')}, <a href="/mentions-legales/#droits-dauteur">tous droits réservés</a>. Usage personnel uniquement : toute republication ou utilisation commerciale est interdite sans accord.</p>
-  </div>
+  <p class="wrap b-droits">Gratuit, sans compte, sans publicité. © {annee} {SITE.nom}, <a href="/mentions-legales/#droits-dauteur">tous droits réservés</a> : usage personnel uniquement.</p>
 </footer>

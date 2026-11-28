@@ -1,118 +1,176 @@
 ---
-// En-tête : logo, menu « Chapitres » à intercalaires (ordinateur), menu plein écran (téléphone).
+// L'en-tête unique du site : logo (retour à l'accueil), la matière en cours (ouvre la liste des matières),
+// le menu « Chapitres » d'une matière, la recherche et la chaîne. Sur téléphone : un menu plein écran
+// et une barre de raccourcis en bas.
 import Logo from './Logo.astro';
 import Recherche from './Recherche.astro';
-import { niveauxDe, marque, matiere as getMatiere } from '../data/site';
+import { MATIERES, NIVEAUX, niveauxDe, matiere as getMatiere, SITE } from '../data/site';
+import { AFFICHES } from '../data/affiches';
 import { menuMatiere } from '../lib/contenu';
 
 interface Props { matiere?: string; niveau?: string; actif?: string }
-const { matiere = 'maths', niveau, actif } = Astro.props;
-const m = getMatiere(matiere)!;
-const NIVEAUX = niveauxDe(matiere);
-const menu = await menuMatiere(matiere);
-const niveauOuvert = niveau ?? 'terminale';
-const base = `/${matiere}`;
-const liens = [
-  ...(m.bac ? [
-    { href: `${base}/annales/`, titre: 'Annales', sous: 'bac et brevet', id: 'annales' },
-    { href: `${base}/planning-bac/`, titre: 'Planning bac', sous: 'un e‑mail par semaine', id: 'planning' },
-  ] : [{ href: `${base}/fiches/`, titre: 'Fiches', sous: '1 page par chapitre', id: 'fiches' }]),
-  { href: '/demandes/', titre: 'Demandes', sous: 'chapitre, erreur, question', id: 'demandes' },
-];
-const grouped = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycle) => ({ cycle, niveaux: NIVEAUX.filter((n) => n.cycle === cycle) })).filter((g) => g.niveaux.length);
+const { matiere, niveau, actif } = Astro.props;
+const m = matiere ? getMatiere(matiere) : undefined;
+const base = m ? `/${m.slug}` : '';
+const NIV = m ? niveauxDe(m.slug) : [];
+const menu = m ? await menuMatiere(m.slug) : {};
+const niveauOuvert = niveau && NIV.some((n) => n.slug === niveau) ? niveau : NIV.find((n) => n.slug === 'terminale')?.slug ?? NIV[0]?.slug;
+const yt = (m?.youtube ? m : MATIERES.find((x) => x.youtube))?.youtube;
+const court = (s: string) => NIVEAUX.find((n) => n.slug === s)?.court ?? s;
+const PRINCIPAUX = ['6e', '5e', '4e', '3e', 'seconde', 'premiere', 'terminale'];
+const etendue = (niveaux: string[] = PRINCIPAUX) => {
+  const n = niveaux.filter((x) => PRINCIPAUX.includes(x));
+  return n.length ? (n.length === 1 ? court(n[0]) : `${court(n[0])} à ${court(n[n.length - 1])}`) : '';
+};
+const mini = (slug: string) => ({ fond: AFFICHES[slug]?.fond ?? 'var(--ink)', forme: AFFICHES[slug]?.forme ?? '' });
+const actives = MATIERES.filter((x) => x.active);
+const reviser = `${base}/fiches/`;
+const groupes = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycle) => ({ cycle, niveaux: NIV.filter((n) => n.cycle === cycle) })).filter((g) => g.niveaux.length);
 ---
-<header class="s-nav" data-entete>
-  <div class="wrap">
-    <Logo matiere={m.nom} href={`${base}/`} />
-    <nav aria-label="Menu principal">
-      <button type="button" aria-expanded="false" aria-controls="mega" data-mega-btn>Chapitres <span class="chev"></span></button>
-      {liens.map((l) => <a href={l.href} aria-current={actif === l.id ? 'page' : undefined}>{l.titre}</a>)}
-    </nav>
-    <div class="nav-rq"><Recherche id="rq-entete" placeholder="Rechercher  /" compact matiere={matiere} /></div>
-    {m.youtube && (
-      <a class="btn-yt" href={m.youtube} target="_blank" rel="noopener" data-umami-event="chaine-entete" aria-label={`La chaîne YouTube ${marque(matiere)} (nouvel onglet)`}>
-        <svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0033"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg><span>La chaîne</span>
-      </a>
-    )}
-    <button type="button" class="burger" aria-expanded="false" aria-controls="ph-menu" aria-label="Ouvrir le menu" data-burger><span></span></button>
-  </div>
-
-  <div class="mega" id="mega" hidden>
-    <div class="wrap">
-      <div class="tabs-lvl" role="tablist" aria-label="Niveaux">
-        {grouped.map((g) => (
-          <>
-            <span class="grp">{g.cycle}</span>
-            {g.niveaux.map((n) => (
-              <button type="button" role="tab" id={`lv-${n.slug}`} aria-controls={`lp-${n.slug}`} aria-selected={n.slug === niveauOuvert ? 'true' : 'false'} data-lvl={n.slug}><i></i>{n.nom}</button>
-            ))}
-          </>
-        ))}
-      </div>
-      {NIVEAUX.map((n) => (
-        <div class="mega-list" role="tabpanel" id={`lp-${n.slug}`} aria-labelledby={`lv-${n.slug}`} hidden={n.slug !== niveauOuvert}>
-          <a class="k" href={`${base}/${n.slug}/`} style="text-decoration:none">{n.nom}{n.sousTitre ? ` · ${n.sousTitre}` : ''} ›</a>
+<header class="b-tete" data-entete>
+  <div class="wrap b-ligne">
+    <Logo matiere="" href="/" />
+    <div class="b-mat" data-gbar>
+      <button type="button" class="b-pill" aria-expanded="false" aria-controls="b-matieres" data-gbar-bouton>
+        {m ? <span class="gbar-mini" style={`--fond:${mini(m.slug).fond}`} aria-hidden="true"><Fragment set:html={mini(m.slug).forme} /></span> : null}
+        <span>{m ? m.nom : 'Matières'}</span>
+        <svg class="b-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+        <span class="sr-only">, changer de matière</span>
+      </button>
+      <div class="gbar-panneau b-panneau" id="b-matieres" hidden data-gbar-panneau>
+        <p class="gbar-titre">Choisis ta matière</p>
+        <nav aria-label="Matières" data-profil-groupe>
           <ul>
-            {menu[n.slug].map((c, i) => (
-              <li class={c.dispo ? 'dispo' : 'later'}>
-                {c.dispo ? (
-                  <a href={`${base}/${n.slug}/${c.slug}/`}><span class="ch">{i + 1}</span>{c.titre}{c.nouveau ? <span class="badge">Nouveau</span> : c.video ? <span class="badge gris">Vidéo</span> : null}</a>
-                ) : (
-                  <span><span class="ch">{i + 1}</span>{c.titre}</span>
-                )}
+            {actives.map((x) => (
+              <li data-matiere={x.slug}>
+                <a href={`/${x.slug}/`} aria-current={x.slug === m?.slug ? 'page' : undefined} data-umami-event="changer-matiere">
+                  <span class="gbar-mini" style={`--fond:${mini(x.slug).fond}`} aria-hidden="true"><Fragment set:html={mini(x.slug).forme} /></span>
+                  <span class="gbar-nom"><b>{x.nom}</b><small>{etendue(x.niveaux)}</small></span>
+                </a>
               </li>
             ))}
           </ul>
-        </div>
-      ))}
-      <div class="mega-side">
-        <span class="k">Aussi</span>
-        <a class="carte-lien" href={`${base}/fiches/`}><b>Fiches de révision</b><small>1 page par chapitre</small></a>
-        {m.bac && <a class="carte-lien" href={`${base}/annales/`}><b>Annales</b><small>Sujets et corrigés</small></a>}
-        <a class="carte-lien" href="/demandes/"><b>Faire une demande</b><small>Un chapitre, une erreur</small></a>
+          <div class="gbar-pied">
+            <a class="b-toutes" href="/matieres/">Toutes les matières ({MATIERES.length}) →</a>
+            <button type="button" class="perso-b petit" data-profil-ouvrir><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" /><circle cx="16" cy="7" r="2" /><circle cx="10" cy="17" r="2" /></svg><span data-profil-libelle>Personnaliser</span></button>
+            <button type="button" class="perso-eff" data-profil-effacer hidden>Effacer les filtres</button>
+            <button type="button" class="profil-tout-b" data-profil-tout hidden>Tout afficher</button>
+          </div>
+        </nav>
       </div>
     </div>
+    <nav class="b-nav" aria-label="Menu principal">
+      {m && <button type="button" aria-expanded="false" aria-controls="mega" data-mega-btn>Chapitres <span class="chev"></span></button>}
+      {m ? <a href={reviser} aria-current={actif === 'fiches' ? 'page' : undefined}>Réviser</a> : <a href="/matieres/">Toutes les matières</a>}
+      {m?.bac && <a href={`${base}/annales/`} aria-current={actif === 'annales' ? 'page' : undefined}>Annales</a>}
+    </nav>
+    <div class="b-rq"><Recherche id="rq-entete" placeholder={m ? `Chercher en ${m.nom.toLowerCase()}` : 'Chercher un chapitre'} compact matiere={m ? m.slug : 'toutes'} /></div>
+    {yt && (
+      <a class="b-yt" href={yt} target="_blank" rel="noopener" data-umami-event="chaine-entete" aria-label={`La chaîne YouTube ${SITE.nom} (nouvel onglet)`}>
+        <svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0033"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg><span>YouTube</span>
+      </a>
+    )}
+    <button type="button" class="b-burger" aria-expanded="false" aria-controls="ph-menu" aria-label="Ouvrir le menu" data-burger><span></span></button>
   </div>
+
+  {m && (
+    <div class="mega" id="mega" hidden>
+      <div class="wrap">
+        <div class="tabs-lvl" role="tablist" aria-label="Niveaux">
+          {groupes.map((g) => (
+            <>
+              <span class="grp">{g.cycle}</span>
+              {g.niveaux.map((n) => (
+                <button type="button" role="tab" id={`lv-${n.slug}`} aria-controls={`lp-${n.slug}`} aria-selected={n.slug === niveauOuvert ? 'true' : 'false'} data-lvl={n.slug}><i></i>{n.nom}</button>
+              ))}
+            </>
+          ))}
+        </div>
+        {NIV.map((n) => (
+          <div class="mega-list" role="tabpanel" id={`lp-${n.slug}`} aria-labelledby={`lv-${n.slug}`} hidden={n.slug !== niveauOuvert}>
+            <a class="k" href={`${base}/${n.slug}/`} style="text-decoration:none">{n.nom}{n.sousTitre ? ` · ${n.sousTitre}` : ''} ›</a>
+            <ul>
+              {menu[n.slug].map((c, i) => (
+                <li class={c.dispo ? 'dispo' : 'later'}>
+                  {c.dispo ? (
+                    <a href={`${base}/${n.slug}/${c.slug}/`}><span class="ch">{i + 1}</span>{c.titre}{c.nouveau ? <span class="badge">Nouveau</span> : c.video ? <span class="badge gris">Vidéo</span> : null}</a>
+                  ) : (
+                    <span><span class="ch">{i + 1}</span>{c.titre}</span>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </div>
+  )}
 </header>
 
-<div class="ph-menu" id="ph-menu" hidden data-ph-menu>
-  <a class="ph-retour" href="/"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg>Toutes les matières</a>
-  <Recherche id="rq-menu" placeholder="Chercher un chapitre…" matiere={matiere} />
+<div class="ph-menu b-menu" id="ph-menu" hidden data-ph-menu>
+  <Recherche id="rq-menu" placeholder="Chercher un chapitre…" matiere={m ? m.slug : 'toutes'} />
+  {m && (
+    <div>
+      <div class="k" style="margin-bottom:8px">{m.nom} : ta classe</div>
+      <div class="b-puces">
+        {NIV.map((n) => <a href={`${base}/${n.slug}/`} aria-current={n.slug === niveau ? 'true' : undefined}>{n.court}</a>)}
+      </div>
+    </div>
+  )}
   <div>
-    <div class="k" style="margin-bottom:8px">Ton niveau</div>
-    <div class="lvl-grid">
-      {NIVEAUX.map((n) => <a href={`${base}/${n.slug}/`} aria-current={n.slug === niveau ? 'true' : undefined}>{n.court}</a>)}
-      <a href={`${base}/`} style="font-size:.85rem;display:grid;place-items:center">Tout</a>
+    <div class="k" style="margin-bottom:8px">Matières</div>
+    <div class="b-puces">
+      {actives.map((x) => <a href={`/${x.slug}/`} aria-current={x.slug === m?.slug ? 'true' : undefined}>{x.nom}</a>)}
+      <a href="/matieres/">Toutes →</a>
     </div>
   </div>
-  {m.youtube && (
-    <a class="yt-menu" href={m.youtube} target="_blank" rel="noopener" data-umami-event="chaine-menu">
-      <svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0033"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg>
-      <span><b>Voir la chaîne YouTube</b><small>Toutes les vidéos {marque(matiere)}</small></span>
-    </a>
-  )}
   <div class="menu-links">
-    {m.bac && <a href={`${base}/fiches/`}><span>Fiches de révision <small>1 page par chapitre</small></span></a>}
-    {liens.map((l) => <a href={l.href}><span>{l.titre} <small>{l.sous}</small></span></a>)}
+    {m && <a href={`${base}/fiches/`}><span>Fiches de révision <small>1 page par chapitre</small></span></a>}
+    {m?.bac && <a href={`${base}/annales/`}><span>Annales <small>sujets et corrigés</small></span></a>}
+    {m?.bac && <a href={`${base}/planning-bac/`}><span>Planning du bac <small>un e‑mail par semaine</small></span></a>}
+    <a href="/demandes/"><span>Nous écrire <small>un chapitre, une erreur, une question</small></span></a>
+    {yt && <a href={yt} target="_blank" rel="noopener" data-umami-event="chaine-menu"><span>La chaîne YouTube <small>une vidéo par chapitre</small></span></a>}
   </div>
 </div>
 
 <nav class="tabbar" aria-label="Raccourcis">
-  <a href={`${base}/`} aria-current={actif === 'accueil' ? 'page' : undefined}>
+  <a href="/" aria-current={actif === 'accueil' && !m ? 'page' : undefined}>
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Accueil
   </a>
-  <button type="button" data-burger-tab aria-controls="ph-menu">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h10"/></svg>Chapitres
-  </button>
-  <a href={`${base}/fiches/`} aria-current={actif === 'fiches' ? 'page' : undefined}>
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12l2 2 4-4"/></svg>Réviser
+  <a href={m ? `${base}/${niveau && NIV.some((n) => n.slug === niveau) ? `${niveau}/` : ''}` : '/matieres/'} aria-current={m && (actif === 'accueil' || actif === 'niveau') ? 'page' : undefined}>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h10"/></svg>{m ? 'Chapitres' : 'Matières'}
   </a>
-  <a href={`${base}/recherche/`} aria-current={actif === 'recherche' ? 'page' : undefined}>
+  {m ? (
+    <a href={reviser} aria-current={actif === 'fiches' ? 'page' : undefined}>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12l2 2 4-4"/></svg>Réviser
+    </a>
+  ) : (
+    <a href="/maths/#defi">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-5 3-7 1 2 2 3 3 3 0-3-1-5 0-7z"/></svg>Défi
+    </a>
+  )}
+  <a href={`/${m ? m.slug : 'maths'}/recherche/`} aria-current={actif === 'recherche' ? 'page' : undefined}>
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>Chercher
   </a>
 </nav>
 
 <script>
+  // Liste des matières
+  document.querySelectorAll<HTMLElement>('[data-gbar]').forEach((racine) => {
+    const bouton = racine.querySelector<HTMLButtonElement>('[data-gbar-bouton]')!;
+    const panneau = racine.querySelector<HTMLElement>('[data-gbar-panneau]')!;
+    const ouvrir = (oui: boolean) => {
+      panneau.hidden = !oui;
+      bouton.setAttribute('aria-expanded', String(oui));
+      if (oui) panneau.querySelector<HTMLElement>('a[aria-current], a')?.focus({ preventScroll: true });
+    };
+    bouton.addEventListener('click', () => ouvrir(panneau.hidden));
+    panneau.querySelector('[data-profil-ouvrir]')?.addEventListener('click', () => ouvrir(false));
+    document.addEventListener('click', (e) => { if (!panneau.hidden && !racine.contains(e.target as Node)) ouvrir(false); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !panneau.hidden) { ouvrir(false); bouton.focus(); } });
+  });
+
+  // Menu « Chapitres » (ordinateur)
   const megaBtn = document.querySelector<HTMLButtonElement>('[data-mega-btn]');
   const mega = document.getElementById('mega');
   const setMega = (open: boolean) => {
@@ -134,11 +192,11 @@ const grouped = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycl
     if (mega && !mega.hidden && !mega.contains(t) && !megaBtn?.contains(t)) setMega(false);
   });
 
+  // Menu plein écran (téléphone)
   const phMenu = document.querySelector<HTMLElement>('[data-ph-menu]');
   const burger = document.querySelector<HTMLButtonElement>('[data-burger]');
   const setPh = (open: boolean) => {
     if (!phMenu || !burger) return;
-    // Le menu commence juste sous l'en-tête (la barre des matières au-dessus défile avec la page).
     const bas = document.querySelector('[data-entete]')?.getBoundingClientRect().bottom;
     if (open && bas) phMenu.style.top = `${Math.max(0, Math.round(bas))}px`;
     phMenu.hidden = !open;
@@ -148,7 +206,6 @@ const grouped = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycl
     document.body.style.overflow = open ? 'hidden' : '';
   };
   burger?.addEventListener('click', () => setPh(phMenu!.hidden));
-  document.querySelector('[data-burger-tab]')?.addEventListener('click', () => setPh(phMenu!.hidden));
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') { setMega(false); setPh(false); }

@@ -1,7 +1,8 @@
 ---
 import Base from './Base.astro';
 import EnteteImpression from '../components/EnteteImpression.astro';
-import Bandeau from '../components/Bandeau.astro';
+import { programmeNiveau } from '../lib/contenu';
+import { existe } from '../lib/fichiers';
 import type { ChapitreProps } from '../lib/routes';
 import { nomDans } from '../data/site';
 
@@ -16,16 +17,15 @@ const onglets: { id: Onglet; href: string; titre: string; n?: number }[] = [
   { id: 'qcm', href: `${base}/qcm/`, titre: 'QCM', n: qcm.length },
 ];
 const i = onglets.findIndex((o) => o.id === onglet);
+// La fiche : le PDF s'il existe, sinon la page à imprimer.
+const pdfFiche = chapitre.data.pdf?.fiche;
+const lienFiche = Astro.props.fiche ? (pdfFiche && existe(pdfFiche) ? pdfFiche : `${base}/fiche/`) : undefined;
+// Les chapitres voisins (publiés) de la même classe, et la place de celui-ci.
+const programme = await programmeNiveau(matiere.slug, niveau.slug);
+const rang = programme.findIndex((c) => c.slug === chapitre.slug);
+const avant = programme.slice(0, Math.max(rang, 0)).reverse().find((c) => c.dispo);
+const apres = rang >= 0 ? programme.slice(rang + 1).find((c) => c.dispo) : undefined;
 const prochain = onglets[i + 1];
-// Les mots qui désignent une autre partie du chapitre sont des liens directs.
-const lien = (href: string, texte: string) => `<a href="${href}">${texte}</a>`;
-const fiche = lien(`${base}/fiche/`, 'la fiche de révision');
-const phrases: Record<Onglet, string> = {
-  video: `Vu la vidéo ? Relis ${lien(`${base}/cours/`, 'le cours')}, puis passe aux ${lien(`${base}/exercices/`, 'exercices')}.`,
-  cours: `Le cours est clair ? Passe aux ${lien(`${base}/exercices/`, 'exercices')}, et garde ${fiche} pour réviser.`,
-  exercices: `Fini les exercices ? Teste-toi avec le ${lien(`${base}/qcm/`, 'QCM')}, ou relis ${lien(`${base}/cours/`, 'le cours')}.`,
-  qcm: `Prêt pour la suite ? Garde ${fiche} pour réviser avant le contrôle.`,
-};
 // Titres pensés pour la recherche : ce que l'élève tape (« limites de suites exercices corrigés terminale »).
 const niveauTxt = matiere.slug === 'maths' ? niveau.nom : `${niveau.nom} ${nomDans(matiere.slug)}`;
 const titresSeo: Record<Onglet, string> = {
@@ -63,30 +63,36 @@ const ld = { '@context': 'https://schema.org', '@graph': graphe };
   <div class="page-feuille cahier">
     <div class="feuille">
       <EnteteImpression niveau={niveau.slug} niveauNom={matiere.slug === 'maths' ? niveau.nom : `${matiere.nom} · ${niveau.nom}`} matiere={matiere.slug} type={{ video: 'Cours', cours: 'Cours', exercices: 'Exercices corrigés', qcm: 'QCM' }[onglet]} titre={chapitre.data.titre} adresse={`astrolabcours.fr${base}/`} />
-      <Bandeau niveau={niveau.slug} petit>
-        <div class="crumb"><a href={`/${matiere.slug}/${niveau.slug}/`}>{niveau.nom}</a> › <b>{chapitre.data.court}</b></div>
+      <header class="c-tete no-print">
+        <p class="c-fil"><a href={`/${matiere.slug}/`}>{matiere.nom}</a> › <a href={`/${matiere.slug}/${niveau.slug}/`}>{niveau.nom}</a>{rang >= 0 && <> › Chapitre {rang + 1}</>}</p>
         <h1 data-pagefind-meta="title">{chapitre.data.titre}</h1>
-      </Bandeau>
-      <nav class="ch-tabs" aria-label="Parties du chapitre">
-        {onglets.map((o) => (
-          <a href={o.href} aria-current={o.id === onglet ? 'page' : undefined}>{o.titre}{o.n ? <small>{o.n}</small> : null}</a>
-        ))}
+      </header>
+      <nav class="c-onglets no-print" aria-label="Parties du chapitre">
+        <div class="b-chips">
+          {onglets.map((o) => (
+            <a class="b-chip" href={o.href} aria-current={o.id === onglet ? 'page' : undefined}>{o.titre}{o.n ? <small>{o.n}</small> : null}</a>
+          ))}
+          {lienFiche && <a class="b-chip" href={lienFiche} download={lienFiche.endsWith('.pdf') ? '' : undefined} data-umami-event="fiche-telechargee">Fiche</a>}
+        </div>
       </nav>
       <slot />
-      <div class="fini no-print" hidden data-fini={`${matiere.slug}/${niveau.slug}`} data-ch={chapitre.slug}>
-        <button type="button" class="fini-case" aria-pressed="false"><i aria-hidden="true"></i><span>J'ai terminé ce chapitre</span></button>
-        <p>Coche quand tu as lu le cours et fait les exercices. Ta progression s'affiche dans la liste des chapitres, sur cet appareil.</p>
-      </div>
-      <div class="nextstep">
-        <span set:html={phrases[onglet]} />
+      <section class="c-suite no-print" aria-label="Ensuite">
+        <p class="k">Ensuite</p>
         {prochain ? (
-          <a class="btn" href={prochain.href}>{prochain.id === 'cours' ? 'Lire le cours' : prochain.id === 'exercices' ? 'Faire les exercices' : 'Faire le QCM'} →</a>
-        ) : Astro.props.suivant?.publie ? (
-          <a class="btn" href={`/${matiere.slug}/${niveau.slug}/${Astro.props.suivant.slug}/`}>{Astro.props.suivant.titre} →</a>
+          <a class="btn grand c-go" href={prochain.href}>{prochain.id === 'cours' ? 'Lire le cours' : prochain.id === 'exercices' ? 'Faire les exercices' : 'Faire le QCM'} <span aria-hidden="true">→</span></a>
+        ) : apres ? (
+          <a class="btn grand c-go" href={`/${matiere.slug}/${niveau.slug}/${apres.slug}/`}>Chapitre suivant : {apres.titre} <span aria-hidden="true">→</span></a>
         ) : (
-          <a class="btn ghost" href={`/${matiere.slug}/${niveau.slug}/`}>Tous les chapitres de {niveau.nom}</a>
+          <a class="btn grand c-go" href={`/${matiere.slug}/${niveau.slug}/`}>Tous les chapitres de {niveau.nom} <span aria-hidden="true">→</span></a>
         )}
-      </div>
+        <div class="fini" hidden data-fini={`${matiere.slug}/${niveau.slug}`} data-ch={chapitre.slug}>
+          <button type="button" class="fini-case" aria-pressed="false"><i aria-hidden="true"></i><span>J'ai terminé ce chapitre</span></button>
+        </div>
+        <nav class="c-voisins" aria-label="Chapitres voisins">
+          {avant ? <a href={`/${matiere.slug}/${niveau.slug}/${avant.slug}/`}><small>Précédent</small>← {avant.titre}</a> : <span></span>}
+          {apres ? <a class="d" href={`/${matiere.slug}/${niveau.slug}/${apres.slug}/`}><small>Suivant</small>{apres.titre} →</a> : <a class="d" href={`/${matiere.slug}/${niveau.slug}/`}><small>Classe</small>Tous les chapitres →</a>}
+        </nav>
+      </section>
       <p class="aide no-print">Une erreur dans cette page ? <a href={`/demandes/?type=erreur&niveau=${niveau.slug}&page=${encodeURIComponent(Astro.url.pathname)}`}>Signale-la</a>, je corrige vite.</p>
     </div>
   </div>
