@@ -65,6 +65,37 @@ Le **cercle** de centre $O$ et de rayon $r$ est formé de tous les points situé
 
 </div>
 
+## Tracer avec les instruments
+
+<div class="etape o">
+
+- **Une perpendiculaire** à $(d)$ passant par $A$ : place un côté de l'angle droit de l'équerre le long de $(d)$, fais glisser l'équerre jusqu'à ce que l'autre côté passe par $A$, trace.
+- **Une parallèle** à $(d)$ passant par $A$ : trace d'abord une perpendiculaire $(p)$ à $(d)$, puis la perpendiculaire à $(p)$ passant par $A$. Elle est parallèle à $(d)$ grâce à la propriété 2.
+- **Un cercle** de centre $O$ et de rayon 3 cm : écarte le compas de 3 cm sur la règle, pique en $O$, tourne.
+
+</div>
+
+## Exemple guidé : utiliser une propriété
+
+Les droites $(d_1)$ et $(d_2)$ sont toutes les deux perpendiculaires à la droite $(\Delta)$. Que peut-on dire de $(d_1)$ et $(d_2)$ ?
+
+1. **Ce que je sais** : $(d_1) \perp (\Delta)$ et $(d_2) \perp (\Delta)$.
+2. **La propriété** : si deux droites sont perpendiculaires à une même droite, alors elles sont parallèles entre elles.
+3. **Ce que j'en conclus** : $(d_1) \parallel (d_2)$.
+
+Ce raisonnement en trois temps, « je sais, or, donc », est la base de toutes les démonstrations de géométrie.
+
+## Exemple guidé : le cercle
+
+Un cercle a un diamètre de 9 cm. Quel est son rayon ? Un point $M$ est à 4 cm du centre : est-il sur le cercle ?
+
+1. Rayon : $9 \div 2 = 4{,}5$ cm.
+2. $M$ est à 4 cm du centre, et $4 < 4{,}5$ : $M$ est **à l'intérieur** du cercle, pas dessus.
+
+## Retour au problème
+
+Sur le plan, deux rues qui se croisent sont des droites **sécantes** ; si elles se croisent à angle droit, elles sont **perpendiculaires**. Deux rues qui ne se croisent jamais sont **parallèles**. <mark>Avec l'équerre et la règle, on peut tracer les deux</mark>.
+
 ## Les pièges
 
 - $[AB]$ est un segment, $AB$ est sa longueur.

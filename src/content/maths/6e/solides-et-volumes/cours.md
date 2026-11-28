@@ -65,6 +65,26 @@ Et le lien avec les litres : $1 \text{ dm}^3 = 1 \text{ L}$, $1 \text{ cm}^3 = 1
 
 La boîte de chaussures : $7\,200 \text{ cm}^3 = 7{,}2 \text{ dm}^3 = 7{,}2$ L.
 
+## Exemple guidé : un aquarium
+
+Un aquarium a la forme d'un pavé droit de 60 cm de long, 3 dm de large et 40 cm de haut. Combien de litres contient-il quand il est plein ?
+
+1. **Même unité** : 3 dm = 30 cm.
+2. **Volume** : $60 \times 30 \times 40 = 72\,000$ cm³.
+3. **Conversion** : $72\,000 \text{ cm}^3 = 72 \text{ dm}^3 = 72$ L.
+
+## Exemple guidé : reconnaître un patron
+
+Six carrés disposés en croix (quatre en ligne, un au-dessus et un en dessous du deuxième) forment-ils un patron de cube ?
+
+1. Les quatre carrés en ligne se replient en une ceinture : quatre faces latérales.
+2. Le carré du dessus et celui du dessous ferment le haut et le bas.
+3. Aucune face ne se superpose : c'est bien un patron. Si les deux carrés isolés étaient du même côté, deux faces se superposeraient et il en manquerait une.
+
+## Retour au problème
+
+Dans la boîte de chaussures : $30 \times 20 \times 12 =$ <mark>7 200 sucres</mark>, soit un volume de 7 200 cm³. Comme 1 000 cm³ = 1 L, elle contiendrait 7,2 L d'eau.
+
 ## Les pièges
 
 - Même unité pour les trois dimensions avant de multiplier.
