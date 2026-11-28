@@ -948,4 +948,34 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'biodiversite-et-agroecologie', titre: 'Biodiversité et agroécologie' },
     ],
   },
+  llcer: {
+    premiere: [
+      { slug: 'imaginaires', titre: 'Imaginaires : le gothique, le merveilleux et l\'utopie' },
+      { slug: 'methode-commentaire-et-traduction', titre: 'Méthode : commentaire et traduction' },
+    ],
+    terminale: [
+      { slug: 'arts-et-debats-d-idees', titre: 'Arts et débats d\'idées' },
+      { slug: 'synthese-de-documents', titre: 'Méthode : la synthèse de documents' },
+    ],
+  },
+  llca: {
+    premiere: [
+      { slug: 'mythes-fondateurs-de-rome', titre: 'Les mythes fondateurs de Rome' },
+      { slug: 'traduire-et-commenter', titre: 'Méthode : traduire et commenter un texte antique' },
+    ],
+    terminale: [
+      { slug: 'eloquence-et-cite', titre: 'L\'éloquence au service de la cité' },
+      { slug: 'heritage-antique', titre: 'L\'héritage antique aujourd\'hui' },
+    ],
+  },
+  eppcs: {
+    premiere: [
+      { slug: 'corps-en-effort', titre: 'Le corps en effort' },
+      { slug: 'sport-et-societe', titre: 'Le sport, une pratique sociale' },
+    ],
+    terminale: [
+      { slug: 's-entrainer', titre: 'S\'entraîner et planifier' },
+      { slug: 'sport-sante', titre: 'Activité physique, santé et prévention' },
+    ],
+  },
 };

@@ -1,0 +1,25 @@
+exercices:
+- titre: Étymologie
+  difficulte: 1
+  type: application
+  enonce: D'où vient le mot « république » ?
+  indice: Deux mots latins.
+  etapes:
+  - type: calcul
+    titre: Réponse
+    texte: De res publica, « la chose publique ».
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le bien commun des citoyens.</mark>
+- titre: Une réception
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi l'*Antigone* d'Anouilh, jouée en 1944, est-elle plus qu'une reprise de Sophocle ?
+  indice: Le contexte.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Sous l'Occupation, le refus d'Antigone face à Créon évoque la résistance au pouvoir.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le mythe est relu à la lumière du présent.</mark>

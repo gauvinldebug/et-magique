@@ -1,0 +1,28 @@
+questions:
+- question: '*Frankenstein* a été écrit par…'
+  choix:
+  - Mary Shelley
+  - Lewis Carroll
+  - Margaret Atwood
+  - Horace Walpole
+  bonne: 0
+  explication: '1818.'
+  revoir: cours
+- question: Le mot utopie vient de…
+  choix:
+  - Thomas More
+  - George Orwell
+  - Shakespeare
+  - Mary Shelley
+  bonne: 0
+  explication: '1516.'
+  revoir: cours
+- question: La Newspeak est…
+  choix:
+  - la langue appauvrie de 1984
+  - un dialecte écossais
+  - un poème de Carroll
+  - un genre gothique
+  bonne: 0
+  explication: Contrôle de la pensée.
+  revoir: cours

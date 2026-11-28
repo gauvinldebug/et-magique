@@ -1,0 +1,25 @@
+exercices:
+- titre: Faux amis
+  difficulte: 1
+  type: application
+  enonce: Traduis *actually* et *eventually*.
+  indice: Pas « actuellement » ni « éventuellement ».
+  etapes:
+  - type: calcul
+    titre: Réponses
+    texte: 'Actually : en fait, vraiment. Eventually : finalement.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux faux amis classiques.</mark>
+- titre: Problématique
+  difficulte: 2
+  type: methode
+  enonce: Un extrait décrit une maison vide sous la pluie, vue par une narratrice revenue après vingt ans. Propose une problématique en anglais.
+  indice: Le ton.
+  etapes:
+  - type: methode
+    titre: Proposition
+    texte: How does the narrator turn the description of the house into an expression of loss?
+  - type: conc
+    titre: Réponse
+    texte: <mark>La problématique relie description et émotion.</mark>

@@ -1,0 +1,25 @@
+exercices:
+- titre: Recommandation
+  difficulte: 1
+  type: application
+  enonce: Combien de minutes d'activité par semaine un jeune de 15 ans devrait-il faire au minimum ?
+  indice: 60 minutes par jour.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 60 × 7 = 420 minutes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 420 minutes, soit 7 heures par semaine.</mark>
+- titre: Le dopage
+  difficulte: 2
+  type: methode
+  enonce: Donne deux raisons pour lesquelles le dopage est interdit.
+  indice: Santé et équité.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: Il met en danger la santé du sportif. Il fausse la compétition.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Santé et éthique.</mark>

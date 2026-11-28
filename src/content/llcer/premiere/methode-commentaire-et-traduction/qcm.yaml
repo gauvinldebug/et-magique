@@ -1,0 +1,28 @@
+questions:
+- question: '*Eventually* se traduit par…'
+  choix:
+  - finalement
+  - éventuellement
+  - actuellement
+  - évidemment
+  bonne: 0
+  explication: Faux ami.
+  revoir: cours
+- question: La focalisation se dit en anglais…
+  choix:
+  - point of view
+  - tone
+  - imagery
+  - plot
+  bonne: 0
+  explication: À travers qui on voit.
+  revoir: cours
+- question: Une bonne traduction rend avant tout…
+  choix:
+  - le sens et le ton
+  - chaque mot dans l'ordre
+  - la ponctuation seule
+  - la longueur exacte
+  bonne: 0
+  explication: Pas de mot à mot.
+  revoir: cours

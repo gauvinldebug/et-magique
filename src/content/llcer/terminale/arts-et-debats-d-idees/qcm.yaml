@@ -1,0 +1,28 @@
+questions:
+- question: La marche sur Washington a lieu en…
+  choix:
+  - '1963'
+  - '1955'
+  - '1929'
+  - '1968'
+  bonne: 0
+  explication: I Have a Dream.
+  revoir: cours
+- question: Langston Hughes est associé à…
+  choix:
+  - la Harlem Renaissance
+  - la Renaissance anglaise
+  - le gothique
+  - le nonsense
+  bonne: 0
+  explication: Années 1920.
+  revoir: cours
+- question: La satire critique par…
+  choix:
+  - la moquerie et l'exagération
+  - la neutralité
+  - le récit historique
+  - la traduction
+  bonne: 0
+  explication: Swift.
+  revoir: cours

@@ -1,0 +1,25 @@
+exercices:
+- titre: Identifier la filière
+  difficulte: 1
+  type: application
+  enonce: Quelle filière domine pour un saut en hauteur ?
+  indice: Effort très bref.
+  etapes:
+  - type: calcul
+    titre: Raisonnement
+    texte: Effort explosif de moins d'une seconde.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Filière anaérobie alactique.</mark>
+- titre: FC maximale
+  difficulte: 2
+  type: methode
+  enonce: Estime la fréquence cardiaque maximale d'un élève de 16 ans.
+  indice: 220 moins l'âge.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 220 − 16 = 204 battements par minute.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 204 bpm, ordre de grandeur.</mark>

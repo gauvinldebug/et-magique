@@ -1,0 +1,28 @@
+questions:
+- question: L'OMS recommande aux 5-17 ans au moins…
+  choix:
+  - 60 minutes d'activité par jour
+  - 10 minutes par jour
+  - 1 heure par semaine
+  - 3 heures par jour
+  bonne: 0
+  explication: Modérée à intense.
+  revoir: cours
+- question: La sédentarité correspond…
+  choix:
+  - au temps passé assis ou allongé éveillé
+  - au manque de sommeil
+  - au sport intensif
+  - à la fatigue
+  bonne: 0
+  explication: Peu de dépense d'énergie.
+  revoir: cours
+- question: La liste des produits dopants est publiée par…
+  choix:
+  - l'Agence mondiale antidopage
+  - l'OMS
+  - le CIO seul
+  - chaque club
+  bonne: 0
+  explication: Mise à jour chaque année.
+  revoir: cours

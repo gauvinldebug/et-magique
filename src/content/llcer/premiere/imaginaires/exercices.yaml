@@ -1,0 +1,25 @@
+exercices:
+- titre: Classer
+  difficulte: 1
+  type: application
+  enonce: 'Classe : *Frankenstein*, *Alice*, *Nineteen Eighty-Four*.'
+  indice: Trois formes d'imaginaire.
+  etapes:
+  - type: calcul
+    titre: Réponses
+    texte: 'Frankenstein : gothique. Alice : merveilleux et nonsense. 1984 : dystopie.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois portes vers le réel.</mark>
+- titre: Newspeak
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi le régime de *1984* réduit-il le vocabulaire ?
+  indice: Langue et pensée.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Sans mots pour dire la révolte, il devient difficile de la penser.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Contrôler la langue, c'est contrôler la pensée.</mark>
