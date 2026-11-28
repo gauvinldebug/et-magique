@@ -14,44 +14,62 @@ pdf:
 suivant: france-dans-la-mondialisation
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-L'UE est l'un des premiers ensembles commerciaux du monde. Pourtant, on la dit souvent divisée et faible. Quelle puissance est-elle vraiment dans la mondialisation ?
+L'Union européenne réunit 27 pays et environ 450 millions d'habitants. C'est l'un des premiers acteurs du commerce mondial. Pourtant, ses territoires sont très inégaux, ses frontières font débat et elle peine à parler d'une seule voix. Ce chapitre explique la place de l'UE dans la mondialisation, son organisation territoriale, ses politiques et ses limites.
 
-## L'idée : la coopérative où chacun garde sa maison
+## L'idée : la cordée de montagne
 
-Des voisins créent une coopérative : ils achètent et vendent ensemble, fixent des règles communes, partagent une caisse. Mais chacun garde sa maison, son portefeuille et sa clé. L'UE est cette coopérative : forte collectivement sur certains sujets, limitée sur d'autres.
+Les pays de l'UE sont **encordés** : ils avancent ensemble, plus forts que seuls face aux géants (États-Unis, Chine). Mais dans une cordée, tous ne marchent pas au même rythme, et il faut sans cesse décider de la route.
 
-## Une puissance commerciale et normative
+## Une puissance économique et commerciale
 
 <div class="encadre">
 
-- Marché unique de 450 millions de consommateurs.
-- Parmi les premiers exportateurs et importateurs mondiaux.
-- **Puissance normative** : ses règles (RGPD, normes environnementales) s'imposent aux entreprises étrangères qui veulent vendre en Europe.
-- **Euro**, deuxième monnaie de réserve mondiale.
+- Environ **450 millions** d'habitants, l'un des plus grands marchés de consommateurs riches du monde.
+- Le **marché unique** (1993) : libre circulation des marchandises, des services, des capitaux et des personnes.
+- L'**euro**, deuxième monnaie de réserve mondiale, utilisé par 21 pays.
+- L'UE négocie d'une seule voix les accords commerciaux (avec le Canada, le Japon, le Mercosur…).
 
 </div>
 
-## Des territoires inégalement intégrés
+On parle aussi de **puissance normative** : par ses normes (protection des données avec le RGPD en 2018, sécurité des produits, environnement), l'UE oblige les entreprises du monde entier qui veulent vendre sur son marché à s'y adapter.
 
-- **Cœur** : de Londres à Milan (dorsale européenne), **Northern Range** (Rotterdam, Anvers, Hambourg, Le Havre).
-- Périphéries : Europe du Sud et de l'Est, régions ultrapériphériques.
-- **Politique de cohésion** : fonds européens pour réduire les écarts.
-
-## Frontières et limites
+## Une organisation territoriale inégale
 
 <div class="etape o">
 
-- **Espace Schengen** et frontières extérieures (Frontex), défis migratoires.
-- Dépendances : énergie (gaz russe jusqu'en 2022), technologies, défense (OTAN).
-- Divisions politiques, Brexit, montée des partis eurosceptiques.
-- Réactions récentes : plan de relance commun (2020), aide à l'Ukraine, ambition d'autonomie stratégique.
+- **Le cœur de l'Europe**, parfois appelé « **dorsale européenne** » ou « banane bleue », s'étend de Londres à Milan en passant par le Benelux et la vallée du Rhin : forte densité de population, de villes et d'activités.
+- **La Northern Range** : la façade maritime de la mer du Nord, de **Rotterdam** (premier port d'Europe) à Anvers, Hambourg et Le Havre, porte d'entrée des marchandises du monde.
+- **Les métropoles** (Paris, Londres hors UE, Berlin, Madrid, Milan) concentrent emplois qualifiés et décisions.
+- **Les périphéries** : Europe de l'Est, régions rurales du sud, territoires ultrapériphériques (Antilles, Réunion, Canaries…), plus pauvres en moyenne.
 
 </div>
 
+## La politique de cohésion
+
+Pour réduire ces écarts, l'UE consacre environ un tiers de son budget à la **politique de cohésion** : fonds régionaux (FEDER), fonds social européen. Ils financent routes, réseaux numériques, formations dans les régions dont le PIB par habitant est inférieur à la moyenne. La Pologne a beaucoup bénéficié de ces fonds depuis 2004.
+
+## Les frontières et les migrations
+
+- À l'intérieur de l'**espace Schengen**, on circule sans contrôle aux frontières. Des régions transfrontalières se développent (Grand Est avec le Luxembourg et l'Allemagne, Genevois).
+- Les **frontières extérieures** sont contrôlées par l'agence **Frontex**. La Méditerranée est une route migratoire dangereuse : des dizaines de milliers de personnes y sont mortes depuis 2014.
+- La **crise de 2015** (plus d'un million de demandeurs d'asile, dont beaucoup de Syriens) a divisé les États membres sur l'accueil.
+
+## Les limites
+
+- **Une voix diplomatique et militaire faible** : la défense reste surtout nationale et assurée par l'OTAN. La guerre en Ukraine pousse l'UE à renforcer sa coopération.
+- **Le Brexit** (2020) montre que l'Union n'est pas irréversible.
+- **Les divisions** entre États sur l'immigration, le budget, l'État de droit (Hongrie, Pologne).
+
+## Document : la carte de la politique de cohésion
+
+> Une carte de l'UE classe les régions selon leur PIB par habitant : en couleur foncée, les régions « moins développées » (presque toute la Pologne, la Roumanie, la Bulgarie, le sud de l'Italie, une partie du Portugal et de la Grèce, les outre-mer français) ; en couleur claire, les régions les plus riches (Île-de-France, Bavière, Lombardie, Pays-Bas…).
+
+**Ce que montre ce document** : l'UE est marquée par un gradient **centre-périphérie**. Les régions les plus pauvres reçoivent le plus d'aides. La carte permet de vérifier si les écarts se réduisent : c'est le cas pour plusieurs pays d'Europe de l'Est, beaucoup moins pour le sud de l'Italie.
+
 ## Les pièges
 
-- UE ≠ État fédéral.
-- Puissance commerciale forte, puissance militaire limitée.
-- Schengen ≠ UE.
+- UE (27), zone euro (21) et espace Schengen ne recouvrent pas les mêmes pays.
+- La Northern Range inclut Le Havre, mais ses premiers ports sont Rotterdam, Anvers et Hambourg.
+- Puissance commerciale ne veut pas dire puissance militaire.

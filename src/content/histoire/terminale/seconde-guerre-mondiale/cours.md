@@ -14,49 +14,76 @@ pdf:
 suivant: monde-bipolaire
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-La Seconde Guerre mondiale fait environ 60 millions de morts, en majorité des civils. En quoi est-elle une guerre d'anéantissement, et comment le monde tente-t-il ensuite d'empêcher qu'elle se reproduise ?
+La Seconde Guerre mondiale fait environ **60 millions de morts**, en majorité des civils. Ce chapitre explique en quoi elle est une **guerre d'anéantissement**, comment se déroulent les génocides des Juifs et des Tsiganes, comment la France vit la défaite, Vichy et la Résistance, et comment le monde tente après 1945 d'empêcher que cela se reproduise.
 
 ## L'idée : l'anéantissement
 
-Dans une guerre classique, on veut vaincre l'adversaire. Dans une guerre d'**anéantissement**, on veut le détruire, peuples compris. Cette logique explique les massacres de civils, les bombardements de villes et la Shoah.
+Dans une guerre classique, on veut vaincre l'armée ennemie et obtenir un traité. Dans une guerre d'**anéantissement**, on veut **détruire** l'ennemi, y compris sa population, au nom d'une idéologie. C'est cette logique qui explique les massacres de civils, les bombardements de villes et la Shoah.
 
-## Les phases
-
-<div class="encadre">
-
-- **1939-1941** : victoires de l'Axe (Pologne, France en 1940), bataille d'Angleterre.
-- **1941** : invasion de l'URSS (juin), Pearl Harbor (décembre) : guerre mondiale.
-- **1942-1943** : tournants (Midway, El-Alamein, **Stalingrad**).
-- **1944-1945** : Débarquement (6 juin 1944), capitulation allemande (8 mai 1945), bombes atomiques (6 et 9 août), capitulation japonaise (2 septembre).
-
-</div>
-
-## La Shoah
-
-- Persécutions, ghettos, **Shoah par balles** à l'Est (Einsatzgruppen).
-- **Wannsee** (janvier 1942) : coordination de la « solution finale ».
-- **Centres de mise à mort** (Auschwitz-Birkenau, Treblinka, Sobibor, Belzec…).
-- Environ **6 millions de Juifs** et des centaines de milliers de **Tsiganes** assassinés.
-
-## La France
+## Les phases du conflit
 
 <div class="etape o">
 
-- Défaite de 1940, régime de **Vichy**, collaboration d'État, participation à la déportation des Juifs (Vél d'Hiv, 1942).
-- **France libre** et **Résistance intérieure**, CNR (1943), Libération (1944).
+1. **1939-1941, les victoires de l'Axe.** Guerre éclair contre la Pologne (septembre 1939), puis la France (mai-juin 1940). Le Royaume-Uni de Churchill résiste seul.
+2. **1941, la mondialisation du conflit.** Opération **Barbarossa** contre l'URSS (22 juin 1941). Attaque japonaise de **Pearl Harbor** (7 décembre 1941) : les États-Unis entrent en guerre.
+3. **1942-1943, le tournant.** Midway (juin 1942) dans le Pacifique, El-Alamein (novembre 1942) en Égypte, **Stalingrad** (capitulation allemande en février 1943).
+4. **1944-1945, la victoire alliée.** Débarquements de Normandie (6 juin 1944) et de Provence ; avancée soviétique. Capitulation allemande le **8 mai 1945**. Bombes atomiques sur Hiroshima (6 août) et Nagasaki (9 août) ; capitulation japonaise le **2 septembre 1945**.
 
 </div>
 
-## Le bilan
+## Une guerre d'anéantissement
 
-- Environ 60 millions de morts, villes détruites, déplacements massifs.
-- **Procès de Nuremberg** (1945-1946) : crime contre l'humanité.
-- **ONU** (1945), Déclaration universelle des droits de l'homme (1948).
+- **À l'est**, la guerre est raciale : les nazis veulent coloniser des terres et asservir ou éliminer les Slaves. Environ 3 millions de prisonniers de guerre soviétiques meurent de faim et de mauvais traitements.
+- **Les bombardements stratégiques** visent les villes : Londres (Blitz), puis Hambourg (1943) et Dresde (1945) par les Alliés, Tokyo (mars 1945).
+- **En Asie**, l'armée japonaise commet des massacres de masse, comme à **Nankin** (1937-1938).
+- **Hiroshima et Nagasaki** font plus de 200 000 morts et ouvrent l'ère nucléaire.
+
+## Les génocides
+
+<div class="encadre">
+
+**Définition.** Un **génocide** est l'extermination délibérée, organisée par un État, d'un groupe humain en raison de son appartenance (nationale, ethnique, religieuse). Le mot est forgé en 1944 par le juriste **Raphael Lemkin**.
+
+</div>
+
+La **Shoah** fait environ **6 millions** de victimes juives :
+- exclusion et persécutions en Allemagne dès 1933 ;
+- **ghettos** en Pologne occupée (1939-1940) ;
+- fusillades massives par les **Einsatzgruppen** derrière le front de l'Est (« Shoah par balles ») à partir de juin 1941, comme à **Babi Yar** (près de 34 000 victimes en deux jours) ;
+- **centres de mise à mort** équipés de chambres à gaz (Chelmno, Belzec, Sobibor, Treblinka, **Auschwitz-Birkenau**) ; la **conférence de Wannsee** (20 janvier 1942) coordonne la « solution finale » à l'échelle de l'Europe.
+
+Les **Tsiganes** (Roms et Sinti) sont aussi victimes d'un génocide (200 000 à 500 000 morts selon les estimations).
+
+## La France dans la guerre
+
+<div class="etape o">
+
+- **Juin 1940** : défaite, armistice du 22 juin, occupation de la moitié nord.
+- **Juillet 1940** : Pétain reçoit les pleins pouvoirs ; le **régime de Vichy** remplace la République. Il mène une **collaboration** d'État avec l'Allemagne et une politique antisémite propre (statut des Juifs d'octobre 1940).
+- La police française participe aux rafles, dont celle du **Vél' d'Hiv** (juillet 1942). Environ **75 000 Juifs** sont déportés de France.
+- **La Résistance** : France libre de De Gaulle (appel du 18 juin), mouvements intérieurs, unifiés par **Jean Moulin** dans le **CNR** (1943).
+- **1944** : libération du territoire ; Gouvernement provisoire.
+
+</div>
+
+## Après la guerre : juger et prévenir
+
+- **Le procès de Nuremberg** (1945-1946) juge 22 dirigeants nazis devant un tribunal militaire international. Il définit le **crime contre l'humanité** et le crime contre la paix.
+- **L'ONU** est créée par la charte de **San Francisco** (juin 1945) pour maintenir la paix. Son Conseil de sécurité compte cinq membres permanents.
+- **La Déclaration universelle des droits de l'homme** est adoptée en 1948.
+
+## Document : l'article 6 du statut de Nuremberg
+
+> Les crimes contre l'humanité sont « l'assassinat, l'extermination, la réduction en esclavage, la déportation, et tout autre acte inhumain commis contre toutes populations civiles […] ou bien les persécutions pour des motifs politiques, raciaux ou religieux ».
+>
+> <cite>Statut du Tribunal militaire international de Nuremberg, article 6 c, août 1945</cite>
+
+**Ce que montre ce document** : pour la première fois, le droit international reconnaît que des crimes commis par un État contre des civils, y compris ses propres citoyens, peuvent être jugés. Les dirigeants ne peuvent plus se protéger derrière l'obéissance aux ordres. Cette notion fonde la justice pénale internationale actuelle (Cour pénale internationale, 2002).
 
 ## Les pièges
 
-- La Shoah est un projet, pas un effet collatéral.
-- Le 8 mai ne termine pas la guerre dans le Pacifique.
-- Vichy collabore activement.
+- La Shoah est un projet idéologique, pas une « conséquence » de la guerre ; la guerre en a créé les conditions.
+- Camp de concentration ≠ centre de mise à mort.
+- Vichy n'est pas seulement contraint : il prend des initiatives antisémites.

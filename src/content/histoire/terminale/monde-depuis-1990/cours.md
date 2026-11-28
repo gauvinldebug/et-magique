@@ -14,47 +14,65 @@ pdf:
 suivant: mers-et-oceans
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-En 1991, beaucoup pensent que la démocratie libérale va s'étendre partout et que l'histoire est apaisée. Trente ans plus tard, le monde est multipolaire, les conflits sont nombreux et l'Europe doute. Que s'est-il passé ?
+En 1991, la guerre froide est terminée. Beaucoup annoncent une ère de paix, de démocratie et de mondialisation heureuse. Trente ans plus tard, le monde est traversé par le terrorisme, des guerres, la montée de la Chine et le retour de la guerre en Europe. Ce chapitre explique ces nouvelles formes de conflictualité, l'évolution de l'Union européenne, et celle de la République française depuis 1990.
 
-## L'idée : l'orchestre sans chef
+## L'idée : la partie d'échecs à plusieurs joueurs
 
-Un orchestre perd son chef. Un premier violon prend la direction quelque temps, puis d'autres musiciens réclament leur part, certains jouent fort pour couvrir les autres, d'autres quittent la salle. Le monde après 1991 ressemble à cet orchestre.
+La guerre froide se jouait à deux. Depuis 1991, d'autres joueurs s'assoient à la table : la Chine, l'Union européenne, la Russie qui revient, des puissances régionales, et même des acteurs qui ne sont pas des États, comme les groupes terroristes. Les règles deviennent floues.
 
-## Un nouvel ordre mondial ?
+## De l'hyperpuissance au monde multipolaire
+
+- Dans les années 1990, les **États-Unis** sont la seule superpuissance : le ministre français Hubert Védrine parle d'**hyperpuissance**. La **guerre du Golfe** (1991), menée sous mandat de l'ONU, semble annoncer un « nouvel ordre mondial ».
+- La **Chine** connaît une croissance spectaculaire après son entrée à l'**OMC** (2001). Elle devient la deuxième économie mondiale vers 2010 et affirme sa puissance militaire.
+- La **Russie** de Vladimir Poutine (au pouvoir depuis 2000) veut restaurer son influence : Tchétchénie, Géorgie (2008), annexion de la **Crimée** (2014), invasion de l'**Ukraine** (24 février 2022).
+
+## Les nouvelles conflictualités
 
 <div class="encadre">
 
-- Années 1990 : **hyperpuissance américaine**, mondialisation accélérée, interventions de l'ONU et de l'OTAN (Golfe 1991, Bosnie, Kosovo).
-- Échecs : génocide des Tutsi (1994), Srebrenica (1995).
-- **11 septembre 2001** : terrorisme islamiste, guerres en Afghanistan (2001) et en Irak (2003).
-- Montée de la **Chine**, retour de la **Russie** (Géorgie 2008, Crimée 2014, invasion de l'**Ukraine** en 2022).
+**Définition.** On parle de **nouvelles conflictualités** pour désigner des conflits qui ne sont plus seulement des guerres entre États : guerres civiles, terrorisme, conflits identitaires, cyberattaques, guerres hybrides.
 
 </div>
-
-## Nouvelles conflictualités
-
-- Guerres civiles, États faillis, terrorisme, cyberattaques, conflits pour les ressources.
-- Acteurs non étatiques : groupes armés, milices, organisations terroristes (Al-Qaïda, Daech).
-
-## L'Union européenne
 
 <div class="etape o">
 
-- **Approfondissement** : Maastricht (1992), euro (1999-2002), traité de Lisbonne (2007).
-- **Élargissement** : 2004 (Europe centrale et orientale), 2007, 2013.
-- Crises : rejet de la Constitution (2005), crise de la dette (2010), migrations (2015), **Brexit** (2020).
+- **Guerres civiles et génocides** : ex-Yougoslavie (1991-1999), **génocide des Tutsi au Rwanda** (1994, environ 800 000 morts), massacre de **Srebrenica** (1995).
+- **Terrorisme islamiste** : attentats du **11 septembre 2001** par Al-Qaïda ; guerres d'**Afghanistan** (2001-2021) et d'**Irak** (2003, sans mandat de l'ONU). Puis l'**État islamique**, en Syrie et en Irak, commet des attentats en Europe : en France, Charlie Hebdo et l'Hyper Cacher (janvier 2015), **13 novembre 2015** à Paris (130 morts), Nice (14 juillet 2016).
+- **Guerre de haute intensité en Europe** : l'invasion de l'Ukraine en 2022 marque le retour d'une guerre entre États sur le continent.
 
 </div>
 
-## La France
+## L'Union européenne : élargir et approfondir
 
-- Évolutions de la Ve République : quinquennat (2000), cohabitations, révision de 2008.
-- Société : parité (2000), PACS (1999), mariage pour tous (2013), débats sur la laïcité, terrorisme (2015).
+- **Traité de Maastricht** (1992) : naissance de l'UE, citoyenneté européenne.
+- **Euro** : monnaie unique en 1999, pièces et billets en 2002.
+- **Élargissement de 2004** aux pays d'Europe centrale et orientale (dix nouveaux membres).
+- **Crises** : rejet du projet de Constitution européenne par la France et les Pays-Bas (2005), crise de la dette grecque (2010), crise migratoire (2015), **Brexit** (référendum 2016, sortie effective en 2020).
+- Face à la pandémie de Covid-19 (2020), l'UE lance pour la première fois un emprunt commun.
+
+## La France depuis 1990
+
+<div class="etape o">
+
+- **Institutions** : quinquennat (référendum de 2000, appliqué en 2002) ; révision de 2008 qui renforce le Parlement.
+- **Société** : parité en politique (2000), Pacs (1999), mariage pour les couples de même sexe (2013).
+- **Engagements extérieurs** : Afghanistan, Mali (opération Serval, 2013), lutte contre l'État islamique.
+- **Tensions** : montée de l'abstention, mouvement des « gilets jaunes » (2018-2019).
+
+</div>
+
+## Document : la résolution 678 de l'ONU
+
+> Le Conseil de sécurité « autorise les États Membres qui coopèrent avec le Gouvernement koweïtien […] à user de tous les moyens nécessaires » pour faire appliquer ses résolutions.
+>
+> <cite>Résolution 678 du Conseil de sécurité de l'ONU, 29 novembre 1990</cite>
+
+**Ce que montre ce document** : pour la première fois depuis la Corée, le Conseil de sécurité autorise l'usage de la force, parce que l'URSS ne bloque plus. La fin de la guerre froide semble permettre à l'ONU de jouer son rôle. En 2003, à l'inverse, les États-Unis attaquent l'Irak **sans** autorisation, ce qui montre les limites de ce « nouvel ordre ».
 
 ## Les pièges
 
-- Élargissement ≠ approfondissement.
-- Multipolaire ≠ apaisé.
-- Le terrorisme est un acteur non étatique.
+- Multipolaire ne signifie pas que les États-Unis ont décliné : ils restent la première puissance militaire et monétaire.
+- Le terrorisme n'est pas né en 2001, mais le 11 septembre en change l'échelle.
+- Le génocide des Tutsi est un génocide reconnu, distinct des autres massacres des années 1990.

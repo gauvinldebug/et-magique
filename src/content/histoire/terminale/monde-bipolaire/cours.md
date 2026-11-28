@@ -14,44 +14,67 @@ pdf:
 suivant: annees-1970-1991
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-Après 1945, deux superpuissances se partagent le monde. Mais au même moment, des dizaines de nouveaux États apparaissent. Comment ces acteurs nouveaux bousculent-ils l'affrontement des deux Grands ?
+Après 1945, deux superpuissances dominent le monde : les États-Unis et l'URSS. Elles s'opposent dans une **guerre froide** qui structure les relations internationales pendant plus de quarante ans. Dans le même temps, les empires coloniaux s'effondrent et de nouveaux États apparaissent. Ce chapitre explique la formation des deux blocs, les crises de la guerre froide, la décolonisation, et la place de la France dans ce monde.
 
-## L'idée : l'échiquier aux nouvelles pièces
+## L'idée : le monde en deux aimants
 
-Deux joueurs s'affrontent sur un échiquier. Mais à chaque tour, de nouvelles pièces apparaissent, qui refusent d'obéir à l'un ou l'autre et jouent leur propre partie. C'est le monde de 1945-1970.
+Imagine deux puissants **aimants** posés sur une table couverte de limaille : chaque grain de fer est attiré vers l'un ou l'autre. Les États-Unis et l'URSS attirent les pays du monde dans leur camp. Quelques grains, les non-alignés, tentent de rester au milieu.
 
-## La guerre froide
-
-<div class="encadre">
-
-- **1947** : doctrine Truman (endiguement), plan Marshall ; doctrine Jdanov.
-- Crises : blocus de Berlin (1948-1949), **guerre de Corée** (1950-1953), mur de Berlin (1961), **crise de Cuba** (1962).
-- Alliances : OTAN (1949), pacte de Varsovie (1955).
-- **Détente** après 1962 : téléphone rouge, traités sur les armes.
-
-</div>
-
-## Les nouveaux acteurs
-
-- **ONU** (1945) : sécurité collective, mais bloquée par le veto.
-- **Décolonisation** : Inde (1947), Indochine (1954), Algérie (1962), Afrique (1960).
-- **Conférence de Bandung** (1955), mouvement des **non-alignés** (Belgrade, 1961).
-- **Chine populaire** (1949, Mao), rupture sino-soviétique (années 1960).
-- **Israël** (1948), guerres israélo-arabes (1948, 1956, 1967), question palestinienne.
-
-## La France
+## La formation des blocs (1947-1949)
 
 <div class="etape o">
 
-- IVe République : reconstruction, construction européenne, guerres coloniales.
-- **1958** : Ve République ; De Gaulle mène une politique d'indépendance (arme nucléaire 1960, retrait du commandement intégré de l'OTAN en 1966, reconnaissance de la Chine en 1964).
+- **1946** : Churchill dénonce le « **rideau de fer** » qui s'abat sur l'Europe.
+- **Mars 1947** : **doctrine Truman** d'**endiguement** du communisme.
+- **Juin 1947** : **plan Marshall**, aide américaine à la reconstruction européenne (13 milliards de dollars). L'URSS le refuse et y répond par la **doctrine Jdanov** (deux camps irréconciliables).
+- **1948-1949** : **blocus de Berlin** et pont aérien.
+- **1949** : création de la **RFA** et de la **RDA** ; création de l'**OTAN** ; première bombe atomique soviétique ; victoire des communistes de **Mao Zedong** en Chine.
 
 </div>
 
+## Les crises et les conflits
+
+- **Corée (1950-1953)** : première guerre « chaude » de la guerre froide, terminée par un armistice sur le 38e parallèle.
+- **Mur de Berlin (1961)** : la RDA ferme la frontière pour stopper l'exode de ses habitants.
+- **Crise de Cuba (octobre 1962)** : découverte de missiles soviétiques à Cuba ; le monde frôle la guerre nucléaire. Elle débouche sur une **détente** (téléphone rouge, 1963 ; traités de limitation des armements).
+- **Vietnam (1955-1975)** : engagement massif américain, contestation dans le monde entier, défaite américaine.
+
+<div class="encadre">
+
+**Définition.** L'**équilibre de la terreur** désigne la situation où chaque superpuissance peut détruire l'autre avec l'arme nucléaire, même après avoir été attaquée. Cette menace mutuelle empêche l'affrontement direct.
+
+</div>
+
+## La décolonisation et le tiers-monde
+
+Entre 1945 et 1975, la plupart des colonies deviennent indépendantes :
+- **Inde et Pakistan** (1947), par la négociation, mais avec une partition sanglante.
+- **Indochine** : guerre contre la France, défaite française à **Diên Biên Phu** (1954).
+- **Algérie** : guerre de 1954 à 1962, indépendance en 1962.
+- **Afrique subsaharienne** : la plupart des colonies françaises et britanniques deviennent indépendantes vers **1960**.
+
+À la **conférence de Bandung** (1955), les nouveaux États d'Asie et d'Afrique dénoncent le colonialisme. Le mouvement des **non-alignés** (Belgrade, 1961) refuse de choisir entre les blocs. L'expression **tiers-monde**, forgée par Alfred Sauvy en 1952, désigne ces pays, souvent pauvres.
+
+## Le Proche-Orient
+
+En **1948**, l'**État d'Israël** est proclamé, à la suite d'un plan de partage de la Palestine voté par l'ONU (1947). Les pays arabes voisins l'attaquent ; des centaines de milliers de Palestiniens fuient ou sont chassés (la **Nakba**, « catastrophe »). Les guerres se succèdent (1956, 1967, 1973). Le conflit est aussi pris dans la guerre froide : les États-Unis soutiennent Israël, l'URSS plusieurs pays arabes.
+
+## La France dans ce monde
+
+La France, affaiblie, est membre de l'**OTAN** et participe à la construction européenne. De Gaulle (président de 1959 à 1969) veut une **politique d'indépendance** : arme nucléaire française (1960), retrait du commandement intégré de l'OTAN (1966), reconnaissance de la Chine communiste (1964).
+
+## Document : le discours de Fulton
+
+> « De Stettin dans la Baltique jusqu'à Trieste dans l'Adriatique, un rideau de fer est descendu à travers le continent. »
+>
+> <cite>Winston Churchill, discours de Fulton (États-Unis), 5 mars 1946</cite>
+
+**Ce que montre ce document** : moins d'un an après la victoire commune, l'ancien Premier ministre britannique dénonce la domination soviétique sur l'Europe de l'Est. L'image du « rideau de fer » s'impose pour désigner la coupure de l'Europe. Le discours, prononcé aux États-Unis, appelle les Américains à s'engager durablement en Europe.
+
 ## Les pièges
 
-- Bipolaire, mais avec de nombreux acteurs autonomes.
-- Détente ≠ fin de la guerre froide.
-- La Chine communiste n'est pas un simple satellite de l'URSS.
+- La guerre froide n'oppose pas seulement deux armées : c'est un affrontement d'idéologies, d'économies, de cultures.
+- La décolonisation n'est pas un simple « effet » de la guerre froide, même si les deux Grands s'y impliquent.
+- Le tiers-monde n'est pas un bloc uni : ses pays ont des régimes et des alliances très différents.
