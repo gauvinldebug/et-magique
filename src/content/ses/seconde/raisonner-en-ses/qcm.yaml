@@ -1,0 +1,46 @@
+questions:
+- question: Un coefficient multiplicateur de 0,8 correspond à…
+  choix:
+  - une baisse de 20 %
+  - une hausse de 80 %
+  - une baisse de 80 %
+  - une hausse de 8 %
+  bonne: 0
+  explication: 1 − 0,8 = 0,2, soit −20 %.
+  revoir: cours
+- question: Quelle discipline étudie la conquête et l'exercice du pouvoir ?
+  choix:
+  - La science politique
+  - La sociologie
+  - La science économique
+  - La démographie
+  bonne: 0
+  explication: Le pouvoir est l'objet du politiste.
+  revoir: cours
+- question: La médiane d'une série…
+  choix:
+  - la partage en deux moitiés
+  - est toujours égale à la moyenne
+  - est la valeur la plus fréquente
+  - est la plus grande valeur
+  bonne: 0
+  explication: Autant de valeurs au-dessus qu'en dessous.
+  revoir: cours
+- question: Un entretien long avec quelques personnes relève de…
+  choix:
+  - l'enquête qualitative
+  - l'enquête quantitative
+  - la comptabilité nationale
+  - l'expérience de laboratoire
+  bonne: 0
+  explication: On cherche le sens que les personnes donnent à leurs actes.
+  revoir: cours
+- question: Un indice de 130 en 2024, base 100 en 2015, signifie…
+  choix:
+  - une hausse de 30 % depuis 2015
+  - une hausse de 130 %
+  - une valeur de 130 €
+  - une baisse de 30 %
+  bonne: 0
+  explication: 130 − 100 = 30 %.
+  revoir: cours

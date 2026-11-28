@@ -1,0 +1,46 @@
+questions:
+- question: Quand le prix augmente, la quantité demandée…
+  choix:
+  - diminue
+  - augmente
+  - ne change pas
+  - double
+  bonne: 0
+  explication: La courbe de demande est décroissante.
+  revoir: cours
+- question: Au-dessus du prix d'équilibre, il y a…
+  choix:
+  - un excédent d'offre
+  - une pénurie
+  - un équilibre
+  - une hausse de la demande
+  bonne: 0
+  explication: L'offre dépasse la demande.
+  revoir: cours
+- question: Une hausse des revenus des ménages, pour la plupart des biens…
+  choix:
+  - déplace la demande vers la droite
+  - déplace l'offre vers la gauche
+  - baisse le prix
+  - ne change rien
+  bonne: 0
+  explication: Les acheteurs veulent plus à chaque prix.
+  revoir: cours
+- question: L'atomicité signifie…
+  choix:
+  - beaucoup d'acheteurs et de vendeurs
+  - un produit identique
+  - une information complète
+  - la liberté d'entrer
+  bonne: 0
+  explication: Aucun acteur ne pèse seul sur le prix.
+  revoir: cours
+- question: Un prix plafond fixé sous l'équilibre provoque…
+  choix:
+  - une pénurie
+  - un excédent
+  - une baisse de la demande
+  - une hausse de l'offre
+  bonne: 0
+  explication: La demande dépasse l'offre.
+  revoir: cours

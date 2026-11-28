@@ -1,0 +1,49 @@
+exercices:
+- titre: Taux de chômage
+  difficulte: 1
+  type: application
+  enonce: Une région compte 400 000 actifs dont 32 000 chômeurs. Calculer le taux de chômage.
+  indice: Chômeurs / actifs.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 32 000 / 400 000 × 100 = 8 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le taux de chômage est de 8 %.</mark>
+- titre: Capital humain ou signal
+  difficulte: 2
+  type: methode
+  enonce: Une entreprise recrute un diplômé d'école de commerce pour un poste où il n'utilisera presque rien de ce qu'il a appris. Quelle théorie l'explique le mieux ?
+  indice: Ce que le diplôme montre.
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: Les compétences acquises servent peu. Le diplôme indique surtout que la personne est capable de réussir et de s'organiser.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est la théorie du signal.</mark>
+- titre: Même diplôme, autre destin
+  difficulte: 2
+  type: methode
+  enonce: Deux amis ont le même master. L'un, fils de cadre, trouve un emploi en un mois ; l'autre, fille d'ouvrier, en six mois. Proposer des explications.
+  indice: Pense au réseau et au genre.
+  etapes:
+  - type: methode
+    titre: Pistes
+    texte: Le réseau familial, la connaissance des codes du recrutement, d'éventuelles discriminations liées au genre ou au nom.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le diplôme ne neutralise pas l'origine sociale ni le genre.</mark>
+- titre: Le diplôme suffit
+  difficulte: 3
+  type: piege
+  enonce: « Avec un bac+5, on est sûr d'avoir un bon emploi. » Discuter.
+  indice: Filière, conjoncture, déclassement.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Transformer une probabilité en certitude.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le diplôme augmente fortement les chances, mais filière, conjoncture et origine comptent aussi.</mark>

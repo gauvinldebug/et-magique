@@ -1,0 +1,49 @@
+exercices:
+- titre: Norme ou valeur
+  difficulte: 1
+  type: application
+  enonce: 'Classer : le respect d''autrui ; ne pas couper la parole ; l''honnêteté ; rendre l''argent trop perçu.'
+  indice: La valeur est un idéal, la norme une règle.
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Valeurs : respect d''autrui, honnêteté. Normes : ne pas couper la parole, rendre l''argent trop perçu.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque norme traduit une valeur dans un comportement concret.</mark>
+- titre: Primaire ou secondaire
+  difficulte: 1
+  type: application
+  enonce: Une jeune infirmière apprend à l'hôpital à garder son calme face à la douleur des patients. De quel type de socialisation s'agit-il ?
+  indice: À quel âge, dans quelle instance ?
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: Elle est adulte, elle apprend les codes d'un métier.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est une socialisation secondaire, professionnelle.</mark>
+- titre: Des goûts différents
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi un adolescent peut-il écouter du rap avec ses amis et de la musique classique avec sa grand-mère ?
+  indice: Lahire.
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: Il est socialisé par plusieurs instances (pairs, famille) qui transmettent des goûts différents. Il les mobilise selon le contexte.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La pluralité des instances produit des individus aux dispositions multiples.</mark>
+- titre: C'est naturel
+  difficulte: 3
+  type: piege
+  enonce: « Les garçons aiment naturellement les voitures. » Discuter.
+  indice: Qui offre les jouets ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Prendre un goût appris pour un trait inné.
+  - type: conc
+    titre: Correction
+    texte: <mark>Ces préférences se construisent par une socialisation différenciée dès la petite enfance.</mark>

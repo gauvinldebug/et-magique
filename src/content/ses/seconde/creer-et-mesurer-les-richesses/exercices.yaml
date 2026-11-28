@@ -1,0 +1,55 @@
+exercices:
+- titre: Valeur ajoutée
+  difficulte: 1
+  type: application
+  enonce: Une entreprise vend pour 500 000 € de meubles. Elle a acheté 200 000 € de bois, 30 000 € d'énergie et 20 000 € de vernis. Calculer sa valeur ajoutée.
+  indice: Soustrais les consommations intermédiaires.
+  etapes:
+  - type: calcul
+    titre: Consommations intermédiaires
+    texte: 200 000 + 30 000 + 20 000 = 250 000 €.
+  - type: calcul
+    titre: Valeur ajoutée
+    texte: 500 000 − 250 000 = 250 000 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La valeur ajoutée est de 250 000 €.</mark>
+- titre: Marchand ou non
+  difficulte: 1
+  type: application
+  enonce: 'Classer : une coupe chez le coiffeur, un cours au lycée public, un repas aux Restos du cœur, un repas cuisiné pour sa famille.'
+  indice: Qui produit, à quel prix ?
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Coiffeur : marchand. Lycée public : non marchand (administration). Restos du cœur : non marchand (association). Repas familial : production domestique.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Seuls les trois premiers sont comptés dans le PIB.</mark>
+- titre: Croissance réelle
+  difficulte: 2
+  type: methode
+  enonce: Le PIB en valeur passe de 2 000 à 2 080 milliards d'euros. Les prix ont augmenté de 2,5 %. Calculer la croissance en volume.
+  indice: Divise les coefficients.
+  etapes:
+  - type: calcul
+    titre: Coefficient en valeur
+    texte: 2 080 / 2 000 = 1,04.
+  - type: calcul
+    titre: En volume
+    texte: 1,04 / 1,025 ≈ 1,0146.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La croissance en volume est d'environ 1,5 %.</mark>
+- titre: La tempête
+  difficulte: 3
+  type: piege
+  enonce: « Une tempête qui détruit des toits enrichit le pays puisque le PIB augmente. » Discuter.
+  indice: Ce que le PIB compte et ce qu'il oublie.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Le PIB compte la reconstruction mais pas la destruction du patrimoine.
+  - type: conc
+    titre: Correction
+    texte: '<mark>On produit plus, mais seulement pour retrouver ce qu''on avait : le pays n''est pas plus riche.</mark>'
