@@ -51,6 +51,21 @@ Chaque transformation du métabolisme est accélérée par une **enzyme**, une p
 
 Les enzymes sont fabriquées à partir des gènes de la cellule. Mais le milieu compte aussi : une levure respire en présence de dioxygène et fermente sans lui.
 
+## Document : l'élodée à la lumière et à l'obscurité
+
+On place une plante aquatique, l'élodée, dans une enceinte remplie d'eau, avec une sonde qui mesure en continu la concentration en dioxygène. On alterne des périodes d'éclairage et d'obscurité.
+
+| Condition | Concentration en dioxygène |
+|---|---|
+| lumière | elle augmente |
+| obscurité | elle diminue lentement |
+
+**Ce que montre ce document** : à la lumière, la photosynthèse produit plus de dioxygène que la respiration n'en consomme. À l'obscurité, la photosynthèse s'arrête, mais la respiration continue : la plante consomme du dioxygène, comme un animal. Une cellule chlorophyllienne fait donc les deux.
+
+## Retour au problème
+
+<mark>La feuille est autotrophe</mark> : avec l'énergie de la lumière, elle fabrique sa matière organique à partir de dioxyde de carbone, d'eau et de sels minéraux. La levure est hétérotrophe : elle doit prélever de la matière organique toute faite, comme le sucre, pour en tirer énergie et matériaux. La différence tient aux enzymes que leurs gènes leur permettent de fabriquer.
+
 ## Les pièges
 
 - Les plantes respirent, jour et nuit.

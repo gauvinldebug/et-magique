@@ -56,6 +56,16 @@ Malgré ce faible rendement, la photosynthèse nourrit presque tous les êtres v
 
 La matière organique fabriquée par les plantes est mangée, décomposée, et son carbone retourne dans l'air par la respiration. Mais dans certaines conditions (manque d'oxygène, enfouissement rapide), elle s'accumule : en millions d'années, elle se transforme en charbon, pétrole ou gaz. Brûler ces combustibles, c'est libérer en quelques décennies le carbone stocké pendant des millions d'années.
 
+## Document : le saule de Van Helmont
+
+Dans la première moitié du XVIIe siècle, Jan Baptist Van Helmont plante une jeune pousse de saule de 5 livres dans un pot contenant 200 livres de terre séchée. Pendant cinq ans, il n'ajoute que de l'eau de pluie. Au bout de ce temps, le saule pèse environ 169 livres. La terre, séchée et repesée, n'a perdu qu'environ 2 onces, quelques dizaines de grammes.
+
+**Ce que montre ce document** : la matière de l'arbre ne vient presque pas du sol. Van Helmont en conclut qu'elle vient de l'eau. Il se trompe à moitié : il ignore le rôle de l'air, que l'on découvrira au siècle suivant.
+
+## Retour au problème
+
+<mark>La matière du chêne vient surtout du dioxyde de carbone de l'air</mark>, combiné à l'eau par la photosynthèse, grâce à l'énergie de la lumière. Le sol ne fournit que l'eau et quelques sels minéraux : c'est pour ça qu'il n'a presque pas diminué.
+
 ## Les pièges
 
 - La masse de la plante vient de l'air (CO₂) et de l'eau, pas de la terre.

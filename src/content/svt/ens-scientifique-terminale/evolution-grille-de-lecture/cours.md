@@ -50,6 +50,16 @@ Le même mécanisme explique les insectes résistants aux insecticides et les ma
 
 Un caractère peut être avantageux d'un côté et coûteux de l'autre. Les grandes cornes d'un cerf l'aident à attirer les femelles mais le gênent pour fuir. La sélection ne produit pas le meilleur organisme possible : elle conserve ce qui marche assez bien dans un milieu donné.
 
+## Document : l'expérience de Lenski
+
+Depuis 1988, l'équipe de Richard Lenski cultive douze populations de la bactérie *E. coli*, à partir d'un même ancêtre. Chaque jour, une petite partie de chaque culture est transférée dans un milieu neuf, contenant du glucose et du citrate. Normalement, *E. coli* ne sait pas utiliser le citrate quand il y a du dioxygène. Vers la 31 500ᵉ génération, en 2003, une des douze populations se met à l'utiliser.
+
+**Ce que montre ce document** : l'évolution s'observe en direct. La nouveauté n'est apparue que dans une population sur douze, après plusieurs mutations successives. Comme des échantillons sont congelés régulièrement, les chercheurs ont pu « rejouer » l'histoire depuis différents moments.
+
+## Retour au problème
+
+<mark>L'évolution ne dessine pas : elle modifie ce qui existe déjà.</mark> Chez les poissons ancêtres, le nerf passait directement près du vaisseau. Quand le cou s'est allongé au fil des générations, le nerf a dû s'allonger avec lui, sans pouvoir changer de trajet. Le résultat fonctionne, mais aucun ingénieur ne l'aurait conçu ainsi.
+
 ## Les pièges
 
 - L'évolution n'a pas de but et ne prévoit rien.

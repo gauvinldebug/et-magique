@@ -74,6 +74,23 @@ Une mauvaise séparation des chromosomes (en anaphase I ou II) donne des gamète
 
 Un crossing-over inégal entre chromosomes mal alignés peut aussi **dupliquer un gène** : c'est une source de nouveaux gènes (familles multigéniques).
 
+## Document : le croisement de Morgan
+
+Thomas Hunt Morgan et son équipe croisent des drosophiles. Une femelle hétérozygote, au corps gris et aux ailes longues, est croisée avec un mâle au corps noir et aux ailes vestigiales, homozygote récessif pour les deux gènes.
+
+| Phénotype des descendants | Proportion |
+|---|---|
+| gris, ailes longues (parental) | environ 41,5 % |
+| noir, ailes vestigiales (parental) | environ 41,5 % |
+| gris, ailes vestigiales (recombiné) | environ 8,5 % |
+| noir, ailes longues (recombiné) | environ 8,5 % |
+
+**Ce que montre ce document** : les deux phénotypes parentaux dominent, donc les deux gènes sont **liés**, sur le même chromosome. Les 17 % de recombinés viennent de crossing-over pendant la méiose de la femelle. Plus deux gènes sont éloignés sur le chromosome, plus ce pourcentage est élevé.
+
+## Retour au problème
+
+<mark>La méiose brasse les chromosomes de deux façons</mark> : chaque paire se répartit au hasard, ce qui donne déjà plus de 8 millions de combinaisons chez l'humain, et les crossing-over échangent des morceaux entre chromosomes d'une même paire. La fécondation réunit ensuite deux gamètes au hasard : deux enfants des mêmes parents ne reçoivent pratiquement jamais la même combinaison.
+
 ## Les pièges
 
 - La méiose donne **quatre** cellules haploïdes, la mitose **deux** cellules diploïdes.

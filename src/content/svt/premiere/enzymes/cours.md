@@ -60,6 +60,16 @@ Le substrat se fixe dans le **site actif**, une petite poche formée par quelque
 
 Une cellule contient des milliers d'enzymes différentes, chacune catalysant une étape d'une chaîne de réactions (**métabolisme**). L'absence d'une seule enzyme, à cause d'une mutation, peut bloquer une chaîne entière : c'est le cas de nombreuses maladies métaboliques (phénylcétonurie, par exemple).
 
+## Document : la buse de Réaumur
+
+En 1752, René-Antoine Ferchault de Réaumur fait avaler à une buse de petits tubes de métal percés de trous, remplis de viande. L'oiseau les régurgite quelques heures plus tard. Le métal n'est pas écrasé, mais la viande à l'intérieur est en partie dissoute. Une génération plus tard, Lazzaro Spallanzani obtient la même digestion dans un récipient, avec du suc gastrique prélevé.
+
+**Ce que montre ce document** : le tube protège la viande de tout broyage, et pourtant elle est digérée. La digestion est donc une transformation **chimique**, réalisée par une substance du suc gastrique. On sait aujourd'hui qu'il s'agit d'enzymes, comme la pepsine.
+
+## Retour au problème
+
+<mark>Les enzymes accélèrent les réactions sans être consommées</mark>. L'amylase de la salive reconnaît l'amidon grâce à la forme de son site actif et le découpe en sucres en quelques secondes. Chaque enzyme ne catalyse qu'une réaction, sur un seul type de molécule : c'est ce qui permet à la cellule de faire chaque chose au bon endroit.
+
 ## Les pièges
 
 - Enzyme **non consommée**, réutilisée.

@@ -55,6 +55,16 @@ Un vaccin présente au système immunitaire un pathogène inactivé, un morceau 
 
 Quand une grande partie de la population est vaccinée, le pathogène circule mal : même les personnes qui ne peuvent pas être vaccinées sont protégées. C'est la **protection collective**.
 
+## Document : la boîte de Fleming
+
+En 1928, Alexander Fleming retrouve une boîte de culture de staphylocoques contaminée par une moisissure, *Penicillium*. Tout autour de la moisissure, une zone claire : les bactéries n'y ont pas poussé, ou ont été détruites. Plus loin, les colonies sont normales.
+
+**Ce que montre ce document** : la moisissure produit une substance qui diffuse dans la gélose et tue les bactéries. Fleming l'appelle **pénicilline**. Purifiée au début des années 1940, elle devient le premier antibiotique utilisé à grande échelle. Fleming avertit dès 1945 que les bactéries pourraient devenir résistantes si on l'utilise mal.
+
+## Retour au problème
+
+<mark>Un microbe devient dangereux quand il se multiplie là où il ne devrait pas, ou produit des toxines.</mark> On s'en protège par l'hygiène, par la vaccination, qui prépare le système immunitaire, et par les antibiotiques contre les bactéries. Ces derniers doivent être utilisés seulement quand il le faut, sinon ils sélectionnent les bactéries résistantes.
+
 ## Les pièges
 
 - Pas d'antibiotiques contre les virus.

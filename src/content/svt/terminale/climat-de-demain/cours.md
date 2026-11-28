@@ -62,6 +62,22 @@ Conséquences : élévation du niveau de la mer (dilatation de l'eau, fonte des 
 - **Atténuation** : réduire les émissions (sobriété, efficacité énergétique, énergies bas carbone) et préserver les puits de carbone (forêts, sols, océans).
 - **Adaptation** : se préparer aux changements inévitables (digues, cultures adaptées, urbanisme contre les canicules).
 
+## Document : la courbe de Keeling
+
+En 1958, Charles David Keeling commence à mesurer en continu le CO₂ de l'air au sommet du Mauna Loa, à Hawaï, loin des villes. Les mesures continuent depuis, sans interruption majeure.
+
+| Année | CO₂ (moyenne annuelle) |
+|---|---|
+| 1958 | environ 315 ppm |
+| 1990 | environ 355 ppm |
+| 2023 | environ 420 ppm |
+
+**Ce que montre ce document** : le CO₂ augmente chaque année, et de plus en plus vite. La courbe montre aussi une petite oscillation annuelle : au printemps et en été, la végétation de l'hémisphère nord absorbe du CO₂ et la concentration baisse un peu, puis elle remonte en hiver.
+
+## Retour au problème
+
+<mark>Le réchauffement vient surtout des gaz à effet de serre émis par les activités humaines</mark>, d'abord le CO₂ des combustibles fossiles. Plus il y en a, plus l'atmosphère retient l'énergie rayonnée par la Terre. Les modèles prévoient la suite selon les scénarios d'émissions : le réchauffement à venir dépend de ce que nous émettrons.
+
 ## Les pièges
 
 - L'effet de serre naturel est **nécessaire** à la vie ; c'est son **renforcement** qui pose problème.

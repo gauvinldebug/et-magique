@@ -68,6 +68,16 @@ Les cellules dendritiques qui ont capturé un microbe partent ensuite vers les g
 
 L'ibuprofène et l'aspirine bloquent la fabrication des prostaglandines : ils réduisent douleur, fièvre et gonflement. Ils soulagent, mais ne détruisent pas le pathogène, et un usage inadapté peut freiner la défense.
 
+## Document : l'épine de Metchnikoff
+
+En 1882, Élie Metchnikoff observe au microscope des larves d'étoile de mer, transparentes. Il y plante une petite épine de rosier. Le lendemain, l'épine est entourée d'une masse de cellules mobiles, venues de tout le corps de la larve.
+
+**Ce que montre ce document** : l'organisme réagit à un corps étranger en y attirant des cellules qui l'entourent et tentent de l'englober. Metchnikoff nomme ce mécanisme la **phagocytose**, ce qui lui vaut le prix Nobel en 1908.
+
+## Retour au problème
+
+<mark>Les cellules de l'immunité innée arrivent en quelques heures</mark>, sans avoir besoin de reconnaître le microbe précis. Les vaisseaux se dilatent et laissent passer plasma et cellules : rougeur, chaleur, gonflement, douleur. Les phagocytes éliminent les microbes, et la plaie guérit.
+
 ## Les pièges
 
 - Innée : **rapide**, **présente dès la naissance**, **non spécifique** d'un pathogène précis.

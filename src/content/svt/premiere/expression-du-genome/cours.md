@@ -58,6 +58,21 @@ Le phénotype se lit à plusieurs échelles :
 
 Le phénotype dépend aussi de l'**environnement** : altitude, alimentation, exposition au soleil modifient l'expression des gènes.
 
+## Document : suivre l'ARN avec un marqueur radioactif
+
+Dans les années 1960, on fournit pendant quelques minutes à des cellules un précurseur radioactif de l'ARN, l'uracile marqué. Puis on les replace dans un milieu normal, et on repère où se trouve la radioactivité au cours du temps.
+
+| Moment | Où est la radioactivité ? |
+|---|---|
+| juste après le marquage | dans le noyau |
+| une à deux heures plus tard | surtout dans le cytoplasme |
+
+**Ce que montre ce document** : l'ARN est fabriqué dans le noyau, au contact de l'ADN, puis il en sort et passe dans le cytoplasme. C'est l'**ARN messager**, la copie de travail d'un gène.
+
+## Retour au problème
+
+L'ADN reste dans le noyau comme un livre qu'on ne prête pas. <mark>La cellule en recopie un passage, l'ARN messager</mark>, qui sort dans le cytoplasme ; les ribosomes le lisent et assemblent la protéine. Une cellule de l'œil et une cellule du muscle ont le même ADN, mais ne transcrivent pas les mêmes gènes.
+
 ## Les pièges
 
 - Transcription : **noyau**, ADN vers ARN. Traduction : **cytoplasme**, ARN vers protéine.

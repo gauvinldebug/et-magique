@@ -62,6 +62,16 @@ Les humains tirent des écosystèmes des **services** :
 
 Une **gestion durable** (agroécologie, aires protégées, corridors écologiques) cherche à utiliser ces services sans détruire l'écosystème qui les rend.
 
+## Document : les loups de Yellowstone
+
+En 1995, après soixante-dix ans d'absence, des loups sont réintroduits dans le parc de Yellowstone, aux États-Unis. Les années suivantes, les chercheurs observent : les wapitis, proies des loups, sont moins nombreux et évitent certaines vallées. Dans ces vallées, les saules et les trembles repoussent le long des rivières, et les castors reviennent.
+
+**Ce que montre ce document** : un seul maillon ajouté en haut de la chaîne alimentaire modifie tout l'écosystème, jusqu'à la végétation et aux berges. Les scientifiques discutent encore de l'ampleur de ces effets, qui varie selon les endroits, mais l'enchaînement est bien observé.
+
+## Retour au problème
+
+<mark>La forêt recycle elle-même sa matière</mark> : les producteurs captent l'énergie du Soleil, les consommateurs s'en nourrissent, les décomposeurs rendent les minéraux au sol. Ce réseau fournit bois, eau filtrée et sols fertiles. Si on retire ou ajoute une espèce, l'équilibre se déplace, parfois loin.
+
 ## Les pièges
 
 - Énergie : **flux** (perdue à chaque étape). Matière : **cycle** (recyclée).

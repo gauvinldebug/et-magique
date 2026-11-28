@@ -61,6 +61,21 @@ Le déclencheur est astronomique : les **paramètres orbitaux** de la Terre (for
 
 Sur ces longues durées, c'est le **cycle du carbone géologique** (volcanisme, altération, enfouissement de matière organique) qui pilote le climat.
 
+## Document : les pollens de la Grande Pile
+
+Dans les Vosges, la tourbière de la Grande Pile a accumulé des sédiments sans interruption pendant plus de 100 000 ans. En 1978, la palynologue Geneviève Woillard compte, couche par couche, les grains de pollen qui y sont piégés.
+
+| Période | Pollens dominants | Paysage reconstitué |
+|---|---|---|
+| glaciaire | graminées, armoises | steppe froide, presque sans arbres |
+| interglaciaire | chêne, noisetier, orme | forêt tempérée |
+
+**Ce que montre ce document** : chaque plante a des exigences de température et d'humidité. En identifiant les pollens d'une couche, on reconstitue la végétation, donc le climat, de l'époque. Les forêts reviennent quand le climat se réchauffe et reculent quand il se refroidit.
+
+## Retour au problème
+
+Sans thermomètre, <mark>on lit le climat dans des archives naturelles</mark> : les pollens, le $\delta^{18}\mathrm{O}$ des glaces et des coquilles, les bulles d'air piégées, les roches glaciaires abandonnées loin des glaciers actuels. Pour des temps très anciens, comme le Crétacé sans glace, on utilise les fossiles et les roches sédimentaires.
+
 ## Les pièges
 
 - δ¹⁸O : glace basse = froid ; carbonates hauts = froid.

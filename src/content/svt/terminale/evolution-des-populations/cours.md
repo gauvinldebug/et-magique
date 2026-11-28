@@ -72,6 +72,21 @@ Quand deux populations d'une même espèce sont **isolées** (barrière géograp
 
 Une espèce est donc une population d'individus qui peuvent se reproduire entre eux et dont les descendants sont fertiles. Cette définition a ses limites (bactéries, espèces fossiles, hybrides).
 
+## Exemple guidé
+
+Dans une population de 1 000 individus, on compte 360 $AA$, 480 $Aa$ et 160 $aa$. La population est-elle à l'équilibre de Hardy-Weinberg ?
+
+1. **Les fréquences des génotypes** : $f(AA) = 0{,}36$, $f(Aa) = 0{,}48$, $f(aa) = 0{,}16$.
+2. **La fréquence de l'allèle $A$** : $p = f(AA) + \dfrac{f(Aa)}{2} = 0{,}36 + 0{,}24 = 0{,}60$. Donc $q = 0{,}40$.
+3. **Les fréquences attendues** : $p^2 = 0{,}36$, $2pq = 0{,}48$, $q^2 = 0{,}16$.
+4. **La comparaison** : les valeurs observées et attendues sont identiques. <mark>La population est à l'équilibre</mark> : rien ne semble modifier les fréquences.
+
+Si l'on avait trouvé 0,50 de $AA$, 0,20 de $Aa$ et 0,30 de $aa$, avec la même valeur de $p$, l'écart aux attentes aurait signalé une force évolutive, par exemple une sélection contre les hétérozygotes ou des unions entre apparentés.
+
+## Retour au problème
+
+<mark>Sans force évolutive, les fréquences ne changeraient pas</mark> : c'est ce que dit le modèle de Hardy-Weinberg. Dans la réalité, la sélection naturelle, la dérive génétique, les mutations et les migrations les font varier de génération en génération.
+
 ## Les pièges
 
 - $p + q = 1$ pour les allèles, $p^2 + 2pq + q^2 = 1$ pour les génotypes.

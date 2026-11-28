@@ -46,6 +46,23 @@ Chez les eucaryotes, l'ADN est dans le noyau, associé à des protéines, sous f
 
 C'est aussi ce qui permet la **transgenèse** : on transfère un gène d'une espèce dans une autre, qui fabrique alors la protéine correspondante. Les bactéries qui produisent l'insuline humaine pour les diabétiques en sont un exemple.
 
+## Document : l'expérience de Griffith
+
+En 1928, Frederick Griffith travaille sur deux souches de pneumocoques, une bactérie : la souche S tue les souris, la souche R est inoffensive. Il injecte différents mélanges à des souris.
+
+| Injection | Résultat |
+|---|---|
+| bactéries S vivantes | la souris meurt |
+| bactéries R vivantes | la souris survit |
+| bactéries S tuées par la chaleur | la souris survit |
+| R vivantes + S tuées | la souris meurt, on retrouve des S vivantes dans son sang |
+
+**Ce que montre ce document** : quelque chose venant des bactéries S mortes a transformé les R en S, de façon héréditaire. En 1944, Oswald Avery et son équipe montrent que ce « principe transformant » est l'**ADN**.
+
+## Retour au problème
+
+<mark>L'ADN est le même langage chez tous les êtres vivants</mark> : quatre nucléotides, et le même code pour passer des gènes aux protéines. Quand on insère le gène humain de l'insuline dans une bactérie, elle le lit comme ses propres gènes et fabrique la protéine humaine.
+
 ## Les pièges
 
 - Un gène est un morceau d'ADN, pas une protéine.

@@ -50,6 +50,21 @@ Trop d'engrais : les nitrates en excès partent vers les rivières et favorisent
 
 Pistes plus durables : rotation des cultures, couverts végétaux entre deux récoltes, haies, apport de matière organique, lutte biologique contre les ravageurs.
 
+## Document : l'essai de Broadbalk
+
+Depuis 1843, à Rothamsted, en Angleterre, on cultive du blé sur le même champ, découpé en parcelles. Certaines n'ont jamais reçu d'engrais, d'autres reçoivent chaque année de l'azote, du phosphore et du potassium. C'est la plus ancienne expérience agricole encore en cours.
+
+| Parcelle | Rendement en blé (ordre de grandeur) |
+|---|---|
+| sans engrais depuis 1843 | environ 1 tonne par hectare |
+| avec engrais azoté et minéral | plusieurs tonnes par hectare |
+
+**Ce que montre ce document** : sans apport, le rendement reste bas, car chaque récolte emporte l'azote et les minéraux contenus dans les grains. Le sol ne se recharge qu'avec la lente décomposition de ce qui reste au champ. Avec des engrais, on rend au sol ce que la récolte a exporté.
+
+## Retour au problème
+
+Dans la forêt, les feuilles et le bois mort tombent sur place : <mark>la matière retourne au sol</mark>, où les décomposeurs libèrent l'azote et les minéraux. Le cycle est fermé. Dans le champ, on exporte la récolte : le cycle est ouvert, et il faut compenser par des engrais, du fumier ou des légumineuses qui fixent l'azote de l'air.
+
 ## Les pièges
 
 - Récolter, c'est exporter de la matière et des éléments minéraux.

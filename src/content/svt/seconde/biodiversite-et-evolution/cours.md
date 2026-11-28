@@ -55,6 +55,21 @@ Les **mutations** créent de nouveaux allèles, au hasard. Ensuite, la fréquenc
 
 Une espèce rassemble des individus qui peuvent se reproduire entre eux et avoir une descendance fertile. Le cheval et l'âne donnent un mulet, stérile : ce sont deux espèces différentes.
 
+## Document : les expériences de Kettlewell
+
+Dans les années 1950, le biologiste Bernard Kettlewell relâche des phalènes du bouleau marquées, des claires et des sombres, puis en recapture une partie quelques jours plus tard.
+
+| Bois | Sombres recapturées | Claires recapturées |
+|---|---|---|
+| près de Birmingham, troncs noircis par la suie | environ 27 % | environ 13 % |
+| dans le Dorset, troncs clairs couverts de lichens | environ 6 % | environ 12 % |
+
+**Ce que montre ce document** : dans chaque bois, les papillons les moins visibles sur les troncs survivent mieux. Les oiseaux mangent surtout ceux qui contrastent. La couleur ne change pas pendant la vie du papillon : elle est héritée de ses parents.
+
+## Retour au problème
+
+Les papillons n'ont pas changé de couleur pour se cacher. <mark>Les sombres existaient déjà</mark>, à cause d'une mutation. Sur les troncs noircis, ils ont été moins mangés, ont laissé plus de descendants, et leur fréquence a augmenté : c'est la sélection naturelle. Quand l'air s'est assaini, les claires sont redevenues majoritaires.
+
 ## Les pièges
 
 - La sélection trie, elle ne crée pas : les mutations viennent d'abord, au hasard.

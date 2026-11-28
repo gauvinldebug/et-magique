@@ -47,6 +47,21 @@ Un noyau radioactif se désintègre en un noyau fils à un rythme fixe, mesuré 
 
 Les plus vieux minéraux terrestres (des zircons d'Australie) ont environ 4,4 milliards d'années. Les météorites, formées en même temps que la Terre, donnent 4,57 milliards d'années.
 
+## Exemple guidé
+
+Un minéral contient de l'uranium 238, qui se transforme en plomb 206 avec une demi-vie de 4,47 milliards d'années. On mesure autant d'atomes de plomb 206 que d'atomes d'uranium 238 restants. Quel âge a le minéral, si au départ il ne contenait pas de plomb ?
+
+1. **Chaque atome d'uranium désintégré** a donné un atome de plomb 206.
+2. **Autant de plomb que d'uranium** : la moitié des atomes d'uranium initiaux a disparu.
+3. **Une demi-vie s'est écoulée** : le minéral a environ 4,47 milliards d'années.
+4. **Si l'on avait trouvé trois fois plus de plomb que d'uranium**, il resterait un quart de l'uranium : deux demi-vies, soit près de 9 milliards d'années, plus que l'âge de la Terre. On en conclurait que le minéral contenait déjà du plomb au départ.
+
+C'est pour éviter ce piège que Patterson a utilisé des méthodes qui tiennent compte du plomb initial.
+
+## Retour au problème
+
+<mark>Chaque estimation dépendait des connaissances de son époque</mark>. Buffon et Kelvin raisonnaient sur un refroidissement, sans connaître la radioactivité, qui chauffe l'intérieur de la Terre. La radiochronologie, appliquée aux météorites, a donné 4,57 milliards d'années, et cet âge est confirmé par des méthodes indépendantes.
+
 ## Les pièges
 
 - Chaque estimation était fondée sur une méthode, pas sur une simple opinion.

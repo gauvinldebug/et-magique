@@ -57,6 +57,16 @@ Le carbone circule entre des **réservoirs** : atmosphère, océan, biosphère, 
 
 En les brûlant, on renvoie dans l'air, en quelques siècles, du carbone stocké pendant des millions d'années.
 
+## Document : les stromatolithes de Shark Bay
+
+Sur la côte ouest de l'Australie, dans la baie de Shark Bay, des colonnes de roche arrondies émergent à marée basse. Ce sont des **stromatolithes** vivants : des cyanobactéries y forment des tapis qui piègent les sédiments, couche après couche. Elles font la photosynthèse et rejettent du dioxygène. Des stromatolithes fossiles de forme identique existent dans des roches de plus de 3 milliards d'années.
+
+**Ce que montre ce document** : les cyanobactéries actuelles produisent du dioxygène et construisent ces structures. En appliquant le principe d'actualisme, on en déduit que des organismes semblables faisaient déjà la photosynthèse il y a des milliards d'années.
+
+## Retour au problème
+
+<mark>Ce sont des cyanobactéries qui ont changé l'air</mark>, par la photosynthèse. Le dioxygène a d'abord oxydé le fer dissous dans les océans, déposé en fers rubanés, puis il s'est accumulé dans l'atmosphère, à partir d'environ 2,4 milliards d'années. On le sait grâce à ces roches, qui changent de nature à cette époque.
+
 ## Les pièges
 
 - Le dioxygène vient du vivant, pas des volcans.

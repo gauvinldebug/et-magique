@@ -70,6 +70,16 @@ Depuis environ 10 000 ans, l'humain sème les graines des plantes qui l'intéres
 
 Aujourd'hui, les **biotechnologies** accélèrent l'amélioration : croisements contrôlés, hybridation, sélection assistée par marqueurs, transgenèse (OGM), édition du génome. Elles posent des questions de **diversité génétique** : des variétés très uniformes sont plus fragiles face à une maladie nouvelle.
 
+## Document : de la téosinte au maïs
+
+Le maïs a été domestiqué il y a environ 9 000 ans, dans le sud du Mexique, à partir d'une graminée sauvage, la téosinte. L'épi de téosinte porte une dizaine de grains, chacun enfermé dans une enveloppe dure, et l'épi se brise à maturité pour disperser ses grains. L'épi de maïs actuel porte des centaines de grains nus, qui restent attachés.
+
+**Ce que montre ce document** : génération après génération, les agriculteurs ont semé les grains des plantes qui les arrangeaient : grains plus nombreux, plus gros, faciles à récolter. Cette sélection a modifié quelques gènes clés. Le maïs ne peut plus disperser ses graines seul : sans l'humain, il disparaîtrait.
+
+## Retour au problème
+
+<mark>La plante compense son immobilité par son organisation</mark> : d'immenses surfaces d'échange pour capter lumière, eau et sels minéraux, des défenses chimiques contre les herbivores, et des pollinisateurs ou le vent pour se reproduire. La domestication a retenu les variétés utiles à l'humain, au prix de leur dépendance.
+
 ## Les pièges
 
 - Sève **brute** : montante, xylème. Sève **élaborée** : sucres, phloème.

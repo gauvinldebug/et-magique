@@ -61,6 +61,16 @@ Chez l'homme, les spermatozoïdes sont produits en continu à partir de la puber
 
 La sexualité ne se réduit pas à la reproduction. Le plaisir fait intervenir le cerveau et son système de récompense. Une relation sexuelle repose sur le consentement des deux partenaires, libre et qui peut être retiré à tout moment.
 
+## Document : l'expérience de Berthold
+
+En 1849, Arnold Berthold castre de jeunes coqs. Ils ne développent pas de crête, ne chantent pas et ne se battent pas. Chez d'autres coqs castrés, il greffe un testicule ailleurs dans l'abdomen, sans le relier à aucun nerf. Ces coqs-là se développent normalement : crête, chant, comportement de coq.
+
+**Ce que montre ce document** : le testicule agit sur le corps **par le sang**, et non par les nerfs, puisque le testicule greffé n'a aucune connexion nerveuse. On sait aujourd'hui que cette substance est une hormone, la **testostérone**.
+
+## Retour au problème
+
+<mark>Ce sont des hormones qui pilotent la puberté et le cycle</mark>. Le cerveau, par l'hypothalamus et l'hypophyse, commande les testicules ou les ovaires, qui produisent à leur tour testostérone, œstrogènes et progestérone. La contraception hormonale agit sur ce dialogue pour empêcher l'ovulation.
+
 ## Les pièges
 
 - La pilule ne protège pas des IST.

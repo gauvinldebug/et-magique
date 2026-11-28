@@ -57,6 +57,21 @@ La membrane est une **bicouche de lipides** : des molécules qui ont une tête a
 
 Les cellules sont faites surtout d'eau (environ 70 % de leur masse) et de grandes molécules organiques : glucides, lipides, protéines, acides nucléiques (ADN, ARN). Toutes reposent sur le carbone.
 
+## Exemple guidé
+
+Au microscope, au grossissement ×400, une cellule de l'intérieur de la joue mesure 24 mm sur la photographie. Quelle est sa taille réelle ? Une bactérie *E. coli* mesure environ 2 µm : combien de fois est-elle plus petite ?
+
+1. **La taille réelle** : on divise par le grossissement, $\dfrac{24\ \mathrm{mm}}{400} = 0{,}06\ \mathrm{mm}$.
+2. **En micromètres** : $1\ \mathrm{mm} = 1\,000\ \mathrm{µm}$, donc 60 µm.
+3. **La comparaison** : $\dfrac{60}{2} = 30$. La cellule de joue est environ 30 fois plus longue que la bactérie.
+4. **Pour situer** : un ovule humain mesure environ 100 µm, à la limite de ce que l'œil voit sans instrument.
+
+Les tailles des cellules s'étalent sur plusieurs ordres de grandeur, mais presque toutes restent invisibles à l'œil nu : c'est pour ça qu'il a fallu le microscope pour les découvrir.
+
+## Retour au problème
+
+<mark>Toutes les cellules sont délimitées par une membrane plasmique</mark>, une double couche de lipides traversée de protéines. Le microscope a montré des cellules chez les plantes, puis chez les animaux, et l'on a compris que toute cellule naît d'une autre cellule. L'éléphant et le brin d'herbe sont faits des mêmes unités.
+
 ## Les pièges
 
 - Pas de noyau ne veut pas dire pas de cellule : les bactéries sont des cellules.

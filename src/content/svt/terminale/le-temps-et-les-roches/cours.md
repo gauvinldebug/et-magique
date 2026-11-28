@@ -71,6 +71,16 @@ $$
 a = \mathrm{e}^{\lambda t} - 1 \qquad\Longrightarrow\qquad t = \frac{\ln(a + 1)}{\lambda}
 $$
 
+## Document : la discordance de Siccar Point
+
+En 1788, le géologue écossais James Hutton emmène deux amis en bateau jusqu'à Siccar Point, une falaise de la côte est de l'Écosse. On y voit des couches de grès presque verticales, tranchées net, et recouvertes de couches de grès rouge presque horizontales.
+
+**Ce que montre ce document** : les couches du bas se sont déposées à plat, puis ont été basculées par une formation de montagne, puis érodées jusqu'à former une surface plane. Ensuite seulement, de nouvelles couches se sont déposées dessus. Cela demande un temps immense. L'un des compagnons de Hutton écrira que « l'esprit semblait pris de vertige à regarder si loin dans l'abîme du temps ».
+
+## Retour au problème
+
+<mark>Les principes de datation relative donnent l'ordre des événements</mark> : une couche est plus jeune que celle qu'elle recouvre, un filon est plus jeune que les roches qu'il traverse, et les fossiles permettent de comparer des affleurements éloignés. Les âges en millions d'années viennent de la radioactivité, par exemple avec la méthode rubidium-strontium.
+
 ## Les pièges
 
 - Relatif : un **ordre**. Absolu : un **âge**.

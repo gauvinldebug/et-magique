@@ -61,6 +61,22 @@ Les cellules possèdent des enzymes qui détectent et réparent la plupart des l
 
 Les mutations germinales accumulées depuis des millions d'années sont à l'origine de la **diversité des allèles** dans une population, donc de la biodiversité.
 
+## Document : des levures exposées aux UV
+
+On étale des levures *ade2*, qui forment des colonies rouges, sur plusieurs boîtes. On expose les boîtes aux ultraviolets pendant des durées croissantes, puis on les laisse pousser.
+
+| Exposition aux UV | Colonies obtenues |
+|---|---|
+| aucune | nombreuses, toutes rouges |
+| courte | moins nombreuses, quelques colonies blanches |
+| longue | très peu de colonies |
+
+**Ce que montre ce document** : les UV tuent une partie des levures et en font muter d'autres. Les colonies blanches portent une nouvelle mutation, transmise à toutes leurs cellules filles. Plus l'exposition est longue, plus l'ADN est endommagé.
+
+## Retour au problème
+
+<mark>Les mutations viennent d'erreurs de copie rares et d'agents qui abîment l'ADN</mark>, comme les UV ou certaines substances. La plupart sont réparées. Celles qui restent peuvent dérégler une cellule, d'où le danger, ou créer un nouvel allèle transmis à la descendance si elles touchent les cellules reproductrices : c'est la source de la diversité.
+
 ## Les pièges
 
 - Mutation ≠ maladie : beaucoup sont neutres.
