@@ -54,6 +54,24 @@ Le système d'exploitation choisit quel processus prêt devient élu.
 
 Le processus P1 détient l'imprimante et attend le scanner ; P2 détient le scanner et attend l'imprimante. Aucun ne lâche ce qu'il a : ils attendent pour toujours. C'est un **interblocage** (*deadlock*).
 
+## Exemple guidé
+
+Trois processus arrivent en même temps, dans l'ordre P1, P2, P3. Ils ont besoin de 3, 5 et 2 unités de temps. Compare les dates de fin selon l'algorithme d'ordonnancement.
+
+| Algorithme | Ordre d'exécution | Fins (P1, P2, P3) |
+|---|---|---|
+| Premier arrivé | P1, P2, P3 | 3, 8, 10 |
+| Plus court d'abord | P3, P1, P2 | 5, 10, 2 |
+| Tourniquet (quantum 2) | P1, P2, P3, P1, P2 | 7, 10, 6 |
+
+1. **Premier arrivé** : chacun passe à son tour, jusqu'au bout. Moyenne des fins : $(3 + 8 + 10) / 3 \approx 6{,}3$.
+2. **Plus court d'abord** : P3 passe en premier. Moyenne : $(5 + 10 + 2) / 3 \approx 5{,}7$, la meilleure ici.
+3. **Tourniquet** : chacun reçoit 2 unités puis retourne en fin de file. P1 fait 0 à 2, P2 de 2 à 4, P3 de 4 à 6 (terminé), P1 de 6 à 7 (terminé), P2 de 7 à 10. Moyenne $\approx 7{,}7$, mais aucun processus n'attend longtemps avant de démarrer.
+
+## Retour au problème
+
+<mark>L'ordonnanceur découpe le temps en tranches très courtes</mark> et passe d'un processus à l'autre des centaines de fois par seconde. La musique, le navigateur et l'antivirus avancent chacun un peu, à tour de rôle, assez vite pour qu'on croie à la simultanéité.
+
 ## Les pièges
 
 - Confondre programme (le fichier) et processus (l'exécution).

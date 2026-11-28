@@ -71,6 +71,29 @@ compter("banane")   # {'b': 1, 'a': 2, 'n': 2, 'e': 1}
 
 <mark>Accéder à une valeur par sa clé est très rapide, même dans un dictionnaire d'un million d'entrées</mark>, alors qu'il faudrait parcourir un tableau.
 
+## Exemple guidé
+
+On a un dictionnaire des notes : `notes = {"Sami": [12, 15], "Léa": [17, 9, 14]}`. Écrire une fonction qui renvoie le dictionnaire des moyennes.
+
+```python
+def moyennes(notes):
+    res = {}
+    for nom, liste in notes.items():
+        res[nom] = sum(liste) / len(liste)
+    return res
+
+moyennes(notes)
+# {'Sami': 13.5, 'Léa': 13.33...}
+```
+
+1. On parcourt les **couples** avec `.items()` : on a la clé et la valeur à chaque tour.
+2. On crée une nouvelle entrée dans `res` pour chaque nom.
+3. Pour trouver le meilleur élève, on parcourt `res` en gardant la clé de plus grande valeur.
+
+## Retour au problème
+
+Avec `tel = {"Sami": "0612", ...}`, <mark>`tel["Sami"]` donne le numéro directement</mark>, sans parcourir le carnet. Le nom est la clé, le numéro la valeur.
+
 ## Les pièges
 
 - Lire une clé absente : KeyError. Tester avec `in`, ou utiliser `d.get(cle, 0)`.

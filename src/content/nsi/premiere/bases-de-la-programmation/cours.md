@@ -79,6 +79,31 @@ assert racine_entiere(16) == 4
 
 Un bon jeu de tests contient des cas courants **et** des cas limites (0, valeur exacte, valeur négative).
 
+## Exemple guidé
+
+Écrire une fonction qui calcule la moyenne de trois notes, puis l'utiliser pour trois élèves.
+
+```python
+def moyenne3(a, b, c):
+    """Renvoie la moyenne des nombres a, b et c."""
+    return (a + b + c) / 3
+
+assert moyenne3(10, 12, 14) == 12
+
+m1 = moyenne3(12, 15, 9)    # 12.0
+m2 = moyenne3(8, 11, 14)    # 11.0
+m3 = moyenne3(17, 13, 15)   # 15.0
+```
+
+1. **Définir** : `a`, `b`, `c` sont les paramètres, des noms provisoires pour les valeurs qu'on donnera.
+2. **Renvoyer** : `return` rend le résultat au programme, qui peut le stocker ou le réutiliser. Un `print` l'afficherait seulement.
+3. **Tester** : l'assertion vérifie un cas dont on connaît la réponse.
+4. **Appeler** : chaque appel remplace les paramètres par les vraies notes.
+
+## Retour au problème
+
+<mark>Le calcul n'est écrit qu'une fois.</mark> Si on y trouve une erreur, par exemple une division par 2 au lieu de 3, on la corrige dans la fonction et les trois appels sont réparés d'un coup.
+
 ## Les pièges
 
 - Confondre `=` (affectation) et `==` (comparaison).

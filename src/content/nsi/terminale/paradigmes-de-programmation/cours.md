@@ -71,6 +71,30 @@ Le programme est un ensemble d'**objets** qui regroupent données et méthodes, 
 
 Python permet les trois. Haskell est surtout fonctionnel ; C est impératif ; Java est très orienté objet.
 
+## Exemple guidé
+
+Calcule la somme des carrés des nombres pairs de `L = [1, 2, 3, 4]` dans deux paradigmes. Le résultat attendu est $2^2 + 4^2 = 20$.
+
+```python
+# impératif : une variable qu'on modifie
+total = 0
+for x in L:
+    if x % 2 == 0:
+        total = total + x * x
+
+# fonctionnel : des fonctions qu'on enchaîne
+total = sum(map(lambda x: x * x,
+                filter(lambda x: x % 2 == 0, L)))
+```
+
+1. **Impératif** : on décrit les étapes, et l'état (`total`) change à chaque tour.
+2. **Fonctionnel** : on décrit une transformation (filtrer, élever au carré, sommer). Aucune variable n'est modifiée, et `L` reste intacte.
+3. En Python, la forme la plus lisible mélange les deux : `sum(x * x for x in L if x % 2 == 0)`.
+
+## Retour au problème
+
+<mark>Le même calcul s'écrit comme une suite d'ordres ou comme une composition de fonctions.</mark> L'objet, lui, servirait si ces nombres appartenaient à des entités avec leurs propres méthodes, comme des comptes ou des personnages.
+
 ## Les pièges
 
 - Une fonction qui affiche, modifie une variable globale ou une liste reçue a un effet de bord.

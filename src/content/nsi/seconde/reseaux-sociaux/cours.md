@@ -57,6 +57,26 @@ L'algorithme choisit ce que tu vois à partir de ce que tu as aimé, regardé ju
 
 Ton **identité numérique** est l'ensemble des traces que tu laisses en ligne : publications, photos, commentaires, mentions. Ce qui est publié peut être copié et rester longtemps. Le **cyberharcèlement** est puni par la loi ; en France, on peut appeler le 3018, numéro gratuit et anonyme.
 
+## Exemple guidé
+
+Cinq amis : A–B, B–C, C–D, B–E. Calcule l'excentricité de chacun, puis le diamètre et le rayon du graphe.
+
+| Personne | Distance la plus grande | Excentricité |
+|---|---|---|
+| A | A–D (3 liens) | 3 |
+| B | B–D (2 liens) | 2 |
+| C | C–A ou C–E (2 liens) | 2 |
+| D | D–A ou D–E (3 liens) | 3 |
+| E | E–D (3 liens) | 3 |
+
+1. La **distance** entre deux personnes est le plus petit nombre de liens pour aller de l'une à l'autre.
+2. Le **diamètre** est la plus grande excentricité : 3. Le **rayon** est la plus petite : 2.
+3. Les **centres** sont B et C : depuis eux, tout le monde est à deux liens au plus.
+
+## Retour au problème
+
+<mark>Le réseau te propose les personnes à distance 2</mark> (les amis de tes amis) et les vidéos regardées longtemps par des gens qui te ressemblent. Plus tu restes, plus il montre de publicités : c'est ainsi qu'il gagne de l'argent.
+
 ## Les pièges
 
 - Gratuit pour toi ne veut pas dire sans contrepartie.

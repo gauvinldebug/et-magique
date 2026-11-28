@@ -69,6 +69,32 @@ len(g["A"])   # degré de A : 2
 
 <mark>Pour un grand graphe avec peu de liens (un réseau social), la liste d'adjacence est bien plus économe.</mark>
 
+## Exemple guidé
+
+Le graphe non orienté a quatre sommets et quatre arêtes : A–B, A–C, B–C, C–D. Représente-le des deux façons.
+
+**Matrice d'adjacence** (ligne A, puis B, C, D) :
+
+$$\begin{pmatrix} 0 & 1 & 1 & 0 \\ 1 & 0 & 1 & 0 \\ 1 & 1 & 0 & 1 \\ 0 & 0 & 1 & 0 \end{pmatrix}$$
+
+**Liste d'adjacence** :
+
+```python
+g = {"A": ["B", "C"],
+     "B": ["A", "C"],
+     "C": ["A", "B", "D"],
+     "D": ["C"]}
+```
+
+1. La matrice est **symétrique**, car le graphe n'est pas orienté.
+2. Le **degré** de C vaut 3 : c'est la somme de sa ligne, ou `len(g["C"])`.
+3. A, B, C forment un **cycle** : on part de A et on y revient sans repasser par une arête.
+4. La matrice a 16 cases pour 4 arêtes. Pour un réseau de millions de sommets peu reliés, la liste est bien plus légère.
+
+## Retour au problème
+
+<mark>Les sommets sont les personnes, les villes ou les pages, les arêtes sont les liens.</mark> Avec cette représentation, chercher un chemin ou un cycle devient un parcours du graphe.
+
 ## Les pièges
 
 - Graphe non orienté : écrire chaque arête dans les deux sens.

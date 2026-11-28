@@ -61,6 +61,33 @@ Une **file** (*First In, First Out*) offre `enfiler(x)` à l'arrière, `defiler(
 
 Chaque élément (un **maillon**) contient une valeur et un lien vers le maillon suivant. Ajouter en tête est immédiat ; accéder au 1000e élément oblige à suivre 1000 liens.
 
+## Exemple guidé
+
+Vérifier qu'une expression est bien parenthésée, comme `(a[b]c)`, avec une pile.
+
+```python
+def bien_parenthesee(s):
+    pile = []
+    paire = {")": "(", "]": "["}
+    for c in s:
+        if c in "([":
+            pile.append(c)
+        elif c in ")]":
+            if not pile:
+                return False
+            if pile.pop() != paire[c]:
+                return False
+    return pile == []
+```
+
+1. Chaque ouvrante est **empilée**.
+2. Chaque fermante doit correspondre au **sommet** de la pile, qu'on dépile.
+3. À la fin, la pile doit être vide. Pour `"(]"`, le sommet `(` ne correspond pas à `]` : on renvoie `False`.
+
+## Retour au problème
+
+<mark>« Annuler » utilise une pile</mark> : la dernière action enregistrée est la première défaite. L'imprimante utilise une **file** : le premier document arrivé est le premier imprimé.
+
 ## Les pièges
 
 - Confondre LIFO et FIFO.

@@ -77,6 +77,31 @@ except ValueError:
     print("Il faut un nombre entier.")
 ```
 
+## Exemple guidé
+
+Écrire une fonction `moyenne` spécifiée, testée, et qui signale clairement une mauvaise utilisation.
+
+```python
+def moyenne(notes):
+    """Renvoie la moyenne d'une liste non vide de nombres."""
+    if len(notes) == 0:
+        raise ValueError("liste vide")
+    return sum(notes) / len(notes)
+
+assert moyenne([10, 20]) == 15
+assert moyenne([12]) == 12
+```
+
+1. **La docstring** dit ce que la fonction attend et ce qu'elle renvoie : quelqu'un d'autre peut l'utiliser sans lire le code.
+2. **Les assertions** testent un cas normal et un cas limite (une seule note). Si on modifie la fonction plus tard, elles signalent tout de suite une régression.
+3. **Le cas interdit** (liste vide) lève une erreur explicite, plutôt qu'un `ZeroDivisionError` obscur au milieu d'un autre calcul.
+
+Rangée dans un fichier `stats.py`, la fonction s'importe ailleurs avec `from stats import moyenne`.
+
+## Retour au problème
+
+<mark>Les 3 000 lignes deviennent des modules de fonctions courtes, chacune spécifiée et testée.</mark> Une erreur se cherche dans une fonction précise, et chaque développeur travaille sur son module.
+
 ## Les pièges
 
 - Ne tester que des cas « normaux » : les erreurs se cachent dans les cas limites.

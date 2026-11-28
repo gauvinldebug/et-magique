@@ -65,6 +65,31 @@ Exemples : enceinte connectée, thermostat, montre, compteur électrique.
 
 Un objet connecté mal protégé peut être piraté : caméra observée à distance, objets utilisés pour attaquer des sites. Il collecte aussi des données sur nos habitudes. Il faut changer le mot de passe d'origine et faire les mises à jour.
 
+## Exemple guidé
+
+Avec une carte micro:bit, allume une lampe reliée à la broche 0 quand il fait sombre.
+
+```python
+from microbit import *
+
+while True:
+    lumiere = display.read_light_level()   # de 0 à 255
+    if lumiere < 50:
+        pin0.write_digital(1)   # allumer
+    else:
+        pin0.write_digital(0)   # éteindre
+    sleep(100)
+```
+
+1. **Le capteur** mesure la lumière et donne un nombre entre 0 et 255.
+2. **Le programme** compare cette mesure à un seuil (50) et prend une décision.
+3. **L'actionneur**, la lampe, reçoit l'ordre par la broche 0.
+4. **La boucle infinie** recommence toutes les 100 millisecondes : le système réagit en permanence.
+
+## Retour au problème
+
+<mark>Un objet embarqué, c'est un capteur, un programme qui tourne en boucle et un actionneur.</mark> L'éclairage du couloir, la montre qui compte les pas et les calculateurs de la voiture suivent tous ce schéma.
+
 ## Les pièges
 
 - Capteur = mesurer, actionneur = agir.

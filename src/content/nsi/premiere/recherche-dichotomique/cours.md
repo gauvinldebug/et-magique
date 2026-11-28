@@ -64,6 +64,24 @@ La quantité `d - g` est un entier qui **diminue strictement** à chaque tour (o
 
 <mark>Multiplier la taille par 1 000 n'ajoute qu'une dizaine d'étapes.</mark>
 
+## Exemple guidé
+
+On cherche 23 dans le tableau trié `t = [2, 5, 8, 12, 16, 23, 38, 56, 72, 91]` (indices 0 à 9).
+
+| Étape | Milieu | Décision |
+|---|---|---|
+| g = 0, d = 9 | t[4] = 16 | 23 > 16, g = 5 |
+| g = 5, d = 9 | t[7] = 56 | 23 < 56, d = 6 |
+| g = 5, d = 6 | t[5] = 23 | trouvé |
+
+1. À chaque étape, on regarde le milieu `m = (g + d) // 2`.
+2. Selon la comparaison, on élimine la moitié gauche ou la moitié droite.
+3. Trois comparaisons suffisent, là où la recherche séquentielle en aurait fait six.
+
+## Retour au problème
+
+$2^{16} = 65\,536$, plus que 60 000. <mark>Seize étapes suffisent pour trouver n'importe quel mot</mark>, puisqu'on divise par deux à chaque fois. C'est ce que tu fais, en moins rigoureux, quand tu ouvres le dictionnaire au milieu.
+
 ## Les pièges
 
 - Tableau non trié : résultat faux.

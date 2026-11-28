@@ -76,6 +76,31 @@ def hauteur(a):
 
 <mark>Les trois premiers sont récursifs ; le parcours en largeur utilise une file.</mark>
 
+## Exemple guidé
+
+Avec l'arbre `a` de l'expression $(3 + 4) \times 2$, écrire une fonction qui calcule sa valeur.
+
+```python
+def evalue(a):
+    if a.gauche is None and a.droit is None:
+        return a.valeur          # une feuille : un nombre
+    g = evalue(a.gauche)
+    d = evalue(a.droit)
+    if a.valeur == "+":
+        return g + d
+    return g * d
+
+evalue(a)   # 14
+```
+
+1. **Cas de base** : une feuille contient un nombre, on le renvoie.
+2. **Cas récursif** : on évalue les deux sous-arbres, puis on applique l'opérateur de la racine. C'est un parcours **postfixe** : les enfants d'abord, la racine ensuite.
+3. Les trois parcours donnent : préfixe `* + 3 4 2`, infixe `3 + 4 * 2`, postfixe `3 4 + 2 *`. L'infixe perd les parenthèses, c'est pour ça qu'on les rajoute à l'affichage.
+
+## Retour au problème
+
+<mark>L'arbre garde la structure que la liste écrasait</mark> : qui joue contre qui dans le tournoi, quel dossier contient quoi, quelle opération se fait en premier.
+
 ## Les pièges
 
 - La convention de hauteur varie selon les sujets : la lire dans l'énoncé.

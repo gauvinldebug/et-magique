@@ -73,6 +73,30 @@ UPDATE Lecteur SET adresse = '8 rue Basse' WHERE id_lecteur = 57;
 DELETE FROM Emprunt WHERE date < '2020-01-01';
 ```
 
+## Exemple guidé
+
+Tables : `Livre(id, titre, annee)`, `Lecteur(id, nom)`, `Emprunt(id_livre, id_lecteur, date)`. Qui a emprunté « Germinal » ?
+
+```sql
+SELECT Lecteur.nom
+FROM Emprunt
+JOIN Livre
+  ON Emprunt.id_livre = Livre.id
+JOIN Lecteur
+  ON Emprunt.id_lecteur = Lecteur.id
+WHERE Livre.titre = 'Germinal';
+```
+
+1. On part de la table `Emprunt`, qui relie livres et lecteurs.
+2. Deux **jointures** retrouvent le titre et le nom grâce aux clés étrangères.
+3. `WHERE` filtre sur le titre.
+
+Nombre d'emprunts par lecteur : `SELECT id_lecteur, COUNT(*) FROM Emprunt GROUP BY id_lecteur;`
+
+## Retour au problème
+
+<mark>SQL permet de poser ces questions en une requête</mark> : `SELECT titre FROM Livre WHERE annee > 2000;` pour les livres récents, `COUNT` pour compter, `JOIN` pour croiser les tables.
+
 ## Les pièges
 
 - `UPDATE` ou `DELETE` sans `WHERE` : toute la table est touchée.

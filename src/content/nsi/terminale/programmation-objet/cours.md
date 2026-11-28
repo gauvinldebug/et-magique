@@ -63,6 +63,36 @@ print(c.solde)   # 70
 
 L'**interface** d'une classe, c'est ce qu'on a le droit d'utiliser : ici `deposer` et `retirer`. L'**implémentation**, c'est la façon dont c'est codé à l'intérieur. En passant par les méthodes plutôt qu'en modifiant `c.solde` directement, on garde les règles (pas de retrait supérieur au solde) : c'est l'**encapsulation**.
 
+## Exemple guidé
+
+Écrire une classe `Personnage` qui peut subir des dégâts et dire s'il est encore en vie.
+
+```python
+class Personnage:
+    def __init__(self, nom, vie):
+        self.nom = nom
+        self.vie = vie
+
+    def subir(self, degats):
+        self.vie = max(0, self.vie - degats)
+
+    def est_vivant(self):
+        return self.vie > 0
+
+hero = Personnage("Ana", 30)
+hero.subir(12)
+hero.vie           # 18
+hero.est_vivant()  # True
+```
+
+1. `__init__` crée les attributs de **chaque** objet : Ana a sa propre vie, distincte de celle des autres.
+2. `subir` modifie l'objet sur lequel on l'appelle, grâce à `self`. Le `max` empêche la vie de passer sous zéro.
+3. Le reste du jeu appelle `subir` et `est_vivant` sans toucher directement à `vie` : c'est l'interface.
+
+## Retour au problème
+
+<mark>Chaque personnage devient un objet qui porte son nom, sa vie et sa position.</mark> Cent personnages, c'est une liste de cent objets, et plus aucun risque de décaler les indices.
+
 ## Les pièges
 
 - Oublier `self` dans la définition d'une méthode, ou oublier `self.` devant un attribut (on crée alors une simple variable locale).

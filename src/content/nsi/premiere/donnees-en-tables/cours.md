@@ -74,6 +74,28 @@ par_hauteur = sorted(table, key=lambda a: a["hauteur"], reverse=True)
 
 Si une seconde table donne la population de chaque quartier, on associe chaque arbre à son quartier en comparant la colonne commune `quartier` : c'est une **jointure**, comme en SQL.
 
+## Exemple guidé
+
+La table `arbres` est une liste de dictionnaires lue depuis le CSV, avec les champs `espece`, `hauteur`, `quartier`. Trouver les platanes de plus de 20 m, triés du plus grand au plus petit.
+
+```python
+def hauteur(a):
+    return float(a["hauteur"])
+
+grands = [a for a in arbres
+          if a["espece"] == "platane"
+          and hauteur(a) > 20]
+grands.sort(key=hauteur, reverse=True)
+```
+
+1. **Sélection** : la liste en compréhension garde les lignes qui vérifient les deux conditions.
+2. **Conversion** : dans un CSV, tout est du texte. On convertit la hauteur en nombre avant de comparer, sinon `"9" > "20"` serait vrai.
+3. **Tri** : `key` indique sur quel critère trier, `reverse=True` donne l'ordre décroissant.
+
+## Retour au problème
+
+<mark>Quelques lignes de Python remplacent des heures de tri à la main</mark>, et se réutilisent quand la ville met la table à jour.
+
 ## Les pièges
 
 - Oublier de convertir : `"9" > "12"` est vrai (ordre alphabétique).

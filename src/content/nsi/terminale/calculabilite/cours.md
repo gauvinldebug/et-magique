@@ -60,6 +60,29 @@ Un problème est **décidable** s'il existe un algorithme qui répond correcteme
 
 En 1936, Alan Turing décrit une machine abstraite très simple : un ruban de cases, une tête de lecture, une table de règles. La **thèse de Church-Turing** affirme que tout ce qui est calculable par un algorithme l'est par une machine de Turing. Ton ordinateur, aussi puissant soit-il, ne calcule rien de plus : il calcule plus vite.
 
+## Exemple guidé
+
+Ce programme s'arrête-t-il pour tout entier $n \geq 1$ ?
+
+```python
+def syracuse(n):
+    while n != 1:
+        if n % 2 == 0:
+            n = n // 2
+        else:
+            n = 3 * n + 1
+```
+
+1. **Pour $n = 6$** : 6, 3, 10, 5, 16, 8, 4, 2, 1. Il s'arrête après 8 étapes.
+2. **Pour tous les entiers testés**, jusqu'à des milliards de milliards, il s'arrête aussi.
+3. **Mais personne n'a démontré** qu'il s'arrête toujours : c'est la conjecture de Syracuse, ouverte depuis les années 1930.
+
+Ce n'est pas une preuve d'indécidabilité : pour ce programme précis, la réponse existe peut-être. Mais l'exemple montre qu'aucune méthode simple ne permet de lire un programme de quatre lignes et d'en déduire s'il termine.
+
+## Retour au problème
+
+<mark>On peut prouver l'arrêt de certains programmes, un par un, mais aucun outil ne le fait pour tous.</mark> Les analyseurs de code existent quand même : ils signalent des boucles suspectes, avec des fausses alertes ou des oublis.
+
 ## Les pièges
 
 - Indécidable ne signifie pas difficile ou lent : c'est impossible en général, par principe.
