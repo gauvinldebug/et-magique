@@ -14,7 +14,7 @@ async function charger() {
       const [matiere, niveau, slug] = c.id.split('/');
       // La vidéo YouTube : écrite dans cours.md, ou trouvée toute seule dans le flux de la chaîne.
       const v = await videoDuChapitre(matiere, niveau, slug, c.data.court, c.data.video.youtube || undefined);
-      const data = { ...c.data, video: { ...c.data.video, youtube: v.id, date: v.date } };
+      const data = { ...c.data, video: { ...c.data.video, youtube: v.id, date: c.data.video.sortie ?? v.date } };
       return { ...c, data, matiere, niveau, slug };
     }),
   );
@@ -80,8 +80,15 @@ export async function derniereVideo(matiere: string) {
   const { videosChaine } = await import('./youtube');
   const chapitres = (await chapitresPublies()).filter((c) => c.matiere === matiere && c.data.video.youtube);
   const t = (d?: string | Date) => (d ? new Date(d).getTime() : 0);
-  const v = [...(await videosChaine(matiere))].sort((a, b) => t(b.date) - t(a.date))[0];
-  if (v) return { id: v.id, titre: v.titre, date: v.date, chapitre: chapitres.find((c) => c.data.video.youtube === v.id) };
+  // La date écrite à la main (video.sortie) l'emporte sur celle du flux : une vidéo mise en ligne longtemps
+  // après son envoi garde dans le flux sa date d'envoi.
+  const videos = (await videosChaine(matiere)).map((v) => {
+    const ch = chapitres.find((c) => c.data.video.youtube === v.id);
+    return { ...v, date: ch?.data.video.sortie ?? v.date, chapitre: ch };
+  });
+  for (const c of chapitres) if (!videos.some((v) => v.id === c.data.video.youtube) && c.data.video.sortie) videos.push({ id: c.data.video.youtube as string, titre: c.data.titre as string, description: '', date: c.data.video.sortie, chapitre: c });
+  const v = videos.sort((a, b) => t(b.date) - t(a.date))[0];
+  if (v) return { id: v.id, titre: v.titre, date: v.date, chapitre: v.chapitre };
   const c = chapitres.sort((a, b) => t(b.data.video.date ?? b.data.publie) - t(a.data.video.date ?? a.data.publie))[0];
   return c ? { id: c.data.video.youtube as string, titre: c.data.titre as string, date: String(c.data.video.date ?? c.data.publie), chapitre: c } : undefined;
 }

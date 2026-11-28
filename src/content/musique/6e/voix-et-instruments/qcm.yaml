@@ -1,0 +1,28 @@
+questions:
+- question: La voix d'homme la plus grave est…
+  choix:
+  - la basse
+  - le ténor
+  - l'alto
+  - la soprano
+  bonne: 0
+  explication: 'Du plus aigu au plus grave : soprano, alto, ténor, basse.'
+  revoir: cours
+- question: La trompette est…
+  choix:
+  - un cuivre
+  - un bois
+  - une corde
+  - une percussion
+  bonne: 0
+  explication: Les lèvres vibrent.
+  revoir: cours
+- question: Dans le piano, des marteaux frappent…
+  choix:
+  - des cordes
+  - des lames de bois
+  - des peaux
+  - des tubes
+  bonne: 0
+  explication: Cordes frappées.
+  revoir: cours

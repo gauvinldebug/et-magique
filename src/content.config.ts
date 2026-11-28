@@ -22,6 +22,7 @@ const chapitres = defineCollection({
     video: z.object({
       youtube: z.string().optional(), // identifiant YouTube, vide tant que la vidéo n'est pas en ligne
       duree: z.string().optional(), // « 10 min »
+      sortie: z.string().optional(), // date de mise en ligne publique (« 2026-11-28 »), prioritaire sur celle du flux RSS
       chapitres: z.array(z.object({ t: z.string(), titre: z.string() })).default([]),
     }),
     piege: z.string().optional(), // le piège du chapitre, en Markdown

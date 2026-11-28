@@ -3,7 +3,8 @@
 // La page est publique mais vide : tout passe par l'API, protégée par ADMIN_PASSWORD.
 import Base from '../layouts/Base.astro';
 import Logo from '../components/Logo.astro';
-const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL;
+// Lien de partage du tableau Umami, affiché seulement ici. Une variable de build peut le remplacer.
+const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umami.is/share/ow8UCB6RHK69Ahgx';
 ---
 <Base titre="Admin" indexer={false} sansEntete>
   <div class="adm">

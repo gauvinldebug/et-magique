@@ -1,0 +1,25 @@
+exercices:
+- titre: De la description à l'effet
+  difficulte: 1
+  type: application
+  enonce: 'Transforme en phrase de commentaire : « cuivres, fortissimo, rythme pointé ».'
+  indice: Description puis effet.
+  etapes:
+  - type: calcul
+    titre: Phrase
+    texte: Les cuivres jouent fortissimo sur un rythme pointé, ce qui donne un caractère solennel et triomphal.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque indice est relié à un effet.</mark>
+- titre: Formuler une hypothèse
+  difficulte: 2
+  type: methode
+  enonce: Un extrait fait entendre batterie, contrebasse en pizzicato, saxophone qui improvise, rythme swing. Quelle hypothèse ?
+  indice: Genre du XXe siècle.
+  etapes:
+  - type: methode
+    titre: Indices
+    texte: Section rythmique, improvisation, swing.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Jazz, probablement des années 1940 à 1960.</mark>

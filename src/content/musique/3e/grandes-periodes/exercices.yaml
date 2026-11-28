@@ -1,0 +1,25 @@
+exercices:
+- titre: Situer un extrait
+  difficulte: 1
+  type: application
+  enonce: Un chœur d'hommes chante à l'unisson, en latin, sans accompagnement ni rythme marqué. Période ?
+  indice: Une seule ligne.
+  etapes:
+  - type: calcul
+    titre: Indices
+    texte: Monodie, latin, religieux, sans instrument.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chant grégorien, Moyen Âge.</mark>
+- titre: Classique ou romantique ?
+  difficulte: 2
+  type: methode
+  enonce: Un grand orchestre joue des contrastes violents, du très doux au très fort, avec une mélodie passionnée. Classique ou romantique ?
+  indice: Pense à l'émotion.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: 'Contrastes extrêmes et expression intense : signes du XIXe siècle.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Période romantique.</mark>
