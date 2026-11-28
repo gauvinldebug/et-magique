@@ -16,56 +16,76 @@ suivant: proportionnalite-et-vitesses
 
 ## Le problème
 
-Léo a mangé la moitié d'une pizza et Inès un tiers. Quelle part ont-ils mangée à eux deux ? Et que vaut un tiers de trois quarts de pizza ?
+Léo a mangé la moitié d'une pizza et Inès un tiers. Quelle part ont-ils mangée à eux deux ? Que vaut un tiers de trois quarts de pizza ? Et combien de verres de $\dfrac{1}{4}$ de litre peut-on remplir avec $\dfrac{3}{2}$ litre ?
 
 ## L'idée : redécouper les pizzas
 
-Une moitié et un tiers ne sont pas découpés pareil : on ne peut pas les compter ensemble. On redécoupe les deux pizzas en **sixièmes** : la moitié devient 3 parts, le tiers devient 2 parts. Total : 5 parts sur 6. Pour additionner, il faut des parts de même taille, c'est-à-dire le même dénominateur.
+Une moitié et un tiers ne sont pas découpés pareil : on ne peut pas les compter ensemble. On redécoupe les deux pizzas en **sixièmes** : la moitié devient 3 parts, le tiers devient 2 parts. Total : 5 parts sur 6. Pour additionner, il faut des parts de même taille, c'est-à-dire le **même dénominateur**.
 
 ## Additionner et soustraire
 
 <div class="encadre">
 
-On met les fractions au **même dénominateur**, puis on additionne les numérateurs :
-
-$$\frac{1}{2} + \frac{1}{3} = \frac{3}{6} + \frac{2}{6} = \frac{5}{6}$$
+1. On écrit les fractions avec un **dénominateur commun** (souvent le plus petit multiple commun des dénominateurs).
+2. On additionne ou on soustrait les **numérateurs**, on **garde** le dénominateur :
+$$\frac{a}{\corange{d}} + \frac{b}{\corange{d}} = \frac{a + b}{\corange{d}}$$
+3. On **simplifie** le résultat.
 
 </div>
+
+Exemple : $\dfrac{5}{6} - \dfrac{3}{4} = \dfrac{10}{12} - \dfrac{9}{12} = \dfrac{1}{12}$. Le dénominateur commun de 6 et 4 est 12, pas 24 (24 marche aussi, mais oblige à simplifier ensuite).
+
+Un entier est une fraction de dénominateur 1 : $2 + \dfrac{3}{5} = \dfrac{10}{5} + \dfrac{3}{5} = \dfrac{13}{5}$.
 
 ## Multiplier
 
 <div class="encadre">
 
 On multiplie les numérateurs entre eux et les dénominateurs entre eux :
-
 $$\frac{a}{b} \times \frac{c}{d} = \frac{a \times c}{b \times d}$$
 
 </div>
 
-Un tiers de trois quarts : $\dfrac{1}{3} \times \dfrac{3}{4} = \dfrac{3}{12} = \dfrac{1}{4}$. Prendre une fraction d'une quantité, c'est multiplier.
+**Pourquoi ?** Un tiers de trois quarts : on coupe chacun des quarts en trois. La pizza est alors coupée en 12 parts, et on en prend 3 : $\dfrac{1}{3} \times \dfrac{3}{4} = \dfrac{3}{12} = \dfrac{1}{4}$. « Prendre une fraction de » se traduit donc par une multiplication.
+
+**Astuce** : simplifie **avant** de multiplier. $\dfrac{4}{9} \times \dfrac{3}{8} = \dfrac{4 \times 3}{9 \times 8} = \dfrac{\cancel{4} \times \cancel{3}}{3 \times \cancel{3} \times 2 \times \cancel{4}} = \dfrac{1}{6}$.
 
 ## Diviser
 
 <div class="encadre">
 
-Diviser par une fraction, c'est multiplier par son **inverse** :
-
+L'**inverse** de $\dfrac{c}{d}$ (non nul) est $\dfrac{d}{c}$ : leur produit fait 1.
+Diviser par une fraction, c'est **multiplier par son inverse** :
 $$\frac{a}{b} \div \frac{c}{d} = \frac{a}{b} \times \frac{d}{c}$$
 
 </div>
 
-Combien de parts de $\frac{1}{8}$ dans $\frac{3}{4}$ ? $\dfrac{3}{4} \div \dfrac{1}{8} = \dfrac{3}{4} \times 8 = 6$.
-
-## Simplifier
-
-On simplifie en divisant numérateur et dénominateur par un même nombre : $\dfrac{18}{24} = \dfrac{3}{4}$ (division par 6). On peut simplifier avant de multiplier pour éviter les grands nombres.
+**Pourquoi ?** Diviser 3 par $\dfrac{1}{4}$, c'est chercher combien de quarts il y a dans 3 : il y en a 12, soit $3 \times 4$.
 
 ## Avec des signes
 
-$\dfrac{-3}{4} = -\dfrac{3}{4} = \dfrac{3}{-4}$. La règle des signes s'applique comme pour les relatifs.
+Les règles des signes s'appliquent : $-\dfrac{2}{3} \times \dfrac{3}{5} = -\dfrac{6}{15} = -\dfrac{2}{5}$. Et $\dfrac{-a}{b} = \dfrac{a}{-b} = -\dfrac{a}{b}$.
+
+## Les priorités
+
+Comme avec les entiers : parenthèses, puis multiplications et divisions, puis additions et soustractions.
+
+## Exemple guidé
+
+Calcule $A = \dfrac{1}{2} + \dfrac{3}{4} \times \dfrac{2}{9}$.
+
+1. Priorité à la multiplication : $\dfrac{3}{4} \times \dfrac{2}{9} = \dfrac{6}{36} = \dfrac{1}{6}$.
+2. Addition : $\dfrac{1}{2} + \dfrac{1}{6} = \dfrac{3}{6} + \dfrac{1}{6} = \dfrac{4}{6}$.
+3. Simplification : $A = \dfrac{2}{3}$.
+
+## Retour au problème
+
+- Léo et Inès : $\dfrac{1}{2} + \dfrac{1}{3} = \dfrac{3}{6} + \dfrac{2}{6} =$ <mark>$\dfrac{5}{6}$ de pizza</mark>.
+- Un tiers de trois quarts : $\dfrac{1}{3} \times \dfrac{3}{4} = \dfrac{1}{4}$.
+- Verres : $\dfrac{3}{2} \div \dfrac{1}{4} = \dfrac{3}{2} \times 4 = 6$ verres.
 
 ## Les pièges
 
-- Même dénominateur pour additionner, pas pour multiplier.
-- Diviser : multiplier par l'inverse.
-- Simplifier le résultat.
+- On n'additionne **jamais** les dénominateurs : $\dfrac{1}{2} + \dfrac{1}{3} \ne \dfrac{2}{5}$.
+- Pour multiplier, pas besoin de dénominateur commun.
+- Diviser par une fraction, c'est multiplier par son inverse, pas par elle-même.
