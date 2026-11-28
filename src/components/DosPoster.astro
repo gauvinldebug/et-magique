@@ -1,0 +1,13 @@
+---
+// Une matière en ligne, en affiche (accueil, dossiers).
+import { AFFICHES } from '../data/affiches';
+interface Props { slug: string; nom: string; i: number; texte: string }
+const { slug, nom, i, texte } = Astro.props;
+const x = AFFICHES[slug] ?? { fond: 'var(--ink)', txt: '#fff', forme: '' };
+---
+<li data-rv style={`--i:${i}`} data-matiere={slug}>
+  <a class="poster" href={`/${slug}/`} style={`--fond:${x.fond};--txt:${x.txt};--i:${i}`}>
+    <span class="poster-forme" aria-hidden="true"><Fragment set:html={x.forme} /></span>
+    <span class="poster-txt"><b>{nom}</b><span>{texte}</span></span>
+  </a>
+</li>
