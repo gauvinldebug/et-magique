@@ -51,6 +51,16 @@ Le nerf auditif transmet le message jusqu'au **cortex auditif**, dans le lobe te
 
 Au-delà de 85 dB pendant longtemps, les cils s'abîment ; au-delà de 120 dB, même brièvement, ils peuvent être détruits. Le risque dépend du niveau **et** de la durée. Bouchons d'oreille, distance aux enceintes et pauses au calme limitent les dégâts. Les implants cochléaires et les appareils auditifs compensent en partie une perte, sans la guérir.
 
+## Document : l'audiogramme d'une oreille abîmée par le bruit
+
+Un audiogramme mesure, pour chaque fréquence, le son le plus faible qu'une personne entend. Chez quelqu'un qui a longtemps travaillé dans le bruit ou fréquenté des concerts sans protection, on observe souvent une perte d'audition marquée autour de 4 000 Hz, alors que les fréquences graves sont presque normales.
+
+**Ce que montre ce document** : le bruit n'abîme pas l'oreille au hasard. Les cellules ciliées de la cochlée qui répondent aux fréquences autour de 4 000 Hz sont particulièrement vulnérables. Une fois détruites, elles ne repoussent pas : la perte est définitive.
+
+## Retour au problème
+
+<mark>La cochlée trie les sons par fréquence</mark>, chaque région répondant à certaines hauteurs, et les cellules ciliées transforment la vibration en message nerveux. Le cerveau analyse ces messages et isole la voix d'un ami dans le bruit. Un son trop fort casse les cils de ces cellules, et la perte ne se répare pas.
+
 ## Les pièges
 
 - C'est la cochlée qui transforme le son en message nerveux, pas le tympan.

@@ -60,6 +60,16 @@ Conséquences possibles : troubles du sommeil et de la mémoire, anxiété, dép
 - **Médicaments** : anxiolytiques (benzodiazépines), qui renforcent l'action d'un neurotransmetteur inhibiteur, le GABA. Ils ont des effets secondaires et un risque de dépendance.
 - **Approches non médicamenteuses** : activité physique, sommeil, relaxation et respiration, méditation, soutien social. Elles améliorent la régulation du stress, grâce à la plasticité cérébrale.
 
+## Document : les rats de Selye
+
+En 1936, Hans Selye publie dans la revue *Nature* une courte note. Il a soumis des rats à des agressions très différentes : froid, blessures, effort intense, injections de substances diverses. Quelle que soit l'agression, il observe le même trio de lésions : des glandes surrénales grossies, un thymus réduit et des ulcères de l'estomac.
+
+**Ce que montre ce document** : l'organisme répond aux agressions par une réponse **générale**, en partie la même quelle que soit la cause. Les glandes surrénales, qui produisent l'adrénaline et le cortisol, sont au centre de cette réponse. Quand l'agression dure, la réponse elle-même finit par abîmer l'organisme.
+
+## Retour au problème
+
+Avant l'oral, <mark>l'adrénaline prépare le corps à l'action en quelques secondes</mark>, puis le cortisol mobilise l'énergie. Le cortisol freine sa propre production par rétrocontrôle, et tout revient au calme. Si le stress dure des semaines, ce frein ne suffit plus : le cortisol reste élevé, et il affaiblit l'immunité et perturbe le sommeil.
+
 ## Les pièges
 
 - **Adrénaline** : rapide, médullosurrénale. **Cortisol** : plus lent, corticosurrénale.

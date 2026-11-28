@@ -62,6 +62,22 @@ Après la réplication, chaque chromosome est formé de **deux chromatides** ide
 
 Chaque cellule fille reçoit **le même nombre de chromosomes** que la cellule mère, à une chromatide. Toutes les cellules issues de mitoses successives forment un **clone**.
 
+## Document : l'expérience de Meselson et Stahl
+
+En 1958, Matthew Meselson et Franklin Stahl cultivent des bactéries pendant plusieurs générations dans un milieu où l'azote est lourd (azote 15). Tout leur ADN devient lourd. Puis ils les transfèrent dans un milieu à azote normal (azote 14) et mesurent la densité de l'ADN après chaque division.
+
+| Moment | Densité de l'ADN |
+|---|---|
+| avant le transfert | tout lourd |
+| après une division | tout intermédiaire |
+| après deux divisions | moitié intermédiaire, moitié léger |
+
+**Ce que montre ce document** : après une division, chaque molécule contient un brin ancien (lourd) et un brin neuf (léger). La réplication est **semi-conservative** : chaque brin sert de modèle pour fabriquer son complémentaire.
+
+## Retour au problème
+
+<mark>Chaque brin de l'ADN sert de modèle</mark> : la cellule obtient deux molécules identiques à l'original, une par cellule fille. Des enzymes relisent et corrigent la copie, puis la mitose répartit exactement un exemplaire de chaque chromosome dans chacune des deux cellules.
+
 ## Les pièges
 
 - Réplication en **interphase** (phase S), pas pendant la mitose.

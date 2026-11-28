@@ -63,6 +63,16 @@ La température du corps est stable quand la puissance produite est égale à la
 
 </div>
 
+## Document : le cochon d'Inde de Lavoisier et Laplace
+
+En 1783, Antoine Lavoisier et Pierre-Simon de Laplace placent un cochon d'Inde dans un calorimètre entouré de glace. La chaleur dégagée par l'animal fait fondre la glace, qu'on recueille et qu'on pèse. Dans une autre expérience, ils mesurent le gaz carbonique qu'il rejette. Puis ils comparent avec du charbon qui brûle et produit la même quantité de gaz carbonique.
+
+**Ce que montre ce document** : pour une même quantité de gaz carbonique produite, l'animal et le charbon font fondre des quantités de glace comparables. Lavoisier conclut que la respiration est une **combustion lente** : l'organisme « brûle » ses aliments avec le dioxygène, et cela produit sa chaleur.
+
+## Retour au problème
+
+<mark>L'énergie vient des aliments, oxydés dans les cellules par la respiration</mark>. Au repos, le corps produit une puissance d'environ 100 W, autant qu'il en perd par rayonnement, convection et évaporation. Quand il fait froid, il produit plus (frissons) et perd moins (vaisseaux de la peau resserrés) ; quand il fait chaud, il transpire.
+
 ## Les pièges
 
 - Le corps convertit l'énergie des aliments, il ne la crée pas.

@@ -62,6 +62,22 @@ Les preuves : ces organites ont **leur propre ADN circulaire**, des ribosomes de
 
 Avec les transferts horizontaux, l'histoire des génomes ne se dessine plus seulement comme un arbre qui se ramifie : des branches se reconnectent. L'évolution reste une **descendance avec modification**, mais les modifications peuvent venir d'ailleurs.
 
+## Document : une mitochondrie comparée à une bactérie
+
+À partir des années 1960, et surtout avec les travaux de Lynn Margulis en 1967, on compare point par point les mitochondries et les bactéries.
+
+| Caractère | Mitochondrie | Bactérie |
+|---|---|---|
+| ADN | circulaire, à part du noyau | circulaire |
+| Ribosomes | petits, de type bactérien | petits |
+| Division | par scission, indépendante | par scission |
+
+**Ce que montre ce document** : les mitochondries ressemblent à des bactéries vivant dans nos cellules. Elles ont en plus une double membrane, comme si une bactérie avait été englobée par une autre cellule. Le séquençage a confirmé que leur ADN est apparenté à celui d'un groupe de bactéries actuelles.
+
+## Retour au problème
+
+<mark>Le génome s'enrichit aussi par des apports extérieurs</mark>. Une bactérie peut recevoir d'une autre un plasmide portant un gène de résistance : c'est un transfert horizontal, sans mutation. Il y a plus d'un milliard d'années, une cellule a englobé une bactérie qui est devenue la mitochondrie : c'est une endosymbiose.
+
 ## Les pièges
 
 - Transmission **verticale** : des parents aux descendants. **Horizontale** : entre organismes non apparentés.

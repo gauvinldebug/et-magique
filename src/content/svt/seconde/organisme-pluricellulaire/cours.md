@@ -48,6 +48,16 @@ Les cellules ne flottent pas dans le vide : elles baignent dans une **matrice ex
 
 Les cellules communiquent aussi entre elles, par contact ou par des messagers chimiques comme les hormones.
 
+## Document : l'expérience de Gurdon
+
+En 1962, John Gurdon prélève le noyau d'une cellule d'intestin de têtard de xénope, une grenouille. Il l'injecte dans un ovule dont il a détruit le noyau. Dans certains cas, l'ovule se développe en un têtard normal, puis en grenouille.
+
+**Ce que montre ce document** : le noyau d'une cellule spécialisée de l'intestin contient encore **toute l'information génétique** nécessaire pour fabriquer un organisme entier. La spécialisation ne fait pas perdre de gènes : elle choisit lesquels sont utilisés. Gurdon a reçu le prix Nobel de médecine en 2012 pour ce travail.
+
+## Retour au problème
+
+<mark>Toutes les cellules du corps ont le même ADN</mark>, copié à chaque division depuis l'œuf. Elles se différencient en n'exprimant qu'une partie de leurs gènes : l'hémoglobine dans les globules rouges, les protéines des synapses dans les neurones. Leur forme et leur fonction en découlent.
+
 ## Les pièges
 
 - Même ADN dans toutes les cellules ; ce qui change, c'est l'expression des gènes.

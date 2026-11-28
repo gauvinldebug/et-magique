@@ -63,6 +63,16 @@ Vers 100 km de profondeur (variable), les ondes ralentissent légèrement : c'es
 
 Cette limite correspond à peu près à l'isotherme **1 300 °C**.
 
+## Document : la zone d'ombre de Gutenberg
+
+En 1914, Beno Gutenberg étudie les enregistrements de nombreux séismes. Il remarque qu'entre environ 105° et 143° de distance angulaire du foyer, les sismographes ne reçoivent pas d'ondes P directes. Au-delà de 143°, elles réapparaissent, en retard.
+
+**Ce que montre ce document** : à une profondeur d'environ 2 900 km, les ondes P changent brusquement de vitesse et sont déviées. Les ondes S, qui ne traversent pas les liquides, disparaissent au-delà : le **noyau externe est liquide**. En 1936, Inge Lehmann détecte des ondes faibles dans la zone d'ombre et en déduit un **noyau interne solide**.
+
+## Retour au problème
+
+<mark>Les ondes sismiques jouent le rôle d'une échographie de la Terre</mark>. Leurs changements de vitesse révèlent des discontinuités : la croûte, le manteau solide, le noyau externe liquide et le noyau interne. La densité du noyau, déduite de la masse de la Terre, indique qu'il est surtout fait de fer.
+
 ## Les pièges
 
 - Ondes S arrêtées par les **liquides** : noyau externe.

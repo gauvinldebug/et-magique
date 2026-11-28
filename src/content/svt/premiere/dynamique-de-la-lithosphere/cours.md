@@ -62,6 +62,22 @@ Sous Hawaï, un panache de manteau chaud remonte d'un point **fixe**. La plaque 
 
 Les plaques sont la partie supérieure, rigide, d'une **convection** du manteau : la chaleur interne (désintégration radioactive, chaleur initiale) s'évacue. Le moteur principal est la **traction** de la plaque plongeante, plus dense, dans les zones de subduction.
 
+## Document : les forages de l'Atlantique Sud
+
+En 1968, le navire de forage *Glomar Challenger* perce les sédiments du fond de l'Atlantique Sud, à différentes distances de la dorsale. Les chercheurs datent les sédiments les plus profonds de chaque forage, posés directement sur le basalte.
+
+| Distance à la dorsale | Âge des sédiments les plus anciens |
+|---|---|
+| près de la dorsale | très récents |
+| plus loin | de plus en plus anciens |
+| environ 1 300 km | environ 70 millions d'années |
+
+**Ce que montre ce document** : l'âge du plancher augmente régulièrement avec la distance à la dorsale. Le fond de l'océan se forme à la dorsale et s'en éloigne : environ 1 300 km en 70 millions d'années, soit à peu près 2 cm par an de chaque côté.
+
+## Retour au problème
+
+<mark>La lithosphère naît aux dorsales et disparaît dans les zones de subduction</mark>, où elle plonge dans le manteau. Les deux s'équilibrent : la Terre ne grossit pas. Le moteur est surtout le poids de la plaque froide qui plonge et tire le reste derrière elle.
+
 ## Les pièges
 
 - Dorsale : **divergence**, la lithosphère naît. Subduction : **convergence**, elle disparaît.

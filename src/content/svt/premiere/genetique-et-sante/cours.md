@@ -54,6 +54,16 @@ Dans une population de bactéries, des mutations aléatoires produisent parfois 
 
 Pour limiter le problème : n'utiliser les antibiotiques que quand ils sont utiles (pas contre un virus), suivre le traitement jusqu'au bout, limiter leur usage en élevage.
 
+## Document : un arbre généalogique de mucoviscidose
+
+Dans une famille, deux parents en bonne santé ont trois enfants. L'un d'eux est atteint de mucoviscidose. Aucun des grands-parents n'était malade.
+
+**Ce que montre ce document** : un enfant malade né de deux parents sains signifie que la maladie est **récessive**. Chaque parent porte un allèle muté du gène *CFTR*, sans être malade, car son autre allèle fonctionne. L'enfant a reçu les deux allèles mutés : à chaque naissance, le risque est d'un sur quatre. En France, environ une personne sur 30 est porteuse saine sans le savoir.
+
+## Retour au problème
+
+<mark>Dans les trois cas, une variation de l'ADN est en cause</mark> : un allèle muté hérité pour la mucoviscidose, des mutations accumulées dans des cellules du corps pour un cancer, des mutations sélectionnées par les antibiotiques chez les bactéries. La médecine dépiste, soigne les symptômes, développe des thérapies ciblées, et limite l'usage des antibiotiques.
+
 ## Les pièges
 
 - Maladie **récessive** : deux allèles mutés nécessaires ; les parents d'un enfant malade peuvent être sains.

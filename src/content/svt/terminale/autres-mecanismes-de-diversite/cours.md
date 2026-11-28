@@ -52,6 +52,16 @@ Exemples : le chant des oiseaux, en partie appris auprès des adultes ; l'utilis
 
 Ces comportements peuvent **isoler** des populations (deux groupes d'oiseaux au chant différent ne s'accouplent plus) et participer ainsi à la spéciation.
 
+## Document : les mésanges et les bouteilles de lait
+
+En Angleterre, dans les années 1920, le lait est livré à l'aube devant les portes, dans des bouteilles fermées par une capsule de métal. En 1921, près de Southampton, on observe des mésanges qui percent la capsule pour boire la crème. En 1949, les ornithologues James Fisher et Robert Hinde rassemblent les témoignages : le comportement s'est répandu dans des dizaines de villes, par foyers distincts qui s'étendent peu à peu.
+
+**Ce que montre ce document** : le comportement se propage trop vite et de façon trop localisée pour venir d'une mutation. Les mésanges l'apprennent en observant leurs voisines : c'est une **transmission culturelle**, possible chez les animaux et pas seulement chez l'humain.
+
+## Retour au problème
+
+<mark>La diversité du vivant passe aussi par les associations et par l'apprentissage.</mark> Le corail vit en symbiose avec des algues ; s'il les expulse, il blanchit. Le puceron dépend de bactéries qui lui fournissent des acides aminés. La mésange apprend un geste nouveau. Rien de tout cela n'est écrit dans un gène muté.
+
 ## Les pièges
 
 - Symbiose : **durable** et **à bénéfice réciproque**. Un parasite profite sans rendre : ce n'est pas une symbiose.

@@ -53,6 +53,16 @@ Homo sapiens apparaît en Afrique, puis se répand sur tous les continents à pa
 
 Outils, feu, langage, art, agriculture : ces savoirs se transmettent par apprentissage, pas par les gènes. Cette évolution culturelle va beaucoup plus vite que l'évolution biologique, et elle a à son tour modifié notre biologie. Par exemple, la capacité à digérer le lait à l'âge adulte s'est répandue dans les populations qui élevaient des animaux laitiers.
 
+## Document : de l'ADN néandertalien en nous
+
+En 2010, l'équipe de Svante Pääbo publie le génome de Néandertal, reconstitué à partir d'ossements vieux de plus de 38 000 ans. En le comparant à celui d'humains actuels, elle constate que les personnes d'origine non africaine portent environ 1 à 2 % d'ADN néandertalien. Pääbo a reçu le prix Nobel de médecine en 2022.
+
+**Ce que montre ce document** : *Homo sapiens* et Néandertal se sont rencontrés et ont eu des enfants ensemble, probablement au Proche-Orient, après la sortie d'Afrique de *Homo sapiens*. Néandertal n'est pas notre ancêtre direct, mais un cousin, dont une petite part du génome nous a été transmise.
+
+## Retour au problème
+
+<mark>L'humain ne descend pas du chimpanzé : les deux ont un ancêtre commun</mark>, qui vivait il y a environ 7 millions d'années. Depuis, les deux lignées ont évolué chacune de leur côté. Les fossiles montrent un buissonnement d'espèces, et l'ADN confirme que nous sommes les derniers survivants d'un groupe autrefois plus divers.
+
 ## Les pièges
 
 - L'humain ne descend pas du chimpanzé : ancêtre commun.

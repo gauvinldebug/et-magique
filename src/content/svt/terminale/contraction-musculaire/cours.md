@@ -61,6 +61,22 @@ La **respiration** se déroule dans la mitochondrie : le glucose est oxydé comp
 
 Le sprinteur compte surtout sur la phosphocréatine et la fermentation ; le marathonien sur la respiration. L'entraînement modifie les fibres : plus de mitochondries et de capillaires en endurance, plus de myofibrilles en force.
 
+## Document : ce qui raccourcit dans un sarcomère
+
+En 1954, deux équipes, celle d'Andrew Huxley et celle d'Hugh Huxley et Jean Hanson, observent des fibres musculaires au microscope pendant la contraction. Elles mesurent les bandes visibles dans chaque sarcomère.
+
+| Partie du sarcomère | Pendant la contraction |
+|---|---|
+| bande A (filaments épais) | longueur inchangée |
+| bande I (filaments fins seuls) | raccourcit |
+| zone H (centre, filaments épais seuls) | raccourcit, peut disparaître |
+
+**Ce que montre ce document** : les filaments ne raccourcissent pas eux-mêmes. Les filaments fins **glissent** entre les filaments épais, vers le centre du sarcomère, et le chevauchement augmente.
+
+## Retour au problème
+
+<mark>La cellule se raccourcit parce que des milliers de sarcomères raccourcissent en même temps</mark>, par glissement des filaments d'actine le long de la myosine. Chaque mouvement de myosine consomme de l'ATP. Le sprinteur le régénère vite par des voies sans dioxygène, le marathonien par la respiration, plus lente mais durable.
+
 ## Les pièges
 
 - Ce sont les **sarcomères** qui raccourcissent, pas les filaments.

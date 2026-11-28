@@ -55,6 +55,16 @@ Quand tout l'océan a disparu, les deux continents se rencontrent. La croûte co
 - **Chevauchements** et **nappes de charriage** : des ensembles de roches glissent sur des dizaines de kilomètres et s'empilent.
 - **Racine crustale** : la croûte s'épaissit jusqu'à 50 ou 70 km sous la chaîne (contre 30 km en moyenne).
 
+## Document : le massif du Chenaillet
+
+Près de Montgenèvre, dans les Hautes-Alpes, le massif du Chenaillet présente, de bas en haut : des péridotites transformées en serpentinites, des gabbros, puis des basaltes en coussins, ces boules typiques d'une lave refroidie brutalement dans l'eau.
+
+**Ce que montre ce document** : cette succession est celle de la lithosphère océanique, de son manteau jusqu'à ses laves de surface. Les basaltes en coussins prouvent que ces laves se sont épanchées sous la mer. C'est une **ophiolite** : un morceau d'ancien océan, l'océan alpin, charrié sur le continent lors de la fermeture de cet océan.
+
+## Retour au problème
+
+Un océan s'est ouvert entre l'Europe et l'Afrique, puis s'est refermé par subduction. <mark>Lors de la collision, des morceaux de plancher océanique ont été charriés sur les continents</mark> et soulevés avec la chaîne de montagnes. Les coquillages de l'Himalaya racontent la même histoire, avec l'océan qui séparait l'Inde de l'Asie.
+
 ## Les pièges
 
 - Faille **normale** : étirement (ouverture). Faille **inverse** : compression (collision).

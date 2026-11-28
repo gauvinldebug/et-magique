@@ -59,6 +59,16 @@ Un **vaccin** provoque ce premier contact sans la maladie, avec un antigène ren
 
 Quand une grande partie de la population est vaccinée, le microbe circule mal : même les personnes non vaccinées (nourrissons, malades) sont protégées. C'est l'**immunité de groupe**.
 
+## Document : l'expérience de Jenner
+
+En 1796, le médecin anglais Edward Jenner remarque que les fermières qui ont attrapé la vaccine, une maladie bénigne des vaches, ne contractent pas la variole. Il inocule du pus de vaccine à un garçon de 8 ans, James Phipps. Six semaines plus tard, il lui inocule de la variole : l'enfant ne tombe pas malade.
+
+**Ce que montre ce document** : le contact avec un agent proche et inoffensif protège contre une maladie grave. Le mot « vaccin » vient de *vacca*, la vache. Aujourd'hui, une telle expérience sur un enfant serait interdite : c'est un document d'histoire des sciences, pas un modèle.
+
+## Retour au problème
+
+<mark>Après un premier contact, des lymphocytes mémoire restent dans l'organisme</mark> pendant des années. Au contact suivant, ils réagissent plus vite et plus fort, avant que la maladie ne se déclare. Le vaccin provoque ce premier contact sans la maladie.
+
 ## Les pièges
 
 - Un vaccin contient un **antigène**, pas des anticorps.

@@ -61,6 +61,21 @@ Aujourd'hui, le rythme d'extinction est estimé des dizaines à des centaines de
 
 Protéger la biodiversité, c'est aussi protéger ce qu'elle nous apporte : pollinisation, sols fertiles, eau propre, médicaments.
 
+## Exemple guidé
+
+Pour estimer le nombre de poissons dans un étang, on en capture 40, on les marque et on les relâche. Une semaine plus tard, on en capture 50, dont 8 sont marqués. Estime la taille de la population.
+
+1. **L'hypothèse** : les poissons marqués se sont mélangés au hasard. La proportion de marqués dans la seconde capture est donc la même que dans tout l'étang.
+2. **L'égalité des proportions** : $\dfrac{8}{50} = \dfrac{40}{N}$.
+3. **Le calcul** : $N = \dfrac{40 \times 50}{8} = 250$ poissons.
+4. **La précision** : avec si peu de recaptures, l'estimation est approximative. En répétant l'opération, on obtient un intervalle plutôt qu'un nombre exact.
+
+La méthode suppose une population fermée, sans naissances, morts ni migrations entre les deux captures, et des marques qui ne gênent pas les poissons.
+
+## Retour au problème
+
+Des extinctions ont toujours eu lieu, et cinq crises majeures ont marqué l'histoire de la vie. <mark>Le rythme actuel des disparitions est bien plus rapide que le rythme de fond</mark> mesuré dans les fossiles, à cause de la destruction des milieux, de la surexploitation, des pollutions, des espèces invasives et du changement climatique.
+
 ## Les pièges
 
 - La biodiversité ne se réduit pas au nombre d'espèces : il y a aussi les gènes et les écosystèmes.

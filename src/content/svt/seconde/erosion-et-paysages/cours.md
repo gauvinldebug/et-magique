@@ -47,6 +47,16 @@ L'eau altère les minéraux, transporte les débris et dépose les sédiments. L
 
 Les humains modifient les paysages : carrières, barrages qui retiennent les sédiments, sols mis à nu qui s'érodent plus vite. Ils utilisent aussi les ressources sédimentaires : sable et graviers pour le béton, argile pour les briques. Le sable est la ressource la plus extraite au monde après l'eau.
 
+## Document : les chaos granitiques
+
+À Huelgoat, en Bretagne, ou au Sidobre, dans le Tarn, d'énormes boules de granite arrondies s'entassent dans les sous-bois. Autour d'elles, le sol est fait d'un sable grossier, l'**arène granitique**, où l'on reconnaît des grains de quartz intacts et des particules d'argile.
+
+**Ce que montre ce document** : l'eau s'infiltre dans les fissures du granite et attaque chimiquement certains minéraux, comme les feldspaths, qui se transforment en argile. Le quartz résiste. La roche se défait en sable le long des fissures, et les blocs s'arrondissent par les angles, attaqués de plusieurs côtés à la fois. L'eau de ruissellement emporte ensuite le sable : il ne reste que les boules.
+
+## Retour au problème
+
+<mark>Le Massif central a subi l'érosion pendant des centaines de millions d'années</mark> : la chaîne qui l'a formé date d'environ 300 millions d'années, et elle était sans doute aussi haute que les Alpes. Altération, érosion et transport l'ont usée et arrondie. Les Alpes, beaucoup plus jeunes, n'ont pas encore eu ce temps.
+
 ## Les pièges
 
 - Altération sur place, érosion qui emporte.

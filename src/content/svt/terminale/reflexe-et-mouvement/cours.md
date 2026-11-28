@@ -65,6 +65,21 @@ Le motoneurone reçoit des milliers de synapses, excitatrices et inhibitrices, v
 
 Les cartes motrices ne sont pas figées : elles se **remodèlent** avec l'apprentissage (un violoniste a une zone de la main gauche plus étendue) et après une lésion (rééducation après un AVC). Cette plasticité diminue avec l'âge mais ne disparaît jamais.
 
+## Document : deux délais très différents
+
+On enregistre l'activité électrique du quadriceps (électromyogramme). Dans un premier essai, on frappe le tendon sous le genou. Dans un second, le sujet doit lever la jambe dès qu'il voit une lumière s'allumer.
+
+| Situation | Délai avant la contraction (ordre de grandeur) |
+|---|---|
+| réflexe rotulien | environ 20 à 30 millisecondes |
+| mouvement volontaire en réponse à un signal | environ 150 à 250 millisecondes |
+
+**Ce que montre ce document** : le réflexe est dix fois plus rapide. Son trajet est court : du muscle à la moelle épinière et retour, avec une seule synapse entre le neurone sensoriel et le motoneurone. Le mouvement volontaire passe par le cerveau, qui traite le signal et décide avant d'envoyer l'ordre.
+
+## Retour au problème
+
+<mark>Le réflexe passe par la moelle épinière, le mouvement volontaire par le cortex moteur</mark>. Dans les deux cas, ce sont les mêmes motoneurones qui commandent le quadriceps : ils reçoivent leurs messages soit directement du neurone sensoriel, soit du cerveau.
+
 ## Les pièges
 
 - Réflexe myotatique : **une seule** synapse (récepteur et effecteur dans le même muscle).
