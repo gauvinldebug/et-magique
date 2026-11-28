@@ -14,41 +14,66 @@ pdf:
 suivant: futur-proche
 ---
 
-## Le problème
+## Ce que tu vas comprendre
 
-« Je dois partir », « il faut respecter les règles », « tu devrais te reposer » : trois nuances, trois constructions.
+Pour dire qu'il faut faire quelque chose, l'espagnol a plusieurs tournures : *tener que* pour une obligation personnelle, *hay que* pour une obligation générale, et *deber* pour un devoir moral ou un conseil. Ce chapitre explique chacune et comment choisir.
 
-## L'idée : le panneau et la conscience
+## L'idée : qui est obligé ?
 
-**Hay que**, c'est le **panneau** : une règle pour tout le monde. **Tener que**, c'est ton **agenda** : ce que toi tu dois faire. **Deber**, c'est ta **conscience** : ce qui est juste ou conseillé.
+La question clé est : **qui est obligé ?** Une personne précise (moi, toi, mes parents) ? Ou tout le monde, en général ? La réponse dit quelle tournure utiliser.
 
-## Les trois tournures
+## Tener que : une personne précise
 
 <div class="encadre">
 
-| Tournure | Sens | Exemple |
-|---|---|---|
-| tener que + inf. | obligation personnelle | Tengo que irme. |
-| hay que + inf. | obligation générale | Hay que reciclar. |
-| deber + inf. | devoir, conseil | Debes descansar. |
+**Tener** conjugué + **que** + infinitif = devoir, être obligé de.
+*tengo que, tienes que, tiene que, tenemos que, tenéis que, tienen que.*
+*Tengo que estudiar para el examen. Mis padres tienen que trabajar el sábado.*
+*Tener* a une diphtongue (*tienes*) et une 1re personne irrégulière (*tengo*).
 
 </div>
 
-## Exemples
+## Hay que : tout le monde, en général
+
+<div class="encadre">
+
+**Hay que** + infinitif = il faut (pour tout le monde). Invariable.
+*Hay que respetar a los demás. Hay que reciclar.*
+Il correspond au « il faut » impersonnel français, sans sujet précis.
+
+</div>
+
+## Deber : le devoir et le conseil
 
 <div class="etape o">
 
-- *Mañana tenemos que levantarnos temprano.*
-- *Para aprobar, hay que trabajar.*
-- *No deberías comer tanto azúcar* (conditionnel = conseil plus doux).
+- **Deber** + infinitif = devoir (moral, une règle de conduite). *Debes decir la verdad.* (Tu dois dire la vérité.)
+- Au conditionnel, **debería** donne un **conseil** : *Deberías dormir más.* (Tu devrais dormir plus.)
+- **Deber de** + infinitif exprime une **supposition** : *Debe de ser tarde.* (Il doit être tard.)
 
 </div>
 
-## La négation
+## Résumé : comment choisir
 
-*No hay que* = ce n'est pas nécessaire (ou il ne faut pas, selon le contexte). *No tienes que venir* = tu n'es pas obligé.
+| Situation | Tournure |
+|---|---|
+| obligation d'une personne | tener que |
+| règle pour tout le monde | hay que |
+| devoir moral | deber |
+| conseil | debería |
+
+## L'interdiction et l'absence d'obligation
+
+- **Interdiction** : *no se puede* (on ne peut pas), *está prohibido* + infinitif (il est interdit de). *Está prohibido fumar.*
+- **Pas d'obligation** : *no tener que* : *No tienes que venir si no quieres.* (Tu n'es pas obligé.)
+- *No hay que* veut souvent dire « il ne faut pas » : *No hay que tirar papeles al suelo.*
+
+## Exemple guidé
+
+Le règlement d'un camp de vacances : *En el campamento hay que levantarse a las ocho. Todos tenemos que ayudar a preparar la comida. Está prohibido usar el móvil por la noche. Si estás cansado, deberías hablar con un monitor. Y no tienes que llevar sábanas: el campamento las da.*
 
 ## Les pièges
 
-- *Tener* diphtongue : *tienes que*.
-- *Hay que* ne se conjugue pas avec un sujet.
+- *Tengo de estudiar* est faux : **tengo que**.
+- *Hay que* ne se conjugue jamais : *hay que estudiar*, pas *hayo que*.
+- *Deberías* est un conseil, plus doux que *tienes que*.
