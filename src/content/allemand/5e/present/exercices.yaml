@@ -1,0 +1,40 @@
+exercices:
+- titre: Conjuguer
+  difficulte: 1
+  type: application
+  enonce: |
+    *ich (wohnen), du (spielen), wir (lernen).*
+  indice: Terminaisons.
+  etapes:
+  - type: calcul
+    titre: Les formes
+    texte: -e, -st, -en.
+  - type: conc
+    titre: Réponse
+    texte: <mark>ich wohne, du spielst, wir lernen.</mark>
+- titre: Verbes forts
+  difficulte: 2
+  type: methode
+  enonce: |
+    *du (lesen), er (fahren), sie (sprechen) (elle).*
+  indice: e → ie, a → ä, e → i.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Changement de voyelle à du et er/sie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>du liest, er fährt, sie spricht.</mark>
+- titre: Wir fähren
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Wir fähren nach Berlin.*
+  indice: Personne.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Changement de voyelle à wir.
+  - type: conc
+    titre: Correction
+    texte: <mark>Wir fahren nach Berlin.</mark>

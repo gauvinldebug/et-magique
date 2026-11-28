@@ -1,0 +1,46 @@
+questions:
+- question: '*Der Film, … ich gesehen habe* :'
+  choix:
+  - den
+  - der
+  - dem
+  - dessen
+  bonne: 0
+  explication: Masc. acc.
+  revoir: cours
+- question: '*Die Leute, mit … ich spreche* :'
+  choix:
+  - denen
+  - den
+  - die
+  - deren
+  bonne: 0
+  explication: Datif pluriel.
+  revoir: cours
+- question: '« La femme dont le fils… » :'
+  choix:
+  - die Frau, deren Sohn
+  - die Frau, dessen Sohn
+  - die Frau, die Sohn
+  - die Frau, der Sohn
+  bonne: 0
+  explication: Génitif féminin.
+  revoir: cours
+- question: '*Alles, … er sagt* :'
+  choix:
+  - was
+  - das
+  - der
+  - welches
+  bonne: 0
+  explication: was.
+  revoir: cours
+- question: Dans la relative, le verbe est…
+  choix:
+  - à la fin
+  - en 2e place
+  - en 1re place
+  - après le pronom
+  bonne: 0
+  explication: Subordonnée.
+  revoir: cours

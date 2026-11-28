@@ -1,0 +1,46 @@
+questions:
+- question: '*spielen*, du :'
+  choix:
+  - spielst
+  - spielt
+  - spiele
+  - spielen
+  bonne: 0
+  explication: -st.
+  revoir: cours
+- question: '*sein*, wir :'
+  choix:
+  - sind
+  - seid
+  - bin
+  - ist
+  bonne: 0
+  explication: wir sind.
+  revoir: cours
+- question: '*sehen*, er :'
+  choix:
+  - sieht
+  - seht
+  - siehst
+  - sehen
+  bonne: 0
+  explication: e → ie.
+  revoir: cours
+- question: '« Parlez-vous allemand ? » :'
+  choix:
+  - Sprechen Sie Deutsch?
+  - Spricht Sie Deutsch?
+  - Sprecht ihr Deutsch? (poli)
+  - Sprechen sie Deutsch? (minuscule)
+  bonne: 0
+  explication: Sie.
+  revoir: cours
+- question: '*arbeiten*, er :'
+  choix:
+  - arbeitet
+  - arbeit
+  - arbeitt
+  - arbeiten
+  bonne: 0
+  explication: Ajout d'un e.
+  revoir: cours

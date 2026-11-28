@@ -1,0 +1,40 @@
+exercices:
+- titre: Après der
+  difficulte: 1
+  type: application
+  enonce: |
+    *Ich sehe den (alt) Mann und die (jung) Frau.*
+  indice: Accusatif m. et f.
+  etapes:
+  - type: calcul
+    titre: Les terminaisons
+    texte: den → -en, die → -e.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ich sehe den alten Mann und die junge Frau.</mark>
+- titre: Après ein
+  difficulte: 2
+  type: methode
+  enonce: |
+    *Das ist ein (neu) Fahrrad. Ich habe einen (neu) Computer.*
+  indice: Neutre nom., masculin acc.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: ein sans marque → -es. einen marqué → -en.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Das ist ein neues Fahrrad. Ich habe einen neuen Computer.</mark>
+- titre: Attribut
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Das Wetter ist schönes.*
+  indice: Attribut.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Adjectif attribut décliné.
+  - type: conc
+    titre: Correction
+    texte: <mark>Das Wetter ist schön.</mark>

@@ -1,0 +1,40 @@
+exercices:
+- titre: Hypothèse
+  difficulte: 1
+  type: application
+  enonce: |
+    Traduire : *Si j'avais un chien, je serais content.*
+  indice: hätte, wäre.
+  etapes:
+  - type: calcul
+    titre: La phrase
+    texte: wenn + hätte à la fin, wäre dans la principale.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Wenn ich einen Hund hätte, wäre ich glücklich.</mark>
+- titre: Politesse
+  difficulte: 2
+  type: methode
+  enonce: |
+    Demander poliment l'heure à un adulte.
+  indice: Könnten Sie.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Modal au subjonctif II + Sie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Könnten Sie mir sagen, wie spät es ist?</mark>
+- titre: Würde sein
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Wenn ich Zeit würde haben, würde ich mitkommen.*
+  indice: haben.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: würde + haben.
+  - type: conc
+    titre: Correction
+    texte: <mark>Wenn ich Zeit hätte, würde ich mitkommen.</mark>

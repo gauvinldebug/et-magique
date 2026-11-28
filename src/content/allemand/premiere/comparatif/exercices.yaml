@@ -1,0 +1,40 @@
+exercices:
+- titre: Comparer
+  difficulte: 1
+  type: application
+  enonce: |
+    Traduire : *Berlin est plus grand que Munich.*
+  indice: groß → größer als.
+  etapes:
+  - type: calcul
+    titre: La forme
+    texte: inflexion + er, als.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Berlin ist größer als München.</mark>
+- titre: Préférences
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : *J'aime le café, je préfère le thé, mais ce que j'aime le plus, c'est le chocolat chaud.*
+  indice: gern, lieber, am liebsten.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Trois marches de gern.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ich trinke gern Kaffee, lieber Tee, aber am liebsten heiße Schokolade.</mark>
+- titre: Mehr schön
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Dieses Buch ist mehr interessant als der Film.*
+  indice: Formation.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: mehr + adjectif.
+  - type: conc
+    titre: Correction
+    texte: <mark>Dieses Buch ist interessanter als der Film.</mark>

@@ -1,0 +1,40 @@
+exercices:
+- titre: Traduire
+  difficulte: 1
+  type: application
+  enonce: |
+    *das schlafende Baby*
+  indice: Participe I.
+  etapes:
+  - type: calcul
+    titre: Le sens
+    texte: schlafen + d = qui dort.
+  - type: conc
+    titre: Réponse
+    texte: <mark>le bébé qui dort.</mark>
+- titre: Groupe étendu
+  difficulte: 2
+  type: methode
+  enonce: |
+    *die von vielen Schülern gelesene Zeitung*
+  indice: Ouvrir la valise.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: die … Zeitung, puis von vielen Schülern gelesen (lu par).
+  - type: conc
+    titre: Réponse
+    texte: <mark>le journal lu par beaucoup d'élèves.</mark>
+- titre: Le sens
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève traduit *die gestohlenen Bilder* par « les tableaux qui volent ». Corriger.
+  indice: Participe II.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Participe II lu comme actif.
+  - type: conc
+    titre: Correction
+    texte: <mark>les tableaux volés (qui ont été volés).</mark>

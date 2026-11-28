@@ -641,4 +641,42 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'expression-ecrite', titre: 'Méthode : rédiger en espagnol' },
     ],
   },
+  allemand: {
+    '5e': [
+      { slug: 'prononciation-et-genre', titre: 'La prononciation et le genre des noms' },
+      { slug: 'present', titre: 'Le présent' },
+      { slug: 'verbe-en-deuxieme-position', titre: 'Le verbe en deuxième position' },
+      { slug: 'accusatif', titre: 'Le nominatif et l\'accusatif' },
+    ],
+    '4e': [
+      { slug: 'datif', titre: 'Le datif' },
+      { slug: 'verbes-de-modalite', titre: 'Les verbes de modalité' },
+      { slug: 'prepositions', titre: 'Les prépositions' },
+      { slug: 'parfait', titre: 'Le parfait' },
+    ],
+    '3e': [
+      { slug: 'subordonnees', titre: 'Les subordonnées : le verbe à la fin' },
+      { slug: 'preterit', titre: 'Le prétérit' },
+      { slug: 'futur', titre: 'Le futur avec werden' },
+      { slug: 'verbes-separables', titre: 'Les verbes à particule séparable' },
+    ],
+    seconde: [
+      { slug: 'declinaison-adjectif', titre: 'La déclinaison de l\'adjectif' },
+      { slug: 'passif', titre: 'Le passif' },
+      { slug: 'subjonctif-2', titre: 'Le subjonctif II' },
+      { slug: 'relatives', titre: 'Les relatives' },
+    ],
+    premiere: [
+      { slug: 'genitif', titre: 'Le génitif' },
+      { slug: 'discours-indirect', titre: 'Le discours indirect et le subjonctif I' },
+      { slug: 'infinitives', titre: 'Zu, um … zu et damit' },
+      { slug: 'comparatif', titre: 'Le comparatif et le superlatif' },
+    ],
+    terminale: [
+      { slug: 'participes-epithetes', titre: 'Les participes épithètes' },
+      { slug: 'connecteurs', titre: 'Les connecteurs : obwohl, trotzdem, deshalb' },
+      { slug: 'axes-culturels', titre: 'Les axes culturels en allemand' },
+      { slug: 'expression-ecrite', titre: 'Méthode : rédiger en allemand' },
+    ],
+  },
 };

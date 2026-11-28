@@ -1,0 +1,46 @@
+questions:
+- question: 'Comparatif de *alt* :'
+  choix:
+  - älter
+  - alter
+  - mehr alt
+  - ältest
+  bonne: 0
+  explication: Inflexion.
+  revoir: cours
+- question: 'Superlatif de *gut* :'
+  choix:
+  - am besten
+  - am gutsten
+  - am bessten
+  - am meisten
+  bonne: 0
+  explication: Irrégulier.
+  revoir: cours
+- question: '« Aussi grand que » :'
+  choix:
+  - so groß wie
+  - so groß als
+  - größer wie
+  - so groß dass
+  bonne: 0
+  explication: Égalité.
+  revoir: cours
+- question: '*Ich spiele lieber Tennis* :'
+  choix:
+  - je préfère jouer au tennis
+  - j'aime le tennis
+  - je joue souvent au tennis
+  - je joue mieux au tennis
+  bonne: 0
+  explication: lieber.
+  revoir: cours
+- question: 'Comparatif de *hoch* :'
+  choix:
+  - höher
+  - hocher
+  - höcher
+  - mehr hoch
+  bonne: 0
+  explication: Le c tombe.
+  revoir: cours

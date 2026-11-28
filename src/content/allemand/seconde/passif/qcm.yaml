@@ -1,0 +1,46 @@
+questions:
+- question: 'Passif présent :'
+  choix:
+  - Das Essen wird gekocht.
+  - Das Essen ist kochen.
+  - Das Essen wurde kocht.
+  - Das Essen hat gekocht.
+  bonne: 0
+  explication: werden + PP.
+  revoir: cours
+- question: 'Prétérit passif :'
+  choix:
+  - wurde gebaut
+  - war gebaut worden
+  - wird gebaut
+  - ist gebaut
+  bonne: 0
+  explication: wurde.
+  revoir: cours
+- question: 'Agent personne :'
+  choix:
+  - von + datif
+  - durch + datif
+  - mit + accusatif
+  - bei + datif
+  bonne: 0
+  explication: von.
+  revoir: cours
+- question: '*Hier wird nicht gesprochen* :'
+  choix:
+  - on ne parle pas ici
+  - il ne parlera pas ici
+  - ici ne parle pas
+  - il n'a pas parlé ici
+  bonne: 0
+  explication: Passif impersonnel.
+  revoir: cours
+- question: '*Die Tür ist geschlossen* exprime…'
+  choix:
+  - un état
+  - un processus
+  - un futur
+  - une obligation
+  bonne: 0
+  explication: sein + PP.
+  revoir: cours

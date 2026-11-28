@@ -1,0 +1,46 @@
+questions:
+- question: 'Subjonctif I de *sein*, er :'
+  choix:
+  - sei
+  - wäre
+  - ist
+  - seie
+  bonne: 0
+  explication: Irrégulier.
+  revoir: cours
+- question: Le subjonctif I sert surtout…
+  choix:
+  - à rapporter des paroles
+  - à exprimer une hypothèse
+  - à donner un ordre
+  - à parler du futur
+  bonne: 0
+  explication: Guillemets invisibles.
+  revoir: cours
+- question: '*Sie sagen, sie … keine Zeit.*'
+  choix:
+  - hätten
+  - haben
+  - habe
+  - hatten
+  bonne: 0
+  explication: Forme ambiguë.
+  revoir: cours
+- question: 'Question rapportée :'
+  choix:
+  - Er fragt, ob du kommst.
+  - Er fragt, wenn du kommst.
+  - Er fragt, dass du kommst.
+  - Er fragt, kommst du.
+  bonne: 0
+  explication: ob.
+  revoir: cours
+- question: '*Er sagt, er habe gearbeitet* est…'
+  choix:
+  - un passé rapporté
+  - un futur
+  - un ordre
+  - un irréel
+  bonne: 0
+  explication: habe + PP.
+  revoir: cours

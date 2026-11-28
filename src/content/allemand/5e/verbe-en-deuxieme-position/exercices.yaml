@@ -1,0 +1,40 @@
+exercices:
+- titre: Inversion
+  difficulte: 1
+  type: application
+  enonce: |
+    Commencer par *Morgen* : *Ich fahre nach Hamburg morgen.*
+  indice: Verbe en 2e place.
+  etapes:
+  - type: calcul
+    titre: La phrase
+    texte: Morgen, puis verbe, puis sujet.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Morgen fahre ich nach Hamburg.</mark>
+- titre: Questions
+  difficulte: 2
+  type: methode
+  enonce: |
+    Poser deux questions : est-ce qu'il lit ? Où habite-t-elle ?
+  indice: Fermée, ouverte.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: 'Fermée : verbe en tête. Ouverte : W- + verbe.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Liest er? Wo wohnt sie?</mark>
+- titre: L'ordre français
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Am Samstag wir gehen ins Kino.*
+  indice: La chaise.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Verbe en 3e place.
+  - type: conc
+    titre: Correction
+    texte: <mark>Am Samstag gehen wir ins Kino.</mark>

@@ -1,0 +1,46 @@
+questions:
+- question: 'Accusatif de *der Ball* :'
+  choix:
+  - den Ball
+  - dem Ball
+  - der Ball
+  - des Balls
+  bonne: 0
+  explication: Masculin.
+  revoir: cours
+- question: '*Ich sehe … Katze.*'
+  choix:
+  - die
+  - den
+  - der
+  - dem
+  bonne: 0
+  explication: Féminin inchangé.
+  revoir: cours
+- question: 'Pronom accusatif de *er* :'
+  choix:
+  - ihn
+  - ihm
+  - er
+  - sein
+  bonne: 0
+  explication: ihn.
+  revoir: cours
+- question: '*Es gibt* est suivi…'
+  choix:
+  - de l'accusatif
+  - du nominatif
+  - du datif
+  - du génitif
+  bonne: 0
+  explication: Es gibt einen Park.
+  revoir: cours
+- question: '*Ich habe … Hund.* (négation)'
+  choix:
+  - keinen
+  - kein
+  - nicht
+  - keine
+  bonne: 0
+  explication: Masculin accusatif.
+  revoir: cours

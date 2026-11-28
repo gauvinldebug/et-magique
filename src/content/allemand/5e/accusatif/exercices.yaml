@@ -1,0 +1,40 @@
+exercices:
+- titre: Accusatif
+  difficulte: 1
+  type: application
+  enonce: |
+    *Ich habe (ein) Bruder und (eine) Katze.*
+  indice: Masculin, féminin.
+  etapes:
+  - type: calcul
+    titre: Les formes
+    texte: Bruder masculin → einen. Katze → eine.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ich habe einen Bruder und eine Katze.</mark>
+- titre: Qui fait quoi
+  difficulte: 2
+  type: methode
+  enonce: |
+    *Den Lehrer fragt der Schüler.* Qui pose la question ?
+  indice: Les articles.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: der = sujet (nominatif), den = complément.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est l'élève (der Schüler) qui interroge le professeur.</mark>
+- titre: Avec sein
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : *Das ist einen Hund.*
+  indice: sein.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Accusatif après sein.
+  - type: conc
+    titre: Correction
+    texte: <mark>Das ist ein Hund.</mark>

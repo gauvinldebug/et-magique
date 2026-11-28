@@ -1,0 +1,40 @@
+exercices:
+- titre: Construire
+  difficulte: 1
+  type: application
+  enonce: |
+    *Ich / können / gut / schwimmen.*
+  indice: Deux bornes.
+  etapes:
+  - type: calcul
+    titre: L'ordre
+    texte: kann en 2e, schwimmen à la fin.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ich kann gut schwimmen.</mark>
+- titre: Le règlement
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : *On n'a pas le droit de manger en classe. Tu n'es pas obligé de répondre.*
+  indice: nicht dürfen, nicht müssen.
+  etapes:
+  - type: methode
+    titre: La méthode
+    texte: Interdit → darf nicht. Pas obligé → musst nicht.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Man darf in der Klasse nicht essen. Du musst nicht antworten.</mark>
+- titre: Ich will
+  difficulte: 2
+  type: piege
+  enonce: |
+    *Ich will nach Berlin fahren* signifie-t-il « je vais aller à Berlin » ?
+  indice: Faux ami.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: will = veux.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Non : « je veux aller à Berlin ».</mark>'
