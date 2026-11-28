@@ -15,46 +15,71 @@ pdf:
 
 ## Le problème
 
-Dans un sac, il y a 3 billes rouges et 7 billes bleues. Tu en tires une sans regarder. As-tu plus de chances d'avoir une rouge ou une bleue ? Peut-on le dire avec un nombre ?
+Dans un sac, il y a 3 billes rouges, 5 billes bleues et 2 billes vertes. Tu en tires une sans regarder. Quelle couleur a le plus de chances de sortir ? Peut-on le dire avec un nombre ? Et quelle est la probabilité de ne pas tirer une bleue ?
 
 ## L'idée : le sac de billes
 
-Si tu tires beaucoup de fois en remettant la bille, tu tomberas sur une bleue environ 7 fois sur 10. Ce « 7 sur 10 », c'est la **probabilité** de tirer une bleue. Elle dit à quel point un résultat est attendu, sans jamais garantir le prochain tirage.
+Si tu tires une bille, notes sa couleur, la remets, et recommences des centaines de fois, tu tomberas sur une bleue environ 5 fois sur 10. Ce « 5 sur 10 », c'est la **probabilité** de tirer une bleue. Elle dit à quel point un résultat est attendu, sans jamais garantir le prochain tirage.
 
 ## Le vocabulaire
 
 <div class="encadre">
 
-- Une **expérience aléatoire** a plusieurs résultats possibles, et on ne peut pas savoir à l'avance lequel sortira.
-- Ces résultats sont les **issues**.
-- Un **événement** est un ensemble d'issues : « obtenir un nombre pair » avec un dé.
+**Expérience aléatoire** : expérience dont on connaît tous les résultats possibles, mais dont on ne peut pas prévoir lequel se produira (lancer un dé, tirer une carte).
+**Issue** : un résultat possible. Pour un dé : 1, 2, 3, 4, 5, 6.
+**Événement** : une condition qui est réalisée par certaines issues. « Obtenir un nombre pair » est réalisé par 2, 4 et 6.
 
 </div>
 
-## Certain, impossible, probable
+## L'échelle des probabilités
 
-- Un événement **certain** se réalise toujours : probabilité 1.
-- Un événement **impossible** ne se réalise jamais : probabilité 0.
-- Une probabilité est toujours un nombre entre 0 et 1.
+La probabilité d'un événement est un nombre **entre 0 et 1**.
+
+- **Impossible** (obtenir 7 avec un dé) : probabilité 0.
+- **Certain** (obtenir un nombre inférieur à 7) : probabilité 1.
+- Entre les deux : **peu probable** près de 0, **très probable** près de 1, **une chance sur deux** à 0,5.
+
+On peut l'écrire en fraction, en décimal ou en pourcentage : $\dfrac{1}{4} = 0{,}25 = 25\,\%$.
 
 ## Calculer une probabilité
 
 <div class="encadre">
 
-Quand toutes les issues ont la même chance (**équiprobabilité**) :
-
-$$P(\text{événement}) = \frac{\text{nombre d'issues favorables}}{\text{nombre total d'issues}}$$
+Quand toutes les issues ont la même chance de se produire (**équiprobabilité**) :
+$$P(\text{événement}) = \frac{\cbleu{\text{nombre d'issues favorables}}}{\corange{\text{nombre total d'issues}}}$$
 
 </div>
 
-Tirer une bille rouge : $P = \dfrac{3}{10}$. Obtenir un nombre pair avec un dé : $\dfrac{3}{6} = \dfrac{1}{2}$.
+On dit qu'il y a équiprobabilité quand le dé est équilibré, la pièce bien faite, les billes indiscernables au toucher.
+
+## L'événement contraire
+
+Le **contraire** de l'événement A, c'est « A ne se réalise pas ». Les deux probabilités se complètent :
+$$P(\text{non A}) = 1 - P(\text{A}).$$
+Avec un dé, P(obtenir un 6) $= \dfrac{1}{6}$, donc P(ne pas obtenir de 6) $= 1 - \dfrac{1}{6} = \dfrac{5}{6}$.
 
 ## Fréquence et probabilité
 
-Si on répète l'expérience un grand nombre de fois, la **fréquence** d'un événement se rapproche de sa probabilité. Sur 10 lancers de pièce, on peut avoir 7 « pile » ; sur 10 000, on sera proche de 5 000.
+Si on répète l'expérience un très grand nombre de fois, la **fréquence** observée d'un événement se rapproche de sa probabilité. Sur 10 lancers de pièce, on peut avoir 7 « pile » ; sur 10 000, on sera très proche de 5 000. Ce rapprochement permet aussi d'**estimer** une probabilité qu'on ne sait pas calculer (une punaise qui tombe sur la pointe ou sur le dos).
+
+## Exemple guidé
+
+On tire une carte dans un jeu de 32 cartes. Quelle est la probabilité de tirer un roi ? Un cœur ?
+
+1. Issues : 32 cartes, toutes équiprobables.
+2. Rois : 4 cartes, donc $P = \dfrac{4}{32} = \dfrac{1}{8}$.
+3. Cœurs : 8 cartes (un quart du jeu), donc $P = \dfrac{8}{32} = \dfrac{1}{4}$.
+
+## Retour au problème
+
+Il y a 10 billes en tout.
+
+- Rouge : $\dfrac{3}{10}$ ; bleue : $\dfrac{5}{10} = \dfrac{1}{2}$ ; verte : $\dfrac{2}{10} = \dfrac{1}{5}$.
+- <mark>Le bleu a le plus de chances de sortir</mark>, une chance sur deux.
+- Ne pas tirer une bleue : $1 - \dfrac{1}{2} = \dfrac{1}{2}$.
 
 ## Les pièges
 
-- Le hasard n'a pas de mémoire.
-- Une probabilité ne dépasse jamais 1.
-- La formule ne marche que si les issues sont équiprobables.
+- Le hasard n'a pas de mémoire : après cinq « pile », le sixième lancer a toujours une chance sur deux.
+- Une probabilité ne dépasse jamais 1 et n'est jamais négative.
+- La formule ne marche que si les issues sont équiprobables : avec une roue aux secteurs inégaux, il faut tenir compte de leur taille.
