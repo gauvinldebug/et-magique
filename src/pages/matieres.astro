@@ -10,6 +10,8 @@ const publies = await chapitresPublies();
 // Les dossiers de l'accueil : collège, lycée général (spécialités et tronc commun), puis les voies à venir.
 const NIV_COLLEGE = ['6e', '5e', '4e', '3e'];
 const NIV_LYCEE = ['seconde', 'premiere', 'terminale', 'premiere-tronc-commun', 'maths-complementaires', 'maths-expertes', 'ens-scientifique-premiere', 'ens-scientifique-terminale'];
+// Les spécialités commencent en première : leurs cours de seconde sont rangés dans le tronc commun (puces « 2de »).
+const NIV_SPE = NIV_LYCEE.filter((n) => n !== 'seconde');
 const TOUS = ['6e', '5e', '4e', '3e', 'seconde', 'premiere', 'terminale'];
 const a = (m: (typeof MATIERES)[number], niv: string[]) => (m.niveaux ?? TOUS).some((n) => niv.includes(n));
 const DOSSIERS = [
@@ -25,7 +27,7 @@ const SECONDE = MATIERES.filter((m) => m.active && m.specialite && (m.niveaux ??
 const troncActives = MATIERES.filter((m) => m.active && !m.specialite && a(m, ['seconde', 'premiere', 'terminale']));
 const tronc = MATIERES.filter((m) => !m.active && !m.specialite && a(m, ['seconde', 'premiere', 'terminale']));
 const nbDans = (slug: string, niv: string[]) => publies.filter((c) => c.matiere === slug && niv.includes(c.niveau)).length;
-const texte = (m: (typeof MATIERES)[number], niv: string[], plage: string) => `${nbDans(m.slug, niv)} chapitres, ${m.slug === 'nsi' ? 'SNT en seconde, puis spécialité' : m.slug === 'technologie' ? 'de la 5e à la 3e' : plage}`;
+const texte = (m: (typeof MATIERES)[number], niv: string[], plage: string) => `${nbDans(m.slug, niv)} chapitres, ${m.slug === 'technologie' ? 'de la 5e à la 3e' : plage}`;
 
 ---
 <Base titre="Toutes les matières, de la 6e à la terminale" description="Toutes les matières d'Astrolab Cours, du collège au lycée : spécialités, tronc commun, et celles qui arrivent bientôt.">
@@ -50,7 +52,7 @@ const texte = (m: (typeof MATIERES)[number], niv: string[], plage: string) => `$
 
           <div class="dos-panneau" role="tabpanel" id="dos-lycee" aria-labelledby="dos-t-lycee" data-panneau="lycee" data-profil-groupe>
             <h3 class="dos-k">Spécialités</h3>
-            <ul class="dos-affiches">{lycee.actives.map((m, i) => <DosPoster slug={m.slug} nom={m.nom} i={i} texte={texte(m, NIV_LYCEE, 'de la seconde à la terminale')} />)}</ul>
+            <ul class="dos-affiches">{lycee.actives.map((m, i) => <DosPoster slug={m.slug} nom={m.nom} i={i} texte={texte(m, NIV_SPE, 'en première et en terminale')} />)}</ul>
             <ul class="dos-puces">{lycee.bientot.map((m) => <DosPuce slug={m.slug} nom={m.nom} />)}</ul>
             <h3 class="dos-k">Tronc commun</h3>
             {troncActives.length > 0 && <ul class="dos-affiches">{troncActives.map((m, i) => <DosPoster slug={m.slug} nom={m.nom} i={i} texte={texte(m, NIV_LYCEE, (m.niveaux ?? TOUS).includes('terminale') ? 'de la seconde à la terminale' : 'en seconde et en première')} />)}</ul>}

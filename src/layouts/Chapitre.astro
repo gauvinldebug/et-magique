@@ -56,7 +56,7 @@ const graphe: object[] = [
     : { '@type': 'LearningResource', name: titre, description: chapitre.data.description, learningResourceType: types[onglet], educationalLevel: niveauTxt, teaches: chapitre.data.titre, inLanguage: 'fr-FR', isAccessibleForFree: true, url: abs(onglets[i].href), provider: { '@id': `${site.origin}/#org` } },
 ];
 const v = chapitre.data.video;
-if (onglet === 'video' && v.youtube && v.date) graphe.push({ '@type': 'VideoObject', name: chapitre.data.titre, description: chapitre.data.description, thumbnailUrl: `https://i.ytimg.com/vi/${v.youtube}/hqdefault.jpg`, uploadDate: String(v.date), embedUrl: `https://www.youtube.com/embed/${v.youtube}`, contentUrl: `https://www.youtube.com/watch?v=${v.youtube}`, inLanguage: 'fr-FR' });
+if (onglet === 'video' && v.youtube && v.date) graphe.push({ '@type': 'VideoObject', name: chapitre.data.titre, description: chapitre.data.description, thumbnailUrl: `https://i.ytimg.com/vi/${v.youtube}/maxresdefault.jpg`, uploadDate: String(v.date), embedUrl: `https://www.youtube.com/embed/${v.youtube}`, contentUrl: `https://www.youtube.com/watch?v=${v.youtube}`, inLanguage: 'fr-FR' });
 const ld = { '@context': 'https://schema.org', '@graph': graphe };
 ---
 <Base titre={titre} description={chapitre.data.description} matiere={matiere.slug} niveau={niveau.slug}>

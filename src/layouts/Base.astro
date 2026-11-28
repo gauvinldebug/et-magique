@@ -26,7 +26,7 @@ const m = MATIERES[0];
 const ld = {
   '@context': 'https://schema.org',
   '@graph': [
-    { '@type': 'EducationalOrganization', '@id': `${site.origin}/#org`, name: SITE.nom, alternateName: SITE.autresNoms, url: site.origin, logo: new URL('/logo-512.png', site).href, sameAs: [m.youtube, m.instagram].filter(Boolean) },
+    { '@type': 'EducationalOrganization', '@id': `${site.origin}/#org`, name: SITE.nom, alternateName: SITE.autresNoms, url: site.origin, logo: new URL('/logo-512.png', site).href, sameAs: [m.youtube, m.instagram, m.tiktok].filter(Boolean) },
     { '@type': 'WebSite', '@id': `${site.origin}/#site`, name: SITE.nom, alternateName: SITE.autresNoms, url: site.origin, inLanguage: 'fr-FR', publisher: { '@id': `${site.origin}/#org` } },
   ],
 };
