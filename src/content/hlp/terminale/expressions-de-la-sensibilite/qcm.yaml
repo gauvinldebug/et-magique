@@ -1,0 +1,37 @@
+questions:
+- question: Les Rêveries du promeneur solitaire sont de…
+  choix:
+  - Rousseau
+  - Chateaubriand
+  - Lamartine
+  - Musset
+  bonne: 0
+  explication: '1782.'
+  revoir: cours
+- question: La Confession d'un enfant du siècle est de…
+  choix:
+  - Musset
+  - Hugo
+  - Vigny
+  - Stendhal
+  bonne: 0
+  explication: 1836, le mal du siècle.
+  revoir: cours
+- question: Spleen et Idéal est une section des…
+  choix:
+  - Fleurs du mal
+  - Contemplations
+  - Méditations poétiques
+  - Rêveries
+  bonne: 0
+  explication: Baudelaire, 1857.
+  revoir: cours
+- question: La madeleine de Proust illustre…
+  choix:
+  - la mémoire involontaire
+  - le spleen
+  - le mal du siècle
+  - le bon sauvage
+  bonne: 0
+  explication: Du côté de chez Swann, 1913.
+  revoir: cours

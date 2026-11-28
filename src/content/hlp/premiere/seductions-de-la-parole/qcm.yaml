@@ -1,0 +1,37 @@
+questions:
+- question: Pour résister aux sirènes, Ulysse…
+  choix:
+  - se fait attacher au mât
+  - se bouche les oreilles
+  - tue les sirènes
+  - change de route
+  bonne: 0
+  explication: Il veut les entendre sans périr.
+  revoir: cours
+- question: Dom Juan est une pièce de…
+  choix:
+  - Molière
+  - Racine
+  - Corneille
+  - Marivaux
+  bonne: 0
+  explication: '1665.'
+  revoir: cours
+- question: « Mignonne, allons voir si la rose » est de…
+  choix:
+  - Ronsard
+  - Du Bellay
+  - La Fontaine
+  - Villon
+  bonne: 0
+  explication: Ode adressée à Cassandre.
+  revoir: cours
+- question: Le mot hypocrite vient du grec et signifie…
+  choix:
+  - acteur
+  - menteur
+  - prêtre
+  - séducteur
+  bonne: 0
+  explication: Hypocritès.
+  revoir: cours

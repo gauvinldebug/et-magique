@@ -1,0 +1,37 @@
+questions:
+- question: La théorie des animaux-machines est de…
+  choix:
+  - Descartes
+  - Montaigne
+  - Voltaire
+  - Rousseau
+  bonne: 0
+  explication: Discours de la méthode, 1637.
+  revoir: cours
+- question: '« Je me sers d''animaux pour instruire les hommes » :'
+  choix:
+  - La Fontaine
+  - Ésope
+  - Montaigne
+  - Buffon
+  bonne: 0
+  explication: Dédicace des Fables.
+  revoir: cours
+- question: Pour Bentham, la question décisive est de savoir si les animaux peuvent…
+  choix:
+  - souffrir
+  - parler
+  - raisonner
+  - travailler
+  bonne: 0
+  explication: La sensibilité.
+  revoir: cours
+- question: Depuis 2015, le Code civil définit les animaux comme…
+  choix:
+  - des êtres vivants doués de sensibilité
+  - des biens meubles
+  - des personnes
+  - des machines
+  bonne: 0
+  explication: Réforme de 2015.
+  revoir: cours

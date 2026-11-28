@@ -1,0 +1,37 @@
+exercices:
+- titre: Nature ou degré
+  difficulte: 1
+  type: application
+  enonce: 'Classer : Descartes ; Montaigne.'
+  indice: Différence absolue ou progressive ?
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Descartes : différence de nature. Montaigne : différence de degré.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux manières de tracer la frontière.</mark>
+- titre: L'argument du langage
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi Descartes refuse-t-il de voir de la pensée chez la pie qui parle ?
+  indice: Répondre à propos.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La pie répète des sons mais ne compose pas de réponses adaptées à ce qu'on lui dit.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour Descartes, seul le langage véritable prouve la pensée.</mark>
+- titre: Les fables
+  difficulte: 3
+  type: piege
+  enonce: « Les fables de La Fontaine nous apprennent comment vivent les animaux. » Discuter.
+  indice: Qui est visé ?
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Prendre les animaux des fables pour de vrais animaux.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Ils représentent des types humains : la fable parle des hommes et de la société.</mark>'

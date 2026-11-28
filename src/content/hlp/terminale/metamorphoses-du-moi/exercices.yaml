@@ -1,0 +1,37 @@
+exercices:
+- titre: Autobiographie ou autofiction
+  difficulte: 1
+  type: application
+  enonce: Un auteur raconte sa vie mais change des noms et invente des scènes en le disant. De quoi s'agit-il ?
+  indice: Part d'invention assumée.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: Il mêle sa vie réelle et la fiction, et l'assume.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est une autofiction.</mark>
+- titre: Je est un autre
+  difficulte: 2
+  type: methode
+  enonce: Expliquer « Je est un autre » chez Rimbaud.
+  indice: Le bois et le violon.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le poète n'est pas maître de ce qui s'exprime en lui ; la troisième personne marque cette altérité intérieure.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le moi poétique est traversé par une voix qui le dépasse.</mark>
+- titre: Le moi haïssable
+  difficulte: 3
+  type: piege
+  enonce: « Pascal interdit de parler de soi. » Discuter.
+  indice: Amour-propre.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Prendre une critique de l'amour-propre pour une interdiction de l'introspection.
+  - type: conc
+    titre: Correction
+    texte: <mark>Pascal critique le moi qui se fait le centre de tout ; il analyse lui-même longuement la condition humaine.</mark>

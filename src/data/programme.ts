@@ -757,4 +757,22 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'enjeu-de-la-connaissance', titre: 'L\'enjeu de la connaissance' },
     ],
   },
+  hlp: {
+    premiere: [
+      { slug: 'art-de-la-parole', titre: "Les pouvoirs de la parole : l'art de la parole" },
+      { slug: 'autorite-de-la-parole', titre: "Les pouvoirs de la parole : l'autorité de la parole" },
+      { slug: 'seductions-de-la-parole', titre: 'Les pouvoirs de la parole : les séductions de la parole' },
+      { slug: 'decouverte-du-monde', titre: 'Les représentations du monde : découverte du monde et pluralité des cultures' },
+      { slug: 'decrire-figurer-imaginer', titre: 'Les représentations du monde : décrire, figurer, imaginer' },
+      { slug: 'homme-et-animal', titre: "Les représentations du monde : l'homme et l'animal" },
+    ],
+    terminale: [
+      { slug: 'education-emancipation', titre: 'La recherche de soi : éducation, transmission et émancipation' },
+      { slug: 'expressions-de-la-sensibilite', titre: 'La recherche de soi : les expressions de la sensibilité' },
+      { slug: 'metamorphoses-du-moi', titre: 'La recherche de soi : les métamorphoses du moi' },
+      { slug: 'creation-continuites-ruptures', titre: "L'humanité en question : création, continuités et ruptures" },
+      { slug: 'histoire-et-violence', titre: "L'humanité en question : histoire et violence" },
+      { slug: 'humain-et-ses-limites', titre: "L'humanité en question : l'humain et ses limites" },
+    ],
+  },
 };

@@ -1,0 +1,37 @@
+exercices:
+- titre: Le Corbeau et le Renard
+  difficulte: 1
+  type: application
+  enonce: Quel est l'outil du Renard, et que nous apprend la fable ?
+  indice: Flatterie.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: Il flatte la voix du Corbeau ; celui-ci, vaniteux, ouvre le bec.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Tout flatteur vit aux dépens de celui qui l'écoute.</mark>
+- titre: Tartuffe
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi Orgon croit-il Tartuffe si longtemps ?
+  indice: Désir de croire.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Tartuffe utilise un langage pieux qui inspire confiance, et Orgon veut croire à la sainteté de son protégé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La séduction réussit parce que la victime veut y croire.</mark>
+- titre: La poésie menteuse
+  difficulte: 3
+  type: piege
+  enonce: « Toute parole séduisante est mensongère. » Discuter.
+  indice: Ronsard.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre séduire et tromper.
+  - type: conc
+    titre: Correction
+    texte: <mark>La poésie amoureuse séduit en disant une vérité (le temps passe) ; seul le séducteur intéressé trompe.</mark>
