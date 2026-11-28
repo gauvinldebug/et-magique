@@ -1,0 +1,46 @@
+questions:
+- question: La pollution d'une usine est…
+  choix:
+  - une externalité négative
+  - un bien collectif
+  - une asymétrie d'information
+  - un monopole
+  bonne: 0
+  explication: Un coût imposé à des tiers.
+  revoir: cours
+- question: Un bien non rival et non excluable est…
+  choix:
+  - un bien collectif
+  - un bien commun
+  - un bien privé
+  - un bien de luxe
+  bonne: 0
+  explication: 'Ex. : éclairage public.'
+  revoir: cours
+- question: La tragédie des communs est une idée de…
+  choix:
+  - Garrett Hardin
+  - George Akerlof
+  - Arthur Pigou
+  - Adam Smith
+  bonne: 0
+  explication: '1968.'
+  revoir: cours
+- question: Le marché des voitures d'occasion d'Akerlof illustre…
+  choix:
+  - la sélection adverse
+  - l'aléa moral
+  - l'externalité positive
+  - le monopole naturel
+  bonne: 0
+  explication: Les bonnes voitures se retirent.
+  revoir: cours
+- question: Une taxe pigouvienne vise à…
+  choix:
+  - internaliser une externalité
+  - financer la dette
+  - baisser les prix
+  - créer un monopole
+  bonne: 0
+  explication: Le pollueur paie le dommage.
+  revoir: cours

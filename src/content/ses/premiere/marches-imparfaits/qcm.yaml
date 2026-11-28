@@ -1,0 +1,46 @@
+questions:
+- question: Un oligopole, c'est…
+  choix:
+  - quelques vendeurs
+  - un seul vendeur
+  - un seul acheteur
+  - beaucoup de vendeurs
+  bonne: 0
+  explication: 'Ex. : téléphonie mobile.'
+  revoir: cours
+- question: Par rapport à la concurrence parfaite, le monopole pratique…
+  choix:
+  - un prix plus élevé
+  - un prix plus bas
+  - le même prix
+  - un prix nul
+  bonne: 0
+  explication: Et vend une quantité plus faible.
+  revoir: cours
+- question: Un brevet protège une invention pendant…
+  choix:
+  - 20 ans
+  - 5 ans
+  - 100 ans
+  - toujours
+  bonne: 0
+  explication: Durée en France et en Europe.
+  revoir: cours
+- question: Qui sanctionne les ententes en France ?
+  choix:
+  - L'Autorité de la concurrence
+  - La Banque de France
+  - Le Conseil constitutionnel
+  - L'Insee
+  bonne: 0
+  explication: Avec la Commission européenne pour l'UE.
+  revoir: cours
+- question: Le dilemme du prisonnier montre que…
+  choix:
+  - l'intérêt individuel peut nuire à tous
+  - la coopération est spontanée
+  - le monopole est efficace
+  - les prix baissent toujours
+  bonne: 0
+  explication: Théorie des jeux.
+  revoir: cours

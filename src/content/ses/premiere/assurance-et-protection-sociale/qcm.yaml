@@ -1,0 +1,46 @@
+questions:
+- question: La Sécurité sociale a été créée en…
+  choix:
+  - '1945'
+  - '1905'
+  - '1968'
+  - '1981'
+  bonne: 0
+  explication: À la Libération.
+  revoir: cours
+- question: Le RSA relève d'une logique…
+  choix:
+  - d'assistance
+  - d'assurance
+  - de marché
+  - de capitalisation
+  bonne: 0
+  explication: Financé par l'impôt, selon le besoin.
+  revoir: cours
+- question: La mutualisation consiste à…
+  choix:
+  - répartir le coût des risques entre tous
+  - supprimer les risques
+  - faire payer chacun son propre risque
+  - interdire l'assurance
+  bonne: 0
+  explication: Loi des grands nombres.
+  revoir: cours
+- question: Le modèle d'assurance sociale est associé à…
+  choix:
+  - Bismarck
+  - Beveridge
+  - Keynes
+  - Pigou
+  bonne: 0
+  explication: Allemagne, fin du XIXe siècle.
+  revoir: cours
+- question: Être moins prudent une fois assuré, c'est…
+  choix:
+  - l'aléa moral
+  - la sélection adverse
+  - la mutualisation
+  - la franchise
+  bonne: 0
+  explication: Asymétrie après le contrat.
+  revoir: cours

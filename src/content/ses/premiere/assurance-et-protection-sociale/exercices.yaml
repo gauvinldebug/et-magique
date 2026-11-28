@@ -1,0 +1,52 @@
+exercices:
+- titre: Calculer une prime
+  difficulte: 1
+  type: application
+  enonce: Un assureur couvre 10 000 vélos. Chaque année, 3 % sont volés, pour une valeur moyenne de 500 €. Calculer la prime minimale.
+  indice: Nombre de vols × coût / assurés.
+  etapes:
+  - type: calcul
+    titre: Coût total
+    texte: 10 000 × 0,03 × 500 = 150 000 €.
+  - type: calcul
+    titre: Prime
+    texte: 150 000 / 10 000 = 15 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La prime minimale est de 15 € par an.</mark>
+- titre: Assurance ou assistance
+  difficulte: 1
+  type: application
+  enonce: 'Classer : la pension de retraite ; le RSA ; les indemnités chômage ; le minimum vieillesse.'
+  indice: Faut-il avoir cotisé ?
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Assurance : retraite, indemnités chômage. Assistance : RSA, minimum vieillesse.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'assurance suppose d'avoir cotisé ; l'assistance répond à un besoin.</mark>
+- titre: La franchise
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi l'assurance auto impose-t-elle souvent une franchise de quelques centaines d'euros ?
+  indice: Aléa moral.
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: Si tout était remboursé, l'assuré pourrait devenir moins prudent. La franchise lui laisse une part du coût.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La franchise limite l'aléa moral.</mark>
+- titre: L'assurance obligatoire
+  difficulte: 3
+  type: piege
+  enonce: « Rendre une assurance obligatoire, c'est priver les gens de leur liberté sans raison. » Discuter.
+  indice: Sélection adverse.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Ignorer la sélection adverse.
+  - type: conc
+    titre: Correction
+    texte: <mark>L'obligation garde les bons risques dans le pot commun, ce qui permet des primes plus faibles pour tous.</mark>

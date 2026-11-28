@@ -1,0 +1,49 @@
+exercices:
+- titre: Les tailles
+  difficulte: 1
+  type: application
+  enonce: 'Classer : un plombier seul ; une PME de 120 salariés ; un groupe de 50 000 salariés.'
+  indice: Seuils de 10 et 250.
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Plombier : microentreprise. 120 salariés : PME. 50 000 : grande entreprise.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La taille se mesure surtout par l'effectif.</mark>
+- titre: Innovations
+  difficulte: 2
+  type: methode
+  enonce: 'Selon Schumpeter, quel type d''innovation représente : le smartphone ; le travail à la chaîne ; la vente en ligne d''un produit local dans le monde entier ?'
+  indice: Produit, procédé, marché.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: 'Smartphone : nouveau produit. Travail à la chaîne : nouvelle méthode de production. Vente en ligne mondiale : nouveau marché.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'innovation n'est pas seulement un nouveau produit.</mark>
+- titre: Le problème d'agence
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi les actionnaires versent-ils souvent une partie de la rémunération des dirigeants en actions ?
+  indice: Aligner les intérêts.
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: Le dirigeant a alors intérêt à ce que la valeur de l'action augmente, comme les actionnaires.
+  - type: conc
+    titre: Réponse
+    texte: <mark>On réduit le conflit d'intérêts entre l'agent et le principal.</mark>
+- titre: Le patron décide seul
+  difficulte: 3
+  type: piege
+  enonce: « Dans une entreprise, le patron décide de tout. » Discuter.
+  indice: Conseil, actionnaires, CSE, syndicats.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Ignorer les contre-pouvoirs et la diversité des entreprises.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le dirigeant est contrôlé par le conseil et les actionnaires, et doit négocier avec les représentants des salariés.</mark>

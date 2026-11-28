@@ -1,0 +1,49 @@
+exercices:
+- titre: Les quotas
+  difficulte: 1
+  type: application
+  enonce: La population compte 52 % de femmes et 20 % de plus de 65 ans. Combien de femmes et de plus de 65 ans faut-il dans un échantillon de 1 000 personnes ?
+  indice: Proportions.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 'Femmes : 520. Plus de 65 ans : 200.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'échantillon doit reproduire la structure de la population.</mark>
+- titre: Lire un écart
+  difficulte: 2
+  type: methode
+  enonce: Un sondage sur 1 000 personnes donne 47 % de oui et 53 % de non. Peut-on conclure que le non l'emportera ?
+  indice: Marge de ± 3 points.
+  etapes:
+  - type: calcul
+    titre: Intervalles
+    texte: 'Oui : 44 à 50 %. Non : 50 à 56 %.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les intervalles se touchent : le non est probablement devant, mais rien n''est certain.</mark>'
+- titre: La formulation
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi deux sondages sur le même sujet peuvent-ils donner des résultats opposés ?
+  indice: Les mots de la question.
+  etapes:
+  - type: methode
+    titre: Le raisonnement
+    texte: La formulation, l'ordre des questions, les choix proposés orientent les réponses.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le résultat dépend de la question posée autant que de l'opinion mesurée.</mark>
+- titre: L'opinion de tous
+  difficulte: 3
+  type: piege
+  enonce: '« 30 % des Français n''ont pas d''avis : ils ne s''intéressent à rien. » Discuter.'
+  indice: Bourdieu.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Interpréter la non-réponse comme un désintérêt général.
+  - type: conc
+    titre: Correction
+    texte: '<mark>La non-réponse est plus fréquente chez les moins diplômés, qui se sentent moins légitimes à donner un avis : c''est un fait social.</mark>'

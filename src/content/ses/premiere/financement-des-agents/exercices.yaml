@@ -1,0 +1,52 @@
+exercices:
+- titre: Taux d'autofinancement
+  difficulte: 1
+  type: application
+  enonce: Une entreprise investit 800 000 € et dispose de 600 000 € d'épargne propre. Calculer son taux d'autofinancement et son besoin de financement.
+  indice: Épargne / investissement.
+  etapes:
+  - type: calcul
+    titre: Taux
+    texte: 600 000 / 800 000 × 100 = 75 %.
+  - type: calcul
+    titre: Besoin
+    texte: 800 000 − 600 000 = 200 000 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Autofinancement 75 %, besoin de financement 200 000 €.</mark>
+- titre: Taux réel
+  difficulte: 2
+  type: application
+  enonce: Un ménage emprunte à 3,5 %. L'inflation est de 2 %. Quel est approximativement le taux réel ?
+  indice: Retire l'inflation.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 3,5 − 2 = 1,5 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le coût réel du crédit est d'environ 1,5 %.</mark>
+- titre: Action ou obligation
+  difficulte: 2
+  type: methode
+  enonce: Un épargnant prudent hésite entre une action et une obligation d'une même entreprise. Que lui conseiller ?
+  indice: Risque et rémunération.
+  etapes:
+  - type: methode
+    titre: Comparaison
+    texte: L'obligation rapporte un intérêt fixé et est remboursée, sauf faillite. L'action peut rapporter plus, mais sa valeur et ses dividendes varient.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'obligation est moins risquée ; l'action peut rapporter plus.</mark>
+- titre: Déficit et dette
+  difficulte: 3
+  type: piege
+  enonce: « Le déficit a baissé, donc la dette diminue. » Discuter.
+  indice: Flux et stock.
+  etapes:
+  - type: piege
+    titre: L'erreur
+    texte: Confondre un flux et un stock.
+  - type: conc
+    titre: Correction
+    texte: <mark>Tant qu'il y a un déficit, même plus faible, la dette continue d'augmenter.</mark>

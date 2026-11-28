@@ -1,0 +1,46 @@
+questions:
+- question: Une obligation est…
+  choix:
+  - un titre de dette
+  - un titre de propriété
+  - un impôt
+  - une subvention
+  bonne: 0
+  explication: Elle est remboursée avec intérêt.
+  revoir: cours
+- question: En France, les ménages sont en général…
+  choix:
+  - en capacité de financement
+  - en besoin de financement
+  - sans épargne
+  - endettés à 100 %
+  bonne: 0
+  explication: Ils épargnent plus qu'ils n'investissent.
+  revoir: cours
+- question: La dette publique est…
+  choix:
+  - un stock
+  - un flux
+  - un taux
+  - une recette
+  bonne: 0
+  explication: L'accumulation des déficits.
+  revoir: cours
+- question: Le crédit bancaire est un financement…
+  choix:
+  - intermédié
+  - direct
+  - interne
+  - public
+  bonne: 0
+  explication: La banque sert d'intermédiaire.
+  revoir: cours
+- question: Un dividende est versé…
+  choix:
+  - aux actionnaires
+  - aux obligataires
+  - aux banques
+  - à l'État
+  bonne: 0
+  explication: C'est une part du profit.
+  revoir: cours

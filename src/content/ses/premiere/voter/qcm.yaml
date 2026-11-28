@@ -1,0 +1,46 @@
+questions:
+- question: Les suffrages exprimés excluent…
+  choix:
+  - les votes blancs et nuls
+  - les votes des jeunes
+  - les procurations
+  - les votes par correspondance
+  bonne: 0
+  explication: Exprimés = votants − blancs − nuls.
+  revoir: cours
+- question: « On pense politiquement comme on est socialement » résume les travaux de…
+  choix:
+  - Lazarsfeld
+  - Bourdieu
+  - Durkheim
+  - Habermas
+  bonne: 0
+  explication: Comté d'Erie, 1944.
+  revoir: cours
+- question: L'identification partisane est associée à…
+  choix:
+  - l'école de Michigan
+  - Bourdieu
+  - Tocqueville
+  - Merton
+  bonne: 0
+  explication: Années 1950.
+  revoir: cours
+- question: Changer de vote d'une élection à l'autre, c'est…
+  choix:
+  - la volatilité
+  - l'abstention
+  - le vote blanc
+  - l'identification partisane
+  bonne: 0
+  explication: Elle augmente.
+  revoir: cours
+- question: 'Abstention au 1er tour de la présidentielle 2022 : environ…'
+  choix:
+  - 26 %
+  - 5 %
+  - 52 %
+  - 75 %
+  bonne: 0
+  explication: Plus de 52 % aux législatives qui ont suivi.
+  revoir: cours
