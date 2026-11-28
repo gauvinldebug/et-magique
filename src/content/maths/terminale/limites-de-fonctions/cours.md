@@ -5,7 +5,7 @@ description: Les limites de fonctions expliquées avec un train et ses rails, le
 ordre: 3
 publie: 2026-11-22T20:00:00
 video:
-  youtube: ""
+  youtube: "OcgItt1ebY8"
 piege: "**L'exponentielle gagne toujours.** Devant $\\corange{x}^{n}$, $\\mathrm{e}^{\\corange{x}}$ l'emporte en $+\\infty$ : $\\frac{\\mathrm{e}^{\\corange{x}}}{\\corange{x}^{3}} \\to +\\infty$, pas vers 0, même si $\\corange{x}^{3}$ démarre plus vite."
 pdf:
   cours: /pdf/maths/terminale/limites-de-fonctions-cours.pdf
