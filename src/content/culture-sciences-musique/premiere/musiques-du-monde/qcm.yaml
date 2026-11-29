@@ -1,0 +1,37 @@
+questions:
+- question: 'Le tala est :'
+  choix:
+  - un cycle rythmique indien
+  - une gamme arabe
+  - un instrument africain
+  - une danse andalouse
+  bonne: 0
+  explication: Le raga est le cadre mélodique.
+  revoir: cours
+- question: 'Debussy entend un gamelan javanais en :'
+  choix:
+  - '1889'
+  - '1789'
+  - '1913'
+  - '1950'
+  bonne: 0
+  explication: À l'Exposition universelle de Paris.
+  revoir: cours
+- question: 'Le maqâm peut contenir :'
+  choix:
+  - des intervalles plus petits que le demi-ton
+  - uniquement des notes du piano
+  - seulement deux notes
+  - aucune note fixe
+  bonne: 0
+  explication: On parle souvent de quarts de ton.
+  revoir: cours
+- question: 'Le flamenco associe :'
+  choix:
+  - chant, guitare et danse
+  - orgue, chœur et orchestre
+  - gongs et métallophones
+  - sitar et tabla
+  bonne: 0
+  explication: Cante, toque, baile.
+  revoir: cours

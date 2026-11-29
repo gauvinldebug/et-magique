@@ -1,0 +1,37 @@
+questions:
+- question: 'Un fichier MIDI contient :'
+  choix:
+  - des instructions musicales
+  - un enregistrement sonore
+  - une partition imprimée
+  - une vidéo
+  bonne: 0
+  explication: Note, vélocité, instrument.
+  revoir: cours
+- question: 'Le CD est échantillonné à :'
+  choix:
+  - 44 100 Hz
+  - 440 Hz
+  - 8 000 Hz
+  - 1 000 000 Hz
+  bonne: 0
+  explication: En 16 bits.
+  revoir: cours
+- question: 'La musique concrète est fondée par :'
+  choix:
+  - Pierre Schaeffer
+  - Pierre Boulez
+  - John Cage
+  - Claude Debussy
+  bonne: 0
+  explication: Étude aux chemins de fer, 1948.
+  revoir: cours
+- question: 'Le MP3 est un format :'
+  choix:
+  - compressé avec perte
+  - non compressé
+  - compressé sans perte
+  - réservé au MIDI
+  bonne: 0
+  explication: Il supprime ce que l'oreille perçoit mal.
+  revoir: cours

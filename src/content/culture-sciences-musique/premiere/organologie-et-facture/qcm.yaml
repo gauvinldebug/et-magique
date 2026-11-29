@@ -1,0 +1,37 @@
+questions:
+- question: 'La classification de Hornbostel et Sachs date de :'
+  choix:
+  - '1914'
+  - '1714'
+  - '1850'
+  - '1968'
+  bonne: 0
+  explication: Elle vaut pour toutes les cultures.
+  revoir: cours
+- question: 'Le piano est un :'
+  choix:
+  - cordophone frappé
+  - idiophone
+  - aérophone
+  - membranophone
+  bonne: 0
+  explication: Des marteaux frappent les cordes.
+  revoir: cours
+- question: 'Le saxophone est un :'
+  choix:
+  - aérophone à anche simple
+  - cuivre à embouchure
+  - idiophone
+  - électrophone
+  bonne: 0
+  explication: Malgré son corps en métal.
+  revoir: cours
+- question: 'Le piano préparé est une invention de :'
+  choix:
+  - John Cage
+  - Mozart
+  - Adolphe Sax
+  - Robert Moog
+  bonne: 0
+  explication: Vis et gommes entre les cordes, 1940.
+  revoir: cours

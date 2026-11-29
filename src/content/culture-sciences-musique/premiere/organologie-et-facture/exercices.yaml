@@ -1,0 +1,76 @@
+exercices:
+- titre: Classer
+  difficulte: 1
+  type: application
+  enonce: 'Classe dans les cinq familles : triangle, contrebasse, timbales, hautbois, synthétiseur, harpe, maracas, tuba.'
+  indice: Qu'est-ce qui vibre ?
+  etapes:
+  - type: methode
+    titre: Idiophones
+    texte: Triangle, maracas.
+  - type: methode
+    titre: Membranophones
+    texte: Timbales.
+  - type: methode
+    titre: Cordophones
+    texte: Contrebasse, harpe.
+  - type: methode
+    titre: Aérophones
+    texte: Hautbois, tuba.
+  - type: methode
+    titre: Électrophones
+    texte: Synthétiseur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Huit instruments répartis dans les cinq familles.</mark>
+- titre: Le piège du métal
+  difficulte: 2
+  type: piege
+  enonce: Un élève classe le saxophone et la flûte traversière dans les « cuivres ». Corrige en expliquant le critère de Hornbostel et Sachs.
+  indice: Ce qui vibre.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Classer selon la matière de l'instrument.
+  - type: methode
+    titre: Saxophone
+    texte: Aérophone à anche simple, comme la clarinette.
+  - type: methode
+    titre: Flûte
+    texte: Aérophone à biseau ; à l'orchestre, c'est un bois.
+  - type: conc
+    titre: Réponse
+    texte: <mark>On classe selon ce qui vibre et comment, pas selon la matière.</mark>
+- titre: Mode de mise en vibration
+  difficulte: 2
+  type: application
+  enonce: Pour le violon, la guitare, le piano et le clavecin, indique comment la corde est mise en vibration.
+  indice: Frottée, pincée, frappée.
+  etapes:
+  - type: methode
+    titre: Violon
+    texte: Corde frottée par l'archet (ou pincée en pizzicato).
+  - type: methode
+    titre: Guitare et clavecin
+    texte: Cordes pincées (doigt, médiator, sautereau).
+  - type: methode
+    titre: Piano
+    texte: Cordes frappées par des marteaux.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Frottée, pincée, frappée, pincée.</mark>
+- titre: Technique et création
+  difficulte: 3
+  type: bac
+  enonce: Montre, à l'aide de deux exemples, comment une innovation de facture instrumentale a transformé la création musicale.
+  indice: Une invention, ce qu'elle permet, une œuvre ou un style.
+  etapes:
+  - type: methode
+    titre: Piano-forte
+    texte: 'Les marteaux de Cristofori permettent de varier l''intensité au toucher : les compositeurs écrivent des nuances et des crescendos ; le piano devient l''instrument roi du romantisme.'
+  - type: methode
+    titre: Guitare électrique
+    texte: Le micro et l'amplificateur rendent la guitare audible face à une batterie ; la saturation crée un timbre nouveau, base du rock.
+  - type: conc
+    titre: Conclusion
+    texte: '<mark>L''instrument n''est pas un simple outil : ses possibilités orientent l''écriture et les styles.</mark>'

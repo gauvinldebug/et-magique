@@ -1,0 +1,58 @@
+exercices:
+- titre: Chronologie des styles
+  difficulte: 1
+  type: application
+  enonce: 'Classe dans l''ordre : free jazz, swing des big bands, New Orleans, be-bop, fusion.'
+  indice: Du plus ancien au plus récent.
+  etapes:
+  - type: methode
+    titre: Ordre
+    texte: New Orleans, swing, be-bop, free jazz, fusion.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1910, 1930, 1940, 1960, 1970.</mark>
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Charlie Parker, Miles Davis, Duke Ellington, Ornette Coleman, Django Reinhardt ; à : jazz manouche, free jazz, big band, be-bop, Kind of Blue.'
+  indice: Cinq musiciens.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Parker : be-bop ; Davis : Kind of Blue ; Ellington : big band ; Coleman : free jazz ; Reinhardt : jazz manouche.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq associations.</mark>
+- titre: La grille de blues
+  difficulte: 2
+  type: methode
+  enonce: Décris la grille de blues de douze mesures et explique comment un musicien improvise dessus.
+  indice: Trois accords, chorus.
+  etapes:
+  - type: methode
+    titre: Grille
+    texte: Douze mesures sur trois accords principaux (I, IV, V), selon un ordre fixe.
+  - type: methode
+    titre: Improvisation
+    texte: Le soliste invente des phrases qui suivent ces accords, tour après tour (chorus), en utilisant les blue notes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une structure fixe qui permet une invention libre.</mark>
+- titre: Jazz et société
+  difficulte: 3
+  type: bac
+  enonce: Montre, avec un exemple, que le jazz est lié à l'histoire sociale des Afro-Américains.
+  indice: Strange Fruit, droits civiques.
+  etapes:
+  - type: methode
+    titre: Origines
+    texte: Le jazz naît des chants d'esclaves et du blues, expression de la souffrance et de la résistance.
+  - type: methode
+    titre: Exemple
+    texte: Strange Fruit, chanté par Billie Holiday en 1939, dénonce les lynchages dans le Sud.
+  - type: methode
+    titre: Années 1960
+    texte: Des musiciens comme Coltrane ou Max Roach accompagnent la lutte pour les droits civiques.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le jazz est aussi une voix des Afro-Américains dans l'histoire des États-Unis.</mark>

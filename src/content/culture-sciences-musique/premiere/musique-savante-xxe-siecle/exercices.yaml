@@ -1,0 +1,64 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Schoenberg, Messiaen, Reich, Grisey, Varèse ; à : chants d''oiseaux, musique spectrale, dodécaphonisme, Ionisation, minimalisme.'
+  indice: Cinq courants.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Schoenberg : dodécaphonisme ; Messiaen : chants d''oiseaux ; Reich : minimalisme ; Grisey : musique spectrale ; Varèse : Ionisation.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq associations.</mark>
+- titre: Quel paramètre ?
+  difficulte: 2
+  type: methode
+  enonce: 'Quel paramètre est principalement réinventé par : a) Stravinsky dans le Sacre ; b) Schoenberg ; c) Schaeffer ; d) Grisey ?'
+  indice: Rythme, hauteurs, matériau, timbre.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Le rythme.
+  - type: methode
+    titre: b
+    texte: L'organisation des hauteurs (fin de la tonalité).
+  - type: methode
+    titre: c
+    texte: Le matériau sonore (sons enregistrés).
+  - type: methode
+    titre: d
+    texte: Le timbre, à partir des harmoniques.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rythme, hauteurs, matériau, timbre.</mark>
+- titre: Reconnaître une esthétique
+  difficulte: 2
+  type: application
+  enonce: 'Un extrait : un motif de quelques notes répété au marimba pendant plusieurs minutes, d''autres instruments s''ajoutent un à un, les changements sont très progressifs. Quelle esthétique ?'
+  indice: Répétition évolutive.
+  etapes:
+  - type: methode
+    titre: Indices
+    texte: Répétition d'un motif court, transformations lentes, pulsation régulière.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Minimalisme, probablement Steve Reich.</mark>
+- titre: Constantes et ruptures
+  difficulte: 3
+  type: bac
+  enonce: « La musique du XXe siècle a rompu avec tout ce qui précédait. » Discute avec deux exemples.
+  indice: Ruptures réelles, liens maintenus.
+  etapes:
+  - type: methode
+    titre: Ruptures
+    texte: Schoenberg abandonne la tonalité ; Schaeffer compose avec des bruits enregistrés.
+  - type: methode
+    titre: Continuités
+    texte: Stravinsky néoclassique reprend des formes anciennes ; Messiaen prolonge la tradition de l'orgue et de la musique religieuse ; Bartók s'appuie sur les chants populaires.
+  - type: methode
+    titre: Nuance
+    texte: 'Les ruptures répondent souvent à des questions anciennes : la couleur, la forme, l''expression.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le XXe siècle rompt avec des règles, pas avec toute tradition.</mark>

@@ -1,0 +1,37 @@
+questions:
+- question: 'Une grille de blues compte le plus souvent :'
+  choix:
+  - 12 mesures
+  - 8 mesures
+  - 32 mesures
+  - 3 mesures
+  bonne: 0
+  explication: Sur trois accords principaux.
+  revoir: cours
+- question: 'Kind of Blue (1959) est un album de :'
+  choix:
+  - Miles Davis
+  - Louis Armstrong
+  - Charlie Parker
+  - Duke Ellington
+  bonne: 0
+  explication: Jazz modal.
+  revoir: cours
+- question: 'Le be-bop des années 1940 se caractérise par :'
+  choix:
+  - des tempos rapides et des harmonies complexes
+  - des grands orchestres de danse
+  - l'absence d'improvisation
+  - des instruments électriques
+  bonne: 0
+  explication: Parker, Gillespie, Monk.
+  revoir: cours
+- question: 'Un chorus est :'
+  choix:
+  - un tour de grille, souvent improvisé par un soliste
+  - un chœur d'église
+  - une introduction
+  - un refrain chanté
+  bonne: 0
+  explication: Le soliste improvise sur la grille.
+  revoir: cours

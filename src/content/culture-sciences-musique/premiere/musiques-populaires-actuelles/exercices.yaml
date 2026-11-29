@@ -1,0 +1,70 @@
+exercices:
+- titre: Reconnaître un genre
+  difficulte: 1
+  type: application
+  enonce: Quel genre ? a) accents sur les contretemps, basse lourde, guitare qui joue sur le « et » ; b) grosse caisse sur chaque temps, boîte à rythmes, synthétiseurs, morceau de 7 minutes pour danser ; c) guitares saturées, énergie brute, morceaux de 2 minutes, années 1977.
+  indice: Reggae, house, punk.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Reggae.
+  - type: methode
+    titre: b
+    texte: House ou techno.
+  - type: methode
+    titre: c
+    texte: Punk.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Reggae, house, punk.</mark>
+- titre: Le sampling
+  difficulte: 2
+  type: methode
+  enonce: Explique ce qu'est le sampling et pourquoi il est central dans le hip-hop.
+  indice: Échantillon, boucle, héritage.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: Réutiliser un extrait enregistré (un break de batterie, une phrase de cuivres) dans une nouvelle composition.
+  - type: methode
+    titre: Origine
+    texte: Les DJ du Bronx prolongeaient les breaks de funk avec deux platines.
+  - type: methode
+    titre: Effet
+    texte: 'Le rap se construit sur des boucles issues d''autres musiques : il dialogue avec leur histoire.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le sampling fait de la mémoire musicale un matériau de création.</mark>
+- titre: Le studio comme instrument
+  difficulte: 2
+  type: application
+  enonce: Donne deux exemples de choix de production qui changent le caractère d'une chanson.
+  indice: Effets, mixage.
+  etapes:
+  - type: methode
+    titre: Effets
+    texte: Réverbération qui donne de l'espace ; autotune qui transforme la voix.
+  - type: methode
+    titre: Mixage
+    texte: Mettre la voix très en avant, ou la basse et la batterie, selon le genre.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La production fabrique le son d'un titre autant que la composition.</mark>
+- titre: Musique et jeunesse
+  difficulte: 3
+  type: bac
+  enonce: Montre, avec deux genres, que les musiques populaires accompagnent les révoltes de la jeunesse.
+  indice: Rock, punk, rap.
+  etapes:
+  - type: methode
+    titre: Rock des années 1960
+    texte: Libération des mœurs, opposition aux parents, contestation de la guerre du Vietnam.
+  - type: methode
+    titre: Punk (1977)
+    texte: Refus de l'industrie et des virtuosités, colère sociale.
+  - type: methode
+    titre: Rap
+    texte: Parole des quartiers populaires, dénonciation des inégalités et des violences.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Chaque génération trouve dans un genre musical sa voix et ses codes.</mark>

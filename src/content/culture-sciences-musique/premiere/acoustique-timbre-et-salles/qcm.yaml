@@ -1,0 +1,37 @@
+questions:
+- question: 'La hauteur d''un son complexe est fixée par :'
+  choix:
+  - la fondamentale
+  - l'harmonique la plus forte
+  - l'enveloppe
+  - la réverbération
+  bonne: 0
+  explication: Les harmoniques sont ses multiples.
+  revoir: cours
+- question: 'Les harmoniques d''un son de 200 Hz sont :'
+  choix:
+  - 400, 600, 800 Hz...
+  - 201, 202, 203 Hz...
+  - 100, 50, 25 Hz...
+  - 300, 500, 700 Hz...
+  bonne: 0
+  explication: Multiples entiers de la fondamentale.
+  revoir: cours
+- question: 'Les cellules ciliées de la cochlée :'
+  choix:
+  - ne se régénèrent pas
+  - repoussent en un mois
+  - n'ont aucun rôle dans l'audition
+  - sont dans le tympan
+  bonne: 0
+  explication: La perte auditive est définitive.
+  revoir: cours
+- question: 'La formule de Sabine donne :'
+  choix:
+  - le temps de réverbération
+  - la vitesse du son
+  - la fréquence d'une corde
+  - le niveau en décibels
+  bonne: 0
+  explication: T ≈ 0,16 V/A.
+  revoir: cours

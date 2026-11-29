@@ -1,0 +1,37 @@
+questions:
+- question: 'Dans l''air à 20 °C, le son va à environ :'
+  choix:
+  - 340 m/s
+  - 300 000 km/s
+  - 34 m/s
+  - 3 400 m/s
+  bonne: 0
+  explication: Bien moins vite que la lumière.
+  revoir: cours
+- question: 'Monter d''une octave revient à :'
+  choix:
+  - doubler la fréquence
+  - ajouter 100 Hz
+  - diviser la fréquence par 2
+  - ajouter 3 dB
+  bonne: 0
+  explication: La 3 = 440 Hz, la 4 = 880 Hz.
+  revoir: cours
+- question: 'Deux sources identiques de 80 dB donnent ensemble :'
+  choix:
+  - environ 83 dB
+  - 160 dB
+  - 80 dB
+  - 90 dB
+  bonne: 0
+  explication: Doubler l'intensité ajoute 3 dB.
+  revoir: cours
+- question: 'Le domaine audible humain va environ de :'
+  choix:
+  - 20 Hz à 20 000 Hz
+  - 0 Hz à 1 000 Hz
+  - 200 Hz à 2 000 Hz
+  - 20 kHz à 200 kHz
+  bonne: 0
+  explication: 'Au-delà : ultrasons.'
+  revoir: cours

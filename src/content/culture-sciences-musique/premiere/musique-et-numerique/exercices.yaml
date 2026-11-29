@@ -1,0 +1,70 @@
+exercices:
+- titre: Audio ou MIDI ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe : une voix enregistrée au micro, une ligne de basse jouée au clavier maître, un fichier .mid, un fichier .wav, un message de vélocité.'
+  indice: Son ou instructions.
+  etapes:
+  - type: methode
+    titre: Audio
+    texte: Voix enregistrée, fichier .wav.
+  - type: methode
+    titre: MIDI
+    texte: Basse au clavier maître, fichier .mid, vélocité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux éléments audio, trois éléments MIDI.</mark>
+- titre: Choisir un format
+  difficulte: 2
+  type: methode
+  enonce: Tu envoies ton morceau à un ingénieur pour le mastering, puis à tes amis sur une messagerie, puis tu l'archives. Quel format choisis-tu à chaque fois ? Justifie.
+  indice: Qualité, poids, perte.
+  etapes:
+  - type: methode
+    titre: Mastering
+    texte: 'WAV : aucune perte, qualité maximale.'
+  - type: methode
+    titre: Amis
+    texte: 'MP3 : léger, qualité suffisante pour l''écoute courante.'
+  - type: methode
+    titre: Archives
+    texte: 'FLAC : sans perte et moins lourd que le WAV.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>WAV, MP3, FLAC.</mark>
+- titre: Nyquist
+  difficulte: 2
+  type: application
+  enonce: Pourquoi le CD est-il échantillonné à 44 100 Hz ? Que se passerait-il avec 8 000 Hz, fréquence utilisée par le téléphone ?
+  indice: Deux fois la fréquence maximale.
+  etapes:
+  - type: calcul
+    titre: Règle
+    texte: Pour reproduire 20 000 Hz, il faut au moins $2 \times 20\,000 = 40\,000$ mesures par seconde ; 44 100 Hz laisse une marge.
+  - type: calcul
+    titre: Téléphone
+    texte: À 8 000 Hz, on ne reproduit que jusqu'à $\dfrac{8\,000}{2} = 4\,000$ Hz.
+  - type: methode
+    titre: Effet
+    texte: 'Les aigus disparaissent : la voix reste compréhensible mais la musique sonne étouffée.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>44,1 kHz couvre tout l'audible ; 8 kHz coupe au-dessus de 4 kHz.</mark>
+- titre: Schaeffer et la musique concrète
+  difficulte: 3
+  type: bac
+  enonce: Explique en quoi l'Étude aux chemins de fer (1948) de Pierre Schaeffer change la manière de composer. Relie-la à une pratique actuelle.
+  indice: Matériau, méthode, héritage.
+  etapes:
+  - type: methode
+    titre: Matériau
+    texte: Des bruits de trains enregistrés, et non des notes écrites.
+  - type: methode
+    titre: Méthode
+    texte: Le compositeur écoute, découpe, répète, transforme et assemble les sons ; il compose directement sur le support.
+  - type: methode
+    titre: Héritage
+    texte: L'échantillonnage dans le hip-hop et l'électro, le sound design, les boucles en MAO.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Avec Schaeffer, tout son peut devenir musique et l'oreille remplace la partition.</mark>

@@ -1,0 +1,37 @@
+questions:
+- question: 'La forme sonate comprend :'
+  choix:
+  - exposition, développement, réexposition
+  - couplet, refrain, pont
+  - sujet, réponse, contre-sujet
+  - prélude, fugue, toccata
+  bonne: 0
+  explication: Plan d'un mouvement.
+  revoir: cours
+- question: 'Le troisième mouvement d''une symphonie classique est souvent :'
+  choix:
+  - un menuet
+  - une fugue
+  - un récitatif
+  - une gigue
+  bonne: 0
+  explication: Menuet et trio.
+  revoir: cours
+- question: 'La Flûte enchantée (1791) est de :'
+  choix:
+  - Mozart
+  - Haydn
+  - Beethoven
+  - Gluck
+  bonne: 0
+  explication: Opéra en allemand.
+  revoir: cours
+- question: 'La cadence d''un concerto est :'
+  choix:
+  - un passage virtuose du soliste seul
+  - l'entrée de l'orchestre
+  - un silence
+  - la fin de l'opéra
+  bonne: 0
+  explication: Le soliste brille sans l'orchestre.
+  revoir: cours

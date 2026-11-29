@@ -1,0 +1,64 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Berlioz, Wagner, Schubert, Chopin, Dvořák ; à : lied, leitmotiv, Symphonie du Nouveau Monde, idée fixe, nocturnes.'
+  indice: Cinq compositeurs.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Berlioz : idée fixe ; Wagner : leitmotiv ; Schubert : lied ; Chopin : nocturnes ; Dvořák : Symphonie du Nouveau Monde.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq associations.</mark>
+- titre: Classique ou romantique ?
+  difficulte: 2
+  type: methode
+  enonce: 'Classe : orchestre de 40 musiciens, idée fixe, phrases de 4 + 4 mesures très régulières, rubato, poème symphonique, menuet.'
+  indice: Équilibre ou expression.
+  etapes:
+  - type: methode
+    titre: Classique
+    texte: Orchestre de 40 musiciens, phrases très régulières, menuet.
+  - type: methode
+    titre: Romantique
+    texte: Idée fixe, rubato, poème symphonique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois éléments de chaque côté.</mark>
+- titre: Le leitmotiv
+  difficulte: 2
+  type: application
+  enonce: Explique comment fonctionne le leitmotiv chez Wagner et ce qu'il apporte à l'auditeur.
+  indice: Motif associé, transformation.
+  etapes:
+  - type: methode
+    titre: Principe
+    texte: Un motif court est associé à un personnage, un objet ou une idée.
+  - type: methode
+    titre: Usage
+    texte: Il revient, se transforme, se combine à d'autres motifs selon l'action.
+  - type: methode
+    titre: Effet
+    texte: L'auditeur comprend ce qui se passe, même ce que les personnages ne disent pas.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'orchestre devient un narrateur qui commente le drame.</mark>
+- titre: Une école nationale
+  difficulte: 3
+  type: bac
+  enonce: À partir de La Moldau de Smetana, montre comment une œuvre romantique peut exprimer une identité nationale.
+  indice: Sujet, matériaux, contexte.
+  etapes:
+  - type: methode
+    titre: Sujet
+    texte: Le cours de la Vltava, rivière de Bohême, de sa source à Prague.
+  - type: methode
+    titre: Matériaux
+    texte: Mélodie inspirée du chant populaire, danse paysanne, évocation des paysages et de l'histoire.
+  - type: methode
+    titre: Contexte
+    texte: 'La Bohême fait partie de l''empire d''Autriche : affirmer une culture tchèque est un geste politique.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le poème symphonique devient le portrait musical d'une nation.</mark>

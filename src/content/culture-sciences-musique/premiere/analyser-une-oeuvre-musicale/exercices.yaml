@@ -1,0 +1,76 @@
+exercices:
+- titre: Objectif ou subjectif ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe : a) « le tempo est lent » ; b) « c''est mélancolique » ; c) « la mélodie est jouée par un hautbois » ; d) « on se croirait dans un rêve ».'
+  indice: Vérifiable ou ressenti.
+  etapes:
+  - type: methode
+    titre: Objectif
+    texte: a et c.
+  - type: methode
+    titre: Subjectif
+    texte: b et d.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux descriptions, deux ressentis.</mark>
+- titre: Nommer une texture
+  difficulte: 1
+  type: application
+  enonce: a) Une voix seule chante sans accompagnement. b) Quatre voix chantent des mélodies indépendantes qui s'imitent. c) Une chanteuse est accompagnée par une guitare qui joue des accords.
+  indice: Monodie, polyphonie, mélodie accompagnée.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Monodie.
+  - type: methode
+    titre: b
+    texte: Polyphonie en imitation.
+  - type: methode
+    titre: c
+    texte: Mélodie accompagnée.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Monodie, polyphonie, mélodie accompagnée.</mark>
+- titre: Relier ressenti et description
+  difficulte: 2
+  type: methode
+  enonce: Un auditeur trouve un passage « angoissant ». Propose quatre éléments musicaux qui peuvent expliquer cette impression.
+  indice: Harmonie, rythme, nuances, registre.
+  etapes:
+  - type: methode
+    titre: Harmonie
+    texte: Dissonances non résolues, mode mineur.
+  - type: methode
+    titre: Rythme
+    texte: Ostinato rapide, pulsation irrégulière.
+  - type: methode
+    titre: Nuances
+    texte: Crescendo progressif.
+  - type: methode
+    titre: Registre
+    texte: Graves insistants ou aigus stridents.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'impression se justifie par des éléments précis.</mark>
+- titre: Situer un extrait
+  difficulte: 3
+  type: bac
+  enonce: 'Extrait : clavecin, violoncelle et violon ; basse régulière ; mélodie très ornée ; tempo modéré à trois temps ; nuances en terrasses (passage brusque de forte à piano). Situe l''œuvre et justifie.'
+  indice: Indices convergents.
+  etapes:
+  - type: methode
+    titre: Effectif
+    texte: 'Clavecin et violoncelle à la basse : basse continue.'
+  - type: methode
+    titre: Mélodie
+    texte: Ornements nombreux.
+  - type: methode
+    titre: Nuances
+    texte: Nuances en terrasses, typiques du baroque.
+  - type: methode
+    titre: Danse
+    texte: 'Trois temps modérés : peut-être un menuet.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Probablement une pièce baroque, première moitié du XVIIIe siècle.</mark>

@@ -1,0 +1,37 @@
+questions:
+- question: 'Le chant grégorien est :'
+  choix:
+  - monodique et en latin
+  - polyphonique et en français
+  - instrumental
+  - accompagné à l'orgue obligatoirement
+  bonne: 0
+  explication: Une seule ligne, sans accompagnement.
+  revoir: cours
+- question: 'Guido d''Arezzo est associé à :'
+  choix:
+  - la portée et le nom des notes
+  - l'opéra
+  - le piano
+  - la musique concrète
+  bonne: 0
+  explication: Vers l'an 1000.
+  revoir: cours
+- question: 'Léonin et Pérotin appartiennent à :'
+  choix:
+  - l'école de Notre-Dame
+  - l'école de Vienne
+  - l'Ars nova
+  - la musique baroque
+  bonne: 0
+  explication: Organums à plusieurs voix.
+  revoir: cours
+- question: 'L''imprimerie musicale se développe à partir de :'
+  choix:
+  - 1501 avec Petrucci
+  - '1200'
+  - '1750'
+  - '1900'
+  bonne: 0
+  explication: À Venise.
+  revoir: cours
