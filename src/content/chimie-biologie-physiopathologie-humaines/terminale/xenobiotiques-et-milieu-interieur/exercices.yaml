@@ -1,0 +1,28 @@
+exercices:
+- titre: Le trajet de l'alcool
+  difficulte: 2
+  type: methode
+  enonce: Décris le devenir de l'éthanol d'un verre de vin dans l'organisme, de l'absorption à l'élimination.
+  indice: Utilise les cinq étapes.
+  etapes:
+  - type: methode
+    titre: Absorption et distribution
+    texte: Absorbé par l'estomac et l'intestin, il passe dans le sang et diffuse dans tous les organes, dont le cerveau.
+  - type: methode
+    titre: Métabolisme et élimination
+    texte: Il est surtout transformé par le foie ; une petite partie sort par l'air expiré et l'urine.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Absorption digestive, distribution par le sang, métabolisme hépatique, élimination surtout par le foie, un peu par les poumons et les reins.</mark>
+- titre: Reconnaître un xénobiotique
+  difficulte: 1
+  type: application
+  enonce: Parmi le glucose, l'insuline humaine produite par le pancréas, un pesticide et un antibiotique, lesquels sont des xénobiotiques ?
+  indice: Substance étrangère et non nutritive.
+  etapes:
+  - type: methode
+    titre: Tri
+    texte: Le glucose est un nutriment ; l'insuline du pancréas est produite par l'organisme.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le pesticide et l'antibiotique sont des xénobiotiques.</mark>

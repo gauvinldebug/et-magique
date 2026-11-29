@@ -1,0 +1,28 @@
+exercices:
+- titre: Lire une sérologie
+  difficulte: 2
+  type: methode
+  enonce: 'Une femme enceinte fait une sérologie de la toxoplasmose : IgG positives, IgM négatives. Est-elle protégée ? Même question pour une autre femme : IgG et IgM négatives.'
+  indice: 'IgG seules : immunité ancienne.'
+  etapes:
+  - type: methode
+    titre: Première femme
+    texte: 'IgG seules : infection ancienne, elle est immunisée.'
+  - type: methode
+    titre: Seconde femme
+    texte: 'Aucun anticorps : jamais infectée, donc non protégée ; elle doit éviter la viande crue et le contact avec la litière des chats et être surveillée chaque mois.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La première est protégée ; la seconde ne l'est pas et doit suivre des mesures de prévention.</mark>
+- titre: Réponse secondaire
+  difficulte: 1
+  type: application
+  enonce: Pourquoi une personne vaccinée contre la rougeole ne tombe-t-elle pas malade si elle est exposée au virus ?
+  indice: Cellules mémoire.
+  etapes:
+  - type: methode
+    titre: Mécanisme
+    texte: Le vaccin a créé des cellules mémoire ; au contact du virus, elles déclenchent une réponse secondaire rapide et intense.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le virus est éliminé par la réponse secondaire avant l'apparition de la maladie.</mark>

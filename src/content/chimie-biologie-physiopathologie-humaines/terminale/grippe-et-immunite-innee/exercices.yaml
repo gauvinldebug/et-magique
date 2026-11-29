@@ -1,0 +1,28 @@
+exercices:
+- titre: Gestes barrières
+  difficulte: 1
+  type: application
+  enonce: Explique comment le port du masque et le lavage des mains limitent la transmission de la grippe.
+  indice: Pense aux deux voies de contamination.
+  etapes:
+  - type: methode
+    titre: Voies
+    texte: Le virus passe par les gouttelettes et par les mains portées au visage.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le masque retient les gouttelettes ; le lavage des mains élimine le virus déposé sur la peau.</mark>
+- titre: Relier les signes
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi une zone inflammée est-elle gonflée ? Pourquoi est-elle rouge ?
+  indice: Phénomènes vasculaires.
+  etapes:
+  - type: methode
+    titre: Gonflement
+    texte: 'Les vaisseaux deviennent perméables : du plasma sort dans les tissus, c''est l''œdème.'
+  - type: methode
+    titre: Rougeur
+    texte: La vasodilatation augmente l'afflux de sang dans la zone.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Œdème dû à la sortie de plasma ; rougeur due à la vasodilatation.</mark>

@@ -1,0 +1,28 @@
+exercices:
+- titre: Lire une courbe
+  difficulte: 2
+  type: methode
+  enonce: Pendant un jeûne de 24 heures, la glycémie d'un adulte reste vers 0,80 g/L, la concentration d'insuline diminue et celle de glucagon augmente. Explique comment la glycémie reste stable.
+  indice: Qui libère du glucose ? Sous l'action de quelle hormone ?
+  etapes:
+  - type: methode
+    titre: Hormones
+    texte: La baisse de la glycémie stimule les cellules α (glucagon) et freine les cellules β (insuline).
+  - type: methode
+    titre: Effecteur
+    texte: Le glucagon déclenche la glycogénolyse dans le foie, qui libère du glucose dans le sang.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le glucagon fait libérer par le foie le glucose stocké en glycogène : la glycémie reste stable.</mark>'
+- titre: Expérience du foie lavé
+  difficulte: 1
+  type: application
+  enonce: Pourquoi trouve-t-on du glucose dans l'eau de lavage d'un foie qui avait été lavé complètement quelques heures plus tôt ?
+  indice: Le foie contient une réserve.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: Le premier lavage a retiré tout le glucose libre ; le glucose réapparu provient de la transformation d'une réserve.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le foie stocke du glycogène qu''il transforme en glucose : il est un organe de réserve.</mark>'

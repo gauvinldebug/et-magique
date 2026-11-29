@@ -1,0 +1,28 @@
+exercices:
+- titre: Interpréter une greffe
+  difficulte: 2
+  type: methode
+  enonce: 'Une souris A reçoit la peau d''une souris B : rejet en 10 jours. Un mois plus tard, elle reçoit à nouveau la peau de B : rejet en 4 jours. Elle reçoit aussi la peau d''une souris C : rejet en 10 jours. Interprète.'
+  indice: Compare la vitesse des rejets.
+  etapes:
+  - type: methode
+    titre: Première greffe
+    texte: 'Les cellules de B portent un CMH différent : non-soi, rejet.'
+  - type: methode
+    titre: Mémoire
+    texte: 'Le second rejet de B est plus rapide : mémoire spécifique ; pour C, nouveau non-soi, rejet en 10 jours.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le rejet est spécifique et la réponse garde une mémoire du non-soi déjà rencontré.</mark>
+- titre: Localiser les organes
+  difficulte: 1
+  type: application
+  enonce: 'Classe les organes suivants en organes lymphoïdes primaires ou secondaires : rate, thymus, ganglion du cou, moelle osseuse, amygdale.'
+  indice: 'Primaire : maturation ; secondaire : rencontre.'
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: 'Primaires : thymus, moelle osseuse. Secondaires : rate, ganglion, amygdale.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Primaires : thymus et moelle osseuse ; secondaires : rate, ganglion, amygdale.</mark>'

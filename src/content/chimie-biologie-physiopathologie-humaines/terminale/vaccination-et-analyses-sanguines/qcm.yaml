@@ -1,0 +1,28 @@
+questions:
+- question: La réponse secondaire est plus rapide grâce…
+  choix:
+  - aux cellules mémoire
+  - aux globules rouges
+  - à la fièvre
+  - aux antibiotiques
+  bonne: 0
+  explication: Elles sont formées lors de la réponse primaire.
+  revoir: cours
+- question: Le vaccin contre la grippe est renouvelé chaque année car…
+  choix:
+  - le virus change d'une saison à l'autre
+  - le vaccin est toxique
+  - les anticorps disparaissent en une semaine
+  - la grippe est une bactérie
+  bonne: 0
+  explication: Ses protéines de surface varient.
+  revoir: cours
+- question: Une hyperleucocytose à polynucléaires neutrophiles évoque…
+  choix:
+  - une infection bactérienne
+  - une anémie
+  - une infection virale
+  - un diabète
+  bonne: 0
+  explication: Les infections virales donnent plutôt une lymphocytose.
+  revoir: cours
