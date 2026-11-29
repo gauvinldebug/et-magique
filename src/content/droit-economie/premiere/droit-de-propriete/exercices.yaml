@@ -1,0 +1,37 @@
+exercices:
+- titre: Les attributs
+  difficulte: 1
+  type: application
+  enonce: Paul loue son studio à un étudiant. Quel attribut exerce-t-il ?
+  indice: Il perçoit un loyer.
+  etapes:
+  - type: methode
+    titre: Attribut
+    texte: Percevoir des revenus d'un bien, c'est le fructus.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le fructus.</mark>
+- titre: Trouble du voisinage
+  difficulte: 2
+  type: application
+  enonce: Le voisin de Mme Diallo fait fonctionner une pompe à chaleur très bruyante jour et nuit. Que peut-elle obtenir ?
+  indice: Trouble anormal.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Un trouble qui dépasse les inconvénients normaux du voisinage engage la responsabilité, même sans faute.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle peut demander au juge la cessation du trouble et des dommages et intérêts.</mark>
+- titre: Contrefaçon
+  difficulte: 2
+  type: application
+  enonce: Un site vend des sacs portant le logo d'une marque de luxe sans autorisation. Quelle action ?
+  indice: Marque déposée.
+  etapes:
+  - type: methode
+    titre: Qualification
+    texte: 'Usage non autorisé d''une marque déposée : contrefaçon.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le titulaire engage une action en contrefaçon pour faire cesser la vente et obtenir réparation.</mark>

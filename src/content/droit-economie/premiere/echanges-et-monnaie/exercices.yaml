@@ -1,0 +1,25 @@
+exercices:
+- titre: Fonctions de la monnaie
+  difficulte: 1
+  type: application
+  enonce: Quelle fonction de la monnaie utilise-t-on quand on compare le prix de deux téléphones ?
+  indice: Mesurer la valeur.
+  etapes:
+  - type: methode
+    titre: Fonction
+    texte: Exprimer la valeur dans une même unité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'unité de compte.</mark>
+- titre: Compléter le circuit
+  difficulte: 2
+  type: application
+  enonce: Dans un circuit à deux agents, quel flux correspond aux salaires ?
+  indice: Sens et nature.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Les salaires vont des entreprises vers les ménages, en contrepartie du travail.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un flux monétaire des entreprises vers les ménages.</mark>

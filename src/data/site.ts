@@ -26,6 +26,7 @@ export type Matiere = {
   niveaux?: string[]; // niveaux proposés (par défaut : tous)
   sousTitres?: Record<string, string>; // sous-titre d'un niveau propre à la matière
   bac?: boolean; // annales et planning bac disponibles
+  voie?: 'techno' | 'pro' | 'agricole'; // matière propre à une voie (rangée dans son dossier, pas dans le lycée général)
   specialite?: boolean; // spécialité de 1re et terminale (pour la personnalisation)
   accroche?: string; // grand titre de l'accueil de la matière : « Le français, expliqué simplement. »
   chapeau?: string; // phrase sous le titre de l'accueil
@@ -103,6 +104,7 @@ export const MATIERES: Matiere[] = [
   { slug: 'llca', nom: 'LLCA', nomLong: 'LLCA', couleur: '#E09F3E', active: true, specialite: true, niveaux: ['premiere', 'terminale'] },
   { slug: 'biologie-ecologie', nom: 'Biologie-écologie', couleur: '#556B2F', active: true, specialite: true, niveaux: ['premiere', 'terminale'] },
   { slug: 'eppcs', nom: 'EPPCS', nomLong: 'EPPCS', couleur: '#FFB5A7', active: true, specialite: true, niveaux: ['premiere', 'terminale'] },
+  { slug: 'droit-economie', nom: 'Droit et économie', nomLong: 'droit et économie', couleur: '#2E86AB', active: true, voie: 'techno', niveaux: ['premiere'], sousTitres: { premiere: 'STMG', terminale: 'STMG' } },
   { slug: 'arts', nom: 'Arts plastiques', couleur: '#FF4FD8', active: true, specialite: true, niveaux: ['6e', '5e', '4e', '3e', 'premiere', 'terminale'] },
   { slug: 'musique', nom: 'Musique', couleur: '#3FA9F5', active: true, specialite: true, niveaux: ['6e', '5e', '4e', '3e', 'premiere', 'terminale'] },
   { slug: 'cinema', nom: 'Cinéma-audiovisuel', couleur: '#B39DFF', active: true, specialite: true, niveaux: ['premiere', 'terminale'] },

@@ -1,0 +1,37 @@
+exercices:
+- titre: Choisir la juridiction
+  difficulte: 1
+  type: application
+  enonce: Un locataire refuse de payer ses loyers à son propriétaire. Quel tribunal saisir ?
+  indice: Litige entre particuliers.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Les litiges civils entre particuliers relèvent du tribunal judiciaire.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le tribunal judiciaire.</mark>
+- titre: Classer une infraction
+  difficulte: 2
+  type: application
+  enonce: Un conducteur roule sous l'emprise de l'alcool sans causer d'accident. Quelle juridiction ?
+  indice: Contravention, délit ou crime ?
+  etapes:
+  - type: methode
+    titre: Qualification
+    texte: La conduite en état d'ivresse est un délit.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le tribunal correctionnel.</mark>
+- titre: La partie civile
+  difficulte: 2
+  type: application
+  enonce: Pourquoi une victime de vol a-t-elle intérêt à se constituer partie civile ?
+  indice: Réparation.
+  etapes:
+  - type: methode
+    titre: Rôle
+    texte: Elle participe au procès et peut demander des dommages et intérêts.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Obtenir réparation de son préjudice dans le procès pénal.</mark>

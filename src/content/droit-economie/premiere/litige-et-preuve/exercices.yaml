@@ -1,0 +1,25 @@
+exercices:
+- titre: Analyser un litige
+  difficulte: 2
+  type: application
+  enonce: Un client refuse de payer un téléphone livré cassé ; le vendeur réclame le prix. Identifie parties et prétentions.
+  indice: Qui demande quoi ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Demandeur : le vendeur, qui réclame le prix. Défendeur : le client, qui demande la résolution de la vente ou un appareil neuf.'
+  - type: conc
+    titre: Question de droit
+    texte: <mark>Un acheteur peut-il refuser de payer un bien livré non conforme ?</mark>
+- titre: Acte ou fait
+  difficulte: 1
+  type: application
+  enonce: 'Classe : un accident de scooter, un bail d''appartement, une morsure de chien.'
+  indice: Volonté de produire des effets de droit ?
+  etapes:
+  - type: methode
+    titre: Critère
+    texte: L'acte est voulu pour produire des effets de droit.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Acte : le bail. Faits : l''accident et la morsure.</mark>'

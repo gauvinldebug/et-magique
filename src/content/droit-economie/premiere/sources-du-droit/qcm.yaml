@@ -1,0 +1,28 @@
+questions:
+- question: Au sommet de la hiérarchie des normes se trouve…
+  choix:
+  - la Constitution
+  - la loi
+  - le règlement
+  - la jurisprudence
+  bonne: 0
+  explication: Avec son bloc de constitutionnalité.
+  revoir: cours
+- question: Une loi est votée par…
+  choix:
+  - le Parlement
+  - le gouvernement
+  - le Conseil constitutionnel
+  - la Cour de cassation
+  bonne: 0
+  explication: Assemblée nationale et Sénat.
+  revoir: cours
+- question: La QPC existe depuis…
+  choix:
+  - '2010'
+  - '1958'
+  - '1789'
+  - '2018'
+  bonne: 0
+  explication: Réforme constitutionnelle de 2008.
+  revoir: cours

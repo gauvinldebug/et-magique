@@ -1,0 +1,28 @@
+questions:
+- question: Un litige entre un salarié et son employeur relève…
+  choix:
+  - du conseil de prud'hommes
+  - du tribunal de commerce
+  - de la cour d'assises
+  - du tribunal administratif
+  bonne: 0
+  explication: Litiges du travail.
+  revoir: cours
+- question: La Cour de cassation…
+  choix:
+  - vérifie l'application du droit
+  - rejuge les faits
+  - juge les crimes
+  - rédige les lois
+  bonne: 0
+  explication: Elle casse ou rejette.
+  revoir: cours
+- question: Un crime est jugé par…
+  choix:
+  - la cour d'assises ou la cour criminelle
+  - le tribunal de police
+  - le conseil de prud'hommes
+  - le maire
+  bonne: 0
+  explication: Infractions les plus graves.
+  revoir: cours

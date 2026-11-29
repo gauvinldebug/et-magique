@@ -1,0 +1,28 @@
+questions:
+- question: La monnaie scripturale correspond…
+  choix:
+  - aux sommes inscrites sur les comptes
+  - aux pièces
+  - aux billets
+  - à l'or
+  bonne: 0
+  explication: L'essentiel de la monnaie.
+  revoir: cours
+- question: Épargner de l'argent utilise la fonction…
+  choix:
+  - réserve de valeur
+  - unité de compte
+  - intermédiaire des échanges
+  - création monétaire
+  bonne: 0
+  explication: Conserver pour plus tard.
+  revoir: cours
+- question: Le salaire est un flux…
+  choix:
+  - monétaire
+  - réel
+  - physique
+  - fiscal
+  bonne: 0
+  explication: Contrepartie du travail.
+  revoir: cours

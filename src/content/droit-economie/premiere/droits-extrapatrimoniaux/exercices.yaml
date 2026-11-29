@@ -1,0 +1,25 @@
+exercices:
+- titre: Patrimonial ou extrapatrimonial
+  difficulte: 1
+  type: application
+  enonce: 'Classe : la propriété d''un vélo, le droit à l''image, une créance de 300 €, l''honneur.'
+  indice: Évaluable en argent ?
+  etapes:
+  - type: methode
+    titre: Critère
+    texte: Les droits patrimoniaux s'évaluent en argent.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Patrimoniaux : vélo, créance. Extrapatrimoniaux : image, honneur.</mark>'
+- titre: Le droit à l'effacement
+  difficulte: 2
+  type: application
+  enonce: Clara veut faire supprimer un vieux compte d'un site de jeux qui garde ses données. Quel droit invoque-t-elle ?
+  indice: RGPD.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Le RGPD donne un droit à l'effacement des données.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle demande l'effacement ; en cas de refus, elle peut saisir la CNIL.</mark>
