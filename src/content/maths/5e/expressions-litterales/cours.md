@@ -2,7 +2,8 @@
 titre: "Expressions littérales"
 court: "Expressions littérales"
 description: "Utiliser une lettre pour un nombre, conventions d'écriture, substituer une valeur, tester une égalité, réduire une expression simple, distributivité simple, expliqués avec une boîte mystère dont on ne connaît pas le contenu. Exercices corrigés. 5e maths."
-ordre: 8
+ordre: 9
+suivant: angles-et-parallelisme
 publie: 2026-11-28T15:26:00
 video:
   youtube: ""
@@ -11,7 +12,6 @@ pdf:
   cours: /pdf/maths/5e/expressions-litterales-cours.pdf
   fiche: /pdf/maths/5e/expressions-litterales-fiche.pdf
   exercices: /pdf/maths/5e/expressions-litterales-exercices.pdf
-suivant: angles-et-parallelisme
 ---
 
 ## Le problème

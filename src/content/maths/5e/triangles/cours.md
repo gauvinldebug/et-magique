@@ -2,7 +2,8 @@
 titre: Les triangles
 court: Triangles
 description: L'inégalité triangulaire, construire un triangle, la somme des angles d'un triangle, les triangles particuliers, la médiatrice et la hauteur, expliqués avec trois baguettes qu'on essaie d'assembler, avec des exercices corrigés pas à pas. 5e maths.
-ordre: 4
+ordre: 5
+suivant: symetrie-centrale
 publie: 2026-11-23T01:23:00
 video:
   youtube: ""
@@ -12,7 +13,6 @@ pdf:
   cours: /pdf/maths/5e/triangles-cours.pdf
   fiche: /pdf/maths/5e/triangles-fiche.pdf
   exercices: /pdf/maths/5e/triangles-exercices.pdf
-suivant: symetrie-centrale
 ---
 
 ## Le problème
@@ -72,6 +72,32 @@ Les trois médiatrices d'un triangle se coupent en un point : le centre du **cer
 
 </div>
 
+
+## Construire un triangle avec ses trois longueurs
+
+Pour construire $ABC$ avec $AB = 6$ cm, $AC = 4$ cm et $BC = 5$ cm :
+
+1. on vérifie d'abord que c'est possible : $6 < 4 + 5$ ;
+2. on trace le plus grand côté, $[AB]$ de 6 cm ;
+3. on trace un arc de cercle de centre $A$ et de rayon 4 cm ;
+4. on trace un arc de cercle de centre $B$ et de rayon 5 cm ;
+5. le point $C$ est à l'intersection des deux arcs.
+
+Les arcs se coupent en deux points, un de chaque côté de $[AB]$ : il y a deux triangles possibles, symétriques l'un de l'autre.
+
+## Pourquoi la somme des angles fait 180°
+
+Trace un triangle $ABC$ et la droite parallèle à $(BC)$ qui passe par $A$. Les angles $\widehat{B}$ et $\widehat{C}$ se retrouvent de part et d'autre de $\widehat{A}$, le long de cette parallèle, grâce aux angles alternes-internes (voir le chapitre [angles et parallélisme](/maths/5e/angles-et-parallelisme/cours/)). Les trois angles forment donc un **angle plat** : 180°.
+
+## Exemple guidé
+
+Dans un triangle $ABC$ isocèle en $A$, l'angle $\widehat{BAC}$ mesure 40°. Combien mesurent les deux autres angles ?
+
+1. **Somme des angles** : $\widehat{B} + \widehat{C} = 180° - 40° = 140°$.
+2. **Triangle isocèle** : les angles à la base sont égaux, $\widehat{B} = \widehat{C}$.
+3. **Partage** : $140° \div 2 = 70°$.
+4. **Conclusion** : <mark>$\widehat{ABC} = \widehat{ACB} = 70°$</mark>. Vérification : $40 + 70 + 70 = 180$.
+
 ## Retour au problème
 
 Le plus grand côté mesure 10 cm, et $4 + 5 = 9 < 10$. <mark>Zoé ne peut pas former de triangle</mark>.
@@ -79,3 +105,10 @@ Le plus grand côté mesure 10 cm, et $4 + 5 = 9 < 10$. <mark>Zoé ne peut pas f
 Le troisième angle : $180° - 65° - 40° = 75°$. <mark>Il mesure 75°</mark>.
 
 En 4e, le [théorème de Pythagore](/maths/4e/theoreme-de-pythagore/cours/) permettra de calculer des longueurs dans les triangles rectangles.
+
+## Les pièges
+
+- **Tester l'inégalité avec le mauvais côté** : on compare toujours le **plus grand** côté à la somme des deux autres.
+- **Penser qu'une égalité donne un triangle** : si $AB = AC + CB$, le triangle est aplati.
+- **Oublier que la hauteur peut être à l'extérieur** du triangle quand il a un angle obtus.
+- **Se tromper d'angle à la base** dans un triangle isocèle : ce sont les angles qui touchent la base, pas l'angle au sommet.

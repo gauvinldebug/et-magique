@@ -2,7 +2,8 @@
 titre: "Proportionnalité et pourcentages"
 court: "Proportionnalité et pourcentages"
 description: "Reconnaître une situation de proportionnalité, coefficient, passage à l'unité, produit en croix, appliquer un pourcentage, échelles, expliqués avec une recette de crêpes à adapter au nombre d'invités. Exercices corrigés. 5e maths."
-ordre: 7
+ordre: 8
+suivant: expressions-litterales
 publie: 2026-11-28T15:25:00
 video:
   youtube: ""
@@ -11,7 +12,6 @@ pdf:
   cours: /pdf/maths/5e/proportionnalite-et-pourcentages-cours.pdf
   fiche: /pdf/maths/5e/proportionnalite-et-pourcentages-fiche.pdf
   exercices: /pdf/maths/5e/proportionnalite-et-pourcentages-exercices.pdf
-suivant: expressions-litterales
 ---
 
 ## Le problème

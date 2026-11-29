@@ -2,7 +2,8 @@
 titre: "Prismes et cylindres"
 court: "Prismes et cylindres"
 description: "Prisme droit et cylindre de révolution, bases, faces latérales, hauteur, patrons, aire latérale, volume par aire de la base fois hauteur, conversions en litres, expliqués avec une pile de feuilles ou de crêpes. Exercices corrigés. 5e maths."
-ordre: 11
+ordre: 12
+suivant: probabilites
 publie: 2026-11-28T15:29:00
 video:
   youtube: ""
@@ -11,7 +12,6 @@ pdf:
   cours: /pdf/maths/5e/prismes-et-cylindres-cours.pdf
   fiche: /pdf/maths/5e/prismes-et-cylindres-fiche.pdf
   exercices: /pdf/maths/5e/prismes-et-cylindres-exercices.pdf
-suivant: probabilites
 ---
 
 ## Le problème

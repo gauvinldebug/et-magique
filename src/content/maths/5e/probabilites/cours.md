@@ -2,7 +2,8 @@
 titre: "Premières probabilités"
 court: "Probabilités"
 description: "Expérience aléatoire, issues, événement, vocabulaire du certain et de l'impossible, fréquence et probabilité, situations d'équiprobabilité, calculer une probabilité simple, expliqués avec un sac de billes de couleur. Exercices corrigés. 5e maths."
-ordre: 12
+ordre: 13
+suivant: programmer-avec-scratch
 publie: 2026-11-28T15:30:00
 video:
   youtube: ""
