@@ -1,0 +1,67 @@
+exercices:
+- titre: Associer créateur et courant
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Raymond Loewy, Charles et Ray Eames, Ettore Sottsass, Jacques-Émile Ruhlmann.'
+  indice: Un courant chacun.
+  etapes:
+  - type: methode
+    titre: Loewy
+    texte: Streamline.
+  - type: methode
+    titre: Eames
+    texte: Design organique d'après-guerre.
+  - type: methode
+    titre: Sottsass
+    texte: Memphis.
+  - type: methode
+    titre: Ruhlmann
+    texte: Art déco.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Streamline, organique, Memphis, Art déco.</mark>
+- titre: Situer un objet
+  difficulte: 2
+  type: methode
+  enonce: Une chaise des années 1950, en contreplaqué moulé courbe sur un piètement en tube métallique fin, produite en série. Situe-la et justifie.
+  indice: Matériau et formes.
+  etapes:
+  - type: methode
+    titre: Indices
+    texte: Contreplaqué moulé, courbes qui épousent le corps, série, années 1950.
+  - type: methode
+    titre: Rattachement
+    texte: Design organique d'après-guerre, dans la lignée des Eames ou du design scandinave.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Design organique des années 1950.</mark>
+- titre: Comparer deux attitudes
+  difficulte: 2
+  type: bac
+  enonce: Compare un poste de radio Braun des années 1950 et un meuble Memphis de 1981.
+  indice: Fonction et expression.
+  etapes:
+  - type: methode
+    titre: Braun
+    texte: 'Formes sobres, couleurs neutres, lisibilité des commandes : la forme sert l''usage.'
+  - type: methode
+    titre: Memphis
+    texte: 'Couleurs vives, motifs, formes figuratives : l''objet est un signe et une provocation.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rationalité fonctionnelle contre expression postmoderne.</mark>
+- titre: Moderne ou récent
+  difficulte: 2
+  type: piege
+  enonce: Un élève qualifie de « moderniste » un fauteuil gonflable coloré de 1968 « parce qu'il est plus moderne qu'un fauteuil Art déco ». Corrige.
+  indice: Sens historique du mot.
+  etapes:
+  - type: methode
+    titre: Modernisme
+    texte: Courant des années 1920-1930, sobre et rationnel.
+  - type: methode
+    titre: Fauteuil de 1968
+    texte: Il relève du design pop, ludique et éphémère.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il est plus récent, mais il appartient au design pop, pas au modernisme.</mark>

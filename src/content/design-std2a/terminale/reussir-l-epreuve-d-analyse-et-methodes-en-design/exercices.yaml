@@ -1,0 +1,70 @@
+exercices:
+- titre: Lire une consigne
+  difficulte: 1
+  type: application
+  enonce: 'Une consigne dit : « Analysez par le croquis et l''écrit trois documents de votre choix en montrant comment ils répondent au thème. » Liste les exigences.'
+  indice: Souligne chaque mot important.
+  etapes:
+  - type: methode
+    titre: Quantité
+    texte: Trois documents, pas plus, pas moins.
+  - type: methode
+    titre: Forme
+    texte: Croquis et écrit, les deux.
+  - type: methode
+    titre: Contenu
+    texte: Montrer le lien avec le thème, pas seulement décrire.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois documents, croquis et texte, lien explicite avec le thème.</mark>
+- titre: Organiser un croisement
+  difficulte: 2
+  type: methode
+  enonce: Le corpus sur le thème « la lumière » contient un lustre en cristal du XVIIIe siècle, une lampe LED pliable en papier et une installation lumineuse dans une gare. Propose un croisement.
+  indice: Convergences et divergences.
+  etapes:
+  - type: methode
+    titre: Convergences
+    texte: Toutes mettent la lumière en scène et créent une ambiance.
+  - type: methode
+    titre: Divergences
+    texte: Luxe et pièce unique, objet léger de série, dispositif public monumental ; bougie, LED, éclairage scénographique.
+  - type: methode
+    titre: Forme
+    texte: Un tableau avec usage, matériaux, échelle, public, sens.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une même fonction d'ambiance, trois échelles, trois publics et trois époques.</mark>
+- titre: Formuler une problématique
+  difficulte: 2
+  type: bac
+  enonce: Après l'analyse d'un corpus sur le thème « réparer » (atelier de réparation de vélos, céramique japonaise réparée à l'or, téléphone modulaire), formule une problématique.
+  indice: Ouverte, appuyée sur le corpus.
+  etapes:
+  - type: methode
+    titre: Constat
+    texte: Le corpus montre la réparation comme geste technique, esthétique et économique.
+  - type: methode
+    titre: Enjeu
+    texte: Faire durer les objets face au renouvellement rapide.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Comment le design peut-il rendre la réparation désirable, visible et accessible à tous ?</mark>
+- titre: Copie descriptive
+  difficulte: 2
+  type: piege
+  enonce: Une copie consacre trois pages à décrire chaque document, sans tableau ni comparaison, puis s'arrête. Que lui manque-t-il ?
+  indice: Analyse et croisement.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Dire pourquoi les choix ont été faits et avec quels effets.
+  - type: methode
+    titre: Croisement
+    texte: Mettre les documents en relation autour du thème.
+  - type: methode
+    titre: Temps
+    texte: Planifier pour arriver au questionnement et aux pistes demandés.
+  - type: conc
+    titre: Correction
+    texte: <mark>Elle doit analyser, croiser et répondre à toutes les consignes.</mark>

@@ -1,0 +1,37 @@
+questions:
+- question: Le cahier des charges contient…
+  choix:
+  - les fonctions et les contraintes
+  - le dessin final
+  - le prix de vente
+  - les croquis
+  bonne: 0
+  explication: Exigences.
+  revoir: cours
+- question: Un prototype sert à…
+  choix:
+  - tester l'usage d'une solution
+  - remplacer l'observation
+  - décorer la présentation
+  - écrire la problématique
+  bonne: 0
+  explication: Test.
+  revoir: cours
+- question: La démarche de projet est…
+  choix:
+  - itérative
+  - strictement linéaire
+  - sans test
+  - sans usager
+  bonne: 0
+  explication: Boucles.
+  revoir: cours
+- question: Des pistes divergentes sont…
+  choix:
+  - de principes différents
+  - trois couleurs du même objet
+  - identiques
+  - déjà choisies
+  bonne: 0
+  explication: Exploration.
+  revoir: cours

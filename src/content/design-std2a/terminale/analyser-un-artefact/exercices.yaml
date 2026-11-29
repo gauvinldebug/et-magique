@@ -1,0 +1,67 @@
+exercices:
+- titre: Classer des observations
+  difficulte: 1
+  type: application
+  enonce: 'À quelle dimension appartient chaque remarque : a) « le manche est recouvert de liège pour ne pas glisser » ; b) « l''acier est embouti puis soudé » ; c) « la couleur dorée évoque le luxe » ?'
+  indice: Fonction, technique, sens.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Fonctionnelle (préhension).
+  - type: methode
+    titre: b
+    texte: Technique.
+  - type: methode
+    titre: c
+    texte: Sémantique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Fonctionnelle, technique, sémantique.</mark>
+- titre: De la description à l'analyse
+  difficulte: 2
+  type: methode
+  enonce: 'Transforme cette description en analyse : « La lampe a un abat-jour en papier plissé blanc. »'
+  indice: Pourquoi, et quel effet ?
+  etapes:
+  - type: methode
+    titre: Technique
+    texte: Le papier plissé est léger, peu coûteux, et le plissage lui donne de la rigidité.
+  - type: methode
+    titre: Effet
+    texte: Il diffuse une lumière douce et chaleureuse, sans éblouir.
+  - type: methode
+    titre: Sens
+    texte: Il évoque l'artisanat du papier et la simplicité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le papier plissé, rigide et léger, diffuse une lumière douce et donne une image de simplicité artisanale.</mark>
+- titre: Comparer deux documents
+  difficulte: 2
+  type: bac
+  enonce: Compare un banc public en fonte du XIXe siècle et un banc contemporain en béton aux formes épurées.
+  indice: Convergences puis divergences.
+  etapes:
+  - type: methode
+    titre: Convergences
+    texte: Même fonction d'assise collective, matériaux lourds et durables, fixés au sol.
+  - type: methode
+    titre: Divergences
+    texte: Ornement végétal et fonderie d'un côté, formes géométriques et coulage de l'autre ; images différentes de la ville.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Même usage et même robustesse, mais deux esthétiques et deux techniques qui traduisent deux époques.</mark>
+- titre: Jugement de goût
+  difficulte: 2
+  type: piege
+  enonce: 'Une copie écrit : « Cette affiche est ratée, elle est trop chargée. » Que manque-t-il ?'
+  indice: Argumenter sur des indices visibles.
+  etapes:
+  - type: methode
+    titre: Problème
+    texte: C'est un jugement sans observation ni critère.
+  - type: methode
+    titre: Analyse
+    texte: Il faudrait décrire la composition, la hiérarchie des informations, et se demander si l'effet de profusion est voulu pour le public visé.
+  - type: conc
+    titre: Correction
+    texte: <mark>Remplacer le jugement par une analyse argumentée de la composition et de son effet.</mark>

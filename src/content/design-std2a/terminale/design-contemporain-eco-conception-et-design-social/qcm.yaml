@@ -1,0 +1,37 @@
+questions:
+- question: L'éco-conception s'intéresse…
+  choix:
+  - à tout le cycle de vie du produit
+  - seulement à la couleur
+  - seulement au recyclage
+  - au prix uniquement
+  bonne: 0
+  explication: Cycle de vie.
+  revoir: cours
+- question: Dans la hiérarchie des stratégies, on commence par…
+  choix:
+  - réduire
+  - recycler
+  - incinérer
+  - jeter
+  bonne: 0
+  explication: Réduire.
+  revoir: cours
+- question: Le design de service conçoit…
+  choix:
+  - des expériences et des parcours d'usagers
+  - uniquement des chaises
+  - des logos uniquement
+  - des moules
+  bonne: 0
+  explication: Services.
+  revoir: cours
+- question: Victor Papanek a écrit…
+  choix:
+  - Design pour un monde réel
+  - le manifeste du Bauhaus
+  - les dix principes de Braun
+  - la loi de Beer-Lambert
+  bonne: 0
+  explication: '1971.'
+  revoir: cours

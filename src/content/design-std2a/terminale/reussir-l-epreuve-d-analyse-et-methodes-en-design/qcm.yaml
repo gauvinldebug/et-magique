@@ -1,0 +1,37 @@
+questions:
+- question: L'épreuve d'analyse et méthodes en design dure…
+  choix:
+  - 4 heures
+  - 2 heures
+  - 8 heures
+  - 1 heure
+  bonne: 0
+  explication: Épreuve écrite.
+  revoir: cours
+- question: Son coefficient est de…
+  choix:
+  - '16'
+  - '4'
+  - '8'
+  - '2'
+  bonne: 0
+  explication: Spécialité.
+  revoir: cours
+- question: Croiser les documents, c'est…
+  choix:
+  - faire apparaître leurs points communs et leurs différences
+  - les recopier
+  - les classer par taille
+  - en choisir un seul
+  bonne: 0
+  explication: Méthode.
+  revoir: cours
+- question: Une piste doit être…
+  choix:
+  - argumentée et illustrée par des croquis annotés
+  - un projet entièrement fini
+  - sans lien avec le corpus
+  - identique aux autres pistes
+  bonne: 0
+  explication: Orientation.
+  revoir: cours

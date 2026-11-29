@@ -1,0 +1,67 @@
+exercices:
+- titre: Reconnaître une méthode
+  difficulte: 1
+  type: application
+  enonce: 'Nomme la méthode : a) une coque de vélo inspirée de la structure d''un os ; b) une lampe faite d''une passoire ; c) un panneau d''images et de tissus pour fixer l''univers d''une collection.'
+  indice: Analogie, détournement, ambiance.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Biomimétisme.
+  - type: methode
+    titre: b
+    texte: Détournement.
+  - type: methode
+    titre: c
+    texte: Planche d'ambiance.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Biomimétisme, détournement, planche d'ambiance.</mark>
+- titre: Appliquer SCAMPER
+  difficulte: 2
+  type: methode
+  enonce: Applique trois lettres de SCAMPER à un parapluie.
+  indice: Une idée par lettre.
+  etapes:
+  - type: methode
+    titre: Substituer
+    texte: Une toile en matériau recyclé ou biosourcé.
+  - type: methode
+    titre: Combiner
+    texte: Un parapluie qui sert aussi de canne-siège.
+  - type: methode
+    titre: Éliminer
+    texte: Supprimer les baleines métalliques fragiles par une structure gonflable.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois pistes nouvelles à partir d'un objet existant.</mark>
+- titre: Formuler une problématique
+  difficulte: 2
+  type: bac
+  enonce: On constate que les personnes âgées d'une résidence ont du mal à repérer leur porte dans de longs couloirs identiques. Formule une problématique.
+  indice: Question ouverte, sans imposer la solution.
+  etapes:
+  - type: methode
+    titre: Besoin
+    texte: Se repérer et se sentir chez soi.
+  - type: methode
+    titre: Formulation
+    texte: Ouverte, centrée sur l'usager.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Comment aider chaque résident à reconnaître facilement son lieu de vie dans un espace collectif uniforme ?</mark>
+- titre: Brainstorming raté
+  difficulte: 2
+  type: piege
+  enonce: Pendant un brainstorming, un élève répond à chaque idée « ça ne marchera pas ». Le groupe produit trois idées. Qu'est-ce qui n'a pas fonctionné ?
+  indice: Règles du brainstorming.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Pas de critique pendant la phase d'ouverture.
+  - type: methode
+    titre: Effet
+    texte: La critique bloque les propositions et la quantité chute.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il faut reporter le jugement à la phase de convergence.</mark>

@@ -1,0 +1,37 @@
+questions:
+- question: En perspective cavalière, les fuyantes sont…
+  choix:
+  - parallèles
+  - convergentes
+  - toujours verticales
+  - absentes
+  bonne: 0
+  explication: Perspective parallèle.
+  revoir: cours
+- question: Une échelle 1:100 signifie que 1 cm représente…
+  choix:
+  - 1 m
+  - 100 m
+  - 1 mm
+  - 10 cm
+  bonne: 0
+  explication: 100 cm.
+  revoir: cours
+- question: Les points de fuite se situent…
+  choix:
+  - sur la ligne d'horizon
+  - au bas de la feuille
+  - au centre de l'objet
+  - n'importe où
+  bonne: 0
+  explication: Conique.
+  revoir: cours
+- question: Pour montrer comment s'assemblent les pièces, on utilise…
+  choix:
+  - une vue éclatée
+  - une perspective à un point de fuite
+  - un croquis d'expression
+  - une seule vue de face
+  bonne: 0
+  explication: Notice.
+  revoir: cours

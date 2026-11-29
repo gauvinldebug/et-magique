@@ -123,6 +123,7 @@ export const MATIERES: Matiere[] = [
   { slug: 'biochimie-biologie', nom: 'Biochimie-biologie (STL)', nomLong: 'biochimie-biologie de STL', couleur: '#15803D', active: true, voie: 'techno', niveaux: ['premiere'], sousTitres: { premiere: 'STL' } },
   { slug: 'biotechnologies', nom: 'Biotechnologies (STL)', nomLong: 'biotechnologies de STL', couleur: '#9D174D', active: true, voie: 'techno', niveaux: ['premiere', 'terminale'], sousTitres: { premiere: 'STL', terminale: 'STL' } },
   { slug: 'physique-chimie-std2a', nom: 'Physique-chimie (STD2A)', nomLong: 'physique-chimie de STD2A', couleur: '#B45309', active: true, voie: 'techno', niveaux: ['premiere'], sousTitres: { premiere: 'STD2A' } },
+  { slug: 'design-std2a', nom: 'Design et métiers d\'art (STD2A)', nomLong: 'design et métiers d\'art de STD2A', couleur: '#BE185D', active: true, voie: 'techno', niveaux: ['premiere', 'terminale'], sousTitres: { premiere: 'STD2A', terminale: 'STD2A, analyse et méthodes en design' } },
   { slug: 'arts', nom: 'Arts plastiques', couleur: '#FF4FD8', active: true, specialite: true, niveaux: ['6e', '5e', '4e', '3e', 'premiere', 'terminale'] },
   { slug: 'musique', nom: 'Musique', couleur: '#3FA9F5', active: true, specialite: true, niveaux: ['6e', '5e', '4e', '3e', 'premiere', 'terminale'] },
   { slug: 'cinema', nom: 'Cinéma-audiovisuel', couleur: '#B39DFF', active: true, specialite: true, niveaux: ['premiere', 'terminale'] },

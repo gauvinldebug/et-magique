@@ -1,0 +1,61 @@
+exercices:
+- titre: Calculer une échelle
+  difficulte: 1
+  type: application
+  enonce: Une table de 1,80 m de long est dessinée par un trait de 9 cm. Quelle est l'échelle ?
+  indice: Même unité.
+  etapes:
+  - type: calcul
+    titre: Conversion
+    texte: 1,80 m = 180 cm.
+  - type: calcul
+    titre: Rapport
+    texte: $9 / 180 = 1/20$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Échelle 1:20.</mark>
+- titre: Dimension réelle
+  difficulte: 1
+  type: application
+  enonce: Sur un plan au 1:50, une pièce mesure 8,4 cm de long. Quelle est sa longueur réelle ?
+  indice: Multiplier par 50.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $8{,}4 \times 50 = 420$ cm.
+  - type: conc
+    titre: Réponse
+    texte: <mark>4,20 m.</mark>
+- titre: Choisir le code
+  difficulte: 2
+  type: methode
+  enonce: 'Pour chaque document, propose un code : a) la notice de montage d''une étagère ; b) une image de vitrine pour convaincre un client ; c) le dessin transmis à l''ébéniste.'
+  indice: Intention.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Vue éclatée.
+  - type: methode
+    titre: b
+    texte: Perspective conique, mise en situation.
+  - type: methode
+    titre: c
+    texte: Géométral coté à l'échelle, avec coupes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Éclaté, perspective conique, géométral coté.</mark>
+- titre: Objet tordu
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève dessine une boîte : la face avant en vraie grandeur, des fuyantes à 45° qui convergent vers un point. La boîte paraît déformée. Pourquoi ?'
+  indice: Deux systèmes mélangés.
+  etapes:
+  - type: methode
+    titre: Cavalière
+    texte: Face en vraie grandeur et fuyantes parallèles.
+  - type: methode
+    titre: Conique
+    texte: Fuyantes convergentes, mais la face avant n'est pas forcément en vraie grandeur de la même façon.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Il a mélangé cavalière et conique : il faut choisir un seul système.</mark>'

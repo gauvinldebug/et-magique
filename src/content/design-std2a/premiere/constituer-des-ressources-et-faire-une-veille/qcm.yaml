@@ -1,0 +1,37 @@
+questions:
+- question: Une source primaire est…
+  choix:
+  - le document d'origine
+  - un commentaire d'un document
+  - toujours un livre
+  - une rumeur
+  bonne: 0
+  explication: Origine.
+  revoir: cours
+- question: Pour juger la fiabilité d'une image, on vérifie d'abord…
+  choix:
+  - qui l'a produite et d'où elle vient
+  - son nombre de partages
+  - sa taille
+  - sa couleur dominante
+  bonne: 0
+  explication: Source.
+  revoir: cours
+- question: Citer une image pour l'analyser impose…
+  choix:
+  - de nommer l'auteur et la source
+  - de la modifier
+  - de la payer toujours
+  - de la cacher
+  bonne: 0
+  explication: Droit d'auteur.
+  revoir: cours
+- question: La veille consiste à…
+  choix:
+  - suivre régulièrement l'actualité de son domaine
+  - copier les concurrents
+  - éviter les musées
+  - attendre l'inspiration
+  bonne: 0
+  explication: Observation organisée.
+  revoir: cours

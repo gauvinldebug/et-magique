@@ -1,0 +1,67 @@
+exercices:
+- titre: Échelle de production
+  difficulte: 1
+  type: application
+  enonce: 'Classe : un service de table produit à 200 exemplaires par un atelier de céramique ; une bague créée pour une cliente ; un stylo à bille fabriqué à des millions d''exemplaires.'
+  indice: Quantité et mode.
+  etapes:
+  - type: methode
+    titre: Service
+    texte: Petite série.
+  - type: methode
+    titre: Bague
+    texte: Pièce unique.
+  - type: methode
+    titre: Stylo
+    texte: Grande série.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Petite série, pièce unique, grande série.</mark>
+- titre: Manufacture ou industrie
+  difficulte: 2
+  type: methode
+  enonce: Explique ce qui distingue la manufacture des Gobelins au XVIIe siècle d'une usine textile du XIXe siècle.
+  indice: Main ou machine.
+  etapes:
+  - type: methode
+    titre: Gobelins
+    texte: Nombreux ouvriers spécialisés, mais tissage à la main.
+  - type: methode
+    titre: Usine
+    texte: Métiers à tisser mécaniques, énergie de la vapeur, production de masse.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La manufacture regroupe et spécialise le travail manuel ; l'industrie le mécanise.</mark>
+- titre: Analyser les conditions
+  difficulte: 2
+  type: bac
+  enonce: Pour une tapisserie commandée par Louis XIV aux Gobelins, identifie le commanditaire, le destinataire et le sens de l'objet.
+  indice: Pouvoir et prestige.
+  etapes:
+  - type: methode
+    titre: Commanditaire
+    texte: Le roi, par l'intermédiaire de son administration.
+  - type: methode
+    titre: Destinataire
+    texte: Les résidences royales, les ambassadeurs, la cour.
+  - type: methode
+    titre: Sens
+    texte: Afficher la puissance et le goût du royaume.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une pièce de prestige politique, commandée par le pouvoir pour lui-même et ses invités.</mark>
+- titre: Industriel donc jetable ?
+  difficulte: 2
+  type: piege
+  enonce: Un élève affirme que tout objet industriel est fragile et jetable. Donne un contre-argument.
+  indice: Conception et durabilité.
+  etapes:
+  - type: methode
+    titre: Exemple
+    texte: La chaise de bistrot en bois courbé de Thonet, produite en série depuis le XIXe siècle, est encore utilisée.
+  - type: methode
+    titre: Conception
+    texte: La durabilité dépend du dessin, des matériaux et de la réparabilité, pas seulement de la série.
+  - type: conc
+    titre: Correction
+    texte: <mark>Un objet de série peut être durable s'il est bien conçu.</mark>

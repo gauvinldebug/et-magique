@@ -1,0 +1,70 @@
+exercices:
+- titre: Choisir une famille
+  difficulte: 1
+  type: application
+  enonce: 'Quelle famille de caractères pour : a) les panneaux d''un aéroport ; b) un roman imprimé ; c) le titre d''une affiche de cirque ?'
+  indice: Lisibilité et ton.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Linéale, très lisible de loin.
+  - type: methode
+    titre: b
+    texte: Avec empattements, confortable en texte long imprimé.
+  - type: methode
+    titre: c
+    texte: Fantaisie ou linéale très grasse, expressive.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Linéale, à empattements, fantaisie.</mark>
+- titre: Hiérarchiser
+  difficulte: 2
+  type: methode
+  enonce: 'Une invitation contient : le nom de l''exposition, l''adresse, la date, le nom de l''artiste, les horaires. Propose une hiérarchie et ses moyens.'
+  indice: Ce qu'on lit d'abord.
+  etapes:
+  - type: methode
+    titre: Niveau 1
+    texte: Nom de l'exposition, grand corps, gras.
+  - type: methode
+    titre: Niveau 2
+    texte: Nom de l'artiste, corps moyen.
+  - type: methode
+    titre: Niveau 3
+    texte: Date, adresse, horaires, petit corps, groupés.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois niveaux, marqués par le corps, la graisse et le regroupement.</mark>
+- titre: Analyser un logo
+  difficulte: 2
+  type: bac
+  enonce: Quels critères vérifier pour juger le nouveau logo d'une médiathèque ?
+  indice: Usages variés.
+  etapes:
+  - type: methode
+    titre: Lisibilité
+    texte: Lisible en petit (tampon, application) comme en grand (façade).
+  - type: methode
+    titre: Déclinaison
+    texte: Fonctionne en couleur et en noir et blanc.
+  - type: methode
+    titre: Sens
+    texte: Évoque la lecture, l'ouverture, le public visé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Simplicité, lisibilité à toutes les tailles, déclinaison, cohérence avec les valeurs du lieu.</mark>
+- titre: Police décorative
+  difficulte: 2
+  type: piege
+  enonce: Pour la signalétique des sorties de secours d'un théâtre, un élève choisit une police manuscrite élégante assortie au décor. Critique.
+  indice: Situation d'urgence.
+  etapes:
+  - type: methode
+    titre: Usage
+    texte: En urgence, dans la fumée ou la panique, l'information doit être lue instantanément.
+  - type: methode
+    titre: Choix
+    texte: Linéale grasse, fort contraste, pictogramme normalisé.
+  - type: conc
+    titre: Correction
+    texte: <mark>La sécurité impose la lisibilité, pas l'harmonie décorative.</mark>

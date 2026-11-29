@@ -1,0 +1,37 @@
+questions:
+- question: Une police sans empattements est aussi appelée…
+  choix:
+  - linéale
+  - didone
+  - scripte
+  - gothique
+  bonne: 0
+  explication: Famille.
+  revoir: cours
+- question: La graisse d'un caractère désigne…
+  choix:
+  - l'épaisseur de son trait
+  - sa hauteur
+  - sa couleur
+  - sa langue
+  bonne: 0
+  explication: Réglage.
+  revoir: cours
+- question: Une charte graphique…
+  choix:
+  - fixe les règles d'utilisation d'une identité visuelle
+  - est un tableau de prix
+  - remplace le logo
+  - est un plan de bâtiment
+  bonne: 0
+  explication: Cohérence.
+  revoir: cours
+- question: Helvetica a été créée en…
+  choix:
+  - '1957'
+  - '1450'
+  - '1927'
+  - '1990'
+  bonne: 0
+  explication: Style suisse.
+  revoir: cours

@@ -1,0 +1,37 @@
+questions:
+- question: La valeur d'une couleur désigne…
+  choix:
+  - son degré de clarté
+  - sa teinte
+  - son prix
+  - sa transparence
+  bonne: 0
+  explication: Clair-foncé.
+  revoir: cours
+- question: La complémentaire du bleu est…
+  choix:
+  - l'orangé
+  - le vert
+  - le violet
+  - le cyan
+  bonne: 0
+  explication: Cercle chromatique.
+  revoir: cours
+- question: Une harmonie en camaïeu utilise…
+  choix:
+  - plusieurs valeurs d'une même teinte
+  - deux complémentaires
+  - toutes les couleurs
+  - uniquement le noir
+  bonne: 0
+  explication: Harmonie.
+  revoir: cours
+- question: La lumière rasante révèle…
+  choix:
+  - les reliefs et textures
+  - les couleurs exactes
+  - les dimensions
+  - rien
+  bonne: 0
+  explication: Relief.
+  revoir: cours

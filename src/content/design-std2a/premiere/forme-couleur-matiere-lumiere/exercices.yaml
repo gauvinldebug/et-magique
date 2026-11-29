@@ -1,0 +1,67 @@
+exercices:
+- titre: Décrire une couleur
+  difficulte: 1
+  type: application
+  enonce: 'Décris par teinte, valeur et saturation : un vert sapin ; un rose poudré.'
+  indice: Trois paramètres.
+  etapes:
+  - type: methode
+    titre: Vert sapin
+    texte: Teinte verte, valeur foncée, saturation moyenne.
+  - type: methode
+    titre: Rose poudré
+    texte: Teinte rouge, valeur claire, faible saturation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Vert foncé moyennement saturé ; rouge clair peu saturé.</mark>
+- titre: Analyser une composition
+  difficulte: 2
+  type: methode
+  enonce: Une affiche place un grand cercle rouge décentré en haut à droite sur un fond gris, avec un petit texte noir en bas à gauche. Analyse la composition.
+  indice: Équilibre et hiérarchie.
+  etapes:
+  - type: methode
+    titre: Équilibre
+    texte: 'Composition asymétrique : le cercle et le texte se répondent en diagonale.'
+  - type: methode
+    titre: Hiérarchie
+    texte: Le cercle, grand et saturé, attire d'abord le regard, puis le texte.
+  - type: methode
+    titre: Contraste
+    texte: Rouge saturé sur gris neutre.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Asymétrie dynamique, hiérarchie nette, contraste de saturation.</mark>
+- titre: Choisir une ambiance
+  difficulte: 2
+  type: bac
+  enonce: Pour une salle d'attente de cabinet médical qui doit rassurer, propose des choix de couleur, de matière et de lumière.
+  indice: Calme et chaleur.
+  etapes:
+  - type: methode
+    titre: Couleur
+    texte: Harmonie analogue ou camaïeu de teintes douces, peu saturées.
+  - type: methode
+    titre: Matière
+    texte: Bois clair, textiles mats, surfaces douces au toucher.
+  - type: methode
+    titre: Lumière
+    texte: Diffuse, sans éblouissement, température de couleur chaude.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Couleurs douces peu saturées, matières chaleureuses, lumière diffuse et chaude.</mark>
+- titre: Deux gris identiques
+  difficulte: 2
+  type: piege
+  enonce: Deux carrés du même gris posés sur fond noir et sur fond blanc semblent différents. Un élève pense que l'imprimante s'est trompée. Explique.
+  indice: Contraste simultané.
+  etapes:
+  - type: methode
+    titre: Perception
+    texte: Notre œil juge une couleur par rapport à son entourage.
+  - type: methode
+    titre: Effet
+    texte: Sur fond noir, le gris paraît plus clair ; sur fond blanc, plus foncé.
+  - type: conc
+    titre: Correction
+    texte: '<mark>C''est le contraste simultané : les gris sont identiques.</mark>'
