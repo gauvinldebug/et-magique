@@ -1,0 +1,37 @@
+questions:
+- question: 'Une discrimination est un traitement défavorable fondé sur :'
+  choix:
+  - un critère interdit par la loi
+  - l'expérience
+  - la qualification
+  - les résultats
+  bonne: 0
+  explication: Article L. 1132-1 du Code du travail.
+  revoir: cours
+- question: 'L''obligation d''emploi de travailleurs handicapés est de :'
+  choix:
+  - 6 %
+  - 20 %
+  - 1 %
+  - 50 %
+  bonne: 0
+  explication: Dans les entreprises d'au moins 20 salariés.
+  revoir: cours
+- question: 'L''index de l''égalité femmes-hommes concerne les entreprises d''au moins :'
+  choix:
+  - 50 salariés
+  - 5 salariés
+  - 1 000 salariés
+  - 11 salariés
+  bonne: 0
+  explication: Publication annuelle.
+  revoir: cours
+- question: 'Le Défenseur des droits peut être saisi :'
+  choix:
+  - gratuitement
+  - seulement par un avocat
+  - uniquement par l'employeur
+  - après un jugement
+  bonne: 0
+  explication: En ligne, par téléphone ou auprès d'un délégué.
+  revoir: cours

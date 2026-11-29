@@ -1,0 +1,37 @@
+questions:
+- question: 'Une agression par un client est une violence :'
+  choix:
+  - externe
+  - interne
+  - organisationnelle
+  - sexiste
+  bonne: 0
+  explication: Elle vient de l'extérieur de l'entreprise.
+  revoir: cours
+- question: 'La prévention primaire des RPS consiste à :'
+  choix:
+  - agir sur les causes dans l'organisation du travail
+  - soigner les victimes
+  - former à la relaxation
+  - sanctionner les salariés
+  bonne: 0
+  explication: La plus efficace.
+  revoir: cours
+- question: 'Le harcèlement moral au travail est :'
+  choix:
+  - un délit puni par le Code pénal
+  - autorisé s'il est discret
+  - une simple faute de politesse
+  - sans conséquence juridique
+  bonne: 0
+  explication: Il est aussi interdit par le Code du travail.
+  revoir: cours
+- question: 'Un facteur de RPS est :'
+  choix:
+  - le manque d'autonomie
+  - l'éclairage du poste
+  - la température de l'atelier
+  - le port de gants
+  bonne: 0
+  explication: L'une des six familles.
+  revoir: cours

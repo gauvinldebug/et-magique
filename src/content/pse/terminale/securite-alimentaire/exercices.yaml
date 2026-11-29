@@ -1,0 +1,67 @@
+exercices:
+- titre: Microbiologique ou chimique ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe ces contaminations : listeria dans un fromage ; résidus de pesticides sur des pommes ; salmonelles dans une mayonnaise ; mercure dans un gros poisson ; produit de nettoyage resté dans une casserole.'
+  indice: Vivant ou substance ?
+  etapes:
+  - type: methode
+    titre: Microbiologiques
+    texte: Listeria, salmonelles.
+  - type: methode
+    titre: Chimiques
+    texte: Pesticides, mercure, produit de nettoyage.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux microbiologiques, trois chimiques.</mark>
+- titre: Croissance bactérienne
+  difficulte: 2
+  type: methode
+  enonce: Une bactérie double sa population toutes les 20 minutes à 37 °C. Une crème pâtissière contient 100 bactéries. Combien en contient-elle après 2 heures dans une cuisine chaude ? Que conclus-tu ?
+  indice: 6 doublements.
+  etapes:
+  - type: calcul
+    titre: Nombre de doublements
+    texte: 2 h = 120 min ; 120 ÷ 20 = 6.
+  - type: calcul
+    titre: Population
+    texte: 100 × 2⁶ = 100 × 64 = 6 400 bactéries.
+  - type: conc
+    titre: Conclusion
+    texte: '<mark>Laisser un aliment dans la zone de danger multiplie rapidement les bactéries : il faut le refroidir vite.</mark>'
+- titre: Le congélateur stérilise ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un collègue dit : « Je congèle la viande pour tuer les microbes, puis je la décongèle sur le plan de travail et je recongèle le reste. » Relève les erreurs.'
+  indice: Effets du froid.
+  etapes:
+  - type: piege
+    titre: Erreur 1
+    texte: 'Le froid ne tue pas les bactéries : il arrête leur multiplication.'
+  - type: piege
+    titre: Erreur 2
+    texte: La décongélation à température ambiante place la viande dans la zone de danger.
+  - type: piege
+    titre: Erreur 3
+    texte: Recongeler un produit cru décongelé conserve des bactéries qui se sont multipliées.
+  - type: conc
+    titre: Bonne pratique
+    texte: <mark>Décongeler au réfrigérateur, cuire rapidement, ne pas recongeler cru.</mark>
+- titre: Allergène au restaurant
+  difficulte: 3
+  type: bac
+  enonce: 'Un client allergique à l''arachide demande si le dessert du jour contient des cacahuètes. Le serveur répond : « Je ne sais pas, mais il n''y en a sûrement pas. » Explique le danger, la réglementation et la bonne attitude.'
+  indice: Information obligatoire.
+  etapes:
+  - type: methode
+    titre: Danger
+    texte: Une simple trace peut déclencher une réaction grave, jusqu'au choc anaphylactique.
+  - type: methode
+    titre: Réglementation
+    texte: Les 14 allergènes majeurs, dont l'arachide, doivent être indiqués aussi pour les plats non emballés, au restaurant.
+  - type: methode
+    titre: Bonne attitude
+    texte: Vérifier la fiche du plat ou demander en cuisine, ne jamais supposer ; en cas de doute, déconseiller le plat.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>L'information sur les allergènes est une obligation et une question de vie.</mark>

@@ -1,0 +1,70 @@
+exercices:
+- titre: Discrimination ou non ?
+  difficulte: 1
+  type: application
+  enonce: 'Indique s''il s''agit d''une discrimination : refuser un candidat parce qu''il a 52 ans ; embaucher un apprenti avec une aide de l''État ; choisir le candidat le plus expérimenté ; ne pas renouveler le contrat d''une salariée enceinte ; aménager le poste d''un salarié en fauteuil roulant.'
+  indice: Critère interdit ?
+  etapes:
+  - type: methode
+    titre: Discriminations
+    texte: Refus pour l'âge ; non-renouvellement pour la grossesse.
+  - type: methode
+    titre: Pas de discrimination
+    texte: Aide à l'apprentissage (dispositif légal), choix sur l'expérience (critère objectif), aménagement de poste (obligation légale).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux discriminations, trois différences légitimes.</mark>
+- titre: Obligation d'emploi
+  difficulte: 2
+  type: methode
+  enonce: Une entreprise compte 150 salariés. Combien de travailleurs handicapés doit-elle employer au titre de l'obligation de 6 % ? Que se passe-t-elle si elle n'en emploie que 4 ?
+  indice: 6 %.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 150 × 0,06 = 9 travailleurs.
+  - type: methode
+    titre: Manque
+    texte: 'Avec 4, il en manque 5 : elle doit verser une contribution financière, sauf autres modalités prévues (accord, sous-traitance au secteur adapté).'
+  - type: conc
+    titre: Réponse
+    texte: <mark>9 travailleurs handicapés.</mark>
+- titre: Discrimination indirecte
+  difficulte: 2
+  type: piege
+  enonce: 'Une entreprise exige « une taille minimale de 1,80 m » pour un poste de magasinier, sans justification. Un élève dit : « Ce n''est pas discriminant, la règle est la même pour tout le monde. » Corrige.'
+  indice: Règle neutre en apparence.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Croire qu'une règle identique pour tous ne peut pas discriminer.
+  - type: methode
+    titre: Effet
+    texte: Cette exigence écarte en pratique beaucoup plus de femmes que d'hommes.
+  - type: methode
+    titre: Justification
+    texte: Sans exigence professionnelle réelle et proportionnée, c'est une discrimination indirecte liée au sexe.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une règle neutre peut discriminer par ses effets.</mark>
+- titre: Égalité salariale
+  difficulte: 3
+  type: bac
+  enonce: Dans un atelier, Julie et Marc ont le même poste, la même ancienneté et les mêmes résultats, mais Julie gagne 200 € de moins par mois. Qualifie la situation, cite le principe applicable, deux obligations de l'entreprise (110 salariés) et deux interlocuteurs possibles.
+  indice: Travail égal, salaire égal.
+  etapes:
+  - type: methode
+    titre: Qualification
+    texte: Discrimination salariale fondée sur le sexe.
+  - type: methode
+    titre: Principe
+    texte: À travail égal ou de valeur égale, salaire égal.
+  - type: methode
+    titre: Obligations
+    texte: Accord ou plan d'action sur l'égalité professionnelle ; publication annuelle de l'index de l'égalité et mesures correctrices si la note est insuffisante.
+  - type: methode
+    titre: Interlocuteurs
+    texte: Élus du CSE, syndicat, inspection du travail, Défenseur des droits, conseil de prud'hommes.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Julie peut obtenir un rattrapage de salaire et des dommages et intérêts.</mark>

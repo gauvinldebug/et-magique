@@ -1793,5 +1793,15 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'analyse-des-risques-professionnels', titre: 'L\'analyse des risques professionnels' },
       { slug: 'risque-specifique-du-secteur', titre: 'Analyser un risque spécifique : l\'exemple du risque chimique' },
     ],
+    terminale: [
+      { slug: 'securite-alimentaire', titre: 'La sécurité alimentaire' },
+      { slug: 'energie-et-developpement-durable', titre: 'Les ressources en énergie et le développement durable' },
+      { slug: 'suivi-sante-au-travail', titre: 'Le suivi de la santé au travail et la vaccination' },
+      { slug: 'accidents-du-travail-declaration-reparation', titre: 'Déclarer et réparer un accident du travail ou une maladie professionnelle' },
+      { slug: 'risques-psychosociaux', titre: 'Les risques psychosociaux' },
+      { slug: 'risques-lies-a-activite-physique', titre: 'Les risques liés à l\'activité physique au travail' },
+      { slug: 'analyse-situation-de-travail', titre: 'L\'analyse d\'une situation de travail' },
+      { slug: 'egalite-de-traitement-au-travail', titre: 'L\'égalité de traitement au travail' },
+    ],
   },
 };

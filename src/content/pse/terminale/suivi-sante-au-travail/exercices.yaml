@@ -1,0 +1,79 @@
+exercices:
+- titre: Quel suivi ?
+  difficulte: 1
+  type: application
+  enonce: 'Indique le type de suivi : un employé de bureau ; un ouvrier exposé à l''amiante ; un apprenti de 17 ans ; un agent qui reprend après 3 mois d''arrêt maladie.'
+  indice: Risques du poste.
+  etapes:
+  - type: methode
+    titre: Employé de bureau
+    texte: Visite d'information et de prévention dans les 3 mois.
+  - type: methode
+    titre: Amiante
+    texte: 'Suivi individuel renforcé : examen médical d''aptitude avant l''affectation.'
+  - type: methode
+    titre: Apprenti de 17 ans
+    texte: Visite avant l'affectation ; suivi renforcé s'il est affecté à des travaux réglementés.
+  - type: methode
+    titre: Reprise
+    texte: Visite de reprise (arrêt de plus de 60 jours).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le suivi s'adapte à la personne et aux risques du poste.</mark>
+- titre: Réponse primaire et secondaire
+  difficulte: 2
+  type: methode
+  enonce: Lors d'un premier contact avec un antigène, les anticorps apparaissent en une dizaine de jours, en faible quantité. Lors d'un second contact, ils apparaissent en 2 ou 3 jours, en quantité bien plus grande. Explique cette différence et le lien avec la vaccination.
+  indice: Cellules mémoire.
+  etapes:
+  - type: methode
+    titre: Premier contact
+    texte: 'Les lymphocytes spécifiques doivent être sélectionnés et se multiplier : la réponse est lente.'
+  - type: methode
+    titre: Second contact
+    texte: 'Des cellules mémoire sont déjà présentes : la réponse est rapide et intense.'
+  - type: methode
+    titre: Vaccination
+    texte: Le vaccin provoque le premier contact sans maladie ; lors de l'infection réelle, la réponse secondaire protège.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La mémoire immunitaire est le principe de la vaccination.</mark>
+- titre: Vacciné donc protégé de tout
+  difficulte: 2
+  type: piege
+  enonce: 'Une aide-soignante vaccinée contre l''hépatite B dit : « Je suis vaccinée, je n''ai plus besoin de gants. » Corrige.'
+  indice: Spécificité.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Croire qu'un vaccin protège contre tous les micro-organismes.
+  - type: methode
+    titre: Spécificité
+    texte: Le vaccin protège seulement contre l'hépatite B, pas contre le VIH, l'hépatite C ou les bactéries.
+  - type: methode
+    titre: Prévention
+    texte: Les gants et l'hygiène des mains restent indispensables.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La vaccination complète la prévention, elle ne la remplace pas.</mark>
+- titre: Égoutier
+  difficulte: 3
+  type: bac
+  enonce: Un agent d'assainissement travaille dans les égouts. Identifie le risque microbiologique, deux vaccinations qui peuvent lui être recommandées, les défenses mobilisées s'il se blesse, et deux autres mesures de prévention.
+  indice: Porte d'entrée, vaccins, protections.
+  etapes:
+  - type: methode
+    titre: Risque
+    texte: Contact avec des eaux usées contenant bactéries et virus, urine de rats (leptospirose).
+  - type: methode
+    titre: Vaccins
+    texte: Hépatite A, leptospirose, tétanos (selon l'avis du médecin du travail).
+  - type: methode
+    titre: Défenses
+    texte: Une coupure ouvre la barrière cutanée ; réaction inflammatoire et phagocytose, puis réponse spécifique.
+  - type: methode
+    titre: Prévention
+    texte: Gants et bottes étanches, combinaison ; lavage des mains, interdiction de manger sur le poste, désinfection des plaies.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Vaccination, protections et hygiène se complètent.</mark>

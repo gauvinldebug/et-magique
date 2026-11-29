@@ -1,0 +1,37 @@
+questions:
+- question: 'L''employeur déclare un accident du travail à la CPAM dans un délai de :'
+  choix:
+  - 48 heures
+  - 24 heures
+  - 15 jours
+  - 2 ans
+  bonne: 0
+  explication: Hors dimanches et jours fériés.
+  revoir: cours
+- question: 'Une maladie professionnelle est déclarée par :'
+  choix:
+  - la victime
+  - l'employeur
+  - l'inspecteur du travail
+  - le CSE
+  bonne: 0
+  explication: Avec un certificat médical initial.
+  revoir: cours
+- question: 'Avec un taux d''incapacité permanente de 15 %, la victime perçoit :'
+  choix:
+  - une rente
+  - une indemnité en capital
+  - rien
+  - un remboursement de salaire
+  bonne: 0
+  explication: '10 % ou plus : rente.'
+  revoir: cours
+- question: 'La responsabilité pénale a pour but de :'
+  choix:
+  - punir une infraction
+  - réparer le dommage
+  - payer les soins
+  - fixer le taux d'incapacité
+  bonne: 0
+  explication: La civile répare.
+  revoir: cours

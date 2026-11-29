@@ -1,0 +1,37 @@
+questions:
+- question: 'Le travail réel correspond à :'
+  choix:
+  - ce que fait réellement l'opérateur
+  - ce qui est écrit dans la fiche de poste
+  - le contrat de travail
+  - le salaire
+  bonne: 0
+  explication: L'activité.
+  revoir: cours
+- question: 'L''ergonomie vise à :'
+  choix:
+  - adapter le travail à l'être humain
+  - adapter l'être humain au poste
+  - augmenter seulement la cadence
+  - choisir des EPI
+  bonne: 0
+  explication: Santé, sécurité, efficacité.
+  revoir: cours
+- question: 'Un effet multifactoriel a :'
+  choix:
+  - plusieurs causes
+  - une seule cause
+  - aucune cause
+  - une cause inconnue
+  bonne: 0
+  explication: Le cas le plus fréquent.
+  revoir: cours
+- question: 'Une bonne mesure de prévention doit :'
+  choix:
+  - répondre à une cause identifiée
+  - viser à sanctionner l'opérateur
+  - être la moins chère possible seulement
+  - remplacer l'analyse
+  bonne: 0
+  explication: Et être réaliste.
+  revoir: cours
