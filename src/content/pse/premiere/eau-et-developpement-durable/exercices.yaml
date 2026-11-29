@@ -1,0 +1,73 @@
+exercices:
+- titre: Avant ou après ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe ces étapes dans l''usine de potabilisation ou dans la station d''épuration : désinfection au chlore, traitement biologique par des bactéries, floculation, valorisation des boues, filtration sur sable.'
+  indice: Rendre potable ou dépolluer ?
+  etapes:
+  - type: methode
+    titre: Potabilisation
+    texte: Désinfection au chlore, floculation, filtration sur sable.
+  - type: methode
+    titre: Épuration
+    texte: Traitement biologique, valorisation des boues.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois étapes de potabilisation, deux d'épuration.</mark>
+- titre: Consommation d'une famille
+  difficulte: 2
+  type: methode
+  enonce: Une famille de 4 personnes consomme 150 litres par personne et par jour. Calcule sa consommation annuelle en mètres cubes, puis l'économie réalisée si chacun remplace un bain de 180 litres par une douche de 60 litres deux fois par semaine.
+  indice: 1 m³ = 1 000 L.
+  etapes:
+  - type: calcul
+    titre: Annuelle
+    texte: 4 × 150 × 365 = 219 000 L, soit 219 m³.
+  - type: calcul
+    titre: Économie par remplacement
+    texte: 180 − 60 = 120 L.
+  - type: calcul
+    titre: Par an
+    texte: 120 × 2 × 52 × 4 = 49 920 L, soit environ 50 m³.
+  - type: conc
+    titre: Réponse
+    texte: <mark>219 m³ par an ; environ 50 m³ économisés.</mark>
+- titre: Eau épurée, eau potable ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève dit : « À la sortie de la station d''épuration, l''eau est potable, on pourrait la boire. » Corrige.'
+  indice: Deux traitements différents.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre épuration et potabilisation.
+  - type: methode
+    titre: Épuration
+    texte: Elle réduit la pollution pour protéger la rivière, mais l'eau contient encore micro-organismes et substances.
+  - type: methode
+    titre: Potabilisation
+    texte: Seule l'usine de potabilisation produit une eau conforme aux normes de consommation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'eau épurée retourne à la nature ; elle n'est pas potable.</mark>
+- titre: Eutrophisation
+  difficulte: 3
+  type: bac
+  enonce: Près d'une exploitation agricole et d'un village sans station d'épuration efficace, un étang se couvre d'algues et des poissons meurent. Explique le mécanisme, identifie deux sources de pollution et propose une mesure collective et une mesure individuelle.
+  indice: Nitrates, phosphates, oxygène.
+  etapes:
+  - type: methode
+    titre: Mécanisme
+    texte: Les nitrates et phosphates nourrissent les algues, qui prolifèrent ; en se décomposant, elles consomment l'oxygène de l'eau ; les poissons meurent asphyxiés.
+  - type: methode
+    titre: Sources
+    texte: Engrais agricoles lessivés par la pluie ; eaux usées domestiques mal traitées.
+  - type: methode
+    titre: Mesure collective
+    texte: Construire ou moderniser la station d'épuration, appliquer le principe pollueur-payeur, limiter les épandages près de l'eau.
+  - type: methode
+    titre: Mesure individuelle
+    texte: Utiliser des lessives sans phosphates, ne rien jeter de toxique dans l'évier.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>L'épuration et la réduction des intrants protègent les milieux aquatiques.</mark>

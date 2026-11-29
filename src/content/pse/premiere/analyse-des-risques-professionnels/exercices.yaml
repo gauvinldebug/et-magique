@@ -1,0 +1,79 @@
+exercices:
+- titre: Classer les mesures
+  difficulte: 1
+  type: application
+  enonce: 'Pour le risque de bruit d''une scie, classe ces mesures : bouchons d''oreille ; achat d''une scie moins bruyante ; cloison anti-bruit autour de la machine ; formation au port des protections.'
+  indice: Hiérarchie.
+  etapes:
+  - type: methode
+    titre: Intrinsèque
+    texte: Scie moins bruyante.
+  - type: methode
+    titre: Collective
+    texte: Cloison anti-bruit.
+  - type: methode
+    titre: Individuelle
+    texte: Bouchons d'oreille.
+  - type: methode
+    titre: Formation
+    texte: Formation au port des protections.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Dans cet ordre de priorité.</mark>
+- titre: Calculer la priorité
+  difficulte: 2
+  type: methode
+  enonce: 'Avec une grille 4 × 4, évalue : A, coupure légère fréquente (gravité 1, probabilité 4) ; B, chute de hauteur rare mais mortelle (gravité 4, probabilité 2) ; C, TMS d''un poste répétitif (gravité 3, probabilité 4). Classe-les par priorité.'
+  indice: Gravité × probabilité.
+  etapes:
+  - type: calcul
+    titre: A
+    texte: 1 × 4 = 4.
+  - type: calcul
+    titre: B
+    texte: 4 × 2 = 8.
+  - type: calcul
+    titre: C
+    texte: 3 × 4 = 12.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Priorité : C, puis B, puis A.</mark>'
+- titre: Des gants pour tout
+  difficulte: 2
+  type: piege
+  enonce: 'Un chef d''atelier dit : « J''ai acheté des gants à tout le monde, la prévention est faite. » Corrige.'
+  indice: Principes généraux.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Commencer et s'arrêter aux protections individuelles.
+  - type: methode
+    titre: Principe
+    texte: Il faut d'abord éviter le risque, le combattre à la source, remplacer ce qui est dangereux, puis donner la priorité aux protections collectives.
+  - type: methode
+    titre: Complément
+    texte: Les gants ne protègent que les mains, que si on les porte et s'ils sont adaptés.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les EPI complètent la prévention, ils ne la remplacent pas.</mark>
+- titre: Analyse complète
+  difficulte: 3
+  type: bac
+  enonce: Une aide-soignante soulève seule des patients pour les asseoir au lit, plusieurs fois par jour. Décris l'activité, représente le processus d'apparition du dommage, évalue le risque et propose une mesure à chaque niveau.
+  indice: ITaMaMi, processus, grille, hiérarchie.
+  etapes:
+  - type: methode
+    titre: Activité
+    texte: Aide-soignante ; tâche de mobilisation des patients ; lit standard, sans aide technique ; chambre étroite, sous-effectif.
+  - type: methode
+    titre: Processus
+    texte: Charge lourde (danger) soulevée seule (situation dangereuse) ; mouvement brusque du patient ou torsion du dos (événement) ; lombalgie, hernie discale (dommage immédiat ou différé).
+  - type: calcul
+    titre: Évaluation
+    texte: 'Gravité 3 × probabilité 4 = 12 : risque prioritaire.'
+  - type: methode
+    titre: Mesures
+    texte: 'Intrinsèque : lève-personne, lits à hauteur variable ; collective : travail à deux, organisation des soins ; individuelle : chaussures stables ; formation : gestes et postures, utilisation des aides techniques.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La démarche conduit à des mesures hiérarchisées et justifiées.</mark>

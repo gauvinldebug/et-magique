@@ -1,0 +1,70 @@
+exercices:
+- titre: Aigu ou chronique ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe : trac avant un oral ; pression d''un chef pendant six mois ; frayeur en évitant une voiture ; conflit familial qui dure depuis l''année dernière.'
+  indice: Durée.
+  etapes:
+  - type: methode
+    titre: Aigu
+    texte: Trac avant l'oral, frayeur en voiture.
+  - type: methode
+    titre: Chronique
+    texte: Pression du chef pendant six mois, conflit familial qui dure.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux aigus, deux chroniques.</mark>
+- titre: Les effets de l'adrénaline
+  difficulte: 2
+  type: methode
+  enonce: Avant son épreuve pratique, Malik sent son cœur battre très fort, respire vite et a les mains moites. Explique ces signes.
+  indice: Préparer l'action.
+  etapes:
+  - type: methode
+    titre: Origine
+    texte: Le cerveau perçoit l'épreuve comme une menace et déclenche la libération d'adrénaline par les surrénales.
+  - type: methode
+    titre: Effets
+    texte: Le cœur et la respiration s'accélèrent pour apporter plus d'oxygène et de glucose aux muscles ; la transpiration augmente.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une réaction normale de stress aigu, qui prépare l'organisme à agir.</mark>
+- titre: Les fausses solutions
+  difficulte: 2
+  type: piege
+  enonce: 'Un camarade explique : « Quand je suis stressé, je bois trois canettes de boisson énergisante et je fume une cigarette, ça me détend. » Corrige.'
+  indice: Effet à moyen terme.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Croire que les excitants réduisent le stress.
+  - type: methode
+    titre: Caféine
+    texte: Elle stimule le système nerveux, accélère le cœur et perturbe le sommeil.
+  - type: methode
+    titre: Tabac
+    texte: La nicotine soulage un manque qu'elle crée elle-même ; elle entretient la dépendance.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ces produits aggravent le stress et ses effets sur la santé.</mark>
+- titre: Analyse d'une situation
+  difficulte: 3
+  type: bac
+  enonce: Kevin, apprenti cuisinier, fait des services de 12 heures, se fait régulièrement crier dessus et dort mal depuis deux mois. Identifie les facteurs de stress, la phase dans laquelle il se trouve, deux conséquences possibles et trois mesures.
+  indice: Phases de Selye.
+  etapes:
+  - type: methode
+    titre: Facteurs
+    texte: Horaires très longs, pression et agressivité du chef, manque de sommeil.
+  - type: methode
+    titre: Phase
+    texte: Après deux mois, il risque de passer de la phase de résistance à la phase d'épuisement.
+  - type: methode
+    titre: Conséquences
+    texte: Troubles du sommeil, fatigue, baisse des défenses, anxiété, risque de dépression ou d'addiction.
+  - type: methode
+    titre: Mesures
+    texte: En parler au maître d'apprentissage ou au CFA, vérifier ses horaires légaux, se ménager du repos, pratiquer une activité physique, consulter si les troubles persistent.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Un stress chronique doit être traité à la fois par la personne et par l'organisation du travail.</mark>

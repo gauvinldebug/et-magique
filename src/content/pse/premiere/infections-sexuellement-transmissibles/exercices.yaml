@@ -1,0 +1,76 @@
+exercices:
+- titre: Bactérie ou virus ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe ces IST selon leur agent et indique le type de traitement : syphilis, herpès, chlamydiose, VIH, gonococcie, papillomavirus.'
+  indice: Antibiotique ou antiviral ?
+  etapes:
+  - type: methode
+    titre: Bactériennes
+    texte: 'Syphilis, chlamydiose, gonococcie : antibiotiques, on en guérit.'
+  - type: methode
+    titre: Virales
+    texte: 'Herpès, VIH, papillomavirus : antiviraux ou aucun traitement du virus, prévention par le vaccin pour le HPV.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois bactériennes, trois virales.</mark>
+- titre: Transmission du VIH
+  difficulte: 2
+  type: methode
+  enonce: 'Parmi ces situations, lesquelles présentent un risque de transmission du VIH : partager une seringue, boire dans le même verre, rapport sexuel sans préservatif, se faire piquer par un moustique, allaitement par une mère séropositive non traitée, embrasser sur la bouche ?'
+  indice: Sang, sécrétions sexuelles, mère-enfant.
+  etapes:
+  - type: methode
+    titre: Risque
+    texte: Seringue partagée (sang), rapport sans préservatif (sécrétions), allaitement (mère-enfant).
+  - type: methode
+    titre: Aucun risque
+    texte: 'Verre partagé, moustique, baiser : la salive et les insectes ne transmettent pas le VIH.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois situations à risque, trois sans risque.</mark>
+- titre: Séropositif ou malade ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève affirme : « Si on est séropositif, on a le sida. » Corrige.'
+  indice: Les phases de l'infection.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre infection par le VIH et stade sida.
+  - type: methode
+    titre: Séropositif
+    texte: La personne a été infectée ; elle peut ne présenter aucun signe pendant des années.
+  - type: methode
+    titre: Sida
+    texte: Stade avancé où les défenses sont effondrées et où apparaissent des maladies opportunistes.
+  - type: methode
+    titre: Traitement
+    texte: Avec les antirétroviraux, une personne séropositive n'atteint généralement pas le stade sida.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Séropositif ne veut pas dire malade du sida.</mark>
+- titre: Conduite à tenir
+  difficulte: 3
+  type: bac
+  enonce: Lou, 18 ans, a eu hier un rapport au cours duquel le préservatif s'est rompu. Indique la conduite à tenir dans l'ordre et cite deux structures qui peuvent l'accompagner.
+  indice: Délai, contraception, dépistage, partenaire.
+  etapes:
+  - type: methode
+    titre: Urgence VIH
+    texte: Consulter aux urgences ou dans un CeGIDD pour évaluer l'intérêt d'un traitement post-exposition, à débuter dans les 48 heures.
+  - type: methode
+    titre: Contraception
+    texte: Prendre une contraception d'urgence si une grossesse est possible.
+  - type: methode
+    titre: Dépistage
+    texte: Faire les tests aux délais conseillés, utiliser le préservatif en attendant.
+  - type: methode
+    titre: Partenaire
+    texte: Le prévenir pour qu'il se fasse dépister.
+  - type: methode
+    titre: Structures
+    texte: CeGIDD, centre de santé sexuelle, médecin traitant, infirmière du lycée.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Agir vite, se faire dépister, protéger l'autre.</mark>

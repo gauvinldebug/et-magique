@@ -1,0 +1,37 @@
+questions:
+- question: 'L''hormone du stress immédiat est :'
+  choix:
+  - l'adrénaline
+  - le cortisol
+  - l'insuline
+  - la mélatonine
+  bonne: 0
+  explication: Effets en quelques secondes.
+  revoir: cours
+- question: 'Les hormones du stress sont produites par :'
+  choix:
+  - les glandes surrénales
+  - le pancréas
+  - la thyroïde
+  - les reins eux-mêmes
+  bonne: 0
+  explication: Situées au-dessus des reins.
+  revoir: cours
+- question: 'La dernière phase du stress selon Selye est :'
+  choix:
+  - l'épuisement
+  - l'alarme
+  - la résistance
+  - l'adaptation
+  bonne: 0
+  explication: Quand la contrainte persiste trop longtemps.
+  revoir: cours
+- question: 'Une mesure efficace de gestion du stress est :'
+  choix:
+  - l'activité physique régulière
+  - les boissons énergisantes
+  - réduire son sommeil
+  - s'isoler
+  bonne: 0
+  explication: Elle fait baisser les hormones du stress.
+  revoir: cours

@@ -1,0 +1,82 @@
+exercices:
+- titre: Lire les pictogrammes
+  difficulte: 1
+  type: application
+  enonce: 'Donne la signification : main rongée ; tête de mort ; flamme ; silhouette avec une étoile sur la poitrine ; point d''exclamation.'
+  indice: Losange à bordure rouge.
+  etapes:
+  - type: methode
+    titre: Main rongée
+    texte: Corrosif.
+  - type: methode
+    titre: Tête de mort
+    texte: Toxicité aiguë.
+  - type: methode
+    titre: Flamme
+    texte: Inflammable.
+  - type: methode
+    titre: Silhouette
+    texte: 'Danger grave pour la santé : cancérogène, mutagène, toxique pour la reproduction, sensibilisant respiratoire.'
+  - type: methode
+    titre: Point d'exclamation
+    texte: Irritant, nocif ou sensibilisant cutané.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq dangers différents, cinq protections différentes.</mark>
+- titre: Voies de pénétration
+  difficulte: 2
+  type: methode
+  enonce: Un peintre utilise un solvant en atelier fermé, sans gants, et mange son sandwich au poste. Identifie les voies de pénétration et une mesure pour chacune.
+  indice: Respiratoire, cutanée, digestive.
+  etapes:
+  - type: methode
+    titre: Respiratoire
+    texte: 'Vapeurs de solvant inhalées : ventilation et aspiration, peinture à l''eau en substitution.'
+  - type: methode
+    titre: Cutanée
+    texte: 'Contact avec les mains : gants adaptés au solvant.'
+  - type: methode
+    titre: Digestive
+    texte: 'Mains souillées portées à la bouche : interdiction de manger au poste, lavage des mains.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois portes d'entrée, trois mesures.</mark>
+- titre: Ça sent bon donc c'est sans danger
+  difficulte: 2
+  type: piege
+  enonce: 'Une collègue affirme : « Ce produit sent le citron, il ne peut pas être dangereux. » Corrige.'
+  indice: Étiquette et FDS.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Juger le danger d'un produit à son odeur.
+  - type: methode
+    titre: Réalité
+    texte: Le parfum est un additif ; le produit peut être corrosif ou sensibilisant.
+  - type: methode
+    titre: Bon réflexe
+    texte: Lire l'étiquette (pictogrammes, mentions H et P) et la fiche de données de sécurité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Seules l'étiquette et la FDS renseignent sur le danger.</mark>
+- titre: Atelier de mécanique
+  difficulte: 3
+  type: bac
+  enonce: Dans un garage, un mécanicien nettoie chaque jour des pièces avec un solvant portant les pictogrammes flamme et silhouette, au-dessus d'un bac ouvert. Analyse le risque et propose des mesures hiérarchisées.
+  indice: Processus, évaluation, quatre niveaux.
+  etapes:
+  - type: methode
+    titre: Danger
+    texte: Solvant inflammable et dangereux pour la santé à long terme (CMR possible).
+  - type: methode
+    titre: Processus
+    texte: Le mécanicien penché au-dessus du bac ouvert (situation dangereuse) inhale les vapeurs et reçoit des projections (événements) ; risques d'atteinte chronique, de cancer, de brûlure ou d'incendie (dommages).
+  - type: calcul
+    titre: Évaluation
+    texte: 'Gravité 4 × probabilité 4 = 16 : priorité maximale.'
+  - type: methode
+    titre: Mesures
+    texte: Substitution par une fontaine de nettoyage biologique ou un produit aqueux ; aspiration au-dessus du bac et bac à couvercle ; gants et lunettes adaptés ; formation, interdiction de flamme à proximité, suivi médical.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La substitution est la mesure la plus efficace face à un produit très dangereux.</mark>

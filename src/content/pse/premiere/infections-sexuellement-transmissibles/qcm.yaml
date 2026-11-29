@@ -1,0 +1,37 @@
+questions:
+- question: 'Le VIH s''attaque principalement :'
+  choix:
+  - aux lymphocytes T4
+  - aux globules rouges
+  - aux neurones
+  - aux cellules du foie
+  bonne: 0
+  explication: Il affaiblit les défenses immunitaires.
+  revoir: cours
+- question: 'Le traitement post-exposition doit débuter au plus tard :'
+  choix:
+  - dans les 48 heures
+  - dans la semaine
+  - dans le mois
+  - après le dépistage
+  bonne: 0
+  explication: Idéalement dans les 4 heures.
+  revoir: cours
+- question: 'Les IST bactériennes se soignent par :'
+  choix:
+  - des antibiotiques
+  - un vaccin
+  - des antiviraux
+  - la pilule
+  bonne: 0
+  explication: On en guérit si on les traite.
+  revoir: cours
+- question: 'Le seul moyen qui protège à la fois des IST et d''une grossesse est :'
+  choix:
+  - le préservatif
+  - la pilule
+  - le stérilet
+  - le vaccin HPV
+  bonne: 0
+  explication: Gratuit en pharmacie pour les moins de 26 ans.
+  revoir: cours

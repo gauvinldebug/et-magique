@@ -1,0 +1,70 @@
+exercices:
+- titre: Le trajet
+  difficulte: 1
+  type: application
+  enonce: 'Remets dans l''ordre et indique l''action principale : intestin grêle, bouche, gros intestin, estomac, œsophage.'
+  indice: Du début à la fin.
+  etapes:
+  - type: methode
+    titre: Ordre
+    texte: Bouche, œsophage, estomac, intestin grêle, gros intestin.
+  - type: methode
+    titre: Actions
+    texte: Mastication et salive ; transport ; brassage et suc gastrique ; fin de la digestion et absorption ; réabsorption de l'eau.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les nutriments passent dans le sang au niveau de l'intestin grêle.</mark>
+- titre: Lire l'étiquette
+  difficulte: 2
+  type: methode
+  enonce: 'Une barre de céréales indique : « sirop de glucose, flocons d''avoine, huile de palme, sucre, lait en poudre, émulsifiant E322, arôme ». Nutri-Score D. Quel est l''ingrédient majoritaire ? Quel allergène repères-tu ? Est-ce un produit ultra-transformé ?'
+  indice: Ordre décroissant.
+  etapes:
+  - type: methode
+    titre: Ingrédient majoritaire
+    texte: Le sirop de glucose, cité en premier.
+  - type: methode
+    titre: Allergène
+    texte: Le lait ; l'avoine peut contenir du gluten.
+  - type: methode
+    titre: Ultra-transformé
+    texte: 'Oui : sirop de glucose, émulsifiant, arôme, ingrédients qu''on n''utilise pas en cuisine.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Produit sucré et ultra-transformé, à consommer occasionnellement.</mark>
+- titre: Sans gluten pour tous ?
+  difficulte: 2
+  type: piege
+  enonce: Une amie arrête le gluten « parce que c'est meilleur pour la santé ». Que lui réponds-tu ?
+  indice: Choisie ou nécessaire ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Croire que le sans gluten est bénéfique pour tout le monde.
+  - type: methode
+    titre: Indication
+    texte: Il est indispensable en cas de maladie cœliaque ou d'allergie diagnostiquée.
+  - type: methode
+    titre: Sans diagnostic
+    texte: Aucun bénéfice démontré ; les produits sans gluten sont souvent plus chers, plus gras ou plus sucrés.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Consulter un médecin avant d'exclure un aliment.</mark>
+- titre: Pratique végétalienne
+  difficulte: 3
+  type: bac
+  enonce: Hugo, 17 ans, devient végétalien pour des raisons écologiques. Présente un enjeu environnemental positif, deux risques pour sa santé et deux conseils.
+  indice: Carences possibles.
+  etapes:
+  - type: methode
+    titre: Enjeu environnemental
+    texte: Moins de gaz à effet de serre et d'eau consommée qu'une alimentation riche en viande.
+  - type: methode
+    titre: Risques
+    texte: Carence en vitamine B12 (fatigue, anémie, atteintes nerveuses) ; carences en calcium et en fer.
+  - type: methode
+    titre: Conseils
+    texte: Prendre un complément de B12 sur avis médical ; associer céréales et légumineuses, consommer des aliments enrichis en calcium.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Une pratique choisie peut être équilibrée si elle est bien organisée.</mark>

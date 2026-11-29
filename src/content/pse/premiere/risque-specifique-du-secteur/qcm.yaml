@@ -1,0 +1,37 @@
+questions:
+- question: 'La fiche de données de sécurité comporte :'
+  choix:
+  - 16 rubriques
+  - 3 rubriques
+  - un seul pictogramme
+  - le prix du produit
+  bonne: 0
+  explication: Remise par le fournisseur.
+  revoir: cours
+- question: 'La voie de pénétration la plus fréquente des produits chimiques est :'
+  choix:
+  - respiratoire
+  - digestive
+  - oculaire
+  - auditive
+  bonne: 0
+  explication: Vapeurs, gaz, poussières.
+  revoir: cours
+- question: 'Le pictogramme silhouette avec une étoile indique :'
+  choix:
+  - un danger grave pour la santé
+  - un produit inflammable
+  - un gaz sous pression
+  - un danger pour l'environnement
+  bonne: 0
+  explication: Notamment les CMR.
+  revoir: cours
+- question: 'Face à un produit très dangereux, la mesure prioritaire est :'
+  choix:
+  - remplacer le produit
+  - porter des gants
+  - afficher une consigne
+  - réduire la ventilation
+  bonne: 0
+  explication: Substitution, premier niveau de prévention.
+  revoir: cours

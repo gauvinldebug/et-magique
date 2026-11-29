@@ -1,0 +1,70 @@
+exercices:
+- titre: Situer sur l'échelle
+  difficulte: 1
+  type: application
+  enonce: 'Classe du moins fort au plus fort et repère les situations dangereuses : conversation, concert, chuchotement, rue à fort trafic, marteau-piqueur.'
+  indice: Seuils 80 et 120 dB(A).
+  etapes:
+  - type: methode
+    titre: Ordre
+    texte: Chuchotement (30), conversation (60), rue à fort trafic (80), concert (105), marteau-piqueur (120).
+  - type: methode
+    titre: Dangereuses
+    texte: Rue à fort trafic sur une longue durée, concert, marteau-piqueur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Au-delà de 80 dB(A), la durée d'exposition devient déterminante.</mark>
+- titre: Durée d'exposition
+  difficulte: 2
+  type: methode
+  enonce: Sachant que 80 dB(A) sont supportables 8 heures, calcule la durée supportable à 83, 86 et 89 dB(A).
+  indice: '+3 dB : durée divisée par 2.'
+  etapes:
+  - type: calcul
+    titre: 83 dB(A)
+    texte: 8 ÷ 2 = 4 heures.
+  - type: calcul
+    titre: 86 dB(A)
+    texte: 4 ÷ 2 = 2 heures.
+  - type: calcul
+    titre: 89 dB(A)
+    texte: 2 ÷ 2 = 1 heure.
+  - type: conc
+    titre: Réponse
+    texte: <mark>4 h, 2 h, 1 h.</mark>
+- titre: Additionner des décibels
+  difficulte: 2
+  type: piege
+  enonce: Dans un atelier, deux machines identiques produisent chacune 85 dB(A). Un élève annonce 170 dB(A). Corrige.
+  indice: Doubler la source.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Additionner les décibels comme des nombres ordinaires.
+  - type: methode
+    titre: Règle
+    texte: Doubler une source identique augmente le niveau d'environ 3 dB.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 88 dB(A), pas 170.</mark>
+- titre: Analyse d'un audiogramme
+  difficulte: 3
+  type: bac
+  enonce: Après plusieurs années comme carrossier, Paul a un audiogramme qui montre une perte d'audition sur les sons aigus, sans lésion du tympan. Indique le type de surdité, son origine probable, sa gravité et deux mesures de prévention pour ses collègues.
+  indice: Oreille interne.
+  etapes:
+  - type: methode
+    titre: Type
+    texte: 'Surdité de perception : le tympan est intact, l''atteinte se situe dans l''oreille interne.'
+  - type: methode
+    titre: Origine
+    texte: Exposition prolongée au bruit des outils de carrosserie qui a détruit des cellules ciliées.
+  - type: methode
+    titre: Gravité
+    texte: Irréversible ; elle peut être reconnue comme maladie professionnelle.
+  - type: methode
+    titre: Prévention
+    texte: Réduire le bruit à la source (outils moins bruyants, cabine), port obligatoire des protections auditives, suivi audiométrique par la santé au travail.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La surdité due au bruit se prévient, elle ne se guérit pas.</mark>
