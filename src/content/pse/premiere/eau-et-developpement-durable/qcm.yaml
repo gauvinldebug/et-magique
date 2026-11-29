@@ -1,0 +1,37 @@
+questions:
+- question: 'L''eau douce facilement accessible représente :'
+  choix:
+  - moins de 1 % de l'eau de la planète
+  - environ 50 %
+  - 97 %
+  - 10 %
+  bonne: 0
+  explication: L'essentiel est salé ou gelé.
+  revoir: cours
+- question: 'L''eutrophisation est causée par un excès de :'
+  choix:
+  - nitrates et phosphates
+  - chlore
+  - sel
+  - oxygène
+  bonne: 0
+  explication: Les algues prolifèrent.
+  revoir: cours
+- question: 'La désinfection au chlore a lieu :'
+  choix:
+  - dans l'usine de potabilisation
+  - dans la station d'épuration
+  - dans le château d'eau seulement
+  - chez l'usager
+  bonne: 0
+  explication: Elle protège l'eau jusqu'au robinet.
+  revoir: cours
+- question: 'Le principe pollueur-payeur signifie que :'
+  choix:
+  - celui qui pollue paie la dépollution
+  - l'État paie toutes les pollutions
+  - les consommateurs ne paient rien
+  - seules les usines paient l'eau
+  bonne: 0
+  explication: Inscrit dans le Code de l'environnement.
+  revoir: cours

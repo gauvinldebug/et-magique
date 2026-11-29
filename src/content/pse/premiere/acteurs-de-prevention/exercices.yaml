@@ -1,0 +1,79 @@
+exercices:
+- titre: Qui fait quoi ?
+  difficulte: 1
+  type: application
+  enonce: 'Associe chaque mission à un acteur : dresser un procès-verbal ; vérifier la compatibilité d''un poste avec la santé du salarié ; publier des brochures de prévention ; accorder une aide financière pour acheter un équipement ; porter les premiers secours.'
+  indice: Interne ou externe.
+  etapes:
+  - type: methode
+    titre: Procès-verbal
+    texte: Inspection du travail.
+  - type: methode
+    titre: Compatibilité du poste
+    texte: Médecin du travail.
+  - type: methode
+    titre: Brochures
+    texte: INRS.
+  - type: methode
+    titre: Aide financière
+    texte: CARSAT.
+  - type: methode
+    titre: Premiers secours
+    texte: Sauveteur secouriste du travail.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq missions, cinq acteurs différents.</mark>
+- titre: Interne ou externe ?
+  difficulte: 2
+  type: methode
+  enonce: 'Classe : CSE, ANACT, médecin du travail d''un service interentreprises, salarié compétent, OPPBTP, inspection du travail.'
+  indice: Dans l'entreprise ou hors d'elle ?
+  etapes:
+  - type: methode
+    titre: Internes
+    texte: CSE, salarié compétent ; le médecin du travail intervient pour l'entreprise même s'il dépend d'un service interentreprises.
+  - type: methode
+    titre: Externes
+    texte: ANACT, OPPBTP, inspection du travail.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le service de santé au travail est un acteur de prévention de l'entreprise, même s'il est partagé.</mark>
+- titre: Le médecin du travail soigne ?
+  difficulte: 2
+  type: piege
+  enonce: Un salarié enrhumé veut aller voir le médecin du travail pour obtenir une ordonnance. Que lui dis-tu ?
+  indice: Rôle préventif.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Croire que le médecin du travail est un médecin de soins.
+  - type: methode
+    titre: Rôle
+    texte: Il surveille la santé en lien avec le travail, étudie les postes, conseille.
+  - type: methode
+    titre: Soins
+    texte: Pour un rhume, il faut consulter son médecin traitant.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Médecin du travail : prévention ; médecin traitant : soins.</mark>'
+- titre: Accident grave
+  difficulte: 3
+  type: bac
+  enonce: Dans une entreprise de 80 salariés, un opérateur est gravement blessé par une machine. Indique le rôle de quatre acteurs après l'accident.
+  indice: Interne et externe.
+  etapes:
+  - type: methode
+    titre: Sauveteur secouriste du travail
+    texte: Protège, examine, fait alerter les secours, porte les premiers secours.
+  - type: methode
+    titre: Employeur
+    texte: Déclare l'accident, analyse les causes, met à jour le document unique, prend des mesures.
+  - type: methode
+    titre: CSE
+    texte: Mène une enquête, propose des mesures de prévention.
+  - type: methode
+    titre: Inspection du travail
+    texte: Est informée, peut enquêter, exiger une mise en conformité, dresser un procès-verbal.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Chaque acteur agit pour comprendre l'accident et éviter qu'il se reproduise.</mark>

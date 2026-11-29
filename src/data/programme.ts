@@ -1782,5 +1782,16 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'enjeux-sante-securite-au-travail', titre: 'Les enjeux de la santé et de la sécurité au travail' },
       { slug: 'notions-de-base-en-prevention', titre: 'Les notions de base en prévention des risques professionnels' },
     ],
+    premiere: [
+      { slug: 'infections-sexuellement-transmissibles', titre: 'Les infections sexuellement transmissibles' },
+      { slug: 'pratiques-alimentaires', titre: 'Les pratiques alimentaires : digestion, besoins et choix' },
+      { slug: 'stress-au-quotidien', titre: 'Le stress au quotidien' },
+      { slug: 'bruit-au-quotidien', titre: 'Le bruit au quotidien' },
+      { slug: 'eau-et-developpement-durable', titre: 'L\'eau et le développement durable' },
+      { slug: 'acteurs-de-prevention', titre: 'Les acteurs de la prévention des risques professionnels' },
+      { slug: 'assistance-et-secours', titre: 'L\'assistance et le secours en milieu professionnel' },
+      { slug: 'analyse-des-risques-professionnels', titre: 'L\'analyse des risques professionnels' },
+      { slug: 'risque-specifique-du-secteur', titre: 'Analyser un risque spécifique : l\'exemple du risque chimique' },
+    ],
   },
 };

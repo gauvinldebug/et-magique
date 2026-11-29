@@ -1,0 +1,37 @@
+questions:
+- question: 'L''absorption des nutriments a lieu principalement dans :'
+  choix:
+  - l'intestin grêle
+  - l'estomac
+  - l'œsophage
+  - la bouche
+  bonne: 0
+  explication: Grâce aux villosités.
+  revoir: cours
+- question: 'La digestion des protéines donne :'
+  choix:
+  - des acides aminés
+  - du glucose
+  - des acides gras
+  - des fibres
+  bonne: 0
+  explication: Briques des protéines.
+  revoir: cours
+- question: 'Les ingrédients d''une étiquette sont classés :'
+  choix:
+  - par ordre décroissant de quantité
+  - par ordre alphabétique
+  - du moins cher au plus cher
+  - au hasard
+  bonne: 0
+  explication: Le premier est le plus abondant.
+  revoir: cours
+- question: 'Un régime végétalien expose surtout à une carence en :'
+  choix:
+  - vitamine B12
+  - vitamine C
+  - sucres
+  - sel
+  bonne: 0
+  explication: Présente presque uniquement dans les produits animaux.
+  revoir: cours

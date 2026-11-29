@@ -1,0 +1,37 @@
+questions:
+- question: 'Le premier principe général de prévention est :'
+  choix:
+  - éviter les risques
+  - porter des EPI
+  - former les salariés
+  - évaluer les risques
+  bonne: 0
+  explication: Article L. 4121-2.
+  revoir: cours
+- question: 'Un risque s''évalue en combinant :'
+  choix:
+  - la gravité et la probabilité
+  - le coût et la durée
+  - le danger et la tâche
+  - l'âge et l'ancienneté
+  bonne: 0
+  explication: Pour fixer des priorités.
+  revoir: cours
+- question: 'Une hotte d''aspiration est une mesure de :'
+  choix:
+  - protection collective
+  - protection individuelle
+  - formation
+  - prévention intrinsèque
+  bonne: 0
+  explication: Elle protège tous les opérateurs.
+  revoir: cours
+- question: 'Un dommage différé relève en général :'
+  choix:
+  - de la maladie professionnelle
+  - de l'accident de trajet
+  - de l'accident du travail
+  - d'aucune catégorie
+  bonne: 0
+  explication: Exposition répétée.
+  revoir: cours

@@ -1,0 +1,37 @@
+questions:
+- question: 'Le CSE est obligatoire à partir de :'
+  choix:
+  - 11 salariés
+  - 50 salariés
+  - 300 salariés
+  - 1 salarié
+  bonne: 0
+  explication: Ses missions de santé-sécurité sont renforcées dès 50.
+  revoir: cours
+- question: 'Le médecin du travail a un rôle :'
+  choix:
+  - préventif
+  - de soins
+  - de sanction
+  - commercial
+  bonne: 0
+  explication: Il ne prescrit pas de traitement.
+  revoir: cours
+- question: 'L''organisme qui contrôle l''application du Code du travail est :'
+  choix:
+  - l'inspection du travail
+  - l'INRS
+  - l'ANACT
+  - le CSE
+  bonne: 0
+  explication: Il peut aussi conseiller.
+  revoir: cours
+- question: 'La CARSAT peut :'
+  choix:
+  - accorder des aides financières à la prévention
+  - juger un employeur
+  - fixer le salaire minimum
+  - délivrer un diplôme
+  bonne: 0
+  explication: Elle gère aussi la tarification AT/MP.
+  revoir: cours

@@ -1,0 +1,37 @@
+questions:
+- question: 'Le seuil de nocivité se situe à environ :'
+  choix:
+  - 80 dB(A)
+  - 30 dB(A)
+  - 120 dB(A)
+  - 50 dB(A)
+  bonne: 0
+  explication: Pour une exposition de 8 heures.
+  revoir: cours
+- question: 'Les sons sont transformés en influx nerveux dans :'
+  choix:
+  - la cochlée
+  - le tympan
+  - le pavillon
+  - les osselets
+  bonne: 0
+  explication: Grâce aux cellules ciliées.
+  revoir: cours
+- question: 'Une surdité de perception est :'
+  choix:
+  - irréversible
+  - toujours soignable
+  - due à un bouchon de cérumen
+  - sans lien avec le bruit
+  bonne: 0
+  explication: Les cellules ciliées ne repoussent pas.
+  revoir: cours
+- question: 'La fréquence d''un son s''exprime en :'
+  choix:
+  - hertz
+  - décibels
+  - watts
+  - secondes
+  bonne: 0
+  explication: Elle détermine grave ou aigu.
+  revoir: cours

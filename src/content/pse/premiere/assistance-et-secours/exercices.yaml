@@ -1,0 +1,88 @@
+exercices:
+- titre: Quel numéro ?
+  difficulte: 1
+  type: application
+  enonce: 'Indique le numéro à composer : un collègue fait un malaise ; un départ de feu dans un local ; une agression sur le parking ; une personne sourde veut signaler un accident ; tu es en vacances en Espagne et assistes à un accident.'
+  indice: Un numéro par situation.
+  etapes:
+  - type: methode
+    titre: Malaise
+    texte: 15 (SAMU).
+  - type: methode
+    titre: Feu
+    texte: 18 (pompiers).
+  - type: methode
+    titre: Agression
+    texte: 17 (police).
+  - type: methode
+    titre: Personne sourde
+    texte: 114 par SMS.
+  - type: methode
+    titre: À l'étranger dans l'Union européenne
+    texte: '112.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>15, 18, 17, 114, 112.</mark>
+- titre: Rédiger l'alerte
+  difficulte: 2
+  type: methode
+  enonce: Dans un garage, un mécanicien est tombé de l'échelle ; il est conscient mais ne peut plus bouger la jambe. Rédige le message d'alerte.
+  indice: Qui, où, quoi, combien, état.
+  etapes:
+  - type: methode
+    titre: Qui
+    texte: Nom, apprenti au garage, numéro de rappel.
+  - type: methode
+    titre: Où
+    texte: Adresse complète du garage, atelier du fond, quelqu'un attend devant le portail.
+  - type: methode
+    titre: Quoi
+    texte: Chute d'une échelle d'environ 2 mètres.
+  - type: methode
+    titre: Victime
+    texte: Un homme, conscient, respire, douleur et immobilité de la jambe.
+  - type: methode
+    titre: Gestes
+    texte: On ne le déplace pas, on le couvre, on le surveille.
+  - type: conc
+    titre: Réponse
+    texte: <mark>On attend les questions du régulateur avant de raccrocher.</mark>
+- titre: Je ne suis pas secouriste
+  difficulte: 2
+  type: piege
+  enonce: 'Un témoin d''accident dit : « Je ne suis pas formé, donc la loi ne m''oblige à rien. » Corrige.'
+  indice: Action personnelle ou provoquer un secours.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Croire que l'obligation ne concerne que les secouristes.
+  - type: methode
+    titre: Loi
+    texte: Tout citoyen doit porter assistance, sans risque pour lui ou pour les autres.
+  - type: methode
+    titre: Moyen
+    texte: S'il n'est pas formé, il remplit son obligation en alertant correctement les secours.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ne rien faire peut être puni ; alerter suffit.</mark>
+- titre: Évacuation
+  difficulte: 3
+  type: bac
+  enonce: Pendant ta PFMP dans un magasin, l'alarme incendie retentit. Décris dans l'ordre ce que tu fais, en t'appuyant sur la signalisation et les rôles de chacun.
+  indice: Plan, issues, rassemblement.
+  etapes:
+  - type: methode
+    titre: Arrêt
+    texte: Mettre son poste en sécurité, ne pas reprendre ses affaires.
+  - type: methode
+    titre: Cheminement
+    texte: Suivre les pictogrammes verts et les consignes des guides-files, ne pas prendre l'ascenseur, aider les clients à sortir.
+  - type: methode
+    titre: Rassemblement
+    texte: Se rendre au point de rassemblement indiqué sur le plan d'évacuation, se signaler auprès du responsable ; les serre-files vérifient que personne ne reste.
+  - type: methode
+    titre: Attente
+    texte: Ne rentrer qu'après autorisation.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Une évacuation réussie repose sur une procédure connue et répétée.</mark>

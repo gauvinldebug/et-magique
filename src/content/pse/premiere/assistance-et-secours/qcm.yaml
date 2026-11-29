@@ -1,0 +1,37 @@
+questions:
+- question: 'Le numéro d''urgence européen est :'
+  choix:
+  - le 112
+  - le 15
+  - le 114
+  - le 3114
+  bonne: 0
+  explication: Accessible depuis tout téléphone.
+  revoir: cours
+- question: 'Les pictogrammes d''évacuation sont :'
+  choix:
+  - verts
+  - rouges
+  - bleus
+  - jaunes
+  bonne: 0
+  explication: 'Rouge : matériel incendie.'
+  revoir: cours
+- question: 'La non-assistance à personne en danger est prévue par :'
+  choix:
+  - le Code pénal
+  - le Code de la route
+  - le règlement intérieur
+  - le Code civil
+  bonne: 0
+  explication: Article 223-6.
+  revoir: cours
+- question: 'Pendant un appel aux secours, il faut :'
+  choix:
+  - attendre les consignes avant de raccrocher
+  - raccrocher dès l'adresse donnée
+  - rappeler toutes les minutes
+  - envoyer un mail
+  bonne: 0
+  explication: Le régulateur peut avoir des questions.
+  revoir: cours
