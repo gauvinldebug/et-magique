@@ -1,0 +1,37 @@
+questions:
+- question: Un rayon passant par le centre optique…
+  choix:
+  - n'est pas dévié
+  - passe par F'
+  - ressort parallèle à l'axe
+  - est absorbé
+  bonne: 0
+  explication: Rayon particulier.
+  revoir: cours
+- question: L'image réelle donnée par une lentille convergente est…
+  choix:
+  - renversée
+  - toujours à l'endroit
+  - toujours plus grande
+  - virtuelle
+  bonne: 0
+  explication: Objet avant F.
+  revoir: cours
+- question: Une lentille de focale 0,25 m a une vergence de…
+  choix:
+  - 4 δ
+  - 0,25 δ
+  - 25 δ
+  - 40 δ
+  bonne: 0
+  explication: C = 1/f'.
+  revoir: cours
+- question: Pour photographier un objet proche, il faut…
+  choix:
+  - augmenter le tirage
+  - diminuer la focale à zéro
+  - fermer l'obturateur
+  - diminuer le tirage
+  bonne: 0
+  explication: Mise au point.
+  revoir: cours

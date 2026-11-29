@@ -1,0 +1,37 @@
+questions:
+- question: Une oxydation est…
+  choix:
+  - une perte d'électrons
+  - un gain d'électrons
+  - un gain d'oxygène uniquement
+  - une dissolution
+  bonne: 0
+  explication: Définition.
+  revoir: cours
+- question: Dans un couple Ox/Red, l'oxydant…
+  choix:
+  - capte des électrons
+  - cède des électrons
+  - est toujours un métal
+  - ne réagit jamais
+  bonne: 0
+  explication: Réduction.
+  revoir: cours
+- question: Les ions Cu²⁺ donnent avec la soude un précipité…
+  choix:
+  - bleu
+  - vert
+  - rouille
+  - blanc
+  bonne: 0
+  explication: Test caractéristique.
+  revoir: cours
+- question: Lors d'une dorure par électrolyse, l'objet est relié…
+  choix:
+  - à la borne négative
+  - à la borne positive
+  - à la terre
+  - à rien
+  bonne: 0
+  explication: Réduction sur l'objet.
+  revoir: cours

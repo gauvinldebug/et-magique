@@ -1,0 +1,58 @@
+exercices:
+- titre: Indice de polymérisation
+  difficulte: 1
+  type: application
+  enonce: Un PVC a une masse molaire moyenne de 125 000 g/mol. Son motif $–CH_2–CHCl–$ a une masse molaire de 62,5 g/mol. Calcule $n$.
+  indice: n = M(polymère) / M(motif).
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $n = 125\,000 / 62{,}5 = 2\,000$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>n = 2 000 motifs par chaîne en moyenne.</mark>
+- titre: Type de polymérisation
+  difficulte: 2
+  type: methode
+  enonce: Le styrène $C_6H_5–CH=CH_2$ donne le polystyrène sans libérer de molécule. Un diacide et un dialcool donnent un polyester en libérant de l'eau. Nomme chaque type.
+  indice: Double liaison ou petite molécule libérée ?
+  etapes:
+  - type: methode
+    titre: Styrène
+    texte: 'Double liaison C=C ouverte, aucune perte : polyaddition.'
+  - type: methode
+    titre: Polyester
+    texte: 'Deux groupes réactifs par monomère, eau libérée : polycondensation.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Polystyrène : polyaddition ; polyester : polycondensation.</mark>'
+- titre: Masse molaire d'une chaîne
+  difficulte: 2
+  type: bac
+  enonce: Un polystyrène a un indice moyen de 3 000. Le motif $–CH_2–CH(C_6H_5)–$ a pour formule $C_8H_8$. Calcule la masse molaire moyenne du polymère ($M(C) = 12$, $M(H) = 1$ g/mol).
+  indice: Calcule d'abord M(motif).
+  etapes:
+  - type: calcul
+    titre: Motif
+    texte: $8 \times 12 + 8 \times 1 = 104$ g/mol.
+  - type: calcul
+    titre: Polymère
+    texte: $M = 3\,000 \times 104 = 312\,000$ g/mol.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 312 000 g/mol.</mark>
+- titre: Monomère ou motif
+  difficulte: 2
+  type: piege
+  enonce: Un élève écrit que le motif du polyéthylène est $CH_2=CH_2$. Corrige.
+  indice: Que devient la double liaison ?
+  etapes:
+  - type: methode
+    titre: Polyaddition
+    texte: La double liaison s'ouvre pour lier les monomères entre eux.
+  - type: methode
+    titre: Motif
+    texte: 'Il ne reste que des liaisons simples : $–CH_2–CH_2–$.'
+  - type: conc
+    titre: Correction
+    texte: '<mark>Le motif est $–CH_2–CH_2–$ : même formule brute, mais plus de double liaison.</mark>'

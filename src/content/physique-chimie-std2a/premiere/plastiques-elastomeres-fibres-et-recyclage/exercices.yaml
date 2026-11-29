@@ -1,0 +1,64 @@
+exercices:
+- titre: Classer des matériaux
+  difficulte: 1
+  type: application
+  enonce: 'Classe : une résine époxy durcie, une bouteille en PET, un joint en silicone.'
+  indice: Comportement à chaud.
+  etapes:
+  - type: methode
+    titre: Époxy
+    texte: 'Réseau serré, ne fond pas : thermodurcissable.'
+  - type: methode
+    titre: PET
+    texte: 'Chaînes libres, se remoule : thermoplastique.'
+  - type: methode
+    titre: Silicone
+    texte: 'Très déformable et élastique : élastomère.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Thermodurcissable, thermoplastique, élastomère.</mark>
+- titre: Utiliser Tg
+  difficulte: 2
+  type: methode
+  enonce: 'Un designer veut une chaise d''extérieur rigide utilisée entre −10 °C et 40 °C. Polymère X : $T_g = -20$ °C ; polymère Y : $T_g = 100$ °C. Lequel choisir ?'
+  indice: Rigide si la température d'usage est sous Tg.
+  etapes:
+  - type: methode
+    titre: X
+    texte: 'Au-dessus de −20 °C, X est souple : il se déformerait.'
+  - type: methode
+    titre: Y
+    texte: 'De −10 à 40 °C, on reste sous 100 °C : Y reste rigide.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le polymère Y.</mark>
+- titre: Identifier un plastique
+  difficulte: 2
+  type: bac
+  enonce: Un échantillon coule dans l'eau, ne réagit pas à l'acétone et donne une flamme verte au test de Beilstein. Quel est ce plastique et quelle précaution prendre ?
+  indice: Flamme verte.
+  etapes:
+  - type: methode
+    titre: Flamme verte
+    texte: Présence de chlore.
+  - type: methode
+    titre: Identification
+    texte: Le plastique chloré courant est le PVC, qui coule ($\rho \approx 1{,}4$ g/cm³).
+  - type: conc
+    titre: Réponse
+    texte: <mark>PVC ; test réalisé sous hotte car sa combustion libère des gaz toxiques.</mark>
+- titre: Sac en plastique végétal
+  difficulte: 2
+  type: piege
+  enonce: Un fabricant vend un sac « 100 % végétal » et affirme qu'on peut le jeter dans la nature. Critique.
+  indice: Deux questions différentes.
+  etapes:
+  - type: methode
+    titre: Origine
+    texte: '« Végétal » signifie biosourcé : cela dit d''où vient la matière.'
+  - type: methode
+    titre: Fin de vie
+    texte: Rien ne garantit qu'il soit biodégradable, et même un plastique biodégradable demande souvent un compost industriel.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Biosourcé ne veut pas dire biodégradable : il ne faut pas le jeter dans la nature.</mark>'

@@ -1,0 +1,37 @@
+questions:
+- question: Un thermoplastique…
+  choix:
+  - ramollit à chaud et peut être remis en forme
+  - ne fond jamais
+  - est toujours un élastomère
+  - est un métal
+  bonne: 0
+  explication: Chaînes libres.
+  revoir: cours
+- question: La vulcanisation relie les chaînes du caoutchouc par…
+  choix:
+  - des ponts de soufre
+  - de l'eau
+  - du chlore
+  - de l'air
+  bonne: 0
+  explication: Réseau lâche.
+  revoir: cours
+- question: Au-dessous de sa Tg, un polymère est…
+  choix:
+  - rigide et cassant
+  - souple
+  - liquide
+  - gazeux
+  bonne: 0
+  explication: Transition vitreuse.
+  revoir: cours
+- question: Le test de Beilstein met en évidence…
+  choix:
+  - le chlore
+  - l'azote
+  - l'oxygène
+  - le carbone
+  bonne: 0
+  explication: Flamme verte.
+  revoir: cours

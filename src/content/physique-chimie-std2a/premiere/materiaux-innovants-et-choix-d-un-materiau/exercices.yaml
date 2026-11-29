@@ -1,0 +1,64 @@
+exercices:
+- titre: Matrice et renfort
+  difficulte: 1
+  type: application
+  enonce: Dans une planche de surf en mousse recouverte de fibres de verre imprégnées de résine époxy, identifie la matrice et le renfort de la coque.
+  indice: Qui lie, qui résiste ?
+  etapes:
+  - type: methode
+    titre: Matrice
+    texte: La résine époxy, qui enrobe et lie les fibres.
+  - type: methode
+    titre: Renfort
+    texte: Les fibres de verre, qui apportent la résistance.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Matrice : époxy ; renfort : fibres de verre.</mark>'
+- titre: Reconnaître une innovation
+  difficulte: 1
+  type: application
+  enonce: 'Associe : un tee-shirt qui change de couleur au soleil ; un emballage cultivé dans un moule ; une vitre qui se nettoie à la lumière.'
+  indice: Une catégorie chacun.
+  etapes:
+  - type: methode
+    titre: Tee-shirt
+    texte: Textile intelligent photochrome.
+  - type: methode
+    titre: Emballage
+    texte: Agro-matériau en mycélium.
+  - type: methode
+    titre: Vitre
+    texte: 'Nanomatériau : dioxyde de titane nanométrique.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Textile intelligent, agro-matériau, nanomatériau.</mark>
+- titre: Tableau pondéré
+  difficulte: 2
+  type: bac
+  enonce: 'Pour un luminaire, on note deux matériaux de 1 à 3 : verre (aspect 3, solidité 1, recyclage 3) et PMMA (aspect 2, solidité 3, recyclage 2). Poids : aspect 3, solidité 2, recyclage 1. Lequel choisir ?'
+  indice: Multiplie chaque note par son poids.
+  etapes:
+  - type: calcul
+    titre: Verre
+    texte: $3 \times 3 + 1 \times 2 + 3 \times 1 = 14$.
+  - type: calcul
+    titre: PMMA
+    texte: $2 \times 3 + 3 \times 2 + 2 \times 1 = 14$.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Égalité à 14 : il faut un critère de plus (chaleur de la lampe, coût) pour trancher.</mark>'
+- titre: Bois exotique
+  difficulte: 2
+  type: piege
+  enonce: Un client veut une table « écologique » en bois tropical importé, plutôt qu'en acier recyclé fabriqué localement. Que lui répondre ?
+  indice: Tout le cycle de vie.
+  etapes:
+  - type: methode
+    titre: Bois
+    texte: Transport lointain, risque de déforestation si le bois n'est pas certifié.
+  - type: methode
+    titre: Acier recyclé
+    texte: Matière recyclée, fabrication locale, lui-même recyclable.
+  - type: conc
+    titre: Correction
+    texte: '<mark>L''origine naturelle ne suffit pas : il faut comparer les impacts sur tout le cycle de vie.</mark>'

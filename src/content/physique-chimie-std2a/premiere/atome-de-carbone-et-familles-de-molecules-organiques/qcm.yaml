@@ -1,0 +1,37 @@
+questions:
+- question: Le carbone forme…
+  choix:
+  - 4 liaisons
+  - 2 liaisons
+  - 3 liaisons
+  - 1 liaison
+  bonne: 0
+  explication: Tétravalence.
+  revoir: cours
+- question: Une molécule avec une double liaison C=C est…
+  choix:
+  - un alcène
+  - un alcane
+  - un alcool
+  - un ester
+  bonne: 0
+  explication: Famille des alcènes.
+  revoir: cours
+- question: Le groupe –COOH caractérise…
+  choix:
+  - un acide carboxylique
+  - un ester
+  - une amine
+  - un alcool
+  bonne: 0
+  explication: Vinaigre.
+  revoir: cours
+- question: Dans une formule topologique, chaque sommet représente…
+  choix:
+  - un atome de carbone
+  - un atome d'oxygène
+  - une double liaison
+  - un atome d'azote
+  bonne: 0
+  explication: H implicites.
+  revoir: cours

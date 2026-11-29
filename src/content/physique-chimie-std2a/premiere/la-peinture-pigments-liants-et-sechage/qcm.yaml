@@ -1,0 +1,37 @@
+questions:
+- question: Le liant d'une peinture à l'huile est…
+  choix:
+  - l'huile de lin
+  - l'eau
+  - la craie
+  - l'ocre
+  bonne: 0
+  explication: Huile siccative.
+  revoir: cours
+- question: Un pigment est…
+  choix:
+  - insoluble dans le milieu
+  - toujours liquide
+  - soluble dans l'eau
+  - un solvant
+  bonne: 0
+  explication: Grains dispersés.
+  revoir: cours
+- question: La peinture acrylique sèche par…
+  choix:
+  - évaporation de l'eau puis coalescence
+  - oxydation de l'huile
+  - cuisson
+  - congélation
+  bonne: 0
+  explication: Émulsion.
+  revoir: cours
+- question: Un siccatif sert à…
+  choix:
+  - accélérer le séchage de l'huile
+  - colorer la peinture
+  - diluer la peinture
+  - mater la peinture
+  bonne: 0
+  explication: Catalyse de l'oxydation.
+  revoir: cours

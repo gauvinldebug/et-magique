@@ -1,0 +1,61 @@
+exercices:
+- titre: Vergence
+  difficulte: 1
+  type: application
+  enonce: Un objectif a une distance focale de 50 mm. Calcule sa vergence.
+  indice: Convertis en mètres.
+  etapes:
+  - type: calcul
+    titre: Conversion
+    texte: $f' = 0{,}050$ m.
+  - type: calcul
+    titre: Vergence
+    texte: $C = 1 / 0{,}050 = 20$ $\delta$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>20 dioptries.</mark>
+- titre: Position de l'image
+  difficulte: 2
+  type: methode
+  enonce: Une lentille de focale 10 cm donne l'image d'un objet placé à 30 cm. Calcule la position de l'image et le grandissement.
+  indice: OA = −30 cm.
+  etapes:
+  - type: calcul
+    titre: Conjugaison
+    texte: $1/\overline{OA'} = 1/10 - 1/30 = 2/30$, donc $\overline{OA'} = 15$ cm.
+  - type: calcul
+    titre: Grandissement
+    texte: $\gamma = 15 / (-30) = -0{,}50$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Image à 15 cm derrière la lentille, renversée, deux fois plus petite.</mark>
+- titre: Projeter une diapositive
+  difficulte: 2
+  type: bac
+  enonce: Un projecteur de focale 10 cm doit former sur un écran à 3,0 m l'image d'une diapositive. À quelle distance de la lentille placer la diapositive ? Quel est le grandissement ?
+  indice: OA' = 300 cm.
+  etapes:
+  - type: calcul
+    titre: Conjugaison
+    texte: $1/\overline{OA} = 1/300 - 1/10 = -29/300$, donc $\overline{OA} \approx -10{,}3$ cm.
+  - type: calcul
+    titre: Grandissement
+    texte: $\gamma = 300 / (-10{,}3) \approx -29$.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Diapositive à environ 10,3 cm, image 29 fois plus grande et renversée : on place la diapositive à l''envers.</mark>'
+- titre: Mise au point
+  difficulte: 2
+  type: piege
+  enonce: Un photographe passe d'un paysage lointain à un portrait à 1 m. Un élève dit qu'il faut rapprocher l'objectif du capteur. Corrige.
+  indice: Où se forme l'image d'un objet proche ?
+  etapes:
+  - type: methode
+    titre: Objet lointain
+    texte: 'L''image se forme dans le plan focal : tirage égal à f''.'
+  - type: methode
+    titre: Objet proche
+    texte: L'image se forme plus loin derrière la lentille.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il faut éloigner l'objectif du capteur, c'est-à-dire augmenter le tirage.</mark>

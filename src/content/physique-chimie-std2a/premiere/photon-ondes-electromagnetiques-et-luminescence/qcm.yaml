@@ -1,0 +1,37 @@
+questions:
+- question: L'énergie d'un photon est…
+  choix:
+  - inversement proportionnelle à sa longueur d'onde
+  - proportionnelle à sa longueur d'onde
+  - indépendante de sa fréquence
+  - nulle dans le visible
+  bonne: 0
+  explication: E = hc/λ.
+  revoir: cours
+- question: Le domaine visible s'étend environ de…
+  choix:
+  - 400 à 800 nm
+  - 10 à 400 nm
+  - 800 nm à 1 mm
+  - 1 mm à 30 cm
+  bonne: 0
+  explication: Vision humaine.
+  revoir: cours
+- question: Une LED émet de la lumière par…
+  choix:
+  - électroluminescence
+  - chimiluminescence
+  - incandescence
+  - bioluminescence
+  bonne: 0
+  explication: Courant électrique.
+  revoir: cours
+- question: En fluorescence, le photon émis a…
+  choix:
+  - moins d'énergie que le photon absorbé
+  - plus d'énergie que le photon absorbé
+  - la même longueur d'onde
+  - une masse
+  bonne: 0
+  explication: UV absorbé, bleu émis.
+  revoir: cours

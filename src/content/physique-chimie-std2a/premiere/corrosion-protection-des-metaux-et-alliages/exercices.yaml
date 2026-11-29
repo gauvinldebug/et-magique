@@ -1,0 +1,64 @@
+exercices:
+- titre: Métal et acide
+  difficulte: 1
+  type: application
+  enonce: 'On verse de l''acide chlorhydrique sur du zinc : un gaz se dégage. Nomme ce gaz, donne un test et écris l''équation.'
+  indice: Le couple H⁺/H₂.
+  etapes:
+  - type: methode
+    titre: Gaz
+    texte: 'Dihydrogène : petite détonation à l''approche d''une flamme.'
+  - type: methode
+    titre: Demi-équations
+    texte: $Zn = Zn^{2+} + 2e^-$ ; $2H^+ + 2e^- = H_2$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>$Zn + 2H^+ \longrightarrow Zn^{2+} + H_2$.</mark>
+- titre: Teneur en or
+  difficulte: 1
+  type: application
+  enonce: Un pendentif de 8,0 g est en or 14 carats. Quelle masse d'or contient-il ?
+  indice: 14/24.
+  etapes:
+  - type: calcul
+    titre: Teneur
+    texte: $14/24 \approx 0{,}583$.
+  - type: calcul
+    titre: Masse
+    texte: $0{,}583 \times 8{,}0 \approx 4{,}7$ g.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 4,7 g d'or pur.</mark>
+- titre: Choisir une protection
+  difficulte: 2
+  type: bac
+  enonce: Un designer conçoit un banc public en acier pour un front de mer. Propose deux protections et justifie.
+  indice: Milieu salé, rayures possibles.
+  etapes:
+  - type: methode
+    titre: Problème
+    texte: L'eau salée accélère la rouille, et un banc se raye.
+  - type: methode
+    titre: Galvanisation
+    texte: Le zinc s'oxyde à la place du fer même en cas de rayure.
+  - type: methode
+    titre: Peinture
+    texte: Une peinture par-dessus ajoute une barrière et une couleur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Acier galvanisé puis peint, ou directement un acier inoxydable.</mark>
+- titre: L'aluminium ne s'oxyde pas ?
+  difficulte: 2
+  type: piege
+  enonce: Un élève affirme que l'aluminium est utilisé en extérieur « parce qu'il ne s'oxyde pas ». Corrige.
+  indice: Nature de la couche.
+  etapes:
+  - type: methode
+    titre: Réalité
+    texte: L'aluminium s'oxyde très vite à l'air.
+  - type: methode
+    titre: Protection
+    texte: 'La couche d''alumine est fine, compacte et adhérente : elle bloque l''oxydation ultérieure.'
+  - type: conc
+    titre: Correction
+    texte: <mark>Il s'oxyde, mais la passivation le protège.</mark>

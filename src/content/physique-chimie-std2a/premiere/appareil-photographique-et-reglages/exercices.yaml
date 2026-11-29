@@ -1,0 +1,58 @@
+exercices:
+- titre: Nombre d'ouverture
+  difficulte: 1
+  type: application
+  enonce: Un objectif de focale 50 mm a un diaphragme ouvert à 25 mm de diamètre. Calcule N.
+  indice: N = f'/D.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $N = 50 / 25 = 2$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>N = 2, soit f/2.</mark>
+- titre: Compenser l'exposition
+  difficulte: 2
+  type: methode
+  enonce: Une photo est bien exposée à f/4 et 1/250 s. On passe à f/5,6. Quel temps de pose garde la même exposition ?
+  indice: Une valeur de plus divise la lumière par 2.
+  etapes:
+  - type: methode
+    titre: Ouverture
+    texte: 'De 4 à 5,6 : on ferme d''une valeur, lumière divisée par 2.'
+  - type: calcul
+    titre: Temps
+    texte: $2 \times 1/250 = 1/125$ s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1/125 s.</mark>
+- titre: Choisir les réglages
+  difficulte: 2
+  type: bac
+  enonce: Pour un portrait avec arrière-plan flou, puis pour une photo de cascade où l'eau paraît soyeuse, propose un nombre d'ouverture ou un temps de pose adapté.
+  indice: Profondeur de champ et mouvement.
+  etapes:
+  - type: methode
+    titre: Portrait
+    texte: 'Faible profondeur de champ : petit N, par exemple f/2.'
+  - type: methode
+    titre: Cascade
+    texte: 'Eau filée : temps de pose long, par exemple 1 s, sur trépied, avec un grand N pour ne pas surexposer.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Portrait à f/2 ; cascade à 1 s, f/16, sur trépied.</mark>
+- titre: Œil et appareil
+  difficulte: 2
+  type: piege
+  enonce: Un élève affirme que l'œil fait la mise au point comme un appareil photo, en avançant ou reculant le cristallin. Corrige.
+  indice: Distance cristallin-rétine.
+  etapes:
+  - type: methode
+    titre: Œil
+    texte: La distance cristallin-rétine est fixe ; le cristallin se bombe et change de focale.
+  - type: methode
+    titre: Appareil
+    texte: La focale est fixe ; c'est le tirage qui change.
+  - type: conc
+    titre: Correction
+    texte: <mark>L'œil accommode en changeant de focale, l'appareil en changeant de tirage.</mark>

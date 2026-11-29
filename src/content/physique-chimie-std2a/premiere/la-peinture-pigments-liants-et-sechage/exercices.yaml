@@ -1,0 +1,67 @@
+exercices:
+- titre: Rôle des constituants
+  difficulte: 1
+  type: application
+  enonce: 'Dans une gouache, indique le rôle de : la gomme arabique, l''eau, le carbonate de calcium, l''oxyde de fer rouge.'
+  indice: Liant, solvant, charge, pigment.
+  etapes:
+  - type: methode
+    titre: Gomme arabique
+    texte: Liant.
+  - type: methode
+    titre: Eau
+    texte: Solvant.
+  - type: methode
+    titre: Carbonate de calcium
+    texte: Charge.
+  - type: methode
+    titre: Oxyde de fer
+    texte: Pigment.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Liant, solvant, charge, pigment.</mark>
+- titre: Mécanisme de séchage
+  difficulte: 2
+  type: methode
+  enonce: Une couche d'acrylique fraîche est blanchâtre, puis devient plus foncée et transparente en séchant. Explique.
+  indice: Émulsion et coalescence.
+  etapes:
+  - type: methode
+    titre: Peinture fraîche
+    texte: 'Les billes de polymère dispersées dans l''eau diffusent la lumière : aspect laiteux.'
+  - type: methode
+    titre: Séchage
+    texte: L'eau s'évapore, les billes se soudent en un film continu et transparent.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La coalescence forme un film transparent : la couleur des pigments apparaît plus foncée.</mark>'
+- titre: Peindre à l'huile
+  difficulte: 2
+  type: bac
+  enonce: Un peintre veut accélérer le séchage d'un tableau à l'huile. Il propose de le mettre devant un radiateur. Que lui conseiller ?
+  indice: Le séchage est une réaction avec l'air.
+  etapes:
+  - type: methode
+    titre: Mécanisme
+    texte: L'huile sèche par oxydation au contact du dioxygène, de la surface vers l'intérieur.
+  - type: methode
+    titre: Radiateur
+    texte: La chaleur ne remplace pas l'oxygène et peut faire plisser la surface.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ajouter un siccatif, peindre en couches fines et laisser à l'air.</mark>
+- titre: Masse au séchage
+  difficulte: 2
+  type: piege
+  enonce: Un élève s'étonne que la masse d'un carré de peinture à l'huile augmente au séchage et pense à une erreur de balance. Explique.
+  indice: D'où vient la masse supplémentaire ?
+  etapes:
+  - type: methode
+    titre: Réaction
+    texte: L'huile siccative fixe le dioxygène de l'air.
+  - type: methode
+    titre: Conséquence
+    texte: Les atomes d'oxygène fixés s'ajoutent à la masse du film.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Ce n''est pas une erreur : l''oxydation augmente la masse.</mark>'

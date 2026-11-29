@@ -1,0 +1,61 @@
+exercices:
+- titre: Oxydant ou réducteur
+  difficulte: 1
+  type: application
+  enonce: Dans la réaction $Zn + Cu^{2+} \longrightarrow Zn^{2+} + Cu$, qui est l'oxydant ? qui est oxydé ?
+  indice: Qui gagne, qui perd des électrons ?
+  etapes:
+  - type: methode
+    titre: Zinc
+    texte: 'Zn devient Zn²⁺ : il perd 2 électrons, il est oxydé, c''est le réducteur.'
+  - type: methode
+    titre: Cuivre
+    texte: 'Cu²⁺ devient Cu : il gagne 2 électrons, c''est l''oxydant.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Oxydant : Cu²⁺ ; espèce oxydée : Zn.</mark>'
+- titre: Équilibrer les électrons
+  difficulte: 2
+  type: methode
+  enonce: Écris l'équation de la réaction entre l'aluminium et les ions cuivre $Cu^{2+}$.
+  indice: Al cède 3 électrons, Cu²⁺ en capte 2.
+  etapes:
+  - type: methode
+    titre: Demi-équations
+    texte: $Al = Al^{3+} + 3e^-$ ; $Cu^{2+} + 2e^- = Cu$.
+  - type: calcul
+    titre: Multiplier
+    texte: '6 électrons : la première par 2, la seconde par 3.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>$2Al + 3Cu^{2+} \longrightarrow 2Al^{3+} + 3Cu$.</mark>
+- titre: Argenter un objet
+  difficulte: 2
+  type: bac
+  enonce: On veut argenter une cuillère en laiton. Décris le montage d'électrolyse et écris la réaction à la cuillère.
+  indice: Où se fait la réduction ?
+  etapes:
+  - type: methode
+    titre: Montage
+    texte: Cuillère reliée à la borne négative, plaque d'argent à la borne positive, dans une solution d'ions Ag⁺.
+  - type: methode
+    titre: Cuillère
+    texte: Les électrons apportés réduisent les ions argent.
+  - type: conc
+    titre: Réponse
+    texte: <mark>$Ag^+ + e^- \longrightarrow Ag$ sur la cuillère, reliée à la borne négative.</mark>
+- titre: Identifier un ion
+  difficulte: 2
+  type: piege
+  enonce: Un élève ajoute de la soude à une solution et observe un précipité couleur rouille. Il conclut à la présence d'ions $Fe^{2+}$. Corrige.
+  indice: Deux ions du fer.
+  etapes:
+  - type: methode
+    titre: Fe²⁺
+    texte: Donne un précipité vert.
+  - type: methode
+    titre: Fe³⁺
+    texte: Donne un précipité rouille.
+  - type: conc
+    titre: Correction
+    texte: <mark>La solution contient des ions $Fe^{3+}$.</mark>

@@ -1,0 +1,61 @@
+exercices:
+- titre: Synthèse additive
+  difficulte: 1
+  type: application
+  enonce: Sur une scène, on superpose un projecteur rouge et un projecteur bleu sur un écran blanc. Quelle couleur voit-on ? Et si l'on ajoute un projecteur vert ?
+  indice: Mélange de lumières.
+  etapes:
+  - type: methode
+    titre: Rouge + bleu
+    texte: Magenta.
+  - type: methode
+    titre: Avec le vert
+    texte: Rouge + vert + bleu donne blanc.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Magenta, puis blanc.</mark>
+- titre: Couleur d'un objet
+  difficulte: 2
+  type: methode
+  enonce: Un tissu jaune est éclairé en lumière bleue, puis en lumière rouge. Quelle couleur paraît-il ?
+  indice: Le jaune absorbe le bleu et diffuse rouge et vert.
+  etapes:
+  - type: methode
+    titre: Lumière bleue
+    texte: 'Le tissu l''absorbe : il paraît noir.'
+  - type: methode
+    titre: Lumière rouge
+    texte: 'Il la diffuse : il paraît rouge.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Noir en lumière bleue, rouge en lumière rouge.</mark>
+- titre: Facteur de pureté
+  difficulte: 2
+  type: bac
+  enonce: Le point d'une couleur est à 2,4 cm du point blanc ; la demi-droite issue du blanc coupe le bord du spectre à 4,0 cm, en un point gradué 490 nm. Donne la teinte et le facteur de pureté.
+  indice: p = WM / WS.
+  etapes:
+  - type: methode
+    titre: Teinte
+    texte: '490 nm : bleu-vert (cyan).'
+  - type: calcul
+    titre: Pureté
+    texte: $p = 2{,}4 / 4{,}0 = 0{,}60$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un cyan de facteur de pureté 0,60.</mark>
+- titre: Mélange en peinture
+  difficulte: 2
+  type: piege
+  enonce: Un élève mélange de la gouache rouge et de la gouache verte en espérant obtenir du jaune, comme sur son écran. Qu'obtient-il et pourquoi ?
+  indice: 'Pigments : synthèse soustractive.'
+  etapes:
+  - type: methode
+    titre: Pigments
+    texte: 'Chaque pigment absorbe une partie de la lumière : le rouge absorbe surtout le vert et le bleu, le vert absorbe surtout le rouge et le bleu.'
+  - type: methode
+    titre: Mélange
+    texte: Presque toute la lumière est absorbée.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Un brun sombre : en peinture, les couleurs se soustraient.</mark>'

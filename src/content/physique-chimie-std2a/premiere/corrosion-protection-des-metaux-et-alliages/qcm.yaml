@@ -1,0 +1,37 @@
+questions:
+- question: La rouille est…
+  choix:
+  - poreuse et friable
+  - compacte et protectrice
+  - un alliage
+  - un métal noble
+  bonne: 0
+  explication: Corrosion continue.
+  revoir: cours
+- question: Le laiton est un alliage de…
+  choix:
+  - cuivre et zinc
+  - cuivre et étain
+  - fer et chrome
+  - or et argent
+  bonne: 0
+  explication: Laiton.
+  revoir: cours
+- question: L'anodisation concerne surtout…
+  choix:
+  - l'aluminium
+  - l'or
+  - le plomb
+  - le verre
+  bonne: 0
+  explication: Épaissit l'alumine.
+  revoir: cours
+- question: L'or 18 carats contient…
+  choix:
+  - 75 % d'or
+  - 18 % d'or
+  - 50 % d'or
+  - 100 % d'or
+  bonne: 0
+  explication: 18/24.
+  revoir: cours
