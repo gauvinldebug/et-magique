@@ -1,0 +1,37 @@
+questions:
+- question: '180° correspond à :'
+  choix:
+  - π rad
+  - 2π rad
+  - π/2 rad
+  - 1 rad
+  bonne: 0
+  explication: Angle plat.
+  revoir: cours
+- question: 'sin(π/2) vaut :'
+  choix:
+  - '1'
+  - '0'
+  - −1
+  - 1/2
+  bonne: 0
+  explication: Point en haut du cercle.
+  revoir: cours
+- question: 'Pour tout réel x, cos² x + sin² x vaut :'
+  choix:
+  - '1'
+  - '0'
+  - '2'
+  - cos 2x
+  bonne: 0
+  explication: Pythagore.
+  revoir: cours
+- question: 'La fonction sinus est périodique de période :'
+  choix:
+  - 2π
+  - π
+  - π/2
+  - '360'
+  bonne: 0
+  explication: Un tour complet.
+  revoir: cours

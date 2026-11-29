@@ -1,0 +1,37 @@
+questions:
+- question: 'La droite des moindres carrés est obtenue :'
+  choix:
+  - avec un outil numérique
+  - en reliant le premier et le dernier point
+  - au hasard
+  - en traçant une horizontale
+  bonne: 0
+  explication: Calculatrice ou tableur.
+  revoir: cours
+- question: 'Estimer une valeur hors de la plage des données, c''est :'
+  choix:
+  - extrapoler
+  - interpoler
+  - ajuster
+  - corréler
+  bonne: 0
+  explication: Plus risqué.
+  revoir: cours
+- question: 'Un R² de 0,02 signifie :'
+  choix:
+  - qu'un ajustement affine n'est pas pertinent
+  - une très forte corrélation
+  - une causalité
+  - une erreur de calcul
+  bonne: 0
+  explication: Proche de 0.
+  revoir: cours
+- question: 'Une forte corrélation entre deux grandeurs prouve :'
+  choix:
+  - qu'elles varient ensemble
+  - que l'une cause l'autre
+  - qu'elles sont égales
+  - que R² = 0
+  bonne: 0
+  explication: Pas de causalité automatique.
+  revoir: cours

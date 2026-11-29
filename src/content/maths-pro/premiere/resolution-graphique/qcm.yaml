@@ -1,0 +1,37 @@
+questions:
+- question: 'Les solutions de f(x) = g(x) sont :'
+  choix:
+  - les abscisses des points d'intersection
+  - les ordonnées des points d'intersection
+  - les points où f(x) = 0
+  - les valeurs de g(0)
+  bonne: 0
+  explication: On lit sur l'axe horizontal.
+  revoir: cours
+- question: 'Pour résoudre f(x) ≥ g(x), on regarde où Cf est :'
+  choix:
+  - au-dessus de Cg
+  - en dessous de Cg
+  - sur l'axe des abscisses
+  - verticale
+  bonne: 0
+  explication: f plus grande que g.
+  revoir: cours
+- question: 'Pour une inégalité stricte, les abscisses des intersections sont :'
+  choix:
+  - exclues
+  - incluses
+  - doublées
+  - ignorées seulement à gauche
+  bonne: 0
+  explication: Crochets ouverts.
+  revoir: cours
+- question: 'Le balayage sert à :'
+  choix:
+  - encadrer une solution
+  - calculer une dérivée
+  - tracer une droite
+  - trouver un maximum exact
+  bonne: 0
+  explication: Pas de plus en plus fin.
+  revoir: cours

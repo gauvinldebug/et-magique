@@ -1,0 +1,67 @@
+exercices:
+- titre: Convertir
+  difficulte: 1
+  type: application
+  enonce: 'Convertis en radians : 120° et 270°. Convertis en degrés : $\dfrac{\pi}{9}$ et $\dfrac{5\pi}{4}$.'
+  indice: × π/180 ou × 180/π.
+  etapes:
+  - type: calcul
+    titre: En radians
+    texte: $120 \times \dfrac{\pi}{180} = \dfrac{2\pi}{3}$ ; $270° = \dfrac{3\pi}{2}$
+  - type: calcul
+    titre: En degrés
+    texte: $\dfrac{\pi}{9} = 20°$ ; $\dfrac{5\pi}{4} = 225°$
+  - type: conc
+    titre: Réponse
+    texte: <mark>2π/3, 3π/2, 20°, 225°.</mark>
+- titre: Angles associés
+  difficulte: 2
+  type: methode
+  enonce: Sachant que $\cos\dfrac{\pi}{6} = \dfrac{\sqrt{3}}{2}$ et $\sin\dfrac{\pi}{6} = \dfrac{1}{2}$, donne $\cos\left(-\dfrac{\pi}{6}\right)$, $\sin\dfrac{7\pi}{6}$ et $\cos\dfrac{\pi}{3}$.
+  indice: 7π/6 = π + π/6 ; π/3 = π/2 − π/6.
+  etapes:
+  - type: calcul
+    titre: Opposé
+    texte: $\cos\left(-\dfrac{\pi}{6}\right) = \dfrac{\sqrt{3}}{2}$
+  - type: calcul
+    titre: π + x
+    texte: $\sin\dfrac{7\pi}{6} = -\sin\dfrac{\pi}{6} = -\dfrac{1}{2}$
+  - type: calcul
+    titre: Complémentaire
+    texte: $\cos\dfrac{\pi}{3} = \sin\dfrac{\pi}{6} = \dfrac{1}{2}$
+  - type: conc
+    titre: Réponse
+    texte: <mark>√3/2 ; −1/2 ; 1/2.</mark>
+- titre: Le mode de la calculatrice
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève calcule la hauteur d''une rampe de 4 m inclinée de 30° : $4 \times \sin(30)$, et trouve environ $-3{,}95$ m. Qu''a-t-il fait ?'
+  indice: Une hauteur négative ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: 'Calculatrice en mode radians : elle a calculé le sinus de 30 radians.'
+  - type: calcul
+    titre: Correction
+    texte: 'En degrés : $4 \times \sin 30° = 4 \times 0{,}5 = 2$ m (ou $4 \times \sin\dfrac{\pi}{6}$ en radians).'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La rampe monte de 2 m.</mark>
+- titre: Tension alternative
+  difficulte: 3
+  type: bac
+  enonce: La tension (en V) d'une prise est modélisée par $u(t) = 325\sin(100\pi t)$, $t$ en secondes. a) Entre quelles valeurs varie $u$ ? b) Calcule $u(0)$ et $u(0{,}005)$. c) Après combien de temps le signal se répète-t-il ?
+  indice: La fonction sinus a pour période 2π.
+  etapes:
+  - type: methode
+    titre: a)
+    texte: $\sin$ varie entre −1 et 1, donc $u$ varie entre −325 V et 325 V.
+  - type: calcul
+    titre: b)
+    texte: $u(0) = 0$ ; $u(0{,}005) = 325\sin\dfrac{\pi}{2} = 325$ V.
+  - type: calcul
+    titre: c)
+    texte: $100\pi T = 2\pi$, donc $T = 0{,}02$ s.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le signal oscille entre −325 et 325 V, avec une période de 0,02 s (50 Hz).</mark>

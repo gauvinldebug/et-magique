@@ -1,0 +1,70 @@
+exercices:
+- titre: Tester une racine
+  difficulte: 1
+  type: application
+  enonce: Soit $f(x) = x^2 - 7x + 10$. Vérifie que 2 et 5 sont racines, puis factorise $f$.
+  indice: Calcule f(2) et f(5).
+  etapes:
+  - type: calcul
+    titre: f(2)
+    texte: $4 - 14 + 10 = 0$
+  - type: calcul
+    titre: f(5)
+    texte: $25 - 35 + 10 = 0$
+  - type: methode
+    titre: Factorisation
+    texte: '$a = 1$ : $f(x) = (x - 2)(x - 5)$'
+  - type: conc
+    titre: Réponse
+    texte: <mark>f(x) = (x − 2)(x − 5).</mark>
+- titre: Tableau de signes
+  difficulte: 2
+  type: methode
+  enonce: Étudie le signe de $g(x) = -3(x + 1)(x - 4)$ et précise les coordonnées du sommet.
+  indice: Racines −1 et 4, a = −3.
+  etapes:
+  - type: methode
+    titre: Racines
+    texte: $x_1 = -1$ et $x_2 = 4$.
+  - type: methode
+    titre: Signe
+    texte: '$a < 0$ : $g(x) < 0$ sur $]-\infty ; -1[ \cup ]4 ; +\infty[$, $g(x) > 0$ sur $]-1 ; 4[$.'
+  - type: calcul
+    titre: Sommet
+    texte: $x_S = 1{,}5$ ; $g(1{,}5) = -3 \times 2{,}5 \times (-2{,}5) = 18{,}75$. Sommet $(1{,}5 ; 18{,}75)$, maximum.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Positif entre −1 et 4, maximum 18,75 en x = 1,5.</mark>
+- titre: Le signe de la racine
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève lit les racines de $h(x) = 2(x + 3)(x - 6)$ : « 3 et 6 ». Corrige.'
+  indice: Quand x + 3 s'annule-t-il ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Lire le nombre sans changer son signe.
+  - type: calcul
+    titre: Correction
+    texte: $x + 3 = 0$ pour $x = -3$ ; $x - 6 = 0$ pour $x = 6$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les racines sont −3 et 6.</mark>
+- titre: Trajectoire d'un jet
+  difficulte: 3
+  type: bac
+  enonce: La hauteur (en m) d'un jet d'eau en fonction de la distance horizontale $x$ (en m) est $h(x) = -0{,}25x^2 + 2x$. a) Vérifie que 0 est racine et trouve la deuxième racine. b) Écris $h$ sous forme factorisée. c) Calcule la hauteur maximale et la distance où le jet retombe.
+  indice: 'c = 0 ici : factorise par x.'
+  etapes:
+  - type: calcul
+    titre: a)
+    texte: '$h(0) = 0$. On factorise : $h(x) = x(-0{,}25x + 2)$, qui s''annule aussi pour $x = 8$.'
+  - type: methode
+    titre: b)
+    texte: $h(x) = -0{,}25(x - 0)(x - 8) = -0{,}25x(x - 8)$.
+  - type: calcul
+    titre: c)
+    texte: 'Sommet en $x_S = 4$ : $h(4) = -0{,}25 \times 16 + 8 = 4$ m. Le jet retombe à 8 m.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Hauteur maximale 4 m à 4 m de la buse ; le jet retombe à 8 m.</mark>

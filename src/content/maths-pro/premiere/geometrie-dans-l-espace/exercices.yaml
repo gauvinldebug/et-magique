@@ -1,0 +1,64 @@
+exercices:
+- titre: Nommer la section
+  difficulte: 1
+  type: application
+  enonce: 'Donne la forme de la section : un tube cylindrique coupé perpendiculairement à son axe ; une poutre en pavé droit coupée parallèlement à une face latérale ; une bille coupée en deux ; un cône coupé parallèlement à sa base.'
+  indice: Orientation du plan.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: Disque ; rectangle ; disque (de rayon maximal) ; disque plus petit que la base.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Disque, rectangle, disque, disque réduit.</mark>
+- titre: Section d'une pyramide
+  difficulte: 2
+  type: methode
+  enonce: Une pyramide a une base carrée de 6 m de côté et une hauteur de 9 m. On la coupe par un plan parallèle à la base, à 3 m du sommet. Calcule le côté et l'aire de la section.
+  indice: Rapport de réduction.
+  etapes:
+  - type: calcul
+    titre: Rapport
+    texte: $k = \dfrac{3}{9} = \dfrac{1}{3}$
+  - type: calcul
+    titre: Côté
+    texte: $6 \times \dfrac{1}{3} = 2$ m
+  - type: calcul
+    titre: Aire
+    texte: $2^2 = 4$ m², soit $\dfrac{36}{9}$
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un carré de 2 m de côté, d'aire 4 m².</mark>
+- titre: Le tube en biais
+  difficulte: 2
+  type: piege
+  enonce: Un apprenti doit couper un tube de rayon 5 cm en biais pour un raccord. Il affirme que la face coupée sera un disque de rayon 5 cm. Corrige.
+  indice: Le plan est incliné.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Croire que toute section d'un cylindre est un disque.
+  - type: methode
+    titre: Forme
+    texte: Un plan incliné par rapport à l'axe donne une ellipse, plus longue qu'un disque de 5 cm de rayon.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La section est une ellipse ; seul un plan perpendiculaire à l'axe donne un disque.</mark>
+- titre: Calotte et section
+  difficulte: 3
+  type: bac
+  enonce: Une cuve sphérique a un rayon intérieur de 1,3 m. Le liquide arrive à 0,5 m au-dessus du centre. a) Quelle est la forme de la surface du liquide ? b) Calcule son rayon. c) Calcule le volume de la cuve en litres.
+  indice: Pythagore dans la boule.
+  etapes:
+  - type: methode
+    titre: a)
+    texte: 'La surface du liquide est une section plane de la boule : un disque.'
+  - type: calcul
+    titre: b)
+    texte: $r^2 = 1{,}3^2 - 0{,}5^2 = 1{,}69 - 0{,}25 = 1{,}44$, donc $r = 1{,}2$ m.
+  - type: calcul
+    titre: c)
+    texte: $V = \dfrac{4}{3}\pi \times 1{,}3^3 \approx 9{,}203$ m³, soit environ 9 203 L.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Disque de rayon 1,2 m ; cuve d'environ 9 200 L.</mark>

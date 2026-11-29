@@ -1,0 +1,70 @@
+exercices:
+- titre: Coordonnées d'un vecteur
+  difficulte: 1
+  type: application
+  enonce: Avec $A(2 ; -1)$, $B(7 ; 3)$ et $C(-1 ; 4)$, calcule les coordonnées de $\overrightarrow{AB}$, $\overrightarrow{AC}$ et $\overrightarrow{AB} + \overrightarrow{AC}$.
+  indice: Arrivée moins départ.
+  etapes:
+  - type: calcul
+    titre: AB
+    texte: $(7 - 2 ; 3 - (-1)) = (5 ; 4)$
+  - type: calcul
+    titre: AC
+    texte: $(-1 - 2 ; 4 - (-1)) = (-3 ; 5)$
+  - type: calcul
+    titre: Somme
+    texte: $(5 - 3 ; 4 + 5) = (2 ; 9)$
+  - type: conc
+    titre: Réponse
+    texte: <mark>(5 ; 4), (−3 ; 5) et (2 ; 9).</mark>
+- titre: Colinéarité
+  difficulte: 2
+  type: methode
+  enonce: Les vecteurs $\vec{u}(6 ; -4)$ et $\vec{v}(-9 ; 6)$ sont-ils colinéaires ? Et $\vec{u}$ et $\vec{w}(3 ; 2)$ ?
+  indice: Calcule xy' − x'y.
+  etapes:
+  - type: calcul
+    titre: u et v
+    texte: '$6 \times 6 - (-9) \times (-4) = 36 - 36 = 0$ : colinéaires ($\vec{v} = -1{,}5\vec{u}$).'
+  - type: calcul
+    titre: u et w
+    texte: '$6 \times 2 - 3 \times (-4) = 12 + 12 = 24 \neq 0$ : non colinéaires.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>u et v colinéaires, u et w non.</mark>
+- titre: Même longueur
+  difficulte: 2
+  type: piege
+  enonce: Dans un repère orthonormé, $\vec{u}(3 ; 4)$ et $\vec{v}(4 ; 3)$. Un élève affirme qu'ils sont égaux puisqu'ils ont tous les deux une norme de 5. Corrige.
+  indice: Compare les coordonnées.
+  etapes:
+  - type: calcul
+    titre: Normes
+    texte: $\sqrt{9 + 16} = 5$ pour les deux.
+  - type: piege
+    titre: Erreur
+    texte: Réduire un vecteur à sa norme.
+  - type: methode
+    titre: Coordonnées
+    texte: '$(3 ; 4) \neq (4 ; 3)$ : directions différentes.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Même norme, mais vecteurs différents.</mark>
+- titre: Forces sur un crochet
+  difficulte: 3
+  type: bac
+  enonce: 'Deux câbles tirent un crochet placé à l''origine d''un repère orthonormé (unité : 100 N) : $\vec{F_1}(3 ; 4)$ et $\vec{F_2}(5 ; -2)$. a) Calcule la force résultante $\vec{R} = \vec{F_1} + \vec{F_2}$ et sa norme. b) Quelle force $\vec{F_3}$ faut-il ajouter pour que le crochet soit en équilibre ?'
+  indice: 'Équilibre : somme nulle.'
+  etapes:
+  - type: calcul
+    titre: a) Résultante
+    texte: $\vec{R}(8 ; 2)$ ; $\|\vec{R}\| = \sqrt{64 + 4} = \sqrt{68} \approx 8{,}25$, soit environ 825 N.
+  - type: methode
+    titre: b) Équilibre
+    texte: Il faut $\vec{F_1} + \vec{F_2} + \vec{F_3} = \vec{0}$, donc $\vec{F_3} = -\vec{R}$.
+  - type: calcul
+    titre: F3
+    texte: $\vec{F_3}(-8 ; -2)$, de même norme que $\vec{R}$, de sens opposé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Résultante d'environ 825 N ; il faut une force opposée (−8 ; −2).</mark>

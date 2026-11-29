@@ -1,0 +1,37 @@
+questions:
+- question: 'Un taux annuel de 6 % correspond à un taux mensuel de :'
+  choix:
+  - 0,5 %
+  - 6 %
+  - 72 %
+  - 0,6 %
+  bonne: 0
+  explication: 6 / 12.
+  revoir: cours
+- question: 'À intérêt simple, les capitaux successifs forment :'
+  choix:
+  - une suite arithmétique
+  - une suite constante
+  - une parabole
+  - une suite décroissante
+  bonne: 0
+  explication: On ajoute le même intérêt.
+  revoir: cours
+- question: 'Le coût marginal est :'
+  choix:
+  - le coût d'une unité supplémentaire
+  - le coût total divisé par la quantité
+  - le coût fixe
+  - le prix de vente
+  bonne: 0
+  explication: C(x + 1) − C(x).
+  revoir: cours
+- question: 'Si C(x) = 3x + 300, le coût moyen pour 100 unités vaut :'
+  choix:
+  - 6 €
+  - 3 €
+  - 600 €
+  - 303 €
+  bonne: 0
+  explication: (300 + 300) / 100.
+  revoir: cours

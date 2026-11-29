@@ -1,0 +1,37 @@
+questions:
+- question: 'La parabole de f(x) = −x² + 4 est tournée :'
+  choix:
+  - vers le bas
+  - vers le haut
+  - vers la droite
+  - elle n'est pas une parabole
+  bonne: 0
+  explication: a = −1 < 0.
+  revoir: cours
+- question: 'Les racines de 5(x − 2)(x + 7) sont :'
+  choix:
+  - 2 et −7
+  - −2 et 7
+  - 2 et 7
+  - 5, 2 et −7
+  bonne: 0
+  explication: Chaque facteur s'annule.
+  revoir: cours
+- question: 'Le sommet d''une parabole de racines 1 et 9 a pour abscisse :'
+  choix:
+  - '5'
+  - '10'
+  - '4'
+  - '8'
+  bonne: 0
+  explication: Milieu des racines.
+  revoir: cours
+- question: 'Si la parabole ne coupe pas l''axe des abscisses, f(x) = 0 a :'
+  choix:
+  - aucune solution réelle
+  - deux solutions
+  - une solution
+  - une infinité de solutions
+  bonne: 0
+  explication: Aucun point commun.
+  revoir: cours

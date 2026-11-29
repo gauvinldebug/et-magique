@@ -1,0 +1,67 @@
+exercices:
+- titre: Réunion
+  difficulte: 1
+  type: application
+  enonce: Dans une entreprise, $P(A) = 0{,}4$ (un salarié a le permis poids lourd), $P(B) = 0{,}3$ (il a le CACES nacelle) et $P(A \cap B) = 0{,}1$. Calcule $P(A \cup B)$ et la probabilité qu'il n'ait aucun des deux.
+  indice: Formule de la réunion, puis contraire.
+  etapes:
+  - type: calcul
+    titre: Réunion
+    texte: $0{,}4 + 0{,}3 - 0{,}1 = 0{,}6$
+  - type: calcul
+    titre: Aucun
+    texte: $1 - 0{,}6 = 0{,}4$
+  - type: conc
+    titre: Réponse
+    texte: '<mark>P(A ∪ B) = 0,6 ; aucun des deux : 0,4.</mark>'
+- titre: Exploiter un tableau
+  difficulte: 2
+  type: methode
+  enonce: 'Sur 500 colis : 300 livrés en ville dont 15 en retard ; 200 livrés à la campagne dont 30 en retard. On tire un colis au hasard. Calcule $P(R)$, $P(V \cap R)$, $P_V(R)$ et $P_C(R)$ ($R$ : retard ; $V$ : ville ; $C$ : campagne).'
+  indice: Divise par le bon total.
+  etapes:
+  - type: calcul
+    titre: P(R)
+    texte: $\dfrac{45}{500} = 0{,}09$
+  - type: calcul
+    titre: P(V ∩ R)
+    texte: $\dfrac{15}{500} = 0{,}03$
+  - type: calcul
+    titre: Conditionnelles
+    texte: $P_V(R) = \dfrac{15}{300} = 0{,}05$ ; $P_C(R) = \dfrac{30}{200} = 0{,}15$
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les retards sont trois fois plus fréquents à la campagne.</mark>
+- titre: Sachant quoi ?
+  difficulte: 2
+  type: piege
+  enonce: 'Dans le tableau des colis précédent, un élève affirme : « La probabilité qu''un colis en retard ait été livré à la campagne est 0,15. » Corrige.'
+  indice: Qui est connu ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre $P_C(R)$ et $P_R(C)$.
+  - type: calcul
+    titre: Calcul exact
+    texte: $P_R(C) = \dfrac{30}{45} = \dfrac{2}{3} \approx 0{,}667$
+  - type: conc
+    titre: Réponse
+    texte: <mark>Parmi les colis en retard, environ deux sur trois viennent de la campagne.</mark>
+- titre: Analyser un contrôle qualité
+  difficulte: 3
+  type: bac
+  enonce: 'Un fournisseur livre 1 000 joints : 600 de type A et 400 de type B. 4 % des joints A et 7 % des joints B sont non conformes. Construis le tableau croisé, puis calcule la probabilité qu''un joint soit non conforme, et celle qu''un joint non conforme soit de type B.'
+  indice: Calcule d'abord les effectifs.
+  etapes:
+  - type: calcul
+    titre: Effectifs
+    texte: 'A non conformes : $600 \times 0{,}04 = 24$ ; B non conformes : $400 \times 0{,}07 = 28$ ; total 52.'
+  - type: calcul
+    titre: Non conforme
+    texte: $P(N) = \dfrac{52}{1\,000} = 0{,}052$
+  - type: calcul
+    titre: B sachant non conforme
+    texte: $P_N(B) = \dfrac{28}{52} \approx 0{,}538$
+  - type: conc
+    titre: Conclusion
+    texte: <mark>5,2 % de non-conformes, dont environ 54 % de type B, alors que B ne représente que 40 % des joints.</mark>

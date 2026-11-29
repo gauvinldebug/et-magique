@@ -1859,5 +1859,17 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'geometrie-plane-et-solides', titre: 'Géométrie : figures, solides, Pythagore et Thalès' },
       { slug: 'algorithmique-et-programmation', titre: 'Algorithmique et programmation en Python' },
     ],
+    premiere: [
+      { slug: 'statistique-a-deux-variables', titre: 'Statistique à deux variables : nuage de points et ajustement affine' },
+      { slug: 'probabilites-conditionnelles', titre: 'Probabilités : réunion, intersection et probabilité conditionnelle' },
+      { slug: 'suites-arithmetiques', titre: 'Suites numériques et suites arithmétiques' },
+      { slug: 'resolution-graphique', titre: 'Résoudre graphiquement f(x) = g(x) et f(x) ≥ g(x)' },
+      { slug: 'polynomes-du-second-degre', titre: 'Fonctions polynômes de degré 2' },
+      { slug: 'derivee-et-variations', titre: 'Fonction dérivée et étude des variations' },
+      { slug: 'couts-et-interets', titre: 'Calculs commerciaux : intérêts simples, coût marginal, coût moyen' },
+      { slug: 'geometrie-dans-l-espace', titre: 'Géométrie dans l\'espace : solides et sections planes' },
+      { slug: 'vecteurs-du-plan', titre: 'Vecteurs du plan (groupements A et B)' },
+      { slug: 'trigonometrie', titre: 'Trigonométrie : cercle trigonométrique et fonction sinus (groupements A et B)' },
+    ],
   },
 };

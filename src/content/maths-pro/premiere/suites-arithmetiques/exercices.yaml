@@ -1,0 +1,67 @@
+exercices:
+- titre: Reconnaître une suite arithmétique
+  difficulte: 1
+  type: application
+  enonce: Les suites suivantes sont-elles arithmétiques ? a) 7 ; 12 ; 17 ; 22. b) 3 ; 6 ; 12 ; 24. c) 40 ; 34 ; 28 ; 22.
+  indice: Calcule les différences.
+  etapes:
+  - type: calcul
+    titre: a)
+    texte: 'Différences 5, 5, 5 : arithmétique, $r = 5$.'
+  - type: calcul
+    titre: b)
+    texte: 'Différences 3, 6, 12 : non.'
+  - type: calcul
+    titre: c)
+    texte: 'Différences −6, −6, −6 : arithmétique, $r = -6$.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) et c) sont arithmétiques.</mark>
+- titre: Calculer un terme et une somme
+  difficulte: 2
+  type: methode
+  enonce: Un chantier de pose de câbles avance de 120 m le premier jour, puis de 15 m de plus chaque jour que la veille. Calcule la longueur posée le 10e jour, puis la longueur totale en 10 jours.
+  indice: u1 = 120, r = 15.
+  etapes:
+  - type: calcul
+    titre: 10e jour
+    texte: $u_{10} = 120 + 9 \times 15 = 255$ m
+  - type: calcul
+    titre: Somme
+    texte: $S = 10 \times \dfrac{120 + 255}{2} = 10 \times 187{,}5 = 1\,875$ m
+  - type: conc
+    titre: Réponse
+    texte: <mark>255 m le 10e jour ; 1 875 m en tout.</mark>
+- titre: La raison ajoutée une fois de trop
+  difficulte: 2
+  type: piege
+  enonce: Une suite commence à $u_1 = 200$ avec la raison $r = -12$. Un élève calcule $u_{20} = 200 + 20 \times (-12) = -40$. Corrige.
+  indice: Combien de pas de u1 à u20 ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Appliquer $u_0 + nr$ à une suite qui commence à $u_1$.
+  - type: calcul
+    titre: Correction
+    texte: $u_{20} = 200 + 19 \times (-12) = 200 - 228 = -28$
+  - type: conc
+    titre: Réponse
+    texte: <mark>u20 = −28.</mark>
+- titre: Comparer deux contrats
+  difficulte: 3
+  type: bac
+  enonce: 'Contrat A : salaire mensuel de 1 800 € la première année, augmenté de 60 € par mois chaque année. Contrat B : 1 950 € la première année, augmenté de 30 € chaque année. On note $a_n$ et $b_n$ le salaire mensuel de l''année $n$ ($n \geq 1$). À partir de quelle année le contrat A devient-il plus intéressant ?'
+  indice: Exprime les deux suites.
+  etapes:
+  - type: methode
+    titre: Suites
+    texte: $a_n = 1\,800 + 60(n - 1)$ et $b_n = 1\,950 + 30(n - 1)$.
+  - type: calcul
+    titre: Inéquation
+    texte: $1\,800 + 60(n-1) > 1\,950 + 30(n-1)$, soit $30(n-1) > 150$, donc $n - 1 > 5$ et $n > 6$.
+  - type: methode
+    titre: Vérification
+    texte: 'Année 6 : $a_6 = b_6 = 2\,100$ € ; année 7 : $a_7 = 2\,160$ €, $b_7 = 2\,130$ €.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>À partir de la 7e année, le contrat A est meilleur (salaire mensuel).</mark>
