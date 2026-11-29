@@ -1,7 +1,7 @@
 // Accès au contenu : quels chapitres existent, dans quel ordre, avec quels compléments.
 import { getCollection, getEntry } from 'astro:content';
 import { PROGRAMME } from '../data/programme';
-import { NIVEAUX, niveauxDe } from '../data/site';
+import { NIVEAUX, niveauxDe, matiere as laMatiere } from '../data/site';
 import { videoDuChapitre } from './youtube';
 import { cartesDuChapitre } from './cartes';
 
@@ -9,8 +9,9 @@ export const cleChapitre = (matiere: string, niveau: string, chapitre: string) =
 
 let publies: Promise<any[]> | undefined;
 async function charger() {
+  // Les chapitres d'une matière fermée (« Bientôt ») ne sont pas publiés.
   return Promise.all(
-    (await getCollection('chapitres')).map(async (c) => {
+    (await getCollection('chapitres')).filter((c) => laMatiere(c.id.split('/')[0])?.active !== false).map(async (c) => {
       const [matiere, niveau, slug] = c.id.split('/');
       // La vidéo YouTube : écrite dans cours.md, ou trouvée toute seule dans le flux de la chaîne.
       const v = await videoDuChapitre(matiere, niveau, slug, c.data.court, c.data.video.youtube || undefined);

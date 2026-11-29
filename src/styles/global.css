@@ -1604,3 +1604,15 @@ a.dos-puce:hover small { color: #1A1A40; }
 .prose figure.document .credit a { color: inherit; }
 @media (max-width: 600px) { .prose figure.document { margin-right: 6px; box-shadow: 6px 6px 0 var(--jaune); } .prose figure.document figcaption { padding: 10px 12px 12px; } }
 @media print { .prose figure.document { box-shadow: none; break-inside: avoid; } .prose figure.document img { max-height: 9cm; } .prose figure.document > a { background: none; } }
+
+/* Matières fermées : « Je le veux » */
+button.dos-puce.reclamer { background: transparent; font: inherit; font-weight: 600; font-size: .95rem; cursor: pointer; border-style: dashed; padding-right: 5px; text-align: left; }
+.dos-puce.reclamer .rec-b { display: inline-flex; align-items: center; gap: 6px; margin-left: 4px; padding: 4px 10px; border-radius: 999px; background: var(--encre); color: var(--feuille); font-size: .78rem; font-weight: 700; white-space: nowrap; }
+.dos-puce.reclamer .rec-b b:empty { display: none; }
+.dos-puce.reclamer .rec-b b { padding-left: 6px; border-left: 1px solid currentColor; }
+button.dos-puce.reclamer:hover { border-color: var(--encre); color: var(--encre); }
+button.dos-puce.reclamer:hover .rec-b { background: var(--jaune); color: #1A1A40; }
+button.dos-puce.reclamer[aria-pressed="true"] { border-style: solid; border-color: var(--encre); color: var(--encre); }
+button.dos-puce.reclamer[aria-pressed="true"] .rec-b { background: var(--jaune); color: #1A1A40; }
+.rec-note { margin: 4px 0 0; max-width: 62ch; color: var(--encre-2); font-size: .92rem; }
+.rec-note a { color: var(--encre); font-weight: 700; }

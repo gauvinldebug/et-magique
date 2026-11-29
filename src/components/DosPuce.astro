@@ -1,15 +1,58 @@
 ---
 // Une matière en petite pastille (accueil, dossiers). Lien si href, sinon « Bientôt » grisé.
+// Une matière fermée (ferme dans site.ts) devient un bouton « Je le veux » avec le nombre d'élèves qui la réclament.
 import { AFFICHES } from '../data/affiches';
+import { matiere } from '../data/site';
 interface Props { slug: string; nom: string; href?: string; detail?: string }
 const { slug, nom, href, detail } = Astro.props;
 const x = AFFICHES[slug];
-const Tag = href ? 'a' : 'span';
+const reclamable = !href && !!matiere(slug)?.ferme;
+const Tag = href ? 'a' : reclamable ? 'button' : 'span';
 ---
 <li data-matiere={slug}>
-  <Tag class:list={['dos-puce', { bientot: !href }]} href={href}>
+  <Tag class:list={['dos-puce', { bientot: !href, reclamer: reclamable }]} href={href} type={reclamable ? 'button' : undefined} data-reclamer={reclamable ? slug : undefined} aria-pressed={reclamable ? 'false' : undefined}>
     <span class="gbar-mini" style={`--fond:${x?.fond ?? 'var(--ink)'}`} aria-hidden="true"><Fragment set:html={x?.forme ?? ''} /></span>
     <span>{nom}</span>
     {detail && <small>{detail}</small>}
+    {reclamable && <span class="rec-b"><span data-rec-txt>Je le veux</span><b data-rec-n></b></span>}
   </Tag>
 </li>
+
+<script>
+  // « Je le veux » : un clic par matière et par appareil, compteur partagé (/api/reclamer).
+  const CLE = 'reclamees';
+  const lire = (): string[] => { try { return JSON.parse(localStorage.getItem(CLE) || '[]'); } catch { return []; } };
+  const ecrire = (v: string[]) => { try { localStorage.setItem(CLE, JSON.stringify(v)); } catch { /* navigation privée */ } };
+  const boutons = [...document.querySelectorAll<HTMLButtonElement>('[data-reclamer]')];
+  if (boutons.length) {
+    let compteurs: Record<string, number> = {};
+    const peindre = () => {
+      const faites = lire();
+      boutons.forEach((b) => {
+        const m = b.dataset.reclamer!;
+        const oui = faites.includes(m);
+        const n = compteurs[m] ?? 0;
+        b.setAttribute('aria-pressed', String(oui));
+        b.querySelector<HTMLElement>('[data-rec-txt]')!.textContent = oui ? 'Demandé' : 'Je le veux';
+        b.querySelector<HTMLElement>('[data-rec-n]')!.textContent = n > 0 ? String(n) : '';
+        b.title = `${n} élève${n > 1 ? 's' : ''} la réclame${n > 1 ? 'nt' : ''}. La plus demandée ouvre en premier.`;
+      });
+    };
+    peindre();
+    fetch('/api/reclamer').then((r) => r.json()).then((r) => { compteurs = r.compteurs ?? {}; peindre(); }).catch(() => {});
+    boutons.forEach((b) => b.addEventListener('click', async () => {
+      const m = b.dataset.reclamer!;
+      const faites = lire();
+      if (faites.includes(m)) return;
+      ecrire([...faites, m]);
+      compteurs[m] = (compteurs[m] ?? 0) + 1;
+      peindre();
+      b.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.06)' }, { transform: 'scale(1)' }], { duration: 300 });
+      (window as any).umami?.track('reclamer', { matiere: m });
+      try {
+        const r = await (await fetch('/api/reclamer', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ m }) })).json();
+        if (typeof r.n === 'number') { compteurs[m] = r.n; peindre(); }
+      } catch { /* hors ligne : le clic reste noté sur l'appareil */ }
+    }));
+  }
+</script>

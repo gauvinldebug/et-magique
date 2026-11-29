@@ -3,6 +3,8 @@
 // La page est publique mais vide : tout passe par l'API, protégée par ADMIN_PASSWORD.
 import Base from '../layouts/Base.astro';
 import Logo from '../components/Logo.astro';
+import { MATIERES } from '../data/site';
+const nomsFermees = JSON.stringify(Object.fromEntries(MATIERES.filter((m) => m.ferme).map((m) => [m.slug, m.nom])));
 // Lien de partage du tableau Umami, affiché seulement ici. Une variable de build peut le remplacer.
 const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umami.is/share/ow8UCB6RHK69Ahgx';
 ---
@@ -11,7 +13,7 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
     // Dès l'ouverture de /admin, cet appareil n'est plus compté dans Umami (méthode officielle : umami.disabled).
     try { if (localStorage.getItem('umami.compter') !== '1') localStorage.setItem('umami.disabled', '1'); } catch (e) { /* rien */ }
   </script>
-  <div class="adm">
+  <div class="adm" data-noms-fermees={nomsFermees}>
     <div class="adm-top wrap">
       <Logo />
       <span class="adm-badge">Admin</span>
@@ -41,6 +43,9 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
           <button type="button" data-f="toutes">Toutes</button>
         </div>
         <div class="inbox" data-inbox></div>
+        <h2 style="font-size:1.2rem;margin-top:24px">Matières réclamées</h2>
+        <p class="fnote">Les matières fermées et le nombre d'élèves qui ont appuyé sur « Je le veux ». Pour en ouvrir une : la retirer de FERMEES dans src/data/site.ts.</p>
+        <div class="inbox" data-reclamees></div>
         <p class="fnote">Une demande de chapitre n'apparaît sur le tableau public que si tu lui donnes un <b>titre public</b> et le statut Prévu, En cours ou Fait. Les erreurs et les questions restent privées.</p>
       </section>
 
@@ -196,7 +201,16 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
     });
   }
 
+  const NOMS_MATIERES: Record<string, string> = JSON.parse(document.querySelector<HTMLElement>('[data-noms-fermees]')?.dataset.nomsFermees || '{}');
+  async function chargerReclamees() {
+    const box = document.querySelector<HTMLElement>('[data-reclamees]')!;
+    const c: Record<string, number> = (await (await fetch('/api/reclamer')).json()).compteurs ?? {};
+    const liste = Object.keys(NOMS_MATIERES).map((k) => [k, c[k] ?? 0] as [string, number]).sort((a, b) => b[1] - a[1]);
+    box.innerHTML = liste.map(([k, n]) => `<div class="irow"><span class="ty2">${n}</span><div><p>${esc(NOMS_MATIERES[k])}</p></div></div>`).join('');
+  }
+
   async function charger() {
+    chargerReclamees().catch(() => {});
     const r = await api('/api/admin/demandes');
     demandes = (await r.json()).demandes ?? [];
     rendre();
