@@ -1,0 +1,43 @@
+exercices:
+- titre: Écrire une oxydoréduction
+  difficulte: 1
+  type: application
+  enonce: On plonge une lame de fer dans une solution de sulfate de cuivre. Du cuivre se dépose. Écris les deux demi-équations (couples Cu2+/Cu et Fe2+/Fe) et l'équation de la réaction.
+  indice: Le fer cède des électrons.
+  etapes:
+  - type: methode
+    titre: Demi-équations
+    texte: $\text{Fe} = \text{Fe}^{2+} + 2\,e^-$ ; $\text{Cu}^{2+} + 2\,e^- = \text{Cu}$.
+  - type: conc
+    titre: Équation
+    texte: '<mark>$\text{Fe} + \text{Cu}^{2+} \rightarrow \text{Fe}^{2+} + \text{Cu}$</mark> : le fer est oxydé, les ions cuivre sont réduits.'
+- titre: Recharger une batterie
+  difficulte: 2
+  type: methode
+  enonce: Une batterie de clôture électrique de 12 V et 60 Ah est déchargée. On la recharge avec un courant de 6 A. Combien de temps faut-il, au minimum ? Quelle énergie stocke-t-elle ?
+  indice: Q = I × Δt.
+  etapes:
+  - type: calcul
+    titre: Durée
+    texte: $\Delta t = 60 / 6 = 10$ h.
+  - type: calcul
+    titre: Énergie
+    texte: $E = 12 \times 60 = 720$ Wh.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Au moins 10 h de charge, pour 720 Wh stockés</mark> (un peu plus en pratique, à cause des pertes).
+- titre: Faraday
+  difficulte: 3
+  type: bac
+  enonce: Une pile zinc-cuivre débite 0,10 A pendant 10 h. Quelle masse de zinc a été consommée ? (F = 96 500 C/mol, M(Zn) = 65,4 g/mol, Zn → Zn2+ + 2 e−)
+  indice: Calcule Q en coulombs, puis les moles d'électrons.
+  etapes:
+  - type: calcul
+    titre: Charge
+    texte: $Q = 0{,}10 \times 36\,000 = 3\,600$ C.
+  - type: calcul
+    titre: Électrons puis zinc
+    texte: $n(e^-) = 3\,600 / 96\,500 \approx 0{,}0373$ mol ; $n(\text{Zn}) = 0{,}0373 / 2 \approx 0{,}0187$ mol.
+  - type: conc
+    titre: Réponse
+    texte: $m = 0{,}0187 \times 65{,}4 \approx$ <mark>1,2 g de zinc</mark>.

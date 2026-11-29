@@ -1,0 +1,46 @@
+questions:
+- question: La lumière visible s'étend environ de…
+  choix:
+  - 400 à 800 nm
+  - 4 à 8 nm
+  - 400 à 800 µm
+  - 4 000 à 8 000 nm
+  bonne: 0
+  explication: Du violet au rouge.
+  revoir: cours
+- question: L'énergie d'un photon vaut…
+  choix:
+  - h × f
+  - h / f
+  - c × f
+  - λ × f
+  bonne: 0
+  explication: E = h × f.
+  revoir: cours
+- question: Une lampe à LED est intéressante car…
+  choix:
+  - son efficacité lumineuse est élevée
+  - elle chauffe beaucoup
+  - elle émet surtout de l'infrarouge
+  - elle consomme plus
+  bonne: 0
+  explication: Plus de lumens par watt.
+  revoir: cours
+- question: La chlorophylle absorbe surtout…
+  choix:
+  - le bleu et le rouge
+  - le vert
+  - l'infrarouge
+  - l'ultraviolet
+  bonne: 0
+  explication: Le vert est renvoyé, d'où la couleur des feuilles.
+  revoir: cours
+- question: Un panneau photovoltaïque convertit la lumière en…
+  choix:
+  - énergie électrique
+  - eau chaude seulement
+  - énergie chimique
+  - énergie nucléaire
+  bonne: 0
+  explication: Le solaire thermique, lui, chauffe un fluide.
+  revoir: cours

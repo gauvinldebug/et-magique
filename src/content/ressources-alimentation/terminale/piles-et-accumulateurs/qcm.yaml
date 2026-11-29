@@ -1,0 +1,46 @@
+questions:
+- question: Un oxydant est une espèce qui…
+  choix:
+  - capte des électrons
+  - cède des électrons
+  - capte des protons
+  - cède des protons
+  bonne: 0
+  explication: Le réducteur, lui, en cède.
+  revoir: cours
+- question: Dans une pile, les électrons circulent dans le circuit extérieur…
+  choix:
+  - de la borne − vers la borne +
+  - de la borne + vers la borne −
+  - dans les deux sens
+  - dans la solution
+  bonne: 0
+  explication: Ils partent du réducteur oxydé.
+  revoir: cours
+- question: Un accumulateur se distingue d'une pile car il est…
+  choix:
+  - rechargeable
+  - plus petit
+  - sans réaction chimique
+  - sans électrodes
+  bonne: 0
+  explication: La charge force la réaction inverse.
+  revoir: cours
+- question: 1 Ah vaut…
+  choix:
+  - 3 600 C
+  - 60 C
+  - 1 000 C
+  - 96 500 C
+  bonne: 0
+  explication: 1 A pendant 3 600 s.
+  revoir: cours
+- question: Une pile à combustible à hydrogène rejette…
+  choix:
+  - de l'eau
+  - du CO2
+  - du CO
+  - du méthane
+  bonne: 0
+  explication: 2 H2 + O2 → 2 H2O.
+  revoir: cours

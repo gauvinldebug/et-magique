@@ -1,0 +1,46 @@
+questions:
+- question: Une solution de pH 3 est…
+  choix:
+  - acide
+  - basique
+  - neutre
+  - impossible à classer sans pKa
+  bonne: 0
+  explication: 'pH < 7 : acide.'
+  revoir: cours
+- question: Selon Brönsted, un acide est une espèce qui…
+  choix:
+  - cède un ion H+
+  - capte un ion H+
+  - cède un électron
+  - capte un ion HO-
+  bonne: 0
+  explication: 'Acide : donneur de H+.'
+  revoir: cours
+- question: Pour l'acide éthanoïque (pKa 4,8), à pH 7, la forme qui prédomine est…
+  choix:
+  - l'ion éthanoate
+  - l'acide éthanoïque
+  - les deux à égalité
+  - aucune
+  bonne: 0
+  explication: 'pH > pKa : forme basique.'
+  revoir: cours
+- question: On dilue 10 fois une solution. Sa concentration…
+  choix:
+  - est divisée par 10
+  - est multipliée par 10
+  - ne change pas
+  - est divisée par 100
+  bonne: 0
+  explication: La quantité de soluté est la même dans un volume 10 fois plus grand.
+  revoir: cours
+- question: À l'équivalence d'un dosage…
+  choix:
+  - les réactifs ont été versés dans les proportions de l'équation
+  - le pH vaut toujours 7
+  - la burette est vide
+  - l'indicateur est incolore
+  bonne: 0
+  explication: C'est la définition ; le pH n'est 7 que pour un acide fort dosé par une base forte.
+  revoir: cours

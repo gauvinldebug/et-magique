@@ -1,0 +1,43 @@
+exercices:
+- titre: Les quatre signes
+  difficulte: 1
+  type: application
+  enonce: Après une piqûre d'écharde, le doigt devient rouge, chaud, gonflé et douloureux. Comment s'appelle cette réaction, et quel type d'immunité représente-t-elle ?
+  indice: Elle survient vite, quel que soit le microbe.
+  etapes:
+  - type: methode
+    titre: Nom
+    texte: C'est la réaction inflammatoire.
+  - type: methode
+    titre: Type
+    texte: Elle est rapide et non spécifique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Réaction inflammatoire, immunité innée.</mark>
+- titre: Qui fait quoi
+  difficulte: 2
+  type: methode
+  enonce: 'Associe chaque acteur à son rôle : lymphocyte B, anticorps, phagocyte, lymphocyte T8. Rôles : détruire une cellule infectée ; englober et digérer ; se fixer sur l''antigène ; produire des anticorps après amplification.'
+  indice: Un rôle par acteur.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Lymphocyte B : produire des anticorps. Anticorps : se fixer sur l''antigène. Phagocyte : englober et digérer. Lymphocyte T8 : détruire une cellule infectée.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>B → anticorps → complexe immun → phagocyte ; T8 contre les cellules infectées.</mark>
+- titre: Vaccin ou antibiotique
+  difficulte: 2
+  type: piege
+  enonce: Un éleveur veut protéger ses brebis contre une maladie virale qui touche les élevages voisins. Il propose de leur donner des antibiotiques. Que lui conseiller ?
+  indice: Un antibiotique agit sur quoi ?
+  etapes:
+  - type: piege
+    titre: Antibiotique
+    texte: Il n'agit que sur les bactéries, pas sur les virus, et son usage inutile favorise les résistances.
+  - type: methode
+    titre: Vaccin
+    texte: Il crée une mémoire immunitaire contre ce virus avant l'arrivée de la maladie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Vacciner, et renforcer la biosécurité (contrôle des entrées, isolement).</mark>

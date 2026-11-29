@@ -1,0 +1,40 @@
+exercices:
+- titre: Classer des dangers
+  difficulte: 1
+  type: application
+  enonce: 'Classe ces dangers : une agrafe dans un sachet de salade ; des résidus d''insecticide sur des pommes ; des salmonelles dans des œufs ; du plomb dans l''eau d''un vieux réseau.'
+  indice: Physique, chimique ou biologique ?
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: 'Agrafe : physique. Insecticide et plomb : chimiques. Salmonelles : biologique.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un danger physique, deux chimiques, un biologique.</mark>
+- titre: Utiliser une DJA
+  difficulte: 2
+  type: methode
+  enonce: La DJA d'un pesticide est de 0,01 mg par kg de masse corporelle et par jour. Des pommes en contiennent 0,05 mg/kg. Quelle masse de pommes une personne de 60 kg devrait-elle manger chaque jour pour atteindre la DJA ?
+  indice: Calcule d'abord la dose maximale pour 60 kg.
+  etapes:
+  - type: calcul
+    titre: Dose maximale
+    texte: $0{,}01 \times 60 = 0{,}6$ mg par jour.
+  - type: calcul
+    titre: Masse de pommes
+    texte: $0{,}6 / 0{,}05 = 12$ kg.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>12 kg de pommes par jour, toute sa vie : le risque est très faible.</mark>'
+- titre: Choisir un procédé
+  difficulte: 2
+  type: bac
+  enonce: 'Pour chacun de ces produits, indique le paramètre de croissance microbienne sur lequel on agit : jambon sec ; confiture ; yaourt ; steak sous vide ; conserve de haricots à 120 °C.'
+  indice: Eau, sucre, pH, dioxygène, température.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Jambon sec : salage et séchage (eau disponible). Confiture : sucrage (eau disponible). Yaourt : acidification (pH). Sous vide : privation de dioxygène. Conserve : stérilisation (température).'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Eau, eau, pH, dioxygène, température.</mark>

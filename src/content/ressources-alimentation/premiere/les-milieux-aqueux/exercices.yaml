@@ -1,0 +1,46 @@
+exercices:
+- titre: Préparer une solution sucrée
+  difficulte: 1
+  type: application
+  enonce: On dissout 34,2 g de saccharose ($M = 342$ g/mol) dans de l'eau pour obtenir 500 mL de solution. Calcule la quantité de matière, la concentration molaire et la concentration massique.
+  indice: Commence par n = m / M, puis divise par le volume en litres.
+  etapes:
+  - type: calcul
+    titre: Quantité
+    texte: $n = 34{,}2 / 342 = 0{,}100$ mol.
+  - type: calcul
+    titre: Concentrations
+    texte: $C = 0{,}100 / 0{,}500 = 0{,}200$ mol/L et $C_m = 34{,}2 / 0{,}500 = 68{,}4$ g/L.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>0,100 mol ; 0,200 mol/L ; 68,4 g/L</mark>. Vérification : $0{,}200 \times 342 = 68{,}4$.'
+- titre: Lire un pH
+  difficulte: 1
+  type: methode
+  enonce: Un lait frais a un pH de 6,7. Un lait qui a tourné a un pH de 4,7. Combien de fois plus d'ions $\text{H}_3\text{O}^+$ contient le lait tourné ? Quelle espèce l'a acidifié ?
+  indice: Un écart de 2 unités de pH correspond à quel facteur ?
+  etapes:
+  - type: methode
+    titre: Écart
+    texte: $6{,}7 - 4{,}7 = 2$ unités de pH, soit un facteur $10^2 = 100$.
+  - type: methode
+    titre: Origine
+    texte: Les bactéries lactiques ont transformé le lactose en acide lactique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>100 fois plus d'ions H3O+, à cause de l'acide lactique produit par les bactéries.</mark>
+- titre: Doser un diacide
+  difficulte: 3
+  type: piege
+  enonce: On dose 20,0 mL d'une solution d'acide oxalique, un diacide ($\text{H}_2\text{A}$), par de la soude à 0,200 mol/L. L'équivalence est à 15,0 mL. L'équation est $\text{H}_2\text{A} + 2\,\text{HO}^- \rightarrow \text{A}^{2-} + 2\,\text{H}_2\text{O}$. Calcule la concentration de l'acide.
+  indice: 'Il faut deux ions HO- pour un acide : n(acide) = n(HO-) / 2.'
+  etapes:
+  - type: calcul
+    titre: Soude versée
+    texte: $n(\text{HO}^-) = 0{,}200 \times 0{,}0150 = 3{,}00 \times 10^{-3}$ mol.
+  - type: piege
+    titre: Le coefficient 2
+    texte: $n(\text{H}_2\text{A}) = 3{,}00 \times 10^{-3} / 2 = 1{,}50 \times 10^{-3}$ mol.
+  - type: conc
+    titre: Réponse
+    texte: $C = 1{,}50 \times 10^{-3} / 0{,}0200 = $ <mark>0,0750 mol/L</mark>. La formule $C_aV_a = C_bV_b$ aurait donné le double, faux.

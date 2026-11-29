@@ -1,0 +1,43 @@
+exercices:
+- titre: Valeur énergétique d'un repas
+  difficulte: 1
+  type: application
+  enonce: Un sandwich contient 45 g de glucides, 15 g de lipides et 20 g de protides. Calcule sa valeur énergétique en kJ.
+  indice: 17 kJ/g pour les glucides et les protides, 38 kJ/g pour les lipides.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $45 \times 17 + 15 \times 38 + 20 \times 17 = 765 + 570 + 340$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1 675 kJ, soit environ 400 kcal.</mark>
+- titre: Interpréter une glycémie
+  difficulte: 2
+  type: methode
+  enonce: Chez une personne, la glycémie passe de 0,9 g/L à 1,5 g/L une heure après un repas, puis revient à 0,9 g/L au bout de trois heures. Chez une autre, elle monte à 2,4 g/L et reste au-dessus de 1,4 g/L à jeun. Interprète.
+  indice: Quelle hormone agit après le repas ?
+  etapes:
+  - type: methode
+    titre: Première personne
+    texte: 'La glycémie monte avec le glucose absorbé, puis l''insuline la ramène à la normale : la régulation fonctionne.'
+  - type: methode
+    titre: Deuxième personne
+    texte: 'La glycémie à jeun dépasse 1,26 g/L : l''insuline est absente ou inefficace.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La première régule normalement ; la seconde présente les signes d'un diabète.</mark>
+- titre: Allergie ou intolérance
+  difficulte: 2
+  type: piege
+  enonce: Léo a des ballonnements après avoir bu du lait, mais supporte les yaourts. Inès a des plaques rouges et du mal à respirer quelques minutes après avoir mangé une cacahuète. Qui a une allergie ?
+  indice: Le système immunitaire est-il en jeu ?
+  etapes:
+  - type: piege
+    titre: Léo
+    texte: 'Inconfort digestif, yaourt toléré (lactose déjà en partie transformé) : intolérance au lactose, sans réaction immunitaire.'
+  - type: methode
+    titre: Inès
+    texte: 'Réaction rapide et générale : réaction du système immunitaire.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Inès a une allergie ; Léo une intolérance au lactose.</mark>

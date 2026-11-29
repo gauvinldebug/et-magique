@@ -1,0 +1,46 @@
+questions:
+- question: Le kilowattheure (kWh) mesure…
+  choix:
+  - une énergie
+  - une puissance
+  - une intensité
+  - une tension
+  bonne: 0
+  explication: Puissance × durée.
+  revoir: cours
+- question: L'ampèremètre se branche…
+  choix:
+  - en série
+  - en dérivation
+  - sur la prise de terre
+  - n'importe comment
+  bonne: 0
+  explication: Le courant doit le traverser.
+  revoir: cours
+- question: La fréquence du réseau en France est…
+  choix:
+  - 50 Hz
+  - 230 Hz
+  - 60 Hz
+  - 400 Hz
+  bonne: 0
+  explication: Période de 20 ms.
+  revoir: cours
+- question: Le dispositif qui protège les personnes d'une fuite de courant est…
+  choix:
+  - le disjoncteur différentiel
+  - le fusible
+  - le transformateur
+  - le compteur
+  bonne: 0
+  explication: Il réagit à 30 mA de fuite.
+  revoir: cours
+- question: On transporte l'électricité en très haute tension pour…
+  choix:
+  - réduire les pertes par effet Joule
+  - aller plus vite
+  - augmenter l'intensité
+  - éviter les transformateurs
+  bonne: 0
+  explication: Moins de courant, moins de pertes.
+  revoir: cours

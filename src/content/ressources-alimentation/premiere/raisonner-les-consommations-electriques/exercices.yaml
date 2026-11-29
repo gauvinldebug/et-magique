@@ -1,0 +1,46 @@
+exercices:
+- titre: Lire une plaque
+  difficulte: 1
+  type: application
+  enonce: Une pompe porte l'indication 230 V, 1,5 kW. Elle tourne 4 h par jour pendant 120 jours d'irrigation. Calcule l'énergie consommée et l'intensité dans le câble.
+  indice: E = P × Δt, I = P / U.
+  etapes:
+  - type: calcul
+    titre: Énergie
+    texte: $1{,}5 \times 4 \times 120 = 720$ kWh.
+  - type: calcul
+    titre: Intensité
+    texte: $1\,500 / 230 \approx 6{,}5$ A.
+  - type: conc
+    titre: Réponse
+    texte: <mark>720 kWh sur la saison et environ 6,5 A.</mark>
+- titre: Loi des nœuds
+  difficulte: 2
+  type: methode
+  enonce: 'Dans un atelier, trois appareils sont branchés en dérivation sur le 230 V : un éclairage de 2 A, une meuleuse de 6 A et un chauffage de 8,7 A. Quelle intensité traverse le câble d''arrivée ? Le disjoncteur est réglé à 16 A : que se passe-t-il ?'
+  indice: Les intensités des branches s'additionnent.
+  etapes:
+  - type: calcul
+    titre: Somme
+    texte: $2 + 6 + 8{,}7 = 16{,}7$ A.
+  - type: methode
+    titre: Comparaison
+    texte: '16,7 A dépasse 16 A : il y a surintensité.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>16,7 A ; le disjoncteur coupe, pour éviter l'échauffement du câble.</mark>
+- titre: Pertes en ligne
+  difficulte: 3
+  type: bac
+  enonce: Une ligne de résistance 2 $\Omega$ alimente un bâtiment qui consomme 10 kW. Compare les pertes par effet Joule si l'on transporte sous 230 V puis sous 2 300 V.
+  indice: Calcule I = P / U, puis P = R × I².
+  etapes:
+  - type: calcul
+    titre: Sous 230 V
+    texte: $I \approx 43{,}5$ A, pertes $2 \times 43{,}5^2 \approx 3\,780$ W.
+  - type: calcul
+    titre: Sous 2 300 V
+    texte: $I \approx 4{,}35$ A, pertes $2 \times 4{,}35^2 \approx 38$ W.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Tension × 10, pertes ÷ 100.</mark> D'où les transformateurs sur le réseau.

@@ -1,0 +1,46 @@
+questions:
+- question: L'énergie cinétique s'écrit…
+  choix:
+  - ½ m v²
+  - m g h
+  - m v
+  - F × d
+  bonne: 0
+  explication: Elle dépend du carré de la vitesse.
+  revoir: cours
+- question: 90 km/h correspondent à…
+  choix:
+  - 25 m/s
+  - 90 m/s
+  - 324 m/s
+  - 15 m/s
+  bonne: 0
+  explication: On divise par 3,6.
+  revoir: cours
+- question: Le travail d'une force de frottement est…
+  choix:
+  - résistant, négatif
+  - moteur, positif
+  - toujours nul
+  - égal au poids
+  bonne: 0
+  explication: Elle s'oppose au mouvement.
+  revoir: cours
+- question: Sans frottements, l'énergie mécanique…
+  choix:
+  - se conserve
+  - diminue
+  - augmente
+  - s'annule
+  bonne: 0
+  explication: Ec et Epp s'échangent.
+  revoir: cours
+- question: Si la vitesse double, la distance de freinage est environ…
+  choix:
+  - multipliée par 4
+  - multipliée par 2
+  - inchangée
+  - divisée par 2
+  bonne: 0
+  explication: Comme l'énergie cinétique.
+  revoir: cours

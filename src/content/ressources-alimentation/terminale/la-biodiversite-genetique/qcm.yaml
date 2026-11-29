@@ -1,0 +1,46 @@
+questions:
+- question: Les versions d'un même gène s'appellent…
+  choix:
+  - des allèles
+  - des chromosomes
+  - des codons
+  - des clones
+  bonne: 0
+  explication: Un gène, plusieurs allèles.
+  revoir: cours
+- question: La méiose produit…
+  choix:
+  - des gamètes haploïdes
+  - des cellules identiques diploïdes
+  - des clones
+  - des protéines
+  bonne: 0
+  explication: 2n → n.
+  revoir: cours
+- question: En F2 d'un monohybridisme avec dominance, on obtient…
+  choix:
+  - 3/4 et 1/4
+  - 1/2 et 1/2
+  - 9/16 et 7/16
+  - 100 % dominant
+  bonne: 0
+  explication: Croisement de deux F1 hétérozygotes.
+  revoir: cours
+- question: La traduction a lieu…
+  choix:
+  - dans le cytoplasme, sur les ribosomes
+  - dans le noyau
+  - dans les mitochondries
+  - dans la membrane
+  bonne: 0
+  explication: La transcription, elle, a lieu dans le noyau.
+  revoir: cours
+- question: La consanguinité augmente…
+  choix:
+  - l'expression d'allèles récessifs défavorables
+  - la vigueur hybride
+  - la diversité génétique
+  - le nombre de chromosomes
+  bonne: 0
+  explication: Plus d'homozygotes.
+  revoir: cours

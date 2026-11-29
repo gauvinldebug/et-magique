@@ -1,0 +1,46 @@
+questions:
+- question: La digestion de l'amidon commence…
+  choix:
+  - dans la bouche
+  - dans l'estomac
+  - dans l'intestin grêle
+  - dans le côlon
+  bonne: 0
+  explication: Grâce à l'amylase salivaire.
+  revoir: cours
+- question: Les nutriments sont surtout absorbés dans…
+  choix:
+  - l'intestin grêle
+  - l'estomac
+  - l'œsophage
+  - la vésicule biliaire
+  bonne: 0
+  explication: Grâce aux villosités.
+  revoir: cours
+- question: Les protéines sont découpées en…
+  choix:
+  - acides aminés
+  - glucose
+  - acides gras
+  - glycérol
+  bonne: 0
+  explication: Leurs briques.
+  revoir: cours
+- question: La bile…
+  choix:
+  - émulsionne les graisses
+  - coupe les protéines
+  - contient de l'amylase
+  - est fabriquée par le pancréas
+  bonne: 0
+  explication: Elle est fabriquée par le foie.
+  revoir: cours
+- question: Une enzyme chauffée à 100 °C…
+  choix:
+  - ne fonctionne plus
+  - fonctionne mieux
+  - devient un nutriment
+  - se transforme en glucose
+  bonne: 0
+  explication: C'est une protéine détruite par la chaleur.
+  revoir: cours

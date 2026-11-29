@@ -1,0 +1,43 @@
+exercices:
+- titre: Nommer une relation
+  difficulte: 1
+  type: application
+  enonce: 'Nomme la relation : le trèfle et les bactéries de ses nodosités ; le blé et le coquelicot ; la mésange et la chenille ; la tique et la vache.'
+  indice: Qui gagne, qui perd ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Trèfle et bactéries : tous deux gagnent, association durable. Blé et coquelicot : ressources partagées. Mésange : mange la chenille. Tique : vit aux dépens de la vache.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Symbiose, compétition, prédation, parasitisme.</mark>
+- titre: Efficience énergétique
+  difficulte: 2
+  type: methode
+  enonce: Un hectare de blé produit 7 t de grain contenant chacune 15 GJ d'énergie. La culture a consommé 15 GJ d'énergie fossile (carburant, engrais, produits). Calcule l'efficience énergétique.
+  indice: Énergie produite / énergie consommée.
+  etapes:
+  - type: calcul
+    titre: Énergie produite
+    texte: $7 \times 15 = 105$ GJ.
+  - type: calcul
+    titre: Efficience
+    texte: $105 / 15 = 7$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque gigajoule fossile investi en rapporte 7.</mark> Réduire les engrais de synthèse améliore nettement ce ratio.
+- titre: Choisir l'échelle
+  difficulte: 2
+  type: bac
+  enonce: Une rivière présente trop de nitrates. Un agriculteur propose de semer un couvert végétal sur sa parcelle. Est-ce suffisant ? Quelle échelle est la bonne, et avec quels acteurs ?
+  indice: D'où vient l'eau de la rivière ?
+  etapes:
+  - type: methode
+    titre: Limite
+    texte: Une seule parcelle ne représente qu'une petite part des apports à la rivière.
+  - type: methode
+    titre: Échelle
+    texte: 'Le bassin versant : toutes les terres dont l''eau rejoint la rivière.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il faut agir à l'échelle du bassin versant</mark>, avec les agriculteurs, les collectivités, le syndicat de rivière et les services de l'État.

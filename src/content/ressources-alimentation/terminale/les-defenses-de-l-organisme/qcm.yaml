@@ -1,0 +1,46 @@
+questions:
+- question: La peau est une barrière…
+  choix:
+  - physique
+  - chimique
+  - biologique
+  - adaptative
+  bonne: 0
+  explication: Elle empêche mécaniquement le passage.
+  revoir: cours
+- question: La phagocytose consiste à…
+  choix:
+  - englober et digérer un microbe
+  - produire des anticorps
+  - détruire une cellule infectée par contact
+  - fabriquer un vaccin
+  bonne: 0
+  explication: Réalisée par les phagocytes.
+  revoir: cours
+- question: Les anticorps sont produits à partir…
+  choix:
+  - des lymphocytes B
+  - des lymphocytes T8
+  - des globules rouges
+  - des phagocytes
+  bonne: 0
+  explication: Après amplification.
+  revoir: cours
+- question: Une réponse secondaire est…
+  choix:
+  - plus rapide et plus forte
+  - plus lente
+  - identique à la primaire
+  - impossible
+  bonne: 0
+  explication: Grâce aux cellules mémoire.
+  revoir: cours
+- question: Un vaccin contient…
+  choix:
+  - un antigène inoffensif
+  - des anticorps
+  - un antibiotique
+  - des lymphocytes
+  bonne: 0
+  explication: Il déclenche une première réponse sans maladie.
+  revoir: cours

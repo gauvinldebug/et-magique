@@ -1,0 +1,43 @@
+exercices:
+- titre: Situer une radiation
+  difficulte: 1
+  type: application
+  enonce: 'Classe ces radiations : 300 nm, 550 nm, 950 nm. Laquelle transporte les photons les plus énergétiques ?'
+  indice: Visible entre 400 et 800 nm.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: '300 nm : ultraviolet ; 550 nm : visible (vert) ; 950 nm : infrarouge.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les photons à 300 nm (ultraviolet) sont les plus énergétiques.</mark>
+- titre: Passer aux LED
+  difficulte: 2
+  type: methode
+  enonce: Un bâtiment d'élevage utilise 20 lampes à incandescence de 100 W allumées 10 h par jour. Des LED de 15 W donnent le même éclairage. Calcule l'énergie économisée en un an et l'économie réalisée à 0,25 € le kWh.
+  indice: Calcule la puissance économisée, puis multiplie par les heures.
+  etapes:
+  - type: calcul
+    titre: Puissance économisée
+    texte: $20 \times (100 - 15) = 1\,700$ W $= 1{,}7$ kW.
+  - type: calcul
+    titre: Énergie
+    texte: $1{,}7 \times 10 \times 365 = 6\,205$ kWh.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 6 200 kWh, soit environ 1 550 € par an.</mark>
+- titre: Rendement d'un panneau
+  difficulte: 2
+  type: bac
+  enonce: Un panneau photovoltaïque de 1,6 m² reçoit 1 000 W par m² et fournit une puissance électrique de 320 W. Calcule son rendement et dessine la chaîne énergétique.
+  indice: Puissance reçue = surface × puissance par m².
+  etapes:
+  - type: calcul
+    titre: Puissance reçue
+    texte: $1{,}6 \times 1\,000 = 1\,600$ W.
+  - type: calcul
+    titre: Rendement
+    texte: $\eta = 320 / 1\,600 = 0{,}20$.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Rendement de 20 %</mark> ; chaîne : énergie lumineuse → panneau → énergie électrique (320 W) + transfert thermique perdu (1 280 W).'
