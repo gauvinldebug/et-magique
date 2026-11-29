@@ -1,0 +1,28 @@
+questions:
+- question: Le suffixe -ectomie signifie…
+  choix:
+  - ablation
+  - incision
+  - inflammation
+  - douleur
+  bonne: 0
+  explication: '-tomie : incision.'
+  revoir: cours
+- question: Tachy- signifie…
+  choix:
+  - rapide
+  - lent
+  - dedans
+  - beaucoup
+  bonne: 0
+  explication: 'Tachycardie : cœur rapide.'
+  revoir: cours
+- question: Le suffixe -rragie désigne…
+  choix:
+  - un écoulement de sang
+  - une paralysie
+  - une tumeur
+  - un examen
+  bonne: 0
+  explication: Hémorragie, rectorragie.
+  revoir: cours

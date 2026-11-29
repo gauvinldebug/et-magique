@@ -1,0 +1,37 @@
+questions:
+- question: La section des nerfs vagues provoque…
+  choix:
+  - une accélération du cœur
+  - un arrêt du cœur
+  - un ralentissement du cœur
+  - aucun effet
+  bonne: 0
+  explication: On supprime un frein permanent.
+  revoir: cours
+- question: Le complexe QRS correspond…
+  choix:
+  - à la dépolarisation des ventricules
+  - à la contraction des oreillettes
+  - à la repolarisation des ventricules
+  - au passage dans le nœud AV
+  bonne: 0
+  explication: Il précède la systole ventriculaire.
+  revoir: cours
+- question: L'examen qui utilise un traceur radioactif est…
+  choix:
+  - la scintigraphie
+  - l'échographie
+  - le Doppler
+  - l'ECG
+  bonne: 0
+  explication: Une caméra détecte le rayonnement émis.
+  revoir: cours
+- question: Lors d'une hémorragie, la fréquence cardiaque…
+  choix:
+  - augmente
+  - diminue
+  - reste identique
+  - devient nulle
+  bonne: 0
+  explication: Le sympathique est activé.
+  revoir: cours

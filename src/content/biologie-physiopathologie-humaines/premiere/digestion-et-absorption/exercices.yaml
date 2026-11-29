@@ -1,0 +1,37 @@
+exercices:
+- titre: Localiser une digestion
+  difficulte: 1
+  type: application
+  enonce: Indique où commence et où se termine la digestion des protéines, et nomme les enzymes en jeu.
+  indice: Estomac puis intestin.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: La pepsine de l'estomac coupe les protéines en peptides ; la trypsine pancréatique poursuit dans le duodénum ; les peptidases de l'intestin libèrent les acides aminés.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Début dans l''estomac (pepsine), fin dans l''intestin grêle (trypsine, peptidases) : produit final, les acides aminés.</mark>'
+- titre: Interpréter une expérience
+  difficulte: 2
+  type: methode
+  enonce: On met de l'huile et de la lipase dans deux tubes à 37 °C. Le tube 2 reçoit en plus de la bile. Au bout de 30 minutes, l'acidité (due aux acides gras libérés) est plus forte dans le tube 2. Explique.
+  indice: La bile agit sur la taille des gouttes.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La bile émulsionne l'huile en fines gouttelettes ; la surface accessible à la lipase augmente.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La bile n'hydrolyse rien elle-même, mais elle accélère l'action de la lipase en augmentant la surface de contact.</mark>
+- titre: Relier structure et fonction
+  difficulte: 2
+  type: methode
+  enonce: Explique pourquoi une atrophie des villosités entraîne une diarrhée et un amaigrissement.
+  indice: Surface d'absorption et osmose.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: 'Moins de villosités signifie moins de surface d''échange : les nutriments restent dans la lumière intestinale. Ils y retiennent l''eau par osmose et ne nourrissent plus l''organisme.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Diarrhée par eau non absorbée, amaigrissement et carences par nutriments non absorbés.</mark>

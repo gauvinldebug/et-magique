@@ -1,0 +1,25 @@
+exercices:
+- titre: Niveaux d'organisation
+  difficulte: 1
+  type: application
+  enonce: 'Classe du plus grand au plus petit : mitochondrie, appareil cardiovasculaire, cellule musculaire cardiaque, cœur, tissu musculaire, molécule d''ATP.'
+  indice: Appareil, organe, tissu, cellule, ultrastructure, molécule.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: On part de l'appareil et on descend jusqu'à la molécule.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Appareil cardiovasculaire, cœur, tissu musculaire, cellule musculaire cardiaque, mitochondrie, molécule d'ATP.</mark>
+- titre: Localiser des organes
+  difficulte: 2
+  type: application
+  enonce: 'Dans quelle cavité se trouvent : a) le foie ; b) la vessie ; c) la trachée ; d) la moelle épinière ?'
+  indice: Cinq cavités.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le foie est sous le diaphragme, la vessie dans le bassin, la trachée dans le thorax, la moelle dans le canal vertébral.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) abdominale ; b) pelvienne ; c) thoracique ; d) rachidienne.</mark>

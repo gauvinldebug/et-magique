@@ -1,0 +1,25 @@
+exercices:
+- titre: Décomposer des termes
+  difficulte: 1
+  type: application
+  enonce: 'Donne le sens de : a) bradycardie ; b) arthralgie ; c) hypoglycémie.'
+  indice: arthr(o) = articulation ; glyc = sucre.
+  etapes:
+  - type: methode
+    titre: Décomposition
+    texte: a) brady (lent) + cardi (cœur) ; b) arthr (articulation) + algie (douleur) ; c) hypo (insuffisance) + glyc (sucre) + émie (sang).
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) ralentissement du rythme cardiaque ; b) douleur articulaire ; c) taux de sucre trop bas dans le sang.</mark>
+- titre: Construire des termes
+  difficulte: 2
+  type: application
+  enonce: 'Construis le terme qui désigne : a) l''inflammation de l''estomac ; b) l''ablation de l''appendice ; c) l''observation de l''intérieur de l''estomac à l''aide d''un instrument.'
+  indice: gastr(o), appendic(o).
+  etapes:
+  - type: methode
+    titre: Construction
+    texte: a) gastr + ite ; b) appendic + ectomie ; c) gastr + o + scopie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) gastrite ; b) appendicectomie ; c) gastroscopie.</mark>

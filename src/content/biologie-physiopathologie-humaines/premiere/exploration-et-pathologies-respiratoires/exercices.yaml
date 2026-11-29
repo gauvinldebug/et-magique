@@ -1,0 +1,37 @@
+exercices:
+- titre: Calculer des capacités
+  difficulte: 1
+  type: application
+  enonce: Un spirogramme donne Vt = 0,5 L, VRI = 2,8 L, VRE = 1,1 L ; le volume résiduel est estimé à 1,2 L. Calcule CV et CPT.
+  indice: CV sans le VR.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: CV = 2,8 + 0,5 + 1,1 = 4,4 L ; CPT = 4,4 + 1,2 = 5,6 L.
+  - type: conc
+    titre: Réponse
+    texte: <mark>CV = 4,4 L ; CPT = 5,6 L.</mark>
+- titre: Interpréter un VEMS
+  difficulte: 2
+  type: methode
+  enonce: Une fumeuse de 55 ans a une CV de 3,5 L et un VEMS de 1,9 L, qui ne s'améliore pas après bronchodilatateur. Interprète.
+  indice: Tiffeneau et réversibilité.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: '1,9 ÷ 3,5 ≈ 54 % : trouble obstructif ; non réversible.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trouble obstructif irréversible, évocateur d'une BPCO liée au tabac ; l'arrêt du tabac est indispensable.</mark>
+- titre: Monoxyde de carbone
+  difficulte: 2
+  type: methode
+  enonce: Explique pourquoi un gros fumeur est essoufflé plus vite à l'effort, même sans maladie pulmonaire.
+  indice: CO et hémoglobine.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: Le CO se fixe sur l'hémoglobine avec une affinité bien plus forte que l'O₂ ; une partie de l'hémoglobine ne transporte plus d'O₂.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le sang transporte moins d'O₂ vers les muscles, qui manquent d'oxygène plus vite.</mark>

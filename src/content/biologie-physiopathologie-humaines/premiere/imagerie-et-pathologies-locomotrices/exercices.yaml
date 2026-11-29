@@ -1,0 +1,25 @@
+exercices:
+- titre: Choisir l'imagerie
+  difficulte: 1
+  type: application
+  enonce: Quelle technique choisir ? a) une suspicion de fracture du bras ; b) une suspicion de rupture d'un ligament du genou ; c) un patient porteur d'un pacemaker non compatible qui doit passer un examen du cerveau.
+  indice: Os, tissus mous, contre-indication.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: a) l'os se voit bien aux rayons X ; b) le ligament est un tissu mou ; c) l'IRM est contre-indiquée.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) radiographie ; b) IRM ; c) scanner.</mark>
+- titre: Localiser une lésion
+  difficulte: 2
+  type: application
+  enonce: Après un accident, un patient ne peut plus bouger les jambes mais bouge normalement les bras. Un autre patient ne bouge plus ni les bras ni les jambes. Où se situent probablement les lésions ?
+  indice: Les messages sont interrompus sous la lésion.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Les nerfs des bras partent de la moelle au niveau du cou. Si les bras fonctionnent, la lésion est plus basse.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Premier patient : lésion dorsale ou lombaire (paraplégie) ; second : lésion cervicale (tétraplégie).</mark>'

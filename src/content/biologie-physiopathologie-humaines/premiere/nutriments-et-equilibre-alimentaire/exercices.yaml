@@ -1,0 +1,25 @@
+exercices:
+- titre: Calculer l'IMC
+  difficulte: 1
+  type: application
+  enonce: Un homme de 1,80 m pèse 88 kg. Calcule son IMC et interprète-le.
+  indice: 88 ÷ 1,8².
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 1,8² = 3,24 ; 88 ÷ 3,24 ≈ 27,2.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>IMC ≈ 27,2 : surpoids (entre 25 et 30), à compléter par le tour de taille.</mark>'
+- titre: Énergie d'un repas
+  difficulte: 2
+  type: application
+  enonce: Un repas contient 90 g de glucides, 30 g de lipides et 35 g de protides. Calcule son apport énergétique en kcal et la part des lipides.
+  indice: 4, 9 et 4 kcal par gramme.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Glucides 90 × 4 = 360 kcal ; lipides 30 × 9 = 270 kcal ; protides 35 × 4 = 140 kcal ; total 770 kcal. Part des lipides : 270 ÷ 770 ≈ 35 %.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>770 kcal, dont environ 35 % apportés par les lipides, dans les recommandations.</mark>

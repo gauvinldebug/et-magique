@@ -1,0 +1,28 @@
+questions:
+- question: L'IRM utilise…
+  choix:
+  - un champ magnétique et des ondes radio
+  - des rayons X
+  - des ultrasons
+  - un produit radioactif
+  bonne: 0
+  explication: Pas de rayons ionisants.
+  revoir: cours
+- question: Un AVC dans l'hémisphère gauche provoque souvent…
+  choix:
+  - une hémiplégie droite et une aphasie
+  - une hémiplégie gauche uniquement
+  - une paraplégie
+  - une fracture
+  bonne: 0
+  explication: Les voies motrices se croisent.
+  revoir: cours
+- question: Un facteur de risque de l'ostéoporose est…
+  choix:
+  - la ménopause
+  - une alimentation riche en calcium
+  - l'activité physique régulière
+  - la vitamine D
+  bonne: 0
+  explication: Baisse des œstrogènes.
+  revoir: cours

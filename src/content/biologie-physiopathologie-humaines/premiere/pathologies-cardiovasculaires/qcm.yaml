@@ -1,0 +1,37 @@
+questions:
+- question: La troponine élevée dans le sang indique…
+  choix:
+  - une nécrose du myocarde
+  - une anémie
+  - une hypertension
+  - un angor stable
+  bonne: 0
+  explication: Les cellules mortes libèrent leur contenu.
+  revoir: cours
+- question: Une sténose est…
+  choix:
+  - un rétrécissement d'un vaisseau
+  - une dilatation d'un vaisseau
+  - un caillot mobile
+  - une inflammation
+  bonne: 0
+  explication: Du grec « étroit ».
+  revoir: cours
+- question: La douleur de l'angor…
+  choix:
+  - cède au repos en quelques minutes
+  - dure plus de 20 minutes
+  - n'existe jamais
+  - est toujours abdominale
+  bonne: 0
+  explication: L'ischémie est transitoire.
+  revoir: cours
+- question: Un stent sert à…
+  choix:
+  - maintenir une artère ouverte
+  - dissoudre le cholestérol
+  - ralentir le cœur
+  - remplacer une valve
+  bonne: 0
+  explication: Il est posé après l'angioplastie.
+  revoir: cours

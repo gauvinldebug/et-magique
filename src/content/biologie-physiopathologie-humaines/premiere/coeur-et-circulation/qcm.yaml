@@ -1,0 +1,37 @@
+questions:
+- question: Le nœud sinusal est situé…
+  choix:
+  - dans la paroi de l'oreillette droite
+  - dans le ventricule gauche
+  - dans l'aorte
+  - dans le cerveau
+  bonne: 0
+  explication: C'est le stimulateur naturel du cœur.
+  revoir: cours
+- question: La paroi d'un capillaire est formée…
+  choix:
+  - d'une seule couche de cellules
+  - de muscle épais
+  - de cartilage
+  - de trois couches musculaires
+  bonne: 0
+  explication: Ce qui permet les échanges.
+  revoir: cours
+- question: Les veines pulmonaires transportent du sang…
+  choix:
+  - riche en dioxygène vers l'oreillette gauche
+  - pauvre en dioxygène vers les poumons
+  - riche en CO₂ vers l'aorte
+  - vers le ventricule droit
+  bonne: 0
+  explication: Une veine revient toujours au cœur.
+  revoir: cours
+- question: Le premier bruit du cœur correspond…
+  choix:
+  - à la fermeture des valves auriculo-ventriculaires
+  - à la fermeture des valves sigmoïdes
+  - à la contraction des oreillettes
+  - au remplissage passif
+  bonne: 0
+  explication: Début de la systole ventriculaire.
+  revoir: cours

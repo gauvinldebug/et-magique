@@ -1,0 +1,25 @@
+exercices:
+- titre: Loi du tout ou rien
+  difficulte: 1
+  type: application
+  enonce: 'On stimule un neurone isolé avec des intensités croissantes : 0,2 V, 0,4 V, 0,6 V, 0,8 V. Aucun potentiel d''action n''apparaît à 0,2 V ; à partir de 0,4 V, on enregistre des potentiels d''action de même amplitude. Interprète.'
+  indice: Seuil et amplitude.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: '0,2 V est sous le seuil. Dès 0,4 V, le seuil est atteint et le potentiel d''action a toujours la même amplitude : loi du tout ou rien.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le seuil est entre 0,2 et 0,4 V ; au-delà, l''amplitude ne change pas : le neurone obéit à la loi du tout ou rien.</mark>'
+- titre: Contraction
+  difficulte: 2
+  type: application
+  enonce: Au repos, un sarcomère mesure 2,4 µm ; contracté, il mesure 1,8 µm. La longueur des filaments d'actine et de myosine n'a pas changé. Explique.
+  indice: Glissement des filaments.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Les filaments gardent leur longueur ; ils se chevauchent davantage car la myosine tire l''actine vers le centre du sarcomère : les stries Z se rapprochent.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le sarcomère raccourcit de 0,6 µm par glissement de l'actine sur la myosine, sans raccourcissement des filaments.</mark>

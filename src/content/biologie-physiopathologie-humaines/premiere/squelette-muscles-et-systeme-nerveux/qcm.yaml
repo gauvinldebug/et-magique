@@ -1,0 +1,28 @@
+questions:
+- question: Le potentiel de repos d'un neurone est d'environ…
+  choix:
+  - − 70 mV
+  - + 70 mV
+  - 0 mV
+  - + 30 mV
+  bonne: 0
+  explication: L'intérieur est négatif.
+  revoir: cours
+- question: L'intensité d'une stimulation est codée par…
+  choix:
+  - la fréquence des potentiels d'action
+  - l'amplitude des potentiels d'action
+  - la longueur du neurone
+  - la couleur de la myéline
+  bonne: 0
+  explication: Loi du tout ou rien.
+  revoir: cours
+- question: Le neurotransmetteur de la jonction neuromusculaire est…
+  choix:
+  - l'acétylcholine
+  - l'insuline
+  - l'adrénaline uniquement
+  - l'hémoglobine
+  bonne: 0
+  explication: Libéré dans la fente synaptique.
+  revoir: cours
