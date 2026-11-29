@@ -1,0 +1,28 @@
+questions:
+- question: Des mesures très proches entre elles mais loin de la vraie valeur sont…
+  choix:
+  - fidèles mais pas justes
+  - justes mais pas fidèles
+  - justes et fidèles
+  - impossibles
+  bonne: 0
+  explication: Erreur systématique.
+  revoir: cours
+- question: L'incertitude de type A sur une moyenne vaut…
+  choix:
+  - s/√n
+  - s × n
+  - s/n²
+  - √s
+  bonne: 0
+  explication: Elle diminue quand n augmente.
+  revoir: cours
+- question: Un résultat est jugé compatible avec la référence si en général…
+  choix:
+  - z ≤ 2
+  - z ≥ 10
+  - z = 0 exactement
+  - u = 0
+  bonne: 0
+  explication: Écart inférieur à deux incertitudes-types.
+  revoir: cours

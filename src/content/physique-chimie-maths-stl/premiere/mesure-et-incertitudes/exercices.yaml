@@ -1,0 +1,40 @@
+exercices:
+- titre: Type A
+  difficulte: 1
+  type: application
+  enonce: Dix mesures d'une durée ont une moyenne de 2,47 s et un écart-type de 0,06 s. Calcule l'incertitude-type sur la moyenne et écris le résultat.
+  indice: u = s/√n.
+  etapes:
+  - type: calcul
+    titre: Incertitude
+    texte: 0,06 / √10 ≈ 0,019 s, soit 0,02 s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>t = 2,47 s avec u(t) = 0,02 s.</mark>
+- titre: Type B d'une burette
+  difficulte: 2
+  type: methode
+  enonce: Une burette de 25 mL a une tolérance de ± 0,03 mL. On lit 12,40 mL. Évalue l'incertitude-type avec u = t/√3.
+  indice: 'Une seule lecture : type B.'
+  etapes:
+  - type: calcul
+    titre: Incertitude
+    texte: 0,03 / √3 ≈ 0,017 mL, soit 0,02 mL.
+  - type: conc
+    titre: Réponse
+    texte: <mark>V = 12,40 mL avec u(V) = 0,02 mL.</mark>
+- titre: Résultat compatible ?
+  difficulte: 2
+  type: bac
+  enonce: Un élève trouve pour l'accélération de la pesanteur 9,62 m/s² avec u = 0,05 m/s². La référence est 9,81 m/s². Conclus.
+  indice: Calcule z.
+  etapes:
+  - type: calcul
+    titre: z
+    texte: '|9,62 − 9,81| / 0,05 = 3,8.'
+  - type: methode
+    titre: Analyse
+    texte: 'z > 2 : écart trop grand pour être dû au hasard.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non compatible : il faut chercher une erreur systématique (frottements, mesure de hauteur).</mark>'

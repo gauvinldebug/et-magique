@@ -1,0 +1,28 @@
+questions:
+- question: Une primitive de t ↦ t³ est…
+  choix:
+  - t⁴/4
+  - 3t²
+  - t⁴
+  - 4t⁴
+  bonne: 0
+  explication: tⁿ⁺¹/(n + 1).
+  revoir: cours
+- question: Deux primitives d'une même fonction sur un intervalle…
+  choix:
+  - diffèrent d'une constante
+  - sont égales
+  - sont opposées
+  - n'existent pas
+  bonne: 0
+  explication: Leur différence a une dérivée nulle.
+  revoir: cours
+- question: Dans la méthode d'Euler, y_{k+1} =…
+  choix:
+  - y_k + h f(t_k)
+  - y_k × h
+  - y_k + f(t_k)
+  - h f(t_k)
+  bonne: 0
+  explication: Approximation affine sur un pas h.
+  revoir: cours

@@ -1,0 +1,28 @@
+questions:
+- question: Un objet dont la somme des forces est nulle…
+  choix:
+  - est immobile ou en mouvement rectiligne uniforme
+  - accélère forcément
+  - s'arrête toujours
+  - tourne en rond
+  bonne: 0
+  explication: Principe d'inertie.
+  revoir: cours
+- question: La variation du vecteur vitesse a la même direction que…
+  choix:
+  - la somme des forces
+  - le poids seul
+  - la trajectoire
+  - la vitesse initiale
+  bonne: 0
+  explication: Seconde loi de Newton.
+  revoir: cours
+- question: Le poids d'un objet de 2 kg sur Terre vaut environ…
+  choix:
+  - 20 N
+  - 2 N
+  - 0,2 N
+  - 200 N
+  bonne: 0
+  explication: P = 2 × 9,8.
+  revoir: cours

@@ -1,0 +1,46 @@
+exercices:
+- titre: Conversions
+  difficulte: 1
+  type: application
+  enonce: Convertis 120° et 225° en radians, puis 5π/6 rad en degrés.
+  indice: Multiplie par π/180 ou par 180/π.
+  etapes:
+  - type: calcul
+    titre: 120°
+    texte: 120 × π/180 = 2π/3.
+  - type: calcul
+    titre: 225°
+    texte: 225 × π/180 = 5π/4.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2π/3 rad, 5π/4 rad, et 5π/6 rad = 150°.</mark>
+- titre: Résoudre une équation
+  difficulte: 2
+  type: methode
+  enonce: Résous sin x = √2/2 sur ]−π ; π].
+  indice: 'Lis le cercle : α et π − α.'
+  etapes:
+  - type: methode
+    titre: Valeur connue
+    texte: sin(π/4) = √2/2.
+  - type: calcul
+    titre: Deuxième solution
+    texte: π − π/4 = 3π/4.
+  - type: conc
+    titre: Réponse
+    texte: <mark>x = π/4 ou x = 3π/4.</mark>
+- titre: Signal sinusoïdal
+  difficulte: 2
+  type: methode
+  enonce: Un signal s'écrit s(t) = 4 cos(200πt + π/3). Donne son amplitude, sa période, sa fréquence et sa valeur à t = 0.
+  indice: T = 2π/ω.
+  etapes:
+  - type: calcul
+    titre: Paramètres
+    texte: A = 4 ; ω = 200π rad/s ; T = 2π ÷ 200π = 0,01 s ; f = 100 Hz.
+  - type: calcul
+    titre: À t = 0
+    texte: s(0) = 4 cos(π/3) = 4 × 1/2 = 2.
+  - type: conc
+    titre: Réponse
+    texte: <mark>A = 4, T = 10 ms, f = 100 Hz, s(0) = 2.</mark>

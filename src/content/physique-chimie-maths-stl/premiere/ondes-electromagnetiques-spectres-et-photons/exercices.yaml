@@ -1,0 +1,43 @@
+exercices:
+- titre: Fréquence du Wi-Fi
+  difficulte: 1
+  type: application
+  enonce: Le Wi-Fi émet à 2,4 GHz. Calcule la longueur d'onde et donne le domaine.
+  indice: λ = c/ν.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 3,00 × 10⁸ / 2,4 × 10⁹ = 0,125 m.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>λ ≈ 12,5 cm : domaine des micro-ondes.</mark>'
+- titre: UV et IR
+  difficulte: 2
+  type: methode
+  enonce: Compare l'énergie d'un photon UV à 300 nm et d'un photon IR à 1 200 nm.
+  indice: E = hc/λ.
+  etapes:
+  - type: calcul
+    titre: UV
+    texte: 6,63 × 10⁻³⁴ × 3,00 × 10⁸ / 300 × 10⁻⁹ ≈ 6,6 × 10⁻¹⁹ J.
+  - type: calcul
+    titre: IR
+    texte: ≈ 1,7 × 10⁻¹⁹ J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le photon UV est 4 fois plus énergétique, d'où ses effets sur l'ADN.</mark>
+- titre: Raie d'émission
+  difficulte: 2
+  type: bac
+  enonce: Un atome passe d'un niveau à −3,4 eV à un niveau à −13,6 eV. Calcule l'énergie et la longueur d'onde du photon émis. Dans quel domaine est-il ?
+  indice: ΔE en J, puis λ = hc/ΔE.
+  etapes:
+  - type: calcul
+    titre: Énergie
+    texte: ΔE = 10,2 eV = 10,2 × 1,60 × 10⁻¹⁹ ≈ 1,63 × 10⁻¹⁸ J.
+  - type: calcul
+    titre: Longueur d’onde
+    texte: λ = 6,63 × 10⁻³⁴ × 3,00 × 10⁸ / 1,63 × 10⁻¹⁸ ≈ 1,22 × 10⁻⁷ m.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>10,2 eV, λ ≈ 122 nm : ultraviolet (raie de l''hydrogène).</mark>'

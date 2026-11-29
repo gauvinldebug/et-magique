@@ -1,0 +1,46 @@
+exercices:
+- titre: Chute d'une clé
+  difficulte: 1
+  type: application
+  enonce: Une clé tombe d'un balcon à 7,0 m de hauteur. En chute libre, combien de temps met-elle et à quelle vitesse arrive-t-elle ? (g = 9,8 m/s²)
+  indice: z = ½gt².
+  etapes:
+  - type: calcul
+    titre: Durée
+    texte: t = √(2 × 7,0 / 9,8) ≈ 1,2 s.
+  - type: calcul
+    titre: Vitesse
+    texte: v = 9,8 × 1,2 ≈ 11,7 m/s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 1,2 s et 12 m/s (plus de 40 km/h).</mark>
+- titre: Flotte ou coule
+  difficulte: 1
+  type: application
+  enonce: Un bouchon de liège (ρ = 240 kg/m³) et un glaçon (ρ = 917 kg/m³) sont posés dans l'eau (ρ = 1 000 kg/m³). Que se passe-t-il ?
+  indice: Compare les masses volumiques.
+  etapes:
+  - type: methode
+    titre: Comparaison
+    texte: Les deux sont moins denses que l'eau.
+  - type: methode
+    titre: Immersion
+    texte: Le glaçon s'enfonce à environ 92 %, le bouchon à environ 24 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les deux flottent, le glaçon beaucoup plus enfoncé.</mark>
+- titre: Modèle ou pas ?
+  difficulte: 2
+  type: bac
+  enonce: 'On filme la chute d''un ballon de baudruche : sa vitesse vaut 1,5 m/s à 0,5 s, 1,9 m/s à 1,0 s et 2,0 m/s à 1,5 s. Le modèle de chute libre convient-il ? Explique.'
+  indice: En chute libre, v augmenterait de 4,9 m/s par demi-seconde.
+  etapes:
+  - type: methode
+    titre: Prévision
+    texte: 'En chute libre : 4,9 m/s à 0,5 s, 9,8 m/s à 1,0 s.'
+  - type: methode
+    titre: Observation
+    texte: 'La vitesse plafonne vers 2 m/s : vitesse limite.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : le frottement de l''air et la poussée d''Archimède sont importants pour un objet léger et volumineux.</mark>'

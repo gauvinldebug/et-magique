@@ -1,0 +1,40 @@
+exercices:
+- titre: Longueur d'onde d'un la
+  difficulte: 1
+  type: application
+  enonce: Le la du diapason a une fréquence de 440 Hz. Calcule sa longueur d'onde dans l'air (340 m/s) et dans l'eau (1 500 m/s).
+  indice: λ = v/f.
+  etapes:
+  - type: calcul
+    titre: Air
+    texte: 340 / 440 ≈ 0,77 m.
+  - type: calcul
+    titre: Eau
+    texte: 1 500 / 440 ≈ 3,4 m.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>0,77 m dans l''air, 3,4 m dans l''eau : la fréquence reste la même.</mark>'
+- titre: Orage
+  difficulte: 1
+  type: application
+  enonce: On entend le tonnerre 4,5 s après avoir vu l'éclair. À quelle distance est l'orage ?
+  indice: La lumière arrive presque instantanément.
+  etapes:
+  - type: calcul
+    titre: Distance
+    texte: d = 340 × 4,5 ≈ 1 530 m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 1,5 km.</mark>
+- titre: Échographie
+  difficulte: 2
+  type: bac
+  enonce: Une sonde d'échographie reçoit l'écho d'une paroi d'organe 65 µs après l'émission. La célérité des ultrasons dans les tissus vaut 1 540 m/s. À quelle profondeur est la paroi ?
+  indice: d = v·Δt/2.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 1 540 × 65 × 10⁻⁶ / 2 ≈ 0,050 m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 5,0 cm de profondeur.</mark>

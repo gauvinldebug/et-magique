@@ -1,0 +1,49 @@
+exercices:
+- titre: Chercher le C*
+  difficulte: 1
+  type: application
+  enonce: 'Indique si ces molécules ont un carbone asymétrique : CH₃–CHCl–CH₃ ; CH₃–CHCl–CH₂–CH₃ ; CH₂Cl–CH₃.'
+  indice: Liste les quatre groupes du carbone candidat.
+  etapes:
+  - type: methode
+    titre: Première
+    texte: 'Le C central porte deux CH₃ : pas de C*.'
+  - type: methode
+    titre: Deuxième
+    texte: 'H, Cl, CH₃, C₂H₅ : C*.'
+  - type: methode
+    titre: Troisième
+    texte: 'CH₂Cl porte deux H : pas de C*.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Seule la deuxième, le 2-chlorobutane, est chirale.</mark>
+- titre: Énantiomère par échange
+  difficulte: 2
+  type: methode
+  enonce: En Cram, un C* porte OH vers l'avant, H vers l'arrière, CH₃ à gauche et COOH à droite dans le plan. Comment obtenir son énantiomère ? Et si on échange ensuite CH₃ et COOH ?
+  indice: 'Un échange : énantiomère ; deux : retour.'
+  etapes:
+  - type: methode
+    titre: Premier échange
+    texte: Échanger OH et H (OH vers l'arrière, H vers l'avant) donne l'énantiomère.
+  - type: methode
+    titre: Second échange
+    texte: Échanger aussi CH₃ et COOH redonne la molécule de départ.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un échange donne l'énantiomère, un second échange ramène à la molécule initiale.</mark>
+- titre: Alanine et glycine
+  difficulte: 2
+  type: bac
+  enonce: L'alanine CH₃–CH(NH₂)–COOH et la glycine H–CH(NH₂)–COOH sont deux acides α-aminés. Laquelle est chirale ? Justifie.
+  indice: Compare les substituants du carbone α.
+  etapes:
+  - type: methode
+    titre: Alanine
+    texte: 'Carbone α : H, NH₂, COOH, CH₃ : quatre groupes différents.'
+  - type: methode
+    titre: Glycine
+    texte: 'Carbone α : deux H : pas de C*.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'alanine est chirale, la glycine non.</mark>

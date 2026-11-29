@@ -1,0 +1,46 @@
+exercices:
+- titre: Vitesse à partir de positions
+  difficulte: 1
+  type: application
+  enonce: Un pointage vidéo donne x = 0,42 m à t = 0,20 s et x = 0,58 m à t = 0,30 s. Estime la vitesse moyenne.
+  indice: Δx/Δt.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: (0,58 − 0,42) / (0,30 − 0,20) = 1,6 m/s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>v ≈ 1,6 m/s entre ces deux instants.</mark>
+- titre: Freinage
+  difficulte: 2
+  type: methode
+  enonce: Une voiture roule à 20 m/s et freine avec a = −5,0 m/s². Calcule la durée et la distance de freinage.
+  indice: v(t) = 0 à l'arrêt.
+  etapes:
+  - type: calcul
+    titre: Durée
+    texte: 0 = −5,0 t + 20, donc t = 4,0 s.
+  - type: calcul
+    titre: Distance
+    texte: x = ½ × (−5,0) × 16 + 20 × 4,0 = −40 + 80 = 40 m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>4,0 s et 40 m.</mark>
+- titre: Euler
+  difficulte: 2
+  type: bac
+  enonce: La vitesse d'un mobile vaut v(t) = 2t (en m/s). Partant de x = 0, calcule x(1,0 s) par la méthode d'Euler avec Δt = 0,5 s, puis compare à la valeur exacte x = t².
+  indice: x(t+Δt) = x(t) + v(t)·Δt.
+  etapes:
+  - type: calcul
+    titre: Pas 1
+    texte: x(0,5) = 0 + 0 × 0,5 = 0.
+  - type: calcul
+    titre: Pas 2
+    texte: x(1,0) = 0 + 1,0 × 0,5 = 0,5 m.
+  - type: methode
+    titre: Exact
+    texte: 'x(1,0) = 1,0 m : l''erreur vient du pas trop grand.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Euler donne 0,5 m contre 1,0 m exact ; il faut réduire Δt.</mark>

@@ -1,0 +1,28 @@
+questions:
+- question: La molécule d'eau est…
+  choix:
+  - coudée
+  - linéaire
+  - plane triangulaire
+  - tétraédrique avec 4 H
+  bonne: 0
+  explication: AX₂E₂.
+  revoir: cours
+- question: Dans la notation AXₙEₘ, m désigne…
+  choix:
+  - le nombre de doublets non liants de l'atome central
+  - le nombre de liaisons doubles
+  - la masse molaire
+  - le nombre d'électrons
+  bonne: 0
+  explication: E = doublet non liant.
+  revoir: cours
+- question: Le méthane CH₄ est…
+  choix:
+  - tétraédrique
+  - plan carré
+  - linéaire
+  - pyramidal
+  bonne: 0
+  explication: AX₄, angles de 109,5°.
+  revoir: cours

@@ -1,0 +1,28 @@
+questions:
+- question: La vitesse d'apparition d'un produit à un instant est…
+  choix:
+  - le coefficient directeur de la tangente à [P](t)
+  - la valeur finale de [P]
+  - l'aire sous la courbe
+  - toujours constante
+  bonne: 0
+  explication: C'est un nombre dérivé.
+  revoir: cours
+- question: Augmenter la température d'un milieu réactionnel…
+  choix:
+  - accélère la réaction
+  - ralentit toujours la réaction
+  - change l'état final
+  - détruit tous les catalyseurs
+  bonne: 0
+  explication: Facteur cinétique.
+  revoir: cours
+- question: Une enzyme est un catalyseur…
+  choix:
+  - biologique et spécifique
+  - consommé par la réaction
+  - inactif dans le vivant
+  - qui change le produit obtenu
+  bonne: 0
+  explication: Catalyse enzymatique.
+  revoir: cours

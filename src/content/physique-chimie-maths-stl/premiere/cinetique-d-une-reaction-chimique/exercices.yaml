@@ -1,0 +1,46 @@
+exercices:
+- titre: Lire t½
+  difficulte: 1
+  type: application
+  enonce: La concentration d'un colorant passe de 2,0 × 10⁻⁴ à 1,0 × 10⁻⁴ mol/L en 6 min, puis à 0,5 × 10⁻⁴ mol/L à 12 min. Donne t½ et estime la durée de la réaction.
+  indice: Moitié de la valeur initiale.
+  etapes:
+  - type: methode
+    titre: t½
+    texte: 1,0 × 10⁻⁴ mol/L est atteint à 6 min.
+  - type: methode
+    titre: Durée
+    texte: Après quelques t½, soit 20 à 30 min, il reste très peu de colorant.
+  - type: conc
+    titre: Réponse
+    texte: <mark>t½ = 6 min ; réaction pratiquement terminée en une demi-heure.</mark>
+- titre: Vitesse à partir d'une tangente
+  difficulte: 2
+  type: methode
+  enonce: La tangente à la courbe [P](t) à t = 4 min passe par les points (0 min ; 0,10 mol/L) et (10 min ; 0,60 mol/L). Calcule la vitesse d'apparition de P à 4 min.
+  indice: Coefficient directeur.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: (0,60 − 0,10) / (10 − 0) = 0,050 mol·L⁻¹·min⁻¹.
+  - type: conc
+    titre: Réponse
+    texte: <mark>v ≈ 0,050 mol·L⁻¹·min⁻¹ à t = 4 min.</mark>
+- titre: Type de catalyse
+  difficulte: 2
+  type: bac
+  enonce: 'Classe : (a) amylase salivaire qui digère l''amidon ; (b) poudre de dioxyde de manganèse dans l''eau oxygénée ; (c) ions fer(III) dissous dans l''eau oxygénée.'
+  indice: Même phase, autre phase, enzyme ?
+  etapes:
+  - type: methode
+    titre: (a)
+    texte: Enzymatique.
+  - type: methode
+    titre: (b)
+    texte: 'Hétérogène : solide dans un liquide.'
+  - type: methode
+    titre: (c)
+    texte: 'Homogène : tout est dissous.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Enzymatique, hétérogène, homogène.</mark>

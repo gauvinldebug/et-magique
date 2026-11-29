@@ -1,0 +1,49 @@
+exercices:
+- titre: Géométrie de l'ammoniac
+  difficulte: 1
+  type: application
+  enonce: L'azote de NH₃ porte trois liaisons et un doublet non liant. Donne la formule VSEPR et la géométrie.
+  indice: Compte n et m.
+  etapes:
+  - type: methode
+    titre: Formule
+    texte: 'n = 3, m = 1 : AX₃E.'
+  - type: methode
+    titre: Disposition
+    texte: Quatre directions en tétraèdre, une occupée par le doublet.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>AX₃E : pyramide à base triangulaire.</mark>'
+- titre: Schéma de Lewis de CO₂
+  difficulte: 2
+  type: methode
+  enonce: Établis le schéma de Lewis de CO₂ (C central) et déduis-en sa géométrie.
+  indice: 16 électrons de valence.
+  etapes:
+  - type: calcul
+    titre: Doublets
+    texte: 4 + 2 × 6 = 16 électrons, soit 8 doublets.
+  - type: methode
+    titre: Schéma
+    texte: O=C=O, chaque O portant 2 doublets non liants.
+  - type: methode
+    titre: VSEPR
+    texte: 'Autour de C : 2 X, 0 E, AX₂.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>O=C=O, molécule linéaire.</mark>
+- titre: Ion nitrate
+  difficulte: 2
+  type: bac
+  enonce: Explique pourquoi les trois liaisons N–O de l'ion nitrate ont la même longueur alors qu'un schéma de Lewis montre une liaison double et deux simples.
+  indice: Pense à la mésomérie.
+  etapes:
+  - type: methode
+    titre: Formes
+    texte: 'On peut placer la double liaison sur chacun des trois oxygènes : trois formes mésomères.'
+  - type: methode
+    titre: Réalité
+    texte: 'La réalité est intermédiaire : les trois liaisons sont équivalentes et la charge est répartie.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Par mésomérie, les trois liaisons sont identiques et l'ion est triangulaire plan.</mark>

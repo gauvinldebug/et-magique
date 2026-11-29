@@ -1,0 +1,28 @@
+questions:
+- question: Le son est une onde…
+  choix:
+  - mécanique longitudinale
+  - électromagnétique
+  - transversale dans l'air
+  - qui se propage dans le vide
+  bonne: 0
+  explication: Compressions et dilatations de l'air.
+  revoir: cours
+- question: Les ultrasons ont une fréquence…
+  choix:
+  - supérieure à 20 kHz
+  - inférieure à 20 Hz
+  - de 440 Hz
+  - nulle
+  bonne: 0
+  explication: Au-delà du domaine audible.
+  revoir: cours
+- question: La relation entre longueur d'onde, célérité et fréquence est…
+  choix:
+  - λ = v/f
+  - λ = v × f
+  - λ = f/v
+  - λ = v + f
+  bonne: 0
+  explication: λ = v·T.
+  revoir: cours

@@ -1,0 +1,28 @@
+questions:
+- question: La quantité de matière d'un solide pur se calcule par…
+  choix:
+  - n = m/M
+  - n = M/m
+  - n = m × M
+  - n = c/V
+  bonne: 0
+  explication: Masse divisée par masse molaire.
+  revoir: cours
+- question: Une dilution d'un facteur 10 se fait en prélevant…
+  choix:
+  - 10,0 mL pour 100,0 mL de solution fille
+  - 100 mL pour 10 mL
+  - 10 mL dans 100 mL d'eau ajoutée
+  - 1 mL pour 1 mL
+  bonne: 0
+  explication: V_f/V_p = 10, volume final 100 mL.
+  revoir: cours
+- question: Dans une solution de CaCl₂ à 0,1 mol/L, [Cl⁻] vaut…
+  choix:
+  - 0,2 mol/L
+  - 0,1 mol/L
+  - 0,05 mol/L
+  - 0,3 mol/L
+  bonne: 0
+  explication: Deux ions Cl⁻ par formule.
+  revoir: cours

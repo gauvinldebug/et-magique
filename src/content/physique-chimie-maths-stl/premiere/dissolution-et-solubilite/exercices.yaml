@@ -1,0 +1,49 @@
+exercices:
+- titre: Choisir un solvant
+  difficulte: 1
+  type: application
+  enonce: 'Dans quel solvant (eau ou cyclohexane) dissoudre : le diiode I₂ ; le glucose ; le chlorure de potassium ; une graisse ?'
+  indice: Polaire ou apolaire ?
+  etapes:
+  - type: methode
+    titre: Eau
+    texte: Glucose (liaisons hydrogène), chlorure de potassium (ionique).
+  - type: methode
+    titre: Cyclohexane
+    texte: Diiode et graisse (apolaires).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Glucose et KCl dans l'eau ; diiode et graisse dans le cyclohexane.</mark>
+- titre: Bilan de dissolution
+  difficulte: 2
+  type: methode
+  enonce: On dissout 2,22 g de chlorure de calcium CaCl₂ (M = 111 g/mol) dans de l'eau pour obtenir 200,0 mL. Écris l'équation et calcule les concentrations des ions.
+  indice: n = m/M puis coefficients.
+  etapes:
+  - type: calcul
+    titre: Quantité
+    texte: n = 2,22 / 111 = 0,0200 mol.
+  - type: methode
+    titre: Équation
+    texte: CaCl₂(s) → Ca²⁺(aq) + 2 Cl⁻(aq).
+  - type: calcul
+    titre: Concentrations
+    texte: '[Ca²⁺] = 0,0200 / 0,200 = 0,100 mol/L ; [Cl⁻] = 0,200 mol/L.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,100 mol/L de Ca²⁺ et 0,200 mol/L de Cl⁻.</mark>
+- titre: Savon
+  difficulte: 2
+  type: bac
+  enonce: L'ion stéarate C₁₇H₃₅COO⁻ est le principal constituant d'un savon. Repère sa partie hydrophile et sa partie hydrophobe, puis explique comment il élimine une tache d'huile.
+  indice: Tête chargée, longue queue.
+  etapes:
+  - type: methode
+    titre: Parties
+    texte: 'COO⁻ : tête hydrophile ; chaîne C₁₇H₃₅ : queue hydrophobe.'
+  - type: methode
+    titre: Action
+    texte: 'Les queues plongent dans la goutte d''huile, les têtes restent dans l''eau : une micelle se forme et emporte l''huile au rinçage.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Molécule amphiphile qui enferme l'huile dans des micelles dispersées dans l'eau.</mark>

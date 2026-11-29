@@ -1,0 +1,43 @@
+exercices:
+- titre: Reconnaître les fonctions
+  difficulte: 1
+  type: application
+  enonce: 'Donne la fonction de : CH₃–CH₂–CHO ; CH₃–CO–CH₂–CH₃ ; CH₃–CH₂–COOH ; CH₃–NH₂.'
+  indice: Repère le groupe et sa position.
+  etapes:
+  - type: methode
+    titre: Fonctions
+    texte: Aldéhyde (propanal), cétone (butanone), acide carboxylique (acide propanoïque), amine (méthanamine).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Aldéhyde, cétone, acide carboxylique, amine.</mark>
+- titre: Nommer
+  difficulte: 2
+  type: methode
+  enonce: Nomme CH₃–CH₂–CH(OH)–CH₃ puis CH₃–CH(CH₃)–CH₂–CH₂–OH.
+  indice: Numérote pour donner le plus petit numéro au OH.
+  etapes:
+  - type: methode
+    titre: Première
+    texte: 'Chaîne de 4 C, OH en position 2 : butan-2-ol.'
+  - type: methode
+    titre: Seconde
+    texte: 'Chaîne de 4 C depuis le C portant OH ; méthyl en 3 : 3-méthylbutan-1-ol.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Butan-2-ol et 3-méthylbutan-1-ol.</mark>
+- titre: Acide aminé
+  difficulte: 2
+  type: bac
+  enonce: L'alanine a pour chaîne latérale R = CH₃. Écris sa formule semi-développée et entoure mentalement ses deux groupes caractéristiques.
+  indice: R–CH(NH₂)–COOH.
+  etapes:
+  - type: methode
+    titre: Formule
+    texte: CH₃–CH(NH₂)–COOH.
+  - type: methode
+    titre: Groupes
+    texte: –NH₂ (amine) et –COOH (acide carboxylique) portés par le même carbone α.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>CH₃–CH(NH₂)–COOH : un groupe amine et un groupe acide sur le carbone α.</mark>'
