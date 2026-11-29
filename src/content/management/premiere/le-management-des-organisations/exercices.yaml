@@ -1,0 +1,25 @@
+exercices:
+- titre: Stratégique ou opérationnelle
+  difficulte: 1
+  type: application
+  enonce: 'Classe : a) une mairie décide de construire une médiathèque ; b) elle fixe les horaires d''ouverture du mois ; c) une chaîne de magasins décide de vendre en ligne dans toute l''Europe.'
+  indice: Effet sur l'avenir et niveau de décision.
+  etapes:
+  - type: methode
+    titre: Critères
+    texte: a et c engagent l'avenir sur le long terme ; b concerne le quotidien.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Stratégiques : a et c. Opérationnelle : b.</mark>'
+- titre: Efficace ou efficiente
+  difficulte: 2
+  type: application
+  enonce: Deux équipes doivent livrer 500 colis. L'équipe A les livre avec 10 camionnettes, l'équipe B avec 6. Toutes deux atteignent l'objectif. Compare.
+  indice: Les deux atteignent l'objectif ; laquelle utilise moins de moyens ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Les deux sont efficaces. B utilise moins de ressources pour le même résultat.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les deux sont efficaces ; B est plus efficiente.</mark>

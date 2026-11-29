@@ -1,0 +1,25 @@
+exercices:
+- titre: Rendre un objectif SMART
+  difficulte: 1
+  type: application
+  enonce: Réécris l'objectif « Améliorer la satisfaction des clients » pour le rendre SMART.
+  indice: Ajoute un indicateur, une valeur et une date.
+  etapes:
+  - type: methode
+    titre: Méthode
+    texte: Préciser l'indicateur (note moyenne des avis), la cible (4,5 sur 5) et l'échéance (fin 2027).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Par exemple : atteindre une note moyenne de 4,5/5 dans les avis clients d''ici décembre 2027.</mark>'
+- titre: Nœud de conflit
+  difficulte: 2
+  type: application
+  enonce: Un hôpital public se fixe l'objectif de réduire ses dépenses de 5 % par an. Identifie deux parties prenantes susceptibles de s'y opposer et une piste de consensus.
+  indice: Qui subirait la baisse des dépenses ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Les soignants (charge de travail) et les patients (qualité des soins) peuvent s'y opposer ; la tutelle le soutient.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Soignants et patients ; piste : économiser sur les achats et l''énergie, en associant les équipes, sans réduire les effectifs de soin.</mark>'

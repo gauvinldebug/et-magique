@@ -1,0 +1,25 @@
+exercices:
+- titre: Classer les ressources
+  difficulte: 1
+  type: application
+  enonce: 'Une boulangerie dispose de : a) un four ; b) une recette secrète ; c) un prêt bancaire ; d) deux apprentis ; e) un logiciel de caisse. Classe ces ressources.'
+  indice: Cinq catégories.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: 'Four : matérielle. Recette : immatérielle. Prêt : financière. Apprentis : humaine. Logiciel : technologique.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) matérielle ; b) immatérielle ; c) financière ; d) humaine ; e) technologique.</mark>
+- titre: Groupe ou organisation
+  difficulte: 2
+  type: application
+  enonce: Des voisins se retrouvent un dimanche pour nettoyer un parc. Six mois plus tard, ils créent une association qui organise une action par mois, avec un président, un trésorier et des statuts. Explique ce qui a changé.
+  indice: Pense aux critères de l'organisation.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Au départ, action ponctuelle d''un groupe. Ensuite : objectif durable, rôles, règles, cadre juridique.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le groupe est devenu une organisation : structure, règles, durée et personnalité morale.</mark>'

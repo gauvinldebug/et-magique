@@ -1032,4 +1032,20 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'pauvrete-et-education', titre: 'Réduire la pauvreté : le rôle de l\'éducation et de la formation' },
     ],
   },
+  'management': {
+    premiere: [
+      { slug: 'action-collective-et-organisation', titre: 'Pourquoi organiser l\'action collective ?' },
+      { slug: 'diversite-des-organisations', titre: 'La diversité des organisations' },
+      { slug: 'le-management-des-organisations', titre: 'Qu\'est-ce que le management des organisations ?' },
+      { slug: 'management-et-changements-de-l-environnement', titre: 'Le management face aux changements de l\'environnement' },
+      { slug: 'qu-est-ce-que-la-strategie', titre: 'Qu\'est-ce que la stratégie ?' },
+      { slug: 'diagnostic-strategique', titre: 'Élaborer le diagnostic stratégique' },
+      { slug: 'objectifs-strategiques', titre: 'Du diagnostic aux objectifs stratégiques' },
+      { slug: 'evaluer-objectifs-et-pratiques', titre: 'Évaluer les objectifs et les pratiques' },
+      { slug: 'strategies-globales-et-avantage-concurrentiel', titre: 'Stratégie globale et avantage concurrentiel' },
+      { slug: 'chaine-de-valeur-et-modalites-de-croissance', titre: 'Chaîne de valeur, croissance et numérique' },
+      { slug: 'strategies-des-organisations-publiques', titre: 'Les stratégies des organisations publiques' },
+      { slug: 'strategies-des-organisations-de-la-societe-civile', titre: 'Les organisations de la société civile ont-elles besoin de stratégie ?' },
+    ],
+  },
 };

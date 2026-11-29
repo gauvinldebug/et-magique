@@ -1,0 +1,25 @@
+exercices:
+- titre: Diversifier les ressources
+  difficulte: 1
+  type: application
+  enonce: Une association de théâtre amateur vit uniquement des cotisations de ses 40 membres. Propose trois autres sources de financement.
+  indice: Pense aux dons, subventions et ventes.
+  etapes:
+  - type: methode
+    titre: Pistes
+    texte: Billetterie des spectacles, subvention de la commune, mécénat d'un commerce local, financement participatif.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Par exemple : billetterie, subvention municipale, mécénat local.</mark>'
+- titre: Transparence
+  difficulte: 2
+  type: application
+  enonce: Une ONG a collecté 2 millions d'euros de dons. Elle en a consacré 1,5 million à ses missions sociales, 0,3 million à la collecte et 0,2 million au fonctionnement. Calcule la part des missions sociales et explique l'intérêt de la publier.
+  indice: Part = missions sociales / total × 100.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 1,5 / 2 × 100 = 75 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>75 % des dons vont aux missions sociales ; la publier rassure les donateurs sur l'usage de leur argent.</mark>
