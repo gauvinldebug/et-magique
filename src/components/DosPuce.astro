@@ -12,7 +12,7 @@ const reclamable = !href && !!id;
 const Tag = href ? 'a' : reclamable ? 'button' : 'span';
 ---
 <li data-matiere={slug}>
-  <Tag class:list={['dos-puce', { bientot: !href, reclamer: reclamable }]} href={href} type={reclamable ? 'button' : undefined} data-reclamer={id} aria-pressed={reclamable ? 'false' : undefined}>
+  <Tag class:list={['dos-puce', { bientot: !href, reclamer: reclamable }]} href={href} type={reclamable ? 'button' : undefined} data-reclamer={id} data-nom={reclamable ? nom : undefined} aria-pressed={reclamable ? 'false' : undefined}>
     <span class="gbar-mini" style={`--fond:${x?.fond ?? 'var(--ink)'}`} aria-hidden="true"><Fragment set:html={x?.forme ?? ''} /></span>
     <span>{nom}</span>
     {detail && <small>{detail}</small>}
@@ -36,8 +36,9 @@ const Tag = href ? 'a' : reclamable ? 'button' : 'span';
         const n = compteurs[m] ?? 0;
         b.setAttribute('aria-pressed', String(oui));
         b.querySelector<HTMLElement>('[data-rec-txt]')!.textContent = oui ? 'Demandé' : 'Je le veux';
+        b.setAttribute('aria-label', `${b.dataset.nom ?? m} : ${oui ? 'demandé, appuie pour annuler' : 'je le veux'}`);
         b.querySelector<HTMLElement>('[data-rec-n]')!.textContent = n > 0 ? String(n) : '';
-        b.title = `${n} élève${n > 1 ? 's' : ''} la réclame${n > 1 ? 'nt' : ''}. La plus demandée ouvre en premier.`;
+        b.title = `${n} élève${n > 1 ? 's' : ''} la réclame${n > 1 ? 'nt' : ''}. La plus demandée ouvre en premier.${oui ? ' Appuie à nouveau pour annuler.' : ''}`;
       });
     };
     peindre();
@@ -45,16 +46,17 @@ const Tag = href ? 'a' : reclamable ? 'button' : 'span';
     boutons.forEach((b) => b.addEventListener('click', async () => {
       const m = b.dataset.reclamer!;
       const faites = lire();
-      if (faites.includes(m)) return;
-      ecrire([...faites, m]);
-      compteurs[m] = (compteurs[m] ?? 0) + 1;
+      // Un deuxième clic retire la demande (en cas de clic par erreur).
+      const retirer = faites.includes(m);
+      ecrire(retirer ? faites.filter((x) => x !== m) : [...faites, m]);
+      compteurs[m] = Math.max(0, (compteurs[m] ?? 0) + (retirer ? -1 : 1));
       peindre();
       b.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.06)' }, { transform: 'scale(1)' }], { duration: 300 });
-      (window as any).umami?.track('reclamer', { matiere: m });
+      (window as any).umami?.track(retirer ? 'reclamer-annule' : 'reclamer', { matiere: m });
       try {
-        const r = await (await fetch('/api/reclamer', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ m }) })).json();
+        const r = await (await fetch('/api/reclamer', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ m, retirer }) })).json();
         if (typeof r.n === 'number') { compteurs[m] = r.n; peindre(); }
-      } catch { /* hors ligne : le clic reste noté sur l'appareil */ }
+      } catch { /* hors ligne : le choix reste noté sur l'appareil */ }
     }));
   }
 </script>

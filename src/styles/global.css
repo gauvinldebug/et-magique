@@ -1642,3 +1642,5 @@ button.dos-puce.reclamer[aria-pressed="true"] { border-style: solid; border-colo
 button.dos-puce.reclamer[aria-pressed="true"] .rec-b { background: var(--jaune); color: #1A1A40; }
 .rec-note { margin: 4px 0 0; max-width: 62ch; color: var(--encre-2); font-size: .92rem; }
 .rec-note a { color: var(--encre); font-weight: 700; }
+button.dos-puce.reclamer[aria-pressed="true"] .rec-b::after { content: "×"; margin-left: 2px; font-size: .95rem; line-height: 1; }
+button.dos-puce.reclamer[aria-pressed="true"]:hover .rec-b { background: var(--encre); color: var(--feuille); }
