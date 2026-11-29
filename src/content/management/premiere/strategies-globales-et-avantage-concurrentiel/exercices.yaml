@@ -1,0 +1,25 @@
+exercices:
+- titre: Identifier l'avantage
+  difficulte: 1
+  type: application
+  enonce: 'Identifie la stratégie de domaine : a) une marque de montres suisses vendues 10 000 € ; b) un hard-discounter alimentaire ; c) un hôtel sans réception, avec badge automatique, à 39 € la nuit.'
+  indice: Coûts, sophistication ou épuration ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: a) offre enrichie et prestigieuse ; b) prix bas grâce à des coûts réduits ; c) offre réduite à l'essentiel, présentée comme un concept différent.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) différenciation par sophistication ; b) domination par les coûts ; c) différenciation par épuration.</mark>
+- titre: Spécialisation ou diversification
+  difficulte: 2
+  type: application
+  enonce: Un fabricant de chaussures de sport lance une ligne de vêtements de sport, puis rachète une chaîne d'hôtels. Qualifie chaque choix.
+  indice: Proximité avec le métier d'origine.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Vêtements de sport : mêmes clients, même image, compétences voisines. Hôtels : métier sans lien.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Vêtements : diversification liée. Hôtels : diversification non liée.</mark>'

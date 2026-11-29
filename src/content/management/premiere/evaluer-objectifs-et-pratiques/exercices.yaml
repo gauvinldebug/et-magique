@@ -1,0 +1,25 @@
+exercices:
+- titre: Calculer un écart
+  difficulte: 1
+  type: application
+  enonce: 'Objectif : 1 200 adhérents. Résultat : 1 320. Calcule l''écart en valeur et en pourcentage.'
+  indice: (Résultat − objectif) / objectif × 100.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 1 320 − 1 200 = 120 ; 120 / 1 200 × 100 = 10 %.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>+120 adhérents, soit +10 % : objectif dépassé.</mark>'
+- titre: Juger un indicateur
+  difficulte: 2
+  type: application
+  enonce: Une mairie évalue son service d'état civil au seul nombre de dossiers traités par agent et par jour. Critique cet indicateur.
+  indice: Pertinence, variété, effets pervers.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Il mesure la quantité mais pas la qualité ni la satisfaction ; il peut pousser à bâcler les dossiers.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Indicateur insuffisant : ajouter le taux d''erreurs, le délai d''attente et la satisfaction des usagers.</mark>'

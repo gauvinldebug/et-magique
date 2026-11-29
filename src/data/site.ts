@@ -105,6 +105,7 @@ export const MATIERES: Matiere[] = [
   { slug: 'biologie-ecologie', nom: 'Biologie-écologie', couleur: '#556B2F', active: true, specialite: true, niveaux: ['premiere', 'terminale'] },
   { slug: 'eppcs', nom: 'EPPCS', nomLong: 'EPPCS', couleur: '#FFB5A7', active: true, specialite: true, niveaux: ['premiere', 'terminale'] },
   { slug: 'droit-economie', nom: 'Droit et économie', nomLong: 'droit et économie', couleur: '#2E86AB', active: true, voie: 'techno', niveaux: ['premiere', 'terminale'], sousTitres: { premiere: 'STMG', terminale: 'STMG' } },
+  { slug: 'management', nom: 'Management', nomLong: 'management', couleur: '#E07A1F', active: true, voie: 'techno', niveaux: ['premiere'], sousTitres: { premiere: 'STMG' } },
   { slug: 'arts', nom: 'Arts plastiques', couleur: '#FF4FD8', active: true, specialite: true, niveaux: ['6e', '5e', '4e', '3e', 'premiere', 'terminale'] },
   { slug: 'musique', nom: 'Musique', couleur: '#3FA9F5', active: true, specialite: true, niveaux: ['6e', '5e', '4e', '3e', 'premiere', 'terminale'] },
   { slug: 'cinema', nom: 'Cinéma-audiovisuel', couleur: '#B39DFF', active: true, specialite: true, niveaux: ['premiere', 'terminale'] },

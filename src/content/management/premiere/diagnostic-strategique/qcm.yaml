@@ -1,0 +1,28 @@
+questions:
+- question: Une menace est…
+  choix:
+  - un élément externe défavorable
+  - une faiblesse interne
+  - une compétence
+  - un objectif
+  bonne: 0
+  explication: Elle vient de l'environnement.
+  revoir: cours
+- question: Un facteur clé de succès est propre…
+  choix:
+  - au secteur d'activité
+  - à un salarié
+  - à la comptabilité
+  - à une seule entreprise
+  bonne: 0
+  explication: Ce qu'il faut maîtriser pour réussir sur ce marché.
+  revoir: cours
+- question: La méthode PESTEL analyse…
+  choix:
+  - le macro-environnement
+  - les forces internes
+  - le bilan comptable
+  - les salaires
+  bonne: 0
+  explication: Politique, économique, sociologique, technologique, écologique, légal.
+  revoir: cours

@@ -1,0 +1,28 @@
+questions:
+- question: Le mot stratégie vient…
+  choix:
+  - du vocabulaire militaire grec
+  - du droit romain
+  - de l'informatique
+  - de la comptabilité
+  bonne: 0
+  explication: 'Stratêgos : le chef d''armée.'
+  revoir: cours
+- question: Le diagnostic stratégique analyse…
+  choix:
+  - l'environnement et l'organisation
+  - seulement les salaires
+  - seulement les prix
+  - uniquement les concurrents
+  bonne: 0
+  explication: Externe et interne.
+  revoir: cours
+- question: Aujourd'hui, la stratégie est plutôt…
+  choix:
+  - un cap ajusté en permanence
+  - un plan figé sur dix ans
+  - inutile
+  - décidée par chaque salarié seul
+  bonne: 0
+  explication: L'environnement est incertain.
+  revoir: cours

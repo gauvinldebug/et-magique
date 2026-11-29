@@ -1,0 +1,28 @@
+questions:
+- question: Un indicateur pertinent…
+  choix:
+  - mesure bien ce que vise l'objectif
+  - est toujours financier
+  - ne change jamais
+  - est secret
+  bonne: 0
+  explication: Il doit correspondre à l'objectif.
+  revoir: cours
+- question: Un tableau de bord regroupe…
+  choix:
+  - une sélection d'indicateurs pour piloter
+  - tous les contrats
+  - les statuts
+  - le règlement intérieur
+  bonne: 0
+  explication: Vert, orange, rouge.
+  revoir: cours
+- question: Face à un écart défavorable, on…
+  choix:
+  - analyse ses causes puis on corrige
+  - ignore le résultat
+  - supprime l'indicateur
+  - licencie forcément
+  bonne: 0
+  explication: Mesures correctrices ou révision de l'objectif.
+  revoir: cours
