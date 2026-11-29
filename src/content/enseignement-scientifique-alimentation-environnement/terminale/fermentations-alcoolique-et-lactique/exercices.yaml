@@ -1,0 +1,73 @@
+exercices:
+- titre: Alcoolique ou lactique
+  difficulte: 1
+  type: application
+  enonce: 'Classe : a) le cidre ; b) le yaourt ; c) la pâte à brioche ; d) la choucroute.'
+  indice: Levures ou bactéries lactiques.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Alcoolique.
+  - type: methode
+    titre: b
+    texte: Lactique.
+  - type: methode
+    titre: c
+    texte: Alcoolique.
+  - type: methode
+    titre: d
+    texte: Lactique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Alcoolique, lactique, alcoolique, lactique.</mark>
+- titre: Organiser une fabrication de yaourts
+  difficulte: 2
+  type: methode
+  enonce: On veut 120 yaourts de 125 g. Le lait est ensemencé avec 2 % de yaourt nature. Calcule la masse de préparation, la masse de ferment et la masse de lait.
+  indice: Masse totale puis pourcentage.
+  etapes:
+  - type: calcul
+    titre: Total
+    texte: 120 × 125 = 15 000 g, soit 15 kg.
+  - type: calcul
+    titre: Ferment
+    texte: 15 000 × 0,02 = 300 g de yaourt nature.
+  - type: calcul
+    titre: Lait
+    texte: 15 000 − 300 = 14 700 g, soit 14,7 kg.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>15 kg de préparation : 300 g de ferment et 14,7 kg de lait.</mark>'
+- titre: Expliquer la prise d'un yaourt
+  difficulte: 2
+  type: bac
+  enonce: Explique pourquoi le lait devient épais quand on fabrique un yaourt.
+  indice: Acide lactique et protéines.
+  etapes:
+  - type: methode
+    titre: Fermentation
+    texte: Les bactéries lactiques transforment le lactose en acide lactique.
+  - type: methode
+    titre: pH
+    texte: L'acide fait baisser le pH du lait.
+  - type: methode
+    titre: Protéines
+    texte: Les caséines, sensibles à l'acidité, coagulent et forment un gel qui retient l'eau.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'acide lactique produit par les bactéries fait coaguler les protéines du lait.</mark>
+- titre: La pâte trop chaude
+  difficulte: 1
+  type: piege
+  enonce: Pour faire lever plus vite, un commis place sa pâte dans un four à 60 °C. Explique pourquoi c'est une erreur.
+  indice: Température optimale.
+  etapes:
+  - type: methode
+    titre: Optimum
+    texte: La levure travaille au mieux vers 25 à 30 °C.
+  - type: methode
+    titre: Effet
+    texte: 'À 60 °C, la levure meurt : la fermentation s''arrête.'
+  - type: conc
+    titre: Correction
+    texte: <mark>Il faut une chaleur douce, pas un four chaud, pour faire pousser une pâte.</mark>

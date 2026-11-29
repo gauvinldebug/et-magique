@@ -1,0 +1,76 @@
+exercices:
+- titre: Relier situation et zone
+  difficulte: 1
+  type: application
+  enonce: 'Quelle zone est sollicitée : a) ranger des cartons sur une étagère au-dessus de la tête ; b) émincer des oignons pendant une heure ; c) soulever un sac de 25 kg depuis le sol, dos penché ?'
+  indice: Épaule, poignet, dos.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Épaule.
+  - type: methode
+    titre: b
+    texte: Poignet, main, coude.
+  - type: methode
+    titre: c
+    texte: Bas du dos.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Épaule, poignet et coude, dos.</mark>
+- titre: Calculer une charge cumulée
+  difficulte: 2
+  type: methode
+  enonce: Un plongeur soulève chaque jour 120 piles de 8 kg et 40 bacs de 12 kg. Calcule la masse totale soulevée par jour et sur 5 jours.
+  indice: Additionne.
+  etapes:
+  - type: calcul
+    titre: Piles
+    texte: 120 × 8 = 960 kg.
+  - type: calcul
+    titre: Bacs
+    texte: 40 × 12 = 480 kg.
+  - type: calcul
+    titre: Jour
+    texte: 960 + 480 = 1 440 kg.
+  - type: calcul
+    titre: Semaine
+    texte: 1 440 × 5 = 7 200 kg.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>1,44 tonne par jour, 7,2 tonnes par semaine : des chariots s''imposent.</mark>'
+- titre: Proposer des mesures
+  difficulte: 2
+  type: bac
+  enonce: Un commis de cuisine travaille sur un plan de travail trop bas, dos penché, et range les sacs de farine au sol. Propose des mesures de prévention.
+  indice: Aménagement, équipement, organisation, formation.
+  etapes:
+  - type: methode
+    titre: Aménagement
+    texte: Plan de travail réglé à la bonne hauteur (un peu sous les coudes).
+  - type: methode
+    titre: Rangement
+    texte: Sacs de farine sur une étagère entre hanches et épaules, ou sur chariot.
+  - type: methode
+    titre: Organisation
+    texte: Alternance des tâches et pauses.
+  - type: methode
+    titre: Formation
+    texte: Gestes et postures pour le port des charges.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Relever le plan, ranger à bonne hauteur, alterner les tâches et former.</mark>
+- titre: La douleur qui passe
+  difficulte: 1
+  type: piege
+  enonce: Une serveuse a mal au poignet le soir mais plus le matin ; elle pense que ce n'est rien. Nuance.
+  indice: Signe d'alerte.
+  etapes:
+  - type: methode
+    titre: Signe
+    texte: Une douleur qui disparaît au repos est souvent le premier stade d'un TMS.
+  - type: methode
+    titre: Évolution
+    texte: Sans changement, la douleur devient permanente et la lésion chronique.
+  - type: conc
+    titre: Nuance
+    texte: <mark>Il faut en parler tôt au médecin du travail et adapter les gestes et le poste.</mark>

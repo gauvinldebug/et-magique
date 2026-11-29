@@ -1,0 +1,73 @@
+exercices:
+- titre: Lire un logo
+  difficulte: 1
+  type: application
+  enonce: 'Que signifie : a) le Triman avec une consigne « bac jaune » ; b) le Point vert ; c) une boucle de Möbius avec « 60 % » ?'
+  indice: Logos de tri.
+  etapes:
+  - type: methode
+    titre: a
+    texte: L'emballage se trie, dans le bac jaune.
+  - type: methode
+    titre: b
+    texte: Le fabricant finance la collecte ; ce n'est pas une information de tri.
+  - type: methode
+    titre: c
+    texte: L'emballage contient 60 % de matière recyclée.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Consigne de tri, financement de la collecte, part de matière recyclée.</mark>
+- titre: Économiser l'eau
+  difficulte: 2
+  type: methode
+  enonce: Un rinçage au jet consomme 12 litres par minute pendant 25 minutes par jour. Un nettoyage à la microfibre et au seau consomme 40 litres par jour. Calcule l'économie sur 300 jours.
+  indice: Consommation × durée.
+  etapes:
+  - type: calcul
+    titre: Jet
+    texte: 12 × 25 = 300 litres par jour.
+  - type: calcul
+    titre: Économie par jour
+    texte: 300 − 40 = 260 litres.
+  - type: calcul
+    titre: Sur 300 jours
+    texte: 260 × 300 = 78 000 litres, soit 78 m³.
+  - type: conc
+    titre: Réponse
+    texte: <mark>78 m³ d'eau économisés par an.</mark>
+- titre: Plan d'action environnemental
+  difficulte: 2
+  type: bac
+  enonce: Propose quatre actions pour réduire l'impact environnemental de l'entretien d'une cuisine, en justifiant chacune.
+  indice: Produit, eau, énergie, déchets.
+  etapes:
+  - type: methode
+    titre: Dosage
+    texte: 'Centrale de dilution : fin du surdosage et des rejets inutiles.'
+  - type: methode
+    titre: Produits
+    texte: 'Écolabellisés et concentrés : moins de polluants et d''emballages.'
+  - type: methode
+    titre: Eau et énergie
+    texte: Vapeur et microfibres, eau à la bonne température.
+  - type: methode
+    titre: Déchets
+    texte: Séparateur à graisses entretenu, huiles collectées, tri des biodéchets et des emballages.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Doser juste, choisir des produits responsables, économiser eau et énergie, trier et collecter.</mark>
+- titre: L'huile à l'évier
+  difficulte: 1
+  type: piege
+  enonce: Un commis vide la friteuse dans l'évier « avec beaucoup d'eau chaude pour que ça passe ». Explique le problème.
+  indice: Eaux usées.
+  etapes:
+  - type: methode
+    titre: Canalisations
+    texte: L'huile fige en refroidissant et bouche les canalisations.
+  - type: methode
+    titre: Environnement
+    texte: Elle perturbe le séparateur à graisses et la station d'épuration ; c'est interdit.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les huiles usagées sont stockées dans un bidon et remises à un collecteur spécialisé.</mark>

@@ -1,0 +1,67 @@
+exercices:
+- titre: Choisir une température de couleur
+  difficulte: 1
+  type: application
+  enonce: 'Propose une température de couleur pour : a) une chambre d''hôtel ; b) le poste de dressage en cuisine ; c) un bar d''ambiance.'
+  indice: Chaude ou neutre.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Chaude, vers 2 700 à 3 000 K.
+  - type: methode
+    titre: b
+    texte: Neutre, vers 4 000 K, avec un IRC élevé.
+  - type: methode
+    titre: c
+    texte: Chaude, avec variateur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaude en chambre et au bar, neutre en cuisine.</mark>
+- titre: Calculer avec un COP
+  difficulte: 2
+  type: methode
+  enonce: Un hôtel a besoin de 60 000 kWh de chaleur par an. Compare la consommation électrique d'un chauffage électrique direct (1 kWh électrique donne 1 kWh de chaleur) et d'une pompe à chaleur de COP 3,5. Le kWh coûte 0,20 €.
+  indice: Chaleur / COP.
+  etapes:
+  - type: calcul
+    titre: Électrique direct
+    texte: 60 000 kWh, soit 12 000 €.
+  - type: calcul
+    titre: Pompe à chaleur
+    texte: 60 000 / 3,5 ≈ 17 143 kWh, soit environ 3 429 €.
+  - type: calcul
+    titre: Économie
+    texte: 12 000 − 3 429 ≈ 8 571 € par an.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La pompe à chaleur consomme environ 3,5 fois moins, soit près de 8 600 € d'économie par an.</mark>
+- titre: Argumenter un traitement acoustique
+  difficulte: 2
+  type: bac
+  enonce: Les clients d'un hôtel se plaignent d'entendre leurs voisins et le restaurant se plaint de l'écho en salle. Propose une solution pour chaque problème en distinguant isolant et absorbant.
+  indice: Entre locaux ou dans le local.
+  etapes:
+  - type: methode
+    titre: Chambres
+    texte: 'Problème de passage du son entre locaux : isolation (cloisons doubles, portes isophoniques).'
+  - type: methode
+    titre: Salle
+    texte: 'Problème de réverbération : matériaux absorbants (plafond acoustique, panneaux, rideaux).'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Isoler entre les chambres, absorber dans la salle.</mark>
+- titre: La lampe plus puissante
+  difficulte: 1
+  type: piege
+  enonce: Un gérant pense qu'une ampoule de 60 W éclaire forcément plus qu'une LED de 9 W. Corrige.
+  indice: Watts et lumens.
+  etapes:
+  - type: methode
+    titre: Watts
+    texte: Les watts mesurent l'énergie consommée, pas la lumière émise.
+  - type: methode
+    titre: Lumens
+    texte: Une LED de 9 W peut émettre autant de lumière qu'une ampoule à incandescence de 60 W.
+  - type: conc
+    titre: Correction
+    texte: <mark>On compare la lumière émise (lumens) et l'efficacité (lm/W), pas la puissance.</mark>

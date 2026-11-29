@@ -1,0 +1,85 @@
+exercices:
+- titre: Classer dans les groupes
+  difficulte: 1
+  type: application
+  enonce: 'Classe : lentilles, fromage blanc, pâtes complètes, sardines, compote, huile de colza.'
+  indice: Groupes du PNNS.
+  etapes:
+  - type: methode
+    titre: Lentilles
+    texte: Légumineuses.
+  - type: methode
+    titre: Fromage blanc
+    texte: Produits laitiers.
+  - type: methode
+    titre: Pâtes complètes
+    texte: Féculents.
+  - type: methode
+    titre: Sardines
+    texte: Viandes, poissons, œufs (poisson gras).
+  - type: methode
+    titre: Compote
+    texte: Fruits.
+  - type: methode
+    titre: Huile de colza
+    texte: Matières grasses.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Chaque aliment appartient à un groupe différent : le repas est varié.</mark>'
+- titre: Valeur énergétique d'un plat
+  difficulte: 2
+  type: methode
+  enonce: 'Une portion de 250 g de hachis parmentier contient pour 100 g : 7 g de protéines, 8 g de lipides, 11 g de glucides. Calcule l''énergie de la portion en kcal et en kJ.'
+  indice: Ramener à 250 g.
+  etapes:
+  - type: calcul
+    titre: Protéines
+    texte: 7 × 2,5 = 17,5 g, soit 70 kcal.
+  - type: calcul
+    titre: Lipides
+    texte: 8 × 2,5 = 20 g, soit 180 kcal.
+  - type: calcul
+    titre: Glucides
+    texte: 11 × 2,5 = 27,5 g, soit 110 kcal.
+  - type: calcul
+    titre: Total
+    texte: 70 + 180 + 110 = 360 kcal ; 360 × 4,18 ≈ 1 505 kJ.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 360 kcal, soit 1 505 kJ.</mark>
+- titre: Analyser un plan alimentaire
+  difficulte: 2
+  type: bac
+  enonce: Sur 20 déjeuners, une cantine a servi 3 fois du poisson, 9 fois des crudités, 7 plats frits et 6 desserts pâtissiers riches. Les recommandations demandent au moins 4 poissons, au moins 10 crudités, au plus 4 plats frits, au plus 3 desserts riches. Analyse et propose des corrections.
+  indice: Comparer chaque fréquence.
+  etapes:
+  - type: methode
+    titre: Poisson
+    texte: '3 au lieu d''au moins 4 : insuffisant, ajouter un poisson.'
+  - type: methode
+    titre: Crudités
+    texte: '9 au lieu d''au moins 10 : ajouter une crudité.'
+  - type: methode
+    titre: Plats frits
+    texte: '7 au lieu de 4 au plus : remplacer 3 fritures par des cuissons au four.'
+  - type: methode
+    titre: Desserts
+    texte: '6 au lieu de 3 au plus : remplacer par des fruits crus ou des laitages.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le plan est déséquilibré : plus de poisson et de crudités, moins de fritures et de desserts riches.</mark>'
+- titre: Les 700 calories
+  difficulte: 1
+  type: piege
+  enonce: Un élève affirme qu'un menu de « 700 calories » apporte 0,7 kcal. Corrige.
+  indice: Unités.
+  etapes:
+  - type: methode
+    titre: Usage
+    texte: Dans le langage courant, « calorie » désigne la kilocalorie.
+  - type: methode
+    titre: Valeur
+    texte: Le menu apporte 700 kcal, soit environ 700 × 4,18 ≈ 2 926 kJ.
+  - type: conc
+    titre: Correction
+    texte: <mark>700 « calories » = 700 kcal ≈ 2 900 kJ.</mark>

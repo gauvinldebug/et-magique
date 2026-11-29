@@ -1,0 +1,37 @@
+questions:
+- question: Chez l'adulte, l'obésité correspond à un IMC…
+  choix:
+  - de 30 ou plus
+  - inférieur à 18,5
+  - entre 18,5 et 25
+  - de 10
+  bonne: 0
+  explication: IMC.
+  revoir: cours
+- question: La maladie cœliaque est déclenchée par…
+  choix:
+  - le gluten
+  - le lactose
+  - le sucre
+  - le sel
+  bonne: 0
+  explication: Pathologie.
+  revoir: cours
+- question: L'intolérance au lactose est due…
+  choix:
+  - à un manque de lactase
+  - à une allergie
+  - à un excès de calcium
+  - à un virus
+  bonne: 0
+  explication: Mécanisme.
+  revoir: cours
+- question: Le projet d'accueil individualisé sert à…
+  choix:
+  - organiser l'accueil d'un enfant malade ou allergique
+  - calculer les salaires
+  - réserver une chambre
+  - fixer les prix
+  bonne: 0
+  explication: Adaptation.
+  revoir: cours

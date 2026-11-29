@@ -1,0 +1,37 @@
+questions:
+- question: Le plan de maîtrise sanitaire comprend…
+  choix:
+  - BPH, HACCP et traçabilité
+  - seulement le menu
+  - les fiches de paie
+  - la carte des vins
+  bonne: 0
+  explication: PMS.
+  revoir: cours
+- question: Un point critique (CCP) est…
+  choix:
+  - une étape où la maîtrise d'un danger est indispensable
+  - une erreur de facture
+  - un appareil de cuisson
+  - une zone de la salle
+  bonne: 0
+  explication: HACCP.
+  revoir: cours
+- question: Les surgelés se conservent à…
+  choix:
+  - −18 °C ou moins
+  - 0 °C
+  - +4 °C
+  - −5 °C
+  bonne: 0
+  explication: Chaîne du froid.
+  revoir: cours
+- question: Accepter une livraison entraîne…
+  choix:
+  - un transfert de responsabilité
+  - un remboursement automatique
+  - une fermeture
+  - un contrôle officiel
+  bonne: 0
+  explication: Réception.
+  revoir: cours

@@ -17,7 +17,7 @@ const a = (m: (typeof MATIERES)[number], niv: string[]) => (m.niveaux ?? TOUS).s
 const DOSSIERS = [
   { id: 'college', nom: 'Collège', sous: '6e à 3e' },
   { id: 'lycee', nom: 'Lycée général', sous: '2de à Tle' },
-  { id: 'techno', nom: 'Voie technologique', bientot: true, etiq: 'En partie', texte: 'STMG, STI2D, ST2S, STL et STD2A sont en ligne. STHR est en cours, S2TMD arrivera plus tard.' },
+  { id: 'techno', nom: 'Voie technologique', bientot: true, etiq: 'En partie', texte: 'STMG, STI2D, ST2S, STL, STD2A et STHR sont en ligne. S2TMD arrivera plus tard.' },
   { id: 'pro', nom: 'Voie professionnelle', bientot: true, texte: 'les enseignements généraux du bac pro arriveront plus tard.' },
   { id: 'agricole', nom: 'Lycée agricole', bientot: true, texte: 'la biologie-écologie et les matières des lycées agricoles arriveront plus tard.' },
 ];
@@ -37,9 +37,8 @@ const tronc = MATIERES.filter((m) => !m.voie && !m.specialite && a(m, ['seconde'
 const VOIES: Record<string, { communes: string[]; series: { nom: string; long: string; matieres: string[] }[]; note: string }> = {
   techno: {
     communes: ['francais', 'histoire', 'anglais', 'espagnol', 'allemand', 'maths', 'philosophie'],
-    note: 'STMG, ST2S, STI2D, STL, STD2A et les maths de la voie technologique (1re et Tle) sont en ligne. Le français, l\'histoire-géo, les langues et la philosophie suivent presque le programme de la voie générale.',
+    note: 'STMG, ST2S, STI2D, STL, STD2A, STHR et les maths de la voie technologique (1re et Tle) sont en ligne. Le français, l\'histoire-géo, les langues et la philosophie suivent presque le programme de la voie générale.',
     series: [
-      { nom: 'STHR', long: 'Hôtellerie et restauration', matieres: ['Enseignement scientifique alimentation-environnement'] },
       { nom: 'S2TMD', long: 'Théâtre, musique et danse', matieres: ['Culture et sciences artistiques', 'Pratique artistique'] },
     ],
   },

@@ -1649,5 +1649,17 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'developpement-des-micro-organismes-et-conservation', titre: 'Empêcher les microbes de se multiplier' },
       { slug: 'parasites-alimentaires-et-prevention', titre: 'Les vers et parasites cachés dans l\'assiette' },
     ],
+    terminale: [
+      { slug: 'chauffage-climatisation-eclairage-et-acoustique', titre: 'Bien choisir ses équipements d\'ambiance' },
+      { slug: 'gestes-postures-et-troubles-musculo-squelettiques', titre: 'Travailler sans s\'abîmer le corps' },
+      { slug: 'pratiques-alimentaires-et-esprit-critique', titre: 'Végétarien, sans gluten, hyperprotéiné : démêler le vrai' },
+      { slug: 'besoins-nutritionnels-et-menu-equilibre', titre: 'Composer un menu qui couvre les besoins' },
+      { slug: 'desequilibres-alimentaires-pathologies-et-intolerances', titre: 'Quand l\'alimentation abîme la santé' },
+      { slug: 'risques-toxiques-dja-et-allergies-alimentaires', titre: 'Quand un aliment devient toxique ou allergisant' },
+      { slug: 'fermentations-alcoolique-et-lactique', titre: 'Les micro-organismes qui travaillent pour le cuisinier' },
+      { slug: 'qualite-sanitaire-reglementation-et-tracabilite', titre: 'Garantir des repas sûrs, de la livraison à l\'assiette' },
+      { slug: 'nettoyage-desinfection-et-bionettoyage', titre: 'Nettoyer, désinfecter, et le prouver' },
+      { slug: 'entretien-des-locaux-impact-environnemental-et-dechets', titre: 'Nettoyer sans polluer, trier ce qu\'on jette' },
+    ],
   },
 };
