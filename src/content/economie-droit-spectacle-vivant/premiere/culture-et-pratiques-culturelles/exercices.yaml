@@ -1,0 +1,67 @@
+exercices:
+- titre: Quel sens du mot ?
+  difficulte: 1
+  type: application
+  enonce: Dans chaque phrase, le mot culture est-il pris au sens sociologique ou au sens courant ? a) « Il manque de culture, il n'a jamais lu Victor Hugo. » b) « La culture d'entreprise de cette compagnie valorise l'entraide. » c) « Le bac vérifie une culture générale. »
+  indice: Décrire ou hiérarchiser ?
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Sens courant : on juge à partir d''œuvres reconnues.'
+  - type: methode
+    titre: b
+    texte: 'Sens sociologique : normes et valeurs partagées par un groupe.'
+  - type: methode
+    titre: c
+    texte: 'Sens courant : un ensemble de savoirs reconnus.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) courant, b) sociologique, c) courant.</mark>
+- titre: Consommation ou participation
+  difficulte: 1
+  type: application
+  enonce: 'Classe : chanter dans une chorale, écouter un album en streaming, assister à un ballet, monter une pièce avec des amis, visiter une exposition.'
+  indice: Recevoir ou faire.
+  etapes:
+  - type: methode
+    titre: Consommation
+    texte: Écouter un album, assister à un ballet, visiter une exposition.
+  - type: methode
+    titre: Participation
+    texte: Chanter dans une chorale, monter une pièce.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois consommations, deux participations (pratiques amateurs).</mark>
+- titre: Critiquer une enquête
+  difficulte: 2
+  type: methode
+  enonce: Une enquête indique que 40 % des personnes interrogées déclarent avoir lu au moins dix livres dans l'année. Donne deux raisons de rester prudent avant de conclure.
+  indice: Déclaration, échantillon.
+  etapes:
+  - type: methode
+    titre: Déclaration
+    texte: Les personnes peuvent surestimer une pratique valorisée comme la lecture.
+  - type: methode
+    titre: Échantillon
+    texte: Il faut vérifier que l'échantillon est représentatif et connaître la question exacte posée.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Biais de déclaration et qualité de l'échantillon.</mark>
+- titre: Argumenter
+  difficulte: 3
+  type: bac
+  enonce: En une dizaine de lignes, montre qu'un élève qui écoute du rap, joue de la guitare et ne va jamais au théâtre a bien une culture.
+  indice: Utilise le sens sociologique.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: Au sens sociologique, la culture regroupe les goûts, savoirs et codes partagés par un groupe.
+  - type: methode
+    titre: Application
+    texte: Le rap suppose des références, un vocabulaire, une connaissance des artistes ; la guitare est une pratique amateur, donc une participation.
+  - type: methode
+    titre: Nuance
+    texte: Au sens courant, ses pratiques sont moins reconnues que le théâtre, mais ce classement est social, pas naturel.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Il possède une culture ; seule sa place dans la hiérarchie des pratiques diffère.</mark>

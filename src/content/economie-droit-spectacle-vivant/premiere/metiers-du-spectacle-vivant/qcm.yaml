@@ -1,0 +1,37 @@
+questions:
+- question: 'Un régisseur lumière exerce un métier :'
+  choix:
+  - technique
+  - administratif
+  - artistique d'interprète
+  - juridique
+  bonne: 0
+  explication: Il fait fonctionner la lumière du spectacle.
+  revoir: cours
+- question: 'La pluriactivité désigne :'
+  choix:
+  - le fait d'exercer dans plusieurs champs d'activité
+  - le fait de jouer plusieurs rôles dans une pièce
+  - le travail de nuit
+  - le chômage
+  bonne: 0
+  explication: 'Exemple : interpréter et enseigner.'
+  revoir: cours
+- question: 'Les étapes de réalisation d''un spectacle sont :'
+  choix:
+  - création, production, diffusion
+  - écriture, impression, vente
+  - achat, stockage, revente
+  - casting, tournage, montage
+  bonne: 0
+  explication: Elles se chevauchent souvent.
+  revoir: cours
+- question: 'L''économie de projet signifie que :'
+  choix:
+  - les équipes se forment pour un projet puis se dissolvent
+  - chaque artiste a un CDI à vie
+  - les spectacles sont produits en série
+  - les projets sont décidés par l'État
+  bonne: 0
+  explication: D'où l'importance du réseau.
+  revoir: cours

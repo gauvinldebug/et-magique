@@ -1,0 +1,37 @@
+questions:
+- question: 'La plupart des entreprises de spectacle vivant sont :'
+  choix:
+  - de très petites entreprises
+  - de grandes multinationales
+  - des ministères
+  - des banques
+  bonne: 0
+  explication: Moins de 10 salariés permanents dans l'immense majorité des cas.
+  revoir: cours
+- question: 'La production consiste à :'
+  choix:
+  - réunir les moyens pour que le spectacle existe
+  - écrire le texte
+  - vendre les billets au guichet
+  - applaudir
+  bonne: 0
+  explication: Financement, contrats, planning, salaires.
+  revoir: cours
+- question: 'Une compagnie associative subventionnée est :'
+  choix:
+  - une structure privée non lucrative
+  - une entreprise publique
+  - une société commerciale
+  - un ministère
+  bonne: 0
+  explication: Le statut est associatif, le financement en partie public.
+  revoir: cours
+- question: 'Un centre dramatique national est :'
+  choix:
+  - un lieu labellisé par l'État
+  - une société de droits d'auteur
+  - un syndicat
+  - une école de commerce
+  bonne: 0
+  explication: Les labels sont attribués par le ministère de la Culture.
+  revoir: cours

@@ -1,0 +1,79 @@
+exercices:
+- titre: Quelle catégorie ?
+  difficulte: 1
+  type: application
+  enonce: 'Dans quelle catégorie se déclare : a) un théâtre municipal qui gère sa salle ; b) une compagnie de danse qui produit ses pièces ; c) un festival qui accueille des spectacles achetés ?'
+  indice: 1, 2 ou 3.
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Catégorie 1 : exploitant de lieu.'
+  - type: methode
+    titre: b
+    texte: 'Catégorie 2 : producteur.'
+  - type: methode
+    titre: c
+    texte: 'Catégorie 3 : diffuseur.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>1, 2, 3.</mark>
+- titre: Nommer le contrat
+  difficulte: 2
+  type: methode
+  enonce: a) Un théâtre prête sa salle et garde 40 % des recettes, la compagnie 60 %. b) Trois scènes nationales apportent chacune 20 000 euros à une création. c) Un festival achète un concert 8 000 euros.
+  indice: Coréalisation, coproduction, cession.
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Coréalisation : partage des recettes.'
+  - type: methode
+    titre: b
+    texte: 'Coproduction : financement commun.'
+  - type: methode
+    titre: c
+    texte: 'Cession : prix fixe.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Coréalisation, coproduction, cession.</mark>
+- titre: Comparer deux contrats
+  difficulte: 2
+  type: application
+  enonce: Une compagnie hésite entre une cession à 3 000 euros et une coréalisation à 70 % des recettes. La salle a 250 places à 15 euros et devrait être remplie à 80 %. Quel contrat lui rapporte le plus ? Quel risque prend-elle ?
+  indice: Calcule la recette prévisible.
+  etapes:
+  - type: calcul
+    titre: Recettes
+    texte: 250 × 0,8 × 15 = 3 000 euros.
+  - type: calcul
+    titre: Coréalisation
+    texte: 70 % de 3 000 = 2 100 euros.
+  - type: methode
+    titre: Comparaison
+    texte: La cession rapporte 3 000 euros, sûrs.
+  - type: methode
+    titre: Risque
+    texte: En coréalisation, la compagnie dépend de la fréquentation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La cession rapporte plus et sans risque ; la coréalisation ne serait intéressante qu'avec une salle presque pleine.</mark>
+- titre: Organiser un concert
+  difficulte: 3
+  type: bac
+  enonce: Une association de lycéens veut organiser un concert payant avec un groupe professionnel dans une salle de 400 places. Liste les obligations à respecter.
+  indice: Déclaration, artistes, sécurité, assurance, droits.
+  etapes:
+  - type: methode
+    titre: Déclaration
+    texte: 'Moins de six représentations par an : organisateur occasionnel, sans déclaration d''entrepreneur.'
+  - type: methode
+    titre: Artistes
+    texte: Déclarer et payer les musiciens par le GUSO, ou acheter le concert à leur producteur par un contrat de cession.
+  - type: methode
+    titre: Sécurité
+    texte: Salle autorisée comme ERP, jauge respectée, service de sécurité, niveau sonore limité, protections auditives.
+  - type: methode
+    titre: Assurance et droits
+    texte: Responsabilité civile ; déclaration du concert à la SACEM pour les droits d'auteur.
+  - type: conc
+    titre: Conclusion
+    texte: '<mark>Artistes, sécurité, assurance et droits d''auteur : quatre obligations même pour un organisateur occasionnel.</mark>'

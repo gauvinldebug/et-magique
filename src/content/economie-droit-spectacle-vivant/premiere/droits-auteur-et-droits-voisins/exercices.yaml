@@ -1,0 +1,70 @@
+exercices:
+- titre: Droit moral ou patrimonial ?
+  difficulte: 1
+  type: application
+  enonce: Quel droit est en jeu ? a) un metteur en scène coupe la fin d'une pièce contre l'avis de l'auteur ; b) un théâtre joue une pièce sans autorisation ni paiement ; c) une affiche oublie le nom du chorégraphe.
+  indice: Respect, représentation, paternité.
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Droit moral : respect de l''intégrité de l''œuvre.'
+  - type: methode
+    titre: b
+    texte: 'Droit patrimonial : droit de représentation.'
+  - type: methode
+    titre: c
+    texte: 'Droit moral : paternité.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Moral, patrimonial, moral.</mark>
+- titre: Domaine public
+  difficulte: 2
+  type: application
+  enonce: Un compositeur est mort en 1950. En quelle année ses œuvres sont-elles entrées dans le domaine public ? Une orchestration nouvelle de ses œuvres réalisée en 2020 est-elle libre ?
+  indice: 70 ans après la mort, à partir du 1er janvier suivant.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: '1950 + 70 = 2020 : entrée dans le domaine public le 1er janvier 2021.'
+  - type: methode
+    titre: Orchestration
+    texte: C'est une œuvre nouvelle protégée au profit de son auteur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Domaine public depuis 2021 ; l'orchestration de 2020 reste protégée.</mark>
+- titre: Quel organisme ?
+  difficulte: 2
+  type: methode
+  enonce: À quel organisme s'adresser ? a) un festival programme des chansons ; b) un théâtre joue une pièce d'une autrice vivante ; c) des musiciens d'orchestre veulent percevoir leurs droits sur la diffusion d'un enregistrement.
+  indice: SACEM, SACD, SPEDIDAM.
+  etapes:
+  - type: methode
+    titre: a
+    texte: SACEM.
+  - type: methode
+    titre: b
+    texte: SACD.
+  - type: methode
+    titre: c
+    texte: SPEDIDAM (artistes-interprètes).
+  - type: conc
+    titre: Réponse
+    texte: <mark>SACEM, SACD, SPEDIDAM.</mark>
+- titre: Le numérique et les droits
+  difficulte: 3
+  type: bac
+  enonce: Montre que le numérique est à la fois une menace et une chance pour la rémunération des créateurs et interprètes.
+  indice: Piratage, streaming, plateformes, captations.
+  etapes:
+  - type: methode
+    titre: Menace
+    texte: Copie illégale facile, revenus de la musique enregistrée fortement baissés dans les années 2000 ; rémunération par écoute très faible en streaming.
+  - type: methode
+    titre: Chance
+    texte: Diffusion mondiale, nouvelles sources de revenus (streaming, captations), plateformes obligées de négocier depuis la directive de 2019.
+  - type: methode
+    titre: Régulation
+    texte: Hadopi puis Arcom, gestion collective adaptée au numérique.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le numérique élargit la diffusion ; la régulation décide si les créateurs en profitent.</mark>

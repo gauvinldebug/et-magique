@@ -1,0 +1,37 @@
+questions:
+- question: 'La fatalité des coûts a été formulée par :'
+  choix:
+  - Baumol et Bowen
+  - Bourdieu et Passeron
+  - Malraux et Lang
+  - Marx et Engels
+  bonne: 0
+  explication: Deux économistes américains, en 1966.
+  revoir: cours
+- question: 'Elle repose principalement sur :'
+  choix:
+  - une productivité du travail stagnante
+  - des salaires d'artistes trop élevés
+  - l'absence de public
+  - la gratuité des spectacles
+  bonne: 0
+  explication: Les salaires suivent l'économie, la productivité ne bouge pas.
+  revoir: cours
+- question: Pourquoi ne pas simplement augmenter le prix des billets ?
+  choix:
+  - la demande est sensible au prix
+  - c'est interdit par la loi
+  - les billets sont gratuits
+  - les artistes refusent
+  bonne: 0
+  explication: 'Élasticité-prix : le public diminue.'
+  revoir: cours
+- question: 'La coproduction est une stratégie de :'
+  choix:
+  - gains de productivité par partage des coûts
+  - hausse des prix
+  - réduction du public
+  - suppression des répétitions
+  bonne: 0
+  explication: Plusieurs lieux partagent le coût de création.
+  revoir: cours

@@ -1,0 +1,73 @@
+exercices:
+- titre: Dater et attribuer
+  difficulte: 1
+  type: application
+  enonce: 'Associe chaque mesure à son auteur : création du festival d''Avignon, ministère des Affaires culturelles, Fête de la musique, premiers centres dramatiques nationaux.'
+  indice: Vilar, Malraux, Lang, Jeanne Laurent.
+  etapes:
+  - type: methode
+    titre: Avignon
+    texte: Jean Vilar, 1947.
+  - type: methode
+    titre: Ministère
+    texte: André Malraux, 1959.
+  - type: methode
+    titre: Fête de la musique
+    texte: Jack Lang, 1982.
+  - type: methode
+    titre: CDN
+    texte: Jeanne Laurent, à partir de 1946.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Vilar, Malraux, Lang, Laurent.</mark>
+- titre: Quel objectif ?
+  difficulte: 1
+  type: application
+  enonce: Quel objectif de politique culturelle illustre chaque action ? a) restaurer une église romane ; b) financer la résidence d'un chorégraphe ; c) offrir des places à 5 euros aux lycéens.
+  indice: Patrimoine, création, accès.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Protection du patrimoine.
+  - type: methode
+    titre: b
+    texte: Aide à la création.
+  - type: methode
+    titre: c
+    texte: Démocratisation de l'accès.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Patrimoine, création, accès.</mark>
+- titre: Deux logiques
+  difficulte: 2
+  type: methode
+  enonce: Explique la différence entre démocratisation de la culture et démocratie culturelle avec un exemple pour chacune.
+  indice: Offre légitime ou reconnaissance des pratiques.
+  etapes:
+  - type: methode
+    titre: Démocratisation de la culture
+    texte: 'Faire accéder le plus grand nombre aux œuvres reconnues : maisons de la culture de Malraux.'
+  - type: methode
+    titre: Démocratie culturelle
+    texte: 'Reconnaître et soutenir la diversité des pratiques : Fête de la musique, soutien au hip-hop.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'une diffuse les grandes œuvres, l'autre élargit ce qui compte comme culture.</mark>
+- titre: Bilan de la démocratisation
+  difficulte: 3
+  type: bac
+  enonce: « Soixante ans de politique culturelle n'ont pas démocratisé la culture. » Discute cette affirmation.
+  indice: Offre, publics, diversité, EAC.
+  etapes:
+  - type: methode
+    titre: Arguments pour
+    texte: La fréquentation des théâtres et des concerts classiques reste très liée au diplôme ; les publics ont peu changé socialement (Donnat).
+  - type: methode
+    titre: Arguments contre
+    texte: L'offre est présente sur tout le territoire ; la diversité culturelle reconnue s'est accrue ; les pratiques amateurs ont progressé ; l'école fait rencontrer les œuvres à tous.
+  - type: methode
+    titre: Ouverture
+    texte: La médiation et l'éducation artistique sont aujourd'hui les leviers privilégiés.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Succès pour l'offre et la diversité, résultats limités sur la composition sociale des publics.</mark>

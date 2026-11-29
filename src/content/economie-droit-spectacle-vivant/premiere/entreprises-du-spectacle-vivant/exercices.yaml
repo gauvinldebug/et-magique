@@ -1,0 +1,76 @@
+exercices:
+- titre: Identifier la fonction
+  difficulte: 1
+  type: application
+  enonce: Quelle fonction remplit chacun ? a) un chorégraphe répète une pièce avec ses danseurs ; b) un tourneur organise vingt dates d'un concert ; c) une salle programme sa saison.
+  indice: Création, production, diffusion.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Création.
+  - type: methode
+    titre: b
+    texte: Production (et diffusion de la tournée).
+  - type: methode
+    titre: c
+    texte: Diffusion.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Création, production, diffusion.</mark>
+- titre: Classer par statut
+  difficulte: 1
+  type: application
+  enonce: 'Classe : la Comédie-Française, une compagnie de théâtre associative, un théâtre privé parisien organisé en société, un festival associatif.'
+  indice: Public, privé non lucratif, privé lucratif.
+  etapes:
+  - type: methode
+    titre: Public
+    texte: La Comédie-Française (établissement public).
+  - type: methode
+    titre: Privé non lucratif
+    texte: La compagnie et le festival associatifs.
+  - type: methode
+    titre: Privé lucratif
+    texte: Le théâtre privé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1 public, 2 associatifs, 1 commercial.</mark>
+- titre: Modèle économique
+  difficulte: 2
+  type: methode
+  enonce: Compare les ressources d'une scène nationale et d'un théâtre privé. Pourquoi sont-elles différentes ?
+  indice: Missions, statut.
+  etapes:
+  - type: methode
+    titre: Scène nationale
+    texte: Subventions majoritaires, missions de service public (création, publics variés).
+  - type: methode
+    titre: Théâtre privé
+    texte: Billetterie majoritaire, recherche de rentabilité.
+  - type: methode
+    titre: Raison
+    texte: Le label impose des missions qui ne seraient pas rentables seules.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Subventions d'un côté, recettes propres de l'autre, selon les missions.</mark>
+- titre: Analyser une structure
+  difficulte: 3
+  type: bac
+  enonce: La compagnie Z est une association avec 3 salariés permanents. Elle crée un spectacle par an, l'a joué 45 fois l'an dernier dans des salles qui l'ont acheté, et reçoit une aide de la région. Analyse-la selon les trois critères et explique son modèle économique.
+  indice: Taille, fonction, statut, ressources.
+  etapes:
+  - type: methode
+    titre: Taille
+    texte: TPE (3 permanents), avec des intermittents engagés pour chaque projet.
+  - type: methode
+    titre: Fonction
+    texte: Création et production ; la diffusion est assurée par les salles qui achètent.
+  - type: methode
+    titre: Statut
+    texte: Privé non lucratif (association).
+  - type: methode
+    titre: Ressources
+    texte: Ventes de spectacles et aide régionale.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Petite structure de création, financée par les ventes et l'argent public.</mark>

@@ -1,0 +1,37 @@
+questions:
+- question: Lequel est un bien culturel reproductible ?
+  choix:
+  - un album de musique
+  - une représentation de ballet
+  - un château
+  - un tableau original
+  bonne: 0
+  explication: On peut en fabriquer de nombreux exemplaires identiques.
+  revoir: cours
+- question: 'Le spectacle vivant :'
+  choix:
+  - fait exception aux industries culturelles
+  - est une industrie de série
+  - est un bien non reproductible
+  - ne crée pas d'emplois
+  bonne: 0
+  explication: Chaque représentation doit être rejouée.
+  revoir: cours
+- question: 'Le poids direct de la culture dans la valeur ajoutée française est d''environ :'
+  choix:
+  - 2 à 2,5 %
+  - 20 %
+  - 0,01 %
+  - 50 %
+  bonne: 0
+  explication: Ordre de grandeur mesuré par le ministère de la Culture.
+  revoir: cours
+- question: 'Parmi les déterminants des dépenses culturelles :'
+  choix:
+  - le prix, la fréquentation, les dépenses publiques
+  - la météo seule
+  - le nombre d'artistes célèbres
+  - la taille des salles uniquement
+  bonne: 0
+  explication: Ce sont les trois déterminants au programme.
+  revoir: cours

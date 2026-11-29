@@ -1,0 +1,70 @@
+exercices:
+- titre: Classer des métiers
+  difficulte: 1
+  type: application
+  enonce: 'Classe : régisseur son, chargée de diffusion, chorégraphe, costumière, médiateur culturel, chanteuse lyrique.'
+  indice: Artistique, technique, administratif.
+  etapes:
+  - type: methode
+    titre: Artistique
+    texte: Chorégraphe, chanteuse lyrique.
+  - type: methode
+    titre: Technique
+    texte: Régisseur son, costumière.
+  - type: methode
+    titre: Administratif
+    texte: Chargée de diffusion, médiateur culturel.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux métiers dans chaque famille.</mark>
+- titre: Polyvalence ou pluriactivité ?
+  difficulte: 2
+  type: methode
+  enonce: a) Un batteur joue dans trois groupes et donne des cours dans une école de musique. b) Une comédienne joue et assure la communication de sa compagnie.
+  indice: Plusieurs champs ou plusieurs fonctions dans le même projet ?
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Pluriactivité : interprétation et enseignement.'
+  - type: methode
+    titre: b
+    texte: 'Polyvalence : deux fonctions dans un même projet.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) pluriactivité, b) polyvalence.</mark>
+- titre: Les étapes
+  difficulte: 2
+  type: application
+  enonce: 'Range dans l''ordre et nomme l''étape : vente du spectacle à une scène nationale, répétitions, recherche de coproducteurs, tournée, écriture du texte.'
+  indice: Création, production, diffusion.
+  etapes:
+  - type: methode
+    titre: Création
+    texte: Écriture du texte, répétitions.
+  - type: methode
+    titre: Production
+    texte: Recherche de coproducteurs.
+  - type: methode
+    titre: Diffusion
+    texte: Vente à une scène nationale, tournée.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Écriture, coproducteurs, répétitions, vente, tournée (création et production se chevauchent).</mark>
+- titre: Économie de projet
+  difficulte: 3
+  type: bac
+  enonce: Explique pourquoi le réseau est indispensable pour un technicien du spectacle et comment le numérique modifie sa recherche de travail.
+  indice: Projets temporaires, réputation, outils en ligne.
+  etapes:
+  - type: methode
+    titre: Projets
+    texte: 'Chaque contrat dure le temps d''un projet : il faut sans cesse trouver le suivant.'
+  - type: methode
+    titre: Réseau
+    texte: Les embauches passent par la recommandation et la réputation auprès des régisseurs et compagnies.
+  - type: methode
+    titre: Numérique
+    texte: Annonces en ligne, profils professionnels, groupes de discussion entre techniciens.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le réseau assure la continuité d'une carrière faite de projets courts.</mark>

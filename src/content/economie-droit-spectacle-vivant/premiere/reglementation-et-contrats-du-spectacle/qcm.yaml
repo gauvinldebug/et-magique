@@ -1,0 +1,37 @@
+questions:
+- question: 'La catégorie 2 de la déclaration d''entrepreneur concerne :'
+  choix:
+  - les producteurs
+  - les exploitants de lieux
+  - les diffuseurs
+  - les spectateurs
+  bonne: 0
+  explication: Les producteurs et entrepreneurs de tournées.
+  revoir: cours
+- question: 'Dans un contrat de cession, l''employeur des artistes est :'
+  choix:
+  - le producteur
+  - l'organisateur
+  - le public
+  - la SACEM
+  bonne: 0
+  explication: L'organisateur achète un spectacle clé en main.
+  revoir: cours
+- question: 'Un organisateur occasionnel peut organiser sans déclaration :'
+  choix:
+  - jusqu'à six représentations par an
+  - un nombre illimité de spectacles
+  - un seul spectacle dans sa vie
+  - aucun spectacle
+  bonne: 0
+  explication: Au-delà, il doit se déclarer.
+  revoir: cours
+- question: 'La commission de sécurité :'
+  choix:
+  - vérifie la conformité des lieux recevant du public
+  - fixe le prix des billets
+  - choisit les spectacles
+  - paie les artistes
+  bonne: 0
+  explication: Elle donne un avis avant l'ouverture et lors de visites régulières.
+  revoir: cours

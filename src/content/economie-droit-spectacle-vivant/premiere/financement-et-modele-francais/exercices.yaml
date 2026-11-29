@@ -1,0 +1,67 @@
+exercices:
+- titre: Qui fait quoi ?
+  difficulte: 1
+  type: application
+  enonce: Produire, financer ou réguler ? a) une ville verse 100 000 euros à son festival ; b) l'Opéra national de Paris monte une nouvelle production ; c) la loi impose des quotas de chansons francophones à la radio.
+  indice: Trois rôles du public.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Financer.
+  - type: methode
+    titre: b
+    texte: Produire.
+  - type: methode
+    titre: c
+    texte: Réguler.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Financer, produire, réguler.</mark>
+- titre: Calculer un coût de mécénat
+  difficulte: 2
+  type: application
+  enonce: Une entreprise donne 20 000 euros à un orchestre. Avec la réduction d'impôt de 60 %, combien lui coûte réellement ce don ?
+  indice: 20 000 × (1 − 0,6).
+  etapes:
+  - type: calcul
+    titre: Réduction
+    texte: 20 000 × 0,6 = 12 000 euros.
+  - type: calcul
+    titre: Coût réel
+    texte: 20 000 − 12 000 = 8 000 euros.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>8 000 euros : l''État prend en charge 60 % du don.</mark>'
+- titre: Mécénat ou parrainage
+  difficulte: 2
+  type: methode
+  enonce: Une banque finance un concert et obtient son logo sur toutes les affiches et 200 places gratuites pour ses clients, d'une valeur proche de son apport. Est-ce du mécénat ?
+  indice: Contrepartie équivalente ?
+  etapes:
+  - type: methode
+    titre: Critère
+    texte: Le mécénat suppose une contrepartie nettement inférieure au don.
+  - type: methode
+    titre: Analyse
+    texte: 'Ici, la visibilité et les places valent presque l''apport : c''est une opération commerciale.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il s'agit plutôt de parrainage (sponsoring), pas de mécénat.</mark>
+- titre: Comparer deux modèles
+  difficulte: 3
+  type: bac
+  enonce: Compare le financement du spectacle vivant en France et aux États-Unis. Quels avantages et quels risques pour chaque modèle ?
+  indice: Public ou privé, stabilité, liberté.
+  etapes:
+  - type: methode
+    titre: France
+    texte: 'Financement public majoritaire : stabilité, missions de service public, accès large ; risque de dépendance aux choix politiques et aux budgets.'
+  - type: methode
+    titre: États-Unis
+    texte: 'Dons privés majoritaires encouragés fiscalement : autonomie vis-à-vis de l''État ; risque de dépendance aux goûts des donateurs et d''inégalités entre territoires.'
+  - type: methode
+    titre: Point commun
+    texte: 'Dans les deux cas, l''État intervient : directement en France, par la fiscalité aux États-Unis.'
+  - type: conc
+    titre: Conclusion
+    texte: '<mark>Deux modèles, deux dépendances : politique d''un côté, donateurs de l''autre.</mark>'
