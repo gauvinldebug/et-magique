@@ -1,0 +1,61 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Fela Kuti, Bob Marley, Khaled, Bartók, label Fania ; à : collecte de chants paysans, raï, afrobeat, salsa, reggae.'
+  indice: Cinq repères.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Fela Kuti : afrobeat ; Bob Marley : reggae ; Khaled : raï ; Bartók : collecte de chants paysans ; Fania : salsa.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq associations.</mark>
+- titre: Exotisme ou ethnomusicologie ?
+  difficulte: 2
+  type: methode
+  enonce: Compare la démarche de Bizet dans Carmen et celle de Bartók face aux musiques populaires.
+  indice: Imaginer ou enquêter.
+  etapes:
+  - type: methode
+    titre: Bizet
+    texte: Il évoque une Espagne rêvée, avec des danses stylisées et des couleurs typiques ; il n'a pas voyagé en Espagne pour l'écrire.
+  - type: methode
+    titre: Bartók
+    texte: Il enregistre des chants sur le terrain, les transcrit et les étudie, puis en tire un langage personnel.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un ailleurs imaginé d'un côté, une enquête de terrain de l'autre.</mark>
+- titre: Protéger la diversité
+  difficulte: 2
+  type: application
+  enonce: Présente deux outils qui protègent la diversité musicale, l'un français, l'autre international.
+  indice: Une loi, une convention.
+  etapes:
+  - type: methode
+    titre: France
+    texte: La loi de 1994 impose aux radios au moins 40 % de chansons d'expression française.
+  - type: methode
+    titre: Monde
+    texte: La convention de l'Unesco de 2005 protège la diversité des expressions culturelles ; celle de 2003 sauvegarde le patrimoine immatériel.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quotas radio et conventions de l'Unesco.</mark>
+- titre: Dissertation
+  difficulte: 3
+  type: bac
+  enonce: « La mondialisation menace-t-elle l'identité des musiques ? » Propose un plan argumenté avec des exemples précis.
+  indice: Thèse, antithèse, dépassement.
+  etapes:
+  - type: methode
+    titre: I
+    texte: 'Une menace réelle : domination des majors et des plateformes, formats standardisés, musiques anglophones.'
+  - type: methode
+    titre: II
+    texte: 'Mais une chance : reggae, raï, K-pop deviennent mondiaux et renforcent l''identité de leurs communautés.'
+  - type: methode
+    titre: III
+    texte: Une identité toujours en mouvement, à protéger par des politiques (quotas, Unesco) et par des échanges respectueux.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La mondialisation transforme les identités plus qu'elle ne les efface.</mark>

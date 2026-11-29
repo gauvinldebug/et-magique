@@ -1,0 +1,70 @@
+exercices:
+- titre: Pour elle-même ou fonctionnelle ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe : concert à la Philharmonie, jingle d''une marque de café, album en streaming, musique d''un supermarché, signal sonore d''une gare, festival de jazz.'
+  indice: Quelle finalité ?
+  etapes:
+  - type: methode
+    titre: Pour elle-même
+    texte: Concert, album en streaming, festival de jazz.
+  - type: methode
+    titre: Fonctionnelle
+    texte: Jingle, musique de supermarché, signal sonore de gare.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois et trois.</mark>
+- titre: Les droits
+  difficulte: 2
+  type: piege
+  enonce: Un chanteur interprète une chanson écrite et composée par une autre personne. Qui touche les droits d'auteur ? Qui touche des droits voisins ?
+  indice: Auteur ou interprète.
+  etapes:
+  - type: methode
+    titre: Droits d'auteur
+    texte: L'auteur des paroles et le compositeur, via la Sacem.
+  - type: methode
+    titre: Droits voisins
+    texte: Le chanteur interprète et le producteur de l'enregistrement.
+  - type: piege
+    titre: Erreur fréquente
+    texte: Croire que l'interprète touche des droits d'auteur sur une chanson qu'il n'a pas écrite.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Auteur et compositeur d'un côté, interprète et producteur de l'autre.</mark>
+- titre: Le streaming au prorata
+  difficulte: 2
+  type: methode
+  enonce: Explique le principe de la répartition au prorata et pourquoi certains artistes demandent un modèle centré sur l'utilisateur.
+  indice: Qui capte les recettes ?
+  etapes:
+  - type: methode
+    titre: Prorata
+    texte: Toutes les recettes sont mises en commun et partagées selon la part des écoutes totales.
+  - type: methode
+    titre: Effet
+    texte: Les titres massivement écoutés captent une grande part, même de l'abonnement de quelqu'un qui ne les écoute pas.
+  - type: methode
+    titre: Alternative
+    texte: 'Centré sur l''utilisateur : l''abonnement de chacun va aux seuls artistes qu''il écoute.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un débat sur le partage plus juste des revenus.</mark>
+- titre: 'Étude de cas : musique de publicité'
+  difficulte: 3
+  type: bac
+  enonce: 'Une marque veut une musique pour un spot de 30 secondes. Compare deux solutions : utiliser un tube existant ou commander une musique originale. Indique les avantages, les coûts et les démarches.'
+  indice: Droits, reconnaissance, identité.
+  etapes:
+  - type: methode
+    titre: Tube existant
+    texte: Reconnaissance immédiate et émotion déjà associée ; mais droits de synchronisation élevés à négocier avec l'éditeur et le producteur.
+  - type: methode
+    titre: Musique originale
+    texte: Sur mesure, peut devenir une identité sonore propre ; coût de commande, risque d'être moins mémorisée.
+  - type: methode
+    titre: Démarches
+    texte: Contrat avec le compositeur, déclaration à la Sacem, enregistrement.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le choix dépend du budget et de l'image recherchée ; dans les deux cas la musique sert un objectif extérieur.</mark>

@@ -1,0 +1,37 @@
+questions:
+- question: 'La Sacem gère :'
+  choix:
+  - les droits d'auteur des auteurs et compositeurs
+  - les salaires des intermittents
+  - les subventions des festivals
+  - les ventes de vinyles
+  bonne: 0
+  explication: Fondée en 1851.
+  revoir: cours
+- question: 'Les Eurockéennes ont lieu à :'
+  choix:
+  - Belfort
+  - Carhaix
+  - Clisson
+  - Marciac
+  bonne: 0
+  explication: Depuis 1989.
+  revoir: cours
+- question: 'Les droits voisins rémunèrent :'
+  choix:
+  - les interprètes et les producteurs
+  - les compositeurs seulement
+  - les plateformes
+  - les salles
+  bonne: 0
+  explication: À côté des droits d'auteur.
+  revoir: cours
+- question: 'La musique fonctionnelle est :'
+  choix:
+  - conçue pour servir un objectif extérieur
+  - toujours de mauvaise qualité
+  - réservée au concert
+  - interdite en France
+  bonne: 0
+  explication: Publicité, ambiance, identité sonore.
+  revoir: cours

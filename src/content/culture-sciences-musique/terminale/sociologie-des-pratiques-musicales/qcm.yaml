@@ -1,0 +1,37 @@
+questions:
+- question: 'L''enquête Pratiques culturelles des Français existe depuis :'
+  choix:
+  - '1973'
+  - '1945'
+  - '2008'
+  - '1999'
+  bonne: 0
+  explication: Dernière édition en 2018.
+  revoir: cours
+- question: 'La Fête de la musique a lieu chaque :'
+  choix:
+  - 21 juin
+  - 14 juillet
+  - 1er mai
+  - 21 décembre
+  bonne: 0
+  explication: Depuis 1982.
+  revoir: cours
+- question: 'Démos est :'
+  choix:
+  - un dispositif d'orchestre pour des enfants éloignés de la musique
+  - un logiciel de MAO
+  - une enquête du DEPS
+  - un festival de rock
+  bonne: 0
+  explication: Lancé en 2010 par la Philharmonie de Paris.
+  revoir: cours
+- question: 'Le régime de l''intermittence concerne :'
+  choix:
+  - les artistes et techniciens du spectacle
+  - les élèves des conservatoires
+  - les auditeurs de streaming
+  - les luthiers
+  bonne: 0
+  explication: Indemnisation entre les contrats.
+  revoir: cours

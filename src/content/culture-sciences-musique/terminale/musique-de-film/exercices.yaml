@@ -1,0 +1,67 @@
+exercices:
+- titre: Diégétique ou non ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe : un orchestre joue dans une scène de bal ; des violons accompagnent un baiser ; un personnage allume la radio ; un thème héroïque accompagne une bataille.'
+  indice: Le personnage l'entend-il ?
+  etapes:
+  - type: methode
+    titre: Diégétique
+    texte: Orchestre du bal, radio.
+  - type: methode
+    titre: Extradiégétique
+    texte: Violons du baiser, thème de la bataille.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux et deux.</mark>
+- titre: Psychose
+  difficulte: 2
+  type: methode
+  enonce: Explique les choix de Bernard Herrmann pour Psychose (1960) et leur effet.
+  indice: Effectif, modes de jeu, synchronisation.
+  etapes:
+  - type: methode
+    titre: Effectif
+    texte: 'Orchestre de cordes seules : couleur froide, en noir et blanc comme le film.'
+  - type: methode
+    titre: Mode de jeu
+    texte: Coups d'archet aigus, répétés, dissonants dans la scène de la douche.
+  - type: methode
+    titre: Effet
+    texte: Ils imitent les coups de couteau et des cris ; la peur devient sonore.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un timbre limité et des gestes violents créent un symbole de la terreur.</mark>
+- titre: La musique qui contredit
+  difficulte: 2
+  type: piege
+  enonce: 'Dans une scène violente, on entend une chanson douce et joyeuse. Un élève écrit : « La musique n''est pas adaptée. » Corrige.'
+  indice: Contrepoint.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Croire que la musique doit toujours suivre l'émotion de l'image.
+  - type: methode
+    titre: Analyse
+    texte: 'Le décalage crée un malaise ou de l''ironie : c''est un contrepoint voulu.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La musique peut contredire l'image pour produire un sens nouveau.</mark>
+- titre: Analyser une séquence
+  difficulte: 3
+  type: bac
+  enonce: Rédige le plan de l'analyse de la musique d'une séquence de film de ton choix.
+  indice: Situer, décrire, interpréter.
+  etapes:
+  - type: methode
+    titre: Situer
+    texte: Film, réalisateur, compositeur, date, place de la séquence.
+  - type: methode
+    titre: Décrire
+    texte: Diégétique ou non, effectif, thème, tempo, dynamique, synchronisations précises.
+  - type: methode
+    titre: Interpréter
+    texte: 'Fonctions : émotion, narration, caractérisation, rythme, contrepoint.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Montrer comment musique et image construisent ensemble le sens de la séquence.</mark>

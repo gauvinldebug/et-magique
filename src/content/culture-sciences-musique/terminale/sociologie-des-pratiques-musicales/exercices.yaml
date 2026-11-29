@@ -1,0 +1,70 @@
+exercices:
+- titre: Quelle variable ?
+  difficulte: 1
+  type: application
+  enonce: 'Pour chaque constat, indique la variable en jeu : « les 15-24 ans écoutent plus de rap » ; « les enfants de cadres vont plus souvent au conservatoire » ; « il y a moins d''écoles de musique dans les petites communes » ; « plus de garçons à la batterie ».'
+  indice: Âge, milieu, territoire, genre.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: Âge ; milieu social ; territoire ; genre.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre variables différentes.</mark>
+- titre: Lire une tendance
+  difficulte: 2
+  type: piege
+  enonce: 'Une enquête montre que la pratique d''un instrument est plus fréquente chez les diplômés. Un élève conclut : « Les non-diplômés n''aiment pas la musique. » Corrige.'
+  indice: Pratique, goût, explication.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre pratique instrumentale et goût, et passer du groupe à l'individu.
+  - type: methode
+    titre: Explications
+    texte: Coût, accès aux cours, familiarité avec les institutions, temps disponible.
+  - type: methode
+    titre: Nuance
+    texte: L'écoute est très répandue dans tous les milieux.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'écart montre des inégalités d'accès, pas un manque de goût.</mark>
+- titre: La Fête de la musique
+  difficulte: 2
+  type: application
+  enonce: Présente la Fête de la musique (date de création, principe) et explique en quoi elle relève de la démocratisation culturelle.
+  indice: '1982.'
+  etapes:
+  - type: methode
+    titre: Création
+    texte: 1982, ministère de Jack Lang ; chaque 21 juin.
+  - type: methode
+    titre: Principe
+    texte: Concerts gratuits, en plein air, ouverts aux amateurs comme aux professionnels.
+  - type: methode
+    titre: Démocratisation
+    texte: Elle fait sortir la musique des salles et valorise la pratique de tous.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une fête qui rend la musique visible et accessible partout.</mark>
+- titre: Étude de cas
+  difficulte: 3
+  type: bac
+  enonce: 'Construis le protocole d''une étude sur les pratiques musicales des élèves de ton lycée : questions posées, échantillon, variables, limites.'
+  indice: Démarche du sociologue.
+  etapes:
+  - type: methode
+    titre: Questions
+    texte: Écoutes-tu de la musique chaque jour ? Sur quel support ? Quels genres ? Joues-tu d'un instrument ? Où l'as-tu appris ?
+  - type: methode
+    titre: Échantillon
+    texte: Plusieurs classes de niveaux et de séries différents, filles et garçons.
+  - type: methode
+    titre: Variables
+    texte: Âge, série, genre, profession des parents, commune de résidence.
+  - type: methode
+    titre: Limites
+    texte: Petit échantillon, élèves d'un seul établissement, réponses déclaratives.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Comparer les résultats avec l'enquête nationale, sans généraliser.</mark>

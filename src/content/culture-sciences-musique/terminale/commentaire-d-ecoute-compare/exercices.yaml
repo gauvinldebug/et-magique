@@ -1,0 +1,67 @@
+exercices:
+- titre: Objectif ou subjectif ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe : « le tempo est lent » ; « c''est triste » ; « la flûte joue dans l''aigu » ; « on dirait un rêve » ; « crescendo à 1''20 » ; « l''atmosphère est inquiétante ».'
+  indice: Vérifiable ou ressenti.
+  etapes:
+  - type: methode
+    titre: Objectif
+    texte: Tempo lent, flûte dans l'aigu, crescendo à 1'20.
+  - type: methode
+    titre: Subjectif
+    texte: Triste, rêve, inquiétant.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois faits, trois interprétations.</mark>
+- titre: Reformuler
+  difficulte: 2
+  type: methode
+  enonce: 'Améliore cette phrase : « La deuxième version est plus belle et plus joyeuse. »'
+  indice: Fait précis puis effet.
+  etapes:
+  - type: methode
+    titre: Faits
+    texte: Tempo plus rapide, mode majeur, attaques détachées des cuivres, batterie qui marque les temps.
+  - type: methode
+    titre: Effet
+    texte: Ces éléments donnent un caractère plus festif.
+  - type: conc
+    titre: Réponse
+    texte: <mark>« Alors que la première version est lente et en mineur, la seconde, plus rapide et portée par des cuivres détachés, prend un caractère festif. »</mark>
+- titre: Le plan juxtaposé
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève propose : I. Version A ; II. Version B ; III. Conclusion. Explique le problème et propose un meilleur plan.'
+  indice: Plan thématique.
+  etapes:
+  - type: piege
+    titre: Problème
+    texte: La comparaison n'est jamais faite dans le devoir ; on lit deux descriptions séparées.
+  - type: methode
+    titre: Meilleur plan
+    texte: I. Effectif et timbres ; II. Tempo, rythme et forme ; III. Expression et esthétique, en confrontant A et B dans chaque partie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Organiser par thèmes et comparer partout.</mark>
+- titre: Préparer un commentaire
+  difficulte: 3
+  type: bac
+  enonce: Construis le tableau comparatif et le plan détaillé pour deux versions d'une même œuvre de ton choix (une version savante, une version jazz ou actuelle).
+  indice: Tableau puis plan.
+  etapes:
+  - type: methode
+    titre: Tableau
+    texte: 'Lignes : effectif, mélodie, harmonie, rythme et tempo, dynamique, texture, forme, prise de son ; colonnes A et B.'
+  - type: methode
+    titre: Introduction
+    texte: Présentation des deux versions, point commun, question sur ce que devient l'œuvre en changeant d'esthétique.
+  - type: methode
+    titre: Développement
+    texte: Trois parties thématiques avec minutages précis.
+  - type: methode
+    titre: Conclusion
+    texte: Réponse à la question, avis argumenté, ouverture.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le tableau rend la comparaison systématique, le plan la rend lisible.</mark>

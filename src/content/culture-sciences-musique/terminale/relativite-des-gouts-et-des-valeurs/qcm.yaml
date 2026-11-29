@@ -1,0 +1,37 @@
+questions:
+- question: 'La querelle des Bouffons oppose :'
+  choix:
+  - opéra français et opéra bouffe italien
+  - jazz et rock
+  - Brahms et Wagner
+  - Bach et Mendelssohn
+  bonne: 0
+  explication: Paris, 1752-1754.
+  revoir: cours
+- question: 'La création du Sacre du printemps a lieu en :'
+  choix:
+  - '1913'
+  - '1829'
+  - '1752'
+  - '1979'
+  bonne: 0
+  explication: Théâtre des Champs-Élysées.
+  revoir: cours
+- question: 'Mendelssohn relance l''intérêt pour :'
+  choix:
+  - Bach
+  - Wagner
+  - Stravinsky
+  - Gluck
+  bonne: 0
+  explication: Passion selon saint Matthieu, 1829.
+  revoir: cours
+- question: 'La Distinction (1979) est un ouvrage de :'
+  choix:
+  - Pierre Bourdieu
+  - Eduard Hanslick
+  - Jean-Jacques Rousseau
+  - Richard Wagner
+  bonne: 0
+  explication: Goût et milieu social.
+  revoir: cours

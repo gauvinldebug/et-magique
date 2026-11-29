@@ -1727,5 +1727,17 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'musique-et-numerique', titre: 'Musique et numérique : créer, enregistrer, transformer' },
       { slug: 'critique-d-enregistrement', titre: 'Critique d\'enregistrement : écouter et comparer des versions' },
     ],
+    terminale: [
+      { slug: 'mondialisation-et-identites-culturelles', titre: 'Mondialisation, diversité et identités culturelles' },
+      { slug: 'hybridation-des-langages-musicaux', titre: 'L\'hybridation des langages de la musique' },
+      { slug: 'relativite-des-gouts-et-des-valeurs', titre: 'Relativité des goûts, des modes et des valeurs' },
+      { slug: 'sociologie-des-pratiques-musicales', titre: 'Sociologie des pratiques musicales : qui écoute, qui joue ?' },
+      { slug: 'diffusion-de-la-musique', titre: 'Diffusion de la musique : du concert au streaming, de l\'œuvre à la publicité' },
+      { slug: 'commentaire-d-ecoute-compare', titre: 'Le commentaire d\'écoute comparé : méthode' },
+      { slug: 'arranger-transcrire-reprendre', titre: 'Interpréter, arranger, recréer : la vie des œuvres' },
+      { slug: 'musique-de-film', titre: 'Musique et image : la musique de film' },
+      { slug: 'orchestration-et-timbres', titre: 'Orchestration : écrire avec les timbres' },
+      { slug: 'technologies-du-son-et-lieux', titre: 'Lieux et technologies du son : salles, sonorisation, spatialisation' },
+    ],
   },
 };

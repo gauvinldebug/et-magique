@@ -1,0 +1,64 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : 1752, 1829, 1913, 1979 ; à : La Distinction de Bourdieu, création du Sacre du printemps, début de la querelle des Bouffons, Mendelssohn dirige la Passion selon saint Matthieu.'
+  indice: Quatre dates.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: '1752 : querelle des Bouffons ; 1829 : Mendelssohn et Bach ; 1913 : Sacre ; 1979 : La Distinction.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre associations.</mark>
+- titre: Querelle des Bouffons
+  difficulte: 2
+  type: methode
+  enonce: 'Présente la querelle des Bouffons : ce qui s''oppose, qui défend quoi, et ce que cela révèle.'
+  indice: Paris, 1752.
+  etapes:
+  - type: methode
+    titre: Opposition
+    texte: Opéra français de Rameau, savant et majestueux, contre opéra bouffe italien, léger et mélodique.
+  - type: methode
+    titre: Acteurs
+    texte: Rousseau défend l'italien au nom du naturel et de la mélodie.
+  - type: methode
+    titre: Révélation
+    texte: Le goût musical est un enjeu politique et intellectuel, lié à l'identité nationale.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une querelle sur ce que doit être la musique, pas seulement une dispute de goût.</mark>
+- titre: Tout se vaut ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Puisque les goûts changent, on ne peut pas dire qu''une œuvre est meilleure qu''une autre. » Discute.'
+  indice: Relativité et critères.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre relativité historique et absence de critères.
+  - type: methode
+    titre: Nuance
+    texte: On peut juger la cohérence, l'originalité, la maîtrise, l'influence d'une œuvre, en disant quels critères on utilise.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les goûts sont relatifs, mais le jugement argumenté reste possible.</mark>
+- titre: Dissertation
+  difficulte: 3
+  type: bac
+  enonce: « La valeur d'une musique dépend-elle de son époque ? » Propose un plan argumenté.
+  indice: Exemples historiques et sociologiques.
+  etapes:
+  - type: methode
+    titre: I
+    texte: 'Oui : querelles, scandale du Sacre, oubli de Bach montrent des jugements liés à leur temps.'
+  - type: methode
+    titre: II
+    texte: 'Et à son milieu : Bourdieu, puis l''éclectisme ; rôle des institutions et du marché.'
+  - type: methode
+    titre: III
+    texte: Mais certaines œuvres traversent les époques et créent leurs propres critères ; la critique argumentée permet de dépasser le simple goût.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La valeur se construit dans le temps et dans le débat, sans être arbitraire.</mark>

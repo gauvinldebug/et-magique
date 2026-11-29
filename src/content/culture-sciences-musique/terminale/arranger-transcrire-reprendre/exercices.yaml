@@ -1,0 +1,64 @@
+exercices:
+- titre: Le bon mot
+  difficulte: 1
+  type: application
+  enonce: 'Nomme chaque transformation : Liszt joue au piano une symphonie de Beethoven ; Ravel adapte pour orchestre une suite pour piano ; un DJ retravaille les pistes d''un tube pour le club ; un groupe enregistre sa version d''une chanson des années 1980.'
+  indice: Transcription, orchestration, remix, reprise.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: Transcription (réduction) ; orchestration ; remix ; reprise.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre termes précis.</mark>
+- titre: Hallelujah
+  difficulte: 2
+  type: methode
+  enonce: Compare en quelques lignes la version originale de Hallelujah (Cohen, 1984) et la reprise de Jeff Buckley (1994).
+  indice: Conservé, changé, effet.
+  etapes:
+  - type: methode
+    titre: Conservé
+    texte: Mélodie, harmonie, texte, structure en couplets.
+  - type: methode
+    titre: Changé
+    texte: Effectif réduit à la guitare électrique et à la voix ; voix aiguë, fragile, très nuancée ; tempo étiré.
+  - type: methode
+    titre: Effet
+    texte: Une version intime et douloureuse, qui a éclipsé l'original.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une reprise peut transformer le sens d'une chanson sans en changer les notes.</mark>
+- titre: Peut-on arranger ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un groupe veut publier un arrangement électro d''une chanson sortie en 2015, avec des paroles modifiées. Un membre dit : « Pas besoin de demander, c''est une reprise. » Corrige.'
+  indice: Droits patrimoniaux, droit moral.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Modifier l'œuvre et ses paroles dépasse la simple reprise.
+  - type: methode
+    titre: Règle
+    texte: Il faut l'autorisation de l'auteur ou de son éditeur ; l'œuvre est protégée jusqu'à 70 ans après la mort de l'auteur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Demander l'autorisation avant de publier.</mark>
+- titre: Dissertation
+  difficulte: 3
+  type: bac
+  enonce: « Une reprise peut-elle être une création ? » Propose un plan argumenté avec trois exemples précis.
+  indice: Fidélité, transformation, sens.
+  etapes:
+  - type: methode
+    titre: I
+    texte: Une reprise peut rester fidèle et servir surtout à faire connaître ou rendre hommage.
+  - type: methode
+    titre: II
+    texte: 'Mais elle devient création quand elle transforme le timbre, le style et le sens : Hendrix à Woodstock, Buckley, Ravel et Moussorgski.'
+  - type: methode
+    titre: III
+    texte: 'Elle pose alors la question de l''auteur : à qui appartient l''œuvre transformée ? (droit d''arrangement, parodie baroque, sample).'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La reprise est création quand elle propose une lecture nouvelle de l'œuvre.</mark>
