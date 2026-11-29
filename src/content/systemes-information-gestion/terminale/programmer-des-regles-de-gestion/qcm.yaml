@@ -1,0 +1,28 @@
+questions:
+- question: En Python, l'opérateur == sert à…
+  choix:
+  - comparer deux valeurs
+  - affecter une valeur
+  - additionner
+  - créer une liste
+  bonne: 0
+  explication: = affecte, == compare.
+  revoir: cours
+- question: Une API permet…
+  choix:
+  - à un programme de dialoguer avec un autre logiciel ou service
+  - de dessiner un processus
+  - de sauvegarder un disque
+  - de créer une base de données à la main
+  bonne: 0
+  explication: Interface de programmation applicative.
+  revoir: cours
+- question: Un risque de l'intelligence artificielle est…
+  choix:
+  - de reproduire les biais présents dans ses données d'apprentissage
+  - de ne jamais faire d'erreur
+  - d'être toujours transparente
+  - de ne fonctionner qu'avec des règles écrites
+  bonne: 0
+  explication: D'où l'exigence éthique.
+  revoir: cours

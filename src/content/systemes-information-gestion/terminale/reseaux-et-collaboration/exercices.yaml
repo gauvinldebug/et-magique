@@ -1,0 +1,25 @@
+exercices:
+- titre: Même réseau ?
+  difficulte: 1
+  type: application
+  enonce: Avec le masque 255.255.255.0, les machines 10.0.5.12, 10.0.5.200 et 10.0.6.12 sont-elles sur le même réseau ?
+  indice: Compare les trois premiers nombres.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Réseau de la 1re : 10.0.5 ; de la 2e : 10.0.5 ; de la 3e : 10.0.6.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les deux premières sont sur le même réseau ; la troisième est sur un autre réseau et doit passer par un routeur.</mark>
+- titre: Choisir un service en nuage
+  difficulte: 2
+  type: application
+  enonce: Une association veut un logiciel de gestion de ses adhérents accessible par tous ses bénévoles, sans serveur ni informaticien. Quel modèle de cloud choisir et quels critères vérifier dans le contrat ?
+  indice: Elle n'a rien à installer.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Elle veut utiliser un logiciel prêt à l''emploi : SaaS. Les données des adhérents sont personnelles : RGPD.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>SaaS ; vérifier le lieu de stockage (Union européenne), la conformité RGPD, la portabilité des données, le coût de l'abonnement et la pérennité du fournisseur.</mark>

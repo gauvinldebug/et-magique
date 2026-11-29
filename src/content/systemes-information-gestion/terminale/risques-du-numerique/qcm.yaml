@@ -1,0 +1,28 @@
+questions:
+- question: Le hameçonnage consiste à…
+  choix:
+  - tromper l'utilisateur par un faux message pour obtenir ses identifiants
+  - saturer un site de requêtes
+  - chiffrer les fichiers contre rançon
+  - copier un logiciel
+  bonne: 0
+  explication: Phishing.
+  revoir: cours
+- question: Selon le RGPD, une fuite de données doit être notifiée à la CNIL…
+  choix:
+  - dans les 72 heures
+  - dans l'année
+  - jamais
+  - seulement si les clients se plaignent
+  bonne: 0
+  explication: Délai court.
+  revoir: cours
+- question: La première mesure contre les cyberattaques est souvent…
+  choix:
+  - la sensibilisation des utilisateurs
+  - l'achat d'ordinateurs neufs
+  - la suppression d'Internet
+  - l'augmentation des salaires
+  bonne: 0
+  explication: La plupart des attaques passent par un humain.
+  revoir: cours

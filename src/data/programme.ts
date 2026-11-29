@@ -1120,4 +1120,16 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'communication-rh', titre: 'Comment la communication participe-t-elle à la cohésion et à la performance ?' },
     ],
   },
+  'systemes-information-gestion': {
+    terminale: [
+      { slug: 'structurer-le-systeme-d-information', titre: 'Comment l\'organisation se structure-t-elle pour gérer l\'information ?' },
+      { slug: 'risques-du-numerique', titre: 'Les évolutions numériques sont-elles exemptes de risques ?' },
+      { slug: 'fonction-si-et-performance', titre: 'Comment la fonction SI accompagne-t-elle les choix de l\'organisation ?' },
+      { slug: 'projet-de-systeme-d-information', titre: 'En quoi un projet de système d\'information répond-il au besoin d\'évolution ?' },
+      { slug: 'bases-de-donnees-et-sql', titre: 'Comment produire de l\'information à partir de données ?' },
+      { slug: 'programmer-des-regles-de-gestion', titre: 'La résolution de tous les problèmes de gestion est-elle automatisable ?' },
+      { slug: 'documents-et-balisage', titre: 'La standardisation favorise-t-elle la circulation des informations ?' },
+      { slug: 'reseaux-et-collaboration', titre: 'Comment les technologies réseaux répondent-elles aux besoins de collaboration ?' },
+    ],
+  },
 };

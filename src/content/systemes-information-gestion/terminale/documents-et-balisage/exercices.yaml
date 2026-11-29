@@ -1,0 +1,25 @@
+exercices:
+- titre: Document bien formé ?
+  difficulte: 1
+  type: application
+  enonce: Ce document XML est-il bien formé ? `<produit><nom>Stylo</nom><prix>1.20</produit></prix>`
+  indice: Ordre de fermeture des balises.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'La balise prix est ouverte après nom, mais fermée après produit : les balises se chevauchent.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : il faut écrire &lt;prix&gt;1.20&lt;/prix&gt;&lt;/produit&gt;.</mark>'
+- titre: Adapter un fichier
+  difficulte: 2
+  type: application
+  enonce: On veut ajouter au fichier XML de commande une date de livraison souhaitée, le 15 mars 2026. Propose l'élément à ajouter et explique pourquoi un format standard facilite le travail du fournisseur.
+  indice: Une nouvelle balise.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: On ajoute un élément dans la commande, par exemple au format date normalisé. Le fournisseur peut intégrer automatiquement la commande dans son logiciel sans ressaisie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ajouter &lt;dateLivraison&gt;2026-03-15&lt;/dateLivraison&gt; ; le standard permet un traitement automatique, sans erreur de saisie.</mark>

@@ -1,0 +1,25 @@
+exercices:
+- titre: Fonctions du SI
+  difficulte: 1
+  type: application
+  enonce: 'Associe chaque action à une fonction du SI : a) un capteur mesure la température d''une chambre froide ; b) le logiciel calcule la moyenne des températures de la semaine ; c) les relevés sont conservés trois ans dans une base ; d) une alerte est envoyée au responsable si la température dépasse 4 °C.'
+  indice: Acquérir, traiter, stocker, diffuser.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Collecte, calcul, conservation, mise à disposition.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) acquérir ; b) traiter ; c) stocker ; d) diffuser.</mark>
+- titre: Qualité des données
+  difficulte: 2
+  type: application
+  enonce: 'Dans le fichier clients d''une entreprise, on trouve : « M. Dupont » deux fois avec deux adresses différentes, des fiches sans numéro de téléphone et des codes postaux à 4 chiffres. Nomme les défauts de qualité et propose une solution à la saisie.'
+  indice: Doublons, champs vides, format.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Doublon et incohérence d'adresse, données incomplètes, données inexactes (format du code postal).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Défauts de cohérence, de complétude et d''exactitude ; solutions : recherche de doublon avant création, champs obligatoires, contrôle du format (5 chiffres) à la saisie.</mark>'

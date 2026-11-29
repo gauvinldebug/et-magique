@@ -1,0 +1,25 @@
+exercices:
+- titre: Chemin critique
+  difficulte: 1
+  type: application
+  enonce: 'Tâches : A (4 jours, aucune antériorité), B (6 jours, après A), C (2 jours, après A), D (3 jours, après B et C). Calcule la durée minimale du projet et la marge de C.'
+  indice: Deux chemins de A à D.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Chemin A-B-D : 4 + 6 + 3 = 13 jours. Chemin A-C-D : 4 + 2 + 3 = 9 jours. C peut prendre 4 jours de retard sans retarder D.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Durée minimale : 13 jours (A, B, D critiques) ; marge de C : 4 jours.</mark>'
+- titre: Écart de pilotage
+  difficulte: 2
+  type: application
+  enonce: Un projet prévoyait 120 heures de développement pour 9 600 €. À mi-parcours, 80 heures ont été consommées alors que seulement 50 % du développement est réalisé. Calcule l'écart et propose une réaction.
+  indice: 'Prévu à mi-parcours : 60 h.'
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Prévu pour 50 % : 60 heures ; réalisé : 80 heures ; écart : 20 heures, soit 20 × 80 = 1 600 € (coût horaire 9 600 ÷ 120 = 80 €). À ce rythme, le développement coûterait 160 heures.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Dépassement de 20 heures (1 600 €) ; analyser la cause, réduire le périmètre ou renégocier le budget avant la fin.</mark>

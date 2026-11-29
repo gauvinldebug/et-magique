@@ -1,0 +1,25 @@
+exercices:
+- titre: Prévoir un résultat
+  difficulte: 1
+  type: application
+  enonce: 'Que affiche ce programme ? `stock = 40` puis `for i in range(3): stock = stock - 12` puis `print(stock)`.'
+  indice: La boucle s'exécute 3 fois.
+  etapes:
+  - type: methode
+    titre: Suivi
+    texte: 40 − 12 = 28 ; 28 − 12 = 16 ; 16 − 12 = 4.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le programme affiche 4.</mark>
+- titre: Traduire une règle
+  difficulte: 2
+  type: application
+  enonce: 'Règle : « les frais de port sont de 6,90 € ; ils sont gratuits dès 50 € d''achat ». Écris une fonction `frais(montant)` et donne le résultat pour 49,99 € et 50 €.'
+  indice: Attention au « dès ».
+  etapes:
+  - type: methode
+    titre: Programme
+    texte: 'def frais(montant): if montant >= 50: return 0 ; else: return 6.90'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>frais(49.99) donne 6.9 et frais(50) donne 0 : « dès 50 € » impose le signe >=.</mark>'

@@ -1,0 +1,28 @@
+questions:
+- question: Les métadonnées d'un document sont…
+  choix:
+  - des données qui le décrivent (auteur, date, mots-clés)
+  - son contenu principal
+  - sa mise en page
+  - ses images
+  bonne: 0
+  explication: Elles servent à l'indexation.
+  revoir: cours
+- question: XML permet…
+  choix:
+  - de créer ses propres balises pour structurer des données
+  - seulement d'afficher des pages web
+  - de programmer des boucles
+  - de compresser des images
+  bonne: 0
+  explication: Format d'échange.
+  revoir: cours
+- question: Séparer contenu et présentation permet…
+  choix:
+  - de changer l'apparence sans toucher au contenu
+  - de supprimer les balises
+  - d'éviter les hyperliens
+  - de se passer de navigateur
+  bonne: 0
+  explication: Rôle des feuilles de style.
+  revoir: cours

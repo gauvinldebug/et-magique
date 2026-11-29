@@ -1,0 +1,25 @@
+exercices:
+- titre: Lire un schéma
+  difficulte: 1
+  type: application
+  enonce: 'Schéma : PRODUIT (**refProduit**, designation, prix, #codeCategorie) ; CATEGORIE (**codeCategorie**, libelle). Identifie les clés primaires et la clé étrangère. Peut-on saisir un produit avec un code catégorie qui n''existe pas ?'
+  indice: Intégrité référentielle.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Clés primaires : refProduit et codeCategorie. Clé étrangère : codeCategorie dans PRODUIT, qui référence CATEGORIE.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : la contrainte d''intégrité référentielle l''interdit.</mark>'
+- titre: Écrire une requête
+  difficulte: 2
+  type: application
+  enonce: Avec le schéma précédent, écris la requête qui affiche la désignation et le prix des produits de plus de 50 €, du plus cher au moins cher.
+  indice: WHERE puis ORDER BY DESC.
+  etapes:
+  - type: methode
+    titre: Requête
+    texte: SELECT designation, prix FROM PRODUIT WHERE prix > 50 ORDER BY prix DESC;
+  - type: conc
+    titre: Réponse
+    texte: <mark>SELECT designation, prix FROM PRODUIT WHERE prix > 50 ORDER BY prix DESC;</mark>
