@@ -1,0 +1,73 @@
+exercices:
+- titre: Reconnaître la forme de service
+  difficulte: 1
+  type: application
+  enonce: 'Identifie : a) le serveur sert la garniture au client avec une cuillère et une fourchette ; b) le maître d''hôtel découpe un carré d''agneau sur une table roulante ; c) le client prend lui-même des légumes sur le plat présenté.'
+  indice: Qui tient les couverts ?
+  etapes:
+  - type: methode
+    titre: a
+    texte: Service à l'anglaise.
+  - type: methode
+    titre: b
+    texte: Service au guéridon.
+  - type: methode
+    titre: c
+    texte: Service à la française.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Anglaise, guéridon, française.</mark>
+- titre: Coût d'un expresso
+  difficulte: 2
+  type: methode
+  enonce: Le café en grains coûte 18 € HT le kilo ; une tasse utilise 7 g. Le sucre et le chocolat offerts coûtent 0,09 € HT. L'expresso est vendu 2,40 € TTC (TVA 10 %). Calcule le coût matière et le prix de vente HT.
+  indice: Grammes en kilos, TTC / 1,10.
+  etapes:
+  - type: calcul
+    titre: Café
+    texte: 0,007 × 18 = 0,126 €.
+  - type: calcul
+    titre: Coût matière
+    texte: 0,126 + 0,09 = 0,216 €, soit environ 0,22 €.
+  - type: calcul
+    titre: Prix HT
+    texte: 2,40 / 1,10 ≈ 2,18 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Coût matière d'environ 0,22 € pour un prix de vente d'environ 2,18 € HT.</mark>
+- titre: Ordonner le service du vin
+  difficulte: 2
+  type: bac
+  enonce: 'Remets dans l''ordre : servir les convives ; présenter la bouteille ; faire goûter l''hôte ; couper la capsule et déboucher.'
+  indice: De la présentation au service.
+  etapes:
+  - type: methode
+    titre: '1'
+    texte: Présenter la bouteille à l'hôte.
+  - type: methode
+    titre: '2'
+    texte: Couper la capsule et déboucher.
+  - type: methode
+    titre: '3'
+    texte: Faire goûter l'hôte.
+  - type: methode
+    titre: '4'
+    texte: Servir les convives, l'hôte en dernier.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Présenter, déboucher, faire goûter, servir.</mark>
+- titre: L'hôte servi en premier
+  difficulte: 1
+  type: piege
+  enonce: Un serveur commence par remplir le verre de la personne qui a commandé le vin, puis sert les invités. Corrige.
+  indice: Goûter n'est pas servir.
+  etapes:
+  - type: methode
+    titre: Goûter
+    texte: L'hôte goûte d'abord une petite quantité pour valider le vin.
+  - type: methode
+    titre: Servir
+    texte: On sert ensuite les invités, dames d'abord, et l'hôte termine.
+  - type: conc
+    titre: Correction
+    texte: <mark>L'hôte goûte en premier mais il est servi en dernier.</mark>

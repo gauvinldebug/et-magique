@@ -1,0 +1,67 @@
+exercices:
+- titre: Remplir un bon
+  difficulte: 1
+  type: application
+  enonce: Quelles informations doit contenir un bon de commande transmis à la cuisine ?
+  indice: Pour qui, quoi, comment, quand.
+  etapes:
+  - type: methode
+    titre: Identification
+    texte: Numéro de table, nombre de couverts, nom du serveur, heure.
+  - type: methode
+    titre: Contenu
+    texte: Plats, cuissons, accompagnements.
+  - type: methode
+    titre: Remarques
+    texte: Allergies, demandes particulières.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Table, couverts, plats, cuissons, remarques, heure, serveur.</mark>
+- titre: Suivre un flux
+  difficulte: 2
+  type: methode
+  enonce: Un client de l'hôtel signale que la climatisation de sa chambre ne fonctionne pas. Décris le circuit de l'information.
+  indice: Réception, maintenance, retour.
+  etapes:
+  - type: methode
+    titre: Réception
+    texte: Note la demande et informe la maintenance.
+  - type: methode
+    titre: Maintenance
+    texte: Intervient puis confirme la réparation.
+  - type: methode
+    titre: Retour
+    texte: La réception informe le client, ou propose un changement de chambre si la réparation est impossible.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Réception, maintenance, retour à la réception, puis au client.</mark>
+- titre: Analyser un dysfonctionnement
+  difficulte: 2
+  type: bac
+  enonce: À 14 h, trois clients attendent leur chambre alors que les femmes de chambre ont terminé depuis une heure. Cherche la cause et propose une solution.
+  indice: Retour d'information étages-réception.
+  etapes:
+  - type: methode
+    titre: Cause probable
+    texte: Les chambres n'ont pas été contrôlées ou leur état n'a pas été mis à jour dans le logiciel.
+  - type: methode
+    titre: Solution
+    texte: Contrôle par la gouvernante au fil de l'eau, mise à jour immédiate de l'état « prête » sur tablette.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un flux étages-réception à fluidifier par une mise à jour en temps réel.</mark>
+- titre: Je l'ai dit
+  difficulte: 2
+  type: piege
+  enonce: Un serveur affirme avoir « dit en cuisine » qu'un plat devait être sans sel, mais le plat est arrivé salé. Que faut-il corriger ?
+  indice: Écrit et confirmation.
+  etapes:
+  - type: methode
+    titre: Problème
+    texte: Une annonce orale non confirmée peut se perdre dans le bruit.
+  - type: methode
+    titre: Règle
+    texte: Noter la demande sur le bon et obtenir une confirmation au passe.
+  - type: conc
+    titre: Correction
+    texte: <mark>Toute demande particulière doit être écrite et confirmée.</mark>

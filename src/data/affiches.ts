@@ -78,6 +78,8 @@ export const AFFICHES: Record<string, { fond: string; txt: string; forme: string
   'design-std2a': { fond: '#BE185D', txt: '#fff', forme: '<svg viewBox="0 0 200 200" preserveAspectRatio="xMaxYMin meet"><path class="f-a" d="M70 30 V170 M70 110 H140 V170" fill="none" stroke="#FFD23F" stroke-width="10"/><path d="M150 20 L120 90 M150 20 L180 90" stroke="#C1E1FF" stroke-width="6" fill="none"/><circle class="f-b" cx="150" cy="20" r="9" fill="#FF6B9D"/></svg>' },
   // une cloche de service
   'economie-gestion-hoteliere': { fond: '#7C2D12', txt: '#fff', forme: '<svg viewBox="0 0 200 200" preserveAspectRatio="xMaxYMin meet"><path class="f-a" d="M40 150 A60 60 0 0 1 160 150 Z" fill="#FFD23F"/><rect x="25" y="150" width="150" height="12" fill="#fff"/><circle class="f-b" cx="100" cy="82" r="10" fill="#FF6B9D"/></svg>' },
+  // une assiette et ses couverts
+  'sciences-culinaires-et-services': { fond: '#2F5D50', txt: '#fff', forme: '<svg viewBox="0 0 200 200" preserveAspectRatio="xMaxYMin meet"><circle class="f-a" cx="100" cy="100" r="62" fill="#FFD23F"/><circle cx="100" cy="100" r="40" fill="#fff"/><g class="f-b" fill="#FF6B9D"><rect x="18" y="45" width="10" height="110" rx="5"/><rect x="172" y="45" width="10" height="110" rx="5"/></g></svg>' },
   // un clap
   'cinema': { fond: '#B39DFF', txt: 'var(--ink)', forme: '<svg viewBox="0 0 200 180" preserveAspectRatio="xMaxYMin meet"><rect class="f-a" x="20" y="70" width="160" height="100" fill="#1A1A40"/><g class="f-b"><g transform="rotate(-14 20 62)"><rect x="20" y="36" width="160" height="28" fill="#1A1A40"/><path d="M40 36 L60 64 M80 36 L100 64 M120 36 L140 64 M160 36 L180 64" stroke="#fff" stroke-width="12"/></g></g><rect x="20" y="70" width="160" height="10" fill="#fff"/></svg>' },
   // un masque

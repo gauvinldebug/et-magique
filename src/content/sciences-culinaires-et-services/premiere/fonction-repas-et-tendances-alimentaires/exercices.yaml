@@ -1,0 +1,64 @@
+exercices:
+- titre: Identifier la fonction
+  difficulte: 1
+  type: application
+  enonce: a) Une salariée déjeune en 25 minutes au restaurant d'entreprise. b) Un couple fête ses dix ans de mariage. c) Un directeur invite un fournisseur pour négocier.
+  indice: Ce que cherche le client.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Nutrition.
+  - type: methode
+    titre: b
+    texte: Loisirs.
+  - type: methode
+    titre: c
+    texte: Affaires.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Nutrition, loisirs, affaires.</mark>
+- titre: Relier fonction et offre
+  difficulte: 2
+  type: methode
+  enonce: Pour une clientèle d'affaires au déjeuner, indique deux attentes et deux réponses du restaurant.
+  indice: Temps, cadre.
+  etapes:
+  - type: methode
+    titre: Attentes
+    texte: Un cadre calme et un temps de repas maîtrisé.
+  - type: methode
+    titre: Réponses
+    texte: Tables espacées, service attentif ; formule affaires servie en une heure.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Calme et rapidité : tables isolées et formule à temps garanti.</mark>'
+- titre: Faire évoluer une carte
+  difficulte: 2
+  type: bac
+  enonce: Une brasserie propose uniquement un menu entrée-plat-dessert à 28 €. Ses clients du midi demandent plus de rapidité et d'options végétales. Propose une nouvelle offre et ses conséquences en cuisine.
+  indice: Formules, mise en place.
+  etapes:
+  - type: methode
+    titre: Offre
+    texte: Plat du jour, formule plat-dessert, un plat végétarien permanent.
+  - type: methode
+    titre: Production
+    texte: Mise en place renforcée, préparation anticipée du plat du jour, approvisionnement en légumineuses et légumes de saison.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une offre plus courte et plus végétale, rendue possible par une production anticipée.</mark>
+- titre: La mode du moment
+  difficulte: 2
+  type: piege
+  enonce: Un restaurateur refond toute sa carte autour d'un ingrédient très médiatisé ce mois-ci. Quel est le risque ?
+  indice: Mode ou tendance ?
+  etapes:
+  - type: methode
+    titre: Distinction
+    texte: Une mode est passagère, une tendance s'installe durablement.
+  - type: methode
+    titre: Risque
+    texte: Une carte entière bâtie sur une mode se démode vite et brouille le positionnement.
+  - type: conc
+    titre: Correction
+    texte: <mark>Mieux vaut intégrer une nouveauté ponctuelle et s'appuyer sur des tendances durables.</mark>

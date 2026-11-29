@@ -1,0 +1,64 @@
+exercices:
+- titre: Fixe ou variable
+  difficulte: 1
+  type: application
+  enonce: 'Classe : a) le burger présent toute l''année ; b) le plat du jour sur l''ardoise ; c) le menu d''automne aux champignons.'
+  indice: Permanent ou changeant ?
+  etapes:
+  - type: methode
+    titre: a
+    texte: Offre fixe.
+  - type: methode
+    titre: b
+    texte: Offre variable.
+  - type: methode
+    titre: c
+    texte: Offre variable (saisonnière).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Fixe, variable, variable : l''ensemble forme une offre mixte.</mark>'
+- titre: Réécrire un intitulé
+  difficulte: 2
+  type: methode
+  enonce: Réécris l'intitulé « Délice de la mer façon chef » pour un plat de dos de cabillaud poêlé, purée de céleri et sauce vierge.
+  indice: Produit, cuisson, garniture.
+  etapes:
+  - type: methode
+    titre: Produit et cuisson
+    texte: Dos de cabillaud poêlé.
+  - type: methode
+    titre: Garniture et sauce
+    texte: Purée de céleri, sauce vierge.
+  - type: conc
+    titre: Réponse
+    texte: <mark>« Dos de cabillaud poêlé, purée de céleri, sauce vierge ».</mark>
+- titre: Équilibrer une carte
+  difficulte: 2
+  type: bac
+  enonce: 'Une carte propose : entrecôte grillée, magret grillé, brochettes grillées, côte de porc grillée, saumon grillé. Analyse et propose.'
+  indice: Postes, produits, techniques.
+  etapes:
+  - type: methode
+    titre: Problème
+    texte: 'Tout passe par le grill : poste surchargé, pas d''option végétarienne, une seule technique.'
+  - type: methode
+    titre: Proposition
+    texte: Garder deux grillades, ajouter un plat mijoté, un poisson poché ou rôti, un plat végétarien.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Diversifier techniques et produits pour répartir la charge et élargir la clientèle.</mark>
+- titre: Plus de choix, plus de clients ?
+  difficulte: 2
+  type: piege
+  enonce: Un restaurateur passe de 15 à 40 plats pour attirer davantage. Quels effets peut-il craindre ?
+  indice: Stocks, fraîcheur, organisation.
+  etapes:
+  - type: methode
+    titre: Stocks
+    texte: Plus de références, plus de pertes et de produits périmés.
+  - type: methode
+    titre: Production
+    texte: Mise en place lourde, risque d'erreurs, qualité irrégulière.
+  - type: conc
+    titre: Correction
+    texte: <mark>Une carte trop longue dégrade fraîcheur et rentabilité ; mieux vaut une carte courte et une offre variable.</mark>

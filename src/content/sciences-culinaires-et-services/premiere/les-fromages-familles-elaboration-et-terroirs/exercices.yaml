@@ -1,0 +1,67 @@
+exercices:
+- titre: Classer des fromages
+  difficulte: 1
+  type: application
+  enonce: 'Classe : reblochon, brie de Meaux, époisses, fourme d''Ambert, beaufort.'
+  indice: Huit familles.
+  etapes:
+  - type: methode
+    titre: Reblochon
+    texte: Pâte pressée non cuite.
+  - type: methode
+    titre: Brie de Meaux
+    texte: Pâte molle à croûte fleurie.
+  - type: methode
+    titre: Époisses
+    texte: Pâte molle à croûte lavée.
+  - type: methode
+    titre: Fourme d'Ambert
+    texte: Pâte persillée.
+  - type: methode
+    titre: Beaufort
+    texte: Pâte pressée cuite.
+  - type: conc
+    titre: Réponse
+    texte: <mark>PPNC, croûte fleurie, croûte lavée, persillée, PPC.</mark>
+- titre: Coût d'une portion
+  difficulte: 2
+  type: methode
+  enonce: 'Un saint-nectaire coûte 18 €/kg. Portion servie : 45 g. Calcule le coût de la portion.'
+  indice: Prix au kilo × poids.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 0,045 × 18 = 0,81 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,81 € par portion.</mark>
+- titre: Composer un plateau
+  difficulte: 2
+  type: bac
+  enonce: Propose un plateau de cinq fromages de familles différentes, dont au moins trois AOP, et l'ordre de dégustation.
+  indice: Variété des familles et des laits.
+  etapes:
+  - type: methode
+    titre: Choix
+    texte: Sainte-maure de Touraine (chèvre), camembert de Normandie (croûte fleurie), comté (PPC), munster (croûte lavée), roquefort (persillée).
+  - type: methode
+    titre: Ordre
+    texte: 'Du plus doux au plus fort : chèvre frais ou camembert, comté, munster, roquefort.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq familles et plusieurs laits, servis du plus doux au plus fort.</mark>
+- titre: Le fromage cuit
+  difficulte: 2
+  type: piege
+  enonce: Un client demande si le comté « a été cuit au four ». Que lui répondre ?
+  indice: Sens du mot « cuite ».
+  etapes:
+  - type: methode
+    titre: Fabrication
+    texte: Le caillé est chauffé autour de 50 °C pendant la fabrication, avant le pressage.
+  - type: methode
+    titre: Effet
+    texte: Cela expulse le petit-lait et permet un long affinage.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Non : « pâte pressée cuite » désigne le chauffage du caillé, pas une cuisson au four.</mark>'

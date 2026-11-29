@@ -1,0 +1,37 @@
+questions:
+- question: Les tanins d'un vin rouge proviennent surtout…
+  choix:
+  - des peaux et des pépins
+  - du jus
+  - de la bouteille
+  - du bouchon
+  bonne: 0
+  explication: Macération.
+  revoir: cours
+- question: Le débourbage concerne surtout la vinification…
+  choix:
+  - en blanc
+  - en rouge
+  - des eaux-de-vie
+  - des bières
+  bonne: 0
+  explication: Clarification du jus.
+  revoir: cours
+- question: Le gamay est le cépage emblématique…
+  choix:
+  - du Beaujolais
+  - de l'Alsace
+  - du Bordelais
+  - de la Champagne
+  bonne: 0
+  explication: Cépage.
+  revoir: cours
+- question: Un rouge charpenté se sert vers…
+  choix:
+  - 16 à 18 °C
+  - 6 à 8 °C
+  - 22 à 24 °C
+  - 10 °C
+  bonne: 0
+  explication: Température de service.
+  revoir: cours

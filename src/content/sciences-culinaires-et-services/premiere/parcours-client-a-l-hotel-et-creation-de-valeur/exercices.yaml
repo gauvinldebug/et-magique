@@ -1,0 +1,76 @@
+exercices:
+- titre: Placer les actions dans le parcours
+  difficulte: 1
+  type: application
+  enonce: 'Classe : a) envoi d''une confirmation ; b) remise de la clé ; c) appel d''un taxi pour le client ; d) présentation de la facture ; e) réponse à un avis en ligne.'
+  indice: Avant, arrivée, pendant, départ, après.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Avant le séjour.
+  - type: methode
+    titre: b
+    texte: Arrivée.
+  - type: methode
+    titre: c
+    texte: Pendant le séjour.
+  - type: methode
+    titre: d
+    texte: Départ.
+  - type: methode
+    titre: e
+    texte: Après le séjour.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Avant, arrivée, pendant, départ, après.</mark>
+- titre: Établir une facture
+  difficulte: 2
+  type: methode
+  enonce: Deux adultes restent 3 nuits dans une chambre à 110 € TTC la nuit, prennent 2 petits déjeuners à 15 € chacun par nuit, et la taxe de séjour est de 1,50 € par adulte et par nuit. Calcule le total.
+  indice: Nuitées, petits déjeuners, taxe.
+  etapes:
+  - type: calcul
+    titre: Nuitées
+    texte: 3 × 110 = 330 €.
+  - type: calcul
+    titre: Petits déjeuners
+    texte: 2 × 15 × 3 = 90 €.
+  - type: calcul
+    titre: Taxe de séjour
+    texte: 2 × 1,50 × 3 = 9 €.
+  - type: calcul
+    titre: Total
+    texte: 330 + 90 + 9 = 429 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La facture s'élève à 429 €.</mark>
+- titre: Annulation avec arrhes
+  difficulte: 2
+  type: bac
+  enonce: 'Un client a versé 100 € d''arrhes. a) Il annule : que se passe-t-il ? b) L''hôtel, complet par erreur, annule : que doit-il ?'
+  indice: Règle des arrhes.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Le client perd ses 100 € d'arrhes, il ne doit rien de plus.
+  - type: methode
+    titre: b
+    texte: L'hôtel doit rembourser le double, soit 200 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) Le client perd 100 € ; b) l'hôtel rend 200 €.</mark>
+- titre: Le départ bâclé
+  difficulte: 2
+  type: piege
+  enonce: Un hôtel soigne l'accueil mais traite les départs à la chaîne, sans un mot. Explique le risque.
+  indice: Moments de vérité, dernière impression.
+  etapes:
+  - type: methode
+    titre: Dernière impression
+    texte: Le départ est le dernier souvenir du séjour, celui que le client garde en écrivant son avis.
+  - type: methode
+    titre: Risque
+    texte: Facture non vérifiée, client mécontent non entendu, avis négatif, pas de retour.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le départ est un moment de vérité aussi important que l'arrivée.</mark>

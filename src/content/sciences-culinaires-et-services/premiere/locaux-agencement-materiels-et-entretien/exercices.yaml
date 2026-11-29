@@ -1,0 +1,64 @@
+exercices:
+- titre: Ordonner un flux
+  difficulte: 1
+  type: application
+  enonce: 'Remets dans l''ordre le parcours d''un filet de poisson : dressage, livraison, cuisson, stockage en chambre froide, contrôle à réception, préparation.'
+  indice: Marche en avant.
+  etapes:
+  - type: methode
+    titre: Ordre
+    texte: Livraison, contrôle à réception, stockage, préparation, cuisson, dressage.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Livraison → contrôle → stockage → préparation → cuisson → dressage.</mark>
+- titre: Classer les matériels
+  difficulte: 2
+  type: methode
+  enonce: 'Classe : four mixte, cellule de refroidissement, chariot de service, piano, échelle à plaques, chambre froide négative.'
+  indice: Cuisson ou stockage, fixe ou mobile.
+  etapes:
+  - type: methode
+    titre: Cuisson
+    texte: Four mixte, piano (fixes).
+  - type: methode
+    titre: Stockage
+    texte: Cellule de refroidissement, chambre froide négative (fixes).
+  - type: methode
+    titre: Mobiles
+    texte: Chariot de service, échelle à plaques.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Cuisson : four, piano ; stockage : cellule, chambre froide ; mobiles : chariot, échelle.</mark>'
+- titre: Pourquoi entretenir ?
+  difficulte: 2
+  type: bac
+  enonce: Un hôtelier veut réduire le nettoyage des hottes de cuisine à une fois par an pour économiser. Donne trois arguments contre.
+  indice: Dimensions de l'entretien.
+  etapes:
+  - type: methode
+    titre: Sécurité
+    texte: Les graisses accumulées augmentent le risque d'incendie.
+  - type: methode
+    titre: Sanitaire et légal
+    texte: 'Dépôts et projections : risque de contamination ; obligation d''entretien à prouver.'
+  - type: methode
+    titre: Économique
+    texte: Moteurs encrassés, pannes, surconsommation d'énergie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Risque d'incendie, risque sanitaire et coûts de panne l'emportent sur l'économie.</mark>
+- titre: Les poubelles par la cuisine
+  difficulte: 2
+  type: piege
+  enonce: Dans un restaurant, les poubelles sont sorties par le passe en fin de service, « puisque le service est fini ». Est-ce acceptable ?
+  indice: Marche en avant dans le temps.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Les déchets ne doivent pas croiser les zones propres ; si un même passage sert, il faut séparer dans le temps et nettoyer ensuite.
+  - type: methode
+    titre: Condition
+    texte: Le passe doit être débarrassé, les sacs fermés, et la zone nettoyée et désinfectée après.
+  - type: conc
+    titre: Correction
+    texte: <mark>Acceptable seulement en marche en avant dans le temps, avec nettoyage après le passage.</mark>

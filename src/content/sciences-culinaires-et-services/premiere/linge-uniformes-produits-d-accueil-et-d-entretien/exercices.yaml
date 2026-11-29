@@ -1,0 +1,58 @@
+exercices:
+- titre: Plat ou éponge
+  difficulte: 1
+  type: application
+  enonce: 'Classe : drap housse, peignoir, nappe, tapis de bain, taie d''oreiller.'
+  indice: Tissé lisse ou bouclé ?
+  etapes:
+  - type: methode
+    titre: Plat
+    texte: Drap housse, nappe, taie.
+  - type: methode
+    titre: Éponge
+    texte: Peignoir, tapis de bain.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Plat : drap, nappe, taie ; éponge : peignoir, tapis.</mark>'
+- titre: Coût d'une recouche
+  difficulte: 2
+  type: methode
+  enonce: Avec les tarifs de l'exemple du cours, une recouche ne change que 2 serviettes de bain et 2 serviettes de toilette. Calcule le coût.
+  indice: Éponge seulement.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 2 × 0,55 + 2 × 0,30 = 1,70 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1,70 € par recouche.</mark>
+- titre: Interne ou externe
+  difficulte: 2
+  type: bac
+  enonce: Un hôtel de 25 chambres, sans place pour une lingerie, hésite entre traiter son linge en interne ou en externe. Conseille-le.
+  indice: Investissement, place, personnel.
+  etapes:
+  - type: methode
+    titre: Contraintes
+    texte: 'Pas de place, faible volume : une lingerie serait coûteuse et peu utilisée.'
+  - type: methode
+    titre: Externe
+    texte: Coût par pièce connu, pas d'investissement, mais stock tampon et délais à organiser.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le traitement externe est adapté, avec un stock tampon suffisant.</mark>
+- titre: Le produit le moins cher
+  difficulte: 2
+  type: piege
+  enonce: 'Produit A : 4 € le litre, dilution 1 %. Produit B : 2 € le litre, dilution 5 %. Lequel coûte le moins à l''usage pour 10 litres de solution ?'
+  indice: Quantité de produit nécessaire.
+  etapes:
+  - type: calcul
+    titre: A
+    texte: 10 × 0,01 = 0,1 l, soit 0,40 €.
+  - type: calcul
+    titre: B
+    texte: 10 × 0,05 = 0,5 l, soit 1 €.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le produit A, plus cher au litre, coûte 2,5 fois moins cher à l'usage.</mark>

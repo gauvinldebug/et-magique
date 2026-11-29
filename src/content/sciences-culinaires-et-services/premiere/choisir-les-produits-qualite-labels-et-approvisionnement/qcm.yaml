@@ -1,0 +1,37 @@
+questions:
+- question: Le Label Rouge garantit…
+  choix:
+  - une qualité supérieure
+  - une origine géographique
+  - un mode biologique
+  - un prix bas
+  bonne: 0
+  explication: Signe de qualité.
+  revoir: cours
+- question: Un circuit court comporte…
+  choix:
+  - au plus un intermédiaire
+  - au moins trois intermédiaires
+  - uniquement des importations
+  - une centrale d'achat obligatoire
+  bonne: 0
+  explication: Définition.
+  revoir: cours
+- question: Les œufs sont des…
+  choix:
+  - denrées d'origine animale
+  - denrées d'origine végétale
+  - produits de 5e gamme
+  - boissons
+  bonne: 0
+  explication: DOA.
+  revoir: cours
+- question: Un produit de saison est en général…
+  choix:
+  - meilleur et moins cher
+  - toujours importé
+  - plus cher
+  - interdit en restauration
+  bonne: 0
+  explication: Saisonnalité.
+  revoir: cours

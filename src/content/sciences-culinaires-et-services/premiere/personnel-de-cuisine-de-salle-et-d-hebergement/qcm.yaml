@@ -1,0 +1,37 @@
+questions:
+- question: Le garde-manger est responsable…
+  choix:
+  - des préparations froides
+  - des sauces
+  - des desserts
+  - de la plonge
+  bonne: 0
+  explication: Poste de cuisine.
+  revoir: cours
+- question: Le chef de rang travaille…
+  choix:
+  - en salle
+  - en cuisine
+  - aux étages
+  - à la réception
+  bonne: 0
+  explication: Brigade de salle.
+  revoir: cours
+- question: La gouvernante d'étage…
+  choix:
+  - contrôle la propreté des chambres
+  - prépare les cocktails
+  - gère les achats de viande
+  - encaisse les clients
+  bonne: 0
+  explication: Hébergement.
+  revoir: cours
+- question: Dans une cuisine d'assemblage, le personnel est surtout…
+  choix:
+  - polyvalent
+  - très spécialisé
+  - absent
+  - sous-traité en totalité
+  bonne: 0
+  explication: Organisation.
+  revoir: cours

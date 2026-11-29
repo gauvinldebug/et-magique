@@ -1,0 +1,37 @@
+questions:
+- question: Une salade lavée et coupée en sachet est un produit de…
+  choix:
+  - 4e gamme
+  - 5e gamme
+  - 2e gamme
+  - 1re gamme
+  bonne: 0
+  explication: Cru prêt à l'emploi.
+  revoir: cours
+- question: En liaison directe, le plat est consommé…
+  choix:
+  - peu après sa production
+  - plusieurs jours après
+  - toujours dans un autre lieu
+  - après congélation
+  bonne: 0
+  explication: Proximité dans le temps.
+  revoir: cours
+- question: Le concept de restauration associe…
+  choix:
+  - un système de production et un système de distribution
+  - un prix et une TVA
+  - un chef et un sommelier
+  - une carte et un menu
+  bonne: 0
+  explication: Définition.
+  revoir: cours
+- question: Le libre-service est…
+  choix:
+  - un mode de distribution
+  - un concept de fabrication
+  - une gamme de produits
+  - un type de liaison
+  bonne: 0
+  explication: Comment le plat parvient au client.
+  revoir: cours

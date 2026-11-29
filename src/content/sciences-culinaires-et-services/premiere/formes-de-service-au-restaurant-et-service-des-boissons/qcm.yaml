@@ -1,0 +1,37 @@
+questions:
+- question: Dans le service à l'anglaise…
+  choix:
+  - le serveur sert le client à la pince
+  - le client se sert lui-même
+  - l'assiette est dressée en cuisine
+  - le client va au buffet
+  bonne: 0
+  explication: Forme de service.
+  revoir: cours
+- question: Le service à l'assiette se fait…
+  choix:
+  - par la droite
+  - par la gauche
+  - par l'arrière
+  - indifféremment
+  bonne: 0
+  explication: Règle de service.
+  revoir: cours
+- question: Le plat d'un buffet chaud doit rester à…
+  choix:
+  - +63 °C au moins
+  - +30 °C
+  - +45 °C
+  - +10 °C
+  bonne: 0
+  explication: Maintien en température.
+  revoir: cours
+- question: Le plateau de courtoisie se trouve…
+  choix:
+  - dans la chambre
+  - au bar
+  - au buffet
+  - à la réception
+  bonne: 0
+  explication: Hébergement.
+  revoir: cours

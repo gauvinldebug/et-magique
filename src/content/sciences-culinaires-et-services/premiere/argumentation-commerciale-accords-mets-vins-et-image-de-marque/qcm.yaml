@@ -1,0 +1,37 @@
+questions:
+- question: Dans la méthode CAP, le P signifie…
+  choix:
+  - Preuve
+  - Prix
+  - Produit
+  - Présentation
+  bonne: 0
+  explication: Caractéristique, avantage, preuve.
+  revoir: cours
+- question: Choucroute et riesling est un accord…
+  choix:
+  - régional
+  - de contraste
+  - de couleur
+  - imposé
+  bonne: 0
+  explication: Même région.
+  revoir: cours
+- question: Avec un dessert sucré, le vin doit être…
+  choix:
+  - au moins aussi sucré
+  - sec et tannique
+  - très acide
+  - pétillant obligatoirement
+  bonne: 0
+  explication: Sinon il paraît acide.
+  revoir: cours
+- question: Le ticket moyen se calcule en divisant le chiffre d'affaires par…
+  choix:
+  - le nombre de couverts
+  - le nombre de serveurs
+  - le nombre de tables
+  - le coût matière
+  bonne: 0
+  explication: Indicateur de vente.
+  revoir: cours

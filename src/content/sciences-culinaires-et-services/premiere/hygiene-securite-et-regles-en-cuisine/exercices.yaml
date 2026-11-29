@@ -1,0 +1,70 @@
+exercices:
+- titre: Bonne température ?
+  difficulte: 1
+  type: application
+  enonce: 'Vérifie : a) un surgélateur à − 15 °C ; b) une chambre froide positive à + 3 °C ; c) un bain-marie de service à + 55 °C.'
+  indice: Seuils réglementaires.
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Insuffisant : il faut − 18 °C ou moins.'
+  - type: methode
+    titre: b
+    texte: Conforme (0 à + 4 °C).
+  - type: methode
+    titre: c
+    texte: 'Insuffisant : il faut + 63 °C au moins.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>a et c non conformes, b conforme.</mark>
+- titre: Nommer le danger
+  difficulte: 2
+  type: methode
+  enonce: 'Classe les dangers : un morceau de verre dans une salade ; des salmonelles dans une mayonnaise ; un reste de produit détergent dans un bac.'
+  indice: Biologique, chimique, physique.
+  etapes:
+  - type: methode
+    titre: Verre
+    texte: Physique.
+  - type: methode
+    titre: Salmonelles
+    texte: Biologique.
+  - type: methode
+    titre: Détergent
+    texte: Chimique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Physique, biologique, chimique.</mark>
+- titre: Organiser un refroidissement
+  difficulte: 2
+  type: bac
+  enonce: Une cuisine prépare 20 litres de sauce tomate à 11 h pour le service du soir. Décris les étapes pour respecter la réglementation.
+  indice: Refroidir, stocker, remettre en température.
+  etapes:
+  - type: methode
+    titre: Refroidir
+    texte: 'Répartir en bacs peu profonds, cellule de refroidissement : + 63 °C à + 10 °C en moins de 2 h, avec relevé.'
+  - type: methode
+    titre: Stocker
+    texte: Filmer, étiqueter (nom, date, heure), placer entre 0 et + 3 °C.
+  - type: methode
+    titre: Remettre en température
+    texte: Atteindre + 63 °C en moins d'une heure avant le service.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Refroidissement rapide tracé, stockage au froid, remise en température rapide.</mark>
+- titre: Elle sent bon
+  difficulte: 2
+  type: piege
+  enonce: 'Un commis veut utiliser une crème pâtissière restée trois heures à température ambiante : « Elle sent bon, elle est belle. » Que lui dire ?'
+  indice: Bactéries invisibles.
+  etapes:
+  - type: methode
+    titre: Risque
+    texte: 'Trois heures en zone dangereuse : multiplication bactérienne possible.'
+  - type: methode
+    titre: Indice trompeur
+    texte: Les bactéries pathogènes ne modifient ni l'odeur ni l'aspect.
+  - type: conc
+    titre: Correction
+    texte: '<mark>La crème doit être jetée : l''apparence ne prouve rien.</mark>'

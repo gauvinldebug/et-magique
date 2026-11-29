@@ -1,0 +1,37 @@
+questions:
+- question: La crème anglaise cuit à…
+  choix:
+  - 83 à 85 °C, sans bouillir
+  - 100 °C
+  - 63 °C
+  - 120 °C
+  bonne: 0
+  explication: Cuisson à la nappe.
+  revoir: cours
+- question: Un fond blanc est préparé…
+  choix:
+  - sans coloration des os
+  - avec des os colorés au four
+  - avec des arêtes de poisson
+  - avec du chocolat
+  bonne: 0
+  explication: Fond de base.
+  revoir: cours
+- question: Le braisage est une cuisson…
+  choix:
+  - mixte
+  - par concentration seule
+  - par expansion seule
+  - à la vapeur
+  bonne: 0
+  explication: Saisir puis mouiller.
+  revoir: cours
+- question: Le croustillant d'une pâte se perçoit aussi par…
+  choix:
+  - l'ouïe
+  - l'odorat seul
+  - la vue seule
+  - aucun sens
+  bonne: 0
+  explication: Évaluation sensorielle.
+  revoir: cours

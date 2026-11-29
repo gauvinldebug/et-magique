@@ -1,0 +1,37 @@
+questions:
+- question: Un séminaire d'entreprise relève du segment…
+  choix:
+  - groupe affaires
+  - individuel loisirs
+  - groupe loisirs
+  - individuel affaires
+  bonne: 0
+  explication: Segmentation.
+  revoir: cours
+- question: Appeler un habitué par son nom répond au besoin…
+  choix:
+  - d'être reconnu
+  - d'être servi rapidement
+  - d'obtenir un avantage
+  - d'être rassuré
+  bonne: 0
+  explication: Reconnaissance.
+  revoir: cours
+- question: Face à un client malentendant, il faut…
+  choix:
+  - se placer face à lui et parler distinctement
+  - crier
+  - s'adresser à son voisin
+  - éviter de lui parler
+  bonne: 0
+  explication: Accueil adapté.
+  revoir: cours
+- question: La segmentation consiste à…
+  choix:
+  - découper la clientèle en groupes aux attentes proches
+  - fixer les prix
+  - choisir les fournisseurs
+  - classer les vins
+  bonne: 0
+  explication: Définition.
+  revoir: cours

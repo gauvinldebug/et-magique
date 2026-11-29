@@ -1,0 +1,37 @@
+questions:
+- question: La marche en avant consiste à…
+  choix:
+  - faire progresser les produits du souillé vers le propre sans retour
+  - nettoyer en fin de semaine
+  - servir dans l'ordre des tables
+  - avancer la mise en place
+  bonne: 0
+  explication: Principe d'hygiène.
+  revoir: cours
+- question: L'office est…
+  choix:
+  - une zone tampon entre la cuisine et la salle
+  - le bureau du directeur
+  - la cave
+  - la chambre froide
+  bonne: 0
+  explication: Implantation.
+  revoir: cours
+- question: Une cellule de refroidissement est un matériel…
+  choix:
+  - de stockage et de refroidissement rapide
+  - de cuisson
+  - de plonge
+  - de service en salle
+  bonne: 0
+  explication: Matériel.
+  revoir: cours
+- question: La traçabilité du nettoyage permet de…
+  choix:
+  - prouver que les opérations ont été faites
+  - éviter de nettoyer
+  - calculer la TVA
+  - fixer les prix
+  bonne: 0
+  explication: Obligation de résultat.
+  revoir: cours

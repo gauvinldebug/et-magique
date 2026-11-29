@@ -1,0 +1,73 @@
+exercices:
+- titre: Classer les gammes
+  difficulte: 1
+  type: application
+  enonce: 'Classe : salade lavée en sachet, haricots verts en conserve, filets de poisson surgelés, poulet entier frais, purée cuite sous vide.'
+  indice: Conservation et préparation.
+  etapes:
+  - type: methode
+    titre: 1re
+    texte: Poulet entier frais.
+  - type: methode
+    titre: 2e
+    texte: Haricots en conserve.
+  - type: methode
+    titre: 3e
+    texte: Poisson surgelé.
+  - type: methode
+    titre: 4e
+    texte: Salade en sachet.
+  - type: methode
+    titre: 5e
+    texte: Purée sous vide.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Poulet 1re, haricots 2e, poisson 3e, salade 4e, purée 5e.</mark>
+- titre: Nommer le concept
+  difficulte: 2
+  type: methode
+  enonce: Un bistrot épluche et cuisine ses légumes, mais achète ses fonds de sauce déshydratés et sa pâte brisée. Quel concept de fabrication ?
+  indice: Base et exceptions.
+  etapes:
+  - type: methode
+    titre: Base
+    texte: Produits bruts travaillés sur place.
+  - type: methode
+    titre: Exceptions
+    texte: Quelques produits élaborés selon les besoins.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cuisine traditionnelle avec assemblage d'opportunité.</mark>
+- titre: Analyser un concept
+  difficulte: 2
+  type: bac
+  enonce: Une cafétéria d'hôpital reçoit des plats cuisinés d'une cuisine centrale située à 20 km, les réchauffe et les sert en libre-service. Analyse son concept.
+  indice: Fabrication, liaison, distribution.
+  etapes:
+  - type: methode
+    titre: Fabrication
+    texte: 'Produits cuits prêts à réchauffer : cuisine de 5e gamme sur le site.'
+  - type: methode
+    titre: Liaison
+    texte: 'Différée : production ailleurs et plus tôt.'
+  - type: methode
+    titre: Distribution
+    texte: Libre-service.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Régénération de plats préparés en liaison différée, distribués en libre-service.</mark>
+- titre: Assemblage, donc mauvais
+  difficulte: 2
+  type: piege
+  enonce: Un élève affirme qu'un restaurant qui utilise des légumes de 4e gamme « ne cuisine pas vraiment ». Nuance.
+  indice: Choix d'organisation.
+  etapes:
+  - type: methode
+    titre: Intérêt
+    texte: Gain de temps, hygiène maîtrisée, régularité, moins de déchets en cuisine.
+  - type: methode
+    titre: Qualité
+    texte: Elle dépend du choix des produits et du travail de cuisson et d'assaisonnement.
+  - type: conc
+    titre: Correction
+    texte: <mark>Utiliser des produits prêts à l'emploi est un choix d'organisation, pas un défaut en soi.</mark>
