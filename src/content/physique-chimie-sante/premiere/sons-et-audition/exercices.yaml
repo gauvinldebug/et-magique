@@ -1,0 +1,25 @@
+exercices:
+- titre: Fréquence d'un son
+  difficulte: 1
+  type: application
+  enonce: Un son a une période de 0,5 ms. Calcule sa fréquence et dis s'il est grave ou aigu.
+  indice: f = 1/T en secondes.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: f = 1 ÷ 0,0005 = 2 000 Hz.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>2 000 Hz : son audible, dans le haut des médiums.</mark>'
+- titre: Lire un audiogramme
+  difficulte: 2
+  type: methode
+  enonce: Un audiogramme montre des seuils de 15 dB à 250, 500 et 1 000 Hz, puis 45 dB à 4 000 Hz et 60 dB à 8 000 Hz, chez une personne de 70 ans. Interprète.
+  indice: Où se situe la perte ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Audition normale dans les graves et médiums, perte moyenne dans les aigus.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Presbyacousie : perte des aigus liée à l''âge, compensable par une prothèse réglée sur ces fréquences.</mark>'

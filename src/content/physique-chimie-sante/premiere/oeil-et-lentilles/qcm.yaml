@@ -1,0 +1,28 @@
+questions:
+- question: Le rayon qui passe par le centre optique…
+  choix:
+  - n'est pas dévié
+  - passe par F'
+  - devient parallèle à l'axe
+  - est réfléchi
+  bonne: 0
+  explication: Règle de construction.
+  revoir: cours
+- question: Dans le modèle de l'œil, la rétine est représentée par…
+  choix:
+  - un écran
+  - une lentille
+  - un diaphragme
+  - un miroir
+  bonne: 0
+  explication: L'image s'y forme.
+  revoir: cours
+- question: L'élément qui règle la quantité de lumière entrant dans l'œil est…
+  choix:
+  - l'iris
+  - le cristallin
+  - la rétine
+  - le nerf optique
+  bonne: 0
+  explication: Il modifie la taille de la pupille.
+  revoir: cours

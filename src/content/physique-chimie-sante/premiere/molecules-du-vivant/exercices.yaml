@@ -1,0 +1,25 @@
+exercices:
+- titre: Saturé ou insaturé
+  difficulte: 1
+  type: application
+  enonce: L'acide palmitique a pour formule C₁₅H₃₁–COOH et l'acide oléique C₁₇H₃₃–COOH. Lequel est insaturé ? Justifie.
+  indice: Une chaîne saturée CₙH₂ₙ₊₁.
+  etapes:
+  - type: methode
+    titre: Comparaison
+    texte: 'Une chaîne saturée de n carbones porte 2n + 1 hydrogènes. C₁₅H₃₁ : 2 × 15 + 1 = 31, saturée. C₁₇H₃₃ : il en faudrait 35 ; il manque 2 H, soit une double liaison.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'acide oléique est insaturé (une double liaison C=C).</mark>
+- titre: Identifier un test
+  difficulte: 2
+  type: methode
+  enonce: On chauffe du glucose et du fructose avec de la liqueur de Fehling. Seul le tube de glucose devient rouge brique. Explique.
+  indice: Fonction aldéhyde.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: Fehling révèle les aldéhydes ; le glucose en possède une, le fructose a une cétone.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le test distingue les deux isomères par leur fonction.</mark>

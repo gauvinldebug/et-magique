@@ -1156,6 +1156,13 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'securite-electrique', titre: 'Comment les risques électriques dans l\'habitat sont-ils limités ?' },
       { slug: 'infrarouges-et-detection', titre: 'Comment les infrarouges sont-ils utilisés pour détecter ?' },
       { slug: 'securite-routiere', titre: 'Comment la vitesse influe-t-elle sur la distance d\'arrêt ?' },
+      { slug: 'sons-et-audition', titre: 'Comment entend-on et comment compense-t-on une perte auditive ?' },
+      { slug: 'oeil-et-lentilles', titre: 'Comment l\'œil et les lentilles forment-ils des images ?' },
+      { slug: 'defauts-de-la-vision', titre: 'Comment les défauts de la vision sont-ils corrigés ?' },
+      { slug: 'debit-et-pression-sanguine', titre: 'Comment les fluides permettent-ils d\'analyser la pression sanguine ?' },
+      { slug: 'molecules-organiques', titre: 'Comment décrire les molécules organiques ?' },
+      { slug: 'molecules-du-vivant', titre: 'Quelle est la structure des molécules d\'intérêt biologique ?' },
+      { slug: 'eau-et-solubilite', titre: 'Comment la structure de l\'eau explique-t-elle ses propriétés ?' },
     ],
   },
 };

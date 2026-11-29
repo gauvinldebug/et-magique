@@ -1,0 +1,28 @@
+questions:
+- question: Les ultrasons ont une fréquence…
+  choix:
+  - supérieure à 20 000 Hz
+  - inférieure à 20 Hz
+  - comprise entre 20 et 20 000 Hz
+  - nulle
+  bonne: 0
+  explication: Inaudibles pour l'homme.
+  revoir: cours
+- question: Les cellules qui transforment la vibration en message nerveux se trouvent…
+  choix:
+  - dans la cochlée
+  - dans le tympan
+  - dans le pavillon
+  - dans les osselets
+  bonne: 0
+  explication: Cellules ciliées de l'oreille interne.
+  revoir: cours
+- question: Le seuil de risque pour une exposition prolongée est d'environ…
+  choix:
+  - 85 dB
+  - 30 dB
+  - 60 dB
+  - 10 dB
+  bonne: 0
+  explication: Au-delà, il faut limiter la durée.
+  revoir: cours
