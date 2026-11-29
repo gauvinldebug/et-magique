@@ -1,0 +1,70 @@
+exercices:
+- titre: Calculer une diagonale
+  difficulte: 1
+  type: application
+  enonce: Un panneau rectangulaire mesure 2,4 m sur 1,0 m. Calcule la longueur de sa diagonale.
+  indice: Triangle rectangle.
+  etapes:
+  - type: calcul
+    titre: Pythagore
+    texte: $d^2 = 2{,}4^2 + 1^2 = 5{,}76 + 1 = 6{,}76$
+  - type: calcul
+    titre: Racine
+    texte: $d = \sqrt{6{,}76} = 2{,}6$ m
+  - type: conc
+    titre: Réponse
+    texte: <mark>La diagonale mesure 2,6 m.</mark>
+- titre: Volume d'une cuve
+  difficulte: 2
+  type: methode
+  enonce: Une cuve cylindrique a un diamètre de 1,2 m et une hauteur de 2 m. Calcule son volume en m³ puis en litres (arrondi au litre).
+  indice: Rayon = diamètre / 2.
+  etapes:
+  - type: calcul
+    titre: Rayon
+    texte: $R = 0{,}6$ m
+  - type: calcul
+    titre: Volume
+    texte: $V = \pi \times 0{,}6^2 \times 2 = 0{,}72\pi \approx 2{,}262$ m³
+  - type: calcul
+    titre: Litres
+    texte: $2{,}262 \times 1\,000 \approx 2\,262$ L
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 2,262 m³, soit 2 262 L.</mark>
+- titre: Vérifier l'équerre
+  difficulte: 2
+  type: piege
+  enonce: Pour vérifier l'angle d'une dalle, un maçon mesure 1,5 m sur un côté, 2 m sur l'autre et 2,6 m en diagonale. Un apprenti affirme que l'angle est droit. A-t-il raison ?
+  indice: Réciproque de Pythagore.
+  etapes:
+  - type: calcul
+    titre: Somme des carrés
+    texte: $1{,}5^2 + 2^2 = 2{,}25 + 4 = 6{,}25$
+  - type: calcul
+    titre: Plus grand côté
+    texte: $2{,}6^2 = 6{,}76$
+  - type: piege
+    titre: Erreur
+    texte: Conclure à vue d'œil sans vérifier l'égalité.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>6,25 ≠ 6,76 : l''angle n''est pas droit ; pour qu''il le soit, la diagonale devrait mesurer 2,5 m.</mark>'
+- titre: Hauteur d'un pylône
+  difficulte: 3
+  type: bac
+  enonce: Un technicien de 1,80 m se tient à 4 m d'un pylône. Son ombre mesure 1,5 m et son extrémité coïncide avec celle de l'ombre du pylône. On admet que le technicien et le pylône sont verticaux, donc parallèles. Calcule la hauteur du pylône.
+  indice: Le petit triangle et le grand triangle.
+  etapes:
+  - type: methode
+    titre: Configuration
+    texte: 'Sommet commun : l''extrémité des ombres. Petit triangle : ombre 1,5 m et hauteur 1,80 m. Grand triangle : ombre $1{,}5 + 4 = 5{,}5$ m.'
+  - type: calcul
+    titre: Thalès
+    texte: $\dfrac{1{,}8}{H} = \dfrac{1{,}5}{5{,}5}$
+  - type: calcul
+    titre: Produit en croix
+    texte: $H = \dfrac{1{,}8 \times 5{,}5}{1{,}5} = 6{,}6$ m
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le pylône mesure 6,6 m.</mark>

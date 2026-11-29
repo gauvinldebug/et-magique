@@ -1848,4 +1848,16 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'formation-tout-au-long-de-la-vie', titre: 'Se former tout au long de la vie' },
     ],
   },
+  'maths-pro': {
+    seconde: [
+      { slug: 'statistique-a-une-variable', titre: 'Statistique à une variable : résumer et comparer des séries' },
+      { slug: 'probabilites-et-fluctuation', titre: 'Probabilités et fluctuation des fréquences' },
+      { slug: 'premier-degre', titre: 'Résoudre un problème du premier degré' },
+      { slug: 'notion-de-fonction', titre: 'Fonctions : représenter, lire, étudier les variations' },
+      { slug: 'fonction-affine-et-fonction-carre', titre: 'Fonction affine, fonction carré et systèmes' },
+      { slug: 'calculs-commerciaux-et-financiers', titre: 'Calculs commerciaux et financiers : factures, remises, intérêts' },
+      { slug: 'geometrie-plane-et-solides', titre: 'Géométrie : figures, solides, Pythagore et Thalès' },
+      { slug: 'algorithmique-et-programmation', titre: 'Algorithmique et programmation en Python' },
+    ],
+  },
 };

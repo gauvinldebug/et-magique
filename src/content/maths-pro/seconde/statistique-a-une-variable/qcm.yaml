@@ -1,0 +1,37 @@
+questions:
+- question: 'La médiane de 3 ; 5 ; 8 ; 10 ; 30 est :'
+  choix:
+  - '8'
+  - 11,2
+  - '5'
+  - '30'
+  bonne: 0
+  explication: Valeur du milieu de la série rangée.
+  revoir: cours
+- question: 'L''écart interquartile est :'
+  choix:
+  - Q3 − Q1
+  - max − min
+  - Q3 + Q1
+  - moyenne − médiane
+  bonne: 0
+  explication: Il mesure la moitié centrale.
+  revoir: cours
+- question: 'Pour montrer une évolution mensuelle, on utilise :'
+  choix:
+  - une courbe à lignes brisées
+  - un diagramme en secteurs
+  - une boîte à moustaches
+  - un tableau à double entrée
+  bonne: 0
+  explication: Le temps est en abscisse.
+  revoir: cours
+- question: 'Une valeur extrême influence surtout :'
+  choix:
+  - la moyenne
+  - la médiane
+  - le premier quartile
+  - le mode
+  bonne: 0
+  explication: La médiane résiste aux valeurs extrêmes.
+  revoir: cours

@@ -1,0 +1,37 @@
+questions:
+- question: 'Si f(x) = x + 7, l''image de 3 est :'
+  choix:
+  - '10'
+  - −4
+  - '21'
+  - '3'
+  bonne: 0
+  explication: 3 + 7.
+  revoir: cours
+- question: 'Une fonction linéaire est représentée par :'
+  choix:
+  - une droite passant par l'origine
+  - une parabole
+  - une droite horizontale
+  - une courbe quelconque
+  bonne: 0
+  explication: Proportionnalité.
+  revoir: cours
+- question: 'Le point (4 ; 9) est sur la courbe de f si :'
+  choix:
+  - f(4) = 9
+  - f(9) = 4
+  - f(4) = 4
+  - f(0) = 9
+  bonne: 0
+  explication: y = f(x).
+  revoir: cours
+- question: 'Si f est croissante, la fonction −2f est :'
+  choix:
+  - décroissante
+  - croissante
+  - constante
+  - toujours positive
+  bonne: 0
+  explication: k < 0 inverse les variations.
+  revoir: cours

@@ -1,0 +1,67 @@
+exercices:
+- titre: Calculer des images
+  difficulte: 1
+  type: application
+  enonce: Soit $f(x) = 3x - 5$. Calcule $f(0)$, $f(4)$ et $f(-2)$, puis l'antécédent de 10.
+  indice: Remplace x.
+  etapes:
+  - type: calcul
+    titre: Images
+    texte: $f(0) = -5$ ; $f(4) = 12 - 5 = 7$ ; $f(-2) = -6 - 5 = -11$.
+  - type: calcul
+    titre: Antécédent de 10
+    texte: $3x - 5 = 10$, donc $3x = 15$ et $x = 5$.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>−5 ; 7 ; −11 ; antécédent de 10 : 5.</mark>'
+- titre: Reconnaître la proportionnalité
+  difficulte: 2
+  type: methode
+  enonce: 'Tableau 1 : 2 m → 7 €, 4 m → 14 €, 10 m → 35 €. Tableau 2 : 1 h → 45 €, 2 h → 80 €, 3 h → 115 €. Lequel est une situation de proportionnalité ? Donne la fonction linéaire.'
+  indice: Calcule les quotients.
+  etapes:
+  - type: calcul
+    titre: Tableau 1
+    texte: '$\dfrac{7}{2} = \dfrac{14}{4} = \dfrac{35}{10} = 3{,}5$ : proportionnel.'
+  - type: calcul
+    titre: Tableau 2
+    texte: '$45$, puis $\dfrac{80}{2} = 40$ : quotients différents, non proportionnel.'
+  - type: methode
+    titre: Fonction
+    texte: $f(x) = 3{,}5x$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le tableau 1, avec f(x) = 3,5x.</mark>
+- titre: Image ou antécédent ?
+  difficulte: 2
+  type: piege
+  enonce: 'Sur la courbe d''une fonction $g$, on lit que le point $(2 ; 6)$ appartient à la courbe. Un élève écrit : « L''image de 6 est 2. » Corrige.'
+  indice: Qui est en abscisse ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Inverser abscisse et ordonnée.
+  - type: methode
+    titre: Lecture
+    texte: Le point $(2 ; 6)$ signifie $g(2) = 6$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'image de 2 est 6 ; 2 est un antécédent de 6.</mark>
+- titre: Étudier une consommation
+  difficulte: 3
+  type: bac
+  enonce: 'La puissance consommée (en kW) par une machine pendant un cycle de 30 min est : 0 min : 2 ; 10 min : 8 ; 20 min : 8 ; 30 min : 3 ; elle augmente de 0 à 10 min, reste constante de 10 à 20 min, puis diminue. Dresse le tableau de variations, donne le maximum et le minimum, puis décris la fonction si l''on ajoute un ventilateur de 0,5 kW en permanence.'
+  indice: Variations, extremums, f + k.
+  etapes:
+  - type: methode
+    titre: Tableau
+    texte: Croissante sur $[0 ; 10]$, constante sur $[10 ; 20]$, décroissante sur $[20 ; 30]$.
+  - type: methode
+    titre: Extremums
+    texte: Maximum 8 kW, atteint sur $[10 ; 20]$ ; minimum 2 kW à $t = 0$.
+  - type: methode
+    titre: Ventilateur
+    texte: 'Nouvelle fonction $P(t) + 0{,}5$ : mêmes variations, maximum 8,5 kW, minimum 2,5 kW.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Ajouter une constante déplace la courbe sans changer ses variations.</mark>

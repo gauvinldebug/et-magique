@@ -1,0 +1,67 @@
+exercices:
+- titre: Lire une fonction affine
+  difficulte: 1
+  type: application
+  enonce: 'Pour $f(x) = -2x + 6$ : donne le coefficient directeur, l''ordonnée à l''origine, le sens de variation, puis calcule $f(0)$ et $f(3)$ pour tracer la droite.'
+  indice: a et b se lisent dans l'expression.
+  etapes:
+  - type: methode
+    titre: Lecture
+    texte: $a = -2$ ; $b = 6$ ; $a < 0$ donc décroissante.
+  - type: calcul
+    titre: Deux points
+    texte: '$f(0) = 6$ et $f(3) = 0$ : la droite passe par $(0 ; 6)$ et $(3 ; 0)$.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Droite décroissante passant par (0 ; 6) et (3 ; 0).</mark>
+- titre: Trouver l'expression
+  difficulte: 2
+  type: methode
+  enonce: Un réservoir contient 40 L après 2 min de remplissage et 70 L après 8 min. Le volume est une fonction affine du temps. Détermine $V(t)$ et le volume au départ.
+  indice: Calcule a puis b.
+  etapes:
+  - type: calcul
+    titre: Coefficient
+    texte: $a = \dfrac{70 - 40}{8 - 2} = \dfrac{30}{6} = 5$ L par minute.
+  - type: calcul
+    titre: Ordonnée à l'origine
+    texte: $40 = 5 \times 2 + b$, donc $b = 30$.
+  - type: methode
+    titre: Expression
+    texte: $V(t) = 5t + 30$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>V(t) = 5t + 30 ; il y avait 30 L au départ.</mark>
+- titre: Les deux solutions
+  difficulte: 2
+  type: piege
+  enonce: 'La surface d''une plaque carrée de côté $x$ (en m) vaut 2,25 m². Un élève écrit : « $x^2 = 2{,}25$ donc $x = 1{,}5$ ou $x = -1{,}5$ : le côté mesure 1,5 m ou −1,5 m. » Corrige.'
+  indice: Une longueur peut-elle être négative ?
+  etapes:
+  - type: calcul
+    titre: Équation
+    texte: '$x^2 = 2{,}25$ a bien deux solutions : $1{,}5$ et $-1{,}5$.'
+  - type: piege
+    titre: Erreur
+    texte: Garder une solution sans sens dans le problème.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une longueur est positive : le côté mesure 1,5 m.</mark>'
+- titre: Choisir un forfait
+  difficulte: 3
+  type: bac
+  enonce: 'Forfait A : 0,20 € le kWh. Forfait B : 12 € d''abonnement par mois + 0,15 € le kWh. On note $x$ la consommation mensuelle en kWh. Écris les deux fonctions, résous le système correspondant et indique le forfait le plus avantageux selon la consommation.'
+  indice: Intersection de deux droites.
+  etapes:
+  - type: methode
+    titre: Fonctions
+    texte: $A(x) = 0{,}2x$ (linéaire) ; $B(x) = 0{,}15x + 12$ (affine).
+  - type: calcul
+    titre: Intersection
+    texte: $0{,}2x = 0{,}15x + 12$, donc $0{,}05x = 12$ et $x = 240$ ; $y = 48$ €.
+  - type: methode
+    titre: Lecture
+    texte: Sous 240 kWh, la droite de A est en dessous ; au-delà, celle de B.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>A est meilleur sous 240 kWh par mois, B au-delà ; à 240 kWh, les deux coûtent 48 €.</mark>
