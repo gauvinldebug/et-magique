@@ -1,0 +1,25 @@
+exercices:
+- titre: Classer des revenus
+  difficulte: 1
+  type: application
+  enonce: 'Classe : un salaire, un dividende, un loyer perçu, le RSA.'
+  indice: Primaire ou transfert ?
+  etapes:
+  - type: methode
+    titre: Critère
+    texte: Les revenus primaires viennent de la production ; les transferts viennent des administrations.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Primaires : salaire, dividende, loyer. Transfert : RSA.</mark>'
+- titre: Calculer un revenu disponible
+  difficulte: 2
+  type: application
+  enonce: Revenus primaires 28 000 €, prélèvements 7 000 €, transferts 3 000 €. Quel revenu disponible ?
+  indice: Formule.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 28 000 − 7 000 + 3 000 = 24 000.
+  - type: conc
+    titre: Réponse
+    texte: <mark>24 000 €.</mark>

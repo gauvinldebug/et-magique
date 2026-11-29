@@ -1,0 +1,40 @@
+exercices:
+- titre: Calculer une valeur ajoutée
+  difficulte: 1
+  type: application
+  enonce: Un garage facture 200 000 € et achète 80 000 € de pièces et 15 000 € d'énergie. Calcule sa valeur ajoutée.
+  indice: CA moins consommations intermédiaires.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 200 000 − (80 000 + 15 000) = 105 000.
+  - type: conc
+    titre: Réponse
+    texte: <mark>105 000 €.</mark>
+- titre: Gain de productivité
+  difficulte: 2
+  type: application
+  enonce: Une équipe produit 400 pièces en 8 heures, puis 480 pièces en 8 heures après l'achat d'une machine. Calcule le gain de productivité horaire en pourcentage.
+  indice: Productivité = production / heures.
+  etapes:
+  - type: calcul
+    titre: Avant, après
+    texte: 400 / 8 = 50 pièces par heure ; 480 / 8 = 60 pièces par heure.
+  - type: calcul
+    titre: Évolution
+    texte: (60 − 50) / 50 × 100 = 20 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un gain de productivité de 20 %.</mark>
+- titre: Limites du PIB
+  difficulte: 2
+  type: application
+  enonce: Pourquoi un pays au PIB par habitant élevé peut-il avoir un IDH moins bon qu'un autre ?
+  indice: Ce que mesure l'IDH.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: L'IDH intègre la santé et l'éducation, pas seulement le revenu.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le revenu élevé peut aller avec une espérance de vie ou une scolarisation plus faibles.</mark>

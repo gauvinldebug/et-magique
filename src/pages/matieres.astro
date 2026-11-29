@@ -26,12 +26,12 @@ const nbDans = (slug: string, niv: string[]) => publies.filter((c) => c.matiere 
 // la page reste légère, surtout sur téléphone.
 const GRANDES = new Set(['maths', 'francais', 'histoire', 'anglais', 'physique', 'svt', 'ses', 'hggsp', 'nsi', 'philosophie']);
 const enLigne = (m: (typeof MATIERES)[number], niv: string[]) => m.active && nbDans(m.slug, niv) > 0;
-const college = { actives: MATIERES.filter((m) => m.active && a(m, NIV_COLLEGE) && GRANDES.has(m.slug)), autres: MATIERES.filter((m) => !GRANDES.has(m.slug) && enLigne(m, NIV_COLLEGE)), bientot: MATIERES.filter((m) => a(m, NIV_COLLEGE) && (!m.active || (!GRANDES.has(m.slug) && !enLigne(m, NIV_COLLEGE)))) };
-const lycee = { actives: MATIERES.filter((m) => m.active && m.specialite && GRANDES.has(m.slug)), autres: MATIERES.filter((m) => m.specialite && !GRANDES.has(m.slug) && enLigne(m, NIV_SPE)), bientot: MATIERES.filter((m) => m.specialite && (!m.active || (!GRANDES.has(m.slug) && !enLigne(m, NIV_SPE)))) };
-const SECONDE = MATIERES.filter((m) => m.active && m.specialite && (m.niveaux ?? TOUS).includes('seconde'));
-const troncActives = MATIERES.filter((m) => m.active && !m.specialite && a(m, ['seconde', 'premiere', 'terminale']) && GRANDES.has(m.slug));
-const troncAutres = MATIERES.filter((m) => !m.specialite && !GRANDES.has(m.slug) && enLigne(m, NIV_LYCEE));
-const tronc = MATIERES.filter((m) => !m.specialite && a(m, ['seconde', 'premiere', 'terminale']) && (!m.active || (!GRANDES.has(m.slug) && !enLigne(m, NIV_LYCEE))));
+const college = { actives: MATIERES.filter((m) => !m.voie && m.active && a(m, NIV_COLLEGE) && GRANDES.has(m.slug)), autres: MATIERES.filter((m) => !m.voie && !GRANDES.has(m.slug) && enLigne(m, NIV_COLLEGE)), bientot: MATIERES.filter((m) => !m.voie && a(m, NIV_COLLEGE) && (!m.active || (!GRANDES.has(m.slug) && !enLigne(m, NIV_COLLEGE)))) };
+const lycee = { actives: MATIERES.filter((m) => !m.voie && m.active && m.specialite && GRANDES.has(m.slug)), autres: MATIERES.filter((m) => !m.voie && m.specialite && !GRANDES.has(m.slug) && enLigne(m, NIV_SPE)), bientot: MATIERES.filter((m) => !m.voie && m.specialite && (!m.active || (!GRANDES.has(m.slug) && !enLigne(m, NIV_SPE)))) };
+const SECONDE = MATIERES.filter((m) => !m.voie && m.active && m.specialite && (m.niveaux ?? TOUS).includes('seconde'));
+const troncActives = MATIERES.filter((m) => !m.voie && m.active && !m.specialite && a(m, ['seconde', 'premiere', 'terminale']) && GRANDES.has(m.slug));
+const troncAutres = MATIERES.filter((m) => !m.voie && !m.specialite && !GRANDES.has(m.slug) && enLigne(m, NIV_LYCEE));
+const tronc = MATIERES.filter((m) => !m.voie && !m.specialite && a(m, ['seconde', 'premiere', 'terminale']) && (!m.active || (!GRANDES.has(m.slug) && !enLigne(m, NIV_LYCEE))));
 // Voies technologique, professionnelle et agricole : ce qui sert déjà (matières communes en ligne),
 // puis les séries et leurs matières propres, à venir.
 const VOIES: Record<string, { communes: string[]; series: { nom: string; long: string; matieres: string[] }[]; note: string }> = {
@@ -67,7 +67,7 @@ const VOIES: Record<string, { communes: string[]; series: { nom: string; long: s
     ],
   },
 };
-const communesDe = (id: string) => (VOIES[id]?.communes ?? []).map((slug) => MATIERES.find((m) => m.slug === slug)).filter((m) => m && m.active && publies.some((c) => c.matiere === m.slug)) as (typeof MATIERES)[number][];
+const communesDe = (id: string) => [...(VOIES[id]?.communes ?? []), ...MATIERES.filter((m) => m.voie === id).map((m) => m.slug)].map((slug) => MATIERES.find((m) => m.slug === slug)).filter((m) => m && m.active && publies.some((c) => c.matiere === m.slug)) as (typeof MATIERES)[number][];
 const texte = (m: (typeof MATIERES)[number], niv: string[], plage: string) => `${nbDans(m.slug, niv)} chapitres, ${m.slug === 'technologie' ? 'de la 5e à la 3e' : plage}`;
 
 ---

@@ -1,0 +1,37 @@
+exercices:
+- titre: Identifier une source
+  difficulte: 1
+  type: application
+  enonce: Le SMIC est revalorisé chaque année par décret. De quelle source s'agit-il ?
+  indice: Qui prend un décret ?
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Un décret est pris par le pouvoir exécutif.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est un règlement.</mark>
+- titre: Directive ou règlement
+  difficulte: 2
+  type: application
+  enonce: Une règle européenne s'applique dès sa publication dans tous les États sans loi nationale. Est-ce une directive ou un règlement ?
+  indice: Application directe.
+  etapes:
+  - type: methode
+    titre: Distinction
+    texte: La directive doit être transposée ; le règlement est directement applicable.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est un règlement européen.</mark>
+- titre: La QPC
+  difficulte: 3
+  type: application
+  enonce: Au cours de son procès, Karim estime que la loi qu'on lui applique est contraire à la liberté d'expression. Que peut-il faire ?
+  indice: Contrôle a posteriori.
+  etapes:
+  - type: methode
+    titre: Procédure
+    texte: Il pose une QPC ; si elle est sérieuse, la Cour de cassation la transmet au Conseil constitutionnel.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le Conseil constitutionnel peut abroger la loi si elle est contraire à la Constitution.</mark>

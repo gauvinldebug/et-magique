@@ -1,0 +1,40 @@
+exercices:
+- titre: Calculer une élasticité
+  difficulte: 2
+  type: application
+  enonce: Le prix d'un jus passe de 2 € à 2,20 € et les ventes de 5 000 à 4 000 unités. Calcule l'élasticité prix.
+  indice: '% quantité / % prix.'
+  etapes:
+  - type: calcul
+    titre: Variations
+    texte: 'Prix : + 10 %. Quantité : − 20 %.'
+  - type: calcul
+    titre: Élasticité
+    texte: − 20 / 10 = − 2.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>− 2 : la demande est élastique.</mark>'
+- titre: Coût moyen
+  difficulte: 1
+  type: application
+  enonce: Une entreprise produit 2 000 unités pour un coût total de 30 000 €. Calcule le coût moyen.
+  indice: Coût total / quantité.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 30 000 / 2 000 = 15.
+  - type: conc
+    titre: Réponse
+    texte: <mark>15 € par unité.</mark>
+- titre: Structure de marché
+  difficulte: 2
+  type: application
+  enonce: Trois opérateurs détiennent 85 % du marché du mobile. Quelle structure ?
+  indice: Quelques vendeurs.
+  etapes:
+  - type: methode
+    titre: Critère
+    texte: Peu de vendeurs, forte concentration.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un oligopole.</mark>
