@@ -11,6 +11,7 @@ pdf:
   cours: /pdf/si/premiere/statique-cours.pdf
   fiche: /pdf/si/premiere/statique-fiche.pdf
   exercices: /pdf/si/premiere/statique-exercices.pdf
+suivant: circuits-electriques
 ---
 
 ## Le problème

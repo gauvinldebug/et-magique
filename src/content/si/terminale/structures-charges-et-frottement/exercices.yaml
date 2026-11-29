@@ -1,0 +1,73 @@
+exercices:
+- titre: Classer les charges
+  difficulte: 1
+  type: application
+  enonce: 'Pour un parking à étages, classe : le poids des dalles ; les voitures ; la neige sur le dernier niveau ; les garde-corps.'
+  indice: Toujours là, ou selon l'usage ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Dalles et garde-corps sont toujours présents ; les voitures dépendent de l'usage ; la neige du climat.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Permanentes : dalles, garde-corps. Exploitation : voitures. Climatique : neige.</mark>'
+- titre: Charge répartie
+  difficulte: 2
+  type: methode
+  enonce: Une étagère de 1,2 m supporte des livres répartis uniformément, à raison de 150 N/m. Calcule la force équivalente et sa position.
+  indice: $F = qL$.
+  etapes:
+  - type: calcul
+    titre: Force
+    texte: $F = 150 \times 1{,}2 = 180$ N.
+  - type: methode
+    titre: Position
+    texte: Au milieu de l'étagère, à 0,6 m de chaque extrémité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>180 N au milieu.</mark>
+- titre: Plan incliné
+  difficulte: 2
+  type: application
+  enonce: 'Une caisse en bois sur une rampe en bois : $f = 0{,}4$. La rampe est inclinée de 20°. La caisse glisse-t-elle ?'
+  indice: Compare $\tan \alpha$ et $f$.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $\tan 20° \approx 0{,}36$.
+  - type: methode
+    titre: Comparaison
+    texte: '$0{,}36 < 0{,}4$ : l''action de contact reste dans le cône de frottement.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle reste immobile.</mark>
+- titre: Frottement à l'arrêt
+  difficulte: 2
+  type: piege
+  enonce: Un objet de 100 N est posé sur une table horizontale, $f = 0{,}5$. Un élève dit que la table exerce une force de frottement de 50 N. A-t-il raison ?
+  indice: Y a-t-il une force qui tend à faire glisser l'objet ?
+  etapes:
+  - type: piege
+    titre: Le piège
+    texte: $T = fN$ ne vaut qu'en glissement. Ici, aucune force horizontale ne pousse l'objet.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : la composante tangentielle est nulle ; 50 N est seulement la valeur maximale avant glissement.</mark>'
+- titre: Dimensionner un appui
+  difficulte: 3
+  type: bac
+  enonce: 'Une poutre de 6 m repose sur deux appuis A et B à ses extrémités. Elle porte son poids propre réparti de 2 kN/m et une charge d''exploitation ponctuelle de 9 kN à 4 m de A. Calcule les actions des appuis. L''appui B est prévu pour 15 kN au maximum : est-il bien dimensionné ?'
+  indice: Remplace la charge répartie, puis écris les moments en A.
+  etapes:
+  - type: calcul
+    titre: Charge répartie
+    texte: $2 \times 6 = 12$ kN au milieu, à 3 m de A.
+  - type: calcul
+    titre: Moments en A
+    texte: $B \times 6 = 12 \times 3 + 9 \times 4 = 72$, donc $B = 12$ kN.
+  - type: calcul
+    titre: Forces
+    texte: $A = 12 + 9 - 12 = 9$ kN.
+  - type: conc
+    titre: Réponse
+    texte: <mark>A = 9 kN, B = 12 kN ; B est bien dimensionné (12 kN < 15 kN).</mark>

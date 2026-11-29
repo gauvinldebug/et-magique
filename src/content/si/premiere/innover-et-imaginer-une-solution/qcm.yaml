@@ -1,0 +1,55 @@
+questions:
+- question: 'La LED qui remplace l''ampoule à incandescence est une innovation :'
+  choix:
+  - de rupture
+  - incrémentale
+  - ergonomique
+  - agile
+  bonne: 0
+  explication: Nouvelle technologie pour éclairer.
+  revoir: cours
+- question: 'Pendant la première phase d''un brainstorming :'
+  choix:
+  - on ne critique pas les idées
+  - on vote tout de suite
+  - on élimine les idées folles
+  - on ne parle qu'à tour de rôle
+  bonne: 0
+  explication: On produit d'abord.
+  revoir: cours
+- question: 'Un scénario d''usage :'
+  choix:
+  - raconte l'utilisation du produit dans une situation réelle
+  - est un plan de fabrication
+  - est un calcul de coût
+  - est un programme
+  bonne: 0
+  explication: Il part de l'utilisateur.
+  revoir: cours
+- question: 'Les méthodes agiles avancent :'
+  choix:
+  - par cycles courts avec des tests
+  - par un plan unique fixé au départ
+  - sans tester
+  - sans équipe
+  bonne: 0
+  explication: Chaque cycle produit une version testée.
+  revoir: cours
+- question: 'Utiliser un smartphone comme niveau à bulle est :'
+  choix:
+  - un détournement d'usage
+  - une analogie
+  - une rupture
+  - un brainstorming
+  bonne: 0
+  explication: L'objet sert à autre chose que prévu.
+  revoir: cours
+- question: 'L''ergonomie concerne :'
+  choix:
+  - l'adaptation du produit à l'humain
+  - l'apparence seule
+  - le prix
+  - le réseau
+  bonne: 0
+  explication: Effort, lisibilité, posture.
+  revoir: cours

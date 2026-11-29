@@ -1,0 +1,55 @@
+questions:
+- question: 'Dans le modèle client-serveur, le client :'
+  choix:
+  - envoie une requête
+  - stocke toutes les données
+  - répond aux demandes
+  - relie deux réseaux
+  bonne: 0
+  explication: Le serveur répond.
+  revoir: cours
+- question: 'Le cloud désigne :'
+  choix:
+  - des serveurs distants accessibles par Internet
+  - un réseau sans fil
+  - une adresse IP
+  - une passerelle LoRa
+  bonne: 0
+  explication: Stockage et calcul à distance.
+  revoir: cours
+- question: 'L''adresse MAC :'
+  choix:
+  - est liée au matériel
+  - change à chaque réseau
+  - est attribuée par la box
+  - est la même pour tous les objets
+  bonne: 0
+  explication: Gravée dans la carte réseau.
+  revoir: cours
+- question: 'Le réseau adapté à un capteur sur pile à 3 km :'
+  choix:
+  - LoRa
+  - Wi-Fi
+  - Bluetooth
+  - Ethernet
+  bonne: 0
+  explication: Longue portée, faible consommation.
+  revoir: cours
+- question: 'En modulation de fréquence, le bit modifie :'
+  choix:
+  - la fréquence de la porteuse
+  - son amplitude
+  - sa phase seulement
+  - le débit
+  bonne: 0
+  explication: Une fréquence par valeur de bit.
+  revoir: cours
+- question: 'La passerelle sert à :'
+  choix:
+  - traduire d'un réseau à un autre
+  - alimenter les capteurs
+  - stocker les mesures
+  - augmenter le débit
+  bonne: 0
+  explication: Par exemple de LoRa vers Internet.
+  revoir: cours

@@ -1,0 +1,55 @@
+questions:
+- question: 'L''écart entre performance mesurée et simulée renseigne sur :'
+  choix:
+  - la fidélité du modèle
+  - le besoin du client
+  - le prix du produit
+  - le design
+  bonne: 0
+  explication: On compare le réel et le modèle.
+  revoir: cours
+- question: 'Une erreur systématique :'
+  choix:
+  - décale toutes les mesures dans le même sens
+  - se réduit en répétant
+  - n'existe pas
+  - est toujours due au hasard
+  bonne: 0
+  explication: Il faut corriger le protocole.
+  revoir: cours
+- question: 'L''ampèremètre se branche :'
+  choix:
+  - en série
+  - en dérivation
+  - en parallèle sur le générateur
+  - sans circuit
+  bonne: 0
+  explication: Le courant doit le traverser.
+  revoir: cours
+- question: 'Attendu 100, mesuré 92 : l''écart relatif vaut :'
+  choix:
+  - 8 %
+  - 92 %
+  - '8'
+  - 0,92 %
+  bonne: 0
+  explication: 8 / 100.
+  revoir: cours
+- question: 'L''écart type mesure :'
+  choix:
+  - la dispersion des mesures
+  - la moyenne
+  - l'erreur systématique
+  - la valeur attendue
+  bonne: 0
+  explication: Plus il est grand, plus les valeurs sont étalées.
+  revoir: cours
+- question: 'Un modèle est validé quand :'
+  choix:
+  - l'écart avec la mesure est acceptable pour l'usage
+  - il n'y a aucun écart
+  - la simulation est plus rapide
+  - il est très détaillé
+  bonne: 0
+  explication: Tout modèle simplifie.
+  revoir: cours

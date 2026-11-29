@@ -1,0 +1,67 @@
+exercices:
+- titre: Combinatoire ou séquentiel
+  difficulte: 1
+  type: application
+  enonce: 'Classe ces comportements : une sonnette ; un interrupteur de lampe à bouton poussoir ; un feu de circulation ; une alarme qui retentit tant qu''une fenêtre est ouverte.'
+  indice: La sortie dépend-elle du passé ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Sonnette et alarme : la sortie suit l''entrée du moment. Poussoir et feu : il faut mémoriser l''état ou la phase.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Combinatoires : sonnette, alarme. Séquentiels : poussoir, feu.</mark>'
+- titre: Lire une transition
+  difficulte: 2
+  type: methode
+  enonce: 'Explique la transition « Ouverture vers Arrêt : obstacle [vitesse > 0] / moteur = 0 ».'
+  indice: Événement, condition, action.
+  etapes:
+  - type: methode
+    titre: Lecture
+    texte: 'Événement : un obstacle est détecté. Condition : la porte est en mouvement. Action : couper le moteur.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Si un obstacle apparaît pendant que la porte bouge, on coupe le moteur et on passe dans l'état Arrêt.</mark>
+- titre: Boucle bornée ou non
+  difficulte: 2
+  type: application
+  enonce: 'Faut-il une boucle `for` ou `while` pour : faire clignoter une LED 10 fois ; attendre qu''un bouton soit appuyé ?'
+  indice: Connaît-on le nombre de répétitions ?
+  etapes:
+  - type: methode
+    titre: Choix
+    texte: 'Dix clignotements : nombre connu. Attente d''un appui : on ne sait pas combien de tours il faudra.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>`for` pour la LED, `while` pour l'attente.</mark>
+- titre: Transition oubliée
+  difficulte: 2
+  type: piege
+  enonce: Un portail a les états Fermé, Ouverture, Ouvert, Fermeture. Il ne passe de Fermeture à Ouverture que par un appui sur la télécommande. Quel cas dangereux manque-t-il ?
+  indice: Pense à la sécurité.
+  etapes:
+  - type: piege
+    titre: Le piège
+    texte: Rien n'est prévu si un obstacle apparaît pendant la fermeture.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il faut une transition Fermeture vers Arrêt ou Ouverture sur l'événement obstacle, avec arrêt du moteur.</mark>
+- titre: Distributeur de gel
+  difficulte: 3
+  type: bac
+  enonce: Un distributeur de gel hydroalcoolique délivre une dose quand une main est détectée, pompe pendant 1 s, puis attend que la main parte avant de pouvoir servir à nouveau. Propose un diagramme d'états-transitions, puis la structure du programme.
+  indice: Trois états suffisent.
+  etapes:
+  - type: methode
+    titre: États
+    texte: Attente, Distribution, Main présente.
+  - type: methode
+    titre: Transitions
+    texte: 'Attente vers Distribution : `main` / pompe = 1. Distribution vers Main présente : `after(1 s)` / pompe = 0. Main présente vers Attente : `[pas de main]`.'
+  - type: methode
+    titre: Programme
+    texte: Une variable `etat`, une boucle `while True` qui teste l'état et les capteurs, une mesure du temps pour la seconde de pompage.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois états ; la condition « main partie » empêche de servir en continu une main laissée sous le capteur.</mark>

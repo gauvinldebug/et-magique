@@ -1,0 +1,73 @@
+exercices:
+- titre: Écart relatif
+  difficulte: 1
+  type: application
+  enonce: Un moteur doit tourner à 3 000 tr/min ; on mesure 2 850 tr/min. Calcule l'écart relatif.
+  indice: 'Référence : la valeur attendue.'
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $\dfrac{|2\,850 - 3\,000|}{3\,000} = \dfrac{150}{3\,000} = 0{,}05$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>5 %.</mark>
+- titre: Moyenne
+  difficulte: 2
+  type: methode
+  enonce: Cinq mesures du temps de montée d'un ascenseur donnent 12,1 s ; 12,4 s ; 11,9 s ; 12,2 s ; 12,4 s. Calcule la moyenne.
+  indice: Additionne puis divise.
+  etapes:
+  - type: calcul
+    titre: Somme
+    texte: $12{,}1 + 12{,}4 + 11{,}9 + 12{,}2 + 12{,}4 = 61{,}0$ s.
+  - type: calcul
+    titre: Moyenne
+    texte: $61{,}0 / 5 = 12{,}2$ s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>12,2 s en moyenne.</mark>
+- titre: Type d'erreur
+  difficulte: 2
+  type: application
+  enonce: Toutes les mesures de tension d'un groupe sont 0,3 V plus faibles que celles du professeur, avec le même montage. Quel type d'erreur ? Que faire ?
+  indice: L'erreur est-elle toujours dans le même sens ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Le décalage est constant : erreur systématique (appareil, câblage, résistance des fils).'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Erreur systématique : vérifier l''appareil et le câblage plutôt que répéter.</mark>'
+- titre: Référence
+  difficulte: 2
+  type: piege
+  enonce: 'Simulation : 50 W, mesure : 40 W. Un élève calcule l''écart relatif $10/40 = 25\ \%$, un autre $10/50 = 20\ \%$. Qui a raison ?'
+  indice: Quelle est la référence ?
+  etapes:
+  - type: piege
+    titre: Le piège
+    texte: Les deux calculs sont justes, mais pas avec la même référence.
+  - type: methode
+    titre: Choix
+    texte: 'Pour juger la fidélité du modèle, la référence est la mesure réelle : 25 %.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Il faut annoncer la référence : 25 % par rapport à la mesure, 20 % par rapport à la simulation.</mark>'
+- titre: Valider un modèle
+  difficulte: 3
+  type: bac
+  enonce: Le cahier des charges d'un portail demande une ouverture en moins de 15 s. La simulation donne 12 s, la mesure 13,5 s. Le modèle est validé si l'écart mesuré / simulé est inférieur à 15 %. Conclus sur le produit et sur le modèle, et propose une cause d'écart.
+  indice: Deux comparaisons.
+  etapes:
+  - type: methode
+    titre: Produit
+    texte: '13,5 s < 15 s : le produit est conforme.'
+  - type: calcul
+    titre: Modèle
+    texte: $\dfrac{|12 - 13{,}5|}{13{,}5} \approx 0{,}11$, soit 11 % < 15 %.
+  - type: methode
+    titre: Cause
+    texte: Le modèle néglige sans doute des frottements dans les gonds ou le vent sur le vantail.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Produit conforme, modèle validé avec 11 % d'écart ; les frottements négligés expliquent la mesure plus lente.</mark>

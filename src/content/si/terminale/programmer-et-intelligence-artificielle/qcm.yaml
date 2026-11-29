@@ -1,0 +1,55 @@
+questions:
+- question: 'Les commentaires d''un programme :'
+  choix:
+  - expliquent le code sans changer l'exécution
+  - accélèrent le programme
+  - sont obligatoires pour qu'il tourne
+  - sont des variables
+  bonne: 0
+  explication: Ils servent à la lisibilité.
+  revoir: cours
+- question: 'En programmation événementielle :'
+  choix:
+  - une fonction s'exécute quand un événement survient
+  - les lignes s'exécutent toujours dans l'ordre
+  - il n'y a pas d'interface
+  - on n'utilise pas de fonctions
+  bonne: 0
+  explication: Clic, message, mouvement.
+  revoir: cours
+- question: 'L''apprentissage automatique repose sur :'
+  choix:
+  - des exemples étiquetés
+  - des règles écrites à la main seulement
+  - un programme sans données
+  - un capteur unique
+  bonne: 0
+  explication: Le modèle ajuste ses paramètres.
+  revoir: cours
+- question: 'Pour évaluer une IA, on la teste sur :'
+  choix:
+  - des données qu'elle n'a pas vues
+  - ses données d'entraînement
+  - une seule image
+  - aucune donnée
+  bonne: 0
+  explication: Sinon le score est trompeur.
+  revoir: cours
+- question: 'Un moteur d''inférence :'
+  choix:
+  - combine des règles écrites par un expert
+  - apprend seul sur des images
+  - est un capteur
+  - est un réseau
+  bonne: 0
+  explication: Si… alors…
+  revoir: cours
+- question: 'Un biais de l''IA vient souvent :'
+  choix:
+  - de données peu variées
+  - du langage Python
+  - de la carte microcontrôleur
+  - des commentaires
+  bonne: 0
+  explication: Elle reproduit les manques des données.
+  revoir: cours

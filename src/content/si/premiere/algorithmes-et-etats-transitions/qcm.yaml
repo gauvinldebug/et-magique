@@ -1,0 +1,55 @@
+questions:
+- question: 'Un comportement séquentiel :'
+  choix:
+  - dépend de l'histoire du système
+  - ne dépend que des entrées du moment
+  - n'a pas de sortie
+  - n'utilise pas de variable
+  bonne: 0
+  explication: Il faut mémoriser un état.
+  revoir: cours
+- question: 'Dans « appui [porte fermée] / moteur = 1 », la partie entre crochets est :'
+  choix:
+  - une condition de garde
+  - un événement
+  - une action
+  - un état
+  bonne: 0
+  explication: La garde doit être vraie pour franchir.
+  revoir: cours
+- question: 'L''état initial se représente par :'
+  choix:
+  - un disque noir
+  - un rectangle
+  - une flèche en pointillé
+  - un losange
+  bonne: 0
+  explication: La flèche qui en part désigne le premier état.
+  revoir: cours
+- question: 'Pour répéter tant qu''un capteur ne détecte rien, on utilise :'
+  choix:
+  - une boucle while
+  - une boucle for
+  - une fonction sans boucle
+  - une variable seule
+  bonne: 0
+  explication: Le nombre de tours n'est pas connu.
+  revoir: cours
+- question: '`after(30 s)` sur une transition signifie :'
+  choix:
+  - 30 s après l'entrée dans l'état
+  - toutes les 30 s
+  - au bout de 30 s de programme
+  - 30 s avant l'événement
+  bonne: 0
+  explication: La durée se compte depuis l'entrée dans l'état de départ.
+  revoir: cours
+- question: 'Le diagramme d''états-transitions appartient au langage :'
+  choix:
+  - SysML
+  - Python
+  - HTML
+  - SQL
+  bonne: 0
+  explication: C'est un outil d'ingénierie système.
+  revoir: cours

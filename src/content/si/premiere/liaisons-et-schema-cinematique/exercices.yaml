@@ -1,0 +1,70 @@
+exercices:
+- titre: Nommer la liaison
+  difficulte: 1
+  type: application
+  enonce: 'Nomme la liaison entre : un tiroir et le meuble ; une porte et son cadre ; une vis et son écrou ; une bille de stylo et le papier.'
+  indice: Liste les mouvements possibles.
+  etapes:
+  - type: methode
+    titre: Mouvements
+    texte: 'Tiroir : une translation. Porte : une rotation. Vis : rotation et translation liées. Bille : tous les mouvements sauf l''enfoncement.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Glissière, pivot, hélicoïdale, ponctuelle.</mark>
+- titre: Degrés de liberté
+  difficulte: 2
+  type: methode
+  enonce: Combien de mouvements une rotule supprime-t-elle ? Et une glissière ?
+  indice: Pars des 6 mouvements possibles.
+  etapes:
+  - type: calcul
+    titre: Rotule
+    texte: Elle autorise 3 rotations, donc supprime $6 - 3 = 3$ mouvements (les translations).
+  - type: calcul
+    titre: Glissière
+    texte: Elle autorise 1 translation, donc supprime $6 - 1 = 5$ mouvements.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La rotule en supprime 3, la glissière 5.</mark>
+- titre: Effort transmissible
+  difficulte: 2
+  type: piege
+  enonce: Un élève affirme qu'une glissière d'axe $x$ peut transmettre une force selon $x$. A-t-il raison ?
+  indice: Que permet la glissière selon $x$ ?
+  etapes:
+  - type: piege
+    titre: Le piège
+    texte: 'La glissière laisse glisser selon $x$ : avec une liaison parfaite, rien ne s''oppose à ce mouvement.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : sans frottement, elle ne transmet aucune force selon son axe, justement la direction où elle laisse bouger.</mark>'
+- titre: Chaîne ouverte ou fermée
+  difficulte: 2
+  type: application
+  enonce: Un bras de robot à trois articulations pivot, posé sur un socle, porte une pince. Son graphe des liaisons forme-t-il une chaîne ouverte ou fermée ? Qu'est-ce que cela change ?
+  indice: Y a-t-il une boucle ?
+  etapes:
+  - type: methode
+    titre: Graphe
+    texte: 'Socle, bras, avant-bras, poignet s''enchaînent sans revenir au socle : pas de boucle.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Chaîne ouverte : chaque moteur pilote son articulation indépendamment, la position de la pince s''obtient en composant les mouvements.</mark>'
+- titre: Modéliser une pince
+  difficulte: 3
+  type: bac
+  enonce: Une pince de robot comporte un bâti 0, deux mors 1 et 2 qui tournent chacun autour d'un axe fixé au bâti, et un poussoir 3 qui coulisse dans le bâti et pousse les deux mors par des contacts ponctuels. Établis le graphe des liaisons et dis si la modélisation plane est justifiée.
+  indice: Une bulle par classe, un trait par liaison.
+  etapes:
+  - type: methode
+    titre: Classes
+    texte: 0 bâti, 1 et 2 mors, 3 poussoir.
+  - type: methode
+    titre: Liaisons
+    texte: 0-1 pivot, 0-2 pivot (axes parallèles), 0-3 glissière, 3-1 et 3-2 ponctuelles.
+  - type: methode
+    titre: Plane
+    texte: 'Tous les mouvements ont lieu dans le plan perpendiculaire aux axes des pivots et le mécanisme est symétrique : la modélisation plane est justifiée.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux pivots, une glissière, deux ponctuelles, deux boucles fermées ; étude plane possible.</mark>

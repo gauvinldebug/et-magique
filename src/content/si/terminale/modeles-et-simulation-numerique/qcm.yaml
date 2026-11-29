@@ -1,0 +1,55 @@
+questions:
+- question: 'Pour un premier ordre, à $t = \tau$ la sortie atteint :'
+  choix:
+  - 63 % de sa valeur finale
+  - 95 %
+  - 50 %
+  - 100 %
+  bonne: 0
+  explication: Le temps de réponse à 5 % vaut $3\tau$.
+  revoir: cours
+- question: 'Un réducteur de rapport fixe se modélise par :'
+  choix:
+  - un gain pur
+  - un intégrateur
+  - un dérivateur
+  - un second ordre
+  bonne: 0
+  explication: $\omega_s = k\,\omega_e$.
+  revoir: cours
+- question: 'Le pas de calcul doit être :'
+  choix:
+  - petit devant la constante de temps
+  - égal à la durée simulée
+  - le plus grand possible
+  - nul
+  bonne: 0
+  explication: Sinon on saute les phénomènes rapides.
+  revoir: cours
+- question: 'La méthode d''Euler calcule chaque valeur :'
+  choix:
+  - à partir de la précédente et de la pente
+  - par une formule exacte
+  - au hasard
+  - à partir de la valeur finale
+  bonne: 0
+  explication: Pas à pas.
+  revoir: cours
+- question: 'Un modèle validé :'
+  choix:
+  - n'est fiable que dans son domaine de validité
+  - est valable partout
+  - n'a plus besoin de mesures
+  - est toujours d'ordre 2
+  bonne: 0
+  explication: Saturation et échauffement le mettent en défaut.
+  revoir: cours
+- question: 'Un intégrateur relie :'
+  choix:
+  - la position à la vitesse
+  - la tension au courant dans une résistance
+  - la vitesse de sortie à la vitesse d'entrée d'un réducteur
+  - rien à rien
+  bonne: 0
+  explication: La position cumule la vitesse.
+  revoir: cours
