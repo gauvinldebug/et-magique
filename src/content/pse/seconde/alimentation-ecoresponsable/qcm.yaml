@@ -1,0 +1,37 @@
+questions:
+- question: 'Un circuit court comporte au plus :'
+  choix:
+  - un intermédiaire
+  - aucun producteur
+  - trois intermédiaires
+  - un supermarché
+  bonne: 0
+  explication: Producteur, un intermédiaire au maximum, consommateur.
+  revoir: cours
+- question: 'Après la DDM, un produit :'
+  choix:
+  - reste consommable
+  - est dangereux
+  - doit être jeté
+  - n'a plus de valeur nutritive
+  bonne: 0
+  explication: Seuls le goût ou la texture peuvent changer.
+  revoir: cours
+- question: 'Le label AB garantit :'
+  choix:
+  - une production sans pesticides ni engrais de synthèse
+  - un produit local
+  - un prix bas
+  - l'absence d'emballage
+  bonne: 0
+  explication: Il porte sur le mode de production.
+  revoir: cours
+- question: 'La loi Garot (2016) concerne :'
+  choix:
+  - les invendus des grandes surfaces
+  - le tabac
+  - le temps de travail
+  - le tri du verre
+  bonne: 0
+  explication: Interdiction de détruire les invendus consommables, dons aux associations.
+  revoir: cours

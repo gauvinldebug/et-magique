@@ -1,0 +1,37 @@
+questions:
+- question: 'Une maladie professionnelle résulte :'
+  choix:
+  - d'une exposition prolongée à un risque
+  - d'un événement soudain
+  - d'un accident de trajet
+  - d'une erreur du médecin
+  bonne: 0
+  explication: L'accident, lui, est soudain.
+  revoir: cours
+- question: 'Le document unique est rédigé par :'
+  choix:
+  - l'employeur
+  - le salarié
+  - le médecin traitant
+  - le maire
+  bonne: 0
+  explication: Il évalue les risques de chaque poste.
+  revoir: cours
+- question: 'Le droit de retrait s''exerce face à :'
+  choix:
+  - un danger grave et imminent
+  - une tâche pénible
+  - un retard de salaire
+  - un désaccord avec un collègue
+  bonne: 0
+  explication: Sans sanction ni retenue de salaire.
+  revoir: cours
+- question: 'Un jeune de moins de 18 ans travaille au maximum :'
+  choix:
+  - 8 heures par jour
+  - 10 heures par jour
+  - 12 heures par jour
+  - 6 heures par jour
+  bonne: 0
+  explication: Et 35 heures par semaine en principe.
+  revoir: cours

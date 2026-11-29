@@ -1,0 +1,67 @@
+exercices:
+- titre: Les propriétés du muscle
+  difficulte: 1
+  type: application
+  enonce: 'Associe chaque propriété à sa définition : excitabilité, contractilité, élasticité, tonicité ; reprendre sa forme, réagir à un message nerveux, contraction légère au repos, se raccourcir.'
+  indice: Quatre propriétés.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Excitabilité : réagir à un message nerveux ; contractilité : se raccourcir ; élasticité : reprendre sa forme ; tonicité : contraction légère au repos.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre associations.</mark>
+- titre: Expliquer l'essoufflement
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi respire-t-on plus vite et plus fort pendant une course ?
+  indice: Besoins du muscle.
+  etapes:
+  - type: methode
+    titre: Besoin
+    texte: Les muscles consomment plus de dioxygène pour produire l'énergie de la contraction.
+  - type: methode
+    titre: Déchet
+    texte: Ils rejettent plus de dioxyde de carbone.
+  - type: methode
+    titre: Adaptation
+    texte: La respiration accélère pour apporter le dioxygène et évacuer le CO₂.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Respirer plus vite répond aux besoins accrus des muscles.</mark>
+- titre: Sportif mais sédentaire ?
+  difficulte: 2
+  type: piege
+  enonce: Hugo fait 2 heures de foot le samedi et passe le reste de la semaine assis 10 heures par jour (cours, écrans). Il pense ne pas être sédentaire. Discute.
+  indice: Activité et sédentarité.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Croire que le sport du week-end annule le temps assis.
+  - type: methode
+    titre: Analyse
+    texte: 'Il est en dessous de 60 minutes par jour et son temps assis est très long : il est à la fois actif le samedi et sédentaire en semaine.'
+  - type: methode
+    titre: Conseil
+    texte: Marcher ou pédaler pour aller au lycée, faire des pauses actives, réduire les écrans.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il faut à la fois bouger chaque jour et limiter le temps assis.</mark>
+- titre: Situation professionnelle
+  difficulte: 3
+  type: bac
+  enonce: Sofia, préparatrice de commandes, porte des cartons toute la journée et transpire beaucoup. Explique les adaptations de son organisme et propose des mesures pour préserver sa santé.
+  indice: Effort, thermorégulation, prévention.
+  etapes:
+  - type: methode
+    titre: Adaptations
+    texte: Cœur et respiration accélèrent pour apporter glucose et dioxygène ; la température monte, elle transpire pour évacuer la chaleur.
+  - type: methode
+    titre: Risques
+    texte: Déshydratation, fatigue musculaire, douleurs de dos.
+  - type: methode
+    titre: Mesures
+    texte: Boire régulièrement, s'échauffer, alterner les tâches, utiliser les aides à la manutention.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Un effort professionnel qui demande hydratation, préparation et organisation du travail.</mark>

@@ -1,0 +1,37 @@
+questions:
+- question: 'Un danger est :'
+  choix:
+  - une propriété capable de causer un dommage
+  - la probabilité d'un accident
+  - une blessure
+  - une consigne
+  bonne: 0
+  explication: Le risque suppose une exposition.
+  revoir: cours
+- question: 'La situation dangereuse, c''est :'
+  choix:
+  - une personne exposée à un danger
+  - un accident déjà arrivé
+  - un panneau jaune
+  - une maladie professionnelle
+  bonne: 0
+  explication: Deuxième maillon de la chaîne.
+  revoir: cours
+- question: 'Un risque s''évalue en combinant :'
+  choix:
+  - probabilité et gravité
+  - danger et consigne
+  - coût et durée
+  - âge et ancienneté
+  bonne: 0
+  explication: Les deux critères comptent.
+  revoir: cours
+- question: 'Un panneau rond bleu indique :'
+  choix:
+  - une obligation
+  - une interdiction
+  - un danger
+  - une issue de secours
+  bonne: 0
+  explication: 'Ex. : port obligatoire des gants.'
+  revoir: cours

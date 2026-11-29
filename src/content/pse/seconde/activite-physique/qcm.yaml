@@ -1,0 +1,37 @@
+questions:
+- question: 'Le muscle est relié à l''os par :'
+  choix:
+  - un tendon
+  - un nerf
+  - un ligament
+  - une veine
+  bonne: 0
+  explication: Il transmet la traction.
+  revoir: cours
+- question: 'La contraction musculaire consomme :'
+  choix:
+  - du glucose et du dioxygène
+  - du dioxyde de carbone
+  - de l'acide lactique uniquement
+  - de l'eau uniquement
+  bonne: 0
+  explication: Respiration cellulaire.
+  revoir: cours
+- question: 'L''OMS recommande aux 5-17 ans au moins :'
+  choix:
+  - 60 minutes d'activité par jour
+  - 10 minutes par semaine
+  - 3 heures par jour
+  - 1 heure par mois
+  bonne: 0
+  explication: Modérée à soutenue.
+  revoir: cours
+- question: 'La transpiration pendant l''effort sert à :'
+  choix:
+  - évacuer la chaleur
+  - apporter du glucose
+  - produire de l'énergie
+  - contracter les muscles
+  bonne: 0
+  explication: Thermorégulation.
+  revoir: cours

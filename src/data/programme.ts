@@ -1770,4 +1770,17 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'ecrire-sur-le-theatre', titre: 'Écrire sur le théâtre : réflexion argumentée et essai critique' },
     ],
   },
+  'pse': {
+    seconde: [
+      { slug: 'systeme-de-sante', titre: 'Le système de santé : capital santé et solidarité' },
+      { slug: 'rythmes-biologiques-et-sommeil', titre: 'Les rythmes biologiques et le sommeil' },
+      { slug: 'activite-physique', titre: 'L\'activité physique : muscles, effort et santé' },
+      { slug: 'addictions', titre: 'Les addictions : mécanismes, effets et prévention' },
+      { slug: 'sexualite-et-contraception', titre: 'La sexualité et la contraception' },
+      { slug: 'alimentation-ecoresponsable', titre: 'L\'alimentation écoresponsable' },
+      { slug: 'risques-majeurs', titre: 'Les risques majeurs : identifier, s\'informer, se protéger' },
+      { slug: 'enjeux-sante-securite-au-travail', titre: 'Les enjeux de la santé et de la sécurité au travail' },
+      { slug: 'notions-de-base-en-prevention', titre: 'Les notions de base en prévention des risques professionnels' },
+    ],
+  },
 };

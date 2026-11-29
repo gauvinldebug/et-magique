@@ -1,0 +1,73 @@
+exercices:
+- titre: DLC ou DDM ?
+  difficulte: 1
+  type: application
+  enonce: 'Pour chaque produit, indique s''il porte plutôt une DLC ou une DDM : yaourt, paquet de pâtes, steak haché, conserve de petits pois, jambon sous vide, biscuits.'
+  indice: Produit frais ou sec ?
+  etapes:
+  - type: methode
+    titre: DLC
+    texte: 'Yaourt, steak haché, jambon sous vide : produits frais, date impérative.'
+  - type: methode
+    titre: DDM
+    texte: 'Pâtes, conserve, biscuits : consommables après la date, seule la qualité baisse.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois DLC, trois DDM.</mark>
+- titre: Critères écoresponsables
+  difficulte: 2
+  type: methode
+  enonce: 'Compare deux paniers. A : tomates d''Espagne en février, salade en sachet plastique, steak en barquette. B : poireaux du marché, pommes d''un producteur voisin, lentilles en vrac. Lequel est le plus écoresponsable ? Justifie avec trois critères.'
+  indice: Saison, distance, emballage.
+  etapes:
+  - type: methode
+    titre: Saisonnalité
+    texte: Le panier B contient des produits d'hiver ; les tomates de février poussent sous serre ou viennent de loin.
+  - type: methode
+    titre: Distance
+    texte: B est en circuit court ; A a voyagé.
+  - type: methode
+    titre: Emballages
+    texte: B est en vrac ; A multiplie sachets et barquettes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le panier B, sur les trois critères.</mark>
+- titre: Bio donc local ?
+  difficulte: 2
+  type: piege
+  enonce: 'Une affiche dit : « Achetez bio, c''est forcément local et sans transport. » Corrige.'
+  indice: Deux critères différents.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre mode de production et origine géographique.
+  - type: methode
+    titre: Le label AB
+    texte: Il garantit une production sans pesticides ni engrais de synthèse, pas la distance parcourue.
+  - type: methode
+    titre: Le circuit court
+    texte: Il garantit la proximité et peu d'intermédiaires, pas l'absence de traitements.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un produit peut être bio et importé, ou local et non bio.</mark>
+- titre: Gaspillage en restauration
+  difficulte: 3
+  type: bac
+  enonce: Tu es en PFMP dans un restaurant qui jette chaque soir pain, garnitures et desserts invendus. Présente deux causes, deux conséquences, une mesure collective et une mesure individuelle.
+  indice: Causes, conséquences, mesures.
+  etapes:
+  - type: methode
+    titre: Causes
+    texte: Quantités préparées trop importantes ; portions trop grandes.
+  - type: methode
+    titre: Conséquences
+    texte: Perte d'argent pour le restaurant ; ressources et énergie gaspillées, déchets à traiter.
+  - type: methode
+    titre: Mesure collective
+    texte: Ajuster les commandes à la fréquentation, proposer le « gourmet bag », donner les invendus à une association ou vendre via une application anti-gaspillage.
+  - type: methode
+    titre: Mesure individuelle
+    texte: Le client ne commande que ce qu'il va manger et emporte ses restes.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le gaspillage se réduit en agissant à la fois sur l'organisation et sur les comportements.</mark>

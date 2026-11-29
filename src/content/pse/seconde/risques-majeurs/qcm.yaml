@@ -1,0 +1,37 @@
+questions:
+- question: 'Un risque majeur se caractérise par :'
+  choix:
+  - une faible fréquence et une énorme gravité
+  - une grande fréquence et une faible gravité
+  - une grande fréquence et une énorme gravité
+  - une faible fréquence et une faible gravité
+  bonne: 0
+  explication: Rare mais très grave.
+  revoir: cours
+- question: 'Le DICRIM est réalisé par :'
+  choix:
+  - le maire
+  - le préfet
+  - le proviseur
+  - le chef d'entreprise
+  bonne: 0
+  explication: Information communale.
+  revoir: cours
+- question: 'La fin d''alerte est signalée par :'
+  choix:
+  - un son continu de 30 secondes
+  - un son montant et descendant
+  - trois cycles de sirène
+  - un SMS du lycée
+  bonne: 0
+  explication: Le son modulé marque le début.
+  revoir: cours
+- question: 'Pendant une alerte, il faut :'
+  choix:
+  - se mettre à l'abri et s'informer
+  - aller chercher ses enfants
+  - téléphoner à sa famille
+  - sortir observer
+  bonne: 0
+  explication: Consignes générales.
+  revoir: cours

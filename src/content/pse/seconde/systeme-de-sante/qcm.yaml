@@ -1,0 +1,37 @@
+questions:
+- question: 'Selon l''OMS, la santé est :'
+  choix:
+  - un bien-être physique, mental et social
+  - l'absence de maladie
+  - une bonne condition physique
+  - l'accès à un médecin
+  bonne: 0
+  explication: Définition de 1946.
+  revoir: cours
+- question: 'La Sécurité sociale est créée en :'
+  choix:
+  - '1945'
+  - '1789'
+  - '1968'
+  - '2005'
+  bonne: 0
+  explication: Principe de solidarité.
+  revoir: cours
+- question: 'On déclare un médecin traitant dès :'
+  choix:
+  - 16 ans
+  - 10 ans
+  - 18 ans
+  - 25 ans
+  bonne: 0
+  explication: Parcours de soins coordonnés.
+  revoir: cours
+- question: 'Un facteur externe de santé est :'
+  choix:
+  - le manque de sommeil
+  - l'âge
+  - l'hérédité
+  - le sexe
+  bonne: 0
+  explication: On peut agir dessus.
+  revoir: cours
