@@ -1,0 +1,25 @@
+exercices:
+- titre: Interne ou externe
+  difficulte: 1
+  type: application
+  enonce: 'Qualifie : a) une chaîne de boulangeries ouvre trois nouveaux magasins ; b) elle rachète une chaîne concurrente de quinze magasins ; c) elle s''associe à un torréfacteur pour vendre son café.'
+  indice: Par ses propres moyens, par rachat, ou avec un autre ?
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: a) investissement propre ; b) rachat ; c) coopération entre entreprises indépendantes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) croissance interne ; b) croissance externe ; c) partenariat.</mark>
+- titre: Externaliser ?
+  difficulte: 2
+  type: application
+  enonce: Une entreprise de 40 salariés hésite à externaliser la gestion de sa paie. Donne un avantage et un risque.
+  indice: Cœur de métier et dépendance.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Avantage : se concentrer sur son métier, bénéficier d''un spécialiste à jour des règles sociales. Risque : dépendance, confidentialité des données des salariés.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Avantage : expertise et gain de temps. Risque : dépendance et sécurité des données.</mark>'

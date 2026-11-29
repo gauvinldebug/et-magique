@@ -1,0 +1,25 @@
+exercices:
+- titre: Sens de la communication
+  difficulte: 1
+  type: application
+  enonce: 'Qualifie chaque communication : a) la direction présente la nouvelle stratégie lors d''une réunion générale ; b) les salariés répondent à une enquête anonyme sur leur satisfaction ; c) deux services partagent leurs procédures sur un espace collaboratif.'
+  indice: Vers le bas, vers le haut ou entre pairs ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: a) direction vers salariés ; b) salariés vers direction ; c) entre services.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) descendante ; b) ascendante ; c) horizontale.</mark>
+- titre: Marque employeur
+  difficulte: 2
+  type: application
+  enonce: Une entreprise publie une vidéo de recrutement sur « l'esprit d'équipe et l'équilibre de vie ». Sur un site d'avis, ses salariés lui donnent 2,1 sur 5 en se plaignant d'horaires imprévisibles. Que risque-t-elle et que doit-elle faire ?
+  indice: Cohérence entre discours et réalité.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Le décalage entre le discours et le vécu détruit la crédibilité : les candidats lisent les avis.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle risque une perte de confiance et des recrutements ratés ; elle doit d'abord améliorer l'organisation des horaires, puis communiquer sur des changements réels.</mark>

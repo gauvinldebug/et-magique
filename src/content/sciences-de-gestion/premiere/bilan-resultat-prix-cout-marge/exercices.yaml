@@ -1,0 +1,25 @@
+exercices:
+- titre: Classer au bilan
+  difficulte: 1
+  type: application
+  enonce: 'Classe à l''actif ou au passif : a) une camionnette ; b) un emprunt bancaire ; c) le capital apporté par les associés ; d) l''argent sur le compte en banque ; e) une facture client non encore payée.'
+  indice: Possédé ou ressource ?
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: 'Actif : camionnette (immobilisation), banque (trésorerie), facture client (créance). Passif : emprunt (dette), capital (capitaux propres).'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Actif : a, d, e. Passif : b, c.</mark>'
+- titre: Marge et résultat
+  difficulte: 2
+  type: application
+  enonce: Un restaurant vend un menu 18 € ; son coût de revient est de 13,50 €. Il en vend 9 000 par an. Calcule la marge unitaire, le taux de marge et la marge totale.
+  indice: Taux de marge sur le coût.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Marge unitaire : 18 − 13,50 = 4,50 €. Taux : 4,50 / 13,50 × 100 ≈ 33,3 %. Marge totale : 9 000 × 4,50 = 40 500 €.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>4,50 € ; 33,3 % ; 40 500 €.</mark>

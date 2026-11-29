@@ -1,0 +1,28 @@
+questions:
+- question: La réserve légale est dotée…
+  choix:
+  - à 5 % du bénéfice jusqu'à atteindre 10 % du capital
+  - à 10 % du bénéfice sans limite
+  - seulement si les associés le souhaitent
+  - à partir des dividendes versés
+  bonne: 0
+  explication: Règle des SA et des SARL.
+  revoir: cours
+- question: Mettre le bénéfice en réserves…
+  choix:
+  - renforce les capitaux propres et l'autofinancement
+  - augmente les dettes
+  - réduit le fonds de roulement
+  - est interdit dans une SA
+  bonne: 0
+  explication: L'argent reste dans l'entreprise.
+  revoir: cours
+- question: Dans une société cotée, une forte baisse du dividende…
+  choix:
+  - peut faire baisser le cours de l'action
+  - n'a aucun effet
+  - augmente toujours le cours
+  - est interdite
+  bonne: 0
+  explication: Le dividende est un signal.
+  revoir: cours

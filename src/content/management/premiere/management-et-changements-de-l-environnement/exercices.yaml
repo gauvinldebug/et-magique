@@ -1,0 +1,25 @@
+exercices:
+- titre: Parties prenantes
+  difficulte: 1
+  type: application
+  enonce: Pour un aéroport régional, cite deux parties prenantes internes et trois externes, avec l'attente principale de chacune.
+  indice: 'Internes : dans l''organisation. Externes : autour.'
+  etapes:
+  - type: methode
+    titre: Exemples
+    texte: 'Internes : salariés (conditions de travail), direction (rentabilité). Externes : compagnies aériennes (créneaux, tarifs), riverains (moins de bruit), collectivités (emplois, attractivité).'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Par exemple : salariés et direction ; compagnies, riverains, collectivités.</mark>'
+- titre: Démarche RSE
+  difficulte: 2
+  type: application
+  enonce: Une entreprise de livraison remplace ses camionnettes diesel par des véhicules électriques alors qu'aucune loi ne l'y oblige encore dans sa ville, et publie un rapport sur ses émissions. Analyse.
+  indice: Obligation ou démarche volontaire ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Elle va au-delà de la réglementation pour réduire son impact environnemental et en rend compte à ses parties prenantes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est une démarche RSE, dimension environnementale, qui peut aussi améliorer son image.</mark>

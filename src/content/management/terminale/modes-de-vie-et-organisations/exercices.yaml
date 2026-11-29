@@ -1,0 +1,25 @@
+exercices:
+- titre: Mode de consommation
+  difficulte: 1
+  type: application
+  enonce: 'Identifie : a) payer un abonnement mensuel pour un vélo entretenu par le fabricant ; b) acheter ses légumes chaque semaine dans une ferme voisine ; c) prêter sa perceuse à un voisin via une application ; d) renoncer à acheter un nouveau téléphone pour garder l''ancien.'
+  indice: Fonctionnalité, locavore, partage, anticonsumérisme.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: a) usage payé ; b) circuit court ; c) partage entre particuliers ; d) consommer moins.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) économie de la fonctionnalité ; b) locavore ; c) économie du partage ; d) anticonsumérisme ou sobriété.</mark>
+- titre: Adapter le management
+  difficulte: 2
+  type: application
+  enonce: Une entreprise de services informatiques généralise trois jours de télétravail par semaine. Propose trois adaptations du management.
+  indice: Objectifs, outils, cohésion.
+  etapes:
+  - type: methode
+    titre: Pistes
+    texte: Fixer des objectifs clairs et suivre les résultats plutôt que la présence ; équiper chacun et sécuriser les accès ; organiser des journées communes au bureau pour la cohésion ; respecter la déconnexion.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Par exemple : management par objectifs, outils sécurisés, temps collectifs réguliers.</mark>'

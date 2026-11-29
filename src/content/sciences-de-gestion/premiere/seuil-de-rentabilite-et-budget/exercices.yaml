@@ -1,0 +1,25 @@
+exercices:
+- titre: Seuil de rentabilité
+  difficulte: 1
+  type: application
+  enonce: 'Une entreprise vend des lampes 80 € pièce. Charge variable unitaire : 50 €. Charges fixes annuelles : 45 000 €. Calcule le seuil en quantités et en chiffre d''affaires.'
+  indice: MCV unitaire = 30 €.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'SR quantités : 45 000 / 30 = 1 500 lampes. SR en CA : 1 500 × 80 = 120 000 € (ou 45 000 / 0,375).'
+  - type: conc
+    titre: Réponse
+    texte: <mark>1 500 lampes, soit 120 000 € de chiffre d'affaires.</mark>
+- titre: Budget de trésorerie
+  difficulte: 2
+  type: application
+  enonce: 'Trésorerie au 1er mars : 4 000 €. En mars : encaissements 18 000 €, décaissements 25 000 €. Calcule la trésorerie fin mars et propose une solution si elle est négative.'
+  indice: Début + encaissements − décaissements.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 4 000 + 18 000 − 25 000 = −3 000 €.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>−3 000 € : négocier un découvert, accélérer les encaissements clients ou décaler une dépense.</mark>'

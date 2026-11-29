@@ -1,0 +1,25 @@
+exercices:
+- titre: Taux de marge et de marque
+  difficulte: 1
+  type: application
+  enonce: Un produit est acheté 30 € HT et vendu 50 € HT. Calcule la marge, le taux de marge et le taux de marque.
+  indice: Bases différentes.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: Marge 20 € ; taux de marge 20 ÷ 30 ≈ 66,7 % ; taux de marque 20 ÷ 50 = 40 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Marge 20 € ; taux de marge ≈ 66,7 % ; taux de marque 40 %.</mark>
+- titre: Modèle de gratuité
+  difficulte: 2
+  type: application
+  enonce: 'Identifie le modèle : a) une console de jeux vendue à perte, les jeux étant vendus chers ; b) une application de navigation gratuite qui exploite la localisation de ses utilisateurs pour vendre de la publicité ciblée ; c) un musée gratuit pour les moins de 26 ans, payant pour les autres.'
+  indice: Qui paie, et comment ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: a) un produit fait vendre l'autre ; b) l'utilisateur paie avec ses données ; c) certains clients paient pour d'autres.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) subvention croisée directe ; b) vente de données ; c) subvention croisée indirecte.</mark>

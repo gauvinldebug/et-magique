@@ -1,0 +1,25 @@
+exercices:
+- titre: Assurance ou assistance
+  difficulte: 1
+  type: application
+  enonce: 'Classe : a) pension de retraite ; b) RSA ; c) allocation chômage ; d) minimum vieillesse.'
+  indice: A-t-on cotisé pour l'obtenir ?
+  etapes:
+  - type: methode
+    titre: Critère
+    texte: Retraite et allocation chômage dépendent des cotisations ; RSA et minimum vieillesse dépendent des ressources.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Assurance : a et c. Assistance : b et d.</mark>'
+- titre: Poids de la TVA
+  difficulte: 2
+  type: application
+  enonce: Un ménage gagne 1 500 € et consomme tout. Un autre gagne 6 000 € et consomme 3 000 €. On suppose que la TVA représente 15 % des dépenses de consommation. Calcule le poids de la TVA dans chaque revenu.
+  indice: TVA payée / revenu.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Ménage 1 : 0,15 × 1 500 = 225 €, soit 15 %. Ménage 2 : 0,15 × 3 000 = 450 €, soit 7,5 %.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>15 % contre 7,5 % : la TVA est régressive par rapport au revenu.</mark>'

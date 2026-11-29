@@ -1,0 +1,28 @@
+questions:
+- question: Au seuil de rentabilité, le résultat est…
+  choix:
+  - nul
+  - maximal
+  - négatif
+  - égal au chiffre d'affaires
+  bonne: 0
+  explication: La MCV couvre exactement les charges fixes.
+  revoir: cours
+- question: Un loyer mensuel est une charge…
+  choix:
+  - fixe
+  - variable
+  - exceptionnelle
+  - proportionnelle aux ventes
+  bonne: 0
+  explication: Il ne dépend pas du volume d'activité.
+  revoir: cours
+- question: La trésorerie de fin de mois se calcule par…
+  choix:
+  - début + encaissements − décaissements
+  - CA − charges
+  - MCV − charges fixes
+  - actif − passif
+  bonne: 0
+  explication: C'est l'argent disponible prévu.
+  revoir: cours

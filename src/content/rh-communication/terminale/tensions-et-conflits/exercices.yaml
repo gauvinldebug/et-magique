@@ -1,0 +1,25 @@
+exercices:
+- titre: Mode de résolution
+  difficulte: 1
+  type: application
+  enonce: 'Identifie le mode : a) un spécialiste neutre aide deux collègues fâchés à reprendre le dialogue ; b) direction et syndicats se réunissent pour discuter des salaires ; c) les deux parties acceptent par avance la décision d''une personne extérieure.'
+  indice: Qui trouve la solution ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: a) un tiers facilite, les parties décident ; b) discussion directe ; c) un tiers décide.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) médiation ; b) négociation ; c) arbitrage.</mark>
+- titre: Analyser un conflit
+  difficulte: 2
+  type: application
+  enonce: Deux commerciaux d'une même équipe se disputent régulièrement les mêmes clients, car leurs primes dépendent uniquement de leurs ventes personnelles. Leur manager les sépare dans deux bureaux. Est-ce suffisant ?
+  indice: Cause profonde.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La séparation calme les symptômes mais la cause est le système de primes, qui met les commerciaux en concurrence.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : il faut revoir la répartition des clients ou introduire une part de prime collective pour supprimer la cause du conflit.</mark>'

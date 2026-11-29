@@ -1,0 +1,25 @@
+exercices:
+- titre: Classer dans le SWOT
+  difficulte: 1
+  type: application
+  enonce: 'Pour une salle de sport : a) des coachs très qualifiés ; b) une nouvelle salle low cost ouvre en face ; c) la mode du sport santé ; d) des machines anciennes. Classe.'
+  indice: Interne ou externe ? Positif ou négatif ?
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: a) interne positif ; b) externe négatif ; c) externe positif ; d) interne négatif.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) force ; b) menace ; c) opportunité ; d) faiblesse.</mark>
+- titre: PESTEL
+  difficulte: 2
+  type: application
+  enonce: 'Pour un constructeur de voitures, rattache chaque facteur à une catégorie PESTEL : a) interdiction de vente des voitures thermiques neuves dans l''UE en 2035 ; b) progrès des batteries ; c) baisse du pouvoir d''achat ; d) recul de l''envie de posséder une voiture chez les jeunes urbains.'
+  indice: Six catégories.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: a) légal et écologique ; b) technologique ; c) économique ; d) sociologique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) légal et écologique ; b) technologique ; c) économique ; d) sociologique.</mark>

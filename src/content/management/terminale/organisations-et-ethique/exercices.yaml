@@ -1,0 +1,25 @@
+exercices:
+- titre: Identifier la pratique
+  difficulte: 1
+  type: application
+  enonce: 'Identifie : a) une banque finance des projets pétroliers mais ne parle que de ses 2 % de prêts « verts » ; b) une entreprise offre gratuitement à une association les compétences de ses informaticiens ; c) une fédération professionnelle rencontre des députés pour défendre une baisse de taxe.'
+  indice: Greenwashing, mécénat, lobbying.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: a) image écologique trompeuse ; b) soutien sans contrepartie ; c) influence auprès des décideurs.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) greenwashing ; b) mécénat de compétences ; c) lobbying.</mark>
+- titre: Égalité professionnelle
+  difficulte: 2
+  type: application
+  enonce: Dans une entreprise de 200 salariés, à poste égal, les femmes gagnent en moyenne 2 400 € et les hommes 2 700 €. Calcule l'écart en pourcentage du salaire des hommes et indique l'obligation de l'entreprise.
+  indice: (2 700 − 2 400) / 2 700 × 100.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 300 / 2 700 × 100 ≈ 11,1 %.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Écart d''environ 11 % : l''entreprise doit le publier dans son index et prendre des mesures de correction.</mark>'

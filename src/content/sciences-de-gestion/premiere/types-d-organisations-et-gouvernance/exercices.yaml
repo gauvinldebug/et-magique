@@ -1,0 +1,25 @@
+exercices:
+- titre: Structure de propriété
+  difficulte: 1
+  type: application
+  enonce: 'Identifie la structure de propriété : a) une fromagerie appartenant à 300 producteurs de lait, chacun avec une voix ; b) une société cotée dont 70 % du capital est détenu par des milliers d''actionnaires ; c) un garage appartenant à son mécanicien.'
+  indice: Qui possède, et comment ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: a) les membres possèdent à égalité de voix ; b) capital réparti en Bourse ; c) une seule personne.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) coopérative ; b) actionnariat dispersé ; c) entreprise individuelle.</mark>
+- titre: Contrôler le dirigeant
+  difficulte: 2
+  type: application
+  enonce: Les actionnaires d'une société craignent que leur directeur général privilégie des rachats prestigieux mais peu rentables. Propose deux moyens de contrôle.
+  indice: Pense aux organes et à la rémunération.
+  etapes:
+  - type: methode
+    titre: Pistes
+    texte: Le conseil d'administration doit approuver les grands rachats ; une partie de la rémunération du dirigeant est liée à la rentabilité.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Par exemple : autorisation préalable du conseil d''administration et rémunération liée aux résultats.</mark>'

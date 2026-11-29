@@ -1,0 +1,25 @@
+exercices:
+- titre: Mode de gestion
+  difficulte: 1
+  type: application
+  enonce: 'Identifie le mode de gestion : a) la commune emploie ses propres agents pour la cantine ; b) une société privée gère le réseau d''eau pour la ville et se rémunère sur les factures ; c) une entreprise construit une autoroute et perçoit les péages pendant 50 ans.'
+  indice: Qui gère, qui finance ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: a) la collectivité gère elle-même ; b) gestion confiée, rémunération par l'exploitation ; c) construction et exploitation aux risques de l'entreprise.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) régie ; b) délégation de service public ; c) concession.</mark>
+- titre: Principe du service public
+  difficulte: 2
+  type: application
+  enonce: Une ville réserve l'accès de sa piscine municipale aux seuls habitants propriétaires de leur logement. Quel principe est en cause ?
+  indice: Tous les usagers sont-ils traités de la même manière ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La condition crée une discrimination entre usagers placés dans la même situation (habitants de la ville).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le principe d'égalité devant le service public.</mark>

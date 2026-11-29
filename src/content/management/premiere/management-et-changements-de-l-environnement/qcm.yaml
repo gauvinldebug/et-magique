@@ -1,0 +1,28 @@
+questions:
+- question: Les riverains d'une usine sont des parties prenantes…
+  choix:
+  - externes
+  - internes
+  - financières
+  - juridiques
+  bonne: 0
+  explication: Ils sont touchés par l'activité sans en faire partie.
+  revoir: cours
+- question: La RSE consiste à…
+  choix:
+  - intégrer volontairement les enjeux sociaux et environnementaux
+  - respecter seulement la loi
+  - augmenter les dividendes
+  - supprimer le numérique
+  bonne: 0
+  explication: Elle va au-delà des obligations légales.
+  revoir: cours
+- question: Le RGPD protège…
+  choix:
+  - les données personnelles
+  - les brevets
+  - les marques
+  - les salaires
+  bonne: 0
+  explication: Règlement européen applicable depuis 2018.
+  revoir: cours

@@ -1,0 +1,28 @@
+questions:
+- question: Une vente à crédit de marchandises se traduit par…
+  choix:
+  - un débit du compte client et un crédit des comptes ventes et TVA collectée
+  - un débit de la banque
+  - un crédit du compte client
+  - un débit du compte achats
+  bonne: 0
+  explication: Le client doit le TTC.
+  revoir: cours
+- question: La TVA due est égale à…
+  choix:
+  - TVA collectée − TVA déductible
+  - TVA déductible − TVA collectée
+  - TVA collectée + TVA déductible
+  - 20 % du résultat
+  bonne: 0
+  explication: L'entreprise reverse la différence.
+  revoir: cours
+- question: Le lettrage sert à…
+  choix:
+  - associer chaque facture à son règlement
+  - calculer la TVA
+  - rédiger les factures
+  - fixer les prix
+  bonne: 0
+  explication: Il repère les factures impayées.
+  revoir: cours

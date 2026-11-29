@@ -1,0 +1,25 @@
+exercices:
+- titre: Caractériser une organisation
+  difficulte: 1
+  type: application
+  enonce: Caractérise Médecins sans frontières selon sa finalité, sa production et son financement.
+  indice: ONG humanitaire.
+  etapes:
+  - type: methode
+    titre: Critères
+    texte: Finalité non lucrative (aide médicale). Services non marchands. Financement surtout par les dons privés.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Organisation de la société civile (ONG), non lucrative, non marchande, financée par des dons.</mark>
+- titre: Identifier une tension
+  difficulte: 2
+  type: application
+  enonce: La Poste veut fermer un bureau de village peu fréquenté pour réduire ses coûts. Les habitants protestent. Identifie la tension.
+  indice: Mission de service public contre contrainte budgétaire.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La Poste doit assurer un service accessible à tous (présence territoriale), mais aussi maîtriser ses coûts.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Tension entre mission de service public et maîtrise des coûts.</mark>

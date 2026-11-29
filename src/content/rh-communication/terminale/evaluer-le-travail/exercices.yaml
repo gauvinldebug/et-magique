@@ -1,0 +1,25 @@
+exercices:
+- titre: Quel dispositif ?
+  difficulte: 1
+  type: application
+  enonce: 'Identifie le dispositif : a) un salarié veut changer de métier et demande lui-même un accompagnement extérieur confidentiel ; b) son responsable fait le point avec lui sur les objectifs de vente atteints cette année ; c) tous les deux ans, il échange avec les RH sur ses souhaits de formation.'
+  indice: Initiative du salarié, résultats, perspectives.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: a) initiative du salarié, organisme extérieur ; b) résultats de l'année ; c) perspectives d'évolution, rythme légal.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) bilan de compétences ; b) entretien d'évaluation ; c) entretien professionnel.</mark>
+- titre: Rédiger un objectif SMART
+  difficulte: 2
+  type: application
+  enonce: Un manager fixe à une assistante l'objectif « être plus efficace ». Explique pourquoi cet objectif est mal formulé et propose une version SMART.
+  indice: Spécifique, mesurable, atteignable, réaliste, daté.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'L''objectif est vague, ne se mesure pas et n''a pas d''échéance : l''évaluation sera forcément subjective.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple SMART : « Traiter les demandes clients sous 48 heures dans 90 % des cas d''ici le 30 juin. »</mark>'

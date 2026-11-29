@@ -1,0 +1,28 @@
+questions:
+- question: Une entreprise publique…
+  choix:
+  - appartient majoritairement à une personne publique et vend sur un marché
+  - ne vend jamais rien
+  - est une association
+  - n'a pas de salariés
+  bonne: 0
+  explication: SNCF, RATP.
+  revoir: cours
+- question: Une PME compte…
+  choix:
+  - moins de 250 salariés
+  - moins de 10 salariés
+  - plus de 5 000 salariés
+  - exactement 50 salariés
+  bonne: 0
+  explication: Moins de 10, c'est une micro-entreprise.
+  revoir: cours
+- question: Un syndicat est une organisation…
+  choix:
+  - de la société civile
+  - publique
+  - lucrative
+  - marchande
+  bonne: 0
+  explication: Il défend les intérêts de ses adhérents.
+  revoir: cours

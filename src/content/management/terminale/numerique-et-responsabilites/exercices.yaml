@@ -1,0 +1,25 @@
+exercices:
+- titre: Personnelle ou stratégique
+  difficulte: 1
+  type: application
+  enonce: 'Classe : a) l''adresse et l''historique d''achats d''un client ; b) la formule d''un parfum ; c) le salaire d''un salarié ; d) le plan de lancement d''un produit.'
+  indice: Concerne-t-elle une personne ou un secret de l'entreprise ?
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: a et c identifient des personnes ; b et d sont des secrets de l'organisation.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Personnelles : a et c. Stratégiques : b et d.</mark>'
+- titre: Contrat intelligent
+  difficulte: 2
+  type: application
+  enonce: Une assurance propose une indemnisation automatique de 50 € si un train a plus d'une heure de retard, grâce à un contrat intelligent relié aux données de la compagnie ferroviaire. Donne un avantage et une limite.
+  indice: Rapidité, absence d'intermédiaire ; fiabilité des données, erreurs.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Avantage : paiement immédiat sans démarche. Limite : si les données de retard sont erronées, l''erreur s''exécute aussi automatiquement et se corrige difficilement.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Avantage : rapidité et simplicité. Limite : dépendance à la fiabilité des données et difficulté à corriger.</mark>'

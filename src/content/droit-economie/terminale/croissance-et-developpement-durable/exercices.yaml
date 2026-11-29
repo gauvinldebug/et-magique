@@ -1,0 +1,25 @@
+exercices:
+- titre: Taux de croissance
+  difficulte: 1
+  type: application
+  enonce: Le PIB en volume passe de 2 500 à 2 525 milliards d'euros. Calcule le taux de croissance.
+  indice: (Valeur d'arrivée − valeur de départ) / valeur de départ × 100.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: (2 525 − 2 500) / 2 500 × 100 = 25 / 2 500 × 100 = 1 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le taux de croissance est de 1 %.</mark>
+- titre: Choisir un instrument
+  difficulte: 2
+  type: application
+  enonce: Pour réduire les émissions des voitures neuves, l'État hésite entre une taxe à l'achat des véhicules polluants et une aide à l'achat de véhicules sobres. Nomme le dispositif qui combine les deux et explique son effet.
+  indice: Pense au système français.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le malus renchérit les véhicules polluants, le bonus rend les véhicules sobres plus attractifs.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le bonus-malus écologique : il oriente la consommation vers les véhicules moins polluants.</mark>'

@@ -1,0 +1,25 @@
+exercices:
+- titre: Trésorerie nette
+  difficulte: 1
+  type: application
+  enonce: Ressources stables 900 000 € ; emplois stables 750 000 € ; actif circulant 300 000 € ; dettes circulantes 200 000 €. Calcule le FRNG, le BFR et la trésorerie nette.
+  indice: FRNG − BFR.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: FRNG = 150 000 € ; BFR = 100 000 € ; TN = 150 000 − 100 000 = 50 000 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>FRNG 150 000 € ; BFR 100 000 € ; trésorerie nette 50 000 €.</mark>
+- titre: Délai clients
+  difficulte: 2
+  type: application
+  enonce: Créances clients 90 000 € TTC ; chiffre d'affaires annuel 540 000 € TTC. Calcule la durée moyenne du crédit clients. Que se passe-t-il pour le BFR si ce délai passe à 45 jours ?
+  indice: × 360.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 90 000 ÷ 540 000 × 360 = 60 jours. À 45 jours, les créances tombent à 540 000 × 45 ÷ 360 = 67 500 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>60 jours ; à 45 jours, le BFR diminue de 22 500 € et la trésorerie augmente d'autant.</mark>

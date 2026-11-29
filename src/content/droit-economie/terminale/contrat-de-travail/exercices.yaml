@@ -1,0 +1,25 @@
+exercices:
+- titre: Contrat de travail ou d'entreprise
+  difficulte: 2
+  type: application
+  enonce: Un plombier indépendant répare la chaudière d'une école, avec son matériel et à ses horaires. Est-il salarié de l'école ?
+  indice: Subordination ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Il n'est ni dirigé, ni contrôlé, ni sanctionné par l'école.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Non, c'est un contrat d'entreprise.</mark>
+- titre: Clause de non-concurrence
+  difficulte: 3
+  type: application
+  enonce: Une clause interdit à une vendeuse de travailler dans la vente partout en France pendant 10 ans, sans contrepartie. Est-elle valable ?
+  indice: Quatre conditions.
+  etapes:
+  - type: methode
+    titre: Vérification
+    texte: Durée et espace excessifs, pas de contrepartie financière.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La clause est nulle.</mark>

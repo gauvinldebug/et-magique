@@ -1,0 +1,28 @@
+questions:
+- question: Le comité social et économique est obligatoire…
+  choix:
+  - dès 11 salariés
+  - dès 50 salariés
+  - dès 300 salariés
+  - seulement dans le secteur public
+  bonne: 0
+  explication: Ses attributions s'élargissent dès 50 salariés.
+  revoir: cours
+- question: Le bilan social est obligatoire…
+  choix:
+  - dans les entreprises d'au moins 300 salariés
+  - dans toutes les entreprises
+  - seulement dans les associations
+  - dès 11 salariés
+  bonne: 0
+  explication: Il présente les données sociales sur trois ans.
+  revoir: cours
+- question: Consulter le CSE signifie…
+  choix:
+  - recueillir son avis avant de décider
+  - signer un accord avec lui
+  - lui laisser la décision
+  - l'informer après coup
+  bonne: 0
+  explication: L'avis n'est pas contraignant.
+  revoir: cours

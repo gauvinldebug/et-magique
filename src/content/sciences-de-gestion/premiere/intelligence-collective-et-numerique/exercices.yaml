@@ -1,0 +1,25 @@
+exercices:
+- titre: Attribuer des droits
+  difficulte: 1
+  type: application
+  enonce: 'Dans l''espace partagé d''un cabinet comptable, attribue un rôle à : a) la responsable informatique ; b) les comptables qui rédigent les dossiers clients ; c) un stagiaire qui doit consulter des exemples.'
+  indice: Administrateur, contributeur, lecteur.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Chacun n'a que les droits utiles à sa mission.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) administratrice ; b) contributeurs ; c) lecteur.</mark>
+- titre: IA et vigilance
+  difficulte: 2
+  type: application
+  enonce: Un salarié colle un contrat confidentiel d'un client dans un outil d'IA public pour en obtenir un résumé. Identifie deux risques.
+  indice: Confidentialité et fiabilité.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Les données confidentielles sont transmises à un service extérieur ; le résumé peut contenir des erreurs.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Fuite d'informations confidentielles et risque d'erreur non vérifiée.</mark>

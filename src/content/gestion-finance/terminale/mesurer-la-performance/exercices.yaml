@@ -1,0 +1,25 @@
+exercices:
+- titre: Calculer une CAF
+  difficulte: 1
+  type: application
+  enonce: Résultat net 50 000 € ; dotations aux amortissements 30 000 € ; reprises sur dépréciations 4 000 € ; prix de cession d'une machine 10 000 € ; VNC de la machine cédée 6 000 €. Calcule la CAF.
+  indice: + dotations − reprises − prix de cession + VNC.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 50 000 + 30 000 − 4 000 − 10 000 + 6 000 = 72 000 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>CAF = 72 000 €.</mark>
+- titre: Rentabilités et levier
+  difficulte: 2
+  type: application
+  enonce: Résultat d'exploitation 45 000 € ; capitaux investis 300 000 € ; résultat net 30 000 € ; capitaux propres 120 000 €. Calcule les deux rentabilités et conclus.
+  indice: Comparer les deux taux.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Économique : 45 000 ÷ 300 000 = 15 % ; financière : 30 000 ÷ 120 000 = 25 %.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>15 % et 25 % : la rentabilité financière dépasse l''économique, l''endettement a un effet de levier favorable.</mark>'

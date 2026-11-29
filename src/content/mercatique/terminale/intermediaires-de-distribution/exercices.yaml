@@ -1,0 +1,25 @@
+exercices:
+- titre: Stratégie de couverture
+  difficulte: 1
+  type: application
+  enonce: 'Identifie la stratégie : a) un soda vendu dans les supermarchés, stations-service, distributeurs automatiques et bars ; b) une marque de montres de luxe vendue chez un seul horloger par grande ville ; c) un fabricant d''appareils photo qui choisit des magasins capables de conseiller.'
+  indice: Nombre de points de vente.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: a) partout ; b) un seul par zone ; c) sélection sur des critères.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) intensive ; b) exclusive ; c) sélective.</mark>
+- titre: Désintermédiation et réintermédiation
+  difficulte: 2
+  type: application
+  enonce: Un hôtel vendait ses chambres par des agences de voyages. Il les vend désormais sur son site, mais aussi via de grandes plateformes de réservation qui prennent 15 % de commission. Analyse ces évolutions.
+  indice: Supprimer puis ajouter des intermédiaires.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Le site propre supprime l''agence : désintermédiation. Les plateformes sont de nouveaux intermédiaires : réintermédiation, qui apporte visibilité mais coûte une commission et crée une dépendance.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Désintermédiation (vente directe) et réintermédiation (plateformes) ; l'hôtel cherche à pousser la réservation directe pour garder sa marge.</mark>

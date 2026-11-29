@@ -1,0 +1,28 @@
+questions:
+- question: L'entretien professionnel est obligatoire…
+  choix:
+  - tous les deux ans
+  - tous les mois
+  - une seule fois dans la carrière
+  - seulement en cas de faute
+  bonne: 0
+  explication: Avec un état des lieux tous les six ans.
+  revoir: cours
+- question: Le bilan de compétences est…
+  choix:
+  - à l'initiative du salarié et réalisé par un organisme extérieur
+  - imposé par l'employeur chaque année
+  - une sanction
+  - réservé aux cadres dirigeants
+  bonne: 0
+  explication: Il est confidentiel.
+  revoir: cours
+- question: L'effet de halo est…
+  choix:
+  - un biais où une qualité fait juger tout positivement
+  - une méthode d'évaluation officielle
+  - un indicateur de résultat
+  - un type d'entretien
+  bonne: 0
+  explication: Un risque de subjectivité.
+  revoir: cours

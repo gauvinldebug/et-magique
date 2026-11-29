@@ -1,0 +1,28 @@
+questions:
+- question: La durée légale du travail en France est de…
+  choix:
+  - 35 heures par semaine
+  - 39 heures par semaine
+  - 48 heures par semaine
+  - 10 heures par jour
+  bonne: 0
+  explication: 'Au-delà : heures supplémentaires.'
+  revoir: cours
+- question: L'ergonomie consiste à…
+  choix:
+  - adapter le poste de travail à l'être humain
+  - augmenter les cadences
+  - réduire les salaires
+  - supprimer les pauses
+  bonne: 0
+  explication: Préserver la santé et faciliter le travail.
+  revoir: cours
+- question: Les coûts cachés liés aux mauvaises conditions de travail comprennent…
+  choix:
+  - l'absentéisme, les départs et les erreurs
+  - le loyer des locaux
+  - le prix des matières premières
+  - la TVA
+  bonne: 0
+  explication: Ils n'apparaissent pas directement en comptabilité.
+  revoir: cours

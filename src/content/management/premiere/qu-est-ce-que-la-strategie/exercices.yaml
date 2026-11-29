@@ -1,0 +1,25 @@
+exercices:
+- titre: Remettre les étapes dans l'ordre
+  difficulte: 1
+  type: application
+  enonce: 'Ordonne : a) suivre les ventes chaque trimestre ; b) analyser les concurrents et les forces de l''entreprise ; c) décider d''ouvrir un magasin à Lyon ; d) viser 2 millions d''euros de chiffre d''affaires en 2028.'
+  indice: Diagnostic, objectifs, choix, évaluation.
+  etapes:
+  - type: methode
+    titre: Ordre
+    texte: Diagnostic (b), objectif (d), choix (c), évaluation (a).
+  - type: conc
+    titre: Réponse
+    texte: <mark>b, d, c, a.</mark>
+- titre: Stratégie et incertitude
+  difficulte: 2
+  type: application
+  enonce: En 2020, de nombreux restaurants ont lancé la vente à emporter et la livraison, ce qu'aucun n'avait prévu dans son plan. Quel type de stratégie illustre cet exemple ?
+  indice: Prévue ou née de l'action ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Face à un événement imprévu, la stratégie a été ajustée dans l'urgence, à partir de l'action.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une stratégie émergente, adaptée à un environnement incertain.</mark>

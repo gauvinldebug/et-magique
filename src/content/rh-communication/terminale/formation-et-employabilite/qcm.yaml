@@ -1,0 +1,28 @@
+questions:
+- question: Le compte personnel de formation est…
+  choix:
+  - attaché au salarié, qui l'utilise librement
+  - géré uniquement par l'employeur
+  - perdu en cas de changement d'employeur
+  - réservé aux cadres
+  bonne: 0
+  explication: Il suit la personne toute sa vie active.
+  revoir: cours
+- question: Le plan de développement des compétences relève…
+  choix:
+  - de l'initiative de l'employeur
+  - de l'initiative du salarié seul
+  - de l'État
+  - des clients
+  bonne: 0
+  explication: Formations décidées par l'employeur.
+  revoir: cours
+- question: L'employabilité désigne…
+  choix:
+  - la capacité à conserver ou retrouver un emploi
+  - le nombre d'emplois créés
+  - le taux de chômage
+  - le salaire minimum
+  bonne: 0
+  explication: Elle se cultive par la formation.
+  revoir: cours

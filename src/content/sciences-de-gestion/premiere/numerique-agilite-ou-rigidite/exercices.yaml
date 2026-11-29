@@ -1,0 +1,25 @@
+exercices:
+- titre: Schématiser un processus
+  difficulte: 1
+  type: application
+  enonce: 'Remets dans l''ordre le processus de remboursement d''une note de frais : a) le service comptable vire le remboursement ; b) le salarié dépose ses justificatifs dans l''application ; c) le responsable valide la dépense ; d) l''application vérifie que les montants respectent le barème.'
+  indice: Déclencheur, contrôles, résultat.
+  etapes:
+  - type: methode
+    titre: Ordre
+    texte: Dépôt (b), contrôle automatique (d), validation humaine (c), paiement (a).
+  - type: conc
+    titre: Réponse
+    texte: <mark>b, d, c, a.</mark>
+- titre: Agilité ou rigidité
+  difficulte: 2
+  type: application
+  enonce: Une entreprise passe toute sa gestion sur un PGI en nuage. Donne deux effets d'agilité et deux risques de rigidité.
+  indice: Pense au temps réel, à la mobilité, à la dépendance.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Agilité : information à jour pour tous, accès à distance. Rigidité : procédures standard imposées, dépendance à l''éditeur et à la connexion internet.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Agilité : temps réel et mobilité. Rigidité : procédures imposées et dépendance.</mark>'

@@ -1,0 +1,25 @@
+exercices:
+- titre: Seuil de pauvreté
+  difficulte: 1
+  type: application
+  enonce: Le niveau de vie médian d'un pays est de 1 900 € par mois. Calcule le seuil de pauvreté. Une personne qui vit avec 1 100 € est-elle pauvre ?
+  indice: 60 % du niveau de vie médian.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 0,6 × 1 900 = 1 140 € ; 1 100 € est inférieur à 1 140 €.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Seuil de 1 140 € : oui, elle est pauvre au sens relatif.</mark>'
+- titre: Absolue ou relative
+  difficulte: 2
+  type: application
+  enonce: Entre deux dates, le revenu de tous les habitants d'un pays double. Que deviennent la pauvreté absolue et la pauvreté relative ?
+  indice: Le seuil relatif suit le niveau de vie médian.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: 'Le seuil absolu ne bouge pas : beaucoup le dépassent. Le niveau de vie médian double aussi, donc le seuil relatif double et les écarts restent les mêmes.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La pauvreté absolue recule, la pauvreté relative ne change pas.</mark>

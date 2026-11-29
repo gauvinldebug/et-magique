@@ -1,0 +1,25 @@
+exercices:
+- titre: Principe en jeu
+  difficulte: 1
+  type: application
+  enonce: Quel principe s'applique ? a) une prime d'assurance annuelle payée le 1er septembre est répartie sur deux exercices ; b) un stock de vêtements démodés est déprécié ; c) l'entreprise conserve la même méthode d'amortissement que l'an dernier.
+  indice: Prudence, indépendance, permanence.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: a) chaque exercice supporte ses charges ; b) perte probable enregistrée ; c) comparabilité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) indépendance des exercices ; b) prudence ; c) permanence des méthodes.</mark>
+- titre: Résultat de cession
+  difficulte: 2
+  type: application
+  enonce: Une machine achetée 30 000 € est vendue 9 000 €. Le cumul des amortissements à la date de cession est 24 000 €. Calcule la VNC et le résultat de cession.
+  indice: VNC = coût − cumul.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: VNC = 30 000 − 24 000 = 6 000 € ; résultat = 9 000 − 6 000 = 3 000 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>VNC 6 000 € ; plus-value de cession de 3 000 €.</mark>

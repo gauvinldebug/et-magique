@@ -1,0 +1,25 @@
+exercices:
+- titre: Calculer les trois taux
+  difficulte: 1
+  type: application
+  enonce: 'Population de 15 à 64 ans : 10 millions. Actifs occupés : 6,8 millions. Chômeurs : 0,6 million. Calcule les taux d''activité, de chômage et d''emploi.'
+  indice: Les chômeurs se rapportent aux actifs.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Actifs : 7,4 millions. Activité : 7,4 / 10 = 74 %. Chômage : 0,6 / 7,4 ≈ 8,1 %. Emploi : 6,8 / 10 = 68 %.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>74 % ; 8,1 % ; 68 %.</mark>
+- titre: Identifier le chômage
+  difficulte: 2
+  type: application
+  enonce: En pleine reprise, une région manque de soudeurs alors que 3 000 anciens ouvriers du textile y sont au chômage. Quel type de chômage ? Quelle réponse ?
+  indice: La croissance est là, pourtant le chômage reste.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'L''activité est bonne mais les qualifications ne correspondent pas : imperfection du marché du travail.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Chômage structurel ; réponse : formation et reconversion.</mark>'

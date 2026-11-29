@@ -1,0 +1,25 @@
+exercices:
+- titre: Ressources du territoire
+  difficulte: 1
+  type: application
+  enonce: 'Classe ces ressources : a) une université avec un master en robotique ; b) une aide régionale à l''embauche ; c) une autoroute et un port proches ; d) un incubateur de start-up.'
+  indice: Humaines, financières, infrastructures, accompagnement.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: a) formation de la main-d'œuvre ; b) financement ; c) transport ; d) structure d'accompagnement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) ressource humaine ; b) financière ; c) infrastructure ; d) accompagnement.</mark>
+- titre: Délocalisation
+  difficulte: 2
+  type: application
+  enonce: Une usine de 400 salariés délocalise sa production dans un pays où le coût du travail est quatre fois plus faible. Identifie un effet positif pour l'entreprise et deux effets négatifs pour le territoire d'origine.
+  indice: Coûts d'un côté, emplois et sous-traitants de l'autre.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: L'entreprise réduit ses coûts. Le territoire perd des emplois directs, des commandes aux sous-traitants locaux et des recettes fiscales.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Baisse des coûts ; pertes d'emplois et d'activité pour les sous-traitants et les commerces locaux.</mark>

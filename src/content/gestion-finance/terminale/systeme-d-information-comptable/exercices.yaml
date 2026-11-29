@@ -1,0 +1,25 @@
+exercices:
+- titre: Classer des éléments
+  difficulte: 1
+  type: application
+  enonce: 'Classe chaque élément en charge, produit, actif ou passif : a) salaires versés ; b) camion de livraison ; c) emprunt bancaire ; d) ventes de marchandises ; e) somme due par un client.'
+  indice: Appauvrit, enrichit, possédé ou ressource ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Les salaires appauvrissent, les ventes enrichissent ; le camion et la créance sont possédés ; l'emprunt est une ressource à rembourser.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) charge ; b) actif ; c) passif ; d) produit ; e) actif (créance).</mark>
+- titre: Propriétés de sécurité
+  difficulte: 2
+  type: application
+  enonce: Quelle propriété de sécurité est menacée dans chaque cas ? a) un stagiaire peut consulter les salaires de tous ; b) un serveur en panne empêche de facturer pendant deux jours ; c) une écriture a été modifiée et personne ne sait par qui.
+  indice: Disponibilité, intégrité, confidentialité, traçabilité.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: a) accès non autorisé ; b) données inaccessibles ; c) modification sans trace de l'auteur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) confidentialité ; b) disponibilité ; c) traçabilité (et intégrité).</mark>

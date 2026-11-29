@@ -1,0 +1,25 @@
+exercices:
+- titre: Choisir une forme
+  difficulte: 2
+  type: application
+  enonce: Inès veut lancer seule une activité de graphiste, avec peu de frais, et protéger son appartement. Que lui conseiller ?
+  indice: Simplicité et protection.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: L'entreprise individuelle (éventuellement en micro-entreprise) est simple, et depuis 2022 son patrimoine personnel est protégé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une entreprise individuelle, au régime micro-entrepreneur.</mark>
+- titre: Les apports
+  difficulte: 1
+  type: application
+  enonce: 'Classe : 10 000 € en espèces, un camion, des compétences en cuisine.'
+  indice: Trois types d'apports.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: Numéraire, nature, industrie.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Numéraire : 10 000 €. Nature : camion. Industrie : compétences.</mark>'

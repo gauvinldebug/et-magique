@@ -1,0 +1,28 @@
+questions:
+- question: Plus l'horizon est lointain…
+  choix:
+  - plus l'incertitude est grande
+  - plus l'information est sûre
+  - moins il faut prévoir
+  - plus les décisions sont faciles
+  bonne: 0
+  explication: Le temps est source de risque.
+  revoir: cours
+- question: La saisonnalité est une contrainte…
+  choix:
+  - sectorielle
+  - institutionnelle
+  - technologique
+  - juridique
+  bonne: 0
+  explication: Elle dépend de l'activité.
+  revoir: cours
+- question: Le diagramme de Gantt sert à…
+  choix:
+  - planifier les tâches dans le temps
+  - calculer la TVA
+  - mesurer la satisfaction
+  - établir le bilan
+  bonne: 0
+  explication: Il représente un projet sur une ligne de temps.
+  revoir: cours

@@ -1,0 +1,28 @@
+questions:
+- question: L'article 1240 du Code civil porte sur…
+  choix:
+  - la responsabilité du fait personnel
+  - le droit de propriété
+  - la force obligatoire
+  - la vie privée
+  bonne: 0
+  explication: La faute oblige à réparer.
+  revoir: cours
+- question: Le gardien d'une chose est responsable…
+  choix:
+  - même sans faute
+  - seulement s'il a commis une faute
+  - jamais
+  - uniquement au pénal
+  bonne: 0
+  explication: La victime prouve le rôle de la chose.
+  revoir: cours
+- question: Un dommage réparable doit être…
+  choix:
+  - certain, direct, personnel et légitime
+  - hypothétique
+  - subi par un tiers
+  - illégal
+  bonne: 0
+  explication: Quatre caractères.
+  revoir: cours

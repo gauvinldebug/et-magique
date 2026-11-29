@@ -1,0 +1,25 @@
+exercices:
+- titre: Part de marché
+  difficulte: 1
+  type: application
+  enonce: Le marché des vélos électriques d'une région représente 12 millions d'euros. L'entreprise A y vend pour 1,8 million. Calcule sa part de marché.
+  indice: Ventes de A / marché × 100.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 1,8 / 12 × 100 = 15 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Part de marché de 15 %.</mark>
+- titre: Tensions
+  difficulte: 2
+  type: application
+  enonce: Pour augmenter ses dividendes, une entreprise envisage de supprimer la formation des salariés. Analyse les performances en jeu.
+  indice: Financière contre sociale, et à long terme ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La performance financière s'améliore à court terme, la performance sociale recule ; à long terme, des salariés moins formés réduisent la qualité et l'innovation.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Gain financier immédiat, mais perte sociale et risque commercial : la performance globale n''est pas améliorée.</mark>'

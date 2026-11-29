@@ -1,0 +1,25 @@
+exercices:
+- titre: Classer des biens
+  difficulte: 1
+  type: application
+  enonce: 'Classe : a) un phare ; b) les thons de l''Atlantique ; c) un sandwich.'
+  indice: Rivalité et excluabilité.
+  etapes:
+  - type: methode
+    titre: Critères
+    texte: a) non rival, non excluable ; b) rival, non excluable ; c) rival, excluable.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) bien public ; b) bien commun ; c) bien privé.</mark>
+- titre: Externalité
+  difficulte: 2
+  type: application
+  enonce: Une entreprise de chauffage installe une chaudière très bruyante près d'habitations. Identifie la défaillance et propose deux réponses publiques.
+  indice: Qui subit un coût sans compensation ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Les riverains subissent une nuisance non compensée : externalité négative.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Externalité négative ; réponses : norme de bruit, taxe ou obligation d''isolation.</mark>'

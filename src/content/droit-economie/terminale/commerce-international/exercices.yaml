@@ -1,0 +1,25 @@
+exercices:
+- titre: Calculer un solde
+  difficulte: 1
+  type: application
+  enonce: 'Exportations de biens : 50 milliards ; importations : 62 milliards. Calcule le solde et le taux de couverture.'
+  indice: Taux de couverture = exportations / importations × 100.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 50 − 62 = −12 milliards ; 50 / 62 × 100 ≈ 80,6 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Déficit de 12 milliards ; taux de couverture de 80,6 %.</mark>
+- titre: Répartition de la valeur
+  difficulte: 2
+  type: application
+  enonce: 'Un téléphone vendu 900 € : conception et marque 400 €, composants 330 €, distribution 140 €, assemblage 30 €. Quelle part revient à l''assembleur ? Qu''en conclure ?'
+  indice: Rapporte 30 € au prix total.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 30 / 900 × 100 ≈ 3,3 %.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>3,3 % seulement : l''assemblage dégage une faible valeur ajoutée.</mark>'

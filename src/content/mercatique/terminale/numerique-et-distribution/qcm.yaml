@@ -1,0 +1,28 @@
+questions:
+- question: Une place de marché…
+  choix:
+  - accueille des vendeurs tiers et prend une commission
+  - vend uniquement ses propres produits
+  - est un magasin physique
+  - est réservée au B2B
+  bonne: 0
+  explication: Elle met en relation.
+  revoir: cours
+- question: Le m-commerce désigne…
+  choix:
+  - le commerce sur téléphone mobile
+  - le commerce de gros
+  - le commerce entre États
+  - le commerce en magasin
+  bonne: 0
+  explication: Applications, sites mobiles.
+  revoir: cours
+- question: Les magasins physiques se différencient de l'écran par…
+  choix:
+  - l'essai, le conseil et l'emport immédiat
+  - des prix toujours plus bas
+  - l'absence de vendeurs
+  - un catalogue plus large
+  bonne: 0
+  explication: Ce que l'écran ne permet pas.
+  revoir: cours
