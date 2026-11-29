@@ -47,6 +47,17 @@ Quand une grandeur passe de $V_D$ à $V_A$ :
 
 </div>
 
+
+## Exemple guidé
+
+Voici des anomalies de température annuelles (valeurs arrondies, à titre d'exemple) : 2015 : $0{,}90$ ; 2016 : $1{,}02$ ; 2017 : $0{,}95$ ; 2018 : $0{,}90$ ; 2019 : $1{,}04$ ; 2020 : $1{,}06$ (en °C). Le climat s'est-il refroidi entre 2016 et 2018 ?
+
+1. **Lecture brute** : de 2016 à 2018, l'anomalie passe de $1{,}02$ à $0{,}90$ °C. On pourrait croire à un refroidissement.
+2. **Moyenne glissante 2016** : $\frac{0{,}90 + 1{,}02 + 0{,}95}{3} \approx 0{,}96$.
+3. **Moyenne glissante 2017** : $\frac{1{,}02 + 0{,}95 + 0{,}90}{3} \approx 0{,}96$.
+4. **Moyenne glissante 2018** : $\frac{0{,}95 + 0{,}90 + 1{,}04}{3} \approx 0{,}96$ ; et 2019 : $\frac{0{,}90 + 1{,}04 + 1{,}06}{3} = 1{,}00$.
+5. **Conclusion** : <mark>la moyenne glissante ne baisse pas, puis repart à la hausse : 2018 était une « vague », pas un changement de marée</mark>.
+
 ## Retour au problème
 
 Depuis l'ère préindustrielle : $\frac{414 - 280}{280} \approx 0{,}48$, soit environ $+48\,\%$.
@@ -56,3 +67,11 @@ Depuis 1960 : $\frac{414 - 317}{60} \approx 1{,}6$ ppm par an en moyenne.
 <mark>Le $\text{CO}_2$ a augmenté de près de 50 % depuis l'ère préindustrielle, et de 1,6 ppm par an en moyenne depuis 1960</mark>. Ce rythme moyen cache une accélération : environ 0,9 ppm par an dans les années 1960, plus de 2 ppm par an aujourd'hui.
 
 Pour t'entraîner : [les exercices corrigés](/maths/ens-scientifique-terminale/climat-et-donnees/exercices/). La suite : [transport de l'électricité et graphes](/maths/ens-scientifique-terminale/transport-de-l-electricite/cours/). Pour revoir les taux d'évolution : [proportions et évolutions](/maths/premiere-tronc-commun/proportions-et-evolutions/cours/).
+
+## Les pièges
+
+- **Confondre rythme moyen et taux** : $+1{,}6$ ppm par an est une variation absolue, $+48\,\%$ un taux.
+- **Prendre l'anomalie pour la température** : $+1{,}2$ °C est un **écart** à la référence, pas la température de l'air.
+- **Conclure sur une seule année** : le climat se lit sur des moyennes de plusieurs décennies.
+- **Oublier de préciser la période de référence** : une anomalie n'a de sens qu'avec elle.
+- **Calculer une moyenne glissante pour la première année** : il manque l'année précédente, on ne peut pas.

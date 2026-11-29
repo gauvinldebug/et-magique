@@ -63,6 +63,23 @@ Pour un graphe probabiliste à deux états dont la matrice $P$ n'a aucun coeffic
 
 <div class="labo" data-labo="markov"></div>
 
+
+## Quelques graphes à connaître
+
+- Un graphe est **complet** si deux sommets distincts sont toujours reliés par une arête. Le graphe complet à $n$ sommets a $\frac{n(n - 1)}{2}$ arêtes.
+- Un **cycle** est une chaîne fermée (qui revient à son point de départ) dont les arêtes sont toutes différentes.
+- Pour un graphe **non orienté**, la matrice d'adjacence est **symétrique** : $a_{ij} = a_{ji}$.
+
+## Exemple guidé
+
+Trois villes $A$, $B$, $C$ sont reliées par des routes : $A$–$B$, $B$–$C$ et $A$–$C$, plus une route $B$–$C$ en double. Combien de trajets de deux routes vont de $A$ à $A$ ? de $A$ à $B$ ?
+
+1. **Matrice d'adjacence** (ordre $A$, $B$, $C$) : $M = \begin{pmatrix} 0 & 1 & 1 \\ 1 & 0 & 2 \\ 1 & 2 & 0 \end{pmatrix}$.
+2. **Carré** : $M^2 = \begin{pmatrix} 2 & 2 & 2 \\ 2 & 5 & 1 \\ 2 & 1 & 5 \end{pmatrix}$.
+3. **Lecture** : le coefficient $(1\,;1)$ vaut 2 (les allers-retours $A$–$B$–$A$ et $A$–$C$–$A$), et le coefficient $(1\,;2)$ vaut 2.
+4. **Vérification à la main** : de $A$ à $B$ en deux routes, il faut passer par $C$ ($A$–$C$, puis une des deux routes $C$–$B$).
+5. **Conclusion** : <mark>2 trajets de longueur 2 de $A$ à $A$, et 2 de $A$ à $B$</mark>.
+
 ## Retour au problème
 
 Les états sont V (vélo) et B (bus), dans cet ordre :
@@ -76,3 +93,11 @@ On cherche $\pi = (x\ \ 1 - x)$ avec $\pi = \pi P$. La première coordonnée don
 <mark>Sur le long terme, Lina va au lycée à vélo deux jours sur trois</mark>.
 
 Pour revoir le calcul de $P^n$ : les [matrices](/maths/maths-expertes/matrices/cours/). Pour les probabilités conditionnelles : les [probabilités de 1re](/maths/premiere/probabilites-conditionnelles/cours/).
+
+## Les pièges
+
+- **Compter les sommets pour la longueur d'une chaîne** : on compte les **arêtes**. $A$–$B$–$C$ a pour longueur 2.
+- **Écrire $\pi_{n+1} = P\pi_n$** : avec une matrice ligne, c'est $\pi_{n+1} = \pi_n P$, $P$ à droite.
+- **Vérifier la somme des colonnes de $P$** : ce sont les **lignes** qui ont pour somme 1.
+- **Oublier la condition « somme égale à 1 »** pour l'état stable : sans elle, il y a une infinité de solutions.
+- **Confondre degré et nombre de voisins** quand il y a des arêtes multiples : deux routes vers le même sommet comptent pour 2 dans le degré.

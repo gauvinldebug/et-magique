@@ -61,6 +61,22 @@ Un être vivant échange du carbone avec l'atmosphère : sa proportion de carbon
 
 </div>
 
+
+## Quand le nombre de demi-vies n'est pas entier
+
+Souvent, la proportion mesurée ne tombe pas sur 50 %, 25 % ou 12,5 %. On **encadre** d'abord : avec 30 % restants, on est entre une demi-vie (50 %) et deux (25 %).
+
+Pour affiner, on cherche $n$ tel que $\frac{1}{2^n} = 0{,}30$ à la calculatrice ou au tableur, en essayant des valeurs de $n$ de plus en plus proches.
+
+## Exemple guidé
+
+Un os ne contient plus que 30 % de son carbone 14 initial. Estime son âge ($t_{1/2} = 5\,730$ ans).
+
+1. **Encadrement** : $\frac{1}{2^1} = 50\,\%$ et $\frac{1}{2^2} = 25\,\%$, donc $1 < n < 2$ et l'âge est entre 5 730 et 11 460 ans.
+2. **Tableur** : $\frac{1}{2^{1{,}7}} \approx 0{,}308$ et $\frac{1}{2^{1{,}75}} \approx 0{,}297$. Donc $n \approx 1{,}74$.
+3. **Âge** : $1{,}74 \times 5\,730 \approx 9\,970$ ans.
+4. **Conclusion** : <mark>l'os a environ 10 000 ans</mark>.
+
 ## Retour au problème
 
 25 % $= \frac{1}{4} = \frac{1}{2^2}$ : il s'est écoulé $n = 2$ demi-vies.
@@ -72,3 +88,11 @@ $$
 <mark>Le charbon a environ 11 460 ans</mark>.
 
 Pour t'entraîner : [les exercices corrigés](/maths/ens-scientifique-premiere/radioactivite-et-datation/exercices/). La suite : [gammes et fréquences](/maths/ens-scientifique-premiere/gammes-et-frequences/cours/). Pour revoir les suites géométriques : [suites et modélisation](/maths/premiere-tronc-commun/suites-et-modelisation/cours/).
+
+## Les pièges
+
+- **Croire qu'après deux demi-vies il ne reste rien** : il reste 25 %, puis 12,5 %, la quantité ne s'annule jamais.
+- **Confondre restant et désintégré** : « 75 % se sont désintégrés » veut dire qu'il en **reste** 25 %.
+- **Faire une règle de trois sur le temps** : la décroissance n'est pas linéaire, 75 % restants ne correspondent pas à une demi-demi-vie.
+- **Dater au carbone 14 un objet trop ancien** : au-delà d'environ 50 000 ans, il reste trop peu de carbone 14 pour le mesurer.
+- **Prédire la désintégration d'un noyau précis** : c'est aléatoire, seule la population suit la loi.

@@ -50,6 +50,21 @@ Une quantité passe de $V_D$ (départ) à $V_A$ (arrivée).
 
 **Indice base 100** : l'indice d'une valeur $V$ par rapport à une valeur de référence $V_0$ est $I = 100 \times \frac{V}{V_0}$. Un indice de 116 signifie une hausse de 16 % depuis la référence.
 
+
+## Évolutions successives identiques
+
+Trois hausses de $5\,\%$ d'affilée donnent un coefficient $1{,}05^3 \approx 1{,}158$, soit une hausse d'environ $15{,}8\,\%$, et non de $15\,\%$. Chaque hausse porte sur un prix qui a déjà augmenté : les pourcentages ne s'additionnent pas.
+
+## Exemple guidé
+
+Un abonnement passe de 250 € à 280 €. Quel est le taux d'évolution ? Quelle baisse ramènerait le prix à 250 € ?
+
+1. **Taux** : $t = \dfrac{280 - 250}{250} = \dfrac{30}{250} = 0{,}12$, soit une hausse de $12\,\%$.
+2. **Coefficient** : $CM = 1 + 0{,}12 = 1{,}12$ (on vérifie : $250 \times 1{,}12 = 280$).
+3. **Évolution réciproque** : $\dfrac{1}{1{,}12} \approx 0{,}893$.
+4. **Taux réciproque** : $0{,}893 - 1 = -0{,}107$.
+5. **Conclusion** : <mark>le prix a augmenté de $12\,\%$, et il faudrait une baisse d'environ $10{,}7\,\%$ pour revenir à 250 €</mark>.
+
 ## Retour au problème
 
 Le coefficient global est $1{,}2 \times 0{,}8 = 0{,}96$. Le prix final vaut $300 \times 0{,}96 = 288$ €.
@@ -57,3 +72,11 @@ Le coefficient global est $1{,}2 \times 0{,}8 = 0{,}96$. Le prix final vaut $300
 <mark>On ne revient pas au prix de départ : la console a baissé de 4 %</mark>. Pour revenir à 300 € après la hausse, il aurait fallu une baisse d'environ 16,7 % ($\frac{1}{1{,}2} \approx 0{,}833$).
 
 La suite : [fonctions et modèles](/maths/premiere-tronc-commun/fonctions-et-modeles/cours/). Pour revoir les bases : [proportions et évolutions de 2de](/maths/seconde/proportions-et-evolutions/cours/).
+
+## Les pièges
+
+- **Additionner des pourcentages successifs** : $+20\,\%$ puis $-20\,\%$ ne font pas $0\,\%$, mais $-4\,\%$.
+- **Diviser par la valeur d'arrivée** : le taux se calcule toujours par rapport à la valeur de **départ**.
+- **Prendre $0{,}2$ comme coefficient d'une baisse de $20\,\%$** : le coefficient est $1 - 0{,}2 = 0{,}8$.
+- **Lire un indice comme un prix** : un indice de 116 ne vaut pas 116 €, il signifie $+16\,\%$ par rapport à la référence.
+- **Oublier de multiplier les proportions** : $40\,\%$ de $50\,\%$, c'est $20\,\%$, pas $90\,\%$.

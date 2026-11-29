@@ -75,6 +75,17 @@ Deux fois plus chaud, $\lambda_\text{max}$ deux fois plus petite.
 
 </div>
 
+
+## Exemple guidé
+
+Le spectre du Soleil a son maximum vers $\lambda_\text{max} = 500$ nm. Quelle est la température de sa surface ? Et dans quel domaine la Terre, à environ 288 K, émet-elle ?
+
+1. **Conversion** : $500$ nm $= 500 \times 10^{-9}$ m $= 5 \times 10^{-7}$ m.
+2. **Loi de Wien** : $T = \dfrac{2{,}9 \times 10^{-3}}{5 \times 10^{-7}} = 5\,800$ K.
+3. **Pour la Terre** : $\lambda_\text{max} = \dfrac{2{,}9 \times 10^{-3}}{288} \approx 1{,}0 \times 10^{-5}$ m, soit environ $10\ \mu$m.
+4. **Domaine** : $10\ \mu$m est bien au-delà du visible (400 à 800 nm), c'est de l'**infrarouge**.
+5. **Conclusion** : <mark>la surface du Soleil est à environ 5 800 K, et la Terre émet dans l'infrarouge</mark>. C'est ce rayonnement infrarouge que les gaz à effet de serre absorbent.
+
 ## Retour au problème
 
 Les deux valeurs sont justes : $1\,360\ \text{W/m}^2$ pour une surface face au Soleil, $340\ \text{W/m}^2$ en moyenne sur tout le globe, jour et nuit compris (division par 4).
@@ -82,3 +93,11 @@ Les deux valeurs sont justes : $1\,360\ \text{W/m}^2$ pour une surface face au S
 Pour Mars, la distance est multipliée par $1{,}52$ : on divise par $1{,}52^2 \approx 2{,}31$. <mark>Mars reçoit environ $1\,360 \div 2{,}31 \approx 590\ \text{W/m}^2$</mark>.
 
 Pour t'entraîner : [les exercices corrigés](/maths/ens-scientifique-premiere/le-soleil-et-l-energie-recue/exercices/). La suite : [cristaux et mailles](/maths/ens-scientifique-premiere/cristaux-et-mailles/cours/). Pour revoir les pourcentages : [proportions et évolutions](/maths/premiere-tronc-commun/proportions-et-evolutions/cours/).
+
+## Les pièges
+
+- **Diviser par 2 au lieu de 4** : on passe du **disque** $\pi R^2$ à la **sphère** $4\pi R^2$, d'où le facteur 4.
+- **Diviser par $k$ au lieu de $k^2$** : à une distance double, la puissance surfacique est divisée par 4.
+- **Confondre albédo et absorption** : l'albédo est la part **réfléchie** ; la part absorbée est $1 - \text{albédo}$.
+- **Mettre la température en °C dans la loi de Wien** : il faut des **kelvins** ($T(\text{K}) = \theta(°\text{C}) + 273$).
+- **Oublier de convertir les nanomètres** en mètres.

@@ -12,10 +12,10 @@ titre: Modèles démographiques
 
 <div class="etape o">
 
-| Modèle | Constant | Suite | Formule |
-|---|---|---|---|
-| linéaire | variation absolue $r$ | arithmétique | $u_n = u_0 + nr$ |
-| exponentiel | variation relative $t$ | géométrique | $u_n = u_0 \times (1 + t)^n$ |
+| Modèle | Constant | Formule |
+|---|---|---|
+| linéaire (suite arithmétique) | écart $r$ | $u_n = u_0 + nr$ |
+| exponentiel (suite géométrique) | taux $t$ | $u_n = u_0 q^n$, $q = 1 + t$ |
 
 </div>
 

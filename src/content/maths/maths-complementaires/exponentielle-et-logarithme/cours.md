@@ -58,6 +58,34 @@ $$
 
 <div class="labo" data-labo="ln"></div>
 
+
+## Résoudre équations et inéquations
+
+Comme $\exp$ et $\ln$ sont **croissantes**, elles conservent le sens des inégalités :
+
+- $e^{a} = e^{b} \iff a = b$ et $e^{a} < e^{b} \iff a < b$ ;
+- pour $a > 0$ et $b > 0$ : $\ln a = \ln b \iff a = b$ et $\ln a < \ln b \iff a < b$.
+
+Pour résoudre $3e^{2x} - 1 = 11$ : $e^{2x} = 4$, donc $2x = \ln 4$ et $x = \frac{\ln 4}{2} = \ln 2$.
+
+**Attention au domaine** : $\ln x$ n'existe que pour $x > 0$. Avant de résoudre $\ln(x - 2) = 1$, on impose $x > 2$ ; on trouve $x - 2 = e$, soit $x = 2 + e$, qui convient.
+
+## Temps de doublement et demi-vie
+
+Pour un modèle $f(t) = Ce^{kt}$ avec $k > 0$, le **temps de doublement** est la durée $T$ telle que $f(t + T) = 2f(t)$ : $e^{kT} = 2$, soit $T = \frac{\ln 2}{k}$. Il ne dépend pas de la quantité de départ.
+
+Avec $k < 0$, on parle de **demi-vie** : la durée au bout de laquelle la quantité est divisée par deux, $T = \frac{\ln 2}{-k}$. C'est le cas d'un médicament éliminé par le corps ou d'un élément radioactif.
+
+## Exemple guidé
+
+La quantité de médicament dans le sang est $Q(t) = 80e^{-0{,}2t}$ (en mg, $t$ en heures). Au bout de combien de temps reste-t-il moins de 10 mg ?
+
+1. **Inéquation** : $80e^{-0{,}2t} < 10$, soit $e^{-0{,}2t} < \frac{1}{8}$.
+2. **Logarithme** (fonction croissante) : $-0{,}2t < \ln\frac{1}{8} = -\ln 8$.
+3. **Diviser par $-0{,}2$** (négatif) change le sens : $t > \frac{\ln 8}{0{,}2} = 5\ln 8 \approx 10{,}4$.
+4. **Demi-vie** : $\frac{\ln 2}{0{,}2} \approx 3{,}5$ h, et $8 = 2^3$, donc il faut trois demi-vies.
+5. **Conclusion** : <mark>il reste moins de 10 mg au bout d'environ 10 h 24 min</mark>.
+
 ## Retour au problème
 
 Le capital après $n$ années vaut $1000 \times 1{,}04^n$. On cherche $1{,}04^n \ge 2$, soit $n \ln 1{,}04 \ge \ln 2$ :
@@ -69,3 +97,11 @@ $$
 <mark>Le capital double au bout de 18 ans</mark>.
 
 La suite : [intégrales et calculs d'aires](/maths/maths-complementaires/integrales-et-aires/cours/). Pour aller plus loin : le [logarithme népérien de spécialité](/maths/terminale/logarithme-neperien/cours/).
+
+## Les pièges
+
+- **Écrire $\ln(a + b) = \ln a + \ln b$** : c'est faux, c'est $\ln(ab)$ qui vaut $\ln a + \ln b$.
+- **Oublier le domaine** de $\ln$ : $x > 0$.
+- **Ne pas changer le sens** en divisant par un nombre négatif, comme $\ln 0{,}5 < 0$.
+- **Croire que $e^x$ peut être nul ou négatif** : $e^x > 0$ pour tout $x$.
+- **Arrondir $n$ vers le bas** : si $n > 13{,}7$ et $n$ est entier, la réponse est 14.

@@ -51,6 +51,23 @@ Sa largeur vaut $\frac{2}{\sqrt{n}}$ : plus l'échantillon est grand, plus l'est
 
 </div>
 
+
+## Choisir la taille de l'échantillon
+
+La demi-largeur de l'intervalle est $\frac{1}{\sqrt{n}}$. Pour une précision de $\pm 1$ point ($0{,}01$), il faut $\frac{1}{\sqrt{n}} \le 0{,}01$, soit $\sqrt{n} \ge 100$ et $n \ge 10\,000$. **Diviser la marge par 2 demande 4 fois plus d'individus.**
+
+L'échantillon doit aussi être **tiré au hasard** : un grand échantillon mal choisi (seulement des volontaires, seulement une région) reste biaisé.
+
+## Exemple guidé
+
+Dans un sondage sur 1 000 personnes tirées au hasard, 52 % disent vouloir voter pour A. Peut-on annoncer qu'A sera majoritaire ?
+
+1. **Données** : $n = 1\,000$ et $f = 0{,}52$.
+2. **Marge** : $\frac{1}{\sqrt{1\,000}} \approx 0{,}032$.
+3. **Intervalle de confiance à 95 %** : $[0{,}52 - 0{,}032\,;0{,}52 + 0{,}032] = [0{,}488\,;0{,}552]$.
+4. **Lecture** : l'intervalle contient des valeurs inférieures à $0{,}5$.
+5. **Conclusion** : <mark>on ne peut pas annoncer qu'A sera majoritaire, le résultat est dans la marge d'erreur</mark>.
+
 ## Retour au problème
 
 Estimation ponctuelle : $N \approx \frac{200 \times 400}{100} = 800$ truites.
@@ -64,3 +81,11 @@ $$
 <mark>Le lac contient environ 800 truites, entre 667 et 1 000 au niveau de confiance 95 %</mark>.
 
 Pour t'entraîner : [les exercices corrigés](/maths/ens-scientifique-terminale/estimer-une-population/exercices/). La suite : [intelligence artificielle](/maths/ens-scientifique-terminale/intelligence-artificielle/cours/). Pour revoir l'échantillonnage : [probabilités et échantillonnage](/maths/seconde/probabilites/cours/).
+
+## Les pièges
+
+- **Inverser la formule de capture-recapture** : $N \approx \frac{M \times n}{m}$, avec $m$ (marqués recapturés) au dénominateur.
+- **Croire qu'un échantillon deux fois plus grand donne une marge deux fois plus petite** : il en faut 4 fois plus.
+- **Oublier le hasard** : la formule ne vaut que pour un échantillon tiré au hasard.
+- **Dire que $p$ est sûrement dans l'intervalle** : environ 5 % des intervalles construits ainsi ne le contiennent pas.
+- **Donner une fréquence de l'échantillon comme valeur exacte de la population.**

@@ -69,6 +69,29 @@ $$
 
 </div>
 
+
+## Exemple guidé
+
+Résous le système $\begin{cases} 2x + y = 4 \\ 5x + 3y = 11 \end{cases}$ avec les matrices.
+
+1. **Écriture matricielle** : $AX = B$ avec $A = \begin{pmatrix} 2 & 1 \\ 5 & 3 \end{pmatrix}$, $X = \begin{pmatrix} x \\ y \end{pmatrix}$, $B = \begin{pmatrix} 4 \\ 11 \end{pmatrix}$.
+2. **Déterminant** : $\det A = 2 \times 3 - 1 \times 5 = 1 \ne 0$, donc $A$ est inversible.
+3. **Inverse** : $A^{-1} = \begin{pmatrix} 3 & -1 \\ -5 & 2 \end{pmatrix}$.
+4. **Solution** : $X = A^{-1}B = \begin{pmatrix} 3 \times 4 - 11 \\ -5 \times 4 + 2 \times 11 \end{pmatrix} = \begin{pmatrix} 1 \\ 2 \end{pmatrix}$.
+5. **Vérification** : $2 + 2 = 4$ et $5 + 6 = 11$. <mark>La solution est $x = 1$, $y = 2$</mark>.
+
+## Conjecturer puis prouver une puissance
+
+Avec $A = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$, on calcule $A^2 = \begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}$, $A^3 = \begin{pmatrix} 1 & 3 \\ 0 & 1 \end{pmatrix}$. On conjecture $A^n = \begin{pmatrix} 1 & n \\ 0 & 1 \end{pmatrix}$.
+
+**Récurrence** : c'est vrai pour $n = 1$. Si c'est vrai au rang $n$, alors
+
+$$
+A^{n+1} = A^n A = \begin{pmatrix} 1 & n \\ 0 & 1 \end{pmatrix}\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} 1 & n + 1 \\ 0 & 1 \end{pmatrix},
+$$
+
+donc c'est vrai au rang $n + 1$.
+
 ## Retour au problème
 
 On note $U_n = \begin{pmatrix} a_n \\ b_n \end{pmatrix}$. Les départs donnent $a_{n+1} = 0{,}9a_n + 0{,}2b_n$ et $b_{n+1} = 0{,}1a_n + 0{,}8b_n$, soit $U_{n+1} = MU_n$ avec
@@ -82,3 +105,11 @@ Un état stable vérifie $a = 0{,}9a + 0{,}2b$, soit $a = 2b$. Comme la populati
 <mark>Les populations tendent vers 600 milliers en A et 300 milliers en B</mark> (on admet ici que la suite converge).
 
 La suite : [graphes et chaînes de Markov](/maths/maths-expertes/graphes-et-chaines-de-markov/cours/). Pour revoir les systèmes : [équations de droites et systèmes](/maths/seconde/equations-de-droites/cours/).
+
+## Les pièges
+
+- **Croire que $AB = BA$** : avec $A = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ et $B = \begin{pmatrix} 1 & 0 \\ 1 & 1 \end{pmatrix}$, $AB = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$ mais $BA = \begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix}$.
+- **Calculer $A^2$ en élevant chaque coefficient au carré** : $A^2 = A \times A$, ligne par colonne.
+- **Écrire $X = BA^{-1}$** : de $AX = B$, on tire $X = A^{-1}B$, avec $A^{-1}$ à gauche.
+- **Inverser une matrice de déterminant nul** : elle n'a pas d'inverse.
+- **Multiplier des matrices de tailles incompatibles** : il faut autant de colonnes à gauche que de lignes à droite.

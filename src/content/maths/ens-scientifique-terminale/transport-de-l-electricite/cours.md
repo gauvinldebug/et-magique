@@ -53,6 +53,17 @@ Pour transporter une puissance $P = U \times I$, on a $I = \frac{P}{U}$, donc $P
 
 </div>
 
+
+## Exemple guidé
+
+Une ligne de résistance $R = 5\ \Omega$ transporte une puissance de $10$ MW. Compare les pertes sous $20$ kV et sous $400$ kV.
+
+1. **Intensité sous 20 kV** : $I = \dfrac{P}{U} = \dfrac{10 \times 10^6}{20 \times 10^3} = 500$ A.
+2. **Pertes** : $P_J = 5 \times 500^2 = 1\,250\,000$ W, soit $1{,}25$ MW : $12{,}5\,\%$ de la puissance part en chaleur.
+3. **Intensité sous 400 kV** : $I = \dfrac{10 \times 10^6}{400 \times 10^3} = 25$ A.
+4. **Pertes** : $P_J = 5 \times 25^2 = 3\,125$ W, soit environ $0{,}03\,\%$.
+5. **Conclusion** : <mark>tension multipliée par 20, pertes divisées par $20^2 = 400$</mark>. C'est pour cela qu'on élève la tension avec des transformateurs avant le transport.
+
 ## Retour au problème
 
 On note $x$ l'intensité dans la ligne 1. La loi des nœuds impose $100 - x$ dans la ligne 2. Les pertes valent
@@ -66,3 +77,11 @@ C'est un polynôme du second degré avec $a = 5 > 0$ : son minimum est atteint e
 <mark>Il faut 60 A dans la ligne 1 et 40 A dans la ligne 2</mark>, pour des pertes de $f(60) = 12\,000$ W. Tout faire passer par la ligne 1 donnerait $20\,000$ W.
 
 Pour t'entraîner : [les exercices corrigés](/maths/ens-scientifique-terminale/transport-de-l-electricite/exercices/). La suite : [modèles démographiques](/maths/ens-scientifique-terminale/modeles-demographiques/cours/). Pour revoir le second degré : [second degré](/maths/premiere/second-degre/cours/).
+
+## Les pièges
+
+- **Écrire $P_J = R \times I$** : c'est $R \times I^2$, l'intensité est au carré.
+- **Oublier de convertir** : $20$ kV $= 20\,000$ V et $10$ MW $= 10\,000\,000$ W.
+- **Oublier la loi des nœuds** : ce qui entre dans un nœud en ressort, c'est ce qui relie les inconnues.
+- **Chercher le minimum en $\frac{b}{2a}$** : c'est $-\frac{b}{2a}$, et seulement si $a > 0$.
+- **Orienter les arcs au hasard** : ils suivent le sens du courant, de la source vers la ville.

@@ -64,6 +64,23 @@ où $N$ est le nombre d'atomes par maille. Cubique simple : compacité $\frac{\p
 
 </div>
 
+
+## Cristal ou amorphe
+
+Un solide est **cristallin** quand ses atomes sont rangés selon un motif qui se répète dans tout le volume : le sel, le quartz, les métaux. Il est **amorphe** quand les atomes sont en désordre, comme dans un liquide figé : c'est le cas du **verre**.
+
+Une même substance peut exister sous les deux formes. Une lave refroidie lentement a le temps de former des cristaux (granite, basalte cristallisé) ; refroidie très vite, elle donne un verre volcanique, l'obsidienne.
+
+## Exemple guidé
+
+Le cuivre cristallise en maille cubique à faces centrées d'arête $a = 361$ pm. Quel est le rayon d'un atome de cuivre ? Vérifie la compacité.
+
+1. **Contact** : en faces centrées, les atomes se touchent le long de la diagonale d'une face, donc $a\sqrt{2} = 4r$.
+2. **Rayon** : $r = \dfrac{a\sqrt{2}}{4} = \dfrac{361 \times 1{,}414}{4} \approx 128$ pm.
+3. **Volume des atomes** : la maille contient $N = 4$ atomes, de volume total $4 \times \frac{4}{3}\pi r^3$.
+4. **Compacité** : en remplaçant $r$ par $\frac{a\sqrt{2}}{4}$, on trouve $\dfrac{\pi\sqrt{2}}{6} \approx 0{,}74$, quelle que soit la valeur de $a$.
+5. **Conclusion** : <mark>un atome de cuivre a un rayon d'environ 128 pm, et les atomes occupent 74 % de la maille</mark>.
+
 ## Retour au problème
 
 $N = 4$ et $a = 361 \times 10^{-12}$ m, donc $a^3 \approx 4{,}70 \times 10^{-29}\ \text{m}^3$.
@@ -75,3 +92,11 @@ $$
 <mark>Le calcul redonne bien la masse volumique du cuivre</mark>, à moins de 1 % près.
 
 Pour t'entraîner : [les exercices corrigés](/maths/ens-scientifique-premiere/cristaux-et-mailles/exercices/). La suite : [radioactivité et datation](/maths/ens-scientifique-premiere/radioactivite-et-datation/cours/). Pour revoir Pythagore : [théorème de Pythagore](/maths/4e/theoreme-de-pythagore/cours/).
+
+## Les pièges
+
+- **Compter un atome du sommet en entier** : il est partagé entre 8 mailles, il compte pour $\frac{1}{8}$.
+- **Mettre le contact sur l'arête en faces centrées** : il est sur la **diagonale d'une face**, $a\sqrt{2} = 4r$.
+- **Mal convertir un volume** : $1$ pm $= 10^{-12}$ m, donc $1\ \text{pm}^3 = 10^{-36}\ \text{m}^3$.
+- **Trouver une compacité supérieure à 1** : c'est une proportion, elle est toujours entre 0 et 1.
+- **Oublier le nombre d'atomes $N$** dans la masse volumique.

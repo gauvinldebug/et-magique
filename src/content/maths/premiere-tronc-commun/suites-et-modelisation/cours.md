@@ -52,6 +52,25 @@ Une évolution de $t\,\%$ par étape donne une suite géométrique de raison $q 
 
 </div>
 
+
+## Reconnaître le modèle dans un tableau
+
+Face à une série de valeurs, on fait deux tests :
+
+- les **différences** $u_{n+1} - u_n$ sont constantes : le modèle est **linéaire** (suite arithmétique) ;
+- les **quotients** $\frac{u_{n+1}}{u_n}$ sont constants : le modèle est **exponentiel** (suite géométrique).
+
+Avec 200, 220, 242, 266,2 : les différences (20, 22, 24,2) changent, mais les quotients valent tous $1{,}1$. C'est une hausse de $10\,\%$ par étape.
+
+## Exemple guidé
+
+Un village compte 5 000 habitants. Sa population baisse de $3\,\%$ par an. Au bout de combien d'années passera-t-elle sous les 4 000 habitants ?
+
+1. **Modèle** : une baisse de $3\,\%$ par an, c'est un coefficient $0{,}97$ ; la suite est géométrique, $u_n = 5\,000 \times 0{,}97^n$.
+2. **Inéquation** : on cherche le premier $n$ tel que $u_n < 4\,000$.
+3. **Tableur ou calculatrice** : $u_7 \approx 4\,040$ et $u_8 \approx 3\,919$.
+4. **Conclusion** : <mark>la population passe sous les 4 000 habitants au bout de 8 ans</mark>.
+
 ## Retour au problème
 
 Avec A : $a_n = 1800 + 50n$. Avec B : $b_n = 1800 \times 1{,}02^n$.
@@ -61,3 +80,11 @@ Après 10 ans : $a_{10} = 2300$ € et $b_{10} \approx 2194$ €. L'option A est
 <mark>Sur une carrière de moins de 33 ans, l'option A rapporte plus ; au-delà, l'option B finit par gagner</mark>.
 
 La suite : [statistiques et probabilités](/maths/premiere-tronc-commun/statistiques-et-probabilites/cours/). Pour aller plus loin : les [suites de 1re spécialité](/maths/premiere/suites-numeriques/cours/).
+
+## Les pièges
+
+- **Prendre $-0{,}03$ comme raison** pour une baisse de $3\,\%$ : la raison est $0{,}97$.
+- **Se tromper de rang** : si $u_0$ est l'année de départ, l'année 10 correspond à $u_{10}$, pas à $u_9$.
+- **Écrire $u_n = u_0 + q^n$** : pour une suite géométrique, on **multiplie**, $u_n = u_0 \times q^n$.
+- **Croire qu'une suite géométrique augmente toujours** : avec $0 < q < 1$, elle diminue.
+- **Juger sur les premiers termes** : une croissance exponentielle part lentement, puis dépasse toujours une croissance linéaire.

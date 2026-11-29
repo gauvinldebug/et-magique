@@ -78,6 +78,31 @@ $$
 
 </div>
 
+
+## Loi exponentielle
+
+<div class="encadre">
+
+$X$ suit la **loi exponentielle** de paramètre $\lambda > 0$ quand elle modélise une **durée de vie sans vieillissement** (panne d'un composant électronique, désintégration d'un noyau). Pour $t \ge 0$ :
+
+$$
+P(X \le t) = 1 - e^{-\lambda t}, \quad P(X > t) = e^{-\lambda t} \quad \text{et} \quad E(X) = \frac{1}{\lambda}.
+$$
+
+</div>
+
+La loi exponentielle est **sans mémoire** : la probabilité qu'un composant tienne encore une année de plus ne dépend pas de son âge. Un composant de durée de vie moyenne 5 ans a $\lambda = 0{,}2$, et $P(X > 5) = e^{-1} \approx 0{,}37$.
+
+## Exemple guidé
+
+Un QCM a 10 questions, avec 4 réponses possibles dont une seule juste. Un élève répond au hasard. Quelle est la probabilité qu'il ait au moins une bonne réponse ? Combien en aura-t-il en moyenne ?
+
+1. **Modèle** : 10 épreuves identiques et indépendantes, succès « bonne réponse » de probabilité $0{,}25$. Donc $X \sim \mathcal{B}(10\,;0{,}25)$.
+2. **Événement contraire** : « au moins une » a pour contraire « aucune ».
+3. **Calcul** : $P(X = 0) = 0{,}75^{10} \approx 0{,}056$, donc $P(X \ge 1) \approx 0{,}944$.
+4. **Espérance** : $E(X) = 10 \times 0{,}25 = 2{,}5$.
+5. **Conclusion** : <mark>presque sûrement au moins une bonne réponse, mais seulement 2,5 en moyenne sur 10</mark>.
+
 ## Retour au problème
 
 $X$, le nombre de buts, suit $\mathcal{B}(5\,;0{,}8)$.
@@ -89,3 +114,11 @@ $$
 <mark>Elle marque au moins 4 buts avec une probabilité d'environ 0,74</mark>. En moyenne, elle en marque $E(X) = 5 \times 0{,}8 = 4$.
 
 La suite : les [statistiques à deux variables](/maths/maths-complementaires/statistiques-a-deux-variables/cours/). Pour aller plus loin : la [loi binomiale de spécialité](/maths/terminale/loi-binomiale/cours/).
+
+## Les pièges
+
+- **Appliquer la loi binomiale sans vérifier** que les épreuves sont identiques et **indépendantes** (tirages sans remise).
+- **Calculer « au moins un » directement** : l'événement contraire est bien plus rapide.
+- **Oublier le coefficient $\binom{n}{k}$** dans $P(X = k)$.
+- **Confondre loi géométrique et loi binomiale** : l'une compte le **rang du premier succès**, l'autre le **nombre de succès**.
+- **Prendre $E(X) = \lambda$** pour la loi exponentielle : c'est $\frac{1}{\lambda}$.
