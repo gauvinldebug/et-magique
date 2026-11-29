@@ -1,0 +1,28 @@
+questions:
+- question: Un bien commun est…
+  choix:
+  - rival et non excluable
+  - non rival et excluable
+  - produit par l'État
+  - toujours gratuit et illimité
+  bonne: 0
+  explication: Les poissons de la mer en sont l'exemple type.
+  revoir: cours
+- question: La sélection adverse intervient…
+  choix:
+  - avant la signature du contrat
+  - après le contrat
+  - uniquement en monopole
+  - seulement pour les biens publics
+  bonne: 0
+  explication: L'assureur ne sait pas qui est prudent.
+  revoir: cours
+- question: Le principe pollueur-payeur répond…
+  choix:
+  - aux externalités négatives
+  - aux biens publics
+  - à l'aléa moral
+  - au chômage
+  bonne: 0
+  explication: On fait payer le coût de la pollution à celui qui la cause.
+  revoir: cours

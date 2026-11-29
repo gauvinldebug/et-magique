@@ -1,0 +1,37 @@
+exercices:
+- titre: Conditions de validité
+  difficulte: 2
+  type: application
+  enonce: Un vendeur menace un client de diffuser des photos s'il ne signe pas. Le contrat est-il valable ?
+  indice: Le consentement est-il libre ?
+  etapes:
+  - type: methode
+    titre: Qualification
+    texte: La menace est une violence qui vicie le consentement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le contrat encourt la nullité relative, à la demande du client.</mark>
+- titre: Moyens ou résultat
+  difficulte: 1
+  type: application
+  enonce: Un professeur particulier promet « d'aider l'élève à progresser ». Quelle obligation ?
+  indice: Promet-il un résultat ?
+  etapes:
+  - type: methode
+    titre: Critère
+    texte: Il promet de faire de son mieux, sans garantir le résultat.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une obligation de moyens.</mark>
+- titre: Rétractation
+  difficulte: 2
+  type: application
+  enonce: Karim achète une veste en ligne le 3 mars et la reçoit le 5. Peut-il se rétracter le 15 mars ?
+  indice: 14 jours à partir de la réception.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: Pour un bien, le délai court à partir de la réception, ici jusqu'au 19 mars.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Oui, il est encore dans le délai.</mark>

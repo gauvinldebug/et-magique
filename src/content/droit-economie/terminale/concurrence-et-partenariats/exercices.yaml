@@ -1,0 +1,25 @@
+exercices:
+- titre: Qualifier un comportement
+  difficulte: 2
+  type: application
+  enonce: Un restaurant publie de faux avis négatifs sur son voisin concurrent. Qualifie.
+  indice: Discrédit.
+  etapes:
+  - type: methode
+    titre: Qualification
+    texte: Jeter le discrédit sur un concurrent est du dénigrement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Concurrence déloyale par dénigrement.</mark>
+- titre: Franchise
+  difficulte: 2
+  type: application
+  enonce: Quelles sont les principales obligations du franchiseur et du franchisé ?
+  indice: Ce que chacun apporte.
+  etapes:
+  - type: methode
+    titre: Obligations
+    texte: 'Franchiseur : marque, savoir-faire, assistance, information précontractuelle. Franchisé : redevances, respect des normes du réseau.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un échange entre savoir-faire et redevances, entre partenaires indépendants.</mark>

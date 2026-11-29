@@ -1,0 +1,25 @@
+exercices:
+- titre: Effet d'un droit de douane
+  difficulte: 1
+  type: application
+  enonce: Un vélo importé coûte 200 € hors taxe. Le pays impose un droit de douane de 15 %. Le vélo national coûte 220 €. Quel est le prix du vélo importé ? Qui en profite ?
+  indice: Prix × 1,15.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 200 × 1,15 = 230 €, plus cher que le vélo national à 220 €.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>230 € : le producteur national devient compétitif, le consommateur paie plus cher.</mark>'
+- titre: Nommer la mesure
+  difficulte: 2
+  type: application
+  enonce: 'Identifie le type de mesure : a) limiter à 10 000 tonnes les importations d''acier ; b) imposer une norme de prise électrique propre au pays ; c) taxer de 20 % les panneaux solaires importés.'
+  indice: Taxe ou autre obstacle ?
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: a) restriction quantitative ; b) norme technique ; c) taxe à l'importation.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>a) quota et b) norme : barrières non tarifaires ; c) droit de douane : barrière tarifaire.</mark>'

@@ -1,0 +1,25 @@
+exercices:
+- titre: Qualifier la rupture
+  difficulte: 1
+  type: application
+  enonce: Une salariée écrit à son employeur qu'elle quitte l'entreprise dans un mois pour un autre emploi. De quoi s'agit-il ?
+  indice: Qui prend l'initiative ?
+  etapes:
+  - type: methode
+    titre: Critère
+    texte: La salariée exprime clairement sa volonté de partir.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une démission, avec préavis.</mark>
+- titre: Faute grave
+  difficulte: 2
+  type: application
+  enonce: Un salarié vole dans la caisse. Quelles conséquences s'il est licencié pour faute grave ?
+  indice: Préavis et indemnité.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: La faute grave prive du préavis et de l'indemnité de licenciement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Départ immédiat, sans indemnité de licenciement, mais avec l'indemnité de congés payés.</mark>

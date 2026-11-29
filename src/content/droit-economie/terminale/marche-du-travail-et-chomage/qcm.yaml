@@ -1,0 +1,28 @@
+questions:
+- question: Le taux de chômage se calcule par rapport…
+  choix:
+  - à la population active
+  - à la population totale
+  - aux 15-64 ans
+  - aux inactifs
+  bonne: 0
+  explication: Chômeurs / actifs × 100.
+  revoir: cours
+- question: Les offres d'emploi traduisent…
+  choix:
+  - la demande de travail des entreprises
+  - l'offre de travail des ménages
+  - le chômage
+  - le salaire minimum
+  bonne: 0
+  explication: C'est l'entreprise qui demande du travail.
+  revoir: cours
+- question: Le chômage conjoncturel s'explique surtout par…
+  choix:
+  - une demande de biens insuffisante
+  - un manque de qualification
+  - le temps de recherche
+  - la retraite
+  bonne: 0
+  explication: Il suit le cycle économique.
+  revoir: cours

@@ -1,0 +1,25 @@
+exercices:
+- titre: Choisir le régime
+  difficulte: 1
+  type: application
+  enonce: Un salarié se coupe avec une machine à l'atelier. Quel régime ?
+  indice: Au travail.
+  etapes:
+  - type: methode
+    titre: Qualification
+    texte: Accident survenu par le fait du travail.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le régime des accidents du travail, pris en charge par la sécurité sociale.</mark>
+- titre: Loi Badinter
+  difficulte: 2
+  type: application
+  enonce: Un passager de 30 ans est blessé dans un accident de voiture causé par son ami conducteur. Est-il indemnisé ?
+  indice: Victime non conductrice.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Le passager est une victime non conductrice ; aucune faute inexcusable de sa part.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Oui, par l'assurance du véhicule.</mark>

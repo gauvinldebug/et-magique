@@ -1,0 +1,28 @@
+questions:
+- question: La redistribution verticale vise à…
+  choix:
+  - réduire les écarts de revenus
+  - couvrir le risque maladie de tous
+  - financer l'armée
+  - augmenter la TVA
+  bonne: 0
+  explication: Des plus aisés vers les plus modestes.
+  revoir: cours
+- question: Le RSA relève d'une logique…
+  choix:
+  - d'assistance
+  - d'assurance
+  - de capitalisation
+  - d'épargne
+  bonne: 0
+  explication: Il est versé sous condition de ressources, sans cotisation préalable.
+  revoir: cours
+- question: Un impôt progressif…
+  choix:
+  - a un taux qui augmente avec le revenu
+  - a le même taux pour tous
+  - ne touche que les entreprises
+  - pèse plus sur les pauvres
+  bonne: 0
+  explication: L'impôt sur le revenu et ses tranches.
+  revoir: cours

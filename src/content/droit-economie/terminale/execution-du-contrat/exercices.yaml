@@ -1,0 +1,25 @@
+exercices:
+- titre: Choisir une sanction
+  difficulte: 2
+  type: application
+  enonce: Un client a payé un ordinateur jamais livré malgré deux relances. Que peut-il demander ?
+  indice: Contrat synallagmatique.
+  etapes:
+  - type: methode
+    titre: Outils
+    texte: 'Après mise en demeure : exécution forcée (livraison) ou résolution avec restitution du prix, et dommages et intérêts.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La livraison forcée ou la résolution et le remboursement.</mark>
+- titre: Résolution ou résiliation
+  difficulte: 1
+  type: application
+  enonce: Lina met fin à son abonnement de salle de sport après des mois de fermetures. Résolution ou résiliation ?
+  indice: Contrat à exécution successive.
+  etapes:
+  - type: methode
+    titre: Critère
+    texte: Un abonnement s'exécute dans le temps.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une résiliation, pour l'avenir.</mark>
