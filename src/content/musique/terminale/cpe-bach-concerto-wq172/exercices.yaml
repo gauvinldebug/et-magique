@@ -1,0 +1,25 @@
+exercices:
+- titre: Vocabulaire
+  difficulte: 1
+  type: application
+  enonce: Définis « ritournelle » et « tutti ».
+  indice: Tout l'orchestre.
+  etapes:
+  - type: calcul
+    titre: Définitions
+    texte: 'Tutti : tout l''orchestre joue. Ritournelle : passage de tutti qui revient plusieurs fois et structure le mouvement.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La ritournelle est le repère de la forme.</mark>
+- titre: Situer le style
+  difficulte: 2
+  type: methode
+  enonce: Cite deux éléments hérités du baroque et deux éléments nouveaux dans ce mouvement.
+  indice: Basse continue, contrastes.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: 'Hérités : basse continue, forme à ritournelle. Nouveaux : contrastes brusques de nuances et de caractère, phrases plus courtes et expressives.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une œuvre de transition.</mark>

@@ -884,8 +884,11 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'tonalite-et-accords', titre: 'La tonalité, les accords et les cadences' },
     ],
     terminale: [
+      { slug: 'epreuve-ecrite-musique', titre: 'L\'épreuve écrite de musique : méthode' },
+      { slug: 'porgy-and-bess', titre: 'Porgy and Bess par Armstrong et Fitzgerald' },
+      { slug: 'cpe-bach-concerto-wq172', titre: 'C. P. E. Bach : le Concerto Wq 172' },
+      { slug: 'ecritures-formes-graphismes', titre: 'Écritures, formes, graphismes' },
       { slug: 'musique-et-technologies', titre: 'La musique et les technologies' },
-      { slug: 'interpreter-et-creer', titre: 'Interpréter, arranger, créer' },
     ],
   },
   cinema: {
