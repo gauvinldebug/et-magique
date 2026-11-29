@@ -1,0 +1,25 @@
+exercices:
+- titre: Identifier le personnage
+  difficulte: 1
+  type: application
+  enonce: Qui chante *It Ain't Necessarily So* dans l'opéra, et quel est le ton de la chanson ?
+  indice: Le trafiquant.
+  etapes:
+  - type: calcul
+    titre: Réponse
+    texte: Sportin' Life ; il met en doute les récits bibliques.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ton ironique et provocateur.</mark>
+- titre: Deux timbres
+  difficulte: 2
+  type: methode
+  enonce: Rédige deux phrases qui opposent les voix d'Ella Fitzgerald et de Louis Armstrong.
+  indice: Clair, rauque.
+  etapes:
+  - type: methode
+    titre: Proposition
+    texte: La voix d'Ella est claire, souple et d'une grande justesse. Celle de Louis est rauque et granuleuse, et il décale la mélodie avec une liberté rythmique qui donne du swing.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le contraste des timbres est un axe de commentaire.</mark>

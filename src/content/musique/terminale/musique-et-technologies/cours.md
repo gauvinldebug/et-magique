@@ -1,9 +1,9 @@
 ---
 titre: "La musique et les technologies"
 court: "Musique et technologies"
-description: "Comment les technologies ont changé la musique en spécialité musique terminale : enregistrement, amplification, synthétiseur, échantillonnage, MAO et streaming, avec l'image de la mémoire du son. Exercices corrigés. Musique terminale."
-ordre: 1
-publie: 2026-11-28T06:01:00
+description: "Comment les technologies ont changé la musique en spécialité musique terminale : enregistrement, amplification, synthétiseur, échantillonnage, MAO et streaming, avec l'image de la mémoire du son. Exercices corrigés. Musique terminale, bac 2027."
+ordre: 5
+publie: 2026-11-28T06:05:00
 video:
   youtube: ""
 piege: "**Échantillonner n'est pas copier.** Un sample est découpé, transformé et intégré dans une nouvelle œuvre ; mais il reste protégé par le droit d'auteur et doit en principe être autorisé."
@@ -11,7 +11,6 @@ pdf:
   cours: /pdf/musique/terminale/musique-et-technologies-cours.pdf
   fiche: /pdf/musique/terminale/musique-et-technologies-fiche.pdf
   exercices: /pdf/musique/terminale/musique-et-technologies-exercices.pdf
-suivant: interpreter-et-creer
 ---
 
 ## Le problème
