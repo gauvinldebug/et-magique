@@ -1,0 +1,28 @@
+questions:
+- question: Un individu hétérozygote possède…
+  choix:
+  - deux allèles différents d'un gène
+  - deux allèles identiques
+  - un seul chromosome
+  - trois allèles
+  bonne: 0
+  explication: Par exemple (A//a).
+  revoir: cours
+- question: Deux parents porteurs sains d'une maladie autosomique récessive ont, à chaque grossesse, un risque d'enfant malade de…
+  choix:
+  - 1/4
+  - 1/2
+  - 3/4
+  - '0'
+  bonne: 0
+  explication: Il faut recevoir l'allèle muté des deux parents.
+  revoir: cours
+- question: Une personne du groupe AB illustre…
+  choix:
+  - la codominance
+  - la récessivité
+  - une mutation
+  - une maladie liée à l'X
+  bonne: 0
+  explication: Les allèles A et B s'expriment tous les deux.
+  revoir: cours

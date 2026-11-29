@@ -1,0 +1,31 @@
+exercices:
+- titre: Effets secondaires
+  difficulte: 2
+  type: methode
+  enonce: Pendant une chimiothérapie, un patient perd ses cheveux, a des aphtes et sa NFS montre 1 500 leucocytes/mm³. Explique ces trois effets.
+  indice: Quelles cellules saines se divisent vite ?
+  etapes:
+  - type: methode
+    titre: Mécanisme
+    texte: La chimiothérapie bloque les divisions cellulaires de toutes les cellules qui se divisent vite.
+  - type: methode
+    titre: Cellules touchées
+    texte: Follicules pileux (cheveux), muqueuse de la bouche (aphtes), moelle osseuse (leucopénie).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ces effets viennent de l'action de la chimiothérapie sur les cellules saines à division rapide ; la leucopénie expose aux infections.</mark>
+- titre: Prévention et dépistage
+  difficulte: 1
+  type: application
+  enonce: Pour le cancer du col de l'utérus, distingue une action de prévention primaire et une action de dépistage.
+  indice: 'Prévention : éviter la maladie ; dépistage : la repérer tôt.'
+  etapes:
+  - type: methode
+    titre: Prévention
+    texte: La vaccination contre les papillomavirus empêche l'infection.
+  - type: methode
+    titre: Dépistage
+    texte: Le frottis ou le test HPV repère les lésions précancéreuses.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Vaccination HPV (prévention) ; frottis et test HPV (dépistage).</mark>

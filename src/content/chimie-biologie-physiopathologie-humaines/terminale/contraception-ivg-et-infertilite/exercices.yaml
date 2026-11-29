@@ -1,0 +1,25 @@
+exercices:
+- titre: Choisir une technique d'AMP
+  difficulte: 2
+  type: methode
+  enonce: 'Un spermogramme montre 0,5 million de spermatozoïdes par mL, très peu mobiles (normale : plus de 15 millions/mL). Les examens de la femme sont normaux. Quelle technique proposer ?'
+  indice: Les spermatozoïdes peuvent-ils pénétrer seuls l'ovocyte ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Oligospermie et asthénospermie sévères : très peu de spermatozoïdes capables d''atteindre et de féconder l''ovocyte.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''ICSI : un spermatozoïde est injecté directement dans l''ovocyte.</mark>'
+- titre: Mode d'action de la pilule
+  difficulte: 1
+  type: application
+  enonce: Explique pourquoi une femme qui prend une pilule combinée n'ovule pas.
+  indice: Rétrocontrôle des hormones de synthèse.
+  etapes:
+  - type: methode
+    titre: Mécanisme
+    texte: 'Les hormones de synthèse freinent en permanence l''hypothalamus et l''hypophyse : la FSH reste basse et il n''y a pas de pic de LH.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Pas de maturation complète de follicule ni de pic de LH : pas d''ovulation.</mark>'

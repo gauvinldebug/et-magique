@@ -1,0 +1,28 @@
+questions:
+- question: L'ovulation est déclenchée par…
+  choix:
+  - un pic de LH
+  - une chute de FSH
+  - la progestérone
+  - la testostérone
+  bonne: 0
+  explication: Le pic de LH résulte d'un rétrocontrôle positif des œstrogènes.
+  revoir: cours
+- question: La dentelle utérine se forme sous l'effet…
+  choix:
+  - de la progestérone
+  - de la testostérone
+  - de la GnRH seule
+  - de l'insuline
+  bonne: 0
+  explication: Pendant la phase lutéale.
+  revoir: cours
+- question: La testostérone agit sur l'hypothalamus et l'hypophyse par…
+  choix:
+  - un rétrocontrôle négatif
+  - un rétrocontrôle positif
+  - aucun effet
+  - une destruction des cellules
+  bonne: 0
+  explication: Elle freine la sécrétion de GnRH et de LH.
+  revoir: cours

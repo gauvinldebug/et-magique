@@ -1,0 +1,28 @@
+exercices:
+- titre: Termes médicaux
+  difficulte: 1
+  type: application
+  enonce: 'Donne le sens de : orchite, salpingite, hystérectomie, mammographie.'
+  indice: 'Racine + suffixe (-ite : inflammation ; -ectomie : ablation ; -graphie : image).'
+  etapes:
+  - type: methode
+    titre: Décomposition
+    texte: orchid/orchi = testicule ; salping = trompe ; hystér = utérus ; mamm = sein.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Orchite : inflammation du testicule ; salpingite : inflammation d''une trompe ; hystérectomie : ablation de l''utérus ; mammographie : radiographie du sein.</mark>'
+- titre: Nombre de chromosomes
+  difficulte: 2
+  type: methode
+  enonce: Indique le nombre de chromosomes et la ploïdie d'une ovogonie, d'un ovocyte II et d'une cellule-œuf, et explique le passage de l'un à l'autre.
+  indice: Méiose puis fécondation.
+  etapes:
+  - type: methode
+    titre: Valeurs
+    texte: 'Ovogonie : 2n = 46 ; ovocyte II : n = 23 ; cellule-œuf : 2n = 46.'
+  - type: methode
+    titre: Explication
+    texte: La méiose divise par deux le nombre de chromosomes ; la fécondation réunit deux lots de 23.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Diploïde, haploïde, diploïde : la méiose et la fécondation alternent.</mark>'

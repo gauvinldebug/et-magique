@@ -1,0 +1,28 @@
+questions:
+- question: Une métastase est…
+  choix:
+  - une tumeur secondaire formée à distance de la tumeur primitive
+  - une tumeur bénigne
+  - un traitement
+  - un marqueur sanguin
+  bonne: 0
+  explication: Les cellules voyagent par le sang ou la lymphe.
+  revoir: cours
+- question: Le diagnostic certain d'un cancer repose sur…
+  choix:
+  - l'examen anatomopathologique d'une biopsie
+  - un seul marqueur tumoral
+  - la prise de la température
+  - la NFS
+  bonne: 0
+  explication: Le tissu est observé au microscope.
+  revoir: cours
+- question: Le cancer du col de l'utérus est principalement dû…
+  choix:
+  - à des papillomavirus
+  - au soleil
+  - au cholestérol
+  - à une bactérie de l'estomac
+  bonne: 0
+  explication: La vaccination HPV le prévient.
+  revoir: cours

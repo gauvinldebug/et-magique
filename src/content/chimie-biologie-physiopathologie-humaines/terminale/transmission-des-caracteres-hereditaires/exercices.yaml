@@ -1,0 +1,28 @@
+exercices:
+- titre: Lire un arbre
+  difficulte: 2
+  type: methode
+  enonce: 'Dans une famille, deux parents sains (I-1 et I-2) ont trois enfants : une fille malade (II-1), un garçon sain et un garçon malade. Quel est le mode de transmission ? Donne les génotypes des parents.'
+  indice: Parents sains, enfants malades ; filles et garçons touchés.
+  etapes:
+  - type: methode
+    titre: Dominance
+    texte: 'Des parents sains ont des enfants malades : l''allèle est récessif.'
+  - type: methode
+    titre: Chromosome
+    texte: 'Une fille est malade alors que son père est sain : le gène n''est pas lié à l''X, il est autosomique.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Transmission autosomique récessive ; les deux parents sont hétérozygotes (N//m).</mark>
+- titre: Groupes sanguins
+  difficulte: 1
+  type: application
+  enonce: Un père du groupe A (A//O) et une mère du groupe B (B//O) peuvent-ils avoir un enfant du groupe O ? Calcule la probabilité.
+  indice: Échiquier avec deux gamètes par parent.
+  etapes:
+  - type: calcul
+    titre: Échiquier
+    texte: 'Combinaisons : (A//B), (A//O), (B//O), (O//O), chacune 1/4.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Oui : probabilité 1/4 d''un enfant (O//O) du groupe O ; les autres sont AB, A ou B.</mark>'
