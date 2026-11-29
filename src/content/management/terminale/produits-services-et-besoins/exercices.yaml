@@ -1,0 +1,25 @@
+exercices:
+- titre: Approche marketing
+  difficulte: 1
+  type: application
+  enonce: 'Identifie l''approche : a) un fabricant lance des boissons sans sucre après de nombreuses demandes de clients ; b) une marque invente un objet que personne n''avait imaginé ; c) une enseigne réduit ses emballages plastiques en concertation avec des associations.'
+  indice: Exprimé, inédit, ou conciliation d'intérêts ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: a) besoin exprimé ; b) offre inédite ; c) conciliation entre clients et intérêt collectif.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) réactive ; b) créative ; c) médiatrice.</mark>
+- titre: Modèle économique
+  difficulte: 2
+  type: application
+  enonce: Une application de méditation est gratuite avec 10 séances, puis propose un abonnement à 7 € par mois pour accéder à tout le catalogue. 2 % des 500 000 utilisateurs s'abonnent. Nomme le modèle et calcule le chiffre d'affaires mensuel.
+  indice: 2 % de 500 000, puis × 7.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 0,02 × 500 000 = 10 000 abonnés ; 10 000 × 7 = 70 000 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Modèle freemium ; 70 000 € de chiffre d'affaires mensuel.</mark>

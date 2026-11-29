@@ -1,0 +1,25 @@
+exercices:
+- titre: Mécanisme de coordination
+  difficulte: 1
+  type: application
+  enonce: 'Identifie le mécanisme : a) dans un bloc opératoire, chirurgiens et infirmiers savent quoi faire grâce à leur formation ; b) dans une petite agence de design, l''équipe se met d''accord en discutant ; c) un chef de chantier répartit chaque matin le travail ; d) un logiciel impose l''ordre de traitement des commandes.'
+  indice: Quatre grands modes.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: a) formation commune ; b) communication informelle ; c) ordres d'un responsable ; d) système d'information.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) standardisation des qualifications ; b) ajustement mutuel ; c) supervision directe ; d) automatisation.</mark>
+- titre: Centraliser ou décentraliser
+  difficulte: 2
+  type: application
+  enonce: Une chaîne de 60 magasins de bricolage veut que chaque magasin adapte son assortiment aux besoins locaux. Quelle répartition du pouvoir recommander, et à quelle condition ?
+  indice: Proximité du terrain, mais contrôle.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La décentralisation permet de décider au plus près des clients ; la direction doit suivre les résultats.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Décentraliser les décisions d'assortiment, avec un reporting régulier à la direction.</mark>

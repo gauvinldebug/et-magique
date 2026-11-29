@@ -1,0 +1,28 @@
+questions:
+- question: En flux poussés, on produit…
+  choix:
+  - selon des prévisions, puis on vend sur stock
+  - uniquement à la commande
+  - sans aucune machine
+  - seulement des services
+  bonne: 0
+  explication: Les flux tendus partent des commandes.
+  revoir: cours
+- question: La coproduction d'un service signifie que…
+  choix:
+  - le client participe à sa production
+  - deux usines fabriquent ensemble
+  - le service est stocké
+  - l'État le produit
+  bonne: 0
+  explication: Self, caisse automatique, dossier en ligne.
+  revoir: cours
+- question: La logistique gère…
+  choix:
+  - les flux physiques et les flux d'informations
+  - seulement la comptabilité
+  - seulement le recrutement
+  - la publicité
+  bonne: 0
+  explication: Au bon endroit, au bon moment.
+  revoir: cours

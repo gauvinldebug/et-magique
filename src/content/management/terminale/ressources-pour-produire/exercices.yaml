@@ -1,0 +1,25 @@
+exercices:
+- titre: FRNG, BFR, trésorerie
+  difficulte: 1
+  type: application
+  enonce: 'Ressources stables : 900 000 €. Emplois stables : 700 000 €. Stocks : 90 000 €. Créances clients : 150 000 €. Dettes d''exploitation : 110 000 €. Calcule FRNG, BFR et trésorerie nette.'
+  indice: FRNG − BFR.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'FRNG : 900 000 − 700 000 = 200 000 €. BFR : 240 000 − 110 000 = 130 000 €. Trésorerie : 200 000 − 130 000 = 70 000 €.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>FRNG 200 000 € ; BFR 130 000 € ; trésorerie nette 70 000 €.</mark>
+- titre: Choisir un financement
+  difficulte: 2
+  type: application
+  enonce: Une entreprise déjà très endettée veut acheter une machine de 200 000 € sans perdre le contrôle de son capital. Quel financement proposer ?
+  indice: Pas de nouvelle dette lourde, pas d'ouverture du capital.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: L'emprunt alourdit la dette ; l'augmentation de capital partage le pouvoir ; le crédit-bail évite d'avancer la somme et l'autofinancement n'endette pas.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Crédit-bail, complété si possible par de l'autofinancement.</mark>

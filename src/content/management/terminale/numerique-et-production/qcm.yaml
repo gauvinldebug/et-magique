@@ -1,0 +1,28 @@
+questions:
+- question: La maintenance prédictive consiste à…
+  choix:
+  - anticiper une panne grâce aux données
+  - réparer après la panne
+  - remplacer toutes les machines chaque année
+  - supprimer les contrôles
+  bonne: 0
+  explication: Capteurs + IA.
+  revoir: cours
+- question: Un workflow est…
+  choix:
+  - la circulation automatique d'un dossier entre acteurs
+  - un type de bilan
+  - une prime
+  - un contrat de travail
+  bonne: 0
+  explication: Selon des règles définies.
+  revoir: cours
+- question: Le diagramme des flux représente…
+  choix:
+  - les acteurs et les informations échangées
+  - les charges fixes
+  - le capital social
+  - la pyramide des âges
+  bonne: 0
+  explication: Flèches numérotées dans l'ordre.
+  revoir: cours

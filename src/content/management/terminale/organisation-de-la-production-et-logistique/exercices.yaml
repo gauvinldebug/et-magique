@@ -1,0 +1,25 @@
+exercices:
+- titre: Mode de production
+  difficulte: 1
+  type: application
+  enonce: 'Identifie le mode : a) une raffinerie de pétrole ; b) un chantier naval qui construit un voilier sur mesure ; c) une usine qui assemble 1 000 smartphones identiques par heure.'
+  indice: Unique, série, continu.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: a) ne s'arrête jamais ; b) produit unique ; c) grand nombre de produits identiques.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) en continu ; b) à l'unité ; c) en grande série.</mark>
+- titre: Flux tendus
+  difficulte: 2
+  type: application
+  enonce: Un constructeur automobile fonctionne en flux tendus. Un fournisseur de puces électroniques a trois semaines de retard. Explique les conséquences et propose une solution.
+  indice: Peu de stock = peu de marge de manœuvre.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Sans stock de puces, les chaînes s'arrêtent, les livraisons sont retardées, les clients attendent ou partent.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Arrêt de production ; solution : stock de sécurité et second fournisseur.</mark>'

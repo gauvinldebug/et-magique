@@ -1,0 +1,25 @@
+exercices:
+- titre: Type de communication
+  difficulte: 1
+  type: application
+  enonce: 'Classe : a) une publicité pour un nouveau modèle de voiture ; b) un film sur les engagements environnementaux du groupe ; c) un questionnaire anonyme sur le climat social ; d) une note du directeur annonçant une réorganisation.'
+  indice: Interne ou externe ? Sens ? Institutionnelle ou commerciale ?
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: a) externe, offre ; b) externe, organisation ; c) interne, des salariés vers la direction ; d) interne, de la direction vers les salariés.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) commerciale ; b) institutionnelle ; c) interne ascendante ; d) interne descendante.</mark>
+- titre: Construire une action
+  difficulte: 2
+  type: application
+  enonce: Un hôpital manque d'infirmiers. Propose une action de communication en précisant cible, message et support.
+  indice: Triptyque.
+  etapes:
+  - type: methode
+    titre: Construction
+    texte: 'Cible : étudiants en soins infirmiers et infirmiers de la région. Message : un hôpital qui forme, écoute et offre des horaires adaptés. Support : vidéos de soignants sur les réseaux sociaux et présence aux forums des instituts de formation.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Par exemple : cible les futurs infirmiers, message sur la qualité de vie au travail, supports vidéos et forums.</mark>'

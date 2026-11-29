@@ -1,0 +1,25 @@
+exercices:
+- titre: Marge sur coût spécifique
+  difficulte: 1
+  type: application
+  enonce: Un produit réalise 90 000 € de chiffre d'affaires, 55 000 € de charges variables et 25 000 € de charges fixes directes. Calcule sa marge sur coût spécifique et conclus.
+  indice: CA − variables − fixes directes.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 90 000 − 55 000 − 25 000 = 10 000 €.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>10 000 € : le produit contribue à couvrir les charges communes, il faut le conserver.</mark>'
+- titre: Qualité de service public
+  difficulte: 2
+  type: application
+  enonce: Une préfecture veut améliorer la qualité du service de délivrance des titres de séjour. Propose trois mesures.
+  indice: Information, personnalisation, simplification, délais.
+  etapes:
+  - type: methode
+    titre: Pistes
+    texte: Prise de rendez-vous en ligne, liste claire des pièces à fournir, suivi du dossier en ligne, réduction des délais de traitement.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Par exemple : information claire, démarches dématérialisées et délais réduits.</mark>'

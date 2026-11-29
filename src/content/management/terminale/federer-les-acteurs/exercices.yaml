@@ -1,0 +1,25 @@
+exercices:
+- titre: Style de direction
+  difficulte: 1
+  type: application
+  enonce: 'Identifie le style : a) la directrice réunit l''équipe, écoute les avis, puis décide seule ; b) le gérant impose les horaires sans explication ; c) l''équipe fixe elle-même ses objectifs avec son responsable ; d) le patron décide seul mais offre des avantages et se soucie de ses salariés comme d''une famille.'
+  indice: Qui décide, et comment ?
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: a) avis recueillis, décision du chef ; b) décision imposée ; c) décision partagée ; d) décision seule mais protectrice.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) consultatif ; b) autoritaire ; c) participatif ; d) paternaliste.</mark>
+- titre: Résoudre un conflit
+  difficulte: 2
+  type: application
+  enonce: Le service commercial veut livrer les clients en 24 h ; la production veut des séries longues pour réduire les coûts. Propose une solution par compromis et une par intégration.
+  indice: 'Intégration : solution nouvelle qui satisfait les deux.'
+  etapes:
+  - type: methode
+    titre: Pistes
+    texte: 'Compromis : livrer en 72 h. Intégration : stocker les références les plus vendues produites en longues séries, et livrer celles-ci en 24 h.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Compromis : délai intermédiaire. Intégration : stock ciblé des best-sellers, qui satisfait les deux services.</mark>'
