@@ -2,7 +2,8 @@
 titre: "Multiplier et diviser des nombres relatifs"
 court: "Multiplier des relatifs"
 description: "Règle des signes pour le produit et le quotient, produit de plusieurs facteurs, nombre de facteurs négatifs, inverse, calculs avec priorités, expliqués avec un film qu'on passe à l'envers. Exercices corrigés. 4e maths."
-ordre: 7
+ordre: 1
+suivant: operations-sur-les-fractions
 publie: 2026-11-28T15:35:00
 video:
   youtube: ""
@@ -11,7 +12,6 @@ pdf:
   cours: /pdf/maths/4e/multiplier-et-diviser-des-relatifs-cours.pdf
   fiche: /pdf/maths/4e/multiplier-et-diviser-des-relatifs-fiche.pdf
   exercices: /pdf/maths/4e/multiplier-et-diviser-des-relatifs-exercices.pdf
-suivant: operations-sur-les-fractions
 ---
 
 ## Le problème

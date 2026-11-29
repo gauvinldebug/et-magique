@@ -2,7 +2,8 @@
 titre: "Pyramides et cônes"
 court: "Pyramides et cônes"
 description: "Pyramide et cône de révolution, sommet, base, hauteur, apothème, patrons, volume égal au tiers de l'aire de la base fois la hauteur, comparaison avec le prisme et le cylindre, expliqués avec un cornet de glace et un sablier rempli trois fois. Exercices corrigés. 4e maths."
-ordre: 11
+ordre: 10
+suivant: introduction-aux-fonctions
 publie: 2026-11-28T15:39:00
 video:
   youtube: ""
@@ -11,7 +12,6 @@ pdf:
   cours: /pdf/maths/4e/pyramides-et-cones-cours.pdf
   fiche: /pdf/maths/4e/pyramides-et-cones-fiche.pdf
   exercices: /pdf/maths/4e/pyramides-et-cones-exercices.pdf
-suivant: statistiques
 ---
 
 ## Le problème
