@@ -1,0 +1,64 @@
+exercices:
+- titre: Rôle des constituants
+  difficulte: 1
+  type: application
+  enonce: 'Associe à chaque constituant du verre son rôle : sable, carbonate de sodium, calcaire.'
+  indice: Formateur, fondant, stabilisant.
+  etapes:
+  - type: methode
+    titre: Sable
+    texte: 'Apporte la silice : formateur.'
+  - type: methode
+    titre: Carbonate de sodium
+    texte: 'Abaisse la température de fusion : fondant.'
+  - type: methode
+    titre: Calcaire
+    texte: 'Rend le verre insoluble : stabilisant.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Formateur, fondant, stabilisant.</mark>
+- titre: Choisir un verre
+  difficulte: 2
+  type: methode
+  enonce: Pour une vitrine de musée exposée aux chocs des visiteurs, et pour une lampe halogène qui chauffe à 300 °C, choisis entre verre minéral et verre organique.
+  indice: Chocs et chaleur.
+  etapes:
+  - type: methode
+    titre: Vitrine
+    texte: Les chocs favorisent le verre organique, moins cassant et plus léger.
+  - type: methode
+    titre: Lampe
+    texte: '300 °C dépasse la température de ramollissement du PMMA : verre minéral.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Vitrine : verre organique ; lampe : verre minéral.</mark>'
+- titre: Couleur et cuisson
+  difficulte: 2
+  type: bac
+  enonce: Un céramiste émaille deux bols avec le même émail au cuivre. L'un sort vert, l'autre rouge. Explique.
+  indice: Atmosphère du four.
+  etapes:
+  - type: methode
+    titre: Cuivre
+    texte: Le cuivre change de couleur selon son état d'oxydation.
+  - type: methode
+    titre: Four
+    texte: Vert en cuisson oxydante, rouge en cuisson réductrice (peu d'air).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les deux bols n'ont pas cuit dans la même atmosphère.</mark>
+- titre: Verre et cristal
+  difficulte: 2
+  type: piege
+  enonce: Un catalogue décrit un verre de table comme « cristallin, car il est très transparent ». Est-ce correct au sens physique ?
+  indice: Amorphe ou cristallin.
+  etapes:
+  - type: methode
+    titre: Structure
+    texte: 'Tout verre est amorphe : ses atomes sont en désordre.'
+  - type: methode
+    titre: Le mot cristal
+    texte: Le « cristal » des arts de la table est un verre au plomb, pas un cristal au sens physique.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Non : la transparence ne dit rien de la structure, le verre est amorphe.</mark>'

@@ -1,0 +1,67 @@
+exercices:
+- titre: Compter les liaisons
+  difficulte: 1
+  type: application
+  enonce: Dans la molécule de propène $CH_2=CH–CH_3$, vérifie que chaque carbone est tétravalent.
+  indice: Une double liaison compte pour deux.
+  etapes:
+  - type: methode
+    titre: Premier C
+    texte: 'Double liaison (2) + 2 H : 4.'
+  - type: methode
+    titre: Deuxième C
+    texte: 'Double liaison (2) + 1 H + 1 liaison simple : 4.'
+  - type: methode
+    titre: Troisième C
+    texte: '1 liaison simple + 3 H : 4.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque carbone forme bien 4 liaisons.</mark>
+- titre: Reconnaître une famille
+  difficulte: 1
+  type: application
+  enonce: 'Classe : a) $CH_3–CH_2–CH_2–CH_3$ ; b) $CH_2=CH–CH_3$ ; c) $CH_3–CH_2–COOH$.'
+  indice: Cherche double liaison et groupes.
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Liaisons simples, C et H seulement : alcane (butane).'
+  - type: methode
+    titre: b
+    texte: 'Une double liaison C=C : alcène (propène).'
+  - type: methode
+    titre: c
+    texte: 'Groupe –COOH : acide carboxylique.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) alcane ; b) alcène ; c) acide carboxylique.</mark>
+- titre: Hydrogènes implicites
+  difficulte: 2
+  type: methode
+  enonce: Une formule topologique est un zigzag de 4 sommets (4 carbones) avec –OH sur la dernière extrémité. Écris sa formule semi-développée et sa formule brute.
+  indice: Complète chaque carbone à 4 liaisons.
+  etapes:
+  - type: methode
+    titre: Semi-développée
+    texte: $CH_3–CH_2–CH_2–CH_2–OH$.
+  - type: calcul
+    titre: Brute
+    texte: '4 C, 9 H sur les carbones + 1 H sur O = 10 H, 1 O : $C_4H_{10}O$.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>$CH_3–CH_2–CH_2–CH_2–OH$, soit $C_4H_{10}O$ : un alcool (butan-1-ol).</mark>'
+- titre: Amine ou amide
+  difficulte: 2
+  type: piege
+  enonce: Un élève affirme que $CH_3–CO–NH_2$ est une amine car il contient $NH_2$. A-t-il raison ?
+  indice: Regarde le voisin de l'azote.
+  etapes:
+  - type: methode
+    titre: Voisin
+    texte: L'azote est lié à un carbone qui porte une double liaison avec un oxygène (C=O).
+  - type: methode
+    titre: Groupe
+    texte: L'enchaînement $–CO–NH_2$ est le groupe amide.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Non : c''est un amide (éthanamide), pas une amine.</mark>'

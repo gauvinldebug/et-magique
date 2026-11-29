@@ -1,0 +1,37 @@
+questions:
+- question: Dans une fibre optique, la lumière est guidée par…
+  choix:
+  - réflexion totale
+  - absorption
+  - diffusion
+  - fluorescence
+  bonne: 0
+  explication: Cœur et gaine.
+  revoir: cours
+- question: Une lumière laser est…
+  choix:
+  - monochromatique et directive
+  - de spectre continu
+  - toujours sans danger
+  - toujours blanche
+  bonne: 0
+  explication: Caractéristiques.
+  revoir: cours
+- question: Une lumière blanc chaud correspond à environ…
+  choix:
+  - 2 700 K
+  - 6 500 K
+  - 10 000 K
+  - 100 K
+  bonne: 0
+  explication: Température de couleur basse.
+  revoir: cours
+- question: Un IRC proche de 100 signifie…
+  choix:
+  - des couleurs restituées fidèlement
+  - une lumière très chaude
+  - une forte consommation
+  - une lumière monochromatique
+  bonne: 0
+  explication: Rendu des couleurs.
+  revoir: cours

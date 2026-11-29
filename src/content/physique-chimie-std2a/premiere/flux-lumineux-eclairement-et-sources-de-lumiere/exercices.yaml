@@ -1,0 +1,64 @@
+exercices:
+- titre: Calculer un éclairement
+  difficulte: 1
+  type: application
+  enonce: Un spot de 450 lm éclaire uniformément un tableau de 1,5 m². Calcule l'éclairement. Convient-il à une peinture à l'huile ?
+  indice: E = Φ / S.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $E = 450 / 1{,}5 = 300$ lx.
+  - type: methode
+    titre: Comparaison
+    texte: On recommande 150 à 200 lx pour une peinture à l'huile.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>300 lx : trop fort pour une conservation prolongée.</mark>'
+- titre: Flux nécessaire
+  difficulte: 2
+  type: methode
+  enonce: Une vitrine de 0,40 m² contient des dessins anciens. Quel flux lumineux maximal faut-il lui envoyer ?
+  indice: 50 lx au maximum.
+  etapes:
+  - type: calcul
+    titre: Relation
+    texte: $\Phi = E \times S$.
+  - type: calcul
+    titre: Calcul
+    texte: $\Phi = 50 \times 0{,}40 = 20$ lm.
+  - type: conc
+    titre: Réponse
+    texte: <mark>20 lm au maximum sur la vitrine.</mark>
+- titre: Identifier une source
+  difficulte: 2
+  type: bac
+  enonce: Au spectroscope, la source A donne un arc-en-ciel complet, la source B deux raies jaunes très proches, la source C un pic bleu et une large bande jaune-vert. Identifie chaque type de lampe.
+  indice: Spectre continu, de raies, de bandes.
+  etapes:
+  - type: methode
+    titre: A
+    texte: 'Spectre continu : source chaude, lampe halogène.'
+  - type: methode
+    titre: B
+    texte: 'Raies jaunes : lampe à vapeur de sodium.'
+  - type: methode
+    titre: C
+    texte: 'Pic bleu et bande jaune : LED blanche.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>A halogène, B sodium, C LED.</mark>
+- titre: Comparer des ampoules
+  difficulte: 2
+  type: piege
+  enonce: Un client hésite entre une LED de 10 W (1 050 lm) et une halogène de 70 W (1 100 lm). Il pense que l'halogène éclairera sept fois plus. Corrige.
+  indice: Compare les lumens.
+  etapes:
+  - type: methode
+    titre: Lumière
+    texte: 'Les flux sont presque égaux : 1 050 et 1 100 lm.'
+  - type: calcul
+    titre: Efficacité
+    texte: 'LED : $1\,050 / 10 = 105$ lm/W ; halogène : $1\,100 / 70 \approx 16$ lm/W.'
+  - type: conc
+    titre: Correction
+    texte: <mark>Même lumière, mais la LED consomme sept fois moins.</mark>

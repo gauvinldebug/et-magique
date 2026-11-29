@@ -1,0 +1,58 @@
+exercices:
+- titre: Énergie d'un photon
+  difficulte: 1
+  type: application
+  enonce: Calcule l'énergie en joules d'un photon de longueur d'onde 400 nm.
+  indice: E = hc / λ.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $E = 6{,}63 \times 10^{-34} \times 3{,}00 \times 10^8 / (400 \times 10^{-9}) \approx 4{,}97 \times 10^{-19}$ J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ $5{,}0 \times 10^{-19}$ J, soit 3,1 eV.</mark>
+- titre: Classer des domaines
+  difficulte: 1
+  type: application
+  enonce: 'Range par énergie croissante des photons : infrarouge, rayons X, visible, ultraviolet.'
+  indice: Énergie et longueur d'onde varient en sens inverse.
+  etapes:
+  - type: methode
+    titre: Longueurs d'onde
+    texte: IR > visible > UV > X.
+  - type: methode
+    titre: Énergie
+    texte: L'ordre est inversé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Infrarouge, visible, ultraviolet, rayons X.</mark>
+- titre: Longueur d'onde émise
+  difficulte: 2
+  type: methode
+  enonce: Un atome passe d'un niveau d'énergie de −1,51 eV au niveau −3,40 eV. Calcule l'énergie du photon émis puis sa longueur d'onde.
+  indice: Convertir l'écart en joules.
+  etapes:
+  - type: calcul
+    titre: Écart
+    texte: $E = -1{,}51 - (-3{,}40) = 1{,}89$ eV, soit $1{,}89 \times 1{,}60 \times 10^{-19} \approx 3{,}02 \times 10^{-19}$ J.
+  - type: calcul
+    titre: Longueur d'onde
+    texte: $\lambda = h\,c / E = 6{,}63 \times 10^{-34} \times 3{,}00 \times 10^8 / 3{,}02 \times 10^{-19} \approx 6{,}58 \times 10^{-7}$ m.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Environ 658 nm : une lumière rouge.</mark>'
+- titre: Fluorescence ou phosphorescence
+  difficulte: 2
+  type: piege
+  enonce: Une affiche continue à briller dans le noir dix minutes après l'extinction de la lampe UV. Un élève parle de fluorescence. Corrige.
+  indice: L'émission persiste-t-elle ?
+  etapes:
+  - type: methode
+    titre: Observation
+    texte: L'émission continue après l'arrêt de l'éclairage.
+  - type: methode
+    titre: Définition
+    texte: La fluorescence cesse aussitôt ; la phosphorescence persiste.
+  - type: conc
+    titre: Correction
+    texte: <mark>C'est de la phosphorescence.</mark>

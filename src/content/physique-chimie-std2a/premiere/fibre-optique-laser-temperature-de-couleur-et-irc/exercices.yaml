@@ -1,0 +1,61 @@
+exercices:
+- titre: Lire une étiquette
+  difficulte: 1
+  type: application
+  enonce: Une étiquette indique « 2 700 K, IRC 82 ». Décris la lumière obtenue.
+  indice: Deux informations différentes.
+  etapes:
+  - type: methode
+    titre: 2 700 K
+    texte: Blanc chaud, légèrement orangé.
+  - type: methode
+    titre: IRC 82
+    texte: Bon rendu des couleurs pour un usage courant, insuffisant pour un travail sur la couleur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Lumière chaude, rendu des couleurs correct mais pas excellent.</mark>
+- titre: Guidage de la lumière
+  difficulte: 2
+  type: methode
+  enonce: Explique pourquoi la lumière ne sort pas d'une fibre optique enroulée.
+  indice: Indices du cœur et de la gaine.
+  etapes:
+  - type: methode
+    titre: Indices
+    texte: Le cœur est plus réfringent que la gaine.
+  - type: methode
+    titre: Réflexion totale
+    texte: Avec un angle d'incidence supérieur à l'angle limite, la lumière est entièrement réfléchie à la surface cœur-gaine.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle progresse par réflexions totales successives, même dans les courbes.</mark>
+- titre: Éclairer un atelier
+  difficulte: 2
+  type: bac
+  enonce: Un atelier de restauration de tableaux doit choisir entre une lampe A (6 500 K, IRC 70) et une lampe B (5 000 K, IRC 95). Laquelle choisir ?
+  indice: Juger fidèlement des couleurs.
+  etapes:
+  - type: methode
+    titre: IRC
+    texte: 'La restauration exige une restitution fidèle des couleurs : IRC supérieur à 90.'
+  - type: methode
+    titre: Teinte
+    texte: 5 000 K est proche de la lumière du jour, neutre.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La lampe B.</mark>
+- titre: Chaud ou froid
+  difficulte: 2
+  type: piege
+  enonce: Pour une ambiance chaleureuse, un élève choisit une LED de 6 500 K car « plus de kelvins, c'est plus chaud ». Corrige.
+  indice: Sens de l'échelle.
+  etapes:
+  - type: methode
+    titre: Échelle
+    texte: Une température de couleur basse donne une lumière orangée, dite chaude.
+  - type: methode
+    titre: 6 500 K
+    texte: Lumière bleutée, dite froide.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il faut choisir environ 2 700 à 3 000 K.</mark>

@@ -1,0 +1,37 @@
+questions:
+- question: En synthèse additive, rouge + vert donne…
+  choix:
+  - jaune
+  - magenta
+  - cyan
+  - noir
+  bonne: 0
+  explication: Lumières.
+  revoir: cours
+- question: L'encre cyan absorbe…
+  choix:
+  - le rouge
+  - le vert
+  - le bleu
+  - rien
+  bonne: 0
+  explication: Soustractive.
+  revoir: cours
+- question: Le gamut d'un écran est…
+  choix:
+  - l'ensemble des couleurs qu'il peut afficher
+  - sa luminosité maximale
+  - sa taille
+  - son nombre de pixels
+  bonne: 0
+  explication: Triangle des primaires.
+  revoir: cours
+- question: Sur le diagramme de chromaticité, le facteur de pureté vaut 1 pour…
+  choix:
+  - une couleur spectrale pure
+  - le blanc
+  - le noir
+  - un gris
+  bonne: 0
+  explication: Bord du spectre.
+  revoir: cours

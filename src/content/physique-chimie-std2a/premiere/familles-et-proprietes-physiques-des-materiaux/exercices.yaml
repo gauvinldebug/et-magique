@@ -1,0 +1,61 @@
+exercices:
+- titre: Calculer une masse volumique
+  difficulte: 1
+  type: application
+  enonce: Une plaque de verre de 50 cm³ a une masse de 125 g. Calcule sa masse volumique en g/cm³ puis en kg/m³.
+  indice: ρ = m / V.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $\rho = 125 / 50 = 2{,}5$ g/cm³.
+  - type: calcul
+    titre: Conversion
+    texte: $2{,}5 \times 1\,000 = 2\,500$ kg/m³.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2,5 g/cm³, soit 2 500 kg/m³.</mark>
+- titre: Volume par déplacement d'eau
+  difficulte: 2
+  type: methode
+  enonce: 'Une statuette de 81 g est plongée dans une éprouvette : le niveau passe de 50 mL à 80 mL. Calcule sa masse volumique et dis si elle flotterait.'
+  indice: 1 mL = 1 cm³.
+  etapes:
+  - type: calcul
+    titre: Volume
+    texte: $V = 80 - 50 = 30$ cm³.
+  - type: calcul
+    titre: Masse volumique
+    texte: $\rho = 81 / 30 = 2{,}7$ g/cm³.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>2,7 g/cm³ (aluminium) : supérieure à 1, elle coule.</mark>'
+- titre: Choisir un isolant
+  difficulte: 2
+  type: bac
+  enonce: Pour la poignée d'une théière en métal, on hésite entre l'aluminium, le bois et le verre. Lequel choisir et pourquoi ?
+  indice: Compare les conductivités.
+  etapes:
+  - type: methode
+    titre: Comparaison
+    texte: Aluminium environ 240, verre environ 1, bois environ 0,15 W/(m·K).
+  - type: methode
+    titre: Usage
+    texte: La poignée doit transmettre le moins de chaleur possible vers la main.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le bois, dont la conductivité thermique est la plus faible.</mark>
+- titre: Salle trop sonore
+  difficulte: 2
+  type: piege
+  enonce: Un café aux murs en béton et au sol carrelé résonne. Le gérant propose d'épaissir les murs. Est-ce la bonne solution ?
+  indice: Absorber ou isoler ?
+  etapes:
+  - type: methode
+    titre: Problème
+    texte: L'écho vient du son réfléchi par des surfaces dures, de coefficient d'absorption proche de 0.
+  - type: methode
+    titre: Solution
+    texte: Il faut des matériaux poreux absorbants (panneaux de feutre, mousse, rideaux), pas des murs plus épais.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Non : épaissir isole du voisinage, mais seuls des matériaux absorbants réduisent l''écho.</mark>'

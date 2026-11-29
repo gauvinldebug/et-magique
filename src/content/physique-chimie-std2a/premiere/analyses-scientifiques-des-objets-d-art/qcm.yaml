@@ -1,0 +1,37 @@
+questions:
+- question: La réflectographie infrarouge révèle…
+  choix:
+  - le dessin sous-jacent
+  - le vernis de surface
+  - l'âge du bois
+  - la couleur exacte des pigments
+  bonne: 0
+  explication: Le carbone absorbe l'IR.
+  revoir: cours
+- question: Sur une radiographie X, le blanc de plomb apparaît…
+  choix:
+  - clair, car il absorbe fortement
+  - invisible
+  - fluorescent
+  - en couleur
+  bonne: 0
+  explication: Élément lourd.
+  revoir: cours
+- question: La fluorescence X permet…
+  choix:
+  - d'identifier les éléments chimiques
+  - de dater le bois
+  - de voir le relief
+  - de mesurer l'éclairement
+  bonne: 0
+  explication: Énergie caractéristique.
+  revoir: cours
+- question: La dendrochronologie date…
+  choix:
+  - un support en bois
+  - un pigment minéral
+  - un vernis
+  - un métal
+  bonne: 0
+  explication: Cernes de croissance.
+  revoir: cours

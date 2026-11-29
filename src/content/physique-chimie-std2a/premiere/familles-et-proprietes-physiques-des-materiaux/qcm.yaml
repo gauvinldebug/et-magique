@@ -1,0 +1,37 @@
+questions:
+- question: Un matériau flotte sur l'eau si sa masse volumique est…
+  choix:
+  - inférieure à 1 g/cm³
+  - supérieure à 1 g/cm³
+  - égale à 2,7 g/cm³
+  - nulle
+  bonne: 0
+  explication: Comparaison avec l'eau.
+  revoir: cours
+- question: Un matériau qui reprend sa forme après déformation est…
+  choix:
+  - élastique
+  - plastique
+  - fragile
+  - conducteur
+  bonne: 0
+  explication: Élasticité.
+  revoir: cours
+- question: Les meilleurs isolants thermiques…
+  choix:
+  - emprisonnent de l'air
+  - sont des métaux
+  - sont les plus denses
+  - sont brillants
+  bonne: 0
+  explication: Air immobile.
+  revoir: cours
+- question: Une surface en carrelage a un coefficient d'absorption acoustique…
+  choix:
+  - proche de 0
+  - proche de 1
+  - égal à 0,5
+  - négatif
+  bonne: 0
+  explication: Le son est réfléchi.
+  revoir: cours

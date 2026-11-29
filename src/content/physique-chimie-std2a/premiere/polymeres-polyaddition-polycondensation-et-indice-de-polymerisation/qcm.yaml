@@ -1,0 +1,37 @@
+questions:
+- question: La polycondensation…
+  choix:
+  - libère une petite molécule comme l'eau
+  - ne libère rien
+  - nécessite une double liaison C=C
+  - ne concerne que le polyéthylène
+  bonne: 0
+  explication: Perte d'eau.
+  revoir: cours
+- question: Le nylon est…
+  choix:
+  - un polyamide
+  - un polyalcène
+  - un alcane
+  - un verre minéral
+  bonne: 0
+  explication: Liaisons amide.
+  revoir: cours
+- question: L'indice de polymérisation se calcule par…
+  choix:
+  - M(polymère) / M(motif)
+  - M(motif) / M(polymère)
+  - M(polymère) × M(motif)
+  - le nombre de monomères différents
+  bonne: 0
+  explication: Rapport des masses.
+  revoir: cours
+- question: La cellulose est un polymère…
+  choix:
+  - naturel
+  - synthétique issu du pétrole
+  - métallique
+  - minéral
+  bonne: 0
+  explication: Bois, coton, papier.
+  revoir: cours

@@ -1,0 +1,64 @@
+exercices:
+- titre: Choisir une technique
+  difficulte: 1
+  type: application
+  enonce: 'Quelle technique utiliser pour : a) voir le dessin préparatoire au fusain ; b) repérer d''anciennes retouches sur le vernis ; c) identifier le pigment d''un bleu ?'
+  indice: Ce que voit chaque rayonnement.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Réflectographie infrarouge.
+  - type: methode
+    titre: b
+    texte: Fluorescence sous UV.
+  - type: methode
+    titre: c
+    texte: Fluorescence X (ou spectroscopie).
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) infrarouge ; b) UV ; c) fluorescence X.</mark>
+- titre: Lire une radiographie
+  difficulte: 2
+  type: methode
+  enonce: Sur la radiographie d'un tableau, on distingue nettement un visage qui n'apparaît pas sur la peinture visible. Explique.
+  indice: Éléments lourds.
+  etapes:
+  - type: methode
+    titre: Rayons X
+    texte: Ils traversent toutes les couches et sont absorbés par les éléments lourds comme le plomb.
+  - type: methode
+    titre: Interprétation
+    texte: Une composition antérieure, peinte avec du blanc de plomb, a été recouverte.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le peintre a réutilisé la toile : un premier portrait est caché sous la couche visible.</mark>'
+- titre: Datation par un pigment
+  difficulte: 2
+  type: bac
+  enonce: Une analyse de fluorescence X révèle du titane dans le ciel d'un paysage présenté comme peint en 1780. Que peut-on conclure ?
+  indice: Date d'apparition du blanc de titane.
+  etapes:
+  - type: methode
+    titre: Pigment
+    texte: Le titane révèle le blanc de titane, commercialisé au XXe siècle.
+  - type: methode
+    titre: Hypothèses
+    texte: Soit le ciel a été repeint lors d'une restauration, soit le tableau est un faux.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Cette zone ne peut pas dater de 1780 : il faut d''autres analyses pour trancher entre retouche et faux.</mark>'
+- titre: UV et profondeur
+  difficulte: 2
+  type: piege
+  enonce: Un élève propose d'examiner un tableau sous UV pour voir le dessin préparatoire. Que lui répondre ?
+  indice: Profondeur d'analyse.
+  etapes:
+  - type: methode
+    titre: UV
+    texte: 'La fluorescence UV ne renseigne que sur la surface : vernis et retouches.'
+  - type: methode
+    titre: Dessin
+    texte: Le dessin sous-jacent se voit en réflectographie infrarouge.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il faut l'infrarouge, pas l'UV.</mark>

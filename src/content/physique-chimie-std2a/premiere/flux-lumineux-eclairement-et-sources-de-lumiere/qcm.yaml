@@ -1,0 +1,37 @@
+questions:
+- question: L'éclairement se mesure en…
+  choix:
+  - lux
+  - lumens
+  - watts
+  - nanomètres
+  bonne: 0
+  explication: Flux par surface.
+  revoir: cours
+- question: Une lampe à incandescence a un spectre…
+  choix:
+  - continu
+  - de raies
+  - vide
+  - uniquement ultraviolet
+  bonne: 0
+  explication: Corps chaud.
+  revoir: cours
+- question: Pour comparer la lumière de deux lampes, on regarde…
+  choix:
+  - leur flux lumineux en lumens
+  - leur puissance en watts
+  - leur masse
+  - leur forme
+  bonne: 0
+  explication: Lumens.
+  revoir: cours
+- question: L'éclairement recommandé pour des dessins anciens exposés est d'environ…
+  choix:
+  - 50 lx
+  - 5 000 lx
+  - 100 000 lx
+  - 1 000 lx
+  bonne: 0
+  explication: Conservation.
+  revoir: cours
