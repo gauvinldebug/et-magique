@@ -1,0 +1,37 @@
+questions:
+- question: 'L''aire d''un disque de rayon 3 m vaut :'
+  choix:
+  - 9π m²
+  - 6π m²
+  - 3π m²
+  - 9 m²
+  bonne: 0
+  explication: πR².
+  revoir: cours
+- question: 'Le triangle de côtés 5, 12 et 13 est :'
+  choix:
+  - rectangle
+  - isocèle
+  - équilatéral
+  - impossible
+  bonne: 0
+  explication: 25 + 144 = 169.
+  revoir: cours
+- question: 'Si les longueurs sont multipliées par 3, le volume est multiplié par :'
+  choix:
+  - '27'
+  - '3'
+  - '9'
+  - '6'
+  bonne: 0
+  explication: 3³.
+  revoir: cours
+- question: 'Pour appliquer le théorème de Thalès, il faut :'
+  choix:
+  - deux droites parallèles
+  - un angle droit
+  - un triangle isocèle
+  - un cercle
+  bonne: 0
+  explication: (MN) parallèle à (BC).
+  revoir: cours

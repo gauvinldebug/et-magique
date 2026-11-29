@@ -1,0 +1,73 @@
+exercices:
+- titre: Probabilité simple
+  difficulte: 1
+  type: application
+  enonce: Un tiroir contient 12 forets de 6 mm, 8 de 8 mm et 5 de 10 mm. On en prend un au hasard. Calcule la probabilité qu'il mesure 8 mm, puis qu'il ne mesure pas 10 mm.
+  indice: Compte le total.
+  etapes:
+  - type: calcul
+    titre: Total
+    texte: $12 + 8 + 5 = 25$ forets
+  - type: calcul
+    titre: 8 mm
+    texte: $P = \dfrac{8}{25} = 0{,}32$
+  - type: calcul
+    titre: Pas 10 mm
+    texte: $P(10\text{ mm}) = \dfrac{5}{25} = 0{,}2$, donc $1 - 0{,}2 = 0{,}8$
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,32 et 0,8.</mark>
+- titre: Construire un arbre
+  difficulte: 2
+  type: methode
+  enonce: Un code d'accès à un local est formé d'une lettre (A ou B) suivie d'un chiffre (1, 2 ou 3), choisis au hasard. Dessine (ou décris) l'arbre, compte les codes possibles et calcule la probabilité que le code contienne la lettre A et un chiffre impair.
+  indice: 2 branches puis 3.
+  etapes:
+  - type: methode
+    titre: Arbre
+    texte: Deux branches A et B, puis trois branches 1, 2, 3 au bout de chacune.
+  - type: calcul
+    titre: Nombre de codes
+    texte: '$2 \times 3 = 6$ : A1, A2, A3, B1, B2, B3.'
+  - type: calcul
+    titre: Probabilité
+    texte: 'Codes favorables : A1 et A3, donc $P = \dfrac{2}{6} = \dfrac{1}{3}$'
+  - type: conc
+    titre: Réponse
+    texte: <mark>6 codes ; probabilité 1/3.</mark>
+- titre: Le hasard rattrape ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un joueur a obtenu 6 fois « pile » de suite avec une pièce équilibrée. Il affirme : « Face va forcément sortir maintenant, la loi des grands nombres l''impose. » Corrige.'
+  indice: Indépendance.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Croire que les lancers précédents influencent le suivant.
+  - type: methode
+    titre: Indépendance
+    texte: 'La pièce n''a pas de mémoire : $P(\text{face}) = 0{,}5$ à chaque lancer.'
+  - type: methode
+    titre: Loi des grands nombres
+    texte: Elle concerne la fréquence sur un très grand nombre de lancers, pas le prochain lancer.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La probabilité de face reste 0,5.</mark>
+- titre: Estimer et critiquer
+  difficulte: 3
+  type: bac
+  enonce: Une machine doit produire au plus 4 % de pièces hors tolérance. Sur 10 échantillons de 50 pièces, les fréquences observées vont de 0 à 0,10. Sur un contrôle de 5 000 pièces, on trouve 410 pièces hors tolérance. Calcule l'étendue des fréquences, la fréquence sur 5 000 pièces et conclus.
+  indice: Petit et grand échantillon.
+  etapes:
+  - type: calcul
+    titre: Étendue
+    texte: '$0{,}10 - 0 = 0{,}10$ : fluctuation normale pour des échantillons de 50.'
+  - type: calcul
+    titre: Grand échantillon
+    texte: $\dfrac{410}{5\,000} = 0{,}082$, soit 8,2 %.
+  - type: methode
+    titre: Interprétation
+    texte: 'Avec $n = 5\,000$, la fréquence devrait être proche de la probabilité : 8,2 % est loin de 4 %.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le réglage de la machine doit être vérifié.</mark>

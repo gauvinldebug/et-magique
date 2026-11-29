@@ -1,0 +1,73 @@
+exercices:
+- titre: Résoudre une équation
+  difficulte: 1
+  type: application
+  enonce: 'Résous : $4x - 9 = 23$, puis $5(x + 2) = 3x + 18$.'
+  indice: Isole x.
+  etapes:
+  - type: calcul
+    titre: Première
+    texte: $4x = 32$, donc $x = 8$.
+  - type: calcul
+    titre: Seconde
+    texte: $5x + 10 = 3x + 18$, donc $2x = 8$ et $x = 4$.
+  - type: methode
+    titre: Vérification
+    texte: $4 \times 8 - 9 = 23$ ; $5 \times 6 = 30$ et $3 \times 4 + 18 = 30$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>x = 8 ; x = 4.</mark>
+- titre: Inéquation et intervalle
+  difficulte: 2
+  type: methode
+  enonce: Résous $7 - 3x > 1$ et écris les solutions sous forme d'intervalle.
+  indice: Attention au signe de −3.
+  etapes:
+  - type: calcul
+    titre: Étape 1
+    texte: $-3x > 1 - 7$, soit $-3x > -6$.
+  - type: calcul
+    titre: Étape 2
+    texte: 'On divise par $-3$ : le sens s''inverse : $x < 2$.'
+  - type: methode
+    titre: Intervalle
+    texte: $]-\infty ; 2[$
+  - type: conc
+    titre: Réponse
+    texte: <mark>S = ]−∞ ; 2[.</mark>
+- titre: Le crochet de trop
+  difficulte: 2
+  type: piege
+  enonce: Un élève écrit que les solutions de $x \geq 4$ forment l'intervalle $[4 ; +\infty]$. Corrige.
+  indice: Peut-on atteindre l'infini ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Fermer le crochet du côté de l'infini.
+  - type: methode
+    titre: Règle
+    texte: 'L''infini n''est pas un nombre : le crochet est toujours ouvert de ce côté.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>On écrit [4 ; +∞[.</mark>
+- titre: Seuil de rentabilité
+  difficulte: 3
+  type: bac
+  enonce: Un artisan fabrique des tabourets. Il paie 1 200 € de frais fixes par mois et chaque tabouret lui coûte 25 € de matière. Il vend chaque tabouret 65 €. Combien doit-il en vendre par mois pour réaliser un bénéfice ?
+  indice: Recette > coût.
+  etapes:
+  - type: methode
+    titre: Inconnue
+    texte: $x$ = nombre de tabourets vendus (entier positif).
+  - type: methode
+    titre: Mise en inéquation
+    texte: Recette $65x$ ; coût $1\,200 + 25x$ ; bénéfice si $65x > 1\,200 + 25x$.
+  - type: calcul
+    titre: Résolution
+    texte: $40x > 1\,200$, donc $x > 30$.
+  - type: methode
+    titre: Vérification
+    texte: '30 tabourets : recette 1 950 €, coût 1 950 € (bénéfice nul) ; 31 : recette 2 015 €, coût 1 975 €.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il doit vendre au moins 31 tabourets par mois.</mark>

@@ -1,0 +1,73 @@
+exercices:
+- titre: Coefficients
+  difficulte: 1
+  type: application
+  enonce: Une perceuse coûte 120 €. Calcule son prix après une hausse de 15 %, puis le prix d'un casque à 45 € après une baisse de 20 %.
+  indice: 1 + t/100 ou 1 − t/100.
+  etapes:
+  - type: calcul
+    titre: Hausse
+    texte: $120 \times 1{,}15 = 138$ €
+  - type: calcul
+    titre: Baisse
+    texte: $45 \times 0{,}80 = 36$ €
+  - type: conc
+    titre: Réponse
+    texte: <mark>138 € et 36 €.</mark>
+- titre: Compléter une facture
+  difficulte: 2
+  type: methode
+  enonce: Un garage achète 25 pneus à 64 € HT. Remise de 8 %, TVA à 20 %. Calcule le prix brut, le net commercial, la TVA et le net à payer.
+  indice: Réduction d'abord, TVA ensuite.
+  etapes:
+  - type: calcul
+    titre: Prix brut
+    texte: $25 \times 64 = 1\,600$ €
+  - type: calcul
+    titre: Net commercial
+    texte: $1\,600 \times 0{,}92 = 1\,472$ €
+  - type: calcul
+    titre: TVA
+    texte: $1\,472 \times 0{,}20 = 294{,}40$ €
+  - type: calcul
+    titre: Net à payer
+    texte: $1\,472 + 294{,}40 = 1\,766{,}40$ €
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Net à payer : 1 766,40 € TTC.</mark>'
+- titre: Deux remises
+  difficulte: 2
+  type: piege
+  enonce: Un fournisseur accorde 20 % puis 10 % de remise sur un compresseur à 500 € HT. Un élève calcule une remise totale de 30 %, soit 350 €. Corrige.
+  indice: Multiplie les coefficients.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Additionner les taux.
+  - type: calcul
+    titre: Calcul exact
+    texte: $500 \times 0{,}80 \times 0{,}90 = 360$ €
+  - type: calcul
+    titre: Remise réelle
+    texte: $1 - 0{,}80 \times 0{,}90 = 0{,}28$, soit 28 %.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le prix est de 360 € HT : la remise totale est de 28 %, pas 30 %.</mark>'
+- titre: Placer une prime
+  difficulte: 3
+  type: bac
+  enonce: Un salarié place une prime de 2 400 € à intérêt simple au taux annuel de 3 %. a) Calcule l'intérêt et la valeur acquise après 8 mois. b) Après combien de jours la valeur acquise atteint-elle 2 436 € ?
+  indice: n en années.
+  etapes:
+  - type: calcul
+    titre: a) Intérêt
+    texte: $I = 2\,400 \times 0{,}03 \times \dfrac{8}{12} = 48$ € ; $A = 2\,448$ €.
+  - type: calcul
+    titre: b) Intérêt visé
+    texte: $2\,436 - 2\,400 = 36$ €.
+  - type: calcul
+    titre: b) Durée
+    texte: $36 = 2\,400 \times 0{,}03 \times \dfrac{j}{360}$, soit $36 = 0{,}2j$, donc $j = 180$ jours.
+  - type: conc
+    titre: Réponse
+    texte: <mark>48 € d'intérêt et 2 448 € après 8 mois ; 2 436 € après 180 jours.</mark>

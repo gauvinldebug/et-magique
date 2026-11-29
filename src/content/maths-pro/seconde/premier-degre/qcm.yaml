@@ -1,0 +1,37 @@
+questions:
+- question: 'La solution de 2x + 5 = 17 est :'
+  choix:
+  - '6'
+  - '11'
+  - 8,5
+  - −6
+  bonne: 0
+  explication: 2x = 12.
+  revoir: cours
+- question: '−4x < 12 équivaut à :'
+  choix:
+  - x > −3
+  - x < −3
+  - x > 3
+  - x < 3
+  bonne: 0
+  explication: 'Division par −4 : le sens s''inverse.'
+  revoir: cours
+- question: '« x est supérieur ou égal à 2 » s''écrit :'
+  choix:
+  - '[2 ; +∞['
+  - ']2 ; +∞['
+  - ']−∞ ; 2]'
+  - '[2 ; +∞]'
+  bonne: 0
+  explication: 2 compris, crochet ouvert à l'infini.
+  revoir: cours
+- question: 'Graphiquement, la solution de ax + b = c est :'
+  choix:
+  - l'abscisse du point d'intersection des droites
+  - l'ordonnée à l'origine
+  - la pente
+  - le point (0 ; c)
+  bonne: 0
+  explication: On lit sur l'axe horizontal.
+  revoir: cours

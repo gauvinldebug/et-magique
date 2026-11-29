@@ -1,0 +1,37 @@
+questions:
+- question: 'Une baisse de 25 % correspond au coefficient :'
+  choix:
+  - 0,75
+  - 1,25
+  - 0,25
+  - −25
+  bonne: 0
+  explication: 1 − 0,25.
+  revoir: cours
+- question: 'Sur une facture, la TVA se calcule :'
+  choix:
+  - sur le montant hors taxes après réductions
+  - sur le prix brut
+  - avant la remise
+  - sur le TTC
+  bonne: 0
+  explication: Elle vient en dernier.
+  revoir: cours
+- question: 'Un rabais est accordé :'
+  choix:
+  - pour un défaut ou un retard
+  - pour un gros volume annuel
+  - à tous les clients
+  - pour paiement comptant uniquement
+  bonne: 0
+  explication: La ristourne récompense le volume.
+  revoir: cours
+- question: '1 000 € placés à 4 % pendant 6 mois rapportent :'
+  choix:
+  - 20 €
+  - 40 €
+  - 240 €
+  - 4 €
+  bonne: 0
+  explication: 1 000 × 0,04 × 6/12.
+  revoir: cours

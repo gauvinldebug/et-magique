@@ -1,0 +1,77 @@
+exercices:
+- titre: Lire un programme
+  difficulte: 1
+  type: application
+  enonce: 'Que vaut `b` à la fin ?
+
+
+    ```python
+
+    a = 4
+
+    b = a * 3
+
+    a = a + 1
+
+    b = b + a
+
+    ```'
+  indice: Exécute ligne par ligne.
+  etapes:
+  - type: methode
+    titre: Ligne 2
+    texte: '`b = 12`'
+  - type: methode
+    titre: Ligne 3
+    texte: '`a = 5`'
+  - type: methode
+    titre: Ligne 4
+    texte: '`b = 12 + 5 = 17`'
+  - type: conc
+    titre: Réponse
+    texte: <mark>b vaut 17.</mark>
+- titre: Compléter une fonction
+  difficulte: 2
+  type: methode
+  enonce: "Complète la fonction qui renvoie le montant après une remise de `t` % sur un prix `p` :\n\n```python\ndef apres_remise(p, t):\n    return ...\n```\nPuis calcule `apres_remise(250, 12)`."
+  indice: Coefficient 1 − t/100.
+  etapes:
+  - type: methode
+    titre: Complétion
+    texte: '`return p * (1 - t / 100)`'
+  - type: calcul
+    titre: Appel
+    texte: $250 \times 0{,}88 = 220$
+  - type: conc
+    titre: Réponse
+    texte: <mark>La fonction renvoie 220.0.</mark>
+- titre: Égal ou affecte ?
+  difficulte: 2
+  type: piege
+  enonce: Un élève écrit `if stock = 0:` pour tester si le stock est vide. Python affiche une erreur. Pourquoi ? Corrige.
+  indice: Deux signes différents.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Utiliser l'affectation `=` dans une condition.
+  - type: methode
+    titre: Correction
+    texte: '`if stock == 0:`'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour comparer, on écrit ==.</mark>
+- titre: Programmer un remplissage
+  difficulte: 3
+  type: bac
+  enonce: Une cuve contient 200 L. On la remplit de 35 L par minute. Écris un programme avec une boucle `while` qui calcule le nombre de minutes nécessaires pour dépasser 1 000 L, puis donne le résultat.
+  indice: Tant que le volume est inférieur à 1 000.
+  etapes:
+  - type: methode
+    titre: Programme
+    texte: "```python\nvolume = 200\nminutes = 0\nwhile volume <= 1000:\n    volume = volume + 35\n    minutes = minutes + 1\nprint(minutes)\n```"
+  - type: calcul
+    titre: Vérification
+    texte: 'Il faut gagner plus de 800 L : $800 \div 35 \approx 22{,}9$, donc 23 minutes ; après 23 minutes, $200 + 23 \times 35 = 1\,005$ L.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le programme affiche 23.</mark>

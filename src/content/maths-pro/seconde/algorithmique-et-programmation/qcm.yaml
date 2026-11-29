@@ -1,0 +1,37 @@
+questions:
+- question: 'En Python, 3**2 vaut :'
+  choix:
+  - '9'
+  - '6'
+  - '5'
+  - '32'
+  bonne: 0
+  explication: '** est la puissance.'
+  revoir: cours
+- question: 'La boucle for i in range(3) s''exécute :'
+  choix:
+  - 3 fois
+  - 2 fois
+  - 4 fois
+  - indéfiniment
+  bonne: 0
+  explication: i prend les valeurs 0, 1, 2.
+  revoir: cours
+- question: 'Pour renvoyer le résultat d''une fonction, on utilise :'
+  choix:
+  - return
+  - print
+  - def
+  - while
+  bonne: 0
+  explication: print affiche, return renvoie.
+  revoir: cours
+- question: 'La valeur True est de type :'
+  choix:
+  - booléen
+  - entier
+  - chaîne
+  - flottant
+  bonne: 0
+  explication: True ou False.
+  revoir: cours

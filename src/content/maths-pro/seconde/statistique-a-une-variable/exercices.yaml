@@ -1,0 +1,76 @@
+exercices:
+- titre: Calculer une moyenne pondérée
+  difficulte: 1
+  type: application
+  enonce: 'Un atelier relève le nombre de pièces défectueuses par jour pendant 20 jours : 0 défaut (6 jours), 1 défaut (8 jours), 2 défauts (4 jours), 3 défauts (2 jours). Calcule la moyenne et le mode.'
+  indice: Multiplie chaque valeur par son effectif.
+  etapes:
+  - type: calcul
+    titre: Somme pondérée
+    texte: $0\times6 + 1\times8 + 2\times4 + 3\times2 = 0+8+8+6 = 22$
+  - type: calcul
+    titre: Moyenne
+    texte: $\bar{x} = \dfrac{22}{20} = 1{,}1$ défaut par jour
+  - type: methode
+    titre: Mode
+    texte: La valeur la plus fréquente est 1 (8 jours).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Moyenne 1,1 défaut par jour ; mode 1.</mark>
+- titre: Médiane et quartiles
+  difficulte: 2
+  type: methode
+  enonce: 'Voici 11 temps de montage (min) d''une seconde équipe : 16, 17, 17, 17, 18, 18, 18, 19, 19, 20, 20. Détermine la médiane, $Q_1$, $Q_3$ et l''écart interquartile.'
+  indice: N = 11.
+  etapes:
+  - type: calcul
+    titre: Médiane
+    texte: 'Rang $\dfrac{11+1}{2} = 6$ : $Me = 18$.'
+  - type: calcul
+    titre: Q1
+    texte: '$\dfrac{11}{4} = 2{,}75$, rang 3 : $Q_1 = 17$.'
+  - type: calcul
+    titre: Q3
+    texte: '$\dfrac{33}{4} = 8{,}25$, rang 9 : $Q_3 = 19$.'
+  - type: calcul
+    titre: Écart interquartile
+    texte: $19 - 17 = 2$
+  - type: conc
+    titre: Réponse
+    texte: <mark>Me = 18, Q1 = 17, Q3 = 19, écart interquartile 2 min.</mark>
+- titre: La moyenne trompeuse
+  difficulte: 2
+  type: piege
+  enonce: 'Dans une petite entreprise, 9 salariés gagnent 1 900 € et le dirigeant 11 900 €. Un élève affirme : « Le salaire moyen est de 2 900 €, donc la plupart des salariés gagnent environ 2 900 €. » Corrige.'
+  indice: Calcule aussi la médiane.
+  etapes:
+  - type: calcul
+    titre: Moyenne
+    texte: $\dfrac{9 \times 1\,900 + 11\,900}{10} = \dfrac{29\,000}{10} = 2\,900$ €
+  - type: calcul
+    titre: Médiane
+    texte: 'Les 5e et 6e valeurs rangées valent 1 900 € : $Me = 1\,900$ €.'
+  - type: piege
+    titre: Erreur
+    texte: Une valeur extrême tire la moyenne vers le haut.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La médiane, 1 900 €, décrit mieux le salaire de la plupart des salariés.</mark>
+- titre: Comparer deux équipes
+  difficulte: 3
+  type: bac
+  enonce: 'Équipe A : minimum 12, Q1 = 15, Me = 17, Q3 = 18, maximum 25, moyenne 17,1, écart type 3,3. Équipe B : minimum 16, Q1 = 17, Me = 18, Q3 = 19, maximum 20, moyenne 18,1, écart type 1,2. Quelle équipe est la plus rapide ? la plus régulière ? Laquelle choisir pour un client qui exige un délai fiable ?'
+  indice: Position puis dispersion.
+  etapes:
+  - type: methode
+    titre: Rapidité
+    texte: 'A a une médiane et une moyenne plus basses : elle est en général plus rapide.'
+  - type: methode
+    titre: Régularité
+    texte: 'B a un écart interquartile de 2 contre 3, une étendue de 4 contre 13 et un écart type plus faible : elle est bien plus régulière.'
+  - type: methode
+    titre: Choix
+    texte: Pour un délai fiable, B ne dépasse jamais 20 minutes, alors que A peut monter à 25.
+  - type: conc
+    titre: Conclusion
+    texte: '<mark>A est plus rapide en moyenne, B plus régulière : pour un délai garanti, on choisit B.</mark>'
