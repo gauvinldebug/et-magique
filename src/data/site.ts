@@ -152,6 +152,7 @@ export const VOIES_FERMEES = new Set<string>(['techno', 'pro', 'agricole']);
 export const FERMEES = new Set<string>([
   'theatre', 'danse', 'cirque', 'cinema', 'histoire-des-arts', 'biologie-ecologie', 'eppcs', 'llca',
   'si', 'llcer', 'hlp', 'latin',
+  'espagnol', 'allemand', 'technologie', 'arts', 'musique',
 ]);
 for (const m of MATIERES) {
   if ((m.voie && VOIES_FERMEES.has(m.voie)) || FERMEES.has(m.slug)) { m.ferme = true; m.active = false; }
