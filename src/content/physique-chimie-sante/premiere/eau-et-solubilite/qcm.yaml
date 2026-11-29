@@ -1,0 +1,28 @@
+questions:
+- question: La glace flotte sur l'eau parce que…
+  choix:
+  - elle est moins dense que l'eau liquide
+  - elle est plus dense
+  - elle contient de l'air seulement
+  - elle est polaire
+  bonne: 0
+  explication: Réseau ouvert de liaisons hydrogène.
+  revoir: cours
+- question: Une liaison hydrogène s'établit…
+  choix:
+  - entre un H d'une molécule et un O d'une autre
+  - entre deux atomes de carbone
+  - à l'intérieur d'un noyau
+  - entre deux ions sodium
+  bonne: 0
+  explication: Attraction δ⁺ / δ⁻.
+  revoir: cours
+- question: Dans une micelle, les queues hydrophobes sont…
+  choix:
+  - au centre
+  - tournées vers l'eau
+  - dissoutes
+  - absentes
+  bonne: 0
+  explication: Elles fuient l'eau.
+  revoir: cours

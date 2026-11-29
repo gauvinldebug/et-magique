@@ -1,0 +1,25 @@
+exercices:
+- titre: Choisir un verre
+  difficulte: 2
+  type: methode
+  enonce: Un œil hypermétrope a une vergence de 57 δ alors qu'il faudrait 60 δ pour voir net de loin sans accommoder. Calcule la vergence du verre correcteur.
+  indice: V = V₁ + V₂.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: V₂ = 60 − 57 = +3 δ.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un verre convergent de +3 δ.</mark>
+- titre: Reconnaître un défaut
+  difficulte: 1
+  type: application
+  enonce: Une élève voit flou le tableau du fond de la classe mais lit sans difficulté. Quel défaut ? Quelle correction ?
+  indice: De loin ou de près ?
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: 'Vision floue de loin, bonne de près : image d''un objet lointain en avant de la rétine.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Myopie, corrigée par des verres divergents.</mark>

@@ -1,0 +1,25 @@
+exercices:
+- titre: Calculer une vergence
+  difficulte: 1
+  type: application
+  enonce: Une lentille convergente a une distance focale de 40 cm. Calcule sa vergence. Même question pour une divergente de distance focale −50 cm.
+  indice: Mètres.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 1 ÷ 0,40 = 2,5 δ ; 1 ÷ (−0,50) = −2,0 δ.
+  - type: conc
+    titre: Réponse
+    texte: <mark>+2,5 δ et −2,0 δ.</mark>
+- titre: Nature d'une image
+  difficulte: 2
+  type: methode
+  enonce: Une lentille de vergence 10 δ. Un objet est placé à 6 cm. Quelle est la nature de l'image ? Quel instrument réalise-t-on ?
+  indice: Calcule f' et compare.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: f' = 1 ÷ 10 = 0,10 m = 10 cm. L'objet à 6 cm est entre F et O.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Image virtuelle, droite et agrandie : la lentille joue le rôle de loupe.</mark>'

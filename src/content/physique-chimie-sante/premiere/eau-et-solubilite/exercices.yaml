@@ -1,0 +1,25 @@
+exercices:
+- titre: Position des phases
+  difficulte: 1
+  type: application
+  enonce: On mélange de l'eau (d = 1,00) et du dichlorométhane (d = 1,33), non miscibles. Quelle phase est en haut ?
+  indice: Le moins dense en haut.
+  etapes:
+  - type: methode
+    titre: Comparaison
+    texte: 1,00 < 1,33.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La phase aqueuse est en haut, le dichlorométhane en bas.</mark>
+- titre: Expliquer une solubilité
+  difficulte: 2
+  type: methode
+  enonce: Explique pourquoi le glucose se dissout dans l'eau alors que l'huile ne s'y dissout pas.
+  indice: Fonctions –OH et liaisons hydrogène.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: Le glucose porte cinq –OH qui forment des liaisons hydrogène avec l'eau ; l'huile est formée de longues chaînes non polaires.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le glucose est hydrophile, l''huile hydrophobe : seule la première interagit avec l''eau polaire.</mark>'

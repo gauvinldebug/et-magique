@@ -1,0 +1,28 @@
+questions:
+- question: L'œil myope est…
+  choix:
+  - trop convergent
+  - pas assez convergent
+  - normal
+  - sans cristallin
+  bonne: 0
+  explication: L'image se forme en avant de la rétine.
+  revoir: cours
+- question: La presbytie est due…
+  choix:
+  - à la perte de souplesse du cristallin
+  - à un œil trop long
+  - à une cornée opaque
+  - à la rétine
+  bonne: 0
+  explication: Elle apparaît avec l'âge.
+  revoir: cours
+- question: Deux lentilles accolées de +3 δ et −1 δ ont une vergence totale de…
+  choix:
+  - +2 δ
+  - +4 δ
+  - −3 δ
+  - −4 δ
+  bonne: 0
+  explication: On additionne.
+  revoir: cours

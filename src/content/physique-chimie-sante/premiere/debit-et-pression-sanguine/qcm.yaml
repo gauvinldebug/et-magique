@@ -1,0 +1,28 @@
+questions:
+- question: Quand la section d'un vaisseau diminue, à débit constant, la vitesse du sang…
+  choix:
+  - augmente
+  - diminue
+  - reste la même
+  - s'annule
+  bonne: 0
+  explication: D = v × S.
+  revoir: cours
+- question: L'unité internationale de pression est…
+  choix:
+  - le pascal
+  - le newton
+  - le mmHg
+  - le litre
+  bonne: 0
+  explication: Pa.
+  revoir: cours
+- question: La tension artérielle se mesure avec le brassard placé…
+  choix:
+  - à hauteur du cœur
+  - au niveau des chevilles
+  - au-dessus de la tête
+  - n'importe où
+  bonne: 0
+  explication: La hauteur modifie la pression.
+  revoir: cours

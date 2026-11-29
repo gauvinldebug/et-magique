@@ -1,0 +1,28 @@
+questions:
+- question: Une liaison peptidique est…
+  choix:
+  - une liaison amide –CO–NH–
+  - une liaison ester
+  - une double liaison C=C
+  - une liaison hydrogène
+  bonne: 0
+  explication: Entre deux acides aminés.
+  revoir: cours
+- question: Un triglycéride est formé…
+  choix:
+  - d'un glycérol et de trois acides gras
+  - de trois glucoses
+  - de trois acides aminés
+  - de cholestérol
+  bonne: 0
+  explication: Liés par des fonctions ester.
+  revoir: cours
+- question: La vitamine C décolore le diiode parce qu'elle est…
+  choix:
+  - réductrice
+  - oxydante
+  - basique
+  - insoluble
+  bonne: 0
+  explication: Elle cède des électrons.
+  revoir: cours

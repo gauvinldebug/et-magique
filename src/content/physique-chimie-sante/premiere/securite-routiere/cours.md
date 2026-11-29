@@ -11,6 +11,7 @@ pdf:
   cours: /pdf/physique-chimie-sante/premiere/securite-routiere-cours.pdf
   fiche: /pdf/physique-chimie-sante/premiere/securite-routiere-fiche.pdf
   exercices: /pdf/physique-chimie-sante/premiere/securite-routiere-exercices.pdf
+suivant: sons-et-audition
 ---
 
 ## Ce que tu vas comprendre
