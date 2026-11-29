@@ -1,0 +1,37 @@
+questions:
+- question: 'Une énergie renouvelable est :'
+  choix:
+  - l'énergie solaire
+  - le gaz naturel
+  - l'uranium
+  - le charbon
+  bonne: 0
+  explication: Flux inépuisable à notre échelle.
+  revoir: cours
+- question: 'Le premier poste de consommation d''énergie d''un logement est :'
+  choix:
+  - le chauffage
+  - l'éclairage
+  - la cuisson
+  - la télévision
+  bonne: 0
+  explication: Environ les deux tiers.
+  revoir: cours
+- question: 'L''accord de Paris (2015) vise à limiter le réchauffement :'
+  choix:
+  - nettement en dessous de 2 °C
+  - à 5 °C
+  - à 0 °C
+  - à 3 °C
+  bonne: 0
+  explication: Si possible 1,5 °C.
+  revoir: cours
+- question: 'Sur l''étiquette énergie, la classe la plus économe est :'
+  choix:
+  - A
+  - G
+  - D
+  - E
+  bonne: 0
+  explication: De A à G.
+  revoir: cours

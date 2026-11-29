@@ -1,0 +1,37 @@
+questions:
+- question: 'La listeria est particulièrement dangereuse pour :'
+  choix:
+  - la femme enceinte
+  - l'adolescent en bonne santé
+  - le sportif
+  - le végétarien
+  bonne: 0
+  explication: Risque pour le fœtus.
+  revoir: cours
+- question: 'À −18 °C, les bactéries :'
+  choix:
+  - ne se multiplient plus mais ne sont pas détruites
+  - sont toutes détruites
+  - se multiplient rapidement
+  - deviennent toxiques
+  bonne: 0
+  explication: Elles se réveillent à la décongélation.
+  revoir: cours
+- question: 'Une TIAC correspond à :'
+  choix:
+  - au moins deux cas liés à un même aliment
+  - une allergie
+  - un aliment périmé
+  - une intoxication au monoxyde de carbone
+  bonne: 0
+  explication: Déclaration obligatoire.
+  revoir: cours
+- question: 'La zone de danger pour la multiplication bactérienne est :'
+  choix:
+  - entre 10 et 60 °C
+  - en dessous de 0 °C
+  - au-dessus de 100 °C
+  - entre −18 et −5 °C
+  bonne: 0
+  explication: Optimum autour de 37 °C.
+  revoir: cours

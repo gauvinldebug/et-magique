@@ -1,0 +1,73 @@
+exercices:
+- titre: Dynamique ou statique ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe : porter des cartons ; rester debout derrière un comptoir ; peindre un plafond bras levés ; pousser un chariot ; tenir une posture penchée au-dessus d''un établi.'
+  indice: Mouvement ou posture maintenue ?
+  etapes:
+  - type: methode
+    titre: Dynamique
+    texte: Porter des cartons, pousser un chariot.
+  - type: methode
+    titre: Statique
+    texte: Debout au comptoir, bras levés au plafond, posture penchée maintenue.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux dynamiques, trois statiques.</mark>
+- titre: Aigu ou chronique ?
+  difficulte: 2
+  type: methode
+  enonce: 'Classe : lumbago en soulevant un sac ; syndrome du canal carpien d''une caissière ; entorse en descendant d''un camion ; varices d''une vendeuse debout depuis des années ; tendinite de l''épaule d''un peintre.'
+  indice: Brutal ou progressif ?
+  etapes:
+  - type: methode
+    titre: Aigus
+    texte: Lumbago, entorse.
+  - type: methode
+    titre: Chroniques
+    texte: Canal carpien, varices, tendinite de l'épaule.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux atteintes aiguës, trois chroniques.</mark>
+- titre: Les bons gestes suffisent
+  difficulte: 2
+  type: piege
+  enonce: 'Un chef d''entrepôt affirme : « J''ai formé tout le monde aux gestes et postures, je n''ai rien d''autre à faire. » Corrige.'
+  indice: Principes généraux de prévention.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Commencer et finir par la formation.
+  - type: methode
+    titre: Priorité
+    texte: Il faut d'abord supprimer ou réduire la manutention (convoyeur, charges plus légères, hauteur de prise).
+  - type: methode
+    titre: Ensuite
+    texte: Aides techniques et organisation, puis protections individuelles et formation en complément.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La formation complète la prévention, elle ne remplace pas l'aménagement du poste.</mark>
+- titre: Atteinte de la colonne
+  difficulte: 3
+  type: bac
+  enonce: Après des années à porter des sacs de plâtre, un plaquiste ressent une douleur lombaire qui descend dans la jambe gauche. L'IRM montre que le noyau d'un disque lombaire est sorti et appuie sur un nerf. Nomme l'atteinte, explique son mécanisme et propose une mesure à chaque niveau de prévention.
+  indice: Disque, nerf, hiérarchie.
+  etapes:
+  - type: methode
+    titre: Atteinte
+    texte: Hernie discale lombaire avec sciatique.
+  - type: methode
+    titre: Mécanisme
+    texte: Les flexions répétées dos rond sous charge fissurent l'anneau fibreux ; le noyau sort et comprime le nerf sciatique.
+  - type: methode
+    titre: Réduction
+    texte: Sacs plus légers, livraison au plus près du chantier.
+  - type: methode
+    titre: Collective
+    texte: Monte-matériaux, chariot, travail à deux.
+  - type: methode
+    titre: Individuelle et formation
+    texte: Chaussures de sécurité ; formation PRAP, dos droit, jambes fléchies, pas de torsion.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Une atteinte chronique se prévient en réduisant la charge avant d'apprendre à la porter.</mark>

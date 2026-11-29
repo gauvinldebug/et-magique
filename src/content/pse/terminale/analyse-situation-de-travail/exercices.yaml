@@ -1,0 +1,79 @@
+exercices:
+- titre: Prescrit ou réel ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe : « Utiliser le transpalette pour les charges de plus de 15 kg » ; l''opérateur porte les sacs à la main car le transpalette est en panne ; « Faire une pause de 10 minutes toutes les 2 heures » ; l''équipe saute la pause pour finir à temps.'
+  indice: Ce qui est demandé ou ce qui est fait.
+  etapes:
+  - type: methode
+    titre: Prescrit
+    texte: Consigne du transpalette ; pause prévue.
+  - type: methode
+    titre: Réel
+    texte: Port à la main ; pause sautée.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''écart montre des contraintes : matériel en panne, délais trop courts.</mark>'
+- titre: Classer les déterminants
+  difficulte: 2
+  type: methode
+  enonce: 'Un caissier souffre du poignet droit. Classe ces éléments selon les composantes : il a 55 ans ; il passe 1 200 articles par heure ; le scanner est placé trop loin ; la caisse est dans un courant d''air ; il n''y a pas de rotation entre les postes.'
+  indice: Opérateur, activité, matériel, milieu, organisation.
+  etapes:
+  - type: methode
+    titre: Opérateur
+    texte: 55 ans.
+  - type: methode
+    titre: Activité
+    texte: '1 200 articles par heure : gestes répétés.'
+  - type: methode
+    titre: Matériel
+    texte: Scanner mal placé.
+  - type: methode
+    titre: Milieu
+    texte: Courant d'air.
+  - type: methode
+    titre: Organisation
+    texte: Pas de rotation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq déterminants pour un même effet.</mark>
+- titre: Trouver un coupable
+  difficulte: 2
+  type: piege
+  enonce: 'Après plusieurs douleurs de dos dans un atelier, un responsable conclut : « Les salariés ne respectent pas les consignes de manutention, c''est leur faute. » Corrige la démarche.'
+  indice: Écart prescrit / réel.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Chercher un coupable au lieu de comprendre l'écart.
+  - type: methode
+    titre: Démarche
+    texte: Observer le travail réel pour savoir pourquoi les consignes ne sont pas appliquées (matériel absent, délais, espace).
+  - type: methode
+    titre: Causes
+    texte: Relier les douleurs à l'ensemble des déterminants.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'analyse ergonomique cherche les causes, pas les fautes.</mark>
+- titre: Analyse complète
+  difficulte: 3
+  type: bac
+  enonce: 'Un mécanicien répare des véhicules sous un pont élévateur qu''il règle trop haut pour gagner du temps ; il travaille bras levés et tête en arrière plusieurs heures par jour. Il souffre des épaules et des cervicales. Mène l''analyse : écart prescrit/réel, composantes, causes, mesures hiérarchisées.'
+  indice: Méthode du module.
+  etapes:
+  - type: methode
+    titre: Écart
+    texte: La procédure prévoit un réglage du pont à la hauteur de travail ; en réalité il ne le règle pas pour aller plus vite.
+  - type: methode
+    titre: Composantes
+    texte: Opérateur grand, expérimenté ; tâche de réparation sous caisse ; pont, outils lourds ; atelier ; nombre de véhicules imposé par jour.
+  - type: methode
+    titre: Causes
+    texte: 'Posture bras levés, outils lourds, pression du nombre de véhicules : effet multifactoriel.'
+  - type: methode
+    titre: Mesures
+    texte: Réglage rapide du pont et outils plus légers (réduction) ; planning réaliste, alternance des tâches (organisation) ; formation PRAP.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Agir sur le temps disponible et le matériel rend la bonne pratique possible.</mark>

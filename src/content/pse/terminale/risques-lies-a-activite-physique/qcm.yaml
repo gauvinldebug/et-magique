@@ -1,0 +1,37 @@
+questions:
+- question: 'Les vertèbres les plus sollicitées lors du port de charges sont :'
+  choix:
+  - les lombaires
+  - les cervicales
+  - le coccyx
+  - les dorsales hautes
+  bonne: 0
+  explication: Bas du dos.
+  revoir: cours
+- question: 'La sciatique est due à :'
+  choix:
+  - la compression d'un nerf
+  - une fracture du bras
+  - une tendinite de l'épaule
+  - une varice
+  bonne: 0
+  explication: Souvent par une hernie discale.
+  revoir: cours
+- question: 'Le syndrome du canal carpien touche :'
+  choix:
+  - le poignet
+  - le genou
+  - le dos
+  - la cheville
+  bonne: 0
+  explication: Compression d'un nerf.
+  revoir: cours
+- question: 'Pour porter une charge, il faut :'
+  choix:
+  - la rapprocher du corps et plier les jambes
+  - la tenir bras tendus
+  - garder les jambes tendues
+  - tourner le buste
+  bonne: 0
+  explication: Principes d'économie d'effort.
+  revoir: cours

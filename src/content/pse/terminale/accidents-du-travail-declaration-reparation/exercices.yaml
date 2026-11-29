@@ -1,0 +1,79 @@
+exercices:
+- titre: Qui fait quoi ?
+  difficulte: 1
+  type: application
+  enonce: 'Associe chaque action à son auteur : déclarer l''accident à la CPAM ; établir le certificat médical initial ; informer l''employeur ; déclarer une maladie professionnelle ; décider de la reconnaissance.'
+  indice: Victime, employeur, médecin, CPAM.
+  etapes:
+  - type: methode
+    titre: Employeur
+    texte: Déclare l'accident à la CPAM.
+  - type: methode
+    titre: Médecin
+    texte: Établit le certificat médical initial.
+  - type: methode
+    titre: Victime
+    texte: Informe l'employeur ; déclare la maladie professionnelle.
+  - type: methode
+    titre: CPAM
+    texte: Décide de la reconnaissance.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque acteur a son rôle et son délai.</mark>
+- titre: Calcul des indemnités
+  difficulte: 2
+  type: methode
+  enonce: Le salaire journalier de base de Samia est de 80 €. Elle est arrêtée 40 jours après un accident du travail. Calcule ses indemnités journalières (sans complément de l'employeur).
+  indice: 60 % puis 80 %.
+  etapes:
+  - type: calcul
+    titre: 28 premiers jours
+    texte: 80 × 0,60 = 48 € ; 48 × 28 = 1 344 €.
+  - type: calcul
+    titre: 12 jours suivants
+    texte: 80 × 0,80 = 64 € ; 64 × 12 = 768 €.
+  - type: calcul
+    titre: Total
+    texte: 1 344 + 768 = 2 112 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 112 € d'indemnités journalières (le jour de l'accident est payé par l'employeur).</mark>
+- titre: L'employeur déclare tout ?
+  difficulte: 2
+  type: piege
+  enonce: Un salarié atteint d'une tendinite de l'épaule due à son travail attend que son employeur déclare la maladie professionnelle. A-t-il raison ?
+  indice: Qui déclare une MP ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Croire que l'employeur déclare la maladie professionnelle.
+  - type: methode
+    titre: Règle
+    texte: C'est la victime qui déclare à la CPAM, avec un certificat médical initial.
+  - type: methode
+    titre: Délai
+    texte: Dans les 15 jours après l'arrêt, au plus tard deux ans après avoir été informée du lien avec le travail.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il doit faire lui-même la démarche.</mark>
+- titre: Responsabilités
+  difficulte: 3
+  type: bac
+  enonce: Un employeur a retiré le carter de protection d'une presse pour accélérer la production. Une salariée y perd deux doigts. Présente la procédure de déclaration, la réparation et les responsabilités de l'employeur.
+  indice: AT, rente, civile, pénale.
+  etapes:
+  - type: methode
+    titre: Déclaration
+    texte: Information de l'employeur, feuille d'accident, certificat médical initial, déclaration à la CPAM sous 48 heures.
+  - type: methode
+    titre: Réparation
+    texte: 'Soins sans frais, indemnités journalières, puis taux d''incapacité permanente : capital ou rente selon le taux.'
+  - type: methode
+    titre: Responsabilité civile
+    texte: 'Faute inexcusable probable : il connaissait le danger ; rente majorée et indemnisation des autres préjudices.'
+  - type: methode
+    titre: Responsabilité pénale
+    texte: 'Blessures involontaires et infraction aux règles de sécurité : amende, voire prison.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Supprimer une protection engage lourdement l'employeur.</mark>

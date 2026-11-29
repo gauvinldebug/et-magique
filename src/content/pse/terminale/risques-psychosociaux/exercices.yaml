@@ -1,0 +1,76 @@
+exercices:
+- titre: Interne ou externe ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe : un client menace une agente de guichet ; un chef humilie chaque jour un apprenti devant l''équipe ; un patient frappe une infirmière ; un collègue fait des remarques sexistes répétées.'
+  indice: Qui exerce la violence ?
+  etapes:
+  - type: methode
+    titre: Externes
+    texte: Client qui menace, patient qui frappe.
+  - type: methode
+    titre: Internes
+    texte: Chef qui humilie (harcèlement moral possible), collègue sexiste (agissements sexistes).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux violences externes, deux internes.</mark>
+- titre: Repérer les facteurs
+  difficulte: 2
+  type: methode
+  enonce: Une aide à domicile enchaîne 12 interventions par jour sans temps de trajet prévu, s'occupe de personnes en fin de vie, ne peut pas modifier son planning et n'a jamais de retour de sa hiérarchie. Identifie quatre familles de facteurs.
+  indice: Six familles.
+  etapes:
+  - type: methode
+    titre: Intensité
+    texte: 12 interventions sans temps de trajet.
+  - type: methode
+    titre: Exigences émotionnelles
+    texte: Accompagnement de personnes en fin de vie.
+  - type: methode
+    titre: Manque d'autonomie
+    texte: Planning imposé.
+  - type: methode
+    titre: Rapports sociaux
+    texte: Absence de soutien et de reconnaissance.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Facteurs multiples, qui se cumulent.</mark>
+- titre: Une formation suffit ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un directeur dit : « Mes salariés sont stressés ; je leur offre un stage de relaxation et le problème est réglé. » Corrige.'
+  indice: Niveaux de prévention.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Ne proposer qu'une mesure secondaire.
+  - type: methode
+    titre: Limite
+    texte: La relaxation aide à faire face, mais ne supprime pas les causes.
+  - type: methode
+    titre: Primaire
+    texte: 'Il faut agir sur l''organisation : charge, effectifs, autonomie, reconnaissance.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La prévention primaire doit passer en premier.</mark>
+- titre: Harcèlement
+  difficulte: 3
+  type: bac
+  enonce: Lina, vendeuse, reçoit depuis trois mois des messages à connotation sexuelle de son responsable, qui menace de ne pas renouveler son contrat si elle en parle. Qualifie la situation, indique les conséquences possibles sur sa santé, ses droits et les interlocuteurs qu'elle peut solliciter.
+  indice: Harcèlement sexuel, protection.
+  etapes:
+  - type: methode
+    titre: Qualification
+    texte: 'Harcèlement sexuel : propos répétés à connotation sexuelle, aggravés par un abus d''autorité.'
+  - type: methode
+    titre: Conséquences
+    texte: Anxiété, troubles du sommeil, dépression, peur d'aller travailler.
+  - type: methode
+    titre: Droits
+    texte: Le harcèlement est interdit et constitue un délit ; elle est protégée contre toute sanction si elle le dénonce de bonne foi.
+  - type: methode
+    titre: Interlocuteurs
+    texte: Référent harcèlement, élus du CSE, médecin du travail, inspection du travail, Défenseur des droits, dépôt de plainte.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Elle peut agir sans risque pour son emploi ; l'employeur doit faire cesser les faits.</mark>

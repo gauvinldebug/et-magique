@@ -1,0 +1,70 @@
+exercices:
+- titre: Classer les sources
+  difficulte: 1
+  type: application
+  enonce: 'Classe : charbon, vent, uranium, bois issu de forêts gérées, gaz naturel, soleil, chaleur du sous-sol, pétrole.'
+  indice: Stock ou flux ?
+  etapes:
+  - type: methode
+    titre: Non renouvelables
+    texte: Charbon, uranium, gaz naturel, pétrole.
+  - type: methode
+    titre: Renouvelables
+    texte: Vent, bois de forêts gérées, soleil, géothermie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre non renouvelables, quatre renouvelables.</mark>
+- titre: Économie de chauffage
+  difficulte: 2
+  type: methode
+  enonce: Un ménage dépense 1 200 € par an de chauffage à 22 °C. Chaque degré en moins fait économiser environ 7 %. Estime l'économie en passant à 19 °C.
+  indice: 3 degrés.
+  etapes:
+  - type: calcul
+    titre: Baisse
+    texte: 22 − 19 = 3 °C, soit environ 3 × 7 = 21 %.
+  - type: calcul
+    titre: Économie
+    texte: 1 200 × 0,21 = 252 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 250 € par an, et autant de CO₂ en moins.</mark>
+- titre: Le nucléaire est renouvelable ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève affirme : « Le nucléaire n''émet presque pas de CO₂, donc c''est une énergie renouvelable. » Corrige.'
+  indice: Deux critères différents.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre faible émission de CO₂ et caractère renouvelable.
+  - type: methode
+    titre: Renouvelable
+    texte: Une source est renouvelable si elle ne s'épuise pas à notre échelle de temps.
+  - type: methode
+    titre: Uranium
+    texte: 'C''est un minerai en quantité limitée : le nucléaire est non renouvelable, mais bas carbone.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Bas carbone ne veut pas dire renouvelable.</mark>
+- titre: Bilan d'un ménage
+  difficulte: 3
+  type: bac
+  enonce: Une famille habite une maison mal isolée chauffée au fioul et fait chaque jour 40 km en voiture pour aller travailler. Identifie deux postes de consommation, deux conséquences sur l'environnement ou la santé, une mesure collective et deux gestes individuels.
+  indice: Logement et transport.
+  etapes:
+  - type: methode
+    titre: Postes
+    texte: Chauffage au fioul ; transport en voiture.
+  - type: methode
+    titre: Conséquences
+    texte: Émissions de CO₂ qui renforcent l'effet de serre ; pollution de l'air (particules, oxydes d'azote) qui aggrave les maladies respiratoires.
+  - type: methode
+    titre: Mesure collective
+    texte: Aides à la rénovation énergétique et au remplacement de la chaudière au fioul ; développement des transports en commun.
+  - type: methode
+    titre: Gestes individuels
+    texte: Chauffer à 19 °C, isoler les combles, covoiturer ou prendre le train.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Réduire la consommation combine choix collectifs et gestes quotidiens.</mark>
