@@ -1,0 +1,37 @@
+questions:
+- question: Si l'hôtel annule une réservation garantie par des arrhes, il rembourse…
+  choix:
+  - le double des arrhes
+  - les arrhes seulement
+  - rien
+  - la moitié
+  bonne: 0
+  explication: Règle des arrhes.
+  revoir: cours
+- question: La fiche individuelle de police concerne…
+  choix:
+  - les clients étrangers
+  - tous les clients
+  - les clients d'affaires
+  - les mineurs uniquement
+  bonne: 0
+  explication: Formalité d'arrivée.
+  revoir: cours
+- question: La taxe de séjour est fixée par…
+  choix:
+  - la commune
+  - l'hôtel
+  - l'Union européenne
+  - le client
+  bonne: 0
+  explication: Taxe locale.
+  revoir: cours
+- question: Un moment de vérité est…
+  choix:
+  - un contact où le client juge l'établissement
+  - une erreur de facture
+  - un contrôle sanitaire
+  - une réunion du personnel
+  bonne: 0
+  explication: Parcours client.
+  revoir: cours

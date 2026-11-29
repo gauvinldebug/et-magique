@@ -1,0 +1,37 @@
+questions:
+- question: Un déjeuner rapide à la cantine relève de la fonction…
+  choix:
+  - nutrition
+  - loisirs
+  - affaires
+  - festive
+  bonne: 0
+  explication: Se nourrir.
+  revoir: cours
+- question: Le repas gastronomique des Français est inscrit au patrimoine immatériel de l'Unesco depuis…
+  choix:
+  - '2010'
+  - '1990'
+  - '2020'
+  - '1960'
+  bonne: 0
+  explication: Reconnaissance internationale.
+  revoir: cours
+- question: Le snacking désigne…
+  choix:
+  - le fait de manger rapidement, à toute heure
+  - un menu en sept services
+  - une technique de cuisson
+  - un label de qualité
+  bonne: 0
+  explication: Tendance.
+  revoir: cours
+- question: Une tendance alimentaire durable actuelle est…
+  choix:
+  - la place croissante du végétal
+  - la disparition des légumes
+  - l'allongement du repas du midi
+  - la fin des formules
+  bonne: 0
+  explication: Évolution.
+  revoir: cours

@@ -1,0 +1,37 @@
+questions:
+- question: Le camembert de Normandie est une pâte…
+  choix:
+  - molle à croûte fleurie
+  - pressée cuite
+  - persillée
+  - molle à croûte lavée
+  bonne: 0
+  explication: Moisissures blanches.
+  revoir: cours
+- question: Le roquefort est fabriqué avec du lait…
+  choix:
+  - de brebis
+  - de vache
+  - de chèvre
+  - de bufflonne
+  bonne: 0
+  explication: AOP.
+  revoir: cours
+- question: L'affinage est…
+  choix:
+  - la maturation du fromage en cave
+  - l'ajout de présure
+  - le moulage
+  - la pasteurisation
+  bonne: 0
+  explication: Dernière étape.
+  revoir: cours
+- question: Sur un plateau, on conseille de déguster…
+  choix:
+  - du plus doux au plus fort
+  - du plus fort au plus doux
+  - au hasard
+  - seulement les chèvres
+  bonne: 0
+  explication: Ordre.
+  revoir: cours

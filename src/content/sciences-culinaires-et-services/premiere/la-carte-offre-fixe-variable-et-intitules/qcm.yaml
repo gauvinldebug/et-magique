@@ -1,0 +1,37 @@
+questions:
+- question: Une offre mixte associe…
+  choix:
+  - une offre fixe et une offre variable
+  - deux menus identiques
+  - une carte et une facture
+  - le bar et la cuisine
+  bonne: 0
+  explication: Repères et nouveauté.
+  revoir: cours
+- question: Un bon intitulé indique en priorité…
+  choix:
+  - le produit, sa cuisson et sa garniture
+  - le nom du serveur
+  - le prix d'achat
+  - la recette complète
+  bonne: 0
+  explication: Clarté.
+  revoir: cours
+- question: Le plat du jour relève de l'offre…
+  choix:
+  - variable
+  - fixe
+  - interdite
+  - industrielle
+  bonne: 0
+  explication: Change.
+  revoir: cours
+- question: Concentrer tous les plats sur le grill pose un problème…
+  choix:
+  - de charge d'un poste et de variété
+  - de TVA
+  - de licence
+  - d'affichage
+  bonne: 0
+  explication: Équilibre.
+  revoir: cours

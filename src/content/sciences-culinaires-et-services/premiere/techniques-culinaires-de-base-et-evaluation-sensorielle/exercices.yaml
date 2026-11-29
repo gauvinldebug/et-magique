@@ -1,0 +1,70 @@
+exercices:
+- titre: Nommer le mode de cuisson
+  difficulte: 1
+  type: application
+  enonce: 'Classe : a) poulet rôti ; b) pot-au-feu démarré à l''eau froide ; c) navarin d''agneau ; d) pavé de saumon poêlé.'
+  indice: Concentration, expansion, mixte.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Concentration.
+  - type: methode
+    titre: b
+    texte: Expansion.
+  - type: methode
+    titre: c
+    texte: Mixte.
+  - type: methode
+    titre: d
+    texte: Concentration.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Concentration, expansion, mixte, concentration.</mark>
+- titre: Choisir la cuisson
+  difficulte: 2
+  type: methode
+  enonce: 'Quelle cuisson pour : un paleron de bœuf riche en collagène ; un filet de bœuf ?'
+  indice: Tendre ou ferme.
+  etapes:
+  - type: methode
+    titre: Paleron
+    texte: 'Cuisson longue et humide : braisage ou bourguignon.'
+  - type: methode
+    titre: Filet
+    texte: 'Cuisson rapide par concentration : rôti ou poêlé.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Paleron braisé, filet rôti ou poêlé.</mark>
+- titre: Fond maison ou semi-élaboré
+  difficulte: 2
+  type: bac
+  enonce: Une brasserie hésite entre préparer son fond brun et acheter un fond déshydraté. Compare.
+  indice: Temps, coût, goût, régularité.
+  etapes:
+  - type: methode
+    titre: Maison
+    texte: Goût personnel, valorisation des os et parures, mais temps de cuisson long, place et personnel.
+  - type: methode
+    titre: Semi-élaboré
+    texte: Rapide, régulier, stockage facile, mais goût standard et coût d'achat.
+  - type: methode
+    titre: Compromis
+    texte: 'Fond déshydraté amélioré par un jus maison : assemblage d''opportunité.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le choix dépend du concept, du personnel et de l'image voulue.</mark>
+- titre: La pâte qui rétrécit
+  difficulte: 2
+  type: piege
+  enonce: Un fond de tarte en pâte brisée se rétracte à la cuisson. Le commis accuse le four. Quelle est la cause probable ?
+  indice: Travail de la pâte.
+  etapes:
+  - type: methode
+    titre: Cause
+    texte: 'Pâte trop travaillée : le gluten se développe et la rend élastique.'
+  - type: methode
+    titre: Prévention
+    texte: Mélanger rapidement, laisser reposer au froid avant d'étaler et de cuire.
+  - type: conc
+    titre: Correction
+    texte: '<mark>C''est le travail de la pâte, pas le four : moins pétrir et laisser reposer.</mark>'

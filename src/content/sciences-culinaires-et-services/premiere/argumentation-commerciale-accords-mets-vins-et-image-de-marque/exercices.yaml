@@ -1,0 +1,67 @@
+exercices:
+- titre: Classer les étapes CAP
+  difficulte: 1
+  type: application
+  enonce: 'Pour un saumon : a) « Il est fondant et peu gras » ; b) « Saumon de Norvège Label Rouge » ; c) « C''est un pavé de saumon cuit à l''unilatéral ». Associe chaque phrase à C, A ou P.'
+  indice: Ce qu'il est, ce qu'il apporte, ce qui le prouve.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Avantage pour le client.
+  - type: methode
+    titre: b
+    texte: 'Preuve : le label.'
+  - type: methode
+    titre: c
+    texte: 'Caractéristique : le produit et sa cuisson.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>a = Avantage, b = Preuve, c = Caractéristique.</mark>
+- titre: Calculer le ticket moyen
+  difficulte: 2
+  type: methode
+  enonce: Un soir, 80 couverts réalisent 3 360 € de chiffre d'affaires. Grâce aux propositions de desserts et de cafés, le lendemain 80 couverts réalisent 3 680 €. Calcule les deux tickets moyens et l'écart.
+  indice: Chiffre d'affaires / couverts.
+  etapes:
+  - type: calcul
+    titre: Jour 1
+    texte: 3 360 / 80 = 42 €.
+  - type: calcul
+    titre: Jour 2
+    texte: 3 680 / 80 = 46 €.
+  - type: calcul
+    titre: Écart
+    texte: 46 − 42 = 4 € par couvert.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le ticket moyen passe de 42 € à 46 €, soit 4 € de plus par client.</mark>
+- titre: Proposer un accord
+  difficulte: 2
+  type: bac
+  enonce: Un client commande un plateau de fromages avec un roquefort et un comté, puis demande un vin. Propose deux accords et justifie.
+  indice: Contraste salé-sucré, accord régional ou d'harmonie.
+  etapes:
+  - type: methode
+    titre: Roquefort
+    texte: 'Accord de contraste : un vin doux (Sauternes ou vin doux naturel) équilibre le sel et la puissance du bleu.'
+  - type: methode
+    titre: Comté
+    texte: 'Accord régional : un vin jaune ou un savagnin du Jura.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Vin liquoreux pour le roquefort, vin du Jura pour le comté.</mark>
+- titre: Le conseil trop insistant
+  difficulte: 2
+  type: piege
+  enonce: Un serveur propose systématiquement la bouteille la plus chère de la carte pour « faire du chiffre ». Explique pourquoi c'est une erreur.
+  indice: Satisfaction, fidélité, image.
+  etapes:
+  - type: methode
+    titre: Client
+    texte: La proposition ne correspond pas forcément à ses goûts ni à son budget ; il se sent piégé.
+  - type: methode
+    titre: Établissement
+    texte: Gain ponctuel, mais perte de confiance, avis négatifs, client qui ne revient pas.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le conseil doit partir des besoins du client ; c'est la fidélité qui fait le chiffre d'affaires durable.</mark>

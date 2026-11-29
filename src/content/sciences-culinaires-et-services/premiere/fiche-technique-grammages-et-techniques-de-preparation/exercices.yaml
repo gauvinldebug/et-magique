@@ -1,0 +1,58 @@
+exercices:
+- titre: Calculer un coefficient
+  difficulte: 1
+  type: application
+  enonce: Une fiche de mousse au chocolat est prévue pour 8 portions. Quel coefficient pour 52 portions ?
+  indice: Voulu ÷ fiche.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 52 ÷ 8 = 6,5.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Coefficient de 6,5.</mark>
+- titre: Feuille de grammage
+  difficulte: 2
+  type: methode
+  enonce: 'Grammage : 160 g de filet de poulet net par personne. Rendement des filets après parage : 90 %. Quantité brute à commander pour 60 couverts ?'
+  indice: Net, puis brut.
+  etapes:
+  - type: calcul
+    titre: Net
+    texte: 60 × 160 = 9 600 g = 9,6 kg.
+  - type: calcul
+    titre: Brut
+    texte: 9,6 ÷ 0,90 ≈ 10,7 kg.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 10,7 kg de filets bruts.</mark>
+- titre: Coût par portion
+  difficulte: 2
+  type: bac
+  enonce: Une fiche pour 10 portions coûte 32,50 € en ingrédients. Calcule le coût par portion, puis le coût total pour 45 portions.
+  indice: Diviser puis multiplier.
+  etapes:
+  - type: calcul
+    titre: Par portion
+    texte: 32,50 ÷ 10 = 3,25 €.
+  - type: calcul
+    titre: 45 portions
+    texte: 3,25 × 45 = 146,25 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>3,25 € par portion ; 146,25 € pour 45 portions.</mark>
+- titre: Multiplier le sel
+  difficulte: 2
+  type: piege
+  enonce: Pour passer d'une soupe de 10 à 100 portions, un commis multiplie par 10 les quantités, le sel et le temps de cuisson. Que lui dire ?
+  indice: Ajustements.
+  etapes:
+  - type: methode
+    titre: Sel
+    texte: L'assaisonnement se rectifie au goût, progressivement.
+  - type: methode
+    titre: Cuisson
+    texte: Le temps n'est pas proportionnel ; on contrôle la cuisson.
+  - type: conc
+    titre: Correction
+    texte: <mark>Seules les quantités d'ingrédients se multiplient ; sel et cuisson s'ajustent.</mark>

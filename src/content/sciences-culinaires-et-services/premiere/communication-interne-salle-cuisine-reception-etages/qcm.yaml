@@ -1,0 +1,37 @@
+questions:
+- question: Le passe est…
+  choix:
+  - le comptoir où les plats sont contrôlés et remis à la salle
+  - la porte d'entrée
+  - la caisse
+  - la réserve
+  bonne: 0
+  explication: Lieu de liaison.
+  revoir: cours
+- question: Une recouche est…
+  choix:
+  - une chambre occupée qui doit être refaite
+  - une chambre en panne
+  - un départ
+  - un lit supplémentaire
+  bonne: 0
+  explication: État des chambres.
+  revoir: cours
+- question: Le briefing d'avant-service sert à…
+  choix:
+  - partager les informations utiles au service
+  - encaisser les clients
+  - faire l'inventaire
+  - recruter
+  bonne: 0
+  explication: Préparation.
+  revoir: cours
+- question: Un client de l'hôtel qui dîne au restaurant peut…
+  choix:
+  - faire porter la note sur sa chambre
+  - ne jamais payer
+  - payer au bar seulement
+  - payer au fournisseur
+  bonne: 0
+  explication: Facturation.
+  revoir: cours

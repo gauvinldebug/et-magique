@@ -1,0 +1,67 @@
+exercices:
+- titre: Reconnaître les signes
+  difficulte: 1
+  type: application
+  enonce: 'Que garantit : a) un poulet Label Rouge ; b) un fromage AOP ; c) des carottes AB ?'
+  indice: Qualité, origine, mode de production.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Une qualité supérieure.
+  - type: methode
+    titre: b
+    texte: Une origine et un savoir-faire, toutes étapes dans l'aire.
+  - type: methode
+    titre: c
+    texte: Un mode de production biologique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Qualité supérieure, origine, mode de production.</mark>
+- titre: Choisir un circuit
+  difficulte: 2
+  type: methode
+  enonce: Un bistrot de village veut mettre en avant des légumes locaux. Quel circuit choisir, avec quel avantage et quelle contrainte ?
+  indice: Circuit court.
+  etapes:
+  - type: methode
+    titre: Circuit
+    texte: Achat direct au maraîcher voisin.
+  - type: methode
+    titre: Avantage
+    texte: Fraîcheur, saison, argument commercial.
+  - type: methode
+    titre: Contrainte
+    texte: 'Volumes et variétés limités : adapter la carte à ce qui est disponible.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Circuit court, avec une carte souple selon la récolte.</mark>
+- titre: Adapter au concept
+  difficulte: 2
+  type: bac
+  enonce: Pour une tarte aux pommes, compare les choix d'un restaurant traditionnel et d'une chaîne de cafétérias.
+  indice: Degré d'élaboration, coût, régularité.
+  etapes:
+  - type: methode
+    titre: Traditionnel
+    texte: 'Pommes de saison épluchées sur place, pâte maison : saveur, coût de main-d''œuvre.'
+  - type: methode
+    titre: Cafétéria
+    texte: 'Pâte prête à l''emploi, compote ou pommes en tranches de 4e ou 5e gamme : régularité, rapidité.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Produits bruts en traditionnel, produits élaborés en cafétéria, selon le concept et le prix.</mark>
+- titre: IGP donc local
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève affirme : « Un produit IGP est forcément fait avec des matières premières locales. » Corrige.'
+  indice: Étapes exigées.
+  etapes:
+  - type: methode
+    titre: IGP
+    texte: Au moins une étape (production, transformation ou élaboration) dans l'aire géographique.
+  - type: methode
+    titre: Conséquence
+    texte: La matière première peut venir d'ailleurs selon le cahier des charges.
+  - type: conc
+    titre: Correction
+    texte: <mark>C'est l'AOP qui exige toutes les étapes dans l'aire, pas l'IGP.</mark>

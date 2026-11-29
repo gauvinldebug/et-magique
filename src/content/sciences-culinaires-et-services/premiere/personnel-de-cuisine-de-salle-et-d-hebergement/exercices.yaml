@@ -1,0 +1,70 @@
+exercices:
+- titre: Qui fait quoi ?
+  difficulte: 1
+  type: application
+  enonce: 'Associe : préparations froides et entrées ; conseil sur les vins ; contrôle des chambres ; légumes et garnitures.'
+  indice: Postes de la brigade.
+  etapes:
+  - type: methode
+    titre: Froid
+    texte: Garde-manger.
+  - type: methode
+    titre: Vins
+    texte: Sommelier.
+  - type: methode
+    titre: Chambres
+    texte: Gouvernante d'étage.
+  - type: methode
+    titre: Légumes
+    texte: Entremétier.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Garde-manger, sommelier, gouvernante, entremétier.</mark>
+- titre: Lire une annonce
+  difficulte: 2
+  type: methode
+  enonce: 'Annonce : « Chef de rang, restaurant d''hôtel 4 étoiles, anglais courant, deux ans d''expérience, CDI, 39 h. » Relève les exigences.'
+  indice: Compétences et conditions.
+  etapes:
+  - type: methode
+    titre: Poste
+    texte: 'Chef de rang : service d''un rang, conseil, encadrement d''un commis.'
+  - type: methode
+    titre: Exigences
+    texte: Expérience de deux ans, anglais courant, niveau de service d'un établissement 4 étoiles.
+  - type: methode
+    titre: Conditions
+    texte: CDI à 39 heures (heures supplémentaires majorées).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Expérience, langue et savoir-être de haut niveau pour un poste stable.</mark>
+- titre: Comparer deux organisations
+  difficulte: 2
+  type: bac
+  enonce: Explique pourquoi une cuisine centrale qui régénère des plats de 5e gamme emploie moins de cuisiniers qualifiés qu'un restaurant traditionnel.
+  indice: Concept de fabrication.
+  etapes:
+  - type: methode
+    titre: Produits
+    texte: 'Les plats arrivent déjà cuisinés : la transformation est faite chez le fournisseur.'
+  - type: methode
+    titre: Tâches
+    texte: 'Régénération, portionnement, dressage : tâches polyvalentes et moins spécialisées.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une partie du travail est externalisée chez les fournisseurs : l''équipe est réduite et polyvalente.</mark>'
+- titre: L'extra intérimaire
+  difficulte: 2
+  type: piege
+  enonce: Un élève affirme que l'extra embauché pour un mariage est salarié de l'agence d'intérim. Corrige.
+  indice: Qui est l'employeur ?
+  etapes:
+  - type: methode
+    titre: Extra
+    texte: Il signe un contrat ponctuel directement avec l'établissement.
+  - type: methode
+    titre: Intérimaire
+    texte: Il est salarié de l'agence, qui le met à disposition.
+  - type: conc
+    titre: Correction
+    texte: <mark>L'extra est salarié de l'établissement, pas de l'agence.</mark>

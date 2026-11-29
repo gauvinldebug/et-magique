@@ -1,0 +1,70 @@
+exercices:
+- titre: Associer cépage et région
+  difficulte: 1
+  type: application
+  enonce: 'Associe : chenin, syrah, merlot, riesling, pinot noir.'
+  indice: Régions viticoles.
+  etapes:
+  - type: methode
+    titre: Chenin
+    texte: Val de Loire.
+  - type: methode
+    titre: Syrah
+    texte: Vallée du Rhône (nord).
+  - type: methode
+    titre: Merlot
+    texte: Bordeaux.
+  - type: methode
+    titre: Riesling
+    texte: Alsace.
+  - type: methode
+    titre: Pinot noir
+    texte: Bourgogne (et Alsace, Champagne).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Loire, Rhône, Bordeaux, Alsace, Bourgogne.</mark>
+- titre: Prix de vente
+  difficulte: 2
+  type: methode
+  enonce: Un Sancerre blanc acheté 11 € HT, coefficient 2,8. Calcule le prix de vente TTC.
+  indice: HT puis TVA à 20 %.
+  etapes:
+  - type: calcul
+    titre: HT
+    texte: 11 × 2,8 = 30,80 €.
+  - type: calcul
+    titre: TTC
+    texte: 30,80 × 1,20 = 36,96 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 37 € TTC.</mark>
+- titre: Expliquer à un client
+  difficulte: 2
+  type: bac
+  enonce: Un client demande pourquoi son Saint-Émilion est « plus rond » qu'un Pauillac. Explique simplement.
+  indice: Cépages dominants.
+  etapes:
+  - type: methode
+    titre: Saint-Émilion
+    texte: 'Rive droite : le merlot domine, cépage souple et fruité.'
+  - type: methode
+    titre: Pauillac
+    texte: 'Rive gauche : le cabernet sauvignon domine, plus tannique et structuré.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La différence vient surtout des cépages dominants : merlot rond contre cabernet sauvignon plus tannique.</mark>'
+- titre: Le blanc de noirs
+  difficulte: 2
+  type: piege
+  enonce: Un élève affirme qu'un vin blanc ne peut être fait qu'avec du raisin blanc. Corrige.
+  indice: D'où vient la couleur ?
+  etapes:
+  - type: methode
+    titre: Couleur
+    texte: Les pigments sont dans la peau ; le jus de la plupart des raisins noirs est incolore.
+  - type: methode
+    titre: Technique
+    texte: En pressant sans macération, on obtient un jus clair.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Faux : on peut faire du blanc avec des raisins noirs (« blanc de noirs »).</mark>'

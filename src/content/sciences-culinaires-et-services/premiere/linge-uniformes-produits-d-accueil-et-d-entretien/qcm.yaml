@@ -1,0 +1,37 @@
+questions:
+- question: Le polycoton est apprécié parce qu'il…
+  choix:
+  - sèche vite et se repasse facilement
+  - est plus absorbant que le coton
+  - est le tissu le plus noble
+  - ne s'use jamais
+  bonne: 0
+  explication: Entretien.
+  revoir: cours
+- question: Un désinfectant sert à…
+  choix:
+  - détruire les micro-organismes
+  - enlever le calcaire
+  - parfumer
+  - colorer le linge
+  bonne: 0
+  explication: Produit d'entretien.
+  revoir: cours
+- question: Confier son linge à une blanchisserie est un traitement…
+  choix:
+  - externe
+  - interne
+  - mixte obligatoirement
+  - interdit
+  bonne: 0
+  explication: Sous-traitance.
+  revoir: cours
+- question: L'uniforme permet surtout au client…
+  choix:
+  - d'identifier le personnel et sa fonction
+  - de payer
+  - de réserver
+  - de choisir son vin
+  bonne: 0
+  explication: Relation client.
+  revoir: cours

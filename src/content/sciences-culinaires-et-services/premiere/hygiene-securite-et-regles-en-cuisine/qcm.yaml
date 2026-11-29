@@ -1,0 +1,37 @@
+questions:
+- question: Les plats maintenus chauds doivent être à…
+  choix:
+  - + 63 °C au moins
+  - + 40 °C
+  - + 10 °C
+  - + 100 °C exactement
+  bonne: 0
+  explication: Liaison chaude.
+  revoir: cours
+- question: Le refroidissement rapide fait passer de + 63 °C à + 10 °C en…
+  choix:
+  - moins de 2 heures
+  - moins de 24 heures
+  - exactement 6 heures
+  - plus de 4 heures
+  bonne: 0
+  explication: Règle de refroidissement.
+  revoir: cours
+- question: La marche en avant consiste à…
+  choix:
+  - faire progresser les produits du sale vers le propre sans retour
+  - servir les clients dans l'ordre
+  - cuire avant de laver
+  - avancer les commandes
+  bonne: 0
+  explication: Organisation des locaux.
+  revoir: cours
+- question: HACCP est une méthode…
+  choix:
+  - d'analyse des dangers et de maîtrise des points critiques
+  - de fixation des prix
+  - de recrutement
+  - de décoration
+  bonne: 0
+  explication: Sécurité des aliments.
+  revoir: cours

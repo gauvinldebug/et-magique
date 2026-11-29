@@ -1,0 +1,70 @@
+exercices:
+- titre: Classer les clients
+  difficulte: 1
+  type: application
+  enonce: a) Un club de randonnée de 30 personnes ; b) une consultante qui dort deux nuits pour une mission ; c) une famille en vacances ; d) une entreprise qui organise un séminaire.
+  indice: Individuel/groupe, loisirs/affaires.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Groupe loisirs.
+  - type: methode
+    titre: b
+    texte: Individuel affaires.
+  - type: methode
+    titre: c
+    texte: Individuel loisirs.
+  - type: methode
+    titre: d
+    texte: Groupe affaires.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Groupe loisirs, individuel affaires, individuel loisirs, groupe affaires.</mark>
+- titre: Repérer un besoin
+  difficulte: 2
+  type: methode
+  enonce: 'Une cliente demande : « Est-ce que la sauce contient des produits laitiers ? Ma fille est très allergique. » Quel besoin, quelle réponse ?'
+  indice: Sécurité.
+  etapes:
+  - type: methode
+    titre: Besoin
+    texte: Être rassurée.
+  - type: methode
+    titre: Réponse
+    texte: Vérifier auprès de la cuisine, donner une réponse précise, proposer une alternative sûre, signaler la commande en cuisine.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Besoin d''être rassurée : information vérifiée et précautions visibles.</mark>'
+- titre: Accueillir un client malvoyant
+  difficulte: 2
+  type: bac
+  enonce: Un client malvoyant arrive accompagné de son chien guide. Décris l'accueil, du seuil au service du plat.
+  indice: Proposer, décrire.
+  etapes:
+  - type: methode
+    titre: Arrivée
+    texte: Se présenter, accepter le chien guide, proposer son bras pour guider jusqu'à la table.
+  - type: methode
+    titre: Commande
+    texte: Lire la carte ou en résumer l'offre, répondre aux questions.
+  - type: methode
+    titre: Service
+    texte: Annoncer chaque plat et sa disposition dans l'assiette.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Proposer l'aide, décrire clairement, respecter l'autonomie du client.</mark>
+- titre: Répondre à l'accompagnateur
+  difficulte: 2
+  type: piege
+  enonce: 'Un serveur demande à l''accompagnatrice d''un client en fauteuil roulant : « Et lui, qu''est-ce qu''il prend ? » Que faut-il corriger ?'
+  indice: Respect.
+  etapes:
+  - type: methode
+    titre: Erreur
+    texte: Le serveur ignore le client, comme s'il ne pouvait pas décider.
+  - type: methode
+    titre: Correction
+    texte: S'adresser directement au client, à sa hauteur si possible.
+  - type: conc
+    titre: Correction
+    texte: <mark>On parle à la personne elle-même, pas à son accompagnateur.</mark>

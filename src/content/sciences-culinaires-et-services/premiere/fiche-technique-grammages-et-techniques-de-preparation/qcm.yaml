@@ -1,0 +1,37 @@
+questions:
+- question: La fiche technique sert d'abord à…
+  choix:
+  - garantir un plat régulier et maîtrisé
+  - décorer la cuisine
+  - fixer les salaires
+  - remplacer la carte
+  bonne: 0
+  explication: Fil conducteur.
+  revoir: cours
+- question: Le coefficient pour passer de 12 à 30 portions est…
+  choix:
+  - 2,5
+  - '18'
+  - 0,4
+  - '3'
+  bonne: 0
+  explication: 30 ÷ 12.
+  revoir: cours
+- question: Lever les filets est une technique préliminaire pour…
+  choix:
+  - les poissons
+  - les légumes
+  - les pâtes
+  - les sauces
+  bonne: 0
+  explication: Préparation du poisson.
+  revoir: cours
+- question: Une brunoise est…
+  choix:
+  - une taille de légumes en petits dés
+  - une sauce
+  - un poisson
+  - une cuisson
+  bonne: 0
+  explication: Taillage.
+  revoir: cours
