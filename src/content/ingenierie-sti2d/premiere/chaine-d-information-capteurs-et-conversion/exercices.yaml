@@ -1,0 +1,46 @@
+exercices:
+- titre: Quantum d'un CAN
+  difficulte: 1
+  type: application
+  enonce: Calcule le quantum d'un CAN 12 bits sur 3,3 V, puis le nombre obtenu pour 1,65 V.
+  indice: 2¹² = 4 096.
+  etapes:
+  - type: calcul
+    titre: Quantum
+    texte: 3,3 ÷ 4 096 ≈ 0,806 mV.
+  - type: calcul
+    titre: Nombre
+    texte: 1,65 ÷ 0,000806 ≈ 2 048.
+  - type: conc
+    titre: Réponse
+    texte: <mark>q ≈ 0,81 mV ; N ≈ 2 048, le milieu de la plage.</mark>
+- titre: Choisir un capteur
+  difficulte: 2
+  type: methode
+  enonce: 'Pour surveiller une chambre froide entre −25 °C et +5 °C à ± 1 °C, choisis entre : A (0 à 100 °C, ± 0,5 °C), B (−40 à 125 °C, ± 0,5 °C), C (−50 à 50 °C, ± 2 °C).'
+  indice: Vérifie l'étendue puis la précision.
+  etapes:
+  - type: methode
+    titre: Étendue
+    texte: 'A ne descend pas sous 0 °C : éliminé.'
+  - type: methode
+    titre: Précision
+    texte: 'C est à ± 2 °C : insuffisant.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Capteur B : étendue suffisante et précision de ± 0,5 °C.</mark>'
+- titre: Tout ou rien
+  difficulte: 1
+  type: application
+  enonce: 'Classe ces capteurs : fin de course de porte de garage ; sonde de température ; codeur de roue qui envoie des impulsions ; détecteur de fumée.'
+  indice: Deux états, valeur continue ou nombre ?
+  etapes:
+  - type: methode
+    titre: Tout ou rien
+    texte: Fin de course, détecteur de fumée.
+  - type: methode
+    titre: Autres
+    texte: 'Sonde : analogique ; codeur : numérique (impulsions comptées).'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Logiques : fin de course, détecteur de fumée ; analogique : sonde ; numérique : codeur.</mark>'

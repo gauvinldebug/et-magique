@@ -1,0 +1,52 @@
+exercices:
+- titre: Câble de levage
+  difficulte: 2
+  type: methode
+  enonce: Un câble en acier (Re = 600 MPa) doit soulever 1 500 kg avec un coefficient de sécurité de 5. Quelle section minimale faut-il ? (g ≈ 9,81 N/kg)
+  indice: Calcule l'effort, puis la contrainte admissible.
+  etapes:
+  - type: calcul
+    titre: Effort
+    texte: N = 1 500 × 9,81 ≈ 14 700 N.
+  - type: calcul
+    titre: Admissible
+    texte: 600 / 5 = 120 MPa.
+  - type: calcul
+    titre: Section
+    texte: S ≥ 14 700 / 120 ≈ 123 mm².
+  - type: conc
+    titre: Réponse
+    texte: <mark>Section d'au moins 123 mm², soit un diamètre d'environ 12,5 mm.</mark>
+- titre: Loi de Hooke
+  difficulte: 1
+  type: application
+  enonce: Une barre d'aluminium de 2 m (E = 70 000 MPa) subit une contrainte de 35 MPa. Calcule son allongement.
+  indice: ε = σ/E puis ΔL = ε × L₀.
+  etapes:
+  - type: calcul
+    titre: Allongement relatif
+    texte: ε = 35 / 70 000 = 5 × 10⁻⁴.
+  - type: calcul
+    titre: Allongement
+    texte: ΔL = 5 × 10⁻⁴ × 2 000 = 1 mm.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La barre s'allonge de 1 mm.</mark>
+- titre: Carte de contraintes
+  difficulte: 2
+  type: piege
+  enonce: Une simulation d'un support affiche une contrainte maximale de 180 MPa dans un angle vif. Le matériau a Re = 250 MPa et le cahier des charges impose s = 2. Le support convient-il ? Que proposer ?
+  indice: Compare 180 à Re/s.
+  etapes:
+  - type: calcul
+    titre: Admissible
+    texte: 250 / 2 = 125 MPa.
+  - type: methode
+    titre: Conclusion
+    texte: '180 > 125 : non conforme, même si la pièce ne casserait pas.'
+  - type: methode
+    titre: Solution
+    texte: Remplacer l'angle vif par un congé, épaissir localement ou ajouter une nervure, puis relancer la simulation.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : on supprime la concentration de contraintes et on resimule.</mark>'

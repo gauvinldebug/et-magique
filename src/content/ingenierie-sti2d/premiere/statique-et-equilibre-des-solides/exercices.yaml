@@ -1,0 +1,46 @@
+exercices:
+- titre: Réactions d'une passerelle
+  difficulte: 2
+  type: methode
+  enonce: Une passerelle de 6 m repose sur deux appuis A et B à ses extrémités. Une personne de 800 N se tient à 2 m de B. Calcule les réactions en A et en B (poids de la passerelle négligé).
+  indice: 'Prends les moments en A : la personne est à 4 m de A.'
+  etapes:
+  - type: calcul
+    titre: Moments en A
+    texte: RB × 6 − 800 × 4 = 0, donc RB ≈ 533 N.
+  - type: calcul
+    titre: Forces
+    texte: RA = 800 − 533 ≈ 267 N.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>RA ≈ 267 N et RB ≈ 533 N : l''appui le plus proche porte le plus.</mark>'
+- titre: Clé et écrou
+  difficulte: 1
+  type: application
+  enonce: On serre un écrou avec une clé de 25 cm en poussant perpendiculairement de 120 N au bout du manche. Calcule le moment de serrage. Quelle force faudrait-il avec une clé de 15 cm ?
+  indice: M = F × d.
+  etapes:
+  - type: calcul
+    titre: Moment
+    texte: M = 120 × 0,25 = 30 N·m.
+  - type: calcul
+    titre: Clé courte
+    texte: F = 30 ÷ 0,15 = 200 N.
+  - type: conc
+    titre: Réponse
+    texte: <mark>30 N·m ; 200 N avec la clé de 15 cm.</mark>
+- titre: Poteau élancé
+  difficulte: 2
+  type: piege
+  enonce: Un poteau en acier calculé pour résister largement à l'écrasement se courbe brusquement sous la charge. Quel phénomène est en cause et quelles solutions proposer ?
+  indice: La pièce est longue, fine et comprimée.
+  etapes:
+  - type: methode
+    titre: Phénomène
+    texte: 'Flambement : instabilité d''une pièce élancée comprimée, avant la rupture du matériau.'
+  - type: methode
+    titre: Solutions
+    texte: Réduire la longueur libre (entretoises), augmenter l'inertie de la section (tube, profilé H), contreventer.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Flambement ; on raidit ou on maintient latéralement le poteau.</mark>

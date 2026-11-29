@@ -1,0 +1,46 @@
+exercices:
+- titre: Identifier une liaison
+  difficulte: 1
+  type: application
+  enonce: 'Donne la liaison : un tiroir dans un meuble ; une porte sur ses gonds ; une boule d''attelage dans la remorque ; une vis de serre-joint dans son écrou.'
+  indice: Quels mouvements restent possibles ?
+  etapes:
+  - type: methode
+    titre: Tiroir, porte
+    texte: 'Translation seule : glissière ; rotation seule : pivot.'
+  - type: methode
+    titre: Attelage, vis
+    texte: 'Trois rotations : rotule ; rotation liée à une translation : hélicoïdale.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Glissière, pivot, rotule, hélicoïdale.</mark>
+- titre: Loi entrée-sortie
+  difficulte: 2
+  type: methode
+  enonce: Une vis à billes de pas 10 mm tourne à 600 tr/min. À quelle vitesse se déplace l'écrou ?
+  indice: Un tour = un pas.
+  etapes:
+  - type: calcul
+    titre: Par seconde
+    texte: 600 ÷ 60 = 10 tr/s.
+  - type: calcul
+    titre: Vitesse
+    texte: 10 × 10 mm = 100 mm/s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'écrou avance à 0,1 m/s.</mark>
+- titre: Classes d'équivalence
+  difficulte: 2
+  type: piege
+  enonce: 'Dans une brouette, un élève compte 7 classes : roue, pneu, axe, moyeu, deux bras, caisse. Sachant que la roue, le pneu et le moyeu tournent ensemble sur l''axe fixé aux bras, et que la caisse est boulonnée aux bras, corrige.'
+  indice: Regroupe ce qui bouge ensemble.
+  etapes:
+  - type: methode
+    titre: Partie tournante
+    texte: 'Roue + pneu + moyeu : une classe.'
+  - type: methode
+    titre: Partie fixe
+    texte: 'Axe + bras + caisse : une classe.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux classes seulement, reliées par une liaison pivot.</mark>

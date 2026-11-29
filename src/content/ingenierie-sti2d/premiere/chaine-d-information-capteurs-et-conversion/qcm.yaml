@@ -1,0 +1,28 @@
+questions:
+- question: Un CAN 8 bits possède…
+  choix:
+  - 256 niveaux
+  - 8 niveaux
+  - 128 niveaux
+  - 1 024 niveaux
+  bonne: 0
+  explication: 2⁸ = 256.
+  revoir: cours
+- question: La sensibilité d'un capteur est…
+  choix:
+  - la variation du signal pour une variation de la grandeur
+  - son prix
+  - sa plage de mesure
+  - son temps de réponse
+  bonne: 0
+  explication: 'Exemple : 10 mV/°C.'
+  revoir: cours
+- question: Dans la chaîne d'information, le microcontrôleur réalise la fonction…
+  choix:
+  - traiter
+  - acquérir
+  - convertir l'énergie
+  - transmettre le mouvement
+  bonne: 0
+  explication: Il exécute le programme.
+  revoir: cours

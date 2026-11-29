@@ -1,0 +1,49 @@
+exercices:
+- titre: Reconnaître les éléments
+  difficulte: 1
+  type: application
+  enonce: 'Pour un pont suspendu, indique comment travaillent : les câbles porteurs, les pylônes, le tablier.'
+  indice: Traction, compression ou flexion ?
+  etapes:
+  - type: methode
+    titre: Câbles
+    texte: Traction.
+  - type: methode
+    titre: Pylônes
+    texte: Compression.
+  - type: methode
+    titre: Tablier
+    texte: Flexion entre deux suspentes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Câbles en traction, pylônes en compression, tablier en flexion.</mark>
+- titre: Fonctions d'un boîtier
+  difficulte: 2
+  type: methode
+  enonce: Une station météo extérieure doit être protégée de la pluie et de la poussière, rester lisible au soleil et pouvoir être ouverte pour changer les piles. Propose une enveloppe et un assemblage.
+  indice: Pense à l'indice IP et au démontage.
+  etapes:
+  - type: methode
+    titre: Enveloppe
+    texte: Boîtier rigide en plastique résistant aux UV, indice IP65 au minimum, joint sur le couvercle, fenêtre traitée anti-reflet.
+  - type: methode
+    titre: Assemblage
+    texte: 'Vis ou clips pour le couvercle : démontable.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Boîtier IP65 avec joint, couvercle vissé ou clipsé.</mark>
+- titre: Abri qui penche
+  difficulte: 2
+  type: piege
+  enonce: Un abri à quatre poteaux et toiture plate se déforme en parallélogramme par grand vent, alors que toutes les pièces sont intactes. Explique et corrige.
+  indice: Quelle forme est indéformable ?
+  etapes:
+  - type: methode
+    titre: Explication
+    texte: 'Les rectangles articulés ne sont pas stables : il manque un contreventement.'
+  - type: methode
+    titre: Correction
+    texte: Ajouter des écharpes ou croix de Saint-André, ou des panneaux rigides, sur au moins deux faces perpendiculaires et dans le plan de la toiture.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il faut trianguler la structure pour la contreventer.</mark>

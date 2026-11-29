@@ -1,0 +1,28 @@
+questions:
+- question: Dans une rotation autour d'un axe fixe, la trajectoire d'un point est…
+  choix:
+  - un cercle centré sur l'axe
+  - une droite
+  - une parabole
+  - un point immobile
+  bonne: 0
+  explication: Chaque point tourne autour de l'axe.
+  revoir: cours
+- question: Un moteur tourne à 600 tr/min. Sa vitesse angulaire vaut environ…
+  choix:
+  - 63 rad/s
+  - 600 rad/s
+  - 10 rad/s
+  - 3 770 rad/s
+  bonne: 0
+  explication: ω = 2π × 600 / 60 ≈ 62,8 rad/s.
+  revoir: cours
+- question: Un système vis-écrou transforme…
+  choix:
+  - une rotation en translation
+  - une translation en rotation uniquement
+  - une rotation en rotation plus rapide
+  - une énergie électrique en énergie mécanique
+  bonne: 0
+  explication: L'écrou avance d'un pas par tour.
+  revoir: cours

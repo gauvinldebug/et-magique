@@ -1,0 +1,28 @@
+questions:
+- question: Un câble peut reprendre…
+  choix:
+  - uniquement de la traction
+  - uniquement de la compression
+  - de la flexion
+  - tous les efforts
+  bonne: 0
+  explication: Un câble comprimé se plie.
+  revoir: cours
+- question: Parmi ces assemblages, lequel est démontable ?
+  choix:
+  - boulonnage
+  - soudage
+  - collage
+  - rivetage
+  bonne: 0
+  explication: On peut dévisser un boulon.
+  revoir: cours
+- question: Le treillis est rigide parce qu'il est formé de…
+  choix:
+  - triangles
+  - rectangles
+  - cercles
+  - pièces souples
+  bonne: 0
+  explication: Le triangle est indéformable.
+  revoir: cours

@@ -1,0 +1,28 @@
+questions:
+- question: Le maître d'ouvrage est…
+  choix:
+  - celui qui commande et finance le projet
+  - celui qui conçoit
+  - l'entreprise qui construit
+  - le contrôleur
+  bonne: 0
+  explication: Il exprime le besoin.
+  revoir: cours
+- question: Le chemin critique d'un projet est…
+  choix:
+  - la suite de tâches dont tout retard retarde le projet
+  - la tâche la plus coûteuse
+  - la première tâche
+  - la tâche la plus courte
+  bonne: 0
+  explication: Aucune marge.
+  revoir: cours
+- question: Dans le cycle en V, la validation vérifie que le produit…
+  choix:
+  - répond au besoin
+  - respecte les plans
+  - est fabriqué
+  - est le moins cher
+  bonne: 0
+  explication: La vérification, elle, compare aux spécifications.
+  revoir: cours

@@ -1,0 +1,46 @@
+exercices:
+- titre: Étape dominante
+  difficulte: 1
+  type: application
+  enonce: 'Une ACV de lave-linge donne : matières 8 %, fabrication 5 %, transport 2 %, utilisation 82 %, fin de vie 3 %. Où agir en priorité ?'
+  indice: Cherche la plus grosse part.
+  etapes:
+  - type: methode
+    titre: Lecture
+    texte: L'utilisation pèse 82 %.
+  - type: methode
+    titre: Leviers
+    texte: Réduire l'eau et l'énergie consommées par cycle (moteur efficace, programmes éco).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Agir sur l''utilisation : efficacité énergétique et consommation d''eau.</mark>'
+- titre: Énergie grise
+  difficulte: 2
+  type: methode
+  enonce: Une LED de 8 W remplace une lampe à incandescence de 60 W, pour 1 000 h par an. L'énergie grise de la LED est d'environ 2 kWh. Au bout de combien d'heures est-elle « remboursée » ?
+  indice: Économie par heure = 52 W.
+  etapes:
+  - type: calcul
+    titre: Économie
+    texte: 60 − 8 = 52 W, soit 0,052 kWh par heure.
+  - type: calcul
+    titre: Durée
+    texte: 2 ÷ 0,052 ≈ 38 h.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 38 heures d'usage, quelques jours seulement.</mark>
+- titre: Faciliter le recyclage
+  difficulte: 2
+  type: methode
+  enonce: Propose trois modifications pour qu'une coque de radio portable soit plus facile à recycler.
+  indice: Pense aux matériaux et aux assemblages.
+  etapes:
+  - type: methode
+    titre: Matériau
+    texte: Un seul plastique identifié (marquage) au lieu de plusieurs.
+  - type: methode
+    titre: Assemblage
+    texte: Vis ou clips plutôt que colle ; éviter les inserts métalliques surmoulés.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Monomatériau marqué, assemblage démontable, pas de peinture ni d'inserts inséparables.</mark>

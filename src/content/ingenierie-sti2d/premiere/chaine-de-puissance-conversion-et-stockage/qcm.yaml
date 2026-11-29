@@ -1,0 +1,28 @@
+questions:
+- question: Un onduleur convertit…
+  choix:
+  - du continu en alternatif
+  - de l'alternatif en continu
+  - de l'électrique en mécanique
+  - de la chaleur en électricité
+  bonne: 0
+  explication: DC/AC.
+  revoir: cours
+- question: Dans une chaîne de puissance, le moteur réalise la fonction…
+  choix:
+  - convertir
+  - moduler
+  - distribuer
+  - stocker
+  bonne: 0
+  explication: Électrique vers mécanique.
+  revoir: cours
+- question: Un supercondensateur stocke l'énergie sous forme…
+  choix:
+  - électrostatique
+  - chimique
+  - thermique
+  - mécanique
+  bonne: 0
+  explication: Charges électriques.
+  revoir: cours

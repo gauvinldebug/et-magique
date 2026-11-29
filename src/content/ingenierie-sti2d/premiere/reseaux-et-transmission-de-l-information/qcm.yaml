@@ -1,0 +1,28 @@
+questions:
+- question: L'appareil qui relie le réseau local à Internet est…
+  choix:
+  - un routeur
+  - un commutateur
+  - un capteur
+  - un écran
+  bonne: 0
+  explication: Il route entre réseaux.
+  revoir: cours
+- question: Le protocole HTTP sert à…
+  choix:
+  - échanger des pages web
+  - attribuer des adresses
+  - alimenter les appareils
+  - compresser des images
+  bonne: 0
+  explication: Couche application.
+  revoir: cours
+- question: Une liaison full-duplex permet…
+  choix:
+  - d'émettre et recevoir en même temps
+  - un seul sens
+  - deux sens chacun son tour
+  - aucun échange
+  bonne: 0
+  explication: Comme le téléphone.
+  revoir: cours

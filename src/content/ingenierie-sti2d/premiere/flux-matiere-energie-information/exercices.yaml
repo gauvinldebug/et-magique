@@ -1,0 +1,46 @@
+exercices:
+- titre: Flux ou stock
+  difficulte: 1
+  type: application
+  enonce: 'Classe : 2 kWh dans une batterie ; 500 W absorbés par un moteur ; 20 L d''eau dans un réservoir ; 5 L/min dans un tuyau ; 4 Go sur une carte mémoire ; 10 Mbit/s sur un réseau.'
+  indice: Un flux est un débit.
+  etapes:
+  - type: methode
+    titre: Stocks
+    texte: 2 kWh, 20 L, 4 Go.
+  - type: methode
+    titre: Flux
+    texte: 500 W, 5 L/min, 10 Mbit/s.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Stocks : 2 kWh, 20 L, 4 Go ; flux : 500 W, 5 L/min, 10 Mbit/s.</mark>'
+- titre: Remplissage
+  difficulte: 2
+  type: methode
+  enonce: Une cuve de 1 200 L reçoit 30 L/min et en perd 10 L/min. Elle contient 200 L. Combien de temps pour la remplir ?
+  indice: Flux net = entrant − sortant.
+  etapes:
+  - type: calcul
+    titre: Flux net
+    texte: 30 − 10 = 20 L/min.
+  - type: calcul
+    titre: Durée
+    texte: (1 200 − 200) ÷ 20 = 50 min.
+  - type: conc
+    titre: Réponse
+    texte: <mark>50 minutes.</mark>
+- titre: Lire un Sankey
+  difficulte: 2
+  type: methode
+  enonce: Une pompe reçoit 2 000 W électriques ; le moteur perd 300 W, la pompe 500 W. Calcule la puissance hydraulique utile et le rendement. Où agir en priorité ?
+  indice: Retire les pertes successives.
+  etapes:
+  - type: calcul
+    titre: Utile
+    texte: 2 000 − 300 − 500 = 1 200 W.
+  - type: calcul
+    titre: Rendement
+    texte: 1 200 ÷ 2 000 = 0,60.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1 200 W utiles, rendement 60 % ; priorité à la pompe, qui perd le plus.</mark>

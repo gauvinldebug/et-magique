@@ -1,0 +1,46 @@
+exercices:
+- titre: Conversions
+  difficulte: 1
+  type: application
+  enonce: Convertis 45 en binaire, puis 1010 1100₂ en décimal et en hexadécimal.
+  indice: Divisions par 2 ; un chiffre hexadécimal = 4 bits.
+  etapes:
+  - type: calcul
+    titre: '45'
+    texte: 45 = 32 + 8 + 4 + 1 = 101101₂.
+  - type: calcul
+    titre: 1010 1100₂
+    texte: 128 + 32 + 8 + 4 = 172 ; 1010 = A, 1100 = C.
+  - type: conc
+    titre: Réponse
+    texte: <mark>45 = 101101₂ ; 1010 1100₂ = 172 = AC₁₆.</mark>
+- titre: Téléchargement
+  difficulte: 2
+  type: methode
+  enonce: Une connexion a un débit de 40 Mbit/s. Combien de temps faut-il pour télécharger un fichier de 500 Mo ?
+  indice: Convertis en bits.
+  etapes:
+  - type: calcul
+    titre: Taille
+    texte: 500 Mo = 4 000 Mbit.
+  - type: calcul
+    titre: Durée
+    texte: 4 000 ÷ 40 = 100 s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 100 secondes.</mark>
+- titre: Condition logique
+  difficulte: 2
+  type: methode
+  enonce: Une alarme sonne si la porte est ouverte ET que le système est armé, OU si le détecteur de fumée est actif. Écris la condition et donne l'état de l'alarme si la porte est ouverte, le système désarmé, sans fumée.
+  indice: Évalue chaque partie.
+  etapes:
+  - type: methode
+    titre: Condition
+    texte: (porte ET armé) OU fumée.
+  - type: calcul
+    titre: Évaluation
+    texte: (1 ET 0) OU 0 = 0 OU 0 = 0.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'alarme ne sonne pas.</mark>

@@ -1,0 +1,28 @@
+questions:
+- question: Une barre de 100 mm² tirée par 5 000 N subit une contrainte de…
+  choix:
+  - 50 MPa
+  - 500 MPa
+  - 0,02 MPa
+  - 5 MPa
+  bonne: 0
+  explication: σ = 5 000 / 100.
+  revoir: cours
+- question: Le module d'Young caractérise…
+  choix:
+  - la rigidité d'un matériau
+  - sa masse volumique
+  - son prix
+  - sa couleur
+  bonne: 0
+  explication: C'est la pente de la zone élastique.
+  revoir: cours
+- question: En flexion simple, les contraintes les plus fortes sont…
+  choix:
+  - sur les faces extérieures de la poutre
+  - sur la fibre neutre
+  - aux appuis uniquement
+  - nulles partout
+  bonne: 0
+  explication: Elles croissent avec la distance à la fibre neutre.
+  revoir: cours

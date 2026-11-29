@@ -1,0 +1,46 @@
+exercices:
+- titre: Rendement d'une chaîne
+  difficulte: 1
+  type: application
+  enonce: Une chaîne comporte un chargeur (η = 0,92), une batterie (η = 0,95) et un moteur (η = 0,88). Calcule le rendement global.
+  indice: Multiplie.
+  etapes:
+  - type: calcul
+    titre: Produit
+    texte: 0,92 × 0,95 × 0,88 ≈ 0,769.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Environ 77 % : près d''un quart de l''énergie est perdu.</mark>'
+- titre: Bilan d'un vélo électrique
+  difficulte: 2
+  type: methode
+  enonce: La batterie d'un vélo stocke 500 Wh. Le rendement de la chaîne batterie-roue vaut 0,8. Le cycliste a besoin en moyenne de 100 W d'aide électrique à la roue. Calcule l'autonomie en heures puis en km à 20 km/h.
+  indice: Énergie utile disponible, puis durée.
+  etapes:
+  - type: calcul
+    titre: Énergie utile
+    texte: 500 × 0,8 = 400 Wh.
+  - type: calcul
+    titre: Durée
+    texte: 400 ÷ 100 = 4 h.
+  - type: calcul
+    titre: Distance
+    texte: 4 × 20 = 80 km.
+  - type: conc
+    titre: Réponse
+    texte: <mark>4 h d'assistance, soit environ 80 km.</mark>
+- titre: Rendement impossible
+  difficulte: 2
+  type: piege
+  enonce: Un élève trouve qu'un moteur absorbe 400 W et fournit 450 W mécaniques. Que penser de son résultat ?
+  indice: Compare η à 1.
+  etapes:
+  - type: calcul
+    titre: Rendement
+    texte: η = 450 / 400 = 1,125.
+  - type: methode
+    titre: Analyse
+    texte: 'η > 1 violerait la conservation de l''énergie : erreur de mesure ou de calcul (puissances inversées, unités).'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Résultat impossible : il faut reprendre les mesures.</mark>'

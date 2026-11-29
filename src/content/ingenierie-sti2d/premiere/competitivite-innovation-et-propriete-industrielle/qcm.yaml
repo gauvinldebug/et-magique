@@ -1,0 +1,28 @@
+questions:
+- question: Un brevet protège…
+  choix:
+  - une invention technique
+  - un nom commercial
+  - une idée générale
+  - une couleur
+  bonne: 0
+  explication: Nouvelle, inventive, industrialisable.
+  revoir: cours
+- question: Une innovation de rupture…
+  choix:
+  - bouleverse un marché existant
+  - améliore légèrement un produit
+  - ne change que l'emballage
+  - n'a pas de marché
+  bonne: 0
+  explication: 'Exemple : la LED.'
+  revoir: cours
+- question: Le label E+C- concerne…
+  choix:
+  - les bâtiments
+  - les smartphones
+  - les voitures
+  - les aliments
+  bonne: 0
+  explication: Énergie positive, bas carbone.
+  revoir: cours

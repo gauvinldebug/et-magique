@@ -1,0 +1,28 @@
+questions:
+- question: Le moment d'une force de 50 N avec un bras de levier de 0,4 m vaut…
+  choix:
+  - 20 N·m
+  - 125 N·m
+  - 50,4 N·m
+  - 0,008 N·m
+  bonne: 0
+  explication: M = 50 × 0,4.
+  revoir: cours
+- question: Le principe fondamental de la statique impose…
+  choix:
+  - somme des forces nulle et somme des moments nulle
+  - seulement somme des forces nulle
+  - que toutes les forces soient verticales
+  - que le solide soit léger
+  bonne: 0
+  explication: Les deux conditions sont nécessaires.
+  revoir: cours
+- question: Le flambement concerne surtout…
+  choix:
+  - les pièces longues et fines comprimées
+  - les pièces courtes tendues
+  - les câbles en traction
+  - les pièces immobiles sans charge
+  bonne: 0
+  explication: C'est une instabilité de compression.
+  revoir: cours

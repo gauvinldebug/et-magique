@@ -1,0 +1,46 @@
+exercices:
+- titre: Ranger les constituants
+  difficulte: 1
+  type: application
+  enonce: 'Pour un portail motorisé, associe chaque constituant à sa fonction : batterie de secours, carte de commande avec relais, moteur à courant continu, réducteur à engrenages, bras articulé.'
+  indice: Alimenter, distribuer/moduler, convertir, adapter, transmettre.
+  etapes:
+  - type: methode
+    titre: Énergie
+    texte: 'Batterie : stocker/alimenter ; relais : distribuer.'
+  - type: methode
+    titre: Mécanique
+    texte: 'Moteur : convertir ; réducteur : adapter ; bras : transmettre.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Stocker, distribuer, convertir, adapter, transmettre, dans cet ordre.</mark>
+- titre: Choisir un convertisseur électrique
+  difficulte: 2
+  type: methode
+  enonce: 'Quel convertisseur faut-il : pour charger une batterie 12 V depuis le réseau 230 V AC ; pour injecter l''énergie de panneaux solaires dans le réseau ; pour faire varier la vitesse d''un moteur à courant continu alimenté par batterie ?'
+  indice: Regarde les formes d'entrée et de sortie.
+  etapes:
+  - type: methode
+    titre: Chargeur
+    texte: 'AC vers DC : transformateur + redresseur.'
+  - type: methode
+    titre: Solaire
+    texte: 'DC vers AC : onduleur.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Redresseur (avec transformateur), onduleur, hacheur.</mark>
+- titre: Réducteur
+  difficulte: 2
+  type: methode
+  enonce: Un moteur tourne à 3 000 tr/min avec un couple de 2 N·m. Un réducteur de rapport 1/20 et de rendement 0,9 entraîne un treuil. Calcule la vitesse et le couple en sortie.
+  indice: Vitesse divisée, couple multiplié, aux pertes près.
+  etapes:
+  - type: calcul
+    titre: Vitesse
+    texte: 3 000 ÷ 20 = 150 tr/min.
+  - type: calcul
+    titre: Couple
+    texte: 2 × 20 × 0,9 = 36 N·m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>150 tr/min et 36 N·m.</mark>
