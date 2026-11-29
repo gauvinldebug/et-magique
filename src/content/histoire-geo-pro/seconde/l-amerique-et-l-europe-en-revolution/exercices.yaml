@@ -1,0 +1,61 @@
+exercices:
+- titre: Frise des révolutions
+  difficulte: 1
+  type: application
+  enonce: 'Place dans l''ordre : proclamation de la République française, indépendance d''Haïti, Déclaration d''indépendance américaine, Constitution des États-Unis, Déclaration des droits de l''homme.'
+  indice: Cinq dates entre 1776 et 1804.
+  etapes:
+  - type: calcul
+    titre: Ordre
+    texte: 1776 ; 1787 ; 1789 ; 1792 ; 1804.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Indépendance américaine, Constitution américaine, Droits de l'homme, République française, Haïti.</mark>
+- titre: Situer un acteur
+  difficulte: 2
+  type: methode
+  enonce: 'Présente Toussaint Louverture en quatre phrases : qui il est, son rôle, ce qui lui arrive, ce qu''il représente.'
+  indice: Ancien esclave de Saint-Domingue.
+  etapes:
+  - type: methode
+    titre: Qui
+    texte: Ancien esclave devenu chef militaire et politique de Saint-Domingue.
+  - type: calcul
+    titre: Rôle
+    texte: Il dirige la colonie après l'abolition de l'esclavage.
+  - type: calcul
+    titre: Destin
+    texte: Arrêté sur ordre de Bonaparte en 1802, il meurt en captivité en France.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il incarne la lutte des esclaves pour la liberté, qui aboutit à l'indépendance d'Haïti en 1804.</mark>
+- titre: Une abolition définitive ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Depuis 1794, il n''y a plus d''esclavage dans les colonies françaises. » Corrige.'
+  indice: Que fait Bonaparte en 1802 ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: L'esclavage est rétabli en 1802.
+  - type: methode
+    titre: Correction
+    texte: Il n'est aboli définitivement qu'en 1848.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Aboli en 1794, rétabli en 1802, aboli définitivement en 1848.</mark>
+- titre: Raconter une révolution
+  difficulte: 3
+  type: bac
+  enonce: Raconte la Révolution française de 1789 à 1792 en un paragraphe d'une dizaine de lignes, avec au moins trois dates et trois notions.
+  indice: Pense à l'Assemblée, à la Déclaration, à la République.
+  etapes:
+  - type: methode
+    titre: Notions
+    texte: Citoyen, Constitution, République, droits de l'homme.
+  - type: calcul
+    titre: Étapes
+    texte: 1789 Assemblée nationale et Déclaration ; 1791 Constitution ; 10 août 1792 chute de la monarchie ; 21 septembre 1792 République.
+  - type: conc
+    titre: Réponse attendue
+    texte: <mark>Un récit ordonné qui montre le passage de la monarchie absolue à la République, avec dates et notions.</mark>

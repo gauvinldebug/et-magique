@@ -1,0 +1,55 @@
+exercices:
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: 'Associe chaque date : 1791, 1803, 1804, 1841, 1889 à : livret ouvrier, Union compagnonnique, interdiction des associations, roman de George Sand, cayenne des charpentiers.'
+  indice: Cinq dates, cinq événements.
+  etapes:
+  - type: calcul
+    titre: Associations
+    texte: 1791 interdiction ; 1803 livret ouvrier ; 1804 cayenne ; 1841 George Sand ; 1889 Union compagnonnique.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Dans l''ordre : interdiction, livret, cayenne, roman, Union.</mark>'
+- titre: Le rôle du livret ouvrier
+  difficulte: 2
+  type: methode
+  enonce: Explique en deux phrases pourquoi l'État crée le livret ouvrier en 1803.
+  indice: Les compagnons sont mobiles.
+  etapes:
+  - type: methode
+    titre: Contexte
+    texte: Les ouvriers circulent de ville en ville, l'État s'en méfie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le livret permet de contrôler les déplacements et les emplois des ouvriers.</mark>
+- titre: Corporation ou devoir ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Les compagnons formaient des corporations qui ont disparu en 1791. » Corrige.'
+  indice: Qui forme les corporations ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Les corporations réunissent les maîtres ; les compagnons forment des devoirs.
+  - type: methode
+    titre: Correction
+    texte: Les corporations disparaissent, les devoirs survivent discrètement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les compagnons formaient des devoirs, qui ont survécu à l'interdiction de 1791.</mark>
+- titre: Chef-d'œuvre d'hier et d'aujourd'hui
+  difficulte: 3
+  type: bac
+  enonce: Compare en un paragraphe le chef-d'œuvre des compagnons au XIXe siècle et celui que tu réalises au lycée professionnel.
+  indice: Points communs, différences.
+  etapes:
+  - type: methode
+    titre: Points communs
+    texte: Un projet qui montre la maîtrise d'un métier, évalué, qui demande du temps.
+  - type: calcul
+    titre: Différences
+    texte: 'Au XIXe siècle : individuel, après un Tour de France, pour entrer dans une communauté. Aujourd''hui : souvent collectif, dans le cadre du diplôme.'
+  - type: conc
+    titre: Réponse attendue
+    texte: <mark>Le même idéal du travail bien fait, dans des cadres différents.</mark>

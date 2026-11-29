@@ -1,0 +1,58 @@
+exercices:
+- titre: Nommer la mobilité
+  difficulte: 1
+  type: application
+  enonce: (a) Un ingénieur envoyé trois ans à Singapour par son entreprise. (b) Une famille syrienne qui fuit la guerre. (c) Un couple qui passe une semaine en Grèce. (d) Un apprenti en stage à Dublin.
+  indice: Motif et durée.
+  etapes:
+  - type: methode
+    titre: Indices
+    texte: (a) travail temporaire ; (b) fuite d'un conflit ; (c) loisirs ; (d) formation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>(a) expatrié ; (b) réfugiés ; (c) touristes ; (d) mobilité Erasmus+.</mark>
+- titre: Conséquences d'une migration
+  difficulte: 2
+  type: methode
+  enonce: Donne une conséquence pour le pays de départ et une pour le pays d'arrivée d'une migration de travail.
+  indice: Pense à l'argent envoyé et à la main-d'œuvre.
+  etapes:
+  - type: methode
+    titre: Départ
+    texte: Le pays perd des travailleurs mais reçoit l'argent envoyé aux familles.
+  - type: calcul
+    titre: Arrivée
+    texte: Le pays gagne de la main-d'œuvre dans des secteurs qui en manquent.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La migration transforme les deux territoires, pas seulement le pays d'arrivée.</mark>
+- titre: Une idée reçue
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève affirme : « Tous les migrants africains viennent en Europe. » Corrige.'
+  indice: Où vont la plupart des migrants ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Les migrations sont d'abord régionales.
+  - type: methode
+    titre: Correction
+    texte: Une grande partie des migrants africains s'installe dans un autre pays d'Afrique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La majorité des migrations se font entre pays voisins, sur le même continent.</mark>
+- titre: Un aménagement touristique
+  difficulte: 3
+  type: bac
+  enonce: Choisis une station balnéaire de la Méditerranée et rédige un paragraphe sur ses aménagements et leurs effets (positifs et négatifs).
+  indice: Hôtels, plages, emplois, eau, prix.
+  etapes:
+  - type: methode
+    titre: Aménagements
+    texte: Front de mer, hôtels, port de plaisance, aéroport, routes.
+  - type: calcul
+    titre: Effets
+    texte: Emplois saisonniers, revenus ; mais pression sur l'eau, bétonisation du littoral, hausse des loyers.
+  - type: conc
+    titre: Réponse attendue
+    texte: <mark>Le tourisme fait vivre la station mais exige un aménagement durable pour préserver ses ressources.</mark>

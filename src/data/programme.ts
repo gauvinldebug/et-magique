@@ -1883,4 +1883,28 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'listes-en-python', titre: 'Algorithmique : les listes en Python' },
     ],
   },
+  'francais-pro': {
+    seconde: [
+      { slug: 'devenir-soi-ecritures-autobiographiques', titre: 'Devenir soi : les écritures autobiographiques' },
+      { slug: 's-informer-informer-circuits-de-l-information', titre: 'S\'informer, informer : les circuits de l\'information' },
+      { slug: 'dire-et-se-faire-entendre-parole-theatre-eloquence', titre: 'Dire et se faire entendre : la parole, le théâtre, l\'éloquence' },
+    ],
+    premiere: [
+      { slug: 'lire-et-suivre-un-personnage-itineraires-romanesques', titre: 'Lire et suivre un personnage : itinéraires romanesques' },
+      { slug: 'creer-fabriquer-invention-et-imaginaire', titre: 'Créer, fabriquer : l\'invention et l\'imaginaire' },
+    ],
+    terminale: [
+      { slug: 'vivre-aujourd-hui-rythmes-et-cadences', titre: 'Vivre aujourd\'hui : rythmes et cadences de la vie moderne' },
+      { slug: 'lire-un-corpus-et-argumenter', titre: 'Lire un corpus et argumenter à l\'écrit' },
+    ],
+  },
+  'histoire-geo-pro': {
+    seconde: [
+      { slug: 'l-expansion-du-monde-connu', titre: 'L\'expansion du monde connu (XVe-XVIIIe siècle)' },
+      { slug: 'l-amerique-et-l-europe-en-revolution', titre: 'L\'Amérique et l\'Europe en révolution (des années 1760 à 1804)' },
+      { slug: 'metiers-compagnons-et-chef-d-oeuvre-au-xixe-siecle', titre: 'Métiers, compagnons, compagnonnage et chef-d\'œuvre au XIXe siècle' },
+      { slug: 'des-reseaux-de-production-et-d-echanges-mondialises', titre: 'Des réseaux de production et d\'échanges mondialisés' },
+      { slug: 'une-circulation-croissante-et-diverse-des-personnes', titre: 'Une circulation croissante et diverse des personnes à l\'échelle mondiale' },
+    ],
+  },
 };

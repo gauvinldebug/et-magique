@@ -1,0 +1,37 @@
+questions:
+- question: 'Le narrateur d''un roman est :'
+  choix:
+  - celui qui raconte l'histoire
+  - toujours l'auteur
+  - le personnage principal
+  - le lecteur
+  bonne: 0
+  explication: Il est distinct de l'auteur.
+  revoir: cours
+- question: 'En point de vue interne, le lecteur :'
+  choix:
+  - connaît les pensées d'un personnage
+  - voit les personnages de l'extérieur seulement
+  - connaît l'avenir
+  - ne sait rien des lieux
+  bonne: 0
+  explication: On voit par ses yeux.
+  revoir: cours
+- question: 'Un roman d''apprentissage raconte :'
+  choix:
+  - la formation d'un jeune personnage
+  - la vie d'un animal
+  - une enquête policière
+  - un voyage dans le futur
+  bonne: 0
+  explication: Le personnage se forme au contact du monde.
+  revoir: cours
+- question: 'Le tournant d''un parcours est :'
+  choix:
+  - le moment où le personnage change de direction
+  - le premier chapitre
+  - la description du lieu
+  - le titre du roman
+  bonne: 0
+  explication: Il transforme le personnage.
+  revoir: cours

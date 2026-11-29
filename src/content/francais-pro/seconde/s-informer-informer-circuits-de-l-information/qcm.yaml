@@ -1,0 +1,37 @@
+questions:
+- question: 'Recouper une information, c''est :'
+  choix:
+  - la comparer avec d'autres sources indépendantes
+  - la partager sur plusieurs réseaux
+  - la résumer
+  - la traduire
+  bonne: 0
+  explication: On vérifie qu'elle est confirmée ailleurs.
+  revoir: cours
+- question: 'Un algorithme de réseau social montre surtout :'
+  choix:
+  - ce qui vous a déjà fait réagir
+  - les informations les plus vraies
+  - les articles les plus récents seulement
+  - ce que choisit un journaliste
+  bonne: 0
+  explication: Il se base sur vos réactions passées.
+  revoir: cours
+- question: Lequel est un fait ?
+  choix:
+  - La mairie a voté le budget mardi.
+  - Ce budget est injuste.
+  - Le maire a eu raison.
+  - C'est une très bonne nouvelle.
+  bonne: 0
+  explication: Il est vérifiable.
+  revoir: cours
+- question: 'Le chapeau d''un article :'
+  choix:
+  - résume l'essentiel en quelques lignes
+  - donne l'avis du journaliste
+  - liste les sources
+  - est la dernière phrase
+  bonne: 0
+  explication: Il vient juste après le titre.
+  revoir: cours
