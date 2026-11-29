@@ -2,15 +2,17 @@
 // Une matière en petite pastille (accueil, dossiers). Lien si href, sinon « Bientôt » grisé.
 // Une matière fermée (ferme dans site.ts) devient un bouton « Je le veux » avec le nombre d'élèves qui la réclament.
 import { AFFICHES } from '../data/affiches';
-import { matiere } from '../data/site';
-interface Props { slug: string; nom: string; href?: string; detail?: string }
-const { slug, nom, href, detail } = Astro.props;
-const x = AFFICHES[slug];
-const reclamable = !href && !!matiere(slug)?.ferme;
+import { matiere, OPTIONS_FERMEES } from '../data/site';
+interface Props { slug: string; nom: string; href?: string; detail?: string; reclamer?: string; forme?: string }
+const { slug, nom, href, detail, reclamer, forme } = Astro.props;
+const x = AFFICHES[forme ?? slug];
+// reclamer : id d'une option fermée (« maths-expertes »), sinon la matière elle-même si elle est fermée.
+const id = reclamer && OPTIONS_FERMEES[reclamer] ? reclamer : !href && matiere(slug)?.ferme ? slug : undefined;
+const reclamable = !href && !!id;
 const Tag = href ? 'a' : reclamable ? 'button' : 'span';
 ---
 <li data-matiere={slug}>
-  <Tag class:list={['dos-puce', { bientot: !href, reclamer: reclamable }]} href={href} type={reclamable ? 'button' : undefined} data-reclamer={reclamable ? slug : undefined} aria-pressed={reclamable ? 'false' : undefined}>
+  <Tag class:list={['dos-puce', { bientot: !href, reclamer: reclamable }]} href={href} type={reclamable ? 'button' : undefined} data-reclamer={id} aria-pressed={reclamable ? 'false' : undefined}>
     <span class="gbar-mini" style={`--fond:${x?.fond ?? 'var(--ink)'}`} aria-hidden="true"><Fragment set:html={x?.forme ?? ''} /></span>
     <span>{nom}</span>
     {detail && <small>{detail}</small>}

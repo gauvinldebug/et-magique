@@ -3,8 +3,8 @@
 // La page est publique mais vide : tout passe par l'API, protégée par ADMIN_PASSWORD.
 import Base from '../layouts/Base.astro';
 import Logo from '../components/Logo.astro';
-import { MATIERES } from '../data/site';
-const nomsFermees = JSON.stringify(Object.fromEntries(MATIERES.filter((m) => m.ferme).map((m) => [m.slug, m.nom])));
+import { reclamables } from '../data/site';
+const nomsFermees = JSON.stringify(reclamables());
 // Lien de partage du tableau Umami, affiché seulement ici. Une variable de build peut le remplacer.
 const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umami.is/share/ow8UCB6RHK69Ahgx';
 ---

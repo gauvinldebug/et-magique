@@ -3,9 +3,12 @@
 import Texte from '../layouts/Texte.astro';
 import documents from '../data/documents.json';
 import { matiere } from '../data/site';
+import { chapitresPublies } from '../lib/contenu';
 
 type Doc = { src: string; cible: string; titre: string; auteur: string; date: string; licence: string; licenceUrl: string; source: string };
-const docs = documents as Doc[];
+// Seulement les documents des chapitres en ligne (les matières et options fermées sont masquées).
+const publies = new Set((await chapitresPublies()).map((c) => `${c.matiere}/${c.niveau}/${c.slug}`));
+const docs = (documents as Doc[]).filter((d) => publies.has(d.cible));
 const nomMatiere = (slug: string) => matiere(slug)?.nom ?? slug;
 const groupes = new Map<string, Doc[]>();
 for (const d of docs) {
