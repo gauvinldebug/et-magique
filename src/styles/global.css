@@ -1604,3 +1604,12 @@ a.dos-puce:hover small { color: #1A1A40; }
 .prose figure.document .credit a { color: inherit; }
 @media (max-width: 600px) { .prose figure.document { margin-right: 6px; box-shadow: 6px 6px 0 var(--jaune); } .prose figure.document figcaption { padding: 10px 12px 12px; } }
 @media print { .prose figure.document { box-shadow: none; break-inside: avoid; } .prose figure.document img { max-height: 9cm; } .prose figure.document > a { background: none; } }
+
+/* Accueil : la carte du calendrier des révisions */
+.h-cal { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 22px; padding: 20px 24px; background: var(--bleu); color: #fff; text-decoration: none; border: 2px solid var(--encre); box-shadow: 8px 8px 0 var(--rose); margin-bottom: 18px; }
+.h-cal-num { display: grid; place-items: center; width: 84px; aspect-ratio: 1; border-radius: 50%; background: var(--jaune); color: var(--ink); font-family: var(--f-titre); font-size: 2.6rem; font-weight: 800; font-stretch: 75%; }
+.h-cal-txt { display: grid; gap: 4px; }
+.h-cal-txt .k { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; opacity: .85; }
+.h-cal-txt b { font-family: var(--f-titre); font-size: clamp(1.5rem, 4vw, 2.2rem); font-stretch: 75%; line-height: 1; }
+.h-cal:hover { filter: brightness(1.06); }
+@media (max-width: 700px) { .h-cal { grid-template-columns: auto 1fr; gap: 14px 16px; padding: 18px; } .h-cal-num { width: 64px; font-size: 2rem; } .h-cal .btn { grid-column: 1 / -1; justify-self: start; } }

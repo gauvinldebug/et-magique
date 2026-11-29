@@ -1,0 +1,325 @@
+---
+// Le calendrier des révisions : du 1er au 24 décembre, une case s'ouvre chaque jour à minuit (heure de l'appareil).
+// Dans la case : le piège du jour, trois questions éclair à ton niveau et le Short du jour sur la chaîne.
+// Les cases passées restent ouvertes, mais seule celle du jour compte pour la série du défi du jour.
+// Hors décembre, la page devient « la case du jour » : un piège par jour, repris dans l'ordre.
+import Base from '../../layouts/Base.astro';
+import { CHAINE, SITE } from '../../data/site';
+import { PIEGES } from '../../data/calendrier';
+const shorts = CHAINE ? `${CHAINE}/shorts` : '';
+---
+<Base titre={`Le calendrier des révisions · ${SITE.nom}`} description="Une case par jour du 1er au 24 décembre : un piège classique expliqué, trois questions éclair et le Short du jour. Gratuit, sans compte.">
+  <div class="cal" data-cal data-n={PIEGES.length} data-shorts={shorts}>
+    <header class="cal-tete">
+      <svg class="cal-formes" viewBox="0 0 400 300" preserveAspectRatio="xMaxYMin slice" aria-hidden="true">
+        <circle cx="330" cy="70" r="120" fill="#F2E94E" />
+        <polygon points="190,300 290,120 390,300" fill="#FF7AA8" />
+      </svg>
+      <div class="wrap">
+        <p class="cal-k" data-cal-k>1er au 24 décembre</p>
+        <h1 data-cal-titre>Le calendrier des révisions.</h1>
+        <p class="cal-chapeau" data-cal-chapeau>Une case s'ouvre chaque jour à minuit. Dedans : un piège classique expliqué, trois questions éclair à ton niveau et le Short du jour.</p>
+        <p class="cal-compte" data-cal-compte hidden></p>
+      </div>
+    </header>
+
+    <div class="wrap cal-corps">
+      <section class="cal-ouverte" data-panneau hidden aria-live="polite"></section>
+
+      <ol class="cal-grille" data-grille aria-label="Les 24 cases">
+        {PIEGES.map((_, i) => (
+          <li>
+            <button type="button" class="cal-case" data-case={i + 1} disabled>
+              <span class="cal-num">{i + 1}</span>
+              <span class="cal-etat" data-etat>déc.</span>
+            </button>
+          </li>
+        ))}
+      </ol>
+      <p class="cal-legende" data-legende>Une case ouverte le jour même garde son disque jaune. Les cases ratées s'ouvrent en retard, mais ne comptent pas pour ta série.</p>
+    </div>
+  </div>
+</Base>
+
+<script>
+  import { melangerChoix, bouton } from '../../scripts/melange';
+  import { lire as lireProfil, ecrire as ecrireProfil, CLASSES } from '../../scripts/profil';
+
+  type Case = { m: string; n: string; t: string; x: string; h: string };
+  type Q = { q: string; c: string[]; b: number; e: string; h: string; t: string };
+  type Defi = { dernier?: number; serie?: number; record?: number };
+  type Cal = { annee?: number; aTemps?: number[]; vues?: number[]; eclair?: Record<string, number> };
+
+  const track = (e: string, d?: object) => (window as any).umami?.track(e, d);
+  const lireJ = <T,>(cle: string): T => { try { return JSON.parse(localStorage.getItem(cle) || '{}'); } catch { return {} as T; } };
+  const ecrireJ = (cle: string, v: object) => { try { localStorage.setItem(cle, JSON.stringify(v)); } catch { /* navigation privée */ } };
+  const numeroJour = (d: Date) => Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 864e5);
+  const lettres = 'ABCDE';
+  const NOMS_CLASSES: Record<string, string> = { '6e': '6e', '5e': '5e', '4e': '4e', '3e': '3e', seconde: '2de', premiere: '1re', terminale: 'Tle' };
+  // Les matières des questions éclair : maths et français chaque jour, puis une troisième qui tourne.
+  const TOURNANTES = ['physique', 'histoire', 'svt', 'anglais'];
+
+  const racine = document.querySelector<HTMLElement>('[data-cal]');
+  if (racine) {
+    const N = Number(racine.dataset.n);
+    const shorts = racine.dataset.shorts || '';
+    const panneau = racine.querySelector<HTMLElement>('[data-panneau]')!;
+    const grille = racine.querySelector<HTMLElement>('[data-grille]')!;
+    const cases = [...racine.querySelectorAll<HTMLButtonElement>('[data-case]')];
+    const maintenant = new Date();
+    const jour = numeroJour(maintenant);
+    const annee = maintenant.getFullYear();
+    const enDecembre = maintenant.getMonth() === 11 && maintenant.getDate() <= N;
+    const avant = maintenant.getMonth() === 10;
+    // Le numéro de la case du jour (0 : aucune encore).
+    const duJour = enDecembre ? maintenant.getDate() : 0;
+
+    let cal = lireJ<Cal>('calendrier');
+    if (cal.annee !== annee) { cal = { annee, aTemps: [], vues: [], eclair: {} }; ecrireJ('calendrier', cal); }
+
+    let contenu: Case[] | null = null;
+    const charger = async () => {
+      if (!contenu) contenu = (await (await fetch('/calendrier/cases.json')).json()).cases as Case[];
+      return contenu;
+    };
+
+    // Compte à rebours jusqu'à minuit (ou jusqu'au 1er décembre).
+    const compte = racine.querySelector<HTMLElement>('[data-cal-compte]')!;
+    const majCompte = () => {
+      const d = new Date();
+      const cible = avant ? new Date(d.getFullYear(), 11, 1) : new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1);
+      const s = Math.max(0, Math.floor((cible.getTime() - d.getTime()) / 1000));
+      if (s === 0) { location.reload(); return; }
+      const j = Math.floor(s / 86400), h = Math.floor((s % 86400) / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+      const deux = (x: number) => String(x).padStart(2, '0');
+      const reste = j > 0 ? `${j} j ${h} h ${deux(m)} min` : `${h} h ${deux(m)} min ${deux(sec)} s`;
+      compte.textContent = avant ? `La première case s'ouvre dans ${reste}.` : duJour && duJour < N ? `Prochaine case dans ${reste}.` : `Prochain piège dans ${reste}.`;
+    };
+
+    const dessinerGrille = () => {
+      cases.forEach((b) => {
+        const n = Number(b.dataset.case);
+        const etat = b.querySelector<HTMLElement>('[data-etat]')!;
+        const ouverte = enDecembre && n <= duJour;
+        b.disabled = !ouverte;
+        b.classList.toggle('ouverte', ouverte);
+        b.classList.toggle('aujourdhui', n === duJour);
+        b.classList.toggle('a-temps', !!cal.aTemps?.includes(n));
+        b.classList.toggle('vue', !!cal.vues?.includes(n));
+        etat.textContent = n === duJour ? (cal.vues?.includes(n) ? 'ouverte' : 'à ouvrir') : ouverte ? (cal.aTemps?.includes(n) ? 'faite' : cal.vues?.includes(n) ? 'en retard' : 'ratée') : `${n} déc.`;
+        b.setAttribute('aria-label', ouverte ? `Case ${n}, ${etat.textContent}` : `Case ${n}, s'ouvre le ${n} décembre`);
+      });
+    };
+
+    // La série du défi du jour : ouvrir la case du jour et répondre compte comme une journée jouée.
+    const compterSerie = () => {
+      const e = lireJ<Defi & Record<string, unknown>>('defi-du-jour');
+      if (e.dernier !== jour) {
+        e.serie = e.dernier === jour - 1 ? (e.serie ?? 0) + 1 : 1;
+        e.dernier = jour;
+        e.record = Math.max(e.record ?? 0, e.serie);
+        ecrireJ('defi-du-jour', e);
+      }
+      return e.serie ?? 1;
+    };
+    const serieActuelle = () => { const e = lireJ<Defi>('defi-du-jour'); return e.dernier !== undefined && e.dernier >= jour - 1 ? e.serie ?? 0 : 0; };
+
+    const eclair = async (zone: HTMLElement, classe: string) => {
+      zone.innerHTML = '<p class="cal-attente">Chargement des questions…</p>';
+      const matieres = ['maths', 'francais', TOURNANTES[jour % TOURNANTES.length]];
+      const qs: Q[] = [];
+      for (const [i, m] of matieres.entries()) {
+        try {
+          const r = await fetch(`/defi/${m}/${classe}.json`);
+          if (!r.ok) continue;
+          const { questions } = await r.json() as { questions: Q[] };
+          if (!questions.length) continue;
+          // Pas la même question que le défi du jour : graine différente.
+          const h = Math.imul((jour + 7919 * (i + 1)) ^ 0x51ed27, 2246822519) >>> 0;
+          qs.push(questions[h % questions.length]);
+        } catch { /* hors ligne */ }
+      }
+      if (!qs.length) { zone.innerHTML = '<p class="cal-attente">Pas de question éclair pour cette classe aujourd\'hui.</p>'; return; }
+      zone.innerHTML = qs.map((q, i) => `
+        <div class="cal-q" data-q="${i}">
+          <a class="cal-source" href="${q.h}">${q.t}</a>
+          <p class="qtext">${q.q}</p>
+          <div class="ans">${q.c.map((c, k) => `<button type="button" data-c="${k}"><span class="lt">${lettres[k]}</span><span>${c}</span></button>`).join('')}</div>
+          <div class="fb" data-fb hidden><b></b><div>${q.e}</div></div>
+        </div>`).join('') + '<p class="cal-score" data-score hidden></p>';
+      const score = zone.querySelector<HTMLElement>('[data-score]')!;
+      const majScore = () => {
+        const faits = qs.map((_, i) => cal.eclair?.[`${jour}/${classe}/${i}`]).filter((x) => x !== undefined);
+        if (!faits.length) return;
+        const bons = qs.filter((q, i) => cal.eclair?.[`${jour}/${classe}/${i}`] === q.b).length;
+        score.hidden = false;
+        const n = serieActuelle();
+        score.textContent = faits.length < qs.length
+          ? `${faits.length} sur ${qs.length} faites.`
+          : `${bons} sur ${qs.length}. Série : ${n} jour${n > 1 ? 's' : ''} d'affilée. Reviens demain pour la case suivante.`;
+      };
+      zone.querySelectorAll<HTMLElement>('[data-q]').forEach((bloc) => {
+        const i = Number(bloc.dataset.q);
+        const q = qs[i];
+        const cle = `${jour}/${classe}/${i}`;
+        melangerChoix(bloc.querySelector<HTMLElement>('.ans')!, jour * 17 + i * 101 + classe.length);
+        const btns = [...bloc.querySelectorAll<HTMLButtonElement>('[data-c]')];
+        const montrer = (choix: number) => {
+          const ok = choix === q.b;
+          btns.forEach((x) => { x.disabled = true; });
+          bouton(btns, q.b)?.classList.add('good');
+          if (!ok) bouton(btns, choix)?.classList.add('bad');
+          const fb = bloc.querySelector<HTMLElement>('[data-fb]')!;
+          fb.hidden = false; fb.classList.add(ok ? 'ok' : 'ko');
+          fb.querySelector('b')!.textContent = ok ? 'Bien vu.' : 'Raté, voici pourquoi.';
+        };
+        btns.forEach((b) => b.addEventListener('click', () => {
+          const choix = Number(b.dataset.c);
+          cal = lireJ<Cal>('calendrier');
+          cal.eclair = { ...(cal.eclair ?? {}), [cle]: choix };
+          ecrireJ('calendrier', cal);
+          const serie = compterSerie();
+          montrer(choix);
+          majScore();
+          track('calendrier-eclair', { classe, reussi: choix === q.b, serie });
+        }));
+        const deja = cal.eclair?.[cle];
+        if (deja !== undefined) montrer(deja);
+      });
+      majScore();
+    };
+
+    const zoneEclair = (zone: HTMLElement) => {
+      const p = lireProfil();
+      if (p?.classe) {
+        zone.innerHTML = '';
+        const tete = document.createElement('div');
+        tete.className = 'cal-eclair-tete';
+        tete.innerHTML = `<h3>Trois questions éclair</h3><button type="button" class="cal-changer">${NOMS_CLASSES[p.classe] ?? p.classe} · changer</button>`;
+        const qz = document.createElement('div');
+        qz.className = 'cal-qs';
+        zone.append(tete, qz);
+        tete.querySelector('button')!.addEventListener('click', () => { ecrireProfil(null); zoneEclair(zone); });
+        eclair(qz, p.classe);
+        return;
+      }
+      zone.innerHTML = `<div class="cal-eclair-tete"><h3>Trois questions éclair</h3></div><p class="cal-attente">Tu es en</p>
+        <div class="cal-classes" role="group" aria-label="Ta classe">${CLASSES.map((c) => `<button type="button" data-cl="${c.slug}">${c.court}</button>`).join('')}</div>`;
+      zone.querySelectorAll<HTMLButtonElement>('[data-cl]').forEach((b) => b.addEventListener('click', () => {
+        ecrireProfil({ classe: b.dataset.cl!, specialites: [], difficultes: [], tout: false });
+        dispatchEvent(new Event('profil-change'));
+        zoneEclair(zone);
+      }));
+    };
+
+    const ouvrir = async (n: number, idx: number, duJourMeme: boolean, defiler: boolean) => {
+      panneau.hidden = false;
+      panneau.innerHTML = '<p class="cal-attente">Ouverture de la case…</p>';
+      let c: Case;
+      try { c = (await charger())[idx]; } catch { panneau.innerHTML = '<p class="cal-attente">La case n\'a pas pu s\'ouvrir. Vérifie ta connexion.</p>'; return; }
+      cal = lireJ<Cal>('calendrier');
+      if (enDecembre) {
+        cal.vues = [...new Set([...(cal.vues ?? []), n])];
+        if (duJourMeme) cal.aTemps = [...new Set([...(cal.aTemps ?? []), n])];
+        ecrireJ('calendrier', cal);
+        dessinerGrille();
+      }
+      const etiquette = enDecembre ? `Case ${n}${duJourMeme ? ' · aujourd\'hui' : ' · ouverte en retard'}` : 'La case du jour';
+      panneau.innerHTML = `
+        <div class="cal-piege">
+          <p class="cal-k">${etiquette}</p>
+          <p class="cal-mat">Le piège du jour · ${c.m} · ${c.n}</p>
+          <h2>${c.t}</h2>
+          <div class="cal-texte">${c.x}</div>
+          ${c.h ? `<a class="cal-lien" href="${c.h}">Revoir le chapitre <span aria-hidden="true">→</span></a>` : ''}
+        </div>
+        ${duJourMeme ? '<div class="cal-eclair" data-eclair></div>' : ''}
+        ${duJourMeme && shorts ? `<a class="cal-short" href="${shorts}" target="_blank" rel="noopener" data-umami-event="calendrier-short">
+            <svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#fff"/><path d="M11 5.5v9l8-4.5z" fill="#D9002A"/></svg>
+            <span><b>Le Short du jour</b><small>Une notion en moins d'une minute, sur la chaîne</small></span></a>` : ''}`;
+      const ze = panneau.querySelector<HTMLElement>('[data-eclair]');
+      if (ze) zoneEclair(ze);
+      panneau.animate([{ opacity: 0, transform: 'translateY(12px)' }, { opacity: 1, transform: 'none' }], { duration: 350, easing: 'ease-out' });
+      if (defiler) panneau.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      track('calendrier-case', { n, aTemps: duJourMeme });
+    };
+
+    cases.forEach((b) => b.addEventListener('click', () => {
+      const n = Number(b.dataset.case);
+      b.animate([{ transform: 'perspective(400px) rotateY(0)' }, { transform: 'perspective(400px) rotateY(-70deg)' }, { transform: 'perspective(400px) rotateY(0)' }], { duration: 450, easing: 'ease-out' });
+      ouvrir(n, n - 1, n === duJour, true);
+    }));
+
+    const titre = racine.querySelector<HTMLElement>('[data-cal-titre]')!;
+    const k = racine.querySelector<HTMLElement>('[data-cal-k]')!;
+    const chapeau = racine.querySelector<HTMLElement>('[data-cal-chapeau]')!;
+    compte.hidden = false;
+    majCompte();
+    setInterval(majCompte, 1000);
+    dessinerGrille();
+    if (enDecembre) {
+      k.textContent = `1er au 24 décembre · case ${duJour} sur ${N}`;
+      // La case du jour s'ouvre d'elle-même si on l'a déjà ouverte aujourd'hui.
+      if (cal.vues?.includes(duJour)) ouvrir(duJour, duJour - 1, true, false);
+    } else if (!avant) {
+      // Hors décembre : une case du jour, sans grille.
+      k.textContent = 'Un piège par jour';
+      titre.textContent = 'La case du jour.';
+      chapeau.textContent = 'Chaque jour à minuit, un nouveau piège classique expliqué, trois questions éclair à ton niveau et le Short du jour.';
+      grille.hidden = true;
+      racine.querySelector<HTMLElement>('[data-legende]')!.hidden = true;
+      ouvrir(0, jour % N, true, false);
+    }
+  }
+</script>
+
+<style is:global>
+  .cal-tete { position: relative; overflow: hidden; background: var(--bleu); color: #fff; padding: clamp(36px, 7vw, 80px) 0 clamp(30px, 5vw, 56px); }
+  .cal-formes { position: absolute; inset: 0 0 auto auto; width: min(60%, 520px); height: 100%; opacity: .95; }
+  .cal-tete .wrap { position: relative; }
+  .cal-k { font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; margin: 0; }
+  .cal-tete h1 { font-size: clamp(2.6rem, 9vw, 5.6rem); font-weight: 800; font-stretch: 75%; letter-spacing: -.035em; line-height: .9; margin: 10px 0 16px; max-width: 11ch; }
+  .cal-chapeau { max-width: 46ch; font-size: 1.05rem; margin: 0; }
+  .cal-compte { display: inline-block; margin: 18px 0 0; padding: 8px 14px; background: var(--jaune); color: var(--ink); font-weight: 700; font-variant-numeric: tabular-nums; }
+  .cal-corps { display: grid; gap: 28px; padding-top: 32px; padding-bottom: 56px; }
+  .cal-grille { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
+  @media (max-width: 760px) { .cal-grille { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  .cal-case { position: relative; width: 100%; aspect-ratio: 1; display: grid; align-content: space-between; padding: 10px; text-align: left; border: 2px solid var(--encre); background: var(--carte); color: var(--encre); cursor: pointer; overflow: hidden; }
+  .cal-case:disabled { cursor: default; background: var(--gris); border-style: dashed; color: var(--encre-2); }
+  .cal-num { font-family: var(--f-titre); font-size: clamp(1.8rem, 6vw, 2.8rem); font-weight: 800; font-stretch: 75%; line-height: .9; position: relative; }
+  .cal-etat { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; position: relative; }
+  .cal-case.ouverte::before { content: ""; position: absolute; width: 70%; aspect-ratio: 1; right: -18%; bottom: -18%; border-radius: 50%; background: var(--trait); }
+  .cal-case.a-temps::before { background: var(--jaune); }
+  .cal-case.aujourdhui { background: var(--rose); color: var(--ink); box-shadow: 6px 6px 0 var(--encre); }
+  .cal-case.aujourdhui:not(.vue) { animation: cal-pulse 1.6s ease-in-out infinite; }
+  @keyframes cal-pulse { 50% { transform: translateY(-3px); box-shadow: 8px 9px 0 var(--encre); } }
+  @media (prefers-reduced-motion: reduce) { .cal-case.aujourdhui:not(.vue) { animation: none; } }
+  .cal-case.ouverte:not(.aujourdhui):hover { background: var(--jaune); color: var(--ink); }
+  .cal-legende { color: var(--encre-2); font-size: .9rem; margin: 0; max-width: 60ch; }
+  .cal-ouverte { display: grid; gap: 20px; scroll-margin-top: 90px; }
+  .cal-piege { display: grid; gap: 12px; padding: clamp(20px, 4vw, 40px); background: var(--carte); border: 3px solid var(--encre); box-shadow: 10px 10px 0 var(--jaune); }
+  .cal-piege .cal-k { color: var(--encre-2); }
+  .cal-mat { margin: 0; font-weight: 700; color: var(--piege); }
+  .cal-piege h2 { font-size: clamp(1.8rem, 5vw, 3rem); font-weight: 800; font-stretch: 75%; letter-spacing: -.03em; line-height: .95; margin: 0; }
+  .cal-texte { max-width: 62ch; font-size: 1.02rem; line-height: 1.55; }
+  .cal-texte p { margin: 0 0 .8em; }
+  .cal-texte p:last-child { margin-bottom: 0; }
+  .cal-lien { justify-self: start; font-weight: 700; color: var(--encre); text-decoration: none; border-bottom: 3px solid var(--jaune); }
+  .cal-eclair { display: grid; gap: 16px; padding: clamp(20px, 4vw, 40px); border: 3px solid var(--encre); background: var(--carte); box-shadow: 10px 10px 0 var(--rose); }
+  .cal-eclair-tete { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .cal-eclair h3 { font-size: clamp(1.4rem, 4vw, 2rem); font-weight: 800; font-stretch: 75%; margin: 0; }
+  .cal-changer { border: 0; background: none; color: var(--encre-2); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; padding: 4px 0; }
+  .cal-classes { display: flex; flex-wrap: wrap; gap: 8px; }
+  .cal-classes button { min-width: 52px; padding: 10px 14px; border: 2px solid var(--encre); background: transparent; color: var(--encre); font-weight: 700; cursor: pointer; }
+  .cal-classes button:hover { background: var(--jaune); color: var(--ink); }
+  .cal-qs { display: grid; gap: 28px; max-width: 680px; }
+  .cal-q { display: grid; gap: 12px; }
+  .cal-source { justify-self: start; font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--encre-2); text-decoration: none; border-bottom: 2px solid var(--jaune); }
+  .cal-score { margin: 0; font-weight: 700; }
+  .cal-attente { margin: 0; color: var(--encre-2); }
+  .cal-short { display: flex; align-items: center; gap: 14px; padding: 16px 20px; background: var(--encre); color: var(--feuille); text-decoration: none; justify-self: start; max-width: 100%; }
+  .cal-short svg { width: 36px; height: 26px; flex: none; }
+  .cal-short b { display: block; font-family: var(--f-titre); font-size: 1.2rem; }
+  .cal-short small { display: block; opacity: .8; }
+  .cal-short:hover { filter: brightness(1.15); }
+</style>

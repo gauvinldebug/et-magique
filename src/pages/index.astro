@@ -86,6 +86,16 @@ const qr = abonnement ? await QRCode.toString(abonnement, { type: 'svg', margin:
         <a class="b-plus" href="/matieres/">Toutes les matières ({MATIERES.length}), collège, lycée, spécialités <span aria-hidden="true">→</span></a>
       </section>
 
+      <a class="h-cal" href="/calendrier/" data-umami-event="calendrier-accueil">
+        <span class="h-cal-num" data-hcal-num>24</span>
+        <span class="h-cal-txt">
+          <span class="k" data-hcal-k>Du 1er au 24 décembre</span>
+          <b data-hcal-titre>Le calendrier des révisions</b>
+          <span data-hcal-sous>Une case s'ouvre chaque jour : un piège expliqué, trois questions éclair, le Short du jour.</span>
+        </span>
+        <span class="btn jaune" data-hcal-btn>Voir le calendrier</span>
+      </a>
+
       <section class="h-duo" aria-label="Chaque jour">
         <a class="b-carte rose h-defi" href="/maths/#defi" data-defi-lien>
           <span class="k">Défi du jour</span>
@@ -121,6 +131,27 @@ const qr = abonnement ? await QRCode.toString(abonnement, { type: 'svg', margin:
     </div>
   </div>
 </Base>
+
+<script>
+  // La carte du calendrier : le numéro de la case du jour, ou « la case du jour » hors décembre.
+  const hc = document.querySelector<HTMLElement>('.h-cal');
+  if (hc) {
+    const d = new Date();
+    const dec = d.getMonth() === 11 && d.getDate() <= 24;
+    const q = (s: string) => hc.querySelector<HTMLElement>(`[data-hcal-${s}]`)!;
+    if (dec) {
+      q('num').textContent = String(d.getDate());
+      q('k').textContent = `Case ${d.getDate()} sur 24 · ouverte aujourd'hui`;
+      q('btn').textContent = 'Ouvrir la case';
+    } else if (d.getMonth() !== 10) {
+      q('num').textContent = String(d.getDate());
+      q('k').textContent = 'Chaque jour à minuit';
+      q('titre').textContent = 'La case du jour';
+      q('sous').textContent = 'Un piège classique expliqué, trois questions éclair et le Short du jour.';
+      q('btn').textContent = 'Ouvrir la case';
+    }
+  }
+</script>
 
 <script>
   import { lire, ecrire } from '../scripts/profil';
