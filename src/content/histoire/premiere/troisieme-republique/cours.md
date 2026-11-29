@@ -71,10 +71,14 @@ La République affronte l'Église catholique, souvent hostile à elle. La **loi 
 - Dans les **colonies**, les populations n'ont pas les droits des citoyens.
 
 ## Document : « J'accuse…! »
-
 > « Mon devoir est de parler, je ne veux pas être complice. »
 >
 > <cite>Émile Zola, « J'accuse…! », lettre au président de la République, *L'Aurore*, 13 janvier 1898</cite>
+
+<figure class="document">
+<a href="/documents/histoire/premiere/troisieme-republique-1.webp"><img src="/documents/histoire/premiere/troisieme-republique-1.webp" width="753" height="1000" alt="Une du journal L&#x27;Aurore : en très gros titre « J&#x27;accuse…! », puis « Lettre au président de la République par Émile Zola », suivie de colonnes de texte serré." loading="lazy" decoding="async"></a>
+<figcaption><strong>La une de L'Aurore du 13 janvier 1898.</strong> Le titre, trouvé par Clemenceau, occupe toute la largeur : le journal est tiré à 300 000 exemplaires. <span class="credit">L'Aurore. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:J%E2%80%99accuse.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
 
 **Ce que montre ce document** : un écrivain célèbre utilise la **liberté de la presse** (loi de 1881) pour dénoncer une injustice d'État. Zola accuse nommément des officiers d'avoir couvert le vrai coupable. Il est condamné pour diffamation, mais son article relance l'affaire. C'est la naissance de la figure de l'**intellectuel engagé**.
 

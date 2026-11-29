@@ -20,4 +20,6 @@ Les vidéos, cours, exercices, corrigés, QCM, fiches et illustrations d'Astrola
 
 Pour toute autre utilisation, écris-nous via le [cahier de demandes](/demandes/).
 
+Les **documents d'illustration** des cours (photographies, tableaux, cartes d'époque) ne sont pas de nous : ils sont dans le domaine public ou sous licence libre, et gardent leur propre licence. Leurs auteurs et sources sont listés sur la page [Crédits des documents](/credits-documents/), et rappelés sous chaque document.
+
 Les sujets d'annales sont publiés par l'[APMEP](https://www.apmep.fr/) sur son site : nous mettons seulement un lien vers eux.

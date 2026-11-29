@@ -91,9 +91,14 @@ En 1915, le gouvernement de l'**Empire ottoman** (allié de l'Allemagne) accuse 
 
 ## Document : une photographie de tranchée
 
-> Une photographie prise à Verdun en 1916 montre des soldats français assis dans une tranchée boueuse, casque sur la tête, fusil contre la paroi. Le terrain autour est retourné par les obus, sans un arbre debout.
+<figure class="document">
+<a href="/documents/histoire/3e/premiere-guerre-mondiale-1.webp"><img src="/documents/histoire/3e/premiere-guerre-mondiale-1.webp" width="960" height="984" alt="Photographie en noir et blanc : des soldats français assis dans une tranchée aux parois de terre, l'un torse nu recoud un vêtement, des fusils posés contre la paroi." loading="lazy" decoding="async"></a>
+<figcaption><strong>Soldats du 164e régiment d'infanterie en première ligne, région de Verdun, été 1916.</strong> Photographie de l'agence Rol, une agence de presse parisienne. <span class="credit">Agence Rol (Gallica, BnF). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Soldats_de_1%C3%A8re_ligne_du_164%C3%A8me_d%27infanterie_dans_une_tranch%C3%A9e_r%C3%A9gion_de_Verdun_1916_Agence_Rol_btv1b6951876f_1.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
 
-**Ce que montre ce document** : la guerre de position transforme le combat en longue attente sous les bombardements, dans des conditions épuisantes. Pour l'analyser, on se demande qui a pris la photo : beaucoup d'images de l'époque étaient prises ou contrôlées par l'armée, et la censure interdisait de montrer les cadavres. Les **lettres des poilus**, elles aussi relues par la censure, complètent ce que les photos ne disent pas.
+**Ce que montre ce document.** Les soldats vivent dans un trou creusé dans la terre, à peine protégé par des planches. On voit l'attente : l'un recoud ses vêtements, d'autres discutent, les fusils sont posés contre la paroi. C'est la réalité de la **guerre de position** : de longues journées sous la menace des obus, entre deux assauts.
+
+**Ce qu'il ne montre pas.** Pour analyser une photo, on se demande qui l'a prise et pour qui. Celle-ci vient d'une agence de presse : elle était destinée aux journaux, donc relue par la **censure**, qui interdisait de montrer les morts, les blessés ou la peur. La scène paraît presque calme. Les **lettres des poilus**, elles aussi surveillées mais plus libres, racontent ce que les photos taisent : la boue, les rats, les camarades tués.
 
 ## Le bilan
 

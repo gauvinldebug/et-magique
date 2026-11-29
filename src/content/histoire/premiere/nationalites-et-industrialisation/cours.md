@@ -66,10 +66,14 @@ La **Prusse**, dirigée par le chancelier **Bismarck**, unifie l'Allemagne « pa
 </div>
 
 ## Document : le discours de Bismarck
-
 > « Ce n'est pas par des discours et des votes de la majorité que les grandes questions de notre temps seront résolues […] mais par le fer et par le sang. »
 >
 > <cite>Otto von Bismarck, discours devant la commission du budget de la Chambre prussienne, 30 septembre 1862</cite>
+
+<figure class="document">
+<a href="/documents/histoire/premiere/nationalites-et-industrialisation-1.webp"><img src="/documents/histoire/premiere/nationalites-et-industrialisation-1.webp" width="960" height="737" alt="Caricature en deux scènes : à gauche, Bismarck et un officier entraînent une Justice aux yeux bandés ; à droite, deux hommes d'État en habit escortent une femme qui représente le Droit. Légende : Macht vor Recht oder Recht vor Macht ?" loading="lazy" decoding="async"></a>
+<figcaption><strong>« La force avant le droit, ou le droit avant la force ? », caricature du journal satirique berlinois Kladderadatsch, février 1863.</strong> À gauche, Bismarck et un officier entraînent la Justice, les yeux bandés ; à droite, Stein et Hardenberg, les réformateurs libéraux de la Prusse du début du siècle, escortent le Droit. Le journal se moque de Bismarck, qui gouverne sans que le Parlement vote le budget. <span class="credit">Kladderadatsch, journal satirique berlinois. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Macht_geht_vor_Recht.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
 
 **Ce que montre ce document** : Bismarck rejette la méthode libérale de 1848 (les parlements, les votes) et annonce une unification par la **force militaire**, fondée sur l'industrie (le fer). Il tiendra parole : trois guerres en sept ans. L'unité allemande se fait autour de la Prusse, par le haut, et non par un soulèvement populaire.
 

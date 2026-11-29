@@ -63,7 +63,10 @@ La révolution gagne l'Europe : Vienne, Berlin, Milan, Budapest. Partout, on ré
 
 ## Document : *La Liberté guidant le peuple*
 
-> Le tableau d'**Eugène Delacroix** (1830) montre une femme coiffée d'un bonnet phrygien, drapeau tricolore à la main, qui entraîne sur une barricade des insurgés de toutes conditions (un bourgeois en haut-de-forme, un ouvrier, un enfant armé de pistolets) au-dessus de corps de soldats tombés.
+<figure class="document">
+<a href="/documents/histoire/premiere/europe-1814-1848-1.webp"><img src="/documents/histoire/premiere/europe-1814-1848-1.webp" width="960" height="760" alt="Tableau : une femme au bonnet phrygien, drapeau tricolore levé, entraîne sur une barricade un bourgeois en chapeau haut-de-forme, un ouvrier armé et un enfant aux pistolets, au-dessus de corps étendus." loading="lazy" decoding="async"></a>
+<figcaption><strong>Eugène Delacroix, La Liberté guidant le peuple, 1830.</strong> Huile sur toile, 2,6 m sur 3,25 m, musée du Louvre. <span class="credit">Eugène Delacroix, musée du Louvre. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_La_libert%C3%A9_guidant_le_peuple.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
 
 **Ce que montre ce document** : peint juste après les Trois Glorieuses, le tableau célèbre la révolution de 1830 comme un soulèvement de tout le peuple uni. La femme est une **allégorie** de la Liberté. Le drapeau tricolore, interdit sous la Restauration (qui avait le drapeau blanc), est le symbole du retour aux idéaux de 1789.
 

@@ -75,9 +75,14 @@ La jeunesse est enrôlée dans les **Jeunesses hitlériennes**, la propagande de
 
 ## Document : une affiche de propagande
 
-> Une affiche nazie des années 1930 montre un jeune homme blond en uniforme, regard tourné vers l'horizon, avec le slogan « La jeunesse sert le Führer ».
+<figure class="document">
+<a href="/documents/histoire/3e/democraties-et-totalitarismes-1.webp"><img src="/documents/histoire/3e/democraties-et-totalitarismes-1.webp" width="713" height="1000" alt="Affiche en couleurs : une jeune fille blonde et souriante, en uniforme sombre, tient un drapeau à croix gammée ; texte : Bund Deutscher Mädel in der Hitler-Jugend." loading="lazy" decoding="async"></a>
+<figcaption><strong>« Ligue des jeunes filles allemandes dans la Jeunesse hitlérienne », affiche de Ludwig Hohlwein, 1933.</strong> Elle appelle les jeunes filles à s'inscrire dans l'organisation du parti nazi. <span class="credit">Ludwig Hohlwein. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Ludwig_HOHLWEIN_Bund_Deutscher_M%C3%A4del_in_der_Hitler_Jugend_BDM_Mitgliederwerbung_Hitler-Jugend_1933_Ansichtskarte_Propaganda_Drittes_Reich_Nazi_Germany_Picture_postcard_Public_Domain_No_known_copyright_627900-000013.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
 
-**Ce que montre ce document** : la propagande veut créer un « homme nouveau » obéissant, au service du chef. L'image idéalisée (jeunesse, force, uniformité) sert l'idéologie raciste et l'embrigadement.
+**Ce que montre ce document.** Tout est fait pour séduire : une jeune fille blonde, souriante, en bonne santé, le regard tourné vers l'avenir, en uniforme, sous le drapeau à croix gammée. Le dessin est simple, les couleurs vives, pour être compris d'un coup d'œil.
+
+**Ce qu'il faut comprendre.** C'est de la **propagande** : l'image ne montre pas la réalité, elle diffuse un modèle. Le régime veut fabriquer un « homme nouveau », et ici une « femme nouvelle », obéissante, sportive, dévouée au chef et à la « race » aryenne. Le choix d'une fille blonde n'est pas un hasard : il reflète l'idéologie **raciste** du nazisme. À partir de 1936, l'entrée dans la Jeunesse hitlérienne devient obligatoire : c'est l'**embrigadement** de toute la jeunesse.
 
 ## La France : une démocratie qui résiste
 

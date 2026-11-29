@@ -81,10 +81,14 @@ Course aux armements nucléaires, **conquête spatiale** (l'URSS envoie le premi
 </div>
 
 ## Document : le discours de Kennedy à Berlin
-
 > « Ich bin ein Berliner. »
 >
 > <cite>John F. Kennedy, président des États-Unis, discours à Berlin-Ouest, 26 juin 1963</cite>
+
+<figure class="document">
+<a href="/documents/histoire/3e/guerre-froide-1.webp"><img src="/documents/histoire/3e/guerre-froide-1.webp" width="960" height="949" alt="Photographie en couleurs : une foule immense remplit une place de Berlin-Ouest devant une tribune où parle le président Kennedy." loading="lazy" decoding="async"></a>
+<figcaption><strong>La foule venue écouter Kennedy devant l'hôtel de ville de Schöneberg, à Berlin-Ouest, le 26 juin 1963.</strong> Environ 450 000 Berlinois sont présents. <span class="credit">Robert Knudsen, Maison-Blanche. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:JFK_speech_Ich_bin_ein_berliner_1.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
 
 **Ce que montre ce document** : deux ans après la construction du mur, le président américain vient à Berlin-Ouest affirmer sa solidarité avec ses habitants (« Je suis un Berlinois »). Berlin-Ouest devient une vitrine du monde libre au cœur du bloc soviétique. Le discours est un acte de propagande et un message à l'URSS : les États-Unis ne lâcheront pas la ville.
 

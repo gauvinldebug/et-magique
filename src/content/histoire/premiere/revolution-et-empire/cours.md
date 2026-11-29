@@ -65,10 +65,14 @@ Menacée par la guerre extérieure et par des révoltes intérieures (la **Vend�
 </div>
 
 ## Document : la Déclaration des droits de l'homme et du citoyen
-
 > « Les hommes naissent et demeurent libres et égaux en droits. Les distinctions sociales ne peuvent être fondées que sur l'utilité commune. »
 >
 > <cite>Article 1er de la DDHC, 26 août 1789</cite>
+
+<figure class="document">
+<a href="/documents/histoire/premiere/revolution-et-empire-1.webp"><img src="/documents/histoire/premiere/revolution-et-empire-1.webp" width="789" height="1000" alt="Peinture : la Déclaration des droits de l&#x27;homme gravée sur deux tables de pierre, surmontées d&#x27;un œil dans un triangle rayonnant et de deux figures allégoriques." loading="lazy" decoding="async"></a>
+<figcaption><strong>La Déclaration des droits de l'homme et du citoyen, peinte par Jean-Jacques-François Le Barbier vers 1789.</strong> Le texte est présenté comme des tables de la loi, gravées pour l'éternité. <span class="credit">Jean-Jacques-François Le Barbier, musée Carnavalet. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
 
 **Ce que montre ce document** : en une phrase, la Déclaration détruit le principe de la société d'ordres, où l'on naissait noble ou roturier. Désormais, les différences sociales doivent être justifiées par l'utilité commune (le mérite, le service rendu), pas par la naissance. Mais l'égalité proclamée reste limitée : les femmes et les esclaves en sont exclus en pratique, ce que dénonce **Olympe de Gouges** dans sa *Déclaration des droits de la femme et de la citoyenne* (1791).
 

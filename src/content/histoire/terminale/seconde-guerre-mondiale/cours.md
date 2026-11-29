@@ -75,10 +75,14 @@ Les **Tsiganes** (Roms et Sinti) sont aussi victimes d'un génocide (200 000 à 
 - **La Déclaration universelle des droits de l'homme** est adoptée en 1948.
 
 ## Document : l'article 6 du statut de Nuremberg
-
 > Les crimes contre l'humanité sont « l'assassinat, l'extermination, la réduction en esclavage, la déportation, et tout autre acte inhumain commis contre toutes populations civiles […] ou bien les persécutions pour des motifs politiques, raciaux ou religieux ».
 >
 > <cite>Statut du Tribunal militaire international de Nuremberg, article 6 c, août 1945</cite>
+
+<figure class="document">
+<a href="/documents/histoire/terminale/seconde-guerre-mondiale-1.webp"><img src="/documents/histoire/terminale/seconde-guerre-mondiale-1.webp" width="960" height="756" alt="Photographie : le banc des accusés au procès de Nuremberg, avec les dirigeants nazis assis sur deux rangs, encadrés de soldats américains casqués de blanc." loading="lazy" decoding="async"></a>
+<figcaption><strong>Le banc des accusés au procès de Nuremberg, novembre 1945.</strong> Vingt-deux dirigeants nazis sont jugés par les vainqueurs ; douze sont condamnés à mort. <span class="credit">Raymond D'Addario, armée des États-Unis. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Defendants_in_the_dock_at_nuremberg_trials.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
 
 **Ce que montre ce document** : pour la première fois, le droit international reconnaît que des crimes commis par un État contre des civils, y compris ses propres citoyens, peuvent être jugés. Les dirigeants ne peuvent plus se protéger derrière l'obéissance aux ordres. Cette notion fonde la justice pénale internationale actuelle (Cour pénale internationale, 2002).
 
