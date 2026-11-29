@@ -1,0 +1,64 @@
+exercices:
+- titre: Sélection ou projection
+  difficulte: 1
+  type: application
+  enonce: a) Afficher uniquement les colonnes nom et pays de la table CLIENT. b) Afficher les clients venus de Belgique.
+  indice: Colonnes ou lignes ?
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Choix de colonnes : projection.'
+  - type: methode
+    titre: b
+    texte: 'Choix de lignes selon une condition : sélection.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) projection ; b) sélection.</mark>
+- titre: Écrire une requête
+  difficulte: 2
+  type: methode
+  enonce: Écris la requête SQL qui affiche le nom et la ville des clients dont le motif est « loisirs ».
+  indice: SELECT, FROM, WHERE.
+  etapes:
+  - type: methode
+    titre: Projection
+    texte: SELECT nom, ville
+  - type: methode
+    titre: Table
+    texte: FROM CLIENT
+  - type: methode
+    titre: Sélection
+    texte: WHERE motif = 'loisirs';
+  - type: conc
+    titre: Réponse
+    texte: <mark>SELECT nom, ville FROM CLIENT WHERE motif = 'loisirs';</mark>
+- titre: Une satisfaction relative
+  difficulte: 2
+  type: bac
+  enonce: Un hôtel de centre-ville obtient 9/10 chez les voyageurs d'affaires et 6,5/10 chez les familles. Explique et propose une décision.
+  indice: Contingence, cible.
+  etapes:
+  - type: methode
+    titre: Explication
+    texte: L'offre (chambres compactes, services orientés travail) correspond aux attentes d'affaires, moins à celles des familles.
+  - type: methode
+    titre: Décision
+    texte: Soit adapter une partie de l'offre aux familles (chambres communicantes, petit-déjeuner enfants), soit assumer la cible affaires et le dire clairement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La satisfaction dépend du motif ; l'hôtel doit choisir sa cible et adapter l'offre ou la communication.</mark>
+- titre: Le client satisfait qui ne revient pas
+  difficulte: 2
+  type: piege
+  enonce: Une étude montre que 92 % des clients sont satisfaits, mais seulement 15 % reviennent. Le directeur ne comprend pas. Que lui dire ?
+  indice: Satisfaction n'est pas fidélité.
+  etapes:
+  - type: methode
+    titre: Distinction
+    texte: La satisfaction est un jugement ; la fidélité est un comportement.
+  - type: methode
+    titre: Action
+    texte: 'Il faut une démarche de fidélisation : personnalisation, programme, contact après le séjour.'
+  - type: conc
+    titre: Correction
+    texte: '<mark>La satisfaction ne crée pas automatiquement la fidélité : il faut fidéliser activement.</mark>'

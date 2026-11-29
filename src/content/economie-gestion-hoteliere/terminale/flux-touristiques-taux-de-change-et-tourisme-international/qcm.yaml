@@ -1,0 +1,37 @@
+questions:
+- question: Les dépenses d'un touriste étranger en France sont…
+  choix:
+  - des exportations de services
+  - des importations
+  - des subventions
+  - neutres pour la balance
+  bonne: 0
+  explication: Poste voyages.
+  revoir: cours
+- question: Quand l'euro se déprécie, un séjour en France devient pour un Américain…
+  choix:
+  - moins cher
+  - plus cher
+  - gratuit
+  - identique
+  bonne: 0
+  explication: Change.
+  revoir: cours
+- question: Atout France est…
+  choix:
+  - l'agence de développement touristique de la France
+  - une chaîne d'hôtels
+  - une banque
+  - un syndicat de salariés
+  bonne: 0
+  explication: Institution.
+  revoir: cours
+- question: La compétitivité hors prix repose sur…
+  choix:
+  - la qualité, l'image, le patrimoine
+  - le seul taux de change
+  - la TVA
+  - les salaires
+  bonne: 0
+  explication: Au-delà du prix.
+  revoir: cours

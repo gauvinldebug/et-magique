@@ -1,0 +1,37 @@
+questions:
+- question: La consommation par inventaire intermittent est égale à…
+  choix:
+  - stock initial + achats − stock final
+  - achats − ventes
+  - stock final − stock initial
+  - CA × ratio
+  bonne: 0
+  explication: Formule de base.
+  revoir: cours
+- question: Les repas du personnel…
+  choix:
+  - sont retirés de la consommation avant le calcul du ratio
+  - sont ajoutés au CA
+  - n'existent pas
+  - sont des achats
+  bonne: 0
+  explication: Pas des ventes.
+  revoir: cours
+- question: Le ratio théorique provient…
+  choix:
+  - des fiches techniques
+  - de la balance comptable
+  - du bilan
+  - des avis clients
+  bonne: 0
+  explication: Standard sans perte.
+  revoir: cours
+- question: Le bon de livraison est comparé au bon de commande lors…
+  choix:
+  - de la réception
+  - de la vente
+  - de l'inventaire
+  - du stockage
+  bonne: 0
+  explication: Contrôle à l'arrivée.
+  revoir: cours

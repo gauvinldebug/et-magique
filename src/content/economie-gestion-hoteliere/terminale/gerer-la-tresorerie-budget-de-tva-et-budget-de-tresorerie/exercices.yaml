@@ -1,0 +1,67 @@
+exercices:
+- titre: TVA à décaisser
+  difficulte: 1
+  type: application
+  enonce: 'En mai : ventes 50 000 € HT à 10 %, achats 12 000 € HT à 20 %. Calcule la TVA à décaisser et le mois de paiement.'
+  indice: Collectée − déductible.
+  etapes:
+  - type: calcul
+    titre: Collectée
+    texte: 50 000 × 0,10 = 5 000 €.
+  - type: calcul
+    titre: Déductible
+    texte: 12 000 × 0,20 = 2 400 €.
+  - type: calcul
+    titre: À décaisser
+    texte: 5 000 − 2 400 = 2 600 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 600 €, payés en juin.</mark>
+- titre: Trésorerie de fin
+  difficulte: 2
+  type: methode
+  enonce: 'Trésorerie début juillet 3 000 € ; encaissements 72 000 € ; décaissements 68 500 €. Puis en août : encaissements 95 000 €, décaissements 74 000 €. Calcule les trésoreries de fin.'
+  indice: Enchaîner les mois.
+  etapes:
+  - type: calcul
+    titre: Juillet
+    texte: 3 000 + 72 000 − 68 500 = 6 500 €.
+  - type: calcul
+    titre: Août
+    texte: 6 500 + 95 000 − 74 000 = 27 500 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>6 500 € fin juillet, 27 500 € fin août.</mark>
+- titre: Saison et solutions
+  difficulte: 2
+  type: bac
+  enonce: Un hôtel de station de ski prévoit une trésorerie négative en novembre et décembre (préparation, recrutement, stocks), puis largement positive de janvier à mars. Que proposer ?
+  indice: Déficit court et prévisible.
+  etapes:
+  - type: methode
+    titre: Nature
+    texte: Déficit saisonnier, court et prévisible.
+  - type: methode
+    titre: Solutions
+    texte: Crédit de campagne ou découvert autorisé négocié à l'avance ; arrhes demandées dès la réservation.
+  - type: methode
+    titre: À éviter
+    texte: Financer un gros investissement au comptant pendant cette période.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un crédit de campagne et des arrhes, remboursés et compensés par les encaissements de l'hiver.</mark>
+- titre: Amortissement décaissé
+  difficulte: 2
+  type: piege
+  enonce: Un élève inscrit la dotation aux amortissements de 2 000 € par mois dans les décaissements. Corrige.
+  indice: Charge sans sortie d'argent.
+  etapes:
+  - type: methode
+    titre: Nature
+    texte: L'amortissement est une charge calculée, pas un paiement.
+  - type: methode
+    titre: Décaissement
+    texte: Le paiement a eu lieu à l'achat du bien (ou se fait par les échéances d'emprunt).
+  - type: conc
+    titre: Correction
+    texte: <mark>Il faut retirer l'amortissement du budget de trésorerie.</mark>

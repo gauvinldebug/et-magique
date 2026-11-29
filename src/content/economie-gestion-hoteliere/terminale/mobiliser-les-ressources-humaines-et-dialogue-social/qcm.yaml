@@ -1,0 +1,37 @@
+questions:
+- question: La participation aux résultats est obligatoire à partir de…
+  choix:
+  - 50 salariés
+  - 11 salariés
+  - 1 salarié
+  - 250 salariés
+  bonne: 0
+  explication: Seuil légal.
+  revoir: cours
+- question: Le CSE est obligatoire à partir de…
+  choix:
+  - 11 salariés
+  - 50 salariés
+  - 2 salariés
+  - 300 salariés
+  bonne: 0
+  explication: Représentation du personnel.
+  revoir: cours
+- question: La grève est…
+  choix:
+  - une cessation collective et concertée du travail
+  - un litige individuel
+  - une sanction de l'employeur
+  - un congé
+  bonne: 0
+  explication: Conflit collectif.
+  revoir: cours
+- question: Un taux d'absentéisme élevé peut révéler…
+  choix:
+  - de mauvaises conditions de travail
+  - une hausse du chiffre d'affaires
+  - une baisse de la TVA
+  - un bon climat social
+  bonne: 0
+  explication: Indicateur social.
+  revoir: cours

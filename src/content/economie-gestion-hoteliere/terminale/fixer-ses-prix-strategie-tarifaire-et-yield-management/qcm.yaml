@@ -1,0 +1,37 @@
+questions:
+- question: Une élasticité-prix de − 2 signifie qu'une hausse de prix de 5 %…
+  choix:
+  - fait baisser la demande de 10 %
+  - fait monter la demande de 10 %
+  - ne change rien
+  - fait baisser la demande de 2 %
+  bonne: 0
+  explication: − 2 × 5 %.
+  revoir: cours
+- question: La demi-pension est un exemple de prix…
+  choix:
+  - forfaitaire
+  - négocié
+  - unique
+  - illégal
+  bonne: 0
+  explication: Ensemble de prestations.
+  revoir: cours
+- question: Le yield management cherche d'abord à maximiser…
+  choix:
+  - le RevPAR
+  - le taux d'occupation seul
+  - le nombre d'avis
+  - les charges
+  bonne: 0
+  explication: Revenu par chambre disponible.
+  revoir: cours
+- question: Le coût cible se calcule à partir…
+  choix:
+  - du prix accepté par le marché
+  - du seul coût des matières
+  - du prix des concurrents seulement
+  - de la TVA
+  bonne: 0
+  explication: Démarche inversée.
+  revoir: cours

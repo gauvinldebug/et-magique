@@ -1,0 +1,61 @@
+exercices:
+- titre: Convertir un prix
+  difficulte: 1
+  type: application
+  enonce: Un menu coûte 45 €. Quel prix en livres sterling si 1 € = 0,85 £ ?
+  indice: Multiplier par le cours.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 45 × 0,85 = 38,25 £.
+  - type: conc
+    titre: Réponse
+    texte: <mark>38,25 £.</mark>
+- titre: Solde du poste voyages
+  difficulte: 2
+  type: methode
+  enonce: Une année, les visiteurs étrangers dépensent 71 milliards d'euros en France et les Français 52 milliards à l'étranger. Calcule et interprète le solde.
+  indice: Recettes − dépenses.
+  etapes:
+  - type: calcul
+    titre: Solde
+    texte: 71 − 52 = 19 milliards d'euros.
+  - type: methode
+    titre: Lecture
+    texte: 'Solde positif : le tourisme rapporte plus de devises qu''il n''en fait sortir.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Excédent de 19 milliards, qui améliore la balance des transactions courantes.</mark>
+- titre: Adapter l'accueil
+  difficulte: 2
+  type: bac
+  enonce: Un hôtel de Bordeaux voit arriver une clientèle nombreuse venue d'Asie et d'Amérique du Nord. Propose trois adaptations.
+  indice: Langues, habitudes, paiement.
+  etapes:
+  - type: methode
+    titre: Langues
+    texte: Personnel formé en anglais, documents traduits.
+  - type: methode
+    titre: Habitudes
+    texte: Petit-déjeuner adapté, horaires de restauration élargis.
+  - type: methode
+    titre: Paiement
+    texte: Accepter les cartes et moyens de paiement mobiles étrangers.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Langues, offre de restauration et moyens de paiement adaptés.</mark>
+- titre: L'euro fort, une bonne nouvelle ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève dit : « L''euro s''apprécie, donc plus de touristes américains vont venir. » Corrige.'
+  indice: Effet sur le prix en dollars.
+  etapes:
+  - type: methode
+    titre: Mécanisme
+    texte: Un euro plus cher signifie plus de dollars pour le même séjour.
+  - type: methode
+    titre: Conséquence
+    texte: La France perd en compétitivité-prix pour les Américains.
+  - type: conc
+    titre: Correction
+    texte: '<mark>C''est l''inverse : la demande américaine tend à baisser.</mark>'

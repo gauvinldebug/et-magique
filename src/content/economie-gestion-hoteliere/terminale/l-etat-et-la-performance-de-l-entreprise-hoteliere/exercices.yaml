@@ -1,0 +1,73 @@
+exercices:
+- titre: Classer les actions de l'État
+  difficulte: 1
+  type: application
+  enonce: 'Classe : a) entretenir les routes vers une station de ski ; b) verser des allocations familiales ; c) imposer des normes d''hygiène ; d) assurer la sécurité d''un grand événement sportif.'
+  indice: Fonctions de l'État.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Service non marchand (infrastructure).
+  - type: methode
+    titre: b
+    texte: Redistribution.
+  - type: methode
+    titre: c
+    texte: Réglementation.
+  - type: methode
+    titre: d
+    texte: Fonction régalienne.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Non marchand, redistribution, réglementation, régalien.</mark>
+- titre: Effet d'une baisse de TVA
+  difficulte: 2
+  type: methode
+  enonce: Un menu vendu 22 € TTC avec une TVA à 10 %. Si la TVA passait à 5,5 % et que le prix TTC restait 22 €, combien le restaurateur gagnerait-il en plus par menu ?
+  indice: Comparer les HT.
+  etapes:
+  - type: calcul
+    titre: HT à 10 %
+    texte: 22 ÷ 1,10 = 20 €.
+  - type: calcul
+    titre: HT à 5,5 %
+    texte: 22 ÷ 1,055 ≈ 20,85 €.
+  - type: calcul
+    titre: Écart
+    texte: 20,85 − 20 = 0,85 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 0,85 € de recette supplémentaire par menu.</mark>
+- titre: Conjoncturel ou structurel
+  difficulte: 2
+  type: bac
+  enonce: 'Qualifie : a) aides d''urgence aux restaurants fermés pendant un confinement ; b) création de nouveaux lycées hôteliers ; c) plan de rénovation énergétique des hébergements sur dix ans.'
+  indice: Horizon de temps.
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Réponse rapide à une crise : conjoncturelle.'
+  - type: methode
+    titre: b
+    texte: 'Formation sur le long terme : structurelle.'
+  - type: methode
+    titre: c
+    texte: 'Transformation durable : structurelle.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Conjoncturelle, structurelle, structurelle.</mark>
+- titre: L'État ennemi
+  difficulte: 2
+  type: piege
+  enonce: 'Un restaurateur affirme : « Les normes d''accessibilité ne servent qu''à me faire dépenser. » Nuance.'
+  indice: Opportunité.
+  etapes:
+  - type: methode
+    titre: Contrainte
+    texte: Les travaux coûtent.
+  - type: methode
+    titre: Opportunité
+    texte: 'Ils ouvrent l''établissement aux personnes à mobilité réduite, aux familles avec poussettes, aux seniors : une clientèle supplémentaire.'
+  - type: conc
+    titre: Correction
+    texte: <mark>La réglementation est une contrainte, mais aussi une source de clientèle et d'image.</mark>

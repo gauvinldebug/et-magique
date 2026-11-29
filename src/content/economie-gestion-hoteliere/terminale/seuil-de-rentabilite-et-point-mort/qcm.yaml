@@ -1,0 +1,37 @@
+questions:
+- question: Au seuil de rentabilité, le résultat est…
+  choix:
+  - nul
+  - maximal
+  - négatif
+  - égal au CA
+  bonne: 0
+  explication: MCV = charges fixes.
+  revoir: cours
+- question: Le point mort est…
+  choix:
+  - la date à laquelle le seuil est atteint
+  - un montant de charges
+  - le CA de l'année
+  - le jour de fermeture
+  bonne: 0
+  explication: Une date.
+  revoir: cours
+- question: L'indice de sécurité se calcule par…
+  choix:
+  - (CA − SR) ÷ CA
+  - SR ÷ charges fixes
+  - CA ÷ SR
+  - MCV − CF
+  bonne: 0
+  explication: En pourcentage.
+  revoir: cours
+- question: Si les charges fixes augmentent, le seuil de rentabilité…
+  choix:
+  - augmente
+  - diminue
+  - ne change pas
+  - devient nul
+  bonne: 0
+  explication: Plus à couvrir.
+  revoir: cours

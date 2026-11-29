@@ -1,0 +1,64 @@
+exercices:
+- titre: Consommation du mois
+  difficulte: 1
+  type: application
+  enonce: Stock initial de boissons 4 200 €, achats 6 800 €, stock final 3 900 €. Calcule la consommation.
+  indice: SI + achats − SF.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 4 200 + 6 800 − 3 900 = 7 100 €.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Consommation : 7 100 €.</mark>'
+- titre: Ratio boissons
+  difficulte: 2
+  type: methode
+  enonce: Avec la consommation précédente, 300 € de boissons offertes et un CA boissons de 29 000 € HT, calcule le ratio boissons.
+  indice: Retirer les offerts.
+  etapes:
+  - type: calcul
+    titre: Coût vendu
+    texte: 7 100 − 300 = 6 800 €.
+  - type: calcul
+    titre: Ratio
+    texte: 6 800 ÷ 29 000 ≈ 23,4 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ratio boissons d'environ 23,4 %.</mark>
+- titre: Chercher les causes
+  difficulte: 2
+  type: bac
+  enonce: Le ratio nourriture d'un restaurant passe de 29 % à 33 % en deux mois, sans changement de carte. Propose une démarche d'analyse.
+  indice: Étapes de la procédure.
+  etapes:
+  - type: methode
+    titre: Prix
+    texte: Vérifier si les prix d'achat ont augmenté.
+  - type: methode
+    titre: Production
+    texte: Contrôler le respect des fiches techniques et des grammages.
+  - type: methode
+    titre: Pertes
+    texte: Examiner les produits jetés, le stockage, la surproduction.
+  - type: methode
+    titre: Enregistrement
+    texte: Vérifier caisse, offerts, repas du personnel, inventaires.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Remonter la procédure étape par étape pour isoler la cause, puis corriger.</mark>
+- titre: Les gros achats
+  difficulte: 2
+  type: piege
+  enonce: En novembre, un restaurant achète beaucoup de vin pour les fêtes. Le gérant calcule « achats ÷ CA boissons » et s'alarme d'un ratio de 45 %. Que lui dire ?
+  indice: Variation de stock.
+  etapes:
+  - type: methode
+    titre: Erreur
+    texte: Les achats ont surtout gonflé le stock de la cave, ils n'ont pas été consommés.
+  - type: methode
+    titre: Méthode
+    texte: 'Il faut calculer la consommation : stock initial + achats − stock final.'
+  - type: conc
+    titre: Correction
+    texte: <mark>Le vrai ratio se calcule sur la consommation, pas sur les achats.</mark>

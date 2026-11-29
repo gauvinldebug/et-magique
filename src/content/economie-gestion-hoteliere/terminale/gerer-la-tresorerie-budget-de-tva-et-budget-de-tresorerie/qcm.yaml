@@ -1,0 +1,37 @@
+questions:
+- question: Le budget de trésorerie est établi…
+  choix:
+  - en TTC, à la date des paiements
+  - en HT, à la date des ventes
+  - en valeur des stocks
+  - uniquement à la fin de l'année
+  bonne: 0
+  explication: Flux d'argent.
+  revoir: cours
+- question: La TVA à décaisser de mars est payée…
+  choix:
+  - en avril
+  - en mars
+  - en décembre
+  - jamais
+  bonne: 0
+  explication: Décalage d'un mois.
+  revoir: cours
+- question: Un crédit de campagne finance…
+  choix:
+  - un besoin de trésorerie saisonnier
+  - un immeuble sur 20 ans
+  - les dividendes
+  - la TVA
+  bonne: 0
+  explication: Court terme.
+  revoir: cours
+- question: Parmi ces éléments, lequel n'est pas un décaissement ?
+  choix:
+  - la dotation aux amortissements
+  - le salaire
+  - l'échéance d'emprunt
+  - la TVA à décaisser
+  bonne: 0
+  explication: Charge calculée.
+  revoir: cours

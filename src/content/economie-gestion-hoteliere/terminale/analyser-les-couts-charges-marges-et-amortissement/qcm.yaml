@@ -1,0 +1,37 @@
+questions:
+- question: La marge sur coût variable sert à…
+  choix:
+  - couvrir les charges fixes
+  - payer la TVA
+  - calculer l'amortissement
+  - fixer le SMIC
+  bonne: 0
+  explication: Puis dégager le résultat.
+  revoir: cours
+- question: Une charge commune à plusieurs départements est…
+  choix:
+  - indirecte
+  - variable
+  - exceptionnelle
+  - directe
+  bonne: 0
+  explication: À répartir.
+  revoir: cours
+- question: Le crédit-bail est…
+  choix:
+  - une location avec option d'achat
+  - un emprunt sans intérêt
+  - une subvention
+  - un achat au comptant
+  bonne: 0
+  explication: Redevances.
+  revoir: cours
+- question: Un bien de 12 000 € amorti en linéaire sur 4 ans donne une annuité pleine de…
+  choix:
+  - 3 000 €
+  - 4 000 €
+  - 2 400 €
+  - 12 000 €
+  bonne: 0
+  explication: 12 000 ÷ 4.
+  revoir: cours

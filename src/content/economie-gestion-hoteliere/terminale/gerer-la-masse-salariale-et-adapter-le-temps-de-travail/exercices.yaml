@@ -1,0 +1,61 @@
+exercices:
+- titre: Coût d'un salarié
+  difficulte: 1
+  type: application
+  enonce: Salaire brut mensuel 1 900 €, cotisations patronales de 25 % après allègements. Calcule le coût mensuel.
+  indice: Brut × 1,25.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 1 900 × 1,25 = 2 375 €.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Coût mensuel : 2 375 €.</mark>'
+- titre: Ratio de personnel
+  difficulte: 2
+  type: methode
+  enonce: 'Un restaurant : CA 650 000 € HT, frais de personnel 247 000 €. Calcule le ratio et la productivité en valeur pour 13 000 heures travaillées.'
+  indice: Deux divisions.
+  etapes:
+  - type: calcul
+    titre: Ratio
+    texte: 247 000 ÷ 650 000 = 38 %.
+  - type: calcul
+    titre: Productivité
+    texte: 650 000 ÷ 13 000 = 50 € par heure.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ratio de 38 % ; 50 € de CA par heure travaillée.</mark>
+- titre: Adapter l'équipe
+  difficulte: 2
+  type: bac
+  enonce: Un hôtel de bord de mer fait 70 % de son activité de juin à septembre. Propose une organisation du temps de travail.
+  indice: Flexibilité externe et interne.
+  etapes:
+  - type: methode
+    titre: Noyau permanent
+    texte: 'Équipe en CDI avec modulation : plus d''heures l''été, moins l''hiver, salaire lissé.'
+  - type: methode
+    titre: Renfort
+    texte: Saisonniers recrutés tôt, formés, logés si besoin ; extras pour les événements.
+  - type: methode
+    titre: Polyvalence
+    texte: Formation croisée réception-petit-déjeuner.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Noyau permanent modulé, renforts saisonniers et polyvalence.</mark>
+- titre: Couper dans les heures
+  difficulte: 2
+  type: piege
+  enonce: Pour réduire son ratio de personnel, un directeur supprime un serveur le samedi soir. Le ratio baisse, mais les avis négatifs se multiplient. Commente.
+  indice: Productivité et qualité.
+  etapes:
+  - type: methode
+    titre: Effet immédiat
+    texte: 'Moins d''heures payées : ratio en baisse.'
+  - type: methode
+    titre: Effet induit
+    texte: 'Attente, erreurs, insatisfaction : baisse future du CA et de l''image.'
+  - type: conc
+    titre: Correction
+    texte: '<mark>Le gain est trompeur : la productivité doit se lire avec la qualité du service.</mark>'

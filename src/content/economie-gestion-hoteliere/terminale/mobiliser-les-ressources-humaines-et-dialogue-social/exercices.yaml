@@ -1,0 +1,64 @@
+exercices:
+- titre: Calculer un turn-over
+  difficulte: 1
+  type: application
+  enonce: Effectif moyen 25 ; 6 entrées et 8 sorties dans l'année. Calcule le taux de turn-over.
+  indice: Moyenne des entrées et sorties.
+  etapes:
+  - type: calcul
+    titre: Moyenne
+    texte: (6 + 8) ÷ 2 = 7.
+  - type: calcul
+    titre: Taux
+    texte: 7 ÷ 25 = 28 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Turn-over de 28 %.</mark>
+- titre: Participation ou intéressement
+  difficulte: 2
+  type: methode
+  enonce: Un restaurant de 18 salariés veut verser à son équipe une somme liée à l'atteinte d'un objectif de note moyenne des avis. Quel dispositif, et est-il obligatoire ?
+  indice: Taille, objectif.
+  etapes:
+  - type: methode
+    titre: Dispositif
+    texte: Une somme liée à un objectif relève de l'intéressement.
+  - type: methode
+    titre: Obligation
+    texte: Facultatif ; la participation n'est obligatoire qu'à partir de 50 salariés.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'intéressement, facultatif, mis en place par accord.</mark>
+- titre: Diagnostiquer un service
+  difficulte: 2
+  type: bac
+  enonce: 'Au restaurant d''un hôtel : absentéisme de 9 %, trois départs en deux mois, plaintes de clients sur l''attente. Les serveurs font des coupures de 4 heures et n''ont leur planning que la veille. Analyse et propose.'
+  indice: Lien conditions, climat, performance.
+  etapes:
+  - type: methode
+    titre: Diagnostic
+    texte: 'Organisation pénible (coupures, imprévisibilité) : usure et démotivation.'
+  - type: methode
+    titre: Conséquences
+    texte: Absences et départs, sous-effectif, attente et insatisfaction des clients.
+  - type: methode
+    titre: Actions
+    texte: Plannings connus deux semaines à l'avance, coupures réduites, échange avec l'équipe et ses représentants.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Améliorer l'organisation du travail pour restaurer la performance sociale, puis économique.</mark>
+- titre: Grève ou litige
+  difficulte: 2
+  type: piege
+  enonce: Un cuisinier conteste seul le paiement de ses heures supplémentaires et parle de « faire grève ». Est-ce la bonne voie ?
+  indice: Individuel ou collectif.
+  etapes:
+  - type: methode
+    titre: Nature
+    texte: 'Il s''agit d''une réclamation individuelle sur ses droits : un litige.'
+  - type: methode
+    titre: Voie
+    texte: Réclamation auprès de l'employeur, appui du CSE, puis conseil de prud'hommes.
+  - type: conc
+    titre: Correction
+    texte: <mark>C'est un litige individuel, qui se règle aux prud'hommes ; la grève est collective et concertée.</mark>
