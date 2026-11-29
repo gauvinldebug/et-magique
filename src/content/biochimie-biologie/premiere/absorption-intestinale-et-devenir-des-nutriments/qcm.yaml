@@ -1,0 +1,37 @@
+questions:
+- question: Le co-transporteur SGLT1 est situé…
+  choix:
+  - sur la membrane apicale
+  - sur la membrane basale
+  - dans le noyau
+  - dans le chylifère
+  bonne: 0
+  explication: Côté lumière.
+  revoir: cours
+- question: La sortie du glucose par GLUT2 est…
+  choix:
+  - une diffusion facilitée
+  - un transport actif primaire
+  - une exocytose
+  - une osmose
+  bonne: 0
+  explication: Selon le gradient.
+  revoir: cours
+- question: Les triglycérides absorbés passent dans…
+  choix:
+  - le chylifère
+  - la veine porte
+  - l'artère rénale
+  - l'estomac
+  bonne: 0
+  explication: Voie lymphatique.
+  revoir: cours
+- question: La veine porte relie…
+  choix:
+  - l'intestin au foie
+  - le foie au cœur
+  - le rein à la vessie
+  - l'estomac au pancréas
+  bonne: 0
+  explication: Système porte.
+  revoir: cours

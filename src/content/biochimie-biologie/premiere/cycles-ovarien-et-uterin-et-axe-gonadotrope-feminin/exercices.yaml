@@ -1,0 +1,55 @@
+exercices:
+- titre: Lire les sigles
+  difficulte: 1
+  type: application
+  enonce: Que signifient FSH et LH, et sur quelles structures ovariennes agissent-elles ?
+  indice: Follicule et corps jaune.
+  etapes:
+  - type: methode
+    titre: FSH
+    texte: 'Hormone folliculo-stimulante : croissance des follicules.'
+  - type: methode
+    titre: LH
+    texte: 'Hormone lutéinisante : ovulation et formation du corps jaune.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>FSH sur les follicules, LH sur le follicule mûr puis le corps jaune.</mark>
+- titre: Phase d'une coupe
+  difficulte: 2
+  type: methode
+  enonce: Une coupe d'utérus montre un endomètre épais de 6 mm avec des glandes sinueuses. Quelle phase et quelle hormone dominante ?
+  indice: Forme des glandes.
+  etapes:
+  - type: methode
+    titre: Indices
+    texte: 'Endomètre épais, glandes sinueuses : phase de sécrétion.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Phase de sécrétion, sous l'effet de la progestérone du corps jaune.</mark>
+- titre: Ablation de l'hypophyse
+  difficulte: 2
+  type: bac
+  enonce: 'On retire l''hypophyse d''une guenon : ses cycles s''arrêtent. Des injections de FSH puis d''un pic de LH provoquent une ovulation. Interprète.'
+  indice: Rôle de chaque hormone.
+  etapes:
+  - type: methode
+    titre: Ablation
+    texte: Sans FSH ni LH, aucun follicule ne mûrit.
+  - type: methode
+    titre: Injections
+    texte: La FSH fait mûrir un follicule, le pic de LH déclenche l'ovulation.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>L'ovaire est sous le contrôle de l'hypophyse.</mark>
+- titre: Effet de l'œstradiol
+  difficulte: 2
+  type: piege
+  enonce: Un élève dit que l'œstradiol freine toujours la LH. Corrige.
+  indice: Valeur seuil.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Au-dessus d'une valeur seuil élevée, maintenue environ deux jours, son effet s'inverse.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il exerce alors un rétrocontrôle positif qui provoque le pic de LH.</mark>

@@ -1,0 +1,55 @@
+exercices:
+- titre: Taille réelle
+  difficulte: 1
+  type: application
+  enonce: Une bactérie mesure 3 cm sur une électronographie au grandissement × 15 000. Calcule sa taille réelle.
+  indice: Convertis en µm.
+  etapes:
+  - type: calcul
+    titre: Conversion
+    texte: 3 cm = 30 000 µm.
+  - type: calcul
+    titre: Division
+    texte: 30 000 / 15 000 = 2 µm.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 µm, taille typique d'une bactérie.</mark>
+- titre: Quel microscope ?
+  difficulte: 1
+  type: methode
+  enonce: On veut observer les ribosomes fixés sur le réticulum. Quel microscope choisir ?
+  indice: 'Taille d''un ribosome : 25 nm.'
+  etapes:
+  - type: methode
+    titre: Comparaison
+    texte: 25 nm est bien inférieur à la résolution optique (0,2 µm).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un microscope électronique à transmission.</mark>
+- titre: Autoradiographie
+  difficulte: 2
+  type: bac
+  enonce: On fournit de la leucine radioactive à des cellules du pancréas. La radioactivité apparaît sur le RE à 3 min, sur le Golgi à 20 min, dans les vésicules à 90 min, puis hors de la cellule. Interprète.
+  indice: Suis le trajet.
+  etapes:
+  - type: methode
+    titre: Lecture
+    texte: La leucine est incorporée dans des protéines synthétisées au RE.
+  - type: methode
+    titre: Trajet
+    texte: Les protéines passent au Golgi, puis sont emballées dans des vésicules.
+  - type: conc
+    titre: Conclusion
+    texte: '<mark>Voie de sécrétion : RE granuleux → Golgi → vésicules → exocytose.</mark>'
+- titre: Barre d'échelle
+  difficulte: 2
+  type: piege
+  enonce: Sur une image, une barre de 1,5 cm représente 10 µm. Un globule mesure 1,05 cm. Un élève répond 15,75 µm. Corrige.
+  indice: Règle de trois.
+  etapes:
+  - type: calcul
+    titre: Proportion
+    texte: 1,05 / 1,5 × 10 = 7 µm.
+  - type: conc
+    titre: Correction
+    texte: '<mark>7 µm : l''élève a multiplié au lieu de diviser par 1,5.</mark>'

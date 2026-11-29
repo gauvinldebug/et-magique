@@ -1,0 +1,55 @@
+exercices:
+- titre: Repérer les fonctions
+  difficulte: 1
+  type: application
+  enonce: Le glycérol a pour formule HOCH₂–CHOH–CH₂OH. Quelle fonction porte-t-il, et combien de fois ?
+  indice: Regarde chaque carbone.
+  etapes:
+  - type: methode
+    titre: Repérage
+    texte: Chaque carbone porte un –OH et n'a que des liaisons simples.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Trois fonctions alcool : le glycérol est un trialcool.</mark>'
+- titre: Aldéhyde ou cétone
+  difficulte: 1
+  type: application
+  enonce: Dans la forme linéaire du fructose, le C=O est porté par le carbone 2. Est-ce un aldéhyde ou une cétone ?
+  indice: Le carbone 2 a deux voisins carbonés.
+  etapes:
+  - type: methode
+    titre: Position
+    texte: Le carbone du C=O est lié au carbone 1 et au carbone 3.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>C''est une cétone : le fructose est un cétose.</mark>'
+- titre: Prévoir la solubilité
+  difficulte: 2
+  type: methode
+  enonce: 'Classe par solubilité dans l''eau croissante : hexane C₆H₁₄, hexan-1-ol C₆H₁₃OH, glucose C₆H₁₂O₆. Justifie.'
+  indice: Compte les groupes capables de liaisons hydrogène.
+  etapes:
+  - type: methode
+    titre: Hexane
+    texte: 'Aucun groupe polaire : aucune liaison hydrogène avec l''eau.'
+  - type: methode
+    titre: Hexanol
+    texte: 'Un seul –OH pour six carbones : faiblement soluble.'
+  - type: methode
+    titre: Glucose
+    texte: 'Cinq –OH et un atome d''oxygène dans le cycle : très soluble.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>hexane < hexan-1-ol < glucose.</mark>
+- titre: Micelle
+  difficulte: 2
+  type: piege
+  enonce: Un élève dessine une micelle d'acides gras dans l'eau avec les chaînes carbonées tournées vers l'extérieur. Corrige.
+  indice: Qu'est-ce qui doit toucher l'eau ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La chaîne carbonée est hydrophobe, elle fuit l'eau ; la tête –COO⁻ est hydrophile.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les têtes ionisées forment la surface de la sphère, au contact de l'eau ; les chaînes se regroupent au centre.</mark>

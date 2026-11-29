@@ -1,0 +1,58 @@
+exercices:
+- titre: Après une course
+  difficulte: 1
+  type: application
+  enonce: Après une course sous la chaleur, un coureur a beaucoup transpiré. Comment varient la sécrétion d'ADH et la diurèse ?
+  indice: Plasma concentré.
+  etapes:
+  - type: methode
+    titre: Stimulus
+    texte: 'Perte d''eau : plasma plus concentré.'
+  - type: methode
+    titre: Réponse
+    texte: Plus d'ADH, plus d'aquaporines, plus de réabsorption.
+  - type: conc
+    titre: Réponse
+    texte: <mark>ADH augmentée, diurèse diminuée, urine concentrée.</mark>
+- titre: Schéma cellulaire
+  difficulte: 2
+  type: methode
+  enonce: Décris les étapes de l'action de l'ADH sur une cellule du tube collecteur, de la fixation à la réabsorption.
+  indice: Quatre étapes.
+  etapes:
+  - type: methode
+    titre: Fixation
+    texte: L'ADH se fixe sur son récepteur de la membrane basale.
+  - type: methode
+    titre: Signal
+    texte: Un signal intracellulaire déclenche la migration de vésicules à aquaporines.
+  - type: methode
+    titre: Insertion
+    texte: Les aquaporines s'insèrent dans la membrane apicale.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'eau passe par osmose de l'urine vers le sang.</mark>
+- titre: Deux diabètes insipides
+  difficulte: 2
+  type: bac
+  enonce: Un patient a une concentration d'ADH élevée dans le sang mais urine 15 L par jour. Quelle forme de diabète insipide ? Faut-il lui donner de l'ADH ?
+  indice: L'hormone est présente.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'L''ADH est produite : le problème est la réponse des cellules cibles.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Diabète insipide néphrogénique ; l'ADH ne servirait à rien.</mark>
+- titre: L'alcool
+  difficulte: 2
+  type: piege
+  enonce: Un élève dit que l'alcool fait uriner parce qu'il augmente la filtration glomérulaire. Corrige.
+  indice: Hormone.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: L'éthanol inhibe la sécrétion d'ADH par la neurohypophyse.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Moins d''ADH, moins d''aquaporines, donc moins d''eau réabsorbée : la diurèse augmente.</mark>'

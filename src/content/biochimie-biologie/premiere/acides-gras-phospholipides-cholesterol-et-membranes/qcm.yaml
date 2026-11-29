@@ -1,0 +1,37 @@
+questions:
+- question: Un acide gras saturé…
+  choix:
+  - n'a aucune double liaison C=C
+  - a une double liaison
+  - contient un phosphate
+  - est hydrophile
+  bonne: 0
+  explication: Chaîne droite.
+  revoir: cours
+- question: Les phospholipides forment dans l'eau…
+  choix:
+  - une bicouche
+  - un cristal
+  - une solution vraie
+  - une seule couche plane
+  bonne: 0
+  explication: Deux queues.
+  revoir: cours
+- question: Le noyau stérane comporte…
+  choix:
+  - quatre cycles accolés
+  - un cycle à six sommets
+  - une chaîne linéaire
+  - deux cycles séparés
+  bonne: 0
+  explication: Cholestérol.
+  revoir: cours
+- question: Un récepteur membranaire…
+  choix:
+  - fixe un messager et transmet un signal
+  - fait entrer le glucose
+  - est un lipide
+  - forme une micelle
+  bonne: 0
+  explication: Pas de passage.
+  revoir: cours

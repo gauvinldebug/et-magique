@@ -1,0 +1,58 @@
+exercices:
+- titre: Nommer une voie
+  difficulte: 1
+  type: application
+  enonce: 'Nomme la voie métabolique : un hépatocyte transforme du glycogène en glucose pendant un jeûne. Quelle hormone la déclenche ?'
+  indice: Lyse = coupure.
+  etapes:
+  - type: methode
+    titre: Voie
+    texte: 'Hydrolyse du glycogène : glycogénolyse.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Glycogénolyse, stimulée par le glucagon.</mark>
+- titre: Après un repas
+  difficulte: 2
+  type: methode
+  enonce: Décris la boucle de régulation déclenchée par un repas riche en féculents.
+  indice: Capteur, hormone, effecteurs.
+  etapes:
+  - type: methode
+    titre: Détection
+    texte: La glycémie monte ; les cellules β le détectent.
+  - type: methode
+    titre: Réponse
+    texte: Elles sécrètent de l'insuline, qui fait stocker le glucose dans le foie, les muscles et le tissu adipeux.
+  - type: methode
+    titre: Retour
+    texte: La glycémie baisse, la sécrétion d'insuline diminue.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rétrocontrôle négatif par l'insuline.</mark>
+- titre: Cas clinique
+  difficulte: 2
+  type: bac
+  enonce: Une adolescente a une glycémie à jeun de 1,80 g/L, du glucose dans les urines et une insulinémie presque nulle. Diagnostic et traitement ?
+  indice: Insuline absente.
+  etapes:
+  - type: methode
+    titre: Diagnostic
+    texte: 'Glycémie ≥ 1,26 g/L : diabète.'
+  - type: methode
+    titre: Type
+    texte: 'Insuline presque nulle chez une jeune patiente : destruction des cellules β, type 1.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Diabète de type 1, traité par injections d'insuline.</mark>
+- titre: Glycogène musculaire
+  difficulte: 2
+  type: piege
+  enonce: Un élève dit qu'en cas de jeûne, les muscles libèrent leur glycogène sous forme de glucose dans le sang. Corrige.
+  indice: Quel organe libère du glucose ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le myocyte utilise son glycogène pour lui-même.
+  - type: conc
+    titre: Correction
+    texte: <mark>Seul le foie libère du glucose dans le sang ; le glycogène musculaire sert au muscle pendant l'effort.</mark>

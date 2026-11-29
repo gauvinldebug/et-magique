@@ -1,0 +1,52 @@
+exercices:
+- titre: Lire une notation
+  difficulte: 1
+  type: application
+  enonce: Que signifie C18:2 Δ9,12 ?
+  indice: Trois informations.
+  etapes:
+  - type: methode
+    titre: Lecture
+    texte: 18 carbones, 2 doubles liaisons, entre C9-C10 et C12-C13, numérotées depuis le COOH.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Acide gras à 18 C, di-insaturé en 9 et 12 : c''est l''acide linoléique, essentiel.</mark>'
+- titre: Écrire une formule
+  difficulte: 2
+  type: methode
+  enonce: Écris la formule semi-développée de l'acide stéarique, saturé à 18 carbones.
+  indice: Un CH₃, des CH₂, un COOH.
+  etapes:
+  - type: calcul
+    titre: Comptage
+    texte: 18 − 2 = 16 groupes CH₂.
+  - type: conc
+    titre: Réponse
+    texte: <mark>CH₃–(CH₂)₁₆–COOH, noté C18:0.</mark>
+- titre: Passage de la membrane
+  difficulte: 2
+  type: application
+  enonce: Parmi la testostérone, le glucose et l'ion Na⁺, lesquels traversent la bicouche sans protéine ?
+  indice: Hydrophobe ou non.
+  etapes:
+  - type: methode
+    titre: Testostérone
+    texte: 'Stéroïde hydrophobe : traverse la bicouche.'
+  - type: methode
+    titre: Glucose et Na⁺
+    texte: 'Polaire ou chargé : bloqué par le cœur hydrophobe.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Seule la testostérone ; glucose et Na⁺ ont besoin de transporteurs.</mark>
+- titre: Numérotation
+  difficulte: 2
+  type: piege
+  enonce: Un élève note l'acide oléique C18:1 Δ8 en comptant depuis le CH₃ terminal. Que se passe-t-il ?
+  indice: Depuis quel carbone compter ?
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: La nomenclature officielle numérote depuis le carbone du –COOH.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Depuis le COOH, la double liaison commence au carbone 9 : C18:1 Δ9.</mark>'

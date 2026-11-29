@@ -1,0 +1,37 @@
+questions:
+- question: Un individu (A//a) est…
+  choix:
+  - hétérozygote
+  - homozygote dominant
+  - homozygote récessif
+  - haploïde
+  bonne: 0
+  explication: Deux allèles différents.
+  revoir: cours
+- question: Le crossing-over a lieu en…
+  choix:
+  - prophase I
+  - anaphase II
+  - interphase
+  - métaphase de mitose
+  bonne: 0
+  explication: Homologues appariés.
+  revoir: cours
+- question: 'Deux parents sains ont un enfant atteint : l''allèle est…'
+  choix:
+  - récessif
+  - dominant
+  - sur le Y
+  - mitochondrial
+  bonne: 0
+  explication: Parents hétérozygotes.
+  revoir: cours
+- question: Chez l'humain, le brassage interchromosomique donne environ…
+  choix:
+  - 8 millions de combinaisons
+  - 23 combinaisons
+  - 46 combinaisons
+  - 4 combinaisons
+  bonne: 0
+  explication: 2²³.
+  revoir: cours

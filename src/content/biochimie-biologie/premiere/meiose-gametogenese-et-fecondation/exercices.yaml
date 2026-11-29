@@ -1,0 +1,61 @@
+exercices:
+- titre: Nombre de chromosomes
+  difficulte: 1
+  type: application
+  enonce: Donne le nombre de chromosomes et de chromatides par chromosome d'un spermatocyte I, d'un spermatocyte II et d'une spermatide.
+  indice: Avant et après chaque division.
+  etapes:
+  - type: methode
+    titre: Spermatocyte I
+    texte: 46 chromosomes à 2 chromatides.
+  - type: methode
+    titre: Spermatocyte II
+    texte: 23 chromosomes à 2 chromatides.
+  - type: methode
+    titre: Spermatide
+    texte: 23 chromosomes à 1 chromatide.
+  - type: conc
+    titre: Réponse
+    texte: <mark>46 (2 chr.) → 23 (2 chr.) → 23 (1 chr.).</mark>
+- titre: Courbe d'ADN
+  difficulte: 2
+  type: methode
+  enonce: Une cellule germinale contient 6,6 pg d'ADN en G1. Donne la quantité d'ADN après la phase S, après la méiose I et après la méiose II.
+  indice: Une rampe, deux chutes.
+  etapes:
+  - type: calcul
+    titre: Phase S
+    texte: 2 × 6,6 = 13,2 pg.
+  - type: calcul
+    titre: Méiose I
+    texte: 13,2 / 2 = 6,6 pg.
+  - type: calcul
+    titre: Méiose II
+    texte: 6,6 / 2 = 3,3 pg.
+  - type: conc
+    titre: Réponse
+    texte: <mark>13,2 pg, puis 6,6 pg, puis 3,3 pg.</mark>
+- titre: Maladie mitochondriale
+  difficulte: 2
+  type: bac
+  enonce: Un homme atteint d'une maladie due à une mutation de l'ADN mitochondrial a des enfants avec une femme saine. Les enfants seront-ils atteints ?
+  indice: Origine des mitochondries.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Les mitochondries de la cellule œuf viennent de l'ovocyte.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : l''ADN mitochondrial n''est transmis que par la mère.</mark>'
+- titre: Quelle division réduit ?
+  difficulte: 2
+  type: piege
+  enonce: Un élève dit que c'est la méiose II qui fait passer de 46 à 23 chromosomes. Corrige.
+  indice: Que sépare chaque division ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La méiose I sépare les homologues ; la méiose II sépare les chromatides.
+  - type: conc
+    titre: Correction
+    texte: <mark>La réduction a lieu en méiose I ; la méiose II garde 23 chromosomes.</mark>

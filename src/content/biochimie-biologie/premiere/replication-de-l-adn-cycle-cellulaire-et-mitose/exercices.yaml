@@ -1,0 +1,52 @@
+exercices:
+- titre: Quantité d'ADN
+  difficulte: 1
+  type: application
+  enonce: Une cellule a 4 pg d'ADN en G1. Quelle quantité a-t-elle en G2 et dans chaque cellule fille ?
+  indice: Doublement en S.
+  etapes:
+  - type: calcul
+    titre: G2
+    texte: 2 × 4 = 8 pg.
+  - type: calcul
+    titre: Cellule fille
+    texte: 8 / 2 = 4 pg.
+  - type: conc
+    titre: Réponse
+    texte: <mark>8 pg en G2, 4 pg dans chaque cellule fille.</mark>
+- titre: Reconnaître une phase
+  difficulte: 2
+  type: methode
+  enonce: Une cellule montre des chromosomes à deux chromatides alignés au centre, sans enveloppe nucléaire. Quelle phase ?
+  indice: Position et nombre de chromatides.
+  etapes:
+  - type: methode
+    titre: Indices
+    texte: Alignement au centre, chromosomes à deux chromatides.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Métaphase de mitose.</mark>
+- titre: Semi-conservative
+  difficulte: 2
+  type: application
+  enonce: Une molécule d'ADN dont les deux brins sont marqués se réplique dans un milieu non marqué. Décris les deux molécules obtenues.
+  indice: Un brin ancien par molécule.
+  etapes:
+  - type: methode
+    titre: Mécanisme
+    texte: Chaque brin ancien sert de modèle à un brin neuf non marqué.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux molécules à un brin marqué et un brin non marqué.</mark>
+- titre: Compter les chromosomes
+  difficulte: 2
+  type: piege
+  enonce: Un élève affirme qu'une cellule humaine en G2 a 92 chromosomes. Corrige.
+  indice: Chromosome ou chromatide ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Après la réplication, chaque chromosome a deux chromatides reliées.
+  - type: conc
+    titre: Correction
+    texte: <mark>46 chromosomes à deux chromatides, soit 92 chromatides.</mark>

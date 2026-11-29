@@ -1,0 +1,58 @@
+exercices:
+- titre: Voie de sortie
+  difficulte: 1
+  type: application
+  enonce: Indique la voie (sanguine ou lymphatique) suivie par le glucose, un acide aminé, un triglycéride et la vitamine D.
+  indice: Hydrophile ou hydrophobe.
+  etapes:
+  - type: methode
+    titre: Hydrosolubles
+    texte: 'Glucose et acide aminé : capillaires sanguins, veine porte.'
+  - type: methode
+    titre: Liposolubles
+    texte: 'Triglycéride et vitamine D : chylifère, lymphe.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Sang pour glucose et acide aminé ; lymphe pour triglycéride et vitamine D.</mark>
+- titre: Schéma de l'entérocyte
+  difficulte: 2
+  type: methode
+  enonce: Place sur un entérocyte les trois protéines qui assurent l'absorption du glucose, et indique le type de transport.
+  indice: Deux au pôle basal.
+  etapes:
+  - type: methode
+    titre: Apical
+    texte: 'SGLT1 : co-transport Na⁺/glucose, actif secondaire.'
+  - type: methode
+    titre: Basal
+    texte: 'GLUT2 : diffusion facilitée ; pompe Na⁺/K⁺ : actif primaire.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>SGLT1 apical ; GLUT2 et pompe Na⁺/K⁺ basaux.</mark>
+- titre: Concentrations
+  difficulte: 2
+  type: bac
+  enonce: 'Concentrations en glucose : lumière 5 mmol/L, entérocyte 20 mmol/L, sang 5 mmol/L. Justifie le type de transport à chaque membrane.'
+  indice: Compare de part et d'autre.
+  etapes:
+  - type: methode
+    titre: Apicale
+    texte: '5 → 20 mmol/L : contre le gradient, transport actif (co-transport).'
+  - type: methode
+    titre: Basale
+    texte: '20 → 5 mmol/L : selon le gradient, diffusion facilitée.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Entrée active secondaire, sortie passive.</mark>
+- titre: Le foie d'abord ?
+  difficulte: 2
+  type: piege
+  enonce: Un élève affirme que tous les nutriments passent par le foie avant d'atteindre le cœur. Corrige.
+  indice: Les lipides.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Les lipides passent dans la lymphe, qui rejoint le sang près du cœur.
+  - type: conc
+    titre: Correction
+    texte: <mark>Seuls les nutriments hydrosolubles empruntent la veine porte ; les lipides contournent le foie.</mark>

@@ -1,0 +1,37 @@
+questions:
+- question: La résolution du microscope optique est d'environ…
+  choix:
+  - 0,2 µm
+  - 2 nm
+  - 1 mm
+  - 20 µm
+  bonne: 0
+  explication: Limite de la lumière.
+  revoir: cours
+- question: Une cellule procaryote n'a pas de…
+  choix:
+  - noyau
+  - ribosomes
+  - membrane plasmique
+  - cytoplasme
+  bonne: 0
+  explication: ADN libre.
+  revoir: cours
+- question: Après le RE, une protéine sécrétée passe par…
+  choix:
+  - l'appareil de Golgi
+  - le noyau
+  - la mitochondrie
+  - le pore nucléaire
+  bonne: 0
+  explication: Voie de sécrétion.
+  revoir: cours
+- question: L'exocytose est…
+  choix:
+  - la fusion d'une vésicule avec la membrane plasmique
+  - l'entrée d'une molécule
+  - la division du noyau
+  - la synthèse d'ADN
+  bonne: 0
+  explication: Sortie de substances.
+  revoir: cours

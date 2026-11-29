@@ -1,0 +1,52 @@
+exercices:
+- titre: Associer organe et fonction
+  difficulte: 1
+  type: application
+  enonce: 'Associe une fonction à : ovaire, trompe, utérus, épididyme.'
+  indice: Production, fécondation, nidation, stockage.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Ovaire : ovocytes et hormones ; trompe : fécondation ; utérus : nidation ; épididyme : maturation et stockage des spermatozoïdes.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque organe a une fonction précise dans la reproduction.</mark>
+- titre: Castration
+  difficulte: 2
+  type: methode
+  enonce: 'On castre un rat adulte : sa concentration de LH augmente fortement. Explique.'
+  indice: Rétrocontrôle.
+  etapes:
+  - type: methode
+    titre: Effet
+    texte: Sans testicule, plus de testostérone.
+  - type: methode
+    titre: Rétrocontrôle
+    texte: Le frein exercé sur l'hypothalamus et l'hypophyse disparaît.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La LH n''est plus freinée : sa sécrétion augmente.</mark>'
+- titre: Coupe de testicule
+  difficulte: 2
+  type: application
+  enonce: Sur une coupe de testicule, on voit des cellules groupées entre les tubes, au contact de capillaires. Identifie-les et donne leur rôle.
+  indice: Près du sang.
+  etapes:
+  - type: methode
+    titre: Identification
+    texte: 'Cellules interstitielles au contact du sang : cellules de Leydig.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cellules de Leydig, qui sécrètent la testostérone dans le sang.</mark>
+- titre: Rôle de la LH
+  difficulte: 2
+  type: piege
+  enonce: Un élève affirme que la LH stimule directement la production des spermatozoïdes. Corrige.
+  indice: Cible de la LH.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La LH agit sur les cellules de Leydig.
+  - type: conc
+    titre: Correction
+    texte: <mark>La LH stimule la sécrétion de testostérone ; c'est la testostérone avec la FSH qui permet la spermatogenèse.</mark>

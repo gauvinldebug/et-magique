@@ -1,0 +1,55 @@
+exercices:
+- titre: Nombre de gamètes
+  difficulte: 1
+  type: application
+  enonce: Une espèce a 2n = 8 chromosomes. Combien de gamètes différents le brassage interchromosomique seul peut-il produire ?
+  indice: 2 puissance n.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: n = 4, donc 2⁴ = 16.
+  - type: conc
+    titre: Réponse
+    texte: <mark>16 combinaisons de chromosomes.</mark>
+- titre: Tableau de croisement
+  difficulte: 2
+  type: methode
+  enonce: Un homme (A//a) a des enfants avec une femme albinos (a//a). Quelle est la probabilité qu'un enfant soit albinos ?
+  indice: Gamètes de chaque parent.
+  etapes:
+  - type: methode
+    titre: Gamètes
+    texte: 'Père : A ou a (1/2 chacun) ; mère : a uniquement.'
+  - type: calcul
+    titre: Croisement
+    texte: (A//a) 1/2, (a//a) 1/2.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1 chance sur 2.</mark>
+- titre: Lire un arbre
+  difficulte: 2
+  type: bac
+  enonce: Dans une famille, une maladie touche un garçon II-3 dont les parents I-1 et I-2 sont sains. Une cousine II-5, dont le père est sain, est aussi atteinte. Détermine le mode de transmission.
+  indice: Deux questions.
+  etapes:
+  - type: methode
+    titre: Dominance
+    texte: 'Parents sains, enfant atteint : allèle récessif.'
+  - type: methode
+    titre: Chromosome
+    texte: 'Une fille atteinte a un père sain : le gène n''est pas sur X.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Transmission autosomique récessive.</mark>
+- titre: Probabilité
+  difficulte: 2
+  type: piege
+  enonce: Un couple d'hétérozygotes a déjà trois enfants sains. Un élève dit que le quatrième sera forcément atteint. Corrige.
+  indice: Chaque fécondation est indépendante.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Chaque enfant résulte d'une fécondation indépendante des précédentes.
+  - type: conc
+    titre: Correction
+    texte: <mark>La probabilité reste 1/4 pour chaque enfant, quels que soient les précédents.</mark>

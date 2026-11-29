@@ -1,0 +1,37 @@
+questions:
+- question: La transcription a lieu…
+  choix:
+  - dans le noyau
+  - dans le cytoplasme
+  - dans le Golgi
+  - dans la mitochondrie uniquement
+  bonne: 0
+  explication: ARN polymérase.
+  revoir: cours
+- question: Le codon d'initiation est…
+  choix:
+  - AUG
+  - UAA
+  - UGA
+  - GCA
+  bonne: 0
+  explication: Méthionine.
+  revoir: cours
+- question: Une mutation non-sens…
+  choix:
+  - crée un codon stop
+  - ne change rien
+  - change un seul acide aminé
+  - décale le cadre de lecture
+  bonne: 0
+  explication: Protéine tronquée.
+  revoir: cours
+- question: L'ARNm a la même séquence que…
+  choix:
+  - le brin codant, avec U au lieu de T
+  - le brin transcrit
+  - la protéine
+  - le ribosome
+  bonne: 0
+  explication: Complémentaire du brin transcrit.
+  revoir: cours

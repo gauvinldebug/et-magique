@@ -1,0 +1,52 @@
+exercices:
+- titre: Compter les liaisons
+  difficulte: 1
+  type: application
+  enonce: Un peptide compte 12 acides aminés. Combien a-t-il de liaisons peptidiques et combien de molécules d'eau ont été libérées à sa formation ?
+  indice: Une liaison entre deux voisins.
+  etapes:
+  - type: calcul
+    titre: Liaisons
+    texte: 12 − 1 = 11 liaisons peptidiques.
+  - type: conc
+    titre: Réponse
+    texte: <mark>11 liaisons et 11 molécules d'eau.</mark>
+- titre: Série L
+  difficulte: 2
+  type: methode
+  enonce: En projection de Fischer, un acide aminé a –COOH en haut, R en bas, H à gauche et –NH₂ à droite. Est-il de la série L ?
+  indice: Position de –NH₂.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: 'Série L : –NH₂ à gauche, avec –COOH en haut.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Non, c'est un acide aminé D, absent des protéines humaines.</mark>
+- titre: Quelles liaisons ?
+  difficulte: 2
+  type: application
+  enonce: Dans une protéine, une lysine fait face à un acide glutamique, et deux valines sont au cœur de la molécule. Nomme les interactions.
+  indice: Charges et chaînes carbonées.
+  etapes:
+  - type: methode
+    titre: Lysine / glutamate
+    texte: 'Chaîne + face à chaîne – : liaison ionique.'
+  - type: methode
+    titre: Valines
+    texte: 'Chaînes hydrophobes regroupées : interactions hydrophobes.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une liaison ionique et des interactions hydrophobes.</mark>
+- titre: Une enzyme chauffée
+  difficulte: 2
+  type: piege
+  enonce: Après chauffage à 90 °C, une enzyme ne fonctionne plus. Un élève dit que ses acides aminés ont été séparés. Corrige.
+  indice: Dénaturation ou hydrolyse ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La chaleur rompt les liaisons faibles du repliement, pas les liaisons peptidiques covalentes.
+  - type: conc
+    titre: Correction
+    texte: '<mark>L''enzyme est dénaturée : sa séquence est intacte, mais elle a perdu sa forme et donc sa fonction.</mark>'

@@ -1,0 +1,52 @@
+exercices:
+- titre: Classer un transport
+  difficulte: 1
+  type: application
+  enonce: Le CO₂ produit par une cellule passe dans le sang où il est moins concentré, sans protéine. Quel mécanisme ?
+  indice: Transporteur ? Énergie ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Petite molécule, selon son gradient, sans transporteur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Diffusion simple.</mark>
+- titre: Lire une analyse
+  difficulte: 1
+  type: application
+  enonce: 'La glycémie à jeun d''un patient est de 1,32 g/L. Intervalle de référence : 0,70 à 1,10 g/L. Interprète.'
+  indice: Compare.
+  etapes:
+  - type: methode
+    titre: Comparaison
+    texte: 1,32 > 1,10 g/L.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Hyperglycémie à jeun : à confirmer, elle peut orienter vers un diabète.</mark>'
+- titre: Globule rouge
+  difficulte: 2
+  type: methode
+  enonce: On place des globules rouges dans une solution de NaCl à 20 g/L. Que se passe-t-il ? Justifie.
+  indice: Le plasma équivaut à 9 g/L.
+  etapes:
+  - type: methode
+    titre: Comparaison
+    texte: Le milieu extérieur est plus concentré que l'intérieur du globule.
+  - type: methode
+    titre: Osmose
+    texte: L'eau sort du globule vers le milieu le plus concentré.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le globule perd de l'eau et se ratatine.</mark>
+- titre: Diffusion facilitée
+  difficulte: 2
+  type: piege
+  enonce: Un élève affirme que la sortie du glucose par GLUT2 est un transport actif puisqu'elle utilise une protéine. Corrige.
+  indice: Sens et énergie.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le glucose sort vers le sang, où il est moins concentré, sans ATP.
+  - type: conc
+    titre: Correction
+    texte: '<mark>C''est une diffusion facilitée : transporteur, mais pas d''énergie, sens du gradient.</mark>'

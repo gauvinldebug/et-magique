@@ -1,0 +1,37 @@
+questions:
+- question: La testostérone est sécrétée par…
+  choix:
+  - les cellules de Leydig
+  - les tubes séminifères
+  - la prostate
+  - l'hypophyse
+  bonne: 0
+  explication: Tissu interstitiel.
+  revoir: cours
+- question: La fécondation a lieu dans…
+  choix:
+  - la trompe
+  - l'utérus
+  - le vagin
+  - l'ovaire
+  bonne: 0
+  explication: Oviducte.
+  revoir: cours
+- question: La GnRH est sécrétée par…
+  choix:
+  - l'hypothalamus
+  - l'antéhypophyse
+  - le testicule
+  - l'ovaire
+  bonne: 0
+  explication: Début de la cascade.
+  revoir: cours
+- question: La testostérone exerce sur l'hypophyse…
+  choix:
+  - un rétrocontrôle négatif
+  - un rétrocontrôle positif
+  - aucun effet
+  - une destruction
+  bonne: 0
+  explication: Concentration stable.
+  revoir: cours

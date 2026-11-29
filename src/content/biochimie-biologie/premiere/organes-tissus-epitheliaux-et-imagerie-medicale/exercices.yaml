@@ -1,0 +1,58 @@
+exercices:
+- titre: Exocrine ou endocrine
+  difficulte: 1
+  type: application
+  enonce: Les glandes salivaires déversent la salive dans la bouche ; la thyroïde libère ses hormones dans le sang. Classe-les.
+  indice: Où va la sécrétion ?
+  etapes:
+  - type: methode
+    titre: Salivaires
+    texte: 'Sécrétion vers une cavité ouverte sur l''extérieur : exocrines.'
+  - type: methode
+    titre: Thyroïde
+    texte: 'Sécrétion dans le sang : endocrine.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Glandes salivaires exocrines, thyroïde endocrine.</mark>
+- titre: Surface d'échange
+  difficulte: 2
+  type: methode
+  enonce: Cite trois caractéristiques de l'intestin grêle qui en font une bonne surface d'absorption.
+  indice: Taille, épaisseur, irrigation.
+  etapes:
+  - type: methode
+    titre: Surface
+    texte: 'Plis, villosités et microvillosités : environ 200 m².'
+  - type: methode
+    titre: Finesse
+    texte: Une seule couche de cellules.
+  - type: methode
+    titre: Irrigation
+    texte: Réseau dense de capillaires sous l'épithélium.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Grande surface, faible épaisseur, forte irrigation.</mark>
+- titre: Choisir l'imagerie
+  difficulte: 2
+  type: application
+  enonce: On soupçonne une fracture du poignet. Quel examen choisir ?
+  indice: Os ou tissu mou ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: L'os absorbe fortement les rayons X et apparaît blanc.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une radiographie aux rayons X.</mark>
+- titre: Un nutriment dans le corps ?
+  difficulte: 2
+  type: piege
+  enonce: Un élève dit qu'un glucose présent dans la lumière de l'intestin est déjà dans le milieu intérieur. Corrige.
+  indice: Qu'est-ce qui sépare la lumière du sang ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La lumière est en continuité avec l'extérieur ; l'épithélium la sépare du milieu intérieur.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le glucose n'entre dans le milieu intérieur qu'après avoir traversé les entérocytes.</mark>

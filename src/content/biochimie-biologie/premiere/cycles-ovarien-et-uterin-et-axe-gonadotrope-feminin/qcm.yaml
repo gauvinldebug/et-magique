@@ -1,0 +1,37 @@
+questions:
+- question: L'ovulation est déclenchée par…
+  choix:
+  - un pic de LH
+  - une chute de FSH
+  - la progestérone
+  - les règles
+  bonne: 0
+  explication: Rétrocontrôle positif.
+  revoir: cours
+- question: Le corps jaune sécrète surtout…
+  choix:
+  - de la progestérone
+  - de la FSH
+  - de la testostérone
+  - de la GnRH
+  bonne: 0
+  explication: Phase lutéale.
+  revoir: cours
+- question: Les règles sont dues à…
+  choix:
+  - la chute des hormones ovariennes
+  - un pic d'œstradiol
+  - l'ovulation
+  - la FSH
+  bonne: 0
+  explication: Corps jaune régressé.
+  revoir: cours
+- question: La FSH est sécrétée par…
+  choix:
+  - l'antéhypophyse
+  - l'ovaire
+  - l'utérus
+  - le corps jaune
+  bonne: 0
+  explication: Hormone hypophysaire.
+  revoir: cours

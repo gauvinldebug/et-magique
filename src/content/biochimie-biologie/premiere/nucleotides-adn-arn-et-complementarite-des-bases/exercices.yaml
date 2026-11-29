@@ -1,0 +1,52 @@
+exercices:
+- titre: Brin complémentaire
+  difficulte: 1
+  type: application
+  enonce: Écris dans le sens 5'→3' le brin complémentaire de 5'-GATTC-3'.
+  indice: Complète puis retourne.
+  etapes:
+  - type: calcul
+    titre: Complémentaire
+    texte: 3'-CTAAG-5'.
+  - type: conc
+    titre: Réponse
+    texte: <mark>5'-GAATC-3'.</mark>
+- titre: Liaisons hydrogène
+  difficulte: 2
+  type: methode
+  enonce: Compte les liaisons hydrogène entre les deux brins du fragment 5'-ATGCGC-3' / 3'-TACGCG-5'.
+  indice: 'A=T : 2 ; C≡G : 3.'
+  etapes:
+  - type: calcul
+    titre: Paires
+    texte: 'A=T, T=A : 2 paires ; G≡C, C≡G, G≡C, C≡G : 4 paires.'
+  - type: calcul
+    titre: Total
+    texte: 2 × 2 + 4 × 3 = 16.
+  - type: conc
+    titre: Réponse
+    texte: <mark>16 liaisons hydrogène.</mark>
+- titre: ADN ou ARN
+  difficulte: 2
+  type: application
+  enonce: Un acide nucléique contient du ribose et les bases A, U, C, G ; il n'a qu'un brin. De quelle molécule s'agit-il ? Cite deux arguments.
+  indice: Ose et bases.
+  etapes:
+  - type: methode
+    titre: Arguments
+    texte: Le ribose et l'uracile sont propres à l'ARN ; il est monocaténaire.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>C''est un ARN : ribose, uracile, un seul brin.</mark>'
+- titre: Stabilité
+  difficulte: 2
+  type: piege
+  enonce: Un élève dit que deux fragments d'ADN de même longueur se dénaturent à la même température. Est-ce vrai ?
+  indice: Compare A=T et C≡G.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Un fragment riche en C≡G a plus de liaisons hydrogène.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Faux : plus un fragment est riche en C≡G, plus sa température de dénaturation est élevée.</mark>'
