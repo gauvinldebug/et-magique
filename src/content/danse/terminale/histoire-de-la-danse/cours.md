@@ -1,9 +1,9 @@
 ---
 titre: "Repères d'histoire de la danse"
 court: "Histoire de la danse"
-description: "Les grandes étapes de la danse en spécialité danse terminale : ballet de cour, ballet romantique, danse moderne, danse contemporaine et danses urbaines, avec l'image du corps libéré. Exercices corrigés. Danse terminale."
-ordre: 1
-publie: 2026-11-28T09:01:00
+description: "Les grandes étapes de la danse en spécialité danse terminale : ballet de cour, ballet romantique, danse moderne, danse contemporaine et danses urbaines, avec l'image du corps libéré. Exercices corrigés. Danse terminale, bac 2027."
+ordre: 4
+publie: 2026-11-28T09:04:00
 video:
   youtube: ""
 piege: "**La danse contemporaine n'est pas « n'importe quoi ».** Elle remet en cause les codes du ballet de façon réfléchie : chaque chorégraphe invente sa propre écriture du mouvement."
@@ -11,7 +11,6 @@ pdf:
   cours: /pdf/danse/terminale/histoire-de-la-danse-cours.pdf
   fiche: /pdf/danse/terminale/histoire-de-la-danse-fiche.pdf
   exercices: /pdf/danse/terminale/histoire-de-la-danse-exercices.pdf
-suivant: analyser-une-oeuvre-choregraphique
 ---
 
 ## Le problème

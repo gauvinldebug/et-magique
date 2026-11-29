@@ -1,0 +1,25 @@
+exercices:
+- titre: Fiche d'une œuvre
+  difficulte: 1
+  type: methode
+  enonce: Quelles quatre rubriques notes-tu pour chaque œuvre du corpus ?
+  indice: De l'identité au sens.
+  etapes:
+  - type: methode
+    titre: Rubriques
+    texte: Identité, aspects plastiques, procédé de fabrication, sens.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Identité, plastique, procédé, sens.</mark>
+- titre: Note d'intention
+  difficulte: 3
+  type: methode
+  enonce: Imagine en trois idées l'exposition de *99 Cent* de Gursky.
+  indice: Lieu, point de vue, effet.
+  etapes:
+  - type: methode
+    titre: Idées
+    texte: Une salle blanche et longue ; le tirage seul sur le grand mur ; un banc à distance, puis un passage étroit qui oblige à le voir de près.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Faire alterner vue d'ensemble et détail pour éprouver la profusion.</mark>

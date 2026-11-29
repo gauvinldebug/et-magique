@@ -1,0 +1,25 @@
+exercices:
+- titre: Expliquer le déclin
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi Paris perd-il sa place de capitale des arts ?
+  indice: Guerre et exil.
+  etapes:
+  - type: methode
+    titre: Causes
+    texte: Crise, Occupation, persécutions, exil des artistes, accueil par les musées et galeries de New York.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La guerre disperse le laboratoire, New York le reprend.</mark>
+- titre: Croiser les arts
+  difficulte: 2
+  type: methode
+  enonce: Cite un exemple montrant la rencontre de plusieurs arts à Paris.
+  indice: Pense à la danse.
+  etapes:
+  - type: methode
+    titre: Exemple
+    texte: 'Le Sacre du printemps, 1913 : musique de Stravinsky, danse de Nijinski, Ballets russes de Diaghilev.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Musique, danse et décor réunis dans un même scandale créateur.</mark>

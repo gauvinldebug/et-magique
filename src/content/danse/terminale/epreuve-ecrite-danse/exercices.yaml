@@ -1,0 +1,25 @@
+exercices:
+- titre: Décrire un mouvement
+  difficulte: 2
+  type: methode
+  enonce: Décris en une phrase un groupe qui marche lentement en ligne, et dis l'effet.
+  indice: Corps, espace, temps, puis effet.
+  etapes:
+  - type: methode
+    titre: Phrase
+    texte: 'Les danseurs avancent en ligne, au même pas lent et régulier, regard fixe : on dirait une procession.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une observation précise reliée à un effet.</mark>
+- titre: Élargir à un autre art
+  difficulte: 2
+  type: methode
+  enonce: Avec quel autre art relier la post-modern dance ?
+  indice: Les années 1960.
+  etapes:
+  - type: methode
+    titre: Pistes
+    texte: Le happening, l'art minimal, la musique de John Cage.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Par exemple l''art minimal : formes simples, refus de l''expression, comme Trio A.</mark>'

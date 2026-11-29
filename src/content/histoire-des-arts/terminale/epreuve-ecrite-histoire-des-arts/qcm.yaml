@@ -1,0 +1,28 @@
+questions:
+- question: À l'écrit, le candidat traite…
+  choix:
+  - un sujet parmi trois
+  - les trois sujets
+  - deux sujets
+  - un sujet imposé
+  bonne: 0
+  explication: Un sujet par question du programme.
+  revoir: cours
+- question: La composition comporte au maximum…
+  choix:
+  - sept documents
+  - trois documents
+  - quinze documents
+  - un document
+  bonne: 0
+  explication: Renvoyant à cinq œuvres.
+  revoir: cours
+- question: Un document sonore ne dépasse pas…
+  choix:
+  - 5 minutes
+  - 1 minute
+  - 20 minutes
+  - 10 secondes
+  bonne: 0
+  explication: Il peut aussi y avoir un document audiovisuel.
+  revoir: cours

@@ -1,9 +1,9 @@
 ---
 titre: "Écrire un numéro ou une pièce de cirque"
 court: "Écrire un numéro"
-description: "La dramaturgie du cirque en spécialité arts du cirque terminale : partir d'une intention, construire une progression, gérer le risque, la prouesse et l'agrès, avec l'image de la courbe de tension. Exercices corrigés. Arts du cirque terminale."
-ordre: 1
-publie: 2026-11-28T11:01:00
+description: "La dramaturgie du cirque en spécialité arts du cirque terminale : partir d'une intention, construire une progression, gérer le risque, la prouesse et l'agrès, avec l'image de la courbe de tension. Exercices corrigés. Arts du cirque terminale, bac 2027."
+ordre: 4
+publie: 2026-11-28T11:04:00
 video:
   youtube: ""
 piege: "**Enchaîner ses meilleures figures ne fait pas un numéro.** Sans progression ni intention, le public admire puis se lasse. Il faut construire une montée, des respirations et un final."
@@ -11,7 +11,6 @@ pdf:
   cours: /pdf/cirque/terminale/ecrire-un-numero-cours.pdf
   fiche: /pdf/cirque/terminale/ecrire-un-numero-fiche.pdf
   exercices: /pdf/cirque/terminale/ecrire-un-numero-exercices.pdf
-suivant: analyser-un-spectacle-de-cirque
 ---
 
 ## Le problème

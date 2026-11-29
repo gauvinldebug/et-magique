@@ -1,0 +1,25 @@
+exercices:
+- titre: Espace physique et symbolique
+  difficulte: 2
+  type: methode
+  enonce: Distingue l'espace physique et l'espace symbolique de *Maman*.
+  indice: Le corps, puis le sens.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Physique : on passe sous les pattes, on lève la tête. Symbolique : hommage à la mère, qui tisse et protège.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un abri immense et une figure maternelle ambiguë.</mark>
+- titre: Comparer les parcours
+  difficulte: 2
+  type: methode
+  enonce: Comment le spectateur se déplace-t-il autour de chaque œuvre ?
+  indice: Dessous, dedans.
+  etapes:
+  - type: methode
+    titre: Comparaison
+    texte: Sous Maman et autour d'elle ; à l'intérieur du Colosse, jusqu'à sa tête.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Dans les deux cas, le spectateur devient acteur de l'œuvre.</mark>

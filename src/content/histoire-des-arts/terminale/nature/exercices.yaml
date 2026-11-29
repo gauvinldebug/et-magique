@@ -1,0 +1,25 @@
+exercices:
+- titre: Classer des œuvres
+  difficulte: 2
+  type: methode
+  enonce: 'Range ces œuvres selon l''étape : *Spiral Jetty*, *La Grande Touffe d''herbes*, *Le Voyageur contemplant une mer de nuages*.'
+  indice: Fenêtre, miroir, porte.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: 'Dürer : imiter (fenêtre). Friedrich : sentiment (miroir). Smithson : créer dans la nature (porte).'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Dürer, Friedrich, Smithson.</mark>
+- titre: Ouverture extra-occidentale
+  difficulte: 2
+  type: methode
+  enonce: Quelle œuvre non occidentale peux-tu citer, et que montre-t-elle ?
+  indice: Pense à la Chine ou au Japon.
+  etapes:
+  - type: methode
+    titre: Exemple
+    texte: Fan Kuan, Voyageurs parmi les monts et les ruisseaux, vers 1000.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''homme minuscule au pied des montagnes : il fait partie de la nature.</mark>'

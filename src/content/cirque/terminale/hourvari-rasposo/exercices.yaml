@@ -1,0 +1,25 @@
+exercices:
+- titre: Le sens du titre
+  difficulte: 2
+  type: methode
+  enonce: Explique le titre *Hourvari* et son lien avec le spectacle.
+  indice: Vocabulaire de la chasse.
+  etapes:
+  - type: methode
+    titre: Sens
+    texte: La ruse qui revient sur ses traces, le cri de rappel, le vacarme.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le spectacle revient sur l'héritage du cirque et assume le désordre.</mark>
+- titre: Relier aux jonglages
+  difficulte: 3
+  type: methode
+  enonce: Comment relier *Hourvari* à la famille des jonglages ?
+  indice: Lancer, rattraper, manipuler.
+  etapes:
+  - type: methode
+    titre: Pistes
+    texte: Dans les portés, le corps est lancé et rattrapé ; la marionnette est un objet manipulé qui prend vie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le corps et l'objet manipulés rapprochent les deux éléments du programme.</mark>

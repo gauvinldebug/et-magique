@@ -1,0 +1,28 @@
+questions:
+- question: Maman est un hommage à…
+  choix:
+  - la mère de l'artiste
+  - une déesse grecque
+  - la ville de Bilbao
+  - une reine
+  bonne: 0
+  explication: Restauratrice de tapisseries.
+  revoir: cours
+- question: Le Colosse de l'Apennin se trouve…
+  choix:
+  - dans la villa de Pratolino
+  - à Rome
+  - au Louvre
+  - à Bilbao
+  bonne: 0
+  explication: Près de Florence.
+  revoir: cours
+- question: L'intérieur du Colosse comporte…
+  choix:
+  - des chambres sur trois niveaux
+  - un escalier vers la mer
+  - un musée
+  - rien, il est plein
+  bonne: 0
+  explication: Avec des vues sur l'extérieur.
+  revoir: cours
