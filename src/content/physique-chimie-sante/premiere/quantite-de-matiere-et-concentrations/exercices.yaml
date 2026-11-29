@@ -1,0 +1,37 @@
+exercices:
+- titre: Masse à peser
+  difficulte: 1
+  type: application
+  enonce: Quelle masse de sucre (saccharose, M = 342 g/mol) faut-il pour préparer 250 mL de solution à 0,100 mol/L ?
+  indice: n = C × V puis m = n × M.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: n = 0,100 × 0,250 = 0,0250 mol ; m = 0,0250 × 342 = 8,55 g.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il faut peser 8,55 g de saccharose.</mark>
+- titre: Diluer un désinfectant
+  difficulte: 2
+  type: application
+  enonce: Un désinfectant concentré doit être dilué 20 fois. Quel volume de produit faut-il pour préparer 1,0 L de solution diluée ?
+  indice: V mère = V fille / F.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: V mère = 1,0 ÷ 20 = 0,050 L.
+  - type: conc
+    titre: Réponse
+    texte: <mark>50 mL de produit concentré, complétés à 1,0 L avec de l'eau.</mark>
+- titre: Calculer une masse molaire
+  difficulte: 1
+  type: application
+  enonce: Calcule la masse molaire de l'acide éthanoïque C₂H₄O₂.
+  indice: C = 12, H = 1, O = 16.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 2 × 12 + 4 × 1 + 2 × 16 = 24 + 4 + 32.
+  - type: conc
+    titre: Réponse
+    texte: <mark>M = 60 g/mol.</mark>

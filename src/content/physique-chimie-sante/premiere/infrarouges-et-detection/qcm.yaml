@@ -1,0 +1,28 @@
+questions:
+- question: Le domaine visible s'étend environ de…
+  choix:
+  - 400 à 800 nm
+  - 10 à 400 nm
+  - 800 nm à 1 mm
+  - 1 à 10 µm
+  bonne: 0
+  explication: Du violet au rouge.
+  revoir: cours
+- question: Le corps humain émet principalement…
+  choix:
+  - des infrarouges
+  - des ultraviolets
+  - de la lumière visible
+  - des rayons X
+  bonne: 0
+  explication: λmax ≈ 9 µm.
+  revoir: cours
+- question: Dans la loi de Wien, la température s'exprime en…
+  choix:
+  - kelvins
+  - degrés Celsius
+  - joules
+  - watts
+  bonne: 0
+  explication: Température absolue.
+  revoir: cours

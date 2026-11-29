@@ -1,0 +1,37 @@
+questions:
+- question: La fréquence du secteur en France est…
+  choix:
+  - 50 Hz
+  - 230 Hz
+  - 60 Hz
+  - 325 Hz
+  bonne: 0
+  explication: Période 20 ms.
+  revoir: cours
+- question: Le dispositif qui protège les personnes d'un courant de fuite est…
+  choix:
+  - le disjoncteur différentiel 30 mA
+  - l'ampoule
+  - le fusible seul
+  - l'interrupteur
+  bonne: 0
+  explication: Il compare phase et neutre.
+  revoir: cours
+- question: Le fil dangereux d'une prise est…
+  choix:
+  - la phase
+  - le neutre
+  - la terre
+  - aucun
+  bonne: 0
+  explication: Il est porté à la tension du secteur.
+  revoir: cours
+- question: Une électrocution est…
+  choix:
+  - une électrisation mortelle
+  - un picotement
+  - une coupure de courant
+  - un court-circuit
+  bonne: 0
+  explication: Définition.
+  revoir: cours

@@ -1,0 +1,37 @@
+exercices:
+- titre: Concentration en H₃O⁺
+  difficulte: 1
+  type: application
+  enonce: Un soda a un pH de 3. Calcule sa concentration en ions oxonium. Que devient-elle si on le dilue 10 fois ?
+  indice: '[H₃O⁺] = 10^(−pH).'
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: '[H₃O⁺] = 10⁻³ mol/L ; diluée 10 fois : 10⁻⁴ mol/L, soit pH 4.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,001 mol/L ; après dilution 0,0001 mol/L et pH = 4.</mark>
+- titre: Écrire une réaction
+  difficulte: 2
+  type: methode
+  enonce: 'Écris l''équation de la réaction entre l''acide éthanoïque et les ions hydroxyde. Couples : CH₃COOH/CH₃COO⁻ et H₂O/HO⁻.'
+  indice: L'acide cède H⁺ à la base.
+  etapes:
+  - type: methode
+    titre: Demi-équations
+    texte: CH₃COOH → CH₃COO⁻ + H⁺ ; HO⁻ + H⁺ → H₂O.
+  - type: conc
+    titre: Réponse
+    texte: <mark>CH₃COOH + HO⁻ → CH₃COO⁻ + H₂O.</mark>
+- titre: Geste de secours
+  difficulte: 1
+  type: application
+  enonce: Un enfant reçoit une projection de déboucheur à la soude sur le bras. Que faire ?
+  indice: Pas de neutralisation sur la peau.
+  etapes:
+  - type: methode
+    titre: Gestes
+    texte: Rincer immédiatement à grande eau au moins 15 minutes, retirer les vêtements touchés, appeler le 15 ou le centre antipoison.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rinçage abondant et prolongé à l'eau, puis avis médical.</mark>

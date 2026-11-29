@@ -1147,4 +1147,15 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'exploration-et-pathologies-respiratoires', titre: 'Comment explore-t-on les poumons et comment l\'air les affecte-t-il ?' },
     ],
   },
+  'physique-chimie-sante': {
+    premiere: [
+      { slug: 'mesure-et-incertitudes', titre: 'Comment exprimer le résultat d\'une mesure ?' },
+      { slug: 'quantite-de-matiere-et-concentrations', titre: 'Comment préparer une solution de concentration donnée ?' },
+      { slug: 'acides-bases-et-securite', titre: 'Comment utiliser les produits acides ou basiques en toute sécurité ?' },
+      { slug: 'oxydoreduction-et-desinfectants', titre: 'Comment utiliser les désinfectants et antiseptiques en toute sécurité ?' },
+      { slug: 'securite-electrique', titre: 'Comment les risques électriques dans l\'habitat sont-ils limités ?' },
+      { slug: 'infrarouges-et-detection', titre: 'Comment les infrarouges sont-ils utilisés pour détecter ?' },
+      { slug: 'securite-routiere', titre: 'Comment la vitesse influe-t-elle sur la distance d\'arrêt ?' },
+    ],
+  },
 };

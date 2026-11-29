@@ -1,0 +1,25 @@
+exercices:
+- titre: Énergie cinétique
+  difficulte: 1
+  type: application
+  enonce: Calcule l'énergie cinétique d'un scooter et de son conducteur (150 kg) à 45 km/h.
+  indice: Convertir en m/s.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: v = 45 ÷ 3,6 = 12,5 m/s ; Ec = 0,5 × 150 × 12,5² ≈ 11 700 J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ec ≈ 1,2 × 10⁴ J.</mark>
+- titre: Effet de la vitesse
+  difficulte: 2
+  type: methode
+  enonce: À 50 km/h, la distance de freinage est de 12 m. Estime-la à 100 km/h, puis à 100 km/h sur route mouillée si l'adhérence est divisée par 1,6.
+  indice: DF proportionnelle à v² et inversement à l'adhérence.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: Vitesse × 2 → DF × 4 = 48 m ; adhérence ÷ 1,6 → DF × 1,6 ≈ 77 m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 48 m sur route sèche et 77 m sur route mouillée.</mark>

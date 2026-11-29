@@ -1,0 +1,28 @@
+questions:
+- question: La relation entre Cm et C est…
+  choix:
+  - Cm = C × M
+  - C = Cm × M
+  - Cm = C / V
+  - Cm = n × V
+  bonne: 0
+  explication: La masse molaire fait le lien.
+  revoir: cours
+- question: Lors d'une dilution…
+  choix:
+  - la quantité de soluté reste la même
+  - la quantité de soluté augmente
+  - la concentration augmente
+  - le volume diminue
+  bonne: 0
+  explication: On ajoute seulement du solvant.
+  revoir: cours
+- question: Pour un volume précis de 100,0 mL, on utilise…
+  choix:
+  - une fiole jaugée
+  - un bécher
+  - une éprouvette
+  - un erlenmeyer
+  bonne: 0
+  explication: La fiole est calibrée au trait de jauge.
+  revoir: cours
