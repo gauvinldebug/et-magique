@@ -51,7 +51,7 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
       <section class="wrap adm-body" data-panel="veux" hidden>
         <div class="tiles" data-veux-total></div>
         <ol class="veux" data-reclamees></ol>
-        <p class="fnote">Les matières et options fermées, de la plus réclamée à la moins réclamée. Un élève compte une fois par matière et peut retirer sa demande. Pour en ouvrir une, demande-le à Claude.</p>
+        <p class="fnote">Les matières et options fermées demandées au moins une fois, de la plus réclamée à la moins réclamée. Un élève compte une fois par matière et peut retirer sa demande. Pour en ouvrir une, demande-le à Claude.</p>
       </section>
 
       <section class="wrap adm-body" data-panel="stats" hidden>
@@ -225,14 +225,15 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
     const derniere = Object.values(dates).sort().pop();
     document.querySelector<HTMLElement>('[data-cnt-veux]')!.textContent = total ? String(total) : '';
     document.querySelector<HTMLElement>('[data-veux-total]')!.innerHTML =
-      `<div class="tile"><small>Demandes</small><b>${total}</b></div><div class="tile"><small>Matières demandées</small><b>${liste.filter(([, n]) => n > 0).length} / ${liste.length}</b></div>` +
+      `<div class="tile"><small>Demandes</small><b>${total}</b></div><div class="tile"><small>Matières demandées</small><b>${liste.filter(([, n]) => n > 0).length}</b></div>` +
       (derniere ? `<div class="tile"><small>Dernière demande</small><b style="font-size:1rem">${esc(new Date(derniere).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' }))}</b></div>` : '');
-    box.innerHTML = liste.map(([k, n]) => `
-      <li class="${n ? '' : 'zero'}">
+    // Seulement les matières demandées au moins une fois.
+    box.innerHTML = liste.filter(([, n]) => n > 0).map(([k, n]) => `
+      <li>
         <span class="veux-nom">${esc(NOMS_MATIERES[k])}${dates[k] ? `<small>dernière le ${esc(new Date(dates[k]).toLocaleDateString('fr-FR'))}</small>` : ''}</span>
         <b>${n}</b>
         <span class="veux-barre" style="--p:${(n / max) * 100}%"></span>
-      </li>`).join('');
+      </li>`).join('') || '<li class="zero"><span class="veux-nom">Aucune demande pour l\'instant.</span></li>';
   }
 
   async function charger() {
