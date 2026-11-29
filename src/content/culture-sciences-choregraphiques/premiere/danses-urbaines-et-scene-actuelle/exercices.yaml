@@ -1,0 +1,73 @@
+exercices:
+- titre: Reconnaître un style
+  difficulte: 1
+  type: application
+  enonce: Quel style ? a) figures au sol en appui sur les mains et la tête ; b) contractions saccadées des muscles ; c) gestes arrêtés et pointés, avec humour.
+  indice: Breaking, popping, locking.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Breaking (power moves).
+  - type: methode
+    titre: b
+    texte: Popping.
+  - type: methode
+    titre: c
+    texte: Locking.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Breaking, popping, locking.</mark>
+- titre: Du cercle à la scène
+  difficulte: 2
+  type: methode
+  enonce: Donne trois transformations nécessaires pour faire passer le hip-hop du battle à la scène.
+  indice: Écriture, rapport au public, durée.
+  etapes:
+  - type: methode
+    titre: Écriture
+    texte: Passer de l'improvisation à une composition fixée.
+  - type: methode
+    titre: Rapport au public
+    texte: Du cercle au frontal, de l'adversaire au spectateur.
+  - type: methode
+    titre: Dramaturgie
+    texte: Construire une pièce d'une heure avec lumière, musique et décor.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Écrire, s'adresser au public, construire une œuvre.</mark>
+- titre: Reconnaissance institutionnelle
+  difficulte: 2
+  type: application
+  enonce: Cite trois signes de la reconnaissance du hip-hop par les institutions en France.
+  indice: Festivals, CCN, JO.
+  etapes:
+  - type: methode
+    titre: Festivals
+    texte: Suresnes Cités Danse, Rencontres de la Villette.
+  - type: methode
+    titre: CCN
+    texte: Merzouki à Créteil, Attou à La Rochelle.
+  - type: methode
+    titre: Sport
+    texte: Le breaking aux Jeux olympiques de 2024.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Festivals, direction de CCN, entrée aux Jeux.</mark>
+- titre: Métissage
+  difficulte: 3
+  type: bac
+  enonce: À partir d'un exemple, explique ce qu'apporte le métissage des styles à la création chorégraphique actuelle, et la limite qu'il peut rencontrer.
+  indice: Akram Khan ou Merzouki.
+  etapes:
+  - type: methode
+    titre: Exemple
+    texte: Akram Khan unit le kathak (tours rapides, travail des pieds, gestes des mains) et la danse contemporaine (poids, sol).
+  - type: methode
+    titre: Apport
+    texte: Un langage nouveau, qui raconte une identité multiple et touche des publics variés.
+  - type: methode
+    titre: Limite
+    texte: Le risque d'un simple collage ou d'une appropriation superficielle d'une culture.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le métissage enrichit quand il invente une écriture, pas quand il juxtapose.</mark>

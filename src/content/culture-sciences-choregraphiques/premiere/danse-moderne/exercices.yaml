@@ -1,0 +1,64 @@
+exercices:
+- titre: Qui a fait quoi ?
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Loïe Fuller, Rudolf Laban, Martha Graham, Kurt Jooss ; à : La Table verte, contraction-release, kinésphère, danse serpentine.'
+  indice: Un nom, une invention.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Fuller : danse serpentine ; Laban : kinésphère ; Graham : contraction-release ; Jooss : La Table verte.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre associations.</mark>
+- titre: Classique ou moderne ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe : pieds nus, pointes, travail au sol, en-dehors, tunique, technique propre à chaque chorégraphe.'
+  indice: Deux colonnes.
+  etapes:
+  - type: methode
+    titre: Classique
+    texte: Pointes, en-dehors.
+  - type: methode
+    titre: Moderne
+    texte: Pieds nus, travail au sol, tunique, technique propre à chaque chorégraphe.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux éléments classiques, quatre modernes.</mark>
+- titre: Lamentation
+  difficulte: 2
+  type: methode
+  enonce: Dans Lamentation (1930), Martha Graham danse assise, enveloppée dans un tube de tissu qu'elle étire. Comment ce dispositif sert-il l'expression du chagrin ?
+  indice: Costume, contrainte, forme.
+  etapes:
+  - type: methode
+    titre: Costume
+    texte: 'Le tissu enferme le corps : le chagrin est une prison.'
+  - type: methode
+    titre: Mouvement
+    texte: Les étirements dessinent des lignes tendues, comme une douleur qui cherche à sortir.
+  - type: methode
+    titre: Position
+    texte: 'Assise, presque immobile sur place : le poids du deuil.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le costume devient sculpture de la douleur.</mark>
+- titre: Une danse engagée
+  difficulte: 3
+  type: bac
+  enonce: Montre que La Table verte de Kurt Jooss est une œuvre engagée. Relie-la à son contexte.
+  indice: 1932, entre-deux-guerres.
+  etapes:
+  - type: methode
+    titre: Contenu
+    texte: Des diplomates masqués négocient puis déclarent la guerre ; la Mort entraîne soldats, mère, réfugiée, profiteur.
+  - type: methode
+    titre: Procédés
+    texte: Masques grotesques des diplomates, figure allégorique de la Mort, structure en tableaux.
+  - type: methode
+    titre: Contexte
+    texte: '1932 : souvenir de la Grande Guerre, montée des tensions en Europe, échec de la diplomatie.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Une danse qui dénonce l'impuissance des diplomates et l'horreur de la guerre.</mark>

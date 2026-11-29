@@ -1,0 +1,61 @@
+exercices:
+- titre: Les quatre parties
+  difficulte: 1
+  type: application
+  enonce: 'Remets dans l''ordre les parties d''un grand pas de deux : coda, adage, entrée, variations.'
+  indice: Lent avant rapide.
+  etapes:
+  - type: methode
+    titre: Ordre
+    texte: Entrée, adage, variations, coda.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Entrée, adage, variations, coda.</mark>
+- titre: Romantique ou académique ?
+  difficulte: 2
+  type: methode
+  enonce: 'Classe ces éléments : tutu long, 32 fouettés, forêt au clair de lune, divertissement de danses de caractère, ballerine penchée en avant, tutu plateau.'
+  indice: Deux esthétiques du XIXe siècle.
+  etapes:
+  - type: methode
+    titre: Romantique
+    texte: Tutu long, forêt au clair de lune, buste penché en avant.
+  - type: methode
+    titre: Académique
+    texte: 32 fouettés, danses de caractère, tutu plateau.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois éléments pour chaque esthétique.</mark>
+- titre: Rôle de Tchaïkovski
+  difficulte: 2
+  type: application
+  enonce: Explique ce que Tchaïkovski apporte à la musique de ballet.
+  indice: Ambition symphonique.
+  etapes:
+  - type: methode
+    titre: Avant
+    texte: La musique de ballet était souvent un simple accompagnement rythmique.
+  - type: methode
+    titre: Apport
+    texte: Orchestration riche, thèmes récurrents, construction symphonique qui porte le drame.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il fait de la musique de ballet une œuvre symphonique à part entière.</mark>
+- titre: Relire un classique
+  difficulte: 3
+  type: bac
+  enonce: Pourquoi des chorégraphes contemporains comme Mats Ek ou Matthew Bourne revisitent-ils les ballets de Petipa ? Donne deux raisons et un exemple.
+  indice: Héritage, modernisation, regard critique.
+  etapes:
+  - type: methode
+    titre: Héritage
+    texte: 'Ces œuvres sont connues de tous : les revisiter crée un dialogue avec le public.'
+  - type: methode
+    titre: Regard critique
+    texte: Interroger les rôles de genre, la hiérarchie, la virtuosité, en changeant le contexte et le vocabulaire.
+  - type: methode
+    titre: Exemple
+    texte: Le Lac des cygnes de Matthew Bourne (1995), avec des cygnes dansés par des hommes.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Relire un classique, c'est en garder la force tout en questionnant ses codes.</mark>

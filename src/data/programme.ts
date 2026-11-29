@@ -1679,4 +1679,22 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'droits-auteur-et-droits-voisins', titre: 'Protéger la création : droits d\'auteur et droits voisins' },
     ],
   },
+  'culture-sciences-choregraphiques': {
+    premiere: [
+      { slug: 'observer-une-oeuvre-choregraphique', titre: 'Apprendre à regarder une danse' },
+      { slug: 'danse-de-la-renaissance-au-baroque', titre: 'Danser pour le roi : de la Renaissance au baroque' },
+      { slug: 'ballet-action-et-romantisme', titre: 'Raconter par le geste : Noverre et le ballet romantique' },
+      { slug: 'ballet-academique-petipa', titre: 'Le grand ballet classique de Petipa' },
+      { slug: 'ballets-russes-et-modernite', titre: 'Les Ballets russes : quand le ballet devient moderne' },
+      { slug: 'danse-moderne', titre: 'Danse libre et danse moderne : le corps se libère' },
+      { slug: 'danse-contemporaine', titre: 'Danse contemporaine : tout peut devenir danse' },
+      { slug: 'danses-urbaines-et-scene-actuelle', titre: 'Hip-hop, métissages et scène d\'aujourd\'hui' },
+      { slug: 'musique-renaissance-baroque-classique', titre: 'La musique occidentale, de la Renaissance à Mozart' },
+      { slug: 'musique-du-romantisme-a-nos-jours', titre: 'De Chopin à l\'électro : deux siècles de musique' },
+      { slug: 'rythme-et-analyse-musicale', titre: 'Compter, écouter, danser : le rythme' },
+      { slug: 'squelette-et-articulations', titre: 'Le corps qui danse : os, articulations, grandes fonctions' },
+      { slug: 'muscles-et-contractions', titre: 'Les muscles : moteurs et freins du mouvement' },
+      { slug: 'sens-equilibre-et-schema-corporel', titre: 'Sentir, équilibrer, contrôler son mouvement' },
+    ],
+  },
 };

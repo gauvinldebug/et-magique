@@ -1,0 +1,67 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe chaque œuvre à son compositeur : Boléro, 4''33'''', Le Sacre du printemps, Prélude à l''après-midi d''un faune, Coppélia.'
+  indice: Ravel, Cage, Stravinsky, Debussy, Delibes.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Boléro : Ravel ; 4''33'''' : Cage ; Sacre : Stravinsky ; Prélude : Debussy ; Coppélia : Delibes.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq associations.</mark>
+- titre: Reconnaître un courant
+  difficulte: 2
+  type: methode
+  enonce: Quel courant ? a) des sons de train enregistrés et transformés ; b) un motif de quatre notes répété pendant vingt minutes avec de lents décalages ; c) une mélodie sans tonalité construite sur les douze sons.
+  indice: Concrète, minimaliste, dodécaphonique.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Musique concrète.
+  - type: methode
+    titre: b
+    texte: Minimalisme (musique répétitive).
+  - type: methode
+    titre: c
+    texte: Dodécaphonisme.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Concrète, minimaliste, dodécaphonique.</mark>
+- titre: Musique et chorégraphie
+  difficulte: 2
+  type: application
+  enonce: Donne deux duos compositeur-chorégraphe du XXe siècle et l'œuvre correspondante.
+  indice: Ballets russes, Cunningham, De Keersmaeker.
+  etapes:
+  - type: methode
+    titre: Exemple 1
+    texte: 'Stravinsky et Nijinski : Le Sacre du printemps (1913).'
+  - type: methode
+    titre: Exemple 2
+    texte: 'Steve Reich et Anne Teresa De Keersmaeker : Fase (1982).'
+  - type: methode
+    titre: Autre possible
+    texte: Cage et Cunningham ; Pierre Henry et Béjart.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux duos cités avec leurs œuvres.</mark>
+- titre: Danser le silence
+  difficulte: 3
+  type: bac
+  enonce: Que change, pour la danse, une musique comme 4'33'' de Cage ? Relie à Cunningham.
+  indice: Écoute, indépendance, temps.
+  etapes:
+  - type: methode
+    titre: Pour l'écoute
+    texte: 'Les bruits de la salle deviennent la musique : le spectateur écoute autrement.'
+  - type: methode
+    titre: Pour la danse
+    texte: 'La danse n''est plus guidée par une pulsation : le danseur trouve son temps intérieur.'
+  - type: methode
+    titre: Lien
+    texte: Avec Cunningham, Cage affirme l'indépendance de la danse et de la musique.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le silence libère la danse de l'obligation de suivre la musique.</mark>

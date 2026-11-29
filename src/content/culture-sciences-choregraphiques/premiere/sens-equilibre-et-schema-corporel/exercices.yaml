@@ -1,0 +1,67 @@
+exercices:
+- titre: Quel sens ?
+  difficulte: 1
+  type: application
+  enonce: Quel sens est surtout sollicité ? a) sentir que son bras est tendu sans le regarder ; b) percevoir qu'on tourne vite ; c) sentir le partenaire dans un porté.
+  indice: Proprioception, vestibulaire, toucher.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Proprioception.
+  - type: methode
+    titre: b
+    texte: Système vestibulaire.
+  - type: methode
+    titre: c
+    texte: Toucher (et proprioception).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Proprioception, vestibulaire, toucher.</mark>
+- titre: Stable ou instable ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe du plus stable au moins stable : équilibre sur pointe, pieds en deuxième position, équilibre sur un pied à plat, pieds en première position.'
+  indice: Taille du polygone.
+  etapes:
+  - type: methode
+    titre: Ordre
+    texte: Deuxième position, première position, un pied à plat, pointe.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Plus le polygone de sustentation est petit, moins on est stable.</mark>
+- titre: Schéma ou image ?
+  difficulte: 2
+  type: methode
+  enonce: a) Un danseur sait sans regarder que son pied est à 20 cm du sol. b) Une danseuse se trouve trop grande par rapport au corps de ballet. Schéma corporel ou image du corps ?
+  indice: Spatial ou affectif.
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Schéma corporel : représentation spatiale.'
+  - type: methode
+    titre: b
+    texte: 'Image du corps : représentation consciente et affective.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) schéma corporel, b) image du corps.</mark>
+- titre: Réussir ses tours
+  difficulte: 3
+  type: bac
+  enonce: Explique, avec les notions du chapitre, ce qu'un danseur doit maîtriser pour réussir une série de pirouettes.
+  indice: Équilibre, regard, vestibulaire, gainage.
+  etapes:
+  - type: methode
+    titre: Équilibre
+    texte: Garder le centre de gravité au-dessus d'un tout petit polygone (demi-pointe).
+  - type: methode
+    titre: Regard
+    texte: Fixer un point et tourner la tête vite pour limiter le vertige et garder la direction.
+  - type: methode
+    titre: Vestibulaire
+    texte: Gérer les informations de rotation de l'oreille interne.
+  - type: methode
+    titre: Gainage et alignement
+    texte: Tronc stable, axe vertical tête-bassin-pied.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Les tours combinent équilibre, regard, perception et contrôle musculaire.</mark>

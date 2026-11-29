@@ -1,0 +1,37 @@
+questions:
+- question: 'Un motif chorégraphique est :'
+  choix:
+  - un mouvement ou une phrase qui revient dans une même pièce
+  - le costume principal
+  - le nom du chorégraphe
+  - une musique
+  bonne: 0
+  explication: La signature, elle, revient d'une pièce à l'autre.
+  revoir: cours
+- question: 'Vu de la salle, le côté cour est :'
+  choix:
+  - à droite
+  - à gauche
+  - au fond
+  - devant
+  bonne: 0
+  explication: Jardin est à gauche, vu du public.
+  revoir: cours
+- question: 'Le canon consiste à :'
+  choix:
+  - faire la même phrase avec un décalage dans le temps
+  - danser tous ensemble en même temps
+  - rester immobile
+  - danser sans musique
+  bonne: 0
+  explication: Comme le canon musical.
+  revoir: cours
+- question: 'Un plan large dans une captation :'
+  choix:
+  - montre l'ensemble de la scène et la composition
+  - montre un visage en détail
+  - supprime la musique
+  - est toujours en contre-plongée
+  bonne: 0
+  explication: Il respecte la composition dans l'espace.
+  revoir: cours

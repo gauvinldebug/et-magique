@@ -1,0 +1,67 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Yvonne Rainer, Maguy Marin, Pina Bausch, Steve Paxton ; à : May B, contact improvisation, Trio A, Café Müller.'
+  indice: Quatre chorégraphes, quatre œuvres ou pratiques.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Rainer : Trio A ; Marin : May B ; Bausch : Café Müller ; Paxton : contact improvisation.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre associations.</mark>
+- titre: Les principes de Cunningham
+  difficulte: 2
+  type: methode
+  enonce: Explique trois principes de Merce Cunningham et ce qu'ils changent pour le spectateur.
+  indice: Hasard, indépendance, espace.
+  etapes:
+  - type: methode
+    titre: Hasard
+    texte: 'L''ordre des phrases est tiré au sort : la pièce n''a pas de récit prévisible.'
+  - type: methode
+    titre: Indépendance
+    texte: 'Danse et musique coexistent sans se suivre : le spectateur fait lui-même les liens.'
+  - type: methode
+    titre: Espace décentré
+    texte: 'Pas de centre : le spectateur choisit où regarder.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le spectateur devient actif : il construit sa propre lecture.</mark>'
+- titre: Danse-théâtre
+  difficulte: 2
+  type: application
+  enonce: Quels éléments font de Café Müller une pièce de danse-théâtre ?
+  indice: Décor, situations, répétitions.
+  etapes:
+  - type: methode
+    titre: Décor
+    texte: Un café réel encombré de chaises.
+  - type: methode
+    titre: Situations
+    texte: Personnages, relations, gestes du quotidien (étreintes, chutes).
+  - type: methode
+    titre: Procédé
+    texte: Répétition des mêmes scènes jusqu'à l'épuisement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une danse qui montre des situations humaines comme au théâtre.</mark>
+- titre: Qu'est-ce que la danse ?
+  difficulte: 3
+  type: bac
+  enonce: « La danse contemporaine pose plus de questions qu'elle n'apporte de réponses. » Discute à partir de deux exemples.
+  indice: Rainer, Bel, Bausch, Cunningham.
+  etapes:
+  - type: methode
+    titre: Exemple 1
+    texte: 'Trio A de Rainer : refus de la virtuosité, question de ce qui fait un mouvement dansé.'
+  - type: methode
+    titre: Exemple 2
+    texte: 'The Show Must Go On de Jérôme Bel : question du rôle du spectateur et du danseur.'
+  - type: methode
+    titre: Nuance
+    texte: D'autres œuvres, comme celles de Bausch, émeuvent fortement et ne sont pas seulement des questions.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La danse contemporaine questionne ses propres codes, sans renoncer à l'émotion.</mark>

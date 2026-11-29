@@ -1,0 +1,37 @@
+questions:
+- question: 'Les Ballets russes sont dirigés par :'
+  choix:
+  - Serge Diaghilev
+  - Marius Petipa
+  - Rudolf Laban
+  - Maurice Béjart
+  bonne: 0
+  explication: Impresario, de 1909 à 1929.
+  revoir: cours
+- question: 'Le Sacre du printemps est créé en :'
+  choix:
+  - '1913'
+  - '1890'
+  - '1953'
+  - '1832'
+  bonne: 0
+  explication: Le 29 mai 1913, au Théâtre des Champs-Élysées.
+  revoir: cours
+- question: 'La musique du Sacre est de :'
+  choix:
+  - Igor Stravinsky
+  - Claude Debussy
+  - Erik Satie
+  - Tchaïkovski
+  bonne: 0
+  explication: Rythmes irréguliers et dissonances.
+  revoir: cours
+- question: 'Les décors cubistes de Parade (1917) sont de :'
+  choix:
+  - Pablo Picasso
+  - Léon Bakst
+  - Henri Matisse
+  - Nicolas Roerich
+  bonne: 0
+  explication: Argument de Cocteau, musique de Satie.
+  revoir: cours

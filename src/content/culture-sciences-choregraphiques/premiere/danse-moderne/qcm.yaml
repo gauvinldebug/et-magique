@@ -1,0 +1,37 @@
+questions:
+- question: 'Isadora Duncan danse :'
+  choix:
+  - pieds nus, en tunique
+  - sur pointes, en tutu
+  - masquée, en silence
+  - uniquement sur des musiques de ballet
+  bonne: 0
+  explication: Elle refuse le corset et les chaussons.
+  revoir: cours
+- question: 'La kinésphère est une notion de :'
+  choix:
+  - Rudolf Laban
+  - Martha Graham
+  - Marius Petipa
+  - Isadora Duncan
+  bonne: 0
+  explication: Espace accessible autour du corps sans se déplacer.
+  revoir: cours
+- question: 'La contraction-release est le principe de :'
+  choix:
+  - Martha Graham
+  - Doris Humphrey
+  - Mary Wigman
+  - Loïe Fuller
+  bonne: 0
+  explication: Elle part de la respiration et du bassin.
+  revoir: cours
+- question: 'Loïe Fuller est célèbre pour :'
+  choix:
+  - ses voiles éclairés par la lumière électrique
+  - ses 32 fouettés
+  - sa notation
+  - ses ballets blancs
+  bonne: 0
+  explication: Danse serpentine, 1892.
+  revoir: cours

@@ -1,0 +1,73 @@
+exercices:
+- titre: Nommer le mouvement
+  difficulte: 1
+  type: application
+  enonce: 'Quel mouvement articulaire ? a) développé devant : hanche ; b) pied pointé : cheville ; c) jambe à la seconde : hanche ; d) plié : genou.'
+  indice: Flexion, flexion plantaire, abduction, flexion.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Flexion de hanche.
+  - type: methode
+    titre: b
+    texte: Flexion plantaire.
+  - type: methode
+    titre: c
+    texte: Abduction (avec rotation externe).
+  - type: methode
+    titre: d
+    texte: Flexion du genou.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Flexion, flexion plantaire, abduction, flexion.</mark>
+- titre: Quelle filière d'énergie ?
+  difficulte: 1
+  type: application
+  enonce: 'Quelle filière domine : a) une série de 16 grands jetés en 30 secondes ; b) une pièce d''improvisation lente de 45 minutes ?'
+  indice: Bref et intense ou long et modéré.
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Anaérobie : effort bref et très intense.'
+  - type: methode
+    titre: b
+    texte: 'Aérobie : effort long et modéré.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) anaérobie, b) aérobie.</mark>
+- titre: Les dangers de l'en-dehors forcé
+  difficulte: 2
+  type: methode
+  enonce: Une élève place ses pieds à 180 degrés alors que ses hanches ne tournent que de 50 degrés chacune. Explique le risque.
+  indice: D'où vient la rotation manquante ?
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: '50 + 50 = 100 degrés de rotation de hanche : il manque 80 degrés.'
+  - type: methode
+    titre: Compensation
+    texte: La rotation manquante est prise au genou (torsion) et au pied (voûte qui s'effondre).
+  - type: methode
+    titre: Risques
+    texte: Douleurs et blessures du genou, de la cheville, du pied.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Travailler avec son en-dehors réel, et le développer progressivement à la hanche.</mark>
+- titre: Analyser un mouvement
+  difficulte: 3
+  type: bac
+  enonce: 'Analyse une arabesque classique jambe gauche en l''air : articulations et mouvements de la jambe en l''air, de la jambe d''appui et de la colonne.'
+  indice: Hanche, genou, cheville, colonne.
+  etapes:
+  - type: methode
+    titre: Jambe en l'air
+    texte: Hanche gauche en extension et rotation externe, genou tendu, cheville en flexion plantaire.
+  - type: methode
+    titre: Jambe d'appui
+    texte: Hanche droite en rotation externe, genou tendu, pied à plat ou sur demi-pointe.
+  - type: methode
+    titre: Colonne
+    texte: Extension contrôlée surtout dans la région thoracique, pour ne pas écraser les lombaires.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>L'arabesque combine extension de hanche, en-dehors et extension de la colonne.</mark>

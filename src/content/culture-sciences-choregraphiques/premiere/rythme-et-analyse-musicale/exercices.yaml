@@ -1,0 +1,61 @@
+exercices:
+- titre: Trouver la mesure
+  difficulte: 1
+  type: application
+  enonce: 'Quelle mesure pour : a) une valse ; b) une marche militaire ; c) une chanson pop ; d) une gigue ?'
+  indice: 3/4, 2/4, 4/4, 6/8.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: 'Valse : 3/4 ; marche : 2/4 ; pop : 4/4 ; gigue : 6/8.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>3/4, 2/4, 4/4, 6/8.</mark>
+- titre: Calculer un tempo
+  difficulte: 1
+  type: application
+  enonce: Tu comptes 30 pulsations en 15 secondes. Quel est le tempo ? Quelle indication italienne ?
+  indice: Ramène à une minute.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 30 × 4 = 120 bpm.
+  - type: methode
+    titre: Indication
+    texte: Allegro.
+  - type: conc
+    titre: Réponse
+    texte: <mark>120 bpm, allegro.</mark>
+- titre: Syncope ou contretemps
+  difficulte: 2
+  type: methode
+  enonce: a) La caisse claire frappe sur chaque « et » entre les temps. b) Une note commence sur le « et » du 2 et se prolonge jusqu'au 3. Nomme chaque procédé.
+  indice: Prolongé ou non sur le temps fort.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Contretemps.
+  - type: methode
+    titre: b
+    texte: Syncope.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) contretemps, b) syncope.</mark>
+- titre: Composer avec la musique
+  difficulte: 3
+  type: bac
+  enonce: Sur une musique à 4/4, 100 bpm, en forme couplet-refrain (couplets de 16 temps, refrains de 16 temps), propose une composition pour un trio qui utilise les trois relations danse-musique.
+  indice: Suivre, dialoguer, s'affranchir.
+  etapes:
+  - type: methode
+    titre: Couplets
+    texte: 'Les danseurs suivent la carrure : phrases de 8 temps à l''unisson.'
+  - type: methode
+    titre: Refrains
+    texte: 'Dialogue : accents sur les contretemps, canon décalé d''un temps.'
+  - type: methode
+    titre: Dernier refrain
+    texte: 'Indépendance : un danseur ralentit à l''extrême contre le tempo, les autres s''immobilisent.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La structure musicale guide la composition, que la danse suive ou s'en écarte.</mark>
