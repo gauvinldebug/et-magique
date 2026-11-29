@@ -1,0 +1,25 @@
+exercices:
+- titre: Comparer deux eaux
+  difficulte: 1
+  type: application
+  enonce: 'Eau A : NO₃⁻ 62 mg/L ; eau B : NO₃⁻ 8 mg/L. Laquelle peut servir à préparer un biberon ?'
+  indice: Limite 50 mg/L.
+  etapes:
+  - type: methode
+    titre: Comparaison
+    texte: 62 > 50 ; 8 < 50.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Seule l'eau B convient ; l'eau A dépasse la limite des nitrates.</mark>
+- titre: Rôle du sol
+  difficulte: 2
+  type: methode
+  enonce: Explique pourquoi les ions potassium apportés par un engrais restent dans le sol alors que les ions nitrate rejoignent les nappes.
+  indice: Charge du complexe argilo-humique.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: Le complexe argilo-humique, chargé négativement, retient les cations comme K⁺ ; les anions NO₃⁻ ne sont pas retenus et sont entraînés par l'eau.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>K⁺ est fixé, NO₃⁻ est lessivé : d''où la pollution des nappes par les nitrates.</mark>'

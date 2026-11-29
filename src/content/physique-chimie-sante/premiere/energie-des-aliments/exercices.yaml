@@ -1,0 +1,25 @@
+exercices:
+- titre: Énergie d'un aliment
+  difficulte: 1
+  type: application
+  enonce: 100 g de chips contiennent 50 g de glucides, 6 g de protides et 35 g de lipides. Calcule l'énergie apportée par un sachet de 45 g.
+  indice: Calcule pour 100 g puis proportionnalité.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Pour 100 g : 50 × 17 + 6 × 17 + 35 × 38 = 850 + 102 + 1 330 = 2 282 kJ. Pour 45 g : 2 282 × 0,45 ≈ 1 027 kJ.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 1 030 kJ, soit près de 250 kcal, dont plus de la moitié par les lipides.</mark>
+- titre: Bilan de matière
+  difficulte: 2
+  type: methode
+  enonce: Quelle quantité de dioxygène faut-il pour la combustion complète de 18 g de glucose (M = 180 g/mol) ? Quel volume de CO₂ est produit (24 L/mol) ?
+  indice: n = m/M, puis coefficients.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: n(glucose) = 0,10 mol ; n(O₂) = 6 × 0,10 = 0,60 mol ; n(CO₂) = 0,60 mol, soit 0,60 × 24 = 14,4 L.
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,60 mol de O₂ ; 14,4 L de CO₂.</mark>
