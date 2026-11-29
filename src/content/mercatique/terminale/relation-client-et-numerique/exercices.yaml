@@ -1,0 +1,25 @@
+exercices:
+- titre: Valeur vie client
+  difficulte: 1
+  type: application
+  enonce: 'Un client d''une salle de sport paie 30 € par mois et reste en moyenne 3 ans. Calcule sa valeur vie client en chiffre d''affaires. La salle dépense 60 € pour attirer un nouveau client : est-ce raisonnable ?'
+  indice: 30 × 12 × 3.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 30 × 12 × 3 = 1 080 € de chiffre d'affaires sur la durée de la relation.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>1 080 € : dépenser 60 € pour l''acquérir est raisonnable, à condition que la marge couvre largement ce coût.</mark>'
+- titre: Coût par lead
+  difficulte: 2
+  type: application
+  enonce: Une campagne sur un réseau social coûte 1 500 € et permet de recueillir 300 contacts qualifiés, dont 45 deviennent clients. Calcule le coût par lead et le taux de transformation des leads en clients.
+  indice: Coût ÷ leads ; clients ÷ leads.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: CPL = 1 500 ÷ 300 = 5 € ; transformation = 45 ÷ 300 = 15 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Coût par lead 5 € ; 15 % des leads deviennent clients, soit un coût de 1 500 ÷ 45 ≈ 33,33 € par client.</mark>

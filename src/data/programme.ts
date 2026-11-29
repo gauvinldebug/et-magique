@@ -1095,4 +1095,16 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'analyse-des-couts', titre: 'Qu\'apporte l\'analyse des coûts à la prise de décision ?' },
     ],
   },
+  'mercatique': {
+    terminale: [
+      { slug: 'personnalisation-de-l-offre', titre: 'La personnalisation de l\'offre est-elle incontournable ?' },
+      { slug: 'experience-de-consommation', titre: 'Toute consommation crée-t-elle de l\'expérience ?' },
+      { slug: 'politiques-de-prix', titre: 'Le prix, entre raison et illusion ?' },
+      { slug: 'intermediaires-de-distribution', titre: 'Distribution de l\'offre : peut-on se passer d\'intermédiaires ?' },
+      { slug: 'parcours-client-et-omnicanalite', titre: 'Le consommateur dicte-t-il les choix de distribution ?' },
+      { slug: 'numerique-et-distribution', titre: 'Les technologies numériques, une autre manière de penser la distribution ?' },
+      { slug: 'communiquer-et-valoriser-l-offre', titre: 'Communiquer : quelle visibilité et quels médias pour valoriser l\'offre ?' },
+      { slug: 'relation-client-et-numerique', titre: 'Comment enrichir la relation client grâce au numérique ?' },
+    ],
+  },
 };

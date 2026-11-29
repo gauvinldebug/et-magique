@@ -1,0 +1,25 @@
+exercices:
+- titre: Outils digitaux
+  difficulte: 1
+  type: application
+  enonce: 'Nomme l''outil : a) le client commande ses courses en ligne et les récupère sans quitter sa voiture ; b) le client visualise un canapé dans son salon grâce à son téléphone ; c) le client paie avec son téléphone et sort sans passer en caisse.'
+  indice: Drive, réalité augmentée, magasin autonome.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: a) retrait en voiture ; b) superposition d'une image 3D au réel ; c) aucune caisse.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) drive ; b) réalité augmentée ; c) magasin autonome.</mark>
+- titre: Vendre sur une place de marché
+  difficulte: 2
+  type: application
+  enonce: Une PME vend 200 000 € par an sur une place de marché qui prend 12 % de commission. Elle hésite à développer son propre site. Calcule la commission et donne deux arguments pour et deux contre ce changement.
+  indice: 0,12 × 200 000.
+  etapes:
+  - type: methode
+    titre: Calcul et analyse
+    texte: 'Commission : 24 000 € par an. Pour le site propre : marge récupérée, données clients, indépendance. Contre : coût du site et de la publicité pour attirer du trafic, perte de l''audience de la plateforme.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>24 000 € de commission ; le site propre réduit la dépendance mais exige d'investir dans le trafic. Les deux peuvent se combiner.</mark>

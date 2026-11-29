@@ -1,0 +1,25 @@
+exercices:
+- titre: Type de marketing
+  difficulte: 1
+  type: application
+  enonce: 'Identifie la stratégie : a) une marque ne vend que des vêtements pour grandes tailles ; b) un site de vente propose à chaque visiteur des produits selon ses achats passés ; c) une marque d''eau minérale vend la même bouteille partout.'
+  indice: Un segment, chaque client, ou tout le marché ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: a) un seul segment ; b) adaptation à chaque client ; c) une offre unique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) concentré ; b) individualisé (one-to-one) ; c) de masse.</mark>
+- titre: Analyser un positionnement
+  difficulte: 2
+  type: application
+  enonce: Une marque de cosmétiques se présente comme « fabriquée en France, avec des ingrédients naturels, à prix accessible ». Ce positionnement est-il distinctif et crédible ? Quels éléments de l'offre doivent le soutenir ?
+  indice: Pense aux composantes de l'offre.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Distinctif si peu de concurrents associent naturel, France et petit prix. Crédible si les preuves suivent : liste d''ingrédients, labels, usine visible, prix réellement bas.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Positionnement clair, à soutenir par la composition, le conditionnement (labels, mentions), le design sobre et un prix cohérent.</mark>
