@@ -1,0 +1,25 @@
+exercices:
+- titre: Longueur d'onde des rayons X
+  difficulte: 2
+  type: application
+  enonce: Un tube de radiologie émet des rayons X de fréquence f = 6,0 × 10¹⁸ Hz. Calcule leur longueur d'onde et vérifie qu'elle est bien dans le domaine des rayons X.
+  indice: λ = c / f avec c = 3,00 × 10⁸ m/s.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: λ = 3,00 × 10⁸ ÷ 6,0 × 10¹⁸ = 5,0 × 10⁻¹¹ m.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>λ = 5,0 × 10⁻¹¹ m, compris entre 10⁻¹¹ et 10⁻⁸ m : ce sont bien des rayons X.</mark>'
+- titre: Lire un Doppler
+  difficulte: 2
+  type: methode
+  enonce: Lors d'une échographie Doppler d'une artère du cou, la vitesse du sang passe de 0,8 m/s à 3,5 m/s sur un segment de 1 cm, avec un flux en mosaïque de couleurs. Que peut-on suspecter ?
+  indice: Le sang accélère pour passer dans un passage étroit.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Une forte accélération localisée et un flux désordonné indiquent que le diamètre de l'artère diminue à cet endroit.
+  - type: conc
+    titre: Réponse
+    texte: <mark>On suspecte une sténose (rétrécissement) de l'artère, par exemple par une plaque d'athérome.</mark>

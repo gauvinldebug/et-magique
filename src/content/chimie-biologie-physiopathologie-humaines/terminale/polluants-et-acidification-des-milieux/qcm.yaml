@@ -1,0 +1,28 @@
+questions:
+- question: La bioamplification correspond à…
+  choix:
+  - l'augmentation de la concentration d'un polluant le long d'une chaîne alimentaire
+  - la dilution d'un polluant dans l'eau
+  - la dégradation rapide d'un polluant
+  - l'élimination d'un polluant par les reins
+  bonne: 0
+  explication: Chaque maillon concentre davantage.
+  revoir: cours
+- question: Le dioxyde de carbone dissous dans l'eau…
+  choix:
+  - libère des ions H₃O⁺ et fait baisser le pH
+  - fait monter le pH
+  - n'a aucun effet sur le pH
+  - forme du dioxygène
+  bonne: 0
+  explication: CO₂,H₂O est l'acide du couple CO₂,H₂O / HCO₃⁻.
+  revoir: cours
+- question: Les pluies acides sont principalement dues au…
+  choix:
+  - dioxyde de soufre
+  - diazote
+  - dioxygène
+  - méthane
+  bonne: 0
+  explication: SO₂ issu de la combustion du charbon et du fioul.
+  revoir: cours

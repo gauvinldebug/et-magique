@@ -1,0 +1,31 @@
+exercices:
+- titre: Préparer une dilution
+  difficulte: 2
+  type: methode
+  enonce: On dispose d'une solution mère de sulfate de cuivre à 0,10 mol/L. On veut préparer 50,0 mL de solution à 0,020 mol/L. Quel volume prélever ? Avec quel matériel ?
+  indice: La quantité de soluté se conserve.
+  etapes:
+  - type: calcul
+    titre: Volume
+    texte: V = 0,020 × 50,0 ÷ 0,10 = 10,0 mL.
+  - type: methode
+    titre: Matériel
+    texte: Pipette jaugée de 10,0 mL, fiole jaugée de 50,0 mL, eau distillée.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Prélever 10,0 mL à la pipette jaugée et compléter à 50,0 mL en fiole jaugée.</mark>
+- titre: Dose pédiatrique
+  difficulte: 1
+  type: application
+  enonce: Un antibiotique est prescrit à 50 mg/kg/jour en deux prises pour un enfant de 16 kg. La suspension contient 250 mg pour 5 mL. Quel volume par prise ?
+  indice: Dose journalière, puis par prise, puis volume.
+  etapes:
+  - type: calcul
+    titre: Dose
+    texte: 50 × 16 = 800 mg/jour, soit 400 mg par prise.
+  - type: calcul
+    titre: Volume
+    texte: 'La suspension contient 50 mg/mL : 400 ÷ 50 = 8 mL.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>8 mL par prise.</mark>

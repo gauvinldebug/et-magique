@@ -1,0 +1,31 @@
+exercices:
+- titre: Saturé ou insaturé
+  difficulte: 1
+  type: application
+  enonce: L'acide arachidonique a pour formule C₁₉H₃₁–COOH. Un acide gras saturé à 20 carbones s'écrit C₁₉H₃₉–COOH. Combien de doubles liaisons C=C possède l'acide arachidonique ?
+  indice: Chaque double liaison retire 2 H.
+  etapes:
+  - type: calcul
+    titre: Différence
+    texte: 39 − 31 = 8 atomes d'hydrogène en moins.
+  - type: calcul
+    titre: Doubles liaisons
+    texte: 8 ÷ 2 = 4.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>4 doubles liaisons : c''est un acide gras polyinsaturé.</mark>'
+- titre: Masse de savon
+  difficulte: 2
+  type: methode
+  enonce: 'On saponifie 0,020 mol de tristéarine (triglycéride de l''acide stéarique) avec un excès de soude. Le stéarate de sodium a une masse molaire de 306 g/mol. Quelle masse maximale de savon peut-on obtenir ? On en récupère 14,7 g : quel est le rendement ?'
+  indice: Utilise le coefficient 3.
+  etapes:
+  - type: calcul
+    titre: Quantité
+    texte: n(savon) = 3 × 0,020 = 0,060 mol ; m_max = 0,060 × 306 ≈ 18,4 g.
+  - type: calcul
+    titre: Rendement
+    texte: η = 14,7 ÷ 18,4 ≈ 0,80.
+  - type: conc
+    titre: Réponse
+    texte: <mark>18,4 g au maximum ; rendement d'environ 80 %.</mark>

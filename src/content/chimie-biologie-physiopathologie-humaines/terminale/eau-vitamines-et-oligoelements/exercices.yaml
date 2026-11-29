@@ -1,0 +1,31 @@
+exercices:
+- titre: Interpréter un ionogramme
+  difficulte: 2
+  type: methode
+  enonce: 'Une personne âgée, confuse après une canicule, a l''ionogramme suivant : Na⁺ = 155 mmol/L, K⁺ = 4,2 mmol/L, Cl⁻ = 112 mmol/L. Interprète.'
+  indice: Compare aux valeurs usuelles.
+  etapes:
+  - type: methode
+    titre: Comparaison
+    texte: Na⁺ et Cl⁻ sont au-dessus des normes (135-145 et 95-105) ; K⁺ est normal.
+  - type: methode
+    titre: Cause
+    texte: Les ions sont trop concentrés car la personne a perdu de l'eau sans boire assez.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Hypernatrémie liée à une déshydratation : il faut la réhydrater progressivement.</mark>'
+- titre: Vitamine C dans un jus
+  difficulte: 2
+  type: application
+  enonce: On titre 20,0 mL de jus d'orange par du diiode à 5,00 × 10⁻³ mol/L. V_E = 11,4 mL. Calcule la concentration en masse de vitamine C du jus (M = 176 g/mol).
+  indice: n = C × V_E puis Cm = n × M ÷ V.
+  etapes:
+  - type: calcul
+    titre: Quantité
+    texte: n = 5,00 × 10⁻³ × 11,4 × 10⁻³ = 5,70 × 10⁻⁵ mol.
+  - type: calcul
+    titre: Concentration
+    texte: Cm = 5,70 × 10⁻⁵ × 176 ÷ 0,0200 ≈ 0,50 g/L.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 0,50 g/L, soit 50 mg pour 100 mL de jus.</mark>

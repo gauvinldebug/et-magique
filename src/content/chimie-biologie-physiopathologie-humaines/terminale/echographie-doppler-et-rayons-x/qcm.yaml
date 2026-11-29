@@ -1,0 +1,28 @@
+questions:
+- question: Sur une radiographie, les os apparaissent blancs car…
+  choix:
+  - ils absorbent fortement les rayons X
+  - ils réfléchissent les ultrasons
+  - ils émettent de la lumière
+  - ils sont transparents aux rayons X
+  bonne: 0
+  explication: Le calcium a un numéro atomique plus élevé que les atomes des tissus mous.
+  revoir: cours
+- question: Dans le corps, un ultrason se propage à environ…
+  choix:
+  - 1 540 m/s
+  - 340 m/s
+  - 3 × 10⁸ m/s
+  - 15 m/s
+  bonne: 0
+  explication: Onde mécanique, plus rapide dans les tissus que dans l'air.
+  revoir: cours
+- question: En échographie Doppler, une fréquence reçue plus grande que la fréquence émise signifie que le sang…
+  choix:
+  - se rapproche de la sonde
+  - s'éloigne de la sonde
+  - est immobile
+  - est coagulé
+  bonne: 0
+  explication: Comme la sirène qui paraît plus aiguë quand elle s'approche.
+  revoir: cours

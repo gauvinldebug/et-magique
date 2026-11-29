@@ -1,0 +1,31 @@
+exercices:
+- titre: Principe actif ou excipient
+  difficulte: 1
+  type: application
+  enonce: 'La notice d''un comprimé indique : paracétamol 500 mg, amidon de maïs, povidone, stéarate de magnésium. Identifie le principe actif et le rôle des autres substances.'
+  indice: Seule une substance soigne.
+  etapes:
+  - type: methode
+    titre: Principe actif
+    texte: Le paracétamol est responsable de l'effet contre la douleur et la fièvre.
+  - type: methode
+    titre: Excipients
+    texte: Amidon, povidone et stéarate de magnésium donnent la forme et la cohésion du comprimé.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Paracétamol : principe actif ; les autres : excipients.</mark>'
+- titre: Argumenter sur un hybride
+  difficulte: 2
+  type: methode
+  enonce: 'Un document présente un anticorps conjugué : l''anticorps reconnaît une protéine présente en grande quantité à la surface de certaines cellules de cancer du sein et transporte un anticancéreux puissant. Donne deux avantages et une limite.'
+  indice: Pense à la cible et aux cellules saines.
+  etapes:
+  - type: methode
+    titre: Avantages
+    texte: 'L''anticancéreux est libéré surtout dans les cellules cancéreuses : efficacité accrue et moins d''atteinte des cellules saines.'
+  - type: methode
+    titre: Limite
+    texte: Il ne fonctionne que si la tumeur porte la protéine cible ; son coût est élevé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ciblage et moins d'effets indésirables ; mais traitement réservé à certaines tumeurs et coûteux.</mark>

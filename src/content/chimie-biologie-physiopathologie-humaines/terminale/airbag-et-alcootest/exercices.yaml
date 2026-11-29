@@ -1,0 +1,25 @@
+exercices:
+- titre: Volume de diazote
+  difficulte: 2
+  type: application
+  enonce: Quelle masse d'azoture de sodium (M = 65 g/mol) faut-il pour produire 60 L de diazote (Vm = 24 L/mol) ?
+  indice: n(N₂) puis n(NaN₃) = 2/3 × n(N₂).
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: n(N₂) = 60 ÷ 24 = 2,5 mol ; n(NaN₃) = 2,5 × 2 ÷ 3 ≈ 1,67 mol ; m = 1,67 × 65 ≈ 108 g.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 108 g d'azoture de sodium.</mark>
+- titre: Alcootest
+  difficulte: 1
+  type: application
+  enonce: Dans un alcootest, la couleur passe de l'orange au vert. Quelle espèce est oxydée ? Quelle espèce est réduite ?
+  indice: Dichromate oxydant.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: L'ion dichromate (orange) capte des électrons et devient Cr³⁺ (vert) ; l'éthanol les cède.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'éthanol est oxydé, l'ion dichromate est réduit.</mark>

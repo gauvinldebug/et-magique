@@ -114,6 +114,7 @@ export const MATIERES: Matiere[] = [
   { slug: 'biologie-physiopathologie-humaines', nom: 'Biologie et physiopathologie humaines', nomLong: 'biologie et physiopathologie humaines', couleur: '#C0392B', active: true, voie: 'techno', niveaux: ['premiere'], sousTitres: { premiere: 'ST2S' } },
   { slug: 'physique-chimie-sante', nom: 'Physique-chimie pour la santé', nomLong: 'physique-chimie pour la santé', couleur: '#2B6CB0', active: true, voie: 'techno', niveaux: ['premiere'], sousTitres: { premiere: 'ST2S' } },
   { slug: 'stss', nom: 'Sciences et techniques sanitaires et sociales', nomLong: 'sciences et techniques sanitaires et sociales', couleur: '#7B4B94', active: true, voie: 'techno', niveaux: ['premiere', 'terminale'], sousTitres: { premiere: 'ST2S', terminale: 'ST2S' } },
+  { slug: 'chimie-biologie-physiopathologie-humaines', nom: 'Chimie, biologie et physiopathologie humaines', nomLong: 'chimie, biologie et physiopathologie humaines', couleur: '#0F7B74', active: true, voie: 'techno', niveaux: ['terminale'], sousTitres: { terminale: 'ST2S' } },
   { slug: 'arts', nom: 'Arts plastiques', couleur: '#FF4FD8', active: true, specialite: true, niveaux: ['6e', '5e', '4e', '3e', 'premiere', 'terminale'] },
   { slug: 'musique', nom: 'Musique', couleur: '#3FA9F5', active: true, specialite: true, niveaux: ['6e', '5e', '4e', '3e', 'premiere', 'terminale'] },
   { slug: 'cinema', nom: 'Cinéma-audiovisuel', couleur: '#B39DFF', active: true, specialite: true, niveaux: ['premiere', 'terminale'] },

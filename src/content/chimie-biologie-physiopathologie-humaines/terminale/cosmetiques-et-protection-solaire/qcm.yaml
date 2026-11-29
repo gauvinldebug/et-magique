@@ -1,0 +1,28 @@
+questions:
+- question: Les UVB sont principalement responsables…
+  choix:
+  - des coups de soleil
+  - du vieillissement profond de la peau uniquement
+  - de la couleur des yeux
+  - de la synthèse de vitamine C
+  bonne: 0
+  explication: Les UVA pénètrent plus profondément et font vieillir la peau.
+  revoir: cours
+- question: Dans une liste d'ingrédients, le premier ingrédient est…
+  choix:
+  - le plus abondant
+  - le plus cher
+  - le plus dangereux
+  - le parfum
+  bonne: 0
+  explication: Ordre décroissant des quantités.
+  revoir: cours
+- question: Un antioxydant agit en…
+  choix:
+  - neutralisant les radicaux libres
+  - retenant l'eau dans la peau
+  - réfléchissant les UV
+  - colorant la peau
+  bonne: 0
+  explication: Il s'oxyde à la place des molécules de la peau.
+  revoir: cours

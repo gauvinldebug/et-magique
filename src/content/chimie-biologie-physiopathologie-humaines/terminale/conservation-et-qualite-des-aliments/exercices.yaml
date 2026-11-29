@@ -1,0 +1,37 @@
+exercices:
+- titre: Classer des procédés
+  difficulte: 1
+  type: application
+  enonce: 'Classe en physique ou chimique : congélation ; ajout d''E300 ; lyophilisation ; saumure ; emballage sous vide.'
+  indice: Ajoute-t-on une substance ?
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: Froid ; ajout ; élimination de l'eau ; ajout de sel ; retrait de l'air.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Physique ; chimique ; physique ; chimique ; physique.</mark>
+- titre: Fraîcheur d'un lait
+  difficulte: 2
+  type: methode
+  enonce: Un dosage donne 2,3 g d'acide lactique par litre de lait. Calcule l'acidité Dornic et conclus.
+  indice: 1 °D = 0,1 g/L.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 2,3 ÷ 0,1 = 23 °D.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>23 °D est supérieur à 18 °D : le lait n''est plus frais.</mark>'
+- titre: Calcul de DJT
+  difficulte: 2
+  type: application
+  enonce: La DJT du cadmium est d'environ 0,36 µg/kg/j. Quelle quantité maximale un adulte de 70 kg peut-il ingérer par jour ?
+  indice: DJT × masse.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 0,36 × 70 ≈ 25 µg.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 25 µg de cadmium par jour.</mark>
