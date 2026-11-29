@@ -1,0 +1,58 @@
+exercices:
+- titre: Lire une étiquette
+  difficulte: 1
+  type: application
+  enonce: Un flacon d'acide chlorhydrique concentré porte le pictogramme corrosion, la mention « Danger » et H314 (provoque de graves brûlures de la peau et des lésions oculaires). Quels EPI et quelles précautions ?
+  indice: Pense au geste de dilution.
+  etapes:
+  - type: methode
+    titre: EPI
+    texte: Blouse, lunettes, gants résistants aux acides.
+  - type: methode
+    titre: Précautions
+    texte: Manipuler sous hotte (vapeurs), verser l'acide dans l'eau lentement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Blouse, lunettes, gants, hotte ; l'acide dans l'eau.</mark>
+- titre: Trier les déchets
+  difficulte: 1
+  type: application
+  enonce: 'À la fin d''un TP, on dispose de : un filtrat aqueux contenant des ions cuivre(II), du cyclohexane usagé, du dichlorométhane usagé. Où va chaque déchet ?'
+  indice: Trois bidons différents.
+  etapes:
+  - type: methode
+    titre: Tri
+    texte: 'Ions cuivre : bidon métaux lourds. Cyclohexane : solvants non halogénés. Dichlorométhane : solvants halogénés.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois bidons distincts, rien à l'évier.</mark>
+- titre: Économie d'atomes
+  difficulte: 2
+  type: methode
+  enonce: La synthèse de l'éthanoate d'éthyle (M = 88 g/mol) à partir d'acide éthanoïque (60 g/mol) et d'éthanol (46 g/mol) libère de l'eau. Calcule l'économie d'atomes.
+  indice: EA = M(produit) / somme des M(réactifs).
+  etapes:
+  - type: calcul
+    titre: Somme
+    texte: 60 + 46 = 106 g/mol.
+  - type: calcul
+    titre: EA
+    texte: 88 / 106 × 100 ≈ 83 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>EA ≈ 83 % ; seule l'eau est perdue.</mark>
+- titre: Choisir un procédé
+  difficulte: 2
+  type: bac
+  enonce: 'Procédé A : rendement 92 %, solvant dichlorométhane, reflux 3 h. Procédé B : rendement 78 %, solvant eau, température ambiante, catalyseur réutilisable. Lequel choisir selon la chimie verte ?'
+  indice: Compare solvant, énergie, déchets.
+  etapes:
+  - type: methode
+    titre: A
+    texte: 'Solvant halogéné toxique, chauffage long : impact élevé.'
+  - type: methode
+    titre: B
+    texte: 'Solvant sans danger, pas de chauffage, catalyseur : impact faible.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Procédé B, malgré un rendement plus faible.</mark>

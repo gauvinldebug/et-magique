@@ -1,0 +1,55 @@
+exercices:
+- titre: Seuil d'alarme
+  difficulte: 1
+  type: application
+  enonce: Une alarme de congélateur doit sonner au-dessus de −12 °C. Le capteur-conditionneur donne U = 0,020 θ + 1,00 (V, °C). Quelle tension de seuil ?
+  indice: Remplace θ.
+  etapes:
+  - type: calcul
+    titre: Tension
+    texte: 0,020 × (−12) + 1,00 = 0,76 V.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Seuil à 0,76 V.</mark>
+- titre: Valeur numérique du seuil
+  difficulte: 2
+  type: methode
+  enonce: Avec un CAN 10 bits, 0 à 5 V, quelle valeur numérique correspond à 0,76 V ?
+  indice: N = U/q.
+  etapes:
+  - type: calcul
+    titre: Quantum
+    texte: 5/1 024 ≈ 4,88 mV.
+  - type: calcul
+    titre: N
+    texte: 0,76 / 0,00488 ≈ 156.
+  - type: conc
+    titre: Réponse
+    texte: <mark>SEUIL = 156 dans le code.</mark>
+- titre: Lire une courbe de régulation
+  difficulte: 2
+  type: application
+  enonce: Avec seuils 49 et 51 °C, la température oscille entre 48,5 et 52 °C. Pourquoi dépasse-t-elle les seuils ?
+  indice: Pense à l'inertie.
+  etapes:
+  - type: methode
+    titre: Montée
+    texte: Après l'arrêt à 51 °C, la résistance encore chaude continue de chauffer le liquide.
+  - type: methode
+    titre: Descente
+    texte: Après la remise en marche à 49 °C, il faut un délai avant que la chaleur atteigne le capteur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'inertie thermique fait dépasser les seuils dans les deux sens.</mark>
+- titre: Hystérésis et stabilité
+  difficulte: 2
+  type: piege
+  enonce: Pour stabiliser la température, un élève élargit l'hystérésis de 1 °C à 6 °C. Qu'observe-t-il ?
+  indice: Quel est l'effet de seuils plus écartés ?
+  etapes:
+  - type: methode
+    titre: Effet
+    texte: Les commutations sont plus rares, mais la température oscille sur au moins 6 °C.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La température est moins stable ; il faut un écart étroit, compatible avec l'usure du relais.</mark>

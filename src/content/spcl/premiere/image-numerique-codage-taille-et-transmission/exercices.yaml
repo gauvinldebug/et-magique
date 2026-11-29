@@ -1,0 +1,55 @@
+exercices:
+- titre: Taille en niveaux de gris
+  difficulte: 1
+  type: application
+  enonce: Calcule la taille d'une image non compressée de 800 × 600 pixels en niveaux de gris.
+  indice: 1 octet par pixel.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 800 × 600 = 480 000 octets.
+  - type: conc
+    titre: Réponse
+    texte: <mark>480 ko.</mark>
+- titre: Image couleur
+  difficulte: 1
+  type: application
+  enonce: Une image Full HD 1 920 × 1 080 est codée en RVB. Calcule sa taille non compressée.
+  indice: 3 octets par pixel.
+  etapes:
+  - type: calcul
+    titre: Pixels
+    texte: 1 920 × 1 080 ≈ 2,07 × 10⁶.
+  - type: calcul
+    titre: Taille
+    texte: 2,07 × 10⁶ × 3 ≈ 6,2 × 10⁶ octets.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 6,2 Mo.</mark>
+- titre: Durée d'envoi
+  difficulte: 2
+  type: methode
+  enonce: Une photo non compressée de 36 Mo est envoyée par une connexion 4G à 40 Mbit/s. Calcule la durée.
+  indice: Convertis en bits.
+  etapes:
+  - type: calcul
+    titre: Bits
+    texte: 36 × 10⁶ × 8 = 2,88 × 10⁸ bits.
+  - type: calcul
+    titre: Durée
+    texte: 2,88 × 10⁸ / 4,0 × 10⁷ = 7,2 s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>7,2 s.</mark>
+- titre: Choisir un format
+  difficulte: 2
+  type: piege
+  enonce: Un élève enregistre un schéma de TP en JPEG très compressé et s'étonne que les traits soient baveux. Que lui conseilles-tu ?
+  indice: Compression avec ou sans perte.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Le JPEG supprime des détails fins : les bords nets d''un schéma en souffrent.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Utiliser le PNG, compressé sans perte, adapté aux schémas.</mark>

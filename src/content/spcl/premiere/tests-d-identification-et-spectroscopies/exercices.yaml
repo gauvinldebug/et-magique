@@ -1,0 +1,52 @@
+exercices:
+- titre: Test et témoin
+  difficulte: 1
+  type: application
+  enonce: On veut savoir si une eau minérale contient des ions sulfate. Décris le test et les témoins.
+  indice: Chlorure de baryum.
+  etapes:
+  - type: methode
+    titre: Test
+    texte: 'Quelques gouttes de chlorure de baryum dans l''eau minérale : un précipité blanc indique SO₄²⁻.'
+  - type: methode
+    titre: Témoins
+    texte: 'Positif : solution de sulfate de sodium. Négatif : eau distillée.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chlorure de baryum, avec témoin sulfate de sodium et témoin eau distillée.</mark>
+- titre: Couleur d'une solution
+  difficulte: 1
+  type: application
+  enonce: Une solution a un maximum d'absorption à 520 nm (vert). Quelle couleur a-t-elle ?
+  indice: Complémentaire du vert.
+  etapes:
+  - type: methode
+    titre: Cercle chromatique
+    texte: Le vert est opposé au magenta.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La solution paraît magenta (rose-violet).</mark>
+- titre: Identifier par IR
+  difficulte: 2
+  type: methode
+  enonce: Un spectre présente une bande très large de 2 500 à 3 200 cm⁻¹ et une bande intense à 1 710 cm⁻¹. Quelle famille ?
+  indice: O–H très large et C=O.
+  etapes:
+  - type: methode
+    titre: Bandes
+    texte: O–H d'acide carboxylique et C=O.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un acide carboxylique.</mark>
+- titre: Alcool ou cétone
+  difficulte: 2
+  type: piege
+  enonce: Un élève voit une bande intense vers 1 715 cm⁻¹ et conclut à un alcool car « il y a un oxygène ». Corrige.
+  indice: Quelle liaison absorbe vers 1 715 ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Cette bande est celle de C=O ; un alcool donnerait une bande O–H large vers 3 300.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est un aldéhyde, une cétone ou un dérivé carbonylé, pas un alcool.</mark>

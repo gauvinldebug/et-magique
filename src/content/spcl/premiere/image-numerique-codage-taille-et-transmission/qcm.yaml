@@ -1,0 +1,37 @@
+questions:
+- question: Un pixel en RVB est codé sur…
+  choix:
+  - 3 octets
+  - 1 octet
+  - 1 bit
+  - 8 octets
+  bonne: 0
+  explication: Un octet par composante.
+  revoir: cours
+- question: Un octet compte…
+  choix:
+  - 8 bits
+  - 10 bits
+  - 2 bits
+  - 1 024 bits
+  bonne: 0
+  explication: Définition.
+  revoir: cours
+- question: Le format JPEG…
+  choix:
+  - compresse avec perte
+  - ne compresse pas
+  - compresse sans perte
+  - ne gère que le noir et blanc
+  bonne: 0
+  explication: Photos.
+  revoir: cours
+- question: Une connexion à 80 Mbit/s transfère par seconde…
+  choix:
+  - 10 Mo
+  - 80 Mo
+  - 640 Mo
+  - 8 Mo
+  bonne: 0
+  explication: 80 / 8.
+  revoir: cours

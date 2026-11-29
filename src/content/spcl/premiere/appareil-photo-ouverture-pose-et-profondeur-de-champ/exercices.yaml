@@ -1,0 +1,52 @@
+exercices:
+- titre: Nombre d'ouverture
+  difficulte: 1
+  type: application
+  enonce: Un objectif de focale 50 mm a un diaphragme ouvert à 25 mm de diamètre. Calcule N.
+  indice: N = f'/D.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 50 / 25 = 2.
+  - type: conc
+    titre: Réponse
+    texte: <mark>N = 2, noté f/2.</mark>
+- titre: Compenser l'exposition
+  difficulte: 2
+  type: methode
+  enonce: Une photo est bien exposée à f/5,6 et 1/250 s. On ferme à f/11. Quel temps de pose choisir ?
+  indice: Compte les crans.
+  etapes:
+  - type: methode
+    titre: Crans
+    texte: '5,6 → 8 → 11 : deux crans, lumière divisée par 4.'
+  - type: calcul
+    titre: Temps
+    texte: 1/250 × 4 = 1/62,5 ≈ 1/60 s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 1/60 s.</mark>
+- titre: Angle de champ
+  difficulte: 2
+  type: application
+  enonce: Un capteur de 36 mm de large avec un objectif de 18 mm. Calcule l'angle de champ horizontal.
+  indice: tan(α/2) = L/(2f').
+  etapes:
+  - type: calcul
+    titre: Tangente
+    texte: 36 / 36 = 1, donc α/2 = 45°.
+  - type: conc
+    titre: Réponse
+    texte: <mark>α = 90°, un grand-angle.</mark>
+- titre: Taille d'un pixel
+  difficulte: 1
+  type: application
+  enonce: Un capteur de téléphone mesure 6,4 mm de large et compte 4 000 pixels sur sa largeur. Calcule la taille d'un pixel.
+  indice: Divise la largeur.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 6,4 mm / 4 000 = 1,6 × 10⁻³ mm = 1,6 µm.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1,6 µm, près de quatre fois moins qu'un plein format.</mark>

@@ -1,0 +1,37 @@
+questions:
+- question: Une sortie tout ou rien prend…
+  choix:
+  - deux états
+  - une infinité de valeurs
+  - trois états
+  - 256 valeurs
+  bonne: 0
+  explication: Marche ou arrêt.
+  revoir: cours
+- question: Avec hystérésis, le chauffage s'allume…
+  choix:
+  - sous le seuil bas
+  - au-dessus du seuil haut
+  - entre les deux seuils
+  - en permanence
+  bonne: 0
+  explication: Seuil bas.
+  revoir: cours
+- question: Élargir l'hystérésis…
+  choix:
+  - réduit le nombre de commutations
+  - stabilise davantage la température
+  - supprime les oscillations
+  - augmente la puissance
+  bonne: 0
+  explication: Compromis.
+  revoir: cours
+- question: Dans le code, le seuil est souvent exprimé…
+  choix:
+  - en valeur numérique du CAN
+  - en kelvins
+  - en watts
+  - en ohms
+  bonne: 0
+  explication: Le microcontrôleur compare des nombres.
+  revoir: cours

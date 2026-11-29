@@ -1,0 +1,64 @@
+exercices:
+- titre: Classer des réactions
+  difficulte: 1
+  type: application
+  enonce: 'Donne le type : a) CH₂=CH₂ + HCl → CH₃–CH₂Cl ; b) CH₃–CH₂–Br + HO⁻ → CH₃–CH₂–OH + Br⁻ ; c) HCOOH + NH₃ → HCOO⁻ + NH₄⁺.'
+  indice: Regarde les doubles liaisons et les H⁺.
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'La double liaison disparaît, deux réactifs donnent un produit : addition.'
+  - type: methode
+    titre: b
+    texte: 'Br est remplacé par OH : substitution.'
+  - type: methode
+    titre: c
+    texte: 'Un H⁺ passe de l''acide à l''ammoniac : acide-base.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Addition, substitution, acide-base.</mark>
+- titre: Sites d'une molécule
+  difficulte: 1
+  type: application
+  enonce: Dans le chlorométhane CH₃–Cl, repère le site électrophile. Quel est le site nucléophile de l'ion hydroxyde ?
+  indice: Cl est plus électronégatif que C.
+  etapes:
+  - type: methode
+    titre: Chlorométhane
+    texte: 'Cl attire les électrons : le carbone porte δ+, c''est le site électrophile.'
+  - type: methode
+    titre: Hydroxyde
+    texte: L'oxygène porte trois doublets non liants et une charge −.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C de C–Cl électrophile, O de HO⁻ nucléophile.</mark>
+- titre: Flèches courbes
+  difficulte: 2
+  type: methode
+  enonce: Décris les deux flèches courbes de la réaction CH₃COOH + CH₃O⁻ → CH₃COO⁻ + CH₃OH.
+  indice: Même mécanisme qu'avec HO⁻.
+  etapes:
+  - type: methode
+    titre: Flèche 1
+    texte: D'un doublet non liant de l'oxygène de CH₃O⁻ vers l'hydrogène labile de l'acide.
+  - type: methode
+    titre: Flèche 2
+    texte: Du doublet de la liaison O–H de l'acide vers l'oxygène, qui devient O⁻.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le nucléophile capte H, le doublet O–H se replie sur O.</mark>
+- titre: Comparer des acidités
+  difficulte: 2
+  type: piege
+  enonce: Un élève affirme que l'éthanol et l'acide éthanoïque sont aussi acides l'un que l'autre puisqu'ils ont tous deux un groupe O–H. Corrige.
+  indice: Pense à la base conjuguée.
+  etapes:
+  - type: methode
+    titre: Bases conjuguées
+    texte: L'ion éthanoate a sa charge répartie sur deux oxygènes par mésomérie ; l'ion éthanolate la garde sur un seul.
+  - type: methode
+    titre: Conséquence
+    texte: 'Le carboxylate est plus stable : l''acide cède H⁺ beaucoup plus facilement.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'acide éthanoïque est bien plus acide (pKa 4,8 contre environ 16).</mark>

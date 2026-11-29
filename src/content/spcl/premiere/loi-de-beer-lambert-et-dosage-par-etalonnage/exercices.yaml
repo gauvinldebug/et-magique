@@ -1,0 +1,58 @@
+exercices:
+- titre: Appliquer la loi
+  difficulte: 1
+  type: application
+  enonce: Une solution de permanganate (ε = 2 400 L·mol⁻¹·cm⁻¹ à 525 nm) dans une cuve de 1,0 cm a une absorbance de 0,60. Calcule sa concentration.
+  indice: c = A / (ε·ℓ).
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 0,60 / (2 400 × 1,0) = 2,5 × 10⁻⁴ mol/L.
+  - type: conc
+    titre: Réponse
+    texte: <mark>c = 2,5 × 10⁻⁴ mol/L.</mark>
+- titre: Préparer une solution fille
+  difficulte: 1
+  type: application
+  enonce: À partir d'une solution mère à 1,0 × 10⁻³ mol/L, comment préparer 50,0 mL à 2,0 × 10⁻⁴ mol/L ?
+  indice: c₀V₀ = c₁V₁.
+  etapes:
+  - type: calcul
+    titre: Volume
+    texte: V₀ = 2,0 × 10⁻⁴ × 50,0 / 1,0 × 10⁻³ = 10,0 mL.
+  - type: methode
+    titre: Matériel
+    texte: Pipette jaugée de 10,0 mL, fiole jaugée de 50,0 mL, compléter au trait.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Prélever 10,0 mL et compléter à 50,0 mL.</mark>
+- titre: Hors gamme
+  difficulte: 2
+  type: methode
+  enonce: 'Gamme : absorbances de 0,10 à 0,90. Un échantillon donne 1,80. Que faire ? On dilue 4 fois et on mesure 0,46 ; la droite est A = 0,15 c (c en mmol/L). Conclus.'
+  indice: Diluer puis multiplier.
+  etapes:
+  - type: methode
+    titre: Problème
+    texte: 1,80 est hors gamme, et la loi n'est peut-être plus linéaire.
+  - type: calcul
+    titre: Solution diluée
+    texte: 0,46 / 0,15 ≈ 3,1 mmol/L.
+  - type: calcul
+    titre: Échantillon
+    texte: 3,1 × 4 ≈ 12 mmol/L.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 12 mmol/L.</mark>
+- titre: Choisir λ
+  difficulte: 2
+  type: piege
+  enonce: Un élève règle le spectrophotomètre à 400 nm pour doser une solution bleue « parce que c'est la plus petite longueur d'onde visible ». Corrige.
+  indice: Où une solution bleue absorbe-t-elle ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Une solution bleue absorbe dans l''orange-rouge, vers 600 à 650 nm. À 400 nm, elle absorbe peu : la mesure serait peu sensible.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il faut tracer le spectre et travailler à λmax, vers 600 à 650 nm.</mark>

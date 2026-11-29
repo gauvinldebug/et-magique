@@ -1,0 +1,37 @@
+questions:
+- question: À l'équivalence…
+  choix:
+  - les réactifs ont été versés dans les proportions stœchiométriques
+  - les quantités de réactifs sont toujours égales
+  - le pH vaut toujours 7
+  - la burette est vide
+  bonne: 0
+  explication: Définition.
+  revoir: cours
+- question: La solution titrante est placée dans…
+  choix:
+  - la burette
+  - le bécher
+  - la fiole jaugée
+  - l'éprouvette
+  bonne: 0
+  explication: Pour lire le volume versé.
+  revoir: cours
+- question: À la demi-équivalence du dosage d'un acide faible par une base forte…
+  choix:
+  - pH = pKa
+  - pH = 7
+  - pH = 14
+  - pH = 0
+  bonne: 0
+  explication: '[AH] = [A⁻].'
+  revoir: cours
+- question: La méthode de la dérivée repère VE…
+  choix:
+  - au maximum de dpH/dV
+  - au minimum du pH
+  - à pH = 7
+  - au début de la courbe
+  bonne: 0
+  explication: Plus forte pente.
+  revoir: cours

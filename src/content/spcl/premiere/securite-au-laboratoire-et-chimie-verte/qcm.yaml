@@ -1,0 +1,37 @@
+questions:
+- question: Le pictogramme « tête de mort » signale…
+  choix:
+  - une toxicité aiguë
+  - un produit inflammable
+  - un gaz sous pression
+  - un danger pour l'environnement
+  bonne: 0
+  explication: Toxicité aiguë.
+  revoir: cours
+- question: Une mention commençant par P est…
+  choix:
+  - un conseil de prudence
+  - une mention de danger
+  - un code de stockage
+  - une rubrique de la FDS
+  bonne: 0
+  explication: P = precaution.
+  revoir: cours
+- question: Pour diluer un acide concentré, on verse…
+  choix:
+  - l'acide dans l'eau
+  - l'eau dans l'acide
+  - les deux en même temps
+  - l'acide dans une base
+  bonne: 0
+  explication: Évite les projections.
+  revoir: cours
+- question: Selon la chimie verte, on privilégie…
+  choix:
+  - les catalyseurs
+  - les solvants halogénés
+  - les chauffages longs
+  - les réactifs en grand excès
+  bonne: 0
+  explication: Catalyse = moins de déchets.
+  revoir: cours

@@ -1,0 +1,37 @@
+questions:
+- question: Une méthode fidèle donne des valeurs…
+  choix:
+  - proches les unes des autres
+  - proches de la référence
+  - toujours exactes
+  - sans incertitude
+  bonne: 0
+  explication: Fidélité = faible dispersion.
+  revoir: cours
+- question: L'incertitude-type sur la moyenne de n mesures vaut…
+  choix:
+  - s / √n
+  - s × n
+  - s
+  - s / n²
+  bonne: 0
+  explication: Type A pour une moyenne.
+  revoir: cours
+- question: Un résultat est jugé compatible avec la référence si z…
+  choix:
+  - est inférieur ou égal à 2
+  - dépasse 10
+  - est négatif
+  - vaut exactement 0
+  bonne: 0
+  explication: z ≤ 2 est le critère usuel.
+  revoir: cours
+- question: Une erreur systématique…
+  choix:
+  - décale toutes les mesures dans le même sens
+  - disparaît en répétant
+  - augmente l'écart-type
+  - n'existe qu'avec les appareils numériques
+  bonne: 0
+  explication: Elle biaise la moyenne.
+  revoir: cours

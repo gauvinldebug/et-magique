@@ -1,0 +1,37 @@
+questions:
+- question: La déshydratation d'un alcool est…
+  choix:
+  - une élimination
+  - une addition
+  - une substitution
+  - une oxydation
+  bonne: 0
+  explication: Perte de H₂O, C=C créée.
+  revoir: cours
+- question: L'hydrogénation d'une cétone donne…
+  choix:
+  - un alcool secondaire
+  - un alcool primaire
+  - un acide carboxylique
+  - un alcène
+  bonne: 0
+  explication: Addition de H₂ sur C=O.
+  revoir: cours
+- question: Un catalyseur…
+  choix:
+  - est régénéré en fin de mécanisme
+  - figure dans le bilan
+  - est toujours un solvant
+  - ralentit la réaction
+  bonne: 0
+  explication: Consommé puis régénéré.
+  revoir: cours
+- question: L'ion alcoolate R–O⁻ est…
+  choix:
+  - une base forte
+  - un acide fort
+  - un catalyseur
+  - un ion spectateur
+  bonne: 0
+  explication: Base conjuguée d'un acide très faible.
+  revoir: cours

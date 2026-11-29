@@ -1,0 +1,37 @@
+questions:
+- question: Un rayon passant par le centre optique…
+  choix:
+  - n'est pas dévié
+  - ressort parallèle à l'axe
+  - passe par F'
+  - est absorbé
+  bonne: 0
+  explication: Propriété de O.
+  revoir: cours
+- question: Pour projeter une image sur un écran, l'objet doit être…
+  choix:
+  - avant le foyer objet
+  - entre F et O
+  - exactement en F
+  - après la lentille
+  bonne: 0
+  explication: Condition de projection.
+  revoir: cours
+- question: Un grandissement de −2 signifie une image…
+  choix:
+  - renversée et deux fois plus grande
+  - droite et deux fois plus petite
+  - virtuelle
+  - de même taille
+  bonne: 0
+  explication: Signe et valeur.
+  revoir: cours
+- question: L'image donnée par une loupe est…
+  choix:
+  - virtuelle et droite
+  - réelle et renversée
+  - réelle et droite
+  - virtuelle et renversée
+  bonne: 0
+  explication: Objet entre F et O.
+  revoir: cours

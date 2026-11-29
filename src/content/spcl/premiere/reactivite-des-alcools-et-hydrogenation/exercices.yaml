@@ -1,0 +1,58 @@
+exercices:
+- titre: Produit de déshydratation
+  difficulte: 1
+  type: application
+  enonce: Écris l'équation de la déshydratation du propan-1-ol CH₃–CH₂–CH₂OH.
+  indice: La double liaison se forme entre C1 et C2.
+  etapes:
+  - type: methode
+    titre: Repérage
+    texte: 'OH sur C1, seul voisin hydrogéné : C2.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>CH₃–CH₂–CH₂OH → CH₃–CH=CH₂ + H₂O (propène).</mark>
+- titre: Hydrogénations
+  difficulte: 1
+  type: application
+  enonce: Donne le produit de l'hydrogénation de l'éthanal CH₃CHO et de la butanone CH₃–CO–CH₂–CH₃.
+  indice: Aldéhyde → alcool primaire, cétone → secondaire.
+  etapes:
+  - type: methode
+    titre: Éthanal
+    texte: CH₃–CH₂OH, éthanol.
+  - type: methode
+    titre: Butanone
+    texte: CH₃–CHOH–CH₂–CH₃, butan-2-ol.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Éthanol et butan-2-ol.</mark>
+- titre: Repérer le catalyseur
+  difficulte: 2
+  type: methode
+  enonce: 'Mécanisme : étape 1, R–OH + H⁺ → R–OH₂⁺ ; étape 2, R–OH₂⁺ + Cl⁻ → R–Cl + H₂O. Écris le bilan et identifie le rôle de H⁺ si l''on part de HCl.'
+  indice: Additionne les étapes.
+  etapes:
+  - type: calcul
+    titre: Somme
+    texte: R–OH + H⁺ + Cl⁻ → R–Cl + H₂O, soit R–OH + HCl → R–Cl + H₂O.
+  - type: methode
+    titre: Rôle
+    texte: 'Ici H⁺ est consommé et non régénéré : c''est un réactif, apporté par HCl. R–OH₂⁺ est un intermédiaire.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Bilan R–OH + HCl → R–Cl + H₂O ; H⁺ est un réactif.</mark>
+- titre: Deux alcènes possibles
+  difficulte: 2
+  type: bac
+  enonce: La déshydratation du 2-méthylbutan-2-ol (CH₃)₂C(OH)–CH₂–CH₃ peut donner deux alcènes. Écris leurs formules et indique le majoritaire.
+  indice: 'Voisins de C2 : les deux CH₃ et le CH₂.'
+  etapes:
+  - type: methode
+    titre: Vers un CH₃
+    texte: CH₂=C(CH₃)–CH₂–CH₃, 2-méthylbut-1-ène.
+  - type: methode
+    titre: Vers le CH₂
+    texte: (CH₃)₂C=CH–CH₃, 2-méthylbut-2-ène.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le 2-méthylbut-2-ène, plus substitué, est majoritaire.</mark>

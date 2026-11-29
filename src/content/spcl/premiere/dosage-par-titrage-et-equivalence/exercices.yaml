@@ -1,0 +1,55 @@
+exercices:
+- titre: Acide chlorhydrique
+  difficulte: 1
+  type: application
+  enonce: On dose 20,0 mL d'acide chlorhydrique par la soude à 0,050 mol/L ; VE = 16,0 mL. Calcule la concentration de l'acide (réaction H₃O⁺ + HO⁻ → 2 H₂O).
+  indice: Coefficients 1 et 1.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: cA = 0,050 × 16,0 / 20,0 = 0,040 mol/L.
+  - type: conc
+    titre: Réponse
+    texte: <mark>cA = 0,040 mol/L.</mark>
+- titre: Avec des coefficients
+  difficulte: 2
+  type: methode
+  enonce: 'On dose 10,0 mL d''acide oxalique par le permanganate à 0,020 mol/L : 2 MnO₄⁻ + 5 H₂C₂O₄ + 6 H⁺ → … ; VE = 12,5 mL. Calcule la concentration en acide oxalique.'
+  indice: n(MnO₄⁻)/2 = n(H₂C₂O₄)/5.
+  etapes:
+  - type: calcul
+    titre: Permanganate
+    texte: n = 0,020 × 12,5 × 10⁻³ = 2,5 × 10⁻⁴ mol.
+  - type: calcul
+    titre: Acide
+    texte: n = 2,5 × 10⁻⁴ × 5/2 = 6,25 × 10⁻⁴ mol.
+  - type: calcul
+    titre: Concentration
+    texte: 6,25 × 10⁻⁴ / 0,0100 ≈ 0,063 mol/L.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 6,3 × 10⁻² mol/L.</mark>
+- titre: Choisir un indicateur
+  difficulte: 2
+  type: application
+  enonce: Le pH à l'équivalence d'un dosage d'acide éthanoïque par la soude vaut 8,7. Choisir entre hélianthine (3,1–4,4), bleu de bromothymol (6,0–7,6) et phénolphtaléine (8,2–10).
+  indice: La zone doit contenir 8,7.
+  etapes:
+  - type: methode
+    titre: Comparaison
+    texte: Seule la phénolphtaléine a une zone qui contient 8,7.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La phénolphtaléine.</mark>
+- titre: Lire un pKa
+  difficulte: 2
+  type: bac
+  enonce: 'Sur une courbe pH-métrique de dosage d''un acide faible, VE = 14,0 mL et le pH vaut 3,8 pour V = 7,0 mL. Identifie l''acide parmi : acide méthanoïque (pKa 3,8), acide éthanoïque (4,8), acide benzoïque (4,2).'
+  indice: Demi-équivalence.
+  etapes:
+  - type: methode
+    titre: Demi-équivalence
+    texte: 7,0 mL = VE/2, donc pKa ≈ 3,8.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'acide méthanoïque.</mark>

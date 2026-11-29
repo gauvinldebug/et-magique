@@ -1,0 +1,37 @@
+questions:
+- question: La résolution d'un instrument est…
+  choix:
+  - le plus petit écart qu'il peut indiquer
+  - son incertitude-type
+  - sa valeur maximale
+  - son temps de réponse
+  bonne: 0
+  explication: Définition.
+  revoir: cours
+- question: Sur un multimètre, on choisit…
+  choix:
+  - le plus petit calibre supérieur à la valeur
+  - le plus grand calibre
+  - n'importe quel calibre
+  - le calibre égal à la moitié de la valeur
+  bonne: 0
+  explication: Meilleure résolution.
+  revoir: cours
+- question: Le bloc qui convertit une grandeur physique en grandeur électrique est…
+  choix:
+  - le capteur
+  - l'afficheur
+  - le CAN
+  - le calculateur
+  bonne: 0
+  explication: Premier bloc.
+  revoir: cours
+- question: Une mesure par étalonnage est fiable si…
+  choix:
+  - la valeur mesurée est dans la gamme
+  - on extrapole la droite
+  - la gamme compte un seul point
+  - on n'utilise pas d'étalon
+  bonne: 0
+  explication: Pas d'extrapolation.
+  revoir: cours

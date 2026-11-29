@@ -1,0 +1,58 @@
+exercices:
+- titre: Composantes RVB
+  difficulte: 1
+  type: application
+  enonce: Quelle couleur correspond aux composantes (0, 255, 255) ? Et (255, 0, 255) ?
+  indice: Additive.
+  etapes:
+  - type: methode
+    titre: Premier
+    texte: 'V + B : cyan.'
+  - type: methode
+    titre: Second
+    texte: 'R + B : magenta.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cyan et magenta.</mark>
+- titre: Deux filtres
+  difficulte: 1
+  type: application
+  enonce: Une lumière blanche traverse un filtre magenta puis un filtre jaune. Quelle couleur sort ?
+  indice: Garde les composantes transmises.
+  etapes:
+  - type: methode
+    titre: Magenta
+    texte: Transmet R et B.
+  - type: methode
+    titre: Jaune
+    texte: Transmet R et V ; de R et B, il garde R.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Lumière rouge.</mark>
+- titre: Objet en lumière colorée
+  difficulte: 2
+  type: methode
+  enonce: Une feuille verte est éclairée en lumière jaune (R + V). Quelle couleur paraît-elle ? Et en lumière bleue ?
+  indice: Elle diffuse seulement V.
+  etapes:
+  - type: methode
+    titre: Jaune
+    texte: 'Elle reçoit R et V, renvoie V : verte.'
+  - type: methode
+    titre: Bleue
+    texte: 'Elle reçoit B, ne le diffuse pas : noire.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Verte en lumière jaune, noire en lumière bleue.</mark>
+- titre: Peinture
+  difficulte: 2
+  type: piege
+  enonce: Un élève mélange de la peinture bleue et de la peinture jaune et s'attend à obtenir du blanc, « puisque bleu et jaune sont complémentaires ». Explique.
+  indice: Additive ou soustractive ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Les lumières bleue et jaune s''ajoutent en blanc. Mais des pigments absorbent : le jaune retire le bleu, le bleu retire le rouge et une partie du vert.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les pigments suivent la synthèse soustractive : on obtient du vert, pas du blanc.</mark>'

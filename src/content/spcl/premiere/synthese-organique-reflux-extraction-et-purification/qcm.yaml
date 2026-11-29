@@ -1,0 +1,37 @@
+questions:
+- question: Le chauffage à reflux permet…
+  choix:
+  - de chauffer sans perte de matière
+  - de séparer deux liquides
+  - de sécher un solide
+  - de mesurer une température de fusion
+  bonne: 0
+  explication: Les vapeurs retombent.
+  revoir: cours
+- question: Un solvant d'extraction doit être…
+  choix:
+  - non miscible avec l'eau
+  - miscible avec l'eau
+  - plus dense que l'eau
+  - toujours l'éthanol
+  bonne: 0
+  explication: Pour former deux phases.
+  revoir: cours
+- question: La distillation simple sépare des liquides selon…
+  choix:
+  - leur température d'ébullition
+  - leur couleur
+  - leur densité
+  - leur pH
+  bonne: 0
+  explication: Le plus volatil passe d'abord.
+  revoir: cours
+- question: Le sulfate de magnésium anhydre sert à…
+  choix:
+  - sécher une phase organique
+  - neutraliser un acide
+  - catalyser la réaction
+  - colorer le produit
+  bonne: 0
+  explication: Il fixe l'eau.
+  revoir: cours

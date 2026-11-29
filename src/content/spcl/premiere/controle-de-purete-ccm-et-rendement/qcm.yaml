@@ -1,0 +1,37 @@
+questions:
+- question: Le rapport frontal Rf est…
+  choix:
+  - compris entre 0 et 1
+  - toujours supérieur à 1
+  - exprimé en cm
+  - indépendant de l'éluant
+  bonne: 0
+  explication: h ≤ H.
+  revoir: cours
+- question: Un solide impur fond…
+  choix:
+  - plus bas et sur un intervalle
+  - plus haut et à une température nette
+  - exactement à la valeur tabulée
+  - jamais
+  bonne: 0
+  explication: Signature des impuretés.
+  revoir: cours
+- question: Le rendement se calcule avec la masse…
+  choix:
+  - du produit purifié et sec
+  - du mélange réactionnel
+  - du réactif en excès
+  - du produit brut humide
+  bonne: 0
+  explication: Après purification.
+  revoir: cours
+- question: Le réactif limitant est celui pour lequel n/coefficient est…
+  choix:
+  - le plus petit
+  - le plus grand
+  - égal à 1
+  - nul au départ
+  bonne: 0
+  explication: Il s'épuise le premier.
+  revoir: cours
