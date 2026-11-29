@@ -6,6 +6,7 @@ import confirmer from '../serveur/functions/confirmer';
 import demandes from '../serveur/functions/demandes';
 import desinscription from '../serveur/functions/desinscription';
 import inscription from '../serveur/functions/inscription';
+import reclamer from '../serveur/functions/reclamer';
 import tableau from '../serveur/functions/tableau';
 import video from '../serveur/functions/video';
 import { adapter } from './adaptateur';
@@ -15,6 +16,7 @@ const ROUTES: Record<string, ReturnType<typeof adapter>> = {
   '/api/demandes': adapter(demandes),
   '/api/desinscription': adapter(desinscription),
   '/api/inscription': adapter(inscription),
+  '/api/reclamer': adapter(reclamer),
   '/api/tableau': adapter(tableau),
   '/api/video': adapter(video, { stockage: false, cacheSecondes: 900 }),
 };

@@ -22,6 +22,7 @@ export type Matiere = {
   instagram?: string; // URL du compte Instagram
   tiktok?: string; // URL du compte TikTok
   active: boolean;
+  ferme?: boolean; // écrite mais fermée : affichée « Bientôt » avec « Je le veux » (voir FERMEES plus bas)
   nomLong?: string; // « physique-chimie » dans les phrases (sinon nom en minuscules)
   niveaux?: string[]; // niveaux proposés (par défaut : tous)
   sousTitres?: Record<string, string>; // sous-titre d'un niveau propre à la matière
@@ -143,6 +144,18 @@ export const MATIERES: Matiere[] = [
   { slug: 'histoire-des-arts', nom: 'Histoire des arts', couleur: '#4B1D6B', active: true, specialite: true, niveaux: ['premiere', 'terminale'] },
   { slug: 'cirque', nom: 'Arts du cirque', couleur: '#C1E1FF', active: true, specialite: true, niveaux: ['premiere', 'terminale'] },
 ];
+
+// Matières fermées pour l'instant : le contenu est écrit et reste dans le dépôt, mais le site ne le publie pas.
+// Les élèves les réclament (« Je le veux », /api/reclamer) et on ouvre les plus demandées en premier.
+// Pour ouvrir une matière : retirer son slug de FERMEES (ou sa voie de VOIES_FERMEES).
+export const VOIES_FERMEES = new Set<string>(['techno', 'pro', 'agricole']);
+export const FERMEES = new Set<string>([
+  'theatre', 'danse', 'cirque', 'cinema', 'histoire-des-arts', 'biologie-ecologie', 'eppcs', 'llca',
+  'si', 'llcer', 'hlp', 'latin',
+]);
+for (const m of MATIERES) {
+  if ((m.voie && VOIES_FERMEES.has(m.voie)) || FERMEES.has(m.slug)) { m.ferme = true; m.active = false; }
+}
 
 export const matiere = (slug: string) => MATIERES.find((m) => m.slug === slug);
 
