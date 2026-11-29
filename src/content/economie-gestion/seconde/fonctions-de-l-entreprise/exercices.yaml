@@ -1,0 +1,70 @@
+exercices:
+- titre: Associer la fonction
+  difficulte: 1
+  type: application
+  enonce: 'Indique la fonction concernée : recruter un soudeur ; négocier le prix de l''acier ; réparer une presse ; facturer un client ; concevoir une nouvelle pièce plus légère.'
+  indice: Quel est le cœur de l'activité ?
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: Ressources humaines ; achats ; production (maintenance) ; comptabilité ; recherche et développement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>RH, achats, production, comptabilité, R&D.</mark>
+- titre: Suivre une commande
+  difficulte: 2
+  type: methode
+  enonce: Un garage reçoit une voiture pour remplacer l'embrayage. Décris les fonctions mobilisées de l'accueil du client au paiement.
+  indice: Commence par la vente.
+  etapes:
+  - type: methode
+    titre: Vente
+    texte: Le réceptionnaire établit le devis et l'ordre de réparation.
+  - type: methode
+    titre: Achats et logistique
+    texte: Le magasin commande et reçoit le kit d'embrayage.
+  - type: methode
+    titre: Production
+    texte: Le mécanicien réalise l'intervention et l'essai.
+  - type: methode
+    titre: Finances
+    texte: La facture est éditée et encaissée.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Vente, achats, production, finances : une chaîne de fonctions liées.</mark>'
+- titre: Trait plein ou pointillé ?
+  difficulte: 2
+  type: piege
+  enonce: Sur l'organigramme, le responsable sécurité est relié en pointillés aux chefs d'atelier. Un élève en conclut que les chefs d'atelier doivent lui obéir. A-t-il raison ?
+  indice: Que signifie le pointillé ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre lien fonctionnel et lien hiérarchique.
+  - type: methode
+    titre: Lien fonctionnel
+    texte: Le responsable sécurité conseille, contrôle et alerte ; il n'a pas d'autorité directe.
+  - type: methode
+    titre: Autorité
+    texte: Les chefs d'atelier obéissent à leur supérieur hiérarchique, le directeur de production.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : le pointillé signale un conseil, pas un commandement.</mark>'
+- titre: Se situer en PFMP
+  difficulte: 3
+  type: bac
+  enonce: Lina fait sa PFMP dans une entreprise de chauffage de 40 salariés. Le gérant dirige un responsable travaux (qui encadre 4 chefs d'équipe et leurs ouvriers), une assistante administrative et un commercial. Lina est dans l'équipe de Marc, chef d'équipe. Situe Lina et caractérise la structure.
+  indice: N+1, N+2, type de structure.
+  etapes:
+  - type: methode
+    titre: Service
+    texte: Lina est dans une équipe de travaux, rattachée à la production.
+  - type: methode
+    titre: Hiérarchie
+    texte: 'N+1 : Marc ; N+2 : le responsable travaux ; N+3 : le gérant.'
+  - type: methode
+    titre: Structure
+    texte: 'Fonctionnelle : travaux, administration, vente.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Lina dépend de Marc, dans une structure fonctionnelle à trois niveaux.</mark>

@@ -1,0 +1,76 @@
+exercices:
+- titre: Calculer une productivité
+  difficulte: 1
+  type: application
+  enonce: Un atelier fabrique 840 jantes en 280 heures. Après réorganisation, il en fabrique 960 en 240 heures. Calcule la productivité horaire avant et après, et son évolution en pourcentage.
+  indice: Quantité divisée par les heures.
+  etapes:
+  - type: calcul
+    titre: Avant
+    texte: $840 \div 280 = 3$ jantes par heure.
+  - type: calcul
+    titre: Après
+    texte: $960 \div 240 = 4$ jantes par heure.
+  - type: calcul
+    titre: Évolution
+    texte: $\dfrac{4-3}{3}\times 100 \approx 33{,}3\ \%$
+  - type: conc
+    titre: Réponse
+    texte: <mark>La productivité passe de 3 à 4 jantes par heure, soit environ +33 %.</mark>
+- titre: Classer les facteurs
+  difficulte: 2
+  type: methode
+  enonce: 'Une entreprise d''électricité utilise : 12 électriciens ; 4 camionnettes ; des câbles et disjoncteurs ; un emprunt de 80 000 € ; un logiciel de devis ; l''électricité de l''atelier. Classe ces éléments.'
+  indice: Durable ou consommé ?
+  etapes:
+  - type: methode
+    titre: Travail
+    texte: Les 12 électriciens.
+  - type: methode
+    titre: Capital technique
+    texte: Camionnettes, logiciel de devis.
+  - type: methode
+    titre: Capital financier
+    texte: L'emprunt.
+  - type: methode
+    titre: Consommations intermédiaires
+    texte: Câbles, disjoncteurs, électricité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un facteur durable est du capital ; un facteur détruit est une consommation intermédiaire.</mark>
+- titre: Flux tendus et grève
+  difficulte: 2
+  type: piege
+  enonce: 'Une usine automobile en flux tendus s''arrête deux jours parce qu''un fournisseur de sièges est en grève. Un élève dit : « Elle aurait dû travailler plus vite avant la grève. » Corrige et explique.'
+  indice: Que signifie flux tendus ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Croire que flux tendus signifie rapidité.
+  - type: methode
+    titre: Principe
+    texte: 'L''usine ne garde presque aucun stock : elle reçoit les sièges juste avant le montage.'
+  - type: methode
+    titre: Conséquence
+    texte: 'Sans livraison, elle ne peut pas monter les voitures : c''est le risque de dépendance.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>En flux tendus, une rupture chez un fournisseur arrête la production.</mark>
+- titre: Choisir de grandir
+  difficulte: 3
+  type: bac
+  enonce: Un fabricant de cuisines (90 salariés) veut doubler sa production en deux ans. Il peut construire un second atelier et embaucher, ou racheter un concurrent en difficulté situé à 30 km. Présente les deux options et leurs avantages et limites.
+  indice: Interne ou externe ?
+  etapes:
+  - type: methode
+    titre: Option 1
+    texte: 'Croissance interne : nouvel atelier et embauches. Maîtrisée, mais lente et financée par emprunt ou bénéfices.'
+  - type: methode
+    titre: Option 2
+    texte: 'Croissance externe : rachat. Rapide, avec des machines, des salariés formés et des clients, mais un prix de rachat et deux organisations à rapprocher.'
+  - type: methode
+    titre: Critère
+    texte: Le délai de deux ans rend la croissance externe attractive, si l'entreprise rachetée est saine sur le plan technique.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le choix dépend du délai, du coût et du risque.</mark>

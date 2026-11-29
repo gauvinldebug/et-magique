@@ -1,0 +1,37 @@
+questions:
+- question: 'Un marché avec quelques vendeurs est :'
+  choix:
+  - un oligopole
+  - un monopole
+  - une concurrence
+  - un label
+  bonne: 0
+  explication: Quelques offreurs qui se surveillent.
+  revoir: cours
+- question: 'La norme ISO 14001 concerne :'
+  choix:
+  - le management environnemental
+  - la qualité
+  - la sécurité au travail
+  - les installations électriques
+  bonne: 0
+  explication: ISO 9001 = qualité, ISO 45001 = sécurité.
+  revoir: cours
+- question: 'Le « L » de PESTEL désigne les facteurs :'
+  choix:
+  - légaux
+  - locaux
+  - logistiques
+  - libéraux
+  bonne: 0
+  explication: Lois et règlements.
+  revoir: cours
+- question: 'La RSE comprend une dimension :'
+  choix:
+  - sociale et environnementale
+  - seulement financière
+  - seulement publicitaire
+  - seulement fiscale
+  bonne: 0
+  explication: Au-delà du profit.
+  revoir: cours

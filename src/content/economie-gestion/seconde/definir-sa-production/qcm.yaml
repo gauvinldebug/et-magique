@@ -1,0 +1,37 @@
+questions:
+- question: 'Lors du lancement d''un produit, les ventes sont :'
+  choix:
+  - faibles et les coûts élevés
+  - au plus haut
+  - en baisse
+  - stables
+  bonne: 0
+  explication: Les dépenses de R&D et de publicité pèsent.
+  revoir: cours
+- question: 'Une innovation de procédé concerne :'
+  choix:
+  - la façon de produire
+  - le prix
+  - le logo
+  - le nombre de clients
+  bonne: 0
+  explication: 'Exemple : un robot de soudure.'
+  revoir: cours
+- question: 'Un circuit court comporte :'
+  choix:
+  - au plus un intermédiaire
+  - au moins trois intermédiaires
+  - aucun client
+  - une vente à l'étranger
+  bonne: 0
+  explication: Producteur, éventuel intermédiaire, client.
+  revoir: cours
+- question: 'Vendre un usage signifie que le client :'
+  choix:
+  - paie l'utilisation sans devenir propriétaire
+  - achète le bien
+  - reçoit le bien gratuitement
+  - revend le bien
+  bonne: 0
+  explication: Le fabricant reste propriétaire.
+  revoir: cours

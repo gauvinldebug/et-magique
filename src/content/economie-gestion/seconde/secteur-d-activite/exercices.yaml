@@ -1,0 +1,67 @@
+exercices:
+- titre: Classer les entreprises
+  difficulte: 1
+  type: application
+  enonce: 'Classe selon la taille : un plombier seul ; un fabricant de portes de 120 salariés ; un constructeur automobile de 40 000 salariés ; un bureau d''études de 900 salariés.'
+  indice: Regarde l'effectif.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: Microentreprise ; PME ; grande entreprise ; ETI.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Micro, PME, GE, ETI.</mark>
+- titre: Marchand ou non
+  difficulte: 2
+  type: methode
+  enonce: 'Indique si la production est marchande ou non marchande : l''entretien d''une chaudière par un chauffagiste ; l''enseignement dans un lycée public ; la réparation d''une voiture dans un garage ; l''entretien des routes par le département.'
+  indice: Le prix couvre-t-il le coût ?
+  etapes:
+  - type: methode
+    titre: Marchand
+    texte: 'Chaudière et réparation automobile : le client paie un prix qui couvre le coût.'
+  - type: methode
+    titre: Non marchand
+    texte: 'Lycée public et entretien des routes : financés par les impôts.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux marchandes, deux non marchandes.</mark>
+- titre: L'ESS et le profit
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève affirme : « Une SCOP n''est pas une vraie entreprise puisqu''elle ne cherche pas à gagner d''argent. » Corrige.'
+  indice: Que fait-elle de ses bénéfices ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre recherche de bénéfice et partage du bénéfice.
+  - type: methode
+    titre: Fonctionnement
+    texte: Une SCOP vend sur un marché et doit être rentable ; ses salariés sont associés majoritaires et votent selon la règle une personne, une voix.
+  - type: methode
+    titre: Bénéfices
+    texte: Ils sont en grande partie mis en réserve et réinvestis, une partie revient aux salariés.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une SCOP est une entreprise ; elle partage autrement le pouvoir et les bénéfices.</mark>
+- titre: Présenter son secteur
+  difficulte: 3
+  type: bac
+  enonce: 'Une entreprise de maintenance industrielle (SARL, 60 salariés) entretient les machines d''usines agroalimentaires de sa région. Le secteur manque de techniciens. Présente ce secteur en cinq points : production, taille, statut, finalité, importance.'
+  indice: Suis le plan du cours.
+  etapes:
+  - type: methode
+    titre: Production
+    texte: Des services marchands rendus à d'autres entreprises.
+  - type: methode
+    titre: Taille et statut
+    texte: PME (60 salariés) ; société (SARL).
+  - type: methode
+    titre: Finalité
+    texte: Lucrative.
+  - type: methode
+    titre: Importance
+    texte: 'Secteur qui recrute : il faudrait chiffrer l''emploi et la valeur ajoutée régionale.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Une PME de services aux entreprises, dans un secteur en tension.</mark>

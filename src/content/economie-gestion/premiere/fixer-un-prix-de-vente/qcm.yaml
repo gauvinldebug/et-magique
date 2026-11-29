@@ -1,0 +1,37 @@
+questions:
+- question: 'Le prix de vente HT est égal à :'
+  choix:
+  - coût de revient + marge
+  - coût de revient + TVA
+  - prix TTC + TVA
+  - marge − coût de revient
+  bonne: 0
+  explication: La TVA s'ajoute ensuite.
+  revoir: cours
+- question: 'Avec une TVA à 20 %, un prix HT de 50 € donne un prix TTC de :'
+  choix:
+  - 60 €
+  - 70 €
+  - 52 €
+  - 40 €
+  bonne: 0
+  explication: 50 × 1,20.
+  revoir: cours
+- question: 'La TVA collectée par l''entreprise :'
+  choix:
+  - est reversée à l'État
+  - augmente sa marge
+  - paie les salaires
+  - rémunère les associés
+  bonne: 0
+  explication: Elle est payée par le client final.
+  revoir: cours
+- question: 'Vendre plus cher grâce à la qualité relève de :'
+  choix:
+  - la compétitivité hors prix
+  - la compétitivité prix
+  - l'alignement
+  - la TVA
+  bonne: 0
+  explication: Qualité, délais, service, marque.
+  revoir: cours

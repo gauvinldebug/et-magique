@@ -1,0 +1,67 @@
+exercices:
+- titre: Calculer la valeur ajoutée
+  difficulte: 1
+  type: application
+  enonce: Un garage réalise un chiffre d'affaires de 420 000 €. Il a acheté pour 180 000 € de pièces, 12 000 € d'énergie et 8 000 € de services extérieurs. Calcule sa valeur ajoutée.
+  indice: CA moins consommations intermédiaires.
+  etapes:
+  - type: calcul
+    titre: Consommations intermédiaires
+    texte: $180\,000 + 12\,000 + 8\,000 = 200\,000$ €
+  - type: calcul
+    titre: Valeur ajoutée
+    texte: $420\,000 - 200\,000 = 220\,000$ €
+  - type: conc
+    titre: Réponse
+    texte: <mark>La valeur ajoutée est de 220 000 €.</mark>
+- titre: Calculer un coût de revient
+  difficulte: 2
+  type: methode
+  enonce: 'Pour 50 armoires électriques : composants achetés 15 000 € ; frais de livraison des composants 400 € ; main-d''œuvre de câblage 9 600 € ; autres charges d''atelier 1 000 € ; frais de livraison aux clients 1 500 €. Calcule les trois coûts et le coût de revient unitaire.'
+  indice: Suis le parcours du produit.
+  etapes:
+  - type: calcul
+    titre: Coût d'achat
+    texte: $15\,000 + 400 = 15\,400$ €
+  - type: calcul
+    titre: Coût de production
+    texte: $15\,400 + 9\,600 + 1\,000 = 26\,000$ €
+  - type: calcul
+    titre: Coût de revient
+    texte: $26\,000 + 1\,500 = 27\,500$ €, soit $27\,500 \div 50 = 550$ € par armoire.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Coût de revient unitaire : 550 €.</mark>'
+- titre: Beaucoup de ventes, une perte
+  difficulte: 2
+  type: piege
+  enonce: Une entreprise annonce un chiffre d'affaires record de 2 millions d'euros. Un élève conclut qu'elle est forcément en bénéfice. Ses charges totales sont de 2,1 millions d'euros. Corrige.
+  indice: Compare produits et charges.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre activité et rentabilité.
+  - type: calcul
+    titre: Résultat
+    texte: $2\,000\,000 - 2\,100\,000 = -100\,000$ €
+  - type: conc
+    titre: Réponse
+    texte: <mark>Malgré un CA record, l'entreprise fait une perte de 100 000 €.</mark>
+- titre: Commenter un partage
+  difficulte: 3
+  type: bac
+  enonce: Une entreprise de travaux publics a une valeur ajoutée de 800 000 €. Elle verse 560 000 € aux salariés (salaires et cotisations), 40 000 € d'impôts et taxes, 20 000 € d'intérêts, 60 000 € de dividendes ; le reste est gardé par l'entreprise. Calcule la part de chaque bénéficiaire et commente.
+  indice: Divise chaque montant par la VA.
+  etapes:
+  - type: calcul
+    titre: Salariés
+    texte: $560\,000 \div 800\,000 = 70\ \%$
+  - type: calcul
+    titre: Autres
+    texte: 'État 5 % ; prêteurs 2,5 % ; associés 7,5 % ; entreprise : $800\,000 - 680\,000 = 120\,000$ €, soit 15 %.'
+  - type: methode
+    titre: Commentaire
+    texte: Les salariés reçoivent l'essentiel, ce qui est logique dans une activité de main-d'œuvre ; l'entreprise garde 15 % pour investir, plus que ce que reçoivent les associés.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Un partage tourné vers le travail et l'investissement.</mark>

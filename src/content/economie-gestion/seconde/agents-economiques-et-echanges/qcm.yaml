@@ -1,0 +1,37 @@
+questions:
+- question: 'La fonction principale des ménages est de :'
+  choix:
+  - consommer
+  - produire
+  - financer
+  - redistribuer
+  bonne: 0
+  explication: Ils offrent aussi leur travail.
+  revoir: cours
+- question: 'Un service non marchand est :'
+  choix:
+  - fourni gratuitement ou presque
+  - vendu au prix du marché
+  - produit par une banque
+  - toujours importé
+  bonne: 0
+  explication: Financé par les prélèvements obligatoires.
+  revoir: cours
+- question: 'Sur le marché du travail, l''offre vient :'
+  choix:
+  - des ménages
+  - des entreprises
+  - des banques
+  - de l'État seulement
+  bonne: 0
+  explication: Les employeurs demandent du travail.
+  revoir: cours
+- question: 'La Sécurité sociale est :'
+  choix:
+  - une administration publique
+  - une entreprise
+  - une institution financière
+  - un ménage
+  bonne: 0
+  explication: Elle redistribue les revenus.
+  revoir: cours

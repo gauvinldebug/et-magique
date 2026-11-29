@@ -1,0 +1,37 @@
+questions:
+- question: 'Le revenu disponible se partage entre :'
+  choix:
+  - consommation et épargne
+  - impôts et cotisations
+  - salaires et loyers
+  - crédit et dette
+  bonne: 0
+  explication: RD = C + E.
+  revoir: cours
+- question: 'Les allocations familiales sont :'
+  choix:
+  - des revenus de transfert
+  - des revenus d'activité
+  - des revenus de la propriété
+  - des prélèvements obligatoires
+  bonne: 0
+  explication: Versées par les administrations publiques.
+  revoir: cours
+- question: 'Le premier poste de dépense des ménages en France est :'
+  choix:
+  - le logement
+  - l'habillement
+  - les communications
+  - l'éducation
+  bonne: 0
+  explication: Environ un quart de la consommation.
+  revoir: cours
+- question: 'Le coefficient budgétaire se calcule par rapport :'
+  choix:
+  - à la consommation totale
+  - au salaire brut
+  - à l'épargne
+  - au PIB
+  bonne: 0
+  explication: Part d'un poste.
+  revoir: cours
