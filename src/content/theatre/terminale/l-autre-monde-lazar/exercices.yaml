@@ -1,0 +1,25 @@
+exercices:
+- titre: L'adaptation
+  difficulte: 2
+  type: methode
+  enonce: Quelle difficulté pose l'adaptation d'un roman au théâtre, et comment Lazar la résout-il ?
+  indice: Pas de dialogues ni de didascalies.
+  etapes:
+  - type: methode
+    titre: Réponse
+    texte: Il coupe et resserre le texte, garde la voix du narrateur et ajoute des indications de jeu.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le narrateur devient le personnage principal, porté par un acteur seul.</mark>
+- titre: Le rôle de la musique
+  difficulte: 2
+  type: methode
+  enonce: À quoi sert la musique de La Rêveuse dans le spectacle ?
+  indice: Plus qu'un fond sonore.
+  etapes:
+  - type: methode
+    titre: Fonctions
+    texte: Elle crée les atmosphères, marque les passages d'un monde à l'autre et dialogue avec le récit.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle est un partenaire de jeu de l'acteur.</mark>

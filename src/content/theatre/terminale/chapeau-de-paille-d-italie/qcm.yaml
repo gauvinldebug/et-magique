@@ -1,0 +1,28 @@
+questions:
+- question: Le chapeau est mangé par…
+  choix:
+  - le cheval de Fadinard
+  - le chien de la noce
+  - une chèvre
+  - Vézinet
+  bonne: 0
+  explication: Dans le bois de Vincennes.
+  revoir: cours
+- question: La pièce est…
+  choix:
+  - un vaudeville
+  - une tragédie
+  - un drame romantique
+  - une farce médiévale
+  bonne: 0
+  explication: Avec des couplets chantés.
+  revoir: cours
+- question: Le chapeau identique vient finalement…
+  choix:
+  - du cadeau de Vézinet
+  - de la modiste
+  - de la baronne
+  - d'Anaïs
+  bonne: 0
+  explication: À l'acte V.
+  revoir: cours

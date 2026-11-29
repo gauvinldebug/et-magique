@@ -1,0 +1,25 @@
+exercices:
+- titre: Comparer les deux spectacles
+  difficulte: 3
+  type: methode
+  enonce: Oppose les moyens de *L'Autre Monde* et de *Gulliver* pour faire voyager le spectateur.
+  indice: Suggestion contre spectacle visuel.
+  etapes:
+  - type: methode
+    titre: Opposition
+    texte: 'L''Autre Monde : un acteur seul, la voix et la musique. Gulliver : une troupe, des marionnettes et des effets d''échelle.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'un fait imaginer, l'autre fait voir ; tous deux critiquent notre monde par un monde inventé.</mark>
+- titre: Les marionnettes hybrides
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi les marionnettes hybrides sont-elles efficaces pour Lilliput ?
+  indice: Échelle et expressivité.
+  etapes:
+  - type: methode
+    titre: Effets
+    texte: Les petits corps font paraître Gulliver immense ; le visage réel garde les mimiques.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elles créent l'échelle et rendent les Lilliputiens vivants et comiques.</mark>

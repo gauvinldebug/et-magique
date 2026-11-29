@@ -1,0 +1,25 @@
+exercices:
+- titre: La mécanique d'un acte
+  difficulte: 2
+  type: methode
+  enonce: Montre que l'acte III suit le schéma espoir, obstacle, fuite.
+  indice: Chez la baronne.
+  etapes:
+  - type: methode
+    titre: Schéma
+    texte: 'Espoir : la baronne a le chapeau. Obstacle : elle prend Fadinard pour un chanteur et la noce s''installe. Fuite : il apprend que le chapeau a été donné.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque acte relance la course par le même schéma.</mark>
+- titre: Proposition pour le plateau
+  difficulte: 3
+  type: methode
+  enonce: Propose une idée de mise en scène pour l'oncle Vézinet, sourd.
+  indice: Le comique de répétition.
+  etapes:
+  - type: methode
+    titre: Piste
+    texte: Il hoche la tête en souriant à chaque réplique et répond toujours à côté, au même rythme.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La répétition de son décalage fait rire et le rend attachant.</mark>

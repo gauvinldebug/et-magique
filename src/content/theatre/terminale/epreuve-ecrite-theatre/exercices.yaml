@@ -1,0 +1,25 @@
+exercices:
+- titre: Choisir une intention
+  difficulte: 2
+  type: methode
+  enonce: Tu dois mettre en scène une scène de dispute. Pourquoi commencer par une intention ?
+  indice: Elle relie tous les choix.
+  etapes:
+  - type: methode
+    titre: Rôle
+    texte: L'intention donne une direction commune à l'espace, au jeu, à la lumière et au son.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Sans intention, la proposition devient une liste d'idées sans cohérence.</mark>
+- titre: Analyser une captation
+  difficulte: 1
+  type: methode
+  enonce: Que regardes-tu au deuxième visionnage ?
+  indice: Jeu et espace.
+  etapes:
+  - type: methode
+    titre: Éléments
+    texte: Corps, voix, rythme, adresse au public, décor, placements, entrées et sorties.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le jeu des acteurs et l'occupation de l'espace.</mark>

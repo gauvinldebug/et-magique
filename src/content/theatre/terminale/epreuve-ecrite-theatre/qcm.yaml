@@ -1,0 +1,28 @@
+questions:
+- question: La proposition pour le plateau est notée sur…
+  choix:
+  - 12 points
+  - 8 points
+  - 10 points
+  - 20 points
+  bonne: 0
+  explication: L'essai est noté sur 8.
+  revoir: cours
+- question: Pendant l'épreuve, on peut consulter…
+  choix:
+  - les textes du programme
+  - ses notes de cours
+  - internet
+  - un dictionnaire de théâtre
+  bonne: 0
+  explication: Les textes du programme limitatif.
+  revoir: cours
+- question: Les extraits de captation durent au total…
+  choix:
+  - 5 minutes maximum
+  - 15 minutes
+  - 1 minute
+  - 30 minutes
+  bonne: 0
+  explication: Visionnés trois fois.
+  revoir: cours
