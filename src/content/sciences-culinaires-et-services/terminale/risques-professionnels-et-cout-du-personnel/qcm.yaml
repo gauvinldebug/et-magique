@@ -1,0 +1,37 @@
+questions:
+- question: Le document unique sert à…
+  choix:
+  - évaluer les risques professionnels
+  - établir les fiches de paie
+  - enregistrer les réservations
+  - calculer la TVA
+  bonne: 0
+  explication: Prévention.
+  revoir: cours
+- question: Le coût du personnel comprend…
+  choix:
+  - le salaire brut et les cotisations patronales
+  - le salaire net seulement
+  - le coût matière
+  - les loyers
+  bonne: 0
+  explication: Définition.
+  revoir: cours
+- question: Les TMS sont favorisés par…
+  choix:
+  - les gestes répétés et le port de charges
+  - l'éclairage naturel
+  - les pauses
+  - la rotation des tâches
+  bonne: 0
+  explication: Risque.
+  revoir: cours
+- question: La productivité se mesure par…
+  choix:
+  - les couverts servis par heure travaillée
+  - le CA par fournisseur
+  - le nombre de plats à la carte
+  - la surface de la salle
+  bonne: 0
+  explication: Indicateur.
+  revoir: cours

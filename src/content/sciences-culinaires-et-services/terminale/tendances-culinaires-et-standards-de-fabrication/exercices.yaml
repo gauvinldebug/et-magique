@@ -1,0 +1,73 @@
+exercices:
+- titre: Tendance ou mode
+  difficulte: 1
+  type: application
+  enonce: 'Classe : a) la baisse régulière de la consommation de viande depuis plusieurs années ; b) un dessert devenu viral sur les réseaux sociaux un été ; c) la demande de produits locaux.'
+  indice: Durable ou passager ?
+  etapes:
+  - type: methode
+    titre: a
+    texte: Tendance durable.
+  - type: methode
+    titre: b
+    texte: Mode passagère.
+  - type: methode
+    titre: c
+    texte: Tendance durable.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Tendance, mode, tendance.</mark>
+- titre: Rôle du standard
+  difficulte: 2
+  type: methode
+  enonce: Le même burger est vendu 120 g de steak certains jours et 160 g d'autres jours. Le steak coûte 14 € le kilo. Calcule l'écart de coût et explique le rôle du standard.
+  indice: Grammage par portion.
+  etapes:
+  - type: calcul
+    titre: 120 g
+    texte: 0,120 × 14 = 1,68 €.
+  - type: calcul
+    titre: 160 g
+    texte: 0,160 × 14 = 2,24 €.
+  - type: calcul
+    titre: Écart
+    texte: 2,24 − 1,68 = 0,56 € par burger.
+  - type: methode
+    titre: Standard
+    texte: 'La fiche technique fixe le grammage : coût prévu et portion identique pour chaque client.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,56 € d'écart par burger ; le standard garantit la régularité et le coût.</mark>
+- titre: Intégrer une tendance
+  difficulte: 2
+  type: bac
+  enonce: Un restaurant de cuisine traditionnelle reçoit de plus en plus de demandes de plats sans gluten. Propose une démarche.
+  indice: Repérer, décider, standardiser.
+  etapes:
+  - type: methode
+    titre: Repérer
+    texte: Compter les demandes, lire les avis, observer les concurrents.
+  - type: methode
+    titre: Décider
+    texte: 'Vérifier la cohérence et les moyens : produits, risque de contamination croisée, formation.'
+  - type: methode
+    titre: Standardiser
+    texte: Créer des fiches techniques sans gluten, identifier les plats sur la carte, procédure de préparation séparée.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Repérer la demande, vérifier la faisabilité, puis créer des plats standardisés et identifiés.</mark>
+- titre: Le standard qui empêche de créer
+  difficulte: 2
+  type: piege
+  enonce: Un cuisinier affirme que les fiches techniques tuent la créativité. Nuance.
+  indice: Création et production.
+  etapes:
+  - type: methode
+    titre: Création
+    texte: La créativité intervient au moment de concevoir et de faire évoluer le plat.
+  - type: methode
+    titre: Production
+    texte: 'Une fois le plat validé, le client attend de le retrouver identique : le standard le garantit.'
+  - type: conc
+    titre: Nuance
+    texte: '<mark>La fiche technique ne s''oppose pas à la créativité : elle fixe un plat créé pour qu''il soit reproduit fidèlement.</mark>'

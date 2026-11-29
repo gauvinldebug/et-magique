@@ -1,0 +1,76 @@
+exercices:
+- titre: Associer technique et vin
+  difficulte: 1
+  type: application
+  enonce: 'Associe : sauternes, crémant d''Alsace, banyuls, rosé de Provence pâle.'
+  indice: Pourriture noble, méthode traditionnelle, mutage, pressurage direct.
+  etapes:
+  - type: methode
+    titre: Sauternes
+    texte: Pourriture noble.
+  - type: methode
+    titre: Crémant
+    texte: Méthode traditionnelle.
+  - type: methode
+    titre: Banyuls
+    texte: Mutage (vin doux naturel).
+  - type: methode
+    titre: Rosé pâle
+    texte: Pressurage direct.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pourriture noble, méthode traditionnelle, mutage, pressurage direct.</mark>
+- titre: Prix d'une coupe
+  difficulte: 2
+  type: methode
+  enonce: Une bouteille de champagne de 75 cl coûte 22 € HT. On sert des coupes de 12,5 cl. Le coefficient visé est de 3,5 sur le prix HT. Calcule le nombre de coupes, le coût par coupe et le prix de vente TTC (TVA 20 %).
+  indice: 75 / 12,5.
+  etapes:
+  - type: calcul
+    titre: Coupes
+    texte: 75 / 12,5 = 6 coupes.
+  - type: calcul
+    titre: Coût par coupe
+    texte: 22 / 6 ≈ 3,67 €.
+  - type: calcul
+    titre: Prix HT
+    texte: 3,67 × 3,5 ≈ 12,83 €.
+  - type: calcul
+    titre: Prix TTC
+    texte: 12,83 × 1,20 ≈ 15,40 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>6 coupes à environ 3,67 € de coût, vendues environ 15,40 € TTC.</mark>
+- titre: Conseiller un effervescent
+  difficulte: 2
+  type: bac
+  enonce: Un client veut un effervescent peu sucré pour l'apéritif, à un prix inférieur à celui du champagne. Propose et argumente.
+  indice: Crémant brut.
+  etapes:
+  - type: methode
+    titre: Choix
+    texte: Un crémant (de Loire, de Bourgogne ou d'Alsace) brut.
+  - type: methode
+    titre: Argument
+    texte: Même méthode que le champagne (prise de mousse en bouteille), prix plus doux.
+  - type: methode
+    titre: Service
+    texte: 6 à 8 °C, flûte ou verre tulipe.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Un crémant brut : méthode traditionnelle, peu sucré, plus abordable.</mark>'
+- titre: Le demi-sec pour l'apéritif
+  difficulte: 2
+  type: piege
+  enonce: Un client demande un champagne « sec, pas sucré ». Le serveur lui propose un champagne « sec ». Corrige.
+  indice: Échelle du dosage.
+  etapes:
+  - type: methode
+    titre: Échelle
+    texte: Sur un effervescent, « sec » est déjà assez sucré, plus que brut et extra brut.
+  - type: methode
+    titre: Proposition
+    texte: Un brut, un extra brut ou un brut nature.
+  - type: conc
+    titre: Correction
+    texte: <mark>Pour un vin peu sucré, il faut proposer un brut ou un extra brut, pas un « sec ».</mark>

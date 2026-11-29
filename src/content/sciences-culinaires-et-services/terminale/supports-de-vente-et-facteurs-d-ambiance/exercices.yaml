@@ -1,0 +1,73 @@
+exercices:
+- titre: Classer un facteur d'ambiance
+  difficulte: 1
+  type: application
+  enonce: 'Pour un restaurant rapide qui veut faire tourner les tables, choisis : lumière douce ou vive ? Musique lente ou rythmée ? Chaises très confortables ou simples ?'
+  indice: Rotation.
+  etapes:
+  - type: methode
+    titre: Lumière
+    texte: Vive.
+  - type: methode
+    titre: Musique
+    texte: Rythmée, à volume modéré.
+  - type: methode
+    titre: Chaises
+    texte: Simples, confortables sans inciter à rester longtemps.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Lumière vive, musique rythmée, mobilier simple.</mark>
+- titre: Analyser un plat
+  difficulte: 2
+  type: methode
+  enonce: 'Moyenne des ventes : 300 ; moyenne des marges : 8 €. Un risotto se vend 120 fois avec 12 € de marge ; un fish and chips 410 fois avec 6 € de marge. Classe-les et propose une action.'
+  indice: Popularité et marge.
+  etapes:
+  - type: methode
+    titre: Risotto
+    texte: 'Peu populaire, marge forte : à relancer.'
+  - type: methode
+    titre: Action risotto
+    texte: Meilleure place sur la carte, intitulé plus appétissant, suggestion du serveur.
+  - type: methode
+    titre: Fish and chips
+    texte: 'Populaire, marge faible : locomotive.'
+  - type: methode
+    titre: Action fish and chips
+    texte: Réduire le coût matière ou augmenter légèrement le prix.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Risotto à relancer, fish and chips à rendre plus rentable.</mark>
+- titre: Vérifier une carte
+  difficulte: 2
+  type: bac
+  enonce: Une carte affiche « Prix nets, service 12 % en sus » et ne mentionne ni origine des viandes ni allergènes. Relève les irrégularités.
+  indice: Mentions obligatoires.
+  etapes:
+  - type: methode
+    titre: Service
+    texte: 'Le service doit être compris dans le prix affiché : le supplément de 12 % est interdit.'
+  - type: methode
+    titre: Origine
+    texte: L'origine des viandes doit être indiquée.
+  - type: methode
+    titre: Allergènes
+    texte: L'information sur les allergènes doit être disponible par écrit.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Prix TTC service compris, origine des viandes et information sur les allergènes sont obligatoires.</mark>
+- titre: La carte de 80 plats
+  difficulte: 2
+  type: piege
+  enonce: Un gérant pense qu'une carte de 80 plats attirera plus de clients. Nuance.
+  indice: Production, qualité, lecture.
+  etapes:
+  - type: methode
+    titre: Client
+    texte: Une carte trop longue est difficile à lire et rend le choix pénible.
+  - type: methode
+    titre: Cuisine
+    texte: Stocks importants, gaspillage, qualité difficile à garantir, recours aux produits industriels.
+  - type: conc
+    titre: Nuance
+    texte: <mark>Une carte courte, renouvelée selon les saisons, est souvent plus rentable et plus rassurante.</mark>

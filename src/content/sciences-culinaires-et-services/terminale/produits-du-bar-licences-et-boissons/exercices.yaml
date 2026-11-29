@@ -1,0 +1,70 @@
+exercices:
+- titre: Classer les boissons
+  difficulte: 1
+  type: application
+  enonce: 'Classe dans un groupe : jus d''orange, bière, whisky, crème de cassis, limonade.'
+  indice: Groupes 1, 3, 5.
+  etapes:
+  - type: methode
+    titre: Jus d'orange, limonade
+    texte: Groupe 1.
+  - type: methode
+    titre: Bière, crème de cassis
+    texte: Groupe 3.
+  - type: methode
+    titre: Whisky
+    texte: Groupe 5.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Groupe 1, 3, 5, 3, 1.</mark>
+- titre: Rentabilité d'un cocktail
+  difficulte: 2
+  type: methode
+  enonce: Un cocktail utilise 4 cl de rhum (bouteille de 70 cl à 21 € HT), du jus et du sirop pour 0,35 € HT. Il est vendu 10,80 € TTC (TVA 20 %). Calcule le coût matière, le prix HT et le coefficient.
+  indice: Coût du rhum au cl.
+  etapes:
+  - type: calcul
+    titre: Rhum
+    texte: 21 / 70 = 0,30 € le cl ; 4 × 0,30 = 1,20 €.
+  - type: calcul
+    titre: Coût matière
+    texte: 1,20 + 0,35 = 1,55 €.
+  - type: calcul
+    titre: Prix HT
+    texte: 10,80 / 1,20 = 9 €.
+  - type: calcul
+    titre: Coefficient
+    texte: 9 / 1,55 ≈ 5,8.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Coût matière 1,55 €, prix 9 € HT, coefficient d'environ 5,8.</mark>
+- titre: Choisir une licence
+  difficulte: 2
+  type: bac
+  enonce: Une crêperie veut servir du cidre avec ses galettes, sans service au comptoir. Quelle licence choisir ?
+  indice: Groupe 3, avec repas.
+  etapes:
+  - type: methode
+    titre: Boisson
+    texte: Le cidre est une boisson du groupe 3.
+  - type: methode
+    titre: Contexte
+    texte: Servi uniquement pendant les repas.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La petite licence restaurant suffit.</mark>
+- titre: Le verre au comptoir
+  difficulte: 2
+  type: piege
+  enonce: Un restaurant avec licence restaurant sert un verre de vin à un passant qui ne mange pas. Explique l'erreur.
+  indice: Accessoire du repas.
+  etapes:
+  - type: methode
+    titre: Licence restaurant
+    texte: L'alcool n'est vendu qu'à l'occasion d'un repas, comme accessoire de la nourriture.
+  - type: methode
+    titre: Conséquence
+    texte: La vente sans repas est une infraction.
+  - type: conc
+    titre: Correction
+    texte: <mark>Pour servir sans repas, il faut une licence de débit de boissons (III ou IV).</mark>

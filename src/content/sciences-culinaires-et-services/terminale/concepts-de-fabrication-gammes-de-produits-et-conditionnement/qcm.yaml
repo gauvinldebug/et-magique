@@ -1,0 +1,37 @@
+questions:
+- question: Les produits surgelés appartiennent à la…
+  choix:
+  - 3e gamme
+  - 1re gamme
+  - 4e gamme
+  - 5e gamme
+  bonne: 0
+  explication: Gammes.
+  revoir: cours
+- question: La 5e gamme regroupe les produits…
+  choix:
+  - cuits, sous vide ou sous atmosphère, pasteurisés
+  - crus en sachet
+  - appertisés
+  - frais bruts
+  bonne: 0
+  explication: Gammes.
+  revoir: cours
+- question: La marche en avant interdit…
+  choix:
+  - le croisement des circuits propres et sales
+  - la cuisson à la vapeur
+  - le stockage au froid
+  - le service à l'assiette
+  bonne: 0
+  explication: Locaux.
+  revoir: cours
+- question: La cuisine d'assemblage utilise surtout…
+  choix:
+  - des produits élaborés
+  - des produits bruts uniquement
+  - des plats du jour faits à la minute
+  - aucun produit froid
+  bonne: 0
+  explication: Concept.
+  revoir: cours

@@ -1,0 +1,37 @@
+questions:
+- question: Le taux de choix d'un plat est…
+  choix:
+  - la part des clients qui le choisissent
+  - son coût matière
+  - sa marge
+  - son temps de préparation
+  bonne: 0
+  explication: Définition.
+  revoir: cours
+- question: La quantité brute à commander se calcule par…
+  choix:
+  - quantité nette / rendement
+  - quantité nette × rendement
+  - portions / rendement
+  - prix × rendement
+  bonne: 0
+  explication: Formule.
+  revoir: cours
+- question: Le bon d'économat liste…
+  choix:
+  - les denrées nécessaires à une production
+  - les réservations
+  - les salaires
+  - les avis clients
+  bonne: 0
+  explication: Document.
+  revoir: cours
+- question: Comparer le prévu et le réalisé sert à…
+  choix:
+  - améliorer les prévisions suivantes
+  - calculer la TVA
+  - remplir la fiche de police
+  - choisir une licence
+  bonne: 0
+  explication: Suivi.
+  revoir: cours

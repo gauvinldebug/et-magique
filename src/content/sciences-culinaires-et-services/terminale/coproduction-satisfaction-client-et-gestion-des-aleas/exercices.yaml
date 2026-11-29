@@ -1,0 +1,73 @@
+exercices:
+- titre: Identifier les éléments de la servuction
+  difficulte: 1
+  type: application
+  enonce: 'Dans un hôtel, classe : a) le réceptionniste ; b) le comptoir et le logiciel de réservation ; c) le client qui remplit sa fiche ; d) la lingerie.'
+  indice: Quatre éléments.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Personnel en contact.
+  - type: methode
+    titre: b
+    texte: Support physique.
+  - type: methode
+    titre: c
+    texte: Client.
+  - type: methode
+    titre: d
+    texte: Organisation interne.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Personnel en contact, support physique, client, organisation interne.</mark>
+- titre: Mesurer la satisfaction
+  difficulte: 2
+  type: methode
+  enonce: Sur 240 questionnaires, 150 clients se déclarent satisfaits, 54 très satisfaits et le reste insatisfaits. Calcule le taux de clients satisfaits ou très satisfaits et le taux d'insatisfaits.
+  indice: Pourcentages.
+  etapes:
+  - type: calcul
+    titre: Satisfaits
+    texte: 150 + 54 = 204 ; 204 / 240 = 0,85, soit 85 %.
+  - type: calcul
+    titre: Insatisfaits
+    texte: 240 − 204 = 36 ; 36 / 240 = 0,15, soit 15 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>85 % de clients satisfaits ou très satisfaits, 15 % d'insatisfaits.</mark>
+- titre: Gérer une rupture
+  difficulte: 2
+  type: bac
+  enonce: À 13 h, le plat du jour est épuisé alors que 20 clients sont attendus. Propose une démarche de gestion.
+  indice: Analyser, décider, informer, agir, leçons.
+  etapes:
+  - type: methode
+    titre: Analyser
+    texte: Nombre de clients concernés, produits disponibles.
+  - type: methode
+    titre: Décider
+    texte: Plat de remplacement réalisable rapidement, au même prix.
+  - type: methode
+    titre: Informer
+    texte: Prévenir la salle, annoncer le changement avant la prise de commande.
+  - type: methode
+    titre: Leçons
+    texte: Revoir les prévisions de vente du plat du jour.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Plat de remplacement annoncé à l'avance, puis ajustement des prévisions.</mark>
+- titre: Le plat parfait mais l'attente
+  difficulte: 2
+  type: piege
+  enonce: 'Un chef dit : « Mes plats sont parfaits, les mauvais avis sur l''attente ne me concernent pas. » Corrige.'
+  indice: Qualité perçue.
+  etapes:
+  - type: methode
+    titre: Perception
+    texte: Le client juge l'ensemble de l'expérience, attente comprise.
+  - type: methode
+    titre: Écart
+    texte: La qualité délivrée par la cuisine est bonne, mais le délai fait baisser la qualité perçue.
+  - type: conc
+    titre: Correction
+    texte: '<mark>La satisfaction dépend de toute l''expérience : l''attente fait partie de la qualité perçue.</mark>'

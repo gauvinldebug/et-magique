@@ -1,0 +1,73 @@
+exercices:
+- titre: Facteurs d'influence
+  difficulte: 1
+  type: application
+  enonce: 'Pour chaque situation, dis si l''activité d''une brasserie avec terrasse risque d''augmenter ou de baisser : a) grand soleil un dimanche ; b) pluie un mardi ; c) salon professionnel à côté.'
+  indice: Météo, jour, événement.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Hausse.
+  - type: methode
+    titre: b
+    texte: Baisse.
+  - type: methode
+    titre: c
+    texte: Hausse.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Hausse, baisse, hausse.</mark>
+- titre: Calculer une commande
+  difficulte: 2
+  type: methode
+  enonce: 240 couverts prévus. Le plat de bœuf a un taux de choix de 30 %, une portion de 180 g net, un rendement de 75 %. Il reste 4 kg brut en stock. Quelle quantité commander ?
+  indice: Portions, net, brut, stock.
+  etapes:
+  - type: calcul
+    titre: Portions
+    texte: 240 × 0,30 = 72.
+  - type: calcul
+    titre: Net
+    texte: 72 × 0,180 = 12,96 kg.
+  - type: calcul
+    titre: Brut
+    texte: 12,96 / 0,75 = 17,28 kg.
+  - type: calcul
+    titre: Commande
+    texte: 17,28 − 4 = 13,28 kg, soit environ 13,3 kg.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Commander environ 13,3 kg de bœuf brut.</mark>
+- titre: Prévoir le petit déjeuner
+  difficulte: 2
+  type: bac
+  enonce: Un hôtel de 80 chambres prévoit un taux d'occupation de 85 % avec 1,6 client par chambre ; 70 % des clients prennent le petit déjeuner. Combien de petits déjeuners prévoir ?
+  indice: Chambres, clients, taux.
+  etapes:
+  - type: calcul
+    titre: Chambres occupées
+    texte: 80 × 0,85 = 68.
+  - type: calcul
+    titre: Clients
+    texte: 68 × 1,6 ≈ 109.
+  - type: calcul
+    titre: Petits déjeuners
+    texte: 109 × 0,70 ≈ 76.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Prévoir environ 76 petits déjeuners.</mark>
+- titre: La même quantité de chaque plat
+  difficulte: 2
+  type: piege
+  enonce: Un chef prépare 50 portions de chacun de ses trois plats pour 150 couverts. Explique le problème.
+  indice: Taux de choix.
+  etapes:
+  - type: methode
+    titre: Réalité
+    texte: Les plats ne sont pas choisis à parts égales.
+  - type: methode
+    titre: Conséquence
+    texte: Rupture du plat le plus demandé, restes du moins demandé.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il faut répartir selon le taux de choix observé dans l'historique des ventes.</mark>

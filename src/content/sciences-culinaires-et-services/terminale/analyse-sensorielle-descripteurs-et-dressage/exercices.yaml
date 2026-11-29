@@ -1,0 +1,73 @@
+exercices:
+- titre: Choisir l'épreuve
+  difficulte: 1
+  type: application
+  enonce: 'Quelle épreuve pour : a) savoir si les clients préfèrent la nouvelle recette ; b) vérifier qu''un changement de beurre ne se perçoit pas ; c) comparer le croustillant de quatre pâtes feuilletées ?'
+  indice: Plaisir, différence, intensité.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Test hédonique auprès de clients.
+  - type: methode
+    titre: b
+    texte: Test triangulaire.
+  - type: methode
+    titre: c
+    texte: Classement selon le croustillant.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Hédonique, triangulaire, classement.</mark>
+- titre: Interpréter un test triangulaire
+  difficulte: 2
+  type: methode
+  enonce: Sur 18 dégustateurs, combien trouveraient le bon échantillon par hasard en moyenne ? Que conclure si 7 le trouvent ? Et si 14 le trouvent ?
+  indice: Un tiers par hasard.
+  etapes:
+  - type: calcul
+    titre: Hasard
+    texte: 18 / 3 = 6 bonnes réponses en moyenne.
+  - type: methode
+    titre: 7 sur 18
+    texte: 'À peine plus que le hasard : pas de différence nette perçue.'
+  - type: methode
+    titre: 14 sur 18
+    texte: 'Bien au-dessus du hasard : différence clairement perçue.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>6 par hasard ; 7 ne prouve rien, 14 montre une différence perceptible.</mark>
+- titre: Décrire un plat
+  difficulte: 2
+  type: bac
+  enonce: Rédige quatre descripteurs précis pour un fish and chips réussi.
+  indice: Vue, odorat, goût, texture.
+  etapes:
+  - type: methode
+    titre: Vue
+    texte: Pâte à frire dorée et régulière.
+  - type: methode
+    titre: Odorat
+    texte: Odeur de friture fraîche, sans note de vieille huile.
+  - type: methode
+    titre: Goût
+    texte: Poisson juste salé, acidité du citron ou de la sauce tartare.
+  - type: methode
+    titre: Texture
+    texte: Pâte croustillante, chair du poisson nacrée et fondante.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Doré, odeur de friture fraîche, assaisonnement juste, croustillant et fondant.</mark>
+- titre: Le dressage spectaculaire
+  difficulte: 2
+  type: piege
+  enonce: Un commis met 4 minutes à dresser chaque assiette pour qu'elle soit « parfaite » pendant un coup de feu. Corrige.
+  indice: Température et rythme.
+  etapes:
+  - type: methode
+    titre: Température
+    texte: Le plat refroidit pendant le dressage.
+  - type: methode
+    titre: Service
+    texte: Les tables attendent, le rythme du service se dérègle.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le dressage doit respecter la photo de référence, mais être rapide et reproductible pendant le service.</mark>

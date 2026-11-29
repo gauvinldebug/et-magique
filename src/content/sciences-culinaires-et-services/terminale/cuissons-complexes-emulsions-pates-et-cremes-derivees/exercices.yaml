@@ -1,0 +1,67 @@
+exercices:
+- titre: Associer la crème dérivée
+  difficulte: 1
+  type: application
+  enonce: 'Nomme la crème : a) pâtissière + beurre foisonné ; b) pâtissière + meringue italienne + gélatine ; c) pâtissière + crème fouettée.'
+  indice: Mousseline, chiboust, diplomate.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Crème mousseline.
+  - type: methode
+    titre: b
+    texte: Crème chiboust.
+  - type: methode
+    titre: c
+    texte: Crème diplomate.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Mousseline, chiboust, diplomate.</mark>
+- titre: Perte de poids à la cuisson
+  difficulte: 2
+  type: methode
+  enonce: Un rôti de 2 kg cuit au four classique pèse 1,56 kg après cuisson ; cuit en basse température, il pèse 1,74 kg. Calcule la perte en pourcentage pour chaque cuisson.
+  indice: (avant − après) / avant.
+  etapes:
+  - type: calcul
+    titre: Classique
+    texte: (2 − 1,56) / 2 = 0,22, soit 22 %.
+  - type: calcul
+    titre: Basse température
+    texte: (2 − 1,74) / 2 = 0,13, soit 13 %.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>22 % de perte contre 13 % : la basse température donne plus de portions.</mark>'
+- titre: Planifier une brioche
+  difficulte: 2
+  type: bac
+  enonce: Une brioche doit sortir du four à 7 h. Pétrissage 20 min, pointage 1 h 30, façonnage 15 min, apprêt 1 h 30, cuisson 25 min. À quelle heure commencer ?
+  indice: Additionne et remonte.
+  etapes:
+  - type: calcul
+    titre: Durée
+    texte: 20 + 90 + 15 + 90 + 25 = 240 min, soit 4 h.
+  - type: calcul
+    titre: Départ
+    texte: 7 h − 4 h = 3 h.
+  - type: methode
+    titre: Alternative
+    texte: Pointer la pâte au froid pendant la nuit (pointage retardé) pour démarrer la veille.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Commencer à 3 h, ou faire un pointage au froid la veille.</mark>
+- titre: Les choux qui retombent
+  difficulte: 2
+  type: piege
+  enonce: Des choux retombent à la sortie du four. Un commis accuse la farine. Donne les vraies causes probables.
+  indice: Vapeur, dessèchement, cuisson.
+  etapes:
+  - type: methode
+    titre: Pâte
+    texte: 'Panade pas assez desséchée ou trop d''œufs : pâte trop humide.'
+  - type: methode
+    titre: Cuisson
+    texte: 'Four ouvert trop tôt ou cuisson trop courte : la croûte ne s''est pas figée.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Dessécher la panade, doser les œufs et cuire jusqu'à ce que les choux soient bien secs.</mark>

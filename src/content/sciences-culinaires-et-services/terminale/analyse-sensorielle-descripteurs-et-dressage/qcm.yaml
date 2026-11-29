@@ -1,0 +1,37 @@
+questions:
+- question: Dans un test triangulaire, on présente…
+  choix:
+  - trois échantillons dont deux identiques
+  - trois produits différents
+  - un seul produit
+  - deux produits identiques
+  bonne: 0
+  explication: Épreuve.
+  revoir: cours
+- question: Les échantillons sont codés…
+  choix:
+  - par des nombres à trois chiffres
+  - par le nom du fournisseur
+  - par leur prix
+  - par des couleurs vives
+  bonne: 0
+  explication: Neutralité.
+  revoir: cours
+- question: Le test hédonique mesure…
+  choix:
+  - le plaisir du consommateur
+  - l'acidité
+  - la différence entre deux produits
+  - le poids
+  bonne: 0
+  explication: Préférence.
+  revoir: cours
+- question: Le marli est…
+  choix:
+  - le bord de l'assiette
+  - un descripteur de texture
+  - un ustensile de dressage
+  - un type de dégustation
+  bonne: 0
+  explication: Dressage.
+  revoir: cours

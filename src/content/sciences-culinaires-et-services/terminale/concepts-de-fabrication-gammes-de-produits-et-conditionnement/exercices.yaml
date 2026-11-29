@@ -1,0 +1,73 @@
+exercices:
+- titre: Classer par gamme
+  difficulte: 1
+  type: application
+  enonce: 'Classe : a) une boîte de cœurs d''artichauts ; b) une salade de mâche lavée en sachet ; c) un filet de cabillaud frais ; d) des haricots verts surgelés ; e) une joue de bœuf cuite sous vide.'
+  indice: Cinq gammes.
+  etapes:
+  - type: methode
+    titre: a
+    texte: 2e gamme.
+  - type: methode
+    titre: b
+    texte: 4e gamme.
+  - type: methode
+    titre: c
+    texte: 1re gamme.
+  - type: methode
+    titre: d
+    texte: 3e gamme.
+  - type: methode
+    titre: e
+    texte: 5e gamme.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2e, 4e, 1re, 3e, 5e gamme.</mark>
+- titre: Coût net d'un produit brut
+  difficulte: 2
+  type: methode
+  enonce: Des carottes coûtent 1,20 € le kilo brut, avec un rendement de 80 % après épluchage. Des carottes 4e gamme coûtent 2,10 € le kilo, sans perte. Compare le coût du kilo net.
+  indice: Coût brut / rendement.
+  etapes:
+  - type: calcul
+    titre: 1re gamme
+    texte: 1,20 / 0,80 = 1,50 € le kilo net.
+  - type: calcul
+    titre: 4e gamme
+    texte: 2,10 € le kilo net.
+  - type: methode
+    titre: Analyse
+    texte: La 1re gamme est moins chère en matière, mais demande du temps de travail.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1,50 € contre 2,10 € le kilo net ; l'écart paie le travail d'épluchage.</mark>
+- titre: Choisir un concept
+  difficulte: 2
+  type: bac
+  enonce: Un restaurant d'autoroute sert 600 couverts par jour avec un personnel peu qualifié. Quel concept de fabrication recommander ?
+  indice: Volume, compétences, régularité.
+  etapes:
+  - type: methode
+    titre: Contraintes
+    texte: Grand volume, rapidité, personnel peu qualifié, besoin de régularité.
+  - type: methode
+    titre: Choix
+    texte: Cuisine d'assemblage, à partir de produits 3e, 4e et 5e gamme, avec des fiches techniques simples.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La cuisine d'assemblage est la plus adaptée.</mark>
+- titre: La 4e gamme surgelée
+  difficulte: 1
+  type: piege
+  enonce: Un commis range une salade 4e gamme au congélateur. Corrige.
+  indice: Conservation.
+  etapes:
+  - type: methode
+    titre: Gamme
+    texte: La 4e gamme se compose de végétaux crus, conservés au froid positif.
+  - type: methode
+    titre: Conservation
+    texte: 'Entre 0 et +4 °C, jamais au congélateur : la salade serait détruite.'
+  - type: conc
+    titre: Correction
+    texte: <mark>La 4e gamme se conserve au réfrigérateur, pas au congélateur.</mark>

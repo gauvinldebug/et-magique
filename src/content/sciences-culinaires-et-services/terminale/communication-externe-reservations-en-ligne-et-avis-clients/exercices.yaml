@@ -1,0 +1,73 @@
+exercices:
+- titre: Choisir un canal
+  difficulte: 1
+  type: application
+  enonce: 'Quel canal privilégier pour : a) annoncer un brunch du dimanche aux habitants du quartier ; b) remplir des chambres auprès de touristes étrangers ; c) informer les clients fidèles d''un nouveau menu ?'
+  indice: Cible et canal.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Réseaux sociaux et fiche en ligne, affichage local.
+  - type: methode
+    titre: b
+    texte: Plateformes de réservation en ligne.
+  - type: methode
+    titre: c
+    texte: Lettre d'information par courriel aux clients qui l'ont acceptée.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Réseaux et affichage local, OTA, courriel aux clients fidèles.</mark>
+- titre: Calculer une commission
+  difficulte: 2
+  type: methode
+  enonce: Une chambre est vendue 95 € par une OTA qui prend 20 %. Calcule la commission et le montant encaissé par l'hôtel, puis le gain si le client avait réservé en direct.
+  indice: Prix × taux.
+  etapes:
+  - type: calcul
+    titre: Commission
+    texte: 95 × 0,20 = 19 €.
+  - type: calcul
+    titre: Encaissé
+    texte: 95 − 19 = 76 €.
+  - type: calcul
+    titre: Gain en direct
+    texte: 19 € de plus par nuitée.
+  - type: conc
+    titre: Réponse
+    texte: <mark>19 € de commission, 76 € encaissés ; 19 € gagnés en vente directe.</mark>
+- titre: Répondre à un avis
+  difficulte: 2
+  type: bac
+  enonce: 'Un client écrit : « Plat froid et 45 minutes d''attente. » Rédige les éléments clés d''une réponse.'
+  indice: Remercier, reconnaître, expliquer, inviter.
+  etapes:
+  - type: methode
+    titre: Remercier
+    texte: Merci d'avoir pris le temps de nous écrire.
+  - type: methode
+    titre: Reconnaître
+    texte: 'Nous sommes désolés : l''attente et la température du plat n''étaient pas à la hauteur.'
+  - type: methode
+    titre: Expliquer
+    texte: Nous avons renforcé l'équipe le samedi et contrôlons la température au passe.
+  - type: methode
+    titre: Inviter
+    texte: Nous serions heureux de vous accueillir à nouveau.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Réponse polie, personnalisée, qui reconnaît le problème et montre l'action corrective.</mark>
+- titre: Les faux avis
+  difficulte: 1
+  type: piege
+  enonce: Un gérant propose à ses amis de rédiger des avis cinq étoiles. Explique pourquoi c'est une erreur.
+  indice: Légal et réputation.
+  etapes:
+  - type: methode
+    titre: Loi
+    texte: C'est une pratique commerciale trompeuse, sanctionnée.
+  - type: methode
+    titre: Réputation
+    texte: Les plateformes détectent et suppriment ces avis ; la confiance des clients s'effondre.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>On encourage les vrais clients satisfaits à laisser un avis, on n'en fabrique pas.</mark>

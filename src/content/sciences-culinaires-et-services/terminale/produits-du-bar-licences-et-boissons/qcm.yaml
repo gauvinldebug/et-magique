@@ -1,0 +1,37 @@
+questions:
+- question: La licence IV permet de vendre…
+  choix:
+  - toutes les boissons
+  - seulement les boissons sans alcool
+  - seulement le vin
+  - seulement la bière
+  bonne: 0
+  explication: Licence.
+  revoir: cours
+- question: La distillation permet de…
+  choix:
+  - concentrer l'alcool
+  - sucrer une boisson
+  - faire des bulles
+  - colorer un vin
+  bonne: 0
+  explication: Fabrication.
+  revoir: cours
+- question: Le vin appartient au groupe…
+  choix:
+  - '3'
+  - '1'
+  - '4'
+  - '5'
+  bonne: 0
+  explication: Classement.
+  revoir: cours
+- question: Le permis d'exploitation s'obtient après…
+  choix:
+  - une formation obligatoire
+  - un concours national
+  - un tirage au sort
+  - un stage à l'étranger
+  bonne: 0
+  explication: Obligation.
+  revoir: cours

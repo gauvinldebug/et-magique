@@ -1,0 +1,67 @@
+exercices:
+- titre: Choisir la liaison
+  difficulte: 1
+  type: application
+  enonce: 'Quelle liaison pour : a) des repas cuisinés à 11 h et servis à midi dans une école voisine ; b) des repas cuisinés le lundi pour le mercredi ; c) des plats stockés plusieurs mois ?'
+  indice: Durée entre production et consommation.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Liaison chaude.
+  - type: methode
+    titre: b
+    texte: Liaison froide positive.
+  - type: methode
+    titre: c
+    texte: Liaison froide négative.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaude, froide positive, froide négative.</mark>
+- titre: Vérifier un refroidissement
+  difficulte: 2
+  type: methode
+  enonce: Un plat entre en cellule à +63 °C à 14 h 20. Il atteint +10 °C à cœur à 16 h 35. Le refroidissement est-il conforme ?
+  indice: Moins de 2 heures.
+  etapes:
+  - type: calcul
+    titre: Durée
+    texte: 'De 14 h 20 à 16 h 35 : 2 h 15.'
+  - type: methode
+    titre: Règle
+    texte: Le cœur doit passer de +63 °C à +10 °C en moins de 2 heures.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non conforme : 2 h 15 au lieu de 2 heures au plus ; il faut réduire l''épaisseur des bacs ou mieux charger la cellule.</mark>'
+- titre: Organiser une production différée
+  difficulte: 2
+  type: bac
+  enonce: Un traiteur prépare le vendredi un repas de mariage servi le samedi soir. Décris les étapes et les contrôles.
+  indice: De la cuisson au service.
+  etapes:
+  - type: methode
+    titre: Production
+    texte: Cuisson complète, conditionnement en bacs, refroidissement en cellule en moins de 2 h.
+  - type: methode
+    titre: Stockage
+    texte: Entre 0 et +3 °C, étiquetage avec date de fabrication et DLC, plat témoin.
+  - type: methode
+    titre: Service
+    texte: Transport frigorifique, remise à +63 °C en moins d'1 h sur place, relevés de températures.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Liaison froide positive avec relevés à chaque étape.</mark>
+- titre: Les restes remis au froid
+  difficulte: 2
+  type: piege
+  enonce: Après le service, un commis remet au froid un plat remis en température le matin pour le servir demain. Corrige.
+  indice: Une seule remise en température.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Un plat remis en température doit être consommé le jour même.
+  - type: methode
+    titre: Risque
+    texte: Un second cycle chaud-froid multiplie les passages dans la zone dangereuse.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le plat non consommé doit être jeté, pas refroidi une seconde fois.</mark>

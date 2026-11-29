@@ -1,0 +1,64 @@
+exercices:
+- titre: Calculer un rendement
+  difficulte: 1
+  type: application
+  enonce: On achète 5 kg de saumon entier ; après levée des filets, on obtient 2,6 kg de filets. Calcule le rendement.
+  indice: Net / brut.
+  etapes:
+  - type: calcul
+    titre: Rendement
+    texte: 2,6 / 5 = 0,52, soit 52 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le rendement est de 52 %.</mark>
+- titre: Poids brut à commander
+  difficulte: 2
+  type: methode
+  enonce: 'Il faut 60 portions de 150 g de filet de cabillaud. Le rendement est de 45 %. Quel poids brut commander ? Le cabillaud entier coûte 11 € le kilo : calcule le coût d''une portion.'
+  indice: Net / rendement.
+  etapes:
+  - type: calcul
+    titre: Poids net
+    texte: 60 × 0,150 = 9 kg.
+  - type: calcul
+    titre: Poids brut
+    texte: 9 / 0,45 = 20 kg.
+  - type: calcul
+    titre: Kilo net
+    texte: 11 / 0,45 ≈ 24,44 €.
+  - type: calcul
+    titre: Portion
+    texte: 0,150 × 24,44 ≈ 3,67 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Commander 20 kg ; une portion coûte environ 3,67 €.</mark>
+- titre: Fixer un prix
+  difficulte: 2
+  type: bac
+  enonce: Un dessert a un coût matière de 1,80 €. Le restaurant vise un ratio matière de 24 %. Calcule le prix HT et le prix TTC.
+  indice: PV HT = coût / ratio.
+  etapes:
+  - type: calcul
+    titre: Prix HT
+    texte: 1,80 / 0,24 = 7,50 €.
+  - type: calcul
+    titre: Prix TTC
+    texte: 7,50 × 1,10 = 8,25 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>7,50 € HT, soit 8,25 € TTC (TVA 10 %).</mark>
+- titre: Le poids brut
+  difficulte: 2
+  type: piege
+  enonce: Un élève calcule le coût de 200 g de filet de bœuf avec le prix brut de 30 € le kilo, soit 6 €. Le rendement est de 70 %. Corrige.
+  indice: Coût net.
+  etapes:
+  - type: calcul
+    titre: Kilo net
+    texte: 30 / 0,70 ≈ 42,86 €.
+  - type: calcul
+    titre: Coût réel
+    texte: 0,200 × 42,86 ≈ 8,57 €.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Le coût réel est d''environ 8,57 €, et non 6 € : il faut raisonner sur le poids net.</mark>'

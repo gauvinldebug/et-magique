@@ -1,0 +1,67 @@
+exercices:
+- titre: Nommer le phénomène
+  difficulte: 1
+  type: application
+  enonce: 'Nomme : a) une béchamel qui épaissit ; b) la croûte dorée d''un steak ; c) un concombre salé qui rend de l''eau ; d) une pomme coupée qui noircit.'
+  indice: Amidon, Maillard, osmose, enzymes.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Gélatinisation de l'amidon.
+  - type: methode
+    titre: b
+    texte: Réaction de Maillard.
+  - type: methode
+    titre: c
+    texte: Osmose.
+  - type: methode
+    titre: d
+    texte: Brunissement enzymatique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Gélatinisation, Maillard, osmose, brunissement enzymatique.</mark>
+- titre: Réduire une sauce
+  difficulte: 2
+  type: methode
+  enonce: On réduit 2 litres de fond de veau jusqu'à 0,5 litre. Quelle fraction de l'eau a été évaporée ? Par combien les arômes sont-ils concentrés (en supposant qu'ils ne s'évaporent pas) ?
+  indice: Volume final / initial.
+  etapes:
+  - type: calcul
+    titre: Évaporé
+    texte: 2 − 0,5 = 1,5 litre, soit 1,5 / 2 = 75 % du volume.
+  - type: calcul
+    titre: Concentration
+    texte: 2 / 0,5 = 4.
+  - type: conc
+    titre: Réponse
+    texte: <mark>75 % du volume évaporé ; les arômes sont environ 4 fois plus concentrés.</mark>
+- titre: Expliquer une cuisson
+  difficulte: 2
+  type: bac
+  enonce: Explique pourquoi on saisit un bœuf bourguignon avant de le mouiller et de le cuire longuement.
+  indice: Deux phénomènes.
+  etapes:
+  - type: methode
+    titre: Saisie
+    texte: 'Haute température et surface sèche : réaction de Maillard, arômes et couleur.'
+  - type: methode
+    titre: Cuisson longue
+    texte: 'En milieu humide, le collagène se transforme en gélatine : la viande devient tendre et la sauce nappante.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La saisie donne les arômes (Maillard), la cuisson longue l'attendrit (collagène en gélatine).</mark>
+- titre: La gelée qui ne prend pas
+  difficulte: 2
+  type: piege
+  enonce: Une gelée de fruits frais à la gélatine ne prend pas, avec du kiwi et de l'ananas crus. Explique et corrige.
+  indice: Enzymes.
+  etapes:
+  - type: methode
+    titre: Cause
+    texte: Le kiwi et l'ananas crus contiennent des enzymes qui découpent les protéines de la gélatine.
+  - type: methode
+    titre: Correction
+    texte: Cuire ou pocher ces fruits pour détruire les enzymes, ou utiliser de l'agar-agar.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les enzymes des fruits crus détruisent la gélatine : cuire les fruits ou changer de gélifiant.</mark>'
