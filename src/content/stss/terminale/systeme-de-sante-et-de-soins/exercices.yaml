@@ -1,0 +1,25 @@
+exercices:
+- titre: Classer des acteurs
+  difficulte: 1
+  type: application
+  enonce: 'Classe dans le système de soins ou dans le reste du système de santé : un infirmier libéral ; Santé publique France ; une clinique ; une ARS ; un EHPAD.'
+  indice: Produit-il des soins ?
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: 'Soins : infirmier, clinique. Système de santé plus large : Santé publique France (veille), ARS (pilotage), EHPAD (médico-social).'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le système de soins est une partie du système de santé.</mark>
+- titre: Accès aux soins
+  difficulte: 2
+  type: methode
+  enonce: Une personne sans couverture maladie se présente à l'hôpital. Quels dispositifs peuvent l'aider ?
+  indice: Dispositifs ciblés.
+  etapes:
+  - type: methode
+    titre: Dispositifs
+    texte: PASS de l'hôpital pour les soins immédiats et l'ouverture des droits ; selon sa situation, PUMa avec C2S, ou AME.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle est soignée via la PASS, puis ses droits sont ouverts pour qu'elle accède durablement aux soins.</mark>

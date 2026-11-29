@@ -1,0 +1,25 @@
+exercices:
+- titre: Choisir une méthode
+  difficulte: 1
+  type: application
+  enonce: Une association veut savoir pourquoi des familles n'utilisent pas l'épicerie solidaire du quartier. Quelle méthode privilégier ? Justifie.
+  indice: Mesurer ou comprendre ?
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: 'On cherche les raisons, les représentations (honte, horaires, méconnaissance) : il faut faire parler les personnes.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Méthode qualitative par entretiens semi-directifs, éventuellement complétée par un questionnaire.</mark>
+- titre: Construire un échantillon
+  difficulte: 2
+  type: methode
+  enonce: Un collège compte 60 % d'élèves demi-pensionnaires et 40 % d'externes. Comment construire par quotas un échantillon de 150 élèves ?
+  indice: Reproduire la structure.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 150 × 0,60 = 90 demi-pensionnaires ; 150 × 0,40 = 60 externes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Interroger 90 demi-pensionnaires et 60 externes pour respecter la structure du collège.</mark>

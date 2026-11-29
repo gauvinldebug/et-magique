@@ -1,0 +1,28 @@
+questions:
+- question: Le chef de file de l'action sociale est…
+  choix:
+  - le département
+  - l'État seul
+  - la région
+  - l'Union européenne
+  bonne: 0
+  explication: RSA, ASE, APA.
+  revoir: cours
+- question: Le 115 est…
+  choix:
+  - le numéro d'urgence sociale pour les sans-abri
+  - le numéro du SAMU
+  - le numéro des pompiers
+  - le numéro de la police
+  bonne: 0
+  explication: Géré par le SIAO.
+  revoir: cours
+- question: L'analyse des besoins sociaux est réalisée par…
+  choix:
+  - le CCAS
+  - l'OMS
+  - l'hôpital
+  - la CNAM
+  bonne: 0
+  explication: Obligation à chaque mandat.
+  revoir: cours

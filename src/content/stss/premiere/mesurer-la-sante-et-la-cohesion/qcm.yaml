@@ -1,0 +1,28 @@
+questions:
+- question: L'incidence mesure…
+  choix:
+  - les nouveaux cas sur une période
+  - tous les cas présents
+  - les décès seulement
+  - les guérisons
+  bonne: 0
+  explication: Nouveaux cas.
+  revoir: cours
+- question: L'IDH combine…
+  choix:
+  - espérance de vie, éducation et revenu
+  - pauvreté et chômage
+  - mortalité et natalité
+  - prévalence et incidence
+  bonne: 0
+  explication: Indicateur composite.
+  revoir: cours
+- question: Le gradient social de santé signifie…
+  choix:
+  - que la santé s'améliore à chaque échelon social
+  - que tous ont la même santé
+  - que les riches sont toujours malades
+  - que la santé ne dépend que des gènes
+  bonne: 0
+  explication: Progression régulière.
+  revoir: cours

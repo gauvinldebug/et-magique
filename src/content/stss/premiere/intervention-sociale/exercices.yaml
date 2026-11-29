@@ -1,0 +1,25 @@
+exercices:
+- titre: Mode d'intervention
+  difficulte: 1
+  type: application
+  enonce: 'Classe : un suivi budgétaire d''une famille par une CESF ; un groupe de parole pour aidants ; un projet de jardin partagé porté par les habitants.'
+  indice: Individuel, collectif, territorial.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: Une famille ; un groupe ; un quartier.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Individuel ; collectif ; territorial (développement social local).</mark>
+- titre: Participation
+  difficulte: 2
+  type: methode
+  enonce: Montre comment la loi du 2 janvier 2002 renforce la place des personnes accueillies dans un établissement social.
+  indice: Outils de la loi.
+  etapes:
+  - type: methode
+    titre: Outils
+    texte: Contrat de séjour individualisé, livret d'accueil, charte des droits, conseil de la vie sociale où siègent des usagers.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La personne est informée, signe un contrat adapté et participe aux décisions collectives.</mark>

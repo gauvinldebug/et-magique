@@ -1,0 +1,25 @@
+exercices:
+- titre: Distinguer
+  difficulte: 1
+  type: application
+  enonce: 'Classe chaque situation : un étudiant boursier entouré par sa famille ; un intérimaire aux revenus corrects mais aux missions irrégulières ; un homme sans domicile, sans droits ouverts et sans contact familial.'
+  indice: Précarité, pauvreté, exclusion.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Revenu faible mais liens solides ; instabilité sans manque de revenu ; cumul de ruptures.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pauvreté monétaire sans exclusion ; précarité ; exclusion.</mark>
+- titre: Reconnaissance d'un problème
+  difficulte: 2
+  type: methode
+  enonce: Explique comment le mal-logement est devenu un problème social reconnu, à partir de l'exemple de la loi DALO.
+  indice: Étapes de la reconnaissance.
+  etapes:
+  - type: methode
+    titre: Étapes
+    texte: Situation de personnes sans logement ; mobilisation associative très médiatisée (tentes du canal Saint-Martin) ; pression sur les pouvoirs publics ; vote de la loi DALO en 2007.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La mobilisation et la médiatisation ont transformé une situation ancienne en problème reconnu, avec une réponse juridique.</mark>

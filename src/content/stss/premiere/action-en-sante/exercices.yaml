@@ -1,0 +1,25 @@
+exercices:
+- titre: Classer des actions
+  difficulte: 1
+  type: application
+  enonce: 'Classe : la vaccination contre la rougeole ; la mammographie de dépistage ; la rééducation après un AVC ; l''aménagement de pistes cyclables.'
+  indice: Prévention ou promotion ?
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: Avant la maladie ; dépistage précoce ; après la maladie ; action sur l'environnement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Prévention primaire ; secondaire ; tertiaire ; promotion de la santé.</mark>
+- titre: Droits du patient
+  difficulte: 2
+  type: methode
+  enonce: Un patient refuse une opération proposée par son chirurgien. Que prévoit la loi ?
+  indice: Consentement.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: La loi du 4 mars 2002 impose le consentement libre et éclairé ; le médecin doit informer des conséquences et respecter la décision.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le médecin informe et cherche à convaincre, mais ne peut pas opérer sans le consentement du patient.</mark>

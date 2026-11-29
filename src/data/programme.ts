@@ -1169,4 +1169,26 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'eau-sols-et-ressources', titre: 'Comment gérer de façon responsable l\'eau et les sols ?' },
     ],
   },
+  'stss': {
+    premiere: [
+      { slug: 'la-sante-et-ses-approches', titre: 'Qu\'est-ce que la santé ?' },
+      { slug: 'bien-etre-et-cohesion-sociale', titre: 'Qu\'est-ce que le bien-être et la cohésion sociale ?' },
+      { slug: 'mesurer-la-sante-et-la-cohesion', titre: 'Comment mesurer l\'état de santé, le bien-être et la cohésion sociale ?' },
+      { slug: 'determinants-et-problemes-de-sante', titre: 'Comment émerge un problème de santé ?' },
+      { slug: 'emergence-des-problemes-sociaux', titre: 'Comment émerge un problème social ?' },
+      { slug: 'principes-de-la-protection-sociale', titre: 'Qu\'est-ce que la protection sociale ?' },
+      { slug: 'organisation-de-la-protection-sociale', titre: 'Comment le système de protection sociale est-il organisé ?' },
+      { slug: 'action-en-sante', titre: 'Quelle action en santé pour agir sur les déterminants ?' },
+      { slug: 'intervention-sociale', titre: 'Quelles interventions pour agir sur les problèmes sociaux ?' },
+      { slug: 'recherche-documentaire', titre: 'Comment mener une recherche documentaire en santé-social ?' },
+      { slug: 'demarche-d-etude', titre: 'Comment les études contribuent-elles à la connaissance d\'une population ?' },
+    ],
+    terminale: [
+      { slug: 'politique-de-sante', titre: 'Comment se construit une politique de santé ?' },
+      { slug: 'systeme-de-sante-et-de-soins', titre: 'Comment le système de santé répond-il aux besoins ?' },
+      { slug: 'politiques-sociales', titre: 'Comment se construit une politique sociale ?' },
+      { slug: 'action-sociale-et-dispositifs', titre: 'Comment l\'action sociale met-elle en œuvre les politiques sociales ?' },
+      { slug: 'demarche-de-projet', titre: 'Comment mettre en place un projet en santé ou en social ?' },
+    ],
+  },
 };

@@ -1,0 +1,28 @@
+questions:
+- question: L'organisme local de la branche famille est…
+  choix:
+  - la CAF
+  - la CPAM
+  - la CARSAT
+  - l'URSSAF
+  bonne: 0
+  explication: Caisse d'allocations familiales.
+  revoir: cours
+- question: La PUMa garantit la prise en charge des frais de santé…
+  choix:
+  - à toute personne résidant en France de façon stable et régulière
+  - aux seuls salariés
+  - aux seuls retraités
+  - aux seuls étudiants
+  bonne: 0
+  explication: Principe d'universalité.
+  revoir: cours
+- question: L'aide sociale est dite subsidiaire car…
+  choix:
+  - elle intervient en dernier recours
+  - elle est versée en premier
+  - elle est privée
+  - elle est facultative pour tous
+  bonne: 0
+  explication: Après les autres droits.
+  revoir: cours

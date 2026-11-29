@@ -1,0 +1,37 @@
+exercices:
+- titre: Calculer un taux
+  difficulte: 1
+  type: application
+  enonce: Une région de 2 millions d'habitants enregistre 18 000 décès dans l'année. Calcule le taux brut de mortalité pour 1 000 habitants.
+  indice: Décès ÷ population × 1 000.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 18 000 ÷ 2 000 000 × 1 000 = 9.
+  - type: conc
+    titre: Réponse
+    texte: <mark>9 décès pour 1 000 habitants.</mark>
+- titre: Critiquer une comparaison
+  difficulte: 2
+  type: methode
+  enonce: La région A a un taux brut de mortalité de 11 ‰, la région B de 8 ‰. Peut-on conclure que la santé est moins bonne en A ?
+  indice: Structure par âge.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Si A a beaucoup plus de personnes âgées, son taux brut est plus élevé sans que la santé y soit moins bonne.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : il faut comparer des taux standardisés sur l''âge.</mark>'
+- titre: Prévalence et incidence
+  difficulte: 2
+  type: methode
+  enonce: La prévalence d'une maladie chronique augmente alors que son incidence reste stable. Propose une explication.
+  indice: Durée de la maladie.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: Si les malades vivent plus longtemps grâce aux traitements, ils restent comptés plus longtemps.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les traitements allongent la survie : plus de malades présents, sans plus de nouveaux cas.</mark>'

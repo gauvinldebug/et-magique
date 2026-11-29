@@ -1,0 +1,25 @@
+exercices:
+- titre: Identifier des échelons
+  difficulte: 1
+  type: application
+  enonce: 'Associe chaque acteur à son échelon : OMS ; ARS Occitanie ; Parlement ; mairie de Lille.'
+  indice: Du mondial au local.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: Mondial ; régional ; national ; local.
+  - type: conc
+    titre: Réponse
+    texte: <mark>International, régional, national, local.</mark>
+- titre: Démocratie sanitaire
+  difficulte: 2
+  type: methode
+  enonce: Montre que les usagers participent à la politique de santé.
+  indice: Instances et représentants.
+  etapes:
+  - type: methode
+    titre: Exemples
+    texte: Ils siègent à la Conférence nationale de santé et dans les CRSA, sont représentés dans les commissions des usagers des hôpitaux, s'organisent en associations agréées.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La démocratie sanitaire donne aux usagers une voix à tous les échelons, de l'établissement à la région et à l'État.</mark>
