@@ -1,0 +1,46 @@
+exercices:
+- titre: Choisir un type
+  difficulte: 1
+  type: application
+  enonce: 'Donne le type adapté : nombre de passages devant un capteur ; état d''un interrupteur ; tension mesurée ; nom d''une salle.'
+  indice: Entier, booléen, flottant, chaîne.
+  etapes:
+  - type: methode
+    titre: Types
+    texte: 'Passages : entier ; interrupteur : booléen ; tension : flottant ; salle : chaîne.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Entier, booléen, flottant, chaîne.</mark>
+- titre: Trouver l'erreur
+  difficulte: 2
+  type: piege
+  enonce: 'Ce code doit afficher « Trop chaud » au-delà de 30 °C : `if t = 30: print("Trop chaud")`. Relève deux problèmes et corrige.'
+  indice: Opérateur et logique du seuil.
+  etapes:
+  - type: methode
+    titre: Syntaxe
+    texte: '= est une affectation : il faut une comparaison.'
+  - type: methode
+    titre: Logique
+    texte: 'Une égalité exacte ne détecte pas 30,4 °C : il faut un seuil.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>if t > 30: print("Trop chaud")</mark>'
+- titre: Moyenne glissante
+  difficulte: 2
+  type: bac
+  enonce: Pour lisser un capteur bruité, on garde les 5 dernières mesures dans une liste et on affiche leur moyenne. Écris l'algorithme en langage naturel.
+  indice: Ajouter, retirer la plus ancienne, calculer.
+  etapes:
+  - type: methode
+    titre: Mémoriser
+    texte: Lire une mesure et l'ajouter à la fin de la liste.
+  - type: methode
+    titre: Limiter
+    texte: Si la liste a plus de 5 éléments, retirer le premier.
+  - type: methode
+    titre: Calculer
+    texte: Moyenne = somme de la liste divisée par sa longueur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ajouter, tronquer à 5, moyenner, recommencer à chaque tour de boucle.</mark>

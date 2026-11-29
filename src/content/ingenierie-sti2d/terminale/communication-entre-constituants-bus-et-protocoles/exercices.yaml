@@ -1,0 +1,52 @@
+exercices:
+- titre: Lire une trame
+  difficulte: 2
+  type: methode
+  enonce: On reçoit en 8N1 la suite 0 10110010 1, les données envoyées bit de poids faible en premier. Quelle valeur décimale est transmise ?
+  indice: Retire start et stop, puis remets les bits dans l'ordre.
+  etapes:
+  - type: methode
+    titre: Données
+    texte: 'Bits reçus : 1 0 1 1 0 0 1 0 (poids faible d''abord).'
+  - type: calcul
+    titre: Ordre normal
+    texte: 0100 1101₂.
+  - type: calcul
+    titre: Valeur
+    texte: 64 + 8 + 4 + 1 = 77.
+  - type: conc
+    titre: Réponse
+    texte: <mark>77, soit le caractère « M » en ASCII.</mark>
+- titre: TCP ou UDP
+  difficulte: 1
+  type: application
+  enonce: 'Choisis le protocole : (a) mise à jour du logiciel d''une borne ; (b) flux vidéo en direct d''une caméra de surveillance ; (c) envoi d''une commande d''ouverture de porte qui doit être confirmée.'
+  indice: Fiabilité ou rapidité ?
+  etapes:
+  - type: methode
+    titre: (a)
+    texte: 'TCP : le fichier doit arriver intact.'
+  - type: methode
+    titre: (b)
+    texte: 'UDP : une image perdue n''est pas grave, la latence oui.'
+  - type: methode
+    titre: (c)
+    texte: 'TCP : on veut l''accusé de réception.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>TCP, UDP, TCP.</mark>
+- titre: Bit de parité
+  difficulte: 2
+  type: piege
+  enonce: 'En parité paire, on envoie 1011001 suivi d''un bit de parité. Quel est ce bit ? Le récepteur reçoit 1001001 avec ce même bit : que conclut-il ?'
+  indice: Compte les 1.
+  etapes:
+  - type: calcul
+    titre: Envoi
+    texte: '1011001 contient quatre 1 : bit de parité 0.'
+  - type: calcul
+    titre: Réception
+    texte: '1001001 contient trois 1, plus 0 : total impair.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Bit 0 ; à la réception, la parité est fausse : une erreur est détectée, mais on ne sait pas quel bit corriger.</mark>'

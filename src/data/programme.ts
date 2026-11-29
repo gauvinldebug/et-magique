@@ -1312,5 +1312,18 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'comportement-energetique-et-rendement', titre: 'Où passe l\'énergie dans un produit, et combien en perd-on ?' },
       { slug: 'structures-enveloppes-et-assemblages', titre: 'Comment un ouvrage ou un produit tient-il debout et se protège-t-il ?' },
     ],
+    terminale: [
+      { slug: 'maquette-numerique-et-representations', titre: 'Comment représenter un produit avant qu\'il existe ?' },
+      { slug: 'choix-des-materiaux-et-des-constituants', titre: 'Comment choisir le bon matériau et le bon composant ?' },
+      { slug: 'reseaux-intelligents-et-distribution-d-energie', titre: 'Comment les réseaux d\'énergie deviennent-ils intelligents ?' },
+      { slug: 'conception-bioclimatique-et-efficacite-energetique', titre: 'Comment concevoir un bâtiment qui consomme peu d\'énergie ?' },
+      { slug: 'regulation-et-asservissement', titre: 'Comment un système garde-t-il la valeur qu\'on lui demande ?' },
+      { slug: 'representation-et-description-de-l-information', titre: 'Comment décrire une information et le comportement d\'un système ?' },
+      { slug: 'communication-entre-constituants-bus-et-protocoles', titre: 'Comment les constituants d\'un produit dialoguent-ils entre eux ?' },
+      { slug: 'programmation-d-une-application', titre: 'Comment écrire le programme qui fait vivre un produit ?' },
+      { slug: 'constituants-de-puissance-et-stockage', titre: 'Comment choisir les constituants qui convertissent, adaptent et stockent l\'énergie ?' },
+      { slug: 'prototypage-essais-et-validation', titre: 'Comment vérifier qu\'un prototype tient ses promesses ?' },
+      { slug: 'fondations-porteurs-et-conception-des-ouvrages', titre: 'Comment concevoir la structure d\'un bâtiment, des fondations au toit ?' },
+    ],
   },
 };

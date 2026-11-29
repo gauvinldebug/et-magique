@@ -1,0 +1,28 @@
+questions:
+- question: Pour une pièce légère et rigide, on cherche un grand rapport…
+  choix:
+  - E/ρ
+  - ρ/E
+  - E × ρ
+  - Re × ρ
+  bonne: 0
+  explication: Rigidité par unité de masse.
+  revoir: cours
+- question: Dans une matrice multicritère, la note finale est…
+  choix:
+  - la somme des notes multipliées par les poids
+  - la note la plus haute
+  - le produit des poids
+  - la moyenne des poids
+  bonne: 0
+  explication: Somme pondérée.
+  revoir: cours
+- question: Une unité de traitement avec système d'exploitation et caméra, c'est plutôt…
+  choix:
+  - un nano-ordinateur
+  - un capteur
+  - un relais
+  - un microcontrôleur 8 bits
+  bonne: 0
+  explication: 'Exemple : Raspberry Pi.'
+  revoir: cours

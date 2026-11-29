@@ -1,0 +1,46 @@
+exercices:
+- titre: Pertes en ligne
+  difficulte: 2
+  type: methode
+  enonce: Une ligne de 2 Ω transporte 500 kW. Calcule les pertes sous 10 kV puis sous 20 kV.
+  indice: I = P/U, puis R·I².
+  etapes:
+  - type: calcul
+    titre: 10 kV
+    texte: I = 50 A ; pertes = 2 × 2 500 = 5 000 W.
+  - type: calcul
+    titre: 20 kV
+    texte: I = 25 A ; pertes = 2 × 625 = 1 250 W.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>5 kW puis 1,25 kW : doubler la tension divise les pertes par 4.</mark>'
+- titre: Maillé ou étoile
+  difficulte: 1
+  type: application
+  enonce: Un hôpital doit être alimenté sans interruption. Faut-il le raccorder par une seule ligne (étoile) ou par deux lignes venant de postes différents ? Pourquoi ?
+  indice: Pense à la panne d'une branche.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Avec une seule ligne, une panne coupe l'hôpital.
+  - type: methode
+    titre: Solution
+    texte: Deux arrivées indépendantes (structure maillée), plus un groupe électrogène de secours.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Double raccordement : la redondance assure la continuité du service.</mark>'
+- titre: Rendement de cogénération
+  difficulte: 2
+  type: bac
+  enonce: Une installation brûle du gaz pour 1 000 kW de puissance absorbée. Elle produit 350 kW électriques et récupère 480 kW de chaleur. Calcule le rendement électrique et le rendement global.
+  indice: Rendement global = (électricité + chaleur utile) / absorbé.
+  etapes:
+  - type: calcul
+    titre: Électrique
+    texte: 350 / 1 000 = 35 %.
+  - type: calcul
+    titre: Global
+    texte: (350 + 480) / 1 000 = 83 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>35 % électrique mais 83 % global grâce à la chaleur récupérée.</mark>

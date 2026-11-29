@@ -1,0 +1,43 @@
+exercices:
+- titre: Semelle filante
+  difficulte: 2
+  type: methode
+  enonce: Un mur transmet 80 kN par mètre de longueur. Le sol porte 160 kPa. Quelle largeur minimale de semelle filante faut-il ?
+  indice: Raisonne sur 1 m de longueur.
+  etapes:
+  - type: calcul
+    titre: Surface par mètre
+    texte: 80 000 / 160 000 = 0,5 m² par mètre.
+  - type: calcul
+    titre: Largeur
+    texte: 0,5 m² ÷ 1 m = 0,5 m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une semelle d'au moins 50 cm de large.</mark>
+- titre: Prédimensionner une dalle
+  difficulte: 1
+  type: application
+  enonce: Une dalle en béton armé franchit 5 m entre deux murs. Donne un ordre de grandeur de son épaisseur avec le ratio 1/25.
+  indice: Épaisseur ≈ portée / 25.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 5 / 25 = 0,20 m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 20 cm, à vérifier ensuite par le calcul.</mark>
+- titre: Choisir une fondation
+  difficulte: 2
+  type: bac
+  enonce: Une étude de sol indique 4 m d'argile molle sur une couche de calcaire résistant. Quel type de fondation proposer pour un immeuble de quatre étages ? Justifie.
+  indice: Où se trouve le bon sol ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le bon sol est à 4 m de profondeur ; l'argile molle tasserait sous des semelles.
+  - type: methode
+    titre: Choix
+    texte: Des pieux qui traversent l'argile et s'ancrent dans le calcaire.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Fondations profondes sur pieux ancrés dans le calcaire.</mark>

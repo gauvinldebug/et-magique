@@ -1,0 +1,28 @@
+questions:
+- question: Un fichier STL sert surtout à…
+  choix:
+  - l'impression 3D
+  - la découpe laser 2D
+  - la programmation d'un microcontrôleur
+  - le schéma électrique
+  bonne: 0
+  explication: Format de maillage de surface.
+  revoir: cours
+- question: Dans un protocole d'essai, on fait varier…
+  choix:
+  - un seul paramètre à la fois
+  - tous les paramètres ensemble
+  - aucun paramètre
+  - seulement la couleur
+  bonne: 0
+  explication: Pour isoler son influence.
+  revoir: cours
+- question: Vérifier un prototype, c'est contrôler qu'il…
+  choix:
+  - respecte les spécifications
+  - est joli
+  - coûte cher
+  - a été simulé
+  bonne: 0
+  explication: La validation porte sur le besoin.
+  revoir: cours

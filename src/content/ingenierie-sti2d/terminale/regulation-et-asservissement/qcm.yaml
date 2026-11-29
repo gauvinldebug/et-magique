@@ -1,0 +1,28 @@
+questions:
+- question: Dans une boucle fermée, le comparateur calcule…
+  choix:
+  - l'écart entre consigne et mesure
+  - la puissance absorbée
+  - le rendement
+  - la consigne
+  bonne: 0
+  explication: Écart = consigne − mesure.
+  revoir: cours
+- question: Maintenir une serre à 22 °C malgré le vent, c'est…
+  choix:
+  - une régulation
+  - un asservissement
+  - une boucle ouverte
+  - un codage
+  bonne: 0
+  explication: Consigne fixe, perturbations à rejeter.
+  revoir: cours
+- question: Un gain proportionnel trop élevé peut provoquer…
+  choix:
+  - des oscillations ou une instabilité
+  - une erreur plus grande
+  - un système plus lent
+  - la disparition du capteur
+  bonne: 0
+  explication: Le système sur-réagit.
+  revoir: cours

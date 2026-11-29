@@ -1,0 +1,49 @@
+exercices:
+- titre: Choisir un moyen
+  difficulte: 1
+  type: application
+  enonce: 'Quel moyen de prototypage choisir pour : (a) un boîtier de forme arrondie ; (b) une façade plane percée en contreplaqué ; (c) une petite pièce en aluminium ?'
+  indice: Ajout, découpe 2D, enlèvement.
+  etapes:
+  - type: methode
+    titre: (a)
+    texte: Impression 3D.
+  - type: methode
+    titre: (b)
+    texte: Découpe laser.
+  - type: methode
+    titre: (c)
+    texte: Fraisage numérique ou coulage d'alliage.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Impression 3D, découpe laser, fraisage (ou coulage).</mark>
+- titre: Conformité d'une mesure
+  difficulte: 2
+  type: methode
+  enonce: Un moteur doit avoir un rendement d'au moins 80 %. On mesure 81 % ± 2 %. Le moteur est-il conforme ?
+  indice: Regarde tout l'intervalle.
+  etapes:
+  - type: calcul
+    titre: Intervalle
+    texte: De 79 % à 83 %.
+  - type: methode
+    titre: Analyse
+    texte: L'intervalle chevauche la limite de 80 %.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>On ne peut pas conclure : il faut une mesure plus précise.</mark>'
+- titre: Écart simulation-mesure
+  difficulte: 2
+  type: bac
+  enonce: La simulation prévoit une autonomie de 3 h 00 pour un drone. Le prototype tient 2 h 30. Calcule l'écart relatif et propose deux causes possibles.
+  indice: Convertis en minutes.
+  etapes:
+  - type: calcul
+    titre: Écart
+    texte: (180 − 150) / 150 = 20 %.
+  - type: methode
+    titre: Causes
+    texte: Masse réelle supérieure, rendement des hélices ou de la batterie surestimé, vent pendant l'essai.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>20 % d''écart : on vérifie la masse et les rendements, puis on recale le modèle.</mark>'

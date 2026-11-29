@@ -1,0 +1,46 @@
+exercices:
+- titre: Ouverte ou fermée
+  difficulte: 1
+  type: application
+  enonce: 'Classe : arrosage programmé 10 minutes chaque soir ; climatisation avec sonde ; lave-linge à durée fixe ; éclairage public qui s''allume selon la luminosité mesurée.'
+  indice: Y a-t-il une mesure du résultat ?
+  etapes:
+  - type: methode
+    titre: Ouverte
+    texte: Arrosage programmé, lave-linge à durée fixe.
+  - type: methode
+    titre: Fermée
+    texte: Climatisation avec sonde, éclairage commandé par un capteur de luminosité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux boucles ouvertes, deux boucles fermées.</mark>
+- titre: Hystérésis d'un thermostat
+  difficulte: 2
+  type: methode
+  enonce: Un chauffe-eau a une consigne de 55 °C et une hystérésis de ± 3 °C. À quelles températures la résistance s'allume-t-elle et se coupe-t-elle ? Pourquoi ne pas mettre ± 0,1 °C ?
+  indice: Seuils bas et haut.
+  etapes:
+  - type: calcul
+    titre: Seuils
+    texte: Allumage à 52 °C, coupure à 58 °C.
+  - type: methode
+    titre: Pourquoi
+    texte: Avec ± 0,1 °C, le relais commuterait sans cesse et s'userait vite.
+  - type: conc
+    titre: Réponse
+    texte: <mark>52 °C et 58 °C ; l'hystérésis protège le relais.</mark>
+- titre: Lire une réponse
+  difficulte: 2
+  type: bac
+  enonce: Une température passe d'une consigne de 20 à 60 °C. Elle monte jusqu'à 66 °C puis se stabilise à 60 °C. Calcule le dépassement et l'erreur statique.
+  indice: Dépassement = (max − final)/(final − initial).
+  etapes:
+  - type: calcul
+    titre: Dépassement
+    texte: (66 − 60) / (60 − 20) = 15 %.
+  - type: calcul
+    titre: Erreur
+    texte: 60 − 60 = 0.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Dépassement de 15 %, erreur statique nulle.</mark>

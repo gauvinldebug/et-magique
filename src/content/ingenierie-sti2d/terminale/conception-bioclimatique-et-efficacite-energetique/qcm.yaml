@@ -1,0 +1,28 @@
+questions:
+- question: Un mur isole mieux quand…
+  choix:
+  - sa résistance R est grande
+  - son coefficient U est grand
+  - son épaisseur est faible
+  - sa conductivité λ est grande
+  bonne: 0
+  explication: U = 1/R doit être petit.
+  revoir: cours
+- question: Les déperditions à travers une paroi valent…
+  choix:
+  - U × S × ΔT
+  - R × S × ΔT
+  - λ × e
+  - S / ΔT
+  bonne: 0
+  explication: Flux en watts.
+  revoir: cours
+- question: Pour capter le soleil d'hiver en France, on place les grandes baies…
+  choix:
+  - au sud
+  - au nord
+  - sous terre
+  - uniquement à l'est
+  bonne: 0
+  explication: Le soleil d'hiver est bas, au sud.
+  revoir: cours

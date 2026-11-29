@@ -1,0 +1,43 @@
+exercices:
+- titre: Indice de légèreté
+  difficulte: 1
+  type: application
+  enonce: Un titane a E = 110 GPa et ρ = 4 500 kg/m³. Calcule E/ρ et compare-le à l'acier (27 MN·m/kg).
+  indice: Convertis E en Pa.
+  etapes:
+  - type: calcul
+    titre: Indice
+    texte: 110 × 10⁹ / 4 500 ≈ 24 × 10⁶ N·m/kg, soit 24 MN·m/kg.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>24 MN·m/kg : pas mieux que l''acier pour ce critère ; son intérêt est ailleurs (corrosion, résistance).</mark>'
+- titre: Matrice d'un capteur
+  difficulte: 2
+  type: methode
+  enonce: 'Deux capteurs de présence : X (coût 4, fiabilité 5, consommation 3) et Y (coût 5, fiabilité 3, consommation 4). Poids : coût 20 %, fiabilité 50 %, consommation 30 %. Lequel choisir ?'
+  indice: Somme des notes pondérées.
+  etapes:
+  - type: calcul
+    titre: X
+    texte: 0,2 × 4 + 0,5 × 5 + 0,3 × 3 = 4,2.
+  - type: calcul
+    titre: Y
+    texte: 0,2 × 5 + 0,5 × 3 + 0,3 × 4 = 3,7.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Capteur X (4,2 contre 3,7), grâce à sa fiabilité qui pèse lourd.</mark>
+- titre: Unité de traitement
+  difficulte: 2
+  type: bac
+  enonce: Pour une ruche connectée qui mesure son poids et sa température toutes les 10 minutes et les envoie par Wi-Fi, sur batterie, quelle unité de traitement choisir ? Justifie.
+  indice: Pense consommation et communication.
+  etapes:
+  - type: methode
+    titre: Besoin
+    texte: Peu de données, calcul léger, communication Wi-Fi, autonomie sur batterie.
+  - type: methode
+    titre: Choix
+    texte: Module connecté à microcontrôleur avec Wi-Fi intégré et mode veille profonde.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Un module connecté de type ESP32 : Wi-Fi intégré, faible consommation, assez puissant.</mark>'
