@@ -1,0 +1,25 @@
+exercices:
+- titre: Universel ou catégoriel
+  difficulte: 1
+  type: application
+  enonce: 'Classe : allocations familiales ; allocation personnalisée d''autonomie ; RSA ; école gratuite.'
+  indice: Pour tous ou pour un public ?
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: Toutes les familles avec au moins deux enfants ; personnes âgées dépendantes ; personnes aux faibles ressources ; tous les enfants.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Universelle ; catégorielle ; catégorielle (sous condition de ressources) ; universelle.</mark>
+- titre: Évolution de la place de l'usager
+  difficulte: 2
+  type: methode
+  enonce: Montre comment la place de l'usager a évolué dans les politiques sociales.
+  indice: Avant / après 2002.
+  etapes:
+  - type: methode
+    titre: Comparaison
+    texte: Autrefois assisté sans droits ; depuis 2002, sujet de droits, contrat individualisé, participation au conseil de la vie sociale ; aujourd'hui personnes concernées associées à l'élaboration des politiques.
+  - type: conc
+    titre: Réponse
+    texte: <mark>On est passé d'une logique d'assistance à une logique de droits et de participation.</mark>

@@ -1,0 +1,28 @@
+questions:
+- question: Le médecin traitant a été instauré en…
+  choix:
+  - '2004'
+  - '1945'
+  - '2016'
+  - '1902'
+  bonne: 0
+  explication: Parcours de soins coordonnés.
+  revoir: cours
+- question: La Sécurité sociale finance environ…
+  choix:
+  - 80 % de la consommation de soins
+  - 100 %
+  - 50 %
+  - 20 %
+  bonne: 0
+  explication: 'Le reste : complémentaires et ménages.'
+  revoir: cours
+- question: Les PASS permettent…
+  choix:
+  - l'accès aux soins des personnes sans couverture
+  - le paiement des retraites
+  - la vaccination obligatoire
+  - la formation des médecins
+  bonne: 0
+  explication: Permanences d'accès aux soins de santé.
+  revoir: cours

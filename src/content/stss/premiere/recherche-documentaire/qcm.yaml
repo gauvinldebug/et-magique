@@ -1,0 +1,28 @@
+questions:
+- question: L'opérateur OU dans une requête…
+  choix:
+  - élargit la recherche
+  - la restreint
+  - exclut un terme
+  - n'a aucun effet
+  bonne: 0
+  explication: L'un ou l'autre terme.
+  revoir: cours
+- question: La DREES est…
+  choix:
+  - un service statistique du ministère chargé de la santé et des solidarités
+  - une association caritative
+  - un hôpital
+  - une mutuelle
+  bonne: 0
+  explication: Producteur de données.
+  revoir: cours
+- question: Un critère de fiabilité d'une source est…
+  choix:
+  - l'identification de l'auteur
+  - la couleur du site
+  - le nombre d'images
+  - la longueur du texte
+  bonne: 0
+  explication: Qui parle ?
+  revoir: cours

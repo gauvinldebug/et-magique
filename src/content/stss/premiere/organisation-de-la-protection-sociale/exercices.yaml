@@ -1,0 +1,25 @@
+exercices:
+- titre: Calculer un reste à charge
+  difficulte: 2
+  type: application
+  enonce: Une consultation à 30 € est remboursée à 70 % par l'Assurance maladie, moins 2 € de participation forfaitaire. La mutuelle rembourse le ticket modérateur. Que paie finalement le patient ?
+  indice: Calcule d'abord la part Sécurité sociale.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Sécurité sociale : 0,70 × 30 − 2 = 19 € ; ticket modérateur : 30 × 0,30 = 9 €, pris par la mutuelle ; reste 30 − 19 − 9 = 2 €.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le patient paie 2 €, la participation forfaitaire non remboursable.</mark>
+- titre: Identifier un caractère
+  difficulte: 1
+  type: application
+  enonce: 'Indique si chaque intervention est complémentaire, subsidiaire ou supplémentaire : la mutuelle après la CPAM ; le RSA quand il n''y a plus de droits au chômage ; une option de surcomplémentaire dentaire.'
+  indice: Ordre et nature de l'intervention.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Même risque, en complément ; dernier recours ; au-delà des garanties.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Complémentaire ; subsidiaire ; supplémentaire.</mark>

@@ -1,0 +1,25 @@
+exercices:
+- titre: Identifier une technique
+  difficulte: 1
+  type: application
+  enonce: 'Pour chaque prestation, indique la technique : pension de retraite ; RSA ; remboursement d''une consultation pour une personne sans emploi.'
+  indice: Cotisation, ressources, résidence.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: 'Retraite : cotisations ; RSA : condition de ressources ; remboursement : résidence.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Assurance ; assistance ; protection universelle.</mark>
+- titre: Comparer deux modèles
+  difficulte: 2
+  type: methode
+  enonce: Compare le modèle bismarckien et le modèle beveridgien selon trois critères.
+  indice: Bénéficiaires, financement, prestations.
+  etapes:
+  - type: methode
+    titre: Comparaison
+    texte: 'Bismarck : travailleurs, cotisations, prestations liées au salaire. Beveridge : toute la population, impôt, prestations uniformes.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le premier repose sur le travail et la contributivité, le second sur la citoyenneté et l'universalité.</mark>

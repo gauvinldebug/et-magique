@@ -1,0 +1,25 @@
+exercices:
+- titre: Instances de socialisation
+  difficulte: 1
+  type: application
+  enonce: Cite deux instances de socialisation primaire et deux de socialisation secondaire, avec un exemple de norme transmise.
+  indice: Enfance / vie adulte.
+  etapes:
+  - type: methode
+    titre: Exemples
+    texte: Famille (se laver les mains avant de manger), école (lever la main pour parler) ; travail (horaires, règles de sécurité), amis (façons de s'habiller).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Primaire : famille, école ; secondaire : travail, pairs.</mark>'
+- titre: Normes et santé
+  difficulte: 2
+  type: methode
+  enonce: Montre comment les normes d'un groupe d'adolescents peuvent influencer leur consommation d'alcool et ce qu'il faut en déduire pour une action de prévention.
+  indice: Appartenance au groupe.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Boire peut être une norme de fête, un signe d'appartenance ; refuser expose au rejet.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La prévention doit travailler sur les normes du groupe (pairs relais, alternatives festives) et pas seulement informer sur les risques.</mark>

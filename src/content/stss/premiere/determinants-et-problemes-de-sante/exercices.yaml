@@ -1,0 +1,25 @@
+exercices:
+- titre: Classer des déterminants
+  difficulte: 1
+  type: application
+  enonce: 'Classe : pollution de l''air, sédentarité, hérédité, renoncement aux soins pour raisons financières, chômage.'
+  indice: Cinq catégories.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: Environnemental ; comportemental ; biologique ; système de soins (accès) ; social.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque facteur relève d'une catégorie différente du modèle des déterminants.</mark>
+- titre: Analyser une crise
+  difficulte: 2
+  type: methode
+  enonce: Montre que la canicule de 2003 a été une crise sanitaire.
+  indice: Composantes d'une crise.
+  etapes:
+  - type: methode
+    titre: Composantes
+    texte: Événement brutal, environ 15 000 décès en excès, hôpitaux et pompes funèbres débordés, forte médiatisation, mise en cause des pouvoirs publics.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ampleur, désorganisation et retentissement politique en font une crise, à l'origine du plan canicule.</mark>

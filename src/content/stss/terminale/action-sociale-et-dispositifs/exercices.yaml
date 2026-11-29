@@ -1,0 +1,25 @@
+exercices:
+- titre: Analyser un dispositif
+  difficulte: 2
+  type: methode
+  enonce: 'Présente le SIAO selon : public, missions, acteurs.'
+  indice: Grille d'analyse d'un dispositif.
+  etapes:
+  - type: methode
+    titre: Grille
+    texte: 'Public : personnes sans abri ou mal logées. Missions : centraliser les demandes, connaître les places, orienter, coordonner. Acteurs : État, associations gestionnaires, 115, maraudes, bailleurs.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le SIAO coordonne l'hébergement et l'accès au logement à l'échelle du département.</mark>
+- titre: Intérêt du diagnostic
+  difficulte: 1
+  type: application
+  enonce: Pourquoi un CCAS doit-il réaliser une analyse des besoins sociaux avant de créer un service ?
+  indice: Adapter l'offre.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: Pour connaître la population, repérer les besoins non couverts et éviter les doublons avec l'existant.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le diagnostic garantit que le service répond à un besoin réel du territoire.</mark>

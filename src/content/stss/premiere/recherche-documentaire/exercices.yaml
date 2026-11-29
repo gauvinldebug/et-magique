@@ -1,0 +1,25 @@
+exercices:
+- titre: Construire une requête
+  difficulte: 1
+  type: application
+  enonce: Construis une requête pour trouver des documents sur le renoncement aux soins des étudiants pour raisons financières.
+  indice: Synonymes et opérateurs.
+  etapes:
+  - type: methode
+    titre: Requête
+    texte: (« renoncement aux soins » OU « non-recours aux soins ») ET (étudiant OU « jeunes adultes ») ET (financier OU coût).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Combiner ET entre les idées, OU entre les synonymes, guillemets pour les expressions.</mark>
+- titre: Évaluer une source
+  difficulte: 2
+  type: methode
+  enonce: Un blog anonyme affirme que « 80 % des jeunes ne mangent jamais de légumes », sans source. Que penser de cette information ?
+  indice: Critères de fiabilité.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Auteur inconnu, pas de date, pas de source, chiffre invérifiable ; à comparer avec les enquêtes de Santé publique France.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Information non fiable en l''état : on ne la retient pas sans confirmation par une source reconnue.</mark>'

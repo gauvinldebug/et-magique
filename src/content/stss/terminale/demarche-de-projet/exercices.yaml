@@ -1,0 +1,25 @@
+exercices:
+- titre: Objectif ou action
+  difficulte: 1
+  type: application
+  enonce: 'Classe : « distribuer 500 dépliants » ; « que 70 % des élèves de seconde connaissent le numéro 3018 contre le cyberharcèlement d''ici juin » ; « prévenir le harcèlement au lycée ».'
+  indice: Finalité, résultat mesurable, moyen.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: Moyen concret ; résultat mesurable et daté ; finalité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Action (objectif opérationnel) ; objectif spécifique ; objectif général.</mark>
+- titre: Construire des indicateurs
+  difficulte: 2
+  type: methode
+  enonce: Pour un atelier nutrition destiné à des familles, propose un indicateur de résultat et un indicateur de processus.
+  indice: Atteinte de l'objectif / déroulement.
+  etapes:
+  - type: methode
+    titre: Indicateurs
+    texte: 'Résultat : part des familles déclarant consommer des légumes chaque jour, avant et après. Processus : nombre de séances réalisées et taux de présence.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le premier mesure l'effet sur le public, le second la réalisation du projet.</mark>

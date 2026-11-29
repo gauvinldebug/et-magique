@@ -1,0 +1,25 @@
+exercices:
+- titre: Comparer deux approches
+  difficulte: 2
+  type: methode
+  enonce: Mme L., 70 ans, diabétique bien équilibrée par son traitement, fait de la randonnée et anime une association. Est-elle en bonne santé ? Réponds selon deux approches.
+  indice: Biomédicale puis globale.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Biomédicale : elle a une maladie chronique. Globale : elle est équilibrée physiquement, mentalement et socialement, et réalise ses projets.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Malade au sens biomédical, en bonne santé au sens global : la notion de santé est relative.</mark>'
+- titre: Identifier une préoccupation
+  difficulte: 1
+  type: application
+  enonce: Montre que la consommation de tabac est une préoccupation de santé publique.
+  indice: 'Critères : fréquence, gravité, coût, évitabilité.'
+  etapes:
+  - type: methode
+    titre: Critères
+    texte: Environ un quart des adultes fument chaque jour ; le tabac est la première cause de mortalité évitable (environ 75 000 décès par an) ; il coûte cher en soins ; il est évitable.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Fréquent, grave, coûteux et évitable : c''est une priorité de santé publique.</mark>'
