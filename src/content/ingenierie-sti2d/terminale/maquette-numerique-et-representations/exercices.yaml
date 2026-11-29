@@ -1,0 +1,49 @@
+exercices:
+- titre: Ordre de l'arbre
+  difficulte: 1
+  type: application
+  enonce: 'Remets dans un ordre logique : congés sur les arêtes ; esquisse du profil ; perçages ; extrusion.'
+  indice: Les détails viennent en dernier.
+  etapes:
+  - type: methode
+    titre: Formes principales
+    texte: Esquisse du profil, puis extrusion.
+  - type: methode
+    titre: Détails
+    texte: Perçages, puis congés.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Esquisse, extrusion, perçages, congés.</mark>
+- titre: Choisir un rendu
+  difficulte: 2
+  type: methode
+  enonce: 'Pour chaque besoin, choisis un outil d''exploitation : (a) montrer à un technicien l''ordre de démontage d''un moteur ; (b) faire parcourir un futur gymnase aux usagers ; (c) rénover une église dont on n''a pas de plans.'
+  indice: Éclaté, visite virtuelle, nuage de points.
+  etapes:
+  - type: methode
+    titre: Démontage
+    texte: (a) Vue éclatée.
+  - type: methode
+    titre: Usages
+    texte: (b) Visite virtuelle ou réalité virtuelle.
+  - type: methode
+    titre: Existant
+    texte: '(c) Relevé par scanner : nuage de points.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Éclaté, visite virtuelle, nuage de points.</mark>
+- titre: Paramètres liés
+  difficulte: 2
+  type: bac
+  enonce: Une plaque de longueur L porte 4 trous équidistants, le premier et le dernier à 10 mm des bords. Exprime l'entraxe p en fonction de L, puis calcule-le pour L = 130 mm.
+  indice: Il y a 3 intervalles entre 4 trous.
+  etapes:
+  - type: calcul
+    titre: Relation
+    texte: p = (L − 2 × 10) / 3.
+  - type: calcul
+    titre: Valeur
+    texte: p = (130 − 20) / 3 ≈ 36,7 mm.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>p = (L − 20)/3, soit environ 36,7 mm : la plaque se met à jour si L change.</mark>'

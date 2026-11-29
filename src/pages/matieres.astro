@@ -37,9 +37,8 @@ const tronc = MATIERES.filter((m) => !m.voie && !m.specialite && a(m, ['seconde'
 const VOIES: Record<string, { communes: string[]; series: { nom: string; long: string; matieres: string[] }[]; note: string }> = {
   techno: {
     communes: ['francais', 'histoire', 'anglais', 'espagnol', 'allemand', 'maths', 'philosophie'],
-    note: 'STMG, ST2S et les maths de la voie technologique (1re et Tle) sont en ligne. Le français, l\'histoire-géo, les langues et la philosophie suivent presque le programme de la voie générale.',
+    note: 'STMG, ST2S, STI2D et les maths de la voie technologique (1re et Tle) sont en ligne. Le français, l\'histoire-géo, les langues et la philosophie suivent presque le programme de la voie générale.',
     series: [
-      { nom: 'STI2D', long: 'Industrie et développement durable', matieres: ['Ingénierie, innovation et développement durable', 'Physique-chimie et maths'] },
       { nom: 'STL', long: 'Sciences et technologies de laboratoire', matieres: ['Physique-chimie et maths', 'Biochimie-biologie-biotechnologie'] },
       { nom: 'STD2A', long: 'Design et arts appliqués', matieres: ['Design et métiers d\'art', 'Analyse et méthodes en design'] },
       { nom: 'STHR', long: 'Hôtellerie et restauration', matieres: ['Économie-gestion hôtelière', 'Sciences et technologies culinaires et des services'] },

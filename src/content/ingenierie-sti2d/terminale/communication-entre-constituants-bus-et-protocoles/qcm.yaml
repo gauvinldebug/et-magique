@@ -1,0 +1,28 @@
+questions:
+- question: Un échange où chacun parle à son tour sur le même canal est…
+  choix:
+  - half duplex
+  - full duplex
+  - simplex
+  - synchrone
+  bonne: 0
+  explication: Comme un talkie-walkie.
+  revoir: cours
+- question: Une trame 8N1 contient pour un octet…
+  choix:
+  - 10 bits
+  - 8 bits
+  - 9 bits
+  - 16 bits
+  bonne: 0
+  explication: Start + 8 + stop.
+  revoir: cours
+- question: Le protocole qui garantit l'arrivée et l'ordre des paquets est…
+  choix:
+  - TCP
+  - UDP
+  - DHCP
+  - I2C
+  bonne: 0
+  explication: Avec accusés de réception.
+  revoir: cours

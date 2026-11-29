@@ -1,0 +1,46 @@
+exercices:
+- titre: Signal d'horloge
+  difficulte: 1
+  type: application
+  enonce: Un signal rectangulaire a une période de 20 µs et reste 5 µs à l'état haut. Calcule sa fréquence et son rapport cyclique.
+  indice: f = 1/T.
+  etapes:
+  - type: calcul
+    titre: Fréquence
+    texte: 1 / (20 × 10⁻⁶) = 50 000 Hz = 50 kHz.
+  - type: calcul
+    titre: Rapport cyclique
+    texte: 5 / 20 = 25 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>50 kHz et 25 %.</mark>
+- titre: Variateur de LED
+  difficulte: 2
+  type: methode
+  enonce: Une LED est alimentée en MLI sous 5 V. On veut une tension moyenne de 1,25 V. Quel rapport cyclique régler ? Si la fréquence est de 500 Hz, quelle est la durée à l'état haut ?
+  indice: α = Umoy/Umax, puis t = α × T.
+  etapes:
+  - type: calcul
+    titre: Rapport
+    texte: α = 1,25 / 5 = 25 %.
+  - type: calcul
+    titre: Durée
+    texte: T = 2 ms, donc t_haut = 0,5 ms.
+  - type: conc
+    titre: Réponse
+    texte: <mark>25 % ; 0,5 ms à l'état haut toutes les 2 ms.</mark>
+- titre: Diagramme d'états d'un distributeur
+  difficulte: 2
+  type: bac
+  enonce: Un distributeur de boissons attend une pièce, puis un choix, puis prépare la boisson, puis revient en attente. Si on appuie sur « annuler » avant le choix, il rend la pièce. Liste les états et les événements.
+  indice: États durables, événements instantanés.
+  etapes:
+  - type: methode
+    titre: États
+    texte: Attente pièce, Attente choix, Préparation, Rendu monnaie.
+  - type: methode
+    titre: Événements
+    texte: Pièce insérée, choix fait, boisson servie, annuler (depuis Attente choix), pièce rendue.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre états reliés par ces cinq événements, avec retour à Attente pièce.</mark>

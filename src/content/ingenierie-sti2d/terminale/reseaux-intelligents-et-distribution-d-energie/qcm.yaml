@@ -1,0 +1,28 @@
+questions:
+- question: On transporte l'électricité en haute tension pour…
+  choix:
+  - réduire le courant et donc les pertes
+  - augmenter la puissance
+  - stocker l'énergie
+  - supprimer les transformateurs
+  bonne: 0
+  explication: Pertes = R·I².
+  revoir: cours
+- question: Un réseau maillé apporte surtout…
+  choix:
+  - la redondance des chemins
+  - un coût plus faible
+  - moins de nœuds
+  - une seule source
+  bonne: 0
+  explication: Si une branche tombe, le flux passe ailleurs.
+  revoir: cours
+- question: La cogénération produit à la fois…
+  choix:
+  - de l'électricité et de la chaleur
+  - de l'eau et du gaz
+  - de l'hydrogène et de l'oxygène
+  - du froid et de la lumière
+  bonne: 0
+  explication: Elle valorise la chaleur perdue.
+  revoir: cours

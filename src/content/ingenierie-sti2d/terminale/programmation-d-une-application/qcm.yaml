@@ -1,0 +1,28 @@
+questions:
+- question: La partie d'un programme exécutée une seule fois au démarrage est…
+  choix:
+  - l'initialisation
+  - la boucle principale
+  - le point d'arrêt
+  - la bibliothèque
+  bonne: 0
+  explication: setup() en Arduino.
+  revoir: cours
+- question: Pour répéter tant qu'un bouton est appuyé, on utilise…
+  choix:
+  - une boucle while
+  - une boucle for de 10 tours
+  - une condition if seule
+  - une constante
+  bonne: 0
+  explication: Boucle non bornée.
+  revoir: cours
+- question: Un point d'arrêt sert à…
+  choix:
+  - suspendre le programme pour inspecter les variables
+  - accélérer le programme
+  - supprimer une ligne
+  - brancher un capteur
+  bonne: 0
+  explication: Outil de débogage.
+  revoir: cours

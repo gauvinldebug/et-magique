@@ -1,0 +1,28 @@
+questions:
+- question: Une semelle isolée se place sous…
+  choix:
+  - un poteau
+  - une fenêtre
+  - une toiture
+  - un câble
+  bonne: 0
+  explication: Une semelle filante se place sous un mur.
+  revoir: cours
+- question: On choisit des pieux quand…
+  choix:
+  - le bon sol est profond
+  - le sol est rocheux en surface
+  - le bâtiment est très léger
+  - il n'y a pas de charge
+  bonne: 0
+  explication: Ils vont chercher la couche résistante.
+  revoir: cours
+- question: Le contreventement sert à reprendre…
+  choix:
+  - les efforts horizontaux comme le vent
+  - uniquement le poids propre
+  - l'humidité
+  - la chaleur
+  bonne: 0
+  explication: Il stabilise la structure.
+  revoir: cours

@@ -1,0 +1,52 @@
+exercices:
+- titre: Classer les constituants
+  difficulte: 1
+  type: application
+  enonce: 'Classe : pompe ; variateur de vitesse ; transformateur 230 V/12 V ; courroie crantée ; batterie ; module Peltier.'
+  indice: Nature changée, puissance dosée, rapport changé, transmis, stocké ?
+  etapes:
+  - type: methode
+    titre: Convertisseurs
+    texte: Pompe, module Peltier.
+  - type: methode
+    titre: Modulateur
+    texte: Variateur.
+  - type: methode
+    titre: Adaptateur
+    texte: Transformateur.
+  - type: methode
+    titre: Autres
+    texte: 'Courroie : transmetteur ; batterie : stockeur.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux convertisseurs, un modulateur, un adaptateur, un transmetteur, un stockeur.</mark>
+- titre: Couple après réducteur
+  difficulte: 2
+  type: methode
+  enonce: Un moteur fournit 0,5 N·m à 3 000 tr/min. Le réducteur a un rapport k = 1/20 et un rendement de 0,9. Calcule la vitesse et le couple en sortie.
+  indice: Cs = Ce × 20 × η.
+  etapes:
+  - type: calcul
+    titre: Vitesse
+    texte: 3 000 / 20 = 150 tr/min.
+  - type: calcul
+    titre: Couple
+    texte: 0,5 × 20 × 0,9 = 9 N·m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>150 tr/min et 9 N·m.</mark>
+- titre: Ragone
+  difficulte: 2
+  type: bac
+  enonce: Pour un tramway qui doit récupérer l'énergie d'un freinage de 15 s et la restituer au démarrage suivant, faut-il des batteries ou des supercondensateurs ? Justifie.
+  indice: Durée courte, puissance forte, cycles nombreux.
+  etapes:
+  - type: methode
+    titre: Besoin
+    texte: Puissance élevée sur quelques secondes, des centaines de cycles par jour.
+  - type: methode
+    titre: Choix
+    texte: Les supercondensateurs ont une forte puissance massique et supportent un très grand nombre de cycles.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Supercondensateurs ; une batterie s'userait vite et accepterait mal ces pics.</mark>

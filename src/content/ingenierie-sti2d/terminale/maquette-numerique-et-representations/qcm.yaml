@@ -1,0 +1,28 @@
+questions:
+- question: Une esquisse entièrement contrainte…
+  choix:
+  - n'a plus aucun degré de liberté
+  - ne contient aucune cote
+  - est forcément en 3D
+  - ne peut plus être modifiée
+  bonne: 0
+  explication: Chaque point est fixé par des cotes ou des relations, qu'on peut toujours changer.
+  revoir: cours
+- question: Le BIM désigne…
+  choix:
+  - une maquette numérique partagée et renseignée pour un ouvrage
+  - un type de vis
+  - un logiciel de dessin à main levée
+  - une norme électrique
+  bonne: 0
+  explication: Building Information Modeling.
+  revoir: cours
+- question: Un nuage de points provient en général…
+  choix:
+  - d'un scanner 3D
+  - d'un rendu photoréaliste
+  - d'un schéma électrique
+  - d'une vue éclatée
+  bonne: 0
+  explication: C'est un relevé de l'existant.
+  revoir: cours

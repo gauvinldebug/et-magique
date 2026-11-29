@@ -1,0 +1,28 @@
+questions:
+- question: Un signal de période 2 ms a une fréquence de…
+  choix:
+  - 500 Hz
+  - 2 Hz
+  - 2 000 Hz
+  - 50 Hz
+  bonne: 0
+  explication: 1 / 0,002.
+  revoir: cours
+- question: En MLI, augmenter le rapport cyclique…
+  choix:
+  - augmente la valeur moyenne
+  - augmente la fréquence
+  - diminue l'amplitude
+  - change le signal en sinusoïde
+  bonne: 0
+  explication: Umoy = α × Umax.
+  revoir: cours
+- question: Le diagramme qui montre les messages échangés dans l'ordre chronologique est…
+  choix:
+  - le diagramme de séquence
+  - le diagramme d'états
+  - la carte d'Ashby
+  - le schéma cinématique
+  bonne: 0
+  explication: Lignes de vie et flèches de messages.
+  revoir: cours

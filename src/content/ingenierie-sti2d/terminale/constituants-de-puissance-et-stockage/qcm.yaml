@@ -1,0 +1,28 @@
+questions:
+- question: Un transformateur électrique est un…
+  choix:
+  - adaptateur
+  - convertisseur
+  - stockeur
+  - capteur
+  bonne: 0
+  explication: Il change le rapport tension/courant.
+  revoir: cours
+- question: Le diagramme de Ragone compare…
+  choix:
+  - énergie massique et puissance massique
+  - prix et masse
+  - tension et courant
+  - vitesse et couple
+  bonne: 0
+  explication: Deux critères de stockage.
+  revoir: cours
+- question: Un roulement remplace un coussinet pour…
+  choix:
+  - réduire le frottement et améliorer le rendement
+  - augmenter le bruit
+  - supprimer le guidage
+  - stocker de l'énergie
+  bonne: 0
+  explication: Frottement de roulement.
+  revoir: cours
