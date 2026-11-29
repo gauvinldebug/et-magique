@@ -2,7 +2,7 @@
 titre: "Opérations et calcul posé"
 court: "Opérations et calcul"
 description: "Addition, soustraction et multiplication de nombres décimaux, division euclidienne, division décimale, multiples et diviseurs, critères de divisibilité, ordre de grandeur, expliqués avec une caisse de supermarché et des paquets de bonbons. Exercices corrigés. 6e maths."
-ordre: 7
+ordre: 2
 publie: 2026-11-28T15:20:00
 video:
   youtube: ""
@@ -11,7 +11,7 @@ pdf:
   cours: /pdf/maths/6e/operations-et-calcul-cours.pdf
   fiche: /pdf/maths/6e/operations-et-calcul-fiche.pdf
   exercices: /pdf/maths/6e/operations-et-calcul-exercices.pdf
-suivant: droites-et-cercles
+suivant: fractions
 ---
 
 ## Le problème
@@ -74,8 +74,46 @@ $42 = 6 \times 7$ : 42 est un **multiple** de 6, et 6 est un **diviseur** de 42.
 
 Avant de calculer, on arrondit pour avoir une idée du résultat : $19{,}8 \times 5{,}1 \approx 20 \times 5 = 100$. Si la calculatrice affiche 1009, il y a une erreur.
 
+## Le calcul mental et les propriétés utiles
+
+On n'a pas toujours besoin de poser une opération. Quelques propriétés permettent de calculer vite et juste :
+
+- l'**ordre** ne compte pas dans une addition ou une multiplication : $25 \times 7 \times 4 = 25 \times 4 \times 7 = 100 \times 7 = 700$ ;
+- on peut **regrouper** les termes qui vont bien ensemble : $3{,}7 + 8{,}5 + 6{,}3 = (3{,}7 + 6{,}3) + 8{,}5 = 10 + 8{,}5 = 18{,}5$ ;
+- **multiplier par 0,1, 0,01** revient à **diviser** par 10, 100 : $45 \times 0{,}1 = 4{,}5$.
+- **diviser par 10, 100, 1 000** décale les chiffres de 1, 2, 3 rangs vers la droite : $37 \div 100 = 0{,}37$.
+
+Attention : multiplier par un nombre plus petit que 1 donne un résultat **plus petit** que le nombre de départ. $8 \times 0{,}5 = 4$ : prendre la moitié, c'est multiplier par 0,5.
+
+## Choisir la bonne opération
+
+Le plus difficile dans un problème n'est pas de calculer, mais de savoir **quelle** opération faire. Pose-toi la question : que se passe-t-il dans l'histoire ?
+
+| Dans l'énoncé | Opération |
+|---|---|
+| on réunit, on ajoute, « en tout » | addition |
+| on enlève, « combien de plus », un écart | soustraction |
+| plusieurs fois la même quantité | multiplication |
+| on partage en parts égales, « combien de fois » | division |
+
+## Exemple guidé
+
+Un club achète 3 ballons à 12,90 € et 2 filets à 24,50 €. Il paie avec un billet de 100 €. Combien la caisse rend-elle ?
+
+1. **Ordre de grandeur** : $3 \times 13 + 2 \times 25 = 39 + 50 = 89$ €. On s'attend à rendre environ 11 €.
+2. **Ballons** : $3 \times 12{,}90 = 38{,}70$ €.
+3. **Filets** : $2 \times 24{,}50 = 49$ €.
+4. **Total** : $38{,}70 + 49 = 87{,}70$ €.
+5. **Monnaie** : $100 - 87{,}70 = 12{,}30$ €. <mark>La caisse rend 12,30 €</mark>, ce qui est cohérent avec l'ordre de grandeur.
+
 ## Les pièges
 
 - Aligner les virgules pour additionner, pas pour multiplier.
 - Le reste d'une division euclidienne est plus petit que le diviseur.
 - Toujours vérifier avec un ordre de grandeur.
+
+## Retour au problème
+
+$47 = 6 \times 7 + 5$, avec $5 < 6$. <mark>On remplit 7 sachets complets et il reste 5 bonbons</mark>.
+
+Pour les 4 articles à 2,35 € : $235 \times 4 = 940$, avec deux chiffres après la virgule, soit <mark>9,40 €</mark>. Ordre de grandeur : $4 \times 2{,}5 = 10$ €, c'est cohérent.

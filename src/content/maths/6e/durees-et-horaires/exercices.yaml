@@ -1,0 +1,74 @@
+exercices:
+- titre: Horaire de fin
+  difficulte: 1
+  type: application
+  enonce: Un match de handball commence à 14 h 25 et dure 1 h 50 min avec la mi-temps. À quelle heure se termine-t-il ?
+  indice: Passe par 15 h 00.
+  etapes:
+  - type: calcul
+    titre: Vers l'heure ronde
+    texte: 14 h 25 + 35 min = 15 h 00 ; il reste 1 h 15 min.
+  - type: calcul
+    titre: Fin
+    texte: 15 h 00 + 1 h 15 min = 16 h 15
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le match finit à 16 h 15.</mark>
+- titre: Convertir
+  difficulte: 2
+  type: methode
+  enonce: 'Convertis :
+
+    1. 200 min en heures et minutes
+
+    2. 2,25 h en heures et minutes
+
+    3. 1 h 12 min en heures décimales'
+  indice: 1 h = 60 min ; 0,1 h = 6 min.
+  etapes:
+  - type: calcul
+    titre: '1'
+    texte: '$200 = 3 \times 60 + 20$ : 3 h 20 min'
+  - type: calcul
+    titre: '2'
+    texte: '$0{,}25$ h $= 15$ min : 2 h 15 min'
+  - type: conc
+    titre: '3'
+    texte: <mark>12 min = 0,2 h, donc 1,2 h.</mark>
+- titre: Les heures décimales
+  difficulte: 2
+  type: piege
+  enonce: Un logiciel indique qu'un trajet dure 3,4 h. Sarah écrit « 3 h 40 min ». A-t-elle raison ?
+  indice: 0,1 h = 6 min.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Elle lit les décimales comme des minutes.
+  - type: calcul
+    titre: Calcul
+    texte: $0{,}4$ h $= 4 \times 6 = 24$ min
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : 3,4 h = 3 h 24 min.</mark>'
+- titre: La semaine de cours
+  difficulte: 3
+  type: bac
+  enonce: 'Chaque jour, de lundi à vendredi, Yanis a cours de 8 h 30 à 12 h 00 et de 13 h 30 à 16 h 25, sauf le mercredi où il n''a cours que le matin.
+
+    1. Quelle est la durée des cours un lundi ?
+
+    2. Quelle est la durée totale de ses cours dans la semaine ?'
+  indice: Calcule le matin et l'après-midi séparément.
+  etapes:
+  - type: calcul
+    titre: Matin
+    texte: 'de 8 h 30 à 12 h 00 : 3 h 30 min'
+  - type: calcul
+    titre: Après-midi
+    texte: 'de 13 h 30 à 16 h 25 : 2 h 55 min ; lundi : 6 h 25 min'
+  - type: calcul
+    titre: Semaine
+    texte: $4 \times 6$ h 25 min $= 24$ h 100 min $= 25$ h 40 min ; plus 3 h 30 min le mercredi.
+  - type: conc
+    titre: Réponse
+    texte: <mark>29 h 10 min de cours par semaine.</mark>

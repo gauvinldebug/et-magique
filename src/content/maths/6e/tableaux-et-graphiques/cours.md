@@ -2,7 +2,7 @@
 titre: "Tableaux et graphiques"
 court: "Tableaux et graphiques"
 description: "Lire et construire un tableau à double entrée, diagramme en bâtons, diagramme circulaire, graphique cartésien, choisir le bon graphique, interpréter des données, expliqués avec le bulletin météo de la semaine. Exercices corrigés. 6e maths."
-ordre: 10
+ordre: 13
 publie: 2026-11-28T15:23:00
 video:
   youtube: ""
@@ -11,6 +11,7 @@ pdf:
   cours: /pdf/maths/6e/tableaux-et-graphiques-cours.pdf
   fiche: /pdf/maths/6e/tableaux-et-graphiques-fiche.pdf
   exercices: /pdf/maths/6e/tableaux-et-graphiques-exercices.pdf
+suivant: probabilites
 ---
 
 ## Le problème

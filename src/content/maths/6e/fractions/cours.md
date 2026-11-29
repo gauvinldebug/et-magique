@@ -2,7 +2,7 @@
 titre: Les fractions
 court: Fractions
 description: Fraction d'une unité, vocabulaire, fractions sur une demi-droite graduée, fraction et quotient, fractions égales, comparer à 1 et prendre une fraction d'une quantité, expliqués avec une tablette de chocolat, avec des exercices corrigés pas à pas. 6e maths.
-ordre: 2
+ordre: 3
 publie: 2026-11-23T01:31:00
 video:
   youtube: ""
@@ -12,7 +12,7 @@ pdf:
   cours: /pdf/maths/6e/fractions-cours.pdf
   fiche: /pdf/maths/6e/fractions-fiche.pdf
   exercices: /pdf/maths/6e/fractions-exercices.pdf
-suivant: angles
+suivant: calculer-avec-des-fractions
 ---
 
 ## Le problème
@@ -83,10 +83,44 @@ Pour prendre $\frac{\cbleu{a}}{\corange{b}}$ d'une quantité, on la **divise par
 
 </div>
 
+## Comparer des fractions
+
+<div class="encadre">
+
+- Deux fractions qui ont le **même dénominateur** se rangent comme leurs **numérateurs** : $\frac{3}{7} < \frac{5}{7}$ (3 parts de même taille, c'est moins que 5).
+- Deux fractions qui ont le **même numérateur** se rangent à l'**inverse** de leurs dénominateurs : $\frac{2}{5} > \frac{2}{9}$ (des cinquièmes sont plus gros que des neuvièmes).
+- Sinon, on met les fractions au **même dénominateur** : pour comparer $\frac{3}{4}$ et $\frac{5}{8}$, on écrit $\frac{3}{4} = \frac{6}{8}$, et $\frac{6}{8} > \frac{5}{8}$.
+
+</div>
+
+On peut aussi comparer une fraction à 1, ou la placer entre deux entiers : $\frac{17}{5} = 3 + \frac{2}{5}$, donc $\frac{17}{5}$ est entre 3 et 4.
+
+## Simplifier une fraction
+
+Simplifier, c'est écrire une fraction égale avec des nombres **plus petits**. On divise le numérateur et le dénominateur par un même diviseur : $\frac{18}{24} = \frac{18 \div 6}{24 \div 6} = \frac{3}{4}$.
+
+Une fraction simplifiée représente **la même quantité** : $\frac{18}{24}$ d'une pizza, c'est exactement $\frac{3}{4}$ de cette pizza, avec des parts plus grosses.
+
+## Exemple guidé
+
+Un réservoir de 60 L est rempli aux $\frac{2}{5}$. On ajoute 15 L. Le réservoir est-il plein à plus de la moitié ?
+
+1. **Contenu de départ** : $\frac{2}{5}$ de 60 L, soit $60 \div 5 \times 2 = 24$ L.
+2. **Après l'ajout** : $24 + 15 = 39$ L.
+3. **La moitié** : $\frac{1}{2}$ de 60 L, soit 30 L.
+4. **Conclusion** : $39 > 30$, <mark>le réservoir est rempli à plus de la moitié</mark>, aux $\frac{39}{60} = \frac{13}{20}$.
+
 ## Retour au problème
 
 $\frac{3}{8}$ de 24 carrés : $24 \div 8 = 3$ carrés par part, et $3 \times 3 = 9$. <mark>Inès a mangé 9 carrés</mark>.
 
 $\frac{1}{3}$ de la tablette, c'est 8 carrés ; $\frac{1}{4}$, c'est 6 carrés. <mark>Mieux vaut $\frac{1}{3}$</mark> : couper en moins de parts donne des parts plus grosses.
 
-En 5e, on apprendra à [additionner des fractions](/maths/5e/calculs-avec-les-fractions/cours/).
+Le chapitre suivant t'apprend à [additionner, soustraire et multiplier des fractions](/maths/6e/calculer-avec-des-fractions/cours/).
+
+## Les pièges
+
+- **Croire qu'un grand dénominateur donne une grande fraction** : $\frac{1}{8} < \frac{1}{4}$, car les huitièmes sont plus petits.
+- **Prendre des parts inégales** : une fraction n'a de sens que si les parts sont **égales**.
+- **Simplifier en soustrayant** : $\frac{6}{8}$ n'est pas égal à $\frac{4}{6}$. On divise toujours, on ne soustrait jamais.
+- **Dénominateur nul** : $\frac{3}{0}$ n'existe pas, on ne peut pas couper en 0 parts.

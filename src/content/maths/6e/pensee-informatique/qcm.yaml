@@ -1,0 +1,37 @@
+questions:
+- question: 'Pour dessiner un carré, on répète :'
+  choix:
+  - 4 fois avancer et tourner de 90°
+  - 2 fois avancer
+  - 4 fois tourner de 45°
+  - 3 fois avancer et tourner de 90°
+  bonne: 0
+  explication: Un carré a 4 côtés et 4 angles droits.
+  revoir: cours
+- question: 'Programme : ×2 puis +1. Avec 6 en entrée, la sortie est :'
+  choix:
+  - '13'
+  - '14'
+  - '7'
+  - '12'
+  bonne: 0
+  explication: $6 \times 2 + 1 = 13$.
+  revoir: cours
+- question: 'Une séquence d''instructions s''exécute :'
+  choix:
+  - dans l'ordre, de la première à la dernière
+  - dans n'importe quel ordre
+  - de la dernière à la première
+  - toutes en même temps
+  bonne: 0
+  explication: L'ordre compte.
+  revoir: cours
+- question: Dans la suite 1 ; 2 ; 4 ; 8…, combien de fois faut-il « multiplier par 2 » pour obtenir le 6e terme ?
+  choix:
+  - '5'
+  - '6'
+  - '4'
+  - '2'
+  bonne: 0
+  explication: Le 1er terme est déjà donné.
+  revoir: cours

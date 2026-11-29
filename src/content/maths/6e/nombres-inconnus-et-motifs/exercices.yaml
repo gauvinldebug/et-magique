@@ -1,0 +1,73 @@
+exercices:
+- titre: Deux nombres
+  difficulte: 1
+  type: application
+  enonce: Nina et Hugo ont 40 € à eux deux. Hugo a 8 € de plus que Nina. Combien chacun a-t-il ?
+  indice: Retire d'abord les 8 €.
+  etapes:
+  - type: methode
+    titre: Schéma
+    texte: Une barre pour Nina, la même plus 8 pour Hugo.
+  - type: calcul
+    titre: Calcul
+    texte: $40 - 8 = 32$, puis $32 \div 2 = 16$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Nina a 16 € et Hugo 24 €.</mark>
+- titre: Le triple
+  difficulte: 2
+  type: methode
+  enonce: Un sac contient 48 billes rouges et bleues. Il y a trois fois plus de bleues que de rouges. Combien y a-t-il de billes de chaque couleur ?
+  indice: Les bleues font trois barres de rouges.
+  etapes:
+  - type: methode
+    titre: Schéma
+    texte: 'Rouges : 1 barre ; bleues : 3 barres ; en tout 4 barres.'
+  - type: calcul
+    titre: Une barre
+    texte: $48 \div 4 = 12$
+  - type: conc
+    titre: Réponse
+    texte: <mark>12 rouges et 36 bleues.</mark>
+- titre: Le motif de carrés
+  difficulte: 2
+  type: piege
+  enonce: On aligne des carrés faits d'allumettes, en partageant un côté entre deux carrés voisins. Un carré demande 4 allumettes. Léo pense qu'il faut $10 \times 4 = 40$ allumettes pour 10 carrés. A-t-il raison ?
+  indice: Combien d'allumettes ajoute-t-on à chaque nouveau carré ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Les côtés partagés ne se comptent qu'une fois.
+  - type: calcul
+    titre: Régularité
+    texte: 'Chaque nouveau carré ajoute 3 allumettes : 4 ; 7 ; 10 ; 13…'
+  - type: calcul
+    titre: 10 carrés
+    texte: $4 + 9 \times 3 = 31$
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : il faut 31 allumettes.</mark>'
+- titre: Le prix des places
+  difficulte: 3
+  type: bac
+  enonce: 'Au cinéma, 2 places adulte et 3 places enfant coûtent 41 €. 2 places adulte et 1 place enfant coûtent 29 €.
+
+    1. Quelle est la différence entre les deux achats ?
+
+    2. Quel est le prix d''une place enfant ?
+
+    3. Quel est le prix d''une place adulte ?'
+  indice: Les deux achats ne diffèrent que par 2 places enfant.
+  etapes:
+  - type: methode
+    titre: '1'
+    texte: Le premier achat contient 2 places enfant de plus, pour $41 - 29 = 12$ € de plus.
+  - type: calcul
+    titre: '2'
+    texte: $12 \div 2 = 6$ €
+  - type: calcul
+    titre: '3'
+    texte: $29 - 6 = 23$ € pour 2 adultes, soit $11{,}50$ € la place.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Enfant : 6 € ; adulte : 11,50 €.</mark>'

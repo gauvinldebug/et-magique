@@ -2,7 +2,7 @@
 titre: Les angles
 court: Angles
 description: Nommer un angle, angles aigus, droits, obtus et plats, mesurer et construire un angle avec un rapporteur, et la bissectrice, expliqués avec les aiguilles d'une horloge, avec des exercices corrigés pas à pas. 6e maths.
-ordre: 3
+ordre: 9
 publie: 2026-11-23T01:32:00
 video:
   youtube: ""
@@ -74,6 +74,33 @@ La **bissectrice** d'un angle est la demi-droite qui le partage en **deux angles
 
 Exemple : la bissectrice d'un angle de 70° le coupe en deux angles de 35°.
 
+## Estimer avant de mesurer
+
+Avant de prendre le rapporteur, regarde l'angle et compare-le à un **angle droit** (le coin d'une feuille). S'il est plus fermé, il est aigu, donc sa mesure est inférieure à 90°. S'il est plus ouvert, il est obtus, donc entre 90° et 180°.
+
+Cette estimation évite l'erreur la plus fréquente : lire 130° au lieu de 50° parce qu'on a pris la mauvaise graduation du rapporteur, qui en porte deux.
+
+## Angles et horloge
+
+Le cadran d'une horloge est un très bon outil pour s'entraîner :
+
+| Écart entre les aiguilles | Angle |
+|---|---|
+| 1 heure | 30° |
+| 3 heures | 90° (droit) |
+| 4 heures | 120° (obtus) |
+| 6 heures | 180° (plat) |
+
+## Exemple guidé
+
+Construis un triangle $ABC$ tel que $AB = 6$ cm, $\widehat{BAC} = 40°$ et $\widehat{ABC} = 75°$.
+
+1. **Tracer** le segment $[AB]$ de 6 cm.
+2. **En $A$** : centre du rapporteur sur $A$, 0 sur $[AB]$, on marque 40° et on trace une demi-droite.
+3. **En $B$** : centre sur $B$, 0 sur $[BA]$, on marque 75° du même côté et on trace une demi-droite.
+4. **Le point $C$** est l'intersection des deux demi-droites.
+5. **Vérifier** : en mesurant $\widehat{ACB}$, on trouve environ 65°. <mark>On remarque que $40 + 75 + 65 = 180$</mark>, une propriété que tu démontreras en 5e.
+
 ## Retour au problème
 
 Chaque heure correspond à 30°.
@@ -82,3 +109,10 @@ Chaque heure correspond à 30°.
 - À 6 heures, 6 heures d'écart : $6 \times 30° = 180°$. <mark>Un angle plat</mark> : les aiguilles forment une droite.
 
 Les angles serviront dès le chapitre suivant, la [symétrie axiale](/maths/6e/symetrie-axiale/cours/), puis en 5e avec la [somme des angles d'un triangle](/maths/5e/triangles/cours/).
+
+## Les pièges
+
+- **Lire la mauvaise graduation** : on part toujours du 0 qui est posé sur un côté de l'angle.
+- **Croire qu'un angle est plus grand parce que ses côtés sont plus longs** : seule l'ouverture compte.
+- **Mal nommer l'angle** : dans $\widehat{AOB}$, la lettre du milieu est le sommet.
+- **Oublier de placer le centre du rapporteur sur le sommet** : la mesure est alors fausse.
