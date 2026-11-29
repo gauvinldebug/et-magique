@@ -30,6 +30,7 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
     <div data-app hidden>
       <div class="wrap adm-tabs" role="tablist">
         <button type="button" role="tab" aria-selected="true" data-tab="dem">Demandes <span class="cnt" data-cnt></span></button>
+        <button type="button" role="tab" aria-selected="false" data-tab="veux">Je le veux <span class="cnt" data-cnt-veux></span></button>
         <button type="button" role="tab" aria-selected="false" data-tab="stats">Statistiques</button>
         <button type="button" role="tab" aria-selected="false" data-tab="ins">Inscriptions</button>
         <button type="button" role="tab" aria-selected="false" data-tab="mails">E-mails</button>
@@ -43,10 +44,14 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
           <button type="button" data-f="toutes">Toutes</button>
         </div>
         <div class="inbox" data-inbox></div>
-        <h2 style="font-size:1.2rem;margin-top:24px">Matières réclamées</h2>
-        <p class="fnote">Les matières fermées et le nombre d'élèves qui ont appuyé sur « Je le veux ». Pour en ouvrir une : la retirer de FERMEES dans src/data/site.ts.</p>
-        <div class="inbox" data-reclamees></div>
+
         <p class="fnote">Une demande de chapitre n'apparaît sur le tableau public que si tu lui donnes un <b>titre public</b> et le statut Prévu, En cours ou Fait. Les erreurs et les questions restent privées.</p>
+      </section>
+
+      <section class="wrap adm-body" data-panel="veux" hidden>
+        <div class="tiles" data-veux-total></div>
+        <ol class="veux" data-reclamees></ol>
+        <p class="fnote">Les matières et options fermées, de la plus réclamée à la moins réclamée. Un élève compte une fois par matière et peut retirer sa demande. Pour en ouvrir une, demande-le à Claude.</p>
       </section>
 
       <section class="wrap adm-body" data-panel="stats" hidden>
@@ -109,7 +114,7 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
   .adm-top .wordmark { font-size: 1.2rem; }
   .adm-badge { font-size: .76rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; background: #FFE066; color: #1B2433; padding: 2px 8px; border-radius: 5px; }
   .adm-login { padding-top: 60px; }
-  .adm-tabs { display: flex; gap: 4px; border-bottom: 2px solid var(--trait); margin-top: 20px; }
+  .adm-tabs { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; white-space: nowrap; border-bottom: 2px solid var(--trait); margin-top: 20px; }
   .adm-tabs button { background: none; border: 0; padding: 10px 14px; font-weight: 600; color: var(--encre-2); border-bottom: 3px solid transparent; margin-bottom: -2px; cursor: pointer; }
   .adm-tabs button[aria-selected="true"] { color: var(--terme); border-bottom-color: var(--terme); }
   .cnt { font-size: .72rem; background: var(--piege); color: #fff; border-radius: 999px; padding: 0 7px; margin-left: 4px; }
@@ -125,6 +130,13 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
   .irow .ctrl { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .irow input, .irow select { height: 34px; border: 1px solid var(--trait); border-radius: 8px; background: var(--feuille); color: var(--encre); padding: 0 10px; font: inherit; font-size: .88rem; }
   .irow input { flex: 1; min-width: 180px; }
+  .veux { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 6px; counter-reset: v; }
+  .veux li { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: center; padding: 10px 14px; background: var(--carte); border: 1px solid var(--trait); border-radius: 10px; }
+  .veux li.zero { opacity: .55; }
+  .veux-nom { font-weight: 600; overflow-wrap: anywhere; }
+  .veux-nom small { display: block; font-weight: 400; font-size: .78rem; color: var(--encre-2); }
+  .veux b { font-size: 1.3rem; font-variant-numeric: tabular-nums; }
+  .veux-barre { grid-column: 1 / -1; height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--jaune) var(--p), var(--trait) var(--p)); }
   .ty2 { font-size: .7rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 2px 8px; border-radius: 5px; background: var(--terme-doux); color: var(--terme); }
   .ty2.erreur { background: var(--piege-doux); color: var(--piege); }
   .ty2.question { background: var(--indice-doux); color: var(--indice); }
@@ -204,9 +216,23 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
   const NOMS_MATIERES: Record<string, string> = JSON.parse(document.querySelector<HTMLElement>('[data-noms-fermees]')?.dataset.nomsFermees || '{}');
   async function chargerReclamees() {
     const box = document.querySelector<HTMLElement>('[data-reclamees]')!;
-    const c: Record<string, number> = (await (await fetch('/api/reclamer')).json()).compteurs ?? {};
-    const liste = Object.keys(NOMS_MATIERES).map((k) => [k, c[k] ?? 0] as [string, number]).sort((a, b) => b[1] - a[1]);
-    box.innerHTML = liste.map(([k, n]) => `<div class="irow"><span class="ty2">${n}</span><div><p>${esc(NOMS_MATIERES[k])}</p></div></div>`).join('');
+    const r = await (await fetch('/api/reclamer', { cache: 'no-store' })).json();
+    const c: Record<string, number> = r.compteurs ?? {};
+    const dates: Record<string, string> = r.dates ?? {};
+    const liste = Object.keys(NOMS_MATIERES).map((k) => [k, c[k] ?? 0] as [string, number]).sort((a, b) => b[1] - a[1] || NOMS_MATIERES[a[0]].localeCompare(NOMS_MATIERES[b[0]]));
+    const total = liste.reduce((t, [, n]) => t + n, 0);
+    const max = Math.max(1, ...liste.map(([, n]) => n));
+    const derniere = Object.values(dates).sort().pop();
+    document.querySelector<HTMLElement>('[data-cnt-veux]')!.textContent = total ? String(total) : '';
+    document.querySelector<HTMLElement>('[data-veux-total]')!.innerHTML =
+      `<div class="tile"><small>Demandes</small><b>${total}</b></div><div class="tile"><small>Matières demandées</small><b>${liste.filter(([, n]) => n > 0).length} / ${liste.length}</b></div>` +
+      (derniere ? `<div class="tile"><small>Dernière demande</small><b style="font-size:1rem">${esc(new Date(derniere).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' }))}</b></div>` : '');
+    box.innerHTML = liste.map(([k, n]) => `
+      <li class="${n ? '' : 'zero'}">
+        <span class="veux-nom">${esc(NOMS_MATIERES[k])}${dates[k] ? `<small>dernière le ${esc(new Date(dates[k]).toLocaleDateString('fr-FR'))}</small>` : ''}</span>
+        <b>${n}</b>
+        <span class="veux-barre" style="--p:${(n / max) * 100}%"></span>
+      </li>`).join('');
   }
 
   async function charger() {

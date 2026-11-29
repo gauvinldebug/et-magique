@@ -9,6 +9,7 @@ import { reclamables } from '../../src/data/site';
 
 const FERMEES = new Set(Object.keys(reclamables()));
 const CLE = 'reclamer/compteurs';
+const DATES = 'reclamer/dates'; // date de la dernière demande, par matière
 
 export default async (req: Request, ctx: Context) => {
   const s = store('demandes');
@@ -16,7 +17,8 @@ export default async (req: Request, ctx: Context) => {
   if (req.method === 'GET') {
     const tous = await lire();
     const compteurs = Object.fromEntries(Object.entries(tous).filter(([k]) => FERMEES.has(k)));
-    return json({ ok: true, compteurs });
+    const dates = ((await s.get(DATES, { type: 'json' })) ?? {}) as Record<string, string>;
+    return json({ ok: true, compteurs, dates });
   }
   if (req.method !== 'POST') return erreur('Méthode non autorisée', 405);
   let m = '';
@@ -39,6 +41,9 @@ export default async (req: Request, ctx: Context) => {
   await s.set(k, '1');
   compteurs[m] = (compteurs[m] ?? 0) + 1;
   await s.setJSON(CLE, compteurs);
+  const dates = ((await s.get(DATES, { type: 'json' })) ?? {}) as Record<string, string>;
+  dates[m] = new Date().toISOString();
+  await s.setJSON(DATES, dates);
   return json({ ok: true, n: compteurs[m] });
 };
 
