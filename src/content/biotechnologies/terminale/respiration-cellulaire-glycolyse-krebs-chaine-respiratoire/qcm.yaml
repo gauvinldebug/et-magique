@@ -1,0 +1,37 @@
+questions:
+- question: L'accepteur final d'électrons de la respiration est…
+  choix:
+  - le dioxygène
+  - le NAD⁺
+  - le pyruvate
+  - le CO₂
+  bonne: 0
+  explication: Réduit en eau.
+  revoir: cours
+- question: Le gain net d'ATP de la glycolyse est de…
+  choix:
+  - 2 ATP par glucose
+  - 4 ATP par glucose
+  - 32 ATP par glucose
+  - 0 ATP
+  bonne: 0
+  explication: 4 produits − 2 consommés.
+  revoir: cours
+- question: L'ATP synthase fonctionne grâce…
+  choix:
+  - au flux de protons qui retournent dans la matrice
+  - à l'hydrolyse du glucose
+  - au dioxygène directement
+  - à la lumière
+  bonne: 0
+  explication: Couplage osmo-chimique.
+  revoir: cours
+- question: Le cycle de Krebs a lieu…
+  choix:
+  - dans la matrice mitochondriale
+  - dans le cytoplasme
+  - dans le noyau
+  - dans le chloroplaste
+  bonne: 0
+  explication: Compartimentation.
+  revoir: cours

@@ -1,0 +1,37 @@
+questions:
+- question: Le TCR d'un lymphocyte T8 reconnaît…
+  choix:
+  - un peptide présenté par le CMH I
+  - un antigène libre
+  - un peptide présenté par le CMH II
+  - un anticorps
+  bonne: 0
+  explication: Toutes les cellules nucléées.
+  revoir: cours
+- question: Les lymphocytes T auxiliaires…
+  choix:
+  - sécrètent des interleukines qui activent B et T8
+  - tuent les cellules infectées
+  - sécrètent des anticorps
+  - phagocytent les bactéries
+  bonne: 0
+  explication: Coopération.
+  revoir: cours
+- question: La perforine…
+  choix:
+  - forme des pores dans la membrane de la cellule cible
+  - digère les bactéries
+  - est un anticorps
+  - est un marqueur des T4
+  bonne: 0
+  explication: Puis entrée des granzymes.
+  revoir: cours
+- question: L'activation monoclonale signifie que…
+  choix:
+  - seul le clone spécifique de l'antigène est activé
+  - tous les lymphocytes sont activés
+  - un seul lymphocyte meurt
+  - le lymphocyte change d'antigène
+  bonne: 0
+  explication: Sélection clonale.
+  revoir: cours

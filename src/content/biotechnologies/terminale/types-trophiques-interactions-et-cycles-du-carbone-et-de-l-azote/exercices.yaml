@@ -1,0 +1,58 @@
+exercices:
+- titre: Nommer
+  difficulte: 1
+  type: application
+  enonce: Une bactérie tire son énergie de l'oxydation du sulfure d'hydrogène H₂S et fixe le CO₂. Donne son type trophique.
+  indice: Énergie, électrons, carbone.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Énergie chimique : chimio. Électrons de H₂S, minéral : litho. Carbone du CO₂ : auto.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chimio-litho-autotrophe.</mark>
+- titre: Choisir un milieu
+  difficulte: 2
+  type: methode
+  enonce: On veut cultiver Nitrobacter. Choisis entre un bouillon glucosé aux peptones et un milieu minéral au nitrite, aéré. Justifie.
+  indice: Type trophique de Nitrobacter.
+  etapes:
+  - type: methode
+    titre: Type
+    texte: Nitrobacter oxyde le nitrite (énergie et électrons minéraux) et fixe le CO₂.
+  - type: methode
+    titre: Besoins
+    texte: Nitrite, CO₂, O₂, sels minéraux ; pas de sucre.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Milieu minéral au nitrite, aéré : il correspond à un chimio-litho-autotrophe.</mark>'
+- titre: Aquarium
+  difficulte: 2
+  type: bac
+  enonce: Dans un aquarium, le nitrite s'accumule et le nitrate n'apparaît pas. Quelle population bactérienne manque ? Propose une solution.
+  indice: Deuxième étape de la nitrification.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: NH₄⁺ → NO₂⁻ fonctionne, NO₂⁻ → NO₃⁻ ne fonctionne pas.
+  - type: methode
+    titre: Population
+    texte: Il manque les bactéries de type Nitrobacter.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il manque les bactéries nitratantes ; on ensemence avec des bactéries nitrifiantes.</mark>
+- titre: Plante fixatrice
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Le trèfle fixe l''azote de l''air grâce à ses racines. » Corrige.'
+  indice: Qui fixe vraiment N₂ ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Aucune plante ne possède les enzymes de fixation du N₂.
+  - type: methode
+    titre: Acteur
+    texte: Les Rhizobium des nodosités fixent N₂ en NH₄⁺, en symbiose.
+  - type: conc
+    titre: Correction
+    texte: <mark>Ce sont les bactéries Rhizobium, en symbiose dans les nodosités, qui fixent le diazote.</mark>

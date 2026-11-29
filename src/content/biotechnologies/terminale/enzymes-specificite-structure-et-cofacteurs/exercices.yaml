@@ -1,0 +1,58 @@
+exercices:
+- titre: Classe EC
+  difficulte: 1
+  type: application
+  enonce: Quelle est la classe de l'enzyme EC 3.2.1.23 ? Que catalyse-t-elle en général ?
+  indice: Premier nombre.
+  etapes:
+  - type: methode
+    titre: Classe
+    texte: Le 3 désigne les hydrolases.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Hydrolase : elle coupe une liaison grâce à l''eau (ici la β-galactosidase).</mark>'
+- titre: Spécificités
+  difficulte: 2
+  type: methode
+  enonce: L'hexokinase phosphoryle le glucose et le mannose ; la glucose oxydase oxyde le glucose. Que montre la comparaison des deux enzymes pour le glucose ?
+  indice: Même substrat, réactions différentes.
+  etapes:
+  - type: methode
+    titre: Hexokinase
+    texte: 'Spécificité de substrat assez large : plusieurs hexoses.'
+  - type: methode
+    titre: Comparaison
+    texte: Un même substrat subit deux réactions différentes selon l'enzyme.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque enzyme a sa spécificité de réaction ; la spécificité de substrat peut être plus ou moins étroite.</mark>
+- titre: Proenzyme
+  difficulte: 2
+  type: bac
+  enonce: Pourquoi le pancréas sécrète-t-il du trypsinogène plutôt que de la trypsine ?
+  indice: Ce que ferait la trypsine dans la cellule.
+  etapes:
+  - type: methode
+    titre: Risque
+    texte: La trypsine hydrolyse les protéines ; active dans la cellule, elle la digérerait.
+  - type: methode
+    titre: Activation
+    texte: Le trypsinogène est coupé en trypsine dans l'intestin.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La forme inactive protège les cellules pancréatiques ; l'enzyme n'est activée qu'à son lieu d'action.</mark>
+- titre: Le coenzyme est-il un catalyseur ?
+  difficulte: 2
+  type: piege
+  enonce: Un élève dit que le NAD⁺ est une enzyme parce qu'il est indispensable à la réaction de la LDH. Corrige.
+  indice: Le NAD⁺ sort-il intact ?
+  etapes:
+  - type: methode
+    titre: Nature
+    texte: Le NAD⁺ est une petite molécule non protéique.
+  - type: methode
+    titre: Rôle
+    texte: Il sort de la réaction modifié (NADH ↔ NAD⁺), comme un cosubstrat.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le NAD⁺ est un coenzyme, pas une enzyme ; l'enzyme est la LDH.</mark>

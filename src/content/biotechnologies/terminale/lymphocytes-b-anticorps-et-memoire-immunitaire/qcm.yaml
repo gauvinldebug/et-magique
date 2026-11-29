@@ -1,0 +1,37 @@
+questions:
+- question: Le paratope est situé…
+  choix:
+  - sur l'anticorps, au bout des bras du Y
+  - sur l'antigène
+  - sur le fragment Fc
+  - dans le noyau du plasmocyte
+  bonne: 0
+  explication: Domaines variables.
+  revoir: cours
+- question: Lors de la réponse secondaire…
+  choix:
+  - les anticorps apparaissent plus vite et en plus grande quantité
+  - seules des IgM sont produites
+  - la réponse est plus lente
+  - aucun anticorps n'est produit
+  bonne: 0
+  explication: Lymphocytes mémoire.
+  revoir: cours
+- question: Des IgM spécifiques dans un sérum indiquent…
+  choix:
+  - une infection récente
+  - une infection ancienne
+  - une vaccination ancienne
+  - une absence de contact
+  bonne: 0
+  explication: Premiers anticorps.
+  revoir: cours
+- question: L'opsonisation est…
+  choix:
+  - la facilitation de la phagocytose par les anticorps
+  - la destruction directe par les anticorps
+  - la sécrétion d'anticorps
+  - la présentation de l'antigène
+  bonne: 0
+  explication: Récepteurs du Fc.
+  revoir: cours

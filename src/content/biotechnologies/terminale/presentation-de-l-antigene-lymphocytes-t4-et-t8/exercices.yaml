@@ -1,0 +1,58 @@
+exercices:
+- titre: Distinguer
+  difficulte: 1
+  type: application
+  enonce: Quelles protéines membranaires permettent de distinguer un lymphocyte T4 d'un lymphocyte T8 ?
+  indice: Marqueurs CD.
+  etapes:
+  - type: methode
+    titre: Marqueurs
+    texte: Les deux ont un TCR ; le T4 porte CD4, le T8 porte CD8.
+  - type: conc
+    titre: Réponse
+    texte: <mark>CD4 pour le T4, CD8 pour le T8.</mark>
+- titre: Coopération
+  difficulte: 2
+  type: methode
+  enonce: Explique pourquoi un T8 activé se multiplie mal en l'absence de lymphocytes T4.
+  indice: Rôle des T auxiliaires.
+  etapes:
+  - type: methode
+    titre: Rôle des T4
+    texte: Activés, ils deviennent T auxiliaires et sécrètent des interleukines.
+  - type: methode
+    titre: Effet
+    texte: Les interleukines stimulent la prolifération et la différenciation des T8.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Sans T4, pas d''interleukines : les T8 se multiplient et se différencient peu.</mark>'
+- titre: Perforine
+  difficulte: 2
+  type: bac
+  enonce: Un patient a une mutation qui empêche la production de perforine. Quelles infections risque-t-il de mal contrôler ? Justifie.
+  indice: Mécanisme de cytotoxicité.
+  etapes:
+  - type: methode
+    titre: Rôle
+    texte: La perforine forme les pores qui laissent entrer les granzymes.
+  - type: methode
+    titre: Conséquence
+    texte: Ses LTc reconnaissent les cellules infectées mais ne peuvent pas les tuer.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les infections par des pathogènes intracellulaires, comme les virus, seront mal contrôlées.</mark>
+- titre: Virus libre
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Les lymphocytes T8 reconnaissent les virus dans le sang et les détruisent. » Corrige.'
+  indice: Ce que reconnaît le TCR.
+  etapes:
+  - type: methode
+    titre: Erreur
+    texte: Le TCR ne reconnaît pas d'antigène libre.
+  - type: methode
+    titre: Réalité
+    texte: Il reconnaît un peptide viral présenté par le CMH I d'une cellule infectée.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les LTc détruisent les cellules infectées, pas les virus libres (rôle des anticorps).</mark>

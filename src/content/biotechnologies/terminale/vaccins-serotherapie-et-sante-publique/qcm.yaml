@@ -1,0 +1,37 @@
+questions:
+- question: La sérothérapie consiste à injecter…
+  choix:
+  - des anticorps
+  - un antigène atténué
+  - une anatoxine
+  - un adjuvant seul
+  bonne: 0
+  explication: Immunité passive.
+  revoir: cours
+- question: Un adjuvant…
+  choix:
+  - augmente l'immunogénicité du vaccin
+  - est l'antigène du vaccin
+  - est un antibiotique
+  - supprime la mémoire
+  bonne: 0
+  explication: Sels d'aluminium.
+  revoir: cours
+- question: La protection apportée par un vaccin…
+  choix:
+  - apparaît en quelques semaines et dure longtemps
+  - est immédiate et brève
+  - ne repose pas sur la mémoire
+  - est transmise par le sérum du vacciné uniquement
+  bonne: 0
+  explication: Lymphocytes mémoire.
+  revoir: cours
+- question: Un vaccin vivant atténué est déconseillé…
+  choix:
+  - aux personnes immunodéprimées
+  - aux adultes en bonne santé
+  - aux personnes déjà vaccinées
+  - à tout le monde
+  bonne: 0
+  explication: Risque de multiplication.
+  revoir: cours

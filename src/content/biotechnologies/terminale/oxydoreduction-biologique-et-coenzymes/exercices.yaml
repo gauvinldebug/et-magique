@@ -1,0 +1,58 @@
+exercices:
+- titre: Demi-équation
+  difficulte: 1
+  type: application
+  enonce: Écris la demi-équation du couple FAD/FADH₂.
+  indice: Deux électrons, deux protons.
+  etapes:
+  - type: methode
+    titre: Équilibre
+    texte: FAD gagne 2 électrons et 2 protons.
+  - type: conc
+    titre: Réponse
+    texte: <mark>FAD + 2 e⁻ + 2 H⁺ ⇌ FADH₂.</mark>
+- titre: Sens spontané
+  difficulte: 2
+  type: methode
+  enonce: 'Couples : pyruvate/lactate (−0,19 V) et NAD⁺/NADH (−0,32 V). Quelle réaction se produit spontanément ? Écris son équation.'
+  indice: 'Réducteur le plus fort : couple le plus bas.'
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: 'NAD⁺/NADH est le plus bas : NADH est le réducteur le plus fort ; le pyruvate est l''oxydant le plus fort.'
+  - type: methode
+    titre: Équation
+    texte: pyruvate + NADH + H⁺ → lactate + NAD⁺.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le NADH réduit le pyruvate en lactate : c''est la fermentation lactique.</mark>'
+- titre: Calcul de ΔrG'°
+  difficulte: 2
+  type: bac
+  enonce: 'Calcule ΔrG''° de la réaction pyruvate + NADH + H⁺ → lactate + NAD⁺. Données : E''°(pyruvate/lactate) = −0,19 V, E''°(NAD⁺/NADH) = −0,32 V, F = 96 485 C/mol.'
+  indice: n = 2.
+  etapes:
+  - type: calcul
+    titre: ΔE
+    texte: ΔE'° = −0,19 − (−0,32) = 0,13 V.
+  - type: calcul
+    titre: ΔrG
+    texte: ΔrG'° = −2 × 96 485 × 0,13 ≈ −25 100 J/mol.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>ΔrG''° ≈ −25 kJ/mol : réaction spontanée.</mark>'
+- titre: Accepteur et donneur inversés
+  difficulte: 2
+  type: piege
+  enonce: Pour la réoxydation du NADH par O₂, un élève calcule ΔE'° = −0,32 − 0,82 = −1,14 V et conclut que la réaction n'est pas spontanée. Corrige.
+  indice: Qui reçoit les électrons ?
+  etapes:
+  - type: methode
+    titre: Erreur
+    texte: Il a fait donneur − accepteur.
+  - type: calcul
+    titre: Calcul juste
+    texte: ΔE'° = 0,82 − (−0,32) = +1,14 V, donc ΔrG'° < 0.
+  - type: conc
+    titre: Correction
+    texte: '<mark>O₂ est l''accepteur : la réaction est spontanée (ΔrG''° ≈ −220 kJ/mol de NADH).</mark>'

@@ -1,0 +1,37 @@
+questions:
+- question: La rougeur d'une inflammation est due…
+  choix:
+  - à la vasodilatation
+  - à la diapédèse
+  - à la phagocytose
+  - à l'exsudation
+  bonne: 0
+  explication: Afflux de sang.
+  revoir: cours
+- question: Le passage des phagocytes du sang vers les tissus s'appelle…
+  choix:
+  - la diapédèse
+  - le chimiotactisme
+  - l'endocytose
+  - l'exsudation
+  bonne: 0
+  explication: À travers la paroi.
+  revoir: cours
+- question: Les cellules sentinelles reconnaissent…
+  choix:
+  - des motifs moléculaires communs aux microbes
+  - un seul antigène précis
+  - uniquement les virus
+  - les cellules du soi
+  bonne: 0
+  explication: LPS, peptidoglycane.
+  revoir: cours
+- question: Un pathogène opportuniste…
+  choix:
+  - profite d'un déséquilibre du microbiote ou d'une immunité affaiblie
+  - est toujours mortel
+  - est un virus
+  - appartient au soi
+  bonne: 0
+  explication: C. difficile, Candida.
+  revoir: cours

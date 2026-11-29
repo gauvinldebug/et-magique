@@ -1,0 +1,58 @@
+exercices:
+- titre: Bilan lactique
+  difficulte: 1
+  type: application
+  enonce: Écris le bilan de la fermentation homolactique d'une molécule de glucose.
+  indice: 2 pyruvates réduits.
+  etapes:
+  - type: methode
+    titre: Produits
+    texte: 2 lactates et 2 ATP.
+  - type: conc
+    titre: Réponse
+    texte: <mark>glucose + 2 ADP + 2 Pᵢ → 2 lactate + 2 ATP + 2 H₂O.</mark>
+- titre: Respiration ou fermentation
+  difficulte: 2
+  type: methode
+  enonce: Une bactérie cultivée sans O₂ dégrade le glucose en lactate. Une autre, sans O₂ aussi, réduit le nitrate en nitrite. Laquelle fermente ? Justifie.
+  indice: Nature de l'accepteur final.
+  etapes:
+  - type: methode
+    titre: Première
+    texte: 'Accepteur final : pyruvate, molécule organique interne : fermentation.'
+  - type: methode
+    titre: Seconde
+    texte: 'Accepteur final : nitrate, minéral externe, via une chaîne respiratoire : respiration anaérobie.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Seule la première fermente ; la seconde respire en anaérobiose.</mark>
+- titre: Biomasse ou éthanol
+  difficulte: 2
+  type: bac
+  enonce: Un industriel veut produire de la levure de boulanger. Doit-il aérer la cuve ? Justifie par le rendement énergétique.
+  indice: ATP par glucose.
+  etapes:
+  - type: calcul
+    titre: Comparaison
+    texte: 'Respiration : environ 30 ATP par glucose ; fermentation : 2.'
+  - type: methode
+    titre: Conséquence
+    texte: Plus d'ATP par glucose permet plus de synthèses, donc plus de biomasse.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Il faut aérer : la respiration donne environ 15 fois plus d''ATP et donc plus de levures.</mark>'
+- titre: ATP du lactate
+  difficulte: 2
+  type: piege
+  enonce: Un élève écrit que la réduction du pyruvate en lactate produit 2 ATP, en plus des 2 ATP de la glycolyse, soit 4 ATP. Corrige.
+  indice: Rôle de cette réduction.
+  etapes:
+  - type: methode
+    titre: Erreur
+    texte: La réduction du pyruvate ne produit pas d'ATP.
+  - type: methode
+    titre: Rôle
+    texte: Elle réoxyde le NADH pour que la glycolyse continue.
+  - type: conc
+    titre: Correction
+    texte: <mark>La fermentation lactique produit 2 ATP par glucose, tous issus de la glycolyse.</mark>

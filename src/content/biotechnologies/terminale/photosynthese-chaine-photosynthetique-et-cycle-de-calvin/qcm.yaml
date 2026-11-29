@@ -1,0 +1,37 @@
+questions:
+- question: Le dioxygène libéré par la photosynthèse provient…
+  choix:
+  - de l'eau
+  - du CO₂
+  - du glucose
+  - du NADPH
+  bonne: 0
+  explication: Photolyse.
+  revoir: cours
+- question: Le cycle de Calvin consomme…
+  choix:
+  - de l'ATP et du NADPH
+  - de l'O₂
+  - de la lumière directement
+  - du glucose
+  bonne: 0
+  explication: Produits de la chaîne.
+  revoir: cours
+- question: Le cycle de Calvin a lieu…
+  choix:
+  - dans le stroma
+  - dans les thylakoïdes
+  - dans la mitochondrie
+  - dans le cytoplasme
+  bonne: 0
+  explication: Compartiment.
+  revoir: cours
+- question: La fluorescence de la chlorophylle extraite montre…
+  choix:
+  - qu'elle a été excitée par la lumière
+  - qu'elle produit du glucose
+  - qu'elle fixe le CO₂
+  - qu'elle respire
+  bonne: 0
+  explication: Électron excité non transmis.
+  revoir: cours

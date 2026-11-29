@@ -1,0 +1,61 @@
+exercices:
+- titre: Rôle du lysozyme
+  difficulte: 1
+  type: application
+  enonce: Le lysozyme des larmes est actif surtout contre les bactéries à Gram positif. Explique pourquoi.
+  indice: Cible du lysozyme et paroi des Gram +.
+  etapes:
+  - type: methode
+    titre: Cible
+    texte: Le lysozyme hydrolyse le peptidoglycane.
+  - type: methode
+    titre: Gram +
+    texte: Leur peptidoglycane épais est directement exposé, sans membrane externe.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le lysozyme détruit le peptidoglycane, accessible chez les Gram + qui n'ont pas de membrane externe.</mark>
+- titre: Ordonner l'inflammation
+  difficulte: 2
+  type: methode
+  enonce: 'Remets dans l''ordre : diapédèse, reconnaissance du LPS, vasodilatation, phagocytose, sécrétion de cytokines, chimiotactisme.'
+  indice: De la détection à la destruction.
+  etapes:
+  - type: methode
+    titre: Détection
+    texte: Reconnaissance du LPS, puis sécrétion de cytokines.
+  - type: methode
+    titre: Vaisseaux
+    texte: Vasodilatation, puis diapédèse et chimiotactisme.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Reconnaissance → cytokines → vasodilatation → diapédèse → chimiotactisme → phagocytose.</mark>
+- titre: Antibiotique et mycose
+  difficulte: 2
+  type: bac
+  enonce: Après dix jours d'antibiotique à large spectre, une patiente développe une mycose vaginale à Candida albicans. Explique.
+  indice: Rôle du microbiote.
+  etapes:
+  - type: methode
+    titre: Effet de l'antibiotique
+    texte: Il détruit les bactéries du microbiote, sans agir sur les levures.
+  - type: methode
+    titre: Conséquence
+    texte: Candida, opportuniste, n'est plus en compétition et prolifère.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le déséquilibre du microbiote a permis la prolifération d'un pathogène opportuniste.</mark>
+- titre: Spécificité
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Les macrophages possèdent un récepteur spécifique de chaque espèce de bactérie. » Corrige.'
+  indice: Que reconnaissent leurs récepteurs ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Les récepteurs de l'immunité innée reconnaissent des motifs communs (LPS, peptidoglycane).
+  - type: methode
+    titre: Conséquence
+    texte: Un même récepteur reconnaît de nombreuses espèces.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les sentinelles reconnaissent des motifs partagés par des groupes de microbes, pas une espèce précise.</mark>

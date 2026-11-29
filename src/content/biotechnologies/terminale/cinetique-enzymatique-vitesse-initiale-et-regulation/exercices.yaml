@@ -1,0 +1,58 @@
+exercices:
+- titre: Calculer vi
+  difficulte: 1
+  type: application
+  enonce: Le produit passe de 0 à 0,30 mmol/L en 3 min, de façon linéaire. Calcule la vitesse initiale.
+  indice: Pente de la droite.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 0,30 / 3 = 0,10 mmol·L⁻¹·min⁻¹.
+  - type: conc
+    titre: Réponse
+    texte: <mark>vi = 0,10 mmol·L⁻¹·min⁻¹.</mark>
+- titre: Interpréter un plateau
+  difficulte: 2
+  type: methode
+  enonce: En doublant [S] de 50 à 100 mmol/L, vi passe de 9,8 à 9,9 µmol·L⁻¹·min⁻¹. Interprète.
+  indice: Que se passe-t-il au niveau des sites actifs ?
+  etapes:
+  - type: methode
+    titre: Constat
+    texte: 'vi ne change presque plus : on est au plateau.'
+  - type: methode
+    titre: Interprétation
+    texte: Tous les sites actifs sont occupés.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''enzyme est saturée : vi ≈ vi max, ajouter du substrat ne sert plus.</mark>'
+- titre: Régulation de la PFK
+  difficulte: 2
+  type: bac
+  enonce: Dans une cellule au repos, l'ATP est abondant. Comment évolue l'activité de la phosphofructokinase ? Quel est l'intérêt pour la cellule ?
+  indice: Effecteur et boucle de régulation.
+  etapes:
+  - type: methode
+    titre: Effet
+    texte: 'L''ATP inhibe la PFK : la glycolyse ralentit.'
+  - type: methode
+    titre: Intérêt
+    texte: La cellule ne dégrade pas de glucose inutilement.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Rétro-inhibition par l''ATP : la PFK ralentit, ce qui évite le gaspillage du glucose.</mark>'
+- titre: Vitesse moyenne
+  difficulte: 2
+  type: piege
+  enonce: 'Avec les mesures 0 min : 0 ; 2 min : 0,24 ; 10 min : 0,62 mmol/L, un élève calcule vi = 0,62/10 = 0,062 mmol·L⁻¹·min⁻¹. Corrige.'
+  indice: La courbe est-elle linéaire jusqu'à 10 min ?
+  etapes:
+  - type: methode
+    titre: Erreur
+    texte: 'La réaction ralentit après 2 min : la pente moyenne sous-estime vi.'
+  - type: calcul
+    titre: Calcul juste
+    texte: 'Sur la partie linéaire : 0,24/2 = 0,12 mmol·L⁻¹·min⁻¹.'
+  - type: conc
+    titre: Correction
+    texte: <mark>vi = 0,12 mmol·L⁻¹·min⁻¹, mesurée au début.</mark>

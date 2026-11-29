@@ -1,0 +1,37 @@
+questions:
+- question: Un oxydant est une espèce qui…
+  choix:
+  - capte des électrons
+  - cède des électrons
+  - capte des protons uniquement
+  - ne réagit pas
+  bonne: 0
+  explication: Définition.
+  revoir: cours
+- question: Le couple de E'° le plus élevé contient…
+  choix:
+  - l'oxydant le plus fort
+  - le réducteur le plus fort
+  - le coenzyme réduit
+  - toujours le NAD⁺
+  bonne: 0
+  explication: O₂/H₂O par exemple.
+  revoir: cours
+- question: ΔrG'° = −nFΔE'° est négatif quand…
+  choix:
+  - ΔE'° est positif
+  - ΔE'° est négatif
+  - n est négatif
+  - F est négatif
+  bonne: 0
+  explication: Électrons vers le haut.
+  revoir: cours
+- question: Le NADPH sert surtout…
+  choix:
+  - à l'anabolisme, comme le cycle de Calvin
+  - à la glycolyse
+  - à la fermentation lactique
+  - à l'hydrolyse de l'ATP
+  bonne: 0
+  explication: Pouvoir réducteur des synthèses.
+  revoir: cours

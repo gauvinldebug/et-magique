@@ -1,0 +1,37 @@
+questions:
+- question: Un organisme qui utilise le CO₂ comme source de carbone est…
+  choix:
+  - autotrophe
+  - hétérotrophe
+  - organotrophe
+  - phototrophe
+  bonne: 0
+  explication: Auto-.
+  revoir: cours
+- question: La nitrification est…
+  choix:
+  - l'oxydation de NH₄⁺ en NO₃⁻ en deux étapes
+  - la réduction de NO₃⁻ en N₂
+  - la fixation de N₂
+  - la minéralisation du carbone
+  bonne: 0
+  explication: Nitrosomonas puis Nitrobacter.
+  revoir: cours
+- question: Escherichia coli est…
+  choix:
+  - chimio-organo-hétérotrophe
+  - photo-litho-autotrophe
+  - chimio-litho-autotrophe
+  - photo-organo-hétérotrophe
+  bonne: 0
+  explication: Comme l'être humain.
+  revoir: cours
+- question: Un biofilm est…
+  choix:
+  - une communauté fixée sur une surface dans une matrice
+  - une culture en bouillon
+  - une colonie isolée
+  - un virus
+  bonne: 0
+  explication: Résistant aux désinfectants.
+  revoir: cours
