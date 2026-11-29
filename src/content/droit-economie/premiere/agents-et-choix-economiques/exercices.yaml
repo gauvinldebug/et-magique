@@ -1,0 +1,25 @@
+exercices:
+- titre: Coût d'opportunité
+  difficulte: 1
+  type: application
+  enonce: Yanis renonce à un job payé 60 € pour aller à un concert à 40 €. Quel est le coût total de sa soirée ?
+  indice: Prix plus renoncement.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: Coût = 40 € de billet + 60 € de salaire perdu.
+  - type: conc
+    titre: Réponse
+    texte: <mark>100 €, dont 60 € de coût d'opportunité.</mark>
+- titre: Raisonnement marginal
+  difficulte: 2
+  type: application
+  enonce: Un atelier vend chaque chaise 50 €. La 21e chaise coûte 45 €, la 22e 52 €. Combien en produire ?
+  indice: Compare coût et recette marginaux.
+  etapes:
+  - type: methode
+    titre: Comparaison
+    texte: '21e : 50 > 45, rentable. 22e : 50 < 52, non rentable.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>21 chaises.</mark>

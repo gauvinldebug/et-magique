@@ -1,0 +1,25 @@
+exercices:
+- titre: Personne physique ou morale
+  difficulte: 1
+  type: application
+  enonce: 'Classe : une SARL, un enfant de 3 ans, la commune de Lyon, un chien.'
+  indice: Qui a la personnalité juridique ?
+  etapes:
+  - type: methode
+    titre: Critère
+    texte: Les humains et certains groupements ont la personnalité juridique.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Physique : l''enfant. Morales : la SARL et la commune. Le chien n''est pas une personne.</mark>'
+- titre: Un mineur peut-il signer ?
+  difficulte: 2
+  type: application
+  enonce: Lucas, 15 ans, achète seul une console à 450 €. La vente est-elle valable ?
+  indice: Acte de la vie courante ?
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Le mineur ne peut faire seul que les actes de la vie courante.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Un achat de 450 € dépasse probablement la vie courante : les parents peuvent demander l''annulation.</mark>'

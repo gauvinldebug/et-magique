@@ -1,0 +1,25 @@
+exercices:
+- titre: Action ou obligation
+  difficulte: 1
+  type: application
+  enonce: Un épargnant veut un revenu fixe et le remboursement à date connue. Que doit-il acheter ?
+  indice: Intérêts fixes.
+  etapes:
+  - type: methode
+    titre: Distinction
+    texte: L'obligation verse un intérêt fixé et est remboursée à l'échéance.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une obligation.</mark>
+- titre: Les taux directeurs
+  difficulte: 3
+  type: application
+  enonce: L'inflation atteint 6 % dans la zone euro. Que fait probablement la BCE ?
+  indice: Freiner le crédit.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: Hausser les taux rend le crédit plus cher, ce qui ralentit la demande et les prix.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle relève ses taux directeurs.</mark>

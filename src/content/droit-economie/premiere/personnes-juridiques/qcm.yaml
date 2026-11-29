@@ -1,0 +1,28 @@
+questions:
+- question: La personnalité juridique commence…
+  choix:
+  - à la naissance, si l'enfant naît vivant et viable
+  - à 18 ans
+  - à la conception toujours
+  - à l'inscription à l'école
+  bonne: 0
+  explication: Et s'achève au décès.
+  revoir: cours
+- question: Une association acquiert la personnalité juridique par…
+  choix:
+  - une déclaration en préfecture
+  - un vote des membres seulement
+  - un jugement
+  - un dépôt à l'INPI
+  bonne: 0
+  explication: Formalité obligatoire.
+  revoir: cours
+- question: Sous tutelle, la personne est…
+  choix:
+  - représentée
+  - assistée
+  - totalement libre
+  - émancipée
+  bonne: 0
+  explication: La curatelle assiste.
+  revoir: cours

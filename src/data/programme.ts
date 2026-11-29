@@ -993,4 +993,22 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'sport-sante', titre: 'Activité physique, santé et prévention' },
     ],
   },
+  'droit-economie': {
+    premiere: [
+      { slug: 'fonctions-et-regle-de-droit', titre: 'Le droit, ses fonctions et la règle de droit' },
+      { slug: 'sources-du-droit', titre: 'Les sources du droit et leur hiérarchie' },
+      { slug: 'litige-et-preuve', titre: 'Le litige et la preuve' },
+      { slug: 'recours-au-juge', titre: 'Le recours au juge : procès civil et procès pénal' },
+      { slug: 'personnes-juridiques', titre: 'Les personnes juridiques, leur capacité et leur patrimoine' },
+      { slug: 'droits-extrapatrimoniaux', titre: 'Les droits extrapatrimoniaux : vie privée, image, données personnelles' },
+      { slug: 'droit-de-propriete', titre: 'Le droit de propriété sur les biens corporels et incorporels' },
+      { slug: 'agents-et-choix-economiques', titre: 'Les agents économiques et leurs choix' },
+      { slug: 'echanges-et-monnaie', titre: 'Les échanges, le circuit économique et la monnaie' },
+      { slug: 'production-et-richesse', titre: 'Produire des richesses et les mesurer' },
+      { slug: 'repartition-des-revenus', titre: 'La répartition des revenus et la redistribution' },
+      { slug: 'consommation-et-epargne', titre: 'Consommer ou épargner : les choix des ménages' },
+      { slug: 'financement-de-l-economie', titre: 'Le financement de l\'activité économique' },
+      { slug: 'marches-et-concurrence', titre: 'Les marchés et la concurrence' },
+    ],
+  },
 };

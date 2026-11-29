@@ -1,0 +1,37 @@
+exercices:
+- titre: Droit ou morale ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe ces règles : « ne pas dépasser 50 km/h en ville », « dire merci », « payer ses impôts ».'
+  indice: Cherche une sanction publique.
+  etapes:
+  - type: methode
+    titre: Critère
+    texte: Une règle de droit est sanctionnée par l'autorité publique.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Droit : vitesse et impôts. Morale ou politesse : dire merci.</mark>'
+- titre: Qualifier une situation
+  difficulte: 2
+  type: application
+  enonce: Tom vend sur internet des objets qu'il fabrique lui-même, à de nombreux clients. Est-il un consommateur ou un professionnel ?
+  indice: Il vend de façon habituelle.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: Il exerce une activité habituelle de vente pour en tirer un revenu.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Il est un professionnel : il doit respecter les règles qui protègent ses clients consommateurs.</mark>'
+- titre: L'ordre public
+  difficulte: 2
+  type: application
+  enonce: Un contrat de travail prévoit que le salarié renonce à tous ses congés payés. Cette clause est-elle valable ?
+  indice: Les congés payés sont une règle protectrice.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Les congés payés relèvent de l'ordre public social.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La clause est nulle : on ne peut pas renoncer par contrat à une règle d''ordre public.</mark>'

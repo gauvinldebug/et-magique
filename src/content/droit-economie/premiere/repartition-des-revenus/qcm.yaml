@@ -1,0 +1,28 @@
+questions:
+- question: Un dividende est un revenu…
+  choix:
+  - du capital
+  - du travail
+  - de transfert
+  - mixte
+  bonne: 0
+  explication: Part des bénéfices aux actionnaires.
+  revoir: cours
+- question: L'impôt sur le revenu en France est…
+  choix:
+  - progressif
+  - proportionnel
+  - forfaitaire
+  - facultatif
+  bonne: 0
+  explication: Le taux monte avec le revenu.
+  revoir: cours
+- question: Le revenu disponible est égal à…
+  choix:
+  - revenus primaires − prélèvements + transferts
+  - salaires + profits
+  - PIB / population
+  - consommation + épargne − impôts
+  bonne: 0
+  explication: Ce qu'on peut consommer ou épargner.
+  revoir: cours

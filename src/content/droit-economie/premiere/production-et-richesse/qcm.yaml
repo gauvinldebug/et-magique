@@ -1,0 +1,28 @@
+questions:
+- question: La valeur ajoutée est égale à…
+  choix:
+  - chiffre d'affaires − consommations intermédiaires
+  - chiffre d'affaires + salaires
+  - profit − impôts
+  - production × prix
+  bonne: 0
+  explication: Évite le double compte.
+  revoir: cours
+- question: Le PIB est calculé en France par…
+  choix:
+  - l'INSEE
+  - la Banque de France seule
+  - la CNIL
+  - l'INPI
+  bonne: 0
+  explication: Comptabilité nationale.
+  revoir: cours
+- question: L'IDH combine…
+  choix:
+  - revenu, santé et éducation
+  - PIB et dette
+  - exportations et importations
+  - prix et salaires
+  bonne: 0
+  explication: Indice de développement humain.
+  revoir: cours

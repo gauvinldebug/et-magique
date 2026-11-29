@@ -1,0 +1,28 @@
+questions:
+- question: Les ménages ont en général…
+  choix:
+  - une capacité de financement
+  - un besoin de financement
+  - aucune épargne
+  - un rôle de banque centrale
+  bonne: 0
+  explication: Ils épargnent plus qu'ils n'investissent.
+  revoir: cours
+- question: Le crédit bancaire est un financement…
+  choix:
+  - indirect
+  - direct
+  - interne
+  - public
+  bonne: 0
+  explication: La banque est intermédiaire.
+  revoir: cours
+- question: La banque centrale de la zone euro est…
+  choix:
+  - la BCE
+  - la Banque de France seule
+  - le FMI
+  - la Bourse de Paris
+  bonne: 0
+  explication: À Francfort.
+  revoir: cours

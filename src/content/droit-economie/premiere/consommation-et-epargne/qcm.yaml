@@ -1,0 +1,28 @@
+questions:
+- question: Le taux d'épargne est égal à…
+  choix:
+  - épargne / revenu disponible
+  - consommation / revenu
+  - revenu / prix
+  - épargne × revenu
+  bonne: 0
+  explication: Part du revenu épargnée.
+  revoir: cours
+- question: L'indice des prix à la consommation est calculé par…
+  choix:
+  - l'INSEE
+  - la CNIL
+  - les banques
+  - le Parlement
+  bonne: 0
+  explication: Sur un panier de biens.
+  revoir: cours
+- question: Depuis 50 ans, la part de l'alimentation dans le budget…
+  choix:
+  - a baissé
+  - a doublé
+  - est restée stable
+  - a disparu
+  bonne: 0
+  explication: Au profit des services.
+  revoir: cours
