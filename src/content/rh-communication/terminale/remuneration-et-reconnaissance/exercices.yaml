@@ -1,0 +1,25 @@
+exercices:
+- titre: Classer les éléments
+  difficulte: 1
+  type: application
+  enonce: 'Classe chaque élément : a) prime versée à un vendeur qui dépasse son objectif ; b) somme versée à tous parce que la satisfaction client a dépassé 90 % ; c) part du bénéfice redistribuée dans une entreprise de 300 salariés ; d) voiture de fonction.'
+  indice: Individuel ou collectif ? Obligatoire ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: a) récompense personnelle ; b) performance collective choisie par accord ; c) dispositif légal sur le bénéfice ; d) bien fourni par l'employeur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) prime individuelle ; b) intéressement ; c) participation ; d) avantage en nature.</mark>
+- titre: Abondement
+  difficulte: 2
+  type: application
+  enonce: Un salarié verse 1 000 € sur le PEE de son entreprise. L'employeur abonde à 150 % dans la limite de 1 200 €. Combien l'employeur verse-t-il ? Quel est l'intérêt pour chacun ?
+  indice: 1,5 × 1 000, plafonné.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 1,5 × 1 000 = 1 500 €, plafonné à 1 200 €.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>1 200 € d''abondement : le salarié double presque son épargne, l''entreprise fidélise avec un coût socialement avantageux.</mark>'

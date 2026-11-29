@@ -1,0 +1,25 @@
+exercices:
+- titre: Forme de relation de travail
+  difficulte: 1
+  type: application
+  enonce: 'Identifie la forme : a) un graphiste réalise un logo pour une entreprise et lui envoie une facture ; b) une entreprise fait appel à une agence pour remplacer un salarié malade pendant trois semaines ; c) un consultant trouve ses clients mais reçoit chaque mois un bulletin de paie d''une société qui facture à sa place.'
+  indice: Subordination, mise à disposition ou facturation tierce ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: a) prestation sans lien de subordination ; b) salarié d'une agence mis à disposition ; c) salarié d'une société qui facture le client.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) travail indépendant ; b) intérim ; c) portage salarial.</mark>
+- titre: OETH
+  difficulte: 2
+  type: application
+  enonce: Une entreprise compte 150 salariés et emploie 5 travailleurs handicapés. Respecte-t-elle l'obligation d'emploi ? Sinon, combien en manque-t-il ?
+  indice: 6 % de l'effectif.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 6 % × 150 = 9 travailleurs handicapés attendus ; 9 − 5 = 4.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : il en manque 4 ; à défaut, elle doit verser une contribution.</mark>'

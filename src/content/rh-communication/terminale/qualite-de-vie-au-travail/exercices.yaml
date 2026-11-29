@@ -1,0 +1,25 @@
+exercices:
+- titre: Durée du travail
+  difficulte: 1
+  type: application
+  enonce: Un salarié a travaillé de 8 h à 19 h avec une heure de pause, et doit reprendre le lendemain à 5 h. Ces horaires respectent-ils la loi ?
+  indice: Durée quotidienne et repos.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Travail effectif : 10 heures, à la limite maximale. Repos entre 19 h et 5 h : 10 heures, inférieur aux 11 heures obligatoires.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : la durée quotidienne est au maximum autorisé, mais le repos de 11 heures n''est pas respecté.</mark>'
+- titre: Améliorer un poste
+  difficulte: 2
+  type: application
+  enonce: Une assistante travaille sur un ordinateur portable posé sur une table basse, dos à une fenêtre, et se plaint de douleurs au cou. Propose trois mesures ergonomiques et explique l'intérêt pour l'organisation.
+  indice: Écran, assise, lumière.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Écran trop bas et reflets : support ou écran externe à hauteur des yeux, clavier séparé, poste perpendiculaire à la fenêtre, siège réglable.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Écran externe à hauteur des yeux, siège réglable, poste perpendiculaire à la fenêtre ; l'organisation évite un arrêt de travail et gagne en efficacité.</mark>

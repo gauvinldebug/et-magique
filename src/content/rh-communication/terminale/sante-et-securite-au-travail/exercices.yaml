@@ -1,0 +1,25 @@
+exercices:
+- titre: Taux d'absentéisme
+  difficulte: 1
+  type: application
+  enonce: Une équipe de 10 salariés devait travailler 16 000 heures dans l'année. Elle a cumulé 960 heures d'absence. Calcule le taux d'absentéisme.
+  indice: Absences ÷ heures prévues × 100.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 960 ÷ 16 000 × 100 = 6 %.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Taux d''absentéisme : 6 %.</mark>'
+- titre: Turnover
+  difficulte: 2
+  type: application
+  enonce: Une entreprise a un effectif moyen de 80 salariés. Dans l'année, 14 sont partis et 18 ont été recrutés. Calcule le taux de rotation et interprète-le si la moyenne du secteur est de 10 %.
+  indice: (départs + arrivées) ÷ 2 ÷ effectif moyen.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: (14 + 18) ÷ 2 = 16 ; 16 ÷ 80 × 100 = 20 %.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>20 %, deux fois la moyenne du secteur : signe possible d''un problème de conditions de travail ou d''intégration, et coûts de recrutement élevés.</mark>'

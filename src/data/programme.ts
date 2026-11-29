@@ -1107,4 +1107,17 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'relation-client-et-numerique', titre: 'Comment enrichir la relation client grâce au numérique ?' },
     ],
   },
+  'rh-communication': {
+    terminale: [
+      { slug: 'recruter-et-integrer', titre: 'Le recrutement suffit-il pour répondre aux besoins en compétences ?' },
+      { slug: 'evaluer-le-travail', titre: 'Peut-on tout évaluer dans le travail ?' },
+      { slug: 'formation-et-employabilite', titre: 'La gestion des compétences et des talents garantit-elle l\'employabilité ?' },
+      { slug: 'qualite-de-vie-au-travail', titre: 'Le mieux vivre au travail est-il compatible avec la performance ?' },
+      { slug: 'sante-et-securite-au-travail', titre: 'Les obligations en matière de santé et de sécurité au travail sont-elles des atouts ?' },
+      { slug: 'remuneration-et-reconnaissance', titre: 'La rémunération individuelle suffit-elle à reconnaître et valoriser l\'individu ?' },
+      { slug: 'tensions-et-conflits', titre: 'Les tensions professionnelles peuvent-elles renforcer la cohésion ?' },
+      { slug: 'dialogue-social', titre: 'À quelles conditions le dialogue social renforce-t-il durablement la cohésion ?' },
+      { slug: 'communication-rh', titre: 'Comment la communication participe-t-elle à la cohésion et à la performance ?' },
+    ],
+  },
 };
