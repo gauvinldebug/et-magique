@@ -1,0 +1,55 @@
+exercices:
+- titre: Angle et nombre de pas
+  difficulte: 1
+  type: application
+  enonce: Un moteur a un pas de 1,8°. Combien de pas pour tourner de 90° ?
+  indice: Divise.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 90/1,8 = 50 pas.
+  - type: conc
+    titre: Réponse
+    texte: <mark>50 pas.</mark>
+- titre: Vitesse de rotation
+  difficulte: 1
+  type: application
+  enonce: Un moteur de 200 pas/tour reçoit 600 impulsions par seconde. Calcule sa vitesse en tours par minute.
+  indice: Tours par seconde, puis × 60.
+  etapes:
+  - type: calcul
+    titre: Tours/s
+    texte: 600/200 = 3,0.
+  - type: calcul
+    titre: Tours/min
+    texte: 3,0 × 60 = 180.
+  - type: conc
+    titre: Réponse
+    texte: <mark>180 tr/min.</mark>
+- titre: Comparer des champs
+  difficulte: 2
+  type: methode
+  enonce: Un teslamètre mesure 12 mT près d'une bobine. Combien de fois le champ terrestre horizontal (2 × 10⁻⁵ T) cela représente-t-il ?
+  indice: Même unité.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 12 × 10⁻³ / 2 × 10⁻⁵ = 600.
+  - type: conc
+    titre: Réponse
+    texte: <mark>600 fois le champ terrestre.</mark>
+- titre: Platine de microscope
+  difficulte: 2
+  type: bac
+  enonce: Une platine doit se déplacer de 0,25 mm avec une précision de 5 µm. Le moteur fait 200 pas/tour et la vis avance de 0,50 mm par tour. Le système convient-il ? Combien de pas faut-il ?
+  indice: Avance par pas.
+  etapes:
+  - type: calcul
+    titre: Résolution
+    texte: 0,50/200 = 2,5 µm par pas, meilleure que 5 µm.
+  - type: calcul
+    titre: Pas
+    texte: 0,25 mm / 2,5 µm = 100 pas.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Oui ; il faut 100 pas.</mark>

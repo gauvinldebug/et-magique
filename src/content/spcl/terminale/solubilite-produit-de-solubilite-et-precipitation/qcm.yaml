@@ -1,0 +1,37 @@
+questions:
+- question: Si Qr > Ks…
+  choix:
+  - un précipité se forme
+  - le solide se dissout
+  - rien ne se passe
+  - la température augmente
+  bonne: 0
+  explication: Trop d'ions.
+  revoir: cours
+- question: Pour PbI₂, Ks s'écrit en fonction de s…
+  choix:
+  - 4s³
+  - s²
+  - 2s²
+  - s³
+  bonne: 0
+  explication: '[Pb²⁺] = s, [I⁻] = 2s.'
+  revoir: cours
+- question: Un grand pKs signifie un solide…
+  choix:
+  - peu soluble
+  - très soluble
+  - gazeux
+  - coloré
+  bonne: 0
+  explication: Ks petit.
+  revoir: cours
+- question: Dans l'expression de Qr, on ne fait pas figurer…
+  choix:
+  - le solide
+  - les ions
+  - les coefficients
+  - les concentrations
+  bonne: 0
+  explication: Activité du solide égale à 1.
+  revoir: cours

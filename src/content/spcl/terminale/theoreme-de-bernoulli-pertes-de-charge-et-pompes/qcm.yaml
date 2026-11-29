@@ -1,0 +1,37 @@
+questions:
+- question: Dans un rétrécissement horizontal, la pression…
+  choix:
+  - diminue
+  - augmente
+  - reste constante
+  - s'annule toujours
+  bonne: 0
+  explication: Effet Venturi.
+  revoir: cours
+- question: La puissance utile d'une pompe vaut…
+  choix:
+  - qv × Δp
+  - qv / Δp
+  - Δp / qv
+  - ρ × g × h
+  bonne: 0
+  explication: Puissance hydraulique.
+  revoir: cours
+- question: Les pertes de charge augmentent quand…
+  choix:
+  - la vitesse augmente
+  - le diamètre augmente
+  - la conduite est plus courte
+  - on supprime des coudes
+  bonne: 0
+  explication: Frottements.
+  revoir: cours
+- question: La trompe à eau du laboratoire repose sur…
+  choix:
+  - l'effet Venturi
+  - l'effet Doppler
+  - la réflexion totale
+  - l'électrolyse
+  bonne: 0
+  explication: Dépression par un jet rapide.
+  revoir: cours

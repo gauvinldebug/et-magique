@@ -1,0 +1,58 @@
+exercices:
+- titre: Nommer un ester
+  difficulte: 1
+  type: application
+  enonce: Nomme l'ester H–COO–CH₂–CH₃ et donne ses réactifs.
+  indice: H–COOH est l'acide méthanoïque.
+  etapes:
+  - type: methode
+    titre: Acide
+    texte: Acide méthanoïque → méthanoate.
+  - type: methode
+    titre: Alcool
+    texte: Éthanol → éthyle.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Méthanoate d'éthyle, à partir d'acide méthanoïque et d'éthanol.</mark>
+- titre: Oxydation de deux alcools
+  difficulte: 1
+  type: application
+  enonce: Que donne l'oxydation ménagée du butan-1-ol en excès d'oxydant ? Et celle du butan-2-ol ?
+  indice: Classe des alcools.
+  etapes:
+  - type: methode
+    titre: Butan-1-ol
+    texte: 'Primaire : butanal puis acide butanoïque.'
+  - type: methode
+    titre: Butan-2-ol
+    texte: 'Secondaire : butanone.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Acide butanoïque et butanone.</mark>
+- titre: Saponification
+  difficulte: 2
+  type: methode
+  enonce: Écris l'équation de la saponification de l'éthanoate d'éthyle par la soude et nomme les produits.
+  indice: Ester + HO⁻.
+  etapes:
+  - type: methode
+    titre: Équation
+    texte: CH₃COOC₂H₅ + HO⁻ → CH₃COO⁻ + C₂H₅OH.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ion éthanoate et éthanol ; réaction totale.</mark>
+- titre: Synthèse du paracétamol
+  difficulte: 2
+  type: bac
+  enonce: Le paracétamol est un amide obtenu à partir du 4-aminophénol (qui porte un groupe –NH₂). Quel second réactif utiliser pour une réaction rapide et totale, et quel sous-produit obtient-on ?
+  indice: Dérivé d'acide réactif.
+  etapes:
+  - type: methode
+    titre: Réactif
+    texte: L'anhydride éthanoïque, qui réagit avec le groupe –NH₂.
+  - type: methode
+    titre: Sous-produit
+    texte: L'acide éthanoïque.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Anhydride éthanoïque ; sous-produit : acide éthanoïque.</mark>'

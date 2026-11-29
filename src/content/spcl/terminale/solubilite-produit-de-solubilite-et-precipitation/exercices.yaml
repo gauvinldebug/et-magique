@@ -1,0 +1,58 @@
+exercices:
+- titre: Solubilité de AgBr
+  difficulte: 1
+  type: application
+  enonce: Ks(AgBr) = 5,0 × 10⁻¹³. Calcule sa solubilité dans l'eau pure.
+  indice: Un cation et un anion.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: s = √(5,0 × 10⁻¹³) ≈ 7,1 × 10⁻⁷ mol/L.
+  - type: conc
+    titre: Réponse
+    texte: <mark>s ≈ 7,1 × 10⁻⁷ mol/L.</mark>
+- titre: Hydroxyde de calcium
+  difficulte: 2
+  type: methode
+  enonce: Ks(Ca(OH)₂) = 5,5 × 10⁻⁶. Calcule la solubilité et la concentration en ions hydroxyde de la solution saturée.
+  indice: Ks = 4s³.
+  etapes:
+  - type: calcul
+    titre: s
+    texte: s = (5,5 × 10⁻⁶ / 4)^(1/3) ≈ 1,1 × 10⁻² mol/L.
+  - type: calcul
+    titre: HO⁻
+    texte: '[HO⁻] = 2s ≈ 2,2 × 10⁻² mol/L.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>s ≈ 1,1 × 10⁻² mol/L ; [HO⁻] ≈ 2,2 × 10⁻² mol/L (pH ≈ 12,3).</mark>
+- titre: Précipité ou pas
+  difficulte: 2
+  type: application
+  enonce: On mélange volumes égaux de sulfate de sodium à 2,0 × 10⁻³ mol/L et de chlorure de calcium à 2,0 × 10⁻³ mol/L. Ks(CaSO₄) = 2,4 × 10⁻⁵. Un précipité se forme-t-il ?
+  indice: Dilution par 2.
+  etapes:
+  - type: calcul
+    titre: Concentrations
+    texte: 1,0 × 10⁻³ mol/L chacune.
+  - type: calcul
+    titre: Qr
+    texte: 1,0 × 10⁻⁶.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Qr < Ks : pas de précipité.</mark>'
+- titre: Séparer Fe³⁺ et Cu²⁺
+  difficulte: 2
+  type: bac
+  enonce: Une solution contient Fe³⁺ et Cu²⁺ à 0,010 mol/L. Fe(OH)₃ commence à précipiter vers pH 2,2 et est quasi totalement précipité à pH 3,2 ; Cu(OH)₂ commence à précipiter vers pH 5,2. Comment séparer les deux ions ?
+  indice: Cherche un intervalle de pH.
+  etapes:
+  - type: methode
+    titre: Intervalle
+    texte: Entre pH 3,2 et 5,2, le fer est précipité et le cuivre reste dissous.
+  - type: methode
+    titre: Protocole
+    texte: 'Ajouter de la soude jusqu''à pH 4 environ, filtrer : Fe(OH)₃ reste sur le filtre, Cu²⁺ passe dans le filtrat.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Régler le pH vers 4 puis filtrer.</mark>

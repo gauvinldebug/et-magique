@@ -1,0 +1,55 @@
+exercices:
+- titre: Niveau sonore
+  difficulte: 1
+  type: application
+  enonce: Une intensité sonore vaut 1,0 × 10⁻⁵ W/m². Calcule le niveau en dB.
+  indice: L = 10 log(I/I₀).
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 10 log(10⁷) = 70 dB.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L = 70 dB.</mark>
+- titre: Deux machines
+  difficulte: 2
+  type: methode
+  enonce: Une machine produit 80 dB. Quel niveau produisent deux machines identiques ?
+  indice: Additionne les intensités.
+  etapes:
+  - type: calcul
+    titre: Intensité
+    texte: 'Une : 10⁻⁴ W/m² ; deux : 2 × 10⁻⁴ W/m².'
+  - type: calcul
+    titre: Niveau
+    texte: 10 log(2 × 10⁸) ≈ 83 dB.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 83 dB.</mark>
+- titre: Tuyau d'orgue
+  difficulte: 2
+  type: application
+  enonce: Un tuyau d'orgue ouvert aux deux extrémités mesure 0,39 m (v = 343 m/s). Calcule son fondamental. Et s'il était fermé à un bout ?
+  indice: Formules des modes propres.
+  etapes:
+  - type: calcul
+    titre: Ouvert
+    texte: 343/(2 × 0,39) ≈ 440 Hz.
+  - type: calcul
+    titre: Fermé
+    texte: 343/(4 × 0,39) ≈ 220 Hz.
+  - type: conc
+    titre: Réponse
+    texte: <mark>440 Hz ouvert, 220 Hz fermé (une octave plus bas).</mark>
+- titre: Distance entre nœuds
+  difficulte: 1
+  type: piege
+  enonce: Sur une corde en onde stationnaire, un élève mesure 30 cm entre deux nœuds consécutifs et annonce λ = 30 cm. Corrige.
+  indice: Distance entre nœuds.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Deux nœuds consécutifs sont séparés de λ/2.
+  - type: conc
+    titre: Réponse
+    texte: <mark>λ = 60 cm.</mark>

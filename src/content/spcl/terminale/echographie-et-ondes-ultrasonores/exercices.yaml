@@ -1,0 +1,55 @@
+exercices:
+- titre: Profondeur d'un écho
+  difficulte: 1
+  type: application
+  enonce: Un écho revient 39 µs après l'émission (v = 1 540 m/s). À quelle profondeur est l'interface ?
+  indice: d = v·Δt/2.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 1 540 × 39 × 10⁻⁶ / 2 ≈ 0,030 m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 3,0 cm.</mark>
+- titre: Rôle du gel
+  difficulte: 2
+  type: methode
+  enonce: Calcule R à l'interface air (Z = 430) / peau (Z = 1,6 × 10⁶), en kg·m⁻²·s⁻¹. Conclus sur l'utilité du gel.
+  indice: Impédances très différentes.
+  etapes:
+  - type: calcul
+    titre: R
+    texte: ((1,6 × 10⁶ − 430)/(1,6 × 10⁶ + 430))² ≈ 0,999.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>99,9 % de l''onde serait réfléchie : sans gel, presque rien n''entre dans le corps.</mark>'
+- titre: Choisir la fréquence
+  difficulte: 2
+  type: bac
+  enonce: On hésite entre 3,5 MHz et 12 MHz pour examiner un tendon à 1 cm sous la peau. Calcule les longueurs d'onde et choisis.
+  indice: λ = v/f.
+  etapes:
+  - type: calcul
+    titre: 3,5 MHz
+    texte: 1 540/3,5 × 10⁶ ≈ 0,44 mm.
+  - type: calcul
+    titre: 12 MHz
+    texte: 1 540/12 × 10⁶ ≈ 0,13 mm.
+  - type: methode
+    titre: Choix
+    texte: 'Le tendon est peu profond : l''atténuation n''est pas gênante, on privilégie la finesse.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>12 MHz.</mark>
+- titre: Organe trop profond
+  difficulte: 1
+  type: piege
+  enonce: Un élève calcule d = v × Δt et trouve un rein à 18 cm de profondeur pour Δt = 117 µs. Corrige.
+  indice: Aller-retour.
+  etapes:
+  - type: calcul
+    titre: Correction
+    texte: 1 540 × 117 × 10⁻⁶ / 2 ≈ 0,090 m.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le rein est à 9 cm : il fallait diviser par 2.</mark>'

@@ -1,0 +1,64 @@
+exercices:
+- titre: Identifier les grandeurs
+  difficulte: 1
+  type: application
+  enonce: On régule le pH d'une cuve en ajoutant de la soude par une pompe doseuse ; l'arrivée d'eau acide varie. Identifie grandeur réglée, réglante, perturbation et actionneur.
+  indice: Que veut-on maintenir ?
+  etapes:
+  - type: methode
+    titre: Réglée
+    texte: Le pH.
+  - type: methode
+    titre: Réglante
+    texte: Le débit de soude.
+  - type: methode
+    titre: Perturbation
+    texte: Le débit ou l'acidité de l'eau entrante.
+  - type: conc
+    titre: Réponse
+    texte: <mark>pH réglé, débit de soude réglant, eau acide perturbatrice, pompe doseuse actionneur.</mark>
+- titre: Point de fonctionnement
+  difficulte: 2
+  type: methode
+  enonce: 'Procédé : h = 0,50 Q (h en cm, Q en %). Régulateur P : Q = 4 (60 − h). Calcule le niveau d''équilibre et l''écart statique pour une consigne de 60 cm.'
+  indice: Résous le système.
+  etapes:
+  - type: calcul
+    titre: Équation
+    texte: h = 0,50 × 4 (60 − h) = 120 − 2h.
+  - type: calcul
+    titre: Niveau
+    texte: 3h = 120, h = 40 cm.
+  - type: conc
+    titre: Réponse
+    texte: <mark>h = 40 cm ; écart statique de 20 cm.</mark>
+- titre: Lire une réponse
+  difficulte: 2
+  type: application
+  enonce: Après un échelon de consigne de 20 °C à 50 °C, la température monte jusqu'à 54 °C puis se stabilise à 50 °C ; elle reste entre 48,5 et 51,5 °C à partir de t = 180 s. Donne les trois critères.
+  indice: Variation finale de 30 °C.
+  etapes:
+  - type: calcul
+    titre: Dépassement
+    texte: (54 − 50)/30 ≈ 13 %.
+  - type: methode
+    titre: Précision
+    texte: Écart statique nul (correcteur PI probable).
+  - type: methode
+    titre: Rapidité
+    texte: 'Bande de 5 % de 30 °C = ±1,5 °C : temps de réponse 180 s.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Écart nul, tr5% = 180 s, dépassement 13 %.</mark>
+- titre: Augmenter le gain
+  difficulte: 2
+  type: piege
+  enonce: Pour supprimer l'écart statique, un élève multiplie Kp par 50. La température oscille fortement. Explique et propose une solution.
+  indice: Compromis précision-stabilité.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Un gain très élevé rend la boucle instable : forte réaction au moindre écart, dépassements successifs.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Revenir à un gain modéré et ajouter une action intégrale (correcteur PI).</mark>

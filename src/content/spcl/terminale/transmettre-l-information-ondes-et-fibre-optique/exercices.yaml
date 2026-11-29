@@ -1,0 +1,55 @@
+exercices:
+- titre: Divergence
+  difficulte: 1
+  type: application
+  enonce: Un téléphone reçoit 1,0 µW/m² à 200 m d'une antenne. Que reçoit-il à 400 m, en négligeant l'absorption ?
+  indice: Loi en 1/d².
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 1,0 / 4 = 0,25 µW/m².
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,25 µW/m².</mark>
+- titre: Ouverture numérique
+  difficulte: 2
+  type: methode
+  enonce: Une fibre a n₁ = 1,50 et n₂ = 1,48. Calcule son ouverture numérique et l'angle maximal d'entrée.
+  indice: ON = √(n₁² − n₂²).
+  etapes:
+  - type: calcul
+    titre: 'ON'
+    texte: √(2,25 − 2,1904) ≈ 0,244.
+  - type: calcul
+    titre: Angle
+    texte: θmax ≈ 14°.
+  - type: conc
+    titre: Réponse
+    texte: <mark>ON ≈ 0,24, cône d'acceptance d'environ 14°.</mark>
+- titre: Câble ou fibre
+  difficulte: 2
+  type: bac
+  enonce: Il faut relier deux bâtiments distants de 2,0 km. Un câble coaxial atténue de 25 dB/km, une fibre de 0,5 dB/km. Le récepteur accepte au plus 30 dB d'atténuation. Quel support choisir ?
+  indice: Calcule les atténuations totales.
+  etapes:
+  - type: calcul
+    titre: Coaxial
+    texte: '25 × 2,0 = 50 dB : trop.'
+  - type: calcul
+    titre: Fibre
+    texte: 0,5 × 2,0 = 1,0 dB.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La fibre optique, seule à respecter la contrainte.</mark>
+- titre: Atténuation et absorption
+  difficulte: 1
+  type: piege
+  enonce: Un élève affirme que si l'air n'absorbait rien, un signal Wi-Fi porterait à l'infini avec la même puissance. Corrige.
+  indice: Pense à la sphère.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Même sans absorption, la puissance se répartit sur une sphère de surface 4πd².
+  - type: conc
+    titre: Réponse
+    texte: <mark>La puissance surfacique diminue en 1/d² par simple divergence.</mark>

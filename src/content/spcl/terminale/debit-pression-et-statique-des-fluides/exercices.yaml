@@ -1,0 +1,58 @@
+exercices:
+- titre: Conservation du débit
+  difficulte: 1
+  type: application
+  enonce: L'eau passe d'un tuyau de section 4,0 cm² à 2,0 m/s dans un tuyau de section 1,0 cm². Calcule la nouvelle vitesse.
+  indice: v₁S₁ = v₂S₂.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 2,0 × 4,0/1,0 = 8,0 m/s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>8,0 m/s.</mark>
+- titre: Débit massique
+  difficulte: 1
+  type: application
+  enonce: Une pompe débite 3,6 m³/h d'éthanol (ρ = 790 kg/m³). Calcule les débits en m³/s et kg/s.
+  indice: 3 600 s dans une heure.
+  etapes:
+  - type: calcul
+    titre: Volumique
+    texte: 3,6/3 600 = 1,0 × 10⁻³ m³/s.
+  - type: calcul
+    titre: Massique
+    texte: 790 × 1,0 × 10⁻³ = 0,79 kg/s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1,0 L/s, soit 0,79 kg/s.</mark>
+- titre: Pression sous l'eau
+  difficulte: 2
+  type: methode
+  enonce: Calcule la pression absolue à 25 m sous la surface de la mer (ρ = 1 025 kg/m³, patm = 1,013 × 10⁵ Pa).
+  indice: pB = pA + ρgh.
+  etapes:
+  - type: calcul
+    titre: Supplément
+    texte: 1 025 × 9,81 × 25 ≈ 2,51 × 10⁵ Pa.
+  - type: calcul
+    titre: Absolue
+    texte: 1,013 × 10⁵ + 2,51 × 10⁵ ≈ 3,5 × 10⁵ Pa.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 3,5 bars absolus.</mark>
+- titre: Force sur une trappe
+  difficulte: 2
+  type: bac
+  enonce: Une trappe de 0,20 m² est au fond d'une cuve contenant 3,0 m d'eau. Calcule la force pressante due à l'eau.
+  indice: p = ρgh puis F = pS.
+  etapes:
+  - type: calcul
+    titre: Pression
+    texte: 1 000 × 9,81 × 3,0 ≈ 2,9 × 10⁴ Pa.
+  - type: calcul
+    titre: Force
+    texte: 2,9 × 10⁴ × 0,20 ≈ 5,9 × 10³ N.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 5,9 kN, le poids d'environ 600 kg.</mark>

@@ -1,0 +1,52 @@
+exercices:
+- titre: Gain en décibels
+  difficulte: 1
+  type: application
+  enonce: Un filtre reçoit 2,0 V et donne 0,20 V à 1 kHz. Calcule A et G.
+  indice: G = 20 log A.
+  etapes:
+  - type: calcul
+    titre: A
+    texte: 0,20/2,0 = 0,10.
+  - type: calcul
+    titre: G
+    texte: 20 log 0,10 = −20 dB.
+  - type: conc
+    titre: Réponse
+    texte: <mark>A = 0,10 ; G = −20 dB.</mark>
+- titre: Nature d'un filtre
+  difficulte: 1
+  type: application
+  enonce: Un filtre a un gain de 0 dB à 10 Hz et 100 Hz, −3 dB à 1 kHz et −20 dB à 10 kHz. Quelle est sa nature et sa fréquence de coupure ?
+  indice: Où le gain chute-t-il ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Il laisse passer les basses fréquences et atténue les hautes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Passe-bas de fréquence de coupure 1 kHz.</mark>
+- titre: Filtre RC
+  difficulte: 2
+  type: methode
+  enonce: Calcule la fréquence de coupure d'un filtre RC avec R = 10 kΩ et C = 100 nF (fc = 1/(2πRC)).
+  indice: Applique la formule.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 1/(2π × 10⁴ × 10⁻⁷) ≈ 159 Hz.
+  - type: conc
+    titre: Réponse
+    texte: <mark>fc ≈ 160 Hz.</mark>
+- titre: Fréquence fantôme
+  difficulte: 2
+  type: piege
+  enonce: Un élève échantillonne à 1 000 Hz un signal sinusoïdal de 900 Hz et observe un signal de 100 Hz. Il pense que le générateur est déréglé. Explique.
+  indice: Critère de Shannon.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'fe = 1 000 Hz < 2 × 900 Hz : le critère n''est pas respecté, il y a repliement.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le 100 Hz est un artefact (1 000 − 900) ; il faut échantillonner au-dessus de 1 800 Hz.</mark>

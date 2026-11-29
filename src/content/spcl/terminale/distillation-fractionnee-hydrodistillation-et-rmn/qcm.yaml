@@ -1,0 +1,37 @@
+questions:
+- question: La distillation fractionnée sert à séparer des liquides…
+  choix:
+  - de températures d'ébullition proches
+  - non miscibles
+  - solides
+  - de même température d'ébullition exacte
+  bonne: 0
+  explication: Colonne de Vigreux.
+  revoir: cours
+- question: Un groupe de protons ayant 3 voisins donne…
+  choix:
+  - un quadruplet
+  - un triplet
+  - un singulet
+  - un doublet
+  bonne: 0
+  explication: n + 1 = 4.
+  revoir: cours
+- question: L'intégration d'un signal RMN indique…
+  choix:
+  - le nombre de protons du groupe
+  - le nombre de voisins
+  - la masse molaire
+  - la température
+  bonne: 0
+  explication: Hauteur de la marche.
+  revoir: cours
+- question: L'hydrodistillation extrait…
+  choix:
+  - les huiles essentielles
+  - les sels minéraux
+  - l'eau des plantes uniquement
+  - les protéines
+  bonne: 0
+  explication: Entraînement à la vapeur.
+  revoir: cours

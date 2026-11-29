@@ -1,0 +1,58 @@
+exercices:
+- titre: pH d'un acide fort
+  difficulte: 1
+  type: application
+  enonce: Calcule le pH d'une solution d'acide nitrique à 2,0 × 10⁻³ mol/L, puis après dilution par 10.
+  indice: pH = −log c.
+  etapes:
+  - type: calcul
+    titre: Avant
+    texte: −log(2,0 × 10⁻³) ≈ 2,7.
+  - type: calcul
+    titre: Après
+    texte: −log(2,0 × 10⁻⁴) ≈ 3,7.
+  - type: conc
+    titre: Réponse
+    texte: <mark>pH 2,7 puis 3,7.</mark>
+- titre: Constante de réaction
+  difficulte: 2
+  type: methode
+  enonce: Calcule la constante de la réaction entre l'acide méthanoïque (pKa 3,8) et l'ion ammoniac NH₃ (couple NH₄⁺/NH₃, pKa 9,2). Est-elle totale ?
+  indice: K = 10^(pKa2 − pKa1).
+  etapes:
+  - type: calcul
+    titre: K
+    texte: 10^(9,2 − 3,8) = 10^5,4 ≈ 2,5 × 10⁵.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>K > 10⁴ : réaction totale.</mark>'
+- titre: pH d'un mélange
+  difficulte: 2
+  type: application
+  enonce: On mélange 0,020 mol d'ion ammonium et 0,010 mol d'ammoniac dans 200 mL (pKa 9,2). Calcule le pH.
+  indice: Henderson.
+  etapes:
+  - type: calcul
+    titre: Rapport
+    texte: 0,010/0,020 = 0,5.
+  - type: calcul
+    titre: pH
+    texte: 9,2 + log 0,5 ≈ 9,2 − 0,3 = 8,9.
+  - type: conc
+    titre: Réponse
+    texte: <mark>pH ≈ 8,9.</mark>
+- titre: Choisir un tampon
+  difficulte: 2
+  type: bac
+  enonce: 'On doit préparer un tampon à pH 7,4 pour une culture cellulaire. Couples disponibles : CH₃COOH/CH₃COO⁻ (4,8) ; H₂PO₄⁻/HPO₄²⁻ (7,2) ; NH₄⁺/NH₃ (9,2). Lequel choisir et dans quelles proportions ?'
+  indice: pKa proche de 7,4.
+  etapes:
+  - type: methode
+    titre: Choix
+    texte: Le couple phosphate, pKa 7,2.
+  - type: calcul
+    titre: Rapport
+    texte: 10^(7,4 − 7,2) = 10^0,2 ≈ 1,6.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Tampon phosphate avec [HPO₄²⁻]/[H₂PO₄⁻] ≈ 1,6.</mark>

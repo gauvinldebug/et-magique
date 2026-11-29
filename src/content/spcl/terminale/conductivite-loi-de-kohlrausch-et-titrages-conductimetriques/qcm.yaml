@@ -1,0 +1,37 @@
+questions:
+- question: La conductivité d'une solution s'exprime en…
+  choix:
+  - S/m
+  - S
+  - Ω
+  - mol/L
+  bonne: 0
+  explication: Siemens par mètre.
+  revoir: cours
+- question: Dans la loi de Kohlrausch, les concentrations sont en…
+  choix:
+  - mol/m³
+  - mol/L
+  - g/L
+  - mmol/L
+  bonne: 0
+  explication: Cohérence avec λ en S·m²/mol.
+  revoir: cours
+- question: L'ion le plus conducteur parmi ces ions est…
+  choix:
+  - H₃O⁺
+  - Na⁺
+  - Cl⁻
+  - CH₃COO⁻
+  bonne: 0
+  explication: 35 mS·m²/mol.
+  revoir: cours
+- question: Le volume équivalent d'un titrage conductimétrique se lit…
+  choix:
+  - à l'intersection des deux droites
+  - au maximum de σ
+  - à σ = 0
+  - à pH = 7
+  bonne: 0
+  explication: Changement de pente.
+  revoir: cours

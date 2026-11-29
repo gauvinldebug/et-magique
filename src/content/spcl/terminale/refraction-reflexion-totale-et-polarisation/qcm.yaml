@@ -1,0 +1,37 @@
+questions:
+- question: La réflexion totale nécessite…
+  choix:
+  - n₁ > n₂ et un angle supérieur à l'angle limite
+  - n₁ < n₂
+  - une incidence normale
+  - un polariseur
+  bonne: 0
+  explication: Deux conditions.
+  revoir: cours
+- question: En passant dans un milieu plus réfringent, un rayon…
+  choix:
+  - se rapproche de la normale
+  - s'écarte de la normale
+  - n'est pas dévié
+  - est toujours réfléchi
+  bonne: 0
+  explication: sin i₂ < sin i₁.
+  revoir: cours
+- question: Deux polariseurs croisés…
+  choix:
+  - éteignent la lumière
+  - doublent l'intensité
+  - ne changent rien
+  - colorent la lumière
+  bonne: 0
+  explication: Directions perpendiculaires.
+  revoir: cours
+- question: L'activité optique d'une solution est due à…
+  choix:
+  - des molécules chirales
+  - des ions colorés
+  - la température
+  - la diffraction
+  bonne: 0
+  explication: Chiralité.
+  revoir: cours

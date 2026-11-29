@@ -1,0 +1,37 @@
+questions:
+- question: Des interférences constructives ont lieu si la différence de marche vaut…
+  choix:
+  - kλ
+  - (k + ½)λ
+  - λ/4
+  - 0,5 m
+  bonne: 0
+  explication: Ondes en phase.
+  revoir: cours
+- question: L'interfrange des fentes d'Young vaut…
+  choix:
+  - λD/b
+  - λb/D
+  - bD/λ
+  - λ/(bD)
+  bonne: 0
+  explication: Formule usuelle.
+  revoir: cours
+- question: Un réseau a l'intérêt de donner des maxima…
+  choix:
+  - fins et lumineux
+  - larges et sombres
+  - sans dépendre de λ
+  - toujours au centre
+  bonne: 0
+  explication: Grand nombre de fentes.
+  revoir: cours
+- question: Quand une source sonore s'éloigne, la fréquence reçue…
+  choix:
+  - diminue
+  - augmente
+  - ne change pas
+  - s'annule
+  bonne: 0
+  explication: Effet Doppler.
+  revoir: cours

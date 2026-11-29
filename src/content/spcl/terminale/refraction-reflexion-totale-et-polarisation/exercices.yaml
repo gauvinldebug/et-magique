@@ -1,0 +1,52 @@
+exercices:
+- titre: Réfraction air-verre
+  difficulte: 1
+  type: application
+  enonce: Un rayon arrive dans l'air sur un verre d'indice 1,50 avec une incidence de 45°. Calcule l'angle de réfraction.
+  indice: n₁ sin i₁ = n₂ sin i₂.
+  etapes:
+  - type: calcul
+    titre: Sinus
+    texte: sin i₂ = sin 45° / 1,50 ≈ 0,471.
+  - type: conc
+    titre: Réponse
+    texte: <mark>i₂ ≈ 28°.</mark>
+- titre: Angle limite d'une fibre
+  difficulte: 2
+  type: methode
+  enonce: Le cœur d'une fibre a un indice 1,48 et la gaine 1,46. Calcule l'angle limite à l'interface cœur-gaine.
+  indice: sin iℓ = n₂/n₁.
+  etapes:
+  - type: calcul
+    titre: Sinus
+    texte: 1,46/1,48 ≈ 0,986.
+  - type: calcul
+    titre: Angle
+    texte: iℓ ≈ 80,6°.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>iℓ ≈ 81° : la lumière doit arriver très rasante pour rester guidée.</mark>'
+- titre: Analyser une lumière
+  difficulte: 1
+  type: application
+  enonce: En tournant un analyseur devant un faisceau, on observe une intensité qui varie mais ne s'annule jamais. Conclus.
+  indice: Trois cas possibles.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Pas d''extinction : pas rectiligne ; variation : pas naturelle.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Lumière partiellement polarisée.</mark>
+- titre: Doser du glucose
+  difficulte: 2
+  type: bac
+  enonce: Une solution de glucose ([α] = +52,7 °·dm⁻¹·g⁻¹·mL) dans une cuve de 2,0 dm donne α = +5,3 °. Calcule la concentration en g/L.
+  indice: c = α/([α]·ℓ).
+  etapes:
+  - type: calcul
+    titre: g/mL
+    texte: 5,3 / (52,7 × 2,0) ≈ 0,050 g/mL.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 50 g/L.</mark>

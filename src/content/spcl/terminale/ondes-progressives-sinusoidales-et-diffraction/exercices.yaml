@@ -1,0 +1,55 @@
+exercices:
+- titre: Célérité sur une corde
+  difficulte: 1
+  type: application
+  enonce: Une perturbation parcourt 3,0 m d'une corde en 0,12 s. Calcule la célérité.
+  indice: v = d/τ.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 3,0/0,12 = 25 m/s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>v = 25 m/s.</mark>
+- titre: Longueur d'onde du son
+  difficulte: 1
+  type: application
+  enonce: Calcule la longueur d'onde dans l'air (v = 340 m/s) d'un son de 440 Hz.
+  indice: λ = v/f.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 340/440 ≈ 0,77 m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>λ ≈ 77 cm.</mark>
+- titre: Spectre d'un signal
+  difficulte: 2
+  type: methode
+  enonce: Le spectre d'un signal comporte des raies à 0 Hz, 200 Hz, 400 Hz et 600 Hz. Donne sa fréquence et interprète la raie à 0 Hz.
+  indice: Fondamental et harmoniques.
+  etapes:
+  - type: methode
+    titre: Fréquence
+    texte: 'Fondamental 200 Hz : le signal a une fréquence de 200 Hz.'
+  - type: methode
+    titre: Raie nulle
+    texte: 'Composante continue : la valeur moyenne du signal n''est pas nulle.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>f = 200 Hz, avec une composante continue.</mark>
+- titre: Largeur d'une fente
+  difficulte: 2
+  type: bac
+  enonce: Un laser de 633 nm éclaire une fente ; sur un écran à 2,00 m, la tache centrale mesure 5,1 cm. Calcule la largeur de la fente (tan θ ≈ θ).
+  indice: θ = (L/2)/D puis a = λ/θ.
+  etapes:
+  - type: calcul
+    titre: Angle
+    texte: θ = 0,0255/2,00 ≈ 1,28 × 10⁻² rad.
+  - type: calcul
+    titre: Largeur
+    texte: a = 633 × 10⁻⁹ / 1,28 × 10⁻² ≈ 5,0 × 10⁻⁵ m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a ≈ 50 µm.</mark>

@@ -1,0 +1,58 @@
+exercices:
+- titre: Résistance d'une vitre
+  difficulte: 1
+  type: application
+  enonce: Une vitre de 4,0 mm d'épaisseur et 2,0 m² (λ = 1,0) sépare 20 °C de 5 °C. Calcule le flux (sans tenir compte des échanges en surface).
+  indice: Rth = e/(λS).
+  etapes:
+  - type: calcul
+    titre: Résistance
+    texte: 0,004/(1,0 × 2,0) = 2,0 × 10⁻³ K/W.
+  - type: calcul
+    titre: Flux
+    texte: 15/2,0 × 10⁻³ = 7 500 W.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>7,5 kW : une vitre simple isole très mal (en réalité, les échanges en surface réduisent ce flux).</mark>'
+- titre: Puissance d'un échangeur
+  difficulte: 2
+  type: methode
+  enonce: De l'eau (c = 4,18 kJ·kg⁻¹·K⁻¹) circule à 0,50 kg/s et passe de 15 à 55 °C dans un échangeur. Calcule la puissance reçue.
+  indice: Φ = qm·c·ΔT.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 0,50 × 4 180 × 40 ≈ 8,4 × 10⁴ W.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 84 kW.</mark>
+- titre: Débit de gaz
+  difficulte: 2
+  type: bac
+  enonce: Une chaudière de rendement 90 % doit fournir 24 kW. Le gaz a un pouvoir calorifique de 36 MJ/m³. Calcule le débit de gaz en m³/h.
+  indice: q = Φ/(η·PC).
+  etapes:
+  - type: calcul
+    titre: m³/s
+    texte: 24 000/(0,90 × 36 × 10⁶) ≈ 7,4 × 10⁻⁴ m³/s.
+  - type: calcul
+    titre: m³/h
+    texte: × 3 600 ≈ 2,7 m³/h.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 2,7 m³ de gaz par heure.</mark>
+- titre: Condensation
+  difficulte: 2
+  type: piege
+  enonce: Un élève calcule la puissance cédée par 0,010 kg/s de vapeur qui se condense à 100 °C avec Φ = qm·c·ΔT et trouve 0 car ΔT = 0. Corrige (L = 2 260 kJ/kg).
+  indice: Changement d'état.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La température ne varie pas pendant la condensation, mais de l'énergie est libérée.
+  - type: calcul
+    titre: Calcul
+    texte: 0,010 × 2 260 × 10³ = 22,6 kW.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Φ = qm·L ≈ 23 kW.</mark>

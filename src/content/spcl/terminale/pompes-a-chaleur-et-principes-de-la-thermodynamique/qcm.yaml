@@ -1,0 +1,37 @@
+questions:
+- question: Dans une pompe à chaleur, le fluide prélève de l'énergie à la source froide dans…
+  choix:
+  - l'évaporateur
+  - le condenseur
+  - le compresseur
+  - le détendeur
+  bonne: 0
+  explication: Évaporation.
+  revoir: cours
+- question: Le premier principe appliqué à une pompe à chaleur s'écrit…
+  choix:
+  - QC = QF + W
+  - QF = QC + W
+  - W = QC + QF
+  - QC = QF
+  bonne: 0
+  explication: Conservation.
+  revoir: cours
+- question: Le COP d'une pompe à chaleur est toujours…
+  choix:
+  - supérieur à 1
+  - inférieur à 1
+  - égal à 1
+  - négatif
+  bonne: 0
+  explication: QC > W.
+  revoir: cours
+- question: Une détente adiabatique d'un gaz…
+  choix:
+  - abaisse sa température
+  - élève sa température
+  - ne change pas sa température
+  - le liquéfie toujours
+  bonne: 0
+  explication: Effet aérosol.
+  revoir: cours

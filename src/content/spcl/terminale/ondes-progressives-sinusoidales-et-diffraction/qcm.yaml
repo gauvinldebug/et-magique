@@ -1,0 +1,37 @@
+questions:
+- question: Le son dans l'air est une onde…
+  choix:
+  - longitudinale
+  - transversale
+  - électromagnétique
+  - stationnaire uniquement
+  bonne: 0
+  explication: Compressions et dilatations.
+  revoir: cours
+- question: La longueur d'onde vaut…
+  choix:
+  - v × T
+  - v / T
+  - f × T
+  - v × f
+  bonne: 0
+  explication: Distance parcourue en une période.
+  revoir: cours
+- question: Doubler l'amplitude multiplie la puissance transportée par…
+  choix:
+  - '4'
+  - '2'
+  - '1'
+  - '8'
+  bonne: 0
+  explication: P ∝ A².
+  revoir: cours
+- question: La diffraction est marquée quand la taille de l'ouverture est…
+  choix:
+  - comparable ou inférieure à λ
+  - très grande devant λ
+  - nulle
+  - égale à la fréquence
+  bonne: 0
+  explication: a ≲ λ.
+  revoir: cours

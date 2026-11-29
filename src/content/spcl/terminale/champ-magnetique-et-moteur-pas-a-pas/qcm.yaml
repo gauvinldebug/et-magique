@@ -1,0 +1,37 @@
+questions:
+- question: La valeur du champ magnétique s'exprime en…
+  choix:
+  - tesla
+  - weber
+  - volt
+  - newton
+  bonne: 0
+  explication: Unité SI.
+  revoir: cours
+- question: Un moteur pas à pas tourne quand…
+  choix:
+  - ses bobines sont alimentées successivement
+  - on lui applique une tension continue constante
+  - il est chauffé
+  - on mesure sa position
+  bonne: 0
+  explication: Champ tournant.
+  revoir: cours
+- question: La vitesse d'un moteur pas à pas dépend…
+  choix:
+  - de la fréquence des impulsions
+  - du nombre de bobines uniquement
+  - de la couleur des fils
+  - de l'intensité du champ terrestre
+  bonne: 0
+  explication: Pas par seconde.
+  revoir: cours
+- question: Le champ magnétique terrestre vaut environ…
+  choix:
+  - 10⁻⁵ T
+  - 1 T
+  - 10⁻¹⁰ T
+  - 100 T
+  bonne: 0
+  explication: Ordre de grandeur.
+  revoir: cours

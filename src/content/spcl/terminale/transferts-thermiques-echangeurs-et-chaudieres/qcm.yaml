@@ -1,0 +1,37 @@
+questions:
+- question: Le transfert thermique par déplacement d'un fluide est…
+  choix:
+  - la convection
+  - la conduction
+  - le rayonnement
+  - l'évaporation
+  bonne: 0
+  explication: Fluide en mouvement.
+  revoir: cours
+- question: La résistance thermique d'une paroi plane vaut…
+  choix:
+  - e/(λS)
+  - λS/e
+  - λ·e·S
+  - e·S/λ
+  bonne: 0
+  explication: Épaisseur sur conductivité × surface.
+  revoir: cours
+- question: Un échangeur à contre-courant…
+  choix:
+  - est plus efficace qu'à co-courant
+  - est moins efficace
+  - ne transfère rien
+  - mélange les fluides
+  bonne: 0
+  explication: Écart plus régulier.
+  revoir: cours
+- question: Le meilleur isolant parmi ces matériaux est…
+  choix:
+  - la laine de verre
+  - l'acier
+  - le béton
+  - le verre
+  bonne: 0
+  explication: λ le plus petit.
+  revoir: cours

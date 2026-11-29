@@ -1,0 +1,61 @@
+exercices:
+- titre: Kohlrausch
+  difficulte: 1
+  type: application
+  enonce: Calcule la conductivité d'une solution de chlorure de potassium à 1,0 × 10⁻² mol/L (λ(K⁺) = 7,4 ; λ(Cl⁻) = 7,6 mS·m²/mol).
+  indice: Convertis en mol/m³.
+  etapes:
+  - type: calcul
+    titre: Concentration
+    texte: 10 mol/m³ pour chaque ion.
+  - type: calcul
+    titre: σ
+    texte: (7,4 + 7,6) × 10⁻³ × 10 = 0,15 S/m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>σ = 0,15 S/m, soit 1,5 mS/cm.</mark>
+- titre: Allure d'une courbe
+  difficulte: 2
+  type: methode
+  enonce: Prévois l'allure de la courbe du titrage de l'acide éthanoïque par la soude.
+  indice: CH₃COOH est peu dissocié au départ.
+  etapes:
+  - type: methode
+    titre: Avant
+    texte: 'On forme CH₃COO⁻ et on ajoute Na⁺ : des ions apparaissent, σ augmente modérément.'
+  - type: methode
+    titre: Après
+    texte: 'Na⁺ et HO⁻ s''accumulent, HO⁻ très conducteur : σ augmente plus vite.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux droites croissantes, la seconde plus pentue ; VE à la cassure.</mark>
+- titre: Dosage du sérum physiologique
+  difficulte: 2
+  type: bac
+  enonce: Une gamme de NaCl donne σ = 12,6 c (σ en S/m, c en mol/L). Un sérum dilué 20 fois a σ = 0,097 S/m. Calcule la concentration massique du sérum (M = 58,5 g/mol).
+  indice: Pense à la dilution.
+  etapes:
+  - type: calcul
+    titre: Dilué
+    texte: 0,097/12,6 ≈ 7,7 × 10⁻³ mol/L.
+  - type: calcul
+    titre: Sérum
+    texte: × 20 ≈ 0,154 mol/L.
+  - type: calcul
+    titre: Massique
+    texte: 0,154 × 58,5 ≈ 9,0 g/L.
+  - type: conc
+    titre: Réponse
+    texte: <mark>9,0 g/L, conforme à un sérum à 0,9 %.</mark>
+- titre: La pente qui descend
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève s''étonne : « Pendant le titrage de HCl par NaOH, j''ajoute des ions et la conductivité baisse ; mon conductimètre est cassé. » Explique.'
+  indice: Compare les λ.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Chaque HO⁻ ajouté consomme un H₃O⁺ (35,0) ; il ne reste que le Na⁺ ajouté (5,0).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>On remplace un ion très conducteur par un ion peu conducteur : σ baisse normalement.</mark>'

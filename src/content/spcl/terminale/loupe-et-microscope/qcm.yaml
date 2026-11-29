@@ -1,0 +1,37 @@
+questions:
+- question: Le grossissement commercial d'une loupe vaut…
+  choix:
+  - 0,25 / f'
+  - f' / 0,25
+  - 0,25 × f'
+  - 1 / f'
+  bonne: 0
+  explication: dm / f'.
+  revoir: cours
+- question: Dans un microscope, l'oculaire joue le rôle…
+  choix:
+  - d'une loupe
+  - d'un écran
+  - d'un diaphragme
+  - d'un miroir
+  bonne: 0
+  explication: Il regarde l'image intermédiaire.
+  revoir: cours
+- question: La limite de résolution d'un microscope optique est d'environ…
+  choix:
+  - 0,2 µm
+  - 2 mm
+  - 1 nm
+  - 20 µm
+  bonne: 0
+  explication: Diffraction.
+  revoir: cours
+- question: Un objectif ×40 et un oculaire ×10 donnent un grossissement de…
+  choix:
+  - '400'
+  - '50'
+  - '4'
+  - '30'
+  bonne: 0
+  explication: Produit.
+  revoir: cours

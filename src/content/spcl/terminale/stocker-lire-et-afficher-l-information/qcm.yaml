@@ -1,0 +1,37 @@
+questions:
+- question: Le Blu-ray stocke plus qu'un DVD principalement parce que…
+  choix:
+  - son laser a une plus petite longueur d'onde
+  - il tourne plus vite
+  - il est plus épais
+  - son laser est plus puissant
+  bonne: 0
+  explication: Tache plus fine.
+  revoir: cours
+- question: La profondeur d'un creux de disque vaut…
+  choix:
+  - λ/(4n)
+  - λ
+  - 2λ
+  - λ/n
+  bonne: 0
+  explication: Interférences destructives.
+  revoir: cours
+- question: Dans un écran LCD, la lumière vient…
+  choix:
+  - du rétroéclairage
+  - des cristaux liquides
+  - des filtres colorés
+  - des électrodes
+  bonne: 0
+  explication: LED arrière.
+  revoir: cours
+- question: Un CD irise la lumière blanche car sa piste agit comme…
+  choix:
+  - un réseau
+  - une lentille
+  - un prisme
+  - un polariseur
+  bonne: 0
+  explication: Diffraction.
+  revoir: cours
