@@ -67,10 +67,14 @@ Le 9 mai est aujourd'hui la **Journée de l'Europe**.
 L'Europe est aussi critiquée : certains citoyens la trouvent lointaine et trop libérale, d'autres regrettent la perte de souveraineté des États. Le **Brexit** montre qu'un pays peut décider de partir. La question de l'élargissement (Ukraine, Balkans) reste ouverte.
 
 ## Document : la déclaration Schuman
-
 > « L'Europe ne se fera pas d'un coup, ni dans une construction d'ensemble : elle se fera par des réalisations concrètes créant d'abord une solidarité de fait. »
 >
 > <cite>Robert Schuman, déclaration du 9 mai 1950</cite>
+
+<figure class="document">
+<a href="/documents/histoire/3e/construction-europeenne-1.webp"><img src="/documents/histoire/3e/construction-europeenne-1.webp" width="960" height="761" alt="Photographie en noir et blanc : dans un salon officiel, des hommes en costume entourent une table où l&#x27;on signe un traité, sous des lustres." loading="lazy" decoding="async"></a>
+<figcaption><strong>Signature du traité instituant la CECA, à Paris, le 18 avril 1951.</strong> Un an après la déclaration Schuman, six pays mettent en commun leur charbon et leur acier. <span class="credit">Département d'État des États-Unis. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Schuman_Plan_Treaty_Signed_-_DPLA_-_2e31b2bcf136f1a5f6023788fbb587fe.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
 
 **Ce que montre ce document** : Schuman ne propose pas de créer d'un coup des « États-Unis d'Europe ». Il propose d'avancer **pas à pas**, en commençant par l'économie (le charbon et l'acier). En travaillant ensemble, les pays deviendront dépendants les uns des autres, et cette **solidarité de fait** rendra la paix durable. C'est la méthode suivie depuis 75 ans.
 

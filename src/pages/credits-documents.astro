@@ -1,0 +1,36 @@
+---
+// Crédits des documents d'illustration (photos, tableaux, cartes) : registre tenu par scripts/documents.py.
+import Texte from '../layouts/Texte.astro';
+import documents from '../data/documents.json';
+import { matiere } from '../data/site';
+
+type Doc = { src: string; cible: string; titre: string; auteur: string; date: string; licence: string; licenceUrl: string; source: string };
+const docs = documents as Doc[];
+const nomMatiere = (slug: string) => matiere(slug)?.nom ?? slug;
+const groupes = new Map<string, Doc[]>();
+for (const d of docs) {
+  const m = d.cible.split('/')[0];
+  groupes.set(m, [...(groupes.get(m) ?? []), d]);
+}
+---
+<Texte titre="Crédits des documents" description="Auteurs, sources et licences des photographies, tableaux et cartes qui illustrent les cours d'Astrolab Cours.">
+  <p>Les cours sont illustrés par des documents d'époque ou des cartes que nous n'avons pas créés. Nous choisissons uniquement des documents du <strong>domaine public</strong> ou publiés sous une <strong>licence libre</strong> qui autorise leur réutilisation, et nous les prenons sur <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>. Ils ont seulement été réduits pour charger vite. Voici, pour chacun, son auteur, sa licence et sa page d'origine.</p>
+  <p>Ces documents ne sont pas couverts par la mention « tous droits réservés » du reste du site : ils restent sous leur propre licence. Si tu penses qu'un crédit est faux ou incomplet, écris-nous via le <a href="/demandes/">cahier de demandes</a>.</p>
+  {[...groupes].map(([m, liste]) => (
+    <>
+      <h2>{nomMatiere(m)}</h2>
+      <ul>
+        {liste.map((d) => {
+          const [, niveau, chapitre] = d.cible.split('/');
+          return (
+            <li>
+              <a href={`/${d.cible}/cours/`}>{d.titre}</a> ({niveau}). {d.auteur}{d.date && !d.auteur.includes(d.date) ? `, ${d.date}` : ''}.{' '}
+              {d.licenceUrl ? <a href={d.licenceUrl} rel="license noopener" target="_blank">{d.licence}</a> : d.licence},{' '}
+              <a href={d.source} target="_blank" rel="noopener">page d'origine</a>.
+            </li>
+          );
+        })}
+      </ul>
+    </>
+  ))}
+</Texte>

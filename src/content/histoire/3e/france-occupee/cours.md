@@ -79,9 +79,14 @@ De Gaulle charge **Jean Moulin**, ancien préfet, d'unir les mouvements de rési
 
 ## Document : une affiche de propagande
 
-> L'« **Affiche rouge** » (1944) est une affiche de propagande allemande qui présente dix membres d'un groupe de résistants étrangers, le groupe Manouchian, fusillés en février 1944, comme des « terroristes » et des « criminels ».
+<figure class="document">
+<a href="/documents/histoire/3e/france-occupee-1.webp"><img src="/documents/histoire/3e/france-occupee-1.webp" width="655" height="1000" alt="Affiche rouge et noire : en haut « Des libérateurs ? », dix portraits de résistants en médaillon, et en bas des photos d&#x27;attentats avec « La libération ! par l&#x27;armée du crime »." loading="lazy" decoding="async"></a>
+<figcaption><strong>L'« Affiche rouge », affiche de propagande allemande, février 1944.</strong> Placardée à des milliers d'exemplaires dans toute la France après l'exécution du groupe Manouchian. <span class="credit">Propagande allemande, auteur inconnu. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Des_lib%C3%A9rateurs%3F_La_lib%C3%A9ration!_Par_l%27arm%C3%A9e_du_crime_-_L%27Affiche_rouge_(FTP-MOI_-_r%C3%A9seau_Manouchian).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
 
-**Ce que montre ce document** : l'occupant cherche à discréditer la Résistance en insistant sur l'origine étrangère et juive de ces combattants. L'affiche a eu l'effet inverse : elle est devenue un symbole de l'engagement de résistants immigrés pour la France. Missak Manouchian est entré au Panthéon en 2024.
+**Ce que montre ce document.** L'affiche présente dix membres du groupe de résistants **Manouchian**, fusillés au Mont-Valérien le 21 février 1944. Sous chaque visage, l'occupant indique un nom à consonance étrangère, une nationalité (arménien, polonais, hongrois, italien…) et le mot « juif » pour plusieurs d'entre eux. En bas, des photos de trains déraillés et de corps doivent les faire passer pour des « criminels ».
+
+**Ce qu'il faut comprendre.** L'occupant cherche à discréditer la Résistance en la présentant comme une affaire d'étrangers et de juifs, pas de Français. Mais l'affiche a eu l'effet inverse : beaucoup y ont vu des visages de héros, et elle est devenue un symbole de l'engagement des **résistants immigrés** pour la France. Missak Manouchian est entré au Panthéon en 2024.
 
 ## La Libération
 

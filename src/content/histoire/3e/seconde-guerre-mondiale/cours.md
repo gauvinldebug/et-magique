@@ -66,7 +66,10 @@ Les nazis exterminent aussi les **Tsiganes** (Roms et Sinti), ainsi que des hand
 
 ## Document : la photographie de l'entrée de Birkenau
 
-> La photographie la plus connue d'Auschwitz-Birkenau montre la voie ferrée qui passe sous une tour de garde en brique, puis se prolonge à l'intérieur du camp.
+<figure class="document">
+<a href="/documents/histoire/3e/seconde-guerre-mondiale-1.webp"><img src="/documents/histoire/3e/seconde-guerre-mondiale-1.webp" width="960" height="628" alt="Photographie en noir et blanc : une voie ferrée enneigée mène à un long bâtiment de brique surmonté d&#x27;une tour, qui forme l&#x27;entrée du camp de Birkenau." loading="lazy" decoding="async"></a>
+<figcaption><strong>L'entrée du camp d'Auschwitz-Birkenau, photographiée en 1945, peu après la libération du camp.</strong> <span class="credit">Stanisław Mucha. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Birkenau,_Poland,_The_camps_main_gate.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
 
 **Ce que montre ce document** : les trains de déportés de toute l'Europe arrivaient directement dans le camp. À la descente des wagons, des médecins SS faisaient une **sélection** : une minorité était envoyée au travail forcé, la majorité, dont les enfants et les personnes âgées, était conduite immédiatement aux chambres à gaz. Les témoignages des survivants, comme **Simone Veil**, déportée en 1944, ou **Primo Levi** (*Si c'est un homme*), sont essentiels, car les nazis ont cherché à effacer les preuves.
 

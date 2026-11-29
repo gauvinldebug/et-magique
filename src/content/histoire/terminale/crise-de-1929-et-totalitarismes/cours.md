@@ -86,10 +86,14 @@ La crise y arrive plus tard (1931). Le **6 février 1934**, des ligues d'extrêm
 </div>
 
 ## Document : le discours de Roosevelt
-
 > « La seule chose dont nous devons avoir peur, c'est de la peur elle-même. »
 >
 > <cite>Franklin D. Roosevelt, discours d'investiture, 4 mars 1933</cite>
+
+<figure class="document">
+<a href="/documents/histoire/terminale/crise-de-1929-et-totalitarismes-1.webp"><img src="/documents/histoire/terminale/crise-de-1929-et-totalitarismes-1.webp" width="960" height="701" alt="Photographie en noir et blanc : la tribune décorée du Capitole de Washington, avec la foule des officiels, pendant l&#x27;investiture du président Roosevelt." loading="lazy" decoding="async"></a>
+<figcaption><strong>L'investiture de Franklin D. Roosevelt devant le Capitole, à Washington, le 4 mars 1933.</strong> <span class="credit">Architecte du Capitole des États-Unis. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Franklin_D._Roosevelt%27s_First_Inauguration.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
 
 **Ce que montre ce document** : au plus fort de la crise, Roosevelt veut restaurer la **confiance**, condition de la reprise : si les Américains cessent de paniquer, ils recommenceront à déposer leur argent dans les banques et à consommer. Ce discours ouvre le New Deal et montre une autre réponse possible à la crise que celle des dictatures : une démocratie qui agit.
 

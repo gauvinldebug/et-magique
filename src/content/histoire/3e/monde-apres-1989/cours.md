@@ -63,9 +63,14 @@ L'**ONU** reste le lieu où les États discutent, mais son **Conseil de sécurit
 
 ## Document : les tours jumelles
 
-> Une photographie du 11 septembre 2001 montre les deux tours du World Trade Center, à New York, dégageant d'immenses colonnes de fumée, quelques minutes avant leur effondrement.
+<figure class="document">
+<a href="/documents/histoire/3e/monde-apres-1989-1.webp"><img src="/documents/histoire/3e/monde-apres-1989-1.webp" width="750" height="1000" alt="Photographie : dans une rue de New York bordée d&#x27;immeubles, un immense nuage de fumée et de poussière s&#x27;élève à l&#x27;endroit des tours du World Trade Center." loading="lazy" decoding="async"></a>
+<figcaption><strong>New York, 11 septembre 2001 : le nuage de l'effondrement du World Trade Center, vu depuis West Broadway.</strong> <span class="credit">Hans Joachim Dudeck. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:World_Trade_Center_collapse_-_West_Broadway.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
 
-**Ce que montre ce document** : l'attaque vise des **symboles** de la puissance américaine, au cœur de sa capitale économique. Elle est filmée et vue en direct par des centaines de millions de personnes : le terrorisme cherche aussi cet impact médiatique. Pour la première fois depuis Pearl Harbor (1941), les États-Unis sont frappés sur leur propre sol.
+**Ce que montre ce document.** Au bout d'une rue ordinaire de Manhattan, là où se dressaient les deux tours de 417 mètres, il ne reste qu'un énorme nuage de poussière. Près de 3 000 personnes meurent ce jour-là.
+
+**Ce qu'il faut comprendre.** L'attaque, organisée par le réseau terroriste **Al-Qaïda**, vise des **symboles** de la puissance américaine : le World Trade Center (l'économie) et le Pentagone (l'armée). Elle est filmée et vue en direct par des centaines de millions de personnes : le terrorisme cherche aussi cet impact médiatique. Pour la première fois depuis Pearl Harbor (1941), les États-Unis sont frappés sur leur propre sol. Ils répondent par la guerre en Afghanistan (2001), puis en Irak (2003).
 
 ## Les pièges
 

@@ -66,10 +66,14 @@ En **1948**, l'**État d'Israël** est proclamé, à la suite d'un plan de parta
 La France, affaiblie, est membre de l'**OTAN** et participe à la construction européenne. De Gaulle (président de 1959 à 1969) veut une **politique d'indépendance** : arme nucléaire française (1960), retrait du commandement intégré de l'OTAN (1966), reconnaissance de la Chine communiste (1964).
 
 ## Document : le discours de Fulton
-
 > « De Stettin dans la Baltique jusqu'à Trieste dans l'Adriatique, un rideau de fer est descendu à travers le continent. »
 >
 > <cite>Winston Churchill, discours de Fulton (États-Unis), 5 mars 1946</cite>
+
+<figure class="document">
+<a href="/documents/histoire/terminale/monde-bipolaire-1.webp"><img src="/documents/histoire/terminale/monde-bipolaire-1.webp" width="960" height="864" alt="Photographie en noir et blanc : Winston Churchill, en toge universitaire, parle derrière plusieurs micros." loading="lazy" decoding="async"></a>
+<figcaption><strong>Winston Churchill prononce son discours au Westminster College de Fulton (Missouri), le 5 mars 1946.</strong> Le président américain Truman est assis à ses côtés. <span class="credit">Westminster College, Fulton (Missouri). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:1946-03-05_Sinews_of_Peace_Speech.png" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
 
 **Ce que montre ce document** : moins d'un an après la victoire commune, l'ancien Premier ministre britannique dénonce la domination soviétique sur l'Europe de l'Est. L'image du « rideau de fer » s'impose pour désigner la coupure de l'Europe. Le discours, prononcé aux États-Unis, appelle les Américains à s'engager durablement en Europe.
 

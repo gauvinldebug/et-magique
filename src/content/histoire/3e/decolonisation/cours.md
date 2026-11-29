@@ -65,9 +65,14 @@ En **1955**, à **Bandung** (Indonésie), 29 pays d'Asie et d'Afrique nouvelleme
 
 ## Document : la marche du sel
 
-> En mars-avril 1930, Gandhi marche environ 390 km jusqu'à la mer, à Dandi, suivi par des milliers de personnes. Arrivé sur la plage, il ramasse une poignée de sel, défiant ainsi le monopole britannique.
+<figure class="document">
+<a href="/documents/histoire/3e/decolonisation-1.webp"><img src="/documents/histoire/3e/decolonisation-1.webp" width="715" height="1000" alt="Photographie en noir et blanc : Gandhi, penché vers le sol, ramasse du sel sur une plage, entouré de partisans vêtus de blanc." loading="lazy" decoding="async"></a>
+<figcaption><strong>Gandhi ramasse du sel sur la plage de Dandi, avril 1930.</strong> Au bout de 24 jours de marche et d'environ 390 km, il défie le monopole britannique sur le sel. <span class="credit">Photographe inconnu. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Gandhi_at_Dandi_5_April_1930.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
 
-**Ce que montre ce document** : un geste simple et pacifique devient un symbole. En refusant de payer l'impôt sur le sel, produit indispensable à tous, Gandhi montre que la domination britannique repose sur la coopération des Indiens. S'ils refusent tous d'obéir, elle ne peut plus fonctionner. C'est le principe de la **non-violence**.
+**Ce que montre ce document.** Le geste est minuscule : un homme âgé se penche pour ramasser un peu de sel. Mais tout le monde comprend le message. Les Britanniques interdisaient aux Indiens de récolter eux-mêmes le sel, produit indispensable à tous, pour le leur vendre taxé. En le ramassant, Gandhi désobéit à la loi coloniale **sans violence**, devant des témoins et des journalistes.
+
+**Pourquoi c'est efficace.** Des milliers d'Indiens l'imitent dans tout le pays ; plus de 60 000 sont arrêtés. La photo fait le tour du monde : la domination britannique apparaît comme injuste et fragile, car elle repose sur l'obéissance des Indiens. S'ils refusent tous d'obéir, elle ne peut plus fonctionner. C'est le principe de la **non-violence**.
 
 ## Les pièges
 
