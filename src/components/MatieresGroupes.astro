@@ -1,0 +1,54 @@
+---
+// Les matières rangées pour les menus (bouton « Matières » et menu du téléphone) :
+// les principales en tuiles, le reste replié par famille. Le groupe de la matière ouverte reste déplié.
+import { MATIERES, NIVEAUX } from '../data/site';
+import { AFFICHES } from '../data/affiches';
+interface Props { actuelle?: string }
+const { actuelle } = Astro.props;
+const PRINCIPALES = ['maths', 'francais', 'histoire', 'anglais', 'physique', 'svt', 'ses', 'philosophie', 'nsi', 'hggsp'];
+const actives = MATIERES.filter((x) => x.active);
+const court = (s: string) => NIVEAUX.find((n) => n.slug === s)?.court ?? s;
+const PRINC = ['6e', '5e', '4e', '3e', 'seconde', 'premiere', 'terminale'];
+const etendue = (niveaux: string[] = PRINC) => {
+  const n = niveaux.filter((x) => PRINC.includes(x));
+  return n.length ? (n.length === 1 ? court(n[0]) : `${court(n[0])} à ${court(n[n.length - 1])}`) : '';
+};
+const mini = (slug: string) => ({ fond: AFFICHES[slug]?.fond ?? 'var(--ink)', forme: AFFICHES[slug]?.forme ?? '' });
+const principales = PRINCIPALES.map((s) => actives.find((x) => x.slug === s)).filter(Boolean) as typeof actives;
+const reste = actives.filter((x) => !PRINCIPALES.includes(x.slug));
+const groupes = [
+  { nom: 'Autres spécialités du lycée', liste: reste.filter((x) => x.specialite && !x.voie) },
+  { nom: 'Langues, options et collège', liste: reste.filter((x) => !x.specialite && !x.voie) },
+  { nom: 'Voie technologique', liste: reste.filter((x) => x.voie === 'techno') },
+  { nom: 'Voie professionnelle', liste: reste.filter((x) => x.voie === 'pro') },
+  { nom: 'Lycée agricole', liste: reste.filter((x) => x.voie === 'agricole') },
+].filter((g) => g.liste.length);
+const sous = (x: (typeof actives)[number]) => x.voie ? [...new Set(Object.values(x.sousTitres ?? {}).flatMap((t) => String(t).split(/,\s*/)))].join(', ') || etendue(x.niveaux) : etendue(x.niveaux);
+---
+<div class="mat-groupes">
+  <ul class="mat-tuiles">
+    {principales.map((x) => (
+      <li data-matiere={x.slug}>
+        <a href={`/${x.slug}/`} aria-current={x.slug === actuelle ? 'page' : undefined} data-umami-event="changer-matiere">
+          <span class="gbar-mini" style={`--fond:${mini(x.slug).fond}`} aria-hidden="true"><Fragment set:html={mini(x.slug).forme} /></span>
+          <span class="gbar-nom"><b>{x.nom}</b><small>{etendue(x.niveaux)}</small></span>
+        </a>
+      </li>
+    ))}
+  </ul>
+  {groupes.map((g) => (
+    <details class="mat-groupe" open={g.liste.some((x) => x.slug === actuelle) || undefined}>
+      <summary><span>{g.nom}</span><small>{g.liste.length}</small></summary>
+      <ul>
+        {g.liste.map((x) => (
+          <li data-matiere={x.slug}>
+            <a href={`/${x.slug}/`} aria-current={x.slug === actuelle ? 'page' : undefined} data-umami-event="changer-matiere">
+              <span class="gbar-mini" style={`--fond:${mini(x.slug).fond}`} aria-hidden="true"><Fragment set:html={mini(x.slug).forme} /></span>
+              <span class="gbar-nom"><b>{x.nom}</b>{sous(x) && <small>{sous(x)}</small>}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </details>
+  ))}
+</div>
