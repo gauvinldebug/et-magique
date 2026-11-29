@@ -1,0 +1,28 @@
+questions:
+- question: En régime permanent, la somme des forces sur la bille est…
+  choix:
+  - nulle
+  - égale au poids
+  - maximale
+  - égale au frottement seul
+  bonne: 0
+  explication: Vitesse constante.
+  revoir: cours
+- question: À t = τ, la vitesse vaut environ…
+  choix:
+  - 63 % de la vitesse limite
+  - 100 % de la vitesse limite
+  - 37 % de la vitesse limite
+  - 50 % de la vitesse limite
+  bonne: 0
+  explication: 1 − e⁻¹ ≈ 0,63.
+  revoir: cours
+- question: Le temps caractéristique vaut…
+  choix:
+  - m/k
+  - k/m
+  - m × k
+  - vℓ/g
+  bonne: 0
+  explication: Il augmente avec la masse.
+  revoir: cours

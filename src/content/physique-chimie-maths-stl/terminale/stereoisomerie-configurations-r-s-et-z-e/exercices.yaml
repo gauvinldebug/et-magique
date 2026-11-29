@@ -1,0 +1,46 @@
+exercices:
+- titre: Priorités CIP
+  difficulte: 1
+  type: application
+  enonce: 'Classe par priorité les substituants : –OH, –CH₃, –H, –CH₂–CH₃.'
+  indice: Atome lié, puis rang suivant.
+  etapes:
+  - type: methode
+    titre: Rang 1
+    texte: O > C, C > H.
+  - type: methode
+    titre: Départage
+    texte: –CH₂CH₃ (C, H, H) > –CH₃ (H, H, H).
+  - type: conc
+    titre: Réponse
+    texte: <mark>–OH > –CH₂CH₃ > –CH₃ > –H.</mark>
+- titre: Énantiomère ou diastéréoisomère
+  difficulte: 2
+  type: methode
+  enonce: Une molécule a deux C*. Indique la relation entre (2R,3S) et (2S,3R), puis entre (2R,3S) et (2S,3S).
+  indice: Toutes inversées ou une partie ?
+  etapes:
+  - type: methode
+    titre: Premier couple
+    texte: 'Les deux configurations sont inversées : énantiomères.'
+  - type: methode
+    titre: Second couple
+    texte: 'Seul C2 est inversé : diastéréoisomères.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Énantiomères, puis diastéréoisomères.</mark>
+- titre: Z ou E
+  difficulte: 2
+  type: bac
+  enonce: Dans le but-2-ène CH₃–CH=CH–CH₃, les deux CH₃ sont de part et d'autre de la double liaison. Donne la configuration. Les deux isomères ont-ils la même température d'ébullition ?
+  indice: Sur chaque C, CH₃ > H.
+  etapes:
+  - type: methode
+    titre: Priorités
+    texte: Sur chaque carbone, CH₃ est prioritaire sur H.
+  - type: methode
+    titre: Position
+    texte: 'Prioritaires opposés : E.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>(E)-but-2-ène ; Z et E sont des diastéréoisomères, leurs températures d'ébullition diffèrent (environ 1 °C et 4 °C).</mark>

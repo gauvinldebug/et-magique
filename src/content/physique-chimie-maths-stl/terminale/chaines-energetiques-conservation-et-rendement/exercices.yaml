@@ -1,0 +1,49 @@
+exercices:
+- titre: Bouilloire
+  difficulte: 1
+  type: application
+  enonce: Une bouilloire de 2 000 W fonctionne 3,0 min. L'eau reçoit 3,0 × 10⁵ J. Calcule l'énergie électrique reçue et le rendement.
+  indice: E = P × Δt.
+  etapes:
+  - type: calcul
+    titre: Énergie reçue
+    texte: 2 000 × 180 = 3,6 × 10⁵ J.
+  - type: calcul
+    titre: Rendement
+    texte: 3,0 × 10⁵ / 3,6 × 10⁵ ≈ 0,83.
+  - type: conc
+    titre: Réponse
+    texte: <mark>3,6 × 10⁵ J ; rendement d'environ 83 %.</mark>
+- titre: Chaîne d'une voiture électrique
+  difficulte: 2
+  type: methode
+  enonce: Chargeur 92 %, batterie (charge et décharge) 90 %, moteur et transmission 88 %. Pour 20 kWh utiles aux roues, combien d'énergie faut-il prendre au réseau ?
+  indice: Rendement global puis division.
+  etapes:
+  - type: calcul
+    titre: Global
+    texte: 0,92 × 0,90 × 0,88 ≈ 0,73.
+  - type: calcul
+    titre: Énergie
+    texte: 20 / 0,73 ≈ 27,4 kWh.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 27 kWh prélevés au réseau.</mark>
+- titre: Schéma d'une éolienne
+  difficulte: 2
+  type: bac
+  enonce: Schématise la chaîne énergétique d'une éolienne qui alimente le réseau, en nommant les formes d'énergie, les convertisseurs et les pertes.
+  indice: Vent, rotor, multiplicateur, génératrice.
+  etapes:
+  - type: methode
+    titre: Entrée
+    texte: Énergie cinétique du vent reçue par le rotor.
+  - type: methode
+    titre: Conversions
+    texte: 'Rotor et multiplicateur : travail mécanique ; génératrice : travail électrique vers le réseau.'
+  - type: methode
+    titre: Pertes
+    texte: Transferts thermiques (frottements, effet Joule) et énergie cinétique restante de l'air.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Vent → rotor → génératrice → réseau, avec dissipation thermique à chaque étape.</mark>

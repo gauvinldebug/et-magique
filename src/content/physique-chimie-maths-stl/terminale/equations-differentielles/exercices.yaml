@@ -1,0 +1,46 @@
+exercices:
+- titre: Vérifier une solution
+  difficulte: 1
+  type: application
+  enonce: Montre que y(x) = 5 e^(−3x) est solution de y' + 3y = 0.
+  indice: Calcule y' et remplace.
+  etapes:
+  - type: calcul
+    titre: Dérivée
+    texte: y' = −15 e^(−3x).
+  - type: calcul
+    titre: Remplacement
+    texte: −15 e^(−3x) + 15 e^(−3x) = 0.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''égalité est vérifiée pour tout x : c''est une solution.</mark>'
+- titre: Résoudre avec condition
+  difficulte: 2
+  type: methode
+  enonce: Résous y' = 0,5y − 2 avec y(0) = 10.
+  indice: 'Solution constante : 0,5y − 2 = 0.'
+  etapes:
+  - type: calcul
+    titre: Constante
+    texte: y = 4.
+  - type: calcul
+    titre: Générale
+    texte: y = C e^(0,5x) + 4 ; y(0) = C + 4 = 10 donc C = 6.
+  - type: conc
+    titre: Réponse
+    texte: <mark>y(x) = 6 e^(0,5x) + 4.</mark>
+- titre: Refroidissement
+  difficulte: 3
+  type: bac
+  enonce: Un moteur à 90 °C refroidit dans un air à 20 °C selon θ' = −0,1(θ − 20), t en minutes. Exprime θ(t) et calcule la durée pour atteindre 40 °C.
+  indice: Pose θ − 20 et utilise ln.
+  etapes:
+  - type: calcul
+    titre: Solution
+    texte: θ(t) = 20 + 70 e^(−0,1t).
+  - type: calcul
+    titre: Équation
+    texte: 70 e^(−0,1t) = 20 ⇒ t = 10 ln(3,5) ≈ 12,5 min.
+  - type: conc
+    titre: Réponse
+    texte: <mark>θ(t) = 20 + 70 e^(−0,1t) ; environ 12,5 minutes.</mark>

@@ -1,0 +1,28 @@
+questions:
+- question: Pour un quotient de mesures indépendantes, on combine…
+  choix:
+  - les incertitudes relatives
+  - les valeurs absolues des mesures
+  - les unités
+  - les chiffres significatifs
+  bonne: 0
+  explication: Racine de la somme des carrés des incertitudes relatives.
+  revoir: cours
+- question: Pour réduire l'incertitude finale, on agit en priorité sur…
+  choix:
+  - la source dominante
+  - la source la plus faible
+  - toutes à égalité
+  - aucune
+  bonne: 0
+  explication: Le maillon faible.
+  revoir: cours
+- question: Peser une masse plus grande avec la même balance…
+  choix:
+  - diminue l'incertitude relative de la pesée
+  - l'augmente
+  - ne change rien
+  - rend la pesée impossible
+  bonne: 0
+  explication: u(m) reste la même pour une masse plus grande.
+  revoir: cours

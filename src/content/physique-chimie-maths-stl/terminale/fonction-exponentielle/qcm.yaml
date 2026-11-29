@@ -1,0 +1,28 @@
+questions:
+- question: La dérivée de e^(3x) est…
+  choix:
+  - 3 e^(3x)
+  - e^(3x)
+  - 3x e^(3x)
+  - e^3
+  bonne: 0
+  explication: (e^(kx))' = k e^(kx).
+  revoir: cours
+- question: e^a × e^b est égal à…
+  choix:
+  - e^(a + b)
+  - e^(ab)
+  - e^a + e^b
+  - (e^a)^b
+  bonne: 0
+  explication: Propriété fondamentale.
+  revoir: cours
+- question: La limite de e^x en −∞ est…
+  choix:
+  - '0'
+  - −∞
+  - '1'
+  - +∞
+  bonne: 0
+  explication: Asymptote horizontale y = 0.
+  revoir: cours

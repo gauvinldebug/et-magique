@@ -1,0 +1,28 @@
+questions:
+- question: Pour une réaction d'ordre 1, la concentration du réactif…
+  choix:
+  - décroît exponentiellement
+  - décroît linéairement
+  - reste constante
+  - augmente
+  bonne: 0
+  explication: '[A] = [A]₀ e^(−kt).'
+  revoir: cours
+- question: Le temps de demi-réaction d'une réaction d'ordre 1 vaut…
+  choix:
+  - ln2/k
+  - 1/k
+  - '[A]₀/2k'
+  - k/2
+  bonne: 0
+  explication: Indépendant de [A]₀.
+  revoir: cours
+- question: Pour tester l'ordre 1, on trace…
+  choix:
+  - ln[A] en fonction de t
+  - '[A] en fonction de ln t'
+  - 1/t en fonction de [A]
+  - '[A]² en fonction de t'
+  bonne: 0
+  explication: On obtient une droite de pente −k.
+  revoir: cours

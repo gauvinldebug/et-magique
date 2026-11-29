@@ -1,0 +1,46 @@
+exercices:
+- titre: Source dominante
+  difficulte: 1
+  type: application
+  enonce: Une concentration est calculée avec une masse (u relative 0,05 %) et un volume mesuré à l'éprouvette (u relative 1,5 %). Quelle est l'incertitude relative finale ? Que faut-il améliorer ?
+  indice: Racine de la somme des carrés.
+  etapes:
+  - type: calcul
+    titre: Combinaison
+    texte: √(0,05² + 1,5²) ≈ 1,5 %.
+  - type: methode
+    titre: Analyse
+    texte: Le volume domine totalement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 1,5 % ; remplacer l'éprouvette par une fiole ou une pipette jaugée.</mark>
+- titre: Incertitude d'une différence
+  difficulte: 2
+  type: methode
+  enonce: 'Une masse de produit est obtenue par différence : récipient plein 52,46 g, récipient vide 48,12 g, chaque pesée avec u = 0,01 g. Donne la masse et son incertitude.'
+  indice: u(a − b) = √(u(a)² + u(b)²).
+  etapes:
+  - type: calcul
+    titre: Masse
+    texte: 52,46 − 48,12 = 4,34 g.
+  - type: calcul
+    titre: Incertitude
+    texte: √(0,01² + 0,01²) ≈ 0,014 g, soit 0,01 g.
+  - type: conc
+    titre: Réponse
+    texte: <mark>m = 4,34 g avec u(m) ≈ 0,01 g.</mark>
+- titre: Comparer deux protocoles
+  difficulte: 2
+  type: bac
+  enonce: 'Deux protocoles mesurent la concentration d''une solution de référence à 0,100 mol/L. A : moyenne 0,099 mol/L, écart-type 0,004. B : moyenne 0,094 mol/L, écart-type 0,001. Compare-les.'
+  indice: 'Fidélité : dispersion ; justesse : écart à la référence.'
+  etapes:
+  - type: methode
+    titre: A
+    texte: Juste (moyenne proche de 0,100) mais moins fidèle.
+  - type: methode
+    titre: B
+    texte: 'Très fidèle mais pas juste : erreur systématique d''environ 6 %.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>A est juste et peu fidèle ; B fidèle mais biaisé. On corrige l'erreur systématique de B ou on répète A.</mark>

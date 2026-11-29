@@ -1,0 +1,49 @@
+exercices:
+- titre: Lire τ
+  difficulte: 1
+  type: application
+  enonce: Sur une courbe v(t), la vitesse limite vaut 0,50 m/s et la vitesse atteint 0,32 m/s à 0,12 s. Estime τ et la durée de mise en régime.
+  indice: 0,63 × 0,50 ≈ 0,32.
+  etapes:
+  - type: calcul
+    titre: Repère
+    texte: '0,63 × 0,50 ≈ 0,32 m/s : atteint à 0,12 s.'
+  - type: calcul
+    titre: Durée
+    texte: 5τ ≈ 0,60 s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>τ ≈ 0,12 s ; régime permanent après environ 0,6 s.</mark>
+- titre: Coefficient de frottement
+  difficulte: 2
+  type: methode
+  enonce: Une bille de 2,0 g atteint une vitesse limite de 0,25 m/s dans un liquide ; mg − Π = 1,5 × 10⁻² N. Calcule k puis τ.
+  indice: vℓ = (mg − Π)/k.
+  etapes:
+  - type: calcul
+    titre: k
+    texte: 1,5 × 10⁻² / 0,25 = 0,060 kg/s.
+  - type: calcul
+    titre: τ
+    texte: 2,0 × 10⁻³ / 0,060 ≈ 0,033 s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>k = 0,060 kg/s ; τ ≈ 33 ms.</mark>
+- titre: Vérifier la solution
+  difficulte: 2
+  type: bac
+  enonce: Montre que v(t) = vℓ(1 − e^(−t/τ)) vérifie dv/dt = −v/τ + vℓ/τ et la condition v(0) = 0.
+  indice: Dérive puis remplace.
+  etapes:
+  - type: calcul
+    titre: Dérivée
+    texte: dv/dt = (vℓ/τ) e^(−t/τ).
+  - type: calcul
+    titre: Second membre
+    texte: −v/τ + vℓ/τ = −(vℓ/τ)(1 − e^(−t/τ)) + vℓ/τ = (vℓ/τ) e^(−t/τ).
+  - type: calcul
+    titre: Condition
+    texte: v(0) = vℓ(1 − 1) = 0.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les deux membres sont égaux et v(0) = 0 : la fonction est bien solution.</mark>'

@@ -1,0 +1,28 @@
+questions:
+- question: L'éclairement énergétique s'exprime en…
+  choix:
+  - W/m²
+  - W
+  - J
+  - lm
+  bonne: 0
+  explication: Flux par unité de surface.
+  revoir: cours
+- question: Le rendement d'un panneau photovoltaïque au silicium est d'environ…
+  choix:
+  - 20 %
+  - 80 %
+  - 2 %
+  - 100 %
+  bonne: 0
+  explication: 15 à 22 %.
+  revoir: cours
+- question: Ce qui rend un faisceau laser dangereux pour l'œil est surtout…
+  choix:
+  - son éclairement très élevé
+  - sa couleur
+  - son prix
+  - sa faible directivité
+  bonne: 0
+  explication: Énergie concentrée sur une petite surface.
+  revoir: cours

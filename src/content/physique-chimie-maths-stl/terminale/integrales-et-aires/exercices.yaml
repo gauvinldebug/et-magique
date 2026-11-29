@@ -1,0 +1,46 @@
+exercices:
+- titre: Calculer une intégrale
+  difficulte: 1
+  type: application
+  enonce: Calcule ∫ de 1 à 3 de (2x + 1) dx.
+  indice: Une primitive est x² + x.
+  etapes:
+  - type: calcul
+    titre: Primitive
+    texte: F(x) = x² + x.
+  - type: calcul
+    titre: Calcul
+    texte: F(3) − F(1) = 12 − 2 = 10.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'intégrale vaut 10.</mark>
+- titre: Valeur moyenne
+  difficulte: 2
+  type: methode
+  enonce: Calcule la valeur moyenne de f(x) = x² sur [0 ; 3].
+  indice: μ = (1/3) ∫₀³ x² dx.
+  etapes:
+  - type: calcul
+    titre: Intégrale
+    texte: '[x³/3] de 0 à 3 = 9.'
+  - type: calcul
+    titre: Moyenne
+    texte: 9 ÷ 3 = 3.
+  - type: conc
+    titre: Réponse
+    texte: <mark>μ = 3.</mark>
+- titre: Aire et signe
+  difficulte: 3
+  type: piege
+  enonce: Calcule ∫ de 0 à 2 de (x − 1) dx, puis l'aire du domaine entre la courbe et l'axe des abscisses sur [0 ; 2].
+  indice: La fonction change de signe en 1.
+  etapes:
+  - type: calcul
+    titre: Intégrale
+    texte: '[x²/2 − x] de 0 à 2 = 0.'
+  - type: calcul
+    titre: Aire
+    texte: Deux triangles d'aire ½ chacun.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''intégrale vaut 0 mais l''aire vaut 1 : les deux parties se compensent dans l''intégrale.</mark>'

@@ -1,0 +1,28 @@
+questions:
+- question: La constante d'acidité Ka dépend…
+  choix:
+  - seulement de la température
+  - de la concentration apportée
+  - du volume de solution
+  - du récipient
+  bonne: 0
+  explication: C'est une constante d'équilibre.
+  revoir: cours
+- question: Quand on dilue un acide faible, son coefficient de dissociation…
+  choix:
+  - augmente
+  - diminue
+  - reste constant
+  - devient nul
+  bonne: 0
+  explication: L'équilibre se déplace vers la dissociation.
+  revoir: cours
+- question: L'augmentation du CO₂ dissous dans les océans…
+  choix:
+  - fait baisser le pH
+  - fait monter le pH
+  - ne change rien
+  - augmente les ions carbonate
+  bonne: 0
+  explication: Acidification des océans.
+  revoir: cours

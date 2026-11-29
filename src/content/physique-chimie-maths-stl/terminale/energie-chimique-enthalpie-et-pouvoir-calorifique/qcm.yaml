@@ -1,0 +1,28 @@
+questions:
+- question: Une réaction exothermique a…
+  choix:
+  - ΔrH < 0
+  - ΔrH > 0
+  - ΔrH = 0
+  - une enthalpie infinie
+  bonne: 0
+  explication: Le système cède de l'énergie.
+  revoir: cours
+- question: L'enthalpie de vaporisation de l'eau est…
+  choix:
+  - positive
+  - négative
+  - nulle
+  - impossible à mesurer
+  bonne: 0
+  explication: Il faut fournir de l'énergie.
+  revoir: cours
+- question: L'enthalpie standard de formation du dioxygène O₂(g) vaut…
+  choix:
+  - '0'
+  - −286 kJ/mol
+  - +394 kJ/mol
+  - −891 kJ/mol
+  bonne: 0
+  explication: Corps simple stable.
+  revoir: cours
