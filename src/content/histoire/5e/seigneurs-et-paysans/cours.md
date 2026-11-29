@@ -65,6 +65,17 @@ Les paysans vivent dans des maisons de bois et de torchis, avec un toit de chaum
 
 Les récoltes augmentent, la population de l'Occident double environ entre l'an mil et 1300. Peu à peu, beaucoup de paysans obtiennent des seigneurs des **chartes de franchise** qui limitent leurs obligations.
 
+## Document : le mois d'octobre des Très Riches Heures
+
+<figure class="document">
+<a href="/documents/histoire/5e/seigneurs-et-paysans-1.webp"><img src="/documents/histoire/5e/seigneurs-et-paysans-1.webp" width="600" height="1000" alt="Miniature médiévale aux couleurs vives : au premier plan, des paysans sèment et hersent un champ ; au fond, derrière une rivière, un grand château blanc aux toits bleus." loading="lazy" decoding="async"></a>
+<figcaption><strong>Le mois d'octobre, enluminure des Très Riches Heures du duc de Berry, vers 1412-1416.</strong> Peinte par les frères de Limbourg, musée Condé de Chantilly. Le château est le Louvre de l'époque. <span class="credit">Frères de Limbourg, musée Condé de Chantilly. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Au premier plan, des paysans travaillent : l'un **sème** le blé à la volée, l'autre passe la **herse**, tirée par un cheval, pour recouvrir les graines. Un épouvantail en forme d'archer protège le champ des oiseaux. Au fond, de l'autre côté de la Seine, se dresse le château du **Louvre**.
+
+**Ce qu'il faut comprendre.** L'image oppose deux mondes : ceux qui **travaillent la terre** et ceux qui **dominent**, protégés par les murailles du château. Le livre a été commandé par un très grand seigneur, le duc de Berry, frère du roi : il montre une campagne paisible et ordonnée, telle que les nobles aimaient la voir. La réalité des paysans était plus dure (corvées, redevances, famines).
+
 ## Les pièges
 
 - Tous les paysans ne sont pas des serfs : beaucoup sont libres, mais ils doivent quand même des redevances au seigneur.

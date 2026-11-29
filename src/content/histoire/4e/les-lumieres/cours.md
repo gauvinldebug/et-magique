@@ -66,6 +66,17 @@ Certains rois, comme **Frédéric II** de Prusse ou **Catherine II** de Russie, 
 
 Les idées des Lumières inspirent la **Déclaration d'indépendance des États-Unis** (1776) et la **Déclaration des droits de l'homme et du citoyen** (1789) en France. Elles sont à la base de la démocratie moderne.
 
+## Document : un salon chez Madame Geoffrin
+
+<figure class="document">
+<a href="/documents/histoire/4e/les-lumieres-1.webp"><img src="/documents/histoire/4e/les-lumieres-1.webp" width="960" height="631" alt="Tableau : dans un salon élégant, une cinquantaine d&#x27;hommes et quelques femmes en habits du XVIIIe siècle écoutent la lecture d&#x27;un texte, sous un buste de Voltaire." loading="lazy" decoding="async"></a>
+<figcaption><strong>Lecture de la tragédie de Voltaire L'Orphelin de la Chine dans le salon de Madame Geoffrin, en 1755, peinte par Anicet Charles Gabriel Lemonnier au début du XIXe siècle.</strong> Musée des Beaux-Arts de Rouen. <span class="credit">Anicet Charles Gabriel Lemonnier, musée des Beaux-Arts de Rouen. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:La_Lecture_chez_Madame_GeoffrinFXD.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Dans le salon parisien de **Madame Geoffrin**, des écrivains, des savants, des artistes et des nobles écoutent la lecture d'une pièce de **Voltaire**, alors en exil ; son buste domine la pièce. On peut y reconnaître Rousseau, Diderot, d'Alembert ou Montesquieu.
+
+**Ce qu'il faut comprendre.** Les **salons** sont l'un des lieux où les idées des Lumières circulent : on y lit, on y discute librement, et des **femmes** les organisent. Attention : le tableau a été peint plus de cinquante ans après, et la scène est imaginaire. Le peintre a réuni des personnages qui n'ont jamais été tous ensemble au même moment. C'est un hommage aux Lumières, pas une photographie.
+
 ## Les pièges
 
 - Les philosophes ne sont pas forcément contre le roi : beaucoup veulent un roi qui respecte les lois, pas une république.

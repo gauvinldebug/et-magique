@@ -66,6 +66,17 @@ En 1450, la **carte du monde** des Européens s'arrête à l'Europe, à l'Afriqu
 - **Les échanges** : la pomme de terre, la tomate, le maïs, le cacao arrivent en Europe ; le blé, le cheval, la vache arrivent en Amérique.
 - **La richesse** : l'or et l'argent d'Amérique enrichissent l'Espagne et le Portugal.
 
+## Document : le planisphère de Cantino
+
+<figure class="document">
+<a href="/documents/histoire/5e/grandes-decouvertes-1.webp"><img src="/documents/histoire/5e/grandes-decouvertes-1.webp" width="960" height="451" alt="Carte du monde de 1502 : l&#x27;Europe, l&#x27;Afrique entière et l&#x27;Asie du Sud sont dessinées avec précision, avec des bouts de côtes américaines à gauche et une ligne verticale qui coupe l&#x27;Atlantique." loading="lazy" decoding="async"></a>
+<figcaption><strong>Le planisphère de Cantino, carte portugaise de 1502.</strong> Bibliothèque Estense, Modène (Italie). Un agent italien l'a fait copier en secret à Lisbonne. <span class="credit">Cartographe portugais anonyme, bibliothèque Estense de Modène. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Cantino_planisphere_(1502).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Dix ans seulement après le premier voyage de Christophe Colomb, cette carte montre le monde tel que les Portugais le connaissent : le contour de l'**Afrique** est presque juste, car ils l'ont longée jusqu'à l'océan Indien (Vasco de Gama, 1498). À gauche, quelques côtes du **Nouveau Monde** apparaissent : les Antilles, un morceau du Brésil.
+
+**Ce qu'il faut comprendre.** La grande ligne verticale dans l'Atlantique est celle du **traité de Tordesillas** (1494) : le pape partage les terres à découvrir entre l'Espagne (à l'ouest) et le Portugal (à l'est). Les cartes sont alors des secrets d'État, car elles donnent les routes du commerce. La carte montre à la fois les **progrès** des connaissances et la volonté des Européens de **s'approprier** le monde.
+
 ## Les pièges
 
 - Colomb n'a jamais su qu'il avait atteint un nouveau continent : il pensait être en Asie.

@@ -71,6 +71,17 @@ La République est menacée par la guerre à ses frontières et par des révolte
 - La **liberté de culte** et le mariage civil.
 - La première **abolition de l'esclavage** (1794).
 
+## Document : la prise de la Bastille
+
+<figure class="document">
+<a href="/documents/histoire/4e/revolution-francaise-1.webp"><img src="/documents/histoire/4e/revolution-francaise-1.webp" width="960" height="730" alt="Tableau : la forteresse de la Bastille, avec ses hautes tours, enveloppée de fumée blanche, assaillie par une foule armée." loading="lazy" decoding="async"></a>
+<figcaption><strong>La prise de la Bastille, le 14 juillet 1789, peinte par Jean-Pierre Houël.</strong> Aquarelle, Bibliothèque nationale de France. Houël a peint la scène juste après l'événement. <span class="credit">Jean-Pierre Houël, BnF. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Prise_de_la_Bastille_clean.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** La forteresse de la **Bastille**, avec ses huit tours, se dresse au milieu de la fumée des coups de feu. En bas, la foule parisienne et des gardes françaises passés du côté du peuple attaquent. Le gouverneur de la Bastille capitule dans l'après-midi ; il est ensuite massacré.
+
+**Ce qu'il faut comprendre.** La Bastille était une prison d'État, où le roi pouvait enfermer quelqu'un sans jugement, par une **lettre de cachet**. Le 14 juillet, il n'y a que sept prisonniers, mais les Parisiens cherchent surtout de la **poudre** pour défendre la ville contre les troupes du roi. La prise de cette forteresse devient le symbole de la fin de l'**absolutisme**, et sa date deviendra la fête nationale en 1880.
+
 ## Les pièges
 
 - Le 14 juillet 1789 n'est pas le jour où la République est proclamée : elle l'est en **septembre 1792**.

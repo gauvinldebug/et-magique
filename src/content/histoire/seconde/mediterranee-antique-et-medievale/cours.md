@@ -61,6 +61,17 @@ Au IVe siècle, le **christianisme** devient la religion officielle. En 476, l'E
 - **Les conflits** : les **croisades** (à partir de 1095, appel du pape Urbain II) sont des expéditions militaires chrétiennes pour prendre Jérusalem. En Espagne, les royaumes chrétiens reprennent peu à peu les territoires musulmans : c'est la **Reconquista**, achevée en 1492 avec la prise de Grenade.
 - **La rupture entre chrétiens** : en **1054**, l'Église de Rome et celle de Constantinople se séparent (catholiques et orthodoxes).
 
+## Document : la carte d'al-Idrisi
+
+<figure class="document">
+<a href="/documents/histoire/seconde/mediterranee-antique-et-medievale-1.webp"><img src="/documents/histoire/seconde/mediterranee-antique-et-medievale-1.webp" width="960" height="435" alt="Carte ancienne orientée avec le sud en haut : on reconnaît la Méditerranée au centre, entourée de l&#x27;Afrique du Nord, de l&#x27;Europe et du Proche-Orient, avec des centaines de noms de lieux." loading="lazy" decoding="async"></a>
+<figcaption><strong>La carte du monde d'al-Idrisi, réalisée en 1154 pour le roi Roger II de Sicile.</strong> Copie réalisée en 1929 par Konrad Miller à partir des manuscrits médiévaux. Le sud est en haut, comme dans beaucoup de cartes arabes. <span class="credit">Al-Idrisi, copie de Konrad Miller. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:TabulaRogeriana.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Le géographe musulman **al-Idrisi**, né à Ceuta et formé à Cordoue, a dessiné cette carte du monde connu à **Palerme**, à la cour d'un roi chrétien, le Normand **Roger II** de Sicile. La Méditerranée est au centre ; le sud est en haut ; les régions sont détaillées grâce aux récits de marchands et de voyageurs.
+
+**Ce qu'il faut comprendre.** Ce document montre la Méditerranée médiévale comme un espace d'**échanges** entre les trois grandes civilisations : un savant musulman travaille pour un roi chrétien, en utilisant les connaissances grecques (Ptolémée) et arabes. La Sicile, conquise par les Arabes puis par les Normands, est un carrefour où se mêlent le latin, le grec et l'arabe.
+
 ## Les pièges
 
 - La démocratie athénienne est **directe** (les citoyens votent eux-mêmes), pas représentative comme aujourd'hui.

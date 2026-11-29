@@ -69,6 +69,17 @@ Les colonisés résistent : révoltes, refus de payer l'impôt, mais aussi adapt
 
 Les Français découvrent les colonies par les livres d'école, les affiches publicitaires et les **expositions coloniales**. Celle de Paris en **1931** attire environ 8 millions de visiteurs. On y montre parfois des colonisés comme dans un zoo : on parle de « **zoos humains** ».
 
+## Document : une une du Petit Journal
+
+<figure class="document">
+<a href="/documents/histoire/4e/colonisation-1.webp"><img src="/documents/histoire/4e/colonisation-1.webp" width="684" height="1000" alt="Couverture illustrée en couleurs : une grande femme vêtue de blanc, représentant la France, arrive au Maroc et répand des pièces d&#x27;or devant des habitants qui la regardent." loading="lazy" decoding="async"></a>
+<figcaption><strong>« La France va pouvoir porter librement au Maroc la civilisation, la richesse et la paix », Le Petit Journal, supplément illustré, 19 novembre 1911.</strong> <span class="credit">Le Petit Journal. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Petil-journal.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Une femme en blanc, symbole de la **France**, arrive au Maroc. Elle porte une corne d'abondance d'où tombent des pièces d'or, et les Marocains l'accueillent. La légende parle de « civilisation », de « richesse » et de « paix ».
+
+**Ce qu'il faut comprendre.** C'est l'idée de la **mission civilisatrice** : les Européens prétendent apporter le progrès à des peuples jugés inférieurs. *Le Petit Journal* est l'un des quotidiens les plus lus du pays : il diffuse cette vision dans des centaines de milliers de foyers. Mais l'image cache la réalité : la conquête militaire, l'exploitation des terres et des richesses, l'inégalité entre colons et colonisés. Le Maroc devient un **protectorat** français l'année suivante, en 1912.
+
 ## Les pièges
 
 - Tous les Français ne sont pas pour la colonisation : Clemenceau et une partie de la gauche s'y opposent.

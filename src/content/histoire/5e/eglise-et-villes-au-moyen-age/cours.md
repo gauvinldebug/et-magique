@@ -65,6 +65,17 @@ Avec la hausse des récoltes, la population augmente. Les campagnes produisent p
 
 À partir du XIIe siècle, les villes construisent de grandes **cathédrales gothiques** : Saint-Denis, Chartres, **Notre-Dame de Paris** (commencée en 1163). Grâce à de nouvelles techniques (voûtes sur croisées d'ogives, arcs-boutants), les murs sont plus hauts et percés de grands **vitraux**. Les vitraux racontent les histoires de la Bible à des fidèles qui, souvent, ne savent pas lire. La cathédrale est aussi la fierté de la ville et de ses bourgeois.
 
+## Document : la cathédrale de Chartres
+
+<figure class="document">
+<a href="/documents/histoire/5e/eglise-et-villes-au-moyen-age-1.webp"><img src="/documents/histoire/5e/eglise-et-villes-au-moyen-age-1.webp" width="857" height="1000" alt="Photographie de la façade ouest de la cathédrale de Chartres : deux clochers différents encadrent trois portails sculptés et une grande rosace." loading="lazy" decoding="async"></a>
+<figcaption><strong>La façade ouest de la cathédrale Notre-Dame de Chartres.</strong> Les portails datent du XIIe siècle, l'essentiel de la cathédrale fut reconstruit après un incendie en 1194. <span class="credit">Photographie : Dcconsta. <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="license noopener">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Chartres_cathedral_(West_fa%C3%A7ade).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Une façade immense, avec deux clochers de styles différents (le plus simple est roman, l'autre, plus élancé et décoré, a été achevé au XVIe siècle), trois portails couverts de sculptures et une grande **rosace** de vitraux. L'édifice domine toute la ville et se voit à des kilomètres dans la plaine de la Beauce.
+
+**Ce qu'il faut comprendre.** La cathédrale est l'église de l'**évêque** et le cœur de la ville. Sa construction a demandé des dizaines d'années, l'argent des fidèles, des marchands, du clergé et du roi, et le travail de centaines d'artisans. Les sculptures et les vitraux racontent la Bible à des fidèles qui, pour la plupart, ne savent pas lire. Elle montre à la fois la place de l'Église et la richesse des villes au Moyen Âge.
+
 ## Les pièges
 
 - Les **trois ordres** sont une vision idéale de l'Église, pas une description exacte : les bourgeois n'y trouvent pas vraiment leur place.

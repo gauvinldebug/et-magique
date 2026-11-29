@@ -69,6 +69,17 @@ Des désaccords sur la succession de Mahomet divisent les musulmans entre **sunn
 
 **Ce que montre ce document** : la mosquée est immense, ce qui montre la richesse et la puissance des califes de Cordoue. Les colonnes viennent en partie de bâtiments romains plus anciens : la civilisation musulmane réutilise l'héritage de l'Antiquité.
 
+## Document : le dôme du Rocher
+
+<figure class="document">
+<a href="/documents/histoire/5e/naissance-de-l-islam-1.webp"><img src="/documents/histoire/5e/naissance-de-l-islam-1.webp" width="960" height="695" alt="Photographie d&#x27;un édifice octogonal couvert de céramiques bleues et surmonté d&#x27;une grande coupole dorée, sur une vaste esplanade." loading="lazy" decoding="async"></a>
+<figcaption><strong>Le dôme du Rocher, à Jérusalem, construit vers 691-692.</strong> C'est l'un des plus anciens monuments de l'islam encore debout. <span class="credit">Photographie : Godot13. <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="license noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Jerusalem-2013(2)-Temple_Mount-Dome_of_the_Rock_(SE_exposure).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Un bâtiment à **huit côtés**, surmonté d'une coupole dorée, élevé sur l'esplanade où se trouvait autrefois le Temple des Juifs. Il a été construit sur l'ordre du **calife omeyyade** Abd al-Malik, à peine soixante ans après la mort de Mahomet. Le décor actuel de céramiques date de restaurations plus récentes.
+
+**Ce qu'il faut comprendre.** Jérusalem est une ville sacrée pour les trois religions monothéistes. Pour les musulmans, c'est de là que Mahomet serait monté au ciel lors d'un voyage nocturne. En bâtissant un monument aussi riche, le calife affirme la puissance du nouvel empire musulman, dans une région jusque-là chrétienne et byzantine. Les inscriptions à l'intérieur rappellent l'**unicité de Dieu**.
+
 ## Les pièges
 
 - **Musulman** désigne le fidèle ; **islam** désigne la religion. **Arabe** est une langue et un peuple : tous les musulmans ne sont pas arabes.

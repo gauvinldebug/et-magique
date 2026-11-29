@@ -69,6 +69,17 @@ Vers **1450**, à Mayence, en Allemagne, **Gutenberg** invente l'**imprimerie** 
 
 Catholiques et protestants s'affrontent en France de **1562** à 1598. Le **massacre de la Saint-Barthélemy**, le 24 août **1572**, fait des milliers de morts protestants à Paris et en province. En **1598**, le roi **Henri IV** signe l'**édit de Nantes**, qui autorise le culte protestant dans certains lieux.
 
+## Document : une Bible de Gutenberg
+
+<figure class="document">
+<a href="/documents/histoire/5e/humanisme-et-reformes-1.webp"><img src="/documents/histoire/5e/humanisme-et-reformes-1.webp" width="960" height="640" alt="Photographie d&#x27;une Bible de Gutenberg ouverte : deux pages imprimées en deux colonnes de caractères gothiques, avec des lettres ornées en couleur." loading="lazy" decoding="async"></a>
+<figcaption><strong>Une Bible imprimée par Gutenberg à Mayence, vers 1455.</strong> Exemplaire de la New York Public Library. <span class="credit">Photographie : Joshua Keller, New York Public Library. <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="license noopener">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Gutenberg_Bible,_New_York_Public_Library,_USA._Pic_01.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** C'est l'un des premiers livres imprimés en Europe avec des **caractères mobiles** en métal. Le texte est en latin, sur deux colonnes, dans une écriture qui imite celle des manuscrits. Les grandes lettres en couleur ont été peintes à la main après l'impression.
+
+**Ce qu'il faut comprendre.** Gutenberg a fabriqué environ 180 exemplaires en quelques années, là où un copiste mettait des mois pour un seul manuscrit. Avec l'**imprimerie**, les livres deviennent moins chers et les idées circulent plus vite : celles des **humanistes**, puis celles de **Luther**, dont les écrits seront imprimés à des centaines de milliers d'exemplaires. Sans l'imprimerie, la Réforme n'aurait pas pu se répandre aussi vite.
+
 ## Les pièges
 
 - L'humanisme n'est pas contre la religion : les humanistes sont chrétiens, ils veulent relire la Bible avec plus de rigueur.

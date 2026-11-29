@@ -63,6 +63,17 @@ Dans la maison France, **le père décide seul** et personne ne peut le contredi
 
 **Ce que montre ce document** : le roi ne peut plus agir contre les lois ni lever d'impôts sans le Parlement. C'est la naissance de la **monarchie parlementaire**, qui inspirera les philosophes des Lumières, comme Montesquieu.
 
+## Document : Versailles en 1668
+
+<figure class="document">
+<a href="/documents/histoire/seconde/etat-moderne-1.webp"><img src="/documents/histoire/seconde/etat-moderne-1.webp" width="960" height="697" alt="Tableau : vue aérienne du château de Versailles, avec ses cours, ses jardins à la française et ses grandes avenues qui convergent vers lui, des carrosses arrivant au premier plan." loading="lazy" decoding="async"></a>
+<figcaption><strong>Le château de Versailles en 1668, peint par Pierre Patel.</strong> Château de Versailles. On voit le château de Louis XIII avant les grands agrandissements. <span class="credit">Pierre Patel, château de Versailles. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Chateau_de_Versailles_1668_Pierre_Patel.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Le château vu d'en haut, comme d'un oiseau : au centre, les bâtiments de brique et de pierre ; derrière, des jardins géométriques qui s'étendent à perte de vue ; devant, trois grandes avenues qui convergent vers le château, empruntées par des carrosses.
+
+**Ce qu'il faut comprendre.** Tout converge vers le roi, comme les rayons vers le soleil, l'emblème de Louis XIV. Le **palais** devient la vitrine du pouvoir absolu : en 1682, le roi y installe la cour et le gouvernement. Les nobles doivent y vivre pour obtenir des faveurs : le roi les surveille et les tient éloignés de leurs terres, où ils auraient pu se révolter. Les jardins, qui domptent la nature, montrent que le roi impose son ordre partout.
+
 ## Les pièges
 
 - « L'État, c'est moi » est une phrase attribuée à Louis XIV, mais il ne l'a sans doute jamais prononcée. Elle résume bien l'absolutisme, sans être une citation sûre.

@@ -65,6 +65,17 @@ Les esclaves ne subissent pas sans réagir. Certains s'enfuient dans les montagn
 
 La France abolit l'esclavage une première fois en **1794**, Napoléon le rétablit en **1802**, puis il est aboli définitivement en **1848**, grâce à **Victor Schœlcher**. Depuis la **loi Taubira** de 2001, la France reconnaît la traite et l'esclavage comme un **crime contre l'humanité**.
 
+## Document : le plan du navire négrier Brookes
+
+<figure class="document">
+<a href="/documents/histoire/4e/commerce-et-traites-au-xviiie-1.webp"><img src="/documents/histoire/4e/commerce-et-traites-au-xviiie-1.webp" width="789" height="1000" alt="Gravure en noir et blanc vue de dessus et en coupe : la cale d&#x27;un navire remplie de centaines de silhouettes humaines allongées et serrées côte à côte." loading="lazy" decoding="async"></a>
+<figcaption><strong>Plan du navire négrier Brookes, gravure publiée par les abolitionnistes britanniques en 1787-1788.</strong> British Library, Londres. <span class="credit">Imprimé par James Phillips, Londres, British Library. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Brookes_slave_ship,_British_Library.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Le dessin montre comment les captifs africains étaient entassés dans la cale d'un navire de Liverpool, le **Brookes**, pendant la traversée de l'Atlantique (le « passage du milieu »), qui durait un à deux mois. Les corps sont allongés côte à côte, enchaînés, sans pouvoir se lever. Le plan représente 482 personnes ; lors de certains voyages, le navire en a transporté plus de 600.
+
+**Ce qu'il faut comprendre.** Ce document a été fabriqué par des **abolitionnistes**, les militants contre la traite. Ils l'ont diffusé à des milliers d'exemplaires pour choquer l'opinion : un dessin précis et froid, plus convaincant qu'un long discours. C'est l'une des premières grandes campagnes d'opinion de l'histoire. Le Royaume-Uni interdit la traite en 1807 ; la France abolit l'esclavage en 1848.
+
 ## Les pièges
 
 - Le commerce triangulaire n'est pas le seul commerce de l'époque : l'Europe commerce aussi avec l'Asie.

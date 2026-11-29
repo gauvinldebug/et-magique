@@ -62,6 +62,17 @@ L'**exode rural** vide une partie des campagnes. Les villes grandissent vite, av
 
 **Ce que montre ce document** : la gare et la locomotive sont les symboles de l'industrie. Même les peintres s'intéressent à ce monde nouveau, fait de fer, de vitesse et de fumée.
 
+## Document : La Forge de Menzel
+
+<figure class="document">
+<a href="/documents/histoire/4e/revolution-industrielle-1.webp"><img src="/documents/histoire/4e/revolution-industrielle-1.webp" width="960" height="596" alt="Tableau sombre et rougeoyant : dans une immense usine pleine de fumée, des ouvriers en sueur manipulent avec des pinces une barre de métal incandescente." loading="lazy" decoding="async"></a>
+<figcaption><strong>Adolph Menzel, La Forge, ou Le Laminoir (Das Eisenwalzwerk), 1872-1875.</strong> Alte Nationalgalerie, Berlin. Menzel a fait des centaines de croquis dans une usine de Silésie. <span class="credit">Adolph Menzel, Alte Nationalgalerie de Berlin. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Adolph_Menzel_-_Eisenwalzwerk_-_Google_Art_Project.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Dans une usine sidérurgique, des ouvriers poussent une masse de fer chauffée au rouge vers les cylindres du **laminoir**, qui l'aplatit pour faire des rails. Tout autour : machines, fumée, chaleur. À droite, des ouvriers mangent rapidement, assis près de la fournaise ; à gauche, d'autres se lavent.
+
+**Ce qu'il faut comprendre.** Le peintre montre ce que la **révolution industrielle** a changé : de grandes usines qui fonctionnent jour et nuit, des machines énormes, et des ouvriers qui travaillent en équipe, pendant de longues heures, dans le bruit et le danger. Le tableau ne montre ni le patron ni la richesse produite : il met les **ouvriers** au centre, comme les héros d'une épopée moderne.
+
 ## Les pièges
 
 - La révolution industrielle ne se fait pas en un jour : elle s'étale sur tout le XIXe siècle.

@@ -61,6 +61,17 @@ Après sa mort (814), l'empire est partagé entre ses petits-fils au **traité d
 - **À l'Ouest** : on parle latin, le **pape** de Rome a une grande autorité, les chrétiens sont appelés **catholiques**.
 - En **1054**, les deux Églises se séparent : c'est le **schisme**. En 1453, Constantinople est prise par les Turcs ottomans, ce qui met fin à l'Empire byzantin.
 
+## Document : la mosaïque de Justinien
+
+<figure class="document">
+<a href="/documents/histoire/5e/byzance-et-l-europe-carolingienne-1.webp"><img src="/documents/histoire/5e/byzance-et-l-europe-carolingienne-1.webp" width="960" height="680" alt="Mosaïque aux fonds dorés : au centre, l&#x27;empereur Justinien en manteau pourpre, une auréole autour de la tête, entouré d&#x27;évêques, de dignitaires et de soldats." loading="lazy" decoding="async"></a>
+<figcaption><strong>L'empereur Justinien et sa cour, mosaïque de la basilique Saint-Vital de Ravenne (Italie), vers 547.</strong> <span class="credit">Photographie : Steven Zucker. <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="license noopener">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Justinian_mosaic,_San_Vitale,_consecrated_547,_Ravenna,_Italy.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Au centre, **Justinien**, empereur byzantin de 527 à 565, porte un manteau **pourpre** (la couleur réservée à l'empereur) et une couronne. Sa tête est entourée d'une **auréole**, comme celle des saints. À sa droite, l'évêque Maximien tient une croix ; de l'autre côté, des soldats portent un bouclier marqué du monogramme du Christ.
+
+**Ce qu'il faut comprendre.** L'image résume le pouvoir byzantin : l'empereur est à la fois chef **politique**, chef **militaire** et protecteur de l'**Église**. Il se présente comme le représentant de Dieu sur terre. Ravenne était alors une ville d'Italie reconquise par Justinien, qui rêvait de refaire l'Empire romain d'autrefois.
+
 ## Les pièges
 
 - Byzance est chrétienne et continue l'Empire romain : elle ne commence pas après Rome, elle **est** Rome à l'Est.

@@ -60,6 +60,17 @@ Au **Ve siècle av. J.-C.**, Athènes est la cité la plus puissante. Elle inven
 
 **Ce que montre ce document** : le Parthénon est dédié à **Athéna**, protectrice de la cité, qui a donné son nom à Athènes. Construit sous Périclès, il montre la richesse et la fierté de la cité.
 
+## Document : une amphore des Panathénées
+
+<figure class="document">
+<a href="/documents/histoire/6e/monde-grec-1.webp"><img src="/documents/histoire/6e/monde-grec-1.webp" width="960" height="768" alt="Peinture sur un vase grec : trois coureurs nus, peints en noir sur fond orangé, courent l&#x27;un derrière l&#x27;autre." loading="lazy" decoding="async"></a>
+<figcaption><strong>Trois coureurs, décor d'une amphore panathénaïque, vase offert en prix aux vainqueurs des concours d'Athènes.</strong> Céramique à figures noires, 333-332 avant J.-C., British Museum, Londres. <span class="credit">British Museum. <a href="https://creativecommons.org/licenses/by/2.5" target="_blank" rel="license noopener">CC BY 2.5</a>, <a href="https://commons.wikimedia.org/wiki/File:Three_runners_BM_GR_1856.10-1.1.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Ce grand vase était rempli d'**huile d'olive** sacrée et donné aux vainqueurs des **Panathénées**, la grande fête d'Athènes en l'honneur de sa déesse protectrice, **Athéna**. D'un côté, on représentait toujours Athéna en guerrière, casque et lance à la main ; de l'autre, l'épreuve gagnée : ici, la course à pied. Les athlètes concourent nus.
+
+**Ce qu'il faut comprendre.** Comme les Jeux olympiques, ces concours sont des fêtes **religieuses** : le sport honore les dieux. Les vases sont aussi une source précieuse pour l'historien : ils montrent la vie des Grecs (sport, guerre, banquets, mythes). Partout en Méditerranée, on reconnaît ces vases : c'est l'un des éléments de la **culture commune** des Grecs.
+
 ## Les pièges
 
 - La Grèce antique n'est pas un seul pays uni : c'est un ensemble de cités indépendantes.
