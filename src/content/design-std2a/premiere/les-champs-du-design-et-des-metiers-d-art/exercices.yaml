@@ -1,0 +1,73 @@
+exercices:
+- titre: Classer des projets
+  difficulte: 1
+  type: application
+  enonce: 'Dans quel champ du design se situe chacun : une étiquette de confiture, un stand de salon, une lampe de bureau, un service de livraison de repas aux personnes âgées ?'
+  indice: Image, lieu, objet, organisation.
+  etapes:
+  - type: methode
+    titre: Étiquette
+    texte: Design graphique.
+  - type: methode
+    titre: Stand
+    texte: Design d'espace.
+  - type: methode
+    titre: Lampe
+    texte: Design de produit.
+  - type: methode
+    titre: Livraison
+    texte: Design de service.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Graphique, espace, produit, service.</mark>
+- titre: Fonction, forme, sens
+  difficulte: 2
+  type: methode
+  enonce: Analyse une gourde réutilisable selon ses trois dimensions.
+  indice: À quoi elle sert, à quoi elle ressemble, ce qu'elle dit.
+  etapes:
+  - type: methode
+    titre: Fonction
+    texte: Transporter de l'eau, se fermer de façon étanche, se tenir en main.
+  - type: methode
+    titre: Forme
+    texte: Volume cylindrique, bouchon, matière métallique ou plastique, couleur.
+  - type: methode
+    titre: Sens
+    texte: Elle affiche un engagement contre les bouteilles jetables.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Fonction de transport, forme simple et préhensible, sens écologique.</mark>
+- titre: Les acteurs
+  difficulte: 2
+  type: bac
+  enonce: Un hôpital commande à une agence une nouvelle signalétique. Identifie le commanditaire, les usagers et une contrainte.
+  indice: Qui paie, qui utilise ?
+  etapes:
+  - type: methode
+    titre: Commanditaire
+    texte: L'hôpital.
+  - type: methode
+    titre: Usagers
+    texte: Patients, visiteurs, personnel, dont des personnes malvoyantes ou ne lisant pas le français.
+  - type: methode
+    titre: Contrainte
+    texte: Lisibilité pour tous, normes d'accessibilité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Hôpital commanditaire ; patients, visiteurs et soignants usagers ; accessibilité.</mark>
+- titre: Joli, donc réussi ?
+  difficulte: 2
+  type: piege
+  enonce: Un élève juge une chaise « réussie car très belle », alors qu'elle est inconfortable et se renverse facilement. Que lui répondre ?
+  indice: Rôle du design.
+  etapes:
+  - type: methode
+    titre: Fonction
+    texte: Une chaise doit d'abord permettre de s'asseoir confortablement et en sécurité.
+  - type: methode
+    titre: Design
+    texte: La forme répond à l'usage ; l'esthétique seule ne suffit pas.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Ce n''est pas un design réussi : la fonction n''est pas remplie.</mark>'

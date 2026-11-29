@@ -1,0 +1,37 @@
+questions:
+- question: Le dessin d'intention sert à…
+  choix:
+  - communiquer une idée de projet
+  - copier un objet existant
+  - exprimer seulement une émotion
+  - remplacer la fabrication
+  bonne: 0
+  explication: Proposer.
+  revoir: cours
+- question: Une ombre portée est…
+  choix:
+  - projetée sur le support
+  - sur l'objet lui-même
+  - toujours noire
+  - inutile
+  bonne: 0
+  explication: Ombre projetée.
+  revoir: cours
+- question: Le dessin analytique…
+  choix:
+  - explique comment une chose est faite ou fonctionne
+  - est toujours en couleur
+  - est un dessin d'expression
+  - se fait sans regarder
+  bonne: 0
+  explication: Comprendre.
+  revoir: cours
+- question: Le carnet de recherches garde…
+  choix:
+  - la trace de toute la démarche, essais compris
+  - uniquement les dessins réussis
+  - les notes de cours
+  - les factures
+  bonne: 0
+  explication: Démarche.
+  revoir: cours

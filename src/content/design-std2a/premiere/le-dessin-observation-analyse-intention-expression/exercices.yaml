@@ -1,0 +1,70 @@
+exercices:
+- titre: Reconnaître un dessin
+  difficulte: 1
+  type: application
+  enonce: 'Quel type de dessin : a) une vue en coupe d''une bouilloire avec des flèches montrant le trajet de l''eau ; b) une lampe imaginée dessinée sur une table de chevet, avec ses matériaux notés ; c) des traits rageurs traduisant une tempête ?'
+  indice: Quelle intention ?
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Expliquer un fonctionnement : analytique.'
+  - type: methode
+    titre: b
+    texte: 'Proposer un projet : intention.'
+  - type: methode
+    titre: c
+    texte: 'Faire ressentir : expression.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Analytique, intention, expression.</mark>
+- titre: Rendre un volume
+  difficulte: 2
+  type: methode
+  enonce: Explique comment rendre le volume d'un verre cylindrique éclairé par la gauche, au crayon.
+  indice: Valeur et ombres.
+  etapes:
+  - type: methode
+    titre: Formes
+    texte: 'Construire le cylindre : deux ellipses et deux droites.'
+  - type: methode
+    titre: Valeur
+    texte: Clair à gauche, foncé à droite, dégradé régulier, reflets laissés en blanc.
+  - type: methode
+    titre: Ombre portée
+    texte: Une ombre sur la table, vers la droite.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Construction géométrique, dégradé de valeur selon la lumière, ombre portée.</mark>
+- titre: Préparer une recherche
+  difficulte: 2
+  type: bac
+  enonce: Pour concevoir un siège d'attente de gare, quels dessins réaliser avant de proposer une solution ?
+  indice: Les quatre usages.
+  etapes:
+  - type: methode
+    titre: Observer
+    texte: Croquis de voyageurs qui attendent, de leurs postures et bagages.
+  - type: methode
+    titre: Analyser
+    texte: 'Décomposer des sièges existants : structure, fixation, assise.'
+  - type: methode
+    titre: Proposer
+    texte: Plusieurs pistes annotées, mises en situation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Observation des usages, analyse de l'existant, puis dessins d'intention annotés.</mark>
+- titre: Le dessin parfait
+  difficulte: 2
+  type: piege
+  enonce: En début de projet, un élève passe tout le temps à finir un seul dessin très soigné. Quel est le problème ?
+  indice: Explorer.
+  etapes:
+  - type: methode
+    titre: Recherche
+    texte: Le début d'un projet demande d'explorer de nombreuses pistes.
+  - type: methode
+    titre: Conséquence
+    texte: Une seule idée, sans comparaison possible.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il faut d'abord multiplier les croquis rapides, et soigner plus tard la piste retenue.</mark>

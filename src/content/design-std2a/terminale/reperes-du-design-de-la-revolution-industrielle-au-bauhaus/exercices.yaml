@@ -1,0 +1,73 @@
+exercices:
+- titre: Associer créateur et mouvement
+  difficulte: 1
+  type: application
+  enonce: 'Associe : William Morris, Hector Guimard, Marcel Breuer, Peter Behrens.'
+  indice: Quatre attitudes.
+  etapes:
+  - type: methode
+    titre: Morris
+    texte: Arts and Crafts.
+  - type: methode
+    titre: Guimard
+    texte: Art nouveau.
+  - type: methode
+    titre: Breuer
+    texte: Bauhaus.
+  - type: methode
+    titre: Behrens
+    texte: Werkbund, AEG.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Arts and Crafts, Art nouveau, Bauhaus, Werkbund.</mark>
+- titre: Analyser la chaise Thonet
+  difficulte: 2
+  type: methode
+  enonce: Explique pourquoi la chaise n° 14 de Thonet est un jalon de l'histoire du design.
+  indice: Procédé, quantité, usage.
+  etapes:
+  - type: methode
+    titre: Procédé
+    texte: Bois courbé à la vapeur, peu de pièces, assemblage par vis.
+  - type: methode
+    titre: Production
+    texte: Livrée démontée, produite en très grande série, prix bas.
+  - type: methode
+    titre: Usage
+    texte: Légère, solide, encore utilisée aujourd'hui.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle montre qu'un objet industriel peut être simple, durable et accessible.</mark>
+- titre: Comparer deux attitudes
+  difficulte: 2
+  type: bac
+  enonce: Compare l'attitude de William Morris et celle du Bauhaus face à l'industrie.
+  indice: Main ou machine.
+  etapes:
+  - type: methode
+    titre: Morris
+    texte: Refus de la machine, retour au travail artisanal, objets coûteux.
+  - type: methode
+    titre: Bauhaus
+    texte: Collaboration avec l'industrie, prototypes pour la série, formes simples.
+  - type: methode
+    titre: Point commun
+    texte: Volonté d'objets beaux et utiles pour la société.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Même idéal social, moyens opposés : la main contre la série.</mark>'
+- titre: Attribution
+  difficulte: 2
+  type: piege
+  enonce: Une copie affirme que « la forme suit la fonction » est la devise inventée par Walter Gropius. Corrige.
+  indice: Origine de la formule.
+  etapes:
+  - type: methode
+    titre: Origine
+    texte: La formule est de l'architecte américain Louis Sullivan, en 1896.
+  - type: methode
+    titre: Lien
+    texte: Le fonctionnalisme du Bauhaus s'en rapproche, mais il ne l'a pas inventée.
+  - type: conc
+    titre: Correction
+    texte: <mark>Elle vient de Sullivan, avant la création du Bauhaus.</mark>

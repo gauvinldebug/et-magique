@@ -1533,4 +1533,27 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'analyses-scientifiques-des-objets-d-art', titre: 'Voir l\'invisible dans une œuvre d\'art' },
     ],
   },
+  'design-std2a': {
+    premiere: [
+      { slug: 'les-champs-du-design-et-des-metiers-d-art', titre: 'Design, métiers d\'art : qui fait quoi ?' },
+      { slug: 'le-dessin-observation-analyse-intention-expression', titre: 'Dessiner pour voir, comprendre et proposer' },
+      { slug: 'codes-de-representation-geometral-et-perspectives', titre: 'Représenter un objet en volume sur une feuille plate' },
+      { slug: 'forme-couleur-matiere-lumiere', titre: 'Le vocabulaire des formes, des couleurs et des matières' },
+      { slug: 'demarche-creative-et-methodes-de-creativite', titre: 'Trouver des idées : des méthodes plutôt que l\'inspiration' },
+      { slug: 'materiaux-et-procedes-de-fabrication', titre: 'Comment on fabrique les objets qui nous entourent' },
+      { slug: 'artisanat-manufacture-industrie-et-series', titre: 'De la pièce unique à la grande série' },
+      { slug: 'constituer-des-ressources-et-faire-une-veille', titre: 'Chercher, trier et citer ses références' },
+    ],
+    terminale: [
+      { slug: 'analyser-un-artefact', titre: 'Analyser un objet, une image ou un espace avec méthode' },
+      { slug: 'conduire-une-demarche-de-projet-en-design', titre: 'Du constat à la proposition : la démarche de projet' },
+      { slug: 'reperes-du-design-de-la-revolution-industrielle-au-bauhaus', titre: 'Comment le design est né avec l\'industrie' },
+      { slug: 'reperes-du-design-de-l-art-deco-au-postmodernisme', titre: 'Le design au XXe siècle, de l\'Art déco à Memphis' },
+      { slug: 'design-contemporain-eco-conception-et-design-social', titre: 'Les défis du design aujourd\'hui' },
+      { slug: 'design-graphique-typographie-et-identite-visuelle', titre: 'Faire passer un message par l\'image et la lettre' },
+      { slug: 'design-d-espace-et-scenographie', titre: 'Concevoir un lieu : espace, parcours et ambiance' },
+      { slug: 'mode-textile-et-metiers-d-art', titre: 'Du fil au vêtement, de la main au patrimoine' },
+      { slug: 'reussir-l-epreuve-d-analyse-et-methodes-en-design', titre: 'Réussir l\'épreuve écrite d\'analyse et méthodes en design' },
+    ],
+  },
 };

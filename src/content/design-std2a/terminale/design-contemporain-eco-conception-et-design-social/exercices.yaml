@@ -1,0 +1,73 @@
+exercices:
+- titre: Leviers d'éco-conception
+  difficulte: 1
+  type: application
+  enonce: 'Donne un levier d''éco-conception pour chaque étape d''une lampe : matière, transport, usage, fin de vie.'
+  indice: Une idée par étape.
+  etapes:
+  - type: methode
+    titre: Matière
+    texte: Aluminium recyclé ou bois local.
+  - type: methode
+    titre: Transport
+    texte: Livrée à plat, à monter soi-même.
+  - type: methode
+    titre: Usage
+    texte: Ampoule LED remplaçable.
+  - type: methode
+    titre: Fin de vie
+    texte: Démontable, pièces séparables.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Recyclé, à plat, LED, démontable.</mark>
+- titre: Design inclusif
+  difficulte: 2
+  type: methode
+  enonce: Comment rendre plus inclusive la signalétique d'une gare ?
+  indice: Diversité des usagers.
+  etapes:
+  - type: methode
+    titre: Vue
+    texte: Grands caractères, contrastes forts, pictogrammes.
+  - type: methode
+    titre: Langues
+    texte: Pictogrammes universels, plusieurs langues.
+  - type: methode
+    titre: Autres sens
+    texte: Annonces sonores, bandes de guidage au sol, braille.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une information lisible, compréhensible sans lire le français et accessible par plusieurs sens.</mark>
+- titre: Repérer un terrain
+  difficulte: 2
+  type: bac
+  enonce: À partir de l'actualité des vagues de chaleur en ville, propose une problématique pour le design.
+  indice: Usagers et enjeu.
+  etapes:
+  - type: methode
+    titre: Constat
+    texte: Les espaces publics minéraux deviennent invivables l'été, surtout pour les personnes âgées.
+  - type: methode
+    titre: Problématique
+    texte: Ouverte, centrée sur les usagers.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Comment offrir des espaces de fraîcheur accessibles à tous dans la ville pendant les canicules ?</mark>
+- titre: Objet « écologique »
+  difficulte: 2
+  type: piege
+  enonce: Une marque vend des pailles en bambou importées, emballées individuellement dans du plastique, comme « écologiques ». Critique.
+  indice: Cycle de vie complet.
+  etapes:
+  - type: methode
+    titre: Transport
+    texte: Importation lointaine.
+  - type: methode
+    titre: Emballage
+    texte: Plastique individuel, déchet supplémentaire.
+  - type: methode
+    titre: Usage
+    texte: 'À vérifier : durée d''utilisation, lavage.'
+  - type: conc
+    titre: Correction
+    texte: '<mark>L''image naturelle ne suffit pas : le bilan dépend de tout le cycle de vie.</mark>'

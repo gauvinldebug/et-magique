@@ -1,0 +1,37 @@
+questions:
+- question: L'injection plastique convient surtout…
+  choix:
+  - à la grande série
+  - à la pièce unique
+  - au bois massif
+  - au verre soufflé
+  bonne: 0
+  explication: Moule coûteux.
+  revoir: cours
+- question: Le tournage produit des pièces…
+  choix:
+  - de révolution, comme un pied de table
+  - plates ajourées
+  - creuses gonflées
+  - pliées
+  bonne: 0
+  explication: Rotation.
+  revoir: cours
+- question: L'impression 3D est une fabrication…
+  choix:
+  - additive
+  - par enlèvement
+  - par emboutissage
+  - par forgeage
+  bonne: 0
+  explication: Couche par couche.
+  revoir: cours
+- question: Un assemblage démontable facilite…
+  choix:
+  - la réparation et le recyclage
+  - le collage
+  - la fonderie
+  - la peinture
+  bonne: 0
+  explication: Fin de vie.
+  revoir: cours

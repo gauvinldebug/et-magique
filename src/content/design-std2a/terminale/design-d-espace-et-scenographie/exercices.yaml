@@ -1,0 +1,61 @@
+exercices:
+- titre: Dimensions de référence
+  difficulte: 1
+  type: application
+  enonce: Un banc d'attente a une assise à 65 cm du sol et un passage de 60 cm le longe. Que corriger ?
+  indice: Échelle humaine.
+  etapes:
+  - type: methode
+    titre: Assise
+    texte: 'Environ 45 cm pour un adulte : 65 cm est trop haut.'
+  - type: methode
+    titre: Passage
+    texte: Au moins 90 cm, et davantage pour un fauteuil roulant.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Abaisser l'assise vers 45 cm et élargir le passage.</mark>
+- titre: Calculer à l'échelle
+  difficulte: 1
+  type: application
+  enonce: Sur un plan au 1:50, une pièce mesure 12 cm sur 8 cm. Quelles sont ses dimensions réelles et sa surface ?
+  indice: Multiplier par 50.
+  etapes:
+  - type: calcul
+    titre: Dimensions
+    texte: $12 \times 50 = 600$ cm et $8 \times 50 = 400$ cm, soit 6 m sur 4 m.
+  - type: calcul
+    titre: Surface
+    texte: $6 \times 4 = 24$ m².
+  - type: conc
+    titre: Réponse
+    texte: <mark>6 m × 4 m, soit 24 m².</mark>
+- titre: Organiser un lieu
+  difficulte: 2
+  type: bac
+  enonce: 'Une boulangerie veut réaménager sa boutique : vente, attente des clients, vitrine, accès au fournil. Propose un zonage et une circulation.'
+  indice: Liens entre fonctions.
+  etapes:
+  - type: methode
+    titre: Zonage
+    texte: Vitrine côté rue, attente le long du comptoir, comptoir de vente entre clients et fournil.
+  - type: methode
+    titre: Circulation
+    texte: Entrée et sortie distinctes si possible, file d'attente qui ne bloque pas la porte, accès au fournil réservé au personnel.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un parcours client en boucle, séparé du circuit du personnel.</mark>
+- titre: Plan trop serré
+  difficulte: 2
+  type: piege
+  enonce: Un élève remplit le plan d'une salle de classe de 40 tables, avec 50 cm entre les rangées. Le plan « paraît bien organisé ». Critique.
+  indice: Usage réel.
+  etapes:
+  - type: methode
+    titre: Circulation
+    texte: 50 cm ne permet ni de passer avec un sac ni d'évacuer rapidement.
+  - type: methode
+    titre: Normes
+    texte: Il faut des dégagements suffisants et un accès en fauteuil roulant.
+  - type: conc
+    titre: Correction
+    texte: <mark>Réduire le nombre de tables et respecter des passages d'au moins 90 cm.</mark>

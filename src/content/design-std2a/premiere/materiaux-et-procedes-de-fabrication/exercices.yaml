@@ -1,0 +1,67 @@
+exercices:
+- titre: Associer un procédé
+  difficulte: 1
+  type: application
+  enonce: 'Quel procédé pour : a) une bouteille d''eau en plastique ; b) un bol en bois ; c) un motif ajouré dans une plaque d''acrylique ; d) une statue en bronze ?'
+  indice: Le geste de fabrication.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Soufflage.
+  - type: methode
+    titre: b
+    texte: Tournage.
+  - type: methode
+    titre: c
+    texte: Découpe laser.
+  - type: methode
+    titre: d
+    texte: Fonderie, à la cire perdue.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Soufflage, tournage, découpe laser, fonderie.</mark>
+- titre: Coût unitaire
+  difficulte: 2
+  type: methode
+  enonce: Un moule de thermoformage coûte 3 000 € et chaque pièce 5 €. Calcule le coût unitaire pour 500 pièces.
+  indice: Outillage réparti.
+  etapes:
+  - type: calcul
+    titre: Outillage
+    texte: $3\,000 / 500 = 6$ €.
+  - type: calcul
+    titre: Total
+    texte: $6 + 5 = 11$ €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>11 € par pièce.</mark>
+- titre: Choisir pour une série
+  difficulte: 2
+  type: bac
+  enonce: Un designer doit produire 20 lampes à abat-jour de forme complexe pour un hôtel. Propose un procédé et justifie.
+  indice: Quantité, forme, outillage.
+  etapes:
+  - type: methode
+    titre: Quantité
+    texte: '20 pièces : petite série, l''outillage lourd ne serait pas amorti.'
+  - type: methode
+    titre: Forme
+    texte: 'Complexe : l''impression 3D ou le fraisage CN conviennent.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Impression 3D ou usinage numérique, sans moule coûteux.</mark>
+- titre: Assemblage et recyclage
+  difficulte: 2
+  type: piege
+  enonce: Un meuble associe bois et métal collés définitivement. Le fabricant le dit « 100 % recyclable » car les deux matériaux le sont. Critique.
+  indice: Séparer les matériaux.
+  etapes:
+  - type: methode
+    titre: Recyclage
+    texte: Chaque matériau suit une filière différente.
+  - type: methode
+    titre: Assemblage
+    texte: Collés, ils sont difficiles à séparer.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il faudrait un assemblage démontable (vis, emboîtement) pour qu'il soit vraiment recyclable.</mark>

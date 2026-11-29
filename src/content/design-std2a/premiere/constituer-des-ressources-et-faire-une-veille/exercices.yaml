@@ -1,0 +1,67 @@
+exercices:
+- titre: Primaire ou secondaire
+  difficulte: 1
+  type: application
+  enonce: 'Classe : a) l''affiche originale conservée dans un musée ; b) un article de revue qui analyse cette affiche ; c) ta photo d''un abribus prise dans ta ville.'
+  indice: Document d'origine ou commentaire ?
+  etapes:
+  - type: methode
+    titre: a
+    texte: Source primaire.
+  - type: methode
+    titre: b
+    texte: Source secondaire.
+  - type: methode
+    titre: c
+    texte: Source primaire, issue du terrain.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Primaire, secondaire, primaire.</mark>
+- titre: Rédiger une fiche
+  difficulte: 2
+  type: methode
+  enonce: Quelles informations noter pour référencer une chaise de designer vue dans un musée ?
+  indice: Identité complète.
+  etapes:
+  - type: methode
+    titre: Identité
+    texte: Designer, nom de l'objet, date de création, éditeur.
+  - type: methode
+    titre: Matérialité
+    texte: Matériaux, procédé, dimensions.
+  - type: methode
+    titre: Source
+    texte: Musée, date de la visite, auteur de la photo.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Auteur, titre, date, éditeur, matériaux, dimensions, lieu et source de l'image.</mark>
+- titre: Justifier une référence
+  difficulte: 2
+  type: bac
+  enonce: Pour un projet de luminaire pour une chambre d'enfant, un élève cite une lampe de bureau industrielle à bras articulé. Comment justifier ce choix ?
+  indice: En quoi éclaire-t-elle le projet ?
+  etapes:
+  - type: methode
+    titre: Point commun
+    texte: 'Orientation de la lumière selon l''activité : lire, jouer, veiller.'
+  - type: methode
+    titre: Différence
+    texte: Adapter la robustesse, la sécurité et l'univers à un enfant.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle est pertinente pour son principe d'orientation, à transposer à l'usage d'un enfant.</mark>
+- titre: Image sans source
+  difficulte: 2
+  type: piege
+  enonce: Un élève illustre son dossier avec une image de fauteuil trouvée sur un réseau social, légendée « fauteuil des années 1950 ». Quel est le problème ?
+  indice: Fiabilité et droit d'auteur.
+  etapes:
+  - type: methode
+    titre: Fiabilité
+    texte: 'Ni auteur, ni éditeur, ni date sûre : l''information peut être fausse.'
+  - type: methode
+    titre: Droit
+    texte: L'auteur de la photo et du fauteuil ne sont pas cités.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il faut retrouver la source primaire, identifier l'objet et créditer l'image.</mark>

@@ -1,0 +1,64 @@
+exercices:
+- titre: Reconnaître une étoffe
+  difficulte: 1
+  type: application
+  enonce: 'Classe : un jean, un tee-shirt en jersey, un feutre de chapeau.'
+  indice: Structure de l'étoffe.
+  etapes:
+  - type: methode
+    titre: Jean
+    texte: Tissu, armure sergé (diagonales).
+  - type: methode
+    titre: Jersey
+    texte: Maille.
+  - type: methode
+    titre: Feutre
+    texte: Non-tissé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Tissu sergé, maille, non-tissé.</mark>
+- titre: Étapes d'un vêtement
+  difficulte: 2
+  type: methode
+  enonce: 'Remets dans l''ordre : gradation, prototype, croquis de mode, patronage, dessin technique.'
+  indice: Du dessin à la série.
+  etapes:
+  - type: methode
+    titre: Ordre
+    texte: Croquis de mode, dessin technique, patronage, prototype, gradation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Croquis, dessin technique, patronage, prototype, gradation.</mark>
+- titre: Mode durable
+  difficulte: 2
+  type: bac
+  enonce: Propose trois leviers pour rendre plus durable une collection de prêt-à-porter.
+  indice: Matière, usage, fin de vie.
+  etapes:
+  - type: methode
+    titre: Matière
+    texte: Fibres recyclées ou biologiques, teintures moins polluantes.
+  - type: methode
+    titre: Usage
+    texte: Coupes intemporelles, coutures solides, réparation facilitée.
+  - type: methode
+    titre: Fin de vie
+    texte: Mono-matière pour le recyclage, reprise des vêtements usagés.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Matières responsables, conception durable et réparable, filière de reprise.</mark>
+- titre: Métiers d'art et passé
+  difficulte: 2
+  type: piege
+  enonce: Un élève affirme que les métiers d'art servent uniquement à copier le passé. Donne deux contre-exemples.
+  indice: Création contemporaine.
+  etapes:
+  - type: methode
+    titre: Création
+    texte: Des brodeurs et plumassiers réalisent des pièces nouvelles pour la haute couture.
+  - type: methode
+    titre: Collaboration
+    texte: Des céramistes et verriers éditent avec des designers des objets contemporains.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les métiers d'art transmettent et restaurent, mais créent aussi.</mark>

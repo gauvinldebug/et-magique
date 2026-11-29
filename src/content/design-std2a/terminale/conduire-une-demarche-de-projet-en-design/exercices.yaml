@@ -1,0 +1,64 @@
+exercices:
+- titre: Remettre en ordre
+  difficulte: 1
+  type: application
+  enonce: 'Remets dans l''ordre : prototype, problématique, observation des usages, choix argumenté, pistes divergentes.'
+  indice: Du constat à la solution.
+  etapes:
+  - type: methode
+    titre: Ordre
+    texte: Observation des usages, problématique, pistes divergentes, choix argumenté, prototype.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Observer, questionner, explorer, choisir, développer.</mark>
+- titre: Écrire un cahier des charges
+  difficulte: 2
+  type: methode
+  enonce: Rédige quatre lignes de cahier des charges pour un présentoir de livres dans une librairie indépendante.
+  indice: Fonctions et contraintes, pas de solution.
+  etapes:
+  - type: methode
+    titre: Fonction
+    texte: Mettre en valeur une dizaine de nouveautés, couverture visible.
+  - type: methode
+    titre: Usagers
+    texte: Lecteurs debout, accessibles à une personne en fauteuil.
+  - type: methode
+    titre: Contraintes
+    texte: Encombrement au sol inférieur à 1 m², budget limité, déplaçable par une personne.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Des exigences mesurables, sans imposer de forme.</mark>
+- titre: Pistes divergentes
+  difficulte: 2
+  type: bac
+  enonce: Pour le problème « attendre le bus sous la pluie sans abri », propose trois pistes de principes différents.
+  indice: Pas trois variantes d'un abri.
+  etapes:
+  - type: methode
+    titre: Piste 1
+    texte: Un dispositif individuel prêté à l'arrêt (parapluies partagés).
+  - type: methode
+    titre: Piste 2
+    texte: Une information en temps réel qui permet d'attendre ailleurs, au sec.
+  - type: methode
+    titre: Piste 3
+    texte: Un auvent intégré aux façades voisines.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Objet, service et aménagement : trois principes différents.</mark>'
+- titre: Solution déguisée
+  difficulte: 2
+  type: piege
+  enonce: 'Un cahier des charges indique : « banc en béton de 3 m avec dossier ». Qu''est-ce qui ne va pas ?'
+  indice: Fonctions ou solution ?
+  etapes:
+  - type: methode
+    titre: Problème
+    texte: 'Matériau, forme et dimensions sont déjà fixés : c''est une solution.'
+  - type: methode
+    titre: Reformulation
+    texte: « Permettre à 6 personnes de s'asseoir, résister aux intempéries et au vandalisme. »
+  - type: conc
+    titre: Correction
+    texte: <mark>Le cahier des charges doit exprimer des besoins et des contraintes, pas une forme.</mark>
