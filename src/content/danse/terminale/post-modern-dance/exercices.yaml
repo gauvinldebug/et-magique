@@ -1,0 +1,25 @@
+exercices:
+- titre: Expliquer le No Manifesto
+  difficulte: 2
+  type: methode
+  enonce: Que refuse Yvonne Rainer dans le *No Manifesto* et pourquoi ?
+  indice: Spectacle, virtuosité.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Elle refuse le spectacle, la virtuosité, la séduction du public, pour revenir au mouvement lui-même.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une danse débarrassée de l'illusion, qui conteste les valeurs du spectacle.</mark>
+- titre: Danse et contestation
+  difficulte: 3
+  type: methode
+  enonce: Montre en quoi la post-modern dance conteste la société américaine.
+  indice: Corps, lieux, politique.
+  etapes:
+  - type: methode
+    titre: Arguments
+    texte: Corps ordinaire et nu, sortie des théâtres, Trio A with Flags contre la censure et la guerre.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle remet en cause la hiérarchie, l'image du corps et l'ordre politique.</mark>

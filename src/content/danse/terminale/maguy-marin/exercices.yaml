@@ -1,0 +1,25 @@
+exercices:
+- titre: Analyser May B
+  difficulte: 2
+  type: methode
+  enonce: Comment *May B* montre-t-elle une humanité fragile ?
+  indice: Corps, gestes, groupe.
+  etapes:
+  - type: methode
+    titre: Éléments
+    texte: Corps couverts d'argile, piétinements, groupe serré, gestes maladroits, référence à Beckett.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le refus de la virtuosité fait apparaître des êtres pauvres, comiques et touchants.</mark>
+- titre: Le renouvellement
+  difficulte: 3
+  type: methode
+  enonce: Montre que Maguy Marin renouvelle sans cesse son esthétique.
+  indice: Compare deux pièces.
+  etapes:
+  - type: methode
+    titre: Comparaison
+    texte: 'Cendrillon : masques et maison de poupée. Umwelt : miroirs, vent et vacarme.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Des formes opposées, au service d'un même regard sur le monde.</mark>

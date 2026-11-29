@@ -1,0 +1,25 @@
+exercices:
+- titre: Classique et contemporain
+  difficulte: 2
+  type: methode
+  enonce: Quelle différence majeure entre un numéro de jonglage classique et une pièce contemporaine ?
+  indice: Le rôle de la chute.
+  etapes:
+  - type: methode
+    titre: Comparaison
+    texte: 'Classique : progression vers l''exploit, chute cachée. Contemporain : intention artistique, chute assumée.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le jonglage passe de l'exploit au langage.</mark>
+- titre: L'objet symbole
+  difficulte: 3
+  type: methode
+  enonce: Montre avec un exemple que l'objet jonglé peut devenir symbole.
+  indice: Pense à la glace.
+  etapes:
+  - type: methode
+    titre: Exemple
+    texte: Dans P.P.P. de Phia Ménard, les balles de glace fondent pendant le spectacle.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La matière qui se transforme devient une image de la métamorphose.</mark>

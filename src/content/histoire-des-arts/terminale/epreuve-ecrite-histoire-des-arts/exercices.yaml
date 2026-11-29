@@ -1,0 +1,25 @@
+exercices:
+- titre: Choisir un plan
+  difficulte: 2
+  type: methode
+  enonce: 'Sujet : « La nature, modèle ou matériau de l''artiste ? ». Quel type de plan proposes-tu ?'
+  indice: Le sujet oppose deux idées.
+  etapes:
+  - type: methode
+    titre: Piste
+    texte: 'Partie 1 : la nature modèle à imiter. Partie 2 : la nature matériau (land art). Partie 3 : la nature partenaire, enjeu écologique.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un plan qui examine les deux pôles puis les dépasse.</mark>
+- titre: Analyser une œuvre
+  difficulte: 1
+  type: methode
+  enonce: Présente une œuvre en trois temps.
+  indice: Identifier, décrire, interpréter.
+  etapes:
+  - type: methode
+    titre: Exemple
+    texte: Picasso, Les Demoiselles d'Avignon, 1907, huile sur toile. Des visages inspirés des masques africains. Une rupture avec la perspective classique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Identifier, décrire un détail, interpréter.</mark>

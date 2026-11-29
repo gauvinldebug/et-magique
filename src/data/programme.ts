@@ -858,8 +858,10 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'representation-et-ruptures', titre: 'La représentation et ses ruptures' },
     ],
     terminale: [
-      { slug: 'projet-plastique', titre: 'Conduire un projet plastique' },
-      { slug: 'art-et-public', titre: 'L\'art et son public' },
+      { slug: 'epreuve-ecrite-arts-plastiques', titre: 'L\'épreuve écrite d\'arts plastiques : méthode' },
+      { slug: 'documenter-ou-augmenter-le-reel', titre: 'Documenter ou augmenter le réel : Vernet et Gursky' },
+      { slug: 'experience-des-espaces-de-l-oeuvre', titre: 'Expérience des espaces de l\'œuvre : Bourgeois et Giambologna' },
+      { slug: 'questionnements-de-terminale', titre: 'Les questionnements de l\'année' },
     ],
   },
   musique: {
@@ -921,8 +923,10 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'composer-une-danse', titre: 'Composer une danse' },
     ],
     terminale: [
+      { slug: 'epreuve-ecrite-danse', titre: 'L\'épreuve écrite de danse : méthode' },
+      { slug: 'post-modern-dance', titre: 'La post-modern dance américaine' },
+      { slug: 'maguy-marin', titre: 'La démarche artistique de Maguy Marin' },
       { slug: 'histoire-de-la-danse', titre: 'Repères d\'histoire de la danse' },
-      { slug: 'analyser-une-oeuvre-choregraphique', titre: 'Analyser une œuvre chorégraphique' },
     ],
   },
   'histoire-des-arts': {
@@ -931,8 +935,10 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'architecture-et-ville', titre: 'Lire une architecture' },
     ],
     terminale: [
-      { slug: 'art-et-pouvoir', titre: 'L\'art et le pouvoir' },
-      { slug: 'patrimoine-et-musee', titre: 'Le patrimoine et le musée' },
+      { slug: 'epreuve-ecrite-histoire-des-arts', titre: 'L\'épreuve écrite d\'histoire des arts : méthode' },
+      { slug: 'nature', titre: 'Nature ? La nature dans les arts' },
+      { slug: 'paris-capitale-des-arts', titre: 'Paris, capitale des arts' },
+      { slug: 'viollet-le-duc', titre: 'Un artiste en son temps : Viollet-le-Duc' },
     ],
   },
   cirque: {
@@ -941,8 +947,10 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'du-cirque-traditionnel-au-nouveau-cirque', titre: 'Du cirque traditionnel au nouveau cirque' },
     ],
     terminale: [
+      { slug: 'epreuve-ecrite-cirque', titre: 'L\'épreuve écrite d\'arts du cirque : méthode' },
+      { slug: 'jonglages', titre: 'Les jonglages : histoire, techniques et écritures' },
+      { slug: 'hourvari-rasposo', titre: 'Hourvari, compagnie Rasposo' },
       { slug: 'ecrire-un-numero', titre: 'Écrire un numéro ou une pièce de cirque' },
-      { slug: 'analyser-un-spectacle-de-cirque', titre: 'Analyser un spectacle de cirque' },
     ],
   },
   'biologie-ecologie': {
