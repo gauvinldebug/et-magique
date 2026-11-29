@@ -4,8 +4,8 @@
 //   - ANNONCES  : nouvelle vidéo / nouveau chapitre ;
 //   - PLANNINGS : le planning de la semaine, par niveau.
 //
-// Les annonces et les plannings ne partent JAMAIS tout seuls : dans /admin, onglet «&nbsp;E-mails&nbsp;»,
-// on s'envoie d'abord un test, puis on clique «&nbsp;Envoyer aux inscrits&nbsp;». Un même e-mail
+// Les annonces et les plannings ne partent JAMAIS tout seuls : dans /admin, onglet « E-mails »,
+// on s'envoie d'abord un test, puis on clique « Envoyer aux inscrits ». Un même e-mail
 // n'est jamais envoyé deux fois à la même personne.
 //
 // Règles d'écriture : tutoiement, phrases courtes, pas d'emoji, un seul bouton principal.
@@ -16,7 +16,7 @@ export type Email = { sujet: string; html: string };
 
 const bonjour = (i: Inscrit) => p(i.prenom ? `Bonjour ${esc(i.prenom)},` : 'Bonjour,');
 const parent = (i: Inscrit) => i.age === 'moins15';
-const raison = 'Tu reçois cet e-mail parce que cette adresse est inscrite au planning de révision de Astrolab Cours.';
+const raison = 'Tu reçois cet e-mail parce que cette adresse est inscrite au planning de révision d’Astrolab Cours.';
 
 /** Chapitres déjà en ligne, par niveau (à compléter à chaque nouveau chapitre). */
 export const EN_LIGNE: Record<string, { titre: string; chemin: string }[]> = {
@@ -38,14 +38,14 @@ export function bienvenue(origine: string, i: Inscrit): Email {
   const commencer = chapitres.length
     ? titre('Pour commencer dès maintenant') +
       p(`Les chapitres de ${NOM_NIVEAU[i.niveau]} déjà en ligne, chacun avec sa vidéo, le cours, des exercices corrigés, un QCM et une fiche à imprimer :`) +
-      liste(chapitres.map((c) => `<a href="${origine}${c.chemin}" style="color:#1F6FD1;font-weight:700">${c.titre}</a>`))
+      liste(chapitres.map((c) => `<a href="${origine}${c.chemin}" style="color:#2B2BD9;font-weight:700">${c.titre}</a>`))
     : titre('Pour commencer') +
       p(`Les premiers chapitres de ${NOM_NIVEAU[i.niveau] ?? 'ton niveau'} sont en préparation. Ton planning démarre dès qu'ils sont en ligne, et on te prévient par e-mail. En attendant, tu peux demander en priorité le chapitre qui pose le plus problème :`) +
       `<p style="margin:0 0 18px">${bouton('Demander un chapitre', `${origine}/demandes/`, false)}</p>`;
 
   const corps =
     bonjour(i) +
-    p(`C'est confirmé : ton inscription au planning de révision de Astrolab Cours est validée. ${surligne('Bienvenue.')}`) +
+    p(`C'est confirmé : ton inscription au planning de révision d'Astrolab Cours est validée. ${surligne('Bienvenue.')}`) +
     pourParent +
     titre('Ce qui va se passer') +
     liste([
@@ -77,7 +77,7 @@ export type Newsletter = {
   rendu: (origine: string, i: Inscrit) => Email;
 };
 
-const LIMITES_VIDEO = ''; // lien YouTube de la vidéo «&nbsp;Limites de suites&nbsp;», à remplir à sa sortie
+const LIMITES_VIDEO = 'https://www.youtube.com/watch?v=bEQsALZIYrY'; // lien YouTube de la vidéo « Limites de suites », publiée le 22/11
 
 export const NEWSLETTERS: Newsletter[] = [
   {
@@ -119,7 +119,7 @@ export const NEWSLETTERS: Newsletter[] = [
     pret: true,
     rendu: (origine, i) => {
       const ch = (slug: string, onglet = '') => `${origine}/maths/terminale/${slug}/${onglet}`;
-      const a = (href: string, t: string) => `<a href="${href}" style="color:#1F6FD1;font-weight:700">${t}</a>`;
+      const a = (href: string, t: string) => `<a href="${href}" style="color:#2B2BD9;font-weight:700">${t}</a>`;
       const corps =
         bonjour(i) +
         p(`Voici ton premier planning. Le principe : ${surligne('1&nbsp;h&nbsp;30 dans la semaine, en trois séances de 30 minutes')}, plutôt qu'un marathon la veille du contrôle. Cette semaine, on consolide les suites, la base de tout le début d'année.`) +
