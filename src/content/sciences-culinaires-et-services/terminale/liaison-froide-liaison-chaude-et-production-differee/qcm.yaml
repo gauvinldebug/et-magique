@@ -1,0 +1,37 @@
+questions:
+- question: En liaison froide positive, le stockage se fait entre…
+  choix:
+  - 0 et +3 °C
+  - +4 et +8 °C
+  - −18 et −12 °C
+  - +10 et +15 °C
+  bonne: 0
+  explication: Température.
+  revoir: cours
+- question: Le refroidissement rapide doit amener le cœur à +10 °C en moins de…
+  choix:
+  - 2 heures
+  - 6 heures
+  - 30 minutes
+  - 24 heures
+  bonne: 0
+  explication: Règle de la liaison froide.
+  revoir: cours
+- question: En liaison chaude, le plat est maintenu à…
+  choix:
+  - +63 °C au moins
+  - +40 °C
+  - +50 °C
+  - +30 °C
+  bonne: 0
+  explication: Maintien en température.
+  revoir: cours
+- question: La remise en température doit atteindre +63 °C en moins de…
+  choix:
+  - 1 heure
+  - 3 heures
+  - 5 heures
+  - 12 heures
+  bonne: 0
+  explication: Remise en température.
+  revoir: cours

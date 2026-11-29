@@ -1,0 +1,73 @@
+exercices:
+- titre: Choisir la technique
+  difficulte: 1
+  type: application
+  enonce: 'Quelle technique pour : a) un martini dry ; b) une margarita (tequila, triple sec, jus de citron vert) ; c) un gin tonic ?'
+  indice: Shaker, verre à mélange, au verre.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Verre à mélange (alcools clairs).
+  - type: methode
+    titre: b
+    texte: Shaker (jus de citron).
+  - type: methode
+    titre: c
+    texte: Directement au verre.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Verre à mélange, shaker, au verre.</mark>
+- titre: Rentabilité d'un chariot de fromages
+  difficulte: 2
+  type: methode
+  enonce: Un plateau de fromages acheté 85 € HT permet de servir 25 assiettes vendues 9,90 € TTC (TVA 10 %). Calcule le coût par assiette, le prix HT et la marge brute totale.
+  indice: Coût / assiettes.
+  etapes:
+  - type: calcul
+    titre: Coût par assiette
+    texte: 85 / 25 = 3,40 €.
+  - type: calcul
+    titre: Prix HT
+    texte: 9,90 / 1,10 = 9 €.
+  - type: calcul
+    titre: Marge par assiette
+    texte: 9 − 3,40 = 5,60 €.
+  - type: calcul
+    titre: Marge totale
+    texte: 25 × 5,60 = 140 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>3,40 € de coût, 9 € HT, 140 € de marge brute.</mark>
+- titre: Préparer un accueil VIP
+  difficulte: 2
+  type: bac
+  enonce: Une personnalité arrive demain pour deux nuits. Liste les actions des services de l'hôtel.
+  indice: Réception, étages, restauration.
+  etapes:
+  - type: methode
+    titre: Réception
+    texte: Dossier client préparé, formalités réduites, accueil par le directeur ou le chef de réception.
+  - type: methode
+    titre: Étages
+    texte: Chambre contrôlée par la gouvernante, attentions (fruits, mot de bienvenue), couverture du soir soignée.
+  - type: methode
+    titre: Restauration
+    texte: Préférences notées, table réservée, discrétion de tout le personnel.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Accueil personnalisé, chambre contrôlée et attentions, discrétion de toutes les équipes.</mark>
+- titre: Le flambage à la bouteille
+  difficulte: 2
+  type: piege
+  enonce: Un serveur verse du cognac directement de la bouteille dans la poêle chaude devant les clients. Corrige.
+  indice: Sécurité.
+  etapes:
+  - type: methode
+    titre: Danger
+    texte: La flamme peut remonter dans la bouteille et provoquer une explosion ou une brûlure grave.
+  - type: methode
+    titre: Bonne pratique
+    texte: Doser l'alcool dans un récipient à part, le chauffer, l'enflammer loin des clients.
+  - type: conc
+    titre: Correction
+    texte: <mark>On ne verse jamais l'alcool depuis la bouteille au-dessus d'une source de chaleur.</mark>

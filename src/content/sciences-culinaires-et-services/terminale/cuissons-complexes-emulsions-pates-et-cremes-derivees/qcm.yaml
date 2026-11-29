@@ -1,0 +1,37 @@
+questions:
+- question: L'émulsifiant du jaune d'œuf est…
+  choix:
+  - la lécithine
+  - l'amidon
+  - le gluten
+  - la caséine
+  bonne: 0
+  explication: Émulsion.
+  revoir: cours
+- question: Ce qui fait gonfler la pâte à choux est…
+  choix:
+  - la vapeur d'eau
+  - la levure
+  - le bicarbonate
+  - le sucre
+  bonne: 0
+  explication: Principe.
+  revoir: cours
+- question: L'apprêt est…
+  choix:
+  - la fermentation après le façonnage
+  - le pétrissage
+  - la cuisson
+  - le dessèchement
+  bonne: 0
+  explication: Pâtes levées.
+  revoir: cours
+- question: La crème frangipane associe…
+  choix:
+  - crème d'amande et crème pâtissière
+  - beurre et chocolat
+  - meringue et chantilly
+  - crème anglaise et gélatine
+  bonne: 0
+  explication: Crème dérivée.
+  revoir: cours

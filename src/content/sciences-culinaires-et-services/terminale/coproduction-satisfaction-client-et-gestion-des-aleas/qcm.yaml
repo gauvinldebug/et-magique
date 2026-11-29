@@ -1,0 +1,37 @@
+questions:
+- question: La satisfaction compare…
+  choix:
+  - la qualité attendue et la qualité perçue
+  - le prix et le coût
+  - la carte et le menu
+  - le CA et les charges
+  bonne: 0
+  explication: Qualité.
+  revoir: cours
+- question: Dans un self-service, la coproduction est…
+  choix:
+  - forte
+  - nulle
+  - faible
+  - interdite
+  bonne: 0
+  explication: Le client fait beaucoup.
+  revoir: cours
+- question: Le support physique comprend…
+  choix:
+  - la salle et le matériel
+  - le client
+  - le chef
+  - la clientèle d'affaires
+  bonne: 0
+  explication: Servuction.
+  revoir: cours
+- question: Face à un aléa, la première étape est…
+  choix:
+  - analyser la situation
+  - fermer le restaurant
+  - cacher le problème
+  - changer la carte définitivement
+  bonne: 0
+  explication: Gestion des aléas.
+  revoir: cours

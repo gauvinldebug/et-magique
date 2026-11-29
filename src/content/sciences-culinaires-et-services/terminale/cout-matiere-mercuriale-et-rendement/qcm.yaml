@@ -1,0 +1,37 @@
+questions:
+- question: Le rendement se calcule par…
+  choix:
+  - poids net / poids brut
+  - poids brut / poids net
+  - prix / poids
+  - coût / prix de vente
+  bonne: 0
+  explication: Formule.
+  revoir: cours
+- question: Un ratio matière de 25 % correspond à un coefficient de…
+  choix:
+  - '4'
+  - 2,5
+  - '25'
+  - 0,25
+  bonne: 0
+  explication: 1 / 0,25.
+  revoir: cours
+- question: La mercuriale est…
+  choix:
+  - la liste des prix des denrées
+  - un label de qualité
+  - un appareil de cuisson
+  - un document d'hygiène
+  bonne: 0
+  explication: Définition.
+  revoir: cours
+- question: La TVA sur un verre de vin servi au restaurant est de…
+  choix:
+  - 20 %
+  - 10 %
+  - 5,5 %
+  - 2,1 %
+  bonne: 0
+  explication: Taux.
+  revoir: cours

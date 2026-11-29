@@ -1,0 +1,37 @@
+questions:
+- question: Une OTA est…
+  choix:
+  - une plateforme de réservation en ligne
+  - un organisme de contrôle sanitaire
+  - un logiciel de caisse
+  - un label de qualité
+  bonne: 0
+  explication: Distribution.
+  revoir: cours
+- question: La vente directe permet surtout d'éviter…
+  choix:
+  - la commission d'un intermédiaire
+  - la TVA
+  - la taxe de séjour
+  - les avis clients
+  bonne: 0
+  explication: Rentabilité.
+  revoir: cours
+- question: Face à un avis négatif, il faut…
+  choix:
+  - répondre poliment et de façon personnalisée
+  - le supprimer
+  - ignorer le client
+  - répondre avec ironie
+  bonne: 0
+  explication: E-réputation.
+  revoir: cours
+- question: Rédiger de faux avis est…
+  choix:
+  - une pratique commerciale trompeuse
+  - autorisé si les avis sont positifs
+  - obligatoire
+  - sans conséquence
+  bonne: 0
+  explication: Droit.
+  revoir: cours

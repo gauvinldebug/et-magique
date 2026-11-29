@@ -1,0 +1,37 @@
+questions:
+- question: L'antériorité désigne…
+  choix:
+  - une tâche qui doit précéder une autre
+  - la durée d'une tâche
+  - le coût d'une tâche
+  - le nom du cuisinier
+  bonne: 0
+  explication: Ordonnancement.
+  revoir: cours
+- question: En ordonnancement, on commence en général par…
+  choix:
+  - les tâches longues et les temps de repos
+  - le dressage
+  - le nettoyage
+  - les tâches à la minute
+  bonne: 0
+  explication: Règle.
+  revoir: cours
+- question: Le chronogramme représente…
+  choix:
+  - les tâches sur une ligne de temps
+  - les coûts des plats
+  - les fournisseurs
+  - la carte des vins
+  bonne: 0
+  explication: Outil.
+  revoir: cours
+- question: Revisiter un plat signifie…
+  choix:
+  - le réinterpréter
+  - le supprimer de la carte
+  - le servir froid
+  - le surgeler
+  bonne: 0
+  explication: Créativité.
+  revoir: cours

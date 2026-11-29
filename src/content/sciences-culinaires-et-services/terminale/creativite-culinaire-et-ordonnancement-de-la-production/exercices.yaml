@@ -1,0 +1,64 @@
+exercices:
+- titre: Identifier un levier créatif
+  difficulte: 1
+  type: application
+  enonce: 'Nomme le levier : a) un pot-au-feu servi en bouillon clair et légumes taillés finement ; b) un dessert associant betterave et chocolat ; c) un saumon cuit à 50 °C.'
+  indice: Revisiter, associer, technique.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Revisiter un classique.
+  - type: methode
+    titre: b
+    texte: Associer des saveurs.
+  - type: methode
+    titre: c
+    texte: Changer de technique (basse température).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Revisiter, associer, changer de technique.</mark>
+- titre: Heure de démarrage
+  difficulte: 2
+  type: methode
+  enonce: Un plat doit partir à 19 h 45. Il faut une marinade de 60 min, puis 10 min de préparation, puis 25 min de cuisson, puis 5 min de dressage. À quelle heure commencer la marinade au plus tard ?
+  indice: Additionne et remonte.
+  etapes:
+  - type: calcul
+    titre: Durée totale
+    texte: 60 + 10 + 25 + 5 = 100 min, soit 1 h 40.
+  - type: calcul
+    titre: Départ
+    texte: 19 h 45 − 1 h 40 = 18 h 05.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La marinade doit commencer au plus tard à 18 h 05.</mark>
+- titre: Ordonnancer deux préparations
+  difficulte: 2
+  type: bac
+  enonce: Un commis doit réaliser une crème pâtissière (15 min, puis 60 min de refroidissement) et une pâte à choux (20 min, puis 30 min de cuisson) pour garnir des choux. Propose un ordre et la durée minimale.
+  indice: Temps d'attente.
+  etapes:
+  - type: methode
+    titre: Ordre
+    texte: Commencer par la crème (15 min) ; pendant son refroidissement, faire la pâte à choux (20 min) puis la cuire (30 min).
+  - type: calcul
+    titre: Durée
+    texte: Crème prête à 15 + 60 = 75 min ; choux prêts à 15 + 20 + 30 = 65 min ; garnissage possible à 75 min.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Crème d''abord, choux pendant le refroidissement : garnissage après 75 minutes environ.</mark>'
+- titre: L'ordre de la recette
+  difficulte: 2
+  type: piege
+  enonce: Un élève fait d'abord la compote, puis la pâte, puis attend le repos de la pâte sans rien faire. Corrige.
+  indice: Tâches en parallèle.
+  etapes:
+  - type: methode
+    titre: Erreur
+    texte: Le repos de la pâte est un temps mort mal utilisé.
+  - type: methode
+    titre: Correction
+    texte: Faire la pâte en premier ; préparer la compote pendant son repos.
+  - type: conc
+    titre: Correction
+    texte: <mark>On commence par la tâche qui demande un temps de repos et on place les autres en parallèle.</mark>

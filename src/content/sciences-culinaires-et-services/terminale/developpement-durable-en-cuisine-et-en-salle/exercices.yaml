@@ -1,0 +1,70 @@
+exercices:
+- titre: Classer les actions
+  difficulte: 1
+  type: application
+  enonce: 'Associe chaque action à un pilier : a) acheter des légumes à un maraîcher local à un prix juste ; b) réduire de 20 % la facture d''électricité ; c) adapter les postes pour limiter le port de charges.'
+  indice: Environnement, économie, social.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Environnement et social (soutien au producteur).
+  - type: methode
+    titre: b
+    texte: Économie (et environnement).
+  - type: methode
+    titre: c
+    texte: Social (santé du personnel).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une même action touche souvent plusieurs piliers.</mark>
+- titre: Mesurer le gaspillage
+  difficulte: 2
+  type: methode
+  enonce: 'Une cantine de 400 repas jette 52 kg de nourriture par jour. Calcule le gaspillage par repas. L''objectif est de descendre à 90 g par repas : quelle quantité totale cela représente-t-il ?'
+  indice: kg par repas puis objectif.
+  etapes:
+  - type: calcul
+    titre: Actuel
+    texte: 52 / 400 = 0,13 kg, soit 130 g par repas.
+  - type: calcul
+    titre: Objectif
+    texte: 0,090 × 400 = 36 kg par jour.
+  - type: calcul
+    titre: Réduction
+    texte: 52 − 36 = 16 kg par jour.
+  - type: conc
+    titre: Réponse
+    texte: <mark>130 g par repas aujourd'hui ; objectif de 36 kg par jour, soit 16 kg de moins.</mark>
+- titre: Plan d'action anti-gaspillage
+  difficulte: 2
+  type: bac
+  enonce: Un restaurant constate que beaucoup de clients laissent leur pain et leurs frites. Propose trois actions.
+  indice: Service et portion.
+  etapes:
+  - type: methode
+    titre: Pain
+    texte: Servir le pain à la demande, en petites quantités.
+  - type: methode
+    titre: Garniture
+    texte: Réduire la portion de frites et proposer un supplément gratuit si le client le souhaite.
+  - type: methode
+    titre: Restes
+    texte: Proposer un contenant pour emporter.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pain à la demande, portions ajustées, contenant pour emporter les restes.</mark>
+- titre: Plus de produit, plus propre
+  difficulte: 1
+  type: piege
+  enonce: Un plongeur double la dose de détergent « pour que ce soit plus propre ». Corrige.
+  indice: Dosage, environnement, coût.
+  etapes:
+  - type: methode
+    titre: Efficacité
+    texte: Au-delà de la dose prescrite, le nettoyage n'est pas meilleur ; le produit peut laisser des résidus.
+  - type: methode
+    titre: Impact
+    texte: Coût plus élevé, pollution de l'eau, risque pour la peau.
+  - type: conc
+    titre: Correction
+    texte: <mark>On respecte la dose indiquée sur la fiche technique du produit.</mark>

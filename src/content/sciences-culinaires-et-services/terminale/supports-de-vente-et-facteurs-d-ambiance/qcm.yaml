@@ -1,0 +1,37 @@
+questions:
+- question: Les prix de la carte s'entendent…
+  choix:
+  - toutes taxes et service compris
+  - hors taxes
+  - hors service
+  - sans le pain
+  bonne: 0
+  explication: Réglementation.
+  revoir: cours
+- question: Un plat populaire à forte marge est…
+  choix:
+  - un plat vedette
+  - un plat à retirer
+  - un plat locomotive
+  - un plat à relancer
+  bonne: 0
+  explication: Ingénierie de la carte.
+  revoir: cours
+- question: Une musique lente et douce incite le client à…
+  choix:
+  - rester plus longtemps
+  - partir vite
+  - commander moins
+  - se plaindre
+  bonne: 0
+  explication: Ambiance.
+  revoir: cours
+- question: Les prix doivent être affichés…
+  choix:
+  - à l'intérieur et à l'extérieur
+  - seulement en cuisine
+  - seulement sur le site internet
+  - seulement sur l'addition
+  bonne: 0
+  explication: Affichage.
+  revoir: cours

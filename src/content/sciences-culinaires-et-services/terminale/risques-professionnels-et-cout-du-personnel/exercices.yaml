@@ -1,0 +1,70 @@
+exercices:
+- titre: Associer risque et prévention
+  difficulte: 1
+  type: application
+  enonce: 'Propose une prévention pour : a) un plongeur qui soulève des piles d''assiettes ; b) un sol gras près de la friteuse ; c) l''ouverture d''un four mixte en mode vapeur.'
+  indice: Collectif d'abord.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Chariots, piles limitées, plans de travail à bonne hauteur.
+  - type: methode
+    titre: b
+    texte: Nettoyage immédiat, revêtement antidérapant, chaussures de sécurité.
+  - type: methode
+    titre: c
+    texte: Ouvrir la porte en deux temps et se tenir de côté pour laisser sortir la vapeur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chariots, sol antidérapant et nettoyage, ouverture prudente du four.</mark>
+- titre: Coût d'un salarié
+  difficulte: 2
+  type: methode
+  enonce: Un chef de rang a un salaire brut de 2 150 € par mois ; les cotisations patronales sont de 28 %. Calcule son coût mensuel et annuel.
+  indice: Brut × 1,28.
+  etapes:
+  - type: calcul
+    titre: Cotisations
+    texte: 2 150 × 0,28 = 602 €.
+  - type: calcul
+    titre: Mensuel
+    texte: 2 150 + 602 = 2 752 €.
+  - type: calcul
+    titre: Annuel
+    texte: 2 752 × 12 = 33 024 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 752 € par mois, 33 024 € par an.</mark>
+- titre: Analyser un ratio
+  difficulte: 2
+  type: bac
+  enonce: En mars, CA HT 48 000 € et coût du personnel 20 160 €. En avril, CA HT 56 000 € et même coût du personnel. Calcule les ratios et commente.
+  indice: Coût / CA.
+  etapes:
+  - type: calcul
+    titre: Mars
+    texte: 20 160 / 48 000 = 0,42, soit 42 %.
+  - type: calcul
+    titre: Avril
+    texte: 20 160 / 56 000 = 0,36, soit 36 %.
+  - type: methode
+    titre: Analyse
+    texte: À effectif constant, la hausse d'activité dilue le coût du personnel.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>42 % puis 36 % : la meilleure activité améliore le ratio.</mark>'
+- titre: Le gant qui suffit
+  difficulte: 2
+  type: piege
+  enonce: Un gérant pense qu'il suffit de fournir des gants anti-coupure pour éliminer les accidents. Corrige.
+  indice: Ordre des mesures.
+  etapes:
+  - type: methode
+    titre: Ordre
+    texte: On cherche d'abord à supprimer le danger et à protéger collectivement.
+  - type: methode
+    titre: Exemples
+    texte: Protecteur de trancheuse, couteaux bien affûtés, organisation des postes, formation.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les EPI complètent la prévention collective et la formation, ils ne la remplacent pas.</mark>

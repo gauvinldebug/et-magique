@@ -1,0 +1,82 @@
+exercices:
+- titre: Associer plat et région
+  difficulte: 1
+  type: application
+  enonce: 'Associe : choucroute, bouillabaisse, aligot, kouign-amann, garbure.'
+  indice: Régions.
+  etapes:
+  - type: methode
+    titre: Choucroute
+    texte: Alsace.
+  - type: methode
+    titre: Bouillabaisse
+    texte: Provence.
+  - type: methode
+    titre: Aligot
+    texte: Aubrac, Auvergne.
+  - type: methode
+    titre: Kouign-amann
+    texte: Bretagne.
+  - type: methode
+    titre: Garbure
+    texte: Sud-Ouest.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Alsace, Provence, Auvergne, Bretagne, Sud-Ouest.</mark>
+- titre: Coût d'une semaine à thème
+  difficulte: 2
+  type: methode
+  enonce: 'Pour une semaine marocaine, un restaurant prévoit 280 couscous. Coût matière par portion : 3,40 €. Le couscous est vendu 18,70 € TTC (TVA 10 %). Calcule le prix HT, le coefficient et la marge brute totale.'
+  indice: PV HT, coefficient, marge.
+  etapes:
+  - type: calcul
+    titre: Prix HT
+    texte: 18,70 / 1,10 = 17 €.
+  - type: calcul
+    titre: Coefficient
+    texte: 17 / 3,40 = 5.
+  - type: calcul
+    titre: Marge par portion
+    texte: 17 − 3,40 = 13,60 €.
+  - type: calcul
+    titre: Marge totale
+    texte: 280 × 13,60 = 3 808 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>17 € HT, coefficient 5, marge brute de 3 808 €.</mark>
+- titre: Concevoir un menu régional
+  difficulte: 2
+  type: bac
+  enonce: Propose un menu normand en trois plats, avec une boisson, et justifie par les produits du terroir.
+  indice: Beurre, crème, pomme, cidre, fromages.
+  etapes:
+  - type: methode
+    titre: Entrée
+    texte: Coquilles Saint-Jacques à la crème (pêche normande, crème).
+  - type: methode
+    titre: Plat
+    texte: Filet de sole normande ou volaille vallée d'Auge (crème, cidre, pommes).
+  - type: methode
+    titre: Dessert
+    texte: Tarte normande ; camembert AOP en alternative.
+  - type: methode
+    titre: Boisson
+    texte: Cidre fermier, calvados en digestif.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un menu cohérent valorise la crème, le beurre, les pommes, le cidre et les fromages normands.</mark>
+- titre: L'authenticité trompeuse
+  difficulte: 2
+  type: piege
+  enonce: Un restaurant annonce une « paella authentique » préparée avec du riz long et des surimis. Explique le problème.
+  indice: Information et cohérence.
+  etapes:
+  - type: methode
+    titre: Produits
+    texte: Une paella se prépare avec un riz rond adapté et des produits identifiés.
+  - type: methode
+    titre: Information
+    texte: Annoncer « authentique » avec des substituts non signalés trompe le client.
+  - type: conc
+    titre: Correction
+    texte: <mark>Soit respecter les produits et techniques, soit présenter le plat comme une interprétation, sans le mot « authentique ».</mark>
