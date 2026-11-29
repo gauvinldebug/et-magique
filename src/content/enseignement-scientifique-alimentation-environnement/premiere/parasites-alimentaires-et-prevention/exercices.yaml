@@ -1,0 +1,73 @@
+exercices:
+- titre: Associer parasite et aliment
+  difficulte: 1
+  type: application
+  enonce: 'Quel parasite craindre avec : a) des sushis de maquereau ; b) un steak tartare ; c) une salade de cresson sauvage ; d) un sanglier rosé ?'
+  indice: Aliments à risque.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Anisakis.
+  - type: methode
+    titre: b
+    texte: Ténia du bœuf (et toxoplasme).
+  - type: methode
+    titre: c
+    texte: Grande douve du foie.
+  - type: methode
+    titre: d
+    texte: Trichine.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Anisakis, ténia, douve, trichine.</mark>
+- titre: Planifier une congélation
+  difficulte: 2
+  type: methode
+  enonce: Un restaurant doit servir un ceviche le samedi à 12 h. Le poisson est livré le vendredi à 9 h. Il doit être congelé à −20 °C au moins 24 heures, puis décongelé 12 heures au réfrigérateur. Le planning est-il possible ? Donne l'heure limite de mise en congélation.
+  indice: Remonter le temps.
+  etapes:
+  - type: calcul
+    titre: Décongélation
+    texte: '12 h avant samedi 12 h : début au plus tard samedi 0 h.'
+  - type: calcul
+    titre: Congélation
+    texte: '24 h avant samedi 0 h : mise en congélation au plus tard vendredi 0 h.'
+  - type: methode
+    titre: Problème
+    texte: 'Le poisson n''arrive que vendredi 9 h : le délai est trop court.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Impossible avec ces délais : il faut se faire livrer plus tôt ou acheter du poisson déjà traité.</mark>'
+- titre: Expliquer un cycle
+  difficulte: 2
+  type: bac
+  enonce: Explique le cycle du ténia du bœuf et indique deux étapes où l'on peut le couper.
+  indice: Hôtes et transmission.
+  etapes:
+  - type: methode
+    titre: Cycle
+    texte: L'homme rejette des œufs, le bovin les avale, les larves s'enkystent dans ses muscles, l'homme mange la viande crue et le ver adulte se développe.
+  - type: methode
+    titre: Coupure 1
+    texte: Assainissement et hygiène pour que les œufs n'atteignent pas les prairies.
+  - type: methode
+    titre: Coupure 2
+    texte: Inspection des carcasses, congélation et cuisson de la viande.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le cycle passe de l'homme au bovin et revient à l'homme ; la cuisson ou la congélation le coupent en cuisine.</mark>
+- titre: Le poisson du jour
+  difficulte: 1
+  type: piege
+  enonce: 'Un chef dit : « Mon poisson a été pêché ce matin, je peux le servir cru sans congeler. » Corrige.'
+  indice: Anisakis.
+  etapes:
+  - type: methode
+    titre: Parasite
+    texte: Les larves d'Anisakis sont présentes dès la capture.
+  - type: methode
+    titre: Règle
+    texte: Pour un service cru, une congélation préalable suffisante est obligatoire.
+  - type: conc
+    titre: Correction
+    texte: '<mark>La fraîcheur ne protège pas des parasites : il faut congeler avant de servir cru.</mark>'

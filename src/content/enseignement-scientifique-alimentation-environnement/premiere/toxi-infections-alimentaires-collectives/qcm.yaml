@@ -1,0 +1,37 @@
+questions:
+- question: Une TIAC concerne au moins…
+  choix:
+  - deux cas groupés liés à un même aliment
+  - dix malades
+  - un seul cas grave
+  - une épidémie nationale
+  bonne: 0
+  explication: Définition.
+  revoir: cours
+- question: Staphylococcus aureus provient surtout…
+  choix:
+  - du personnel (mains, nez, plaies)
+  - de l'eau de javel
+  - du sel
+  - du sucre
+  bonne: 0
+  explication: Contamination.
+  revoir: cours
+- question: Le plat témoin se conserve…
+  choix:
+  - au moins 5 jours entre 0 et +3 °C
+  - une journée à température ambiante
+  - un an congelé
+  - il n'est pas obligatoire en collectivité
+  bonne: 0
+  explication: Réglementation.
+  revoir: cours
+- question: Dans les 5M, la « méthode » désigne…
+  choix:
+  - la façon de travailler
+  - le personnel
+  - les locaux
+  - les produits
+  bonne: 0
+  explication: Analyse.
+  revoir: cours

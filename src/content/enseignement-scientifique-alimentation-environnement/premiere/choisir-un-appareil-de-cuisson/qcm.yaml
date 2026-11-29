@@ -1,0 +1,37 @@
+questions:
+- question: La salamandre cuit surtout par…
+  choix:
+  - rayonnement
+  - conduction
+  - induction
+  - micro-ondes
+  bonne: 0
+  explication: Transfert.
+  revoir: cours
+- question: L'énergie consommée s'exprime en…
+  choix:
+  - kilowattheures
+  - kilowatts
+  - degrés
+  - lux
+  bonne: 0
+  explication: Unité.
+  revoir: cours
+- question: Le four à chaleur tournante cuit par…
+  choix:
+  - convection
+  - conduction seule
+  - induction
+  - micro-ondes
+  bonne: 0
+  explication: Transfert.
+  revoir: cours
+- question: L'appareil au meilleur rendement est généralement…
+  choix:
+  - la plaque à induction
+  - le brûleur à gaz
+  - la plaque en fonte
+  - le grill à charbon
+  bonne: 0
+  explication: Rendement.
+  revoir: cours

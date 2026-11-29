@@ -1,0 +1,37 @@
+questions:
+- question: L'essentiel de l'absorption a lieu dans…
+  choix:
+  - l'intestin grêle
+  - l'estomac
+  - la bouche
+  - l'œsophage
+  bonne: 0
+  explication: Absorption.
+  revoir: cours
+- question: La bile est fabriquée par…
+  choix:
+  - le foie
+  - le pancréas
+  - l'estomac
+  - les glandes salivaires
+  bonne: 0
+  explication: Glande annexe.
+  revoir: cours
+- question: Les protéines sont transformées en…
+  choix:
+  - acides aminés
+  - glucose
+  - glycérol
+  - fibres
+  bonne: 0
+  explication: Digestion.
+  revoir: cours
+- question: La flore intestinale se trouve surtout dans…
+  choix:
+  - le gros intestin
+  - l'estomac
+  - la bouche
+  - le foie
+  bonne: 0
+  explication: Microbiote.
+  revoir: cours

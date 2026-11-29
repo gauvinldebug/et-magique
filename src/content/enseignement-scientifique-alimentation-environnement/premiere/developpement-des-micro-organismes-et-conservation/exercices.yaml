@@ -1,0 +1,70 @@
+exercices:
+- titre: Associer procédé et paramètre
+  difficulte: 1
+  type: application
+  enonce: 'Quel paramètre est visé par : a) la confiture ; b) le jambon sec ; c) les cornichons au vinaigre ; d) le sous vide ?'
+  indice: aW, pH, O₂.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Activité de l'eau (sucre).
+  - type: methode
+    titre: b
+    texte: Activité de l'eau (sel et séchage).
+  - type: methode
+    titre: c
+    texte: pH (acidité).
+  - type: methode
+    titre: d
+    texte: Dioxygène.
+  - type: conc
+    titre: Réponse
+    texte: <mark>aW, aW, pH, dioxygène.</mark>
+- titre: Calculer une croissance
+  difficulte: 2
+  type: methode
+  enonce: Un plat contient 50 bactéries par gramme. À 25 °C, le temps de génération est de 40 minutes. Combien y en a-t-il après 4 heures ?
+  indice: Nombre de générations puis 2ⁿ.
+  etapes:
+  - type: calcul
+    titre: Générations
+    texte: 4 × 60 / 40 = 6.
+  - type: calcul
+    titre: Facteur
+    texte: 2⁶ = 64.
+  - type: calcul
+    titre: Population
+    texte: 50 × 64 = 3 200 bactéries par gramme.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 3 200 bactéries par gramme après 4 heures.</mark>
+- titre: Choisir un procédé
+  difficulte: 2
+  type: bac
+  enonce: Un traiteur veut vendre des terrines qui se conservent plusieurs mois à température ambiante. Quel procédé choisir et pourquoi ?
+  indice: Spores, ambiante.
+  etapes:
+  - type: methode
+    titre: Exigence
+    texte: 'Conservation longue hors du froid : il faut détruire aussi les spores.'
+  - type: methode
+    titre: Procédé
+    texte: 'Appertisation : mise en bocal étanche puis stérilisation au-dessus de 100 °C.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'appertisation (stérilisation en récipient étanche) permet une conservation à température ambiante.</mark>
+- titre: Le produit recongelé
+  difficulte: 1
+  type: piege
+  enonce: Un commis recongèle des filets de poisson décongelés non utilisés. Explique l'erreur.
+  indice: Le froid ne tue pas.
+  etapes:
+  - type: methode
+    titre: Décongélation
+    texte: Les bactéries, restées vivantes, ont repris leur croissance.
+  - type: methode
+    titre: Recongélation
+    texte: On fige une population plus élevée, qui repartira à la prochaine décongélation ; la texture se dégrade aussi.
+  - type: conc
+    titre: Correction
+    texte: <mark>Un produit décongelé se garde au froid et se consomme rapidement, sans recongélation.</mark>

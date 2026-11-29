@@ -1,0 +1,37 @@
+questions:
+- question: L'intensité sonore se mesure en…
+  choix:
+  - décibels
+  - hertz
+  - lux
+  - kelvins
+  bonne: 0
+  explication: Unité.
+  revoir: cours
+- question: L'hygrométrie de confort se situe environ entre…
+  choix:
+  - 40 et 60 %
+  - 5 et 15 %
+  - 80 et 100 %
+  - 20 et 25 %
+  bonne: 0
+  explication: Confort.
+  revoir: cours
+- question: La hotte sert à…
+  choix:
+  - capter fumées, vapeur et chaleur
+  - éclairer le plan de travail
+  - réchauffer la salle
+  - mesurer le bruit
+  bonne: 0
+  explication: Équipement.
+  revoir: cours
+- question: Un son de 20 000 Hz est…
+  choix:
+  - très aigu
+  - très grave
+  - très fort
+  - inaudible pour tous
+  bonne: 0
+  explication: Fréquence.
+  revoir: cours

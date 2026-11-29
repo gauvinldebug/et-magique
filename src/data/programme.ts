@@ -1634,4 +1634,20 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'supports-de-vente-et-facteurs-d-ambiance', titre: 'Donner envie : la carte et l\'ambiance' },
     ],
   },
+  'enseignement-scientifique-alimentation-environnement': {
+    premiere: [
+      { slug: 'confort-et-ambiance-des-locaux', titre: 'Un lieu où l\'on se sent bien' },
+      { slug: 'dangers-et-prevention-des-risques-professionnels', titre: 'Repérer le danger avant l\'accident' },
+      { slug: 'perception-sensorielle-des-aliments', titre: 'Comment le cerveau goûte un plat' },
+      { slug: 'rythmes-biologiques-faim-et-satiete', titre: 'Manger, dormir, travailler : l\'horloge du corps' },
+      { slug: 'structure-et-role-des-macronutriments', titre: 'Les briques de nos aliments' },
+      { slug: 'eau-mineraux-vitamines-et-fibres', titre: 'Ce qui ne donne pas d\'énergie mais reste vital' },
+      { slug: 'digestion-et-absorption-des-nutriments', titre: 'Le voyage d\'un repas dans le corps' },
+      { slug: 'transformations-physico-chimiques-des-aliments', titre: 'Pourquoi les aliments changent à la cuisson' },
+      { slug: 'choisir-un-appareil-de-cuisson', titre: 'Comment la chaleur arrive jusqu\'à l\'aliment' },
+      { slug: 'toxi-infections-alimentaires-collectives', titre: 'Quand un repas rend malade' },
+      { slug: 'developpement-des-micro-organismes-et-conservation', titre: 'Empêcher les microbes de se multiplier' },
+      { slug: 'parasites-alimentaires-et-prevention', titre: 'Les vers et parasites cachés dans l\'assiette' },
+    ],
+  },
 };

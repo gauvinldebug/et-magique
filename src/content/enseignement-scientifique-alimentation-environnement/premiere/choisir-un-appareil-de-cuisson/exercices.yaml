@@ -1,0 +1,67 @@
+exercices:
+- titre: Nommer le mode de transfert
+  difficulte: 1
+  type: application
+  enonce: 'Nomme le mode principal : a) un steak sur une plancha ; b) une crème brûlée caramélisée sous la salamandre ; c) des légumes cuits au cuiseur vapeur.'
+  indice: Contact, ondes, fluide.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Conduction.
+  - type: methode
+    titre: b
+    texte: Rayonnement.
+  - type: methode
+    titre: c
+    texte: Convection.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Conduction, rayonnement, convection.</mark>
+- titre: Calculer une consommation
+  difficulte: 2
+  type: methode
+  enonce: Un four de 9 kW fonctionne 5 h par jour, 26 jours par mois. Le kWh coûte 0,20 €. Calcule l'énergie consommée et le coût mensuel.
+  indice: kW × h.
+  etapes:
+  - type: calcul
+    titre: Par jour
+    texte: 9 × 5 = 45 kWh.
+  - type: calcul
+    titre: Par mois
+    texte: 45 × 26 = 1 170 kWh.
+  - type: calcul
+    titre: Coût
+    texte: 1 170 × 0,20 = 234 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1 170 kWh par mois, soit 234 €.</mark>
+- titre: Argumenter un choix
+  difficulte: 2
+  type: bac
+  enonce: Un restaurant de cuisine à la minute, avec une petite cuisine très chaude, hésite entre gaz et induction. Argumente.
+  indice: Rendement, chaleur, sécurité, contraintes.
+  etapes:
+  - type: methode
+    titre: Induction
+    texte: Très bon rendement, chauffe rapide et précise, moins de chaleur dans la cuisine, surface moins brûlante.
+  - type: methode
+    titre: Gaz
+    texte: Récipients quelconques, investissement plus faible, mais chaleur ambiante et rendement plus faibles.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Dans une petite cuisine chaude, l'induction améliore le confort, la sécurité et la consommation, à condition d'avoir des récipients adaptés.</mark>
+- titre: La casserole qui ne chauffe pas
+  difficulte: 1
+  type: piege
+  enonce: 'Un commis pose une casserole en aluminium sur une plaque à induction : rien ne chauffe. Il pense que la plaque est en panne. Explique.'
+  indice: Récipient.
+  etapes:
+  - type: methode
+    titre: Principe
+    texte: L'induction chauffe uniquement les récipients en métal ferromagnétique.
+  - type: methode
+    titre: Test
+    texte: Un aimant doit coller au fond du récipient.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La plaque fonctionne : c''est la casserole en aluminium qui n''est pas compatible.</mark>'

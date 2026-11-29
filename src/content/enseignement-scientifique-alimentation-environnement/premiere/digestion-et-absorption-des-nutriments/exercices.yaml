@@ -1,0 +1,67 @@
+exercices:
+- titre: Associer enzyme et molécule
+  difficulte: 1
+  type: application
+  enonce: 'Quelle molécule est hydrolysée par : a) l''amylase ; b) la pepsine ; c) la lipase ? Donne le nutriment obtenu.'
+  indice: Amidon, protéines, lipides.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Amidon, qui donne du glucose.
+  - type: methode
+    titre: b
+    texte: Protéines, qui donnent des acides aminés (la pepsine commence le travail).
+  - type: methode
+    titre: c
+    texte: Lipides, qui donnent des acides gras et du glycérol.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Amidon en glucose, protéines en acides aminés, lipides en acides gras et glycérol.</mark>
+- titre: Surface d'absorption
+  difficulte: 2
+  type: methode
+  enonce: Une portion d'intestin a une surface lisse de 0,5 m². Les plis la multiplient par 3, les villosités par 10, les microvillosités par 20. Calcule la surface réelle d'échange.
+  indice: Multiplie les facteurs.
+  etapes:
+  - type: calcul
+    titre: Facteur total
+    texte: 3 × 10 × 20 = 600.
+  - type: calcul
+    titre: Surface
+    texte: 0,5 × 600 = 300 m².
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La surface d''échange de cette portion atteint 300 m² : les replis multiplient la surface par 600.</mark>'
+- titre: Suivre un repas
+  difficulte: 2
+  type: bac
+  enonce: Décris le devenir des lipides d'un steak-frites, de la bouche à leur passage dans l'organisme.
+  indice: Bile, lipase, lymphe.
+  etapes:
+  - type: methode
+    titre: Bouche, estomac
+    texte: Mastication, brassage ; peu de digestion chimique des lipides.
+  - type: methode
+    titre: Intestin grêle
+    texte: La bile émulsionne les graisses ; la lipase pancréatique les hydrolyse en acides gras et glycérol.
+  - type: methode
+    titre: Absorption
+    texte: Les produits traversent les cellules intestinales, sont réassemblés et passent surtout dans la lymphe.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Émulsion par la bile, hydrolyse par la lipase, absorption surtout par la lymphe.</mark>
+- titre: La bile enzyme
+  difficulte: 1
+  type: piege
+  enonce: 'Un élève écrit : « La bile est une enzyme qui digère les graisses. » Corrige.'
+  indice: Émulsion.
+  etapes:
+  - type: methode
+    titre: Rôle
+    texte: 'La bile fragmente les graisses en fines gouttelettes : c''est une émulsion.'
+  - type: methode
+    titre: Enzyme
+    texte: C'est la lipase du suc pancréatique qui hydrolyse les lipides.
+  - type: conc
+    titre: Correction
+    texte: '<mark>La bile n''est pas une enzyme : elle prépare le travail de la lipase.</mark>'

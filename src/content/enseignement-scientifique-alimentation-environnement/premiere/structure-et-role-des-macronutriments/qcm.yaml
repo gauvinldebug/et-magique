@@ -1,0 +1,37 @@
+questions:
+- question: Les acides aminés sont reliés par des liaisons…
+  choix:
+  - peptidiques
+  - osidiques
+  - ester
+  - ioniques
+  bonne: 0
+  explication: Protéines.
+  revoir: cours
+- question: Le saccharose est formé de…
+  choix:
+  - glucose et fructose
+  - glucose et galactose
+  - deux glucoses
+  - glycérol et acides gras
+  bonne: 0
+  explication: Disaccharide.
+  revoir: cours
+- question: Un gramme de lipides apporte environ…
+  choix:
+  - 9 kcal
+  - 4 kcal
+  - 1 kcal
+  - 20 kcal
+  bonne: 0
+  explication: Énergie.
+  revoir: cours
+- question: L'hydrolyse est…
+  choix:
+  - la rupture d'une liaison grâce à l'eau
+  - la cuisson à l'eau
+  - la fabrication d'un polymère
+  - un mode de conservation
+  bonne: 0
+  explication: Digestion.
+  revoir: cours

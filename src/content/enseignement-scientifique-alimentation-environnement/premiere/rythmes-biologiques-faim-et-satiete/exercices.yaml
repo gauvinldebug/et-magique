@@ -1,0 +1,70 @@
+exercices:
+- titre: Rassasiement ou satiété
+  difficulte: 1
+  type: application
+  enonce: 'Classe : a) on pose sa fourchette car on n''a plus faim ; b) on n''a pas faim avant 16 h après un déjeuner complet ; c) on ressent des gargouillements à 11 h 30.'
+  indice: Pendant, après, avant.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Rassasiement.
+  - type: methode
+    titre: b
+    texte: Satiété.
+  - type: methode
+    titre: c
+    texte: Faim.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rassasiement, satiété, faim.</mark>
+- titre: Nombre de cycles de sommeil
+  difficulte: 2
+  type: methode
+  enonce: Un commis s'endort à 0 h 30 et se lève à 7 h. Combien de cycles de 90 minutes complets a-t-il pu faire ? Combien d'heures dort-il ? Est-ce suffisant pour un adolescent ?
+  indice: Durée / 90 min.
+  etapes:
+  - type: calcul
+    titre: Durée
+    texte: 'De 0 h 30 à 7 h : 6 h 30, soit 390 minutes.'
+  - type: calcul
+    titre: Cycles
+    texte: 390 / 90 ≈ 4,3, soit 4 cycles complets.
+  - type: methode
+    titre: Besoin
+    texte: Un adolescent a besoin de 8 à 10 heures.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Environ 4 cycles et 6 h 30 de sommeil : insuffisant pour un adolescent.</mark>'
+- titre: Conseiller une équipe
+  difficulte: 2
+  type: bac
+  enonce: L'équipe d'un restaurant mange debout, à 16 h et à 23 h, des restes souvent sucrés. Propose trois conseils et justifie-les.
+  indice: Régularité, satiété, rythme.
+  etapes:
+  - type: methode
+    titre: Régularité
+    texte: Deux vrais repas d'équipe à heures fixes, assis, avant chaque service.
+  - type: methode
+    titre: Composition
+    texte: Protéines, féculents et légumes pour une satiété durable, moins de produits sucrés.
+  - type: methode
+    titre: Fin de service
+    texte: Repas léger, peu d'excitants pour ne pas retarder le sommeil.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Repas réguliers et complets, satiété prolongée, sommeil préservé.</mark>
+- titre: Rattraper le sommeil
+  difficulte: 1
+  type: piege
+  enonce: 'Un serveur dit : « Je dors 5 heures en semaine, je rattrape le dimanche. » Nuance.'
+  indice: Dette de sommeil.
+  etapes:
+  - type: methode
+    titre: Effet
+    texte: 'La fatigue s''accumule toute la semaine : vigilance et réflexes diminuent.'
+  - type: methode
+    titre: Limite
+    texte: Une grasse matinée ne compense pas complètement et décale l'horloge.
+  - type: conc
+    titre: Nuance
+    texte: <mark>Mieux vaut un sommeil suffisant et régulier que des rattrapages ponctuels.</mark>

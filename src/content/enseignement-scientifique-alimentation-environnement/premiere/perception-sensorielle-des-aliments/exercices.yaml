@@ -1,0 +1,73 @@
+exercices:
+- titre: Compléter la chaîne
+  difficulte: 1
+  type: application
+  enonce: 'Pour l''odeur du café, donne : le stimulus, le récepteur, le nerf et le lieu où naît la sensation.'
+  indice: Chaîne sensitive.
+  etapes:
+  - type: methode
+    titre: Stimulus
+    texte: Molécules odorantes du café.
+  - type: methode
+    titre: Récepteur
+    texte: Cellules de la muqueuse olfactive.
+  - type: methode
+    titre: Nerf
+    texte: Nerf olfactif.
+  - type: methode
+    titre: Sensation
+    texte: Dans le cerveau.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Molécules odorantes, muqueuse olfactive, nerf olfactif, cerveau.</mark>
+- titre: Saveur ou arôme
+  difficulte: 1
+  type: methode
+  enonce: 'Classe : a) le salé d''une frite ; b) la vanille d''une crème ; c) l''amertume d''un café ; d) la fraise d''un sorbet.'
+  indice: Langue ou nez.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Saveur (langue).
+  - type: methode
+    titre: b
+    texte: Arôme (rétro-olfaction).
+  - type: methode
+    titre: c
+    texte: Saveur (langue).
+  - type: methode
+    titre: d
+    texte: Arôme (rétro-olfaction).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Saveur, arôme, saveur, arôme.</mark>
+- titre: Expliquer l'importance du dressage
+  difficulte: 2
+  type: bac
+  enonce: Explique, à l'aide de la chaîne de transmission, pourquoi un dressage soigné peut améliorer le jugement d'un plat.
+  indice: Vision et attentes.
+  etapes:
+  - type: methode
+    titre: Vision
+    texte: La lumière renvoyée par l'assiette stimule les cônes de la rétine ; le nerf optique transmet le message au cerveau.
+  - type: methode
+    titre: Interprétation
+    texte: 'Le cerveau compare avec ses expériences : couleurs et ordre évoquent fraîcheur et qualité.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La vue crée des attentes positives avant même la dégustation.</mark>
+- titre: La carte de la langue
+  difficulte: 1
+  type: piege
+  enonce: Un serveur explique qu'il faut poser le dessert sur le bout de la langue « là où l'on sent le sucré ». Corrige.
+  indice: Répartition des récepteurs.
+  etapes:
+  - type: methode
+    titre: Réalité
+    texte: Les récepteurs des cinq saveurs sont répartis sur toute la langue.
+  - type: methode
+    titre: Origine
+    texte: La carte de la langue vient d'une mauvaise interprétation d'une étude ancienne.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le sucré se perçoit partout sur la langue.</mark>
