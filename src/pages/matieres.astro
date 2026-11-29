@@ -32,6 +32,42 @@ const SECONDE = MATIERES.filter((m) => m.active && m.specialite && (m.niveaux ??
 const troncActives = MATIERES.filter((m) => m.active && !m.specialite && a(m, ['seconde', 'premiere', 'terminale']) && GRANDES.has(m.slug));
 const troncAutres = MATIERES.filter((m) => !m.specialite && !GRANDES.has(m.slug) && enLigne(m, NIV_LYCEE));
 const tronc = MATIERES.filter((m) => !m.specialite && a(m, ['seconde', 'premiere', 'terminale']) && (!m.active || (!GRANDES.has(m.slug) && !enLigne(m, NIV_LYCEE))));
+// Voies technologique, professionnelle et agricole : ce qui sert déjà (matières communes en ligne),
+// puis les séries et leurs matières propres, à venir.
+const VOIES: Record<string, { communes: string[]; series: { nom: string; long: string; matieres: string[] }[]; note: string }> = {
+  techno: {
+    communes: ['francais', 'histoire', 'anglais', 'espagnol', 'allemand', 'maths', 'philosophie'],
+    note: 'En voie technologique, le français, l\'histoire-géo, les langues, les maths et la philosophie suivent le même programme que la voie générale, ou presque.',
+    series: [
+      { nom: 'STMG', long: 'Management et gestion', matieres: ['Management', 'Sciences de gestion et numérique', 'Droit et économie'] },
+      { nom: 'STI2D', long: 'Industrie et développement durable', matieres: ['Ingénierie, innovation et développement durable', 'Physique-chimie et maths'] },
+      { nom: 'STL', long: 'Sciences et technologies de laboratoire', matieres: ['Physique-chimie et maths', 'Biochimie-biologie-biotechnologie'] },
+      { nom: 'ST2S', long: 'Santé et social', matieres: ['Sciences et techniques sanitaires et sociales', 'Biologie et physiopathologie humaines'] },
+      { nom: 'STD2A', long: 'Design et arts appliqués', matieres: ['Design et métiers d\'art', 'Analyse et méthodes en design'] },
+      { nom: 'STHR', long: 'Hôtellerie et restauration', matieres: ['Économie-gestion hôtelière', 'Sciences et technologies culinaires et des services'] },
+      { nom: 'S2TMD', long: 'Théâtre, musique et danse', matieres: ['Culture et sciences artistiques', 'Pratique artistique'] },
+    ],
+  },
+  pro: {
+    communes: ['francais', 'histoire', 'maths', 'physique', 'anglais', 'espagnol', 'allemand'],
+    note: 'Le français, l\'histoire-géo, les maths et les langues du bac pro reprennent beaucoup de notions déjà en ligne au collège et en seconde.',
+    series: [
+      { nom: 'Enseignements généraux', long: 'Communs à tous les bacs pro', matieres: ['Français', 'Histoire-géo et EMC', 'Maths', 'Physique-chimie', 'Langues vivantes'] },
+      { nom: 'Matières transversales', long: 'Selon la spécialité', matieres: ['Économie-droit', 'Économie-gestion', 'Prévention-santé-environnement', 'Arts appliqués'] },
+      { nom: 'Chef-d\'œuvre et oral', long: 'Première et terminale', matieres: ['Méthode du chef-d\'œuvre', 'Préparer l\'oral'] },
+    ],
+  },
+  agricole: {
+    communes: ['biologie-ecologie', 'francais', 'histoire', 'maths', 'physique', 'anglais', 'philosophie'],
+    note: 'La biologie-écologie (spécialité du lycée agricole) est déjà en ligne, avec le tronc commun de la seconde générale.',
+    series: [
+      { nom: 'STAV', long: 'Bac techno agricole', matieres: ['Gestion des ressources et de l\'alimentation', 'Territoires et technologie'] },
+      { nom: 'Bac pro agricoles', long: 'Productions, aménagement, services', matieres: ['Agronomie', 'Zootechnie', 'Sciences économiques et sociales et de gestion'] },
+      { nom: 'Seconde générale agricole', long: 'Enseignement optionnel', matieres: ['Écologie, agronomie, territoires et citoyenneté'] },
+    ],
+  },
+};
+const communesDe = (id: string) => (VOIES[id]?.communes ?? []).map((slug) => MATIERES.find((m) => m.slug === slug)).filter((m) => m && m.active && publies.some((c) => c.matiere === m.slug)) as (typeof MATIERES)[number][];
 const texte = (m: (typeof MATIERES)[number], niv: string[], plage: string) => `${nbDans(m.slug, niv)} chapitres, ${m.slug === 'technologie' ? 'de la 5e à la 3e' : plage}`;
 
 ---
@@ -71,9 +107,21 @@ const texte = (m: (typeof MATIERES)[number], niv: string[], plage: string) => `$
           </div>
 
           {DOSSIERS.filter((d) => d.bientot).map((d) => (
-            <div class="dos-panneau dos-vide" role="tabpanel" id={`dos-${d.id}`} aria-labelledby={`dos-t-${d.id}`} data-panneau={d.id} hidden>
-              <p><b>{d.nom}</b> : {d.texte}</p>
-              <p>En attendant, les matières communes avec le lycée général sont déjà dans le dossier <button type="button" class="dos-lien" data-aller="lycee">Lycée général</button>.</p>
+            <div class="dos-panneau voie" role="tabpanel" id={`dos-${d.id}`} aria-labelledby={`dos-t-${d.id}`} data-panneau={d.id} hidden>
+              <h3 class="dos-k">Déjà en ligne pour toi</h3>
+              <p class="voie-note">{VOIES[d.id].note}</p>
+              <ul class="dos-puces">{communesDe(d.id).map((m) => <DosPuce slug={m.slug} nom={m.nom} href={`/${m.slug}/`} />)}</ul>
+              <h3 class="dos-k">Les matières propres, bientôt</h3>
+              <ul class="voie-series">
+                {VOIES[d.id].series.map((x) => (
+                  <li>
+                    <b>{x.nom}</b>
+                    <small>{x.long}</small>
+                    <span>{x.matieres.join(' · ')}</span>
+                  </li>
+                ))}
+              </ul>
+              <a class="voie-demande" href="/demandes/">Dis-nous ta série et ce qu'il te faut en premier <span aria-hidden="true">→</span></a>
             </div>
           ))}
         </div>
