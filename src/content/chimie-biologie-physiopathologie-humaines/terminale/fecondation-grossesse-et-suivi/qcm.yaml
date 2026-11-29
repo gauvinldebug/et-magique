@@ -1,0 +1,28 @@
+questions:
+- question: L'embryon s'implante dans l'utérus environ…
+  choix:
+  - 7 jours après la fécondation
+  - 1 heure après
+  - 1 mois après
+  - au moment de l'ovulation
+  bonne: 0
+  explication: C'est la nidation.
+  revoir: cours
+- question: L'avantage principal de l'échographie pendant la grossesse est…
+  choix:
+  - l'absence de rayonnement ionisant
+  - le prélèvement de cellules fœtales
+  - la mesure de la glycémie
+  - l'utilisation de rayons X
+  bonne: 0
+  explication: Elle utilise des ultrasons.
+  revoir: cours
+- question: L'amniocentèse permet…
+  choix:
+  - d'établir le caryotype du fœtus
+  - de dater la grossesse
+  - de mesurer la tension
+  - de vacciner le fœtus
+  bonne: 0
+  explication: Elle comporte un faible risque de fausse couche.
+  revoir: cours

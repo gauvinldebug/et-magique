@@ -1,0 +1,28 @@
+questions:
+- question: La transcription a lieu…
+  choix:
+  - dans le noyau
+  - dans le cytoplasme sur les ribosomes
+  - dans le sang
+  - dans la membrane
+  bonne: 0
+  explication: La traduction se déroule ensuite dans le cytoplasme.
+  revoir: cours
+- question: Dans l'ARN messager, la base complémentaire de A est…
+  choix:
+  - U
+  - T
+  - C
+  - G
+  bonne: 0
+  explication: L'ARN contient de l'uracile à la place de la thymine.
+  revoir: cours
+- question: Dans la drépanocytose, la mutation remplace…
+  choix:
+  - l'acide glutamique par la valine
+  - la valine par la lysine
+  - un codon stop par AUG
+  - tout le gène
+  bonne: 0
+  explication: Le codon GAG devient GUG.
+  revoir: cours

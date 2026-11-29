@@ -1,0 +1,28 @@
+questions:
+- question: Le seul moyen de contraception qui protège aussi des IST est…
+  choix:
+  - le préservatif
+  - la pilule
+  - l'implant
+  - le stérilet au cuivre
+  bonne: 0
+  explication: C'est une barrière mécanique.
+  revoir: cours
+- question: La mifépristone utilisée pour une IVG médicamenteuse…
+  choix:
+  - bloque l'action de la progestérone
+  - stimule l'ovulation
+  - tue les spermatozoïdes
+  - est un antibiotique
+  bonne: 0
+  explication: Sans progestérone, la grossesse ne se maintient pas.
+  revoir: cours
+- question: L'azoospermie désigne…
+  choix:
+  - l'absence de spermatozoïdes dans le sperme
+  - des spermatozoïdes peu mobiles
+  - l'absence d'ovulation
+  - une trompe bouchée
+  bonne: 0
+  explication: Elle peut être due à des canaux bouchés ou à une absence de production.
+  revoir: cours

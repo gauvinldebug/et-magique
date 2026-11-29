@@ -1,0 +1,28 @@
+exercices:
+- titre: Traduire une séquence mutée
+  difficulte: 2
+  type: methode
+  enonce: La séquence d'ARNm normale est AUG AAA GGA UUU. Après mutation, elle devient AUG UAA GGA UUU. Traduis les deux séquences et nomme le type de mutation.
+  indice: Utilise le tableau du code génétique.
+  etapes:
+  - type: calcul
+    titre: Normale
+    texte: Méthionine, lysine, glycine, phénylalanine.
+  - type: calcul
+    titre: Mutée
+    texte: 'Méthionine, puis UAA : stop.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Substitution non-sens : la protéine est arrêtée après le premier acide aminé.</mark>'
+- titre: États du chromosome
+  difficulte: 1
+  type: application
+  enonce: Combien de chromatides possède un chromosome juste avant la mitose ? Et dans une cellule fille juste après la division ? Pourquoi ?
+  indice: La réplication a lieu avant la mitose.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: 'L''ADN a été répliqué pendant l''interphase : deux chromatides ; la mitose les sépare.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux chromatides avant la mitose, une seule dans chaque cellule fille.</mark>

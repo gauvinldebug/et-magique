@@ -1,0 +1,28 @@
+exercices:
+- titre: Rôle du placenta
+  difficulte: 2
+  type: methode
+  enonce: Le sang des artères ombilicales contient 0,05 L de dioxygène par litre, celui de la veine ombilicale 0,15 L/L. L'urée est plus concentrée dans les artères ombilicales. Que montrent ces données ?
+  indice: Les artères ombilicales partent du fœtus.
+  etapes:
+  - type: methode
+    titre: Dioxygène
+    texte: Le sang se charge en dioxygène en traversant le placenta (0,05 → 0,15 L/L).
+  - type: methode
+    titre: Urée
+    texte: Il y perd son urée, cédée au sang maternel.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le placenta assure les échanges : il apporte le dioxygène au fœtus et élimine ses déchets.</mark>'
+- titre: Sérologie de la toxoplasmose
+  difficulte: 1
+  type: application
+  enonce: Au premier trimestre, une femme n'a pas d'anticorps contre la toxoplasmose. Que lui conseille-t-on ?
+  indice: Elle n'est pas immunisée.
+  etapes:
+  - type: methode
+    titre: Situation
+    texte: 'Elle n''a jamais rencontré le parasite : une infection pendant la grossesse pourrait atteindre le fœtus.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Mesures d'hygiène (viande bien cuite, légumes lavés, pas de litière) et sérologie chaque mois.</mark>

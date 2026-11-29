@@ -1,0 +1,25 @@
+exercices:
+- titre: Castration expérimentale
+  difficulte: 2
+  type: methode
+  enonce: 'Chez un rat, on retire les testicules : la LH sanguine augmente. On lui injecte ensuite de la testostérone : la LH revient à la normale. Que démontre cette expérience ?'
+  indice: Qui freine l'hypophyse ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Sans testicules, plus de testostérone : la LH n''est plus freinée et augmente ; la testostérone injectée rétablit le frein.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La testostérone exerce un rétrocontrôle négatif sur la sécrétion de LH.</mark>
+- titre: Courbe de température
+  difficulte: 1
+  type: application
+  enonce: La température matinale d'une femme passe de 36,5 °C à 36,9 °C au 16ᵉ jour de son cycle et reste haute jusqu'aux règles. Que s'est-il passé ?
+  indice: Quelle hormone élève la température ?
+  etapes:
+  - type: methode
+    titre: Interprétation
+    texte: La hausse de température est due à la progestérone du corps jaune, formé après l'ovulation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'ovulation a eu lieu juste avant J16 ; la phase lutéale commence.</mark>

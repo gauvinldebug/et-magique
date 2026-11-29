@@ -1216,6 +1216,13 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'grippe-et-immunite-innee', titre: 'Comment l\'organisme réagit-il immédiatement à une infection comme la grippe ?' },
       { slug: 'immunite-adaptative', titre: 'Comment les lymphocytes éliminent-ils spécifiquement un intrus ?' },
       { slug: 'vaccination-et-analyses-sanguines', titre: 'Comment prévenir la grippe et explorer les défenses de l\'organisme ?' },
+      { slug: 'appareils-reproducteurs-et-gametogenese', titre: 'Comment sont organisés les appareils reproducteurs et comment se forment les gamètes ?' },
+      { slug: 'fecondation-grossesse-et-suivi', titre: 'Comment se déroulent la fécondation et la grossesse, et comment les suit-on ?' },
+      { slug: 'regulation-hormonale-de-la-reproduction', titre: 'Comment les hormones contrôlent-elles la fonction reproductrice ?' },
+      { slug: 'contraception-ivg-et-infertilite', titre: 'Quels moyens permettent de maîtriser la procréation ?' },
+      { slug: 'adn-et-expression-des-genes', titre: 'Comment un gène détermine-t-il un caractère ?' },
+      { slug: 'transmission-des-caracteres-hereditaires', titre: 'Comment les caractères héréditaires se transmettent-ils ?' },
+      { slug: 'cancer', titre: 'Comment un cancer se développe-t-il et comment le combat-on ?' },
     ],
   },
 };
