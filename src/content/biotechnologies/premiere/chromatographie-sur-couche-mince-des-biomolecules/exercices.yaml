@@ -1,0 +1,52 @@
+exercices:
+- titre: Calculer un Rf
+  difficulte: 1
+  type: application
+  enonce: L'éluant a migré de 7,5 cm ; une tache est à 3,0 cm de la ligne de dépôt. Calcule son Rf.
+  indice: Rapport des distances.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 3,0 / 7,5 = 0,40.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rf = 0,40.</mark>
+- titre: Prévoir l'ordre
+  difficulte: 2
+  type: methode
+  enonce: Sur silice, on sépare un sucre très polaire et un alcool d'huile essentielle peu polaire. Lequel migre le plus loin ? Justifie.
+  indice: Liaisons avec la silice.
+  etapes:
+  - type: methode
+    titre: Sucre
+    texte: 'Nombreux –OH, nombreuses liaisons hydrogène avec la silice : forte rétention.'
+  - type: methode
+    titre: Alcool peu polaire
+    texte: Peu retenu, entraîné par l'éluant.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'alcool peu polaire migre le plus loin.</mark>
+- titre: Identifier
+  difficulte: 2
+  type: application
+  enonce: 'Front : 10 cm. Étalons : alanine 4,5 cm, glycine 2,6 cm, leucine 7,0 cm. Un hydrolysat donne des taches à 2,6 et 7,0 cm. Conclus.'
+  indice: Comparer les hauteurs.
+  etapes:
+  - type: methode
+    titre: Comparaison
+    texte: 2,6 cm comme la glycine, 7,0 cm comme la leucine.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'hydrolysat contient de la glycine et de la leucine ; pas d'alanine détectée.</mark>
+- titre: Grosses taches
+  difficulte: 2
+  type: piege
+  enonce: Un élève dépose de grosses gouttes de 1 cm et obtient des traînées qui se chevauchent. Il conclut que l'échantillon contient un seul constituant. Corrige.
+  indice: Qualité du chromatogramme.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Des dépôts trop gros empêchent la séparation : plusieurs constituants peuvent se confondre.'
+  - type: conc
+    titre: Correction
+    texte: '<mark>Le chromatogramme n''est pas exploitable : refaire avec des dépôts de 2 à 3 mm.</mark>'

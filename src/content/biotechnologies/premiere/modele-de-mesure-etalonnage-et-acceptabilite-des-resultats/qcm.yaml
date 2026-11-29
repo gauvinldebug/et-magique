@@ -1,0 +1,37 @@
+questions:
+- question: L'étalon de contrôle sert à…
+  choix:
+  - vérifier l'exactitude de la série
+  - calculer les résultats
+  - diluer l'échantillon
+  - remplacer la gamme
+  bonne: 0
+  explication: Acceptabilité.
+  revoir: cours
+- question: Une pipette mal étalonnée provoque une erreur…
+  choix:
+  - systématique
+  - aléatoire
+  - grossière
+  - nulle
+  bonne: 0
+  explication: Décalage constant.
+  revoir: cours
+- question: L'équation aux unités sert à…
+  choix:
+  - vérifier l'homogénéité
+  - calculer l'incertitude
+  - choisir la pipette
+  - tracer la gamme
+  bonne: 0
+  explication: Mêmes unités des deux côtés.
+  revoir: cours
+- question: Un essai plus concentré que le dernier étalon de la gamme…
+  choix:
+  - doit être dilué et redosé
+  - se lit par extrapolation
+  - est rejeté sans raison
+  - est forcément faux
+  bonne: 0
+  explication: Rester dans la gamme.
+  revoir: cours

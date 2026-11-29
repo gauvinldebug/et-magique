@@ -1,0 +1,37 @@
+questions:
+- question: Une pipette jaugée est de type…
+  choix:
+  - « ex »
+  - « in »
+  - non jaugé
+  - gradué approximatif
+  bonne: 0
+  explication: Elle délivre.
+  revoir: cours
+- question: La matrice d'une grandeur est…
+  choix:
+  - le milieu qui contient l'entité
+  - l'unité
+  - l'instrument
+  - la valeur
+  bonne: 0
+  explication: 'Ex. : le sérum.'
+  revoir: cours
+- question: Une méthode spécifique…
+  choix:
+  - ne réagit qu'avec le mesurande
+  - détecte tout
+  - est toujours la moins chère
+  - n'a pas de seuil
+  bonne: 0
+  explication: 'Ex. : glucose oxydase.'
+  revoir: cours
+- question: La température d'incubation d'un dosage enzymatique est…
+  choix:
+  - une grandeur d'influence
+  - le mesurande
+  - une unité
+  - un témoin
+  bonne: 0
+  explication: Elle modifie le résultat.
+  revoir: cours

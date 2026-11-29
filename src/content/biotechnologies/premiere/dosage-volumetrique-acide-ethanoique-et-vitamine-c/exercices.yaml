@@ -1,0 +1,55 @@
+exercices:
+- titre: Calcul d'équivalence
+  difficulte: 1
+  type: application
+  enonce: On dose 20,0 mL d'une solution acide par de la soude à 0,050 mol/L ; Véq = 16,0 mL. Réaction mol à mol. Calcule la concentration de l'acide.
+  indice: C₁ = C₂ × Véq / V₁.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 0,050 × 16,0 / 20,0 = 0,040 mol/L.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C = 0,040 mol/L.</mark>
+- titre: Vitamine C d'un jus
+  difficulte: 2
+  type: methode
+  enonce: On dose 10,0 mL de jus par du DCPIP à 1,0 × 10⁻³ mol/L ; le rose persiste pour 8,5 mL. Calcule la concentration en vitamine C (M = 176 g/mol) en mg/L.
+  indice: Mol à mol.
+  etapes:
+  - type: calcul
+    titre: Quantité
+    texte: C = 1,0 × 10⁻³ × 8,5 / 10,0 = 8,5 × 10⁻⁴ mol/L.
+  - type: calcul
+    titre: Masse
+    texte: 8,5 × 10⁻⁴ × 176 ≈ 0,15 g/L = 150 mg/L.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 150 mg/L de vitamine C.</mark>
+- titre: Rôle de l'indicateur
+  difficulte: 2
+  type: application
+  enonce: Pourquoi la solution reste-t-elle incolore pendant le dosage du vinaigre, puis devient rose ?
+  indice: Qui est en excès ?
+  etapes:
+  - type: methode
+    titre: Avant
+    texte: 'L''acide est en excès : chaque HO⁻ versé est consommé, milieu acide, phénolphtaléine incolore.'
+  - type: methode
+    titre: Après
+    texte: Les HO⁻ sont en excès, milieu basique, phénolphtaléine rose.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le virage signale le passage de l'acide en défaut à la soude en excès.</mark>
+- titre: Volumes égaux ?
+  difficulte: 2
+  type: piege
+  enonce: Un élève affirme qu'à l'équivalence, le volume de soude versé est égal au volume de vinaigre dosé. Corrige.
+  indice: Quantités de matière.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: L'équivalence porte sur les quantités de matière.
+  - type: conc
+    titre: Correction
+    texte: '<mark>C₁ × V₁ = C₂ × Véq : les volumes ne sont égaux que si les concentrations le sont.</mark>'

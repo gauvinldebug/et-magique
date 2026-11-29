@@ -1,0 +1,37 @@
+questions:
+- question: Selon Beer-Lambert, l'absorbance est proportionnelle…
+  choix:
+  - à la concentration
+  - au volume de la cuve
+  - à la masse molaire
+  - au temps
+  bonne: 0
+  explication: À λ et ℓ fixés.
+  revoir: cours
+- question: L'ADN se dose directement à…
+  choix:
+  - 260 nm
+  - 540 nm
+  - 630 nm
+  - 800 nm
+  bonne: 0
+  explication: Ultraviolet, cuve en quartz.
+  revoir: cours
+- question: Le tube 0 d'une gamme sert…
+  choix:
+  - à faire le zéro
+  - de témoin positif
+  - d'échantillon
+  - de solution mère
+  bonne: 0
+  explication: Blanc.
+  revoir: cours
+- question: Un chromogène est…
+  choix:
+  - une molécule qui devient colorée après réaction
+  - une molécule toujours colorée
+  - une enzyme
+  - un solvant
+  bonne: 0
+  explication: Dosage en point final.
+  revoir: cours

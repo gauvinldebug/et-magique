@@ -1,0 +1,52 @@
+exercices:
+- titre: Grossissement
+  difficulte: 1
+  type: application
+  enonce: Calcule le grossissement avec un oculaire ×10 et un objectif ×40.
+  indice: Produit.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 10 × 40 = 400.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Grossissement ×400.</mark>
+- titre: Taille par l'échelle
+  difficulte: 2
+  type: methode
+  enonce: Sur une microphotographie, une barre de 2 cm représente 10 µm. Une bactérie mesure 0,6 cm. Calcule sa taille.
+  indice: Proportionnalité.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 0,6 / 2 × 10 = 3 µm.
+  - type: conc
+    titre: Réponse
+    texte: <mark>3 µm.</mark>
+- titre: Interpréter un état frais
+  difficulte: 2
+  type: application
+  enonce: À l'état frais, des bacilles traversent le champ en ligne droite ; d'autres tremblent sur place. Conclus.
+  indice: Mobilité.
+  etapes:
+  - type: methode
+    titre: Premiers
+    texte: 'Déplacement orienté : bacilles mobiles.'
+  - type: methode
+    titre: Seconds
+    texte: 'Tremblement : agitation brownienne, bacilles immobiles.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Il y a deux types de bacilles : des mobiles et des immobiles.</mark>'
+- titre: Dessin d'une bactérie
+  difficulte: 2
+  type: piege
+  enonce: Un élève dessine des bactéries observées à ×1 000 avec un noyau rond au centre. Corrige.
+  indice: Procaryote.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Les bactéries sont des procaryotes sans noyau ; et un dessin d'observation ne montre que ce qui est vu.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il faut représenter leur forme et leur groupement, sans noyau.</mark>

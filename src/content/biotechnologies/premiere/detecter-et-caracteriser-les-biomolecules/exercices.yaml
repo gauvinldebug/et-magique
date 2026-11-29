@@ -1,0 +1,58 @@
+exercices:
+- titre: Choisir le réactif
+  difficulte: 1
+  type: application
+  enonce: 'Quel réactif utiliser pour rechercher : de l''amidon sur un vieux papier ; des protéines dans une urine ; du glucose dans une urine ?'
+  indice: Un réactif par espèce.
+  etapes:
+  - type: methode
+    titre: Choix
+    texte: 'Amidon : lugol ; protéines : biuret ; glucose : bandelette à glucose oxydase.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Lugol, biuret, bandelette enzymatique.</mark>
+- titre: Lire un spectre
+  difficulte: 2
+  type: methode
+  enonce: Un colorant a un spectre avec un pic à 630 nm (lumière rouge-orangé). À quelle longueur d'onde le doser, et de quelle couleur est-il ?
+  indice: Couleur complémentaire.
+  etapes:
+  - type: methode
+    titre: Longueur d onde
+    texte: λmax = 630 nm.
+  - type: methode
+    titre: Couleur
+    texte: Il absorbe le rouge-orangé, il paraît bleu.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Dosage à 630 nm ; colorant bleu.</mark>
+- titre: Test PAL
+  difficulte: 2
+  type: bac
+  enonce: 'Trois laits : A jaune, B incolore, C incolore. Le témoin lait cru est jaune, le témoin eau incolore. Interprète.'
+  indice: PAL détruite par pasteurisation.
+  etapes:
+  - type: methode
+    titre: Témoins
+    texte: Conformes.
+  - type: methode
+    titre: A
+    texte: 'PAL active : lait cru ou mal pasteurisé.'
+  - type: methode
+    titre: B et C
+    texte: 'PAL inactive : lait pasteurisé.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>A n'est pas correctement pasteurisé ; B et C le sont.</mark>
+- titre: Fehling positif
+  difficulte: 2
+  type: piege
+  enonce: Une solution donne un précipité rouge brique avec la liqueur de Fehling. Un élève conclut qu'elle contient du glucose. Corrige.
+  indice: Spécificité.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Fehling réagit avec tous les sucres réducteurs.
+  - type: conc
+    titre: Correction
+    texte: <mark>On peut seulement conclure à la présence d'un sucre réducteur ; il faut un test spécifique pour le glucose.</mark>

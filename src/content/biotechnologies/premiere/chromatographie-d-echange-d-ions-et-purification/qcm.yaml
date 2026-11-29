@@ -1,0 +1,37 @@
+questions:
+- question: Un échangeur de cations retient…
+  choix:
+  - les molécules chargées positivement
+  - les molécules chargées négativement
+  - les molécules neutres
+  - toutes les molécules
+  bonne: 0
+  explication: Phase fixe négative.
+  revoir: cours
+- question: À un pH supérieur à son pHi, un acide aminé est…
+  choix:
+  - négatif
+  - positif
+  - neutre
+  - dénaturé
+  bonne: 0
+  explication: Il a perdu ses H⁺.
+  revoir: cours
+- question: L'élution peut se faire en…
+  choix:
+  - augmentant la concentration en NaCl
+  - refroidissant la colonne
+  - ajoutant de la ninhydrine
+  - séchant la résine
+  bonne: 0
+  explication: Force ionique.
+  revoir: cours
+- question: La chromatographie d'échange d'ions est surtout…
+  choix:
+  - préparative
+  - analytique uniquement
+  - une coloration
+  - un dénombrement
+  bonne: 0
+  explication: Purification.
+  revoir: cours

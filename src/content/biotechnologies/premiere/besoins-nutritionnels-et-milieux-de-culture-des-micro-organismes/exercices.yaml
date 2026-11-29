@@ -1,0 +1,58 @@
+exercices:
+- titre: Type trophique
+  difficulte: 1
+  type: application
+  enonce: Une micro-algue pousse dans un milieu sans sucre, à la lumière, avec du CO₂. Quel est son type trophique ?
+  indice: Énergie et carbone.
+  etapes:
+  - type: methode
+    titre: Énergie
+    texte: 'Lumière : phototrophe.'
+  - type: methode
+    titre: Carbone
+    texte: 'CO₂ : autotrophe.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Photolithotrophe autotrophe.</mark>
+- titre: Lire une composition
+  difficulte: 2
+  type: methode
+  enonce: Une gélose contient peptones, mannitol, NaCl 75 g/L, rouge de phénol, agar. Identifie le rôle de chaque constituant.
+  indice: Sélection et orientation.
+  etapes:
+  - type: methode
+    titre: Nutritif
+    texte: Peptones.
+  - type: methode
+    titre: Sélectif
+    texte: 'NaCl 75 g/L : sélectionne les staphylocoques.'
+  - type: methode
+    titre: Orientation
+    texte: 'Mannitol + rouge de phénol : révèle la fermentation du mannitol.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Milieu sélectif et d'orientation des staphylocoques ; l'agar le solidifie.</mark>
+- titre: Paramètre de culture
+  difficulte: 2
+  type: application
+  enonce: Une souche pousse en surface et dans la profondeur d'une gélose en tube. Que conclure sur son rapport au dioxygène ?
+  indice: Avec et sans O₂.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Elle pousse avec O₂ (surface) et sans O₂ (profondeur).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle est aéro-anaérobie facultative.</mark>
+- titre: Milieu sélectif
+  difficulte: 2
+  type: piege
+  enonce: Un élève dit qu'une colonie qui pousse sur une gélose aux sels biliaires est forcément E. coli. Corrige.
+  indice: Ce que le milieu fait vraiment.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Les sels biliaires inhibent les Gram positifs, mais beaucoup de Gram négatifs différents poussent.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Le milieu sélectionne sans identifier : il faut d''autres caractères pour conclure.</mark>'

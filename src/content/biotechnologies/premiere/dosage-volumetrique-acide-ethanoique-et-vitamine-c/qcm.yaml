@@ -1,0 +1,37 @@
+questions:
+- question: La solution titrante est placée…
+  choix:
+  - dans la burette
+  - dans l'erlenmeyer
+  - dans la fiole jaugée
+  - dans le bécher de rinçage
+  bonne: 0
+  explication: Concentration connue.
+  revoir: cours
+- question: À l'équivalence d'une réaction mol à mol…
+  choix:
+  - C₁ × V₁ = C₂ × Véq
+  - V₁ = Véq
+  - C₁ = C₂
+  - le pH vaut toujours 7
+  bonne: 0
+  explication: Quantités égales.
+  revoir: cours
+- question: Dans le dosage de la vitamine C, le DCPIP…
+  choix:
+  - se décolore tant qu'il reste de la vitamine C
+  - colore la vitamine C en bleu
+  - est réduit par la soude
+  - n'est pas un oxydant
+  bonne: 0
+  explication: Réactif et indicateur.
+  revoir: cours
+- question: La phénolphtaléine est rose…
+  choix:
+  - en milieu basique
+  - en milieu acide
+  - en milieu neutre
+  - en présence de vitamine C
+  bonne: 0
+  explication: Virage après l'équivalence.
+  revoir: cours
