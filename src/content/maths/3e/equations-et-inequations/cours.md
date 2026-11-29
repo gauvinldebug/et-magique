@@ -80,6 +80,17 @@ $-2x < 6$ : on divise par $-2$, donc $x > -3$. On représente les solutions sur 
 3. **Résous**.
 4. **Vérifie** et **réponds** par une phrase.
 
+
+## Exemple guidé
+
+Résous l'inéquation $5 - 2x \ge 3x - 10$ et représente les solutions sur une droite graduée.
+
+1. **Regrouper les $x$** : on soustrait $3x$ aux deux membres, $5 - 5x \ge -10$.
+2. **Regrouper les nombres** : on soustrait 5, $-5x \ge -15$.
+3. **Diviser par un négatif** : on divise par $-5$ et **on change le sens** de l'inégalité, $x \le 3$.
+4. **Vérifier avec une valeur** : pour $x = 0$, $5 \ge -10$ est vrai, et $0 \le 3$ ; pour $x = 4$, $-3 \ge 2$ est faux.
+5. **Représenter** : <mark>les solutions sont tous les nombres inférieurs ou égaux à 3</mark>. Sur la droite, on hachure ce qui est à droite de 3 et on met un crochet tourné vers les solutions, car 3 est inclus.
+
 ## Retour au problème
 
 Soit $x$ le nombre de minutes. Le second forfait coûte $5 + 0{,}1x$. Le premier est plus avantageux quand $5 + 0{,}1x > 12$.

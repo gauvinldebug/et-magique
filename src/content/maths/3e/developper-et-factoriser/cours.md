@@ -78,6 +78,26 @@ $$A \times B = 0 \iff A = 0 \ \text{ou}\ B = 0.$$
 
 Exemple : $(\corange{x} - 2)(3\corange{x} + 9) = 0$ donne $\corange{x} = 2$ ou $\corange{x} = -3$.
 
+
+## Choisir entre développer et factoriser
+
+Les deux écritures sont égales, mais elles ne servent pas aux mêmes choses :
+
+- la forme **développée** sert à **comparer** ou **réduire**, et à calculer une image rapidement pour $x = 0$ ;
+- la forme **factorisée** sert à **résoudre** une équation, grâce au produit nul, et à étudier un **signe**.
+
+Avant de se lancer, on se demande donc : qu'est-ce qu'on veut faire de cette expression ?
+
+## Exemple guidé
+
+On donne $E = (2x + 3)^2 - 16$. Développe $E$, puis factorise-la, puis résous $E = 0$.
+
+1. **Développer** avec $(a + b)^2 = a^2 + 2ab + b^2$ : $(2x + 3)^2 = 4x^2 + 12x + 9$, donc $E = 4x^2 + 12x - 7$.
+2. **Repérer** une différence de deux carrés : $16 = 4^2$, donc $E = (2x + 3)^2 - 4^2$.
+3. **Factoriser** avec $a^2 - b^2 = (a - b)(a + b)$ : $E = (2x + 3 - 4)(2x + 3 + 4) = (2x - 1)(2x + 7)$.
+4. **Produit nul** : $2x - 1 = 0$ ou $2x + 7 = 0$, soit $x = \frac{1}{2}$ ou $x = -\frac{7}{2}$.
+5. **Vérifier** en redéveloppant : $(2x - 1)(2x + 7) = 4x^2 + 14x - 2x - 7 = 4x^2 + 12x - 7$. <mark>Les solutions sont $\frac{1}{2}$ et $-\frac{7}{2}$.</mark>
+
 ## Retour au problème
 
 On note $\corange{x}$ le côté de départ. Nouvelle aire moins ancienne aire :
@@ -89,3 +109,11 @@ $$
 $6\corange{x} + 9 = 45 \iff 6\corange{x} = 36 \iff \corange{x} = 6$. <mark>Le carré mesurait 6 cm de côté</mark>.
 
 Au lycée, on va plus loin avec le [calcul littéral de Seconde](/maths/seconde/calcul-litteral/cours/).
+
+## Les pièges
+
+- **Oublier le double produit** : $(x + 3)^2 = x^2 + 6x + 9$, pas $x^2 + 9$.
+- **Mal placer les signes** dans $(a - b)^2 = a^2 - 2ab + b^2$ : le dernier terme est **positif**.
+- **Utiliser le produit nul sur une forme développée** : il faut un **produit égal à 0**.
+- **Oublier une solution** : une équation produit nul à deux facteurs a en général deux solutions.
+- **Ne pas vérifier** : redévelopper une factorisation prend dix secondes.

@@ -65,6 +65,17 @@ Diagramme en barres, histogramme, diagramme circulaire : lis toujours le **titre
 
 On compare d'abord les **indicateurs de position** (moyenne, médiane), puis la **dispersion** (étendue). Deux séries de même moyenne peuvent être très différentes.
 
+
+## Exemple guidé
+
+Voici les notes d'un groupe : 8 ; 12 ; 15 ; 9 ; 12 ; 17 ; 11 ; 14 ; 6 ; 12. Calcule la moyenne, la médiane et l'étendue.
+
+1. **Ranger** : 6 ; 8 ; 9 ; 11 ; 12 ; 12 ; 12 ; 14 ; 15 ; 17. L'effectif est 10.
+2. **Moyenne** : la somme vaut 116, donc la moyenne est $116 \div 10 = 11{,}6$.
+3. **Médiane** : 10 est pair, on prend la moyenne des 5e et 6e valeurs, $\frac{12 + 12}{2} = 12$.
+4. **Étendue** : $17 - 6 = 11$.
+5. **Interpréter** : <mark>au moins la moitié du groupe a 12 ou plus</mark>, la moyenne est un peu tirée vers le bas par le 6.
+
 ## Retour au problème
 
 **3eA** (9 élèves) : moyenne $\dfrac{138}{9} \approx 15{,}3$ min ; médiane (5e valeur) 15 min ; étendue $22 - 12 = 10$ min.
