@@ -1,0 +1,55 @@
+questions:
+- question: 'Un octet contient :'
+  choix:
+  - 8 bits
+  - 10 bits
+  - 2 bits
+  - 1 024 bits
+  bonne: 0
+  explication: Il peut prendre 256 valeurs.
+  revoir: cours
+- question: 'Un protocole de communication est :'
+  choix:
+  - un ensemble de règles communes
+  - un câble
+  - un capteur
+  - une adresse
+  bonne: 0
+  explication: Il fixe format, vitesse, ordre de parole.
+  revoir: cours
+- question: 'L''encapsulation consiste à :'
+  choix:
+  - ajouter un en-tête à chaque couche
+  - compresser les données
+  - chiffrer les données
+  - supprimer les erreurs
+  bonne: 0
+  explication: Comme une lettre dans une enveloppe, dans un colis.
+  revoir: cours
+- question: 'Le débit utile est :'
+  choix:
+  - plus petit que le débit maximal
+  - égal au débit maximal
+  - plus grand que le débit maximal
+  - sans rapport
+  bonne: 0
+  explication: Les bits de contrôle ne sont pas des données.
+  revoir: cours
+- question: 'Le réseau adapté à un capteur sur pile à plusieurs kilomètres :'
+  choix:
+  - LoRa
+  - Wi-Fi
+  - USB
+  - Bluetooth
+  bonne: 0
+  explication: Longue portée, faible consommation.
+  revoir: cours
+- question: 'Un signal logique :'
+  choix:
+  - ne prend que deux valeurs
+  - varie de façon continue
+  - est toujours sans fil
+  - est une trame
+  bonne: 0
+  explication: 0 ou 1.
+  revoir: cours

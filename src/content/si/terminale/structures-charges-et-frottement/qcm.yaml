@@ -1,0 +1,55 @@
+questions:
+- question: 'Le poids propre d''un pont est une charge :'
+  choix:
+  - permanente
+  - d'exploitation
+  - climatique
+  - dynamique
+  bonne: 0
+  explication: Toujours présente.
+  revoir: cours
+- question: 'Une charge de 500 N/m sur 4 m équivaut à :'
+  choix:
+  - 2 000 N au milieu
+  - 500 N au milieu
+  - 2 000 N à l'extrémité
+  - 125 N
+  bonne: 0
+  explication: $F = qL$, au milieu.
+  revoir: cours
+- question: 'À l''équilibre, la somme des moments :'
+  choix:
+  - est nulle par rapport à tout point
+  - est égale au poids
+  - dépend du point choisi pour être nulle
+  - est toujours positive
+  bonne: 0
+  explication: C'est la deuxième équation du PFS.
+  revoir: cours
+- question: 'En glissement, la loi de Coulomb donne :'
+  choix:
+  - $T = fN$
+  - $T < fN$
+  - $T = 0$
+  - $N = fT$
+  bonne: 0
+  explication: $T$ atteint sa valeur limite.
+  revoir: cours
+- question: 'Un objet sur un plan incliné reste immobile si :'
+  choix:
+  - $\tan \alpha \leq f$
+  - $\tan \alpha > f$
+  - $\alpha > 45°$
+  - $f = 0$
+  bonne: 0
+  explication: Condition d'adhérence.
+  revoir: cours
+- question: 'Le frottement visqueux est :'
+  choix:
+  - proportionnel à la vitesse
+  - constant
+  - nul en mouvement
+  - proportionnel au poids
+  bonne: 0
+  explication: $F = kv$.
+  revoir: cours

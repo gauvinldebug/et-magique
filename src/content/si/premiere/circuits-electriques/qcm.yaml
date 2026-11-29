@@ -1,0 +1,55 @@
+questions:
+- question: Que dit la loi des nœuds ?
+  choix:
+  - La somme des courants entrants égale celle des sortants
+  - La somme des tensions d'une maille est nulle
+  - $U = RI$
+  - La tension est la même partout
+  bonne: 0
+  explication: Les charges ne s'accumulent pas à un nœud.
+  revoir: cours
+- question: 'Deux dipôles en dérivation ont :'
+  choix:
+  - la même tension
+  - le même courant
+  - la même résistance
+  - la même puissance
+  bonne: 0
+  explication: Ils sont branchés entre les deux mêmes points.
+  revoir: cours
+- question: Que vaut la résistance équivalente de deux résistances de 20 Ω en dérivation ?
+  choix:
+  - 10 Ω
+  - 40 Ω
+  - 20 Ω
+  - 400 Ω
+  bonne: 0
+  explication: 'Produit sur somme : 400 / 40 = 10 Ω.'
+  revoir: cours
+- question: 'En régime continu établi, un condensateur se comporte comme :'
+  choix:
+  - un interrupteur ouvert
+  - un fil
+  - une résistance nulle
+  - une source de courant
+  bonne: 0
+  explication: Il bloque le courant continu une fois chargé.
+  revoir: cours
+- question: 'Le transistor utilisé en commutation sert à :'
+  choix:
+  - piloter un circuit de puissance par un petit signal
+  - stocker l'énergie
+  - mesurer une tension
+  - redresser le courant
+  bonne: 0
+  explication: C'est un interrupteur commandé.
+  revoir: cours
+- question: 'La tension efficace d''une sinusoïde d''amplitude 10 V vaut environ :'
+  choix:
+  - 7,1 V
+  - 10 V
+  - 14,1 V
+  - 5 V
+  bonne: 0
+  explication: $10/\sqrt{2} \approx 7{,}1$ V.
+  revoir: cours

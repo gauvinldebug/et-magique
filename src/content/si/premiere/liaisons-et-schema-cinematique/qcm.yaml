@@ -1,0 +1,55 @@
+questions:
+- question: 'Une classe d''équivalence regroupe :'
+  choix:
+  - des pièces sans mouvement relatif
+  - toutes les pièces mobiles
+  - les pièces de même matière
+  - les liaisons d'un mécanisme
+  bonne: 0
+  explication: Elles bougent ensemble.
+  revoir: cours
+- question: Combien de mouvements une pivot autorise-t-elle ?
+  choix:
+  - '1'
+  - '2'
+  - '3'
+  - '5'
+  bonne: 0
+  explication: Une seule rotation autour de son axe.
+  revoir: cours
+- question: 'La tige d''un vérin dans son corps forme une liaison :'
+  choix:
+  - pivot glissant
+  - pivot
+  - encastrement
+  - rotule
+  bonne: 0
+  explication: Elle peut coulisser et tourner sur elle-même.
+  revoir: cours
+- question: 'Une pivot d''axe $x$ ne transmet pas :'
+  choix:
+  - de moment autour de $x$
+  - de force selon $x$
+  - de force selon $y$
+  - de moment autour de $y$
+  bonne: 0
+  explication: Elle laisse tourner autour de $x$.
+  revoir: cours
+- question: 'Un graphe des liaisons qui forme une boucle décrit :'
+  choix:
+  - une chaîne fermée
+  - une chaîne ouverte
+  - un encastrement
+  - un mécanisme sans liaison
+  bonne: 0
+  explication: Les mouvements sont alors liés.
+  revoir: cours
+- question: 'La modélisation plane est possible quand :'
+  choix:
+  - tous les mouvements ont lieu dans un même plan
+  - le mécanisme est fixe
+  - les pièces sont déformables
+  - il y a des frottements
+  bonne: 0
+  explication: Il faut aussi une symétrie adaptée.
+  revoir: cours

@@ -1,0 +1,70 @@
+exercices:
+- titre: Bits et octets
+  difficulte: 1
+  type: application
+  enonce: Un fichier de mesures fait 2 Mo. Combien de bits contient-il ? (On prendra 1 Mo = 1 000 000 octets.)
+  indice: 1 octet = 8 bits.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $2\,000\,000 \times 8 = 16\,000\,000$ bits.
+  - type: conc
+    titre: Réponse
+    texte: <mark>16 millions de bits, soit 16 Mbit.</mark>
+- titre: Durée de transmission
+  difficulte: 2
+  type: methode
+  enonce: Combien de temps faut-il pour envoyer 16 Mbit sur une liaison à 4 Mbit/s, si l'on néglige les bits de contrôle ?
+  indice: $t = \text{bits}/D$.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $t = \dfrac{16}{4} = 4$ s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>4 secondes.</mark>
+- titre: Débit utile
+  difficulte: 2
+  type: application
+  enonce: Une trame de 64 octets contient 48 octets de données. Le débit maximal vaut 1 Mbit/s. Calcule le débit utile.
+  indice: Rapport données / trame.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $1 \times \dfrac{48}{64} = 0{,}75$ Mbit/s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>750 kbit/s.</mark>
+- titre: Mbit ou Mo
+  difficulte: 2
+  type: piege
+  enonce: Une box annonce 100 Mbit/s. Un élève pense télécharger 100 Mo en une seconde. A-t-il raison ?
+  indice: Attention à l'unité.
+  etapes:
+  - type: piege
+    titre: Le piège
+    texte: 'Mbit et Mo ne sont pas la même unité : 1 octet = 8 bits.'
+  - type: calcul
+    titre: Calcul
+    texte: $100 / 8 = 12{,}5$ Mo/s au mieux, encore moins en débit utile.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : au maximum 12,5 Mo par seconde.</mark>'
+- titre: Choisir un réseau
+  difficulte: 3
+  type: bac
+  enonce: Un agriculteur veut installer des capteurs d'humidité dans des parcelles situées à 3 km de la ferme. Chaque capteur envoie une mesure de 10 octets toutes les 15 minutes et doit tenir un an sur pile. Faut-il du Wi-Fi ou du LoRa ? Justifie avec la quantité de données.
+  indice: Débit nécessaire, portée, consommation.
+  etapes:
+  - type: calcul
+    titre: Données
+    texte: '10 octets toutes les 15 min, soit 80 bits par quart d''heure : un débit minuscule.'
+  - type: methode
+    titre: Portée
+    texte: Le Wi-Fi porte quelques dizaines de mètres, LoRa plusieurs kilomètres.
+  - type: methode
+    titre: Énergie
+    texte: LoRa consomme très peu, le Wi-Fi viderait la pile vite.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>LoRa : faible débit suffisant, longue portée, faible consommation.</mark>'

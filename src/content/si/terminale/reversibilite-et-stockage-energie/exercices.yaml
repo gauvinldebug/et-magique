@@ -1,0 +1,73 @@
+exercices:
+- titre: Moteur ou générateur
+  difficulte: 1
+  type: application
+  enonce: Un moteur tourne à 100 rad/s. Il fournit un couple de 5 N·m dans le sens de rotation, puis la charge lui impose un couple de −5 N·m. Dans chaque cas, calcule la puissance et dis s'il est moteur ou générateur.
+  indice: $P = C\omega$.
+  etapes:
+  - type: calcul
+    titre: Cas 1
+    texte: '$P = 5 \times 100 = 500$ W > 0 : moteur.'
+  - type: calcul
+    titre: Cas 2
+    texte: '$P = -5 \times 100 = -500$ W < 0 : générateur.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Moteur à +500 W, puis générateur à −500 W.</mark>
+- titre: Rendement global
+  difficulte: 2
+  type: methode
+  enonce: Une chaîne comporte un convertisseur (0,95), un moteur (0,85) et un réducteur (0,9). Calcule le rendement global et la puissance utile pour 1 000 W absorbés.
+  indice: Multiplie les rendements.
+  etapes:
+  - type: calcul
+    titre: Rendement
+    texte: $0{,}95 \times 0{,}85 \times 0{,}9 \approx 0{,}73$.
+  - type: calcul
+    titre: Puissance
+    texte: $0{,}73 \times 1\,000 \approx 730$ W.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 73 %, soit 730 W utiles.</mark>
+- titre: Énergie potentielle
+  difficulte: 2
+  type: application
+  enonce: Un ascenseur de 800 kg descend de 30 m. Calcule l'énergie potentielle libérée ($g = 9{,}81$ N/kg).
+  indice: $E_p = mgh$.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $800 \times 9{,}81 \times 30 \approx 235\,000$ J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 235 kJ, récupérables si la chaîne est réversible.</mark>
+- titre: Portail poussé
+  difficulte: 2
+  type: piege
+  enonce: Un portail motorisé par un réducteur roue et vis sans fin ne bouge pas quand on le pousse à la main, moteur coupé. Est-ce une panne ?
+  indice: Que sait-on de ce réducteur ?
+  etapes:
+  - type: piege
+    titre: Le piège
+    texte: 'Ce réducteur est souvent irréversible : la roue ne peut pas entraîner la vis.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : c''est voulu, le portail reste fermé sans frein ni verrou.</mark>'
+- titre: Choisir un stockage
+  difficulte: 3
+  type: bac
+  enonce: Un bus électrique s'arrête toutes les 400 m. À chaque freinage, il faut absorber 1 MJ en 10 s. Calcule la puissance de recharge. Explique pourquoi on ajoute des supercondensateurs à la batterie.
+  indice: $P = E / t$.
+  etapes:
+  - type: calcul
+    titre: Puissance
+    texte: $P = \dfrac{10^6}{10} = 100\,000$ W, soit 100 kW.
+  - type: methode
+    titre: Batterie
+    texte: 'Une batterie encaisse mal des pics de puissance répétés : échauffement, usure.'
+  - type: methode
+    titre: Supercondensateur
+    texte: Il accepte des charges très rapides et un très grand nombre de cycles, puis restitue l'énergie au démarrage suivant.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>100 kW pendant 10 s : les supercondensateurs absorbent ces pics, la batterie fournit l''énergie de fond.</mark>'

@@ -11,6 +11,7 @@ pdf:
   cours: /pdf/si/terminale/information-numerique-cours.pdf
   fiche: /pdf/si/terminale/information-numerique-fiche.pdf
   exercices: /pdf/si/terminale/information-numerique-exercices.pdf
+suivant: internet-des-objets-et-reseaux
 ---
 
 ## Le problème

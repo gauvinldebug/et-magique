@@ -1,0 +1,70 @@
+exercices:
+- titre: Client ou serveur
+  difficulte: 1
+  type: application
+  enonce: Dans chaque cas, qui est le client et qui est le serveur ? Ton téléphone affiche la météo d'un site web ; une ampoule connectée reçoit l'ordre de s'allumer depuis ton téléphone sur le Wi-Fi de la maison.
+  indice: Qui pose la question ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Météo : le téléphone demande, le site répond. Ampoule : le téléphone envoie la requête, l''ampoule la traite.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le téléphone est client les deux fois ; le site web, puis l'ampoule, sont serveurs.</mark>
+- titre: Durée d'envoi
+  difficulte: 2
+  type: methode
+  enonce: Une caméra envoie une image de 400 ko par Wi-Fi à 20 Mbit/s. Calcule la durée d'envoi.
+  indice: Convertis en bits.
+  etapes:
+  - type: calcul
+    titre: Bits
+    texte: $400\,000 \times 8 = 3\,200\,000$ bits.
+  - type: calcul
+    titre: Durée
+    texte: $t = \dfrac{3{,}2 \times 10^6}{20 \times 10^6} = 0{,}16$ s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,16 s.</mark>
+- titre: Rôle de la passerelle
+  difficulte: 2
+  type: application
+  enonce: Explique pourquoi un réseau de capteurs LoRa dans un vignoble a besoin d'une passerelle.
+  indice: LoRa et Internet parlent-ils le même langage ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Les capteurs émettent en LoRa, Internet fonctionne avec d'autres protocoles et supports.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La passerelle reçoit les trames LoRa et les retransmet sur Internet vers le serveur.</mark>
+- titre: Wi-Fi partout ?
+  difficulte: 2
+  type: piege
+  enonce: Un élève propose d'équiper des capteurs de niveau d'eau, placés le long d'une rivière sur 5 km et alimentés par pile, d'une liaison Wi-Fi. Qu'en penses-tu ?
+  indice: Portée et énergie.
+  etapes:
+  - type: piege
+    titre: Le piège
+    texte: Le Wi-Fi porte à quelques dizaines de mètres et vide vite une pile.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Mauvais choix : il faut un réseau longue portée et sobre comme LoRa.</mark>'
+- titre: Modulation
+  difficulte: 3
+  type: bac
+  enonce: On transmet la suite de bits 1 0 1 1. Décris l'allure de l'onde en modulation d'amplitude, puis en modulation de fréquence. Laquelle résiste le mieux à un parasite qui augmente brièvement l'amplitude du signal ?
+  indice: Qu'est-ce qui porte l'information dans chaque cas ?
+  etapes:
+  - type: methode
+    titre: ASK
+    texte: 'Quatre intervalles : grande amplitude, petite, grande, grande ; la fréquence reste fixe.'
+  - type: methode
+    titre: FSK
+    texte: Amplitude constante ; fréquence haute, basse, haute, haute.
+  - type: methode
+    titre: Parasite
+    texte: En ASK, une hausse d'amplitude peut transformer un 0 en 1. En FSK, l'information est dans la fréquence, que le parasite ne change pas.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La modulation de fréquence est la plus robuste.</mark>

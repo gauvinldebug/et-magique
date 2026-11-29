@@ -1,0 +1,76 @@
+exercices:
+- titre: Loi des nœuds
+  difficulte: 1
+  type: application
+  enonce: À un nœud arrivent $I_1 = 3$ A et $I_2 = 1{,}5$ A. Deux branches en partent ; l'une est parcourue par $I_3 = 2$ A. Calcule $I_4$.
+  indice: Tout ce qui arrive repart.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $I_4 = I_1 + I_2 - I_3 = 3 + 1{,}5 - 2 = 2{,}5$ A.
+  - type: conc
+    titre: Réponse
+    texte: <mark>$I_4 = 2{,}5$ A.</mark>
+- titre: Loi des mailles
+  difficulte: 2
+  type: methode
+  enonce: Une batterie de 24 V alimente en série un moteur et une résistance de protection. La tension aux bornes de la résistance vaut 4 V. Quelle est la tension aux bornes du moteur ?
+  indice: Fais le tour de la maille.
+  etapes:
+  - type: methode
+    titre: Maille
+    texte: 'En série, les tensions des récepteurs s''additionnent pour égaler celle du générateur : $24 = U_M + 4$.'
+  - type: calcul
+    titre: Calcul
+    texte: $U_M = 24 - 4 = 20$ V.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le moteur reçoit 20 V.</mark>
+- titre: Résistance équivalente
+  difficulte: 2
+  type: application
+  enonce: Calcule la résistance équivalente de $R_1 = 10\ \Omega$ et $R_2 = 40\ \Omega$ en série, puis en dérivation.
+  indice: 'En dérivation : produit sur somme.'
+  etapes:
+  - type: calcul
+    titre: Série
+    texte: $10 + 40 = 50\ \Omega$.
+  - type: calcul
+    titre: Dérivation
+    texte: $\dfrac{10 \times 40}{10 + 40} = \dfrac{400}{50} = 8\ \Omega$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>50 Ω en série, 8 Ω en dérivation.</mark>
+- titre: Valeur efficace
+  difficulte: 2
+  type: piege
+  enonce: Un élève affirme que la tension du secteur ne dépasse jamais 230 V. Qu'en penses-tu ? Calcule l'amplitude.
+  indice: 230 V est-elle une valeur maximale ?
+  etapes:
+  - type: piege
+    titre: Le piège
+    texte: 230 V est la valeur efficace, pas la valeur maximale.
+  - type: calcul
+    titre: Amplitude
+    texte: $U_{\max} = 230 \times \sqrt{2} \approx 325$ V.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Il se trompe : la tension monte jusqu''à environ 325 V.</mark>'
+- titre: Commande d'un moteur
+  difficulte: 3
+  type: bac
+  enonce: Un moteur de 12 V, 36 W est commandé par un transistor considéré comme un interrupteur parfait, lui-même piloté par une carte microcontrôleur. Calcule le courant du moteur et la puissance perdue dans le transistor fermé. Pourquoi utilise-t-on un transistor plutôt que de brancher le moteur sur la carte ?
+  indice: 'Interrupteur parfait fermé : tension nulle.'
+  etapes:
+  - type: calcul
+    titre: Courant
+    texte: $I = \dfrac{P}{U} = \dfrac{36}{12} = 3$ A.
+  - type: methode
+    titre: Pertes
+    texte: 'Fermé, l''interrupteur parfait a une tension nulle : $P = 0 \times 3 = 0$ W.'
+  - type: methode
+    titre: Rôle
+    texte: 'Une sortie de carte ne fournit que quelques dizaines de milliampères : le transistor permet à un petit signal de commande de piloter un fort courant de puissance.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>3 A, aucune perte dans le modèle parfait ; le transistor sépare la commande (information) de la puissance.</mark>

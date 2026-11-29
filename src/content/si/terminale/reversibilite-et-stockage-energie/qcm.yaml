@@ -1,0 +1,55 @@
+questions:
+- question: 'Une puissance négative sur l''arbre d''un moteur indique :'
+  choix:
+  - un fonctionnement en générateur
+  - une panne
+  - un rendement nul
+  - un fonctionnement moteur
+  bonne: 0
+  explication: L'énergie remonte vers la source.
+  revoir: cours
+- question: 'Un constituant souvent irréversible :'
+  choix:
+  - roue et vis sans fin
+  - engrenage droit
+  - poulie-courroie
+  - moteur à courant continu
+  bonne: 0
+  explication: La roue ne peut pas entraîner la vis.
+  revoir: cours
+- question: 'Le rendement d''une chaîne de trois constituants à 0,9 vaut environ :'
+  choix:
+  - 0,73
+  - 2,7
+  - 0,9
+  - 0,3
+  bonne: 0
+  explication: $0{,}9^3 \approx 0{,}73$.
+  revoir: cours
+- question: 'L''énergie cinétique d''un véhicule de 1 000 kg à 10 m/s vaut :'
+  choix:
+  - 50 kJ
+  - 100 kJ
+  - 10 kJ
+  - 5 kJ
+  bonne: 0
+  explication: $\frac{1}{2} \times 1\,000 \times 100$.
+  revoir: cours
+- question: 'Le supercondensateur se distingue par :'
+  choix:
+  - des charges et décharges très rapides
+  - une énergie stockée très grande
+  - une forme chimique
+  - l'absence de cycles
+  bonne: 0
+  explication: Il encaisse les pics de puissance.
+  revoir: cours
+- question: 'Pour récupérer l''énergie au freinage, il faut :'
+  choix:
+  - que tous les constituants soient réversibles
+  - seulement un moteur
+  - une diode
+  - un réducteur irréversible
+  bonne: 0
+  explication: Un seul maillon irréversible bloque la chaîne.
+  revoir: cours

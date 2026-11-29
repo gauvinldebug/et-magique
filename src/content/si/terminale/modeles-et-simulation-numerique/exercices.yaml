@@ -1,0 +1,73 @@
+exercices:
+- titre: Identifier un modèle
+  difficulte: 1
+  type: application
+  enonce: 'Quel modèle (gain pur, intégrateur, dérivateur) relie : la vitesse de sortie d''un réducteur à sa vitesse d''entrée ; la position d''un chariot à sa vitesse ; la tension d''une bobine au courant ?'
+  indice: Proportionnel, cumul ou variation ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Réducteur : proportionnel. Position : cumul de la vitesse. Bobine : $u = L\,di/dt$.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Gain pur, intégrateur, dérivateur.</mark>
+- titre: Premier ordre
+  difficulte: 2
+  type: methode
+  enonce: Un four se comporte comme un premier ordre de constante de temps 8 min. On le règle pour atteindre 200 °C depuis 20 °C. Quelle température à $t = 8$ min ? Au bout de combien de temps est-on à 5 % de la valeur finale ?
+  indice: 63 % de l'écart à combler.
+  etapes:
+  - type: calcul
+    titre: À $\tau$
+    texte: $20 + 0{,}63 \times 180 \approx 133$ °C.
+  - type: calcul
+    titre: Temps de réponse
+    texte: $3\tau = 24$ min.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 133 °C à 8 min, et à 5 % près au bout de 24 min.</mark>
+- titre: Euler à la main
+  difficulte: 2
+  type: application
+  enonce: On a $\dfrac{ds}{dt} = 2$, $s(0) = 1$, pas $\Delta t = 0{,}5$. Calcule $s(0{,}5)$ et $s(1)$ par la méthode d'Euler.
+  indice: Chaque pas ajoute $\Delta t \times 2$.
+  etapes:
+  - type: calcul
+    titre: Premier pas
+    texte: $s(0{,}5) = 1 + 0{,}5 \times 2 = 2$.
+  - type: calcul
+    titre: Deuxième pas
+    texte: $s(1) = 2 + 0{,}5 \times 2 = 3$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 puis 3 (ici exact, car la pente est constante).</mark>
+- titre: Pas trop grand
+  difficulte: 2
+  type: piege
+  enonce: Pour simuler un moteur de constante de temps 0,05 s, un élève choisit un pas de calcul de 0,1 s. Que risque-t-il ?
+  indice: Compare le pas et $\tau$.
+  etapes:
+  - type: piege
+    titre: Le piège
+    texte: 'Le pas est deux fois plus grand que la constante de temps : tout le démarrage tient en moins d''un pas.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La courbe sera fausse ou instable ; il faut un pas de 0,005 s ou moins.</mark>
+- titre: Valider un monte-charge
+  difficulte: 3
+  type: bac
+  enonce: La simulation d'un monte-charge donne une vitesse de montée de 0,50 m/s et un courant de démarrage de 18 A. Les mesures donnent 0,46 m/s et 25 A. Le cahier des charges admet 10 % d'écart. Le modèle est-il validé ? Propose une explication.
+  indice: Calcule chaque écart par rapport à la mesure.
+  etapes:
+  - type: calcul
+    titre: Vitesse
+    texte: '$\dfrac{|0{,}50 - 0{,}46|}{0{,}46} \approx 8{,}7\ \%$ : acceptable.'
+  - type: calcul
+    titre: Courant
+    texte: '$\dfrac{|18 - 25|}{25} = 28\ \%$ : trop grand.'
+  - type: methode
+    titre: Cause
+    texte: 'Le modèle sous-estime l''effort au démarrage : frottement d''adhérence des guides, inertie du câble et du treuil négligée.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Validé pour la vitesse, pas pour le courant de démarrage : il faut ajouter l''inertie et le frottement au démarrage, puis resimuler.</mark>'

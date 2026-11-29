@@ -1,0 +1,67 @@
+exercices:
+- titre: Lire un programme
+  difficulte: 1
+  type: application
+  enonce: Dans le programme du cours, que fait le robot si la distance mesurée vaut 15 cm ? Et 40 cm ?
+  indice: Regarde la condition.
+  etapes:
+  - type: methode
+    titre: Lecture
+    texte: '15 < 20 : condition vraie, le moteur s''arrête. 40 ≥ 20 : on avance à la vitesse 50.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>À 15 cm il s'arrête, à 40 cm il avance.</mark>
+- titre: Taux de réussite
+  difficulte: 2
+  type: methode
+  enonce: Un modèle de reconnaissance de feuilles malades est testé sur 250 images ; il en classe correctement 215. Calcule son taux de réussite.
+  indice: Bonnes réponses / total.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $\dfrac{215}{250} = 0{,}86$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>86 %.</mark>
+- titre: Apprentissage ou règles
+  difficulte: 2
+  type: application
+  enonce: Pour chaque cas, faut-il plutôt un moteur d'inférence ou un apprentissage automatique ? Déclencher le chauffage si la température est inférieure à 19 °C et que quelqu'un est présent ; reconnaître une espèce d'oiseau sur une photo.
+  indice: La règle est-elle simple à écrire ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le chauffage obéit à une règle claire. Reconnaître un oiseau sur une image est trop complexe à décrire par des règles.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Moteur d'inférence pour le chauffage, apprentissage pour l'oiseau.</mark>
+- titre: Score trompeur
+  difficulte: 2
+  type: piege
+  enonce: Une équipe annonce 100 % de réussite pour son IA. Elle l'a testée sur les mêmes images que celles de l'entraînement. Que penser de ce résultat ?
+  indice: Le modèle a-t-il vu ces images ?
+  etapes:
+  - type: piege
+    titre: Le piège
+    texte: 'Le modèle connaît déjà ces images : le score ne mesure pas sa capacité à généraliser.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Résultat sans valeur : il faut tester sur des images nouvelles.</mark>'
+- titre: Interface d'une serre
+  difficulte: 3
+  type: bac
+  enonce: 'Une application de téléphone pilote une serre : un bouton « Arroser », un curseur pour régler la température de consigne, et une alerte quand l''humidité dépasse 90 %. Décris l''organisation événementielle du programme et propose les fonctions à écrire.'
+  indice: Une fonction par événement.
+  etapes:
+  - type: methode
+    titre: Événements
+    texte: Clic sur Arroser, déplacement du curseur, réception d'une mesure d'humidité.
+  - type: methode
+    titre: Fonctions
+    texte: '`clic_arroser()` ouvre la vanne ; `curseur_change(valeur)` met à jour la consigne ; `mesure_recue(h)` affiche une alerte si $h > 90$.'
+  - type: methode
+    titre: Lisibilité
+    texte: Chaque fonction est documentée par un commentaire.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois événements, trois fonctions de rappel ; la boucle d'attente est gérée par l'interface.</mark>
