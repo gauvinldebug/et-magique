@@ -1194,6 +1194,12 @@ html:not(.profil-tout) .hors-profil { display: none !important; }
 .dos-affiches .poster-forme { min-height: 110px; }
 .dos-affiches .poster b { font-size: clamp(2.2rem, 3.4vw, 3rem); }
 .dos-affiches .poster span { font-size: .95rem; }
+/* Page Toutes les matières : rangées pleines sur ordinateur (4 affiches sur 4 colonnes, 6 sur 3). */
+@media (min-width: 761px) {
+  .dos-panneau .dos-affiches:has(> li:nth-child(4):last-child) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .dos-panneau .dos-affiches:has(> li:nth-child(6):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .dos-panneau .dos-affiches:has(> li:nth-child(6):last-child) .poster { min-height: 210px; }
+}
 .dos-puces { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .dos-puce { display: inline-flex; align-items: center; gap: 8px; min-height: 42px; padding: 4px 14px 4px 5px; border: 2px solid var(--trait); border-radius: 999px; color: var(--encre); text-decoration: none; font-weight: 600; font-size: .95rem; }
 .dos-puce .gbar-mini { width: 30px; height: 30px; border-radius: 50%; }

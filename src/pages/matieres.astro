@@ -21,12 +21,17 @@ const DOSSIERS = [
   { id: 'pro', nom: 'Voie professionnelle', bientot: true, texte: 'les enseignements généraux du bac pro arriveront plus tard.' },
   { id: 'agricole', nom: 'Lycée agricole', bientot: true, texte: 'la biologie-écologie et les matières des lycées agricoles arriveront plus tard.' },
 ];
-const college = { actives: MATIERES.filter((m) => m.active && a(m, NIV_COLLEGE)), bientot: MATIERES.filter((m) => !m.active && a(m, NIV_COLLEGE)) };
-const lycee = { actives: MATIERES.filter((m) => m.active && m.specialite), bientot: MATIERES.filter((m) => !m.active && m.specialite) };
-const SECONDE = MATIERES.filter((m) => m.active && m.specialite && (m.niveaux ?? TOUS).includes('seconde'));
-const troncActives = MATIERES.filter((m) => m.active && !m.specialite && a(m, ['seconde', 'premiere', 'terminale']));
-const tronc = MATIERES.filter((m) => !m.active && !m.specialite && a(m, ['seconde', 'premiere', 'terminale']));
 const nbDans = (slug: string, niv: string[]) => publies.filter((c) => c.matiere === slug && niv.includes(c.niveau)).length;
+// Grandes affiches pour les matières les plus suivies. Les autres matières en ligne passent en petites pastilles :
+// la page reste légère, surtout sur téléphone.
+const GRANDES = new Set(['maths', 'francais', 'histoire', 'anglais', 'physique', 'svt', 'ses', 'hggsp', 'nsi', 'philosophie']);
+const enLigne = (m: (typeof MATIERES)[number], niv: string[]) => m.active && nbDans(m.slug, niv) > 0;
+const college = { actives: MATIERES.filter((m) => m.active && a(m, NIV_COLLEGE) && GRANDES.has(m.slug)), autres: MATIERES.filter((m) => !GRANDES.has(m.slug) && enLigne(m, NIV_COLLEGE)), bientot: MATIERES.filter((m) => a(m, NIV_COLLEGE) && (!m.active || (!GRANDES.has(m.slug) && !enLigne(m, NIV_COLLEGE)))) };
+const lycee = { actives: MATIERES.filter((m) => m.active && m.specialite && GRANDES.has(m.slug)), autres: MATIERES.filter((m) => m.specialite && !GRANDES.has(m.slug) && enLigne(m, NIV_SPE)), bientot: MATIERES.filter((m) => m.specialite && (!m.active || (!GRANDES.has(m.slug) && !enLigne(m, NIV_SPE)))) };
+const SECONDE = MATIERES.filter((m) => m.active && m.specialite && (m.niveaux ?? TOUS).includes('seconde'));
+const troncActives = MATIERES.filter((m) => m.active && !m.specialite && a(m, ['seconde', 'premiere', 'terminale']) && GRANDES.has(m.slug));
+const troncAutres = MATIERES.filter((m) => !m.specialite && !GRANDES.has(m.slug) && enLigne(m, NIV_LYCEE));
+const tronc = MATIERES.filter((m) => !m.specialite && a(m, ['seconde', 'premiere', 'terminale']) && (!m.active || (!GRANDES.has(m.slug) && !enLigne(m, NIV_LYCEE))));
 const texte = (m: (typeof MATIERES)[number], niv: string[], plage: string) => `${nbDans(m.slug, niv)} chapitres, ${m.slug === 'technologie' ? 'de la 5e à la 3e' : plage}`;
 
 ---
@@ -45,18 +50,20 @@ const texte = (m: (typeof MATIERES)[number], niv: string[], plage: string) => `$
 
           <div class="dos-panneau" role="tabpanel" id="dos-college" aria-labelledby="dos-t-college" data-panneau="college" data-profil-groupe hidden>
             <ul class="dos-affiches">{college.actives.map((m, i) => <DosPoster slug={m.slug} nom={m.nom} i={i} texte={texte(m, NIV_COLLEGE, 'de la 6e à la 3e')} />)}</ul>
-            <p class="dos-k">Bientôt</p>
-            <ul class="dos-puces">{college.bientot.map((m) => <DosPuce slug={m.slug} nom={m.nom} />)}</ul>
+            {college.autres.length > 0 && <ul class="dos-puces dos-autres">{college.autres.map((m) => <DosPuce slug={m.slug} nom={m.nom} href={`/${m.slug}/`} />)}</ul>}
+            {college.bientot.length > 0 && <p class="dos-k">Bientôt</p>}
+            {college.bientot.length > 0 && <ul class="dos-puces">{college.bientot.map((m) => <DosPuce slug={m.slug} nom={m.nom} />)}</ul>}
             <button type="button" class="profil-tout-b" data-profil-tout hidden>Tout afficher</button>
           </div>
 
           <div class="dos-panneau" role="tabpanel" id="dos-lycee" aria-labelledby="dos-t-lycee" data-panneau="lycee" data-profil-groupe>
             <h3 class="dos-k">Spécialités</h3>
             <ul class="dos-affiches">{lycee.actives.map((m, i) => <DosPoster slug={m.slug} nom={m.nom} i={i} texte={texte(m, NIV_SPE, 'en première et en terminale')} />)}</ul>
-            <ul class="dos-puces">{lycee.bientot.map((m) => <DosPuce slug={m.slug} nom={m.nom} />)}</ul>
+            <ul class="dos-puces dos-autres">{lycee.autres.map((m) => <DosPuce slug={m.slug} nom={m.nom} href={`/${m.slug}/`} />)}{lycee.bientot.map((m) => <DosPuce slug={m.slug} nom={m.nom} />)}</ul>
             <h3 class="dos-k">Tronc commun</h3>
             {troncActives.length > 0 && <ul class="dos-affiches">{troncActives.map((m, i) => <DosPoster slug={m.slug} nom={m.nom} i={i} texte={texte(m, NIV_LYCEE, (m.niveaux ?? TOUS).includes('terminale') ? 'de la seconde à la terminale' : 'en seconde et en première')} />)}</ul>}
             <ul class="dos-puces">
+              {troncAutres.map((m) => <DosPuce slug={m.slug} nom={m.nom} href={`/${m.slug}/`} />)}
               {SECONDE.map((m) => <DosPuce slug={m.slug} nom={m.slug === 'nsi' ? 'SNT' : m.nom} href={`/${m.slug}/seconde/`} detail="2de" />)}
               {tronc.map((m) => <DosPuce slug={m.slug} nom={m.nom} />)}
             </ul>
