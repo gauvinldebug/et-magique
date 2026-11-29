@@ -61,6 +61,17 @@ La **Mésopotamie** (« pays entre les fleuves ») se trouve entre le **Tigre** 
 - Le pharaon possède toutes les terres, lève les impôts et commande des travaux immenses, comme les **pyramides de Gizeh** (vers 2500 av. J.-C.), qui sont ses tombeaux.
 - Les Égyptiens inventent les **hiéroglyphes**, une écriture faite de dessins, qu'ils écrivent sur du **papyrus**. En 1822, le Français **Champollion** parvient à les déchiffrer grâce à la pierre de Rosette.
 
+## Document : le Code de Hammurabi
+
+<figure class="document">
+<a href="/documents/histoire/6e/premiers-etats-et-ecritures-1.webp"><img src="/documents/histoire/6e/premiers-etats-et-ecritures-1.webp" width="608" height="1000" alt="Haute stèle de pierre noire : en haut, un roi debout face à un dieu assis ; dessous, de nombreuses lignes d&#x27;écriture cunéiforme." loading="lazy" decoding="async"></a>
+<figcaption><strong>La stèle du Code de Hammurabi, roi de Babylone, vers 1750 avant J.-C.</strong> Basalte noir, 2,25 m de haut, musée du Louvre. <span class="credit">Photographie : Mbzt, musée du Louvre. <a href="https://creativecommons.org/licenses/by/3.0" target="_blank" rel="license noopener">CC BY 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** En haut de la stèle, le roi **Hammurabi** se tient debout devant **Shamash**, le dieu du Soleil et de la justice, assis sur son trône. En dessous, près de 300 lois sont gravées en écriture **cunéiforme** (des signes en forme de clous).
+
+**Ce qu'il faut comprendre.** L'image dit que le roi tient son pouvoir des dieux : c'est un pouvoir **sacré**. Le texte montre à quoi sert l'écriture dans un **État** : fixer des règles valables pour tous, et durables. Par exemple : « Si un homme a crevé l'œil d'un homme libre, on lui crèvera l'œil. » Les punitions dépendent du rang social de la victime : la société de Babylone est inégale.
+
 ## Les pièges
 
 - L'écriture marque la fin de la **Préhistoire** et le début de l'**Histoire**.

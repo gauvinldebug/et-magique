@@ -66,6 +66,17 @@ L'agriculture apparaît aussi, à d'autres moments, ailleurs dans le monde : en 
 - Les villages se protègent, et des **conflits** apparaissent pour les terres.
 - Les humains construisent des monuments en grosses pierres, les **mégalithes**, comme les alignements de **Carnac** en Bretagne.
 
+## Document : un cheval peint à Lascaux
+
+<figure class="document">
+<a href="/documents/histoire/6e/premiers-humains-et-neolithique-1.webp"><img src="/documents/histoire/6e/premiers-humains-et-neolithique-1.webp" width="960" height="919" alt="Peinture préhistorique d&#x27;un cheval brun à crinière noire, sur une paroi de roche claire." loading="lazy" decoding="async"></a>
+<figcaption><strong>Un cheval peint dans la grotte de Lascaux (Dordogne), il y a environ 20 000 ans.</strong> Photographie de la reproduction de la grotte, Lascaux II : l'original est fermé au public pour le protéger. <span class="credit">Photographie : HTO (reproduction Lascaux II). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Lascaux,_horse.JPG" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Un cheval aux contours noirs, au ventre rond, peint avec des pigments tirés de la terre (ocre) et du charbon de bois. Les hommes du **Paléolithique** l'ont peint au fond d'une grotte, dans le noir, à la lumière de lampes à graisse.
+
+**Ce qu'il faut comprendre.** Ces chasseurs-cueilleurs nomades ne vivaient pas dans les grottes : ils y venaient pour peindre. Les animaux représentés (chevaux, aurochs, cerfs) sont ceux qu'ils voyaient et chassaient. Les spécialistes pensent que ces images avaient un sens **religieux** ou magique, sans pouvoir en être sûrs, car ces humains n'écrivaient pas. C'est la preuve que les humains de la Préhistoire avaient déjà une pensée symbolique et un vrai talent artistique.
+
 ## Les pièges
 
 - Les humains n'ont jamais vécu en même temps que les dinosaures : ceux-ci ont disparu il y a 66 millions d'années.

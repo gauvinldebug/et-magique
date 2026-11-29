@@ -64,6 +64,17 @@ Le roi absolu est comme un **chef d'orchestre** : tous les musiciens (nobles, mi
 
 Louis XIV protège des artistes et des écrivains : **Molière**, **Racine**, le musicien **Lully**, le jardinier **Le Nôtre** qui dessine les jardins de Versailles. Ils glorifient le roi. Les arts deviennent un moyen de montrer sa puissance à toute l'Europe.
 
+## Document : le portrait de Louis XIV par Rigaud
+
+<figure class="document">
+<a href="/documents/histoire/5e/du-prince-au-roi-absolu-1.webp"><img src="/documents/histoire/5e/du-prince-au-roi-absolu-1.webp" width="717" height="1000" alt="Grand portrait en pied de Louis XIV âgé, en perruque, vêtu d&#x27;un immense manteau bleu à fleurs de lys doublé d&#x27;hermine, l&#x27;épée au côté, le sceptre à la main." loading="lazy" decoding="async"></a>
+<figcaption><strong>Louis XIV en costume de sacre, portrait peint par Hyacinthe Rigaud en 1701.</strong> Musée du Louvre. Le roi a alors 63 ans. <span class="credit">Hyacinthe Rigaud, musée du Louvre. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Louis_XIV_of_France_in_Coronation_Robes_(by_Hyacinthe_Rigaud)_-_Louvre_Museum.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Le roi pose avec tous les **regalia**, les objets du sacre : le manteau bleu semé de **fleurs de lys** (symbole de la monarchie française) doublé d'hermine, la couronne posée sur un coussin, le **sceptre**, l'épée de Charlemagne et la main de justice. Le décor est fait de colonnes et d'un rideau rouge, comme une scène de théâtre.
+
+**Ce qu'il faut comprendre.** Ce tableau est une image du **pouvoir absolu** : le roi tient son pouvoir de Dieu (le sacre), commande l'armée (l'épée) et rend la justice. Ce n'est pas un simple portrait : c'est une mise en scène voulue par le roi, copiée et envoyée dans les palais et les ambassades. Les arts servent la gloire du monarque.
+
 ## Les pièges
 
 - Un roi absolu n'est pas un tyran sans règles : il doit respecter les lois de Dieu et les traditions du royaume.

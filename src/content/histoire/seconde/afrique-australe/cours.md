@@ -62,6 +62,17 @@ Les Néerlandais s'installent au Cap dès 1652, puis les Britanniques au XIXe si
 - **L'environnement** : sécheresses de plus en plus fortes (Le Cap a frôlé la coupure d'eau totale en 2018), braconnage des rhinocéros, pollution autour des mines.
 - **L'énergie** : l'Afrique du Sud produit encore la plus grande partie de son électricité avec du charbon et subit des coupures de courant fréquentes.
 
+## Document : un panneau de l'apartheid
+
+<figure class="document">
+<a href="/documents/histoire/seconde/afrique-australe-1.webp"><img src="/documents/histoire/seconde/afrique-australe-1.webp" width="587" height="1000" alt="Photographie d&#x27;un panneau sur une plage, en anglais, en afrikaans et en zoulou, indiquant que la plage est réservée aux Blancs." loading="lazy" decoding="async"></a>
+<figcaption><strong>Panneau sur une plage de Durban (Afrique du Sud), 1989.</strong> Il indique en anglais, en afrikaans et en zoulou que la plage est réservée aux personnes de « race blanche ». <span class="credit">Photographie : Guinnog. <a href="http://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="license noopener">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:DurbanSign1989.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Un simple panneau de plage, comme il en existait partout en Afrique du Sud : il réserve l'endroit « aux membres du groupe racial blanc ». Il est écrit en trois langues, pour que tout le monde comprenne, y compris ceux à qui l'accès est interdit.
+
+**Ce qu'il faut comprendre.** De 1948 à 1991, le régime de l'**apartheid** (« séparation » en afrikaans) classe chaque habitant selon sa « race » et sépare les populations partout : quartiers, écoles, transports, plages, mariages. La minorité blanche garde le pouvoir et les meilleures terres. Cette séparation a laissé des traces profondes : aujourd'hui encore, les inégalités entre quartiers et entre populations restent parmi les plus fortes du monde.
+
 ## Les pièges
 
 - L'**Afrique australe** est une région ; l'**Afrique du Sud** est un pays de cette région.

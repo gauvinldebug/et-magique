@@ -70,6 +70,17 @@ Napoléon supprime la liberté de la presse (il ne reste que quelques journaux s
 - En **1812**, la **campagne de Russie** est une catastrophe : la Grande Armée est détruite par le froid, la faim et les combats.
 - Vaincu, Napoléon abdique en 1814. Il revient pendant les **Cent-Jours** en 1815, mais il est battu à **Waterloo**. Il meurt en exil à **Sainte-Hélène** en 1821.
 
+## Document : le Sacre de Napoléon
+
+<figure class="document">
+<a href="/documents/histoire/4e/napoleon-et-l-empire-1.webp"><img src="/documents/histoire/4e/napoleon-et-l-empire-1.webp" width="960" height="600" alt="Immense tableau : dans la cathédrale Notre-Dame, Napoléon debout, en manteau rouge, pose une couronne sur la tête de Joséphine agenouillée, devant le pape assis et une foule de dignitaires." loading="lazy" decoding="async"></a>
+<figcaption><strong>Jacques-Louis David, Le Sacre de Napoléon, 1805-1807.</strong> Musée du Louvre. Le tableau mesure 6,2 m sur 9,8 m. <span class="credit">Jacques-Louis David, musée du Louvre. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Jacques-Louis_David,_The_Coronation_of_Napoleon_edit.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Le 2 décembre 1804, à Notre-Dame de Paris, **Napoléon Ier** vient de se couronner lui-même empereur ; ici, il couronne l'impératrice **Joséphine**. Le **pape Pie VII**, assis derrière lui, se contente de bénir. Autour d'eux, la famille de l'empereur, les maréchaux et les grands dignitaires.
+
+**Ce qu'il faut comprendre.** David, peintre officiel, a reçu la commande de l'empereur, qui a fait modifier certains détails : sa mère, absente ce jour-là, a été ajoutée dans la tribune. C'est une œuvre de **propagande**. Le geste de se couronner soi-même montre que Napoléon ne doit son pouvoir à personne, pas même à l'Église : il fonde une nouvelle dynastie, quinze ans après la Révolution qui avait renversé le roi.
+
 ## Les pièges
 
 - Napoléon garde des acquis de la Révolution (égalité devant la loi, fin des privilèges) mais en supprime d'autres (liberté, abolition de l'esclavage).

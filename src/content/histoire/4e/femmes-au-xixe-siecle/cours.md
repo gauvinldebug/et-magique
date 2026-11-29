@@ -66,6 +66,17 @@ Longtemps, les filles vont peu à l'école. Les **lois Ferry** (1881-1882) rende
 
 De nouveaux métiers s'ouvrent aux femmes : institutrices, infirmières, employées de bureau, téléphonistes. **Marie Curie** reçoit le prix Nobel de physique en 1903, puis de chimie en 1911. Mais en France, les femmes n'obtiennent le droit de vote qu'en **1944**.
 
+## Document : Hubertine Auclert
+
+<figure class="document">
+<a href="/documents/histoire/4e/femmes-au-xixe-siecle-1.webp"><img src="/documents/histoire/4e/femmes-au-xixe-siecle-1.webp" width="960" height="701" alt="Photographie en noir et blanc : une femme âgée en robe sombre, assise à un bureau couvert de papiers, écrit avec une plume devant une bibliothèque." loading="lazy" decoding="async"></a>
+<figcaption><strong>Hubertine Auclert à sa table de travail, en 1910, l'année où elle se présente aux élections législatives.</strong> Photographie de l'agence Rol. <span class="credit">Agence Rol (Gallica, BnF). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Agence_Rol_-_1910_-_Madame_Hubertine_Auclert.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** **Hubertine Auclert** (1848-1914) est l'une des premières militantes françaises pour le **droit de vote des femmes**. En 1910, à plus de 60 ans, elle se présente aux élections législatives à Paris, alors que c'est interdit aux femmes : sa candidature est refusée.
+
+**Ce qu'il faut comprendre.** Au XIXe siècle, les femmes n'ont presque aucun droit politique. Les militantes, appelées **suffragettes**, utilisent des actions spectaculaires pour se faire remarquer : candidatures interdites, refus de payer l'impôt (« pas de vote, pas d'impôt »), urnes renversées. Hubertine Auclert meurt en 1914 sans avoir obtenu ce droit : il faudra attendre 1944 en France.
+
 ## Les pièges
 
 - Les femmes ne sont pas « inactives » au XIXe siècle : la plupart travaillent, mais ce travail est peu reconnu.

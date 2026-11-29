@@ -63,6 +63,17 @@ Autour de la Méditerranée, presque tous les peuples croient en **plusieurs die
 - En **313**, l'empereur **Constantin** autorise le christianisme (édit de Milan).
 - En **392**, l'empereur **Théodose** en fait la **religion officielle** de l'Empire et interdit les cultes païens.
 
+## Document : un manuscrit de la mer Morte
+
+<figure class="document">
+<a href="/documents/histoire/6e/judaisme-et-christianisme-1.webp"><img src="/documents/histoire/6e/judaisme-et-christianisme-1.webp" width="880" height="1000" alt="Rouleau de parchemin jauni, couvert de colonnes d&#x27;écriture hébraïque à l&#x27;encre noire." loading="lazy" decoding="async"></a>
+<figcaption><strong>Une partie du grand rouleau d'Isaïe, l'un des manuscrits de la mer Morte, IIe siècle avant J.-C.</strong> Retrouvé en 1947 dans une grotte de Qumrân, près de la mer Morte ; conservé au musée d'Israël, à Jérusalem. <span class="credit">Photographie : Ardon Bar Hama, musée d'Israël. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Ce rouleau de cuir de plus de 7 mètres contient en entier le livre du prophète **Isaïe**, l'un des livres de la **Bible hébraïque**, écrit en hébreu. Il a été copié à la main il y a plus de 2 000 ans.
+
+**Ce qu'il faut comprendre.** Les Hébreux ont mis par écrit leur histoire et leurs croyances : c'est la **Bible hébraïque**, le texte sacré du **judaïsme**, qui affirme l'existence d'un **Dieu unique** (monothéisme). Ce manuscrit, l'un des plus anciens connus, montre que le texte a été recopié avec beaucoup de soin pendant des siècles. Les chrétiens reprendront ces livres sous le nom d'**Ancien Testament**.
+
 ## Les pièges
 
 - Jésus était **juif** : le christianisme est né à l'intérieur du judaïsme avant de s'en séparer.

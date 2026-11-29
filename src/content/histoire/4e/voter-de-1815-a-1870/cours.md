@@ -64,6 +64,17 @@ Le **2 décembre 1851**, Louis-Napoléon Bonaparte fait un **coup d'État** car 
 
 En 1848, des femmes comme **Jeanne Deroin** réclament le droit de vote. Elle se présente même aux élections de 1849, mais sa candidature est refusée. Les femmes françaises ne votent pour la première fois qu'en **1945**, après une ordonnance de 1944.
 
+## Document : Le Suffrage universel
+
+<figure class="document">
+<a href="/documents/histoire/4e/voter-de-1815-a-1870-1.webp"><img src="/documents/histoire/4e/voter-de-1815-a-1870-1.webp" width="786" height="1000" alt="Lithographie de 1848 : un ouvrier en tablier glisse un bulletin dans une urne, tandis que de l&#x27;autre main il tient un fusil posé à terre." loading="lazy" decoding="async"></a>
+<figcaption><strong>Le Suffrage universel, lithographie de Louis-Marie Bosredon, 1848.</strong> Musée Carnavalet, Paris. <span class="credit">Louis-Marie Bosredon, musée Carnavalet. <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="license noopener">CC0</a>, <a href="https://commons.wikimedia.org/wiki/File:Suffrage_universel,_G.33080.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Un ouvrier met son bulletin dans l'urne. De l'autre main, il tient un fusil, qu'il laisse de côté.
+
+**Ce qu'il faut comprendre.** En 1848, la République proclame le **suffrage universel masculin** : tous les hommes de plus de 21 ans peuvent voter, et plus seulement les plus riches. Le nombre d'électeurs passe d'environ 250 000 à 9 millions. Le message de l'image est clair : désormais, le peuple n'a plus besoin de prendre les armes pour se faire entendre, il a le **bulletin de vote**. Les femmes, elles, en restent exclues jusqu'en 1944.
+
 ## Les pièges
 
 - « Suffrage universel » en 1848 veut dire suffrage universel **masculin**.

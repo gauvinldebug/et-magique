@@ -62,6 +62,17 @@ Les philosophes du XVIIIe siècle veulent **éclairer** les esprits par la raiso
 
 Les idées nouvelles se diffusent dans les **salons** (réunions chez de riches femmes cultivées comme Madame Geoffrin), les **cafés**, les **académies** de province et par les livres, souvent imprimés à l'étranger (Hollande, Suisse) pour échapper à la censure. Certains souverains, comme Frédéric II de Prusse ou Catherine II de Russie, s'en inspirent : on parle de **despotes éclairés**.
 
+## Document : le frontispice de l'Encyclopédie
+
+<figure class="document">
+<a href="/documents/histoire/seconde/societes-xviie-xviiie-1.webp"><img src="/documents/histoire/seconde/societes-xviie-xviiie-1.webp" width="635" height="1000" alt="Gravure allégorique : sous un temple, une figure féminine voilée, la Vérité, rayonne de lumière ; d&#x27;autres figures autour d&#x27;elle tirent son voile, tandis qu&#x27;en bas des savants et des artistes regardent." loading="lazy" decoding="async"></a>
+<figcaption><strong>Le frontispice de l'Encyclopédie de Diderot et d'Alembert, dessiné par Charles-Nicolas Cochin (1764) et gravé par Benoît-Louis Prévost (1772).</strong> <span class="credit">Charles-Nicolas Cochin et Benoît-Louis Prévost. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Encyclopedie_frontispice_full.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** En haut, la **Vérité**, entourée de lumière, est dévoilée par la **Raison** et la **Philosophie**. Sous elle, des figures représentent les sciences (géométrie, physique, astronomie) et les arts. En bas, les savants et les artisans regardent la scène.
+
+**Ce qu'il faut comprendre.** L'image résume le projet des **Lumières** : la lumière de la raison chasse l'obscurité de l'ignorance et des préjugés. L'*Encyclopédie* (1751-1772), dirigée par Diderot et d'Alembert, rassemble en 28 volumes tous les savoirs, y compris les métiers et les techniques. Interdite plusieurs fois par le pouvoir et l'Église, elle est pourtant vendue dans toute l'Europe.
+
 ## Les pièges
 
 - Les philosophes des Lumières ne sont pas tous républicains : Voltaire admire la monarchie anglaise et les despotes éclairés.

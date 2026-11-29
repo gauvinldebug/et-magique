@@ -63,6 +63,17 @@ Dans les provinces conquises, comme la Gaule, les villes sont construites sur le
 
 **Ce que montre ce document** : les Romains sont de grands ingénieurs. Ils apportent l'eau dans les villes pour les fontaines et les thermes. Cet ouvrage montre que la Gaule est devenue romaine : c'est la **romanisation**.
 
+## Document : la statue d'Auguste
+
+<figure class="document">
+<a href="/documents/histoire/6e/rome-de-la-republique-a-l-empire-1.webp"><img src="/documents/histoire/6e/rome-de-la-republique-a-l-empire-1.webp" width="667" height="1000" alt="Statue de marbre blanc d&#x27;un homme jeune en cuirasse décorée, le bras droit levé, pieds nus, un petit Amour à ses pieds." loading="lazy" decoding="async"></a>
+<figcaption><strong>Auguste de Prima Porta, statue en marbre, début du Ier siècle après J.-C.</strong> Musées du Vatican, Rome. Elle a été retrouvée dans la villa de sa femme Livie. <span class="credit">Photographie : Till Niermann, musées du Vatican. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** **Auguste**, le premier empereur romain (27 av. J.-C. - 14 apr. J.-C.), est représenté en chef de guerre : il porte une cuirasse et lève le bras pour s'adresser à ses soldats. Il est pieds nus, comme les dieux et les héros dans l'art antique, et un petit **Cupidon** à ses pieds rappelle que sa famille prétend descendre de la déesse **Vénus**.
+
+**Ce qu'il faut comprendre.** C'est une image de **propagande**. Auguste est toujours montré jeune et parfait, même âgé. La statue mélange trois messages : il est un général victorieux, il apporte la paix, et il est presque un dieu. Ces statues étaient copiées dans tout l'Empire pour que chacun connaisse le visage de son empereur et lui obéisse.
+
 ## Les pièges
 
 - La République romaine n'est pas une démocratie comme aujourd'hui : les plus riches ont beaucoup plus de pouvoir.

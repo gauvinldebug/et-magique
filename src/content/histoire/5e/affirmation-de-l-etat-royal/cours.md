@@ -57,6 +57,17 @@ En **987**, **Hugues Capet** est élu roi par les grands seigneurs. Son pouvoir 
 
 **Ce que montre ce document** : Joinville, un ami de Louis IX, présente le roi comme un juge juste et proche de son peuple. Ce récit construit l'image du **roi justicier**. Joinville écrit après la mort du roi, devenu saint en 1297 : il cherche aussi à glorifier sa mémoire.
 
+## Document : la bataille de Bouvines
+
+<figure class="document">
+<a href="/documents/histoire/5e/affirmation-de-l-etat-royal-1.webp"><img src="/documents/histoire/5e/affirmation-de-l-etat-royal-1.webp" width="800" height="849" alt="Enluminure médiévale : des chevaliers en armure, à cheval, s&#x27;affrontent à la lance et à l&#x27;épée ; on reconnaît des bannières à fleurs de lys." loading="lazy" decoding="async"></a>
+<figcaption><strong>La bataille de Bouvines (1214), enluminure des Grandes Chroniques de France, vers 1330.</strong> Bibliothèque municipale de Castres. <span class="credit">Enlumineur anonyme, bibliothèque municipale de Castres. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Grandes_Chroniques_de_France_(Castres)_-_bataille_de_Bouvines.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Le 27 juillet 1214, à **Bouvines** (près de Lille), le roi **Philippe Auguste** affronte une coalition : l'empereur germanique, le comte de Flandre et le roi d'Angleterre Jean sans Terre. Sur l'image, les chevaliers se battent au corps à corps ; les fleurs de lys sur fond bleu désignent le camp du roi de France.
+
+**Ce qu'il faut comprendre.** La victoire est éclatante : le roi garde les terres qu'il a prises aux Anglais (la Normandie notamment) et son prestige grandit dans tout le royaume. Les **Grandes Chroniques de France**, écrites à l'abbaye de Saint-Denis plus d'un siècle après, racontent l'histoire des rois pour les glorifier : c'est une source utile, mais au service du pouvoir royal.
+
 ## Les pièges
 
 - Hugues Capet est **élu** par les grands seigneurs : au début, le roi n'est pas plus fort qu'eux.
