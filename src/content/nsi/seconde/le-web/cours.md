@@ -64,6 +64,23 @@ Un moteur de recherche parcourt le Web avec des robots qui suivent les liens, ra
 
 Un **cookie** est un petit fichier déposé par un site sur ton appareil. Il peut servir à garder ton panier ou ta connexion, mais aussi à te suivre pour la publicité. En Europe, le site doit te demander ton accord.
 
+
+## Exemple guidé
+
+Voici le code d'une petite page. Que voit-on dans le navigateur ?
+
+```html
+<h1>Mon club de foot</h1>
+<p>Entraînement le <strong>mercredi</strong> à 14 h.</p>
+<a href="https://www.exemple.fr/inscription.html">S'inscrire</a>
+```
+
+1. `<h1>` : un grand titre, « Mon club de foot ».
+2. `<p>` : un paragraphe, avec « mercredi » mis en valeur par `<strong>` (en gras).
+3. `<a href="…">` : un lien cliquable « S'inscrire ».
+4. **Le clic** : le navigateur envoie une requête HTTPS au serveur `www.exemple.fr` pour obtenir le fichier `/inscription.html`.
+5. **Conclusion** : <mark>le HTML dit ce qu'est chaque morceau (titre, paragraphe, lien) ; c'est le CSS qui décidera des couleurs et de la police</mark>.
+
 ## Les pièges
 
 - Le Web n'est pas Internet.

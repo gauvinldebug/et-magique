@@ -56,6 +56,17 @@ C'est la version la plus simple d'un protocole fiable. Chaque message porte un b
 
 On retient `exemple.fr`, pas `93.184.216.34`. Le **DNS** est l'annuaire qui traduit un nom de domaine en adresse IP.
 
+
+## Exemple guidé
+
+Trois machines ont pour adresses `192.168.1.17/24`, `192.168.1.200/24` et `192.168.2.5/24`. Lesquelles peuvent communiquer directement, sans routeur ?
+
+1. **Partie réseau** : avec `/24`, ce sont les trois premiers nombres. On obtient `192.168.1`, `192.168.1` et `192.168.2`.
+2. **Comparaison** : les deux premières machines ont la même partie réseau.
+3. **Conclusion** : <mark>`.1.17` et `.1.200` sont sur le même réseau ; `192.168.2.5` est sur un autre réseau, il faut passer par un routeur</mark>.
+
+**Combien de machines dans un réseau `/26` ?** Il reste $32 - 26 = 6$ bits pour la machine, soit $2^6 = 64$ adresses. On retire l'adresse du réseau (tous les bits à 0) et celle de diffusion (tous à 1) : 62 machines.
+
 ## Les pièges
 
 - IP seul ne garantit ni l'arrivée ni l'ordre.

@@ -62,6 +62,23 @@ Un récepteur GPS envoie ses résultats sous forme de lignes de texte normalisé
 
 Beaucoup d'applications enregistrent ta position, parfois en continu. Avec l'historique de tes positions, on peut deviner où tu habites, où tu étudies, tes habitudes. On peut régler l'accès à la localisation dans les paramètres du téléphone.
 
+
+## Exemple guidé
+
+Un signal GPS met $0{,}067$ s pour arriver. À quelle distance est le satellite ? Puis le récepteur envoie cette trame. Où est-il ?
+
+```
+$GPGGA,123519,
+4807.038,N,01131.000,E,1,08,…
+```
+
+1. **Distance** : $d = c \times t = 300\,000 \times 0{,}067 \approx 20\,100$ km. C'est bien l'altitude des satellites GPS (environ 20 000 km).
+2. **Heure** : `123519` signifie 12 h 35 min 19 s (heure universelle).
+3. **Latitude** : `4807.038,N` signifie 48° et 7,038 minutes Nord. Une minute vaut $\frac{1}{60}$ de degré : $48 + \frac{7{,}038}{60} \approx 48{,}117°$ N.
+4. **Longitude** : `01131.000,E` signifie 11° et 31 minutes Est, soit $11 + \frac{31}{60} \approx 11{,}517°$ E.
+5. **Satellites** : `08`, le récepteur en utilise 8.
+6. **Conclusion** : <mark>le récepteur est vers 48,12° N et 11,52° E, avec 8 satellites</mark>. Sur une carte, c'est la région de Munich.
+
 ## Les pièges
 
 - Le téléphone reçoit les signaux GPS, il n'en envoie pas.

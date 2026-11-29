@@ -62,6 +62,20 @@ Sur $n$ bits, on code les entiers de $-2^{n-1}$ à $2^{n-1} - 1$. Pour écrire $
 
 Sur 8 bits : $5 = 0000\,0101$, inversé $1111\,1010$, plus 1 : $-5 = 1111\,1011$. Le bit de gauche vaut 1 pour les négatifs. Et $5 + (-5)$ donne bien $0000\,0000$ (la retenue finale est perdue).
 
+
+## Exemple guidé
+
+Écris 200 en binaire et en hexadécimal, puis $-100$ en complément à deux sur 8 bits.
+
+1. **Binaire** : $200 = 128 + 64 + 8$, donc $200 = 1100\,1000_2$.
+2. **Hexadécimal** : on coupe en paquets de 4, $1100 = \mathrm{C}$ et $1000 = 8$, donc $200 = \mathrm{C8}_{16}$. Vérification : $12 \times 16 + 8 = 200$.
+3. **$100$ en binaire** : $100 = 64 + 32 + 4 = 0110\,0100_2$.
+4. **Complément à deux** : on inverse, $1001\,1011$, puis on ajoute 1 : $1001\,1100$.
+5. **Vérification** : lu comme un entier positif, $1001\,1100_2 = 156 = 256 - 100$. C'est toujours le cas : sur 8 bits, $-x$ s'écrit comme $256 - x$.
+6. **Conclusion** : <mark>$200 = 1100\,1000_2 = \mathrm{C8}_{16}$ et $-100 = 1001\,1100$ sur 8 bits</mark>.
+
+**Dépassement** : sur 8 bits signés, $100 + 100$ donne $1100\,1000$, que la machine lit comme $200 - 256 = -56$. Le résultat sort de l'intervalle $[-128\,;127]$.
+
 ## Les pièges
 
 - Lire les restes de haut en bas : on obtient le nombre à l'envers.
