@@ -1225,4 +1225,20 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'cancer', titre: 'Comment un cancer se développe-t-il et comment le combat-on ?' },
     ],
   },
+  'maths-techno': {
+    premiere: [
+      { slug: 'pourcentages-et-evolutions', titre: 'Comment calculer avec les pourcentages et les évolutions ?' },
+      { slug: 'calcul-litteral-et-droites', titre: 'Comment manipuler une formule et tracer une droite ?' },
+      { slug: 'suites-arithmetiques-et-geometriques', titre: 'Comment modéliser une évolution étape par étape avec une suite ?' },
+      { slug: 'fonctions-et-taux-de-variation', titre: 'Comment une fonction modélise-t-elle une évolution continue ?' },
+      { slug: 'fonctions-polynomes-du-second-degre', titre: 'Comment étudier une fonction polynôme du second degré ?' },
+      { slug: 'fonctions-polynomes-du-troisieme-degre', titre: 'Comment étudier une fonction polynôme du troisième degré ?' },
+      { slug: 'nombre-derive-et-tangente', titre: 'Comment mesurer la vitesse d\'évolution d\'une fonction en un point ?' },
+      { slug: 'fonction-derivee-et-variations', titre: 'Comment la dérivée permet-elle d\'étudier les variations d\'une fonction ?' },
+      { slug: 'tableaux-croises-et-frequences', titre: 'Comment croiser deux caractères dans une population ?' },
+      { slug: 'probabilites-conditionnelles', titre: 'Comment calculer une probabilité sachant qu\'un événement est réalisé ?' },
+      { slug: 'epreuves-independantes-et-bernoulli', titre: 'Comment calculer des probabilités quand on répète une expérience ?' },
+      { slug: 'variables-aleatoires-et-fluctuation', titre: 'Comment décrire un gain aléatoire et la fluctuation d\'un échantillon ?' },
+    ],
+  },
 };

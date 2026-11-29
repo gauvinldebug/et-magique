@@ -1,0 +1,28 @@
+exercices:
+- titre: Racine cubique
+  difficulte: 1
+  type: application
+  enonce: Une boîte cubique doit avoir un volume de 3 375 cm³. Quelle doit être la longueur de son arête ?
+  indice: Résous x³ = 3 375.
+  etapes:
+  - type: calcul
+    titre: Équation
+    texte: x = ∛3 375 = 15.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'arête mesure 15 cm.</mark>
+- titre: Tableau de signes
+  difficulte: 2
+  type: methode
+  enonce: Étudie le signe de $g(x) = 0{,}5x(x - 2)(x + 3)$.
+  indice: Les racines sont 0, 2 et −3.
+  etapes:
+  - type: methode
+    titre: Ordre des racines
+    texte: −3 < 0 < 2 ; a = 0,5 > 0.
+  - type: methode
+    titre: Signe
+    texte: − sur ]−∞ ; −3[, + sur ]−3 ; 0[, − sur ]0 ; 2[, + sur ]2 ; +∞[.
+  - type: conc
+    titre: Réponse
+    texte: <mark>g(x) > 0 sur ]−3 ; 0[ ∪ ]2 ; +∞[, g(x) < 0 sur ]−∞ ; −3[ ∪ ]0 ; 2[.</mark>

@@ -1,0 +1,28 @@
+exercices:
+- titre: Reconnaître le modèle
+  difficulte: 1
+  type: application
+  enonce: Une ville compte 12 000 habitants et perd 150 habitants par an. Une autre compte 12 000 habitants et perd 1,5 % par an. Modélise chaque situation par une suite.
+  indice: Évolution absolue ou relative ?
+  etapes:
+  - type: methode
+    titre: Ville 1
+    texte: 'On retire 150 chaque année : suite arithmétique, u(0) = 12 000, r = −150.'
+  - type: methode
+    titre: Ville 2
+    texte: 'On multiplie par 0,985 chaque année : suite géométrique, v(0) = 12 000, q = 0,985.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Ville 1 : arithmétique de raison −150 ; ville 2 : géométrique de raison 0,985 ; toutes deux décroissantes.</mark>'
+- titre: Démontrer la nature
+  difficulte: 2
+  type: methode
+  enonce: Soit u(n) = 3 × 2ⁿ. Démontre que la suite est géométrique et donne son sens de variation.
+  indice: Calcule u(n+1) ÷ u(n).
+  etapes:
+  - type: calcul
+    titre: Quotient
+    texte: u(n+1) ÷ u(n) = (3 × 2ⁿ⁺¹) ÷ (3 × 2ⁿ) = 2.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Suite géométrique de raison 2 et de premier terme 3 ; croissante car 2 > 1.</mark>

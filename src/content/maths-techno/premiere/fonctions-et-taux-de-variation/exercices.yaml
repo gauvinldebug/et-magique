@@ -1,0 +1,31 @@
+exercices:
+- titre: Taux de variation
+  difficulte: 1
+  type: application
+  enonce: Soit $f(x) = x^2 - 4x$. Calcule le taux de variation de f entre 1 et 5.
+  indice: Calcule f(1) et f(5).
+  etapes:
+  - type: calcul
+    titre: Images
+    texte: f(1) = −3 ; f(5) = 5.
+  - type: calcul
+    titre: Taux
+    texte: (5 − (−3)) ÷ (5 − 1) = 8 ÷ 4 = 2.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le taux de variation vaut 2.</mark>
+- titre: Vitesse moyenne
+  difficulte: 2
+  type: methode
+  enonce: Un cycliste a parcouru 18 km au bout de 45 min et 42 km au bout de 1 h 45. Calcule sa vitesse moyenne entre ces deux instants, en km/h.
+  indice: Taux de variation de la distance par rapport au temps, en heures.
+  etapes:
+  - type: calcul
+    titre: Conversion
+    texte: 45 min = 0,75 h ; 1 h 45 = 1,75 h.
+  - type: calcul
+    titre: Taux
+    texte: (42 − 18) ÷ (1,75 − 0,75) = 24 ÷ 1 = 24.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Vitesse moyenne de 24 km/h.</mark>

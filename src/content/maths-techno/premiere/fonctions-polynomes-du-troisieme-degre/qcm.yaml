@@ -1,0 +1,28 @@
+questions:
+- question: L'équation x³ = 27 a pour solution(s)…
+  choix:
+  - 3 seulement
+  - 3 et −3
+  - '9'
+  - aucune
+  bonne: 0
+  explication: Le cube conserve le signe.
+  revoir: cours
+- question: La courbe de f(x) = −2x³ est…
+  choix:
+  - décroissante
+  - croissante
+  - une parabole
+  - une droite
+  bonne: 0
+  explication: a = −2 < 0.
+  revoir: cours
+- question: Les racines de f(x) = (x − 1)(x + 2)(x − 5) sont…
+  choix:
+  - 1, −2 et 5
+  - −1, 2 et −5
+  - 1, 2 et 5
+  - 0 seulement
+  bonne: 0
+  explication: On annule chaque facteur.
+  revoir: cours

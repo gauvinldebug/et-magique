@@ -1,0 +1,28 @@
+exercices:
+- titre: Retourner une formule
+  difficulte: 1
+  type: application
+  enonce: La puissance électrique vaut $P = U \times I$. Une bouilloire de 2 000 W fonctionne sous 230 V. Calcule l'intensité.
+  indice: Isole I.
+  etapes:
+  - type: calcul
+    titre: Formule
+    texte: I = P ÷ U = 2 000 ÷ 230.
+  - type: conc
+    titre: Réponse
+    texte: <mark>I ≈ 8,7 A.</mark>
+- titre: Inéquation
+  difficulte: 2
+  type: methode
+  enonce: Résous $5 - 3x \ge 2x - 10$.
+  indice: Regroupe les x d'un côté.
+  etapes:
+  - type: calcul
+    titre: Regrouper
+    texte: 5 + 10 ≥ 2x + 3x, soit 15 ≥ 5x.
+  - type: calcul
+    titre: Diviser
+    texte: x ≤ 3 (division par 5, positif).
+  - type: conc
+    titre: Réponse
+    texte: <mark>S = ]−∞ ; 3].</mark>

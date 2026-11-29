@@ -1,0 +1,28 @@
+questions:
+- question: Une suite définie par u(n+1) = u(n) − 4 est…
+  choix:
+  - arithmétique de raison −4
+  - géométrique de raison −4
+  - géométrique de raison 4
+  - ni l'une ni l'autre
+  bonne: 0
+  explication: On ajoute toujours −4.
+  revoir: cours
+- question: Un capital augmente de 3 % par an. Il est modélisé par une suite géométrique de raison…
+  choix:
+  - 1,03
+  - 0,03
+  - '3'
+  - 0,97
+  bonne: 0
+  explication: q = 1 + 3/100.
+  revoir: cours
+- question: La représentation graphique d'une suite arithmétique est…
+  choix:
+  - un ensemble de points alignés
+  - une courbe continue
+  - une parabole
+  - un cercle
+  bonne: 0
+  explication: L'écart entre deux termes consécutifs est constant.
+  revoir: cours
