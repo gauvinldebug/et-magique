@@ -1,0 +1,37 @@
+questions:
+- question: 'Une règle de droit est :'
+  choix:
+  - générale, abstraite et obligatoire
+  - morale et facultative
+  - individuelle et concrète
+  - toujours écrite par un juge
+  bonne: 0
+  explication: Son non-respect est sanctionné.
+  revoir: cours
+- question: 'Au sommet de la hiérarchie des normes se trouve :'
+  choix:
+  - la Constitution
+  - la loi
+  - le décret
+  - le règlement intérieur
+  bonne: 0
+  explication: Constitution de 1958.
+  revoir: cours
+- question: 'Une directive européenne :'
+  choix:
+  - doit être transposée dans le droit national
+  - s'applique directement sans loi
+  - est inférieure à un arrêté
+  - ne concerne que l'Allemagne
+  bonne: 0
+  explication: Le règlement, lui, est directement applicable.
+  revoir: cours
+- question: 'Un litige entre un salarié et son employeur relève :'
+  choix:
+  - du conseil de prud'hommes
+  - du tribunal administratif
+  - du Conseil constitutionnel
+  - du tribunal de police
+  bonne: 0
+  explication: Ordre judiciaire.
+  revoir: cours

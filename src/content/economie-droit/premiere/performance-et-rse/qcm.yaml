@@ -1,0 +1,37 @@
+questions:
+- question: 'La RSE intègre des préoccupations :'
+  choix:
+  - sociales et environnementales
+  - uniquement financières
+  - uniquement fiscales
+  - uniquement publicitaires
+  bonne: 0
+  explication: Au-delà du seul profit.
+  revoir: cours
+- question: 'La norme ISO 14001 concerne :'
+  choix:
+  - le management environnemental
+  - le travail des enfants
+  - la comptabilité
+  - la sécurité routière
+  bonne: 0
+  explication: Elle est certifiable.
+  revoir: cours
+- question: 'La loi PACTE (2019) permet de devenir :'
+  choix:
+  - société à mission
+  - association
+  - service public
+  - coopérative obligatoire
+  bonne: 0
+  explication: Et d'inscrire une raison d'être.
+  revoir: cours
+- question: 'Le greenwashing est :'
+  choix:
+  - une communication écologique trompeuse
+  - une norme ISO
+  - un label officiel
+  - une taxe carbone
+  bonne: 0
+  explication: Sanctionné comme pratique trompeuse.
+  revoir: cours

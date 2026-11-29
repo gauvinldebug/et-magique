@@ -1,0 +1,37 @@
+questions:
+- question: 'Le compte personnel de formation est crédité :'
+  choix:
+  - en euros
+  - en heures de congés
+  - en points de retraite
+  - en jours de RTT
+  bonne: 0
+  explication: 500 € par an pour un temps plein.
+  revoir: cours
+- question: 'La VAE permet :'
+  choix:
+  - d'obtenir un diplôme grâce à son expérience
+  - de prendre des congés
+  - de changer de nationalité
+  - de créer une entreprise
+  bonne: 0
+  explication: Tout ou partie du diplôme.
+  revoir: cours
+- question: 'L''entretien professionnel a lieu :'
+  choix:
+  - tous les deux ans
+  - tous les dix ans
+  - uniquement à l'embauche
+  - jamais
+  bonne: 0
+  explication: Point sur les perspectives d'évolution.
+  revoir: cours
+- question: 'Le contrat d''apprentissage est :'
+  choix:
+  - un contrat de travail en alternance
+  - un stage non rémunéré
+  - un contrat de prestation
+  - un CDD sans formation
+  bonne: 0
+  explication: Il prépare un diplôme.
+  revoir: cours

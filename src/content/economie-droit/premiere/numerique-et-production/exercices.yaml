@@ -1,0 +1,76 @@
+exercices:
+- titre: Classer les effets
+  difficulte: 1
+  type: application
+  enonce: 'Classe : un capteur prévient d''une panne de machine ; un client crée ses baskets en ligne ; un logiciel relie commandes et stocks ; une plateforme met en relation clients et livreurs indépendants.'
+  indice: Production, offre, organisation.
+  etapes:
+  - type: methode
+    titre: Optimiser la production
+    texte: Capteur de panne.
+  - type: methode
+    titre: Personnaliser l'offre
+    texte: Baskets créées en ligne.
+  - type: methode
+    titre: Circulation de l'information
+    texte: Logiciel commandes-stocks.
+  - type: methode
+    titre: Organisation spatiale
+    texte: Plateforme de livraison.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre effets différents du numérique.</mark>
+- titre: Valeur des données
+  difficulte: 2
+  type: methode
+  enonce: Une application de fitness gratuite compte 2 millions d'utilisateurs. Explique comment elle peut créer de la valeur et quelles règles elle doit respecter.
+  indice: Données et RGPD.
+  etapes:
+  - type: methode
+    titre: Création de valeur
+    texte: Elle exploite les données d'activité pour vendre de la publicité ciblée ou une version payante, ou des études anonymisées.
+  - type: methode
+    titre: Règles
+    texte: Consentement libre et éclairé ; finalité annoncée ; données de santé très protégées ; droits d'accès et d'effacement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La gratuité est financée par les données, sous le contrôle du RGPD.</mark>
+- titre: Numérique = vente en ligne ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève affirme : « Le numérique, pour une entreprise, c''est seulement avoir un site de vente. » Corrige.'
+  indice: Production et organisation.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Réduire le numérique au commerce en ligne.
+  - type: methode
+    titre: Production
+    texte: Machines connectées, robots, maintenance prédictive.
+  - type: methode
+    titre: Organisation
+    texte: Logiciels de gestion, télétravail, échanges avec les fournisseurs, plateformes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le numérique transforme toute la chaîne de production.</mark>
+- titre: Impact du numérique
+  difficulte: 3
+  type: bac
+  enonce: Une agence de voyages ferme deux agences physiques, développe un site où chaque client compose son séjour, et ses conseillers travaillent en partie depuis chez eux. Analyse l'impact du numérique sur la production de cette entreprise.
+  indice: Valeur, offre, organisation, limites.
+  etapes:
+  - type: methode
+    titre: Création de valeur
+    texte: Coûts réduits (loyers), vente possible jour et nuit.
+  - type: methode
+    titre: Offre
+    texte: Séjours personnalisés composés en ligne.
+  - type: methode
+    titre: Organisation
+    texte: Production hors les murs (télétravail), délais de réponse courts.
+  - type: methode
+    titre: Limites
+    texte: Clients peu à l'aise avec internet, cybersécurité, emplois en agence supprimés ou transformés.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le numérique crée de la valeur mais transforme les métiers et les lieux de travail.</mark>

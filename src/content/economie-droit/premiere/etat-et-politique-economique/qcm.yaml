@@ -1,0 +1,37 @@
+questions:
+- question: 'La première recette fiscale de l''État est :'
+  choix:
+  - la TVA
+  - l'impôt sur le revenu
+  - la taxe foncière
+  - les amendes
+  bonne: 0
+  explication: Payée par les consommateurs.
+  revoir: cours
+- question: 'Une politique structurelle vise :'
+  choix:
+  - le long terme
+  - uniquement la semaine suivante
+  - à supprimer le budget
+  - à fixer les taux d'intérêt
+  bonne: 0
+  explication: Transformation durable.
+  revoir: cours
+- question: 'Verser des allocations chômage est une politique :'
+  choix:
+  - passive
+  - active
+  - monétaire
+  - régalienne
+  bonne: 0
+  explication: Elle indemnise sans créer d'emploi.
+  revoir: cours
+- question: 'Le budget de l''État est voté par :'
+  choix:
+  - le Parlement
+  - le Président seul
+  - la BCE
+  - l'INSEE
+  bonne: 0
+  explication: Dans la loi de finances.
+  revoir: cours

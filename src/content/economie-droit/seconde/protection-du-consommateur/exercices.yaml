@@ -1,0 +1,67 @@
+exercices:
+- titre: Quelle protection ?
+  difficulte: 1
+  type: application
+  enonce: 'Indique la règle applicable : un jean acheté en magasin ne plaît plus ; une console achetée en ligne il y a 5 jours ; un lave-linge acheté neuf tombe en panne au bout de 8 mois.'
+  indice: Lieu d'achat et délai.
+  etapes:
+  - type: methode
+    titre: Jean en magasin
+    texte: Pas de droit de rétractation légal ; échange possible si le magasin l'accepte.
+  - type: methode
+    titre: Console en ligne
+    texte: Droit de rétractation de 14 jours.
+  - type: methode
+    titre: Lave-linge
+    texte: Garantie légale de conformité de 2 ans.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois situations, trois règles différentes.</mark>
+- titre: Données personnelles ?
+  difficulte: 2
+  type: methode
+  enonce: 'Indique si ces informations sont des données personnelles : nom et prénom ; adresse IP d''un ordinateur ; nombre total de clients d''un magasin ; photo d''un client ; historique d''achats lié à une carte de fidélité.'
+  indice: Identifier une personne.
+  etapes:
+  - type: methode
+    titre: Oui
+    texte: Nom et prénom, adresse IP, photo, historique lié à une carte de fidélité.
+  - type: methode
+    titre: Non
+    texte: Le nombre total de clients est une donnée anonyme.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre données personnelles sur cinq.</mark>
+- titre: Case précochée
+  difficulte: 2
+  type: piege
+  enonce: 'Un site affirme : « Le client a accepté de recevoir nos offres partenaires, la case était cochée par défaut et il ne l''a pas décochée. » Est-ce valable ?'
+  indice: Consentement selon le RGPD.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Assimiler l'absence de réaction à un consentement.
+  - type: methode
+    titre: Règle
+    texte: Le consentement doit être libre, spécifique, éclairé et donné par un acte positif ; une case précochée ne suffit pas.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le consentement n'est pas valable.</mark>
+- titre: Litige de consommation
+  difficulte: 3
+  type: bac
+  enonce: Hugo achète en ligne un smartphone présenté comme « neuf ». À la réception, il constate qu'il porte des rayures et que la batterie est usée. Le vendeur refuse de le reprendre au motif que « la boîte a été ouverte ». Analyse la situation.
+  indice: Problème, règles, application.
+  etapes:
+  - type: methode
+    titre: Problème
+    texte: Hugo peut-il obtenir le remplacement ou le remboursement ?
+  - type: methode
+    titre: Règles
+    texte: Le vendeur doit délivrer un bien conforme ; garantie légale de conformité ; droit de rétractation de 14 jours pour la vente à distance.
+  - type: methode
+    titre: Application
+    texte: Un téléphone usé n'est pas conforme à la description « neuf » ; ouvrir la boîte pour vérifier le produit ne fait pas perdre ses droits.
+  - type: conc
+    titre: Solution
+    texte: <mark>Hugo peut exiger le remplacement ou le remboursement, ou se rétracter dans les 14 jours.</mark>

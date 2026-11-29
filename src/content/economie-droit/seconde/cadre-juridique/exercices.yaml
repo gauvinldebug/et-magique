@@ -1,0 +1,70 @@
+exercices:
+- titre: Classer dans la hiérarchie
+  difficulte: 1
+  type: application
+  enonce: 'Classe du plus haut au plus bas : un arrêté préfectoral, la Constitution, une loi sur le travail, un traité européen, un décret.'
+  indice: Pyramide.
+  etapes:
+  - type: methode
+    titre: Ordre
+    texte: Constitution, traité européen, loi, décret, arrêté préfectoral.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque texte doit respecter ceux qui sont au-dessus.</mark>
+- titre: Quel tribunal ?
+  difficulte: 2
+  type: methode
+  enonce: 'Indique la juridiction compétente : un salarié conteste son licenciement ; deux commerçants se disputent une facture ; un automobiliste conduit sans permis ; un usager conteste le refus d''un permis de construire ; un locataire est en conflit avec son propriétaire.'
+  indice: Nature du litige.
+  etapes:
+  - type: methode
+    titre: Licenciement
+    texte: Conseil de prud'hommes.
+  - type: methode
+    titre: Commerçants
+    texte: Tribunal de commerce.
+  - type: methode
+    titre: Sans permis
+    texte: Tribunal correctionnel (délit).
+  - type: methode
+    titre: Permis de construire
+    texte: Tribunal administratif.
+  - type: methode
+    titre: Location
+    texte: Tribunal judiciaire.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq litiges, cinq juridictions.</mark>
+- titre: Morale ou droit ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève affirme : « Ne pas tenir sa promesse d''aider un ami à déménager, c''est violer une règle de droit. » Corrige.'
+  indice: Sanction.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre règle morale et règle de droit.
+  - type: methode
+    titre: Critère
+    texte: La règle de droit est sanctionnée par l'autorité publique ; une promesse amicale ne crée pas d'obligation juridique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est une règle morale, sans sanction juridique.</mark>
+- titre: Règlement intérieur illégal
+  difficulte: 3
+  type: bac
+  enonce: Le règlement intérieur d'une entreprise prévoit qu'un salarié en retard sera privé d'une partie de son salaire à titre d'amende. Or le Code du travail interdit les sanctions pécuniaires. Explique quelle règle s'applique, pourquoi, et quel juge saisir.
+  indice: Hiérarchie des normes.
+  etapes:
+  - type: methode
+    titre: Textes
+    texte: Règlement intérieur (document d'entreprise) et Code du travail (loi).
+  - type: methode
+    titre: Hiérarchie
+    texte: Le règlement intérieur doit respecter la loi ; une clause contraire est illégale.
+  - type: methode
+    titre: Juge
+    texte: Le salarié peut saisir le conseil de prud'hommes pour obtenir le paiement de son salaire ; l'inspection du travail peut aussi exiger le retrait de la clause.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La loi l'emporte sur le règlement intérieur.</mark>

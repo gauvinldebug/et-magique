@@ -1,0 +1,37 @@
+questions:
+- question: 'La valeur ajoutée se calcule par :'
+  choix:
+  - chiffre d'affaires − consommations intermédiaires
+  - salaires + impôts
+  - profit − investissement
+  - prix × quantité
+  bonne: 0
+  explication: Elle mesure la richesse créée.
+  revoir: cours
+- question: 'Une machine-outil fait partie :'
+  choix:
+  - du capital fixe
+  - des consommations intermédiaires
+  - du travail
+  - des dividendes
+  bonne: 0
+  explication: Elle sert plusieurs fois.
+  revoir: cours
+- question: 'Remplacer des caissiers par des caisses automatiques est :'
+  choix:
+  - une substitution du capital au travail
+  - une délocalisation
+  - une sous-traitance
+  - une baisse d'investissement
+  bonne: 0
+  explication: Plus de capital, moins de travail.
+  revoir: cours
+- question: 'Le profit rémunère :'
+  choix:
+  - le risque pris par l'entrepreneur
+  - les salariés
+  - l'État
+  - les fournisseurs
+  bonne: 0
+  explication: Ce qui reste après les charges.
+  revoir: cours

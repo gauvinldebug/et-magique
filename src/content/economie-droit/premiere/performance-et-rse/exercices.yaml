@@ -1,0 +1,73 @@
+exercices:
+- titre: Quelle dimension ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe : baisse de 20 % de la consommation d''électricité ; hausse du chiffre d''affaires ; formation de tous les salariés à la sécurité ; recrutement de personnes en situation de handicap ; tri des déchets d''atelier.'
+  indice: Économique, sociale, environnementale.
+  etapes:
+  - type: methode
+    titre: Économique
+    texte: Hausse du chiffre d'affaires.
+  - type: methode
+    titre: Sociale
+    texte: Formation à la sécurité ; recrutement de personnes handicapées.
+  - type: methode
+    titre: Environnementale
+    texte: Baisse d'électricité ; tri des déchets.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La baisse d'électricité améliore aussi la performance économique.</mark>
+- titre: Raisons de la RSE
+  difficulte: 2
+  type: methode
+  enonce: Une PME de transport remplace ses camions diesel par des camions au gaz renouvelable et met en avant cette démarche auprès de ses clients. Identifie trois raisons de ce choix.
+  indice: Ressources, image, clients.
+  etapes:
+  - type: methode
+    titre: Ressources et coûts
+    texte: Le prix du gazole est instable ; réduire sa dépendance sécurise les coûts.
+  - type: methode
+    titre: Image
+    texte: Les clients, eux-mêmes engagés, préfèrent un transporteur moins polluant.
+  - type: methode
+    titre: Réglementation
+    texte: Les zones à faibles émissions limitent l'accès des véhicules polluants aux villes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La RSE répond à des intérêts économiques autant qu'écologiques.</mark>
+- titre: Greenwashing
+  difficulte: 2
+  type: piege
+  enonce: Une marque de bouteilles d'eau en plastique affiche « 100 % écologique » parce que l'étiquette est verte. Est-ce une démarche RSE ?
+  indice: Preuve et pratique trompeuse.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre communication et engagement réel.
+  - type: methode
+    titre: Analyse
+    texte: Aucune action concrète (recyclage, réduction du plastique) n'est prouvée.
+  - type: methode
+    titre: Droit
+    texte: Une allégation environnementale non justifiée est une pratique commerciale trompeuse.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est du greenwashing, pas de la RSE.</mark>
+- titre: Démarche RSE en PFMP
+  difficulte: 3
+  type: bac
+  enonce: 'Pendant ta PFMP dans un supermarché, tu observes : dons des invendus alimentaires à une association, éclairage LED, travail du dimanche imposé, forte rotation du personnel. Analyse la démarche RSE de l''entreprise et propose une amélioration.'
+  indice: Points forts, points faibles.
+  etapes:
+  - type: methode
+    titre: Points forts
+    texte: 'Environnemental et social : dons d''invendus, économies d''énergie.'
+  - type: methode
+    titre: Points faibles
+    texte: 'Social : travail du dimanche imposé, turn-over élevé, signe de conditions de travail difficiles.'
+  - type: methode
+    titre: Amélioration
+    texte: Planning concerté, volontariat pour le dimanche, formation et perspectives d'évolution.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La RSE doit couvrir toutes les dimensions, y compris les salariés.</mark>
