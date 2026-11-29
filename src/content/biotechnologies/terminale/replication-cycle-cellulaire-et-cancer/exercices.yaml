@@ -1,0 +1,58 @@
+exercices:
+- titre: Phase du cycle
+  difficulte: 1
+  type: application
+  enonce: Une cellule contient une quantité d'ADN égale à 1,5 Q. Dans quelle phase est-elle ?
+  indice: Entre Q et 2Q.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Q en G1, 2Q en G2 et M, valeur intermédiaire pendant la réplication.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Phase S : la réplication est en cours.</mark>'
+- titre: Meselson et Stahl
+  difficulte: 2
+  type: methode
+  enonce: Prévois les proportions d'ADN lourd, intermédiaire et léger après 3 générations sur ¹⁴N.
+  indice: Les 2 brins ¹⁵N d'origine restent chacun dans une molécule.
+  etapes:
+  - type: calcul
+    titre: Nombre de molécules
+    texte: 1 molécule de départ → 8 molécules après 3 générations.
+  - type: calcul
+    titre: Intermédiaires
+    texte: '2 molécules contiennent un brin ¹⁵N : 2/8 = 25 %.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>0 % lourd, 25 % intermédiaire, 75 % léger.</mark>
+- titre: Colchicine
+  difficulte: 2
+  type: bac
+  enonce: On traite une culture de cellules à la colchicine pendant 24 h. Le pourcentage de cellules en métaphase passe de 3 % à 40 %. Interprète.
+  indice: Rôle du fuseau.
+  etapes:
+  - type: methode
+    titre: Action
+    texte: La colchicine empêche la formation du fuseau de microtubules.
+  - type: methode
+    titre: Conséquence
+    texte: 'Les chromatides ne peuvent pas se séparer : les cellules restent en métaphase.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La colchicine bloque la mitose en métaphase : les cellules s''y accumulent.</mark>'
+- titre: Sens de synthèse
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Sur le brin tardif, l''ADN polymérase synthétise de 3'' vers 5''. » Corrige.'
+  indice: Les polymérases n'ont qu'un sens.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Toute ADN polymérase allonge le brin à son extrémité 3', donc en 5'→3'.
+  - type: methode
+    titre: Brin tardif
+    texte: Il est synthétisé en 5'→3' aussi, mais par fragments, dans le sens opposé à la fourche.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le brin tardif est synthétisé en 5'→3' par fragments d'Okazaki.</mark>

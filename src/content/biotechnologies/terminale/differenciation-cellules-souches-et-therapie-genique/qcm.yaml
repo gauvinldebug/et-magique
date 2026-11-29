@@ -1,0 +1,37 @@
+questions:
+- question: Deux cellules différenciées d'un même individu ont…
+  choix:
+  - le même génome mais des ARNm différents
+  - des génomes différents
+  - les mêmes protéines
+  - les mêmes ARNm
+  bonne: 0
+  explication: Expression différente.
+  revoir: cours
+- question: Une cellule pluripotente peut donner…
+  choix:
+  - tous les types cellulaires de l'organisme
+  - seulement les cellules d'un tissu
+  - uniquement des neurones
+  - le placenta et l'embryon
+  bonne: 0
+  explication: Embryonnaires, iPS.
+  revoir: cours
+- question: Les cellules iPS sont obtenues…
+  choix:
+  - par reprogrammation de cellules adultes
+  - à partir d'embryons
+  - par mitose de neurones
+  - par fécondation
+  bonne: 0
+  explication: Yamanaka, 2006.
+  revoir: cours
+- question: En thérapie génique cellulaire, on introduit le gène fonctionnel…
+  choix:
+  - dans des cellules souches du patient, grâce à un vecteur
+  - dans les cellules reproductrices
+  - dans un embryon
+  - dans un anticorps
+  bonne: 0
+  explication: Puis réinjection.
+  revoir: cours

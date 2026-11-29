@@ -1,0 +1,61 @@
+exercices:
+- titre: Calculer une Tm
+  difficulte: 1
+  type: application
+  enonce: Calcule la Tm approchée de l'amorce 5'-GCATTAGCCTAGGATCAA-3' (18 nt).
+  indice: Compte chaque base.
+  etapes:
+  - type: calcul
+    titre: Comptage
+    texte: A = 6, T = 4, G = 4, C = 4.
+  - type: calcul
+    titre: Tm
+    texte: $2 \times (6 + 4) + 4 \times (4 + 4) = 20 + 32 = 52$ °C.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Tm ≈ 52 °C.</mark>
+- titre: Sites de restriction
+  difficulte: 2
+  type: methode
+  enonce: Dans la séquence linéaire 5'-ATGAATTCGGCTAGAATTCTA-3' (21 nt), combien de sites EcoRI (GAATTC) trouve-t-on, et combien de fragments obtient-on après digestion ?
+  indice: Cherche le motif.
+  etapes:
+  - type: methode
+    titre: Recherche
+    texte: GAATTC apparaît aux positions 3 à 8 et 14 à 19.
+  - type: methode
+    titre: Fragments
+    texte: Deux coupures sur une molécule linéaire donnent trois fragments.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux sites, trois fragments.</mark>
+- titre: Programmer une croissance
+  difficulte: 2
+  type: bac
+  enonce: Une population de 500 bactéries a un temps de génération de 30 minutes. Écris la ligne de calcul en Python et donne le nombre de bactéries après 3 heures.
+  indice: Nombre de générations t/G.
+  etapes:
+  - type: methode
+    titre: Formule
+    texte: 'En Python : N = 500 * 2 ** (180 / 30)'
+  - type: calcul
+    titre: Calcul
+    texte: $180/30 = 6$ générations, $500 \times 2^6 = 500 \times 64 = 32\,000$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>32 000 bactéries.</mark>
+- titre: Corrélation
+  difficulte: 2
+  type: piege
+  enonce: Une étude montre que les villes qui ont le plus de pharmacies ont le plus de cas de grippe. Un article conclut que les pharmacies propagent la grippe. Critique.
+  indice: Cherche un facteur commun.
+  etapes:
+  - type: methode
+    titre: Facteur caché
+    texte: Les grandes villes ont à la fois plus d'habitants, donc plus de pharmacies et plus de cas.
+  - type: methode
+    titre: Démonstration
+    texte: Il faudrait comparer des taux rapportés au nombre d'habitants, ou une étude contrôlée.
+  - type: conc
+    titre: Correction
+    texte: <mark>Corrélation due à la taille de la population, pas une causalité.</mark>

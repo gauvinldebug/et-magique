@@ -1,0 +1,37 @@
+questions:
+- question: La levure se multiplie par…
+  choix:
+  - bourgeonnement
+  - sporocyste
+  - scissiparité seulement
+  - méiose uniquement
+  bonne: 0
+  explication: Cellule fille en bourgeon.
+  revoir: cours
+- question: Aspergillus se reconnaît à…
+  choix:
+  - sa vésicule renflée portant les phialides
+  - son sporocyste
+  - ses hyphes siphonnés
+  - sa couleur verte
+  bonne: 0
+  explication: Goupillon.
+  revoir: cours
+- question: La paroi des champignons contient…
+  choix:
+  - de la chitine et des glucanes
+  - du peptidoglycane
+  - du LPS
+  - de la cellulose uniquement
+  bonne: 0
+  explication: Pas de peptidoglycane.
+  revoir: cours
+- question: Une microalgue diffère d'une cellule de feuille par…
+  choix:
+  - son organisation unicellulaire
+  - l'absence de chloroplaste
+  - l'absence de noyau
+  - l'absence de paroi
+  bonne: 0
+  explication: Vit isolée.
+  revoir: cours

@@ -1,0 +1,37 @@
+questions:
+- question: L'anode est…
+  choix:
+  - l'électrode positive
+  - l'électrode négative
+  - le puits de dépôt
+  - le marqueur
+  bonne: 0
+  explication: Attire les anions.
+  revoir: cours
+- question: À pH inférieur à son pHi, une protéine…
+  choix:
+  - est chargée positivement
+  - est chargée négativement
+  - n'a pas de charge
+  - est dénaturée
+  bonne: 0
+  explication: Migre vers la cathode.
+  revoir: cours
+- question: Dans un gel d'agarose, les petits fragments d'ADN…
+  choix:
+  - migrent plus loin
+  - migrent moins loin
+  - ne migrent pas
+  - migrent vers la cathode
+  bonne: 0
+  explication: Moins freinés.
+  revoir: cours
+- question: Les protéines se révèlent souvent…
+  choix:
+  - au bleu de Coomassie
+  - à la ninhydrine uniquement
+  - au lugol
+  - au vert de malachite
+  bonne: 0
+  explication: Coloration des protéines.
+  revoir: cours

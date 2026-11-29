@@ -1,0 +1,37 @@
+questions:
+- question: La membrane externe avec LPS est caractéristique…
+  choix:
+  - des bactéries à Gram négatif
+  - des bactéries à Gram positif
+  - des levures
+  - des virus
+  bonne: 0
+  explication: Lipide A, antigène O.
+  revoir: cours
+- question: Le lysozyme hydrolyse…
+  choix:
+  - le peptidoglycane
+  - le LPS
+  - l'ADN
+  - la membrane plasmique
+  bonne: 0
+  explication: Paroi.
+  revoir: cours
+- question: Un plasmide est…
+  choix:
+  - une petite molécule d'ADN circulaire non indispensable
+  - le chromosome principal
+  - une protéine de la paroi
+  - un organite
+  bonne: 0
+  explication: Souvent gènes de résistance.
+  revoir: cours
+- question: Sans paroi, dans l'eau distillée, une bactérie…
+  choix:
+  - éclate par entrée d'eau
+  - se déshydrate
+  - se divise plus vite
+  - forme une spore
+  bonne: 0
+  explication: Lyse osmotique.
+  revoir: cours

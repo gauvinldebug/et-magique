@@ -1,0 +1,64 @@
+exercices:
+- titre: Voie d'exposition
+  difficulte: 1
+  type: application
+  enonce: Une FDS indique H331. Quelle voie d'exposition et quelle mesure collective ?
+  indice: Lis la mention.
+  etapes:
+  - type: methode
+    titre: Mention
+    texte: 'H331 : toxique par inhalation.'
+  - type: methode
+    titre: Mesure
+    texte: Manipuler sous sorbonne, qui aspire les vapeurs.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Inhalation ; travail sous sorbonne.</mark>
+- titre: Analyse a priori
+  difficulte: 2
+  type: methode
+  enonce: 'Étape : centrifuger des tubes contenant une culture de bactéries du groupe 2. Identifie l''événement dangereux le plus probable et deux mesures.'
+  indice: Pense à l'aérosol.
+  etapes:
+  - type: methode
+    titre: Événement
+    texte: Casse ou ouverture d'un tube pendant la rotation, formant un aérosol.
+  - type: methode
+    titre: Mesures
+    texte: Tubes à vis bien fermés et nacelles équilibrées ; attendre l'arrêt complet et ouvrir les nacelles sous PSM.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Aérosol par casse de tube ; tubes fermés, équilibrage, ouverture sous PSM.</mark>
+- titre: Trier les déchets
+  difficulte: 1
+  type: bac
+  enonce: 'Où éliminer : a) une lame de microscope ayant porté un frottis ; b) une solution de sulfate de cuivre ; c) l''emballage en carton d''un paquet de gants ?'
+  indice: Nature du danger.
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Coupant souillé : conteneur rigide DASRI.'
+  - type: methode
+    titre: b
+    texte: 'Déchet chimique dangereux pour l''environnement : bidon de récupération.'
+  - type: methode
+    titre: c
+    texte: 'Non souillé : DAOM.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) DASRI piquants-coupants ; b) bidon chimique ; c) poubelle ordinaire.</mark>
+- titre: Ordre des mesures
+  difficulte: 2
+  type: piege
+  enonce: Un élève propose, pour manipuler un acide concentré, « porter des gants et des lunettes ». Que manque-t-il ?
+  indice: Ordre de priorité.
+  etapes:
+  - type: methode
+    titre: Danger
+    texte: Peut-on utiliser un acide plus dilué ou un plus petit volume ?
+  - type: methode
+    titre: Collectif
+    texte: Travail sous sorbonne, flacon stable, lave-œil accessible.
+  - type: conc
+    titre: Correction
+    texte: <mark>Réduire le danger et protéger collectivement avant les EPI.</mark>

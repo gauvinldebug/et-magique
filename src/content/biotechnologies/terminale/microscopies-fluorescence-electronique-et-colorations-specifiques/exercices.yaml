@@ -1,0 +1,58 @@
+exercices:
+- titre: Choisir
+  difficulte: 1
+  type: application
+  enonce: Quel microscope utiliser pour observer la structure d'un virus de 100 nm ?
+  indice: Résolution nécessaire.
+  etapes:
+  - type: methode
+    titre: Taille
+    texte: 100 nm, en dessous de la résolution optique (200 nm).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un microscope électronique (MET pour la structure interne).</mark>
+- titre: Fluorescence
+  difficulte: 2
+  type: methode
+  enonce: On incube des cellules avec un anticorps anti-tubuline couplé à un fluorochrome vert, puis du DAPI. Que verra-t-on ?
+  indice: Deux marquages.
+  etapes:
+  - type: methode
+    titre: Anticorps
+    texte: 'Il se fixe sur la tubuline des microtubules : réseau vert.'
+  - type: methode
+    titre: DAPI
+    texte: 'Il se fixe sur l''ADN : noyaux bleus.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Des noyaux bleus entourés d'un réseau vert de microtubules, sur fond noir.</mark>
+- titre: Tige colorée
+  difficulte: 2
+  type: bac
+  enonce: Sur une coupe de tige colorée au carmin-vert d'iode, les cellules du centre sont roses et les vaisseaux verts. Interprète.
+  indice: Nature des parois.
+  etapes:
+  - type: methode
+    titre: Rose
+    texte: 'Parois cellulosiques : parenchyme.'
+  - type: methode
+    titre: Vert
+    texte: 'Parois lignifiées : vaisseaux conducteurs.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le centre est un parenchyme à parois cellulosiques ; les vaisseaux ont des parois lignifiées.</mark>
+- titre: Plus de grossissement
+  difficulte: 2
+  type: piege
+  enonce: Un élève veut voir des ribosomes (25 nm) en remplaçant l'objectif × 100 par un oculaire plus puissant au microscope optique. Corrige.
+  indice: Limite de résolution.
+  etapes:
+  - type: methode
+    titre: Limite
+    texte: La résolution optique est d'environ 200 nm.
+  - type: methode
+    titre: Conséquence
+    texte: Grossir l'image ne sépare pas des détails de 25 nm.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Il faut un microscope électronique : seul il résout des détails de cette taille.</mark>'

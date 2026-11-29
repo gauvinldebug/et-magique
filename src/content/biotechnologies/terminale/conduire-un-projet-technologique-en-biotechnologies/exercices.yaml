@@ -1,0 +1,64 @@
+exercices:
+- titre: Type de méthode
+  difficulte: 1
+  type: application
+  enonce: 'Classe chaque activité : a) vérifier qu''un lait respecte un seuil de germes ; b) produire des levures en bioréacteur ; c) tester si un extrait de plante inhibe une bactérie.'
+  indice: Objectif de chaque activité.
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Comparer à une norme : contrôle.'
+  - type: methode
+    titre: b
+    texte: 'Fabriquer de façon reproductible : production.'
+  - type: methode
+    titre: c
+    texte: 'Question nouvelle : recherche.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) contrôle ; b) production ; c) recherche.</mark>
+- titre: Concevoir une expérience
+  difficulte: 2
+  type: methode
+  enonce: 'Hypothèse : le saccharose favorise la croissance d''une levure. Propose une expérience et ses témoins.'
+  indice: Un seul facteur varie.
+  etapes:
+  - type: methode
+    titre: Facteur
+    texte: Même milieu, même inoculum, même température ; seule la présence de saccharose varie.
+  - type: methode
+    titre: Témoins
+    texte: Milieu sans saccharose ensemencé (comparaison) ; milieu avec saccharose non ensemencé (vérifie l'absence de contamination).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Comparer la croissance avec et sans saccharose, toutes conditions égales, avec un témoin non ensemencé.</mark>
+- titre: Valider puis interpréter
+  difficulte: 2
+  type: bac
+  enonce: Lors d'un dosage, l'étalon de contrôle donne une valeur hors de l'intervalle d'acceptabilité, mais les échantillons donnent les valeurs espérées. Que conclure ?
+  indice: Ordre des étapes.
+  etapes:
+  - type: methode
+    titre: Procédure
+    texte: Un étalon de contrôle non acceptable invalide la procédure de la série.
+  - type: methode
+    titre: Conséquence
+    texte: Les valeurs des échantillons ne sont pas exploitables, même si elles plaisent.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Résultats non exploitables : chercher les erreurs évitables et refaire la série.</mark>'
+- titre: Biais de confirmation
+  difficulte: 2
+  type: piege
+  enonce: Un groupe obtient trois mesures sur quatre en accord avec son hypothèse et écarte la quatrième « car la manipulation a dû rater ». Critique.
+  indice: Critères fixés à l'avance.
+  etapes:
+  - type: methode
+    titre: Problème
+    texte: Écarter une mesure seulement parce qu'elle contredit l'hypothèse est un biais de confirmation.
+  - type: methode
+    titre: Bonne pratique
+    texte: Une mesure ne s'écarte que pour une erreur identifiée et notée, ou selon un critère statistique fixé à l'avance.
+  - type: conc
+    titre: Correction
+    texte: <mark>Garder la mesure, chercher une erreur réelle, et répéter l'essai.</mark>

@@ -1,0 +1,37 @@
+questions:
+- question: Pour 3 µL, on choisit…
+  choix:
+  - une P10
+  - une P200
+  - une P1000
+  - une pipette jaugée
+  bonne: 0
+  explication: Gamme adaptée.
+  revoir: cours
+- question: Un tampon 10X utilisé à 1X dans 50 µL nécessite…
+  choix:
+  - 5 µL
+  - 10 µL
+  - 0,5 µL
+  - 50 µL
+  bonne: 0
+  explication: 50 / 10.
+  revoir: cours
+- question: Le témoin négatif d'une PCR contient…
+  choix:
+  - de l'eau à la place de l'ADN
+  - de l'ADN connu
+  - uniquement l'enzyme
+  - rien du tout
+  bonne: 0
+  explication: Contamination.
+  revoir: cours
+- question: Un solvant volatil et toxique se range…
+  choix:
+  - dans une armoire ventilée
+  - au congélateur
+  - sur la paillasse
+  - avec les acides
+  bonne: 0
+  explication: Vapeurs.
+  revoir: cours

@@ -1,0 +1,37 @@
+questions:
+- question: L'EDTA protège l'ADN car…
+  choix:
+  - il capte les ions Mg²⁺ nécessaires aux DNases
+  - il dissout les membranes
+  - il précipite l'ADN
+  - il dégrade les protéines
+  bonne: 0
+  explication: Chélateur.
+  revoir: cours
+- question: L'ADN précipite…
+  choix:
+  - dans l'éthanol froid en présence de sel
+  - dans l'eau
+  - dans le détergent
+  - dans le tampon TE
+  bonne: 0
+  explication: Solubilité différentielle.
+  revoir: cours
+- question: Un rapport A260/A280 de 1,8 indique…
+  choix:
+  - un ADN peu contaminé par des protéines
+  - un ADN dégradé
+  - une forte contamination protéique
+  - de l'ARN pur
+  bonne: 0
+  explication: Pureté.
+  revoir: cours
+- question: Une absorbance de 1 à 260 nm correspond à environ…
+  choix:
+  - 50 µg/mL d'ADN double brin
+  - 1 mg/mL
+  - 5 µg/mL
+  - 500 µg/mL
+  bonne: 0
+  explication: Cuve de 1 cm.
+  revoir: cours

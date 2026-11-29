@@ -1,0 +1,37 @@
+questions:
+- question: Avec un colorant vital, une cellule vivante…
+  choix:
+  - reste incolore
+  - est colorée en bleu
+  - éclate
+  - devient fluorescente
+  bonne: 0
+  explication: Membrane intacte.
+  revoir: cours
+- question: La porosité d'une membrane de filtration bactériologique est d'environ…
+  choix:
+  - 0,45 µm
+  - 45 µm
+  - 4,5 mm
+  - 0,45 nm
+  bonne: 0
+  explication: Retient les bactéries.
+  revoir: cours
+- question: Le résultat d'une filtration d'eau s'exprime souvent en…
+  choix:
+  - UFC pour 100 mL
+  - cellules par µL
+  - grammes par litre
+  - mm de zone
+  bonne: 0
+  explication: Volume filtré.
+  revoir: cours
+- question: Le dénombrement en surface convient bien…
+  choix:
+  - aux aérobies stricts et à l'observation des colonies
+  - aux anaérobies stricts
+  - aux eaux très peu chargées
+  - aux virus
+  bonne: 0
+  explication: 0,1 mL étalé.
+  revoir: cours

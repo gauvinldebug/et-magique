@@ -1,0 +1,58 @@
+exercices:
+- titre: Cible d'un médicament
+  difficulte: 1
+  type: application
+  enonce: Le raltégravir bloque l'insertion de l'ADN viral dans le chromosome. Quelle enzyme cible-t-il ?
+  indice: Étape d'intégration.
+  etapes:
+  - type: methode
+    titre: Étape
+    texte: Intégration de l'ADN viral.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'intégrase.</mark>
+- titre: Lire une courbe
+  difficulte: 2
+  type: methode
+  enonce: Un patient non traité a 180 T4/mm³ et une candidose œsophagienne. À quel stade est-il ? Justifie.
+  indice: Seuil de 200.
+  etapes:
+  - type: methode
+    titre: T4
+    texte: 'Moins de 200/mm³ : immunodéficience sévère.'
+  - type: methode
+    titre: Infection
+    texte: 'Candidose grave : infection opportuniste.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Stade sida.</mark>
+- titre: Accident au laboratoire
+  difficulte: 2
+  type: bac
+  enonce: Un technicien se pique avec une aiguille ayant servi à un prélèvement sanguin. Décris la conduite à tenir.
+  indice: Ordre des gestes.
+  etapes:
+  - type: methode
+    titre: Immédiatement
+    texte: Ne pas faire saigner, laver à l'eau et au savon, rincer.
+  - type: methode
+    titre: Ensuite
+    texte: Désinfecter au moins 5 minutes, consulter en urgence le médecin référent pour un éventuel TPE.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Laver, désinfecter, consulter en urgence (TPE au plus tard sous 48 h), déclarer l'accident.</mark>
+- titre: Test négatif
+  difficulte: 2
+  type: piege
+  enonce: Une personne fait un test sérologique VIH une semaine après une prise de risque. Il est négatif ; elle se croit non infectée. Corrige.
+  indice: Délai d'apparition des anticorps.
+  etapes:
+  - type: methode
+    titre: Fenêtre
+    texte: Les anticorps apparaissent 3 à 6 semaines après la contamination.
+  - type: methode
+    titre: Conséquence
+    texte: Un test précoce peut être faussement rassurant.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Le test est trop précoce : il faut le refaire après la fenêtre sérologique, et consulter pour un éventuel TPE.</mark>'

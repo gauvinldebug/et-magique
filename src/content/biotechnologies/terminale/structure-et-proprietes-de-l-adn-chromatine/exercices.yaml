@@ -1,0 +1,61 @@
+exercices:
+- titre: Brin complémentaire
+  difficulte: 1
+  type: application
+  enonce: Écris le brin complémentaire de 5'-ATGCCGTT-3' en indiquant ses extrémités.
+  indice: Complémentaire et antiparallèle.
+  etapes:
+  - type: methode
+    titre: Complémentarité
+    texte: 'A↔T, C↔G, base par base : 3''-TACGGCAA-5''.'
+  - type: methode
+    titre: Écriture 5'→3'
+    texte: 'On le relit dans l''autre sens : 5''-AACGGCAT-3''.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>3'-TACGGCAA-5', soit 5'-AACGGCAT-3'.</mark>
+- titre: Comparer des Tm
+  difficulte: 2
+  type: methode
+  enonce: Deux ADN de même longueur ont 35 % et 65 % de C+G. Lequel a la Tm la plus élevée ? Justifie.
+  indice: Liaisons hydrogène.
+  etapes:
+  - type: methode
+    titre: Nombre de liaisons
+    texte: 'C≡G : 3 liaisons H ; A=T : 2.'
+  - type: methode
+    titre: Stabilité
+    texte: L'ADN à 65 % de C+G a plus de liaisons H à rompre.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'ADN à 65 % de C+G a la Tm la plus élevée.</mark>
+- titre: Extraction
+  difficulte: 2
+  type: bac
+  enonce: Lors d'une extraction, on ajoute du NaCl puis de l'éthanol froid au broyat filtré. Explique le rôle de chaque réactif.
+  indice: Charges et solvant.
+  etapes:
+  - type: methode
+    titre: NaCl
+    texte: Les ions Na⁺ neutralisent les charges négatives des phosphates.
+  - type: methode
+    titre: Éthanol
+    texte: Solvant peu polaire où l'ADN neutralisé n'est plus soluble.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le sel neutralise l'ADN et l'éthanol le fait précipiter.</mark>
+- titre: Plus d'ADN ?
+  difficulte: 2
+  type: piege
+  enonce: En chauffant une solution d'ADN à 95 °C, A260 passe de 0,50 à 0,70. Un élève conclut que la chaleur a produit de l'ADN. Corrige.
+  indice: Effet hyperchrome.
+  etapes:
+  - type: methode
+    titre: Erreur
+    texte: La quantité d'ADN n'a pas changé.
+  - type: methode
+    titre: Explication
+    texte: Les brins séparés absorbent plus que la double hélice.
+  - type: conc
+    titre: Correction
+    texte: '<mark>C''est l''effet hyperchrome : l''ADN s''est dénaturé.</mark>'

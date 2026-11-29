@@ -1,0 +1,37 @@
+questions:
+- question: EcoRI coupe en laissant…
+  choix:
+  - des bouts collants
+  - des bouts francs
+  - de l'ARN
+  - un ADN simple brin entier
+  bonne: 0
+  explication: G^AATTC.
+  revoir: cours
+- question: Un plasmide circulaire coupé en 3 sites donne…
+  choix:
+  - 3 fragments
+  - 4 fragments
+  - 2 fragments
+  - 6 fragments
+  bonne: 0
+  explication: k fragments.
+  revoir: cours
+- question: Le marqueur de sélection d'un vecteur sert à…
+  choix:
+  - ne garder que les bactéries qui ont reçu le plasmide
+  - faire répliquer le plasmide
+  - insérer le gène
+  - couper l'ADN
+  bonne: 0
+  explication: Résistance à un antibiotique.
+  revoir: cours
+- question: L'ADN ligase…
+  choix:
+  - reforme les liaisons phosphodiester entre fragments
+  - coupe l'ADN
+  - copie l'ADN
+  - colore l'ADN
+  bonne: 0
+  explication: Colle.
+  revoir: cours

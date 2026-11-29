@@ -1,0 +1,37 @@
+questions:
+- question: En phase exponentielle, ln(atténuance) en fonction du temps donne…
+  choix:
+  - une droite
+  - une parabole
+  - un plateau
+  - une courbe en cloche
+  bonne: 0
+  explication: Pente μ.
+  revoir: cours
+- question: La relation entre μ et G est…
+  choix:
+  - μ = ln 2 / G
+  - μ = G / ln 2
+  - μ = 2G
+  - μ = G²
+  bonne: 0
+  explication: Doublement.
+  revoir: cours
+- question: Le rôle d'un enrichissement est…
+  choix:
+  - de favoriser le micro-organisme recherché
+  - de stériliser l'échantillon
+  - de compter les colonies
+  - d'identifier l'espèce
+  bonne: 0
+  explication: Milieu sélectif liquide.
+  revoir: cours
+- question: En phase stationnaire…
+  choix:
+  - la biomasse est maximale et constante
+  - les bactéries ne vivent plus
+  - la croissance est maximale
+  - la latence commence
+  bonne: 0
+  explication: Naissances = morts.
+  revoir: cours

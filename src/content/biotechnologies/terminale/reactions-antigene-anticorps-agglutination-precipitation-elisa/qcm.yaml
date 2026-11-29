@@ -1,0 +1,37 @@
+questions:
+- question: L'agglutination concerne…
+  choix:
+  - un antigène particulaire
+  - un antigène soluble uniquement
+  - l'ADN
+  - les enzymes seules
+  bonne: 0
+  explication: Bactéries, globules rouges.
+  revoir: cours
+- question: En ELISA indirecte, le conjugué est…
+  choix:
+  - un anticorps anti-immunoglobuline couplé à une enzyme
+  - l'antigène fixé
+  - le sérum du patient
+  - le substrat
+  bonne: 0
+  explication: Reconnaît les anticorps du patient.
+  revoir: cours
+- question: Le témoin négatif valide…
+  choix:
+  - la spécificité de la réaction
+  - l'efficacité des réactifs
+  - la concentration en antigène
+  - la température
+  bonne: 0
+  explication: Pas de signal sans cible.
+  revoir: cours
+- question: Dans la méthode d'Ouchterlony, des arcs qui se croisent indiquent…
+  choix:
+  - deux antigènes différents
+  - le même antigène
+  - une identité partielle
+  - une absence d'anticorps
+  bonne: 0
+  explication: Non-identité.
+  revoir: cours

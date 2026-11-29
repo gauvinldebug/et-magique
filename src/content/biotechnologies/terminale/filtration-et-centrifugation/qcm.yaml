@@ -1,0 +1,37 @@
+questions:
+- question: Le filtrat est…
+  choix:
+  - ce qui traverse le filtre
+  - ce qui reste sur le filtre
+  - le culot
+  - le surnageant
+  bonne: 0
+  explication: Définition.
+  revoir: cours
+- question: Une centrifugeuse s'équilibre…
+  choix:
+  - en masse, avec des tubes symétriques
+  - en volume seulement
+  - avec un seul tube
+  - sans couvercle
+  bonne: 0
+  explication: Sécurité.
+  revoir: cours
+- question: Après centrifugation d'une culture bactérienne, les bactéries sont…
+  choix:
+  - dans le culot
+  - dans le surnageant
+  - dans le filtrat
+  - détruites
+  bonne: 0
+  explication: Sédimentation.
+  revoir: cours
+- question: On exprime une centrifugation de préférence…
+  choix:
+  - en accélération relative (× g)
+  - en tours par seconde seulement
+  - en degrés
+  - en volts
+  bonne: 0
+  explication: Indépendant du rotor.
+  revoir: cours

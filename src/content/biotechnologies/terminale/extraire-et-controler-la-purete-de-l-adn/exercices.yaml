@@ -1,0 +1,55 @@
+exercices:
+- titre: Rôle du détergent
+  difficulte: 1
+  type: application
+  enonce: Pourquoi ajoute-t-on du SDS lors d'une extraction d'ADN ?
+  indice: Nature des membranes.
+  etapes:
+  - type: methode
+    titre: Membranes
+    texte: Elles sont formées de lipides.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le détergent dissout les membranes plasmique et nucléaire : il lyse les cellules.</mark>'
+- titre: Concentration
+  difficulte: 2
+  type: methode
+  enonce: Une solution d'ADN diluée au 1/10 a une A260 de 0,420. Calcule sa concentration.
+  indice: 50 µg/mL par unité d'absorbance.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 0,420 × 50 × 10 = 210 µg/mL.
+  - type: conc
+    titre: Réponse
+    texte: <mark>210 µg/mL.</mark>
+- titre: Pureté
+  difficulte: 2
+  type: bac
+  enonce: Deux extraits donnent A260/A280 = 1,45 et 2,05. Interprète chacun.
+  indice: Ce qui absorbe à 280 nm.
+  etapes:
+  - type: methode
+    titre: 1,45
+    texte: 'Trop bas : contamination par des protéines, déprotéinisation insuffisante.'
+  - type: methode
+    titre: 2,05
+    texte: 'Trop haut : présence d''ARN, ajouter une RNase.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le premier contient des protéines, le second de l'ARN.</mark>
+- titre: Filaments blancs
+  difficulte: 2
+  type: piege
+  enonce: Après une extraction domestique, on voit beaucoup de filaments blancs. Un élève conclut que l'ADN est pur et intact. Critique.
+  indice: Ce que montre la précipitation.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Les filaments montrent qu'il y a de l'ADN, mêlé à d'autres molécules.
+  - type: methode
+    titre: Contrôles
+    texte: Mesurer les rapports d'absorbance et faire une électrophorèse.
+  - type: conc
+    titre: Correction
+    texte: <mark>On ne peut juger ni de la pureté ni de l'intégrité à l'œil.</mark>

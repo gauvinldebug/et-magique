@@ -1,0 +1,37 @@
+questions:
+- question: Les deux brins d'ADN sont reliés par…
+  choix:
+  - des liaisons hydrogène entre bases
+  - des liaisons phosphodiester
+  - des ponts disulfure
+  - des liaisons ioniques avec les histones
+  bonne: 0
+  explication: A=T et C≡G.
+  revoir: cours
+- question: L'ADN absorbe au maximum à…
+  choix:
+  - 260 nm
+  - 280 nm
+  - 540 nm
+  - 620 nm
+  bonne: 0
+  explication: Bases azotées.
+  revoir: cours
+- question: La Tm d'un ADN augmente quand…
+  choix:
+  - son pourcentage de C+G augmente
+  - son pourcentage de A+T augmente
+  - on retire tout le sel
+  - il est monocaténaire
+  bonne: 0
+  explication: Trois liaisons H.
+  revoir: cours
+- question: L'euchromatine est…
+  choix:
+  - peu condensée et transcrite
+  - très condensée et silencieuse
+  - un chromosome mitotique
+  - une histone
+  bonne: 0
+  explication: Gènes accessibles.
+  revoir: cours

@@ -1,0 +1,37 @@
+questions:
+- question: La réplication est dite semi-conservative car…
+  choix:
+  - chaque ADN fille contient un brin ancien et un brin neuf
+  - la moitié de l'ADN est perdue
+  - un seul brin est copié
+  - l'ADN est conservé à moitié dans le noyau
+  bonne: 0
+  explication: Meselson et Stahl.
+  revoir: cours
+- question: L'ADN polymérase synthétise…
+  choix:
+  - dans le sens 5'→3'
+  - dans le sens 3'→5'
+  - dans les deux sens
+  - sans matrice
+  bonne: 0
+  explication: Ajout à l'extrémité 3'.
+  revoir: cours
+- question: La réplication a lieu…
+  choix:
+  - en phase S
+  - en mitose
+  - en G1
+  - en G2
+  bonne: 0
+  explication: De Q à 2Q.
+  revoir: cours
+- question: Une cellule cancéreuse en culture…
+  choix:
+  - perd l'inhibition de contact
+  - se divise moins
+  - a un cycle normal
+  - ne réplique pas son ADN
+  bonne: 0
+  explication: Les cellules s'empilent.
+  revoir: cours

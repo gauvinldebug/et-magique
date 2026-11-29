@@ -1,0 +1,37 @@
+questions:
+- question: Une situation exposante est…
+  choix:
+  - un moment où le manipulateur peut être en contact avec le danger
+  - la blessure elle-même
+  - un équipement de protection
+  - une mention de danger
+  bonne: 0
+  explication: Maillon de la chaîne.
+  revoir: cours
+- question: Le poste de sécurité microbiologique protège…
+  choix:
+  - le manipulateur, le produit et l'environnement
+  - seulement le produit
+  - seulement les mains
+  - uniquement des vapeurs chimiques
+  bonne: 0
+  explication: Flux d'air filtré.
+  revoir: cours
+- question: Une boîte de Pétri ensemencée s'élimine…
+  choix:
+  - dans les DASRI
+  - à la poubelle ordinaire
+  - dans l'évier
+  - dans le bidon de solvants
+  bonne: 0
+  explication: Déchet à risque infectieux.
+  revoir: cours
+- question: En cas de projection dans l'œil, on rince…
+  choix:
+  - au moins 15 minutes au lave-œil
+  - quelques secondes
+  - avec de l'alcool
+  - seulement si la douleur persiste
+  bonne: 0
+  explication: Rinçage prolongé.
+  revoir: cours

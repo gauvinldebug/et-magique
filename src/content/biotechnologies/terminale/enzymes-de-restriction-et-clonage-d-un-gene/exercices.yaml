@@ -1,0 +1,55 @@
+exercices:
+- titre: Nombre de fragments
+  difficulte: 1
+  type: application
+  enonce: Un ADN linéaire de 10 kb possède trois sites BamHI. Combien de fragments obtient-on ?
+  indice: Linéaire.
+  etapes:
+  - type: calcul
+    titre: Règle
+    texte: k + 1 = 3 + 1.
+  - type: conc
+    titre: Réponse
+    texte: <mark>4 fragments.</mark>
+- titre: Tailles des fragments
+  difficulte: 2
+  type: methode
+  enonce: Un ADN linéaire de 4 000 pb est coupé par HindIII aux positions 800 et 2 900. Donne la taille des fragments.
+  indice: Différences successives.
+  etapes:
+  - type: calcul
+    titre: Fragments
+    texte: 800 ; 2 900 − 800 = 2 100 ; 4 000 − 2 900 = 1 100.
+  - type: conc
+    titre: Réponse
+    texte: <mark>800, 2 100 et 1 100 pb.</mark>
+- titre: Choisir l'enzyme
+  difficulte: 2
+  type: bac
+  enonce: Le site de clonage du vecteur contient EcoRI, BamHI et HindIII. Le gène à cloner contient un site EcoRI interne et est encadré par des sites BamHI. Quelle enzyme choisir ?
+  indice: Ne pas couper le gène.
+  etapes:
+  - type: methode
+    titre: EcoRI
+    texte: 'Couperait le gène en deux : exclue.'
+  - type: methode
+    titre: BamHI
+    texte: Encadre le gène et coupe une fois le vecteur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>BamHI.</mark>
+- titre: Colonies sur ampicilline
+  difficulte: 2
+  type: piege
+  enonce: Après transformation, 200 colonies poussent sur ampicilline, dont 150 blanches et 50 bleues. Un élève dit que les 200 contiennent le gène. Corrige.
+  indice: Rôles du marqueur et du gène rapporteur.
+  etapes:
+  - type: methode
+    titre: Ampicilline
+    texte: Elle sélectionne toutes les bactéries ayant un plasmide.
+  - type: methode
+    titre: Couleur
+    texte: Les bleues ont un plasmide sans insert (lacZ intact).
+  - type: conc
+    titre: Correction
+    texte: <mark>Seules les 150 colonies blanches contiennent probablement le gène.</mark>

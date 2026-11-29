@@ -1,0 +1,37 @@
+questions:
+- question: Le MEB donne…
+  choix:
+  - une image en relief de la surface
+  - l'ultrastructure interne d'une coupe
+  - une image en couleur d'un tissu vivant
+  - une image de fluorescence
+  bonne: 0
+  explication: Balayage.
+  revoir: cours
+- question: Un fluorochrome…
+  choix:
+  - absorbe une lumière et en réémet une de plus grande longueur d'onde
+  - émet des électrons
+  - colore en rose les parois
+  - détruit l'ADN
+  bonne: 0
+  explication: Excitation / émission.
+  revoir: cours
+- question: La résolution du microscope optique est d'environ…
+  choix:
+  - 0,2 µm
+  - 1 nm
+  - 10 µm
+  - 1 mm
+  bonne: 0
+  explication: Limite de la lumière.
+  revoir: cours
+- question: Au vert de malachite à chaud puis safranine, les spores sont…
+  choix:
+  - vertes
+  - roses
+  - violettes
+  - incolores
+  bonne: 0
+  explication: Coloration différentielle.
+  revoir: cours

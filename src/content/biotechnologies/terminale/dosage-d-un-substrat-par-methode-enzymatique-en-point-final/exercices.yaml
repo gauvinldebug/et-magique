@@ -1,0 +1,58 @@
+exercices:
+- titre: Étalon unique
+  difficulte: 1
+  type: application
+  enonce: 'Étalon à 10 mmol/L : A = 0,500. Essai : A = 0,350. Calcule la concentration de l''essai.'
+  indice: Proportionnalité.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: C = 10 × 0,350 / 0,500 = 7,0 mmol/L.
+  - type: conc
+    titre: Réponse
+    texte: <mark>7,0 mmol/L.</mark>
+- titre: Rôle des réactions
+  difficulte: 2
+  type: methode
+  enonce: 'Dans le dosage du cholestérol : cholestérol + O₂ → cholesténone + H₂O₂ (cholestérol oxydase), puis 2 H₂O₂ + chromogène → quinone-imine (peroxydase). Nomme chaque réaction et le chromophore.'
+  indice: Principale, indicatrice.
+  etapes:
+  - type: methode
+    titre: Première
+    texte: 'Réaction principale : elle transforme le substrat dosé.'
+  - type: methode
+    titre: Seconde
+    texte: 'Réaction indicatrice : elle produit la quinone-imine colorée, le chromophore.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Principale : cholestérol oxydase ; indicatrice : peroxydase ; chromophore : quinone-imine.</mark>'
+- titre: Calcul au NADPH
+  difficulte: 2
+  type: bac
+  enonce: 'Méthode HK-G6PDH : 20 µL d''échantillon dans un volume total de 1,02 mL, cuve de 1 cm. ΔA à 340 nm = 0,630 ; ε(NADPH) = 6 300 L/mol/cm. Calcule la concentration en glucose de l''échantillon.'
+  indice: Beer-Lambert puis dilution dans la cuve.
+  etapes:
+  - type: calcul
+    titre: NADPH dans la cuve
+    texte: C = 0,630 / 6 300 = 1,0 × 10⁻⁴ mol/L.
+  - type: calcul
+    titre: Échantillon
+    texte: 'Facteur 1,02 / 0,020 = 51 : 1,0 × 10⁻⁴ × 51 = 5,1 × 10⁻³ mol/L.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>5,1 mmol/L de glucose (1 glucose = 1 NADPH).</mark>
+- titre: Échantillon trop concentré
+  difficulte: 2
+  type: piege
+  enonce: Un échantillon donne A = 1,90 alors que le domaine de linéarité s'arrête à A = 1,2. Un élève calcule quand même la concentration. Corrige.
+  indice: Molécule limitante.
+  etapes:
+  - type: methode
+    titre: Problème
+    texte: 'Au-delà du domaine, le chromogène ou la loi de Beer-Lambert ne suivent plus : le résultat est sous-estimé.'
+  - type: methode
+    titre: Solution
+    texte: Diluer l'échantillon et refaire le dosage, puis multiplier par le facteur de dilution.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Le résultat n''est pas valable : il faut diluer et recommencer.</mark>'

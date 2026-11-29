@@ -1,0 +1,55 @@
+exercices:
+- titre: Orienter
+  difficulte: 1
+  type: application
+  enonce: Des cocci à Gram positif en amas donnent des bulles dans l'eau oxygénée. Vers quel genre t'orientes-tu ?
+  indice: Catalase.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Cocci Gram + en amas, catalase +.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Staphylococcus.</mark>
+- titre: Profil numérique
+  difficulte: 2
+  type: methode
+  enonce: Dans un groupe de trois tests valant 1, 2 et 4, les deux premiers sont positifs et le troisième négatif. Quel chiffre écris-tu ?
+  indice: Somme des valeurs positives.
+  etapes:
+  - type: calcul
+    titre: Somme
+    texte: 1 + 2 + 0 = 3.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le chiffre du groupe est 3.</mark>
+- titre: Limite dichotomique
+  difficulte: 2
+  type: bac
+  enonce: Une souche d'E. coli lactose négative est passée dans une clé dichotomique qui sépare d'abord lactose + et lactose −. Quel problème risque-t-on ? Quelle méthode préférer ?
+  indice: Souche atypique.
+  etapes:
+  - type: methode
+    titre: Problème
+    texte: 'La souche prend la branche lactose −, où E. coli n''est pas attendu : erreur d''identification.'
+  - type: methode
+    titre: Solution
+    texte: La méthode probabiliste tolère un caractère atypique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Risque d'erreur avec la clé ; la galerie et la base de données donneront le bon résultat.</mark>
+- titre: Culture impure
+  difficulte: 2
+  type: piege
+  enonce: Une galerie donne une espèce rare avec 85 % d'identification. On découvre ensuite deux types de colonies sur la boîte de départ. Que penser du résultat ?
+  indice: Pureté.
+  etapes:
+  - type: methode
+    titre: Problème
+    texte: Les réactions des deux espèces se sont additionnées.
+  - type: methode
+    titre: Conséquence
+    texte: Le profil ne correspond à aucune des deux.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Le résultat n''est pas valable : réisoler, vérifier la pureté et refaire la galerie.</mark>'

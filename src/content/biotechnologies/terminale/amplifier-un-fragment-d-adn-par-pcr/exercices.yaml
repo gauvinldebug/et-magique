@@ -1,0 +1,58 @@
+exercices:
+- titre: Nombre de copies
+  difficulte: 1
+  type: application
+  enonce: On part de 100 molécules cibles. Combien de copies théoriques après 20 cycles ?
+  indice: N = N₀ × 2ⁿ.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 100 × 2²⁰ = 100 × 1 048 576 ≈ 1,05 × 10⁸.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 10⁸ copies.</mark>
+- titre: Températures
+  difficulte: 2
+  type: methode
+  enonce: Explique pourquoi l'étape d'hybridation se fait à une température plus basse que la dénaturation.
+  indice: Liaisons hydrogène.
+  etapes:
+  - type: methode
+    titre: Dénaturation
+    texte: 'À 95 °C, les liaisons hydrogène sont rompues : les brins sont séparés.'
+  - type: methode
+    titre: Hybridation
+    texte: Il faut refroidir pour que les amorces forment des liaisons hydrogène avec leur séquence complémentaire.
+  - type: conc
+    titre: Réponse
+    texte: <mark>À 95 °C aucune amorce ne pourrait rester fixée ; on refroidit pour permettre l'hybridation.</mark>
+- titre: Plusieurs bandes
+  difficulte: 2
+  type: bac
+  enonce: Une PCR donne la bande attendue à 600 pb et deux autres bandes à 300 et 900 pb. Propose une explication et une solution.
+  indice: Spécificité des amorces.
+  etapes:
+  - type: methode
+    titre: Cause
+    texte: 'Les amorces se sont hybridées sur des séquences non cibles : température d''hybridation trop basse.'
+  - type: methode
+    titre: Solution
+    texte: Augmenter la température d'hybridation, ou redessiner les amorces.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Amplifications non spécifiques : augmenter la température d''hybridation.</mark>'
+- titre: Témoin négatif positif
+  difficulte: 2
+  type: piege
+  enonce: Le témoin négatif présente une faible bande à la taille attendue. Un élève valide quand même les échantillons positifs. Corrige.
+  indice: Ce que signifie cette bande.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Le témoin ne contient pas d''ADN : la bande vient d''une contamination.'
+  - type: methode
+    titre: Conséquence
+    texte: Les bandes des échantillons peuvent aussi venir de cette contamination.
+  - type: conc
+    titre: Correction
+    texte: '<mark>La série est invalide : refaire la PCR avec des réactifs neufs, en respectant la marche en avant.</mark>'

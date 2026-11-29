@@ -1,0 +1,37 @@
+questions:
+- question: Le précipité antigène-anticorps est maximal…
+  choix:
+  - à la zone d'équivalence
+  - en excès d'anticorps
+  - en excès d'antigène
+  - sans antigène
+  bonne: 0
+  explication: Réseau étendu.
+  revoir: cours
+- question: En immunodiffusion radiale, l'anticorps est…
+  choix:
+  - incorporé dans la gélose
+  - déposé dans le puits
+  - fixé au fond d'un puits de microplaque
+  - couplé à une enzyme
+  bonne: 0
+  explication: L'antigène diffuse.
+  revoir: cours
+- question: En ELISA par compétition, quand la concentration augmente…
+  choix:
+  - l'absorbance diminue
+  - l'absorbance augmente
+  - l'absorbance ne change pas
+  - le précipité augmente
+  bonne: 0
+  explication: Moins de molécule marquée fixée.
+  revoir: cours
+- question: Les aflatoxines sont produites par…
+  choix:
+  - des moisissures du genre Aspergillus
+  - des bactéries lactiques
+  - des virus
+  - des levures de boulanger
+  bonne: 0
+  explication: Céréales, arachides.
+  revoir: cours

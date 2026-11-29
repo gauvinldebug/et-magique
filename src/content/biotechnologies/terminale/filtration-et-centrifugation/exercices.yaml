@@ -1,0 +1,55 @@
+exercices:
+- titre: Choisir un filtre
+  difficulte: 1
+  type: application
+  enonce: On veut stériliser une solution de vitamines détruite par la chaleur. Quelle porosité choisir ?
+  indice: Retenir toutes les bactéries.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Il faut retenir toutes les bactéries sans chauffer.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une membrane de 0,22 µm : filtration stérilisante.</mark>'
+- titre: Accélération
+  difficulte: 2
+  type: methode
+  enonce: Un rotor de rayon 10 cm tourne à 6 000 tours/min. Calcule l'accélération relative.
+  indice: Formule donnée.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 1,118 × 10⁻⁵ × 10 × 6 000² = 1,118 × 10⁻⁵ × 10 × 3,6 × 10⁷ ≈ 4 025.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 4 000 × g.</mark>
+- titre: Où est l'enzyme ?
+  difficulte: 2
+  type: bac
+  enonce: Après broyage d'un foie, filtration sur gaze puis centrifugation à 3 000 g, où se trouve la phosphatase alcaline soluble ?
+  indice: Soluble = en solution.
+  etapes:
+  - type: methode
+    titre: Filtration
+    texte: L'enzyme soluble passe dans le filtrat.
+  - type: methode
+    titre: Centrifugation
+    texte: Les débris forment le culot, l'enzyme reste en solution.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Dans le surnageant de centrifugation du filtrat.</mark>
+- titre: Équilibrage
+  difficulte: 2
+  type: piege
+  enonce: Un élève équilibre un tube contenant 10 mL de solution de saccharose à 40 % avec un tube contenant 10 mL d'eau. Corrige.
+  indice: Masse volumique.
+  etapes:
+  - type: methode
+    titre: Erreur
+    texte: 'Même volume mais masses différentes : la solution de saccharose est plus dense.'
+  - type: methode
+    titre: Méthode
+    texte: Peser les deux tubes et ajuster, ou utiliser le même liquide.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Il faut équilibrer en masse : les tubes ne sont pas équilibrés.</mark>'

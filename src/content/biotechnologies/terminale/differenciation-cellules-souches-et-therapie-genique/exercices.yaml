@@ -1,0 +1,58 @@
+exercices:
+- titre: Gène présent ?
+  difficulte: 1
+  type: application
+  enonce: Le gène de l'insuline est-il présent dans un neurone ? Est-il exprimé ?
+  indice: Même génome.
+  etapes:
+  - type: methode
+    titre: Présence
+    texte: 'Toutes les cellules ont le même génome : oui.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le gène est présent mais réprimé : il n''est exprimé que dans les cellules β du pancréas.</mark>'
+- titre: Interpréter une RT-PCR
+  difficulte: 2
+  type: methode
+  enonce: L'ARNm A est détecté dans tous les tissus, l'ARNm B seulement dans le muscle. Qu'en déduis-tu sur les gènes correspondants ?
+  indice: Gènes de ménage et gènes spécifiques.
+  etapes:
+  - type: methode
+    titre: A
+    texte: 'Exprimé partout : gène de fonctionnement général.'
+  - type: methode
+    titre: B
+    texte: 'Exprimé dans le muscle seulement : lié à sa fonction.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>A est un gène de ménage, B un gène spécifique de la différenciation musculaire.</mark>
+- titre: Thérapie génique
+  difficulte: 2
+  type: bac
+  enonce: Pourquoi corrige-t-on des cellules souches hématopoïétiques plutôt que des lymphocytes matures du patient ?
+  indice: Auto-renouvellement.
+  etapes:
+  - type: methode
+    titre: Lymphocytes matures
+    texte: 'Ils ont une durée de vie limitée : l''effet disparaîtrait.'
+  - type: methode
+    titre: Cellules souches
+    texte: Elles s'auto-renouvellent et produisent sans cesse de nouveaux lymphocytes corrigés.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les cellules souches assurent une correction durable de la fonction.</mark>
+- titre: Gènes perdus
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Les cellules du foie ont perdu les gènes du muscle au cours de la différenciation. » Corrige à l''aide des cellules iPS.'
+  indice: Reprogrammation.
+  etapes:
+  - type: methode
+    titre: Fait expérimental
+    texte: Des cellules différenciées peuvent être reprogrammées en cellules pluripotentes.
+  - type: methode
+    titre: Conséquence
+    texte: Elles ont donc gardé tous leurs gènes.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Aucun gène n''est perdu : ils sont réprimés, et la reprogrammation le prouve.</mark>'

@@ -1,0 +1,37 @@
+questions:
+- question: Un agent bactériostatique…
+  choix:
+  - arrête la multiplication sans tuer
+  - tue toutes les bactéries
+  - détruit les spores
+  - stérilise
+  bonne: 0
+  explication: Effet réversible.
+  revoir: cours
+- question: Les β-lactamines agissent sur…
+  choix:
+  - la synthèse de la paroi
+  - les ribosomes
+  - la membrane
+  - l'ARN
+  bonne: 0
+  explication: Peptidoglycane.
+  revoir: cours
+- question: Une souche est classée sensible quand…
+  choix:
+  - son diamètre est supérieur ou égal au diamètre critique supérieur
+  - sa zone est la plus grande de la boîte
+  - elle pousse au contact du disque
+  - sa CMI est très élevée
+  bonne: 0
+  explication: Comparaison aux valeurs critiques.
+  revoir: cours
+- question: Une résistance acquise peut provenir…
+  choix:
+  - d'un plasmide portant un gène de résistance
+  - de la membrane externe de toutes les Gram −
+  - de l'absence de paroi chez l'espèce
+  - du milieu Mueller-Hinton
+  bonne: 0
+  explication: Mutation ou transfert.
+  revoir: cours

@@ -1,0 +1,61 @@
+exercices:
+- titre: Taille réelle
+  difficulte: 1
+  type: application
+  enonce: Sur une électronographie à × 10 000, une coque mesure 1 cm de diamètre. Calcule son diamètre réel.
+  indice: Convertis en µm.
+  etapes:
+  - type: calcul
+    titre: Conversion
+    texte: 1 cm = 10 000 µm.
+  - type: calcul
+    titre: Calcul
+    texte: 10 000 / 10 000 = 1 µm.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Diamètre réel : 1 µm.</mark>'
+- titre: Lyse osmotique
+  difficulte: 2
+  type: methode
+  enonce: On ajoute du lysozyme à deux suspensions de Bacillus, l'une dans l'eau distillée, l'autre dans du saccharose isotonique. Prévois et explique les résultats.
+  indice: Rôle de la paroi face à l'osmose.
+  etapes:
+  - type: methode
+    titre: Eau distillée
+    texte: 'Sans paroi, l''eau entre par osmose : les bactéries éclatent.'
+  - type: methode
+    titre: Isotonique
+    texte: 'Pas d''entrée d''eau : les bactéries survivent sous forme de protoplastes sphériques.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La paroi protège de la lyse osmotique ; sans elle, seul un milieu isotonique évite l'éclatement.</mark>
+- titre: Endotoxine
+  difficulte: 2
+  type: bac
+  enonce: Un patient atteint d'une septicémie à Escherichia coli voit sa fièvre augmenter juste après le début d'un antibiotique efficace. Explique.
+  indice: Structure de la paroi des Gram −.
+  etapes:
+  - type: methode
+    titre: Paroi
+    texte: 'E. coli est Gram négatif : sa membrane externe contient du LPS.'
+  - type: methode
+    titre: Effet de l'antibiotique
+    texte: La mort des bactéries libère le lipide A, endotoxine.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La libération massive d'endotoxine par les bactéries tuées provoque la fièvre.</mark>
+- titre: Gram douteux
+  difficulte: 2
+  type: piege
+  enonce: Un élève colore un staphylocoque préalablement traité au lysozyme et le trouve rose. Il conclut que le staphylocoque est Gram négatif. Corrige.
+  indice: Effet du lysozyme.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le lysozyme a détruit le peptidoglycane épais.
+  - type: methode
+    titre: Conséquence
+    texte: Le complexe violet n'est plus retenu.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le staphylocoque est Gram positif ; sans paroi, il ne retient plus le violet.</mark>
