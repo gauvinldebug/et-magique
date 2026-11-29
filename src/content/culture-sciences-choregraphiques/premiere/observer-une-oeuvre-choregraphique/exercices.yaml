@@ -1,0 +1,67 @@
+exercices:
+- titre: Nommer un procédé
+  difficulte: 1
+  type: application
+  enonce: 'Nomme le procédé : a) quatre danseurs font la même phrase en même temps ; b) ils la refont l''un après l''autre avec deux temps de décalage ; c) à chaque reprise, un geste nouveau s''ajoute.'
+  indice: Unisson, canon, accumulation.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Unisson.
+  - type: methode
+    titre: b
+    texte: Canon.
+  - type: methode
+    titre: c
+    texte: Accumulation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Unisson, canon, accumulation.</mark>
+- titre: Motif ou signature ?
+  difficulte: 1
+  type: application
+  enonce: a) Dans une pièce, une chute en spirale revient sept fois. b) On retrouve les mêmes chutes en spirale dans quatre pièces de la même chorégraphe. Motif ou signature ?
+  indice: Dans une pièce ou d'une œuvre à l'autre.
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Motif chorégraphique : retour dans une même pièce.'
+  - type: methode
+    titre: b
+    texte: 'Signature : trait récurrent d''une chorégraphe.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) motif, b) signature.</mark>
+- titre: Analyser une captation
+  difficulte: 2
+  type: methode
+  enonce: Un réalisateur filme un duo en gros plans successifs sur les mains, avec des coupes rapides. Quel effet ? Quel inconvénient ?
+  indice: Cadre et montage.
+  etapes:
+  - type: methode
+    titre: Effet
+    texte: On voit la précision des contacts et l'intimité du duo ; le montage rapide crée de la nervosité.
+  - type: methode
+    titre: Inconvénient
+    texte: On perd la vision des corps entiers, des trajets et de la composition dans l'espace.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le film met en valeur le détail, au prix de la vision d'ensemble.</mark>
+- titre: Passer à l'argumentation
+  difficulte: 3
+  type: bac
+  enonce: 'À partir de ces notes : « plateau couvert de terre, danseurs pieds nus, chutes répétées, musique de plus en plus forte, corps salis », rédige un court paragraphe argumenté sur l''effet produit.'
+  indice: Élément, effet, intention.
+  etapes:
+  - type: methode
+    titre: Éléments
+    texte: La terre garde la trace des corps ; les chutes répétées et la musique qui monte installent une progression.
+  - type: methode
+    titre: Effets
+    texte: Épuisement visible, violence croissante, corps marqués par l'effort.
+  - type: methode
+    titre: Intention possible
+    texte: Montrer un rituel collectif qui pousse les corps à bout.
+  - type: conc
+    titre: Paragraphe
+    texte: '<mark>La terre, les chutes et la montée sonore transforment l''effort en image : les corps salis rendent visible l''épuisement d''un rituel collectif.</mark>'

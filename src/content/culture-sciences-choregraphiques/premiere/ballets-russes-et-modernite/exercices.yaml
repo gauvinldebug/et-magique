@@ -1,0 +1,67 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe chaque ballet à son chorégraphe : Petrouchka, Le Sacre du printemps, Parade, Les Noces, Apollon musagète.'
+  indice: Fokine, Nijinski, Massine, Nijinska, Balanchine.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Petrouchka : Fokine ; Sacre : Nijinski ; Parade : Massine ; Les Noces : Nijinska ; Apollon musagète : Balanchine.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq ballets, cinq chorégraphes.</mark>
+- titre: Pourquoi le scandale ?
+  difficulte: 2
+  type: methode
+  enonce: Donne deux raisons musicales et deux raisons chorégraphiques au scandale du Sacre du printemps.
+  indice: Rythme, dissonance ; en dedans, poids.
+  etapes:
+  - type: methode
+    titre: Musique
+    texte: Rythmes irréguliers aux accents violents ; dissonances et orchestre massif.
+  - type: methode
+    titre: Danse
+    texte: Pieds en dedans et corps voûtés, contraires à l'en-dehors ; sauts lourds et piétinements, contraires à l'élévation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une musique et une danse qui renversent tous les codes de la beauté classique.</mark>
+- titre: Œuvre d'art totale
+  difficulte: 2
+  type: application
+  enonce: Montre avec Parade que les Ballets russes réunissent plusieurs arts.
+  indice: Qui a fait quoi ?
+  etapes:
+  - type: methode
+    titre: Texte
+    texte: Argument de Jean Cocteau.
+  - type: methode
+    titre: Musique
+    texte: Erik Satie, avec bruits de machine à écrire.
+  - type: methode
+    titre: Peinture
+    texte: Décors et costumes cubistes de Picasso.
+  - type: methode
+    titre: Danse
+    texte: Chorégraphie de Massine.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre artistes d'avant-garde pour une seule œuvre.</mark>
+- titre: Un héritage vivant
+  difficulte: 3
+  type: bac
+  enonce: Pourquoi Le Sacre du printemps est-il devenu une œuvre que des centaines de chorégraphes recréent ? Appuie-toi sur au moins un exemple.
+  indice: Force de la musique, thème, liberté.
+  etapes:
+  - type: methode
+    titre: Musique
+    texte: La partition de Stravinsky, très rythmique, porte la danse et laisse une grande liberté d'interprétation.
+  - type: methode
+    titre: Thème
+    texte: 'Le sacrifice, la violence du groupe sur l''individu, la nature : des sujets universels.'
+  - type: methode
+    titre: Exemple
+    texte: 'Pina Bausch (1975) : plateau couvert de terre, danseurs épuisés, élue dans une robe rouge.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Une œuvre ouverte, qui permet à chaque époque de dire sa vision du corps et du groupe.</mark>

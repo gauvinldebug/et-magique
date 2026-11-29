@@ -1,0 +1,37 @@
+questions:
+- question: 'Le tempo désigne :'
+  choix:
+  - la vitesse de la pulsation
+  - le nombre de temps par mesure
+  - l'intensité du son
+  - le timbre
+  bonne: 0
+  explication: Mesuré en bpm.
+  revoir: cours
+- question: 'Une valse est en mesure :'
+  choix:
+  - 3/4
+  - 2/4
+  - 4/4
+  - 7/8
+  bonne: 0
+  explication: Un temps fort, deux temps faibles.
+  revoir: cours
+- question: 'Un ostinato est :'
+  choix:
+  - un motif répété obstinément
+  - un silence
+  - un changement de tempo
+  - une danse baroque
+  bonne: 0
+  explication: 'Exemple : la caisse claire du Boléro.'
+  revoir: cours
+- question: 'Chez Cunningham, la relation danse-musique est souvent :'
+  choix:
+  - l'indépendance
+  - la stricte synchronisation
+  - l'imitation
+  - l'absence de danse
+  bonne: 0
+  explication: Danse et musique coexistent sans se caler.
+  revoir: cours

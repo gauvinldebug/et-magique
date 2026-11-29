@@ -1,0 +1,37 @@
+questions:
+- question: 'Le Boléro (1928) est de :'
+  choix:
+  - Maurice Ravel
+  - Claude Debussy
+  - Erik Satie
+  - John Cage
+  bonne: 0
+  explication: Ostinato de caisse claire et crescendo.
+  revoir: cours
+- question: 'La musique concrète est inventée en 1948 par :'
+  choix:
+  - Pierre Schaeffer
+  - Arnold Schoenberg
+  - Steve Reich
+  - Tchaïkovski
+  bonne: 0
+  explication: Composer avec des sons enregistrés.
+  revoir: cours
+- question: 'Steve Reich est un représentant du :'
+  choix:
+  - minimalisme
+  - romantisme
+  - baroque
+  - dodécaphonisme
+  bonne: 0
+  explication: Musique répétitive, déphasage.
+  revoir: cours
+- question: 'Le leitmotiv est associé à :'
+  choix:
+  - Wagner
+  - Lully
+  - Cage
+  - Bach
+  bonne: 0
+  explication: Thème lié à un personnage.
+  revoir: cours

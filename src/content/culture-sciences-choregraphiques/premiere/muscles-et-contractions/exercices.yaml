@@ -1,0 +1,70 @@
+exercices:
+- titre: Type de contraction
+  difficulte: 1
+  type: application
+  enonce: Quel type de contraction pour le mollet ? a) monter sur demi-pointe ; b) tenir l'équilibre sur demi-pointe ; c) redescendre lentement.
+  indice: Raccourcir, tenir, freiner.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Concentrique.
+  - type: methode
+    titre: b
+    texte: Isométrique.
+  - type: methode
+    titre: c
+    texte: Excentrique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Concentrique, isométrique, excentrique.</mark>
+- titre: Agoniste et antagoniste
+  difficulte: 2
+  type: methode
+  enonce: Lors d'un développé devant, quel muscle de la hanche est agoniste, lequel est antagoniste ? Que doit faire l'antagoniste ?
+  indice: Flexion de hanche.
+  etapes:
+  - type: methode
+    titre: Agoniste
+    texte: Le psoas et les fléchisseurs de hanche lèvent la jambe.
+  - type: methode
+    titre: Antagoniste
+    texte: Les ischio-jambiers et le grand fessier (arrière).
+  - type: methode
+    titre: Rôle
+    texte: Se relâcher et s'allonger pour laisser monter la jambe, tout en contrôlant.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Psoas agoniste, ischio-jambiers antagonistes qui doivent céder.</mark>
+- titre: Les courbatures
+  difficulte: 2
+  type: application
+  enonce: Après un stage où les élèves ont fait de nombreux sauts, ils ont des courbatures aux mollets et aux cuisses. Explique pourquoi.
+  indice: Réception, excentrique.
+  etapes:
+  - type: methode
+    titre: Cause
+    texte: À chaque réception, mollets et quadriceps travaillent en excentrique pour amortir.
+  - type: methode
+    titre: Effet
+    texte: Ce type de contraction crée des micro-lésions des fibres, d'où les courbatures.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les réceptions sollicitent fortement la contraction excentrique.</mark>
+- titre: Le gainage
+  difficulte: 3
+  type: bac
+  enonce: Explique pourquoi un bon gainage du tronc améliore à la fois la qualité esthétique et la sécurité d'un danseur.
+  indice: Muscles profonds, transmission, protection.
+  etapes:
+  - type: methode
+    titre: Muscles
+    texte: Transverse, multifides, obliques travaillent en isométrique pour stabiliser bassin et colonne.
+  - type: methode
+    titre: Esthétique
+    texte: Un centre stable permet des lignes nettes, des tours et des équilibres plus maîtrisés.
+  - type: methode
+    titre: Sécurité
+    texte: La colonne est protégée lors des sauts, des portés et des extensions.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le gainage est la base qui rend le mouvement à la fois beau et sûr.</mark>

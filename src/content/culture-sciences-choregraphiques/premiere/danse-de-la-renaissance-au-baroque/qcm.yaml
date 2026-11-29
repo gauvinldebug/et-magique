@@ -1,0 +1,37 @@
+questions:
+- question: 'Louis XIV fonde l''Académie royale de danse en :'
+  choix:
+  - '1661'
+  - '1581'
+  - '1789'
+  - '1832'
+  bonne: 0
+  explication: Elle fixe les règles de l'art.
+  revoir: cours
+- question: 'Les cinq positions des pieds sont codifiées par :'
+  choix:
+  - Pierre Beauchamp
+  - Molière
+  - Marius Petipa
+  - Isadora Duncan
+  bonne: 0
+  explication: Maître à danser de Louis XIV.
+  revoir: cours
+- question: 'Le Ballet comique de la Reine (1581) est monté par :'
+  choix:
+  - Balthazar de Beaujoyeulx
+  - Lully
+  - Noverre
+  - Diaghilev
+  bonne: 0
+  explication: À la cour d'Henri III.
+  revoir: cours
+- question: 'La notation publiée par Feuillet en 1700 permet :'
+  choix:
+  - d'écrire les pas et les trajets de la danse
+  - d'enregistrer le son
+  - de filmer les ballets
+  - de fabriquer des pointes
+  bonne: 0
+  explication: Elle a servi à reconstituer la danse baroque.
+  revoir: cours

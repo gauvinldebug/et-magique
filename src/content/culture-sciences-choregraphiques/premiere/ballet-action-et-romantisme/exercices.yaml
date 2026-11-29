@@ -1,0 +1,76 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Noverre, Marie Taglioni, Théophile Gautier, Adolphe Adam ; à : musique de Giselle, Lettres sur la danse, La Sylphide, livret de Giselle.'
+  indice: Un nom, une contribution.
+  etapes:
+  - type: methode
+    titre: Noverre
+    texte: Lettres sur la danse (1760).
+  - type: methode
+    titre: Marie Taglioni
+    texte: La Sylphide (1832).
+  - type: methode
+    titre: Gautier
+    texte: Idée et livret de Giselle.
+  - type: methode
+    titre: Adam
+    texte: Musique de Giselle.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre associations.</mark>
+- titre: Les réformes de Noverre
+  difficulte: 2
+  type: methode
+  enonce: Cite trois changements réclamés par Noverre et explique ce qu'ils apportent.
+  indice: Masques, costumes, action.
+  etapes:
+  - type: methode
+    titre: Masques
+    texte: Les supprimer pour que le visage exprime les passions.
+  - type: methode
+    titre: Costumes
+    texte: Les alléger pour libérer et montrer le mouvement.
+  - type: methode
+    titre: Action
+    texte: Construire un drame cohérent raconté par la pantomime.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un ballet plus expressif, qui raconte et émeut.</mark>
+- titre: Réel et surnaturel
+  difficulte: 2
+  type: application
+  enonce: Montre l'opposition entre les deux actes de Giselle à partir du décor, des personnages et de la lumière.
+  indice: Village de jour, forêt de nuit.
+  etapes:
+  - type: methode
+    titre: Acte I
+    texte: 'Village, paysans, couleurs, lumière du jour : monde réel.'
+  - type: methode
+    titre: Acte II
+    texte: 'Forêt, Wilis en blanc, clair de lune : monde surnaturel.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux mondes opposés, réunis par l'amour de Giselle.</mark>
+- titre: Analyser une image
+  difficulte: 3
+  type: bac
+  enonce: Une lithographie montre Marie Taglioni sur pointes, en tutu blanc long, avec de petites ailes dans le dos, penchée en avant au-dessus d'un sol de forêt. Analyse en quoi cette image résume l'esthétique romantique.
+  indice: Costume, technique, thème, posture.
+  etapes:
+  - type: methode
+    titre: Costume
+    texte: 'Tutu romantique blanc et ailes : légèreté, être de l''air.'
+  - type: methode
+    titre: Technique
+    texte: 'Pointes : impression d''apesanteur.'
+  - type: methode
+    titre: Posture
+    texte: Buste penché vers l'avant, typique du style romantique.
+  - type: methode
+    titre: Thème
+    texte: 'Forêt, créature surnaturelle : rêve et ailleurs.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>L'image fixe l'idéal romantique d'une ballerine immatérielle.</mark>

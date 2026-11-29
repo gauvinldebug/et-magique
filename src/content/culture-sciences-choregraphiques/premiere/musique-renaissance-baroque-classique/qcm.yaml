@@ -1,0 +1,37 @@
+questions:
+- question: 'La basse continue caractérise la musique :'
+  choix:
+  - baroque
+  - de la Renaissance
+  - romantique
+  - contemporaine
+  bonne: 0
+  explication: Elle soutient toute la musique de 1600 à 1750.
+  revoir: cours
+- question: 'La gigue est une danse :'
+  choix:
+  - rapide, de mesure ternaire
+  - lente à deux temps
+  - sans rythme
+  - du XXe siècle
+  bonne: 0
+  explication: Souvent en 6/8 ou 12/8.
+  revoir: cours
+- question: 'Le premier grand opéra, L''Orfeo (1607), est de :'
+  choix:
+  - Monteverdi
+  - Mozart
+  - Lully
+  - Bach
+  bonne: 0
+  explication: Naissance de l'opéra en Italie.
+  revoir: cours
+- question: 'Dans une symphonie classique, le troisième mouvement est souvent :'
+  choix:
+  - un menuet
+  - une fugue
+  - une gigue
+  - un récitatif
+  bonne: 0
+  explication: Souvenir de la danse de cour.
+  revoir: cours

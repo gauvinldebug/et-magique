@@ -1,0 +1,67 @@
+exercices:
+- titre: Dater une œuvre
+  difficulte: 1
+  type: application
+  enonce: 'À quelle période appartiennent : a) L''Orfeo de Monteverdi ; b) une messe polyphonique de Josquin ; c) une symphonie de Haydn ; d) Les Indes galantes ?'
+  indice: Renaissance, baroque, classique.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Baroque (1607).
+  - type: methode
+    titre: b
+    texte: Renaissance.
+  - type: methode
+    titre: c
+    texte: Classicisme.
+  - type: methode
+    titre: d
+    texte: Baroque (1735).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Baroque, Renaissance, classique, baroque.</mark>
+- titre: Binaire ou ternaire ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe : menuet, gavotte, gigue, sarabande, bourrée.'
+  indice: Compte les temps.
+  etapes:
+  - type: methode
+    titre: Ternaire
+    texte: Menuet, sarabande (trois temps), gigue (ternaire en 6/8).
+  - type: methode
+    titre: Binaire
+    texte: Gavotte, bourrée.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois ternaires, deux binaires.</mark>
+- titre: Reconnaître à l'écoute
+  difficulte: 2
+  type: methode
+  enonce: Un extrait fait entendre un orchestre avec cors et hautbois, une mélodie claire accompagnée, des phrases régulières, sans clavecin. Quelle époque ? Justifie.
+  indice: Pas de basse continue.
+  etapes:
+  - type: methode
+    titre: Indices
+    texte: Orchestre classique, mélodie accompagnée, carrures régulières, absence de clavecin.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Époque classique (vers 1750-1820).</mark>
+- titre: Musique et danse au baroque
+  difficulte: 3
+  type: bac
+  enonce: Montre les liens entre musique et danse à l'époque baroque.
+  indice: Lully, opéras, suites.
+  etapes:
+  - type: methode
+    titre: Cour
+    texte: Lully compose ballets de cour et comédies-ballets pour Louis XIV.
+  - type: methode
+    titre: Opéra
+    texte: Tragédies lyriques et opéras-ballets (Rameau) comportent de nombreuses danses.
+  - type: methode
+    titre: Instrumental
+    texte: Les suites reprennent les noms et les rythmes des danses, même quand elles ne sont pas dansées.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La danse structure la musique baroque, à la scène comme au concert.</mark>

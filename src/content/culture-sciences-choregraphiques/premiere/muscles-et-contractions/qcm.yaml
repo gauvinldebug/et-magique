@@ -1,0 +1,37 @@
+questions:
+- question: 'Une contraction excentrique :'
+  choix:
+  - allonge le muscle tout en le gardant actif
+  - raccourcit le muscle
+  - ne fait pas travailler le muscle
+  - n'existe pas en danse
+  bonne: 0
+  explication: Le muscle freine.
+  revoir: cours
+- question: 'Tenir une arabesque fait surtout appel à une contraction :'
+  choix:
+  - isométrique
+  - excentrique
+  - concentrique
+  - réflexe uniquement
+  bonne: 0
+  explication: Longueur constante.
+  revoir: cours
+- question: 'Les pelvi-trochantériens participent :'
+  choix:
+  - à la rotation externe de la hanche
+  - à la flexion du coude
+  - à la respiration
+  - à la vision
+  bonne: 0
+  explication: Muscles profonds de l'en-dehors.
+  revoir: cours
+- question: 'Les fibres rapides sont adaptées :'
+  choix:
+  - aux sauts et mouvements explosifs
+  - au maintien de la posture toute la journée
+  - à la digestion
+  - au sommeil
+  bonne: 0
+  explication: Puissantes mais vite fatiguées.
+  revoir: cours

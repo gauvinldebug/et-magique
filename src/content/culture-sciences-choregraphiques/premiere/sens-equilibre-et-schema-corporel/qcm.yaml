@@ -1,0 +1,37 @@
+questions:
+- question: 'La proprioception est :'
+  choix:
+  - la perception de la position et du mouvement de son corps
+  - la vision des couleurs
+  - l'audition de la musique
+  - la digestion
+  bonne: 0
+  explication: Récepteurs des muscles, tendons et articulations.
+  revoir: cours
+- question: 'Le système vestibulaire se trouve :'
+  choix:
+  - dans l'oreille interne
+  - dans le genou
+  - dans l'estomac
+  - dans la peau
+  bonne: 0
+  explication: Il perçoit rotations et inclinaisons.
+  revoir: cours
+- question: 'Le cervelet joue un rôle dans :'
+  choix:
+  - la coordination et l'équilibre
+  - la digestion
+  - la production d'hormones de croissance seulement
+  - la vision des couleurs
+  bonne: 0
+  explication: Et l'apprentissage des gestes.
+  revoir: cours
+- question: 'On est en équilibre quand :'
+  choix:
+  - le centre de gravité se projette dans le polygone de sustentation
+  - les yeux sont fermés
+  - on retient sa respiration
+  - on est sur pointes
+  bonne: 0
+  explication: Plus le polygone est petit, plus c'est instable.
+  revoir: cours

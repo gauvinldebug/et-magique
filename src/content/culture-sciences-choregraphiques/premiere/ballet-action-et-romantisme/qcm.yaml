@@ -1,0 +1,37 @@
+questions:
+- question: 'Les Lettres sur la danse et sur les ballets (1760) sont de :'
+  choix:
+  - Noverre
+  - Petipa
+  - Beauchamp
+  - Fokine
+  bonne: 0
+  explication: Il y défend le ballet d'action.
+  revoir: cours
+- question: 'La Sylphide (1832) est dansée par :'
+  choix:
+  - Marie Taglioni
+  - Carlotta Grisi
+  - Anna Pavlova
+  - Martha Graham
+  bonne: 0
+  explication: Chorégraphie de son père Filippo Taglioni.
+  revoir: cours
+- question: 'Les Wilis apparaissent dans :'
+  choix:
+  - Giselle
+  - Le Lac des cygnes
+  - Le Sacre du printemps
+  - Casse-Noisette
+  bonne: 0
+  explication: Acte II, ballet blanc.
+  revoir: cours
+- question: 'Le tutu romantique est :'
+  choix:
+  - long, jusqu'à mi-mollet
+  - très court et rigide
+  - un pantalon
+  - une robe de cour à paniers
+  bonne: 0
+  explication: Le tutu plateau, court, est plus tardif.
+  revoir: cours

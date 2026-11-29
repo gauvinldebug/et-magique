@@ -1,0 +1,37 @@
+questions:
+- question: 'Merce Cunningham a collaboré principalement avec :'
+  choix:
+  - John Cage
+  - Igor Stravinsky
+  - Tchaïkovski
+  - Lully
+  bonne: 0
+  explication: Danse et musique créées séparément.
+  revoir: cours
+- question: 'Le contact improvisation est inventé par :'
+  choix:
+  - Steve Paxton
+  - Pina Bausch
+  - Maguy Marin
+  - Martha Graham
+  bonne: 0
+  explication: En 1972, fondé sur le partage du poids.
+  revoir: cours
+- question: 'May B (1981) est une pièce de :'
+  choix:
+  - Maguy Marin
+  - Jérôme Bel
+  - Trisha Brown
+  - Merce Cunningham
+  bonne: 0
+  explication: D'après l'univers de Beckett.
+  revoir: cours
+- question: 'Les centres chorégraphiques nationaux sont créés à partir de :'
+  choix:
+  - '1984'
+  - '1661'
+  - '1913'
+  - '2010'
+  bonne: 0
+  explication: Politique de soutien à la danse contemporaine.
+  revoir: cours

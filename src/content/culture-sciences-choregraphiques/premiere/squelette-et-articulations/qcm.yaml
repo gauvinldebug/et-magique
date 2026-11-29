@@ -1,0 +1,37 @@
+questions:
+- question: 'La colonne vertébrale compte :'
+  choix:
+  - 7 cervicales, 12 thoraciques, 5 lombaires
+  - 12 cervicales, 7 thoraciques, 5 lombaires
+  - 5 cervicales, 5 thoraciques, 5 lombaires
+  - 24 lombaires
+  bonne: 0
+  explication: Plus le sacrum et le coccyx.
+  revoir: cours
+- question: 'La hanche est une articulation :'
+  choix:
+  - sphéroïde
+  - charnière simple
+  - fixe
+  - pivot
+  bonne: 0
+  explication: Elle permet tous les mouvements.
+  revoir: cours
+- question: 'L''en-dehors est une :'
+  choix:
+  - rotation externe de la hanche
+  - flexion du genou
+  - adduction du pied
+  - extension de la colonne
+  bonne: 0
+  explication: Il ne doit pas être forcé depuis le pied.
+  revoir: cours
+- question: 'Le liquide synovial :'
+  choix:
+  - lubrifie l'articulation
+  - fabrique les os
+  - transporte l'oxygène
+  - contracte les muscles
+  bonne: 0
+  explication: Contenu dans la capsule articulaire.
+  revoir: cours

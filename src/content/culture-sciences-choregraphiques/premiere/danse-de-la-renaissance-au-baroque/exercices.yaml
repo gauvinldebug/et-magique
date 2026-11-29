@@ -1,0 +1,64 @@
+exercices:
+- titre: Remettre dans l'ordre
+  difficulte: 1
+  type: application
+  enonce: 'Classe chronologiquement : Académie royale de danse, Ballet comique de la Reine, notation Feuillet, Ballet royal de la Nuit, Orchésographie.'
+  indice: 1581, 1589, 1653, 1661, 1700.
+  etapes:
+  - type: methode
+    titre: Ordre
+    texte: Ballet comique de la Reine (1581), Orchésographie (1589), Ballet royal de la Nuit (1653), Académie royale de danse (1661), notation Feuillet (1700).
+  - type: conc
+    titre: Réponse
+    texte: <mark>1581, 1589, 1653, 1661, 1700.</mark>
+- titre: Reconnaître une danse baroque
+  difficulte: 1
+  type: application
+  enonce: Dans une vidéo, des danseurs en habits de cour et chaussures à talons dessinent des figures symétriques sur une musique à trois temps, avec de petits pas pliés et élevés. Quelle danse est probablement interprétée ? Justifie.
+  indice: Danse à trois temps de la belle danse.
+  etapes:
+  - type: methode
+    titre: Indices
+    texte: Costume de cour, figures symétriques, pas pliés et élevés.
+  - type: methode
+    titre: Musique
+    texte: Mesure à trois temps.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Probablement un menuet, danse à trois temps de la belle danse.</mark>
+- titre: La comédie-ballet
+  difficulte: 2
+  type: methode
+  enonce: Explique ce qu'est une comédie-ballet à partir du Bourgeois gentilhomme.
+  indice: Théâtre, musique, danse.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: Une pièce de théâtre dans laquelle s'insèrent des intermèdes dansés et chantés.
+  - type: methode
+    titre: Exemple
+    texte: Monsieur Jourdain prend une leçon de danse ; la pièce se termine par la cérémonie turque dansée.
+  - type: methode
+    titre: Auteurs
+    texte: Molière (texte) et Lully (musique), 1670.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un genre qui unit théâtre, musique et danse au service de l'intrigue et du divertissement.</mark>
+- titre: Un art politique
+  difficulte: 3
+  type: bac
+  enonce: En t'appuyant sur trois éléments précis, montre que la danse sous Louis XIV sert le pouvoir royal.
+  indice: Rôles, institution, esthétique.
+  etapes:
+  - type: methode
+    titre: Rôle
+    texte: Louis XIV incarne le Soleil dans le Ballet royal de la Nuit (1653).
+  - type: methode
+    titre: Institution
+    texte: L'Académie royale de danse (1661) fixe les règles de l'art sous l'autorité du roi.
+  - type: methode
+    titre: Esthétique
+    texte: 'Symétrie, maintien noble, hiérarchie des rôles : la danse montre l''ordre du royaume.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La danse de cour met en scène et organise le pouvoir du roi.</mark>
