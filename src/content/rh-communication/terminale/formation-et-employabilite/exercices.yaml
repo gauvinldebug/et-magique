@@ -1,0 +1,25 @@
+exercices:
+- titre: Type de mobilité
+  difficulte: 1
+  type: application
+  enonce: 'Qualifie chaque mobilité : a) une vendeuse de Lyon est mutée dans le magasin de Bordeaux, au même poste ; b) un technicien devient formateur dans la même entreprise ; c) une infirmière quitte l''hôpital pour une clinique privée.'
+  indice: Lieu, métier, organisation.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: a) même poste, autre lieu ; b) même organisation, autre fonction ; c) autre organisation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) géographique (et interne) ; b) fonctionnelle et interne ; c) externe.</mark>
+- titre: Financer une formation
+  difficulte: 2
+  type: application
+  enonce: Une salariée dispose de 2 800 € sur son CPF. Elle veut suivre une formation certifiante en gestion de projet à 4 000 €, utile à son entreprise. Propose un financement.
+  indice: Cofinancement.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Le CPF ne couvre pas tout. L''entreprise a intérêt à la formation : elle peut abonder le CPF.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>2 800 € du CPF + abondement de l''employeur de 1 200 € : cofinancement entre la salariée et l''entreprise.</mark>'

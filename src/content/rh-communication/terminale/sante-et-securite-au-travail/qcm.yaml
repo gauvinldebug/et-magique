@@ -1,0 +1,28 @@
+questions:
+- question: Le document unique d'évaluation des risques est obligatoire…
+  choix:
+  - dès le premier salarié
+  - à partir de 50 salariés
+  - seulement dans l'industrie
+  - seulement après un accident
+  bonne: 0
+  explication: Il recense les risques de chaque poste.
+  revoir: cours
+- question: Les troubles musculo-squelettiques sont…
+  choix:
+  - la première cause de maladie professionnelle reconnue
+  - des risques uniquement psychologiques
+  - des accidents de trajet
+  - rares en France
+  bonne: 0
+  explication: Près de 9 maladies professionnelles sur 10.
+  revoir: cours
+- question: La branche accidents du travail de la Sécurité sociale est financée…
+  choix:
+  - par des cotisations patronales
+  - par les salariés seuls
+  - par la TVA
+  - par les mutuelles
+  bonne: 0
+  explication: Les cotisations dépendent en partie de la sinistralité.
+  revoir: cours

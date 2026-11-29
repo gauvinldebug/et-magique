@@ -1,0 +1,28 @@
+questions:
+- question: La participation est obligatoire…
+  choix:
+  - dans les entreprises d'au moins 50 salariés
+  - dans toutes les entreprises
+  - seulement dans le secteur public
+  - jamais
+  bonne: 0
+  explication: Elle se calcule sur le bénéfice.
+  revoir: cours
+- question: L'intéressement dépend…
+  choix:
+  - de résultats ou de performances fixés par accord
+  - uniquement de l'ancienneté
+  - du SMIC
+  - de l'âge du salarié
+  bonne: 0
+  explication: Il est facultatif.
+  revoir: cours
+- question: L'abondement est…
+  choix:
+  - un complément versé par l'employeur sur l'épargne salariale
+  - une retenue sur salaire
+  - une cotisation sociale
+  - une prime d'ancienneté
+  bonne: 0
+  explication: Il encourage l'épargne des salariés.
+  revoir: cours

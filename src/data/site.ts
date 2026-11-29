@@ -109,6 +109,7 @@ export const MATIERES: Matiere[] = [
   { slug: 'sciences-de-gestion', nom: 'Sciences de gestion et numérique', nomLong: 'sciences de gestion et numérique', couleur: '#6A4C93', active: true, voie: 'techno', niveaux: ['premiere'], sousTitres: { premiere: 'STMG' } },
   { slug: 'gestion-finance', nom: 'Gestion et finance', nomLong: 'gestion et finance', couleur: '#2E7D5B', active: true, voie: 'techno', niveaux: ['terminale'], sousTitres: { terminale: 'STMG' } },
   { slug: 'mercatique', nom: 'Mercatique', nomLong: 'mercatique', couleur: '#D1495B', active: true, voie: 'techno', niveaux: ['terminale'], sousTitres: { terminale: 'STMG' } },
+  { slug: 'rh-communication', nom: 'Ressources humaines et communication', nomLong: 'ressources humaines et communication', couleur: '#1B998B', active: true, voie: 'techno', niveaux: ['terminale'], sousTitres: { terminale: 'STMG' } },
   { slug: 'arts', nom: 'Arts plastiques', couleur: '#FF4FD8', active: true, specialite: true, niveaux: ['6e', '5e', '4e', '3e', 'premiere', 'terminale'] },
   { slug: 'musique', nom: 'Musique', couleur: '#3FA9F5', active: true, specialite: true, niveaux: ['6e', '5e', '4e', '3e', 'premiere', 'terminale'] },
   { slug: 'cinema', nom: 'Cinéma-audiovisuel', couleur: '#B39DFF', active: true, specialite: true, niveaux: ['premiere', 'terminale'] },

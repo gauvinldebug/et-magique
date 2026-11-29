@@ -1,0 +1,25 @@
+exercices:
+- titre: Information, consultation ou négociation ?
+  difficulte: 1
+  type: application
+  enonce: 'Qualifie chaque situation : a) la direction présente au CSE les résultats du trimestre ; b) la direction demande l''avis du CSE sur un projet de déménagement ; c) direction et délégués syndicaux signent un accord sur les salaires.'
+  indice: Données, avis ou accord ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: a) transmission de données ; b) recueil d'un avis avant décision ; c) accord signé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) information ; b) consultation ; c) négociation.</mark>
+- titre: Lire un bilan social
+  difficulte: 2
+  type: application
+  enonce: Le bilan social d'une entreprise indique un salaire moyen de 2 600 € pour les hommes et 2 210 € pour les femmes, à postes comparables. Calcule l'écart en pourcentage du salaire des hommes et dis quelle négociation est concernée.
+  indice: (2 600 − 2 210) ÷ 2 600.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Écart : 390 € ; 390 ÷ 2 600 × 100 = 15 %.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Écart de 15 % : il doit être traité dans la négociation obligatoire sur l''égalité professionnelle entre femmes et hommes.</mark>'
