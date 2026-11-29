@@ -15,9 +15,8 @@ export const RESEAUX = {
   youtube: 'https://www.youtube.com/channel/UChNsi3Kbyr6fey6cAJy6I5A',
   // Ouvre directement la fenêtre « S'abonner » sur YouTube.
   abonnement: 'https://www.youtube.com/channel/UChNsi3Kbyr6fey6cAJy6I5A?sub_confirmation=1',
-  instagram: 'https://www.instagram.com/maths_et_magique/',
-  // Identifiant TikTok à confirmer : vide = lien masqué.
-  tiktok: '',
+  instagram: 'https://www.instagram.com/astrolab_cours/',
+  tiktok: 'https://www.tiktok.com/@astrolab.cours',
 };
 
 export async function brevo(chemin: string, corps: unknown, method = 'POST') {
