@@ -60,6 +60,17 @@ Dans une même métropole, on trouve des quartiers très riches et des quartiers
 
 Les métropoles cherchent à devenir plus agréables et moins polluantes : plus d'espaces verts, plus de transports en commun et de vélos, des bâtiments qui consomment moins d'énergie, le recyclage des déchets. Une **ville durable** veut offrir une bonne qualité de vie à tous ses habitants, aujourd'hui et demain.
 
+## Document : Paris et La Défense
+
+<figure class="document">
+<a href="/documents/histoire/6e/habiter-une-metropole-1.webp"><img src="/documents/histoire/6e/habiter-une-metropole-1.webp" width="960" height="540" alt="Photographie prise du haut de la tour Eiffel : au premier plan les jardins et le palais du Trocadéro, puis des quartiers d&#x27;immeubles anciens, et à l&#x27;horizon les gratte-ciel de La Défense." loading="lazy" decoding="async"></a>
+<figcaption><strong>Paris vue du haut de la tour Eiffel, vers l'ouest : au loin, le quartier d'affaires de La Défense.</strong> <span class="credit">Photographie : Gugalcrom123. <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="license noopener">CC BY 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:La_D%C3%A9fense_skyline_from_Eiffel_Tower.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Au premier plan, le Trocadéro et les immeubles du centre de Paris, hauts de six ou sept étages. À l'horizon, un groupe de **gratte-ciel** : c'est **La Défense**, à la limite de Paris, sur les communes de Puteaux et Courbevoie.
+
+**Ce qu'il faut comprendre.** La Défense est le plus grand **quartier d'affaires** d'Europe : environ 180 000 personnes y travaillent chaque jour, dans les sièges de grandes entreprises. Peu de gens y habitent : chaque matin, des milliers de salariés y arrivent en métro, en RER ou en train depuis toute l'Île-de-France. La photo montre une **métropole** qui s'étend bien au-delà de la ville-centre, avec des quartiers spécialisés.
+
 ## Les pièges
 
 - Une métropole n'est pas seulement une ville très peuplée : elle **commande** (entreprises, pouvoirs) et elle est **reliée** au monde.

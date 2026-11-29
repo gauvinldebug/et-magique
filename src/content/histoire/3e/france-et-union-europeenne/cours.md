@@ -64,7 +64,10 @@ La France pèse moins qu'avant face aux États-Unis ou à la Chine. Son influenc
 
 ## Document : la ZEE française
 
-> Une carte du monde montre en couleur les espaces maritimes français : autour de la métropole, mais surtout dans le Pacifique (Polynésie française, Nouvelle-Calédonie), dans l'océan Indien (La Réunion, Mayotte, terres australes) et dans l'Atlantique (Antilles, Guyane, Saint-Pierre-et-Miquelon).
+<figure class="document">
+<a href="/documents/histoire/3e/france-et-union-europeenne-1.webp"><img src="/documents/histoire/3e/france-et-union-europeenne-1.webp" width="960" height="470" alt="Planisphère où les espaces maritimes de la France sont colorés en bleu : autour de la métropole, mais surtout dans le Pacifique, l&#x27;océan Indien et l&#x27;Atlantique." loading="lazy" decoding="async"></a>
+<figcaption><strong>La zone économique exclusive (ZEE) de la France dans le monde.</strong> En bleu, les espaces maritimes sous juridiction française. <span class="credit">Carte : Godefroy. <a href="http://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="license noopener">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:EEZ_France.png" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
 
 **Ce que montre ce document** : grâce à ses territoires ultramarins, la France est présente sur **tous les océans**. Plus de 95 % de sa ZEE se trouve en outre-mer. C'est un atout pour la pêche, les ressources futures, la recherche scientifique et l'influence stratégique.
 

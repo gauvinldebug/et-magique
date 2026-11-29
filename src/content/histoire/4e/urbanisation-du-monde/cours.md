@@ -62,6 +62,17 @@ Une ville qui grandit très vite est comme un **verre qu'on remplit trop vite** 
 
 Les villes cherchent à mieux vivre : transports en commun (métro, tramway, bus rapides comme à **Bogotá**), réhabilitation des bidonvilles, espaces verts, recyclage. Une **ville durable** cherche à concilier la qualité de vie de ses habitants, l'économie et le respect de l'environnement.
 
+## Document : le quartier de Dharavi à Bombay
+
+<figure class="document">
+<a href="/documents/histoire/4e/urbanisation-du-monde-1.webp"><img src="/documents/histoire/4e/urbanisation-du-monde-1.webp" width="960" height="640" alt="Photographie : le long d&#x27;un canal plein de déchets, des maisons de briques et de tôles serrées les unes contre les autres ; au fond, des immeubles plus hauts." loading="lazy" decoding="async"></a>
+<figcaption><strong>Le quartier de Dharavi, à Bombay (Mumbai, Inde), en 2016.</strong> <span class="credit">Photographie : A. Savin. <a href="http://artlibre.org/licence/lal/en" target="_blank" rel="license noopener">Licence Art Libre</a>, <a href="https://commons.wikimedia.org/wiki/File:Mumbai_03-2016_52_Dharavi_near_Mahim_Junction.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Des habitations construites avec ce qu'on trouve (briques, tôles, bâches), serrées les unes contre les autres. Le canal est rempli de déchets, faute de ramassage. Au fond, des immeubles en dur, plus récents.
+
+**Ce qu'il faut comprendre.** **Dharavi** est l'un des plus grands **bidonvilles** d'Asie : près d'un million de personnes y vivent sur à peine 2 km², au cœur de Bombay, une métropole de plus de 20 millions d'habitants. Les gens viennent des campagnes pour trouver du travail ; la ville grandit trop vite pour loger tout le monde. Pourtant, Dharavi n'est pas qu'un lieu de misère : des milliers de petits ateliers y travaillent, notamment pour **recycler** le plastique de toute la ville.
+
 ## Les pièges
 
 - Ne pas confondre **mégapole** (ville très peuplée) et **métropole** (ville qui commande, connectée au monde).

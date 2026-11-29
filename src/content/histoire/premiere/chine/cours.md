@@ -61,6 +61,17 @@ Les grandes villes forment des ensembles immenses, comme le **delta de la riviè
 - **L'intérieur et l'Ouest** (Tibet, Xinjiang) restent plus pauvres et ruraux. L'État y investit depuis 2000 (politique de « développement de l'Ouest ») : routes, voies ferrées, barrages comme celui des **Trois-Gorges**.
 - **L'environnement** souffre : pollution de l'air dans les villes, rivières polluées, charbon encore très utilisé.
 
+## Document : Shenzhen
+
+<figure class="document">
+<a href="/documents/histoire/premiere/chine-1.webp"><img src="/documents/histoire/premiere/chine-1.webp" width="960" height="640" alt="Photographie : de l&#x27;autre côté d&#x27;une baie, une longue ligne de gratte-ciel, dont une tour très haute et pointue, sous un ciel rosé." loading="lazy" decoding="async"></a>
+<figcaption><strong>Shenzhen, quartier de Futian, vu depuis la baie, en 2018.</strong> <span class="credit">Photographie : Sparktour. <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="license noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Skyline_of_Futian_District_in_2018.5.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Une ligne de gratte-ciel qui s'étend sur des kilomètres, dominée par la tour Ping An (près de 600 mètres). On pourrait croire à une ville ancienne et prestigieuse.
+
+**Ce qu'il faut comprendre.** En 1979, Shenzhen n'était qu'un ensemble de villages de pêcheurs, à la frontière de Hong Kong. Cette année-là, le gouvernement chinois en fait l'une des premières **zones économiques spéciales**, ouvertes aux entreprises et aux capitaux étrangers. Elle compte aujourd'hui plus de 17 millions d'habitants et accueille des géants de l'électronique. C'est le symbole de l'**ouverture** de la Chine et de sa croissance spectaculaire, concentrée sur les **littoraux**.
+
 ## Les pièges
 
 - La Chine n'est pas devenue une démocratie en s'ouvrant au marché : le Parti communiste garde le contrôle total du pouvoir.

@@ -36,6 +36,18 @@
   "hauteur": 1000
  },
  {
+  "src": "/documents/histoire/3e/france-et-union-europeenne-1.webp",
+  "cible": "histoire/3e/france-et-union-europeenne",
+  "titre": "La zone économique exclusive de la France",
+  "auteur": "Carte : Godefroy",
+  "date": "",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:EEZ_France.png",
+  "largeur": 960,
+  "hauteur": 470
+ },
+ {
   "src": "/documents/histoire/3e/france-occupee-1.webp",
   "cible": "histoire/3e/france-occupee",
   "titre": "L'Affiche rouge, 1944",
@@ -144,6 +156,30 @@
   "hauteur": 631
  },
  {
+  "src": "/documents/histoire/4e/mobilites-humaines-1.webp",
+  "cible": "histoire/4e/mobilites-humaines",
+  "titre": "Lampedusa, 2008",
+  "auteur": "Commission européenne",
+  "date": "2008",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:P0146700005H.jpg",
+  "largeur": 960,
+  "hauteur": 640
+ },
+ {
+  "src": "/documents/histoire/4e/mondialisation-1.webp",
+  "cible": "histoire/4e/mondialisation",
+  "titre": "Le port de Yangshan, Shanghai",
+  "auteur": "Photographie : Reb42",
+  "date": "2009",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Yangshan-Port-Containers.jpg",
+  "largeur": 960,
+  "hauteur": 720
+ },
+ {
   "src": "/documents/histoire/4e/napoleon-et-l-empire-1.webp",
   "cible": "histoire/4e/napoleon-et-l-empire",
   "titre": "Le Sacre de Napoléon, David",
@@ -180,6 +216,18 @@
   "hauteur": 596
  },
  {
+  "src": "/documents/histoire/4e/urbanisation-du-monde-1.webp",
+  "cible": "histoire/4e/urbanisation-du-monde",
+  "titre": "Dharavi, Bombay, 2016",
+  "auteur": "Photographie : A. Savin",
+  "date": "2016",
+  "licence": "Licence Art Libre",
+  "licenceUrl": "http://artlibre.org/licence/lal/en",
+  "source": "https://commons.wikimedia.org/wiki/File:Mumbai_03-2016_52_Dharavi_near_Mahim_Junction.jpg",
+  "largeur": 960,
+  "hauteur": 640
+ },
+ {
   "src": "/documents/histoire/4e/voter-de-1815-a-1870-1.webp",
   "cible": "histoire/4e/voter-de-1815-a-1870",
   "titre": "Le Suffrage universel, lithographie de Bosredon, 1848",
@@ -214,6 +262,18 @@
   "source": "https://commons.wikimedia.org/wiki/File:Justinian_mosaic,_San_Vitale,_consecrated_547,_Ravenna,_Italy.jpg",
   "largeur": 960,
   "hauteur": 680
+ },
+ {
+  "src": "/documents/histoire/5e/changement-global-et-risques-1.webp",
+  "cible": "histoire/5e/changement-global-et-risques",
+  "titre": "La Mer de Glace et le niveau de 1820",
+  "auteur": "Photographie : Whgler",
+  "date": "2018",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mer_de_Glace_mit_Marke_1820.jpg",
+  "largeur": 750,
+  "hauteur": 1000
  },
  {
   "src": "/documents/histoire/5e/du-prince-au-roi-absolu-1.webp",
@@ -276,6 +336,18 @@
   "hauteur": 695
  },
  {
+  "src": "/documents/histoire/5e/ressources-limitees-1.webp",
+  "cible": "histoire/5e/ressources-limitees",
+  "titre": "La mer d'Aral en 1989 et en 2014",
+  "auteur": "NASA, montage de Producercunningham",
+  "date": "1989 et 2014",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:AralSea1989_2014.jpg",
+  "largeur": 960,
+  "hauteur": 816
+ },
+ {
   "src": "/documents/histoire/5e/seigneurs-et-paysans-1.webp",
   "cible": "histoire/5e/seigneurs-et-paysans",
   "titre": "Le mois d'octobre, Très Riches Heures du duc de Berry",
@@ -288,6 +360,30 @@
   "hauteur": 1000
  },
  {
+  "src": "/documents/histoire/6e/habiter-les-littoraux-1.webp",
+  "cible": "histoire/6e/habiter-les-littoraux",
+  "titre": "La Grande-Motte",
+  "auteur": "Photographie : Jjoulie",
+  "date": "",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Verdure-Grande-Motte.JPG",
+  "largeur": 960,
+  "hauteur": 628
+ },
+ {
+  "src": "/documents/histoire/6e/habiter-une-metropole-1.webp",
+  "cible": "histoire/6e/habiter-une-metropole",
+  "titre": "La Défense vue de la tour Eiffel",
+  "auteur": "Photographie : Gugalcrom123",
+  "date": "2022",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:La_D%C3%A9fense_skyline_from_Eiffel_Tower.jpg",
+  "largeur": 960,
+  "hauteur": 540
+ },
+ {
   "src": "/documents/histoire/6e/judaisme-et-christianisme-1.webp",
   "cible": "histoire/6e/judaisme-et-christianisme",
   "titre": "Le grand rouleau d'Isaïe, manuscrits de la mer Morte",
@@ -298,6 +394,18 @@
   "source": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg",
   "largeur": 880,
   "hauteur": 1000
+ },
+ {
+  "src": "/documents/histoire/6e/le-monde-habite-1.webp",
+  "cible": "histoire/6e/le-monde-habite",
+  "titre": "L'Europe, l'Afrique et le Moyen-Orient la nuit, NASA, 2012",
+  "auteur": "NASA Earth Observatory",
+  "date": "2012",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Black_Marble_-_Africa,_Europe,_and_the_Middle_East_(8247962102).jpg",
+  "largeur": 960,
+  "hauteur": 960
  },
  {
   "src": "/documents/histoire/6e/monde-grec-1.webp",
@@ -345,6 +453,30 @@
   "licenceUrl": "",
   "source": "https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg",
   "largeur": 667,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/histoire/premiere/chine-1.webp",
+  "cible": "histoire/premiere/chine",
+  "titre": "Shenzhen, quartier de Futian, 2018",
+  "auteur": "Photographie : Sparktour",
+  "date": "2018",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Futian_District_in_2018.5.jpg",
+  "largeur": 960,
+  "hauteur": 640
+ },
+ {
+  "src": "/documents/histoire/premiere/espaces-ruraux-1.webp",
+  "cible": "histoire/premiere/espaces-ruraux",
+  "titre": "Champs de blé en Beauce",
+  "auteur": "Photographie : Jean Weber, INRA",
+  "date": "",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Champs_de_Bl%C3%A9_dans_la_Beauce_AO_Cl_Jean_Weber_(23456270983).jpg",
+  "largeur": 655,
   "hauteur": 1000
  },
  {
@@ -432,6 +564,30 @@
   "hauteur": 435
  },
  {
+  "src": "/documents/histoire/seconde/mobilites-generalisees-1.webp",
+  "cible": "histoire/seconde/mobilites-generalisees",
+  "titre": "Un paquebot de croisière à Venise",
+  "auteur": "Photographie : dalbera",
+  "date": "2019",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Paquebot_de_croisi%C3%A8re_%C3%A0_Venise.jpg",
+  "largeur": 960,
+  "hauteur": 540
+ },
+ {
+  "src": "/documents/histoire/seconde/population-et-developpement-1.webp",
+  "cible": "histoire/seconde/population-et-developpement",
+  "titre": "Embouteillage à Lagos, 2010",
+  "auteur": "Photographie : satanoid",
+  "date": "2010",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2010_traffic_Lagos_Nigeria_4576800053.jpg",
+  "largeur": 960,
+  "hauteur": 720
+ },
+ {
   "src": "/documents/histoire/seconde/societes-xviie-xviiie-1.webp",
   "cible": "histoire/seconde/societes-xviie-xviiie",
   "titre": "Frontispice de l'Encyclopédie",
@@ -454,6 +610,30 @@
   "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Franklin_D._Roosevelt%27s_First_Inauguration.jpg",
   "largeur": 960,
   "hauteur": 701
+ },
+ {
+  "src": "/documents/histoire/terminale/france-dans-la-mondialisation-1.webp",
+  "cible": "histoire/terminale/france-dans-la-mondialisation",
+  "titre": "Port 2000, Le Havre",
+  "auteur": "Photographie : Alexandre Prevot",
+  "date": "2019",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Grand_port_maritime_du_Havre_-_Port_2000_(52320091264).jpg",
+  "largeur": 960,
+  "hauteur": 640
+ },
+ {
+  "src": "/documents/histoire/terminale/mers-et-oceans-1.webp",
+  "cible": "histoire/terminale/mers-et-oceans",
+  "titre": "Les revendications en mer de Chine méridionale",
+  "auteur": "Département de la Défense des États-Unis",
+  "date": "2012",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:South_China_Sea_Claims_and_Boundary_Agreements_2012.jpg",
+  "largeur": 853,
+  "hauteur": 864
  },
  {
   "src": "/documents/histoire/terminale/monde-bipolaire-1.webp",

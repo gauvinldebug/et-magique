@@ -66,7 +66,10 @@ Pourquoi c'est important : en traçant les ZEE, la convention transforme les oc�
 
 ## Document : la carte des ZEE en mer de Chine
 
-> Une carte de la mer de Chine méridionale superpose les ZEE revendiquées par le Vietnam, les Philippines, la Malaisie et Brunei, et la « ligne en neuf traits » chinoise qui englobe presque toute la mer, jusqu'aux côtes des voisins.
+<figure class="document">
+<a href="/documents/histoire/terminale/mers-et-oceans-1.webp"><img src="/documents/histoire/terminale/mers-et-oceans-1.webp" width="853" height="864" alt="Carte de la mer de Chine méridionale montrant les limites revendiquées par la Chine, le Vietnam, les Philippines, la Malaisie et Brunei, qui se chevauchent, ainsi que les archipels des Paracels et des Spratleys." loading="lazy" decoding="async"></a>
+<figcaption><strong>Les revendications et les accords de frontières maritimes en mer de Chine méridionale, carte du département de la Défense des États-Unis, 2012.</strong> La carte est en anglais : « claims » signifie revendications. <span class="credit">Département de la Défense des États-Unis. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:South_China_Sea_Claims_and_Boundary_Agreements_2012.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
 
 **Ce que montre ce document** : les revendications se chevauchent. La Chine s'appuie sur des arguments historiques, ses voisins sur la convention de Montego Bay. L'enjeu est triple : ressources (pêche, hydrocarbures), contrôle d'une route commerciale majeure, et puissance militaire face aux États-Unis.
 

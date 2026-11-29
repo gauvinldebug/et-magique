@@ -64,6 +64,17 @@ Quand plusieurs usages se disputent le même espace, des conflits éclatent :
 - l'agriculture intensive pollue parfois l'eau (algues vertes en Bretagne, liées aux nitrates) ;
 - les **mégabassines**, réserves d'eau pour l'irrigation, opposent agriculteurs et défenseurs de l'environnement, notamment à Sainte-Soline (Deux-Sèvres) en 2023.
 
+## Document : des champs de blé en Beauce
+
+<figure class="document">
+<a href="/documents/histoire/premiere/espaces-ruraux-1.webp"><img src="/documents/histoire/premiere/espaces-ruraux-1.webp" width="655" height="1000" alt="Photographie : un immense champ de blé doré qui s&#x27;étend jusqu&#x27;à l&#x27;horizon, traversé par un chemin de terre, sans arbre ni maison." loading="lazy" decoding="async"></a>
+<figcaption><strong>Champs de blé en Beauce, au sud-ouest de Paris.</strong> Photographie de l'INRAE. <span class="credit">Photographie : Jean Weber, INRA. <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="license noopener">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Champs_de_Bl%C3%A9_dans_la_Beauce_AO_Cl_Jean_Weber_(23456270983).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Un paysage d'**openfield** (champs ouverts) : de très grandes parcelles, sans haies ni arbres, consacrées à une seule culture, le blé. Pas une maison en vue : peu d'agriculteurs suffisent pour cultiver d'immenses surfaces avec des machines.
+
+**Ce qu'il faut comprendre.** La Beauce est l'une des régions agricoles les plus productives d'Europe, surnommée le « grenier à blé de la France ». C'est un espace rural **agricole et productif**, tourné vers l'exportation. Mais tous les espaces ruraux ne lui ressemblent pas : beaucoup sont aujourd'hui habités par des citadins qui travaillent en ville (**périurbanisation**), d'autres vivent du tourisme ou se dépeuplent.
+
 ## Les pièges
 
 - Rural ne veut pas dire **agricole** : la majorité des ruraux ne sont pas agriculteurs.

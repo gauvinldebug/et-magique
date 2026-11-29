@@ -64,6 +64,17 @@ Les ressources de la Terre sont comme un **gâteau** qui ne grossit pas, ou trè
 - **Recycler** : réutiliser les eaux usées après les avoir nettoyées, recycler les métaux.
 - **Partager** : accords entre pays sur l'utilisation des fleuves, aide internationale.
 
+## Document : la mer d'Aral
+
+<figure class="document">
+<a href="/documents/histoire/5e/ressources-limitees-1.webp"><img src="/documents/histoire/5e/ressources-limitees-1.webp" width="960" height="816" alt="Deux images satellites côte à côte : à gauche, en 1989, un grand lac bleu ; à droite, en 2014, il ne reste que quelques petites étendues d&#x27;eau entourées de terres desséchées." loading="lazy" decoding="async"></a>
+<figcaption><strong>La mer d'Aral (Kazakhstan et Ouzbékistan) en 1989 et en 2014, images satellites de la NASA.</strong> <span class="credit">NASA, montage de Producercunningham. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:AralSea1989_2014.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** En 1989, la mer d'Aral est encore un immense lac salé. En 2014, sa plus grande partie a disparu : à la place, un désert de sable et de sel. Les ports se retrouvent à des dizaines de kilomètres de l'eau, et les bateaux rouillent dans le sable.
+
+**Ce qu'il faut comprendre.** Dans les années 1960, l'Union soviétique a détourné les deux fleuves qui alimentaient la mer pour **irriguer** d'immenses champs de **coton**. Privée d'eau, la mer s'est asséchée. Résultat : la pêche a disparu, le climat local est devenu plus extrême, et des tempêtes soulèvent du sel et des pesticides qui rendent les habitants malades. C'est l'une des pires catastrophes environnementales causées par l'homme, et un exemple de **mauvaise gestion** d'une ressource.
+
 ## Les pièges
 
 - Il n'y a pas « trop d'humains pour la nourriture » : le problème vient surtout de la répartition et du gaspillage.
