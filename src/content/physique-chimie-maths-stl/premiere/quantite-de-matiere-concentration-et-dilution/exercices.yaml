@@ -1,0 +1,49 @@
+exercices:
+- titre: Sérum physiologique
+  difficulte: 1
+  type: application
+  enonce: Le sérum physiologique contient 9,0 g/L de chlorure de sodium (M = 58,5 g/mol). Calcule sa concentration en mol/L.
+  indice: c = t/M.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: c = 9,0 / 58,5 ≈ 0,154 mol/L.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 0,15 mol/L.</mark>
+- titre: Liquide impur
+  difficulte: 2
+  type: methode
+  enonce: On prélève 5,0 mL d'éthanol commercial (d = 0,79, pureté 96 %, M = 46 g/mol). Calcule la quantité d'éthanol.
+  indice: m = d × 1,00 g/mL × V, puis pureté.
+  etapes:
+  - type: calcul
+    titre: Masse
+    texte: m = 0,79 × 5,0 = 3,95 g.
+  - type: calcul
+    titre: Éthanol pur
+    texte: 0,96 × 3,95 ≈ 3,79 g.
+  - type: calcul
+    titre: Quantité
+    texte: 3,79 / 46 ≈ 0,082 mol.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 8,2 × 10⁻² mol.</mark>
+- titre: Gamme étalon
+  difficulte: 2
+  type: bac
+  enonce: À partir d'une solution mère de permanganate à 1,0 × 10⁻³ mol/L, on veut des solutions filles de 50,0 mL à 2,0 × 10⁻⁴ ; 4,0 × 10⁻⁴ et 5,0 × 10⁻⁴ mol/L. Calcule les volumes à prélever.
+  indice: V_p = c_f × V_f / c_m.
+  etapes:
+  - type: calcul
+    titre: Première
+    texte: 2,0 × 10⁻⁴ × 50,0 / 1,0 × 10⁻³ = 10,0 mL.
+  - type: calcul
+    titre: Deuxième
+    texte: 20,0 mL.
+  - type: calcul
+    titre: Troisième
+    texte: 25,0 mL.
+  - type: conc
+    titre: Réponse
+    texte: <mark>10,0 mL, 20,0 mL et 25,0 mL, complétés à 50,0 mL.</mark>

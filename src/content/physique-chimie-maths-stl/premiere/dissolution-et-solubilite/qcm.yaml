@@ -1,0 +1,28 @@
+questions:
+- question: Une solution est saturée lorsque…
+  choix:
+  - on ne peut plus y dissoudre davantage de soluté
+  - elle est très diluée
+  - elle ne contient que du solvant
+  - sa température est de 100 °C
+  bonne: 0
+  explication: Le soluté en excès reste solide.
+  revoir: cours
+- question: Une molécule amphiphile possède…
+  choix:
+  - une partie hydrophile et une partie hydrophobe
+  - uniquement des groupes polaires
+  - uniquement une chaîne carbonée
+  - une charge positive et une négative sur le même atome
+  bonne: 0
+  explication: 'Exemple : savon, phospholipide.'
+  revoir: cours
+- question: La solubilité d'un gaz dans l'eau, quand la température augmente…
+  choix:
+  - diminue
+  - augmente
+  - reste constante
+  - devient infinie
+  bonne: 0
+  explication: L'eau chaude retient moins les gaz.
+  revoir: cours

@@ -1,0 +1,49 @@
+exercices:
+- titre: Poids sur la Lune
+  difficulte: 1
+  type: application
+  enonce: Un astronaute a une masse de 80 kg. Calcule son poids sur Terre (g = 9,8 N/kg) et sur la Lune (g = 1,6 N/kg).
+  indice: P = m·g ; la masse ne change pas.
+  etapes:
+  - type: calcul
+    titre: Terre
+    texte: 80 × 9,8 = 784 N.
+  - type: calcul
+    titre: Lune
+    texte: 80 × 1,6 = 128 N.
+  - type: conc
+    titre: Réponse
+    texte: <mark>784 N sur Terre, 128 N sur la Lune, masse de 80 kg partout.</mark>
+- titre: Ascenseur
+  difficulte: 2
+  type: methode
+  enonce: Un ascenseur de 500 kg monte à vitesse constante. Quelle est la tension du câble ? Et s'il accélère vers le haut à 1,0 m/s² ?
+  indice: Inertie, puis seconde loi.
+  etapes:
+  - type: calcul
+    titre: Vitesse constante
+    texte: T = P = 500 × 9,8 = 4 900 N.
+  - type: calcul
+    titre: Accélération
+    texte: T − P = m·a, donc T = 4 900 + 500 × 1,0 = 5 400 N.
+  - type: conc
+    titre: Réponse
+    texte: <mark>4 900 N à vitesse constante, 5 400 N en accélérant.</mark>
+- titre: Projection
+  difficulte: 2
+  type: bac
+  enonce: On tire une luge de 10 kg sur la neige avec une corde inclinée de 30° par rapport à l'horizontale, avec 50 N. Les frottements valent 25 N. Calcule l'accélération horizontale.
+  indice: Fx = F cos 30°.
+  etapes:
+  - type: calcul
+    titre: Projection
+    texte: 50 × cos 30° ≈ 43,3 N.
+  - type: calcul
+    titre: Somme
+    texte: 43,3 − 25 = 18,3 N.
+  - type: calcul
+    titre: Accélération
+    texte: 18,3 / 10 ≈ 1,8 m/s².
+  - type: conc
+    titre: Réponse
+    texte: <mark>a ≈ 1,8 m/s².</mark>

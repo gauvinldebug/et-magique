@@ -1,0 +1,49 @@
+exercices:
+- titre: Énergie d'une voiture
+  difficulte: 1
+  type: application
+  enonce: Calcule l'énergie cinétique d'une voiture de 1 200 kg à 90 km/h, puis à 45 km/h.
+  indice: Convertis en m/s.
+  etapes:
+  - type: calcul
+    titre: 90 km/h
+    texte: v = 25 m/s ; Ec = ½ × 1 200 × 625 = 375 000 J.
+  - type: calcul
+    titre: 45 km/h
+    texte: v = 12,5 m/s ; Ec ≈ 93 750 J.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>375 kJ et environ 94 kJ : vitesse divisée par 2, énergie par 4.</mark>'
+- titre: Distance de freinage
+  difficulte: 2
+  type: methode
+  enonce: Cette voiture à 25 m/s freine avec une force constante de 6 000 N. Avec le théorème de l'énergie cinétique, calcule la distance de freinage.
+  indice: ΔEc = −F × d.
+  etapes:
+  - type: calcul
+    titre: Variation
+    texte: ΔEc = 0 − 375 000 = −375 000 J.
+  - type: calcul
+    titre: Distance
+    texte: −6 000 × d = −375 000, donc d ≈ 62,5 m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 63 m.</mark>
+- titre: Travail d'une force inclinée
+  difficulte: 2
+  type: bac
+  enonce: Un caddie est tiré sur 20 m par une force de 40 N faisant un angle de 25° avec le sol. Le frottement vaut 30 N. Calcule le travail de chaque force et la variation d'énergie cinétique.
+  indice: W = F·d·cos α ; le poids ne travaille pas.
+  etapes:
+  - type: calcul
+    titre: Traction
+    texte: 40 × 20 × cos 25° ≈ 725 J.
+  - type: calcul
+    titre: Frottement
+    texte: '−30 × 20 = −600 J ; poids et réaction : 0 J.'
+  - type: calcul
+    titre: Bilan
+    texte: ΔEc ≈ 725 − 600 = 125 J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>725 J, −600 J, 0 J ; l'énergie cinétique augmente de 125 J.</mark>

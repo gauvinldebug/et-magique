@@ -1,0 +1,28 @@
+questions:
+- question: La coordonnée vx de la vitesse est…
+  choix:
+  - la dérivée de x par rapport au temps
+  - la primitive de x
+  - le produit x × t
+  - toujours constante
+  bonne: 0
+  explication: vx = dx/dt.
+  revoir: cours
+- question: Pour une accélération constante a avec v₀ = 0 et x₀ = 0, la position vaut…
+  choix:
+  - ½at²
+  - at
+  - at²
+  - 2at
+  bonne: 0
+  explication: Primitive de v = at.
+  revoir: cours
+- question: Dans la méthode d'Euler, réduire le pas de temps…
+  choix:
+  - améliore la précision
+  - diminue la précision
+  - ne change rien
+  - rend le calcul impossible
+  bonne: 0
+  explication: Au prix de plus de calculs.
+  revoir: cours

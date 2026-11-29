@@ -1,0 +1,28 @@
+questions:
+- question: Le domaine visible s'étend environ de…
+  choix:
+  - 400 à 800 nm
+  - 4 à 8 nm
+  - 400 à 800 µm
+  - 4 à 8 m
+  bonne: 0
+  explication: Du violet au rouge.
+  revoir: cours
+- question: L'énergie d'un photon est…
+  choix:
+  - E = hν
+  - E = h/ν
+  - E = ν/h
+  - E = mc
+  bonne: 0
+  explication: Proportionnelle à la fréquence.
+  revoir: cours
+- question: Un spectre d'absorption se présente comme…
+  choix:
+  - des raies noires sur un fond coloré
+  - des raies colorées sur fond noir
+  - une seule couleur
+  - un fond noir uniforme
+  bonne: 0
+  explication: Les longueurs d'onde absorbées manquent.
+  revoir: cours

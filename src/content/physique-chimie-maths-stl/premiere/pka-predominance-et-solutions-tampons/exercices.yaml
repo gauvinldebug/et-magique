@@ -1,0 +1,46 @@
+exercices:
+- titre: Espèce prédominante
+  difficulte: 1
+  type: application
+  enonce: Le couple NH₄⁺/NH₃ a un pKa de 9,2. Quelle forme prédomine à pH 7 ? à pH 11 ?
+  indice: Compare pH et pKa.
+  etapes:
+  - type: methode
+    titre: pH 7
+    texte: '7 < 9,2 : NH₄⁺ prédomine.'
+  - type: methode
+    titre: pH 11
+    texte: '11 > 9,2 : NH₃ prédomine.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>NH₄⁺ à pH 7, NH₃ à pH 11.</mark>
+- titre: Alanine
+  difficulte: 2
+  type: methode
+  enonce: L'alanine a pour pKa 2,3 et 9,7. Écris sa forme majoritaire dans l'estomac (pH 1,5) et dans le sang (pH 7,4).
+  indice: Trois zones.
+  etapes:
+  - type: methode
+    titre: Estomac
+    texte: 'pH < 2,3 : forme cationique H₃N⁺–CH(CH₃)–COOH.'
+  - type: methode
+    titre: Sang
+    texte: '2,3 < 7,4 < 9,7 : zwitterion H₃N⁺–CH(CH₃)–COO⁻.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cation dans l'estomac, zwitterion dans le sang.</mark>
+- titre: Choisir un tampon
+  difficulte: 2
+  type: bac
+  enonce: Pour cultiver des cellules à pH 7,2, on dispose des couples CH₃COOH/CH₃COO⁻ (4,8), H₂PO₄⁻/HPO₄²⁻ (7,2) et NH₄⁺/NH₃ (9,2). Lequel choisir et comment préparer le tampon ?
+  indice: pKa le plus proche du pH visé.
+  etapes:
+  - type: methode
+    titre: Choix
+    texte: Le couple phosphate, pKa = 7,2.
+  - type: methode
+    titre: Préparation
+    texte: Mélanger des quantités égales de dihydrogénophosphate et d'hydrogénophosphate.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Tampon phosphate équimolaire, pH = 7,2.</mark>

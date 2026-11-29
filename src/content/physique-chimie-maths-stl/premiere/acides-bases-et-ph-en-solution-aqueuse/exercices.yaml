@@ -1,0 +1,43 @@
+exercices:
+- titre: pH d'un acide fort
+  difficulte: 1
+  type: application
+  enonce: Calcule le pH d'une solution d'acide nitrique à 5,0 × 10⁻³ mol/L.
+  indice: 'Acide fort : [H₃O⁺] = c.'
+  etapes:
+  - type: calcul
+    titre: pH
+    texte: −log(5,0 × 10⁻³) ≈ 2,3.
+  - type: conc
+    titre: Réponse
+    texte: <mark>pH ≈ 2,3.</mark>
+- titre: Base forte
+  difficulte: 2
+  type: methode
+  enonce: Calcule le pH d'une solution de soude à 1,0 × 10⁻³ mol/L à 25 °C.
+  indice: '[HO⁻] = c puis Ke.'
+  etapes:
+  - type: calcul
+    titre: HO⁻
+    texte: '[HO⁻] = 1,0 × 10⁻³ mol/L.'
+  - type: calcul
+    titre: H₃O⁺
+    texte: '[H₃O⁺] = 10⁻¹⁴ / 10⁻³ = 10⁻¹¹ mol/L.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>pH = 11.</mark>
+- titre: Fort ou faible ?
+  difficulte: 2
+  type: bac
+  enonce: Une solution d'acide méthanoïque à 1,0 × 10⁻² mol/L a un pH de 2,9. L'acide est-il fort ? Écris l'équation de sa réaction avec l'eau.
+  indice: Compare à −log c.
+  etapes:
+  - type: calcul
+    titre: Comparaison
+    texte: '−log(10⁻²) = 2 < 2,9 : [H₃O⁺] ≈ 1,3 × 10⁻³ mol/L < c.'
+  - type: methode
+    titre: Équation
+    texte: HCOOH + H₂O ⇌ HCOO⁻ + H₃O⁺.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Acide faible, réaction non totale avec double flèche.</mark>

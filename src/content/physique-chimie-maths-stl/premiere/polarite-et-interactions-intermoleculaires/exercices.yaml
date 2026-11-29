@@ -1,0 +1,46 @@
+exercices:
+- titre: Charges partielles
+  difficulte: 1
+  type: application
+  enonce: 'Place les charges partielles dans les liaisons H–Cl et C–O (χ : H 2,2 ; C 2,6 ; O 3,4 ; Cl 3,2).'
+  indice: δ− sur le plus électronégatif.
+  etapes:
+  - type: methode
+    titre: H–Cl
+    texte: 'Cl plus électronégatif : Hδ+–Clδ−.'
+  - type: methode
+    titre: C–O
+    texte: 'O plus électronégatif : Cδ+–Oδ−.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Hδ+–Clδ− et Cδ+–Oδ−.</mark>
+- titre: Polaire ou non
+  difficulte: 2
+  type: methode
+  enonce: Le dichlorométhane CH₂Cl₂ est tétraédrique. Est-il polaire ? Compare avec CCl₄.
+  indice: Les quatre substituants sont-ils identiques ?
+  etapes:
+  - type: methode
+    titre: CH₂Cl₂
+    texte: 'Deux C–Cl polarisées et deux C–H peu polarisées : la symétrie est rompue, les effets ne s''annulent pas.'
+  - type: methode
+    titre: CCl₄
+    texte: 'Quatre C–Cl identiques en tétraèdre : les effets s''annulent.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>CH₂Cl₂ est polaire, CCl₄ apolaire.</mark>
+- titre: Éthanol et méthoxyméthane
+  difficulte: 2
+  type: bac
+  enonce: L'éthanol CH₃–CH₂–OH et le méthoxyméthane CH₃–O–CH₃ ont la même formule brute. Le premier bout à 78 °C, le second à −24 °C. Explique.
+  indice: Où sont les H liés à O ?
+  etapes:
+  - type: methode
+    titre: Éthanol
+    texte: 'Il possède un H lié à O : liaisons hydrogène entre molécules.'
+  - type: methode
+    titre: Éther
+    texte: 'Ses H sont tous liés à des C : pas de liaison hydrogène entre ses molécules.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les liaisons hydrogène de l'éthanol, plus fortes, élèvent sa température d'ébullition.</mark>

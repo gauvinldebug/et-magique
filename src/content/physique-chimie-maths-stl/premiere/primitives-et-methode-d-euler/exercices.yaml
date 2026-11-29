@@ -1,0 +1,46 @@
+exercices:
+- titre: Primitive d'un polynôme
+  difficulte: 1
+  type: application
+  enonce: Donne la primitive F de f(t) = 6t² − 2t + 1 telle que F(0) = 4.
+  indice: Primitive terme à terme, puis la constante.
+  etapes:
+  - type: calcul
+    titre: Primitives
+    texte: F(t) = 2t³ − t² + t + C.
+  - type: calcul
+    titre: Condition
+    texte: F(0) = C = 4.
+  - type: conc
+    titre: Réponse
+    texte: <mark>F(t) = 2t³ − t² + t + 4.</mark>
+- titre: Primitive trigonométrique
+  difficulte: 2
+  type: methode
+  enonce: Le courant dans un condensateur est i(t) = 0,5 cos(100t). La charge q vérifie q' = i et q(0) = 0. Exprime q(t).
+  indice: 'Primitive de A cos(ωt) : (A/ω) sin(ωt).'
+  etapes:
+  - type: calcul
+    titre: Primitive
+    texte: q(t) = (0,5/100) sin(100t) + C.
+  - type: calcul
+    titre: Condition
+    texte: q(0) = C = 0.
+  - type: conc
+    titre: Réponse
+    texte: <mark>q(t) = 0,005 sin(100t).</mark>
+- titre: Méthode d'Euler
+  difficulte: 3
+  type: methode
+  enonce: Applique la méthode d'Euler à y' = 1/t, y(1) = 0, avec un pas de 0,5, jusqu'à t = 2.
+  indice: y_{k+1} = y_k + h × 1/t_k.
+  etapes:
+  - type: calcul
+    titre: Pas 1
+    texte: y = 0 + 0,5 × 1 = 0,5 ; t = 1,5.
+  - type: calcul
+    titre: Pas 2
+    texte: y = 0,5 + 0,5 × (1/1,5) ≈ 0,833 ; t = 2.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>y(2) ≈ 0,83 (valeur exacte ln 2 ≈ 0,69 : le pas est trop grand).</mark>'

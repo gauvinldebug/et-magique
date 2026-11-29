@@ -1,0 +1,28 @@
+questions:
+- question: Le propan-1-ol et le propan-2-ol sont des isomères…
+  choix:
+  - de position
+  - de chaîne
+  - de fonction
+  - identiques
+  bonne: 0
+  explication: Le groupe OH change de place.
+  revoir: cours
+- question: Le groupe –COOH caractérise…
+  choix:
+  - un acide carboxylique
+  - un alcool
+  - une amine
+  - une cétone
+  bonne: 0
+  explication: Terminaison acide …-oïque.
+  revoir: cours
+- question: Deux conformations d'une même molécule…
+  choix:
+  - sont la même molécule
+  - sont des isomères de fonction
+  - ont des formules brutes différentes
+  - ne peuvent pas exister
+  bonne: 0
+  explication: Simple rotation autour d'une liaison simple.
+  revoir: cours

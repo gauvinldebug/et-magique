@@ -1,0 +1,28 @@
+questions:
+- question: L'énergie cinétique d'un objet de 2 kg à 3 m/s vaut…
+  choix:
+  - 9 J
+  - 6 J
+  - 18 J
+  - 3 J
+  bonne: 0
+  explication: ½ × 2 × 9.
+  revoir: cours
+- question: Le travail du poids lors d'un déplacement horizontal est…
+  choix:
+  - nul
+  - toujours positif
+  - toujours négatif
+  - égal au poids
+  bonne: 0
+  explication: Force perpendiculaire au déplacement.
+  revoir: cours
+- question: Pour rouler à vitesse constante contre un frottement f à la vitesse v, il faut une puissance…
+  choix:
+  - P = f × v
+  - nulle
+  - P = ½mv²
+  - P = f / v
+  bonne: 0
+  explication: Le moteur compense le frottement.
+  revoir: cours

@@ -1,0 +1,28 @@
+questions:
+- question: Si u · v = 0 avec u et v non nuls, alors…
+  choix:
+  - u et v sont orthogonaux
+  - u = v
+  - u et v sont colinéaires
+  - u est nul
+  bonne: 0
+  explication: cos θ = 0.
+  revoir: cours
+- question: u(1 ; 2) · v(3 ; −1) vaut…
+  choix:
+  - '1'
+  - '5'
+  - −1
+  - '7'
+  bonne: 0
+  explication: 3 − 2.
+  revoir: cours
+- question: Si l'angle entre u et v est obtus, u · v est…
+  choix:
+  - négatif
+  - positif
+  - nul
+  - un vecteur
+  bonne: 0
+  explication: Le cosinus d'un angle obtus est négatif.
+  revoir: cours

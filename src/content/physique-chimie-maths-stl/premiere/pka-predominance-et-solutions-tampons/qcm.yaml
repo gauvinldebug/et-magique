@@ -1,0 +1,28 @@
+questions:
+- question: Si pH > pKa, l'espèce prédominante est…
+  choix:
+  - la base
+  - l'acide
+  - l'eau
+  - H₃O⁺
+  bonne: 0
+  explication: La base domine aux pH élevés.
+  revoir: cours
+- question: Une solution tampon a un pH qui…
+  choix:
+  - varie peu par ajout modéré d'acide ou de base
+  - est toujours égal à 7
+  - change beaucoup par dilution
+  - dépend seulement de la température
+  bonne: 0
+  explication: Ses trois propriétés.
+  revoir: cours
+- question: Au pH du sang, un acide α-aminé est surtout sous forme…
+  choix:
+  - de zwitterion
+  - cationique
+  - de cristal
+  - neutre sans charge
+  bonne: 0
+  explication: Entre ses deux pKa.
+  revoir: cours

@@ -1,0 +1,28 @@
+questions:
+- question: En chute libre, l'accélération d'un objet…
+  choix:
+  - vaut g quelle que soit sa masse
+  - augmente avec la masse
+  - est nulle
+  - diminue avec le temps
+  bonne: 0
+  explication: a = g.
+  revoir: cours
+- question: La poussée d'Archimède est…
+  choix:
+  - verticale vers le haut
+  - verticale vers le bas
+  - horizontale
+  - toujours nulle
+  bonne: 0
+  explication: Elle s'oppose à l'enfoncement.
+  revoir: cours
+- question: À la vitesse limite, la somme des forces est…
+  choix:
+  - nulle
+  - égale au poids
+  - maximale
+  - égale à la poussée d'Archimède
+  bonne: 0
+  explication: Principe d'inertie.
+  revoir: cours

@@ -1,0 +1,28 @@
+questions:
+- question: π/2 rad correspond à…
+  choix:
+  - 90°
+  - 180°
+  - 45°
+  - 60°
+  bonne: 0
+  explication: π rad = 180°.
+  revoir: cours
+- question: cos(−x) est égal à…
+  choix:
+  - cos x
+  - −cos x
+  - sin x
+  - −sin x
+  bonne: 0
+  explication: Cosinus est paire.
+  revoir: cours
+- question: La période de t ↦ cos(ωt) est…
+  choix:
+  - 2π/ω
+  - ω
+  - 2πω
+  - ω/2π
+  bonne: 0
+  explication: ωT = 2π.
+  revoir: cours

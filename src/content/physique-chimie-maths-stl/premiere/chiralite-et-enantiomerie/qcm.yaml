@@ -1,0 +1,28 @@
+questions:
+- question: Un carbone asymétrique est lié à…
+  choix:
+  - quatre groupes tous différents
+  - deux atomes d'oxygène
+  - une double liaison
+  - quatre atomes d'hydrogène
+  bonne: 0
+  explication: Définition du C*.
+  revoir: cours
+- question: Deux énantiomères ont…
+  choix:
+  - les mêmes températures d'ébullition
+  - des formules brutes différentes
+  - des masses molaires différentes
+  - toujours la même odeur
+  bonne: 0
+  explication: Seules les interactions avec le chiral diffèrent.
+  revoir: cours
+- question: Une molécule avec un seul carbone asymétrique est…
+  choix:
+  - chirale
+  - achirale
+  - forcément un acide
+  - plane
+  bonne: 0
+  explication: Elle n'est pas superposable à son image.
+  revoir: cours
