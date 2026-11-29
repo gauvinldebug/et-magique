@@ -1,0 +1,61 @@
+exercices:
+- titre: Retrouver le HT
+  difficulte: 1
+  type: application
+  enonce: Un repas est facturé 49,50 € TTC, TVA à 10 %. Calcule le HT et la TVA.
+  indice: Diviser par 1,10.
+  etapes:
+  - type: calcul
+    titre: HT
+    texte: 49,50 ÷ 1,10 = 45 €.
+  - type: calcul
+    titre: TVA
+    texte: 49,50 − 45 = 4,50 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>45 € HT et 4,50 € de TVA.</mark>
+- titre: TVA à décaisser
+  difficulte: 2
+  type: methode
+  enonce: En mars, un restaurant a collecté 6 800 € de TVA et payé 2 150 € de TVA sur ses achats. Combien doit-il verser ?
+  indice: Collectée moins déductible.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 6 800 − 2 150 = 4 650 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il verse 4 650 € de TVA à l'État.</mark>
+- titre: Une addition mixte
+  difficulte: 2
+  type: bac
+  enonce: Une table consomme 120 € HT de nourriture et de boissons sans alcool, et 40 € HT de vin. Établis le total TTC.
+  indice: Deux taux.
+  etapes:
+  - type: calcul
+    titre: Nourriture
+    texte: 120 × 1,10 = 132 €.
+  - type: calcul
+    titre: Vin
+    texte: 40 × 1,20 = 48 €.
+  - type: calcul
+    titre: Total
+    texte: 132 + 48 = 180 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>160 € HT, 20 € de TVA, 180 € TTC.</mark>
+- titre: Le directeur pressé
+  difficulte: 2
+  type: piege
+  enonce: 'Le directeur affirme : « Nous avons fait 50 000 € de chiffre d''affaires ce mois-ci, donc 50 000 € sont arrivés sur notre compte. » Pourquoi est-ce faux ?'
+  indice: Montant et date.
+  etapes:
+  - type: methode
+    titre: Montant
+    texte: Les encaissements incluent la TVA et sont diminués des commissions.
+  - type: methode
+    titre: Date
+    texte: Certains clients paient plus tard, d'autres avaient versé des arrhes avant.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le chiffre d'affaires hors taxes ne correspond ni au montant ni à la date des encaissements.</mark>

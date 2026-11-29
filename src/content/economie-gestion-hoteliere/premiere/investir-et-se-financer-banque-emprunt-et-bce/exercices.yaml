@@ -1,0 +1,70 @@
+exercices:
+- titre: Type d'investissement
+  difficulte: 1
+  type: application
+  enonce: 'Classe : a) remplacer 30 matelas usés ; b) construire une véranda de 40 couverts ; c) installer une pompe à chaleur qui réduit la facture d''énergie.'
+  indice: But de l'investissement.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Renouvellement.
+  - type: methode
+    titre: b
+    texte: Capacité.
+  - type: methode
+    titre: c
+    texte: Productivité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Renouvellement, capacité, productivité.</mark>
+- titre: Amortissements constants
+  difficulte: 2
+  type: methode
+  enonce: Emprunt de 60 000 € à 5 % sur 3 ans, amortissements constants. Calcule la première échéance.
+  indice: Amortissement = 60 000 ÷ 3.
+  etapes:
+  - type: calcul
+    titre: Amortissement
+    texte: 60 000 ÷ 3 = 20 000 €.
+  - type: calcul
+    titre: Intérêts
+    texte: 60 000 × 0,05 = 3 000 €.
+  - type: calcul
+    titre: Échéance
+    texte: 20 000 + 3 000 = 23 000 €.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Première échéance : 23 000 €.</mark>'
+- titre: Ligne 3 du tableau
+  difficulte: 2
+  type: bac
+  enonce: Reprends l'emprunt de 100 000 € à 4 % sur 5 ans (échéance 22 462,71 €). Au début de l'année 3, le capital restant dû est 62 336,07 €. Complète la ligne.
+  indice: Intérêts puis amortissement.
+  etapes:
+  - type: calcul
+    titre: Intérêts
+    texte: 62 336,07 × 0,04 = 2 493,44 €.
+  - type: calcul
+    titre: Amortissement
+    texte: 22 462,71 − 2 493,44 = 19 969,27 €.
+  - type: calcul
+    titre: Capital restant
+    texte: 62 336,07 − 19 969,27 = 42 366,80 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Intérêts 2 493,44 € ; amortissement 19 969,27 € ; reste 42 366,80 €.</mark>
+- titre: Les intérêts constants
+  difficulte: 2
+  type: piege
+  enonce: Pour un emprunt de 60 000 € à 5 % sur 3 ans remboursé par amortissements constants, un élève compte 3 000 € d'intérêts chaque année. Corrige.
+  indice: Capital restant dû.
+  etapes:
+  - type: calcul
+    titre: Année 2
+    texte: 40 000 × 0,05 = 2 000 €.
+  - type: calcul
+    titre: Année 3
+    texte: 20 000 × 0,05 = 1 000 €.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Les intérêts baissent : 3 000, 2 000 puis 1 000 €, soit 6 000 € au total.</mark>'

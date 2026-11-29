@@ -1,0 +1,37 @@
+questions:
+- question: Le conseil de prud'hommes juge les litiges…
+  choix:
+  - entre un salarié et son employeur
+  - entre deux commerçants
+  - entre deux particuliers
+  - pénaux
+  bonne: 0
+  explication: Contrat de travail.
+  revoir: cours
+- question: La cour d'appel…
+  choix:
+  - rejuge l'affaire en fait et en droit
+  - ne juge que le droit
+  - est la première juridiction saisie
+  - ne juge que les commerçants
+  bonne: 0
+  explication: Double degré.
+  revoir: cours
+- question: En principe, le tribunal territorialement compétent est celui…
+  choix:
+  - du domicile du défendeur
+  - du domicile du demandeur
+  - de Paris
+  - du choix du juge
+  bonne: 0
+  explication: Règle générale.
+  revoir: cours
+- question: La médiation fait intervenir…
+  choix:
+  - un tiers neutre qui aide à trouver un accord
+  - un juge qui tranche
+  - un huissier
+  - la police
+  bonne: 0
+  explication: Mode amiable.
+  revoir: cours

@@ -1,0 +1,67 @@
+exercices:
+- titre: Quel tribunal ?
+  difficulte: 1
+  type: application
+  enonce: a) Un client particulier réclame 1 500 € à un hôtel pour une valise abîmée. b) Un serveur conteste son licenciement. c) Un hôtel et son fournisseur de linge, deux sociétés, se disputent une facture.
+  indice: Nature du litige.
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Particulier contre professionnel : tribunal judiciaire.'
+  - type: methode
+    titre: b
+    texte: 'Contrat de travail : conseil de prud''hommes.'
+  - type: methode
+    titre: c
+    texte: 'Entre commerçants : tribunal de commerce.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Tribunal judiciaire, prud'hommes, tribunal de commerce.</mark>
+- titre: Peut-on faire appel ?
+  difficulte: 2
+  type: methode
+  enonce: Un client a perdu un procès portant sur 3 200 €. Peut-il faire appel ? Quel recours lui reste-t-il ?
+  indice: Seuil de 5 000 €.
+  etapes:
+  - type: methode
+    titre: Seuil
+    texte: '3 200 € est inférieur à 5 000 € : jugement en dernier ressort.'
+  - type: methode
+    titre: Recours
+    texte: Seul un pourvoi en cassation est possible, sur une question de droit.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pas d'appel ; seulement un pourvoi en cassation.</mark>
+- titre: Régler à l'amiable
+  difficulte: 2
+  type: bac
+  enonce: Une famille est mécontente d'un séjour (piscine fermée sans prévenir) et réclame un remboursement. L'hôtel refuse. Quelles étapes avant le juge ?
+  indice: Négociation, médiation.
+  etapes:
+  - type: methode
+    titre: Négociation
+    texte: Réclamation écrite à l'hôtel, proposition de geste commercial.
+  - type: methode
+    titre: Médiation
+    texte: Saisine gratuite du médiateur de la consommation indiqué par l'hôtel.
+  - type: methode
+    titre: Juge
+    texte: En dernier recours, le tribunal judiciaire.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Réclamation, puis médiateur de la consommation, puis tribunal judiciaire.</mark>
+- titre: La troisième chance
+  difficulte: 2
+  type: piege
+  enonce: Après avoir perdu en appel, un restaurateur veut que la Cour de cassation réexamine les témoignages pour prouver que le client n'a pas glissé. Est-ce possible ?
+  indice: Juge du droit.
+  etapes:
+  - type: methode
+    titre: Rôle
+    texte: La Cour de cassation ne réexamine pas les faits ni les preuves.
+  - type: methode
+    titre: Pourvoi
+    texte: Il peut seulement contester une mauvaise application du droit.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Non : la Cour de cassation juge le droit, pas les faits.</mark>'

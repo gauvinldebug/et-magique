@@ -1,0 +1,37 @@
+questions:
+- question: Le PMS gère principalement…
+  choix:
+  - les réservations, les chambres et la facturation
+  - la paie seule
+  - la publicité
+  - les stocks de la cuisine seuls
+  bonne: 0
+  explication: Logiciel de gestion hôtelière.
+  revoir: cours
+- question: Un PGI se caractérise par…
+  choix:
+  - une base de données unique pour toutes les fonctions
+  - un logiciel par service sans lien
+  - l'absence d'informatique
+  - la seule gestion des avis
+  bonne: 0
+  explication: Intégration.
+  revoir: cours
+- question: Le yield management vise à…
+  choix:
+  - vendre chaque chambre au meilleur prix selon la demande
+  - fixer un prix unique toute l'année
+  - supprimer les réservations en ligne
+  - réduire le personnel
+  bonne: 0
+  explication: Gestion de la recette.
+  revoir: cours
+- question: La veille concurrentielle surveille…
+  choix:
+  - les offres et les prix des concurrents
+  - les nouvelles lois
+  - les salaires
+  - les stocks
+  bonne: 0
+  explication: Concurrence.
+  revoir: cours

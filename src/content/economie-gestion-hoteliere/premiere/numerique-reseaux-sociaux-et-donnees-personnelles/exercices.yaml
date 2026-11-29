@@ -1,0 +1,64 @@
+exercices:
+- titre: Coût d'une plateforme
+  difficulte: 1
+  type: application
+  enonce: Une chambre vendue 120 € par une plateforme qui prend 17 % de commission. Combien l'hôtel perçoit-il ?
+  indice: Commission = prix × taux.
+  etapes:
+  - type: calcul
+    titre: Commission
+    texte: 120 × 0,17 = 20,40 €.
+  - type: calcul
+    titre: Reste
+    texte: 120 − 20,40 = 99,60 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'hôtel perçoit 99,60 € par nuit.</mark>
+- titre: Répondre à un avis négatif
+  difficulte: 2
+  type: methode
+  enonce: 'Un client écrit : « Petit-déjeuner décevant, peu de choix. » Indique les étapes d''une bonne réponse.'
+  indice: Remercier, reconnaître, agir.
+  etapes:
+  - type: methode
+    titre: Remercier
+    texte: Remercier le client pour son avis.
+  - type: methode
+    titre: Reconnaître
+    texte: Reconnaître sa déception sans se justifier longuement.
+  - type: methode
+    titre: Agir
+    texte: Indiquer une mesure concrète (nouveaux produits) et inviter à revenir.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une réponse courtoise, précise et tournée vers l'action rassure les futurs clients.</mark>
+- titre: Un formulaire conforme ?
+  difficulte: 2
+  type: bac
+  enonce: Le formulaire de réservation en ligne d'un hôtel demande nom, courriel, téléphone, numéro de passeport et profession, et une case précochée pour recevoir les offres. Relève deux problèmes.
+  indice: Minimisation, consentement.
+  etapes:
+  - type: methode
+    titre: Minimisation
+    texte: La profession n'est pas nécessaire à une réservation.
+  - type: methode
+    titre: Consentement
+    texte: 'Une case précochée ne vaut pas consentement : elle doit être cochée par le client.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Données excessives et consentement non valable : le formulaire n''est pas conforme au RGPD.</mark>'
+- titre: Tout miser sur la plateforme
+  difficulte: 2
+  type: piege
+  enonce: Un hôtelier réalise 90 % de ses ventes par une seule plateforme et refuse de développer son site. Quel risque court-il ?
+  indice: Dépendance.
+  etapes:
+  - type: methode
+    titre: Coût
+    texte: Il paie une commission sur presque toutes ses nuits.
+  - type: methode
+    titre: Dépendance
+    texte: Si la plateforme change ses conditions ou son classement, ses ventes s'effondrent.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il doit développer ses ventes directes pour réduire coûts et dépendance.</mark>

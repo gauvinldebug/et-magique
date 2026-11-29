@@ -1,0 +1,61 @@
+exercices:
+- titre: Taux d'occupation
+  difficulte: 1
+  type: application
+  enonce: Un hôtel de 40 chambres a vendu 868 chambres en mars (31 jours). Calcule le TO.
+  indice: Disponibles = 40 × 31.
+  etapes:
+  - type: calcul
+    titre: Disponibles
+    texte: 40 × 31 = 1 240.
+  - type: calcul
+    titre: TO
+    texte: 868 ÷ 1 240 = 0,70.
+  - type: conc
+    titre: Réponse
+    texte: <mark>TO = 70 %.</mark>
+- titre: Du TO au RevPAR
+  difficulte: 2
+  type: methode
+  enonce: TO de 80 % et prix moyen de 75 € HT. Calcule le RevPAR.
+  indice: RevPAR = TO × PMC.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 0,80 × 75 = 60 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>RevPAR = 60 €.</mark>
+- titre: Comparer deux mois
+  difficulte: 2
+  type: bac
+  enonce: 'Mai : TO 85 %, PMC 70 €. Juin : TO 72 %, PMC 88 €. Quel mois est le plus performant pour l''hébergement ?'
+  indice: Comparer les RevPAR.
+  etapes:
+  - type: calcul
+    titre: Mai
+    texte: 0,85 × 70 = 59,50 €.
+  - type: calcul
+    titre: Juin
+    texte: 0,72 × 88 = 63,36 €.
+  - type: methode
+    titre: Lecture
+    texte: Juin remplit moins mais vend nettement plus cher.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Juin est plus performant : RevPAR de 63,36 € contre 59,50 €.</mark>'
+- titre: Le RevPAR mal calculé
+  difficulte: 2
+  type: piege
+  enonce: Un élève calcule le RevPAR en divisant le CA hébergement (54 000 €) par les chambres occupées (600). Il obtient 90 €. L'hôtel a 1 000 chambres disponibles. Corrige.
+  indice: Dénominateur.
+  etapes:
+  - type: methode
+    titre: Erreur
+    texte: Diviser par les chambres occupées donne le prix moyen, pas le RevPAR.
+  - type: calcul
+    titre: Correction
+    texte: 54 000 ÷ 1 000 = 54 €.
+  - type: conc
+    titre: Correction
+    texte: <mark>PMC = 90 € mais RevPAR = 54 €.</mark>

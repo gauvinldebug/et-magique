@@ -1,0 +1,61 @@
+exercices:
+- titre: Contrat valable ?
+  difficulte: 1
+  type: application
+  enonce: Un hôtel publie des photos d'une piscine qui a été démolie l'an dernier. Un client réserve pour la piscine. Quel vice du consentement ?
+  indice: Tromperie volontaire.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: L'hôtel a volontairement trompé le client sur un élément déterminant.
+  - type: methode
+    titre: Qualification
+    texte: C'est un dol.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Dol : le contrat peut être annulé et le client indemnisé.</mark>'
+- titre: Arrhes ou acompte
+  difficulte: 2
+  type: methode
+  enonce: Un restaurant demande 200 € d'acompte pour un repas de groupe à 1 000 €. Le groupe annule. Que doit-il ?
+  indice: 'Acompte : engagement ferme.'
+  etapes:
+  - type: methode
+    titre: Nature
+    texte: La somme est qualifiée d'acompte.
+  - type: methode
+    titre: Effet
+    texte: 'Le contrat est ferme : le restaurateur peut réclamer le prix, sous réserve de son préjudice réel et des conditions annoncées.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le groupe ne peut pas se libérer en abandonnant seulement les 200 €.</mark>
+- titre: Objet volé dans une chambre
+  difficulte: 2
+  type: bac
+  enonce: Une montre de 3 000 € est volée dans une chambre louée 80 € la nuit. Le client ne l'avait pas déposée. Combien peut-il obtenir au maximum, sans faute de l'hôtelier ?
+  indice: Limite du dépôt hôtelier.
+  etapes:
+  - type: calcul
+    titre: Plafond
+    texte: 100 × 80 = 8 000 €.
+  - type: methode
+    titre: Comparaison
+    texte: 3 000 € est inférieur au plafond.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Il peut obtenir 3 000 € : le plafond de 8 000 € n''est pas atteint.</mark>'
+- titre: Le panneau à l'accueil
+  difficulte: 2
+  type: piege
+  enonce: 'Un panneau indique : « La direction décline toute responsabilité en cas de vol dans les chambres. » Le client volé n''a-t-il aucun recours ?'
+  indice: Clause abusive.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: La loi rend l'hôtelier responsable des objets apportés par le client.
+  - type: methode
+    titre: Clause
+    texte: Supprimer cette responsabilité crée un déséquilibre significatif.
+  - type: conc
+    titre: Correction
+    texte: '<mark>La clause est réputée non écrite : le client garde son recours.</mark>'

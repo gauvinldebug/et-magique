@@ -1,0 +1,37 @@
+questions:
+- question: Le RevPAR se calcule en divisant le CA hébergement HT par…
+  choix:
+  - les chambres disponibles
+  - les chambres occupées
+  - le nombre de clients
+  - le nombre de couverts
+  bonne: 0
+  explication: Revenu par chambre disponible.
+  revoir: cours
+- question: Un indice de fréquentation de 1,8 signifie…
+  choix:
+  - 1,8 personne en moyenne par chambre occupée
+  - 1,8 nuit par client
+  - 80 % d'occupation
+  - 1,8 € par chambre
+  bonne: 0
+  explication: Clients ÷ chambres occupées.
+  revoir: cours
+- question: Le TRevPAR prend en compte…
+  choix:
+  - le chiffre d'affaires total
+  - l'hébergement seul
+  - les charges
+  - la TVA
+  bonne: 0
+  explication: Toutes activités.
+  revoir: cours
+- question: Le ticket moyen d'un restaurant est…
+  choix:
+  - CA HT ÷ nombre de couverts
+  - CA ÷ nombre de tables
+  - couverts ÷ places
+  - CA TTC ÷ jours
+  bonne: 0
+  explication: Dépense moyenne.
+  revoir: cours

@@ -1,0 +1,73 @@
+exercices:
+- titre: Les éléments de la servuction
+  difficulte: 1
+  type: application
+  enonce: 'Dans un restaurant, classe chaque élément : le chef en cuisine, le serveur, les nappes et les couverts, le couple assis à la table voisine.'
+  indice: Visible ou invisible ? Humain ou matériel ?
+  etapes:
+  - type: methode
+    titre: Chef en cuisine
+    texte: Organisation interne, partie invisible.
+  - type: methode
+    titre: Serveur
+    texte: Personnel en contact.
+  - type: methode
+    titre: Nappes et couverts
+    texte: Support physique (instruments).
+  - type: methode
+    titre: Table voisine
+    texte: Autres clients.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Organisation interne, personnel en contact, support physique, autres clients.</mark>
+- titre: Repérer un écart de qualité
+  difficulte: 2
+  type: methode
+  enonce: Un hôtel annonce le wifi gratuit dans toutes les chambres. Au 4e étage, le signal ne passe pas. Quel écart observe-t-on ?
+  indice: Ce qui est promis, ce qui est fourni.
+  etapes:
+  - type: methode
+    titre: Qualité voulue
+    texte: Wifi dans toutes les chambres.
+  - type: methode
+    titre: Qualité délivrée
+    texte: Pas de wifi au 4e étage.
+  - type: methode
+    titre: Conséquence
+    texte: La qualité perçue des clients du 4e étage baisse.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Écart entre qualité voulue et qualité délivrée.</mark>
+- titre: Analyser une co-production
+  difficulte: 2
+  type: bac
+  enonce: Un hôtel installe des bornes d'enregistrement. Donne un avantage pour l'hôtel, un avantage pour le client et un risque.
+  indice: Coûts, attente, relation humaine.
+  etapes:
+  - type: methode
+    titre: Hôtel
+    texte: Moins de temps de personnel à la réception, donc des coûts réduits.
+  - type: methode
+    titre: Client
+    texte: Moins d'attente aux heures d'affluence.
+  - type: methode
+    titre: Risque
+    texte: Client perdu face à la borne ou en manque de contact humain.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Coûts et attente réduits, mais un accompagnement reste nécessaire.</mark>
+- titre: Plus, c'est mieux ?
+  difficulte: 2
+  type: piege
+  enonce: Un restaurant de quartier offre à chaque client un amuse-bouche, un sorbet et des mignardises, mais augmente ses prix et perd des clients. Explique.
+  indice: Qualité attendue et cible.
+  etapes:
+  - type: methode
+    titre: Cible
+    texte: Une clientèle de quartier attend surtout un repas simple à prix raisonnable.
+  - type: methode
+    titre: Écart
+    texte: La qualité voulue dépasse la qualité attendue, avec un coût répercuté sur le prix.
+  - type: conc
+    titre: Correction
+    texte: <mark>Offrir plus que ce que la cible attend coûte cher sans satisfaire davantage.</mark>

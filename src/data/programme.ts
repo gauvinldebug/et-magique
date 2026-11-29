@@ -1556,4 +1556,22 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'reussir-l-epreuve-d-analyse-et-methodes-en-design', titre: 'Réussir l\'épreuve écrite d\'analyse et méthodes en design' },
     ],
   },
+  'economie-gestion-hoteliere': {
+    premiere: [
+      { slug: 'offre-de-services-et-servuction', titre: 'Ce que vend vraiment un hôtel ou un restaurant' },
+      { slug: 'numerique-reseaux-sociaux-et-donnees-personnelles', titre: 'Le client connecté : réseaux, plateformes et données' },
+      { slug: 'contrats-avec-les-clients-et-protection-du-consommateur', titre: 'Réserver une chambre, c\'est signer un contrat' },
+      { slug: 'responsabilite-civile-et-obligation-de-securite', titre: 'Qui paie quand un client est blessé ?' },
+      { slug: 'suivre-les-ventes-facturation-et-tva', titre: 'De la commande à l\'encaissement' },
+      { slug: 'indicateurs-d-activite-taux-d-occupation-revpar-trevpar', titre: 'Lire l\'activité d\'un hôtel en quelques chiffres' },
+      { slug: 'fournisseurs-contrats-d-approvisionnement-et-franchise', titre: 'Choisir et lier ses fournisseurs' },
+      { slug: 'gerer-les-stocks-et-les-couts-d-approvisionnement', titre: 'Ni trop, ni trop peu : gérer les stocks' },
+      { slug: 'litiges-et-organisation-judiciaire', titre: 'Quand le désaccord va jusqu\'au juge' },
+      { slug: 'duree-du-travail-conges-et-rupture-du-contrat', titre: 'Le temps de travail et la fin du contrat' },
+      { slug: 'remuneration-et-sources-du-droit-du-travail', titre: 'Du salaire brut au salaire net' },
+      { slug: 'investir-et-se-financer-banque-emprunt-et-bce', titre: 'Financer un four, une rénovation, un hôtel' },
+      { slug: 'le-systeme-d-information-de-l-entreprise-hoteliere', titre: 'L\'information qui fait tourner l\'hôtel' },
+      { slug: 'systeme-d-information-comptable-bilan-et-compte-de-resultat', titre: 'La comptabilité, mémoire chiffrée de l\'entreprise' },
+    ],
+  },
 };

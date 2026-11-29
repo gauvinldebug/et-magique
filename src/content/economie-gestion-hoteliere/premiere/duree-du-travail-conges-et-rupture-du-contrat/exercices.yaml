@@ -1,0 +1,64 @@
+exercices:
+- titre: Congés payés
+  difficulte: 1
+  type: application
+  enonce: Une réceptionniste a travaillé 8 mois depuis son embauche. Combien de jours ouvrables de congés a-t-elle acquis ?
+  indice: 2,5 jours par mois.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 8 × 2,5 = 20 jours ouvrables.
+  - type: conc
+    titre: Réponse
+    texte: <mark>20 jours ouvrables.</mark>
+- titre: Heures supplémentaires HCR
+  difficulte: 2
+  type: methode
+  enonce: Un serveur à 11,80 € de l'heure, convention HCR, travaille 41 heures. Calcule la rémunération brute des heures supplémentaires.
+  indice: 4 h à 10 %, 2 h à 20 %.
+  etapes:
+  - type: calcul
+    titre: 36e-39e
+    texte: 4 × 11,80 × 1,10 = 51,92 €.
+  - type: calcul
+    titre: 40e-41e
+    texte: 2 × 11,80 × 1,20 = 28,32 €.
+  - type: calcul
+    titre: Total
+    texte: 51,92 + 28,32 = 80,24 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>80,24 € bruts pour les heures supplémentaires.</mark>
+- titre: Quelle rupture ?
+  difficulte: 2
+  type: bac
+  enonce: Une cheffe de partie veut quitter le restaurant pour ouvrir son entreprise ; l'employeur est d'accord pour la laisser partir. Quel mode de rupture conseiller, et pourquoi ?
+  indice: Accord des deux parties.
+  etapes:
+  - type: methode
+    titre: Accord
+    texte: Les deux parties sont d'accord pour mettre fin au contrat.
+  - type: methode
+    titre: Avantages
+    texte: Indemnité au moins égale à l'indemnité légale et accès possible à l'assurance chômage, utile pour lancer son projet.
+  - type: methode
+    titre: Procédure
+    texte: Entretien, convention signée, 15 jours de rétractation, homologation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une rupture conventionnelle, plus protectrice qu'une démission.</mark>
+- titre: Licencié par SMS
+  difficulte: 2
+  type: piege
+  enonce: 'Un employeur envoie à un plongeur : « Ne reviens pas demain, tu es viré. » Le licenciement est-il valable ?'
+  indice: Procédure.
+  etapes:
+  - type: methode
+    titre: Procédure
+    texte: Il manque la convocation, l'entretien préalable et la lettre recommandée motivée.
+  - type: methode
+    titre: Conséquence
+    texte: Le salarié peut saisir les prud'hommes et obtenir des indemnités.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Non : la procédure de licenciement n''est pas respectée.</mark>'

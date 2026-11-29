@@ -1,0 +1,61 @@
+exercices:
+- titre: Exploitation ou immobilisation
+  difficulte: 1
+  type: application
+  enonce: 'Classe : un lave-vaisselle professionnel, 50 kg de farine, un logiciel de réservation acheté pour 5 ans, l''électricité du mois.'
+  indice: Consommé ou durable ?
+  etapes:
+  - type: methode
+    titre: Durables
+    texte: 'Lave-vaisselle et logiciel : immobilisations.'
+  - type: methode
+    titre: Consommés
+    texte: 'Farine et électricité : exploitation.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Immobilisations : lave-vaisselle, logiciel ; exploitation : farine, électricité.</mark>'
+- titre: Délai de paiement
+  difficulte: 2
+  type: methode
+  enonce: Une facture de vaisselle est datée du 10 mars. Le contrat prévoit le délai maximal légal sans fin de mois. Jusqu'à quand payer ?
+  indice: 60 jours après la facture.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 10 mars + 60 jours = 9 mai (21 jours restants en mars, 30 en avril, 9 en mai).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Au plus tard le 9 mai.</mark>
+- titre: Rejoindre une franchise
+  difficulte: 2
+  type: bac
+  enonce: Un hôtelier indépendant hésite à rejoindre une chaîne en franchise. Donne deux arguments pour, deux contre et le document qu'il doit recevoir.
+  indice: Notoriété, coût, liberté.
+  etapes:
+  - type: methode
+    titre: Pour
+    texte: Notoriété de l'enseigne et centrale de réservation qui remplit l'hôtel.
+  - type: methode
+    titre: Contre
+    texte: Redevances sur le chiffre d'affaires et moindre liberté de décision.
+  - type: methode
+    titre: Document
+    texte: Le DIP, au moins 20 jours avant la signature.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Visibilité et savoir-faire contre coût et dépendance ; décision éclairée par le DIP.</mark>
+- titre: Le patron franchiseur
+  difficulte: 2
+  type: piege
+  enonce: Un salarié d'un hôtel franchisé veut saisir les prud'hommes contre la chaîne dont l'hôtel porte l'enseigne. Est-ce le bon employeur ?
+  indice: Indépendance du franchisé.
+  etapes:
+  - type: methode
+    titre: Statut
+    texte: Le franchisé est une entreprise indépendante qui embauche ses salariés.
+  - type: methode
+    titre: Employeur
+    texte: Le contrat de travail lie le salarié au franchisé, pas au franchiseur.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il doit agir contre l'hôtel franchisé, son véritable employeur.</mark>

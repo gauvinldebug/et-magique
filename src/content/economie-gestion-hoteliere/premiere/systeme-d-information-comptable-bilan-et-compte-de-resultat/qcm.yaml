@@ -1,0 +1,37 @@
+questions:
+- question: Le bilan présente…
+  choix:
+  - ce que l'entreprise possède et ses financements à une date
+  - les ventes et les charges de l'année
+  - les seuls stocks
+  - la seule trésorerie
+  bonne: 0
+  explication: La photo.
+  revoir: cours
+- question: Les comptes de classe 7 enregistrent…
+  choix:
+  - les produits
+  - les charges
+  - les immobilisations
+  - les dettes
+  bonne: 0
+  explication: Ventes.
+  revoir: cours
+- question: Le grand livre regroupe les écritures…
+  choix:
+  - par compte
+  - par date seulement
+  - par client seulement
+  - par salarié
+  bonne: 0
+  explication: Après le journal.
+  revoir: cours
+- question: Le résultat est égal…
+  choix:
+  - aux produits moins les charges
+  - à l'actif moins les stocks
+  - à la trésorerie
+  - au capital
+  bonne: 0
+  explication: Bénéfice ou perte.
+  revoir: cours
