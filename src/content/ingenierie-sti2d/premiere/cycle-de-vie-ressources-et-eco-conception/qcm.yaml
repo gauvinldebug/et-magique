@@ -1,0 +1,28 @@
+questions:
+- question: L'ACV évalue les impacts…
+  choix:
+  - sur tout le cycle de vie
+  - uniquement à l'usage
+  - uniquement en fin de vie
+  - uniquement à la fabrication
+  bonne: 0
+  explication: De l'extraction à la fin de vie.
+  revoir: cours
+- question: L'énergie grise d'un produit est l'énergie…
+  choix:
+  - de fabrication, transport et élimination
+  - consommée à l'usage
+  - perdue en chaleur
+  - renouvelable
+  bonne: 0
+  explication: Tout sauf l'utilisation.
+  revoir: cours
+- question: Utiliser des vis plutôt que de la colle facilite…
+  choix:
+  - le démontage et le recyclage
+  - la fabrication en série
+  - l'étanchéité
+  - la baisse de prix
+  bonne: 0
+  explication: Séparer les matériaux.
+  revoir: cours

@@ -1,0 +1,46 @@
+exercices:
+- titre: Vitesse d'un point
+  difficulte: 1
+  type: application
+  enonce: Une meule de diamètre 200 mm tourne à 2 900 tr/min. Calcule la vitesse d'un point de sa périphérie.
+  indice: R = 0,1 m.
+  etapes:
+  - type: calcul
+    titre: Vitesse angulaire
+    texte: ω = 2π × 2 900 / 60 ≈ 304 rad/s.
+  - type: calcul
+    titre: Vitesse linéaire
+    texte: v = 0,1 × 304 ≈ 30,4 m/s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 30 m/s, soit près de 110 km/h.</mark>
+- titre: Vis-écrou d'imprimante 3D
+  difficulte: 2
+  type: methode
+  enonce: L'axe vertical d'une imprimante 3D utilise une vis de pas 8 mm entraînée à 60 tr/min. Calcule la vitesse de montée du plateau puis le temps pour monter de 20 cm.
+  indice: Une vis avance d'un pas à chaque tour.
+  etapes:
+  - type: calcul
+    titre: Vitesse
+    texte: v = 8 mm × 60 / 60 = 8 mm/s.
+  - type: calcul
+    titre: Durée
+    texte: 200 mm ÷ 8 mm/s = 25 s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>8 mm/s ; 25 s pour 20 cm.</mark>
+- titre: Réducteur à engrenages
+  difficulte: 2
+  type: bac
+  enonce: Un pignon moteur de 12 dents tourne à 3 000 tr/min et entraîne une roue de 60 dents. Calcule le rapport de transmission et la fréquence de rotation de sortie. Dis si c'est un réducteur.
+  indice: k = Ze/Zs.
+  etapes:
+  - type: calcul
+    titre: Rapport
+    texte: k = 12/60 = 0,2.
+  - type: calcul
+    titre: Sortie
+    texte: Ns = 0,2 × 3 000 = 600 tr/min.
+  - type: conc
+    titre: Réponse
+    texte: <mark>k = 0,2 ; 600 tr/min ; c'est un réducteur car k < 1.</mark>

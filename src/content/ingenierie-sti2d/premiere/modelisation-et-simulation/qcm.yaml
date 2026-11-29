@@ -1,0 +1,28 @@
+questions:
+- question: Dans un modèle multiphysique électrique, la grandeur effort est…
+  choix:
+  - la tension
+  - le courant
+  - la puissance
+  - l'énergie
+  bonne: 0
+  explication: Tension × courant = puissance ; la tension est l'effort.
+  revoir: cours
+- question: Un solveur à pas variable…
+  choix:
+  - adapte le pas aux variations du signal
+  - calcule toujours avec le même pas
+  - ne calcule qu'au début
+  - supprime le régime transitoire
+  bonne: 0
+  explication: Il raccourcit le pas quand ça bouge vite.
+  revoir: cours
+- question: Pour valider un modèle de simulation, on…
+  choix:
+  - compare ses résultats à des mesures réelles
+  - augmente la durée de simulation
+  - change la couleur des courbes
+  - supprime les paramètres
+  bonne: 0
+  explication: Seule la confrontation au réel valide le modèle.
+  revoir: cours

@@ -1,0 +1,52 @@
+exercices:
+- titre: Effort et flux
+  difficulte: 1
+  type: application
+  enonce: 'Pour chaque liaison, nomme la grandeur effort, la grandeur flux, puis calcule la puissance : (a) 12 V et 2,5 A ; (b) couple 4 N·m à 50 rad/s ; (c) pression 2 × 10⁵ Pa et débit 3 × 10⁻⁴ m³/s.'
+  indice: Le produit effort × flux donne une puissance en watts.
+  etapes:
+  - type: calcul
+    titre: Électrique
+    texte: 'Effort U = 12 V, flux I = 2,5 A : P = 30 W.'
+  - type: calcul
+    titre: Rotation
+    texte: 'Effort C = 4 N·m, flux ω = 50 rad/s : P = 200 W.'
+  - type: calcul
+    titre: Hydraulique
+    texte: 'Effort p, flux qv : P = 2 × 10⁵ × 3 × 10⁻⁴ = 60 W.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>30 W, 200 W et 60 W.</mark>
+- titre: Choisir un modèle
+  difficulte: 2
+  type: methode
+  enonce: 'Quel type de modèle choisir pour : (a) vérifier qu''un support en aluminium ne se déforme pas trop ; (b) décrire les modes d''un portail (fermé, ouverture, ouvert, fermeture, obstacle) ; (c) estimer l''autonomie d''une trottinette selon le relief ?'
+  indice: 'Pose-toi la question : formes, modes ou énergie ?'
+  etapes:
+  - type: methode
+    titre: Formes
+    texte: (a) Modèle volumique avec calcul par éléments finis.
+  - type: methode
+    titre: Modes
+    texte: (b) Diagramme d'états.
+  - type: methode
+    titre: Énergie
+    texte: (c) Modèle multiphysique (batterie, moteur, masse, pente).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Volumique, comportemental, multiphysique.</mark>
+- titre: Pas trop grand
+  difficulte: 2
+  type: piege
+  enonce: Un signal présente un pic qui dure 2 ms. On simule avec un solveur à pas fixe de 10 ms. Que risque-t-on ? Que proposer ?
+  indice: Compare la durée du pic au pas.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Le pas est 5 fois plus long que le pic : le calcul peut tomber avant et après sans le voir.'
+  - type: methode
+    titre: Solution
+    texte: Réduire le pas (au moins 10 fois plus petit que le pic, soit 0,2 ms) ou passer en pas variable.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le pic peut disparaître de la courbe ; il faut un pas plus fin ou un solveur à pas variable.</mark>

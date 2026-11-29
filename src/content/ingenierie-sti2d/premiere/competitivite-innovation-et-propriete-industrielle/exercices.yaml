@@ -1,0 +1,31 @@
+exercices:
+- titre: Type d'innovation
+  difficulte: 1
+  type: application
+  enonce: 'Classe : la vente de voitures électriques en abonnement mensuel ; un nouveau procédé de soudure laser plus rapide ; une ampoule LED remplaçant l''incandescence.'
+  indice: Produit, procédé ou marketing ?
+  etapes:
+  - type: methode
+    titre: Abonnement
+    texte: 'Nouvelle façon de vendre : marketing.'
+  - type: methode
+    titre: Soudure
+    texte: 'Nouvelle façon de fabriquer : procédé.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Marketing ; procédé ; produit, et même de rupture pour la LED.</mark>
+- titre: Protéger une création
+  difficulte: 2
+  type: methode
+  enonce: Un élève a conçu une gourde au design original, avec un bouchon à ouverture d'une main grâce à un ressort inédit, et l'a appelée « Glou ». Que peut-il protéger, et par quels titres ?
+  indice: Distingue technique, aspect et nom.
+  etapes:
+  - type: methode
+    titre: Technique
+    texte: 'Le mécanisme du bouchon : brevet.'
+  - type: methode
+    titre: Aspect et nom
+    texte: 'La forme : dessin et modèle ; le nom « Glou » : marque.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Brevet pour le mécanisme, dessin et modèle pour la forme, marque pour le nom.</mark>

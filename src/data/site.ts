@@ -117,6 +117,7 @@ export const MATIERES: Matiere[] = [
   { slug: 'chimie-biologie-physiopathologie-humaines', nom: 'Chimie, biologie et physiopathologie humaines', nomLong: 'chimie, biologie et physiopathologie humaines', couleur: '#0F7B74', active: true, voie: 'techno', niveaux: ['terminale'], sousTitres: { terminale: 'ST2S' } },
   { slug: 'maths-techno', nom: 'Maths (voie technologique)', nomLong: 'mathématiques de la voie technologique', couleur: '#1F5FA8', active: true, voie: 'techno', niveaux: ['premiere', 'terminale'], sousTitres: { premiere: 'toutes séries techno', terminale: 'toutes séries techno' } },
   { slug: 'physique-chimie-maths-sti2d', nom: 'Physique-chimie et maths (STI2D)', nomLong: 'physique-chimie et mathématiques de STI2D', couleur: '#C2410C', active: true, voie: 'techno', niveaux: ['premiere', 'terminale'], sousTitres: { premiere: 'STI2D', terminale: 'STI2D' } },
+  { slug: 'ingenierie-sti2d', nom: 'Ingénierie (STI2D)', nomLong: 'ingénierie, innovation et développement durable de STI2D', couleur: '#0F766E', active: true, voie: 'techno', niveaux: ['premiere'], sousTitres: { premiere: 'STI2D' } },
   { slug: 'arts', nom: 'Arts plastiques', couleur: '#FF4FD8', active: true, specialite: true, niveaux: ['6e', '5e', '4e', '3e', 'premiere', 'terminale'] },
   { slug: 'musique', nom: 'Musique', couleur: '#3FA9F5', active: true, specialite: true, niveaux: ['6e', '5e', '4e', '3e', 'premiere', 'terminale'] },
   { slug: 'cinema', nom: 'Cinéma-audiovisuel', couleur: '#B39DFF', active: true, specialite: true, niveaux: ['premiere', 'terminale'] },

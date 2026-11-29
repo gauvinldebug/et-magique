@@ -1294,4 +1294,23 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'nombres-complexes-forme-exponentielle-et-trigonometrie', titre: 'Comment les nombres complexes simplifient-ils les signaux sinusoïdaux ?' },
     ],
   },
+  'ingenierie-sti2d': {
+    premiere: [
+      { slug: 'demarche-de-projet-et-ingenierie-systeme', titre: 'Comment mène-t-on un projet industriel du besoin au produit ?' },
+      { slug: 'competitivite-innovation-et-propriete-industrielle', titre: 'Qu\'est-ce qui rend un produit innovant et compétitif ?' },
+      { slug: 'cycle-de-vie-ressources-et-eco-conception', titre: 'Comment réduire l\'impact d\'un produit sur l\'environnement ?' },
+      { slug: 'flux-matiere-energie-information', titre: 'Comment représenter ce qui circule dans un produit ?' },
+      { slug: 'chaine-de-puissance-conversion-et-stockage', titre: 'Comment l\'énergie est-elle amenée jusqu\'à l\'action ?' },
+      { slug: 'liaisons-mecaniques-et-schema-cinematique', titre: 'Comment les pièces d\'un mécanisme bougent-elles les unes par rapport aux autres ?' },
+      { slug: 'chaine-d-information-capteurs-et-conversion', titre: 'Comment un produit perçoit-il le monde qui l\'entoure ?' },
+      { slug: 'codage-et-traitement-de-l-information', titre: 'Comment un produit code-t-il et traite-t-il l\'information ?' },
+      { slug: 'reseaux-et-transmission-de-l-information', titre: 'Comment les objets communiquent-ils entre eux ?' },
+      { slug: 'modelisation-et-simulation', titre: 'À quoi sert la simulation d\'un produit avant de le fabriquer ?' },
+      { slug: 'mouvement-des-mecanismes', titre: 'Comment décrire et prévoir le mouvement d\'un mécanisme ?' },
+      { slug: 'statique-et-equilibre-des-solides', titre: 'Comment savoir si une structure tient en équilibre ?' },
+      { slug: 'resistance-des-materiaux', titre: 'Comment savoir si une pièce va se déformer ou casser ?' },
+      { slug: 'comportement-energetique-et-rendement', titre: 'Où passe l\'énergie dans un produit, et combien en perd-on ?' },
+      { slug: 'structures-enveloppes-et-assemblages', titre: 'Comment un ouvrage ou un produit tient-il debout et se protège-t-il ?' },
+    ],
+  },
 };

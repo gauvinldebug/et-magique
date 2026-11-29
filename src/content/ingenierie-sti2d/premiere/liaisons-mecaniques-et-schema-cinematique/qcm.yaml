@@ -1,0 +1,28 @@
+questions:
+- question: Une liaison pivot autorise…
+  choix:
+  - une seule rotation
+  - une seule translation
+  - trois rotations
+  - aucun mouvement
+  bonne: 0
+  explication: Comme une charnière.
+  revoir: cours
+- question: Combien de degrés de liberté au maximum entre deux solides dans l'espace ?
+  choix:
+  - '6'
+  - '3'
+  - '2'
+  - '12'
+  bonne: 0
+  explication: 3 translations, 3 rotations.
+  revoir: cours
+- question: Le système vis-écrou réalise une liaison…
+  choix:
+  - hélicoïdale
+  - rotule
+  - glissière
+  - encastrement
+  bonne: 0
+  explication: Rotation et translation liées par le pas.
+  revoir: cours

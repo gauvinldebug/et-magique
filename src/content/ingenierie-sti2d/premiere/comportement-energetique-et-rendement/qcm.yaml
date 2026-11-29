@@ -1,0 +1,28 @@
+questions:
+- question: Le rendement global de deux constituants à 0,9 et 0,8 vaut…
+  choix:
+  - 0,72
+  - 1,7
+  - 0,85
+  - 0,1
+  bonne: 0
+  explication: 0,9 × 0,8 = 0,72.
+  revoir: cours
+- question: Les pertes par effet Joule valent…
+  choix:
+  - R × I²
+  - U / I
+  - R + I
+  - I / R
+  bonne: 0
+  explication: P = R·I².
+  revoir: cours
+- question: Un moteur qui recharge la batterie au freinage illustre…
+  choix:
+  - la réversibilité
+  - l'effet Joule
+  - le flambement
+  - le régime transitoire
+  bonne: 0
+  explication: Il fonctionne en générateur.
+  revoir: cours

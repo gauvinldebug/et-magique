@@ -1,0 +1,46 @@
+exercices:
+- titre: Chemin critique
+  difficulte: 2
+  type: methode
+  enonce: Un projet comporte A (3 jours), puis B (5 jours) et C (2 jours) qui peuvent se faire en parallèle après A, puis D (4 jours) qui nécessite B et C. Quelle est la durée minimale ? Quel est le chemin critique ?
+  indice: Cherche la suite de tâches la plus longue.
+  etapes:
+  - type: calcul
+    titre: Chemins
+    texte: 'A-B-D : 3 + 5 + 4 = 12 jours ; A-C-D : 3 + 2 + 4 = 9 jours.'
+  - type: methode
+    titre: Critique
+    texte: Le plus long est A-B-D ; C a 3 jours de marge.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Durée minimale 12 jours ; chemin critique A-B-D.</mark>
+- titre: Besoin ou solution
+  difficulte: 1
+  type: piege
+  enonce: 'Classe en besoin ou solution : « une batterie lithium de 500 Wh » ; « permettre 40 km d''autonomie » ; « un capteur à ultrasons » ; « détecter un obstacle à 2 m ».'
+  indice: Une solution dit comment, un besoin dit quoi.
+  etapes:
+  - type: methode
+    titre: Solutions
+    texte: La batterie lithium et le capteur à ultrasons.
+  - type: methode
+    titre: Besoins
+    texte: L'autonomie de 40 km et la détection à 2 m.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Besoins : 40 km d''autonomie, détecter à 2 m ; solutions : batterie lithium, capteur à ultrasons.</mark>'
+- titre: Vérifier ou valider
+  difficulte: 2
+  type: methode
+  enonce: Le prototype d'une trottinette atteint 25 km/h comme prévu, mais les testeurs la trouvent trop lourde à porter dans les escaliers. Le produit est-il vérifié ? validé ?
+  indice: 'Vérification : spécifications ; validation : besoin.'
+  etapes:
+  - type: methode
+    titre: Vérification
+    texte: L'exigence de vitesse est respectée.
+  - type: methode
+    titre: Validation
+    texte: Le besoin réel (transport et portage) n'est pas satisfait.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Vérifié sur la vitesse, mais non validé : il manquait une exigence de masse dans le cahier des charges.</mark>'

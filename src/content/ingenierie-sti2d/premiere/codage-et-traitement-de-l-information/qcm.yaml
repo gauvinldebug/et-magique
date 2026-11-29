@@ -1,0 +1,28 @@
+questions:
+- question: Combien de valeurs différentes code un octet ?
+  choix:
+  - '256'
+  - '8'
+  - '255'
+  - 1 024
+  bonne: 0
+  explication: 2⁸.
+  revoir: cours
+- question: Le nombre hexadécimal FF vaut…
+  choix:
+  - '255'
+  - '16'
+  - '1515'
+  - '100'
+  bonne: 0
+  explication: 15 × 16 + 15.
+  revoir: cours
+- question: Une compression JPEG est…
+  choix:
+  - avec perte
+  - sans perte
+  - sans effet sur la taille
+  - réservée au son
+  bonne: 0
+  explication: Elle supprime des détails peu visibles.
+  revoir: cours

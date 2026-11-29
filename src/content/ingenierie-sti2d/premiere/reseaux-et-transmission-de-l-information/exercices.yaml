@@ -1,0 +1,46 @@
+exercices:
+- titre: Même réseau
+  difficulte: 1
+  type: application
+  enonce: Avec le masque 255.255.255.0, les appareils 192.168.0.14 et 192.168.1.14 peuvent-ils communiquer sans routeur ?
+  indice: Compare les trois premiers nombres.
+  etapes:
+  - type: methode
+    titre: Partie réseau
+    texte: '192.168.0 et 192.168.1 : différentes.'
+  - type: methode
+    titre: Conséquence
+    texte: Ils sont dans deux réseaux distincts.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : il faut passer par un routeur.</mark>'
+- titre: Choisir une liaison
+  difficulte: 2
+  type: methode
+  enonce: Des capteurs d'humidité dans un champ, à 2 km de la ferme, envoient une mesure par heure et fonctionnent sur pile pendant 5 ans. Wi-Fi, Bluetooth ou réseau bas débit longue portée ?
+  indice: Portée et consommation.
+  etapes:
+  - type: methode
+    titre: Wi-Fi, Bluetooth
+    texte: Portée trop courte, consommation trop forte.
+  - type: methode
+    titre: Bas débit longue portée
+    texte: Plusieurs km, très faible consommation, débit suffisant.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le réseau bas débit longue portée.</mark>
+- titre: TCP ou UDP
+  difficulte: 1
+  type: application
+  enonce: Quel protocole de transport convient pour télécharger une mise à jour de firmware ? pour une visioconférence ?
+  indice: Faut-il tout recevoir, ou aller vite ?
+  etapes:
+  - type: methode
+    titre: Firmware
+    texte: 'Il ne doit manquer aucun octet : TCP.'
+  - type: methode
+    titre: Visio
+    texte: 'Mieux vaut perdre une image que prendre du retard : UDP.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>TCP pour le firmware, UDP pour la visioconférence.</mark>

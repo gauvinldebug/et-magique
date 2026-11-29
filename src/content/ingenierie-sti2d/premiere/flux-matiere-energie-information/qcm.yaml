@@ -1,0 +1,28 @@
+questions:
+- question: Un diagramme de Sankey représente…
+  choix:
+  - des flux dont l'épaisseur est proportionnelle à leur valeur
+  - des états successifs
+  - des exigences
+  - des coûts uniquement
+  bonne: 0
+  explication: Il montre les pertes.
+  revoir: cours
+- question: Les trois flux d'un produit sont…
+  choix:
+  - matière, énergie, information
+  - eau, air, gaz
+  - entrée, sortie, retour
+  - coût, délai, qualité
+  bonne: 0
+  explication: Flux MEI.
+  revoir: cours
+- question: L'IBD SysML montre…
+  choix:
+  - les blocs internes et les flux qui les relient
+  - le planning
+  - les cas d'utilisation
+  - le prix
+  bonne: 0
+  explication: Internal Block Diagram.
+  revoir: cours
