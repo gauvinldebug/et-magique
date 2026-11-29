@@ -4,6 +4,7 @@
 // et une barre de raccourcis en bas.
 import Logo from './Logo.astro';
 import Recherche from './Recherche.astro';
+import MatieresGroupes from './MatieresGroupes.astro';
 import { MATIERES, NIVEAUX, niveauxDe, matiere as getMatiere, SITE } from '../data/site';
 import { AFFICHES } from '../data/affiches';
 import { menuMatiere } from '../lib/contenu';
@@ -40,16 +41,7 @@ const groupes = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycl
       <div class="gbar-panneau b-panneau" id="b-matieres" hidden data-gbar-panneau>
         <p class="gbar-titre">Choisis ta matière</p>
         <nav aria-label="Matières" data-profil-groupe>
-          <ul>
-            {actives.map((x) => (
-              <li data-matiere={x.slug}>
-                <a href={`/${x.slug}/`} aria-current={x.slug === m?.slug ? 'page' : undefined} data-umami-event="changer-matiere">
-                  <span class="gbar-mini" style={`--fond:${mini(x.slug).fond}`} aria-hidden="true"><Fragment set:html={mini(x.slug).forme} /></span>
-                  <span class="gbar-nom"><b>{x.nom}</b><small>{etendue(x.niveaux)}</small></span>
-                </a>
-              </li>
-            ))}
-          </ul>
+          <MatieresGroupes actuelle={m?.slug} />
           <div class="gbar-pied">
             <a class="b-toutes" href="/matieres/">Toutes les matières ({MATIERES.length}) →</a>
             <button type="button" class="perso-b petit" data-profil-ouvrir><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" /><circle cx="16" cy="7" r="2" /><circle cx="10" cy="17" r="2" /></svg><span data-profil-libelle>Personnaliser</span></button>
@@ -123,11 +115,9 @@ const groupes = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycl
     </div>
   )}
   <div>
-    <div class="k" style="margin-bottom:8px">Matières</div>
-    <div class="b-puces">
-      {actives.map((x) => <a href={`/${x.slug}/`} aria-current={x.slug === m?.slug ? 'true' : undefined}>{x.nom}</a>)}
-      <a href="/matieres/">Toutes →</a>
-    </div>
+    <div class="k" style="margin-bottom:10px">Matières</div>
+    <MatieresGroupes actuelle={m?.slug} />
+    <a class="b-toutes ph-toutes" href="/matieres/">Toutes les matières, rangées par classe →</a>
   </div>
   <div class="menu-links">
     {m && <a href={`${base}/fiches/`}><span>Fiches de révision <small>1 page par chapitre</small></span></a>}
