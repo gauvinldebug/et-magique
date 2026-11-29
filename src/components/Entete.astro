@@ -5,6 +5,7 @@
 import Logo from './Logo.astro';
 import Recherche from './Recherche.astro';
 import MatieresGroupes from './MatieresGroupes.astro';
+import Suivre from './Suivre.astro';
 import { MATIERES, NIVEAUX, niveauxDe, matiere as getMatiere, SITE } from '../data/site';
 import { AFFICHES } from '../data/affiches';
 import { menuMatiere } from '../lib/contenu';
@@ -106,6 +107,7 @@ const groupes = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycl
 
 <div class="ph-menu b-menu" id="ph-menu" hidden data-ph-menu>
   <Recherche id="rq-menu" placeholder="Chercher un chapitre…" matiere={m ? m.slug : 'toutes'} />
+  <Suivre titre="Suis-nous sur les réseaux" clair source="menu" />
   {m && (
     <div>
       <div class="k" style="margin-bottom:8px">{m.nom} : ta classe</div>
@@ -124,7 +126,6 @@ const groupes = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycl
     {m?.bac && <a href={`${base}/annales/`}><span>Annales <small>sujets et corrigés</small></span></a>}
     {m?.bac && <a href={`${base}/planning-bac/`}><span>Planning du bac <small>un e‑mail par semaine</small></span></a>}
     <a href="/demandes/"><span>Nous écrire <small>un chapitre, une erreur, une question</small></span></a>
-    {yt && <a href={yt} target="_blank" rel="noopener" data-umami-event="chaine-menu"><span>La chaîne YouTube <small>une vidéo par chapitre</small></span></a>}
   </div>
 </div>
 
