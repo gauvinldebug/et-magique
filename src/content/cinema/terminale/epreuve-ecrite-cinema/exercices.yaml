@@ -1,0 +1,25 @@
+exercices:
+- titre: Organiser les projections
+  difficulte: 1
+  type: methode
+  enonce: L'extrait est projeté trois fois. Que regardes-tu à chaque projection ?
+  indice: Une couche par projection.
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: '1 : l''action et l''impression. 2 : l''image (plans, angles, lumière, jeu). 3 : le montage et le son.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une couche différente à chaque projection.</mark>
+- titre: Formuler une problématique
+  difficulte: 2
+  type: methode
+  enonce: 'Extrait d''*Entr''acte* : la course derrière le corbillard. Propose une problématique.'
+  indice: Comment, et pour quel effet ?
+  etapes:
+  - type: methode
+    titre: Piste
+    texte: 'Partir de l''effet principal : le rythme qui s''emballe.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Comment René Clair fait-il d'un enterrement une course folle qui tourne la mort en dérision ?</mark>

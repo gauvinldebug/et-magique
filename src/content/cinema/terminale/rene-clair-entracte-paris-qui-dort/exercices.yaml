@@ -1,0 +1,25 @@
+exercices:
+- titre: Comparer les deux films
+  difficulte: 2
+  type: methode
+  enonce: En quoi *Entr'acte* et *Paris qui dort* traitent-ils le même sujet de deux manières opposées ?
+  indice: Pense à la vitesse.
+  etapes:
+  - type: methode
+    titre: Idée
+    texte: Le sujet commun est le temps.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Entr'acte accélère le temps jusqu'à la frénésie, Paris qui dort l'arrête pour transformer la ville en terrain de jeu.</mark>
+- titre: Relier à un courant
+  difficulte: 2
+  type: methode
+  enonce: Montre en quoi la scène du corbillard relève de dada.
+  indice: Dérision, refus des valeurs.
+  etapes:
+  - type: methode
+    titre: Piste
+    texte: Un rituel sérieux tourné en ridicule.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La mort et le deuil deviennent une course comique : c''est la dérision dada envers les conventions.</mark>'

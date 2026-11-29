@@ -897,8 +897,10 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'montage-et-recit', titre: 'Le montage et le récit' },
     ],
     terminale: [
-      { slug: 'genres-et-auteurs', titre: 'Genres, auteurs et grands mouvements' },
-      { slug: 'analyser-une-sequence', titre: 'Analyser une séquence' },
+      { slug: 'epreuve-ecrite-cinema', titre: 'L\'épreuve écrite de cinéma-audiovisuel : méthode' },
+      { slug: 'rene-clair-entracte-paris-qui-dort', titre: 'René Clair : Entr\'acte et Paris qui dort' },
+      { slug: 'la-feline-tourneur', titre: 'La Féline de Jacques Tourneur' },
+      { slug: 'irma-vep-assayas', titre: 'Irma Vep d\'Olivier Assayas' },
     ],
   },
   theatre: {
