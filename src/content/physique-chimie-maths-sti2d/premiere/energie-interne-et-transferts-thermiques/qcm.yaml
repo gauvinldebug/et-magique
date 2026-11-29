@@ -1,0 +1,28 @@
+questions:
+- question: 25 °C correspond à…
+  choix:
+  - 298,15 K
+  - 248,15 K
+  - 25 K
+  - −248 K
+  bonne: 0
+  explication: On ajoute 273,15.
+  revoir: cours
+- question: Pendant la fusion de la glace, la température…
+  choix:
+  - reste constante
+  - augmente
+  - diminue
+  - oscille
+  bonne: 0
+  explication: L'énergie reçue sert au changement d'état.
+  revoir: cours
+- question: Un transfert thermique spontané va…
+  choix:
+  - du corps chaud vers le corps froid
+  - du froid vers le chaud
+  - du plus lourd vers le plus léger
+  - dans les deux sens à égalité
+  bonne: 0
+  explication: Jusqu'à l'équilibre thermique.
+  revoir: cours

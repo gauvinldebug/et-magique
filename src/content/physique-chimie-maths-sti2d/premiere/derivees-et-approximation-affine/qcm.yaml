@@ -1,0 +1,28 @@
+questions:
+- question: La dérivée de sin(3t) est…
+  choix:
+  - 3 cos(3t)
+  - cos(3t)
+  - −3 cos(3t)
+  - 3 sin(3t)
+  bonne: 0
+  explication: Facteur a = 3.
+  revoir: cours
+- question: (x⁵)' vaut…
+  choix:
+  - 5x⁴
+  - x⁴
+  - 5x⁵
+  - 4x⁵
+  bonne: 0
+  explication: n xⁿ⁻¹.
+  revoir: cours
+- question: Si f'(x) < 0 sur un intervalle, f est…
+  choix:
+  - décroissante
+  - croissante
+  - constante
+  - nulle
+  bonne: 0
+  explication: Le signe de la dérivée donne le sens de variation.
+  revoir: cours

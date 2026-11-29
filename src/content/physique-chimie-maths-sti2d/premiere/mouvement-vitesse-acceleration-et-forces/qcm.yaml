@@ -1,0 +1,28 @@
+questions:
+- question: La vitesse instantanée est…
+  choix:
+  - la dérivée de la position
+  - la dérivée de l'accélération
+  - la position divisée par la masse
+  - toujours constante
+  bonne: 0
+  explication: v = dx/dt.
+  revoir: cours
+- question: Si la somme des forces est nulle, un solide en mouvement…
+  choix:
+  - garde une vitesse constante en ligne droite
+  - s'arrête forcément
+  - accélère
+  - tourne
+  bonne: 0
+  explication: 'Forces compensées : mouvement rectiligne uniforme ou repos.'
+  revoir: cours
+- question: Le poids d'un objet de 2 kg vaut environ…
+  choix:
+  - 19,6 N
+  - 2 N
+  - 9,81 kg
+  - 0,2 N
+  bonne: 0
+  explication: P = m × g.
+  revoir: cours

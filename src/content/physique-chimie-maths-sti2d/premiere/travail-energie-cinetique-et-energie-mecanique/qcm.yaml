@@ -1,0 +1,28 @@
+questions:
+- question: Le travail du poids d'un objet qui descend de 10 m…
+  choix:
+  - est positif
+  - est nul
+  - est négatif
+  - dépend du chemin
+  bonne: 0
+  explication: 'Le poids aide la descente : travail moteur.'
+  revoir: cours
+- question: Si la vitesse double, l'énergie cinétique…
+  choix:
+  - est multipliée par 4
+  - double
+  - est divisée par 2
+  - ne change pas
+  bonne: 0
+  explication: E_c dépend de v².
+  revoir: cours
+- question: Sans frottement, l'énergie mécanique…
+  choix:
+  - se conserve
+  - diminue
+  - augmente toujours
+  - est nulle
+  bonne: 0
+  explication: Seules des forces conservatives travaillent.
+  revoir: cours

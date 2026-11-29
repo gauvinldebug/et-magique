@@ -1,0 +1,46 @@
+exercices:
+- titre: Niveau sonore
+  difficulte: 2
+  type: methode
+  enonce: Une intensité sonore vaut 10⁻⁴ W/m². Calcule le niveau sonore. Que devient-il si l'intensité est multipliée par 10 ?
+  indice: L = 10 log(I/I₀).
+  etapes:
+  - type: calcul
+    titre: Rapport
+    texte: I/I₀ = 10⁻⁴ ÷ 10⁻¹² = 10⁸.
+  - type: calcul
+    titre: Niveau
+    texte: L = 10 × 8 = 80 dB.
+  - type: conc
+    titre: Réponse
+    texte: <mark>80 dB, puis 90 dB si l'intensité est multipliée par 10.</mark>
+- titre: Échographie
+  difficulte: 2
+  type: methode
+  enonce: Un écho revient 40 µs après l'émission. La célérité dans les tissus est 1 540 m/s. À quelle profondeur se trouve l'organe ?
+  indice: 40 µs = 4,0 × 10⁻⁵ s.
+  etapes:
+  - type: calcul
+    titre: Aller-retour
+    texte: 1 540 × 4,0 × 10⁻⁵ = 0,0616 m.
+  - type: methode
+    titre: Division
+    texte: On divise par 2.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 3,1 cm de profondeur.</mark>
+- titre: Deux sources
+  difficulte: 1
+  type: piege
+  enonce: Deux enceintes produisent chacune 70 dB au même endroit. Un élève annonce 140 dB. Corrige.
+  indice: Doubler I, c'est + 3 dB.
+  etapes:
+  - type: methode
+    titre: Erreur
+    texte: Les décibels ne s'additionnent pas.
+  - type: calcul
+    titre: Calcul
+    texte: 'L''intensité double : 70 + 3 = 73 dB.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le niveau total est d'environ 73 dB.</mark>

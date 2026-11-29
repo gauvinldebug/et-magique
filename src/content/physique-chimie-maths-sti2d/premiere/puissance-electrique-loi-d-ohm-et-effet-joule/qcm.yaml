@@ -1,0 +1,28 @@
+questions:
+- question: La puissance perdue par effet Joule vaut…
+  choix:
+  - R × I²
+  - R × I
+  - U ÷ I
+  - R ÷ I²
+  bonne: 0
+  explication: Proportionnelle au carré de l'intensité.
+  revoir: cours
+- question: La caractéristique d'un résistor est…
+  choix:
+  - une droite passant par l'origine
+  - une parabole
+  - une hyperbole
+  - horizontale
+  bonne: 0
+  explication: u = R × i.
+  revoir: cours
+- question: À puissance transportée égale, multiplier la tension par 10…
+  choix:
+  - divise les pertes en ligne par 100
+  - multiplie les pertes par 10
+  - ne change rien
+  - divise les pertes par 10
+  bonne: 0
+  explication: I est divisée par 10 et les pertes dépendent de I².
+  revoir: cours

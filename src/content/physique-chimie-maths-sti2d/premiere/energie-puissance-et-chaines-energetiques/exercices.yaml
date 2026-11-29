@@ -1,0 +1,46 @@
+exercices:
+- titre: Énergie consommée
+  difficulte: 1
+  type: application
+  enonce: Un sèche-cheveux de 1 800 W fonctionne 10 minutes. Calcule l'énergie consommée en kWh et en joules.
+  indice: 10 min = 1/6 h = 600 s.
+  etapes:
+  - type: calcul
+    titre: En kWh
+    texte: 1,8 kW × 1/6 h = 0,3 kWh.
+  - type: calcul
+    titre: En joules
+    texte: 1 800 W × 600 s = 1 080 000 J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,3 kWh, soit 1,08 × 10⁶ J.</mark>
+- titre: Rendement d'une chaîne
+  difficulte: 2
+  type: methode
+  enonce: 'Une centrale hydraulique : turbine de rendement 0,90, alternateur de rendement 0,95, transformateur de rendement 0,98. Calcule le rendement global et la puissance électrique livrée pour 50 MW reçus par la turbine.'
+  indice: Les rendements se multiplient.
+  etapes:
+  - type: calcul
+    titre: Rendement global
+    texte: 0,90 × 0,95 × 0,98 ≈ 0,838.
+  - type: calcul
+    titre: Puissance livrée
+    texte: 50 × 0,838 ≈ 41,9 MW.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rendement d'environ 84 % ; environ 41,9 MW livrés.</mark>
+- titre: Chaîne énergétique
+  difficulte: 2
+  type: methode
+  enonce: Décris la chaîne énergétique d'un panneau photovoltaïque qui recharge une batterie, en nommant les formes d'énergie et les pertes.
+  indice: Source, convertisseur, réservoir.
+  etapes:
+  - type: methode
+    titre: Source
+    texte: Le Soleil fournit de l'énergie rayonnante.
+  - type: methode
+    titre: Convertisseurs
+    texte: Le panneau la convertit en énergie électrique, la batterie la stocke sous forme chimique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Soleil → rayonnement → panneau → électrique → batterie (chimique) ; pertes thermiques à chaque étape.</mark>

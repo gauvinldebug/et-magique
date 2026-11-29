@@ -1,0 +1,46 @@
+exercices:
+- titre: Loi d'Ohm
+  difficulte: 1
+  type: application
+  enonce: Un résistor de 220 Ω est soumis à une tension de 11 V. Calcule l'intensité et la puissance reçue.
+  indice: i = u/R.
+  etapes:
+  - type: calcul
+    titre: Intensité
+    texte: I = 11 ÷ 220 = 0,05 A.
+  - type: calcul
+    titre: Puissance
+    texte: P = 11 × 0,05 = 0,55 W.
+  - type: conc
+    titre: Réponse
+    texte: <mark>I = 50 mA et P = 0,55 W.</mark>
+- titre: Pertes en ligne
+  difficulte: 3
+  type: methode
+  enonce: Une ligne de résistance 5 Ω transporte 1 MW. Calcule les pertes si la tension est de 20 kV, puis de 200 kV.
+  indice: I = P/U puis P_J = R I².
+  etapes:
+  - type: calcul
+    titre: 20 kV
+    texte: I = 10⁶ ÷ 20 000 = 50 A ; P_J = 5 × 2 500 = 12 500 W.
+  - type: calcul
+    titre: 200 kV
+    texte: I = 5 A ; P_J = 5 × 25 = 125 W.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>12,5 kW de pertes à 20 kV, 125 W à 200 kV : 100 fois moins.</mark>'
+- titre: Puissance maximale
+  difficulte: 2
+  type: piege
+  enonce: Un résistor de 100 Ω supporte au plus 0,25 W. Peut-on le brancher sous 9 V ?
+  indice: Calcule U²/R.
+  etapes:
+  - type: calcul
+    titre: Puissance
+    texte: P = 9² ÷ 100 = 0,81 W.
+  - type: methode
+    titre: Comparaison
+    texte: 0,81 W > 0,25 W.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : il recevrait 0,81 W et serait détruit par échauffement.</mark>'

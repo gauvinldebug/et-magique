@@ -1,0 +1,46 @@
+exercices:
+- titre: Chauffer de l'eau
+  difficulte: 1
+  type: application
+  enonce: Quelle énergie faut-il pour chauffer 1,5 L d'eau de 20 °C à 100 °C ?
+  indice: Q = m c Δθ.
+  etapes:
+  - type: calcul
+    titre: Données
+    texte: m = 1,5 kg ; Δθ = 80 °C.
+  - type: calcul
+    titre: Calcul
+    texte: 1,5 × 4 180 × 80 = 501 600 J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 5,0 × 10⁵ J, soit 0,14 kWh.</mark>
+- titre: Fondre de la glace
+  difficulte: 2
+  type: methode
+  enonce: Quelle énergie faut-il pour transformer 500 g de glace à 0 °C en eau à 20 °C ?
+  indice: 'Deux étapes : fusion puis chauffage.'
+  etapes:
+  - type: calcul
+    titre: Fusion
+    texte: 0,5 × 334 000 = 167 000 J.
+  - type: calcul
+    titre: Chauffage
+    texte: 0,5 × 4 180 × 20 = 41 800 J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>167 000 + 41 800 ≈ 2,1 × 10⁵ J.</mark>
+- titre: Modes de transfert
+  difficulte: 1
+  type: application
+  enonce: 'Pour chaque situation, donne le mode de transfert principal : la poignée d''une casserole qui chauffe ; l''air chaud qui monte au-dessus d''un radiateur ; la chaleur ressentie devant un feu de cheminée.'
+  indice: Matière immobile, fluide en mouvement, ondes.
+  etapes:
+  - type: methode
+    titre: Casserole
+    texte: Conduction dans le métal.
+  - type: methode
+    titre: Radiateur
+    texte: Convection de l'air.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Conduction, convection, rayonnement.</mark>

@@ -1,0 +1,46 @@
+exercices:
+- titre: Masse molaire
+  difficulte: 1
+  type: application
+  enonce: 'Calcule la masse molaire de l''éthanol C₂H₆O. Données : C 12,0 ; H 1,0 ; O 16,0 g/mol.'
+  indice: Additionne les masses atomiques.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 2 × 12,0 + 6 × 1,0 + 16,0.
+  - type: calcul
+    titre: Résultat
+    texte: 24 + 6 + 16 = 46 g/mol.
+  - type: conc
+    titre: Réponse
+    texte: <mark>M(C₂H₆O) = 46,0 g/mol.</mark>
+- titre: Concentration
+  difficulte: 2
+  type: methode
+  enonce: On dissout 5,85 g de chlorure de sodium (M = 58,5 g/mol) dans 250 mL d'eau. Calcule la concentration en masse et la concentration en quantité de matière.
+  indice: V = 0,250 L.
+  etapes:
+  - type: calcul
+    titre: En masse
+    texte: C_m = 5,85 ÷ 0,250 = 23,4 g/L.
+  - type: calcul
+    titre: En quantité
+    texte: n = 5,85 ÷ 58,5 = 0,100 mol ; C = 0,100 ÷ 0,250 = 0,400 mol/L.
+  - type: conc
+    titre: Réponse
+    texte: <mark>23,4 g/L et 0,400 mol/L.</mark>
+- titre: Choisir un matériau
+  difficulte: 2
+  type: methode
+  enonce: Pour un dissipateur thermique de processeur, faut-il choisir l'aluminium, le PVC ou le verre ? Justifie.
+  indice: Le rôle est d'évacuer la chaleur.
+  etapes:
+  - type: methode
+    titre: Critère principal
+    texte: Bonne conduction thermique.
+  - type: methode
+    titre: Comparaison
+    texte: PVC et verre sont des isolants thermiques ; l'aluminium conduit bien et est léger.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''aluminium : bon conducteur thermique, léger et facile à mettre en forme.</mark>'

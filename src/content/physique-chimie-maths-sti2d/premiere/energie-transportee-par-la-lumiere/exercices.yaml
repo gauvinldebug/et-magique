@@ -1,0 +1,31 @@
+exercices:
+- titre: Puissance reçue
+  difficulte: 1
+  type: application
+  enonce: Un panneau de 1,6 m² reçoit une irradiance de 900 W/m². Il fournit 250 W. Calcule son rendement.
+  indice: P_lum = E × S.
+  etapes:
+  - type: calcul
+    titre: Puissance lumineuse
+    texte: 900 × 1,6 = 1 440 W.
+  - type: calcul
+    titre: Rendement
+    texte: 250 ÷ 1 440 ≈ 0,174.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rendement d'environ 17 %.</mark>
+- titre: Irradiance d'un laser
+  difficulte: 2
+  type: methode
+  enonce: Un laser de découpe de 2 kW est focalisé sur une tache de 0,1 mm de rayon. Calcule l'irradiance et compare-la à celle du Soleil.
+  indice: r = 1 × 10⁻⁴ m.
+  etapes:
+  - type: calcul
+    titre: Surface
+    texte: π × (10⁻⁴)² ≈ 3,14 × 10⁻⁸ m².
+  - type: calcul
+    titre: Irradiance
+    texte: 2 000 ÷ 3,14 × 10⁻⁸ ≈ 6,4 × 10¹⁰ W/m².
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Environ 6 × 10¹⁰ W/m², soit 60 millions de fois l''irradiance solaire : de quoi fondre le métal.</mark>'

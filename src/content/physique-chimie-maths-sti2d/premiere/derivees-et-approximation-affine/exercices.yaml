@@ -1,0 +1,46 @@
+exercices:
+- titre: Dériver un produit
+  difficulte: 2
+  type: methode
+  enonce: Dérive f(x) = (2x + 1)(x² − 3).
+  indice: u = 2x + 1, v = x² − 3.
+  etapes:
+  - type: calcul
+    titre: Dérivées
+    texte: u' = 2 ; v' = 2x.
+  - type: calcul
+    titre: Formule
+    texte: f'(x) = 2(x² − 3) + (2x + 1)(2x) = 2x² − 6 + 4x² + 2x.
+  - type: conc
+    titre: Réponse
+    texte: <mark>f'(x) = 6x² + 2x − 6.</mark>
+- titre: Dériver un quotient
+  difficulte: 2
+  type: methode
+  enonce: Dérive g(x) = (3x − 1)/(x + 2) pour x ≠ −2.
+  indice: (u'v − uv')/v².
+  etapes:
+  - type: calcul
+    titre: Dérivées
+    texte: u' = 3 ; v' = 1.
+  - type: calcul
+    titre: Formule
+    texte: '[3(x + 2) − (3x − 1)] ÷ (x + 2)².'
+  - type: conc
+    titre: Réponse
+    texte: <mark>g'(x) = 7/(x + 2)².</mark>
+- titre: Approximation affine
+  difficulte: 2
+  type: application
+  enonce: Avec f(x) = x³, donne une valeur approchée de 2,01³ par approximation affine en 2.
+  indice: f(2) = 8, f'(2) = 12.
+  etapes:
+  - type: calcul
+    titre: Formule
+    texte: f(2 + 0,01) ≈ 8 + 12 × 0,01.
+  - type: calcul
+    titre: Valeur
+    texte: 8,12.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2,01³ ≈ 8,12 (valeur exacte 8,120601).</mark>

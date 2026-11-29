@@ -1,0 +1,46 @@
+exercices:
+- titre: Vitesse et accélération
+  difficulte: 2
+  type: methode
+  enonce: Une voiture démarre en ligne droite ; sa position est x(t) = 1,2t² (x en m, t en s). Calcule sa vitesse et son accélération, puis sa vitesse à t = 10 s en km/h.
+  indice: Dérive deux fois.
+  etapes:
+  - type: calcul
+    titre: Vitesse
+    texte: v(t) = 2,4t.
+  - type: calcul
+    titre: Accélération
+    texte: a = 2,4 m/s², constante.
+  - type: conc
+    titre: Réponse
+    texte: <mark>v(10) = 24 m/s, soit 86,4 km/h ; mouvement uniformément accéléré.</mark>
+- titre: Ressort
+  difficulte: 1
+  type: application
+  enonce: Un ressort de raideur 200 N/m est allongé de 4 cm. Quelle force exerce-t-il ?
+  indice: Convertis en mètres.
+  etapes:
+  - type: calcul
+    titre: Allongement
+    texte: Δℓ = 0,04 m.
+  - type: calcul
+    titre: Force
+    texte: F = 200 × 0,04 = 8 N.
+  - type: conc
+    titre: Réponse
+    texte: <mark>F = 8 N.</mark>
+- titre: Bilan des forces
+  difficulte: 2
+  type: piege
+  enonce: Un parachutiste descend à vitesse constante de 5 m/s. Son poids vaut 900 N. Que vaut la force de frottement de l'air ?
+  indice: Vitesse constante en ligne droite.
+  etapes:
+  - type: methode
+    titre: Mouvement
+    texte: 'Translation rectiligne uniforme : forces compensées.'
+  - type: calcul
+    titre: Bilan
+    texte: Frottement vers le haut = poids vers le bas.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La force de frottement vaut 900 N, vers le haut.</mark>

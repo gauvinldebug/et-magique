@@ -1,0 +1,28 @@
+questions:
+- question: Un ultrason a une fréquence…
+  choix:
+  - supérieure à 20 000 Hz
+  - inférieure à 20 Hz
+  - comprise entre 20 et 20 000 Hz
+  - nulle
+  bonne: 0
+  explication: Au-delà du domaine audible.
+  revoir: cours
+- question: Doubler l'intensité sonore augmente le niveau de…
+  choix:
+  - 3 dB
+  - 2 dB
+  - 10 dB
+  - le double
+  bonne: 0
+  explication: 10 log 2 ≈ 3.
+  revoir: cours
+- question: La hauteur d'un son dépend de…
+  choix:
+  - sa fréquence
+  - son amplitude
+  - sa célérité
+  - la distance
+  bonne: 0
+  explication: 'Aigu : fréquence élevée.'
+  revoir: cours

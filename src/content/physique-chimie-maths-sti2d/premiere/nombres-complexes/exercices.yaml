@@ -1,0 +1,46 @@
+exercices:
+- titre: Produit et quotient
+  difficulte: 2
+  type: methode
+  enonce: Soit z₁ = 3 + 2i et z₂ = 1 − i. Calcule z₁ × z₂ et z₁ ÷ z₂ sous forme algébrique.
+  indice: Pour le quotient, multiplie par 1 + i.
+  etapes:
+  - type: calcul
+    titre: Produit
+    texte: (3 + 2i)(1 − i) = 3 − 3i + 2i − 2i² = 5 − i.
+  - type: calcul
+    titre: Quotient
+    texte: (3 + 2i)(1 + i) ÷ 2 = (3 + 3i + 2i − 2) ÷ 2 = (1 + 5i) ÷ 2.
+  - type: conc
+    titre: Réponse
+    texte: <mark>z₁z₂ = 5 − i et z₁/z₂ = 0,5 + 2,5i.</mark>
+- titre: Module et argument
+  difficulte: 2
+  type: methode
+  enonce: Écris z = −2 + 2i sous forme trigonométrique.
+  indice: Calcule r, puis cherche θ avec cos et sin.
+  etapes:
+  - type: calcul
+    titre: Module
+    texte: r = √(4 + 4) = 2√2.
+  - type: calcul
+    titre: Argument
+    texte: 'cos θ = −√2/2 et sin θ = √2/2 : θ = 3π/4.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>z = 2√2 (cos 3π/4 + i sin 3π/4).</mark>
+- titre: Distance
+  difficulte: 1
+  type: application
+  enonce: A et B ont pour affixes z_A = 1 + 2i et z_B = 4 − 2i. Calcule la distance AB.
+  indice: AB = |z_B − z_A|.
+  etapes:
+  - type: calcul
+    titre: Différence
+    texte: z_B − z_A = 3 − 4i.
+  - type: calcul
+    titre: Module
+    texte: √(9 + 16) = 5.
+  - type: conc
+    titre: Réponse
+    texte: <mark>AB = 5.</mark>

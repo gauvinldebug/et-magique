@@ -1,0 +1,28 @@
+questions:
+- question: Un voltmètre se branche…
+  choix:
+  - en dérivation
+  - en série
+  - sur un seul fil
+  - à la place du générateur
+  bonne: 0
+  explication: Il mesure une différence entre deux points.
+  revoir: cours
+- question: La valeur moyenne d'une tension sinusoïdale alternative est…
+  choix:
+  - nulle
+  - égale à U_max
+  - égale à U_max/√2
+  - égale à 230 V
+  bonne: 0
+  explication: Les alternances positives et négatives se compensent.
+  revoir: cours
+- question: En convention récepteur, p = u × i < 0 signifie que le dipôle…
+  choix:
+  - fournit de l'énergie
+  - reçoit de l'énergie
+  - est coupé
+  - est un fil
+  bonne: 0
+  explication: Il se comporte en générateur.
+  revoir: cours

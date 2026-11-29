@@ -1,0 +1,28 @@
+questions:
+- question: (1 + i)² vaut…
+  choix:
+  - 2i
+  - '2'
+  - '0'
+  - 1 + i²
+  bonne: 0
+  explication: 1 + 2i + i² = 2i.
+  revoir: cours
+- question: Le module de 3 − 4i est…
+  choix:
+  - '5'
+  - '7'
+  - −1
+  - '25'
+  bonne: 0
+  explication: √(9 + 16).
+  revoir: cours
+- question: Le conjugué de 2 + 5i est…
+  choix:
+  - 2 − 5i
+  - −2 + 5i
+  - −2 − 5i
+  - 5 + 2i
+  bonne: 0
+  explication: On change le signe de la partie imaginaire.
+  revoir: cours

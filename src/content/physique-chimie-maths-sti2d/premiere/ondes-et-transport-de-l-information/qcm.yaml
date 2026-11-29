@@ -1,0 +1,28 @@
+questions:
+- question: Une onde transporte…
+  choix:
+  - de l'énergie sans transport de matière
+  - de la matière
+  - uniquement de la lumière
+  - de la chaleur seulement
+  bonne: 0
+  explication: Comme la ola.
+  revoir: cours
+- question: La longueur d'onde est égale à…
+  choix:
+  - c × T
+  - c × f
+  - T ÷ c
+  - f ÷ c
+  bonne: 0
+  explication: Distance parcourue en une période.
+  revoir: cours
+- question: Le son ne peut pas se propager…
+  choix:
+  - dans le vide
+  - dans l'eau
+  - dans l'acier
+  - dans l'air
+  bonne: 0
+  explication: C'est une onde mécanique.
+  revoir: cours

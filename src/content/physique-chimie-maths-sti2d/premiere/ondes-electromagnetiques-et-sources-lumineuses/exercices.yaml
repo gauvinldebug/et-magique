@@ -1,0 +1,31 @@
+exercices:
+- titre: Fréquence d'une lumière
+  difficulte: 1
+  type: application
+  enonce: Calcule la fréquence d'une lumière verte de longueur d'onde 530 nm dans le vide.
+  indice: f = c/λ.
+  etapes:
+  - type: calcul
+    titre: Conversion
+    texte: λ = 530 × 10⁻⁹ m.
+  - type: calcul
+    titre: Fréquence
+    texte: 3,00 × 10⁸ ÷ 5,30 × 10⁻⁷ ≈ 5,66 × 10¹⁴ Hz.
+  - type: conc
+    titre: Réponse
+    texte: <mark>f ≈ 5,7 × 10¹⁴ Hz.</mark>
+- titre: Classer des ondes
+  difficulte: 2
+  type: methode
+  enonce: 'Range par fréquence croissante : Wi-Fi (λ = 12 cm) ; rayons X (λ = 0,1 nm) ; infrarouge (λ = 10 µm) ; UV (λ = 300 nm).'
+  indice: Fréquence croissante = longueur d'onde décroissante.
+  etapes:
+  - type: methode
+    titre: Principe
+    texte: Range par λ décroissante.
+  - type: methode
+    titre: Ordre des λ
+    texte: 12 cm > 10 µm > 300 nm > 0,1 nm.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Wi-Fi, infrarouge, UV, rayons X.</mark>

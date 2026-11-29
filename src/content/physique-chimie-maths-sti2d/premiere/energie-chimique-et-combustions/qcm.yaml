@@ -1,0 +1,28 @@
+questions:
+- question: Dans une combustion, le dioxygène est…
+  choix:
+  - le comburant
+  - le combustible
+  - le produit
+  - l'énergie d'activation
+  bonne: 0
+  explication: Il permet au combustible de brûler.
+  revoir: cours
+- question: Une transformation exothermique…
+  choix:
+  - libère de l'énergie vers l'extérieur
+  - refroidit toujours le milieu
+  - augmente l'énergie du système
+  - n'existe qu'en laboratoire
+  bonne: 0
+  explication: Le système cède de l'énergie.
+  revoir: cours
+- question: Le pouvoir calorifique s'exprime en…
+  choix:
+  - kJ/kg
+  - kg/kJ
+  - W
+  - °C
+  bonne: 0
+  explication: Énergie par kilogramme.
+  revoir: cours

@@ -1,0 +1,46 @@
+exercices:
+- titre: Écrire une équation
+  difficulte: 2
+  type: methode
+  enonce: L'aluminium (couple Al³⁺/Al) réagit avec les ions cuivre (Cu²⁺/Cu). Écris les demi-équations et l'équation de la réaction.
+  indice: '3 électrons pour Al, 2 pour Cu : multiplie pour avoir 6.'
+  etapes:
+  - type: calcul
+    titre: Demi-équations
+    texte: Al → Al³⁺ + 3 e⁻ ; Cu²⁺ + 2 e⁻ → Cu.
+  - type: calcul
+    titre: Égaliser
+    texte: '× 2 pour Al, × 3 pour Cu : 6 électrons.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 Al + 3 Cu²⁺ → 2 Al³⁺ + 3 Cu.</mark>
+- titre: Identifier oxydant et réducteur
+  difficulte: 1
+  type: application
+  enonce: Dans la réaction Zn + 2 H⁺ → Zn²⁺ + H₂, indique l'oxydant, le réducteur et l'espèce oxydée.
+  indice: Qui perd des électrons ?
+  etapes:
+  - type: methode
+    titre: Zinc
+    texte: 'Zn devient Zn²⁺ : il cède 2 électrons, c''est le réducteur, il est oxydé.'
+  - type: methode
+    titre: Ions H⁺
+    texte: 'Ils captent les électrons : oxydant, réduit en H₂.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Réducteur : Zn (oxydé) ; oxydant : H⁺ (réduit).</mark>'
+- titre: Fonctionnement d'une pile
+  difficulte: 2
+  type: methode
+  enonce: Dans une pile zinc-cuivre, à quelle électrode a lieu l'oxydation ? Dans quel sens circulent les électrons dans le fil ? Quelle est la borne positive ?
+  indice: Le zinc est le réducteur.
+  etapes:
+  - type: methode
+    titre: Oxydation
+    texte: 'Au zinc : Zn → Zn²⁺ + 2 e⁻ (anode).'
+  - type: methode
+    titre: Électrons
+    texte: Ils vont du zinc vers le cuivre dans le fil.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Oxydation au zinc (borne −) ; électrons du zinc vers le cuivre ; borne + : cuivre.</mark>'
