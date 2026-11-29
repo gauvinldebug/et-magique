@@ -1,0 +1,55 @@
+exercices:
+- titre: Projection
+  difficulte: 1
+  type: application
+  enonce: Un objet est placé à 15 cm d'une lentille de focale 10 cm. Où se forme l'image ? Grandissement ?
+  indice: OA = −15 cm.
+  etapes:
+  - type: calcul
+    titre: Position
+    texte: 1/OA' = 1/10 − 1/15 = 1/30, OA' = 30 cm.
+  - type: calcul
+    titre: Grandissement
+    texte: 30 / (−15) = −2,0.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Image réelle à 30 cm, renversée, deux fois plus grande.</mark>
+- titre: Vergence
+  difficulte: 1
+  type: application
+  enonce: Une lentille a une vergence de +5 δ. Quelle est sa distance focale ?
+  indice: f' = 1/V.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 1/5 = 0,20 m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>f' = 20 cm.</mark>
+- titre: Méthode de Bessel
+  difficulte: 2
+  type: methode
+  enonce: Avec D = 1,00 m, on trouve deux positions nettes séparées de d = 0,60 m. Calcule f'.
+  indice: f' = (D² − d²)/4D.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: (1,00 − 0,36) / 4,00 = 0,16 m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>f' = 16 cm.</mark>
+- titre: Pas d'image sur l'écran
+  difficulte: 2
+  type: piege
+  enonce: Un élève place un objet à 6 cm d'une lentille de focale 10 cm et cherche l'image sur l'écran en le déplaçant partout. Explique pourquoi il échoue.
+  indice: Où est l'objet par rapport à F ?
+  etapes:
+  - type: methode
+    titre: Position
+    texte: '6 cm < 10 cm : l''objet est entre F et O.'
+  - type: methode
+    titre: Conséquence
+    texte: L'image est virtuelle, du même côté que l'objet.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Aucune image réelle : il faut regarder à travers la lentille (effet loupe).</mark>'

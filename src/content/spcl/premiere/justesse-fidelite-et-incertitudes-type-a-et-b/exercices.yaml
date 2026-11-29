@@ -1,0 +1,61 @@
+exercices:
+- titre: Type A sur une série
+  difficulte: 1
+  type: application
+  enonce: 'Cinq élèves mesurent le volume versé par une burette : 12,4 ; 12,6 ; 12,5 ; 12,3 ; 12,7 mL. Calcule la moyenne, l''écart-type et l''incertitude-type sur la moyenne.'
+  indice: Utilise le mode statistiques de la calculatrice.
+  etapes:
+  - type: calcul
+    titre: Moyenne
+    texte: 62,5 / 5 = 12,5 mL.
+  - type: calcul
+    titre: Écart-type
+    texte: s ≈ 0,16 mL.
+  - type: calcul
+    titre: Moyenne
+    texte: u = 0,16 / √5 ≈ 0,07 mL.
+  - type: conc
+    titre: Réponse
+    texte: <mark>V = 12,50 mL ; u(V) = 0,07 mL.</mark>
+- titre: Type B sur une pipette
+  difficulte: 1
+  type: application
+  enonce: Une pipette jaugée de 20,00 mL porte la tolérance ± 0,03 mL. Calcule son incertitude-type, avec u = t/√3.
+  indice: Applique directement la relation.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 0,03 / √3 ≈ 0,017 mL.
+  - type: conc
+    titre: Réponse
+    texte: <mark>u(V) ≈ 0,02 mL, soit V = 20,00 mL ; u = 0,02 mL.</mark>
+- titre: Juger une méthode
+  difficulte: 2
+  type: bac
+  enonce: Un dosage donne c = 0,1046 mol/L avec u(c) = 0,0008 mol/L. L'étiquette indique 0,100 mol/L. Le résultat est-il compatible ? Propose une explication.
+  indice: Calcule z.
+  etapes:
+  - type: calcul
+    titre: Écart
+    texte: 0,1046 − 0,100 = 0,0046 mol/L.
+  - type: calcul
+    titre: z
+    texte: 0,0046 / 0,0008 ≈ 5,8.
+  - type: methode
+    titre: Interprétation
+    texte: 'z est bien supérieur à 2 : erreur systématique probable, par exemple une solution titrante mal préparée ou une équivalence repérée trop tard.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Non compatible (z ≈ 6) ; il faut revoir le protocole.</mark>
+- titre: Fidèle ou juste ?
+  difficulte: 2
+  type: piege
+  enonce: Une balance donne cinq fois 100,52 g pour une masse étalon de 100,00 g. Un élève conclut que la balance est précise. Corrige.
+  indice: Distingue dispersion et décalage.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Les cinq valeurs sont identiques : la balance est très fidèle. Mais elles sont toutes décalées de 0,52 g : elle n''est pas juste.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Balance fidèle mais pas juste : il faut la tarer ou l''étalonner.</mark>'

@@ -1,0 +1,37 @@
+questions:
+- question: Le nombre d'ouverture vaut…
+  choix:
+  - f'/D
+  - D/f'
+  - f' × D
+  - D²
+  bonne: 0
+  explication: Rapport focale sur diamètre.
+  revoir: cours
+- question: Pour augmenter la profondeur de champ, on…
+  choix:
+  - ferme le diaphragme
+  - ouvre le diaphragme
+  - allonge le temps de pose seul
+  - utilise le zoom numérique
+  bonne: 0
+  explication: Taches plus petites.
+  revoir: cours
+- question: Une courte focale donne…
+  choix:
+  - un grand angle de champ
+  - un petit angle de champ
+  - une image plus grande du sujet
+  - un capteur plus grand
+  bonne: 0
+  explication: Grand-angle.
+  revoir: cours
+- question: Le zoom numérique…
+  choix:
+  - recadre l'image et perd en résolution
+  - change la focale
+  - augmente la sensibilité
+  - agrandit le capteur
+  bonne: 0
+  explication: Aucune information nouvelle.
+  revoir: cours

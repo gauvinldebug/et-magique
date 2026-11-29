@@ -1,0 +1,64 @@
+exercices:
+- titre: Justifier un reflux
+  difficulte: 1
+  type: application
+  enonce: Pourquoi chauffe-t-on à reflux la synthèse d'un ester plutôt que dans un bécher ouvert ?
+  indice: 'Deux raisons : vitesse et matière.'
+  etapes:
+  - type: methode
+    titre: Chauffer
+    texte: La température accélère la transformation.
+  - type: methode
+    titre: Reflux
+    texte: 'Les vapeurs de réactifs et de produit se condensent et retombent : aucune perte.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Accélérer la réaction sans perdre de matière par évaporation.</mark>
+- titre: Position des phases
+  difficulte: 1
+  type: application
+  enonce: On extrait un produit de l'eau avec de l'éther diéthylique (d = 0,71). Quelle phase est en haut ? Laquelle garde-t-on ?
+  indice: La plus dense en dessous.
+  etapes:
+  - type: methode
+    titre: Densités
+    texte: '0,71 < 1 : l''éther surnage.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La phase organique est en haut ; c'est elle qu'on garde.</mark>
+- titre: Choisir le solvant de recristallisation
+  difficulte: 2
+  type: methode
+  enonce: 'Solubilité d''un solide (g/L) à 20 °C puis à 80 °C : eau 1,5 puis 60 ; éthanol 120 puis 300 ; cyclohexane 0,1 puis 0,5. Lequel choisir ?'
+  indice: Très soluble à chaud, peu à froid.
+  etapes:
+  - type: methode
+    titre: Éthanol
+    texte: 'Trop soluble à froid : le produit resterait dissous.'
+  - type: methode
+    titre: Cyclohexane
+    texte: 'Peu soluble même à chaud : il faudrait énormément de solvant.'
+  - type: methode
+    titre: Eau
+    texte: '60 g/L à chaud, 1,5 g/L à froid : grand écart.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'eau.</mark>
+- titre: Masse à prélever
+  difficulte: 2
+  type: bac
+  enonce: Un protocole demande 0,10 mol d'éthanol (M = 46 g/mol, ρ = 0,79 g/mL). Quel volume prélever et avec quel matériel s'il s'agit du réactif limitant ?
+  indice: m = n·M puis V = m/ρ.
+  etapes:
+  - type: calcul
+    titre: Masse
+    texte: 0,10 × 46 = 4,6 g.
+  - type: calcul
+    titre: Volume
+    texte: 4,6 / 0,79 ≈ 5,8 mL.
+  - type: methode
+    titre: Matériel
+    texte: 'Réactif limitant : volume précis, burette graduée ou pesée directe.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>5,8 mL à la burette, ou 4,6 g pesés.</mark>

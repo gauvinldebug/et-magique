@@ -1,0 +1,37 @@
+questions:
+- question: Une réaction où une double liaison apparaît est…
+  choix:
+  - une élimination
+  - une addition
+  - une substitution
+  - un transfert d'électrons
+  bonne: 0
+  explication: Fragments perdus, liaison multiple créée.
+  revoir: cours
+- question: Un site nucléophile est…
+  choix:
+  - riche en électrons
+  - pauvre en électrons
+  - toujours un ion positif
+  - un atome d'hydrogène
+  bonne: 0
+  explication: Il donne un doublet.
+  revoir: cours
+- question: Une flèche courbe représente…
+  choix:
+  - le déplacement d'un doublet d'électrons
+  - le déplacement d'un atome
+  - la chaleur dégagée
+  - le sens d'écriture de l'équation
+  bonne: 0
+  explication: Un doublet.
+  revoir: cours
+- question: L'ion carboxylate est stabilisé par…
+  choix:
+  - la mésomérie
+  - la chaleur
+  - le solvant uniquement
+  - une double liaison C=C
+  bonne: 0
+  explication: Charge répartie sur deux O.
+  revoir: cours

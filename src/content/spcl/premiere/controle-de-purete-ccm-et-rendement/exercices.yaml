@@ -1,0 +1,55 @@
+exercices:
+- titre: Calcul d'un Rf
+  difficulte: 1
+  type: application
+  enonce: Sur une plaque, l'éluant a parcouru 6,0 cm et une tache 2,4 cm depuis la ligne de dépôt. Calcule le Rf.
+  indice: Rf = h / H.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 2,4 / 6,0 = 0,40.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rf = 0,40.</mark>
+- titre: Interpréter une CCM
+  difficulte: 1
+  type: methode
+  enonce: 'Dépôts : A réactif, B produit synthétisé, C référence. B présente deux taches, l''une au niveau de C, l''autre au niveau de A. Conclus.'
+  indice: Compare les hauteurs.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: B contient le produit attendu (même Rf que C) et du réactif restant (même Rf que A).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Produit formé mais impur : il faut le purifier, par recristallisation par exemple.</mark>'
+- titre: Rendement d'un ester
+  difficulte: 2
+  type: bac
+  enonce: On mélange 0,20 mol d'acide éthanoïque et 0,30 mol d'éthanol (coefficients 1 et 1). On recueille 11,4 g d'éthanoate d'éthyle purifié (M = 88 g/mol). Calcule le rendement.
+  indice: Limitant, puis masse théorique.
+  etapes:
+  - type: methode
+    titre: Limitant
+    texte: '0,20 < 0,30 : l''acide.'
+  - type: calcul
+    titre: Théorique
+    texte: 0,20 × 88 = 17,6 g.
+  - type: calcul
+    titre: Rendement
+    texte: 11,4 / 17,6 ≈ 0,65.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rendement d'environ 65 %.</mark>
+- titre: Fusion et pureté
+  difficulte: 2
+  type: piege
+  enonce: Un élève mesure 128 à 132 °C pour un produit dont la température de fusion tabulée est 136 °C. Il conclut que le produit est pur car l'écart est faible. Qu'en penses-tu ?
+  indice: Regarde la valeur et l'intervalle.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Une fusion plus basse et étalée sur un intervalle est la signature d'un produit impur.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le produit est probablement impur : il faut le recristalliser et refaire la mesure.</mark>'

@@ -1,0 +1,58 @@
+exercices:
+- titre: Quantum d'un CAN
+  difficulte: 1
+  type: application
+  enonce: Calcule le quantum d'un CAN 12 bits de pleine échelle 3,3 V.
+  indice: q = UPE / 2ⁿ.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 3,3 / 4 096 ≈ 8,1 × 10⁻⁴ V.
+  - type: conc
+    titre: Réponse
+    texte: <mark>q ≈ 0,81 mV.</mark>
+- titre: Lire une valeur
+  difficulte: 1
+  type: application
+  enonce: Un CAN 10 bits, 0 à 5 V, renvoie N = 307. Quelle est la tension ?
+  indice: U = N × q.
+  etapes:
+  - type: calcul
+    titre: Quantum
+    texte: 5 / 1 024 ≈ 4,88 mV.
+  - type: calcul
+    titre: Tension
+    texte: 307 × 4,88 × 10⁻³ ≈ 1,50 V.
+  - type: conc
+    titre: Réponse
+    texte: <mark>U ≈ 1,50 V.</mark>
+- titre: Nombre de bits
+  difficulte: 2
+  type: methode
+  enonce: Expérimentalement, le nombre affiché change tous les 19,5 mV pour une pleine échelle de 5,0 V. Combien de bits ?
+  indice: 2ⁿ = UPE / q.
+  etapes:
+  - type: calcul
+    titre: Niveaux
+    texte: 5,0 / 0,0195 ≈ 256.
+  - type: calcul
+    titre: Bits
+    texte: 256 = 2⁸.
+  - type: conc
+    titre: Réponse
+    texte: <mark>CAN 8 bits.</mark>
+- titre: Adapter le conditionneur
+  difficulte: 2
+  type: bac
+  enonce: La tension d'un capteur varie de 0 à 0,50 V sur la plage utile. Le CAN accepte 0 à 5,0 V. Quel facteur d'amplification choisir et quel est l'intérêt ?
+  indice: Étaler sur la pleine échelle.
+  etapes:
+  - type: calcul
+    titre: Facteur
+    texte: 5,0 / 0,50 = 10 ; on prend un peu moins, par exemple 9, pour ne pas saturer.
+  - type: methode
+    titre: Intérêt
+    texte: 'On utilise presque tous les niveaux : le pas en grandeur mesurée est divisé par environ 9.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Amplification d''environ 9 : mesure près de dix fois plus fine.</mark>'

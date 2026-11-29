@@ -1,0 +1,37 @@
+questions:
+- question: Un CAN de 8 bits distingue…
+  choix:
+  - 256 niveaux
+  - 8 niveaux
+  - 16 niveaux
+  - 1 024 niveaux
+  bonne: 0
+  explication: 2⁸.
+  revoir: cours
+- question: Le quantum d'un CAN est…
+  choix:
+  - la plus petite variation de tension qui change le nombre
+  - sa tension maximale
+  - son nombre de bits
+  - sa fréquence d'échantillonnage
+  bonne: 0
+  explication: Hauteur d'une marche.
+  revoir: cours
+- question: Pour un CAN 10 bits, N varie de…
+  choix:
+  - 0 à 1 023
+  - 1 à 1 024
+  - 0 à 10
+  - −512 à 512
+  bonne: 0
+  explication: 2¹⁰ valeurs.
+  revoir: cours
+- question: Pour affiner une mesure sans changer de CAN, on peut…
+  choix:
+  - adapter le conditionneur pour utiliser toute la pleine échelle
+  - réduire la sensibilité du capteur
+  - dépasser la pleine échelle
+  - diminuer le nombre de bits
+  bonne: 0
+  explication: Étaler le signal.
+  revoir: cours

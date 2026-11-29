@@ -1,0 +1,61 @@
+exercices:
+- titre: Choisir un thermomètre
+  difficulte: 1
+  type: application
+  enonce: 'On veut mesurer la température d''un bain-marie à 65 °C au dixième de degré. Choisir entre : A (−10 à 110 °C, résolution 1 °C) ; B (−50 à 300 °C, résolution 0,1 °C) ; C (0 à 50 °C, résolution 0,01 °C).'
+  indice: Étendue et résolution.
+  etapes:
+  - type: methode
+    titre: C
+    texte: Étendue trop petite.
+  - type: methode
+    titre: A
+    texte: Résolution insuffisante.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Thermomètre B.</mark>
+- titre: Incertitude constructeur
+  difficulte: 2
+  type: methode
+  enonce: Un ampèremètre affiche 125,4 mA (résolution 0,1 mA), précision ± (1 % + 3 digits). Calcule Δ puis u = Δ/√3.
+  indice: Un digit vaut 0,1 mA.
+  etapes:
+  - type: calcul
+    titre: Δ
+    texte: 0,01 × 125,4 + 3 × 0,1 ≈ 1,55 mA.
+  - type: calcul
+    titre: u
+    texte: 1,55 / √3 ≈ 0,9 mA.
+  - type: conc
+    titre: Réponse
+    texte: <mark>I = 125,4 mA ; u ≈ 0,9 mA.</mark>
+- titre: Blocs d'un pH-mètre
+  difficulte: 2
+  type: application
+  enonce: Dans un pH-mètre, identifie le capteur, le conditionneur et l'afficheur.
+  indice: Quelle grandeur électrique la sonde donne-t-elle ?
+  etapes:
+  - type: methode
+    titre: Capteur
+    texte: L'électrode de verre, qui produit une tension liée au pH.
+  - type: methode
+    titre: Conditionneur
+    texte: Le circuit qui amplifie cette très faible tension.
+  - type: methode
+    titre: Afficheur
+    texte: L'écran qui indique le pH après calcul.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Électrode, amplificateur, écran ; entre les deux derniers, un CAN et un calculateur.</mark>
+- titre: Extrapolation
+  difficulte: 2
+  type: piege
+  enonce: Une gamme d'étalonnage va de 1 à 5 mg/L. Un échantillon donne une mesure qui correspondrait à 9 mg/L en prolongeant la droite. L'élève donne ce résultat. Corrige.
+  indice: La droite est-elle valable au-delà ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Rien ne garantit que la relation reste linéaire hors de la gamme.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il faut diluer l'échantillon pour revenir dans la gamme, ou élargir la gamme.</mark>

@@ -1,0 +1,58 @@
+exercices:
+- titre: Pont diviseur
+  difficulte: 1
+  type: application
+  enonce: Une CTN vaut 10 kΩ à 25 °C. En série avec R = 10 kΩ sous E = 5,0 V, quelle tension aux bornes de R ? Et si la CTN descend à 5 kΩ ?
+  indice: Us = R/(R + Rc) × E.
+  etapes:
+  - type: calcul
+    titre: 25 °C
+    texte: 10/20 × 5,0 = 2,5 V.
+  - type: calcul
+    titre: Plus chaud
+    texte: 10/15 × 5,0 ≈ 3,3 V.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>2,5 V puis 3,3 V : la tension monte avec la température.</mark>'
+- titre: Rapport d'amplification
+  difficulte: 1
+  type: application
+  enonce: Un ALI non inverseur a R₁ = 1,0 kΩ et R₂ = 9,0 kΩ. Calcule A et la sortie pour une entrée de 0,30 V.
+  indice: A = 1 + R₂/R₁.
+  etapes:
+  - type: calcul
+    titre: A
+    texte: 1 + 9 = 10.
+  - type: calcul
+    titre: Sortie
+    texte: 10 × 0,30 = 3,0 V.
+  - type: conc
+    titre: Réponse
+    texte: <mark>A = 10 ; sortie 3,0 V.</mark>
+- titre: Saturation
+  difficulte: 2
+  type: piege
+  enonce: Le même ALI, alimenté entre 0 et 5 V, reçoit 0,65 V. Un élève annonce une sortie de 6,5 V. Corrige.
+  indice: Limite d'alimentation.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'La sortie ne peut pas dépasser 5 V : l''ALI sature.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La sortie reste à environ 5 V : il faut réduire A.</mark>'
+- titre: Remonter à la grandeur
+  difficulte: 2
+  type: bac
+  enonce: Un ensemble capteur-conditionneur de pression a pour caractéristique U = 0,0045 P + 0,20 (U en V, P en hPa). On lit U = 4,75 V avec u(U) = 0,02 V. Calcule P et u(P).
+  indice: P = (U − 0,20)/s.
+  etapes:
+  - type: calcul
+    titre: Pression
+    texte: (4,75 − 0,20)/0,0045 ≈ 1 011 hPa.
+  - type: calcul
+    titre: Incertitude
+    texte: 0,02/0,0045 ≈ 4 hPa.
+  - type: conc
+    titre: Réponse
+    texte: <mark>P ≈ 1 011 hPa ; u(P) ≈ 4 hPa.</mark>

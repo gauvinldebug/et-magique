@@ -1,0 +1,55 @@
+exercices:
+- titre: Hypermétropie
+  difficulte: 1
+  type: application
+  enonce: Où se forme l'image d'un objet lointain dans un œil hypermétrope au repos ? Quelle correction ?
+  indice: Pas assez convergent.
+  etapes:
+  - type: methode
+    titre: Image
+    texte: Derrière la rétine.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Derrière la rétine ; correction par une lentille convergente.</mark>
+- titre: Persistance rétinienne
+  difficulte: 1
+  type: application
+  enonce: Un film est projeté à 24 images par seconde. Calcule la durée d'affichage d'une image et explique pourquoi le mouvement paraît continu.
+  indice: Compare à 50 ms.
+  etapes:
+  - type: calcul
+    titre: Durée
+    texte: 1/24 ≈ 0,042 s, soit 42 ms.
+  - type: methode
+    titre: Comparaison
+    texte: 42 ms est inférieur à la persistance rétinienne (environ 50 ms).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les images se fondent : le mouvement paraît continu.</mark>'
+- titre: Vision nocturne
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi ne distingue-t-on presque plus les couleurs dans un jardin la nuit ?
+  indice: Quelles cellules fonctionnent ?
+  etapes:
+  - type: methode
+    titre: Cellules
+    texte: En faible lumière, seuls les bâtonnets fonctionnent ; les cônes ne sont pas assez stimulés.
+  - type: methode
+    titre: Conséquence
+    texte: 'Les bâtonnets sont d''un seul type : ils ne codent pas la couleur.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La nuit, on voit avec les bâtonnets, en nuances de gris.</mark>
+- titre: Droit à l'image
+  difficulte: 1
+  type: piege
+  enonce: Un élève veut publier sur le site du lycée une photo de la classe trouvée sur le compte d'un camarade. « C'est notre classe, donc on a le droit. » Qu'en penses-tu ?
+  indice: Deux droits sont concernés.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le camarade est l'auteur de la photo (droit d'auteur) et chaque élève reconnaissable a un droit à l'image.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il faut l'accord de l'auteur et de chaque élève reconnaissable.</mark>

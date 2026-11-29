@@ -1,0 +1,37 @@
+questions:
+- question: L'accommodation consiste à…
+  choix:
+  - modifier la courbure du cristallin
+  - déplacer la rétine
+  - ouvrir la pupille
+  - changer de type de cônes
+  bonne: 0
+  explication: La focale change.
+  revoir: cours
+- question: Un œil myope se corrige avec…
+  choix:
+  - une lentille divergente
+  - une lentille convergente
+  - un filtre coloré
+  - un diaphragme
+  bonne: 0
+  explication: Trop convergent.
+  revoir: cours
+- question: La vision des couleurs repose sur…
+  choix:
+  - trois types de cônes
+  - les bâtonnets
+  - un seul type de cône
+  - la persistance rétinienne
+  bonne: 0
+  explication: Trois sensibilités.
+  revoir: cours
+- question: La persistance rétinienne dure environ…
+  choix:
+  - 50 ms
+  - 5 s
+  - 1 µs
+  - 1 min
+  bonne: 0
+  explication: De l'ordre de 1/20 s.
+  revoir: cours
