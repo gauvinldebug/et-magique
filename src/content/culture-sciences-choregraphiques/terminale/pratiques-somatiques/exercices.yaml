@@ -1,0 +1,67 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Feldenkrais, Alexander, Bonnie Bainbridge Cohen, Mabel Todd ; à : Body-Mind Centering, idéokinésie, Prise de conscience par le mouvement, contrôle primaire.'
+  indice: Quatre fondateurs.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Feldenkrais : Prise de conscience par le mouvement ; Alexander : contrôle primaire ; Bainbridge Cohen : Body-Mind Centering ; Todd : idéokinésie.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre associations.</mark>
+- titre: Principes communs
+  difficulte: 2
+  type: methode
+  enonce: Cite trois principes communs aux pratiques somatiques et explique en quoi ils diffèrent d'un cours de technique classique.
+  indice: Lenteur, sensation, exploration.
+  etapes:
+  - type: methode
+    titre: Lenteur
+    texte: On bouge lentement pour percevoir, alors que le cours technique suit souvent un tempo imposé.
+  - type: methode
+    titre: Sensation
+    texte: On s'intéresse à ce que l'on ressent plutôt qu'à la forme vue dans le miroir.
+  - type: methode
+    titre: Exploration
+    texte: On essaie plusieurs façons de faire, sans modèle unique à imiter.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une approche par l'intérieur, complémentaire de la technique.</mark>
+- titre: Prévenir une blessure
+  difficulte: 2
+  type: application
+  enonce: Comment une pratique somatique peut-elle contribuer à prévenir une tendinite du genou chez un danseur qui force son en-dehors ?
+  indice: Prise de conscience des appuis.
+  etapes:
+  - type: methode
+    titre: Conscience
+    texte: Sentir d'où vient la rotation (hanche ou genou) et l'appui réel des pieds.
+  - type: methode
+    titre: Exploration
+    texte: Trouver un en-dehors à la hanche, avec moins de torsion au genou.
+  - type: methode
+    titre: Limite
+    texte: En cas de douleur installée, consulter un professionnel de santé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Mieux sentir pour mieux organiser l'en-dehors.</mark>
+- titre: Somatique et création
+  difficulte: 3
+  type: bac
+  enonce: Montre que les pratiques somatiques ont aussi influencé la création chorégraphique, en t'appuyant sur la postmodern dance.
+  indice: Release, Paxton, Judson.
+  etapes:
+  - type: methode
+    titre: Contexte
+    texte: Les danseurs de la postmodern dance cherchent une danse moins virtuose, plus naturelle.
+  - type: methode
+    titre: Pratiques
+    texte: Release technique, Body-Mind Centering, contact improvisation fondé sur le poids et la sensation.
+  - type: methode
+    titre: Effet
+    texte: Une danse fluide, utilisant le sol et la gravité, des processus d'improvisation guidés par les sensations.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Les pratiques somatiques ont fourni à la danse contemporaine des outils de création autant que de soin.</mark>

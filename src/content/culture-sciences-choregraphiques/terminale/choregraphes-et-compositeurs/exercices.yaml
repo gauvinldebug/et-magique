@@ -1,0 +1,73 @@
+exercices:
+- titre: Quel type de relation ?
+  difficulte: 1
+  type: application
+  enonce: a) Béjart et le Boléro ; b) Cage et Cunningham ; c) Tchaïkovski et Petipa pour La Belle au bois dormant ; d) Reich et De Keersmaeker.
+  indice: Préexistante, indépendance, commande, collaboration.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Musique préexistante.
+  - type: methode
+    titre: b
+    texte: Indépendance.
+  - type: methode
+    titre: c
+    texte: Commande avec plan détaillé.
+  - type: methode
+    titre: d
+    texte: Collaboration et analyse approfondie de la musique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre relations différentes.</mark>
+- titre: Voir la musique
+  difficulte: 2
+  type: methode
+  enonce: 'Explique la formule de Balanchine : « voir la musique et entendre la danse », à partir d''Agon.'
+  indice: Structure rendue visible.
+  etapes:
+  - type: methode
+    titre: Sens
+    texte: La chorégraphie rend visibles la construction et les rythmes de la partition.
+  - type: methode
+    titre: Exemple
+    texte: Dans Agon, sans décor ni récit, les entrées des danseurs et les combinaisons suivent les jeux d'instruments et de séries.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La danse devient une lecture visuelle de la musique.</mark>
+- titre: Musique live
+  difficulte: 2
+  type: application
+  enonce: Donne deux effets de la présence de musiciens sur scène pour les danseurs et pour le public.
+  indice: Écoute, énergie, perception.
+  etapes:
+  - type: methode
+    titre: Danseurs
+    texte: 'Ils doivent écouter réellement : tempo et nuances peuvent varier ; l''énergie se partage.'
+  - type: methode
+    titre: Public
+    texte: Il voit la production du son, le lien physique entre musiciens et danseurs.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une écoute vivante et un spectacle plus physique.</mark>
+- titre: Analyser une relation
+  difficulte: 3
+  type: bac
+  enonce: À partir de l'exemple de Dance de Lucinda Childs, rédige une analyse de la relation musique-danse en suivant la méthode du chapitre.
+  indice: Statut, structure, rythme, énergie, effet.
+  etapes:
+  - type: methode
+    titre: Statut
+    texte: Musique de Philip Glass composée pour la pièce (1979).
+  - type: methode
+    titre: Structure et rythme
+    texte: Cellules musicales répétées et transformées ; trajets répétés en diagonale et en ligne, avec de légères variations.
+  - type: methode
+    titre: Énergie
+    texte: Pulsation continue, danse sautillante et régulière, sans climax narratif.
+  - type: methode
+    titre: Effet
+    texte: Une sensation d'hypnose ; le spectateur perçoit les plus petits changements.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Danse et musique minimalistes partagent un même principe de répétition évolutive.</mark>

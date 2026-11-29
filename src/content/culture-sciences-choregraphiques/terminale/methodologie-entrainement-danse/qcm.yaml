@@ -1,0 +1,37 @@
+questions:
+- question: 'La surcompensation se produit :'
+  choix:
+  - pendant la récupération après l'effort
+  - pendant l'effort
+  - seulement en vacances
+  - jamais
+  bonne: 0
+  explication: Le corps dépasse son niveau initial.
+  revoir: cours
+- question: 'Le principe de spécificité signifie :'
+  choix:
+  - on progresse dans ce qu'on travaille
+  - il faut tout travailler en même temps
+  - on ne doit jamais se reposer
+  - chacun doit faire la même chose
+  bonne: 0
+  explication: Travailler les sauts pour progresser en sauts.
+  revoir: cours
+- question: 'Les longs étirements passifs sont plutôt conseillés :'
+  choix:
+  - après l'effort ou en séance dédiée
+  - juste avant des sauts
+  - pendant les sauts
+  - jamais
+  bonne: 0
+  explication: Ils peuvent réduire momentanément la puissance.
+  revoir: cours
+- question: 'Un signe de surentraînement :'
+  choix:
+  - une fatigue permanente et une baisse des performances
+  - une progression rapide
+  - un bon sommeil
+  - une envie accrue de danser
+  bonne: 0
+  explication: Il faut alors réduire la charge.
+  revoir: cours

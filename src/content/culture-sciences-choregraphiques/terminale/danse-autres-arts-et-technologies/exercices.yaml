@@ -1,0 +1,67 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Andy Warhol, Thierry De Mey, Wim Wenders, Adrien M et Claire B ; à : Pina, RainForest, Pixel, Rosas danst Rosas (film).'
+  indice: Quatre collaborations.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Warhol : RainForest ; De Mey : Rosas danst Rosas ; Wenders : Pina ; Adrien M et Claire B : Pixel.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre associations.</mark>
+- titre: Accompagner, dialoguer, transformer
+  difficulte: 2
+  type: methode
+  enonce: 'Classe : a) une toile peinte en fond de scène ; b) des images qui réagissent aux gestes des danseurs ; c) un film où le montage crée le rythme de la danse.'
+  indice: Trois degrés de relation.
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Accompagner : le décor entoure la danse.'
+  - type: methode
+    titre: b
+    texte: 'Dialoguer : l''image répond au mouvement.'
+  - type: methode
+    titre: c
+    texte: 'Transformer : une nouvelle forme, la vidéo-danse.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Accompagner, dialoguer, transformer.</mark>
+- titre: Ce que permet l'écran
+  difficulte: 2
+  type: application
+  enonce: Cite trois possibilités offertes par la caméra et impossibles sur scène.
+  indice: Cadre, lieu, temps.
+  etapes:
+  - type: methode
+    titre: Cadre
+    texte: Gros plan sur un détail du corps.
+  - type: methode
+    titre: Lieu
+    texte: Changer de décor réel d'un plan à l'autre.
+  - type: methode
+    titre: Temps
+    texte: Ralenti, accéléré, montage.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Gros plans, lieux multiples, manipulation du temps.</mark>
+- titre: Spectacle vivant et numérique
+  difficulte: 3
+  type: bac
+  enonce: Le numérique menace-t-il le spectacle vivant ? Argumente avec deux exemples.
+  indice: Biped, Pixel, présence.
+  etapes:
+  - type: methode
+    titre: Risque
+    texte: L'image peut capter toute l'attention et faire oublier les corps réels ; la diffusion à l'écran peut remplacer la salle.
+  - type: methode
+    titre: Exemple 1
+    texte: 'Biped de Cunningham : les silhouettes numériques dialoguent avec les danseurs réels, la présence physique reste au centre.'
+  - type: methode
+    titre: Exemple 2
+    texte: 'Pixel : l''image n''existe que par le mouvement des danseurs en direct.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Bien utilisé, le numérique renforce la présence vivante au lieu de la remplacer.</mark>

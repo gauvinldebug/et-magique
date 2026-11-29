@@ -1,0 +1,79 @@
+exercices:
+- titre: Nommer le principe
+  difficulte: 1
+  type: application
+  enonce: Quel principe ? a) on ajoute un tour chaque semaine ; b) on adapte les sauts d'un élève en pleine croissance ; c) après un mois d'arrêt, on a perdu en souplesse.
+  indice: Progressivité, individualisation, réversibilité.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Progressivité.
+  - type: methode
+    titre: b
+    texte: Individualisation.
+  - type: methode
+    titre: c
+    texte: Réversibilité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Progressivité, individualisation, réversibilité.</mark>
+- titre: Construire un échauffement
+  difficulte: 2
+  type: methode
+  enonce: Propose un échauffement de 15 minutes avant un cours centré sur les sauts.
+  indice: Quatre étapes.
+  etapes:
+  - type: methode
+    titre: Général (4 min)
+    texte: Marche, petites courses, mobilisation globale.
+  - type: methode
+    titre: Articulaire (3 min)
+    texte: Rotations des chevilles, genoux, hanches, colonne.
+  - type: methode
+    titre: Musculaire (4 min)
+    texte: Pliés, relevés, gainage.
+  - type: methode
+    titre: Spécifique (4 min)
+    texte: Petits sautés, changements de pieds, puis sauts plus hauts.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un échauffement progressif qui finit par des sauts.</mark>
+- titre: Surcompensation
+  difficulte: 2
+  type: application
+  enonce: Explique pourquoi deux séances de sauts très intenses le même jour, plusieurs jours de suite, peuvent faire baisser les performances.
+  indice: Récupération insuffisante.
+  etapes:
+  - type: methode
+    titre: Mécanisme
+    texte: Chaque séance fatigue et crée des micro-lésions.
+  - type: methode
+    titre: Problème
+    texte: 'Sans récupération, la séance suivante commence en état de fatigue : pas de surcompensation.'
+  - type: methode
+    titre: Conséquence
+    texte: Fatigue cumulée, baisse de niveau, risque de blessure.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il faut laisser au corps le temps de se reconstruire.</mark>
+- titre: Planifier
+  difficulte: 3
+  type: bac
+  enonce: Tu as une audition dans huit semaines. Construis une planification en trois phases et justifie-la avec les principes de l'entraînement.
+  indice: Construction, spécificité, allègement.
+  etapes:
+  - type: methode
+    titre: Phase 1 (semaines 1 à 3)
+    texte: 'Renforcement, endurance, technique de base : construction progressive.'
+  - type: methode
+    titre: Phase 2 (semaines 4 à 7)
+    texte: 'Travail spécifique des variations demandées, augmentation de l''intensité : surcharge et spécificité.'
+  - type: methode
+    titre: Phase 3 (semaine 8)
+    texte: 'Allègement, sommeil, confiance : arriver reposé.'
+  - type: methode
+    titre: Suivi
+    texte: Carnet de bord pour repérer la fatigue.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Une progression qui respecte la récupération et vise le jour J.</mark>

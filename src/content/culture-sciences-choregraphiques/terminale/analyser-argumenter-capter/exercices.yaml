@@ -1,0 +1,70 @@
+exercices:
+- titre: Problématiser
+  difficulte: 1
+  type: application
+  enonce: 'Formule une problématique pour chaque sujet : a) le groupe dans May B ; b) la musique dans un ballet de Cunningham.'
+  indice: Une question qui oriente l'analyse.
+  etapes:
+  - type: methode
+    titre: a
+    texte: En quoi le groupe compact de May B représente-t-il une humanité ordinaire et fragile ?
+  - type: methode
+    titre: b
+    texte: Que gagne la danse de Cunningham à être indépendante de la musique ?
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux questions précises qui orientent l'analyse.</mark>
+- titre: Rédiger un paragraphe
+  difficulte: 2
+  type: methode
+  enonce: 'Rédige un paragraphe argumenté à partir de l''idée : « Dans Café Müller, les chaises rendent visible la difficulté de la relation. »'
+  indice: Idée, exemple, analyse, lien.
+  etapes:
+  - type: methode
+    titre: Exemple
+    texte: Un homme écarte frénétiquement les chaises devant des femmes qui avancent les yeux fermés.
+  - type: methode
+    titre: Analyse
+    texte: Les obstacles matérialisent ce qui sépare les êtres ; l'aide de l'homme est à la fois protection et impuissance.
+  - type: methode
+    titre: Lien
+    texte: La scénographie devient langage de la relation humaine.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un paragraphe complet qui relie décor et propos.</mark>
+- titre: Comparer deux Sacres
+  difficulte: 2
+  type: application
+  enonce: Compare le Sacre de Nijinski (1913) et celui de Pina Bausch (1975) selon trois critères.
+  indice: Corps, scénographie, relation homme-femme.
+  etapes:
+  - type: methode
+    titre: Corps
+    texte: 'Nijinski : pieds en dedans, sauts lourds ; Bausch : corps lancés, épuisés, au sol.'
+  - type: methode
+    titre: Scénographie
+    texte: 'Nijinski : décors et costumes russes archaïques ; Bausch : plateau couvert de terre, robes légères.'
+  - type: methode
+    titre: Relation
+    texte: Bausch rend visible la violence du groupe d'hommes sur l'Élue en robe rouge.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Même musique et même thème, deux visions du sacrifice.</mark>
+- titre: Justifier une captation
+  difficulte: 3
+  type: bac
+  enonce: Tu as composé un trio sur le thème de la rencontre. Propose trois choix de captation et justifie-les.
+  indice: Plan, angle, montage.
+  etapes:
+  - type: methode
+    titre: Plan large fixe
+    texte: 'Au début, montrer les trois danseurs éloignés : la distance initiale.'
+  - type: methode
+    titre: Plans rapprochés
+    texte: 'Au moment des contacts, se rapprocher des mains et des regards : l''intimité de la rencontre.'
+  - type: methode
+    titre: Montage
+    texte: Raccords sur le mouvement pour que les gestes semblent passer d'un danseur à l'autre.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Chaque choix de caméra traduit une étape de la rencontre.</mark>

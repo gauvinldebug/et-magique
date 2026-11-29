@@ -1,0 +1,70 @@
+exercices:
+- titre: Aiguë ou surmenage ?
+  difficulte: 1
+  type: application
+  enonce: a) Un danseur se tord la cheville à la réception d'un saut. b) Une danseuse a mal derrière le talon depuis un mois de pointes intensives. c) Un élève ressent une douleur vive à l'arrière de la cuisse pendant un grand écart à froid.
+  indice: Soudaine ou progressive.
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Aiguë : entorse de cheville probable.'
+  - type: methode
+    titre: b
+    texte: 'Surmenage : tendinopathie d''Achille probable.'
+  - type: methode
+    titre: c
+    texte: 'Aiguë : déchirure des ischio-jambiers possible.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Aiguë, surmenage, aiguë.</mark>
+- titre: Premiers soins
+  difficulte: 1
+  type: application
+  enonce: Une camarade se fait une entorse en répétition. Que fais-tu ?
+  indice: GREC puis médecin.
+  etapes:
+  - type: methode
+    titre: Immédiat
+    texte: Arrêter l'activité, glace dans un linge 15 à 20 minutes, jambe surélevée, bande modérément serrée.
+  - type: methode
+    titre: Ensuite
+    texte: Consulter un médecin, surtout si elle ne peut pas poser le pied.
+  - type: conc
+    titre: Réponse
+    texte: <mark>GREC, puis consultation.</mark>
+- titre: Facteurs de risque
+  difficulte: 2
+  type: methode
+  enonce: 'Classe ces facteurs en intrinsèques et extrinsèques : sol en béton, hyperlaxité, chaussons usés, fatigue, répétitions qui doublent en une semaine, période de croissance.'
+  indice: Danseur ou environnement.
+  etapes:
+  - type: methode
+    titre: Intrinsèques
+    texte: Hyperlaxité, fatigue, croissance.
+  - type: methode
+    titre: Extrinsèques
+    texte: Sol en béton, chaussons usés, charge qui double.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois de chaque côté.</mark>
+- titre: Plan de prévention
+  difficulte: 3
+  type: bac
+  enonce: Une compagnie de jeunes danseurs constate de nombreuses fractures de fatigue. Propose un plan de prévention en quatre mesures et justifie-les.
+  indice: Charge, sol, alimentation, suivi.
+  etapes:
+  - type: methode
+    titre: Charge
+    texte: Planifier progressivement les répétitions, prévoir des jours plus légers.
+  - type: methode
+    titre: Sol
+    texte: Installer un plancher amortissant avec tapis de danse.
+  - type: methode
+    titre: Alimentation
+    texte: Informer sur les besoins énergétiques, repérer les déficits, proposer un suivi diététique.
+  - type: methode
+    titre: Suivi
+    texte: Carnet de bord, signalement précoce des douleurs, consultation médicale.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Agir sur la charge et sur la capacité du corps à l'encaisser.</mark>
