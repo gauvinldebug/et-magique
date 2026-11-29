@@ -1,0 +1,28 @@
+questions:
+- question: La maîtrise d'ouvrage est…
+  choix:
+  - le commanditaire, qui exprime le besoin et valide
+  - le prestataire qui développe
+  - l'utilisateur final seulement
+  - le fournisseur de matériel
+  bonne: 0
+  explication: La MOE réalise.
+  revoir: cours
+- question: Une tâche critique est…
+  choix:
+  - une tâche sans marge, dont le retard retarde tout le projet
+  - la tâche la plus chère
+  - la tâche la plus longue
+  - une tâche facultative
+  bonne: 0
+  explication: Elle est sur le chemin critique.
+  revoir: cours
+- question: La recette consiste à…
+  choix:
+  - vérifier que la solution livrée répond au cahier des charges
+  - rédiger le budget
+  - choisir le prestataire
+  - former l'équipe de développement
+  bonne: 0
+  explication: Avant la mise en service.
+  revoir: cours

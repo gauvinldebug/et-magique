@@ -1,0 +1,25 @@
+exercices:
+- titre: Nommer la menace
+  difficulte: 1
+  type: application
+  enonce: 'Identifie la menace : a) un comptable reçoit un e-mail d''un « fournisseur » qui demande de changer d''IBAN ; b) tous les fichiers du serveur deviennent illisibles et un message réclame 5 000 € en cryptomonnaie ; c) le site de vente est inaccessible car saturé de requêtes.'
+  indice: Hameçonnage, rançongiciel, déni de service.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: a) faux message pour tromper ; b) chiffrement contre rançon ; c) saturation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) hameçonnage (arnaque au faux fournisseur) ; b) rançongiciel ; c) déni de service.</mark>
+- titre: Respecter le RGPD
+  difficulte: 2
+  type: application
+  enonce: 'Pour s''inscrire à la newsletter d''un magasin de sport, le formulaire demande : nom, e-mail, date de naissance, numéro de sécurité sociale et revenus. Analyse ce formulaire au regard du RGPD.'
+  indice: Minimisation.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'La finalité est l''envoi d''une newsletter : seul l''e-mail est nécessaire (le prénom peut servir à personnaliser). Sécurité sociale et revenus sont sans rapport et sensibles.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non conforme au principe de minimisation : ne demander que l''e-mail (et éventuellement le prénom), recueillir le consentement et permettre le désabonnement.</mark>'

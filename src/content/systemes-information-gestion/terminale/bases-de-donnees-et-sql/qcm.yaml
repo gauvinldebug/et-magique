@@ -1,0 +1,28 @@
+questions:
+- question: Une clé primaire…
+  choix:
+  - identifie de façon unique chaque ligne d'une table
+  - peut être vide
+  - référence une autre table
+  - est toujours un nom
+  bonne: 0
+  explication: Contrainte de clé.
+  revoir: cours
+- question: Pour calculer un total par groupe en SQL, on utilise…
+  choix:
+  - GROUP BY avec SUM
+  - ORDER BY avec WHERE
+  - DELETE
+  - LIKE
+  bonne: 0
+  explication: Regroupement et fonction d'agrégat.
+  revoir: cours
+- question: Un lac de données…
+  choix:
+  - stocke des données de formats variés sans les structurer d'avance
+  - est une table SQL classique
+  - est un fichier Excel
+  - supprime les données anciennes
+  bonne: 0
+  explication: Adapté aux données massives.
+  revoir: cours

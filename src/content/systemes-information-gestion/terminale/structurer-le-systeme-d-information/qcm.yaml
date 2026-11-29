@@ -1,0 +1,28 @@
+questions:
+- question: Le système d'information comprend…
+  choix:
+  - des acteurs, des données, des matériels, des logiciels et des procédures
+  - uniquement des ordinateurs
+  - uniquement des logiciels
+  - seulement le service informatique
+  bonne: 0
+  explication: Le système informatique n'en est qu'une partie.
+  revoir: cours
+- question: Les quatre fonctions du SI sont…
+  choix:
+  - acquérir, traiter, stocker, diffuser
+  - acheter, vendre, payer, encaisser
+  - produire, livrer, facturer, relancer
+  - créer, modifier, supprimer, imprimer
+  bonne: 0
+  explication: Le cycle de l'information.
+  revoir: cours
+- question: La synchronisation dans un processus désigne…
+  choix:
+  - la condition ou l'événement qui déclenche une activité
+  - la sauvegarde des données
+  - le réseau informatique
+  - l'horloge de l'ordinateur
+  bonne: 0
+  explication: 'Exemple : dès réception du paiement.'
+  revoir: cours

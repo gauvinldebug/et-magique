@@ -1,0 +1,25 @@
+exercices:
+- titre: Taux de résolution
+  difficulte: 1
+  type: application
+  enonce: Sur 400 appels à l'assistance en un mois, 312 ont été résolus au premier appel. L'objectif est de 80 %. Calcule l'indicateur et conclus.
+  indice: 312 ÷ 400.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 312 ÷ 400 × 100 = 78 %.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>78 %, soit 2 points sous l''objectif : il faut analyser les appels non résolus (formation des techniciens, base de connaissances).</mark>'
+- titre: Externaliser ?
+  difficulte: 2
+  type: application
+  enonce: Une PME de 30 salariés a un seul informaticien, qui part à la retraite. Elle hésite entre recruter un remplaçant et confier la maintenance à un prestataire. Donne deux arguments pour chaque solution.
+  indice: Maîtrise contre souplesse.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Recruter : présence sur place, connaissance de l''entreprise, confidentialité. Externaliser : coût prévisible, plusieurs experts disponibles, pas de risque d''absence non remplacée.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Recrutement : maîtrise et réactivité ; infogérance : expertise et continuité. Dans les deux cas, garder une personne capable de piloter le SI.</mark>'

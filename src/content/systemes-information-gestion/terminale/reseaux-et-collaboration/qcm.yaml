@@ -1,0 +1,28 @@
+questions:
+- question: Le protocole DNS sert à…
+  choix:
+  - traduire un nom de domaine en adresse IP
+  - chiffrer les e-mails
+  - attribuer une adresse MAC
+  - imprimer à distance
+  bonne: 0
+  explication: Comme un annuaire.
+  revoir: cours
+- question: Un VPN permet…
+  choix:
+  - d'accéder au réseau de l'entreprise à distance par un tunnel chiffré
+  - d'augmenter la vitesse d'Internet
+  - de remplacer le pare-feu
+  - de stocker des fichiers sans réseau
+  bonne: 0
+  explication: Réseau privé virtuel.
+  revoir: cours
+- question: Un logiciel utilisé en ligne par abonnement relève…
+  choix:
+  - du SaaS
+  - de l'IaaS
+  - du PaaS
+  - du réseau local
+  bonne: 0
+  explication: Software as a service.
+  revoir: cours
