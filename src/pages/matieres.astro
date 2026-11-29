@@ -1,7 +1,7 @@
 ---
 // Toutes les matières, rangées en dossiers : collège, lycée général (spécialités et tronc commun), voies à venir.
 import Base from '../layouts/Base.astro';
-import { MATIERES, SITE, CHAINE, etendueTexte } from '../data/site';
+import { MATIERES, SITE, CHAINE, OPTIONS_FERMEES, niveauFerme, etendueTexte } from '../data/site';
 import DosPuce from '../components/DosPuce.astro';
 import DosPoster from '../components/DosPoster.astro';
 import { chapitresPublies } from '../lib/contenu';
@@ -28,7 +28,7 @@ const GRANDES = new Set(['maths', 'francais', 'histoire', 'anglais', 'physique',
 const enLigne = (m: (typeof MATIERES)[number], niv: string[]) => m.active && nbDans(m.slug, niv) > 0;
 const college = { actives: MATIERES.filter((m) => !m.voie && m.active && a(m, NIV_COLLEGE) && GRANDES.has(m.slug)), autres: MATIERES.filter((m) => !m.voie && !GRANDES.has(m.slug) && enLigne(m, NIV_COLLEGE)), bientot: MATIERES.filter((m) => !m.voie && a(m, NIV_COLLEGE) && (!m.active || (!GRANDES.has(m.slug) && !enLigne(m, NIV_COLLEGE)))) };
 const lycee = { actives: MATIERES.filter((m) => !m.voie && m.active && m.specialite && GRANDES.has(m.slug)), autres: MATIERES.filter((m) => !m.voie && m.specialite && !GRANDES.has(m.slug) && enLigne(m, NIV_SPE)), bientot: MATIERES.filter((m) => !m.voie && m.specialite && (!m.active || (!GRANDES.has(m.slug) && !enLigne(m, NIV_SPE)))) };
-const SECONDE = MATIERES.filter((m) => !m.voie && m.active && m.specialite && (m.niveaux ?? TOUS).includes('seconde'));
+const SECONDE = MATIERES.filter((m) => !m.voie && m.active && m.specialite && (m.niveaux ?? TOUS).includes('seconde') && !niveauFerme(m.slug, 'seconde'));
 const troncActives = MATIERES.filter((m) => !m.voie && m.active && !m.specialite && a(m, ['seconde', 'premiere', 'terminale']) && GRANDES.has(m.slug));
 const troncAutres = MATIERES.filter((m) => !m.voie && !m.specialite && !GRANDES.has(m.slug) && enLigne(m, NIV_LYCEE));
 const tronc = MATIERES.filter((m) => !m.voie && !m.specialite && a(m, ['seconde', 'premiere', 'terminale']) && (!m.active || (!GRANDES.has(m.slug) && !enLigne(m, NIV_LYCEE))));
@@ -87,8 +87,11 @@ const texte = (m: (typeof MATIERES)[number], niv: string[], plage: string) => `$
             <h3 class="dos-k">Spécialités</h3>
             <ul class="dos-affiches">{lycee.actives.map((m, i) => <DosPoster slug={m.slug} nom={m.nom} i={i} texte={texte(m, NIV_SPE, 'en première et en terminale')} />)}</ul>
             <ul class="dos-puces dos-autres">{lycee.autres.map((m) => <DosPuce slug={m.slug} nom={m.nom} href={`/${m.slug}/`} />)}</ul>
-            {lycee.bientot.length > 0 && <p class="dos-k">Bientôt : appuie sur « Je le veux », la plus réclamée ouvre en premier</p>}
-            {lycee.bientot.length > 0 && <ul class="dos-puces">{lycee.bientot.map((m) => <DosPuce slug={m.slug} nom={m.nom} />)}</ul>}
+            <p class="dos-k">Bientôt : appuie sur « Je le veux », la plus réclamée ouvre en premier</p>
+            <ul class="dos-puces">
+              {Object.entries(OPTIONS_FERMEES).map(([k, o]) => <DosPuce slug={k} forme={k === 'snt' ? 'nsi' : k === 'ens-scientifique' ? 'physique' : 'maths'} nom={o.nom} reclamer={k} />)}
+              {lycee.bientot.map((m) => <DosPuce slug={m.slug} nom={m.nom} />)}
+            </ul>
             <h3 class="dos-k">Tronc commun</h3>
             {troncActives.length > 0 && <ul class="dos-affiches">{troncActives.map((m, i) => <DosPoster slug={m.slug} nom={m.nom} i={i} texte={texte(m, NIV_LYCEE, (m.niveaux ?? TOUS).includes('terminale') ? 'de la seconde à la terminale' : 'en seconde et en première')} />)}</ul>}
             <ul class="dos-puces">

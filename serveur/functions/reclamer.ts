@@ -4,9 +4,9 @@
 // La matière la plus réclamée est ouverte en premier (compteurs visibles aussi dans /admin).
 import type { Config, Context } from '../lib/outils';
 import { store, json, erreur, empreinte, limiter } from '../lib/outils';
-import { MATIERES } from '../../src/data/site';
+import { reclamables } from '../../src/data/site';
 
-const FERMEES = new Set(MATIERES.filter((m) => m.ferme).map((m) => m.slug));
+const FERMEES = new Set(Object.keys(reclamables()));
 const CLE = 'reclamer/compteurs';
 
 export default async (req: Request, ctx: Context) => {

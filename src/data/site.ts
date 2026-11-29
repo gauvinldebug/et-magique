@@ -154,6 +154,21 @@ export const FERMEES = new Set<string>([
   'si', 'llcer', 'hlp', 'latin',
   'espagnol', 'allemand', 'technologie', 'arts', 'musique',
 ]);
+// Options et niveaux fermés à l'intérieur des matières ouvertes : id réclamable -> nom et niveaux (matiere/niveau).
+export const OPTIONS_FERMEES: Record<string, { nom: string; niveaux: string[] }> = {
+  'maths-expertes': { nom: 'Maths expertes', niveaux: ['maths/maths-expertes'] },
+  'maths-complementaires': { nom: 'Maths complémentaires', niveaux: ['maths/maths-complementaires'] },
+  'ens-scientifique': { nom: 'Enseignement scientifique', niveaux: ['maths', 'physique', 'svt'].flatMap((m) => [`${m}/ens-scientifique-premiere`, `${m}/ens-scientifique-terminale`]) },
+  snt: { nom: 'SNT', niveaux: ['nsi/seconde'] },
+};
+const NIVEAUX_FERMES = new Set(Object.values(OPTIONS_FERMEES).flatMap((o) => o.niveaux));
+/** Un niveau fermé d'une matière ouverte (« maths/maths-expertes »). */
+export const niveauFerme = (matiere: string, niveau: string) => NIVEAUX_FERMES.has(`${matiere}/${niveau}`);
+/** Tout ce qu'un élève peut réclamer : matières fermées et options fermées, id -> nom. */
+export const reclamables = (): Record<string, string> => ({
+  ...Object.fromEntries(MATIERES.filter((m) => m.ferme).map((m) => [m.slug, m.nom])),
+  ...Object.fromEntries(Object.entries(OPTIONS_FERMEES).map(([k, o]) => [k, o.nom])),
+});
 for (const m of MATIERES) {
   if ((m.voie && VOIES_FERMEES.has(m.voie)) || FERMEES.has(m.slug)) { m.ferme = true; m.active = false; }
 }
@@ -200,7 +215,7 @@ export const niveau = (slug: string) => NIVEAUX.find((n) => n.slug === slug);
 /** Les niveaux d'une matière, avec ses sous-titres propres (6e : « sciences et technologie » en physique-chimie). */
 export const niveauxDe = (slug: string): Niveau[] => {
   const m = matiere(slug);
-  return NIVEAUX.filter((n) => (m?.niveaux ? m.niveaux.includes(n.slug) : n.slug !== 'oeuvres-bac')).map((n) =>
+  return NIVEAUX.filter((n) => (m?.niveaux ? m.niveaux.includes(n.slug) : n.slug !== 'oeuvres-bac') && !niveauFerme(slug, n.slug)).map((n) =>
     m?.sousTitres?.[n.slug] ? { ...n, sousTitre: m.sousTitres[n.slug] } : n,
   );
 };
