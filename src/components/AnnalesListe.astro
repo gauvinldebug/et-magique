@@ -1,0 +1,42 @@
+---
+// Liste d'annales en liens (matières autres que les maths), classée par année.
+import Bandeau from './Bandeau.astro';
+import type { AnnalesMatiere } from '../lib/annales-autres';
+interface Props { nom: string; annales: AnnalesMatiere }
+const { nom, annales } = Astro.props;
+const annees = [...new Set(annales.sujets.map((s) => s.annee))];
+---
+<Bandeau teinte="violet">
+  <h1>Annales de {nom.toLowerCase()}</h1>
+  <p>{annales.intro} Entraîne-toi en conditions réelles, puis compare avec le corrigé.</p>
+</Bandeau>
+
+{annees.map((a) => (
+  <section class="annee">
+    <h2>Session {a}</h2>
+    <ul class="sujets">
+      {annales.sujets.filter((s) => s.annee === a).map((s) => (
+        <li>
+          <div class="sj-titre"><b>{s.examen} {a}</b><span class="sj-lieu">{s.titre}</span></div>
+          <div class="sj-liens">
+            <a class="btn ghost" href={s.sujet} target="_blank" rel="noopener" data-umami-event="annale-sujet">Sujet <span aria-hidden="true">↗</span></a>
+            {s.corrige && <a class="btn ghost" href={s.corrige} target="_blank" rel="noopener" data-umami-event="annale-corrige">Corrigé <span aria-hidden="true">↗</span></a>}
+          </div>
+        </li>
+      ))}
+    </ul>
+  </section>
+))}
+
+<p class="aide">Sujets officiels et corrigés hébergés par {annales.sources.map((src, i) => <>{i > 0 && ', '}<a href={src.page} target="_blank" rel="noopener">{src.nom}</a></>)}. Les corrigés ne sont pas des corrigés officiels : ils proposent une façon de répondre.</p>
+<p class="aide">Il te manque un sujet ? <a href="/demandes/">Demande-le.</a></p>
+
+<style>
+  .annee { display: grid; gap: 20px; }
+  .sujets { list-style: none; margin: 0; padding: 0; display: grid; }
+  .sujets li { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; justify-content: space-between; padding: 10px 0 9px; border-bottom: 1px dashed var(--trait); }
+  .sj-titre { display: grid; gap: 4px; min-width: 0; }
+  .sj-lieu { font-size: .86rem; color: var(--encre-2); }
+  .sj-liens { display: flex; gap: 8px; }
+  .sj-liens .btn { padding: 6px 12px; }
+</style>

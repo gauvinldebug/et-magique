@@ -1,0 +1,499 @@
+{
+ "philosophie": {
+  "intro": "Les sujets de philosophie du bac général, session de métropole, avec un corrigé quand il existe.",
+  "sources": [
+   {
+    "nom": "sujetdebac.fr",
+    "page": "https://www.sujetdebac.fr/annales/"
+   }
+  ],
+  "sujets": [
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Métropole",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/philosophie-2022-metropole-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Métropole",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/philosophie-2023-metropole-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/philosophie-2023-metropole-corrige.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Métropole",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/philosophie-2024-metropole-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/philosophie-2024-metropole-corrige.pdf"
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Métropole",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/philosophie-2025-metropole-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2025/philosophie-2025-metropole-corrige.pdf"
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Métropole",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/philosophie-2026-metropole-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2026/philosophie-2026-metropole-corrige.pdf"
+   }
+  ]
+ },
+ "francais": {
+  "intro": "Les sujets de l'épreuve anticipée de français (voie générale), session de métropole, avec un corrigé quand il existe.",
+  "sources": [
+   {
+    "nom": "sujetdebac.fr",
+    "page": "https://www.sujetdebac.fr/annales/"
+   }
+  ],
+  "sujets": [
+   {
+    "annee": 2022,
+    "examen": "Bac de français",
+    "titre": "Métropole",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/francais-premiere-2022-metropole-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2022/francais-premiere-2022-metropole-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac de français",
+    "titre": "Métropole",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/francais-premiere-2023-metropole-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/francais-premiere-2023-metropole-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac de français",
+    "titre": "Métropole",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/francais-premiere-2024-metropole-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/francais-premiere-2024-metropole-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac de français",
+    "titre": "Métropole",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/francais-premiere-2025-metropole-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2025/francais-premiere-2025-metropole-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac de français",
+    "titre": "Métropole",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/francais-premiere-2026-metropole-sujet-officiel.pdf",
+    "corrige": null
+   }
+  ]
+ },
+ "ses": {
+  "intro": "Les sujets de spécialité SES du bac, session de métropole (jour 1 et jour 2), avec un corrigé quand il existe.",
+  "sources": [
+   {
+    "nom": "sujetdebac.fr",
+    "page": "https://www.sujetdebac.fr/annales/"
+   }
+  ],
+  "sujets": [
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-eco-sociales-2022-metropole-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-eco-sociales-2022-metropole-1-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-eco-sociales-2022-metropole-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-eco-sociales-2022-metropole-2-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-eco-sociales-2023-metropole-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-eco-sociales-2023-metropole-1-corrige.pdf"
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-eco-sociales-2023-metropole-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-eco-sociales-2023-metropole-2-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-metropole-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-metropole-1-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-metropole-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-metropole-2-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-sciences-eco-sociales-2025-metropole-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-sciences-eco-sociales-2025-metropole-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-eco-sociales-2026-metropole-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-eco-sociales-2026-metropole-2-sujet-officiel.pdf",
+    "corrige": null
+   }
+  ]
+ },
+ "hggsp": {
+  "intro": "Les sujets de spécialité HGGSP du bac, session de métropole (jour 1 et jour 2).",
+  "sources": [
+   {
+    "nom": "sujetdebac.fr",
+    "page": "https://www.sujetdebac.fr/annales/"
+   }
+  ],
+  "sujets": [
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-hg-geopolitique-sciences-po-2022-metropole-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-hg-geopolitique-sciences-po-2022-metropole-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-hg-geopolitique-sciences-po-2023-metropole-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-hg-geopolitique-sciences-po-2023-metropole-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-hg-geopolitique-sciences-po-2024-metropole-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-hg-geopolitique-sciences-po-2024-metropole-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-hg-geopolitique-sciences-po-2025-metropole-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-hg-geopolitique-sciences-po-2025-metropole-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-hg-geopolitique-sciences-po-2026-metropole-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-hg-geopolitique-sciences-po-2026-metropole-2-sujet-officiel.pdf",
+    "corrige": null
+   }
+  ]
+ },
+ "physique": {
+  "intro": "Les sujets de spécialité physique-chimie du bac, session de métropole (jour 1 et jour 2), avec un corrigé quand il existe.",
+  "sources": [
+   {
+    "nom": "sujetdebac.fr",
+    "page": "https://www.sujetdebac.fr/annales/"
+   }
+  ],
+  "sujets": [
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-physique-chimie-2022-metropole-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2022/spe-physique-chimie-2022-metropole-1-corrige.pdf"
+   },
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-physique-chimie-2022-metropole-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2022/spe-physique-chimie-2022-metropole-2-corrige.pdf"
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-physique-chimie-2023-metropole-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/spe-physique-chimie-2023-metropole-1-corrige.pdf"
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-physique-chimie-2023-metropole-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/spe-physique-chimie-2023-metropole-2-corrige.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-metropole-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-metropole-1-corrige.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-metropole-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-metropole-2-corrige.pdf"
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-physique-chimie-2025-metropole-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2025/spe-physique-chimie-2025-metropole-1-corrige.pdf"
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-physique-chimie-2025-metropole-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2025/spe-physique-chimie-2025-metropole-2-corrige.pdf"
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-physique-chimie-2026-metropole-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-physique-chimie-2026-metropole-2-sujet-officiel.pdf",
+    "corrige": null
+   }
+  ]
+ },
+ "svt": {
+  "intro": "Les sujets de spécialité SVT du bac, session de métropole (jour 1 et jour 2), avec leur corrigé.",
+  "sources": [
+   {
+    "nom": "sujetdebac.fr",
+    "page": "https://www.sujetdebac.fr/annales/"
+   }
+  ],
+  "sujets": [
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-vie-terre-2022-metropole-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-vie-terre-2022-metropole-1-corrige.pdf"
+   },
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-vie-terre-2022-metropole-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-vie-terre-2022-metropole-2-corrige.pdf"
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-vie-terre-2023-metropole-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-vie-terre-2023-metropole-1-corrige.pdf"
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-vie-terre-2023-metropole-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-vie-terre-2023-metropole-2-corrige.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-vie-terre-2024-metropole-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-vie-terre-2024-metropole-1-corrige.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-vie-terre-2024-metropole-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-vie-terre-2024-metropole-2-corrige.pdf"
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-sciences-vie-terre-2025-metropole-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2025/spe-sciences-vie-terre-2025-metropole-1-corrige.pdf"
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-sciences-vie-terre-2025-metropole-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2025/spe-sciences-vie-terre-2025-metropole-2-corrige.pdf"
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-vie-terre-2026-metropole-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-vie-terre-2026-metropole-1-corrige.pdf"
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-vie-terre-2026-metropole-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-vie-terre-2026-metropole-2-corrige.pdf"
+   }
+  ]
+ },
+ "nsi": {
+  "intro": "Les sujets de spécialité NSI du bac, session de métropole (jour 1 et jour 2).",
+  "sources": [
+   {
+    "nom": "sujetdebac.fr",
+    "page": "https://www.sujetdebac.fr/annales/"
+   }
+  ],
+  "sujets": [
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-numerique-informatique-2022-metropole-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-numerique-informatique-2022-metropole-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-numerique-informatique-2023-metropole-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-numerique-informatique-2023-metropole-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-numerique-informatique-2024-metropole-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-numerique-informatique-2024-metropole-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-numerique-informatique-2025-metropole-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-numerique-informatique-2025-metropole-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-numerique-informatique-2026-metropole-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-numerique-informatique-2026-metropole-2-sujet-officiel.pdf",
+    "corrige": null
+   }
+  ]
+ }
+}
