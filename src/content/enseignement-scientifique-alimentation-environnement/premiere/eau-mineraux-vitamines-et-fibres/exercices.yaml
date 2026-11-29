@@ -1,0 +1,79 @@
+exercices:
+- titre: Associer nutriment et aliment
+  difficulte: 1
+  type: application
+  enonce: 'Donne une bonne source de : a) calcium ; b) fer bien absorbé ; c) vitamine C ; d) vitamine D ; e) fibres.'
+  indice: Aliments courants.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Produits laitiers.
+  - type: methode
+    titre: b
+    texte: Viande rouge, boudin.
+  - type: methode
+    titre: c
+    texte: Kiwi, agrumes, poivron cru.
+  - type: methode
+    titre: d
+    texte: Poissons gras (sardine, saumon).
+  - type: methode
+    titre: e
+    texte: Légumineuses, céréales complètes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Laitages, viande rouge, kiwi, poissons gras, légumineuses.</mark>
+- titre: Calculer un apport en sel
+  difficulte: 2
+  type: methode
+  enonce: Un repas contient 2 tranches de jambon (0,9 g de sel chacune), 40 g de pain (0,5 g de sel), un plat cuisiné (2,1 g de sel) et 30 g de fromage (0,5 g de sel). Calcule l'apport en sel et compare à la recommandation de 5 g par jour.
+  indice: Additionne.
+  etapes:
+  - type: calcul
+    titre: Jambon
+    texte: 2 × 0,9 = 1,8 g.
+  - type: calcul
+    titre: Total
+    texte: 1,8 + 0,5 + 2,1 + 0,5 = 4,9 g.
+  - type: methode
+    titre: Comparaison
+    texte: Un seul repas apporte presque toute la quantité conseillée pour la journée.
+  - type: conc
+    titre: Réponse
+    texte: <mark>4,9 g de sel, soit presque les 5 g recommandés par jour.</mark>
+- titre: Préserver la vitamine C
+  difficulte: 2
+  type: bac
+  enonce: Propose quatre consignes pour préserver la vitamine C d'une jardinière de légumes servie en restauration collective.
+  indice: Lavage, taille, cuisson, service.
+  etapes:
+  - type: methode
+    titre: Lavage
+    texte: Laver les légumes entiers, rapidement, sans trempage.
+  - type: methode
+    titre: Taille
+    texte: Tailler au dernier moment.
+  - type: methode
+    titre: Cuisson
+    texte: Cuisson courte à la vapeur ou dans peu d'eau.
+  - type: methode
+    titre: Service
+    texte: Cuire par petites fournées pour limiter le maintien au chaud.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Lavage entier, taille tardive, cuisson courte, service rapide.</mark>
+- titre: Les épinards et le fer
+  difficulte: 1
+  type: piege
+  enonce: Un élève affirme que les épinards sont la meilleure source de fer. Nuance.
+  indice: Absorption.
+  etapes:
+  - type: methode
+    titre: Teneur
+    texte: Les épinards contiennent du fer, mais moins qu'on ne l'a longtemps cru.
+  - type: methode
+    titre: Absorption
+    texte: Le fer végétal est moins bien absorbé que celui de la viande ; la vitamine C améliore son absorption.
+  - type: conc
+    titre: Nuance
+    texte: <mark>Viande rouge et boudin apportent un fer mieux absorbé ; côté végétal, on associe légumineuses et vitamine C.</mark>

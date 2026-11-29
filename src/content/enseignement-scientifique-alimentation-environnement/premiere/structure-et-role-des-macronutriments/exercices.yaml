@@ -1,0 +1,73 @@
+exercices:
+- titre: Associer monomère et polymère
+  difficulte: 1
+  type: application
+  enonce: 'Donne le monomère de : a) l''amidon ; b) une protéine ; c) et les constituants d''un triglycéride.'
+  indice: Perles du collier.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Glucose.
+  - type: methode
+    titre: b
+    texte: Acides aminés.
+  - type: methode
+    titre: c
+    texte: Glycérol et trois acides gras.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Glucose, acides aminés, glycérol et acides gras.</mark>
+- titre: Calculer l'énergie
+  difficulte: 2
+  type: methode
+  enonce: Une portion de pâtes à la carbonara apporte 60 g de glucides, 22 g de lipides et 20 g de protéines. Calcule son apport en kilocalories.
+  indice: 4, 9, 4 kcal/g.
+  etapes:
+  - type: calcul
+    titre: Glucides
+    texte: 60 × 4 = 240 kcal.
+  - type: calcul
+    titre: Lipides
+    texte: 22 × 9 = 198 kcal.
+  - type: calcul
+    titre: Protéines
+    texte: 20 × 4 = 80 kcal.
+  - type: calcul
+    titre: Total
+    texte: 240 + 198 + 80 = 518 kcal.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La portion apporte environ 518 kcal.</mark>
+- titre: Expliquer la coagulation
+  difficulte: 2
+  type: bac
+  enonce: Explique, à l'échelle des molécules, pourquoi un blanc d'œuf transparent devient blanc et ferme à la cuisson.
+  indice: Interactions faibles.
+  etapes:
+  - type: methode
+    titre: Avant
+    texte: Les protéines du blanc sont repliées grâce à des interactions faibles.
+  - type: methode
+    titre: Chaleur
+    texte: 'La chaleur casse ces interactions : les protéines se déroulent (dénaturation).'
+  - type: methode
+    titre: Après
+    texte: 'Les chaînes déroulées se lient entre elles et emprisonnent l''eau : le blanc se fige et devient opaque.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La dénaturation puis la coagulation des protéines changent l'aspect et la texture.</mark>
+- titre: Le sucre caché
+  difficulte: 1
+  type: piege
+  enonce: Un élève affirme qu'une assiette de riz « ne contient pas de sucre ». Nuance.
+  indice: Amidon.
+  etapes:
+  - type: methode
+    titre: Composition
+    texte: Le riz contient surtout de l'amidon, un glucide complexe.
+  - type: methode
+    titre: Digestion
+    texte: L'amidon est découpé en glucose dans l'intestin.
+  - type: conc
+    titre: Nuance
+    texte: <mark>Le riz n'a pas de goût sucré, mais il apporte beaucoup de glucides qui deviennent du glucose.</mark>

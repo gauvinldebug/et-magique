@@ -1,0 +1,76 @@
+exercices:
+- titre: Classer les dangers
+  difficulte: 1
+  type: application
+  enonce: 'Classe : a) farine en suspension dans l''air ; b) huile de friture à 175 °C ; c) détartrant acide ; d) linge souillé des chambres.'
+  indice: Physique, chimique, biologique.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Biologique (allergène respiratoire).
+  - type: methode
+    titre: b
+    texte: Physique (chaleur).
+  - type: methode
+    titre: c
+    texte: Chimique.
+  - type: methode
+    titre: d
+    texte: Biologique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Biologique, physique, chimique, biologique.</mark>
+- titre: Accident ou maladie
+  difficulte: 1
+  type: methode
+  enonce: 'Classe : a) une serveuse glisse et se fracture le poignet ; b) un pâtissier développe un asthme après dix ans de métier ; c) une femme de chambre souffre d''une tendinite de l''épaule qui s''aggrave depuis des mois.'
+  indice: Soudain ou répété.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Accident du travail.
+  - type: methode
+    titre: b
+    texte: Maladie professionnelle.
+  - type: methode
+    titre: c
+    texte: Maladie professionnelle (TMS).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Accident, maladie professionnelle, maladie professionnelle.</mark>
+- titre: Analyser une situation
+  difficulte: 2
+  type: bac
+  enonce: Un commis utilise une trancheuse sans protège-lame pour aller plus vite. Décris danger, situation exposante, dommage et deux mesures de prévention.
+  indice: Démarche complète.
+  etapes:
+  - type: methode
+    titre: Danger
+    texte: Lame rotative tranchante.
+  - type: methode
+    titre: Situation
+    texte: Main proche de la lame, protecteur retiré.
+  - type: methode
+    titre: Dommage
+    texte: Coupure grave, voire amputation.
+  - type: methode
+    titre: Prévention
+    texte: Remettre le protecteur et utiliser le poussoir ; former le commis et interdire le retrait des protections.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Protection collective d'abord (protège-lame, poussoir), puis formation.</mark>
+- titre: Le gant comme solution
+  difficulte: 1
+  type: piege
+  enonce: 'Un gérant dit : « Il suffit de donner des gants à tout le monde. » Corrige.'
+  indice: Ordre de la prévention.
+  etapes:
+  - type: methode
+    titre: Principe
+    texte: On cherche d'abord à éviter le danger ou à le réduire à la source.
+  - type: methode
+    titre: Ensuite
+    texte: Protection collective, puis individuelle, puis formation.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les gants complètent la prévention, ils ne la remplacent pas.</mark>

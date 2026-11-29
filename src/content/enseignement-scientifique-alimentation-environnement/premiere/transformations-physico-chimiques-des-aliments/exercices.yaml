@@ -1,0 +1,73 @@
+exercices:
+- titre: Nommer le changement d'état
+  difficulte: 1
+  type: application
+  enonce: 'Nomme : a) le beurre qui fond dans la poêle ; b) la buée sur le couvercle ; c) une sauce qui réduit ; d) un sorbet qui prend au congélateur.'
+  indice: États de la matière.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Fusion.
+  - type: methode
+    titre: b
+    texte: Condensation.
+  - type: methode
+    titre: c
+    texte: Vaporisation.
+  - type: methode
+    titre: d
+    texte: Solidification.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Fusion, condensation, vaporisation, solidification.</mark>
+- titre: Gain de temps à l'autocuiseur
+  difficulte: 2
+  type: methode
+  enonce: Un pot-au-feu cuit 3 h 30 en marmite. À l'autocuiseur, on admet que le temps est divisé par 3. Calcule le nouveau temps et le gain en minutes.
+  indice: Convertir en minutes.
+  etapes:
+  - type: calcul
+    titre: Temps initial
+    texte: 3 h 30 = 210 minutes.
+  - type: calcul
+    titre: Autocuiseur
+    texte: 210 / 3 = 70 minutes.
+  - type: calcul
+    titre: Gain
+    texte: 210 − 70 = 140 minutes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 1 h 10 de cuisson, soit 2 h 20 de gagnées.</mark>
+- titre: Expliquer une mayonnaise
+  difficulte: 2
+  type: bac
+  enonce: Explique, à l'échelle des molécules, pourquoi la mayonnaise est stable alors que l'huile et le vinaigre se séparent.
+  indice: Tensioactif, micelles.
+  etapes:
+  - type: methode
+    titre: Fouettage
+    texte: Le fouet fragmente l'huile en fines gouttelettes dans la phase aqueuse (jaune, vinaigre, moutarde).
+  - type: methode
+    titre: Tensioactifs
+    texte: 'La lécithine et des protéines du jaune entourent chaque gouttelette : partie hydrophobe dans l''huile, partie hydrophile dans l''eau.'
+  - type: methode
+    titre: Stabilité
+    texte: Ces micelles empêchent les gouttelettes de se regrouper.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les tensioactifs du jaune forment des micelles qui stabilisent l'émulsion.</mark>
+- titre: Les pâtes en montagne
+  difficulte: 2
+  type: piege
+  enonce: Dans un refuge à 3 000 m, un cuisinier s'étonne que ses pâtes mettent plus longtemps à cuire alors que l'eau bout. Explique.
+  indice: Pression et ébullition.
+  etapes:
+  - type: methode
+    titre: Pression
+    texte: En altitude, la pression atmosphérique est plus faible.
+  - type: methode
+    titre: Ébullition
+    texte: L'eau bout vers 90 °C au lieu de 100 °C.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''eau bout, mais à une température plus basse : la cuisson est plus lente.</mark>'

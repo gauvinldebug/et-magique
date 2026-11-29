@@ -1,0 +1,37 @@
+questions:
+- question: Anisakis se trouve dans…
+  choix:
+  - les poissons de mer
+  - les légumes cuits
+  - le lait pasteurisé
+  - le pain
+  bonne: 0
+  explication: Parasite.
+  revoir: cours
+- question: Le toxoplasme est surtout dangereux pour…
+  choix:
+  - la femme enceinte et le fœtus
+  - les sportifs
+  - les cuisiniers
+  - personne
+  bonne: 0
+  explication: Population à risque.
+  revoir: cours
+- question: Pour servir un poisson cru, il faut…
+  choix:
+  - une congélation préalable suffisante
+  - un rinçage à l'eau froide
+  - un salage léger
+  - rien de particulier
+  bonne: 0
+  explication: Réglementation.
+  revoir: cours
+- question: La trichine se transmet surtout par…
+  choix:
+  - le porc, le sanglier ou le cheval peu cuits
+  - les fruits
+  - le lait
+  - les œufs
+  bonne: 0
+  explication: Aliment.
+  revoir: cours

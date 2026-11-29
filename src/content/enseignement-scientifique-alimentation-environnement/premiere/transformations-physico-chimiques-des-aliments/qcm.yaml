@@ -1,0 +1,37 @@
+questions:
+- question: Dans un autocuiseur, l'eau bout vers…
+  choix:
+  - 120 °C
+  - 80 °C
+  - 100 °C
+  - 200 °C
+  bonne: 0
+  explication: Pression.
+  revoir: cours
+- question: La lyophilisation utilise…
+  choix:
+  - la sublimation
+  - la fusion
+  - la condensation
+  - la caramélisation
+  bonne: 0
+  explication: Changement d'état.
+  revoir: cours
+- question: Une micelle est…
+  choix:
+  - une gouttelette de graisse entourée de tensioactifs
+  - une bulle d'air
+  - un cristal de sucre
+  - une protéine coagulée
+  bonne: 0
+  explication: Émulsion.
+  revoir: cours
+- question: La réaction de Maillard demande…
+  choix:
+  - des sucres et des acides aminés à haute température
+  - de l'eau bouillante
+  - du froid
+  - un acide seul
+  bonne: 0
+  explication: Brunissement.
+  revoir: cours

@@ -1,0 +1,70 @@
+exercices:
+- titre: Identifier un suspect
+  difficulte: 1
+  type: application
+  enonce: 'Quel micro-organisme suspecter : a) vomissements violents 2 h après un buffet de pâtisseries ; b) fièvre et diarrhée le lendemain d''un tiramisu maison aux œufs crus ; c) diarrhées 12 h après un bœuf bourguignon refroidi lentement ?'
+  indice: Incubation et aliment.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Staphylococcus aureus (toxine).
+  - type: methode
+    titre: b
+    texte: Salmonella.
+  - type: methode
+    titre: c
+    texte: Clostridium perfringens.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Staphylocoque, salmonelle, Clostridium perfringens.</mark>
+- titre: Taux d'atteinte
+  difficulte: 2
+  type: methode
+  enonce: Lors d'un repas de 180 personnes, 54 tombent malades. Parmi les 120 personnes qui ont mangé la mayonnaise, 51 sont malades ; parmi les 60 qui n'en ont pas mangé, 3 sont malades. Calcule les taux d'atteinte et conclus.
+  indice: Malades / exposés.
+  etapes:
+  - type: calcul
+    titre: Global
+    texte: 54 / 180 = 30 %.
+  - type: calcul
+    titre: Mayonnaise
+    texte: 51 / 120 = 42,5 %.
+  - type: calcul
+    titre: Sans mayonnaise
+    texte: 3 / 60 = 5 %.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le taux d''atteinte est bien plus élevé chez ceux qui ont mangé la mayonnaise : elle est fortement suspectée.</mark>'
+- titre: Appliquer les 5M
+  difficulte: 2
+  type: bac
+  enonce: Un hachis parmentier préparé la veille provoque une TIAC à Clostridium perfringens. Propose une cause possible pour trois des 5M.
+  indice: Refroidissement, matériel, personnel.
+  etapes:
+  - type: methode
+    titre: Méthode
+    texte: Refroidissement à température ambiante au lieu de la cellule.
+  - type: methode
+    titre: Matériel
+    texte: Cellule de refroidissement en panne ou surchargée.
+  - type: methode
+    titre: Main-d'œuvre
+    texte: Personnel non formé aux règles de la liaison froide.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La cause la plus probable est un refroidissement trop lent, à corriger par la cellule et la formation.</mark>
+- titre: La cuisson qui sauve tout
+  difficulte: 2
+  type: piege
+  enonce: 'Un cuisinier affirme : « Si je réchauffe bien ce plat, il n''y a plus aucun risque. » Nuance.'
+  indice: Toxines et spores.
+  etapes:
+  - type: methode
+    titre: Toxines
+    texte: La toxine de Staphylococcus aureus résiste à la chaleur.
+  - type: methode
+    titre: Spores
+    texte: Les spores de Clostridium résistent aussi à la cuisson et germent si le refroidissement est lent.
+  - type: conc
+    titre: Nuance
+    texte: <mark>La cuisson ne rattrape pas une mauvaise hygiène ou un mauvais refroidissement.</mark>

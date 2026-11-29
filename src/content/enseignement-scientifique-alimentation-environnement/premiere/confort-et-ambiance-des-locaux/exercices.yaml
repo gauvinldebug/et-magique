@@ -1,0 +1,67 @@
+exercices:
+- titre: Nommer le paramètre
+  difficulte: 1
+  type: application
+  enonce: 'Quel paramètre est en cause : a) les clients ont la gorge sèche dans les chambres en hiver ; b) on ne s''entend plus parler en salle ; c) les commis plissent les yeux au poste de découpe ?'
+  indice: Hygrométrie, son, lumière.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Hygrométrie trop basse.
+  - type: methode
+    titre: b
+    texte: Intensité sonore trop élevée.
+  - type: methode
+    titre: c
+    texte: Éclairement insuffisant.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Hygrométrie, intensité sonore, éclairement.</mark>
+- titre: Additionner des sources sonores
+  difficulte: 2
+  type: methode
+  enonce: Un lave-vaisselle produit 80 dB. On en installe un second identique à côté. Sachant que doubler l'énergie sonore ajoute 3 dB, quel est le niveau obtenu ? Que doit faire l'employeur ?
+  indice: Échelle logarithmique.
+  etapes:
+  - type: calcul
+    titre: Niveau
+    texte: 80 + 3 = 83 dB.
+  - type: methode
+    titre: Seuil
+    texte: Au-dessus de 80 dB, l'employeur doit informer et fournir des protecteurs auditifs ; à 85 dB, leur port devient obligatoire.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Environ 83 dB : protecteurs à disposition et actions de réduction du bruit.</mark>'
+- titre: Améliorer une salle
+  difficulte: 2
+  type: bac
+  enonce: Une salle de restaurant au plafond en béton et au sol carrelé est très bruyante. Propose trois aménagements et justifie.
+  indice: Absorber les sons.
+  etapes:
+  - type: methode
+    titre: Plafond
+    texte: Panneaux ou dalles acoustiques absorbantes.
+  - type: methode
+    titre: Murs et sol
+    texte: Tentures, banquettes en tissu, tapis sous certaines zones.
+  - type: methode
+    titre: Organisation
+    texte: Séparer la salle de la plonge et du passe.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Des matériaux absorbants et une séparation des zones bruyantes réduisent le bruit.</mark>
+- titre: L'odeur qui alerte
+  difficulte: 1
+  type: piege
+  enonce: 'Un commis affirme : « S''il y avait une fuite dangereuse, on la sentirait. » Corrige à propos du monoxyde de carbone.'
+  indice: Gaz inodore.
+  etapes:
+  - type: methode
+    titre: Propriété
+    texte: Le monoxyde de carbone est incolore et inodore.
+  - type: methode
+    titre: Prévention
+    texte: Entretien des appareils à gaz, ventilation, détecteur de monoxyde de carbone.
+  - type: conc
+    titre: Correction
+    texte: '<mark>On ne sent pas le monoxyde de carbone : il faut des appareils entretenus, une ventilation et un détecteur.</mark>'
