@@ -74,7 +74,7 @@ const groupes = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycl
   </div>
 
   {m && (
-    <div class="mega" id="mega" hidden>
+    <div class="mega" id="mega" hidden style={`--fond:${AFFICHES[m.slug]?.fond ?? 'var(--bleu)'};--txt:${AFFICHES[m.slug]?.txt ?? '#fff'}`}>
       <div class="wrap">
         <div class="tabs-lvl" role="tablist" aria-label="Niveaux">
           {groupes.map((g) => (
@@ -88,18 +88,23 @@ const groupes = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycl
         </div>
         {NIV.map((n) => (
           <div class="mega-list" role="tabpanel" id={`lp-${n.slug}`} aria-labelledby={`lv-${n.slug}`} hidden={n.slug !== niveauOuvert}>
-            <a class="k" href={`${base}/${n.slug}/`} style="text-decoration:none">{n.nom}{n.sousTitre ? ` · ${n.sousTitre}` : ''} ›</a>
+            <a class="mega-tete" href={`${base}/${n.slug}/`}>
+              <b>{n.nom}</b>
+              {n.sousTitre && <small>{n.sousTitre}</small>}
+              <span>{menu[n.slug].filter((c) => c.dispo).length} chapitres en ligne · voir la classe <i aria-hidden="true">→</i></span>
+            </a>
             <ul>
               {menu[n.slug].map((c, i) => (
                 <li class={c.dispo ? 'dispo' : 'later'}>
                   {c.dispo ? (
-                    <a href={`${base}/${n.slug}/${c.slug}/`}><span class="ch">{i + 1}</span>{c.titre}{c.nouveau ? <span class="badge">Nouveau</span> : c.video ? <span class="badge gris">Vidéo</span> : null}</a>
+                    <a href={`${base}/${n.slug}/${c.slug}/`}><span class="ch">{String(i + 1).padStart(2, '0')}</span>{c.titre}{c.nouveau ? <span class="badge">Nouveau</span> : c.video ? <span class="badge gris">Vidéo</span> : null}</a>
                   ) : (
-                    <span><span class="ch">{i + 1}</span>{c.titre}</span>
+                    <span><span class="ch">{String(i + 1).padStart(2, '0')}</span>{c.titre}<span class="badge gris">Bientôt</span></span>
                   )}
                 </li>
               ))}
             </ul>
+            <svg class="mega-deco" viewBox="0 0 120 70" aria-hidden="true"><circle cx="34" cy="36" r="30" fill="#F2E94E" /><polygon points="62,70 86,24 110,70" fill="#FF7AA8" /></svg>
           </div>
         ))}
       </div>
