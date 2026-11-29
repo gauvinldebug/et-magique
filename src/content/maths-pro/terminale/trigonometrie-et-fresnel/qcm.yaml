@@ -1,0 +1,37 @@
+questions:
+- question: 'Pour u(t) = 5 sin(100πt), la fréquence vaut :'
+  choix:
+  - 50 Hz
+  - 100 Hz
+  - 100π Hz
+  - 5 Hz
+  bonne: 0
+  explication: f = ω/(2π).
+  revoir: cours
+- question: 'Sur ]−π ; π], l''équation cos x = 0 a pour solutions :'
+  choix:
+  - π/2 et −π/2
+  - 0 et π
+  - π/2 seulement
+  - aucune
+  bonne: 0
+  explication: Points d'abscisse 0 du cercle.
+  revoir: cours
+- question: 'Le vecteur de Fresnel de 4 sin(ωt + π/2) a pour coordonnées :'
+  choix:
+  - (0 ; 4)
+  - (4 ; 0)
+  - (4 ; 4)
+  - (0 ; π/2)
+  bonne: 0
+  explication: (4 cos π/2 ; 4 sin π/2).
+  revoir: cours
+- question: 'L''équation sin x = 1,2 a sur ]−π ; π] :'
+  choix:
+  - aucune solution
+  - une solution
+  - deux solutions
+  - une infinité de solutions
+  bonne: 0
+  explication: Un sinus reste entre −1 et 1.
+  revoir: cours

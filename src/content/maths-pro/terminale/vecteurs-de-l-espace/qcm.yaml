@@ -1,0 +1,37 @@
+questions:
+- question: 'La norme de u(1 ; 2 ; 2) vaut :'
+  choix:
+  - '3'
+  - '5'
+  - '9'
+  - √5
+  bonne: 0
+  explication: √(1 + 4 + 4) = 3.
+  revoir: cours
+- question: 'Avec A(1 ; 1 ; 1) et B(4 ; 0 ; 3), le vecteur AB a pour coordonnées :'
+  choix:
+  - (3 ; −1 ; 2)
+  - (−3 ; 1 ; −2)
+  - (5 ; 1 ; 4)
+  - (4 ; 0 ; 3)
+  bonne: 0
+  explication: Arrivée moins départ.
+  revoir: cours
+- question: 'u(1 ; −2 ; 3) et v(−2 ; 4 ; −6) sont :'
+  choix:
+  - colinéaires
+  - égaux
+  - de même norme
+  - perpendiculaires
+  bonne: 0
+  explication: v = −2u.
+  revoir: cours
+- question: 'La somme de u(1 ; 0 ; 2) et v(3 ; −1 ; 1) est :'
+  choix:
+  - (4 ; −1 ; 3)
+  - (3 ; 0 ; 2)
+  - (2 ; 1 ; 1)
+  - (4 ; 1 ; 3)
+  bonne: 0
+  explication: On ajoute coordonnée par coordonnée.
+  revoir: cours

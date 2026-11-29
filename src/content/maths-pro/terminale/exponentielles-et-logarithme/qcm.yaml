@@ -1,0 +1,37 @@
+questions:
+- question: 'log(1 000) vaut :'
+  choix:
+  - '3'
+  - 1 000
+  - '10'
+  - '100'
+  bonne: 0
+  explication: 10³ = 1 000.
+  revoir: cours
+- question: 'La solution de 1,05^x = 2 est :'
+  choix:
+  - log(2) / log(1,05)
+  - log(2 / 1,05)
+  - 2 / 1,05
+  - log(2) − log(1,05)
+  bonne: 0
+  explication: On divise les logarithmes.
+  revoir: cours
+- question: 'La fonction x ↦ 0,6^x est :'
+  choix:
+  - décroissante
+  - croissante
+  - constante
+  - négative pour x > 1
+  bonne: 0
+  explication: 0 < q < 1.
+  revoir: cours
+- question: 'log(x) = −2 a pour solution :'
+  choix:
+  - 0,01
+  - −100
+  - '100'
+  - −0,01
+  bonne: 0
+  explication: x = 10⁻².
+  revoir: cours

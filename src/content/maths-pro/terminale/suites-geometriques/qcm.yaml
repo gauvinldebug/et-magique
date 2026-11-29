@@ -1,0 +1,37 @@
+questions:
+- question: 'La suite 3 ; 6 ; 12 ; 24 est géométrique de raison :'
+  choix:
+  - '2'
+  - '3'
+  - '6'
+  - 0,5
+  bonne: 0
+  explication: On multiplie par 2.
+  revoir: cours
+- question: 'Une baisse de 8 % par an correspond à la raison :'
+  choix:
+  - 0,92
+  - 0,08
+  - 1,08
+  - −0,08
+  bonne: 0
+  explication: 1 − 0,08.
+  revoir: cours
+- question: 'Si u0 = 100 et q = 1,1, alors u2 vaut :'
+  choix:
+  - '121'
+  - '120'
+  - '110'
+  - '200'
+  bonne: 0
+  explication: 100 × 1,1².
+  revoir: cours
+- question: 'Une suite géométrique de raison 0,7 et de premier terme 50 est :'
+  choix:
+  - décroissante
+  - croissante
+  - constante
+  - négative
+  bonne: 0
+  explication: 0 < q < 1.
+  revoir: cours

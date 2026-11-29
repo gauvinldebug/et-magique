@@ -1,0 +1,73 @@
+exercices:
+- titre: Calculer un terme
+  difficulte: 1
+  type: application
+  enonce: Une suite géométrique a pour premier terme $u_0 = 1\,200$ et pour raison $q = 0{,}9$. Calcule $u_1$, $u_2$ et $u_6$ (arrondi à l'unité), puis donne son sens de variation.
+  indice: un = u0 × qⁿ.
+  etapes:
+  - type: calcul
+    titre: Premiers termes
+    texte: $u_1 = 1\,080$ ; $u_2 = 972$
+  - type: calcul
+    titre: u6
+    texte: $1\,200 \times 0{,}9^6 \approx 638$
+  - type: methode
+    titre: Variation
+    texte: '$0 < q < 1$ et $u_0 > 0$ : décroissante.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>1 080 ; 972 ; environ 638 ; suite décroissante.</mark>
+- titre: Reconnaître une suite
+  difficulte: 2
+  type: methode
+  enonce: Le prix d'un composant électronique est de 48 € en 2022, 45,60 € en 2023, 43,32 € en 2024. Montre que l'évolution est géométrique, donne le taux et prévois le prix en 2028.
+  indice: Quotients.
+  etapes:
+  - type: calcul
+    titre: Quotients
+    texte: $\dfrac{45{,}60}{48} = 0{,}95$ ; $\dfrac{43{,}32}{45{,}60} = 0{,}95$
+  - type: methode
+    titre: Taux
+    texte: Baisse de 5 % par an.
+  - type: calcul
+    titre: '2028'
+    texte: $48 \times 0{,}95^6 \approx 35{,}29$ €
+  - type: conc
+    titre: Réponse
+    texte: <mark>Baisse de 5 % par an ; environ 35,29 € en 2028.</mark>
+- titre: Additionner les pourcentages
+  difficulte: 2
+  type: piege
+  enonce: 'Un loyer de 700 € augmente de 2 % par an. Un locataire calcule : « En 10 ans, il augmentera de 20 %, soit 840 €. » Corrige.'
+  indice: Multiplie les coefficients.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Additionner les pourcentages successifs.
+  - type: calcul
+    titre: Calcul exact
+    texte: $700 \times 1{,}02^{10} \approx 853{,}30$ €
+  - type: calcul
+    titre: Hausse réelle
+    texte: $1{,}02^{10} \approx 1{,}219$, soit +21,9 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le loyer sera d'environ 853 €, pas 840 €.</mark>
+- titre: Comparer deux évolutions
+  difficulte: 3
+  type: bac
+  enonce: 'Offre A : salaire annuel de 24 000 € la première année, +600 € par an. Offre B : 23 000 € la première année, +4 % par an. On note $a_n$ et $b_n$ le salaire de l''année $n$ ($n \geq 1$). a) Nature des suites. b) Calcule $a_{10}$ et $b_{10}$. c) À partir de quelle année B dépasse-t-elle A (tableur) ?'
+  indice: Arithmétique contre géométrique.
+  etapes:
+  - type: methode
+    titre: a)
+    texte: $(a_n)$ arithmétique de raison 600 ; $(b_n)$ géométrique de raison 1,04.
+  - type: calcul
+    titre: b)
+    texte: $a_{10} = 24\,000 + 9 \times 600 = 29\,400$ € ; $b_{10} = 23\,000 \times 1{,}04^9 \approx 32\,736$ €.
+  - type: calcul
+    titre: c)
+    texte: '$a_3 = 25\,200$, $b_3 \approx 24\,877$ ; $a_4 = 25\,800$, $b_4 \approx 25\,872$ : B dépasse A dès la 4e année.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>B devient meilleure à partir de la 4e année, et l'écart grandit ensuite.</mark>

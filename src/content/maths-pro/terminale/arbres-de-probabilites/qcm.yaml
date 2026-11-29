@@ -1,0 +1,37 @@
+questions:
+- question: 'La probabilité d''un chemin s''obtient en :'
+  choix:
+  - multipliant les probabilités de ses branches
+  - additionnant ses branches
+  - prenant la dernière branche
+  - divisant par 2
+  bonne: 0
+  explication: Règle du produit.
+  revoir: cours
+- question: 'Les branches issues d''un même nœud ont une somme égale à :'
+  choix:
+  - '1'
+  - '0'
+  - 0,5
+  - la probabilité du nœud
+  bonne: 0
+  explication: Elles couvrent tous les cas.
+  revoir: cours
+- question: 'A et B sont indépendants si :'
+  choix:
+  - P(A ∩ B) = P(A) × P(B)
+  - P(A ∩ B) = 0
+  - P(A) = P(B)
+  - P(A ∪ B) = 1
+  bonne: 0
+  explication: Définition.
+  revoir: cours
+- question: 'Si P(A) = 0,5, P_A(B) = 0,2 et P_Ā(B) = 0,4, alors P(B) vaut :'
+  choix:
+  - 0,3
+  - 0,6
+  - 0,1
+  - 0,2
+  bonne: 0
+  explication: 0,1 + 0,2.
+  revoir: cours

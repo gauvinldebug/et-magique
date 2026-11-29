@@ -1,0 +1,70 @@
+exercices:
+- titre: Calculer une valeur acquise
+  difficulte: 1
+  type: application
+  enonce: On place 3 000 € à 2,5 % par an, à intérêts composés, pendant 6 ans. Calcule la valeur acquise et le montant des intérêts.
+  indice: C6 = 3 000 × 1,025⁶.
+  etapes:
+  - type: calcul
+    titre: Valeur acquise
+    texte: $3\,000 \times 1{,}025^6 \approx 3\,479{,}08$ €
+  - type: calcul
+    titre: Intérêts
+    texte: $3\,479{,}08 - 3\,000 = 479{,}08$ €
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 3 479,08 €, dont 479,08 € d'intérêts.</mark>
+- titre: Compléter un tableau
+  difficulte: 2
+  type: methode
+  enonce: 'Un emprunt de 20 000 € à 3 % est remboursé par 4 annuités constantes de 5 380,54 €. Complète les lignes 1 et 2 : capital restant dû, intérêts, amortissement.'
+  indice: Intérêts = capital restant dû × 0,03.
+  etapes:
+  - type: calcul
+    titre: Ligne 1
+    texte: Intérêts $20\,000 \times 0{,}03 = 600$ € ; amortissement $5\,380{,}54 - 600 = 4\,780{,}54$ €.
+  - type: calcul
+    titre: Ligne 2
+    texte: Capital restant dû $20\,000 - 4\,780{,}54 = 15\,219{,}46$ € ; intérêts $\approx 456{,}58$ € ; amortissement $\approx 4\,923{,}96$ €.
+  - type: methode
+    titre: Contrôle
+    texte: L'amortissement augmente chaque année, les intérêts diminuent.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Ligne 1 : 20 000 ; 600 ; 4 780,54. Ligne 2 : 15 219,46 ; 456,58 ; 4 923,96.</mark>'
+- titre: Taux mensuel
+  difficulte: 2
+  type: piege
+  enonce: 'Une banque annonce un taux annuel de 6 %. Un client calcule le taux mensuel équivalent : $6 \div 12 = 0{,}5\ \%$. Corrige et vérifie.'
+  indice: (1 + tm)¹² = 1,06.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Diviser par 12 ignore les intérêts composés.
+  - type: calcul
+    titre: Bon taux
+    texte: $t_m = 1{,}06^{1/12} - 1 \approx 0{,}487\ \%$
+  - type: calcul
+    titre: Vérification
+    texte: '$1{,}005^{12} \approx 1{,}0617$, soit 6,17 % par an : trop.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le taux mensuel équivalent est environ 0,487 %.</mark>
+- titre: Choisir un crédit
+  difficulte: 3
+  type: bac
+  enonce: 'Une entreprise emprunte 30 000 € sur 3 ans au taux annuel de 4 %. Offre 1 : amortissement constant. Offre 2 : annuités constantes. a) Dresse le tableau de l''offre 1 et calcule son coût. b) Calcule l''annuité de l''offre 2 et son coût. c) Quelle offre coûte le moins ? Quelle offre a la première échéance la plus faible ?'
+  indice: 'Amortissement constant : 10 000 € par an.'
+  etapes:
+  - type: calcul
+    titre: a)
+    texte: 'Intérêts : 1 200 ; 800 ; 400. Annuités : 11 200 ; 10 800 ; 10 400. Coût : 2 400 €.'
+  - type: calcul
+    titre: b)
+    texte: $a = 30\,000 \times \dfrac{0{,}04}{1 - 1{,}04^{-3}} \approx 10\,810{,}46$ € ; coût $3 \times 10\,810{,}46 - 30\,000 = 2\,431{,}38$ €.
+  - type: methode
+    titre: c)
+    texte: L'offre 1 coûte 31,38 € de moins ; l'offre 2 a une première échéance plus faible (10 810,46 € contre 11 200 €).
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Offre 1 moins chère ; offre 2 plus douce pour la trésorerie au début.</mark>

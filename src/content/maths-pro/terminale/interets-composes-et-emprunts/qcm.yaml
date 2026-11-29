@@ -1,0 +1,37 @@
+questions:
+- question: '1 000 € placés à 2 % par an à intérêts composés pendant 3 ans donnent :'
+  choix:
+  - 1 000 × 1,02³
+  - 1 000 × 1,06
+  - 1 000 + 3 × 2
+  - 1 000 × 3 × 1,02
+  bonne: 0
+  explication: Cn = C0(1 + t)ⁿ.
+  revoir: cours
+- question: 'Dans un tableau d''amortissement, les intérêts d''une ligne se calculent sur :'
+  choix:
+  - le capital restant dû
+  - le capital emprunté
+  - l'annuité
+  - l'amortissement
+  bonne: 0
+  explication: Ils baissent au fil du remboursement.
+  revoir: cours
+- question: 'Avec des annuités constantes, au fil des années, l''amortissement :'
+  choix:
+  - augmente
+  - diminue
+  - reste constant
+  - est nul
+  bonne: 0
+  explication: Les intérêts baissent, donc la part de capital remboursée grandit.
+  revoir: cours
+- question: 'Le coût d''un emprunt est :'
+  choix:
+  - la somme des intérêts versés
+  - le capital emprunté
+  - la dernière annuité
+  - le taux annuel
+  bonne: 0
+  explication: Total remboursé − capital.
+  revoir: cours

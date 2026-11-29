@@ -1,0 +1,67 @@
+exercices:
+- titre: Coordonnées et norme
+  difficulte: 1
+  type: application
+  enonce: Soit $A(2 ; 0 ; 1)$ et $B(5 ; 4 ; 1)$. Calcule les coordonnées de $\overrightarrow{AB}$ et la longueur $AB$.
+  indice: Arrivée moins départ.
+  etapes:
+  - type: calcul
+    titre: Vecteur
+    texte: $\overrightarrow{AB}(3 ; 4 ; 0)$
+  - type: calcul
+    titre: Norme
+    texte: $\sqrt{9 + 16 + 0} = 5$
+  - type: conc
+    titre: Réponse
+    texte: <mark>AB(3 ; 4 ; 0) et AB = 5.</mark>
+- titre: Résultante de deux forces
+  difficulte: 2
+  type: methode
+  enonce: Deux câbles exercent sur un crochet les forces $\vec{F_1}(2 ; -1 ; 5)$ et $\vec{F_2}(-2 ; 4 ; 1)$, en kN. Calcule la résultante $\vec{F} = \vec{F_1} + \vec{F_2}$ et sa norme.
+  indice: Additionne coordonnée par coordonnée.
+  etapes:
+  - type: calcul
+    titre: Somme
+    texte: $\vec{F}(0 ; 3 ; 6)$
+  - type: calcul
+    titre: Norme
+    texte: $\sqrt{0 + 9 + 36} = \sqrt{45} \approx 6{,}71$ kN
+  - type: methode
+    titre: Lecture
+    texte: 'La première coordonnée est nulle : les effets selon l''axe des abscisses se compensent.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>F(0 ; 3 ; 6), environ 6,71 kN.</mark>
+- titre: Colinéaires ou pas ?
+  difficulte: 2
+  type: piege
+  enonce: Un élève affirme que $\vec{u}(1 ; 3 ; -2)$ et $\vec{v}(2 ; 6 ; 4)$ sont colinéaires « car $2 = 2 \times 1$ et $6 = 2 \times 3$ ». Vérifie.
+  indice: Teste la troisième coordonnée.
+  etapes:
+  - type: piege
+    titre: Oubli
+    texte: Il n'a vérifié que deux coordonnées.
+  - type: calcul
+    titre: Troisième
+    texte: $2 \times (-2) = -4 \neq 4$
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les vecteurs ne sont pas colinéaires.</mark>
+- titre: Câble de grue
+  difficulte: 3
+  type: bac
+  enonce: Sur un chantier, on prend un repère d'unité le mètre. Le haut d'une grue est en $H(0 ; 0 ; 30)$. Une charge est posée en $C(12 ; 9 ; 0)$ et doit être hissée sur un toit en $T(8 ; 6 ; 12)$. a) Calcule les longueurs $HC$ et $HT$. b) Montre que $\overrightarrow{CT}$ et $\overrightarrow{OC}$, avec $O(0 ; 0 ; 0)$, ne sont pas colinéaires. c) De combien de mètres le câble doit-il être raccourci entre C et T ?
+  indice: Différence des longueurs HC et HT.
+  etapes:
+  - type: calcul
+    titre: a)
+    texte: $\overrightarrow{HC}(12 ; 9 ; -30)$, $HC = \sqrt{144 + 81 + 900} = \sqrt{1\,125} \approx 33{,}54$ m ; $\overrightarrow{HT}(8 ; 6 ; -18)$, $HT = \sqrt{64 + 36 + 324} = \sqrt{424} \approx 20{,}59$ m.
+  - type: calcul
+    titre: b)
+    texte: '$\overrightarrow{CT}(-4 ; -3 ; 12)$ et $\overrightarrow{OC}(12 ; 9 ; 0)$ : la cote 12 n''est pas un multiple de 0, ils ne sont pas colinéaires.'
+  - type: calcul
+    titre: c)
+    texte: $33{,}54 - 20{,}59 \approx 12{,}95$ m
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le câble doit être raccourci d'environ 12,95 m.</mark>
