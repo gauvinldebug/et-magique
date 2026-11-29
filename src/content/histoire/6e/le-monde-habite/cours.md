@@ -64,6 +64,17 @@ Il existe aussi des foyers plus petits : l'est des États-Unis, la vallée du Ni
 
 Pour montrer où vivent les humains, les géographes utilisent des **cartes** : une carte des densités, avec des couleurs plus foncées pour les régions plus peuplées, ou une carte avec des cercles dont la taille dépend du nombre d'habitants des villes. Chaque carte a un **titre**, une **légende** et une **échelle**.
 
+## Document : la Terre vue de nuit
+
+<figure class="document">
+<a href="/documents/histoire/6e/le-monde-habite-1.webp"><img src="/documents/histoire/6e/le-monde-habite-1.webp" width="960" height="960" alt="Image satellite de la Terre la nuit : l&#x27;Europe, le Moyen-Orient et la vallée du Nil brillent de points lumineux, tandis que le Sahara et une grande partie de l&#x27;Afrique restent sombres." loading="lazy" decoding="async"></a>
+<figcaption><strong>L'Europe, l'Afrique et le Moyen-Orient vus de nuit par un satellite, image de la NASA, 2012.</strong> <span class="credit">NASA Earth Observatory. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Black_Marble_-_Africa,_Europe,_and_the_Middle_East_(8247962102).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Chaque point lumineux correspond à l'éclairage d'une ville ou d'un village. L'**Europe** est couverte de lumières ; on voit très bien la vallée et le delta du **Nil**, comme un fil brillant dans le désert. Le **Sahara**, au contraire, est presque totalement noir.
+
+**Ce qu'il faut comprendre.** Les lumières montrent à peu près où vivent les hommes : là où il y a beaucoup de lumière, il y a beaucoup d'habitants. Mais attention : l'image montre aussi la **richesse**. Certaines régions d'Afrique sont très peuplées mais peu éclairées, faute d'électricité. Pour connaître la répartition de la population, il faut donc compléter cette image par une carte des **densités**.
+
 ## Les pièges
 
 - Un pays très peuplé n'a pas forcément une forte densité : la Russie compte 145 millions d'habitants, mais sa densité est d'environ 9 hab./km², car elle est immense.

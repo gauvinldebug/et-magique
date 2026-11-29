@@ -69,9 +69,14 @@ Grâce à ses territoires ultramarins, la France est présente sur tous les océ
 
 ## Document : l'axe Seine
 
-> Une carte montre la vallée de la Seine, du Havre à Paris en passant par Rouen : ports, zones logistiques, raffineries, autoroutes, voie ferrée, et le projet de ligne nouvelle Paris-Normandie.
+<figure class="document">
+<a href="/documents/histoire/terminale/france-dans-la-mondialisation-1.webp"><img src="/documents/histoire/terminale/france-dans-la-mondialisation-1.webp" width="960" height="640" alt="Photographie : un terminal portuaire avec de grandes grues bleues qui déchargent des porte-conteneurs, et une vedette au premier plan." loading="lazy" decoding="async"></a>
+<figcaption><strong>Port 2000, le terminal à conteneurs du Havre, en 2019.</strong> Ouvert en 2006, il peut accueillir les plus grands porte-conteneurs du monde. <span class="credit">Photographie : Alexandre Prevot. <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="license noopener">CC BY-SA 2.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Grand_port_maritime_du_Havre_-_Port_2000_(52320091264).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
 
-**Ce que montre ce document** : Paris n'a pas de port maritime, mais elle est reliée à la mer par la Seine. L'aménagement de cet **axe** vise à faire de la vallée la porte d'entrée maritime de la capitale, face à la concurrence de Rotterdam et d'Anvers, par lesquels passent encore beaucoup de conteneurs destinés à la France.
+**Ce que montre ce document.** Le Havre est le **premier port français** pour les conteneurs. Les grues de **Port 2000** déchargent des navires de plus de 400 mètres de long, venus d'Asie ou d'Amérique. Les conteneurs partent ensuite vers Paris par la Seine, le rail ou l'autoroute.
+
+**Ce qu'il faut comprendre.** Paris n'a pas de port maritime, mais elle est reliée à la mer par la Seine. L'**axe Seine**, du Havre à Paris en passant par Rouen, est aménagé pour devenir la porte d'entrée maritime de la capitale, avec des zones logistiques, des voies ferrées et des ports fluviaux. Le but : rivaliser avec **Rotterdam** et **Anvers**, par lesquels passent encore beaucoup de conteneurs destinés à la France.
 
 ## Les pièges
 

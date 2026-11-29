@@ -60,6 +60,17 @@ L'atmosphère entoure la Terre comme une **couverture** qui garde la chaleur. C'
 - **S'adapter** : végétaliser les villes pour lutter contre la chaleur, économiser l'eau, changer certaines cultures.
 - **Réduire les causes** : en **2015**, à Paris, presque tous les pays du monde ont signé l'**accord de Paris** pour limiter le réchauffement.
 
+## Document : le recul de la Mer de Glace
+
+<figure class="document">
+<a href="/documents/histoire/5e/changement-global-et-risques-1.webp"><img src="/documents/histoire/5e/changement-global-et-risques-1.webp" width="750" height="1000" alt="Photographie de montagne : au fond d&#x27;une vallée, un glacier gris très bas ; au premier plan, sur le versant, un panneau indique « Niveau du glacier 1820 »." loading="lazy" decoding="async"></a>
+<figcaption><strong>La Mer de Glace (massif du Mont-Blanc) en 2018. Le panneau marque le niveau de la glace en 1820.</strong> <span class="credit">Photographie : Whgler. <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="license noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Mer_de_Glace_mit_Marke_1820.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Le panneau, planté haut sur le versant, indique l'endroit où arrivait la surface du glacier en **1820**. Aujourd'hui, la glace se trouve bien plus bas, au fond de la vallée. La Mer de Glace, le plus grand glacier de France, a perdu une grande partie de son épaisseur et recule chaque année.
+
+**Ce qu'il faut comprendre.** Les glaciers sont des témoins du **réchauffement climatique** : quand les étés sont plus chauds, ils fondent plus vite qu'ils ne se reforment en hiver. Le recul s'accélère depuis les années 1990. Les conséquences sont concrètes : moins de réserves d'eau pour les vallées, nouveaux **risques** (éboulements, lacs qui se vident brusquement), et un paysage de montagne qui change.
+
 ## Les pièges
 
 - Le **climat** n'est pas la **météo** : la météo, c'est le temps qu'il fait un jour donné ; le climat, c'est la moyenne sur 30 ans.

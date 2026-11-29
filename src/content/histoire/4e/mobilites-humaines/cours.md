@@ -63,6 +63,17 @@ En 2019, il y a eu environ **1,5 milliard** d'arrivées de touristes internation
 
 **Ce que montre ce document** : le tourisme de masse apporte de l'argent et des emplois, mais il crée aussi des problèmes : hausse des loyers, foule, pollution. À Barcelone, des habitants manifestent contre le **surtourisme**.
 
+## Document : l'arrivée à Lampedusa
+
+<figure class="document">
+<a href="/documents/histoire/4e/mobilites-humaines-1.webp"><img src="/documents/histoire/4e/mobilites-humaines-1.webp" width="960" height="640" alt="Photographie : des hommes assis par terre le long d&#x27;un mur, dans la cour d&#x27;un centre ; une employée du HCR en gilet bleu se tient debout près d&#x27;eux." loading="lazy" decoding="async"></a>
+<figcaption><strong>Migrants au centre d'accueil de l'île de Lampedusa (Italie), septembre 2008.</strong> Photographie de la Commission européenne, lors d'une visite du centre. <span class="credit">Commission européenne. <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="license noopener">CC BY 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:P0146700005H.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Des hommes qui viennent de débarquer attendent, assis contre un mur. Une employée du **HCR** (le Haut-Commissariat des Nations unies pour les réfugiés) leur parle. Ils sont arrivés par la mer, sur des bateaux surchargés partis des côtes de Libye ou de Tunisie.
+
+**Ce qu'il faut comprendre.** **Lampedusa**, petite île italienne plus proche de l'Afrique que de l'Europe, est l'une des portes d'entrée de l'Union européenne. Les migrants fuient la guerre, les persécutions ou la pauvreté. La traversée de la Méditerranée est l'une des **routes migratoires** les plus dangereuses au monde : des dizaines de milliers de personnes y sont mortes depuis les années 2000. Les pays européens débattent de la manière de les accueillir et de contrôler leurs frontières.
+
 ## Les pièges
 
 - La plupart des migrants ne vont pas d'Afrique vers l'Europe : beaucoup migrent vers un pays voisin.

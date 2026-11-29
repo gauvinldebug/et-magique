@@ -60,6 +60,17 @@ En 2019, l'Organisation mondiale du tourisme a compté environ **1,5 milliard** 
 
 **Ce que montre ce document** : le tourisme fait vivre la ville, mais il la sature. Les loyers montent, les habitants partent (Venise historique a perdu plus de la moitié de ses habitants depuis 1950). Depuis 2021, les grands paquebots sont interdits dans le centre, et depuis 2024 une taxe d'entrée est demandée certains jours. On parle de **surtourisme**.
 
+## Document : un paquebot à Venise
+
+<figure class="document">
+<a href="/documents/histoire/seconde/mobilites-generalisees-1.webp"><img src="/documents/histoire/seconde/mobilites-generalisees-1.webp" width="960" height="540" alt="Photographie : un immense paquebot de croisière blanc, beaucoup plus haut que les bâtiments, passe sur un canal de Venise, à côté d&#x27;un petit bateau." loading="lazy" decoding="async"></a>
+<figcaption><strong>Un paquebot de croisière dans le canal de la Giudecca, à Venise, en 2019.</strong> <span class="credit">Photographie : dalbera. <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="license noopener">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Paquebot_de_croisi%C3%A8re_%C3%A0_Venise.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Un navire de croisière de plusieurs étages, plus haut que les palais de la ville, traverse un canal en plein cœur de Venise. À côté, les bateaux des Vénitiens paraissent minuscules.
+
+**Ce qu'il faut comprendre.** Le **tourisme** est devenu une mobilité de masse : plus d'un milliard d'arrivées de touristes internationaux par an dans le monde. Venise, qui compte à peine 50 000 habitants dans son centre historique, reçoit plus de 20 millions de visiteurs par an. C'est le **surtourisme** : les habitants partent, les loyers montent, les vagues des navires abîment les fondations. Depuis 2021, les plus grands paquebots sont interdits dans le centre de la lagune.
+
 ## Les pièges
 
 - Un **réfugié** n'est pas un migrant comme les autres : il a un statut juridique qui l'empêche d'être renvoyé dans un pays où il serait en danger.

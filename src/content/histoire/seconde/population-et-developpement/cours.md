@@ -66,6 +66,17 @@ L'IDH va de 0 à 1. La Suisse ou la Norvège dépassent 0,96 ; certains pays du 
 - **Les pays vieillissants** (Japon, Italie, Allemagne, Chine désormais) manquent de travailleurs et doivent financer les retraites et la santé des personnes âgées. La Chine a limité les naissances avec la **politique de l'enfant unique** (1979-2015) et sa population diminue depuis 2022.
 - **Les ressources** : nourrir 8 milliards de personnes pose la question de l'eau, des terres agricoles et du climat.
 
+## Document : un embouteillage à Lagos
+
+<figure class="document">
+<a href="/documents/histoire/seconde/population-et-developpement-1.webp"><img src="/documents/histoire/seconde/population-et-developpement-1.webp" width="960" height="720" alt="Photographie : sur un pont routier, des voitures roulent au ralenti ; derrière, des immeubles gris aux fenêtres ouvertes et une foule de toits." loading="lazy" decoding="async"></a>
+<figcaption><strong>Embouteillage à Lagos (Nigeria), en 2010.</strong> <span class="credit">Photographie : satanoid. <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="license noopener">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/wiki/File:2010_traffic_Lagos_Nigeria_4576800053.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Des voitures coincées sur une voie rapide, des immeubles serrés, une ville dense. Lagos est connue pour ses embouteillages géants, appelés « go-slow » : certains habitants passent plusieurs heures par jour dans les transports.
+
+**Ce qu'il faut comprendre.** Le **Nigeria** est le pays le plus peuplé d'Afrique, avec plus de 220 millions d'habitants, et sa population augmente très vite : il est en pleine **transition démographique**, avec encore beaucoup de naissances. Lagos compte plus de 15 millions d'habitants. Les routes, les logements, l'eau et l'électricité ne suivent pas cette croissance. C'est l'un des grands défis des pays en développement : faire grandir les **équipements** aussi vite que la population.
+
 ## Les pièges
 
 - La croissance démographique n'est pas seulement due à une forte natalité : c'est d'abord la **baisse de la mortalité** qui la provoque.

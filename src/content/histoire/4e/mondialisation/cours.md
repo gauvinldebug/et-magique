@@ -57,6 +57,17 @@ Avec la mondialisation, le monde devient un **grand marché** où l'on achète, 
 - **Les gains** : produits moins chers, développement rapide de pays comme la Chine, qui a sorti des centaines de millions de personnes de la pauvreté.
 - **Les limites** : conditions de travail très dures dans certaines usines. En **2013**, l'effondrement du **Rana Plaza**, un immeuble d'ateliers textiles au Bangladesh, a fait plus de 1 100 morts. Pollution due au transport. Chômage dans les régions qui ont perdu leurs usines.
 
+## Document : le port de Yangshan
+
+<figure class="document">
+<a href="/documents/histoire/4e/mondialisation-1.webp"><img src="/documents/histoire/4e/mondialisation-1.webp" width="960" height="720" alt="Photographie : un immense terminal portuaire avec des rangées de conteneurs empilés, de grandes grues rouges et une route où circulent des camions." loading="lazy" decoding="async"></a>
+<figcaption><strong>Le port en eau profonde de Yangshan, à Shanghai (Chine).</strong> Il a été construit sur des îles, à 30 km de la côte, reliées au continent par un pont de 32 km. <span class="credit">Photographie : Reb42. <a href="https://creativecommons.org/licenses/by/3.0" target="_blank" rel="license noopener">CC BY 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Yangshan-Port-Containers.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Des milliers de **conteneurs**, ces grandes boîtes métalliques de taille standard, sont empilés sur les quais. Les grues les chargent et les déchargent des navires en quelques minutes ; des camions les emportent ensuite vers les usines et les entrepôts.
+
+**Ce qu'il faut comprendre.** Shanghai est le **premier port du monde** pour les conteneurs. C'est la porte de sortie des produits fabriqués en Chine vers le monde entier. Le conteneur a rendu le transport maritime très bon marché : c'est l'un des moteurs de la **mondialisation**. Environ 80 % des marchandises échangées dans le monde voyagent par la mer.
+
 ## Les pièges
 
 - La mondialisation n'est pas nouvelle : il y avait déjà des échanges mondiaux au XVIe siècle, mais elle s'est beaucoup accélérée depuis les années 1980.

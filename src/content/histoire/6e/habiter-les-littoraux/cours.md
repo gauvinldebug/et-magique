@@ -61,6 +61,17 @@ En France, dans les années 1960, l'État décide d'aménager le littoral du **L
 
 En France, la **loi Littoral** (1986) limite les constructions au bord de la mer. Le **Conservatoire du littoral** achète des terrains pour les protéger : il en possède aujourd'hui plus de 200 000 hectares. On construit aussi des digues, ou au contraire on laisse la mer reprendre certaines zones.
 
+## Document : La Grande-Motte
+
+<figure class="document">
+<a href="/documents/histoire/6e/habiter-les-littoraux-1.webp"><img src="/documents/histoire/6e/habiter-les-littoraux-1.webp" width="960" height="628" alt="Photographie aérienne : au premier plan un golf et des villas dans la verdure, au fond une ville d&#x27;immeubles blancs en forme de pyramides au bord de la mer." loading="lazy" decoding="async"></a>
+<figcaption><strong>La Grande-Motte (Hérault), station balnéaire construite à partir des années 1960.</strong> <span class="credit">Photographie : Jjoulie. <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="license noopener">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Verdure-Grande-Motte.JPG" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Au fond, au bord de la Méditerranée, des immeubles blancs en forme de **pyramides**, le symbole de la ville. Au premier plan, un golf, des plans d'eau et des villas. Tout a été construit d'un coup, sur un littoral presque vide, couvert de marais et de moustiques.
+
+**Ce qu'il faut comprendre.** Dans les années 1960, l'État décide d'**aménager** le littoral du Languedoc pour que les Français partent en vacances en France plutôt qu'en Espagne : c'est la **mission Racine**. On démoustique, on trace des routes, on bâtit des stations entières comme La Grande-Motte. C'est un exemple de **littoral touristique** aménagé : il attire des millions de visiteurs l'été, mais il a aussi artificialisé une côte autrefois naturelle.
+
 ## Les pièges
 
 - Tous les littoraux ne sont pas peuplés : certaines côtes, comme celles du Groenland ou du désert de Namibie, sont presque vides.

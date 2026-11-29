@@ -18,7 +18,7 @@ REGISTRE = RACINE / 'src/data/documents.json'
 UA = {'User-Agent': 'AstrolabCoursBot/1.0 (https://astrolabcours.fr)'}
 LARGEUR = 960
 HAUTEUR = 1000
-OK = re.compile(r'^(public domain|domaine public|pd\b|pd-|cc0|cc by(-sa)? \d|cc by(-sa)?$|cc-by|attribution|no restrictions)', re.I)
+OK = re.compile(r'^(public domain|domaine public|pd\b|pd-|cc0|fal|cc by(-sa)? \d|cc by(-sa)?$|cc-by|attribution|no restrictions)', re.I)
 INTERDIT = re.compile(r'nc|nd|fair use|non[- ]free|copyrighted', re.I)
 
 
