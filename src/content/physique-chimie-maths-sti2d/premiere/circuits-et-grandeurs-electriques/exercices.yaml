@@ -1,0 +1,46 @@
+exercices:
+- titre: Valeur efficace
+  difficulte: 1
+  type: application
+  enonce: Une tension sinusoïdale a une valeur maximale de 17 V et une période de 20 ms. Calcule sa fréquence et sa valeur efficace.
+  indice: f = 1/T et U = U_max/√2.
+  etapes:
+  - type: calcul
+    titre: Fréquence
+    texte: f = 1 ÷ 0,020 = 50 Hz.
+  - type: calcul
+    titre: Efficace
+    texte: U = 17 ÷ √2 ≈ 12 V.
+  - type: conc
+    titre: Réponse
+    texte: <mark>f = 50 Hz et U ≈ 12 V.</mark>
+- titre: Loi des nœuds
+  difficulte: 1
+  type: application
+  enonce: À un nœud arrivent i₁ = 1,2 A et i₂ = 0,5 A ; deux courants repartent, dont i₃ = 0,9 A. Calcule le quatrième.
+  indice: Ce qui arrive repart.
+  etapes:
+  - type: calcul
+    titre: Loi
+    texte: i₁ + i₂ = i₃ + i₄.
+  - type: calcul
+    titre: Calcul
+    texte: i₄ = 1,7 − 0,9 = 0,8 A.
+  - type: conc
+    titre: Réponse
+    texte: <mark>i₄ = 0,8 A.</mark>
+- titre: Valeur moyenne d'un créneau
+  difficulte: 2
+  type: methode
+  enonce: Une tension vaut 10 V pendant 3 ms, puis 0 V pendant 1 ms, et se répète. Calcule sa période, sa fréquence et sa valeur moyenne.
+  indice: Aire sur une période divisée par T.
+  etapes:
+  - type: calcul
+    titre: Période
+    texte: T = 4 ms ; f = 250 Hz.
+  - type: calcul
+    titre: Moyenne
+    texte: (10 × 3 + 0 × 1) ÷ 4 = 7,5 V.
+  - type: conc
+    titre: Réponse
+    texte: <mark>T = 4 ms, f = 250 Hz, U_moy = 7,5 V.</mark>

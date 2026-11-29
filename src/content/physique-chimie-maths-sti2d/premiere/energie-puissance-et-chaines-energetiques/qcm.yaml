@@ -1,0 +1,28 @@
+questions:
+- question: 1 kWh vaut…
+  choix:
+  - 3,6 × 10⁶ J
+  - 1 000 J
+  - 3 600 J
+  - 3,6 J
+  bonne: 0
+  explication: 1 000 W × 3 600 s.
+  revoir: cours
+- question: Un moteur reçoit 500 W et fournit 400 W. Son rendement est…
+  choix:
+  - 0,8
+  - 1,25
+  - 100 W
+  - 0,2
+  bonne: 0
+  explication: 400 ÷ 500.
+  revoir: cours
+- question: Une ressource renouvelable…
+  choix:
+  - se reconstitue à l'échelle d'une vie humaine
+  - ne pollue jamais
+  - est inépuisable en quantité
+  - est toujours électrique
+  bonne: 0
+  explication: C'est la vitesse de renouvellement qui compte.
+  revoir: cours

@@ -1,0 +1,46 @@
+exercices:
+- titre: Longueur d'onde sonore
+  difficulte: 1
+  type: application
+  enonce: Un son de fréquence 440 Hz se propage dans l'air à 340 m/s. Calcule sa période et sa longueur d'onde.
+  indice: λ = c/f.
+  etapes:
+  - type: calcul
+    titre: Période
+    texte: T = 1 ÷ 440 ≈ 2,27 ms.
+  - type: calcul
+    titre: Longueur d'onde
+    texte: λ = 340 ÷ 440 ≈ 0,773 m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>T ≈ 2,27 ms et λ ≈ 77 cm.</mark>
+- titre: Sonar
+  difficulte: 2
+  type: methode
+  enonce: Un sonar émet une impulsion ultrasonore qui revient 0,40 s plus tard après réflexion sur le fond. La célérité dans l'eau est 1 500 m/s. Quelle est la profondeur ?
+  indice: L'onde fait l'aller et le retour.
+  etapes:
+  - type: calcul
+    titre: Distance totale
+    texte: 1 500 × 0,40 = 600 m.
+  - type: methode
+    titre: Aller-retour
+    texte: On divise par 2.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Profondeur : 300 m.</mark>'
+- titre: Type d'onde
+  difficulte: 1
+  type: application
+  enonce: 'Classe chaque onde (mécanique ou électromagnétique, transversale ou longitudinale) : une vague ; le son ; la lumière.'
+  indice: Milieu nécessaire ? Direction de la perturbation ?
+  etapes:
+  - type: methode
+    titre: Vague
+    texte: Mécanique, transversale.
+  - type: methode
+    titre: Son
+    texte: Mécanique, longitudinale.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Vague : mécanique transversale ; son : mécanique longitudinale ; lumière : électromagnétique.</mark>'

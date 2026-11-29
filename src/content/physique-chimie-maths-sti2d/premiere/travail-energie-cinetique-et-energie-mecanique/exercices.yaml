@@ -1,0 +1,46 @@
+exercices:
+- titre: Énergie cinétique
+  difficulte: 1
+  type: application
+  enonce: Calcule l'énergie cinétique d'une voiture de 1 200 kg à 50 km/h, puis à 100 km/h.
+  indice: 50 km/h ≈ 13,9 m/s.
+  etapes:
+  - type: calcul
+    titre: 50 km/h
+    texte: ½ × 1 200 × 13,9² ≈ 1,16 × 10⁵ J.
+  - type: calcul
+    titre: 100 km/h
+    texte: ½ × 1 200 × 27,8² ≈ 4,63 × 10⁵ J.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Environ 116 kJ puis 463 kJ : quatre fois plus.</mark>'
+- titre: Travail d'une force
+  difficulte: 2
+  type: methode
+  enonce: On tire une luge sur 50 m avec une corde qui fait un angle de 30° avec le sol, avec une force de 60 N. Calcule le travail de cette force.
+  indice: W = F × d × cos α.
+  etapes:
+  - type: calcul
+    titre: Formule
+    texte: W = 60 × 50 × cos 30°.
+  - type: calcul
+    titre: Calcul
+    texte: 3 000 × 0,866 ≈ 2 600 J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>W ≈ 2,6 × 10³ J, travail moteur.</mark>
+- titre: Conservation
+  difficulte: 3
+  type: bac
+  enonce: Un wagon de montagnes russes part sans vitesse d'une hauteur de 30 m. Sans frottement, quelle est sa vitesse au point le plus bas ? Avec frottements, que change-t-on ?
+  indice: E_m se conserve sans frottement.
+  etapes:
+  - type: calcul
+    titre: Conservation
+    texte: m g h = ½ m v², donc v = √(2gh).
+  - type: calcul
+    titre: Calcul
+    texte: √(2 × 9,81 × 30) ≈ 24,3 m/s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 24 m/s (87 km/h) ; avec frottements, la vitesse sera plus faible car une partie de l'énergie devient chaleur.</mark>

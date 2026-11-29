@@ -1,0 +1,28 @@
+questions:
+- question: La formule générale d'un alcane est…
+  choix:
+  - CₙH₂ₙ₊₂
+  - CₙH₂ₙ
+  - CₙH₂ₙ₋₂
+  - CₙHₙ
+  bonne: 0
+  explication: Liaisons simples uniquement.
+  revoir: cours
+- question: Les produits d'une combustion complète d'un alcool sont…
+  choix:
+  - CO₂ et H₂O
+  - CO et H₂
+  - C et H₂O
+  - O₂ et CO₂
+  bonne: 0
+  explication: Comme pour les hydrocarbures.
+  revoir: cours
+- question: Pour ajuster une équation de combustion, on ajuste en dernier…
+  choix:
+  - l'oxygène
+  - le carbone
+  - l'hydrogène
+  - le carburant
+  bonne: 0
+  explication: O₂ apparaît seul.
+  revoir: cours

@@ -1,0 +1,28 @@
+questions:
+- question: Un réducteur est une espèce qui…
+  choix:
+  - cède des électrons
+  - gagne des électrons
+  - gagne des protons
+  - ne réagit pas
+  bonne: 0
+  explication: Le réducteur donne.
+  revoir: cours
+- question: Une anode sacrificielle doit être…
+  choix:
+  - plus réductrice que le métal à protéger
+  - moins réductrice
+  - un métal noble
+  - un isolant
+  bonne: 0
+  explication: Elle s'oxyde à la place du métal.
+  revoir: cours
+- question: L'acier inoxydable résiste à la corrosion grâce…
+  choix:
+  - au chrome qui forme une couche protectrice
+  - au cuivre
+  - à l'absence de fer
+  - à une peinture
+  bonne: 0
+  explication: Au moins 10,5 % de chrome.
+  revoir: cours

@@ -1,0 +1,28 @@
+questions:
+- question: Le domaine visible s'étend environ de…
+  choix:
+  - 400 à 800 nm
+  - 4 à 8 nm
+  - 400 à 800 µm
+  - 4 à 8 m
+  bonne: 0
+  explication: Du violet au rouge.
+  revoir: cours
+- question: Parmi ces ondes, la plus grande fréquence est celle des…
+  choix:
+  - rayons gamma
+  - ondes radio
+  - infrarouges
+  - micro-ondes
+  bonne: 0
+  explication: Plus petite longueur d'onde.
+  revoir: cours
+- question: Les ondes électromagnétiques…
+  choix:
+  - se propagent dans le vide
+  - ont besoin d'air
+  - sont toutes visibles
+  - sont toutes dangereuses
+  bonne: 0
+  explication: Contrairement au son.
+  revoir: cours

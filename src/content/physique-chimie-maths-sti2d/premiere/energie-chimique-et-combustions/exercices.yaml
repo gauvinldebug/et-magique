@@ -1,0 +1,46 @@
+exercices:
+- titre: Énergie d'une combustion
+  difficulte: 1
+  type: application
+  enonce: On brûle 2,5 kg de bois de pouvoir calorifique 15 MJ/kg. Quelle énergie est libérée, en MJ et en kWh ?
+  indice: 1 kWh = 3,6 MJ.
+  etapes:
+  - type: calcul
+    titre: Énergie
+    texte: Q = 2,5 × 15 = 37,5 MJ.
+  - type: calcul
+    titre: En kWh
+    texte: 37,5 ÷ 3,6 ≈ 10,4 kWh.
+  - type: conc
+    titre: Réponse
+    texte: <mark>37,5 MJ, soit environ 10,4 kWh.</mark>
+- titre: Comparer deux combustibles
+  difficulte: 2
+  type: methode
+  enonce: Pour libérer 100 MJ, quelle masse faut-il d'éthanol (27 MJ/kg) et d'essence (45 MJ/kg) ? Lequel est le plus énergétique par kilogramme ?
+  indice: m = Q ÷ PC.
+  etapes:
+  - type: calcul
+    titre: Éthanol
+    texte: 100 ÷ 27 ≈ 3,7 kg.
+  - type: calcul
+    titre: Essence
+    texte: 100 ÷ 45 ≈ 2,2 kg.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>3,7 kg d''éthanol contre 2,2 kg d''essence : l''essence libère plus d''énergie par kilogramme.</mark>'
+- titre: Prévention
+  difficulte: 1
+  type: piege
+  enonce: Une casserole d'huile prend feu. Pourquoi ne faut-il pas jeter d'eau dessus et que faut-il faire ?
+  indice: Pense au triangle du feu et à la densité de l'huile.
+  etapes:
+  - type: methode
+    titre: Danger
+    texte: L'eau se vaporise brutalement sous l'huile et projette de l'huile enflammée.
+  - type: methode
+    titre: Bon geste
+    texte: Couper le feu et couvrir la casserole pour supprimer le comburant.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Couper la source de chaleur et étouffer avec un couvercle ou une couverture anti-feu.</mark>

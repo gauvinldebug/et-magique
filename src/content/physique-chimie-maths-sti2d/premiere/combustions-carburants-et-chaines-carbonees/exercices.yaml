@@ -1,0 +1,46 @@
+exercices:
+- titre: Reconnaître une famille
+  difficulte: 1
+  type: application
+  enonce: 'Classe les molécules : C₄H₁₀ ; C₃H₆ ; CH₃–CH₂–CH₂–OH.'
+  indice: Compare à CₙH₂ₙ₊₂ et CₙH₂ₙ.
+  etapes:
+  - type: methode
+    titre: C₄H₁₀
+    texte: '2 × 4 + 2 = 10 : alcane (butane).'
+  - type: methode
+    titre: C₃H₆
+    texte: '2 × 3 = 6 : alcène (propène).'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Butane : alcane ; propène : alcène ; propan-1-ol : alcool.</mark>'
+- titre: Ajuster une équation
+  difficulte: 2
+  type: methode
+  enonce: Écris et ajuste l'équation de combustion complète du butane C₄H₁₀.
+  indice: C, puis H, puis O ; tu peux doubler à la fin.
+  etapes:
+  - type: calcul
+    titre: C et H
+    texte: C₄H₁₀ + … O₂ → 4 CO₂ + 5 H₂O.
+  - type: calcul
+    titre: O
+    texte: 8 + 5 = 13 atomes O, soit 13/2 O₂ ; on double tout.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O.</mark>
+- titre: Masse de CO₂
+  difficulte: 3
+  type: bac
+  enonce: Une chaudière brûle 160 g de méthane CH₄ (M = 16 g/mol). Quelle masse de CO₂ (M = 44 g/mol) rejette-t-elle ?
+  indice: CH₄ + 2 O₂ → CO₂ + 2 H₂O.
+  etapes:
+  - type: calcul
+    titre: Quantité
+    texte: n(CH₄) = 160 ÷ 16 = 10 mol.
+  - type: calcul
+    titre: CO₂
+    texte: n(CO₂) = 10 mol ; m = 10 × 44 = 440 g.
+  - type: conc
+    titre: Réponse
+    texte: <mark>440 g de CO₂.</mark>
