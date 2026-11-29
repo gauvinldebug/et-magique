@@ -1,0 +1,28 @@
+exercices:
+- titre: Ultrastructure
+  difficulte: 1
+  type: application
+  enonce: Une cellule observée au microscope électronique possède un noyau excentré et un réticulum endoplasmique très abondant. De quelle cellule s'agit-il ? Quelle est sa fonction ?
+  indice: Relie l'organite à la fonction.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Un réticulum très développé indique une forte production de protéines destinées à l'export.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est un plasmocyte ; il sécrète des anticorps.</mark>
+- titre: Le VIH
+  difficulte: 2
+  type: methode
+  enonce: Explique pourquoi une personne dont les lymphocytes T4 sont très diminués par le VIH contracte des infections graves par des microbes habituellement inoffensifs.
+  indice: Rôle des T4 dans les deux réponses.
+  etapes:
+  - type: methode
+    titre: Rôle des T4
+    texte: Les T4 auxiliaires sécrètent des interleukines indispensables à l'activation des lymphocytes B et T8.
+  - type: methode
+    titre: Conséquence
+    texte: 'Sans eux, peu d''anticorps et peu de T cytotoxiques : les microbes se multiplient.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La destruction des T4 bloque les réponses humorale et cellulaire : ce sont les maladies opportunistes du sida.</mark>'

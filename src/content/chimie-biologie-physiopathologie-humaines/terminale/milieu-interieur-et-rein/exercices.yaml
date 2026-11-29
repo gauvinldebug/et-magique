@@ -1,0 +1,31 @@
+exercices:
+- titre: Facteur de concentration
+  difficulte: 1
+  type: application
+  enonce: La créatinine est à 0,01 g/L dans le plasma et à 1,2 g/L dans l'urine définitive. Calcule le facteur de concentration et explique-le.
+  indice: Divise la concentration urinaire par la concentration plasmatique.
+  etapes:
+  - type: calcul
+    titre: Facteur
+    texte: 1,2 ÷ 0,01 = 120.
+  - type: methode
+    titre: Explication
+    texte: La créatinine est filtrée mais pas réabsorbée, alors que l'eau l'est à plus de 99 %.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Facteur 120 : la créatinine se concentre car l''eau est réabsorbée.</mark>'
+- titre: Les étapes du néphron
+  difficulte: 2
+  type: methode
+  enonce: Le glucose est à 1 g/L dans le plasma et l'urine primitive, et absent de l'urine définitive. L'urée passe de 0,3 g/L à 20 g/L. Quelles fonctions du néphron mettent en évidence ces données ?
+  indice: Compare successivement plasma, urine primitive, urine définitive.
+  etapes:
+  - type: methode
+    titre: Plasma → urine primitive
+    texte: 'Même concentration : glucose et urée sont filtrés.'
+  - type: methode
+    titre: Urine primitive → définitive
+    texte: 'Le glucose disparaît : il est réabsorbé ; l''urée se concentre : l''eau est réabsorbée.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Filtration glomérulaire, réabsorption du glucose et de l'eau, concentration de l'urée.</mark>

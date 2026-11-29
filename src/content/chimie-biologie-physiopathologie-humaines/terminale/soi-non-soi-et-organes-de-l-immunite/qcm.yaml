@@ -1,0 +1,28 @@
+questions:
+- question: Les lymphocytes T achèvent leur maturation dans…
+  choix:
+  - le thymus
+  - la rate
+  - les ganglions
+  - le foie
+  bonne: 0
+  explication: T comme thymus ; les lymphocytes B mûrissent dans la moelle osseuse.
+  revoir: cours
+- question: Un épitope est…
+  choix:
+  - la petite zone d'un antigène reconnue par un anticorps
+  - un type de globule blanc
+  - un organe lymphoïde
+  - un marqueur des globules rouges
+  bonne: 0
+  explication: Un antigène porte plusieurs épitopes.
+  revoir: cours
+- question: Les molécules du CMH sont présentes…
+  choix:
+  - à la surface des cellules ayant un noyau
+  - uniquement sur les globules rouges
+  - seulement chez les bactéries
+  - dans le plasma
+  bonne: 0
+  explication: Ce sont les marqueurs du soi utilisés pour la compatibilité des greffes.
+  revoir: cours

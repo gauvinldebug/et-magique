@@ -1,0 +1,28 @@
+questions:
+- question: L'insuline est sécrétée par…
+  choix:
+  - les cellules β des îlots de Langerhans
+  - les cellules α des îlots de Langerhans
+  - les acini du pancréas
+  - le foie
+  bonne: 0
+  explication: Les cellules α sécrètent le glucagon.
+  revoir: cours
+- question: Le glucagon a pour effet…
+  choix:
+  - d'augmenter la glycémie
+  - de diminuer la glycémie
+  - de stocker le glucose dans les muscles
+  - de détruire le glucose
+  bonne: 0
+  explication: Il déclenche la glycogénolyse dans le foie.
+  revoir: cours
+- question: La glycémie normale à jeun est comprise entre…
+  choix:
+  - 0,70 et 1,10 g/L
+  - 0,10 et 0,30 g/L
+  - 1,50 et 2,00 g/L
+  - 5 et 10 g/L
+  bonne: 0
+  explication: Soit environ 3,9 à 6,1 mmol/L.
+  revoir: cours

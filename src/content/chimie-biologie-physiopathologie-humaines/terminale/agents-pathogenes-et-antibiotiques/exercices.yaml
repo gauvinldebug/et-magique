@@ -1,0 +1,28 @@
+exercices:
+- titre: Bactérie ou virus
+  difficulte: 1
+  type: application
+  enonce: Un agent pathogène de 100 nm, sans ribosome, ne se multiplie pas sur une gélose mais seulement dans des cellules en culture. Est-ce une bactérie ou un virus ? Un antibiotique serait-il efficace ?
+  indice: Taille, autonomie, cibles des antibiotiques.
+  etapes:
+  - type: methode
+    titre: Identification
+    texte: 'Taille nanométrique, pas de ribosome, multiplication seulement dans une cellule : c''est un virus.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est un virus ; un antibiotique serait inefficace.</mark>
+- titre: Sélection de résistants
+  difficulte: 2
+  type: methode
+  enonce: Un patient arrête son antibiotique au bout de deux jours car il se sent mieux. Explique pourquoi c'est dangereux.
+  indice: Quelles bactéries meurent en premier ?
+  etapes:
+  - type: methode
+    titre: Mécanisme
+    texte: Les bactéries les plus sensibles meurent d'abord ; les moins sensibles survivent si le traitement est arrêté tôt.
+  - type: methode
+    titre: Conséquence
+    texte: Elles se multiplient, l'infection peut revenir, et la population est désormais plus résistante.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'arrêt précoce favorise la sélection de bactéries résistantes et la rechute.</mark>

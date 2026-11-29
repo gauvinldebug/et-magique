@@ -1,0 +1,28 @@
+questions:
+- question: Les anticorps sont sécrétés par…
+  choix:
+  - les plasmocytes
+  - les lymphocytes T8
+  - les macrophages
+  - les globules rouges
+  bonne: 0
+  explication: Les plasmocytes sont issus des lymphocytes B.
+  revoir: cours
+- question: Les cellules infectées par un virus sont détruites par…
+  choix:
+  - les lymphocytes T cytotoxiques
+  - les anticorps seuls
+  - les plaquettes
+  - les lymphocytes T4
+  bonne: 0
+  explication: Ils libèrent de la perforine.
+  revoir: cours
+- question: Le paratope d'une IgG est situé…
+  choix:
+  - à l'extrémité des bras du Y
+  - sur le pied du Y
+  - dans le noyau
+  - sur l'antigène
+  bonne: 0
+  explication: C'est le site de fixation de l'antigène.
+  revoir: cours

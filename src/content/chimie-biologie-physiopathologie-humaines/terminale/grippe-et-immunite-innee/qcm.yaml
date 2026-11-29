@@ -1,0 +1,28 @@
+questions:
+- question: L'immunité innée est…
+  choix:
+  - rapide et non spécifique
+  - lente et spécifique
+  - acquise par la vaccination
+  - absente à la naissance
+  bonne: 0
+  explication: Elle agit en quelques heures contre tout intrus.
+  revoir: cours
+- question: Le virus de la grippe cible les cellules…
+  choix:
+  - des voies respiratoires
+  - du foie
+  - des globules rouges
+  - de la peau
+  bonne: 0
+  explication: Il se transmet par les gouttelettes.
+  revoir: cours
+- question: La première étape de la phagocytose est…
+  choix:
+  - l'adhésion
+  - la digestion
+  - le rejet
+  - la sécrétion d'anticorps
+  bonne: 0
+  explication: Puis ingestion, digestion et rejet.
+  revoir: cours

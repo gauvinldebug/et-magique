@@ -1,0 +1,28 @@
+questions:
+- question: Le diabète de type 1 est dû…
+  choix:
+  - à la destruction auto-immune des cellules β
+  - à un excès de glucagon
+  - à un excès d'insuline
+  - à une infection du rein
+  bonne: 0
+  explication: Le système immunitaire attaque les cellules qui produisent l'insuline.
+  revoir: cours
+- question: La polydipsie est…
+  choix:
+  - une soif intense
+  - une production excessive d'urine
+  - la présence de glucose dans l'urine
+  - une perte de poids
+  bonne: 0
+  explication: 'Racine -dipsie : soif.'
+  revoir: cours
+- question: Le principal facteur de risque du diabète de type 2 est…
+  choix:
+  - le surpoids associé à la sédentarité
+  - une infection virale
+  - un manque de vitamine C
+  - une exposition au soleil
+  bonne: 0
+  explication: L'hérédité et l'âge comptent aussi.
+  revoir: cours

@@ -1,0 +1,28 @@
+exercices:
+- titre: Type 2
+  difficulte: 2
+  type: methode
+  enonce: Une femme de 55 ans, sédentaire, en surpoids, dont le père était diabétique, consulte sans symptôme. Sa glycémie à jeun est de 1,38 g/L, confirmée une semaine plus tard. Analyse ce cas et propose une prise en charge.
+  indice: Facteurs de risque et premier traitement.
+  etapes:
+  - type: methode
+    titre: Diagnostic
+    texte: 'Deux glycémies à jeun ≥ 1,26 g/L : diabète. Âge, surpoids, sédentarité, hérédité, absence de symptômes : type 2.'
+  - type: methode
+    titre: Prise en charge
+    texte: Activité physique, alimentation équilibrée, perte de poids, puis médicament oral si besoin ; surveillance des yeux, des reins, des pieds.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Diabète de type 2 ; traitement d'abord hygiéno-diététique, puis médicaments oraux.</mark>
+- titre: Polyurie
+  difficulte: 1
+  type: application
+  enonce: Explique pourquoi une personne diabétique non traitée urine beaucoup.
+  indice: Le glucose dans l'urine entraîne de l'eau.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: 'La glycémie dépasse le seuil rénal : le glucose reste dans l''urine et retient de l''eau qui n''est pas réabsorbée.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La glycosurie entraîne une perte d''eau : c''est la polyurie.</mark>'

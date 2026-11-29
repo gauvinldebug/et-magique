@@ -1,0 +1,28 @@
+questions:
+- question: Un virus se multiplie…
+  choix:
+  - uniquement à l'intérieur d'une cellule hôte
+  - seul sur une gélose
+  - par division binaire
+  - grâce à ses ribosomes
+  bonne: 0
+  explication: C'est un parasite obligatoire.
+  revoir: cours
+- question: Sur un antibiogramme, une large zone d'inhibition signifie que la bactérie est…
+  choix:
+  - sensible à l'antibiotique
+  - résistante à l'antibiotique
+  - morte avant le test
+  - un virus
+  bonne: 0
+  explication: L'antibiotique a empêché la croissance.
+  revoir: cours
+- question: Une infection nosocomiale est une infection…
+  choix:
+  - contractée dans un établissement de santé
+  - due à un champignon
+  - transmise par un moustique
+  - d'origine alimentaire
+  bonne: 0
+  explication: Absente à l'admission, apparue au cours du séjour.
+  revoir: cours
