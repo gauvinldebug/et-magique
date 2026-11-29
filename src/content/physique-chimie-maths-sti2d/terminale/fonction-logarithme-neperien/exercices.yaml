@@ -1,0 +1,46 @@
+exercices:
+- titre: Résoudre une équation
+  difficulte: 1
+  type: application
+  enonce: Résous e^(2x) = 7.
+  indice: Applique ln aux deux membres.
+  etapes:
+  - type: calcul
+    titre: Logarithme
+    texte: 2x = ln 7.
+  - type: calcul
+    titre: Solution
+    texte: x = ln 7 ÷ 2 ≈ 0,973.
+  - type: conc
+    titre: Réponse
+    texte: <mark>x = (ln 7)/2 ≈ 0,97.</mark>
+- titre: Inéquation
+  difficulte: 2
+  type: methode
+  enonce: Une batterie perd de la capacité selon C(n) = 100 e^(−0,0005n) (n cycles). Au bout de combien de cycles passe-t-elle sous 80 % ?
+  indice: Résous e^(−0,0005n) < 0,8.
+  etapes:
+  - type: calcul
+    titre: Logarithme
+    texte: −0,0005n < ln 0,8 ≈ −0,223.
+  - type: calcul
+    titre: Division
+    texte: 'On divise par −0,0005 : n > 446.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>À partir de 447 cycles.</mark>
+- titre: Simplifier
+  difficulte: 1
+  type: application
+  enonce: Exprime A = ln 12 − ln 3 + 2 ln 2 en fonction de ln 2.
+  indice: ln(a/b) et ln(aⁿ).
+  etapes:
+  - type: calcul
+    titre: Quotient
+    texte: ln 12 − ln 3 = ln 4 = 2 ln 2.
+  - type: calcul
+    titre: Somme
+    texte: 2 ln 2 + 2 ln 2.
+  - type: conc
+    titre: Réponse
+    texte: <mark>A = 4 ln 2 = ln 16.</mark>

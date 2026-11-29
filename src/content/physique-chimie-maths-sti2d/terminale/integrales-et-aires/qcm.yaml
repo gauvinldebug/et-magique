@@ -1,0 +1,28 @@
+questions:
+- question: ∫ de 0 à 1 de x dx vaut…
+  choix:
+  - 1/2
+  - '1'
+  - '2'
+  - '0'
+  bonne: 0
+  explication: Aire d'un triangle de base 1 et hauteur 1.
+  revoir: cours
+- question: Si F est une primitive de f, ∫ₐᵇ f vaut…
+  choix:
+  - F(b) − F(a)
+  - F(a) − F(b)
+  - f(b) − f(a)
+  - F(a) + F(b)
+  bonne: 0
+  explication: Théorème fondamental.
+  revoir: cours
+- question: La valeur moyenne de f sur [a ; b] est…
+  choix:
+  - (1/(b − a)) ∫ₐᵇ f
+  - ∫ₐᵇ f
+  - (f(a) + f(b))/2
+  - f(b) − f(a)
+  bonne: 0
+  explication: Hauteur du rectangle de même aire.
+  revoir: cours

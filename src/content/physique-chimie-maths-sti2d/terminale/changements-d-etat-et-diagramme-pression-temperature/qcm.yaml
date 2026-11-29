@@ -1,0 +1,28 @@
+questions:
+- question: La vaporisation de l'eau…
+  choix:
+  - rompt des liaisons hydrogène
+  - crée des liaisons hydrogène
+  - libère de l'énergie
+  - se fait toujours à 100 °C
+  bonne: 0
+  explication: Elle est endothermique.
+  revoir: cours
+- question: Au point triple d'un corps pur…
+  choix:
+  - les trois états coexistent
+  - il n'existe que du gaz
+  - liquide et gaz se confondent
+  - la pression est nulle
+  bonne: 0
+  explication: Un seul couple (P, T).
+  revoir: cours
+- question: En altitude, l'eau bout…
+  choix:
+  - en dessous de 100 °C
+  - au-dessus de 100 °C
+  - à 100 °C exactement
+  - jamais
+  bonne: 0
+  explication: La pression est plus faible.
+  revoir: cours

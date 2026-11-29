@@ -1,0 +1,28 @@
+questions:
+- question: La puissance apparente s'exprime en…
+  choix:
+  - voltampères
+  - watts
+  - joules
+  - ampères
+  bonne: 0
+  explication: S = U × I en VA.
+  revoir: cours
+- question: Pour une résistance pure, le facteur de puissance vaut…
+  choix:
+  - '1'
+  - '0'
+  - 0,5
+  - '230'
+  bonne: 0
+  explication: Courant et tension en phase.
+  revoir: cours
+- question: Un transformateur ne fonctionne…
+  choix:
+  - qu'en régime alternatif
+  - qu'en continu
+  - que sans charge
+  - qu'en triphasé
+  bonne: 0
+  explication: Il exploite une tension variable.
+  revoir: cours

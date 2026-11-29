@@ -1,0 +1,28 @@
+questions:
+- question: Une base est une espèce qui…
+  choix:
+  - capte un proton
+  - cède un proton
+  - cède des électrons
+  - a un pH de 7
+  bonne: 0
+  explication: Définition de Brønsted.
+  revoir: cours
+- question: Une solution de pH 2 contient, par rapport à une solution de pH 4,…
+  choix:
+  - 100 fois plus d'ions H₃O⁺
+  - 2 fois plus d'ions H₃O⁺
+  - 2 fois moins
+  - autant
+  bonne: 0
+  explication: 'Deux unités : facteur 10².'
+  revoir: cours
+- question: Quand on dilue une solution acide, son pH…
+  choix:
+  - augmente vers 7
+  - diminue
+  - dépasse 7
+  - ne change pas
+  bonne: 0
+  explication: La concentration en H₃O⁺ diminue.
+  revoir: cours

@@ -1,0 +1,46 @@
+exercices:
+- titre: Appliquer le PFD
+  difficulte: 1
+  type: application
+  enonce: Une voiture de 1 300 kg subit une force motrice de 3 900 N et des frottements de 650 N sur une route horizontale. Calcule son accélération.
+  indice: Projette sur l'axe du mouvement.
+  etapes:
+  - type: calcul
+    titre: Résultante
+    texte: 3 900 − 650 = 3 250 N.
+  - type: calcul
+    titre: Accélération
+    texte: a = 3 250 ÷ 1 300 = 2,5 m/s².
+  - type: conc
+    titre: Réponse
+    texte: <mark>a = 2,5 m/s².</mark>
+- titre: Chute libre
+  difficulte: 2
+  type: methode
+  enonce: On lâche une bille d'une hauteur de 5,0 m. Combien de temps met-elle pour toucher le sol, et à quelle vitesse ?
+  indice: z = ½ g t².
+  etapes:
+  - type: calcul
+    titre: Durée
+    texte: t = √(2 × 5,0 ÷ 9,81) ≈ 1,01 s.
+  - type: calcul
+    titre: Vitesse
+    texte: v = 9,81 × 1,01 ≈ 9,9 m/s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 1,0 s et 9,9 m/s (36 km/h).</mark>
+- titre: Frottement solide
+  difficulte: 3
+  type: bac
+  enonce: Une caisse de 25 kg lancée à 3,0 m/s glisse sur un sol horizontal et s'arrête après 1,5 m. Calcule la force de frottement supposée constante.
+  indice: Théorème de l'énergie cinétique.
+  etapes:
+  - type: calcul
+    titre: Énergie cinétique
+    texte: ½ × 25 × 9 = 112,5 J.
+  - type: calcul
+    titre: Travail
+    texte: −f × 1,5 = −112,5.
+  - type: conc
+    titre: Réponse
+    texte: <mark>f = 75 N.</mark>

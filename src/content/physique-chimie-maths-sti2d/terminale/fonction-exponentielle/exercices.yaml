@@ -1,0 +1,46 @@
+exercices:
+- titre: Simplifier
+  difficulte: 1
+  type: application
+  enonce: Simplifie A = e^(2x) × e^(3 − x) ÷ e^(x + 1).
+  indice: Additionne et soustrais les exposants.
+  etapes:
+  - type: calcul
+    titre: Exposant
+    texte: 2x + 3 − x − (x + 1) = 2.
+  - type: calcul
+    titre: Résultat
+    texte: A = e².
+  - type: conc
+    titre: Réponse
+    texte: <mark>A = e², une constante environ égale à 7,39.</mark>
+- titre: Étudier une fonction
+  difficulte: 2
+  type: methode
+  enonce: Étudie les variations de g(x) = x e^(−x) sur [0 ; +∞[ et donne sa limite en +∞.
+  indice: (uv)' et croissances comparées.
+  etapes:
+  - type: calcul
+    titre: Dérivée
+    texte: g'(x) = e^(−x) − x e^(−x) = (1 − x) e^(−x).
+  - type: methode
+    titre: Signe
+    texte: 'Du signe de 1 − x : positif avant 1, négatif après.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>g croît sur [0 ; 1], décroît sur [1 ; +∞[, maximum g(1) = 1/e ≈ 0,37 ; limite 0 en +∞.</mark>
+- titre: Refroidissement
+  difficulte: 2
+  type: bac
+  enonce: La température d'un café est θ(t) = 20 + 60 e^(−0,05t) (t en minutes). Que vaut-elle au départ ? Vers quelle valeur tend-elle ? Est-elle décroissante ?
+  indice: Dérive et cherche la limite.
+  etapes:
+  - type: calcul
+    titre: Départ
+    texte: θ(0) = 20 + 60 = 80 °C.
+  - type: calcul
+    titre: Dérivée
+    texte: 'θ''(t) = −3 e^(−0,05t) < 0 : décroissante.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>80 °C au départ, décroissante, tend vers 20 °C (température de la pièce).</mark>

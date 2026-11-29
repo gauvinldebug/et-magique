@@ -1,0 +1,46 @@
+exercices:
+- titre: Énergie d'une batterie
+  difficulte: 1
+  type: application
+  enonce: Une batterie de téléphone de 3,85 V a une capacité de 4 500 mAh. Calcule l'énergie stockée en Wh et en joules.
+  indice: 4 500 mAh = 4,5 Ah.
+  etapes:
+  - type: calcul
+    titre: Énergie
+    texte: 3,85 × 4,5 ≈ 17,3 Wh.
+  - type: calcul
+    titre: Joules
+    texte: 17,3 × 3 600 ≈ 62 400 J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 17,3 Wh, soit 6,2 × 10⁴ J.</mark>
+- titre: Aire sous la courbe
+  difficulte: 2
+  type: methode
+  enonce: La puissance d'un moteur vaut 2 kW pendant 10 min, puis décroît linéairement jusqu'à 0 en 5 min. Calcule l'énergie consommée en kWh.
+  indice: Un rectangle puis un triangle.
+  etapes:
+  - type: calcul
+    titre: Rectangle
+    texte: 2 kW × 1/6 h ≈ 0,333 kWh.
+  - type: calcul
+    titre: Triangle
+    texte: ½ × 2 kW × 1/12 h ≈ 0,083 kWh.
+  - type: conc
+    titre: Réponse
+    texte: <mark>E ≈ 0,417 kWh.</mark>
+- titre: Choisir une batterie
+  difficulte: 2
+  type: methode
+  enonce: Un drone doit emporter 100 Wh. Compare la masse d'une batterie au plomb (35 Wh/kg) et lithium-ion (200 Wh/kg). Laquelle choisir ?
+  indice: m = E ÷ énergie massique.
+  etapes:
+  - type: calcul
+    titre: Plomb
+    texte: 100 ÷ 35 ≈ 2,9 kg.
+  - type: calcul
+    titre: Lithium
+    texte: 100 ÷ 200 = 0,5 kg.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Lithium-ion : 0,5 kg contre 2,9 kg, indispensable pour un engin volant.</mark>'

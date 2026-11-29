@@ -1,0 +1,28 @@
+questions:
+- question: Le moment d'une force s'exprime en…
+  choix:
+  - N·m
+  - N
+  - W
+  - rad/s
+  bonne: 0
+  explication: M = F × d.
+  revoir: cours
+- question: La puissance mécanique d'un moteur vaut…
+  choix:
+  - C × ω
+  - C ÷ ω
+  - F × d
+  - C × N en tr/min
+  bonne: 0
+  explication: Analogue de F × v.
+  revoir: cours
+- question: Le point de fonctionnement moteur-charge correspond à…
+  choix:
+  - l'égalité des couples moteur et résistant
+  - le couple maximal du moteur
+  - la vitesse nulle
+  - la puissance maximale
+  bonne: 0
+  explication: 'Régime permanent : vitesse constante.'
+  revoir: cours

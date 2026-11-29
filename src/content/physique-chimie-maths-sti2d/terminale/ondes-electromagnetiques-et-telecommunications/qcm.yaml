@@ -1,0 +1,28 @@
+questions:
+- question: Pour une fréquence plus élevée, une antenne est…
+  choix:
+  - plus petite
+  - plus grande
+  - identique
+  - inutile
+  bonne: 0
+  explication: Sa taille suit la longueur d'onde.
+  revoir: cours
+- question: La transposition en fréquence permet…
+  choix:
+  - de partager un même milieu entre plusieurs transmissions
+  - d'amplifier le son
+  - de supprimer la porteuse
+  - de transmettre sans énergie
+  bonne: 0
+  explication: Chaque message occupe sa bande.
+  revoir: cours
+- question: Une fibre optique transporte…
+  choix:
+  - de la lumière
+  - un courant électrique
+  - du son
+  - des ondes radio
+  bonne: 0
+  explication: Guidée par réflexions.
+  revoir: cours

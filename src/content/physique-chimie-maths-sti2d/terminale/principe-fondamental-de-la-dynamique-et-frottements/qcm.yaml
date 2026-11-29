@@ -1,0 +1,28 @@
+questions:
+- question: Le principe fondamental de la dynamique s'écrit…
+  choix:
+  - Σ F = m a
+  - Σ F = m v
+  - Σ F = 0 toujours
+  - F = m g
+  bonne: 0
+  explication: Deuxième loi de Newton.
+  revoir: cours
+- question: En chute libre, l'accélération d'un objet…
+  choix:
+  - vaut g quelle que soit sa masse
+  - augmente avec la masse
+  - est nulle
+  - diminue avec le temps
+  bonne: 0
+  explication: a = g.
+  revoir: cours
+- question: Quand un parachutiste atteint sa vitesse limite…
+  choix:
+  - la résultante des forces est nulle
+  - il accélère encore
+  - le poids disparaît
+  - il n'y a plus de frottement
+  bonne: 0
+  explication: Frottement et poids se compensent.
+  revoir: cours

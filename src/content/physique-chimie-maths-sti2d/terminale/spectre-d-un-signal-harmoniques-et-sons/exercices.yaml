@@ -1,0 +1,46 @@
+exercices:
+- titre: Lire un spectre
+  difficulte: 1
+  type: application
+  enonce: Un son a des raies à 330, 660, 990 et 1 320 Hz. Quelle est la fréquence du fondamental ? Quel est le rang de la raie à 990 Hz ?
+  indice: Le fondamental est la plus petite fréquence non nulle.
+  etapes:
+  - type: methode
+    titre: Fondamental
+    texte: 330 Hz.
+  - type: calcul
+    titre: Rang
+    texte: 990 ÷ 330 = 3.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Fondamental 330 Hz (un mi) ; 990 Hz est l'harmonique de rang 3.</mark>
+- titre: Bande de transmission
+  difficulte: 2
+  type: methode
+  enonce: On veut transmettre un signal de 2 kHz en conservant ses harmoniques jusqu'au rang 7. Quelle bande de fréquences faut-il au minimum ?
+  indice: f₇ = 7 × f₁.
+  etapes:
+  - type: calcul
+    titre: Harmonique 7
+    texte: 7 × 2 = 14 kHz.
+  - type: methode
+    titre: Bande
+    texte: De 2 kHz (ou 0 avec composante continue) à 14 kHz.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Au moins jusqu'à 14 kHz.</mark>
+- titre: Hauteur et timbre
+  difficulte: 1
+  type: piege
+  enonce: Une guitare et un piano jouent la même note. Le spectre de la guitare a un fondamental de 220 Hz. Que vaut celui du piano ? Pourquoi les sons diffèrent-ils ?
+  indice: Même note = même hauteur.
+  etapes:
+  - type: methode
+    titre: Hauteur
+    texte: 'Même note : même fondamental, 220 Hz.'
+  - type: methode
+    titre: Différence
+    texte: Les harmoniques et leurs amplitudes ne sont pas les mêmes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>220 Hz aussi ; les sons diffèrent par leur timbre, c'est-à-dire leurs harmoniques.</mark>

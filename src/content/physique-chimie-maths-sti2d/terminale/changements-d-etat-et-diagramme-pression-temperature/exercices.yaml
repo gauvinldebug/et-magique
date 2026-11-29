@@ -1,0 +1,46 @@
+exercices:
+- titre: Bilan à deux étapes
+  difficulte: 2
+  type: methode
+  enonce: Quelle énergie faut-il pour vaporiser complètement 2,0 kg d'eau initialement à 20 °C, sous 1 bar ?
+  indice: Chauffer jusqu'à 100 °C, puis vaporiser.
+  etapes:
+  - type: calcul
+    titre: Chauffage
+    texte: 2,0 × 4 180 × 80 = 668 800 J.
+  - type: calcul
+    titre: Vaporisation
+    texte: 2,0 × 2 260 000 = 4 520 000 J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 5,2 × 10⁶ J, soit 1,4 kWh.</mark>
+- titre: Lire un diagramme
+  difficulte: 1
+  type: application
+  enonce: Sur le diagramme de l'eau, dans quel état est-elle à 50 °C sous 1 bar ? à 120 °C sous 1 bar ? à 120 °C sous 2 bar (ébullition à 120 °C environ) ?
+  indice: Compare à la courbe de vaporisation.
+  etapes:
+  - type: methode
+    titre: 50 °C, 1 bar
+    texte: 'Sous la température d''ébullition : liquide.'
+  - type: methode
+    titre: 120 °C, 1 bar
+    texte: 'Au-dessus : gaz.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Liquide ; vapeur ; à la limite liquide-vapeur sous 2 bar (ébullition dans un autocuiseur).</mark>
+- titre: Condensation
+  difficulte: 2
+  type: piege
+  enonce: Pourquoi une brûlure par la vapeur à 100 °C est-elle plus grave qu'une brûlure par l'eau à 100 °C ?
+  indice: Que libère la vapeur en se condensant sur la peau ?
+  etapes:
+  - type: methode
+    titre: Condensation
+    texte: La vapeur se liquéfie sur la peau et libère L_v.
+  - type: calcul
+    titre: Ordre de grandeur
+    texte: 2 260 kJ/kg libérés avant même que l'eau ne refroidisse.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La vapeur cède en plus son énergie de condensation, environ cinq fois l'énergie libérée par l'eau en refroidissant de 100 à 0 °C.</mark>

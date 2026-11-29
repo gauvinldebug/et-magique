@@ -1,0 +1,46 @@
+exercices:
+- titre: Énergie d'un photon
+  difficulte: 1
+  type: application
+  enonce: Calcule l'énergie d'un photon rouge de 700 nm, en joules puis en électronvolts.
+  indice: E = h c/λ.
+  etapes:
+  - type: calcul
+    titre: Joules
+    texte: 6,63 × 10⁻³⁴ × 3,00 × 10⁸ ÷ 7,00 × 10⁻⁷ ≈ 2,84 × 10⁻¹⁹ J.
+  - type: calcul
+    titre: eV
+    texte: 2,84 × 10⁻¹⁹ ÷ 1,60 × 10⁻¹⁹ ≈ 1,78 eV.
+  - type: conc
+    titre: Réponse
+    texte: <mark>E ≈ 2,8 × 10⁻¹⁹ J ≈ 1,8 eV.</mark>
+- titre: Émission d'une lampe
+  difficulte: 2
+  type: methode
+  enonce: Un atome passe d'un niveau à un autre en perdant 2,1 eV. Calcule la longueur d'onde du photon émis.
+  indice: λ = h c / ΔE.
+  etapes:
+  - type: calcul
+    titre: En joules
+    texte: 2,1 × 1,60 × 10⁻¹⁹ = 3,36 × 10⁻¹⁹ J.
+  - type: calcul
+    titre: Longueur d’onde
+    texte: 6,63 × 10⁻³⁴ × 3,00 × 10⁸ ÷ 3,36 × 10⁻¹⁹ ≈ 5,92 × 10⁻⁷ m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>λ ≈ 592 nm, lumière jaune-orangée (comme le sodium).</mark>
+- titre: Rendement d'un capteur thermique
+  difficulte: 3
+  type: bac
+  enonce: Un capteur de 2 m² reçoit 800 W/m². L'eau qui le traverse (débit 0,01 kg/s) se réchauffe de 20 °C (c = 4 180 J·kg⁻¹·K⁻¹). Calcule le rendement.
+  indice: Puissance reçue par l'eau = débit × c × Δθ.
+  etapes:
+  - type: calcul
+    titre: Puissance reçue
+    texte: 800 × 2 = 1 600 W.
+  - type: calcul
+    titre: Puissance utile
+    texte: 0,01 × 4 180 × 20 = 836 W.
+  - type: conc
+    titre: Réponse
+    texte: <mark>η = 836 ÷ 1 600 ≈ 52 %.</mark>

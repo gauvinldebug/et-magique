@@ -1,0 +1,46 @@
+exercices:
+- titre: Calculer un pH
+  difficulte: 1
+  type: application
+  enonce: Une solution a une concentration en ions oxonium de 2,5 × 10⁻⁴ mol/L. Calcule son pH. Est-elle acide ?
+  indice: pH = −log[H₃O⁺].
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: −log(2,5 × 10⁻⁴) ≈ 3,6.
+  - type: methode
+    titre: Comparaison
+    texte: 3,6 < 7.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>pH ≈ 3,6 : solution acide.</mark>'
+- titre: Préparer une dilution
+  difficulte: 2
+  type: methode
+  enonce: On veut 250 mL d'une solution à 0,020 mol/L à partir d'une solution mère à 0,50 mol/L. Quel volume prélever et avec quel matériel ?
+  indice: C₁V₁ = C₂V₂.
+  etapes:
+  - type: calcul
+    titre: Volume
+    texte: V₁ = 0,020 × 250 ÷ 0,50 = 10 mL.
+  - type: methode
+    titre: Matériel
+    texte: Pipette jaugée de 10 mL, fiole jaugée de 250 mL.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Prélever 10 mL à la pipette jaugée, compléter à 250 mL dans une fiole jaugée, agiter.</mark>
+- titre: Acidification des océans
+  difficulte: 2
+  type: bac
+  enonce: Le pH moyen des océans est passé de 8,2 à 8,1. De quel facteur la concentration en ions oxonium a-t-elle été multipliée ?
+  indice: Rapport = 10^(8,2 − 8,1).
+  etapes:
+  - type: calcul
+    titre: Rapport
+    texte: 10^(−8,1) ÷ 10^(−8,2) = 10^0,1.
+  - type: calcul
+    titre: Valeur
+    texte: 10^0,1 ≈ 1,26.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Multipliée par environ 1,26, soit 26 % d'ions oxonium en plus.</mark>

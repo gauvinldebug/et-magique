@@ -1,0 +1,28 @@
+questions:
+- question: L'énergie d'un photon est proportionnelle…
+  choix:
+  - à sa fréquence
+  - à sa longueur d'onde
+  - à l'intensité de la lumière
+  - à la surface éclairée
+  bonne: 0
+  explication: E = h f.
+  revoir: cours
+- question: Un photon UV est, par rapport à un photon rouge,…
+  choix:
+  - plus énergétique
+  - moins énergétique
+  - aussi énergétique
+  - sans énergie
+  bonne: 0
+  explication: Fréquence plus grande.
+  revoir: cours
+- question: Un capteur solaire thermique convertit le rayonnement en…
+  choix:
+  - énergie thermique
+  - énergie électrique
+  - énergie chimique
+  - énergie nucléaire
+  bonne: 0
+  explication: Il chauffe un fluide.
+  revoir: cours
