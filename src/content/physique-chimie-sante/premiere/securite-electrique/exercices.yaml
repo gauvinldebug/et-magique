@@ -1,0 +1,25 @@
+exercices:
+- titre: Lire un oscillogramme
+  difficulte: 1
+  type: application
+  enonce: Une tension a une période de 10 ms et une valeur maximale de 12 V. Calcule sa fréquence et sa valeur efficace.
+  indice: f = 1/T ; U = Umax / √2.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: f = 1 ÷ 0,010 = 100 Hz ; U = 12 ÷ 1,41 ≈ 8,5 V.
+  - type: conc
+    titre: Réponse
+    texte: <mark>f = 100 Hz ; U ≈ 8,5 V.</mark>
+- titre: Rôle de la terre
+  difficulte: 2
+  type: methode
+  enonce: Le fil de phase d'un lave-linge touche sa carcasse. Que se passe-t-il si l'appareil est relié à la terre, avec un différentiel 30 mA ? Et sans terre ?
+  indice: Suivre le chemin du courant.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: 'Avec terre : le courant de fuite part vers le sol, le différentiel détecte l''écart et coupe. Sans terre : la carcasse reste sous tension ; la personne qui la touche devient le chemin du courant.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La terre et le différentiel coupent le circuit avant tout contact dangereux ; sans terre, l'utilisateur risque l'électrisation.</mark>

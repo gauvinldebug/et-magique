@@ -1,0 +1,25 @@
+exercices:
+- titre: Appliquer la loi de Wien
+  difficulte: 1
+  type: application
+  enonce: Une étoile a un maximum d'émission à λmax = 290 nm. Calcule sa température de surface.
+  indice: T = 2,90 × 10⁻³ / λmax en mètres.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: λmax = 290 × 10⁻⁹ m ; T = 2,90 × 10⁻³ ÷ 2,90 × 10⁻⁷ = 1,00 × 10⁴ K.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>T = 10 000 K : étoile plus chaude que le Soleil, maximum dans l''ultraviolet.</mark>'
+- titre: Expliquer un détecteur
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi une lampe à détecteur infrarouge s'allume quand une personne entre, mais pas quand un radiateur froid est dans la pièce ?
+  indice: Variation du rayonnement.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: Le capteur réagit à une variation de rayonnement IR. Un objet immobile à la température de la pièce n'en provoque pas ; une personne à 37 °C qui se déplace, si.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Seule une source plus chaude et mobile modifie le rayonnement reçu et déclenche la lampe.</mark>

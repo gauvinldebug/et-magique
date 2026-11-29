@@ -1,0 +1,37 @@
+exercices:
+- titre: Identifier
+  difficulte: 1
+  type: application
+  enonce: Dans Fe³⁺ + e⁻ = Fe²⁺, identifie l'oxydant et le réducteur.
+  indice: L'oxydant est du côté des électrons.
+  etapes:
+  - type: methode
+    titre: Repérage
+    texte: Fe³⁺ est du côté des électrons.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Oxydant : Fe³⁺ ; réducteur : Fe²⁺.</mark>'
+- titre: Écrire une équation
+  difficulte: 2
+  type: methode
+  enonce: 'Écris la réaction entre le diiode et les ions thiosulfate. Données : I₂ + 2 e⁻ = 2 I⁻ ; S₄O₆²⁻ + 2 e⁻ = 2 S₂O₃²⁻.'
+  indice: Le thiosulfate S₂O₃²⁻ est le réducteur.
+  etapes:
+  - type: methode
+    titre: Demi-équations
+    texte: I₂ + 2 e⁻ → 2 I⁻ ; 2 S₂O₃²⁻ → S₄O₆²⁻ + 2 e⁻.
+  - type: conc
+    titre: Réponse
+    texte: <mark>I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻.</mark>
+- titre: Expliquer un accident
+  difficulte: 2
+  type: methode
+  enonce: Une personne verse de l'eau de Javel et du détartrant dans les toilettes et ressent une brûlure à la gorge. Explique.
+  indice: Milieu acide.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: En milieu acide, ClO⁻ réagit avec Cl⁻ et forme du dichlore gazeux, toxique pour les voies respiratoires.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le mélange a dégagé du dichlore ; il faut aérer, sortir de la pièce et ne jamais mélanger ces produits.</mark>

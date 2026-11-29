@@ -1,0 +1,28 @@
+questions:
+- question: L'incertitude-type sur la moyenne de N mesures vaut…
+  choix:
+  - σ / √N
+  - σ × N
+  - σ + N
+  - N / σ
+  bonne: 0
+  explication: Elle diminue quand N augmente.
+  revoir: cours
+- question: L'écart-type mesure…
+  choix:
+  - la dispersion des valeurs
+  - la valeur vraie
+  - l'erreur de l'opérateur seule
+  - le nombre de mesures
+  bonne: 0
+  explication: Taille du nuage de points.
+  revoir: cours
+- question: Un résultat est compatible avec la référence si…
+  choix:
+  - l'écart est petit devant l'incertitude-type
+  - il est exactement égal
+  - il est supérieur
+  - il a plus de chiffres
+  bonne: 0
+  explication: On compare l'écart à u.
+  revoir: cours

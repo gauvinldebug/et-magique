@@ -1,0 +1,25 @@
+exercices:
+- titre: Moyenne et incertitude
+  difficulte: 2
+  type: application
+  enonce: Quatre mesures de la température d'un patient donnent 37,8 ; 37,6 ; 37,9 ; 37,7 °C, avec σ = 0,13 °C. Écris le résultat et compare-le à la valeur normale de 37,0 °C.
+  indice: u = σ / √N.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Moyenne = 37,75 °C ; u = 0,13 ÷ 2 ≈ 0,07 °C ; T = 37,75 ± 0,07 °C. Écart à 37,0 : 0,75 °C, environ dix fois u.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le résultat n''est pas compatible avec 37,0 °C : le patient a une légère fièvre.</mark>'
+- titre: Chiffres significatifs
+  difficulte: 1
+  type: application
+  enonce: Combien de chiffres significatifs dans 0,0405 g ; 250 mL ; 3,20 mol/L ?
+  indice: On part du premier chiffre non nul.
+  etapes:
+  - type: methode
+    titre: Comptage
+    texte: '0,0405 : 4, 0, 5 ; 250 : 2, 5, 0 ; 3,20 : 3, 2, 0.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois chiffres significatifs dans chaque cas.</mark>
