@@ -1,0 +1,37 @@
+questions:
+- question: 'Le phonographe d''Edison date de :'
+  choix:
+  - '1877'
+  - '1925'
+  - '1948'
+  - '1789'
+  bonne: 0
+  explication: Premier appareil qui enregistre et rejoue le son.
+  revoir: cours
+- question: 'Le mastering est :'
+  choix:
+  - la dernière étape qui règle le son global
+  - la captation par les micros
+  - le choix du tempo
+  - l'écriture de la partition
+  bonne: 0
+  explication: Après le mixage.
+  revoir: cours
+- question: 'Le panoramique règle :'
+  choix:
+  - la position gauche-droite d'un son
+  - la hauteur d'une note
+  - la durée du disque
+  - le tempo
+  bonne: 0
+  explication: Dans l'espace stéréo.
+  revoir: cours
+- question: 'Glenn Gould a enregistré les Variations Goldberg en :'
+  choix:
+  - 1955 et 1981
+  - 1877 et 1925
+  - 1700 et 1750
+  - 2001 et 2010
+  bonne: 0
+  explication: Deux visions très différentes.
+  revoir: cours

@@ -1,0 +1,67 @@
+exercices:
+- titre: Calculer des harmoniques
+  difficulte: 1
+  type: application
+  enonce: Une note a pour fondamentale 110 Hz. Donne les fréquences des harmoniques 2 à 5.
+  indice: Multiples entiers.
+  etapes:
+  - type: calcul
+    titre: Harmoniques
+    texte: $220$ Hz, $330$ Hz, $440$ Hz, $550$ Hz.
+  - type: conc
+    titre: Réponse
+    texte: <mark>220, 330, 440 et 550 Hz.</mark>
+- titre: Reconnaître un timbre
+  difficulte: 2
+  type: methode
+  enonce: Une flûte et une trompette jouent le même la 3 à la même intensité. Explique pourquoi on les distingue.
+  indice: Spectre et enveloppe.
+  etapes:
+  - type: methode
+    titre: Point commun
+    texte: 'Même fondamentale (440 Hz) : même hauteur.'
+  - type: methode
+    titre: Spectre
+    texte: La trompette est riche en harmoniques aigus, la flûte proche d'un son pur.
+  - type: methode
+    titre: Enveloppe
+    texte: 'Les attaques diffèrent : souffle doux pour la flûte, attaque franche pour la trompette.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Même note, mais spectre et enveloppe différents : timbres différents.</mark>'
+- titre: Durée d'exposition
+  difficulte: 2
+  type: piege
+  enonce: 'On admet 8 h sans risque à 80 dB(A) et une durée divisée par 2 à chaque fois qu''on ajoute 3 dB. Quelle durée à 86 dB(A) ? à 92 dB(A) ? Un élève dit : « à 100 dB, c''est à peine plus qu''à 90. » Corrige.'
+  indice: + 3 dB → ÷ 2.
+  etapes:
+  - type: calcul
+    titre: 86 dB(A)
+    texte: 'Deux fois + 3 dB : $8 \div 4 = 2$ h.'
+  - type: calcul
+    titre: 92 dB(A)
+    texte: 'Quatre fois + 3 dB : $8 \div 16 = 0{,}5$ h, soit 30 min.'
+  - type: piege
+    titre: Erreur
+    texte: '10 dB de plus, c''est une intensité multipliée par 10 : la durée sans risque chute très fortement.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 h, 30 min ; 100 dB est bien plus dangereux que 90 dB.</mark>
+- titre: Corriger une salle
+  difficulte: 3
+  type: bac
+  enonce: 'Une salle de 500 m³ a une aire d''absorption équivalente de 20 m². Calcule son temps de réverbération. On veut y donner des concerts de musique de chambre (T visé ≈ 1,5 s) : que faut-il faire et avec quels matériaux ?'
+  indice: T ≈ 0,16 V/A.
+  etapes:
+  - type: calcul
+    titre: Temps actuel
+    texte: '$T \approx 0{,}16 \times \dfrac{500}{20} = 4$ s : beaucoup trop.'
+  - type: calcul
+    titre: Absorption nécessaire
+    texte: $A = 0{,}16 \times \dfrac{500}{1{,}5} \approx 53$ m², soit environ 33 m² à ajouter.
+  - type: methode
+    titre: Moyens
+    texte: Panneaux absorbants, rideaux, sièges rembourrés ; diffuseurs pour garder un son vivant.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>4 s ; il faut presque tripler l'absorption par une correction acoustique.</mark>

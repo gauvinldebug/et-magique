@@ -1,0 +1,37 @@
+questions:
+- question: 'La texture d''une chanson accompagnée à la guitare est :'
+  choix:
+  - une mélodie accompagnée
+  - une monodie
+  - une polyphonie à quatre voix
+  - un canon
+  bonne: 0
+  explication: Une voix principale et un accompagnement.
+  revoir: cours
+- question: 'Une mélodie conjointe :'
+  choix:
+  - avance par notes voisines
+  - fait de grands sauts
+  - n'a qu'une note
+  - est toujours grave
+  bonne: 0
+  explication: Le contraire est disjoint.
+  revoir: cours
+- question: '« Cette musique est joyeuse » relève :'
+  choix:
+  - de la perception subjective
+  - de la description objective
+  - de l'harmonie
+  - de l'organologie
+  bonne: 0
+  explication: Il faut ensuite la justifier.
+  revoir: cours
+- question: 'Le timbre désigne :'
+  choix:
+  - la couleur du son
+  - la vitesse
+  - la hauteur
+  - la durée
+  bonne: 0
+  explication: Ce qui distingue une flûte d'un violon.
+  revoir: cours

@@ -1,0 +1,64 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Monteverdi, Vivaldi, Bach, Haendel, Lully ; à : Le Messie, L''Orfeo, Le Clavier bien tempéré, Les Quatre Saisons, tragédie lyrique.'
+  indice: Cinq compositeurs.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Monteverdi : L''Orfeo ; Vivaldi : Quatre Saisons ; Bach : Clavier bien tempéré ; Haendel : Le Messie ; Lully : tragédie lyrique.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq associations.</mark>
+- titre: Récitatif ou aria ?
+  difficulte: 1
+  type: application
+  enonce: a) Le chanteur débite rapidement un texte qui fait avancer l'action, accompagné de quelques accords. b) La chanteuse exprime longuement sa douleur sur une mélodie ornée, avec orchestre.
+  indice: Parole ou sentiment.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Récitatif.
+  - type: methode
+    titre: b
+    texte: Aria.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) récitatif, b) aria.</mark>
+- titre: Reconnaître une fugue
+  difficulte: 2
+  type: methode
+  enonce: Décris ce que tu entends au début d'une fugue à quatre voix.
+  indice: Entrées successives du sujet.
+  etapes:
+  - type: methode
+    titre: Début
+    texte: Un thème (sujet) seul, à une voix.
+  - type: methode
+    titre: Entrées
+    texte: Le sujet entre dans une deuxième voix, puis une troisième, une quatrième, souvent à des hauteurs différentes.
+  - type: methode
+    titre: Contrepoint
+    texte: Pendant ce temps, les voix précédentes continuent avec d'autres lignes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Des entrées successives du même thème qui s'entrelacent.</mark>
+- titre: Musique et arts baroques
+  difficulte: 3
+  type: bac
+  enonce: Montre que la musique baroque partage avec la peinture et l'architecture de son temps un même goût du contraste et de l'émotion.
+  indice: Nuances, soliste, ombre et lumière.
+  etapes:
+  - type: methode
+    titre: Musique
+    texte: Nuances en terrasses, soliste contre tutti, affects opposés d'un mouvement à l'autre.
+  - type: methode
+    titre: Peinture
+    texte: Clair-obscur de Caravage, mouvements tourmentés chez Rubens.
+  - type: methode
+    titre: Architecture
+    texte: Façades et intérieurs spectaculaires (Bernin), effets de lumière.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Un même art du contraste destiné à émouvoir le spectateur et l'auditeur.</mark>

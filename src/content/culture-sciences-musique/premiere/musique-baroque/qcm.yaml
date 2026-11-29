@@ -1,0 +1,37 @@
+questions:
+- question: 'Le premier grand opéra, L''Orfeo (1607), est de :'
+  choix:
+  - Monteverdi
+  - Lully
+  - Bach
+  - Mozart
+  bonne: 0
+  explication: Naissance de l'opéra en Italie.
+  revoir: cours
+- question: 'Les nuances en terrasses consistent à :'
+  choix:
+  - passer brusquement d'une nuance à l'autre
+  - faire de longs crescendos
+  - jouer toujours piano
+  - supprimer les nuances
+  bonne: 0
+  explication: Typique du baroque.
+  revoir: cours
+- question: 'Le Messie (1742) est un oratorio de :'
+  choix:
+  - Haendel
+  - Vivaldi
+  - Rameau
+  - Monteverdi
+  bonne: 0
+  explication: Avec le célèbre « Alléluia ».
+  revoir: cours
+- question: 'Dans une fugue, le thème principal s''appelle :'
+  choix:
+  - le sujet
+  - le refrain
+  - le couplet
+  - le leitmotiv
+  bonne: 0
+  explication: Il entre successivement dans chaque voix.
+  revoir: cours

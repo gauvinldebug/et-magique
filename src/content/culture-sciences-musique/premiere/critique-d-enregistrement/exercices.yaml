@@ -1,0 +1,64 @@
+exercices:
+- titre: Remettre dans l'ordre
+  difficulte: 1
+  type: application
+  enonce: 'Classe chronologiquement : CD, phonographe, microsillon, streaming, cassette.'
+  indice: De 1877 à aujourd'hui.
+  etapes:
+  - type: methode
+    titre: Ordre
+    texte: Phonographe (1877), microsillon (1948), cassette (1963), CD (1982), streaming.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq supports dans l'ordre.</mark>
+- titre: Interprète ou studio ?
+  difficulte: 2
+  type: piege
+  enonce: 'Classe : tempo très lent, voix placée à gauche, réverbération longue ajoutée, cordes en boyau, niveau global très fort et peu nuancé, reprise non jouée.'
+  indice: Musicien ou technique.
+  etapes:
+  - type: methode
+    titre: Interprète
+    texte: Tempo très lent, cordes en boyau, reprise non jouée.
+  - type: methode
+    titre: Studio
+    texte: Voix placée à gauche (panoramique), réverbération ajoutée, niveau très fort (mastering).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois choix musicaux, trois choix techniques.</mark>
+- titre: Les deux Goldberg
+  difficulte: 2
+  type: methode
+  enonce: Glenn Gould enregistre les Variations Goldberg en 1955 et en 1981. Que montre cet exemple sur la notion d'interprétation ?
+  indice: Même œuvre, même interprète.
+  etapes:
+  - type: methode
+    titre: Constat
+    texte: Version de 1955 rapide et nerveuse, version de 1981 lente et méditative.
+  - type: methode
+    titre: Analyse
+    texte: Une interprétation dépend du moment de la vie de l'artiste et de sa vision de l'œuvre.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il n'y a pas de version définitive, même pour un seul interprète.</mark>
+- titre: Rédiger une critique
+  difficulte: 3
+  type: bac
+  enonce: Rédige le plan d'une critique comparée de deux enregistrements d'une même œuvre baroque, l'un par un orchestre moderne, l'autre par un ensemble sur instruments d'époque.
+  indice: Les cinq étapes.
+  etapes:
+  - type: methode
+    titre: Identifier
+    texte: Œuvre, compositeur, interprètes, dates des deux enregistrements.
+  - type: methode
+    titre: Décrire et comparer
+    texte: Tempo, effectif, timbre des instruments, articulation, ornements, prise de son.
+  - type: methode
+    titre: Interpréter
+    texte: Une vision lyrique et continue contre une vision vive et contrastée, inspirée des sources anciennes.
+  - type: methode
+    titre: Juger
+    texte: Avis argumenté selon des critères énoncés, en reconnaissant les qualités de l'autre version.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Une critique solide décrit avant de juger et justifie chaque jugement.</mark>

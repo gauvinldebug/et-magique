@@ -1,0 +1,37 @@
+questions:
+- question: 'Le backbeat est un accent sur :'
+  choix:
+  - les temps 2 et 4
+  - le premier temps seulement
+  - aucun temps
+  - les temps 1 et 3 uniquement
+  bonne: 0
+  explication: Typique du rock et de la pop.
+  revoir: cours
+- question: 'Le funk est associé surtout à :'
+  choix:
+  - James Brown
+  - Bob Marley
+  - Georges Brassens
+  - Daft Punk
+  bonne: 0
+  explication: Groove, basse, on the one.
+  revoir: cours
+- question: 'Le sampling consiste à :'
+  choix:
+  - réutiliser un extrait sonore enregistré
+  - jouer sans instrument
+  - chanter en latin
+  - composer une fugue
+  bonne: 0
+  explication: Central dans le hip-hop.
+  revoir: cours
+- question: 'La house est née :'
+  choix:
+  - à Chicago dans les années 1980
+  - à Vienne au XVIIIe siècle
+  - à Kingston dans les années 1960
+  - à Paris en 1913
+  bonne: 0
+  explication: Boîtes à rythmes et synthétiseurs.
+  revoir: cours

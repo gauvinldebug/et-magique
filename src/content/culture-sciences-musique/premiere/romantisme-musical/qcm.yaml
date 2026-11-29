@@ -1,0 +1,37 @@
+questions:
+- question: 'Le Roi des aulnes est un lied de :'
+  choix:
+  - Schubert
+  - Wagner
+  - Chopin
+  - Verdi
+  bonne: 0
+  explication: Sur un poème de Goethe.
+  revoir: cours
+- question: 'La Symphonie fantastique (1830) est de :'
+  choix:
+  - Berlioz
+  - Liszt
+  - Beethoven
+  - Brahms
+  bonne: 0
+  explication: Avec son idée fixe.
+  revoir: cours
+- question: 'Le leitmotiv est surtout associé à :'
+  choix:
+  - Wagner
+  - Haydn
+  - Bach
+  - Debussy
+  bonne: 0
+  explication: Motif associé à un personnage ou une idée.
+  revoir: cours
+- question: 'Chopin compose surtout pour :'
+  choix:
+  - le piano
+  - l'orgue
+  - l'orchestre d'opéra
+  - le chœur
+  bonne: 0
+  explication: Nocturnes, mazurkas, polonaises.
+  revoir: cours

@@ -1,0 +1,37 @@
+questions:
+- question: 'Le dodécaphonisme est inventé par :'
+  choix:
+  - Arnold Schoenberg
+  - Claude Debussy
+  - John Cage
+  - Steve Reich
+  bonne: 0
+  explication: Série des douze sons.
+  revoir: cours
+- question: 'Le Prélude à l''après-midi d''un faune (1894) s''ouvre sur un solo de :'
+  choix:
+  - flûte
+  - trompette
+  - piano
+  - violon
+  bonne: 0
+  explication: Debussy.
+  revoir: cours
+- question: 'La musique spectrale part de :'
+  choix:
+  - l'analyse des harmoniques d'un son
+  - la répétition de motifs
+  - le hasard
+  - les chants populaires
+  bonne: 0
+  explication: Grisey, Murail.
+  revoir: cours
+- question: 'L''IRCAM est fondé en 1977 par :'
+  choix:
+  - Pierre Boulez
+  - Pierre Schaeffer
+  - Olivier Messiaen
+  - Maurice Ravel
+  bonne: 0
+  explication: Recherche musicale et informatique.
+  revoir: cours

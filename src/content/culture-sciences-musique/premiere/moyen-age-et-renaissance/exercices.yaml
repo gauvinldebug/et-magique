@@ -1,0 +1,67 @@
+exercices:
+- titre: Chronologie
+  difficulte: 1
+  type: application
+  enonce: 'Classe dans l''ordre : Messe de Notre-Dame de Machaut, premiers neumes, Josquin des Prez, organums de Pérotin, partitions imprimées de Petrucci.'
+  indice: Du plus ancien au plus récent.
+  etapes:
+  - type: methode
+    titre: Ordre
+    texte: Neumes, organums de Pérotin, Messe de Machaut, Josquin, Petrucci (1501).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Notation, Notre-Dame, Ars nova, Renaissance, imprimerie.</mark>
+- titre: Monodie ou polyphonie ?
+  difficulte: 1
+  type: application
+  enonce: a) un chant grégorien ; b) un organum à trois voix ; c) une chanson de troubadour accompagnée d'une vièle qui double la voix.
+  indice: Combien de lignes indépendantes ?
+  etapes:
+  - type: methode
+    titre: a
+    texte: Monodie.
+  - type: methode
+    titre: b
+    texte: Polyphonie.
+  - type: methode
+    titre: c
+    texte: Monodie accompagnée (l'instrument double ou orne la voix).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Monodie, polyphonie, monodie accompagnée.</mark>
+- titre: Musique et architecture
+  difficulte: 2
+  type: methode
+  enonce: Explique le rapprochement souvent fait entre l'organum de l'école de Notre-Dame et la cathédrale gothique.
+  indice: Superposition, élévation.
+  etapes:
+  - type: methode
+    titre: Musique
+    texte: Des voix superposées sur de longues notes tenues du chant grégorien.
+  - type: methode
+    titre: Architecture
+    texte: Des étages et des voûtes superposés qui s'élèvent.
+  - type: methode
+    titre: Contexte
+    texte: 'Même lieu, même époque : Paris, fin XIIe siècle.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux arts de la superposition et de l'élévation, nés ensemble.</mark>
+- titre: Analyser Janequin
+  difficulte: 3
+  type: bac
+  enonce: Dans La Guerre de Janequin, les voix imitent des fanfares et des cris de bataille par des onomatopées. Montre en quoi cette œuvre est typique de la Renaissance.
+  indice: Texte, polyphonie, profane.
+  etapes:
+  - type: methode
+    titre: Texte
+    texte: 'La musique illustre le sens des mots : description sonore.'
+  - type: methode
+    titre: Polyphonie
+    texte: Quatre voix en imitation, rythmes vifs.
+  - type: methode
+    titre: Contexte
+    texte: Chanson profane en français, célébrant une victoire (Marignan), diffusée par l'imprimerie parisienne.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Une polyphonie au service du texte et du divertissement, typique de la Renaissance.</mark>

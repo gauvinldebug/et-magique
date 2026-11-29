@@ -1,0 +1,67 @@
+exercices:
+- titre: Remettre en ordre
+  difficulte: 1
+  type: application
+  enonce: 'Remets en ordre les parties de la forme sonate : réexposition, exposition, développement.'
+  indice: Présenter, transformer, revenir.
+  etapes:
+  - type: methode
+    titre: Ordre
+    texte: Exposition, développement, réexposition (puis éventuellement coda).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Exposition, développement, réexposition.</mark>
+- titre: Les mouvements de la symphonie
+  difficulte: 1
+  type: application
+  enonce: Donne l'ordre et le caractère des quatre mouvements d'une symphonie classique.
+  indice: Rapide, lent, menuet, finale.
+  etapes:
+  - type: methode
+    titre: '1'
+    texte: Rapide, souvent en forme sonate.
+  - type: methode
+    titre: '2'
+    texte: Lent, chantant.
+  - type: methode
+    titre: '3'
+    texte: Menuet et trio, à trois temps.
+  - type: methode
+    titre: '4'
+    texte: Finale rapide.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rapide, lent, menuet, finale.</mark>
+- titre: Baroque ou classique ?
+  difficulte: 2
+  type: methode
+  enonce: 'Classe : basse continue, crescendo progressif, clavecin, basse d''Alberti, nuances en terrasses, forme sonate.'
+  indice: Deux esthétiques.
+  etapes:
+  - type: methode
+    titre: Baroque
+    texte: Basse continue, clavecin, nuances en terrasses.
+  - type: methode
+    titre: Classique
+    texte: Crescendo progressif, basse d'Alberti, forme sonate.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois éléments pour chaque époque.</mark>
+- titre: Mozart et le théâtre
+  difficulte: 3
+  type: bac
+  enonce: Montre que Mozart fait de la musique un moyen de caractériser les personnages dans ses opéras.
+  indice: Airs, ensembles, styles.
+  etapes:
+  - type: methode
+    titre: Airs
+    texte: 'Chaque personnage a un style propre : virtuosité de la Reine de la Nuit, simplicité populaire de Papageno dans La Flûte enchantée.'
+  - type: methode
+    titre: Ensembles
+    texte: Plusieurs personnages chantent en même temps des sentiments différents, chacun avec sa ligne.
+  - type: methode
+    titre: Orchestre
+    texte: Il commente l'action, souligne l'ironie ou la tension.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La musique devient un langage dramatique qui donne vie aux personnages.</mark>

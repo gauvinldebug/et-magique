@@ -1,0 +1,61 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : sitar, kora, oud, gamelan, palmas ; à : Indonésie, flamenco, Inde du Nord, monde arabe, griots mandingues.'
+  indice: Cinq instruments ou pratiques.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Sitar : Inde du Nord ; kora : griots mandingues ; oud : monde arabe ; gamelan : Indonésie ; palmas : flamenco.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq associations.</mark>
+- titre: Raga ou tala ?
+  difficulte: 2
+  type: piege
+  enonce: 'Classe : cycle de 16 temps, notes principales, moment de la journée, sam, ornements typiques, retour au premier temps.'
+  indice: Mélodie ou rythme.
+  etapes:
+  - type: methode
+    titre: Raga
+    texte: Notes principales, moment de la journée, ornements typiques.
+  - type: methode
+    titre: Tala
+    texte: Cycle de 16 temps, sam, retour au premier temps.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le sam appartient au tala, pas au raga.</mark>
+- titre: Comprendre la polyrythmie
+  difficulte: 2
+  type: application
+  enonce: Trois percussionnistes jouent chacun un motif court répété. Explique pourquoi on parle de polyrythmie et ce qui permet aux musiciens de rester ensemble.
+  indice: Ostinato, emboîtement, repère.
+  etapes:
+  - type: methode
+    titre: Superposition
+    texte: Chaque musicien joue un ostinato différent ; les motifs se superposent et s'emboîtent.
+  - type: methode
+    titre: Repère
+    texte: Une formule de cloche (timeline) donne un repère commun.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La musique naît de l'emboîtement de rythmes différents autour d'un repère partagé.</mark>
+- titre: Debussy et le gamelan
+  difficulte: 3
+  type: bac
+  enonce: Montre, à partir de la rencontre de Debussy avec le gamelan en 1889, comment une musique extra-européenne peut renouveler la musique savante occidentale.
+  indice: Contexte, ce qu'il entend, ce qu'il en fait.
+  etapes:
+  - type: methode
+    titre: Contexte
+    texte: 'Exposition universelle de Paris, 1889 : un gamelan javanais y est présenté.'
+  - type: methode
+    titre: Ce qu'il entend
+    texte: Des couches sonores superposées, des timbres de métal, des cycles marqués par les gongs, une absence de développement à la manière classique.
+  - type: methode
+    titre: Ce qu'il en fait
+    texte: Dans Pagodes (1903), il utilise une échelle pentatonique, des couches et des résonances qui évoquent le gamelan.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La rencontre avec d'autres cultures aide Debussy à sortir du langage tonal classique.</mark>

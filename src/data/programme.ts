@@ -1710,4 +1710,22 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'anxiete-et-performance', titre: 'Le trac : comprendre l\'anxiété pour mieux danser' },
     ],
   },
+  'culture-sciences-musique': {
+    premiere: [
+      { slug: 'analyser-une-oeuvre-musicale', titre: 'Écouter en musicien : la méthode d\'analyse' },
+      { slug: 'moyen-age-et-renaissance', titre: 'Du chant grégorien à la Renaissance' },
+      { slug: 'musique-baroque', titre: 'La musique baroque : contrastes et passions' },
+      { slug: 'classicisme-musical', titre: 'Le classicisme : clarté, équilibre, forme' },
+      { slug: 'romantisme-musical', titre: 'Le romantisme : l\'artiste et ses passions' },
+      { slug: 'musique-savante-xxe-siecle', titre: 'XXe siècle : toutes les ruptures' },
+      { slug: 'histoire-et-langage-du-jazz', titre: 'Le jazz : swing, improvisation, liberté' },
+      { slug: 'musiques-populaires-actuelles', titre: 'Chanson, rock, soul, rap, électro' },
+      { slug: 'musiques-du-monde', titre: 'Musiques du monde : d\'autres façons d\'organiser le son' },
+      { slug: 'acoustique-son-et-propagation', titre: 'Acoustique 1 : le son, sa hauteur et son intensité' },
+      { slug: 'acoustique-timbre-et-salles', titre: 'Acoustique 2 : timbre, audition et acoustique des salles' },
+      { slug: 'organologie-et-facture', titre: 'Organologie : classer les instruments et comprendre leur histoire' },
+      { slug: 'musique-et-numerique', titre: 'Musique et numérique : créer, enregistrer, transformer' },
+      { slug: 'critique-d-enregistrement', titre: 'Critique d\'enregistrement : écouter et comparer des versions' },
+    ],
+  },
 };

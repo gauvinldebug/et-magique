@@ -1,0 +1,73 @@
+exercices:
+- titre: Fréquence et période
+  difficulte: 1
+  type: application
+  enonce: Une corde effectue 330 vibrations par seconde. Donne sa fréquence, sa période et la fréquence de la note une octave plus grave.
+  indice: f = 1/T ; octave = × 2.
+  etapes:
+  - type: calcul
+    titre: Fréquence
+    texte: $f = 330$ Hz.
+  - type: calcul
+    titre: Période
+    texte: $T = \dfrac{1}{330} \approx 0{,}003$ s, soit 3 ms.
+  - type: calcul
+    titre: Octave grave
+    texte: $\dfrac{330}{2} = 165$ Hz.
+  - type: conc
+    titre: Réponse
+    texte: <mark>330 Hz, 3 ms, 165 Hz.</mark>
+- titre: Longueur d'onde
+  difficulte: 2
+  type: application
+  enonce: Calcule la longueur d'onde dans l'air (v = 340 m/s) d'un son de 68 Hz puis d'un son de 3 400 Hz. Explique pourquoi on entend surtout les basses à travers un mur.
+  indice: λ = v/f.
+  etapes:
+  - type: calcul
+    titre: Son grave
+    texte: $\lambda = \dfrac{340}{68} = 5$ m.
+  - type: calcul
+    titre: Son aigu
+    texte: $\lambda = \dfrac{340}{3400} = 0{,}1$ m.
+  - type: methode
+    titre: Interprétation
+    texte: Les grandes longueurs d'onde contournent les obstacles et traversent mieux les parois.
+  - type: conc
+    titre: Réponse
+    texte: <mark>5 m et 10 cm ; les basses passent mieux.</mark>
+- titre: Additionner des décibels
+  difficulte: 2
+  type: piege
+  enonce: Un violon seul produit 70 dB. Quel niveau produisent deux violons identiques ? Et dix violons identiques ?
+  indice: 'Doubler : + 3 dB ; × 10 : + 10 dB.'
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: 'Écrire 140 dB ou 700 dB : les décibels ne s''additionnent pas.'
+  - type: calcul
+    titre: Deux violons
+    texte: $70 + 3 = 73$ dB.
+  - type: calcul
+    titre: Dix violons
+    texte: $70 + 10 = 80$ dB.
+  - type: conc
+    titre: Réponse
+    texte: <mark>73 dB et 80 dB.</mark>
+- titre: L'orage et le concert
+  difficulte: 3
+  type: bac
+  enonce: Tu vois un éclair et entends le tonnerre 3 s plus tard. À quelle distance est l'orage ? Dans une salle de 34 m, combien de temps met le son pour aller de la scène au fond ? Que peut-on en déduire pour la sonorisation des grands lieux ?
+  indice: t = d/v.
+  etapes:
+  - type: calcul
+    titre: Orage
+    texte: $d = v \times t = 340 \times 3 = 1\,020$ m, environ 1 km.
+  - type: calcul
+    titre: Salle
+    texte: $t = \dfrac{34}{340} = 0{,}1$ s.
+  - type: methode
+    titre: Conséquence
+    texte: 'Dans un stade, le décalage entre la scène et des enceintes éloignées devient audible : les ingénieurs du son retardent électroniquement les enceintes relais.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Environ 1 km, 0,1 s ; la vitesse finie du son impose d'aligner les enceintes dans le temps.</mark>
