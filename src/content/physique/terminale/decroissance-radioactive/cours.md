@@ -120,6 +120,17 @@ Contrôle rapide : 30 % est entre 50 % (une demi-vie, 5 730 ans) et 25 % (deux d
 
 Quatre fois moins de carbone 14, c'est deux divisions par deux : <mark>deux demi-vies, soit environ 11 500 ans</mark>. L'os a donc été déposé à la fin de la dernière période glaciaire.
 
+## Document : Marie Curie
+
+<figure class="document">
+<a href="/documents/physique/terminale/decroissance-radioactive-1.webp"><img src="/documents/physique/terminale/decroissance-radioactive-1.webp" width="736" height="1000" alt="Portrait photographique en noir et blanc de Marie Curie, une cinquantaine d&#x27;années, cheveux gris relevés, en robe sombre." loading="lazy" decoding="async"></a>
+<figcaption><strong>Marie Curie vers 1920, photographie d'Henri Manuel.</strong> <span class="credit">Henri Manuel. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Marie Curie (1867-1934) dirige alors le laboratoire de l'**Institut du radium**, créé pour elle à Paris. Elle a découvert avec Pierre Curie le **polonium** et le **radium** en 1898, et inventé le mot « radioactivité ».
+
+**Ce qu'il faut comprendre.** Elle est la première femme à recevoir un prix Nobel (physique, 1903) et la seule personne à en avoir reçu deux dans deux sciences différentes (chimie, 1911). À l'époque, on ignorait les dangers des rayonnements : elle manipulait les échantillons sans protection, et ses carnets sont encore aujourd'hui radioactifs. Elle meurt d'une maladie du sang probablement liée à cette exposition. C'est pourquoi les règles de **radioprotection** (distance, durée, écran) sont si importantes.
+
 ## Les pièges
 
 - Une désintégration est **aléatoire** pour un noyau, la loi ne vaut que pour un **grand nombre** de noyaux.

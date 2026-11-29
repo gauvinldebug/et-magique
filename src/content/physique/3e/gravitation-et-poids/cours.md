@@ -87,6 +87,17 @@ Un astronaute a une masse de 120 kg avec sa combinaison. Calcule son poids sur T
 
 <mark>La masse de l'astronaute n'a pas changé</mark> : c'est toujours la même quantité de matière, 120 kg. Mais la Lune, moins massive que la Terre, l'attire environ six fois moins fort. Ses muscles, habitués à la Terre, le propulsent donc beaucoup plus haut.
 
+## Document : le lever de Terre
+
+<figure class="document">
+<a href="/documents/physique/3e/gravitation-et-poids-1.webp"><img src="/documents/physique/3e/gravitation-et-poids-1.webp" width="960" height="962" alt="Photographie : au premier plan, la surface grise et cratérisée de la Lune ; au-dessus, dans le noir de l&#x27;espace, la Terre bleue et blanche à moitié éclairée." loading="lazy" decoding="async"></a>
+<figcaption><strong>« Lever de Terre », photographié par l'astronaute William Anders depuis l'orbite de la Lune, le 24 décembre 1968 (mission Apollo 8).</strong> NASA. <span class="credit">NASA / William Anders. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:NASA_Earthrise_AS08-14-2383_Apollo_8_1968-12-24.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Les trois astronautes d'**Apollo 8** sont les premiers humains à tourner autour de la Lune. En sortant de derrière elle, ils voient la Terre « se lever » au-dessus de l'horizon lunaire. La Terre paraît petite et seule dans le noir.
+
+**Ce qu'il faut comprendre.** Pour y arriver, il a fallu échapper en partie à l'**attraction de la Terre**, puis se laisser capturer par celle de la Lune : le vaisseau a tourné dix fois autour d'elle, retenu par la **gravitation**, comme la Lune tourne autour de la Terre. Sur la Lune, un astronaute pèse environ six fois moins que sur Terre, car l'intensité de la pesanteur y est plus faible, mais sa **masse** ne change pas.
+
 ## Les pièges
 
 - **Masse** en kg, avec une balance. **Poids** en N, avec un dynamomètre.

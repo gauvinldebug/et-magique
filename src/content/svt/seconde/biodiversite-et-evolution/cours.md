@@ -64,6 +64,11 @@ Dans les années 1950, le biologiste Bernard Kettlewell relâche des phalènes d
 | près de Birmingham, troncs noircis par la suie | environ 27 % | environ 13 % |
 | dans le Dorset, troncs clairs couverts de lichens | environ 6 % | environ 12 % |
 
+<figure class="document">
+<a href="/documents/svt/seconde/biodiversite-et-evolution-1.webp"><img src="/documents/svt/seconde/biodiversite-et-evolution-1.webp" width="500" height="374" alt="Photographie : deux papillons de nuit posés sur un tronc de bouleau clair, l&#x27;un sombre presque noir, très visible, l&#x27;autre clair et moucheté, presque invisible." loading="lazy" decoding="async"></a>
+<figcaption><strong>Les deux formes de la phalène du bouleau : la forme claire (typica) et la forme sombre (carbonaria).</strong> <span class="credit">Photographie : Maarten Sanne. <a href="http://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="license noopener">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Lichte_en_zwarte_versie_berkenspanner.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : dans chaque bois, les papillons les moins visibles sur les troncs survivent mieux. Les oiseaux mangent surtout ceux qui contrastent. La couleur ne change pas pendant la vie du papillon : elle est héritée de ses parents.
 
 ## Retour au problème

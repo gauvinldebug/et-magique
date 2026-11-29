@@ -91,6 +91,17 @@ L'objectif donne une image intermédiaire réelle et renversée de la Lune, dans
 
 <mark>La lunette ne rapproche pas la Lune : elle agrandit l'angle sous lequel on la voit.</mark> Sous 22°, les cratères deviennent visibles. L'image est à l'envers parce que l'image intermédiaire formée par l'objectif est renversée, et l'oculaire ne la retourne pas.
 
+## Document : les lunettes de Galilée
+
+<figure class="document">
+<a href="/documents/physique/terminale/lunette-astronomique-1.webp"><img src="/documents/physique/terminale/lunette-astronomique-1.webp" width="960" height="639" alt="Photographie de deux longues lunettes anciennes, des tubes couverts de cuir et de papier décoré, exposées dans une vitrine de musée." loading="lazy" decoding="async"></a>
+<figcaption><strong>Deux lunettes fabriquées par Galilée vers 1609-1610, conservées au Museo Galileo de Florence.</strong> <span class="credit">Photographie : Zde, Museo Galileo. <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="license noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Galilei_telescopes,_Museo_Galileo,_Florence,_Inv._242,_2428,_224088.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Deux tubes d'environ un mètre, avec une lentille à chaque bout : une **lentille convergente** de grande focale (l'objectif) et une lentille divergente (l'oculaire). La plus puissante grossit une vingtaine de fois.
+
+**Ce qu'il faut comprendre.** En 1609, Galilée perfectionne une invention hollandaise et la pointe vers le ciel. Il découvre les montagnes de la Lune, les phases de Vénus et quatre satellites qui tournent autour de **Jupiter** : la preuve que tout ne tourne pas autour de la Terre. Les lunettes astronomiques actuelles reposent sur le même principe, avec un oculaire convergent : le **grossissement** vaut le rapport des focales de l'objectif et de l'oculaire.
+
 ## Les pièges
 
 - Afocale : $F'_1 = F_2$. Ne pas confondre avec $F_1 = F'_2$.

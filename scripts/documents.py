@@ -38,10 +38,10 @@ def propre(s):
     return re.sub(r'\s+', ' ', s).strip()
 
 
-def infos(fichier):
+def infos(fichier, largeur=960):
     q = urllib.parse.urlencode({
         'action': 'query', 'format': 'json', 'titles': fichier, 'prop': 'imageinfo',
-        'iiprop': 'url|size|extmetadata', 'iiurlwidth': 1280,
+        'iiprop': 'url|size|extmetadata', 'iiurlwidth': largeur,
     })
     pages = json.loads(lire('https://commons.wikimedia.org/w/api.php?' + q))['query']['pages']
     p = next(iter(pages.values()))
@@ -55,6 +55,8 @@ def infos(fichier):
 def main():
     fichier, cible, n = sys.argv[1], sys.argv[2].strip('/'), sys.argv[3]
     titre, ii, m = infos(fichier)
+    if ii['width'] <= 960:  # Commons ne sert pas de vignette plus large que l'original : on prend la taille standard inférieure
+        titre, ii, m = infos(fichier, 500)
     licence = m.get('LicenseShortName', '')
     if not OK.search(licence) or (INTERDIT.search(licence) and not licence.lower().startswith('public')):
         sys.exit(f'Licence refusée : « {licence} » ({titre})')

@@ -59,6 +59,11 @@ Quand tout l'océan a disparu, les deux continents se rencontrent. La croûte co
 
 Près de Montgenèvre, dans les Hautes-Alpes, le massif du Chenaillet présente, de bas en haut : des péridotites transformées en serpentinites, des gabbros, puis des basaltes en coussins, ces boules typiques d'une lave refroidie brutalement dans l'eau.
 
+<figure class="document">
+<a href="/documents/svt/terminale/passe-mouvemente-de-la-terre-1.webp"><img src="/documents/svt/terminale/passe-mouvemente-de-la-terre-1.webp" width="960" height="640" alt="Photographie d&#x27;un affleurement rocheux sombre formé de boules arrondies empilées, comme des coussins, dans la montagne." loading="lazy" decoding="async"></a>
+<figcaption><strong>Des laves en coussins (pillow lavas) dans l'ophiolite du Chenaillet (Hautes-Alpes).</strong> <span class="credit">Photographie : Lionel Duchoiselle. <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="license noopener">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Pillow_Lava_of_Chenaillet_Ophiolite_in_France.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : cette succession est celle de la lithosphère océanique, de son manteau jusqu'à ses laves de surface. Les basaltes en coussins prouvent que ces laves se sont épanchées sous la mer. C'est une **ophiolite** : un morceau d'ancien océan, l'océan alpin, charrié sur le continent lors de la fermeture de cet océan.
 
 ## Retour au problème

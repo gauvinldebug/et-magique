@@ -57,6 +57,11 @@ Conséquences : fonte des glaciers et des calottes, **montée du niveau des mers
 
 Depuis 1958, des chercheurs mesurent chaque jour le dioxyde de carbone dans l'air, au sommet du volcan Mauna Loa, à Hawaï, loin de toute ville. En 1958, l'air contenait environ 315 parties par million (ppm) de CO₂. Aujourd'hui, plus de 420 ppm. La courbe monte sans cesse, avec une petite vague chaque année.
 
+<figure class="document">
+<a href="/documents/svt/4e/meteo-et-climat-1.webp"><img src="/documents/svt/4e/meteo-et-climat-1.webp" width="960" height="620" alt="Graphique : une courbe noire qui monte régulièrement de 1958 à aujourd&#x27;hui en faisant de petites dents de scie chaque année ; en ordonnée, la concentration de CO2 en ppm." loading="lazy" decoding="async"></a>
+<figcaption><strong>La courbe de Keeling : concentration de CO2 dans l'air mesurée à l'observatoire du Mauna Loa (Hawaï) depuis 1958.</strong> En ordonnée, la concentration en ppm (parties par million) ; en abscisse, les années. <span class="credit">Scripps Institution of Oceanography (UC San Diego). <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="license noopener">CC BY 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Keeling_Curve_up-to-date_-_MLO_record.png" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : la hausse est régulière et rapide, elle correspond à nos émissions. La petite vague annuelle vient de la végétation de l'hémisphère Nord : au printemps et en été, les plantes absorbent du CO₂, puis le relâchent en hiver. Cette mesure est l'une des preuves les plus solides du rôle humain dans l'augmentation du CO₂.
 
 ## Agir

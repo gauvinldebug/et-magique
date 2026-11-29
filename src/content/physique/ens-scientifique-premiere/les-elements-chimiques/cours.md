@@ -75,6 +75,17 @@ Ces réactions demandent des températures d'environ 100 millions de degrés, bi
 
 <mark>Le carbone, l'oxygène et le calcium ont été fabriqués dans des étoiles</mark>, par fusions successives jusqu'au fer. Les étoiles ont dispersé ces noyaux en mourant, et ils se sont retrouvés dans la nébuleuse qui a donné le Soleil, la Terre et ton corps.
 
+## Document : le tableau de Mendeleïev
+
+<figure class="document">
+<a href="/documents/physique/ens-scientifique-premiere/les-elements-chimiques-1.webp"><img src="/documents/physique/ens-scientifique-premiere/les-elements-chimiques-1.webp" width="619" height="784" alt="Document ancien en russe : un tableau de symboles chimiques et de nombres rangés en colonnes, avec quelques points d&#x27;interrogation." loading="lazy" decoding="async"></a>
+<figcaption><strong>La première classification périodique publiée par Dmitri Mendeleïev, en 1869.</strong> <span class="credit">Dmitri Mendeleïev. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Mendeleev%27s_periodic_table_(1869_year).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Mendeleïev range les **63 éléments** connus à son époque par masse atomique croissante, et regroupe ceux qui ont des propriétés chimiques semblables. Les points d'interrogation marquent des cases où il **laisse des trous**.
+
+**Ce qu'il faut comprendre.** Son coup de génie est d'affirmer que les trous correspondent à des éléments **pas encore découverts**, et d'en prédire les propriétés. Le gallium (1875), le scandium (1879) et le germanium (1886) lui donnent raison. Aujourd'hui, le tableau compte 118 éléments, rangés par **numéro atomique** (nombre de protons), une notion inconnue de Mendeleïev.
+
 ## Les pièges
 
 - L'élément est fixé par $Z$, pas par $A$ : un isotope reste le même élément.

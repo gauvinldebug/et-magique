@@ -109,6 +109,17 @@ Une pile Daniell contient 0,65 g de zinc, réactif limitant. Quelle charge peut-
 
 <mark>On sépare les deux demi-réactions dans deux compartiments</mark> : les électrons cédés par le zinc doivent passer par le fil pour atteindre les ions cuivre, et ce passage est le courant. Recharger une batterie, c'est imposer un courant en sens inverse avec un générateur : l'électrolyse force la réaction dans le sens non spontané.
 
+## Document : une pile de Volta
+
+<figure class="document">
+<a href="/documents/physique/terminale/piles-et-electrolyse-1.webp"><img src="/documents/physique/terminale/piles-et-electrolyse-1.webp" width="667" height="1000" alt="Photographie d&#x27;un objet ancien : une haute colonne de disques métalliques empilés, sur un socle en bois, dans une vitrine." loading="lazy" decoding="async"></a>
+<figcaption><strong>Une pile de Volta du début du XIXe siècle, musée des sciences de l'université de Coimbra (Portugal).</strong> <span class="credit">Photographie : Daderot, université de Coimbra. <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="license noopener">CC0</a>, <a href="https://commons.wikimedia.org/wiki/File:Volta_battery,_1800-1824_-_Museu_da_Ci%C3%AAncia_da_Universidade_de_Coimbra_-_University_of_Coimbra_-_Coimbra,_Portugal_-_DSC09067.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Une colonne de disques empilés : alternativement du **zinc**, du **cuivre** et du carton imbibé d'eau salée. D'où le nom de « pile ». En 1800, **Alessandro Volta** présente cette invention, le premier générateur de courant électrique continu.
+
+**Ce qu'il faut comprendre.** Chaque couple zinc-cuivre fonctionne comme une petite pile : le zinc s'**oxyde** et perd des électrons, qui circulent dans le circuit extérieur jusqu'au cuivre, où a lieu une **réduction**. En empilant les couples, on additionne les tensions. Les piles actuelles reposent toujours sur ce principe : une **réaction d'oxydoréduction** dont les électrons sont obligés de passer par le circuit.
+
 ## Les pièges
 
 - Anode = **oxydation**, cathode = **réduction**, dans tous les cas. Ce sont les signes des bornes qui s'inversent entre pile et électrolyseur.

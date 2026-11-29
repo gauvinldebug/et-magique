@@ -64,6 +64,11 @@ Les séismes et les volcans ne sont pas répartis au hasard : ils se concentrent
 
 En 79 après J.-C., le Vésuve, en Italie, entre en éruption. Pline le Jeune, qui observe la scène depuis la baie de Naples, décrit dans deux lettres à l'historien Tacite un immense nuage qui monte au-dessus du volcan et s'étale comme la cime d'un pin parasol. Son oncle, Pline l'Ancien, meurt en tentant de secourir des habitants. Les villes de Pompéi et d'Herculanum sont ensevelies sous les cendres et les nuées ardentes.
 
+<figure class="document">
+<a href="/documents/svt/4e/seismes-et-volcans-1.webp"><img src="/documents/svt/4e/seismes-et-volcans-1.webp" width="960" height="701" alt="Photographie ancienne en noir et blanc : des moulages en plâtre de corps humains recroquevillés, allongés sur le sol, à Pompéi." loading="lazy" decoding="async"></a>
+<figcaption><strong>Moulages en plâtre de victimes de l'éruption de 79, à Pompéi, photographiés par Giorgio Sommer vers 1875.</strong> Les archéologues ont coulé du plâtre dans les creux laissés par les corps dans la cendre durcie. <span class="credit">Giorgio Sommer, Metropolitan Museum of Art. <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="license noopener">CC0</a>, <a href="https://commons.wikimedia.org/wiki/File:-Plaster_Casts_of_Bodies,_Pompeii-_MET_DP262064.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : c'est l'un des plus anciens témoignages précis d'une **éruption explosive**. Le nuage décrit est une colonne de cendres et de gaz projetée à des dizaines de kilomètres de haut. Aujourd'hui encore, on appelle ce type d'éruption « plinienne ».
 
 ## Retour au problème

@@ -72,6 +72,11 @@ En 1958, Charles David Keeling commence à mesurer en continu le CO₂ de l'air 
 | 1990 | environ 355 ppm |
 | 2023 | environ 420 ppm |
 
+<figure class="document">
+<a href="/documents/svt/terminale/climat-de-demain-1.webp"><img src="/documents/svt/terminale/climat-de-demain-1.webp" width="960" height="620" alt="Graphique : une courbe noire qui monte régulièrement de 1958 à aujourd&#x27;hui en faisant de petites dents de scie chaque année ; en ordonnée, la concentration de CO2 en ppm." loading="lazy" decoding="async"></a>
+<figcaption><strong>La courbe de Keeling : concentration de CO2 dans l'air mesurée à l'observatoire du Mauna Loa (Hawaï) depuis 1958.</strong> En ordonnée, la concentration en ppm (parties par million) ; en abscisse, les années. <span class="credit">Scripps Institution of Oceanography (UC San Diego). <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="license noopener">CC BY 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Keeling_Curve_up-to-date_-_MLO_record.png" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : le CO₂ augmente chaque année, et de plus en plus vite. La courbe montre aussi une petite oscillation annuelle : au printemps et en été, la végétation de l'hémisphère nord absorbe du CO₂ et la concentration baisse un peu, puis elle remonte en hiver.
 
 ## Retour au problème

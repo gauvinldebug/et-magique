@@ -59,6 +59,11 @@ L'humain modifie les écosystèmes : déforestation, pollution, pesticides qui s
 
 Sans loups, les wapitis (de grands cerfs) se sont multipliés à Yellowstone. Ils broutaient les jeunes saules et trembles au bord des rivières. Après le retour des loups en 1995, les wapitis sont devenus moins nombreux et se sont tenus à l'écart des zones à découvert. Les arbres ont repoussé dans certaines vallées, ce qui a profité aux castors et aux oiseaux.
 
+<figure class="document">
+<a href="/documents/svt/5e/ecosystemes-et-chaines-alimentaires-1.webp"><img src="/documents/svt/5e/ecosystemes-et-chaines-alimentaires-1.webp" width="960" height="537" alt="Photographie : deux loups, l&#x27;un gris foncé, l&#x27;autre blanc, sur la berge caillouteuse d&#x27;une rivière, dans le parc de Yellowstone." loading="lazy" decoding="async"></a>
+<figcaption><strong>Des loups de la meute de Canyon dans le parc national de Yellowstone (États-Unis), en 2015.</strong> <span class="credit">Parc national de Yellowstone (NPS). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Canyon_Pack_wolves_(16078839433).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : dans un réseau alimentaire, tout est lié. Un prédateur agit non seulement sur ses proies, mais aussi, indirectement, sur ce que mangent ses proies. Les scientifiques discutent encore de l'ampleur exacte de cet effet, mais le principe est solide.
 
 ## Retour au problème

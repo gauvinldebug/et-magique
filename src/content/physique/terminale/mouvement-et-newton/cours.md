@@ -111,6 +111,17 @@ Une vitesse constante en valeur ne veut pas dire une accélération nulle : dans
 
 <mark>La dérivée donne la vitesse et l'accélération à chaque instant</mark>, et la deuxième loi de Newton relie cette accélération aux forces. Dans l'autre sens, connaissant les forces, on remonte à l'accélération, puis à la vitesse et à la position.
 
+## Document : les Principia de Newton
+
+<figure class="document">
+<a href="/documents/physique/terminale/mouvement-et-newton-1.webp"><img src="/documents/physique/terminale/mouvement-et-newton-1.webp" width="722" height="1000" alt="Page de titre d&#x27;un livre ancien en latin : Philosophiae Naturalis Principia Mathematica, Autore Is. Newton, Londini, 1687." loading="lazy" decoding="async"></a>
+<figcaption><strong>La page de titre des Philosophiae Naturalis Principia Mathematica d'Isaac Newton, Londres, 1687.</strong> <span class="credit">Isaac Newton, Londres. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Newton%27s_Principia_title_page.png" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Le titre signifie « Principes mathématiques de la philosophie naturelle ». À l'époque, la « philosophie naturelle » désigne ce que nous appelons la physique. Le livre est écrit en latin, la langue des savants dans toute l'Europe.
+
+**Ce qu'il faut comprendre.** Dans ce livre, Newton énonce les **trois lois du mouvement** que tu étudies dans ce chapitre (principe d'inertie, deuxième loi $\sum \vec F = m\vec a$, actions réciproques) et la loi de la **gravitation universelle**. Pour la première fois, les mêmes lois expliquent la chute d'une pomme et le mouvement des planètes. Ces lois restent valables tant que les vitesses sont faibles devant celle de la lumière.
+
 ## Les pièges
 
 - Accélération nulle ne veut pas dire vitesse nulle : un objet peut aller vite à vitesse constante, en ligne droite.
