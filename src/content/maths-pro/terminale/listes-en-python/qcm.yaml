@@ -1,0 +1,37 @@
+questions:
+- question: 'Avec L = [4, 7, 1], L[1] vaut :'
+  choix:
+  - '7'
+  - '4'
+  - '1'
+  - une erreur
+  bonne: 0
+  explication: Indice 1 = deuxième élément.
+  revoir: cours
+- question: '[k * 2 for k in range(4)] donne :'
+  choix:
+  - '[0, 2, 4, 6]'
+  - '[2, 4, 6, 8]'
+  - '[0, 2, 4, 6, 8]'
+  - '[1, 2, 3, 4]'
+  bonne: 0
+  explication: k prend les valeurs 0, 1, 2, 3.
+  revoir: cours
+- question: 'Pour ajouter 10 à la fin d''une liste L, on écrit :'
+  choix:
+  - L.append(10)
+  - L[10]
+  - L + 10
+  - L.remove(10)
+  bonne: 0
+  explication: append ajoute à la fin.
+  revoir: cours
+- question: 'Si L contient 6 éléments, le dernier indice est :'
+  choix:
+  - '5'
+  - '6'
+  - '7'
+  - '0'
+  bonne: 0
+  explication: De 0 à n − 1.
+  revoir: cours

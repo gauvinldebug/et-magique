@@ -1871,5 +1871,16 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'vecteurs-du-plan', titre: 'Vecteurs du plan (groupements A et B)' },
       { slug: 'trigonometrie', titre: 'Trigonométrie : cercle trigonométrique et fonction sinus (groupements A et B)' },
     ],
+    terminale: [
+      { slug: 'ajustements', titre: 'Statistique à deux variables : choisir un modèle d\'ajustement' },
+      { slug: 'arbres-de-probabilites', titre: 'Probabilités : arbres pondérés et indépendance' },
+      { slug: 'suites-geometriques', titre: 'Suites géométriques et évolutions à taux fixe' },
+      { slug: 'polynomes-de-degre-3', titre: 'Fonction cube et fonctions polynômes de degré 3' },
+      { slug: 'exponentielles-et-logarithme', titre: 'Fonctions exponentielles et logarithme décimal' },
+      { slug: 'interets-composes-et-emprunts', titre: 'Intérêts composés, emprunts et taux équivalents' },
+      { slug: 'vecteurs-de-l-espace', titre: 'Vecteurs dans l\'espace' },
+      { slug: 'trigonometrie-et-fresnel', titre: 'Trigonométrie : équations et représentation de Fresnel' },
+      { slug: 'listes-en-python', titre: 'Algorithmique : les listes en Python' },
+    ],
   },
 };

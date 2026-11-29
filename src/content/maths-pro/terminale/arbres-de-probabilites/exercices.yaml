@@ -1,0 +1,70 @@
+exercices:
+- titre: Lire un arbre
+  difficulte: 1
+  type: application
+  enonce: Dans un arbre, $P(A) = 0{,}7$, $P_A(B) = 0{,}4$ et $P_{\bar{A}}(B) = 0{,}1$. Complète les probabilités manquantes et calcule $P(A \cap B)$.
+  indice: Somme des branches d'un nœud = 1.
+  etapes:
+  - type: calcul
+    titre: Branches manquantes
+    texte: $P(\bar{A}) = 0{,}3$ ; $P_A(\bar{B}) = 0{,}6$ ; $P_{\bar{A}}(\bar{B}) = 0{,}9$.
+  - type: calcul
+    titre: Chemin
+    texte: $P(A \cap B) = 0{,}7 \times 0{,}4 = 0{,}28$
+  - type: conc
+    titre: Réponse
+    texte: <mark>P(A ∩ B) = 0,28.</mark>
+- titre: Probabilités totales
+  difficulte: 2
+  type: methode
+  enonce: Avec l'arbre précédent, calcule $P(B)$ puis $P_B(A)$.
+  indice: Additionne les chemins vers B.
+  etapes:
+  - type: calcul
+    titre: P(B)
+    texte: $0{,}28 + 0{,}3 \times 0{,}1 = 0{,}28 + 0{,}03 = 0{,}31$
+  - type: calcul
+    titre: Remonter
+    texte: $P_B(A) = \dfrac{0{,}28}{0{,}31} \approx 0{,}903$
+  - type: conc
+    titre: Réponse
+    texte: <mark>P(B) = 0,31 ; P_B(A) ≈ 0,903.</mark>
+- titre: Indépendants ou incompatibles ?
+  difficulte: 2
+  type: piege
+  enonce: 'On tire une carte : $A$ « la carte est rouge » ($P = 0{,}5$), $B$ « la carte est un pique » ($P = 0{,}25$). Un élève dit que $A$ et $B$ sont indépendants car ils « n''ont rien à voir ». Vérifie.'
+  indice: Calcule P(A ∩ B).
+  etapes:
+  - type: calcul
+    titre: Intersection
+    texte: 'Une carte rouge n''est jamais un pique : $P(A \cap B) = 0$.'
+  - type: calcul
+    titre: Produit
+    texte: $P(A) \times P(B) = 0{,}125 \neq 0$
+  - type: piege
+    titre: Erreur
+    texte: Confondre incompatibles et indépendants.
+  - type: conc
+    titre: Réponse
+    texte: <mark>A et B sont incompatibles, donc pas indépendants.</mark>
+- titre: Contrôle d'une chaîne
+  difficulte: 3
+  type: bac
+  enonce: 'Un atelier reçoit des pièces de deux fournisseurs : 70 % de F1 (2 % de défauts) et 30 % de F2 (6 % de défauts). a) Construis l''arbre. b) Calcule la probabilité qu''une pièce soit défectueuse. c) Une pièce est défectueuse : quelle est la probabilité qu''elle vienne de F2 ? d) « Venir de F2 » et « être défectueuse » sont-ils indépendants ?'
+  indice: Arbre, probabilités totales, remonter, comparer.
+  etapes:
+  - type: methode
+    titre: a)
+    texte: F1 0,7 puis D 0,02 / D̄ 0,98 ; F2 0,3 puis D 0,06 / D̄ 0,94.
+  - type: calcul
+    titre: b)
+    texte: $P(D) = 0{,}7 \times 0{,}02 + 0{,}3 \times 0{,}06 = 0{,}014 + 0{,}018 = 0{,}032$
+  - type: calcul
+    titre: c)
+    texte: $P_D(F_2) = \dfrac{0{,}018}{0{,}032} \approx 0{,}563$
+  - type: calcul
+    titre: d)
+    texte: '$P(F_2) \times P(D) = 0{,}3 \times 0{,}032 = 0{,}0096 \neq 0{,}018$ : non indépendants.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>3,2 % de défauts ; plus d'une pièce défectueuse sur deux vient de F2, qui ne fournit que 30 % des pièces.</mark>

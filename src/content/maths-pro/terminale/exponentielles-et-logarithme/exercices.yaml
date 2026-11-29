@@ -1,0 +1,73 @@
+exercices:
+- titre: Utiliser les propriétés
+  difficulte: 1
+  type: application
+  enonce: 'Écris sous la forme d''une seule puissance : $A = 1{,}5^4 \times 1{,}5^3$ ; $B = \dfrac{0{,}7^9}{0{,}7^5}$. Puis calcule $\log(10^{-4})$ et $\log(1\,000\,000)$.'
+  indice: Additionne ou soustrais les exposants.
+  etapes:
+  - type: calcul
+    titre: A
+    texte: $A = 1{,}5^7$
+  - type: calcul
+    titre: B
+    texte: $B = 0{,}7^4$
+  - type: calcul
+    titre: Logarithmes
+    texte: $\log(10^{-4}) = -4$ ; $\log(10^6) = 6$
+  - type: conc
+    titre: Réponse
+    texte: <mark>1,5⁷ ; 0,7⁴ ; −4 ; 6.</mark>
+- titre: Résoudre une équation
+  difficulte: 2
+  type: methode
+  enonce: Une ville compte 40 000 habitants et gagne 1,5 % par an. On modélise par $P(x) = 40\,000 \times 1{,}015^x$. Dans combien d'années la population atteindra-t-elle 50 000 habitants ?
+  indice: Isole 1,015^x puis prends le logarithme.
+  etapes:
+  - type: calcul
+    titre: Isoler
+    texte: $1{,}015^x = \dfrac{50\,000}{40\,000} = 1{,}25$
+  - type: calcul
+    titre: Logarithme
+    texte: $x = \dfrac{\log(1{,}25)}{\log(1{,}015)} \approx 14{,}99$
+  - type: methode
+    titre: Interpréter
+    texte: Il faut un peu moins de 15 ans.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 15 ans.</mark>
+- titre: Le sens de l'inégalité
+  difficulte: 2
+  type: piege
+  enonce: Une machine de 30 000 € perd 12 % de sa valeur par an. Un élève résout $30\,000 \times 0{,}88^n \leq 15\,000$ et trouve $n \leq 5{,}4$. Corrige.
+  indice: Signe de log(0,88).
+  etapes:
+  - type: calcul
+    titre: Isoler
+    texte: $0{,}88^n \leq 0{,}5$, donc $n \log(0{,}88) \leq \log(0{,}5)$.
+  - type: piege
+    titre: Erreur
+    texte: '$\log(0{,}88) < 0$ : diviser change le sens.'
+  - type: calcul
+    titre: Bon calcul
+    texte: $n \geq \dfrac{\log(0{,}5)}{\log(0{,}88)} \approx 5{,}42$
+  - type: conc
+    titre: Réponse
+    texte: <mark>La machine vaut moins de la moitié à partir de la 6e année (n ≥ 6).</mark>
+- titre: Bruit dans un atelier
+  difficulte: 3
+  type: bac
+  enonce: 'Le niveau sonore est $L = 10 \log\left(\dfrac{I}{10^{-12}}\right)$ (dB). a) Une ponceuse produit $I = 10^{-3}$ W/m². Calcule $L$. b) On fait fonctionner deux ponceuses identiques : l''intensité double. Calcule le nouveau niveau. c) Le port d''un casque est obligatoire à partir de 85 dB. Quelle intensité correspond à 85 dB ?'
+  indice: Pour c), résous log(x) = 8,5.
+  etapes:
+  - type: calcul
+    titre: a)
+    texte: $L = 10 \log(10^9) = 90$ dB
+  - type: calcul
+    titre: b)
+    texte: $10 \log(2 \times 10^9) = 10(\log 2 + 9) \approx 93$ dB
+  - type: calcul
+    titre: c)
+    texte: $\log\left(\dfrac{I}{10^{-12}}\right) = 8{,}5$, donc $\dfrac{I}{10^{-12}} = 10^{8{,}5}$ et $I = 10^{-3{,}5} \approx 3{,}2 \times 10^{-4}$ W/m².
+  - type: conc
+    titre: Conclusion
+    texte: '<mark>90 dB, puis environ 93 dB à deux : le casque est obligatoire dans les deux cas.</mark>'

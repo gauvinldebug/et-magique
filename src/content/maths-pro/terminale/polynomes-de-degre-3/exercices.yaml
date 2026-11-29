@@ -1,0 +1,76 @@
+exercices:
+- titre: Dériver
+  difficulte: 1
+  type: application
+  enonce: 'Calcule la dérivée de chaque fonction : $f(x) = 4x^3$ ; $g(x) = x^3 - 5x^2 + 2$ ; $h(x) = -2x^3 + 6x - 7$.'
+  indice: Dérive terme à terme.
+  etapes:
+  - type: calcul
+    titre: f
+    texte: $f'(x) = 12x^2$
+  - type: calcul
+    titre: g
+    texte: $g'(x) = 3x^2 - 10x$
+  - type: calcul
+    titre: h
+    texte: $h'(x) = -6x^2 + 6$
+  - type: conc
+    titre: Réponse
+    texte: <mark>12x² ; 3x² − 10x ; −6x² + 6.</mark>
+- titre: Tableau de variations
+  difficulte: 2
+  type: methode
+  enonce: Soit $f(x) = x^3 - 3x$ sur $[-2 ; 2]$. Calcule $f'(x)$, étudie son signe et dresse le tableau de variations. Donne les extremums locaux.
+  indice: Factorise 3x² − 3.
+  etapes:
+  - type: calcul
+    titre: Dérivée
+    texte: $f'(x) = 3x^2 - 3 = 3(x - 1)(x + 1)$
+  - type: methode
+    titre: Signe
+    texte: Positive sur $[-2 ; -1]$ et $[1 ; 2]$, négative sur $[-1 ; 1]$.
+  - type: calcul
+    titre: Valeurs
+    texte: $f(-2) = -2$ ; $f(-1) = 2$ ; $f(1) = -2$ ; $f(2) = 2$
+  - type: conc
+    titre: Réponse
+    texte: <mark>Maximum local 2 en x = −1, minimum local −2 en x = 1.</mark>
+- titre: Dérivée nulle sans extremum
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « $f(x) = x^3 + 2$ a pour dérivée $3x^2$, qui s''annule en 0, donc $f$ a un minimum en 0. » A-t-il raison ?'
+  indice: Regarde le signe autour de 0.
+  etapes:
+  - type: calcul
+    titre: Dérivée
+    texte: $f'(x) = 3x^2$
+  - type: piege
+    titre: Erreur
+    texte: '$3x^2 \geq 0$ avant et après 0 : la dérivée ne change pas de signe.'
+  - type: methode
+    titre: Variation
+    texte: $f$ est croissante sur $\mathbb{R}$.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : f n''a pas d''extremum en 0, elle est croissante partout.</mark>'
+- titre: Bénéfice d'un atelier
+  difficulte: 3
+  type: bac
+  enonce: Un atelier fabrique $x$ centaines de pièces par semaine, avec $x$ dans $[0 ; 10]$. Le bénéfice, en milliers d'euros, est $B(x) = -2x^3 + 27x^2 - 84x - 11$. a) Calcule $B'(x)$ et montre que $B'(x) = -6(x - 2)(x - 7)$. b) Dresse le tableau de variations. c) Quelle production maximise le bénéfice ? d) Combien de solutions a l'équation $B(x) = 0$ ? Donne-les à la centaine de pièces près.
+  indice: Développe −6(x − 2)(x − 7).
+  etapes:
+  - type: calcul
+    titre: a)
+    texte: $B'(x) = -6x^2 + 54x - 84$ et $-6(x^2 - 9x + 14) = -6x^2 + 54x - 84$.
+  - type: methode
+    titre: b)
+    texte: $B'$ est négative sur $[0 ; 2]$, positive sur $[2 ; 7]$, négative sur $[7 ; 10]$. $B(0) = -11$ ; $B(2) = -87$ ; $B(7) = 38$ ; $B(10) = -151$.
+  - type: calcul
+    titre: c)
+    texte: 'Maximum 38 en $x = 7$ : 700 pièces, 38 000 € de bénéfice.'
+  - type: calcul
+    titre: d)
+    texte: '0 est atteint une fois sur $[2 ; 7]$ et une fois sur $[7 ; 10]$ : environ 5,17 et 8,46.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Bénéfice maximal de 38 000 € pour 700 pièces ; l'atelier est rentable entre environ 517 et 846 pièces.</mark>

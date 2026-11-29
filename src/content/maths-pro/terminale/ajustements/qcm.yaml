@@ -1,0 +1,37 @@
+questions:
+- question: 'Des rapports successifs constants suggèrent un modèle :'
+  choix:
+  - exponentiel
+  - affine
+  - constant
+  - logarithmique
+  bonne: 0
+  explication: On multiplie par q.
+  revoir: cours
+- question: 'Pour ajuster y = k × q^x, on peut poser :'
+  choix:
+  - z = log(y)
+  - z = y²
+  - z = 1/y²
+  - z = y + x
+  bonne: 0
+  explication: Le logarithme rend la relation affine.
+  revoir: cours
+- question: 'Si l''ajustement de z = log(y) est z = ax + b, alors q vaut :'
+  choix:
+  - 10^a
+  - a
+  - log(a)
+  - 10^b
+  bonne: 0
+  explication: k = 10^b.
+  revoir: cours
+- question: 'Pour choisir un modèle, on regarde :'
+  choix:
+  - la forme du nuage, la situation et R²
+  - seulement R²
+  - seulement le premier point
+  - la couleur du graphique
+  bonne: 0
+  explication: Le sens compte.
+  revoir: cours

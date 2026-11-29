@@ -1,0 +1,67 @@
+exercices:
+- titre: Lire une liste
+  difficulte: 1
+  type: application
+  enonce: On définit `L = [5, 9, 2, 7, 4]`. Donne `L[0]`, `L[3]`, `L[-1]`, `len(L)` et `L[1:3]`.
+  indice: Les indices commencent à 0.
+  etapes:
+  - type: calcul
+    titre: Éléments
+    texte: '`L[0]` vaut 5 ; `L[3]` vaut 7 ; `L[-1]` vaut 4.'
+  - type: calcul
+    titre: Longueur et extraction
+    texte: '`len(L)` vaut 5 ; `L[1:3]` vaut `[9, 2]`.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>5 ; 7 ; 4 ; 5 ; [9, 2].</mark>
+- titre: Liste en compréhension
+  difficulte: 2
+  type: methode
+  enonce: 'Écris en compréhension : a) la liste des cubes des entiers de 1 à 6 ; b) la liste des entiers pairs de 0 à 20 ; c) la liste des termes $u_n = 2n + 3$ pour $n$ de 0 à 5.'
+  indice: '[expression for k in range(...) if ...]'
+  etapes:
+  - type: calcul
+    titre: a)
+    texte: '`[k**3 for k in range(1, 7)]` donne `[1, 8, 27, 64, 125, 216]`.'
+  - type: calcul
+    titre: b)
+    texte: '`[k for k in range(0, 21) if k % 2 == 0]`'
+  - type: calcul
+    titre: c)
+    texte: '`[2*n + 3 for n in range(6)]` donne `[3, 5, 7, 9, 11, 13]`.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une règle, une plage de valeurs et éventuellement une condition.</mark>
+- titre: Erreur d'indice
+  difficulte: 2
+  type: piege
+  enonce: Un élève veut afficher la dernière valeur de `releves = [14, 17, 16, 19]` et écrit `print(releves[4])`. Le programme plante. Explique et corrige.
+  indice: 'Quatre éléments : indices 0 à 3.'
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: 'La liste a 4 éléments, d''indices 0, 1, 2 et 3 : l''indice 4 n''existe pas.'
+  - type: methode
+    titre: Correction
+    texte: '`releves[3]`, ou mieux `releves[-1]`, qui marche quelle que soit la longueur.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>print(releves[-1]) affiche 19.</mark>
+- titre: Analyse de production
+  difficulte: 3
+  type: bac
+  enonce: 'Une machine produit chaque jour un nombre de pièces : `prod = [120, 135, 98, 142, 110, 87, 150]`. a) Écris un programme qui calcule la production moyenne. b) Écris une liste en compréhension des jours (valeurs) inférieurs à 100. c) Complète le programme pour compter les jours où la production atteint au moins 120 pièces, et donne le résultat.'
+  indice: Une boucle for pour la somme, une autre pour le compteur.
+  etapes:
+  - type: calcul
+    titre: a)
+    texte: '`total = 0`, puis `for p in prod: total = total + p`, puis `total / len(prod)` : $842 \div 7 \approx 120{,}3$ pièces.'
+  - type: calcul
+    titre: b)
+    texte: '`[p for p in prod if p < 100]` donne `[98, 87]`.'
+  - type: calcul
+    titre: c)
+    texte: '`c = 0`, puis une boucle `for p in prod:` contenant `if p >= 120:` et `c = c + 1` : les jours à 120, 135, 142 et 150 donnent `c = 4`.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Moyenne d'environ 120,3 pièces ; 2 jours sous 100 ; 4 jours à 120 ou plus.</mark>
