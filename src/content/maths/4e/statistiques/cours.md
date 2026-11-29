@@ -3,6 +3,7 @@ titre: "Statistiques"
 court: "Statistiques"
 description: "Effectifs et fréquences, moyenne simple et moyenne pondérée, médiane, étendue, lire un diagramme, comparer deux séries, expliqués avec les notes d'un bulletin et leurs coefficients. Exercices corrigés. 4e maths."
 ordre: 12
+suivant: probabilites
 publie: 2026-11-28T15:40:00
 video:
   youtube: ""

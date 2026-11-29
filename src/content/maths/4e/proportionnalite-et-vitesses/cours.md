@@ -2,7 +2,8 @@
 titre: "Proportionnalité et vitesses"
 court: "Proportionnalité et vitesses"
 description: "Reconnaître la proportionnalité sur un graphique (droite qui passe par l'origine), quatrième proportionnelle, pourcentages d'augmentation et de baisse, vitesse moyenne, distance et durée, conversions de km/h en m/s, expliqués avec un tapis roulant d'aéroport. Exercices corrigés. 4e maths."
-ordre: 9
+ordre: 6
+suivant: theoreme-de-pythagore
 publie: 2026-11-28T15:37:00
 video:
   youtube: ""
@@ -11,7 +12,6 @@ pdf:
   cours: /pdf/maths/4e/proportionnalite-et-vitesses-cours.pdf
   fiche: /pdf/maths/4e/proportionnalite-et-vitesses-fiche.pdf
   exercices: /pdf/maths/4e/proportionnalite-et-vitesses-exercices.pdf
-suivant: translations
 ---
 
 ## Le problème

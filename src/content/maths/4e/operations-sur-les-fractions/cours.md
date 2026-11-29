@@ -2,7 +2,8 @@
 titre: "Opérations sur les fractions"
 court: "Opérations sur les fractions"
 description: "Additionner et soustraire avec des dénominateurs différents, multiplier, diviser par l'inverse, simplifier, fractions de relatifs, problèmes concrets, expliqués avec des parts de pizzas découpées différemment. Exercices corrigés. 4e maths."
-ordre: 8
+ordre: 2
+suivant: puissances
 publie: 2026-11-28T15:36:00
 video:
   youtube: ""
@@ -11,7 +12,6 @@ pdf:
   cours: /pdf/maths/4e/operations-sur-les-fractions-cours.pdf
   fiche: /pdf/maths/4e/operations-sur-les-fractions-fiche.pdf
   exercices: /pdf/maths/4e/operations-sur-les-fractions-exercices.pdf
-suivant: proportionnalite-et-vitesses
 ---
 
 ## Le problème

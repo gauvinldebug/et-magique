@@ -2,7 +2,8 @@
 titre: Le théorème de Pythagore et sa réciproque
 court: Théorème de Pythagore
 description: Le théorème de Pythagore pour calculer une longueur dans un triangle rectangle, la racine carrée, la réciproque pour prouver qu'un triangle est rectangle, expliqués avec un puzzle de carrés et une corde à nœuds, avec des exercices corrigés pas à pas. 4e maths.
-ordre: 4
+ordre: 7
+suivant: theoreme-de-thales-dans-le-triangle
 publie: 2026-11-23T01:13:00
 video:
   youtube: ""
@@ -12,7 +13,6 @@ pdf:
   cours: /pdf/maths/4e/theoreme-de-pythagore-cours.pdf
   fiche: /pdf/maths/4e/theoreme-de-pythagore-fiche.pdf
   exercices: /pdf/maths/4e/theoreme-de-pythagore-exercices.pdf
-suivant: introduction-aux-fonctions
 ---
 
 ## Le problème
@@ -62,6 +62,30 @@ Les bâtisseurs de l'Antiquité utilisaient une **corde à 13 nœuds** réguliè
 
 **Méthode** : on calcule séparément le carré du plus grand côté, et la somme des carrés des deux autres, puis on compare.
 
+
+## Bien rédiger
+
+Une rédaction complète comporte toujours trois temps : **ce qu'on sait**, **la propriété utilisée**, **le calcul**.
+
+> Le triangle $EFG$ est rectangle en $E$, donc, d'après le théorème de Pythagore :
+> $FG^2 = EF^2 + EG^2$.
+
+Repère bien l'**hypoténuse** avant d'écrire l'égalité : c'est le côté en face de l'angle droit, et il est **seul** de son côté du signe égal.
+
+## Valeur exacte, valeur approchée
+
+Souvent, la racine carrée ne tombe pas juste. Si $BC^2 = 50$, alors $BC = \sqrt{50}$ : c'est la **valeur exacte**. La calculatrice donne $7{,}0710678\ldots$ : on écrit $BC \approx 7{,}07$ cm, **arrondi au centième**. On garde la valeur exacte le plus longtemps possible et on n'arrondit qu'à la fin.
+
+## Exemple guidé
+
+Le triangle $RST$ a pour côtés $RS = 8$ cm, $ST = 17$ cm et $RT = 15$ cm. Est-il rectangle ?
+
+1. **Le plus grand côté** est $[ST]$ : s'il y a un angle droit, il est en $R$.
+2. **Son carré** : $ST^2 = 17^2 = 289$.
+3. **Somme des deux autres carrés** : $RS^2 + RT^2 = 64 + 225 = 289$.
+4. **Comparer** : les deux résultats sont égaux.
+5. **Conclusion** : d'après la réciproque du théorème de Pythagore, <mark>le triangle $RST$ est rectangle en $R$</mark>.
+
 ## Retour au problème
 
 Le parc est un rectangle : la diagonale est l'hypoténuse d'un triangle rectangle de côtés 120 m et 50 m.
@@ -73,3 +97,11 @@ $$
 Inès parcourt $120 + 50 = 170$ m, Hugo 130 m. <mark>Hugo gagne 40 m</mark>.
 
 En 3e, la [trigonométrie](/maths/3e/trigonometrie/cours/) permet de calculer des longueurs dans un triangle rectangle quand on connaît un angle.
+
+## Les pièges
+
+- **Utiliser le théorème dans un triangle non rectangle** : il ne marche que s'il y a un angle droit.
+- **Mal placer l'hypoténuse** : elle est seule d'un côté de l'égalité.
+- **Additionner au lieu de soustraire** pour un petit côté : $AB^2 = BC^2 - AC^2$.
+- **Oublier la racine carrée** : $BC^2 = 25$ donne $BC = 5$, pas 25.
+- **Arrondir trop tôt** : on arrondit seulement le résultat final.

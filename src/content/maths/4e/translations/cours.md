@@ -2,7 +2,8 @@
 titre: "Translations"
 court: "Translations"
 description: "Translation définie par un point et son image, vecteur et flèche, construire l'image d'un point et d'une figure sur papier quadrillé ou à la règle, propriétés de conservation, parallélogramme associé, frises et pavages, expliqués avec un tapis roulant de bagages. Exercices corrigés. 4e maths."
-ordre: 10
+ordre: 9
+suivant: pyramides-et-cones
 publie: 2026-11-28T15:38:00
 video:
   youtube: ""
@@ -11,7 +12,6 @@ pdf:
   cours: /pdf/maths/4e/translations-cours.pdf
   fiche: /pdf/maths/4e/translations-fiche.pdf
   exercices: /pdf/maths/4e/translations-exercices.pdf
-suivant: pyramides-et-cones
 ---
 
 ## Le problème

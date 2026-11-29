@@ -1,0 +1,85 @@
+exercices:
+- titre: Calculer deux longueurs
+  difficulte: 1
+  type: application
+  enonce: Dans le triangle $ABC$, $M \in [AB]$ et $N \in [AC]$ avec $(MN) \parallel (BC)$. On donne $AM = 4$, $AB = 10$, $AC = 15$ et $BC = 12$ (en cm). Calcule $AN$ et $MN$.
+  indice: Écris l'égalité des trois rapports.
+  etapes:
+  - type: methode
+    titre: Théorème
+    texte: $\dfrac{AM}{AB} = \dfrac{AN}{AC} = \dfrac{MN}{BC}$, soit $\dfrac{4}{10} = \dfrac{AN}{15} = \dfrac{MN}{12}$
+  - type: calcul
+    titre: Calculs
+    texte: $AN = \dfrac{4 \times 15}{10} = 6$ et $MN = \dfrac{4 \times 12}{10} = 4{,}8$
+  - type: conc
+    titre: Réponse
+    texte: <mark>$AN = 6$ cm et $MN = 4{,}8$ cm.</mark>
+- titre: Le coefficient
+  difficulte: 1
+  type: application
+  enonce: Le petit triangle $AMN$ est une réduction du triangle $ABC$ de coefficient $0{,}4$. On sait que $BC = 9$ cm. Combien mesure $MN$ ?
+  indice: Le coefficient multiplie les longueurs du grand triangle.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $MN = 0{,}4 \times 9 = 3{,}6$
+  - type: conc
+    titre: Réponse
+    texte: <mark>$MN = 3{,}6$ cm.</mark>
+- titre: Le mauvais rapport
+  difficulte: 2
+  type: piege
+  enonce: Lina écrit $\dfrac{AM}{MB} = \dfrac{MN}{BC}$ avec $AM = 3$, $MB = 2$ et $BC = 10$, et trouve $MN = 15$. Pourquoi est-ce impossible, et quelle est la bonne valeur ?
+  indice: $MN$ est dans le petit triangle, il doit être plus court que $BC$.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: $MB$ n'est pas un côté du grand triangle. Il faut $AB = AM + MB = 5$.
+  - type: calcul
+    titre: Correction
+    texte: $\dfrac{3}{5} = \dfrac{MN}{10}$, donc $MN = 6$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>$MN = 6$ ; 15 est absurde car plus grand que $BC$.</mark>
+- titre: La rampe d'accès
+  difficulte: 2
+  type: methode
+  enonce: Une rampe $[AC]$ de 6 m relie le sol à une terrasse. Un poteau vertical $[MN]$ de 0,8 m la soutient, avec $N$ sur la rampe à 2 m de $A$ et $M$ au sol. La terrasse est verticale en $[BC]$. Quelle est la hauteur $BC$ de la terrasse ?
+  indice: Le poteau et le mur de la terrasse sont parallèles.
+  etapes:
+  - type: methode
+    titre: Configuration
+    texte: $(MN) \parallel (BC)$ car les deux sont verticaux ; $A$ est le sommet commun.
+  - type: calcul
+    titre: Thalès
+    texte: $\dfrac{AN}{AC} = \dfrac{MN}{BC}$, soit $\dfrac{2}{6} = \dfrac{0{,}8}{BC}$
+  - type: calcul
+    titre: Calcul
+    texte: $BC = \dfrac{6 \times 0{,}8}{2} = 2{,}4$
+  - type: conc
+    titre: Réponse
+    texte: <mark>La terrasse est à 2,4 m de haut.</mark>
+- titre: Le panneau triangulaire
+  difficulte: 3
+  type: bac
+  enonce: 'Un panneau a la forme d''un triangle $ABC$ avec $AB = 60$ cm, $AC = 80$ cm et $BC = 100$ cm. On trace une bande parallèle à $[BC]$, de $M \in [AB]$ à $N \in [AC]$, avec $AM = 45$ cm.
+
+    1. Le triangle $ABC$ est-il rectangle ?
+
+    2. Calcule $AN$ et $MN$.
+
+    3. Calcule l''aire du triangle $AMN$.'
+  indice: Pour 1, compare $BC^2$ et $AB^2 + AC^2$.
+  etapes:
+  - type: calcul
+    titre: '1'
+    texte: '$BC^2 = 10\,000$ et $AB^2 + AC^2 = 3\,600 + 6\,400 = 10\,000$ : rectangle en $A$ (réciproque de Pythagore).'
+  - type: calcul
+    titre: '2'
+    texte: $\dfrac{45}{60} = 0{,}75$ ; $AN = 0{,}75 \times 80 = 60$ et $MN = 0{,}75 \times 100 = 75$
+  - type: calcul
+    titre: '3'
+    texte: '$AMN$ est rectangle en $A$ : aire $= \dfrac{45 \times 60}{2} = 1\,350$ cm²'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rectangle en A ; AN = 60 cm, MN = 75 cm ; aire 1 350 cm².</mark>
