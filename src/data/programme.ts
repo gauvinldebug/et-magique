@@ -1081,4 +1081,18 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'performance-et-risques', titre: 'L\'amélioration de la performance est-elle sans risque ?' },
     ],
   },
+  'gestion-finance': {
+    terminale: [
+      { slug: 'systeme-d-information-comptable', titre: 'Qu\'est-ce qu\'un système d\'information comptable ?' },
+      { slug: 'acheter-vendre-et-tva', titre: 'Acheter et vendre : quelle traduction comptable ?' },
+      { slug: 'investir-et-amortir', titre: 'Investir : quelle traduction comptable ?' },
+      { slug: 'inventaire-et-image-fidele', titre: 'Communiquer une information comptable fidèle' },
+      { slug: 'mesurer-la-performance', titre: 'Mesurer la performance : des approches multiples ?' },
+      { slug: 'structure-financiere', titre: 'Quelle structure financière pour assurer la pérennité de l\'entreprise ?' },
+      { slug: 'modalites-de-financement', titre: 'Quels critères pour choisir un mode de financement ?' },
+      { slug: 'optimiser-la-tresorerie', titre: 'Optimiser la trésorerie : une nécessité ?' },
+      { slug: 'affectation-du-resultat', titre: 'L\'affectation du résultat, un choix qui engage l\'avenir ?' },
+      { slug: 'analyse-des-couts', titre: 'Qu\'apporte l\'analyse des coûts à la prise de décision ?' },
+    ],
+  },
 };

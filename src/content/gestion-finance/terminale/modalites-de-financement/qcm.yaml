@@ -1,0 +1,28 @@
+questions:
+- question: L'autofinancement est égal à…
+  choix:
+  - CAF − dividendes
+  - résultat net + emprunts
+  - capital social
+  - chiffre d'affaires − charges
+  bonne: 0
+  explication: Ce que l'entreprise garde.
+  revoir: cours
+- question: Dans un emprunt à amortissements constants…
+  choix:
+  - les annuités diminuent chaque année
+  - les annuités sont identiques
+  - les intérêts augmentent
+  - on ne paie que des intérêts
+  bonne: 0
+  explication: Le capital restant dû baisse, donc les intérêts aussi.
+  revoir: cours
+- question: Une augmentation de capital…
+  choix:
+  - renforce les capitaux propres mais peut diluer le pouvoir des associés
+  - crée une dette envers la banque
+  - est une subvention
+  - réduit les capitaux propres
+  bonne: 0
+  explication: De nouveaux associés entrent.
+  revoir: cours

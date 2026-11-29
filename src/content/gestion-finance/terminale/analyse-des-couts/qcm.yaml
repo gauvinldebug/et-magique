@@ -1,0 +1,28 @@
+questions:
+- question: La marge sur coût variable est égale à…
+  choix:
+  - chiffre d'affaires − coût variable
+  - chiffre d'affaires − toutes les charges
+  - coût variable − charges fixes
+  - résultat net + dotations
+  bonne: 0
+  explication: Elle couvre les charges fixes.
+  revoir: cours
+- question: Les charges fixes spécifiques sont…
+  choix:
+  - des charges fixes propres à un seul produit
+  - des charges qui varient avec les quantités
+  - les charges communes de l'entreprise
+  - des charges exceptionnelles
+  bonne: 0
+  explication: 'Exemple : une machine dédiée.'
+  revoir: cours
+- question: Une commande supplémentaire, dans la capacité disponible, améliore le résultat si…
+  choix:
+  - son prix dépasse le coût marginal
+  - son prix dépasse le coût complet habituel
+  - elle est payée comptant
+  - elle concerne un nouveau client
+  bonne: 0
+  explication: Seules les charges variables augmentent.
+  revoir: cours

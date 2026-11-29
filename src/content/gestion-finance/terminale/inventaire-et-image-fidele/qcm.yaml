@@ -1,0 +1,28 @@
+questions:
+- question: Le principe de prudence conduit à…
+  choix:
+  - enregistrer les pertes probables mais pas les gains latents
+  - enregistrer tous les gains possibles
+  - ne rien enregistrer à la clôture
+  - surévaluer les stocks
+  bonne: 0
+  explication: Asymétrie en faveur du lecteur des comptes.
+  revoir: cours
+- question: La dépréciation d'une créance douteuse se calcule sur…
+  choix:
+  - le montant hors taxes
+  - le montant TTC
+  - la TVA seule
+  - le chiffre d'affaires annuel
+  bonne: 0
+  explication: La TVA sera récupérée.
+  revoir: cours
+- question: Les documents de synthèse sont…
+  choix:
+  - le bilan, le compte de résultat et l'annexe
+  - le journal et le grand livre
+  - les factures
+  - la balance et le relevé bancaire
+  bonne: 0
+  explication: Ce sont les comptes annuels.
+  revoir: cours

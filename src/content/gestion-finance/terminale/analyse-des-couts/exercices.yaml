@@ -1,0 +1,25 @@
+exercices:
+- titre: Garder un produit ?
+  difficulte: 1
+  type: application
+  enonce: Un produit réalise 50 000 € de CA pour 35 000 € de coût variable et 9 000 € de charges fixes spécifiques. En coût complet, son résultat est de − 3 000 €. Faut-il l'abandonner ?
+  indice: Calcule la marge sur coût spécifique.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: MCV = 15 000 € ; marge sur coût spécifique = 15 000 − 9 000 = 6 000 € > 0.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : il dégage 6 000 € qui couvrent une partie des charges communes ; l''abandonner réduirait le résultat de 6 000 €.</mark>'
+- titre: Commande supplémentaire
+  difficulte: 2
+  type: application
+  enonce: Une entreprise produit 10 000 unités (coût complet 25 € l'unité, dont 15 € de coût variable). Sa capacité est de 12 000 unités. Un client propose 1 000 unités à 18 €. Faut-il accepter ?
+  indice: Coût marginal dans la capacité disponible.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Capacité suffisante : le coût marginal est le coût variable, 15 €. Gain : (18 − 15) × 1 000 = 3 000 €.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Oui : le résultat augmente de 3 000 €, à condition que les clients habituels ne réclament pas ce prix.</mark>'

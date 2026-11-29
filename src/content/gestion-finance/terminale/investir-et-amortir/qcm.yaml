@@ -1,0 +1,28 @@
+questions:
+- question: L'achat d'un camion utilisé six ans est…
+  choix:
+  - une immobilisation inscrite à l'actif
+  - une charge de l'exercice
+  - un produit
+  - une dette
+  bonne: 0
+  explication: Bien durable.
+  revoir: cours
+- question: Le coût d'acquisition comprend…
+  choix:
+  - les frais de transport et d'installation
+  - la TVA récupérable
+  - la formation du personnel
+  - les intérêts de l'emprunt
+  bonne: 0
+  explication: Frais nécessaires à la mise en service.
+  revoir: cours
+- question: La dotation aux amortissements…
+  choix:
+  - est une charge calculée qui ne fait sortir aucun argent
+  - est un paiement à la banque
+  - augmente la trésorerie
+  - est un produit exceptionnel
+  bonne: 0
+  explication: Le bien a déjà été payé.
+  revoir: cours

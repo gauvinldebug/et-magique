@@ -1,0 +1,28 @@
+questions:
+- question: Dans la partie double…
+  choix:
+  - chaque opération est enregistrée au débit d'un compte et au crédit d'un autre, pour le même montant
+  - chaque opération est enregistrée deux fois dans le même compte
+  - on enregistre seulement les entrées d'argent
+  - on tient deux comptabilités séparées
+  bonne: 0
+  explication: Débit = crédit.
+  revoir: cours
+- question: Les comptes de classe 6 regroupent…
+  choix:
+  - les charges
+  - les produits
+  - les immobilisations
+  - les comptes de banque
+  bonne: 0
+  explication: 'Classe 6 : charges ; classe 7 : produits.'
+  revoir: cours
+- question: La balance comptable…
+  choix:
+  - liste tous les comptes avec leurs totaux et leurs soldes
+  - est le relevé de la banque
+  - remplace le bilan
+  - n'existe qu'en papier
+  bonne: 0
+  explication: Elle vérifie l'égalité débits = crédits.
+  revoir: cours

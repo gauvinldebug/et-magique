@@ -1,0 +1,25 @@
+exercices:
+- titre: Encaissements clients
+  difficulte: 1
+  type: application
+  enonce: 'Ventes TTC : janvier 12 000 €, février 15 000 €, mars 18 000 €. Les clients paient 40 % comptant et 60 % à 30 jours. Calcule les encaissements de mars.'
+  indice: 40 % de mars + 60 % de février.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 0,4 × 18 000 + 0,6 × 15 000 = 7 200 + 9 000 = 16 200 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>16 200 € encaissés en mars.</mark>
+- titre: Diagnostic de trésorerie
+  difficulte: 2
+  type: application
+  enonce: Le budget prévoit une trésorerie négative de 2 000 € à 5 000 € chaque fin de mois toute l'année. Le FRNG est faible. Le dirigeant propose un découvert permanent. Qu'en penses-tu ?
+  indice: Ponctuel ou structurel ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'L''insuffisance est permanente : elle vient d''un FRNG trop faible. Un découvert permanent coûte cher et peut être retiré par la banque.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Problème structurel : il faut renforcer les ressources stables (emprunt à long terme, apport, mise en réserve), pas un découvert.</mark>'

@@ -1,0 +1,28 @@
+questions:
+- question: Le budget de trésorerie enregistre les ventes…
+  choix:
+  - en TTC, au mois de leur encaissement
+  - en HT, au mois de la facture
+  - en HT, au mois de la commande
+  - seulement en fin d'année
+  bonne: 0
+  explication: Ce sont des flux d'argent.
+  revoir: cours
+- question: Les dotations aux amortissements dans le budget de trésorerie…
+  choix:
+  - n'apparaissent pas
+  - sont des encaissements
+  - sont des décaissements mensuels
+  - remplacent la TVA
+  bonne: 0
+  explication: Elles ne font sortir aucun argent.
+  revoir: cours
+- question: Face à un excédent de trésorerie durable, l'entreprise peut…
+  choix:
+  - le placer ou rembourser un emprunt coûteux
+  - demander un découvert
+  - allonger ses délais clients
+  - vendre ses stocks à perte
+  bonne: 0
+  explication: L'argent ne doit pas dormir.
+  revoir: cours
