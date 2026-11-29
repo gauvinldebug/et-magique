@@ -1,0 +1,28 @@
+questions:
+- question: Sur un arbre pondéré, la probabilité d'un chemin s'obtient en…
+  choix:
+  - multipliant les probabilités des branches
+  - additionnant les probabilités des branches
+  - prenant la dernière branche
+  - divisant par le nombre de branches
+  bonne: 0
+  explication: P(A ∩ B) = P(A) × P_A(B).
+  revoir: cours
+- question: A et B sont indépendants si…
+  choix:
+  - P(A ∩ B) = P(A) × P(B)
+  - P(A ∩ B) = 0
+  - P(A) = P(B)
+  - P(A) + P(B) = 1
+  bonne: 0
+  explication: Savoir A ne change pas la probabilité de B.
+  revoir: cours
+- question: P(A) = 0,5 et P_A(B) = 0,2. Alors P(A ∩ B) vaut…
+  choix:
+  - 0,1
+  - 0,7
+  - 0,4
+  - 0,25
+  bonne: 0
+  explication: 0,5 × 0,2.
+  revoir: cours

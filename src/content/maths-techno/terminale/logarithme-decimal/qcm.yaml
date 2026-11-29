@@ -1,0 +1,28 @@
+questions:
+- question: log(0,001) vaut…
+  choix:
+  - −3
+  - '3'
+  - 0,001
+  - −0,3
+  bonne: 0
+  explication: 0,001 = 10⁻³.
+  revoir: cours
+- question: log(5) + log(20) vaut…
+  choix:
+  - '2'
+  - log(25)
+  - '100'
+  - '1'
+  bonne: 0
+  explication: log(5 × 20) = log(100).
+  revoir: cours
+- question: La solution de 2ˣ = 50 est…
+  choix:
+  - log 50 ÷ log 2
+  - 50 ÷ 2
+  - log 50 − log 2
+  - log(25)
+  bonne: 0
+  explication: On descend l'exposant avec le logarithme.
+  revoir: cours

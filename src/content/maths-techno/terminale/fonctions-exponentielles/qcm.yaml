@@ -1,0 +1,28 @@
+questions:
+- question: La fonction x ↦ 0,9ˣ est…
+  choix:
+  - décroissante
+  - croissante
+  - constante
+  - négative pour x > 0
+  bonne: 0
+  explication: 0 < 0,9 < 1.
+  revoir: cours
+- question: 2⁻² vaut…
+  choix:
+  - 1/4
+  - −4
+  - −1/4
+  - '4'
+  bonne: 0
+  explication: a⁻ˣ = 1/aˣ.
+  revoir: cours
+- question: Un taux annuel de 12 % équivaut à un taux mensuel de…
+  choix:
+  - 1,12^(1/12) − 1
+  - 12 ÷ 12 %
+  - 0,12¹²
+  - 1,12 × 12
+  bonne: 0
+  explication: On cherche c tel que c¹² = 1,12.
+  revoir: cours

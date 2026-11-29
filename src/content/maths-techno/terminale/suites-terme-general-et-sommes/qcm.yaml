@@ -1,0 +1,28 @@
+questions:
+- question: Pour une suite arithmétique de premier terme u(0) = 7 et de raison 3, u(10) vaut…
+  choix:
+  - '37'
+  - '30'
+  - '40'
+  - '21'
+  bonne: 0
+  explication: 7 + 10 × 3.
+  revoir: cours
+- question: La somme 1 + 2 + … + 50 vaut…
+  choix:
+  - 1 275
+  - 2 500
+  - 1 250
+  - 2 550
+  bonne: 0
+  explication: 50 × 51 ÷ 2.
+  revoir: cours
+- question: Combien de termes compte la somme u(3) + u(4) + … + u(20) ?
+  choix:
+  - '18'
+  - '17'
+  - '20'
+  - '23'
+  bonne: 0
+  explication: 20 − 3 + 1.
+  revoir: cours

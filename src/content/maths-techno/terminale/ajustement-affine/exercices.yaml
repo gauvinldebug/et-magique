@@ -1,0 +1,46 @@
+exercices:
+- titre: Point moyen et vérification
+  difficulte: 1
+  type: application
+  enonce: Une série donne x̄ = 12 et ȳ = 30. Une élève propose la droite y = 2x + 4. Est-ce possible pour la droite des moindres carrés ?
+  indice: La droite des moindres carrés passe par G.
+  etapes:
+  - type: calcul
+    titre: Image de x̄
+    texte: 2 × 12 + 4 = 28.
+  - type: methode
+    titre: Comparaison
+    texte: '28 ≠ 30 : la droite ne passe pas par G(12 ; 30).'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : ce n''est pas la droite des moindres carrés.</mark>'
+- titre: Prévision
+  difficulte: 2
+  type: bac
+  enonce: La droite d'ajustement du nombre d'abonnés (en milliers) en fonction du rang du mois est y = 1,8x + 6,5, établie sur les mois 1 à 12. Estime le nombre d'abonnés au mois 10, puis au mois 24, et commente.
+  indice: Distingue interpolation et extrapolation.
+  etapes:
+  - type: calcul
+    titre: Mois 10
+    texte: 1,8 × 10 + 6,5 = 24,5 milliers.
+  - type: calcul
+    titre: Mois 24
+    texte: 1,8 × 24 + 6,5 = 49,7 milliers.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 24 500 abonnés au mois 10 (interpolation fiable) ; environ 49 700 au mois 24, extrapolation qui suppose que la tendance continue.</mark>
+- titre: Changement de variable
+  difficulte: 3
+  type: methode
+  enonce: On a posé z = log(y) et obtenu l'ajustement z = 0,05x + 2. Exprime y en fonction de x et calcule y pour x = 10.
+  indice: log(y) = z donne y = 10^z.
+  etapes:
+  - type: calcul
+    titre: Retour
+    texte: y = 10^(0,05x + 2) = 100 × 10^(0,05x).
+  - type: calcul
+    titre: x = 10
+    texte: 10^(0,5 + 2) = 10^2,5 ≈ 316.
+  - type: conc
+    titre: Réponse
+    texte: <mark>y = 10^(0,05x + 2), soit environ 316 pour x = 10.</mark>

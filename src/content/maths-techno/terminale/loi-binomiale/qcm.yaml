@@ -1,0 +1,28 @@
+questions:
+- question: Si X suit B(20 ; 0,3), son espérance vaut…
+  choix:
+  - '6'
+  - 0,3
+  - '20'
+  - '14'
+  bonne: 0
+  explication: E(X) = np = 20 × 0,3.
+  revoir: cours
+- question: (5 2) vaut…
+  choix:
+  - '10'
+  - '5'
+  - '20'
+  - '7'
+  bonne: 0
+  explication: 'Ligne 5 du triangle : 1 5 10 10 5 1.'
+  revoir: cours
+- question: Pour X qui suit B(n ; p), P(X ≥ 1) vaut…
+  choix:
+  - 1 − (1 − p)ⁿ
+  - pⁿ
+  - np
+  - 1 − pⁿ
+  bonne: 0
+  explication: On passe par le contraire X = 0.
+  revoir: cours

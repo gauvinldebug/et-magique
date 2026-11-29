@@ -1,0 +1,25 @@
+exercices:
+- titre: Durée de doublement
+  difficulte: 2
+  type: methode
+  enonce: Une population de bactéries augmente de 7 % par heure. Au bout de combien d'heures aura-t-elle doublé ?
+  indice: Résous 1,07ˣ = 2.
+  etapes:
+  - type: calcul
+    titre: Logarithme
+    texte: x = log 2 ÷ log 1,07 ≈ 0,3010 ÷ 0,0294.
+  - type: conc
+    titre: Réponse
+    texte: <mark>x ≈ 10,2 heures.</mark>
+- titre: Nombre de chiffres
+  difficulte: 1
+  type: application
+  enonce: Combien de chiffres possède le nombre 3⁵⁰ ?
+  indice: Calcule log(3⁵⁰) = 50 log 3.
+  etapes:
+  - type: calcul
+    titre: Logarithme
+    texte: 50 × log 3 ≈ 50 × 0,4771 ≈ 23,86.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Partie entière 23 : 3⁵⁰ a 24 chiffres.</mark>'

@@ -1,0 +1,28 @@
+exercices:
+- titre: Taux moyen
+  difficulte: 2
+  type: methode
+  enonce: Le chiffre d'affaires d'une entreprise a augmenté de 12 %, puis baissé de 5 %, puis augmenté de 8 % sur trois ans. Calcule le taux annuel moyen.
+  indice: Coefficient global puis racine cubique.
+  etapes:
+  - type: calcul
+    titre: Global
+    texte: 1,12 × 0,95 × 1,08 ≈ 1,1491.
+  - type: calcul
+    titre: Moyen
+    texte: 1,1491^(1/3) ≈ 1,0474.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Taux moyen d'environ +4,74 % par an.</mark>
+- titre: Propriétés
+  difficulte: 1
+  type: application
+  enonce: Simplifie $\dfrac{3^{2,5} \times 3^{1,5}}{3^2}$.
+  indice: Additionne puis soustrais les exposants.
+  etapes:
+  - type: calcul
+    titre: Exposants
+    texte: 2,5 + 1,5 − 2 = 2.
+  - type: conc
+    titre: Réponse
+    texte: <mark>3² = 9.</mark>
