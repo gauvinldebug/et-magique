@@ -1048,4 +1048,21 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'strategies-des-organisations-de-la-societe-civile', titre: 'Les organisations de la société civile ont-elles besoin de stratégie ?' },
     ],
   },
+  'sciences-de-gestion': {
+    premiere: [
+      { slug: 'types-d-organisations-et-gouvernance', titre: 'Définir les différents types d\'organisations' },
+      { slug: 'individu-groupe-et-culture', titre: 'De l\'individu à l\'acteur : groupes et culture d\'organisation' },
+      { slug: 'communication-et-relations-au-travail', titre: 'Communication et relations au sein de l\'organisation' },
+      { slug: 'ressources-humaines-et-cout-du-travail', titre: 'Gérer efficacement les ressources humaines et le coût du travail' },
+      { slug: 'information-ressource', titre: 'Quand les technologies font de l\'information une ressource' },
+      { slug: 'intelligence-collective-et-numerique', titre: 'Partager l\'information : vers une intelligence collective' },
+      { slug: 'numerique-agilite-ou-rigidite', titre: 'Le numérique crée-t-il de l\'agilité ou de la rigidité ?' },
+      { slug: 'creation-et-repartition-de-la-valeur', titre: 'Qui crée la valeur et comment la mesurer ?' },
+      { slug: 'bilan-resultat-prix-cout-marge', titre: 'Lire un bilan et un compte de résultat ; prix, coût et marge' },
+      { slug: 'performance-globale', titre: 'La création de valeur conduit-elle toujours à une performance globale ?' },
+      { slug: 'le-temps-dans-la-gestion', titre: 'Le temps dans la gestion de l\'organisation' },
+      { slug: 'seuil-de-rentabilite-et-budget', titre: 'Prévoir : seuil de rentabilité et budget de trésorerie' },
+      { slug: 'performance-et-risques', titre: 'L\'amélioration de la performance est-elle sans risque ?' },
+    ],
+  },
 };

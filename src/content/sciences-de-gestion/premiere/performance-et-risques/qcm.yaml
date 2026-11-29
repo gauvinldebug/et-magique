@@ -1,0 +1,28 @@
+questions:
+- question: Une rupture technologique…
+  choix:
+  - rend brutalement obsolètes des produits existants
+  - est une panne de machine
+  - est une grève
+  - est un contrat de travail
+  bonne: 0
+  explication: Le numérique face à la pellicule photo.
+  revoir: cours
+- question: Diversifier ses fournisseurs permet…
+  choix:
+  - de réduire la dépendance
+  - d'augmenter le risque
+  - de supprimer les charges fixes
+  - d'éviter toute concurrence
+  bonne: 0
+  explication: Si l'un fait défaut, les autres prennent le relais.
+  revoir: cours
+- question: Un plan de continuité d'activité sert à…
+  choix:
+  - continuer à fonctionner en cas de crise
+  - calculer le seuil de rentabilité
+  - recruter
+  - fixer les prix
+  bonne: 0
+  explication: Il prépare la réaction.
+  revoir: cours

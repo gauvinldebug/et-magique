@@ -1,0 +1,28 @@
+questions:
+- question: Une information est…
+  choix:
+  - une donnée mise en forme et en contexte
+  - un chiffre brut
+  - un logiciel
+  - un serveur
+  bonne: 0
+  explication: Elle a un sens pour celui qui la reçoit.
+  revoir: cours
+- question: Le RGPD s'applique depuis…
+  choix:
+  - '2018'
+  - '1978'
+  - '2008'
+  - '2024'
+  bonne: 0
+  explication: 1978, c'est la création de la CNIL.
+  revoir: cours
+- question: Les données ouvertes sont…
+  choix:
+  - librement réutilisables
+  - toujours payantes
+  - secrètes
+  - réservées aux banques
+  bonne: 0
+  explication: Open data.
+  revoir: cours

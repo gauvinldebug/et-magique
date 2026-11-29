@@ -1,0 +1,28 @@
+questions:
+- question: L'intelligence collective suppose surtout…
+  choix:
+  - la mise en commun des connaissances
+  - la rétention d'information
+  - un seul expert
+  - l'absence de règles
+  bonne: 0
+  explication: Et la confiance entre membres.
+  revoir: cours
+- question: Un utilisateur « lecteur » peut…
+  choix:
+  - consulter sans modifier
+  - tout supprimer
+  - gérer les droits
+  - modifier tous les fichiers
+  bonne: 0
+  explication: Il a des droits limités.
+  revoir: cours
+- question: L'hameçonnage est…
+  choix:
+  - un courriel piégé pour voler des identifiants
+  - un outil collaboratif
+  - une base de données
+  - un droit d'accès
+  bonne: 0
+  explication: Il faut s'en méfier.
+  revoir: cours

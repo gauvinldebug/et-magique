@@ -1,0 +1,28 @@
+questions:
+- question: Un PGI se caractérise par…
+  choix:
+  - une base de données unique partagée par les modules
+  - un logiciel par salarié
+  - l'absence de comptabilité
+  - des saisies multiples
+  bonne: 0
+  explication: La saisie est unique.
+  revoir: cours
+- question: L'informatique en nuage consiste à…
+  choix:
+  - utiliser des ressources informatiques à distance via internet
+  - imprimer ses documents
+  - acheter des serveurs
+  - supprimer les logiciels
+  bonne: 0
+  explication: Cloud computing.
+  revoir: cours
+- question: Un risque de rigidité du numérique est…
+  choix:
+  - la dépendance à un éditeur
+  - la mobilité des salariés
+  - l'information en temps réel
+  - la saisie unique
+  bonne: 0
+  explication: Changer de système est long et coûteux.
+  revoir: cours

@@ -1,0 +1,25 @@
+exercices:
+- titre: Externe ou interne
+  difficulte: 1
+  type: application
+  enonce: 'Classe : a) la hausse du prix de l''électricité ; b) l''ouverture de dix magasins en un an financée à crédit ; c) l''arrivée d''une technologie qui rend le produit dépassé ; d) un seul client représentant 70 % des ventes.'
+  indice: Vient-il de l'environnement ou d'une décision de l'entreprise ?
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: a et c viennent de l'environnement ; b et d résultent de choix de l'entreprise.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Externes : a et c. Internes : b et d.</mark>'
+- titre: Plan de gestion
+  difficulte: 2
+  type: application
+  enonce: Un site de vente en ligne craint une cyberattaque qui bloquerait ses ventes. Propose trois mesures de gestion du risque.
+  indice: Prévenir, se protéger, préparer la réaction.
+  etapes:
+  - type: methode
+    titre: Pistes
+    texte: 'Prévention : mises à jour, mots de passe forts, formation. Protection : sauvegardes régulières, assurance cyber. Réaction : plan de continuité.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Par exemple : sécuriser et former, sauvegarder et s''assurer, prévoir un plan de continuité.</mark>'

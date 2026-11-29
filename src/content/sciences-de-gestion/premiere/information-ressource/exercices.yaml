@@ -1,0 +1,25 @@
+exercices:
+- titre: Donnée, information, connaissance
+  difficulte: 1
+  type: application
+  enonce: 'Classe : a) « 4,2 » ; b) « Note moyenne des avis clients en novembre : 4,2/5, en hausse de 0,3 » ; c) « Quand on répond en moins de 24 h aux réclamations, la note des avis remonte ».'
+  indice: Brut, mis en contexte, règle réutilisable.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: a) sans contexte ; b) contextualisé ; c) enseignement tiré de l'expérience.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) donnée ; b) information ; c) connaissance.</mark>
+- titre: Données personnelles
+  difficulte: 2
+  type: application
+  enonce: Un club de sport demande à ses adhérents leur nom, leur adresse électronique, leur numéro de sécurité sociale et leur religion pour envoyer une lettre d'information. Analyse au regard du RGPD.
+  indice: Principe de minimisation.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Pour une lettre d'information, le nom et l'adresse électronique suffisent ; le numéro de sécurité sociale et la religion ne sont pas nécessaires (la religion est même une donnée sensible).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Collecte excessive : seules les données nécessaires à la finalité annoncée peuvent être demandées.</mark>'

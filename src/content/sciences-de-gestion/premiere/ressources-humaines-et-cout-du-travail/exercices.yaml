@@ -1,0 +1,25 @@
+exercices:
+- titre: Coût du travail
+  difficulte: 1
+  type: application
+  enonce: 'Salaire brut : 2 000 €. Cotisations salariales : 22 %. Cotisations patronales : 30 %. Calcule le net et le coût pour l''employeur.'
+  indice: Net = brut × 0,78 ; coût = brut × 1,30.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Net : 2 000 × 0,78 = 1 560 €. Coût : 2 000 × 1,30 = 2 600 €.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Net : 1 560 € ; coût employeur : 2 600 €.</mark>'
+- titre: Productivité et turnover
+  difficulte: 2
+  type: application
+  enonce: 'Un atelier de 20 salariés a produit 12 000 pièces en 3 000 heures. Dans l''année, 4 personnes sont arrivées et 6 sont parties. Calcule la productivité horaire et le taux de rotation (effectif moyen : 20).'
+  indice: Production / heures ; [(entrées + sorties) / 2] / effectif.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Productivité : 12 000 / 3 000 = 4 pièces par heure. Rotation : [(4 + 6) / 2] / 20 × 100 = 25 %.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>4 pièces par heure ; turnover de 25 %, signal d'alerte à analyser.</mark>

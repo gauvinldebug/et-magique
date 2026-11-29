@@ -1,0 +1,28 @@
+questions:
+- question: Le coût du travail pour l'employeur est…
+  choix:
+  - le salaire brut plus les cotisations patronales
+  - le salaire net
+  - le salaire brut seul
+  - le SMIC
+  bonne: 0
+  explication: C'est ce que l'entreprise paie réellement.
+  revoir: cours
+- question: L'approche par les compétences s'intéresse…
+  choix:
+  - à ce que la personne sait réellement faire
+  - seulement au diplôme
+  - à l'âge
+  - au contrat de travail
+  bonne: 0
+  explication: Elle inclut les acquis de l'expérience.
+  revoir: cours
+- question: La productivité du travail se calcule par…
+  choix:
+  - production / quantité de travail
+  - salaire / production
+  - effectif / chiffre d'affaires
+  - absences / effectif
+  bonne: 0
+  explication: Par salarié ou par heure.
+  revoir: cours

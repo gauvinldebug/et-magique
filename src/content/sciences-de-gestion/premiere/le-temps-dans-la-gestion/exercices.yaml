@@ -1,0 +1,25 @@
+exercices:
+- titre: Valeur acquise
+  difficulte: 1
+  type: application
+  enonce: Une entreprise place 20 000 € à 3 % par an pendant 2 ans (intérêts composés). Quelle somme obtient-elle ?
+  indice: 20 000 × 1,03².
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 20 000 × 1,03 × 1,03 = 21 218 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>21 218 €.</mark>
+- titre: Contraintes temporelles
+  difficulte: 2
+  type: application
+  enonce: 'Classe chaque contrainte : a) la clôture des comptes au 31 décembre ; b) l''afflux de clients dans une station balnéaire en août ; c) la durée de 20 minutes d''un cycle de cuisson industriel.'
+  indice: Institutionnelle, sectorielle, technologique.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: a) règle légale ; b) saisonnalité du secteur ; c) contrainte de la machine.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) institutionnelle ; b) sectorielle ; c) technologique.</mark>
