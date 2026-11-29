@@ -1,0 +1,37 @@
+questions:
+- question: Le milieu intérieur comprend…
+  choix:
+  - plasma, liquide interstitiel et lymphe
+  - le liquide intracellulaire
+  - le contenu de l'intestin
+  - l'urine
+  bonne: 0
+  explication: Liquides extracellulaires.
+  revoir: cours
+- question: La veine porte conduit le sang…
+  choix:
+  - de l'intestin au foie
+  - du cœur aux poumons
+  - du foie au rein
+  - du rein à la vessie
+  bonne: 0
+  explication: Système porte hépatique.
+  revoir: cours
+- question: La pompe Na⁺/K⁺…
+  choix:
+  - consomme de l'ATP
+  - fonctionne par diffusion
+  - fait entrer le Na⁺
+  - transporte le glucose
+  bonne: 0
+  explication: Transport actif primaire.
+  revoir: cours
+- question: L'osmose est le passage…
+  choix:
+  - de l'eau vers le milieu le plus concentré
+  - des ions vers le milieu le moins concentré
+  - du glucose par une pompe
+  - des protéines
+  bonne: 0
+  explication: Aquaporines.
+  revoir: cours

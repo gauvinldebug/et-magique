@@ -1,0 +1,37 @@
+questions:
+- question: L'unité fonctionnelle du rein est…
+  choix:
+  - le néphron
+  - le glomérule seul
+  - l'uretère
+  - la vessie
+  bonne: 0
+  explication: Un million par rein.
+  revoir: cours
+- question: La filtration glomérulaire retient…
+  choix:
+  - les protéines et les cellules sanguines
+  - le glucose
+  - l'urée
+  - les ions
+  bonne: 0
+  explication: Selon la taille.
+  revoir: cours
+- question: Le glucose apparaît dans l'urine quand…
+  choix:
+  - les transporteurs sont saturés
+  - la glycémie est normale
+  - l'urée est filtrée
+  - la diurèse baisse
+  bonne: 0
+  explication: Seuil vers 1,8 g/L.
+  revoir: cours
+- question: L'uretère relie…
+  choix:
+  - le rein à la vessie
+  - la vessie à l'extérieur
+  - le rein au cœur
+  - deux néphrons
+  bonne: 0
+  explication: À ne pas confondre avec l'urètre.
+  revoir: cours

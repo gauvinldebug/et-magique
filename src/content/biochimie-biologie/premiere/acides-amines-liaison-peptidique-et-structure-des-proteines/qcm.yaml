@@ -1,0 +1,37 @@
+questions:
+- question: Une liaison peptidique est une liaison…
+  choix:
+  - amide
+  - ester
+  - osidique
+  - hydrogène
+  bonne: 0
+  explication: –CO–NH–.
+  revoir: cours
+- question: Un pont disulfure relie deux…
+  choix:
+  - cystéines
+  - valines
+  - lysines
+  - sérines
+  bonne: 0
+  explication: Groupes –SH.
+  revoir: cours
+- question: La valine a une chaîne latérale…
+  choix:
+  - hydrophobe
+  - chargée positivement
+  - chargée négativement
+  - porteuse d'un –OH
+  bonne: 0
+  explication: –CH(CH₃)₂.
+  revoir: cours
+- question: La dénaturation d'une protéine…
+  choix:
+  - détruit sa forme sans couper sa séquence
+  - coupe toutes les liaisons peptidiques
+  - ajoute des acides aminés
+  - la rend plus active
+  bonne: 0
+  explication: Liaisons faibles rompues.
+  revoir: cours

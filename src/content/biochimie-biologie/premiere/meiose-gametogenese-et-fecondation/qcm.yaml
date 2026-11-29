@@ -1,0 +1,37 @@
+questions:
+- question: Une cellule haploïde humaine a…
+  choix:
+  - 23 chromosomes
+  - 46 chromosomes
+  - 92 chromosomes
+  - 22 chromosomes
+  bonne: 0
+  explication: n = 23.
+  revoir: cours
+- question: En anaphase I de méiose se séparent…
+  choix:
+  - les chromosomes homologues
+  - les chromatides sœurs
+  - les noyaux
+  - les mitochondries
+  bonne: 0
+  explication: Division réductionnelle.
+  revoir: cours
+- question: L'ovocyte expulsé à l'ovulation est bloqué en…
+  choix:
+  - métaphase II
+  - prophase I
+  - anaphase I
+  - télophase II
+  bonne: 0
+  explication: Il attend la fécondation.
+  revoir: cours
+- question: Une méiose féminine produit…
+  choix:
+  - un seul gamète fonctionnel
+  - quatre gamètes
+  - deux gamètes
+  - aucun globule polaire
+  bonne: 0
+  explication: Divisions asymétriques.
+  revoir: cours

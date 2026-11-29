@@ -1,0 +1,64 @@
+exercices:
+- titre: Cible d'une méthode
+  difficulte: 1
+  type: application
+  enonce: Quelle étape de la reproduction est ciblée par le préservatif, la pilule œstroprogestative et le stérilet au cuivre ?
+  indice: Une étape chacun.
+  etapes:
+  - type: methode
+    titre: Préservatif
+    texte: Empêche la rencontre des gamètes.
+  - type: methode
+    titre: Pilule
+    texte: Bloque l'ovulation.
+  - type: methode
+    titre: Stérilet au cuivre
+    texte: Empêche la fécondation et la nidation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rencontre des gamètes, ovulation, fécondation et nidation.</mark>
+- titre: Courbes sous pilule
+  difficulte: 2
+  type: methode
+  enonce: Explique pourquoi, sous pilule œstroprogestative, la progestérone naturelle de la femme reste basse tout le mois.
+  indice: Qui sécrète la progestérone ?
+  etapes:
+  - type: methode
+    titre: Origine
+    texte: La progestérone naturelle est sécrétée par le corps jaune.
+  - type: methode
+    titre: Sous pilule
+    texte: Pas d'ovulation, donc pas de corps jaune.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Sans ovulation, aucun corps jaune ne se forme : la progestérone naturelle reste basse.</mark>'
+- titre: Protocole de FIV
+  difficulte: 2
+  type: bac
+  enonce: Dans un protocole de FIV, on injecte de la FSH pendant 10 jours, puis de l'hCG au jour 11, et on ponctionne les ovocytes 36 h plus tard. Justifie chaque étape.
+  indice: FSH, puis imitation de la LH.
+  etapes:
+  - type: methode
+    titre: FSH
+    texte: Fait mûrir plusieurs follicules.
+  - type: methode
+    titre: hCG
+    texte: Imite le pic de LH, déclenche la maturation finale.
+  - type: methode
+    titre: Ponction
+    texte: Elle a lieu juste avant l'ovulation, qui survient environ 36 h après le pic.
+  - type: conc
+    titre: Réponse
+    texte: <mark>On fait mûrir puis on déclenche, et on récupère les ovocytes juste avant leur libération.</mark>
+- titre: Les saignements
+  difficulte: 2
+  type: piege
+  enonce: Une élève pense que la pilule fonctionne en supprimant les règles. Corrige.
+  indice: Ce que la pilule bloque vraiment.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Les saignements de la semaine d'arrêt viennent de la chute des hormones de synthèse.
+  - type: conc
+    titre: Correction
+    texte: <mark>La pilule bloque l'ovulation et épaissit la glaire ; les saignements à l'arrêt ne sont pas de vraies règles.</mark>

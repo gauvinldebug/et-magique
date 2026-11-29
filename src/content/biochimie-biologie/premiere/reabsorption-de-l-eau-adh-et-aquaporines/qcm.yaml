@@ -1,0 +1,37 @@
+questions:
+- question: L'ADH est libérée par…
+  choix:
+  - la neurohypophyse
+  - le pancréas
+  - le rein
+  - la thyroïde
+  bonne: 0
+  explication: Produite par l'hypothalamus.
+  revoir: cours
+- question: L'ADH agit sur…
+  choix:
+  - le tube collecteur
+  - le glomérule
+  - la vessie
+  - l'uretère
+  bonne: 0
+  explication: Aquaporines.
+  revoir: cours
+- question: Les aquaporines laissent passer…
+  choix:
+  - l'eau
+  - le glucose
+  - les protéines
+  - l'urée uniquement
+  bonne: 0
+  explication: Canaux à eau.
+  revoir: cours
+- question: L'éthanol…
+  choix:
+  - inhibe la sécrétion d'ADH
+  - stimule la sécrétion d'ADH
+  - n'a pas d'effet sur le rein
+  - bloque la filtration
+  bonne: 0
+  explication: Déshydratation.
+  revoir: cours

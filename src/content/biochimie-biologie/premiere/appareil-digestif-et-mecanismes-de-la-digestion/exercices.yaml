@@ -1,0 +1,58 @@
+exercices:
+- titre: Enzyme et substrat
+  difficulte: 1
+  type: application
+  enonce: Quel nutriment obtient-on par la digestion complète de l'amidon, et quelles enzymes interviennent ?
+  indice: Deux étapes.
+  etapes:
+  - type: methode
+    titre: Étapes
+    texte: 'Amylase : amidon → maltose ; maltase : maltose → glucose.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Du glucose, grâce à l'amylase puis à la maltase.</mark>
+- titre: Digestion in vitro
+  difficulte: 2
+  type: bac
+  enonce: 'Tube A : empois d''amidon + salive à 37 °C. Tube B : empois + eau à 37 °C. Tube C : empois + salive à 0 °C. Après 20 min, seul A est négatif au lugol et positif au Fehling. Interprète.'
+  indice: Rôle de chaque tube.
+  etapes:
+  - type: methode
+    titre: Tube B
+    texte: 'Témoin : sans enzyme, l''amidon n''est pas hydrolysé.'
+  - type: methode
+    titre: Tube C
+    texte: À 0 °C, l'enzyme est presque inactive.
+  - type: methode
+    titre: Tube A
+    texte: L'amylase a hydrolysé l'amidon en sucres réducteurs.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>L'amylase salivaire hydrolyse l'amidon, à condition d'une température proche de 37 °C.</mark>
+- titre: Rôle de la bile
+  difficulte: 2
+  type: methode
+  enonce: Explique pourquoi un patient dont le canal biliaire est bouché digère mal les graisses.
+  indice: Surface de contact.
+  etapes:
+  - type: methode
+    titre: Rôle normal
+    texte: Les sels biliaires fractionnent les graisses en fines gouttelettes.
+  - type: methode
+    titre: Sans bile
+    texte: Les gouttes restent grosses, la lipase n'agit qu'en surface.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Sans émulsion, la surface d''action de la lipase est faible : les lipides sont mal hydrolysés.</mark>'
+- titre: Amylase dans l'estomac
+  difficulte: 2
+  type: piege
+  enonce: Un élève dit que l'amylase salivaire continue à digérer l'amidon tout au long du tube digestif. Corrige.
+  indice: pH de l'estomac.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le pH de l'estomac (≈ 2) est très éloigné du pH optimal de l'amylase (≈ 7).
+  - type: conc
+    titre: Correction
+    texte: <mark>L'amylase salivaire est inactivée dans l'estomac ; l'amylase pancréatique prend le relais dans l'intestin.</mark>

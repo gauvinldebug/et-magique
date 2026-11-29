@@ -1,0 +1,52 @@
+exercices:
+- titre: Identifier les acteurs
+  difficulte: 1
+  type: application
+  enonce: Lors d'une déshydratation, l'hypophyse libère de l'ADH, qui agit sur les cellules du tube collecteur du rein. Identifie émetteur, messager, voie et effecteur.
+  indice: Quatre éléments.
+  etapes:
+  - type: methode
+    titre: Acteurs
+    texte: 'Émetteur : hypophyse ; messager : ADH ; voie : sang ; effecteur : cellules du tube collecteur.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Hypophyse → ADH → sang → tube collecteur.</mark>
+- titre: Type de récepteur
+  difficulte: 2
+  type: methode
+  enonce: Où se trouve le récepteur de la progestérone, et celui du glucagon ? Justifie.
+  indice: Nature chimique.
+  etapes:
+  - type: methode
+    titre: Progestérone
+    texte: 'Stéroïde hydrophobe : elle traverse la membrane, son récepteur est intracellulaire.'
+  - type: methode
+    titre: Glucagon
+    texte: 'Peptide hydrophile : il ne traverse pas, son récepteur est membranaire.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Progestérone : récepteur intracellulaire ; glucagon : récepteur membranaire.</mark>'
+- titre: Nature de la rétroaction
+  difficulte: 2
+  type: application
+  enonce: Quand la glycémie baisse, le pancréas sécrète du glucagon, qui fait libérer du glucose par le foie. Quel type de rétrocontrôle ?
+  indice: Corrige ou amplifie ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'La baisse déclenche une hausse : l''écart est corrigé.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rétrocontrôle négatif.</mark>
+- titre: Cellules cibles
+  difficulte: 2
+  type: piege
+  enonce: Un élève dit que l'insuline n'atteint que le foie, les muscles et le tissu adipeux. Corrige.
+  indice: Le sang va partout.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: L'insuline circule dans tout le sang.
+  - type: conc
+    titre: Correction
+    texte: <mark>Elle atteint toutes les cellules, mais seules celles qui portent son récepteur répondent.</mark>

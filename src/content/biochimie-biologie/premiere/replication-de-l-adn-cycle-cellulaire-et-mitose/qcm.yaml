@@ -1,0 +1,37 @@
+questions:
+- question: La réplication a lieu pendant…
+  choix:
+  - la phase S
+  - la métaphase
+  - l'anaphase
+  - la télophase
+  bonne: 0
+  explication: Interphase.
+  revoir: cours
+- question: En anaphase de mitose…
+  choix:
+  - les chromatides sœurs se séparent
+  - les chromosomes s'alignent
+  - l'ADN se réplique
+  - l'enveloppe se reforme
+  bonne: 0
+  explication: Migration aux pôles.
+  revoir: cours
+- question: La réplication est dite semi-conservative car…
+  choix:
+  - chaque molécule garde un brin ancien
+  - l'ADN est à moitié détruit
+  - la moitié des gènes est copiée
+  - un seul brin est copié
+  bonne: 0
+  explication: Meselson et Stahl.
+  revoir: cours
+- question: Les deux cellules filles d'une mitose sont…
+  choix:
+  - génétiquement identiques
+  - haploïdes
+  - différentes de la mère
+  - dépourvues de noyau
+  bonne: 0
+  explication: Copie fidèle.
+  revoir: cours

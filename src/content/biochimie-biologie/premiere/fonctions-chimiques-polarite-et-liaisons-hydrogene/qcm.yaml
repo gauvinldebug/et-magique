@@ -1,0 +1,37 @@
+questions:
+- question: Le groupe –CO–NH– caractérise la fonction…
+  choix:
+  - amide
+  - amine
+  - ester
+  - cétone
+  bonne: 0
+  explication: C'est la liaison peptidique.
+  revoir: cours
+- question: Une liaison hydrogène relie…
+  choix:
+  - un H lié à O ou N et un atome O ou N voisin
+  - deux atomes de carbone
+  - deux ions de même charge
+  - un C et un H
+  bonne: 0
+  explication: Liaison faible entre molécules.
+  revoir: cours
+- question: Une longue chaîne de C et H est…
+  choix:
+  - hydrophobe
+  - hydrophile
+  - ionisée
+  - polaire
+  bonne: 0
+  explication: Aucune liaison hydrogène possible.
+  revoir: cours
+- question: Une molécule amphiphile possède…
+  choix:
+  - une partie hydrophile et une partie hydrophobe
+  - uniquement des groupes –OH
+  - uniquement des liaisons C–H
+  - une charge positive
+  bonne: 0
+  explication: Comme les phospholipides.
+  revoir: cours

@@ -1,0 +1,37 @@
+questions:
+- question: Le glucose est un…
+  choix:
+  - aldohexose
+  - cétohexose
+  - aldopentose
+  - diholoside
+  bonne: 0
+  explication: 6 C et un aldéhyde.
+  revoir: cours
+- question: Le lactose est formé de…
+  choix:
+  - galactose et glucose
+  - glucose et glucose
+  - glucose et fructose
+  - fructose et galactose
+  bonne: 0
+  explication: Sucre du lait.
+  revoir: cours
+- question: Un –OH à droite en Fischer est, en Haworth…
+  choix:
+  - vers le bas
+  - vers le haut
+  - dans le plan
+  - supprimé
+  bonne: 0
+  explication: Règle de passage.
+  revoir: cours
+- question: Le glycogène est…
+  choix:
+  - un polymère ramifié de glucose
+  - un diholoside
+  - un ose
+  - un lipide
+  bonne: 0
+  explication: Réserve animale.
+  revoir: cours

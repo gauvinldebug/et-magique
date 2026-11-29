@@ -1,0 +1,58 @@
+exercices:
+- titre: Classer des oses
+  difficulte: 1
+  type: application
+  enonce: 'Classe le D-glucose, le D-fructose et le D-ribose selon deux critères : nombre de carbones et fonction carbonylée.'
+  indice: Aldose ou cétose, hexose ou pentose.
+  etapes:
+  - type: methode
+    titre: Glucose
+    texte: '6 carbones, aldéhyde : aldohexose.'
+  - type: methode
+    titre: Fructose
+    texte: '6 carbones, cétone : cétohexose.'
+  - type: methode
+    titre: Ribose
+    texte: '5 carbones, aldéhyde : aldopentose.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Glucose aldohexose, fructose cétohexose, ribose aldopentose.</mark>
+- titre: De Fischer à Haworth
+  difficulte: 2
+  type: methode
+  enonce: En Fischer, le D-galactose a ses –OH à droite (C2), à gauche (C3), à gauche (C4), à droite (C5). Indique l'orientation des –OH de C2, C3 et C4 en Haworth.
+  indice: Droite = bas.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Un –OH à droite passe en bas, à gauche passe en haut.
+  - type: calcul
+    titre: Application
+    texte: 'C2 : bas ; C3 : haut ; C4 : haut.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>C2 en bas, C3 en haut, C4 en haut : seul C4 diffère du glucose.</mark>'
+- titre: Quel oside ?
+  difficulte: 2
+  type: application
+  enonce: L'hydrolyse totale d'un oside donne uniquement du glucose. Il est très ramifié et extrait d'un foie de rat. Identifie-le.
+  indice: Réserve animale.
+  etapes:
+  - type: methode
+    titre: Indices
+    texte: Polymère de glucose, origine animale, ramifié.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est le glycogène.</mark>
+- titre: Désoxyribose
+  difficulte: 2
+  type: piege
+  enonce: Un élève affirme que le désoxyribose est un ose à six carbones privé d'un oxygène. Corrige.
+  indice: Compare au ribose.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le désoxyribose dérive du ribose, qui a cinq carbones.
+  - type: conc
+    titre: Correction
+    texte: '<mark>C''est un pentose : le ribose dont le carbone 2 porte un H à la place du –OH.</mark>'

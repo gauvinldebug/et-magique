@@ -1,0 +1,55 @@
+exercices:
+- titre: Calcul d'énergie
+  difficulte: 1
+  type: application
+  enonce: Un yaourt contient 4 g de protides, 13 g de glucides et 3 g de lipides. Calcule son apport énergétique.
+  indice: 17 et 38 kJ/g.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 4 × 17 + 13 × 17 + 3 × 38 = 68 + 221 + 114 = 403 kJ.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 400 kJ.</mark>
+- titre: Interpréter des tests
+  difficulte: 2
+  type: methode
+  enonce: Un extrait d'aliment donne une coloration violette au biuret, une couleur jaune-orangé avec le lugol et une tache translucide. Que contient-il ?
+  indice: Un test négatif garde la couleur du réactif.
+  etapes:
+  - type: methode
+    titre: Biuret
+    texte: 'Violet : protéines présentes.'
+  - type: methode
+    titre: Lugol
+    texte: 'Pas de bleu-noir : pas d''amidon.'
+  - type: methode
+    titre: Papier
+    texte: 'Tache translucide : lipides.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Protéines et lipides, pas d''amidon : par exemple un fromage.</mark>'
+- titre: Besoin qualitatif
+  difficulte: 2
+  type: application
+  enonce: Un repas apporte assez d'énergie mais ne contient que des céréales. Quel besoin risque de ne pas être couvert ?
+  indice: Acides aminés.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Les céréales sont pauvres en lysine, un acide aminé essentiel.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le besoin en acides aminés essentiels : il faut associer des légumineuses ou des protéines animales.</mark>'
+- titre: Nutriment
+  difficulte: 2
+  type: piege
+  enonce: Un élève écrit que l'amidon du pain est absorbé par l'intestin. Corrige.
+  indice: Taille des molécules.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: L'amidon est un polymère, trop gros pour traverser l'épithélium.
+  - type: conc
+    titre: Correction
+    texte: <mark>L'amidon est d'abord hydrolysé en glucose ; c'est le glucose, nutriment, qui est absorbé.</mark>

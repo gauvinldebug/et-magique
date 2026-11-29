@@ -1,0 +1,37 @@
+questions:
+- question: La base azotée est fixée sur le carbone…
+  choix:
+  - 1' de l'ose
+  - 5' de l'ose
+  - 3' de l'ose
+  - du phosphate
+  bonne: 0
+  explication: Phosphate en 5'.
+  revoir: cours
+- question: C et G sont reliées par…
+  choix:
+  - trois liaisons hydrogène
+  - deux liaisons hydrogène
+  - une liaison covalente
+  - un pont disulfure
+  bonne: 0
+  explication: C≡G.
+  revoir: cours
+- question: L'ARN contient…
+  choix:
+  - de l'uracile à la place de la thymine
+  - deux brins
+  - du désoxyribose
+  - des acides aminés
+  bonne: 0
+  explication: A, U, C, G.
+  revoir: cours
+- question: Les deux brins de l'ADN sont…
+  choix:
+  - antiparallèles
+  - parallèles
+  - identiques
+  - sans liaison
+  bonne: 0
+  explication: 5'→3' face à 3'→5'.
+  revoir: cours

@@ -1,0 +1,55 @@
+exercices:
+- titre: Écrire un ARNm
+  difficulte: 1
+  type: application
+  enonce: Le brin transcrit est 3'-TAC CGT TTA-5'. Écris l'ARNm.
+  indice: Complémentaire, avec U.
+  etapes:
+  - type: calcul
+    titre: Complémentarité
+    texte: T→A, A→U, C→G, G→C.
+  - type: conc
+    titre: Réponse
+    texte: <mark>5'-AUG GCA AAU-3'.</mark>
+- titre: Traduire
+  difficulte: 2
+  type: methode
+  enonce: 'Traduis l''ARNm 5''-GCAUGUUUGGCUAAGC-3''. Codons utiles : AUG Met, UUU Phe, GGC Gly, UAA stop.'
+  indice: Cherche le premier AUG.
+  etapes:
+  - type: methode
+    titre: Initiation
+    texte: 'Premier AUG à partir du 3e nucléotide : GC AUG UUU GGC UAA GC.'
+  - type: calcul
+    titre: Lecture
+    texte: AUG Met, UUU Phe, GGC Gly, UAA stop.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Met-Phe-Gly.</mark>
+- titre: Type de mutation
+  difficulte: 2
+  type: application
+  enonce: Le codon GAA (Glu) devient GAG (Glu) dans un allèle muté. Puis, dans un autre allèle, GAA devient UAA. Classe ces deux mutations.
+  indice: Comparer les acides aminés.
+  etapes:
+  - type: methode
+    titre: Premier cas
+    texte: 'Même acide aminé : silencieuse.'
+  - type: methode
+    titre: Second cas
+    texte: 'UAA est un codon stop : non-sens.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Silencieuse, puis non-sens (protéine tronquée).</mark>
+- titre: Une seule lettre en moins
+  difficulte: 2
+  type: piege
+  enonce: Un élève dit qu'une délétion d'un nucléotide ne change qu'un acide aminé, comme une substitution. Corrige.
+  indice: Codons de trois lettres.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Retirer une lettre décale tous les codons qui suivent.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Le cadre de lecture est décalé : tous les acides aminés après la délétion changent, et un stop apparaît souvent plus tôt.</mark>'

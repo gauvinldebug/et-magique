@@ -1,0 +1,37 @@
+questions:
+- question: Une hormone est transportée par…
+  choix:
+  - le sang
+  - les nerfs
+  - la lymphe uniquement
+  - le tube digestif
+  bonne: 0
+  explication: Voie sanguine.
+  revoir: cours
+- question: Le récepteur de la testostérone est…
+  choix:
+  - intracellulaire
+  - membranaire
+  - dans le sang
+  - dans le noyau du testicule uniquement
+  bonne: 0
+  explication: Stéroïde hydrophobe.
+  revoir: cours
+- question: Un rétrocontrôle négatif…
+  choix:
+  - corrige un écart à la consigne
+  - amplifie un écart
+  - supprime l'hormone
+  - n'existe pas chez l'humain
+  bonne: 0
+  explication: Homéostasie.
+  revoir: cours
+- question: L'expérience de greffe montre que…
+  choix:
+  - le message passe par le sang
+  - la glande est inutile
+  - l'hormone est un lipide
+  - le message est nerveux
+  bonne: 0
+  explication: Pas de connexion nerveuse.
+  revoir: cours
