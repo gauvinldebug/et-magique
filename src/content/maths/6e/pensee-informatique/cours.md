@@ -108,4 +108,4 @@ Le carré a 4 côtés de 3 cases. Pour un côté, le robot avance 3 fois d'une c
 - **Mettre un bloc hors de la boucle** dans Scratch : il ne sera exécuté qu'une fois.
 - **Compter les termes au lieu des passages** : pour le 11e terme, on répète 10 fois.
 
-En 5e et en 4e, tu programmeras dans [Scratch](/maths/3e/algorithmique-et-programmation/cours/) avec des variables et des conditions.
+En 5e et en 4e, tu programmeras dans [Scratch](/maths/5e/programmer-avec-scratch/cours/) avec des variables et des conditions.

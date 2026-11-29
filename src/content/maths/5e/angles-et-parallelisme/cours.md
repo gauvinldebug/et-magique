@@ -2,7 +2,8 @@
 titre: "Angles et parallélisme"
 court: "Angles et parallélisme"
 description: "Angles adjacents, complémentaires, supplémentaires, opposés par le sommet, angles alternes-internes et correspondants, lien avec les droites parallèles, somme des angles d'un triangle, expliqués avec un rail de train croisé par une route. Exercices corrigés. 5e maths."
-ordre: 9
+ordre: 10
+suivant: parallelogrammes
 publie: 2026-11-28T15:27:00
 video:
   youtube: ""
@@ -11,7 +12,6 @@ pdf:
   cours: /pdf/maths/5e/angles-et-parallelisme-cours.pdf
   fiche: /pdf/maths/5e/angles-et-parallelisme-fiche.pdf
   exercices: /pdf/maths/5e/angles-et-parallelisme-exercices.pdf
-suivant: parallelogrammes
 ---
 
 ## Le problème

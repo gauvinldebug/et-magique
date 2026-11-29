@@ -2,7 +2,8 @@
 titre: Statistiques, effectifs, fréquences et moyenne
 court: Statistiques
 description: Recueillir et organiser des données, effectifs, fréquences, pourcentages, diagrammes en barres et circulaires, et calcul d'une moyenne, expliqués avec le résumé d'un match de basket, avec des exercices corrigés pas à pas. 5e maths.
-ordre: 6
+ordre: 7
+suivant: proportionnalite-et-pourcentages
 publie: 2026-11-23T01:25:00
 video:
   youtube: ""
@@ -12,7 +13,6 @@ pdf:
   cours: /pdf/maths/5e/statistiques-cours.pdf
   fiche: /pdf/maths/5e/statistiques-fiche.pdf
   exercices: /pdf/maths/5e/statistiques-exercices.pdf
-suivant: proportionnalite-et-pourcentages
 ---
 
 ## Le problème
@@ -57,6 +57,29 @@ $$\cbleu{\text{moyenne}} = \frac{\text{valeur}_1 \times \text{effectif}_1 + \tex
 
 C'est la valeur qu'aurait **chaque élève** si tout le monde avait lu autant (comme si on partageait tous les livres équitablement).
 
+
+## Construire un tableau d'effectifs
+
+Les données brutes arrivent souvent en vrac : 2 ; 1 ; 3 ; 1 ; 0 ; 2 ; 1… Pour les organiser, on liste les **valeurs possibles** dans un tableau et on compte combien de fois chacune apparaît, en barrant les données au fur et à mesure pour n'en oublier aucune. On vérifie à la fin que le total des effectifs est bien égal au nombre de données.
+
+| Valeur | 0 | 1 | 2 | 3 |
+|---|---|---|---|---|
+| Effectif | 4 | 9 | 7 | 5 |
+| Fréquence | 0,16 | 0,36 | 0,28 | 0,20 |
+
+## Regrouper en classes
+
+Quand les valeurs sont très nombreuses (les tailles des élèves, au centimètre près), on les regroupe en **classes** : de 140 cm à 150 cm, de 150 cm à 160 cm, etc. On compte alors l'effectif de chaque classe, et on représente la série par un **histogramme**, où les rectangles se touchent.
+
+## Exemple guidé
+
+Les notes de Léa sont 12, 15, 9 et 14. Quelle note doit-elle obtenir au prochain contrôle pour avoir 13 de moyenne ?
+
+1. **Somme voulue** : pour 13 de moyenne sur 5 notes, il faut un total de $13 \times 5 = 65$.
+2. **Somme actuelle** : $12 + 15 + 9 + 14 = 50$.
+3. **Note manquante** : $65 - 50 = 15$.
+4. **Conclusion** : <mark>Léa doit obtenir 15</mark>. Vérification : $\frac{50 + 15}{5} = 13$.
+
 ## Retour au problème
 
 L'effectif total est $4 + 9 + 7 + 5 = 25$.
@@ -68,3 +91,10 @@ $$
 <mark>En moyenne, un élève a lu 1,52 livre</mark>. La fréquence de « 0 livre » est $\frac{4}{25} = 0{,}16$ : <mark>16 % de la classe n'a lu aucun livre</mark>.
 
 Au lycée, on ajoutera la médiane et les indicateurs de dispersion dans les [statistiques de Seconde](/maths/seconde/statistiques/cours/).
+
+## Les pièges
+
+- **Diviser par le nombre de valeurs différentes** au lieu de l'effectif total : ici on divise par 25, pas par 4.
+- **Oublier de multiplier chaque valeur par son effectif** dans la moyenne.
+- **Croire que la moyenne est forcément une valeur de la série** : 1,52 livre n'est le résultat de personne.
+- **Des fréquences dont la somme ne fait pas 1** : c'est le signe d'une erreur de comptage.

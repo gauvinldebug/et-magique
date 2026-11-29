@@ -1,0 +1,86 @@
+exercices:
+- titre: Suivre une variable
+  difficulte: 1
+  type: application
+  enonce: 'Programme : mettre a à 4 ; mettre a à a × 2 ; ajouter 3 à a ; mettre a à a − 5.
+
+    Quelle est la valeur finale de a ?'
+  indice: Suis la valeur ligne par ligne.
+  etapes:
+  - type: calcul
+    titre: Lignes
+    texte: $4$, puis $8$, puis $11$, puis $6$
+  - type: conc
+    titre: Réponse
+    texte: <mark>a vaut 6.</mark>
+- titre: Dessiner un hexagone
+  difficulte: 1
+  type: application
+  enonce: Quel programme fait tracer au lutin un hexagone régulier de côté 60 pas ?
+  indice: Un hexagone a 6 côtés ; on tourne de $360 \div 6$.
+  etapes:
+  - type: calcul
+    titre: Angle
+    texte: $360 \div 6 = 60$ degrés
+  - type: methode
+    titre: Programme
+    texte: 'stylo en position d''écriture ; répéter 6 fois : avancer de 60, tourner de 60 degrés'
+  - type: conc
+    titre: Réponse
+    texte: <mark>répéter 6 fois (avancer de 60, tourner de 60°).</mark>
+- titre: Le score qui ne repart pas
+  difficulte: 2
+  type: piege
+  enonce: Inès lance son jeu deux fois. À la deuxième partie, le score commence à 7 au lieu de 0. Quelle instruction manque ?
+  indice: Que vaut la variable au lancement ?
+  etapes:
+  - type: piege
+    titre: Cause
+    texte: La variable garde la valeur de la partie précédente.
+  - type: methode
+    titre: Correction
+    texte: Ajouter « mettre score à 0 » juste après le drapeau vert.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il manque l'initialisation du score.</mark>
+- titre: Compter les tours
+  difficulte: 2
+  type: methode
+  enonce: 'Programme : mettre n à 1 ; répéter jusqu''à ce que n > 50 : mettre n à n × 2.
+
+    Combien de tours fait la boucle et quelle est la valeur finale de n ?'
+  indice: Écris les valeurs successives de n.
+  etapes:
+  - type: calcul
+    titre: Valeurs
+    texte: 1 → 2 → 4 → 8 → 16 → 32 → 64
+  - type: methode
+    titre: Arrêt
+    texte: 'À 64, la condition n > 50 est vraie : la boucle s''arrête.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>6 tours, n vaut 64.</mark>
+- titre: Le quiz de calcul mental
+  difficulte: 3
+  type: bac
+  enonce: 'On veut un programme qui pose 5 questions « Combien font 7 × 8 ? » (avec des nombres au hasard entre 2 et 9) et compte les bonnes réponses.
+
+    1. Quelles variables faut-il ?
+
+    2. Quelle boucle utiliser ?
+
+    3. Écris le cœur du programme.'
+  indice: Il faut retenir les deux nombres et le score.
+  etapes:
+  - type: methode
+    titre: '1'
+    texte: 'Trois variables : a, b et score.'
+  - type: methode
+    titre: '2'
+    texte: « répéter 5 fois », car le nombre de questions est fixé.
+  - type: calcul
+    titre: '3'
+    texte: 'mettre score à 0 ; répéter 5 fois : mettre a à nombre aléatoire entre 2 et 9 ; mettre b à nombre aléatoire entre 2 et 9 ; demander a × b ; si réponse = a * b alors ajouter 1 à score ; fin ; dire score'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Variables a, b, score ; boucle de 5 tours ; un test « si » par question.</mark>

@@ -1,0 +1,46 @@
+questions:
+- question: 'Au centre de la scène Scratch, les coordonnées sont :'
+  choix:
+  - $(0\,;\,0)$
+  - $(240\,;\,180)$
+  - $(-240\,;\,-180)$
+  - $(1\,;\,1)$
+  bonne: 0
+  explication: Le centre est l'origine du repère.
+  revoir: cours
+- question: '« ajouter 2 à x » quand x vaut 5 donne :'
+  choix:
+  - '7'
+  - '2'
+  - '10'
+  - '3'
+  bonne: 0
+  explication: On augmente la valeur de 2.
+  revoir: cours
+- question: 'La boucle « répéter jusqu''à ce que score = 10 » s''arrête :'
+  choix:
+  - quand score vaut 10
+  - quand score est différent de 10
+  - après 10 tours exactement
+  - jamais
+  bonne: 0
+  explication: Elle s'arrête dès que la condition devient vraie.
+  revoir: cours
+- question: 'Pour tracer un triangle équilatéral, le lutin tourne à chaque sommet de :'
+  choix:
+  - 120°
+  - 60°
+  - 90°
+  - 180°
+  bonne: 0
+  explication: $360 \div 3 = 120$.
+  revoir: cours
+- question: Pourquoi écrire « mettre score à 0 » au début ?
+  choix:
+  - Pour initialiser la variable
+  - Pour arrêter le programme
+  - Pour créer une boucle
+  - Pour cacher le lutin
+  bonne: 0
+  explication: Sinon la variable garde son ancienne valeur.
+  revoir: cours

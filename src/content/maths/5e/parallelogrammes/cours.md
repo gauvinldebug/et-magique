@@ -2,7 +2,8 @@
 titre: "Parallélogrammes"
 court: "Parallélogrammes"
 description: "Définition du parallélogramme, propriétés des côtés, des angles et des diagonales, reconnaître un parallélogramme, rectangle, losange et carré comme parallélogrammes particuliers, aire, expliqués avec un rideau de fer qui se déforme. Exercices corrigés. 5e maths."
-ordre: 10
+ordre: 11
+suivant: prismes-et-cylindres
 publie: 2026-11-28T15:28:00
 video:
   youtube: ""
@@ -11,7 +12,6 @@ pdf:
   cours: /pdf/maths/5e/parallelogrammes-cours.pdf
   fiche: /pdf/maths/5e/parallelogrammes-fiche.pdf
   exercices: /pdf/maths/5e/parallelogrammes-exercices.pdf
-suivant: prismes-et-cylindres
 ---
 
 ## Le problème

@@ -1,0 +1,46 @@
+questions:
+- question: 'Dans $47 = 6 \times 7 + 5$, le reste de la division de 47 par 6 est :'
+  choix:
+  - '5'
+  - '7'
+  - '6'
+  - '47'
+  bonne: 0
+  explication: Le reste est plus petit que le diviseur 6.
+  revoir: cours
+- question: Lequel de ces nombres est divisible par 9 ?
+  choix:
+  - 4 563
+  - 4 561
+  - 4 569
+  - 4 590 001
+  bonne: 0
+  explication: $4+5+6+3 = 18$, divisible par 9.
+  revoir: cours
+- question: Combien 18 a-t-il de diviseurs ?
+  choix:
+  - '6'
+  - '4'
+  - '3'
+  - '9'
+  bonne: 0
+  explication: 1, 2, 3, 6, 9 et 18.
+  revoir: cours
+- question: Lequel de ces nombres est premier ?
+  choix:
+  - '31'
+  - '1'
+  - '27'
+  - '49'
+  bonne: 0
+  explication: 31 n'a que 1 et 31 comme diviseurs ; $27 = 3 \times 9$, $49 = 7 \times 7$, et 1 n'est pas premier.
+  revoir: cours
+- question: '« 7 est un diviseur de 56 » signifie aussi :'
+  choix:
+  - 56 est un multiple de 7
+  - 7 est un multiple de 56
+  - 56 divise 7
+  - 7 est premier avec 56
+  bonne: 0
+  explication: $56 = 7 \times 8$.
+  revoir: cours

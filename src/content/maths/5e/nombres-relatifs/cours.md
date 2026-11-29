@@ -3,6 +3,7 @@ titre: Les nombres relatifs
 court: Nombres relatifs
 description: Nombres positifs et négatifs, repérage sur une droite graduée et dans le plan, comparaison, addition et soustraction de nombres relatifs, expliqués avec l'ascenseur d'un immeuble, avec des exercices corrigés pas à pas. 5e maths.
 ordre: 1
+suivant: calculs-avec-les-fractions
 publie: 2026-11-23T01:20:00
 video:
   youtube: ""
@@ -12,7 +13,6 @@ pdf:
   cours: /pdf/maths/5e/nombres-relatifs-cours.pdf
   fiche: /pdf/maths/5e/nombres-relatifs-fiche.pdf
   exercices: /pdf/maths/5e/nombres-relatifs-exercices.pdf
-suivant: calculs-avec-les-fractions
 ---
 
 ## Le problème
@@ -67,6 +67,29 @@ Imagine l'ascenseur d'un grand immeuble avec des parkings souterrains :
 
 </div>
 
+
+## Calculer une suite d'additions et de soustractions
+
+Pour calculer $A = -3 + 8 - 12 + 5 - (-4)$, on transforme d'abord chaque soustraction en addition de l'opposé :
+$$A = (-3) + 8 + (-12) + 5 + 4.$$
+Puis on regroupe les **positifs** d'un côté et les **négatifs** de l'autre : $8 + 5 + 4 = 17$ et $(-3) + (-12) = -15$. Enfin $A = 17 + (-15) = 2$.
+
+Cette méthode évite de se perdre dans les signes, surtout quand le calcul est long.
+
+## Distance entre deux points d'une droite graduée
+
+La distance entre deux points d'abscisses $a$ et $b$ se calcule en faisant **la plus grande moins la plus petite**. Entre $-7$ et $5$ : $5 - (-7) = 12$. C'est le nombre de graduations à parcourir, comme le nombre d'étages entre le sous-sol $-7$ et le 5e étage.
+
+## Exemple guidé
+
+Le relevé d'un compte bancaire indique : solde de départ 120 €, achat de 85 €, achat de 60 €, virement reçu de 40 €, retrait de 30 €. Quel est le solde final ?
+
+1. **Traduction** : $120 - 85 - 60 + 40 - 30$.
+2. **Gains** : $120 + 40 = 160$.
+3. **Dépenses** : $85 + 60 + 30 = 175$.
+4. **Solde** : $160 - 175 = -15$.
+5. **Conclusion** : <mark>le compte est à $-15$ €</mark>, c'est-à-dire « à découvert » de 15 €.
+
 ## Retour au problème
 
 L'augmentation est la différence entre l'arrivée et le départ :
@@ -80,3 +103,10 @@ $$
 Le soir : $5 - 9 = -4$. <mark>Il fera $-4$ °C</mark>.
 
 Les nombres relatifs se calculent aussi dans les [expressions avec priorités](/maths/5e/priorites-operatoires/cours/).
+
+## Les pièges
+
+- **Croire que $-8$ est plus grand que $-3$** parce que 8 est plus grand que 3 : sur la droite graduée, $-8$ est plus à gauche, donc plus petit.
+- **Oublier de changer le signe** quand on soustrait un négatif : $4 - (-6) = 4 + 6 = 10$.
+- **Inverser abscisse et ordonnée** : dans $A(3\,;-2)$, on lit d'abord l'axe horizontal.
+- **Garder le mauvais signe** avec deux signes contraires : $(-9) + 5$ prend le signe de $-9$, le plus éloigné de zéro.
