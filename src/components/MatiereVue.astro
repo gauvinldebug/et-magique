@@ -6,6 +6,7 @@ import Recherche from './Recherche.astro';
 import DefiDuJour from './DefiDuJour.astro';
 import ChaineAppel from './ChaineAppel.astro';
 import { niveauxDe, CHAINE, ABONNEMENT, type Matiere } from '../data/site';
+import { aDesAnnales } from '../lib/annales-autres';
 import { AFFICHES } from '../data/affiches';
 import { programmeNiveau } from '../lib/contenu';
 
@@ -101,7 +102,7 @@ const courbe = COURBES[m.slug] ?? 'M420 470 Q 760 -160 1240 380';
           <li><a href={`${base}/${niveau ?? ouvert}/hasard/`} data-mv-hasard>10 questions au hasard</a></li>
         )}
         <li><a href={`${base}/fiches/`}>Fiches à imprimer</a></li>
-        {m.bac && <li><a href={`${base}/annales/`}>Annales du bac</a></li>}
+        {(m.bac || aDesAnnales(m.slug)) && <li><a href={`${base}/annales/`}>{m.bac ? "Annales du bac" : "Annales"}</a></li>}
         {m.bac && <li><a href={`${base}/planning-bac/`}>Planning du bac par e‑mail</a></li>}
         {m.encart && <li><a href={m.encart.lien}>{m.encart.bouton}</a></li>}
       </ul>

@@ -2,14 +2,26 @@
 import { getCollection } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import Bandeau from '../../../components/Bandeau.astro';
-import { cheminsMatieresBac } from '../../../lib/matieres-paths';
+import AnnalesListe from '../../../components/AnnalesListe.astro';
+import { cheminsAnnales } from '../../../lib/matieres-paths';
+import { annalesDe } from '../../../lib/annales-autres';
 import { sujetsBac, chapitresAnnales, THEMES, SOURCE_ANNALES } from '../../../lib/annales';
-export const getStaticPaths = cheminsMatieresBac;
+export const getStaticPaths = cheminsAnnales;
 const { matiere } = Astro.props;
+const autres = matiere.bac ? undefined : annalesDe(matiere.slug);
 const corrigesMaison = (await getCollection('annales')).filter((a) => a.data.matiere === matiere.slug).sort((a, b) => b.data.annee - a.data.annee);
 const annees = [...new Set(sujetsBac.map((s) => s.annee))];
 const chapitres = chapitresAnnales();
 ---
+{autres ? (
+<Base titre={`Annales de ${matiere.nom.toLowerCase()} : sujets et corrigés`} description={`${autres.intro} Sujets officiels à télécharger gratuitement.`} matiere={matiere.slug} actif="annales">
+  <div class="page-feuille cahier">
+    <div class="feuille">
+      <AnnalesListe nom={matiere.nom} annales={autres} />
+    </div>
+  </div>
+</Base>
+) : (
 <Base titre="Annales du bac de maths : sujets et corrigés" description="Tous les sujets du bac de spécialité maths depuis 2021, avec corrigés, classés par année et par chapitre." matiere={matiere.slug} actif="annales">
   <div class="page-feuille cahier">
     <div class="feuille">
@@ -60,6 +72,7 @@ const chapitres = chapitresAnnales();
     </div>
   </div>
 </Base>
+)}
 
 <style>
   .filtres { display: flex; flex-wrap: wrap; gap: 8px; }

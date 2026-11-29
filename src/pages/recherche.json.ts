@@ -1,6 +1,7 @@
 // Index de la recherche rapide (barre de recherche) : chapitres du programme et pages utiles.
 import type { APIRoute } from 'astro';
 import { MATIERES, niveauxDe } from '../data/site';
+import { aDesAnnales } from '../lib/annales-autres';
 import { programmeNiveau, chapitresPublies } from '../lib/contenu';
 
 export const GET: APIRoute = async () => {
@@ -24,6 +25,7 @@ export const GET: APIRoute = async () => {
       }
       items.push({ t: `Tous les chapitres de ${n.nom}`, s: `${m.nom} · niveau`, u: `/${m.slug}/${n.slug}/`, k: `${n.nom} ${n.court} programme`, d: 1, m: m.slug });
     }
+    if (!m.bac && aDesAnnales(m.slug)) items.push({ t: `Annales de ${m.nom.toLowerCase()}`, s: 'Sujets et corrigés', u: `/${m.slug}/annales/`, k: 'annales sujets bac brevet examen corrigés épreuve', d: 1, m: m.slug });
     if (m.bac) items.push(
       { t: 'Annales du bac', s: 'Sujets et corrigés', u: `/${m.slug}/annales/`, k: 'annales sujets bac examen corrigés épreuve', d: 1, m: m.slug },
       { t: 'Planning de révision du bac', s: 'Par e-mail', u: `/${m.slug}/planning-bac/`, k: 'planning newsletter email révisions', d: 1, m: m.slug },
