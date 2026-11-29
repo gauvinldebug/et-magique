@@ -1,0 +1,37 @@
+questions:
+- question: 'La guerre froide oppose :'
+  choix:
+  - les États-Unis et l'URSS
+  - la France et l'Allemagne
+  - la Chine et l'Inde
+  - le Royaume-Uni et l'Espagne
+  bonne: 0
+  explication: Deux blocs de 1947 à 1991.
+  revoir: cours
+- question: 'Le traité de Rome de 1957 crée :'
+  choix:
+  - la CEE
+  - l'ONU
+  - l'OTAN
+  - l'Union européenne
+  bonne: 0
+  explication: L'Union européenne naît en 1992.
+  revoir: cours
+- question: 'La conférence de Bandung (1955) :'
+  choix:
+  - condamne le colonialisme
+  - crée l'euro
+  - met fin à la guerre froide
+  - fonde l'OTAN
+  bonne: 0
+  explication: Pays d'Asie et d'Afrique réunis.
+  revoir: cours
+- question: 'L''URSS disparaît en :'
+  choix:
+  - '1991'
+  - '1989'
+  - '1962'
+  - '2001'
+  bonne: 0
+  explication: Deux ans après la chute du mur.
+  revoir: cours

@@ -1,0 +1,55 @@
+exercices:
+- titre: Situer les ressources
+  difficulte: 1
+  type: application
+  enonce: 'Associe : RD Congo, Nigéria, Côte d''Ivoire, Niger à : cacao, cobalt, uranium, pétrole.'
+  indice: Une ressource par pays.
+  etapes:
+  - type: calcul
+    titre: Associations
+    texte: RD Congo cobalt ; Nigéria pétrole ; Côte d'Ivoire cacao ; Niger uranium.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cobalt, pétrole, cacao, uranium.</mark>
+- titre: Ressources et développement
+  difficulte: 2
+  type: methode
+  enonce: Explique en trois phrases pourquoi un pays riche en pétrole peut rester pauvre.
+  indice: Rente, transformation, gouvernance.
+  etapes:
+  - type: methode
+    titre: Idées
+    texte: Le pétrole est exporté brut ; la rente profite à une minorité ; la corruption et les conflits détournent les revenus.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Sans bonne gouvernance, la richesse du sol ne se transforme pas en développement pour la population.</mark>
+- titre: Une caricature
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « L''Afrique est un pays pauvre. » Corrige.'
+  indice: Combien d'États ? Tous pauvres ?
+  etapes:
+  - type: piege
+    titre: Erreurs
+    texte: L'Afrique est un continent de 54 États, pas un pays.
+  - type: methode
+    titre: Nuance
+    texte: Des puissances émergentes coexistent avec des pays en grande difficulté.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'Afrique est un continent à plusieurs vitesses.</mark>
+- titre: Un corridor
+  difficulte: 3
+  type: bac
+  enonce: 'Présente le chemin de fer Djibouti-Addis-Abeba en un paragraphe : localisation, acteurs, enjeux.'
+  indice: Éthiopie sans accès à la mer.
+  etapes:
+  - type: methode
+    titre: Localisation
+    texte: Il relie la capitale de l'Éthiopie au port de Djibouti, sur la mer Rouge.
+  - type: calcul
+    titre: Acteurs et enjeux
+    texte: Construit par des entreprises chinoises, inauguré en 2016 ; il désenclave l'Éthiopie et accélère ses échanges, mais l'endette.
+  - type: conc
+    titre: Réponse attendue
+    texte: <mark>Un exemple de corridor qui recompose le territoire grâce à un nouvel acteur, la Chine.</mark>

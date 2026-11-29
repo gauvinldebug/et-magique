@@ -1,0 +1,55 @@
+exercices:
+- titre: Frise des droits sociaux
+  difficulte: 1
+  type: application
+  enonce: 'Range : congés payés, droit syndical, droit de grève, lois Ferry, accidents du travail.'
+  indice: Cinq dates entre 1864 et 1936.
+  etapes:
+  - type: calcul
+    titre: Ordre
+    texte: 1864 grève ; 1881-1882 Ferry ; 1884 syndicats ; 1898 accidents ; 1936 congés payés.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Grève, Ferry, syndicats, accidents du travail, congés payés.</mark>
+- titre: Les causes de l'exode rural
+  difficulte: 2
+  type: methode
+  enonce: Donne trois causes de l'exode rural à la fin du XIXe siècle.
+  indice: Transports, crise, emplois en ville.
+  etapes:
+  - type: methode
+    titre: Causes
+    texte: Chemin de fer et routes ; crise agricole ; emplois d'usine et de domestique en ville.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les campagnes se vident parce que partir est plus facile et que la ville offre du travail.</mark>
+- titre: Une confusion de dates
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Les ouvriers ont pu faire grève et créer des syndicats à partir de 1936. » Corrige.'
+  indice: Deux lois distinctes, bien avant.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Ces droits sont bien antérieurs au Front populaire.
+  - type: methode
+    titre: Correction
+    texte: Droit de grève en 1864, droit syndical en 1884 ; 1936 apporte les congés payés et les 40 heures.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1864 grève, 1884 syndicats, 1936 congés payés.</mark>
+- titre: Le travail dans les colonies
+  difficulte: 3
+  type: bac
+  enonce: Rédige un paragraphe (8 à 10 lignes) sur le travail dans les colonies françaises dans la première moitié du XXe siècle.
+  indice: Plantations, chantiers, travail forcé, 1946.
+  etapes:
+  - type: methode
+    titre: Idées
+    texte: Travail traditionnel ; plantations ; grands chantiers de l'État colonial.
+  - type: calcul
+    titre: Exemple
+    texte: Chemin de fer Congo-Océan, des milliers de morts.
+  - type: conc
+    titre: Réponse attendue
+    texte: <mark>Un travail souvent contraint, jusqu'à l'abolition du travail forcé par la loi Houphouët-Boigny en 1946.</mark>

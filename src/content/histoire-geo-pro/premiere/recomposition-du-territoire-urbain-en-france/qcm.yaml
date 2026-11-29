@@ -1,0 +1,37 @@
+questions:
+- question: 'Part des Français vivant dans une aire urbaine :'
+  choix:
+  - plus de 80 %
+  - environ 30 %
+  - moins de 50 %
+  - 100 %
+  bonne: 0
+  explication: La France est très urbanisée.
+  revoir: cours
+- question: 'La périurbanisation se développe depuis :'
+  choix:
+  - les années 1960
+  - '1800'
+  - '2010'
+  - 1945 exactement
+  bonne: 0
+  explication: Avec l'essor de l'automobile.
+  revoir: cours
+- question: 'Un conflit d''usage oppose :'
+  choix:
+  - plusieurs acteurs qui veulent utiliser le même espace
+  - deux pays en guerre
+  - deux équipes sportives
+  - des élèves
+  bonne: 0
+  explication: 'Exemple : agriculture contre zone commerciale.'
+  revoir: cours
+- question: 'La métropolisation est :'
+  choix:
+  - la concentration des activités et des fonctions de commandement dans les grandes villes
+  - le départ vers la campagne
+  - la construction de métros
+  - la baisse de la population urbaine
+  bonne: 0
+  explication: Paris et les grandes métropoles régionales.
+  revoir: cours

@@ -1,0 +1,55 @@
+exercices:
+- titre: Placer les repères
+  difficulte: 1
+  type: application
+  enonce: 'Range : Munich, Versailles, appel du 18 juin, Hiroshima, génocide des Arméniens.'
+  indice: De 1915 à 1945.
+  etapes:
+  - type: calcul
+    titre: Ordre
+    texte: 1915 Arméniens ; 1919 Versailles ; 1938 Munich ; 1940 appel ; 1945 Hiroshima.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Arméniens, Versailles, Munich, 18 juin, Hiroshima.</mark>
+- titre: Pourquoi « totale » ?
+  difficulte: 2
+  type: methode
+  enonce: Donne trois éléments qui font de la Grande Guerre une guerre totale.
+  indice: Pense à l'économie, aux femmes, à l'opinion.
+  etapes:
+  - type: methode
+    titre: Éléments
+    texte: Économie tournée vers l'armement ; femmes au travail à la place des hommes ; propagande et censure.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Toute la société, et pas seulement l'armée, est mobilisée pour gagner la guerre.</mark>
+- titre: Une vision simpliste
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « En 1940, tous les Français ont suivi de Gaulle. » Nuance.'
+  indice: Combien entendent l'appel ? Que fait Vichy ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Peu de Français entendent l'appel ; la majorité attend, certains collaborent.
+  - type: methode
+    titre: Nuance
+    texte: Attentisme, collaboration et résistance coexistent.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les attitudes sont diverses ; la Résistance reste longtemps minoritaire.</mark>
+- titre: Les colonies dans les guerres
+  difficulte: 3
+  type: bac
+  enonce: En un paragraphe, montre le rôle des colonies françaises dans les deux guerres mondiales.
+  indice: Soldats, Brazzaville, revendications.
+  etapes:
+  - type: methode
+    titre: 1914-1918
+    texte: Soldats et travailleurs coloniaux en métropole.
+  - type: calcul
+    titre: 1939-1945
+    texte: L'Afrique, base de la France libre ; Brazzaville capitale en 1940.
+  - type: conc
+    titre: Réponse attendue
+    texte: <mark>Les colonies participent largement aux deux guerres, et les peuples colonisés réclament ensuite davantage de droits, comme en 1943 et à Sétif en 1945.</mark>

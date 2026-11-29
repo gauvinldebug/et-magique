@@ -1,0 +1,55 @@
+exercices:
+- titre: Le bon mot
+  difficulte: 1
+  type: application
+  enonce: (a) Une commune à 30 km de Toulouse dont la moitié des actifs travaille à Toulouse. (b) Toulouse et ses communes de banlieue. (c) Le phénomène qui concentre les sièges d'entreprise à Paris.
+  indice: Pôle, aire, périurbain, métropolisation.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: (a) commune liée au pôle ; (b) ville-centre et banlieue ; (c) concentration.
+  - type: conc
+    titre: Réponse
+    texte: <mark>(a) commune périurbaine ; (b) pôle urbain ; (c) métropolisation.</mark>
+- titre: Pourquoi partir ?
+  difficulte: 2
+  type: methode
+  enonce: Donne trois raisons qui poussent une famille à s'installer dans le périurbain.
+  indice: Voiture, prix, mode de vie.
+  etapes:
+  - type: methode
+    titre: Raisons
+    texte: Logements moins chers ; maison avec jardin ; voiture qui permet de faire le trajet.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un choix de mode de vie, mais aussi souvent une contrainte liée aux prix.</mark>
+- titre: Banlieue ou périurbain ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève dit : « Le périurbain, c''est la banlieue. » Corrige.'
+  indice: Continuité du bâti ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: La banlieue prolonge la ville sans interruption.
+  - type: methode
+    titre: Correction
+    texte: Le périurbain est plus loin, avec un bâti discontinu au milieu des champs.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le périurbain commence au-delà des banlieues, à la frontière de l'espace rural.</mark>
+- titre: Un débat d'aménagement
+  difficulte: 3
+  type: bac
+  enonce: Une commune périurbaine veut créer une zone commerciale sur 20 hectares de terres agricoles. Présente les arguments de deux acteurs opposés et propose un compromis.
+  indice: Maire, agriculteur, habitants.
+  etapes:
+  - type: methode
+    titre: Pour
+    texte: 'Le maire : emplois, recettes fiscales, commerces proches.'
+  - type: calcul
+    titre: Contre
+    texte: 'Un agriculteur et une association : perte de terres, bétonisation, trafic.'
+  - type: conc
+    titre: Compromis possible
+    texte: <mark>Réduire la surface, réutiliser une friche, ou privilégier des commerces de centre-bourg.</mark>
