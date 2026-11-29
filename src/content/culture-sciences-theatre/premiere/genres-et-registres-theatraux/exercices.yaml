@@ -1,0 +1,61 @@
+exercices:
+- titre: Genre ou registre ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe : tragédie, pathétique, vaudeville, satirique, farce, lyrique.'
+  indice: Catégorie d'œuvre ou tonalité.
+  etapes:
+  - type: methode
+    titre: Genres
+    texte: Tragédie, vaudeville, farce.
+  - type: methode
+    titre: Registres
+    texte: Pathétique, satirique, lyrique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois genres, trois registres.</mark>
+- titre: Formes du comique
+  difficulte: 2
+  type: methode
+  enonce: 'Identifie la forme de comique : un valet reçoit des coups de bâton ; un médecin parle en faux latin ; un amant caché dans une armoire ; un personnage répète « Sans dot ! » ; une moquerie des précieuses.'
+  indice: Cinq formes.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: Gestes ; mots ; situation ; caractère (et mécanique répétitive) ; mœurs.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq formes du comique.</mark>
+- titre: Tirade ou monologue ?
+  difficulte: 2
+  type: piege
+  enonce: Un élève appelle « monologue » le long récit de Théramène dans Phèdre, prononcé devant Thésée. Corrige.
+  indice: Qui est en scène ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Un monologue suppose que le personnage soit seul.
+  - type: methode
+    titre: Correction
+    texte: 'Théramène parle longuement devant Thésée : c''est une tirade, et plus précisément un récit.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Tirade, pas monologue.</mark>
+- titre: Déplacer un registre
+  difficulte: 3
+  type: bac
+  enonce: Comment un metteur en scène peut-il faire ressortir le pathétique d'une comédie de Molière ? Prends l'exemple d'Harpagon ou d'Alceste.
+  indice: Jeu, rythme, lumière.
+  etapes:
+  - type: methode
+    titre: Jeu
+    texte: Un acteur qui joue la solitude et la peur plutôt que le ridicule, sans grimaces.
+  - type: methode
+    titre: Rythme
+    texte: Ralentir certains passages, laisser des silences après les rires.
+  - type: methode
+    titre: Scénographie et lumière
+    texte: Un espace vide et froid qui isole le personnage.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La mise en scène peut faire entendre la part sombre d'une comédie sans trahir le texte.</mark>

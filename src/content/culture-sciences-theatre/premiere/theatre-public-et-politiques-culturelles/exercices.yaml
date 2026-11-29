@@ -1,0 +1,64 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : 1913, 1947, 1951, 1959, 1968 ; à : déclaration de Villeurbanne, ministère des Affaires culturelles, Vieux-Colombier, Vilar au TNP, premier festival d''Avignon.'
+  indice: Cinq dates.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: '1913 : Vieux-Colombier ; 1947 : Avignon ; 1951 : Vilar au TNP ; 1959 : ministère de Malraux ; 1968 : Villeurbanne.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq dates.</mark>
+- titre: Le TNP de Vilar
+  difficulte: 2
+  type: methode
+  enonce: Présente trois mesures de Vilar au TNP pour attirer un public populaire.
+  indice: Prix, horaires, accueil.
+  etapes:
+  - type: methode
+    titre: Prix
+    texte: Places bon marché, programme peu cher.
+  - type: methode
+    titre: Horaires
+    texte: Représentations à des heures compatibles avec le travail, possibilité de dîner sur place.
+  - type: methode
+    titre: Accueil
+    texte: Pas de pourboire, liens avec les associations et comités d'entreprise.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un théâtre pensé pour ceux qui n'y allaient pas.</mark>
+- titre: Théâtre d'État ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Dans le théâtre public, c''est l''État qui choisit les pièces. » Corrige.'
+  indice: Financement et liberté.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre financement et contrôle artistique.
+  - type: methode
+    titre: Réalité
+    texte: L'État et les collectivités financent et fixent des missions ; les directeurs, souvent des artistes, choisissent librement leur programmation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Financement public, liberté artistique.</mark>
+- titre: Démocratisation réussie ?
+  difficulte: 3
+  type: bac
+  enonce: « La démocratisation du théâtre est-elle réussie ? » Propose un plan argumenté.
+  indice: Réussites, limites, perspectives.
+  etapes:
+  - type: methode
+    titre: I
+    texte: 'Des réussites : théâtres sur tout le territoire, Avignon, TNP de Vilar, tarifs réduits, actions scolaires.'
+  - type: methode
+    titre: II
+    texte: 'Des limites : le non-public constaté dès 1968 ; un public encore souvent diplômé et âgé.'
+  - type: methode
+    titre: III
+    texte: 'Des pistes : médiation, théâtre hors les murs, spectacles participatifs, éducation artistique dès l''école.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Une démocratisation réelle mais inachevée, qui reste un combat.</mark>

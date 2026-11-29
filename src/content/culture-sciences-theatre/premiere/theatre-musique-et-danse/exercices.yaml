@@ -1,0 +1,61 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Lully, Charpentier, Kurt Weill, Pina Bausch, Wagner ; à : Bayreuth, Le Malade imaginaire, Tanztheater, Le Bourgeois gentilhomme, L''Opéra de quat''sous.'
+  indice: Cinq repères.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Lully : Le Bourgeois gentilhomme ; Charpentier : Le Malade imaginaire ; Weill : L''Opéra de quat''sous ; Bausch : Tanztheater ; Wagner : Bayreuth.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq associations.</mark>
+- titre: Wagner ou Brecht ?
+  difficulte: 2
+  type: methode
+  enonce: Compare la place de la musique chez Wagner et chez Brecht.
+  indice: Fusion ou distance.
+  etapes:
+  - type: methode
+    titre: Wagner
+    texte: La musique enveloppe le spectateur, plongé dans le noir ; tout fusionne pour l'émotion.
+  - type: methode
+    titre: Brecht
+    texte: Les songs interrompent l'action, s'adressent au public, commentent avec ironie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chez Wagner, la musique fait plonger ; chez Brecht, elle fait réfléchir.</mark>
+- titre: Un simple ornement ?
+  difficulte: 2
+  type: piege
+  enonce: Un élève propose de supprimer les intermèdes du Bourgeois gentilhomme « parce qu'ils ne font pas avancer l'histoire ». Discute.
+  indice: Fonction des intermèdes.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Réduire la pièce à son intrigue parlée.
+  - type: methode
+    titre: Fonction
+    texte: Musique et danse montrent l'obsession de Jourdain pour les signes de la noblesse et culminent dans la cérémonie turque, qui est le dénouement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les intermèdes font partie du sens et de la forme de la comédie-ballet.</mark>
+- titre: Projet interdisciplinaire
+  difficulte: 3
+  type: bac
+  enonce: Avec des élèves de musique et de danse de S2TMD, tu dois monter une scène de Roméo et Juliette. Propose trois manières d'associer les arts et justifie-les.
+  indice: Fusion, dialogue, contrepoint.
+  etapes:
+  - type: methode
+    titre: Fusion
+    texte: Le bal des Capulet entièrement dansé et joué en direct par les musiciens.
+  - type: methode
+    titre: Distance
+    texte: Un song, à la manière de Brecht, où le chœur commente la haine des familles.
+  - type: methode
+    titre: Contrepoint
+    texte: Une musique douce pendant le combat de Mercutio et Tybalt, pour créer un malaise.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Chaque choix d'association des arts produit un sens différent.</mark>

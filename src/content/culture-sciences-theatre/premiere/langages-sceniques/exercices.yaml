@@ -1,0 +1,64 @@
+exercices:
+- titre: Directions de lumière
+  difficulte: 1
+  type: application
+  enonce: 'Nomme la direction : lumière venant du dessus et isolant un acteur ; lumière derrière l''acteur qui le transforme en silhouette ; lumière depuis la salle qui rend les visages lisibles ; lumière depuis les côtés qui dessine le relief des corps.'
+  indice: Quatre directions.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: Douche ; contre-jour ; face ; latérale.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre directions.</mark>
+- titre: Le tulle
+  difficulte: 2
+  type: methode
+  enonce: Explique comment un tulle peut faire apparaître un personnage « par magie ».
+  indice: Éclairage devant ou derrière.
+  etapes:
+  - type: methode
+    titre: Principe
+    texte: Éclairé de face, le tulle paraît opaque ; éclairé par derrière, il devient transparent.
+  - type: methode
+    titre: Effet
+    texte: 'On éteint la face et on allume derrière : le personnage caché apparaît comme un fantôme.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le tulle joue sur la direction de la lumière.</mark>
+- titre: Décrire n'est pas analyser
+  difficulte: 2
+  type: piege
+  enonce: 'Améliore : « Il y avait une lumière rouge et une musique. »'
+  indice: Préciser et interpréter.
+  etapes:
+  - type: piege
+    titre: Problème
+    texte: Description vague, aucun sens dégagé.
+  - type: methode
+    titre: Réécriture
+    texte: '« Pendant la dispute, une lumière rouge latérale envahit le plateau tandis qu''une pulsation grave s''accélère : la colère devient presque physique. »'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Situer le moment, préciser le moyen, dire l'effet.</mark>
+- titre: Concevoir une scénographie
+  difficulte: 3
+  type: bac
+  enonce: Tu montes Huis clos de Sartre (trois personnages enfermés pour l'éternité dans un salon). Propose des choix de scénographie, de lumière, de costume et de son, et justifie-les.
+  indice: Enfermement.
+  etapes:
+  - type: methode
+    titre: Scénographie
+    texte: Un salon cerné de murs trop hauts, sans fenêtre, ou un plateau délimité par un carré de lumière dont les acteurs ne sortent jamais.
+  - type: methode
+    titre: Lumière
+    texte: 'Plein feu permanent, blanc, sans ombre : impossible de se cacher, impossible de dormir.'
+  - type: methode
+    titre: Costume
+    texte: Vêtements de l'époque de leur mort, figés, qui ne changent jamais.
+  - type: methode
+    titre: Son
+    texte: Aucun bruit extérieur, sauf le bourdonnement continu d'une lampe.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Tous les langages convergent pour faire ressentir l'enfermement sans fin.</mark>

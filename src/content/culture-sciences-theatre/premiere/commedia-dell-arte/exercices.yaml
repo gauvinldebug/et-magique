@@ -1,0 +1,64 @@
+exercices:
+- titre: Identifier les types
+  difficulte: 1
+  type: application
+  enonce: 'Nomme le type : vieux marchand avare ; savant bavard de Bologne ; soldat vantard ; valet acrobate en losanges ; servante rusée.'
+  indice: Cinq types.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: Pantalon ; le Docteur ; le Capitan ; Arlequin ; Colombine.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq types identifiés.</mark>
+- titre: Le masque et le corps
+  difficulte: 2
+  type: methode
+  enonce: Explique pourquoi le jeu masqué oblige l'acteur à travailler son corps.
+  indice: Visage caché.
+  etapes:
+  - type: methode
+    titre: Constat
+    texte: Le demi-masque fige l'expression du haut du visage.
+  - type: methode
+    titre: Conséquence
+    texte: Les émotions passent par la posture, la démarche, les gestes, le rythme et la voix.
+  - type: methode
+    titre: Exercice
+    texte: Lecoq fait travailler d'abord le masque neutre pour libérer le corps.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Avec le masque, tout le corps devient visage.</mark>
+- titre: Improviser sans rien ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève dit : « En commedia, les acteurs inventaient tout sur le moment. » Corrige.'
+  indice: Canevas, répertoire.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Oublier le canevas et le répertoire appris.
+  - type: methode
+    titre: Réalité
+    texte: L'intrigue est fixée ; l'acteur combine tirades, répliques et lazzi qu'il connaît par cœur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une improvisation très préparée, fruit d'une vie de pratique.</mark>
+- titre: L'héritage
+  difficulte: 3
+  type: bac
+  enonce: Montre l'influence de la commedia dell'arte sur le théâtre français, du XVIIe siècle au XXe siècle.
+  indice: Molière, Marivaux, Mnouchkine.
+  etapes:
+  - type: methode
+    titre: XVIIe siècle
+    texte: Molière partage ses salles avec les Italiens et leur emprunte valets rusés et jeux de scène (Scapin).
+  - type: methode
+    titre: XVIIIe siècle
+    texte: Marivaux écrit pour les Comédiens-Italiens, avec Arlequin et Silvia.
+  - type: methode
+    titre: XXe siècle
+    texte: Copeau et Lecoq en font une base de formation ; Mnouchkine crée L'Âge d'or (1975) avec des types modernes.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Un théâtre de l'acteur qui ne cesse d'inspirer la scène française.</mark>

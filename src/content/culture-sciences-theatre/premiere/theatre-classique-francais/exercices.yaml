@@ -1,0 +1,64 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Corneille, Racine, Molière, Boileau, Louis XIV ; à : Art poétique, Comédie-Française, Le Cid, L''Avare, Phèdre.'
+  indice: Cinq repères.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Corneille : Le Cid ; Racine : Phèdre ; Molière : L''Avare ; Boileau : Art poétique ; Louis XIV : Comédie-Française.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq associations.</mark>
+- titre: Les règles
+  difficulte: 2
+  type: methode
+  enonce: Explique la règle de bienséance et montre ce qu'elle change pour la mise en scène.
+  indice: Ce qu'on ne montre pas.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: 'Ne pas choquer le goût et la morale du public : pas de sang, de combat, de mort montrés.'
+  - type: methode
+    titre: Conséquence
+    texte: Les violences sont racontées par un personnage (récit de Théramène).
+  - type: methode
+    titre: Mise en scène
+    texte: L'émotion repose sur la parole et sur le jeu de celui qui raconte et de ceux qui écoutent.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La bienséance fait du récit un moment fort du théâtre classique.</mark>
+- titre: Aristote et les unités
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Racine respecte les trois unités inventées par Aristote. » Corrige.'
+  indice: Origine des règles.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Aristote insiste sur l'unité d'action ; les trois unités sont fixées au XVIIe siècle.
+  - type: methode
+    titre: Correction
+    texte: Racine applique les règles classiques théorisées par d'Aubignac et Boileau.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les trois unités sont une construction classique.</mark>
+- titre: Monter un classique aujourd'hui
+  difficulte: 3
+  type: bac
+  enonce: Quels choix doit faire un metteur en scène qui monte Le Misanthrope aujourd'hui ? Propose trois axes.
+  indice: Diction, époque, sens.
+  etapes:
+  - type: methode
+    titre: Diction
+    texte: Faire entendre l'alexandrin sans emphase artificielle, garder le rythme et la clarté.
+  - type: methode
+    titre: Époque
+    texte: Costumes du XVIIe siècle, transposition dans un milieu actuel (monde de la communication, réseaux sociaux), ou mélange.
+  - type: methode
+    titre: Sens
+    texte: 'Interroger la sincérité et l''hypocrisie sociale aujourd''hui : Alceste a-t-il raison ou est-il ridicule ?'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Monter un classique, c'est trouver un équilibre entre fidélité au texte et regard contemporain.</mark>

@@ -1,0 +1,37 @@
+questions:
+- question: 'Vu de la salle, le côté jardin est :'
+  choix:
+  - à gauche
+  - à droite
+  - au fond
+  - sous la scène
+  bonne: 0
+  explication: Jardin à gauche, cour à droite.
+  revoir: cours
+- question: 'L''espace dramatique désigne :'
+  choix:
+  - les lieux de la fiction
+  - le bâtiment du théâtre
+  - le plancher
+  - les coulisses
+  bonne: 0
+  explication: Ceux que le texte imagine.
+  revoir: cours
+- question: 'Le Teatro Olimpico de Vicence date de :'
+  choix:
+  - '1585'
+  - '1947'
+  - '1875'
+  - '1970'
+  bonne: 0
+  explication: Palladio, décor en perspective.
+  revoir: cours
+- question: 'Le Théâtre du Soleil est installé à :'
+  choix:
+  - la Cartoucherie de Vincennes
+  - l'Opéra Garnier
+  - la Cour d'honneur d'Avignon
+  - au Globe
+  bonne: 0
+  explication: Depuis 1970.
+  revoir: cours

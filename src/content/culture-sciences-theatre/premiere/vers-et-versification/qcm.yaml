@@ -1,0 +1,37 @@
+questions:
+- question: 'Un alexandrin compte :'
+  choix:
+  - 12 syllabes
+  - 10 syllabes
+  - 8 syllabes
+  - 14 syllabes
+  bonne: 0
+  explication: Deux hémistiches de six.
+  revoir: cours
+- question: 'Le e muet en fin de vers :'
+  choix:
+  - ne compte jamais
+  - compte toujours
+  - compte devant une voyelle
+  - se prononce fort
+  bonne: 0
+  explication: Il marque une rime féminine.
+  revoir: cours
+- question: 'Les rimes plates suivent le schéma :'
+  choix:
+  - AABB
+  - ABAB
+  - ABBA
+  - AAAA
+  bonne: 0
+  explication: Les plus utilisées au théâtre.
+  revoir: cours
+- question: 'La diérèse consiste à :'
+  choix:
+  - prononcer en deux syllabes deux voyelles qui se suivent
+  - supprimer un e muet
+  - couper le vers en deux
+  - répéter un mot
+  bonne: 0
+  explication: « pas-si-on ».
+  revoir: cours

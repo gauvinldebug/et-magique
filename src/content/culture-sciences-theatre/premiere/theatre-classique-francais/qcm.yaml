@@ -1,0 +1,37 @@
+questions:
+- question: 'La querelle du Cid a lieu en :'
+  choix:
+  - '1637'
+  - '1680'
+  - '1830'
+  - '1548'
+  bonne: 0
+  explication: Le Cid de Corneille.
+  revoir: cours
+- question: 'La Comédie-Française est créée en :'
+  choix:
+  - '1680'
+  - '1635'
+  - '1789'
+  - '1947'
+  bonne: 0
+  explication: Par Louis XIV.
+  revoir: cours
+- question: 'La bienséance interdit notamment :'
+  choix:
+  - de montrer la mort sur scène
+  - d'écrire en vers
+  - de jouer une comédie
+  - d'avoir cinq actes
+  bonne: 0
+  explication: La violence est racontée.
+  revoir: cours
+- question: 'Phèdre (1677) est une tragédie de :'
+  choix:
+  - Racine
+  - Corneille
+  - Molière
+  - Marivaux
+  bonne: 0
+  explication: Passion coupable et fatale.
+  revoir: cours

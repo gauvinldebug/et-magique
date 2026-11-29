@@ -1,0 +1,37 @@
+questions:
+- question: 'Le canevas est :'
+  choix:
+  - le résumé de l'intrigue scène par scène
+  - le costume d'Arlequin
+  - un masque
+  - une salle de théâtre
+  bonne: 0
+  explication: Affiché en coulisse.
+  revoir: cours
+- question: 'Pantalon est :'
+  choix:
+  - un vieux marchand vénitien
+  - un valet acrobate
+  - un soldat vantard
+  - une servante
+  bonne: 0
+  explication: Avare et amoureux.
+  revoir: cours
+- question: 'Les Comédiens-Italiens sont rappelés à Paris en :'
+  choix:
+  - '1716'
+  - '1545'
+  - '1680'
+  - '1830'
+  bonne: 0
+  explication: Après leur expulsion de 1697.
+  revoir: cours
+- question: 'Arlequin serviteur de deux maîtres est de :'
+  choix:
+  - Goldoni
+  - Molière
+  - Marivaux
+  - Shakespeare
+  bonne: 0
+  explication: Vers 1745.
+  revoir: cours

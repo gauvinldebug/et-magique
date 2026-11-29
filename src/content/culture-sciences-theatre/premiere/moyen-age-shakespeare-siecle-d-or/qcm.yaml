@@ -1,0 +1,37 @@
+questions:
+- question: 'Le Globe de Shakespeare est construit en :'
+  choix:
+  - '1599'
+  - '1548'
+  - '1680'
+  - '1830'
+  bonne: 0
+  explication: À Londres.
+  revoir: cours
+- question: 'La représentation des mystères est interdite à Paris en :'
+  choix:
+  - '1548'
+  - '1450'
+  - '1599'
+  - '1789'
+  bonne: 0
+  explication: Par le Parlement.
+  revoir: cours
+- question: 'La vie est un songe est de :'
+  choix:
+  - Calderón
+  - Lope de Vega
+  - Shakespeare
+  - Marlowe
+  bonne: 0
+  explication: '1635.'
+  revoir: cours
+- question: 'Au théâtre élisabéthain, les rôles féminins sont joués par :'
+  choix:
+  - de jeunes garçons
+  - des actrices
+  - des marionnettes
+  - le chœur
+  bonne: 0
+  explication: Comme dans l'Antiquité, pas de femmes sur scène.
+  revoir: cours

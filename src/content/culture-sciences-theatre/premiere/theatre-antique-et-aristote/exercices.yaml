@@ -1,0 +1,61 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Eschyle, Sophocle, Euripide, Aristophane, Aristote ; à : Médée, Poétique, Orestie, Lysistrata, Œdipe roi.'
+  indice: Cinq noms.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Eschyle : Orestie ; Sophocle : Œdipe roi ; Euripide : Médée ; Aristophane : Lysistrata ; Aristote : Poétique.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq associations.</mark>
+- titre: La catharsis
+  difficulte: 2
+  type: methode
+  enonce: Explique la notion de catharsis et donne un exemple de scène qui peut la produire.
+  indice: Terreur et pitié.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: 'Purgation ou purification des passions : en éprouvant terreur et pitié devant le héros, le spectateur s''en libère ou les comprend.'
+  - type: methode
+    titre: Exemple
+    texte: Œdipe qui se crève les yeux après avoir découvert la vérité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La tragédie émeut pour transformer le spectateur.</mark>
+- titre: Les trois unités
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Aristote impose aux auteurs les trois unités de temps, de lieu et d''action. » Corrige.'
+  indice: Ce que dit vraiment la Poétique.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Aristote insiste sur l'unité d'action ; il remarque seulement que la tragédie tient souvent en une journée ; il ne parle presque pas du lieu.
+  - type: methode
+    titre: Origine
+    texte: La règle des trois unités est fixée par les théoriciens de la Renaissance et du classicisme français.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Unité d'action chez Aristote ; trois unités au XVIIe siècle.</mark>
+- titre: Monter une tragédie grecque aujourd'hui
+  difficulte: 3
+  type: bac
+  enonce: Quels problèmes pose la mise en scène d'une tragédie grecque aujourd'hui, et quelles solutions peut-on trouver ? Appuie-toi sur le chœur et les masques.
+  indice: Héritage et actualisation.
+  etapes:
+  - type: methode
+    titre: Chœur
+    texte: 'Un groupe qui chante et danse n''a plus d''équivalent évident ; solutions : chœur parlé, chanté, dansé, un seul acteur, un chœur d''amateurs, une voix enregistrée.'
+  - type: methode
+    titre: Masques
+    texte: Masques réels, maquillages, ou visage nu de l'acteur ; chacun change la relation au personnage.
+  - type: methode
+    titre: Sens
+    texte: Relier les questions de la pièce (pouvoir, justice, guerre) aux enjeux actuels.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Mettre en scène une tragédie grecque, c'est inventer un équivalent moderne de ses conventions.</mark>
