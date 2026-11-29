@@ -1,0 +1,25 @@
+exercices:
+- titre: Classer en POEM
+  difficulte: 1
+  type: application
+  enonce: 'Classe chaque action : a) une marque publie une vidéo sur sa propre chaîne ; b) elle paie une publicité avant les vidéos d''autres créateurs ; c) un journal national consacre un article à son innovation.'
+  indice: Achetée, détenue, gagnée.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: a) canal contrôlé ; b) espace payé ; c) visibilité obtenue sans payer.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) owned media ; b) paid media ; c) earned media.</mark>
+- titre: Coût pour mille
+  difficulte: 2
+  type: application
+  enonce: Une annonce dans un magazine coûte 18 000 € pour une audience de 600 000 lecteurs. Une campagne sur les réseaux sociaux coûte 5 000 € pour 250 000 personnes touchées. Compare les CPM.
+  indice: Coût ÷ audience × 1 000.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Magazine : 18 000 ÷ 600 000 × 1 000 = 30 € ; réseaux sociaux : 5 000 ÷ 250 000 × 1 000 = 20 €.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>30 € contre 20 € : les réseaux sociaux sont moins chers pour mille contacts, mais il faut aussi vérifier que la cible touchée est la bonne.</mark>'

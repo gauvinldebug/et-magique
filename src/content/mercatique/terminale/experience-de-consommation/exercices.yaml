@@ -1,0 +1,25 @@
+exercices:
+- titre: Technique expérientielle
+  difficulte: 1
+  type: application
+  enonce: 'Identifie la technique : a) un magasin de vêtements diffuse un parfum propre à la marque ; b) une enseigne de jardinage aménage une serre tropicale au milieu du magasin ; c) une marque de sport propose de tester ses chaussures en réalité virtuelle sur un parcours de montagne.'
+  indice: Sens, mise en scène ou immersion ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: a) l'odorat ; b) une mise en scène des produits ; c) une plongée dans un univers.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) marketing sensoriel ; b) théâtralisation de l'offre ; c) marketing immersif.</mark>
+- titre: Économie de la fonctionnalité
+  difficulte: 2
+  type: application
+  enonce: 'Un fabricant de pneus pour camions ne vend plus de pneus aux transporteurs : il facture chaque kilomètre parcouru et assure l''entretien. Explique ce changement et ses avantages pour chaque partie.'
+  indice: Vendre l'usage.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le transporteur paie l'usage, sans immobiliser d'argent ni gérer l'entretien. Le fabricant a intérêt à produire des pneus durables et fidélise son client sur un contrat long.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Passage de la vente d''un bien à la vente de son usage (économie de la fonctionnalité) : coûts prévisibles pour le client, revenu récurrent et fidélisation pour le fabricant.</mark>'

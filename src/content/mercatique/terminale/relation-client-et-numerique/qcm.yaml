@@ -1,0 +1,28 @@
+questions:
+- question: La valeur vie client mesure…
+  choix:
+  - ce qu'un client rapporte pendant toute sa relation avec l'organisation
+  - le prix d'un produit
+  - le nombre de clients
+  - le coût d'une publicité
+  bonne: 0
+  explication: Panier × fréquence × durée.
+  revoir: cours
+- question: Un CRM sert à…
+  choix:
+  - centraliser les données et l'historique de chaque client
+  - calculer la TVA
+  - gérer la production
+  - fixer les salaires
+  bonne: 0
+  explication: Customer relationship management.
+  revoir: cours
+- question: Face à un bad buzz, l'organisation doit…
+  choix:
+  - réagir vite, reconnaître les faits et expliquer ses mesures
+  - supprimer tous ses comptes
+  - nier en bloc
+  - attendre que ça passe sans rien dire
+  bonne: 0
+  explication: Communication de crise.
+  revoir: cours

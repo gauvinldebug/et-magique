@@ -1,0 +1,25 @@
+exercices:
+- titre: Stratégie de canaux
+  difficulte: 1
+  type: application
+  enonce: 'Identifie le niveau d''intégration : a) une enseigne a un site et des magasins, avec des prix et des promotions différents ; b) une enseigne propose de commander en ligne et de retirer en magasin ; c) une enseigne reconnaît le client partout, avec un seul compte, un seul panier et les mêmes avantages.'
+  indice: Séparés, reliés ou fusionnés ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: a) canaux indépendants ; b) passage organisé entre deux canaux ; c) intégration complète.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) multicanal ; b) cross-canal ; c) omnicanal.</mark>
+- titre: AMAP
+  difficulte: 2
+  type: application
+  enonce: Explique pourquoi une AMAP intéresse à la fois l'agriculteur et le consommateur, et quelle contrainte elle impose à chacun.
+  indice: Paiement d'avance, panier imposé.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'L''agriculteur a un revenu garanti et payé d''avance, sans intermédiaire. Le consommateur obtient des produits frais, locaux, dont il connaît l''origine. Contraintes : le consommateur ne choisit pas le contenu du panier et s''engage sur la durée ; l''agriculteur doit fournir chaque semaine.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Circuit court gagnant-gagnant (revenu sûr, produits tracés), au prix d'un engagement réciproque et d'un choix limité.</mark>

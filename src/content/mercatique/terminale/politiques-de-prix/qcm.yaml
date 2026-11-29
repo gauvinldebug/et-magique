@@ -1,0 +1,28 @@
+questions:
+- question: Le yield management consiste à…
+  choix:
+  - faire varier le prix selon le taux de remplissage et la date
+  - fixer un prix unique pour toute l'année
+  - vendre à perte
+  - supprimer les réductions
+  bonne: 0
+  explication: Pour des capacités non stockables.
+  revoir: cours
+- question: Le taux de marque se calcule en rapportant la marge…
+  choix:
+  - au prix de vente HT
+  - au coût d'achat HT
+  - au prix TTC
+  - au chiffre d'affaires annuel
+  bonne: 0
+  explication: Le taux de marge, lui, se rapporte au coût.
+  revoir: cours
+- question: Dans un marché tripartite…
+  choix:
+  - un tiers, souvent un annonceur, paie à la place de l'utilisateur
+  - le client paie trois fois
+  - trois entreprises fixent le prix ensemble
+  - l'État fixe le prix
+  bonne: 0
+  explication: 'Exemple : la presse gratuite.'
+  revoir: cours
