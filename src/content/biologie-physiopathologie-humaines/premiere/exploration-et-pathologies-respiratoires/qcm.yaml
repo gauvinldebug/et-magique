@@ -1,0 +1,37 @@
+questions:
+- question: La capacité vitale correspond à…
+  choix:
+  - VRI + Vt + VRE
+  - Vt seul
+  - CV + VR
+  - VR + VRE
+  bonne: 0
+  explication: Le volume résiduel n'en fait pas partie.
+  revoir: cours
+- question: Dans une crise d'asthme, la gêne porte surtout sur…
+  choix:
+  - l'expiration
+  - l'inspiration
+  - la déglutition
+  - la circulation
+  bonne: 0
+  explication: L'air a du mal à sortir des bronches rétrécies.
+  revoir: cours
+- question: Le constituant du tabac responsable de la dépendance est…
+  choix:
+  - la nicotine
+  - le goudron
+  - le monoxyde de carbone
+  - l'ammoniac
+  bonne: 0
+  explication: Elle agit sur le cerveau.
+  revoir: cours
+- question: Une hémoptysie est…
+  choix:
+  - un crachat de sang
+  - une coloration bleue
+  - une toux sèche
+  - un arrêt respiratoire
+  bonne: 0
+  explication: hém(o) sang + ptysie crachat.
+  revoir: cours

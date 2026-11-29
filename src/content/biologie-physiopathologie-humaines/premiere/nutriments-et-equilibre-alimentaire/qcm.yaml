@@ -1,0 +1,28 @@
+questions:
+- question: Un nutriment est…
+  choix:
+  - une substance utilisable directement par les cellules
+  - un aliment cuisiné
+  - un plat complet
+  - une boisson
+  bonne: 0
+  explication: Le glucose, les acides aminés…
+  revoir: cours
+- question: 1 g de lipides apporte environ…
+  choix:
+  - 9 kcal
+  - 4 kcal
+  - 1 kcal
+  - 20 kcal
+  bonne: 0
+  explication: Plus du double des glucides.
+  revoir: cours
+- question: Une carence en fer provoque…
+  choix:
+  - une anémie
+  - une obésité
+  - une hypertension
+  - une fracture
+  bonne: 0
+  explication: Le fer sert à fabriquer l'hémoglobine.
+  revoir: cours

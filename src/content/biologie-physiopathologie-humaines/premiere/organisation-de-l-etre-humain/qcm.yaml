@@ -1,0 +1,28 @@
+questions:
+- question: Une coupe sagittale sépare…
+  choix:
+  - la droite et la gauche
+  - l'avant et l'arrière
+  - le haut et le bas
+  - la peau et les muscles
+  bonne: 0
+  explication: 'Frontale : avant/arrière ; transversale : haut/bas.'
+  revoir: cours
+- question: Le tissu épithélial est formé…
+  choix:
+  - de cellules jointives reposant sur une lame basale
+  - de cellules dispersées dans une matrice abondante
+  - uniquement de fibres
+  - de cellules sans noyau
+  bonne: 0
+  explication: Il recouvre ou sécrète.
+  revoir: cours
+- question: La mitochondrie est…
+  choix:
+  - une ultrastructure qui produit l'énergie de la cellule
+  - un organe
+  - un tissu
+  - une molécule
+  bonne: 0
+  explication: Siège de la respiration cellulaire.
+  revoir: cours

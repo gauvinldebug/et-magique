@@ -1132,4 +1132,19 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'reseaux-et-collaboration', titre: 'Comment les technologies réseaux répondent-elles aux besoins de collaboration ?' },
     ],
   },
+  'biologie-physiopathologie-humaines': {
+    premiere: [
+      { slug: 'terminologie-medicale', titre: 'Construire et comprendre les termes médicaux' },
+      { slug: 'organisation-de-l-etre-humain', titre: 'Comment l\'être humain est-il organisé ?' },
+      { slug: 'squelette-muscles-et-systeme-nerveux', titre: 'Comment les mouvements sont-ils générés et effectués ?' },
+      { slug: 'imagerie-et-pathologies-locomotrices', titre: 'Comment certaines pathologies limitent-elles la mobilité ?' },
+      { slug: 'nutriments-et-equilibre-alimentaire', titre: 'En quoi l\'alimentation est-elle un facteur de santé ?' },
+      { slug: 'digestion-et-absorption', titre: 'Comment les aliments sont-ils transformés pour être assimilés ?' },
+      { slug: 'coeur-et-circulation', titre: 'Comment le cœur et les vaisseaux irriguent-ils les organes ?' },
+      { slug: 'regulation-et-exploration-cardiaque', titre: 'Comment le rythme cardiaque s\'adapte-t-il et comment l\'explore-t-on ?' },
+      { slug: 'pathologies-cardiovasculaires', titre: 'D\'où viennent les principales maladies cardiovasculaires ?' },
+      { slug: 'respiration-et-echanges-gazeux', titre: 'Comment les échanges gazeux sont-ils assurés dans l\'organisme ?' },
+      { slug: 'exploration-et-pathologies-respiratoires', titre: 'Comment explore-t-on les poumons et comment l\'air les affecte-t-il ?' },
+    ],
+  },
 };

@@ -1,0 +1,37 @@
+exercices:
+- titre: Lire une courbe de saturation
+  difficulte: 2
+  type: methode
+  enonce: La saturation de l'hémoglobine vaut 97 % à PO₂ = 100 mmHg, 75 % à 40 mmHg et 30 % à 20 mmHg. Calcule le pourcentage d'O₂ libéré aux tissus au repos puis à l'effort.
+  indice: Différence avec la saturation au poumon.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Repos : 97 − 75 = 22 points. Effort : 97 − 30 = 67 points.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'hémoglobine libère environ trois fois plus d'O₂ dans un muscle à l'effort.</mark>
+- titre: Effet de l'effort
+  difficulte: 2
+  type: methode
+  enonce: Explique pourquoi la courbe de saturation se décale vers la droite dans un muscle qui travaille, et l'intérêt de ce décalage.
+  indice: Trois facteurs.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: 'Le muscle actif produit du CO₂ et de l''acide (pH baisse) et de la chaleur : ces trois facteurs diminuent l''affinité de l''Hb pour l''O₂.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'hémoglobine libère plus d'O₂ à PO₂ égale, ce qui répond à l'augmentation des besoins du muscle.</mark>
+- titre: Sens de la diffusion
+  difficulte: 1
+  type: application
+  enonce: Justifie le sens de passage de l'O₂ et du CO₂ entre l'alvéole et le sang qui arrive au poumon.
+  indice: Compare les pressions partielles.
+  etapes:
+  - type: methode
+    titre: Comparaison
+    texte: PO₂ alvéole 100 > sang 40 ; PCO₂ sang 46 > alvéole 40.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'O₂ diffuse de l'alvéole vers le sang, le CO₂ du sang vers l'alvéole.</mark>

@@ -1,0 +1,37 @@
+exercices:
+- titre: Angor ou infarctus ?
+  difficulte: 2
+  type: methode
+  enonce: Une femme de 62 ans a une douleur thoracique en montant les escaliers, qui disparaît en 3 minutes au repos. Son ECG de repos est normal. Que suspecter ?
+  indice: Durée et effet du repos.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: 'La douleur apparaît à l''effort, quand les besoins du myocarde augmentent, et cède vite au repos : ischémie transitoire.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un angor d'effort, dû à une sténose coronaire partielle ; à explorer (épreuve d'effort, coronarographie).</mark>
+- titre: Décomposer des termes
+  difficulte: 1
+  type: application
+  enonce: 'Donne le sens de : thrombose, phlébite, angioplastie, cardiomégalie.'
+  indice: Racine + suffixe.
+  etapes:
+  - type: methode
+    titre: Décomposition
+    texte: thromb(o) caillot + ose ; phléb(o) veine + ite ; angi(o) vaisseau + plastie ; cardi(o) cœur + mégalie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Formation d'un caillot ; inflammation d'une veine ; réparation d'un vaisseau ; augmentation du volume du cœur.</mark>
+- titre: Prévention
+  difficulte: 2
+  type: methode
+  enonce: Propose trois mesures de prévention primaire pour un homme de 45 ans, fumeur, sédentaire, au cholestérol élevé. Justifie chacune.
+  indice: Agir sur les facteurs modifiables.
+  etapes:
+  - type: methode
+    titre: Mesures
+    texte: Arrêt du tabac (protège l'endothélium) ; 30 minutes d'activité physique par jour (baisse la tension et améliore le profil lipidique) ; alimentation pauvre en graisses saturées (baisse le LDL).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque mesure réduit un facteur qui favorise la formation de la plaque d'athérome.</mark>

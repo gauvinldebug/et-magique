@@ -1,0 +1,37 @@
+exercices:
+- titre: Calculer un débit
+  difficulte: 1
+  type: application
+  enonce: Un adulte au repos a un VES de 75 mL et une fréquence de 72 bpm. Calcule son débit cardiaque en L/min.
+  indice: DC = VES × fC.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 75 × 72 = 5 400 mL/min.
+  - type: conc
+    titre: Réponse
+    texte: <mark>DC = 5,4 L/min.</mark>
+- titre: Suivre une goutte de sang
+  difficulte: 2
+  type: methode
+  enonce: Décris le trajet d'une goutte de sang qui part de l'oreillette droite jusqu'à son retour dans l'oreillette droite.
+  indice: Deux circuits en série.
+  etapes:
+  - type: methode
+    titre: Trajet
+    texte: Oreillette droite → ventricule droit → artère pulmonaire → poumons → veines pulmonaires → oreillette gauche → ventricule gauche → aorte → organes → veines caves → oreillette droite.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La goutte traverse successivement la circulation pulmonaire puis la circulation générale.</mark>
+- titre: Interpréter une tension
+  difficulte: 1
+  type: application
+  enonce: Un patient a une tension de 152/94 mmHg à trois mesures différentes. Interprète.
+  indice: Seuils 140 et 90.
+  etapes:
+  - type: methode
+    titre: Comparaison
+    texte: 152 ≥ 140 et 94 ≥ 90.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Hypertension artérielle, confirmée par plusieurs mesures.</mark>

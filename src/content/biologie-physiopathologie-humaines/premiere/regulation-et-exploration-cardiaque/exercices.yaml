@@ -1,0 +1,37 @@
+exercices:
+- titre: Lire un ECG
+  difficulte: 1
+  type: application
+  enonce: Sur un ECG à 25 mm/s, deux pics R sont séparés de 20 mm. Calcule la fréquence cardiaque.
+  indice: Convertis d'abord en secondes.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: RR = 20 ÷ 25 = 0,8 s ; fC = 60 ÷ 0,8 = 75 bpm.
+  - type: conc
+    titre: Réponse
+    texte: <mark>fC = 75 bpm, fréquence normale au repos.</mark>
+- titre: Construire un arc réflexe
+  difficulte: 2
+  type: methode
+  enonce: Construis l'arc réflexe mis en jeu quand une personne se lève brusquement et que sa pression baisse un instant.
+  indice: Même logique que l'hémorragie, en plus bref.
+  etapes:
+  - type: methode
+    titre: Étapes
+    texte: Baisse de pression → barorécepteurs carotidiens et aortiques moins stimulés → nerfs sensitifs → bulbe → moins d'activité vagale, plus d'activité sympathique → cœur accéléré et vaisseaux resserrés.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Récepteur, voie sensitive, centre bulbaire, voies motrices autonomes, cœur : la pression est rétablie en quelques secondes.</mark>'
+- titre: Choisir un examen
+  difficulte: 2
+  type: methode
+  enonce: Un médecin veut savoir si une valve mitrale fuit, sans exposer le patient aux rayons. Quel examen choisir ? Justifie.
+  indice: Ultrasons.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: L'échographie couplée au Doppler visualise la valve et mesure le sens du flux sanguin, sans rayonnement.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une échographie Doppler : un flux qui repart vers l''oreillette signe la fuite.</mark>'

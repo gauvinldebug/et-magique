@@ -1,0 +1,37 @@
+questions:
+- question: Le pancréas est…
+  choix:
+  - une glande annexe qui déverse ses enzymes dans le duodénum
+  - un segment du tube digestif
+  - un organe de stockage de la bile
+  - une partie du côlon
+  bonne: 0
+  explication: Les aliments ne le traversent jamais.
+  revoir: cours
+- question: Les acides gras sont absorbés principalement…
+  choix:
+  - par la voie lymphatique
+  - par la voie sanguine directe vers le foie
+  - par l'estomac
+  - par le côlon
+  bonne: 0
+  explication: Ce sont des nutriments hydrophobes.
+  revoir: cours
+- question: Une enzyme chauffée à 90 °C…
+  choix:
+  - est dénaturée de façon irréversible
+  - fonctionne mieux
+  - redevient active à 37 °C
+  - se transforme en bile
+  bonne: 0
+  explication: La chaleur détruit sa structure.
+  revoir: cours
+- question: Le suffixe dans « rectorragie » signifie…
+  choix:
+  - écoulement de sang
+  - inflammation
+  - ablation
+  - douleur
+  bonne: 0
+  explication: '-rragie : hémorragie.'
+  revoir: cours

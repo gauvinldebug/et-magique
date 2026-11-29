@@ -1,0 +1,37 @@
+questions:
+- question: Une molécule d'hémoglobine peut fixer au maximum…
+  choix:
+  - 4 molécules de dioxygène
+  - 1 molécule
+  - 2 molécules
+  - 100 molécules
+  bonne: 0
+  explication: Une par hème, quatre hèmes.
+  revoir: cours
+- question: La respiration cellulaire se déroule surtout dans…
+  choix:
+  - la mitochondrie
+  - le noyau
+  - l'alvéole
+  - le globule rouge
+  bonne: 0
+  explication: Organite à double membrane.
+  revoir: cours
+- question: Une baisse du pH sanguin…
+  choix:
+  - diminue l'affinité de l'hémoglobine pour l'O₂
+  - augmente l'affinité
+  - n'a aucun effet
+  - empêche toute fixation de CO₂
+  bonne: 0
+  explication: La courbe se décale vers la droite.
+  revoir: cours
+- question: La principale forme de transport du CO₂ est…
+  choix:
+  - l'ion hydrogénocarbonate
+  - l'oxyhémoglobine
+  - le CO₂ gazeux
+  - la carboxyhémoglobine
+  bonne: 0
+  explication: Environ 70 %.
+  revoir: cours
