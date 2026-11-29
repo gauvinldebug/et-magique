@@ -1,0 +1,64 @@
+exercices:
+- titre: Classer les revenus
+  difficulte: 1
+  type: application
+  enonce: 'Classe : le salaire d''une soudeuse ; les dividendes d''un actionnaire ; une pension de retraite ; le revenu d''un plombier à son compte ; une allocation chômage ; un loyer perçu.'
+  indice: Production ou redistribution ?
+  etapes:
+  - type: methode
+    titre: Revenus primaires
+    texte: Salaire (activité) ; dividendes et loyer (propriété) ; revenu du plombier (mixte).
+  - type: methode
+    titre: Revenus de transfert
+    texte: Pension de retraite ; allocation chômage.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre revenus primaires, deux revenus de transfert.</mark>
+- titre: Calculer un revenu disponible
+  difficulte: 2
+  type: methode
+  enonce: Un ménage perçoit 3 200 € de revenus primaires par mois et 250 € de revenus de transfert. Il paie 700 € de cotisations sociales et 150 € d'impôt sur le revenu. Calcule son revenu disponible.
+  indice: Primaires + transferts − prélèvements.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $3\,200 + 250 - 700 - 150 = 2\,600$ €
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Revenu disponible : 2 600 € par mois.</mark>'
+- titre: Le PIB et la tempête
+  difficulte: 2
+  type: piege
+  enonce: Après une tempête, les entreprises de couverture et de menuiserie réparent des milliers de toits. Le PIB augmente. Un élève conclut que la tempête a enrichi le pays. Corrige.
+  indice: Que mesure le PIB ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Assimiler hausse du PIB et hausse du bien-être.
+  - type: methode
+    titre: Explication
+    texte: Le PIB compte la production de réparations, mais pas la destruction des toits ni les souffrances.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le PIB mesure la production, pas les dégâts : c''est l''une de ses limites.</mark>'
+- titre: Identifier la protection sociale
+  difficulte: 3
+  type: bac
+  enonce: Un ouvrier se blesse sur un chantier et s'arrête trois semaines ; sa femme est au chômage ; ils ont deux enfants ; son père est retraité. Identifie les risques couverts et les prestations, puis précise la logique (assurance ou assistance).
+  indice: Risque par risque.
+  etapes:
+  - type: methode
+    titre: Santé
+    texte: 'Accident du travail : soins et indemnités journalières ; logique d''assurance.'
+  - type: methode
+    titre: Emploi
+    texte: Allocation chômage de sa femme ; assurance (elle a cotisé).
+  - type: methode
+    titre: Famille
+    texte: Allocations familiales pour deux enfants.
+  - type: methode
+    titre: Vieillesse
+    texte: Pension du père ; assurance.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Quatre risques couverts, surtout selon une logique d'assurance.</mark>

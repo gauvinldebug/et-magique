@@ -1,0 +1,67 @@
+exercices:
+- titre: Identifier l'agent
+  difficulte: 1
+  type: application
+  enonce: 'Indique l''agent économique : une boulangerie ; une compagnie d''assurance ; une mairie ; un couple de retraités ; un client japonais qui achète du champagne français.'
+  indice: Fonction principale.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: Entreprise ; institution financière ; administration publique ; ménage ; reste du monde.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq agents, cinq fonctions.</mark>
+- titre: Flux réels et monétaires
+  difficulte: 2
+  type: methode
+  enonce: 'Pour chaque échange, indique le flux réel et le flux monétaire : un salarié travaille dans un garage ; une famille paie la cantine ; une banque prête à une entreprise.'
+  indice: Sens inverse.
+  etapes:
+  - type: methode
+    titre: Salarié
+    texte: 'Travail : ménage → garage ; salaire : garage → ménage.'
+  - type: methode
+    titre: Cantine
+    texte: 'Repas : établissement → famille ; paiement : famille → établissement.'
+  - type: methode
+    titre: Prêt
+    texte: Le crédit est un flux monétaire banque → entreprise ; en retour, remboursement et intérêts entreprise → banque.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque échange crée deux flux de sens opposé.</mark>
+- titre: Qui offre le travail ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Sur le marché du travail, les entreprises offrent des emplois, donc ce sont elles qui offrent le travail. » Corrige.'
+  indice: Qui vend quoi ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre offre d'emploi et offre de travail.
+  - type: methode
+    titre: Offre de travail
+    texte: Les ménages proposent leur force de travail.
+  - type: methode
+    titre: Demande de travail
+    texte: Les entreprises et administrations demandent du travail ; le salaire est son prix.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les ménages offrent, les employeurs demandent.</mark>
+- titre: Construire le circuit
+  difficulte: 3
+  type: bac
+  enonce: 'À partir de la situation suivante, schématise par écrit un circuit économique : une entreprise de transport emploie des chauffeurs, emprunte pour acheter des camions, paie des impôts, transporte des marchandises vers l''Espagne, et ses salariés achètent des biens dans les commerces.'
+  indice: Agents, flux, marchés.
+  etapes:
+  - type: methode
+    titre: Agents
+    texte: Ménages (chauffeurs), entreprise de transport, commerces (entreprises), banque, État, reste du monde (Espagne).
+  - type: methode
+    titre: Flux
+    texte: Travail contre salaires ; crédit de la banque ; impôts vers l'État ; service de transport vers l'Espagne contre paiement ; achats des ménages dans les commerces.
+  - type: methode
+    titre: Marchés
+    texte: Travail, capitaux, biens et services.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le circuit montre que la dépense des uns est le revenu des autres.</mark>

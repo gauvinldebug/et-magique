@@ -1,0 +1,64 @@
+exercices:
+- titre: Situer dans le cycle de vie
+  difficulte: 1
+  type: application
+  enonce: 'Indique la phase : un modèle de perceuse vient de sortir et se vend peu ; les ventes de bornes de recharge augmentent fortement ; les ventes de réfrigérateurs sont stables depuis des années ; les ventes de lampes à incandescence s''effondrent.'
+  indice: Regarde l'évolution des ventes.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: Lancement ; croissance ; maturité ; déclin.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Lancement, croissance, maturité, déclin.</mark>
+- titre: Produit ou procédé ?
+  difficulte: 2
+  type: methode
+  enonce: 'Classe les innovations : une visseuse avec batterie qui dure deux fois plus ; une soudure réalisée par un robot ; un casque de chantier connecté qui alerte en cas de chute ; un logiciel qui optimise la découpe des tôles.'
+  indice: Change-t-on ce qu'on vend ou comment on le fabrique ?
+  etapes:
+  - type: methode
+    titre: Produit
+    texte: 'La visseuse et le casque connecté : nouveaux produits vendus aux clients.'
+  - type: methode
+    titre: Procédé
+    texte: 'Le robot de soudure et le logiciel de découpe : nouvelles façons de produire.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux innovations de produit, deux de procédé.</mark>
+- titre: Vendre un usage
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève affirme : « Quand un fabricant loue ses compresseurs au lieu de les vendre, il gagne moins, donc il a intérêt à fabriquer des machines qui tombent vite en panne pour en relouer. » Corrige.'
+  indice: Qui paie les pannes ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Raisonner comme si le fabricant vendait le bien.
+  - type: methode
+    titre: Propriété
+    texte: 'Le fabricant reste propriétaire et assure l''entretien : chaque panne lui coûte.'
+  - type: methode
+    titre: Intérêt
+    texte: Il a donc intérêt à des machines solides, réparables et économes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Vendre un usage pousse à produire durable.</mark>
+- titre: Analyser une offre
+  difficulte: 3
+  type: bac
+  enonce: Une entreprise de menuiserie fabrique des fenêtres en PVC. La réglementation sur la rénovation énergétique augmente la demande de fenêtres très isolantes ; des clients demandent aussi des matériaux recyclés. Caractérise l'évolution de la demande et propose deux évolutions de l'offre.
+  indice: Demande, cycle de vie, innovation, circulaire.
+  etapes:
+  - type: methode
+    titre: Demande
+    texte: Elle augmente et se déplace vers la performance énergétique, sous l'effet de la loi et des préoccupations environnementales.
+  - type: methode
+    titre: Offre 1
+    texte: 'Innovation de produit : un triple vitrage plus isolant.'
+  - type: methode
+    titre: Offre 2
+    texte: 'Production circulaire : PVC recyclé et reprise des anciennes fenêtres.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>L'entreprise adapte son offre à une demande devenue plus exigeante.</mark>

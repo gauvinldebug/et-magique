@@ -1,0 +1,37 @@
+questions:
+- question: 'La fonction achats consiste à :'
+  choix:
+  - choisir les fournisseurs et commander
+  - fabriquer les produits
+  - recruter le personnel
+  - fixer les objectifs
+  bonne: 0
+  explication: Elle approvisionne l'entreprise.
+  revoir: cours
+- question: 'Sur un organigramme, un trait plein indique souvent :'
+  choix:
+  - un lien hiérarchique
+  - un lien de conseil
+  - un client
+  - un fournisseur
+  bonne: 0
+  explication: Le pointillé indique le conseil.
+  revoir: cours
+- question: 'Ton N+1 est :'
+  choix:
+  - ton supérieur direct
+  - ton collègue
+  - ton client
+  - le directeur général dans tous les cas
+  bonne: 0
+  explication: Le N+2 est son supérieur.
+  revoir: cours
+- question: 'Une structure divisionnelle s''organise :'
+  choix:
+  - par produit, client ou région
+  - par fonction
+  - autour du seul dirigeant
+  - sans hiérarchie
+  bonne: 0
+  explication: Chaque division a ses fonctions.
+  revoir: cours

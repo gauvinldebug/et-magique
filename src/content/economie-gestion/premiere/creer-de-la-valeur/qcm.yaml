@@ -1,0 +1,37 @@
+questions:
+- question: 'La valeur ajoutée est égale à :'
+  choix:
+  - chiffre d'affaires − consommations intermédiaires
+  - chiffre d'affaires − salaires
+  - bénéfice + impôts
+  - produits − charges
+  bonne: 0
+  explication: Produits − charges, c'est le résultat.
+  revoir: cours
+- question: 'Le loyer de l''atelier est une charge :'
+  choix:
+  - fixe
+  - variable
+  - exceptionnelle
+  - de distribution uniquement
+  bonne: 0
+  explication: Il ne dépend pas des quantités.
+  revoir: cours
+- question: 'Le coût de revient ajoute au coût de production :'
+  choix:
+  - les coûts de distribution
+  - les salaires de l'atelier
+  - les matières premières
+  - la TVA
+  bonne: 0
+  explication: Livraison, commerciaux, emballage.
+  revoir: cours
+- question: 'Les dividendes rémunèrent :'
+  choix:
+  - les associés
+  - les salariés
+  - les banques
+  - l'État
+  bonne: 0
+  explication: Les banques reçoivent des intérêts.
+  revoir: cours

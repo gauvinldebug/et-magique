@@ -1,0 +1,73 @@
+exercices:
+- titre: Du coût au prix TTC
+  difficulte: 1
+  type: application
+  enonce: Une pompe a un coût de revient de 150 €. L'entreprise ajoute une marge de 60 €. Calcule le prix HT, la TVA à 20 % et le prix TTC.
+  indice: HT d'abord.
+  etapes:
+  - type: calcul
+    titre: Prix HT
+    texte: $150 + 60 = 210$ €
+  - type: calcul
+    titre: TVA
+    texte: $210 \times 0{,}20 = 42$ €
+  - type: calcul
+    titre: Prix TTC
+    texte: $210 + 42 = 252$ €
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Prix TTC : 252 €.</mark>'
+- titre: Retrouver le prix HT
+  difficulte: 2
+  type: methode
+  enonce: Un artisan affiche une intervention de dépannage à 96 € TTC (TVA à 20 %). Son coût de revient est de 60 €. Calcule le prix HT, la marge et le taux de marge.
+  indice: Divise par 1,20.
+  etapes:
+  - type: calcul
+    titre: Prix HT
+    texte: $96 \div 1{,}20 = 80$ €
+  - type: calcul
+    titre: Marge
+    texte: $80 - 60 = 20$ €
+  - type: calcul
+    titre: Taux de marge
+    texte: $\dfrac{20}{60} \times 100 \approx 33{,}3\ \%$
+  - type: conc
+    titre: Réponse
+    texte: <mark>Prix HT 80 €, marge 20 €, taux de marge environ 33 %.</mark>
+- titre: La TVA, un bénéfice ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève calcule : « Coût de revient 100 €, prix TTC 144 €, donc la marge est de 44 €. » La TVA est à 20 %. Corrige.'
+  indice: Retire d'abord la TVA.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Calculer la marge sur le prix TTC.
+  - type: calcul
+    titre: Prix HT
+    texte: $144 \div 1{,}20 = 120$ €
+  - type: calcul
+    titre: Marge
+    texte: $120 - 100 = 20$ €
+  - type: conc
+    titre: Réponse
+    texte: <mark>La marge réelle est de 20 € ; les 24 € de TVA reviennent à l'État.</mark>
+- titre: Expliquer un prix
+  difficulte: 3
+  type: bac
+  enonce: Un fabricant de poêles à bois a un coût de revient de 900 € HT par poêle. Les concurrents vendent des modèles comparables entre 1 400 et 1 600 € TTC. Le sien est fabriqué en France et garanti 10 ans. Il fixe le prix à 1 590 € TTC. Explique ce choix.
+  indice: Plancher, plafond, concurrence, hors prix.
+  etapes:
+  - type: calcul
+    titre: Prix HT
+    texte: '$1\,590 \div 1{,}20 = 1\,325$ € ; marge : $1\,325 - 900 = 425$ €, soit environ 47 %.'
+  - type: methode
+    titre: Concurrence
+    texte: Le prix se situe en haut de la fourchette des concurrents.
+  - type: methode
+    titre: Hors prix
+    texte: Fabrication française et garantie longue justifient un prix supérieur.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Un prix couvrant largement le coût, justifié par une compétitivité hors prix.</mark>

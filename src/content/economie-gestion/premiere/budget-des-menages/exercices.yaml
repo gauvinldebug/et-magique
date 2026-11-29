@@ -1,0 +1,64 @@
+exercices:
+- titre: Calcul du revenu disponible
+  difficulte: 1
+  type: application
+  enonce: Un ménage perçoit 2 600 € de salaires et 200 € d'aide au logement. Il paie 150 € d'impôt sur le revenu (les cotisations sont déjà déduites). Calcule son revenu disponible.
+  indice: Primaires + transferts − prélèvements.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 2 600 + 200 − 150 = 2 650 €.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Revenu disponible : 2 650 €.</mark>'
+- titre: Coefficients budgétaires
+  difficulte: 2
+  type: methode
+  enonce: 'Un étudiant consomme 1 000 € par mois : loyer 450 €, alimentation 220 €, transports 80 €, téléphone et internet 40 €, loisirs 210 €. Calcule les coefficients budgétaires du logement et de l''alimentation, et repère les dépenses pré-engagées.'
+  indice: Part dans la consommation.
+  etapes:
+  - type: calcul
+    titre: Logement
+    texte: 450 ÷ 1 000 × 100 = 45 %.
+  - type: calcul
+    titre: Alimentation
+    texte: 220 ÷ 1 000 × 100 = 22 %.
+  - type: methode
+    titre: Pré-engagées
+    texte: 'Loyer, téléphone et internet : 490 €, soit près de la moitié.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le logement absorbe 45 % de sa consommation.</mark>
+- titre: Montant ou part ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève lit : « En 1960, l''alimentation représentait environ un tiers du budget des ménages ; aujourd''hui, environ 14 %. » Il conclut que les Français dépensent moins d''euros pour se nourrir. Corrige.'
+  indice: Évolution relative.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre la part et le montant.
+  - type: methode
+    titre: Explication
+    texte: Les dépenses alimentaires ont augmenté en euros, mais moins vite que la consommation totale.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La part baisse, le montant peut augmenter.</mark>
+- titre: Analyse d'un budget
+  difficulte: 3
+  type: bac
+  enonce: Un couple a un revenu disponible de 2 800 €. Il consomme 2 520 € par mois, dont 700 € de loyer, 300 € de mensualité de crédit auto, 180 € d'assurances et abonnements. Calcule le taux d'épargne et la part des dépenses pré-engagées dans le revenu disponible, puis commente.
+  indice: Deux calculs, un commentaire.
+  etapes:
+  - type: calcul
+    titre: Épargne
+    texte: '2 800 − 2 520 = 280 € ; taux : 280 ÷ 2 800 × 100 = 10 %.'
+  - type: calcul
+    titre: Pré-engagées
+    texte: 700 + 300 + 180 = 1 180 € ; 1 180 ÷ 2 800 × 100 ≈ 42 %.
+  - type: methode
+    titre: Commentaire
+    texte: Taux d'épargne inférieur à la moyenne française ; plus de 40 % du revenu est engagé avant tout choix, ce qui laisse peu de marge en cas d'imprévu.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le crédit et le loyer réduisent fortement la marge de manœuvre du couple.</mark>

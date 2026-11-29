@@ -1,0 +1,64 @@
+exercices:
+- titre: Quel dispositif ?
+  difficulte: 1
+  type: application
+  enonce: 'Associe un dispositif : un vendeur expérimenté veut obtenir un diplôme grâce à son expérience ; une jeune de 17 ans veut préparer un CAP en alternance ; un salarié veut financer lui-même une formation en langue ; une salariée veut faire le point sur sa carrière.'
+  indice: VAE, apprentissage, CPF, bilan.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: VAE ; contrat d'apprentissage ; CPF ; bilan de compétences.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre besoins, quatre dispositifs.</mark>
+- titre: Calcul du CPF
+  difficulte: 2
+  type: methode
+  enonce: Un salarié à temps plein, qui n'avait rien sur son compte, travaille 6 ans sans utiliser son CPF. Combien a-t-il ? Et après 12 ans ?
+  indice: 500 € par an, plafond 5 000 €.
+  etapes:
+  - type: calcul
+    titre: 6 ans
+    texte: 6 × 500 = 3 000 €.
+  - type: calcul
+    titre: 12 ans
+    texte: 12 × 500 = 6 000 €, mais plafond à 5 000 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>3 000 € puis 5 000 € (plafond).</mark>
+- titre: Le CPF de l'employeur ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un salarié dit : « Je ne peux pas utiliser mon CPF, mon patron refuse. » La formation a lieu le samedi. A-t-il raison ?'
+  indice: À qui appartient le compte ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Croire que le CPF appartient à l'employeur.
+  - type: methode
+    titre: Règle
+    texte: Le compte est personnel ; hors temps de travail, l'accord de l'employeur n'est pas nécessaire.
+  - type: methode
+    titre: Pendant le temps de travail
+    texte: L'employeur doit seulement autoriser l'absence.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il peut utiliser son CPF le samedi sans accord.</mark>
+- titre: Enjeux de la formation
+  difficulte: 3
+  type: bac
+  enonce: Une entreprise de logistique automatise une partie de son entrepôt. Plusieurs préparateurs de commandes craignent de perdre leur emploi. Montre les enjeux de la formation tout au long de la vie pour les salariés et pour l'entreprise, et propose deux dispositifs.
+  indice: Deux points de vue, deux dispositifs.
+  etapes:
+  - type: methode
+    titre: Salariés
+    texte: Se former à la conduite et à la maintenance des machines pour garder un emploi, évoluer, éviter le chômage.
+  - type: methode
+    titre: Entreprise
+    texte: Disposer de techniciens compétents, réussir l'automatisation, garder des salariés qui connaissent l'entreprise, respecter son obligation d'adaptation.
+  - type: methode
+    titre: Dispositifs
+    texte: Plan de développement des compétences financé par l'employeur ; CPF ou VAE pour obtenir une qualification ; conseil en évolution professionnelle.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La formation transforme une menace sur l'emploi en évolution professionnelle.</mark>

@@ -1,0 +1,73 @@
+exercices:
+- titre: Structure de marché
+  difficulte: 1
+  type: application
+  enonce: 'Indique la structure de marché : trois entreprises fabriquent les trains à grande vitesse vendus en Europe ; 40 serruriers se partagent une agglomération ; une seule entreprise gère le réseau de distribution d''eau d''une petite ville.'
+  indice: Compte les vendeurs.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: Oligopole ; concurrence ; monopole.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Oligopole, concurrence, monopole.</mark>
+- titre: Classer des facteurs
+  difficulte: 2
+  type: methode
+  enonce: 'Une entreprise de couverture (toitures) relève : hausse des taux d''intérêt ; nouvelle réglementation sur l''isolation des toits ; tempêtes plus fréquentes ; drones pour inspecter les toitures ; clients qui veulent des tuiles locales. Classe chaque facteur et dis s''il est une opportunité ou une menace.'
+  indice: PESTEL, puis effet pour l'entreprise.
+  etapes:
+  - type: methode
+    titre: Économique
+    texte: 'Taux d''intérêt en hausse : menace, les clients empruntent moins.'
+  - type: methode
+    titre: Légal
+    texte: 'Réglementation sur l''isolation : opportunité, plus de chantiers.'
+  - type: methode
+    titre: Environnemental
+    texte: 'Tempêtes : opportunité de réparations, mais risque pour la sécurité des équipes.'
+  - type: methode
+    titre: Technologique
+    texte: 'Drones : opportunité, inspections plus sûres.'
+  - type: methode
+    titre: Socioculturel
+    texte: 'Tuiles locales : opportunité de se distinguer.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque facteur est classé puis relié à l'entreprise.</mark>
+- titre: La norme obligatoire ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève affirme : « Toutes les entreprises doivent être certifiées ISO 9001, sinon elles sont dans l''illégalité. » Corrige.'
+  indice: Norme et loi.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre norme et obligation légale.
+  - type: methode
+    titre: Principe
+    texte: La certification ISO 9001 est volontaire ; elle prouve une démarche qualité.
+  - type: methode
+    titre: Intérêt
+    texte: Elle est souvent exigée par les clients, ce qui la rend commercialement nécessaire.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Volontaire en droit, souvent indispensable en pratique.</mark>
+- titre: Expliquer une décision
+  difficulte: 3
+  type: bac
+  enonce: Un fabricant de radiateurs électriques voit le prix de l'électricité augmenter et les clients chercher des appareils économes. Il décide de développer des radiateurs connectés qui réduisent la consommation et de se faire certifier ISO 14001. Explique cette décision.
+  indice: Facteur, opportunité ou menace, réponse.
+  etapes:
+  - type: methode
+    titre: Facteurs
+    texte: Économique (prix de l'électricité), socioculturel (clients attentifs à leur consommation), environnemental.
+  - type: methode
+    titre: Analyse
+    texte: Menace pour les modèles anciens, opportunité pour des appareils économes.
+  - type: methode
+    titre: Décision
+    texte: Innovation de produit et certification environnementale, qui rassure les clients et s'inscrit dans la RSE.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>L'entreprise transforme une menace en opportunité.</mark>

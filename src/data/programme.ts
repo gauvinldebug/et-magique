@@ -1826,4 +1826,26 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'formation-tout-au-long-de-la-vie', titre: 'Se former tout au long de la vie' },
     ],
   },
+  'economie-gestion': {
+    seconde: [
+      { slug: 'secteur-d-activite', titre: 'Présenter un secteur d\'activité' },
+      { slug: 'agents-economiques-et-echanges', titre: 'Les agents économiques et leurs échanges' },
+      { slug: 'le-contrat', titre: 'Le contrat : formaliser les relations' },
+      { slug: 'fonctions-de-l-entreprise', titre: 'Comment se structure une entreprise : fonctions et organigramme' },
+      { slug: 'definir-sa-production', titre: 'Comment une entreprise définit sa production : offre, demande et innovation' },
+    ],
+    premiere: [
+      { slug: 'organiser-sa-production', titre: 'Comment une entreprise organise sa production' },
+      { slug: 's-adapter-a-son-environnement', titre: 'Comment une entreprise s\'adapte à son environnement' },
+      { slug: 'creer-de-la-valeur', titre: 'Comment une entreprise crée de la valeur' },
+      { slug: 'fixer-un-prix-de-vente', titre: 'Fixer un prix de vente' },
+      { slug: 'repartition-de-la-richesse', titre: 'Comment se répartit la richesse produite dans une économie' },
+      { slug: 'budget-des-menages', titre: 'Comment les ménages gèrent leur budget' },
+    ],
+    terminale: [
+      { slug: 'numerique-et-travail', titre: 'Le numérique transforme les modalités du travail' },
+      { slug: 'statuts-relation-de-travail', titre: 'Salarié ou indépendant : les statuts de la relation de travail' },
+      { slug: 'formation-tout-au-long-de-la-vie', titre: 'Se former tout au long de la vie' },
+    ],
+  },
 };

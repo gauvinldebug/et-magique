@@ -1,0 +1,73 @@
+exercices:
+- titre: Moyens ou résultat ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe : un transporteur doit livrer un colis ; un professeur de soutien doit faire progresser un élève ; un garagiste doit remplacer des plaquettes de frein ; un avocat doit défendre un client.'
+  indice: Résultat garanti ou non ?
+  etapes:
+  - type: methode
+    titre: Résultat
+    texte: Transporteur, garagiste.
+  - type: methode
+    titre: Moyens
+    texte: Professeur de soutien, avocat.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux obligations de résultat, deux de moyens.</mark>
+- titre: Analyser un contrat
+  difficulte: 2
+  type: methode
+  enonce: Une convention de PFMP est signée entre le lycée, l'entreprise et l'élève (et ses parents s'il est mineur). Elle précise les dates, les activités confiées, les horaires et le tuteur. Identifie les parties, l'objet et deux clauses, puis explique pourquoi les parents signent.
+  indice: Éléments et capacité.
+  etapes:
+  - type: methode
+    titre: Parties
+    texte: Le lycée, l'entreprise, l'élève.
+  - type: methode
+    titre: Objet
+    texte: La formation de l'élève en milieu professionnel.
+  - type: methode
+    titre: Clauses
+    texte: Dates, horaires, activités, nom du tuteur.
+  - type: methode
+    titre: Parents
+    texte: 'Un mineur n''a pas la pleine capacité de contracter : ses représentants légaux signent.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La convention est un contrat obligatoire et encadré.</mark>
+- titre: Contrat oral
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève affirme : « Sans papier signé, il n''y a pas de contrat. » Corrige.'
+  indice: Validité et preuve.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre la formation du contrat et sa preuve.
+  - type: methode
+    titre: Principe
+    texte: Le contrat est formé par l'accord des volontés ; beaucoup de contrats sont valables oralement.
+  - type: methode
+    titre: Écrit
+    texte: Il sert de preuve ; il est exigé pour certains contrats (CDD, crédit à la consommation).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Acheter un pain, c'est conclure un contrat de vente.</mark>
+- titre: Responsabilité contractuelle
+  difficulte: 3
+  type: bac
+  enonce: Une imprimerie devait livrer 5 000 flyers pour un salon le 10 avril. Elle les livre le 15, après le salon. L'entreprise cliente estime avoir perdu des contacts commerciaux. Analyse la situation juridique.
+  indice: Problème juridique, règles, application.
+  etapes:
+  - type: methode
+    titre: Faits et problème
+    texte: Livraison en retard ; le client peut-il obtenir réparation ?
+  - type: methode
+    titre: Règles
+    texte: Le contrat a force obligatoire ; la responsabilité civile contractuelle suppose une inexécution, un dommage et un lien de causalité.
+  - type: methode
+    titre: Application
+    texte: Retard (inexécution d'une obligation de résultat), perte de contacts et d'une action commerciale (dommage), causée par l'absence de flyers au salon (lien).
+  - type: conc
+    titre: Solution
+    texte: <mark>Le client peut demander des dommages-intérêts, voire refuser de payer les flyers devenus inutiles.</mark>

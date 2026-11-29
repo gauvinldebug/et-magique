@@ -1,0 +1,67 @@
+exercices:
+- titre: Collectif ou collaboratif ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe : chaque vendeur gère son rayon ; trois collègues rédigent en même temps une présentation en ligne ; une équipe de nuit prend le relais d''une équipe de jour ; deux services modifient ensemble un tableau partagé en visioconférence.'
+  indice: Simultané ou réparti ?
+  etapes:
+  - type: methode
+    titre: Collectif
+    texte: Rayons répartis ; relais entre équipes.
+  - type: methode
+    titre: Collaboratif
+    texte: Présentation rédigée ensemble ; tableau modifié en visioconférence.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le numérique facilite surtout le travail collaboratif.</mark>
+- titre: Avantages et inconvénients
+  difficulte: 2
+  type: methode
+  enonce: Présente deux avantages et deux inconvénients du télétravail, pour le salarié puis pour l'entreprise.
+  indice: Deux points de vue.
+  etapes:
+  - type: methode
+    titre: Salarié
+    texte: 'Avantages : moins de trajets, conciliation familiale. Inconvénients : isolement, difficulté à décrocher.'
+  - type: methode
+    titre: Entreprise
+    texte: 'Avantages : économies de locaux, attractivité. Inconvénients : coûts d''équipement et de sécurité, management à distance plus complexe.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le télétravail exige une organisation adaptée.</mark>
+- titre: Télétravail imposé ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un employeur annonce : « À partir du mois prochain, tout le monde télétravaille quatre jours par semaine, c''est obligatoire. » Peut-il l''imposer ?'
+  indice: Volontariat.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Croire que l'employeur peut imposer le télétravail en temps normal.
+  - type: methode
+    titre: Règle
+    texte: Le télétravail est volontaire et repose sur un accord, une charte ou un accord collectif.
+  - type: methode
+    titre: Exception
+    texte: En cas de circonstances exceptionnelles (épidémie), il peut être imposé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Hors circonstances exceptionnelles, il ne peut pas l'imposer.</mark>
+- titre: Droit à la déconnexion
+  difficulte: 3
+  type: bac
+  enonce: Dans une agence immobilière de 60 salariés, les commerciaux reçoivent des appels et messages de la direction le soir et le week-end. Aucun accord ni charte n'existe sur la déconnexion. Analyse la situation juridique et propose des solutions.
+  indice: Problème, règles, application.
+  etapes:
+  - type: methode
+    titre: Problème
+    texte: Les salariés peuvent-ils refuser de répondre en dehors de leur temps de travail ?
+  - type: methode
+    titre: Règles
+    texte: Droit à la déconnexion ; dans les entreprises d'au moins 50 salariés, ses modalités sont négociées, à défaut une charte est établie ; respect des temps de repos.
+  - type: methode
+    titre: Application
+    texte: L'entreprise de 60 salariés doit organiser ce droit ; elle ne l'a pas fait ; les sollicitations portent atteinte au repos.
+  - type: conc
+    titre: Solutions
+    texte: '<mark>Négocier un accord ou rédiger une charte : plages sans messages, renvoi d''appels, formation des managers.</mark>'

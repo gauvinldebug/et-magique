@@ -1,0 +1,37 @@
+questions:
+- question: 'Une machine-outil fait partie :'
+  choix:
+  - du capital technique
+  - des consommations intermédiaires
+  - du capital financier
+  - du travail
+  bonne: 0
+  explication: Elle sert plusieurs années.
+  revoir: cours
+- question: 'En flux tendus, la production est déclenchée par :'
+  choix:
+  - la commande du client
+  - les prévisions
+  - le niveau des stocks
+  - le hasard
+  bonne: 0
+  explication: On parle aussi de flux tirés.
+  revoir: cours
+- question: 'La productivité horaire du travail est :'
+  choix:
+  - la quantité produite divisée par les heures
+  - les heures divisées par les salaires
+  - le chiffre d'affaires
+  - le nombre de salariés
+  bonne: 0
+  explication: Efficacité du travail.
+  revoir: cours
+- question: 'Racheter un concurrent est :'
+  choix:
+  - une croissance externe
+  - une croissance interne
+  - une externalisation
+  - un investissement immatériel
+  bonne: 0
+  explication: Rachat, fusion, prise de participation.
+  revoir: cours

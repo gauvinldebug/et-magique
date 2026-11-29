@@ -1,0 +1,37 @@
+questions:
+- question: 'Le PIB est pour l''essentiel :'
+  choix:
+  - la somme des valeurs ajoutées
+  - la somme des salaires
+  - le budget de l'État
+  - le total des exportations
+  bonne: 0
+  explication: Produites sur le territoire en un an.
+  revoir: cours
+- question: 'L''IDH combine :'
+  choix:
+  - santé, éducation, niveau de vie
+  - PIB, chômage, inflation
+  - exportations et importations
+  - impôts et cotisations
+  bonne: 0
+  explication: Indicateur de 0 à 1.
+  revoir: cours
+- question: 'Un loyer perçu est un revenu :'
+  choix:
+  - de la propriété
+  - d'activité
+  - de transfert
+  - mixte
+  bonne: 0
+  explication: Il rémunère un patrimoine.
+  revoir: cours
+- question: 'La première recette du budget de l''État est :'
+  choix:
+  - la TVA
+  - l'impôt sur le revenu
+  - les amendes
+  - les cotisations chômage
+  bonne: 0
+  explication: Payée par tous les consommateurs.
+  revoir: cours

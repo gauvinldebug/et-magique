@@ -1,0 +1,37 @@
+questions:
+- question: 'Une entreprise de 150 salariés est :'
+  choix:
+  - une PME
+  - une microentreprise
+  - une ETI
+  - une grande entreprise
+  bonne: 0
+  explication: Moins de 250 salariés.
+  revoir: cours
+- question: 'Une production non marchande est :'
+  choix:
+  - financée surtout par les prélèvements obligatoires
+  - toujours produite par une association
+  - vendue au prix du marché
+  - exportée
+  bonne: 0
+  explication: Prix très inférieur au coût.
+  revoir: cours
+- question: 'Dans une SCOP, la majorité du capital appartient :'
+  choix:
+  - aux salariés
+  - à l'État
+  - à une banque
+  - aux clients
+  bonne: 0
+  explication: Une personne, une voix.
+  revoir: cours
+- question: 'L''inspection du travail :'
+  choix:
+  - contrôle le respect du droit du travail
+  - représente les employeurs
+  - fixe les salaires
+  - délivre les diplômes
+  bonne: 0
+  explication: Mission de service public.
+  revoir: cours
