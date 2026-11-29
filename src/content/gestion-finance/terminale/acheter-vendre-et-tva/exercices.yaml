@@ -1,0 +1,25 @@
+exercices:
+- titre: Calculer une facture
+  difficulte: 1
+  type: application
+  enonce: 'Une entreprise vend des marchandises : brut 5 000 €, remise 4 %, port facturé 100 €, TVA 20 %. Calcule le net commercial, le total HT, la TVA et le net à payer.'
+  indice: Remise sur le brut, puis port, puis TVA.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: Remise 5 000 × 0,04 = 200 € ; net commercial 4 800 € ; HT 4 900 € ; TVA 4 900 × 0,2 = 980 € ; TTC 5 880 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Net commercial 4 800 € ; HT 4 900 € ; TVA 980 € ; TTC 5 880 €.</mark>
+- titre: TVA à décaisser
+  difficulte: 2
+  type: application
+  enonce: En juin, une entreprise a facturé 60 000 € HT de ventes et reçu 35 000 € HT de factures d'achats, toutes à 20 %. Quelle TVA doit-elle payer ?
+  indice: Collectée − déductible.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: TVA collectée 12 000 € ; TVA déductible 7 000 € ; 12 000 − 7 000 = 5 000 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>5 000 € de TVA à décaisser.</mark>
