@@ -1,0 +1,67 @@
+exercices:
+- titre: Choisir le produit
+  difficulte: 1
+  type: application
+  enonce: 'Quel type de produit pour : a) la hotte grasse ; b) le calcaire de la machine à café ; c) les tables de la salle ?'
+  indice: Alcalin, acide, neutre.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Détergent alcalin (dégraissant).
+  - type: methode
+    titre: b
+    texte: Produit acide (détartrant).
+  - type: methode
+    titre: c
+    texte: Détergent neutre ou détergent-désinfectant adapté.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Alcalin, acide, neutre.</mark>
+- titre: Préparer une dilution
+  difficulte: 2
+  type: methode
+  enonce: Un désinfectant s'utilise dilué à 2 %. On prépare un seau de 8 litres. Quel volume de produit et d'eau faut-il ? Si le flacon de 5 litres coûte 24 €, quel est le coût du seau ?
+  indice: Pourcentage de dilution.
+  etapes:
+  - type: calcul
+    titre: Produit
+    texte: 8 × 0,02 = 0,16 L, soit 160 mL.
+  - type: calcul
+    titre: Eau
+    texte: 8 − 0,16 = 7,84 L.
+  - type: calcul
+    titre: Coût
+    texte: 0,16 / 5 × 24 ≈ 0,77 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>160 mL de produit dans 7,84 L d'eau, pour environ 0,77 €.</mark>
+- titre: Appliquer le cercle de Sinner
+  difficulte: 2
+  type: bac
+  enonce: Pour réduire la consommation d'énergie, une cuisine veut nettoyer ses sols à l'eau froide. Que faut-il modifier pour garder la même efficacité ?
+  indice: Compensation.
+  etapes:
+  - type: methode
+    titre: Température
+    texte: 'Elle baisse : un facteur est réduit.'
+  - type: methode
+    titre: Compensation
+    texte: Augmenter le temps de contact, l'action mécanique (autolaveuse, brossage) ou choisir un produit adapté à l'eau froide.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Compenser la baisse de température par plus de temps, d'action mécanique ou un produit adapté.</mark>
+- titre: Le mélange efficace
+  difficulte: 1
+  type: piege
+  enonce: Un employé mélange de l'eau de Javel et un détartrant acide « pour que ce soit plus fort ». Explique le danger.
+  indice: Réaction chimique.
+  etapes:
+  - type: methode
+    titre: Réaction
+    texte: Le mélange dégage du chlore gazeux.
+  - type: methode
+    titre: Effets
+    texte: Irritation des yeux et des voies respiratoires, intoxication grave possible.
+  - type: conc
+    titre: Correction
+    texte: '<mark>On n''associe jamais deux produits : on les utilise séparément, selon la fiche technique.</mark>'

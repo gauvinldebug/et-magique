@@ -1,0 +1,70 @@
+exercices:
+- titre: Relier déséquilibre et maladie
+  difficulte: 1
+  type: application
+  enonce: 'Associe : excès de sel, manque de calcium, excès de sucres et sédentarité, apports insuffisants chez une personne âgée.'
+  indice: Conséquences.
+  etapes:
+  - type: methode
+    titre: Sel
+    texte: Hypertension.
+  - type: methode
+    titre: Calcium
+    texte: Ostéoporose.
+  - type: methode
+    titre: Sucres et sédentarité
+    texte: Obésité, diabète de type 2.
+  - type: methode
+    titre: Apports insuffisants
+    texte: Dénutrition.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Hypertension, ostéoporose, diabète, dénutrition.</mark>
+- titre: Calculer un IMC
+  difficulte: 2
+  type: methode
+  enonce: 'Calcule l''IMC et classe : a) 58 kg pour 1,68 m ; b) 81 kg pour 1,70 m.'
+  indice: Masse / taille².
+  etapes:
+  - type: calcul
+    titre: a
+    texte: '58 / (1,68 × 1,68) = 58 / 2,8224 ≈ 20,5 : corpulence normale.'
+  - type: calcul
+    titre: b
+    texte: '81 / (1,70 × 1,70) = 81 / 2,89 ≈ 28,0 : surpoids.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) 20,5, normal ; b) 28,0, surpoids.</mark>
+- titre: Accueillir un enfant cœliaque
+  difficulte: 2
+  type: bac
+  enonce: Une cantine accueille un enfant atteint de maladie cœliaque. Propose les mesures à prendre.
+  indice: PAI, préparation, information.
+  etapes:
+  - type: methode
+    titre: PAI
+    texte: Rédiger un projet d'accueil individualisé avec la famille, le médecin et l'école.
+  - type: methode
+    titre: Préparation
+    texte: Plats sans gluten préparés à part, ustensiles et huile de friture dédiés, vérification des étiquettes.
+  - type: methode
+    titre: Service
+    texte: Plateau identifié, personnel informé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>PAI, préparation séparée sans contamination croisée, service identifié.</mark>
+- titre: L'allergie au lait
+  difficulte: 1
+  type: piege
+  enonce: Un serveur dit à un client intolérant au lactose qu'il « fait une allergie » et ne peut manger aucun fromage. Corrige.
+  indice: Mécanisme et tolérance.
+  etapes:
+  - type: methode
+    titre: Mécanisme
+    texte: L'intolérance vient d'un manque de lactase, sans réaction immunitaire.
+  - type: methode
+    titre: Tolérance
+    texte: Les fromages affinés contiennent très peu de lactose et sont souvent bien tolérés.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Ce n''est pas une allergie : on peut proposer des fromages affinés ou des produits sans lactose.</mark>'

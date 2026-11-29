@@ -1,0 +1,37 @@
+questions:
+- question: L'éclairement se mesure en…
+  choix:
+  - lux
+  - watts
+  - kelvins
+  - décibels
+  bonne: 0
+  explication: Unité.
+  revoir: cours
+- question: Une lumière de 2 700 K est…
+  choix:
+  - chaude
+  - froide
+  - neutre
+  - invisible
+  bonne: 0
+  explication: Température de couleur.
+  revoir: cours
+- question: Un matériau absorbant sert à…
+  choix:
+  - réduire l'écho dans un local
+  - empêcher le son de passer d'une pièce à l'autre
+  - éclairer la salle
+  - chauffer la pièce
+  bonne: 0
+  explication: Acoustique.
+  revoir: cours
+- question: Le COP d'une pompe à chaleur compare…
+  choix:
+  - la chaleur fournie à l'électricité consommée
+  - la lumière et la puissance
+  - le bruit et la distance
+  - l'eau et l'air
+  bonne: 0
+  explication: Performance.
+  revoir: cours

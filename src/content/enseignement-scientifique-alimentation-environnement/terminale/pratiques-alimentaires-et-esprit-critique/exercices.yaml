@@ -1,0 +1,73 @@
+exercices:
+- titre: Classer les pratiques
+  difficulte: 1
+  type: application
+  enonce: 'Quelle pratique : a) ne mange ni viande ni poisson mais du fromage ; b) ne consomme aucun produit animal ; c) mange de la viande deux fois par semaine seulement par choix ?'
+  indice: Végétarien, végétalien, flexitarien.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Végétarien.
+  - type: methode
+    titre: b
+    texte: Végétalien.
+  - type: methode
+    titre: c
+    texte: Flexitarien.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Végétarien, végétalien, flexitarien.</mark>
+- titre: Couvrir un besoin en protéines
+  difficulte: 2
+  type: methode
+  enonce: Un plat végétalien doit apporter 25 g de protéines. Les lentilles cuites en contiennent 9 g pour 100 g, le riz cuit 2,5 g pour 100 g. On sert 150 g de riz. Quelle quantité de lentilles faut-il ?
+  indice: Soustraire puis diviser.
+  etapes:
+  - type: calcul
+    titre: Riz
+    texte: 150 × 2,5 / 100 = 3,75 g.
+  - type: calcul
+    titre: Reste
+    texte: 25 − 3,75 = 21,25 g.
+  - type: calcul
+    titre: Lentilles
+    texte: 21,25 / 9 × 100 ≈ 236 g.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 236 g de lentilles cuites avec 150 g de riz.</mark>
+- titre: Analyser un discours
+  difficulte: 2
+  type: bac
+  enonce: 'Une publicité affirme : « Notre pain sans gluten est meilleur pour la santé de toute la famille. » Analyse ce message avec esprit critique.'
+  indice: Source, preuves, public, intérêt.
+  etapes:
+  - type: methode
+    titre: Source
+    texte: Une marque qui vend le produit.
+  - type: methode
+    titre: Preuves
+    texte: Aucune étude citée ; le bénéfice n'est prouvé que pour les personnes cœliaques.
+  - type: methode
+    titre: Public
+    texte: « Toute la famille » généralise abusivement.
+  - type: methode
+    titre: Intérêt
+    texte: Faire acheter un produit souvent plus cher.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Message non fondé : le sans gluten est utile aux malades cœliaques, pas à tous.</mark>'
+- titre: La garniture végétarienne
+  difficulte: 1
+  type: piege
+  enonce: Un restaurant sert aux végétariens « le plat du jour sans la viande ». Explique le problème.
+  indice: Équilibre.
+  etapes:
+  - type: methode
+    titre: Problème
+    texte: 'Il ne reste que la garniture : peu de protéines, peu de satiété.'
+  - type: methode
+    titre: Solution
+    texte: Un vrai plat végétarien avec une source de protéines (légumineuses, œufs, fromage).
+  - type: conc
+    titre: Correction
+    texte: <mark>Un plat végétarien doit être pensé comme un plat complet, pas comme une assiette amputée.</mark>

@@ -1,0 +1,37 @@
+questions:
+- question: La DJA s'exprime en…
+  choix:
+  - mg par kg de poids corporel et par jour
+  - kcal par jour
+  - g par repas
+  - litres par semaine
+  bonne: 0
+  explication: Unité.
+  revoir: cours
+- question: La liste positive des additifs indique…
+  choix:
+  - les additifs autorisés
+  - les additifs interdits
+  - les allergènes
+  - les aliments bio
+  bonne: 0
+  explication: Réglementation.
+  revoir: cours
+- question: Lors d'une allergie, le système immunitaire produit…
+  choix:
+  - des anticorps contre l'allergène
+  - de la lactase
+  - du gluten
+  - de l'acrylamide
+  bonne: 0
+  explication: Mécanisme.
+  revoir: cours
+- question: L'acrylamide se forme surtout…
+  choix:
+  - dans les aliments riches en amidon trop cuits
+  - dans l'eau du robinet
+  - dans le lait cru
+  - dans les fruits frais
+  bonne: 0
+  explication: Contaminant de cuisson.
+  revoir: cours

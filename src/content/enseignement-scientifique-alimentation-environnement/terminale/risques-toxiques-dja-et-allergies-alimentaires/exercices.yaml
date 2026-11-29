@@ -1,0 +1,70 @@
+exercices:
+- titre: Intrinsèque ou extrinsèque
+  difficulte: 1
+  type: application
+  enonce: 'Classe : a) solanine d''une pomme de terre verdie ; b) mercure dans un espadon ; c) acrylamide de frites trop cuites ; d) amanite phalloïde.'
+  indice: Naturel ou apporté.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Intrinsèque.
+  - type: methode
+    titre: b
+    texte: Extrinsèque (environnement).
+  - type: methode
+    titre: c
+    texte: Extrinsèque (transformation).
+  - type: methode
+    titre: d
+    texte: Intrinsèque.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Intrinsèque, extrinsèque, extrinsèque, intrinsèque.</mark>
+- titre: Comparer une dose à la DJA
+  difficulte: 2
+  type: methode
+  enonce: Un édulcorant a une DJA de 40 mg par kg et par jour. Une boisson light en contient 180 mg par canette. Combien de canettes un adolescent de 50 kg peut-il boire par jour sans dépasser la DJA ?
+  indice: DJA × masse.
+  etapes:
+  - type: calcul
+    titre: Dose maximale
+    texte: 40 × 50 = 2 000 mg par jour.
+  - type: calcul
+    titre: Canettes
+    texte: 2 000 / 180 ≈ 11,1.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Au plus 11 canettes par jour : la DJA laisse une large marge, mais cela ne rend pas la boisson recommandable.</mark>'
+- titre: Accueillir un client allergique
+  difficulte: 2
+  type: bac
+  enonce: Un client signale une allergie grave aux fruits à coque. Décris les actions du personnel de salle et de cuisine.
+  indice: Information, préparation, urgence.
+  etapes:
+  - type: methode
+    titre: Salle
+    texte: Noter l'allergie, consulter avec le client l'information écrite sur les allergènes, prévenir la cuisine clairement.
+  - type: methode
+    titre: Cuisine
+    texte: Vérifier toutes les recettes et étiquettes, nettoyer le plan et les ustensiles, éviter les contaminations croisées, préparer le plat à part.
+  - type: methode
+    titre: Urgence
+    texte: Connaître les signes d'une réaction grave et appeler immédiatement les secours (15 ou 112).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Information fiable, préparation séparée, vigilance et réaction rapide en cas de symptômes.</mark>
+- titre: Naturel donc sans danger
+  difficulte: 1
+  type: piege
+  enonce: Un client affirme que les champignons cueillis en forêt sont plus sains car « naturels ». Nuance.
+  indice: Toxicité intrinsèque.
+  etapes:
+  - type: methode
+    titre: Risque
+    texte: Certains champignons contiennent naturellement des toxines mortelles.
+  - type: methode
+    titre: Prévention
+    texte: Un restaurant n'utilise que des champignons achetés à des fournisseurs sûrs.
+  - type: conc
+    titre: Nuance
+    texte: '<mark>Naturel ne veut pas dire sans danger : la toxicité peut être intrinsèque.</mark>'

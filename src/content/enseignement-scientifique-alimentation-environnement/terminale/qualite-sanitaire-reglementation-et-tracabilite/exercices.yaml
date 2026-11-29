@@ -1,0 +1,70 @@
+exercices:
+- titre: Classer dans le PMS
+  difficulte: 1
+  type: application
+  enonce: 'Dans quel pilier du PMS ranger : a) le planning de nettoyage ; b) la limite de +63 °C pour le maintien au chaud ; c) l''archivage des étiquettes des lots utilisés ?'
+  indice: BPH, HACCP, traçabilité.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Bonnes pratiques d'hygiène.
+  - type: methode
+    titre: b
+    texte: Plan HACCP (limite critique).
+  - type: methode
+    titre: c
+    texte: Traçabilité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>BPH, HACCP, traçabilité.</mark>
+- titre: Coût de la non-qualité
+  difficulte: 2
+  type: methode
+  enonce: Après un contrôle défavorable, un restaurant est fermé 6 jours. Il réalise en moyenne 2 400 € de CA par jour avec une marge de 65 %. Il jette 1 800 € de denrées et paie 3 500 € de travaux. Calcule le coût direct.
+  indice: Marge perdue + pertes + travaux.
+  etapes:
+  - type: calcul
+    titre: Marge perdue
+    texte: 6 × 2 400 × 0,65 = 9 360 €.
+  - type: calcul
+    titre: Total
+    texte: 9 360 + 1 800 + 3 500 = 14 660 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 14 660 € de coût direct, sans compter la perte d'image.</mark>
+- titre: Construire une étape HACCP
+  difficulte: 2
+  type: bac
+  enonce: Pour l'étape « refroidissement d'un plat cuisiné », indique le danger, la limite critique, la surveillance et l'action corrective.
+  indice: Principes HACCP.
+  etapes:
+  - type: methode
+    titre: Danger
+    texte: Multiplication de bactéries sporulées (Clostridium perfringens).
+  - type: methode
+    titre: Limite
+    texte: De +63 °C à +10 °C à cœur en moins de 2 heures.
+  - type: methode
+    titre: Surveillance
+    texte: Relevé de température et d'heure à l'entrée et à la sortie de cellule, enregistré.
+  - type: methode
+    titre: Action corrective
+    texte: 'Si la limite n''est pas respectée : le produit est jeté et la cause recherchée.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le refroidissement est un point critique avec une limite chiffrée, surveillée et enregistrée.</mark>
+- titre: La livraison acceptée
+  difficulte: 1
+  type: piege
+  enonce: Un commis accepte des surgelés partiellement décongelés en se disant qu'il les utilisera vite. Corrige.
+  indice: Transfert de responsabilité.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: 'La chaîne du froid a été rompue : le produit est non conforme.'
+  - type: methode
+    titre: Responsabilité
+    texte: En l'acceptant, l'établissement devient responsable en cas de problème.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il faut refuser le produit, le noter sur le bon de livraison et prévenir le fournisseur.</mark>

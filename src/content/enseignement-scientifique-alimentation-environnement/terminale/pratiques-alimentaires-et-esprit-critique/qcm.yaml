@@ -1,0 +1,37 @@
+questions:
+- question: Un végétalien exclut…
+  choix:
+  - tous les produits d'origine animale
+  - seulement la viande rouge
+  - seulement le gluten
+  - seulement le sucre
+  bonne: 0
+  explication: Définition.
+  revoir: cours
+- question: La vitamine à supplémenter chez un végétalien est…
+  choix:
+  - la B12
+  - la C
+  - la K
+  - la A
+  bonne: 0
+  explication: Vigilance.
+  revoir: cours
+- question: Riz et lentilles associés apportent…
+  choix:
+  - une complémentarité en acides aminés
+  - seulement des lipides
+  - de la vitamine B12
+  - du gluten
+  bonne: 0
+  explication: Complémentarité.
+  revoir: cours
+- question: Un régime sans gluten est indispensable…
+  choix:
+  - en cas de maladie cœliaque
+  - pour tous les sportifs
+  - pour maigrir
+  - pour tous les enfants
+  bonne: 0
+  explication: Esprit critique.
+  revoir: cours

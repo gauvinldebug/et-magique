@@ -1,0 +1,37 @@
+questions:
+- question: Le cercle de Sinner comprend…
+  choix:
+  - temps, action mécanique, chimie, température
+  - eau, air, feu, terre
+  - nettoyage, rinçage, séchage, rangement
+  - sel, sucre, acide, gras
+  bonne: 0
+  explication: Paramètres.
+  revoir: cours
+- question: Pour éliminer le calcaire, on utilise un produit…
+  choix:
+  - acide
+  - alcalin
+  - neutre
+  - sucré
+  bonne: 0
+  explication: Choix.
+  revoir: cours
+- question: Une boîte contact sert à…
+  choix:
+  - contrôler la présence de micro-organismes sur une surface
+  - doser un produit
+  - conserver un plat témoin
+  - mesurer la température
+  bonne: 0
+  explication: Contrôle.
+  revoir: cours
+- question: Avant de désinfecter, il faut…
+  choix:
+  - nettoyer
+  - sécher
+  - chauffer à 100 °C
+  - mélanger deux produits
+  bonne: 0
+  explication: Ordre des étapes.
+  revoir: cours
