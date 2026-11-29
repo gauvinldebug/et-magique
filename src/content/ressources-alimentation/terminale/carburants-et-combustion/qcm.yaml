@@ -1,0 +1,46 @@
+questions:
+- question: Les produits d'une combustion complète d'un hydrocarbure sont…
+  choix:
+  - CO2 et H2O
+  - CO et H2O
+  - O2 et H2O
+  - C et H2
+  bonne: 0
+  explication: Carbone et hydrogène s'associent à l'oxygène.
+  revoir: cours
+- question: Le monoxyde de carbone est produit lors d'une combustion…
+  choix:
+  - incomplète
+  - complète
+  - nucléaire
+  - de l'eau
+  bonne: 0
+  explication: Quand le dioxygène manque.
+  revoir: cours
+- question: Une transformation exothermique…
+  choix:
+  - transfère de l'énergie au milieu extérieur
+  - absorbe de l'énergie
+  - ne change pas l'énergie
+  - ne se produit qu'à froid
+  bonne: 0
+  explication: Elle chauffe l'extérieur.
+  revoir: cours
+- question: Le biodiesel est fabriqué à partir…
+  choix:
+  - d'huiles végétales
+  - de pétrole uniquement
+  - de lait
+  - de bois sec
+  bonne: 0
+  explication: Colza, tournesol.
+  revoir: cours
+- question: Le pouvoir calorifique s'exprime par exemple en…
+  choix:
+  - MJ/kg
+  - kg/MJ
+  - W
+  - °C
+  bonne: 0
+  explication: Énergie par masse.
+  revoir: cours

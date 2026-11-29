@@ -1,0 +1,46 @@
+questions:
+- question: Un transfert thermique se fait spontanément…
+  choix:
+  - du corps chaud vers le corps froid
+  - du corps froid vers le corps chaud
+  - dans les deux sens
+  - seulement dans les métaux
+  bonne: 0
+  explication: Jusqu'à l'égalité des températures.
+  revoir: cours
+- question: Le Soleil chauffe une serre par…
+  choix:
+  - rayonnement
+  - conduction
+  - convection
+  - isolation
+  bonne: 0
+  explication: Le rayonnement traverse même le vide.
+  revoir: cours
+- question: La résistance thermique s'exprime en…
+  choix:
+  - °C/W
+  - W
+  - J
+  - W/(m·°C)
+  bonne: 0
+  explication: R = ΔT / Φ.
+  revoir: cours
+- question: 'Deux couches d''une paroi collées : la résistance totale est…'
+  choix:
+  - la somme des résistances
+  - la plus petite des deux
+  - le produit
+  - la moyenne
+  bonne: 0
+  explication: Elles sont en série.
+  revoir: cours
+- question: Un bon isolant a une conductivité thermique…
+  choix:
+  - faible
+  - élevée
+  - nulle
+  - égale à celle de l'eau
+  bonne: 0
+  explication: Il conduit mal la chaleur.
+  revoir: cours

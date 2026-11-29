@@ -1,0 +1,46 @@
+questions:
+- question: Le groupe -COOH caractérise…
+  choix:
+  - un acide carboxylique
+  - un alcool
+  - une amine
+  - une cétone
+  bonne: 0
+  explication: Groupe carboxyle.
+  revoir: cours
+- question: L'estérification produit…
+  choix:
+  - un ester et de l'eau
+  - un acide et un alcool
+  - du glucose
+  - du dioxyde de carbone
+  bonne: 0
+  explication: Acide + alcool donne ester + eau.
+  revoir: cours
+- question: L'amidon est mis en évidence par…
+  choix:
+  - l'eau iodée
+  - la liqueur de Fehling
+  - le biuret
+  - la ninhydrine
+  bonne: 0
+  explication: Coloration bleu-violet.
+  revoir: cours
+- question: Le saccharose est formé de…
+  choix:
+  - glucose et fructose
+  - deux glucoses
+  - glucose et galactose
+  - glycérol et acides gras
+  bonne: 0
+  explication: Le lactose, lui, est glucose + galactose.
+  revoir: cours
+- question: La fermentation alcoolique produit de l'éthanol et…
+  choix:
+  - du dioxyde de carbone
+  - du dioxygène
+  - de l'acide lactique
+  - de l'amidon
+  bonne: 0
+  explication: C'est le CO2 qui fait lever la pâte à pain.
+  revoir: cours

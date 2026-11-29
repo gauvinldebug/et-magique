@@ -1,0 +1,43 @@
+exercices:
+- titre: Reconnaître une famille
+  difficulte: 1
+  type: application
+  enonce: 'Classe ces molécules : éthanol $\text{CH}_3\text{CH}_2\text{OH}$ ; acide éthanoïque $\text{CH}_3\text{COOH}$ ; éthanoate d''éthyle $\text{CH}_3\text{COOCH}_2\text{CH}_3$ ; propanone $\text{CH}_3\text{COCH}_3$.'
+  indice: Repère la poignée de chaque molécule.
+  etapes:
+  - type: methode
+    titre: Groupes
+    texte: '$-\text{OH}$ : alcool ; $-\text{COOH}$ : acide carboxylique ; $-\text{COO}-$ entre deux chaînes : ester ; $\text{C}=\text{O}$ au milieu : cétone.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Alcool, acide carboxylique, ester, cétone.</mark>
+- titre: Analyser des tests
+  difficulte: 2
+  type: methode
+  enonce: 'On teste un jus de pomme : eau iodée négative, Fehling à chaud positif, biuret négatif. Un deuxième aliment donne eau iodée positive et Fehling négatif. Que contiennent-ils ?'
+  indice: Chaque test répond à une seule question.
+  etapes:
+  - type: methode
+    titre: Jus de pomme
+    texte: Pas d'amidon, des sucres réducteurs (glucose, fructose), pas de protéines en quantité notable.
+  - type: methode
+    titre: Deuxième aliment
+    texte: 'De l''amidon, mais pas de sucre réducteur libre : par exemple une fécule ou une farine.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le jus contient des sucres réducteurs ; le deuxième aliment contient de l'amidon.</mark>
+- titre: Rendement d'une fermentation
+  difficulte: 2
+  type: bac
+  enonce: Un yaourt est obtenu à partir de 45 g de lactose. On admet qu'une mole de lactose (342 g/mol) donne au maximum 4 moles d'acide lactique (90 g/mol). On mesure 38 g d'acide lactique. Calcule le rendement.
+  indice: Calcule d'abord la masse maximale d'acide lactique.
+  etapes:
+  - type: calcul
+    titre: Lactose
+    texte: $n = 45 / 342 \approx 0{,}132$ mol.
+  - type: calcul
+    titre: Maximum
+    texte: $4 \times 0{,}132 \approx 0{,}526$ mol, soit $0{,}526 \times 90 \approx 47{,}4$ g.
+  - type: conc
+    titre: Réponse
+    texte: $\eta = 38 / 47{,}4 \approx$ <mark>0,80, soit 80 %</mark>.

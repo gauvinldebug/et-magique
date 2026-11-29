@@ -1,0 +1,46 @@
+exercices:
+- titre: Équilibrer une combustion
+  difficulte: 1
+  type: application
+  enonce: Équilibre la combustion complète du butane, C4H10.
+  indice: Carbone, puis hydrogène, puis oxygène ; on peut doubler tous les coefficients.
+  etapes:
+  - type: methode
+    titre: Carbone et hydrogène
+    texte: $\text{C}_4\text{H}_{10} + ?\,\text{O}_2 \rightarrow 4\,\text{CO}_2 + 5\,\text{H}_2\text{O}$.
+  - type: methode
+    titre: Oxygène
+    texte: 'À droite : $8 + 5 = 13$ atomes, il faut 6,5 $\text{O}_2$ ; on double tout.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>$2\,\text{C}_4\text{H}_{10} + 13\,\text{O}_2 \rightarrow 8\,\text{CO}_2 + 10\,\text{H}_2\text{O}$</mark>
+- titre: Mesurer un pouvoir calorifique
+  difficulte: 2
+  type: methode
+  enonce: On brûle 1,5 g d'éthanol sous une canette contenant 200 g d'eau, qui passe de 18 °C à 48 °C. Calcule l'énergie reçue par l'eau et le pouvoir calorifique mesuré. Compare à la valeur des tables (27 kJ/g).
+  indice: Q = m × c × ΔT avec m en kg.
+  etapes:
+  - type: calcul
+    titre: Énergie reçue
+    texte: $Q = 0{,}200 \times 4\,180 \times 30 = 25\,080$ J.
+  - type: calcul
+    titre: Pouvoir calorifique
+    texte: $25{,}1 / 1{,}5 \approx 16{,}7$ kJ/g.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Environ 17 kJ/g, contre 27 kJ/g</mark> : une grande partie de l''énergie a chauffé l''air et la canette.'
+- titre: CO2 du gazole
+  difficulte: 3
+  type: bac
+  enonce: Un tracteur consomme 20 L de gazole par jour (masse volumique 0,84 kg/L). On assimile le gazole à C16H34 (M = 226 g/mol), qui brûle selon 2 C16H34 + 49 O2 → 32 CO2 + 34 H2O. Calcule la masse de CO2 rejetée par jour.
+  indice: Masse de gazole, puis moles, puis coefficient 16.
+  etapes:
+  - type: calcul
+    titre: Masse et moles
+    texte: $m = 20 \times 0{,}84 = 16{,}8$ kg ; $n = 16\,800 / 226 \approx 74{,}3$ mol.
+  - type: calcul
+    titre: CO2
+    texte: '16 mol de $\text{CO}_2$ par mole de gazole : $74{,}3 \times 16 \approx 1\,190$ mol, soit $1\,190 \times 44 \approx 52\,300$ g.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 52 kg de CO2 par jour, soit 2,6 kg par litre de gazole.</mark>

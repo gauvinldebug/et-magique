@@ -1,0 +1,43 @@
+exercices:
+- titre: Chauffer de l'eau
+  difficulte: 1
+  type: application
+  enonce: Un chauffe-eau de laiterie contient 200 L d'eau à 15 °C, à chauffer à 60 °C. Calcule l'énergie nécessaire en joules puis en kWh ($c = 4\,180$ J/(kg·°C), 1 L d'eau pèse 1 kg, 1 kWh $= 3{,}6 \times 10^6$ J).
+  indice: ΔU = m × c × ΔT avec ΔT = 45 °C.
+  etapes:
+  - type: calcul
+    titre: Énergie
+    texte: $\Delta U = 200 \times 4\,180 \times 45 = 37\,620\,000$ J.
+  - type: calcul
+    titre: Conversion
+    texte: $37{,}62 \times 10^6 / 3{,}6 \times 10^6 \approx 10{,}5$ kWh.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 37,6 MJ, soit 10,5 kWh.</mark>
+- titre: Reconnaître un mode de transfert
+  difficulte: 1
+  type: methode
+  enonce: 'Classe ces situations : le manche d''une louche en métal chauffe ; l''air chaud d''un radiateur monte au plafond ; une lampe chauffante réchauffe des poussins à distance.'
+  indice: Y a-t-il de la matière, et bouge-t-elle ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Louche : de proche en proche dans le métal. Radiateur : l''air se déplace. Lampe : aucun contact, des ondes.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Conduction, convection, rayonnement.</mark>
+- titre: Isoler une chambre froide
+  difficulte: 3
+  type: bac
+  enonce: Une paroi de chambre froide de 12 m² a une résistance thermique de 0,10 °C/W. Il fait 25 °C dehors et 3 °C dedans. Calcule la puissance qui entre, puis l'énergie reçue en 24 h, en kWh. Que se passe-t-il si on double l'épaisseur d'isolant (en admettant que l'isolant fait presque toute la résistance) ?
+  indice: Φ = ΔT / R, puis E = Φ × Δt.
+  etapes:
+  - type: calcul
+    titre: Puissance
+    texte: $\Phi = 22 / 0{,}10 = 220$ W.
+  - type: calcul
+    titre: Énergie
+    texte: $E = 220 \times 24 = 5\,280$ Wh, soit 5,28 kWh, que le groupe froid doit évacuer.
+  - type: conc
+    titre: Doubler l'isolant
+    texte: 'La résistance double à peu près : <mark>220 W puis environ 110 W, et environ 2,6 kWh par jour</mark>.'

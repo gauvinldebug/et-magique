@@ -1,0 +1,46 @@
+exercices:
+- titre: Construire une chaîne
+  difficulte: 1
+  type: application
+  enonce: 'Dans une prairie : du trèfle, des pucerons, des coccinelles, des mésanges, et des bactéries du sol. Écris une chaîne alimentaire et place les décomposeurs.'
+  indice: La flèche signifie « est mangé par ».
+  etapes:
+  - type: methode
+    titre: Chaîne
+    texte: Trèfle → pucerons → coccinelles → mésanges.
+  - type: methode
+    titre: Décomposeurs
+    texte: Les bactéries du sol dégradent les cadavres et les excréments de tous les maillons.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un producteur, trois consommateurs, et des décomposeurs reliés à tous les niveaux.</mark>
+- titre: Rendements d'un poulet
+  difficulte: 2
+  type: methode
+  enonce: Un poulet ingère 20 MJ d'aliment. Il rejette 5 MJ dans ses fientes et sa croissance stocke 3 MJ. Calcule ses rendements d'assimilation et de production.
+  indice: Assimilé = ingéré − rejeté.
+  etapes:
+  - type: calcul
+    titre: Assimilation
+    texte: 'Assimilé : $20 - 5 = 15$ MJ, rendement $15 / 20 = 75$ %.'
+  - type: calcul
+    titre: Production
+    texte: $3 / 15 = 20$ %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>75 % et 20 %</mark>, rendement global 15 %.
+- titre: Respiration ou photosynthèse
+  difficulte: 2
+  type: bac
+  enonce: 'Une plante est placée dans une enceinte éclairée, puis à l''obscurité. On mesure la quantité de dioxygène dans l''enceinte : elle augmente à la lumière et diminue à l''obscurité. Explique.'
+  indice: Quels processus ont lieu à la lumière ? à l'obscurité ?
+  etapes:
+  - type: methode
+    titre: À la lumière
+    texte: La photosynthèse produit plus de dioxygène que la respiration n'en consomme.
+  - type: methode
+    titre: À l'obscurité
+    texte: Il n'y a plus de photosynthèse, seule la respiration consomme du dioxygène.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La plante respire tout le temps ; elle ne fait la photosynthèse qu'à la lumière.</mark>

@@ -1,0 +1,43 @@
+exercices:
+- titre: Mitose ou méiose
+  difficulte: 1
+  type: application
+  enonce: On multiplie un rosier par bouturage ; un éleveur insémine une vache. Quel type de division cellulaire permet chaque reproduction ? Les descendants sont-ils identiques au parent ?
+  indice: Clone ou brassage ?
+  etapes:
+  - type: methode
+    titre: Bouturage
+    texte: 'Reproduction asexuée par mitoses : des clones.'
+  - type: methode
+    titre: Insémination
+    texte: 'Reproduction sexuée : méiose puis fécondation, des veaux tous différents.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Mitose et clones pour le rosier ; méiose, fécondation et diversité pour la vache.</mark>
+- titre: Croisement test
+  difficulte: 2
+  type: methode
+  enonce: Un taureau sans cornes peut être PP ou Pp. On l'accouple à plusieurs vaches à cornes (pp). Sur 10 veaux, 5 ont des cornes. Quel est son génotype ?
+  indice: Un veau à cornes est forcément pp.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: 'Un veau pp a reçu un allèle p de chaque parent : le taureau porte donc un allèle p.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le taureau est Pp</mark> ; on attendait environ moitié de veaux à cornes, c'est ce qu'on observe.
+- titre: La résistance d'un ravageur
+  difficulte: 3
+  type: bac
+  enonce: Un insecticide est utilisé chaque année sur le même champ. Après quelques années, il ne tue presque plus les pucerons. Explique par une mutation et une sélection, puis propose deux leviers.
+  indice: Les résistants existaient-ils avant ?
+  etapes:
+  - type: methode
+    titre: Mutation
+    texte: Quelques pucerons portaient par hasard un allèle de résistance.
+  - type: methode
+    titre: Sélection
+    texte: L'insecticide tue les sensibles ; les résistants survivent, se reproduisent et deviennent majoritaires.
+  - type: conc
+    titre: Leviers
+    texte: <mark>Alterner les modes d'action et favoriser la lutte biologique (coccinelles, haies)</mark> pour réduire la pression de sélection.

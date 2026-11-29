@@ -953,6 +953,27 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'ecrire-un-numero', titre: 'Écrire un numéro ou une pièce de cirque' },
     ],
   },
+  'ressources-alimentation': {
+    premiere: [
+      { slug: 'les-milieux-aqueux', titre: 'Les milieux aqueux : concentrations, pH et dosages' },
+      { slug: 'molecules-organiques-et-biomolecules', titre: 'Molécules organiques et biomolécules des aliments' },
+      { slug: 'aliments-besoins-et-sante', titre: 'Les aliments, les besoins de l\'organisme et la santé' },
+      { slug: 'de-l-aliment-aux-nutriments', titre: 'De l\'aliment aux nutriments : la digestion' },
+      { slug: 'isolation-thermique-des-locaux', titre: 'L\'énergie dans les locaux : isolation thermique' },
+      { slug: 'raisonner-les-consommations-electriques', titre: 'Raisonner les consommations électriques' },
+      { slug: 'la-lumiere-source-et-energie', titre: 'La lumière : éclairer et produire de l\'énergie' },
+    ],
+    terminale: [
+      { slug: 'securite-sanitaire-des-aliments', titre: 'La sécurité sanitaire des aliments' },
+      { slug: 'les-defenses-de-l-organisme', titre: 'Les défenses de l\'organisme face aux dangers' },
+      { slug: 'fonctionnement-d-un-agroecosysteme', titre: 'Le fonctionnement d\'un agroécosystème' },
+      { slug: 'la-biodiversite-genetique', titre: 'La biodiversité génétique, une ressource' },
+      { slug: 'gestion-durable-des-agroecosystemes', titre: 'Vers une gestion durable des agroécosystèmes' },
+      { slug: 'le-mouvement-des-vehicules', titre: 'Le mouvement des véhicules et l\'énergie mécanique' },
+      { slug: 'carburants-et-combustion', titre: 'Les carburants et la combustion' },
+      { slug: 'piles-et-accumulateurs', titre: 'L\'électricité comme source d\'énergie : piles et accumulateurs' },
+    ],
+  },
   'biologie-ecologie': {
     premiere: [
       { slug: 'fonctionnement-ecosysteme', titre: 'Le fonctionnement d\'un écosystème' },

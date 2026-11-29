@@ -1,0 +1,43 @@
+exercices:
+- titre: Suivre un aliment
+  difficulte: 1
+  type: application
+  enonce: Indique les organes et les enzymes qui interviennent dans la digestion d'un morceau de pain (surtout de l'amidon).
+  indice: L'amidon commence à être découpé très tôt.
+  etapes:
+  - type: methode
+    titre: Trajet
+    texte: Bouche (amylase salivaire), estomac (l'amylase est bloquée par l'acidité), intestin grêle (amylase pancréatique puis enzymes intestinales).
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'amidon est découpé en glucose, absorbé dans l'intestin grêle.</mark>
+- titre: Le rôle de la bile
+  difficulte: 2
+  type: methode
+  enonce: On place de l'huile et de la lipase dans deux tubes. Dans l'un, on ajoute de la bile. Les acides gras apparaissent beaucoup plus vite dans ce tube. Explique.
+  indice: La bile agit sur la forme des gouttes d'huile.
+  etapes:
+  - type: methode
+    titre: Action
+    texte: La bile émulsionne l'huile en très fines gouttelettes.
+  - type: methode
+    titre: Conséquence
+    texte: La surface de contact entre l'huile et la lipase est bien plus grande.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La bile n'est pas une enzyme, mais elle accélère l'action de la lipase.</mark>
+- titre: Structure et fonction
+  difficulte: 2
+  type: bac
+  enonce: Cite trois caractéristiques de la paroi de l'intestin grêle et montre qu'elles favorisent l'absorption.
+  indice: Pense à la surface, à l'épaisseur et aux vaisseaux.
+  etapes:
+  - type: methode
+    titre: Surface
+    texte: 'Replis, villosités et microvillosités : une très grande surface d''échange.'
+  - type: methode
+    titre: Épaisseur et vaisseaux
+    texte: Une seule couche de cellules, et un réseau dense de capillaires et de vaisseaux lymphatiques.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Grande surface, paroi fine, riche vascularisation : les nutriments passent vite et en grande quantité.</mark>'

@@ -1,0 +1,46 @@
+exercices:
+- titre: Énergie d'une bétaillère
+  difficulte: 1
+  type: application
+  enonce: Une bétaillère de 3 500 kg roule à 72 km/h. Calcule son énergie cinétique. Que devient-elle si la vitesse descend à 36 km/h ?
+  indice: Convertis d'abord en m/s.
+  etapes:
+  - type: calcul
+    titre: Conversion
+    texte: $72 / 3{,}6 = 20$ m/s ; $36 / 3{,}6 = 10$ m/s.
+  - type: calcul
+    titre: Énergies
+    texte: '$E_c = \frac{1}{2} \times 3\,500 \times 20^2 = 700\,000$ J ; à 10 m/s : 175 000 J.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>700 kJ, puis 175 kJ : vitesse divisée par 2, énergie divisée par 4.</mark>'
+- titre: Descente d'une côte
+  difficulte: 2
+  type: methode
+  enonce: Une remorque de 2 000 kg descend une pente en partant de 12 m de hauteur, sans moteur ni frein (on néglige les frottements). Quelle est sa vitesse en bas ? ($g = 9{,}81$ N/kg)
+  indice: L'énergie mécanique se conserve.
+  etapes:
+  - type: calcul
+    titre: Énergie potentielle
+    texte: $E_{pp} = 2\,000 \times 9{,}81 \times 12 \approx 235\,000$ J.
+  - type: calcul
+    titre: Vitesse
+    texte: $\frac{1}{2} \times 2\,000 \times v^2 = 235\,000$, donc $v^2 \approx 235$ et $v \approx 15{,}3$ m/s.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Environ 15 m/s, soit 55 km/h</mark> : d''où l''importance des freins de remorque.'
+- titre: Travail de freinage
+  difficulte: 3
+  type: bac
+  enonce: Un tracteur de 6 000 kg roulant à 8 m/s freine et s'arrête sur 32 m. Calcule le travail de la force de freinage et sa valeur, supposée constante. Où est passée l'énergie ?
+  indice: ΔEc = W.
+  etapes:
+  - type: calcul
+    titre: Variation d'énergie
+    texte: $\Delta E_c = 0 - \frac{1}{2} \times 6\,000 \times 8^2 = -192\,000$ J.
+  - type: calcul
+    titre: Force
+    texte: $W = -F \times 32 = -192\,000$, donc $F = 6\,000$ N.
+  - type: conc
+    titre: Réponse
+    texte: <mark>W = −192 kJ, F = 6 000 N</mark> ; l'énergie a été transférée thermiquement aux freins et à l'air.

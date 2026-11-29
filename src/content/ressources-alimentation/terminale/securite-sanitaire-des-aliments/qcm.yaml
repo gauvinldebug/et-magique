@@ -1,0 +1,46 @@
+questions:
+- question: Les salmonelles sont un danger…
+  choix:
+  - biologique
+  - chimique
+  - physique
+  - nucléaire
+  bonne: 0
+  explication: Ce sont des bactéries.
+  revoir: cours
+- question: La congélation…
+  choix:
+  - bloque la croissance des bactéries sans les tuer
+  - tue toutes les bactéries
+  - détruit les spores
+  - stérilise l'aliment
+  bonne: 0
+  explication: Elles repartent à la décongélation.
+  revoir: cours
+- question: La méthode HACCP sert à…
+  choix:
+  - maîtriser les dangers aux points critiques de fabrication
+  - étiqueter les produits bio
+  - calculer la DJA
+  - classer les aliments en groupes
+  bonne: 0
+  explication: Analyse des dangers, points critiques.
+  revoir: cours
+- question: Pendant la phase exponentielle, une population de bactéries…
+  choix:
+  - double à chaque génération
+  - reste constante
+  - diminue
+  - augmente d'une bactérie à la fois
+  bonne: 0
+  explication: Croissance par divisions successives.
+  revoir: cours
+- question: Le yaourt se conserve mieux que le lait grâce…
+  choix:
+  - à son acidité
+  - à son sucre
+  - à sa congélation
+  - à l'absence d'eau
+  bonne: 0
+  explication: L'acide lactique abaisse le pH.
+  revoir: cours
