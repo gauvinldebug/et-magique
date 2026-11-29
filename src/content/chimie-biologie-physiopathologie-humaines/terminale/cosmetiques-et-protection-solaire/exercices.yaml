@@ -1,0 +1,31 @@
+exercices:
+- titre: Lire un parfum
+  difficulte: 1
+  type: application
+  enonce: 'Un parfum indique : ALCOHOL DENAT., PARFUM, AQUA, LIMONENE, LINALOOL. Quel est le solvant ? Pourquoi le limonène et le linalol sont-ils cités ?'
+  indice: Premier ingrédient ; allergènes à déclarer.
+  etapes:
+  - type: methode
+    titre: Solvant
+    texte: 'ALCOHOL DENAT., l''éthanol, est le premier ingrédient : c''est le solvant.'
+  - type: methode
+    titre: Allergènes
+    texte: Limonène et linalol font partie des allergènes de parfum qui doivent être nommés.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Solvant : éthanol ; limonène et linalol sont des allergènes déclarés.</mark>'
+- titre: Choisir une protection
+  difficulte: 2
+  type: methode
+  enonce: Une famille part à la plage avec un enfant de 4 ans. Elle hésite entre une crème SPF 50 sans logo UVA et une crème SPF 30 avec logo UVA. Que lui conseiller ?
+  indice: Pense aux deux types d'UV et à la peau de l'enfant.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La SPF 50 sans logo protège bien des UVB mais pas forcément des UVA ; la SPF 30 avec logo protège des deux.
+  - type: methode
+    titre: Enfant
+    texte: 'La peau de l''enfant est fragile : il faut une très haute protection UVB et UVA, plus des vêtements et un chapeau.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Préférer une crème SPF 50+ avec logo UVA ; à défaut la SPF 30 avec logo, renouvelée toutes les deux heures, et éviter 12 h-16 h.</mark>

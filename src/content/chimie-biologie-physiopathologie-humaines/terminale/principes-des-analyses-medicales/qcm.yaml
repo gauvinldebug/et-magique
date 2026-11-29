@@ -1,0 +1,28 @@
+questions:
+- question: Une solution de sulfate de cuivre paraît bleue car elle…
+  choix:
+  - absorbe surtout le rouge orangé
+  - absorbe le bleu
+  - émet de la lumière bleue
+  - n'absorbe rien
+  bonne: 0
+  explication: On voit la couleur complémentaire de la couleur absorbée.
+  revoir: cours
+- question: Pour des solutions diluées, l'absorbance est…
+  choix:
+  - proportionnelle à la concentration
+  - indépendante de la concentration
+  - inversement proportionnelle à la concentration
+  - toujours égale à 1
+  bonne: 0
+  explication: 'Loi de Beer-Lambert : A = k × C.'
+  revoir: cours
+- question: La dissolution de CaCl₂ dans l'eau donne…
+  choix:
+  - Ca²⁺ + 2 Cl⁻
+  - Ca⁺ + Cl⁻
+  - Ca²⁺ + Cl₂
+  - CaCl₂ dissous en molécules
+  bonne: 0
+  explication: 'Neutralité électrique : deux ions chlorure pour un ion calcium.'
+  revoir: cours

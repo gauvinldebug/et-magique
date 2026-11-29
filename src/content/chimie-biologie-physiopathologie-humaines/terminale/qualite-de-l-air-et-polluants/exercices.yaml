@@ -1,0 +1,25 @@
+exercices:
+- titre: Fraction molaire
+  difficulte: 1
+  type: application
+  enonce: Dans 10 mol d'air, combien y a-t-il de moles de dioxygène ? Exprime la fraction molaire.
+  indice: 21 %.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 10 × 0,21 = 2,1 mol ; x = 0,21.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2,1 mol de O₂, fraction molaire 0,21.</mark>
+- titre: Intoxication au CO
+  difficulte: 2
+  type: methode
+  enonce: Une famille se plaint de maux de tête chaque soir, qui disparaissent hors du logement chauffé par un vieux poêle. Explique et propose des mesures.
+  indice: Combustion incomplète.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: Le poêle produit du CO qui se fixe sur l'hémoglobine et réduit le transport de O₂ ; les symptômes disparaissent à l'air libre.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Intoxication au CO probable : aérer, sortir, appeler les secours, faire vérifier le poêle, installer un détecteur.</mark>'

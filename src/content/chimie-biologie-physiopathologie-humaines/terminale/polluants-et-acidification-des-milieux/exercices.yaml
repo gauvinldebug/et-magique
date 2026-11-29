@@ -1,0 +1,31 @@
+exercices:
+- titre: Bioamplification
+  difficulte: 2
+  type: methode
+  enonce: Dans un lac, l'eau contient 0,000 1 mg/L d'un pesticide, le plancton 0,04 mg/kg, les poissons 2 mg/kg et les hérons 25 mg/kg. Calcule le facteur entre l'eau et le héron et explique le phénomène.
+  indice: Divise la concentration la plus haute par la plus basse.
+  etapes:
+  - type: calcul
+    titre: Facteur
+    texte: 25 ÷ 0,000 1 = 250 000.
+  - type: methode
+    titre: Explication
+    texte: Le pesticide, stable et soluble dans les graisses, s'accumule à chaque maillon car chaque prédateur mange beaucoup de proies.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Facteur 250 000 : c''est une bioamplification le long de la chaîne alimentaire.</mark>'
+- titre: Acidification
+  difficulte: 2
+  type: methode
+  enonce: Explique, à l'aide des couples acide/base, pourquoi l'augmentation du CO₂ atmosphérique fragilise les coquilles des huîtres.
+  indice: Suis le devenir des ions H₃O⁺ formés.
+  etapes:
+  - type: methode
+    titre: Étape 1
+    texte: 'Le CO₂ se dissout ; CO₂,H₂O cède un H⁺ à l''eau et forme HCO₃⁻ et H₃O⁺ : le pH baisse.'
+  - type: methode
+    titre: Étape 2
+    texte: Les ions H₃O⁺ réagissent avec les ions CO₃²⁻ (couple HCO₃⁻ / CO₃²⁻), qui se raréfient.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Moins d''ions carbonate disponibles : les huîtres fabriquent moins bien leur coquille en CaCO₃.</mark>'

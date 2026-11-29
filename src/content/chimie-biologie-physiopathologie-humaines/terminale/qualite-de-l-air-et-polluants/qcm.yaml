@@ -1,0 +1,28 @@
+questions:
+- question: Le test de l'eau de chaux met en évidence…
+  choix:
+  - le dioxyde de carbone
+  - le dioxygène
+  - l'eau
+  - l'ozone
+  bonne: 0
+  explication: Elle se trouble.
+  revoir: cours
+- question: L'ozone troposphérique est un polluant…
+  choix:
+  - secondaire
+  - primaire
+  - inexistant
+  - radioactif
+  bonne: 0
+  explication: Formé par réaction sous le soleil.
+  revoir: cours
+- question: Le charbon actif dépollue par…
+  choix:
+  - adsorption
+  - oxydation
+  - distillation
+  - fusion
+  bonne: 0
+  explication: Fixation en surface.
+  revoir: cours

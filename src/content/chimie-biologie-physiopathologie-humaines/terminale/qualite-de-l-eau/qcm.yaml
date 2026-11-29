@@ -1,0 +1,28 @@
+questions:
+- question: La conductivité d'une solution augmente quand…
+  choix:
+  - la concentration en ions augmente
+  - on retire les ions
+  - on ajoute du sucre
+  - on la refroidit seulement
+  bonne: 0
+  explication: Les ions transportent le courant.
+  revoir: cours
+- question: L'équivalence d'un dosage conductimétrique se repère…
+  choix:
+  - au changement de pente de la courbe
+  - au début du dosage
+  - au pH 7 toujours
+  - quand le bécher déborde
+  bonne: 0
+  explication: Intersection des deux droites.
+  revoir: cours
+- question: L'eau déminéralisée…
+  choix:
+  - ne contient plus d'ions
+  - est stérile
+  - est recommandée à boire chaque jour
+  - contient plus de sels
+  bonne: 0
+  explication: Résines échangeuses d'ions.
+  revoir: cours

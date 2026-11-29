@@ -1,0 +1,28 @@
+questions:
+- question: Un acide gras insaturé possède…
+  choix:
+  - au moins une double liaison C=C
+  - uniquement des liaisons simples
+  - trois groupes carboxyle
+  - un noyau de glycérol
+  bonne: 0
+  explication: 'Saturé : aucune double liaison C=C.'
+  revoir: cours
+- question: La saponification d'un triglycéride produit…
+  choix:
+  - du glycérol et du savon
+  - de l'eau et du dioxygène
+  - des acides aminés
+  - du cholestérol
+  bonne: 0
+  explication: Les ions carboxylate forment le savon.
+  revoir: cours
+- question: Le cholestérol circule dans le sang grâce aux lipoprotéines car il est…
+  choix:
+  - insoluble dans l'eau
+  - très soluble dans l'eau
+  - gazeux
+  - un ion
+  bonne: 0
+  explication: 'Il est hydrophobe : il doit être emballé.'
+  revoir: cours

@@ -1,0 +1,31 @@
+exercices:
+- titre: Lire une étiquette
+  difficulte: 1
+  type: application
+  enonce: 'Un dessert lacté indique : lait, sucre, amidon, E407 (carraghénanes), E160a, arôme. Donne le rôle de chaque additif et la nature possible de l''arôme.'
+  indice: Utilise les familles des codes E.
+  etapes:
+  - type: methode
+    titre: Additifs
+    texte: E407 est un texturant (gélifiant, famille 4xx) ; E160a est un colorant (carotènes, famille 1xx).
+  - type: methode
+    titre: Arôme
+    texte: La simple mention « arôme » autorise une substance de synthèse.
+  - type: conc
+    titre: Réponse
+    texte: <mark>E407 texturant, E160a colorant orangé ; l'arôme peut être de synthèse.</mark>
+- titre: Dosage d'un colorant
+  difficulte: 2
+  type: methode
+  enonce: La droite d'étalonnage du rouge E129 donne A = 0,045 × C (C en mg/L). Une boisson diluée 10 fois donne A = 0,54. Calcule la concentration du colorant dans la boisson.
+  indice: Lis C sur la droite puis tiens compte de la dilution.
+  etapes:
+  - type: calcul
+    titre: Solution diluée
+    texte: C = 0,54 ÷ 0,045 = 12 mg/L.
+  - type: calcul
+    titre: Boisson
+    texte: 12 × 10 = 120 mg/L.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La boisson contient 120 mg/L de E129.</mark>

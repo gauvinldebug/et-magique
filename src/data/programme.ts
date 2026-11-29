@@ -1191,4 +1191,22 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'demarche-de-projet', titre: 'Comment mettre en place un projet en santé ou en social ?' },
     ],
   },
+  'chimie-biologie-physiopathologie-humaines': {
+    terminale: [
+      { slug: 'airbag-et-alcootest', titre: 'Comment la chimie sert-elle la sécurité routière ?' },
+      { slug: 'conservation-et-qualite-des-aliments', titre: 'Comment ralentir la dégradation des aliments et contrôler leur qualité ?' },
+      { slug: 'qualite-de-l-eau', titre: 'Comment la qualité de l\'eau est-elle contrôlée ?' },
+      { slug: 'qualite-de-l-air-et-polluants', titre: 'Comment la qualité de l\'air est-elle caractérisée et les polluants gérés ?' },
+      { slug: 'echographie-doppler-et-rayons-x', titre: 'Comment les ondes permettent-elles de voir à l\'intérieur du corps ?' },
+      { slug: 'irm-et-marqueurs-radioactifs', titre: 'Comment les produits de contraste et les marqueurs radioactifs aident-ils au diagnostic ?' },
+      { slug: 'principes-des-analyses-medicales', titre: 'Sur quels principes chimiques reposent les analyses médicales ?' },
+      { slug: 'polluants-et-acidification-des-milieux', titre: 'Quels enjeux sanitaires révèle l\'analyse des milieux naturels ?' },
+      { slug: 'acides-amines-et-proteines', titre: 'Comment la structure chimique des protéines détermine-t-elle leur action ?' },
+      { slug: 'lipides-et-sante', titre: 'Comment la structure des lipides influe-t-elle sur la santé ?' },
+      { slug: 'eau-vitamines-et-oligoelements', titre: 'Quelles doses de vitamines et d\'oligoéléments sont nécessaires à l\'être humain ?' },
+      { slug: 'additifs-alimentaires', titre: 'Comment les additifs alimentaires influencent-ils les choix de consommation ?' },
+      { slug: 'de-la-molecule-au-medicament', titre: 'Comment la chimie du médicament est-elle passée de la nature aux médicaments du futur ?' },
+      { slug: 'cosmetiques-et-protection-solaire', titre: 'Comment la composition d\'un cosmétique détermine-t-elle son usage ?' },
+    ],
+  },
 };

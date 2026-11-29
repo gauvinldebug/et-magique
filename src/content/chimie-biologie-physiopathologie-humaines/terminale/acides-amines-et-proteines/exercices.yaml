@@ -1,0 +1,31 @@
+exercices:
+- titre: Dipeptides possibles
+  difficulte: 2
+  type: application
+  enonce: On fait réagir de l'alanine et de la sérine. Donne le nom des dipeptides susceptibles de se former et repère la liaison peptidique dans Ala-Ser.
+  indice: Chaque acide aminé peut réagir par son groupe carboxyle ou par son groupe amine.
+  etapes:
+  - type: methode
+    titre: Dipeptides
+    texte: Ala-Ser, Ser-Ala, Ala-Ala, Ser-Ser.
+  - type: methode
+    titre: Liaison
+    texte: Dans Ala-Ser, le –COOH de l'alanine et le –NH₂ de la sérine ont formé –CO–NH–.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre dipeptides possibles ; la liaison peptidique est le groupe –CO–NH–.</mark>
+- titre: Carbone asymétrique
+  difficulte: 1
+  type: application
+  enonce: Parmi l'éthanol CH₃–CH₂–OH et l'acide lactique CH₃–CH(OH)–COOH, quelle molécule possède un carbone asymétrique ?
+  indice: Cherche un carbone lié à quatre groupes différents.
+  etapes:
+  - type: methode
+    titre: Éthanol
+    texte: 'Le carbone central porte deux H : non asymétrique.'
+  - type: methode
+    titre: Acide lactique
+    texte: 'Le carbone central porte –H, –CH₃, –OH et –COOH : asymétrique.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''acide lactique possède un carbone asymétrique : il est chiral.</mark>'

@@ -1,0 +1,28 @@
+questions:
+- question: Dans les conditions usuelles, une mole de gaz occupe environ…
+  choix:
+  - 24 L
+  - 1 L
+  - 100 L
+  - 0,24 L
+  bonne: 0
+  explication: Volume molaire.
+  revoir: cours
+- question: Le gaz qui gonfle un airbag à l'azoture de sodium est…
+  choix:
+  - le diazote
+  - le dioxygène
+  - le dioxyde de carbone
+  - l'hydrogène
+  bonne: 0
+  explication: 2 NaN₃ → 2 Na + 3 N₂.
+  revoir: cours
+- question: Le taux d'alcool maximal autorisé pour un conducteur expérimenté est…
+  choix:
+  - 0,5 g/L de sang
+  - 0,2 g/L
+  - 1 g/L
+  - 0 g/L
+  bonne: 0
+  explication: 0,2 g/L pour les jeunes conducteurs.
+  revoir: cours

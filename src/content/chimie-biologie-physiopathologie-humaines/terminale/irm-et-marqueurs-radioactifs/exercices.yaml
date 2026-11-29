@@ -1,0 +1,31 @@
+exercices:
+- titre: Identifier une émission
+  difficulte: 1
+  type: application
+  enonce: 'L''iode 131 se désintègre selon : ¹³¹₅₃I → ¹³¹₅₄Xe + ⁰₋₁e. Quel est le type de radioactivité ? Combien de neutrons a le noyau d''iode 131 ?'
+  indice: Regarde la particule émise ; neutrons = A − Z.
+  etapes:
+  - type: methode
+    titre: Particule
+    texte: 'La particule émise est un électron ⁰₋₁e : émission β⁻.'
+  - type: calcul
+    titre: Neutrons
+    texte: 131 − 53 = 78 neutrons.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Radioactivité β⁻ ; 78 neutrons.</mark>
+- titre: Choisir un marqueur
+  difficulte: 2
+  type: methode
+  enonce: Pour une TEP, on dispose de fluor 18 (T = 110 min). Le produit est fabriqué à 8 h avec une activité de 2 000 MBq. Quelle activité reste-t-il à 11 h 40 ? Pourquoi les centres TEP sont-ils proches des lieux de production ?
+  indice: Compte le nombre de demi-vies écoulées.
+  etapes:
+  - type: calcul
+    titre: Durée
+    texte: 'De 8 h à 11 h 40 : 220 min, soit 2 demi-vies.'
+  - type: calcul
+    titre: Activité
+    texte: 2 000 ÷ 4 = 500 MBq.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>500 MBq : l''activité baisse vite, il faut produire le fluor 18 près du lieu d''utilisation.</mark>'

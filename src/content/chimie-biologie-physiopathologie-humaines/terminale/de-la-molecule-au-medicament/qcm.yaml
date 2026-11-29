@@ -1,0 +1,28 @@
+questions:
+- question: La pénicilline a été découverte à partir…
+  choix:
+  - d'une moisissure
+  - d'une plante
+  - d'un minéral
+  - d'un venin
+  bonne: 0
+  explication: Fleming observe en 1928 qu'une moisissure Penicillium empêche la croissance de bactéries.
+  revoir: cours
+- question: Un excipient est…
+  choix:
+  - une substance sans effet thérapeutique qui sert à la forme du médicament
+  - la molécule qui soigne
+  - un effet indésirable
+  - un type d'antibiotique
+  bonne: 0
+  explication: Le principe actif est la molécule qui soigne.
+  revoir: cours
+- question: L'intérêt principal d'un nanomédicament est…
+  choix:
+  - de mieux cibler les cellules malades
+  - de remplacer les essais cliniques
+  - d'être toujours moins cher
+  - d'agir sans principe actif
+  bonne: 0
+  explication: Moins de médicament ailleurs, donc moins d'effets indésirables.
+  revoir: cours

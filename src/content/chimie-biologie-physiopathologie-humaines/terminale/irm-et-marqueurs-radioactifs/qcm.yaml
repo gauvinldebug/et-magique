@@ -1,0 +1,28 @@
+questions:
+- question: L'activité d'une source radioactive s'exprime en…
+  choix:
+  - becquerel
+  - sievert
+  - hertz
+  - mole
+  bonne: 0
+  explication: Le sievert mesure l'effet biologique de la dose reçue.
+  revoir: cours
+- question: Deux isotopes ont…
+  choix:
+  - le même nombre de protons
+  - le même nombre de neutrons
+  - le même nombre de nucléons
+  - des propriétés chimiques différentes
+  bonne: 0
+  explication: Seul le nombre de neutrons change.
+  revoir: cours
+- question: La TEP utilise un marqueur émetteur…
+  choix:
+  - β⁺
+  - α
+  - β⁻
+  - de rayons X
+  bonne: 0
+  explication: Le positon s'annihile avec un électron en deux rayons γ.
+  revoir: cours

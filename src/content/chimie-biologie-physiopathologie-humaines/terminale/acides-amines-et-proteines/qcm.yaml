@@ -1,0 +1,28 @@
+questions:
+- question: Un carbone asymétrique est lié à…
+  choix:
+  - quatre groupes tous différents
+  - quatre atomes d'hydrogène
+  - deux groupes identiques
+  - un seul autre atome
+  bonne: 0
+  explication: C'est la condition de la chiralité pour une molécule simple.
+  revoir: cours
+- question: La liaison peptidique s'écrit…
+  choix:
+  - –CO–NH–
+  - –COO–
+  - –O–
+  - –NH₂
+  bonne: 0
+  explication: Elle relie le carboxyle d'un acide aminé à l'amine du suivant.
+  revoir: cours
+- question: En représentation de Fischer, un acide aminé L a…
+  choix:
+  - son groupe –NH₂ à gauche
+  - son groupe –NH₂ à droite
+  - son groupe –COOH en bas
+  - sa chaîne R en haut
+  bonne: 0
+  explication: –COOH en haut, R en bas, –NH₂ à gauche.
+  revoir: cours

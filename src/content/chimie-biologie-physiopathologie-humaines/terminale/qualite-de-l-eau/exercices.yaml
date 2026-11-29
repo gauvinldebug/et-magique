@@ -1,0 +1,25 @@
+exercices:
+- titre: Équation de dissolution
+  difficulte: 1
+  type: application
+  enonce: Écris l'équation de dissolution du chlorure de calcium CaCl₂ et donne la concentration des ions pour une solution à 0,05 mol/L.
+  indice: Un Ca²⁺ et deux Cl⁻.
+  etapes:
+  - type: methode
+    titre: Équation
+    texte: CaCl₂(s) → Ca²⁺(aq) + 2 Cl⁻(aq).
+  - type: conc
+    titre: Réponse
+    texte: <mark>[Ca²⁺] = 0,05 mol/L ; [Cl⁻] = 0,10 mol/L.</mark>
+- titre: Interpréter une conductivité
+  difficulte: 2
+  type: methode
+  enonce: Une eau de rivière passe de 400 à 1 200 µS/cm en aval d'une usine. Que peut-on en déduire ?
+  indice: Lien avec les ions.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: 'La conductivité a triplé : la concentration en ions dissous a fortement augmenté.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'usine rejette probablement des ions ; il faut analyser lesquels et vérifier les normes.</mark>
