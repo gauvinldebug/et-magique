@@ -1,0 +1,37 @@
+questions:
+- question: L'agar sert à…
+  choix:
+  - solidifier le milieu
+  - nourrir les bactéries
+  - inhiber les contaminants
+  - colorer les colonies
+  bonne: 0
+  explication: Polysaccharide non dégradé.
+  revoir: cours
+- question: Un indicateur de pH dans un milieu sert à…
+  choix:
+  - révéler une fermentation
+  - sélectionner les levures
+  - stériliser le milieu
+  - fournir du carbone
+  bonne: 0
+  explication: Milieu d'orientation.
+  revoir: cours
+- question: Une forte concentration en NaCl sélectionne…
+  choix:
+  - les staphylocoques
+  - les levures
+  - les micro-algues
+  - toutes les bactéries
+  bonne: 0
+  explication: Tolérance au sel.
+  revoir: cours
+- question: En milieu liquide, la croissance se voit par…
+  choix:
+  - un trouble
+  - des colonies
+  - un changement de forme du tube
+  - une odeur uniquement
+  bonne: 0
+  explication: Turbidité.
+  revoir: cours

@@ -1,0 +1,37 @@
+questions:
+- question: Le biuret met en évidence…
+  choix:
+  - les protéines
+  - l'amidon
+  - le glucose
+  - les lipides
+  bonne: 0
+  explication: Liaisons peptidiques.
+  revoir: cours
+- question: La longueur d'onde optimale correspond…
+  choix:
+  - au maximum du spectre d'absorption
+  - au minimum du spectre
+  - à 260 nm toujours
+  - à la couleur de la solution
+  bonne: 0
+  explication: Sensibilité maximale.
+  revoir: cours
+- question: Le zéro du spectrophotomètre se fait avec…
+  choix:
+  - le blanc
+  - l'échantillon
+  - l'étalon le plus concentré
+  - une cuve vide
+  bonne: 0
+  explication: Tout sauf l'espèce étudiée.
+  revoir: cours
+- question: Un lait pasteurisé donne un test PAL…
+  choix:
+  - négatif
+  - positif
+  - rouge brique
+  - bleu-noir
+  bonne: 0
+  explication: Enzyme détruite.
+  revoir: cours

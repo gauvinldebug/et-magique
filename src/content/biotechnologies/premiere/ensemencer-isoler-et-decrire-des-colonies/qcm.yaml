@@ -1,0 +1,37 @@
+questions:
+- question: Une colonie provient en principe…
+  choix:
+  - d'une seule cellule
+  - de plusieurs espèces
+  - du milieu
+  - d'une goutte d'eau
+  bonne: 0
+  explication: Multiplication sur place.
+  revoir: cours
+- question: Les boîtes de Pétri s'incubent…
+  choix:
+  - couvercle en bas
+  - couvercle en haut
+  - ouvertes
+  - dans l'eau
+  bonne: 0
+  explication: Éviter la condensation sur la gélose.
+  revoir: cours
+- question: L'étalon de McFarland sert à…
+  choix:
+  - ajuster la concentration d'un inoculum
+  - stériliser un milieu
+  - colorer les bactéries
+  - mesurer le pH
+  bonne: 0
+  explication: Comparaison de trouble.
+  revoir: cours
+- question: Une colonie d'aspect différent sur un isolement signale…
+  choix:
+  - un contaminant possible
+  - une culture pure
+  - une erreur de stérilisation forcément
+  - un milieu sélectif
+  bonne: 0
+  explication: Autre micro-organisme.
+  revoir: cours

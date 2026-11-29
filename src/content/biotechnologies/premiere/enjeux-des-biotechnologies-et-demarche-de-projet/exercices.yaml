@@ -1,0 +1,52 @@
+exercices:
+- titre: Classer par couleur
+  difficulte: 1
+  type: application
+  enonce: 'Classe : vaccin contre la grippe, enzyme de lessive, bactérie qui dégrade le pétrole d''une marée noire, plante résistante à un insecte.'
+  indice: Domaine d'application.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: 'Vaccin : rouge ; enzyme de lessive : blanche ; dépollution : jaune ; plante : verte.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rouge, blanche, jaune, verte.</mark>
+- titre: Formuler une hypothèse
+  difficulte: 1
+  type: methode
+  enonce: Un yaourt reste liquide quand il est préparé à 20 °C. Formule une question et une hypothèse.
+  indice: Rôle de la température.
+  etapes:
+  - type: methode
+    titre: Question
+    texte: La température influence-t-elle la fermentation du lait ?
+  - type: conc
+    titre: Hypothèse
+    texte: <mark>Les bactéries du yaourt ont besoin d'une température proche de 40 °C pour acidifier le lait.</mark>
+- titre: Choisir les témoins
+  difficulte: 2
+  type: bac
+  enonce: On teste si un extrait de plante empêche la croissance d'une bactérie sur gélose. Propose un témoin négatif et un témoin positif.
+  indice: Ce qui doit et ne doit pas pousser.
+  etapes:
+  - type: methode
+    titre: Témoin sans extrait
+    texte: 'Bactérie seule, avec le solvant de l''extrait : elle doit pousser normalement.'
+  - type: methode
+    titre: Témoin avec antibiotique
+    texte: 'Bactérie avec un antibiotique connu : elle ne doit pas pousser.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>On compare l'essai à ces deux témoins pour conclure sur l'effet de l'extrait.</mark>
+- titre: Un seul facteur
+  difficulte: 2
+  type: piege
+  enonce: Pour comparer deux désinfectants, un élève teste le premier 30 s et le second 2 min. Que reprocher ?
+  indice: Combien de facteurs varient ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le produit et la durée changent en même temps.
+  - type: conc
+    titre: Correction
+    texte: '<mark>On ne peut pas savoir si la différence vient du produit ou de la durée : il faut garder la même durée.</mark>'

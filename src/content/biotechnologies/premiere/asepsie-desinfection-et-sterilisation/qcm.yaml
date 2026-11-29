@@ -1,0 +1,37 @@
+questions:
+- question: Le barème classique de l'autoclave est…
+  choix:
+  - 121 °C pendant 15 à 20 min
+  - 100 °C pendant 1 min
+  - 37 °C pendant 24 h
+  - 60 °C pendant 10 min
+  bonne: 0
+  explication: Vapeur sous pression.
+  revoir: cours
+- question: La stérilisation détruit…
+  choix:
+  - tous les micro-organismes, spores comprises
+  - seulement les bactéries
+  - seulement les virus
+  - une partie des micro-organismes
+  bonne: 0
+  explication: Différence avec la désinfection.
+  revoir: cours
+- question: Une solution de vitamine thermosensible est stérilisée…
+  choix:
+  - par filtration
+  - à l'autoclave
+  - à la flamme
+  - au four
+  bonne: 0
+  explication: 0,22 µm.
+  revoir: cours
+- question: La zone d'asepsie du bec Bunsen…
+  choix:
+  - entoure la flamme sur environ 20 cm
+  - est sous la paillasse
+  - est stérile à 1 m
+  - n'existe pas
+  bonne: 0
+  explication: Air chaud ascendant.
+  revoir: cours

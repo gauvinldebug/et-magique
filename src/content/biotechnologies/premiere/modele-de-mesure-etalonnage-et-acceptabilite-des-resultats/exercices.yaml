@@ -1,0 +1,55 @@
+exercices:
+- titre: Étalon unique
+  difficulte: 1
+  type: application
+  enonce: 'Étalon de protéines : 5,0 g/L, A = 0,500. Essai : A = 0,350. Calcule la concentration de l''essai.'
+  indice: Proportionnalité.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 5,0 × 0,350 / 0,500 = 3,5 g/L.
+  - type: conc
+    titre: Réponse
+    texte: <mark>ρ protéines = 3,5 g/L.</mark>
+- titre: Dilution
+  difficulte: 2
+  type: methode
+  enonce: Un sérum a été dilué au 1/10 avant dosage. La concentration mesurée dans la dilution est 0,72 g/L. Quelle est la concentration dans le sérum ?
+  indice: Facteur de dilution.
+  etapes:
+  - type: calcul
+    titre: Correction
+    texte: 0,72 × 10 = 7,2 g/L.
+  - type: conc
+    titre: Réponse
+    texte: <mark>7,2 g/L dans le sérum.</mark>
+- titre: Acceptabilité
+  difficulte: 2
+  type: bac
+  enonce: Contrôle de référence 80 mg/L, EMT ± 4 mg/L. Deux séries donnent pour le contrôle 82 mg/L et 86 mg/L. Que décider ?
+  indice: Intervalle 76 à 84.
+  etapes:
+  - type: calcul
+    titre: Intervalle
+    texte: 76 ≤ valeur ≤ 84 mg/L.
+  - type: methode
+    titre: Série 1
+    texte: '82 mg/L : acceptable.'
+  - type: methode
+    titre: Série 2
+    texte: '86 mg/L : hors intervalle, série rejetée.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>On garde la série 1, on refait la série 2 après recherche de la cause.</mark>
+- titre: Répéter ne suffit pas
+  difficulte: 2
+  type: piege
+  enonce: Un élève répète cinq fois un dosage et obtient des valeurs très proches. Il affirme que son résultat est forcément juste. Corrige.
+  indice: Quelle erreur ne se voit pas ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Des valeurs proches montrent une faible erreur aléatoire, pas l'absence d'erreur systématique.
+  - type: conc
+    titre: Correction
+    texte: <mark>Seul un étalon de contrôle permet de vérifier la justesse.</mark>

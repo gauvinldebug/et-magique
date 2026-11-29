@@ -1,0 +1,37 @@
+questions:
+- question: Une bactérie Gram positif apparaît…
+  choix:
+  - violette
+  - rose
+  - verte
+  - incolore
+  bonne: 0
+  explication: Paroi épaisse.
+  revoir: cours
+- question: Les levures se distinguent des bactéries par…
+  choix:
+  - leur taille et leurs bourgeons
+  - leur couleur au Gram
+  - leur absence de paroi
+  - leur mobilité
+  bonne: 0
+  explication: Eucaryotes plus grands.
+  revoir: cours
+- question: Des coques en chaînettes évoquent…
+  choix:
+  - des streptocoques
+  - des staphylocoques
+  - des levures
+  - des bacilles
+  bonne: 0
+  explication: Division dans un seul plan.
+  revoir: cours
+- question: Dans Escherichia coli, « coli » désigne…
+  choix:
+  - l'espèce
+  - le genre
+  - la famille
+  - le domaine
+  bonne: 0
+  explication: Second mot.
+  revoir: cours

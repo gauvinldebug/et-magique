@@ -1,0 +1,52 @@
+exercices:
+- titre: Écrire une grandeur
+  difficulte: 1
+  type: application
+  enonce: 'Écris correctement : « dans le lait, il y a 48 grammes de lactose par litre ».'
+  indice: Symbole, indices, unité.
+  etapes:
+  - type: methode
+    titre: Choix
+    texte: 'Concentration en masse : ρ ; entité : lactose ; matrice : lait.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>ρ lactose, lait = 48 g·L⁻¹.</mark>
+- titre: Intervalle d'une pipette
+  difficulte: 1
+  type: application
+  enonce: Une pipette jaugée de 20 mL porte « ± 0,03 mL ». Entre quelles valeurs se trouve le volume délivré ?
+  indice: Tolérance.
+  etapes:
+  - type: calcul
+    titre: Intervalle
+    texte: 20 − 0,03 = 19,97 ; 20 + 0,03 = 20,03.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Entre 19,97 et 20,03 mL.</mark>
+- titre: Choisir le matériel
+  difficulte: 2
+  type: methode
+  enonce: Pour préparer 100 mL d'une solution étalon par dilution, quels instruments faut-il pour prélever la solution mère et pour ajuster le volume final ?
+  indice: in ou ex ?
+  etapes:
+  - type: methode
+    titre: Prélèvement
+    texte: 'Volume précis à délivrer : pipette jaugée « ex ».'
+  - type: methode
+    titre: Volume final
+    texte: 'Volume précis à contenir : fiole jaugée de 100 mL « in ».'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pipette jaugée, puis fiole jaugée de 100 mL.</mark>
+- titre: Non détecté
+  difficulte: 2
+  type: piege
+  enonce: Un test dont le seuil de détectabilité est 0,1 mg/L ne détecte pas de plomb dans une eau. Un élève conclut que l'eau ne contient pas de plomb. Corrige.
+  indice: Seuil.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le test ne voit rien en dessous de 0,1 mg/L.
+  - type: conc
+    titre: Correction
+    texte: <mark>On peut seulement dire que la concentration en plomb est inférieure à 0,1 mg/L.</mark>

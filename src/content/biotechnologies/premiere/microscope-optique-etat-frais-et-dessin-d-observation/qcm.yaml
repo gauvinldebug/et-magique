@@ -1,0 +1,37 @@
+questions:
+- question: On commence une observation avec…
+  choix:
+  - l'objectif le plus faible
+  - l'objectif ×100
+  - l'huile à immersion
+  - la vis micrométrique seule
+  bonne: 0
+  explication: Repérer avant de zoomer.
+  revoir: cours
+- question: L'état frais permet d'observer…
+  choix:
+  - la mobilité des cellules vivantes
+  - le type de Gram
+  - l'ADN
+  - les ribosomes
+  bonne: 0
+  explication: Cellules vivantes.
+  revoir: cours
+- question: L'objectif ×100 s'utilise avec…
+  choix:
+  - de l'huile à immersion
+  - de l'eau
+  - de l'alcool
+  - sans lamelle ni préparation
+  bonne: 0
+  explication: Netteté.
+  revoir: cours
+- question: Un dessin d'observation doit…
+  choix:
+  - reproduire fidèlement ce qui est vu
+  - montrer ce qu'on sait d'une cellule
+  - être en couleurs
+  - n'avoir aucune légende
+  bonne: 0
+  explication: Fidélité.
+  revoir: cours

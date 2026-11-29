@@ -1,0 +1,49 @@
+exercices:
+- titre: Lire un Gram
+  difficulte: 1
+  type: application
+  enonce: Après coloration de Gram, on observe des bacilles roses. Que conclure sur leur paroi ?
+  indice: Rose = décolorés.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Bactéries décolorées par l'alcool puis recolorées par la fuchsine.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Bacilles Gram négatif : paroi fine entourée d''une membrane externe.</mark>'
+- titre: Écrire un nom
+  difficulte: 1
+  type: application
+  enonce: 'Corrige l''écriture : « staphylococcus Aureus ».'
+  indice: Majuscule au genre.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Genre avec majuscule, espèce en minuscule, italique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Staphylococcus aureus, en italique.</mark>
+- titre: Décrire une observation
+  difficulte: 2
+  type: methode
+  enonce: Sur un frottis coloré au Gram, on voit des cellules sphériques violettes, regroupées en grappes. Décris-les complètement et propose un genre.
+  indice: Forme, Gram, groupement.
+  etapes:
+  - type: methode
+    titre: Description
+    texte: Coques Gram positif en amas.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Coques Gram positif en amas, évoquant le genre Staphylococcus.</mark>
+- titre: Décoloration trop longue
+  difficulte: 2
+  type: piege
+  enonce: Un élève laisse l'alcool agir 1 minute. Ses staphylocoques, connus Gram positif, apparaissent roses. Il conclut qu'ils sont Gram négatif. Corrige.
+  indice: Étape critique.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Une décoloration trop longue retire aussi le violet des Gram positifs.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le résultat est faux à cause d'un défaut de manipulation ; il faut refaire la coloration avec une décoloration courte et des témoins.</mark>

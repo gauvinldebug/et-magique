@@ -1,0 +1,61 @@
+exercices:
+- titre: Charge d'un acide aminé
+  difficulte: 1
+  type: application
+  enonce: La glycine a un pHi de 6,0. Quelle est sa charge à pH 2 et à pH 10 ?
+  indice: Comparer au pHi.
+  etapes:
+  - type: methode
+    titre: pH 2
+    texte: 'pH < pHi : positive.'
+  - type: methode
+    titre: pH 10
+    texte: 'pH > pHi : négative.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Positive à pH 2, négative à pH 10.</mark>
+- titre: Qui se fixe ?
+  difficulte: 2
+  type: methode
+  enonce: Sur un échangeur d'anions à pH 7, on dépose de l'acide glutamique (pHi 3,2) et de la lysine (pHi 9,7). Laquelle se fixe ?
+  indice: Phase fixe positive.
+  etapes:
+  - type: methode
+    titre: Charges à pH 7
+    texte: Glutamate négatif, lysine positive.
+  - type: methode
+    titre: Échangeur d anions
+    texte: Il retient les molécules négatives.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'acide glutamique se fixe ; la lysine sort directement.</mark>
+- titre: Lire un profil
+  difficulte: 2
+  type: bac
+  enonce: 'Fractions 1 à 4 : ninhydrine positive ; 5 à 8 : négative ; 9 à 11 : positive après passage d''un tampon riche en NaCl. Interprète.'
+  indice: Trois étapes.
+  etapes:
+  - type: methode
+    titre: 1 à 4
+    texte: Molécules non fixées, sorties pendant la fixation.
+  - type: methode
+    titre: 5 à 8
+    texte: 'Lavage : plus rien ne sort.'
+  - type: methode
+    titre: 9 à 11
+    texte: Molécules fixées décrochées par la force ionique.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Deux groupes de molécules séparés : non fixées, puis éluées.</mark>'
+- titre: Rien ne se fixe
+  difficulte: 2
+  type: piege
+  enonce: Sur un échangeur de cations, tout le mélange sort dès la fixation. Un élève accuse la résine. Propose une autre explication.
+  indice: pH du tampon.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Si le pH de fixation est supérieur aux pHi, toutes les molécules sont négatives et repoussées.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Le pH de fixation est mal choisi : il faut l''abaisser pour rendre la molécule cible positive.</mark>'

@@ -1,0 +1,52 @@
+exercices:
+- titre: Lire un bouillon
+  difficulte: 1
+  type: application
+  enonce: Après incubation, un bouillon présente un voile en surface et un milieu limpide en dessous. Interprète.
+  indice: Où pousse la bactérie ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Croissance seulement en surface, au contact de l'air.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Micro-organisme aérobie strict.</mark>
+- titre: Décrire une colonie
+  difficulte: 1
+  type: methode
+  enonce: Décris une colonie de 3 mm, ronde, aux bords réguliers, bombée, lisse et brillante, crème, opaque, en utilisant le vocabulaire du cours.
+  indice: Liste des caractères.
+  etapes:
+  - type: methode
+    titre: Description
+    texte: Taille 3 mm, forme ronde, contour régulier, relief bombé, aspect lisse et brillant (S), opaque, couleur crème.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Colonie S, ronde, régulière, bombée, crème, opaque, de 3 mm.</mark>
+- titre: Isolement raté
+  difficulte: 2
+  type: application
+  enonce: Sur un isolement, toute la boîte est couverte d'un tapis continu, sans colonie isolée. Propose deux causes.
+  indice: Quantité déposée et technique.
+  etapes:
+  - type: methode
+    titre: Cause 1
+    texte: Inoculum trop chargé.
+  - type: methode
+    titre: Cause 2
+    texte: Anse rechargée ou stries recoupées dans chaque quadrant.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Diluer l'inoculum et épuiser l'anse d'un quadrant à l'autre.</mark>
+- titre: Pureté
+  difficulte: 2
+  type: piege
+  enonce: Un élève obtient des colonies toutes identiques et conclut, sans autre vérification, que sa souche est pure. Que manque-t-il ?
+  indice: Observation microscopique.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Deux micro-organismes peuvent donner des colonies semblables.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il faut confirmer par une coloration de Gram montrant un seul type de cellules.</mark>

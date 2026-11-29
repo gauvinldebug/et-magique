@@ -1,0 +1,55 @@
+exercices:
+- titre: Danger ou risque
+  difficulte: 1
+  type: application
+  enonce: 'Classe en danger ou en risque : « l''éthanol est inflammable » ; « manipuler de l''éthanol près d''une flamme peut provoquer une brûlure ».'
+  indice: Exposition ou non.
+  etapes:
+  - type: methode
+    titre: Premier énoncé
+    texte: 'Propriété du produit : danger.'
+  - type: methode
+    titre: Second énoncé
+    texte: 'Situation avec exposition et dommage possible : risque.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Danger, puis risque.</mark>
+- titre: Voie d'exposition
+  difficulte: 1
+  type: application
+  enonce: 'Quelle voie d''exposition est concernée par : une projection de soude dans l''œil ; une piqûre avec une aiguille ; une main portée à la bouche ?'
+  indice: Quatre voies possibles.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: 'Œil : muqueuse ; piqûre : inoculation ; main à la bouche : digestive.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Contact muqueux, inoculation, ingestion.</mark>
+- titre: Analyse de risque
+  difficulte: 2
+  type: methode
+  enonce: Un élève dilue de l'acide chlorhydrique concentré. Identifie la situation exposante, l'événement déclencheur et deux mesures de prévention.
+  indice: Pictogramme corrosif.
+  etapes:
+  - type: methode
+    titre: Situation
+    texte: Prélèvement et versement de l'acide.
+  - type: methode
+    titre: Événement
+    texte: Projection sur la peau ou dans les yeux.
+  - type: conc
+    titre: Prévention
+    texte: <mark>Lunettes et gants, travail sous hotte, verser l'acide dans l'eau et non l'inverse.</mark>
+- titre: Où jeter ?
+  difficulte: 2
+  type: piege
+  enonce: Après un TP, un élève jette une boîte de Pétri contenant des colonies dans la poubelle de la classe. Corrige.
+  indice: Nature du déchet.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La boîte contient des micro-organismes vivants.
+  - type: conc
+    titre: Correction
+    texte: '<mark>C''est un DASRI : conteneur jaune, puis autoclave ou incinération.</mark>'

@@ -1,0 +1,49 @@
+exercices:
+- titre: Quelle méthode ?
+  difficulte: 1
+  type: application
+  enonce: 'Choisis une méthode de stérilisation pour : une anse métallique, un milieu gélosé, une solution d''antibiotique.'
+  indice: Chaleur ou filtration.
+  etapes:
+  - type: methode
+    titre: Choix
+    texte: 'Anse : flamme ; milieu : autoclave ; antibiotique : filtration.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Flamme, autoclave, filtration sur 0,22 µm.</mark>
+- titre: Témoin de stérilité
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi incube-t-on un tube de milieu non ensemencé avec les tubes ensemencés ?
+  indice: Qu'est-ce qui pousserait dedans ?
+  etapes:
+  - type: methode
+    titre: Rôle
+    texte: S'il pousse quelque chose, le milieu n'était pas stérile.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>C''est un témoin de stérilité : il valide que les colonies des autres tubes viennent de l''ensemencement.</mark>'
+- titre: Prélèvement de surface
+  difficulte: 2
+  type: application
+  enonce: Une gélose appliquée sur une paillasse avant désinfection donne 60 colonies ; après désinfection, 3 colonies. Interprète.
+  indice: Efficacité, mais pas stérilisation.
+  etapes:
+  - type: calcul
+    titre: Réduction
+    texte: (60 − 3) / 60 = 95 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le désinfectant réduit fortement la contamination, d'environ 95 %, sans la supprimer totalement.</mark>
+- titre: Paillasse stérile ?
+  difficulte: 2
+  type: piege
+  enonce: Un élève dit qu'après avoir passé du désinfectant, sa paillasse est stérile. Corrige.
+  indice: Spores.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La désinfection n'élimine pas tous les micro-organismes, notamment les spores.
+  - type: conc
+    titre: Correction
+    texte: <mark>La paillasse est désinfectée, pas stérile.</mark>

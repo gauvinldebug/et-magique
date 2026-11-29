@@ -1,0 +1,58 @@
+exercices:
+- titre: Masse à peser
+  difficulte: 1
+  type: application
+  enonce: Calcule la masse de NaCl (M = 58,5 g/mol) pour 250,0 mL de solution à 0,150 mol/L.
+  indice: m = C × V × M.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 0,150 × 0,2500 × 58,5 ≈ 2,19 g.
+  - type: conc
+    titre: Réponse
+    texte: <mark>m ≈ 2,19 g de NaCl.</mark>
+- titre: Volume à prélever
+  difficulte: 1
+  type: application
+  enonce: À partir d'une solution à 2,0 g/L, on veut 100 mL à 0,10 g/L. Quel volume prélever ?
+  indice: Facteur de dilution.
+  etapes:
+  - type: calcul
+    titre: Facteur
+    texte: F = 2,0 / 0,10 = 20.
+  - type: calcul
+    titre: Volume
+    texte: 100 / 20 = 5,0 mL.
+  - type: conc
+    titre: Réponse
+    texte: <mark>5,0 mL de solution mère, complétés à 100 mL en fiole jaugée.</mark>
+- titre: Protocole complet
+  difficulte: 2
+  type: methode
+  enonce: Rédige le protocole de préparation de la solution de l'exercice précédent, avec le matériel.
+  indice: Étapes et instruments.
+  etapes:
+  - type: methode
+    titre: Prélèvement
+    texte: Verser de la solution mère dans un bécher, rincer une pipette jaugée de 5 mL, prélever 5,0 mL.
+  - type: methode
+    titre: Transfert
+    texte: Verser dans une fiole jaugée de 100 mL.
+  - type: methode
+    titre: Ajustage
+    texte: Compléter à l'eau distillée jusqu'au trait de jauge, boucher, homogénéiser.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pipette jaugée de 5 mL, fiole jaugée de 100 mL.</mark>
+- titre: Trait dépassé
+  difficulte: 2
+  type: piege
+  enonce: Un élève dépasse le trait de jauge et retire l'excès avec une pipette. Pourquoi est-ce faux ?
+  indice: Qu'y a-t-il dans l'excès ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Le liquide retiré contient du soluté : la quantité de matière n''est plus celle prévue.'
+  - type: conc
+    titre: Correction
+    texte: '<mark>La concentration est fausse : il faut tout recommencer.</mark>'

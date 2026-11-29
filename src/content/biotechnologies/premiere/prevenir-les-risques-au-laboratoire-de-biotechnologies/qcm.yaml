@@ -1,0 +1,37 @@
+questions:
+- question: Le risque dépend…
+  choix:
+  - de la probabilité et de la gravité du dommage
+  - seulement du produit
+  - seulement de la quantité
+  - de la couleur de l'étiquette
+  bonne: 0
+  explication: Exposition.
+  revoir: cours
+- question: Un aérosol expose surtout par voie…
+  choix:
+  - respiratoire
+  - digestive
+  - inoculation
+  - cutanée uniquement
+  bonne: 0
+  explication: Gouttelettes inhalées.
+  revoir: cours
+- question: Une hotte aspirante est un équipement de protection…
+  choix:
+  - collective
+  - individuelle
+  - du produit
+  - électrique
+  bonne: 0
+  explication: EPC.
+  revoir: cours
+- question: Les cultures microbiennes usagées sont des…
+  choix:
+  - DASRI
+  - déchets ménagers
+  - déchets chimiques
+  - déchets recyclables
+  bonne: 0
+  explication: Conteneur jaune.
+  revoir: cours

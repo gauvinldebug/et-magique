@@ -1,0 +1,52 @@
+exercices:
+- titre: Calcul simple
+  difficulte: 1
+  type: application
+  enonce: 1 mL de la dilution 10⁻³ ensemencé dans la masse donne 85 colonies. Calcule la concentration de la suspension de départ.
+  indice: N = n / (V × d).
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 85 / (1 × 10⁻³) = 8,5 × 10⁴ UFC/mL.
+  - type: conc
+    titre: Réponse
+    texte: <mark>8,5 × 10⁴ UFC/mL.</mark>
+- titre: En surface
+  difficulte: 2
+  type: methode
+  enonce: 0,1 mL de la dilution 10⁻² étalé en surface donne 42 colonies. Calcule la concentration.
+  indice: Volume 0,1 mL.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 42 / (0,1 × 10⁻²) = 42 / 10⁻³ = 4,2 × 10⁴ UFC/mL.
+  - type: conc
+    titre: Réponse
+    texte: <mark>4,2 × 10⁴ UFC/mL.</mark>
+- titre: Hématimètre
+  difficulte: 2
+  type: application
+  enonce: Dans un Malassez, on compte 120 levures dans 10 rectangles (0,01 µL chacun), sur une suspension diluée au 1/10. Calcule la concentration de la suspension initiale en cellules par mL.
+  indice: 1 mL = 1 000 µL.
+  etapes:
+  - type: calcul
+    titre: Concentration diluée
+    texte: 120 / (10 × 0,01) = 1 200 cellules/µL = 1,2 × 10⁶ cellules/mL.
+  - type: calcul
+    titre: Dilution
+    texte: '× 10 : 1,2 × 10⁷ cellules/mL.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>1,2 × 10⁷ cellules/mL.</mark>
+- titre: Diviser ou multiplier
+  difficulte: 2
+  type: piege
+  enonce: Un élève compte 30 colonies pour 1 mL de dilution 10⁻⁴ et écrit 30 / 10⁴ = 3 × 10⁻³ UFC/mL. Corrige.
+  indice: Ordre de grandeur.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La suspension de départ est plus concentrée que la dilution, pas moins.
+  - type: conc
+    titre: Correction
+    texte: <mark>N = 30 / 10⁻⁴ = 3,0 × 10⁵ UFC/mL.</mark>

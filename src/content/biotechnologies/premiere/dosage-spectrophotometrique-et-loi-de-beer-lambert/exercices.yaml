@@ -1,0 +1,52 @@
+exercices:
+- titre: Beer-Lambert
+  difficulte: 1
+  type: application
+  enonce: Une solution d'ADN a une absorbance de 0,50 à 260 nm. Sachant qu'une absorbance de 1 correspond à 50 µg/mL d'ADN double brin, calcule sa concentration.
+  indice: Proportionnalité.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 0,50 × 50 = 25 µg/mL.
+  - type: conc
+    titre: Réponse
+    texte: <mark>25 µg/mL d'ADN.</mark>
+- titre: Chimique ou enzymatique
+  difficulte: 1
+  type: application
+  enonce: Une procédure de dosage du cholestérol utilise un réactif contenant cholestérol oxydase et peroxydase, incubé 10 min à 37 °C. Quelle est la nature du dosage ?
+  indice: Que contient le réactif ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le réactif contient des enzymes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Dosage enzymatique en point final.</mark>
+- titre: Exploiter une gamme
+  difficulte: 2
+  type: methode
+  enonce: 'Gamme de glucose : A = 0,40 × ρ (ρ en g/L dans le tube). Un sérum dilué au 1/2 donne A = 0,36. Calcule la glycémie.'
+  indice: Penser à la dilution.
+  etapes:
+  - type: calcul
+    titre: Dilution
+    texte: ρ = 0,36 / 0,40 = 0,90 g/L dans la dilution.
+  - type: calcul
+    titre: Sérum
+    texte: 0,90 × 2 = 1,8 g/L.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Glycémie de 1,8 g/L.</mark>
+- titre: Hors gamme
+  difficulte: 2
+  type: piege
+  enonce: Le dernier étalon a une absorbance de 0,80, l'essai 1,90. Un élève prolonge la droite pour lire la concentration. Corrige.
+  indice: Linéarité.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Au-delà de la gamme, la proportionnalité n'est pas vérifiée.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il faut diluer l'échantillon, refaire la mesure dans la gamme et multiplier par le facteur de dilution.</mark>

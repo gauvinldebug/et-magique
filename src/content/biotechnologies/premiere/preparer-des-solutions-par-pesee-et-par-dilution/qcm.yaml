@@ -1,0 +1,37 @@
+questions:
+- question: Lors d'une dilution, ce qui se conserve est…
+  choix:
+  - la quantité de soluté
+  - la concentration
+  - le volume
+  - la masse de solution
+  bonne: 0
+  explication: Conservation de la matière.
+  revoir: cours
+- question: Pour ajuster le volume final, on utilise…
+  choix:
+  - une fiole jaugée
+  - une éprouvette
+  - un bécher
+  - un erlenmeyer
+  bonne: 0
+  explication: Instrument « in ».
+  revoir: cours
+- question: Un facteur de dilution de 20 correspond à…
+  choix:
+  - une dilution au 1/20
+  - une dilution au 1/2
+  - une concentration multipliée par 20
+  - un volume divisé par 20
+  bonne: 0
+  explication: C fille = C mère / 20.
+  revoir: cours
+- question: Pour un 1/100 précis, il vaut mieux…
+  choix:
+  - faire deux dilutions au 1/10
+  - prélever 0,1 mL à l'éprouvette
+  - ajouter 100 mL d'eau à 1 mL
+  - peser à nouveau
+  bonne: 0
+  explication: Volumes plus faciles à mesurer.
+  revoir: cours

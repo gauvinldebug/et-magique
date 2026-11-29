@@ -1,0 +1,37 @@
+questions:
+- question: Une boîte exploitable contient en général…
+  choix:
+  - entre 15 et 300 colonies
+  - plus de 1 000 colonies
+  - moins de 5 colonies
+  - une seule colonie
+  bonne: 0
+  explication: Précision du comptage.
+  revoir: cours
+- question: L'UFC est…
+  choix:
+  - une unité formant colonie
+  - une cellule morte
+  - une unité de volume
+  - un milieu de culture
+  bonne: 0
+  explication: Colonie comptée.
+  revoir: cours
+- question: La numération directe…
+  choix:
+  - compte aussi les cellules mortes
+  - nécessite 48 h d'incubation
+  - ne s'applique qu'aux virus
+  - utilise une gélose
+  bonne: 0
+  explication: Sauf colorant vital.
+  revoir: cours
+- question: On réalise une dilution au 1/10 en mettant…
+  choix:
+  - 1 mL dans 9 mL de diluant
+  - 1 mL dans 10 mL
+  - 10 mL dans 1 mL
+  - 1 mL dans 99 mL
+  bonne: 0
+  explication: Volume total 10 mL.
+  revoir: cours
