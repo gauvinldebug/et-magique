@@ -1,0 +1,55 @@
+exercices:
+- titre: Placer les repères
+  difficulte: 1
+  type: application
+  enonce: 'Range : Ve République, Sécurité sociale, abolition de la peine de mort, quinquennat, élection du président au suffrage universel direct.'
+  indice: De 1945 à 2000.
+  etapes:
+  - type: calcul
+    titre: Ordre
+    texte: 1945 Sécurité sociale ; 1958 Ve République ; 1962 suffrage universel direct ; 1981 peine de mort ; 2000 quinquennat.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Sécurité sociale, Ve République, élection directe, abolition, quinquennat.</mark>
+- titre: La société de consommation
+  difficulte: 2
+  type: methode
+  enonce: Donne trois signes de l'entrée dans la société de consommation pendant les Trente Glorieuses.
+  indice: Objets, commerces, loisirs.
+  etapes:
+  - type: methode
+    titre: Signes
+    texte: Équipement des foyers (réfrigérateur, télévision, voiture) ; hypermarchés à partir de 1963 ; publicité et loisirs de masse.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La croissance permet à une majorité de Français d'acheter des biens autrefois réservés aux plus riches.</mark>
+- titre: Un âge d'or ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Pendant les Trente Glorieuses, tous les Français vivaient bien. » Nuance.'
+  indice: Bidonvilles, immigrés, femmes.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: La croissance ne profite pas à tous de la même manière.
+  - type: methode
+    titre: Exemples
+    texte: Bidonvilles jusqu'aux années 1970, conditions des travailleurs immigrés, inégalités de salaires femmes-hommes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une période de forte croissance, mais qui laisse de côté une partie de la population.</mark>
+- titre: L'État providence
+  difficulte: 3
+  type: bac
+  enonce: 'Rédige un paragraphe sur l''État providence en France depuis 1945 : création, rôle, difficultés.'
+  indice: Sécurité sociale, crises, solidarités.
+  etapes:
+  - type: methode
+    titre: Création
+    texte: '1945 : Sécurité sociale, droits sociaux du préambule de 1946.'
+  - type: calcul
+    titre: Rôle et difficultés
+    texte: Protéger contre la maladie, la vieillesse, le chômage ; financement difficile depuis les crises des années 1970.
+  - type: conc
+    titre: Réponse attendue
+    texte: <mark>Un pilier de la démocratie sociale, adapté par de nouvelles solidarités (RMI, RSA, CMU) face aux crises.</mark>

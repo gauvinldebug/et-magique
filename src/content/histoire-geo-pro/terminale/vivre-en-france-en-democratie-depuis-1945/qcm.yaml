@@ -1,0 +1,37 @@
+questions:
+- question: 'Les femmes votent pour la première fois en France en :'
+  choix:
+  - '1945'
+  - '1848'
+  - '1936'
+  - '1968'
+  bonne: 0
+  explication: Après l'ordonnance de 1944.
+  revoir: cours
+- question: 'La Sécurité sociale est créée en :'
+  choix:
+  - '1945'
+  - '1958'
+  - '1968'
+  - '1981'
+  bonne: 0
+  explication: Pilier de l'État providence.
+  revoir: cours
+- question: 'La Ve République est fondée en :'
+  choix:
+  - '1958'
+  - '1946'
+  - '1962'
+  - '1968'
+  bonne: 0
+  explication: Par le général de Gaulle.
+  revoir: cours
+- question: 'Depuis 1962, le président est élu :'
+  choix:
+  - au suffrage universel direct
+  - par les députés
+  - par le Sénat
+  - par tirage au sort
+  bonne: 0
+  explication: Révision constitutionnelle de 1962.
+  revoir: cours

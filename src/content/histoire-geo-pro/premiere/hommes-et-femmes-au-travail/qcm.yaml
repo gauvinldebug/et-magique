@@ -1,0 +1,37 @@
+questions:
+- question: 'Le droit de créer des syndicats est reconnu en :'
+  choix:
+  - '1884'
+  - '1864'
+  - '1936'
+  - '1901'
+  bonne: 0
+  explication: Loi Waldeck-Rousseau.
+  revoir: cours
+- question: 'Jusqu''aux années 1930, le premier secteur d''emploi en France est :'
+  choix:
+  - l'agriculture
+  - l'industrie
+  - le commerce
+  - les services publics
+  bonne: 0
+  explication: La France reste rurale.
+  revoir: cours
+- question: 'Les congés payés sont obtenus en :'
+  choix:
+  - '1936'
+  - '1848'
+  - '1919'
+  - '1946'
+  bonne: 0
+  explication: Sous le Front populaire.
+  revoir: cours
+- question: 'La loi Houphouët-Boigny de 1946 :'
+  choix:
+  - abolit le travail forcé dans les colonies
+  - crée l'école obligatoire
+  - autorise la grève
+  - crée le ministère du Travail
+  bonne: 0
+  explication: Elle met fin au travail forcé.
+  revoir: cours

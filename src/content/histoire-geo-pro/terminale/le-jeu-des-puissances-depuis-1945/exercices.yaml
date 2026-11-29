@@ -1,0 +1,58 @@
+exercices:
+- titre: La frise
+  difficulte: 1
+  type: application
+  enonce: 'Range : traité de Rome, crise de Cuba, fin de l''URSS, création de l''ONU, traité de Maastricht.'
+  indice: De 1945 à 1992.
+  etapes:
+  - type: calcul
+    titre: Ordre
+    texte: 1945 ONU ; 1957 Rome ; 1962 Cuba ; 1991 URSS ; 1992 Maastricht.
+  - type: conc
+    titre: Réponse
+    texte: <mark>ONU, traité de Rome, Cuba, fin de l'URSS, Maastricht.</mark>
+- titre: Les formes de la puissance
+  difficulte: 2
+  type: methode
+  enonce: Montre en trois points que les États-Unis sont une superpuissance.
+  indice: Militaire, économique, culturelle.
+  etapes:
+  - type: methode
+    titre: Militaire
+    texte: Première armée et arsenal nucléaire, bases dans le monde.
+  - type: calcul
+    titre: Économique et culturel
+    texte: Première économie, dollar ; cinéma, plateformes numériques, universités.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ils dominent dans tous les domaines, à l'échelle mondiale.</mark>
+- titre: Une guerre « froide » ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « La guerre froide est une période de paix. » Nuance.'
+  indice: Corée, Vietnam, Afghanistan.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Il n'y a pas de guerre directe entre les deux grands, mais des guerres indirectes.
+  - type: methode
+    titre: Exemples
+    texte: Corée, Vietnam, Afghanistan, et la menace nucléaire en 1962.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est une période de tension permanente et de conflits indirects meurtriers, pas une paix.</mark>
+- titre: Raconter la crise de Cuba
+  difficulte: 3
+  type: bac
+  enonce: 'Raconte la crise de Cuba (1962) en un paragraphe : contexte, déroulement, issue, portée.'
+  indice: Missiles, blocus, compromis.
+  etapes:
+  - type: methode
+    titre: Contexte
+    texte: Guerre froide ; Cuba devenue communiste, proche des États-Unis.
+  - type: calcul
+    titre: Déroulement
+    texte: L'URSS installe des missiles ; les États-Unis imposent un blocus naval ; le monde craint la guerre nucléaire.
+  - type: conc
+    titre: Issue et portée
+    texte: <mark>L'URSS retire ses missiles, les États-Unis renoncent à envahir Cuba ; un « téléphone rouge » est installé pour éviter une nouvelle crise.</mark>

@@ -1906,5 +1906,15 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'des-reseaux-de-production-et-d-echanges-mondialises', titre: 'Des réseaux de production et d\'échanges mondialisés' },
       { slug: 'une-circulation-croissante-et-diverse-des-personnes', titre: 'Une circulation croissante et diverse des personnes à l\'échelle mondiale' },
     ],
+    premiere: [
+      { slug: 'hommes-et-femmes-au-travail', titre: 'Hommes et femmes au travail en métropole et dans les colonies françaises (XIXe-1re moitié du XXe siècle)' },
+      { slug: 'guerres-europeennes-guerres-mondiales-guerres-totales', titre: 'Guerres européennes, guerres mondiales, guerres totales (1914-1945)' },
+      { slug: 'recomposition-du-territoire-urbain-en-france', titre: 'La recomposition du territoire urbain en France : métropolisation et périurbanisation' },
+      { slug: 'l-afrique-un-continent-en-recomposition', titre: 'L\'Afrique, un continent en recomposition' },
+    ],
+    terminale: [
+      { slug: 'le-jeu-des-puissances-depuis-1945', titre: 'Le jeu des puissances dans les relations internationales depuis 1945' },
+      { slug: 'vivre-en-france-en-democratie-depuis-1945', titre: 'Vivre en France en démocratie depuis 1945' },
+    ],
   },
 };
