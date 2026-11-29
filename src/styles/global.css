@@ -1644,3 +1644,21 @@ button.dos-puce.reclamer[aria-pressed="true"] .rec-b { background: var(--jaune);
 .rec-note a { color: var(--encre); font-weight: 700; }
 button.dos-puce.reclamer[aria-pressed="true"] .rec-b::after { content: "×"; margin-left: 2px; font-size: .95rem; line-height: 1; }
 button.dos-puce.reclamer[aria-pressed="true"]:hover .rec-b { background: var(--encre); color: var(--feuille); }
+
+/* Bandeau « Suis Astrolab Cours » (pied de page, menu téléphone) */
+.suivre { padding: 22px 0 18px; border-bottom: 1px solid rgba(255, 255, 255, .18); }
+.suivre-t { margin: 0 0 12px; font-family: var(--f-titre); font-weight: 800; font-size: 1.15rem; letter-spacing: -.01em; color: #fff; }
+.suivre-l { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.suivre-b { display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 8px 14px; border-radius: 999px; background: #fff; color: var(--ink); text-decoration: none; border: 2px solid #fff; }
+.suivre-b:hover { border-color: var(--jaune); }
+.suivre-b.yt { background: var(--jaune); border-color: var(--jaune); }
+.suivre-b svg { width: 28px; height: 28px; flex: none; }
+.suivre-b span { display: grid; line-height: 1.15; min-width: 0; }
+.suivre-b b { font-size: .95rem; color: var(--ink); }
+.suivre-b small { font-size: .78rem; color: #4A4A6A; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.suivre.clair { padding: 0; border: 0; }
+.suivre.clair .suivre-t { font-family: inherit; color: var(--encre); font-size: .9rem; font-weight: 700; margin-bottom: 10px; }
+.suivre.clair .suivre-l { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.suivre.clair .suivre-b { flex-direction: column; justify-content: center; gap: 6px; padding: 12px 6px; border-radius: 14px; border-color: var(--ink); text-align: center; }
+.suivre.clair .suivre-b small { display: none; }
+@media (max-width: 720px) { .suivre:not(.clair) .suivre-l { grid-template-columns: 1fr; } }

@@ -1,0 +1,27 @@
+---
+// Bandeau « Suis Astrolab Cours » : les trois réseaux en gros boutons, avec le pseudo.
+// YouTube d'abord (priorité), puis Instagram et TikTok.
+import { MATIERES } from '../data/site';
+interface Props { titre?: string; clair?: boolean; source?: string }
+const { titre = 'Suis Astrolab Cours', clair = false, source = 'bandeau' } = Astro.props;
+const m = MATIERES.find((x) => x.youtube);
+const pseudo = (u: string) => '@' + u.replace(/\/$/, '').split('/').pop()!.replace(/^@/, '');
+const liens = [
+  m?.youtube && { nom: 'YouTube', href: `${m.youtube}?sub_confirmation=1`, sous: "S'abonner à la chaîne", icone: '<rect x="1" y="4" width="22" height="16" rx="4.5" fill="#FF0033"/><path d="M10 8.5v7l6-3.5z" fill="#fff"/>' },
+  m?.instagram && { nom: 'Instagram', href: m.instagram, sous: pseudo(m.instagram), icone: `<defs><linearGradient id="ig-${source}" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".35" stop-color="#FA7E1E"/><stop offset=".65" stop-color="#D62976"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><rect x="2" y="2" width="20" height="20" rx="6" fill="url(#ig-${source})"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="#fff" stroke-width="1.9"/><circle cx="17.3" cy="6.7" r="1.2" fill="#fff"/>` },
+  m?.tiktok && { nom: 'TikTok', href: m.tiktok, sous: pseudo(m.tiktok), icone: '<rect x="1" y="1" width="22" height="22" rx="6" fill="#000"/><path d="M13.2 5.5v8.6a2.3 2.3 0 1 1-2.3-2.3c.2 0 .4 0 .6.1V9.6a4.6 4.6 0 1 0 4 4.5V9.8a5.4 5.4 0 0 0 3.1 1V8.5a3.1 3.1 0 0 1-3-3z" fill="#fff"/>' },
+].filter(Boolean) as { nom: string; href: string; sous: string; icone: string }[];
+---
+{liens.length > 0 && (
+  <section class:list={['suivre', { clair }]} aria-label={titre}>
+    <p class="suivre-t">{titre}</p>
+    <div class="suivre-l">
+      {liens.map((l, i) => (
+        <a class:list={['suivre-b', { yt: i === 0 && l.nom === 'YouTube' }]} href={l.href} target="_blank" rel="noopener" data-umami-event={`suivre-${source}-${l.nom.toLowerCase()}`} aria-label={`${l.nom} : ${l.sous} (nouvel onglet)`}>
+          <svg viewBox="0 0 24 24" aria-hidden="true" set:html={l.icone} />
+          <span><b>{l.nom}</b><small>{l.sous}</small></span>
+        </a>
+      ))}
+    </div>
+  </section>
+)}
