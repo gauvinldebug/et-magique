@@ -1,0 +1,31 @@
+exercices:
+- titre: Terme général géométrique
+  difficulte: 1
+  type: application
+  enonce: Une population de 8 000 abeilles augmente de 5 % par mois. Exprime u(n) en fonction de n et calcule la population au bout de 12 mois.
+  indice: q = 1,05.
+  etapes:
+  - type: calcul
+    titre: Formule
+    texte: u(n) = 8 000 × 1,05ⁿ.
+  - type: calcul
+    titre: 12 mois
+    texte: 8 000 × 1,05¹² ≈ 14 367.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 14 367 abeilles.</mark>
+- titre: Trois termes consécutifs
+  difficulte: 2
+  type: methode
+  enonce: Les nombres 4, 10 et 25 peuvent-ils être trois termes consécutifs d'une suite arithmétique ? d'une suite géométrique ?
+  indice: Compare les écarts puis les quotients.
+  etapes:
+  - type: calcul
+    titre: Écarts
+    texte: '10 − 4 = 6 et 25 − 10 = 15 : différents, pas arithmétique.'
+  - type: calcul
+    titre: Quotients
+    texte: '10 ÷ 4 = 2,5 et 25 ÷ 10 = 2,5 : égaux.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Termes d'une suite géométrique de raison 2,5 (10 = √(4 × 25)), pas d'une suite arithmétique.</mark>

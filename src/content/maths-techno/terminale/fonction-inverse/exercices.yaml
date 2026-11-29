@@ -1,0 +1,31 @@
+exercices:
+- titre: Coût moyen
+  difficulte: 2
+  type: methode
+  enonce: Le coût total de fabrication de q vélos est C(q) = 120q + 9 000 euros. Exprime le coût moyen, étudie son sens de variation et dis vers quelle valeur il se rapproche.
+  indice: C_M(q) = C(q) ÷ q.
+  etapes:
+  - type: calcul
+    titre: Coût moyen
+    texte: C_M(q) = 120 + 9 000/q.
+  - type: calcul
+    titre: Dérivée
+    texte: 'C_M''(q) = −9 000/q² < 0 : décroissant.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le coût moyen diminue et se rapproche de 120 € par vélo quand la production augmente.</mark>
+- titre: Étudier une fonction
+  difficulte: 3
+  type: methode
+  enonce: Étudie les variations de $h(x) = x + \dfrac{4}{x}$ sur ]0 ; +∞[ et donne son minimum.
+  indice: h'(x) = 1 − 4/x².
+  etapes:
+  - type: calcul
+    titre: Dérivée
+    texte: h'(x) = (x² − 4)/x² = (x − 2)(x + 2)/x².
+  - type: methode
+    titre: Signe
+    texte: 'Sur ]0 ; +∞[, du signe de x − 2 : négatif avant 2, positif après.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>h décroît sur ]0 ; 2], croît sur [2 ; +∞[ ; minimum h(2) = 4.</mark>

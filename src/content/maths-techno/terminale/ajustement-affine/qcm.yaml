@@ -1,0 +1,28 @@
+questions:
+- question: La droite des moindres carrés rend minimale…
+  choix:
+  - la somme des carrés des résidus
+  - la somme des résidus
+  - le plus grand résidu
+  - la distance à l'origine
+  bonne: 0
+  explication: On additionne les carrés des écarts verticaux.
+  revoir: cours
+- question: La droite des moindres carrés passe toujours par…
+  choix:
+  - le point moyen G
+  - l'origine
+  - le premier point
+  - le point le plus haut
+  bonne: 0
+  explication: G(x̄ ; ȳ) est sur la droite.
+  revoir: cours
+- question: Prévoir pour une valeur de x en dehors des données s'appelle…
+  choix:
+  - une extrapolation
+  - une interpolation
+  - une régression
+  - un résidu
+  bonne: 0
+  explication: Hors de la plage observée.
+  revoir: cours

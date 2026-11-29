@@ -1,0 +1,46 @@
+exercices:
+- titre: Espérance d'un jeu
+  difficulte: 1
+  type: application
+  enonce: Un jeu coûte 2 €. On gagne 10 € avec la probabilité 0,1, 3 € avec la probabilité 0,2, rien sinon. Calcule l'espérance du gain net.
+  indice: Gain net = gain − 2.
+  etapes:
+  - type: methode
+    titre: Valeurs
+    texte: 'Gains nets : 8 € (0,1), 1 € (0,2), −2 € (0,7).'
+  - type: calcul
+    titre: Espérance
+    texte: 8 × 0,1 + 1 × 0,2 − 2 × 0,7 = 0,8 + 0,2 − 1,4 = −0,4.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>E = −0,40 € : le joueur perd en moyenne 40 centimes par partie.</mark>'
+- titre: Triangle de Pascal
+  difficulte: 2
+  type: methode
+  enonce: Construis la ligne n = 6 du triangle de Pascal à partir de la ligne 1 5 10 10 5 1, puis donne le nombre de chemins à 3 succès sur 6 épreuves.
+  indice: Chaque nombre est la somme des deux au-dessus.
+  etapes:
+  - type: calcul
+    titre: Ligne 6
+    texte: 1, 1+5 = 6, 5+10 = 15, 10+10 = 20, 15, 6, 1.
+  - type: methode
+    titre: Lecture
+    texte: (6 3) est le 4ᵉ nombre de la ligne.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Ligne 6 : 1 6 15 20 15 6 1 ; il y a 20 chemins à 3 succès.</mark>'
+- titre: Loi binomiale
+  difficulte: 3
+  type: bac
+  enonce: Une machine produit 4 % de pièces défectueuses. On prélève 15 pièces, assimilé à un tirage avec remise. X est le nombre de pièces défectueuses. Justifie la loi de X, puis calcule P(X = 0), P(X ≥ 1) et E(X).
+  indice: Défectueuse = succès.
+  etapes:
+  - type: methode
+    titre: Loi
+    texte: '15 épreuves identiques et indépendantes, succès p = 0,04 : X suit B(15 ; 0,04).'
+  - type: calcul
+    titre: Calculs
+    texte: P(X = 0) = 0,96¹⁵ ≈ 0,542 ; P(X ≥ 1) ≈ 1 − 0,542 = 0,458 ; E(X) = 15 × 0,04 = 0,6.
+  - type: conc
+    titre: Réponse
+    texte: <mark>P(X = 0) ≈ 0,542, P(X ≥ 1) ≈ 0,458, E(X) = 0,6 pièce défectueuse en moyenne.</mark>

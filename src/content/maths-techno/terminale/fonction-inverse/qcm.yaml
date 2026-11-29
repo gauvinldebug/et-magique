@@ -1,0 +1,28 @@
+questions:
+- question: La dérivée de x ↦ 1/x est…
+  choix:
+  - −1/x²
+  - 1/x²
+  - −1/x
+  - ln x
+  bonne: 0
+  explication: Calculée à partir du taux de variation.
+  revoir: cours
+- question: Quand x devient très grand, 1/x…
+  choix:
+  - se rapproche de 0
+  - devient très grand
+  - vaut 1
+  - devient négatif
+  bonne: 0
+  explication: L'inverse d'un grand nombre est petit.
+  revoir: cours
+- question: La courbe de la fonction inverse a pour asymptote verticale…
+  choix:
+  - l'axe des ordonnées (x = 0)
+  - la droite y = 1
+  - la droite x = 1
+  - aucune
+  bonne: 0
+  explication: La fonction n'est pas définie en 0.
+  revoir: cours

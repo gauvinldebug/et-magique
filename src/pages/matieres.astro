@@ -17,7 +17,7 @@ const a = (m: (typeof MATIERES)[number], niv: string[]) => (m.niveaux ?? TOUS).s
 const DOSSIERS = [
   { id: 'college', nom: 'Collège', sous: '6e à 3e' },
   { id: 'lycee', nom: 'Lycée général', sous: '2de à Tle' },
-  { id: 'techno', nom: 'Voie technologique', bientot: true, texte: 'STMG, STI2D, ST2S, STL… les matières propres à chaque série arriveront plus tard.' },
+  { id: 'techno', nom: 'Voie technologique', bientot: true, etiq: 'En partie', texte: 'STMG, STI2D, ST2S, STL… les matières propres à chaque série arriveront plus tard.' },
   { id: 'pro', nom: 'Voie professionnelle', bientot: true, texte: 'les enseignements généraux du bac pro arriveront plus tard.' },
   { id: 'agricole', nom: 'Lycée agricole', bientot: true, texte: 'la biologie-écologie et les matières des lycées agricoles arriveront plus tard.' },
 ];
@@ -37,12 +37,10 @@ const tronc = MATIERES.filter((m) => !m.voie && !m.specialite && a(m, ['seconde'
 const VOIES: Record<string, { communes: string[]; series: { nom: string; long: string; matieres: string[] }[]; note: string }> = {
   techno: {
     communes: ['francais', 'histoire', 'anglais', 'espagnol', 'allemand', 'maths', 'philosophie'],
-    note: 'En voie technologique, le français, l\'histoire-géo, les langues, les maths et la philosophie suivent le même programme que la voie générale, ou presque.',
+    note: 'STMG, ST2S et les maths de la voie technologique (1re et Tle) sont en ligne. Le français, l\'histoire-géo, les langues et la philosophie suivent presque le programme de la voie générale.',
     series: [
-      { nom: 'STMG', long: 'Management et gestion', matieres: ['Management', 'Sciences de gestion et numérique', 'Droit et économie'] },
       { nom: 'STI2D', long: 'Industrie et développement durable', matieres: ['Ingénierie, innovation et développement durable', 'Physique-chimie et maths'] },
       { nom: 'STL', long: 'Sciences et technologies de laboratoire', matieres: ['Physique-chimie et maths', 'Biochimie-biologie-biotechnologie'] },
-      { nom: 'ST2S', long: 'Santé et social', matieres: ['Sciences et techniques sanitaires et sociales', 'Biologie et physiopathologie humaines'] },
       { nom: 'STD2A', long: 'Design et arts appliqués', matieres: ['Design et métiers d\'art', 'Analyse et méthodes en design'] },
       { nom: 'STHR', long: 'Hôtellerie et restauration', matieres: ['Économie-gestion hôtelière', 'Sciences et technologies culinaires et des services'] },
       { nom: 'S2TMD', long: 'Théâtre, musique et danse', matieres: ['Culture et sciences artistiques', 'Pratique artistique'] },
@@ -79,7 +77,7 @@ const texte = (m: (typeof MATIERES)[number], niv: string[], plage: string) => `$
           <div class="dos-onglets" role="tablist" aria-label="Dossiers">
             {DOSSIERS.map((d, i) => (
               <button type="button" role="tab" id={`dos-t-${d.id}`} aria-controls={`dos-${d.id}`} aria-selected={i === 1 ? 'true' : 'false'} data-dos={d.id} class:list={{ bientot: d.bientot }}>
-                <b>{d.nom}</b><small>{d.bientot ? 'Bientôt' : d.sous}</small>
+                <b>{d.nom}</b><small>{d.bientot ? (d.etiq ?? 'Bientôt') : d.sous}</small>
               </button>
             ))}
           </div>
@@ -111,7 +109,7 @@ const texte = (m: (typeof MATIERES)[number], niv: string[], plage: string) => `$
               <h3 class="dos-k">Déjà en ligne pour toi</h3>
               <p class="voie-note">{VOIES[d.id].note}</p>
               <ul class="dos-puces">{communesDe(d.id).map((m) => <DosPuce slug={m.slug} nom={m.nom} href={`/${m.slug}/`} />)}</ul>
-              <h3 class="dos-k">Les matières propres, bientôt</h3>
+              <h3 class="dos-k">{d.id === 'techno' ? 'Les autres séries, bientôt' : 'Les matières propres, bientôt'}</h3>
               <ul class="voie-series">
                 {VOIES[d.id].series.map((x) => (
                   <li>

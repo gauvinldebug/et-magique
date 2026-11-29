@@ -1240,5 +1240,14 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'epreuves-independantes-et-bernoulli', titre: 'Comment calculer des probabilités quand on répète une expérience ?' },
       { slug: 'variables-aleatoires-et-fluctuation', titre: 'Comment décrire un gain aléatoire et la fluctuation d\'un échantillon ?' },
     ],
+    terminale: [
+      { slug: 'suites-terme-general-et-sommes', titre: 'Comment calculer directement un terme ou une somme de termes d\'une suite ?' },
+      { slug: 'fonctions-exponentielles', titre: 'Comment modéliser une évolution continue à taux constant ?' },
+      { slug: 'logarithme-decimal', titre: 'Comment trouver une durée ou un exposant inconnu ?' },
+      { slug: 'fonction-inverse', titre: 'Comment se comporte la fonction inverse et à quoi sert-elle ?' },
+      { slug: 'ajustement-affine', titre: 'Comment résumer un nuage de points par une droite pour prévoir ?' },
+      { slug: 'probabilites-conditionnelles-et-independance', titre: 'Comment calculer une probabilité quand une information change la donne ?' },
+      { slug: 'loi-binomiale', titre: 'Comment compter les succès quand on répète la même épreuve ?' },
+    ],
   },
 };

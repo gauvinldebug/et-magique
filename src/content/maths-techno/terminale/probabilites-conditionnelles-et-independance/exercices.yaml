@@ -1,0 +1,46 @@
+exercices:
+- titre: Arbre et probabilités totales
+  difficulte: 2
+  type: bac
+  enonce: Dans un lycée, 30 % des élèves sont internes. Parmi les internes, 80 % déjeunent à la cantine ; parmi les externes, 45 %. On choisit un élève au hasard. Calcule la probabilité qu'il déjeune à la cantine.
+  indice: Deux chemins mènent à « cantine ».
+  etapes:
+  - type: methode
+    titre: Arbre
+    texte: P(I) = 0,3, P_I(C) = 0,8 ; P(Ī) = 0,7, P_Ī(C) = 0,45.
+  - type: calcul
+    titre: Chemins
+    texte: 0,3 × 0,8 = 0,24 et 0,7 × 0,45 = 0,315.
+  - type: conc
+    titre: Réponse
+    texte: <mark>P(C) = 0,24 + 0,315 = 0,555.</mark>
+- titre: Inverser le conditionnement
+  difficulte: 3
+  type: bac
+  enonce: Avec les données de l'exercice précédent, un élève déjeune à la cantine. Quelle est la probabilité qu'il soit interne ?
+  indice: P_C(I) = P(I ∩ C) ÷ P(C).
+  etapes:
+  - type: calcul
+    titre: Intersection
+    texte: P(I ∩ C) = 0,24.
+  - type: calcul
+    titre: Quotient
+    texte: 0,24 ÷ 0,555 ≈ 0,432.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Environ 43 % : plus que 30 %, car les internes déjeunent plus souvent à la cantine.</mark>'
+- titre: Tester l'indépendance
+  difficulte: 2
+  type: piege
+  enonce: On a P(A) = 0,4, P(B) = 0,5 et P(A ∩ B) = 0,2. Les événements A et B sont-ils indépendants ? Sont-ils incompatibles ?
+  indice: Compare P(A ∩ B) et P(A) × P(B).
+  etapes:
+  - type: calcul
+    titre: Produit
+    texte: P(A) × P(B) = 0,4 × 0,5 = 0,2 = P(A ∩ B).
+  - type: methode
+    titre: Incompatibilité
+    texte: P(A ∩ B) = 0,2 ≠ 0.
+  - type: conc
+    titre: Réponse
+    texte: <mark>A et B sont indépendants, et ils ne sont pas incompatibles.</mark>
