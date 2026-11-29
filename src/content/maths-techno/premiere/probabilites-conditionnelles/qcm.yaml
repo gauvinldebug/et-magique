@@ -1,0 +1,28 @@
+questions:
+- question: La sensibilité d'un test est la probabilité…
+  choix:
+  - qu'un malade ait un test positif
+  - qu'une personne positive soit malade
+  - qu'une personne saine ait un test négatif
+  - d'être malade
+  bonne: 0
+  explication: P_M(T).
+  revoir: cours
+- question: Un faux positif est…
+  choix:
+  - une personne non malade dont le test est positif
+  - une personne malade dont le test est négatif
+  - une personne malade testée positive
+  - un test non réalisé
+  bonne: 0
+  explication: Le test se trompe chez une personne saine.
+  revoir: cours
+- question: P_A(B) se calcule en divisant card(A ∩ B) par…
+  choix:
+  - card(A)
+  - card(B)
+  - l'effectif total
+  - card(A ∪ B)
+  bonne: 0
+  explication: On se place dans la population A.
+  revoir: cours

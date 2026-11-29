@@ -1,0 +1,28 @@
+questions:
+- question: Le nombre dérivé f'(a) est…
+  choix:
+  - le coefficient directeur de la tangente au point d'abscisse a
+  - l'ordonnée du point d'abscisse a
+  - l'aire sous la courbe
+  - la racine de f
+  bonne: 0
+  explication: C'est la pente de la tangente.
+  revoir: cours
+- question: Si la tangente en a est horizontale, alors…
+  choix:
+  - f'(a) = 0
+  - f(a) = 0
+  - f'(a) = 1
+  - a = 0
+  bonne: 0
+  explication: Une droite horizontale a une pente nulle.
+  revoir: cours
+- question: Si d(t) est une position, d'(t) représente…
+  choix:
+  - une vitesse instantanée
+  - une distance totale
+  - une accélération moyenne
+  - un temps
+  bonne: 0
+  explication: Le taux est une vitesse moyenne, sa limite une vitesse instantanée.
+  revoir: cours

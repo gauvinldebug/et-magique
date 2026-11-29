@@ -1,0 +1,28 @@
+questions:
+- question: La dérivée de f(x) = 5x² est…
+  choix:
+  - 10x
+  - 5x
+  - 10x²
+  - 2x
+  bonne: 0
+  explication: (kx²)' = k × 2x.
+  revoir: cours
+- question: Si f'(x) < 0 sur un intervalle, alors f est sur cet intervalle…
+  choix:
+  - décroissante
+  - croissante
+  - constante
+  - positive
+  bonne: 0
+  explication: Les tangentes descendent.
+  revoir: cours
+- question: Si f' passe de + à − en a, f admet en a…
+  choix:
+  - un maximum
+  - un minimum
+  - une racine
+  - une tangente verticale
+  bonne: 0
+  explication: La fonction monte puis descend.
+  revoir: cours

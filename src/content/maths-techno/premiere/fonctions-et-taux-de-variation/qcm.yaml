@@ -1,0 +1,28 @@
+questions:
+- question: Le taux de variation de f entre a et b est le coefficient directeur…
+  choix:
+  - de la sécante passant par les points d'abscisses a et b
+  - de l'axe des abscisses
+  - de la tangente en 0
+  - de la droite y = x
+  bonne: 0
+  explication: C'est l'interprétation géométrique.
+  revoir: cours
+- question: Résoudre graphiquement f(x) = 3, c'est lire…
+  choix:
+  - les abscisses des points de la courbe d'ordonnée 3
+  - l'image de 3
+  - l'ordonnée à l'origine
+  - le maximum de f
+  bonne: 0
+  explication: On cherche les antécédents de 3.
+  revoir: cours
+- question: Si f est décroissante sur [0 ; 5], son taux de variation entre 1 et 4 est…
+  choix:
+  - négatif
+  - positif
+  - nul
+  - impossible à savoir
+  bonne: 0
+  explication: Quand x augmente, f(x) diminue.
+  revoir: cours

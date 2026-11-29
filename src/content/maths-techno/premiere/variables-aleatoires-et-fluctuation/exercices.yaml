@@ -1,0 +1,28 @@
+exercices:
+- titre: Espérance d'un jeu
+  difficulte: 2
+  type: methode
+  enonce: Une loterie vend 100 billets à 5 €. Un billet gagne 200 €, cinq billets gagnent 20 €, les autres rien. On note X le gain net d'un joueur qui achète un billet. Donne la loi de X et son espérance. Le jeu est-il équitable ?
+  indice: Gain net = gain − 5.
+  etapes:
+  - type: calcul
+    titre: Loi
+    texte: X = 195 (p = 0,01) ; X = 15 (p = 0,05) ; X = −5 (p = 0,94).
+  - type: calcul
+    titre: Espérance
+    texte: 195 × 0,01 + 15 × 0,05 − 5 × 0,94 = 1,95 + 0,75 − 4,70 = −2.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>E(X) = −2 € : le jeu est défavorable au joueur, qui perd en moyenne 2 € par billet.</mark>'
+- titre: Taille d'échantillon
+  difficulte: 1
+  type: application
+  enonce: Avec des échantillons de 100 personnes, l'écart-type des fréquences est d'environ 0,05. Quelle taille d'échantillon faut-il pour obtenir un écart-type d'environ 0,025 ?
+  indice: Diviser la dispersion par 2.
+  etapes:
+  - type: calcul
+    titre: Règle
+    texte: Pour diviser par 2, on multiplie la taille par 2² = 4.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Des échantillons d'environ 400 personnes.</mark>

@@ -1,0 +1,28 @@
+questions:
+- question: Dans un arbre de probabilités, la probabilité d'un chemin est…
+  choix:
+  - le produit des probabilités des branches
+  - la somme des probabilités des branches
+  - toujours 1/2
+  - la plus grande branche
+  bonne: 0
+  explication: Règle du produit.
+  revoir: cours
+- question: On répète 3 fois une épreuve de Bernoulli. L'arbre complet compte…
+  choix:
+  - 8 chemins
+  - 6 chemins
+  - 3 chemins
+  - 9 chemins
+  bonne: 0
+  explication: 2 × 2 × 2 = 8.
+  revoir: cours
+- question: La probabilité d'au moins un succès en 4 épreuves de paramètre 0,1 est…
+  choix:
+  - 1 − 0,9⁴
+  - 0,1⁴
+  - 4 × 0,1
+  - 0,9⁴
+  bonne: 0
+  explication: On passe par « aucun succès ».
+  revoir: cours

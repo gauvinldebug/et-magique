@@ -1,0 +1,28 @@
+questions:
+- question: L'espérance d'une variable de Bernoulli de paramètre 0,3 vaut…
+  choix:
+  - 0,3
+  - 0,7
+  - '1'
+  - 0,5
+  bonne: 0
+  explication: E(X) = p.
+  revoir: cours
+- question: Un jeu est équitable si…
+  choix:
+  - l'espérance du gain net est nulle
+  - on gagne à chaque partie
+  - la mise est faible
+  - toutes les issues ont la même probabilité
+  bonne: 0
+  explication: En moyenne, ni gain ni perte.
+  revoir: cours
+- question: Pour diviser par 3 la dispersion des fréquences, il faut multiplier la taille des échantillons par…
+  choix:
+  - '9'
+  - '3'
+  - '6'
+  - √3
+  bonne: 0
+  explication: Taille × k².
+  revoir: cours

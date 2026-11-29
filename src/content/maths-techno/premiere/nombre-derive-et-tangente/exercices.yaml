@@ -1,0 +1,28 @@
+exercices:
+- titre: Équation de tangente
+  difficulte: 2
+  type: methode
+  enonce: On sait que $f(2) = 5$ et $f'(2) = -3$. Donne l'équation réduite de la tangente au point d'abscisse 2.
+  indice: y = f'(a)(x − a) + f(a).
+  etapes:
+  - type: calcul
+    titre: Formule
+    texte: y = −3(x − 2) + 5 = −3x + 6 + 5.
+  - type: conc
+    titre: Réponse
+    texte: <mark>y = −3x + 11.</mark>
+- titre: Nombre dérivé par le calcul
+  difficulte: 2
+  type: application
+  enonce: Soit $f(x) = x^2$. Calcule le taux de variation entre 1 et 1 + h, puis $f'(1)$.
+  indice: Développe (1 + h)².
+  etapes:
+  - type: calcul
+    titre: Taux
+    texte: ((1 + h)² − 1) ÷ h = (2h + h²) ÷ h = 2 + h.
+  - type: calcul
+    titre: Limite
+    texte: Quand h → 0, le taux tend vers 2.
+  - type: conc
+    titre: Réponse
+    texte: <mark>f'(1) = 2.</mark>

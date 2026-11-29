@@ -1,0 +1,28 @@
+questions:
+- question: Les racines de f(x) = −3(x − 2)(x + 7) sont…
+  choix:
+  - 2 et −7
+  - −2 et 7
+  - −3, 2 et −7
+  - 3 et 7
+  bonne: 0
+  explication: On résout x − 2 = 0 et x + 7 = 0.
+  revoir: cours
+- question: La parabole de f(x) = −0,5x² + 1 est tournée…
+  choix:
+  - vers le bas
+  - vers le haut
+  - vers la droite
+  - cela dépend de x
+  bonne: 0
+  explication: a = −0,5 < 0.
+  revoir: cours
+- question: L'axe de symétrie de f(x) = (x − 1)(x − 9) a pour équation…
+  choix:
+  - x = 5
+  - x = 9
+  - x = 1
+  - y = 5
+  bonne: 0
+  explication: 'Au milieu des racines : (1 + 9)/2.'
+  revoir: cours

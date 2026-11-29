@@ -1,0 +1,31 @@
+exercices:
+- titre: Valeur initiale
+  difficulte: 1
+  type: application
+  enonce: Après une remise de 15 %, un vélo coûte 340 €. Quel était son prix avant la remise ?
+  indice: Divise par le coefficient.
+  etapes:
+  - type: calcul
+    titre: Coefficient
+    texte: CM = 1 − 0,15 = 0,85.
+  - type: calcul
+    titre: Prix initial
+    texte: 340 ÷ 0,85 = 400.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le vélo coûtait 400 €.</mark>
+- titre: Taux réciproque
+  difficulte: 2
+  type: methode
+  enonce: Le nombre d'abonnés d'une chaîne a baissé de 37,5 %. De quel pourcentage doit-il augmenter pour revenir à sa valeur de départ ?
+  indice: Calcule 1 ÷ CM.
+  etapes:
+  - type: calcul
+    titre: Coefficient
+    texte: CM = 0,625.
+  - type: calcul
+    titre: Réciproque
+    texte: 1 ÷ 0,625 = 1,6.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il faut une hausse de 60 %.</mark>

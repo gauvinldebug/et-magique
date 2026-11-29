@@ -1,0 +1,28 @@
+questions:
+- question: Une fréquence marginale se calcule en divisant par…
+  choix:
+  - l'effectif total
+  - l'effectif d'une ligne
+  - l'effectif d'une case
+  - '100'
+  bonne: 0
+  explication: Elle compare un total de ligne ou de colonne à toute la population.
+  revoir: cours
+- question: '« Parmi les fumeurs, 15 % ont plus de 60 ans » : le dénominateur est…'
+  choix:
+  - le nombre de fumeurs
+  - le nombre de plus de 60 ans
+  - l'effectif total
+  - le nombre de non-fumeurs
+  bonne: 0
+  explication: « Parmi » désigne la population de référence.
+  revoir: cours
+- question: Un tableau croisé d'effectifs croise…
+  choix:
+  - deux variables catégorielles
+  - deux fonctions
+  - deux suites
+  - deux équations
+  bonne: 0
+  explication: Chaque case correspond à un couple de catégories.
+  revoir: cours

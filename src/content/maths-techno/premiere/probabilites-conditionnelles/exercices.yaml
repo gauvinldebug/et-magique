@@ -1,0 +1,31 @@
+exercices:
+- titre: Lecture d'un tableau
+  difficulte: 1
+  type: application
+  enonce: Sur 200 élèves, 120 ont un smartphone de marque X ; parmi eux, 90 ont plus de 3 heures d'écran par jour. On choisit au hasard un élève qui a un smartphone X. Quelle est la probabilité qu'il ait plus de 3 heures d'écran par jour ?
+  indice: 'Population de référence : les 120.'
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 90 ÷ 120 = 0,75.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La probabilité est de 0,75.</mark>
+- titre: Test de dépistage
+  difficulte: 3
+  type: methode
+  enonce: Une maladie touche 2 % d'une population de 5 000 personnes. Le test a une sensibilité de 90 % et une spécificité de 97 %. Construis le tableau croisé et calcule la probabilité d'être malade sachant que le test est positif.
+  indice: Commence par le nombre de malades.
+  etapes:
+  - type: calcul
+    titre: Malades
+    texte: 100 malades ; 90 positifs, 10 négatifs.
+  - type: calcul
+    titre: Sains
+    texte: '4 900 sains ; 97 % négatifs : 4 753 ; positifs : 147.'
+  - type: calcul
+    titre: Conditionnelle
+    texte: 'Positifs : 90 + 147 = 237 ; P_T(M) = 90 ÷ 237 ≈ 0,38.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Environ 38 % : un test positif doit être confirmé.</mark>'

@@ -1,0 +1,28 @@
+exercices:
+- titre: Dériver
+  difficulte: 1
+  type: application
+  enonce: Calcule la dérivée de $f(x) = -4x^3 + x^2 - 7x + 2$.
+  indice: Terme par terme.
+  etapes:
+  - type: calcul
+    titre: Dérivées
+    texte: −4 × 3x² + 2x − 7 + 0.
+  - type: conc
+    titre: Réponse
+    texte: <mark>f'(x) = −12x² + 2x − 7.</mark>
+- titre: Volume maximal
+  difficulte: 3
+  type: methode
+  enonce: Le volume d'une boîte est $V(x) = 4x^3 - 60x^2 + 200x$ pour $x$ entre 0 et 5 (en cm). On admet que $V'(x) = 12(x - a)(x - b)$ avec $a \approx 2{,}11$ et $b \approx 7{,}89$. Pour quelle valeur de x le volume est-il maximal ?
+  indice: Seule la racine comprise entre 0 et 5 compte.
+  etapes:
+  - type: calcul
+    titre: Dérivée
+    texte: V'(x) = 12x² − 120x + 200 ; racines ≈ 2,11 et ≈ 7,89.
+  - type: methode
+    titre: Signe sur [0 ; 5]
+    texte: 'V'' > 0 avant 2,11 et V'' < 0 entre 2,11 et 5 : V croît puis décroît.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Volume maximal pour x ≈ 2,11 cm, environ 192 cm³.</mark>

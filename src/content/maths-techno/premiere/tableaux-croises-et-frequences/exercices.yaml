@@ -1,0 +1,31 @@
+exercices:
+- titre: Fréquences conditionnelles
+  difficulte: 2
+  type: methode
+  enonce: Dans un lycée de 800 élèves, 300 sont en voie technologique. Parmi eux, 120 pratiquent un sport en club, contre 250 parmi les élèves de voie générale. Compare les pratiques sportives des deux voies.
+  indice: Calcule une fréquence par voie.
+  etapes:
+  - type: calcul
+    titre: Techno
+    texte: 120 ÷ 300 = 40 %.
+  - type: calcul
+    titre: Générale
+    texte: 500 élèves en voie générale ; 250 ÷ 500 = 50 %.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>40 % en voie technologique contre 50 % en voie générale : la pratique en club est un peu plus fréquente en voie générale.</mark>'
+- titre: Compléter un tableau
+  difficulte: 1
+  type: application
+  enonce: Sur 250 clients, 60 % sont satisfaits. Parmi les satisfaits, 80 % reviennent. Combien de clients satisfaits reviennent ? Combien de clients satisfaits ne reviennent pas ?
+  indice: Proportion d'une proportion.
+  etapes:
+  - type: calcul
+    titre: Satisfaits
+    texte: 0,60 × 250 = 150.
+  - type: calcul
+    titre: Reviennent
+    texte: '0,80 × 150 = 120 ; ne reviennent pas : 30.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>120 clients satisfaits reviennent, 30 ne reviennent pas.</mark>

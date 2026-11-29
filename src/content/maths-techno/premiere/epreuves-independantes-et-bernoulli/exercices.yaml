@@ -1,0 +1,28 @@
+exercices:
+- titre: Deux épreuves
+  difficulte: 1
+  type: application
+  enonce: 'On tire une carte dans un jeu de 32 (probabilité d''un cœur : 1/4), on la remet, puis on lance un dé. Quelle est la probabilité d''obtenir un cœur et un 6 ?'
+  indice: 'Épreuves indépendantes : produit.'
+  etapes:
+  - type: calcul
+    titre: Produit
+    texte: 1/4 × 1/6 = 1/24.
+  - type: conc
+    titre: Réponse
+    texte: <mark>P = 1/24 ≈ 0,042.</mark>
+- titre: Exactement un succès
+  difficulte: 2
+  type: methode
+  enonce: Un QCM a 2 questions à 4 choix ; un élève répond au hasard. Quelle est la probabilité d'avoir exactement une bonne réponse ?
+  indice: Succès p = 0,25 ; deux chemins.
+  etapes:
+  - type: calcul
+    titre: Chemins
+    texte: 'SE : 0,25 × 0,75 = 0,1875 ; ES : 0,75 × 0,25 = 0,1875.'
+  - type: calcul
+    titre: Somme
+    texte: 0,1875 + 0,1875 = 0,375.
+  - type: conc
+    titre: Réponse
+    texte: <mark>P = 0,375.</mark>
