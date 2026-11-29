@@ -1,0 +1,37 @@
+questions:
+- question: '0,75 h correspond à :'
+  choix:
+  - 45 min
+  - 75 min
+  - 7 min 30 s
+  - 30 min
+  bonne: 0
+  explication: Trois quarts d'heure.
+  revoir: cours
+- question: '9 h 50 + 25 min donne :'
+  choix:
+  - 10 h 15
+  - 9 h 75
+  - 10 h 25
+  - 10 h 05
+  bonne: 0
+  explication: On passe à 10 h après 10 minutes.
+  revoir: cours
+- question: '150 min font :'
+  choix:
+  - 2 h 30 min
+  - 1 h 50 min
+  - 1 h 30 min
+  - 2 h 50 min
+  bonne: 0
+  explication: $150 = 2 \times 60 + 30$.
+  revoir: cours
+- question: Combien de secondes dans une heure ?
+  choix:
+  - 3 600
+  - '600'
+  - '360'
+  - 6 000
+  bonne: 0
+  explication: $60 \times 60$.
+  revoir: cours

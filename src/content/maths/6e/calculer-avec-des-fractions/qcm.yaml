@@ -1,0 +1,37 @@
+questions:
+- question: '$\frac{2}{9} + \frac{5}{9}$ vaut :'
+  choix:
+  - $\frac{7}{9}$
+  - $\frac{7}{18}$
+  - $\frac{10}{9}$
+  - $\frac{7}{81}$
+  bonne: 0
+  explication: On garde le dénominateur.
+  revoir: cours
+- question: '$\frac{1}{2} + \frac{1}{4}$ vaut :'
+  choix:
+  - $\frac{3}{4}$
+  - $\frac{2}{6}$
+  - $\frac{2}{4}$
+  - $\frac{1}{6}$
+  bonne: 0
+  explication: $\frac{1}{2} = \frac{2}{4}$.
+  revoir: cours
+- question: '$4 \times \frac{2}{7}$ vaut :'
+  choix:
+  - $\frac{8}{7}$
+  - $\frac{8}{28}$
+  - $\frac{6}{7}$
+  - $\frac{2}{28}$
+  bonne: 0
+  explication: On multiplie seulement le numérateur.
+  revoir: cours
+- question: '$1 - \frac{3}{8}$ vaut :'
+  choix:
+  - $\frac{5}{8}$
+  - $\frac{2}{8}$
+  - $\frac{3}{7}$
+  - $\frac{1}{8}$
+  bonne: 0
+  explication: $1 = \frac{8}{8}$.
+  revoir: cours

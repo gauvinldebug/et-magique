@@ -12,7 +12,7 @@ pdf:
   cours: /pdf/maths/6e/proportionnalite-cours.pdf
   fiche: /pdf/maths/6e/proportionnalite-fiche.pdf
   exercices: /pdf/maths/6e/proportionnalite-exercices.pdf
-suivant: perimetres-et-aires
+suivant: nombres-inconnus-et-motifs
 ---
 
 ## Le problème
@@ -70,6 +70,43 @@ Sur un plan à l'**échelle** $\frac{1}{1\,000}$, les distances réelles sont **
 
 </div>
 
+## Une situation n'est pas toujours proportionnelle
+
+Avant de calculer, il faut se demander si la situation **relève** vraiment de la proportionnalité.
+
+- Le prix des pommes au kilo : oui, chaque kilo coûte la même chose.
+- La taille d'un enfant selon son âge : **non**. À 1 an, un enfant mesure environ 75 cm ; à 10 ans, il ne mesure pas 750 cm.
+- Le prix d'un lot en promotion (« 3 paquets pour le prix de 2 ») : **non**, le prix d'un paquet change selon la quantité.
+
+<div class="encadre">
+
+Dans une situation de proportionnalité, **une seule paire de valeurs suffit** pour trouver toutes les autres.
+
+</div>
+
+## Le sens d'un pourcentage
+
+« 42 % de glucides » veut dire : **pour 100 g** d'aliment, il y a 42 g de glucides. C'est donc une situation de proportionnalité : 200 g en contiennent 84 g, 50 g en contiennent 21 g.
+
+Un pourcentage sert aussi à exprimer une **proportion**, c'est-à-dire la part d'un tout. Dans un collège de 400 élèves dont 120 sont demi-pensionnaires, la proportion est $\frac{120}{400} = \frac{30}{100}$, soit **30 %**. Une proportion est toujours **inférieure ou égale à 1**, c'est-à-dire à 100 %.
+
+## Lire une échelle graphique
+
+Sur une carte, une échelle graphique est un petit segment avec une longueur réelle écrite dessous. Si un segment de 1 cm porte « 10 m », on lit : « 1 cm sur le plan correspond à 10 m dans la réalité ». Une distance de 4,5 cm sur le plan représente $4{,}5 \times 10 = 45$ m.
+
+## Exemple guidé
+
+Un cultivateur vend ses pommes de terre au poids. Léo paie 5 € pour un sac de 2,5 kg. Combien Lilou paiera-t-elle pour 12,5 kg ? Quelle masse Paul a-t-il achetée pour 15 € ?
+
+| Masse (kg) | 2,5 | 10 | 12,5 | ? |
+|---|---|---|---|---|
+| Prix (€) | 5 | ? | ? | 15 |
+
+1. **10 kg** : c'est 4 fois 2,5 kg, donc $4 \times 5 = 20$ €.
+2. **12,5 kg** : c'est 10 kg plus 2,5 kg, donc $20 + 5 = 25$ € (linéarité additive).
+3. **15 €** : c'est 3 fois 5 €, donc $3 \times 2{,}5 = 7{,}5$ kg.
+4. **Conclusion** : <mark>Lilou paie 25 € ; Paul a acheté 7,5 kg</mark>.
+
 ## Retour au problème
 
 Le prix au kilo est $7{,}50 \div 3 = 2{,}50$ €.
@@ -78,3 +115,10 @@ Le prix au kilo est $7{,}50 \div 3 = 2{,}50$ €.
 - Avec 20 € : $20 \div 2{,}50 = 8$. <mark>On peut acheter 8 kg</mark>.
 
 En 3e, une situation de proportionnalité deviendra une [fonction linéaire](/maths/3e/fonctions-lineaires-et-affines/cours/), dont la courbe est une droite qui passe par l'origine.
+
+## Les pièges
+
+- **Utiliser la proportionnalité partout** : l'âge et la taille, les promotions par lots ou la température au fil de la journée ne sont pas proportionnels.
+- **Additionner au lieu de multiplier** : si 2 kg coûtent 5 €, 4 kg ne coûtent pas $5 + 2$ €, mais $2 \times 5$ €.
+- **Oublier les unités** sur une échelle : 1 cm pour 10 m, ce n'est pas 1 cm pour 10 cm.
+- **Une proportion supérieure à 100 %** : c'est le signe d'une erreur, la partie ne peut pas dépasser le tout.

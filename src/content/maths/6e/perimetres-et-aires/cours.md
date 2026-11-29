@@ -2,7 +2,7 @@
 titre: Périmètres et aires
 court: Périmètres et aires
 description: Périmètre et aire d'un rectangle, d'un carré, d'un triangle, périmètre du cercle et aire du disque, conversions d'unités d'aire, expliqués avec la clôture et la pelouse d'un jardin, avec des exercices corrigés pas à pas. 6e maths.
-ordre: 6
+ordre: 11
 publie: 2026-11-23T01:35:00
 video:
   youtube: ""
@@ -12,7 +12,7 @@ pdf:
   cours: /pdf/maths/6e/perimetres-et-aires-cours.pdf
   fiche: /pdf/maths/6e/perimetres-et-aires-fiche.pdf
   exercices: /pdf/maths/6e/perimetres-et-aires-exercices.pdf
-suivant: operations-et-calcul
+suivant: solides-et-volumes
 ---
 
 ## Le problème
@@ -68,6 +68,28 @@ $1\text{ m}^2 = 100\text{ dm}^2 = 10\,000\text{ cm}^2$. Pour les terrains : $1\t
 
 </div>
 
+## Calculer l'aire d'une figure composée
+
+Beaucoup de figures ne sont ni des rectangles ni des triangles, mais on peut les **découper** en morceaux simples, ou les voir comme un grand rectangle auquel on a **enlevé** un morceau.
+
+Exemple : une pièce en forme de L mesure 8 m sur 6 m, mais il lui manque un coin carré de 3 m de côté. Son aire vaut $8 \times 6 - 3 \times 3 = 48 - 9 = 39$ m².
+
+Attention : pour le **périmètre**, on ne soustrait pas. On fait le tour de la figure, côté par côté. La pièce en L a le même périmètre que le rectangle de départ, 28 m, car le coin enlevé a remplacé deux côtés par deux autres de même longueur.
+
+## Comparer sans calculer
+
+On peut comparer deux aires en **découpant et recollant** : si une figure peut être découpée et réassemblée pour recouvrir exactement une autre, elles ont la même aire. Leurs périmètres, eux, peuvent être très différents.
+
+## Exemple guidé
+
+Un terrain rectangulaire de 30 m sur 20 m contient une piscine ronde de 4 m de rayon. On veut semer du gazon autour de la piscine, et clôturer le terrain.
+
+1. **Clôture** : $\mathcal{P} = 2 \times (30 + 20) = 100$ m.
+2. **Aire du terrain** : $30 \times 20 = 600$ m².
+3. **Aire de la piscine** : $\pi \times 4 \times 4 \approx 3{,}14 \times 16 \approx 50{,}24$ m².
+4. **Gazon** : $600 - 50{,}24 \approx 549{,}76$ m².
+5. **Conclusion** : <mark>100 m de clôture et environ 550 m² de gazon</mark>.
+
 ## Retour au problème
 
 - La clôture : $\mathcal{P} = 2 \times (12 + 8) = 2 \times 20 = 40$. <mark>Il faut 40 m de clôture</mark>.
@@ -76,3 +98,11 @@ $1\text{ m}^2 = 100\text{ dm}^2 = 10\,000\text{ cm}^2$. Pour les terrains : $1\t
 Un jardin carré de 10 m de côté aurait **le même périmètre** (40 m), mais une aire de 100 m² : un peu plus de pelouse pour la même clôture.
 
 Pour des calculs de longueurs plus difficiles, il faudra le [théorème de Pythagore](/maths/4e/theoreme-de-pythagore/cours/) en 4e. Les mesures d'[angles](/maths/6e/angles/cours/) complètent cette boîte à outils.
+
+## Les pièges
+
+- **Confondre périmètre et aire** : le périmètre se mesure en m, l'aire en m².
+- **Oublier de multiplier par 2** dans le périmètre du rectangle.
+- **Convertir les aires comme des longueurs** : $1\text{ m}^2 = 100\text{ dm}^2$, pas $10\text{ dm}^2$.
+- **Mélanger les unités** : on convertit toutes les longueurs dans la même unité avant de calculer.
+- **Oublier de diviser par 2** dans l'aire du triangle.

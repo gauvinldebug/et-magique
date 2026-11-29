@@ -1,0 +1,82 @@
+exercices:
+- titre: Placer sur l'échelle
+  difficulte: 1
+  type: application
+  enonce: 'Avec un dé équilibré à six faces, donne la probabilité de chaque évènement :
+
+    1. obtenir 4
+
+    2. obtenir un nombre inférieur à 10
+
+    3. obtenir 0'
+  indice: Compte les issues favorables.
+  etapes:
+  - type: calcul
+    titre: '1'
+    texte: $\frac{1}{6}$
+  - type: calcul
+    titre: '2'
+    texte: 'Toutes les issues conviennent : 1 (certain).'
+  - type: conc
+    titre: '3'
+    texte: <mark>0 (impossible).</mark>
+- titre: L'urne
+  difficulte: 2
+  type: methode
+  enonce: 'Une urne contient 5 boules rouges, 3 vertes et 2 jaunes. On tire une boule au hasard.
+
+    1. Combien y a-t-il d''issues ?
+
+    2. Quelle est la probabilité de tirer une boule verte ? Donne-la en fraction, en décimal et en pourcentage.
+
+    3. Quelle est la probabilité de ne pas tirer une rouge ?'
+  indice: 'Total : 10 boules.'
+  etapes:
+  - type: calcul
+    titre: '1'
+    texte: 10 issues.
+  - type: calcul
+    titre: '2'
+    texte: $\frac{3}{10} = 0{,}3 = 30\ \%$
+  - type: conc
+    titre: '3'
+    texte: '<mark>5 boules ne sont pas rouges : $\frac{5}{10} = \frac{1}{2}$.</mark>'
+- titre: Fréquence ou probabilité
+  difficulte: 2
+  type: piege
+  enonce: 'Lucas lance une pièce 10 fois et obtient 7 fois face. Il conclut : « La probabilité d''obtenir face est $\frac{7}{10}$. » A-t-il raison ?'
+  indice: Différence entre fréquence et probabilité.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: $\frac{7}{10}$ est une fréquence observée sur seulement 10 lancers.
+  - type: methode
+    titre: Probabilité
+    texte: 'La pièce est équilibrée : 1 issue favorable sur 2.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : la probabilité est $\frac{1}{2}$ ; sur beaucoup de lancers, la fréquence s''en rapprochera.</mark>'
+- titre: Le jeu de la roue
+  difficulte: 3
+  type: bac
+  enonce: 'Une roue est partagée en 8 secteurs identiques numérotés de 1 à 8. On gagne si la flèche s''arrête sur un multiple de 3.
+
+    1. Quelles sont les issues gagnantes ?
+
+    2. Quelle est la probabilité de gagner ?
+
+    3. On veut que la probabilité de gagner soit de 50 %. Combien de secteurs gagnants faut-il ?'
+  indice: Les multiples de 3 jusqu'à 8.
+  etapes:
+  - type: calcul
+    titre: '1'
+    texte: 3 et 6.
+  - type: calcul
+    titre: '2'
+    texte: $\frac{2}{8} = \frac{1}{4} = 25\ \%$
+  - type: calcul
+    titre: '3'
+    texte: '50 % de 8 secteurs : 4 secteurs.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Probabilité de 25 % ; il faudrait 4 secteurs gagnants pour 50 %.</mark>

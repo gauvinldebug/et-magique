@@ -11,7 +11,7 @@ pdf:
   cours: /pdf/maths/6e/droites-et-cercles-cours.pdf
   fiche: /pdf/maths/6e/droites-et-cercles-fiche.pdf
   exercices: /pdf/maths/6e/droites-et-cercles-exercices.pdf
-suivant: solides-et-volumes
+suivant: angles
 ---
 
 ## Le problème

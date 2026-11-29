@@ -2,7 +2,7 @@
 titre: "Solides et volumes"
 court: "Solides et volumes"
 description: "Cube, pavé droit, prisme, cylindre, pyramide, cône, boule, faces, arêtes et sommets, patron, perspective cavalière, volume du cube et du pavé droit, unités de volume et litres, expliqués avec des boîtes de chaussures et des morceaux de sucre. Exercices corrigés. 6e maths."
-ordre: 9
+ordre: 12
 publie: 2026-11-28T15:22:00
 video:
   youtube: ""

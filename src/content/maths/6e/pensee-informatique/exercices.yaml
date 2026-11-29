@@ -1,0 +1,72 @@
+exercices:
+- titre: Exécuter un programme de calcul
+  difficulte: 1
+  type: application
+  enonce: 'Programme : choisir un nombre, ajouter 3, multiplier par 2, soustraire 4.
+
+    Quelle est la sortie si on entre 5 ? Et si on entre 0 ?'
+  indice: Applique les étapes dans l'ordre.
+  etapes:
+  - type: calcul
+    titre: Avec 5
+    texte: $5 + 3 = 8$ ; $8 \times 2 = 16$ ; $16 - 4 = 12$
+  - type: calcul
+    titre: Avec 0
+    texte: $0 + 3 = 3$ ; $3 \times 2 = 6$ ; $6 - 4 = 2$
+  - type: conc
+    titre: Réponse
+    texte: <mark>12 et 2.</mark>
+- titre: Dessiner un triangle
+  difficulte: 2
+  type: methode
+  enonce: Pour dessiner un triangle équilatéral dans Scratch, le lutin doit tourner de 120° à chaque sommet. Écris le programme avec une boucle.
+  indice: Un triangle a 3 côtés.
+  etapes:
+  - type: methode
+    titre: Structure
+    texte: 'Trois côtés identiques : une boucle de 3 tours.'
+  - type: calcul
+    titre: Programme
+    texte: 'répéter 3 fois : avancer de 100 pas, tourner de 120 degrés'
+  - type: conc
+    titre: Réponse
+    texte: <mark>répéter 3 fois (avancer de 100, tourner de 120°).</mark>
+- titre: Le carré raté
+  difficulte: 2
+  type: piege
+  enonce: 'Emma écrit : répéter 3 fois (avancer de 50, tourner de 90°). Elle obtient une figure ouverte. Explique et corrige.'
+  indice: Combien de côtés a un carré ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: 3 répétitions tracent 3 côtés seulement.
+  - type: methode
+    titre: Correction
+    texte: Il faut 4 répétitions.
+  - type: conc
+    titre: Réponse
+    texte: <mark>répéter 4 fois (avancer de 50, tourner de 90°).</mark>
+- titre: Retrouver l'entrée
+  difficulte: 3
+  type: bac
+  enonce: 'Programme : choisir un nombre, le multiplier par 4, ajouter 6.
+
+    1. Quelle est la sortie pour 2,5 ?
+
+    2. La sortie est 34. Quel nombre a-t-on choisi ?
+
+    3. Écris un programme qui fait le chemin inverse.'
+  indice: Pour remonter, on fait les opérations inverses dans l'ordre inverse.
+  etapes:
+  - type: calcul
+    titre: '1'
+    texte: $2{,}5 \times 4 = 10$ ; $10 + 6 = 16$
+  - type: calcul
+    titre: '2'
+    texte: $34 - 6 = 28$ ; $28 \div 4 = 7$
+  - type: methode
+    titre: '3'
+    texte: soustraire 6, puis diviser par 4
+  - type: conc
+    titre: Réponse
+    texte: '<mark>16 ; 7 ; programme inverse : −6 puis ÷4.</mark>'
