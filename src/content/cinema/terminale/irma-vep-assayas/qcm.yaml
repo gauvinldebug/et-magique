@@ -1,0 +1,28 @@
+questions:
+- question: Irma Vep est l'anagramme de…
+  choix:
+  - vampire
+  - primevère
+  - empire
+  - vipère
+  bonne: 0
+  explication: Le nom vient des Vampires de Feuillade.
+  revoir: cours
+- question: La série a été produite pour…
+  choix:
+  - HBO
+  - Arte
+  - Netflix
+  - Canal+
+  bonne: 0
+  explication: Huit épisodes en 2022.
+  revoir: cours
+- question: Au programme, on étudie…
+  choix:
+  - les épisodes 1 à 3
+  - toute la série
+  - le film de 1996 seul
+  - l'épisode 8
+  bonne: 0
+  explication: Un arc complet autour de Mira.
+  revoir: cours

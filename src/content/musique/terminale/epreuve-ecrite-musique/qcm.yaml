@@ -1,0 +1,28 @@
+questions:
+- question: L'écrit de spécialité musique dure…
+  choix:
+  - 3 h 30
+  - 2 heures
+  - 4 heures
+  - 1 h 30
+  bonne: 0
+  explication: Suivi d'un oral de 30 minutes.
+  revoir: cours
+- question: Dans l'exercice 2, la partition est donnée pour…
+  choix:
+  - l'extrait hors programme
+  - l'extrait du programme
+  - les deux
+  - aucun
+  bonne: 0
+  explication: Pour approfondir l'écoute.
+  revoir: cours
+- question: L'exercice 3 porte sur…
+  choix:
+  - la vie musicale contemporaine
+  - une œuvre médiévale
+  - une dictée musicale
+  - une composition à écrire
+  bonne: 0
+  explication: Un document à commenter.
+  revoir: cours
