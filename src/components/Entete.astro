@@ -53,7 +53,7 @@ const groupes = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycl
     </div>
     <nav class="b-nav" aria-label="Menu principal">
       {m && <button type="button" aria-expanded="false" aria-controls="mega" data-mega-btn>Chapitres <span class="chev"></span></button>}
-      {m ? <a href={reviser} aria-current={actif === 'fiches' ? 'page' : undefined}>Réviser</a> : <a href="/matieres/">Toutes les matières</a>}
+      {m ? <a href={reviser} aria-current={actif === 'fiches' ? 'page' : undefined}>Réviser</a> : <a href="/maths/#defi">Défi du jour</a>}
       {m?.bac && <a href={`${base}/annales/`} aria-current={actif === 'annales' ? 'page' : undefined}>Annales</a>}
     </nav>
     <div class="b-rq"><Recherche id="rq-entete" placeholder={m ? `Chercher en ${m.nom.toLowerCase()}` : 'Chercher un chapitre'} compact matiere={m ? m.slug : 'toutes'} /></div>
