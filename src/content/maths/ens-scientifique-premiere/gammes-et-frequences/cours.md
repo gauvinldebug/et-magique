@@ -68,6 +68,27 @@ Une note située $\corange{n}$ demi-tons au-dessus d'une note de fréquence $f_0
 
 </div>
 
+
+## Construire la gamme de Pythagore
+
+On part du do, de fréquence relative 1, et on enchaîne les quintes :
+
+- sol : $\frac{3}{2}$ ;
+- ré : $\frac{3}{2} \times \frac{3}{2} = \frac{9}{4}$, qui dépasse 2, donc on divise par 2 : $\frac{9}{8}$ ;
+- la : $\frac{9}{8} \times \frac{3}{2} = \frac{27}{16}$ ;
+- mi : $\frac{27}{16} \times \frac{3}{2} = \frac{81}{32}$, puis $\div 2$ : $\frac{81}{64}$.
+
+Chaque note est ainsi ramenée dans l'octave $[1\,;2[$.
+
+## Exemple guidé
+
+Au piano, le mi est 7 demi-tons au-dessus du la à 440 Hz. Compare sa fréquence avec la quinte « pure » de Pythagore.
+
+1. **Gamme tempérée** : $f = 440 \times 2^{7/12} \approx 440 \times 1{,}4983 \approx 659{,}3$ Hz.
+2. **Quinte pure** : $440 \times \frac{3}{2} = 660$ Hz.
+3. **Écart** : environ $0{,}7$ Hz, soit un rapport de $\frac{660}{659{,}3} \approx 1{,}001$.
+4. **Conclusion** : <mark>la quinte tempérée est un tout petit peu plus basse que la quinte pure</mark>. C'est le prix à payer pour que toutes les tonalités sonnent juste de la même façon.
+
 ## Retour au problème
 
 Le do est 3 demi-tons au-dessus du la :
@@ -79,3 +100,11 @@ $$
 <mark>Le do vibre à environ 523 Hz</mark>.
 
 Pour t'entraîner : [les exercices corrigés](/maths/ens-scientifique-premiere/gammes-et-frequences/exercices/). La suite : [numériser un son](/maths/ens-scientifique-premiere/numeriser-un-son/cours/). Pour revoir les puissances : [puissances](/maths/4e/puissances/cours/).
+
+## Les pièges
+
+- **Ajouter des hertz au lieu de multiplier** : monter d'une octave, c'est $\times 2$, pas $+ 440$ Hz.
+- **Compter les notes au lieu des intervalles** : du la au do, on passe par la, la dièse, si, do : 4 notes, mais **3** demi-tons.
+- **Oublier de ramener dans l'octave** : dans la gamme de Pythagore, on divise par 2 dès qu'on dépasse 2.
+- **Croire que 12 quintes font exactement 7 octaves** : le comma pythagoricien montre que non.
+- **Écrire $2^{1/12} = \frac{2}{12}$** : $2^{1/12}$ est la racine douzième de 2, environ $1{,}0595$.

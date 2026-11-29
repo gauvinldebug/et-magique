@@ -60,6 +60,23 @@ Le **débit** est le nombre de bits par seconde : $f_e \times n \times \text{voi
 
 </div>
 
+
+## Bits, octets et préfixes
+
+- **1 octet = 8 bits.** Les tailles de fichiers s'expriment en octets.
+- **1 ko = 1 000 octets**, 1 Mo = $10^6$ octets, 1 Go = $10^9$ octets.
+- Les informaticiens utilisent aussi le **kio** (kibioctet) : $1$ kio $= 2^{10} = 1\,024$ octets.
+
+## Exemple guidé
+
+Au téléphone, la voix est numérisée en mono, à 8 000 Hz, sur 8 bits. Quelle est la taille d'une minute d'appel ? Quelle fréquence maximale peut-on transmettre ?
+
+1. **Durée** : 1 min $= 60$ s.
+2. **Taille en bits** : $8\,000 \times 8 \times 1 \times 60 = 3\,840\,000$ bits.
+3. **En octets** : $3\,840\,000 \div 8 = 480\,000$ octets, soit 480 ko.
+4. **Fréquence maximale** : il faut $f_e > 2f_\text{max}$, donc $f_\text{max} < 4\,000$ Hz.
+5. **Conclusion** : <mark>une minute d'appel pèse 480 ko, et les sons au-dessus de 4 000 Hz sont perdus</mark>. C'est pour ça qu'une voix au téléphone sonne « étouffée ».
+
 ## Retour au problème
 
 Taille en bits : $44\,100 \times 16 \times 2 \times 180 = 254\,016\,000$ bits. En octets : $254\,016\,000 \div 8 = 31\,752\,000$ octets.
@@ -67,3 +84,11 @@ Taille en bits : $44\,100 \times 16 \times 2 \times 180 = 254\,016\,000$ bits. E
 <mark>La chanson occupe environ 31,8 Mo sur le CD</mark>. Le MP3 de 3 Mo correspond à un taux de compression d'environ $\frac{31{,}8}{3} \approx 10{,}6$.
 
 Pour t'entraîner : [les exercices corrigés](/maths/ens-scientifique-premiere/numeriser-un-son/exercices/). Pour revoir les puissances : [puissances](/maths/4e/puissances/cours/). La suite logique en Terminale : [enseignement scientifique de Terminale](/maths/ens-scientifique-terminale/).
+
+## Les pièges
+
+- **Oublier le nombre de voies** : en stéréo, on multiplie par 2.
+- **Confondre bits et octets** : on divise par 8 pour passer des bits aux octets.
+- **Laisser la durée en minutes** : la formule demande des **secondes**.
+- **Écrire $2n$ au lieu de $2^n$** : 16 bits donnent $65\,536$ niveaux, pas 32.
+- **Prendre $f_e = f_\text{max}$** : il faut une fréquence d'échantillonnage **plus du double** de la fréquence maximale.

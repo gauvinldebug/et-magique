@@ -82,6 +82,41 @@ Pour $a\corange{z}^2 + b\corange{z} + c = 0$ avec $a$, $b$, $c$ **réels** et $\
 
 </div>
 
+
+## Formule du binôme
+
+Les règles de calcul de $\mathbb{R}$ restent vraies dans $\mathbb{C}$, y compris la **formule du binôme** :
+
+$$
+(a + b)^n = \sum_{k=0}^{n} \binom{n}{k} a^{n-k} b^k.
+$$
+
+Pour $(1 + i)^3$ : $1 + 3i + 3i^2 + i^3 = 1 + 3i - 3 - i = -2 + 2i$. Les puissances de $i$ tournent avec une période 4 : $i^2 = -1$, $i^3 = -i$, $i^4 = 1$.
+
+## Polynômes et factorisation
+
+<div class="encadre">
+
+Soit $P$ un polynôme à coefficients complexes et $a$ un nombre complexe.
+
+- Si $P(a) = 0$, alors on peut **factoriser par $z - a$** : $P(z) = (z - a)Q(z)$, où $Q$ a un degré de moins que $P$.
+- Un polynôme de degré $n$ a **au plus $n$ racines**.
+- Pour tout entier $n \ge 1$ : $z^n - a^n = (z - a)(z^{n-1} + az^{n-2} + \cdots + a^{n-1})$.
+
+</div>
+
+En pratique, on cherche une **racine évidente** (souvent $1$, $-1$, $2$, $i$…), on factorise, puis on résout l'équation du second degré qui reste.
+
+## Exemple guidé
+
+Résous dans $\mathbb{C}$ l'équation $z^3 = 8$.
+
+1. **Racine évidente** : $2^3 = 8$, donc $2$ est solution.
+2. **Factorisation** : avec $z^3 - 2^3 = (z - 2)(z^2 + 2z + 4)$, l'équation devient $(z - 2)(z^2 + 2z + 4) = 0$.
+3. **Second degré** : pour $z^2 + 2z + 4 = 0$, $\Delta = 4 - 16 = -12 < 0$ et $\sqrt{-\Delta} = 2\sqrt{3}$.
+4. **Solutions complexes** : $z = \dfrac{-2 \pm 2i\sqrt{3}}{2} = -1 \pm i\sqrt{3}$.
+5. **Conclusion** : <mark>les solutions sont $2$, $-1 + i\sqrt{3}$ et $-1 - i\sqrt{3}$</mark>. Il y en a bien trois, autant que le degré.
+
 ## Retour au problème
 
 $\Delta = 16 - 52 = -36 < 0$, et $\sqrt{-\Delta} = 6$.
@@ -93,3 +128,11 @@ $$
 <mark>Les solutions sont $2 - 3i$ et $2 + 3i$</mark>, conjuguées l'une de l'autre. Le quart de tour a donné des solutions là où il n'y en avait pas.
 
 La suite, avec la géométrie du quart de tour : [Nombres complexes et géométrie](/maths/maths-expertes/nombres-complexes-et-geometrie/cours/).
+
+## Les pièges
+
+- **Écrire $i^2 = 1$** : c'est $-1$, et c'est tout l'intérêt de $i$.
+- **Dire que la partie imaginaire de $3 + 2i$ est $2i$** : c'est le **réel** $2$.
+- **Comparer deux complexes** : $2 + i < 3 + i$ n'a aucun sens, il n'y a pas d'ordre dans $\mathbb{C}$.
+- **Appliquer la formule avec $\Delta < 0$ quand les coefficients ne sont pas réels** : au programme, elle ne sert que pour $a$, $b$, $c$ réels.
+- **Oublier le conjugué en bas** quand on divise : on multiplie le numérateur **et** le dénominateur.

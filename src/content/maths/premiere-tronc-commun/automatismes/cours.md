@@ -56,6 +56,33 @@ Les **automatismes**, c'est ta boîte à outils de calcul. Chaque outil se range
 
 </div>
 
+
+## Les réflexes de calcul mental
+
+Quelques équivalences à connaître par cœur, parce qu'elles reviennent sans arrêt :
+
+| Multiplier par… | revient à… |
+|---|---|
+| $0{,}5$ | diviser par 2 (la moitié) |
+| $0{,}25$ | diviser par 4 (le quart) |
+| $0{,}1$ | diviser par 10 ($10\,\%$) |
+| $0{,}75$ | prendre les trois quarts |
+| $1{,}5$ | ajouter la moitié |
+
+Pour $15\,\%$ de 60 : $10\,\%$ font 6, $5\,\%$ font 3, donc $15\,\%$ font 9.
+
+**Ordre de grandeur** : avant de calculer, on arrondit pour savoir à quoi s'attendre. $49 \times 21 \approx 50 \times 20 = 1\,000$. Si la calculatrice affiche 10 290, il y a une erreur de frappe.
+
+## Exemple guidé
+
+Un plein de 45 L d'essence coûte 81 €. Combien coûtent 30 L ?
+
+1. **Proportionnalité** : le prix est proportionnel au volume, on cherche le prix d'un litre.
+2. **Prix unitaire** : $81 \div 45 = 1{,}8$ € par litre (on peut le vérifier : $45 \times 2 = 90$, et $90 - 45 \times 0{,}2 = 81$).
+3. **Calcul** : $30 \times 1{,}8 = 54$.
+4. **Autre méthode** : 30 L, ce sont les deux tiers de 45 L, et les deux tiers de 81 font 54.
+5. **Conclusion** : <mark>30 L coûtent 54 €</mark>.
+
 ## Retour au problème
 
 Baisser de 25 %, c'est multiplier par $0{,}75$, soit les **trois quarts**. Le quart de 40, c'est 10, donc les trois quarts, c'est 30.
@@ -63,3 +90,11 @@ Baisser de 25 %, c'est multiplier par $0{,}75$, soit les **trois quarts**. Le qu
 <mark>Tu paies 30 €</mark>.
 
 La suite : [proportions et évolutions](/maths/premiere-tronc-commun/proportions-et-evolutions/cours/). Pour revoir les fractions : les [calculs avec les fractions de 5e](/maths/5e/calculs-avec-les-fractions/cours/).
+
+## Les pièges
+
+- **Additionner les dénominateurs** : $\frac{1}{2} + \frac{1}{3}$ vaut $\frac{5}{6}$, pas $\frac{2}{5}$.
+- **Confondre $10^{-3}$ et $-1\,000$** : $10^{-3} = 0{,}001$, un nombre positif tout petit.
+- **Écrire $35 \times 10^2$ en notation scientifique** : il faut $1 \le a < 10$, donc $3{,}5 \times 10^3$.
+- **Diviser au lieu de multiplier par l'inverse** : diviser par $\frac{2}{3}$, c'est multiplier par $\frac{3}{2}$.
+- **Lire une image à la place d'un antécédent** : l'image se lit sur l'axe vertical, l'antécédent sur l'axe horizontal.

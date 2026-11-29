@@ -56,6 +56,28 @@ $f(x) = ax + b$. Sa courbe est une **droite**.
 
 </div>
 
+
+## Trouver une fonction affine à partir de deux points
+
+Si on connaît deux points de la droite, on retrouve $f(x) = ax + b$ en deux temps :
+
+1. le **coefficient directeur** $a$ avec la formule $\frac{f(x_2) - f(x_1)}{x_2 - x_1}$ ;
+2. l'**ordonnée à l'origine** $b$ en remplaçant un des points dans $f(x) = ax + b$.
+
+## Résoudre graphiquement une inéquation
+
+Résoudre $f(x) < g(x)$, c'est chercher les abscisses des points où la courbe de $f$ est **en dessous** de celle de $g$. On repère d'abord les points d'intersection, puis on lit de quel côté chaque courbe passe au-dessus.
+
+## Exemple guidé
+
+Une salle de sport facture 7 € pour 2 séances et 13 € pour 5 séances, avec un tarif affine. Trouve la formule du prix.
+
+1. **Points connus** : $f(2) = 7$ et $f(5) = 13$.
+2. **Coefficient directeur** : $a = \dfrac{13 - 7}{5 - 2} = \dfrac{6}{3} = 2$. Chaque séance coûte 2 €.
+3. **Ordonnée à l'origine** : $f(2) = 2 \times 2 + b = 7$, donc $b = 3$. C'est le prix fixe d'inscription.
+4. **Vérification** : $f(5) = 2 \times 5 + 3 = 13$.
+5. **Conclusion** : <mark>$f(x) = 2x + 3$, soit 3 € d'inscription et 2 € par séance</mark>.
+
 ## Retour au problème
 
 Le prix vaut $A(x) = 1{,}5x + 4$ pour le taxi A et $B(x) = 2x$ pour le taxi B, où $x$ est la distance en km.
@@ -65,3 +87,11 @@ $A(x) < B(x) \iff 1{,}5x + 4 < 2x \iff 4 < 0{,}5x \iff x > 8$. Les deux droites 
 <mark>Pour moins de 8 km, le taxi B est moins cher ; au-delà de 8 km, c'est le taxi A</mark>.
 
 La suite : [suites et modélisation](/maths/premiere-tronc-commun/suites-et-modelisation/cours/). Pour revoir les bases : [généralités sur les fonctions](/maths/seconde/generalites-sur-les-fonctions/cours/).
+
+## Les pièges
+
+- **Inverser la formule du coefficient directeur** : on divise l'écart des **ordonnées** par l'écart des **abscisses**, pas l'inverse.
+- **Croire qu'une fonction affine est proportionnelle** : c'est le cas seulement si $b = 0$ (le taxi B, pas le taxi A).
+- **Dire que $x^2$ est toujours croissante** : elle décroît sur les nombres négatifs.
+- **Calculer $\frac{1}{0}$** : la fonction inverse n'est pas définie en 0.
+- **Lire une intersection sans unités** : $(8\,;16)$ veut dire 8 km et 16 €, il faut le dire.

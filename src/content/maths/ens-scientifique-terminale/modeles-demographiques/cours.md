@@ -54,6 +54,20 @@ Le **modèle logistique** de Verhulst corrige cela : la croissance est presque e
 
 </div>
 
+
+## Exemple guidé
+
+Une population de 100 animaux croît de 10 % par an. Les ressources du milieu nourrissent 200 animaux la première année, puis 20 de plus chaque année. Quand la population dépassera-t-elle les ressources ?
+
+1. **Population** (modèle exponentiel) : $u_n = 100 \times 1{,}1^n$.
+2. **Ressources** (modèle linéaire) : $v_n = 200 + 20n$.
+3. **Tableur** : $u_{17} \approx 505$ et $v_{17} = 540$ ; $u_{18} \approx 556$ et $v_{18} = 560$ ; $u_{19} \approx 612$ et $v_{19} = 580$.
+4. **Conclusion** : <mark>la population dépasse les ressources au bout de 19 ans</mark>, alors qu'elle partait deux fois plus bas. C'est l'argument de Malthus.
+
+## La règle de 70
+
+Pour un taux de $t\,\%$ par an, le temps de doublement vaut environ $\frac{70}{t}$ années : 70 ans à 1 %, 35 ans à 2 %, 7 ans à 10 %. Il **ne dépend pas** de la population de départ.
+
 ## Retour au problème
 
 Avec Malthus : $u_n = 7{,}8 \times 1{,}01^n$, et 2100 correspond à $n = 80$.
@@ -65,3 +79,11 @@ $$
 <mark>Le modèle exponentiel prévoit plus de 17 milliards, contre 10 milliards environ pour l'ONU</mark> : le taux de croissance baisse déjà, la courbe réelle ressemble davantage au modèle logistique.
 
 Pour t'entraîner : [les exercices corrigés](/maths/ens-scientifique-terminale/modeles-demographiques/exercices/). La suite : [le modèle de Hardy-Weinberg](/maths/ens-scientifique-terminale/hardy-weinberg/cours/). Pour revoir les suites : [suites numériques](/maths/premiere/suites-numeriques/cours/).
+
+## Les pièges
+
+- **Prendre $q = 0{,}01$** pour une hausse de 1 % : le coefficient est $q = 1{,}01$.
+- **Croire que le temps de doublement dépend du départ** : 100 ou 1 million d'habitants, à 1 % par an, ils doublent en environ 70 ans.
+- **Prolonger un modèle exponentiel indéfiniment** : il devient irréaliste, c'est la raison d'être du modèle logistique.
+- **Se tromper de rang** : si $u_0$ correspond à 2020, l'année 2100 correspond à $n = 80$.
+- **Reconnaître un modèle sur deux valeurs seulement** : il faut plusieurs différences ou quotients.

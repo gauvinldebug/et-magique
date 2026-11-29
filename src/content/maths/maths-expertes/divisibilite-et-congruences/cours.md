@@ -67,6 +67,34 @@ On peut donc **remplacer un nombre par son reste** dans les sommes, les produits
 
 **Tableau de congruences** : pour étudier les restes de $x^2$ modulo 5, on teste les 5 restes possibles de $x$ : $0, 1, 2, 3, 4$ donnent $0, 1, 4, 4, 1$. Un carré n'est donc jamais congru à 2 ou 3 modulo 5.
 
+
+## Les critères de divisibilité, enfin expliqués
+
+Les congruences justifient les critères vus au collège.
+
+- Comme $10 \equiv 1\ [9]$, on a $10^k \equiv 1\ [9]$ pour tout $k$. Donc un nombre est congru à la **somme de ses chiffres** modulo 9 (et modulo 3, puisque $10 \equiv 1\ [3]$).
+- Comme $10 \equiv -1\ [11]$, un nombre est congru modulo 11 à la **somme alternée** de ses chiffres, en partant des unités : $1\,331 \equiv 1 - 3 + 3 - 1 = 0\ [11]$.
+
+## Résoudre une équation avec des congruences
+
+Pour résoudre $3x \equiv 2\ [7]$, on cherche un nombre qui « annule » le 3 : $3 \times 5 = 15 \equiv 1\ [7]$. On multiplie les deux membres par 5 :
+
+$$
+x \equiv 10 \equiv 3\ [7].
+$$
+
+Vérification : $3 \times 3 = 9 \equiv 2\ [7]$. Les solutions sont les entiers $x = 3 + 7k$, $k \in \mathbb{Z}$.
+
+## Exemple guidé
+
+Montre que, pour tout entier $n$, le nombre $n^3 - n$ est divisible par 3.
+
+1. **Idée** : un entier n'a que trois restes possibles modulo 3, donc on teste les trois cas.
+2. **Tableau** : si $n \equiv 0$, $n^3 - n \equiv 0 - 0 = 0$ ; si $n \equiv 1$, $n^3 - n \equiv 1 - 1 = 0$ ; si $n \equiv 2$, $n^3 - n \equiv 8 - 2 = 6 \equiv 0\ [3]$.
+3. **Conclusion** : <mark>dans tous les cas $n^3 - n \equiv 0\ [3]$, donc $3$ divise $n^3 - n$</mark>.
+
+On peut aussi le voir en factorisant : $n^3 - n = (n - 1)n(n + 1)$ est le produit de trois entiers consécutifs, dont l'un est forcément multiple de 3.
+
 ## Retour au problème
 
 On cherche le reste de $7^{2026}$ modulo 10. Les puissances de 7 tournent sur le cadran :
@@ -84,3 +112,11 @@ $$
 <mark>Le chiffre des unités de $7^{2026}$ est 9</mark>.
 
 La suite : [PGCD, Bézout et Gauss](/maths/maths-expertes/pgcd-bezout-gauss/cours/). Les bases (nombres premiers, critères de divisibilité) sont dans l'[arithmétique de 3e](/maths/3e/arithmetique/cours/).
+
+## Les pièges
+
+- **Un reste négatif** : $-17 = 5 \times (-4) + 3$, le reste est $3$, pas $-2$. Le reste est toujours entre $0$ et $b - 1$.
+- **Simplifier une congruence** : $2 \times 3 \equiv 2 \times 8\ [10]$ est vrai ($6 \equiv 16$), mais $3 \not\equiv 8\ [10]$.
+- **Réduire l'exposant modulo $n$** : on réduit la base, jamais l'exposant. $2^{10} = 1\,024 \equiv 2\ [7]$, alors que $2^3 = 8 \equiv 1\ [7]$.
+- **Oublier que tout entier divise 0** : $0 = 0 \times b$.
+- **Confondre $a \mid b$ et $\frac{a}{b}$** : « 3 divise 12 » s'écrit $3 \mid 12$.

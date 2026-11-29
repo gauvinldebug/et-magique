@@ -61,6 +61,18 @@ Une IA reproduit les **biais** de ses données : des données déséquilibrées 
 
 </div>
 
+
+## Exemple guidé
+
+On veut classer le point $X(2\,;2)$ avec la méthode des $k = 3$ plus proches voisins. Points d'entraînement : $A(1\,;1)$ et $B(2\,;1)$ sont rouges ; $C(4\,;3)$, $D(5\,;4)$ et $E(3\,;3)$ sont bleus.
+
+1. **Distances à $X$** : $XA = \sqrt{1 + 1} \approx 1{,}41$ ; $XB = \sqrt{0 + 1} = 1$ ; $XC = \sqrt{4 + 1} \approx 2{,}24$ ; $XD = \sqrt{9 + 4} \approx 3{,}61$ ; $XE = \sqrt{1 + 1} \approx 1{,}41$.
+2. **Les 3 plus proches** : $B$ (1), puis $A$ et $E$ ($1{,}41$).
+3. **Vote** : deux rouges ($A$, $B$) contre un bleu ($E$).
+4. **Conclusion** : <mark>$X$ est classé rouge</mark>.
+
+Avec $k = 5$, on prendrait tous les points : 3 bleus contre 2 rouges, et $X$ deviendrait bleu. **Le choix de $k$ change la décision** ; on le règle en testant sur des données mises de côté.
+
 ## Retour au problème
 
 Après apprentissage, le filtre utilise les poids $w_1 = 2$ (mot « gratuit », 0 ou 1), $w_2 = 0{,}5$ (nombre de liens), $w_3 = -3$ (expéditeur connu, 0 ou 1) et le seuil $1{,}5$.
@@ -72,3 +84,11 @@ Courriel d'un ami, avec 1 lien : $s = 0 + 0{,}5 - 3 = -2{,}5 < 1{,}5$, donc pas 
 <mark>Le neurone combine les indices par une somme pondérée et tranche avec un seuil</mark>. Le poids négatif de l'expéditeur connu traduit un indice de confiance.
 
 Pour t'entraîner : [les exercices corrigés](/maths/ens-scientifique-terminale/intelligence-artificielle/exercices/). Pour revoir les moyennes pondérées : [statistiques](/maths/seconde/statistiques/cours/). Pour programmer : [algorithmique et programmation](/maths/premiere/algorithmique/cours/).
+
+## Les pièges
+
+- **Évaluer l'IA sur ses données d'entraînement** : elle les connaît déjà, le taux d'erreur serait trompeur. On teste sur des données **jamais vues**.
+- **Choisir $k$ pair** avec deux classes : on risque l'égalité.
+- **Croire qu'une IA comprend** : elle repère des régularités dans les exemples, rien de plus.
+- **Croire qu'une IA est neutre** : elle reproduit les biais de ses données.
+- **Oublier la racine** dans la distance.

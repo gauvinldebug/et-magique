@@ -62,6 +62,29 @@ $$
 
 <div class="labo" data-labo="rectangles"></div>
 
+
+## Trouver une primitive
+
+On utilise le tableau à l'envers, terme par terme, grâce à la linéarité :
+
+- une primitive de $3x^2 - 4x + 5$ est $x^3 - 2x^2 + 5x$ ;
+- une primitive de $e^{-0{,}5x}$ est $\frac{1}{-0{,}5}e^{-0{,}5x} = -2e^{-0{,}5x}$ ;
+- une primitive de $\frac{2}{x}$ sur $]0\,;+\infty[$ est $2\ln x$.
+
+On **vérifie** toujours en dérivant : on doit retrouver la fonction de départ.
+
+Si l'on impose une condition, comme $F(0) = 3$, on choisit la constante : $F(x) = x^3 - 2x^2 + 5x + C$ avec $F(0) = C = 3$.
+
+## Exemple guidé
+
+Calcule l'aire du domaine compris entre les courbes de $f(x) = 4 - x^2$ et $g(x) = x + 2$, entre leurs points d'intersection.
+
+1. **Intersections** : $4 - x^2 = x + 2$, soit $x^2 + x - 2 = 0$, donc $x = -2$ ou $x = 1$.
+2. **Position** : en $x = 0$, $f(0) = 4 > g(0) = 2$, donc $f \ge g$ sur $[-2\,;1]$.
+3. **Différence** : $f(x) - g(x) = -x^2 - x + 2$, de primitive $H(x) = -\frac{x^3}{3} - \frac{x^2}{2} + 2x$.
+4. **Calcul** : $H(1) = -\frac{1}{3} - \frac{1}{2} + 2 = \frac{7}{6}$ et $H(-2) = \frac{8}{3} - 2 - 4 = -\frac{10}{3}$.
+5. **Conclusion** : <mark>l'aire vaut $\frac{7}{6} + \frac{10}{3} = \frac{27}{6} = 4{,}5$ unités d'aire</mark>.
+
 ## Retour au problème
 
 La vitesse s'annule en $t = 5$. Une primitive de $v$ est $D(t) = 20t - 2t^2$, donc
@@ -73,3 +96,11 @@ $$
 <mark>La voiture parcourt 50 mètres avant de s'arrêter</mark>. C'est l'aire du triangle sous la droite : $\frac{5 \times 20}{2} = 50$.
 
 La suite : les [lois de probabilité](/maths/maths-complementaires/lois-de-probabilite/cours/). Pour aller plus loin : l'[intégration de spécialité](/maths/terminale/integration/cours/).
+
+## Les pièges
+
+- **Oublier que l'intégrale d'une fonction négative est négative** : une aire, elle, est toujours positive.
+- **Calculer $F(a) - F(b)$** au lieu de $F(b) - F(a)$.
+- **Se tromper de primitive de $e^{ax}$** : on divise par $a$, on ne multiplie pas.
+- **Oublier de vérifier** une primitive en la dérivant.
+- **Confondre valeur moyenne et moyenne des bornes** : on divise l'intégrale par la longueur $b - a$.

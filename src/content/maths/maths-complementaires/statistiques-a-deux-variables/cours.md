@@ -61,6 +61,23 @@ Elle **passe par le point moyen** $G$. En pratique, la calculatrice donne $a$, $
 
 <div class="labo" data-labo="regression"></div>
 
+
+## Corrélation n'est pas causalité
+
+Un coefficient de corrélation proche de 1 montre que les deux variables **évoluent ensemble**, pas que l'une **cause** l'autre. Les ventes de glaces et les noyades augmentent toutes les deux en été : la cause commune est la chaleur, pas les glaces.
+
+Avant de conclure, on se demande toujours s'il existe un **facteur caché** qui expliquerait les deux variables.
+
+## Exemple guidé
+
+On relève le nombre de bactéries (en milliers) toutes les heures : 2 ; 3,1 ; 4,4 ; 6,6 ; 9,8 pour $x = 0, 1, 2, 3, 4$. Un ajustement affine convient-il ?
+
+1. **Observer** : les écarts augmentent (1,1 ; 1,3 ; 2,2 ; 3,2), le nuage se courbe vers le haut.
+2. **Changer de variable** : on calcule $z = \ln y$ : environ 0,69 ; 1,13 ; 1,48 ; 1,89 ; 2,28.
+3. **Ajuster** : la calculatrice donne $z \approx 0{,}40x + 0{,}71$, avec $r$ très proche de 1.
+4. **Revenir à $y$** : $y = e^{0{,}71}e^{0{,}40x} \approx 2{,}0 \times e^{0{,}40x}$.
+5. **Conclusion** : <mark>un modèle exponentiel est adapté, avec environ 2 000 bactéries au départ et une croissance de près de 50 % par heure</mark> ($e^{0{,}4} \approx 1{,}49$).
+
 ## Retour au problème
 
 $\bar{x} = 3$ et $\bar{y} = 17$. Les écarts donnent $\sum(x_i - \bar{x})(y_i - \bar{y}) = 10 + 2 + 0 + 3 + 8 = 23$ et $\sum(x_i - \bar{x})^2 = 10$.
@@ -70,3 +87,11 @@ Donc $a = 2{,}3$ et $b = 17 - 2{,}3 \times 3 = 10{,}1$ : la droite est $y = 2{,}
 <mark>On peut prévoir environ 28 500 abonnés l'année 8</mark>, à condition que la tendance se maintienne.
 
 Pour revoir les bases : les [statistiques de 2de](/maths/seconde/statistiques/cours/). Pour les modèles exponentiels : [exponentielle et logarithme](/maths/maths-complementaires/exponentielle-et-logarithme/cours/).
+
+## Les pièges
+
+- **Confondre corrélation et causalité.**
+- **Extrapoler trop loin** : un modèle valable sur 5 ans ne dit rien de fiable sur 50.
+- **Forcer un ajustement affine** sur un nuage courbé : on change de variable.
+- **Oublier que la droite passe par le point moyen** : c'est une vérification rapide.
+- **Arrondir $a$ et $b$ trop tôt** : les prévisions peuvent changer sensiblement.

@@ -65,6 +65,28 @@ Opérations : $(u + v)' = u' + v'$, $(ku)' = ku'$, $(uv)' = u'v + uv'$, $\left(\
 
 <div class="labo" data-labo="convexite"></div>
 
+
+## Étudier une fonction de A à Z
+
+Pour étudier une fonction, on suit toujours le même ordre :
+
+1. **Dériver** $f$ et **factoriser** $f'(x)$ autant que possible.
+2. **Étudier le signe** de $f'(x)$ dans un tableau, facteur par facteur.
+3. En déduire le **tableau de variations**, avec les valeurs des extremums.
+4. Si on demande la convexité : dériver encore, étudier le signe de $f''(x)$, repérer les points d'inflexion.
+
+Un **tableau de signes** évite les erreurs : une ligne par facteur, puis une ligne pour le produit.
+
+## Exemple guidé
+
+On donne $f(x) = x^3 - 6x^2 + 9x + 1$ sur $\mathbb{R}$. Étudie ses variations et sa convexité.
+
+1. **Dérivée** : $f'(x) = 3x^2 - 12x + 9 = 3(x^2 - 4x + 3) = 3(x - 1)(x - 3)$.
+2. **Signe** : $f'(x) > 0$ si $x < 1$ ou $x > 3$, et $f'(x) < 0$ entre 1 et 3.
+3. **Variations** : $f$ croît jusqu'à $f(1) = 5$ (maximum local), décroît jusqu'à $f(3) = 1$ (minimum local), puis croît.
+4. **Dérivée seconde** : $f''(x) = 6x - 12$, négative pour $x < 2$, positive pour $x > 2$.
+5. **Conclusion** : <mark>$f$ est concave sur $]-\infty\,;2]$, convexe sur $[2\,;+\infty[$, avec un point d'inflexion en $x = 2$, d'ordonnée $f(2) = 3$</mark>.
+
 ## Retour au problème
 
 La vitesse de propagation est $N'(t) = -3t^2 + 18t = 3t(6 - t)$, positive sur $[0\,;6]$ : $N$ est croissante.
@@ -74,3 +96,11 @@ $N''(t) = -6t + 18$ est positive avant 3 et négative après. $N$ est convexe su
 <mark>La vidéo se répand le plus vite au bout de 3 jours, à 27 000 vues par jour</mark>. Ensuite, elle continue de monter, mais de moins en moins vite.
 
 La suite : [exponentielle et logarithme](/maths/maths-complementaires/exponentielle-et-logarithme/cours/). Pour revoir les bases : la [dérivation de 1re](/maths/premiere/derivation/cours/).
+
+## Les pièges
+
+- **Confondre $f$ et $f'$** : c'est le signe de $f'$ qui donne les variations de $f$.
+- **Conclure à un extremum dès que $f'(a) = 0$** : il faut un **changement de signe** ($x^3$ en 0 n'a pas d'extremum).
+- **Oublier la dérivée de $e^{ax+b}$** : le facteur $a$ sort devant.
+- **Confondre convexe et croissante** : une fonction peut être convexe et décroissante, comme $e^{-x}$.
+- **Lire un point d'inflexion là où $f''$ s'annule sans changer de signe.**

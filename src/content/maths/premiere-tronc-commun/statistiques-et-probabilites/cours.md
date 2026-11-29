@@ -55,6 +55,24 @@ Si toutes les issues sont **équiprobables**, $P(A) = \dfrac{\text{nombre d'issu
 
 </div>
 
+
+## Du tableau à l'arbre
+
+Un tableau croisé et un arbre pondéré racontent la même chose. Les branches du **premier niveau** portent les fréquences marginales, celles du **second niveau** les fréquences conditionnelles. Avec le tableau du problème : la branche « Sport » porte $\frac{120}{200} = 0{,}6$, puis la branche « Instrument » qui en part porte $\frac{30}{120} = 0{,}25$.
+
+Les probabilités qui partent d'un même point ont toujours **pour somme 1**.
+
+## Exemple guidé
+
+Dans une boutique, $40\,\%$ des commandes sont passées en ligne. Parmi elles, $10\,\%$ sont renvoyées. Parmi les commandes en magasin, $5\,\%$ sont renvoyées. On choisit une commande au hasard.
+
+1. **Événements** : $L$ « commande en ligne » et $R$ « commande renvoyée ». On a $P(L) = 0{,}4$, $P_L(R) = 0{,}1$ et $P_{\bar{L}}(R) = 0{,}05$.
+2. **Arbre** : les branches $L$ et $\bar{L}$ portent $0{,}4$ et $0{,}6$ ; de chacune partent $R$ et $\bar{R}$.
+3. **Chemins vers $R$** : $P(L \cap R) = 0{,}4 \times 0{,}1 = 0{,}04$ et $P(\bar{L} \cap R) = 0{,}6 \times 0{,}05 = 0{,}03$.
+4. **Probabilité totale** : $P(R) = 0{,}04 + 0{,}03 = 0{,}07$.
+5. **Question inverse** : parmi les commandes renvoyées, la part de commandes en ligne est $P_R(L) = \dfrac{0{,}04}{0{,}07} \approx 0{,}57$.
+6. **Conclusion** : <mark>$7\,\%$ des commandes sont renvoyées, et plus de la moitié des renvois viennent du site, alors qu'il ne fait que $40\,\%$ des ventes</mark>.
+
 ## Retour au problème
 
 On compare les fréquences conditionnelles, chacune dans sa ligne :
@@ -65,3 +83,11 @@ On compare les fréquences conditionnelles, chacune dans sa ligne :
 <mark>Dans ce lycée, les sportifs jouent nettement moins souvent d'un instrument</mark>. Attention : cela ne prouve pas que le sport en soit la **cause** (le temps libre peut jouer).
 
 Pour revoir les bases : les [probabilités de 2de](/maths/seconde/probabilites/cours/). Pour aller plus loin : les [probabilités conditionnelles de spécialité](/maths/premiere/probabilites-conditionnelles/cours/).
+
+## Les pièges
+
+- **Confondre $P_A(B)$ et $P_B(A)$** : « parmi les sportifs, ceux qui jouent » n'est pas « parmi ceux qui jouent, les sportifs ».
+- **Diviser par l'effectif total** pour une fréquence conditionnelle : on divise par l'effectif du **groupe** choisi.
+- **Additionner le long d'un chemin** : sur un chemin, on **multiplie** ; on additionne seulement les chemins entre eux.
+- **Oublier une branche** : les branches issues d'un même point doivent faire 1.
+- **Conclure à une cause** : une différence de fréquences montre un lien, pas une cause.

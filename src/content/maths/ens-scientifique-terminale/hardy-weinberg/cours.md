@@ -63,6 +63,25 @@ Dans la réalité, si les fréquences observées s'écartent du modèle, c'est l
 
 </div>
 
+
+## Calculer les fréquences alléliques à partir d'effectifs
+
+Chaque individu porte **deux** allèles. Dans une population de $N$ individus, il y a $2N$ allèles. Un AA apporte deux A, un Aa en apporte un :
+
+$$
+p = \frac{2 \times n_\text{AA} + n_\text{Aa}}{2N}.
+$$
+
+## Exemple guidé
+
+Une population de 1 000 individus compte 400 AA, 400 Aa et 200 aa. Est-elle à l'équilibre de Hardy-Weinberg ?
+
+1. **Fréquence de A** : $p = \dfrac{2 \times 400 + 400}{2\,000} = \dfrac{1\,200}{2\,000} = 0{,}6$, donc $q = 0{,}4$.
+2. **Effectifs attendus** : $p^2 = 0{,}36$, $2pq = 0{,}48$, $q^2 = 0{,}16$, soit 360 AA, 480 Aa et 160 aa.
+3. **Comparaison** : on observe 400 AA, 400 Aa, 200 aa. Il y a **moins d'hétérozygotes** que prévu.
+4. **Interprétation** : les unions ne se font sans doute pas au hasard, par exemple entre apparentés.
+5. **Conclusion** : <mark>la population n'est pas à l'équilibre de Hardy-Weinberg : une des conditions du modèle n'est pas remplie</mark>.
+
 ## Retour au problème
 
 $q^2 = \frac{1}{4\,000} = 0{,}00025$, donc $q = \sqrt{0{,}00025} \approx 0{,}0158$ et $p \approx 0{,}9842$.
@@ -74,3 +93,11 @@ $$
 <mark>Environ 3 % de la population, soit une personne sur 32, est porteuse saine</mark>.
 
 Pour t'entraîner : [les exercices corrigés](/maths/ens-scientifique-terminale/hardy-weinberg/exercices/). La suite : [estimer une population](/maths/ens-scientifique-terminale/estimer-une-population/cours/). Pour revoir les arbres : [probabilités conditionnelles](/maths/premiere/probabilites-conditionnelles/cours/).
+
+## Les pièges
+
+- **Prendre $q = \frac{1}{4\,000}$** : c'est $q^2$ qui vaut $\frac{1}{4\,000}$, il faut prendre la racine.
+- **Écrire $p^2 + q^2 = 1$** : c'est $p^2 + 2pq + q^2 = 1$.
+- **Compter un allèle par individu** : chaque individu en porte deux, on divise par $2N$.
+- **Croire que l'équilibre impose $p = q = 0{,}5$** : n'importe quelles fréquences peuvent rester stables.
+- **Calculer les porteurs sains avec $pq$** : c'est $2pq$ (Aa et aA).

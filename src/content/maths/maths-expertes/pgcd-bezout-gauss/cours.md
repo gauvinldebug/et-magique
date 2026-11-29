@@ -79,6 +79,24 @@ Un entier $p \ge 2$ est **premier** s'il a exactement deux diviseurs, 1 et $p$. 
 
 Exemple : $3^6 \equiv 1\ [7]$, donc les puissances de 3 modulo 7 tournent avec une période qui divise 6.
 
+
+## Inverse modulo n
+
+Grâce à Bézout, si $\text{PGCD}(a\,;n) = 1$, il existe $u$ et $v$ avec $au + nv = 1$, donc $au \equiv 1\ [n]$ : $u$ est un **inverse de $a$ modulo $n$**.
+
+Avec $7 \times 5 - 2 \times 17 = 1$ (trouvé plus haut), on lit $7 \times 5 \equiv 1\ [17]$ : l'inverse de 7 modulo 17 est 5. C'est ce qui permet de résoudre $7x \equiv 3\ [17]$ : $x \equiv 15\ [17]$, et de **déchiffrer** un codage affine.
+
+## Exemple guidé
+
+Résous dans $\mathbb{Z}^2$ l'équation $5x - 3y = 2$.
+
+1. **Solution particulière** : $(1\,;1)$ convient, car $5 - 3 = 2$.
+2. **Soustraction** : $5x - 3y = 5 \times 1 - 3 \times 1$ donne $5(x - 1) = 3(y - 1)$.
+3. **Gauss** : $3$ divise $5(x - 1)$ et $\text{PGCD}(3\,;5) = 1$, donc $3$ divise $x - 1$ : $x = 1 + 3k$ avec $k \in \mathbb{Z}$.
+4. **On remplace** : $5 \times 3k = 3(y - 1)$, donc $y = 1 + 5k$.
+5. **Réciproque** : $5(1 + 3k) - 3(1 + 5k) = 5 + 15k - 3 - 15k = 2$, ça marche pour tout $k$.
+6. **Conclusion** : <mark>les solutions sont les couples $(1 + 3k\,;1 + 5k)$, $k \in \mathbb{Z}$</mark>.
+
 ## Retour au problème
 
 On applique Euclide à 126 et 90 :
@@ -90,3 +108,11 @@ $$
 Le dernier reste non nul est 18. <mark>Les plus grands carreaux mesurent 18 cm de côté</mark> : il en faut $7 \times 5 = 35$.
 
 La suite : les [matrices](/maths/maths-expertes/matrices/cours/). Pour revoir les restes et les congruences : [divisibilité et congruences](/maths/maths-expertes/divisibilite-et-congruences/cours/).
+
+## Les pièges
+
+- **Appliquer Gauss sans vérifier « premiers entre eux »** : $6$ divise $4 \times 3$, mais ni $4$ ni $3$.
+- **Confondre « premiers entre eux » et « premiers »** : $8$ et $9$ ne sont pas premiers, mais ils sont premiers entre eux.
+- **Croire que $u$ et $v$ sont uniques** : $(7\,;-2)$ et $(-10\,;3)$ conviennent tous les deux pour $5u + 17v = 1$.
+- **Utiliser Fermat avec $p$ non premier, ou avec $p \mid a$.**
+- **Oublier la réciproque** dans une équation diophantienne : on a trouvé des solutions possibles, il faut vérifier qu'elles marchent.

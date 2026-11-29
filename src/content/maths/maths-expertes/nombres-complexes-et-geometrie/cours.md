@@ -73,6 +73,41 @@ Exemple : les racines cubiques de l'unité sont $1$, $j = e^{2i\pi/3}$ et $j^2$,
 - **Angle orienté** : $(\overrightarrow{AB}, \overrightarrow{AC}) = \arg\left(\dfrac{z_C - z_A}{z_B - z_A}\right)$.
 - $\dfrac{z_C - z_A}{z_B - z_A}$ réel $\iff A$, $B$, $C$ alignés ; imaginaire pur $\iff (AB) \perp (AC)$.
 
+
+## Formules d'Euler
+
+<div class="encadre">
+
+Pour tout réel $\theta$ :
+
+$$
+\cos\theta = \frac{e^{i\theta} + e^{-i\theta}}{2} \qquad \sin\theta = \frac{e^{i\theta} - e^{-i\theta}}{2i}.
+$$
+
+</div>
+
+Elles servent à **linéariser**, c'est-à-dire à transformer une puissance de $\cos$ ou de $\sin$ en somme de $\cos(k\theta)$. Par exemple :
+
+$$
+\cos^2\theta = \left(\frac{e^{i\theta} + e^{-i\theta}}{2}\right)^2 = \frac{e^{2i\theta} + 2 + e^{-2i\theta}}{4} = \frac{1 + \cos(2\theta)}{2}.
+$$
+
+## Multiplier, c'est tourner
+
+Multiplier par $e^{i\theta}$ fait **tourner** le point d'un angle $\theta$ autour de $O$, sans changer sa distance à $O$. Multiplier par $i = e^{i\pi/2}$ fait un quart de tour direct.
+
+Plus généralement, si $\dfrac{z_C - z_A}{z_B - z_A} = e^{i\theta}$, alors $C$ est l'image de $B$ par la rotation de centre $A$ et d'angle $\theta$ : $AC = AB$ et $(\overrightarrow{AB}, \overrightarrow{AC}) = \theta$.
+
+## Exemple guidé
+
+Dans le plan complexe, on place $A(1)$, $B(3 + i)$ et $C(2i)$. Quelle est la nature du triangle $ABC$ ?
+
+1. **Vecteurs** : $z_B - z_A = 2 + i$ et $z_C - z_A = -1 + 2i$.
+2. **Quotient** : $\dfrac{-1 + 2i}{2 + i} = \dfrac{(-1 + 2i)(2 - i)}{(2 + i)(2 - i)} = \dfrac{-2 + i + 4i - 2i^2}{5} = \dfrac{5i}{5} = i$.
+3. **Module** : $|i| = 1$, donc $AC = AB$.
+4. **Argument** : $\arg(i) = \dfrac{\pi}{2}$, donc $(\overrightarrow{AB}, \overrightarrow{AC}) = \dfrac{\pi}{2}$.
+5. **Conclusion** : <mark>$ABC$ est rectangle et isocèle en $A$</mark>. $C$ est l'image de $B$ par le quart de tour de centre $A$.
+
 ## Retour au problème
 
 $1 + i = \sqrt{2}\,e^{i\pi/4}$. Avec Moivre :
@@ -82,3 +117,11 @@ $$
 $$
 
 <mark>$(1 + i)^{10} = 32i$</mark> : on zoome 10 fois par $\sqrt{2}$, et on tourne 10 fois de 45°, soit 450°, c'est-à-dire un quart de tour.
+
+## Les pièges
+
+- **Donner un argument sans le « modulo $2\pi$ »** : $\frac{\pi}{3}$ et $\frac{7\pi}{3}$ sont le même argument.
+- **Chercher l'argument de 0** : il n'existe pas.
+- **Trouver $\theta$ avec le cosinus seul** : $\cos\theta = \frac{1}{2}$ donne $\frac{\pi}{3}$ **ou** $-\frac{\pi}{3}$, c'est le signe du sinus qui tranche.
+- **Écrire $|z + z'| = |z| + |z'|$** : c'est faux en général ($|1 + (-1)| = 0$). Le module se comporte bien avec le **produit**, pas avec la somme.
+- **Inverser l'ordre dans le quotient** : $\frac{z_C - z_A}{z_B - z_A}$ donne l'angle $(\overrightarrow{AB}, \overrightarrow{AC})$, pas l'inverse.

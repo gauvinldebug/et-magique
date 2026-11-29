@@ -60,6 +60,17 @@ Sur une sphère, le plus court chemin entre deux points est un arc de **grand ce
 
 </div>
 
+
+## Exemple guidé
+
+Deux villes sont sur le même méridien, aux latitudes $48°$ N et $42°$ N. Quelle distance les sépare ? Quelle est la longueur du parallèle $45°$ N ?
+
+1. **Angle au centre** : les deux villes sont du même côté de l'équateur, l'écart vaut $48 - 42 = 6°$.
+2. **Circonférence** : $2\pi R = 2\pi \times 6\,371 \approx 40\,030$ km.
+3. **Arc** : $L = \dfrac{6}{360} \times 40\,030 \approx 667$ km.
+4. **Parallèle** : son rayon est $r = R\cos 45° \approx 6\,371 \times 0{,}707 \approx 4\,505$ km, d'où une longueur $2\pi r \approx 28\,300$ km.
+5. **Conclusion** : <mark>les deux villes sont à environ 667 km, et le parallèle $45°$ N mesure environ 28 300 km, bien moins que l'équateur</mark>.
+
 ## Retour au problème
 
 L'angle $7{,}2°$ représente $\frac{7{,}2}{360} = \frac{1}{50}$ du tour complet. L'arc de 800 km est donc $\frac{1}{50}$ de la circonférence :
@@ -71,3 +82,11 @@ $$
 <mark>Ératosthène obtient une circonférence d'environ 40 000 km</mark>, très proche de la valeur actuelle (environ 40 030 km au niveau des pôles).
 
 Pour t'entraîner : [les exercices corrigés](/maths/ens-scientifique-premiere/mesurer-la-terre/exercices/). La suite : [le Soleil et l'énergie reçue](/maths/ens-scientifique-premiere/le-soleil-et-l-energie-recue/cours/). Pour revoir la trigonométrie : [trigonométrie de 3e](/maths/3e/trigonometrie/cours/).
+
+## Les pièges
+
+- **Soustraire des latitudes de part et d'autre de l'équateur** : entre $30°$ N et $10°$ S, l'écart est $30 + 10 = 40°$.
+- **Écrire $r = R\sin\lambda$** pour un parallèle : c'est $R\cos\lambda$ (à l'équateur, $\lambda = 0$ et $r = R$).
+- **Suivre un parallèle pour le plus court chemin** : un parallèle n'est pas un grand cercle (sauf l'équateur).
+- **Mettre la calculatrice en radians** alors que les angles sont en degrés.
+- **Confondre rayon et diamètre** : la longueur du tour est $2\pi R$.
