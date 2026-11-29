@@ -6,6 +6,7 @@ import { programmeNiveau } from '../lib/contenu';
 import { existe } from '../lib/fichiers';
 import type { ChapitreProps } from '../lib/routes';
 import { nomDans } from '../data/site';
+import { AFFICHES } from '../data/affiches';
 
 type Onglet = 'video' | 'cours' | 'exercices' | 'qcm' | 'flashcards';
 interface Props extends ChapitreProps { onglet: Onglet; titrePage?: string }
@@ -59,17 +60,33 @@ const graphe: object[] = [
 ];
 const v = chapitre.data.video;
 if (onglet === 'video' && v.youtube && v.date) graphe.push({ '@type': 'VideoObject', name: chapitre.data.titre, description: chapitre.data.description, thumbnailUrl: `https://i.ytimg.com/vi/${v.youtube}/maxresdefault.jpg`, uploadDate: String(v.date), embedUrl: `https://www.youtube.com/embed/${v.youtube}`, contentUrl: `https://www.youtube.com/watch?v=${v.youtube}`, inLanguage: 'fr-FR' });
+// Le bandeau du chapitre : l'aplat et la forme de la matière (charte Affiche).
+const aff = AFFICHES[matiere.slug] ?? { fond: 'var(--ink)', txt: '#fff', forme: '' };
+const duree = chapitre.data.video?.duree;
+const infos = [duree && `${duree} de vidéo`, exercices.length && `${exercices.length} exercices corrigés`, qcm.length && `QCM de ${qcm.length} questions`].filter(Boolean) as string[];
 const ld = { '@context': 'https://schema.org', '@graph': graphe };
 ---
 <Base titre={titre} description={chapitre.data.description} matiere={matiere.slug} niveau={niveau.slug}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   <div class="page-feuille cahier">
+    <header class="c-tete no-print" data-scroll style={`--fond:${aff.fond};--txt:${aff.txt};--num:${aff.txt === '#fff' ? '#F2E94E' : aff.txt}`}>
+      <svg class="c-deco" viewBox="0 0 1200 300" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+        <circle class="f-rond" cx="1080" cy="40" r="170" fill="currentColor" opacity=".12" style="--d:0" />
+        <polygon class="f-tri" points="760,320 860,170 960,320" fill="currentColor" opacity=".14" style="--d:2" />
+        <rect class="f-carre" x="1110" y="215" width="56" height="56" fill="#1A1A40" style="--d:3" />
+      </svg>
+      {aff.forme && <span class="c-forme" aria-hidden="true"><Fragment set:html={aff.forme} /></span>}
+      <div class="c-tete-in">
+        <p class="c-fil"><a href={`/${matiere.slug}/`}>{matiere.nom}</a> › <a href={`/${matiere.slug}/${niveau.slug}/`}>{niveau.nom}</a>{rang >= 0 && <> › <span>Chapitre {rang + 1}</span></>}</p>
+        <div class="c-titre">
+          {rang >= 0 && <span class="c-num" aria-hidden="true">{String(rang + 1).padStart(2, '0')}</span>}
+          <h1 data-pagefind-meta="title">{chapitre.data.titre}</h1>
+        </div>
+        {infos.length > 0 && <p class="c-infos">{infos.map((t) => <span>{t}</span>)}</p>}
+      </div>
+    </header>
     <div class="feuille">
       <EnteteImpression niveau={niveau.slug} niveauNom={matiere.slug === 'maths' ? niveau.nom : `${matiere.nom} · ${niveau.nom}`} matiere={matiere.slug} type={{ video: 'Cours', cours: 'Cours', exercices: 'Exercices corrigés', qcm: 'QCM', flashcards: 'Flashcards' }[onglet]} titre={chapitre.data.titre} adresse={`astrolabcours.fr${base}/`} />
-      <header class="c-tete no-print">
-        <p class="c-fil"><a href={`/${matiere.slug}/`}>{matiere.nom}</a> › <a href={`/${matiere.slug}/${niveau.slug}/`}>{niveau.nom}</a>{rang >= 0 && <> › Chapitre {rang + 1}</>}</p>
-        <h1 data-pagefind-meta="title">{chapitre.data.titre}</h1>
-      </header>
       <nav class="c-onglets no-print" aria-label="Parties du chapitre">
         <div class="b-chips">
           {onglets.map((o) => (

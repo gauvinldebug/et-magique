@@ -1,0 +1,25 @@
+exercices:
+- titre: L'énigme de Machaut
+  difficulte: 1
+  type: application
+  enonce: Que signifie le titre *Ma fin est mon commencement* dans l'écriture de la pièce ?
+  indice: Lire à l'envers.
+  etapes:
+  - type: calcul
+    titre: Réponse
+    texte: 'Une voix est la lecture à rebours de l''autre : la fin de l''une est le début de l''autre.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Écriture rétrograde, construction en miroir.</mark>
+- titre: Image et son
+  difficulte: 2
+  type: methode
+  enonce: En quoi la forme en cercle de la partition de Cordier éclaire-t-elle ce qu'on entend ?
+  indice: Canon.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Le cercle n''a ni début ni fin : il représente un canon où la même ligne revient et se superpose sans arrêt.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le graphisme montre le fonctionnement musical.</mark>

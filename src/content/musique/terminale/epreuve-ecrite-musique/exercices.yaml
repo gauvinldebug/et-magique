@@ -1,0 +1,25 @@
+exercices:
+- titre: Organiser l'écoute
+  difficulte: 1
+  type: methode
+  enonce: Tu as quatre diffusions d'un extrait. Que cherches-tu à chacune ?
+  indice: Une couche par écoute.
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: '1 : le plan et le minutage. 2 : l''effectif et les timbres. 3 : le langage (mode, rythme, texture). 4 : vérifier.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une couche différente à chaque écoute.</mark>
+- titre: Construire une comparaison
+  difficulte: 2
+  type: methode
+  enonce: 'Entrée proposée : « le traitement de la voix ». Comment organises-tu le paragraphe ?'
+  indice: Ressemblances puis différences.
+  etapes:
+  - type: methode
+    titre: Paragraphe
+    texte: Idée générale, puis ressemblances (registre, rapport au texte), puis différences (timbre, ornements, place dans l'effectif), avec minutages.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un paragraphe par entrée, qui compare vraiment.</mark>

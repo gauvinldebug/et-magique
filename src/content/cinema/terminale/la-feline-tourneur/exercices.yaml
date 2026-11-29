@@ -1,0 +1,25 @@
+exercices:
+- titre: Expliquer la suggestion
+  difficulte: 2
+  type: methode
+  enonce: Comment la scène de la piscine fait-elle peur sans montrer la panthère ?
+  indice: Lumière, son, cadre.
+  etapes:
+  - type: methode
+    titre: Éléments
+    texte: Ombres et reflets mouvants, grognement hors champ, Alice isolée dans le cadre.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le film fait travailler l''imagination : l''ombre et le son suggèrent une menace que le spectateur complète.</mark>'
+- titre: Transferts culturels
+  difficulte: 3
+  type: methode
+  enonce: En quoi *La Féline* illustre-t-elle des transferts culturels ?
+  indice: Origine du réalisateur, du style, de la légende.
+  etapes:
+  - type: methode
+    titre: Pistes
+    texte: Réalisateur français à Hollywood, ombre expressionniste allemande, légende serbe, psychanalyse européenne.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Des codes européens sont importés et transformés dans un film de studio américain.</mark>
