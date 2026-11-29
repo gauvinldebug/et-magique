@@ -1,0 +1,37 @@
+questions:
+- question: La responsabilité civile a pour but de…
+  choix:
+  - réparer un dommage
+  - punir une infraction
+  - fixer un prix
+  - conclure un contrat
+  bonne: 0
+  explication: Réparation.
+  revoir: cours
+- question: L'article 1240 du Code civil fonde la responsabilité…
+  choix:
+  - délictuelle
+  - contractuelle
+  - pénale
+  - administrative
+  bonne: 0
+  explication: Hors contrat.
+  revoir: cours
+- question: Servir des aliments sains relève d'une obligation…
+  choix:
+  - de résultat
+  - de moyens
+  - morale seulement
+  - facultative
+  bonne: 0
+  explication: La victime n'a pas à prouver de faute.
+  revoir: cours
+- question: La force majeure est un événement…
+  choix:
+  - imprévisible et dont on ne peut éviter les effets
+  - toujours prévisible
+  - causé par l'hôtelier
+  - sans conséquence
+  bonne: 0
+  explication: Cause étrangère.
+  revoir: cours

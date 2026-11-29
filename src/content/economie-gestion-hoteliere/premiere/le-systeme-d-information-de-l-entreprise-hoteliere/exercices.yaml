@@ -1,0 +1,58 @@
+exercices:
+- titre: Front ou back office
+  difficulte: 1
+  type: application
+  enonce: 'Classe : réceptionniste, plongeur, concierge, comptable, maître d''hôtel, gouvernante.'
+  indice: Contact direct avec le client ?
+  etapes:
+  - type: methode
+    titre: Front office
+    texte: Réceptionniste, concierge, maître d'hôtel.
+  - type: methode
+    titre: Back office
+    texte: Plongeur, comptable, gouvernante.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Front : réceptionniste, concierge, maître d''hôtel ; back : plongeur, comptable, gouvernante.</mark>'
+- titre: Qualité de l'information
+  difficulte: 2
+  type: methode
+  enonce: La cuisine reçoit à 9 h 30 la liste des clients allergiques pour le petit-déjeuner servi depuis 7 h. Quelle qualité manque ?
+  indice: Le moment.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: L'information est juste mais arrive trop tard pour être utile.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle n'est pas disponible à temps.</mark>
+- titre: Appliquer le yield
+  difficulte: 2
+  type: bac
+  enonce: Un hôtel apprend qu'un grand salon professionnel aura lieu en ville dans trois mois. Les réservations pour ces dates arrivent déjà vite. Que recommander, et à partir de quelles informations ?
+  indice: Demande prévue.
+  etapes:
+  - type: methode
+    titre: Informations
+    texte: Historique des salons précédents, rythme actuel des réservations, prix des concurrents.
+  - type: methode
+    titre: Décision
+    texte: Relever progressivement les prix, limiter les tarifs promotionnels et les séjours d'une seule nuit si la demande est forte.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Hausse maîtrisée des prix pour maximiser le RevPAR, fondée sur les données du SI.</mark>
+- titre: Vendue deux fois
+  difficulte: 2
+  type: piege
+  enonce: Une même chambre a été vendue sur deux plateformes pour la même nuit. Le directeur accuse « le logiciel ». Quelle est la vraie cause probable ?
+  indice: Organisation du SI.
+  etapes:
+  - type: methode
+    titre: Outil
+    texte: Sans gestionnaire de canaux, ou mal paramétré, les disponibilités ne sont pas synchronisées.
+  - type: methode
+    titre: Procédure
+    texte: Une mise à jour manuelle oubliée suffit à créer la surréservation.
+  - type: conc
+    titre: Correction
+    texte: <mark>Un défaut d'organisation du SI (outil et procédure), pas seulement « le logiciel ».</mark>

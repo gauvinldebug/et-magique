@@ -1,0 +1,64 @@
+exercices:
+- titre: Contractuelle ou délictuelle ?
+  difficulte: 1
+  type: application
+  enonce: a) Un client du restaurant se casse une dent sur un noyau oublié dans une tarte aux cerises dénoyautées. b) Un passant est blessé par un parasol de la terrasse emporté par le vent.
+  indice: Y a-t-il un contrat entre l'établissement et la victime ?
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Le client a un contrat de restauration : contractuelle.'
+  - type: methode
+    titre: b
+    texte: 'Le passant n''est pas client : délictuelle.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) contractuelle ; b) délictuelle.</mark>
+- titre: Les trois conditions
+  difficulte: 2
+  type: methode
+  enonce: Un serveur renverse une sauce sur la veste d'un client, qui doit la faire nettoyer pour 25 €. Vérifie les trois conditions.
+  indice: Dommage, fait, lien.
+  etapes:
+  - type: methode
+    titre: Dommage
+    texte: 'Matériel : 25 € de nettoyage.'
+  - type: methode
+    titre: Fait générateur
+    texte: Maladresse du serveur, dont le restaurant répond.
+  - type: methode
+    titre: Lien
+    texte: La tache vient directement de la sauce renversée.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les trois conditions sont réunies : le restaurant rembourse les 25 €.</mark>'
+- titre: Partage de responsabilité
+  difficulte: 2
+  type: bac
+  enonce: Un client ivre escalade la rambarde de la terrasse et chute. La rambarde était conforme. L'hôtel est-il responsable ?
+  indice: Faute de la victime, obligation de moyens.
+  etapes:
+  - type: methode
+    titre: Obligation
+    texte: 'L''hôtel doit une obligation de moyens : rambarde conforme, il a pris les précautions.'
+  - type: methode
+    titre: Victime
+    texte: Le client a commis une faute en escaladant.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La faute de la victime peut écarter la responsabilité de l'hôtel, qui avait pris les précautions nécessaires.</mark>
+- titre: Responsabilité ou punition
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève affirme : « Si le restaurant paie des dommages et intérêts au client intoxiqué, il ne peut plus être poursuivi par la justice. » Vrai ?'
+  indice: Civil et pénal.
+  etapes:
+  - type: methode
+    titre: Civil
+    texte: Les dommages et intérêts réparent le préjudice du client.
+  - type: methode
+    titre: Pénal
+    texte: Le non-respect des règles d'hygiène est une infraction que l'État peut sanctionner.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Faux : responsabilités civile et pénale peuvent se cumuler.</mark>'

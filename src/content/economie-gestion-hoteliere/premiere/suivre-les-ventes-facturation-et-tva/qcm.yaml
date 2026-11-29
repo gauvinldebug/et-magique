@@ -1,0 +1,37 @@
+questions:
+- question: L'hébergement hôtelier est soumis à une TVA de…
+  choix:
+  - 10 %
+  - 5,5 %
+  - 20 %
+  - 0 %
+  bonne: 0
+  explication: Taux intermédiaire.
+  revoir: cours
+- question: La main courante enregistre…
+  choix:
+  - les consommations de chaque chambre jour par jour
+  - les salaires
+  - les stocks
+  - les factures des fournisseurs
+  bonne: 0
+  explication: Suivi client.
+  revoir: cours
+- question: Le HT d'un montant de 220 € TTC à 10 % est…
+  choix:
+  - 200 €
+  - 198 €
+  - 242 €
+  - 210 €
+  bonne: 0
+  explication: 220 ÷ 1,10.
+  revoir: cours
+- question: La taxe de séjour…
+  choix:
+  - n'entre pas dans le chiffre d'affaires
+  - est une TVA
+  - est payée par l'hôtelier sur ses bénéfices
+  - est facultative pour le client
+  bonne: 0
+  explication: Collectée pour la commune.
+  revoir: cours

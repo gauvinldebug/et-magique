@@ -1,0 +1,37 @@
+questions:
+- question: Une donnée personnelle permet…
+  choix:
+  - d'identifier une personne
+  - de calculer un prix
+  - de classer un hôtel
+  - de réserver une table
+  bonne: 0
+  explication: Définition.
+  revoir: cours
+- question: En France, le respect du RGPD est contrôlé par…
+  choix:
+  - la CNIL
+  - l'Insee
+  - la BCE
+  - le tribunal de commerce
+  bonne: 0
+  explication: Autorité de contrôle.
+  revoir: cours
+- question: Une plateforme de réservation se rémunère surtout par…
+  choix:
+  - une commission sur chaque vente
+  - un abonnement payé par le client
+  - la taxe de séjour
+  - la TVA
+  bonne: 0
+  explication: Modèle économique.
+  revoir: cours
+- question: L'e-réputation est formée…
+  choix:
+  - de ce que l'entreprise publie et de ce que l'on publie sur elle
+  - uniquement de son site
+  - uniquement de sa publicité payante
+  - de ses comptes annuels
+  bonne: 0
+  explication: Identité numérique.
+  revoir: cours

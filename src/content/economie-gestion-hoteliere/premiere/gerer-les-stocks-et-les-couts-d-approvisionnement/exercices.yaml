@@ -1,0 +1,61 @@
+exercices:
+- titre: Stock d'alerte
+  difficulte: 1
+  type: application
+  enonce: Consommation de 12 bouteilles d'eau par jour, délai de 5 jours, sécurité de 24 bouteilles. Calcule le stock d'alerte.
+  indice: Minimum + sécurité.
+  etapes:
+  - type: calcul
+    titre: Minimum
+    texte: 12 × 5 = 60.
+  - type: calcul
+    titre: Alerte
+    texte: 60 + 24 = 84.
+  - type: conc
+    titre: Réponse
+    texte: <mark>On commande quand il reste 84 bouteilles.</mark>
+- titre: Réductions en cascade
+  difficulte: 2
+  type: methode
+  enonce: Achat brut de 800 € HT, remise 10 %, rabais 5 %. Calcule le net commercial.
+  indice: Appliquer successivement.
+  etapes:
+  - type: calcul
+    titre: Remise
+    texte: 800 × 0,90 = 720 €.
+  - type: calcul
+    titre: Rabais
+    texte: 720 × 0,95 = 684 €.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Net commercial : 684 € HT.</mark>'
+- titre: Nommer les coûts
+  difficulte: 2
+  type: bac
+  enonce: 'Un samedi, le restaurant n''a plus de saumon : il retire le plat de la carte et un client part. Le lundi, 4 kg de saumon commandé en urgence chez un concurrent du fournisseur arrivent abîmés. Identifie les coûts.'
+  indice: Rupture, non-qualité.
+  etapes:
+  - type: methode
+    titre: Samedi
+    texte: 'Vente perdue et client déçu : coût de rupture.'
+  - type: methode
+    titre: Lundi
+    texte: 'Produit abîmé, à jeter ou à retourner : coût de non-qualité.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Coût de rupture puis coût de non-qualité.</mark>
+- titre: 7 % de réduction ?
+  difficulte: 2
+  type: piege
+  enonce: Un élève calcule le net d'une facture de 1 000 € avec une remise de 4 % puis un rabais de 3 % en retirant 7 %. Il trouve 930 €. Corrige.
+  indice: Cascade.
+  etapes:
+  - type: calcul
+    titre: Remise
+    texte: 1 000 × 0,96 = 960 €.
+  - type: calcul
+    titre: Rabais
+    texte: 960 × 0,97 = 931,20 €.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le net commercial est de 931,20 €, pas 930 €.</mark>

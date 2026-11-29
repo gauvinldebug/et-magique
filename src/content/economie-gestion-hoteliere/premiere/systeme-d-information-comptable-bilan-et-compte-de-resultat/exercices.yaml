@@ -1,0 +1,70 @@
+exercices:
+- titre: Bilan ou résultat ?
+  difficulte: 1
+  type: application
+  enonce: 'Où se trouvent : le four de cuisine, les salaires du mois, l''emprunt bancaire, les ventes d''hébergement, le stock de vins ?'
+  indice: Ce qu'on possède ou doit / ce qu'on consomme ou vend.
+  etapes:
+  - type: methode
+    titre: Bilan
+    texte: Four (actif immobilisé), emprunt (dettes), stock de vins (actif circulant).
+  - type: methode
+    titre: Compte de résultat
+    texte: Salaires (charges), ventes d'hébergement (produits).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Bilan : four, emprunt, stock ; compte de résultat : salaires, ventes.</mark>'
+- titre: Calculer un résultat
+  difficulte: 2
+  type: methode
+  enonce: 'Produits de l''année : hébergement 380 000 €, restauration 150 000 €. Charges : 495 000 €. Calcule le résultat.'
+  indice: Produits − charges.
+  etapes:
+  - type: calcul
+    titre: Produits
+    texte: 380 000 + 150 000 = 530 000 €.
+  - type: calcul
+    titre: Résultat
+    texte: 530 000 − 495 000 = 35 000 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Bénéfice de 35 000 €.</mark>
+- titre: Classer les comptes
+  difficulte: 2
+  type: bac
+  enonce: 'Indique la classe du plan comptable : achats de boissons, banque, matériel de cuisine, ventes de repas, dettes envers les fournisseurs.'
+  indice: Classes 1 à 7.
+  etapes:
+  - type: methode
+    titre: Achats
+    texte: Classe 6.
+  - type: methode
+    titre: Banque
+    texte: Classe 5.
+  - type: methode
+    titre: Matériel
+    texte: Classe 2.
+  - type: methode
+    titre: Ventes
+    texte: Classe 7.
+  - type: methode
+    titre: Fournisseurs
+    texte: Classe 4.
+  - type: conc
+    titre: Réponse
+    texte: <mark>6, 5, 2, 7, 4.</mark>
+- titre: Bénéficiaire mais à sec
+  difficulte: 2
+  type: piege
+  enonce: Un restaurant affiche 30 000 € de bénéfice, mais son compte bancaire est presque vide. Le gérant pense à une erreur comptable. Que lui répondre ?
+  indice: Résultat et trésorerie.
+  etapes:
+  - type: methode
+    titre: Résultat
+    texte: Il compare produits et charges, payés ou non.
+  - type: methode
+    titre: Trésorerie
+    texte: Des remboursements d'emprunt, des investissements ou des clients payant tard réduisent la banque sans changer le résultat.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Ce n''est pas une erreur : bénéfice et trésorerie sont deux notions différentes.</mark>'

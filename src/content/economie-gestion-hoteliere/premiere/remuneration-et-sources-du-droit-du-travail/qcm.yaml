@@ -1,0 +1,37 @@
+questions:
+- question: Le salaire net est égal…
+  choix:
+  - au brut moins les cotisations salariales
+  - au brut plus les cotisations patronales
+  - au SMIC
+  - au coût employeur
+  bonne: 0
+  explication: Retenues.
+  revoir: cours
+- question: Pour 35 heures par semaine, on retient par mois…
+  choix:
+  - 151,67 heures
+  - 140 heures
+  - 160 heures
+  - 169 heures
+  bonne: 0
+  explication: 35 × 52 ÷ 12.
+  revoir: cours
+- question: Dans le secteur HCR, le repas du personnel est…
+  choix:
+  - un avantage en nature
+  - un usage facultatif
+  - interdit
+  - une cotisation
+  bonne: 0
+  explication: Obligation de nourrir ou d'indemniser.
+  revoir: cours
+- question: Le principe de faveur signifie qu'une règle inférieure…
+  choix:
+  - peut améliorer la situation du salarié
+  - peut toujours la dégrader
+  - n'existe pas
+  - remplace la loi
+  bonne: 0
+  explication: Hiérarchie des normes.
+  revoir: cours

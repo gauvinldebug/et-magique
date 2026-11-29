@@ -1,0 +1,37 @@
+questions:
+- question: Parmi ces éléments, lequel est une condition de validité du contrat ?
+  choix:
+  - le consentement des parties
+  - la signature d'un notaire
+  - un écrit obligatoire
+  - le paiement immédiat
+  bonne: 0
+  explication: Article 1128.
+  revoir: cours
+- question: Une clause abusive est…
+  choix:
+  - réputée non écrite
+  - toujours valable si elle est affichée
+  - punie de prison
+  - une condition de validité
+  bonne: 0
+  explication: Elle ne s'applique pas.
+  revoir: cours
+- question: En cas d'arrhes, l'hôtelier qui annule doit…
+  choix:
+  - rembourser le double
+  - rembourser la moitié
+  - ne rien rembourser
+  - payer une amende à l'État
+  bonne: 0
+  explication: Faculté de dédit.
+  revoir: cours
+- question: Le dol est…
+  choix:
+  - une tromperie volontaire
+  - une simple erreur
+  - une menace
+  - un défaut de capacité
+  bonne: 0
+  explication: Vice du consentement.
+  revoir: cours

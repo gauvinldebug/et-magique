@@ -1,0 +1,37 @@
+questions:
+- question: Le stock d'alerte est égal…
+  choix:
+  - au stock minimum plus le stock de sécurité
+  - au stock de sécurité seul
+  - à la consommation d'un jour
+  - au stock maximum
+  bonne: 0
+  explication: Déclenchement de la commande.
+  revoir: cours
+- question: Une réduction pour défaut de qualité est…
+  choix:
+  - un rabais
+  - une remise
+  - une ristourne
+  - un escompte
+  bonne: 0
+  explication: Exceptionnelle.
+  revoir: cours
+- question: La ristourne est calculée…
+  choix:
+  - sur les achats d'une période, après coup
+  - sur chaque facture
+  - au moment de la commande
+  - par l'acheteur seul
+  bonne: 0
+  explication: Facture d'avoir.
+  revoir: cours
+- question: Le coût de possession du stock augmente quand…
+  choix:
+  - on stocke beaucoup
+  - on commande souvent
+  - on manque de produits
+  - on paie comptant
+  bonne: 0
+  explication: Place, froid, argent immobilisé.
+  revoir: cours

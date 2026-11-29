@@ -1,0 +1,58 @@
+exercices:
+- titre: Salaire de base
+  difficulte: 1
+  type: application
+  enonce: Un commis à 35 heures est payé 12,20 € de l'heure. Calcule son salaire de base mensuel brut.
+  indice: 151,67 h.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 151,67 × 12,20 = 1 850,37 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1 850,37 € bruts par mois.</mark>
+- titre: Brut, net, coût
+  difficulte: 2
+  type: methode
+  enonce: Salaire brut de 2 000 €, cotisations salariales de 22 %, cotisations patronales de 30 % du brut. Calcule le net et le coût employeur.
+  indice: Deux calculs séparés.
+  etapes:
+  - type: calcul
+    titre: Net
+    texte: 2 000 × 0,78 = 1 560 €.
+  - type: calcul
+    titre: Coût
+    texte: 2 000 × 1,30 = 2 600 €.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Net : 1 560 € ; coût pour l''employeur : 2 600 €.</mark>'
+- titre: Quel minimum ?
+  difficulte: 2
+  type: bac
+  enonce: Le SMIC horaire vaut S et le minimum conventionnel du poste de chef de rang vaut S + 0,40 €. Un employeur propose le SMIC. A-t-il raison ?
+  indice: Le plus favorable.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Le salarié a droit au minimum le plus élevé applicable à son poste.
+  - type: methode
+    titre: Application
+    texte: Le minimum conventionnel dépasse le SMIC.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : il doit payer au moins le minimum conventionnel.</mark>'
+- titre: Le contrat moins favorable
+  difficulte: 2
+  type: piege
+  enonce: Un contrat de travail prévoit trois semaines de congés payés par an. Le salarié l'a signé. Est-ce valable ?
+  indice: Principe de faveur.
+  etapes:
+  - type: methode
+    titre: Loi
+    texte: Le Code du travail accorde cinq semaines.
+  - type: methode
+    titre: Hiérarchie
+    texte: Le contrat ne peut pas être moins favorable que la loi.
+  - type: conc
+    titre: Correction
+    texte: '<mark>La clause est inapplicable : le salarié a droit à cinq semaines.</mark>'

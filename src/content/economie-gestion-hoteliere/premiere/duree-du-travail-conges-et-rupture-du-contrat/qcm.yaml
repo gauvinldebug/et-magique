@@ -1,0 +1,37 @@
+questions:
+- question: La durée légale du travail est de…
+  choix:
+  - 35 heures par semaine
+  - 39 heures par semaine
+  - 48 heures par semaine
+  - 10 heures par jour
+  bonne: 0
+  explication: Seuil des heures supplémentaires.
+  revoir: cours
+- question: Le repos quotidien minimal est de…
+  choix:
+  - 11 heures consécutives
+  - 8 heures
+  - 24 heures
+  - 6 heures
+  bonne: 0
+  explication: Entre deux journées.
+  revoir: cours
+- question: La rupture conventionnelle doit être…
+  choix:
+  - homologuée par l'administration du travail
+  - décidée par le seul employeur
+  - validée par le tribunal de commerce
+  - orale
+  bonne: 0
+  explication: Contrôle.
+  revoir: cours
+- question: Selon la convention HCR, la 37e heure est majorée de…
+  choix:
+  - 10 %
+  - 25 %
+  - 50 %
+  - 0 %
+  bonne: 0
+  explication: 36e à 39e heure.
+  revoir: cours

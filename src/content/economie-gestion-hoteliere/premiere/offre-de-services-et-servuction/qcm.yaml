@@ -1,0 +1,37 @@
+questions:
+- question: La périssabilité d'un service signifie…
+  choix:
+  - qu'il ne peut pas être stocké
+  - qu'il est toujours de mauvaise qualité
+  - qu'il coûte cher
+  - qu'il est produit à l'avance
+  bonne: 0
+  explication: Une chambre vide ce soir est perdue.
+  revoir: cours
+- question: Dans la servuction, la cuisine fait partie…
+  choix:
+  - de l'organisation interne
+  - du personnel en contact
+  - des autres clients
+  - du positionnement
+  bonne: 0
+  explication: Partie invisible.
+  revoir: cours
+- question: La satisfaction compare la qualité perçue à la qualité…
+  choix:
+  - attendue
+  - voulue
+  - délivrée
+  - normalisée
+  bonne: 0
+  explication: Point de vue du client.
+  revoir: cours
+- question: Se servir soi-même au buffet est un exemple…
+  choix:
+  - de co-production
+  - de positionnement
+  - de qualité voulue
+  - de cible
+  bonne: 0
+  explication: Le client participe.
+  revoir: cours
