@@ -1,0 +1,64 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : 1730, 1758, 1759, 1784, 1791 ; à : liberté des théâtres, Le Mariage de Figaro, Le Jeu de l''amour et du hasard, suppression des spectateurs sur scène, idée du quatrième mur.'
+  indice: Cinq dates.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: '1730 : Le Jeu de l''amour et du hasard ; 1758 : quatrième mur ; 1759 : suppression des banquettes ; 1784 : Le Mariage de Figaro ; 1791 : liberté des théâtres.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq dates.</mark>
+- titre: Le marivaudage
+  difficulte: 2
+  type: methode
+  enonce: Explique comment le travestissement fonctionne dans Le Jeu de l'amour et du hasard.
+  indice: Qui se déguise, pourquoi, effet.
+  etapes:
+  - type: methode
+    titre: Dispositif
+    texte: Silvia et Dorante prennent chacun la place de leur domestique pour observer l'autre.
+  - type: methode
+    titre: Effet
+    texte: Ils tombent amoureux en croyant aimer quelqu'un d'un rang inférieur.
+  - type: methode
+    titre: Sens
+    texte: Le déguisement révèle les sentiments et met à l'épreuve les préjugés sociaux.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le masque social permet de découvrir la vérité du cœur.</mark>
+- titre: Ressentir ou maîtriser ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Selon Diderot, pour faire pleurer, l''acteur doit pleurer vraiment. » Corrige.'
+  indice: Le paradoxe.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: C'est l'inverse de la thèse de Diderot.
+  - type: methode
+    titre: Thèse
+    texte: L'acteur observe et reproduit les signes de l'émotion avec maîtrise, en gardant la tête froide, pour être juste chaque soir.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le grand acteur bouleverse sans être bouleversé.</mark>
+- titre: Le Mariage de Figaro
+  difficulte: 3
+  type: bac
+  enonce: En quoi Le Mariage de Figaro est-il une pièce politique ? Propose un plan.
+  indice: Personnages, monologue, contexte.
+  etapes:
+  - type: methode
+    titre: I
+    texte: Un valet plus intelligent que son maître, qui déjoue les abus du comte.
+  - type: methode
+    titre: II
+    texte: 'Le monologue de l''acte V : critique directe des privilèges de naissance et de la censure.'
+  - type: methode
+    titre: III
+    texte: 'Le contexte : pièce interdite puis triomphante en 1784, lue comme un signe avant-coureur de la Révolution.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Une comédie qui donne la parole à ceux qui n'ont pas de privilèges.</mark>

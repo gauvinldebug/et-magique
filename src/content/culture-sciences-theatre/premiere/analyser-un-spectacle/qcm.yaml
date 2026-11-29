@@ -1,0 +1,37 @@
+questions:
+- question: 'Le programme demande d''analyser chaque année au moins :'
+  choix:
+  - neuf spectacles
+  - deux spectacles
+  - trente spectacles
+  - un spectacle
+  bonne: 0
+  explication: D'esthétiques différentes.
+  revoir: cours
+- question: 'La sémiologie étudie :'
+  choix:
+  - les signes de la représentation
+  - l'histoire des théâtres
+  - la voix des acteurs
+  - les droits d'auteur
+  bonne: 0
+  explication: Chaque élément porte un sens.
+  revoir: cours
+- question: 'Le carnet de bord sert à :'
+  choix:
+  - noter et dessiner ses observations et réflexions
+  - réserver ses places
+  - apprendre son texte
+  - payer les droits
+  bonne: 0
+  explication: Outil d'évaluation du programme.
+  revoir: cours
+- question: 'Un bon avis critique :'
+  choix:
+  - s'appuie sur des moments précis
+  - résume l'histoire
+  - reste vague
+  - répète la critique d'un journal
+  bonne: 0
+  explication: Il est argumenté.
+  revoir: cours

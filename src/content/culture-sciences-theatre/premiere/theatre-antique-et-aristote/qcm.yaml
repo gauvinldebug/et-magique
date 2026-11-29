@@ -1,0 +1,37 @@
+questions:
+- question: 'Le théâtre grec naît dans le cadre des fêtes de :'
+  choix:
+  - Dionysos
+  - Zeus
+  - Apollon
+  - Athéna
+  bonne: 0
+  explication: Les Grandes Dionysies.
+  revoir: cours
+- question: 'Médée (431 av. J.-C.) est une tragédie de :'
+  choix:
+  - Euripide
+  - Sophocle
+  - Eschyle
+  - Aristophane
+  bonne: 0
+  explication: Passions et femme forte.
+  revoir: cours
+- question: 'Selon Aristote, la tragédie provoque :'
+  choix:
+  - terreur et pitié
+  - rire et moquerie
+  - colère et ennui
+  - joie et surprise
+  bonne: 0
+  explication: Pour la catharsis.
+  revoir: cours
+- question: 'Le deus ex machina est :'
+  choix:
+  - un dieu qui apparaît grâce à une machine pour dénouer l'intrigue
+  - le chef du chœur
+  - un masque comique
+  - le financeur du chœur
+  bonne: 0
+  explication: La méchanè.
+  revoir: cours

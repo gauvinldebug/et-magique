@@ -1,0 +1,37 @@
+questions:
+- question: 'André Antoine fonde le Théâtre-Libre en :'
+  choix:
+  - '1887'
+  - '1898'
+  - '1830'
+  - '1947'
+  bonne: 0
+  explication: À Paris.
+  revoir: cours
+- question: 'Le Théâtre d''Art de Moscou est fondé par :'
+  choix:
+  - Stanislavski et Nemirovitch-Dantchenko
+  - Tchekhov et Ibsen
+  - Zola et Antoine
+  - Meyerhold et Brecht
+  bonne: 0
+  explication: En 1898.
+  revoir: cours
+- question: 'Le sous-texte désigne :'
+  choix:
+  - ce que le personnage pense sans le dire
+  - les didascalies
+  - le décor
+  - la musique de scène
+  bonne: 0
+  explication: Ce qui se joue sous les mots.
+  revoir: cours
+- question: 'Une maison de poupée (1879) est de :'
+  choix:
+  - Ibsen
+  - Strindberg
+  - Tchekhov
+  - Zola
+  bonne: 0
+  explication: Nora quitte son foyer.
+  revoir: cours

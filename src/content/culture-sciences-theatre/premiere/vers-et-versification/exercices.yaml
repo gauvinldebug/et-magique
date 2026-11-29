@@ -1,0 +1,64 @@
+exercices:
+- titre: Compter
+  difficulte: 1
+  type: application
+  enonce: 'Compte les syllabes de : « Je le vis, je rougis, je pâlis à sa vue ».'
+  indice: Une syllabe par son prononcé.
+  etapes:
+  - type: methode
+    titre: Découpage
+    texte: Je / le / vis / je / rou / gis / je / pâ / lis / à / sa / vue.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>12 syllabes : un alexandrin en 3/3/3/3.</mark>'
+- titre: Le e muet
+  difficulte: 2
+  type: piege
+  enonce: Un élève compte 11 syllabes dans « Ariane, ma sœur, de quel amour blessée ». Trouve son erreur.
+  indice: e de « Ariane ».
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Il n'a pas compté le e d'« Ariane », pourtant suivi de la consonne de « ma ».
+  - type: methode
+    titre: Compte juste
+    texte: A / ri / a / ne / ma / sœur // de / quel / a / mour / bles / sée.
+  - type: conc
+    titre: Réponse
+    texte: <mark>12 syllabes ; le e final de « blessée » ne compte pas.</mark>
+- titre: Le rejet d'Hernani
+  difficulte: 2
+  type: methode
+  enonce: Explique l'effet du rejet dans « C'est bien à l'escalier / Dérobé ».
+  indice: Mot mis en relief.
+  etapes:
+  - type: methode
+    titre: Repérage
+    texte: La phrase déborde ; « Dérobé » est rejeté seul au début du vers suivant.
+  - type: methode
+    titre: Effet
+    texte: Le mot est mis en relief, et le rythme classique est brisé dès le début de la pièce.
+  - type: methode
+    titre: Diction
+    texte: 'L''acteur ne doit pas s''arrêter après « escalier » : la pensée continue.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un rejet qui provoque et met en valeur le secret.</mark>
+- titre: Dire une stichomythie
+  difficulte: 3
+  type: bac
+  enonce: Comment faire travailler à deux acteurs une stichomythie comme celle de Rodrigue et du comte dans Le Cid ?
+  indice: Rythme, enchaînement, tension.
+  etapes:
+  - type: methode
+    titre: Compter ensemble
+    texte: Chaque acteur sait combien de syllabes il a dans le vers partagé.
+  - type: methode
+    titre: Enchaîner
+    texte: 'Aucun silence entre les répliques : le vers se termine dans la bouche de l''autre.'
+  - type: methode
+    titre: Jeu
+    texte: Rapprocher les corps, accélérer, comme un duel à l'épée avant le vrai duel.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le vers partagé devient l'arme du combat verbal.</mark>

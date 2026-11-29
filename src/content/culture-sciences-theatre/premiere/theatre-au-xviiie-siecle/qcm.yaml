@@ -1,0 +1,37 @@
+questions:
+- question: 'Le Jeu de l''amour et du hasard est de :'
+  choix:
+  - Marivaux
+  - Beaumarchais
+  - Diderot
+  - Molière
+  bonne: 0
+  explication: '1730.'
+  revoir: cours
+- question: '« Vous vous êtes donné la peine de naître » est une réplique de :'
+  choix:
+  - Figaro
+  - Arlequin
+  - Alceste
+  - Tartuffe
+  bonne: 0
+  explication: Monologue de l'acte V.
+  revoir: cours
+- question: 'Selon le Paradoxe sur le comédien, l''acteur doit :'
+  choix:
+  - garder la tête froide
+  - ressentir toutes les émotions
+  - improviser
+  - porter un masque
+  bonne: 0
+  explication: Maîtrise et observation.
+  revoir: cours
+- question: 'La liberté des théâtres est proclamée en :'
+  choix:
+  - '1791'
+  - '1680'
+  - '1759'
+  - '1830'
+  bonne: 0
+  explication: Par la Révolution.
+  revoir: cours

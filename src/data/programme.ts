@@ -1740,4 +1740,22 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'technologies-du-son-et-lieux', titre: 'Lieux et technologies du son : salles, sonorisation, spatialisation' },
     ],
   },
+  'culture-sciences-theatre': {
+    premiere: [
+      { slug: 'analyser-un-spectacle', titre: 'Analyser un spectacle : devenir un spectateur actif' },
+      { slug: 'lieux-et-espaces-du-theatre', titre: 'Lieux et espaces du théâtre : où et comment on joue' },
+      { slug: 'theatre-antique-et-aristote', titre: 'Le théâtre antique et la Poétique d\'Aristote' },
+      { slug: 'moyen-age-shakespeare-siecle-d-or', titre: 'Du Moyen Âge à Shakespeare : mystères, farces et théâtre élisabéthain' },
+      { slug: 'commedia-dell-arte', titre: 'La commedia dell\'arte : masques, canevas et improvisation' },
+      { slug: 'theatre-classique-francais', titre: 'Le théâtre classique français : règles, tragédie et comédie' },
+      { slug: 'theatre-musique-et-danse', titre: 'Théâtre, musique et danse : des comédies-ballets au théâtre musical' },
+      { slug: 'theatre-au-xviiie-siecle', titre: 'Le XVIIIe siècle : Marivaux, Beaumarchais et Diderot' },
+      { slug: 'drame-romantique', titre: 'Le drame romantique : Hugo et la bataille d\'Hernani' },
+      { slug: 'naturalisme-antoine-stanislavski', titre: 'Le naturalisme : Zola, Antoine et Stanislavski' },
+      { slug: 'langages-sceniques', titre: 'Les langages de la scène : lumière, scénographie, costume, son' },
+      { slug: 'genres-et-registres-theatraux', titre: 'Genres et registres théâtraux' },
+      { slug: 'vers-et-versification', titre: 'Vers et versification : dire l\'alexandrin' },
+      { slug: 'theatre-public-et-politiques-culturelles', titre: 'Théâtre public et politiques culturelles en France' },
+    ],
+  },
 };

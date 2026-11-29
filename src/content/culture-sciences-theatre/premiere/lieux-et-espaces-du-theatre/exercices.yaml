@@ -1,0 +1,67 @@
+exercices:
+- titre: Trois espaces
+  difficulte: 1
+  type: application
+  enonce: Une mise en scène du Malade imaginaire se joue dans un gymnase, sur une estrade avec un grand lit. Identifie les trois espaces.
+  indice: Réel, aire de jeu, fiction.
+  etapes:
+  - type: methode
+    titre: Théâtral
+    texte: Le gymnase et la disposition du public.
+  - type: methode
+    titre: Scénique
+    texte: L'estrade avec le lit.
+  - type: methode
+    titre: Dramatique
+    texte: La chambre d'Argan, à Paris, au XVIIe siècle.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Gymnase, estrade, maison d'Argan.</mark>
+- titre: Cour ou jardin ?
+  difficulte: 2
+  type: piege
+  enonce: Un acteur, face au public, sort par sa droite. Par quel côté sort-il ?
+  indice: Repère depuis la salle.
+  etapes:
+  - type: piege
+    titre: Piège
+    texte: Sa droite est la gauche du spectateur.
+  - type: methode
+    titre: Règle
+    texte: Vu de la salle, jardin à gauche, cour à droite.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il sort côté jardin.</mark>
+- titre: Choisir un dispositif
+  difficulte: 2
+  type: methode
+  enonce: Pour mettre en scène un procès, compare un dispositif frontal et un dispositif bifrontal.
+  indice: Effet sur le spectateur.
+  etapes:
+  - type: methode
+    titre: Frontal
+    texte: Le public regarde le procès comme un tableau, à distance.
+  - type: methode
+    titre: Bifrontal
+    texte: Les spectateurs se font face comme dans un tribunal ; ils deviennent jurés ou témoins.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le bifrontal implique davantage le public dans le jugement.</mark>
+- titre: Sortir des théâtres
+  difficulte: 3
+  type: bac
+  enonce: Montre, à l'aide de deux exemples, pourquoi des artistes du XXe siècle ont quitté la salle à l'italienne.
+  indice: Vilar, Mnouchkine.
+  etapes:
+  - type: methode
+    titre: Vilar
+    texte: 'Avignon, Cour d''honneur (1947) : un grand plateau en plein air pour un théâtre populaire, sans les codes sociaux des loges.'
+  - type: methode
+    titre: Mnouchkine
+    texte: 'Cartoucherie (1970) : lieu modulable, coulisses visibles, accueil du public par la troupe.'
+  - type: methode
+    titre: Raisons
+    texte: Rompre l'illusion du cadre, rapprocher acteurs et spectateurs, toucher un public nouveau.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Changer de lieu, c'est changer la relation entre la scène et la salle.</mark>

@@ -1,0 +1,37 @@
+questions:
+- question: 'La première comédie-ballet de Molière est :'
+  choix:
+  - Les Fâcheux (1661)
+  - Tartuffe
+  - Le Misanthrope
+  - Phèdre
+  bonne: 0
+  explication: Fête de Vaux-le-Vicomte.
+  revoir: cours
+- question: 'La musique du Malade imaginaire est de :'
+  choix:
+  - Charpentier
+  - Lully
+  - Rameau
+  - Kurt Weill
+  bonne: 0
+  explication: '1673.'
+  revoir: cours
+- question: 'L''Opéra de quat''sous (1928) associe :'
+  choix:
+  - Brecht et Kurt Weill
+  - Molière et Lully
+  - Wagner et Liszt
+  - Bausch et Stravinsky
+  bonne: 0
+  explication: Les songs.
+  revoir: cours
+- question: 'Pina Bausch est associée à :'
+  choix:
+  - la danse-théâtre
+  - la comédie-ballet
+  - la tragédie lyrique
+  - le mélodrame
+  bonne: 0
+  explication: Tanztheater Wuppertal, 1973.
+  revoir: cours

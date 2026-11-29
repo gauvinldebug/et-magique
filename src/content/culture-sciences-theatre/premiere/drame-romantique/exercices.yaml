@@ -1,0 +1,67 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Hugo, Vigny, Musset, Dumas, Stendhal ; à : Chatterton, Racine et Shakespeare, Henri III et sa cour, Lorenzaccio, Préface de Cromwell.'
+  indice: Cinq auteurs.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Hugo : Préface de Cromwell ; Vigny : Chatterton ; Musset : Lorenzaccio ; Dumas : Henri III et sa cour ; Stendhal : Racine et Shakespeare.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq associations.</mark>
+- titre: L'enjambement d'Hernani
+  difficulte: 2
+  type: methode
+  enonce: Explique pourquoi les deux premiers vers d'Hernani ont fait scandale.
+  indice: Forme et vocabulaire.
+  etapes:
+  - type: methode
+    titre: Forme
+    texte: 'L''adjectif « dérobé » est rejeté au vers suivant : la phrase ne coïncide plus avec l''alexandrin.'
+  - type: methode
+    titre: Vocabulaire
+    texte: « Escalier » est un mot concret, jugé trop familier pour la tragédie noble.
+  - type: methode
+    titre: Portée
+    texte: Dès le premier vers, Hugo annonce un vers libéré et un théâtre qui accueille le réel.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le scandale vient d'une provocation formelle et lexicale.</mark>
+- titre: Hugo et les règles
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Dans la Préface de Cromwell, Hugo rejette toutes les règles du théâtre classique. » Nuance.'
+  indice: Ce qu'il garde.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Généraliser le rejet.
+  - type: methode
+    titre: Rejeté
+    texte: Unités de temps et de lieu, séparation des genres.
+  - type: methode
+    titre: Conservé
+    texte: Unité d'action, vers (assoupli).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Hugo garde l'unité d'action et l'alexandrin.</mark>
+- titre: Mettre en scène Lorenzaccio
+  difficulte: 3
+  type: bac
+  enonce: Quels défis pose la mise en scène de Lorenzaccio et quelles solutions peut-on imaginer ?
+  indice: Lieux, foule, personnage.
+  etapes:
+  - type: methode
+    titre: Lieux
+    texte: 'Près de quarante lieux : décor unique transformable, plateau nu, lumière qui découpe les espaces, vidéo.'
+  - type: methode
+    titre: Foule
+    texte: 'Nombreux personnages : acteurs qui jouent plusieurs rôles, chœur, figurants.'
+  - type: methode
+    titre: Personnage
+    texte: 'Lorenzo, ambigu et double : choix du comédien ou de la comédienne (tradition depuis Sarah Bernhardt).'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Une pièce écrite pour être lue, que la scène doit réinventer.</mark>

@@ -1,0 +1,64 @@
+exercices:
+- titre: Ranger les observations
+  difficulte: 1
+  type: application
+  enonce: 'Range dans les rubriques espace, lumière, son, costumes, jeu : « douche de lumière sur le personnage » ; « robe rouge » ; « l''acteur s''adresse au public » ; « plateau incliné » ; « grondement sourd continu ».'
+  indice: Cinq rubriques.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: 'Lumière : douche de lumière ; costumes : robe rouge ; jeu : adresse au public ; espace : plateau incliné ; son : grondement continu.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une observation par rubrique.</mark>
+- titre: Trouver un fil conducteur
+  difficulte: 2
+  type: methode
+  enonce: Dans un spectacle, une chaise vide revient à chaque scène, sous une lumière de plus en plus faible. Propose un fil conducteur et deux axes d'analyse.
+  indice: Un élément récurrent.
+  etapes:
+  - type: methode
+    titre: Fil conducteur
+    texte: Comment la mise en scène rend-elle présente une absence ?
+  - type: methode
+    titre: Axe 1
+    texte: 'L''objet : la chaise vide comme signe d''un personnage disparu.'
+  - type: methode
+    titre: Axe 2
+    texte: 'La lumière qui baisse : effacement progressif, deuil.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un élément récurrent fournit souvent le meilleur fil conducteur.</mark>
+- titre: Corriger une critique
+  difficulte: 2
+  type: piege
+  enonce: 'Améliore : « La pièce raconte l''histoire d''un roi qui devient fou. C''était long et le décor était moche. »'
+  indice: Analyse et argument.
+  etapes:
+  - type: piege
+    titre: Problèmes
+    texte: Résumé de l'histoire, jugements sans arguments, aucun élément de mise en scène.
+  - type: methode
+    titre: Réécriture
+    texte: « Le plateau vide, fermé par de hauts murs gris, enferme le roi dans sa folie ; mais les longs silences répétés finissent par diluer la tension. »
+  - type: conc
+    titre: Réponse
+    texte: <mark>Décrire un choix précis, puis juger son effet.</mark>
+- titre: Rédiger une analyse
+  difficulte: 3
+  type: bac
+  enonce: Construis le plan d'une analyse d'un spectacle vu cette année, avec un fil conducteur et des moments précis.
+  indice: Introduction, parties, conclusion.
+  etapes:
+  - type: methode
+    titre: Introduction
+    texte: Titre, auteur, metteur en scène, lieu, date ; histoire en une phrase ; fil conducteur.
+  - type: methode
+    titre: Parties
+    texte: Deux ou trois axes (espace, jeu, son...), chacun appuyé sur deux moments décrits précisément.
+  - type: methode
+    titre: Conclusion
+    texte: Réponse au fil conducteur, avis argumenté, comparaison éventuelle avec un autre spectacle.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Une analyse structurée par une question, nourrie d'exemples précis.</mark>

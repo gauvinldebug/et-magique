@@ -1,0 +1,64 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Gréban, Shakespeare, Lope de Vega, Calderón, Maître Pathelin ; à : farce, La vie est un songe, Mystère de la Passion, Globe, L''Art nouveau de faire des comédies.'
+  indice: Cinq repères.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Gréban : Mystère de la Passion ; Shakespeare : Globe ; Lope de Vega : L''Art nouveau ; Calderón : La vie est un songe ; Maître Pathelin : farce.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq associations.</mark>
+- titre: Le décor simultané
+  difficulte: 2
+  type: methode
+  enonce: Explique le principe du décor simultané des mystères et ce qu'il dit de la vision du monde médiévale.
+  indice: Mansions, Paradis, Enfer.
+  etapes:
+  - type: methode
+    titre: Principe
+    texte: Toutes les mansions sont visibles en même temps ; les acteurs passent de l'une à l'autre.
+  - type: methode
+    titre: Organisation
+    texte: Paradis à une extrémité, Enfer à l'autre, la Terre entre les deux.
+  - type: methode
+    titre: Sens
+    texte: Le monde est vu comme un ensemble ordonné entre salut et damnation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un espace qui montre l'univers chrétien tout entier.</mark>
+- titre: Le Globe sans décor
+  difficulte: 2
+  type: piege
+  enonce: Un élève imagine le Globe avec des décors peints réalistes changés à chaque scène. Corrige.
+  indice: Le texte fait voir.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Projeter sur le Globe le théâtre à l'italienne.
+  - type: methode
+    titre: Réalité
+    texte: Plateau presque nu, en plein jour ; les personnages décrivent le lieu ; quelques accessoires et de beaux costumes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Au Globe, c'est la parole qui crée le décor dans l'imagination.</mark>
+- titre: Shakespeare aujourd'hui
+  difficulte: 3
+  type: bac
+  enonce: Pourquoi le théâtre de Shakespeare inspire-t-il autant les metteurs en scène contemporains ? Propose trois arguments.
+  indice: Liberté, mélange, proximité.
+  etapes:
+  - type: methode
+    titre: Liberté de l'espace
+    texte: 'Pas de décor imposé : la scène peut tout devenir.'
+  - type: methode
+    titre: Mélange des genres
+    texte: Tragique et comique permettent des tonalités contrastées.
+  - type: methode
+    titre: Proximité
+    texte: La scène avancée invite à jouer près du public, en s'adressant à lui.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Shakespeare offre une liberté que le théâtre contemporain recherche.</mark>

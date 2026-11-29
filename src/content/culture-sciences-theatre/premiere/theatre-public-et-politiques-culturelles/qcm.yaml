@@ -1,0 +1,37 @@
+questions:
+- question: 'Le Festival d''Avignon est créé par Jean Vilar en :'
+  choix:
+  - '1947'
+  - '1913'
+  - '1968'
+  - '1991'
+  bonne: 0
+  explication: Dans la Cour d'honneur.
+  revoir: cours
+- question: 'Le Vieux-Colombier est fondé par :'
+  choix:
+  - Jacques Copeau
+  - Jean Vilar
+  - André Malraux
+  - Ariane Mnouchkine
+  bonne: 0
+  explication: En 1913.
+  revoir: cours
+- question: 'La déclaration de Villeurbanne (1968) parle du :'
+  choix:
+  - non-public
+  - théâtre privé
+  - Cartel
+  - off d'Avignon
+  bonne: 0
+  explication: Ceux que le théâtre n'atteint pas.
+  revoir: cours
+- question: 'Les scènes nationales existent sous ce nom depuis :'
+  choix:
+  - '1991'
+  - '1947'
+  - '1959'
+  - '2010'
+  bonne: 0
+  explication: Héritières des maisons de la culture.
+  revoir: cours

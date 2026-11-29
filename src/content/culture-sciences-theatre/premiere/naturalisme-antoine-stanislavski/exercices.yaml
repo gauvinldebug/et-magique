@@ -1,0 +1,61 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Antoine, Stanislavski, Ibsen, Zola, Tchekhov ; à : Le Naturalisme au théâtre, La Mouette, Théâtre-Libre, Une maison de poupée, Théâtre d''Art de Moscou.'
+  indice: Cinq repères.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Antoine : Théâtre-Libre ; Stanislavski : Théâtre d''Art de Moscou ; Ibsen : Une maison de poupée ; Zola : Le Naturalisme au théâtre ; Tchekhov : La Mouette.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq associations.</mark>
+- titre: Les innovations d'Antoine
+  difficulte: 2
+  type: methode
+  enonce: Présente trois innovations d'Antoine et leur but commun.
+  indice: Décor, jeu, salle.
+  etapes:
+  - type: methode
+    titre: Décor
+    texte: Objets réels, pièces construites comme de vrais intérieurs.
+  - type: methode
+    titre: Jeu
+    texte: Quatrième mur, jeu de dos, voix naturelle.
+  - type: methode
+    titre: Salle
+    texte: Plongée dans le noir pendant le spectacle.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Faire du spectateur le témoin invisible d'une tranche de vie.</mark>
+- titre: Ressentir ou agir ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève résume : « Stanislavski, c''est pleurer vraiment sur scène. » Corrige.'
+  indice: Le système.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Réduire le système à l'émotion vécue.
+  - type: methode
+    titre: Correction
+    texte: 'Il propose une technique : circonstances données, objectifs, sous-texte, concentration, et surtout, plus tard, actions physiques qui font naître l''émotion.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une méthode de travail pour jouer vrai chaque soir.</mark>
+- titre: Naturalisme et ruptures
+  difficulte: 3
+  type: bac
+  enonce: Montre que le naturalisme a été à la fois une révolution et un point de départ pour des esthétiques opposées.
+  indice: Antoine, puis réactions.
+  etapes:
+  - type: methode
+    titre: Révolution
+    texte: Antoine invente le metteur en scène, la salle noire, le jeu vrai ; Stanislavski fonde une pédagogie de l'acteur.
+  - type: methode
+    titre: Réactions
+    texte: Les symbolistes réclament la poésie et le rêve ; Meyerhold stylise le jeu ; Brecht brise le quatrième mur.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le naturalisme fonde la mise en scène moderne et provoque les avant-gardes qui le contestent.</mark>
