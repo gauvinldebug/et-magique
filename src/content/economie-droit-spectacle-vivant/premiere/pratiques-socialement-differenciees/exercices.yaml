@@ -1,0 +1,73 @@
+exercices:
+- titre: Identifier le facteur
+  difficulte: 1
+  type: application
+  enonce: Quel facteur de différenciation illustre chaque constat ? a) Les habitants des villes de plus de 100 000 habitants vont davantage au théâtre. b) Les diplômés du supérieur vont plus souvent au concert classique. c) Les personnes nées après 1995 écoutent surtout la musique en streaming.
+  indice: Lieu, diplôme, génération.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Lieu d'habitat.
+  - type: methode
+    titre: b
+    texte: Niveau de diplôme.
+  - type: methode
+    titre: c
+    texte: Génération.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Lieu d'habitat, diplôme, génération.</mark>
+- titre: Âge ou génération ?
+  difficulte: 2
+  type: methode
+  enonce: « À 75 ans, on va moins aux festivals qu'à 20 ans. » « Les personnes qui avaient 20 ans en 1970 écoutent encore surtout des disques. » Laquelle de ces phrases décrit un effet d'âge, laquelle un effet de génération ?
+  indice: L'un tient au moment de la vie, l'autre à l'époque de la jeunesse.
+  etapes:
+  - type: methode
+    titre: Phrase 1
+    texte: 'Effet d''âge : à tout âge avancé, quelle que soit l''époque, on sort moins.'
+  - type: methode
+    titre: Phrase 2
+    texte: 'Effet de génération : l''habitude prise jeune suit la personne.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Âge, puis génération.</mark>
+- titre: Omnivore ou univore
+  difficulte: 2
+  type: application
+  enonce: Lina, cadre, écoute de l'opéra, du jazz, du rap et va aussi bien au ballet qu'aux concerts de variété. Marc n'écoute que de la variété française. Utilise les notions de Peterson.
+  indice: Éventail des goûts.
+  etapes:
+  - type: methode
+    titre: Lina
+    texte: 'Profil omnivore : goûts nombreux et variés, légitimes et populaires.'
+  - type: methode
+    titre: Marc
+    texte: 'Profil univore : éventail étroit.'
+  - type: methode
+    titre: Lien social
+    texte: L'omnivorité est plus fréquente dans les classes supérieures.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Lina est omnivore, Marc univore.</mark>
+- titre: Expliquer un public
+  difficulte: 3
+  type: bac
+  enonce: Le public d'une scène nationale est composé à 65 % de femmes, à 70 % de diplômés du supérieur et a 52 ans en moyenne. Explique ce profil avec trois facteurs et propose une action pour l'élargir.
+  indice: Sexe, diplôme, âge ; politique de public.
+  etapes:
+  - type: methode
+    titre: Diplôme
+    texte: Le capital culturel facilite l'accès aux œuvres légitimes.
+  - type: methode
+    titre: Sexe
+    texte: Les femmes fréquentent davantage le théâtre et la danse.
+  - type: methode
+    titre: Âge
+    texte: 'Le public du théâtre vieillit : les jeunes générations sortent davantage vers d''autres spectacles.'
+  - type: methode
+    titre: Action
+    texte: Partenariats avec les lycées, tarifs jeunes, spectacles hors les murs dans les quartiers.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Profil diplômé, féminin, âgé ; élargir par l'éducation artistique et l'aller-vers.</mark>

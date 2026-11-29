@@ -1,0 +1,64 @@
+exercices:
+- titre: Calculer une part
+  difficulte: 1
+  type: application
+  enonce: Sur 8 000 spectateurs d'un festival de danse, 5 600 sont des femmes. Calcule leur part et rédige une phrase.
+  indice: Partie / tout × 100.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 5 600 / 8 000 × 100 = 70 %.
+  - type: conc
+    titre: Phrase
+    texte: <mark>Sept spectateurs sur dix de ce festival sont des femmes (70 %).</mark>
+- titre: Taux de variation
+  difficulte: 1
+  type: application
+  enonce: Une scène de musiques actuelles passe de 25 000 à 30 000 entrées. Calcule le taux de variation et le coefficient multiplicateur.
+  indice: (arrivée − départ) / départ.
+  etapes:
+  - type: calcul
+    titre: Taux
+    texte: (30 000 − 25 000) / 25 000 × 100 = +20 %.
+  - type: calcul
+    titre: Coefficient
+    texte: 30 000 / 25 000 = 1,2.
+  - type: conc
+    titre: Réponse
+    texte: <mark>+20 %, coefficient 1,2.</mark>
+- titre: Points ou pourcentage
+  difficulte: 2
+  type: methode
+  enonce: La part des Français allés au moins une fois à un concert passe de 30 % à 33 %. Exprime cette évolution de deux façons justes.
+  indice: Écart et variation relative.
+  etapes:
+  - type: calcul
+    titre: Écart
+    texte: 33 − 30 = +3 points de pourcentage.
+  - type: calcul
+    titre: Variation relative
+    texte: (33 − 30) / 30 × 100 = +10 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>+3 points, soit une hausse relative de 10 % de cette part.</mark>
+- titre: Lire des indices
+  difficulte: 3
+  type: bac
+  enonce: 'Indice de fréquentation des théâtres (base 100 en 2019) : 2020 : 28 ; 2022 : 85 ; 2024 : 104. Rédige trois phrases d''analyse et calcule la variation de 2022 à 2024.'
+  indice: Ne pas soustraire les indices.
+  etapes:
+  - type: methode
+    titre: '2020'
+    texte: La fréquentation s'effondre de 72 % par rapport à 2019 (fermeture des salles).
+  - type: methode
+    titre: '2022'
+    texte: Elle reste inférieure de 15 % à 2019.
+  - type: methode
+    titre: '2024'
+    texte: Elle dépasse de 4 % son niveau de 2019.
+  - type: calcul
+    titre: 2022 à 2024
+    texte: (104 − 85) / 85 × 100 ≈ +22 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Effondrement, reprise, dépassement ; +22 % environ entre 2022 et 2024.</mark>

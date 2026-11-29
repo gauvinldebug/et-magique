@@ -1,0 +1,37 @@
+questions:
+- question: 'Un artiste engagé pour un seul concert est :'
+  choix:
+  - présumé salarié
+  - forcément indépendant
+  - bénévole
+  - fonctionnaire
+  bonne: 0
+  explication: Présomption de salariat du code du travail.
+  revoir: cours
+- question: 'Le seuil d''accès à l''intermittence est de :'
+  choix:
+  - 507 heures sur 12 mois
+  - 35 heures par semaine
+  - 1 607 heures par an
+  - 100 cachets
+  bonne: 0
+  explication: Annexes 8 et 10 de l'assurance chômage.
+  revoir: cours
+- question: 'Le CDD d''usage :'
+  choix:
+  - est utilisé pour des emplois par nature temporaires du spectacle
+  - est un contrat à vie
+  - donne droit à une prime de précarité
+  - est réservé aux fonctionnaires
+  bonne: 0
+  explication: Pas de prime de précarité, renouvelable.
+  revoir: cours
+- question: 'L''auteur d''une chorégraphie est rémunéré :'
+  choix:
+  - par des droits d'auteur
+  - par un salaire de danseur uniquement
+  - par une subvention obligatoire
+  - il n'est pas rémunéré
+  bonne: 0
+  explication: Il crée l'œuvre et perçoit des droits sur son exploitation.
+  revoir: cours

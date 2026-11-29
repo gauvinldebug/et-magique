@@ -1,0 +1,70 @@
+exercices:
+- titre: Classer des activités
+  difficulte: 1
+  type: application
+  enonce: 'Classe en bien reproductible, bien non reproductible ou service : un roman, la cathédrale de Chartres, un concert de jazz, une série télévisée, un cours de danse, une sculpture originale.'
+  indice: Série, objet unique, consommé sur le moment.
+  etapes:
+  - type: methode
+    titre: Reproductibles
+    texte: Roman, série télévisée.
+  - type: methode
+    titre: Non reproductibles
+    texte: Cathédrale, sculpture originale.
+  - type: methode
+    titre: Services
+    texte: Concert de jazz, cours de danse.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux de chaque.</mark>
+- titre: Calculer un poids
+  difficulte: 2
+  type: application
+  enonce: La valeur ajoutée du spectacle vivant est de 9 milliards d'euros, celle de la culture de 48 milliards. Quelle part du secteur culturel représente le spectacle vivant ?
+  indice: Partie / tout.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 9 / 48 × 100 ≈ 18,8 %.
+  - type: conc
+    titre: Phrase
+    texte: <mark>Le spectacle vivant représente près d'un cinquième de la valeur ajoutée culturelle.</mark>
+- titre: Les déterminants
+  difficulte: 2
+  type: methode
+  enonce: Un théâtre municipal voit sa fréquentation chuter après une baisse de sa subvention suivie d'une hausse de 30 % du prix des places. Explique le lien avec les déterminants des dépenses culturelles.
+  indice: Prix et dépenses publiques.
+  etapes:
+  - type: methode
+    titre: Dépenses publiques
+    texte: La baisse de subvention oblige à financer davantage par la billetterie.
+  - type: methode
+    titre: Prix
+    texte: La hausse du prix décourage une partie du public, surtout modeste.
+  - type: methode
+    titre: Fréquentation
+    texte: Moins de spectateurs, donc moins de dépenses culturelles des ménages dans ce lieu.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Moins de soutien public, prix plus élevé, fréquentation en baisse.</mark>
+- titre: Défendre un festival
+  difficulte: 3
+  type: bac
+  enonce: Un conseil municipal hésite à maintenir sa subvention de 200 000 euros à un festival de théâtre. Construis un argumentaire économique en trois points.
+  indice: Retombées, emploi, attractivité.
+  etapes:
+  - type: methode
+    titre: Retombées
+    texte: Les festivaliers dépensent en hébergement, restauration, commerces.
+  - type: methode
+    titre: Emploi
+    texte: Artistes, techniciens, saisonniers, prestataires locaux.
+  - type: methode
+    titre: Attractivité
+    texte: Image de la ville, tourisme hors saison, installation d'habitants.
+  - type: methode
+    titre: Limite
+    texte: Il faut mesurer ces retombées avec une étude sérieuse.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La subvention peut rapporter plus qu'elle ne coûte au territoire.</mark>

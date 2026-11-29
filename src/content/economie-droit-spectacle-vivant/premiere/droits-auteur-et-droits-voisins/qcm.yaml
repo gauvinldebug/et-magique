@@ -1,0 +1,37 @@
+questions:
+- question: 'Une œuvre est protégée par le droit d''auteur :'
+  choix:
+  - dès sa création, si elle est originale et mise en forme
+  - seulement après un dépôt officiel
+  - seulement si elle est publiée
+  - seulement si elle est rentable
+  bonne: 0
+  explication: Aucune formalité n'est exigée.
+  revoir: cours
+- question: 'Les droits patrimoniaux durent :'
+  choix:
+  - toute la vie de l'auteur et 70 ans après sa mort
+  - 10 ans
+  - pour toujours
+  - jusqu'à la première représentation
+  bonne: 0
+  explication: Ensuite, l'œuvre entre dans le domaine public.
+  revoir: cours
+- question: 'Les droits voisins protègent notamment :'
+  choix:
+  - les artistes-interprètes et les producteurs
+  - les auteurs seulement
+  - les spectateurs
+  - les salles de spectacle
+  bonne: 0
+  explication: Loi de 1985.
+  revoir: cours
+- question: 'La SACD représente surtout :'
+  choix:
+  - les auteurs de théâtre, de danse et de l'audiovisuel
+  - les musiciens d'orchestre
+  - les producteurs de disques
+  - les spectateurs
+  bonne: 0
+  explication: Société des auteurs et compositeurs dramatiques.
+  revoir: cours

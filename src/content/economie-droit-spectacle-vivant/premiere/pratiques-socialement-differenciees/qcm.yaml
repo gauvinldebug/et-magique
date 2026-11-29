@@ -1,0 +1,37 @@
+questions:
+- question: 'Selon Bourdieu, ce qui hiérarchise les goûts est surtout :'
+  choix:
+  - le capital culturel
+  - la taille
+  - le climat
+  - la religion
+  bonne: 0
+  explication: Le capital culturel transmis par la famille et reconnu par l'école.
+  revoir: cours
+- question: 'Un individu omnivore :'
+  choix:
+  - apprécie des genres légitimes et populaires très variés
+  - ne consomme aucune culture
+  - n'aime que l'opéra
+  - refuse le numérique
+  bonne: 0
+  explication: Peterson oppose omnivores et univores.
+  revoir: cours
+- question: 'Le facteur souvent le plus fort dans la fréquentation des théâtres :'
+  choix:
+  - le niveau de diplôme
+  - la couleur des yeux
+  - le mois de naissance
+  - la taille du logement
+  bonne: 0
+  explication: La fréquentation augmente nettement avec le diplôme.
+  revoir: cours
+- question: 'Les PCS sont une nomenclature :'
+  choix:
+  - de l'Insee, fondée sur la profession
+  - du ministère de la Culture, fondée sur les goûts
+  - de la SACEM
+  - des théâtres
+  bonne: 0
+  explication: Professions et catégories socioprofessionnelles.
+  revoir: cours

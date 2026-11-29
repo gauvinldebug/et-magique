@@ -1,0 +1,37 @@
+questions:
+- question: 'Au sens sociologique, la culture est :'
+  choix:
+  - l'ensemble des manières de penser, de sentir et d'agir partagées par un groupe
+  - l'ensemble des œuvres classiques
+  - ce que l'on apprend uniquement à l'école
+  - une qualité innée
+  bonne: 0
+  explication: La sociologie décrit toutes les manières de vivre d'un groupe.
+  revoir: cours
+- question: 'Jouer dans un orchestre amateur est une pratique de :'
+  choix:
+  - participation
+  - consommation
+  - diffusion
+  - production marchande
+  bonne: 0
+  explication: On fait soi-même, sans en faire un métier.
+  revoir: cours
+- question: Qui publie l'enquête Pratiques culturelles des Français ?
+  choix:
+  - le service statistique du ministère de la Culture (DEPS)
+  - l'Opéra de Paris
+  - la SACEM
+  - l'Assemblée nationale
+  bonne: 0
+  explication: Le DEPS du ministère de la Culture mène cette enquête depuis 1973.
+  revoir: cours
+- question: 'Ce qui distingue le spectacle vivant :'
+  choix:
+  - la présence simultanée des artistes et du public
+  - l'enregistrement de l'œuvre
+  - la gratuité
+  - la diffusion à la télévision
+  bonne: 0
+  explication: Sans co-présence, il ne s'agit plus de spectacle vivant.
+  revoir: cours

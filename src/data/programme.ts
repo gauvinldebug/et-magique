@@ -1662,4 +1662,21 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'entretien-des-locaux-impact-environnemental-et-dechets', titre: 'Nettoyer sans polluer, trier ce qu\'on jette' },
     ],
   },
+  'economie-droit-spectacle-vivant': {
+    premiere: [
+      { slug: 'culture-et-pratiques-culturelles', titre: 'Ce que les sociologues appellent culture' },
+      { slug: 'pratiques-socialement-differenciees', titre: 'Dis-moi ce que tu aimes, je devine d\'où tu viens' },
+      { slug: 'numerique-et-dissonances-culturelles', titre: 'Écrans, algorithmes et goûts mélangés' },
+      { slug: 'lire-les-chiffres-des-publics', titre: 'Faire parler les chiffres des publics' },
+      { slug: 'poids-de-la-culture-dans-economie', titre: 'La culture, une vraie branche de l\'économie' },
+      { slug: 'entreprises-du-spectacle-vivant', titre: 'Qui fabrique les spectacles ?' },
+      { slug: 'fatalite-des-couts', titre: 'Pourquoi un concert coûte toujours plus cher' },
+      { slug: 'financement-et-modele-francais', titre: 'L\'exception française : l\'État au théâtre' },
+      { slug: 'politiques-culturelles', titre: 'De Malraux à aujourd\'hui : rendre la culture accessible' },
+      { slug: 'metiers-du-spectacle-vivant', titre: 'Autour de l\'artiste, toute une équipe' },
+      { slug: 'travail-et-emploi-du-spectacle', titre: 'Salarié, indépendant, intermittent : qui est qui ?' },
+      { slug: 'reglementation-et-contrats-du-spectacle', titre: 'Les règles du jeu pour monter un spectacle' },
+      { slug: 'droits-auteur-et-droits-voisins', titre: 'Protéger la création : droits d\'auteur et droits voisins' },
+    ],
+  },
 };

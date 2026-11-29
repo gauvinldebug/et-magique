@@ -1,0 +1,73 @@
+exercices:
+- titre: Effet du numérique
+  difficulte: 1
+  type: application
+  enonce: 'Pour chaque situation, dis ce que le numérique change : a) une lycéenne d''un village voit en direct un opéra dans le cinéma de sa ville ; b) un groupe amateur publie ses morceaux et touche 10 000 auditeurs ; c) une plateforme propose toujours le même style de musique.'
+  indice: Accès, participation, recommandation.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Accès hors des lieux de spectacle grâce à la captation.
+  - type: methode
+    titre: b
+    texte: La participation amateur trouve un public.
+  - type: methode
+    titre: c
+    texte: Recommandation algorithmique qui peut enfermer dans une bulle.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Accès, participation, bulle de filtres.</mark>
+- titre: Repérer une dissonance
+  difficulte: 2
+  type: application
+  enonce: Claire, médecin, va à l'opéra, lit des romans contemporains, regarde chaque soir une émission de téléréalité et écoute du rap en courant. Son profil est-il consonant ou dissonant ? Explique.
+  indice: Légitimité des pratiques.
+  etapes:
+  - type: methode
+    titre: Pratiques légitimes
+    texte: Opéra, littérature contemporaine.
+  - type: methode
+    titre: Pratiques peu légitimes
+    texte: Téléréalité.
+  - type: methode
+    titre: Analyse
+    texte: Elle mélange des pratiques de légitimité très différente.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Profil dissonant, au sens de Lahire.</mark>
+- titre: Accès et usage
+  difficulte: 2
+  type: methode
+  enonce: 'Un élu affirme : « Grâce à internet, tout le monde peut voir les spectacles de la Comédie-Française. L''inégalité culturelle a disparu. » Discute en deux arguments.'
+  indice: Fracture des usages.
+  etapes:
+  - type: methode
+    titre: Accord partiel
+    texte: L'accès matériel est plus large et moins cher.
+  - type: methode
+    titre: Limite 1
+    texte: 'Les usages restent liés au capital culturel : il faut avoir envie et connaître les codes.'
+  - type: methode
+    titre: Limite 2
+    texte: Une captation ne remplace pas l'expérience de la salle.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'accès progresse, l'inégalité d'usage demeure.</mark>
+- titre: Lahire et Bourdieu
+  difficulte: 3
+  type: bac
+  enonce: Montre en quoi l'analyse de Lahire prolonge et nuance celle de Bourdieu.
+  indice: Moyennes contre individus.
+  etapes:
+  - type: methode
+    titre: Point commun
+    texte: Les deux montrent que les goûts sont socialement construits.
+  - type: methode
+    titre: Bourdieu
+    texte: À l'échelle des classes, les goûts sont hiérarchisés par le capital culturel.
+  - type: methode
+    titre: Lahire
+    texte: À l'échelle de l'individu, les profils sont souvent dissonants à cause de la pluralité des socialisations.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Lahire garde l'idée de goûts sociaux mais montre des individus plus mélangés.</mark>

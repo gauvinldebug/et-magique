@@ -1,0 +1,70 @@
+exercices:
+- titre: Interprète ou auteur ?
+  difficulte: 1
+  type: application
+  enonce: a) Une danseuse joue dans une pièce. b) Un dramaturge écrit une pièce. c) Un chef d'orchestre dirige un concert. d) Une compositrice écrit une musique de scène.
+  indice: Exécuter ou créer.
+  etapes:
+  - type: methode
+    titre: Interprètes
+    texte: La danseuse, le chef d'orchestre.
+  - type: methode
+    titre: Auteurs
+    texte: Le dramaturge, la compositrice.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a et c interprètes, b et d auteurs.</mark>
+- titre: Choisir le contrat
+  difficulte: 2
+  type: methode
+  enonce: 'Quel contrat pour : a) l''administratrice permanente d''une scène nationale ; b) un comédien engagé pour 30 représentations ; c) le remplacement d''une chargée de billetterie en congé maternité ?'
+  indice: CDI, CDDU, CDD.
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'CDI : emploi permanent.'
+  - type: methode
+    titre: b
+    texte: 'CDDU : emploi par nature temporaire dans le spectacle.'
+  - type: methode
+    titre: c
+    texte: CDD de remplacement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>CDI, CDDU, CDD.</mark>
+- titre: Ouvrir des droits
+  difficulte: 2
+  type: application
+  enonce: Une régisseuse a travaillé 380 heures sur les 12 derniers mois. Peut-elle être indemnisée au titre de l'annexe 8 ? Combien d'heures lui manque-t-il ?
+  indice: Seuil de 507 heures.
+  etapes:
+  - type: calcul
+    titre: Écart
+    texte: 507 − 380 = 127 heures.
+  - type: methode
+    titre: Conclusion
+    texte: 'Elle n''atteint pas le seuil : pas d''indemnisation au titre de l''intermittence pour l''instant.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Non, il lui manque 127 heures.</mark>
+- titre: Défendre l'intermittence
+  difficulte: 3
+  type: bac
+  enonce: Présente deux arguments en faveur du régime de l'intermittence et deux critiques qui lui sont adressées.
+  indice: Discontinuité, création ; coût, usages abusifs.
+  etapes:
+  - type: methode
+    titre: Pour 1
+    texte: Il permet de vivre de métiers faits de contrats courts et discontinus.
+  - type: methode
+    titre: Pour 2
+    texte: Il finance indirectement le temps de création et de répétition non rémunéré, donc la diversité des spectacles.
+  - type: methode
+    titre: Critique 1
+    texte: Son coût pour l'assurance chômage, plus élevé que les cotisations perçues.
+  - type: methode
+    titre: Critique 2
+    texte: Le recours à des contrats courts par certains employeurs, y compris pour des emplois qui pourraient être permanents.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Un régime adapté à la réalité du secteur, dont le coût et les règles restent débattus.</mark>

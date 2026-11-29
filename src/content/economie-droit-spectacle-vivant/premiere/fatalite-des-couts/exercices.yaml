@@ -1,0 +1,73 @@
+exercices:
+- titre: Le quatuor
+  difficulte: 1
+  type: application
+  enonce: Explique avec l'exemple d'un quatuor à cordes ce qu'est une productivité stagnante.
+  indice: Nombre de musiciens et durée.
+  etapes:
+  - type: methode
+    titre: Constat
+    texte: En 1800 comme aujourd'hui, il faut quatre musiciens et environ quarante minutes pour jouer l'œuvre.
+  - type: methode
+    titre: Comparaison
+    texte: Dans l'industrie, la même production demande beaucoup moins de travail qu'autrefois.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La quantité de travail nécessaire ne diminue pas : la productivité stagne.</mark>'
+- titre: Calculer un déficit
+  difficulte: 2
+  type: application
+  enonce: Une représentation coûte 12 000 euros. La salle compte 400 places, remplie à 90 %, prix moyen 25 euros. Calcule le déficit. Quel prix faudrait-il pour l'annuler, et pourquoi est-ce risqué ?
+  indice: Recettes = spectateurs × prix.
+  etapes:
+  - type: calcul
+    titre: Spectateurs
+    texte: 400 × 0,9 = 360.
+  - type: calcul
+    titre: Recettes
+    texte: '360 × 25 = 9 000 euros ; déficit : 3 000 euros.'
+  - type: calcul
+    titre: Prix d'équilibre
+    texte: 12 000 / 360 ≈ 33,3 euros.
+  - type: methode
+    titre: Risque
+    texte: Une hausse de 33 % peut faire fuir une partie du public (élasticité-prix).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Déficit de 3 000 euros ; il faudrait environ 33 euros, au risque de perdre des spectateurs.</mark>
+- titre: Associer une stratégie
+  difficulte: 2
+  type: methode
+  enonce: À quelle stratégie correspond chaque décision ? a) trois théâtres coproduisent une création ; b) une compagnie filme son spectacle et le vend à une chaîne ; c) un opéra ajoute cinq représentations.
+  indice: Productivité, activités dérivées, fréquentation.
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Gains de productivité : partage des coûts de création.'
+  - type: methode
+    titre: b
+    texte: Activités dérivées.
+  - type: methode
+    titre: c
+    texte: Accroissement de la fréquentation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Coproduction, activité dérivée, plus de dates.</mark>
+- titre: Discuter la loi de Baumol
+  difficulte: 3
+  type: bac
+  enonce: « Le spectacle vivant ne survivrait pas sans argent public. » Discute cette affirmation à l'aide de la fatalité des coûts.
+  indice: Mécanisme, soutien public, contre-exemples.
+  etapes:
+  - type: methode
+    titre: Arguments pour
+    texte: 'Productivité stagnante, salaires alignés, demande sensible au prix : déficit structurel.'
+  - type: methode
+    titre: Arguments contre
+    texte: Le secteur privé (théâtres privés, grandes tournées de variétés) vit surtout de sa billetterie grâce à de grandes salles, des têtes d'affiche et des activités dérivées.
+  - type: methode
+    titre: Nuance
+    texte: 'Sans soutien public, l''offre serait plus chère et moins diversifiée : moins de créations risquées.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Une partie du secteur survivrait, mais la diversité et l'accès en dépendent.</mark>
