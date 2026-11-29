@@ -909,8 +909,10 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'espace-et-mise-en-scene', titre: 'L\'espace et la mise en scène' },
     ],
     terminale: [
-      { slug: 'le-jeu-de-l-acteur', titre: 'Le jeu de l\'acteur' },
-      { slug: 'formes-theatrales', titre: 'Les grandes formes du théâtre' },
+      { slug: 'epreuve-ecrite-theatre', titre: 'L\'épreuve écrite de théâtre : méthode' },
+      { slug: 'chapeau-de-paille-d-italie', titre: 'Un Chapeau de paille d\'Italie, mise en scène Corsetti' },
+      { slug: 'l-autre-monde-lazar', titre: 'Voyages romanesques : L\'Autre Monde' },
+      { slug: 'gulliver-lesort-hecq', titre: 'Voyages romanesques : Gulliver' },
     ],
   },
   danse: {
