@@ -1,0 +1,37 @@
+questions:
+- question: 'La Laterna Magika est présentée en 1958 par :'
+  choix:
+  - Josef Svoboda
+  - Robert Lepage
+  - Erwin Piscator
+  - Katie Mitchell
+  bonne: 0
+  explication: Exposition universelle de Bruxelles.
+  revoir: cours
+- question: 'Sleep No More (2011) adapte :'
+  choix:
+  - Macbeth
+  - Hamlet
+  - Phèdre
+  - Le Cid
+  bonne: 0
+  explication: Théâtre immersif, Punchdrunk.
+  revoir: cours
+- question: 'Le festival de marionnettes de Charleville-Mézières existe depuis :'
+  choix:
+  - '1961'
+  - '1913'
+  - '1999'
+  - '2011'
+  bonne: 0
+  explication: Festival mondial.
+  revoir: cours
+- question: 'Le cinéma en direct montre :'
+  choix:
+  - le film et sa fabrication en même temps
+  - un film enregistré à l'avance
+  - uniquement des acteurs sans caméra
+  - une pièce radiophonique
+  bonne: 0
+  explication: Katie Mitchell.
+  revoir: cours

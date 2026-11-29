@@ -1,0 +1,37 @@
+questions:
+- question: 'La biomécanique est une méthode de :'
+  choix:
+  - Meyerhold
+  - Stanislavski
+  - Grotowski
+  - Lecoq
+  bonne: 0
+  explication: Années 1920.
+  revoir: cours
+- question: 'Vers un théâtre pauvre (1968) est de :'
+  choix:
+  - Grotowski
+  - Barba
+  - Brecht
+  - Brook
+  bonne: 0
+  explication: L'acteur au centre.
+  revoir: cours
+- question: 'Jacques Lecoq commence sa pédagogie par :'
+  choix:
+  - le masque neutre
+  - la mémoire affective
+  - le gestus
+  - l'alexandrin
+  bonne: 0
+  explication: École ouverte en 1956.
+  revoir: cours
+- question: 'L''Odin Teatret est fondé par :'
+  choix:
+  - Eugenio Barba
+  - Jerzy Grotowski
+  - Lee Strasberg
+  - Michael Tchekhov
+  bonne: 0
+  explication: En 1964.
+  revoir: cours

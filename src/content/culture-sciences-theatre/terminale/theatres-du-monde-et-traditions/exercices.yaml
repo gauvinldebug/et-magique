@@ -1,0 +1,61 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Zeami, Izumo no Okuni, Mei Lanfang, dalang, mudras ; à : kathakali, wayang kulit, opéra de Pékin, nô, kabuki.'
+  indice: Cinq repères.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Zeami : nô ; Izumo no Okuni : kabuki ; Mei Lanfang : opéra de Pékin ; dalang : wayang kulit ; mudras : kathakali.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq associations.</mark>
+- titre: Nô ou kabuki ?
+  difficulte: 2
+  type: methode
+  enonce: 'Compare le nô et le kabuki : origine, jeu, esthétique.'
+  indice: Sobriété ou spectacle.
+  etapes:
+  - type: methode
+    titre: Nô
+    texte: XIVe siècle, Zeami ; masques, lenteur, sobriété, fantômes et dieux.
+  - type: methode
+    titre: Kabuki
+    texte: XVIIe siècle, Okuni ; maquillages, couleurs, effets, onnagata, hanamichi, mie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le nô suggère, le kabuki éblouit.</mark>
+- titre: Formes primitives ?
+  difficulte: 2
+  type: piege
+  enonce: Un élève parle des « théâtres primitifs d'Asie ». Corrige.
+  indice: Codification et formation.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Préjugé qui ignore l'histoire et la complexité de ces formes.
+  - type: methode
+    titre: Arguments
+    texte: Le nô a une théorie écrite au XIVe siècle ; le kathakali exige des années de formation ; ces formes évoluent encore.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ce sont des traditions savantes, codifiées et vivantes.</mark>
+- titre: Emprunter ou s'approprier ?
+  difficulte: 3
+  type: bac
+  enonce: Les emprunts des metteurs en scène occidentaux aux théâtres d'Asie sont-ils un enrichissement ou une appropriation ? Propose un plan.
+  indice: Exemples et nuances.
+  etapes:
+  - type: methode
+    titre: I
+    texte: 'Un enrichissement : Artaud, Brecht, Mnouchkine trouvent des langages du corps et de la convention qui renouvellent le théâtre occidental.'
+  - type: methode
+    titre: II
+    texte: 'Un risque d''appropriation : prendre des formes sans connaître leur sens, en faire un décor exotique.'
+  - type: methode
+    titre: III
+    texte: 'Une voie : collaboration avec des artistes de ces traditions, formation réelle, troupes internationales (Brook, Mnouchkine).'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>L'emprunt enrichit quand il repose sur la connaissance et l'échange.</mark>

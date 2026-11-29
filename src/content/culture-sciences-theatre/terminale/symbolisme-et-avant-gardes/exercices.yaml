@@ -1,0 +1,64 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Maeterlinck, Jarry, Apollinaire, Artaud, Schlemmer ; à : Ballet triadique, Les Mamelles de Tirésias, Le Théâtre et son double, Pelléas et Mélisande, Ubu roi.'
+  indice: Cinq repères.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Maeterlinck : Pelléas et Mélisande ; Jarry : Ubu roi ; Apollinaire : Les Mamelles de Tirésias ; Artaud : Le Théâtre et son double ; Schlemmer : Ballet triadique.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq associations.</mark>
+- titre: Le scandale d'Ubu
+  difficulte: 2
+  type: methode
+  enonce: Explique pourquoi la création d'Ubu roi en 1896 fait scandale.
+  indice: Mot, personnage, jeu.
+  etapes:
+  - type: methode
+    titre: Langage
+    texte: Le premier mot, « Merdre ! », grossier et déformé, choque d'emblée.
+  - type: methode
+    titre: Personnage
+    texte: Un roi grotesque, glouton et cruel, sans aucune grandeur.
+  - type: methode
+    titre: Jeu
+    texte: 'Acteurs-marionnettes, pancartes, décor incohérent : refus du réalisme.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une provocation qui attaque à la fois le bon goût et le pouvoir.</mark>
+- titre: La cruauté
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève affirme : « Le théâtre de la cruauté consiste à montrer des scènes violentes et sanglantes. » Corrige.'
+  indice: Sens du mot chez Artaud.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Prendre « cruauté » au sens courant.
+  - type: methode
+    titre: Sens
+    texte: Rigueur absolue, nécessité, force qui atteint le spectateur dans ses nerfs et sa sensibilité par tous les langages de la scène.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La cruauté est une intensité, pas une accumulation de violence.</mark>
+- titre: L'héritage d'Artaud
+  difficulte: 3
+  type: bac
+  enonce: Montre l'influence d'Artaud sur le théâtre de la seconde moitié du XXe siècle.
+  indice: Corps, spectateur, rituel.
+  etapes:
+  - type: methode
+    titre: Corps
+    texte: Grotowski fait du corps de l'acteur le centre du théâtre.
+  - type: methode
+    titre: Spectateur
+    texte: Dispositifs qui entourent le public ; théâtre immersif.
+  - type: methode
+    titre: Rituel
+    texte: Brook, le Living Theatre, la performance cherchent un théâtre d'expérience plus que de récit.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Artaud, qui a peu réalisé, a inspiré un théâtre du corps et de l'expérience.</mark>

@@ -1,0 +1,64 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Svoboda, Katie Mitchell, Punchdrunk, Adrien M & Claire B, Cyril Teste ; à : Sleep No More, Laterna Magika, projections numériques interactives, Festen, cinéma en direct.'
+  indice: Cinq repères.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Svoboda : Laterna Magika ; Mitchell : cinéma en direct ; Punchdrunk : Sleep No More ; Adrien M & Claire B : projections interactives ; Teste : Festen.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq associations.</mark>
+- titre: Ce que change la caméra
+  difficulte: 2
+  type: methode
+  enonce: Donne trois effets de la vidéo en direct sur la représentation.
+  indice: Jeu, espace, regard.
+  etapes:
+  - type: methode
+    titre: Jeu
+    texte: 'Gros plans : l''acteur peut jouer plus petit, comme au cinéma.'
+  - type: methode
+    titre: Espace
+    texte: On voit des lieux cachés au public (coulisses, pièces fermées).
+  - type: methode
+    titre: Regard
+    texte: Le spectateur choisit entre l'acteur réel et son image, et compare les deux.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La caméra transforme le jeu, l'espace et le regard.</mark>
+- titre: Immersif ou participatif ?
+  difficulte: 2
+  type: piege
+  enonce: Un élève dit que Sleep No More est un spectacle participatif « parce que le public bouge ». Nuance.
+  indice: Se déplacer ou agir ?
+  etapes:
+  - type: piege
+    titre: Confusion
+    texte: Se déplacer dans l'espace de la fiction n'est pas agir sur elle.
+  - type: methode
+    titre: Précision
+    texte: Dans Sleep No More, le public, masqué et muet, est immergé et choisit ce qu'il suit, mais ne change pas l'histoire.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Immersif, oui ; participatif au sens d'agir sur l'action, non.</mark>
+- titre: Dissertation
+  difficulte: 3
+  type: bac
+  enonce: « Les nouvelles technologies menacent-elles le théâtre ? » Propose un plan argumenté.
+  indice: Présence, outil, renouvellement.
+  etapes:
+  - type: methode
+    titre: I
+    texte: 'Un risque : écrans et casques peuvent effacer la présence vivante et partagée qui fait le théâtre.'
+  - type: methode
+    titre: II
+    texte: 'Mais le théâtre a toujours absorbé les techniques (machinerie, électricité, film) et les met au service du jeu : Lepage, Mitchell, Adrien M & Claire B.'
+  - type: methode
+    titre: III
+    texte: Elles renouvellent la narration et la place du spectateur (immersion, choix), à condition que le corps de l'acteur et la rencontre restent au centre.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La technologie ne menace pas le théâtre quand elle sert la présence au lieu de la remplacer.</mark>

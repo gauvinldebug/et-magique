@@ -1,0 +1,37 @@
+questions:
+- question: 'L''Espace vide (1968) est un livre de :'
+  choix:
+  - Peter Brook
+  - Antoine Vitez
+  - Patrice Chéreau
+  - Jacques Copeau
+  bonne: 0
+  explication: Il suffit d'un espace vide...
+  revoir: cours
+- question: 'Le Ring de Chéreau à Bayreuth date de :'
+  choix:
+  - '1976'
+  - '1913'
+  - '1947'
+  - '1999'
+  bonne: 0
+  explication: Transposition au XIXe siècle industriel.
+  revoir: cours
+- question: '« Théâtre élitaire pour tous » est une formule de :'
+  choix:
+  - Antoine Vitez
+  - Jean Vilar
+  - Ariane Mnouchkine
+  - Claude Régy
+  bonne: 0
+  explication: Exigeant et accessible.
+  revoir: cours
+- question: 'La surmarionnette est une idée de :'
+  choix:
+  - Edward Gordon Craig
+  - Adolphe Appia
+  - Stanislavski
+  - Brecht
+  bonne: 0
+  explication: Un acteur entièrement maîtrisé.
+  revoir: cours

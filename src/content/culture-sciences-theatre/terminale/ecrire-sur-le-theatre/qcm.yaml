@@ -1,0 +1,37 @@
+questions:
+- question: 'La problématique est :'
+  choix:
+  - la question précise que traite le devoir
+  - la liste des spectacles vus
+  - la conclusion
+  - le titre du sujet recopié
+  bonne: 0
+  explication: Reformulée à partir du sujet.
+  revoir: cours
+- question: 'Un paragraphe argumentatif commence par :'
+  choix:
+  - l'idée
+  - l'exemple
+  - la conclusion
+  - une liste de noms
+  bonne: 0
+  explication: Puis explication, exemple, analyse.
+  revoir: cours
+- question: 'Le carnet de bord sert surtout à :'
+  choix:
+  - retrouver des exemples précis de spectacles
+  - réviser l'alexandrin
+  - réserver des places
+  - copier des critiques
+  bonne: 0
+  explication: Notes et croquis à chaud.
+  revoir: cours
+- question: 'Un plan dialectique suit le schéma :'
+  choix:
+  - thèse, antithèse, dépassement
+  - introduction, conclusion
+  - chronologique
+  - exemple, exemple, exemple
+  bonne: 0
+  explication: Oui, mais, en réalité.
+  revoir: cours

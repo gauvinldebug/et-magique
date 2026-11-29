@@ -1,0 +1,61 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Lehmann, Wilson, Kaprow, Abramović, Philip Glass ; à : The Artist Is Present, Einstein on the Beach (musique), happening, Le Regard du sourd, Le Théâtre postdramatique.'
+  indice: Cinq repères.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Lehmann : Le Théâtre postdramatique ; Wilson : Le Regard du sourd ; Kaprow : happening ; Abramović : The Artist Is Present ; Glass : musique d''Einstein on the Beach.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq associations.</mark>
+- titre: Représentation ou performance ?
+  difficulte: 2
+  type: methode
+  enonce: Un acteur joue un marathonien qui s'effondre ; une performeuse court réellement pendant deux heures sur scène. Compare.
+  indice: Fiction et réel.
+  etapes:
+  - type: methode
+    titre: Acteur
+    texte: Il représente la fatigue, de façon reproductible chaque soir ; le danger est simulé.
+  - type: methode
+    titre: Performeuse
+    texte: La fatigue est réelle, le risque aussi ; le temps de la scène est le temps réel.
+  - type: conc
+    titre: Réponse
+    texte: <mark>D'un côté la fiction, de l'autre l'action réelle.</mark>
+- titre: Sans texte ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Le théâtre postdramatique, c''est un théâtre sans texte. » Nuance.'
+  indice: Place du texte.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre décentrement et absence.
+  - type: methode
+    titre: Nuance
+    texte: Le texte peut être présent, fragmenté, projeté, chanté ; il n'est simplement plus le centre qui organise tout.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le texte devient un élément parmi d'autres.</mark>
+- titre: Analyser l'inanalysable ?
+  difficulte: 3
+  type: bac
+  enonce: « Peut-on analyser un spectacle qui ne raconte pas d'histoire ? » Propose un plan.
+  indice: Méthode adaptée.
+  etapes:
+  - type: methode
+    titre: I
+    texte: 'La difficulté : l''analyse habituelle part de la fable et des personnages.'
+  - type: methode
+    titre: II
+    texte: 'Une autre méthode : décrire les éléments, le temps, la présence, les relations entre images, sons et corps.'
+  - type: methode
+    titre: III
+    texte: 'L''expérience du spectateur devient un objet d''analyse : effets, interprétations multiples.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>On peut analyser ce qu'un spectacle fait vivre, même s'il ne raconte pas.</mark>

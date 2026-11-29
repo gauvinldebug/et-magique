@@ -1,0 +1,70 @@
+exercices:
+- titre: Dramatique ou épique ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe : le spectateur s''identifie au héros ; une pancarte annonce la scène ; la tension porte sur le dénouement ; un acteur commente son personnage ; lumière tamisée et décor réaliste ; un song interrompt l''action.'
+  indice: Illusion ou distance.
+  etapes:
+  - type: methode
+    titre: Dramatique
+    texte: Identification, tension sur le dénouement, lumière tamisée et décor réaliste.
+  - type: methode
+    titre: Épique
+    texte: Pancarte, commentaire de l'acteur, song.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois et trois.</mark>
+- titre: Le sens du titre
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi Brecht appelle-t-il sa pièce La Résistible Ascension d'Arturo Ui ?
+  indice: Le mot « résistible ».
+  etapes:
+  - type: methode
+    titre: Sujet
+    texte: L'arrivée au pouvoir de Hitler, transposée chez les gangsters de Chicago.
+  - type: methode
+    titre: Résistible
+    texte: 'Elle aurait pu être empêchée : ce n''était pas une fatalité.'
+  - type: methode
+    titre: Portée
+    texte: Le spectateur doit comprendre les mécanismes pour pouvoir résister à l'avenir.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le titre résume le projet épique : montrer que l''histoire n''est pas une fatalité.</mark>'
+- titre: Grandiose ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Le théâtre épique est un théâtre grandiose avec des héros. » Corrige.'
+  indice: Origine du mot.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre le sens courant d'« épique » et le sens brechtien.
+  - type: methode
+    titre: Correction
+    texte: 'Épique vient de l''épopée, un récit : le théâtre épique raconte et commente, il est souvent fait de personnages ordinaires.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Épique signifie narratif et distancié chez Brecht.</mark>
+- titre: Mettre en scène Mère Courage
+  difficulte: 3
+  type: bac
+  enonce: Propose des choix de mise en scène pour la dernière scène de Mère Courage, fidèles à l'esthétique épique.
+  indice: Procédés de distanciation.
+  etapes:
+  - type: methode
+    titre: Espace
+    texte: Plateau vide, la charrette seule ; projecteurs visibles, lumière blanche.
+  - type: methode
+    titre: Pancarte
+    texte: Une projection annonce l'année et le nombre de morts de la guerre.
+  - type: methode
+    titre: Jeu
+    texte: Mère Courage tire sa charrette en tournant sur le plateau, gestus de l'obstination ; aucune musique pathétique.
+  - type: methode
+    titre: Song
+    texte: Le chant des soldats reprend, ironique, pendant qu'elle repart.
+  - type: conc
+    titre: Conclusion
+    texte: '<mark>Le spectateur est ému mais comprend ce qu''elle ne comprend pas : la guerre la détruit.</mark>'
