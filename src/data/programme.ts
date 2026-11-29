@@ -1804,4 +1804,26 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'egalite-de-traitement-au-travail', titre: 'L\'égalité de traitement au travail' },
     ],
   },
+  'economie-droit': {
+    seconde: [
+      { slug: 'agents-economiques-et-echanges', titre: 'Les agents économiques et leurs échanges' },
+      { slug: 'cadre-juridique', titre: 'Le cadre juridique : règle de droit, sources et juridictions' },
+      { slug: 'le-contrat', titre: 'Le contrat : formaliser les relations' },
+      { slug: 'consommation-des-menages', titre: 'Les tendances de la consommation des ménages' },
+      { slug: 'nouveaux-modes-de-consommation', titre: 'L\'évolution des modes de consommation' },
+      { slug: 'protection-du-consommateur', titre: 'La protection du consommateur' },
+    ],
+    premiere: [
+      { slug: 'choix-de-production', titre: 'Les choix de l\'entreprise en matière de production' },
+      { slug: 'performance-et-rse', titre: 'Au-delà du profit : la responsabilité sociale des entreprises' },
+      { slug: 'numerique-et-production', titre: 'Le numérique transforme la production' },
+      { slug: 'mesurer-activite-economique', titre: 'Mesurer l\'activité économique' },
+      { slug: 'etat-et-politique-economique', titre: 'L\'action de l\'État sur l\'activité économique' },
+    ],
+    terminale: [
+      { slug: 'numerique-et-travail', titre: 'Le numérique transforme les modalités du travail' },
+      { slug: 'statuts-relation-de-travail', titre: 'Salarié ou indépendant : les statuts de la relation de travail' },
+      { slug: 'formation-tout-au-long-de-la-vie', titre: 'Se former tout au long de la vie' },
+    ],
+  },
 };

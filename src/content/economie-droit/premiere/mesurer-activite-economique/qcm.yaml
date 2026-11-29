@@ -1,0 +1,37 @@
+questions:
+- question: 'Le PIB correspond à :'
+  choix:
+  - la somme des valeurs ajoutées
+  - le budget de l'État
+  - les exportations
+  - le patrimoine des ménages
+  bonne: 0
+  explication: Plus impôts sur les produits, moins subventions.
+  revoir: cours
+- question: 'L''IDH prend en compte :'
+  choix:
+  - la santé, l'éducation et le niveau de vie
+  - uniquement le PIB
+  - les exportations
+  - le taux de chômage seulement
+  bonne: 0
+  explication: Indicateur entre 0 et 1.
+  revoir: cours
+- question: 'Un solde commercial négatif signifie :'
+  choix:
+  - plus d'importations que d'exportations
+  - plus d'exportations que d'importations
+  - un budget de l'État excédentaire
+  - une forte croissance
+  bonne: 0
+  explication: Déficit commercial.
+  revoir: cours
+- question: 'Une limite du PIB est qu''il :'
+  choix:
+  - ne mesure pas le travail domestique
+  - mesure la production
+  - s'exprime en euros
+  - se calcule chaque année
+  bonne: 0
+  explication: Activités non rémunérées exclues.
+  revoir: cours

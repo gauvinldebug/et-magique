@@ -1,0 +1,70 @@
+exercices:
+- titre: Classer les pratiques
+  difficulte: 1
+  type: application
+  enonce: 'Classe : louer une perceuse ; acheter un téléphone reconditionné ; s''abonner à une plateforme vidéo ; acheter des légumes à la ferme ; déposer ses bouteilles au recyclage.'
+  indice: Circulaire, usage, local.
+  etapes:
+  - type: methode
+    titre: Usage
+    texte: Louer une perceuse ; abonnement vidéo.
+  - type: methode
+    titre: Économie circulaire
+    texte: Téléphone reconditionné ; recyclage des bouteilles.
+  - type: methode
+    titre: Consommation locale
+    texte: Légumes à la ferme.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois logiques nouvelles de consommation.</mark>
+- titre: Avantages et limites
+  difficulte: 2
+  type: methode
+  enonce: Présente deux avantages et deux limites de l'achat de vêtements d'occasion sur une place de marché.
+  indice: Économique, environnemental, social.
+  etapes:
+  - type: methode
+    titre: Avantages
+    texte: Prix plus bas ; réemploi qui limite la production de vêtements neufs et les déchets.
+  - type: methode
+    titre: Limites
+    texte: Livraisons individuelles et emballages ; tentation d'acheter davantage.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le bilan dépend des quantités achetées.</mark>
+- titre: Plateforme ou vendeur ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un client dit : « J''ai acheté un casque sur une place de marché, donc c''est la plateforme qui me l''a vendu. » Corrige.'
+  indice: Qui est le vendeur ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre la plateforme et le vendeur.
+  - type: methode
+    titre: Place de marché
+    texte: Elle met en relation l'acheteur et un vendeur tiers, professionnel ou particulier, et prend une commission.
+  - type: methode
+    titre: Conséquence
+    texte: Les droits de l'acheteur dépendent du statut du vendeur (professionnel ou particulier).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il faut identifier le vendeur réel.</mark>
+- titre: Enjeux du e-commerce
+  difficulte: 3
+  type: bac
+  enonce: Dans une ville moyenne, plusieurs magasins de chaussures ferment tandis qu'un entrepôt logistique ouvre en périphérie. Rédige un court développement sur les enjeux économiques et sociaux de l'évolution des modes de consommation.
+  indice: Introduction, deux parties, conclusion.
+  etapes:
+  - type: methode
+    titre: Introduction
+    texte: Le numérique et les nouveaux modes d'achat modifient la place du commerce traditionnel.
+  - type: methode
+    titre: Opportunités
+    texte: Nouveaux emplois logistiques, prix compétitifs, choix plus large pour les consommateurs.
+  - type: methode
+    titre: Risques
+    texte: Fermeture de commerces de centre-ville, emplois parfois plus précaires, trafic de camions et de livraisons.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>L'évolution crée de la valeur, mais la déplace et pose des questions d'aménagement et de qualité de l'emploi.</mark>

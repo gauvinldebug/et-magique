@@ -1,0 +1,76 @@
+exercices:
+- titre: Quel contrat ?
+  difficulte: 1
+  type: application
+  enonce: 'Indique le contrat adapté : remplacer un salarié en arrêt maladie ; embaucher durablement un comptable ; renforcer l''équipe d''une station de ski en hiver ; faire appel à une agence pour un manutentionnaire pendant deux semaines.'
+  indice: Cas de recours.
+  etapes:
+  - type: methode
+    titre: Arrêt maladie
+    texte: CDD de remplacement.
+  - type: methode
+    titre: Comptable
+    texte: CDI.
+  - type: methode
+    titre: Station de ski
+    texte: CDD saisonnier.
+  - type: methode
+    titre: Agence
+    texte: Contrat de travail temporaire.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le CDI reste la règle ; les autres contrats répondent à des besoins temporaires.</mark>
+- titre: Calcul des heures supplémentaires
+  difficulte: 2
+  type: methode
+  enonce: Un salarié payé 13 € de l'heure travaille 43 heures une semaine. Calcule sa rémunération brute pour cette semaine avec une majoration de 25 % pour les heures supplémentaires.
+  indice: 35 h + 8 h majorées.
+  etapes:
+  - type: calcul
+    titre: Heures normales
+    texte: 35 × 13 = 455 €.
+  - type: calcul
+    titre: Heures supplémentaires
+    texte: 8 × 13 × 1,25 = 130 €.
+  - type: calcul
+    titre: Total
+    texte: 455 + 130 = 585 € brut.
+  - type: conc
+    titre: Réponse
+    texte: <mark>585 € brut.</mark>
+- titre: L'intérimaire
+  difficulte: 2
+  type: piege
+  enonce: Un intérimaire en mission dans un entrepôt pense que son employeur est l'entrepôt. A-t-il raison ?
+  indice: Relation à trois.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre l'entreprise utilisatrice et l'employeur.
+  - type: methode
+    titre: Employeur
+    texte: L'entreprise de travail temporaire signe son contrat de mission et le paie.
+  - type: methode
+    titre: Entreprise utilisatrice
+    texte: Elle dirige son travail au quotidien et doit assurer sa sécurité sur place.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Son employeur est l'agence d'intérim.</mark>
+- titre: Requalification
+  difficulte: 3
+  type: bac
+  enonce: Lucas travaille comme « auto-entrepreneur » pour une seule entreprise de nettoyage, qui fixe ses horaires, lui donne un planning, lui fournit le matériel et retient sur ses factures en cas de retard. Il demande à être reconnu salarié. Analyse la situation.
+  indice: Problème, règles, application.
+  etapes:
+  - type: methode
+    titre: Problème
+    texte: Le contrat de prestation de services peut-il être requalifié en contrat de travail ?
+  - type: methode
+    titre: Règles
+    texte: 'Le contrat de travail suppose un lien de subordination : ordres, contrôle, sanctions ; le juge s''attache à la réalité de la relation.'
+  - type: methode
+    titre: Application
+    texte: 'Horaires et planning imposés, matériel fourni, retenues en cas de retard (sanction), client unique : la subordination est caractérisée.'
+  - type: conc
+    titre: Solution
+    texte: <mark>Lucas peut saisir le conseil de prud'hommes pour obtenir la requalification et les droits d'un salarié.</mark>

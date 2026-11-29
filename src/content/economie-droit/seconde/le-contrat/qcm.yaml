@@ -1,0 +1,37 @@
+questions:
+- question: 'Le dol est :'
+  choix:
+  - une tromperie volontaire pour obtenir le consentement
+  - une erreur involontaire
+  - une clause de prix
+  - un retard de livraison
+  bonne: 0
+  explication: C'est un vice du consentement.
+  revoir: cours
+- question: 'Pour engager la responsabilité contractuelle, il faut :'
+  choix:
+  - une inexécution, un dommage et un lien de causalité
+  - seulement un dommage
+  - une infraction pénale
+  - l'accord du juge à l'avance
+  bonne: 0
+  explication: Trois conditions cumulatives.
+  revoir: cours
+- question: 'Un médecin est en principe tenu à :'
+  choix:
+  - une obligation de moyens
+  - une obligation de résultat
+  - aucune obligation
+  - une obligation de vente
+  bonne: 0
+  explication: Il ne garantit pas la guérison.
+  revoir: cours
+- question: 'Un contrat légalement formé :'
+  choix:
+  - tient lieu de loi entre les parties
+  - peut être annulé librement par une partie
+  - n'a aucune valeur sans notaire
+  - ne s'applique qu'aux entreprises
+  bonne: 0
+  explication: Force obligatoire.
+  revoir: cours

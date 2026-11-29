@@ -1,0 +1,70 @@
+exercices:
+- titre: Calcul de croissance
+  difficulte: 1
+  type: application
+  enonce: Le PIB d'un pays passe de 2 400 à 2 436 milliards d'euros en volume. Calcule le taux de croissance.
+  indice: Variation en pourcentage.
+  etapes:
+  - type: calcul
+    titre: Variation
+    texte: 2 436 − 2 400 = 36.
+  - type: calcul
+    titre: Taux
+    texte: 36 ÷ 2 400 × 100 = 1,5 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Croissance de 1,5 %.</mark>
+- titre: Solde commercial
+  difficulte: 2
+  type: methode
+  enonce: Une année, un pays exporte pour 600 milliards d'euros de biens et importe pour 680 milliards. Calcule le solde, qualifie-le et donne une cause possible.
+  indice: Exportations − importations.
+  etapes:
+  - type: calcul
+    titre: Solde
+    texte: 600 − 680 = −80 milliards.
+  - type: methode
+    titre: Qualification
+    texte: Déficit commercial.
+  - type: methode
+    titre: Cause possible
+    texte: Forte facture énergétique, ou industrie peu compétitive dans certains secteurs.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Déficit de 80 milliards d'euros.</mark>
+- titre: Le PIB mesure tout ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève dit : « Le PIB a augmenté, donc tout le monde vit mieux. » Corrige.'
+  indice: Limites du PIB.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre croissance et bien-être de tous.
+  - type: methode
+    titre: Répartition
+    texte: La richesse peut être captée par une partie de la population.
+  - type: methode
+    titre: Environnement
+    texte: La croissance peut s'accompagner de pollutions qui dégradent la santé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le PIB doit être complété par d'autres indicateurs.</mark>
+- titre: Comparer deux pays
+  difficulte: 3
+  type: bac
+  enonce: 'Pays A : PIB par habitant élevé, croissance 1 %, IDH 0,93, émissions de CO₂ par habitant élevées. Pays B : PIB par habitant moyen, croissance 6 %, IDH 0,70, émissions faibles. Compare leur situation en mobilisant les notions de croissance, de développement et de développement durable.'
+  indice: Trois angles.
+  etapes:
+  - type: methode
+    titre: Croissance
+    texte: B croît beaucoup plus vite que A.
+  - type: methode
+    titre: Développement
+    texte: 'A est bien plus développé (IDH 0,93 contre 0,70) : santé, éducation, niveau de vie.'
+  - type: methode
+    titre: Développement durable
+    texte: 'A pollue davantage par habitant : son modèle est moins durable.'
+  - type: conc
+    titre: Conclusion
+    texte: '<mark>Aucun indicateur ne suffit seul : il faut croiser croissance, développement et durabilité.</mark>'

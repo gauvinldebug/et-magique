@@ -1,0 +1,37 @@
+questions:
+- question: 'La maintenance prédictive consiste à :'
+  choix:
+  - anticiper les pannes grâce aux données des machines
+  - réparer après la panne
+  - acheter des machines neuves chaque année
+  - supprimer les machines
+  bonne: 0
+  explication: Optimisation de l'outil de production.
+  revoir: cours
+- question: 'La personnalisation de masse permet :'
+  choix:
+  - d'adapter le produit à chaque client à grande échelle
+  - de produire un seul modèle
+  - de supprimer les commandes
+  - de vendre sans client
+  bonne: 0
+  explication: Grâce à une production flexible.
+  revoir: cours
+- question: 'L''exploitation des données personnelles est encadrée par :'
+  choix:
+  - le RGPD
+  - le Code de la route
+  - la norme ISO 14001
+  - le SMIC
+  bonne: 0
+  explication: Règlement européen de 2018.
+  revoir: cours
+- question: 'Produire en flux tendus signifie :'
+  choix:
+  - produire au plus près de la demande avec peu de stocks
+  - produire beaucoup à l'avance
+  - stocker un maximum
+  - fermer l'usine
+  bonne: 0
+  explication: Le numérique facilite ce mode.
+  revoir: cours

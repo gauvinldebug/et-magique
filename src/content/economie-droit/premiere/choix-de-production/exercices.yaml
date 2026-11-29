@@ -1,0 +1,64 @@
+exercices:
+- titre: Classer les facteurs
+  difficulte: 1
+  type: application
+  enonce: 'Dans un salon de coiffure, classe : la coiffeuse, les fauteuils, le shampoing, les ciseaux, l''électricité, l''apprentie.'
+  indice: Travail, capital fixe, consommations intermédiaires.
+  etapes:
+  - type: methode
+    titre: Travail
+    texte: Coiffeuse, apprentie.
+  - type: methode
+    titre: Capital fixe
+    texte: Fauteuils, ciseaux.
+  - type: methode
+    titre: Consommations intermédiaires
+    texte: Shampoing, électricité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois catégories de ressources.</mark>
+- titre: Calcul de la valeur ajoutée
+  difficulte: 2
+  type: methode
+  enonce: Une pizzeria réalise un chiffre d'affaires annuel de 280 000 €. Elle achète pour 95 000 € d'ingrédients, 12 000 € d'énergie et 8 000 € d'emballages. Calcule sa valeur ajoutée.
+  indice: CA − consommations intermédiaires.
+  etapes:
+  - type: calcul
+    titre: Consommations intermédiaires
+    texte: 95 000 + 12 000 + 8 000 = 115 000 €.
+  - type: calcul
+    titre: Valeur ajoutée
+    texte: 280 000 − 115 000 = 165 000 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>165 000 € de richesse créée.</mark>
+- titre: Chiffre d'affaires et richesse
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève affirme : « Le supermarché a créé 10 millions d''euros de richesse, puisque c''est son chiffre d''affaires. » Corrige.'
+  indice: Achats revendus.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre chiffre d'affaires et valeur ajoutée.
+  - type: methode
+    titre: Explication
+    texte: 'Le supermarché a acheté la plupart des produits qu''il revend : ces achats sont des consommations intermédiaires.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Sa richesse créée est bien inférieure à son chiffre d'affaires.</mark>
+- titre: Externaliser la comptabilité
+  difficulte: 3
+  type: bac
+  enonce: Une PME de 25 salariés hésite à confier sa comptabilité à un cabinet extérieur plutôt que de garder sa comptable, qui part à la retraite. Présente les arguments pour et contre, puis conclus.
+  indice: Coûts, compétences, dépendance.
+  etapes:
+  - type: methode
+    titre: Pour
+    texte: Pas de recrutement ni de salaire fixe ; compétences spécialisées et à jour ; l'entreprise se concentre sur son cœur de métier.
+  - type: methode
+    titre: Contre
+    texte: Dépendance envers le cabinet ; informations moins disponibles au quotidien ; coût qui peut augmenter.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>L'externalisation est intéressante si le cabinet offre un service fiable à un coût inférieur à un poste interne.</mark>

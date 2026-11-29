@@ -1,0 +1,37 @@
+questions:
+- question: 'Le droit de rétractation pour un achat en ligne est de :'
+  choix:
+  - 14 jours
+  - 7 jours
+  - 30 jours
+  - 2 ans
+  bonne: 0
+  explication: Sans justification.
+  revoir: cours
+- question: 'La garantie légale de conformité d''un bien neuf dure :'
+  choix:
+  - 2 ans
+  - 6 mois
+  - 10 ans
+  - 14 jours
+  bonne: 0
+  explication: Gratuite, à la charge du vendeur.
+  revoir: cours
+- question: 'L''autorité qui protège les données personnelles en France est :'
+  choix:
+  - la CNIL
+  - la DGCCRF
+  - l'INSEE
+  - la Banque de France
+  bonne: 0
+  explication: Elle peut sanctionner.
+  revoir: cours
+- question: 'L''asymétrie d''information signifie que :'
+  choix:
+  - une partie en sait plus que l'autre
+  - les deux parties sont égales
+  - le prix est fixé par l'État
+  - le contrat est oral
+  bonne: 0
+  explication: Le professionnel connaît mieux le produit.
+  revoir: cours

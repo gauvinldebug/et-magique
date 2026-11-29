@@ -1,0 +1,37 @@
+questions:
+- question: 'Le télétravail repose en principe sur :'
+  choix:
+  - le volontariat
+  - une obligation légale pour tous
+  - une décision du maire
+  - un tirage au sort
+  bonne: 0
+  explication: Sauf circonstances exceptionnelles.
+  revoir: cours
+- question: 'Le droit à la déconnexion existe depuis :'
+  choix:
+  - '2017'
+  - '1936'
+  - '1789'
+  - '2030'
+  bonne: 0
+  explication: Inscrit dans le Code du travail.
+  revoir: cours
+- question: 'Un télétravailleur a :'
+  choix:
+  - les mêmes droits que les salariés sur site
+  - moins de droits
+  - aucun droit au repos
+  - un statut d'indépendant
+  bonne: 0
+  explication: Égalité de traitement.
+  revoir: cours
+- question: 'La surveillance des salariés doit être :'
+  choix:
+  - proportionnée et annoncée
+  - permanente et secrète
+  - interdite dans tous les cas
+  - réservée aux mineurs
+  bonne: 0
+  explication: Respect de la vie privée.
+  revoir: cours

@@ -1,0 +1,37 @@
+questions:
+- question: 'L''élément décisif du contrat de travail est :'
+  choix:
+  - le lien de subordination
+  - le lieu de travail
+  - la durée du contrat
+  - le nombre de clients
+  bonne: 0
+  explication: Ordres, contrôle, sanctions.
+  revoir: cours
+- question: 'La durée légale du travail en France est de :'
+  choix:
+  - 35 heures par semaine
+  - 39 heures par semaine
+  - 48 heures par semaine
+  - 30 heures par semaine
+  bonne: 0
+  explication: Au-delà, heures supplémentaires.
+  revoir: cours
+- question: 'Un CDD peut être conclu pour :'
+  choix:
+  - remplacer un salarié absent
+  - pourvoir durablement un emploi permanent
+  - éviter de payer des congés
+  - tout emploi sans limite
+  bonne: 0
+  explication: Cas de recours limités.
+  revoir: cours
+- question: 'Un travailleur indépendant signe avec ses clients :'
+  choix:
+  - un contrat de prestation de services
+  - un contrat de travail
+  - un CDD
+  - un contrat d'apprentissage
+  bonne: 0
+  explication: Sans subordination.
+  revoir: cours

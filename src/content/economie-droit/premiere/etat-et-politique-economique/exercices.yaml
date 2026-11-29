@@ -1,0 +1,76 @@
+exercices:
+- titre: Quelle fonction ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe : construire un lycée ; verser le RSA ; financer la gendarmerie ; lancer un plan de relance ; appliquer un impôt sur le revenu progressif.'
+  indice: Quatre fonctions.
+  etapes:
+  - type: methode
+    titre: Allocation
+    texte: Construire un lycée.
+  - type: methode
+    titre: Redistribution
+    texte: RSA, impôt progressif.
+  - type: methode
+    titre: Régalienne
+    texte: Gendarmerie.
+  - type: methode
+    titre: Régulation
+    texte: Plan de relance.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque mesure relève d'une fonction.</mark>
+- titre: Active ou passive ?
+  difficulte: 2
+  type: methode
+  enonce: 'Classe ces mesures : allocation chômage ; formation d''un demandeur d''emploi au métier de cariste ; aide à l''embauche d''un apprenti ; préretraite ; baisse des cotisations sur les bas salaires.'
+  indice: Créer de l'emploi ou indemniser ?
+  etapes:
+  - type: methode
+    titre: Passives
+    texte: Allocation chômage, préretraite.
+  - type: methode
+    titre: Actives
+    texte: Formation, aide à l'apprentissage, baisse des cotisations.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux passives, trois actives.</mark>
+- titre: L'État fixe les taux ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Pour relancer l''économie, le gouvernement français baisse les taux d''intérêt. » Corrige.'
+  indice: Politique monétaire.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Attribuer la politique monétaire au gouvernement.
+  - type: methode
+    titre: Réalité
+    texte: Dans la zone euro, les taux directeurs sont fixés par la Banque centrale européenne, indépendante.
+  - type: methode
+    titre: Moyens de l'État
+    texte: 'Il agit surtout par son budget : dépenses et impôts.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est la BCE qui fixe les taux directeurs.</mark>
+- titre: Analyse d'une mesure
+  difficulte: 3
+  type: bac
+  enonce: 'Le budget prévoit des crédits importants pour former des demandeurs d''emploi aux métiers de la rénovation énergétique des bâtiments. Analyse cette mesure : déséquilibre visé, fonction de l''État, type de politique, avantages et limites.'
+  indice: Plusieurs notions.
+  etapes:
+  - type: methode
+    titre: Déséquilibre
+    texte: Chômage, et besoins de main-d'œuvre dans un secteur en tension.
+  - type: methode
+    titre: Fonction
+    texte: Régulation, et allocation (transition écologique).
+  - type: methode
+    titre: Type
+    texte: Politique structurelle et politique de l'emploi active.
+  - type: methode
+    titre: Avantages et limites
+    texte: Emplois durables et réduction des émissions ; mais coût budgétaire et effets visibles seulement à moyen terme.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Une mesure qui combine emploi et développement durable sur le long terme.</mark>

@@ -1,0 +1,37 @@
+questions:
+- question: 'L''économie circulaire vise à :'
+  choix:
+  - réutiliser, réparer et recycler
+  - produire et jeter
+  - importer davantage
+  - supprimer le commerce
+  bonne: 0
+  explication: Limiter le gaspillage des ressources.
+  revoir: cours
+- question: 'S''abonner à une plateforme de musique illustre :'
+  choix:
+  - la dissociation entre propriété et usage
+  - l'achat de CD
+  - l'épargne
+  - le recyclage
+  bonne: 0
+  explication: On accède sans posséder.
+  revoir: cours
+- question: 'Une place de marché en ligne :'
+  choix:
+  - met en relation vendeurs et acheteurs
+  - fabrique les produits
+  - est toujours gratuite pour le vendeur
+  - n'existe qu'en magasin
+  bonne: 0
+  explication: Contre une commission.
+  revoir: cours
+- question: 'Un risque social du e-commerce est :'
+  choix:
+  - la fragilisation du commerce de proximité
+  - la baisse des livraisons
+  - la disparition d'internet
+  - l'interdiction des avis
+  bonne: 0
+  explication: Concurrence des grandes plateformes.
+  revoir: cours
