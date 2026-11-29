@@ -1,0 +1,37 @@
+questions:
+- question: 'Prométhée est puni pour avoir :'
+  choix:
+  - donné le feu aux hommes
+  - construit le labyrinthe
+  - volé un trésor
+  - créé un robot
+  bonne: 0
+  explication: Le feu symbolise la technique.
+  revoir: cours
+- question: 'Dans le roman de Mary Shelley, Frankenstein est :'
+  choix:
+  - le savant
+  - la créature
+  - un village
+  - un robot
+  bonne: 0
+  explication: La créature n'a pas de nom.
+  revoir: cours
+- question: 'Une dystopie décrit :'
+  choix:
+  - une société oppressive
+  - une société idéale
+  - un pays réel
+  - un voyage dans le passé
+  bonne: 0
+  explication: Elle cherche à alerter.
+  revoir: cours
+- question: 'Jules Verne imagine le sous-marin :'
+  choix:
+  - le Nautilus
+  - le Titanic
+  - l'Argo
+  - le Golem
+  bonne: 0
+  explication: Dans Vingt mille lieues sous les mers.
+  revoir: cours

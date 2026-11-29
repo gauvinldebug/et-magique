@@ -1,0 +1,58 @@
+exercices:
+- titre: Fait ou opinion ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe : (a) « Le concert a duré deux heures. » (b) « Le chanteur a été décevant. » (c) « 3 000 billets ont été vendus. » (d) « C''est la meilleure salle de la région. »'
+  indice: Peut-on le vérifier ?
+  etapes:
+  - type: methode
+    titre: Critère
+    texte: Un fait se vérifie, une opinion se discute.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Faits : (a) et (c). Opinions : (b) et (d).</mark>'
+- titre: Analyser un titre
+  difficulte: 2
+  type: methode
+  enonce: 'Deux médias titrent sur la même étude : « Les jeunes lisent de moins en moins » et « Un jeune sur deux lit encore chaque semaine ». Que remarques-tu ?'
+  indice: Les deux titres peuvent être vrais.
+  etapes:
+  - type: methode
+    titre: Angle
+    texte: Le premier insiste sur la baisse, le second sur ce qui reste.
+  - type: calcul
+    titre: Effet
+    texte: Le premier inquiète, le second rassure.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Même fait, deux angles : le titre oriente la lecture.</mark>'
+- titre: La photo ancienne
+  difficulte: 2
+  type: piege
+  enonce: Une photo d'inondation circule avec la légende « Ce matin dans notre ville ». Comment vérifier ?
+  indice: Une image peut être ancienne ou prise ailleurs.
+  etapes:
+  - type: piege
+    titre: Risque
+    texte: La photo peut dater de plusieurs années ou venir d'un autre pays.
+  - type: methode
+    titre: Vérification
+    texte: Faire une recherche inversée d'image et consulter un média local.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Retrouver l'origine et la date de l'image avant de la croire ou de la partager.</mark>
+- titre: Rédiger une brève
+  difficulte: 3
+  type: bac
+  enonce: Ton lycée organise une journée portes ouvertes samedi 14 mars de 9 h à 13 h, avec des démonstrations dans les ateliers. Rédige une brève de 5 à 6 lignes pour le site du lycée, avec un titre.
+  indice: Réponds aux questions QQOQCP.
+  etapes:
+  - type: methode
+    titre: QQOQCP
+    texte: 'Qui : le lycée. Quoi : portes ouvertes. Où : ateliers. Quand : samedi 14 mars, 9 h-13 h. Comment : démonstrations. Pourquoi : découvrir les formations.'
+  - type: calcul
+    titre: Titre
+    texte: « Portes ouvertes au lycée samedi 14 mars »
+  - type: conc
+    titre: Réponse attendue
+    texte: <mark>Un titre court, un chapeau qui donne l'essentiel, puis les détails, sans opinion personnelle.</mark>

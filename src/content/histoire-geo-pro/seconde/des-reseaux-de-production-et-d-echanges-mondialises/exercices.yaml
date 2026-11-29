@@ -1,0 +1,55 @@
+exercices:
+- titre: Les facteurs de localisation
+  difficulte: 1
+  type: application
+  enonce: 'Pour chaque étape, donne le facteur principal : (a) la recherche d''un nouveau médicament ; (b) l''assemblage de téléviseurs ; (c) une usine de voitures installée près des clients européens.'
+  indice: Coût, compétences, marché ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: (a) chercheurs qualifiés ; (b) main-d'œuvre bon marché ; (c) proximité du marché.
+  - type: conc
+    titre: Réponse
+    texte: <mark>(a) compétences ; (b) coût du travail ; (c) proximité des marchés.</mark>
+- titre: Le circuit d'un produit
+  difficulte: 2
+  type: methode
+  enonce: Décris en cinq étapes le circuit d'un ballon de football vendu en France.
+  indice: Conception, matières, fabrication, transport, vente.
+  etapes:
+  - type: methode
+    titre: Étapes
+    texte: Conception en Europe ; matières premières (caoutchouc, polyester) d'Asie ; couture au Pakistan ; transport en conteneur jusqu'au Havre ; vente en magasin ou en ligne.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un circuit mondial organisé par une multinationale, qui repose sur le transport maritime.</mark>
+- titre: L'étiquette trompeuse
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève affirme : « Mon téléphone est chinois puisqu''il est écrit Made in China. » Nuance.'
+  indice: Où est-il conçu ? D'où viennent les pièces ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: L'étiquette indique le lieu d'assemblage seulement.
+  - type: methode
+    titre: Nuance
+    texte: Il est conçu ailleurs et ses pièces viennent de plusieurs pays.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>C''est un produit mondialisé : conçu, fabriqué et assemblé dans plusieurs pays.</mark>'
+- titre: Le blocage de Suez
+  difficulte: 3
+  type: bac
+  enonce: En mars 2021, un porte-conteneurs reste bloqué six jours dans le canal de Suez. Explique en un paragraphe pourquoi cet événement perturbe l'économie mondiale.
+  indice: Quel est le rôle du canal ?
+  etapes:
+  - type: methode
+    titre: Rôle
+    texte: Le canal relie la Méditerranée à la mer Rouge, raccourcit le trajet Asie-Europe.
+  - type: calcul
+    titre: Conséquences
+    texte: Des centaines de navires bloqués, retards de livraison, hausse des prix du transport.
+  - type: conc
+    titre: Réponse attendue
+    texte: <mark>Un passage stratégique bloqué montre la fragilité d'une production qui dépend de flux maritimes continus.</mark>

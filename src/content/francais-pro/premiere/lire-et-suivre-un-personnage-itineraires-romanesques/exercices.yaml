@@ -1,0 +1,52 @@
+exercices:
+- titre: Le point de vue
+  difficulte: 1
+  type: application
+  enonce: (a) « Il sentit son cœur battre ; il avait peur d'échouer. » (b) « Un homme entra, posa son sac et sortit sans un mot. » (c) « Elle ignorait encore que cette lettre allait changer sa vie. »
+  indice: Que sait le lecteur ?
+  etapes:
+  - type: methode
+    titre: Indices
+    texte: (a) pensées d'un personnage ; (b) seulement des gestes ; (c) le narrateur connaît l'avenir.
+  - type: conc
+    titre: Réponse
+    texte: <mark>(a) interne ; (b) externe ; (c) omniscient.</mark>
+- titre: Le schéma du parcours
+  difficulte: 2
+  type: methode
+  enonce: 'Résumé : « Une jeune paysanne part travailler en ville, se fait exploiter dans un atelier, rencontre une syndicaliste, organise une grève et devient déléguée. » Retrouve les étapes du parcours.'
+  indice: Départ, déclencheur, épreuves, tournant, fin.
+  etapes:
+  - type: methode
+    titre: Étapes
+    texte: 'Départ : paysanne. Déclencheur : le départ en ville. Épreuve : l''exploitation. Tournant : la rencontre. Fin : déléguée.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La rencontre avec la syndicaliste est le tournant qui transforme la victime en actrice de sa vie.</mark>
+- titre: Résumer n'est pas analyser
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Au début il est pauvre, après il va à Paris, après il rencontre une femme, à la fin il meurt. » Améliore.'
+  indice: Qu'est-ce qui a changé chez lui, et pourquoi ?
+  etapes:
+  - type: piege
+    titre: Défaut
+    texte: C'est un résumé chronologique, sans explication.
+  - type: methode
+    titre: Amélioration
+    texte: Montrer ce qui change dans ses désirs ou son regard, et ce qui provoque ce changement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Expliquer la transformation (ambition, désillusion) et la cause, avec une citation.</mark>
+- titre: Écrire une page de carnet
+  difficulte: 3
+  type: bac
+  enonce: 'Pour le roman que tu lis en classe, rédige une page de carnet de lecture sur un chapitre : résumé, personnages, une citation, ta réaction.'
+  indice: Pense aux quatre rubriques du carnet.
+  etapes:
+  - type: methode
+    titre: Rubriques
+    texte: Résumé de 3 à 4 lignes, personnages présents et leurs liens, citation avec la page, réaction personnelle argumentée.
+  - type: conc
+    titre: Réponse attendue
+    texte: <mark>Une page claire qui permet, plus tard, de situer ce chapitre dans le parcours du personnage.</mark>

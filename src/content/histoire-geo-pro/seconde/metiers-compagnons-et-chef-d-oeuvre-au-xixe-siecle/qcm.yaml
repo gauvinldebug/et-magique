@@ -1,0 +1,37 @@
+questions:
+- question: 'En 1791, la Révolution :'
+  choix:
+  - interdit les associations de métier
+  - crée le compagnonnage
+  - invente le chef-d'œuvre
+  - autorise les syndicats
+  bonne: 0
+  explication: Corporations et sociétés de compagnons sont interdites.
+  revoir: cours
+- question: 'Le livret ouvrier sert à :'
+  choix:
+  - contrôler les déplacements des ouvriers
+  - payer les ouvriers
+  - récompenser les compagnons
+  - noter le chef-d'œuvre
+  bonne: 0
+  explication: Créé en 1803.
+  revoir: cours
+- question: 'Les deux grandes valeurs des compagnons sont :'
+  choix:
+  - le travail bien fait et la fraternité
+  - la richesse et le pouvoir
+  - la vitesse et la productivité
+  - la guerre et la conquête
+  bonne: 0
+  explication: Elles fondent leur communauté.
+  revoir: cours
+- question: 'George Sand publie Le Compagnon du tour de France en :'
+  choix:
+  - '1841'
+  - '1791'
+  - '1889'
+  - '1804'
+  bonne: 0
+  explication: Le roman fait connaître ce monde.
+  revoir: cours

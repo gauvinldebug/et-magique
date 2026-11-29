@@ -1,0 +1,37 @@
+questions:
+- question: 'Un réfugié est :'
+  choix:
+  - une personne contrainte de fuir et protégée par le droit international
+  - un touriste
+  - un expatrié
+  - un étudiant Erasmus
+  bonne: 0
+  explication: Convention de Genève de 1951.
+  revoir: cours
+- question: 'Les migrations dans le monde sont surtout :'
+  choix:
+  - régionales
+  - du Sud vers l'Europe
+  - de l'Europe vers l'Afrique
+  - inexistantes
+  bonne: 0
+  explication: On part d'abord vers un pays voisin.
+  revoir: cours
+- question: 'Erasmus+ concerne :'
+  choix:
+  - aussi les lycéens professionnels et les apprentis
+  - seulement les étudiants d'université
+  - seulement les touristes
+  - les réfugiés
+  bonne: 0
+  explication: C'est un programme européen de mobilité.
+  revoir: cours
+- question: 'Le surtourisme désigne :'
+  choix:
+  - un afflux de visiteurs excessif pour un lieu
+  - un tourisme de luxe
+  - l'absence de touristes
+  - le tourisme spatial
+  bonne: 0
+  explication: 'Exemples : Venise, Barcelone.'
+  revoir: cours

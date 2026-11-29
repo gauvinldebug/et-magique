@@ -1,0 +1,61 @@
+exercices:
+- titre: Placer les repères
+  difficulte: 1
+  type: application
+  enonce: 'Range dans l''ordre et associe : Code noir, Tordesillas, Magellan, Colomb, Compagnie hollandaise des Indes orientales.'
+  indice: Cinq dates entre 1492 et 1685.
+  etapes:
+  - type: calcul
+    titre: Ordre
+    texte: 1492 Colomb ; 1494 Tordesillas ; 1519 Magellan ; 1602 Compagnie ; 1685 Code noir.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Colomb, Tordesillas, Magellan, Compagnie hollandaise, Code noir.</mark>
+- titre: Le commerce triangulaire
+  difficulte: 2
+  type: methode
+  enonce: Décris en trois étapes le trajet d'un navire négrier parti de Nantes.
+  indice: Europe, Afrique, Amériques.
+  etapes:
+  - type: methode
+    titre: Étape 1
+    texte: Nantes vers l'Afrique, avec des tissus, des armes, de l'alcool.
+  - type: methode
+    titre: Étape 2
+    texte: Afrique vers les Antilles, avec des captifs entassés dans les cales.
+  - type: methode
+    titre: Étape 3
+    texte: Antilles vers Nantes, avec du sucre et du café.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un trajet en triangle qui enrichit les négociants grâce à la déportation d'êtres humains.</mark>
+- titre: Un mot à interroger
+  difficulte: 2
+  type: piege
+  enonce: 'Un manuel ancien titre : « 1492, la découverte de l''Amérique ». Pourquoi ce titre pose-t-il problème ?'
+  indice: L'Amérique était-elle vide ?
+  etapes:
+  - type: piege
+    titre: Problème
+    texte: Le continent était peuplé de millions d'Amérindiens.
+  - type: methode
+    titre: Point de vue
+    texte: Le mot reflète le regard des Européens.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il vaut mieux parler de l'arrivée des Européens en Amérique, qui ouvre une conquête.</mark>
+- titre: Le développement de Nantes
+  difficulte: 3
+  type: bac
+  enonce: Rédige un paragraphe (8 à 10 lignes) expliquant pourquoi Nantes s'enrichit au XVIIIe siècle. Utilise au moins trois notions du cours.
+  indice: Pense à la traite, au sucre, aux négociants.
+  etapes:
+  - type: methode
+    titre: Notions
+    texte: Traite atlantique, commerce triangulaire, colonisation, négociants.
+  - type: calcul
+    titre: Idées
+    texte: Armement de navires négriers ; arrivée du sucre des Antilles ; raffineries et chantiers ; hôtels de négociants.
+  - type: conc
+    titre: Réponse attendue
+    texte: <mark>Nantes s'enrichit grâce au commerce colonial et à la traite atlantique, qui reposent sur l'esclavage.</mark>

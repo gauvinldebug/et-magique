@@ -1,0 +1,37 @@
+questions:
+- question: 'Une entreprise multinationale :'
+  choix:
+  - possède des sites dans plusieurs pays
+  - ne vend que dans son pays
+  - est toujours publique
+  - ne fabrique rien
+  bonne: 0
+  explication: Elle organise sa production à l'échelle mondiale.
+  revoir: cours
+- question: 'La part des marchandises échangées par mer est d''environ :'
+  choix:
+  - 80 %
+  - 20 %
+  - 50 %
+  - 5 %
+  bonne: 0
+  explication: Le transport maritime domine.
+  revoir: cours
+- question: 'Une plateforme multimodale permet :'
+  choix:
+  - de passer d'un mode de transport à un autre
+  - de fabriquer des conteneurs
+  - de stocker des données
+  - de produire de l'énergie
+  bonne: 0
+  explication: Bateau, train, camion.
+  revoir: cours
+- question: 'Les communications internationales passent surtout par :'
+  choix:
+  - des câbles sous-marins
+  - des satellites seulement
+  - des lettres
+  - des ondes radio
+  bonne: 0
+  explication: Plus de 95 % d'entre elles.
+  revoir: cours

@@ -1,0 +1,58 @@
+exercices:
+- titre: Reconnaître le genre
+  difficulte: 1
+  type: application
+  enonce: 'Classe chaque texte : (a) « 12 mars. Pas dormi. Demain, l''examen. » (b) Un ancien ministre raconte les crises qu''il a vécues au gouvernement. (c) « Je suis têtu, gourmand et toujours en retard. » (d) Un écrivain raconte son enfance à la campagne.'
+  indice: Regarde ce que le texte raconte et quand il est écrit.
+  etapes:
+  - type: methode
+    titre: Indices
+    texte: '(a) date et présent : au jour le jour ; (b) l''Histoire ; (c) description de soi ; (d) premières années.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>(a) journal intime ; (b) mémoires ; (c) autoportrait ; (d) récit d'enfance.</mark>
+- titre: Les deux « je »
+  difficulte: 2
+  type: methode
+  enonce: « J'avais dix ans et je croyais que les adultes savaient tout. Je sais maintenant qu'ils improvisent autant que nous. » Repère les deux « je » et explique l'effet.
+  indice: Regarde les temps des verbes.
+  etapes:
+  - type: calcul
+    titre: Temps
+    texte: '« avais », « croyais » : imparfait, l''enfant. « sais » : présent, l''adulte.'
+  - type: methode
+    titre: Effet
+    texte: L'adulte corrige avec humour la naïveté de l'enfant.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le passé montre l''enfant, le présent fait entendre l''adulte qui juge : le texte crée un décalage amusé.</mark>'
+- titre: Liste ou récit ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Je suis né en 2010. J''ai fait la maternelle. Puis le collège. Maintenant je suis en bac pro. » Que lui conseilles-tu ?'
+  indice: Qu'est-ce qui manque pour que le lecteur s'intéresse ?
+  etapes:
+  - type: piege
+    titre: Défaut
+    texte: C'est une liste de dates, sans scène ni sensation ni jugement.
+  - type: methode
+    titre: Conseil
+    texte: Choisir un seul moment, le faire voir, dire ce qu'il a changé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Remplacer la liste par un moment précis raconté en détail, avec le regard d'aujourd'hui.</mark>
+- titre: Écrire un souvenir
+  difficulte: 3
+  type: bac
+  enonce: 'Rédige un paragraphe d''une dizaine de lignes : « Le jour où j''ai choisi mon métier ». Utilise au moins une sensation, deux temps différents et une phrase de jugement.'
+  indice: 'Pense à l''album photo : une scène, puis un commentaire.'
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: Une phrase d'accroche sensorielle, la scène au passé, un commentaire au présent.
+  - type: calcul
+    titre: Exemple de début
+    texte: « Le bruit de la scie m'a fait sursauter, puis il m'a plu. »
+  - type: conc
+    titre: Réponse attendue
+    texte: <mark>Un moment précis, au passé, avec une sensation, et une conclusion au présent qui dit ce que ce jour a changé.</mark>

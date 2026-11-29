@@ -1,0 +1,58 @@
+exercices:
+- titre: Utopie ou dystopie ?
+  difficulte: 1
+  type: application
+  enonce: (a) Une ville où les robots font les tâches pénibles et où chacun a du temps libre. (b) Une société où une caméra note chaque geste des habitants.
+  indice: Le récit fait-il rêver ou alerte-t-il ?
+  etapes:
+  - type: methode
+    titre: Critère
+    texte: Une société idéale ou une société qui opprime ?
+  - type: conc
+    titre: Réponse
+    texte: <mark>(a) utopie ; (b) dystopie.</mark>
+- titre: Le sens d'un mythe
+  difficulte: 2
+  type: methode
+  enonce: Explique en trois phrases ce que le mythe d'Icare dit de l'invention.
+  indice: Qui invente, qui tombe, pourquoi ?
+  etapes:
+  - type: methode
+    titre: Récit
+    texte: Dédale fabrique des ailes ; Icare, grisé, vole trop haut ; la cire fond.
+  - type: calcul
+    titre: Sens
+    texte: L'invention libère mais demande de la prudence et des limites.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le mythe met en garde contre l''excès : une technique mal maîtrisée peut perdre celui qui l''utilise.</mark>'
+- titre: Le monstre de Frankenstein
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève affirme : « Frankenstein est le nom du monstre et le roman dit que la science est mauvaise. » Corrige.'
+  indice: Qui s'appelle Frankenstein ?
+  etapes:
+  - type: piege
+    titre: Erreurs
+    texte: Frankenstein est le savant, pas la créature. Le roman ne condamne pas la science.
+  - type: methode
+    titre: Correction
+    texte: Il montre un créateur qui abandonne sa créature.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Victor Frankenstein est le savant ; le roman parle de sa responsabilité envers ce qu'il a créé.</mark>
+- titre: Récit d'invention
+  difficulte: 3
+  type: bac
+  enonce: 'Rédige le début (10 à 15 lignes) d''un récit : un apprenti découvre dans l''atelier une machine que personne n''a jamais vue.'
+  indice: Décris l'objet avec précision et crée un mystère.
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: L'arrivée dans l'atelier, la découverte, la description précise, le premier essai, l'imprévu.
+  - type: calcul
+    titre: Outils
+    texte: Vocabulaire technique, sensations (bruit, odeur, chaleur), une question laissée en suspens.
+  - type: conc
+    titre: Réponse attendue
+    texte: <mark>Une description crédible de la machine et une fin ouverte qui donne envie de lire la suite.</mark>

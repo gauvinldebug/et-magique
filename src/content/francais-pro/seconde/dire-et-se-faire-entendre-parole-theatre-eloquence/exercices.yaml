@@ -1,0 +1,55 @@
+exercices:
+- titre: Nommer les formes
+  difficulte: 1
+  type: application
+  enonce: (a) Un personnage seul sur scène réfléchit à voix haute. (b) Un personnage glisse au public « Il ne se doute de rien ! » devant son maître. (c) Deux personnages se disputent en répliques d'un ou deux mots.
+  indice: Regarde qui écoute.
+  etapes:
+  - type: methode
+    titre: Indices
+    texte: (a) seul ; (b) pour le public seulement ; (c) répliques très courtes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>(a) monologue ; (b) aparté ; (c) stichomythie.</mark>
+- titre: Convaincre ou persuader ?
+  difficulte: 2
+  type: methode
+  enonce: (a) « 40 % des accidents ont lieu à moins de 5 km du domicile. » (b) « Pensez à vos enfants qui vous attendent ce soir. » Lequel convainc, lequel persuade ?
+  indice: Raison ou émotion ?
+  etapes:
+  - type: methode
+    titre: Critère
+    texte: Un chiffre parle à la raison, une image familiale aux émotions.
+  - type: conc
+    titre: Réponse
+    texte: <mark>(a) convainc ; (b) persuade.</mark>
+- titre: Le procédé sans effet
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Dans cette phrase, il y a une question rhétorique. » Que manque-t-il ?'
+  indice: Pourquoi l'orateur l'utilise-t-il ?
+  etapes:
+  - type: piege
+    titre: Défaut
+    texte: Le procédé est nommé mais son effet n'est pas expliqué.
+  - type: methode
+    titre: Amélioration
+    texte: Dire que la question impose une réponse évidente et implique l'auditoire.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Ajouter l''effet : la question rhétorique pousse l''auditoire à partager la conclusion de l''orateur.</mark>'
+- titre: Préparer un discours
+  difficulte: 3
+  type: bac
+  enonce: Tu es délégué. Prépare un discours d'une minute pour demander l'installation d'un espace de repos au lycée. Donne ton plan et écris la phrase finale.
+  indice: 'Pense au capitaine : un constat, une proposition, une phrase qu''on retient.'
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: 1. Constat (fatigue, pas d'endroit calme). 2. Proposition (une salle, des horaires). 3. Bénéfices (concentration, ambiance).
+  - type: calcul
+    titre: Procédés
+    texte: Apostrophe au conseil, rythme ternaire, une question rhétorique.
+  - type: conc
+    titre: Phrase finale possible
+    texte: <mark>« Un lieu pour souffler, c'est un lycée où l'on travaille mieux. »</mark>

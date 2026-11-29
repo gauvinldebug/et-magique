@@ -1,0 +1,58 @@
+exercices:
+- titre: Subi ou choisi ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe : (a) attendre le bus 20 minutes ; (b) jouer de la guitare le soir ; (c) répondre aux mails du travail le dimanche ; (d) faire une randonnée avec des amis.'
+  indice: Qui décide de ce temps ?
+  etapes:
+  - type: methode
+    titre: Critère
+    texte: Imposé de l'extérieur ou décidé par soi ?
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Subi : (a) et (c). Choisi : (b) et (d).</mark>'
+- titre: Analyser une image
+  difficulte: 2
+  type: methode
+  enonce: Une photo montre une foule qui marche vite dans une gare, chacun les yeux sur son téléphone. Quel regard sur la vie moderne propose-t-elle ?
+  indice: Rythme, regard, sentiment.
+  etapes:
+  - type: methode
+    titre: Observation
+    texte: Mouvement rapide, absence de regards échangés, écrans.
+  - type: calcul
+    titre: Interprétation
+    texte: Une société pressée où chacun est seul au milieu des autres.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La photo critique une vie accélérée et connectée qui isole les individus.</mark>
+- titre: La réponse en bloc
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève répond : « La technologie, c''est mal, elle nous vole tout notre temps. » Qu''en penses-tu ?'
+  indice: Le thème demande-t-il de condamner ?
+  etapes:
+  - type: piege
+    titre: Défaut
+    texte: Réponse sans nuance et sans exemple.
+  - type: methode
+    titre: Amélioration
+    texte: Reconnaître les gains (tâches pénibles supprimées) puis les limites (sollicitations).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il faut une réponse nuancée, appuyée sur des exemples précis.</mark>
+- titre: Développement argumenté
+  difficulte: 3
+  type: bac
+  enonce: « Peut-on encore prendre son temps aujourd'hui ? » Rédige un développement d'une vingtaine de lignes, appuyé sur au moins deux exemples.
+  indice: Pense au temps subi et au temps choisi.
+  etapes:
+  - type: methode
+    titre: Plan
+    texte: 1. La vie moderne impose des cadences (travail, écrans). 2. Mais des choix restent possibles (déconnexion, loisirs, lenteur).
+  - type: calcul
+    titre: Exemples
+    texte: Les Temps modernes de Chaplin ; le droit à la déconnexion ; une expérience personnelle.
+  - type: conc
+    titre: Réponse attendue
+    texte: '<mark>Une réponse nuancée : prendre son temps est possible, mais demande un effort conscient pour résister aux sollicitations.</mark>'

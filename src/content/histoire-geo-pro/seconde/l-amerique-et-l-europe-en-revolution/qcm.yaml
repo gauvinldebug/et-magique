@@ -1,0 +1,37 @@
+questions:
+- question: 'La Déclaration d''indépendance des États-Unis date de :'
+  choix:
+  - '1776'
+  - '1789'
+  - '1787'
+  - '1804'
+  bonne: 0
+  explication: Le 4 juillet 1776.
+  revoir: cours
+- question: 'La République est proclamée en France le :'
+  choix:
+  - 21 septembre 1792
+  - 14 juillet 1789
+  - 26 août 1789
+  - 1er janvier 1804
+  bonne: 0
+  explication: Après la chute de la monarchie le 10 août 1792.
+  revoir: cours
+- question: 'Haïti devient indépendant en :'
+  choix:
+  - '1804'
+  - '1791'
+  - '1794'
+  - '1848'
+  bonne: 0
+  explication: Première république issue d'une révolte d'esclaves.
+  revoir: cours
+- question: 'L''Encyclopédie est dirigée par :'
+  choix:
+  - Diderot et d'Alembert
+  - Voltaire et Rousseau
+  - Louis XVI
+  - Toussaint Louverture
+  bonne: 0
+  explication: Publiée de 1751 à 1772.
+  revoir: cours

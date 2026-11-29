@@ -1,0 +1,58 @@
+exercices:
+- titre: Méthode APE
+  difficulte: 1
+  type: application
+  enonce: 'Texte : « Il regarda l''horloge pour la dixième fois en une minute. » Question : « Dans quel état est le personnage ? » Rédige une réponse APE.'
+  indice: Affirmer, prouver, expliquer.
+  etapes:
+  - type: methode
+    titre: Affirmer
+    texte: Le personnage est impatient, peut-être angoissé.
+  - type: calcul
+    titre: Prouver
+    texte: « pour la dixième fois en une minute »
+  - type: conc
+    titre: Expliquer
+    texte: <mark>L'exagération du nombre montre qu'il ne supporte plus d'attendre.</mark>
+- titre: Trouver le point commun
+  difficulte: 2
+  type: methode
+  enonce: 'Corpus : un extrait de roman sur un ouvrier d''usine au XIXe siècle, un article sur les livreurs à vélo, une photo d''un open space. Quel est le point commun ?'
+  indice: Pense au rythme de travail.
+  etapes:
+  - type: methode
+    titre: Observation
+    texte: Trois époques, trois métiers, une même pression du temps.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Tous montrent un travail soumis à une cadence imposée de l'extérieur.</mark>
+- titre: La paraphrase
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève répond : « Le texte dit que le personnage regarde l''horloge plusieurs fois. » Pourquoi n''est-ce pas suffisant ?'
+  indice: A-t-il expliqué quelque chose ?
+  etapes:
+  - type: piege
+    titre: Défaut
+    texte: Il redit le texte sans dire ce que cela montre.
+  - type: methode
+    titre: Amélioration
+    texte: 'Ajouter l''interprétation : l''impatience, l''angoisse.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il faut expliquer ce que le détail révèle, pas seulement le répéter.</mark>
+- titre: Rédiger une introduction
+  difficulte: 3
+  type: bac
+  enonce: 'Sujet : « Le travail peut-il être un épanouissement ? » Rédige l''introduction (4 à 5 lignes).'
+  indice: Amorce, question reformulée, annonce.
+  etapes:
+  - type: methode
+    titre: Amorce
+    texte: Une phrase sur la place du travail dans nos vies.
+  - type: calcul
+    titre: Question
+    texte: Le travail est-il seulement une contrainte, ou peut-il nous rendre heureux ?
+  - type: conc
+    titre: Annonce
+    texte: <mark>Nous verrons d'abord ce qui fait du travail une contrainte, puis comment il peut devenir une source de fierté et d'épanouissement.</mark>
