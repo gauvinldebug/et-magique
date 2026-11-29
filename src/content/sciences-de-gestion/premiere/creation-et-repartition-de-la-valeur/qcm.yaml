@@ -1,0 +1,28 @@
+questions:
+- question: La valeur ajoutée se calcule par…
+  choix:
+  - CA − consommations intermédiaires
+  - CA − salaires
+  - bénéfice + impôts
+  - capital × cours
+  bonne: 0
+  explication: C'est la richesse réellement créée.
+  revoir: cours
+- question: La valeur partenariale concerne…
+  choix:
+  - toutes les parties prenantes
+  - seulement les actionnaires
+  - seulement l'État
+  - uniquement les clients
+  bonne: 0
+  explication: Logique de la RSE.
+  revoir: cours
+- question: Une forte valeur perçue permet souvent…
+  choix:
+  - de vendre plus cher et de fidéliser
+  - de supprimer la publicité
+  - d'éviter tout concurrent
+  - de ne pas payer d'impôts
+  bonne: 0
+  explication: Image, notoriété, satisfaction.
+  revoir: cours

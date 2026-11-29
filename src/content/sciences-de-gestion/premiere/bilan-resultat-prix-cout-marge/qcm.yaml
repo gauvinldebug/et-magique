@@ -1,0 +1,28 @@
+questions:
+- question: Le bilan présente…
+  choix:
+  - le patrimoine à une date donnée
+  - les ventes de l'année
+  - les salaires seulement
+  - le cours de Bourse
+  bonne: 0
+  explication: C'est une photo.
+  revoir: cours
+- question: La rentabilité financière rapporte le résultat…
+  choix:
+  - aux capitaux propres
+  - au chiffre d'affaires
+  - aux salaires
+  - aux stocks
+  bonne: 0
+  explication: Résultat / capitaux propres × 100.
+  revoir: cours
+- question: Les créances clients figurent…
+  choix:
+  - à l'actif
+  - au passif
+  - dans les charges
+  - dans les capitaux propres
+  bonne: 0
+  explication: C'est de l'argent dû à l'entreprise.
+  revoir: cours

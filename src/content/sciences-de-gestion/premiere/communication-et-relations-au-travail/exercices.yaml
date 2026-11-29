@@ -1,0 +1,25 @@
+exercices:
+- titre: Composantes de la communication
+  difficulte: 1
+  type: application
+  enonce: Une responsable explique en visioconférence une nouvelle procédure à des techniciens sur un chantier bruyant, avec beaucoup de sigles. Repère le canal, deux bruits et propose une amélioration.
+  indice: Canal, perturbations, rétroaction.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Canal : visioconférence. Bruits : vacarme du chantier, jargon des sigles.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Améliorer : choisir un moment calme, éviter les sigles, envoyer un résumé écrit et vérifier la compréhension.</mark>'
+- titre: Motivation
+  difficulte: 2
+  type: application
+  enonce: 'Classe : a) une prime de fin d''année ; b) la fierté de réparer une machine complexe ; c) une promotion ; d) l''autonomie dans l''organisation de son travail.'
+  indice: Vient-elle de l'extérieur ou de l'activité elle-même ?
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: a et c sont des récompenses externes ; b et d viennent du travail lui-même.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Extrinsèques : a et c. Intrinsèques : b et d.</mark>'

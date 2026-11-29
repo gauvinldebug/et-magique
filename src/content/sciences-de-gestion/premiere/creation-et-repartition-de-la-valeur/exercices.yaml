@@ -1,0 +1,25 @@
+exercices:
+- titre: Calculer la VA
+  difficulte: 1
+  type: application
+  enonce: Une boulangerie vend 250 000 € de pains et pâtisseries. Elle achète 70 000 € de farine, beurre et sucre, 15 000 € d'énergie et 5 000 € de services. Calcule la valeur ajoutée.
+  indice: CA − consommations intermédiaires.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Consommations intermédiaires : 70 000 + 15 000 + 5 000 = 90 000 €. VA : 250 000 − 90 000 = 160 000 €.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Valeur ajoutée : 160 000 €.</mark>'
+- titre: Répartition
+  difficulte: 2
+  type: application
+  enonce: VA de 400 000 €. Les salariés demandent une hausse de 5 % de leurs rémunérations, qui représentent 260 000 €. Combien coûte cette hausse, et qui pourrait voir sa part diminuer ?
+  indice: 5 % de 260 000.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 0,05 × 260 000 = 13 000 €.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>13 000 € : à VA constante, la part des actionnaires ou l''autofinancement diminue.</mark>'

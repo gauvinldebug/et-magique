@@ -1,0 +1,25 @@
+exercices:
+- titre: Éléments de culture
+  difficulte: 1
+  type: application
+  enonce: 'Dans une start-up : tout le monde se tutoie, un petit-déjeuner réunit l''équipe chaque lundi, le slogan interne est « oser essayer ». Classe ces éléments.'
+  indice: Normes, rituels, valeurs.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: 'Tutoiement : norme ; petit-déjeuner du lundi : rituel ; « oser essayer » : valeur.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Norme, rituel et valeur de la culture d'organisation.</mark>
+- titre: Identité numérique
+  difficulte: 2
+  type: application
+  enonce: Un salarié publie sur un réseau social public une photo d'un prototype secret de son entreprise. Quels risques ? Quelle bonne pratique ?
+  indice: Confidentialité et image.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Risque pour l'entreprise (secret dévoilé aux concurrents) et pour le salarié (sanction disciplinaire).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Risques : fuite d''information et sanction ; ne jamais publier d''information interne confidentielle.</mark>'
