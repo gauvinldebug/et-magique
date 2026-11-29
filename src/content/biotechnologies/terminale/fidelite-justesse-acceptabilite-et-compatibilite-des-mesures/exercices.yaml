@@ -1,0 +1,64 @@
+exercices:
+- titre: Acceptabilité
+  difficulte: 1
+  type: application
+  enonce: Un étalon de contrôle de glucose a une valeur de référence de 5,50 mmol/L et une EMT de 0,30 mmol/L. On mesure 5,62 mmol/L. La série est-elle acceptable ?
+  indice: Calcule l'intervalle.
+  etapes:
+  - type: calcul
+    titre: Intervalle
+    texte: $5{,}50 - 0{,}30 = 5{,}20$ et $5{,}50 + 0{,}30 = 5{,}80$ mmol/L.
+  - type: methode
+    titre: Comparaison
+    texte: $5{,}20 \leq 5{,}62 \leq 5{,}80$.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Oui, la valeur est dans l''intervalle : la série est exploitable.</mark>'
+- titre: Compatibilité
+  difficulte: 2
+  type: methode
+  enonce: Deux essais sur un même sérum donnent 6,62 et 6,74 mmol/L. L'écart-type de répétabilité est $s_r = 0{,}05$ mmol/L. Les valeurs sont-elles compatibles ? Donne la valeur retenue.
+  indice: Compare l'écart à 2,77 × s_r.
+  etapes:
+  - type: calcul
+    titre: Écart
+    texte: $|6{,}62 - 6{,}74| = 0{,}12$ mmol/L.
+  - type: calcul
+    titre: Limite
+    texte: $2{,}77 \times 0{,}05 \approx 0{,}14$ mmol/L.
+  - type: methode
+    titre: Décision
+    texte: '$0{,}12 \leq 0{,}14$ : compatibles.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Compatibles ; valeur retenue $(6{,}62 + 6{,}74)/2 = 6{,}68$ mmol/L.</mark>
+- titre: Exprimer le résultat
+  difficulte: 2
+  type: bac
+  enonce: La valeur retenue est 6,68 mmol/L et l'incertitude calculée vaut 0,153 mmol/L. Écris le résultat avec deux chiffres significatifs pour l'incertitude.
+  indice: Arrondi par excès.
+  etapes:
+  - type: methode
+    titre: Incertitude
+    texte: '0,153 arrondi par excès à deux chiffres significatifs : 0,16.'
+  - type: methode
+    titre: Valeur
+    texte: 'Même décimale que U : 6,68.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>$C = 6{,}68 \pm 0{,}16$ mmol/L.</mark>
+- titre: Fidèle ou juste
+  difficulte: 2
+  type: piege
+  enonce: 'Une burette donne, pour un volume de référence de 10,00 mL : 10,31 ; 10,30 ; 10,32 ; 10,31 mL. Un élève conclut que la burette est excellente car les valeurs sont très proches. Critique.'
+  indice: Compare la moyenne à la référence.
+  etapes:
+  - type: calcul
+    titre: Moyenne
+    texte: $\bar{x} = 41{,}24 / 4 = 10{,}31$ mL.
+  - type: calcul
+    titre: Biais
+    texte: $10{,}31 - 10{,}00 = +0{,}31$ mL.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Très fidèle mais pas juste : erreur systématique de +0,31 mL à corriger.</mark>'

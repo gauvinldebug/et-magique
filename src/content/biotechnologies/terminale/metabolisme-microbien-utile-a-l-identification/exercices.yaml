@@ -1,0 +1,58 @@
+exercices:
+- titre: Type respiratoire
+  difficulte: 1
+  type: application
+  enonce: Une souche ne pousse que dans le premier centimètre sous la surface d'une gélose profonde. Quel est son type respiratoire ?
+  indice: Localisation.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Croissance limitée à la zone riche en O₂.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Aérobie strict.</mark>
+- titre: Nitrate réductase
+  difficulte: 2
+  type: methode
+  enonce: Après culture en bouillon nitraté, les réactifs de Griess ne donnent rien ; après ajout de zinc, le milieu reste incolore. Conclus.
+  indice: Rôle du zinc.
+  etapes:
+  - type: methode
+    titre: Griess
+    texte: Pas de nitrites.
+  - type: methode
+    titre: Zinc
+    texte: 'Pas de nitrates restants : ils ont été réduits au-delà des nitrites.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Nitrate réductase positive (réduction jusqu'au stade N₂).</mark>
+- titre: Gélose lactosée
+  difficulte: 2
+  type: bac
+  enonce: Sur gélose lactosée au BCP, la souche A donne des colonies jaunes, la souche B des colonies violettes avec un milieu violet foncé. Interprète.
+  indice: Glucide ou peptones.
+  etapes:
+  - type: methode
+    titre: A
+    texte: 'Acidification : fermentation du lactose.'
+  - type: methode
+    titre: B
+    texte: 'Alcalinisation : utilisation des peptones, pas du lactose.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>A est lactose +, B est lactose − ; les deux ont poussé.</mark>
+- titre: Milieu basique
+  difficulte: 2
+  type: piege
+  enonce: Un élève voit un milieu au rouge de phénol virer au rose fuchsia et conclut que la bactérie n'a pas poussé. Corrige.
+  indice: Origine de l'alcalinisation.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le virage basique vient de l'ammoniac libéré par la dégradation des peptones.
+  - type: methode
+    titre: Conséquence
+    texte: Il y a eu croissance, sans dégradation du sucre.
+  - type: conc
+    titre: Correction
+    texte: <mark>La bactérie a poussé sur les peptones ; elle n'utilise pas le glucide testé.</mark>

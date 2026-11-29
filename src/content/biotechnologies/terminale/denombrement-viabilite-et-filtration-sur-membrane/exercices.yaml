@@ -1,0 +1,58 @@
+exercices:
+- titre: Viabilité
+  difficulte: 1
+  type: application
+  enonce: On compte 270 levures non colorées et 30 colorées au bleu trypan. Calcule la viabilité.
+  indice: Vivantes / total.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 270 / 300 × 100 = 90 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Viabilité de 90 %.</mark>
+- titre: Filtration
+  difficulte: 2
+  type: methode
+  enonce: 'On filtre 100 mL d''eau de rivière, membrane sur gélose sélective : 42 colonies caractéristiques d''E. coli. Puis 10 mL d''une autre eau : 8 colonies. Exprime les deux résultats.'
+  indice: UFC pour 100 mL.
+  etapes:
+  - type: calcul
+    titre: Première eau
+    texte: 42 UFC dans 100 mL.
+  - type: calcul
+    titre: Seconde eau
+    texte: 8 UFC dans 10 mL, soit 80 UFC/100 mL.
+  - type: conc
+    titre: Réponse
+    texte: <mark>42 et 80 UFC d'E. coli pour 100 mL.</mark>
+- titre: Choisir la méthode
+  difficulte: 2
+  type: bac
+  enonce: On doit dénombrer Pseudomonas aeruginosa, aérobie strict, dans une eau de piscine où il est rare. Quelle méthode choisir ? Justifie.
+  indice: Charge et exigence en O₂.
+  etapes:
+  - type: methode
+    titre: Charge
+    texte: 'Rare : il faut analyser un grand volume.'
+  - type: methode
+    titre: O₂
+    texte: Sur une membrane posée sur gélose, les colonies sont en surface, au contact de l'air.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Filtration sur membrane de 100 mL, puis culture sur milieu sélectif.</mark>
+- titre: Couleurs inversées
+  difficulte: 2
+  type: piege
+  enonce: Un élève compte 30 cellules bleues et 270 incolores et annonce une viabilité de 10 %. Corrige.
+  indice: Ce que colore le colorant vital.
+  etapes:
+  - type: methode
+    titre: Erreur
+    texte: Il a compté les cellules bleues comme vivantes.
+  - type: calcul
+    titre: Calcul juste
+    texte: 'Les vivantes sont les incolores : 270 / 300 × 100 = 90 %.'
+  - type: conc
+    titre: Correction
+    texte: <mark>Viabilité de 90 %.</mark>

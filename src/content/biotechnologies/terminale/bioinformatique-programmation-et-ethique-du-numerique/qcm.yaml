@@ -1,0 +1,37 @@
+questions:
+- question: Une amorce riche en G et C a une Tm…
+  choix:
+  - plus élevée
+  - plus basse
+  - nulle
+  - identique à une amorce riche en A et T
+  bonne: 0
+  explication: Trois liaisons hydrogène.
+  revoir: cours
+- question: Après 10 cycles de PCR idéale à partir d'une copie, on obtient…
+  choix:
+  - 1 024 copies
+  - 20 copies
+  - 100 copies
+  - 10 copies
+  bonne: 0
+  explication: 2^10.
+  revoir: cours
+- question: Sur une échelle logarithmique, une croissance exponentielle apparaît comme…
+  choix:
+  - une droite
+  - une parabole
+  - un palier
+  - une courbe en cloche
+  bonne: 0
+  explication: Linéarisation.
+  revoir: cours
+- question: Recopier un schéma trouvé en ligne sans citer l'auteur est…
+  choix:
+  - du plagiat
+  - autorisé s'il est gratuit
+  - une sitographie
+  - une corrélation
+  bonne: 0
+  explication: Propriété intellectuelle.
+  revoir: cours

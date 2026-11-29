@@ -1,0 +1,58 @@
+exercices:
+- titre: Levure ou bactérie
+  difficulte: 1
+  type: application
+  enonce: Cite deux critères visibles en microscopie électronique qui distinguent une levure d'une bactérie.
+  indice: Noyau, organites, taille.
+  etapes:
+  - type: methode
+    titre: Critères
+    texte: La levure a un noyau délimité et des organites (mitochondries) ; elle est 5 fois plus grande.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Présence d'un noyau et de mitochondries, taille de 5 à 10 µm.</mark>
+- titre: Identifier un genre
+  difficulte: 2
+  type: methode
+  enonce: On observe des hyphes sans cloisons et des sacs arrondis remplis de spores au bout de filaments dressés. Quel genre ?
+  indice: Siphonné, sporocyste.
+  etapes:
+  - type: methode
+    titre: Hyphes
+    texte: 'Siphonnés : ni Penicillium ni Aspergillus.'
+  - type: methode
+    titre: Appareil
+    texte: Sporocyste au bout d'un sporocystophore.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Mucor.</mark>
+- titre: Aliment moisi
+  difficulte: 2
+  type: bac
+  enonce: Pourquoi faut-il jeter tout un pot de confiture moisi, et pas seulement la tache visible ?
+  indice: Mycélium et toxines.
+  etapes:
+  - type: methode
+    titre: Mycélium
+    texte: Les hyphes envahissent le milieu en profondeur, invisibles à l'œil.
+  - type: methode
+    titre: Toxines
+    texte: Certaines moisissures produisent des toxines qui diffusent.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le mycélium et ses toxines dépassent largement la partie visible de la colonie.</mark>
+- titre: Couleur
+  difficulte: 2
+  type: piege
+  enonce: Un élève identifie une colonie noire comme Aspergillus et une colonie verte comme Penicillium, sans microscope. Critique.
+  indice: Critère d'identification.
+  etapes:
+  - type: methode
+    titre: Problème
+    texte: Les couleurs varient selon les espèces, le milieu et l'âge.
+  - type: methode
+    titre: Critère valable
+    texte: La forme de l'appareil sporifère au microscope.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Il faut observer au microscope : pinceau pour Penicillium, vésicule pour Aspergillus.</mark>'

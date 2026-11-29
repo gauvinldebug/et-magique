@@ -1,0 +1,37 @@
+questions:
+- question: Une bactérie qui pousse dans tout le tube de gélose profonde est…
+  choix:
+  - aéro-anaérobie facultative
+  - aérobie stricte
+  - anaérobie stricte
+  - microaérophile
+  bonne: 0
+  explication: Respire ou fermente.
+  revoir: cours
+- question: La dégradation des peptones provoque…
+  choix:
+  - une alcalinisation du milieu
+  - une acidification
+  - une hémolyse
+  - un halo au lugol
+  bonne: 0
+  explication: Ammoniac.
+  revoir: cours
+- question: Un halo clair après lugol sur gélose à l'amidon montre…
+  choix:
+  - une amylase sécrétée
+  - une hémolyse
+  - une fermentation
+  - une résistance
+  bonne: 0
+  explication: Exo-enzyme.
+  revoir: cours
+- question: Dans un auxanogramme, une croissance dans une cupule signifie que…
+  choix:
+  - le micro-organisme utilise ce substrat comme seule source de carbone
+  - le substrat est toxique
+  - la souche est impure
+  - le milieu est contaminé
+  bonne: 0
+  explication: Milieu synthétique.
+  revoir: cours

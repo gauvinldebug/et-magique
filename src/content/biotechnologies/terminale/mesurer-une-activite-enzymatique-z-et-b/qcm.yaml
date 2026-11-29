@@ -1,0 +1,37 @@
+questions:
+- question: Une unité internationale (U) correspond à…
+  choix:
+  - 1 µmol de substrat transformé par minute
+  - 1 mol par seconde
+  - 1 mg d'enzyme
+  - 1 g par litre
+  bonne: 0
+  explication: Définition.
+  revoir: cours
+- question: La concentration d'activité catalytique b s'exprime en…
+  choix:
+  - U/L ou kat/L
+  - g/L
+  - mol/L de substrat
+  - nm
+  bonne: 0
+  explication: Activité par volume.
+  revoir: cours
+- question: Pour mesurer une activité, le substrat doit être…
+  choix:
+  - en excès, saturant
+  - limitant
+  - absent
+  - dénaturé
+  bonne: 0
+  explication: Vitesse proportionnelle à l'enzyme.
+  revoir: cours
+- question: La méthode deux points suppose que…
+  choix:
+  - les deux mesures sont dans la période initiale
+  - la réaction est terminée
+  - l'enzyme est dénaturée
+  - la température varie
+  bonne: 0
+  explication: Linéarité.
+  revoir: cours

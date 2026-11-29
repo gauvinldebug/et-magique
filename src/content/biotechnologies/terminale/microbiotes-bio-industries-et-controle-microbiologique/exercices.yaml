@@ -1,0 +1,58 @@
+exercices:
+- titre: Type de relation
+  difficulte: 1
+  type: application
+  enonce: Les bactéries intestinales reçoivent des nutriments et produisent de la vitamine K utile à l'hôte. Nomme la relation.
+  indice: Bénéfice réciproque.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Les deux partenaires y gagnent.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Symbiose (mutualisme).</mark>
+- titre: Interpréter un contrôle
+  difficulte: 2
+  type: methode
+  enonce: Un jus de fruit donne une flore aérobie mésophile élevée mais aucun E. coli. Interprète.
+  indice: Ce que signale chaque flore.
+  etapes:
+  - type: methode
+    titre: FAMT
+    texte: 'Élevée : mauvaise hygiène générale ou conservation insuffisante.'
+  - type: methode
+    titre: E. coli
+    texte: 'Absent : pas de contamination fécale.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Pollution globale importante sans contamination fécale : revoir l''hygiène et la conservation.</mark>'
+- titre: Métagénomique
+  difficulte: 2
+  type: bac
+  enonce: Pourquoi la métagénomique a-t-elle révélé bien plus d'espèces dans l'intestin que la culture sur gélose ?
+  indice: Bactéries non cultivables.
+  etapes:
+  - type: methode
+    titre: Limite de la culture
+    texte: La majorité des bactéries intestinales ne poussent pas sur les milieux usuels (anaérobies strictes, besoins inconnus).
+  - type: methode
+    titre: Métagénomique
+    texte: Elle analyse l'ADN de toutes les bactéries, cultivables ou non.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle détecte aussi les espèces non cultivables, qui sont majoritaires.</mark>
+- titre: Cause ou conséquence
+  difficulte: 2
+  type: piege
+  enonce: 'Un article constate que les patients atteints d''une maladie inflammatoire de l''intestin ont moins de certaines bactéries. Il titre : « Ces bactéries protègent de la maladie. » Critique.'
+  indice: Corrélation.
+  etapes:
+  - type: methode
+    titre: Problème
+    texte: La maladie ou ses traitements peuvent modifier le microbiote.
+  - type: methode
+    titre: Preuve nécessaire
+    texte: Une expérience, par exemple un transfert de ces bactéries chez l'animal.
+  - type: conc
+    titre: Correction
+    texte: '<mark>C''est une corrélation : le lien de cause n''est pas démontré.</mark>'

@@ -1,0 +1,61 @@
+exercices:
+- titre: Calculer μ
+  difficulte: 1
+  type: application
+  enonce: Le temps de génération d'E. coli est de 20 min. Calcule μ en h⁻¹.
+  indice: Convertis G en heures.
+  etapes:
+  - type: calcul
+    titre: Conversion
+    texte: 20 min = 0,333 h.
+  - type: calcul
+    titre: Calcul
+    texte: μ = 0,693 / 0,333 ≈ 2,08 h⁻¹.
+  - type: conc
+    titre: Réponse
+    texte: <mark>μ ≈ 2,1 h⁻¹.</mark>
+- titre: Nombre de cellules
+  difficulte: 2
+  type: methode
+  enonce: On ensemence 10³ bactéries/mL en phase exponentielle, avec G = 30 min. Combien y en a-t-il après 4 h ?
+  indice: Nombre de générations.
+  etapes:
+  - type: calcul
+    titre: Générations
+    texte: n = 4 / 0,5 = 8.
+  - type: calcul
+    titre: Population
+    texte: N = 10³ × 2⁸ = 10³ × 256 = 2,56 × 10⁵.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2,56 × 10⁵ bactéries/mL.</mark>
+- titre: Rechercher Salmonella
+  difficulte: 2
+  type: bac
+  enonce: Pourquoi ne pas ensemencer directement l'aliment broyé sur gélose XLD pour rechercher Salmonella ?
+  indice: Nombre et état des Salmonella.
+  etapes:
+  - type: methode
+    titre: Problème
+    texte: Salmonella est peu nombreuse, parfois stressée, et noyée dans une flore abondante.
+  - type: methode
+    titre: Solution
+    texte: Pré-enrichissement pour la revivifier, enrichissement sélectif pour la rendre majoritaire.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Sans ces étapes, Salmonella risque de ne pas être détectée : faux négatif.</mark>'
+- titre: Mauvais intervalle
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève calcule G entre t = 0 (latence, A = 0,05) et t = 6 h (stationnaire, A = 0,80) : 4 doublements en 6 h, donc G = 1,5 h. Critique.'
+  indice: Choix des points.
+  etapes:
+  - type: methode
+    titre: Erreur
+    texte: 'Les points sont hors de la phase exponentielle : la latence et le plateau sont inclus.'
+  - type: methode
+    titre: Méthode
+    texte: Ne garder que la partie droite de ln A = f(t).
+  - type: conc
+    titre: Correction
+    texte: <mark>G est surestimé ; il faut le calculer sur la seule phase exponentielle.</mark>

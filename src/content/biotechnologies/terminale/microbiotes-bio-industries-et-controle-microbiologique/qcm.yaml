@@ -1,0 +1,37 @@
+questions:
+- question: La métagénomique étudie…
+  choix:
+  - l'ensemble des ADN d'un échantillon sans culture
+  - une seule bactérie cultivée
+  - les protéines d'un tissu
+  - les anticorps d'un sérum
+  bonne: 0
+  explication: Séquençage.
+  revoir: cours
+- question: La présence d'E. coli dans un aliment indique…
+  choix:
+  - une contamination fécale
+  - une pollution globale seulement
+  - une stérilisation réussie
+  - une fermentation lactique
+  bonne: 0
+  explication: Flore indicatrice.
+  revoir: cours
+- question: En production de biomasse, on vend…
+  choix:
+  - les cellules du micro-organisme
+  - un métabolite
+  - une enzyme purifiée
+  - de l'éthanol
+  bonne: 0
+  explication: Levure de boulanger.
+  revoir: cours
+- question: La dysbiose est…
+  choix:
+  - un déséquilibre du microbiote
+  - une infection virale
+  - une symbiose
+  - une norme de contrôle
+  bonne: 0
+  explication: Après antibiotiques par exemple.
+  revoir: cours

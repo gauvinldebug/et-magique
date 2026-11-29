@@ -1,0 +1,58 @@
+exercices:
+- titre: Conversion d'unités
+  difficulte: 1
+  type: application
+  enonce: Une enzyme a une concentration d'activité de 120 U/L. Convertis en µkat/L.
+  indice: 1 U = 16,67 nkat.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 120 × 16,67 = 2 000 nkat/L.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2,0 µkat/L.</mark>
+- titre: Période initiale
+  difficulte: 2
+  type: methode
+  enonce: 'Lectures à 405 nm toutes les minutes : 0,100 ; 0,150 ; 0,200 ; 0,250 ; 0,285 ; 0,305. Détermine la période initiale et ΔA/Δt.'
+  indice: Différences successives.
+  etapes:
+  - type: calcul
+    titre: Différences
+    texte: 0,050 ; 0,050 ; 0,050 ; 0,035 ; 0,020.
+  - type: methode
+    titre: Période initiale
+    texte: De 0 à 3 min, différences constantes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Période initiale de 3 min, ΔA/Δt = 0,050 min⁻¹.</mark>
+- titre: Calcul de b
+  difficulte: 2
+  type: bac
+  enonce: 'Méthode en continu : ΔA/Δt = 0,021 min⁻¹ à 340 nm, ε = 6 300 L/mol/cm, cuve 1 cm, 50 µL d''échantillon dans 1,05 mL au total. Calcule b en U/L.'
+  indice: Formule complète.
+  etapes:
+  - type: calcul
+    titre: Vitesse
+    texte: 0,021 / 6 300 = 3,33 × 10⁻⁶ mol·L⁻¹·min⁻¹.
+  - type: calcul
+    titre: b
+    texte: '× 1,05 / 0,05 = × 21 : 7,0 × 10⁻⁵ mol·min⁻¹·L⁻¹.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>b = 70 U/L.</mark>
+- titre: Substrat insuffisant
+  difficulte: 2
+  type: piege
+  enonce: On mesure l'activité de deux sérums avec un réactif dont le substrat est en faible concentration. Le sérum A, très riche en enzyme, ne donne qu'une vitesse un peu supérieure à B. Explique.
+  indice: Saturation.
+  etapes:
+  - type: methode
+    titre: Problème
+    texte: Le substrat n'est pas saturant et s'épuise vite.
+  - type: methode
+    titre: Conséquence
+    texte: La vitesse n'est plus proportionnelle à la quantité d'enzyme.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il faut un substrat en excès pour que la vitesse mesure réellement l'enzyme.</mark>

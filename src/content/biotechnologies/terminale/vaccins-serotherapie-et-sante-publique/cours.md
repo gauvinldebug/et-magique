@@ -11,6 +11,7 @@ pdf:
   cours: /pdf/biotechnologies/terminale/vaccins-serotherapie-et-sante-publique-cours.pdf
   fiche: /pdf/biotechnologies/terminale/vaccins-serotherapie-et-sante-publique-fiche.pdf
   exercices: /pdf/biotechnologies/terminale/vaccins-serotherapie-et-sante-publique-exercices.pdf
+suivant: structure-et-proprietes-de-l-adn-chromatine
 ---
 
 ## Ce que tu vas comprendre

@@ -1,0 +1,58 @@
+exercices:
+- titre: Principe de CRISPR
+  difficulte: 1
+  type: application
+  enonce: Qu'est-ce qui permet à Cas9 de couper l'ADN au bon endroit ?
+  indice: Complémentarité.
+  etapes:
+  - type: methode
+    titre: Guide
+    texte: Un ARN guide complémentaire de la séquence cible conduit Cas9.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'ARN guide, par complémentarité avec la séquence visée.</mark>
+- titre: Question éthique
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi la modification génétique d'un embryon pose-t-elle plus de questions que celle de cellules sanguines d'un patient ?
+  indice: Transmission.
+  etapes:
+  - type: methode
+    titre: Cellules sanguines
+    texte: Modification limitée au patient, qui y consent.
+  - type: methode
+    titre: Embryon
+    texte: 'La modification touche toutes ses cellules, y compris reproductrices : elle se transmet aux descendants, qui n''ont pas consenti.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle est transmissible aux générations suivantes et irréversible.</mark>
+- titre: Test par correspondance
+  difficulte: 2
+  type: bac
+  enonce: Un ami veut envoyer sa salive à une entreprise étrangère pour connaître ses risques de maladies. Quels problèmes peux-tu lui signaler ?
+  indice: Cadre légal, données, interprétation.
+  etapes:
+  - type: methode
+    titre: Loi et données
+    texte: C'est interdit en France hors cadre médical ; ses données peuvent être conservées, revendues ou piratées.
+  - type: methode
+    titre: Interprétation
+    texte: Des résultats de risque sans conseil médical peuvent inquiéter ou rassurer à tort, et concernent sa famille.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Problèmes légaux, de confidentialité et d'interprétation sans accompagnement médical.</mark>
+- titre: Titre spectaculaire
+  difficulte: 2
+  type: piege
+  enonce: 'Un article titre : « Un gène qui guérit le cancer découvert ». L''étude porte sur des cellules en culture. Critique.'
+  indice: Modèle étudié.
+  etapes:
+  - type: methode
+    titre: Modèle
+    texte: Des cellules en culture ne sont pas un patient.
+  - type: methode
+    titre: Conclusion
+    texte: Il faudra des études chez l'animal puis chez l'humain, qui échouent souvent.
+  - type: conc
+    titre: Correction
+    texte: <mark>Le titre exagère un résultat préliminaire obtenu in vitro.</mark>

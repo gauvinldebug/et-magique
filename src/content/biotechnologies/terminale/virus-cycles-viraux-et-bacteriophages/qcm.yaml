@@ -1,0 +1,37 @@
+questions:
+- question: Un virus est un parasite obligatoire car…
+  choix:
+  - il ne peut se multiplier que dans une cellule
+  - il est toujours mortel
+  - il possède des ribosomes
+  - il se divise par mitose
+  bonne: 0
+  explication: Pas de métabolisme.
+  revoir: cours
+- question: Lors du bourgeonnement, le virion acquiert…
+  choix:
+  - son enveloppe à partir de la membrane cellulaire
+  - sa capside
+  - son ADN
+  - ses ribosomes
+  bonne: 0
+  explication: Libération des virus enveloppés.
+  revoir: cours
+- question: Dans un cycle lysogène, l'ADN du phage…
+  choix:
+  - s'intègre dans le chromosome bactérien
+  - est détruit
+  - provoque une lyse immédiate
+  - reste hors de la bactérie
+  bonne: 0
+  explication: Prophage.
+  revoir: cours
+- question: La transduction est…
+  choix:
+  - un transfert d'ADN bactérien par un phage
+  - la traduction d'un ARN viral
+  - la fixation du virus
+  - la sécrétion d'anticorps
+  bonne: 0
+  explication: Fragment emporté par erreur.
+  revoir: cours

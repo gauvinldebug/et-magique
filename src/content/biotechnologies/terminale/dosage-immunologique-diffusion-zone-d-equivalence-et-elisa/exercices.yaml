@@ -1,0 +1,58 @@
+exercices:
+- titre: Zone d'équivalence
+  difficulte: 1
+  type: application
+  enonce: On mélange une quantité fixe d'anticorps avec des quantités croissantes d'antigène. Comment évolue la quantité de précipité ?
+  indice: Trois zones.
+  etapes:
+  - type: methode
+    titre: Évolution
+    texte: Elle augmente, passe par un maximum, puis diminue.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Précipité maximal à la zone d'équivalence, faible en excès d'anticorps ou d'antigène.</mark>
+- titre: Immunodiffusion radiale
+  difficulte: 2
+  type: methode
+  enonce: 'Étalons : 0,5 g/L donne d² = 20 mm² ; 1,0 g/L donne d² = 40 mm². Un échantillon donne d = 5,5 mm. Calcule sa concentration.'
+  indice: d² proportionnel à C.
+  etapes:
+  - type: calcul
+    titre: d²
+    texte: 5,5² = 30,25 mm².
+  - type: calcul
+    titre: Proportionnalité
+    texte: 40 mm² pour 1,0 g/L, donc C = 30,25 / 40 ≈ 0,76 g/L.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C ≈ 0,76 g/L.</mark>
+- titre: Adultération
+  difficulte: 2
+  type: bac
+  enonce: Comment montrer qu'un fromage « 100 % chèvre » contient du lait de vache, à l'aide d'anticorps ?
+  indice: Anticorps spécifiques.
+  etapes:
+  - type: methode
+    titre: Réactif
+    texte: Anticorps spécifiques d'une protéine du lait de vache, qui ne reconnaissent pas les protéines de chèvre.
+  - type: methode
+    titre: Mesure
+    texte: Immunodiffusion ou ELISA avec une gamme d'étalons de lait de vache.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un signal avec ces anticorps révèle et mesure la fraude.</mark>
+- titre: Courbe inversée
+  difficulte: 2
+  type: piege
+  enonce: En ELISA par compétition, un échantillon donne A = 1,55, proche du témoin à 0 µg/kg (A = 1,60). Un élève conclut que l'échantillon est très contaminé. Corrige.
+  indice: Sens de la courbe.
+  etapes:
+  - type: methode
+    titre: Principe
+    texte: Plus il y a d'aflatoxine, moins la couleur est intense.
+  - type: methode
+    titre: Lecture
+    texte: 'A proche du témoin sans aflatoxine : très peu ou pas d''aflatoxine.'
+  - type: conc
+    titre: Correction
+    texte: <mark>L'échantillon est très peu contaminé.</mark>

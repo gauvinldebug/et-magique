@@ -1,0 +1,58 @@
+exercices:
+- titre: Ordre d'élution
+  difficulte: 1
+  type: application
+  enonce: On sépare par exclusion un mélange d'hémoglobine (64 kDa), de cytochrome c (12 kDa) et de vitamine B12 (1,4 kDa). Donne l'ordre de sortie.
+  indice: Taille décroissante.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Les plus grosses sortent en premier.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Hémoglobine, puis cytochrome c, puis vitamine B12.</mark>
+- titre: Tableau de purification
+  difficulte: 2
+  type: methode
+  enonce: 'Extrait brut : 500 mg de protéines, 1 000 U. Après une étape : 50 mg, 700 U. Calcule l''activité spécifique, le rendement et l''enrichissement.'
+  indice: Trois formules.
+  etapes:
+  - type: calcul
+    titre: AS
+    texte: 'Brut : 2 U/mg ; étape : 700 / 50 = 14 U/mg.'
+  - type: calcul
+    titre: Rendement et enrichissement
+    texte: 700 / 1 000 = 70 % ; 14 / 2 = 7.
+  - type: conc
+    titre: Réponse
+    texte: <mark>AS = 14 U/mg, rendement 70 %, enrichissement 7.</mark>
+- titre: Détecter l'enzyme
+  difficulte: 2
+  type: bac
+  enonce: Après exclusion, le chromatogramme à 280 nm montre trois pics (fractions 8, 15 et 22). Comment savoir lequel contient l'enzyme ?
+  indice: A280 et activité.
+  etapes:
+  - type: methode
+    titre: A280
+    texte: Elle détecte toutes les protéines, pas spécifiquement l'enzyme.
+  - type: methode
+    titre: Test
+    texte: Mesurer l'activité enzymatique dans chaque fraction.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>On mesure l''activité dans les fractions : le pic actif contient l''enzyme.</mark>'
+- titre: Rendement trompeur
+  difficulte: 2
+  type: piege
+  enonce: Une étape a un rendement de 98 % mais l'activité spécifique passe de 5 à 5,2 U/mg. Un élève la juge excellente. Corrige.
+  indice: Ce que mesure l'activité spécifique.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: L'activité spécifique n'a presque pas augmenté.
+  - type: methode
+    titre: Conséquence
+    texte: Presque aucune protéine contaminante n'a été éliminée.
+  - type: conc
+    titre: Correction
+    texte: '<mark>L''étape conserve l''enzyme mais ne la purifie pas : elle est inutile.</mark>'

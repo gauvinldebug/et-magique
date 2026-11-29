@@ -1,0 +1,37 @@
+questions:
+- question: Dans un dosage en point final, la molécule limitante est…
+  choix:
+  - le substrat à doser
+  - l'enzyme
+  - le chromogène
+  - le tampon
+  bonne: 0
+  explication: Tout le reste en excès.
+  revoir: cours
+- question: Dans la méthode GOD-POD, la réaction indicatrice est catalysée par…
+  choix:
+  - la peroxydase
+  - la glucose oxydase
+  - l'hexokinase
+  - la G6PDH
+  bonne: 0
+  explication: Produit coloré.
+  revoir: cours
+- question: Avec un étalon unique, C essai =…
+  choix:
+  - C étalon × A essai / A étalon
+  - C étalon × A étalon / A essai
+  - A essai / ε
+  - A étalon − A essai
+  bonne: 0
+  explication: Proportionnalité.
+  revoir: cours
+- question: Le NADPH se mesure à…
+  choix:
+  - 340 nm
+  - 505 nm
+  - 260 nm
+  - 600 nm
+  bonne: 0
+  explication: NADP⁺ n'absorbe pas.
+  revoir: cours

@@ -1,0 +1,58 @@
+exercices:
+- titre: Groupe sanguin
+  difficulte: 1
+  type: application
+  enonce: Le sang d'un patient agglutine avec l'anti-B mais pas avec l'anti-A. Quel est son groupe ?
+  indice: Antigène porté.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Ses globules rouges portent l'antigène B seulement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Groupe B.</mark>
+- titre: Ouchterlony
+  difficulte: 2
+  type: methode
+  enonce: Un anticorps anti-albumine bovine est au centre. Les puits 1 et 2 donnent deux arcs qui se rejoignent en courbe continue. Interprète.
+  indice: Forme des arcs.
+  etapes:
+  - type: methode
+    titre: Arcs
+    texte: 'Courbe continue : réaction d''identité.'
+  - type: methode
+    titre: Conclusion
+    texte: Les puits 1 et 2 contiennent le même antigène.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les deux échantillons contiennent de l'albumine bovine.</mark>
+- titre: Schéma ELISA
+  difficulte: 2
+  type: bac
+  enonce: Décris l'édifice moléculaire obtenu dans un puits positif d'une ELISA sandwich de détection d'une toxine.
+  indice: Ordre des couches.
+  etapes:
+  - type: methode
+    titre: Couches
+    texte: Support, anticorps de capture anti-toxine, toxine, anticorps de détection anti-toxine couplé à l'enzyme.
+  - type: methode
+    titre: Révélation
+    texte: L'enzyme transforme le substrat en produit coloré.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Support – anticorps de capture – toxine – anticorps-enzyme – produit coloré.</mark>
+- titre: Témoin positif négatif
+  difficulte: 2
+  type: piege
+  enonce: Dans une ELISA, le témoin positif est négatif et tous les patients sont négatifs. Un élève conclut qu'aucun patient n'est infecté. Corrige.
+  indice: Ce que valide le témoin positif.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Le témoin positif aurait dû être positif : la technique n''a pas fonctionné (réactif inactif, erreur).'
+  - type: methode
+    titre: Conséquence
+    texte: Les résultats négatifs ne sont pas interprétables.
+  - type: conc
+    titre: Correction
+    texte: '<mark>La série est invalide : il faut refaire l''ELISA.</mark>'

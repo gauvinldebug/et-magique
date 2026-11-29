@@ -1,0 +1,58 @@
+exercices:
+- titre: Choisir
+  difficulte: 1
+  type: application
+  enonce: Quelle micropipette choisir pour prélever 7,5 µL ? et 150 µL ?
+  indice: Plus petite gamme qui convient.
+  etapes:
+  - type: methode
+    titre: 7,5 µL
+    texte: P10 (0,5 à 10 µL).
+  - type: methode
+    titre: 150 µL
+    texte: P200 (20 à 200 µL).
+  - type: conc
+    titre: Réponse
+    texte: <mark>P10 pour 7,5 µL, P200 pour 150 µL.</mark>
+- titre: Volume en % m/V
+  difficulte: 2
+  type: methode
+  enonce: On dispose d'une solution de SDS à 10 % (m/V). Quel volume faut-il pour 20 mL de solution à 0,5 % ?
+  indice: Ci × Vi = Cf × Vf.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: V = 0,5 × 20 / 10 = 1 mL.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1 mL de SDS à 10 %, complété à 20 mL.</mark>
+- titre: Mix
+  difficulte: 2
+  type: bac
+  enonce: Pour 12 réactions de 20 µL, l'amorce à 20 µmol/L doit être à 0,5 µmol/L. Calcule le volume par tube et dans le mix.
+  indice: n + 1 réactions.
+  etapes:
+  - type: calcul
+    titre: Par tube
+    texte: 0,5 × 20 / 20 = 0,5 µL.
+  - type: calcul
+    titre: Mix
+    texte: 0,5 × 13 = 6,5 µL.
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,5 µL par tube, 6,5 µL dans le mix.</mark>
+- titre: Témoin positif inattendu
+  difficulte: 2
+  type: piege
+  enonce: Le témoin négatif d'une PCR donne une bande. Un élève conclut que la PCR a bien fonctionné. Corrige.
+  indice: Rôle du témoin négatif.
+  etapes:
+  - type: methode
+    titre: Rôle
+    texte: 'Il ne contient pas d''ADN : il doit rester sans bande.'
+  - type: methode
+    titre: Conséquence
+    texte: Une bande signe une contamination des réactifs ou des tubes.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Les résultats ne sont pas valides : il y a eu contamination.</mark>'

@@ -1,0 +1,37 @@
+questions:
+- question: Un objectif opérationnel est…
+  choix:
+  - une étape concrète et mesurable
+  - la problématique
+  - le titre du projet
+  - la conclusion
+  bonne: 0
+  explication: Il découle de l'objectif général.
+  revoir: cours
+- question: Un témoin négatif sert à…
+  choix:
+  - vérifier qu'en l'absence du facteur, l'effet n'apparaît pas
+  - augmenter la précision de la pipette
+  - remplacer l'étalon de contrôle
+  - calculer l'incertitude
+  bonne: 0
+  explication: Comparaison.
+  revoir: cours
+- question: On interprète les résultats d'essai…
+  choix:
+  - après avoir validé la procédure
+  - avant de regarder les témoins
+  - sans étalon de contrôle
+  - seulement s'ils confirment l'hypothèse
+  bonne: 0
+  explication: Validation d'abord.
+  revoir: cours
+- question: Ne détecter aucune bactérie pathogène signifie…
+  choix:
+  - qu'on n'en a pas détecté dans les conditions de l'essai
+  - que l'échantillon en est forcément exempt
+  - que la méthode est fausse
+  - que l'hypothèse est prouvée
+  bonne: 0
+  explication: Absence de preuve.
+  revoir: cours

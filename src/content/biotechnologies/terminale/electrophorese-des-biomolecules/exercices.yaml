@@ -1,0 +1,58 @@
+exercices:
+- titre: Sens de migration
+  difficulte: 1
+  type: application
+  enonce: Une protéine de pHi 5,0 est placée dans un tampon à pH 8,6. Vers quelle électrode migre-t-elle ?
+  indice: Compare pH et pHi.
+  etapes:
+  - type: methode
+    titre: Charge
+    texte: 'pH > pHi : charge négative.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Vers l'anode (+).</mark>
+- titre: Séparer trois acides aminés
+  difficulte: 2
+  type: methode
+  enonce: À pH 6, on dépose au centre un mélange d'arginine (pHi 10,8), de glycine (pHi 6,0) et d'acide glutamique (pHi 3,2). Prévois les résultats.
+  indice: Charge de chacun à pH 6.
+  etapes:
+  - type: methode
+    titre: Arginine
+    texte: 'pH < pHi : positive, vers la cathode.'
+  - type: methode
+    titre: Glu et Gly
+    texte: Acide glutamique négatif, vers l'anode ; glycine nulle, reste au dépôt.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Arginine côté cathode, glycine au centre, acide glutamique côté anode.</mark>
+- titre: Taille d'un fragment
+  difficulte: 2
+  type: bac
+  enonce: 'Marqueur : 2 000 pb à 1,5 cm, 1 000 pb à 2,5 cm, 500 pb à 3,5 cm. Un fragment migre à 2,5 cm, un autre à 1,5 cm. Donne leurs tailles.'
+  indice: Comparer au marqueur.
+  etapes:
+  - type: methode
+    titre: Premier
+    texte: 2,5 cm comme le fragment de 1 000 pb.
+  - type: methode
+    titre: Second
+    texte: 1,5 cm comme le fragment de 2 000 pb.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1 000 pb et 2 000 pb.</mark>
+- titre: Gel à l'envers
+  difficulte: 2
+  type: piege
+  enonce: Un élève place les puits côté anode pour une électrophorèse d'ADN. Après migration, il ne voit aucune bande. Explique.
+  indice: Charge de l'ADN.
+  etapes:
+  - type: methode
+    titre: Charge
+    texte: L'ADN est négatif et migre vers l'anode.
+  - type: methode
+    titre: Conséquence
+    texte: 'Puits côté anode : l''ADN est sorti du gel dans le tampon.'
+  - type: conc
+    titre: Correction
+    texte: <mark>Les puits doivent être côté cathode pour que l'ADN traverse le gel.</mark>

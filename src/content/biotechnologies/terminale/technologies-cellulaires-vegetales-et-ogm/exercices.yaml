@@ -1,0 +1,55 @@
+exercices:
+- titre: Reconnaître une cellule
+  difficulte: 1
+  type: application
+  enonce: Une cellule végétale est petite, arrondie, à gros noyau central et petites vacuoles, et se divise. Spécialisée ou dédifférenciée ?
+  indice: Caractéristiques.
+  etapes:
+  - type: methode
+    titre: Indices
+    texte: Petite taille, pas de grande vacuole, divisions.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Dédifférenciée (cellule de cal ou de méristème).</mark>
+- titre: Rapport hormonal
+  difficulte: 2
+  type: methode
+  enonce: Un cal de carotte doit produire des bourgeons. Comment modifier le milieu ?
+  indice: Rapport auxine / cytokinine.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Un rapport faible (plus de cytokinine) favorise les bourgeons.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Diminuer l'auxine et augmenter la cytokinine.</mark>
+- titre: Étapes de transgenèse
+  difficulte: 2
+  type: bac
+  enonce: Pourquoi ajoute-t-on un antibiotique au milieu après la mise en contact des explants avec Agrobacterium ?
+  indice: Deux raisons.
+  etapes:
+  - type: methode
+    titre: Sélection
+    texte: 'Le gène de sélection rend les cellules transformées résistantes : seules elles survivent.'
+  - type: methode
+    titre: Élimination
+    texte: Un antibiotique tue aussi Agrobacterium, qui ne doit pas rester dans la plante.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Sélectionner les cellules transformées et éliminer Agrobacterium.</mark>
+- titre: Hybride ou OGM
+  difficulte: 2
+  type: piege
+  enonce: Un élève affirme que toutes les variétés modernes de blé sont des OGM puisqu'elles sont issues de croisements. Corrige.
+  indice: Définition d'un OGM.
+  etapes:
+  - type: methode
+    titre: Croisement
+    texte: L'hybridation mélange des gènes par reproduction sexuée, sans introduction artificielle de gène.
+  - type: methode
+    titre: OGM
+    texte: Il porte un gène introduit par transgenèse.
+  - type: conc
+    titre: Correction
+    texte: <mark>Les blés hybrides ne sont pas des OGM.</mark>

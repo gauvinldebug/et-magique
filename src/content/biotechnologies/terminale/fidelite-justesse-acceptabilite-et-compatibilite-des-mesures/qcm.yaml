@@ -1,0 +1,37 @@
+questions:
+- question: La fidélité d'une méthode se quantifie par…
+  choix:
+  - l'écart-type
+  - le biais
+  - la valeur de référence
+  - l'EMT
+  bonne: 0
+  explication: Dispersion.
+  revoir: cours
+- question: Le biais est…
+  choix:
+  - la moyenne moins la valeur de référence
+  - l'écart-type divisé par la moyenne
+  - l'écart entre deux essais
+  - l'incertitude élargie
+  bonne: 0
+  explication: Justesse.
+  revoir: cours
+- question: Deux valeurs sont compatibles si leur écart est…
+  choix:
+  - inférieur ou égal à 2,77 × s_r
+  - supérieur à l'EMT
+  - nul
+  - inférieur à la moyenne
+  bonne: 0
+  explication: Logigramme.
+  revoir: cours
+- question: Dans un diagramme cause-effet, les 5 M sont…
+  choix:
+  - mesurande, méthode, milieu, main-d'œuvre, matériel
+  - moyenne, mode, médiane, minimum, maximum
+  - masse, mole, mètre, minute, millilitre
+  - mesure, marge, modèle, motif, méthode
+  bonne: 0
+  explication: Ishikawa.
+  revoir: cours

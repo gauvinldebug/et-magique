@@ -1,0 +1,37 @@
+questions:
+- question: L'élongation de la PCR se fait à environ…
+  choix:
+  - 72 °C
+  - 95 °C
+  - 37 °C
+  - 4 °C
+  bonne: 0
+  explication: Optimum de la Taq.
+  revoir: cours
+- question: La spécificité de la PCR dépend surtout…
+  choix:
+  - des amorces et de la température d'hybridation
+  - de la quantité de dNTP
+  - du tampon
+  - du nombre de cycles
+  bonne: 0
+  explication: Hybridation.
+  revoir: cours
+- question: La Taq polymérase est utilisée car…
+  choix:
+  - elle résiste à la température de dénaturation
+  - elle synthétise en 3'→5'
+  - elle n'a pas besoin de Mg²⁺
+  - elle coupe l'ADN
+  bonne: 0
+  explication: Thermostable.
+  revoir: cours
+- question: Après n cycles, le nombre théorique de copies est…
+  choix:
+  - N₀ × 2ⁿ
+  - N₀ × n
+  - N₀ + 2n
+  - N₀ⁿ
+  bonne: 0
+  explication: Doublement.
+  revoir: cours

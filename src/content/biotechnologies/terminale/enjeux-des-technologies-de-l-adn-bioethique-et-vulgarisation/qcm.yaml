@@ -1,0 +1,37 @@
+questions:
+- question: CRISPR-Cas9 permet…
+  choix:
+  - de couper l'ADN à un endroit choisi
+  - d'amplifier l'ADN
+  - de séquencer l'ADN
+  - de colorer l'ADN
+  bonne: 0
+  explication: ARN guide.
+  revoir: cours
+- question: En France, un test génétique récréatif à domicile est…
+  choix:
+  - interdit hors cadre médical ou judiciaire
+  - obligatoire
+  - autorisé sans condition
+  - réservé aux mineurs
+  bonne: 0
+  explication: Loi de bioéthique.
+  revoir: cours
+- question: Les données génétiques sont considérées comme…
+  choix:
+  - des données de santé sensibles
+  - des données publiques
+  - des données sans valeur
+  - des brevets
+  bonne: 0
+  explication: RGPD.
+  revoir: cours
+- question: Pour juger un article de vulgarisation, il faut vérifier…
+  choix:
+  - la source et ce que l'étude montre réellement
+  - seulement le titre
+  - le nombre de partages
+  - la couleur des illustrations
+  bonne: 0
+  explication: Lecture critique.
+  revoir: cours

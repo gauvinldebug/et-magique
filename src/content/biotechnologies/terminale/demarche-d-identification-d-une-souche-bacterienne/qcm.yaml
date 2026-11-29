@@ -1,0 +1,37 @@
+questions:
+- question: Le test de la catalase recherche…
+  choix:
+  - la décomposition de l'eau oxygénée
+  - la cytochrome c oxydase
+  - la fermentation du lactose
+  - l'hémolyse
+  bonne: 0
+  explication: Bulles d'O₂.
+  revoir: cours
+- question: Les entérobactéries sont…
+  choix:
+  - des bacilles Gram −, oxydase −, aéro-anaérobies
+  - des cocci Gram +
+  - des bacilles Gram + sporulés
+  - des aérobies stricts oxydase +
+  bonne: 0
+  explication: Orientation.
+  revoir: cours
+- question: La méthode probabiliste…
+  choix:
+  - compare le profil de la souche aux pourcentages d'une base de données
+  - suit une clé oui/non
+  - ne nécessite pas de souche pure
+  - se fait au microscope
+  bonne: 0
+  explication: '% d''identification.'
+  revoir: cours
+- question: Avant de réaliser une galerie, il faut…
+  choix:
+  - vérifier la pureté de la souche
+  - faire un antibiogramme
+  - stériliser la souche
+  - faire un auxanogramme
+  bonne: 0
+  explication: Colonies homogènes.
+  revoir: cours

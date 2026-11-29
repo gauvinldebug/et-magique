@@ -1,0 +1,61 @@
+exercices:
+- titre: Structure
+  difficulte: 1
+  type: application
+  enonce: Le virus de la grippe possède de l'ARN, une capside et une enveloppe. Pourquoi le lavage des mains au savon l'inactive-t-il ?
+  indice: Nature de l'enveloppe.
+  etapes:
+  - type: methode
+    titre: Enveloppe
+    texte: Membrane lipidique, avec les protéines de fixation.
+  - type: methode
+    titre: Savon
+    texte: Il dissout les lipides.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le savon détruit l''enveloppe lipidique : le virus ne peut plus se fixer.</mark>'
+- titre: Spécificité
+  difficulte: 2
+  type: methode
+  enonce: Le VIH infecte les lymphocytes T4 mais pas les globules rouges. Explique.
+  indice: Interaction récepteur-ligand.
+  etapes:
+  - type: methode
+    titre: Fixation
+    texte: La glycoprotéine gp120 du VIH se fixe sur la protéine CD4.
+  - type: methode
+    titre: Cellules
+    texte: Les T4 portent CD4, pas les globules rouges.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Seules les cellules qui portent le récepteur CD4 sont des cellules cibles.</mark>
+- titre: Lysotypie
+  difficulte: 2
+  type: bac
+  enonce: Deux souches de Staphylococcus aureus isolées de deux patients ont exactement le même lysotype. Qu'en conclure ?
+  indice: Ce que révèle le lysotype.
+  etapes:
+  - type: methode
+    titre: Lysotype
+    texte: Il dépend des récepteurs propres à chaque souche.
+  - type: methode
+    titre: Comparaison
+    texte: 'Profils identiques : souches probablement identiques.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les deux patients ont sans doute été contaminés par la même souche : transmission possible.</mark>'
+- titre: Antibiotique
+  difficulte: 2
+  type: piege
+  enonce: Un patient grippé réclame un antibiotique « pour tuer le virus ». Explique pourquoi c'est inutile.
+  indice: Cibles des antibiotiques.
+  etapes:
+  - type: methode
+    titre: Cibles
+    texte: Les antibiotiques visent la paroi, les ribosomes ou les enzymes bactériennes.
+  - type: methode
+    titre: Virus
+    texte: Il n'a aucune de ces structures et utilise celles de la cellule.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un antibiotique est sans effet sur un virus.</mark>

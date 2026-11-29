@@ -1,0 +1,61 @@
+exercices:
+- titre: Classer
+  difficulte: 1
+  type: application
+  enonce: 'Classe : alcool à 70 % sur la peau avant une piqûre, eau de Javel sur une paillasse.'
+  indice: Support traité.
+  etapes:
+  - type: methode
+    titre: Peau
+    texte: 'Tissu vivant : antiseptique.'
+  - type: methode
+    titre: Paillasse
+    texte: 'Surface inerte : désinfectant.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Alcool : antiseptique ; eau de Javel : désinfectant.</mark>'
+- titre: Résistance naturelle
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi la pénicilline G est-elle inefficace sur Escherichia coli mais efficace sur Streptococcus ?
+  indice: Structure de la paroi.
+  etapes:
+  - type: methode
+    titre: E. coli
+    texte: 'Gram négatif : la membrane externe empêche la pénicilline G d''atteindre le peptidoglycane.'
+  - type: methode
+    titre: Streptococcus
+    texte: 'Gram positif : peptidoglycane directement accessible.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>E. coli a une résistance naturelle due à sa membrane externe.</mark>
+- titre: Inoculum
+  difficulte: 2
+  type: bac
+  enonce: Un antibiogramme est réalisé avec une suspension dix fois trop concentrée. Quelle erreur d'interprétation risque-t-on ?
+  indice: Effet sur les diamètres.
+  etapes:
+  - type: methode
+    titre: Effet
+    texte: 'Plus de bactéries à inhiber : les zones d''inhibition sont plus petites.'
+  - type: methode
+    titre: Conséquence
+    texte: Des souches sensibles peuvent être classées résistantes.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Risque de fausses résistances : l''inoculum doit être standardisé.</mark>'
+- titre: Comparer les zones
+  difficulte: 2
+  type: piege
+  enonce: Un élève choisit l'antibiotique A (zone de 25 mm) plutôt que B (zone de 18 mm) car « plus la zone est grande, plus il est efficace ». Corrige.
+  indice: Diamètres critiques.
+  etapes:
+  - type: methode
+    titre: Erreur
+    texte: Chaque antibiotique diffuse différemment et a ses propres diamètres critiques.
+  - type: methode
+    titre: Méthode
+    texte: Comparer chaque diamètre à ses valeurs critiques, puis choisir parmi les S.
+  - type: conc
+    titre: Correction
+    texte: '<mark>On ne compare pas les zones entre antibiotiques : on interprète chacune selon ses diamètres critiques.</mark>'

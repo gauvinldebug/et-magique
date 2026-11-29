@@ -1,0 +1,37 @@
+questions:
+- question: En chromatographie d'exclusion, les molécules sortent…
+  choix:
+  - par taille décroissante
+  - par taille croissante
+  - par charge
+  - au hasard
+  bonne: 0
+  explication: Grosses exclues.
+  revoir: cours
+- question: L'activité spécifique s'exprime en…
+  choix:
+  - U par mg de protéines
+  - U par mL
+  - mg par mL
+  - pourcentage
+  bonne: 0
+  explication: Pureté.
+  revoir: cours
+- question: Le rendement d'une purification…
+  choix:
+  - diminue à chaque étape
+  - augmente à chaque étape
+  - est toujours de 100 %
+  - mesure la pureté
+  bonne: 0
+  explication: Pertes.
+  revoir: cours
+- question: Une enzyme sécrétée se récupère…
+  choix:
+  - dans le surnageant de culture
+  - dans le culot bactérien uniquement
+  - après lyse des cellules
+  - dans la paroi
+  bonne: 0
+  explication: Localisation.
+  revoir: cours
