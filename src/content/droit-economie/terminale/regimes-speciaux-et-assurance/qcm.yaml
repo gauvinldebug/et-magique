@@ -1,0 +1,28 @@
+questions:
+- question: La loi Badinter date de…
+  choix:
+  - '1985'
+  - '1804'
+  - '2016'
+  - '1945'
+  bonne: 0
+  explication: Accidents de la circulation.
+  revoir: cours
+- question: Le producteur d'un produit défectueux est responsable…
+  choix:
+  - sans faute à prouver
+  - seulement s'il a commis une faute
+  - uniquement envers ses clients directs
+  - jamais
+  bonne: 0
+  explication: Directive européenne de 1985.
+  revoir: cours
+- question: L'assurance repose sur…
+  choix:
+  - la mutualisation des risques
+  - la faute de l'assuré
+  - l'impôt
+  - le contrat de travail
+  bonne: 0
+  explication: Tous cotisent, quelques-uns sont indemnisés.
+  revoir: cours

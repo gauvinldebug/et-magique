@@ -1,0 +1,25 @@
+exercices:
+- titre: Choisir l'outil
+  difficulte: 1
+  type: application
+  enonce: L'inflation atteint 8 % dans la zone euro. Quelle décision attend-on de la BCE ? Explique le mécanisme.
+  indice: Pense au coût du crédit.
+  etapes:
+  - type: methode
+    titre: Mécanisme
+    texte: Hausse du taux directeur, crédit plus cher, moins d'emprunts, demande freinée, hausse des prix ralentie.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une politique monétaire restrictive : hausse des taux.</mark>'
+- titre: Offre ou demande
+  difficulte: 2
+  type: application
+  enonce: 'Classe : a) hausse de la prime d''activité ; b) baisse des cotisations patronales ; c) crédit d''impôt recherche ; d) chèque énergie aux ménages.'
+  indice: 'Qui en profite d''abord : le consommateur ou le producteur ?'
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: a) et d) augmentent le pouvoir d'achat ; b) et c) réduisent les coûts ou soutiennent l'innovation des entreprises.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Demande : a et d. Offre : b et c.</mark>'

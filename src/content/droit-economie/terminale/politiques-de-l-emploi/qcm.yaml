@@ -1,0 +1,28 @@
+questions:
+- question: Une politique active de l'emploi…
+  choix:
+  - agit sur le fonctionnement du marché du travail
+  - indemnise seulement les chômeurs
+  - réduit la population active
+  - augmente les taux d'intérêt
+  bonne: 0
+  explication: Formation, accompagnement, baisse du coût du travail.
+  revoir: cours
+- question: L'indemnisation des chômeurs est une politique…
+  choix:
+  - passive
+  - active
+  - monétaire
+  - commerciale
+  bonne: 0
+  explication: Elle réduit les effets du chômage.
+  revoir: cours
+- question: Contre un chômage conjoncturel, on privilégie…
+  choix:
+  - une relance de la demande
+  - la hausse des cotisations
+  - la fermeture des frontières
+  - la baisse du SMIC seule
+  bonne: 0
+  explication: Il vient d'un manque de demande.
+  revoir: cours

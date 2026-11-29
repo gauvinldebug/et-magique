@@ -1,0 +1,37 @@
+exercices:
+- titre: Identifier le régime
+  difficulte: 2
+  type: application
+  enonce: Un enfant de 10 ans casse la vitrine d'un magasin avec son ballon. Qui répond du dommage ?
+  indice: Fait d'autrui.
+  etapes:
+  - type: methode
+    titre: Régime
+    texte: Les parents répondent des dommages causés par leur enfant mineur qui habite avec eux.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ses parents, sur le fondement de la responsabilité du fait d'autrui.</mark>
+- titre: Contractuelle ou non
+  difficulte: 2
+  type: application
+  enonce: Un voyageur est blessé par une porte de train défectueuse. Quel régime ?
+  indice: Il a un billet.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Un contrat de transport lie le voyageur et le transporteur, qui a une obligation de sécurité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Responsabilité contractuelle du transporteur.</mark>
+- titre: Exonération
+  difficulte: 3
+  type: application
+  enonce: Un piéton traverse brusquement hors du passage, de nuit, et heurte un cycliste qui roulait normalement. Le cycliste est-il entièrement responsable ?
+  indice: Faute de la victime.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: La faute de la victime peut exonérer partiellement ou totalement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Sa responsabilité peut être réduite, voire écartée, selon le rôle de la faute du piéton.</mark>

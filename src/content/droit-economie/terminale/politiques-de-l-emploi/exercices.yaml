@@ -1,0 +1,25 @@
+exercices:
+- titre: Actif ou passif
+  difficulte: 1
+  type: application
+  enonce: 'Classe : a) allocation chômage ; b) prime à l''embauche d''un apprenti ; c) préretraite ; d) atelier de recherche d''emploi.'
+  indice: La mesure vise-t-elle à créer ou retrouver un emploi ?
+  etapes:
+  - type: methode
+    titre: Critère
+    texte: b et d agissent sur l'accès à l'emploi ; a et c en réduisent les effets ou le nombre de demandeurs.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Actives : b et d. Passives : a et c.</mark>'
+- titre: Adapter la réponse
+  difficulte: 2
+  type: application
+  enonce: Après une forte baisse des commandes, le chômage passe de 7 % à 9 % en un an, dans tous les métiers. Quelle politique recommander ?
+  indice: Le chômage touche tous les métiers à la fois.
+  etapes:
+  - type: methode
+    titre: Diagnostic
+    texte: 'La hausse est brutale et générale : la demande s''est effondrée, c''est du chômage conjoncturel.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une relance de la demande : dépenses publiques, baisse d''impôts, baisse des taux.</mark>'

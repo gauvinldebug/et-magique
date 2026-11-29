@@ -1,0 +1,28 @@
+questions:
+- question: La dette publique est…
+  choix:
+  - le stock des emprunts publics non remboursés
+  - le déficit d'une année
+  - le total des impôts
+  - le solde commercial
+  bonne: 0
+  explication: C'est un stock, alimenté par les déficits.
+  revoir: cours
+- question: Les fonctions régaliennes sont…
+  choix:
+  - police, justice, armée, diplomatie
+  - retraite et santé
+  - production d'électricité
+  - publicité
+  bonne: 0
+  explication: Le cœur de l'État-gendarme.
+  revoir: cours
+- question: Le taux de prélèvements obligatoires rapporte…
+  choix:
+  - impôts et cotisations au PIB
+  - la dette au PIB
+  - les dépenses aux recettes
+  - le déficit à la dette
+  bonne: 0
+  explication: Prélèvements obligatoires / PIB × 100.
+  revoir: cours

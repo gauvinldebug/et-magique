@@ -1,0 +1,25 @@
+exercices:
+- titre: Calculer un déficit
+  difficulte: 1
+  type: application
+  enonce: 'Dépenses publiques : 600 milliards. Recettes : 570 milliards. PIB : 1 000 milliards. Calcule le déficit en milliards et en % du PIB.'
+  indice: Dépenses moins recettes, puis rapporte au PIB.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 600 − 570 = 30 milliards ; 30 / 1 000 × 100 = 3 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Déficit de 30 milliards, soit 3 % du PIB.</mark>
+- titre: Classer les fonctions
+  difficulte: 2
+  type: application
+  enonce: 'Classe chaque action dans une fonction de l''État : a) construire un lycée ; b) verser une allocation logement ; c) baisser les impôts pendant une récession.'
+  indice: Allocation, redistribution, stabilisation.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: a) produire un service que le marché fournirait mal ; b) transférer des revenus ; c) soutenir l'activité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) allocation ; b) redistribution ; c) stabilisation.</mark>
