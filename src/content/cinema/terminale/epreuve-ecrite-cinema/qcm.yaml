@@ -1,0 +1,28 @@
+questions:
+- question: L'extrait projeté dure au maximum…
+  choix:
+  - 4 minutes
+  - 10 minutes
+  - 2 minutes
+  - 15 minutes
+  bonne: 0
+  explication: Il est projeté trois fois.
+  revoir: cours
+- question: Le sujet A demande…
+  choix:
+  - une note d'intention de réécriture
+  - une dissertation
+  - un résumé
+  - une critique de presse
+  bonne: 0
+  explication: Avec des éléments visuels et sonores.
+  revoir: cours
+- question: Le corpus du sujet B compte…
+  choix:
+  - deux à quatre documents
+  - un seul document
+  - dix documents
+  - aucun document
+  bonne: 0
+  explication: Il sert d'appui à la réflexion.
+  revoir: cours

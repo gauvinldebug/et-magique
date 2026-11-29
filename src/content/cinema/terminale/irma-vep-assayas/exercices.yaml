@@ -1,0 +1,25 @@
+exercices:
+- titre: Expliquer la mise en abyme
+  difficulte: 2
+  type: methode
+  enonce: Pourquoi peut-on parler de mise en abyme dans *Irma Vep* ?
+  indice: Une série sur une série.
+  etapes:
+  - type: methode
+    titre: Niveaux
+    texte: La série de 2022 montre un tournage, qui est un remake d'un feuilleton de 1915, déjà repris dans le film de 1996.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'œuvre contient l'image de sa propre fabrication, à plusieurs niveaux.</mark>
+- titre: Art et industrie
+  difficulte: 3
+  type: methode
+  enonce: Comment la série montre-t-elle la dépendance du cinéma à l'argent ?
+  indice: Pense au financeur.
+  etapes:
+  - type: methode
+    titre: Exemple
+    texte: Un industriel finance le projet si la star devient l'égérie de son parfum.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le film sert de vitrine à une autre industrie, ce que la série montre avec ironie.</mark>
