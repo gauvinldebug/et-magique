@@ -1,0 +1,58 @@
+exercices:
+- titre: Énergie d'un photon UV
+  difficulte: 1
+  type: application
+  enonce: Calcule l'énergie d'un photon de 300 nm en joules et en électronvolts (1 eV = 1,60 × 10⁻¹⁹ J).
+  indice: E = hc/λ.
+  etapes:
+  - type: calcul
+    titre: Joules
+    texte: 6,63 × 10⁻³⁴ × 3,00 × 10⁸ / 3,00 × 10⁻⁷ ≈ 6,6 × 10⁻¹⁹ J.
+  - type: calcul
+    titre: eV
+    texte: 6,6 × 10⁻¹⁹ / 1,60 × 10⁻¹⁹ ≈ 4,1 eV.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 4,1 eV.</mark>
+- titre: Température d'une étoile
+  difficulte: 2
+  type: methode
+  enonce: Le spectre de Bételgeuse a un maximum vers 830 nm. Estime sa température de surface.
+  indice: Loi de Wien.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 2,90 × 10⁻³ / 830 × 10⁻⁹ ≈ 3 500 K.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Environ 3 500 K : étoile rouge, plus froide que le Soleil.</mark>'
+- titre: Comparer deux lampes
+  difficulte: 1
+  type: application
+  enonce: Une lampe à incandescence de 60 W donne 720 lm ; une LED de 8,5 W donne 806 lm. Calcule leurs efficacités lumineuses.
+  indice: lm/W.
+  etapes:
+  - type: calcul
+    titre: Incandescence
+    texte: 720/60 = 12 lm/W.
+  - type: calcul
+    titre: LED
+    texte: 806/8,5 ≈ 95 lm/W.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La LED est environ 8 fois plus efficace.</mark>
+- titre: Durée d'exposition
+  difficulte: 2
+  type: bac
+  enonce: Un laser de 5,0 mW éclaire une surface de 1,0 mm². La norme admet une énergie surfacique maximale de 10 J/m² pour la peau. Au bout de combien de temps est-elle atteinte ?
+  indice: Ee puis Δt = W/Ee.
+  etapes:
+  - type: calcul
+    titre: Éclairement
+    texte: 5,0 × 10⁻³ / 1,0 × 10⁻⁶ = 5,0 × 10³ W/m².
+  - type: calcul
+    titre: Durée
+    texte: 10 / 5,0 × 10³ = 2,0 × 10⁻³ s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>En 2 ms seulement.</mark>

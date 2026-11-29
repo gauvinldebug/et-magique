@@ -1,0 +1,67 @@
+exercices:
+- titre: Fraction massique
+  difficulte: 1
+  type: application
+  enonce: On mélange 30 g d'éthanol et 70 g d'eau. Calcule la fraction massique en éthanol, puis sa fraction molaire (M = 46 et 18 g/mol).
+  indice: Masses puis quantités.
+  etapes:
+  - type: calcul
+    titre: Massique
+    texte: 30/100 = 0,30.
+  - type: calcul
+    titre: Quantités
+    texte: 0,652 mol d'éthanol et 3,89 mol d'eau.
+  - type: calcul
+    titre: Molaire
+    texte: 0,652/4,54 ≈ 0,14.
+  - type: conc
+    titre: Réponse
+    texte: <mark>w = 0,30 ; x ≈ 0,14.</mark>
+- titre: Distillat et résidu
+  difficulte: 2
+  type: methode
+  enonce: Le mélange eau-éthanol présente un azéotrope à w = 0,956, qui bout plus bas que l'éthanol pur. On distille un vin (w ≈ 0,10). Que contient le distillat ? Le résidu ?
+  indice: De quel côté de l'azéotrope est-on ?
+  etapes:
+  - type: methode
+    titre: Côté
+    texte: w = 0,10 est entre l'eau pure et l'azéotrope.
+  - type: methode
+    titre: Distillat
+    texte: L'azéotrope, le plus volatil de ce côté.
+  - type: methode
+    titre: Résidu
+    texte: L'eau.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Distillat proche de 95,6 % d'éthanol, résidu d'eau.</mark>
+- titre: Bilan de distillation
+  difficulte: 2
+  type: bac
+  enonce: On distille 500 g d'un mélange à w₀ = 0,40 en A. On obtient 180 g de distillat à wD = 0,95. Calcule la fraction de A dans le résidu et le rendement de récupération de A.
+  indice: Deux équations de bilan.
+  etapes:
+  - type: calcul
+    titre: Résidu
+    texte: mR = 500 − 180 = 320 g.
+  - type: calcul
+    titre: A dans le résidu
+    texte: 0,40 × 500 − 0,95 × 180 = 200 − 171 = 29 g ; wR ≈ 0,091.
+  - type: calcul
+    titre: Rendement
+    texte: 171/200 ≈ 0,86.
+  - type: conc
+    titre: Réponse
+    texte: <mark>wR ≈ 0,09 ; rendement d'environ 86 %.</mark>
+- titre: Recristallisation
+  difficulte: 2
+  type: piege
+  enonce: Un élève dissout 20 g d'un sel dans 100 g d'eau à 80 °C (solubilité 25 g/100 g) puis refroidit à 20 °C (solubilité 22 g/100 g). Il s'attend à récupérer presque tout le sel. Corrige.
+  indice: Compare à la solubilité finale.
+  etapes:
+  - type: calcul
+    titre: À 20 °C
+    texte: '20 g < 22 g : tout reste dissous.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Aucun cristal ne se forme ; il faut évaporer une partie de l'eau ou partir d'une solution saturée.</mark>

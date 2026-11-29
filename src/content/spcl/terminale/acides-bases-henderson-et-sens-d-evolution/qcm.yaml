@@ -1,0 +1,37 @@
+questions:
+- question: Plus le pKa d'un acide est petit…
+  choix:
+  - plus l'acide est fort
+  - plus l'acide est faible
+  - plus le pH est élevé
+  - plus la base conjuguée est forte
+  bonne: 0
+  explication: Ka grand.
+  revoir: cours
+- question: Une réaction acide-base est totale si K…
+  choix:
+  - dépasse 10⁴
+  - vaut 1
+  - est inférieure à 10⁻⁴
+  - est négative
+  bonne: 0
+  explication: Critère usuel.
+  revoir: cours
+- question: Un mélange équimolaire AH/A⁻ a un pH…
+  choix:
+  - égal au pKa
+  - égal à 7
+  - égal à 14 − pKa
+  - nul
+  bonne: 0
+  explication: log 1 = 0.
+  revoir: cours
+- question: Diluer un acide faible…
+  choix:
+  - augmente son taux d'avancement
+  - diminue son taux d'avancement
+  - ne change rien
+  - le transforme en base
+  bonne: 0
+  explication: Dissociation favorisée.
+  revoir: cours

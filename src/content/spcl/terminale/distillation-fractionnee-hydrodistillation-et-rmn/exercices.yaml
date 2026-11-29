@@ -1,0 +1,55 @@
+exercices:
+- titre: Énergie d'un photon
+  difficulte: 1
+  type: application
+  enonce: Calcule l'énergie d'un photon de longueur d'onde 500 nm (h = 6,63 × 10⁻³⁴ J·s, c = 3,00 × 10⁸ m/s).
+  indice: E = hc/λ.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 6,63 × 10⁻³⁴ × 3,00 × 10⁸ / 500 × 10⁻⁹ ≈ 4,0 × 10⁻¹⁹ J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>E ≈ 4,0 × 10⁻¹⁹ J, soit 2,5 eV.</mark>
+- titre: Prévoir un spectre
+  difficulte: 2
+  type: methode
+  enonce: Prévois le spectre RMN de la propanone CH₃–CO–CH₃.
+  indice: Protons équivalents.
+  etapes:
+  - type: methode
+    titre: Équivalence
+    texte: Les six H sont équivalents (molécule symétrique).
+  - type: methode
+    titre: Multiplicité
+    texte: 'Aucun voisin porteur de H : singulet.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un seul singulet, 6 H, vers 2,1 ppm.</mark>
+- titre: Identifier une molécule
+  difficulte: 2
+  type: bac
+  enonce: Une molécule C₃H₆O a un IR avec une bande intense à 1 730 cm⁻¹ et une RMN avec un triplet (3 H, 1,1 ppm), un multiplet (2 H, 2,4 ppm) et un triplet (1 H, 9,8 ppm). Identifie-la.
+  indice: C=O et signal à 9,8 ppm.
+  etapes:
+  - type: methode
+    titre: IR
+    texte: C=O.
+  - type: methode
+    titre: RMN
+    texte: 'Signal à 9,8 ppm : H d''aldéhyde ; CH₃ triplet voisin d''un CH₂.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le propanal CH₃–CH₂–CHO.</mark>
+- titre: Le triplet du CH₃
+  difficulte: 1
+  type: piege
+  enonce: Un élève explique que le CH₃ de l'éthanol donne un triplet « parce qu'il a trois hydrogènes ». Corrige.
+  indice: Règle des n + 1.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: 'La multiplicité dépend des voisins : le CH₃ est voisin du CH₂, qui porte 2 H.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>2 voisins → 2 + 1 = 3 pics : c''est pour cela qu''il est triplet.</mark>'

@@ -1,0 +1,37 @@
+questions:
+- question: Un oxydant est une espèce qui…
+  choix:
+  - capte des électrons
+  - cède des électrons
+  - cède des H⁺
+  - capte des H⁺
+  bonne: 0
+  explication: Définition.
+  revoir: cours
+- question: Le test au réactif de Tollens positif donne…
+  choix:
+  - un miroir d'argent
+  - un précipité bleu
+  - une solution violette
+  - un dégagement gazeux
+  bonne: 0
+  explication: Réduction de l'argent.
+  revoir: cours
+- question: Le potentiel de l'électrode standard à hydrogène vaut par convention…
+  choix:
+  - 0 V
+  - 0,244 V
+  - 1 V
+  - 1,23 V
+  bonne: 0
+  explication: Référence.
+  revoir: cours
+- question: Un blocage cinétique signifie qu'une réaction…
+  choix:
+  - est favorable mais très lente
+  - est impossible
+  - est totale et instantanée
+  - ne dépend pas de la température
+  bonne: 0
+  explication: Vitesse, pas thermodynamique.
+  revoir: cours

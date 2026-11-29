@@ -1,0 +1,58 @@
+exercices:
+- titre: COP d'un réfrigérateur
+  difficulte: 1
+  type: application
+  enonce: Un réfrigérateur retire 1 200 kJ de ses aliments en consommant 400 kJ électriques. Calcule son COP et la chaleur rejetée dans la cuisine.
+  indice: Premier principe.
+  etapes:
+  - type: calcul
+    titre: COP
+    texte: 1 200/400 = 3,0.
+  - type: calcul
+    titre: Rejet
+    texte: 1 200 + 400 = 1 600 kJ.
+  - type: conc
+    titre: Réponse
+    texte: <mark>COP = 3,0 ; 1 600 kJ rejetés.</mark>
+- titre: Économie d'une pompe à chaleur
+  difficulte: 2
+  type: methode
+  enonce: Une maison a besoin de 12 000 kW·h de chaleur par an. Compare la consommation électrique d'un chauffage électrique direct et d'une pompe à chaleur de COP moyen 3,2.
+  indice: W = QC/COP.
+  etapes:
+  - type: calcul
+    titre: Direct
+    texte: 12 000 kW·h.
+  - type: calcul
+    titre: PAC
+    texte: 12 000/3,2 = 3 750 kW·h.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La pompe à chaleur consomme 3,2 fois moins, environ 8 250 kW·h économisés.</mark>
+- titre: Rôle des éléments
+  difficulte: 1
+  type: application
+  enonce: Dans quel élément le fluide est-il le plus froid ? Le plus chaud ? Justifie.
+  indice: Compression et détente.
+  etapes:
+  - type: methode
+    titre: Plus froid
+    texte: Après le détendeur, dans l'évaporateur.
+  - type: methode
+    titre: Plus chaud
+    texte: Après le compresseur, à l'entrée du condenseur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Évaporateur le plus froid, condenseur le plus chaud.</mark>
+- titre: La machine magique
+  difficulte: 2
+  type: piege
+  enonce: Un vendeur affirme que sa pompe à chaleur « produit 4 fois plus d'énergie qu'elle n'en consomme, donc crée de l'énergie ». Corrige.
+  indice: Premier principe.
+  etapes:
+  - type: methode
+    titre: Bilan
+    texte: 'QC = QF + W : les 3 parts en plus viennent de l''air extérieur.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Elle ne crée rien : elle transfère de l''énergie prise dehors, grâce au travail fourni.</mark>'

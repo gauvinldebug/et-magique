@@ -1,0 +1,52 @@
+exercices:
+- titre: Profondeur d'un creux
+  difficulte: 2
+  type: methode
+  enonce: Calcule la profondeur des creux d'un CD (λ = 780 nm, n = 1,55).
+  indice: h = λ/(4n).
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 780/(4 × 1,55) ≈ 126 nm.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 126 nm.</mark>
+- titre: Pas d'un DVD
+  difficulte: 2
+  type: application
+  enonce: Un laser de 650 nm éclairant un DVD donne un premier ordre à 61°. Calcule le pas de la piste.
+  indice: a = λ/sin θ.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 650 × 10⁻⁹ / sin 61° ≈ 7,4 × 10⁻⁷ m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pas ≈ 0,74 µm.</mark>
+- titre: Rapport de capacités
+  difficulte: 1
+  type: application
+  enonce: À ON égale, de combien la capacité augmenterait-elle en passant d'un laser de 650 nm à un laser de 405 nm ?
+  indice: Capacité ∝ 1/λ².
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: (650/405)² ≈ 2,6.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 2,6 fois plus.</mark>
+- titre: Pixel allumé ou éteint
+  difficulte: 1
+  type: piege
+  enonce: Un élève pense qu'un pixel LCD s'allume quand on lui applique une tension. Corrige pour un écran à polariseurs croisés.
+  indice: Rôle de l'hélice.
+  etapes:
+  - type: methode
+    titre: Sans tension
+    texte: 'L''hélice tourne la polarisation de 90° : la lumière traverse l''analyseur.'
+  - type: methode
+    titre: Avec tension
+    texte: 'Plus de rotation : lumière bloquée.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le pixel s'éteint sous tension.</mark>

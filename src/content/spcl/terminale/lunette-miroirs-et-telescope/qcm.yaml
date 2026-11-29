@@ -1,0 +1,37 @@
+questions:
+- question: Le grossissement d'une lunette vaut…
+  choix:
+  - f'ob / f'oc
+  - f'oc / f'ob
+  - f'ob × f'oc
+  - f'ob + f'oc
+  bonne: 0
+  explication: Rapport des focales.
+  revoir: cours
+- question: L'image donnée par un miroir plan est…
+  choix:
+  - virtuelle
+  - réelle
+  - agrandie
+  - renversée haut-bas
+  bonne: 0
+  explication: Symétrique derrière le miroir.
+  revoir: cours
+- question: Dans un télescope de Newton, le miroir plan sert à…
+  choix:
+  - renvoyer le faisceau sur le côté
+  - grossir l'image
+  - collecter la lumière
+  - corriger les couleurs
+  bonne: 0
+  explication: Accès à l'oculaire.
+  revoir: cours
+- question: La résolution d'un instrument s'améliore quand…
+  choix:
+  - le diamètre de l'objectif augmente
+  - l'oculaire est plus court
+  - la focale de l'oculaire augmente
+  - la lumière est plus rouge
+  bonne: 0
+  explication: θ ≈ 1,22λ/D.
+  revoir: cours

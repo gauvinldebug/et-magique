@@ -1,0 +1,55 @@
+exercices:
+- titre: Classer des carbocations
+  difficulte: 1
+  type: application
+  enonce: 'Classe par stabilité croissante : CH₃–CH₂⁺, (CH₃)₃C⁺, (CH₃)₂CH⁺.'
+  indice: Compte les groupes alkyles.
+  etapes:
+  - type: methode
+    titre: Classes
+    texte: Primaire, tertiaire, secondaire.
+  - type: conc
+    titre: Réponse
+    texte: <mark>CH₃–CH₂⁺ < (CH₃)₂CH⁺ < (CH₃)₃C⁺.</mark>
+- titre: Produit majoritaire
+  difficulte: 2
+  type: methode
+  enonce: L'addition de HCl sur le 2-méthylpropène (CH₃)₂C=CH₂ peut passer par deux carbocations. Lequel ? Quel produit majoritaire ?
+  indice: H⁺ se fixe d'abord.
+  etapes:
+  - type: methode
+    titre: Option 1
+    texte: 'H⁺ sur CH₂ : carbocation tertiaire (CH₃)₃C⁺.'
+  - type: methode
+    titre: Option 2
+    texte: 'H⁺ sur l''autre carbone : carbocation primaire.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le carbocation tertiaire, plus stable : produit majoritaire (CH₃)₃C–Cl.</mark>'
+- titre: Loi de Biot
+  difficulte: 2
+  type: application
+  enonce: Une solution de saccharose ([α] = +66,5 °·dm⁻¹·g⁻¹·mL) dans une cuve de 2,0 dm donne α = +13,3 °. Calcule sa concentration massique.
+  indice: c = α/([α]·ℓ).
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 13,3 / (66,5 × 2,0) = 0,100 g/mL.
+  - type: conc
+    titre: Réponse
+    texte: <mark>c = 0,100 g/mL, soit 100 g/L.</mark>
+- titre: Le produit inactif
+  difficulte: 2
+  type: piege
+  enonce: On part du (R)-3-chloro-3-méthylhexane pur. Sa substitution par l'eau, qui passe par un carbocation, donne un alcool optiquement inactif. Un élève pense qu'il s'est trompé de flacon. Explique.
+  indice: Géométrie du carbocation.
+  etapes:
+  - type: methode
+    titre: Carbocation
+    texte: 'Le départ de Cl⁻ donne un carbocation plan : l''information de configuration est perdue.'
+  - type: methode
+    titre: Attaque
+    texte: L'eau attaque les deux faces de façon équiprobable.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>On obtient un mélange racémique, inactif : le résultat est normal.</mark>'

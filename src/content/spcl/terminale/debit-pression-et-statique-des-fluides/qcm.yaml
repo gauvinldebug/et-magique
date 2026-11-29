@@ -1,0 +1,37 @@
+questions:
+- question: Le débit volumique vaut…
+  choix:
+  - v × S
+  - v / S
+  - S / v
+  - v × S²
+  bonne: 0
+  explication: Volume par seconde.
+  revoir: cours
+- question: Quand la section d'une conduite diminue, la vitesse…
+  choix:
+  - augmente
+  - diminue
+  - reste constante
+  - s'annule
+  bonne: 0
+  explication: Conservation du débit.
+  revoir: cours
+- question: Dans l'eau, la pression augmente d'environ 1 bar tous les…
+  choix:
+  - 10 m
+  - 1 m
+  - 100 m
+  - 1 km
+  bonne: 0
+  explication: ρgh.
+  revoir: cours
+- question: La pression au fond d'une cuve dépend…
+  choix:
+  - de la hauteur de liquide
+  - de la largeur de la cuve
+  - de la forme de la cuve
+  - du volume total uniquement
+  bonne: 0
+  explication: Statique des fluides.
+  revoir: cours

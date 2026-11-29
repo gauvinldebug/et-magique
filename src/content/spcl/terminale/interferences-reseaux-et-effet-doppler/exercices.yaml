@@ -1,0 +1,58 @@
+exercices:
+- titre: Diamètre d'un cheveu
+  difficulte: 1
+  type: application
+  enonce: Un cheveu éclairé par un laser de 650 nm donne une tache centrale de 2,6 cm sur un écran à 1,50 m (θ = λ/a). Calcule son diamètre.
+  indice: θ = L/(2D).
+  etapes:
+  - type: calcul
+    titre: Angle
+    texte: 0,013/1,50 ≈ 8,7 × 10⁻³ rad.
+  - type: calcul
+    titre: Diamètre
+    texte: 650 × 10⁻⁹ / 8,7 × 10⁻³ ≈ 7,5 × 10⁻⁵ m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 75 µm.</mark>
+- titre: Interférences d'ultrasons
+  difficulte: 2
+  type: methode
+  enonce: Deux émetteurs d'ultrasons de 40 kHz (v = 340 m/s) sont reliés au même générateur. En un point, la différence de marche vaut 1,7 cm. Interférences constructives ou destructives ?
+  indice: Compare δ et λ.
+  etapes:
+  - type: calcul
+    titre: Longueur d'onde
+    texte: 340/40 000 = 0,85 cm.
+  - type: calcul
+    titre: Rapport
+    texte: δ/λ = 2,0.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>δ = 2λ : interférences constructives.</mark>'
+- titre: Réseau
+  difficulte: 2
+  type: application
+  enonce: Un réseau de 500 traits/mm dévie le premier ordre d'un laser de 19°. Calcule la longueur d'onde.
+  indice: a = 1/500 mm.
+  etapes:
+  - type: calcul
+    titre: Pas
+    texte: a = 2,0 × 10⁻⁶ m.
+  - type: calcul
+    titre: λ
+    texte: 2,0 × 10⁻⁶ × sin 19° ≈ 6,5 × 10⁻⁷ m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>λ ≈ 650 nm.</mark>
+- titre: Vitesse du sang
+  difficulte: 2
+  type: bac
+  enonce: Une sonde Doppler de 5,0 MHz mesure un décalage de 1,3 kHz sur le sang (v = 1 540 m/s dans les tissus, Δf ≈ 2 fE vs / v). Calcule la vitesse du sang.
+  indice: Isole vs.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: vs = Δf × v / (2 fE) = 1 300 × 1 540 / (2 × 5,0 × 10⁶) ≈ 0,20 m/s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 20 cm/s.</mark>

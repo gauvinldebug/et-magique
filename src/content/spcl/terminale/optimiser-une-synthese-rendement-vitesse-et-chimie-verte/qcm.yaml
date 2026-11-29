@@ -1,0 +1,37 @@
+questions:
+- question: Un catalyseur…
+  choix:
+  - accélère sans changer l'état d'équilibre
+  - augmente le rendement à l'équilibre
+  - est consommé dans le bilan
+  - ralentit la réaction
+  bonne: 0
+  explication: Rôle cinétique.
+  revoir: cours
+- question: Le montage de Dean-Stark sert à…
+  choix:
+  - éliminer l'eau formée
+  - refroidir le mélange
+  - ajouter un réactif goutte à goutte
+  - mesurer le pH
+  bonne: 0
+  explication: Déplacement d'équilibre.
+  revoir: cours
+- question: Le rendement global de deux étapes à 50 % est…
+  choix:
+  - 25 %
+  - 50 %
+  - 100 %
+  - 75 %
+  bonne: 0
+  explication: 0,5 × 0,5.
+  revoir: cours
+- question: Remplacer l'acide carboxylique par un anhydride rend l'estérification…
+  choix:
+  - totale
+  - impossible
+  - plus lente
+  - réversible
+  bonne: 0
+  explication: Réactif plus réactif.
+  revoir: cours

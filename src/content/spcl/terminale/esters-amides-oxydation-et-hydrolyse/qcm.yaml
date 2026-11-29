@@ -1,0 +1,37 @@
+questions:
+- question: Le groupe R–CO–NH–R' caractérise…
+  choix:
+  - un amide
+  - un ester
+  - une amine
+  - une cétone
+  bonne: 0
+  explication: Liaison amide.
+  revoir: cours
+- question: L'oxydation ménagée d'un alcool secondaire donne…
+  choix:
+  - une cétone
+  - un aldéhyde
+  - un acide carboxylique
+  - rien
+  bonne: 0
+  explication: Classe secondaire.
+  revoir: cours
+- question: La saponification est…
+  choix:
+  - totale
+  - limitée
+  - impossible à chaud
+  - une estérification
+  bonne: 0
+  explication: Milieu basique.
+  revoir: cours
+- question: L'estérification avec un chlorure d'acyle est…
+  choix:
+  - rapide et totale
+  - lente et limitée
+  - impossible
+  - une oxydation
+  bonne: 0
+  explication: Dérivé très réactif.
+  revoir: cours

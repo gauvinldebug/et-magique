@@ -1,0 +1,58 @@
+exercices:
+- titre: Grossissement d'une lunette
+  difficulte: 1
+  type: application
+  enonce: Objectif de 1 000 mm, oculaire de 20 mm. Calcule G et la longueur de la lunette.
+  indice: Afocale.
+  etapes:
+  - type: calcul
+    titre: G
+    texte: 1 000/20 = 50.
+  - type: calcul
+    titre: Longueur
+    texte: 1 000 + 20 = 1 020 mm.
+  - type: conc
+    titre: Réponse
+    texte: <mark>G = 50, longueur environ 1,02 m.</mark>
+- titre: Télescope
+  difficulte: 1
+  type: application
+  enonce: Un télescope de Newton a un miroir de 1 200 mm de focale. Quel oculaire choisir pour un grossissement de 150 ?
+  indice: f'oc = f₁/G.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 1 200/150 = 8 mm.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un oculaire de 8 mm.</mark>
+- titre: Comparer les diamètres
+  difficulte: 2
+  type: methode
+  enonce: Compare la lumière collectée et la résolution d'un télescope de 200 mm et d'une lunette de 80 mm.
+  indice: Luminosité ∝ D², résolution ∝ 1/D.
+  etapes:
+  - type: calcul
+    titre: Lumière
+    texte: (200/80)² ≈ 6,3 fois plus.
+  - type: calcul
+    titre: Résolution
+    texte: Angle minimal 2,5 fois plus petit.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le télescope collecte 6 fois plus de lumière et sépare des détails 2,5 fois plus fins.</mark>
+- titre: La publicité ×675
+  difficulte: 2
+  type: piege
+  enonce: Une lunette de 50 mm de diamètre est vendue « grossissement ×675 ». Un élève l'achète pour observer les galaxies. Qu'en penses-tu ?
+  indice: 'Règle usuelle : grossissement utile ≤ 2 × D (en mm).'
+  etapes:
+  - type: methode
+    titre: Grossissement utile
+    texte: Environ 100 au maximum pour 50 mm.
+  - type: methode
+    titre: Luminosité
+    texte: 'Petit diamètre : peu de lumière pour des objets faibles.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>×675 donnera une image sombre et floue ; pour les galaxies, il faut un grand diamètre.</mark>

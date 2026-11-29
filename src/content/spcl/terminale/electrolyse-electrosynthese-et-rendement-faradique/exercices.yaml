@@ -1,0 +1,61 @@
+exercices:
+- titre: Charge et électrons
+  difficulte: 1
+  type: application
+  enonce: Un électrolyseur fonctionne 10 min sous 2,0 A. Calcule la charge et la quantité d'électrons.
+  indice: Q = I·Δt.
+  etapes:
+  - type: calcul
+    titre: Charge
+    texte: 2,0 × 600 = 1 200 C.
+  - type: calcul
+    titre: Électrons
+    texte: 1 200 / 96 500 ≈ 1,24 × 10⁻² mol.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1 200 C, soit 1,2 × 10⁻² mol d'électrons.</mark>
+- titre: Volume de dihydrogène
+  difficulte: 2
+  type: methode
+  enonce: Avec la charge précédente, quel volume de dihydrogène se forme à la cathode (volume molaire 24 L/mol) ?
+  indice: 2 électrons par H₂.
+  etapes:
+  - type: calcul
+    titre: Quantité
+    texte: 1,24 × 10⁻² / 2 = 6,2 × 10⁻³ mol.
+  - type: calcul
+    titre: Volume
+    texte: 6,2 × 10⁻³ × 24 ≈ 0,15 L.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 150 mL de H₂.</mark>
+- titre: Argenture
+  difficulte: 2
+  type: bac
+  enonce: On veut déposer 0,54 g d'argent (M = 108 g/mol, Ag⁺ + e⁻ → Ag) avec un courant de 0,40 A. Rendement faradique 90 %. Quelle durée ?
+  indice: Calcule d'abord la charge utile.
+  etapes:
+  - type: calcul
+    titre: Argent
+    texte: 0,54/108 = 5,0 × 10⁻³ mol, donc autant d'électrons utiles.
+  - type: calcul
+    titre: Charge totale
+    texte: 5,0 × 10⁻³ × 96 500 / 0,90 ≈ 536 C.
+  - type: calcul
+    titre: Durée
+    texte: 536 / 0,40 ≈ 1 340 s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 22 min.</mark>
+- titre: Polarité
+  difficulte: 1
+  type: piege
+  enonce: Un élève relie l'objet à argenter à la borne + du générateur. Que se passe-t-il ?
+  indice: Où a lieu la réduction de Ag⁺ ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Relié au +, l''objet est l''anode : il s''oxyde au lieu de se couvrir d''argent.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'objet est attaqué ; il fallait le relier à la borne −, pour en faire la cathode.</mark>

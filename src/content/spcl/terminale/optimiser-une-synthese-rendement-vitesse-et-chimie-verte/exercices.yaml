@@ -1,0 +1,55 @@
+exercices:
+- titre: Rendement global
+  difficulte: 1
+  type: application
+  enonce: Une synthèse comporte trois étapes de rendements 90 %, 75 % et 60 %. Calcule le rendement global.
+  indice: Multiplie.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 0,90 × 0,75 × 0,60 ≈ 0,41.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rendement global d'environ 41 %.</mark>
+- titre: Rôle du Dean-Stark
+  difficulte: 2
+  type: methode
+  enonce: Explique pourquoi un montage de Dean-Stark augmente le rendement d'une estérification.
+  indice: Que devient l'eau ?
+  etapes:
+  - type: methode
+    titre: Fonctionnement
+    texte: L'eau formée distille avec le solvant, se condense et reste piégée au fond du tube décanteur.
+  - type: methode
+    titre: Conséquence
+    texte: 'Un produit est retiré du milieu : l''équilibre évolue dans le sens direct.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>En éliminant l'eau, on déplace l'équilibre vers l'ester.</mark>
+- titre: Accélérer ou déplacer
+  difficulte: 2
+  type: application
+  enonce: 'Classe chaque action : a) ajouter de l''acide sulfurique ; b) chauffer à reflux ; c) mettre l''alcool en excès ; d) distiller l''ester au fur et à mesure.'
+  indice: Vitesse ou rendement ?
+  etapes:
+  - type: methode
+    titre: Vitesse
+    texte: a (catalyseur) et b (température).
+  - type: methode
+    titre: Rendement
+    texte: c (excès) et d (élimination d'un produit).
+  - type: conc
+    titre: Réponse
+    texte: <mark>a et b accélèrent ; c et d augmentent le rendement.</mark>
+- titre: Le catalyseur miracle
+  difficulte: 2
+  type: piege
+  enonce: Un fournisseur promet qu'un nouveau catalyseur fera passer le rendement d'une estérification équimolaire de 67 % à 90 %. Qu'en penses-tu ?
+  indice: Un catalyseur modifie-t-il l'équilibre ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Un catalyseur accélère l'atteinte de l'équilibre sans le déplacer.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Promesse impossible : le rendement reste 67 % à l''équilibre, seule la durée diminue.</mark>'

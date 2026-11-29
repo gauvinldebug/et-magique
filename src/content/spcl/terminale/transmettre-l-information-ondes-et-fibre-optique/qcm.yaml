@@ -1,0 +1,37 @@
+questions:
+- question: Une onde porteuse permet…
+  choix:
+  - de transmettre plusieurs informations simultanément
+  - de supprimer l'atténuation
+  - d'éviter les antennes
+  - de transformer la lumière en son
+  bonne: 0
+  explication: Multiplexage en fréquence.
+  revoir: cours
+- question: Dans une fibre optique, la lumière est guidée par…
+  choix:
+  - réflexion totale
+  - diffraction
+  - absorption
+  - effet Doppler
+  bonne: 0
+  explication: Interface cœur-gaine.
+  revoir: cours
+- question: En champ libre, à distance triple, la puissance surfacique est divisée par…
+  choix:
+  - '9'
+  - '3'
+  - '6'
+  - '27'
+  bonne: 0
+  explication: 1/d².
+  revoir: cours
+- question: La dispersion modale limite…
+  choix:
+  - le débit maximal
+  - la couleur de la lumière
+  - le diamètre de la fibre
+  - la tension
+  bonne: 0
+  explication: Impulsions élargies.
+  revoir: cours

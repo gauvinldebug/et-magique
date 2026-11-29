@@ -1,0 +1,37 @@
+questions:
+- question: La composition des premières bulles se lit sur…
+  choix:
+  - la courbe de rosée
+  - la courbe d'ébullition
+  - l'axe des températures
+  - la droite verticale
+  bonne: 0
+  explication: Équilibre liquide-vapeur.
+  revoir: cours
+- question: Un azéotrope…
+  choix:
+  - bout à température fixe avec une vapeur de même composition
+  - se sépare facilement
+  - n'existe que pour l'eau pure
+  - est toujours solide
+  bonne: 0
+  explication: Définition.
+  revoir: cours
+- question: Distiller sous pression réduite permet…
+  choix:
+  - d'abaisser les températures d'ébullition
+  - d'élever les températures d'ébullition
+  - de supprimer l'azéotrope
+  - d'accélérer la cristallisation
+  bonne: 0
+  explication: Moins de chauffe.
+  revoir: cours
+- question: Pour cristalliser un sel dont la solubilité baisse avec la température, on…
+  choix:
+  - refroidit une solution saturée à chaud
+  - chauffe une solution diluée
+  - ajoute de l'eau
+  - filtre à chaud
+  bonne: 0
+  explication: Cristallisation par refroidissement.
+  revoir: cours

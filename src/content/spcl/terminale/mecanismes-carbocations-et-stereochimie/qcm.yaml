@@ -1,0 +1,37 @@
+questions:
+- question: La géométrie d'un carbocation est…
+  choix:
+  - plane trigonale
+  - tétraédrique
+  - linéaire
+  - pyramidale
+  bonne: 0
+  explication: 3 doublets liants.
+  revoir: cours
+- question: Le carbocation le plus stable est…
+  choix:
+  - tertiaire
+  - primaire
+  - secondaire
+  - CH₃⁺
+  bonne: 0
+  explication: Effet des groupes alkyles.
+  revoir: cours
+- question: Un mélange racémique est…
+  choix:
+  - optiquement inactif
+  - toujours solide
+  - un diastéréoisomère pur
+  - un énantiomère pur
+  bonne: 0
+  explication: Rotations qui se compensent.
+  revoir: cours
+- question: Dans la loi de Biot, la longueur de cuve s'exprime en…
+  choix:
+  - dm
+  - cm
+  - m
+  - mm
+  bonne: 0
+  explication: Convention du pouvoir rotatoire.
+  revoir: cours

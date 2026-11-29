@@ -1,0 +1,58 @@
+exercices:
+- titre: Effet Venturi
+  difficulte: 2
+  type: methode
+  enonce: De l'eau passe horizontalement de 1,0 m/s à 4,0 m/s dans un rétrécissement. Calcule la baisse de pression.
+  indice: Δp = ½ρ(v₂² − v₁²).
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 0,5 × 1 000 × (16 − 1) = 7 500 Pa.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La pression baisse de 7,5 kPa.</mark>
+- titre: Vidange d'une cuve
+  difficulte: 1
+  type: application
+  enonce: Une cuve contient 1,8 m d'eau au-dessus d'un robinet. Calcule la vitesse de sortie.
+  indice: v = √(2gh).
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: √(2 × 9,81 × 1,8) ≈ 5,9 m/s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 5,9 m/s.</mark>
+- titre: Rendement d'une pompe
+  difficulte: 1
+  type: application
+  enonce: Une pompe crée une surpression de 2,5 bars avec un débit de 1,2 L/s et absorbe 500 W. Calcule son rendement.
+  indice: Pu = qv·Δp.
+  etapes:
+  - type: calcul
+    titre: Pu
+    texte: 1,2 × 10⁻³ × 2,5 × 10⁵ = 300 W.
+  - type: calcul
+    titre: η
+    texte: 300/500 = 0,60.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rendement de 60 %.</mark>
+- titre: Réduire les pertes
+  difficulte: 2
+  type: bac
+  enonce: Un circuit d'arrosage a trop de pertes de charge. Propose trois modifications et justifie.
+  indice: Paramètres des pertes.
+  etapes:
+  - type: methode
+    titre: Section
+    texte: 'Augmenter le diamètre : vitesse plus faible, pertes réduites.'
+  - type: methode
+    titre: Longueur
+    texte: Raccourcir le circuit.
+  - type: methode
+    titre: Singularités
+    texte: Supprimer des coudes et des raccords inutiles.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Tuyau plus large, plus court, moins de coudes.</mark>

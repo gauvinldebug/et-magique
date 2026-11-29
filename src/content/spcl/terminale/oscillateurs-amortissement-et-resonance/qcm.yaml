@@ -1,0 +1,37 @@
+questions:
+- question: En régime forcé, l'oscillateur vibre à la fréquence…
+  choix:
+  - de l'excitateur
+  - propre
+  - double de l'excitateur
+  - nulle
+  bonne: 0
+  explication: Il suit l'excitateur.
+  revoir: cours
+- question: Le facteur de qualité vaut…
+  choix:
+  - fr / Δf
+  - Δf / fr
+  - fr × Δf
+  - 1 / fr
+  bonne: 0
+  explication: Définition.
+  revoir: cours
+- question: Dans l'analogie électromécanique, la masse correspond à…
+  choix:
+  - l'inductance L
+  - la capacité C
+  - la résistance R
+  - la tension
+  bonne: 0
+  explication: Inertie.
+  revoir: cours
+- question: Le régime qui ramène le plus vite à l'équilibre sans oscillation est…
+  choix:
+  - critique
+  - pseudo-périodique
+  - apériodique
+  - forcé
+  bonne: 0
+  explication: Limite entre les deux.
+  revoir: cours

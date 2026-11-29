@@ -1,0 +1,37 @@
+questions:
+- question: Le timbre d'un son dépend…
+  choix:
+  - des harmoniques
+  - de la fréquence du fondamental seule
+  - du niveau sonore
+  - de la célérité
+  bonne: 0
+  explication: Répartition des amplitudes.
+  revoir: cours
+- question: Doubler l'intensité sonore ajoute…
+  choix:
+  - 3 dB
+  - 10 dB
+  - 2 dB
+  - 20 dB
+  bonne: 0
+  explication: 10 log 2 ≈ 3.
+  revoir: cours
+- question: Deux nœuds consécutifs d'une onde stationnaire sont séparés de…
+  choix:
+  - λ/2
+  - λ
+  - λ/4
+  - 2λ
+  bonne: 0
+  explication: Un fuseau.
+  revoir: cours
+- question: Le fondamental d'une corde vaut…
+  choix:
+  - v/(2L)
+  - v/L
+  - 2v/L
+  - v/(4L)
+  bonne: 0
+  explication: Un seul fuseau.
+  revoir: cours

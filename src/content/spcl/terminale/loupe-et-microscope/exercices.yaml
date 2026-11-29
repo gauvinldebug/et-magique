@@ -1,0 +1,58 @@
+exercices:
+- titre: Grossissement d'une loupe
+  difficulte: 1
+  type: application
+  enonce: Calcule le grossissement commercial d'une loupe de vergence +20 δ.
+  indice: f' = 1/V.
+  etapes:
+  - type: calcul
+    titre: Focale
+    texte: 1/20 = 0,050 m.
+  - type: calcul
+    titre: G
+    texte: 0,25/0,050 = 5.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Loupe ×5.</mark>
+- titre: Image intermédiaire
+  difficulte: 2
+  type: methode
+  enonce: L'objectif d'un microscope a une focale de 5,0 mm. Un objet est à 5,2 mm devant lui. Où se forme l'image intermédiaire et quel est le grandissement ?
+  indice: OA = −5,2 mm.
+  etapes:
+  - type: calcul
+    titre: Position
+    texte: 1/OA₁ = 1/5,0 − 1/5,2 = 0,0077 mm⁻¹, OA₁ ≈ 130 mm.
+  - type: calcul
+    titre: Grandissement
+    texte: 130/(−5,2) = −25.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Image réelle à 13 cm, renversée, 25 fois plus grande.</mark>
+- titre: Résolution
+  difficulte: 2
+  type: application
+  enonce: Un objectif a une ouverture numérique de 0,65 ; on éclaire à 550 nm. Calcule la limite de résolution.
+  indice: dmin ≈ 0,61λ/ON.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 0,61 × 550 / 0,65 ≈ 516 nm.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Environ 0,5 µm : on distingue une bactérie, pas ses détails fins.</mark>'
+- titre: Grossir encore
+  difficulte: 2
+  type: piege
+  enonce: Pour observer un virus de 100 nm, un élève propose un oculaire ×25 sur un objectif ×100 (ON = 1,25). Qu'en penses-tu ?
+  indice: Résolution d'abord.
+  etapes:
+  - type: calcul
+    titre: Résolution
+    texte: 0,61 × 550 / 1,25 ≈ 270 nm.
+  - type: methode
+    titre: Analyse
+    texte: 'Le virus est plus petit que la limite de résolution : grossir ne le rendra pas distinct.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Impossible en lumière visible : il faut un microscope électronique ou à force atomique.</mark>'

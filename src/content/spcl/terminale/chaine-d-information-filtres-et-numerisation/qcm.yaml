@@ -1,0 +1,37 @@
+questions:
+- question: À la fréquence de coupure, le gain est inférieur au maximum de…
+  choix:
+  - 3 dB
+  - 10 dB
+  - 20 dB
+  - 1 dB
+  bonne: 0
+  explication: A = Amax/√2.
+  revoir: cours
+- question: Un filtre passe-haut…
+  choix:
+  - atténue les basses fréquences
+  - atténue les hautes fréquences
+  - n'atténue rien
+  - supprime toutes les fréquences
+  bonne: 0
+  explication: Garde les hautes.
+  revoir: cours
+- question: Le critère de Shannon impose…
+  choix:
+  - fe > 2 fmax
+  - fe < fmax
+  - fe = fmax
+  - fe > 10 V
+  bonne: 0
+  explication: Deux échantillons par période.
+  revoir: cours
+- question: Un gain de −20 dB correspond à un facteur d'amplification de…
+  choix:
+  - 0,1
+  - '10'
+  - −20
+  - 0,01
+  bonne: 0
+  explication: 10^(−20/20).
+  revoir: cours

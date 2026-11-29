@@ -1,0 +1,58 @@
+exercices:
+- titre: Demi-équation en milieu basique
+  difficulte: 2
+  type: methode
+  enonce: Équilibre la demi-équation du couple ClO⁻/Cl⁻ en milieu basique.
+  indice: D'abord en milieu acide.
+  etapes:
+  - type: methode
+    titre: Acide
+    texte: ClO⁻ + 2 H⁺ + 2 e⁻ ⇌ Cl⁻ + H₂O.
+  - type: methode
+    titre: Basique
+    texte: 'On ajoute 2 HO⁻ de chaque côté : ClO⁻ + 2 H₂O + 2 e⁻ ⇌ Cl⁻ + H₂O + 2 HO⁻.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>ClO⁻ + H₂O + 2 e⁻ ⇌ Cl⁻ + 2 HO⁻.</mark>
+- titre: Relation de Nernst
+  difficulte: 1
+  type: application
+  enonce: Calcule le potentiel d'une électrode de platine plongeant dans une solution où [Fe³⁺] = 0,010 mol/L et [Fe²⁺] = 0,10 mol/L (E° = 0,77 V).
+  indice: n = 1.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 0,77 + 0,059 log(0,10) = 0,77 − 0,059 ≈ 0,71 V.
+  - type: conc
+    titre: Réponse
+    texte: <mark>E ≈ 0,71 V par rapport à l'ESH.</mark>
+- titre: Identifier un aldéhyde
+  difficulte: 1
+  type: application
+  enonce: Deux flacons contiennent du propanal et de la propanone. Comment les distinguer ?
+  indice: Un seul est réducteur.
+  etapes:
+  - type: methode
+    titre: Test
+    texte: Liqueur de Fehling à chaud dans chaque tube.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le tube qui donne un précipité rouge brique contient le propanal.</mark>
+- titre: Prévoir une réaction
+  difficulte: 2
+  type: bac
+  enonce: Le métal cuivre réagit-il avec les ions argent ? E°(Ag⁺/Ag) = 0,80 V ; E°(Cu²⁺/Cu) = 0,34 V. Écris l'équation et calcule log K.
+  indice: Oxydant du plus grand E°.
+  etapes:
+  - type: methode
+    titre: Sens
+    texte: Ag⁺ (0,80 V) oxyde Cu (0,34 V).
+  - type: methode
+    titre: Équation
+    texte: Cu + 2 Ag⁺ → Cu²⁺ + 2 Ag.
+  - type: calcul
+    titre: Constante
+    texte: log K = 2 × 0,46/0,059 ≈ 15,6.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Oui, réaction totale (K ≈ 10¹⁵·⁶) : le cuivre se couvre d''argent.</mark>'

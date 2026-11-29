@@ -1,0 +1,37 @@
+questions:
+- question: Dans un électrolyseur, l'anode est reliée à…
+  choix:
+  - la borne + du générateur
+  - la borne − du générateur
+  - la terre
+  - la cathode
+  bonne: 0
+  explication: Oxydation au +.
+  revoir: cours
+- question: La constante de Faraday vaut environ…
+  choix:
+  - 96 500 C/mol
+  - 1,6 × 10⁻¹⁹ C
+  - 6,0 × 10²³ mol⁻¹
+  - 8,31 J/(mol·K)
+  bonne: 0
+  explication: Charge d'une mole d'électrons.
+  revoir: cours
+- question: Lors de l'électrolyse de l'eau, le volume de H₂ est…
+  choix:
+  - le double de celui de O₂
+  - égal à celui de O₂
+  - la moitié de celui de O₂
+  - nul
+  bonne: 0
+  explication: 2 H₂ pour 1 O₂.
+  revoir: cours
+- question: Le rendement faradique est inférieur à 1 à cause…
+  choix:
+  - de réactions parasites aux électrodes
+  - de la constante de Faraday
+  - de la température ambiante uniquement
+  - de l'absence de générateur
+  bonne: 0
+  explication: Électrons utilisés ailleurs.
+  revoir: cours

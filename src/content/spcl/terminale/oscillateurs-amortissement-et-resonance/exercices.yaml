@@ -1,0 +1,49 @@
+exercices:
+- titre: Période d'un pendule
+  difficulte: 1
+  type: application
+  enonce: Calcule la période propre d'un pendule de 1,00 m (g = 9,81 m/s², T₀ = 2π√(ℓ/g)).
+  indice: Applique la formule.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 2π √(1,00/9,81) ≈ 2,01 s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>T₀ ≈ 2,0 s.</mark>
+- titre: Temps d'amortissement
+  difficulte: 2
+  type: methode
+  enonce: Une amplitude initiale de 8,0 cm tombe à 2,9 cm après 12 s. Estime le temps caractéristique τ.
+  indice: 8,0/e ≈ 2,9.
+  etapes:
+  - type: calcul
+    titre: Rapport
+    texte: 8,0/2,9 ≈ 2,76 ≈ e.
+  - type: conc
+    titre: Réponse
+    texte: <mark>τ ≈ 12 s.</mark>
+- titre: Facteur de qualité
+  difficulte: 2
+  type: application
+  enonce: Une courbe de résonance a un maximum à 500 Hz et une bande passante de 25 Hz. Calcule Q et dis si la résonance est aiguë.
+  indice: Q = fr/Δf.
+  etapes:
+  - type: calcul
+    titre: Q
+    texte: 500/25 = 20.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Q = 20 : résonance aiguë, faible amortissement.</mark>'
+- titre: Fréquence imposée
+  difficulte: 1
+  type: piege
+  enonce: Un haut-parleur à 300 Hz excite un diapason de fréquence propre 440 Hz. Un élève pense que le diapason vibre à 440 Hz. Corrige.
+  indice: Régime forcé.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: En régime forcé établi, l'oscillateur vibre à la fréquence de l'excitateur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le diapason vibre à 300 Hz, avec une faible amplitude car loin de sa résonance.</mark>

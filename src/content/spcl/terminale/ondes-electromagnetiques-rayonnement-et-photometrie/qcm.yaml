@@ -1,0 +1,37 @@
+questions:
+- question: Toutes les ondes électromagnétiques se propagent dans le vide à…
+  choix:
+  - 3,00 × 10⁸ m/s
+  - 340 m/s
+  - 1 500 m/s
+  - une vitesse qui dépend de leur fréquence
+  bonne: 0
+  explication: Célérité c.
+  revoir: cours
+- question: L'éclairement lumineux s'exprime en…
+  choix:
+  - lux
+  - lumens
+  - watts
+  - candelas par watt
+  bonne: 0
+  explication: lm/m².
+  revoir: cours
+- question: Selon la loi de Wien, un corps plus chaud a un λmax…
+  choix:
+  - plus petit
+  - plus grand
+  - identique
+  - nul
+  bonne: 0
+  explication: λmax·T constant.
+  revoir: cours
+- question: Une lumière de température de couleur 6 500 K paraît…
+  choix:
+  - froide, bleutée
+  - chaude, orangée
+  - rouge
+  - invisible
+  bonne: 0
+  explication: Référence au corps noir.
+  revoir: cours

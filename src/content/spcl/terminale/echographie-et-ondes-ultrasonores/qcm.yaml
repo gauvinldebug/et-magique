@@ -1,0 +1,37 @@
+questions:
+- question: La profondeur d'une interface en échographie vaut…
+  choix:
+  - v·Δt / 2
+  - v·Δt
+  - 2v·Δt
+  - v / Δt
+  bonne: 0
+  explication: Aller-retour.
+  revoir: cours
+- question: La réflexion est forte quand les impédances sont…
+  choix:
+  - très différentes
+  - égales
+  - nulles
+  - proches
+  bonne: 0
+  explication: R grand.
+  revoir: cours
+- question: Augmenter la fréquence des ultrasons…
+  choix:
+  - améliore la résolution mais réduit la profondeur
+  - réduit la résolution
+  - augmente la profondeur
+  - ne change rien
+  bonne: 0
+  explication: Compromis.
+  revoir: cours
+- question: Le gel d'échographie sert à…
+  choix:
+  - éliminer l'air entre la sonde et la peau
+  - refroidir la sonde
+  - colorer l'image
+  - absorber les ultrasons
+  bonne: 0
+  explication: Adaptation d'impédance.
+  revoir: cours
