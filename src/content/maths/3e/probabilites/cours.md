@@ -68,6 +68,26 @@ La probabilité d'un **chemin** de l'arbre est le **produit** des probabilités 
 
 Si on tourne la roue un grand nombre de fois, la **fréquence** d'apparition de « gagné » se rapproche de $\frac{1}{8}$. Avec 10 lancers, on peut très bien gagner 3 fois ; avec 10 000 lancers, on gagnera environ 1 250 fois.
 
+
+## Avec ou sans remise
+
+Quand on tire deux fois dans une urne, tout dépend de ce qu'on fait de la première boule.
+
+- **Avec remise** : on remet la boule, l'urne est identique au second tirage. Les probabilités ne changent pas.
+- **Sans remise** : la boule reste dehors, l'urne a **une boule de moins** et sa composition a changé.
+
+Une urne contient 3 rouges et 2 vertes. Sans remise, la probabilité de tirer deux rouges est $\frac{3}{5} \times \frac{2}{4} = \frac{6}{20} = \frac{3}{10}$. Avec remise, elle est $\frac{3}{5} \times \frac{3}{5} = \frac{9}{25}$.
+
+## Exemple guidé
+
+On lance une pièce équilibrée puis un dé équilibré à six faces. Quelle est la probabilité d'obtenir « face » et un nombre pair ?
+
+1. **Arbre** : la première épreuve a 2 branches (pile, face), chacune suivie de 6 branches pour le dé.
+2. **Issues** : $2 \times 6 = 12$ issues, toutes de même probabilité $\frac{1}{12}$.
+3. **Issues favorables** : face-2, face-4, face-6, soit 3 issues.
+4. **Par le calcul** : on multiplie le long du chemin, $\frac{1}{2} \times \frac{3}{6} = \frac{1}{4}$.
+5. **Conclusion** : <mark>la probabilité est $\frac{3}{12} = \frac{1}{4}$</mark>, les deux méthodes concordent.
+
 ## Retour au problème
 
 « Gagner au moins une fois » a pour contraire « ne jamais gagner ». Ne pas gagner à un tour a pour probabilité $1 - \frac{1}{8} = \frac{7}{8}$. Sur l'arbre, le chemin « pas gagné, pas gagné » a pour probabilité $\frac{7}{8} \times \frac{7}{8} = \frac{49}{64}$.
@@ -79,3 +99,10 @@ $$
 <mark>On a environ 23 % de chances de gagner au moins une fois</mark>.
 
 En Seconde, le chapitre [Probabilités et échantillonnage](/maths/seconde/probabilites/cours/) ajoute la formule du « ou » et l'étude des échantillons.
+
+## Les pièges
+
+- **Additionner au lieu de multiplier** le long d'un chemin de l'arbre : on **multiplie** sur un chemin, on **additionne** les chemins.
+- **Oublier de retirer la boule** dans un tirage sans remise : le dénominateur diminue.
+- **Croire qu'une série passée influence le futur** : le hasard n'a pas de mémoire.
+- **Vérifier que la somme des branches** issues d'un même nœud vaut bien 1.

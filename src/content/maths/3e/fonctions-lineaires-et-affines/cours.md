@@ -72,6 +72,30 @@ Une fonction linéaire est une fonction affine avec $b = 0$. Une fonction **cons
 
 **Tracer la droite** : deux points suffisent. On calcule deux images, on place les points, on trace.
 
+
+## Lire le coefficient sur le graphique
+
+Le coefficient $a$ se lit en partant d'un point de la droite : quand on avance de **1** vers la droite, on monte de $a$ (ou on descend si $a$ est négatif). Si $a > 0$, la droite monte ; si $a < 0$, elle descend ; si $a = 0$, elle est horizontale.
+
+À partir de deux points $A(x_A\,;\,y_A)$ et $B(x_B\,;\,y_B)$ de la droite, on calcule :
+$$a = \frac{y_B - y_A}{x_B - x_A}.$$
+
+## Linéaire et proportionnalité, affine et augmentation régulière
+
+Une fonction **linéaire** traduit une situation de **proportionnalité** : prix au kilo, conversion d'unités, pourcentage. Appliquer une hausse de 20 %, c'est multiplier par $1{,}2$ : c'est la fonction linéaire $x \mapsto 1{,}2x$.
+
+Une fonction **affine** traduit une grandeur qui part d'une valeur fixe $b$ et augmente **régulièrement** de $a$ à chaque unité : abonnement plus prix à l'unité, réservoir qui se vide, taxi avec prise en charge.
+
+## Exemple guidé
+
+Une fonction affine $g$ vérifie $g(2) = 7$ et $g(5) = 16$. Détermine son expression.
+
+1. **Forme** : $g(x) = ax + b$.
+2. **Coefficient** : $a = \dfrac{16 - 7}{5 - 2} = \dfrac{9}{3} = 3$.
+3. **Ordonnée à l'origine** : $g(2) = 3 \times 2 + b = 7$, donc $b = 1$.
+4. **Vérifier** : $g(5) = 15 + 1 = 16$.
+5. **Conclusion** : <mark>$g(x) = 3x + 1$</mark>.
+
 ## Retour au problème
 
 Tarif A : $\cbleu{f}(\corange{x}) = 8\corange{x}$. Tarif B : $g(\corange{x}) = 3\corange{x} + 30$.
@@ -81,3 +105,10 @@ Les deux prix sont égaux quand $8\corange{x} = 3\corange{x} + 30 \iff 5\corange
 La droite B monte moins vite (coefficient 3 au lieu de 8). <mark>À partir de 7 séances par mois, le tarif B est plus avantageux</mark>.
 
 Au lycée, toutes ces droites seront étudiées dans [Équations de droites et systèmes](/maths/seconde/equations-de-droites/cours/).
+
+## Les pièges
+
+- **Croire qu'une fonction affine est proportionnelle** : $x \mapsto 3x + 1$ ne l'est pas, car $g(0) = 1 \ne 0$.
+- **Inverser $a$ et $b$** : dans $ax + b$, le coefficient est devant $x$, l'ordonnée à l'origine est seule.
+- **Calculer $a$ à l'envers** : c'est la variation des $y$ **divisée** par la variation des $x$.
+- **Tracer avec un seul point** : il en faut deux, et un troisième pour vérifier.

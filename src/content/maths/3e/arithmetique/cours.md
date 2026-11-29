@@ -81,6 +81,25 @@ $$
 \frac{252}{196} = \frac{\cancel{2^2} \times 3^2 \times \cancel{7}}{\cancel{2^2} \times 7 \times \cancel{7}} = \frac{9}{7}
 $$
 
+
+## Diviseurs communs et plus grand diviseur commun
+
+Deux nombres ont toujours au moins un diviseur commun : 1. Le plus grand d'entre eux sert à résoudre les problèmes de **partage en lots identiques**.
+
+Avec les décompositions, on le lit directement : $84 = 2^2 \times 3 \times 7$ et $60 = 2^2 \times 3 \times 5$. Les facteurs premiers présents dans **les deux** sont $2^2$ et $3$, donc le plus grand diviseur commun est $2^2 \times 3 = 12$.
+
+Deux nombres dont le seul diviseur commun est 1 sont dits **premiers entre eux** : c'est le cas de 8 et 15. Une fraction dont le numérateur et le dénominateur sont premiers entre eux est **irréductible**.
+
+## Exemple guidé
+
+Rends irréductible la fraction $\dfrac{126}{294}$.
+
+1. **Décomposer 126** : $126 = 2 \times 63 = 2 \times 3 \times 21 = 2 \times 3 \times 3 \times 7 = 2 \times 3^2 \times 7$.
+2. **Décomposer 294** : $294 = 2 \times 147 = 2 \times 3 \times 49 = 2 \times 3 \times 7^2$.
+3. **Facteurs communs** : $2$, $3$ et $7$, soit $2 \times 3 \times 7 = 42$.
+4. **Simplifier** : $\dfrac{126}{294} = \dfrac{42 \times 3}{42 \times 7}$.
+5. **Conclusion** : <mark>$\dfrac{126}{294} = \dfrac{3}{7}$</mark>, et 3 et 7 sont premiers entre eux.
+
 ## Retour au problème
 
 $252 = 2^2 \times 3^2 \times 7$ et $196 = 2^2 \times 7^2$. Le nombre de bouquets doit diviser 252 et 196. Le plus grand diviseur commun se construit avec les **briques communes** : $2^2 \times 7 = 28$.
@@ -88,3 +107,10 @@ $252 = 2^2 \times 3^2 \times 7$ et $196 = 2^2 \times 7^2$. Le nombre de bouquets
 <mark>Le fleuriste fait 28 bouquets</mark>, chacun avec $252 \div 28 = 9$ roses et $196 \div 28 = 7$ tulipes.
 
 Au lycée, ces nombres prennent place dans les [ensembles de nombres](/maths/seconde/ensembles-de-nombres/cours/) de Seconde.
+
+## Les pièges
+
+- **Croire que 1 est premier** : il n'a qu'un seul diviseur.
+- **S'arrêter trop tôt** dans une décomposition : chaque facteur final doit être premier ($21$ n'est pas premier, $3 \times 7$ l'est).
+- **Simplifier une fraction par un seul facteur** : $\frac{126}{294} = \frac{63}{147}$ n'est pas encore irréductible.
+- **Confondre multiple commun et diviseur commun** : pour faire des lots, on cherche un **diviseur** commun.

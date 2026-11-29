@@ -68,6 +68,24 @@ Si $k > 1$ c'est un agrandissement, si $0 < k < 1$ une réduction.
 
 </div>
 
+
+## Bien rédiger
+
+> Les points $A$, $M$, $B$ d'une part, et $A$, $N$, $C$ d'autre part, sont alignés, et les droites $(MN)$ et $(BC)$ sont parallèles.
+> D'après le théorème de Thalès : $\dfrac{AM}{AB} = \dfrac{AN}{AC} = \dfrac{MN}{BC}$.
+
+Pour la réciproque, on vérifie aussi que les points sont **dans le même ordre** sur les deux droites : $M$ entre $A$ et $B$ et $N$ entre $A$ et $C$, ou bien $A$ entre $M$ et $B$ et $A$ entre $N$ et $C$. Sinon, l'égalité des rapports ne prouve rien.
+
+## Exemple guidé
+
+Les droites $(BM)$ et $(CN)$ se coupent en $A$, avec $A$ entre $B$ et $M$ et entre $C$ et $N$ (configuration papillon). On donne $AB = 6$, $AM = 4$, $AC = 7{,}5$ et $AN = 5$. Les droites $(BC)$ et $(MN)$ sont-elles parallèles ?
+
+1. **Premier rapport** : $\dfrac{AM}{AB} = \dfrac{4}{6} = \dfrac{2}{3}$.
+2. **Second rapport** : $\dfrac{AN}{AC} = \dfrac{5}{7{,}5} = \dfrac{2}{3}$.
+3. **Comparer** : les deux rapports sont égaux.
+4. **Ordre des points** : $A$ est entre $B$ et $M$, et entre $C$ et $N$, dans le même ordre.
+5. **Conclusion** : d'après la réciproque du théorème de Thalès, <mark>$(MN)$ et $(BC)$ sont parallèles</mark>.
+
 ## Retour au problème
 
 Les rayons sont parallèles : on est dans une configuration de Thalès. Le rapport d'agrandissement est $\frac{12}{2} = 6$.
@@ -79,3 +97,10 @@ $$
 <mark>L'arbre mesure 9 m</mark>. Thalès aurait mesuré une pyramide de cette façon.
 
 Dans un triangle rectangle, la [trigonométrie](/maths/3e/trigonometrie/cours/) permet aussi de trouver des longueurs, avec un angle.
+
+## Les pièges
+
+- **Appliquer Thalès sans parallèles** : on utilise alors la **réciproque**, qui sert à les prouver.
+- **Former un rapport avec un morceau** comme $\frac{AM}{MB}$ : on compare toujours un côté du petit triangle au côté correspondant du grand.
+- **Oublier l'ordre des points** dans la réciproque.
+- **Comparer des valeurs arrondies** : pour la réciproque, on compare des fractions ou des produits en croix exacts.
