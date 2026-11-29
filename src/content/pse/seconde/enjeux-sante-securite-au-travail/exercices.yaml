@@ -1,0 +1,70 @@
+exercices:
+- titre: AT ou MP ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe : coupure avec un cutter, surdité après quinze ans en atelier bruyant, chute d''une échelle, douleurs chroniques au poignet d''une caissière, eczéma d''une coiffeuse exposée aux produits pendant des années, brûlure par un four.'
+  indice: Soudain ou progressif ?
+  etapes:
+  - type: methode
+    titre: Accidents du travail
+    texte: Coupure, chute d'échelle, brûlure.
+  - type: methode
+    titre: Maladies professionnelles
+    texte: Surdité, TMS du poignet, eczéma.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois AT, trois MP.</mark>
+- titre: Les trois enjeux
+  difficulte: 2
+  type: methode
+  enonce: Un menuisier se sectionne un doigt sur une scie. Donne un enjeu humain, un enjeu social et un enjeu économique.
+  indice: Pour lui, pour l'entreprise, pour la société.
+  etapes:
+  - type: methode
+    titre: Humain
+    texte: Douleur, handicap définitif.
+  - type: methode
+    titre: Social
+    texte: Il peut devoir changer de métier ; isolement pendant l'arrêt.
+  - type: methode
+    titre: Économique
+    texte: Perte de revenus, remplacement, cotisations plus élevées pour l'entreprise, coût des soins.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un accident a des effets bien au-delà de la blessure.</mark>
+- titre: Le salarié n'a rien à faire ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un apprenti affirme : « La sécurité, c''est le problème du patron, pas le mien. » Corrige.'
+  indice: Code du travail.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Croire que seul l'employeur a des obligations.
+  - type: methode
+    titre: Obligation du salarié
+    texte: Il doit prendre soin de sa santé et de sa sécurité et de celles des autres, respecter les consignes, porter les protections.
+  - type: methode
+    titre: Obligation de l'employeur
+    texte: 'Elle reste la principale : évaluer, prévenir, informer, former.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La sécurité est une responsabilité partagée.</mark>
+- titre: Stagiaire mineur
+  difficulte: 3
+  type: bac
+  enonce: Tom, 16 ans, en PFMP de maintenance, doit utiliser une meuleuse, machine qui fait partie des travaux interdits aux mineurs. Explique dans quelles conditions il peut l'utiliser et quelles règles de durée du travail s'appliquent à lui.
+  indice: Dérogation.
+  etapes:
+  - type: methode
+    titre: Principe
+    texte: Les travaux dangereux sont interdits aux moins de 18 ans.
+  - type: methode
+    titre: Dérogation
+    texte: Pour sa formation, l'entreprise peut déroger après déclaration à l'inspection du travail, évaluation des risques, formation à la sécurité, encadrement par une personne compétente et avis médical favorable.
+  - type: methode
+    titre: Durée
+    texte: 8 h par jour et 35 h par semaine au maximum, 12 h de repos consécutif, pause de 30 minutes après 4 h 30, pas de travail de nuit.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Une dérogation est possible mais strictement encadrée.</mark>

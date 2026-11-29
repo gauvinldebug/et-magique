@@ -1,0 +1,64 @@
+exercices:
+- titre: Associer organes et rôles
+  difficulte: 1
+  type: application
+  enonce: 'Associe : ovaire, trompe, utérus, testicule ; à : lieu de la fécondation, production des spermatozoïdes, production des ovocytes, accueil de l''embryon.'
+  indice: Quatre organes.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Ovaire : ovocytes ; trompe : fécondation ; utérus : accueil de l''embryon ; testicule : spermatozoïdes.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre associations.</mark>
+- titre: Choisir une contraception
+  difficulte: 2
+  type: methode
+  enonce: Yasmine, 17 ans, oublie souvent ses médicaments et souhaite une contraception discrète et durable. Propose une méthode et justifie, puis indique ce qu'elle doit ajouter pour se protéger des IST.
+  indice: Intérêts et limites.
+  etapes:
+  - type: methode
+    titre: Méthode
+    texte: 'Implant ou stérilet : efficaces plusieurs années, sans prise quotidienne.'
+  - type: methode
+    titre: Limite
+    texte: Pose par un médecin ou une sage-femme.
+  - type: methode
+    titre: IST
+    texte: 'Ces méthodes ne protègent pas des IST : utiliser aussi le préservatif.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une méthode longue durée, associée au préservatif.</mark>
+- titre: Urgence ou IVG ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève affirme : « La pilule du lendemain, c''est un avortement. » Corrige.'
+  indice: Moment d'action.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre empêcher une grossesse et l'interrompre.
+  - type: methode
+    titre: Urgence
+    texte: Elle bloque ou retarde l'ovulation, avant toute grossesse.
+  - type: methode
+    titre: IVG
+    texte: Elle interrompt une grossesse déjà commencée après la nidation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La contraception d'urgence n'est pas une IVG.</mark>
+- titre: Calculer l'ovulation
+  difficulte: 3
+  type: bac
+  enonce: Le cycle de Clara dure 28 jours ; ses règles ont commencé le 3 mars. Estime la date de son ovulation. Explique ensuite pourquoi une méthode fondée sur ce calcul n'est pas fiable.
+  indice: Ovulation vers le 14e jour.
+  etapes:
+  - type: calcul
+    titre: Estimation
+    texte: 'Jour 1 = 3 mars ; jour 14 = 16 mars : ovulation estimée vers le 16 mars.'
+  - type: methode
+    titre: Limites
+    texte: Les cycles varient d'un mois à l'autre ; les spermatozoïdes survivent plusieurs jours ; l'ovulation peut être décalée par le stress ou la maladie.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le calcul donne une estimation ; seule une vraie contraception évite efficacement une grossesse.</mark>

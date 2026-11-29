@@ -1,0 +1,67 @@
+exercices:
+- titre: Calculer une fréquence
+  difficulte: 1
+  type: application
+  enonce: Le cycle cardiaque de Sami dure 0,75 s au repos. Calcule sa fréquence cardiaque en battements par minute.
+  indice: Fréquence = 60 / durée.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $f = \dfrac{60}{0{,}75} = 80$ battements par minute.
+  - type: conc
+    titre: Réponse
+    texte: <mark>80 battements par minute.</mark>
+- titre: Les phases du sommeil
+  difficulte: 2
+  type: methode
+  enonce: 'Associe chaque rôle à une phase : récupération musculaire ; fixation des apprentissages ; rêves ; réveil difficile ; muscles inertes.'
+  indice: Lent profond ou paradoxal.
+  etapes:
+  - type: methode
+    titre: Lent profond
+    texte: Récupération musculaire, réveil difficile.
+  - type: methode
+    titre: Paradoxal
+    texte: Fixation des apprentissages, rêves, muscles inertes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux rôles au sommeil profond, trois au paradoxal.</mark>
+- titre: Le rattrapage du week-end
+  difficulte: 2
+  type: piege
+  enonce: Inès dort 6 heures en semaine et jusqu'à 13 h le dimanche. Elle pense avoir rattrapé son retard. Explique son erreur.
+  indice: Horloge biologique.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Penser que seule la quantité compte.
+  - type: methode
+    titre: Explication
+    texte: 'Le grand décalage du dimanche désynchronise l''horloge : elle s''endort tard le dimanche soir et le lundi est encore plus difficile.'
+  - type: methode
+    titre: Conseil
+    texte: Horaires réguliers, se coucher plus tôt en semaine.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La régularité compte autant que la durée.</mark>
+- titre: Analyse d'une situation
+  difficulte: 3
+  type: bac
+  enonce: Marc, 35 ans, agent de sécurité, travaille la nuit de 22 h à 6 h, quatre nuits par semaine. Il se plaint de fatigue et de prise de poids. Identifie le statut de Marc, explique les conséquences de ses horaires et propose des mesures de prévention individuelles et collectives.
+  indice: Statut, conséquences, mesures.
+  etapes:
+  - type: methode
+    titre: Statut
+    texte: 'Il travaille régulièrement entre minuit et 5 h : il est travailleur de nuit.'
+  - type: methode
+    titre: Conséquences
+    texte: 'Désynchronisation de l''horloge : fatigue, troubles alimentaires, prise de poids, baisse de vigilance.'
+  - type: methode
+    titre: Mesures individuelles
+    texte: Dormir dans le noir et au calme, horaires de sommeil réguliers, repas équilibrés à heures fixes.
+  - type: methode
+    titre: Mesures collectives
+    texte: Suivi médical renforcé, pauses, repos compensateur, points sur le compte professionnel de prévention.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Un travailleur de nuit protégé par la loi, qui doit aussi adapter son hygiène de vie.</mark>

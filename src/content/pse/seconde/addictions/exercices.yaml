@@ -1,0 +1,79 @@
+exercices:
+- titre: Classer les facteurs
+  difficulte: 1
+  type: application
+  enonce: 'Classe : forte teneur en nicotine ; amis qui fument ; stress des examens ; prix bas ; début à 13 ans ; publicité.'
+  indice: Produit, individu, environnement.
+  etapes:
+  - type: methode
+    titre: Produit
+    texte: Forte teneur en nicotine, prix bas.
+  - type: methode
+    titre: Individu
+    texte: Stress des examens, début à 13 ans.
+  - type: methode
+    titre: Environnement
+    texte: Amis qui fument, publicité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux facteurs de chaque type.</mark>
+- titre: Le circuit de la récompense
+  difficulte: 2
+  type: methode
+  enonce: Explique en quatre étapes comment une substance psychoactive peut conduire à la dépendance.
+  indice: Synapse, dopamine, adaptation.
+  etapes:
+  - type: methode
+    titre: '1'
+    texte: La substance augmente la libération ou l'action de la dopamine dans le circuit de la récompense.
+  - type: methode
+    titre: '2'
+    texte: La personne ressent un plaisir intense et cherche à le reproduire.
+  - type: methode
+    titre: '3'
+    texte: 'Le cerveau s''adapte : il faut plus de produit pour le même effet (tolérance).'
+  - type: methode
+    titre: '4'
+    texte: 'Sans le produit, le manque apparaît : c''est la dépendance.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un plaisir artificiel qui finit par devenir un besoin.</mark>
+- titre: Sans produit, pas d'addiction ?
+  difficulte: 2
+  type: piege
+  enonce: 'Emma dit : « Je ne bois pas et je ne fume pas, donc je ne risque aucune addiction. » Elle joue en ligne jusqu''à 3 h du matin et s''énerve quand on l''arrête. Discute.'
+  indice: Addiction comportementale.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Croire que l'addiction suppose un produit.
+  - type: methode
+    titre: Signes
+    texte: Perte de contrôle du temps de jeu, irritabilité quand on l'interrompt, sommeil sacrifié.
+  - type: methode
+    titre: Conseil
+    texte: Fixer des limites, en parler, consulter si cela persiste.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les comportements peuvent aussi rendre dépendant.</mark>
+- titre: Situation professionnelle
+  difficulte: 3
+  type: bac
+  enonce: Un apprenti en carrosserie arrive le lundi matin après une soirée très alcoolisée et doit utiliser une meuleuse. Identifie les risques, rappelle la réglementation et propose des mesures de prévention.
+  indice: Effets, loi, mesures.
+  etapes:
+  - type: methode
+    titre: Risques
+    texte: 'Vigilance et réflexes diminués : coupure, projection, accident grave pour lui et ses collègues.'
+  - type: methode
+    titre: Réglementation
+    texte: L'employeur doit protéger la sécurité de tous et peut écarter un salarié en état d'ébriété ; le règlement intérieur peut encadrer l'alcool.
+  - type: methode
+    titre: Prévention individuelle
+    texte: Ne pas consommer avant de travailler, prévenir son tuteur s'il ne se sent pas apte.
+  - type: methode
+    titre: Prévention collective
+    texte: Information, règlement intérieur, rôle du service de santé au travail.
+  - type: conc
+    titre: Conclusion
+    texte: '<mark>L''alcool au travail met en danger : prévention individuelle et collective sont indispensables.</mark>'

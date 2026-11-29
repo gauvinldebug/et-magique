@@ -1,0 +1,67 @@
+exercices:
+- titre: Interne ou externe ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe ces facteurs : âge, tabac, bruit au travail, hérédité, manque de sommeil, sexe, pollution de l''air.'
+  indice: Peut-on agir dessus ?
+  etapes:
+  - type: methode
+    titre: Internes
+    texte: Âge, hérédité, sexe.
+  - type: methode
+    titre: Externes
+    texte: Tabac, bruit au travail, manque de sommeil, pollution de l'air.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois internes, quatre externes.</mark>
+- titre: Collective ou individuelle ?
+  difficulte: 2
+  type: methode
+  enonce: 'Classe ces actions de prévention : campagne contre le tabac à la télévision ; Léa décide de se coucher plus tôt ; dépistage organisé du cancer ; un salarié porte ses bouchons d''oreilles ; interdiction de fumer dans les gares.'
+  indice: Qui décide ?
+  etapes:
+  - type: methode
+    titre: Collective
+    texte: Campagne télévisée, dépistage organisé, interdiction de fumer dans les gares.
+  - type: methode
+    titre: Individuelle
+    texte: Se coucher plus tôt, porter ses bouchons.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois collectives, deux individuelles.</mark>
+- titre: Mutuelle ou Sécurité sociale ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un camarade dit : « Ma mutuelle, c''est la Sécurité sociale. » Corrige.'
+  indice: Deux étages.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre le régime obligatoire et la complémentaire.
+  - type: methode
+    titre: Sécurité sociale
+    texte: Régime obligatoire, financé par les cotisations, qui rembourse une partie des soins.
+  - type: methode
+    titre: Mutuelle
+    texte: Complémentaire, souvent proposée par l'employeur, qui prend en charge tout ou partie du reste.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux niveaux de remboursement distincts.</mark>
+- titre: Situation professionnelle
+  difficulte: 3
+  type: bac
+  enonce: Karim, 18 ans, en bac pro maintenance, n'a jamais déclaré de médecin traitant et consulte directement un dermatologue. Identifie le problème, explique les conséquences et propose une solution.
+  indice: Parcours de soins.
+  etapes:
+  - type: methode
+    titre: Problème
+    texte: Il n'a pas de médecin traitant et va chez un spécialiste sans être orienté.
+  - type: methode
+    titre: Conséquence
+    texte: Il est moins bien remboursé ; ses soins ne sont pas coordonnés.
+  - type: methode
+    titre: Solution
+    texte: Choisir un médecin traitant et le déclarer (formulaire ou en ligne), passer par lui pour être orienté.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le parcours de soins garantit un meilleur suivi et un meilleur remboursement.</mark>

@@ -1,0 +1,79 @@
+exercices:
+- titre: Lire les panneaux
+  difficulte: 1
+  type: application
+  enonce: 'Donne la signification : rond bleu avec des lunettes ; triangle jaune avec un éclair ; rectangle vert avec une flèche et un personnage qui court ; rond rouge barré avec une cigarette.'
+  indice: Forme et couleur.
+  etapes:
+  - type: methode
+    titre: Rond bleu
+    texte: Obligation de porter des lunettes.
+  - type: methode
+    titre: Triangle jaune
+    texte: 'Avertissement : danger électrique.'
+  - type: methode
+    titre: Rectangle vert
+    texte: Issue de secours.
+  - type: methode
+    titre: Rond rouge barré
+    texte: Interdiction de fumer.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Obligation, danger, secours, interdiction.</mark>
+- titre: Compléter la chaîne
+  difficulte: 2
+  type: methode
+  enonce: Un agent d'entretien monte sur une chaise pour nettoyer une vitre en hauteur. Identifie le danger, la situation dangereuse, l'événement dangereux et le dommage possible.
+  indice: Quatre maillons.
+  etapes:
+  - type: methode
+    titre: Danger
+    texte: La hauteur (vide sous l'agent).
+  - type: methode
+    titre: Situation dangereuse
+    texte: L'agent est debout sur une chaise instable.
+  - type: methode
+    titre: Événement dangereux
+    texte: La chaise bascule, il perd l'équilibre.
+  - type: methode
+    titre: Dommage
+    texte: 'Chute : entorse, fracture, traumatisme crânien.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Utiliser un escabeau adapté ou une perche supprime la situation dangereuse.</mark>
+- titre: Danger ou risque ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève dit : « Le produit est corrosif, donc le risque est le même dans le placard fermé que quand je l''utilise. » Corrige.'
+  indice: Qui est exposé ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre danger et risque.
+  - type: methode
+    titre: Danger
+    texte: Le caractère corrosif est une propriété du produit, qu'il soit rangé ou non.
+  - type: methode
+    titre: Risque
+    texte: 'Il n''existe que si une personne est exposée : il est quasi nul dans le placard fermé, réel lors de la manipulation.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Même danger, risque très différent selon l'exposition.</mark>
+- titre: Analyse d'un poste
+  difficulte: 3
+  type: bac
+  enonce: En PFMP dans un garage, tu observes un mécanicien qui démonte une roue avec une clé à chocs bruyante, dans une fosse, sous une voiture levée, avec de l'huile au sol. Repère trois dangers et leur famille de risque, puis propose une mesure pour chacun.
+  indice: Familles INRS.
+  etapes:
+  - type: methode
+    titre: Bruit
+    texte: 'Clé à chocs (famille bruit) : casque ou bouchons anti-bruit, outil moins bruyant.'
+  - type: methode
+    titre: Chute de plain-pied ou de hauteur
+    texte: 'Huile au sol, fosse (familles chute) : nettoyer, absorbant, garde-corps ou couverture de fosse.'
+  - type: methode
+    titre: Écrasement
+    texte: 'Voiture levée (manutention mécanique, chute d''objet) : vérifier le pont élévateur, chandelles de sécurité.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Chaque danger repéré est relié à une famille et à une mesure de prévention.</mark>

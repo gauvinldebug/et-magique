@@ -18,7 +18,7 @@ const DOSSIERS = [
   { id: 'college', nom: 'Collège', sous: '6e à 3e' },
   { id: 'lycee', nom: 'Lycée général', sous: '2de à Tle' },
   { id: 'techno', nom: 'Voie technologique', bientot: true, etiq: 'En ligne', texte: 'STMG, STI2D, ST2S, STL, STD2A, STHR et S2TMD sont en ligne.' },
-  { id: 'pro', nom: 'Voie professionnelle', bientot: true, texte: 'les enseignements généraux du bac pro arriveront plus tard.' },
+  { id: 'pro', nom: 'Voie professionnelle', bientot: true, etiq: 'En cours', texte: 'les enseignements généraux du bac pro arriveront plus tard.' },
   { id: 'agricole', nom: 'Lycée agricole', bientot: true, texte: 'la biologie-écologie et les matières des lycées agricoles arriveront plus tard.' },
 ];
 const nbDans = (slug: string, niv: string[]) => publies.filter((c) => c.matiere === slug && niv.includes(c.niveau)).length;
@@ -42,7 +42,7 @@ const VOIES: Record<string, { communes: string[]; series: { nom: string; long: s
   },
   pro: {
     communes: ['francais', 'histoire', 'maths', 'physique', 'anglais', 'espagnol', 'allemand'],
-    note: 'Le français, l\'histoire-géo, les maths et les langues du bac pro reprennent beaucoup de notions déjà en ligne au collège et en seconde.',
+    note: 'La prévention santé environnement (PSE) de seconde bac pro est en ligne. Le français, l\'histoire-géo, les maths et les langues du bac pro reprennent beaucoup de notions déjà en ligne au collège et en seconde.',
     series: [
       { nom: 'Enseignements généraux', long: 'Communs à tous les bacs pro', matieres: ['Français', 'Histoire-géo et EMC', 'Maths', 'Physique-chimie', 'Langues vivantes'] },
       { nom: 'Matières transversales', long: 'Selon la spécialité', matieres: ['Économie-droit', 'Économie-gestion', 'Prévention-santé-environnement', 'Arts appliqués'] },

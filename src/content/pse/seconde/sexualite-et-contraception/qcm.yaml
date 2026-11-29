@@ -1,0 +1,37 @@
+questions:
+- question: 'La fécondation a lieu dans :'
+  choix:
+  - une trompe
+  - l'utérus
+  - l'ovaire
+  - le vagin
+  bonne: 0
+  explication: Rencontre ovocyte-spermatozoïde.
+  revoir: cours
+- question: 'La seule méthode qui protège aussi des IST est :'
+  choix:
+  - le préservatif
+  - la pilule
+  - l'implant
+  - le stérilet
+  bonne: 0
+  explication: Barrière.
+  revoir: cours
+- question: 'La contraception d''urgence s''obtient :'
+  choix:
+  - en pharmacie sans ordonnance
+  - uniquement à l'hôpital
+  - avec l'accord des parents
+  - après 14 semaines
+  bonne: 0
+  explication: Gratuite, y compris pour les mineures.
+  revoir: cours
+- question: 'L''IVG est autorisée jusqu''à :'
+  choix:
+  - 14 semaines de grossesse
+  - 4 semaines
+  - 24 semaines
+  - la naissance
+  bonne: 0
+  explication: Loi de 2022.
+  revoir: cours

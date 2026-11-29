@@ -1,0 +1,37 @@
+questions:
+- question: 'Un cycle de sommeil dure environ :'
+  choix:
+  - 90 minutes
+  - 10 minutes
+  - 4 heures
+  - 24 heures
+  bonne: 0
+  explication: 4 à 6 cycles par nuit.
+  revoir: cours
+- question: 'La récupération mentale a surtout lieu pendant :'
+  choix:
+  - le sommeil paradoxal
+  - l'endormissement
+  - le sommeil lent léger
+  - l'éveil
+  bonne: 0
+  explication: Rêves et mémoire.
+  revoir: cours
+- question: 'L''hormone qui prépare au sommeil est :'
+  choix:
+  - la mélatonine
+  - l'adrénaline
+  - l'insuline
+  - la testostérone
+  bonne: 0
+  explication: Sécrétée dans l'obscurité.
+  revoir: cours
+- question: 'Le travail de nuit comprend obligatoirement la période :'
+  choix:
+  - minuit-5 h
+  - 20 h-22 h
+  - 6 h-8 h
+  - 12 h-14 h
+  bonne: 0
+  explication: Selon le Code du travail.
+  revoir: cours

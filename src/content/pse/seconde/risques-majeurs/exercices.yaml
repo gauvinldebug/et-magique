@@ -1,0 +1,73 @@
+exercices:
+- titre: Naturel ou technologique ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe : crue d''une rivière, fuite de chlore dans une usine, glissement de terrain, accident d''un camion-citerne, cyclone, rupture de barrage.'
+  indice: Origine du phénomène.
+  etapes:
+  - type: methode
+    titre: Naturels
+    texte: Crue, glissement de terrain, cyclone.
+  - type: methode
+    titre: Technologiques
+    texte: Fuite de chlore, camion-citerne (transport de matières dangereuses), rupture de barrage.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois naturels, trois technologiques.</mark>
+- titre: Risque majeur ou non ?
+  difficulte: 2
+  type: methode
+  enonce: Un accrochage entre deux voitures sur un parking est-il un risque majeur ? Et un séisme de forte magnitude dans une ville ? Justifie avec les deux critères.
+  indice: Fréquence et gravité.
+  etapes:
+  - type: methode
+    titre: Accrochage
+    texte: 'Fréquent, gravité faible : ce n''est pas un risque majeur.'
+  - type: methode
+    titre: Séisme
+    texte: 'Rare, gravité énorme (victimes, destructions) : c''est un risque majeur.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Seul le séisme est un risque majeur.</mark>
+- titre: Le mauvais réflexe
+  difficulte: 2
+  type: piege
+  enonce: 'Pendant une alerte, un parent dit : « Je file chercher mon fils au collège. » Explique pourquoi c''est une erreur.'
+  indice: Qui protège les élèves ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Sortir pendant l'alerte pour rejoindre ses enfants.
+  - type: methode
+    titre: Danger pour soi
+    texte: Le parent s'expose au phénomène (nuage toxique, inondation).
+  - type: methode
+    titre: Gêne des secours
+    texte: Il encombre les routes et l'établissement.
+  - type: methode
+    titre: Organisation
+    texte: Le collège applique son PPMS et met les élèves à l'abri.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Rester à l''abri : les enfants sont protégés par le PPMS.</mark>'
+- titre: Analyse d'un DICRIM
+  difficulte: 3
+  type: bac
+  enonce: Le DICRIM de ta commune signale un risque d'inondation et la proximité d'une canalisation de gaz. Identifie les deux risques, précise l'acteur qui a rédigé ce document et donne deux consignes pour chacun.
+  indice: Naturel, technologique, consignes.
+  etapes:
+  - type: methode
+    titre: Risques
+    texte: Inondation (risque naturel) ; transport de matières dangereuses par canalisation (risque technologique).
+  - type: methode
+    titre: Acteur
+    texte: Le DICRIM est rédigé par le maire.
+  - type: methode
+    titre: Inondation
+    texte: Monter dans les étages ; couper l'électricité et le gaz.
+  - type: methode
+    titre: Gaz
+    texte: Se mettre à l'abri dans un bâtiment fermé ; ne pas provoquer de flamme ni d'étincelle.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le DICRIM permet de connaître ses risques et d'anticiper les bons gestes.</mark>
