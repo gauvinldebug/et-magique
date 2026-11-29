@@ -15,8 +15,9 @@ export const RESEAUX = {
   youtube: 'https://www.youtube.com/channel/UChNsi3Kbyr6fey6cAJy6I5A',
   // Ouvre directement la fenêtre « S'abonner » sur YouTube.
   abonnement: 'https://www.youtube.com/channel/UChNsi3Kbyr6fey6cAJy6I5A?sub_confirmation=1',
-  instagram: 'https://www.instagram.com/astrolabcours/',
-  tiktok: 'https://www.tiktok.com/@astrolabcours',
+  instagram: 'https://www.instagram.com/maths_et_magique/',
+  // Identifiant TikTok à confirmer : vide = lien masqué.
+  tiktok: '',
 };
 
 export async function brevo(chemin: string, corps: unknown, method = 'POST') {
@@ -65,9 +66,9 @@ export function gabarit(o: { preheader: string; corps: string; origine: string; 
   const pied = [
     `<a href="${RESEAUX.youtube}" style="color:${C.gris}">YouTube</a>`,
     `<a href="${RESEAUX.instagram}" style="color:${C.gris}">Instagram</a>`,
-    `<a href="${RESEAUX.tiktok}" style="color:${C.gris}">TikTok</a>`,
+    RESEAUX.tiktok && `<a href="${RESEAUX.tiktok}" style="color:${C.gris}">TikTok</a>`,
     `<a href="${o.origine}/" style="color:${C.gris}">${site}</a>`,
-  ].join(' &middot; ');
+  ].filter(Boolean).join(' &middot; ');
   return `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"></head>
 <body style="margin:0;background:${C.fond};font-family:Arial,Helvetica,sans-serif;color:${C.encre};font-size:16px">
 <div style="display:none;max-height:0;overflow:hidden;opacity:0">${esc(o.preheader)}</div>
