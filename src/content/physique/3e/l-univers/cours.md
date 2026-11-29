@@ -78,6 +78,17 @@ L'Univers observable contient des **centaines de milliards de galaxies**.
 
 Les atomes de carbone de ton corps et l'oxygène que tu respires ont été fabriqués dans des étoiles disparues avant la naissance du Soleil.
 
+## Document : le champ ultra-profond de Hubble
+
+<figure class="document">
+<a href="/documents/physique/3e/l-univers-1.webp"><img src="/documents/physique/3e/l-univers-1.webp" width="960" height="960" alt="Image du télescope Hubble : sur un fond noir, des milliers de petites taches lumineuses de toutes les formes et couleurs, chacune étant une galaxie." loading="lazy" decoding="async"></a>
+<figcaption><strong>Le champ ultra-profond de Hubble : une minuscule portion du ciel photographiée par le télescope spatial Hubble.</strong> NASA et ESA. <span class="credit">NASA et ESA. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Les astronomes ont pointé le télescope spatial **Hubble** vers un coin de ciel qui paraissait vide, pas plus grand qu'un grain de sable tenu à bout de bras, et ont accumulé la lumière pendant des jours. Résultat : environ **10 000 galaxies**. Presque chaque point de l'image est une galaxie entière, avec des milliards d'étoiles.
+
+**Ce qu'il faut comprendre.** La lumière des galaxies les plus lointaines a voyagé pendant plus de **13 milliards d'années** avant d'arriver jusqu'à nous : on les voit telles qu'elles étaient peu après la naissance de l'Univers. Regarder loin, c'est donc regarder dans le **passé**. Et comme cette petite zone n'a rien de particulier, on en déduit que l'Univers observable contient des centaines de milliards de galaxies.
+
 ## Les pièges
 
 - L'**année-lumière** est une **distance**.

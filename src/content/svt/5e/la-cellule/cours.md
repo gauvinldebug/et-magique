@@ -66,6 +66,11 @@ On prépare une **lame** : un fragment très fin, une goutte d'eau, parfois un c
 
 En 1665, le savant anglais Robert Hooke observe une fine tranche de **liège** avec un microscope qu'il a construit. Il voit de petites cases vides, serrées les unes contre les autres, comme les alvéoles d'une ruche. Il les appelle *cells*, « petites chambres », dans son livre *Micrographia*.
 
+<figure class="document">
+<a href="/documents/svt/5e/la-cellule-1.webp"><img src="/documents/svt/5e/la-cellule-1.webp" width="686" height="1000" alt="Gravure ancienne en noir et blanc : en haut, deux vues agrandies d&#x27;une tranche de liège formée de petites cases ; en bas, une branche de chêne-liège." loading="lazy" decoding="async"></a>
+<figcaption><strong>Le liège observé au microscope par Robert Hooke, gravure de son livre Micrographia, 1665.</strong> <span class="credit">Robert Hooke, Micrographia. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Micrographia_Schem_11.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : Hooke voyait en réalité les **parois** de cellules végétales mortes, vidées de leur contenu. Le mot est resté. Il faudra attendre le XIXe siècle pour que les biologistes Schleiden et Schwann affirment que **tous les êtres vivants sont faits de cellules**, et que Virchow ajoute que toute cellule provient d'une autre cellule.
 
 ## Exemple guidé

@@ -61,6 +61,11 @@ En les brûlant, on renvoie dans l'air, en quelques siècles, du carbone stocké
 
 Sur la côte ouest de l'Australie, dans la baie de Shark Bay, des colonnes de roche arrondies émergent à marée basse. Ce sont des **stromatolithes** vivants : des cyanobactéries y forment des tapis qui piègent les sédiments, couche après couche. Elles font la photosynthèse et rejettent du dioxygène. Des stromatolithes fossiles de forme identique existent dans des roches de plus de 3 milliards d'années.
 
+<figure class="document">
+<a href="/documents/svt/ens-scientifique-terminale/atmosphere-et-vie-1.webp"><img src="/documents/svt/ens-scientifique-terminale/atmosphere-et-vie-1.webp" width="960" height="720" alt="Photographie : sur une plage, dans une eau peu profonde, des dizaines de blocs ronds et sombres, comme de gros champignons de pierre." loading="lazy" decoding="async"></a>
+<figcaption><strong>Des stromatolithes vivants à Hamelin Pool, dans la baie de Shark Bay (Australie).</strong> <span class="credit">Photographie : Philarazzi. <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="license noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Stromatolites_Hamlin_Pool,_Shark_Bay.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : les cyanobactéries actuelles produisent du dioxygène et construisent ces structures. En appliquant le principe d'actualisme, on en déduit que des organismes semblables faisaient déjà la photosynthèse il y a des milliards d'années.
 
 ## Retour au problème

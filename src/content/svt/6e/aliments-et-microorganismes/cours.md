@@ -64,6 +64,11 @@ Pour conserver, on empêche les microorganismes de se développer, ou on les tue
 
 Vers 1860, Louis Pasteur remplit des flacons de bouillon et étire leur col en forme de **col de cygne**. Il fait bouillir le bouillon pour tuer les microbes. L'air peut entrer, mais les poussières restent piégées dans la courbe du col. Le bouillon reste limpide pendant des mois. S'il casse le col, le bouillon se trouble en quelques jours.
 
+<figure class="document">
+<a href="/documents/svt/6e/aliments-et-microorganismes-1.webp"><img src="/documents/svt/6e/aliments-et-microorganismes-1.webp" width="960" height="690" alt="Photographie : un ballon de verre arrondi, au long col étiré et recourbé en S comme un cou de cygne." loading="lazy" decoding="async"></a>
+<figcaption><strong>Un ballon à col de cygne utilisé par Louis Pasteur, vers 1860.</strong> Science Museum, Londres. <span class="credit">Science Museum, Londres (Wellcome Collection). <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="license noopener">CC BY 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Swan-necked_flask_used_by_Pasteur._Wellcome_M0012521.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : les microbes ne naissent pas spontanément du bouillon. Ils viennent de l'air, portés par les poussières. Cette découverte fonde l'hygiène moderne et donne son nom à la **pasteurisation**.
 
 ## Retour au problème

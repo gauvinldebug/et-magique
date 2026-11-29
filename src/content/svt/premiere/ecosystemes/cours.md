@@ -66,6 +66,11 @@ Une **gestion durable** (agroécologie, aires protégées, corridors écologique
 
 En 1995, après soixante-dix ans d'absence, des loups sont réintroduits dans le parc de Yellowstone, aux États-Unis. Les années suivantes, les chercheurs observent : les wapitis, proies des loups, sont moins nombreux et évitent certaines vallées. Dans ces vallées, les saules et les trembles repoussent le long des rivières, et les castors reviennent.
 
+<figure class="document">
+<a href="/documents/svt/premiere/ecosystemes-1.webp"><img src="/documents/svt/premiere/ecosystemes-1.webp" width="960" height="537" alt="Photographie : deux loups, l&#x27;un gris foncé, l&#x27;autre blanc, sur la berge caillouteuse d&#x27;une rivière, dans le parc de Yellowstone." loading="lazy" decoding="async"></a>
+<figcaption><strong>Des loups de la meute de Canyon dans le parc national de Yellowstone (États-Unis), en 2015.</strong> <span class="credit">Parc national de Yellowstone (NPS). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Canyon_Pack_wolves_(16078839433).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : un seul maillon ajouté en haut de la chaîne alimentaire modifie tout l'écosystème, jusqu'à la végétation et aux berges. Les scientifiques discutent encore de l'ampleur de ces effets, qui varie selon les endroits, mais l'enchaînement est bien observé.
 
 ## Retour au problème

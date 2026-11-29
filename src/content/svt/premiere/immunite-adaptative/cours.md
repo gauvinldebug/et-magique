@@ -63,6 +63,11 @@ Quand une grande partie de la population est vaccinée, le microbe circule mal :
 
 En 1796, le médecin anglais Edward Jenner remarque que les fermières qui ont attrapé la vaccine, une maladie bénigne des vaches, ne contractent pas la variole. Il inocule du pus de vaccine à un garçon de 8 ans, James Phipps. Six semaines plus tard, il lui inocule de la variole : l'enfant ne tombe pas malade.
 
+<figure class="document">
+<a href="/documents/svt/premiere/immunite-adaptative-1.webp"><img src="/documents/svt/premiere/immunite-adaptative-1.webp" width="960" height="634" alt="Tableau : dans une pièce de ferme, un médecin en habit du XVIIIe siècle tient le bras nu d&#x27;un jeune garçon, qu&#x27;une femme tient par les épaules." loading="lazy" decoding="async"></a>
+<figcaption><strong>Edward Jenner vaccine le jeune James Phipps le 14 mai 1796, tableau d'Ernest Board, vers 1910.</strong> Wellcome Collection, Londres. La scène a été peinte plus d'un siècle après les faits. <span class="credit">Ernest Board, Wellcome Collection. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Jenner_phipps_01_(cropped).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : le contact avec un agent proche et inoffensif protège contre une maladie grave. Le mot « vaccin » vient de *vacca*, la vache. Aujourd'hui, une telle expérience sur un enfant serait interdite : c'est un document d'histoire des sciences, pas un modèle.
 
 ## Retour au problème

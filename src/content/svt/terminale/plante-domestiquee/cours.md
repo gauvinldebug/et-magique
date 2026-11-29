@@ -74,6 +74,11 @@ Aujourd'hui, les **biotechnologies** accélèrent l'amélioration : croisements 
 
 Le maïs a été domestiqué il y a environ 9 000 ans, dans le sud du Mexique, à partir d'une graminée sauvage, la téosinte. L'épi de téosinte porte une dizaine de grains, chacun enfermé dans une enveloppe dure, et l'épi se brise à maturité pour disperser ses grains. L'épi de maïs actuel porte des centaines de grains nus, qui restent attachés.
 
+<figure class="document">
+<a href="/documents/svt/terminale/plante-domestiquee-1.webp"><img src="/documents/svt/terminale/plante-domestiquee-1.webp" width="500" height="325" alt="Illustration : à gauche, un plant de téosinte avec, dans une loupe, son minuscule épi à côté d&#x27;une pièce de monnaie ; à droite, un plant de maïs moderne et son gros épi jaune, à la même échelle." loading="lazy" decoding="async"></a>
+<figcaption><strong>La téosinte (à gauche) et le maïs moderne (à droite) : la pièce de monnaie donne l'échelle des épis.</strong> Photographie de la National Science Foundation (États-Unis). <span class="credit">National Science Foundation. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Teosinte_and_Modern_Corn_Comparison_(3745571067).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : génération après génération, les agriculteurs ont semé les grains des plantes qui les arrangeaient : grains plus nombreux, plus gros, faciles à récolter. Cette sélection a modifié quelques gènes clés. Le maïs ne peut plus disperser ses graines seul : sans l'humain, il disparaîtrait.
 
 ## Retour au problème

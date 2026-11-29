@@ -61,6 +61,11 @@ Exploiter une ressource a des **conséquences** : déforestation, épuisement de
 
 Le 12 janvier 2010, près de Port-au-Prince, la capitale d'Haïti, un séisme de magnitude 7,0 détruit une grande partie de la ville. Les bâtiments, souvent construits sans normes, s'effondrent. Le 27 février 2010, au large du Chili, un séisme de magnitude 8,8, suivi d'un tsunami, touche une région peuplée. Le Chili, habitué aux séismes, applique depuis des décennies des normes de construction strictes et organise des exercices réguliers.
 
+<figure class="document">
+<a href="/documents/svt/3e/risques-naturels-et-ressources-1.webp"><img src="/documents/svt/3e/risques-naturels-et-ressources-1.webp" width="960" height="640" alt="Photographie aérienne du centre de Port-au-Prince : de nombreux immeubles effondrés ou écrasés sur eux-mêmes, des rues couvertes de gravats." loading="lazy" decoding="async"></a>
+<figcaption><strong>Le centre de Port-au-Prince (Haïti) le 13 janvier 2010, au lendemain du séisme.</strong> Photographie des Nations unies. <span class="credit">UN Photo / Logan Abassi. <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="license noopener">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Downtown_Port_au_Prince_after_earthquake.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : l'aléa était plus fort au Chili, mais la **vulnérabilité** y était beaucoup plus faible. La gravité d'une catastrophe dépend autant de la préparation de la société que de la force du phénomène. La pauvreté accroît la vulnérabilité.
 
 ## Retour au problème

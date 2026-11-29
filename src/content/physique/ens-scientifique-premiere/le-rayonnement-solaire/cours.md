@@ -69,6 +69,17 @@ Le Soleil perd environ $4{,}3 \times 10^9\ \mathrm{kg}$ de masse chaque seconde.
 
 <mark>Le Soleil brille par fusion nucléaire</mark> : dans son cœur, des noyaux d'hydrogène fusionnent en hélium, et une petite partie de la masse devient énergie. Il perd des milliards de kilogrammes par seconde, mais sa masse est si grande qu'il peut continuer ainsi pendant des milliards d'années.
 
+## Document : le Soleil vu par SDO
+
+<figure class="document">
+<a href="/documents/physique/ens-scientifique-premiere/le-rayonnement-solaire-1.webp"><img src="/documents/physique/ens-scientifique-premiere/le-rayonnement-solaire-1.webp" width="960" height="960" alt="Image du Soleil en fausses couleurs violettes et dorées : un disque couvert de boucles lumineuses et de zones plus sombres." loading="lazy" decoding="async"></a>
+<figcaption><strong>Le Soleil photographié par le satellite Solar Dynamics Observatory (NASA), en ultraviolet extrême.</strong> Les couleurs sont ajoutées : l'œil ne voit pas ce rayonnement. <span class="credit">NASA / SDO. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:This_image_shows_a_combination_of_light_in_wavelengths_of_131_and_171_Angstroms.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Le satellite **SDO** observe le Soleil dans des longueurs d'onde invisibles à l'œil, ici l'ultraviolet extrême. On y voit l'atmosphère du Soleil, à plus d'un million de degrés, avec des boucles de matière qui suivent les lignes du champ magnétique.
+
+**Ce qu'il faut comprendre.** Le Soleil n'émet pas seulement de la lumière visible : son rayonnement couvre l'**infrarouge**, le **visible** et l'**ultraviolet**. Pour un corps chaud, la longueur d'onde du maximum d'émission dépend de la température (loi de Wien) : pour la surface du Soleil, environ 5 800 K, ce maximum se situe dans le visible. Les images dans d'autres longueurs d'onde révèlent ce que nos yeux ne voient pas.
+
 ## Les pièges
 
 - Pas de combustion dans le Soleil : c'est de la fusion.

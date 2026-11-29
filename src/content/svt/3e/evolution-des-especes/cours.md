@@ -47,6 +47,11 @@ Les **fossiles** sont des restes ou des traces d'êtres vivants conservés dans 
 
 En 1861, en Allemagne, on découvre dans un calcaire vieux d'environ 150 millions d'années le fossile d'un animal de la taille d'un pigeon. Il a des **plumes** et des ailes, comme un oiseau. Mais il a aussi des **dents**, des **griffes** au bout des ailes et une **longue queue osseuse**, comme un petit dinosaure.
 
+<figure class="document">
+<a href="/documents/svt/3e/evolution-des-especes-1.webp"><img src="/documents/svt/3e/evolution-des-especes-1.webp" width="740" height="1000" alt="Fossile gris clair dans une dalle de calcaire : un squelette d&#x27;animal aux ailes déployées, avec des empreintes de plumes, une longue queue et la tête renversée en arrière." loading="lazy" decoding="async"></a>
+<figcaption><strong>Le spécimen de Berlin de l'Archéoptéryx, découvert en 1874 ou 1875 en Bavière.</strong> Musée d'histoire naturelle de Berlin. On distingue nettement les plumes des ailes et de la queue. <span class="credit">Photographie : H. Raab, musée d'histoire naturelle de Berlin. <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="license noopener">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Archaeopteryx_lithographica_(Berlin_specimen).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : l'Archéoptéryx réunit des caractères de deux groupes. C'est une preuve que les **oiseaux descendent de dinosaures**. Il a été découvert deux ans seulement après la parution du livre de Darwin, et a servi d'argument en faveur de l'évolution.
 
 ## Comment les espèces changent

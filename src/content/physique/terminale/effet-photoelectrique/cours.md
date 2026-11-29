@@ -99,6 +99,17 @@ Augmenter l'intensité, c'est envoyer plus de photons, pas des photons plus éne
 
 Le photon est une pièce unique, glissée une par une dans le distributeur : <mark>s'il n'a pas la valeur suffisante, en envoyer mille ne change rien</mark>. C'est ce qu'Einstein a proposé en 1905, et c'est ce qui lui a valu le prix Nobel.
 
+## Document : Albert Einstein en 1921
+
+<figure class="document">
+<a href="/documents/physique/terminale/effet-photoelectrique-1.webp"><img src="/documents/physique/terminale/effet-photoelectrique-1.webp" width="692" height="1000" alt="Photographie sépia d&#x27;Albert Einstein, la quarantaine, aux cheveux bouclés et à la moustache, en costume trois-pièces, accoudé devant un tableau noir." loading="lazy" decoding="async"></a>
+<figcaption><strong>Albert Einstein en 1921, l'année de son prix Nobel, photographie de Ferdinand Schmutzer.</strong> <span class="credit">Ferdinand Schmutzer. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Einstein_1921_by_F_Schmutzer_-_restoration_(cropped).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document.** Ce portrait date de 1921, année pour laquelle Einstein reçoit le **prix Nobel de physique**. Contrairement à une idée répandue, ce n'est pas pour la relativité, mais pour son explication de l'**effet photoélectrique**, publiée en 1905.
+
+**Ce qu'il faut comprendre.** Einstein propose que la lumière transporte son énergie par paquets, les **photons**, d'énergie $E = h\nu$. Un photon ne peut arracher un électron au métal que si son énergie dépasse le **travail d'extraction** : c'est pour cela que la fréquence compte, et pas l'intensité. Cette idée, d'abord accueillie avec méfiance, est l'une des bases de la **physique quantique**.
+
 ## Les pièges
 
 - L'intensité lumineuse joue sur le **nombre** d'électrons, la fréquence sur leur **énergie**.

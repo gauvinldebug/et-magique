@@ -72,6 +72,11 @@ L'ibuprofène et l'aspirine bloquent la fabrication des prostaglandines : ils r�
 
 En 1882, Élie Metchnikoff observe au microscope des larves d'étoile de mer, transparentes. Il y plante une petite épine de rosier. Le lendemain, l'épine est entourée d'une masse de cellules mobiles, venues de tout le corps de la larve.
 
+<figure class="document">
+<a href="/documents/svt/premiere/immunite-innee-1.webp"><img src="/documents/svt/premiere/immunite-innee-1.webp" width="960" height="689" alt="Photographie en noir et blanc : un homme âgé à barbe blanche, assis à une table de laboratoire, devant un microscope et de la verrerie." loading="lazy" decoding="async"></a>
+<figcaption><strong>Élie Metchnikoff dans son laboratoire de l'Institut Pasteur, en 1913.</strong> Photographie de l'agence Rol. <span class="credit">Agence Rol (Gallica, BnF). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Professeur_Metchnikoff,_portrait_du_scientifique_dans_un_laboratoire_de_recherche.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : l'organisme réagit à un corps étranger en y attirant des cellules qui l'entourent et tentent de l'englober. Metchnikoff nomme ce mécanisme la **phagocytose**, ce qui lui vaut le prix Nobel en 1908.
 
 ## Retour au problème

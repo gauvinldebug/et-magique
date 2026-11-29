@@ -65,6 +65,11 @@ Quand une grande partie de la population est vaccinée, le microbe ne circule pl
 
 En 1796, le médecin anglais Edward Jenner remarque que les fermières qui ont attrapé la **vaccine** (une maladie bénigne de la vache) ne contractent pas la variole, maladie souvent mortelle. Il prélève du liquide dans une pustule de vaccine et l'introduit dans le bras d'un garçon de huit ans, James Phipps. Quelques semaines plus tard, il l'expose à la variole : l'enfant ne tombe pas malade.
 
+<figure class="document">
+<a href="/documents/svt/3e/immunite-et-vaccination-1.webp"><img src="/documents/svt/3e/immunite-et-vaccination-1.webp" width="960" height="634" alt="Tableau : dans une pièce de ferme, un médecin en habit du XVIIIe siècle tient le bras nu d&#x27;un jeune garçon, qu&#x27;une femme tient par les épaules." loading="lazy" decoding="async"></a>
+<figcaption><strong>Edward Jenner vaccine le jeune James Phipps le 14 mai 1796, tableau d'Ernest Board, vers 1910.</strong> Wellcome Collection, Londres. La scène a été peinte plus d'un siècle après les faits. <span class="credit">Ernest Board, Wellcome Collection. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Jenner_phipps_01_(cropped).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : un premier contact avec un microbe proche et inoffensif prépare le corps à se défendre. Le mot « vaccin » vient de « vacca », la vache en latin. Un siècle plus tard, Louis Pasteur généralise le principe et met au point en 1885 un vaccin contre la rage.
 
 ## Les antibiotiques

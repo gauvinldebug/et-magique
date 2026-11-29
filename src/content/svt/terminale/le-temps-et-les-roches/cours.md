@@ -75,6 +75,11 @@ $$
 
 En 1788, le géologue écossais James Hutton emmène deux amis en bateau jusqu'à Siccar Point, une falaise de la côte est de l'Écosse. On y voit des couches de grès presque verticales, tranchées net, et recouvertes de couches de grès rouge presque horizontales.
 
+<figure class="document">
+<a href="/documents/svt/terminale/le-temps-et-les-roches-1.webp"><img src="/documents/svt/terminale/le-temps-et-les-roches-1.webp" width="960" height="720" alt="Photographie d&#x27;une falaise au bord de la mer : en bas, des couches de roche grise redressées presque à la verticale ; au-dessus, des couches de grès rouge presque horizontales." loading="lazy" decoding="async"></a>
+<figcaption><strong>La discordance de Siccar Point (Écosse), décrite par James Hutton en 1788.</strong> <span class="credit">Photographie : Lysippos. <a href="https://creativecommons.org/licenses/by/3.0" target="_blank" rel="license noopener">CC BY 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Hutton%27s_unconformity_siccar_point.JPG" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : les couches du bas se sont déposées à plat, puis ont été basculées par une formation de montagne, puis érodées jusqu'à former une surface plane. Ensuite seulement, de nouvelles couches se sont déposées dessus. Cela demande un temps immense. L'un des compagnons de Hutton écrira que « l'esprit semblait pris de vertige à regarder si loin dans l'abîme du temps ».
 
 ## Retour au problème

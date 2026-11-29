@@ -59,6 +59,11 @@ Chaque roche donne un paysage différent, car elle ne résiste pas de la même f
 
 Aux États-Unis, le fleuve Colorado coule au fond d'une gorge longue d'environ 450 km et profonde de plus de 1 500 m. Sur les parois, on voit des dizaines de couches de roches de couleurs différentes, empilées comme les pages d'un livre. Le fleuve a creusé cette gorge en quelques millions d'années.
 
+<figure class="document">
+<a href="/documents/svt/5e/roches-et-paysages-1.webp"><img src="/documents/svt/5e/roches-et-paysages-1.webp" width="960" height="651" alt="Photographie ancienne en noir et blanc : les falaises en gradins du Grand Canyon, formées de couches de roches empilées, et la vallée profonde au centre." loading="lazy" decoding="async"></a>
+<figcaption><strong>Le Grand Canyon (Arizona, États-Unis), vu depuis le rebord sud.</strong> Les couches horizontales empilées sont visibles sur toute la hauteur des falaises. <span class="credit">Parc national du Grand Canyon (NPS). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:01227_Grand_Canyon_Village_Viewpoints_(7945617404).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : l'érosion par l'eau, même lente, sculpte des paysages gigantesques quand elle agit pendant des millions d'années. Les couches visibles sur les parois sont des roches sédimentaires : chacune raconte un ancien milieu (mer, désert, delta). Plus une couche est basse, plus elle est ancienne.
 
 ## L'humain et les paysages
