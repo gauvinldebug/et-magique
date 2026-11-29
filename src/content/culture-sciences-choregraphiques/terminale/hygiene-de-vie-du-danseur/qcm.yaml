@@ -1,0 +1,37 @@
+questions:
+- question: 'Un adolescent a besoin en moyenne de :'
+  choix:
+  - 8 à 10 heures de sommeil
+  - 4 heures de sommeil
+  - 12 à 14 heures
+  - aucune règle
+  bonne: 0
+  explication: Le sommeil répare et consolide.
+  revoir: cours
+- question: 'Le principal carburant du muscle pendant l''effort est :'
+  choix:
+  - les glucides
+  - les fibres
+  - l'eau
+  - les vitamines
+  bonne: 0
+  explication: Féculents, fruits.
+  revoir: cours
+- question: 'Il faut boire :'
+  choix:
+  - régulièrement, avant d'avoir soif
+  - seulement à la fin du cours
+  - seulement quand on a très soif
+  - jamais pendant le cours
+  bonne: 0
+  explication: La déshydratation réduit la performance.
+  revoir: cours
+- question: 'Un signe d''alerte de trouble alimentaire :'
+  choix:
+  - des repas sautés et une peur de grossir
+  - un bon appétit
+  - une bonne récupération
+  - un sommeil régulier
+  bonne: 0
+  explication: Il faut en parler et se faire aider.
+  revoir: cours

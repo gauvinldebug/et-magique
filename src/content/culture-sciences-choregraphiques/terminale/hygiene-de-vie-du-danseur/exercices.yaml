@@ -1,0 +1,73 @@
+exercices:
+- titre: Le bon nutriment
+  difficulte: 1
+  type: application
+  enonce: 'Quel nutriment pour : a) fournir l''énergie d''un long cours ; b) réparer les muscles ; c) renforcer les os ?'
+  indice: Glucides, protéines, calcium.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Glucides.
+  - type: methode
+    titre: b
+    texte: Protéines.
+  - type: methode
+    titre: c
+    texte: Calcium et vitamine D.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Glucides, protéines, calcium et vitamine D.</mark>
+- titre: Sommeil et apprentissage
+  difficulte: 2
+  type: methode
+  enonce: Explique pourquoi une bonne nuit de sommeil aide à mémoriser une nouvelle chorégraphie.
+  indice: Consolidation.
+  etapes:
+  - type: methode
+    titre: Mécanisme
+    texte: Pendant le sommeil, le cerveau consolide les apprentissages moteurs de la journée.
+  - type: methode
+    titre: Effet
+    texte: Le lendemain, l'enchaînement est mieux mémorisé et plus fluide.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le sommeil fait partie de l'apprentissage.</mark>
+- titre: Analyser une journée
+  difficulte: 2
+  type: application
+  enonce: Un élève se lève à 7 h sans petit-déjeuner, mange un sandwich à 11 h 30, danse de 13 h à 19 h sans boire ni manger, se couche à 1 h. Relève trois erreurs et propose des corrections.
+  indice: Repas, hydratation, sommeil.
+  etapes:
+  - type: methode
+    titre: Repas
+    texte: 'Pas de petit-déjeuner et aucune collation : ajouter un petit-déjeuner et une collation vers 16 h.'
+  - type: methode
+    titre: Hydratation
+    texte: 'Six heures sans boire : avoir une gourde et boire régulièrement.'
+  - type: methode
+    titre: Sommeil
+    texte: 'Six heures seulement : se coucher vers 22 h 30 pour dormir 8 à 9 heures.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Manger, boire et dormir suffisamment.</mark>
+- titre: Prévenir les troubles alimentaires
+  difficulte: 3
+  type: bac
+  enonce: Pourquoi le milieu de la danse expose-t-il aux troubles du comportement alimentaire ? Propose trois actions de prévention pour une école de danse.
+  indice: Normes, regard, accompagnement.
+  etapes:
+  - type: methode
+    titre: Causes
+    texte: Idéal de minceur, miroir, comparaison, remarques sur le poids, sélection, perfectionnisme.
+  - type: methode
+    titre: Action 1
+    texte: Interdire les remarques sur le poids et valoriser la santé et la force.
+  - type: methode
+    titre: Action 2
+    texte: Informer sur les besoins énergétiques et proposer un suivi diététique.
+  - type: methode
+    titre: Action 3
+    texte: Former les professeurs à repérer les signes et orienter vers des soignants.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Changer le regard sur le corps et accompagner les élèves.</mark>

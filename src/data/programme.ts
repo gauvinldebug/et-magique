@@ -1696,5 +1696,18 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'muscles-et-contractions', titre: 'Les muscles : moteurs et freins du mouvement' },
       { slug: 'sens-equilibre-et-schema-corporel', titre: 'Sentir, équilibrer, contrôler son mouvement' },
     ],
+    terminale: [
+      { slug: 'danse-et-monde-contemporain', titre: 'Danser le monde d\'aujourd\'hui' },
+      { slug: 'danse-autres-arts-et-technologies', titre: 'La danse en dialogue avec les autres arts et le numérique' },
+      { slug: 'corps-representations-et-discours', titre: 'Quels corps sur scène ? Normes, genres, différences' },
+      { slug: 'analyser-argumenter-capter', titre: 'De l\'œuvre à l\'argumentation, de la composition à la captation' },
+      { slug: 'choregraphes-et-compositeurs', titre: 'Chorégraphes et compositeurs : créer ensemble' },
+      { slug: 'methodologie-entrainement-danse', titre: 'S\'entraîner intelligemment' },
+      { slug: 'composantes-de-la-performance', titre: 'Ce qui fait un grand danseur' },
+      { slug: 'pratiques-somatiques', titre: 'Les pratiques somatiques : sentir pour mieux bouger' },
+      { slug: 'traumatologie-du-danseur', titre: 'Blessures du danseur : comprendre et prévenir' },
+      { slug: 'hygiene-de-vie-du-danseur', titre: 'Bien vivre pour bien danser' },
+      { slug: 'anxiete-et-performance', titre: 'Le trac : comprendre l\'anxiété pour mieux danser' },
+    ],
   },
 };

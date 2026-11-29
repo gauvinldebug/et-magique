@@ -1,0 +1,37 @@
+questions:
+- question: 'Une fracture de fatigue est due :'
+  choix:
+  - à des contraintes répétées sur l'os
+  - à un choc unique très violent
+  - à une infection
+  - au froid uniquement
+  bonne: 0
+  explication: Fréquente aux métatarses chez le danseur.
+  revoir: cours
+- question: 'Le protocole GREC signifie :'
+  choix:
+  - glace, repos, élévation, compression
+  - gymnastique, répétition, étirement, course
+  - glace, relevé, échauffement, contraction
+  - garder, reprendre, essayer, continuer
+  bonne: 0
+  explication: Premiers soins des blessures aiguës.
+  revoir: cours
+- question: 'Parmi les facteurs extrinsèques :'
+  choix:
+  - un sol trop dur
+  - l'hyperlaxité
+  - la croissance
+  - la morphologie du pied
+  bonne: 0
+  explication: Lié à l'environnement.
+  revoir: cours
+- question: 'Le déficit énergétique augmente le risque de :'
+  choix:
+  - fractures de fatigue
+  - meilleures performances
+  - croissance plus rapide
+  - souplesse
+  bonne: 0
+  explication: Il fragilise les os.
+  revoir: cours

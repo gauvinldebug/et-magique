@@ -1,0 +1,76 @@
+exercices:
+- titre: Classer les composantes
+  difficulte: 1
+  type: application
+  enonce: 'Classe : musicalité, endurance, concentration, souplesse, présence, coordination.'
+  indice: Physique, coordination, artistique, mental.
+  etapes:
+  - type: methode
+    titre: Physique
+    texte: Endurance, souplesse.
+  - type: methode
+    titre: Coordination
+    texte: Coordination.
+  - type: methode
+    titre: Artistique
+    texte: Musicalité, présence.
+  - type: methode
+    titre: Mental
+    texte: Concentration.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre familles de composantes.</mark>
+- titre: Choisir une méthode
+  difficulte: 2
+  type: methode
+  enonce: 'Quelle méthode pour : a) améliorer la hauteur des sauts ; b) gagner en amplitude d''écart ; c) tenir une pièce de 50 minutes sans être épuisé ?'
+  indice: Pliométrie, étirements, aérobie.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Pliométrie progressive et renforcement des mollets et cuisses.
+  - type: methode
+    titre: b
+    texte: Étirements statiques et contracter-relâcher, après l'effort.
+  - type: methode
+    titre: c
+    texte: 'Endurance aérobie : vélo, natation, enchaînements longs.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une méthode adaptée à chaque objectif.</mark>
+- titre: L'imagerie mentale
+  difficulte: 2
+  type: application
+  enonce: Explique comment l'imagerie mentale peut aider un danseur blessé qui ne peut pas répéter.
+  indice: Se représenter le mouvement.
+  etapes:
+  - type: methode
+    titre: Principe
+    texte: Se représenter mentalement l'enchaînement, avec ses sensations.
+  - type: methode
+    titre: Effet
+    texte: Elle active des zones du cerveau proches de celles du mouvement réel et entretient la mémoire de la chorégraphie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle permet de garder le lien avec la danse pendant la blessure.</mark>
+- titre: Diagnostic et programme
+  difficulte: 3
+  type: bac
+  enonce: Une danseuse a une excellente technique mais manque de présence et s'essouffle en fin de pièce. Propose un programme d'amélioration de six semaines.
+  indice: Artistique et endurance.
+  etapes:
+  - type: methode
+    titre: Endurance
+    texte: Deux séances d'endurance aérobie par semaine, filages complets de la pièce.
+  - type: methode
+    titre: Présence
+    texte: Travail du regard, improvisations sur l'intention, retours vidéo.
+  - type: methode
+    titre: Musicalité
+    texte: Écoute de la musique, travail des accents et du phrasé.
+  - type: methode
+    titre: Mental
+    texte: Imagerie mentale, confiance, routine avant passage.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Compléter la technique par l'endurance et l'engagement artistique.</mark>

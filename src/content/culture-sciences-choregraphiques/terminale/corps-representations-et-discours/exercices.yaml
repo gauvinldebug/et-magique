@@ -1,0 +1,61 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Ballets Trockadero, Candoco, Gardenia, Disabled Theater ; à : artistes âgés transgenres, hommes sur pointes, compagnie inclusive, acteurs en situation de handicap mental.'
+  indice: Quatre œuvres ou compagnies.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Trockadero : hommes sur pointes ; Candoco : compagnie inclusive ; Gardenia : artistes âgés transgenres ; Disabled Theater : acteurs en situation de handicap mental.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre associations.</mark>
+- titre: Les rôles de genre
+  difficulte: 2
+  type: methode
+  enonce: Décris les rôles masculins et féminins dans le ballet romantique, puis donne un exemple d'œuvre qui les renverse.
+  indice: Ballerine, porteur.
+  etapes:
+  - type: methode
+    titre: Romantique
+    texte: La femme est légère, immatérielle, sur pointes ; l'homme porte et met en valeur.
+  - type: methode
+    titre: Renversement
+    texte: 'Le Lac des cygnes de Matthew Bourne : des cygnes masculins puissants.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Des rôles figés que la création contemporaine renverse.</mark>
+- titre: La métaphore de Mallarmé
+  difficulte: 2
+  type: application
+  enonce: 'Explique la formule de Mallarmé : la danseuse « n''est pas une femme qui danse ».'
+  indice: Écriture, image.
+  etapes:
+  - type: methode
+    titre: Sens
+    texte: 'La danseuse ne se montre pas comme une personne réelle : par ses mouvements, elle dessine des images, des idées.'
+  - type: methode
+    titre: Portée
+    texte: La danse est une écriture corporelle, un langage poétique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour Mallarmé, la danseuse est une métaphore en mouvement.</mark>
+- titre: Analyser une œuvre inclusive
+  difficulte: 3
+  type: bac
+  enonce: À partir de Disabled Theater de Jérôme Bel, montre comment une œuvre peut interroger le regard du spectateur sur le handicap. Indique une critique possible.
+  indice: Dispositif, effet, critique.
+  etapes:
+  - type: methode
+    titre: Dispositif
+    texte: Les interprètes se présentent, disent leur handicap, puis dansent un solo de leur choix.
+  - type: methode
+    titre: Effet
+    texte: Le public passe de la gêne à la reconnaissance d'artistes singuliers ; il prend conscience de son propre regard.
+  - type: methode
+    titre: Critique
+    texte: Certains ont reproché à la pièce d'exposer les interprètes plutôt que de les laisser créer.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>L'œuvre rend visible le regard du spectateur, au risque de l'ambiguïté.</mark>

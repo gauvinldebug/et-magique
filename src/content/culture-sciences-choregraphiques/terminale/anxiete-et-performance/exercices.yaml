@@ -1,0 +1,64 @@
+exercices:
+- titre: Cognitive ou somatique ?
+  difficulte: 1
+  type: application
+  enonce: 'Classe : cœur qui bat vite, « je vais tout oublier », mains moites, « le jury va me trouver nul », jambes qui tremblent.'
+  indice: Pensées ou corps.
+  etapes:
+  - type: methode
+    titre: Cognitive
+    texte: « Je vais tout oublier », « le jury va me trouver nul ».
+  - type: methode
+    titre: Somatique
+    texte: Cœur rapide, mains moites, jambes qui tremblent.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux manifestations cognitives, trois somatiques.</mark>
+- titre: La courbe en U inversé
+  difficulte: 2
+  type: methode
+  enonce: Explique pourquoi un danseur trop détendu peut aussi rater son passage.
+  indice: Activation trop faible.
+  etapes:
+  - type: methode
+    titre: Principe
+    texte: La performance est maximale à un niveau d'activation modéré.
+  - type: methode
+    titre: Trop faible
+    texte: Manque d'énergie, de précision et de présence scénique.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Un peu de trac est utile : il mobilise l''attention et l''énergie.</mark>'
+- titre: Reformuler un objectif
+  difficulte: 2
+  type: application
+  enonce: 'Transforme ces objectifs en objectifs d''action : a) « ne pas rater mes tours » ; b) « être la meilleure ».'
+  indice: Se concentrer sur ce qu'on fait.
+  etapes:
+  - type: methode
+    titre: a
+    texte: « Garder mon axe et fixer mon regard à chaque tour. »
+  - type: methode
+    titre: b
+    texte: « Danser avec toute mon énergie jusqu'à la dernière note. »
+  - type: conc
+    titre: Réponse
+    texte: <mark>Des objectifs centrés sur l'action, que l'on contrôle.</mark>
+- titre: Plan de préparation mentale
+  difficulte: 3
+  type: bac
+  enonce: Propose un plan de préparation mentale pour un élève qui doit présenter un solo à l'épreuve du bac, en distinguant avant, pendant et après.
+  indice: Trois temps.
+  etapes:
+  - type: methode
+    titre: Avant
+    texte: Filages réguliers devant un public, imagerie mentale, routine d'échauffement, cohérence cardiaque, sommeil.
+  - type: methode
+    titre: Pendant
+    texte: Respiration, attention sur la musique et l'intention, dialogue intérieur encourageant.
+  - type: methode
+    titre: Après
+    texte: Analyse bienveillante des réussites et des points à travailler, récupération.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le trac se prépare comme une composante de la performance.</mark>

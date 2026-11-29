@@ -1,0 +1,61 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Hofesh Shechter, Akram Khan, Germaine Acogny, Boris Charmatz ; à : École des Sables, Xenos, musée de la danse, Political Mother.'
+  indice: Quatre artistes, quatre repères.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Shechter : Political Mother ; Khan : Xenos ; Acogny : École des Sables ; Charmatz : musée de la danse.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre associations.</mark>
+- titre: Danser dans la rue
+  difficulte: 2
+  type: methode
+  enonce: Donne deux intérêts et une difficulté d'une danse dans l'espace public.
+  indice: Public, lieu, conditions.
+  etapes:
+  - type: methode
+    titre: Intérêt 1
+    texte: Toucher des passants qui ne vont pas au théâtre.
+  - type: methode
+    titre: Intérêt 2
+    texte: Révéler la ville autrement, transformer le regard sur un lieu quotidien.
+  - type: methode
+    titre: Difficulté
+    texte: Sol, météo, bruit, attention dispersée du public, sécurité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Élargir le public et révéler l'espace, malgré des conditions difficiles.</mark>
+- titre: Analyser un engagement
+  difficulte: 2
+  type: application
+  enonce: Dans Xenos, Akram Khan part du kathak, qui se défait au fil de la pièce. Que peut signifier ce choix ?
+  indice: Identité, guerre, perte.
+  etapes:
+  - type: methode
+    titre: Point de départ
+    texte: Le kathak représente la culture d'origine du soldat.
+  - type: methode
+    titre: Transformation
+    texte: Sa désagrégation traduit la perte d'identité et la destruction par la guerre.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La technique elle-même raconte ce que la guerre fait aux corps et aux cultures.</mark>
+- titre: Dissertation courte
+  difficulte: 3
+  type: bac
+  enonce: « La danse d'aujourd'hui doit-elle s'engager ? » Propose un plan en deux parties avec un exemple par partie.
+  indice: Pour, puis nuance.
+  etapes:
+  - type: methode
+    titre: Partie 1
+    texte: 'Oui, la danse a un pouvoir de témoignage : Political Mother de Shechter fait éprouver la manipulation des foules.'
+  - type: methode
+    titre: Partie 2
+    texte: 'Mais l''engagement n''est pas une obligation : l''abstraction de Cunningham ou la recherche formelle ouvrent aussi le regard, et toute œuvre dit quelque chose de son temps.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La danse peut s'engager, mais sa force vient de ses choix artistiques, pas d'un devoir.</mark>

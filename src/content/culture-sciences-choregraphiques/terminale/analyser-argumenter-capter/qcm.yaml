@@ -1,0 +1,37 @@
+questions:
+- question: 'Un paragraphe argumenté suit l''ordre :'
+  choix:
+  - idée, exemple, analyse, lien
+  - exemple, exemple, exemple
+  - conclusion, introduction, idée
+  - résumé de l'œuvre seulement
+  bonne: 0
+  explication: La démonstration appliquée à la danse.
+  revoir: cours
+- question: 'Comparer deux œuvres suppose :'
+  choix:
+  - des critères communs
+  - de les décrire séparément
+  - de choisir la meilleure
+  - d'éviter les dates
+  bonne: 0
+  explication: Ressemblances, différences, portée.
+  revoir: cours
+- question: 'Une vue zénithale est filmée :'
+  choix:
+  - du dessus
+  - de dessous
+  - de profil
+  - de face
+  bonne: 0
+  explication: Le corps paraît plaqué au sol.
+  revoir: cours
+- question: 'Justifier un choix de captation, c''est :'
+  choix:
+  - expliquer l'effet recherché
+  - dire que c'est plus beau
+  - citer le matériel utilisé
+  - donner la durée du film
+  bonne: 0
+  explication: Chaque choix sert l'intention.
+  revoir: cours
