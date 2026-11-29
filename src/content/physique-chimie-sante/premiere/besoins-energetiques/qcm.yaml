@@ -1,0 +1,28 @@
+questions:
+- question: La perte de chaleur par la sueur se fait par…
+  choix:
+  - évaporation
+  - conduction
+  - rayonnement
+  - combustion
+  bonne: 0
+  explication: Changement d'état endothermique.
+  revoir: cours
+- question: Le rendement d'un muscle est d'environ…
+  choix:
+  - 20 à 25 %
+  - 90 %
+  - 100 %
+  - 1 %
+  bonne: 0
+  explication: L'essentiel part en chaleur.
+  revoir: cours
+- question: Une transformation exothermique…
+  choix:
+  - libère de l'énergie thermique
+  - absorbe de l'énergie thermique
+  - ne change rien
+  - refroidit le milieu
+  bonne: 0
+  explication: 'Exemple : la combustion.'
+  revoir: cours

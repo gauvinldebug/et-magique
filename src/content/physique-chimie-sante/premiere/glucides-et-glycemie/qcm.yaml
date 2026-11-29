@@ -1,0 +1,28 @@
+questions:
+- question: Le glycogène est…
+  choix:
+  - un polymère du glucose
+  - une hormone
+  - une enzyme
+  - un acide gras
+  bonne: 0
+  explication: Réserve de glucose.
+  revoir: cours
+- question: L'hormone qui fait baisser la glycémie est…
+  choix:
+  - l'insuline
+  - le glucagon
+  - l'adrénaline
+  - la lactase
+  bonne: 0
+  explication: Sécrétée après un repas.
+  revoir: cours
+- question: L'amidon est un glucide…
+  choix:
+  - complexe
+  - simple
+  - non glucidique
+  - azoté
+  bonne: 0
+  explication: Polyholoside.
+  revoir: cours

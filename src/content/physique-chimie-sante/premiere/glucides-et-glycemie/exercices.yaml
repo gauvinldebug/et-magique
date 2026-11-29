@@ -1,0 +1,25 @@
+exercices:
+- titre: Écrire une hydrolyse
+  difficulte: 1
+  type: application
+  enonce: Écris l'équation de l'hydrolyse du maltose C₁₂H₂₂O₁₁ en glucose.
+  indice: Une molécule d'eau.
+  etapes:
+  - type: methode
+    titre: Équation
+    texte: C₁₂H₂₂O₁₁ + H₂O → 2 C₆H₁₂O₆.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le maltose donne deux molécules de glucose.</mark>
+- titre: Interpréter un suivi
+  difficulte: 2
+  type: methode
+  enonce: Avec l'amylase, l'eau iodée ne se colore plus au bout de 6 min à 37 °C, et toujours en bleu-noir après 30 min à 80 °C. Explique.
+  indice: Effet de la température sur l'enzyme.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: À 37 °C l'amylase hydrolyse vite l'amidon ; à 80 °C elle est dénaturée, l'amidon reste.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'hydrolyse enzymatique est rapide à la température du corps et bloquée par une forte chaleur.</mark>

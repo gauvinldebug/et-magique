@@ -1163,6 +1163,10 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'molecules-organiques', titre: 'Comment décrire les molécules organiques ?' },
       { slug: 'molecules-du-vivant', titre: 'Quelle est la structure des molécules d\'intérêt biologique ?' },
       { slug: 'eau-et-solubilite', titre: 'Comment la structure de l\'eau explique-t-elle ses propriétés ?' },
+      { slug: 'besoins-energetiques', titre: 'Quels sont les besoins énergétiques de l\'être humain ?' },
+      { slug: 'energie-des-aliments', titre: 'Comment les aliments fournissent-ils de l\'énergie au corps ?' },
+      { slug: 'glucides-et-glycemie', titre: 'Comment les glucides sont-ils stockés et transformés dans l\'organisme ?' },
+      { slug: 'eau-sols-et-ressources', titre: 'Comment gérer de façon responsable l\'eau et les sols ?' },
     ],
   },
 };

@@ -1,0 +1,28 @@
+questions:
+- question: La limite des nitrates dans l'eau potable est…
+  choix:
+  - 50 mg/L
+  - 500 mg/L
+  - 5 g/L
+  - 0 mg/L
+  bonne: 0
+  explication: Valeur réglementaire.
+  revoir: cours
+- question: Le complexe argilo-humique retient…
+  choix:
+  - les cations
+  - les anions nitrate
+  - le dioxygène
+  - les pesticides seulement
+  bonne: 0
+  explication: Il est chargé négativement.
+  revoir: cours
+- question: Un fongicide agit contre…
+  choix:
+  - les champignons
+  - les insectes
+  - les mauvaises herbes
+  - les bactéries de l'eau
+  bonne: 0
+  explication: Mildiou, oïdium.
+  revoir: cours

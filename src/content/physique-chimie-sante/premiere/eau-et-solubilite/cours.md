@@ -11,6 +11,7 @@ pdf:
   cours: /pdf/physique-chimie-sante/premiere/eau-et-solubilite-cours.pdf
   fiche: /pdf/physique-chimie-sante/premiere/eau-et-solubilite-fiche.pdf
   exercices: /pdf/physique-chimie-sante/premiere/eau-et-solubilite-exercices.pdf
+suivant: besoins-energetiques
 ---
 
 ## Ce que tu vas comprendre
