@@ -69,6 +69,18 @@ On coupe en deux environ $\log_2 n$ fois, et à chaque niveau, les fusions trait
 
 Chercher une valeur dans un tableau trié, c'est aussi diviser pour régner : on compare au milieu et on ne garde qu'une moitié. Ici, il n'y a rien à combiner.
 
+
+## Exemple guidé
+
+Déroule `tri_fusion([5, 2, 8, 1, 9, 3])`.
+
+1. **Diviser** : $[5, 2, 8]$ et $[1, 9, 3]$.
+2. **Encore** : $[5, 2, 8]$ donne $[5]$ et $[2, 8]$ ; $[2, 8]$ donne $[2]$ et $[8]$, fusionnés en $[2, 8]$.
+3. **Combiner à gauche** : `fusion([5], [2, 8])` donne $[2, 5, 8]$.
+4. **À droite** : $[1]$ et $[9, 3]$ ; $[9, 3]$ devient $[3, 9]$, puis `fusion([1], [3, 9])` donne $[1, 3, 9]$.
+5. **Dernière fusion** : `fusion([2, 5, 8], [1, 3, 9])` compare les têtes une à une : 1, 2, 3, 5, 8, puis on ajoute le reste, 9.
+6. **Conclusion** : <mark>on obtient $[1, 2, 3, 5, 8, 9]$</mark>. Chaque fusion ne compare que les têtes des deux listes, parce qu'elles sont déjà triées.
+
 ## Les pièges
 
 - Oublier le cas de base (liste de taille 0 ou 1) : la récursion ne s'arrête pas.

@@ -59,6 +59,16 @@ Pour le motif `CGAT` :
 
 <mark>Plus le motif est long et l'alphabet varié, plus les sauts sont grands</mark> : on lit souvent moins d'une lettre sur deux du texte.
 
+
+## Exemple guidé
+
+Cherche le motif `CGAT` dans le texte `ACGTTCGATC` avec Horspool (positions numérotées à partir de 0).
+
+1. **Position 0** : sous le motif, `ACGT`. On compare de droite à gauche : `T` = `T`, puis `G` ≠ `A`. Échec. La lettre du texte sous la dernière case est `T` : décalage 4.
+2. **Position 4** : sous le motif, `TCGA`. Dernière case : `A` ≠ `T`. Échec. La lettre sous la dernière case est `A` : décalage 1.
+3. **Position 5** : sous le motif, `CGAT`. Les quatre lettres correspondent.
+4. **Conclusion** : <mark>le motif est trouvé en position 5, après seulement 3 alignements</mark>, contre 6 pour la méthode naïve qui avance case par case.
+
 ## Les pièges
 
 - Comparer de gauche à droite dans Boyer-Moore : la règle des décalages ne marche plus.

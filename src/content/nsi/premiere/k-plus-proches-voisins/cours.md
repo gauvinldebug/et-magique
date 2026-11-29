@@ -66,6 +66,23 @@ def knn(donnees, nouveau, k):
 
 <mark>Cet algorithme ne construit aucune règle : il compare simplement aux exemples.</mark> C'est une méthode d'**apprentissage automatique** : plus les exemples sont nombreux et fiables, meilleures sont les prédictions.
 
+
+## Exemple guidé
+
+On connaît cinq chiens (taille en cm, poids en kg) : $(40, 10)$ beagle, $(42, 13)$ beagle, $(47, 16)$ cocker, $(55, 25)$ labrador, $(58, 30)$ labrador. Le nouveau chien mesure 45 cm et pèse 14 kg. On prend $k = 3$.
+
+1. **Distances** au point $(45, 14)$ : beagle $(40, 10)$ : $\sqrt{25 + 16} \approx 6{,}4$ ; beagle $(42, 13)$ : $\sqrt{9 + 1} \approx 3{,}2$ ; cocker : $\sqrt{4 + 4} \approx 2{,}8$ ; labradors : environ $14{,}9$ et $20{,}6$.
+2. **Les 3 plus proches** : le cocker ($2{,}8$), puis les deux beagles ($3{,}2$ et $6{,}4$).
+3. **Vote** : deux beagles contre un cocker.
+4. **Conclusion** : <mark>le nouveau chien est classé beagle</mark>. Avec $k = 1$, il aurait été classé cocker : le choix de $k$ compte.
+
+```python
+chiens = [((40, 10), "beagle"), ((42, 13), "beagle"), ((47, 16), "cocker"),
+          ((55, 25), "labrador"), ((58, 30), "labrador")]
+knn(chiens, (45, 14), 3)   # 'beagle'
+knn(chiens, (45, 14), 1)   # 'cocker'
+```
+
 ## Les pièges
 
 - Caractéristiques d'échelles très différentes (centimètres et kilogrammes) : la plus grande écrase l'autre. On les ramène à des échelles comparables.

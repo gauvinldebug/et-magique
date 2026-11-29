@@ -66,6 +66,25 @@ Pour $n = 1\,000$, on fait une vingtaine d'appels au lieu de mille multiplicatio
 
 Pour montrer qu'une fonction récursive termine, on trouve une quantité entière positive qui **diminue strictement** à chaque appel (ici $n$) : elle finit forcément par atteindre le cas de base.
 
+
+## Exemple guidé
+
+Écris une fonction récursive qui calcule la somme des chiffres d'un entier positif, puis déroule-la pour 2026.
+
+```python
+def somme_chiffres(n):
+    if n < 10:                               # cas de base : un seul chiffre
+        return n
+    return n % 10 + somme_chiffres(n // 10)  # dernier chiffre + le reste
+```
+
+1. `somme_chiffres(2026)` renvoie `6 + somme_chiffres(202)`.
+2. `somme_chiffres(202)` renvoie `2 + somme_chiffres(20)`.
+3. `somme_chiffres(20)` renvoie `0 + somme_chiffres(2)`.
+4. `somme_chiffres(2)` est le cas de base : il renvoie `2`. La pile se vide : $0 + 2 = 2$, puis $2 + 2 = 4$, puis $6 + 4 = 10$.
+5. **Terminaison** : pour $n \ge 10$, $n // 10 < n$, l'entier diminue strictement et finit sous 10.
+6. **Conclusion** : <mark>`somme_chiffres(2026)` vaut 10</mark>.
+
 ## Les pièges
 
 - Oublier le cas de base, ou un appel qui ne s'en rapproche pas (`f(n + 1)`) : la récursion ne s'arrête pas.

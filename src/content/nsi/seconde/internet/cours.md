@@ -59,6 +59,18 @@ Personne ne retient `142.250.75.238`. On tape plutôt un nom de domaine comme `w
 
 Dans un réseau **pair à pair**, chaque machine est à la fois cliente et serveur : elle télécharge et partage en même temps. C'est le principe de certains logiciels de partage de fichiers.
 
+
+## Exemple guidé
+
+Tu envoies une photo de 3 Mo à un ami. Les paquets transportent au plus 1 500 octets de données. Raconte le voyage.
+
+1. **Le nom** : ton application connaît le nom du serveur ; le **DNS** lui donne son adresse IP.
+2. **Le découpage** : $3\,000\,000 \div 1\,500 = 2\,000$ paquets, numérotés par **TCP**.
+3. **L'adresse** : chaque paquet porte l'adresse IP de départ et d'arrivée (**IP**).
+4. **Le trajet** : chaque routeur envoie le paquet vers le routeur suivant ; deux paquets peuvent prendre des chemins différents.
+5. **L'arrivée** : TCP remet les 2 000 paquets dans l'ordre. S'il en manque un, il le redemande.
+6. **Conclusion** : <mark>la photo arrive complète, même si elle a voyagé en 2 000 morceaux par des routes différentes</mark>.
+
 ## Les pièges
 
 - Internet n'est pas le Web : le Web est un service d'Internet.

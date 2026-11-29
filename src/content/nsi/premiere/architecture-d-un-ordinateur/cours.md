@@ -70,6 +70,31 @@ Tout calcul est construit avec des **portes logiques**, réalisées par des tran
 
 <mark>En combinant des portes, on fabrique un additionneur, puis toute l'UAL.</mark> Un demi-additionneur de deux bits donne la somme `a XOR b` et la retenue `a ET b`.
 
+
+## Exemple guidé
+
+La mémoire contient la valeur 7 à l'adresse 10. Que contient l'adresse 11 après ce programme ?
+
+```
+LOAD R1, 10
+ADD R1, R1, 5
+LOAD R2, 10
+ADD R1, R1, R2
+STORE R1, 11
+```
+
+On suit l'exécution instruction par instruction, en notant les registres :
+
+| Instruction | R1 | R2 | Adresse 11 |
+|---|---|---|---|
+| `LOAD R1, 10` | 7 | | |
+| `ADD R1, R1, 5` | 12 | | |
+| `LOAD R2, 10` | 12 | 7 | |
+| `ADD R1, R1, R2` | 19 | 7 | |
+| `STORE R1, 11` | 19 | 7 | 19 |
+
+<mark>L'adresse 11 contient 19</mark>, c'est-à-dire $7 + 5 + 7$. Le processeur n'a fait que des opérations minuscules, mais dans l'ordre, une par cycle.
+
 ## Les pièges
 
 - Mémoire vive (RAM, effacée à l'extinction) et stockage (disque, permanent) ne sont pas la même chose.

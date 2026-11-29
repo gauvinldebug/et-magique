@@ -57,6 +57,24 @@ Le système vérifie trois règles :
 
 Un **système de gestion de bases de données** (SQLite, PostgreSQL, MySQL) stocke les tables, fait respecter les contraintes, gère les accès simultanés de nombreux utilisateurs et répond aux requêtes, écrites en SQL.
 
+
+## Exemple guidé
+
+La table `Lecteur` contient les lecteurs 1, 2 et 3. La table `Livre` contient les livres 5 et 8. On essaie d'ajouter ces emprunts. Lesquels le SGBD accepte-t-il ?
+
+| id_emprunt | id_livre | id_lecteur | date |
+|---|---|---|---|
+| 17 | 5 | 2 | 2026-11-29 |
+| 17 | 8 | 1 | 2026-11-29 |
+| 18 | 5 | 99 | 2026-11-30 |
+| 19 | 8 | 3 | trente |
+
+1. **Ligne 1** : clé primaire 17 nouvelle, livre 5 et lecteur 2 existent, date valide : **acceptée**.
+2. **Ligne 2** : la clé primaire 17 est déjà prise : refusée (**contrainte de relation**).
+3. **Ligne 3** : le lecteur 99 n'existe pas : refusée (**contrainte de référence**).
+4. **Ligne 4** : « trente » n'est pas une date : refusée (**contrainte de domaine**).
+5. **Conclusion** : <mark>seule la première ligne entre dans la base</mark>. C'est exactement le rôle du SGBD : la base reste cohérente, même si on tente d'y mettre n'importe quoi.
+
 ## Les pièges
 
 - Choisir comme clé primaire un attribut qui peut se répéter (nom, date).

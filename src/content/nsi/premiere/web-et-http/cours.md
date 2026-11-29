@@ -64,6 +64,24 @@ Un script JavaScript s'exécute **dans le navigateur** (côté client) : il réa
 
 HTTPS, c'est HTTP chiffré : un espion sur le réseau voit qu'un échange a lieu, mais pas son contenu.
 
+
+## Exemple guidé
+
+Une page contient ce formulaire. L'élève tape « tri fusion » et clique sur Rechercher. Que se passe-t-il ?
+
+```html
+<form action="/recherche" method="get">
+  <input type="text" name="q">
+  <button type="submit">Rechercher</button>
+</form>
+```
+
+1. **Méthode** : `get`, donc les données vont dans l'URL.
+2. **Requête** : le navigateur demande `/recherche?q=tri+fusion` (l'espace devient `+`).
+3. **Côté serveur** : un programme lit le paramètre `q`, cherche dans sa base et fabrique une page HTML de résultats.
+4. **Réponse** : code `200` et la page de résultats. Si `/recherche` n'existait pas, le code serait `404`.
+5. **Conclusion** : <mark>la recherche est visible dans l'URL, on peut la copier ou la mettre en favori</mark>. Pour un mot de passe, on aurait choisi `post`, et HTTPS pour chiffrer.
+
 ## Les pièges
 
 - POST n'est pas chiffré pour autant : seul HTTPS chiffre.

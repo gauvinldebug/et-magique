@@ -56,6 +56,17 @@ Le téléphone ne se contente pas d'enregistrer : des algorithmes corrigent la l
 
 Chaque photo contient des **métadonnées EXIF** : date, heure, modèle d'appareil, réglages, et souvent les coordonnées GPS.
 
+
+## Exemple guidé
+
+Une photo fait $4\,000 \times 3\,000$ pixels. Combien pèse-t-elle sans compression ? En JPEG, elle pèse 3 Mo : quel est le taux de compression ? Quelle taille aura-t-elle imprimée à 300 ppp ?
+
+1. **Pixels** : $4\,000 \times 3\,000 = 12\,000\,000$, soit 12 mégapixels.
+2. **Poids brut** : 3 octets par pixel, donc $36\,000\,000$ octets, soit 36 Mo.
+3. **Compression** : $36 \div 3 = 12$. Le fichier JPEG est 12 fois plus léger.
+4. **Impression** : $4\,000 \div 300 \approx 13{,}3$ pouces, et un pouce vaut $2{,}54$ cm, donc environ 34 cm de large ; $3\,000 \div 300 = 10$ pouces, soit $25{,}4$ cm de haut.
+5. **Conclusion** : <mark>36 Mo bruts, 12 fois moins en JPEG, et un tirage net d'environ 34 cm sur 25 cm</mark>.
+
 ## Les pièges
 
 - Définition (nombre de pixels) et résolution (pixels par pouce) sont différentes.
