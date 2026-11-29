@@ -1,0 +1,46 @@
+exercices:
+- titre: Champ entre armatures
+  difficulte: 1
+  type: application
+  enonce: Deux armatures distantes de 2,0 cm sont soumises à une tension de 500 V. Calcule le champ et la force sur un électron (e = 1,6 × 10⁻¹⁹ C).
+  indice: E = U/d.
+  etapes:
+  - type: calcul
+    titre: Champ
+    texte: 500 / 0,020 = 2,5 × 10⁴ V/m.
+  - type: calcul
+    titre: Force
+    texte: 1,6 × 10⁻¹⁹ × 2,5 × 10⁴ = 4,0 × 10⁻¹⁵ N.
+  - type: conc
+    titre: Réponse
+    texte: <mark>E = 2,5 × 10⁴ V/m ; F = 4,0 × 10⁻¹⁵ N, vers l'armature +.</mark>
+- titre: Lancer horizontal
+  difficulte: 2
+  type: methode
+  enonce: Une bille roule sur une table de 0,80 m de haut et la quitte horizontalement à 1,5 m/s. Où touche-t-elle le sol ?
+  indice: Durée de chute avec y, puis x.
+  etapes:
+  - type: calcul
+    titre: Durée
+    texte: 0,80 = ½ × 9,8 × t², donc t ≈ 0,40 s.
+  - type: calcul
+    titre: Distance
+    texte: x = 1,5 × 0,40 = 0,60 m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>À environ 60 cm du pied de la table.</mark>
+- titre: Électrophorèse
+  difficulte: 2
+  type: bac
+  enonce: Deux protéines de même taille portent des charges −2e et −5e. Dans quel sens migrent-elles ? Laquelle va le plus vite ? Justifie avec la vitesse en régime permanent.
+  indice: vℓ = |q|E/k.
+  etapes:
+  - type: methode
+    titre: Sens
+    texte: 'Charges négatives : force opposée au champ, migration vers la borne +.'
+  - type: methode
+    titre: Vitesse
+    texte: Même taille, donc même k ; vℓ proportionnelle à |q|.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les deux vont vers le +, la protéine −5e 2,5 fois plus vite.</mark>

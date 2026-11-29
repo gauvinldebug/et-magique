@@ -1,0 +1,49 @@
+exercices:
+- titre: Nombre d'oxydation
+  difficulte: 1
+  type: application
+  enonce: Détermine le nombre d'oxydation du chrome dans Cr₂O₇²⁻ et dans Cr³⁺. Cr₂O₇²⁻ est-il l'oxydant ou le réducteur du couple ?
+  indice: Somme des n.o. = charge.
+  etapes:
+  - type: calcul
+    titre: Dichromate
+    texte: 2x + 7 × (−2) = −2, donc x = +VI.
+  - type: calcul
+    titre: Ion
+    texte: 'Cr³⁺ : +III.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>+VI puis +III : le n.o. diminue, Cr₂O₇²⁻ est l''oxydant.</mark>'
+- titre: Équation d'oxydoréduction
+  difficulte: 2
+  type: methode
+  enonce: Écris l'équation de la réaction entre l'eau oxygénée H₂O₂ (couple H₂O₂/H₂O) et les ions iodure I⁻ (couple I₂/I⁻) en milieu acide.
+  indice: H₂O₂ + 2 H⁺ + 2 e⁻ ⇌ 2 H₂O.
+  etapes:
+  - type: methode
+    titre: Oxydant
+    texte: H₂O₂ + 2 H⁺ + 2 e⁻ → 2 H₂O.
+  - type: methode
+    titre: Réducteur
+    texte: 2 I⁻ → I₂ + 2 e⁻.
+  - type: conc
+    titre: Réponse
+    texte: <mark>H₂O₂ + 2 H⁺ + 2 I⁻ → 2 H₂O + I₂.</mark>
+- titre: Pile argent-cuivre
+  difficulte: 2
+  type: bac
+  enonce: Dans une pile Cu/Cu²⁺ – Ag/Ag⁺, l'électrode d'argent est la borne +. Écris les réactions aux électrodes, nomme-les et indique le sens des électrons.
+  indice: À la borne +, réduction.
+  etapes:
+  - type: methode
+    titre: Cathode (+)
+    texte: Ag⁺ + e⁻ → Ag.
+  - type: methode
+    titre: Anode (−)
+    texte: Cu → Cu²⁺ + 2 e⁻.
+  - type: methode
+    titre: Électrons
+    texte: Du cuivre vers l'argent par les fils.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cu + 2 Ag⁺ → Cu²⁺ + 2 Ag ; électrons du cuivre vers l'argent.</mark>

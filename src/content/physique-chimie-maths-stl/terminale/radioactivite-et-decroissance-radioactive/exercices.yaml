@@ -1,0 +1,46 @@
+exercices:
+- titre: Équation nucléaire
+  difficulte: 1
+  type: application
+  enonce: Le cobalt 60 (Z = 27) est radioactif β⁻. Écris l'équation de sa désintégration (le nickel a Z = 28).
+  indice: Conservation de A et de Z.
+  etapes:
+  - type: methode
+    titre: Particule
+    texte: 'β⁻ : électron ⁰₋₁e.'
+  - type: calcul
+    titre: Conservation
+    texte: 'A : 60 = 60 + 0 ; Z : 27 = 28 − 1.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>⁶⁰₂₇Co → ⁶⁰₂₈Ni + ⁰₋₁e.</mark>
+- titre: Iode 131
+  difficulte: 2
+  type: methode
+  enonce: Une gélule d'iode 131 (t½ = 8,0 jours) a une activité de 4,0 × 10⁹ Bq. Quelle est son activité au bout de 24 jours ? et de 40 jours ?
+  indice: Nombre de demi-vies.
+  etapes:
+  - type: calcul
+    titre: 24 jours
+    texte: '3 demi-vies : 4,0 × 10⁹ / 8 = 5,0 × 10⁸ Bq.'
+  - type: calcul
+    titre: 40 jours
+    texte: '5 demi-vies : 4,0 × 10⁹ / 32 ≈ 1,25 × 10⁸ Bq.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>5,0 × 10⁸ Bq puis environ 1,3 × 10⁸ Bq.</mark>
+- titre: Datation au carbone 14
+  difficulte: 2
+  type: bac
+  enonce: Un os ancien a une activité en carbone 14 égale à 25 % de celle d'un os actuel. Estime son âge (t½ = 5 730 ans).
+  indice: 25 % = 1/4.
+  etapes:
+  - type: calcul
+    titre: Demi-vies
+    texte: '1/4 = (1/2)² : deux demi-vies.'
+  - type: calcul
+    titre: Âge
+    texte: 2 × 5 730 = 11 460 ans.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 11 500 ans.</mark>

@@ -1,0 +1,46 @@
+exercices:
+- titre: Ka et pKa
+  difficulte: 1
+  type: application
+  enonce: L'acide méthanoïque a un Ka de 1,8 × 10⁻⁴. Calcule son pKa. Est-il plus fort que l'acide éthanoïque (pKa 4,8) ?
+  indice: pKa = −log Ka.
+  etapes:
+  - type: calcul
+    titre: pKa
+    texte: −log(1,8 × 10⁻⁴) ≈ 3,7.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>pKa ≈ 3,7 < 4,8 : l''acide méthanoïque est plus fort.</mark>'
+- titre: Coefficient de dissociation
+  difficulte: 2
+  type: methode
+  enonce: Une solution d'acide lactique à 5,0 × 10⁻² mol/L a un pH de 2,5. Calcule α et le Ka.
+  indice: '[A⁻] = [H₃O⁺] = 10^−pH.'
+  etapes:
+  - type: calcul
+    titre: H₃O⁺
+    texte: 10⁻²·⁵ ≈ 3,2 × 10⁻³ mol/L.
+  - type: calcul
+    titre: α
+    texte: 3,2 × 10⁻³ / 5,0 × 10⁻² ≈ 0,063, soit 6,3 %.
+  - type: calcul
+    titre: Ka
+    texte: (3,2 × 10⁻³)² / (5,0 × 10⁻² − 3,2 × 10⁻³) ≈ 2,2 × 10⁻⁴.
+  - type: conc
+    titre: Réponse
+    texte: <mark>α ≈ 6 % ; Ka ≈ 2,2 × 10⁻⁴ (pKa ≈ 3,7).</mark>
+- titre: Extraction de l'acide benzoïque
+  difficulte: 2
+  type: bac
+  enonce: On veut extraire l'acide benzoïque (pKa 4,2) d'une solution aqueuse vers un solvant organique. Faut-il acidifier ou basifier la phase aqueuse ? Jusqu'à quel pH environ ?
+  indice: La forme neutre passe dans le solvant.
+  etapes:
+  - type: methode
+    titre: Forme voulue
+    texte: La forme acide C₆H₅COOH, neutre, est soluble dans le solvant organique.
+  - type: methode
+    titre: pH
+    texte: Il faut pH < pKa − 1, soit pH < 3,2 environ.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Acidifier la phase aqueuse jusqu'à un pH de 3 ou moins.</mark>

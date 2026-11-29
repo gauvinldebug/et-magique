@@ -1,0 +1,28 @@
+questions:
+- question: Dans un convertisseur, l'énergie dissipée est surtout…
+  choix:
+  - un transfert thermique
+  - de l'énergie nucléaire
+  - de l'énergie potentielle
+  - détruite
+  bonne: 0
+  explication: Effet Joule, frottements.
+  revoir: cours
+- question: Le rendement global de deux convertisseurs à 0,9 et 0,5 vaut…
+  choix:
+  - 0,45
+  - 1,4
+  - 0,7
+  - 0,4
+  bonne: 0
+  explication: Produit des rendements.
+  revoir: cours
+- question: 1 kWh vaut…
+  choix:
+  - 3,6 × 10⁶ J
+  - 1 000 J
+  - 3 600 J
+  - 3,6 J
+  bonne: 0
+  explication: 1 000 W × 3 600 s.
+  revoir: cours

@@ -1,0 +1,28 @@
+questions:
+- question: Lors d'une désintégration α, le noyau émet…
+  choix:
+  - un noyau d'hélium
+  - un électron
+  - un positon
+  - un neutron seul
+  bonne: 0
+  explication: ⁴₂He.
+  revoir: cours
+- question: L'activité d'un échantillon radioactif s'exprime en…
+  choix:
+  - becquerels
+  - grays
+  - joules
+  - hertz
+  bonne: 0
+  explication: Désintégrations par seconde.
+  revoir: cours
+- question: Après trois demi-vies, il reste…
+  choix:
+  - 1/8 des noyaux
+  - 1/3 des noyaux
+  - 1/6 des noyaux
+  - aucun noyau
+  bonne: 0
+  explication: (1/2)³.
+  revoir: cours

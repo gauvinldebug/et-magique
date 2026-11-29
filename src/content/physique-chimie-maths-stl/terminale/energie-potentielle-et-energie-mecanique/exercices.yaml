@@ -1,0 +1,43 @@
+exercices:
+- titre: Vitesse d'arrivée
+  difficulte: 1
+  type: application
+  enonce: Une pomme tombe d'une branche à 3,2 m. Avec quelle vitesse touche-t-elle le sol (frottements négligés) ?
+  indice: v = √(2gh).
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: √(2 × 9,8 × 3,2) ≈ 7,9 m/s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 7,9 m/s, quelle que soit sa masse.</mark>
+- titre: Skieur
+  difficulte: 2
+  type: methode
+  enonce: Un skieur de 70 kg part à l'arrêt et descend une piste de 120 m de dénivelé. Il arrive en bas à 20 m/s. Calcule l'énergie dissipée par les frottements.
+  indice: ΔEm = W(f).
+  etapes:
+  - type: calcul
+    titre: Départ
+    texte: Em = 70 × 9,8 × 120 ≈ 82 300 J (origine en bas).
+  - type: calcul
+    titre: Arrivée
+    texte: Em = ½ × 70 × 400 = 14 000 J.
+  - type: calcul
+    titre: Dissipée
+    texte: 82 300 − 14 000 ≈ 68 300 J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 68 kJ dissipés par les frottements.</mark>
+- titre: Puissance d'une chute d'eau
+  difficulte: 2
+  type: bac
+  enonce: Une conduite amène 15 m³/s d'eau depuis une hauteur de 400 m jusqu'aux turbines. Calcule la puissance disponible (ρ = 1 000 kg/m³).
+  indice: P = ρ·Dv·g·h.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 1 000 × 15 × 9,8 × 400 ≈ 5,9 × 10⁷ W.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 59 MW disponibles.</mark>

@@ -1,0 +1,49 @@
+exercices:
+- titre: Loi d'Ohm et effet Joule
+  difficulte: 1
+  type: application
+  enonce: Une résistance chauffante de 24 Ω est alimentée sous 12 V. Calcule l'intensité et la puissance dissipée.
+  indice: I = U/R puis P = U·I.
+  etapes:
+  - type: calcul
+    titre: Intensité
+    texte: 12 / 24 = 0,50 A.
+  - type: calcul
+    titre: Puissance
+    texte: 12 × 0,50 = 6,0 W.
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,50 A et 6,0 W dissipés en chaleur.</mark>
+- titre: Rendement d'un moteur
+  difficulte: 2
+  type: methode
+  enonce: Un petit moteur alimenté sous 6,0 V consomme 0,80 A et soulève une masse de 200 g à 1,2 m/s. Calcule son rendement.
+  indice: Pméca = m·g·v.
+  etapes:
+  - type: calcul
+    titre: Électrique
+    texte: 6,0 × 0,80 = 4,8 W.
+  - type: calcul
+    titre: Mécanique
+    texte: 0,200 × 9,8 × 1,2 ≈ 2,35 W.
+  - type: calcul
+    titre: Rendement
+    texte: 2,35 / 4,8 ≈ 0,49.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 49 %.</mark>
+- titre: Batterie de téléphone
+  difficulte: 2
+  type: bac
+  enonce: Une batterie de 4 500 mA·h sous 3,85 V alimente un téléphone qui consomme en moyenne 0,9 W. Calcule l'énergie stockée et l'autonomie.
+  indice: E = U·Q, puis Δt = E/P.
+  etapes:
+  - type: calcul
+    titre: Énergie
+    texte: 3,85 × 4,5 ≈ 17,3 W·h.
+  - type: calcul
+    titre: Autonomie
+    texte: 17,3 / 0,9 ≈ 19 h.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 17 W·h et 19 h d'autonomie.</mark>

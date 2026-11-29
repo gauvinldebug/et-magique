@@ -1,0 +1,49 @@
+exercices:
+- titre: Éclairement d'un laser
+  difficulte: 1
+  type: application
+  enonce: Un pointeur de 1,0 mW produit une tache de 2,0 mm² sur la rétine. Calcule l'éclairement et compare-le au Soleil (1 000 W/m²).
+  indice: Convertis mm² en m².
+  etapes:
+  - type: calcul
+    titre: Surface
+    texte: 2,0 mm² = 2,0 × 10⁻⁶ m².
+  - type: calcul
+    titre: Éclairement
+    texte: 1,0 × 10⁻³ / 2,0 × 10⁻⁶ = 500 W/m².
+  - type: conc
+    titre: Réponse
+    texte: <mark>500 W/m², la moitié du Soleil, concentrés sur un point de la rétine.</mark>
+- titre: Surface de panneaux
+  difficulte: 2
+  type: methode
+  enonce: Une maison consomme 12 kW·h d'électricité par jour. Avec un ensoleillement équivalent à 4 h à 1 000 W/m² et des panneaux à 20 %, quelle surface faut-il ?
+  indice: Énergie reçue par m² et par jour, puis rendement.
+  etapes:
+  - type: calcul
+    titre: Par m²
+    texte: 1 000 × 4 = 4 kW·h reçus par jour.
+  - type: calcul
+    titre: Utile
+    texte: 0,20 × 4 = 0,8 kW·h électriques par m².
+  - type: calcul
+    titre: Surface
+    texte: 12 / 0,8 = 15 m².
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 15 m² de panneaux.</mark>
+- titre: Découpe laser
+  difficulte: 2
+  type: bac
+  enonce: Un laser de découpe de 2,0 kW est focalisé sur une tache de 0,10 mm². Calcule l'éclairement, puis l'énergie déposée en 5,0 ms.
+  indice: E = Φ/S ; W = Φ·Δt.
+  etapes:
+  - type: calcul
+    titre: Éclairement
+    texte: 2 000 / 1,0 × 10⁻⁷ = 2,0 × 10¹⁰ W/m².
+  - type: calcul
+    titre: Énergie
+    texte: 2 000 × 5,0 × 10⁻³ = 10 J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 × 10¹⁰ W/m², vingt millions de fois le Soleil ; 10 J déposés en 5 ms.</mark>

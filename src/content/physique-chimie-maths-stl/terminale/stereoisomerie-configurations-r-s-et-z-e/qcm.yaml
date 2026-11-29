@@ -1,0 +1,28 @@
+questions:
+- question: Selon les règles CIP, l'atome prioritaire est celui qui a…
+  choix:
+  - le plus grand numéro atomique
+  - la plus petite masse
+  - le plus de liaisons
+  - le moins d'électrons
+  bonne: 0
+  explication: Comparaison des Z.
+  revoir: cours
+- question: Une molécule à 3 carbones asymétriques a au plus…
+  choix:
+  - 8 stéréoisomères
+  - 3 stéréoisomères
+  - 6 stéréoisomères
+  - 9 stéréoisomères
+  bonne: 0
+  explication: 2³ = 8.
+  revoir: cours
+- question: Deux diastéréoisomères ont…
+  choix:
+  - des propriétés physiques différentes
+  - toujours les mêmes propriétés
+  - des formules brutes différentes
+  - des configurations toutes inversées
+  bonne: 0
+  explication: Ils ne sont pas images miroir.
+  revoir: cours

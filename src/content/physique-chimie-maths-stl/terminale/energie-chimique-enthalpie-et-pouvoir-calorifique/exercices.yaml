@@ -1,0 +1,49 @@
+exercices:
+- titre: Chauffer de l'eau
+  difficulte: 1
+  type: application
+  enonce: Quelle énergie faut-il pour chauffer 1,5 kg d'eau de 20 °C à 80 °C (c = 4 180 J·kg⁻¹·K⁻¹) ?
+  indice: ΔH = m·c·ΔT.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 1,5 × 4 180 × 60 ≈ 3,8 × 10⁵ J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 376 kJ.</mark>
+- titre: Loi de Hess
+  difficulte: 2
+  type: methode
+  enonce: 'Calcule l''enthalpie standard de combustion de l''éthanol : C₂H₆O(ℓ) + 3 O₂ → 2 CO₂ + 3 H₂O(ℓ). ΔfH° en kJ/mol : éthanol −278 ; CO₂ −394 ; H₂O(ℓ) −286.'
+  indice: Produits moins réactifs.
+  etapes:
+  - type: calcul
+    titre: Produits
+    texte: 2 × (−394) + 3 × (−286) = −1 646 kJ.
+  - type: calcul
+    titre: Réactifs
+    texte: −278 kJ.
+  - type: calcul
+    titre: Bilan
+    texte: −1 646 − (−278) = −1 368 kJ/mol.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>ΔrH° = −1 368 kJ/mol : combustion exothermique.</mark>'
+- titre: Mesure d'un pouvoir calorifique
+  difficulte: 2
+  type: bac
+  enonce: On brûle 1,2 g d'éthanol sous une canette contenant 200 g d'eau ; la température passe de 18 °C à 38 °C. Estime le pouvoir calorifique et compare à 27 MJ/kg. Explique l'écart.
+  indice: Énergie reçue par l'eau, puis division par la masse.
+  etapes:
+  - type: calcul
+    titre: Eau
+    texte: 0,200 × 4 180 × 20 ≈ 16 700 J.
+  - type: calcul
+    titre: PC
+    texte: 16 700 / 0,0012 ≈ 1,4 × 10⁷ J/kg = 14 MJ/kg.
+  - type: methode
+    titre: Écart
+    texte: Pertes vers l'air et la canette, combustion incomplète.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 14 MJ/kg, deux fois moins que la valeur tabulée à cause des pertes thermiques.</mark>

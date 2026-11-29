@@ -1,0 +1,28 @@
+questions:
+- question: La dérivée de e^(5x²) est…
+  choix:
+  - 10x e^(5x²)
+  - e^(5x²)
+  - 5x² e^(5x²)
+  - 10x e^(10x)
+  bonne: 0
+  explication: u' = 10x.
+  revoir: cours
+- question: Une primitive de cos(2x) est…
+  choix:
+  - ½ sin(2x)
+  - sin(2x)
+  - −½ sin(2x)
+  - 2 sin(2x)
+  bonne: 0
+  explication: (1/a) F(ax + b).
+  revoir: cours
+- question: La dérivée de ln(u) est…
+  choix:
+  - u'/u
+  - 1/u
+  - ln(u')
+  - u' ln u
+  bonne: 0
+  explication: Composée avec ln.
+  revoir: cours

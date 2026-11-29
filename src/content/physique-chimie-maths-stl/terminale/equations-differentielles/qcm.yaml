@@ -1,0 +1,28 @@
+questions:
+- question: Les solutions de y' = 4y sont…
+  choix:
+  - y = C e^(4x)
+  - y = 4x + C
+  - y = e^(x/4)
+  - y = 4 e^x
+  bonne: 0
+  explication: Forme C e^(ax).
+  revoir: cours
+- question: La solution constante de y' = 3y − 12 est…
+  choix:
+  - y = 4
+  - y = −4
+  - y = 12
+  - y = 3
+  bonne: 0
+  explication: 3y − 12 = 0.
+  revoir: cours
+- question: Une condition initiale sert à…
+  choix:
+  - déterminer la constante C
+  - trouver a
+  - changer l'équation
+  - dériver y
+  bonne: 0
+  explication: Elle rend la solution unique.
+  revoir: cours

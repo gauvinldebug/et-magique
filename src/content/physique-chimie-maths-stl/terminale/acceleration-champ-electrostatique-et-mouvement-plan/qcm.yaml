@@ -1,0 +1,28 @@
+questions:
+- question: Dans un tir en chute libre, la composante horizontale de la vitesse…
+  choix:
+  - reste constante
+  - augmente
+  - diminue jusqu'à zéro
+  - vaut g
+  bonne: 0
+  explication: Le poids est vertical.
+  revoir: cours
+- question: Le champ entre deux armatures planes vaut…
+  choix:
+  - U/d
+  - U × d
+  - d/U
+  - q × U
+  bonne: 0
+  explication: En V/m.
+  revoir: cours
+- question: Une particule négative dans un champ électrostatique subit une force…
+  choix:
+  - de sens opposé au champ
+  - de même sens que le champ
+  - nulle
+  - perpendiculaire au champ
+  bonne: 0
+  explication: F = qE avec q < 0.
+  revoir: cours

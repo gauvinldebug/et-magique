@@ -1,0 +1,28 @@
+questions:
+- question: Le travail du poids entre deux points dépend…
+  choix:
+  - seulement de la différence d'altitude
+  - de la longueur du trajet
+  - de la vitesse
+  - des frottements
+  bonne: 0
+  explication: Le poids est conservatif.
+  revoir: cours
+- question: Sans frottements, l'énergie mécanique d'un pendule…
+  choix:
+  - se conserve
+  - augmente
+  - diminue
+  - est nulle
+  bonne: 0
+  explication: Ec et Epp s'échangent.
+  revoir: cours
+- question: L'énergie potentielle de pesanteur vaut…
+  choix:
+  - mgz
+  - ½mv²
+  - mg/z
+  - m/gz
+  bonne: 0
+  explication: Avec une origine des altitudes.
+  revoir: cours

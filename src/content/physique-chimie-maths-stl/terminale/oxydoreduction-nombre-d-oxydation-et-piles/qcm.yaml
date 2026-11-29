@@ -1,0 +1,28 @@
+questions:
+- question: Un réducteur est une espèce qui…
+  choix:
+  - cède des électrons
+  - capte des électrons
+  - cède des protons
+  - capte des protons
+  bonne: 0
+  explication: Il est oxydé.
+  revoir: cours
+- question: Dans une pile, l'anode est le siège…
+  choix:
+  - d'une oxydation
+  - d'une réduction
+  - d'aucune réaction
+  - de la neutralisation
+  bonne: 0
+  explication: Anode-oxydation.
+  revoir: cours
+- question: La constante de Faraday vaut environ…
+  choix:
+  - 96 500 C/mol
+  - 6,02 × 10²³ C
+  - 1,6 × 10⁻¹⁹ C/mol
+  - 9,8 C/mol
+  bonne: 0
+  explication: Charge d'une mole d'électrons.
+  revoir: cours

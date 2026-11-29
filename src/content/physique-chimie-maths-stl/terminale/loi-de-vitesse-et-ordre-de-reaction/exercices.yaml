@@ -1,0 +1,49 @@
+exercices:
+- titre: Ordre 1
+  difficulte: 1
+  type: application
+  enonce: Une réaction d'ordre 1 a une constante k = 0,050 s⁻¹. Calcule t½ et la fraction restante après 60 s.
+  indice: t½ = ln2/k.
+  etapes:
+  - type: calcul
+    titre: t½
+    texte: 0,693 / 0,050 ≈ 13,9 s.
+  - type: calcul
+    titre: Fraction
+    texte: e^(−0,050 × 60) = e^(−3) ≈ 0,050.
+  - type: conc
+    titre: Réponse
+    texte: <mark>t½ ≈ 14 s ; il reste environ 5 % du réactif après 60 s.</mark>
+- titre: Reconnaître l'ordre
+  difficulte: 2
+  type: methode
+  enonce: '[A] vaut 0,80 ; 0,70 ; 0,60 ; 0,50 mol/L à t = 0, 10, 20, 30 min. Quel est l''ordre ? Calcule k et t½.'
+  indice: La diminution est-elle régulière ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: '[A] diminue de 0,10 mol/L toutes les 10 min : variation linéaire, ordre 0.'
+  - type: calcul
+    titre: k
+    texte: 0,10 / 10 = 0,010 mol·L⁻¹·min⁻¹.
+  - type: calcul
+    titre: t½
+    texte: 0,80 / (2 × 0,010) = 40 min.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ordre 0, k = 0,010 mol·L⁻¹·min⁻¹, t½ = 40 min.</mark>
+- titre: Médicament
+  difficulte: 2
+  type: bac
+  enonce: Un médicament est éliminé selon une cinétique d'ordre 1 avec t½ = 6,0 h. On administre une dose donnant 12 mg/L dans le sang. Le médicament n'est plus efficace sous 1,5 mg/L. Combien de temps agit-il ?
+  indice: Combien de divisions par 2 de 12 à 1,5 ?
+  etapes:
+  - type: calcul
+    titre: Rapport
+    texte: 12 / 1,5 = 8 = 2³.
+  - type: calcul
+    titre: Durée
+    texte: '3 demi-réactions : 3 × 6,0 = 18 h.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le médicament agit environ 18 h.</mark>
