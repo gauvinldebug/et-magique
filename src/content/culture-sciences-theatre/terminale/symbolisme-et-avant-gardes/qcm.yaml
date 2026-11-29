@@ -1,0 +1,37 @@
+questions:
+- question: 'Ubu roi est créé en :'
+  choix:
+  - '1896'
+  - '1830'
+  - '1916'
+  - '1938'
+  bonne: 0
+  explication: Au Théâtre de l'Œuvre.
+  revoir: cours
+- question: 'Le Théâtre et son double est d'':'
+  choix:
+  - Antonin Artaud
+  - Alfred Jarry
+  - Maurice Maeterlinck
+  - Roger Vitrac
+  bonne: 0
+  explication: '1938.'
+  revoir: cours
+- question: 'Le mot « surréaliste » apparaît notamment chez :'
+  choix:
+  - Apollinaire en 1917
+  - Hugo en 1830
+  - Zola en 1881
+  - Brecht en 1948
+  bonne: 0
+  explication: Les Mamelles de Tirésias.
+  revoir: cours
+- question: 'Artaud est marqué par :'
+  choix:
+  - le théâtre balinais
+  - le théâtre élisabéthain
+  - la tragédie classique
+  - le vaudeville
+  bonne: 0
+  explication: Exposition coloniale de 1931.
+  revoir: cours

@@ -1,0 +1,37 @@
+questions:
+- question: 'Le Berliner Ensemble est fondé en :'
+  choix:
+  - '1949'
+  - '1928'
+  - '1954'
+  - '1933'
+  bonne: 0
+  explication: Par Brecht et Helene Weigel.
+  revoir: cours
+- question: 'Le Verfremdungseffekt se traduit par :'
+  choix:
+  - effet de distanciation
+  - effet d'identification
+  - effet de réel
+  - effet spécial
+  bonne: 0
+  explication: Rendre étrange le familier.
+  revoir: cours
+- question: 'Le Berliner Ensemble joue Mère Courage à Paris en :'
+  choix:
+  - '1954'
+  - '1941'
+  - '1968'
+  - '1930'
+  bonne: 0
+  explication: Choc pour la critique française.
+  revoir: cours
+- question: 'Le Petit Organon pour le théâtre est un texte théorique de :'
+  choix:
+  - Brecht
+  - Piscator
+  - Stanislavski
+  - Artaud
+  bonne: 0
+  explication: '1948.'
+  revoir: cours

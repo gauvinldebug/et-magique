@@ -1,0 +1,67 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Ionesco, Beckett, Koltès, Lagarce, Genet ; à : Les Bonnes, Juste la fin du monde, Rhinocéros, En attendant Godot, Dans la solitude des champs de coton.'
+  indice: Cinq repères.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Ionesco : Rhinocéros ; Beckett : En attendant Godot ; Koltès : Dans la solitude des champs de coton ; Lagarce : Juste la fin du monde ; Genet : Les Bonnes.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq associations.</mark>
+- titre: Rhinocéros
+  difficulte: 2
+  type: methode
+  enonce: Explique ce que symbolise la transformation des habitants en rhinocéros.
+  indice: Conformisme, totalitarisme.
+  etapes:
+  - type: methode
+    titre: Fable
+    texte: Un à un, les habitants deviennent des rhinocéros et finissent par trouver cela normal.
+  - type: methode
+    titre: Symbole
+    texte: La contagion des idéologies totalitaires et du conformisme.
+  - type: methode
+    titre: Bérenger
+    texte: Seul à résister, maladroit et hésitant, il incarne la conscience individuelle.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une fable absurde qui dénonce la soumission collective.</mark>
+- titre: Un théâtre sans sens ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « En attendant Godot ne veut rien dire, il ne s''y passe rien. » Corrige.'
+  indice: Construction et portée.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre absence d'intrigue et absence de sens.
+  - type: methode
+    titre: Construction
+    texte: Deux actes en miroir, attente répétée, didascalies très précises.
+  - type: methode
+    titre: Portée
+    texte: 'L''attente sans fin dit la condition humaine : espérer, se distraire, attendre la mort.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il ne se passe presque rien, et c'est précisément ce qui fait sens.</mark>
+- titre: Mettre en voix un texte contemporain
+  difficulte: 3
+  type: bac
+  enonce: Comment aborder en répétition un extrait de Lagarce dont les phrases se reprennent et se corrigent sans cesse ?
+  indice: Rythme, pensée, adresse.
+  etapes:
+  - type: methode
+    titre: Lire la forme
+    texte: Les reprises (« je veux dire », « non, plutôt ») montrent une pensée qui cherche ses mots.
+  - type: methode
+    titre: Jeu
+    texte: 'Jouer la recherche, non la récitation : chaque correction est une nouvelle tentative.'
+  - type: methode
+    titre: Adresse
+    texte: 'Louis parle souvent au public : choisir à qui chaque phrase s''adresse.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La forme du texte indique la manière de le jouer.</mark>

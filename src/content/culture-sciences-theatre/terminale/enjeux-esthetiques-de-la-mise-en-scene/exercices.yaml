@@ -1,0 +1,67 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Brook, Chéreau, Vitez, Copeau, Régy ; à : tréteau nu, Ring de Bayreuth, L''Espace vide, lenteur et obscurité, théâtre élitaire pour tous.'
+  indice: Cinq repères.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Brook : L''Espace vide ; Chéreau : Ring de Bayreuth ; Vitez : théâtre élitaire pour tous ; Copeau : tréteau nu ; Régy : lenteur et obscurité.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq associations.</mark>
+- titre: L'espace vide
+  difficulte: 2
+  type: methode
+  enonce: Explique l'idée de Peter Brook dans L'Espace vide et ses conséquences pour la mise en scène.
+  indice: Le minimum du théâtre.
+  etapes:
+  - type: methode
+    titre: Idée
+    texte: Il suffit d'un espace vide, d'une personne qui le traverse et d'une autre qui regarde pour qu'il y ait théâtre.
+  - type: methode
+    titre: Conséquences
+    texte: Décors réduits, tapis, quelques objets ; tout repose sur l'acteur et l'imagination du spectateur.
+  - type: methode
+    titre: Exemple
+    texte: Le Mahabharata aux Bouffes du Nord, avec de la terre, de l'eau, du feu.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Retirer le superflu pour retrouver l''essentiel : la relation acteur-spectateur.</mark>'
+- titre: La fausse fidélité
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève affirme : « Une mise en scène de Molière avec perruques et chandelles est la seule fidèle. » Discute.'
+  indice: Ce que contient le texte.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Le texte ne fixe ni les voix, ni les corps, ni le rythme ; la reconstitution est aussi un choix.
+  - type: methode
+    titre: Nuance
+    texte: Elle peut faire entendre la langue, mais aussi figer l'œuvre ; une transposition peut faire entendre sa violence sociale.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Toute mise en scène est une interprétation ; la fidélité se juge à ce qu'elle fait entendre.</mark>
+- titre: Note d'intention
+  difficulte: 3
+  type: bac
+  enonce: Rédige le plan d'une note d'intention pour mettre en scène une pièce du répertoire de ton choix.
+  indice: Lecture, choix, effets.
+  etapes:
+  - type: methode
+    titre: Lecture
+    texte: Ce que la pièce dit selon toi aujourd'hui, en une ou deux phrases.
+  - type: methode
+    titre: Choix
+    texte: Époque, espace, texte, jeu, rythme, distribution, langages scéniques.
+  - type: methode
+    titre: Spectateur
+    texte: Quelle place, quel effet recherché.
+  - type: methode
+    titre: Références
+    texte: Une ou deux mises en scène ou démarches qui t'inspirent.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Une note d'intention relie une lecture de l'œuvre à des choix concrets.</mark>

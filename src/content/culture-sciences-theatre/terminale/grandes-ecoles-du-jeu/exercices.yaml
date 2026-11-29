@@ -1,0 +1,64 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Meyerhold, Grotowski, Lecoq, Barba, Strasberg ; à : masque neutre, Actors Studio, théâtre pauvre, biomécanique, Odin Teatret.'
+  indice: Cinq repères.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Meyerhold : biomécanique ; Grotowski : théâtre pauvre ; Lecoq : masque neutre ; Barba : Odin Teatret ; Strasberg : Actors Studio.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq associations.</mark>
+- titre: La biomécanique
+  difficulte: 2
+  type: methode
+  enonce: Explique le principe de la biomécanique de Meyerhold et ce qui l'oppose au naturalisme.
+  indice: Mouvement et émotion.
+  etapes:
+  - type: methode
+    titre: Principe
+    texte: Des exercices physiques précis entraînent l'acteur à maîtriser chaque mouvement de façon expressive.
+  - type: methode
+    titre: Émotion
+    texte: L'émotion naît de la justesse du mouvement, et non d'un travail psychologique préalable.
+  - type: methode
+    titre: Opposition
+    texte: Le naturalisme imite la vie ; Meyerhold veut une théâtralité assumée, inspirée du cirque et de la commedia.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Du corps vers l'émotion, contre l'imitation du réel.</mark>
+- titre: Brecht sans émotion ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Chez Brecht, l''acteur ne doit rien ressentir. » Nuance.'
+  indice: Distanciation.
+  etapes:
+  - type: piege
+    titre: Caricature
+    texte: La distanciation ne supprime pas l'émotion.
+  - type: methode
+    titre: Nuance
+    texte: L'acteur peut émouvoir, mais il garde un écart qui permet au spectateur de juger la situation au lieu de s'y perdre.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Brecht veut une émotion qui fait réfléchir, pas une absence d'émotion.</mark>
+- titre: Ton propre chemin
+  difficulte: 3
+  type: bac
+  enonce: Choisis deux écoles du jeu et explique ce que chacune peut t'apporter pour jouer un rôle de ton choix.
+  indice: Lien théorie et pratique.
+  etapes:
+  - type: methode
+    titre: Rôle
+    texte: Par exemple Antigone.
+  - type: methode
+    titre: Stanislavski
+    texte: Construire les circonstances (deuil, interdiction du roi), l'objectif (enterrer son frère), le sous-texte.
+  - type: methode
+    titre: Lecoq
+    texte: Travailler au masque neutre la marche d'Antigone vers la mort, chercher une image corporelle de l'obstination.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Combiner une approche intérieure et une approche corporelle enrichit le rôle.</mark>

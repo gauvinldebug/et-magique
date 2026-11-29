@@ -1757,5 +1757,17 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'vers-et-versification', titre: 'Vers et versification : dire l\'alexandrin' },
       { slug: 'theatre-public-et-politiques-culturelles', titre: 'Théâtre public et politiques culturelles en France' },
     ],
+    terminale: [
+      { slug: 'theatre-et-enjeux-de-la-cite', titre: 'Théâtre et enjeux de la cité' },
+      { slug: 'nouveaux-langages-et-interdisciplinarites', titre: 'Nouveaux langages théâtraux et interdisciplinarités artistiques' },
+      { slug: 'enjeux-esthetiques-de-la-mise-en-scene', titre: 'Enjeux esthétiques de la mise en scène' },
+      { slug: 'grandes-ecoles-du-jeu', titre: 'Les grandes écoles du jeu de l\'acteur' },
+      { slug: 'theatre-epique-et-brecht', titre: 'Théâtre dramatique, théâtre épique : Brecht' },
+      { slug: 'symbolisme-et-avant-gardes', titre: 'Symbolisme et avant-gardes : de Jarry à Artaud' },
+      { slug: 'absurde-et-ecritures-contemporaines', titre: 'De l\'absurde aux écritures contemporaines' },
+      { slug: 'postdramatique-et-performance', titre: 'Le théâtre postdramatique et la performance' },
+      { slug: 'theatres-du-monde-et-traditions', titre: 'Théâtres du monde et traditions' },
+      { slug: 'ecrire-sur-le-theatre', titre: 'Écrire sur le théâtre : réflexion argumentée et essai critique' },
+    ],
   },
 };

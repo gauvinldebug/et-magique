@@ -1,0 +1,64 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Piscator, Boal, Peter Weiss, Pommerat, Milo Rau ; à : Ça ira (1) Fin de Louis, L''Instruction, Manifeste de Gand, théâtre-forum, théâtre politique avec projections.'
+  indice: Cinq repères.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Piscator : théâtre politique avec projections ; Boal : théâtre-forum ; Weiss : L''Instruction ; Pommerat : Ça ira (1) ; Rau : Manifeste de Gand.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq associations.</mark>
+- titre: Le théâtre-forum
+  difficulte: 2
+  type: methode
+  enonce: Explique le fonctionnement du théâtre-forum et ce qu'il change pour le spectateur.
+  indice: Jouer, rejouer, intervenir.
+  etapes:
+  - type: methode
+    titre: Déroulement
+    texte: Une scène d'oppression est jouée jusqu'à son issue négative ; elle est rejouée, et un spectateur peut arrêter l'action et prendre la place d'un personnage.
+  - type: methode
+    titre: Rôle de l'animateur
+    texte: Un meneur de jeu (le « joker ») anime le débat.
+  - type: methode
+    titre: Effet
+    texte: 'Le spectateur devient « spect-acteur » : il cherche et teste des solutions.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le public passe de la contemplation à l'action.</mark>
+- titre: Militant ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève affirme : « Un théâtre politique dit forcément au public ce qu''il doit penser. » Discute avec un exemple.'
+  indice: Débat plutôt que leçon.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre théâtre politique et propagande.
+  - type: methode
+    titre: Exemple
+    texte: 'Dans Ça ira (1), Pommerat fait entendre des positions opposées des députés de 1789 sans trancher : le spectateur doit juger.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un théâtre peut être politique en organisant un débat, sans imposer de réponse.</mark>
+- titre: Dissertation
+  difficulte: 3
+  type: bac
+  enonce: « Le théâtre peut-il changer la société ? » Propose un plan argumenté avec des exemples variés.
+  indice: Pouvoirs et limites.
+  etapes:
+  - type: methode
+    titre: I
+    texte: 'Le théâtre est craint par les pouvoirs : censure de Tartuffe, scandale des Paravents.'
+  - type: methode
+    titre: II
+    texte: 'Il invente des formes qui agissent : théâtre-forum de Boal, documentaire de Weiss, réel chez Milo Rau.'
+  - type: methode
+    titre: III
+    texte: 'Mais son effet est indirect : il transforme des regards plus qu''il ne change les lois ; question du public touché.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le théâtre change la société en changeant la manière dont on la regarde et dont on en débat.</mark>

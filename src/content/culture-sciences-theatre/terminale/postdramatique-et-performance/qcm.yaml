@@ -1,0 +1,37 @@
+questions:
+- question: 'Le Théâtre postdramatique est un livre de :'
+  choix:
+  - Hans-Thies Lehmann
+  - Antonin Artaud
+  - Peter Brook
+  - Bertolt Brecht
+  bonne: 0
+  explication: '1999.'
+  revoir: cours
+- question: 'Einstein on the Beach (1976) associe Robert Wilson et :'
+  choix:
+  - Philip Glass
+  - Kurt Weill
+  - Pierre Boulez
+  - Lully
+  bonne: 0
+  explication: Opéra sans récit linéaire.
+  revoir: cours
+- question: 'Le happening est associé à :'
+  choix:
+  - Allan Kaprow
+  - Jean Vilar
+  - Lee Strasberg
+  - Josef Svoboda
+  bonne: 0
+  explication: New York, 1959.
+  revoir: cours
+- question: 'The Artist Is Present (2010) est une performance de :'
+  choix:
+  - Marina Abramović
+  - Pina Bausch
+  - Jan Fabre
+  - Ariane Mnouchkine
+  bonne: 0
+  explication: Au MoMA.
+  revoir: cours

@@ -1,0 +1,73 @@
+exercices:
+- titre: Définir les mots-clés
+  difficulte: 1
+  type: application
+  enonce: Pour le sujet « Le théâtre doit-il divertir ? », définis les mots-clés et propose une problématique.
+  indice: Théâtre, divertir, devoir.
+  etapes:
+  - type: methode
+    titre: Divertir
+    texte: Amuser, faire passer un bon moment, mais aussi détourner l'attention (sens de Pascal).
+  - type: methode
+    titre: Doit-il
+    texte: Est-ce sa fonction première, une obligation, une possibilité ?
+  - type: methode
+    titre: Problématique
+    texte: Le plaisir du spectateur est-il une fin en soi ou un moyen de le faire réfléchir ?
+  - type: conc
+    titre: Réponse
+    texte: <mark>Définir les mots ouvre le débat.</mark>
+- titre: Rédiger un paragraphe
+  difficulte: 2
+  type: methode
+  enonce: 'Rédige un paragraphe argumentatif sur l''idée : « La lumière peut remplacer le décor. »'
+  indice: Idée, explication, exemple, analyse.
+  etapes:
+  - type: methode
+    titre: Idée
+    texte: La lumière peut créer des espaces sans aucun décor.
+  - type: methode
+    titre: Explication
+    texte: Depuis Appia, elle modèle l'espace ; Vilar découpait des lieux sur un plateau nu.
+  - type: methode
+    titre: Exemple
+    texte: Dans un spectacle vu, un rectangle de lumière au sol devenait une cellule, puis s'élargissait en place publique.
+  - type: methode
+    titre: Analyse
+    texte: 'Le spectateur imagine les murs : l''espace devient mental et mobile.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une idée prouvée par un exemple précis et analysé.</mark>
+- titre: Le catalogue d'exemples
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Comme chez Brecht, Artaud, Brook, Grotowski, Mnouchkine et Wilson, le corps est important. » Corrige.'
+  indice: Précision.
+  etapes:
+  - type: piege
+    titre: Problème
+    texte: 'Une liste de noms ne prouve rien : aucun exemple n''est décrit ni analysé.'
+  - type: methode
+    titre: Correction
+    texte: 'Choisir un ou deux exemples et les développer : le cri muet de Helene Weigel dans Mère Courage, analysé.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Moins d'exemples, mieux analysés.</mark>
+- titre: Plan détaillé
+  difficulte: 3
+  type: bac
+  enonce: 'Propose un plan détaillé pour : « Le spectateur doit-il croire à ce qu''il voit ? »'
+  indice: Illusion, distance, autres voies.
+  etapes:
+  - type: methode
+    titre: I
+    texte: 'L''illusion comme force : naturalisme d''Antoine, quatrième mur, émotion du spectateur ; exemple d''un spectacle vu.'
+  - type: methode
+    titre: II
+    texte: 'La distance comme liberté : Brecht et la distanciation ; conventions de l''opéra de Pékin ; le spectateur qui juge.'
+  - type: methode
+    titre: III
+    texte: 'Au-delà : immersion, performance, postdramatique ; le spectateur croit moins à une fiction qu''il ne vit une expérience.'
+  - type: conc
+    titre: Conclusion
+    texte: '<mark>Croire ou non n''est pas l''essentiel : le théâtre agit par le jeu entre adhésion et conscience.</mark>'

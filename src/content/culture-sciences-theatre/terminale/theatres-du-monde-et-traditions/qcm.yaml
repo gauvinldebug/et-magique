@@ -1,0 +1,37 @@
+questions:
+- question: 'Le nô est codifié par :'
+  choix:
+  - Zeami
+  - Okuni
+  - Mei Lanfang
+  - Bharata
+  bonne: 0
+  explication: XIVe-XVe siècles.
+  revoir: cours
+- question: 'Au kabuki, l''onnagata est :'
+  choix:
+  - un acteur qui joue les rôles féminins
+  - une marionnette
+  - la passerelle
+  - le chœur
+  bonne: 0
+  explication: Les femmes en sont exclues depuis le XVIIe siècle.
+  revoir: cours
+- question: 'Le wayang kulit est un théâtre :'
+  choix:
+  - d'ombres
+  - masqué
+  - de marionnettes à fils
+  - acrobatique
+  bonne: 0
+  explication: Java et Bali.
+  revoir: cours
+- question: 'Brecht admire en 1935 le jeu de :'
+  choix:
+  - Mei Lanfang
+  - Zeami
+  - Okuni
+  - Cieślak
+  bonne: 0
+  explication: À Moscou.
+  revoir: cours
