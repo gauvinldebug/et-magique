@@ -1,0 +1,37 @@
+questions:
+- question: La vitesse initiale se mesure…
+  choix:
+  - au début de la réaction, substrat en excès
+  - à la fin de la réaction
+  - au plateau
+  - quand le substrat est épuisé
+  bonne: 0
+  explication: Tangente à l'origine.
+  revoir: cours
+- question: La saturation de l'enzyme signifie que…
+  choix:
+  - tous ses sites actifs sont occupés
+  - elle est dénaturée
+  - elle n'a plus de substrat
+  - elle est inhibée
+  bonne: 0
+  explication: Plateau vi max.
+  revoir: cours
+- question: Au-delà de sa température optimale, une enzyme…
+  choix:
+  - est dénaturée et perd son activité
+  - devient plus rapide
+  - change de substrat
+  - se transforme en proenzyme
+  bonne: 0
+  explication: Liaisons faibles rompues.
+  revoir: cours
+- question: La rétro-inhibition est…
+  choix:
+  - l'inhibition d'une enzyme clé par le produit final de la voie
+  - l'activation par le substrat
+  - la dénaturation par la chaleur
+  - la coupure d'une proenzyme
+  bonne: 0
+  explication: Boucle de régulation.
+  revoir: cours

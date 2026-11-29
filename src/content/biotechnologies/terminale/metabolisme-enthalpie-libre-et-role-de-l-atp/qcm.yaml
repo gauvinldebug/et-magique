@@ -1,0 +1,37 @@
+questions:
+- question: Une réaction de ΔrG = −20 kJ/mol…
+  choix:
+  - évolue spontanément dans le sens direct
+  - est endergonique
+  - est à l'équilibre
+  - est forcément rapide
+  bonne: 0
+  explication: 'Négatif : exergonique.'
+  revoir: cours
+- question: Le cycle de Calvin est…
+  choix:
+  - une voie anabolique
+  - une voie catabolique
+  - une fermentation
+  - une hydrolyse
+  bonne: 0
+  explication: Synthèse de sucres à partir de CO₂.
+  revoir: cours
+- question: Lors d'un couplage, on conclut grâce…
+  choix:
+  - au signe de la somme algébrique des ΔrG
+  - au ΔrG de la réaction endergonique seule
+  - à la vitesse
+  - à la valeur absolue la plus grande
+  bonne: 0
+  explication: Somme avec signes.
+  revoir: cours
+- question: L'hydrolyse de l'ATP en conditions standard a un ΔrG'° d'environ…
+  choix:
+  - −30,5 kJ/mol
+  - +30,5 kJ/mol
+  - −2870 kJ/mol
+  - 0 kJ/mol
+  bonne: 0
+  explication: Liaison à haut potentiel.
+  revoir: cours

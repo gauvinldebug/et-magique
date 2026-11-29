@@ -1,0 +1,58 @@
+exercices:
+- titre: Plasmocyte
+  difficulte: 1
+  type: application
+  enonce: Pourquoi le réticulum endoplasmique granuleux est-il très développé dans un plasmocyte ?
+  indice: Ce que sécrète la cellule.
+  etapes:
+  - type: methode
+    titre: Fonction
+    texte: Le plasmocyte synthétise et sécrète d'énormes quantités d'anticorps, des protéines.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le REG porte les ribosomes qui synthétisent les anticorps destinés à la sécrétion.</mark>
+- titre: Sérodiagnostic
+  difficulte: 2
+  type: methode
+  enonce: 'Résultats : IgM négatives, IgG positives à un taux stable sur deux prélèvements à trois semaines d''intervalle. Interprète.'
+  indice: IgM et évolution des IgG.
+  etapes:
+  - type: methode
+    titre: IgM
+    texte: 'Absentes : pas d''infection récente.'
+  - type: methode
+    titre: IgG
+    texte: 'Présentes et stables : contact ancien.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Infection ancienne ou vaccination : le patient est immunisé.</mark>'
+- titre: Opsonisation
+  difficulte: 2
+  type: bac
+  enonce: 'On compte les bactéries phagocytées par macrophage : 2 sans sérum, 15 avec un sérum contenant des anticorps anti-bactéries. Interprète.'
+  indice: Rôle du fragment Fc.
+  etapes:
+  - type: methode
+    titre: Constat
+    texte: La phagocytose est environ 7 fois plus efficace avec anticorps.
+  - type: methode
+    titre: Explication
+    texte: Les anticorps fixés sur les bactéries sont reconnus par les récepteurs du Fc des macrophages.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les anticorps opsonisent les bactéries et facilitent leur phagocytose.</mark>
+- titre: IgG et maladie
+  difficulte: 2
+  type: piege
+  enonce: Un élève voit des IgG anti-rubéole chez une patiente et conclut qu'elle a la rubéole. Corrige.
+  indice: Persistance des IgG.
+  etapes:
+  - type: methode
+    titre: Erreur
+    texte: Les IgG persistent des années après une infection ou un vaccin.
+  - type: methode
+    titre: Ce qu'il faut
+    texte: Rechercher des IgM et suivre l'évolution des IgG.
+  - type: conc
+    titre: Correction
+    texte: <mark>Des IgG seules indiquent une immunité, pas une rubéole en cours.</mark>

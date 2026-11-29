@@ -1,0 +1,61 @@
+exercices:
+- titre: Type de vaccin
+  difficulte: 1
+  type: application
+  enonce: Le vaccin antitétanique contient la toxine tétanique traitée au formol et un sel d'aluminium. Nomme ses deux constituants et leur rôle.
+  indice: Antigène et adjuvant.
+  etapes:
+  - type: methode
+    titre: Toxine traitée
+    texte: 'Anatoxine : antigène non pathogène qui induit des anticorps neutralisants.'
+  - type: methode
+    titre: Sel d'aluminium
+    texte: 'Adjuvant : augmente la réponse.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Anatoxine (antigène) et adjuvant (immunogénicité).</mark>
+- titre: Choisir
+  difficulte: 2
+  type: methode
+  enonce: Un randonneur est mordu par une vipère. Faut-il le vacciner ou lui faire une sérothérapie ? Justifie.
+  indice: Délai d'efficacité.
+  etapes:
+  - type: methode
+    titre: Urgence
+    texte: Le venin agit en quelques heures.
+  - type: methode
+    titre: Vaccin
+    texte: Il mettrait des semaines à agir.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Sérothérapie (antivenin) : les anticorps neutralisent le venin immédiatement.</mark>'
+- titre: Transfert de sérum
+  difficulte: 2
+  type: bac
+  enonce: On injecte à une souris A le sérum d'une souris B vaccinée contre une toxine. A survit à la toxine le lendemain, mais meurt si on l'expose deux mois plus tard. Explique.
+  indice: Immunité passive.
+  etapes:
+  - type: methode
+    titre: Le lendemain
+    texte: 'Les anticorps de B neutralisent la toxine : protection immédiate.'
+  - type: methode
+    titre: Deux mois plus tard
+    texte: Les anticorps injectés ont été dégradés ; A n'a pas de lymphocytes mémoire.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La sérothérapie donne une protection immédiate mais temporaire, sans mémoire.</mark>
+- titre: Vacciner les autres
+  difficulte: 2
+  type: piege
+  enonce: 'Un parent dit : « Je ne fais pas vacciner mon enfant, ça ne regarde que lui. » Quel argument scientifique lui opposer ?'
+  indice: Protection collective.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Un enfant non vacciné peut transmettre la maladie à des personnes qui ne peuvent pas être vaccinées.
+  - type: methode
+    titre: Seuil
+    texte: Sous 95 % de couverture, la rougeole recircule.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La vaccination protège aussi les autres : elle maintient la protection collective.</mark>'

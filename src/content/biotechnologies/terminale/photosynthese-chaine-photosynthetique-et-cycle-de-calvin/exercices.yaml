@@ -1,0 +1,61 @@
+exercices:
+- titre: Localiser
+  difficulte: 1
+  type: application
+  enonce: Où ont lieu, dans le chloroplaste, la photolyse de l'eau et la fixation du CO₂ ?
+  indice: Membrane ou stroma.
+  etapes:
+  - type: methode
+    titre: Photolyse
+    texte: Au photosystème II, dans la membrane des thylakoïdes.
+  - type: methode
+    titre: Fixation du CO₂
+    texte: Cycle de Calvin, dans le stroma.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Photolyse : membrane des thylakoïdes ; fixation du CO₂ : stroma.</mark>'
+- titre: Rôle de la lumière
+  difficulte: 2
+  type: methode
+  enonce: E'°(O₂/H₂O) = +0,82 V et E'°(NADP⁺/NADPH) = −0,32 V. Explique pourquoi le transfert d'électrons de l'eau vers le NADP⁺ nécessite de la lumière.
+  indice: Sens spontané des électrons.
+  etapes:
+  - type: methode
+    titre: Sens spontané
+    texte: Les électrons vont du bas vers le haut des potentiels, donc de NADPH vers O₂.
+  - type: methode
+    titre: Transfert voulu
+    texte: 'De l''eau (+0,82 V) vers NADP⁺ (−0,32 V) : sens inverse, non spontané.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La lumière excite les photosystèmes, abaisse leur potentiel et fournit l'énergie de ce transfert non spontané.</mark>
+- titre: Bilan de Calvin
+  difficulte: 2
+  type: bac
+  enonce: Combien d'ATP et de NADPH faut-il pour produire un glucose, sachant qu'il faut 3 CO₂, 9 ATP et 6 NADPH pour un G3P ?
+  indice: Un glucose = deux G3P.
+  etapes:
+  - type: calcul
+    titre: CO₂
+    texte: 6 carbones, donc 2 G3P et 6 CO₂.
+  - type: calcul
+    titre: Coût
+    texte: 2 × 9 = 18 ATP et 2 × 6 = 12 NADPH.
+  - type: conc
+    titre: Réponse
+    texte: <mark>18 ATP et 12 NADPH par glucose.</mark>
+- titre: Algues à l'obscurité
+  difficulte: 2
+  type: piege
+  enonce: À l'obscurité, le taux d'O₂ autour de microalgues diminue. Un élève conclut que les algues sont mortes. Corrige.
+  indice: Que font les algues en permanence ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Les algues respirent en permanence et consomment de l'O₂.
+  - type: methode
+    titre: Obscurité
+    texte: 'Sans lumière, la photosynthèse s''arrête : seule la respiration reste.'
+  - type: conc
+    titre: Correction
+    texte: '<mark>Les algues sont vivantes : elles respirent, et ne produisent plus d''O₂ faute de lumière.</mark>'

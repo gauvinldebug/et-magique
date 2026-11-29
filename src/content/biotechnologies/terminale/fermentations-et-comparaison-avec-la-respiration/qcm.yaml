@@ -1,0 +1,37 @@
+questions:
+- question: Dans une fermentation, l'accepteur final d'électrons est…
+  choix:
+  - une molécule organique dérivée du glucose
+  - le dioxygène
+  - le nitrate
+  - l'ATP
+  bonne: 0
+  explication: Pyruvate ou dérivé.
+  revoir: cours
+- question: La fermentation alcoolique produit…
+  choix:
+  - de l'éthanol et du CO₂
+  - du lactate seul
+  - du CO₂ et de l'eau seulement
+  - du dioxygène
+  bonne: 0
+  explication: Levures.
+  revoir: cours
+- question: L'ATP d'une fermentation est produit par…
+  choix:
+  - phosphorylation au niveau du substrat
+  - phosphorylation oxydative
+  - l'ATP synthase
+  - la chaîne respiratoire
+  bonne: 0
+  explication: Glycolyse.
+  revoir: cours
+- question: Les étapes finales d'une fermentation servent à…
+  choix:
+  - régénérer le NAD⁺
+  - produire de l'ATP
+  - fixer le CO₂
+  - consommer l'O₂
+  bonne: 0
+  explication: Sinon la glycolyse s'arrête.
+  revoir: cours

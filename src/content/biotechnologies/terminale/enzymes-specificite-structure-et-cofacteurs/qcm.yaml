@@ -1,0 +1,37 @@
+questions:
+- question: Une enzyme dénaturée…
+  choix:
+  - perd son activité car son site actif est déformé
+  - devient plus active
+  - change de spécificité
+  - reste active à 100 °C
+  bonne: 0
+  explication: Structure 3D.
+  revoir: cours
+- question: Le premier nombre d'un numéro EC indique…
+  choix:
+  - la classe de réaction
+  - l'organisme d'origine
+  - la masse de l'enzyme
+  - l'année de découverte
+  bonne: 0
+  explication: 1 à 7.
+  revoir: cours
+- question: Un groupement prosthétique est…
+  choix:
+  - un cofacteur lié de façon permanente à l'enzyme
+  - une proenzyme
+  - un substrat
+  - un inhibiteur
+  bonne: 0
+  explication: Hème, FAD lié.
+  revoir: cours
+- question: Le NAD⁺ provient chez l'être humain…
+  choix:
+  - de la vitamine B3
+  - de la vitamine C
+  - du glucose
+  - de l'ATP
+  bonne: 0
+  explication: Niacine.
+  revoir: cours

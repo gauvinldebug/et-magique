@@ -1,0 +1,61 @@
+exercices:
+- titre: Localiser
+  difficulte: 1
+  type: application
+  enonce: Indique le lieu, dans une cellule eucaryote, de la glycolyse, du cycle de Krebs et de la chaîne respiratoire.
+  indice: Cytoplasme ou mitochondrie.
+  etapes:
+  - type: methode
+    titre: Glycolyse
+    texte: Cytoplasme.
+  - type: methode
+    titre: Krebs
+    texte: Matrice mitochondriale.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Glycolyse : cytoplasme ; Krebs : matrice ; chaîne respiratoire : membrane interne de la mitochondrie.</mark>'
+- titre: Bilan de la glycolyse
+  difficulte: 2
+  type: methode
+  enonce: La glycolyse consomme 2 ATP et en produit 4. Elle réduit 2 NAD⁺. Établis son bilan énergétique et dis pourquoi elle est une oxydation partielle.
+  indice: Gain net ; ce que contient encore le pyruvate.
+  etapes:
+  - type: calcul
+    titre: ATP
+    texte: 4 − 2 = 2 ATP nets par glucose.
+  - type: methode
+    titre: Oxydation partielle
+    texte: Le pyruvate garde 3 carbones et beaucoup d'énergie ; aucun CO₂ n'est produit.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Gain net de 2 ATP et 2 NADH ; oxydation partielle car le glucose n'est pas transformé en CO₂.</mark>
+- titre: Compter les CO₂
+  difficulte: 2
+  type: bac
+  enonce: Montre, à partir des étapes, que la respiration produit 6 CO₂ par glucose.
+  indice: Décarboxylations et tours de Krebs.
+  etapes:
+  - type: calcul
+    titre: Décarboxylation
+    texte: 2 pyruvates → 2 CO₂.
+  - type: calcul
+    titre: Krebs
+    texte: 2 tours × 2 CO₂ = 4 CO₂.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>2 + 4 = 6 CO₂ : tous les carbones du glucose sont oxydés.</mark>'
+- titre: Rôle de l'O₂
+  difficulte: 2
+  type: piege
+  enonce: Un élève affirme que le dioxygène sert à fabriquer le CO₂ dans le cycle de Krebs. Corrige.
+  indice: Où intervient O₂ ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le cycle de Krebs ne consomme pas d'O₂ ; le CO₂ provient des carbones de l'acétyl.
+  - type: methode
+    titre: Vrai rôle
+    texte: O₂ est l'accepteur final de la chaîne respiratoire, réduit en eau.
+  - type: conc
+    titre: Correction
+    texte: <mark>O₂ est réduit en H₂O en fin de chaîne ; le CO₂ vient du glucose.</mark>

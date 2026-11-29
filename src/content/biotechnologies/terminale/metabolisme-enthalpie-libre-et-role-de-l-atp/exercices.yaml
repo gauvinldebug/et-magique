@@ -1,0 +1,61 @@
+exercices:
+- titre: Classer des voies
+  difficulte: 1
+  type: application
+  enonce: 'Classe en catabolisme ou anabolisme : glycogénolyse, cycle de Calvin, lipolyse, biosynthèse d''un acide aminé.'
+  indice: Dégradation ou synthèse ?
+  etapes:
+  - type: methode
+    titre: Dégradation
+    texte: Glycogénolyse (glycogène → glucose) et lipolyse (triglycérides → glycérol + acides gras).
+  - type: methode
+    titre: Synthèse
+    texte: Cycle de Calvin (CO₂ → sucres) et biosynthèse d'un acide aminé.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Catabolisme : glycogénolyse, lipolyse. Anabolisme : cycle de Calvin, biosynthèse d''acide aminé.</mark>'
+- titre: Couplage dans la glycolyse
+  difficulte: 2
+  type: methode
+  enonce: 'Phosphoénolpyruvate + H₂O → pyruvate + Pᵢ : ΔrG''° = −61,9 kJ/mol. ADP + Pᵢ → ATP + H₂O : ΔrG''° = +30,5 kJ/mol. Écris la réaction couplée et conclus.'
+  indice: Additionne les équations puis les ΔrG.
+  etapes:
+  - type: methode
+    titre: Équation
+    texte: Phosphoénolpyruvate + ADP → pyruvate + ATP.
+  - type: calcul
+    titre: Somme
+    texte: −61,9 + 30,5 = −31,4 kJ/mol.
+  - type: conc
+    titre: Conclusion
+    texte: '<mark>ΔrG''° = −31,4 kJ/mol < 0 : la synthèse d''ATP est possible grâce au couplage.</mark>'
+- titre: Sens d'une réaction
+  difficulte: 2
+  type: bac
+  enonce: Pour la réaction glucose-1-phosphate → glucose-6-phosphate, ΔrG'° = −7,3 kJ/mol. Quel est le sens d'évolution spontanée en conditions standard ? Et pour la réaction inverse ?
+  indice: Signe de ΔrG'°.
+  etapes:
+  - type: methode
+    titre: Sens direct
+    texte: 'ΔrG''° < 0 : spontanée dans le sens direct.'
+  - type: methode
+    titre: Inverse
+    texte: 'Son ΔrG''° vaut +7,3 kJ/mol : non spontanée.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Glucose-1-P → glucose-6-P est spontanée ; l'inverse ne l'est pas en conditions standard.</mark>
+- titre: Valeurs absolues
+  difficulte: 2
+  type: piege
+  enonce: Pour un couplage (+13,8 et −30,5 kJ/mol), un élève écrit ΔrG'° = 13,8 + 30,5 = 44,3 kJ/mol et conclut que la réaction est impossible. Corrige.
+  indice: Somme algébrique.
+  etapes:
+  - type: methode
+    titre: Erreur
+    texte: Il a additionné les valeurs absolues, en oubliant le signe négatif.
+  - type: calcul
+    titre: Calcul juste
+    texte: +13,8 − 30,5 = −16,7 kJ/mol.
+  - type: conc
+    titre: Correction
+    texte: '<mark>ΔrG''° = −16,7 kJ/mol : la réaction couplée est spontanée.</mark>'
