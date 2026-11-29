@@ -1,0 +1,46 @@
+exercices:
+- titre: Dériver des composées
+  difficulte: 2
+  type: methode
+  enonce: Dérive f(x) = √(x² + 9) et g(x) = ln(3x + 1).
+  indice: √X = X^(1/2), ou (√u)' = u'/(2√u).
+  etapes:
+  - type: calcul
+    titre: f
+    texte: f'(x) = 2x ÷ (2√(x² + 9)) = x/√(x² + 9).
+  - type: calcul
+    titre: g
+    texte: g'(x) = 3/(3x + 1).
+  - type: conc
+    titre: Réponse
+    texte: <mark>f'(x) = x/√(x² + 9) et g'(x) = 3/(3x + 1).</mark>
+- titre: Primitive avec u'eᵘ
+  difficulte: 2
+  type: methode
+  enonce: Trouve une primitive de h(x) = x e^(x²).
+  indice: u = x², u' = 2x.
+  etapes:
+  - type: methode
+    titre: Repérer
+    texte: x e^(x²) = ½ × 2x e^(x²) = ½ u' eᵘ.
+  - type: calcul
+    titre: Primitive
+    texte: H(x) = ½ e^(x²).
+  - type: conc
+    titre: Réponse
+    texte: <mark>H(x) = ½ e^(x²).</mark>
+- titre: Intégrale
+  difficulte: 3
+  type: bac
+  enonce: Calcule ∫ de 0 à 1 de 2x/(x² + 1) dx.
+  indice: u'/u.
+  etapes:
+  - type: calcul
+    titre: Primitive
+    texte: ln(x² + 1).
+  - type: calcul
+    titre: Calcul
+    texte: ln 2 − ln 1 = ln 2.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'intégrale vaut ln 2 ≈ 0,693.</mark>

@@ -1,0 +1,46 @@
+exercices:
+- titre: Facteur de puissance
+  difficulte: 1
+  type: application
+  enonce: Un moteur alimenté sous 230 V absorbe 6,5 A et une puissance active de 1 200 W. Calcule S et k.
+  indice: S = U × I.
+  etapes:
+  - type: calcul
+    titre: Apparente
+    texte: S = 230 × 6,5 = 1 495 VA.
+  - type: calcul
+    titre: Facteur
+    texte: k = 1 200 ÷ 1 495 ≈ 0,80.
+  - type: conc
+    titre: Réponse
+    texte: <mark>S ≈ 1 500 VA et k ≈ 0,80.</mark>
+- titre: Transformateur
+  difficulte: 2
+  type: methode
+  enonce: 'Un transformateur abaisse 230 V en 12 V. Son primaire a 1 150 spires. Combien de spires au secondaire ? Il délivre 60 W avec un rendement de 92 % : quelle puissance absorbe-t-il ?'
+  indice: m = N₂/N₁ = U₂/U₁.
+  etapes:
+  - type: calcul
+    titre: Spires
+    texte: N₂ = 1 150 × 12 ÷ 230 = 60 spires.
+  - type: calcul
+    titre: Puissance
+    texte: P₁ = 60 ÷ 0,92 ≈ 65,2 W.
+  - type: conc
+    titre: Réponse
+    texte: <mark>60 spires ; environ 65 W absorbés.</mark>
+- titre: Protection
+  difficulte: 1
+  type: piege
+  enonce: 'Un élève dit : « Le disjoncteur du tableau électrique suffit à protéger une personne qui touche un fil. » Corrige.'
+  indice: Quelle intensité fait déclencher un disjoncteur de 16 A ?
+  etapes:
+  - type: methode
+    titre: Disjoncteur
+    texte: 'Il coupe au-delà de 16 A : bien trop pour le corps humain.'
+  - type: methode
+    titre: Différentiel
+    texte: Il détecte une fuite de 30 mA vers la terre.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est le disjoncteur différentiel 30 mA qui protège les personnes ; le disjoncteur protège les câbles.</mark>

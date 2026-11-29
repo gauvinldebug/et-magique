@@ -1,0 +1,46 @@
+exercices:
+- titre: Polarité
+  difficulte: 1
+  type: application
+  enonce: Dans une pile zinc-argent, le zinc constitue la borne −. Quel est le réducteur ? Où a lieu la réduction ?
+  indice: Les électrons sortent de la borne −.
+  etapes:
+  - type: methode
+    titre: Borne −
+    texte: 'Le zinc y est oxydé : c''est le réducteur.'
+  - type: methode
+    titre: Borne +
+    texte: Les ions argent y sont réduits.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Réducteur : Zn ; réduction à l''électrode d''argent (borne +).</mark>'
+- titre: Bilan de matière
+  difficulte: 3
+  type: bac
+  enonce: Un accumulateur débite 2,0 A pendant 3 h. Au niveau de la borne −, chaque atome de zinc oxydé libère 2 électrons. Quelle masse de zinc (M = 65,4 g/mol) est consommée ?
+  indice: n(e⁻) = I Δt/F.
+  etapes:
+  - type: calcul
+    titre: Charge
+    texte: 2,0 × 10 800 = 21 600 C ; n(e⁻) ≈ 0,224 mol.
+  - type: calcul
+    titre: Zinc
+    texte: n(Zn) ≈ 0,112 mol ; m ≈ 7,3 g.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 7,3 g de zinc.</mark>
+- titre: Hydrogène et climat
+  difficulte: 2
+  type: piege
+  enonce: Un bus à hydrogène est-il forcément sans impact climatique ?
+  indice: D'où vient le dihydrogène ?
+  etapes:
+  - type: methode
+    titre: À l’usage
+    texte: La pile ne rejette que de l'eau.
+  - type: methode
+    titre: Production
+    texte: Le dihydrogène est souvent produit à partir de méthane, ce qui rejette du CO₂.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : son bilan dépend de la production de l''hydrogène ; il n''est bas que si l''hydrogène vient d''une électrolyse alimentée par une électricité décarbonée.</mark>'

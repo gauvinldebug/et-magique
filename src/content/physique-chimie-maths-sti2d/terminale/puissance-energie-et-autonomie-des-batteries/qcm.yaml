@@ -1,0 +1,28 @@
+questions:
+- question: La puissance instantanée est…
+  choix:
+  - la dérivée de l'énergie par rapport au temps
+  - l'aire sous la courbe de l'énergie
+  - l'énergie multipliée par le temps
+  - la capacité de la batterie
+  bonne: 0
+  explication: p = dE/dt.
+  revoir: cours
+- question: Une batterie de 12 V et 60 Ah stocke…
+  choix:
+  - 720 Wh
+  - 72 Wh
+  - 5 Wh
+  - 60 Wh
+  bonne: 0
+  explication: E = U × Q.
+  revoir: cours
+- question: Un accumulateur, contrairement à une pile…
+  choix:
+  - est rechargeable
+  - ne contient pas de réactifs
+  - fournit un courant alternatif
+  - n'a pas de borne négative
+  bonne: 0
+  explication: Réaction réversible.
+  revoir: cours

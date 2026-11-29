@@ -1,0 +1,28 @@
+questions:
+- question: Le flux thermique s'exprime en…
+  choix:
+  - watts
+  - joules
+  - kelvins
+  - K/W
+  bonne: 0
+  explication: C'est une puissance.
+  revoir: cours
+- question: Pour deux couches successives, la résistance totale est…
+  choix:
+  - la somme des résistances
+  - le produit
+  - la plus grande
+  - la moyenne
+  bonne: 0
+  explication: Comme des résistances en série.
+  revoir: cours
+- question: Doubler l'épaisseur d'un isolant…
+  choix:
+  - double sa résistance thermique
+  - divise sa résistance par 2
+  - ne change rien
+  - double le flux
+  bonne: 0
+  explication: R = e/(λS).
+  revoir: cours

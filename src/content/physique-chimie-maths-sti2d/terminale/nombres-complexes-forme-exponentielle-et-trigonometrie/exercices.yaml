@@ -1,0 +1,46 @@
+exercices:
+- titre: Forme exponentielle
+  difficulte: 1
+  type: application
+  enonce: Écris z = −3i et w = 2 + 2i sous forme exponentielle.
+  indice: Module, puis argument sur le cercle.
+  etapes:
+  - type: calcul
+    titre: z
+    texte: '|z| = 3, argument −π/2 : z = 3 e^(−iπ/2).'
+  - type: calcul
+    titre: w
+    texte: '|w| = 2√2, argument π/4 : w = 2√2 e^(iπ/4).'
+  - type: conc
+    titre: Réponse
+    texte: <mark>z = 3 e^(−iπ/2) et w = 2√2 e^(iπ/4).</mark>
+- titre: Regrouper deux signaux
+  difficulte: 2
+  type: methode
+  enonce: Écris s(t) = 3 cos(100t) + 4 sin(100t) sous la forme A cos(100t + φ).
+  indice: A = √(a² + b²), cos φ = a/A, sin φ = −b/A.
+  etapes:
+  - type: calcul
+    titre: Amplitude
+    texte: A = √(9 + 16) = 5.
+  - type: calcul
+    titre: Phase
+    texte: 'cos φ = 0,6 et sin φ = −0,8 : φ ≈ −0,927 rad.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>s(t) = 5 cos(100t − 0,927).</mark>
+- titre: Linéariser pour intégrer
+  difficulte: 3
+  type: bac
+  enonce: Calcule la valeur moyenne de sin²(t) sur [0 ; 2π].
+  indice: sin² t = (1 − cos 2t)/2.
+  etapes:
+  - type: calcul
+    titre: Primitive
+    texte: t/2 − sin(2t)/4.
+  - type: calcul
+    titre: Intégrale
+    texte: (π − 0) − (0 − 0) = π.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Valeur moyenne π ÷ 2π = 1/2.</mark>

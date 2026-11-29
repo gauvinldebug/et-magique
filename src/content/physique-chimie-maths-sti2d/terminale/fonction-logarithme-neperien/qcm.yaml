@@ -1,0 +1,28 @@
+questions:
+- question: ln(e⁵) vaut…
+  choix:
+  - '5'
+  - e⁵
+  - ln 5
+  - 1/5
+  bonne: 0
+  explication: ln(eˣ) = x.
+  revoir: cours
+- question: La dérivée de ln x est…
+  choix:
+  - 1/x
+  - ln x
+  - eˣ
+  - x
+  bonne: 0
+  explication: Sur ]0 ; +∞[.
+  revoir: cours
+- question: ln(a²b) est égal à…
+  choix:
+  - 2 ln a + ln b
+  - ln(2a) + ln b
+  - 2 ln(a + b)
+  - (ln a)² + ln b
+  bonne: 0
+  explication: Produit et puissance.
+  revoir: cours

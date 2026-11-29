@@ -1,0 +1,28 @@
+questions:
+- question: Après trois demi-vies, il reste…
+  choix:
+  - 1/8 des noyaux
+  - 1/3 des noyaux
+  - aucun noyau
+  - 1/6 des noyaux
+  bonne: 0
+  explication: (1/2)³.
+  revoir: cours
+- question: L'activité d'une source s'exprime en…
+  choix:
+  - becquerels
+  - grays
+  - joules
+  - hertz uniquement
+  bonne: 0
+  explication: Désintégrations par seconde.
+  revoir: cours
+- question: L'énergie libérée par une réaction nucléaire vient…
+  choix:
+  - du défaut de masse
+  - de la combustion
+  - de la chaleur du réacteur
+  - des électrons
+  bonne: 0
+  explication: E = Δm c².
+  revoir: cours

@@ -1,0 +1,28 @@
+questions:
+- question: Dans l'eau, la pression augmente d'environ 1 bar tous les…
+  choix:
+  - 10 m
+  - 1 m
+  - 100 m
+  - 1 km
+  bonne: 0
+  explication: ρ g h = 1 000 × 9,81 × 10 ≈ 10⁵ Pa.
+  revoir: cours
+- question: 1 bar vaut…
+  choix:
+  - 10⁵ Pa
+  - 10³ Pa
+  - 1 Pa
+  - 10⁶ Pa
+  bonne: 0
+  explication: Ordre de grandeur de la pression atmosphérique.
+  revoir: cours
+- question: Deux points à la même profondeur dans un même liquide au repos…
+  choix:
+  - ont la même pression
+  - ont des pressions différentes selon la forme du récipient
+  - sont à la pression atmosphérique
+  - ont une pression nulle
+  bonne: 0
+  explication: Principe fondamental de l'hydrostatique.
+  revoir: cours

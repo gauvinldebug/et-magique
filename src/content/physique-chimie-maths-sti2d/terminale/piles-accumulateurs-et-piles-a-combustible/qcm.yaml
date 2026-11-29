@@ -1,0 +1,28 @@
+questions:
+- question: Dans une pile en fonctionnement, l'oxydation a lieu…
+  choix:
+  - à la borne −
+  - à la borne +
+  - dans le fil
+  - dans le pont salin uniquement
+  bonne: 0
+  explication: Le réducteur cède ses électrons.
+  revoir: cours
+- question: Une pile à combustible à hydrogène rejette…
+  choix:
+  - de l'eau
+  - du CO₂
+  - du méthane
+  - de l'ozone
+  bonne: 0
+  explication: 2 H₂ + O₂ → 2 H₂O.
+  revoir: cours
+- question: Recharger un accumulateur, c'est…
+  choix:
+  - forcer la réaction inverse avec de l'énergie électrique
+  - ajouter de l'électrolyte
+  - changer les électrodes
+  - inverser ses bornes
+  bonne: 0
+  explication: La réaction est réversible.
+  revoir: cours

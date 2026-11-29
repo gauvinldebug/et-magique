@@ -1,0 +1,31 @@
+exercices:
+- titre: Antenne FM
+  difficulte: 1
+  type: application
+  enonce: Une station FM émet à 96,0 MHz. Calcule la longueur d'onde et la longueur d'une antenne demi-onde.
+  indice: λ = c/f.
+  etapes:
+  - type: calcul
+    titre: Longueur d’onde
+    texte: 3,00 × 10⁸ ÷ 96,0 × 10⁶ ≈ 3,13 m.
+  - type: calcul
+    titre: Demi-onde
+    texte: 3,13 ÷ 2 ≈ 1,56 m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>λ ≈ 3,1 m ; antenne d'environ 1,6 m.</mark>
+- titre: Partager le milieu
+  difficulte: 2
+  type: methode
+  enonce: Deux radios émettent dans la même ville avec les porteuses 98,2 MHz et 101,5 MHz. Pourquoi ne se brouillent-elles pas ? Que fait le récepteur ?
+  indice: Pense aux bandes de fréquences.
+  etapes:
+  - type: methode
+    titre: Transposition
+    texte: Chaque message est déplacé autour de sa porteuse, dans une bande étroite.
+  - type: methode
+    titre: Récepteur
+    texte: Il sélectionne une bande, puis démodule.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Leurs spectres occupent des bandes distinctes ; le récepteur filtre la bande choisie et démodule pour retrouver le son.</mark>

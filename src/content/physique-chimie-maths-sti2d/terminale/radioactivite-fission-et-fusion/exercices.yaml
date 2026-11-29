@@ -1,0 +1,46 @@
+exercices:
+- titre: Demi-vie
+  difficulte: 1
+  type: application
+  enonce: Une source de césium 137 (t½ = 30 ans) a une activité de 4 000 Bq. Quelle sera son activité dans 90 ans ?
+  indice: 90 ans = 3 demi-vies.
+  etapes:
+  - type: calcul
+    titre: Nombre de demi-vies
+    texte: 90 ÷ 30 = 3.
+  - type: calcul
+    titre: Activité
+    texte: 4 000 ÷ 2³ = 500 Bq.
+  - type: conc
+    titre: Réponse
+    texte: <mark>500 Bq.</mark>
+- titre: Loi exponentielle
+  difficulte: 2
+  type: methode
+  enonce: Pour le carbone 14, λ ≈ 1,21 × 10⁻⁴ an⁻¹. Quelle fraction de carbone 14 reste-t-il après 10 000 ans ?
+  indice: N/N(0) = e^(−λt).
+  etapes:
+  - type: calcul
+    titre: Exposant
+    texte: λt = 1,21 × 10⁻⁴ × 10 000 = 1,21.
+  - type: calcul
+    titre: Fraction
+    texte: e^(−1,21) ≈ 0,298.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il reste environ 30 % du carbone 14.</mark>
+- titre: Équation nucléaire
+  difficulte: 2
+  type: methode
+  enonce: 'Complète la fission : ²³⁵₉₂U + ¹₀n → ⁹²₃₆Kr + ᴬ_Z Ba + 3 ¹₀n. Est-ce une fission ou une fusion ?'
+  indice: Conserve A et Z.
+  etapes:
+  - type: calcul
+    titre: Nucléons
+    texte: 235 + 1 = 92 + A + 3, donc A = 141.
+  - type: calcul
+    titre: Charges
+    texte: 92 = 36 + Z, donc Z = 56.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Baryum ¹⁴¹₅₆Ba ; c'est une fission (un noyau lourd se casse).</mark>

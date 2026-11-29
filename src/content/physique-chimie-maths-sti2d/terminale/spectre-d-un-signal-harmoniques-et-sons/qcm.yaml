@@ -1,0 +1,28 @@
+questions:
+- question: L'harmonique de rang 4 d'un signal de 150 Hz a pour fréquence…
+  choix:
+  - 600 Hz
+  - 154 Hz
+  - 37,5 Hz
+  - 450 Hz
+  bonne: 0
+  explication: 4 × 150.
+  revoir: cours
+- question: Le timbre d'un son dépend…
+  choix:
+  - de ses harmoniques
+  - seulement de sa fréquence fondamentale
+  - de son niveau sonore
+  - de la célérité du son
+  bonne: 0
+  explication: La « couleur » du son.
+  revoir: cours
+- question: Un son pur ne contient…
+  choix:
+  - qu'une seule fréquence
+  - que des harmoniques pairs
+  - aucune fréquence
+  - que la composante continue
+  bonne: 0
+  explication: Une seule sinusoïde.
+  revoir: cours

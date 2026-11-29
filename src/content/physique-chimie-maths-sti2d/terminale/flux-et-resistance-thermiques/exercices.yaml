@@ -1,0 +1,46 @@
+exercices:
+- titre: Flux à travers une vitre
+  difficulte: 1
+  type: application
+  enonce: Une vitre simple de 2 m², épaisseur 4 mm, λ = 1,0 W·m⁻¹·K⁻¹, sépare 20 °C et 5 °C. Calcule R_th et le flux.
+  indice: R = e/(λS).
+  etapes:
+  - type: calcul
+    titre: Résistance
+    texte: 0,004 ÷ (1,0 × 2) = 0,002 K/W.
+  - type: calcul
+    titre: Flux
+    texte: 15 ÷ 0,002 = 7 500 W.
+  - type: conc
+    titre: Réponse
+    texte: <mark>R = 0,002 K/W et Φ = 7 500 W (en réalité moins, grâce aux couches d'air contre la vitre).</mark>
+- titre: Paroi composée
+  difficulte: 2
+  type: methode
+  enonce: 'Un toit de 50 m² : 2 cm de bois (λ = 0,15) et 20 cm de laine (λ = 0,04). Écart de 18 °C. Calcule le flux.'
+  indice: Additionne les résistances.
+  etapes:
+  - type: calcul
+    titre: Bois
+    texte: 0,02 ÷ (0,15 × 50) ≈ 0,00267 K/W.
+  - type: calcul
+    titre: Laine
+    texte: 0,20 ÷ (0,04 × 50) = 0,1 K/W ; total ≈ 0,1027 K/W.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Φ = 18 ÷ 0,1027 ≈ 175 W.</mark>
+- titre: Énergie perdue
+  difficulte: 2
+  type: bac
+  enonce: Un mur perd 120 W en régime permanent. Quelle énergie perd-il en 24 h, en kWh ? Quel coût à 0,25 €/kWh ?
+  indice: E = Φ × Δt.
+  etapes:
+  - type: calcul
+    titre: Énergie
+    texte: 0,120 kW × 24 h = 2,88 kWh.
+  - type: calcul
+    titre: Coût
+    texte: 2,88 × 0,25 = 0,72 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2,88 kWh par jour, soit 0,72 €.</mark>

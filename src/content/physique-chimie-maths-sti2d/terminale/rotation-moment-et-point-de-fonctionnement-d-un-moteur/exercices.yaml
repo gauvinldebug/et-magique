@@ -1,0 +1,46 @@
+exercices:
+- titre: Vitesse angulaire
+  difficulte: 1
+  type: application
+  enonce: Un moteur tourne à 1 500 tr/min. Calcule sa vitesse angulaire et la vitesse d'un point à 5 cm de l'axe.
+  indice: ω = 2πN/60.
+  etapes:
+  - type: calcul
+    titre: Vitesse angulaire
+    texte: 2π × 1 500 ÷ 60 ≈ 157 rad/s.
+  - type: calcul
+    titre: Vitesse linéaire
+    texte: 0,05 × 157 ≈ 7,85 m/s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>ω ≈ 157 rad/s et v ≈ 7,9 m/s.</mark>
+- titre: Moment d'une force
+  difficulte: 1
+  type: application
+  enonce: On serre un boulon avec une clé de 25 cm en exerçant 80 N perpendiculairement au bout de la clé. Calcule le moment. Quelle force faudrait-il avec une clé de 40 cm ?
+  indice: M = F × d.
+  etapes:
+  - type: calcul
+    titre: Moment
+    texte: 80 × 0,25 = 20 N·m.
+  - type: calcul
+    titre: Nouvelle force
+    texte: 20 ÷ 0,40 = 50 N.
+  - type: conc
+    titre: Réponse
+    texte: <mark>20 N·m ; 50 N suffisent avec la clé de 40 cm.</mark>
+- titre: Puissance d'un moteur
+  difficulte: 2
+  type: methode
+  enonce: Un moteur exerce un couple de 12 N·m à 2 400 tr/min. Il absorbe 3,5 kW. Calcule la puissance utile et le rendement.
+  indice: P = C ω.
+  etapes:
+  - type: calcul
+    titre: Vitesse angulaire
+    texte: 2π × 2 400 ÷ 60 ≈ 251 rad/s.
+  - type: calcul
+    titre: Puissance
+    texte: 12 × 251 ≈ 3 016 W ; η = 3 016 ÷ 3 500 ≈ 0,86.
+  - type: conc
+    titre: Réponse
+    texte: <mark>P ≈ 3,0 kW et rendement ≈ 86 %.</mark>
