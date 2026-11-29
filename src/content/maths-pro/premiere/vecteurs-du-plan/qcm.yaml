@@ -1,0 +1,37 @@
+questions:
+- question: 'Les coordonnées de AB avec A(1 ; 3) et B(4 ; 8) sont :'
+  choix:
+  - (3 ; 5)
+  - (−3 ; −5)
+  - (5 ; 11)
+  - (4 ; 8)
+  bonne: 0
+  explication: Arrivée moins départ.
+  revoir: cours
+- question: 'AB + BC est égal à :'
+  choix:
+  - AC
+  - CA
+  - BA
+  - '0'
+  bonne: 0
+  explication: Relation de Chasles.
+  revoir: cours
+- question: 'La norme de u(6 ; 8) en repère orthonormé est :'
+  choix:
+  - '10'
+  - '14'
+  - '48'
+  - '100'
+  bonne: 0
+  explication: √(36 + 64).
+  revoir: cours
+- question: 'Si AB = DC, alors ABCD est :'
+  choix:
+  - un parallélogramme
+  - un triangle
+  - un trapèze quelconque
+  - un cercle
+  bonne: 0
+  explication: Vecteurs égaux.
+  revoir: cours

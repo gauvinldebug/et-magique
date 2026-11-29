@@ -1,0 +1,37 @@
+questions:
+- question: 'La suite 4 ; 9 ; 14 ; 19 est arithmétique de raison :'
+  choix:
+  - '5'
+  - '4'
+  - −5
+  - '9'
+  bonne: 0
+  explication: 9 − 4 = 5.
+  revoir: cours
+- question: 'Si u0 = 10 et r = 3, alors u5 vaut :'
+  choix:
+  - '25'
+  - '28'
+  - '15'
+  - '13'
+  bonne: 0
+  explication: 10 + 5 × 3.
+  revoir: cours
+- question: 'Une suite arithmétique de raison −2 est :'
+  choix:
+  - décroissante
+  - croissante
+  - constante
+  - sans variation définie
+  bonne: 0
+  explication: r < 0.
+  revoir: cours
+- question: 'Les points (n ; un) d''une suite arithmétique sont :'
+  choix:
+  - alignés
+  - sur une parabole
+  - au hasard
+  - sur un cercle
+  bonne: 0
+  explication: Lien avec les fonctions affines.
+  revoir: cours

@@ -1,0 +1,61 @@
+exercices:
+- titre: Utiliser une droite d'ajustement
+  difficulte: 1
+  type: application
+  enonce: La droite d'ajustement de la consommation $y$ (en L/100 km) d'un utilitaire en fonction de sa charge $x$ (en centaines de kg) est $y = 0{,}4x + 8{,}2$. Estime la consommation pour une charge de 600 kg.
+  indice: x est en centaines de kg.
+  etapes:
+  - type: calcul
+    titre: Remplacement
+    texte: '$x = 6$ : $y = 0{,}4 \times 6 + 8{,}2 = 10{,}6$'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 10,6 L/100 km.</mark>
+- titre: Réaliser un ajustement
+  difficulte: 2
+  type: methode
+  enonce: 'Durée de fonctionnement $x$ (min) d''un compresseur et énergie consommée $y$ (kWh) : (20 ; 6,1), (30 ; 8,9), (40 ; 12,2), (50 ; 14,8), (60 ; 18,1), (70 ; 20,9). Avec la calculatrice, on obtient $y \approx 0{,}298x + 0{,}103$ et $R^2 \approx 0{,}999$. Interprète $R^2$ et estime l''énergie consommée en 45 min.'
+  indice: Interpolation.
+  etapes:
+  - type: methode
+    titre: Qualité
+    texte: '$R^2$ très proche de 1 : les points sont presque alignés, l''ajustement est pertinent.'
+  - type: calcul
+    titre: Interpolation
+    texte: $y \approx 0{,}298 \times 45 + 0{,}103 \approx 13{,}5$ kWh
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 13,5 kWh, estimation fiable car on interpole.</mark>
+- titre: Corrélation trompeuse
+  difficulte: 2
+  type: piege
+  enonce: Sur 10 ans, dans une région, le nombre de bornes de recharge et le nombre de trottinettes vendues augmentent ensemble ($R^2 = 0{,}96$). Un élève conclut que les bornes font vendre des trottinettes. Discute.
+  indice: Cherche une troisième cause.
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Confondre corrélation et causalité.
+  - type: methode
+    titre: Explication possible
+    texte: 'Les deux suivent la même tendance : l''essor des véhicules électriques et des aides publiques.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le R² montre que les deux évoluent ensemble, pas que l'un cause l'autre.</mark>
+- titre: Prévoir et critiquer
+  difficulte: 3
+  type: bac
+  enonce: Le nombre d'heures de maintenance $y$ d'une machine selon son âge $x$ (années) est ajusté par $y = 12x + 30$, avec $R^2 = 0{,}93$, d'après des machines de 1 à 8 ans. a) Interprète le coefficient 12. b) Estime les heures pour une machine de 5 ans et de 20 ans. c) Laquelle des deux estimations est la plus fiable ?
+  indice: Interpoler ou extrapoler ?
+  etapes:
+  - type: methode
+    titre: a)
+    texte: Chaque année d'âge ajoute environ 12 heures de maintenance par an.
+  - type: calcul
+    titre: b)
+    texte: '5 ans : $12 \times 5 + 30 = 90$ h ; 20 ans : $12 \times 20 + 30 = 270$ h.'
+  - type: methode
+    titre: c)
+    texte: 5 ans est une interpolation (fiable avec $R^2 = 0{,}93$) ; 20 ans est une extrapolation loin des données, à prendre avec prudence.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>90 h est fiable ; 270 h n'est qu'une indication.</mark>

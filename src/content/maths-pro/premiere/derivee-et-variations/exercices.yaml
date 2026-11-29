@@ -1,0 +1,73 @@
+exercices:
+- titre: Dériver
+  difficulte: 1
+  type: application
+  enonce: 'Calcule la dérivée de : $f(x) = 4x^2$ ; $g(x) = -3x + 8$ ; $h(x) = 5x^2 - 2x + 1$ ; $k(x) = \dfrac{6}{x}$.'
+  indice: Applique les formules terme par terme.
+  etapes:
+  - type: calcul
+    titre: f
+    texte: $f'(x) = 8x$
+  - type: calcul
+    titre: g
+    texte: $g'(x) = -3$
+  - type: calcul
+    titre: h
+    texte: $h'(x) = 10x - 2$
+  - type: calcul
+    titre: k
+    texte: $k(x) = 6 \times \dfrac{1}{x}$, donc $k'(x) = -\dfrac{6}{x^2}$
+  - type: conc
+    titre: Réponse
+    texte: <mark>8x ; −3 ; 10x − 2 ; −6/x².</mark>
+- titre: Équation de tangente
+  difficulte: 2
+  type: methode
+  enonce: Soit $f(x) = x^2 - 4x + 3$. Calcule $f'(x)$, puis l'équation de la tangente au point d'abscisse 3.
+  indice: f(3) et f'(3).
+  etapes:
+  - type: calcul
+    titre: Dérivée
+    texte: $f'(x) = 2x - 4$
+  - type: calcul
+    titre: Valeurs
+    texte: $f(3) = 9 - 12 + 3 = 0$ ; $f'(3) = 2$
+  - type: calcul
+    titre: Tangente
+    texte: $y = 2(x - 3) + 0 = 2x - 6$
+  - type: conc
+    titre: Réponse
+    texte: <mark>y = 2x − 6.</mark>
+- titre: Dérivée nulle
+  difficulte: 2
+  type: piege
+  enonce: 'La dérivée d''une fonction $f$ est $f''(x) = 3(x - 2)^2$. Un élève affirme : « $f''(2) = 0$, donc $f$ a un maximum ou un minimum en 2. » Corrige.'
+  indice: Étudie le signe de f' autour de 2.
+  etapes:
+  - type: methode
+    titre: Signe
+    texte: 'Un carré est positif ou nul : $f''(x) \geq 0$ partout, et $f''(x) > 0$ pour $x \neq 2$.'
+  - type: piege
+    titre: Erreur
+    texte: Conclure à un extremum sans changement de signe.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>f est croissante partout : pas d''extremum en 2.</mark>'
+- titre: Optimiser une production
+  difficulte: 3
+  type: bac
+  enonce: Le coût de fabrication (en €) de $x$ meubles est $C(x) = 2x^2 - 80x + 1\,500$ pour $x \in [0 ; 50]$. Étudie les variations de $C$ et détermine le nombre de meubles pour lequel le coût est minimal, ainsi que ce coût.
+  indice: Dérivée, signe, tableau.
+  etapes:
+  - type: calcul
+    titre: Dérivée
+    texte: $C'(x) = 4x - 80$, nulle pour $x = 20$.
+  - type: methode
+    titre: Signe
+    texte: '$C''(x) < 0$ sur $[0 ; 20[$, $C''(x) > 0$ sur $]20 ; 50]$ : $C$ décroissante puis croissante.'
+  - type: calcul
+    titre: Minimum
+    texte: '$C(20) = 800 - 1\,600 + 1\,500 = 700$ €. Bornes : $C(0) = 1\,500$, $C(50) = 2\,500$.'
+  - type: conc
+    titre: Conclusion
+    texte: '<mark>Le coût est minimal pour 20 meubles : 700 €.</mark>'

@@ -1,0 +1,37 @@
+questions:
+- question: 'La dérivée de f(x) = x² est :'
+  choix:
+  - 2x
+  - x
+  - '2'
+  - x²/2
+  bonne: 0
+  explication: Formule à connaître.
+  revoir: cours
+- question: 'Si f''(x) < 0 sur un intervalle, f y est :'
+  choix:
+  - décroissante
+  - croissante
+  - constante
+  - positive
+  bonne: 0
+  explication: Signe de la dérivée.
+  revoir: cours
+- question: 'f''(a) est :'
+  choix:
+  - le coefficient directeur de la tangente en a
+  - l'ordonnée du point d'abscisse a
+  - la valeur maximale de f
+  - l'ordonnée à l'origine
+  bonne: 0
+  explication: Pente de la tangente.
+  revoir: cours
+- question: 'La dérivée de 1/x est :'
+  choix:
+  - −1/x²
+  - 1/x²
+  - ln x
+  - −1/x
+  bonne: 0
+  explication: La fonction inverse est décroissante.
+  revoir: cours

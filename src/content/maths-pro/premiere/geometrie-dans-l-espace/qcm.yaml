@@ -1,0 +1,37 @@
+questions:
+- question: 'La section d''une boule par un plan est toujours :'
+  choix:
+  - un disque
+  - un carré
+  - une ellipse
+  - un triangle
+  bonne: 0
+  explication: Quel que soit le plan.
+  revoir: cours
+- question: 'Le volume d''un cône de rayon R et de hauteur h est :'
+  choix:
+  - ⅓ πR²h
+  - πR²h
+  - 4/3 πR³
+  - 2πRh
+  bonne: 0
+  explication: Un tiers du cylindre.
+  revoir: cours
+- question: 'Un cylindre coupé parallèlement à son axe donne :'
+  choix:
+  - un rectangle
+  - un disque
+  - un triangle
+  - un cercle
+  bonne: 0
+  explication: Le plan contient des génératrices.
+  revoir: cours
+- question: 'Dans l''espace, un point est repéré par :'
+  choix:
+  - trois coordonnées
+  - deux coordonnées
+  - une seule coordonnée
+  - quatre coordonnées
+  bonne: 0
+  explication: Abscisse, ordonnée, altitude.
+  revoir: cours

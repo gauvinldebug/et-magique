@@ -1,0 +1,64 @@
+exercices:
+- titre: Lire des intersections
+  difficulte: 1
+  type: application
+  enonce: Sur $[0 ; 10]$, les courbes de $f$ et $g$ se coupent aux points $(2 ; 5)$ et $(7 ; 3)$, et $\mathcal{C}_f$ est au-dessus de $\mathcal{C}_g$ entre ces deux points. Résous $f(x) = g(x)$ puis $f(x) \geq g(x)$.
+  indice: Lis les abscisses.
+  etapes:
+  - type: methode
+    titre: Équation
+    texte: $S = \{2 ; 7\}$
+  - type: methode
+    titre: Inéquation
+    texte: $S = [2 ; 7]$
+  - type: conc
+    titre: Réponse
+    texte: <mark>f(x) = g(x) pour x = 2 ou 7 ; f(x) ≥ g(x) sur [2 ; 7].</mark>
+- titre: Plusieurs morceaux
+  difficulte: 2
+  type: methode
+  enonce: Avec les mêmes courbes, résous $f(x) < g(x)$ sur $[0 ; 10]$.
+  indice: Là où Cf est en dessous, sans les intersections.
+  etapes:
+  - type: methode
+    titre: Lecture
+    texte: $\mathcal{C}_f$ est en dessous de $\mathcal{C}_g$ avant 2 et après 7.
+  - type: methode
+    titre: Inégalité stricte
+    texte: On exclut 2 et 7.
+  - type: conc
+    titre: Réponse
+    texte: <mark>S = [0 ; 2[ ∪ ]7 ; 10].</mark>
+- titre: Abscisse ou ordonnée ?
+  difficulte: 2
+  type: piege
+  enonce: 'Deux tarifs $f(x)$ et $g(x)$ (en €) en fonction du nombre $x$ d''heures de location se coupent au point $(6 ; 270)$. Un élève répond : « Les deux tarifs sont égaux pour 270 heures. » Corrige.'
+  indice: Que représente chaque coordonnée ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Lire l'ordonnée à la place de l'abscisse.
+  - type: methode
+    titre: Lecture
+    texte: $x = 6$ heures ; la valeur commune est 270 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les tarifs sont égaux pour 6 heures de location, et coûtent alors 270 €.</mark>
+- titre: Encadrer par balayage
+  difficulte: 3
+  type: bac
+  enonce: 'La température d''un four est $T(t) = 20 + 30t$ et celle d''une pièce placée dedans est $P(t) = 20 + 2t^2$ (en °C, $t$ en minutes, $t \in [0 ; 20]$). Avec un tableur, on obtient : $t = 14$ : $T = 440$, $P = 412$ ; $t = 15$ : $T = 470$, $P = 470$ ; $t = 16$ : $T = 500$, $P = 532$. Résous $P(t) = T(t)$ et $P(t) \leq T(t)$ sur $]0 ; 20]$, puis vérifie par le calcul.'
+  indice: Regarde le signe de P − T.
+  etapes:
+  - type: methode
+    titre: Tableur
+    texte: '$P - T$ vaut $-28$ à 14 min, $0$ à 15 min, $+32$ à 16 min : la solution est $t = 15$.'
+  - type: calcul
+    titre: Vérification
+    texte: $2t^2 = 30t$, soit $2t(t - 15) = 0$, donc $t = 0$ ou $t = 15$.
+  - type: methode
+    titre: Inéquation
+    texte: $P(t) \leq T(t)$ sur $]0 ; 15]$.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La pièce reste moins chaude que le four jusqu'à 15 minutes, où elle l'atteint (470 °C).</mark>

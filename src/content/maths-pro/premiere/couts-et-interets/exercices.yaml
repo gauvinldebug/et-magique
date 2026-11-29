@@ -1,0 +1,73 @@
+exercices:
+- titre: Capital après n mois
+  difficulte: 1
+  type: application
+  enonce: On place 4 800 € à intérêt simple au taux annuel de 4,5 %. Calcule le taux mensuel, l'intérêt mensuel et le capital disponible après 8 mois.
+  indice: Taux annuel / 12.
+  etapes:
+  - type: calcul
+    titre: Taux mensuel
+    texte: $4{,}5 \div 12 = 0{,}375\ \%$
+  - type: calcul
+    titre: Intérêt mensuel
+    texte: $4\,800 \times 0{,}00375 = 18$ €
+  - type: calcul
+    titre: Après 8 mois
+    texte: $4\,800 + 8 \times 18 = 4\,944$ €
+  - type: conc
+    titre: Réponse
+    texte: <mark>4 944 € après 8 mois.</mark>
+- titre: Coût marginal
+  difficulte: 2
+  type: methode
+  enonce: Le coût total de $x$ pièces est $C(x) = 0{,}05x^2 + 6x + 900$. Calcule $C_m(50) = C(51) - C(50)$, puis $C'(50)$ et compare.
+  indice: Calcule C(50) et C(51).
+  etapes:
+  - type: calcul
+    titre: C(50)
+    texte: $0{,}05 \times 2\,500 + 300 + 900 = 1\,325$
+  - type: calcul
+    titre: C(51)
+    texte: $0{,}05 \times 2\,601 + 306 + 900 = 1\,336{,}05$
+  - type: calcul
+    titre: Coût marginal
+    texte: $1\,336{,}05 - 1\,325 = 11{,}05$ €
+  - type: calcul
+    titre: Dérivée
+    texte: $C'(x) = 0{,}1x + 6$ ; $C'(50) = 11$ €
+  - type: conc
+    titre: Réponse
+    texte: '<mark>11,05 € contre 11 € : la dérivée donne une très bonne approximation.</mark>'
+- titre: Moyen ou marginal ?
+  difficulte: 2
+  type: piege
+  enonce: 'Pour 200 pièces, le coût moyen est de 18 € et le coût marginal de 7 €. Un client propose d''acheter une 201e pièce à 10 €. Le gérant refuse : « Je vendrais à perte, chaque pièce me coûte 18 €. » A-t-il raison ?'
+  indice: Que coûte la 201e pièce ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: Utiliser le coût moyen pour une décision sur une unité supplémentaire.
+  - type: methode
+    titre: Raisonnement
+    texte: La 201e pièce coûte environ 7 € de plus ; vendue 10 €, elle augmente le résultat d'environ 3 €.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : la vente supplémentaire est rentable.</mark>'
+- titre: Économies d'échelle
+  difficulte: 3
+  type: bac
+  enonce: Une imprimerie a 600 € de coûts fixes et 0,80 € de coût variable par affiche. a) Exprime $C(x)$ et $C_M(x)$. b) Calcule le coût moyen pour 100, 500 et 2 000 affiches. c) Étudie le sens de variation de $C_M$ sur $]0 ; +\infty[$ et interprète.
+  indice: CM(x) = a + b/x.
+  etapes:
+  - type: methode
+    titre: a)
+    texte: $C(x) = 0{,}8x + 600$ ; $C_M(x) = 0{,}8 + \dfrac{600}{x}$.
+  - type: calcul
+    titre: b)
+    texte: '100 : 6,80 € ; 500 : 2 € ; 2 000 : 1,10 €.'
+  - type: methode
+    titre: c)
+    texte: '$C_M''(x) = -\dfrac{600}{x^2} < 0$ : $C_M$ est décroissante.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Plus on imprime, plus le coût par affiche baisse, en se rapprochant de 0,80 €.</mark>

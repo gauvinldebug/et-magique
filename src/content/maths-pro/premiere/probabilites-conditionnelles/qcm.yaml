@@ -1,0 +1,37 @@
+questions:
+- question: 'Si A et B sont incompatibles, P(A ∪ B) vaut :'
+  choix:
+  - P(A) + P(B)
+  - P(A) × P(B)
+  - P(A) − P(B)
+  - '1'
+  bonne: 0
+  explication: P(A ∩ B) = 0.
+  revoir: cours
+- question: 'P_A(B) se calcule par :'
+  choix:
+  - P(A ∩ B) / P(A)
+  - P(A ∩ B) / P(B)
+  - P(A) × P(B)
+  - P(A) + P(B)
+  bonne: 0
+  explication: On divise par l'événement connu.
+  revoir: cours
+- question: 'Dans un tableau croisé, une case au croisement d''une ligne et d''une colonne donne :'
+  choix:
+  - l'effectif de l'intersection
+  - l'effectif de la réunion
+  - le total
+  - une probabilité conditionnelle
+  bonne: 0
+  explication: A et B en même temps.
+  revoir: cours
+- question: 'Si P(A) = 0,35, P(Ā) vaut :'
+  choix:
+  - 0,65
+  - 0,35
+  - 1,35
+  - '0'
+  bonne: 0
+  explication: 1 − 0,35.
+  revoir: cours
