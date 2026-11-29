@@ -1,0 +1,25 @@
+exercices:
+- titre: Diagramme des flux
+  difficulte: 1
+  type: application
+  enonce: 'Ordonne les flux d''une commande en ligne : a) le site envoie la confirmation au client ; b) le client passe commande ; c) l''entrepôt reçoit l''ordre de préparation ; d) le transporteur reçoit la demande d''enlèvement.'
+  indice: Du déclencheur à la livraison.
+  etapes:
+  - type: methode
+    titre: Ordre
+    texte: Commande (b), confirmation (a), préparation (c), enlèvement (d).
+  - type: conc
+    titre: Réponse
+    texte: <mark>b, a, c, d.</mark>
+- titre: Maintenance prédictive
+  difficulte: 2
+  type: application
+  enonce: Une usine subit en moyenne 6 pannes imprévues par an, coûtant chacune 15 000 € d'arrêt. Un système de capteurs et d'IA coûtant 40 000 € par an permet d'en éviter les deux tiers. Est-il rentable ?
+  indice: Compare l'économie au coût.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Pannes évitées : 4 ; économie : 4 × 15 000 = 60 000 € ; gain net : 60 000 − 40 000 = 20 000 €.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Oui : 20 000 € de gain net par an, sans compter la meilleure qualité.</mark>'

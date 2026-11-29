@@ -1,0 +1,28 @@
+questions:
+- question: Une administration qui décide avec un algorithme doit…
+  choix:
+  - informer la personne et pouvoir expliquer les règles
+  - garder le secret
+  - ne jamais utiliser d'algorithme
+  - demander l'avis des concurrents
+  bonne: 0
+  explication: Loi pour une République numérique (2016).
+  revoir: cours
+- question: La chaîne de blocs est…
+  choix:
+  - un registre partagé très difficile à falsifier
+  - un logiciel de comptabilité
+  - un réseau social
+  - un type de contrat de travail
+  bonne: 0
+  explication: Les blocs sont liés et copiés partout.
+  revoir: cours
+- question: Le rançongiciel…
+  choix:
+  - bloque les données jusqu'au paiement d'une rançon
+  - protège les données
+  - est un outil de GRC
+  - est un indicateur financier
+  bonne: 0
+  explication: Cyberattaque fréquente.
+  revoir: cours

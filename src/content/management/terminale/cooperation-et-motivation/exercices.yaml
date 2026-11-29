@@ -1,0 +1,25 @@
+exercices:
+- titre: Outils coopératifs
+  difficulte: 1
+  type: application
+  enonce: 'Une entreprise veut : a) trouver vite des idées de nom pour un nouveau produit ; b) partager les plannings de 40 techniciens ; c) permettre à ses fournisseurs de suivre les commandes. Propose un outil pour chaque besoin.'
+  indice: Créativité, outil collaboratif, ouverture aux partenaires.
+  etapes:
+  - type: methode
+    titre: Choix
+    texte: a) séance de remue-méninges ; b) agenda partagé ; c) extranet.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) brainstorming ; b) agenda partagé ; c) extranet.</mark>
+- titre: Facteurs de motivation
+  difficulte: 2
+  type: application
+  enonce: 'Classe en facteurs internes ou externes : a) une prime d''objectif ; b) la passion pour la cuisine d''un chef ; c) un bureau lumineux ; d) le sentiment d''être utile aux patients pour une infirmière.'
+  indice: Vient-il de la personne ou de son environnement ?
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: a et c viennent de l'environnement ; b et d de la personne.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Externes : a et c. Internes : b et d.</mark>'

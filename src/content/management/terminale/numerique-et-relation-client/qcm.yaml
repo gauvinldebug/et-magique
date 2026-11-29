@@ -1,0 +1,28 @@
+questions:
+- question: Une motivation oblative consiste à…
+  choix:
+  - acheter pour faire plaisir à autrui
+  - acheter pour son propre plaisir
+  - acheter pour se montrer
+  - ne pas acheter
+  bonne: 0
+  explication: 'Exemple : un cadeau.'
+  revoir: cours
+- question: La loi sur l'accès aux documents administratifs date de…
+  choix:
+  - '1978'
+  - '2018'
+  - '1901'
+  - '2005'
+  bonne: 0
+  explication: Elle garantit l'accès des usagers à ces documents.
+  revoir: cours
+- question: Un logiciel de GRC sert à…
+  choix:
+  - connaître et fidéliser les clients
+  - calculer la paie
+  - fabriquer les produits
+  - établir le bilan
+  bonne: 0
+  explication: Gestion de la relation client.
+  revoir: cours

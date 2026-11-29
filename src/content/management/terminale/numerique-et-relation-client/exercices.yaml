@@ -1,0 +1,25 @@
+exercices:
+- titre: Motivations et freins
+  difficulte: 1
+  type: application
+  enonce: 'Pour l''achat d''un vélo électrique, classe : a) le plaisir de rouler sans effort ; b) la peur du vol ; c) offrir un vélo à son père ; d) montrer qu''on est écologiste.'
+  indice: Motivation hédoniste, oblative, d'auto-expression ; frein.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: a) plaisir ; b) peur ; c) faire plaisir ; d) image de soi.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) hédoniste ; b) frein (peur) ; c) oblative ; d) auto-expression.</mark>
+- titre: Administration électronique
+  difficulte: 2
+  type: application
+  enonce: Une mairie met en ligne l'inscription à la cantine. Donne deux avantages pour les usagers et une précaution à prendre.
+  indice: Simplicité, délais, inclusion.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Avantages : démarche possible à toute heure, moins de déplacements, suivi du dossier. Précaution : accompagner les familles éloignées du numérique.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Gain de temps et simplicité ; garder un accueil ou une aide pour ceux qui ne sont pas à l'aise avec internet.</mark>

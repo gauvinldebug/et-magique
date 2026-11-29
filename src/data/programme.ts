@@ -1047,6 +1047,22 @@ export const PROGRAMME: Record<string, Record<string, ChapitreProgramme[]>> = {
       { slug: 'strategies-des-organisations-publiques', titre: 'Les stratégies des organisations publiques' },
       { slug: 'strategies-des-organisations-de-la-societe-civile', titre: 'Les organisations de la société civile ont-elles besoin de stratégie ?' },
     ],
+    terminale: [
+      { slug: 'produits-services-et-besoins', titre: 'Quels produits ou services pour quels besoins ?' },
+      { slug: 'ressources-pour-produire', titre: 'Quelles ressources pour produire ?' },
+      { slug: 'organisation-de-la-production-et-logistique', titre: 'Organiser la production : flexibilité, logistique et flux' },
+      { slug: 'qualite-et-controle-des-couts', titre: 'Qualité, contrôle des coûts et cycle de vie des produits' },
+      { slug: 'numerique-et-production', titre: 'Les transformations numériques, une chance pour la production ?' },
+      { slug: 'coherence-et-organisation-du-travail', titre: 'Assurer un fonctionnement cohérent : organisation du travail et coordination' },
+      { slug: 'federer-les-acteurs', titre: 'Fédérer les acteurs : intérêts, culture et styles de direction' },
+      { slug: 'cooperation-et-motivation', titre: 'Coopérer et motiver : la mobilisation des acteurs' },
+      { slug: 'numerique-et-relation-client', titre: 'Le numérique au service de la relation avec les clients et usagers' },
+      { slug: 'strategie-de-communication', titre: 'Communique-t-on de la même manière avec tous les acteurs ?' },
+      { slug: 'organisations-et-ethique', titre: 'Les organisations peuvent-elles s\'affranchir des questions de société ?' },
+      { slug: 'modes-de-vie-et-organisations', titre: 'Les changements de modes de vie s\'imposent-ils aux organisations ?' },
+      { slug: 'numerique-et-responsabilites', titre: 'Les transformations numériques, de nouvelles responsabilités pour les organisations ?' },
+      { slug: 'organisations-et-ecosysteme', titre: 'Quelles relations entre les organisations et leur écosystème ?' },
+    ],
   },
   'sciences-de-gestion': {
     premiere: [
