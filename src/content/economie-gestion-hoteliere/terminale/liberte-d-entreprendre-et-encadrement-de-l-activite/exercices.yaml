@@ -1,0 +1,67 @@
+exercices:
+- titre: Nommer le procédé
+  difficulte: 1
+  type: application
+  enonce: a) Un hôtel ouvre sous le nom « Le Grand Hôtel de la Plage » à côté du célèbre « Grand Hôtel de la Plage ». b) Un restaurateur fait publier des avis inventés accusant son voisin d'avoir des cafards.
+  indice: Confusion, dénigrement.
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Risque de faire croire à un lien : confusion.'
+  - type: methode
+    titre: b
+    texte: 'Discrédit jeté sur un concurrent : dénigrement.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) confusion ; b) dénigrement.</mark>
+- titre: Clause valable ?
+  difficulte: 2
+  type: methode
+  enonce: Le contrat d'un barman interdit, sans indemnité, de travailler dans tout bar de France pendant 5 ans. Analyse.
+  indice: Cinq conditions.
+  etapes:
+  - type: methode
+    titre: Espace
+    texte: 'Toute la France : excessif.'
+  - type: methode
+    titre: Temps
+    texte: '5 ans : excessif pour un barman.'
+  - type: methode
+    titre: Contrepartie
+    texte: Aucune.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La clause est nulle : il peut travailler librement.</mark>'
+- titre: Monter un dossier
+  difficulte: 2
+  type: bac
+  enonce: Un restaurant constate qu'un concurrent a recruté en un mois ses cinq cuisiniers en leur demandant d'emporter le fichier clients. Que peut-il faire ?
+  indice: Désorganisation, responsabilité civile.
+  etapes:
+  - type: methode
+    titre: Qualification
+    texte: 'Débauchage massif et détournement de fichier : concurrence déloyale par désorganisation.'
+  - type: methode
+    titre: Preuves
+    texte: Dates d'embauche, courriels, baisse de chiffre d'affaires.
+  - type: methode
+    titre: Action
+    texte: Action en responsabilité civile devant le tribunal de commerce.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Agir en concurrence déloyale pour obtenir réparation et l'arrêt des agissements.</mark>
+- titre: Le concurrent d'en face
+  difficulte: 2
+  type: piege
+  enonce: Un hôtelier veut poursuivre un nouvel hôtel ouvert en face, qui pratique des prix 15 % plus bas. A-t-il des chances ?
+  indice: Liberté du commerce.
+  etapes:
+  - type: methode
+    titre: Principe
+    texte: La liberté d'entreprendre permet de s'installer et de fixer ses prix.
+  - type: methode
+    titre: Faute
+    texte: Des prix plus bas ne sont pas un procédé déloyal en soi.
+  - type: conc
+    titre: Correction
+    texte: <mark>Non, sauf s'il prouve un procédé fautif (confusion, dénigrement, vente à perte…).</mark>

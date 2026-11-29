@@ -1,0 +1,70 @@
+exercices:
+- titre: Identifier le moyen
+  difficulte: 1
+  type: application
+  enonce: a) Un hôtel envoie à ses clients un courriel personnalisé pour leur anniversaire. b) Un restaurant offre le dessert le mardi pendant un mois. c) Un hôtel finance la rénovation d'une chapelle du village.
+  indice: Mercatique directe, promotion, mécénat.
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Message personnalisé : mercatique directe.'
+  - type: methode
+    titre: b
+    texte: 'Avantage temporaire : promotion des ventes.'
+  - type: methode
+    titre: c
+    texte: 'Cause d''intérêt général : mécénat.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Mercatique directe, promotion des ventes, mécénat.</mark>
+- titre: Objectifs de communication
+  difficulte: 2
+  type: methode
+  enonce: 'Un nouvel hôtel ouvre. Propose un moyen pour chaque objectif : faire connaître, faire aimer, faire agir.'
+  indice: Cognitif, affectif, conatif.
+  etapes:
+  - type: methode
+    titre: Faire connaître
+    texte: Affichage et relations presse locales.
+  - type: methode
+    titre: Faire aimer
+    texte: Contenus sur les réseaux montrant l'équipe et les produits locaux.
+  - type: methode
+    titre: Faire agir
+    texte: Offre d'ouverture limitée dans le temps, réservable en ligne.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Notoriété, image, puis passage à l'acte.</mark>
+- titre: Gérer une crise
+  difficulte: 2
+  type: bac
+  enonce: Après une intoxication alimentaire de plusieurs clients lors d'un mariage, la presse locale s'empare de l'affaire. Propose une démarche de communication.
+  indice: Principes de crise.
+  etapes:
+  - type: methode
+    titre: Vite
+    texte: Communiqué rapide, par une seule personne désignée.
+  - type: methode
+    titre: Reconnaître
+    texte: Reconnaître l'incident, exprimer de la considération pour les victimes.
+  - type: methode
+    titre: Agir
+    texte: 'Présenter les mesures : coopération avec les services sanitaires, analyses, renforcement des procédures.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Réagir vite, reconnaître, montrer les actions, parler d'une seule voix.</mark>
+- titre: Effacer les avis
+  difficulte: 2
+  type: piege
+  enonce: Un gérant veut faire supprimer tous les avis négatifs et publier lui-même des avis élogieux. Pourquoi est-ce une mauvaise idée ?
+  indice: Loyauté et crédibilité.
+  etapes:
+  - type: methode
+    titre: Loi
+    texte: Publier de faux avis est une pratique commerciale trompeuse, sanctionnée.
+  - type: methode
+    titre: Image
+    texte: S'il est découvert, la confiance s'effondre.
+  - type: conc
+    titre: Correction
+    texte: <mark>Il faut répondre aux critiques et corriger les problèmes, pas tricher.</mark>

@@ -1,0 +1,67 @@
+exercices:
+- titre: Fixe ou variable
+  difficulte: 1
+  type: application
+  enonce: 'Classe : loyer, denrées, produits d''accueil des chambres, salaire du directeur, commission de la plateforme, assurance.'
+  indice: Évolue avec l'activité ?
+  etapes:
+  - type: methode
+    titre: Variables
+    texte: Denrées, produits d'accueil, commission.
+  - type: methode
+    titre: Fixes
+    texte: Loyer, salaire du directeur, assurance.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Variables : denrées, produits d''accueil, commission ; fixes : loyer, directeur, assurance.</mark>'
+- titre: Accepter un groupe ?
+  difficulte: 2
+  type: methode
+  enonce: 'Un hôtel à moitié vide reçoit une demande de groupe : 20 chambres à 60 € la nuit. Le coût variable d''une chambre occupée est de 22 €. Le coût complet est de 70 €. Faut-il accepter ?'
+  indice: Raisonner en marge sur coût variable.
+  etapes:
+  - type: calcul
+    titre: MCV par chambre
+    texte: 60 − 22 = 38 €.
+  - type: calcul
+    titre: MCV totale
+    texte: 20 × 38 = 760 €.
+  - type: methode
+    titre: Raisonnement
+    texte: Les charges fixes sont dues de toute façon ; la vente les couvre en partie.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Oui : l''offre améliore le résultat de 760 €, même sous le coût complet.</mark>'
+- titre: Amortir et passer au RCAI
+  difficulte: 2
+  type: bac
+  enonce: 'Une friteuse de 9 000 € achetée le 1er juillet, amortie en linéaire sur 3 ans. RBE de l''année : 85 000 € ; autres coûts d''occupation : 52 000 €. Calcule la dotation de l''année et le RCAI.'
+  indice: Prorata de 6 mois.
+  etapes:
+  - type: calcul
+    titre: Dotation
+    texte: 9 000 ÷ 3 × 6 ÷ 12 = 1 500 €.
+  - type: calcul
+    titre: Coûts d'occupation
+    texte: 52 000 + 1 500 = 53 500 €.
+  - type: calcul
+    titre: RCAI
+    texte: 85 000 − 53 500 = 31 500 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Dotation 1 500 € ; RCAI 31 500 €.</mark>
+- titre: Fermer le bar ?
+  difficulte: 2
+  type: piege
+  enonce: Le bar d'un hôtel a un CA de 80 000 €, des charges directes de 62 000 € et se voit imputer 25 000 € de charges indirectes. Le directeur veut le fermer « car il perd 7 000 € ». Que lui répondre ?
+  indice: Marge sur coût direct.
+  etapes:
+  - type: calcul
+    titre: Marge directe
+    texte: 80 000 − 62 000 = 18 000 €.
+  - type: methode
+    titre: Indirectes
+    texte: Les 25 000 € de charges communes resteraient à payer sans le bar.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Fermer le bar ferait perdre 18 000 € de marge : le résultat global baisserait.</mark>'

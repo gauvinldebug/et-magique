@@ -1,0 +1,67 @@
+exercices:
+- titre: Nommer l'innovation
+  difficulte: 1
+  type: application
+  enonce: 'Classe : a) une borne de commande dans un restaurant rapide ; b) un nouveau brunch du dimanche ; c) la mutualisation de la plonge entre deux restaurants d''un même groupe.'
+  indice: Produit, procédé, organisation.
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Nouvelle façon de prendre la commande : procédé.'
+  - type: methode
+    titre: b
+    texte: 'Nouvelle offre : produit.'
+  - type: methode
+    titre: c
+    texte: 'Nouvelle organisation du travail : organisation.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Procédé, produit, organisation.</mark>
+- titre: Efficace ou efficient
+  difficulte: 2
+  type: methode
+  enonce: 'Objectif : 1 200 couverts par semaine. Restaurant A : 1 250 couverts avec 420 heures de travail. Restaurant B : 1 180 couverts avec 330 heures. Compare.'
+  indice: Objectif, puis couverts par heure.
+  etapes:
+  - type: methode
+    titre: Efficacité
+    texte: A atteint l'objectif, B non.
+  - type: calcul
+    titre: Efficience
+    texte: 'A : 1 250 ÷ 420 ≈ 2,98 couverts par heure ; B : 1 180 ÷ 330 ≈ 3,58.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>A est efficace, B est plus efficient.</mark>
+- titre: Attentes contradictoires
+  difficulte: 2
+  type: bac
+  enonce: Un groupe hôtelier envisage de supprimer le repas du personnel et de verser un dividende plus élevé. Analyse selon les parties prenantes.
+  indice: Qui gagne, qui perd ?
+  etapes:
+  - type: methode
+    titre: Actionnaires
+    texte: Ils gagnent un dividende plus élevé.
+  - type: methode
+    titre: Salariés
+    texte: Ils perdent un avantage, d'autant que dans le secteur HCR l'employeur doit nourrir le personnel ou l'indemniser.
+  - type: methode
+    titre: Clients
+    texte: Un climat social dégradé peut nuire au service.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Gain à court terme pour les actionnaires, risque pour la performance sociale et la pérennité.</mark>
+- titre: Le meilleur hôtel
+  difficulte: 2
+  type: piege
+  enonce: Un hôtel annonce le plus fort bénéfice de sa ville mais a perdu la moitié de ses salariés dans l'année. Est-il le plus performant ?
+  indice: Plusieurs dimensions, pérennité.
+  etapes:
+  - type: methode
+    titre: Économique
+    texte: Très bon résultat.
+  - type: methode
+    titre: Sociale
+    texte: 'Turn-over très élevé : coûts de recrutement, perte de savoir-faire, qualité menacée.'
+  - type: conc
+    titre: Correction
+    texte: '<mark>Pas forcément : la performance sociale médiocre menace sa pérennité.</mark>'

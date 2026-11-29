@@ -1,0 +1,37 @@
+questions:
+- question: Le coût du travail pour l'employeur comprend…
+  choix:
+  - le salaire brut et les cotisations patronales
+  - le seul salaire net
+  - la TVA
+  - les ventes
+  bonne: 0
+  explication: Coût total.
+  revoir: cours
+- question: Recourir à des extras pour un mariage est une flexibilité…
+  choix:
+  - externe
+  - interne fonctionnelle
+  - comptable
+  - fiscale
+  bonne: 0
+  explication: On fait varier le nombre de personnes.
+  revoir: cours
+- question: Le taux horaire moyen se calcule par…
+  choix:
+  - masse salariale ÷ heures travaillées
+  - CA ÷ effectif
+  - heures ÷ salariés
+  - brut − net
+  bonne: 0
+  explication: Coût d'une heure.
+  revoir: cours
+- question: Un indicateur de productivité physique est…
+  choix:
+  - le nombre de chambres nettoyées par heure
+  - le CA par salarié
+  - le ratio de personnel
+  - le taux de TVA
+  bonne: 0
+  explication: Quantités.
+  revoir: cours

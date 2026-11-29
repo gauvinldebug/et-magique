@@ -1,0 +1,70 @@
+exercices:
+- titre: Positive ou négative
+  difficulte: 1
+  type: application
+  enonce: 'Classe ces externalités : a) un hôtel restaure une ancienne halle du village ; b) des cars de touristes saturent une rue étroite ; c) un restaurant fait vivre trois maraîchers locaux.'
+  indice: Effet sur les autres.
+  etapes:
+  - type: methode
+    titre: a
+    texte: 'Valorisation du patrimoine : positive.'
+  - type: methode
+    titre: b
+    texte: 'Nuisances pour les habitants : négative.'
+  - type: methode
+    titre: c
+    texte: 'Activité locale soutenue : positive.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Positive, négative, positive.</mark>
+- titre: Économie d'énergie
+  difficulte: 2
+  type: methode
+  enonce: Un restaurant consommait 0,9 kWh par couvert. Après changement de ses équipements, il consomme 0,7 kWh. Il sert 40 000 couverts par an et paie 0,20 € le kWh. Calcule l'économie annuelle.
+  indice: Différence × couverts × prix.
+  etapes:
+  - type: calcul
+    titre: Par couvert
+    texte: 0,9 − 0,7 = 0,2 kWh.
+  - type: calcul
+    titre: Par an
+    texte: 0,2 × 40 000 = 8 000 kWh.
+  - type: calcul
+    titre: En euros
+    texte: 8 000 × 0,20 = 1 600 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>8 000 kWh et 1 600 € économisés par an.</mark>
+- titre: Un plan d'action durable
+  difficulte: 2
+  type: bac
+  enonce: Propose à un hôtel-restaurant de campagne une action pour chaque pilier du développement durable.
+  indice: Économique, social, environnemental.
+  etapes:
+  - type: methode
+    titre: Économique
+    texte: Valoriser les produits locaux dans un menu signature, qui attire et justifie le prix.
+  - type: methode
+    titre: Social
+    texte: Recruter et former des jeunes du territoire, plannings stables.
+  - type: methode
+    titre: Environnemental
+    texte: Tri des biodéchets et compostage, réduction de l'eau et de l'énergie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Menu local, emploi local de qualité, réduction des déchets et des consommations.</mark>
+- titre: Plus de PIB, donc mieux ?
+  difficulte: 2
+  type: piege
+  enonce: Dans une île très touristique, le PIB augmente fortement grâce aux locations saisonnières, mais les habitants ne trouvent plus à se loger. Un élève conclut que l'île se développe. Nuance.
+  indice: Croissance et développement.
+  etapes:
+  - type: methode
+    titre: Croissance
+    texte: 'La production augmente : il y a croissance.'
+  - type: methode
+    titre: Développement
+    texte: Les conditions de vie d'une partie de la population se dégradent (logement, inégalités).
+  - type: conc
+    titre: Correction
+    texte: '<mark>Il y a croissance, mais pas forcément développement : celui-ci suppose l''amélioration des conditions de vie de tous.</mark>'

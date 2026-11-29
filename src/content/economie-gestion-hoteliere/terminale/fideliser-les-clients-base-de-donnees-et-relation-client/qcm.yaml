@@ -1,0 +1,37 @@
+questions:
+- question: Dans une requête SQL, WHERE sert à…
+  choix:
+  - sélectionner des lignes
+  - choisir des colonnes
+  - créer une table
+  - supprimer la base
+  bonne: 0
+  explication: Condition.
+  revoir: cours
+- question: Une jointure relie deux tables grâce…
+  choix:
+  - à une clé commune
+  - au nom de la table
+  - à la date du jour
+  - au mot SELECT
+  bonne: 0
+  explication: Clé étrangère.
+  revoir: cours
+- question: La fidélisation est…
+  choix:
+  - une démarche active de l'entreprise
+  - un jugement du client
+  - un indicateur comptable
+  - une obligation légale
+  bonne: 0
+  explication: Faire revenir.
+  revoir: cours
+- question: Dire que la satisfaction est contingente signifie qu'elle…
+  choix:
+  - dépend du motif et du contexte
+  - est toujours identique
+  - ne se mesure pas
+  - est imposée par la loi
+  bonne: 0
+  explication: Relative.
+  revoir: cours

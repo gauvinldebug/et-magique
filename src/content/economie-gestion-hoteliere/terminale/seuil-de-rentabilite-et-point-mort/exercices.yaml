@@ -1,0 +1,64 @@
+exercices:
+- titre: Calculer un seuil
+  difficulte: 1
+  type: application
+  enonce: Charges fixes 180 000 €, taux de MCV 45 %. Calcule le seuil de rentabilité.
+  indice: CF ÷ taux.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 180 000 ÷ 0,45 = 400 000 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>SR = 400 000 €.</mark>
+- titre: Seuil en nuitées
+  difficulte: 2
+  type: methode
+  enonce: Un gîte d'étape loue des lits à 40 € la nuit ; coût variable par nuitée 12 € ; charges fixes annuelles 56 000 €. Combien de nuitées vendre pour atteindre le seuil ?
+  indice: MCV unitaire.
+  etapes:
+  - type: calcul
+    titre: MCV unitaire
+    texte: 40 − 12 = 28 €.
+  - type: calcul
+    titre: Seuil
+    texte: 56 000 ÷ 28 = 2 000 nuitées.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 000 nuitées.</mark>
+- titre: Simuler une hausse de loyer
+  difficulte: 2
+  type: bac
+  enonce: Avec l'exemple du restaurant (CA 600 000 €, taux de MCV 60 %, charges fixes 270 000 €), le loyer augmente de 18 000 € par an. Calcule le nouveau seuil, le point mort et l'indice de sécurité.
+  indice: Les charges fixes changent.
+  etapes:
+  - type: calcul
+    titre: Charges fixes
+    texte: 270 000 + 18 000 = 288 000 €.
+  - type: calcul
+    titre: SR
+    texte: 288 000 ÷ 0,60 = 480 000 €.
+  - type: calcul
+    titre: Point mort
+    texte: 480 000 ÷ 600 000 × 12 = 9,6 mois, vers le 18 octobre.
+  - type: calcul
+    titre: Indice
+    texte: (600 000 − 480 000) ÷ 600 000 = 20 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>SR 480 000 € ; point mort mi-octobre ; indice de sécurité 20 % au lieu de 25 %.</mark>
+- titre: Diviser par la mauvaise marge
+  difficulte: 2
+  type: piege
+  enonce: Un élève calcule le seuil en divisant les charges fixes (270 000 €) par la MCV en euros (360 000 €) et trouve 0,75. Corrige.
+  indice: Taux, pas montant.
+  etapes:
+  - type: methode
+    titre: Erreur
+    texte: Il obtient un rapport sans unité, pas un chiffre d'affaires.
+  - type: calcul
+    titre: Correction
+    texte: 270 000 ÷ 0,60 = 450 000 €.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Il faut diviser par le taux de MCV : SR = 450 000 €.</mark>'

@@ -1,0 +1,64 @@
+exercices:
+- titre: Calculer une élasticité
+  difficulte: 1
+  type: application
+  enonce: Le prix d'un menu passe de 25 à 27,50 € (+ 10 %), et les ventes de 400 à 360 par semaine. Calcule l'élasticité.
+  indice: Variation de la quantité en %.
+  etapes:
+  - type: calcul
+    titre: Quantité
+    texte: (360 − 400) ÷ 400 = − 10 %.
+  - type: calcul
+    titre: Élasticité
+    texte: − 10 ÷ 10 = − 1.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Élasticité de − 1 : la demande baisse dans la même proportion que la hausse du prix.</mark>'
+- titre: Coût cible
+  difficulte: 2
+  type: methode
+  enonce: Une clientèle accepte de payer 32 € HT pour une formule déjeuner. Le restaurateur veut une marge de 40 % du prix. Quel coût cible ?
+  indice: Prix − marge.
+  etapes:
+  - type: calcul
+    titre: Marge
+    texte: 32 × 0,40 = 12,80 €.
+  - type: calcul
+    titre: Coût cible
+    texte: 32 − 12,80 = 19,20 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La formule doit coûter au plus 19,20 €.</mark>
+- titre: Choisir une pratique
+  difficulte: 2
+  type: bac
+  enonce: 'Associe une pratique tarifaire à chaque situation : a) une entreprise réserve 400 nuits par an ; b) un week-end gastronomique avec nuit, dîner et petit-déjeuner ; c) des prix plus élevés pendant un festival.'
+  indice: Négocié, forfaitaire, différencié.
+  etapes:
+  - type: methode
+    titre: a
+    texte: Prix négocié par contrat.
+  - type: methode
+    titre: b
+    texte: Prix forfaitaire.
+  - type: methode
+    titre: c
+    texte: Prix différencié selon la période, logique de yield.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Négocié, forfaitaire, différencié.</mark>
+- titre: L'accord entre voisins
+  difficulte: 2
+  type: piege
+  enonce: Trois hôteliers d'une petite ville conviennent de ne jamais descendre sous 80 € la nuit. Est-ce une bonne pratique ?
+  indice: Droit de la concurrence.
+  etapes:
+  - type: methode
+    titre: Qualification
+    texte: 'Accord entre concurrents sur les prix : entente.'
+  - type: methode
+    titre: Sanction
+    texte: Pratique anticoncurrentielle, sanctionnée par l'Autorité de la concurrence.
+  - type: conc
+    titre: Correction
+    texte: '<mark>Non : c''est une entente illégale, même entre petits établissements.</mark>'
