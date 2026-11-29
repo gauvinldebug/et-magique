@@ -1,0 +1,25 @@
+exercices:
+- titre: Expliquer une citation
+  difficulte: 3
+  type: methode
+  enonce: 'Explique : « un état complet qui peut n''avoir jamais existé ».'
+  indice: Compléter plutôt que réparer.
+  etapes:
+  - type: methode
+    titre: Sens
+    texte: Il ne cherche pas l'état réel du passé, mais un état idéal, cohérent avec la logique gothique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La restauration devient une part de création, d'où le débat sur l'authenticité.</mark>
+- titre: Argumenter
+  difficulte: 2
+  type: methode
+  enonce: Donne un argument pour et un argument contre la reconstruction de la flèche à l'identique.
+  indice: Patrimoine et création.
+  etapes:
+  - type: methode
+    titre: Arguments
+    texte: 'Pour : la flèche fait partie de l''image de Notre-Dame et du patrimoine. Contre : elle n''est pas médiévale, une création contemporaine aurait marqué notre époque.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le débat porte sur ce qu'on veut transmettre.</mark>

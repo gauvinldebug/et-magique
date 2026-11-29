@@ -1,0 +1,25 @@
+exercices:
+- titre: Documenter et augmenter
+  difficulte: 2
+  type: methode
+  enonce: Montre que le tableau de Vernet documente et augmente à la fois le réel.
+  indice: Topographie et premier plan.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Documenter : topographie exacte, navires reconnaissables. Augmenter : scènes de genre ajoutées, lumière idéalisée.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un inventaire précis mis en scène pour célébrer le royaume.</mark>
+- titre: Comparer les deux œuvres
+  difficulte: 3
+  type: methode
+  enonce: Trouve un point commun et une différence entre Vernet et Gursky.
+  indice: Format, procédé, contexte.
+  etapes:
+  - type: methode
+    titre: Pistes
+    texte: 'Commun : très grand format et point de vue dominant. Différence : la main du peintre contre la retouche numérique.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux grands formats qui recomposent le réel avec des outils différents.</mark>

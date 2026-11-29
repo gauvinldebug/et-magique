@@ -1,0 +1,25 @@
+exercices:
+- titre: Lire un document
+  difficulte: 1
+  type: methode
+  enonce: Une photo montre un jongleur entouré de balles au sol. Quelles quatre entrées utilises-tu pour l'analyser ?
+  indice: Corps, espace, temps, dramaturgie.
+  etapes:
+  - type: methode
+    titre: Entrées
+    texte: Corps et objets, espace, temps et risque, dramaturgie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Corps et agrès, espace, temps et risque, dramaturgie.</mark>
+- titre: Formuler une intention
+  difficulte: 2
+  type: methode
+  enonce: Propose une intention pour un numéro de jonglage avec des objets du quotidien.
+  indice: Ce que tu veux dire.
+  etapes:
+  - type: methode
+    titre: Exemple
+    texte: 'Montrer comment les objets de la vie ordinaire nous débordent : le jongleur est peu à peu submergé par ses tasses et ses assiettes.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une intention précise donne une direction à tous les choix.</mark>

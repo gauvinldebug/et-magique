@@ -1,0 +1,25 @@
+exercices:
+- titre: Appliquer un questionnement
+  difficulte: 2
+  type: methode
+  enonce: Analyse le *Colosse de l'Apennin* sous l'angle des liens avec l'architecture et le paysage.
+  indice: Dedans et dehors.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Une sculpture qui contient des pièces sur trois niveaux, intégrée au jardin et au bassin.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le Colosse est à la fois sculpture, bâtiment et paysage.</mark>
+- titre: Référence personnelle
+  difficulte: 2
+  type: methode
+  enonce: Cite une œuvre hors programme pour le questionnement sur la monstration.
+  indice: Un objet qui devient œuvre.
+  etapes:
+  - type: methode
+    titre: Exemple
+    texte: Marcel Duchamp, Fontaine, 1917.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un urinoir devient œuvre parce qu'il est exposé et signé.</mark>
