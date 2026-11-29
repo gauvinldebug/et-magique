@@ -1,0 +1,37 @@
+questions:
+- question: 'Ravel a orchestré :'
+  choix:
+  - les Tableaux d'une exposition de Moussorgski
+  - la 9e de Beethoven
+  - Rhapsody in Blue
+  - l'Oratorio de Noël
+  bonne: 0
+  explication: En 1922.
+  revoir: cours
+- question: 'La parodie, chez Bach, désigne :'
+  choix:
+  - la réutilisation d'une musique avec de nouvelles paroles
+  - une moquerie
+  - une improvisation
+  - une orchestration
+  bonne: 0
+  explication: Oratorio de Noël.
+  revoir: cours
+- question: 'Une œuvre entre dans le domaine public :'
+  choix:
+  - 70 ans après la mort de l'auteur
+  - dès sa publication
+  - 10 ans après sa création
+  - jamais
+  bonne: 0
+  explication: Le droit moral, lui, reste.
+  revoir: cours
+- question: 'La version la plus célèbre de Hallelujah est souvent celle de :'
+  choix:
+  - Jeff Buckley
+  - Jimi Hendrix
+  - Louis Armstrong
+  - Janis Joplin
+  bonne: 0
+  explication: '1994.'
+  revoir: cours

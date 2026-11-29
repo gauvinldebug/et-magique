@@ -1,0 +1,37 @@
+questions:
+- question: 'Rhapsody in Blue est de :'
+  choix:
+  - Gershwin
+  - Ravel
+  - Bernstein
+  - Miles Davis
+  bonne: 0
+  explication: 1924, pour piano et orchestre.
+  revoir: cours
+- question: 'Bitches Brew (1970) est un album de :'
+  choix:
+  - Miles Davis
+  - Dizzy Gillespie
+  - João Gilberto
+  - Duke Ellington
+  bonne: 0
+  explication: Jazz-rock électrique.
+  revoir: cours
+- question: 'Steve Reich compose Drumming après avoir étudié :'
+  choix:
+  - les percussions au Ghana
+  - le gamelan à Java
+  - le flamenco
+  - l'orgue baroque
+  bonne: 0
+  explication: En 1970.
+  revoir: cours
+- question: 'Dans Sinfonia, Berio pratique surtout :'
+  choix:
+  - le collage
+  - la bossa nova
+  - le raga
+  - la fusion jazz-rock
+  bonne: 0
+  explication: Citations superposées sur Mahler.
+  revoir: cours

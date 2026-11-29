@@ -1,0 +1,37 @@
+questions:
+- question: 'La Philharmonie de Berlin (1963) est une salle :'
+  choix:
+  - en vignoble
+  - en boîte à chaussures
+  - de plein air
+  - sans scène
+  bonne: 0
+  explication: Public tout autour de l'orchestre.
+  revoir: cours
+- question: 'Le Poème électronique de Varèse est présenté en :'
+  choix:
+  - 1958 à Bruxelles
+  - 1913 à Paris
+  - 1981 à l'IRCAM
+  - 2015 à Paris
+  bonne: 0
+  explication: Pavillon Philips.
+  revoir: cours
+- question: 'Les retours servent à :'
+  choix:
+  - permettre aux musiciens de s'entendre
+  - diffuser le son au fond de la salle
+  - enregistrer le concert
+  - mesurer le niveau
+  bonne: 0
+  explication: Enceintes au sol ou intra-auriculaires.
+  revoir: cours
+- question: 'La presbyacousie est :'
+  choix:
+  - la baisse naturelle de l'audition avec l'âge
+  - un instrument ancien
+  - une forme de salle
+  - un effet de réverbération
+  bonne: 0
+  explication: On perd d'abord les aigus.
+  revoir: cours

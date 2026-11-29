@@ -1,0 +1,73 @@
+exercices:
+- titre: Familles
+  difficulte: 1
+  type: application
+  enonce: 'Range dans les familles de l''orchestre : cor, alto, basson, timbales, tuba, hautbois, contrebasse, piccolo.'
+  indice: Cordes, bois, cuivres, percussions.
+  etapes:
+  - type: methode
+    titre: Cordes
+    texte: Alto, contrebasse.
+  - type: methode
+    titre: Bois
+    texte: Basson, hautbois, piccolo.
+  - type: methode
+    titre: Cuivres
+    texte: Cor, tuba.
+  - type: methode
+    titre: Percussions
+    texte: Timbales.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Huit instruments classés.</mark>
+- titre: Le Boléro
+  difficulte: 2
+  type: methode
+  enonce: Explique pourquoi on dit que l'orchestration est le sujet du Boléro de Ravel.
+  indice: Ce qui reste, ce qui change.
+  etapes:
+  - type: methode
+    titre: Fixe
+    texte: Mélodie, harmonie très simple, rythme de caisse claire.
+  - type: methode
+    titre: Variable
+    texte: Les instruments qui jouent la mélodie, les doublures, le nombre de musiciens.
+  - type: methode
+    titre: Effet
+    texte: Un crescendo continu obtenu par l'orchestration seule.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Tout est fixe sauf le timbre : c''est lui qui fait l''œuvre.</mark>'
+- titre: Couvrir la mélodie
+  difficulte: 2
+  type: piege
+  enonce: Un élève orchestre une mélodie pour une flûte seule dans le grave, accompagnée par quatre trompettes forte. Explique le problème et propose deux solutions.
+  indice: Équilibre.
+  etapes:
+  - type: piege
+    titre: Problème
+    texte: 'La flûte dans le grave est douce : les trompettes la couvrent.'
+  - type: methode
+    titre: Solution 1
+    texte: 'Alléger l''accompagnement : trompettes piano avec sourdine, ou cordes à la place.'
+  - type: methode
+    titre: Solution 2
+    texte: 'Renforcer la mélodie : doubler la flûte par une clarinette ou un violon, ou la faire jouer dans l''aigu.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Toujours vérifier l'équilibre entre mélodie et accompagnement.</mark>
+- titre: Étude de cas
+  difficulte: 3
+  type: bac
+  enonce: Montre, à partir de deux exemples, comment l'évolution des instruments a transformé l'orchestration.
+  indice: Instrument, effet sur l'écriture.
+  etapes:
+  - type: methode
+    titre: Pistons
+    texte: 'Les cors et trompettes à pistons jouent toutes les notes : Wagner leur confie des mélodies et des leitmotivs.'
+  - type: methode
+    titre: Saxophone
+    texte: 'Inventé en 1846, il apporte une couleur entre bois et cuivre : Bizet dans L''Arlésienne, Ravel dans le Boléro, puis le big band.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Les innovations de facture élargissent la palette de l'orchestrateur.</mark>

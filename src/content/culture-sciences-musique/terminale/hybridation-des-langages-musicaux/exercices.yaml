@@ -1,0 +1,64 @@
+exercices:
+- titre: Quel degré ?
+  difficulte: 1
+  type: application
+  enonce: 'Pour chaque cas, indique s''il s''agit d''une citation, d''un emprunt, d''un collage ou d''une fusion : bossa nova ; Berio, Sinfonia ; rythme de habanera dans Carmen ; quatre notes de la 5e de Beethoven dans une chanson.'
+  indice: Échelle de l'hybridation.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: 'Bossa nova : fusion ; Sinfonia : collage ; habanera dans Carmen : emprunt ; quatre notes de Beethoven : citation.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Fusion, collage, emprunt, citation.</mark>
+- titre: La bossa nova
+  difficulte: 2
+  type: methode
+  enonce: Explique pourquoi la bossa nova est une véritable fusion et non un mélange superficiel.
+  indice: Ce qui vient de chaque côté, ce qui est nouveau.
+  etapes:
+  - type: methode
+    titre: Samba
+    texte: Rythme brésilien, ralenti et allégé, joué à la guitare.
+  - type: methode
+    titre: Jazz
+    texte: Harmonies riches, accords enrichis.
+  - type: methode
+    titre: Nouveau
+    texte: Une voix murmurée, intime, un son qu'on n'entendait ni dans la samba ni dans le jazz.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les deux sources se transforment et donnent un style neuf, qui revient même influencer le jazz.</mark>
+- titre: Collage ou fusion ?
+  difficulte: 2
+  type: piege
+  enonce: 'Un élève écrit : « Dans Sinfonia, Berio fusionne Mahler et Bach. » Corrige.'
+  indice: Les éléments restent-ils reconnaissables ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: 'Les citations restent reconnaissables, superposées au scherzo de Mahler : elles ne se fondent pas.'
+  - type: methode
+    titre: Bon terme
+    texte: 'Collage : réflexion sur la mémoire de la musique.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est un collage, pas une fusion.</mark>
+- titre: Dissertation
+  difficulte: 3
+  type: bac
+  enonce: « L'hybridation des langages est-elle une source de renouvellement de la musique ? » Propose un plan avec des exemples variés.
+  indice: Exemples savants et populaires.
+  etapes:
+  - type: methode
+    titre: I
+    texte: 'Oui, elle crée des styles nouveaux : bossa nova, jazz-rock, hip-hop.'
+  - type: methode
+    titre: II
+    texte: 'Elle renouvelle aussi la musique savante : Ravel, Bernstein, Reich après le Ghana.'
+  - type: methode
+    titre: III
+    texte: 'Mais toute rencontre n''est pas créatrice : exotisme de surface, juxtaposition commerciale, questions d''appropriation.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>L'hybridation renouvelle la musique quand les langages se transforment vraiment l'un l'autre.</mark>

@@ -1,0 +1,64 @@
+exercices:
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: 'Associe : Musikverein, Philharmonie de Berlin, Poème électronique, Répons, Espace de projection ; à : 1958, vignoble, IRCAM 1978, boîte à chaussures, Boulez.'
+  indice: Cinq repères.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: 'Musikverein : boîte à chaussures ; Berlin : vignoble ; Poème électronique : 1958 ; Répons : Boulez ; Espace de projection : IRCAM 1978.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq associations.</mark>
+- titre: Façade ou retours ?
+  difficulte: 2
+  type: piege
+  enonce: Un guitariste se plaint de ne pas entendre le chanteur sur scène. Le technicien monte le volume de la façade. Explique l'erreur.
+  indice: Pour qui sont les enceintes ?
+  etapes:
+  - type: piege
+    titre: Erreur
+    texte: 'La façade est tournée vers le public : le guitariste ne l''entend presque pas.'
+  - type: methode
+    titre: Solution
+    texte: Monter la voix dans le retour du guitariste (enceinte au sol ou intra-auriculaire).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le problème se règle sur les retours, pas sur la façade.</mark>
+- titre: Calculer un délai
+  difficulte: 2
+  type: application
+  enonce: Une tour d'enceintes est placée à 85 m de la scène. De combien faut-il la retarder (v = 340 m/s) ? Que se passe-t-il si on ne le fait pas ?
+  indice: t = d/v.
+  etapes:
+  - type: calcul
+    titre: Délai
+    texte: $t = \dfrac{85}{340} = 0{,}25$ s.
+  - type: methode
+    titre: Sans réglage
+    texte: 'Le spectateur entend d''abord la tour, puis la scène un quart de seconde plus tard : effet d''écho, son confus.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Retarder la tour de 0,25 s.</mark>
+- titre: Concevoir une salle
+  difficulte: 3
+  type: bac
+  enonce: Une ville construit une salle qui doit accueillir un orchestre symphonique, du théâtre et des concerts de musiques actuelles. Propose des solutions acoustiques et techniques.
+  indice: Polyvalence.
+  etapes:
+  - type: methode
+    titre: Base
+    texte: Volume et forme adaptés au symphonique (réverbération proche de 2 s).
+  - type: methode
+    titre: Acoustique variable
+    texte: Rideaux et panneaux absorbants déployables, réflecteurs réglables pour réduire la réverbération pour la parole et l'amplifié.
+  - type: methode
+    titre: Technique
+    texte: Sonorisation fixe en line array, régie au centre, retours ; mesure du niveau et limiteurs.
+  - type: methode
+    titre: Public
+    texte: Bonne visibilité et zone de repos pour les concerts amplifiés.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Une salle polyvalente associe architecture, acoustique variable et sonorisation maîtrisée.</mark>

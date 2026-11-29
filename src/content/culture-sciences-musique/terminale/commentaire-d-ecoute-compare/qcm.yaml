@@ -1,0 +1,37 @@
+questions:
+- question: 'Dans un commentaire comparé, le plan doit être :'
+  choix:
+  - thématique, en confrontant les versions
+  - une version par partie
+  - chronologique selon les dates de naissance
+  - libre, sans parties
+  bonne: 0
+  explication: Comparer à chaque étape.
+  revoir: cours
+- question: '« Le hautbois joue la mélodie » est :'
+  choix:
+  - une description objective
+  - un ressenti
+  - une conclusion
+  - un jugement de valeur
+  bonne: 0
+  explication: Vérifiable par tout auditeur attentif.
+  revoir: cours
+- question: 'Summertime est extrait de :'
+  choix:
+  - Porgy and Bess de Gershwin
+  - West Side Story
+  - Carmen
+  - Rhapsody in Blue
+  bonne: 0
+  explication: Opéra de 1935.
+  revoir: cours
+- question: 'Le minutage sert à :'
+  choix:
+  - situer précisément un moment de l'écoute
+  - mesurer le tempo
+  - compter les instruments
+  - calculer la durée du devoir
+  bonne: 0
+  explication: « À 0'45, entrée des cordes ».
+  revoir: cours

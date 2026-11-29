@@ -1,0 +1,37 @@
+questions:
+- question: 'Saint-Saëns compose en 1908 la musique de :'
+  choix:
+  - L'Assassinat du duc de Guise
+  - Psychose
+  - '2001'
+  - Alexandre Nevski
+  bonne: 0
+  explication: Une des premières partitions originales.
+  revoir: cours
+- question: 'Une musique que le personnage entend est :'
+  choix:
+  - diégétique
+  - extradiégétique
+  - préexistante
+  - adaptative
+  bonne: 0
+  explication: Elle existe dans la scène.
+  revoir: cours
+- question: 'La musique de Psychose (1960) est de :'
+  choix:
+  - Bernard Herrmann
+  - John Williams
+  - Ennio Morricone
+  - Michel Legrand
+  bonne: 0
+  explication: Orchestre de cordes seules.
+  revoir: cours
+- question: 'Dans 2001, Kubrick utilise :'
+  choix:
+  - des musiques préexistantes
+  - une musique de jeu vidéo
+  - uniquement des bruitages
+  - un orchestre de jazz
+  bonne: 0
+  explication: Les deux Strauss.
+  revoir: cours

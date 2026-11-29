@@ -1,0 +1,37 @@
+questions:
+- question: 'Le Boléro de Ravel date de :'
+  choix:
+  - '1928'
+  - '1894'
+  - '1844'
+  - '1910'
+  bonne: 0
+  explication: Mélodie fixe, orchestration changeante.
+  revoir: cours
+- question: 'La mélodie de timbres est une idée de :'
+  choix:
+  - Schoenberg
+  - Berlioz
+  - Haydn
+  - Ellington
+  bonne: 0
+  explication: Op. 16, 1909.
+  revoir: cours
+- question: 'La doublure consiste à :'
+  choix:
+  - faire jouer la même ligne par deux instruments
+  - doubler le tempo
+  - jouer deux fois le morceau
+  - supprimer un pupitre
+  bonne: 0
+  explication: Elle mélange les timbres.
+  revoir: cours
+- question: 'Le Prélude à l''après-midi d''un faune s''ouvre sur :'
+  choix:
+  - une flûte seule
+  - un tutti de cuivres
+  - la caisse claire
+  - un chœur
+  bonne: 0
+  explication: Debussy, 1894.
+  revoir: cours
