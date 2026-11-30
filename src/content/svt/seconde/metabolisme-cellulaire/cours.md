@@ -62,6 +62,32 @@ On place une plante aquatique, l'élodée, dans une enceinte remplie d'eau, avec
 
 **Ce que montre ce document** : à la lumière, la photosynthèse produit plus de dioxygène que la respiration n'en consomme. À l'obscurité, la photosynthèse s'arrête, mais la respiration continue : la plante consomme du dioxygène, comme un animal. Une cellule chlorophyllienne fait donc les deux.
 
+
+## Deux grands bilans
+
+- **Photosynthèse**, dans les chloroplastes des cellules chlorophylliennes, à la lumière :
+
+$$6\,\text{CO}_2 + 6\,\text{H}_2\text{O} \rightarrow \text{C}_6\text{H}_{12}\text{O}_6 + 6\,\text{O}_2$$
+
+- **Respiration cellulaire**, dans les mitochondries de presque toutes les cellules :
+
+$$\text{C}_6\text{H}_{12}\text{O}_6 + 6\,\text{O}_2 \rightarrow 6\,\text{CO}_2 + 6\,\text{H}_2\text{O}$$
+
+La respiration libère l'énergie stockée dans le glucose. Les plantes font les deux : la photosynthèse le jour, la respiration en permanence.
+
+## La fermentation
+
+Sans dioxygène, certaines cellules (levures, bactéries, et même nos muscles en effort intense) dégradent le glucose **partiellement** : c'est la **fermentation**. Elle libère beaucoup moins d'énergie que la respiration et produit de l'éthanol (levures, pour le pain et la bière) ou de l'acide lactique (yaourt, muscles).
+
+## Les enzymes, catalyseurs du vivant
+
+Une **enzyme** est une protéine qui accélère une réaction chimique sans être consommée. Chaque enzyme est **spécifique** : elle n'agit que sur une molécule précise, son **substrat**, qui s'emboîte dans son **site actif** comme une clé dans une serrure.
+
+L'activité d'une enzyme dépend des conditions :
+
+- de la **température** : elle augmente jusqu'à un optimum (environ 37 °C chez l'humain), puis chute brutalement quand l'enzyme se déforme ;
+- du **pH** : la pepsine de l'estomac travaille en milieu très acide, l'amylase de la salive en milieu neutre.
+
 ## Retour au problème
 
 <mark>La feuille est autotrophe</mark> : avec l'énergie de la lumière, elle fabrique sa matière organique à partir de dioxyde de carbone, d'eau et de sels minéraux. La levure est hétérotrophe : elle doit prélever de la matière organique toute faite, comme le sucre, pour en tirer énergie et matériaux. La différence tient aux enzymes que leurs gènes leur permettent de fabriquer.

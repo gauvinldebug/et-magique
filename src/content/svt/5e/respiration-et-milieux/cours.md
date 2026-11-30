@@ -63,6 +63,35 @@ Un litre d'air contient environ 210 mL de dioxygène ; un litre d'eau, quelques 
 | 20 °C | environ 9 mg/L |
 | 30 °C | environ 7,5 mg/L |
 
+
+## Pourquoi respirer ?
+
+Les organes ont besoin de **dioxygène** pour utiliser les nutriments et produire l'énergie nécessaire à leur fonctionnement. Ils rejettent du **dioxyde de carbone**. Respirer, c'est donc prélever du dioxygène dans le milieu et y rejeter du dioxyde de carbone.
+
+## Mettre en évidence les échanges
+
+- L'**eau de chaux** se trouble en présence de dioxyde de carbone : en soufflant dedans avec une paille, on montre qu'on rejette du CO₂.
+- Un **capteur de dioxygène** placé dans un bocal avec une souris (ou des graines qui germent, ou des poissons dans un aquarium) montre que la quantité de dioxygène diminue.
+
+## Quatre organes respiratoires
+
+<div class="encadre">
+
+| Organe | Milieu | Exemples |
+|---|---|---|
+| poumons | air | mammifères, oiseaux, reptiles |
+| branchies | eau | poissons, têtards, crabes |
+| trachées | air | insectes |
+| peau | air humide ou eau | grenouille, ver de terre |
+
+</div>
+
+Tous ces organes ont des points communs : une **grande surface** d'échange, une **paroi très fine** et un **riche réseau de vaisseaux sanguins**. C'est ce qui rend les échanges efficaces.
+
+## L'eau contient moins de dioxygène
+
+Un litre d'air contient environ 210 mL de dioxygène, un litre d'eau à 20 °C moins de 10 mL. Les poissons doivent donc faire circuler beaucoup d'eau sur leurs branchies. Plus l'eau est **chaude** ou **polluée**, moins elle contient de dioxygène : en été, les poissons d'un étang peuvent mourir asphyxiés.
+
 ## Exemple guidé
 
 On place un poisson rouge dans un bocal d'eau à 20 °C, puis dans le même bocal réchauffé à 28 °C. Ses mouvements de branchies passent de 60 à 110 par minute. Explique.

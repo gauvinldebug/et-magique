@@ -77,6 +77,41 @@ Un **court-circuit** se produit quand les deux bornes d'un dipôle (ou du géné
 
 Le courant du **secteur** (prises, 230 V) est **dangereux**, et même mortel. On ne touche jamais l'intérieur d'une prise, on ne manipule rien d'électrique avec les mains mouillées. Au collège, les expériences se font avec des piles.
 
+
+## Le schéma normalisé
+
+Pour décrire un circuit, on ne dessine pas les objets : on utilise des **symboles normalisés**, les mêmes dans le monde entier. Un électricien chinois lit ton schéma sans difficulté.
+
+| Dipôle | Symbole décrit |
+|---|---|
+| pile | un trait long (borne +) et un trait court (borne −) |
+| lampe | un cercle barré d'une croix |
+| interrupteur ouvert | un trait relevé, qui ne touche pas l'autre fil |
+| interrupteur fermé | un trait couché sur le fil |
+| moteur | un cercle avec la lettre M |
+| DEL | un triangle contre un trait, avec deux petites flèches qui sortent |
+
+Les règles du schéma :
+
+- les fils sont des **traits droits**, tracés à la règle, avec des **angles droits** ;
+- on ne croise jamais deux fils ;
+- on place la pile, puis on suit la boucle dans l'ordre des branchements.
+
+## Le sens du courant
+
+Par convention, le courant sort de la **borne +** du générateur, parcourt le circuit et rentre par la **borne −**. On l'indique par une flèche sur un fil.
+
+Certains dipôles fonctionnent quel que soit le sens du courant : une lampe brille dans les deux cas. D'autres sont **polarisés** : une **DEL** ne s'allume que si le courant la traverse dans le sens passant, et un **moteur** change de sens de rotation quand on inverse les bornes de la pile.
+
+## Exemple guidé
+
+On veut éclairer deux pièces avec une seule pile, de façon que chaque lampe puisse être éteinte sans éteindre l'autre.
+
+1. **Le choix du montage** : si les lampes étaient en série, en dévisser une éteindrait les deux. Il faut un montage **en dérivation**.
+2. **La construction** : une boucle principale part de la pile ; elle se divise en deux branches, une par lampe, qui se rejoignent avant de revenir à la pile.
+3. **Les interrupteurs** : on place un interrupteur **dans chaque branche**. Ouvrir celui de la cuisine coupe seulement la branche de la cuisine.
+4. **La vérification** : chaque lampe forme avec la pile une boucle fermée qui ne passe pas par l'autre lampe. C'est bien le montage d'une maison.
+
 ## Les pièges
 
 - Un circuit doit être une boucle **fermée**.

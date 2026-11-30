@@ -55,6 +55,36 @@ En 1912, le météorologue allemand Alfred Wegener propose que les continents fo
 
 **Ce que montre ce document** : une bonne idée ne suffit pas si l'on ne peut pas expliquer le **mécanisme**. Il faudra attendre les années 1960, avec l'exploration des fonds océaniques et la découverte des dorsales, pour que la **tectonique des plaques** soit acceptée. Wegener avait raison sur l'essentiel.
 
+
+## Une Terre en couches
+
+Sous nos pieds, la Terre est formée de couches :
+
+- la **lithosphère** rigide, épaisse d'environ 100 km, comprend la croûte et le haut du manteau. Elle est découpée en une douzaine de **plaques** ;
+- en dessous, l'**asthénosphère**, plus chaude, se déforme lentement, comme de la pâte.
+
+Les plaques lithosphériques glissent sur l'asthénosphère, à des vitesses de **quelques centimètres par an**, soit à peu près la vitesse de pousse des ongles.
+
+## Que se passe-t-il aux limites ?
+
+<div class="encadre">
+
+| Limite | Mouvement | Ce qu'on y trouve | Exemple |
+|---|---|---|---|
+| divergente | les plaques s'écartent | dorsale océanique, volcanisme, nouvelle croûte | Islande |
+| convergente | les plaques se rapprochent | subduction, volcans explosifs, chaînes de montagnes | Andes, Himalaya |
+| coulissante | les plaques glissent côte à côte | séismes | faille de San Andreas |
+
+</div>
+
+## Séismes et volcans dessinent les plaques
+
+Si on place sur une carte du monde tous les séismes et tous les volcans actifs, ils ne sont pas répartis au hasard : ils forment des **bandes étroites** qui dessinent les limites des plaques. La « ceinture de feu » du Pacifique en est l'exemple le plus spectaculaire.
+
+## Mesurer le mouvement
+
+Aujourd'hui, des balises **GPS** fixées au sol mesurent directement le déplacement des plaques, au millimètre près. L'Atlantique s'élargit d'environ 2 cm par an : l'Europe et l'Amérique s'éloignent.
+
 ## Retour au problème
 
 <mark>Oui, les continents ont été réunis</mark>, il y a environ 200 millions d'années, et ils bougent encore aujourd'hui. L'Atlantique est né de leur écartement, et continue de s'élargir.

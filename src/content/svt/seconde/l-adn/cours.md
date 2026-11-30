@@ -59,6 +59,34 @@ En 1928, Frederick Griffith travaille sur deux souches de pneumocoques, une bact
 
 **Ce que montre ce document** : quelque chose venant des bactéries S mortes a transformé les R en S, de façon héréditaire. En 1944, Oswald Avery et son équipe montrent que ce « principe transformant » est l'**ADN**.
 
+
+## La structure en double hélice
+
+L'ADN est formé de **deux brins** enroulés l'un autour de l'autre, comme une échelle torsadée. Chaque brin est une longue chaîne de **nucléotides**. Un nucléotide contient une des quatre **bases azotées** : adénine (A), thymine (T), guanine (G) et cytosine (C).
+
+Les deux brins sont **complémentaires** : en face d'un A, il y a toujours un T ; en face d'un G, toujours un C. Si un brin porte la séquence `ATGCC`, l'autre porte `TACGG`.
+
+Cette complémentarité permet de **copier** l'ADN : lors de la réplication, avant la division d'une cellule, les deux brins se séparent et chacun sert de modèle pour fabriquer un nouveau brin. Chaque cellule fille reçoit ainsi une copie conforme de l'information génétique.
+
+## Gène, allèle, chromosome
+
+<div class="encadre">
+
+| Notion | Définition |
+|---|---|
+| **chromosome** | une très longue molécule d'ADN, enroulée autour de protéines ; l'être humain en a 46 dans chaque cellule |
+| **gène** | une portion d'ADN qui porte l'information pour fabriquer une protéine |
+| **allèle** | une version d'un gène ; les allèles diffèrent par quelques nucléotides |
+| **génome** | l'ensemble de l'ADN d'un organisme |
+
+</div>
+
+Le génome humain compte environ **3 milliards** de paires de nucléotides et un peu plus de **20 000 gènes**. Deux personnes ont plus de 99,9 % de leur ADN en commun : leurs différences viennent surtout de leurs allèles.
+
+## Une molécule universelle
+
+Toutes les cellules vivantes, de la bactérie à l'humain, utilisent l'ADN et le même code de lecture. C'est un argument fort en faveur d'une **origine commune** des êtres vivants. C'est aussi ce qui permet de faire fabriquer de l'insuline humaine par une bactérie à laquelle on a ajouté le gène humain.
+
 ## Retour au problème
 
 <mark>L'ADN est le même langage chez tous les êtres vivants</mark> : quatre nucléotides, et le même code pour passer des gènes aux protéines. Quand on insère le gène humain de l'insuline dans une bactérie, elle le lit comme ses propres gènes et fabrique la protéine humaine.

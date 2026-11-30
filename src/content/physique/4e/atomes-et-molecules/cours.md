@@ -79,6 +79,33 @@ Le **modèle particulaire** explique les trois états de la matière :
 
 Lors d'un changement d'état, les molécules **restent les mêmes** : seule leur organisation change. La glace, l'eau liquide et la vapeur sont toutes faites de molécules $\mathrm{H_2O}$.
 
+
+## Une centaine d'atomes, des millions de molécules
+
+On connaît aujourd'hui **118 sortes d'atomes**, dont environ 90 existent dans la nature. Les chimistes les rangent dans le **tableau périodique des éléments**, imaginé par Mendeleïev en 1869, où chaque case porte un symbole.
+
+C'est très peu, et pourtant cela suffit à fabriquer des **millions de molécules** différentes. Comme 26 lettres suffisent à écrire tous les mots du dictionnaire, quelques sortes d'atomes assemblées de manières différentes donnent l'eau, le sucre, les protéines de tes muscles ou le plastique d'une bouteille.
+
+Le même petit groupe d'atomes peut d'ailleurs former des molécules très différentes : $\mathrm{O_2}$, le dioxygène que l'on respire, et $\mathrm{O_3}$, l'ozone qui nous protège des UV en haute altitude, ne contiennent que des atomes d'oxygène.
+
+## Les modèles moléculaires
+
+Comme un atome est invisible, on le représente par une **boule** de couleur conventionnelle. Une molécule devient un assemblage de boules :
+
+- le modèle **compact** colle les boules les unes contre les autres, il montre la forme de la molécule ;
+- le modèle **éclaté** les relie par des bâtonnets, il montre quels atomes sont liés entre eux.
+
+Les tailles et les couleurs ne sont pas réelles : un atome n'a pas de couleur, c'est un code pour lire le modèle.
+
+## Exemple guidé
+
+Dans un modèle moléculaire, les boules noires représentent le carbone, les blanches l'hydrogène et les rouges l'oxygène. Une molécule d'éthanol compte 2 boules noires, 6 blanches et 1 rouge.
+
+1. **Compter** : 2 atomes de carbone, 6 d'hydrogène, 1 d'oxygène.
+2. **Écrire** dans l'ordre C, H, O : $\mathrm{C_2H_6O}$.
+3. **Classer** : la molécule contient plusieurs sortes d'atomes, l'éthanol est un **corps pur composé**.
+4. **Pour 4 molécules** : $4\,\mathrm{C_2H_6O}$, soit $4 \times 2 = 8$ atomes de carbone, 24 d'hydrogène et 4 d'oxygène.
+
 ## Les pièges
 
 - Le chiffre en indice s'applique à l'atome **juste avant** lui.

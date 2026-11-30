@@ -71,6 +71,45 @@ On note la force par une lettre surmontée d'une flèche : $\vec{F}$, $\vec{P}$ 
 
 Un objet immobile soumis à deux forces : les deux forces ont la même direction, la même valeur, des sens opposés. Elles se **compensent**.
 
+
+## Action de contact, action à distance
+
+Une action mécanique s'exerce toujours **entre deux objets** : un **acteur**, qui agit, et un **receveur**, qui subit l'action. Pour la décrire, on commence toujours par nommer les deux.
+
+<div class="etape o">
+
+- **Action de contact** : les deux objets se touchent. La main qui pousse un chariot, la corde qui tire un seau, le sol qui retient tes pieds.
+- **Action à distance** : aucun contact n'est nécessaire. La Terre attire une pomme qui tombe, un aimant attire un trombone à travers une feuille de papier.
+
+</div>
+
+Une action peut aussi être **localisée** (elle s'exerce en un point, comme le fil accroché au seau) ou **répartie** (elle s'exerce sur toute une surface ou tout un volume, comme le vent sur une voile ou le poids sur tout l'objet). Pour la représenter, on la ramène à un seul point, le point d'application.
+
+## Les effets d'une action
+
+Comment savoir qu'une action s'exerce ? On le voit à ses **effets** :
+
+- elle peut **mettre en mouvement** un objet immobile (le footballeur frappe le ballon) ;
+- elle peut **modifier un mouvement** : le ralentir, l'accélérer ou changer sa direction (le gardien dévie le ballon) ;
+- elle peut **déformer** un objet (la balle de tennis s'écrase sur la raquette, le ressort s'allonge).
+
+Un objet peut subir des actions sans qu'aucun effet ne se voie : un livre posé sur la table est attiré par la Terre et retenu par la table. Les deux actions se compensent, le livre reste immobile.
+
+## Le principe des actions réciproques
+
+Quand A agit sur B, **B agit aussi sur A**, en même temps, avec la même valeur et dans le sens opposé. Quand tu pousses un mur, le mur te repousse : c'est pour cela que tu recules sur des patins à roulettes. Dans le tir à la corde, chaque équipe tire sur la corde et la corde tire sur chaque équipe.
+
+Ces deux actions ne s'annulent pas, car elles ne s'exercent **pas sur le même objet**.
+
+## Exemple guidé
+
+Une lampe de 12 N est suspendue au plafond par un fil. On représente les forces avec l'échelle 1 cm pour 4 N.
+
+1. **Les actions** : la Terre agit à distance sur la lampe (poids $\vec{P}$), le fil agit par contact sur la lampe (tension $\vec{T}$).
+2. **Le poids** : appliqué au centre de la lampe, vertical, vers le bas, de valeur 12 N. Longueur de la flèche : $12 \div 4 = 3$ cm.
+3. **La tension du fil** : la lampe est immobile, donc les deux forces se compensent. $\vec{T}$ est appliquée au point d'attache, verticale, vers le haut, de valeur 12 N, flèche de 3 cm.
+4. **Le diagramme objet-interaction** : la lampe au centre, reliée à la Terre par un trait en pointillés (à distance) et au fil par un trait plein (contact).
+
 ## Les pièges
 
 - La flèche part du **receveur**, au point d'application.

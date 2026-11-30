@@ -64,6 +64,34 @@ Au XVIIe siècle, le médecin flamand Jan Baptist Van Helmont plante une jeune p
 
 **Ce que montre ce document** : la plante n'a pas « mangé » la terre. Van Helmont en conclut, à tort, que toute la matière venait de l'eau. On sait aujourd'hui que l'eau compte, mais que l'essentiel de la masse sèche vient du **dioxyde de carbone de l'air**, transformé par la photosynthèse. La petite perte de terre correspond aux sels minéraux.
 
+
+## Les besoins d'une plante verte
+
+Pour fabriquer sa propre matière, une plante verte a besoin de :
+
+- **lumière**, captée par les feuilles ;
+- **dioxyde de carbone**, prélevé dans l'air par les feuilles ;
+- **eau** et **sels minéraux**, puisés dans le sol par les racines.
+
+On dit qu'elle est **autotrophe** : elle produit sa matière organique à partir de matière minérale. Les animaux, eux, sont **hétérotrophes** : ils doivent manger d'autres êtres vivants.
+
+## Le trajet de l'eau
+
+L'eau entre par les **poils absorbants** des racines, monte dans les **vaisseaux** de la tige (c'est la **sève brute**, eau et sels minéraux), puis s'évapore en partie par les feuilles. On le montre en plaçant une tige de céleri dans de l'eau colorée : les vaisseaux se colorent en quelques heures.
+
+## Une expérience à interpréter
+
+On place une plante à l'obscurité pendant deux jours, puis on couvre une partie d'une feuille avec du papier aluminium et on l'expose à la lumière. Le test à l'**eau iodée** colore en bleu-noir les zones contenant de l'**amidon**.
+
+- La partie éclairée devient bleu-noir : elle a fabriqué de l'amidon.
+- La partie cachée reste jaune-orangé : sans lumière, pas de production.
+
+Conclusion : la plante n'a fabriqué de matière organique **qu'à la lumière**.
+
+## Les engrais
+
+Les sels minéraux (azote, phosphore, potassium) sont indispensables à la croissance. Les **engrais** en apportent quand le sol en manque, mais en excès, ils sont emportés par la pluie et polluent les rivières.
+
 ## Retour au problème
 
 <mark>La matière du chêne vient surtout de l'air et de l'eau</mark>, transformés grâce à la lumière. Le sol fournit l'eau et une petite quantité de sels minéraux, indispensables mais légers.

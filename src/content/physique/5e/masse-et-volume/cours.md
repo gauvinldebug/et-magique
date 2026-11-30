@@ -76,6 +76,42 @@ La masse volumique $\rho$ (lettre grecque « rhô ») est la masse d'un objet di
 
 Un objet **flotte** sur l'eau si sa masse volumique est **plus petite** que celle de l'eau, et **coule** si elle est plus grande. L'huile flotte sur l'eau, le fer coule.
 
+
+## Les conversions à connaître
+
+Le volume se mesure en **litres** pour les liquides et en **mètres cubes** pour les solides, mais les deux familles d'unités sont reliées :
+
+<div class="etape o">
+
+- $1\ \mathrm{L} = 1\ \mathrm{dm^3}$
+- $1\ \mathrm{mL} = 1\ \mathrm{cm^3}$
+- $1\ \mathrm{m^3} = 1\,000\ \mathrm{L}$
+
+</div>
+
+Pour les masses : $1\ \mathrm{kg} = 1\,000\ \mathrm{g}$ et $1\ \mathrm{t} = 1\,000\ \mathrm{kg}$.
+
+Dans le calcul d'une masse volumique, les unités de la réponse suivent celles des données : des grammes divisés par des centimètres cubes donnent des $\mathrm{g/cm^3}$, des kilogrammes divisés par des litres donnent des $\mathrm{kg/L}$.
+
+## Flotter ou couler
+
+Un objet plein **flotte** sur l'eau si sa masse volumique est **plus petite** que celle de l'eau, $1\ \mathrm{g/cm^3}$. Il **coule** si elle est plus grande.
+
+| Matériau | Masse volumique |
+|---|---|
+| liège | $0{,}24\ \mathrm{g/cm^3}$ |
+| bois de chêne | $0{,}7\ \mathrm{g/cm^3}$ |
+| glace | $0{,}92\ \mathrm{g/cm^3}$ |
+| eau | $1\ \mathrm{g/cm^3}$ |
+| aluminium | $2{,}7\ \mathrm{g/cm^3}$ |
+| fer | $7{,}9\ \mathrm{g/cm^3}$ |
+
+La glace flotte, de justesse : c'est pourquoi presque tout un iceberg reste caché sous l'eau. La règle vaut aussi entre liquides : l'huile ($0{,}9\ \mathrm{g/cm^3}$) reste au-dessus de l'eau.
+
+## Identifier une matière
+
+La masse volumique est une **carte d'identité** : chaque matériau a la sienne, quelle que soit la taille de l'objet. Une bague de 5,8 g qui déplace $0{,}3\ \mathrm{cm^3}$ d'eau a une masse volumique de $5{,}8 \div 0{,}3 \approx 19{,}3\ \mathrm{g/cm^3}$ : c'est celle de l'or.
+
 ## Exemple guidé
 
 Un objet de 54 g a un volume de 20 cm³. Est-il en aluminium (2,7 g/cm³) ou en fer (7,9 g/cm³) ?

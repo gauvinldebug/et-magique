@@ -74,6 +74,38 @@ Si on branche trop d'appareils sur la même prise multiple, l'intensité devient
 
 Pour trouver l'intensité dans un appareil : $I = \dfrac{P}{U}$.
 
+
+## Lire une plaque signalétique
+
+Sous chaque appareil électrique, une petite étiquette donne ses **valeurs nominales**, celles pour lesquelles il est conçu. Sur un sèche-cheveux on lit par exemple : **230 V ; 50 Hz ; 1 800 W**.
+
+<div class="etape o">
+
+- **230 V** : la tension sous laquelle il doit fonctionner, celle du secteur en France.
+- **50 Hz** : la fréquence du courant alternatif du secteur.
+- **1 800 W** : sa puissance nominale, quand il fonctionne normalement.
+
+</div>
+
+On en déduit l'intensité qui le traverse : $I = \dfrac{P}{U} = \dfrac{1\,800}{230} \approx 7{,}8\ \mathrm{A}$.
+
+## Deux unités pour l'énergie
+
+L'énergie se calcule avec $E = P \times t$, et l'unité dépend des unités choisies :
+
+| Puissance | Durée | Énergie |
+|---|---|---|
+| watts (W) | secondes (s) | joules (J) |
+| kilowatts (kW) | heures (h) | kilowattheures (kWh) |
+
+Le **joule** est l'unité du système international, mais il est minuscule : un four de 2 000 W en consomme 2 000 chaque seconde. Les fournisseurs d'électricité facturent donc en **kilowattheures**. On retient : $1\ \mathrm{kWh} = 1\,000\ \mathrm{W} \times 3\,600\ \mathrm{s} = 3\,600\,000\ \mathrm{J}$.
+
+## Calculer le coût
+
+Le compteur électrique mesure l'énergie consommée en kWh. Le coût est simplement le produit de l'énergie par le prix du kWh. Une plaque de cuisson de 2,5 kW qui chauffe 2 h consomme $2{,}5 \times 2 = 5\ \mathrm{kWh}$ ; à 0,25 € le kWh, cela coûte $5 \times 0{,}25 = 1{,}25$ €.
+
+Les appareils qui **chauffent** (four, radiateur, bouilloire, sèche-linge) ont les plus grandes puissances : ce sont eux qui pèsent le plus sur la facture.
+
 ## Exemple guidé
 
 Compare, sur un mois de 30 jours, un sèche-cheveux de 2 000 W utilisé 10 minutes par jour et une ampoule LED de 8 W allumée 5 heures par jour. Le kWh coûte environ 0,25 €.

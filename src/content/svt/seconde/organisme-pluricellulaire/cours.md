@@ -54,6 +54,34 @@ En 1962, John Gurdon prélève le noyau d'une cellule d'intestin de têtard de x
 
 **Ce que montre ce document** : le noyau d'une cellule spécialisée de l'intestin contient encore **toute l'information génétique** nécessaire pour fabriquer un organisme entier. La spécialisation ne fait pas perdre de gènes : elle choisit lesquels sont utilisés. Gurdon a reçu le prix Nobel de médecine en 2012 pour ce travail.
 
+
+## De la cellule à l'organisme
+
+<div class="encadre">
+
+| Niveau | Exemple |
+|---|---|
+| molécule | ADN, protéines, glucose |
+| cellule | cellule musculaire, neurone |
+| tissu | tissu musculaire |
+| organe | cœur |
+| appareil | appareil circulatoire |
+| organisme | être humain |
+
+</div>
+
+Chaque niveau assure des fonctions que le niveau inférieur ne peut pas assurer seul : une cellule musculaire se contracte, mais seul l'organe cœur pompe le sang.
+
+## Des cellules différentes avec le même ADN
+
+Toutes les cellules d'un organisme proviennent de **divisions successives** de la cellule-œuf, et possèdent donc **le même ADN**. Pourtant un neurone ne ressemble pas à un globule rouge. La différence vient de l'**expression des gènes** : chaque type de cellule n'utilise qu'une partie de ses gènes. Les cellules du pancréas expriment le gène de l'insuline, les cellules de la peau non.
+
+Cette **spécialisation** dépend de l'environnement de la cellule : signaux reçus de ses voisines, hormones, position dans l'embryon.
+
+## La matrice extracellulaire
+
+Entre les cellules se trouve la **matrice extracellulaire**, un réseau de molécules (comme le collagène) qui donne sa solidité au tissu. Dans l'os, elle est minéralisée et rigide ; dans le cartilage, souple ; dans la peau, élastique. Les cellules communiquent aussi par des **jonctions** et par des **molécules messagères**, ce qui permet à l'organisme de fonctionner comme un tout coordonné.
+
 ## Retour au problème
 
 <mark>Toutes les cellules du corps ont le même ADN</mark>, copié à chaque division depuis l'œuf. Elles se différencient en n'exprimant qu'une partie de leurs gènes : l'hémoglobine dans les globules rouges, les protéines des synapses dans les neurones. Leur forme et leur fonction en découlent.

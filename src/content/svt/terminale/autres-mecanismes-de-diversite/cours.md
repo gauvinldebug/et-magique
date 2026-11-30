@@ -58,6 +58,28 @@ En Angleterre, dans les années 1920, le lait est livré à l'aube devant les po
 
 **Ce que montre ce document** : le comportement se propage trop vite et de façon trop localisée pour venir d'une mutation. Les mésanges l'apprennent en observant leurs voisines : c'est une **transmission culturelle**, possible chez les animaux et pas seulement chez l'humain.
 
+
+## Les transferts horizontaux de gènes
+
+La diversité génétique ne vient pas seulement de la reproduction. Chez les **bactéries**, des gènes passent directement d'un individu à un autre, même d'une espèce différente : c'est le **transfert horizontal**, par opposition au transfert vertical des parents aux descendants.
+
+- Par **conjugaison**, deux bactéries se relient et échangent un petit ADN circulaire, un plasmide.
+- Par **transformation**, une bactérie récupère de l'ADN libre dans le milieu.
+- Par **transduction**, un virus transporte des gènes d'une bactérie à une autre.
+
+C'est ainsi que les gènes de **résistance aux antibiotiques** se répandent rapidement d'une espèce bactérienne à l'autre.
+
+## Les symbioses, sources de nouveauté
+
+Une **symbiose** est une association durable à bénéfice réciproque. Certaines ont profondément transformé le vivant :
+
+- les **mitochondries** de nos cellules et les **chloroplastes** des plantes descendent de bactéries qui vivaient autrefois à l'intérieur d'autres cellules : c'est la **théorie endosymbiotique**, appuyée par le fait qu'ils possèdent leur propre ADN circulaire, comme une bactérie ;
+- les **lichens** associent un champignon et une algue, qui ensemble colonisent des milieux où aucun ne survivrait seul.
+
+## La transmission culturelle
+
+Chez certains animaux, des comportements se transmettent par **apprentissage**, sans modification de l'ADN : chants d'oiseaux avec des dialectes régionaux, usage d'outils chez les chimpanzés, techniques de chasse chez les orques. Cette diversité culturelle évolue bien plus vite que la diversité génétique.
+
 ## Retour au problème
 
 <mark>La diversité du vivant passe aussi par les associations et par l'apprentissage.</mark> Le corail vit en symbiose avec des algues ; s'il les expulse, il blanchit. Le puceron dépend de bactéries qui lui fournissent des acides aminés. La mésange apprend un geste nouveau. Rien de tout cela n'est écrit dans un gène muté.

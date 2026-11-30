@@ -60,6 +60,25 @@ C'est ainsi que fonctionnent les **marais salants** : l'eau de mer s'évapore au
 
 L'eau du robinet a été traitée : décantée, filtrée, désinfectée. Elle est limpide et contient des sels minéraux dissous, utiles au corps. Une eau **limpide** n'est pas forcément **pure** : elle peut contenir des choses dissoutes qu'on ne voit pas.
 
+
+## La masse se conserve
+
+Quand on dissout 10 g de sel dans 200 g d'eau, la solution pèse **210 g**. Le sel a disparu à l'œil, mais il est toujours là : ses particules se sont dispersées entre celles de l'eau. <mark>Lors d'une dissolution, la masse totale se conserve.</mark>
+
+Le **volume**, lui, ne s'additionne pas forcément : 50 mL d'eau et 50 mL d'alcool donnent un peu moins de 100 mL de mélange, car les particules s'imbriquent.
+
+## La saturation
+
+On ne peut pas dissoudre une quantité illimitée de soluté. Dans 100 mL d'eau, à 20 °C, on dissout au plus environ 36 g de sel. Au-delà, le sel ajouté tombe au fond sans se dissoudre : la solution est **saturée**.
+
+Cette limite dépend de la **température**. Le sucre se dissout beaucoup mieux dans le thé chaud que dans le thé glacé, ce qui explique le dépôt de sucre au fond d'un verre de thé froid trop sucré.
+
+## Miscible ou non miscible
+
+Deux liquides **miscibles** se mélangent et forment un mélange homogène : l'eau et le sirop, l'eau et l'alcool.
+
+Deux liquides **non miscibles** ne se mélangent pas : l'huile et l'eau. Après agitation, ils se séparent en deux couches ; le liquide le moins dense, l'huile, reste au-dessus. Pour les séparer, on utilise une **ampoule à décanter** : on ouvre le robinet, l'eau s'écoule en premier, et on le ferme quand l'huile arrive.
+
 ## Exemple guidé
 
 Comment récupérer le sel d'une eau boueuse et salée ?

@@ -53,6 +53,37 @@ Les humains modifient les paysages : carrières, barrages qui retiennent les sé
 
 **Ce que montre ce document** : l'eau s'infiltre dans les fissures du granite et attaque chimiquement certains minéraux, comme les feldspaths, qui se transforment en argile. Le quartz résiste. La roche se défait en sable le long des fissures, et les blocs s'arrondissent par les angles, attaqués de plusieurs côtés à la fois. L'eau de ruissellement emporte ensuite le sable : il ne reste que les boules.
 
+
+## Du relief au sédiment : quatre étapes
+
+1. **Altération** : la roche se dégrade sur place. L'eau qui gèle dans les fissures les élargit (gélifraction) ; l'eau de pluie, légèrement acide, dissout certains minéraux comme le calcaire ou transforme les feldspaths du granite en argile.
+2. **Érosion** : les morceaux sont arrachés par l'eau, le vent ou la glace.
+3. **Transport** : les rivières emportent les particules. Plus le courant est **rapide**, plus il transporte de gros éléments.
+4. **Sédimentation** : quand le courant ralentit, à l'embouchure d'un fleuve, dans un lac ou en mer, les particules se déposent, les plus grosses d'abord.
+
+## Le tri des sédiments
+
+<div class="encadre">
+
+| Vitesse de l'eau | Ce qui se dépose |
+|---|---|
+| torrent rapide | blocs et galets restent, sables emportés |
+| rivière de plaine | sables |
+| estuaire, lac calme | argiles et limons très fins |
+
+</div>
+
+## L'action humaine
+
+L'être humain modifie fortement ces processus :
+
+- les **barrages** retiennent les sédiments : en aval, les plages et les deltas reculent faute d'apports ;
+- l'**extraction de sable** et de graviers dans les rivières accélère l'érosion des berges ;
+- la **déforestation** et les sols laissés nus augmentent l'érosion par la pluie ;
+- les **digues** et enrochements protègent localement une côte, mais déplacent souvent le problème plus loin.
+
+Le sable est aujourd'hui l'une des ressources les plus exploitées au monde, pour le béton et le verre.
+
 ## Retour au problème
 
 <mark>Le Massif central a subi l'érosion pendant des centaines de millions d'années</mark> : la chaîne qui l'a formé date d'environ 300 millions d'années, et elle était sans doute aussi haute que les Alpes. Altération, érosion et transport l'ont usée et arrondie. Les Alpes, beaucoup plus jeunes, n'ont pas encore eu ce temps.
