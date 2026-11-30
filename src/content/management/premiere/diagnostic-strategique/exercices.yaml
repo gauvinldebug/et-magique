@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>a) légal et écologique ; b) technologique ; c) économique ; d) sociologique.</mark>
+- titre: Interne ou externe
+  difficulte: 1
+  type: application
+  enonce: |
+    Classer en diagnostic interne ou externe : la compétence des salariés, une nouvelle loi, l'arrivée d'un concurrent, une marque connue.
+  indice: Ce qui dépend de l'organisation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Interne : compétences, marque. Externe : loi, concurrent.</mark>'
+- titre: Facteur clé de succès
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour une enseigne de livraison de repas, citer deux facteurs clés de succès.
+  indice: Ce que les clients attendent de toutes les entreprises du secteur.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La rapidité de livraison et la qualité de l'application (choix, simplicité), ainsi que le prix.</mark>
+- titre: Du SWOT à la stratégie
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une librairie a une force (conseil personnalisé) et fait face à une menace (vente en ligne). Proposer une orientation stratégique.
+  indice: S'appuyer sur la force pour répondre à la menace.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Miser sur le conseil et l'animation (rencontres d'auteurs, club de lecture) et proposer la réservation en ligne avec retrait en magasin.</mark>

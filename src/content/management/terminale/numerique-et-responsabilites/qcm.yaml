@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Cyberattaque fréquente.
   revoir: cours
+- question: L'hameçonnage consiste à…
+  choix:
+  - piéger quelqu'un par un faux message pour voler ses données
+  - sauvegarder des fichiers
+  - chiffrer des données
+  - créer un site
+  bonne: 0
+  explication: Phishing.
+  revoir: cours
+- question: Le RGPD donne notamment un droit…
+  choix:
+  - de publier les données des autres
+  - de vendre ses données à l'État
+  - de ne payer aucun impôt
+  - d'accès et d'effacement de ses données
+  bonne: 3
+  explication: Règlement européen de 2016, appliqué depuis 2018.
+  revoir: cours

@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Par exemple : cible les futurs infirmiers, message sur la qualité de vie au travail, supports vidéos et forums.</mark>'
+- titre: Communication interne
+  difficulte: 2
+  type: application
+  enonce: |
+    Citer deux outils de communication interne.
+  indice: Pour les salariés.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'intranet, le journal interne, les réunions d'équipe, la messagerie collaborative.</mark>
+- titre: Communication de crise
+  difficulte: 3
+  type: bac
+  enonce: |
+    Un produit défectueux est rappelé. Quels principes de communication suivre ?
+  indice: Rapidité, transparence.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Réagir vite, reconnaître le problème, informer clairement sur les risques et les mesures, montrer l'action engagée.</mark>
+- titre: Les médias
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelle différence entre médias payants, détenus et gagnés ?
+  indice: Payer, posséder, obtenir.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Payants : publicité achetée. Détenus : site, réseaux de l''entreprise. Gagnés : articles, partages et avis obtenus sans payer.</mark>'

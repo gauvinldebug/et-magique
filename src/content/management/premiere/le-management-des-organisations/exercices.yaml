@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Les deux sont efficaces ; B est plus efficiente.</mark>
+- titre: Les quatre fonctions
+  difficulte: 2
+  type: application
+  enonce: |
+    Associer chaque action à une fonction du management (prévoir, organiser, diriger, contrôler) : a) fixer un objectif annuel ; b) répartir les tâches ; c) motiver l'équipe ; d) comparer résultats et objectifs.
+  indice: Fayol, revu.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) prévoir ; b) organiser ; c) diriger ; d) contrôler.</mark>
+- titre: Management public
+  difficulte: 2
+  type: application
+  enonce: |
+    Citer une différence entre le management d'une mairie et celui d'une entreprise.
+  indice: Finalité et contraintes.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La mairie vise l'intérêt général et non le profit ; elle est soumise à des règles (marchés publics, statut des fonctionnaires) et à un contrôle des élus.</mark>
+- titre: Décision opérationnelle
+  difficulte: 2
+  type: application
+  enonce: |
+    Classer : a) ouvrir un magasin à l'étranger ; b) fixer le planning des caissiers ; c) choisir un fournisseur de gobelets ; d) lancer une nouvelle gamme.
+  indice: Durée, montant, niveau hiérarchique.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Stratégiques : a et d. Opérationnelles : b et c.</mark>'

@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Une stratégie émergente, adaptée à un environnement incertain.</mark>
+- titre: Stratégie délibérée ou émergente
+  difficulte: 3
+  type: application
+  enonce: |
+    Une entreprise prévoit de vendre en magasin, mais ses ventes en ligne explosent et elle s'y consacre. Quel type de stratégie ?
+  indice: Mintzberg.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une stratégie émergente : elle naît de l''action et s''écarte du plan délibéré.</mark>'
+- titre: L'avantage du plan
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi formaliser une démarche stratégique en étapes ?
+  indice: Cohérence.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour fonder les choix sur un diagnostic, fixer des objectifs mesurables, coordonner les actions et pouvoir évaluer.</mark>
+- titre: Stratégie ou tactique
+  difficulte: 2
+  type: application
+  enonce: |
+    Classer : a) se lancer dans le bio ; b) faire une promotion d'une semaine ; c) racheter un concurrent.
+  indice: Long terme ou court terme.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Stratégiques : a et c. Tactique : b.</mark>'

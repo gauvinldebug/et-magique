@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: À négocier dès 50 salariés.
   revoir: cours
+- question: Le télétravail peut présenter un risque…
+  choix:
+  - de perte de salaire automatique
+  - de licenciement
+  - d'isolement
+  - de hausse des trajets
+  bonne: 2
+  explication: D'où l'importance du lien d'équipe.
+  revoir: cours
+- question: L'économie collaborative repose sur…
+  choix:
+  - la publicité télévisée
+  - le partage ou l'échange entre particuliers
+  - les monopoles publics
+  - la production de masse
+  bonne: 1
+  explication: Covoiturage, location entre particuliers…
+  revoir: cours

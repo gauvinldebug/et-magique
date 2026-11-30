@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Vêtements : diversification liée. Hôtels : diversification non liée.</mark>'
+- titre: Domination par les coûts
+  difficulte: 2
+  type: application
+  enonce: |
+    Une compagnie aérienne propose des billets très bas, sans bagage en soute ni repas. Quelle stratégie ?
+  indice: Porter.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Domination par les coûts, avec une différenciation par épuration de l'offre.</mark>
+- titre: La niche
+  difficulte: 2
+  type: application
+  enonce: |
+    Un fabricant ne produit que des chaussures de randonnée haut de gamme pour la haute montagne. Quelle stratégie ?
+  indice: Un segment étroit.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une stratégie de focalisation (niche) avec différenciation.</mark>
+- titre: Identifier les DAS
+  difficulte: 3
+  type: application
+  enonce: |
+    Un groupe produit des yaourts, des eaux minérales et de la nutrition infantile. Combien de domaines d'activité stratégique ? Pourquoi ?
+  indice: Clients, concurrents, technologies différents.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Trois DAS : chacun a ses clients, ses concurrents et ses facteurs clés de succès.</mark>'

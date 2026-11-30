@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: C'est une forme de partenariat.
   revoir: cours
+- question: Externaliser une activité, c'est…
+  choix:
+  - la délocaliser dans une filiale
+  - l'automatiser
+  - la confier à un prestataire
+  - l'arrêter
+  bonne: 2
+  explication: On fait faire à l'extérieur.
+  revoir: cours
+- question: Une croissance interne repose sur…
+  choix:
+  - une prise de participation
+  - les propres investissements de l'entreprise
+  - le rachat d'un concurrent
+  - une fusion
+  bonne: 1
+  explication: Elle crée ses capacités.
+  revoir: cours

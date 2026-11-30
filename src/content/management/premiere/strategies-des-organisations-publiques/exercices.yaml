@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le principe d'égalité devant le service public.</mark>
+- titre: Régie ou délégation
+  difficulte: 2
+  type: application
+  enonce: |
+    Une commune gère elle-même sa piscine, une autre confie la gestion de ses transports à une entreprise. Nommer les deux modes.
+  indice: Directe ou déléguée.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La première : régie. La seconde : délégation de service public.</mark>'
+- titre: Égalité et continuité
+  difficulte: 2
+  type: application
+  enonce: |
+    Associer : a) un bureau de poste ouvert malgré une grève partielle ; b) un même tarif pour tous les usagers de la cantine selon le quotient familial ; c) la mise en ligne des démarches administratives.
+  indice: Continuité, égalité, adaptabilité.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) continuité ; b) égalité (traitement identique à situation identique) ; c) adaptabilité.</mark>
+- titre: Évaluer l'action publique
+  difficulte: 3
+  type: application
+  enonce: |
+    Comment une ville peut-elle évaluer son nouveau service de vélos en libre-service ?
+  indice: Indicateurs d'usage et de satisfaction.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Nombre de trajets, nombre d'abonnés, taux de disponibilité des vélos, coût par trajet, enquête de satisfaction.</mark>

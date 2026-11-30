@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Règlement européen applicable depuis 2018.
   revoir: cours
+- question: Les clients sont des parties prenantes…
+  choix:
+  - externes
+  - internes
+  - dirigeantes
+  - publiques
+  bonne: 0
+  explication: Ils sont hors de l'organisation.
+  revoir: cours
+- question: La transformation numérique modifie notamment…
+  choix:
+  - uniquement la comptabilité
+  - rien dans les petites entreprises
+  - seulement les usines
+  - les métiers et les relations avec les clients
+  bonne: 3
+  explication: Elle touche toute l'organisation.
+  revoir: cours

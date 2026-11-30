@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Informer, consulter, négocier.
   revoir: cours
+- question: La finalité d'une organisation est…
+  choix:
+  - un indicateur
+  - un budget
+  - sa raison d'être
+  - un objectif chiffré
+  bonne: 2
+  explication: Les objectifs la déclinent.
+  revoir: cours
+- question: Un objectif mesurable…
+  choix:
+  - n'a pas d'échéance
+  - est chiffré
+  - est vague
+  - dépend de l'humeur
+  bonne: 1
+  explication: Le M de SMART.
+  revoir: cours

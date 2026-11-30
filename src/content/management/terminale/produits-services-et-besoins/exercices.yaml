@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Modèle freemium ; 70 000 € de chiffre d'affaires mensuel.</mark>
+- titre: Étude de marché
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelle différence entre une étude quantitative et une étude qualitative ?
+  indice: Combien ou pourquoi.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Quantitative : mesurer sur un grand échantillon (questionnaire). Qualitative : comprendre les motivations sur un petit groupe (entretiens).</mark>'
+- titre: Le cycle de vie du produit
+  difficulte: 2
+  type: application
+  enonce: |
+    Remettre dans l'ordre : maturité, lancement, déclin, croissance.
+  indice: Comme une vie.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Lancement, croissance, maturité, déclin.</mark>
+- titre: L'approche créative
+  difficulte: 3
+  type: application
+  enonce: |
+    Un fabricant invente un produit dont les consommateurs n'avaient pas exprimé le besoin. Quelle approche marketing ? Un risque ?
+  indice: Créer le besoin.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'approche créative ; risque d'échec si le marché ne suit pas.</mark>

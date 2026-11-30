@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Crédit-bail, complété si possible par de l'autofinancement.</mark>
+- titre: Autofinancement
+  difficulte: 2
+  type: application
+  enonce: |
+    Quel est l'avantage de l'autofinancement ? Sa limite ?
+  indice: Ses propres ressources.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Avantage : indépendance, pas d''intérêts. Limite : montant limité par les bénéfices disponibles.</mark>'
+- titre: Calculer la trésorerie
+  difficulte: 3
+  type: application
+  enonce: |
+    FRNG = 80 000 € ; BFR = 60 000 €. Calculer la trésorerie nette et l'interpréter.
+  indice: Trésorerie = FRNG − BFR.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>20 000 € : positive, l''entreprise couvre son besoin de financement d''exploitation.</mark>'
+- titre: Ressources immatérielles
+  difficulte: 2
+  type: application
+  enonce: |
+    Citer trois ressources immatérielles d'une entreprise.
+  indice: Ce qui ne se touche pas.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une marque, un brevet, le savoir-faire des salariés, une base de clients, la réputation.</mark>

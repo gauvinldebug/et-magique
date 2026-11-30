@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Compromis : délai intermédiaire. Intégration : stock ciblé des best-sellers, qui satisfait les deux services.</mark>'
+- titre: Styles de direction
+  difficulte: 2
+  type: application
+  enonce: |
+    Associer : a) le chef décide seul ; b) il consulte puis décide ; c) l'équipe décide avec lui ; d) il laisse faire.
+  indice: Likert.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) autoritaire ; b) consultatif ; c) participatif ; d) laisser-faire (délégatif).</mark>
+- titre: La culture d'organisation
+  difficulte: 2
+  type: application
+  enonce: |
+    Citer trois éléments qui composent la culture d'une organisation.
+  indice: Valeurs, rites, symboles.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ses valeurs, ses rites (séminaires, fêtes), ses symboles et son histoire (fondateur, logo).</mark>
+- titre: Intégration selon Follett
+  difficulte: 3
+  type: application
+  enonce: |
+    Deux services se disputent une salle de réunion le lundi. Quelle solution « par intégration » proposer ?
+  indice: Satisfaire les deux, pas un compromis.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chercher le vrai besoin de chacun (un grand écran pour l'un, du calme pour l'autre) et trouver une solution qui satisfait les deux, par exemple un autre lieu équipé.</mark>

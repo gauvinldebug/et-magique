@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Au bon endroit, au bon moment.
   revoir: cours
+- question: En flux tirés, on produit…
+  choix:
+  - sans commande
+  - au hasard
+  - à partir de la demande
+  - pour constituer des stocks
+  bonne: 2
+  explication: Juste-à-temps.
+  revoir: cours
+- question: La production en continu concerne…
+  choix:
+  - des prototypes
+  - des produits identiques fabriqués sans interruption
+  - des pièces uniques
+  - des services sur mesure
+  bonne: 1
+  explication: Raffinerie, embouteillage…
+  revoir: cours

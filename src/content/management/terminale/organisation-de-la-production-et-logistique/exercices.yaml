@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Arrêt de production ; solution : stock de sécurité et second fournisseur.</mark>'
+- titre: Juste-à-temps
+  difficulte: 2
+  type: application
+  enonce: |
+    Quel est l'intérêt de produire en flux tirés (juste-à-temps) ? Quel risque ?
+  indice: Stocks.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Intérêt : peu de stocks, donc moins de coûts. Risque : rupture si un fournisseur est en retard.</mark>'
+- titre: Production à l'unité
+  difficulte: 2
+  type: application
+  enonce: |
+    Classer : un paquebot, des bouteilles d'eau, des meubles sur mesure, des voitures.
+  indice: Unité, série, continu.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>À l''unité : paquebot, meubles sur mesure. En série : voitures. En continu : bouteilles d''eau.</mark>'
+- titre: La logistique inversée
+  difficulte: 3
+  type: application
+  enonce: |
+    Qu'est-ce que la logistique inversée ? Donner un exemple.
+  indice: Du client vers l'entreprise.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La gestion des flux de retour (produits renvoyés, emballages, produits en fin de vie), comme la reprise des vieux téléphones.</mark>

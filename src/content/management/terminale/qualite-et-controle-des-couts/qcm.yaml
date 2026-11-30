@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Elle montre la contribution de chaque produit.
   revoir: cours
+- question: Une charge directe est…
+  choix:
+  - toujours fixe
+  - une dette
+  - affectable sans calcul à un produit
+  - commune à plusieurs produits
+  bonne: 2
+  explication: Comme la matière première.
+  revoir: cours
+- question: La marge sur coût variable se calcule par…
+  choix:
+  - résultat × 2
+  - chiffre d'affaires − coûts variables
+  - coûts fixes − coûts variables
+  - chiffre d'affaires + coûts fixes
+  bonne: 1
+  explication: Elle sert à couvrir les coûts fixes.
+  revoir: cours

@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>75 % des dons vont aux missions sociales ; la publier rassure les donateurs sur l'usage de leur argent.</mark>
+- titre: Les ressources d'une association
+  difficulte: 2
+  type: application
+  enonce: |
+    Citer trois ressources financières possibles pour une association sportive.
+  indice: Privées et publiques.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cotisations des adhérents, subventions de la commune, mécénat d'entreprises (et recettes de buvette ou de tournois).</mark>
+- titre: Fidéliser les bénévoles
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une association perd ses bénévoles. Proposer deux actions.
+  indice: Reconnaissance, formation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Valoriser leur engagement (remerciements, attestations de compétences) et leur proposer des formations et des missions adaptées à leur temps.</mark>
+- titre: Les dons et la réduction d'impôt
+  difficulte: 3
+  type: application
+  enonce: |
+    Pourquoi un don à une association d'intérêt général est-il attractif pour un particulier ?
+  indice: Réduction d'impôt.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il ouvre droit à une réduction d'impôt sur le revenu (en général 66 % du don, dans une limite), ce qui encourage les dons.</mark>

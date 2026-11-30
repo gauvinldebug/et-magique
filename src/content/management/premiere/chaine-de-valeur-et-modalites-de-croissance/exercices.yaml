@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Avantage : expertise et gain de temps. Risque : dépendance et sécurité des données.</mark>'
+- titre: Intégration amont ou aval
+  difficulte: 2
+  type: application
+  enonce: |
+    Un fabricant de vêtements rachète un producteur de coton. Un autre ouvre ses propres boutiques. Nommer chaque stratégie.
+  indice: 'Amont : vers les fournisseurs ; aval : vers les clients.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le premier : intégration en amont. Le second : intégration en aval.</mark>'
+- titre: Coentreprise
+  difficulte: 3
+  type: application
+  enonce: |
+    Deux constructeurs automobiles créent ensemble une société commune pour fabriquer des batteries. Comment appelle-t-on cette modalité ? Un avantage, un risque ?
+  indice: Partenariat.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une coentreprise (joint-venture) : partage des coûts et des savoir-faire ; risque de désaccord entre partenaires et de fuite de savoir-faire.</mark>'
+- titre: Internationaliser
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une PME française de cosmétiques veut vendre au Japon. Proposer deux modalités, de la moins risquée à la plus engageante.
+  indice: Exporter ou s'implanter.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Exporter via un distributeur local (peu risqué), puis créer une filiale de vente sur place (plus engageant, plus de contrôle).</mark>
