@@ -55,6 +55,35 @@ Une quantité passe de $V_D$ (départ) à $V_A$ (arrivée).
 
 Trois hausses de $5\,\%$ d'affilée donnent un coefficient $1{,}05^3 \approx 1{,}158$, soit une hausse d'environ $15{,}8\,\%$, et non de $15\,\%$. Chaque hausse porte sur un prix qui a déjà augmenté : les pourcentages ne s'additionnent pas.
 
+
+## Proportion de proportion
+
+Quand on prend une partie d'une partie, les proportions se **multiplient**. Dans un lycée, 60 % des élèves sont des filles, et 30 % des filles font du sport en club. La proportion de filles sportives parmi tous les élèves est :
+
+$$0{,}6 \times 0{,}3 = 0{,}18 \text{, soit } 18\ \%$$
+
+## Évolution réciproque
+
+Un prix augmente de 25 % : il est multiplié par $1{,}25$. Pour revenir au prix de départ, il faut le multiplier par $\dfrac{1}{1{,}25} = 0{,}8$, c'est-à-dire le **baisser de 20 %**, et non de 25 %.
+
+<div class="encadre">
+
+$$\text{coefficient réciproque} = \dfrac{1}{\text{coefficient}}$$
+
+</div>
+
+## Taux d'évolution moyen
+
+Si une population augmente de 10 % puis de 20 %, le coefficient global vaut $1{,}1 \times 1{,}2 = 1{,}32$. Le **taux moyen** par période est le taux $t$ qui, appliqué deux fois, donne le même résultat :
+
+$$(1 + t)^2 = 1{,}32 \quad \text{donc} \quad 1 + t = \sqrt{1{,}32} \approx 1{,}149$$
+
+Le taux moyen est d'environ **14,9 %** par période, et non 15 %.
+
+## Indices
+
+Pour comparer des évolutions, on fixe une année de **base 100**. Si un prix passe de 80 € à 92 €, son indice passe de 100 à $100 \times \dfrac{92}{80} = 115$ : il a augmenté de 15 %.
+
 ## Exemple guidé
 
 Un abonnement passe de 250 € à 280 €. Quel est le taux d'évolution ? Quelle baisse ramènerait le prix à 250 € ?

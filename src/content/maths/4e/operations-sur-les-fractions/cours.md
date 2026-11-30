@@ -70,6 +70,35 @@ Les règles des signes s'appliquent : $-\dfrac{2}{3} \times \dfrac{3}{5} = -\dfr
 
 Comme avec les entiers : parenthèses, puis multiplications et divisions, puis additions et soustractions.
 
+
+## Simplifier avant de calculer
+
+Une fraction est **irréductible** quand on ne peut plus la simplifier. Pour simplifier, on divise le numérateur et le dénominateur par un même nombre :
+
+$$\dfrac{18}{24} = \dfrac{18 \div 6}{24 \div 6} = \dfrac{3}{4}$$
+
+Dans un produit, on simplifie **avant** de multiplier, pour garder des petits nombres :
+
+$$\dfrac{6}{35} \times \dfrac{14}{9} = \dfrac{2 \times 3 \times 2 \times 7}{5 \times 7 \times 3 \times 3} = \dfrac{4}{15}$$
+
+## Trouver le dénominateur commun
+
+Pour additionner $\dfrac{5}{6} + \dfrac{3}{4}$, on cherche un **multiple commun** à 6 et 4. Le plus petit est 12 :
+
+$$\dfrac{5}{6} + \dfrac{3}{4} = \dfrac{10}{12} + \dfrac{9}{12} = \dfrac{19}{12}$$
+
+Multiplier simplement les deux dénominateurs (24) marche aussi, mais donne des nombres plus grands à simplifier ensuite.
+
+## Prendre une fraction d'une quantité
+
+« Prendre $\dfrac{3}{5}$ de 40 », c'est multiplier : $\dfrac{3}{5} \times 40 = 24$. Et « les $\dfrac{2}{3}$ des $\dfrac{3}{4}$ d'un gâteau » représentent $\dfrac{2}{3} \times \dfrac{3}{4} = \dfrac{1}{2}$ du gâteau.
+
+## Diviser par une fraction
+
+Diviser par une fraction, c'est multiplier par son **inverse** :
+
+$$\dfrac{3}{4} \div \dfrac{5}{2} = \dfrac{3}{4} \times \dfrac{2}{5} = \dfrac{6}{20} = \dfrac{3}{10}$$
+
 ## Exemple guidé
 
 Calcule $A = \dfrac{1}{2} + \dfrac{3}{4} \times \dfrac{2}{9}$.

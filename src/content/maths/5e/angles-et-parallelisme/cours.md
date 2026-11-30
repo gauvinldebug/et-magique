@@ -66,6 +66,31 @@ Dans un triangle, la somme des mesures des trois angles est égale à **180°**.
 
 Conséquences : un triangle équilatéral a trois angles de 60° ; dans un triangle rectangle, les deux angles aigus sont complémentaires.
 
+
+## Calculer un angle avec les angles correspondants
+
+Quand deux droites parallèles sont coupées par une sécante, les angles **alternes-internes** sont égaux, et les angles **correspondants** aussi. On s'en sert pour calculer un angle inconnu.
+
+Méthode de rédaction :
+
+1. On nomme les deux angles et on dit **comment** ils sont placés.
+2. On rappelle que les droites sont **parallèles**.
+3. On conclut à l'**égalité**.
+
+> Les angles $\widehat{a}$ et $\widehat{b}$ sont alternes-internes, formés par les droites $(d)$ et $(d')$ et la sécante $(s)$. Comme $(d)$ et $(d')$ sont parallèles, ces angles sont égaux : $\widehat{b} = 65°$.
+
+## Démontrer que deux droites sont parallèles
+
+On utilise la **réciproque** : si deux droites coupées par une sécante forment deux angles alternes-internes (ou correspondants) **égaux**, alors elles sont parallèles.
+
+C'est utile pour vérifier qu'une étagère est bien horizontale, ou que deux rues sont parallèles sur un plan.
+
+## Les angles d'un triangle
+
+La somme des angles d'un triangle vaut toujours **180°**. On peut le démontrer avec les angles alternes-internes : on trace par un sommet la parallèle au côté opposé, et les trois angles du triangle se retrouvent côte à côte sur une droite, formant un angle plat.
+
+Dans un triangle dont deux angles mesurent 50° et 70°, le troisième mesure $180 - 50 - 70 = 60°$.
+
 ## Exemple guidé
 
 Dans un triangle $ABC$ isocèle en $A$, l'angle $\widehat{BAC}$ mesure 40°. Combien mesurent les autres ?

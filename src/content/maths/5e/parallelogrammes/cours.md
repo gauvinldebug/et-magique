@@ -77,6 +77,38 @@ où $b$ est la longueur d'un côté (la base) et $h$ la **hauteur** relative à 
 
 Pourquoi ? On découpe un triangle d'un côté et on le recolle de l'autre : on obtient un rectangle de mêmes base et hauteur.
 
+
+## Rédiger une démonstration
+
+Pour démontrer qu'un quadrilatère est un parallélogramme, on écrit trois phrases :
+
+1. **Ce que l'on sait** : « Les diagonales $[AC]$ et $[BD]$ du quadrilatère $ABCD$ se coupent en leur milieu $O$. »
+2. **La propriété utilisée** : « Or, si les diagonales d'un quadrilatère se coupent en leur milieu, alors c'est un parallélogramme. »
+3. **La conclusion** : « Donc $ABCD$ est un parallélogramme. »
+
+## Les propriétés en un tableau
+
+<div class="encadre">
+
+| Quadrilatère | Côtés | Diagonales | Angles |
+|---|---|---|---|
+| parallélogramme | opposés parallèles et égaux | même milieu | opposés égaux |
+| rectangle | idem | même milieu, même longueur | quatre angles droits |
+| losange | quatre côtés égaux | même milieu, perpendiculaires | opposés égaux |
+| carré | quatre côtés égaux | même milieu, même longueur, perpendiculaires | quatre angles droits |
+
+</div>
+
+Le carré est à la fois un rectangle et un losange : il a toutes leurs propriétés.
+
+## Les angles consécutifs
+
+Dans un parallélogramme, deux angles **consécutifs** (qui se suivent) sont **supplémentaires** : leur somme vaut 180°. Si un angle mesure 70°, ses voisins mesurent 110°, et l'angle opposé 70°.
+
+## Construire un parallélogramme
+
+Avec trois sommets $A$, $B$, $C$ connus, on place $D$ de deux façons : en traçant la parallèle à $(AB)$ passant par $C$ et la parallèle à $(BC)$ passant par $A$, ou au compas, en reportant $AB$ depuis $C$ et $BC$ depuis $A$.
+
 ## Exemple guidé
 
 $ABCD$ est un quadrilatère dont les diagonales $[AC]$ et $[BD]$ se coupent en $O$, avec $OA = OC = 4$ cm et $OB = OD = 3$ cm. De plus, $(AC) \perp (BD)$.
