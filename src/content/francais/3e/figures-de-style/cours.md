@@ -68,6 +68,28 @@ Une figure de style est un **filtre** posé sur une phrase. La photo reste la m�
 
 **Ce que montre ce document** : Rodrigue a tué le père de Chimène en duel pour venger l'honneur de sa famille. Chimène doit demander sa mort, mais elle l'aime. Elle ne peut pas dire « je t'aime » : ce serait trahir son père. Elle dit donc « je ne te hais point », ce qui signifie beaucoup plus. C'est une **litote** : dire moins pour faire entendre plus. Le spectateur comprend la force de son amour justement parce qu'elle le retient.
 
+
+## D'autres figures à connaître
+
+<div class="etape o">
+
+- **La périphrase** remplace un mot par une expression qui le décrit : *l'astre du jour* pour le soleil, *la Ville lumière* pour Paris. Elle met en valeur une qualité ou évite une répétition.
+- **Le parallélisme** répète la même construction : *Je suis venu, j'ai vu, j'ai vaincu.* Il donne du rythme et souligne une idée.
+- **Le chiasme** croise deux groupes dans l'ordre ABBA : *Il faut manger pour vivre et non pas vivre pour manger.* Il oppose ou relie deux idées en miroir.
+- **L'apostrophe** consiste à s'adresser directement à quelqu'un ou à quelque chose : *Ô temps, suspends ton vol !* (Lamartine).
+
+</div>
+
+## Analyser une figure en trois temps
+
+Repérer une figure ne suffit pas : à l'examen, une figure nommée sans explication ne rapporte presque rien. On procède toujours en trois temps :
+
+1. **Identifier** : nommer la figure.
+2. **Citer** : recopier les mots exacts, entre guillemets.
+3. **Interpréter** : dire quel effet elle produit et ce qu'elle apporte au sens.
+
+Par exemple : « Le poète utilise une hyperbole, *des fleuves de larmes*, qui exagère le chagrin pour montrer qu'il est immense et presque insupportable. »
+
 ## Exemple guidé
 
 Analyse : « La Nature est un temple où de vivants piliers / Laissent parfois sortir de confuses paroles. » (Baudelaire, *Correspondances*, 1857)

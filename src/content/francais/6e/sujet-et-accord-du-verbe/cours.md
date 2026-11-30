@@ -63,6 +63,35 @@ Le verbe s'accorde avec lui en **personne** (1re, 2e, 3e) et en **nombre** (sing
 - Avec **il, elle, on** : *-e, -t* ou *-d* (*il chante, il finit, il prend*).
 - Avec **ils, elles** : toujours **-nt** (*ils chantent, ils finissent*).
 
+
+## Des sujets qui trompent
+
+<div class="etape o">
+
+- **On** se conjugue comme *il* : *On **chante**. On **est** partis.* Même quand *on* veut dire *nous*, le verbe reste au singulier.
+- **Chacun**, **personne**, **rien**, **tout le monde** sont singuliers : *Tout le monde **est** là. Chacun **prend** son sac.*
+- **La plupart** et **beaucoup de** entraînent le pluriel : *La plupart des élèves **sont** venus.*
+- **Un nom collectif** au singulier (la foule, le groupe, la classe) commande le singulier quand il est seul : *La classe **part** en sortie.*
+
+</div>
+
+## Verbe ou pas verbe ? Les homophones
+
+Certains mots se prononcent pareil, mais l'un est un verbe et l'autre non. Pour les distinguer, on remplace par le même verbe à l'**imparfait** :
+
+| Mot | Nature | Test |
+|---|---|---|
+| a | verbe avoir | on peut dire *avait* |
+| à | préposition | *avait* est impossible |
+| est | verbe être | on peut dire *était* |
+| et | mot de liaison | on peut dire *et puis* |
+| sont | verbe être | on peut dire *étaient* |
+| son | déterminant | on peut dire *mon* |
+| ont | verbe avoir | on peut dire *avaient* |
+| on | pronom sujet | on peut dire *il* |
+
+*Il **a** mal **à** la tête* : il avait mal, mais pas « avait la tête ».
+
 ## Exemple guidé
 
 *Chaque matin, les élèves de la classe de Mme Martin arrivent à huit heures. Dans la cour les attendent leurs camarades. Léa et moi courons les rejoindre.*

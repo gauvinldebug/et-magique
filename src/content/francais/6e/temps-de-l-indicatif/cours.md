@@ -57,6 +57,30 @@ Dans un récit au passé, les deux temps travaillent ensemble :
 - l'**imparfait** pour le **décor**, les descriptions, ce qui dure : *Il faisait nuit. Le vent soufflait.*
 - le **passé simple** pour les **actions principales**, qui font avancer l'histoire : *Soudain, la porte s'ouvrit. Un homme entra.*
 
+
+## Le passé composé : être ou avoir ?
+
+Le passé composé se forme avec un **auxiliaire au présent** suivi du **participe passé** du verbe.
+
+<div class="etape o">
+
+- La plupart des verbes utilisent **avoir** : *j'ai mangé, tu as fini, nous avons pris*.
+- Les verbes de **mouvement ou de changement d'état** utilisent **être** : aller, venir, partir, arriver, entrer, sortir, monter, descendre, tomber, rester, naître, mourir. *Elle est venue, ils sont partis.*
+
+</div>
+
+Avec **être**, le participe passé **s'accorde avec le sujet**, comme un adjectif : *Léa est partie. Les garçons sont arrivés. Mes sœurs sont venues.*
+
+Avec **avoir**, en 6e, retiens qu'il ne s'accorde **pas avec le sujet** : *Elles ont mangé.*
+
+## Trouver la fin du participe passé
+
+Comment savoir si l'on écrit *fini*, *pris* ou *fait* ? On met le participe au **féminin** : la lettre muette s'entend.
+
+- *une tâche finie* : pas de lettre en plus, donc **fini** ;
+- *une photo prise* : on entend le *s*, donc **pris** ;
+- *une erreur faite* : on entend le *t*, donc **fait**.
+
 ## Exemple guidé
 
 *Le Petit Poucet était le plus jeune de sept frères. Ses parents vivaient dans la misère. Un soir, il entendit leur conversation : ils voulaient abandonner les enfants dans la forêt. Le lendemain, il remplit ses poches de petits cailloux blancs. Aujourd'hui encore, on raconte cette histoire aux enfants, et on la racontera longtemps.*

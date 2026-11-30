@@ -58,6 +58,35 @@ La **servitude** (l'état d'esclave) est **volontaire** : les peuples se soumett
 
 La liberté ne se gagne pas une fois pour toutes : il faut la défendre contre ce qui la menace et l'entretenir par l'éducation, l'amitié, l'esprit critique. Le parcours rapproche La Boétie d'autres textes qui réfléchissent au pouvoir et à la liberté (humanistes, Lumières).
 
+
+## L'auteur et l'œuvre
+
+<div class="etape o">
+
+- **Étienne de La Boétie** (1530-1563), magistrat au parlement de Bordeaux, écrit le Discours très jeune, vers l'âge de dix-huit ans selon son ami Montaigne.
+- Il meurt à trente-deux ans. **Montaigne**, qui l'admirait, évoque leur amitié dans les Essais : « Parce que c'était lui, parce que c'était moi. »
+- Le texte circule d'abord en copies manuscrites. Il est publié après la mort de l'auteur, dans les années 1570, par des protestants qui y voient une arme contre le pouvoir royal.
+
+</div>
+
+## Une argumentation qui interroge
+
+La Boétie ne démontre pas froidement : il **s'étonne**, et il veut que son lecteur s'étonne avec lui.
+
+- **Les questions rhétoriques** se multiplient : comment un seul homme peut-il tenir des millions d'autres ?
+- **Les exemples tirés de l'Antiquité** donnent du poids à la thèse : Cyrus, roi des Perses, aurait soumis les Lydiens en leur ouvrant des tavernes, des maisons de jeu et des spectacles.
+- **Les comparaisons avec les animaux** frappent l'imagination : même les bêtes résistent à la captivité, alors que les hommes l'acceptent.
+- **L'adresse directe** au peuple, à la deuxième personne, transforme l'analyse en appel.
+
+Le texte s'ouvre sur une citation d'Ulysse chez Homère, qui affirme qu'il est bon d'avoir un seul maître. La Boétie la retourne aussitôt : avoir un maître, quel qu'il soit, est déjà un malheur.
+
+## Des textes pour éclairer le parcours
+
+- **Rousseau**, Du contrat social (1762) : « L'homme est né libre, et partout il est dans les fers. »
+- **Montesquieu**, De l'esprit des lois (1748) : pour éviter le despotisme, il faut que « le pouvoir arrête le pouvoir ».
+- **Victor Hugo**, Les Châtiments (1853) : le poète en exil refuse de se soumettre à Napoléon III.
+- **George Orwell**, 1984 (1949) : un pouvoir qui obtient l'obéissance en contrôlant les esprits et le langage.
+
 ## Pour la dissertation
 
 Sujets possibles :

@@ -60,6 +60,28 @@ Sous l'Occupation, la presse est contrôlée et la censure interdit toute critiq
 
 **Ce que montre ce document** : le poème est construit sur une **anaphore** : « Sur », répété à chaque vers, puis le refrain « J'écris ton nom ». On ne sait pas encore à qui s'adresse ce « ton ». Il faut attendre la toute fin du poème, après plus de vingt strophes, pour lire le dernier mot : « Liberté ». L'absence de ponctuation et la simplicité des mots rendent le texte accessible à tous, même à un enfant. Le poème a été parachuté par la Royal Air Force au-dessus de la France occupée.
 
+
+## Avant le XXe siècle : la poésie qui combat
+
+L'engagement poétique n'est pas né avec la Résistance.
+
+<div class="etape o">
+
+- **Agrippa d'Aubigné**, Les Tragiques (1616) : un protestant dénonce les massacres des guerres de Religion.
+- **Victor Hugo**, Les Châtiments (1853) : exilé à Jersey après le coup d'État de Louis-Napoléon Bonaparte, il refuse de rentrer tant que l'empereur sera au pouvoir. Dans « Ultima verba », il écrit : « Et s'il n'en reste qu'un, je serai celui-là ! »
+- **Arthur Rimbaud**, « Le Dormeur du val » (1870) : pendant la guerre franco-prussienne, un sonnet décrit un jeune soldat qui semble dormir dans la nature. Le dernier vers révèle qu'il est mort : « Il a deux trous rouges au côté droit. »
+
+</div>
+
+## Blâmer et faire l'éloge
+
+Un poème engagé utilise deux grands registres :
+
+- **Le blâme**, ou registre **polémique**, attaque l'ennemi : insultes, ironie, images dégradantes, colère. Hugo traite Napoléon III de « Napoléon le Petit ».
+- **L'éloge**, ou registre **épique**, célèbre les héros et les valeurs : la liberté, le courage, le sacrifice. Les résistants deviennent des figures grandies.
+
+Le **registre pathétique**, enfin, cherche à émouvoir le lecteur par la souffrance des victimes, comme dans « Le Dormeur du val ». Repère toujours ce que le poète attaque et ce qu'il défend.
+
 ## Exemple guidé
 
 Question : pourquoi ce poème est-il efficace pour la Résistance ?
