@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Par salarié ou par heure.
   revoir: cours
+- question: Les cotisations patronales…
+  choix:
+  - s'ajoutent au salaire brut pour former le coût employeur
+  - sont retenues sur le salaire du salarié
+  - n'existent pas
+  - sont versées au salarié
+  bonne: 0
+  explication: Coût = brut + cotisations patronales.
+  revoir: cours
+- question: Le taux de rotation du personnel mesure…
+  choix:
+  - les salaires
+  - le nombre de clients
+  - la durée du travail
+  - les départs et arrivées par rapport à l'effectif
+  bonne: 3
+  explication: Un taux élevé signale souvent un malaise.
+  revoir: cours

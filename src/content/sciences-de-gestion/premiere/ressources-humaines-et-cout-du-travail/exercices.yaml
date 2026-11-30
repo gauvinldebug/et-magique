@@ -23,3 +23,39 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>4 pièces par heure ; turnover de 25 %, signal d'alerte à analyser.</mark>
+- titre: Salaire brut et coût employeur
+  difficulte: 2
+  type: application
+  enonce: |
+    Salaire brut mensuel : 2 000 €. Cotisations salariales : 22 %. Cotisations patronales : 40 %. Calcule le net avant impôt et le coût pour l'employeur.
+  indice: Le net retire les cotisations salariales ; le coût ajoute les patronales.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Net : 2 000 × 0,78 = 1 560 €. Coût : 2 000 × 1,40 = 2 800 €.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>1 560 € nets, 2 800 € de coût employeur.</mark>
+- titre: Taux de rotation
+  difficulte: 2
+  type: application
+  enonce: |
+    Effectif moyen : 50 salariés. Départs dans l'année : 6. Calcule le taux de rotation des départs.
+  indice: Départs / effectif moyen.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 6 / 50 = 12 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>12 %.</mark>
+- titre: Former ou recruter
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une entreprise a besoin d'un spécialiste en cybersécurité. Compare la formation d'un salarié interne et le recrutement externe.
+  indice: Coût, délai, motivation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Former : moins cher, fidélise, mais prend du temps. Recruter : compétence immédiate, mais coûteux et intégration à prévoir. Le choix dépend de l''urgence.</mark>'

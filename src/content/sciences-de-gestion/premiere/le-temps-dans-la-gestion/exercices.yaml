@@ -23,3 +23,42 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>a) institutionnelle ; b) sectorielle ; c) technologique.</mark>
+- titre: Intérêts simples
+  difficulte: 2
+  type: application
+  enonce: |
+    Une entreprise place 10 000 € pendant 9 mois à 4 % par an (intérêts simples). Calcule les intérêts.
+  indice: Capital × taux × durée en années.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 10 000 × 0,04 × 9/12 = 300 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>300 € d'intérêts.</mark>
+- titre: Intérêts composés
+  difficulte: 3
+  type: application
+  enonce: |
+    On place 5 000 € à 3 % par an, intérêts composés, pendant 3 ans. Calcule la valeur acquise.
+  indice: C × (1 + t)^n.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 5 000 × 1,03³ = 5 000 × 1,092727 ≈ 5 463,64 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 5 463,64 €.</mark>
+- titre: Planifier un projet
+  difficulte: 3
+  type: bac
+  enonce: |
+    Un salon se prépare en trois tâches : réserver la salle (2 semaines), puis imprimer les invitations (1 semaine), puis les envoyer (1 semaine). En parallèle, recruter des hôtes prend 3 semaines. Quelle est la durée minimale du projet ?
+  indice: Chemin le plus long.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Chaîne principale : 2 + 1 + 1 = 4 semaines. Recrutement en parallèle : 3 semaines.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>4 semaines : la chaîne salle-invitations-envoi est le chemin critique.</mark>'

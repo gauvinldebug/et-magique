@@ -23,3 +23,39 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>−3 000 € : négocier un découvert, accélérer les encaissements clients ou décaler une dépense.</mark>'
+- titre: Point mort
+  difficulte: 2
+  type: application
+  enonce: |
+    Le seuil de rentabilité est de 180 000 € de chiffre d'affaires. L'entreprise réalise 540 000 € par an, régulièrement sur 12 mois. À quelle date atteint-elle le point mort ?
+  indice: SR / CA × 12.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 180 000 / 540 000 × 12 = 4 mois.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Fin avril : à partir de mai, l''entreprise fait des bénéfices.</mark>'
+- titre: Marge de sécurité
+  difficulte: 2
+  type: application
+  enonce: |
+    CA : 300 000 €. SR : 240 000 €. Calcule la marge de sécurité et l'indice de sécurité.
+  indice: CA − SR.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Marge : 60 000 €. Indice : 60 000 / 300 000 = 20 %.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le CA peut baisser de 20 % avant d'entraîner une perte.</mark>
+- titre: Charges fixes ou variables
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe : loyer, matières premières, assurance, commissions des vendeurs, emballages, abonnement internet.
+  indice: Varie avec l'activité ?
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Fixes : loyer, assurance, abonnement internet. Variables : matières premières, commissions, emballages.</mark>'

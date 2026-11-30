@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Par exemple : sécuriser et former, sauvegarder et s''assurer, prévoir un plan de continuité.</mark>'
+- titre: Cartographie des risques
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe ces risques par nature : panne du serveur, départ d'un salarié clé, hausse du prix de l'énergie, cyberattaque, nouvelle loi environnementale.
+  indice: Technique, humain, économique, juridique.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Techniques : panne, cyberattaque. Humain : départ du salarié clé. Économique : prix de l''énergie. Juridique : nouvelle loi.</mark>'
+- titre: Probabilité et gravité
+  difficulte: 3
+  type: application
+  enonce: |
+    Un risque a une probabilité notée 4/5 et une gravité 2/5 ; un autre 1/5 et 5/5. Lequel traiter en premier ?
+  indice: Criticité = probabilité × gravité, mais attention aux risques graves.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Criticités : 8 et 5.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le premier a la criticité la plus forte, mais le second, rare et très grave, mérite aussi un plan de secours (assurance, plan de continuité).</mark>
+- titre: Risque de dépendance
+  difficulte: 2
+  type: application
+  enonce: |
+    Un fabricant réalise 70 % de son chiffre d'affaires avec un seul client. Quel risque court-il et comment le réduire ?
+  indice: Diversification.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>S'il perd ce client, il perd l'essentiel de son activité ; il doit chercher de nouveaux clients et marchés.</mark>

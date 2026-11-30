@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Fuite d'informations confidentielles et risque d'erreur non vérifiée.</mark>
+- titre: Outil collaboratif adapté
+  difficulte: 2
+  type: application
+  enonce: |
+    Une équipe de cinq personnes doit rédiger un rapport commun en une semaine. Choisis un outil et justifie.
+  indice: Édition simultanée, historique.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Un traitement de texte partagé en ligne : chacun écrit en même temps, les versions sont conservées et les commentaires évitent les échanges de pièces jointes.</mark>'
+- titre: Sécuriser l'accès
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne trois règles pour protéger un espace de travail partagé.
+  indice: Mots de passe, droits, vérification.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Mots de passe solides et différents, double authentification, droits d'accès limités au strict nécessaire.</mark>
+- titre: Limites du travail collaboratif
+  difficulte: 3
+  type: bac
+  enonce: |
+    Un manager constate que son équipe passe deux heures par jour sur la messagerie interne. Analyse le problème et propose des solutions.
+  indice: Surcharge informationnelle.
+  etapes:
+  - type: methode
+    titre: Démarche
+    texte: 'Trop de messages fragmentent l''attention et ralentissent la production : c''est la surcharge informationnelle.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Fixer des règles (canaux par sujet, plages sans notification, réunion courte pour les décisions) pour que l'outil serve le travail au lieu de l'interrompre.</mark>

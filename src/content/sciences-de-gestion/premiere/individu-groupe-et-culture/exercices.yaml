@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Risques : fuite d''information et sanction ; ne jamais publier d''information interne confidentielle.</mark>'
+- titre: Groupe formel ou informel
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe : le service comptable, les collègues qui déjeunent ensemble, un comité de projet, un groupe de covoiturage entre salariés.
+  indice: Créé par l'organisation ou spontanément.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Formels : service comptable, comité de projet. Informels : déjeuner entre collègues, covoiturage.</mark>'
+- titre: Rôle et statut
+  difficulte: 2
+  type: application
+  enonce: |
+    Distingue le statut et le rôle d'une cheffe d'équipe dans un magasin.
+  indice: Position et comportement attendu.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Statut : sa position dans la hiérarchie (cheffe d''équipe). Rôle : ce qu''on attend d''elle (organiser les plannings, motiver, rendre compte).</mark>'
+- titre: Intégrer un nouveau salarié
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une PME constate que 30 % des recrues partent avant six mois. Propose trois actions d'intégration fondées sur la culture d'entreprise.
+  indice: Accueil, parrainage, rituels.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un livret d'accueil présentant valeurs et histoire, un parrain ou une marraine les premières semaines, la participation à un rituel (réunion d'équipe, petit-déjeuner mensuel).</mark>

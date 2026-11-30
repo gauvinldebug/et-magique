@@ -23,3 +23,39 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Extrinsèques : a et c. Intrinsèques : b et d.</mark>'
+- titre: Identifier un bruit
+  difficulte: 2
+  type: application
+  enonce: |
+    Une responsable envoie à 18 h un long courriel sur un changement de planning. Le lendemain, la moitié de l'équipe se trompe d'horaire. Repère les obstacles à la communication.
+  indice: Canal, moment, longueur du message.
+  etapes:
+  - type: methode
+    titre: Démarche
+    texte: Le canal (courriel) et l'horaire tardif limitent la lecture ; le message long noie l'information utile ; aucune rétroaction n'est demandée.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Un canal mal choisi, un message trop long, l''absence de vérification : une courte réunion ou un message bref avec accusé de lecture aurait évité l''erreur.</mark>'
+- titre: Styles de direction
+  difficulte: 2
+  type: application
+  enonce: |
+    Associe chaque situation à un style : (a) le chef décide seul et donne des ordres ; (b) il consulte l'équipe puis tranche ; (c) l'équipe décide ensemble.
+  indice: Autoritaire, consultatif, participatif.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>(a) autoritaire, (b) consultatif, (c) participatif.</mark>
+- titre: Gérer un conflit
+  difficulte: 3
+  type: bac
+  enonce: |
+    Deux vendeurs se disputent les clients à la commission. L'ambiance se dégrade et un client se plaint. Propose deux modes de résolution et une mesure de prévention.
+  indice: Négociation, médiation, règle commune.
+  etapes:
+  - type: methode
+    titre: Démarche
+    texte: 'Résolution : un entretien de négociation entre les deux, ou une médiation par le responsable. Prévention : une règle claire d''attribution des clients ou une prime collective.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Négocier ou faire intervenir un médiateur, puis fixer une règle d'attribution (ou une prime d'équipe) pour supprimer la cause du conflit.</mark>

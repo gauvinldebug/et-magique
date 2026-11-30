@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Ressources propres conservées.
   revoir: cours
+- question: Le taux d'absentéisme est un indicateur…
+  choix:
+  - environnemental
+  - commercial
+  - social
+  - financier
+  bonne: 2
+  explication: Il mesure le climat social.
+  revoir: cours
+- question: La RSE désigne…
+  choix:
+  - un impôt
+  - la responsabilité sociétale des entreprises
+  - un régime de sécurité
+  - une règle comptable
+  bonne: 1
+  explication: Intégrer les enjeux sociaux et environnementaux.
+  revoir: cours

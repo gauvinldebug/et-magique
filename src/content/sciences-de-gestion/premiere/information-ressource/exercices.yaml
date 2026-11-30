@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Collecte excessive : seules les données nécessaires à la finalité annoncée peuvent être demandées.</mark>'
+- titre: Qualité de l'information
+  difficulte: 2
+  type: application
+  enonce: |
+    Un commercial décide de ses tournées avec un fichier clients datant de 2019. Quelle qualité manque à l'information et avec quelles conséquences ?
+  indice: Fiabilité, actualité, pertinence.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''information n''est plus à jour : adresses fausses, clients perdus, trajets inutiles. Elle doit être actuelle pour servir la décision.</mark>'
+- titre: Base légale RGPD
+  difficulte: 3
+  type: application
+  enonce: |
+    Une salle de sport veut utiliser les e-mails de ses adhérents pour envoyer les offres d'un partenaire. Que doit-elle faire ?
+  indice: Consentement, finalité.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Recueillir le consentement libre et explicite des adhérents pour cette nouvelle finalité, et leur permettre de retirer ce consentement à tout moment.</mark>
+- titre: Veille informationnelle
+  difficulte: 2
+  type: application
+  enonce: |
+    Une petite agence de voyages veut suivre ses concurrents et les tendances. Propose trois outils de veille gratuits.
+  indice: Alertes, réseaux, abonnements.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Des alertes de moteur de recherche sur les mots-clés, l'abonnement aux lettres d'information des concurrents, le suivi de comptes spécialisés sur les réseaux sociaux.</mark>

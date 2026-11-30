@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il représente un projet sur une ligne de temps.
   revoir: cours
+- question: Avec des intérêts composés…
+  choix:
+  - les intérêts produisent eux-mêmes des intérêts
+  - les intérêts restent constants
+  - le capital diminue
+  - il n'y a pas d'intérêts
+  bonne: 0
+  explication: C'est la capitalisation.
+  revoir: cours
+- question: Le chemin critique d'un projet est…
+  choix:
+  - la tâche la plus chère
+  - la première tâche
+  - une tâche facultative
+  - la suite de tâches qui détermine la durée minimale
+  bonne: 3
+  explication: Tout retard sur ce chemin retarde le projet.
+  revoir: cours

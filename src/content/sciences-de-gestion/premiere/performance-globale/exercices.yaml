@@ -23,3 +23,39 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Gain financier immédiat, mais perte sociale et risque commercial : la performance globale n''est pas améliorée.</mark>'
+- titre: Trois dimensions
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe ces indicateurs : chiffre d'affaires, taux d'absentéisme, émissions de CO₂, résultat net, nombre d'accidents du travail, part d'énergie renouvelable.
+  indice: Économique, sociale, environnementale.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Économique : chiffre d''affaires, résultat net. Sociale : absentéisme, accidents du travail. Environnementale : CO₂, énergie renouvelable.</mark>'
+- titre: Taux d'absentéisme
+  difficulte: 2
+  type: application
+  enonce: |
+    Une entreprise compte 12 000 heures de travail prévues dans le mois et 540 heures d'absence. Calcule le taux d'absentéisme.
+  indice: Heures d'absence / heures prévues.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 540 / 12 000 = 4,5 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>4,5 %.</mark>
+- titre: Arbitrer
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une entreprise peut remplacer ses camions par des modèles électriques plus chers. Montre les tensions entre performances et la manière de les concilier.
+  indice: Coût immédiat, gains futurs, image.
+  etapes:
+  - type: methode
+    titre: Démarche
+    texte: À court terme, la performance économique baisse (investissement) ; la performance environnementale s'améliore ; l'image et les économies de carburant peuvent compenser.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Concilier en étalant le remplacement, en mobilisant des aides publiques et en valorisant la démarche auprès des clients.</mark>
