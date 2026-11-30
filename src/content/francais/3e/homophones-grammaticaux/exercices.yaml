@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Fin
     texte: <mark>« Ses parents sont venus le chercher, il s'est dépêché et a oublié ses clés » (les siennes).</mark>
+- titre: Ces ou ses
+  difficulte: 2
+  type: application
+  enonce: |
+    Compléter : « Il range … affaires. … livres-là sont à moi. »
+  indice: Remplace par « les siens » ou par « ceux-là ».
+  etapes:
+  - type: calcul
+    titre: Test
+    texte: « ses affaires » = les siennes ; « ces livres-là » = démonstratif.
+  - type: conc
+    titre: Réponse
+    texte: <mark>« Il range ses affaires. Ces livres-là sont à moi. »</mark>
+- titre: Quel ou qu'elle
+  difficulte: 3
+  type: piege
+  enonce: |
+    Compléter : « … heure est-il ? Je crois … viendra demain. »
+  indice: Essaie de remplacer par « qu'il ».
+  etapes:
+  - type: piege
+    titre: Le test
+    texte: '« qu''il viendra » fonctionne dans la deuxième phrase : c''est qu''elle.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>« Quelle heure est-il ? Je crois qu'elle viendra demain. »</mark>

@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>« pendant que je dormais ». Avec « il » : il dormait.</mark>'
+- titre: Les verbes irréguliers
+  difficulte: 2
+  type: application
+  enonce: |
+    Conjuguer au passé simple, 3e personne du singulier : faire, voir, venir, prendre.
+  indice: Série en -i, sauf venir.
+  etapes:
+  - type: calcul
+    titre: Formes
+    texte: fit, vit, vint, prit.
+  - type: conc
+    titre: Réponse
+    texte: <mark>il fit, il vit, il vint, il prit.</mark>
+- titre: Réécrire au passé
+  difficulte: 3
+  type: methode
+  enonce: |
+    Réécrire au passé : « Il fait nuit. Soudain, un cri retentit. Tom ouvre la porte. »
+  indice: Décor à l'imparfait, actions au passé simple.
+  etapes:
+  - type: calcul
+    titre: Choix
+    texte: fait → faisait (décor) ; retentit → retentit (action) ; ouvre → ouvrit.
+  - type: conc
+    titre: Réponse
+    texte: <mark>« Il faisait nuit. Soudain, un cri retentit. Tom ouvrit la porte. »</mark>

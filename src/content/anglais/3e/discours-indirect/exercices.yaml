@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>She told me to wait.</mark>
+- titre: Le futur rapporté
+  difficulte: 2
+  type: application
+  enonce: |
+    Rapporter : *She said: "I will call you."*
+  indice: will devient would.
+  etapes:
+  - type: calcul
+    titre: Changements
+    texte: I → she ; will → would ; you → me (selon le contexte).
+  - type: conc
+    titre: Réponse
+    texte: <mark>She said (that) she would call me.</mark>
+- titre: Tell ou say
+  difficulte: 2
+  type: piege
+  enonce: |
+    Compléter : *He … me that he was tired. He … that he was tired.*
+  indice: Tell est suivi de la personne.
+  etapes:
+  - type: piege
+    titre: La règle
+    texte: tell somebody ; say something.
+  - type: conc
+    titre: Réponse
+    texte: <mark>He told me… He said…</mark>

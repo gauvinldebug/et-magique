@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il faut que le narrateur soit l'auteur réel et qu'il raconte sa vraie vie. Un personnage inventé qui dit je, c'est un roman.</mark>
+- titre: Le souvenir d'enfance
+  difficulte: 2
+  type: methode
+  enonce: |
+    Dans « Je devais avoir six ans. Aujourd'hui encore, je revois la cuisine de ma grand-mère », relever les deux temps de l'énonciation et dire à quoi ils correspondent.
+  indice: Cherche les indices de passé et de présent.
+  etapes:
+  - type: calcul
+    titre: Les indices
+    texte: '« Je devais avoir six ans » : passé de l''enfant. « Aujourd''hui encore, je revois » : présent de l''adulte qui écrit.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le je de l'enfant vécu et le je de l'adulte qui se souvient.</mark>
+- titre: Écrire un souvenir
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Écrire le début d'un récit autobiographique (cinq à six lignes) qui fasse apparaître les deux je, et un commentaire de l'adulte sur l'enfant.
+  indice: Alterne passé (souvenir) et présent (regard actuel).
+  etapes:
+  - type: methode
+    titre: Les ingrédients
+    texte: Un souvenir précis daté, des sensations, un commentaire au présent.
+  - type: conc
+    titre: Exemple
+    texte: <mark>« J'avais huit ans quand j'ai cassé le vase bleu de ma mère. Je revois encore les morceaux sur le carrelage. Aujourd'hui, je sais qu'elle ne m'en a jamais voulu ; à l'époque, j'étais persuadé d'avoir commis un crime. »</mark>

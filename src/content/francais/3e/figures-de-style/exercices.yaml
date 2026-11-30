@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>L'anaphore de « Paris » martèle le nom de la ville, accumule ses souffrances pour mieux faire éclater la joie de la libération au dernier terme.</mark>
+- titre: Le chiasme
+  difficulte: 2
+  type: methode
+  enonce: |
+    Identifier la figure : « Il faut manger pour vivre et non vivre pour manger. » Quel est son effet ?
+  indice: Regarde l'ordre des mots.
+  etapes:
+  - type: calcul
+    titre: Structure
+    texte: 'manger / vivre puis vivre / manger : ordre ABBA.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un chiasme, qui oppose deux attitudes en miroir</mark> et rend la formule facile à retenir.
+- titre: La périphrase
+  difficulte: 2
+  type: application
+  enonce: |
+    Retrouver le mot remplacé par chaque périphrase : « l'astre du jour », « la Ville lumière », « le roi des animaux ».
+  indice: Une périphrase désigne par une expression.
+  etapes:
+  - type: calcul
+    titre: Mots
+    texte: le soleil ; Paris ; le lion.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Soleil, Paris, lion</mark> : chaque périphrase met en avant une qualité.'

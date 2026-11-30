@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Does your sister speak English?</mark>
+- titre: Les adverbes de fréquence
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : « Je vais toujours à l'école à pied. Il ne mange jamais de viande. »
+  indice: L'adverbe se place avant le verbe.
+  etapes:
+  - type: calcul
+    titre: Place
+    texte: always, never avant le verbe.
+  - type: conc
+    titre: Réponse
+    texte: <mark>I always walk to school. He never eats meat.</mark>
+- titre: La négation
+  difficulte: 2
+  type: application
+  enonce: |
+    Mettre à la forme négative : *She likes pizza.*
+  indice: doesn't + base verbale, sans -s.
+  etapes:
+  - type: calcul
+    titre: Forme
+    texte: doesn't like.
+  - type: conc
+    titre: Réponse
+    texte: <mark>She doesn't like pizza.</mark>

@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>I'll text you when I'm home.</mark>
+- titre: Le présent à valeur de futur
+  difficulte: 3
+  type: methode
+  enonce: |
+    Traduire : « Je vois le dentiste demain à 10 h » (rendez-vous fixé).
+  indice: 'Un rendez-vous organisé : be + -ing.'
+  etapes:
+  - type: calcul
+    titre: Forme
+    texte: Présent en be + -ing pour un arrangement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>I'm seeing the dentist tomorrow at 10.</mark>
+- titre: La promesse
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : « Je t'aiderai, promis ! »
+  indice: 'Une promesse : will.'
+  etapes:
+  - type: calcul
+    titre: Choix
+    texte: will + base verbale.
+  - type: conc
+    titre: Réponse
+    texte: <mark>I'll help you, I promise!</mark>

@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>She is the smartest girl.</mark>
+- titre: Les irréguliers
+  difficulte: 2
+  type: application
+  enonce: |
+    Donner le comparatif et le superlatif de good et bad.
+  indice: Ce sont des formes irrégulières.
+  etapes:
+  - type: calcul
+    titre: Formes
+    texte: good → better → the best ; bad → worse → the worst.
+  - type: conc
+    titre: Réponse
+    texte: <mark>better, the best ; worse, the worst.</mark>
+- titre: L'égalité
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : « Tom est aussi grand que son père. »
+  indice: as + adjectif + as.
+  etapes:
+  - type: calcul
+    titre: Structure
+    texte: as tall as.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Tom is as tall as his father.</mark>

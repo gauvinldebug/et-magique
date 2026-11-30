@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>I bought a new phone at the shop. (buy, bought, bought)</mark>
+- titre: Le texte au passé
+  difficulte: 2
+  type: application
+  enonce: |
+    Mettre au prétérit : *I take the bus, I buy a ticket and I sit at the back.*
+  indice: Trois verbes irréguliers.
+  etapes:
+  - type: calcul
+    titre: Formes
+    texte: take → took ; buy → bought ; sit → sat.
+  - type: conc
+    titre: Réponse
+    texte: <mark>I took the bus, I bought a ticket and I sat at the back.</mark>
+- titre: Les trois formes
+  difficulte: 2
+  type: application
+  enonce: |
+    Donner base verbale, prétérit et participe passé de : write, begin, know.
+  indice: Récite la liste.
+  etapes:
+  - type: calcul
+    titre: Formes
+    texte: write, wrote, written ; begin, began, begun ; know, knew, known.
+  - type: conc
+    titre: Réponse
+    texte: <mark>wrote / written, began / begun, knew / known.</mark>

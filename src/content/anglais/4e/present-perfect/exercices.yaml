@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>I saw this film last week.</mark>
+- titre: Ever et never
+  difficulte: 2
+  type: application
+  enonce: |
+    Poser la question « As-tu déjà vu la mer ? » et répondre négativement.
+  indice: Present perfect avec ever / never.
+  etapes:
+  - type: calcul
+    titre: Question
+    texte: Have you ever seen the sea?
+  - type: conc
+    titre: Réponse
+    texte: <mark>Have you ever seen the sea? No, I have never seen it.</mark>
+- titre: Just
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : « Il vient de partir. »
+  indice: Just + present perfect.
+  etapes:
+  - type: calcul
+    titre: Forme
+    texte: has just + participe passé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>He has just left.</mark>

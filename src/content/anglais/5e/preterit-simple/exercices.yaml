@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>She didn't like the film.</mark>
+- titre: La négation
+  difficulte: 2
+  type: application
+  enonce: |
+    Mettre à la forme négative : *She went to the cinema.*
+  indice: didn't + base verbale.
+  etapes:
+  - type: calcul
+    titre: Forme
+    texte: went redevient go après didn't.
+  - type: conc
+    titre: Réponse
+    texte: <mark>She didn't go to the cinema.</mark>
+- titre: Raconter son week-end
+  difficulte: 3
+  type: methode
+  enonce: |
+    Écrire trois phrases au prétérit sur ton week-end, avec un verbe régulier et deux irréguliers.
+  indice: 'Régulier : -ed ; irréguliers : à apprendre.'
+  etapes:
+  - type: methode
+    titre: Choix
+    texte: played (régulier) ; went, saw (irréguliers).
+  - type: conc
+    titre: Exemple
+    texte: <mark>On Saturday I played football. Then I went to my cousin's house. On Sunday we saw a film.</mark>

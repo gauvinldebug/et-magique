@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Who broke the vase?</mark>
+- titre: How long, how often
+  difficulte: 2
+  type: application
+  enonce: |
+    Poser les questions : « Combien de temps dure le film ? » et « À quelle fréquence vas-tu à la piscine ? »
+  indice: 'Durée : how long ; fréquence : how often.'
+  etapes:
+  - type: calcul
+    titre: Mots
+    texte: How long ; How often.
+  - type: conc
+    titre: Réponse
+    texte: <mark>How long is the film? How often do you go to the swimming pool?</mark>
+- titre: Whose
+  difficulte: 2
+  type: application
+  enonce: |
+    Poser la question pour savoir à qui est ce sac.
+  indice: Whose = à qui.
+  etapes:
+  - type: calcul
+    titre: Structure
+    texte: Whose + nom + is this?
+  - type: conc
+    titre: Réponse
+    texte: <mark>Whose bag is this?</mark>

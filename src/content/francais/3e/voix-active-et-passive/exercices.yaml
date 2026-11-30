@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>C'est un passé composé avec l'auxiliaire être, à la voix active.</mark>
+- titre: Le futur passif
+  difficulte: 2
+  type: application
+  enonce: |
+    Mettre au passif : « Les pompiers éteindront l'incendie. »
+  indice: 'Futur : seront + participe.'
+  etapes:
+  - type: calcul
+    titre: Transformation
+    texte: 'Sujet : l''incendie ; verbe : sera éteint ; agent : par les pompiers.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>« L'incendie sera éteint par les pompiers. »</mark>
+- titre: Cacher l'auteur
+  difficulte: 3
+  type: methode
+  enonce: |
+    Pourquoi un journal écrit-il « Une vitrine a été brisée cette nuit » plutôt que de nommer quelqu'un ?
+  indice: Le complément d'agent est absent.
+  etapes:
+  - type: calcul
+    titre: L'effet
+    texte: Le passif sans agent met en avant le fait, pas l'auteur.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>On ne connaît pas l''auteur, ou on ne veut pas le nommer</mark> : le passif permet de le taire.'

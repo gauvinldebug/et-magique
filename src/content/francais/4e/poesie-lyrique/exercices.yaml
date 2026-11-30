@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>C''est un je poétique : le poème exprime une tristesse que le lecteur peut partager, sans qu''on sache si l''auteur vivait exactement cela.</mark>'
+- titre: Compter les syllabes
+  difficulte: 2
+  type: application
+  enonce: |
+    Compter les syllabes du vers de Ronsard : « Mignonne, allons voir si la rose ».
+  indice: Le e de « Mignonne » ne compte pas devant une voyelle.
+  etapes:
+  - type: calcul
+    titre: Découpage
+    texte: 'Mi-gno-nn''al-lons-voir-si-la-ro-se : le e final ne compte pas.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>8 syllabes : un octosyllabe.</mark>'
+- titre: Les rimes
+  difficulte: 2
+  type: application
+  enonce: |
+    Quel est le schéma des rimes : jour / amour / nuit / fuit ?
+  indice: Note A, B selon les sons.
+  etapes:
+  - type: calcul
+    titre: Sons
+    texte: 'jour/amour : A A ; nuit/fuit : B B.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>AABB : des rimes plates.</mark>'

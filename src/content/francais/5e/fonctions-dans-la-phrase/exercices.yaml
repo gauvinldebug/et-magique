@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>« Délicieux » est attribut du sujet « ce gâteau ».</mark>
+- titre: L'attribut du sujet
+  difficulte: 2
+  type: application
+  enonce: |
+    Relever l'attribut du sujet : « Cette histoire semble incroyable. »
+  indice: Après un verbe d'état.
+  etapes:
+  - type: calcul
+    titre: Verbe d'état
+    texte: « semble ».
+  - type: conc
+    titre: Réponse
+    texte: <mark>« incroyable » est attribut du sujet « cette histoire ».</mark>
+- titre: Les compléments circonstanciels
+  difficulte: 2
+  type: application
+  enonce: |
+    Relever les compléments circonstanciels et leur sens : « Le matin, Léa court dans le parc pour garder la forme. »
+  indice: Peut-on les déplacer ou les supprimer ?
+  etapes:
+  - type: calcul
+    titre: Repérage
+    texte: « Le matin » (temps), « dans le parc » (lieu), « pour garder la forme » (but).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Trois CC : temps, lieu, but.</mark>'

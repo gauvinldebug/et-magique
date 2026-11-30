@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>I want a pizza.</mark>
+- titre: La question au présent be + -ing
+  difficulte: 2
+  type: application
+  enonce: |
+    Poser la question : « Que fais-tu en ce moment ? »
+  indice: What + are + you + -ing.
+  etapes:
+  - type: calcul
+    titre: Forme
+    texte: What are you doing?
+  - type: conc
+    titre: Réponse
+    texte: <mark>What are you doing (right now)?</mark>
+- titre: Les verbes en -ing
+  difficulte: 2
+  type: application
+  enonce: |
+    Écrire la forme en -ing de : swim, write, run, play.
+  indice: Doublement de consonne, e final qui tombe.
+  etapes:
+  - type: calcul
+    titre: Formes
+    texte: swimming, writing, running, playing.
+  - type: conc
+    titre: Réponse
+    texte: <mark>swimming, writing, running, playing.</mark>

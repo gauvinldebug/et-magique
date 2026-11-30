@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Seconde
     texte: <mark>Politesse.</mark>
+- titre: Après que, avant que
+  difficulte: 3
+  type: piege
+  enonce: |
+    Compléter : « Avant qu'il (partir), nous parlerons. Après qu'il (partir), nous parlerons. »
+  indice: Avant que + subjonctif, après que + indicatif.
+  etapes:
+  - type: piege
+    titre: Le piège
+    texte: « Après que » se construit avec l'indicatif.
+  - type: conc
+    titre: Réponse
+    texte: <mark>« Avant qu'il parte… Après qu'il sera parti… »</mark>
+- titre: Le futur du passé
+  difficulte: 2
+  type: application
+  enonce: |
+    Transposer au passé : « Je pense qu'il viendra. »
+  indice: Le futur devient conditionnel.
+  etapes:
+  - type: calcul
+    titre: Transposition
+    texte: pense → pensais ; viendra → viendrait.
+  - type: conc
+    titre: Réponse
+    texte: <mark>« Je pensais qu'il viendrait. »</mark>

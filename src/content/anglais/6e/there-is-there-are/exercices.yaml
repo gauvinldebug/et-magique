@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Two years ago, I lived in Paris.</mark>
+- titre: La question
+  difficulte: 2
+  type: application
+  enonce: |
+    Poser la question : « Y a-t-il un parc près d'ici ? Combien d'élèves y a-t-il ? »
+  indice: 'Inversion : Is there / Are there.'
+  etapes:
+  - type: calcul
+    titre: Formes
+    texte: Is there a park near here? How many pupils are there?
+  - type: conc
+    titre: Réponse
+    texte: <mark>Is there a park near here? How many pupils are there?</mark>
+- titre: Au passé
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : « Il y avait beaucoup de monde. »
+  indice: 'Au passé : there was / there were.'
+  etapes:
+  - type: calcul
+    titre: Choix
+    texte: « beaucoup de monde » = a lot of people, pluriel.
+  - type: conc
+    titre: Réponse
+    texte: <mark>There were a lot of people.</mark>

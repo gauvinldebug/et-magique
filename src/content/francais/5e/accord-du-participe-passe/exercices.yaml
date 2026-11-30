@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>« Les filles ont chanté. »</mark>
+- titre: Les verbes pronominaux simples
+  difficulte: 3
+  type: methode
+  enonce: |
+    Accorder : « Elles se sont (levé) tôt. »
+  indice: Pour les pronominaux courants, accorde avec le sujet.
+  etapes:
+  - type: calcul
+    titre: Sujet
+    texte: 'elles : féminin pluriel.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>« Elles se sont levées tôt. »</mark>
+- titre: Le texte à corriger
+  difficulte: 2
+  type: application
+  enonce: |
+    Corriger : « Les filles sont arrivé en retard. Elles ont mangées vite. »
+  indice: 'Être : accord avec le sujet ; avoir : pas avec le sujet.'
+  etapes:
+  - type: calcul
+    titre: Corrections
+    texte: arrivé → arrivées ; mangées → mangé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>« Les filles sont arrivées en retard. Elles ont mangé vite. »</mark>

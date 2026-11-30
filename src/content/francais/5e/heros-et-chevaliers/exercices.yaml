@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Un chevalier doit aussi être loyal, généreux et courtois : un vainqueur déloyal perd son honneur.</mark>'
+- titre: Le portrait du chevalier
+  difficulte: 2
+  type: methode
+  enonce: |
+    Quelles qualités doit avoir un chevalier dans les romans du Moyen Âge ?
+  indice: Pense au courage et à la courtoisie.
+  etapes:
+  - type: calcul
+    titre: Qualités
+    texte: Bravoure au combat, loyauté envers son seigneur, courtoisie envers les dames, foi.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Prouesse, loyauté, courtoisie et foi.</mark>
+- titre: Le merveilleux
+  difficulte: 2
+  type: application
+  enonce: |
+    Donner deux éléments merveilleux qu'on peut trouver dans un roman de chevalerie.
+  indice: Des êtres ou des objets magiques.
+  etapes:
+  - type: calcul
+    titre: Exemples
+    texte: Une fée, un enchanteur comme Merlin, une épée magique, une fontaine enchantée.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Fées, enchanteurs, objets magiques</mark> : le merveilleux met le héros à l''épreuve.'

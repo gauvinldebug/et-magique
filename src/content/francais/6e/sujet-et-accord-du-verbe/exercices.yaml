@@ -51,3 +51,16 @@ exercices:
   - type: conc
     titre: Seconde phrase
     texte: '<mark>« Toi et moi » équivaut à « nous » : partons.</mark>'
+- titre: On et tout le monde
+  difficulte: 2
+  type: piege
+  enonce: |
+    Accorder : « Tout le monde (applaudir). On (être) contents. »
+  indice: « Tout le monde » et « on » se conjuguent au singulier.
+  etapes:
+  - type: piege
+    titre: Le piège
+    texte: Le sens est pluriel, mais le verbe reste au singulier.
+  - type: conc
+    titre: Réponse
+    texte: <mark>« Tout le monde applaudit. On est contents. »</mark>

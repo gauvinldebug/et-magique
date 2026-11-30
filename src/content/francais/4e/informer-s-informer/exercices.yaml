@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il faut chercher la source d'origine et vérifier si des médias sérieux la confirment.</mark>
+- titre: Vérifier une source
+  difficulte: 2
+  type: methode
+  enonce: |
+    Une publication affirme qu'une star va ouvrir un collège dans ta ville. Quelles vérifications faire avant de la partager ?
+  indice: Qui, où, quand ?
+  etapes:
+  - type: calcul
+    titre: Vérifications
+    texte: Qui publie ? Est-ce repris par des médias reconnus ? Date ? Une source officielle (mairie) le confirme-t-elle ?
+  - type: conc
+    titre: Réponse
+    texte: <mark>Croiser les sources avant de partager.</mark>
+- titre: Le titre accrocheur
+  difficulte: 3
+  type: methode
+  enonce: |
+    Comparer deux titres : « Pluie : des inondations dans le Gard » et « Le Gard englouti : la catastrophe du siècle ! ». Lequel informe, lequel cherche à faire cliquer ?
+  indice: Repère les exagérations.
+  etapes:
+  - type: calcul
+    titre: Indices
+    texte: Le second utilise l'hyperbole et l'exclamation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le premier informe ; le second dramatise pour attirer.</mark>
