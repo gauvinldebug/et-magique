@@ -792,6 +792,78 @@
   "hauteur": 960
  },
  {
+  "src": "/documents/physique/4e/atomes-et-molecules-1.webp",
+  "cible": "physique/4e/atomes-et-molecules",
+  "titre": "Les symboles de Dalton",
+  "auteur": "John Dalton (numérisation : Jaghrongle)",
+  "date": "1808",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:John_Dalton%27s_symbols_for_the_elements..jpg",
+  "largeur": 500,
+  "hauteur": 630
+ },
+ {
+  "src": "/documents/physique/4e/intensite-et-tension-1.webp",
+  "cible": "physique/4e/intensite-et-tension",
+  "titre": "André-Marie Ampère",
+  "auteur": "Georges Gorvel, gravure",
+  "date": "",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9-Marie_Amp%C3%A8re,_PA00379.jpg",
+  "largeur": 745,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/physique/4e/la-loi-d-ohm-1.webp",
+  "cible": "physique/4e/la-loi-d-ohm",
+  "titre": "Georg Simon Ohm",
+  "auteur": "Auteur inconnu",
+  "date": "XIXe siècle",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Georg_Simon_Ohm3.jpg",
+  "largeur": 777,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/physique/4e/transformations-chimiques-1.webp",
+  "cible": "physique/4e/transformations-chimiques",
+  "titre": "Lavoisier et Marie-Anne Paulze",
+  "auteur": "Jacques-Louis David, Metropolitan Museum of Art",
+  "date": "1788",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Antoine-Laurent_Lavoisier_(1743%E2%80%931794)_and_His_Wife_(Marie-Anne-Pierrette_Paulze,_1758%E2%80%931836)_MET_DT1992.jpg",
+  "largeur": 757,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/physique/6e/les-sources-d-energie-1.webp",
+  "cible": "physique/6e/les-sources-d-energie",
+  "titre": "Le parc éolien de Middelgrunden",
+  "auteur": "Photographie : Kim Hansen",
+  "date": "2009",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Middelgrunden_wind_farm_2009-07-01_edit_filtered.jpg",
+  "largeur": 960,
+  "hauteur": 699
+ },
+ {
+  "src": "/documents/physique/6e/signaux-et-informations-1.webp",
+  "cible": "physique/6e/signaux-et-informations",
+  "titre": "Le télégraphe de Chappe",
+  "auteur": "Auteur inconnu",
+  "date": "XIXe siècle",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Chappe_semaphore.jpg",
+  "largeur": 500,
+  "hauteur": 679
+ },
+ {
   "src": "/documents/physique/ens-scientifique-premiere/le-rayonnement-solaire-1.webp",
   "cible": "physique/ens-scientifique-premiere/le-rayonnement-solaire",
   "titre": "Le Soleil vu par le satellite SDO",
@@ -814,6 +886,30 @@
   "source": "https://commons.wikimedia.org/wiki/File:Mendeleev%27s_periodic_table_(1869_year).jpg",
   "largeur": 619,
   "hauteur": 784
+ },
+ {
+  "src": "/documents/physique/premiere/statique-des-fluides-1.webp",
+  "cible": "physique/premiere/statique-des-fluides",
+  "titre": "L'expérience du Puy de Dôme",
+  "auteur": "Yan Dargent, pour Louis Figuier",
+  "date": "1867",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Florin_P%C3%A9rier_measuring_the_mercury_level_in_a_Torricelli_barometer_near_the_top_of_the_Puy_de_D%C3%B4me.jpg",
+  "largeur": 500,
+  "hauteur": 363
+ },
+ {
+  "src": "/documents/physique/seconde/l-atome-1.webp",
+  "cible": "physique/seconde/l-atome",
+  "titre": "Ernest Rutherford",
+  "auteur": "Bain News Service (restauration : Bammesk)",
+  "date": "vers 1920",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Sir_Ernest_Rutherford_LCCN2014716719_-_restoration1.jpg",
+  "largeur": 741,
+  "hauteur": 1000
  },
  {
   "src": "/documents/physique/terminale/decroissance-radioactive-1.webp",
@@ -852,6 +948,18 @@
   "hauteur": 639
  },
  {
+  "src": "/documents/physique/terminale/mouvement-dans-un-champ-uniforme-1.webp",
+  "cible": "physique/terminale/mouvement-dans-un-champ-uniforme",
+  "titre": "Une balle qui rebondit",
+  "auteur": "Photographie : Michael Maggs, retouche Richard Bartz",
+  "date": "2007",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bouncing_ball_strobe_edit.jpg",
+  "largeur": 960,
+  "hauteur": 618
+ },
+ {
   "src": "/documents/physique/terminale/mouvement-et-newton-1.webp",
   "cible": "physique/terminale/mouvement-et-newton",
   "titre": "Page de titre des Principia de Newton, 1687",
@@ -874,6 +982,42 @@
   "source": "https://commons.wikimedia.org/wiki/File:Volta_battery,_1800-1824_-_Museu_da_Ci%C3%AAncia_da_Universidade_de_Coimbra_-_University_of_Coimbra_-_Coimbra,_Portugal_-_DSC09067.jpg",
   "largeur": 667,
   "hauteur": 1000
+ },
+ {
+  "src": "/documents/physique/terminale/planetes-et-satellites-1.webp",
+  "cible": "physique/terminale/planetes-et-satellites",
+  "titre": "La Station spatiale internationale",
+  "auteur": "NASA",
+  "date": "2011",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:STS-135_final_flyaround_of_ISS_1.jpg",
+  "largeur": 960,
+  "hauteur": 639
+ },
+ {
+  "src": "/documents/physique/terminale/synthese-organique-1.webp",
+  "cible": "physique/terminale/synthese-organique",
+  "titre": "Friedrich Wöhler",
+  "auteur": "Rudolph Hoffmann",
+  "date": "1856",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Friedrich_W%C3%B6hler_Litho.jpg",
+  "largeur": 500,
+  "hauteur": 561
+ },
+ {
+  "src": "/documents/physique/terminale/thermodynamique-1.webp",
+  "cible": "physique/terminale/thermodynamique",
+  "titre": "Une machine à vapeur de Watt",
+  "auteur": "Photographie : Nicolás Pérez",
+  "date": "2004",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Maquina_vapor_Watt_ETSIIM.jpg",
+  "largeur": 960,
+  "hauteur": 712
  },
  {
   "src": "/documents/svt/3e/evolution-des-especes-1.webp",

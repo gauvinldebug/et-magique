@@ -96,6 +96,17 @@ Pourquoi trouve-t-on une résistance devant chaque DEL d'un montage ? Une DEL su
 
 Plus la résistance est grande, plus l'intensité est faible pour une même tension. On peut le voir directement dans la loi : $I = \dfrac{U}{R}$.
 
+## Document : Georg Simon Ohm
+
+<figure class="document">
+<a href="/documents/physique/4e/la-loi-d-ohm-1.webp"><img src="/documents/physique/4e/la-loi-d-ohm-1.webp" width="777" height="1000" alt="Portrait en noir et blanc d&#x27;un homme aux cheveux bouclés, en habit sombre, une médaille au cou" loading="lazy" decoding="async"></a>
+<figcaption><strong>Georg Simon Ohm (1789-1854).</strong> <span class="credit">Auteur inconnu. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Georg_Simon_Ohm3.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : Georg Simon Ohm est un professeur de physique allemand. En 1827, il publie les résultats de ses expériences : en changeant la longueur et la matière des fils dans un circuit, il mesure comment le courant varie. Il trouve que, pour un même fil, le courant est proportionnel à la tension.
+
+**Ce qu'il faut comprendre** : c'est la loi qui porte son nom, U = R × I. Elle a d'abord été mal reçue, certains savants la jugeant trop simple pour être vraie. Ohm a mis des années à être reconnu. Aujourd'hui, l'unité de résistance, l'**ohm** (Ω), porte son nom.
+
 ## Exemple guidé
 
 On veut alimenter une LED rouge avec une pile de 9 V. La LED supporte 2 V à ses bornes et un courant de 20 mA. Quelle résistance mettre en série ?

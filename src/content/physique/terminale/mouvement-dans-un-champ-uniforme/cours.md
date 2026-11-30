@@ -85,6 +85,17 @@ Partant du repos, un électron accéléré sous une tension de quelques milliers
 
 En chute libre, la seule force est le poids, force conservative : l'énergie mécanique $E_m = \frac{1}{2}mv^2 + mgy$ se conserve. On retrouve ainsi une vitesse sans passer par les équations horaires.
 
+## Document : une chronophotographie
+
+<figure class="document">
+<a href="/documents/physique/terminale/mouvement-dans-un-champ-uniforme-1.webp"><img src="/documents/physique/terminale/mouvement-dans-un-champ-uniforme-1.webp" width="960" height="618" alt="Chronophotographie d&#x27;une balle de basket qui rebondit : les positions successives de la balle dessinent deux arches de plus en plus basses sur fond noir" loading="lazy" decoding="async"></a>
+<figcaption><strong>Une balle qui rebondit, photographiée à intervalles de temps réguliers.</strong> <span class="credit">Photographie : Michael Maggs, retouche Richard Bartz. <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="license noopener">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Bouncing_ball_strobe_edit.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : l'appareil photo a enregistré la balle plusieurs fois par seconde, à intervalles réguliers. Entre deux rebonds, les positions forment une **parabole**. En haut de l'arche, les images sont serrées : la balle va lentement. En bas, elles sont espacées : elle va vite. La deuxième arche est plus basse que la première.
+
+**Ce qu'il faut comprendre** : entre deux rebonds, la balle est en chute libre dans le champ de pesanteur uniforme. Horizontalement, aucune force n'agit, donc l'écart horizontal entre deux images reste à peu près le même. Verticalement, le poids accélère la balle vers le bas. La combinaison des deux donne la parabole. À chaque rebond, la balle perd de l'énergie mécanique, transformée en chaleur et en son : elle remonte moins haut.
+
 ## Exemple guidé
 
 Un ballon est lancé depuis 2,0 m de haut, à $v_0 = 10\ \mathrm{m/s}$, avec un angle de $45°$. On néglige l'air. Établis les équations horaires et la hauteur maximale.

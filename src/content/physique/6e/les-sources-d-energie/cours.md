@@ -101,6 +101,17 @@ L'énergie ne se crée pas et ne se détruit pas : elle **change de forme**. Qua
 
 Remonte n'importe quelle source : le bois vient d'arbres qui ont poussé grâce à la lumière du Soleil ; le pétrole et le charbon viennent d'êtres vivants enfouis il y a des millions d'années ; le vent naît des différences de température que le Soleil crée dans l'air ; la pluie qui remplit les barrages vient de l'eau évaporée par le Soleil. Seules quelques sources, comme l'uranium des centrales nucléaires ou la chaleur interne de la Terre, n'en dépendent pas.
 
+## Document : un parc éolien en mer
+
+<figure class="document">
+<a href="/documents/physique/6e/les-sources-d-energie-1.webp"><img src="/documents/physique/6e/les-sources-d-energie-1.webp" width="960" height="699" alt="Une rangée d&#x27;éoliennes blanches plantées dans la mer, qui s&#x27;éloigne vers l&#x27;horizon" loading="lazy" decoding="async"></a>
+<figcaption><strong>Le parc éolien de Middelgrunden, au large de Copenhague, au Danemark.</strong> <span class="credit">Photographie : Kim Hansen. <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="license noopener">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Middelgrunden_wind_farm_2009-07-01_edit_filtered.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : une vingtaine d'éoliennes sont installées en mer, sur un haut-fond, en arc de cercle. Le vent fait tourner leurs pales. En mer, le vent souffle plus fort et plus régulièrement que sur terre.
+
+**Ce qu'il faut comprendre** : le vent est une source d'énergie **renouvelable** : il ne s'épuise pas, car il est sans cesse produit par le Soleil qui chauffe l'air de façon inégale. L'éolienne convertit l'énergie de mouvement du vent en énergie électrique. Mais elle ne produit que quand il y a du vent : il faut donc d'autres sources pour prendre le relais.
+
 ## Exemple guidé
 
 Pour chaque objet, trouve la source d'énergie et la forme d'énergie utile.

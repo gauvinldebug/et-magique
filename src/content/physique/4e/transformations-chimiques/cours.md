@@ -86,6 +86,17 @@ $$
 m(\text{réactifs consommés}) = m(\text{produits formés})
 $$
 
+## Document : Lavoisier dans son laboratoire
+
+<figure class="document">
+<a href="/documents/physique/4e/transformations-chimiques-1.webp"><img src="/documents/physique/4e/transformations-chimiques-1.webp" width="757" height="1000" alt="Tableau : un homme en habit noir assis à une table couverte d&#x27;un tissu rouge, la plume à la main, et sa femme en robe blanche appuyée sur son épaule ; sur la table et au sol, des instruments de chimie en verre et en laiton" loading="lazy" decoding="async"></a>
+<figcaption><strong>Antoine Laurent Lavoisier et Marie-Anne Paulze, par Jacques-Louis David, 1788.</strong> Metropolitan Museum of Art, New York. <span class="credit">Jacques-Louis David, Metropolitan Museum of Art. <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="license noopener">CC0</a>, <a href="https://commons.wikimedia.org/wiki/File:Antoine-Laurent_Lavoisier_(1743%E2%80%931794)_and_His_Wife_(Marie-Anne-Pierrette_Paulze,_1758%E2%80%931836)_MET_DT1992.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : le grand peintre David représente le chimiste Lavoisier en train d'écrire, entouré de ses instruments : un gazomètre en verre, un ballon au sol, des tubes et des récipients. Sa femme, Marie-Anne Paulze, n'est pas là pour décorer : elle travaille avec lui, traduit des articles scientifiques anglais et dessine les gravures de ses appareils. Elle avait d'ailleurs pris des leçons de dessin avec David.
+
+**Ce qu'il faut comprendre** : Lavoisier fait ses transformations chimiques dans des récipients fermés et pèse tout, avant et après, avec des balances très précises. Il montre que la masse totale ne change pas : les atomes se réarrangent, mais aucun ne disparaît et aucun n'apparaît. On résume son idée par la formule « rien ne se perd, rien ne se crée, tout se transforme ». Il est guillotiné en 1794, sous la Terreur, parce qu'il avait été collecteur d'impôts.
+
 ## Exemple guidé
 
 On brûle 12 g de carbone dans du dioxygène. On obtient 44 g de dioxyde de carbone. Quelle masse de dioxygène a été consommée ?

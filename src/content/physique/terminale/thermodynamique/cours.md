@@ -103,6 +103,17 @@ $$
 
 Le café refroidit vite au début, puis de plus en plus lentement, et sa température tend vers celle de la pièce. On retrouve l'exponentielle de la [cinétique](/physique/terminale/cinetique-chimique/cours/) et de la [radioactivité](/physique/terminale/decroissance-radioactive/cours/).
 
+## Document : la machine à vapeur
+
+<figure class="document">
+<a href="/documents/physique/terminale/thermodynamique-1.webp"><img src="/documents/physique/terminale/thermodynamique-1.webp" width="960" height="712" alt="Grande machine à vapeur peinte en vert, avec un lourd volant, un balancier et des cylindres, exposée dans le hall d&#x27;une école" loading="lazy" decoding="async"></a>
+<figcaption><strong>Une machine à vapeur du type de James Watt.</strong> Exposée à l'École d'ingénieurs industriels de Madrid. <span class="credit">Photographie : Nicolás Pérez. <a href="http://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="license noopener">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Maquina_vapor_Watt_ETSIIM.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : dans une machine à vapeur, on chauffe de l'eau en brûlant du charbon. La vapeur pousse un piston dans un cylindre. Le mouvement du piston est transmis à un balancier, puis au grand volant, qui fait tourner des machines. À la fin du XVIIIe siècle, James Watt améliore beaucoup ces machines en refroidissant la vapeur dans un récipient séparé, le condenseur.
+
+**Ce qu'il faut comprendre** : la machine reçoit de l'énergie sous forme de **transfert thermique** et en restitue une partie sous forme de **travail**. Le premier principe de la thermodynamique fait le bilan : ΔU = W + Q. Mais une grande partie de la chaleur repart vers l'extérieur sans être convertie : le rendement des premières machines ne dépassait pas quelques pour cent. C'est en cherchant à comprendre cette limite que la thermodynamique est née, au XIXe siècle.
+
 ## Exemple guidé
 
 Un mur de $10\ \mathrm{m^2}$ sépare une pièce à 20 °C de l'extérieur à 0 °C. Compare le flux thermique à travers 20 cm de béton ($\lambda = 1{,}75\ \mathrm{W \cdot m^{-1} \cdot K^{-1}}$) et à travers 10 cm de polystyrène ($\lambda = 0{,}040$).

@@ -97,6 +97,17 @@ Comme un atome est invisible, on le représente par une **boule** de couleur con
 
 Les tailles et les couleurs ne sont pas réelles : un atome n'a pas de couleur, c'est un code pour lire le modèle.
 
+## Document : les symboles de Dalton
+
+<figure class="document">
+<a href="/documents/physique/4e/atomes-et-molecules-1.webp"><img src="/documents/physique/4e/atomes-et-molecules-1.webp" width="500" height="630" alt="Planche ancienne : des petits cercles marqués de points, de traits ou de lettres, numérotés, avec la liste des éléments correspondants (oxygène, hydrogène, azote, carbone…)" loading="lazy" decoding="async"></a>
+<figcaption><strong>Les symboles des éléments selon John Dalton, 1808.</strong> Planche de son livre *A New System of Chemical Philosophy*. <span class="credit">John Dalton (numérisation : Jaghrongle). <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="license noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:John_Dalton%27s_symbols_for_the_elements..jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : le chimiste anglais John Dalton dessine chaque élément par un petit cercle différent : un cercle vide pour l'oxygène, un cercle avec un point pour l'hydrogène, un cercle noir pour le carbone. Chaque cercle représente **un atome**. Pour représenter une molécule, il accole plusieurs cercles.
+
+**Ce qu'il faut comprendre** : Dalton est le premier à défendre, avec des mesures, l'idée que chaque élément est fait d'atomes identiques entre eux, avec leur propre masse, et que les corps composés sont des assemblages d'atomes en proportions fixes. Il se trompe sur certains détails : pour lui, l'eau était faite d'un atome d'hydrogène et d'un atome d'oxygène. Ses cercles ont vite été remplacés par des lettres, proposées par Berzelius, qui sont les symboles que tu utilises aujourd'hui : O, H, C.
+
 ## Exemple guidé
 
 Dans un modèle moléculaire, les boules noires représentent le carbone, les blanches l'hydrogène et les rouges l'oxygène. Une molécule d'éthanol compte 2 boules noires, 6 blanches et 1 rouge.

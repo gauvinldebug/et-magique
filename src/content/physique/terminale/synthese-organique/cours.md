@@ -90,6 +90,17 @@ Une synthèse réelle enchaîne souvent plusieurs étapes. Quand une étape risq
 
 Chaque étape a son rendement : le rendement global est le **produit** des rendements. Trois étapes à 80 % donnent $0{,}8^3 \approx 51\ \%$. Une bonne stratégie limite le nombre d'étapes, les solvants toxiques et les déchets : c'est la chimie dite **écoresponsable**.
 
+## Document : la synthèse de l'urée
+
+<figure class="document">
+<a href="/documents/physique/terminale/synthese-organique-1.webp"><img src="/documents/physique/terminale/synthese-organique-1.webp" width="500" height="561" alt="Lithographie : portrait d&#x27;un homme aux cheveux bouclés et aux favoris, en habit sombre avec un foulard noué" loading="lazy" decoding="async"></a>
+<figcaption><strong>Friedrich Wöhler (1800-1882).</strong> Lithographie de Rudolph Hoffmann, 1856. <span class="credit">Rudolph Hoffmann. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Friedrich_W%C3%B6hler_Litho.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : en 1828, le chimiste allemand Friedrich Wöhler chauffe du cyanate d'ammonium, une substance minérale. Il obtient des cristaux d'**urée**, une molécule que l'on ne connaissait jusque-là que dans l'urine des animaux.
+
+**Ce qu'il faut comprendre** : à l'époque, beaucoup de chimistes pensaient que les molécules du vivant ne pouvaient être fabriquées que par des êtres vivants, grâce à une « force vitale ». Wöhler montre qu'on peut synthétiser une molécule organique au laboratoire, à partir de produits non vivants. Cette idée a mis du temps à s'imposer, mais elle ouvre la voie à la chimie de synthèse : médicaments, plastiques, colorants.
+
 ## Exemple guidé
 
 On synthétise l'arôme de banane (éthanoate de 3-méthylbutyle, $M = 130\ \mathrm{g/mol}$) à partir de 0,10 mol d'alcool et d'un excès d'acide éthanoïque. On récupère 9,1 g d'ester. Calcule le rendement, puis propose deux moyens de l'améliorer.
