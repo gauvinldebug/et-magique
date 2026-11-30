@@ -38,3 +38,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Elles communiquent un message fixe, sans dialogue ni combinaison libre : ce n''est pas un langage.</mark>'
+- titre: Des étiquettes sur les choses
+  difficulte: 3
+  type: bac
+  enonce: |
+    Bergson écrit dans Le Rire (1900) : « nous nous bornons le plus souvent à lire des étiquettes collées sur les choses ». Expliquer cette critique du langage.
+  indice: Le mot « arbre » dit-il ce que cet arbre a d'unique ?
+  etapes:
+  - type: init
+    titre: Le mot général
+    texte: Les mots désignent des catégories utiles à l'action. Ils retiennent ce qui est commun et laissent tomber ce qui est singulier.
+  - type: her
+    titre: La conséquence
+    texte: 'Nous ne voyons plus les choses ni même nos sentiments dans leur nuance : l''amour, la haine ont un nom commun pour des vécus tous différents.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le langage simplifie le réel</mark> ; pour Bergson, l'artiste nous apprend à voir ce que les mots cachent.
+- titre: Penser dans les mots
+  difficulte: 3
+  type: bac
+  enonce: |
+    Hegel affirme que « c'est dans les mots que nous pensons » (Encyclopédie). Expliquer contre l'idée d'une pensée « ineffable ».
+  indice: Une pensée qu'on ne peut pas dire est-elle claire ?
+  etapes:
+  - type: init
+    titre: La thèse
+    texte: 'La pensée ne précède pas les mots comme un objet tout fait : elle se forme en se disant.'
+  - type: her
+    titre: L'ineffable
+    texte: Ce qu'on croit trop profond pour être dit n'est souvent qu'une pensée confuse, pas encore élaborée.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Pour Hegel, penser et parler vont ensemble</mark> : chercher ses mots, c''est préciser sa pensée.'

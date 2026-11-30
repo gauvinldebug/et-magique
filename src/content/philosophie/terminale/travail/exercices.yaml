@@ -51,3 +51,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Libérés du travail pénible, encore faut-il savoir quoi faire de ce temps : œuvrer, agir, penser.</mark>'
+- titre: Le travail aliéné
+  difficulte: 3
+  type: bac
+  enonce: |
+    Marx écrit que l'ouvrier « ne se sent lui-même qu'en dehors du travail » (Manuscrits de 1844). Pourquoi le travail devient-il aliéné ?
+  indice: À qui appartiennent le produit et l'organisation du travail ?
+  etapes:
+  - type: init
+    titre: L'aliénation
+    texte: Le produit ne lui appartient pas ; il ne décide ni du rythme ni de la manière de travailler. Le travail est un simple moyen de survivre.
+  - type: her
+    titre: La perte
+    texte: Le travail, qui devrait exprimer ses capacités, le rend étranger à lui-même.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le travail aliéné dépossède le travailleur de son activité</mark> ; ce n'est pas le travail en soi que Marx critique, mais ses conditions.

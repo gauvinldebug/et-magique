@@ -38,3 +38,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Spinoza nie le libre arbitre : la liberté est la connaissance des causes qui nous déterminent.</mark>'
+- titre: Condamné à être libre
+  difficulte: 3
+  type: bac
+  enonce: |
+    Sartre écrit : « l'homme est condamné à être libre » (L'existentialisme est un humanisme, 1946). Pourquoi « condamné » ?
+  indice: Peut-on choisir de ne pas choisir ?
+  etapes:
+  - type: init
+    titre: Liberté
+    texte: 'L''homme n''a pas de nature fixée à l''avance : il se fait par ses choix (« l''existence précède l''essence »).'
+  - type: her
+    titre: Condamnation
+    texte: 'On ne peut pas refuser cette liberté : ne pas choisir est encore un choix. Et l''on est responsable de ce qu''on fait.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La liberté est une charge autant qu''un pouvoir</mark> : impossible de s''en défaire ni de rejeter la faute sur sa nature.'
+- titre: Obéir à la loi qu'on s'est prescrite
+  difficulte: 3
+  type: bac
+  enonce: |
+    Rousseau écrit : « l'obéissance à la loi qu'on s'est prescrite est liberté » (Du contrat social, I, 8). Comment peut-on être libre en obéissant ?
+  indice: Qui fait la loi dans le contrat social ?
+  etapes:
+  - type: init
+    titre: Le paradoxe
+    texte: Obéir semble s'opposer à la liberté, comprise comme faire ce qu'on veut.
+  - type: her
+    titre: La solution
+    texte: Si le peuple fait lui-même la loi, obéir à la loi, c'est obéir à sa propre volonté. Suivre ses seuls désirs, c'est au contraire être esclave de ses pulsions.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La liberté civile et morale est l''autonomie : se donner à soi-même sa loi.</mark>'

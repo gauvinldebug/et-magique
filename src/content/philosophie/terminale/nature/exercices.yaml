@@ -51,3 +51,22 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Le naturel n''est pas une norme : la médecine combat des maladies parfaitement naturelles.</mark>'
+- titre: Maîtres et possesseurs
+  difficulte: 3
+  type: bac
+  enonce: |
+    Descartes écrit que la science peut nous rendre « comme maîtres et possesseurs de la nature » (Discours de la méthode, VI, 1637). Expliquer, puis discuter.
+  indice: Note le mot « comme ».
+  etapes:
+  - type: init
+    titre: L'idée
+    texte: La science moderne permet d'agir sur la nature, par la technique et la médecine, au service de la vie humaine.
+  - type: her
+    titre: Le « comme »
+    texte: 'L''homme n''est pas vraiment le propriétaire de la nature, seul Dieu l''est pour Descartes : la maîtrise reste limitée.'
+  - type: her
+    titre: Discussion
+    texte: La crise écologique montre les dangers d'une domination sans limite (Jonas).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le projet cartésien a libéré l'homme de nombreux maux, mais il appelle aujourd'hui une responsabilité.</mark>

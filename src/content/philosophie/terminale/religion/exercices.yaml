@@ -51,3 +51,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Freud explique pourquoi on croit ; il ne démontre pas que ce qu''on croit est faux.</mark>'
+- titre: L'opium du peuple
+  difficulte: 3
+  type: bac
+  enonce: |
+    Marx écrit que la religion est « l'opium du peuple » (1844). Expliquer, en lisant aussi la phrase qui précède : elle est « le soupir de la créature opprimée ».
+  indice: Un opium soulage la douleur sans la guérir.
+  etapes:
+  - type: init
+    titre: Le soupir
+    texte: 'La religion exprime une vraie détresse : celle des hommes malheureux dans leur condition sociale.'
+  - type: her
+    titre: L'opium
+    texte: Elle console en promettant un autre monde, mais détourne de transformer ce monde-ci.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Pour Marx, la religion est à la fois plainte et illusion</mark> : il faut changer les conditions qui la rendent nécessaire.'

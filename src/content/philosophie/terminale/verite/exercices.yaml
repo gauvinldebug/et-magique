@@ -38,3 +38,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Le relativisme radical se contredit : il affirme absolument qu''il n''y a pas d''absolu.</mark>'
+- titre: L'allégorie de la caverne
+  difficulte: 3
+  type: bac
+  enonce: |
+    Dans La République (livre VII), Platon imagine des prisonniers enchaînés qui prennent des ombres pour la réalité. Expliquer ce que représente la sortie de la caverne.
+  indice: Que ressent le prisonnier libéré face à la lumière ?
+  etapes:
+  - type: init
+    titre: La caverne
+    texte: Les ombres sont les opinions et les apparences sensibles.
+  - type: her
+    titre: La sortie
+    texte: 'Le prisonnier libéré est d''abord ébloui et souffre : accéder à la vérité est difficile et douloureux. Dehors, il voit les choses vraies, puis le Soleil, image du Bien.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La sortie figure l''éducation philosophique</mark> : passer de l''opinion à la vérité demande un effort et un guide.'
+- titre: Vérités de raison et de fait
+  difficulte: 2
+  type: bac
+  enonce: |
+    Leibniz distingue les vérités de raison (nécessaires) et les vérités de fait (contingentes). Classer : a) $2 + 2 = 4$ ; b) Paris est la capitale de la France ; c) un triangle a trois côtés ; d) il pleut aujourd'hui.
+  indice: Le contraire d'une vérité de raison est contradictoire.
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Vérités de raison : a et c. Vérités de fait : b et d.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les vérités de raison se démontrent ; les vérités de fait se constatent et auraient pu être autres.</mark>

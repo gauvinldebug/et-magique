@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le cogito prouve seulement que je suis une chose qui pense.</mark>
+- titre: La conscience est mémoire
+  difficulte: 3
+  type: bac
+  enonce: |
+    Bergson écrit : « Conscience signifie d'abord mémoire » (L'Énergie spirituelle, 1919). Expliquer avec un exemple.
+  indice: Pour comprendre une phrase, que dois-tu garder en tête ?
+  etapes:
+  - type: init
+    titre: L'exemple
+    texte: Pour entendre une mélodie, il faut retenir les notes passées et anticiper les suivantes. Sans cela, on n'entendrait que des sons isolés.
+  - type: her
+    titre: L'idée
+    texte: 'La conscience relie passé, présent et avenir. Une conscience qui ne retiendrait rien renaîtrait à chaque instant : elle serait comme inconsciente.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Être conscient, c''est retenir le passé et anticiper l''avenir</mark> : la conscience est durée, pas un instant isolé.'
+- titre: Psychologique ou morale
+  difficulte: 1
+  type: application
+  enonce: |
+    Dans chaque phrase, le mot « conscience » est-il psychologique ou moral ? a) Il a perdu conscience après le choc. b) Elle a mauvaise conscience d'avoir menti. c) Prendre conscience d'un danger. d) Un objecteur de conscience.
+  indice: La conscience morale juge le bien et le mal.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) psychologique ; b) morale ; c) psychologique ; d) morale.</mark> La conscience psychologique sait ce qui se passe ; la conscience morale juge ce qu'on fait.

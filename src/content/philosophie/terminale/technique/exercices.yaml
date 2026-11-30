@@ -38,3 +38,38 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Descartes écrit « comme maîtres et possesseurs » : l''homme n''est pas Dieu, sa maîtrise reste relative.</mark>'
+- titre: Le principe responsabilité
+  difficulte: 3
+  type: bac
+  enonce: |
+    Hans Jonas propose : « Agis de façon que les effets de ton action soient compatibles avec la permanence d'une vie authentiquement humaine sur terre » (Le Principe responsabilité, 1979). Pourquoi la technique moderne exige-t-elle cette nouvelle morale ?
+  indice: Les effets de nos actions techniques sont-ils limités dans l'espace et le temps ?
+  etapes:
+  - type: init
+    titre: Le nouveau
+    texte: La technique moderne agit à l'échelle de la planète et des générations futures (nucléaire, climat).
+  - type: her
+    titre: La morale
+    texte: Les morales anciennes portaient sur le prochain et le présent. Il faut désormais penser aux conséquences lointaines.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le pouvoir technique accru exige une responsabilité accrue</mark>, envers ceux qui ne sont pas encore nés.
+- titre: Le mythe de Prométhée
+  difficulte: 3
+  type: bac
+  enonce: |
+    Dans le Protagoras de Platon, Épiméthée distribue toutes les qualités aux animaux et oublie l'homme. Prométhée vole alors le feu et les arts. Que dit ce mythe de la technique ?
+  indice: L'homme naît-il armé ?
+  etapes:
+  - type: init
+    titre: Le manque
+    texte: 'L''homme est nu, sans griffes ni fourrure : il est le plus démuni des animaux.'
+  - type: her
+    titre: La compensation
+    texte: 'La technique compense ce manque : l''homme doit tout inventer.'
+  - type: her
+    titre: La suite
+    texte: 'Zeus doit encore donner la justice et la pudeur : la technique seule ne suffit pas à vivre ensemble.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La technique est la nature propre de l'homme, mais elle ne fait pas la politique.</mark>

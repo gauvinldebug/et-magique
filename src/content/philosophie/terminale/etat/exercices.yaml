@@ -38,3 +38,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le gouvernement change ; l'État (institutions, territoire, lois) demeure.</mark>
+- titre: Le monopole de la violence
+  difficulte: 3
+  type: bac
+  enonce: |
+    Max Weber définit l'État comme la communauté qui revendique avec succès « le monopole de la violence physique légitime » (Le Savant et le politique, 1919). Expliquer chaque terme.
+  indice: Pourquoi « monopole » et pourquoi « légitime » ?
+  etapes:
+  - type: calcul
+    titre: Monopole
+    texte: Seul l'État peut employer la force (police, armée). La vengeance privée est interdite.
+  - type: calcul
+    titre: Légitime
+    texte: Cette violence est acceptée comme juste parce qu'elle est encadrée par le droit.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'État se définit par un moyen propre, la force, mais une force reconnue et soumise au droit.</mark>
+- titre: La force et le droit
+  difficulte: 3
+  type: bac
+  enonce: |
+    Rousseau écrit : « Le plus fort n'est jamais assez fort pour être toujours le maître, s'il ne transforme sa force en droit et l'obéissance en devoir » (Du contrat social, I, 3). Expliquer.
+  indice: Que se passe-t-il quand le plus fort faiblit ?
+  etapes:
+  - type: init
+    titre: La faiblesse de la force
+    texte: 'La force ne dure pas : quand un autre devient plus fort, on lui obéit à son tour. Céder à la force est une nécessité, pas un devoir.'
+  - type: her
+    titre: Le besoin de droit
+    texte: Pour durer, un pouvoir doit être reconnu comme légitime.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>« Le droit du plus fort » n''est pas un droit</mark> : seul un pouvoir fondé sur une convention, le contrat social, oblige vraiment.'

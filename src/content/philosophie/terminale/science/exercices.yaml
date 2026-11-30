@@ -38,3 +38,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Un seul cygne noir suffit à réfuter la thèse (il en existe en Australie).</mark>
+- titre: Tout est construit
+  difficulte: 3
+  type: bac
+  enonce: |
+    Bachelard écrit : « Rien ne va de soi. Rien n'est donné. Tout est construit » (La Formation de l'esprit scientifique, 1938). Expliquer.
+  indice: Le fait scientifique est-il une simple observation ?
+  etapes:
+  - type: init
+    titre: Contre l'évidence
+    texte: 'L''observation spontanée trompe : le Soleil semble tourner autour de la Terre. La science doit rompre avec l''opinion.'
+  - type: her
+    titre: La construction
+    texte: Un fait scientifique est produit par des hypothèses, des instruments et des mesures.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La science construit ses objets contre l'évidence immédiate</mark> ; la connaissance commence par la critique de l'opinion.
+- titre: La démarche expérimentale
+  difficulte: 2
+  type: bac
+  enonce: |
+    Claude Bernard (Introduction à l'étude de la médecine expérimentale, 1865) décrit la démarche : observation, hypothèse, expérience, conclusion. Remettre dans l'ordre : a) on vérifie l'idée par une expérience ; b) un fait étonnant est constaté ; c) on accepte ou on rejette l'idée ; d) on imagine une explication.
+  indice: Tout part d'un fait observé.
+  etapes:
+  - type: calcul
+    titre: Ordre
+    texte: b, d, a, c.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Observation, hypothèse, expérience, conclusion</mark> : l''hypothèse est indispensable, mais toujours soumise à l''épreuve des faits.'
