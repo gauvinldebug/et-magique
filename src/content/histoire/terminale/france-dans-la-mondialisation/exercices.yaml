@@ -38,3 +38,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Elle a perdu des emplois industriels, mais reste très attractive, avec des firmes mondiales et un tourisme record : les effets dépendent des territoires.</mark>'
+- titre: Première destination touristique
+  difficulte: 2
+  type: bac
+  enonce: |
+    La France accueille chaque année autour de 100 millions de touristes internationaux. Quels sont ses atouts ? Quelle limite ?
+  indice: Paysages, patrimoine, position.
+  etapes:
+  - type: calcul
+    titre: Atouts
+    texte: Patrimoine, diversité des paysages, position centrale en Europe, réseau de transports.
+  - type: calcul
+    titre: Limite
+    texte: Beaucoup de touristes ne font que passer et dépensent moins que dans d'autres pays.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le tourisme est un atout majeur de l'attractivité française.</mark>
+- titre: La francophonie
+  difficulte: 3
+  type: bac
+  enonce: |
+    Montrer que la francophonie est un outil d'influence pour la France.
+  indice: Langue, culture, diplomatie.
+  etapes:
+  - type: her
+    titre: Analyse
+    texte: La langue française est parlée sur tous les continents ; l'Organisation internationale de la Francophonie réunit de nombreux États. Médias (France 24, TV5Monde) et lycées français diffusent la culture.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La francophonie est un instrument de soft power</mark>, même si le français recule face à l'anglais.

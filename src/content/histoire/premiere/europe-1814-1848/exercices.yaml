@@ -38,3 +38,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le libéral réclame libertés et constitution ; le nationaliste un État pour son peuple. Les deux s'associent souvent sans se confondre.</mark>
+- titre: Le congrès de Vienne
+  difficulte: 2
+  type: bac
+  enonce: |
+    Le congrès de Vienne réunit les vainqueurs de Napoléon en 1814-1815. Quels sont ses objectifs ?
+  indice: Revenir en arrière et empêcher toute nouvelle révolution.
+  etapes:
+  - type: calcul
+    titre: Objectifs
+    texte: Restaurer les monarchies, redessiner la carte de l'Europe au profit des grandes puissances, empêcher un retour des idées révolutionnaires (Metternich).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le congrès organise une Europe des rois</mark>, sans tenir compte des aspirations des peuples.
+- titre: Le printemps des peuples
+  difficulte: 3
+  type: bac
+  enonce: |
+    En 1848, des révolutions éclatent dans une grande partie de l'Europe. Quelles sont leurs causes ?
+  indice: Il y a des causes politiques, nationales et économiques.
+  etapes:
+  - type: calcul
+    titre: Politiques
+    texte: Réclamer des libertés, une constitution, le suffrage.
+  - type: calcul
+    titre: Nationales
+    texte: Des peuples veulent leur unité (Allemands, Italiens) ou leur indépendance (Hongrois).
+  - type: calcul
+    titre: Économiques
+    texte: Mauvaises récoltes et crise de 1846-1847, misère ouvrière.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1848 associe aspirations libérales, nationales et sociales</mark> ; la plupart des mouvements sont réprimés en 1849.

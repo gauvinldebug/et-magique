@@ -38,3 +38,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il est proclamé dans la galerie des Glaces du château de Versailles, le 18 janvier 1871.</mark>
+- titre: Charbon et vapeur
+  difficulte: 2
+  type: bac
+  enonce: |
+    Expliquer le rôle du charbon et de la machine à vapeur dans l'industrialisation du XIXe siècle.
+  indice: Une machine à vapeur a besoin d'un combustible.
+  etapes:
+  - type: her
+    titre: Rôle
+    texte: Le charbon fournit l'énergie de la machine à vapeur, qui actionne les usines, les locomotives et les navires.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le couple charbon-vapeur permet la mécanisation et la révolution des transports</mark> ; les régions minières deviennent des foyers industriels.
+- titre: L'unité italienne
+  difficulte: 3
+  type: bac
+  enonce: |
+    Présenter le rôle de Cavour et de Garibaldi dans l'unité italienne.
+  indice: L'un est un ministre, l'autre un chef de volontaires.
+  etapes:
+  - type: calcul
+    titre: Cavour
+    texte: Ministre du royaume de Piémont-Sardaigne, il s'allie à la France contre l'Autriche (1859).
+  - type: calcul
+    titre: Garibaldi
+    texte: Avec ses « Chemises rouges », il conquiert le royaume des Deux-Siciles (1860).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le royaume d'Italie est proclamé en 1861 ; Rome est rattachée en 1870.</mark>

@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Lagos est une mégapole ; son rôle de commandement mondial reste bien inférieur à celui de Londres ou New York.</mark>
+- titre: Les fonctions de commandement
+  difficulte: 2
+  type: bac
+  enonce: |
+    Le quartier de La Défense accueille les sièges de nombreuses grandes entreprises. Pourquoi parle-t-on de fonctions de commandement ? Que montre cela de Paris ?
+  indice: Où se prennent les décisions ?
+  etapes:
+  - type: init
+    titre: Définition
+    texte: 'Ce sont les activités de direction : sièges sociaux, finance, conseil, pouvoirs politiques.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Paris concentre ces fonctions : c''est une ville mondiale</mark>, qui pèse beaucoup plus que les autres métropoles françaises.'
+- titre: Lyon, métropole régionale
+  difficulte: 3
+  type: bac
+  enonce: |
+    Montrer avec l'exemple de Lyon qu'une métropole régionale exerce des fonctions qui dépassent sa ville.
+  indice: Pense aux transports, à l'université, aux entreprises.
+  etapes:
+  - type: her
+    titre: Fonctions
+    texte: Pôle universitaire et hospitalier, gare TGV et aéroport, sièges d'entreprises, quartier d'affaires de la Part-Dieu.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Lyon polarise un vaste espace régional</mark> et s'insère dans les réseaux européens.

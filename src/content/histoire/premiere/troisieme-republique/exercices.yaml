@@ -38,3 +38,26 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>L'Assemblée de 1871 est monarchiste ; les républicains ne contrôlent les institutions qu'en 1879.</mark>
+- titre: Les lois Ferry
+  difficulte: 2
+  type: bac
+  enonce: |
+    Les lois Ferry (1881-1882) rendent l'école primaire gratuite, obligatoire et laïque. Pourquoi l'école est-elle essentielle pour la République ?
+  indice: Que veut-on former ?
+  etapes:
+  - type: her
+    titre: Objectif
+    texte: Former des citoyens qui savent lire, voter, et attachés à la République ; diffuser une morale laïque.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'école enracine la République dans le pays</mark> ; les instituteurs en sont les « hussards noirs ».
+- titre: Les symboles républicains
+  difficulte: 2
+  type: application
+  enonce: |
+    Associer chaque symbole à sa date d'adoption officielle par la République : a) la Marseillaise hymne national ; b) le 14 juillet fête nationale.
+  indice: Ces deux décisions datent de la fin des années 1870 et du début des années 1880.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) 1879 ; b) 1880.</mark> La République s'appuie sur les souvenirs de la Révolution pour s'enraciner.

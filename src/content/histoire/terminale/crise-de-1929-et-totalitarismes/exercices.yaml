@@ -38,3 +38,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Mussolini est au pouvoir dès 1922 ; c'est Hitler qui profite de la crise.</mark>
+- titre: Le New Deal
+  difficulte: 2
+  type: bac
+  enonce: |
+    À partir de 1933, Roosevelt lance le New Deal. Quelles sont ses grandes mesures ?
+  indice: L'État intervient dans l'économie.
+  etapes:
+  - type: calcul
+    titre: Mesures
+    texte: Grands travaux, aide aux chômeurs, encadrement des banques, Sécurité sociale (1935).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le New Deal rompt avec le libéralisme : l''État fédéral agit pour relancer l''économie.</mark>'
+- titre: Hitler chancelier
+  difficulte: 3
+  type: bac
+  enonce: |
+    Le 30 janvier 1933, Hitler est nommé chancelier. Montrer qu'il arrive au pouvoir légalement, puis qu'il installe rapidement une dictature.
+  indice: Pense aux élections et aux mesures de 1933.
+  etapes:
+  - type: calcul
+    titre: Légalité
+    texte: Le parti nazi est le premier parti au Reichstag ; Hitler est nommé par le président Hindenburg.
+  - type: calcul
+    titre: Dictature
+    texte: Après l'incendie du Reichstag, les libertés sont suspendues ; la loi des pleins pouvoirs (mars 1933) et l'interdiction des autres partis suivent.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Hitler accède au pouvoir légalement, puis détruit la démocratie en quelques mois.</mark>

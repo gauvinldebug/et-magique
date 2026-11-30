@@ -38,3 +38,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Les non-alignés refusent les blocs, et la Chine rompt avec l''URSS : le monde est plus complexe qu''un face-à-face.</mark>'
+- titre: La crise de Cuba
+  difficulte: 2
+  type: bac
+  enonce: |
+    En octobre 1962, les États-Unis découvrent des missiles soviétiques à Cuba. Comment la crise se termine-t-elle ? Quelles conséquences ?
+  indice: Pense au risque nucléaire.
+  etapes:
+  - type: calcul
+    titre: Issue
+    texte: Blocus américain, puis l'URSS retire ses missiles ; les États-Unis s'engagent à ne pas envahir Cuba et retirent discrètement leurs missiles de Turquie.
+  - type: calcul
+    titre: Conséquences
+    texte: 'Installation du « téléphone rouge » en 1963 : début de la détente.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La crise de Cuba est le moment où le monde frôle la guerre nucléaire.</mark>
+- titre: La guerre d'Algérie
+  difficulte: 3
+  type: bac
+  enonce: |
+    La guerre d'Algérie dure de 1954 à 1962. Quelles en sont les grandes étapes ?
+  indice: Début, retour de De Gaulle, indépendance.
+  etapes:
+  - type: calcul
+    titre: Étapes
+    texte: 'Novembre 1954 : attentats du FLN. 1958 : la crise algérienne ramène De Gaulle au pouvoir. Mars 1962 : accords d''Évian. Juillet 1962 : indépendance.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une guerre longue qui fait tomber la IVe République et aboutit à l'indépendance.</mark>
