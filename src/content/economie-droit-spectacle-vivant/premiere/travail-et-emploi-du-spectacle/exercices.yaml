@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Un régime adapté à la réalité du secteur, dont le coût et les règles restent débattus.</mark>
+- titre: Le cachet
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce qu'un cachet et combien d'heures représente-t-il pour l'assurance chômage ?
+  indice: Rémunération à la représentation.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: Rémunération forfaitaire d'un artiste pour une représentation ou une journée de travail.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un cachet compte pour 12 heures dans le calcul des droits.</mark>

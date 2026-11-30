@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Changer le regard sur le corps et accompagner les élèves.</mark>
+- titre: La récupération
+  difficulte: 2
+  type: application
+  enonce: |
+    Après un spectacle à 22 h, propose trois gestes de récupération.
+  indice: Retour au calme, nutrition, sommeil.
+  etapes:
+  - type: methode
+    titre: Gestes
+    texte: Retour au calme et étirements doux ; collation glucides + protéines ; boire ; dormir au plus vite.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Retour au calme, recharge énergétique, hydratation et sommeil.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Thème lié à un personnage.
   revoir: cours
+- question: 'La musique électroacoustique utilise :'
+  choix:
+  - des sons enregistrés ou produits électroniquement
+  - uniquement des instruments anciens
+  - la voix seule
+  - le piano préparé seulement
+  bonne: 0
+  explication: Elle travaille sur le son fixé sur support ou généré.
+  revoir: cours

@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Une analyse structurée par une question, nourrie d'exemples précis.</mark>
+- titre: Le jeu de l'acteur
+  difficulte: 2
+  type: methode
+  enonce: |
+    Donne quatre éléments à observer dans le jeu d'un acteur.
+  indice: Voix, corps, regard, relation.
+  etapes:
+  - type: methode
+    titre: Éléments
+    texte: Voix (volume, débit), corps (posture, gestes), regard (adresse au public ou non), relation aux partenaires.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Voix, corps, regard, relation, toujours reliés à un effet.</mark>

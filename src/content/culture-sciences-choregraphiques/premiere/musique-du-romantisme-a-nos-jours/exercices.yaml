@@ -65,3 +65,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le silence libère la danse de l'obligation de suivre la musique.</mark>
+- titre: Le Sacre en rythme
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce qui rend le rythme du Sacre du printemps (1913) si nouveau ?
+  indice: Pense aux accents et à la régularité.
+  etapes:
+  - type: methode
+    titre: Accents
+    texte: Les accents tombent à des endroits imprévus, la mesure change souvent.
+  - type: methode
+    titre: Effet
+    texte: La pulsation devient brutale et irrégulière, loin de la régularité classique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Des accents déplacés et des mesures changeantes, qui donnent une énergie primitive.</mark>

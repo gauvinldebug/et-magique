@@ -59,3 +59,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>On peut analyser ce qu'un spectacle fait vivre, même s'il ne raconte pas.</mark>
+- titre: Le corps réel
+  difficulte: 2
+  type: application
+  enonce: |
+    En quoi la performance valorise-t-elle le corps réel plutôt que le personnage ?
+  indice: Le performeur joue-t-il un rôle ?
+  etapes:
+  - type: methode
+    titre: Idée
+    texte: Le performeur est lui-même, l'action a lieu vraiment (fatigue, douleur, durée).
+  - type: conc
+    titre: Réponse
+    texte: <mark>On montre une présence réelle, pas une fiction.</mark>

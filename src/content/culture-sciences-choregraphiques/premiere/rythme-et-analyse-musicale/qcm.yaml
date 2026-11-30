@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Danse et musique coexistent sans se caler.
   revoir: cours
+- question: 'Un tempo à 60 battements par minute correspond à :'
+  choix:
+  - soixante temps par seconde
+  - un temps par seconde
+  - deux temps par seconde
+  - un temps toutes les deux secondes
+  bonne: 1
+  explication: 60 temps en 60 secondes.
+  revoir: cours

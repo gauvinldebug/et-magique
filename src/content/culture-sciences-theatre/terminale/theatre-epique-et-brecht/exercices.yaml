@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: '<mark>Le spectateur est ému mais comprend ce qu''elle ne comprend pas : la guerre la détruit.</mark>'
+- titre: Le gestus
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce que le gestus selon Brecht ?
+  indice: Le geste social.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: Un geste ou une attitude qui montre les rapports sociaux entre personnages.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le corps de l'acteur rend visible une relation sociale.</mark>

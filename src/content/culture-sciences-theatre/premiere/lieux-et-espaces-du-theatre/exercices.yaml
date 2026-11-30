@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Changer de lieu, c'est changer la relation entre la scène et la salle.</mark>
+- titre: Le théâtre à l'italienne
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne deux caractéristiques du théâtre à l'italienne.
+  indice: Scène et salle.
+  etapes:
+  - type: methode
+    titre: Traits
+    texte: Scène frontale séparée par un cadre (le cadre de scène) ; salle en fer à cheval avec balcons et loges.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Frontalité et hiérarchie des places.</mark>

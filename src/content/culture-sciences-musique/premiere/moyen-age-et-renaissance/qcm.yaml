@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: À Venise.
   revoir: cours
+- question: 'Josquin des Prés est un compositeur :'
+  choix:
+  - romantique
+  - du XXe siècle
+  - de la Renaissance
+  - baroque
+  bonne: 2
+  explication: Il est l'un des grands maîtres de la polyphonie vers 1500.
+  revoir: cours

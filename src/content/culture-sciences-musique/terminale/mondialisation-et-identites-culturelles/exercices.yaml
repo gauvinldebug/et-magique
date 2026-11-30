@@ -59,3 +59,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>La mondialisation transforme les identités plus qu'elle ne les efface.</mark>
+- titre: World music
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi l'étiquette « world music » est-elle critiquée ?
+  indice: Qui la crée et pour qui ?
+  etapes:
+  - type: methode
+    titre: Critique
+    texte: Elle est inventée par l'industrie occidentale dans les années 1980 et regroupe des musiques très différentes sous une seule case.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle simplifie et place l'Occident au centre.</mark>

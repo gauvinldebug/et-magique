@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>L'arabesque combine extension de hanche, en-dehors et extension de la colonne.</mark>
+- titre: Le grand plié
+  difficulte: 2
+  type: methode
+  enonce: |
+    Dans un grand plié, quelles articulations travaillent et dans quel mouvement ?
+  indice: Regarde la hanche, le genou, la cheville.
+  etapes:
+  - type: methode
+    titre: Articulations
+    texte: 'Hanche : flexion avec rotation externe. Genou : flexion. Cheville : flexion dorsale.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Flexion des trois articulations du membre inférieur, hanches en rotation externe.</mark>

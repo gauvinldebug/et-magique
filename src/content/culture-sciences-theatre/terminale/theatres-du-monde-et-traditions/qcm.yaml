@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: À Moscou.
   revoir: cours
+- question: 'L''opéra de Pékin associe :'
+  choix:
+  - des danses de salon
+  - chant, jeu, acrobatie et combat
+  - seulement le chant
+  - des marionnettes d'ombre
+  bonne: 1
+  explication: Forme codifiée de la Chine.
+  revoir: cours

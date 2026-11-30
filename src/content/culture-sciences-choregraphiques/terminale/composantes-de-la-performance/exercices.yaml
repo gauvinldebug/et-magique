@@ -74,3 +74,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Compléter la technique par l'endurance et l'engagement artistique.</mark>
+- titre: Endurance du danseur
+  difficulte: 2
+  type: application
+  enonce: |
+    Une pièce dure 50 minutes avec peu de pauses. Quelle qualité physique faut-il travailler et comment ?
+  indice: Pense aux filières énergétiques.
+  etapes:
+  - type: methode
+    titre: Qualité
+    texte: L'endurance aérobie, pour récupérer entre les passages intenses.
+  - type: methode
+    titre: Méthode
+    texte: Travail continu ou fractionné long, filages complets.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Développer l'endurance par des efforts longs et des filages entiers.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Chaque choix sert l'intention.
   revoir: cours
+- question: 'Une captation en plan fixe frontal :'
+  choix:
+  - isole un détail du corps
+  - suit un danseur en mouvement
+  - restitue le point de vue d'un spectateur
+  - multiplie les angles
+  bonne: 2
+  explication: Elle respecte la composition globale de l'espace scénique.
+  revoir: cours

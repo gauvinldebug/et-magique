@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Les tours combinent équilibre, regard, perception et contrôle musculaire.</mark>
+- titre: Le spotting
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi les danseurs fixent-ils un point quand ils tournent ?
+  indice: Pense à l'oreille interne et à la vue.
+  etapes:
+  - type: methode
+    titre: Explication
+    texte: Fixer un point puis tourner vite la tête limite la stimulation du vestibule et donne un repère visuel stable.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le regard fixe réduit le vertige et aide à garder l'orientation.</mark>

@@ -59,3 +59,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Chaque choix d'association des arts produit un sens différent.</mark>
+- titre: La chanson chez Brecht
+  difficulte: 2
+  type: application
+  enonce: |
+    Quel rôle jouent les songs dans le théâtre de Brecht ?
+  indice: Ils interrompent l'action.
+  etapes:
+  - type: methode
+    titre: Rôle
+    texte: Ils coupent l'action et commentent la situation, pour faire réfléchir au lieu de faire pleurer.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ils créent la distanciation.</mark>

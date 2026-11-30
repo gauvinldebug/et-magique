@@ -65,3 +65,19 @@ exercices:
   - type: conc
     titre: Paragraphe
     texte: '<mark>La terre, les chutes et la montée sonore transforment l''effort en image : les corps salis rendent visible l''épuisement d''un rituel collectif.</mark>'
+- titre: Décrire avant d'interpréter
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève écrit : « La danseuse est triste. » Que lui manque-t-il ?
+  indice: Une analyse s'appuie sur des éléments observables.
+  etapes:
+  - type: methode
+    titre: Description
+    texte: 'Décrire d''abord : tête baissée, mouvements lents, regard au sol, éclairage froid.'
+  - type: methode
+    titre: Interprétation
+    texte: 'Puis en déduire une impression : ces indices suggèrent la tristesse.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il faut partir des faits visibles (corps, espace, temps, énergie) avant d'interpréter.</mark>

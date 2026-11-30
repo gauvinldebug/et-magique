@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>La danse structure la musique baroque, à la scène comme au concert.</mark>
+- titre: La suite de danses
+  difficulte: 2
+  type: application
+  enonce: |
+    Cite quatre danses d'une suite baroque dans l'ordre habituel.
+  indice: Allemande ouvre souvent la suite.
+  etapes:
+  - type: methode
+    titre: Ordre
+    texte: Allemande, courante, sarabande, gigue.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Allemande, courante, sarabande, gigue : alternance de tempos lents et rapides.</mark>'

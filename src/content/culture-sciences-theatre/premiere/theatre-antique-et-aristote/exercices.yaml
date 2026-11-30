@@ -59,3 +59,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Mettre en scène une tragédie grecque, c'est inventer un équivalent moderne de ses conventions.</mark>
+- titre: Le chœur
+  difficulte: 2
+  type: application
+  enonce: |
+    Quel est le rôle du chœur dans la tragédie grecque ?
+  indice: Entre les personnages et le public.
+  etapes:
+  - type: methode
+    titre: Rôle
+    texte: Il commente l'action, exprime les émotions de la cité, chante et danse entre les épisodes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il fait le lien entre l'action et le public.</mark>

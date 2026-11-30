@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le tableau rend la comparaison systématique, le plan la rend lisible.</mark>
+- titre: Formuler une ressemblance
+  difficulte: 2
+  type: methode
+  enonce: |
+    Rédige une phrase comparant deux versions d'une même chanson par le tempo.
+  indice: Une phrase précise, avec un minutage si possible.
+  etapes:
+  - type: methode
+    titre: Exemple
+    texte: « La version B ralentit nettement le tempo (environ 70 contre 120 à la noire), ce qui rend la chanson plus intime. »
+  - type: conc
+    titre: Réponse
+    texte: <mark>Comparer un paramètre précis et dire l'effet produit.</mark>

@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: '<mark>Deux modèles, deux dépendances : politique d''un côté, donateurs de l''autre.</mark>'
+- titre: Lire un budget
+  difficulte: 2
+  type: application
+  enonce: |
+    Une compagnie a un budget de 200 000 € : 80 000 € de subventions, 100 000 € de ventes de spectacles, 20 000 € de mécénat. Calcule la part des ressources propres.
+  indice: Les ventes sont des ressources propres.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 100 000 / 200 000 = 0,5.
+  - type: conc
+    titre: Réponse
+    texte: <mark>50 % de ressources propres, 40 % de subventions, 10 % de mécénat.</mark>

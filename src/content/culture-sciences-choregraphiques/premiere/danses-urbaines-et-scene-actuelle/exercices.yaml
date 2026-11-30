@@ -71,3 +71,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le métissage enrichit quand il invente une écriture, pas quand il juxtapose.</mark>
+- titre: Battle et pièce de groupe
+  difficulte: 2
+  type: methode
+  enonce: |
+    Compare une battle de breakdance et une pièce hip-hop créée pour un plateau.
+  indice: Pense au public, à la durée, à l'écriture.
+  etapes:
+  - type: methode
+    titre: Battle
+    texte: Face-à-face, improvisation, public en cercle, jugement des pairs.
+  - type: methode
+    titre: Plateau
+    texte: Écriture chorégraphique fixée, frontalité, lumière, scénographie, durée longue.
+  - type: conc
+    titre: Réponse
+    texte: <mark>On passe de la compétition improvisée à une œuvre composée pour être regardée.</mark>

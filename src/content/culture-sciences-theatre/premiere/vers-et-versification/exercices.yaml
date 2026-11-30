@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le vers partagé devient l'arme du combat verbal.</mark>
+- titre: L'hémistiche
+  difficulte: 2
+  type: application
+  enonce: |
+    Où se trouve la césure dans un alexandrin classique ?
+  indice: Deux moitiés.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: 'Après la sixième syllabe : deux hémistiches de six syllabes.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Au milieu, après la 6e syllabe.</mark>

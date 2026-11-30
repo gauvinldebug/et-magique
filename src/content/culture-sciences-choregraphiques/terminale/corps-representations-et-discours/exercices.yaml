@@ -59,3 +59,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>L'œuvre rend visible le regard du spectateur, au risque de l'ambiguïté.</mark>
+- titre: Le corps hors norme
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi faire danser des corps éloignés de la norme du ballet change-t-il le regard du public ?
+  indice: Pense à l'idéal du corps classique.
+  etapes:
+  - type: methode
+    titre: Norme
+    texte: Le ballet a longtemps imposé un corps mince, jeune, valide.
+  - type: methode
+    titre: Effet
+    texte: Montrer d'autres corps interroge cette norme et élargit ce qu'on accepte comme danse.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le spectateur découvre que la danse ne tient pas à un seul type de corps.</mark>

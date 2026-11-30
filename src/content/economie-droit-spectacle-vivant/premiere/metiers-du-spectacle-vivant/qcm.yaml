@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: D'où l'importance du réseau.
   revoir: cours
+- question: 'Le régisseur général :'
+  choix:
+  - vend les billets
+  - joue le rôle principal
+  - coordonne l'ensemble des aspects techniques
+  - écrit la pièce
+  bonne: 2
+  explication: Il fait le lien entre les équipes techniques et artistiques.
+  revoir: cours

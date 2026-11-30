@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Une pièce écrite pour être lue, que la scène doit réinventer.</mark>
+- titre: Le mélange des registres
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi Hugo veut-il mêler grotesque et sublime ?
+  indice: La Préface de Cromwell.
+  etapes:
+  - type: methode
+    titre: Idée
+    texte: La vie mêle le laid et le beau, le rire et les larmes ; le théâtre doit en rendre compte.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour représenter l'homme dans sa totalité, comme Shakespeare.</mark>

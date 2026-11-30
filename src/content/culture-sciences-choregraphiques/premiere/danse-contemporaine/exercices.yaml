@@ -65,3 +65,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>La danse contemporaine questionne ses propres codes, sans renoncer à l'émotion.</mark>
+- titre: Le hasard en question
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Chez Cunningham, utiliser le hasard veut dire improviser sur scène. » Corrige.
+  indice: Le hasard intervient à quel moment ?
+  etapes:
+  - type: methode
+    titre: Distinction
+    texte: Le hasard (dés, pièces) sert pendant la composition pour décider de l'ordre ou de l'orientation des phrases.
+  - type: methode
+    titre: Sur scène
+    texte: Les danseurs exécutent une partition fixée et très travaillée.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le hasard est un outil de composition, pas de l'improvisation.</mark>

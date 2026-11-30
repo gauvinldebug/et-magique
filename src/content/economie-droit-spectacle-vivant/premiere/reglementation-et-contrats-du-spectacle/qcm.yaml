@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Elle donne un avis avant l'ouverture et lors de visites régulières.
   revoir: cours
+- question: 'Un contrat de coréalisation prévoit :'
+  choix:
+  - la vente des droits d'auteur
+  - un partage des recettes entre producteur et lieu
+  - un prix fixe payé par le lieu
+  - un salaire pour le public
+  bonne: 1
+  explication: Chacun prend une part du risque.
+  revoir: cours

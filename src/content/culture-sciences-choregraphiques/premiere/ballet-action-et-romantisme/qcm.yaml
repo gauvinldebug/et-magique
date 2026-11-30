@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Le tutu plateau, court, est plus tardif.
   revoir: cours
+- question: 'Le ballet d''action voulu par Noverre cherche avant tout à :'
+  choix:
+  - multiplier les prouesses techniques
+  - supprimer la musique
+  - imiter la danse de cour
+  - raconter une histoire par le geste expressif
+  bonne: 3
+  explication: Noverre veut que la danse exprime des passions et serve une action dramatique.
+  revoir: cours

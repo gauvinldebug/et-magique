@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Recherche musicale et informatique.
   revoir: cours
+- question: 'Le Sacre du printemps (1913) est de :'
+  choix:
+  - Ravel
+  - Schoenberg
+  - Debussy
+  - Stravinsky
+  bonne: 3
+  explication: Créé par les Ballets russes à Paris.
+  revoir: cours

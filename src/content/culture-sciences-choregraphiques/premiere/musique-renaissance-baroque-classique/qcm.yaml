@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Souvenir de la danse de cour.
   revoir: cours
+- question: 'Le style galant puis classique privilégie :'
+  choix:
+  - la polyphonie très dense
+  - la basse continue obligatoire
+  - l'improvisation libre
+  - une mélodie claire accompagnée
+  bonne: 3
+  explication: Mozart et Haydn cherchent clarté et équilibre.
+  revoir: cours

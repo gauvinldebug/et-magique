@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Cante, toque, baile.
   revoir: cours
+- question: 'La musique de transmission orale :'
+  choix:
+  - n'a pas de règles
+  - est récente
+  - se transmet de maître à élève sans partition
+  - est toujours improvisée
+  bonne: 2
+  explication: La mémoire et l'imitation remplacent l'écrit.
+  revoir: cours

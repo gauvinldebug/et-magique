@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Tanztheater Wuppertal, 1973.
   revoir: cours
+- question: 'Un opéra-comique comporte :'
+  choix:
+  - un seul chanteur
+  - des parties chantées et des dialogues parlés
+  - seulement de la danse
+  - aucune musique
+  bonne: 1
+  explication: Carmen en est un exemple.
+  revoir: cours

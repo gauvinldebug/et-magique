@@ -71,3 +71,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Environ 1 km, 0,1 s ; la vitesse finie du son impose d'aligner les enceintes dans le temps.</mark>
+- titre: L'écho en montagne
+  difficulte: 2
+  type: application
+  enonce: |
+    On entend l'écho de sa voix 2 s après avoir crié. À quelle distance se trouve la paroi ? (son : 340 m/s)
+  indice: Le son fait l'aller et le retour.
+  etapes:
+  - type: calcul
+    titre: Trajet total
+    texte: 340 × 2 = 680 m.
+  - type: calcul
+    titre: Distance
+    texte: 680 / 2 = 340 m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La paroi est à 340 m.</mark>

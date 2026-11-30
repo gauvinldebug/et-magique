@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Ariane Mnouchkine.
   revoir: cours
+- question: 'Le Théâtre du Soleil a créé 1789 en :'
+  choix:
+  - '1945'
+  - '2000'
+  - '1970'
+  - '1789'
+  bonne: 2
+  explication: Spectacle sur la Révolution française.
+  revoir: cours

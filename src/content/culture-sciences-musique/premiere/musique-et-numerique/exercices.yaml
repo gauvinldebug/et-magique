@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Avec Schaeffer, tout son peut devenir musique et l'oreille remplace la partition.</mark>
+- titre: Taille d'un fichier
+  difficulte: 3
+  type: application
+  enonce: |
+    Combien d'octets occupe une seconde de son stéréo en qualité CD (44 100 Hz, 16 bits) ?
+  indice: 16 bits = 2 octets, deux canaux.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 44 100 × 2 octets × 2 canaux = 176 400 octets.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 176 ko par seconde, soit environ 10 Mo par minute.</mark>

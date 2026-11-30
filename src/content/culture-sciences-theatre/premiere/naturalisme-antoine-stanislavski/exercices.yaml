@@ -59,3 +59,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le naturalisme fonde la mise en scène moderne et provoque les avant-gardes qui le contestent.</mark>
+- titre: Le quatrième mur
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce que le quatrième mur ?
+  indice: Entre la scène et la salle.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: 'Un mur imaginaire entre scène et salle : les acteurs jouent comme si le public n''existait pas.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une convention de l'illusion réaliste.</mark>

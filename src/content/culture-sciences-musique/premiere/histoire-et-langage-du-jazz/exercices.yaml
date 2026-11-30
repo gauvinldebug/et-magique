@@ -56,3 +56,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le jazz est aussi une voix des Afro-Américains dans l'histoire des États-Unis.</mark>
+- titre: Swing ou be-bop ?
+  difficulte: 2
+  type: methode
+  enonce: |
+    Compare le swing des grands orchestres et le be-bop.
+  indice: Taille de la formation, tempo, public.
+  etapes:
+  - type: methode
+    titre: Swing
+    texte: Big bands, musique de danse, arrangements écrits.
+  - type: methode
+    titre: Be-bop
+    texte: Petites formations, tempos rapides, harmonie complexe, musique d'écoute.
+  - type: conc
+    titre: Réponse
+    texte: <mark>On passe d'une musique de danse collective à une musique de solistes pour l'écoute.</mark>

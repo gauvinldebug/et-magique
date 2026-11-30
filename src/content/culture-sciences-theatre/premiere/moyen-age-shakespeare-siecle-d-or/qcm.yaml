@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Comme dans l'Antiquité, pas de femmes sur scène.
   revoir: cours
+- question: 'Hamlet est une pièce de :'
+  choix:
+  - Marlowe
+  - Lope de Vega
+  - Shakespeare
+  - Calderón
+  bonne: 2
+  explication: Tragédie écrite vers 1600.
+  revoir: cours

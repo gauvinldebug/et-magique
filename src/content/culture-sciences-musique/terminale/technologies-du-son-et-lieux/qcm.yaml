@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: On perd d'abord les aigus.
   revoir: cours
+- question: 'Le larsen est :'
+  choix:
+  - une salle
+  - un sifflement dû au retour du son des haut-parleurs dans le micro
+  - un effet d'écho volontaire
+  - un type de micro
+  bonne: 1
+  explication: On le limite en plaçant bien micros et enceintes.
+  revoir: cours

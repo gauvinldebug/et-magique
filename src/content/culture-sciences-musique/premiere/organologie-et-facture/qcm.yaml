@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Vis et gommes entre les cordes, 1940.
   revoir: cours
+- question: 'Un luthier fabrique :'
+  choix:
+  - des instruments à cordes
+  - des cuivres
+  - des orgues
+  - des percussions
+  bonne: 0
+  explication: Le facteur fabrique pianos, orgues ou vents.
+  revoir: cours

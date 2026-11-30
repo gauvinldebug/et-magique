@@ -59,3 +59,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>La danse peut s'engager, mais sa force vient de ses choix artistiques, pas d'un devoir.</mark>
+- titre: Danse et migration
+  difficulte: 2
+  type: methode
+  enonce: |
+    Comment une pièce peut-elle parler de migration sans texte ?
+  indice: Trajets, objets, groupe.
+  etapes:
+  - type: methode
+    titre: Moyens
+    texte: Trajectoires dans l'espace, objets (valises), groupe qui se fait et se défait, rythme de marche.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Par l'espace, les objets et les relations entre les corps.</mark>

@@ -74,3 +74,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: '<mark>L''instrument n''est pas un simple outil : ses possibilités orientent l''écriture et les styles.</mark>'
+- titre: Le violon
+  difficulte: 2
+  type: application
+  enonce: |
+    Explique comment le violon produit et amplifie le son.
+  indice: Corde, chevalet, caisse.
+  etapes:
+  - type: methode
+    titre: Production
+    texte: L'archet frotte la corde, qui vibre.
+  - type: methode
+    titre: Amplification
+    texte: Le chevalet transmet la vibration à la table d'harmonie et à la caisse, qui rayonnent le son.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une corde frottée dont la vibration est amplifiée par la caisse.</mark>

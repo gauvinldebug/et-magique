@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Les deux Strauss.
   revoir: cours
+- question: 'John Williams a composé la musique de :'
+  choix:
+  - '2001'
+  - Star Wars
+  - Psychose
+  - Le Bon, la Brute et le Truand
+  bonne: 1
+  explication: Il en écrit les thèmes à partir de 1977.
+  revoir: cours

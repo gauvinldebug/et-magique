@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Chaque génération trouve dans un genre musical sa voix et ses codes.</mark>
+- titre: Couplet et refrain
+  difficulte: 2
+  type: application
+  enonce: |
+    Décris la structure courante d'une chanson pop.
+  indice: Intro, couplet, refrain…
+  etapes:
+  - type: methode
+    titre: Structure
+    texte: Intro, couplet, refrain, couplet, refrain, pont, refrain, fin.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'alternance couplet-refrain, avec un pont qui relance avant le dernier refrain.</mark>

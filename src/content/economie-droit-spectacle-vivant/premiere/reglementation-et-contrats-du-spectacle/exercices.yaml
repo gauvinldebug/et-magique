@@ -77,3 +77,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: '<mark>Artistes, sécurité, assurance et droits d''auteur : quatre obligations même pour un organisateur occasionnel.</mark>'
+- titre: La licence d'entrepreneur
+  difficulte: 2
+  type: application
+  enonce: |
+    Une association organise six concerts par an. Doit-elle déclarer une activité d'entrepreneur de spectacles ?
+  indice: Le seuil des organisateurs occasionnels.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Au-delà de six représentations par an, la déclaration est obligatoire.
+  - type: conc
+    titre: Réponse
+    texte: <mark>À six, elle reste sous le seuil ; à partir de la septième, elle doit se déclarer.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Documentaire en 3D sur Pina Bausch.
   revoir: cours
+- question: 'Une scénographie est :'
+  choix:
+  - le livret
+  - l'organisation de l'espace scénique
+  - la musique d'un spectacle
+  - un type de pas
+  bonne: 1
+  explication: Décor, volumes, circulation des interprètes.
+  revoir: cours

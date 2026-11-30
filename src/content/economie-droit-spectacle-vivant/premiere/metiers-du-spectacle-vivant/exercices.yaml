@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le réseau assure la continuité d'une carrière faite de projets courts.</mark>
+- titre: Le chargé de diffusion
+  difficulte: 2
+  type: application
+  enonce: |
+    Quel est le rôle d'un chargé de diffusion dans une compagnie ?
+  indice: Vendre le spectacle.
+  etapes:
+  - type: methode
+    titre: Rôle
+    texte: Il démarche les programmateurs pour vendre le spectacle et organiser la tournée.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il trouve des dates et des lieux pour le spectacle.</mark>

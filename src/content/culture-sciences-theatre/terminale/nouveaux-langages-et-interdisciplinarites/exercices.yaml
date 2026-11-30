@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>La technologie ne menace pas le théâtre quand elle sert la présence au lieu de la remplacer.</mark>
+- titre: La marionnette contemporaine
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce qu'une manipulation à vue ?
+  indice: On voit qui ?
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: Le marionnettiste reste visible et joue avec la marionnette.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le public voit les deux, ce qui crée un dialogue entre acteur et objet.</mark>

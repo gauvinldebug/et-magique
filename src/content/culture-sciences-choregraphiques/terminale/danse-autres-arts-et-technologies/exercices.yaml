@@ -65,3 +65,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Bien utilisé, le numérique renforce la présence vivante au lieu de la remplacer.</mark>
+- titre: Capteurs et danse
+  difficulte: 2
+  type: application
+  enonce: |
+    Explique comment des capteurs de mouvement peuvent agir sur un spectacle.
+  indice: Le geste déclenche quelque chose.
+  etapes:
+  - type: methode
+    titre: Principe
+    texte: Les capteurs transforment le mouvement en données.
+  - type: methode
+    titre: Effet
+    texte: Ces données pilotent son, lumière ou image en direct.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le danseur devient l'instrument qui commande l'environnement de la scène.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Le tout de référence est le public de la danse.
   revoir: cours
+- question: 'Une baisse de 20 % correspond à un coefficient multiplicateur de :'
+  choix:
+  - 1,2
+  - 0,2
+  - '-20'
+  - 0,8
+  bonne: 3
+  explication: 1 - 0,20 = 0,8.
+  revoir: cours

@@ -62,3 +62,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le trac se prépare comme une composante de la performance.</mark>
+- titre: Routine avant d'entrer
+  difficulte: 2
+  type: application
+  enonce: |
+    Propose une routine de deux minutes avant l'entrée en scène.
+  indice: Respiration, corps, pensée.
+  etapes:
+  - type: methode
+    titre: Corps
+    texte: Quelques mouvements dynamiques pour garder la chaleur.
+  - type: methode
+    titre: Esprit
+    texte: Respiration lente, puis une phrase-clé positive sur le premier geste à réussir.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une routine courte et identique à chaque fois rassure et focalise l'attention.</mark>

@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Un théâtre de l'acteur qui ne cesse d'inspirer la scène française.</mark>
+- titre: Les lazzi
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce qu'un lazzo ? Donne un exemple.
+  indice: Un numéro comique.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: Un jeu de scène comique préparé, souvent physique, que l'acteur insère dans l'action.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Par exemple Arlequin qui attrape une mouche et la mange.</mark>

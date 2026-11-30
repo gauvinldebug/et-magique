@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Puissantes mais vite fatiguées.
   revoir: cours
+- question: 'Le muscle qui s''oppose au mouvement voulu est appelé :'
+  choix:
+  - fixateur
+  - antagoniste
+  - agoniste
+  - synergiste
+  bonne: 1
+  explication: L'agoniste produit le mouvement, l'antagoniste le freine.
+  revoir: cours

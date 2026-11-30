@@ -59,3 +59,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>La rencontre avec d'autres cultures aide Debussy à sortir du langage tonal classique.</mark>
+- titre: La kora
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce que la kora et qui en joue traditionnellement ?
+  indice: Afrique de l'Ouest.
+  etapes:
+  - type: methode
+    titre: Instrument
+    texte: Harpe-luth à 21 cordes, à caisse en calebasse.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle est jouée par les griots mandingues d'Afrique de l'Ouest.</mark>

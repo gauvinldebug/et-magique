@@ -77,3 +77,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Une progression qui respecte la récupération et vise le jour J.</mark>
+- titre: Progressivité
+  difficulte: 2
+  type: application
+  enonce: |
+    Un danseur passe de 6 h à 15 h de pratique par semaine en une fois. Quel principe est oublié et quel risque ?
+  indice: Pense à la charge.
+  etapes:
+  - type: methode
+    titre: Principe
+    texte: 'La progressivité : augmenter la charge peu à peu.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Risque de blessure de surmenage et de fatigue.</mark>

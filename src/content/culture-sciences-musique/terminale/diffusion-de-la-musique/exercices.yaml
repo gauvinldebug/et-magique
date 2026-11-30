@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le choix dépend du budget et de l'image recherchée ; dans les deux cas la musique sert un objectif extérieur.</mark>
+- titre: Radio et quotas
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi la France impose-t-elle des quotas de chanson francophone à la radio ?
+  indice: Loi de 1994.
+  etapes:
+  - type: methode
+    titre: But
+    texte: Protéger la création francophone face à la domination anglo-saxonne.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Garantir l'exposition des artistes francophones.</mark>

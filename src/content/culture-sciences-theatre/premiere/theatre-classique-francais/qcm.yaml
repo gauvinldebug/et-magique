@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Passion coupable et fatale.
   revoir: cours
+- question: 'Le Misanthrope est une comédie de :'
+  choix:
+  - Corneille
+  - Marivaux
+  - Molière
+  - Racine
+  bonne: 2
+  explication: Créée en 1666.
+  revoir: cours

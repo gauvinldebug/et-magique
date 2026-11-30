@@ -74,3 +74,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>L'image fixe l'idéal romantique d'une ballerine immatérielle.</mark>
+- titre: Pointes et élévation
+  difficulte: 2
+  type: application
+  enonce: |
+    Explique en quoi les pointes servent l'imaginaire du ballet romantique.
+  indice: Pense aux créatures surnaturelles et à la sensation de légèreté.
+  etapes:
+  - type: methode
+    titre: Technique
+    texte: Les pointes réduisent le contact avec le sol et donnent une impression d'apesanteur.
+  - type: methode
+    titre: Sens
+    texte: Elles conviennent aux sylphides et aux Wilis, êtres immatériels opposés au monde réel du premier acte.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les pointes font voir un corps qui échappe à la pesanteur, image même du rêve romantique.</mark>

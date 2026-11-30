@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Ce qui distingue une flûte d'un violon.
   revoir: cours
+- question: 'Une nuance indique :'
+  choix:
+  - la hauteur
+  - le timbre
+  - l'intensité
+  - la vitesse
+  bonne: 2
+  explication: Piano, forte, crescendo sont des nuances.
+  revoir: cours

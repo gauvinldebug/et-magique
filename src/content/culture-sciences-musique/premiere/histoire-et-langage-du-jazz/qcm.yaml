@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Le soliste improvise sur la grille.
   revoir: cours
+- question: 'La walking bass est :'
+  choix:
+  - un solo de batterie
+  - un style de chant
+  - une danse
+  - une ligne de basse qui joue une note par temps
+  bonne: 3
+  explication: Elle marche régulièrement sur chaque temps.
+  revoir: cours

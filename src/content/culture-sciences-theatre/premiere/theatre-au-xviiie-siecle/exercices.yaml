@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Une comédie qui donne la parole à ceux qui n'ont pas de privilèges.</mark>
+- titre: Le drame bourgeois
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce que le drame bourgeois de Diderot ?
+  indice: Entre tragédie et comédie.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: Genre sérieux qui met en scène la vie familiale et les conditions de la bourgeoisie, en prose.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un théâtre sérieux et moral sur des personnages ordinaires.</mark>

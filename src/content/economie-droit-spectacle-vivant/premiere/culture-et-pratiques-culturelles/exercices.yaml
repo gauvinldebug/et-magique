@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Il possède une culture ; seule sa place dans la hiérarchie des pratiques diffère.</mark>
+- titre: Sortie ou pratique ?
+  difficulte: 1
+  type: application
+  enonce: |
+    Classe : aller au concert, chanter dans une chorale, regarder un spectacle en ligne, prendre des cours de théâtre.
+  indice: Spectateur ou acteur de la pratique ?
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: 'Fréquentation : concert, spectacle en ligne. Pratique en amateur : chorale, cours de théâtre.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux sorties ou consommations, deux pratiques actives.</mark>

@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Une salle polyvalente associe architecture, acoustique variable et sonorisation maîtrisée.</mark>
+- titre: Microphone dynamique ou statique ?
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour enregistrer une voix douce en studio, quel micro choisir ? Pourquoi ?
+  indice: Sensibilité.
+  etapes:
+  - type: methode
+    titre: Choix
+    texte: Un micro statique, plus sensible aux détails et aux aigus.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le micro statique ; le dynamique sert plutôt sur scène, car il est robuste.</mark>

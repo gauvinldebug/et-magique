@@ -74,3 +74,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Probablement une pièce baroque, première moitié du XVIIIe siècle.</mark>
+- titre: Repérer une forme
+  difficulte: 2
+  type: application
+  enonce: |
+    Un extrait fait entendre A, puis B, puis A. Quelle forme ? Et si on a A B A C A ?
+  indice: Pense à la reprise du refrain.
+  etapes:
+  - type: methode
+    titre: Formes
+    texte: 'A B A : forme ternaire (ou forme lied). A B A C A : rondo.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ternaire, puis rondo.</mark>

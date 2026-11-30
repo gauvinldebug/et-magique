@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Oui, mais, en réalité.
   revoir: cours
+- question: 'Une transition entre deux parties sert à :'
+  choix:
+  - citer l'auteur
+  - faire le bilan et annoncer la suite
+  - ajouter un exemple
+  - conclure
+  bonne: 1
+  explication: Elle relie les étapes du raisonnement.
+  revoir: cours
