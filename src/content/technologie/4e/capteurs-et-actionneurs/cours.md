@@ -57,6 +57,17 @@ Un **actionneur** transforme un ordre électrique en action physique.
 
 On choisit un capteur selon la grandeur à mesurer, l'étendue de mesure (de combien à combien), la précision, le prix et l'environnement (pluie, poussière).
 
+
+## La carte programmable, entre les deux
+
+Un capteur seul ne décide rien, un actionneur seul n'agit pas au bon moment. Entre eux se trouve une **carte programmable** (par exemple une carte micro:bit ou Arduino), qui contient un **microcontrôleur** : un petit ordinateur.
+
+- Les capteurs sont branchés sur ses **entrées**. Elle lit leurs valeurs.
+- Le programme **compare** ces valeurs à des seuils et décide.
+- Les actionneurs sont branchés sur ses **sorties**. Elle les commande.
+
+Une carte délivre peu de courant. Pour commander un moteur ou une lampe puissante, on passe par une **interface de puissance** (un relais ou un module moteur), qui laisse passer l'énergie de l'alimentation sur ordre de la carte.
+
 ## Étude de cas : la porte automatique
 
 <div class="etape o">

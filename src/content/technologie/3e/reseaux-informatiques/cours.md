@@ -52,6 +52,18 @@ Un **serveur** est une machine qui fournit un service (fichiers, pages web, impr
 - Câble en cuivre (Ethernet), fibre optique (lumière), ondes radio (Wi-Fi, 4G, 5G).
 - Le **débit** est la quantité de données transmises par seconde, en bits par seconde (Mbit/s, Gbit/s). Attention : 1 octet = 8 bits.
 
+
+## Protéger un réseau
+
+Un réseau relie des machines : il faut donc empêcher les intrus d'y entrer et de lire les données.
+
+- **Le mot de passe du Wi-Fi.** Long et différent de celui fourni par défaut. Le chiffrement (WPA2 ou WPA3) empêche de lire ce qui circule par les ondes.
+- **Le pare-feu.** Intégré à la box ou à l'ordinateur, il filtre les communications et bloque celles qui ne sont pas autorisées.
+- **Les mises à jour.** Elles corrigent des failles de sécurité : un appareil jamais mis à jour est une porte ouverte.
+- **Les comptes.** Chaque utilisateur a son identifiant et son mot de passe, avec seulement les droits dont il a besoin.
+
+Au collège, c'est pour cela qu'on se connecte avec son propre compte et qu'on ne prête pas son mot de passe.
+
 ## Étude de cas : ouvrir une page web
 
 Tu tapes une adresse de site dans le navigateur de ton ordinateur, chez toi.

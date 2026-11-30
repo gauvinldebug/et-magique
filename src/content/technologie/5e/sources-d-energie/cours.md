@@ -58,6 +58,22 @@ Une partie de l'énergie est toujours perdue, souvent sous forme de chaleur. Une
 
 Éteindre les appareils en veille, préférer des LED, isoler les logements, choisir des appareils bien classés sur l'étiquette énergie.
 
+
+## Puissance et énergie consommée
+
+Un appareil a une **puissance**, en watts (W) : c'est l'énergie qu'il consomme chaque seconde. L'énergie consommée dépend aussi de la **durée** d'utilisation.
+
+<div class="encadre">
+
+$$E = P \times t$$
+Avec $P$ en kilowatts (kW) et $t$ en heures (h), l'énergie $E$ est en **kilowattheures** (kWh), l'unité de la facture d'électricité.
+
+</div>
+
+**Exemple.** Un radiateur de 2 000 W, soit 2 kW, fonctionne 3 heures : $E = 2 \times 3 = 6$ kWh.
+
+Une lampe LED de 10 W allumée 5 heures consomme $0{,}01 \times 5 = 0{,}05$ kWh. Une puissance élevée pendant peu de temps peut consommer moins qu'une petite puissance allumée toute la journée.
+
 ## Exemple guidé : la chaîne de conversion d'une lampe de poche
 
 1. **Source** : la pile stocke de l'énergie **chimique**.

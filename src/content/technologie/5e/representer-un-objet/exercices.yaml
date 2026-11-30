@@ -51,3 +51,13 @@ exercices:
   - type: conc
     titre: Le trou
     texte: '<mark>Sur la face du dessus, dessiner un cercle de 50 mm et enlever la matière sur 85 mm : il reste un fond de 5 mm.</mark>'
+- titre: Imprimer ou mouler ?
+  difficulte: 2
+  type: application
+  enonce: |
+    Un club veut fabriquer un porte-clés : 3 prototypes d'abord, puis 5 000 exemplaires pour la vente. Quel procédé pour chaque étape ?
+  indice: L'impression 3D est lente mais ne demande pas de moule.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Prototypes : impression 3D. Grande série : moulage par injection</mark>, plus rapide et moins cher par pièce une fois le moule fabriqué.'

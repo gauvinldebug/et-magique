@@ -57,6 +57,27 @@ répéter indéfiniment
         baisser la barrière
 ```
 
+
+## Un exemple avec une variable : le compteur de visiteurs
+
+À l'entrée d'un musée, un capteur détecte chaque passage. On veut afficher le nombre de visiteurs.
+
+```
+au démarrage : mettre visiteurs à 0
+répéter indéfiniment :
+    si le capteur détecte un passage alors
+        ajouter 1 à visiteurs
+        afficher visiteurs
+        attendre 1 seconde
+```
+
+- La **variable** `visiteurs` est **initialisée** à 0 : sans cela, elle pourrait contenir une ancienne valeur.
+- La **boucle** répète la surveillance sans fin.
+- La **condition** déclenche le comptage seulement quand quelqu'un passe.
+- L'**attente** d'une seconde évite de compter plusieurs fois la même personne.
+
+On peut ajouter une deuxième condition : si `visiteurs` atteint 200, allumer un voyant rouge « complet ».
+
 ## Tester et corriger
 
 On teste le programme dans plusieurs situations. Une erreur dans un programme s'appelle un **bug** ; la corriger, c'est **déboguer**.

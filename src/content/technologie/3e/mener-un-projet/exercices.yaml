@@ -51,3 +51,16 @@ exercices:
   - type: conc
     titre: Les séances 5 et 6
     texte: '<mark>Séance 5 : tests et corrections. Séance 6 : présentation. Le travail en parallèle laisse la séance 4 de programmation comme marge.</mark>'
+- titre: Écrire un protocole de test
+  difficulte: 2
+  type: application
+  enonce: |
+    Exigence du cahier des charges : « la mangeoire doit résister à une pluie de 10 minutes sans que les graines soient mouillées ». Rédiger un protocole de test.
+  indice: Ce qu'on fait, combien de fois, ce qu'on observe.
+  etapes:
+  - type: calcul
+    titre: Protocole
+    texte: Remplir la mangeoire de graines sèches, l'arroser avec un arrosoir pendant 10 minutes, ouvrir et vérifier l'état des graines ; recommencer trois fois.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un protocole précis et répété rend le résultat fiable.</mark>

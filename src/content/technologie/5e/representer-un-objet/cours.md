@@ -51,6 +51,19 @@ Une **cote** indique une dimension réelle, en millimètres, avec une flèche en
 
 Un logiciel de **CAO** (conception assistée par ordinateur) permet de créer un modèle 3D : on dessine une forme en 2D, puis on l'extrude, on perce, on arrondit. Le modèle sert à vérifier l'assemblage, simuler, puis fabriquer, par exemple avec une imprimante 3D.
 
+
+## Du modèle 3D à l'objet : l'impression 3D
+
+Une fois le modèle 3D terminé, on peut le fabriquer avec une **imprimante 3D**.
+
+1. Le logiciel de CAO **exporte** le modèle (souvent au format STL).
+2. Un logiciel de **tranchage** découpe le modèle en fines couches horizontales et calcule le trajet de la buse.
+3. L'imprimante fait fondre un fil de plastique (souvent du PLA, issu de l'amidon de maïs) et le dépose **couche par couche**.
+
+On parle de **fabrication additive** : on ajoute de la matière, au lieu d'en enlever comme avec une perceuse ou une scie.
+
+C'est idéal pour un **prototype** ou une pièce unique. Pour des milliers d'exemplaires, le moulage reste beaucoup plus rapide et moins cher.
+
 ## Exemple guidé : les vues d'un dé
 
 Un dé à jouer est un cube de 16 mm de côté.

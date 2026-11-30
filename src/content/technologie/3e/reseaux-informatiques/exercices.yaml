@@ -51,3 +51,13 @@ exercices:
   - type: conc
     titre: Le rôle de la box
     texte: <mark>Elle forme le réseau local (commutateur et Wi-Fi) et le relie à Internet (routeur).</mark>
+- titre: Sécuriser la box
+  difficulte: 2
+  type: application
+  enonce: |
+    Une famille garde le mot de passe Wi-Fi écrit sous la box et ne fait jamais les mises à jour. Proposer trois améliorations.
+  indice: Mot de passe, mises à jour, pare-feu.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Changer le mot de passe par défaut pour un mot de passe long, activer les mises à jour automatiques, vérifier que le pare-feu de la box est activé.</mark>

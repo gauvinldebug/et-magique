@@ -51,6 +51,20 @@ On peut utiliser un tableau : en ligne les solutions, en colonne les critères d
 
 Une bonne présentation rappelle le besoin, montre les solutions envisagées, justifie le choix, montre le prototype et les résultats des tests, et dit ce qu'on améliorerait.
 
+
+## Le prototype et les tests
+
+Avant de fabriquer la version finale, l'équipe réalise un **prototype** : un premier exemplaire, souvent simplifié, en carton, en bois ou imprimé en 3D.
+
+Le prototype sert à **tester** :
+
+1. On reprend le cahier des charges et on écrit un **protocole de test** pour chaque critère : « le distributeur doit libérer 50 g de croquettes » devient « je lance 10 distributions et je pèse chaque portion ».
+2. On réalise les essais et on note les résultats dans le **carnet de bord**.
+3. On compare aux exigences : 8 portions sur 10 entre 45 et 55 g, est-ce suffisant ?
+4. On **corrige** le prototype, puis on teste à nouveau.
+
+Un test raté n'est pas un échec : c'est une information. Il vaut mieux découvrir un défaut sur un prototype en carton que sur l'objet fini.
+
 ## Étude de cas : un distributeur de croquettes
 
 Le besoin : nourrir un chat quand la famille s'absente un week-end.
