@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Avant d'appliquer la règle.
   revoir: cours
+- question: La règle de droit est dite générale car…
+  choix:
+  - elle s'applique à tous
+  - elle est vague
+  - elle vient de la morale
+  - elle est facultative
+  bonne: 0
+  explication: Et impersonnelle.
+  revoir: cours
+- question: La règle morale se distingue du droit car…
+  choix:
+  - elle est écrite
+  - elle est votée
+  - elle est obligatoire
+  - elle n'est pas sanctionnée par l'État
+  bonne: 3
+  explication: Sanction de la conscience.
+  revoir: cours

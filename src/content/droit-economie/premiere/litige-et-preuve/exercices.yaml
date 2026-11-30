@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Acte : le bail. Faits : l''accident et la morsure.</mark>'
+- titre: La charge de la preuve
+  difficulte: 2
+  type: application
+  enonce: |
+    Un client affirme avoir payé une facture que le fournisseur réclame. Qui doit prouver quoi ?
+  indice: Celui qui réclame doit prouver.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le fournisseur doit prouver la créance ; le client qui se prétend libéré doit prouver le paiement (article 1353 du Code civil).</mark>
+- titre: Le mode amiable
+  difficulte: 2
+  type: application
+  enonce: |
+    Citer deux modes de règlement amiable d'un litige.
+  indice: Avant d'aller au tribunal.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La négociation directe, la médiation, la conciliation (deux suffisent).</mark>
+- titre: La preuve d'un contrat
+  difficulte: 3
+  type: application
+  enonce: |
+    Un particulier prête 3 000 € à un ami sans écrit. Peut-il prouver le prêt par témoins ?
+  indice: Au-delà de 1 500 €, un écrit est exigé entre particuliers.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>En principe non : pour un acte juridique de plus de 1 500 €, il faut un écrit ; un commencement de preuve par écrit (SMS, courriel) peut être complété par témoignages.</mark>'

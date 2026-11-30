@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: On fait payer le coût de la pollution à celui qui la cause.
   revoir: cours
+- question: Une externalité négative est…
+  choix:
+  - un bénéfice pour un tiers
+  - une taxe
+  - une subvention
+  - un coût imposé à un tiers sans compensation
+  bonne: 3
+  explication: Pollution.
+  revoir: cours
+- question: Un bien collectif pur est…
+  choix:
+  - rival et excluable
+  - rival mais non excluable
+  - toujours produit par une entreprise
+  - non rival et non excluable
+  bonne: 3
+  explication: L'éclairage public en est l'exemple type.
+  revoir: cours

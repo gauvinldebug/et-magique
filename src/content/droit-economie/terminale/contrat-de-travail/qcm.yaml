@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Agence, salarié, entreprise utilisatrice.
   revoir: cours
+- question: Le critère du contrat de travail est…
+  choix:
+  - le lien de subordination
+  - le montant du salaire
+  - la durée
+  - le lieu
+  bonne: 0
+  explication: Ordres, contrôle, sanction.
+  revoir: cours
+- question: Un CDD ne peut pas servir à…
+  choix:
+  - remplacer un salarié absent
+  - faire face à un surcroît d'activité
+  - un emploi saisonnier
+  - pourvoir durablement un emploi permanent
+  bonne: 3
+  explication: Sinon requalification en CDI.
+  revoir: cours

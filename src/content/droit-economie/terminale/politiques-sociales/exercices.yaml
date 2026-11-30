@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>15 % contre 7,5 % : la TVA est régressive par rapport au revenu.</mark>'
+- titre: Les risques sociaux
+  difficulte: 2
+  type: application
+  enonce: |
+    Citer quatre risques sociaux couverts par la protection sociale.
+  indice: Santé, vieillesse…
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Maladie, vieillesse, famille, chômage (et accidents du travail, logement).</mark>
+- titre: Impôt progressif
+  difficulte: 3
+  type: application
+  enonce: |
+    Pourquoi l'impôt sur le revenu est-il dit progressif ?
+  indice: Le taux augmente.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Son taux augmente avec le revenu, par tranches : il réduit les inégalités de revenus.</mark>'
+- titre: Logique d'assistance
+  difficulte: 2
+  type: application
+  enonce: |
+    Le RSA relève-t-il d'une logique d'assurance ou d'assistance ?
+  indice: Cotisations ou besoin.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>D''assistance : il est versé selon les ressources, sans cotisation préalable, financé par l''impôt.</mark>'

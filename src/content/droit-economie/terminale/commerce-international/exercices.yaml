@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>3,3 % seulement : l''assemblage dégage une faible valeur ajoutée.</mark>'
+- titre: Taux de couverture
+  difficulte: 2
+  type: application
+  enonce: |
+    Exportations : 600 milliards € ; importations : 700 milliards €. Calculer le solde et le taux de couverture.
+  indice: Taux = exportations / importations × 100.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Solde : −100 milliards € (déficit) ; taux de couverture ≈ 85,7 %.</mark>'
+- titre: Chaîne de valeur mondiale
+  difficulte: 3
+  type: application
+  enonce: |
+    Un téléphone est conçu aux États-Unis, ses composants viennent de Corée et de Taïwan, il est assemblé en Chine. Que montre cet exemple ?
+  indice: Segmentation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La segmentation de la chaîne de valeur : chaque étape est localisée là où elle est la plus avantageuse ; la conception et le marketing captent la plus grande part de la valeur.</mark>'
+- titre: Les produits importés
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi la France importe-t-elle des produits qu'elle pourrait fabriquer ?
+  indice: Coûts et spécialisation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ils sont produits moins cher ailleurs, ou la France préfère se spécialiser dans d'autres productions ; les consommateurs y gagnent en prix et en choix.</mark>

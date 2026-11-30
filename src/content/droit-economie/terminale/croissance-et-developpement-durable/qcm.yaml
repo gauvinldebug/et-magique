@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Avec les associations, mutuelles et fondations.
   revoir: cours
+- question: La croissance intensive repose sur…
+  choix:
+  - la baisse des salaires
+  - les importations
+  - les gains de productivité
+  - l'augmentation de la population active seule
+  bonne: 2
+  explication: Faire mieux avec autant.
+  revoir: cours
+- question: Une taxe carbone vise à…
+  choix:
+  - supprimer la TVA
+  - faire payer la pollution émise
+  - financer les retraites
+  - baisser les prix de l'énergie
+  bonne: 1
+  explication: Elle internalise l'externalité.
+  revoir: cours

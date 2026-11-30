@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Elle relève ses taux directeurs.</mark>
+- titre: Capacité ou besoin
+  difficulte: 2
+  type: application
+  enonce: |
+    Une entreprise investit 500 000 € et dégage une épargne de 300 000 €. A-t-elle une capacité ou un besoin de financement ?
+  indice: Comparer épargne et investissement.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un besoin de financement de 200 000 €.</mark>
+- titre: Direct ou indirect
+  difficulte: 2
+  type: application
+  enonce: |
+    Classer : un emprunt bancaire, l'émission d'actions, l'émission d'obligations.
+  indice: Avec ou sans banque intermédiaire.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Indirect (intermédié) : emprunt bancaire. Direct (marchés financiers) : actions, obligations.</mark>'
+- titre: Le taux directeur
+  difficulte: 3
+  type: bac
+  enonce: |
+    La BCE relève ses taux directeurs. Quel effet sur le crédit et l'inflation ?
+  indice: Le coût du crédit augmente.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le crédit devient plus cher, les ménages et les entreprises empruntent moins, la demande ralentit et l'inflation baisse.</mark>

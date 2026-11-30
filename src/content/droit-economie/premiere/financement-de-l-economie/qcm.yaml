@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: À Francfort.
   revoir: cours
+- question: Une obligation est…
+  choix:
+  - une subvention
+  - une action gratuite
+  - un titre de créance
+  - un titre de propriété
+  bonne: 2
+  explication: Son détenteur est un prêteur.
+  revoir: cours
+- question: Une hausse des taux directeurs tend à…
+  choix:
+  - baisser les impôts
+  - freiner le crédit
+  - stimuler le crédit
+  - augmenter l'inflation
+  bonne: 1
+  explication: Le crédit devient plus cher.
+  revoir: cours

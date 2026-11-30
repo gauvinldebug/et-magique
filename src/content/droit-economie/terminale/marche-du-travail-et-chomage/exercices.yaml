@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Chômage structurel ; réponse : formation et reconversion.</mark>'
+- titre: Chômage au sens du BIT
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour être chômeur au sens du BIT, quelles conditions faut-il remplir ?
+  indice: Trois conditions.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Être sans emploi (n'avoir pas travaillé une heure dans la semaine), être disponible sous quinze jours et avoir cherché activement un emploi.</mark>
+- titre: Chômage frictionnel
+  difficulte: 3
+  type: application
+  enonce: |
+    Classer : a) une personne qui change d'emploi et cherche depuis trois semaines ; b) des ouvriers du textile licenciés dont les compétences ne sont plus demandées ; c) des licenciements dus à une récession.
+  indice: Frictionnel, structurel, conjoncturel.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) frictionnel ; b) structurel ; c) conjoncturel.</mark>
+- titre: Taux de chômage
+  difficulte: 2
+  type: application
+  enonce: |
+    Population active : 30 millions ; chômeurs : 2,1 millions. Calculer le taux de chômage.
+  indice: Chômeurs / population active.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>2,1 / 30 = 7 %.</mark>

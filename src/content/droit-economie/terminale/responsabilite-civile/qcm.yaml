@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Quatre caractères.
   revoir: cours
+- question: La responsabilité civile a pour but de…
+  choix:
+  - réparer le dommage causé
+  - punir l'auteur
+  - emprisonner
+  - taxer
+  bonne: 0
+  explication: La responsabilité pénale punit.
+  revoir: cours
+- question: Le gardien d'une chose est…
+  choix:
+  - toujours le propriétaire
+  - le vendeur
+  - l'assureur
+  - celui qui en a l'usage, la direction et le contrôle
+  bonne: 3
+  explication: Il répond des dommages qu'elle cause.
+  revoir: cours

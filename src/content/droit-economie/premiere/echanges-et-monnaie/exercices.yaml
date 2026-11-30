@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Un flux monétaire des entreprises vers les ménages.</mark>
+- titre: Le troc
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi le troc est-il peu pratique ?
+  indice: Il faut une double coïncidence des besoins.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il faut trouver quelqu'un qui possède ce qu'on veut et veut ce qu'on possède, et comparer des biens sans unité de mesure commune.</mark>
+- titre: Les formes de la monnaie
+  difficulte: 2
+  type: application
+  enonce: |
+    Classer : un billet de 20 €, le solde d'un compte bancaire, une pièce de 2 €.
+  indice: Fiduciaire, divisionnaire, scripturale.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Billet : monnaie fiduciaire. Solde du compte : monnaie scripturale. Pièce : monnaie divisionnaire.</mark>'
+- titre: La spécialisation
+  difficulte: 3
+  type: application
+  enonce: |
+    Pourquoi les producteurs et les pays se spécialisent-ils ?
+  indice: Productivité et échange.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>En se concentrant sur ce qu'ils font de mieux, ils gagnent en productivité ; ils échangent ensuite pour obtenir le reste.</mark>

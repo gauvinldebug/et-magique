@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Elle exonère le débiteur.
   revoir: cours
+- question: La force majeure suppose un événement…
+  choix:
+  - imprévisible, irrésistible et extérieur au contrôle du débiteur
+  - simplement coûteux
+  - prévu au contrat
+  - causé par le débiteur
+  bonne: 0
+  explication: Elle libère le débiteur.
+  revoir: cours
+- question: Avant de demander une sanction, le créancier envoie en général…
+  choix:
+  - une facture
+  - un devis
+  - une démission
+  - une mise en demeure
+  bonne: 3
+  explication: Une sommation formelle.
+  revoir: cours

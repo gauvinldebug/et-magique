@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Réforme constitutionnelle de 2008.
   revoir: cours
+- question: Au sommet de la hiérarchie des normes en France se trouve…
+  choix:
+  - le décret
+  - la jurisprudence
+  - la Constitution
+  - la loi
+  bonne: 2
+  explication: Le Conseil constitutionnel la fait respecter.
+  revoir: cours
+- question: Un règlement européen…
+  choix:
+  - ne concerne que la France
+  - s'applique directement dans les États membres
+  - doit être transposé
+  - est facultatif
+  bonne: 1
+  explication: La directive, elle, doit être transposée.
+  revoir: cours

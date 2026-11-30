@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le revenu élevé peut aller avec une espérance de vie ou une scolarisation plus faibles.</mark>
+- titre: Productivité
+  difficulte: 2
+  type: application
+  enonce: |
+    Une usine produit 12 000 objets avec 40 salariés. Calculer la productivité apparente du travail.
+  indice: Production / nombre de travailleurs.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>12 000 / 40 = 300 objets par salarié.</mark>
+- titre: Facteurs de production
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour une boulangerie, donner un exemple de facteur travail, de capital fixe et de consommation intermédiaire.
+  indice: Le capital fixe sert plusieurs fois.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Travail : le boulanger. Capital fixe : le four. Consommation intermédiaire : la farine.</mark>'

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Au profit des services.
   revoir: cours
+- question: Le taux d'épargne se calcule par…
+  choix:
+  - revenu / épargne
+  - épargne − consommation
+  - épargne / revenu disponible
+  - consommation / revenu
+  bonne: 2
+  explication: En pourcentage.
+  revoir: cours
+- question: L'épargne de précaution augmente quand…
+  choix:
+  - la consommation explose
+  - l'incertitude grandit
+  - les revenus sont garantis
+  - les taux sont nuls
+  bonne: 1
+  explication: On se protège des imprévus.
+  revoir: cours

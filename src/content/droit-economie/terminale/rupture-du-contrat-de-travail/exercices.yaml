@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Départ immédiat, sans indemnité de licenciement, mais avec l'indemnité de congés payés.</mark>
+- titre: La rupture conventionnelle
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce qu'une rupture conventionnelle ?
+  indice: Un accord des deux parties.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une rupture du CDI d'un commun accord entre l'employeur et le salarié, homologuée par l'administration ; le salarié perçoit une indemnité et peut toucher le chômage.</mark>
+- titre: Licenciement économique
+  difficulte: 3
+  type: application
+  enonce: |
+    Citer deux motifs pouvant justifier un licenciement économique.
+  indice: Difficultés, mutations.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Des difficultés économiques, des mutations technologiques, une réorganisation nécessaire à la sauvegarde de la compétitivité, la cessation d'activité.</mark>
+- titre: La démission
+  difficulte: 2
+  type: application
+  enonce: |
+    Le salarié qui démissionne doit-il justifier sa décision ? A-t-il droit au chômage ?
+  indice: Volonté claire.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il n'a pas à se justifier mais doit respecter un préavis ; en principe il n'a pas droit au chômage, sauf démission légitime ou projet de reconversion reconnu.</mark>

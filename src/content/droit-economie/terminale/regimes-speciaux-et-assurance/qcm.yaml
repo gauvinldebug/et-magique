@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Tous cotisent, quelques-uns sont indemnisés.
   revoir: cours
+- question: La loi Badinter de 1985 concerne…
+  choix:
+  - les produits défectueux
+  - le droit de grève
+  - les accidents de la circulation
+  - les accidents du travail
+  bonne: 2
+  explication: Indemnisation des victimes.
+  revoir: cours
+- question: Pour un accident du travail, l'indemnisation est…
+  choix:
+  - impossible
+  - automatique et forfaitaire
+  - conditionnée à une faute de l'employeur
+  - toujours intégrale
+  bonne: 1
+  explication: Prise en charge par la Sécurité sociale.
+  revoir: cours

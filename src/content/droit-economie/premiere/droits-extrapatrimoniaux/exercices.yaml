@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Elle demande l'effacement ; en cas de refus, elle peut saisir la CNIL.</mark>
+- titre: Le droit à l'image
+  difficulte: 2
+  type: application
+  enonce: |
+    Un magazine publie sans autorisation la photo d'une personne prise dans sa vie privée. Quel droit est atteint ? Quel recours ?
+  indice: Article 9 du Code civil.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le droit au respect de la vie privée et le droit à l'image ; la personne peut demander des dommages et intérêts et le retrait de la photo.</mark>
+- titre: Les caractères
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi dit-on que les droits extrapatrimoniaux sont incessibles et intransmissibles ?
+  indice: Ils sont attachés à la personne.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ils ne peuvent ni être vendus ni transmis aux héritiers, car ils protègent la personne elle-même ; ils n'ont pas de valeur pécuniaire.</mark>
+- titre: Atteinte à l'honneur
+  difficulte: 3
+  type: application
+  enonce: |
+    Un internaute accuse publiquement un commerçant d'escroquerie sans preuve. Quelle infraction ?
+  indice: Atteinte à la réputation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La diffamation : l''allégation d''un fait précis portant atteinte à l''honneur ou à la considération d''une personne.</mark>'

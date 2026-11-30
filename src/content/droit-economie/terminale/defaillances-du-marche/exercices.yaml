@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Externalité négative ; réponses : norme de bruit, taxe ou obligation d''isolation.</mark>'
+- titre: Asymétrie d'information
+  difficulte: 2
+  type: application
+  enonce: |
+    Sur le marché des voitures d'occasion, le vendeur connaît mieux l'état de la voiture que l'acheteur. Quel problème ? Une solution ?
+  indice: Akerlof.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une asymétrie d''information (sélection adverse) ; solutions : garantie, contrôle technique, labels.</mark>'
+- titre: Bien commun
+  difficulte: 3
+  type: application
+  enonce: |
+    Les stocks de poissons sont surexploités. Pourquoi ? Quelle solution ?
+  indice: Rival mais non excluable.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>C''est un bien commun : chacun a intérêt à pêcher plus ; solution : quotas de pêche fixés par les autorités.</mark>'
+- titre: Le bien public
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi l'éclairage public n'est-il pas produit par le marché ?
+  indice: Non rival, non excluable.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Chacun en profite sans payer : aucune entreprise ne peut le vendre ; l''État le finance par l''impôt.</mark>'

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: L'impôt sur le revenu et ses tranches.
   revoir: cours
+- question: La logique d'assurance repose sur…
+  choix:
+  - des cotisations préalables
+  - l'impôt uniquement
+  - les dons
+  - le besoin seul
+  bonne: 0
+  explication: Retraites, assurance chômage.
+  revoir: cours
+- question: Les allocations chômage relèvent d'une logique…
+  choix:
+  - d'assurance
+  - d'assistance
+  - d'universalité
+  - de charité
+  bonne: 0
+  explication: Elles sont financées par des cotisations et liées à l'emploi passé.
+  revoir: cours

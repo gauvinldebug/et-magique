@@ -35,3 +35,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le titulaire engage une action en contrefaçon pour faire cesser la vente et obtenir réparation.</mark>
+- titre: Les limites de la propriété
+  difficulte: 2
+  type: application
+  enonce: |
+    Un propriétaire veut construire une maison de trois étages dans une zone où le plan local d'urbanisme limite la hauteur. Le peut-il ?
+  indice: La propriété n'est pas absolue.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : le droit de propriété est limité par l''intérêt général et les règles d''urbanisme.</mark>'
+- titre: Propriété intellectuelle
+  difficulte: 2
+  type: application
+  enonce: |
+    Associer : une invention technique, un logo, une chanson.
+  indice: Brevet, marque, droit d'auteur.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Invention : brevet. Logo : marque (dépôt à l''INPI). Chanson : droit d''auteur, sans formalité.</mark>'

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Éthique coopérative.
   revoir: cours
+- question: Dans une SARL, la responsabilité des associés est…
+  choix:
+  - solidaire et indéfinie
+  - nulle
+  - limitée aux apports
+  - illimitée
+  bonne: 2
+  explication: Le patrimoine personnel est protégé.
+  revoir: cours
+- question: Depuis 2022, l'entrepreneur individuel bénéficie…
+  choix:
+  - d'une exonération d'impôts
+  - d'une séparation entre patrimoines personnel et professionnel
+  - d'une responsabilité illimitée
+  - d'un capital minimum obligatoire
+  bonne: 1
+  explication: Réforme du statut unique.
+  revoir: cours

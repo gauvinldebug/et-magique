@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Infractions les plus graves.
   revoir: cours
+- question: Un délit est jugé par…
+  choix:
+  - le conseil de prud'hommes
+  - le tribunal de commerce
+  - le tribunal correctionnel
+  - la cour d'assises
+  bonne: 2
+  explication: Les crimes vont aux assises.
+  revoir: cours
+- question: L'appel permet…
+  choix:
+  - de choisir son juge
+  - de faire rejuger l'affaire en fait et en droit
+  - de vérifier seulement l'application du droit
+  - d'éviter tout procès
+  bonne: 1
+  explication: C'est la cour d'appel qui statue, avec un second regard complet.
+  revoir: cours

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Le reste du contrat demeure.
   revoir: cours
+- question: Le délai de rétractation pour un achat en ligne est de…
+  choix:
+  - 48 heures
+  - 14 jours
+  - 7 jours
+  - 30 jours
+  bonne: 1
+  explication: Code de la consommation.
+  revoir: cours
+- question: Pour être valable, un contrat exige notamment…
+  choix:
+  - un témoin
+  - un prix supérieur à 1 500 €
+  - le consentement des parties, leur capacité et un contenu licite et certain
+  - un écrit signé devant notaire
+  bonne: 2
+  explication: Article 1128 du Code civil.
+  revoir: cours

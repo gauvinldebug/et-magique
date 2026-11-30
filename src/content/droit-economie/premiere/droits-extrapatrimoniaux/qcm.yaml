@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il ne s'achète pas.
   revoir: cours
+- question: Les droits extrapatrimoniaux sont…
+  choix:
+  - transmissibles aux héritiers
+  - évaluables en argent
+  - hors commerce et attachés à la personne
+  - vendables
+  bonne: 2
+  explication: Vie privée, image, honneur.
+  revoir: cours
+- question: Le droit au respect de la vie privée figure…
+  choix:
+  - dans aucun texte
+  - à l'article 9 du Code civil
+  - dans le Code du travail uniquement
+  - dans le Code de la route
+  bonne: 1
+  explication: Article 9.
+  revoir: cours

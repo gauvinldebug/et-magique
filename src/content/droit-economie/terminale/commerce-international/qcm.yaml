@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Tourisme, transport, services aux entreprises.
   revoir: cours
+- question: Le taux de couverture se calcule par…
+  choix:
+  - exportations / importations × 100
+  - importations − exportations
+  - exportations × importations
+  - PIB / exportations
+  bonne: 0
+  explication: 'Au-dessus de 100 : excédent.'
+  revoir: cours
+- question: La segmentation de la chaîne de valeur signifie…
+  choix:
+  - qu'un seul pays produit tout
+  - la fin du commerce
+  - une hausse des droits de douane
+  - que les étapes de production sont réparties entre pays
+  bonne: 3
+  explication: Conception, composants, assemblage.
+  revoir: cours

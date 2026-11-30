@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Contrepartie du travail.
   revoir: cours
+- question: Le troc suppose…
+  choix:
+  - une banque centrale
+  - une monnaie commune
+  - un crédit
+  - une double coïncidence des besoins
+  bonne: 3
+  explication: D'où l'utilité de la monnaie.
+  revoir: cours
+- question: Comparer le prix de deux biens grâce à la monnaie, c'est sa fonction…
+  choix:
+  - de réserve de valeur
+  - d'intermédiaire des échanges
+  - de crédit
+  - d'unité de compte
+  bonne: 3
+  explication: Tout s'exprime dans la même unité, l'euro.
+  revoir: cours

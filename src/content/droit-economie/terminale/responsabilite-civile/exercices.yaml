@@ -35,3 +35,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Sa responsabilité peut être réduite, voire écartée, selon le rôle de la faute du piéton.</mark>
+- titre: Responsabilité du fait des choses
+  difficulte: 3
+  type: application
+  enonce: |
+    Un pot de fleurs tombe d'un balcon et blesse un passant. Qui est responsable ?
+  indice: Le gardien de la chose.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le gardien du pot (celui qui en a l'usage, la direction et le contrôle), sans que la victime ait à prouver une faute.</mark>
+- titre: Le lien de causalité
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi faut-il prouver un lien de causalité pour obtenir réparation ?
+  indice: Le fait doit causer le dommage.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le responsable ne répare que les dommages que son fait a réellement causés.</mark>

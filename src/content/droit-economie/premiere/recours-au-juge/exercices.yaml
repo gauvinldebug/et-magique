@@ -35,3 +35,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Obtenir réparation de son préjudice dans le procès pénal.</mark>
+- titre: Le double degré de juridiction
+  difficulte: 2
+  type: application
+  enonce: |
+    Que signifie le principe du double degré de juridiction ?
+  indice: Faire appel.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une affaire jugée en premier ressort peut être rejugée en fait et en droit par une cour d'appel.</mark>
+- titre: La présomption d'innocence
+  difficulte: 2
+  type: application
+  enonce: |
+    Que signifie la présomption d'innocence ?
+  indice: Avant le jugement.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Toute personne poursuivie est considérée comme innocente tant que sa culpabilité n'a pas été établie par un jugement définitif.</mark>

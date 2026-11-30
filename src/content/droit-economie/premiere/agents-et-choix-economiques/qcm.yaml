@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: École, police, justice.
   revoir: cours
+- question: Un bien non rival peut être…
+  choix:
+  - consommé par une seule personne
+  - uniquement public
+  - toujours gratuit
+  - consommé par plusieurs en même temps
+  bonne: 3
+  explication: Comme un film en streaming.
+  revoir: cours
+- question: Dans le circuit économique, les ménages fournissent surtout…
+  choix:
+  - leur travail aux entreprises
+  - des biens d'équipement
+  - des crédits à la banque centrale
+  - des services non marchands
+  bonne: 0
+  explication: En échange, ils reçoivent des salaires.
+  revoir: cours

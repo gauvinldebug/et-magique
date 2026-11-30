@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il suit le cycle économique.
   revoir: cours
+- question: Le taux de chômage se calcule par…
+  choix:
+  - actifs occupés / chômeurs
+  - chômeurs / inactifs
+  - chômeurs / population active
+  - chômeurs / population totale
+  bonne: 2
+  explication: En pourcentage.
+  revoir: cours
+- question: Le chômage structurel est lié…
+  choix:
+  - aux vacances
+  - à l'inadéquation entre offre et demande de travail
+  - à une récession passagère
+  - au changement d'emploi
+  bonne: 1
+  explication: Compétences, territoires, institutions.
+  revoir: cours

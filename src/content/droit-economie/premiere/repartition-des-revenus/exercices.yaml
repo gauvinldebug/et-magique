@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>24 000 €.</mark>
+- titre: Revenus primaires
+  difficulte: 2
+  type: application
+  enonce: |
+    Classer : un salaire, des loyers perçus, des dividendes, le bénéfice d'un artisan.
+  indice: Travail, capital, mixte.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Travail : salaire. Capital : loyers, dividendes. Mixte : bénéfice de l''artisan.</mark>'
+- titre: La redistribution
+  difficulte: 2
+  type: application
+  enonce: |
+    Revenu primaire : 2 000 €. Impôts et cotisations : 500 €. Prestations sociales : 200 €. Calculer le revenu disponible.
+  indice: Revenu primaire − prélèvements + prestations.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 000 − 500 + 200 = 1 700 €.</mark>
+- titre: Partage de la valeur ajoutée
+  difficulte: 3
+  type: application
+  enonce: |
+    Une entreprise crée 1 million € de valeur ajoutée. Comment se répartit-elle ?
+  indice: Salariés, État, prêteurs, actionnaires, entreprise.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Salaires et cotisations, impôts, intérêts, dividendes et part mise en réserve (autofinancement).</mark>

@@ -35,3 +35,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Oui, il est encore dans le délai.</mark>
+- titre: Consentement vicié
+  difficulte: 3
+  type: application
+  enonce: |
+    Un vendeur cache volontairement qu'une voiture a eu un grave accident. Quel vice du consentement ?
+  indice: Une tromperie.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le dol ; l'acheteur peut demander la nullité du contrat et des dommages et intérêts.</mark>
+- titre: Capacité
+  difficulte: 2
+  type: application
+  enonce: |
+    Un mineur de 15 ans achète une console à 400 €. Le contrat est-il valable ?
+  indice: Actes de la vie courante.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>En principe non : ce n''est pas un acte de la vie courante ; les parents peuvent en demander la nullité.</mark>'

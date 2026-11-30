@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Un échange entre savoir-faire et redevances, entre partenaires indépendants.</mark>
+- titre: Parasitisme
+  difficulte: 2
+  type: application
+  enonce: |
+    Une marque copie l'univers publicitaire d'un concurrent célèbre pour profiter de sa notoriété. Comment qualifier ce comportement ?
+  indice: Profiter des efforts d'autrui.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Du parasitisme, une forme de concurrence déloyale.</mark>
+- titre: Entente illicite
+  difficulte: 3
+  type: application
+  enonce: |
+    Trois entreprises de travaux publics se répartissent les marchés publics d'une région. Quelle pratique ? Quelle autorité sanctionne ?
+  indice: Pratique anticoncurrentielle.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une entente illicite ; l'Autorité de la concurrence peut prononcer des sanctions pécuniaires.</mark>
+- titre: Le contrat de franchise
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelles obligations le franchiseur a-t-il envers le franchisé ?
+  indice: Marque, savoir-faire, assistance.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Mettre à disposition sa marque, transmettre son savoir-faire et apporter une assistance pendant le contrat.</mark>

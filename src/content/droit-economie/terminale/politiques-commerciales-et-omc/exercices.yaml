@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>a) quota et b) norme : barrières non tarifaires ; c) droit de douane : barrière tarifaire.</mark>'
+- titre: Le libre-échange
+  difficulte: 2
+  type: application
+  enonce: |
+    Citer un avantage et une limite du libre-échange.
+  indice: Consommateurs et emplois.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Avantage : prix plus bas et choix plus large. Limite : disparition d''emplois dans les secteurs exposés à la concurrence.</mark>'
+- titre: Le rôle de l'OMC
+  difficulte: 3
+  type: application
+  enonce: |
+    Quel est le rôle de l'OMC ?
+  indice: Règles et différends.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Négocier des règles du commerce international, réduire les obstacles aux échanges et régler les différends entre États membres.</mark>
+- titre: Les quotas
+  difficulte: 2
+  type: application
+  enonce: |
+    Quel est l'effet d'un quota d'importation sur le prix intérieur ?
+  indice: Offre limitée.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Il limite les quantités importées : l''offre se réduit et le prix intérieur augmente.</mark>'

@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Une relance de la demande : dépenses publiques, baisse d''impôts, baisse des taux.</mark>'
+- titre: Contrats aidés
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi l'État finance-t-il une partie du salaire de certains contrats pour des chômeurs de longue durée ?
+  indice: Coût du travail et expérience.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour réduire le coût d'embauche et permettre à ces personnes de retrouver une expérience et une insertion.</mark>
+- titre: Allègements de cotisations
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi les allègements de cotisations patronales ciblent-ils les bas salaires ?
+  indice: Le travail peu qualifié est sensible au coût.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le coût du travail peu qualifié pèse sur l'embauche ; réduire ce coût favorise l'emploi de ces salariés.</mark>
+- titre: Indemnisation du chômage
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi l'indemnisation du chômage est-elle une politique passive ?
+  indice: Elle n'agit pas directement sur la création d'emplois.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle compense la perte de revenu sans agir directement sur le niveau de l'emploi ; elle soutient néanmoins la consommation.</mark>

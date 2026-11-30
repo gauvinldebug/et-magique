@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Forte force probante.
   revoir: cours
+- question: La médiation fait intervenir…
+  choix:
+  - un notaire obligatoirement
+  - un tiers qui aide les parties à trouver un accord
+  - un juge qui tranche
+  - la police
+  bonne: 1
+  explication: Mode amiable.
+  revoir: cours
+- question: Un acte juridique de plus de 1 500 € se prouve en principe…
+  choix:
+  - par tout moyen
+  - par serment uniquement
+  - par un écrit
+  - par témoignage seul
+  bonne: 2
+  explication: Article 1359 du Code civil.
+  revoir: cours
