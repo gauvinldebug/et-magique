@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: λ = v·T.
   revoir: cours
+- question: Une onde mécanique transporte…
+  choix:
+  - de l'énergie sans transport de matière
+  - de la matière
+  - de la lumière
+  - des électrons
+  bonne: 0
+  explication: Perturbation qui se propage.
+  revoir: cours
+- question: Le son se propage plus vite…
+  choix:
+  - dans le vide
+  - dans l'air que dans l'eau
+  - à la vitesse de la lumière
+  - dans les solides que dans l'air
+  bonne: 3
+  explication: Environ 5 000 m/s dans l'acier.
+  revoir: cours

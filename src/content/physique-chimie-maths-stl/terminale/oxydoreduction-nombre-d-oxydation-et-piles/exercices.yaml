@@ -47,3 +47,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Cu + 2 Ag⁺ → Cu²⁺ + 2 Ag ; électrons du cuivre vers l'argent.</mark>
+- titre: Quantité d'électricité
+  difficulte: 2
+  type: application
+  enonce: |
+    Une pile débite 0,10 A pendant 2 h. Calcule la charge et la quantité d'électrons échangés (F = 96 500 C/mol).
+  indice: Q = I t, n = Q / F.
+  etapes:
+  - type: calcul
+    titre: Charge
+    texte: 0,10 × 7 200 = 720 C.
+  - type: conc
+    titre: Réponse
+    texte: <mark>n(e⁻) = 720 / 96 500 ≈ 7,5 × 10⁻³ mol.</mark>
+- titre: Nombre d'oxydation du soufre
+  difficulte: 2
+  type: application
+  enonce: |
+    Calcule le nombre d'oxydation du soufre dans SO₄²⁻ et dans H₂S.
+  indice: 'O : −II, H : +I.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>+VI dans SO₄²⁻ ; −II dans H₂S.</mark>

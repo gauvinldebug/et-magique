@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Les longueurs d'onde absorbées manquent.
   revoir: cours
+- question: Un photon de plus grande fréquence a…
+  choix:
+  - une longueur d'onde plus grande
+  - aucune énergie
+  - une énergie plus grande
+  - une énergie plus petite
+  bonne: 2
+  explication: E = h f.
+  revoir: cours
+- question: Les rayons gamma sont…
+  choix:
+  - moins énergétiques que la radio
+  - les ondes électromagnétiques les plus énergétiques
+  - des ondes sonores
+  - visibles
+  bonne: 1
+  explication: Très faible longueur d'onde.
+  revoir: cours

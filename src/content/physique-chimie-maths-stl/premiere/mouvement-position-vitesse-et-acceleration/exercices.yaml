@@ -44,3 +44,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Euler donne 0,5 m contre 1,0 m exact ; il faut réduire Δt.</mark>
+- titre: Équation horaire
+  difficulte: 2
+  type: application
+  enonce: |
+    x(t) = 2t² + 3t + 1 (en m, t en s). Donne v(t), a(t) et la vitesse à t = 2 s.
+  indice: Dériver.
+  etapes:
+  - type: calcul
+    titre: Dérivées
+    texte: v(t) = 4t + 3 ; a = 4 m/s².
+  - type: conc
+    titre: Réponse
+    texte: <mark>v(2) = 11 m/s.</mark>
+- titre: Mouvement uniforme
+  difficulte: 1
+  type: application
+  enonce: |
+    Un train roule à 250 km/h constant. Quelle distance parcourt-il en 18 min ?
+  indice: d = v × t.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>250 × 0,3 = 75 km.</mark>

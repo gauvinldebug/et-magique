@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: u(m) reste la même pour une masse plus grande.
   revoir: cours
+- question: L'incertitude relative s'exprime en…
+  choix:
+  - pourcentage
+  - mètres
+  - grammes
+  - secondes
+  bonne: 0
+  explication: u(x) / x.
+  revoir: cours
+- question: Une incertitude de type B est évaluée…
+  choix:
+  - par répétition des mesures
+  - au hasard
+  - par le professeur
+  - à partir des caractéristiques de l'instrument
+  bonne: 3
+  explication: Notice, graduation.
+  revoir: cours

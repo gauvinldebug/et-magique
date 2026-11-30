@@ -47,3 +47,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>a ≈ 1,8 m/s².</mark>
+- titre: Principe des actions réciproques
+  difficulte: 2
+  type: application
+  enonce: |
+    Un livre est posé sur une table. Cite deux forces qui forment une paire d'actions réciproques.
+  indice: Troisième loi de Newton.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La force exercée par le livre sur la table et la force exercée par la table sur le livre : même valeur, sens opposés.</mark>'
+- titre: Deuxième loi
+  difficulte: 3
+  type: application
+  enonce: |
+    Une force constante de 600 N agit sur une moto de 200 kg (frottements négligés) pendant 5 s depuis l'arrêt. Calcule sa vitesse finale.
+  indice: Δv = (F/m) Δt.
+  etapes:
+  - type: calcul
+    titre: Accélération
+    texte: a = 600 / 200 = 3 m/s².
+  - type: conc
+    titre: Réponse
+    texte: <mark>v = 3 × 5 = 15 m/s.</mark>

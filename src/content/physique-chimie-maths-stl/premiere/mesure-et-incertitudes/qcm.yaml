@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Écart inférieur à deux incertitudes-types.
   revoir: cours
+- question: Une erreur systématique…
+  choix:
+  - décale toutes les mesures dans le même sens
+  - change au hasard
+  - disparaît en répétant les mesures
+  - n'existe pas
+  bonne: 0
+  explication: Défaut d'étalonnage par exemple.
+  revoir: cours
+- question: Le z-score compare…
+  choix:
+  - deux masses
+  - deux températures
+  - la moyenne et la médiane
+  - l'écart à la référence à l'incertitude
+  bonne: 3
+  explication: Compatible si z ≤ 2.
+  revoir: cours

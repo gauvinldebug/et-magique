@@ -44,3 +44,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Les liaisons hydrogène de l'éthanol, plus fortes, élèvent sa température d'ébullition.</mark>
+- titre: Électronégativité
+  difficulte: 2
+  type: application
+  enonce: |
+    Dans la liaison O–H, quel atome porte la charge partielle négative ? Justifie.
+  indice: Le plus électronégatif.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''oxygène, plus électronégatif que l''hydrogène, attire les électrons de la liaison : δ⁻ sur O, δ⁺ sur H.</mark>'
+- titre: Températures d'ébullition
+  difficulte: 3
+  type: bac
+  enonce: |
+    Le méthane bout à −162 °C, l'eau à 100 °C, alors que leurs masses molaires sont proches. Explique.
+  indice: Liaisons hydrogène.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'eau, polaire, forme des liaisons hydrogène entre ses molécules, qu'il faut rompre ; le méthane, apolaire, n'a que de faibles interactions de Van der Waals.</mark>

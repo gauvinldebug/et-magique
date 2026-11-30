@@ -44,3 +44,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Environ 11 500 ans.</mark>
+- titre: Désintégration β⁻
+  difficulte: 2
+  type: application
+  enonce: |
+    Le cobalt 60 (Z = 27) subit une désintégration β⁻. Écris l'équation (le noyau fils est le nickel, Ni).
+  indice: Conservation de A et Z.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>⁶⁰₂₇Co → ⁶⁰₂₈Ni + ⁰₋₁e.</mark>
+- titre: Loi de décroissance
+  difficulte: 3
+  type: application
+  enonce: |
+    N(t) = N₀ e^(−λt) avec λ = 0,1 an⁻¹. Calcule la demi-vie et la fraction restante après 20 ans.
+  indice: t½ = ln 2 / λ.
+  etapes:
+  - type: calcul
+    titre: Demi-vie
+    texte: 0,693 / 0,1 ≈ 6,9 ans.
+  - type: conc
+    titre: Réponse
+    texte: <mark>t½ ≈ 6,9 ans ; e^(−2) ≈ 13,5 % restant.</mark>

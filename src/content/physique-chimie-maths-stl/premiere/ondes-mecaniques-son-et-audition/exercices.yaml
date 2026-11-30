@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Environ 5,0 cm de profondeur.</mark>
+- titre: Retard entre deux micros
+  difficulte: 2
+  type: application
+  enonce: |
+    Deux micros sont espacés de 1,70 m. Un son les atteint avec 5,0 ms d'écart. Calcule la célérité du son.
+  indice: v = d / Δt.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>v = 1,70 / 0,0050 = 340 m/s.</mark>
+- titre: Niveau d'intensité
+  difficulte: 3
+  type: application
+  enonce: |
+    Une intensité sonore vaut 10⁻⁴ W/m². Calcule le niveau sonore (I₀ = 10⁻¹² W/m²).
+  indice: L = 10 log(I/I₀).
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L = 10 × log(10⁸) = 80 dB.</mark>

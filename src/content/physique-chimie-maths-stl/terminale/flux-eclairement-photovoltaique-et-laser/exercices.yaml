@@ -47,3 +47,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>2 × 10¹⁰ W/m², vingt millions de fois le Soleil ; 10 J déposés en 5 ms.</mark>
+- titre: Puissance d'un panneau
+  difficulte: 2
+  type: application
+  enonce: |
+    Un panneau de 2,0 m² reçoit 900 W/m² et a un rendement de 18 %. Calcule sa puissance électrique.
+  indice: P = η × E × S.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,18 × 900 × 2,0 = 324 W.</mark>
+- titre: Éclairement d'un pointeur
+  difficulte: 3
+  type: bac
+  enonce: |
+    Un pointeur laser de 1 mW a un faisceau de 1 mm² de section. Compare son éclairement à celui du Soleil (environ 1 000 W/m²).
+  indice: P / S.
+  etapes:
+  - type: calcul
+    titre: Éclairement
+    texte: 10⁻³ / 10⁻⁶ = 1 000 W/m².
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Autant que le Soleil, mais concentré sur un point de la rétine par le cristallin : il ne faut jamais le diriger vers les yeux.</mark>'

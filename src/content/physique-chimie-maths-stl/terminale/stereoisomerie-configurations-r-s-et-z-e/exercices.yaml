@@ -44,3 +44,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>(E)-but-2-ène ; Z et E sont des diastéréoisomères, leurs températures d'ébullition diffèrent (environ 1 °C et 4 °C).</mark>
+- titre: Isomérie Z/E
+  difficulte: 2
+  type: application
+  enonce: |
+    Le but-2-ène CH₃–CH=CH–CH₃ présente-t-il une isomérie Z/E ? Justifie.
+  indice: Deux groupes différents sur chaque carbone de la double liaison.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Oui : chaque carbone de la double liaison porte un H et un CH₃, différents ; on distingue le (Z) et le (E)-but-2-ène.</mark>'
+- titre: Nombre de stéréoisomères
+  difficulte: 2
+  type: application
+  enonce: |
+    Une molécule a deux carbones asymétriques et aucune autre source de stéréoisomérie. Combien de stéréoisomères au maximum ?
+  indice: 2ⁿ.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>2² = 4 stéréoisomères au maximum.</mark>

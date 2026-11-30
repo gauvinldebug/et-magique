@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: On obtient une droite de pente −k.
   revoir: cours
+- question: Pour une réaction d'ordre 1, ln[A] en fonction du temps donne…
+  choix:
+  - une droite croissante
+  - une constante
+  - une droite décroissante
+  - une parabole
+  bonne: 2
+  explication: Pente −k.
+  revoir: cours
+- question: Le temps de demi-réaction d'ordre 1…
+  choix:
+  - est nul
+  - ne dépend pas de la concentration initiale
+  - double si la concentration double
+  - est toujours d'une heure
+  bonne: 1
+  explication: t½ = ln 2 / k.
+  revoir: cours

@@ -47,3 +47,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>725 J, −600 J, 0 J ; l'énergie cinétique augmente de 125 J.</mark>
+- titre: Théorème de l'énergie cinétique
+  difficulte: 2
+  type: application
+  enonce: |
+    Une voiture de 1 200 kg passe de 10 à 20 m/s. Calcule le travail total des forces.
+  indice: ΔEc.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: ½ × 1 200 × (400 − 100) = 180 000 J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>180 kJ.</mark>
+- titre: Puissance d'un ascenseur
+  difficulte: 2
+  type: application
+  enonce: |
+    Un ascenseur monte 600 kg de 30 m en 20 s à vitesse constante. Calcule la puissance minimale du moteur (g = 9,8 N/kg).
+  indice: P = W / t.
+  etapes:
+  - type: calcul
+    titre: Travail
+    texte: 600 × 9,8 × 30 = 176 400 J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>P = 8 820 W, environ 8,8 kW.</mark>

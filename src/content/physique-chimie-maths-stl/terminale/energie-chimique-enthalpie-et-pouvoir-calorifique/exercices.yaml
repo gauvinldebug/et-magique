@@ -47,3 +47,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Environ 14 MJ/kg, deux fois moins que la valeur tabulée à cause des pertes thermiques.</mark>
+- titre: Énergie libérée
+  difficulte: 2
+  type: application
+  enonce: |
+    L'enthalpie de combustion du méthane vaut −890 kJ/mol. Quelle énergie libère la combustion de 4,0 mol ?
+  indice: Proportionnalité.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>4,0 × 890 = 3 560 kJ libérés.</mark>
+- titre: Calorimètre
+  difficulte: 3
+  type: application
+  enonce: |
+    La combustion de 1,0 g d'un combustible élève de 12 °C la température de 500 g d'eau (c = 4,18 J·g⁻¹·K⁻¹). Estime son pouvoir calorifique.
+  indice: Q = m c ΔT.
+  etapes:
+  - type: calcul
+    titre: Énergie
+    texte: 500 × 4,18 × 12 = 25 080 J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 25 kJ/g (pertes négligées).</mark>

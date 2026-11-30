@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: L'eau chaude retient moins les gaz.
   revoir: cours
+- question: Un solvant polaire dissout bien…
+  choix:
+  - les gaz apolaires uniquement
+  - rien
+  - les espèces polaires et ioniques
+  - les graisses
+  bonne: 2
+  explication: « Qui se ressemble s'assemble ».
+  revoir: cours
+- question: La solubilité s'exprime souvent en…
+  choix:
+  - Pa
+  - g/L
+  - mol
+  - °C
+  bonne: 1
+  explication: Masse maximale dissoute par litre.
+  revoir: cours

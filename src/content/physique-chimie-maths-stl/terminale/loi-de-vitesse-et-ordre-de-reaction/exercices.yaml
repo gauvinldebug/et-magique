@@ -47,3 +47,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le médicament agit environ 18 h.</mark>
+- titre: Décroissance d'ordre 1
+  difficulte: 3
+  type: application
+  enonce: |
+    Une réaction d'ordre 1 a une constante k = 0,0231 min⁻¹. Calcule t½ puis la fraction de réactif restant après 90 min.
+  indice: t½ = ln 2 / k.
+  etapes:
+  - type: calcul
+    titre: t½
+    texte: 0,693 / 0,0231 = 30 min.
+  - type: conc
+    titre: Réponse
+    texte: <mark>t½ = 30 min ; après 90 min (3 t½), il reste 1/8 du réactif.</mark>
+- titre: Unité de k
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelle est l'unité de la constante de vitesse k pour une réaction d'ordre 1 ? Pourquoi ?
+  indice: v = k [A].
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>En s⁻¹ (ou min⁻¹) : v en mol·L⁻¹·s⁻¹ divisée par [A] en mol·L⁻¹.</mark>'

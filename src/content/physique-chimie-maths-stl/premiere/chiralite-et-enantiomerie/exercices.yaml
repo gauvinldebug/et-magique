@@ -47,3 +47,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>L'alanine est chirale, la glycine non.</mark>
+- titre: Objets chiraux
+  difficulte: 1
+  type: application
+  enonce: |
+    Classe en chiral ou achiral : une main, une cuillère, une vis, une balle.
+  indice: Superposable à son image dans un miroir ?
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Chiraux : main, vis. Achiraux : cuillère, balle.</mark>'
+- titre: Médicament et énantiomères
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi deux énantiomères d'un médicament peuvent-ils avoir des effets différents dans l'organisme ?
+  indice: Récepteurs chiraux.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les récepteurs et enzymes du corps sont eux-mêmes chiraux : chaque énantiomère s''y ajuste différemment, comme une main dans un gant.</mark>'

@@ -47,3 +47,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Molécule amphiphile qui enferme l'huile dans des micelles dispersées dans l'eau.</mark>
+- titre: Dissolution d'un sel
+  difficulte: 2
+  type: application
+  enonce: |
+    Écris l'équation de dissolution du sulfate de sodium Na₂SO₄ et calcule [Na⁺] pour une solution à 0,05 mol/L.
+  indice: Stœchiométrie.
+  etapes:
+  - type: calcul
+    titre: Équation
+    texte: Na₂SO₄(s) → 2 Na⁺(aq) + SO₄²⁻(aq).
+  - type: conc
+    titre: Réponse
+    texte: <mark>[Na⁺] = 0,10 mol/L.</mark>
+- titre: Extraction
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pour extraire du diiode d'une solution aqueuse, choisis entre l'éthanol (miscible à l'eau) et le cyclohexane (non miscible, I₂ très soluble). Justifie.
+  indice: Solvant d'extraction.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le cyclohexane : il n''est pas miscible à l''eau et le diiode y est plus soluble ; l''éthanol se mélangerait à l''eau.</mark>'

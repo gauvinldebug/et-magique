@@ -41,3 +41,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Acide faible, réaction non totale avec double flèche.</mark>
+- titre: Couple acide-base
+  difficulte: 1
+  type: application
+  enonce: |
+    Donne la base conjuguée de CH₃COOH et l'acide conjugué de NH₃.
+  indice: Un H⁺ d'écart.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>CH₃COO⁻ et NH₄⁺.</mark>
+- titre: Produit ionique
+  difficulte: 2
+  type: application
+  enonce: |
+    Une solution a [H₃O⁺] = 2,0 × 10⁻⁹ mol/L à 25 °C. Calcule son pH et [HO⁻].
+  indice: Ke = 10⁻¹⁴.
+  etapes:
+  - type: calcul
+    titre: pH
+    texte: pH = −log(2,0 × 10⁻⁹) ≈ 8,7.
+  - type: conc
+    titre: Réponse
+    texte: <mark>pH ≈ 8,7 et [HO⁻] = 5,0 × 10⁻⁶ mol/L.</mark>

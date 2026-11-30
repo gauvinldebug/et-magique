@@ -47,3 +47,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Les deux membres sont égaux et v(0) = 0 : la fonction est bien solution.</mark>'
+- titre: Vitesse limite
+  difficulte: 2
+  type: application
+  enonce: |
+    Une bille de 10 g tombe dans un liquide avec un frottement f = k v, k = 0,49 kg/s (poussée d'Archimède négligée, g = 9,8 N/kg). Calcule la vitesse limite.
+  indice: Poids = frottement.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>v_lim = m g / k = 0,010 × 9,8 / 0,49 = 0,20 m/s.</mark>
+- titre: Régime transitoire
+  difficulte: 2
+  type: application
+  enonce: |
+    La vitesse s'écrit v(t) = 0,20(1 − e^(−t/0,02)). Au bout de combien de temps atteint-elle 95 % de la vitesse limite ?
+  indice: Environ 3τ.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 3 × 0,02 = 0,06 s.</mark>

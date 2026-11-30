@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Deux ions Cl⁻ par formule.
   revoir: cours
+- question: La concentration en masse et la concentration molaire sont liées par…
+  choix:
+  - Cm = C / M
+  - C = M / Cm
+  - Cm = C × M
+  - C = Cm × M
+  bonne: 2
+  explication: M en g/mol.
+  revoir: cours
+- question: Une fiole jaugée sert à…
+  choix:
+  - filtrer
+  - préparer un volume précis de solution
+  - chauffer une solution
+  - mesurer un pH
+  bonne: 1
+  explication: Trait de jauge.
+  revoir: cours

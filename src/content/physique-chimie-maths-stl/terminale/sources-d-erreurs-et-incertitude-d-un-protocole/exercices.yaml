@@ -44,3 +44,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>A est juste et peu fidèle ; B fidèle mais biaisé. On corrige l'erreur systématique de B ou on répète A.</mark>
+- titre: Incertitude relative
+  difficulte: 2
+  type: application
+  enonce: |
+    Une masse vaut 2,50 g ± 0,01 g et un volume 50,0 mL ± 0,1 mL. Calcule l'incertitude relative sur la concentration en masse.
+  indice: Somme quadratique des incertitudes relatives.
+  etapes:
+  - type: calcul
+    titre: Relatives
+    texte: 0,01/2,50 = 0,4 % ; 0,1/50,0 = 0,2 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>√(0,4² + 0,2²) ≈ 0,45 %.</mark>
+- titre: Améliorer un dosage
+  difficulte: 3
+  type: bac
+  enonce: |
+    Le volume équivalent d'un dosage est de 6,0 mL avec une burette à ± 0,05 mL. Comment réduire l'incertitude relative ?
+  indice: Augmenter le volume mesuré.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Prélever davantage de solution titrée ou diluer la solution titrante pour obtenir un volume équivalent plus grand (par exemple 15 mL).</mark>

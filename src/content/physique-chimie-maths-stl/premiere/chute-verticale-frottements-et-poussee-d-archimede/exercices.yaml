@@ -44,3 +44,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Non : le frottement de l''air et la poussée d''Archimède sont importants pour un objet léger et volumineux.</mark>'
+- titre: Poussée sur un bouchon
+  difficulte: 2
+  type: application
+  enonce: |
+    Un objet de 50 cm³ est totalement immergé dans l'eau (ρ = 1 000 kg/m³, g = 9,8 N/kg). Calcule la poussée d'Archimède.
+  indice: Π = ρ V g.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 1 000 × 50 × 10⁻⁶ × 9,8 = 0,49 N.
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,49 N.</mark>
+- titre: Hauteur de chute
+  difficulte: 2
+  type: application
+  enonce: |
+    Un objet lâché sans vitesse tombe en chute libre pendant 2 s. Calcule sa vitesse finale et la hauteur parcourue (g = 9,8 m/s²).
+  indice: v = g t, h = ½ g t².
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>v = 19,6 m/s et h = 19,6 m.</mark>

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Elle n'est pas superposable à son image.
   revoir: cours
+- question: Un mélange racémique contient…
+  choix:
+  - les deux énantiomères en quantités égales
+  - un seul énantiomère
+  - des diastéréoisomères
+  - de l'eau pure
+  bonne: 0
+  explication: 50/50.
+  revoir: cours
+- question: Une molécule chirale…
+  choix:
+  - est toujours symétrique
+  - n'a pas de carbone
+  - est toujours un gaz
+  - n'est pas superposable à son image dans un miroir
+  bonne: 3
+  explication: Comme une main.
+  revoir: cours

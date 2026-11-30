@@ -44,3 +44,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>A = 4, T = 10 ms, f = 100 Hz, s(0) = 2.</mark>
+- titre: Valeurs remarquables
+  difficulte: 1
+  type: application
+  enonce: |
+    Donne cos(π/3), sin(π/6) et cos(π/4).
+  indice: Cercle trigonométrique.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>cos(π/3) = 0,5 ; sin(π/6) = 0,5 ; cos(π/4) = √2/2.</mark>
+- titre: Pulsation
+  difficulte: 2
+  type: application
+  enonce: |
+    Un signal s'écrit u(t) = 230√2 sin(100πt). Donne sa pulsation, sa fréquence et sa valeur maximale.
+  indice: ω = 2πf.
+  etapes:
+  - type: calcul
+    titre: Fréquence
+    texte: ω = 100π rad/s donc f = 50 Hz.
+  - type: conc
+    titre: Réponse
+    texte: <mark>ω = 100π rad/s, f = 50 Hz, U_max = 230√2 ≈ 325 V.</mark>

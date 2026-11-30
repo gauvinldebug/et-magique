@@ -44,3 +44,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Acidifier la phase aqueuse jusqu'à un pH de 3 ou moins.</mark>
+- titre: pH d'un acide faible
+  difficulte: 3
+  type: application
+  enonce: |
+    Une solution d'acide éthanoïque à 0,10 mol/L a un pH de 2,9. Calcule le coefficient de dissociation.
+  indice: α = [H₃O⁺] / C.
+  etapes:
+  - type: calcul
+    titre: '[H₃O⁺]'
+    texte: 10⁻²·⁹ ≈ 1,26 × 10⁻³ mol/L.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>α ≈ 1,3 % : l''acide est faiblement dissocié.</mark>'
+- titre: Comparer deux acides
+  difficulte: 2
+  type: application
+  enonce: |
+    L'acide méthanoïque a un pKa de 3,8, l'acide éthanoïque 4,8. Lequel est le plus fort ?
+  indice: pKa plus petit.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'acide méthanoïque, de pKa plus faible (Ka plus grand).</mark>

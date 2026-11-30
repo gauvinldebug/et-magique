@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: (1/2)³.
   revoir: cours
+- question: Lors d'une désintégration β⁺, il est émis…
+  choix:
+  - un noyau d'hélium
+  - un neutron
+  - un positon
+  - un électron
+  bonne: 2
+  explication: Antiparticule de l'électron.
+  revoir: cours
+- question: La demi-vie d'un radionucléide…
+  choix:
+  - est toujours d'un an
+  - est caractéristique de ce noyau
+  - dépend de la température
+  - dépend de la quantité initiale
+  bonne: 1
+  explication: Constante.
+  revoir: cours

@@ -44,3 +44,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>2,01³ ≈ 8,12 (valeur exacte 8,120601).</mark>
+- titre: Dériver un cosinus
+  difficulte: 2
+  type: application
+  enonce: |
+    Calcule la dérivée de f(t) = 5 cos(100πt).
+  indice: (cos(at))' = −a sin(at).
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: f'(t) = −500π sin(100πt).
+  - type: conc
+    titre: Réponse
+    texte: <mark>f'(t) = −500π sin(100πt).</mark>
+- titre: Tangente
+  difficulte: 2
+  type: application
+  enonce: |
+    Soit f(x) = x³ − 2x. Donne l'équation de la tangente au point d'abscisse 1.
+  indice: y = f'(a)(x − a) + f(a).
+  etapes:
+  - type: calcul
+    titre: Valeurs
+    texte: f(1) = −1 ; f'(x) = 3x² − 2 donc f'(1) = 1.
+  - type: conc
+    titre: Réponse
+    texte: <mark>y = x − 2.</mark>

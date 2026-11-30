@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Le cosinus d'un angle obtus est négatif.
   revoir: cours
+- question: ‖u‖² est égal à…
+  choix:
+  - u · u
+  - 2u
+  - u + u
+  - '0'
+  bonne: 0
+  explication: Le carré scalaire.
+  revoir: cours
+- question: Le travail d'une force perpendiculaire au déplacement est…
+  choix:
+  - maximal
+  - négatif
+  - égal au poids
+  - nul
+  bonne: 3
+  explication: cos 90° = 0.
+  revoir: cours

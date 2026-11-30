@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Composée avec ln.
   revoir: cours
+- question: La dérivée de (2x + 1)³ est…
+  choix:
+  - 6(2x + 1)²
+  - 3(2x + 1)²
+  - (2x + 1)²
+  - 2(2x + 1)³
+  bonne: 0
+  explication: (uⁿ)' = n u' uⁿ⁻¹.
+  revoir: cours
+- question: Une primitive de e^(2x) est…
+  choix:
+  - 2 e^(2x)
+  - e^(2x)
+  - e^x
+  - ½ e^(2x)
+  bonne: 3
+  explication: On divise par le coefficient.
+  revoir: cours

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il augmente avec la masse.
   revoir: cours
+- question: En régime permanent, la vitesse est…
+  choix:
+  - croissante
+  - infinie
+  - constante
+  - nulle
+  bonne: 2
+  explication: La somme des forces est nulle.
+  revoir: cours
+- question: Un frottement visqueux est proportionnel…
+  choix:
+  - à la température seule
+  - à la vitesse
+  - à la masse
+  - au temps
+  bonne: 1
+  explication: f = k v.
+  revoir: cours

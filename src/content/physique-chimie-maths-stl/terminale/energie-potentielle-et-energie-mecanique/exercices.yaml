@@ -41,3 +41,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Environ 59 MW disponibles.</mark>
+- titre: Énergie d'un barrage
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelle énergie potentielle possèdent 1 000 m³ d'eau situés 100 m au-dessus d'une turbine (g = 9,8 N/kg) ?
+  indice: Ep = m g h.
+  etapes:
+  - type: calcul
+    titre: Masse
+    texte: 10⁶ kg.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ep = 10⁶ × 9,8 × 100 = 9,8 × 10⁸ J, soit environ 272 kWh.</mark>
+- titre: Pendule
+  difficulte: 2
+  type: application
+  enonce: |
+    Un pendule lâché à 20 cm au-dessus de sa position la plus basse, sans frottement. Calcule sa vitesse en bas (g = 9,8 N/kg).
+  indice: v = √(2 g h).
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>v = √(2 × 9,8 × 0,20) ≈ 1,98 m/s.</mark>

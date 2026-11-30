@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: 1 000 W × 3 600 s.
   revoir: cours
+- question: La conservation de l'énergie signifie que…
+  choix:
+  - l'énergie totale reçue égale l'énergie utile plus les pertes
+  - l'énergie disparaît
+  - le rendement vaut toujours 1
+  - on peut créer de l'énergie
+  bonne: 0
+  explication: Bilan énergétique.
+  revoir: cours
+- question: Un alternateur convertit…
+  choix:
+  - l'énergie électrique en lumière
+  - la chaleur en mouvement
+  - l'énergie chimique en chaleur
+  - l'énergie mécanique en énergie électrique
+  bonne: 3
+  explication: Dans les centrales.
+  revoir: cours

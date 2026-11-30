@@ -38,3 +38,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Non compatible : il faut chercher une erreur systématique (frottements, mesure de hauteur).</mark>'
+- titre: Moyenne et écart-type
+  difficulte: 2
+  type: application
+  enonce: |
+    Cinq mesures d'une période : 1,02 ; 1,00 ; 1,03 ; 0,99 ; 1,01 s. Calcule la moyenne et l'incertitude-type (écart-type 0,016 s).
+  indice: u = σ / √N.
+  etapes:
+  - type: calcul
+    titre: Moyenne
+    texte: 1,01 s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>T = 1,010 ± 0,007 s.</mark>
+- titre: Chiffres significatifs
+  difficulte: 1
+  type: application
+  enonce: |
+    Combien de chiffres significatifs dans 0,0250 ; 3,40 × 10³ ; 102 ?
+  indice: Zéros de tête non comptés.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>3, 3 et 3.</mark>

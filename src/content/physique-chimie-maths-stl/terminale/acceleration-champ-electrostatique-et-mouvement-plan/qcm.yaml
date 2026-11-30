@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: F = qE avec q < 0.
   revoir: cours
+- question: Le champ électrostatique s'exprime en…
+  choix:
+  - C
+  - J
+  - V/m
+  - N
+  bonne: 2
+  explication: Ou N/C.
+  revoir: cours
+- question: La trajectoire d'un projectile en chute libre est…
+  choix:
+  - une spirale
+  - une parabole
+  - une droite verticale toujours
+  - un cercle
+  bonne: 1
+  explication: Si la vitesse initiale n'est pas verticale.
+  revoir: cours

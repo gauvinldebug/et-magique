@@ -44,3 +44,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Les deux vont vers le +, la protéine −5e 2,5 fois plus vite.</mark>
+- titre: Force sur un électron
+  difficulte: 2
+  type: application
+  enonce: |
+    Un électron (q = −1,6 × 10⁻¹⁹ C) est placé dans un champ E = 2,0 × 10⁴ V/m. Calcule la force et son sens.
+  indice: F = |q| E.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>F = 3,2 × 10⁻¹⁵ N, de sens opposé au champ.</mark>
+- titre: Portée d'un tir
+  difficulte: 3
+  type: application
+  enonce: |
+    Une balle est lancée horizontalement à 5 m/s d'une hauteur de 1,25 m (g = 10 m/s²). À quelle distance touche-t-elle le sol ?
+  indice: Temps de chute puis distance.
+  etapes:
+  - type: calcul
+    titre: Temps
+    texte: 1,25 = 5 t² donc t = 0,5 s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>x = 5 × 0,5 = 2,5 m.</mark>

@@ -47,3 +47,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Vent → rotor → génératrice → réseau, avec dissipation thermique à chaque étape.</mark>
+- titre: Énergie perdue
+  difficulte: 2
+  type: application
+  enonce: |
+    Un moteur de rendement 80 % fournit 2 kWh d'énergie utile. Quelle énergie a-t-il reçue et perdue ?
+  indice: E reçue = E utile / η.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Reçue : 2,5 kWh ; perdue : 0,5 kWh (surtout en chaleur).</mark>'
+- titre: Centrale hydraulique
+  difficulte: 3
+  type: bac
+  enonce: |
+    Décris la chaîne énergétique d'une centrale hydroélectrique.
+  indice: Potentielle, cinétique, électrique.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Énergie potentielle de l'eau retenue, transformée en énergie cinétique, puis mécanique par la turbine, puis électrique par l'alternateur, avec des pertes thermiques à chaque étape.</mark>

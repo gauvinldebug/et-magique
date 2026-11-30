@@ -44,3 +44,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Enzymatique, hétérogène, homogène.</mark>
+- titre: Facteurs cinétiques
+  difficulte: 2
+  type: application
+  enonce: |
+    Cite trois facteurs qui accélèrent une réaction et un exemple d'usage quotidien.
+  indice: Température, concentration, catalyseur.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Température (cuisson), concentration des réactifs, catalyseur (pot catalytique) ; on ralentit au contraire les réactions au réfrigérateur.</mark>
+- titre: Vitesse moyenne
+  difficulte: 2
+  type: application
+  enonce: |
+    La concentration d'un produit passe de 0 à 0,030 mol/L en 60 s. Calcule la vitesse moyenne d'apparition.
+  indice: Δc / Δt.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,030 / 60 = 5,0 × 10⁻⁴ mol·L⁻¹·s⁻¹.</mark>

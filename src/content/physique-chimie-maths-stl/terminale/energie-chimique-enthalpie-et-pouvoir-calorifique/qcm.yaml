@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Corps simple stable.
   revoir: cours
+- question: Une réaction endothermique…
+  choix:
+  - a ΔH négatif
+  - est une combustion
+  - absorbe de l'énergie thermique
+  - libère de la chaleur
+  bonne: 2
+  explication: ΔH > 0.
+  revoir: cours
+- question: Le pouvoir calorifique s'exprime en…
+  choix:
+  - Pa
+  - kJ/kg
+  - kJ/mol·K
+  - W
+  bonne: 1
+  explication: Énergie par masse de combustible.
+  revoir: cours
