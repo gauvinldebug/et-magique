@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Rendu célèbre par Michael Moschen.
   revoir: cours
+- question: 'Dans la notation siteswap, la moyenne des chiffres donne :'
+  choix:
+  - la hauteur maximale en mètres
+  - le nombre de jongleurs
+  - le nombre d'objets
+  - la durée du numéro
+  bonne: 2
+  explication: '« 441 » : 3 balles.'
+  revoir: cours
+- question: 'Phia Ménard jongle dans *P.P.P.* avec :'
+  choix:
+  - des chapeaux
+  - des balles de glace
+  - des pommes
+  - des massues enflammées
+  bonne: 1
+  explication: La glace fond pendant le spectacle.
+  revoir: cours

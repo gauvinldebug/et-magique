@@ -23,3 +23,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Elle remet en cause la hiérarchie, l'image du corps et l'ordre politique.</mark>
+- titre: Quelle règle ?
+  difficulte: 2
+  type: application
+  enonce: |
+    Dans *Accumulation* (1971) de Trisha Brown, quelle est la règle de composition ?
+  indice: Ajouter un geste.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: 'On ajoute un geste à chaque reprise de la phrase : 1 ; 1-2 ; 1-2-3...'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'accumulation progressive des gestes.</mark>
+- titre: Danser sur un mur
+  difficulte: 2
+  type: application
+  enonce: |
+    Que remet en cause *Man Walking Down the Side of a Building* (1970) ?
+  indice: Lieu, gravité.
+  etapes:
+  - type: methode
+    titre: Lieu
+    texte: La danse quitte le théâtre pour la façade d'un immeuble.
+  - type: methode
+    titre: Corps
+    texte: 'Le danseur marche à la verticale, retenu par un harnais : le rapport à la gravité est renversé.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le lieu de la danse et la gravité.</mark>
+- titre: Moderne ou post-moderne ?
+  difficulte: 3
+  type: piege
+  enonce: |
+    Un élève classe Martha Graham dans la post-modern dance. Corrige.
+  indice: Expression, technique.
+  etapes:
+  - type: methode
+    titre: Correction
+    texte: 'Graham appartient à la danse moderne : une danse expressive, avec une technique fondée sur la contraction et le relâchement.'
+  - type: methode
+    titre: Différence
+    texte: La post-modern dance refuse justement l'expression des émotions et la virtuosité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Graham est moderne ; la post-modern dance réagit contre ce modèle.</mark>

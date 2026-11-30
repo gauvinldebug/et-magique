@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Ce que la pièce veut dire.
   revoir: cours
+- question: 'Danser une phrase du dernier geste au premier s''appelle :'
+  choix:
+  - la rétrogradation
+  - l'accumulation
+  - l'unisson
+  - le canon
+  bonne: 0
+  explication: On remonte la phrase à l'envers.
+  revoir: cours
+- question: 'Le contrepoint en danse consiste à :'
+  choix:
+  - danser tous la même chose
+  - reprendre un geste en décalé
+  - rester immobile
+  - faire exécuter des motifs différents en même temps
+  bonne: 3
+  explication: Comme plusieurs voix en musique.
+  revoir: cours

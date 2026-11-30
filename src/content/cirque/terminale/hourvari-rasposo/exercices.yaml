@@ -23,3 +23,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le corps et l'objet manipulés rapprochent les deux éléments du programme.</mark>
+- titre: Une fiche de moment
+  difficulte: 2
+  type: methode
+  enonce: |
+    Construis une fiche de moment pour la séquence de fil de fer de *Hourvari*.
+  indice: Ce qu'on voit, discipline, rapport au public, question.
+  etapes:
+  - type: methode
+    titre: Contenu
+    texte: 'Discipline : équilibre sur fil. Ce qu''on voit : Marie Molliens évolue sur le câble, entre suspension et équilibre. Rapport au public : la piste ronde place le public tout autour, au plus près du risque. Question : la transmission (savoir-faire familial) et le vrai risque mis en scène.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une fiche qui relie le moment aux grandes questions du spectacle.</mark>
+- titre: Guignol
+  difficulte: 2
+  type: application
+  enonce: |
+    D'où vient la figure de Guignol et pourquoi est-elle intéressante dans un spectacle de cirque ?
+  indice: Marionnette lyonnaise.
+  etapes:
+  - type: methode
+    titre: Origine
+    texte: Une marionnette du théâtre populaire lyonnais du XIXe siècle.
+  - type: methode
+    titre: Intérêt
+    texte: 'Elle pose la question du vivant et de l''inerte : qui manipule qui, entre la marionnette et l''acrobate ?'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une figure populaire qui interroge la manipulation.</mark>
+- titre: Un spectacle qui divise
+  difficulte: 3
+  type: application
+  enonce: |
+    Comment utiliser dans une copie le fait que *Hourvari* a reçu des critiques partagées ?
+  indice: Argumenter.
+  etapes:
+  - type: methode
+    titre: Méthode
+    texte: Présenter les points salués (portés, voltige, fil, liberté) et les réserves (spectacle jugé décousu, malaise autour de Guignol).
+  - type: methode
+    titre: Prise de position
+    texte: 'Donner son propre avis argumenté : le désordre peut être vu comme un choix lié au titre.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Comme matière à un débat argumenté, pas comme un verdict.</mark>

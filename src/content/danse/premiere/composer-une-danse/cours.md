@@ -55,6 +55,29 @@ On improvise à partir de consignes (« bouger seulement avec les coudes », « 
 
 On organise les parties : un début qui installe, un développement, une fin. On choisit l'**espace scénique** (où sont les danseurs, quels trajets) et le rapport au son : musique, silence, voix, bruit.
 
+## 5. Les procédés de composition en détail
+
+Les chorégraphes disposent d'une boîte à outils de procédés, à combiner :
+
+- l'**accumulation** : on ajoute un geste à chaque reprise d'une phrase (1 ; 1-2 ; 1-2-3...). Trisha Brown en a fait le principe de ses *Accumulations* ;
+- la **rétrogradation** : on danse une phrase à l'envers, du dernier geste au premier ;
+- le **miroir** : deux danseurs se font face et font le même geste en symétrie ;
+- la **question-réponse** : un danseur propose un geste, un autre lui répond par un autre geste ;
+- le **contrepoint** : plusieurs danseurs exécutent des motifs différents en même temps, comme les voix d'une musique ;
+- le **lâcher-rattraper** ou le **contact** : le poids est partagé entre partenaires.
+
+Le choix du procédé dépend de l'intention : l'unisson exprime la force du groupe, le canon une contagion, le contrepoint la diversité ou le désordre.
+
+## 6. Le rôle du chorégraphe, de l'interprète et du spectateur
+
+Dans le cours de danse, chaque élève occupe trois rôles :
+
+- **chorégraphe** : il invente, choisit, organise et justifie ses choix ;
+- **interprète** : il danse avec précision et engagement, mémorise et donne du sens au mouvement ;
+- **spectateur** : il observe, décrit avec le vocabulaire juste et donne un retour argumenté.
+
+Ces trois regards se nourrissent. Regarder les autres aide à composer ; danser les propositions des autres aide à comprendre ce que le mouvement transmet.
+
 ## Exemple guidé
 
 Intention : la solitude dans la foule. Comment la mettre en danse ?

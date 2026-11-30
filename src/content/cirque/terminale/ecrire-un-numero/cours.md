@@ -55,6 +55,20 @@ Le public perçoit le risque : hauteur, vitesse, absence de filet, chute évité
 
 L'agrès peut être un partenaire, un obstacle, un personnage. Le regard, les silences et les adresses au public donnent du sens à la prouesse : on ne montre pas seulement ce qu'on sait faire, on le fait vivre.
 
+## 5. La musique, la lumière et le costume
+
+Un numéro ne se résume pas aux figures. Les autres éléments de la scène construisent son sens :
+
+- la **musique** : elle donne le rythme, soutient la tension ou crée un contraste. Un numéro de trapèze sur une musique très douce peut rendre le risque encore plus sensible. Le **silence** est aussi un choix fort : on entend le souffle, l'agrès qui grince ;
+- la **lumière** : une poursuite isole l'artiste ; un contre-jour crée une silhouette ; un noir soudain peut couper l'élan ;
+- le **costume** : il définit le personnage, mais il doit permettre le mouvement et la sécurité (pas de tissu flottant dans une figure aérienne qui pourrait s'accrocher).
+
+## 6. Écrire le numéro : la feuille de route
+
+Pour fixer le numéro, on rédige une **feuille de route** : un tableau minute par minute avec, pour chaque moment, la figure, l'intention, la musique, la lumière et le placement dans l'espace. Elle sert à répéter, à transmettre aux techniciens, et à vérifier que la courbe de tension est respectée.
+
+On répète ensuite le numéro dans son ensemble, sous le regard d'un **œil extérieur** (un partenaire ou un metteur en piste) qui juge le rythme et la lisibilité.
+
 ## Exemple guidé
 
 Un numéro de mât chinois sur le thème de l'escalade d'une montagne. Comment le construire ?

@@ -23,3 +23,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Chaque variation change un bouton.</mark>
+- titre: Accumulation
+  difficulte: 2
+  type: application
+  enonce: |
+    À partir de trois gestes (A : lever le bras, B : tourner, C : s'asseoir), écris la séquence obtenue par accumulation.
+  indice: On ajoute un geste à chaque reprise.
+  etapes:
+  - type: methode
+    titre: Séquence
+    texte: A ; A-B ; A-B-C.
+  - type: conc
+    titre: Réponse
+    texte: <mark>A, puis A-B, puis A-B-C.</mark>
+- titre: Choisir un procédé
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour exprimer une rumeur qui se propage dans une foule, quel procédé de composition choisir ? Justifie.
+  indice: Décalage dans le temps.
+  etapes:
+  - type: methode
+    titre: Choix
+    texte: 'Le canon : le même geste passe d''un danseur à l''autre avec un décalage.'
+  - type: methode
+    titre: Effet
+    texte: On voit le mouvement se transmettre comme une contagion.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le canon, qui fait circuler le geste.</mark>
+- titre: Retour de spectateur
+  difficulte: 2
+  type: methode
+  enonce: |
+    Transforme ce retour vague en retour argumenté : « J'ai bien aimé la fin. »
+  indice: Décrire, puis dire l'effet.
+  etapes:
+  - type: methode
+    titre: Méthode
+    texte: Décrire précisément ce qu'on a vu, puis l'effet ressenti.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple : « À la fin, tous les danseurs s''immobilisent sauf un, qui continue seul en tournant : cela m''a donné une impression de solitude. »</mark>'

@@ -63,6 +63,20 @@ Le correcteur évalue l'invention, mais surtout la **cohérence** et la **justif
 
 Un schéma de la piste vue de dessus, avec les trajets, et un croquis d'un moment clé rendent la proposition concrète.
 
+## 4. Le vocabulaire de l'analyse
+
+Une copie convaincante emploie un vocabulaire précis, toujours relié à un effet :
+
+- **espace** : piste circulaire, scène frontale, bi-frontale, verticalité, hauteur, proximité du public ;
+- **corps** : portés, voltige, appuis, équilibre, suspension, chute, élan ;
+- **objets et agrès** : manipulation, lancer, rebond, contact, agrès fixe ou mobile ;
+- **temps** : suspension, accélération, rupture, répétition, climax ;
+- **dramaturgie** : personnage, situation, fil rouge, adresse au public, rapport entre les artistes.
+
+Exemple de phrase réussie : « Sur la photographie, la voltigeuse est saisie au sommet de sa trajectoire, le corps tendu, au-dessus du porteur qui la regarde : la suspension rend visible à la fois la confiance et le risque. »
+
+Comme pour la danse ou le théâtre, une observation sans effet n'apporte rien, et une interprétation sans observation paraît fragile.
+
 ## Exemple guidé
 
 Question : « Le jongleur peut-il raconter une histoire ? »

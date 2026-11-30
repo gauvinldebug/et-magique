@@ -54,6 +54,28 @@ Le jongleur lance et rattrape des balles, massues, anneaux. Il joue sur le nombr
 
 Le clown blanc, élégant et autoritaire, s'oppose traditionnellement à l'**auguste**, au nez rouge et maladroit. Aujourd'hui, le clown est souvent seul et travaille l'échec, le silence et la complicité avec la salle.
 
+## 5. Les agrès et la sécurité
+
+Chaque discipline a ses **agrès**, et chacun demande un apprentissage progressif et des règles de sécurité :
+
+- les **aériens** : longe (harnais relié à une corde tenue par un partenaire) pendant l'apprentissage, tapis de réception, vérification des accroches avant chaque séance ;
+- les **acrobaties** : tapis, parade (un partenaire prêt à aider ou rattraper), échauffement complet ;
+- l'**équilibre** : fil d'abord bas, puis progressivement plus haut ;
+- la **jonglerie** : peu de danger physique, mais attention aux objets lourds ou tranchants.
+
+La **parade** est une compétence essentielle : savoir se placer et aider un partenaire en toute sécurité. Au cirque, on ne travaille jamais seul sur une figure dangereuse.
+
+## 6. Les disciplines au-delà des familles
+
+Certaines disciplines mêlent plusieurs familles :
+
+- la **roue Cyr**, grand anneau dans lequel l'artiste tourne : équilibre et acrobatie ;
+- la **bascule**, planche sur laquelle on fait sauter un voltigeur : acrobatie collective ;
+- le **mât chinois**, poteau vertical sur lequel on grimpe et on chute : acrobatie et aérien ;
+- le **trampoline mural**, qui mêle saut et chute.
+
+Les artistes contemporains inventent aussi leurs propres agrès, parfois à partir d'objets du quotidien : échelles, chaises, structures mobiles.
+
 ## Exemple guidé
 
 Une artiste monte le long d'un tissu, s'y enroule, puis se laisse tomber en se déroulant jusqu'à quelques mètres du sol. Famille et effet ?

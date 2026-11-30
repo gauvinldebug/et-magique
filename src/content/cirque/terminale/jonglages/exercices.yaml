@@ -23,3 +23,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>La matière qui se transforme devient une image de la métamorphose.</mark>
+- titre: Combien de balles ?
+  difficulte: 2
+  type: methode
+  enonce: |
+    Combien de balles faut-il pour jongler les figures « 531 » et « 4 » ?
+  indice: Moyenne des chiffres.
+  etapes:
+  - type: methode
+    titre: '531'
+    texte: (5 + 3 + 1) / 3 = 3 balles.
+  - type: methode
+    titre: '4'
+    texte: 4 balles.
+  - type: conc
+    titre: Réponse
+    texte: <mark>3 balles pour 531, 4 pour la fontaine 4.</mark>
+- titre: La chute assumée
+  difficulte: 3
+  type: application
+  enonce: |
+    Pourquoi, dans le jonglage contemporain, la chute de l'objet peut-elle devenir une matière dramatique ?
+  indice: Fragilité, sens.
+  etapes:
+  - type: methode
+    titre: Classique
+    texte: La chute est un échec à cacher.
+  - type: methode
+    titre: Contemporain
+    texte: Elle peut exprimer la perte de contrôle, la fragilité, la fatigue ; Phia Ménard fait fondre ses balles de glace.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La chute devient un moyen d'expression.</mark>
+- titre: Rebond et musique
+  difficulte: 2
+  type: application
+  enonce: |
+    En quoi le jonglage avec rebond rapproche-t-il le jonglage de la musique ?
+  indice: Rythme sonore.
+  etapes:
+  - type: methode
+    titre: Explication
+    texte: 'Chaque rebond produit un son : la figure devient une suite rythmique, presque une partition.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le jonglage devient audible et rythmique.</mark>

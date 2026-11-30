@@ -23,3 +23,42 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Une intention précise donne une direction à tous les choix.</mark>
+- titre: Une phrase d'analyse
+  difficulte: 2
+  type: methode
+  enonce: |
+    Transforme cette remarque vague en phrase d'analyse : « Le jongleur fait tomber ses balles. »
+  indice: Observation + effet.
+  etapes:
+  - type: methode
+    titre: Méthode
+    texte: Décrire précisément le moment, puis dire ce qu'il produit.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple : « Les balles tombent l''une après l''autre au sol pendant que le jongleur reste immobile, les mains ouvertes : la chute devient un aveu de fragilité qui touche le public. »</mark>'
+- titre: Répartir le temps
+  difficulte: 2
+  type: application
+  enonce: |
+    L'épreuve dure 3 h 30, avec deux parties sur 10 points chacune. Propose une répartition du temps.
+  indice: Parties égales.
+  etapes:
+  - type: methode
+    titre: Répartition
+    texte: 20 minutes de lecture du dossier ; 1 h 20 pour l'essai ; 1 h 30 pour la proposition de création ; 20 minutes de relecture et croquis.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un temps à peu près égal pour les deux parties.</mark>
+- titre: Justifier un choix
+  difficulte: 3
+  type: application
+  enonce: |
+    Dans une proposition de création, un élève écrit : « Il y aura de la musique rock. » Améliore cette phrase.
+  indice: Lien à l'intention.
+  etapes:
+  - type: methode
+    titre: Méthode
+    texte: Relier chaque choix à l'intention et au dossier.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple : « Une guitare électrique saturée accompagne la montée en tension des lancers : elle traduit la colère du personnage qui cherche à reprendre le contrôle des objets. »</mark>'

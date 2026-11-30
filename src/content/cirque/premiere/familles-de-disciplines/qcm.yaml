@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Le porteur reste au sol.
   revoir: cours
+- question: 'La roue Cyr est :'
+  choix:
+  - une balle de jonglage
+  - un fil tendu
+  - un grand anneau dans lequel l'artiste tourne
+  - un trapèze
+  bonne: 2
+  explication: Elle mêle équilibre et acrobatie.
+  revoir: cours
+- question: 'Au cirque, la parade désigne :'
+  choix:
+  - un costume
+  - l'aide de sécurité d'un partenaire
+  - le défilé dans la ville
+  - la sortie de piste
+  bonne: 1
+  explication: Indispensable dans les figures dangereuses.
+  revoir: cours

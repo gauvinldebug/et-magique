@@ -23,3 +23,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le comique naît du contraste et du conflit entre eux.</mark>
+- titre: La parade
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce que la parade au cirque et pourquoi est-elle indispensable ?
+  indice: Sécurité.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: L'action d'un partenaire qui se place pour aider ou rattraper l'artiste pendant une figure.
+  - type: methode
+    titre: Rôle
+    texte: Elle évite les chutes dangereuses, surtout pendant l'apprentissage.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une aide de sécurité assurée par un partenaire.</mark>
+- titre: Classer des agrès
+  difficulte: 2
+  type: application
+  enonce: |
+    À quelles familles rattacher : roue Cyr, tissu, diabolo, fil de fer, bascule ?
+  indice: Familles et disciplines mixtes.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: 'Roue Cyr : équilibre et acrobatie. Tissu : aérien. Diabolo : manipulation d''objets. Fil : équilibre. Bascule : acrobatie.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Certaines disciplines mêlent plusieurs familles.</mark>
+- titre: La longe
+  difficulte: 2
+  type: application
+  enonce: |
+    À quoi sert la longe lors de l'apprentissage d'une figure aérienne ?
+  indice: Harnais.
+  etapes:
+  - type: methode
+    titre: Réponse
+    texte: Le harnais relié à une corde tenue par un partenaire retient l'artiste en cas de chute.
+  - type: conc
+    titre: Réponse
+    texte: <mark>À sécuriser l'apprentissage.</mark>

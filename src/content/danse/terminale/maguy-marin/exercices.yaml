@@ -23,3 +23,51 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Des formes opposées, au service d'un même regard sur le monde.</mark>
+- titre: Le dispositif d'Umwelt
+  difficulte: 2
+  type: application
+  enonce: |
+    Décris le dispositif d'*Umwelt* et son effet.
+  indice: Miroirs, vent, bruit.
+  etapes:
+  - type: methode
+    titre: Dispositif
+    texte: Une rangée de panneaux miroirs agités par le vent, un bruit continu de guitares électriques.
+  - type: methode
+    titre: Effet
+    texte: 'Les gestes ordinaires apparaissent et disparaissent, répétés jusqu''au vertige : une image de la condition humaine.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un dispositif qui transforme le quotidien en vision du monde.</mark>
+- titre: La répétition
+  difficulte: 3
+  type: application
+  enonce: |
+    Pourquoi la répétition d'un geste ordinaire peut-elle en changer le sens ?
+  indice: Insistance.
+  etapes:
+  - type: methode
+    titre: Mécanisme
+    texte: Répété, un geste banal devient visible, puis absurde ou inquiétant.
+  - type: methode
+    titre: Exemple
+    texte: Dans Umwelt, manger, se battre, s'embrasser, répétés, deviennent une image de la condition humaine.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La répétition fait passer du banal au significatif.</mark>
+- titre: Le corps hors norme
+  difficulte: 2
+  type: application
+  enonce: |
+    Que remet en cause *Groosland* (1989) ?
+  indice: Corps rembourrés.
+  etapes:
+  - type: methode
+    titre: Description
+    texte: Des danseurs en costumes rembourrés, comme obèses, sur une musique de Bach.
+  - type: methode
+    titre: Sens
+    texte: Ils contestent le canon du corps mince et virtuose de la danse.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La norme du beau corps dansant.</mark>

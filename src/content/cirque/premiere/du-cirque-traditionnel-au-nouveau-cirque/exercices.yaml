@@ -23,3 +23,42 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le nouveau cirque met la prouesse au service d'un propos.</mark>
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: |
+    Associe : Zingaro, Archaos, Cirque Plume, Cirque du Soleil ; et théâtre équestre, esthétique punk, poésie visuelle, spectacle mondial.
+  indice: Quatre compagnies.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: 'Zingaro : théâtre équestre. Archaos : esthétique punk. Cirque Plume : poésie visuelle. Cirque du Soleil : spectacle mondial.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre visages du nouveau cirque.</mark>
+- titre: Les animaux sauvages
+  difficulte: 2
+  type: application
+  enonce: |
+    Résume la position de la loi française de 2021 sur les animaux sauvages dans les cirques itinérants.
+  indice: Interdiction progressive.
+  etapes:
+  - type: methode
+    titre: Contenu
+    texte: 'Interdiction progressive : plus de spectacles avec des animaux sauvages à partir de 2028, plus de détention à partir de 2030.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une sortie programmée des animaux sauvages des cirques itinérants.</mark>
+- titre: Prouesse et sens
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Le nouveau cirque a renoncé à la prouesse technique. » Corrige.
+  indice: Prouesse au service d'un propos.
+  etapes:
+  - type: methode
+    titre: Correction
+    texte: Le nouveau cirque garde une très haute exigence technique ; il met simplement la prouesse au service d'un propos, d'un récit ou d'une émotion.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La prouesse reste, mais elle n'est plus le seul but.</mark>

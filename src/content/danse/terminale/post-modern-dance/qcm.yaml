@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Avec un film de Sol LeWitt.
   revoir: cours
+- question: 'La post-modern dance se produit souvent :'
+  choix:
+  - uniquement à la télévision
+  - dans des cirques
+  - 'hors des théâtres : églises, toits, musées'
+  - uniquement à l'Opéra
+  bonne: 2
+  explication: Le Judson Dance Theater est lié à une église.
+  revoir: cours
+- question: '*Trio A* (1966) est une pièce de :'
+  choix:
+  - Lucinda Childs
+  - Yvonne Rainer
+  - Trisha Brown
+  - Steve Paxton
+  bonne: 1
+  explication: Une suite de gestes sans accent.
+  revoir: cours

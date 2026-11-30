@@ -23,3 +23,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le faux échec renforce la prouesse.</mark>
+- titre: Le silence
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi un artiste peut-il choisir de faire le sommet de son numéro dans le silence ?
+  indice: Tension.
+  etapes:
+  - type: methode
+    titre: Effet
+    texte: 'Le silence concentre l''attention : le public entend le souffle et l''agrès, et ressent le risque plus fortement.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour rendre la prouesse plus intense.</mark>
+- titre: Feuille de route
+  difficulte: 2
+  type: methode
+  enonce: |
+    Rédige une ligne de feuille de route pour la troisième minute d'un numéro de fil.
+  indice: Figure, intention, musique, lumière, espace.
+  etapes:
+  - type: methode
+    titre: Contenu
+    texte: Tous les paramètres doivent figurer.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple : « 3:00-3:40 — traversée en arrière, yeux fermés — intention : la confiance — silence — poursuite serrée — du côté cour vers le centre. »</mark>'
+- titre: Costume et sécurité
+  difficulte: 2
+  type: piege
+  enonce: |
+    Une artiste veut une longue robe flottante pour un numéro de tissu aérien. Quel problème cela pose-t-il ?
+  indice: Accroche.
+  etapes:
+  - type: methode
+    titre: Risque
+    texte: Le tissu de la robe peut s'enrouler dans l'agrès ou gêner les prises.
+  - type: methode
+    titre: Solution
+    texte: Un costume ajusté, avec un effet de traîne amovible au début ou à la fin.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Un risque d''accroche : le costume doit permettre la sécurité.</mark>'

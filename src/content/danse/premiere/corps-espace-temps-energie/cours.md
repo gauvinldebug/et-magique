@@ -55,6 +55,21 @@ Un mouvement peut suivre la pulsation, la contredire, ou s'en passer. Les **susp
 
 Le théoricien Rudolf Laban, au XXe siècle, a décrit les qualités du mouvement par le poids (fort ou léger), le temps (soudain ou soutenu), l'espace (direct ou flexible) et le flux (contrôlé ou libre). Un coup de poing est fort, soudain et direct ; flotter est léger, soutenu et flexible.
 
+## 5. Le regard et la relation
+
+Au-delà des quatre fondamentaux, deux éléments donnent du sens au mouvement :
+
+- le **regard** : où regarde le danseur ? Vers le public, vers un partenaire, vers le sol, dans le vide ? Un même geste change de sens selon le regard : un bras tendu vers quelqu'un appelle, un bras tendu sans regard devient abstrait ;
+- la **relation** aux autres : proximité ou distance, contact ou évitement, face à face ou dos à dos, meneur et suiveur.
+
+## 6. Analyser une séquence vidéo
+
+Pour décrire une séquence de danse, on peut utiliser un tableau à quatre colonnes (corps, espace, temps, énergie) et le remplir à chaque visionnage. Ensuite, on cherche ce qui **change** : un passage du sol vers le haut, une accélération soudaine, un relâchement après une tension.
+
+Le sens naît souvent de ces **contrastes**. Une phrase très rapide suivie d'une immobilité totale attire l'attention sur l'arrêt ; un geste brusque dans une séquence fluide crée une surprise.
+
+Une bonne description évite les jugements (« c'est beau ») et les interprétations sans preuve. Elle part de ce qu'on voit, puis propose une interprétation : « Le danseur passe d'une marche lente et droite à une course en spirale ; on peut y voir une perte de contrôle. »
+
 ## Exemple guidé
 
 Décris un geste où le danseur s'effondre lentement au sol en relâchant tout le corps.

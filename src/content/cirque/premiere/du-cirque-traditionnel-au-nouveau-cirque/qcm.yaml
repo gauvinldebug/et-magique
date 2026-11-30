@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Créé en 1985.
   revoir: cours
+- question: 'Zingaro, compagnie de Bartabas, est connue pour :'
+  choix:
+  - le théâtre équestre
+  - le jonglage de contact
+  - le clown blanc
+  - les fauves
+  bonne: 0
+  explication: Le cheval y est un partenaire artistique.
+  revoir: cours
+- question: 'Le Cirque du Soleil a été fondé :'
+  choix:
+  - à Paris en 1768
+  - à Londres en 1900
+  - à Châlons en 1985
+  - au Québec en 1984
+  bonne: 3
+  explication: Il a mondialisé le nouveau cirque.
+  revoir: cours
