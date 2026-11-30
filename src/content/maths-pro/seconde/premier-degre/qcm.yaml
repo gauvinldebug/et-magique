@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: On lit sur l'axe horizontal.
   revoir: cours
+- question: 'La solution de 3x − 6 = 0 est :'
+  choix:
+  - '3'
+  - '2'
+  - −2
+  - '6'
+  bonne: 1
+  explication: 3x = 6.
+  revoir: cours

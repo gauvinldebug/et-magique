@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Plus on imprime, plus le coût par affiche baisse, en se rapprochant de 0,80 €.</mark>
+- titre: Intérêts simples
+  difficulte: 2
+  type: application
+  enonce: |
+    Un artisan place 3 000 € à intérêts simples au taux annuel de 3 % pendant 8 mois. Calcule les intérêts et la valeur acquise.
+  indice: I = C × t × n.
+  etapes:
+  - type: calcul
+    titre: Intérêts
+    texte: 3 000 × 0,03 × 8/12 = 60 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>60 € d'intérêts, valeur acquise 3 060 €.</mark>

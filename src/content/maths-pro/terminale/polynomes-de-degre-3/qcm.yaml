@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Une sur chaque intervalle.
   revoir: cours
+- question: 'La dérivée de f(x) = x³ − 3x est :'
+  choix:
+  - 3x²
+  - 3x² − 3
+  - 3x − 3
+  - x² − 3
+  bonne: 1
+  explication: (x³)' = 3x².
+  revoir: cours

@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Réponse attendue
     texte: <mark>Une description crédible de la machine et une fin ouverte qui donne envie de lire la suite.</mark>
+- titre: L'inventeur au cinéma
+  difficulte: 2
+  type: bac
+  enonce: |
+    Pourquoi les récits d'invention présentent-ils souvent l'inventeur comme un personnage seul et un peu fou ? Donne un exemple et une nuance.
+  indice: Figure du savant.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cela dramatise la découverte et interroge ses dangers (Frankenstein, le savant de Retour vers le futur) ; en réalité, l'innovation est souvent collective.</mark>

@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Disque de rayon 1,2 m ; cuve d'environ 9 200 L.</mark>
+- titre: Volume d'un silo
+  difficulte: 2
+  type: application
+  enonce: |
+    Un silo est un cylindre de rayon 2 m et de hauteur 6 m surmonté d'un cône de même rayon et de hauteur 1,5 m. Calcule son volume.
+  indice: V cylindre = πR²h ; V cône = πR²h/3.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: π × 4 × 6 + π × 4 × 1,5 / 3 = 24π + 2π = 26π.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 81,7 m³.</mark>

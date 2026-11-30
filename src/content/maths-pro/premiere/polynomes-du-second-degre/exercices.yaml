@@ -68,3 +68,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Hauteur maximale 4 m à 4 m de la buse ; le jet retombe à 8 m.</mark>
+- titre: Factoriser
+  difficulte: 2
+  type: application
+  enonce: |
+    Factorise f(x) = 2x² − 8x sachant qu'une racine évidente est 0.
+  indice: Facteur commun.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>f(x) = 2x(x − 4) ; racines 0 et 4.</mark>

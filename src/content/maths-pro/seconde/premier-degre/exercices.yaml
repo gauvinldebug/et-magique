@@ -71,3 +71,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Il doit vendre au moins 31 tabourets par mois.</mark>
+- titre: Mise en équation
+  difficulte: 2
+  type: application
+  enonce: |
+    Un taxi facture 4 € de prise en charge plus 1,50 € par km. Une course coûte 25 €. Quelle distance ?
+  indice: 4 + 1,5x = 25.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>x = 14 km.</mark>

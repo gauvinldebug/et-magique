@@ -71,3 +71,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>B devient meilleure à partir de la 4e année, et l'écart grandit ensuite.</mark>
+- titre: Dépréciation
+  difficulte: 2
+  type: application
+  enonce: |
+    Une machine de 20 000 € perd 15 % de sa valeur par an. Que vaut-elle au bout de 4 ans ?
+  indice: Raison 0,85.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>20 000 × 0,85⁴ ≈ 10 440 €.</mark>

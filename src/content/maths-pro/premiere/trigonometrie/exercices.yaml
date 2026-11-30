@@ -65,3 +65,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le signal oscille entre −325 et 325 V, avec une période de 0,02 s (50 Hz).</mark>
+- titre: Cercle trigonométrique
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne cos(π/3), sin(π/3) et place le point correspondant sur le cercle.
+  indice: Valeurs remarquables.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>cos(π/3) = 0,5 ; sin(π/3) = √3/2 ≈ 0,87 ; le point est dans le premier quart, à 60° de l'axe des abscisses.</mark>

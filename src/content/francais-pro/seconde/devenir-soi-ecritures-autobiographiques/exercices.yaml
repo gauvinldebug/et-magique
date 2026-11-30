@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Réponse attendue
     texte: <mark>Un moment précis, au passé, avec une sensation, et une conclusion au présent qui dit ce que ce jour a changé.</mark>
+- titre: Mémoires ou autobiographie
+  difficulte: 2
+  type: application
+  enonce: |
+    Distingue autobiographie et mémoires.
+  indice: Centre du récit.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'autobiographie raconte la construction de sa personnalité ; les mémoires racontent surtout les événements historiques dont l'auteur a été témoin.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: True ou False.
   revoir: cours
+- question: 'En Python, l''instruction if sert à :'
+  choix:
+  - définir une variable
+  - afficher un texte
+  - exécuter des instructions sous condition
+  - répéter une boucle
+  bonne: 2
+  explication: Structure conditionnelle.
+  revoir: cours

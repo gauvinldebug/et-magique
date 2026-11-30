@@ -71,3 +71,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le réglage de la machine doit être vérifié.</mark>
+- titre: Tirage d'une carte
+  difficulte: 2
+  type: application
+  enonce: |
+    On tire une carte dans un jeu de 32. Calcule la probabilité d'obtenir un cœur, puis une figure (valet, dame, roi).
+  indice: Cas favorables / cas possibles.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>8/32 = 0,25 ; 12/32 = 0,375.</mark>

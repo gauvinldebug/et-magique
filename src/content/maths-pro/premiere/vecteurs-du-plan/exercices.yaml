@@ -68,3 +68,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Résultante d'environ 825 N ; il faut une force opposée (−8 ; −2).</mark>
+- titre: Milieu
+  difficulte: 2
+  type: application
+  enonce: |
+    A(2 ; −1) et B(6 ; 5). Calcule les coordonnées du milieu I de [AB] et du vecteur AB.
+  indice: Moyennes ; différences.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>I(4 ; 2) et AB(4 ; 6).</mark>

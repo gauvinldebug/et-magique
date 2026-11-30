@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: 0,1 + 0,2.
   revoir: cours
+- question: 'P(Ā) vaut :'
+  choix:
+  - P(A)²
+  - 1 − P(A)
+  - P(A) − 1
+  - 1 / P(A)
+  bonne: 1
+  explication: Événement contraire.
+  revoir: cours

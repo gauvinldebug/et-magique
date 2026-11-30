@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Annonce
     texte: <mark>Nous verrons d'abord ce qui fait du travail une contrainte, puis comment il peut devenir une source de fierté et d'épanouissement.</mark>
+- titre: Problématique
+  difficulte: 2
+  type: application
+  enonce: |
+    À partir du thème « Le travail rend-il libre ? », propose une problématique et deux axes de réponse.
+  indice: Question ouverte, plan nuancé.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le travail est-il une source d''émancipation ou une contrainte ? Axe 1 : il donne autonomie et reconnaissance. Axe 2 : il peut aliéner (cadences, précarité).</mark>'

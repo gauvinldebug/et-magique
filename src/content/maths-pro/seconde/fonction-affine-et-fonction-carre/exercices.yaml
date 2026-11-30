@@ -65,3 +65,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>A est meilleur sous 240 kWh par mois, B au-delà ; à 240 kWh, les deux coûtent 48 €.</mark>
+- titre: Aire d'un carré
+  difficulte: 2
+  type: application
+  enonce: |
+    Un carré de côté x a une aire de 49 cm². Trouve x, puis l'aire si le côté double.
+  indice: x² = 49.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>x = 7 cm ; aire 196 cm² (multipliée par 4).</mark>

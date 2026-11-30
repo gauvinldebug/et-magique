@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Loi des grands nombres.
   revoir: cours
+- question: 'La probabilité d''un événement impossible vaut :'
+  choix:
+  - '0'
+  - '1'
+  - 0,5
+  - −1
+  bonne: 0
+  explication: Il ne se produit jamais.
+  revoir: cours

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Deux nombres opposés.
   revoir: cours
+- question: 'La fonction carré est décroissante sur :'
+  choix:
+  - ']−∞ ; 0]'
+  - '[0 ; +∞['
+  - ℝ
+  - aucun intervalle
+  bonne: 0
+  explication: Puis croissante.
+  revoir: cours

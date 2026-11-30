@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Pas de causalité automatique.
   revoir: cours
+- question: 'Un nuage de points sert à :'
+  choix:
+  - remplacer un tableau de valeurs
+  - prouver une causalité
+  - visualiser le lien entre deux variables
+  - calculer une moyenne simple
+  bonne: 2
+  explication: Première étape avant l'ajustement.
+  revoir: cours

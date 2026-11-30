@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Un tour complet.
   revoir: cours
+- question: 'π/6 rad correspond à :'
+  choix:
+  - 30°
+  - 60°
+  - 45°
+  - 90°
+  bonne: 0
+  explication: 180/6.
+  revoir: cours

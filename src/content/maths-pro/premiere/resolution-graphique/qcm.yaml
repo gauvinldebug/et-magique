@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Pas de plus en plus fin.
   revoir: cours
+- question: 'Les solutions de f(x) = 3 se lisent :'
+  choix:
+  - sur l'axe des ordonnées
+  - au sommet
+  - à l'origine
+  - sur l'axe des abscisses aux points où Cf coupe la droite y = 3
+  bonne: 3
+  explication: Abscisses des points d'intersection.
+  revoir: cours

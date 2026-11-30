@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Il vient juste après le titre.
   revoir: cours
+- question: 'Une infox est :'
+  choix:
+  - un éditorial signé
+  - une fausse information diffusée comme vraie
+  - un article scientifique
+  - une publicité déclarée
+  bonne: 1
+  explication: Fake news.
+  revoir: cours

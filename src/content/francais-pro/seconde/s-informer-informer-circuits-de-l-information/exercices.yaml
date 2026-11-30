@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Réponse attendue
     texte: <mark>Un titre court, un chapeau qui donne l'essentiel, puis les détails, sans opinion personnelle.</mark>
+- titre: Vérifier une rumeur
+  difficulte: 2
+  type: bac
+  enonce: |
+    Une vidéo virale affirme qu'un produit courant est dangereux. Décris trois vérifications à faire.
+  indice: Source, date, recoupement.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Identifier l'auteur et la source, vérifier la date et le contexte, chercher l'information dans des médias reconnus ou des sites de vérification.</mark>

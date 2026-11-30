@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>À partir de la 7e année, le contrat A est meilleur (salaire mensuel).</mark>
+- titre: Épargne régulière
+  difficulte: 2
+  type: application
+  enonce: |
+    Un apprenti met de côté 50 € le premier mois, puis 10 € de plus chaque mois. Combien met-il de côté le 12e mois ? Au total sur 12 mois ?
+  indice: Arithmétique de raison 10.
+  etapes:
+  - type: calcul
+    titre: 12e mois
+    texte: 50 + 11 × 10 = 160 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>160 € le 12e mois, total 12 × (50 + 160)/2 = 1 260 €.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: 1 000 × 0,04 × 6/12.
   revoir: cours
+- question: 'Une hausse de 5 % correspond au coefficient :'
+  choix:
+  - '5'
+  - 1,05
+  - 0,95
+  - 1,5
+  bonne: 1
+  explication: 1 + 5/100.
+  revoir: cours

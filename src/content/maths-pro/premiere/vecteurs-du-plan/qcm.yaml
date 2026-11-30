@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Vecteurs égaux.
   revoir: cours
+- question: 'Deux vecteurs colinéaires ont :'
+  choix:
+  - toujours la même norme
+  - toujours le même sens
+  - des coordonnées nulles
+  - la même direction
+  bonne: 3
+  explication: Coordonnées proportionnelles.
+  revoir: cours

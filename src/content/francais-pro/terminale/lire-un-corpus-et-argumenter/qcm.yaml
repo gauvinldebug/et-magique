@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: C'est un connecteur d'opposition.
   revoir: cours
+- question: 'Un connecteur de conséquence est :'
+  choix:
+  - donc
+  - cependant
+  - car
+  - d'abord
+  bonne: 0
+  explication: Il introduit un résultat.
+  revoir: cours

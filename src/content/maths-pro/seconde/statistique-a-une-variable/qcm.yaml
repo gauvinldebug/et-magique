@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: La médiane résiste aux valeurs extrêmes.
   revoir: cours
+- question: 'La médiane partage une série ordonnée :'
+  choix:
+  - en quatre
+  - selon la moyenne
+  - au hasard
+  - en deux groupes de même effectif
+  bonne: 3
+  explication: Valeur centrale.
+  revoir: cours

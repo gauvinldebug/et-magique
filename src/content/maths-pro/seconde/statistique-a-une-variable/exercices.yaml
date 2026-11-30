@@ -74,3 +74,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: '<mark>A est plus rapide en moyenne, B plus régulière : pour un délai garanti, on choisit B.</mark>'
+- titre: Étendue
+  difficulte: 1
+  type: application
+  enonce: |
+    Notes : 8, 12, 15, 9, 11, 17. Calcule la moyenne et l'étendue.
+  indice: Max − min.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Moyenne 12 ; étendue 17 − 8 = 9.</mark>

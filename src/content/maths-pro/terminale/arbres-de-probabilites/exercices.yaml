@@ -68,3 +68,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>3,2 % de défauts ; plus d'une pièce défectueuse sur deux vient de F2, qui ne fournit que 30 % des pièces.</mark>
+- titre: Événement contraire
+  difficulte: 2
+  type: application
+  enonce: |
+    Une alarme se déclenche à tort avec une probabilité 0,02 chaque jour. Quelle est la probabilité de n'avoir aucune fausse alarme en 7 jours (jours indépendants) ?
+  indice: Puissance.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,98⁷ ≈ 0,868.</mark>

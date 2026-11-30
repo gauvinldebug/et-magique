@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Réponse attendue
     texte: '<mark>Une réponse nuancée : prendre son temps est possible, mais demande un effort conscient pour résister aux sollicitations.</mark>'
+- titre: Temps libre
+  difficulte: 2
+  type: application
+  enonce: |
+    Explique en quoi les écrans peuvent transformer le temps libre en temps contraint.
+  indice: Notifications, sollicitations.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les notifications et le défilement sans fin captent l'attention, morcellent le temps et rendent le repos dépendant de sollicitations extérieures.</mark>
