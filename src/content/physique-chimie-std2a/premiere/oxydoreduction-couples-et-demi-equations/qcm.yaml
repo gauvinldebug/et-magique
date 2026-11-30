@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Réduction sur l'objet.
   revoir: cours
+- question: 'Une réduction est :'
+  choix:
+  - une combustion
+  - un gain d'électrons
+  - une perte d'électrons
+  - un gain de protons
+  bonne: 1
+  explication: L'oxydation est une perte d'électrons.
+  revoir: cours

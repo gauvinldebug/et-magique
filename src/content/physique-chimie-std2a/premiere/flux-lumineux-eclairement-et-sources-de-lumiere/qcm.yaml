@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Conservation.
   revoir: cours
+- question: 'L''efficacité lumineuse d''une lampe s''exprime en :'
+  choix:
+  - kelvins
+  - lumens par watt
+  - lux
+  - candelas
+  bonne: 1
+  explication: Elle compare le flux émis à la puissance consommée.
+  revoir: cours

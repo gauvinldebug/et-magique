@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: '1971.'
   revoir: cours
+- question: 'L''analyse du cycle de vie (ACV) d''un produit étudie :'
+  choix:
+  - sa durée en magasin
+  - sa couleur
+  - ses impacts de l'extraction des matières à sa fin de vie
+  - uniquement son prix de vente
+  bonne: 2
+  explication: Base de l'éco-conception.
+  revoir: cours

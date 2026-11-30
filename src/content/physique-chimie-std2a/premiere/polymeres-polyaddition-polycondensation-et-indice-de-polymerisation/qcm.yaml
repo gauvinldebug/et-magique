@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Bois, coton, papier.
   revoir: cours
+- question: 'La polyaddition :'
+  choix:
+  - casse un polymère
+  - ne concerne que la cellulose
+  - enchaîne des monomères sans élimination de petite molécule
+  - libère de l'eau à chaque liaison
+  bonne: 2
+  explication: 'Exemple : le polyéthylène.'
+  revoir: cours

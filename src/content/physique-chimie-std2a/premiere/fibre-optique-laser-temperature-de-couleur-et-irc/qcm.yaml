@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Rendu des couleurs.
   revoir: cours
+- question: 'Une température de couleur de 6 500 K correspond à une lumière :'
+  choix:
+  - rouge
+  - infrarouge
+  - blanc froid, proche de la lumière du jour
+  - blanc très chaud
+  bonne: 2
+  explication: Plus la température est haute, plus la lumière paraît bleutée.
+  revoir: cours

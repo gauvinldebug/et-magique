@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Cernes de croissance.
   revoir: cours
+- question: 'La datation au carbone 14 s''applique à :'
+  choix:
+  - des métaux
+  - des pierres
+  - des pigments minéraux
+  - des matériaux d'origine organique (bois, textile, os)
+  bonne: 3
+  explication: Elle mesure la décroissance du carbone 14 des êtres vivants.
+  revoir: cours

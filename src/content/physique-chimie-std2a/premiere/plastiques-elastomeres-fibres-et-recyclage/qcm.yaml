@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Flamme verte.
   revoir: cours
+- question: 'Un thermodurcissable :'
+  choix:
+  - fond à chaque chauffage
+  - est toujours un élastomère
+  - se recycle par simple fusion
+  - ne peut pas être refondu après durcissement
+  bonne: 3
+  explication: Les liaisons créées à la cuisson sont définitives.
+  revoir: cours

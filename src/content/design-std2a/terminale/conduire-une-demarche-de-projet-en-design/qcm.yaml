@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Exploration.
   revoir: cours
+- question: 'Une maquette d''étude sert à :'
+  choix:
+  - vendre le produit
+  - remplacer le cahier des charges
+  - fabriquer en série
+  - tester rapidement une forme ou une proportion
+  bonne: 3
+  explication: Elle se fait vite, en matériaux simples.
+  revoir: cours

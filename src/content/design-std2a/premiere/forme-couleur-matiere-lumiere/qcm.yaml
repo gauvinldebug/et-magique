@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Relief.
   revoir: cours
+- question: 'La saturation d''une couleur désigne :'
+  choix:
+  - son intensité, sa pureté
+  - sa clarté
+  - sa température
+  - sa texture
+  bonne: 0
+  explication: Une couleur désaturée tend vers le gris.
+  revoir: cours

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Trop de lumière.
   revoir: cours
+- question: 'Ouvrir davantage le diaphragme (f/2 au lieu de f/8) donne :'
+  choix:
+  - une image plus sombre
+  - aucun changement
+  - une profondeur de champ plus faible
+  - une profondeur de champ plus grande
+  bonne: 2
+  explication: 'Grande ouverture : arrière-plan flou.'
+  revoir: cours

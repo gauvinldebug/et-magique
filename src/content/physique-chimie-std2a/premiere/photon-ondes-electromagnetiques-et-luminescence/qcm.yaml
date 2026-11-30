@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: UV absorbé, bleu émis.
   revoir: cours
+- question: 'Les rayons ultraviolets ont une longueur d''onde :'
+  choix:
+  - plus courte que celle du violet
+  - plus longue que celle du rouge
+  - égale à celle du vert
+  - supérieure à 1 mm
+  bonne: 0
+  explication: Au-dessous de 400 nm environ.
+  revoir: cours

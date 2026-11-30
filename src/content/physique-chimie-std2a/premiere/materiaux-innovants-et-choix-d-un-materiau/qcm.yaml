@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Ressource agricole.
   revoir: cours
+- question: 'Un matériau à mémoire de forme :'
+  choix:
+  - conduit mieux l'électricité
+  - flotte sur l'eau
+  - reprend sa forme initiale sous l'effet de la chaleur
+  - change de couleur à la lumière
+  bonne: 2
+  explication: 'Exemple : certains alliages nickel-titane.'
+  revoir: cours
