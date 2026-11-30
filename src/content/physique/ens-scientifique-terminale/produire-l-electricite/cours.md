@@ -62,6 +62,27 @@ $E = P \times \Delta t$. En joules si $P$ est en watts et $\Delta t$ en secondes
 
 <mark>Une puissance, c'est un débit d'énergie</mark> : un radiateur de 2 kW allumé 3 h consomme 6 kWh.
 
+
+## Puissance installée et énergie produite
+
+Une centrale est décrite par sa **puissance installée** : la puissance qu'elle fournit quand elle tourne à fond. Mais aucune centrale ne tourne à fond toute l'année. Pour savoir ce qu'elle produit vraiment, on utilise le **facteur de charge** :
+
+$$
+\text{facteur de charge} = \frac{E_{\text{produite sur un an}}}{P_{\text{installée}} \times 8\,760\ \mathrm{h}}
+$$
+
+(une année compte $365 \times 24 = 8\,760$ heures).
+
+| Source, en France | Facteur de charge, ordre de grandeur |
+|---|---|
+| nucléaire | environ 70 % |
+| éolien terrestre | environ 25 % |
+| photovoltaïque | environ 14 % |
+
+Un réacteur nucléaire de $1\,000\ \mathrm{MW}$ produit donc à peu près $1\,000 \times 8\,760 \times 0{,}70 \approx 6\,100\ \mathrm{GWh}$ par an. Pour produire autant avec des éoliennes de $3\ \mathrm{MW}$ à 25 %, il en faudrait environ $\dfrac{6\,100\,000}{3 \times 8\,760 \times 0{,}25} \approx 930$.
+
+Ce calcul ne dit pas quelle source est la meilleure : il montre qu'on ne compare jamais des puissances installées, mais des **énergies produites**.
+
 ## Exemple guidé
 
 Un panneau photovoltaïque de $1{,}7\ \mathrm{m^2}$ reçoit $1\,000\ \mathrm{W/m^2}$ en plein soleil. Son rendement est de 20 %. Quelle puissance électrique fournit-il ? Quelle énergie en une journée équivalente à 4 h de plein soleil ?

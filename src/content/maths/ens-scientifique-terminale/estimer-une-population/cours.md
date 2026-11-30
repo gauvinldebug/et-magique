@@ -58,6 +58,24 @@ La demi-largeur de l'intervalle est $\frac{1}{\sqrt{n}}$. Pour une précision de
 
 L'échantillon doit aussi être **tiré au hasard** : un grand échantillon mal choisi (seulement des volontaires, seulement une région) reste biaisé.
 
+
+## Simuler pour comprendre l'intervalle
+
+Que veut dire « au niveau de confiance de 95 % » ? On peut le voir par **simulation**, avec un tableur ou un petit programme.
+
+<div class="etape o">
+
+1. On fixe une proportion connue, par exemple $p = 0{,}3$.
+2. On simule un échantillon de taille $n = 100$ : on tire 100 nombres au hasard entre 0 et 1, et on compte ceux qui sont inférieurs à $0{,}3$. On obtient une fréquence $f$.
+3. On calcule l'intervalle $\left[f - \frac{1}{10}\,;\,f + \frac{1}{10}\right]$ et on regarde s'il contient $0{,}3$.
+4. On recommence 1 000 fois.
+
+</div>
+
+On constate qu'environ 95 % des intervalles, et souvent un peu plus, contiennent la vraie proportion $0{,}3$. Les autres la manquent, sans qu'on puisse savoir à l'avance lesquels.
+
+C'est le sens exact du niveau de confiance : ce n'est pas « $p$ a 95 % de chances d'être dans cet intervalle-là », c'est « la méthode réussit dans environ 95 % des cas ».
+
 ## Exemple guidé
 
 Dans un sondage sur 1 000 personnes tirées au hasard, 52 % disent vouloir voter pour A. Peut-on annoncer qu'A sera majoritaire ?

@@ -59,6 +59,21 @@ En 2010, l'équipe de Svante Pääbo publie le génome de Néandertal, reconstit
 
 **Ce que montre ce document** : *Homo sapiens* et Néandertal se sont rencontrés et ont eu des enfants ensemble, probablement au Proche-Orient, après la sortie d'Afrique de *Homo sapiens*. Néandertal n'est pas notre ancêtre direct, mais un cousin, dont une petite part du génome nous a été transmise.
 
+
+## Les caractères propres à la lignée humaine
+
+Comment reconnaître, sur un fossile, qu'il appartient à la lignée humaine plutôt qu'à celle des chimpanzés ? On cherche des **caractères dérivés**, apparus après la séparation.
+
+| Caractère | Chimpanzé | Humain actuel |
+|---|---|---|
+| trou occipital (passage de la moelle épinière) | à l'arrière du crâne | sous le crâne, centré |
+| bassin | haut et étroit | court et large |
+| fémur | droit | oblique, genoux rapprochés |
+| volume du crâne | environ 400 cm³ | environ 1 350 cm³ |
+| mâchoire | en forme de U, grandes canines | arrondie, petites canines |
+
+Un trou occipital centré indique que la tête était posée au-dessus de la colonne : c'est un indice de **bipédie**. Lucy, avec un cerveau de taille proche de celle d'un chimpanzé, avait déjà un bassin et un fémur de bipède. <mark>La bipédie est apparue bien avant le gros cerveau.</mark>
+
 ## Retour au problème
 
 <mark>L'humain ne descend pas du chimpanzé : les deux ont un ancêtre commun</mark>, qui vivait il y a environ 7 millions d'années. Depuis, les deux lignées ont évolué chacune de leur côté. Les fossiles montrent un buissonnement d'espèces, et l'ADN confirme que nous sommes les derniers survivants d'un groupe autrefois plus divers.
