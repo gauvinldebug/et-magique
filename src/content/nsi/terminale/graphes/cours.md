@@ -69,6 +69,31 @@ len(g["A"])   # degré de A : 2
 
 <mark>Pour un grand graphe avec peu de liens (un réseau social), la liste d'adjacence est bien plus économe.</mark>
 
+
+## Une propriété utile : la somme des degrés
+
+Dans un graphe **non orienté**, chaque arête relie deux sommets : elle compte donc **deux fois** quand on additionne les degrés.
+
+<div class="encadre">
+
+Somme des degrés de tous les sommets $= 2 \times$ nombre d'arêtes.
+
+</div>
+
+Conséquences :
+
+- la somme des degrés est toujours **paire** ;
+- le nombre de sommets de degré impair est donc **pair**.
+
+**Exemple.** Peut-on construire un réseau de 5 ordinateurs où chacun est relié à exactement 3 autres ? La somme des degrés vaudrait $5 \times 3 = 15$, qui est impair : c'est **impossible**.
+
+En Python, avec une liste d'adjacence sous forme de dictionnaire :
+
+```python
+def nb_aretes(g):
+    return sum(len(g[s]) for s in g) // 2
+```
+
 ## Exemple guidé
 
 Le graphe non orienté a quatre sommets et quatre arêtes : A–B, A–C, B–C, C–D. Représente-le des deux façons.
