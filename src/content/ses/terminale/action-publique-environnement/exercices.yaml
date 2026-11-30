@@ -50,3 +50,22 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Efficace en théorie, la taxe doit être accompagnée de compensations et d'alternatives pour être acceptée.</mark>
+- titre: De Kyoto à Paris
+  difficulte: 3
+  type: bac
+  enonce: |
+    Comparer le protocole de Kyoto (1997) et l'accord de Paris (2015). Pourquoi la coopération internationale sur le climat est-elle difficile ?
+  indice: Qui s'engage, et de quelle façon ?
+  etapes:
+  - type: calcul
+    titre: Kyoto
+    texte: Objectifs chiffrés contraignants pour les seuls pays développés. Les États-Unis ne l'ont pas ratifié.
+  - type: calcul
+    titre: Paris
+    texte: 'Tous les pays s''engagent, mais par des contributions nationales fixées par chacun. Objectif : nettement sous 2 °C, si possible 1,5 °C.'
+  - type: her
+    titre: La difficulté
+    texte: 'Le climat est un bien commun mondial : chaque pays a intérêt à laisser les autres faire l''effort (passager clandestin), et il n''existe pas d''autorité pour sanctionner.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Paris a gagné en participation ce qu'il a perdu en contrainte</mark> ; l'absence de sanction reste la grande limite.

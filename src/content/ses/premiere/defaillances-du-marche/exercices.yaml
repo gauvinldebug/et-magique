@@ -50,3 +50,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>La franchise laisse une part du risque à l''assuré, ce qui l''incite à rester prudent : elle limite l''aléa moral.</mark>'
+- titre: L'externalité négative
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une usine produit de l'engrais. Chaque tonne lui coûte 10 € à produire et cause 4 € de dommages aux riverains (pollution d'une rivière). Que se passe-t-il si le marché fonctionne seul ? Quelle taxe proposer ?
+  indice: Compare le coût privé et le coût social.
+  etapes:
+  - type: calcul
+    titre: Coût social
+    texte: Coût social par tonne = 10 + 4 = 14 €.
+  - type: her
+    titre: Le problème
+    texte: 'L''usine ne paie que 10 € : son prix est trop bas et elle produit plus que l''optimum social. Les riverains supportent un coût sans compensation.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une taxe pigouvienne de 4 € par tonne fait payer le dommage au pollueur</mark> : on dit qu''elle internalise l''externalité.'

@@ -50,3 +50,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Tant qu'il y a un déficit, même plus faible, la dette continue d'augmenter.</mark>
+- titre: Capacité ou besoin de financement
+  difficulte: 2
+  type: bac
+  enonce: |
+    Un ménage perçoit 30 000 € de revenu disponible, consomme 26 000 € et achète un logement neuf de 6 000 € cette année (part payée cette année). Calcule son épargne. A-t-il une capacité ou un besoin de financement ?
+  indice: Épargne = revenu disponible − consommation. Compare l'épargne à l'investissement.
+  etapes:
+  - type: calcul
+    titre: Épargne
+    texte: 30 000 − 26 000 = 4 000 €.
+  - type: calcul
+    titre: Solde
+    texte: 4 000 − 6 000 = −2 000 €.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Besoin de financement de 2 000 €</mark> : le ménage doit emprunter ou puiser dans son patrimoine.'

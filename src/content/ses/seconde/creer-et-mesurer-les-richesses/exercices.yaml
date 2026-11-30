@@ -53,3 +53,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>On produit plus, mais seulement pour retrouver ce qu''on avait : le pays n''est pas plus riche.</mark>'
+- titre: Ce que le PIB oublie
+  difficulte: 2
+  type: bac
+  enonce: |
+    Le PIB augmente-t-il dans ces trois cas ? a) Tu fais ton ménage toi-même. b) Tu paies une entreprise pour le faire. c) Une marée noire oblige à payer des entreprises de nettoyage.
+  indice: Le PIB compte la production marchande et non marchande des administrations, pas le travail domestique.
+  etapes:
+  - type: calcul
+    titre: Les trois cas
+    texte: 'a) Non : travail domestique, pas compté. b) Oui : service marchand. c) Oui : le nettoyage est une production, même si la pollution détruit des richesses.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le PIB mesure une production, pas le bien-être</mark> : il ignore le travail domestique et compte des activités liées aux dégâts.'

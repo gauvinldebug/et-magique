@@ -47,3 +47,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>En récession, baisser les salaires réduit la consommation et peut aggraver le chômage.</mark>
+- titre: Le salaire d'efficience
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une entreprise paie ses salariés au-dessus du salaire du marché. Pourquoi peut-elle avoir intérêt à le faire ? Quelle conséquence pour le chômage ?
+  indice: Un salarié mieux payé travaille-t-il de la même façon ?
+  etapes:
+  - type: her
+    titre: Intérêt
+    texte: 'Un salaire plus élevé motive, attire les meilleurs, réduit le départ des salariés formés : la productivité augmente.'
+  - type: her
+    titre: Conséquence
+    texte: 'Le salaire reste au-dessus de l''équilibre : l''offre de travail dépasse la demande.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le salaire d'efficience est rationnel pour l'entreprise mais crée du chômage involontaire.</mark>

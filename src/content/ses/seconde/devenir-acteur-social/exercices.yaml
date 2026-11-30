@@ -47,3 +47,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Ces préférences se construisent par une socialisation différenciée dès la petite enfance.</mark>
+- titre: Qui socialise ?
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer chaque situation à une instance de socialisation : a) un parent apprend à dire merci ; b) un professeur exige de lever la main ; c) des amis imposent une marque de vêtements ; d) une série met en avant un modèle de réussite.
+  indice: Famille, école, groupe de pairs, médias.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) famille ; b) école ; c) groupe de pairs ; d) médias.</mark> La famille et l'école sont des instances de socialisation primaire majeures.

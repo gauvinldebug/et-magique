@@ -47,3 +47,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>L'origine rend certains parcours moins probables, pas impossibles ; la sociologie étudie aussi les trajectoires improbables.</mark>
+- titre: Fille ou garçon
+  difficulte: 2
+  type: bac
+  enonce: |
+    Dans un magasin, les jouets sont rangés en rayons « filles » (poupées, dînettes) et « garçons » (voitures, jeux de construction). Montrer que c'est un exemple de socialisation différenciée.
+  indice: Qu'apprend-on à travers les jeux ?
+  etapes:
+  - type: init
+    titre: Définition
+    texte: La socialisation différenciée transmet des normes et des rôles différents selon le sexe.
+  - type: her
+    titre: Application
+    texte: Les jouets « filles » préparent au soin et à l'espace domestique, les jouets « garçons » à la technique et à l'extérieur.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les goûts et compétences présentés comme naturels sont en partie appris</mark> : ils pèsent plus tard sur les choix d''orientation.'

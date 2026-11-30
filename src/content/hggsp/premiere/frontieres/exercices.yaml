@@ -47,3 +47,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Le tracé a été fixé par des traités (traité des Pyrénées, 1659) : la montagne n''est devenue frontière que par décision politique.</mark>'
+- titre: L'espace Schengen
+  difficulte: 3
+  type: bac
+  enonce: |
+    Les accords de Schengen (1985) entrent en application en 1995. Qu'ont-ils changé pour les frontières ? Pourquoi parle-t-on d'un renforcement des frontières extérieures ?
+  indice: Distingue frontières intérieures et extérieures.
+  etapes:
+  - type: calcul
+    titre: Intérieures
+    texte: 'Les contrôles systématiques aux frontières entre États membres sont supprimés : libre circulation des personnes.'
+  - type: calcul
+    titre: Extérieures
+    texte: En contrepartie, les contrôles se concentrent aux frontières de l'espace, avec l'agence Frontex.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Schengen ouvre les frontières intérieures et renforce la frontière extérieure.</mark> Des contrôles intérieurs peuvent être rétablis temporairement.

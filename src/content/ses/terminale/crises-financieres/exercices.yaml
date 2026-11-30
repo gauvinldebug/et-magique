@@ -50,3 +50,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Le sauvetage a évité un effondrement, mais il peut encourager les banques à prendre plus de risques : d''où le renforcement de la régulation.</mark>'
+- titre: Anatomie d'une bulle
+  difficulte: 3
+  type: bac
+  enonce: |
+    Entre 1995 et 2000, le prix des actions des entreprises internet est multiplié plusieurs fois, puis s'effondre. Expliquer comment se forme une bulle spéculative.
+  indice: Pourquoi achète-t-on un actif dont le prix est déjà élevé ?
+  etapes:
+  - type: her
+    titre: Formation
+    texte: On achète en anticipant une hausse future. Les achats font monter le prix, ce qui confirme les anticipations (prophétie autoréalisatrice). Le mimétisme et le crédit amplifient le mouvement.
+  - type: her
+    titre: Éclatement
+    texte: 'Quand le doute apparaît, tout le monde vend en même temps : le prix chute brutalement.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une bulle est un écart durable entre le prix d'un actif et sa valeur fondamentale</mark>, entretenu par les anticipations et le mimétisme.

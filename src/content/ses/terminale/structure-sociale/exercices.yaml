@@ -47,3 +47,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les modes de vie se rapprochent en partie, mais les écarts de patrimoine, de diplôme et de quartier persistent.</mark>
+- titre: L'homogamie
+  difficulte: 3
+  type: bac
+  enonce: |
+    On observe qu'une majorité de couples se forment entre personnes de milieux sociaux proches. Comment appelle-t-on ce phénomène ? Quelle conséquence sur la structure sociale ?
+  indice: Où se rencontrent les couples ?
+  etapes:
+  - type: init
+    titre: Définition
+    texte: L'homogamie est la formation de couples entre personnes de même milieu social.
+  - type: her
+    titre: Explication
+    texte: On se rencontre dans les mêmes lieux d'études, de travail et de loisirs, et on partage des goûts proches.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'homogamie cumule les ressources dans certains ménages</mark> et renforce les frontières entre groupes sociaux.

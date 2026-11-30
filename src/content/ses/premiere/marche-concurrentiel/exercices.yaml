@@ -56,3 +56,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>La demande de carburant est peu élastique : l''essentiel de la taxe est répercuté sur les automobilistes.</mark>'
+- titre: Choc de demande
+  difficulte: 3
+  type: bac
+  enonce: |
+    Sur un marché, la demande est $Q_d = 100 - 2p$ et l'offre $Q_o = 10 + p$. Calculer l'équilibre. Une mode fait passer la demande à $Q_d = 130 - 2p$. Calculer le nouvel équilibre.
+  indice: À l'équilibre, $Q_d = Q_o$.
+  etapes:
+  - type: calcul
+    titre: Équilibre initial
+    texte: $100 - 2p = 10 + p$ donc $p = 30$ et $Q = 40$.
+  - type: calcul
+    titre: Nouvel équilibre
+    texte: $130 - 2p = 10 + p$ donc $p = 40$ et $Q = 50$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La hausse de la demande fait monter le prix (30 → 40) et la quantité (40 → 50).</mark>

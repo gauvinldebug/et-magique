@@ -47,3 +47,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les États financent, orientent et utilisent la recherche ; la méthode scientifique se veut objective, mais ses usages sont politiques.</mark>
+- titre: Le CERN
+  difficulte: 3
+  type: bac
+  enonce: |
+    Le CERN est créé en 1954 près de Genève par des États européens. Pourquoi ces États ont-ils choisi de coopérer ? Montrer que la connaissance est aussi un enjeu de puissance.
+  indice: Coût des équipements et contexte d'après-guerre.
+  etapes:
+  - type: her
+    titre: Coopération
+    texte: Les accélérateurs de particules coûtent trop cher pour un seul pays. Il s'agit aussi de retenir en Europe des chercheurs attirés par les États-Unis.
+  - type: her
+    titre: Puissance
+    texte: Le CERN donne à l'Europe une place de premier plan en physique (boson de Higgs, 2012) ; le Web y est inventé en 1989.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La coopération scientifique sert aussi le rayonnement et la puissance européenne.</mark>

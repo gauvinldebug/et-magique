@@ -50,3 +50,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>55 % des exprimés peut représenter un tiers des inscrits, et moins encore des habitants (mineurs, étrangers, non-inscrits).</mark>
+- titre: L'indice d'Alford
+  difficulte: 3
+  type: bac
+  enonce: |
+    Lors d'une élection, 60 % des ouvriers votent à gauche contre 40 % des non-ouvriers. Calculer l'indice d'Alford. Comment l'interpréter s'il baisse au fil du temps ?
+  indice: Indice = % d'ouvriers votant à gauche − % de non-ouvriers votant à gauche.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 60 − 40 = 20 points.
+  - type: her
+    titre: Interprétation
+    texte: Plus l'indice est élevé, plus le vote dépend de la classe sociale.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Indice de 20 points ; une baisse traduit un affaiblissement du vote de classe.</mark>

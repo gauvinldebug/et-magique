@@ -47,3 +47,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>En accordant un crédit, la banque crée de la monnaie nouvelle, dans la limite de ses réserves et des règles prudentielles.</mark>
+- titre: Les réserves obligatoires
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une banque accorde 50 000 € de crédits, qui deviennent des dépôts. La BCE impose des réserves obligatoires de 1 % des dépôts. Combien de monnaie banque centrale la banque doit-elle détenir ? Que montre ce calcul ?
+  indice: 1 % de 50 000 €.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 50 000 × 0,01 = 500 €.
+  - type: her
+    titre: Interprétation
+    texte: La banque crée de la monnaie scripturale, mais elle a besoin de monnaie banque centrale pour ses réserves et pour régler ses paiements aux autres banques.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>500 € : la création monétaire des banques est limitée et pilotée par la banque centrale.</mark>'

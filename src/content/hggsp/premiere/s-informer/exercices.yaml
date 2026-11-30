@@ -47,3 +47,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le regard critique s'applique à toutes les sources ; les médias professionnels ont au moins des règles de vérification.</mark>
+- titre: La loi de 1881
+  difficulte: 3
+  type: bac
+  enonce: |
+    La loi du 29 juillet 1881 sur la liberté de la presse est toujours en vigueur. Que garantit-elle ? Quelles limites fixe-t-elle ?
+  indice: Liberté de publier, mais pas de tout dire.
+  etapes:
+  - type: calcul
+    titre: Liberté
+    texte: Toute publication est libre, sans autorisation préalable ni censure.
+  - type: calcul
+    titre: Limites
+    texte: La diffamation, l'injure, la provocation à la haine ou à la violence sont punies.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La loi de 1881 fonde la liberté de la presse tout en encadrant ses abus.</mark>

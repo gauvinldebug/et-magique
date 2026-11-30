@@ -47,3 +47,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le monopole choisit le prix qui maximise son profit en tenant compte de la demande.</mark>
+- titre: L'entente
+  difficulte: 3
+  type: bac
+  enonce: |
+    Trois fabricants de lessive se mettent d'accord en secret pour vendre au même prix élevé. Pourquoi est-ce interdit et qui peut les sanctionner en France ?
+  indice: Compare avec ce qui se passe en concurrence.
+  etapes:
+  - type: init
+    titre: Effet
+    texte: 'L''entente supprime la concurrence par les prix : les entreprises se comportent comme un monopole.'
+  - type: her
+    titre: Conséquences
+    texte: Prix plus élevés, quantités plus faibles, surplus du consommateur réduit, moins d'incitation à innover.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'entente nuit aux consommateurs ; l'Autorité de la concurrence (ou la Commission européenne) peut infliger de lourdes amendes.</mark>

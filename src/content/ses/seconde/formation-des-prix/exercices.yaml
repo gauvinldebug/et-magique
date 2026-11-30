@@ -47,3 +47,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La quantité demandée augmente, mais la courbe reste la même.</mark>
+- titre: Le prix plafond
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une ville fixe un loyer maximum de 15 €/m² alors que le prix d'équilibre serait de 20 €/m². Que se passe-t-il sur le marché ?
+  indice: À 15 €, compare la quantité demandée et la quantité offerte.
+  etapes:
+  - type: her
+    titre: Analyse
+    texte: Sous le prix d'équilibre, la demande augmente et l'offre diminue.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Il apparaît une pénurie (excès de demande)</mark> : des files d''attente, de la sélection des locataires, parfois des paiements cachés.'

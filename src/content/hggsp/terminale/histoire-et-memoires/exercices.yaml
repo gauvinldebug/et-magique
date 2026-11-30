@@ -47,3 +47,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La mémoire est sélective ; l'histoire établit les faits, les explique, et protège contre les mythes et le négationnisme.</mark>
+- titre: Le procès de Nuremberg
+  difficulte: 3
+  type: bac
+  enonce: |
+    Le tribunal militaire international de Nuremberg juge des dirigeants nazis en 1945-1946. Quelle notion juridique y est appliquée ? Quel est l'apport de ce procès pour l'histoire et la mémoire ?
+  indice: Il s'agit d'un crime nouveau dans le droit international.
+  etapes:
+  - type: calcul
+    titre: La notion
+    texte: Le crime contre l'humanité, à côté des crimes de guerre et des crimes contre la paix.
+  - type: her
+    titre: L'apport
+    texte: 'Le procès réunit une masse de documents et de témoignages : il établit les faits et sert de base aux historiens.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Nuremberg fonde une justice pénale internationale et fixe une première mémoire des crimes nazis.</mark>

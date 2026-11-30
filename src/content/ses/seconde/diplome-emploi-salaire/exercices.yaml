@@ -47,3 +47,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le diplôme augmente fortement les chances, mais filière, conjoncture et origine comptent aussi.</mark>
+- titre: Comparer des salaires
+  difficulte: 2
+  type: bac
+  enonce: |
+    Dans un tableau fictif, le salaire mensuel médian est de 1 500 € sans diplôme et de 2 600 € avec un bac + 5. Calculer l'écart en pourcentage. Expliquer cet écart avec la théorie du capital humain.
+  indice: Taux de variation = (arrivée − départ) / départ × 100.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: (2 600 − 1 500) / 1 500 × 100 ≈ 73 %.
+  - type: her
+    titre: Théorie
+    texte: Pour Gary Becker, les études sont un investissement qui accroît la productivité. Une productivité plus élevée justifie un salaire plus élevé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le diplômé gagne environ 73 % de plus</mark>, ce que le capital humain explique par une productivité supérieure.
