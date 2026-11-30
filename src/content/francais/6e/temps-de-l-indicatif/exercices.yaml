@@ -51,3 +51,16 @@ exercices:
   - type: conc
     titre: 3e
     texte: '<mark>aller et prendre : 3e groupe.</mark>'
+- titre: Le passé composé avec être
+  difficulte: 2
+  type: application
+  enonce: |
+    Conjuguer au passé composé : « Elles (partir) à huit heures. »
+  indice: Partir se conjugue avec être.
+  etapes:
+  - type: calcul
+    titre: Accord
+    texte: 'Auxiliaire être : le participe s''accorde avec « elles ».'
+  - type: conc
+    titre: Réponse
+    texte: <mark>« Elles sont parties à huit heures. »</mark>

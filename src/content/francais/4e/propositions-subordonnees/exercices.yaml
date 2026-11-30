@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Seconde
     texte: '<mark>« pour arriver à l''heure » n''est pas une proposition (pas de verbe conjugué) : c''est un groupe infinitif complément de but.</mark>'
+- titre: La subordonnée de cause
+  difficulte: 2
+  type: application
+  enonce: |
+    Relever la subordonnée et dire ce qu'elle exprime : « Nous sommes restés à l'intérieur parce qu'il pleuvait. »
+  indice: Repère le mot subordonnant.
+  etapes:
+  - type: calcul
+    titre: Repérage
+    texte: « parce qu'il pleuvait » commence par la conjonction « parce que ».
+  - type: conc
+    titre: Réponse
+    texte: <mark>Subordonnée circonstancielle de cause.</mark>
+- titre: Relier deux phrases
+  difficulte: 3
+  type: methode
+  enonce: |
+    Relier par un pronom relatif : « J'ai lu un livre. Ce livre m'a passionné. »
+  indice: Le pronom remplace « ce livre ».
+  etapes:
+  - type: calcul
+    titre: Pronom
+    texte: '« Ce livre » est sujet : on utilise « qui ».'
+  - type: conc
+    titre: Réponse
+    texte: <mark>« J'ai lu un livre qui m'a passionné. »</mark>

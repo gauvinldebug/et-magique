@@ -38,3 +38,32 @@ exercices:
   - type: conc
     titre: Conséquence
     texte: '<mark>Son texte est hors sujet : même bien écrit, il perd une grande partie des points.</mark>'
+- titre: Le plan
+  difficulte: 2
+  type: methode
+  enonce: |
+    Sujet : « Faut-il interdire le téléphone portable au collège ? » Proposer un plan en deux parties.
+  indice: Pour et contre, puis ton avis.
+  etapes:
+  - type: calcul
+    titre: Partie 1
+    texte: 'Arguments pour l''interdiction : concentration, harcèlement, temps d''écran.'
+  - type: calcul
+    titre: Partie 2
+    texte: 'Arguments contre : sécurité, outil pédagogique, responsabilité.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une conclusion nuancée, par exemple : l''autoriser seulement pour un usage encadré.</mark>'
+- titre: Relire
+  difficulte: 2
+  type: application
+  enonce: |
+    Corriger les erreurs : « Les élève sont aller au musé et il on vu des tableau ».
+  indice: Vérifie les accords et les homophones.
+  etapes:
+  - type: calcul
+    titre: Les erreurs
+    texte: élève → élèves ; aller → allés ; musé → musée ; il on → ils ont ; tableau → tableaux.
+  - type: conc
+    titre: Réponse
+    texte: <mark>« Les élèves sont allés au musée et ils ont vu des tableaux. »</mark>

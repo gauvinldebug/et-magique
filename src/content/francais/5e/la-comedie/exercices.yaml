@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>On ne la dit pas : on la joue en se cachant sous la table.</mark>'
+- titre: Le comique de répétition
+  difficulte: 2
+  type: methode
+  enonce: |
+    Dans L'Avare, Harpagon répète « Sans dot ! ». Quel comique, et quel effet ?
+  indice: Une même réplique revient.
+  etapes:
+  - type: calcul
+    titre: Procédé
+    texte: La répétition montre son obsession de l'argent.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Comique de répétition, qui ridiculise l'avarice.</mark>
+- titre: L'aparté
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce qu'un aparté, et pourquoi fait-il rire ?
+  indice: Qui l'entend ?
+  etapes:
+  - type: calcul
+    titre: Définition
+    texte: Une réplique dite pour le public, que les autres personnages sont censés ne pas entendre.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le spectateur est complice du personnage</mark> : il sait ce que les autres ignorent.'

@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Discours indirect libre.</mark>
+- titre: Les temps qui changent
+  difficulte: 2
+  type: application
+  enonce: |
+    Mettre au discours indirect : Il a dit : « Je partirai demain. »
+  indice: Le futur devient conditionnel, demain devient le lendemain.
+  etapes:
+  - type: calcul
+    titre: Changements
+    texte: je → il ; partirai → partirait ; demain → le lendemain.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il a dit qu'il partirait le lendemain.</mark>
+- titre: L'ordre rapporté
+  difficulte: 2
+  type: application
+  enonce: |
+    Mettre au discours indirect : Le professeur leur dit : « Fermez vos cahiers. »
+  indice: Un ordre devient « de + infinitif ».
+  etapes:
+  - type: calcul
+    titre: Transformation
+    texte: Impératif → de + infinitif ; vos → leurs.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le professeur leur dit de fermer leurs cahiers.</mark>

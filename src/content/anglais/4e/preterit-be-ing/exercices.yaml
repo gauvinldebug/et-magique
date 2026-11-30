@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>I knew the answer.</mark>
+- titre: L'action interrompue
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : « Je regardais la télé quand le téléphone a sonné. »
+  indice: 'Action en cours : was + -ing ; action brève : prétérit.'
+  etapes:
+  - type: calcul
+    titre: Temps
+    texte: was watching ; rang.
+  - type: conc
+    titre: Réponse
+    texte: <mark>I was watching TV when the phone rang.</mark>
+- titre: Deux actions simultanées
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : « Pendant que maman cuisinait, papa lisait. »
+  indice: While + deux actions en cours.
+  etapes:
+  - type: calcul
+    titre: Formes
+    texte: was cooking ; was reading.
+  - type: conc
+    titre: Réponse
+    texte: <mark>While Mum was cooking, Dad was reading.</mark>

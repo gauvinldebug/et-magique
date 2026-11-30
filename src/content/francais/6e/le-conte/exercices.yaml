@@ -51,3 +51,16 @@ exercices:
   - type: conc
     titre: Perturbation
     texte: <mark>« Un matin, la chèvre disparut, et sur la neige on ne voyait que les traces d'un renard immense. » On a un lieu, une héroïne, et un problème à résoudre.</mark>
+- titre: La formule finale
+  difficulte: 2
+  type: application
+  enonce: |
+    Donner deux formules qui terminent souvent un conte. À quoi servent-elles ?
+  indice: Pense à la fin heureuse.
+  etapes:
+  - type: calcul
+    titre: Exemples
+    texte: « Ils vécurent heureux et eurent beaucoup d'enfants. » « Et depuis ce jour… »
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elles marquent la situation finale</mark> et ramènent le lecteur dans le réel.

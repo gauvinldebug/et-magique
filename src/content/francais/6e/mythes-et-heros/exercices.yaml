@@ -51,3 +51,16 @@ exercices:
   - type: conc
     titre: Achille
     texte: '<mark>Avoir un point faible : Achille était invincible sauf au talon.</mark>'
+- titre: Les douze travaux
+  difficulte: 2
+  type: application
+  enonce: |
+    Qui accomplit les douze travaux, et pourquoi ? Citer un de ces travaux.
+  indice: Un héros de la mythologie grecque.
+  etapes:
+  - type: calcul
+    titre: Le héros
+    texte: Héraclès (Hercule chez les Romains), pour expier une faute.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Héraclès ; par exemple, tuer le lion de Némée ou l'Hydre de Lerne.</mark>

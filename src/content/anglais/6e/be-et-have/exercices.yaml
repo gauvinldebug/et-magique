@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>I'm cold. Les sensations se disent avec be.</mark>
+- titre: Les questions
+  difficulte: 2
+  type: application
+  enonce: |
+    Poser les questions : « As-tu un frère ? » et « Es-tu fatigué ? »
+  indice: 'have : Do you have… ; be : inversion.'
+  etapes:
+  - type: calcul
+    titre: Formes
+    texte: Do you have a brother? Are you tired?
+  - type: conc
+    titre: Réponse
+    texte: <mark>Do you have a brother? Are you tired?</mark>
+- titre: L'âge
+  difficulte: 2
+  type: piege
+  enonce: |
+    Traduire : « J'ai douze ans. »
+  indice: En anglais, on « est » son âge.
+  etapes:
+  - type: piege
+    titre: Le piège
+    texte: On n'utilise pas have pour l'âge.
+  - type: conc
+    titre: Réponse
+    texte: <mark>I'm twelve (years old).</mark>

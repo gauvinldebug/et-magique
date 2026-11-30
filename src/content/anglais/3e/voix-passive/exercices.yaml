@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>I was given a book.</mark>
+- titre: Le passif au prétérit
+  difficulte: 2
+  type: application
+  enonce: |
+    Mettre au passif : *Shakespeare wrote Hamlet.*
+  indice: be au prétérit + participe passé.
+  etapes:
+  - type: calcul
+    titre: Transformation
+    texte: Hamlet devient sujet ; was written ; by Shakespeare.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Hamlet was written by Shakespeare.</mark>
+- titre: Le passif des journaux
+  difficulte: 3
+  type: methode
+  enonce: |
+    Traduire : « Deux hommes ont été arrêtés hier soir. »
+  indice: Present perfect passif ou prétérit ? « hier soir » est daté.
+  etapes:
+  - type: calcul
+    titre: Temps
+    texte: 'Moment précis → prétérit : were arrested.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Two men were arrested last night.</mark>

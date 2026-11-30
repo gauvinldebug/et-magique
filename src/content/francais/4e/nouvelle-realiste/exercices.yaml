@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>C'est une fiction inventée par Maupassant ; elle est réaliste parce qu'elle peint fidèlement la société de son époque.</mark>
+- titre: Le cadre réaliste
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi les nouvelles réalistes citent-elles des noms de rues, des prix, des métiers précis ?
+  indice: Quel effet sur le lecteur ?
+  etapes:
+  - type: calcul
+    titre: L'effet
+    texte: Ces détails donnent l'impression d'un monde réel.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Ils créent l''effet de réel</mark> : le lecteur croit à l''histoire.'
+- titre: Écrire une chute
+  difficulte: 3
+  type: methode
+  enonce: |
+    Imaginer en trois phrases la chute d'une nouvelle où un employé économise des années pour acheter une montre de luxe.
+  indice: Une chute surprend et donne du sens.
+  etapes:
+  - type: methode
+    titre: Idée
+    texte: 'Une chute ironique : l''objet tant désiré perd sa valeur.'
+  - type: conc
+    titre: Exemple
+    texte: <mark>« Le jour où il l'achète enfin, son patron lui offre la même pour ses vingt ans de maison. Il range la sienne dans un tiroir. Il ne l'a jamais portée. »</mark>

@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Yesterday I had to get up at 6.</mark>
+- titre: La probabilité
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : « Il est peut-être malade. » et « Il doit être malade (j'en suis presque sûr). »
+  indice: may / might pour le possible, must pour le quasi-certain.
+  etapes:
+  - type: calcul
+    titre: Choix
+    texte: peut-être → may ; presque sûr → must.
+  - type: conc
+    titre: Réponse
+    texte: <mark>He may be ill. He must be ill.</mark>
+- titre: La permission
+  difficulte: 2
+  type: application
+  enonce: |
+    Demander poliment à un professeur si tu peux ouvrir la fenêtre.
+  indice: Could ou may sont plus polis que can.
+  etapes:
+  - type: calcul
+    titre: Formule
+    texte: Could I / May I + base verbale.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Could I open the window, please?</mark>

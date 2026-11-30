@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>This is Lucy's bike.</mark>
+- titre: Les pluriels irréguliers
+  difficulte: 2
+  type: application
+  enonce: |
+    Mettre au pluriel : child, man, foot, mouse.
+  indice: Ils ne prennent pas de -s.
+  etapes:
+  - type: calcul
+    titre: Formes
+    texte: children, men, feet, mice.
+  - type: conc
+    titre: Réponse
+    texte: <mark>children, men, feet, mice.</mark>
+- titre: Le génitif pluriel
+  difficulte: 3
+  type: methode
+  enonce: |
+    Traduire : « la chambre de mes parents ».
+  indice: 'Nom pluriel en -s : on ajoute seulement l''apostrophe.'
+  etapes:
+  - type: calcul
+    titre: Règle
+    texte: parents' room.
+  - type: conc
+    titre: Réponse
+    texte: <mark>my parents' room.</mark>

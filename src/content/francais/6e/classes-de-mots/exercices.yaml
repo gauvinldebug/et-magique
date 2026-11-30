@@ -51,3 +51,16 @@ exercices:
   - type: conc
     titre: Verbe
     texte: '<mark>« Il marche jusqu''à l''école. » On peut le conjuguer : je marche, nous marchons.</mark>'
+- titre: Le mot « bien »
+  difficulte: 3
+  type: piege
+  enonce: |
+    Quelle est la classe de « bien » dans : « Il chante bien » et « Ce bien appartient à ma famille » ?
+  indice: Peut-on mettre un déterminant devant ?
+  etapes:
+  - type: calcul
+    titre: Premier
+    texte: '« chante bien » : il modifie le verbe, c''est un adverbe.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Adverbe dans la première phrase, nom dans la seconde.</mark>

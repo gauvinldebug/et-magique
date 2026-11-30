@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Would you like some juice?</mark>
+- titre: A few, a little
+  difficulte: 2
+  type: application
+  enonce: |
+    Compléter : *I have … friends here. I need … time.*
+  indice: Dénombrable ou non ?
+  etapes:
+  - type: calcul
+    titre: Choix
+    texte: 'friends : dénombrable → a few ; time : indénombrable → a little.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>a few friends ; a little time.</mark>
+- titre: Too much, too many
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : « Il y a trop de voitures et trop de bruit. »
+  indice: too many + dénombrable, too much + indénombrable.
+  etapes:
+  - type: calcul
+    titre: Choix
+    texte: cars → too many ; noise → too much.
+  - type: conc
+    titre: Réponse
+    texte: <mark>There are too many cars and too much noise.</mark>

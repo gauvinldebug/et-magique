@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Un poème est engagé s'il défend une cause ou dénonce une injustice, et cherche à faire réagir le lecteur.</mark>
+- titre: Le blâme
+  difficulte: 2
+  type: methode
+  enonce: |
+    Hugo appelle Napoléon III « Napoléon le Petit ». Quel registre et quel procédé ?
+  indice: Compare avec « Napoléon le Grand ».
+  etapes:
+  - type: calcul
+    titre: Procédé
+    texte: Le surnom rabaisse l'empereur en le comparant à son oncle.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Registre polémique ; une ironie qui ridiculise le neveu.</mark>
+- titre: Écrire un appel
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Écrire quatre vers libres pour défendre une cause (la nature, la paix…) en utilisant une anaphore et une apostrophe.
+  indice: Répète le même début de vers et adresse-toi à quelqu'un.
+  etapes:
+  - type: methode
+    titre: La consigne
+    texte: 'Anaphore : un même mot en début de vers. Apostrophe : « Ô… », « Vous… ».'
+  - type: conc
+    titre: Exemple
+    texte: <mark>« Ô vous qui coupez les forêts, / Pour qui chantera l'oiseau demain ? / Pour qui fleurira le chemin ? / Pour qui, si tout disparaît ? »</mark>

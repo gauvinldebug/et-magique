@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Ce qui marche
     texte: <mark>Lieu ordinaire et précis, phénomène étrange, deux modalisateurs (« il me sembla », « peut-être ») et aucune explication finale.</mark>
+- titre: L'hésitation
+  difficulte: 2
+  type: methode
+  enonce: |
+    Dans « Il me sembla que la porte s'ouvrait seule ; peut-être était-ce le vent », relever ce qui crée l'hésitation fantastique.
+  indice: Modalisateurs et explication rationnelle.
+  etapes:
+  - type: calcul
+    titre: Indices
+    texte: « Il me sembla », « peut-être » ; le vent comme explication possible.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le doute entre surnaturel et explication rationnelle</mark>, propre au fantastique.
+- titre: Le cadre inquiétant
+  difficulte: 2
+  type: application
+  enonce: |
+    Citer trois éléments de décor typiques d'un récit fantastique et l'effet qu'ils produisent.
+  indice: Pense aux lieux et aux moments.
+  etapes:
+  - type: calcul
+    titre: Exemples
+    texte: La nuit, un château isolé, un orage ; ou une chambre ordinaire où un objet se met à bouger.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ils installent l'angoisse</mark> et préparent l'irruption de l'étrange.

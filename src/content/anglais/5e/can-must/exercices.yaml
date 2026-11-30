@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Faux : You don''t have to come.</mark>'
+- titre: Could au passé
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : « Quand j'avais cinq ans, je savais nager. »
+  indice: 'Le passé de can : could.'
+  etapes:
+  - type: calcul
+    titre: Forme
+    texte: could + base verbale.
+  - type: conc
+    titre: Réponse
+    texte: <mark>When I was five, I could swim.</mark>
+- titre: Les panneaux
+  difficulte: 2
+  type: methode
+  enonce: |
+    Écrire deux règles pour la bibliothèque avec must et mustn't.
+  indice: Obligation et interdiction.
+  etapes:
+  - type: calcul
+    titre: Règles
+    texte: must + obligation ; mustn't + interdiction.
+  - type: conc
+    titre: Exemple
+    texte: <mark>You must be quiet. You mustn't eat in the library.</mark>

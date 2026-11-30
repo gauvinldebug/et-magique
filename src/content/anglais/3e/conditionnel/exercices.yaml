@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>If I won the lottery, I would buy a house.</mark>
+- titre: Le regret
+  difficulte: 3
+  type: methode
+  enonce: |
+    Traduire : « Si j'avais su, je serais venu. »
+  indice: 'Hypothèse sur le passé : if + past perfect, would have + participe.'
+  etapes:
+  - type: calcul
+    titre: Structure
+    texte: had known ; would have come.
+  - type: conc
+    titre: Réponse
+    texte: <mark>If I had known, I would have come.</mark>
+- titre: Compléter librement
+  difficulte: 2
+  type: application
+  enonce: |
+    Compléter : *If I were the president, I …*
+  indice: 'Après une hypothèse au prétérit : would + base verbale.'
+  etapes:
+  - type: calcul
+    titre: Forme
+    texte: would + verbe.
+  - type: conc
+    titre: Exemple
+    texte: <mark>If I were the president, I would ban plastic bags.</mark>

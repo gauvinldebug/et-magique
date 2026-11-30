@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Décrire, c''est témoigner. Pour dire qu''il dénonce, il faut repérer des procédés qui condamnent : ironie, pathétique, interpellation, contraste.</mark>'
+- titre: Le soldat inconnu
+  difficulte: 2
+  type: methode
+  enonce: |
+    Dans « Le Dormeur du val », pourquoi Rimbaud ne révèle-t-il la mort du soldat qu'au dernier vers ?
+  indice: Pense à l'effet de surprise sur le lecteur.
+  etapes:
+  - type: calcul
+    titre: Le contraste
+    texte: Treize vers décrivent une nature lumineuse et un jeune homme paisible.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La chute brutale choque le lecteur et dénonce l'horreur de la guerre</mark>, qui tue la jeunesse au milieu de la beauté.
+- titre: La lettre du front
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Imaginer en quelques lignes la lettre d'un soldat de 1916 à sa famille. Quels procédés utiliser pour émouvoir ?
+  indice: Pense au registre pathétique.
+  etapes:
+  - type: methode
+    titre: Les procédés
+    texte: Détails concrets (boue, froid, bruit), sentiments (peur, manque), adresse directe aux proches.
+  - type: conc
+    titre: Exemple
+    texte: <mark>« Ma chère maman, la pluie ne cesse pas, et la boue nous monte aux genoux. Cette nuit, les obus ont tonné jusqu'à l'aube. Je pense à vous et à la soupe chaude de la maison. »</mark>

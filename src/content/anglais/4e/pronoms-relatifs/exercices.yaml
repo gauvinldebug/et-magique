@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>The singer whose songs I love.</mark>
+- titre: Where
+  difficulte: 2
+  type: application
+  enonce: |
+    Relier : *This is the town. I was born in this town.*
+  indice: 'Un lieu : where.'
+  etapes:
+  - type: calcul
+    titre: Pronom
+    texte: where remplace « in this town ».
+  - type: conc
+    titre: Réponse
+    texte: <mark>This is the town where I was born.</mark>
+- titre: Le relatif omis
+  difficulte: 3
+  type: methode
+  enonce: |
+    Dans *The film (that) we saw was great*, peut-on supprimer *that* ? Pourquoi ?
+  indice: Le relatif est-il sujet ou complément ?
+  etapes:
+  - type: calcul
+    titre: Fonction
+    texte: that est complément (we est le sujet de saw).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Oui : un relatif complément peut être omis.</mark>'

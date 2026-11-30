@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Non : « En fait, j''habite à Nantes ». Actuellement = currently.</mark>'
+- titre: La concession
+  difficulte: 2
+  type: application
+  enonce: |
+    Relier avec *although* : *It was raining. We went out.*
+  indice: Although = bien que.
+  etapes:
+  - type: calcul
+    titre: Liaison
+    texte: Although introduit le fait qui aurait dû empêcher l'action.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Although it was raining, we went out.</mark>
+- titre: Conclure
+  difficulte: 2
+  type: methode
+  enonce: |
+    Donner trois mots de liaison pour conclure un texte argumentatif.
+  indice: Pense à « pour conclure ».
+  etapes:
+  - type: calcul
+    titre: Liste
+    texte: To sum up, in conclusion, all in all.
+  - type: conc
+    titre: Réponse
+    texte: <mark>To sum up / In conclusion / All in all.</mark>
