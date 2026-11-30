@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: On cherche c tel que c¹² = 1,12.
   revoir: cours
+- question: a^0 vaut, pour a > 0…
+  choix:
+  - '1'
+  - '0'
+  - a
+  - il n'est pas défini
+  bonne: 0
+  explication: Tout réel strictement positif à la puissance 0 vaut 1.
+  revoir: cours
+- question: La fonction x ↦ 1,5ˣ est…
+  choix:
+  - décroissante
+  - constante
+  - négative
+  - croissante
+  bonne: 3
+  explication: La base est supérieure à 1.
+  revoir: cours

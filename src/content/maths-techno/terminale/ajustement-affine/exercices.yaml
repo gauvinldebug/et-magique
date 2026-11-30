@@ -44,3 +44,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>y = 10^(0,05x + 2), soit environ 316 pour x = 10.</mark>
+- titre: Calculer avec la calculatrice
+  difficulte: 2
+  type: application
+  enonce: |
+    Années (rang x) : 1, 2, 3, 4, 5. Ventes (y, en milliers) : 12, 15, 17, 20, 23. La calculatrice donne la droite y = 2,7x + 9,3. Vérifie qu'elle passe par le point moyen et estime les ventes au rang 8.
+  indice: 'Point moyen : moyennes de x et y.'
+  etapes:
+  - type: calcul
+    titre: Point moyen
+    texte: $\bar{x} = 3$, $\bar{y} = 17{,}4$ et $2{,}7 \times 3 + 9{,}3 = 17{,}4$.
+  - type: calcul
+    titre: Prévision
+    texte: $2{,}7 \times 8 + 9{,}3 = 30{,}9$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 30 900 ventes au rang 8.</mark>
+- titre: Limite d'une extrapolation
+  difficulte: 3
+  type: bac
+  enonce: |
+    Un ajustement affine des ventes d'un jeu vidéo sur 5 mois de lancement prévoit 1 million d'exemplaires dans 3 ans. Que penser de cette prévision ?
+  indice: Le modèle reste-t-il valable ?
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Elle est fragile : les ventes d''un jeu ralentissent après le lancement, le modèle affine ne vaut que près des données observées.</mark>'

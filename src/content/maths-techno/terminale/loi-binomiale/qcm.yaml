@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: On passe par le contraire X = 0.
   revoir: cours
+- question: La loi binomiale B(n ; p) compte…
+  choix:
+  - le nombre de succès en n épreuves de Bernoulli indépendantes
+  - le nombre d'échecs consécutifs
+  - la durée d'une expérience
+  - le nombre d'épreuves
+  bonne: 0
+  explication: Paramètres n et p.
+  revoir: cours
+- question: Si X suit B(10 ; 0,5), P(X = 10) vaut…
+  choix:
+  - 0,5
+  - '1'
+  - 10 × 0,5
+  - 0,5¹⁰
+  bonne: 3
+  explication: Dix succès de suite.
+  revoir: cours

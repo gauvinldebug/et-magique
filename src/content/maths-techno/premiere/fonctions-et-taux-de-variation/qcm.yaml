@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Quand x augmente, f(x) diminue.
   revoir: cours
+- question: Le taux de variation de f(x) = 4x + 1 entre deux valeurs vaut toujours…
+  choix:
+  - '5'
+  - '0'
+  - '4'
+  - '1'
+  bonne: 2
+  explication: Pour une fonction affine, c'est le coefficient directeur.
+  revoir: cours
+- question: Si f(2) = 7, alors…
+  choix:
+  - f est constante
+  - 7 est l'image de 2
+  - 2 est l'image de 7
+  - 7 est un antécédent de 2
+  bonne: 1
+  explication: On lit f(antécédent) = image.
+  revoir: cours

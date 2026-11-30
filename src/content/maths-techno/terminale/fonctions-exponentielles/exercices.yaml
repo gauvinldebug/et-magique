@@ -26,3 +26,39 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>3² = 9.</mark>
+- titre: Décroissance
+  difficulte: 2
+  type: application
+  enonce: |
+    Une voiture perd 15 % de sa valeur par an. Achetée 20 000 €, elle vaut $V(t) = 20\,000 \times 0{,}85^t$. Calcule sa valeur après 3 ans.
+  indice: Remplacer t par 3.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $20\,000 \times 0{,}85^3 \approx 12\,282{,}50$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 12 282,50 €.</mark>
+- titre: Taux mensuel équivalent
+  difficulte: 3
+  type: application
+  enonce: |
+    Un placement rapporte 6 % par an. Quel taux mensuel donne le même résultat sur un an ?
+  indice: Racine douzième.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $1{,}06^{1/12} \approx 1{,}00487$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 0,487 % par mois.</mark>
+- titre: Comparer des puissances
+  difficulte: 1
+  type: application
+  enonce: |
+    Range sans calculatrice : $1{,}2^5$, $1{,}2^{-1}$, $1{,}2^{0}$.
+  indice: 'Base supérieure à 1 : fonction croissante.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>$1{,}2^{-1} < 1{,}2^0 < 1{,}2^5$.</mark>

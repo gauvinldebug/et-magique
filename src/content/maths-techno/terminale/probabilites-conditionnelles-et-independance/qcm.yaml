@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: 0,5 × 0,2.
   revoir: cours
+- question: P(A ∩ B) = P(A) × P_A(B) est…
+  choix:
+  - toujours faux
+  - vrai si P(A) = 0,5
+  - toujours vrai
+  - vrai seulement si A et B sont indépendants
+  bonne: 2
+  explication: C'est la définition de la probabilité conditionnelle.
+  revoir: cours
+- question: Si P(A) = 0,4, P(B) = 0,5 et P(A ∩ B) = 0,2, alors A et B sont…
+  choix:
+  - certains
+  - indépendants
+  - incompatibles
+  - contraires
+  bonne: 1
+  explication: 0,4 × 0,5 = 0,2.
+  revoir: cours

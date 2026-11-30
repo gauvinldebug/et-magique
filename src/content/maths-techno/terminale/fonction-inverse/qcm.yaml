@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: La fonction n'est pas définie en 0.
   revoir: cours
+- question: La fonction inverse est…
+  choix:
+  - constante
+  - définie en 0
+  - décroissante sur ]0 ; +∞[
+  - croissante sur ]0 ; +∞[
+  bonne: 2
+  explication: Plus x grandit, plus 1/x diminue.
+  revoir: cours
+- question: L'inverse de 0,2 est…
+  choix:
+  - −0,2
+  - '5'
+  - 0,5
+  - '2'
+  bonne: 1
+  explication: 1 / 0,2 = 5.
+  revoir: cours

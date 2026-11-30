@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: La fonction monte puis descend.
   revoir: cours
+- question: La dérivée de f(x) = 3x − 7 est…
+  choix:
+  - '3'
+  - −7
+  - 3x
+  - '0'
+  bonne: 0
+  explication: Une fonction affine a pour dérivée son coefficient directeur.
+  revoir: cours
+- question: Si f'(x) > 0 sur un intervalle, f est…
+  choix:
+  - décroissante
+  - constante
+  - nulle
+  - croissante sur cet intervalle
+  bonne: 3
+  explication: Le signe de f' donne le sens de variation.
+  revoir: cours

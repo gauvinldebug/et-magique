@@ -26,3 +26,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Suite géométrique de raison 2 et de premier terme 3 ; croissante car 2 > 1.</mark>
+- titre: Abonnement qui augmente
+  difficulte: 2
+  type: application
+  enonce: |
+    Un abonnement coûte 30 € la première année ($u_0$) puis augmente de 2 € par an. Exprime $u_n$ et calcule le prix la 10e année ($u_9$).
+  indice: Suite arithmétique.
+  etapes:
+  - type: calcul
+    titre: Formule
+    texte: $u_n = 30 + 2n$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>$u_9 = 48$ €.</mark>
+- titre: Placement
+  difficulte: 2
+  type: application
+  enonce: |
+    On place 2 000 € à 3 % par an, intérêts composés. Exprime $C_n$ et calcule le capital au bout de 5 ans.
+  indice: Suite géométrique de raison 1,03.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $C_n = 2\,000 \times 1{,}03^n$ et $C_5 \approx 2\,318{,}55$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 2 318,55 €.</mark>
+- titre: Comparer deux offres
+  difficulte: 3
+  type: bac
+  enonce: |
+    Offre A : salaire de 1 800 € augmenté de 40 € par an. Offre B : 1 800 € augmenté de 2 % par an. Laquelle est la meilleure au bout de 3 ans ?
+  indice: Calculer les deux.
+  etapes:
+  - type: calcul
+    titre: A
+    texte: $1\,800 + 3 \times 40 = 1\,920$.
+  - type: calcul
+    titre: B
+    texte: $1\,800 \times 1{,}02^3 \approx 1\,910{,}17$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>A à 3 ans (1 920 € contre 1 910 €), mais B finit par la dépasser.</mark>

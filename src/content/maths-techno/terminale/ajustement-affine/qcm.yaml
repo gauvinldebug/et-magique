@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Hors de la plage observée.
   revoir: cours
+- question: Le coefficient directeur de la droite d'ajustement indique…
+  choix:
+  - l'évolution moyenne de y quand x augmente de 1
+  - la valeur de y pour x = 0
+  - le point moyen
+  - l'erreur du modèle
+  bonne: 0
+  explication: Pente de la droite.
+  revoir: cours
+- question: Un nuage de points allongé le long d'une droite suggère…
+  choix:
+  - aucun lien
+  - un modèle exponentiel forcément
+  - une erreur de mesure
+  - un ajustement affine pertinent
+  bonne: 3
+  explication: On peut alors tracer la droite d'ajustement.
+  revoir: cours

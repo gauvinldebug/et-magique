@@ -26,3 +26,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Volume maximal pour x ≈ 2,11 cm, environ 192 cm³.</mark>
+- titre: Variations d'un polynôme
+  difficulte: 2
+  type: methode
+  enonce: |
+    Étudie les variations de $f(x) = x^2 - 6x + 1$ sur $\mathbb{R}$.
+  indice: Signe de la dérivée.
+  etapes:
+  - type: calcul
+    titre: Dérivée
+    texte: $f'(x) = 2x - 6$, qui s'annule en $x = 3$.
+  - type: calcul
+    titre: Signe
+    texte: $f'(x) < 0$ pour $x < 3$ et $f'(x) > 0$ pour $x > 3$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>$f$ décroît puis croît, minimum $f(3) = -8$.</mark>
+- titre: Bénéfice maximal
+  difficulte: 3
+  type: bac
+  enonce: |
+    Le bénéfice d'un artisan, en euros, pour $x$ objets ($0 \le x \le 50$) est $B(x) = -2x^2 + 120x - 400$. Pour quelle production est-il maximal ?
+  indice: Annuler la dérivée.
+  etapes:
+  - type: calcul
+    titre: Dérivée
+    texte: $B'(x) = -4x + 120$, nulle pour $x = 30$.
+  - type: calcul
+    titre: Maximum
+    texte: $B(30) = -1\,800 + 3\,600 - 400 = 1\,400$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>30 objets, pour un bénéfice de 1 400 €.</mark>
+- titre: Dériver un polynôme
+  difficulte: 1
+  type: application
+  enonce: |
+    Calcule la dérivée de $g(x) = 4x^3 - 5x^2 + 7x - 2$.
+  indice: $(x^n)' = nx^{n-1}$.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>$g'(x) = 12x^2 - 10x + 7$.</mark>

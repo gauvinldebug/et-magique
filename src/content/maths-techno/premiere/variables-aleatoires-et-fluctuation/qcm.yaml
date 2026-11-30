@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Taille × k².
   revoir: cours
+- question: L'espérance d'une variable aléatoire est…
+  choix:
+  - la plus grande valeur
+  - toujours positive
+  - la moyenne des valeurs pondérée par leurs probabilités
+  - la valeur la plus probable
+  bonne: 2
+  explication: Gain moyen sur un grand nombre de parties.
+  revoir: cours
+- question: Plus un échantillon est grand…
+  choix:
+  - rien ne change
+  - moins la fréquence observée fluctue
+  - plus la fréquence fluctue
+  - plus la probabilité change
+  bonne: 1
+  explication: La fluctuation diminue avec la taille.
+  revoir: cours

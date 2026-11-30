@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Par rapport à la référence, on lit directement l'écart à 100.
   revoir: cours
+- question: Augmenter de 35 %, c'est multiplier par…
+  choix:
+  - 0,65
+  - '35'
+  - 1,35
+  - 0,35
+  bonne: 2
+  explication: 1 + 35/100.
+  revoir: cours
+- question: Après une baisse de 50 %, pour revenir au prix initial il faut une hausse de…
+  choix:
+  - 25 %
+  - 100 %
+  - 50 %
+  - 150 %
+  bonne: 1
+  explication: 0,5 × 2 = 1.
+  revoir: cours

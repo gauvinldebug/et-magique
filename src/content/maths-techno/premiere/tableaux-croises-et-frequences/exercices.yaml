@@ -29,3 +29,39 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>120 clients satisfaits reviennent, 30 ne reviennent pas.</mark>
+- titre: Fréquence marginale
+  difficulte: 1
+  type: application
+  enonce: |
+    Sur 250 élèves, 90 viennent en bus, 100 à pied, 60 en voiture. Calcule la fréquence des élèves venant à pied.
+  indice: Effectif / total.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>$\dfrac{100}{250} = 0{,}4$ soit 40 %.</mark>
+- titre: Lecture conditionnelle
+  difficulte: 2
+  type: application
+  enonce: |
+    Sur 300 salariés, 120 sont des femmes ; 48 femmes et 54 hommes travaillent à temps partiel. Calcule la proportion de temps partiel parmi les femmes et parmi les hommes.
+  indice: Dénominateur = la population de référence.
+  etapes:
+  - type: calcul
+    titre: Femmes
+    texte: $\dfrac{48}{120} = 0{,}4$.
+  - type: calcul
+    titre: Hommes
+    texte: $\dfrac{54}{180} = 0{,}3$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>40 % des femmes et 30 % des hommes.</mark>
+- titre: Interpréter
+  difficulte: 3
+  type: bac
+  enonce: |
+    Dans un tableau croisé, 45 % des clients satisfaits sont des moins de 30 ans, et 45 % des moins de 30 ans sont satisfaits. Ces deux phrases disent-elles la même chose ?
+  indice: Quel est le dénominateur ?
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : la première rapporte à l''ensemble des satisfaits, la seconde à l''ensemble des moins de 30 ans. Les populations de référence diffèrent.</mark>'

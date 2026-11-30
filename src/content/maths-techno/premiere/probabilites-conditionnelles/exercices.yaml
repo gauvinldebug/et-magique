@@ -29,3 +29,42 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Environ 38 % : un test positif doit être confirmé.</mark>'
+- titre: Arbre pondéré
+  difficulte: 2
+  type: application
+  enonce: |
+    Dans un lycée, 60 % des élèves sont demi-pensionnaires (D). Parmi eux, 30 % font du sport (S) ; parmi les autres, 50 %. Calcule $P(D \cap S)$ et $P(S)$.
+  indice: Probabilités totales.
+  etapes:
+  - type: calcul
+    titre: Intersection
+    texte: $P(D \cap S) = 0{,}6 \times 0{,}3 = 0{,}18$.
+  - type: calcul
+    titre: Totale
+    texte: $P(S) = 0{,}18 + 0{,}4 \times 0{,}5 = 0{,}38$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>$P(D \cap S) = 0{,}18$ et $P(S) = 0{,}38$.</mark>
+- titre: Conditionnelle depuis un tableau
+  difficulte: 2
+  type: application
+  enonce: |
+    Sur 200 clients, 80 ont pris un dessert ; parmi ces 80, 30 ont aussi pris un café. Calcule la probabilité qu'un client ait pris un café sachant qu'il a pris un dessert.
+  indice: Diviser par l'effectif de la condition.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>$\dfrac{30}{80} = 0{,}375$.</mark>
+- titre: Inverser la condition
+  difficulte: 3
+  type: bac
+  enonce: |
+    Avec les données de l'arbre (D : 60 %, S sachant D : 30 %, S sachant non D : 50 %), calcule $P_S(D)$.
+  indice: $P_S(D) = \dfrac{P(D \cap S)}{P(S)}$.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $\dfrac{0{,}18}{0{,}38} \approx 0{,}474$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 47,4 % des sportifs sont demi-pensionnaires.</mark>

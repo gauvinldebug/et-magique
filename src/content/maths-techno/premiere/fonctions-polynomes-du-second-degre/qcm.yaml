@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: 'Au milieu des racines : (1 + 9)/2.'
   revoir: cours
+- question: La parabole de f(x) = 3(x − 2)(x + 6) est tournée…
+  choix:
+  - vers le haut
+  - vers le bas
+  - vers la droite
+  - elle est horizontale
+  bonne: 0
+  explication: Le coefficient 3 est positif.
+  revoir: cours
+- question: Un polynôme du second degré peut avoir…
+  choix:
+  - toujours deux racines
+  - trois racines
+  - une infinité de racines
+  - zéro, une ou deux racines
+  bonne: 3
+  explication: Selon la position de la parabole.
+  revoir: cours
