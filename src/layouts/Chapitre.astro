@@ -95,6 +95,13 @@ const ld = { '@context': 'https://schema.org', '@graph': graphe };
           {lienFiche && <a class="b-chip" href={lienFiche} download={lienFiche.endsWith('.pdf') ? '' : undefined} data-umami-event="fiche-telechargee">Fiche</a>}
         </div>
       </nav>
+      {onglet !== 'video' && onglet !== 'cours' && v.youtube && (
+        <a class="c-vmini no-print" href={`https://www.youtube.com/watch?v=${v.youtube}`} target="_blank" rel="noopener" data-umami-event="video-mini" data-video-yt>
+          <span class="c-vmini-img"><img src={`https://i.ytimg.com/vi/${v.youtube}/mqdefault.jpg`} alt="" loading="lazy" referrerpolicy="no-referrer" /><i aria-hidden="true"></i></span>
+          <span class="c-vmini-txt"><small>La vidéo du chapitre{duree ? ` · ${duree}` : ''}</small><b>Regarder sur YouTube</b></span>
+          <span class="c-vmini-vu" data-vu hidden>Vue</span>
+        </a>
+      )}
       <slot />
       <section class="c-suite no-print" aria-label="Ensuite">
         <p class="k">Ensuite</p>
@@ -105,7 +112,7 @@ const ld = { '@context': 'https://schema.org', '@graph': graphe };
         ) : (
           <a class="btn grand c-go" href={`/${matiere.slug}/${niveau.slug}/`}>Tous les chapitres de {niveau.nom} <span aria-hidden="true">→</span></a>
         )}
-        <span hidden data-suivi data-m={matiere.slug} data-n={niveau.slug} data-ch={chapitre.slug} data-mn={matiere.nom} data-nn={niveau.court ?? niveau.nom} data-t={chapitre.data.court ?? chapitre.data.titre} data-o={onglets[i].titre}></span>
+        <span hidden data-suivi data-m={matiere.slug} data-n={niveau.slug} data-ch={chapitre.slug} data-mn={matiere.nom} data-nn={niveau.court ?? niveau.nom} data-t={chapitre.data.court ?? chapitre.data.titre} data-o={onglets[i].titre} data-v={v.youtube ?? ''}></span>
         <div class="fini" hidden data-fini={`${matiere.slug}/${niveau.slug}`} data-ch={chapitre.slug}>
           <button type="button" class="fini-case" aria-pressed="false"><i aria-hidden="true"></i><span>J'ai terminé ce chapitre</span></button>
         </div>
@@ -120,13 +127,21 @@ const ld = { '@context': 'https://schema.org', '@graph': graphe };
   </div>
 </Base>
 <script>
-  import { noterVisite, marquerLu } from '../scripts/progression';
+  import { noterVisite, marquerLu, noterVideo, lire as lireProg } from '../scripts/progression';
   // Suivi de progression (sur cet appareil seulement) : le chapitre ouvert, puis « lu »
   // quand l'élève arrive en bas de la page après un moment, ou reste 90 secondes dessus.
   const prog = document.querySelector<HTMLElement>('[data-suivi]');
   if (prog) {
     const d = prog.dataset as Record<string, string>;
-    noterVisite({ m: d.m, n: d.n, ch: d.ch, mn: d.mn, nn: d.nn, t: d.t, o: d.o, u: location.pathname });
+    noterVisite({ m: d.m, n: d.n, ch: d.ch, mn: d.mn, nn: d.nn, t: d.t, o: d.o, u: location.pathname, v: d.v || undefined });
+    // La vidéo : un clic vers YouTube (vignette de l'onglet Vidéo ou bandeau des autres onglets) la marque vue.
+    const k = `${d.m}/${d.n}/${d.ch}`;
+    const montrerVu = () => document.querySelectorAll<HTMLElement>('[data-vu]').forEach((x) => (x.hidden = !lireProg().videos[k]));
+    montrerVu();
+    document.addEventListener('click', (ev) => {
+      const a = (ev.target as HTMLElement).closest('a.thumb, [data-video-yt]');
+      if (a) { noterVideo(k); montrerVu(); }
+    });
     let vu = 0, bas = false, fait = false;
     const lu = () => { if (fait) return; fait = true; if (marquerLu(d.m, d.n, d.ch)) (window as any).umami?.track('chapitre-lu', { matiere: d.m, classe: d.n }); };
     const tic = setInterval(() => { if (document.visibilityState !== 'visible') return; vu += 5; if (vu >= 90 || (bas && vu >= 20)) { lu(); clearInterval(tic); } }, 5000);

@@ -3,13 +3,13 @@
 // On garde : les chapitres ouverts (pour « Reprendre »), les chapitres lus, les jours de travail (la série).
 
 // m, n, ch : matière, classe, chapitre (slugs). mn, nn : leurs noms. t : titre. o : onglet ouvert. u : adresse.
-export type Visite = { m: string; n: string; ch: string; mn: string; nn: string; t: string; o: string; u: string; at: number };
+export type Visite = { m: string; n: string; ch: string; mn: string; nn: string; t: string; o: string; u: string; v?: string; at: number };
 export type ResultatQcm = { s: number; t: number; best: number; at: number };
 export type EtatCartes = { sues: number; t: number; at: number };
-type Etat = { visites: Visite[]; lus: Record<string, number>; jours: string[]; qcm: Record<string, ResultatQcm>; cartes: Record<string, EtatCartes> };
+type Etat = { visites: Visite[]; lus: Record<string, number>; jours: string[]; qcm: Record<string, ResultatQcm>; cartes: Record<string, EtatCartes>; videos: Record<string, number> };
 
 const CLE = 'progression';
-const vide = (): Etat => ({ visites: [], lus: {}, jours: [], qcm: {}, cartes: {} });
+const vide = (): Etat => ({ visites: [], lus: {}, jours: [], qcm: {}, cartes: {}, videos: {} });
 
 export function lire(): Etat {
   try {
@@ -92,4 +92,11 @@ export function effacer() {
     Object.keys(localStorage).filter((k) => /^(faits|qcm|cartes):/.test(k)).forEach((k) => localStorage.removeItem(k));
   } catch { /* rien */ }
   dispatchEvent(new Event('progression-change'));
+}
+
+/** La vidéo YouTube du chapitre a été ouverte (clic vers YouTube depuis le site). */
+export function noterVideo(k: string) {
+  const e = lire();
+  e.videos[k] = Date.now();
+  ecrire(e);
 }
