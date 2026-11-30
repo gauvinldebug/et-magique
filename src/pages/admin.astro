@@ -3,8 +3,9 @@
 // La page est publique mais vide : tout passe par l'API, protégée par ADMIN_PASSWORD.
 import Base from '../layouts/Base.astro';
 import Logo from '../components/Logo.astro';
-import { reclamables } from '../data/site';
+import { reclamables, MATIERES } from '../data/site';
 const nomsFermees = JSON.stringify(reclamables());
+const nomsTous = JSON.stringify(Object.fromEntries(MATIERES.map((m) => [m.slug, m.nom])));
 // Lien de partage du tableau Umami, affiché seulement ici. Une variable de build peut le remplacer.
 const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umami.is/share/ow8UCB6RHK69Ahgx';
 ---
@@ -13,7 +14,7 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
     // Dès l'ouverture de /admin, cet appareil n'est plus compté dans Umami (méthode officielle : umami.disabled).
     try { if (localStorage.getItem('umami.compter') !== '1') localStorage.setItem('umami.disabled', '1'); } catch (e) { /* rien */ }
   </script>
-  <div class="adm" data-noms-fermees={nomsFermees}>
+  <div class="adm" data-noms-fermees={nomsFermees} data-noms-tous={nomsTous}>
     <div class="adm-top wrap">
       <Logo />
       <span class="adm-badge">Admin</span>
@@ -32,6 +33,7 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
         <button type="button" role="tab" aria-selected="true" data-tab="dem">Demandes <span class="cnt" data-cnt></span></button>
         <button type="button" role="tab" aria-selected="false" data-tab="veux">Je le veux <span class="cnt" data-cnt-veux></span></button>
         <button type="button" role="tab" aria-selected="false" data-tab="stats">Statistiques</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="prog">Progression</button>
         <button type="button" role="tab" aria-selected="false" data-tab="ins">Inscriptions</button>
         <button type="button" role="tab" aria-selected="false" data-tab="mails">E-mails</button>
       </div>
@@ -52,6 +54,29 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
         <div class="tiles" data-veux-total></div>
         <ol class="veux" data-reclamees></ol>
         <p class="fnote">Les matières et options fermées demandées au moins une fois, de la plus réclamée à la moins réclamée. Un élève compte une fois par matière et peut retirer sa demande. Pour en ouvrir une, demande-le à Claude.</p>
+      </section>
+
+      <section class="wrap adm-body" data-panel="prog" hidden>
+        <div class="period" data-prog-periode>
+          <button type="button" class="on" data-p="7">7 jours</button>
+          <button type="button" data-p="30">30 jours</button>
+        </div>
+        <div class="tiles" data-prog-tiles><p class="fnote">Chargement…</p></div>
+        <h3 class="adm-h3">Appareils actifs par jour</h3>
+        <div class="prog-jours" data-prog-jours></div>
+        <p class="fnote">En bleu : élèves revenus (déjà venus un autre jour). En jaune : premières visites.</p>
+        <div class="prog-cols">
+          <div><h3 class="adm-h3">Classes</h3><ol class="veux" data-prog-classes></ol></div>
+          <div><h3 class="adm-h3">Matières</h3><ol class="veux" data-prog-matieres></ol></div>
+          <div><h3 class="adm-h3">Séries de jours</h3><ol class="veux" data-prog-series></ol></div>
+        </div>
+        <div class="prog-cols deux">
+          <div><h3 class="adm-h3">Chapitres les plus lus</h3><ol class="veux" data-prog-lus></ol></div>
+          <div><h3 class="adm-h3">Vidéos ouvertes depuis le site</h3><ol class="veux" data-prog-videos></ol></div>
+        </div>
+        <h3 class="adm-h3">QCM : réussite moyenne par chapitre</h3>
+        <ol class="veux" data-prog-qcm></ol>
+        <p class="fnote">Anonyme : chaque appareil envoie au plus 3 petits résumés par jour (classe, matières, chapitres lus, scores de QCM, vidéos ouvertes), sans identifiant, sans IP ni cookie. Les jours de très forte affluence, le comptage s'arrête après 500 envois pour rester dans l'offre gratuite de Cloudflare. Ton appareil n'est pas compté si « Ne pas compter mes visites » est coché.</p>
       </section>
 
       <section class="wrap adm-body" data-panel="stats" hidden>
@@ -142,6 +167,15 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
   .ty2.question { background: var(--indice-doux); color: var(--indice); }
   .ty2.autre { background: var(--papier); color: var(--encre-2); }
   .fnote { font-size: .86rem; color: var(--encre-2); }
+  .adm-h3 { font-size: 1.05rem; margin: 26px 0 10px; }
+  .prog-jours { display: flex; align-items: flex-end; gap: 4px; height: 140px; padding: 8px 0; border-bottom: 1px solid var(--trait); }
+  .prog-jours > div { flex: 1; display: flex; flex-direction: column-reverse; min-width: 0; height: 100%; justify-content: flex-start; position: relative; }
+  .prog-jours i { display: block; background: var(--bleu); }
+  .prog-jours i.n { background: var(--jaune); }
+  .prog-jours small { position: absolute; bottom: -20px; left: 0; right: 0; text-align: center; font-size: .66rem; color: var(--encre-2); }
+  .prog-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 20px; margin-top: 14px; }
+  .prog-cols.deux { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @media (max-width: 760px) { .prog-cols, .prog-cols.deux { grid-template-columns: 1fr; } }
   .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
   .tile { background: var(--carte); border: 1px solid var(--trait); border-radius: 12px; padding: 14px; display: grid; gap: 4px; }
   .tile small { color: var(--encre-2); }
@@ -286,10 +320,66 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
     });
   }
 
+  // Onglet Progression : compteurs anonymes envoyés par les navigateurs (/api/bilan).
+  type Jour = { n: number; nouveaux: number; retours: number; serie: Record<string, number>; classes: Record<string, number>; matieres: Record<string, number>; lus: Record<string, number>; qcm: Record<string, [number, number]>; videos: Record<string, number> };
+  let progJours: { j: string; d: Jour }[] = [];
+  let progPeriode = 7;
+  let titres: Record<string, string> | null = null;
+  const CLASSES_NOMS: Record<string, string> = { '6e': '6e', '5e': '5e', '4e': '4e', '3e': '3e', seconde: 'Seconde', premiere: 'Première', terminale: 'Terminale' };
+  function liste(sel: string, o: Record<string, number>, nom: (k: string) => string, max = 10, suffixe = '') {
+    const l = Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, max);
+    const top = Math.max(1, ...l.map(([, n]) => n));
+    document.querySelector<HTMLElement>(sel)!.innerHTML = l.map(([k, n]) => `<li><span class="veux-nom">${esc(nom(k))}</span><b>${n}${suffixe}</b><span class="veux-barre" style="--p:${(n / top) * 100}%"></span></li>`).join('') || '<li class="zero"><span class="veux-nom">Rien pour l\'instant.</span></li>';
+  }
+  function rendreProg() {
+    const jours = progJours.slice(0, progPeriode);
+    const somme = (f: (d: Jour) => number) => jours.reduce((t, x) => t + (f(x.d) || 0), 0);
+    const fusion = (f: (d: Jour) => Record<string, number>) => { const o: Record<string, number> = {}; jours.forEach((x) => Object.entries(f(x.d) ?? {}).forEach(([k, n]) => (o[k] = (o[k] ?? 0) + n))); return o; };
+    const n = somme((d) => d.n), ret = somme((d) => d.retours), lus = fusion((d) => d.lus), vids = fusion((d) => d.videos);
+    const qcm: Record<string, [number, number]> = {};
+    jours.forEach((x) => Object.entries(x.d.qcm ?? {}).forEach(([k, [a, b]]) => { const c = qcm[k] ?? [0, 0]; qcm[k] = [c[0] + a, c[1] + b]; }));
+    const qn = Object.values(qcm).reduce((t, [a]) => t + a, 0), qp = Object.values(qcm).reduce((t, [, b]) => t + b, 0);
+    const tot = (o: Record<string, number>) => Object.values(o).reduce((t, v) => t + v, 0);
+    document.querySelector<HTMLElement>('[data-prog-tiles]')!.innerHTML = [
+      ['Appareils actifs (par jour, cumulés)', n], ['dont élèves revenus', n ? `${Math.round((100 * ret) / n)} %` : '0 %'],
+      ['Chapitres lus', tot(lus)], ['QCM terminés', qn], ['Réussite moyenne aux QCM', qn ? `${Math.round(qp / qn)} %` : '–'], ['Vidéos ouvertes', tot(vids)],
+    ].map(([t, v]) => `<div class="tile"><small>${t}</small><b>${v}</b></div>`).join('');
+    const max = Math.max(1, ...jours.map((x) => x.d.n));
+    document.querySelector<HTMLElement>('[data-prog-jours]')!.innerHTML = [...jours].reverse().map((x) =>
+      `<div title="${esc(x.j)} : ${x.d.n} appareil(s), ${x.d.retours} revenu(s)"><i style="height:${(100 * x.d.retours) / max}%"></i><i class="n" style="height:${(100 * (x.d.n - x.d.retours)) / max}%"></i><small>${progPeriode <= 7 ? x.j.slice(8) + '/' + x.j.slice(5, 7) : (x.j.endsWith('01') || x.j.endsWith('15') ? x.j.slice(8) + '/' + x.j.slice(5, 7) : '')}</small></div>`).join('');
+    const titre = (k: string) => titres?.[k] ? `${titres[k]}` : k;
+    liste('[data-prog-classes]', fusion((d) => d.classes), (k) => CLASSES_NOMS[k] ?? k);
+    const NT: Record<string, string> = JSON.parse(document.querySelector<HTMLElement>('[data-noms-tous]')?.dataset.nomsTous || '{}');
+    liste('[data-prog-matieres]', fusion((d) => d.matieres), (k) => NT[k] ?? k);
+    liste('[data-prog-series]', fusion((d) => d.serie), (k) => (k === '1' ? '1 jour' : `${k} jours d'affilée`));
+    liste('[data-prog-lus]', lus, titre);
+    liste('[data-prog-videos]', vids, titre);
+    const q = Object.fromEntries(Object.entries(qcm).filter(([, [a]]) => a > 0).map(([k, [a, b]]) => [k, Math.round(b / a)]));
+    const parN = Object.fromEntries(Object.entries(qcm).map(([k, [a]]) => [k, a]));
+    liste('[data-prog-qcm]', q, (k) => `${titre(k)} (${parN[k]} QCM)`, 15, ' %');
+  }
+  async function chargerProg() {
+    const j = await (await api('/api/admin/progression')).json();
+    progJours = j.jours ?? [];
+    rendreProg();
+    if (!titres) {
+      try {
+        const items: { t: string; s: string; u: string }[] = await (await fetch('/recherche.json')).json();
+        titres = Object.fromEntries(items.map((i) => [i.u.replace(/^\/|\/$/g, ''), `${i.t} · ${i.s}`]));
+        rendreProg();
+      } catch { /* les clés brutes suffisent */ }
+    }
+  }
+  document.querySelectorAll<HTMLButtonElement>('[data-p]').forEach((b) => b.addEventListener('click', () => {
+    progPeriode = Number(b.dataset.p);
+    document.querySelectorAll('[data-p]').forEach((x) => x.classList.toggle('on', x === b));
+    rendreProg();
+  }));
+
   function afficher() {
     const ok = !!get();
     login.hidden = ok; app.hidden = !ok; deco.hidden = !ok;
-    if (ok) { charger().catch(() => {}); chargerMails().catch(() => {}); }
+    if (ok) { charger().catch(() => {}); chargerMails().catch(() => {}); chargerProg().catch(() => {}); }
   }
 
   login.addEventListener('submit', async (e) => {
