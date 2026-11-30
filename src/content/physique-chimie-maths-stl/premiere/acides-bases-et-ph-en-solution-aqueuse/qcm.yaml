@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: '[H₃O⁺] divisée par 10.'
   revoir: cours
+- question: À 25 °C, une solution neutre a un pH de…
+  choix:
+  - '14'
+  - '1'
+  - '7'
+  - '0'
+  bonne: 2
+  explication: '[H₃O⁺] = [HO⁻].'
+  revoir: cours
+- question: Une espèce amphotère…
+  choix:
+  - est un métal
+  - peut se comporter comme un acide ou comme une base
+  - n'est ni acide ni base
+  - est toujours un acide fort
+  bonne: 1
+  explication: Comme l'eau.
+  revoir: cours

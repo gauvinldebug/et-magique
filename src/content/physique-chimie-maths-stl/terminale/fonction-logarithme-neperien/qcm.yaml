@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Produit et puissance.
   revoir: cours
+- question: ln(1) vaut…
+  choix:
+  - e
+  - il n'est pas défini
+  - '0'
+  - '1'
+  bonne: 2
+  explication: Car e⁰ = 1.
+  revoir: cours
+- question: La fonction ln est définie sur…
+  choix:
+  - ']−∞ ; 0['
+  - ']0 ; +∞['
+  - ℝ
+  - '[0 ; +∞['
+  bonne: 1
+  explication: Le logarithme d'un nombre négatif n'existe pas.
+  revoir: cours

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Approximation affine sur un pas h.
   revoir: cours
+- question: Une primitive de cos(t) est…
+  choix:
+  - cos(t)
+  - −cos(t)
+  - sin(t)
+  - −sin(t)
+  bonne: 2
+  explication: (sin t)' = cos t.
+  revoir: cours
+- question: Plus le pas h de la méthode d'Euler est petit…
+  choix:
+  - plus le calcul est rapide
+  - plus l'approximation est précise
+  - moins elle est précise
+  - rien ne change
+  bonne: 1
+  explication: Au prix de plus d'étapes.
+  revoir: cours

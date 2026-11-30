@@ -41,3 +41,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>10,2 eV, λ ≈ 122 nm : ultraviolet (raie de l''hydrogène).</mark>'
+- titre: Énergie d'un photon UV
+  difficulte: 2
+  type: application
+  enonce: |
+    Calcule l'énergie d'un photon de 300 nm en eV (h = 6,63 × 10⁻³⁴ J·s, c = 3,0 × 10⁸ m/s, 1 eV = 1,6 × 10⁻¹⁹ J).
+  indice: E = hc / λ.
+  etapes:
+  - type: calcul
+    titre: Joules
+    texte: E = 6,63 × 10⁻³⁴ × 3,0 × 10⁸ / 3,0 × 10⁻⁷ = 6,63 × 10⁻¹⁹ J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 4,1 eV.</mark>
+- titre: Spectre d'une étoile
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi le spectre de la lumière d'une étoile présente-t-il des raies noires ?
+  indice: Absorption par l'atmosphère de l'étoile.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les gaz de l'atmosphère de l'étoile absorbent certaines longueurs d'onde ; ces raies permettent d'identifier les éléments présents.</mark>

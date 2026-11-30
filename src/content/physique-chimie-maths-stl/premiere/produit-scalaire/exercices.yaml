@@ -44,3 +44,32 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>W ≈ 2,7 × 10³ J ; une force perpendiculaire au déplacement ne travaille pas.</mark>
+- titre: Angle entre deux vecteurs
+  difficulte: 3
+  type: application
+  enonce: |
+    u(3 ; 4) et v(4 ; 3). Calcule u · v, les normes, puis l'angle arrondi au degré.
+  indice: u · v = ‖u‖ ‖v‖ cos θ.
+  etapes:
+  - type: calcul
+    titre: Produit
+    texte: u · v = 12 + 12 = 24 ; ‖u‖ = ‖v‖ = 5.
+  - type: calcul
+    titre: Angle
+    texte: cos θ = 24/25 = 0,96 donc θ ≈ 16°.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 16°.</mark>
+- titre: Orthogonalité
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour quelle valeur de m les vecteurs u(2 ; m) et v(3 ; −6) sont-ils orthogonaux ?
+  indice: Produit scalaire nul.
+  etapes:
+  - type: calcul
+    titre: Équation
+    texte: 6 − 6m = 0.
+  - type: conc
+    titre: Réponse
+    texte: <mark>m = 1.</mark>

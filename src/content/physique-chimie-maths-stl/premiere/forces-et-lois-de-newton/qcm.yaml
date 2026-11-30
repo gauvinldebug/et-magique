@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: P = 2 × 9,8.
   revoir: cours
+- question: Le principe d'inertie s'applique à un objet…
+  choix:
+  - qui accélère
+  - qui tourne
+  - soumis à des forces qui se compensent
+  - soumis à une seule force
+  bonne: 2
+  explication: Il est immobile ou en MRU.
+  revoir: cours
+- question: L'unité de force est…
+  choix:
+  - le kilogramme
+  - le newton
+  - le joule
+  - le watt
+  bonne: 1
+  explication: N.
+  revoir: cours

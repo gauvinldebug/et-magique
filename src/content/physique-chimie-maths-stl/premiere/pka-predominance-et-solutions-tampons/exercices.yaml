@@ -44,3 +44,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Tampon phosphate équimolaire, pH = 7,2.</mark>
+- titre: Diagramme de prédominance
+  difficulte: 2
+  type: application
+  enonce: |
+    Le couple acide éthanoïque / ion éthanoate a un pKa de 4,8. Quelle espèce prédomine à pH 3 ? à pH 7 ?
+  indice: Comparer pH et pKa.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>À pH 3 : l''acide CH₃COOH. À pH 7 : l''ion CH₃COO⁻.</mark>'
+- titre: Relation de Henderson
+  difficulte: 3
+  type: application
+  enonce: |
+    Une solution contient autant d'acide que de base conjuguée, pKa = 6,4. Quel est son pH ?
+  indice: pH = pKa + log([A⁻]/[AH]).
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>pH = 6,4.</mark>

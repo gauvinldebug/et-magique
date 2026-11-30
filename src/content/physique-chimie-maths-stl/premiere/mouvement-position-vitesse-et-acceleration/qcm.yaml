@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Au prix de plus de calculs.
   revoir: cours
+- question: Un mouvement uniformément accéléré a…
+  choix:
+  - une accélération constante
+  - une vitesse constante
+  - une trajectoire circulaire
+  - une accélération nulle
+  bonne: 0
+  explication: v augmente linéairement.
+  revoir: cours
+- question: La vitesse est la dérivée…
+  choix:
+  - de l'accélération
+  - de la masse
+  - de la force
+  - de la position par rapport au temps
+  bonne: 3
+  explication: v = dx/dt.
+  revoir: cours

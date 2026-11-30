@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Entre ses deux pKa.
   revoir: cours
+- question: Quand pH = pKa…
+  choix:
+  - seule la base est présente
+  - la solution est neutre
+  - '[AH] = [A⁻]'
+  - seul l'acide est présent
+  bonne: 2
+  explication: log 1 = 0.
+  revoir: cours
+- question: Le sang a un pH d'environ…
+  choix:
+  - '10'
+  - 7,4
+  - '2'
+  - '5'
+  bonne: 1
+  explication: Maintenu par des tampons.
+  revoir: cours

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Acidification des océans.
   revoir: cours
+- question: Un acide fort est…
+  choix:
+  - totalement dissocié dans l'eau
+  - peu dissocié
+  - toujours concentré
+  - une base
+  bonne: 0
+  explication: α = 1.
+  revoir: cours
+- question: pKa = −log Ka, donc un grand Ka correspond…
+  choix:
+  - à un grand pKa
+  - à un pH élevé
+  - à une base forte
+  - à un petit pKa
+  bonne: 3
+  explication: Acide plus fort.
+  revoir: cours

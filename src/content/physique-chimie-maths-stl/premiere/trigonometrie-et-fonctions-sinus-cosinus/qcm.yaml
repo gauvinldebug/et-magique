@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: ωT = 2π.
   revoir: cours
+- question: sin²(x) + cos²(x) vaut…
+  choix:
+  - '2'
+  - sin(2x)
+  - '1'
+  - '0'
+  bonne: 2
+  explication: Pour tout réel x.
+  revoir: cours
+- question: 180° correspond à…
+  choix:
+  - 1 rad
+  - π rad
+  - 2π rad
+  - π/2 rad
+  bonne: 1
+  explication: Demi-tour.
+  revoir: cours

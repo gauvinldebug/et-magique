@@ -47,3 +47,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Environ 17 W·h et 19 h d'autonomie.</mark>
+- titre: Générateur réel
+  difficulte: 3
+  type: application
+  enonce: |
+    Une pile a une f.é.m. de 4,5 V et une résistance interne de 1,5 Ω. Elle débite 0,30 A. Calcule la tension à ses bornes.
+  indice: U = E − r I.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>U = 4,5 − 1,5 × 0,30 = 4,05 V.</mark>
+- titre: Coût d'un appareil
+  difficulte: 2
+  type: application
+  enonce: |
+    Un appareil de 60 W reste en veille-active 24 h/24 pendant un an. Le kWh coûte 0,25 €. Calcule le coût.
+  indice: E = P × t.
+  etapes:
+  - type: calcul
+    titre: Énergie
+    texte: 0,060 × 24 × 365 ≈ 526 kWh.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 131 €.</mark>

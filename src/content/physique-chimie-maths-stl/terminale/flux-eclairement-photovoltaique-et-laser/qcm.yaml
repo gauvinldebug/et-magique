@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Énergie concentrée sur une petite surface.
   revoir: cours
+- question: Un laser émet une lumière…
+  choix:
+  - monochromatique et directive
+  - blanche et diffuse
+  - uniquement infrarouge
+  - sonore
+  bonne: 0
+  explication: Faisceau étroit, une seule longueur d'onde.
+  revoir: cours
+- question: L'éclairement énergétique est…
+  choix:
+  - une énergie par masse
+  - une intensité électrique
+  - une vitesse
+  - une puissance reçue par unité de surface
+  bonne: 3
+  explication: En W/m².
+  revoir: cours

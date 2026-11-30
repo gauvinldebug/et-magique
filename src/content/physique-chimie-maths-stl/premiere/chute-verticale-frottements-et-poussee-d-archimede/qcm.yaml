@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Principe d'inertie.
   revoir: cours
+- question: La poussée d'Archimède est dirigée…
+  choix:
+  - horizontalement
+  - dans le sens du mouvement
+  - vers le haut
+  - vers le bas
+  bonne: 2
+  explication: Opposée au poids.
+  revoir: cours
+- question: Une force de frottement fluide augmente avec…
+  choix:
+  - rien
+  - la vitesse
+  - la masse seule
+  - la couleur de l'objet
+  bonne: 1
+  explication: D'où la vitesse limite.
+  revoir: cours

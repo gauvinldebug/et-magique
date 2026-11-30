@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Catalyse enzymatique.
   revoir: cours
+- question: Le temps de demi-réaction est la durée au bout de laquelle…
+  choix:
+  - l'avancement atteint la moitié de sa valeur finale
+  - la réaction est finie
+  - la température double
+  - le catalyseur disparaît
+  bonne: 0
+  explication: Noté t½.
+  revoir: cours
+- question: Un catalyseur…
+  choix:
+  - est un réactif
+  - ralentit la réaction
+  - modifie l'état final
+  - accélère la réaction sans être consommé
+  bonne: 3
+  explication: Il est régénéré.
+  revoir: cours

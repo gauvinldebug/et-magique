@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Avec une origine des altitudes.
   revoir: cours
+- question: Avec frottements, l'énergie mécanique…
+  choix:
+  - reste constante
+  - devient potentielle
+  - diminue
+  - augmente
+  bonne: 2
+  explication: Dissipation thermique.
+  revoir: cours
+- question: L'énergie potentielle de pesanteur augmente quand l'objet…
+  choix:
+  - est immobile au sol
+  - monte
+  - descend
+  - accélère horizontalement
+  bonne: 1
+  explication: Ep = m g z.
+  revoir: cours

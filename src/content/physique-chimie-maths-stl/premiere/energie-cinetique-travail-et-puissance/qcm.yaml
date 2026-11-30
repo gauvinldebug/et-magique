@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Le moteur compense le frottement.
   revoir: cours
+- question: Le travail d'une force s'exprime en…
+  choix:
+  - joules
+  - watts
+  - newtons
+  - pascals
+  bonne: 0
+  explication: W = F · AB.
+  revoir: cours
+- question: Une force perpendiculaire au déplacement a un travail…
+  choix:
+  - maximal
+  - négatif
+  - infini
+  - nul
+  bonne: 3
+  explication: cos 90° = 0.
+  revoir: cours

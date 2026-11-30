@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Simple rotation autour d'une liaison simple.
   revoir: cours
+- question: Le groupe –NH₂ caractérise…
+  choix:
+  - une cétone
+  - un aldéhyde
+  - une amine
+  - un alcool
+  bonne: 2
+  explication: Groupe amino.
+  revoir: cours
+- question: Une formule topologique représente…
+  choix:
+  - sa couleur
+  - la chaîne carbonée par des segments
+  - uniquement les atomes d'hydrogène
+  - la masse de la molécule
+  bonne: 1
+  explication: Les C et H liés aux C sont implicites.
+  revoir: cours

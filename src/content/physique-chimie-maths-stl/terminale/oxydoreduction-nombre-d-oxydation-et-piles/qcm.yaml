@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Charge d'une mole d'électrons.
   revoir: cours
+- question: Lors d'une oxydation, le nombre d'oxydation…
+  choix:
+  - augmente
+  - diminue
+  - reste constant
+  - devient nul
+  bonne: 0
+  explication: Perte d'électrons.
+  revoir: cours
+- question: Le pont salin d'une pile sert à…
+  choix:
+  - produire des électrons
+  - chauffer la pile
+  - stocker de l'énergie
+  - assurer la circulation des ions entre les compartiments
+  bonne: 3
+  explication: Il ferme le circuit.
+  revoir: cours

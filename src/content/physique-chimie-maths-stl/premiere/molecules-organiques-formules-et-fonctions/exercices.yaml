@@ -41,3 +41,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>CH₃–CH(NH₂)–COOH : un groupe amine et un groupe acide sur le carbone α.</mark>'
+- titre: Formule brute
+  difficulte: 1
+  type: application
+  enonce: |
+    Donne la formule brute de l'acide éthanoïque CH₃–COOH et sa masse molaire (C : 12, H : 1, O : 16 g/mol).
+  indice: Compter les atomes.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>C₂H₄O₂, M = 60 g/mol.</mark>
+- titre: Ester
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelle fonction est formée par la réaction d'un acide carboxylique et d'un alcool ? Donne un usage.
+  indice: Estérification.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un ester ; les esters sont utilisés comme arômes et parfums.</mark>

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Ils ne sont pas images miroir.
   revoir: cours
+- question: Deux énantiomères ont des configurations…
+  choix:
+  - opposées sur un seul carbone parmi plusieurs
+  - Z et E
+  - opposées sur tous les carbones asymétriques
+  - identiques
+  bonne: 2
+  explication: Image dans un miroir.
+  revoir: cours
+- question: Dans l'isomère Z, les groupes prioritaires sont…
+  choix:
+  - absents
+  - du même côté de la double liaison
+  - de part et d'autre
+  - sur le même carbone
+  bonne: 1
+  explication: Zusammen.
+  revoir: cours

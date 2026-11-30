@@ -47,3 +47,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>10,0 mL, 20,0 mL et 25,0 mL, complétés à 50,0 mL.</mark>
+- titre: Préparer une dilution
+  difficulte: 2
+  type: application
+  enonce: |
+    On veut 100,0 mL d'une solution à 0,020 mol/L à partir d'une solution mère à 0,10 mol/L. Quel volume prélever ?
+  indice: C₀ V₀ = C₁ V₁.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>V₀ = 0,020 × 100,0 / 0,10 = 20,0 mL, avec une pipette jaugée.</mark>
+- titre: Masse à dissoudre
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelle masse de glucose (M = 180 g/mol) faut-il pour préparer 250 mL d'une solution à 0,20 mol/L ?
+  indice: m = C × V × M.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,20 × 0,250 × 180 = 9,0 g.</mark>

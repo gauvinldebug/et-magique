@@ -47,3 +47,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Par mésomérie, les trois liaisons sont identiques et l'ion est triangulaire plan.</mark>
+- titre: Lewis de l'eau
+  difficulte: 1
+  type: application
+  enonce: |
+    Donne le schéma de Lewis de H₂O (doublets liants et non liants autour de O).
+  indice: Règle de l'octet.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>H–O–H avec deux doublets non liants sur l''oxygène : quatre doublets autour de O.</mark>'
+- titre: Géométrie
+  difficulte: 2
+  type: application
+  enonce: |
+    Prévois la géométrie de CH₄, NH₃ et H₂O avec la méthode VSEPR.
+  indice: Nombre de doublets non liants.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>CH₄ : tétraédrique. NH₃ : pyramidale. H₂O : coudée.</mark>'

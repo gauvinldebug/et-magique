@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il mesure le courant qui le traverse.
   revoir: cours
+- question: Dans un générateur réel, la tension aux bornes…
+  choix:
+  - diminue quand le courant augmente
+  - augmente avec le courant
+  - est toujours égale à E
+  - est nulle
+  bonne: 0
+  explication: Chute dans la résistance interne.
+  revoir: cours
+- question: Un voltmètre se branche…
+  choix:
+  - en série
+  - à la place du générateur
+  - n'importe comment
+  - en dérivation
+  bonne: 3
+  explication: Aux bornes du dipôle.
+  revoir: cours
