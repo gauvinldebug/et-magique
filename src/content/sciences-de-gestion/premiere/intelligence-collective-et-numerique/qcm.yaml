@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il faut s'en méfier.
   revoir: cours
+- question: La double authentification consiste à…
+  choix:
+  - changer deux fois de mot de passe
+  - partager son code
+  - vérifier l'identité par deux moyens
+  - avoir deux comptes
+  bonne: 2
+  explication: Par exemple mot de passe et code reçu par SMS.
+  revoir: cours
+- question: Un espace de travail partagé permet surtout…
+  choix:
+  - de stocker de l'argent
+  - de coproduire et de partager l'information
+  - de supprimer les réunions
+  - de remplacer les salariés
+  bonne: 1
+  explication: Documents, tâches, messages au même endroit.
+  revoir: cours

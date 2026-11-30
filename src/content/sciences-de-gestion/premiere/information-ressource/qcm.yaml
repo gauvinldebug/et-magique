@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Open data.
   revoir: cours
+- question: Une donnée devient une information quand…
+  choix:
+  - elle est mise en forme et prend du sens
+  - elle est stockée
+  - elle est chiffrée
+  - elle est supprimée
+  bonne: 0
+  explication: Contexte et interprétation.
+  revoir: cours
+- question: Le droit à l'effacement permet…
+  choix:
+  - d'effacer une dette
+  - de supprimer un contrat
+  - de modifier une loi
+  - de demander la suppression de ses données
+  bonne: 3
+  explication: Prévu par le RGPD.
+  revoir: cours

@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Par exemple : autorisation préalable du conseil d''administration et rémunération liée aux résultats.</mark>'
+- titre: Classer des organisations
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe : la SNCF, une association de quartier, une boulangerie SARL, une mairie, une coopérative agricole.
+  indice: But lucratif ou non, public ou privé.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Entreprises : boulangerie SARL, coopérative agricole (elle produit et vend au service de ses membres), SNCF (entreprise publique). Organisation publique : mairie. Association : l''association de quartier.</mark>'
+- titre: Parties prenantes
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour un supermarché, cite deux parties prenantes internes et trois externes.
+  indice: Dedans ou dehors.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Internes : salariés, dirigeants. Externes : clients, fournisseurs, collectivités locales.</mark>'
+- titre: Gouvernance d'une association
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une association sportive est dirigée par un président qui décide seul des dépenses. Les membres protestent. Que prévoient en général les statuts pour éviter cela ?
+  indice: Assemblée générale, bureau, rapport.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une assemblée générale qui élit le bureau, vote le budget et approuve les comptes ; un trésorier qui contrôle les dépenses ; un rapport annuel présenté aux membres.</mark>

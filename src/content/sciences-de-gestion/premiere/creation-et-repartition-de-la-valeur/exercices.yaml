@@ -23,3 +23,39 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>13 000 € : à VA constante, la part des actionnaires ou l''autofinancement diminue.</mark>'
+- titre: Valeur ajoutée d'une boulangerie
+  difficulte: 2
+  type: application
+  enonce: |
+    Chiffre d'affaires annuel : 320 000 €. Farine, beurre, énergie et autres consommations intermédiaires : 110 000 €. Calcule la valeur ajoutée.
+  indice: Production − consommations intermédiaires.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 320 000 − 110 000 = 210 000 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>210 000 € de valeur ajoutée.</mark>
+- titre: Partage de la valeur ajoutée
+  difficulte: 3
+  type: application
+  enonce: |
+    Sur 210 000 € de valeur ajoutée : salaires et cotisations 140 000 €, impôts 15 000 €, intérêts 5 000 €, dividendes 10 000 €, le reste est conservé. Calcule la part de chaque partie prenante en pourcentage.
+  indice: Chaque montant / 210 000.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Salariés : 66,7 % ; État : 7,1 % ; prêteurs : 2,4 % ; associés : 4,8 % ; entreprise : 40 000 €, soit 19 %.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les salariés reçoivent les deux tiers ; l'entreprise garde 19 % pour s'autofinancer.</mark>
+- titre: Valeur perçue
+  difficulte: 2
+  type: application
+  enonce: |
+    Deux cafés vendent un expresso, l'un 1,20 €, l'autre 3 € en terrasse avec vue. Explique pourquoi le second trouve des clients.
+  indice: Ce que le client est prêt à payer.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La valeur perçue ne dépend pas que du produit : le lieu, le service et l''expérience justifient pour certains clients un prix plus élevé.</mark>'

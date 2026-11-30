@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Elle traverse les services.
   revoir: cours
+- question: Un message ambigu est un exemple…
+  choix:
+  - de canal formel
+  - de leadership
+  - de bruit dans la communication
+  - de rétroaction
+  bonne: 2
+  explication: Tout ce qui brouille la compréhension.
+  revoir: cours
+- question: Un style de direction participatif…
+  choix:
+  - interdit les réunions
+  - associe l'équipe aux décisions
+  - laisse le chef décider seul
+  - supprime la hiérarchie
+  bonne: 1
+  explication: Il favorise l'implication.
+  revoir: cours

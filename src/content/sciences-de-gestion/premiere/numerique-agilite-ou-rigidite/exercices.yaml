@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Agilité : temps réel et mobilité. Rigidité : procédures imposées et dépendance.</mark>'
+- titre: Intérêt d'un PGI
+  difficulte: 2
+  type: application
+  enonce: |
+    Dans une PME, une commande est saisie trois fois (vente, stock, comptabilité). Quel avantage apporterait un PGI ?
+  indice: Base de données unique.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une seule saisie mise à jour partout, moins d'erreurs et un gain de temps grâce à la base de données commune.</mark>
+- titre: Méthode agile
+  difficulte: 2
+  type: application
+  enonce: |
+    Explique ce qu'est un sprint dans une méthode agile.
+  indice: Courte période, livrable.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une période courte (souvent deux à quatre semaines) au terme de laquelle l'équipe livre une partie utilisable du projet, puis ajuste selon les retours.</mark>
+- titre: Dépendance à un logiciel
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une entreprise dépend d'un logiciel en ligne qui augmente son abonnement de 40 %. Analyse la situation et propose deux réponses.
+  indice: Rigidité, coût de changement.
+  etapes:
+  - type: methode
+    titre: Démarche
+    texte: 'Changer coûte cher (formation, migration des données) : l''entreprise est captive, le numérique devient une source de rigidité.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Négocier en comparant les offres concurrentes, et préparer l'exportation des données vers un format ouvert pour pouvoir changer d'outil.</mark>

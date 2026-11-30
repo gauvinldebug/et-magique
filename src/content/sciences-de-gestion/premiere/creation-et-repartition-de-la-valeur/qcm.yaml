@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Image, notoriété, satisfaction.
   revoir: cours
+- question: Les dividendes rémunèrent…
+  choix:
+  - les associés
+  - les salariés
+  - les prêteurs
+  - l'État
+  bonne: 0
+  explication: Ils sont prélevés sur le résultat.
+  revoir: cours
+- question: Les consommations intermédiaires sont…
+  choix:
+  - les machines
+  - les salaires
+  - les impôts
+  - les biens et services détruits dans la production
+  bonne: 3
+  explication: Matières, énergie, services achetés.
+  revoir: cours

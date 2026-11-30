@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: C'est l'argent disponible prévu.
   revoir: cours
+- question: La marge de sécurité est égale à…
+  choix:
+  - résultat × 2
+  - prix − coût
+  - chiffre d'affaires − seuil de rentabilité
+  - charges fixes − charges variables
+  bonne: 2
+  explication: De combien le CA peut baisser sans perte.
+  revoir: cours
+- question: La marge sur coût variable se calcule par…
+  choix:
+  - chiffre d'affaires − charges fixes
+  - chiffre d'affaires − charges variables
+  - charges fixes − charges variables
+  - résultat − charges fixes
+  bonne: 1
+  explication: Elle doit couvrir les charges fixes.
+  revoir: cours

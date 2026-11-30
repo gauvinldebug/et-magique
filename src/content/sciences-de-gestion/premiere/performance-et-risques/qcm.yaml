@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il prépare la réaction.
   revoir: cours
+- question: La criticité d'un risque combine…
+  choix:
+  - sa probabilité et sa gravité
+  - son coût et son nom
+  - sa date et son lieu
+  - son origine seule
+  bonne: 0
+  explication: Elle permet de hiérarchiser les risques.
+  revoir: cours
+- question: S'assurer contre un risque revient à…
+  choix:
+  - le supprimer
+  - l'ignorer
+  - l'augmenter
+  - le transférer à un assureur
+  bonne: 3
+  explication: Contre une prime.
+  revoir: cours

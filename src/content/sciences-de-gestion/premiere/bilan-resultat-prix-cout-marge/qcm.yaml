@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: C'est de l'argent dû à l'entreprise.
   revoir: cours
+- question: Le résultat de l'exercice se calcule par…
+  choix:
+  - produits − charges
+  - actif − passif
+  - chiffre d'affaires − salaires
+  - capitaux propres − dettes
+  bonne: 0
+  explication: Il figure dans le compte de résultat.
+  revoir: cours
+- question: Le taux de marque se calcule sur…
+  choix:
+  - le coût d'achat
+  - le prix TTC
+  - le résultat
+  - le prix de vente HT
+  bonne: 3
+  explication: Le taux de marge, lui, se calcule sur le coût d'achat.
+  revoir: cours

@@ -23,3 +23,42 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>4,50 € ; 33,3 % ; 40 500 €.</mark>
+- titre: Coût de revient d'un produit
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour fabriquer un sac : matières 18 €, main-d'œuvre 12 €, part des charges indirectes 6 €. Le sac est vendu 45 € HT. Calcule le coût de revient et le résultat unitaire.
+  indice: Coût de revient = somme de toutes les charges.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Coût de revient : 18 + 12 + 6 = 36 €. Résultat : 45 − 36 = 9 €.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Coût de revient 36 €, bénéfice de 9 € par sac.</mark>
+- titre: Taux de marge et taux de marque
+  difficulte: 3
+  type: application
+  enonce: |
+    Un commerçant achète une veste 40 € HT et la revend 60 € HT. Calcule la marge, le taux de marge et le taux de marque.
+  indice: Taux de marge sur le coût d'achat, taux de marque sur le prix de vente.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Marge : 60 − 40 = 20 €. Taux de marge : 20 / 40 = 50 %. Taux de marque : 20 / 60 ≈ 33,3 %.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Marge 20 €, taux de marge 50 %, taux de marque 33,3 %.</mark>
+- titre: Rentabilité financière
+  difficulte: 3
+  type: bac
+  enonce: |
+    La SAS Verdure a des capitaux propres de 200 000 € et dégage un résultat net de 16 000 €. Une concurrente obtient 12 000 € avec 100 000 € de capitaux propres. Laquelle est la plus rentable pour ses associés ?
+  indice: Résultat / capitaux propres.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Verdure : 16 000 / 200 000 = 8 %. Concurrente : 12 000 / 100 000 = 12 %.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La concurrente : chaque euro apporté par les associés rapporte davantage (12 % contre 8 %), même si son résultat est plus faible en valeur.</mark>'

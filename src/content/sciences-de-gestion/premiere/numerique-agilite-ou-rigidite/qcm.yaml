@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Changer de système est long et coûteux.
   revoir: cours
+- question: Une méthode agile se caractérise par…
+  choix:
+  - l'absence de client
+  - un seul livrable final
+  - des livraisons courtes et des ajustements fréquents
+  - un plan figé dès le départ
+  bonne: 2
+  explication: Cycle court, retours réguliers.
+  revoir: cours
+- question: Le coût de changement d'un logiciel comprend…
+  choix:
+  - les seuls frais d'électricité
+  - la migration des données et la formation
+  - uniquement le prix du nouveau logiciel
+  - rien
+  bonne: 1
+  explication: Il peut rendre l'entreprise captive.
+  revoir: cours
