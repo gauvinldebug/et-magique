@@ -5,9 +5,10 @@
 // La matière la plus réclamée est ouverte en premier (compteurs visibles aussi dans /admin).
 import type { Config, Context } from '../lib/outils';
 import { store, json, erreur, empreinte, limiter } from '../lib/outils';
-import { reclamables } from '../../src/data/site';
+import { reclamables, candidats } from '../../src/data/site';
 
 const FERMEES = new Set(Object.keys(reclamables()));
+const CANDIDATS = new Set(Object.keys(candidats())); // compteurs gardés aussi pour ce qui a été ouvert
 const CLE = 'reclamer/compteurs';
 const DATES = 'reclamer/dates'; // date de la dernière demande, par matière
 
@@ -16,7 +17,7 @@ export default async (req: Request, ctx: Context) => {
   const lire = async () => ((await s.get(CLE, { type: 'json' })) ?? {}) as Record<string, number>;
   if (req.method === 'GET') {
     const tous = await lire();
-    const compteurs = Object.fromEntries(Object.entries(tous).filter(([k]) => FERMEES.has(k)));
+    const compteurs = Object.fromEntries(Object.entries(tous).filter(([k]) => CANDIDATS.has(k)));
     const dates = ((await s.get(DATES, { type: 'json' })) ?? {}) as Record<string, string>;
     return json({ ok: true, compteurs, dates });
   }

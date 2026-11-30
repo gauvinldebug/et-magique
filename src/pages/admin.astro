@@ -3,8 +3,9 @@
 // La page est publique mais vide : tout passe par l'API, protégée par ADMIN_PASSWORD.
 import Base from '../layouts/Base.astro';
 import Logo from '../components/Logo.astro';
-import { reclamables, MATIERES } from '../data/site';
-const nomsFermees = JSON.stringify(reclamables());
+import { candidats, MATIERES } from '../data/site';
+// Tout ce qui peut être fermé ou mis en ligne depuis l'onglet « Je le veux ».
+const nomsFermees = JSON.stringify(candidats());
 const nomsTous = JSON.stringify(Object.fromEntries(MATIERES.map((m) => [m.slug, m.nom])));
 // Lien de partage du tableau Umami, affiché seulement ici. Une variable de build peut le remplacer.
 const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umami.is/share/ow8UCB6RHK69Ahgx';
@@ -53,7 +54,7 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
       <section class="wrap adm-body" data-panel="veux" hidden>
         <div class="tiles" data-veux-total></div>
         <ol class="veux" data-reclamees></ol>
-        <p class="fnote">Les matières et options fermées demandées au moins une fois, de la plus réclamée à la moins réclamée. Un élève compte une fois par matière et peut retirer sa demande. Pour en ouvrir une, demande-le à Claude.</p>
+        <p class="fnote">Les matières et options fermées demandées au moins une fois, de la plus réclamée à la moins réclamée. Un élève compte une fois par matière et peut retirer sa demande. « Mettre en ligne » ouvre la matière sur le site en 3 à 5 minutes ; « Refermer » fait l'inverse.</p>
       </section>
 
       <section class="wrap adm-body" data-panel="prog" hidden>
@@ -161,6 +162,10 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
   .veux-nom { font-weight: 600; overflow-wrap: anywhere; }
   .veux-nom small { display: block; font-weight: 400; font-size: .78rem; color: var(--encre-2); }
   .veux b { font-size: 1.3rem; font-variant-numeric: tabular-nums; }
+  .veux-actions { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-top: 4px; }
+  .veux-etat { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--encre-2); }
+  .veux li.ouvert .veux-etat { color: var(--ok); }
+  .veux-msg { grid-column: 1 / -1; margin: 0; font-size: .85rem; color: var(--encre-2); }
   .veux-barre { grid-column: 1 / -1; height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--jaune) var(--p), var(--trait) var(--p)); }
   .ty2 { font-size: .7rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 2px 8px; border-radius: 5px; background: var(--terme-doux); color: var(--terme); }
   .ty2.erreur { background: var(--piege-doux); color: var(--piege); }
@@ -253,6 +258,8 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
     const r = await (await fetch('/api/reclamer', { cache: 'no-store' })).json();
     const c: Record<string, number> = r.compteurs ?? {};
     const dates: Record<string, string> = r.dates ?? {};
+    let ouvertes: string[] = [];
+    try { ouvertes = (await (await api('/api/admin/ouvertures')).json()).ouvertes ?? []; } catch { /* GitHub injoignable : boutons quand même */ }
     const liste = Object.keys(NOMS_MATIERES).map((k) => [k, c[k] ?? 0] as [string, number]).sort((a, b) => b[1] - a[1] || NOMS_MATIERES[a[0]].localeCompare(NOMS_MATIERES[b[0]]));
     const total = liste.reduce((t, [, n]) => t + n, 0);
     const max = Math.max(1, ...liste.map(([, n]) => n));
@@ -261,13 +268,41 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
     document.querySelector<HTMLElement>('[data-veux-total]')!.innerHTML =
       `<div class="tile"><small>Demandes</small><b>${total}</b></div><div class="tile"><small>Matières demandées</small><b>${liste.filter(([, n]) => n > 0).length}</b></div>` +
       (derniere ? `<div class="tile"><small>Dernière demande</small><b style="font-size:1rem">${esc(new Date(derniere).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' }))}</b></div>` : '');
-    // Seulement les matières demandées au moins une fois.
-    box.innerHTML = liste.filter(([, n]) => n > 0).map(([k, n]) => `
-      <li>
-        <span class="veux-nom">${esc(NOMS_MATIERES[k])}${dates[k] ? `<small>dernière le ${esc(new Date(dates[k]).toLocaleDateString('fr-FR'))}</small>` : ''}</span>
+    // Les matières demandées au moins une fois, et celles déjà mises en ligne depuis l'admin.
+    box.innerHTML = liste.filter(([k, n]) => n > 0 || ouvertes.includes(k)).map(([k, n]) => {
+      const ouvert = ouvertes.includes(k);
+      return `
+      <li data-id="${esc(k)}" class="${ouvert ? 'ouvert' : ''}">
+        <span class="veux-nom">${esc(NOMS_MATIERES[k])}${dates[k] ? `<small>dernière demande le ${esc(new Date(dates[k]).toLocaleDateString('fr-FR'))}</small>` : ''}</span>
         <b>${n}</b>
         <span class="veux-barre" style="--p:${(n / max) * 100}%"></span>
-      </li>`).join('') || '<li class="zero"><span class="veux-nom">Aucune demande pour l\'instant.</span></li>';
+        <span class="veux-actions">
+          ${ouvert
+            ? '<span class="veux-etat">En ligne</span><button type="button" class="btn ghost petit" data-basculer="0">Refermer</button>'
+            : '<span class="veux-etat">Fermée</span><button type="button" class="btn petit" data-basculer="1">Mettre en ligne</button>'}
+        </span>
+        <p class="veux-msg" data-msg hidden></p>
+      </li>`;
+    }).join('') || '<li class="zero"><span class="veux-nom">Aucune demande pour l\'instant.</span></li>';
+    box.querySelectorAll<HTMLButtonElement>('[data-basculer]').forEach((b) => b.addEventListener('click', async () => {
+      const li = b.closest<HTMLElement>('li')!;
+      const ouvrir = b.dataset.basculer === '1';
+      // Deux temps : un premier appui demande confirmation.
+      if (!b.dataset.confirme) { b.dataset.confirme = '1'; b.textContent = ouvrir ? 'Confirmer la mise en ligne' : 'Confirmer la fermeture'; return; }
+      b.disabled = true; b.textContent = 'Un instant…';
+      const msg = li.querySelector<HTMLElement>('[data-msg]')!;
+      msg.hidden = false;
+      try {
+        const r = await api('/api/admin/ouvertures', { method: 'POST', body: JSON.stringify({ id: li.dataset.id, ouvrir }) });
+        const j = await r.json();
+        if (!j.ok) throw new Error(j.erreur || j.message || 'Erreur');
+        msg.textContent = ouvrir ? 'C\'est parti : la matière sera en ligne dans 3 à 5 minutes, le temps que le site se reconstruise.' : 'C\'est noté : la matière sera refermée dans 3 à 5 minutes.';
+        setTimeout(() => chargerReclamees().catch(() => {}), 1500);
+      } catch (e) {
+        msg.textContent = `Impossible pour l'instant : ${(e as Error).message}`;
+        b.disabled = false; delete b.dataset.confirme; b.textContent = ouvrir ? 'Mettre en ligne' : 'Refermer';
+      }
+    }));
   }
 
   async function charger() {

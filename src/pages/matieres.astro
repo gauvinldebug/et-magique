@@ -1,7 +1,7 @@
 ---
 // Toutes les matières, rangées en dossiers : collège, lycée général (spécialités et tronc commun), voies à venir.
 import Base from '../layouts/Base.astro';
-import { MATIERES, SITE, CHAINE, OPTIONS_FERMEES, niveauFerme, etendueTexte } from '../data/site';
+import { MATIERES, SITE, CHAINE, OPTIONS_FERMEES, OUVERTES, niveauFerme, etendueTexte } from '../data/site';
 import DosPuce from '../components/DosPuce.astro';
 import DosPoster from '../components/DosPoster.astro';
 import { chapitresPublies } from '../lib/contenu';
@@ -89,7 +89,7 @@ const texte = (m: (typeof MATIERES)[number], niv: string[], plage: string) => `$
             <ul class="dos-puces dos-autres">{lycee.autres.map((m) => <DosPuce slug={m.slug} nom={m.nom} href={`/${m.slug}/`} />)}</ul>
             <p class="dos-k">Bientôt : appuie sur « Je le veux », la plus réclamée ouvre en premier</p>
             <ul class="dos-puces">
-              {Object.entries(OPTIONS_FERMEES).map(([k, o]) => <DosPuce slug={k} forme={k === 'snt' ? 'nsi' : k === 'ens-scientifique' ? 'physique' : 'maths'} nom={o.nom} reclamer={k} />)}
+              {Object.entries(OPTIONS_FERMEES).filter(([k]) => !OUVERTES.has(k)).map(([k, o]) => <DosPuce slug={k} forme={k === 'snt' ? 'nsi' : k === 'ens-scientifique' ? 'physique' : 'maths'} nom={o.nom} reclamer={k} />)}
               {lycee.bientot.map((m) => <DosPuce slug={m.slug} nom={m.nom} />)}
             </ul>
             <h3 class="dos-k">Tronc commun</h3>
