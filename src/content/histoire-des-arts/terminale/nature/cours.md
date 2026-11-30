@@ -54,6 +54,18 @@ Vers 1900, l'**Art nouveau** prend la nature comme modèle de lignes : les entr�
 
 À la fin des années 1960, des artistes quittent les musées. **Robert Smithson** construit *Spiral Jetty* (1970), une spirale de roches dans le Grand Lac Salé. **Andy Goldsworthy** assemble feuilles, glace et pierres en œuvres éphémères qu'il photographie. **Giuseppe Penone** travaille l'arbre et sa croissance. Aujourd'hui, la nature devient un **enjeu écologique** : **Olafur Eliasson**, avec *Ice Watch* (2014), installe des blocs de glace du Groenland qui fondent dans une ville, pour rendre visible le réchauffement climatique.
 
+## 6. Analyser une œuvre sur la nature
+
+Pour chaque œuvre mobilisée dans un devoir, on peut se poser trois questions qui correspondent aux grandes étapes du programme :
+
+1. **La nature est-elle imitée ?** L'artiste cherche-t-il l'exactitude (Dürer) ou un idéal (le paysage classique) ?
+2. **La nature exprime-t-elle un sentiment ?** Est-elle un miroir de l'âme (Friedrich, la *Pastorale* de Beethoven) ?
+3. **La nature est-elle transformée ou utilisée comme matériau ?** L'artiste en tire-t-il des formes (Guimard) ou intervient-il dans le paysage (Smithson, Goldsworthy) ?
+
+Ces questions permettent de classer rapidement les œuvres et de construire un plan. Elles invitent aussi à croiser les arts : un jardin, une symphonie, un poème, un film peuvent répondre aux mêmes questions qu'un tableau.
+
+Il faut enfin penser à l'**ouverture extra-occidentale**. La peinture chinoise de paysage, les jardins japonais secs (*karesansui*), où le sable ratissé figure l'eau, ou l'estampe d'Hokusai montrent d'autres manières de concevoir le lien entre l'homme et la nature, moins fondées sur la séparation et la domination que la tradition européenne.
+
 ## Exemple guidé
 
 Sujet : « Peindre la nature, est-ce la copier ? »

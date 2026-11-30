@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Un dépaysement par la langue.
   revoir: cours
+- question: '*L''Autre Monde* de Cyrano de Bergerac a été publié en :'
+  choix:
+  - 1657, après la mort de l'auteur
+  - '1897'
+  - '1726'
+  - '2008'
+  bonne: 0
+  explication: Cyrano meurt en 1655.
+  revoir: cours
+- question: 'Un spectacle où un acteur joue seul s''appelle :'
+  choix:
+  - une pantomime collective
+  - un opéra
+  - un vaudeville
+  - un seul en scène
+  bonne: 3
+  explication: Benjamin Lazar y donne voix à tous les personnages.
+  revoir: cours

@@ -23,3 +23,51 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le film sert de vitrine à une autre industrie, ce que la série montre avec ironie.</mark>
+- titre: Les niveaux de fiction
+  difficulte: 3
+  type: methode
+  enonce: |
+    Une scène montre Mira en collant noir sur un toit de Paris, en noir et blanc, puis la caméra recule et l'on découvre l'équipe de tournage. Analyse ce passage.
+  indice: Deux niveaux de fiction.
+  etapes:
+  - type: methode
+    titre: Premier temps
+    texte: Le noir et blanc et le costume nous placent dans le remake des Vampires.
+  - type: methode
+    titre: Second temps
+    texte: 'Le recul révèle le tournage : on passe au niveau de la série qui raconte la fabrication.'
+  - type: methode
+    titre: Effet
+    texte: Le spectateur est pris au piège de l'illusion, puis découvre la machinerie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une mise en abyme qui révèle l'illusion du cinéma.</mark>
+- titre: L'anagramme
+  difficulte: 1
+  type: application
+  enonce: |
+    Explique le titre *Irma Vep*.
+  indice: Lettres mélangées.
+  etapes:
+  - type: methode
+    titre: Réponse
+    texte: Irma Vep est l'anagramme de vampire ; c'est le nom du personnage des Vampires de Feuillade.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le titre cache le mot vampire.</mark>
+- titre: Feuilleton ou film ?
+  difficulte: 3
+  type: application
+  enonce: |
+    Pourquoi le débat entre « feuilleton » et « film » dans la série touche-t-il à la question « Art et industrie » ?
+  indice: Format et valeur.
+  etapes:
+  - type: methode
+    titre: Débat
+    texte: René défend qu'il tourne un film, simplement plus long ; les assureurs et producteurs parlent de série.
+  - type: methode
+    titre: Enjeu
+    texte: Le format de diffusion, lié à l'industrie, semble décider de la valeur artistique ; la série elle-même, produite par HBO, pose la même question.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La série interroge si le format industriel change la nature de l'œuvre.</mark>

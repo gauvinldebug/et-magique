@@ -58,6 +58,20 @@ Un cinéaste français à Hollywood reprend des codes européens, l'ombre expres
 
 Tourneur transforme un film de commande à petit budget en œuvre personnelle. Sa méthode : **suggérer plutôt que montrer**, faire travailler le son autant que l'image, laisser le doute ouvert. Le spectateur finit par s'interroger sur sa propre crédulité : pourquoi croit-il à la métamorphose ?
 
+## 6. Le « bus » : une figure devenue modèle
+
+La scène de Central Park a donné son nom à un procédé : le **« bus »** (ou *Lewton bus*). La tension monte, le spectateur attend une attaque, puis un bruit soudain et violent surgit, qui n'est finalement pas une menace : ici, le sifflement des freins d'un bus. Le spectateur sursaute, puis rit de sa propre peur.
+
+Ce procédé repose sur trois temps :
+
+1. **l'installation** : un personnage seul, un lieu inquiétant, le silence ;
+2. **la montée** : des indices sonores ou visuels qui laissent imaginer un danger ;
+3. **la décharge** : un choc brutal, mais inoffensif, qui libère la tension et désarme le spectateur avant le vrai danger.
+
+Le cinéma d'horreur a repris ce schéma des milliers de fois. On parle aujourd'hui de **jump scare**. Mais chez Tourneur, le choc n'est pas un simple effet : il révèle que la peur vient d'abord du spectateur lui-même, qui a imaginé la panthère dans l'ombre.
+
+Pour l'analyse, on observe toujours le rôle du **son**, de la **durée** des plans et de l'**alternance** du montage dans la construction de cette tension.
+
 ## Exemple guidé
 
 Analyse de la scène de la piscine.

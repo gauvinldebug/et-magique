@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Une fausse alerte brutale.
   revoir: cours
+- question: 'Le procédé du « bus » consiste à :'
+  choix:
+  - faire parler le narrateur
+  - filmer en couleur
+  - libérer la tension par un choc brutal mais inoffensif
+  - montrer longuement le monstre
+  bonne: 2
+  explication: Il naît dans la scène de Central Park.
+  revoir: cours
+- question: '*La Féline* a été réalisé en :'
+  choix:
+  - '1996'
+  - '1942'
+  - '1924'
+  - '1931'
+  bonne: 1
+  explication: Film en noir et blanc de la RKO.
+  revoir: cours

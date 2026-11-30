@@ -58,6 +58,17 @@ Un roman n'a ni personnages qui dialoguent toujours ni didascalies. Benjamin Laz
 
 Le dépouillement oblige le spectateur à **imaginer**. La Lune n'est pas représentée, elle est suggérée par la voix, la musique et le geste. Le public devient complice, comme l'auditeur d'un conte. Le décalage de la langue ancienne crée à la fois une distance et un charme : on entend le XVIIe siècle, et ses idées paraissent soudain très modernes.
 
+## 5. Analyser un seul en scène
+
+Le spectacle repose sur un **seul en scène** : un acteur seul, accompagné de musiciens. Pour l'analyser, on peut observer quatre éléments :
+
+- **l'adresse** : l'acteur parle-t-il au public, à un personnage imaginaire, à lui-même ? Le narrateur de Cyrano s'adresse directement aux spectateurs, comme un conteur ;
+- **les changements de personnages** : comment l'acteur passe-t-il d'une voix à l'autre ? Par un changement de ton, de posture, de place sur le plateau ;
+- **la relation à la musique** : la musique précède-t-elle la parole, lui répond-elle, la recouvre-t-elle ? Elle peut annoncer un changement de lieu ou d'humeur ;
+- **la lumière** : une lumière douce et chaude, proche de la bougie, crée une intimité et fait ressortir les visages et les mains.
+
+Ces éléments permettent de répondre à une question fréquente : comment un spectacle sans décor peut-il emmener le spectateur aussi loin ? La réponse tient dans la **suggestion**, qui fait du spectateur le coauteur des images. C'est aussi un point de comparaison avec *Gulliver*, qui montre au lieu de suggérer.
+
 ## Exemple guidé
 
 Question : comment le spectacle fait-il voyager le spectateur sans décor ?

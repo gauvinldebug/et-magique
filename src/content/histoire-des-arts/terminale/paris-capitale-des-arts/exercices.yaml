@@ -23,3 +23,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Musique, danse et décor réunis dans un même scandale créateur.</mark>
+- titre: Guernica
+  difficulte: 3
+  type: application
+  enonce: |
+    Pourquoi *Guernica* (1937) est-il un bon exemple pour la fin de la période « Paris capitale des arts » ?
+  indice: Engagement, contexte.
+  etapes:
+  - type: methode
+    titre: Contexte
+    texte: Peint à Paris par Picasso pour le pavillon de l'Espagne républicaine à l'Exposition de 1937.
+  - type: methode
+    titre: Sens
+    texte: 'Il dénonce le bombardement de Guernica : Paris est un lieu de création engagée face aux totalitarismes, juste avant la guerre.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une œuvre parisienne et internationale, engagée, au seuil de la catastrophe.</mark>
+- titre: Les fauves
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi les peintres exposés au Salon d'automne de 1905 ont-ils été appelés « fauves » ?
+  indice: Couleur.
+  etapes:
+  - type: methode
+    titre: Explication
+    texte: Leur couleur pure, violente et arbitraire (des visages verts, des arbres rouges) a choqué un critique, qui les a comparés à des bêtes sauvages.
+  - type: conc
+    titre: Réponse
+    texte: <mark>À cause de la violence de leurs couleurs.</mark>
+- titre: Construire une frise
+  difficulte: 2
+  type: methode
+  enonce: |
+    Place dans l'ordre : Manifeste du surréalisme ; Demoiselles d'Avignon ; Exposition des arts décoratifs ; Sacre du printemps ; Guernica.
+  indice: 1907, 1913, 1924, 1925, 1937.
+  etapes:
+  - type: methode
+    titre: Ordre
+    texte: 1907 Demoiselles d'Avignon ; 1913 Sacre du printemps ; 1924 Manifeste du surréalisme ; 1925 Exposition des arts décoratifs ; 1937 Guernica.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq repères de 1907 à 1937.</mark>

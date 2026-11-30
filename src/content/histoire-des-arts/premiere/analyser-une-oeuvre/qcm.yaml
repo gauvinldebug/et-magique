@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Déséquilibre dynamique.
   revoir: cours
+- question: 'Une sculpture dont on peut faire le tour est :'
+  choix:
+  - en ronde-bosse
+  - en bas-relief
+  - une fresque
+  - une gravure
+  bonne: 0
+  explication: Le bas-relief se détache d'un fond.
+  revoir: cours
+- question: 'Le clair-obscur désigne :'
+  choix:
+  - un mélange de couleurs chaudes
+  - une perspective atmosphérique
+  - une touche lisse
+  - un fort contraste entre ombre et lumière
+  bonne: 3
+  explication: Caravage et Rembrandt en sont des maîtres.
+  revoir: cours

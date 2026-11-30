@@ -57,6 +57,29 @@ La lumière découpe l'espace, isole un personnage, fait passer le temps. Le son
 
 Transposer une pièce classique dans le présent montre son actualité ; la jouer en costumes d'époque souligne la distance. Aucun choix n'est neutre, et chacun doit servir une **lecture** de la pièce.
 
+## 5. Le jeu de l'acteur dans l'espace
+
+L'espace ne se résume pas au décor : il se construit aussi par les **déplacements** des acteurs. Quelques notions de base :
+
+- **cour et jardin** : en regardant la scène depuis la salle, le côté **jardin** est à gauche, le côté **cour** à droite (moyen mnémotechnique : les initiales de « Jésus-Christ ») ;
+- **lointain et face** : le fond de scène et le bord du plateau, près du public ;
+- l'**avant-scène** : la partie du plateau devant le rideau.
+
+Un acteur placé à la **face**, seul, semble se confier au public ; un acteur au **lointain** paraît isolé ou menaçant. Deux personnages éloignés sur le plateau font sentir une distance affective ; un rapprochement soudain crée une tension.
+
+Le metteur en scène compose ces placements comme un peintre compose un tableau : diagonales, symétries, groupes. On dessine un **plan au sol** pour les noter.
+
+## 6. Quelques grands metteurs en scène
+
+Le XXe siècle invente le métier de metteur en scène tel qu'on le connaît :
+
+- **Constantin Stanislavski** (Russie) cherche un jeu vrai, fondé sur la mémoire des émotions ;
+- **Bertolt Brecht** (Allemagne) veut au contraire une **distanciation** : le spectateur doit réfléchir plutôt que s'identifier, d'où les pancartes, les chansons, les lumières visibles ;
+- **Jean Vilar** fonde le festival d'Avignon (1947) et défend un théâtre populaire sur un plateau presque nu ;
+- **Ariane Mnouchkine**, avec le Théâtre du Soleil (1964), crée des spectacles collectifs inspirés des théâtres d'Asie.
+
+Ces approches restent des repères pour analyser un spectacle : cherche-t-il l'illusion, ou montre-t-il qu'il est du théâtre ?
+
 ## Exemple guidé
 
 Un metteur en scène joue *Antigone* sur un plateau nu, avec un seul projecteur blanc et des costumes contemporains. Lecture ?

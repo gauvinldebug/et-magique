@@ -55,6 +55,29 @@ On décrit du général au particulier : ce qui est représenté, puis les plans
 
 On relie les observations à un sens et à un contexte : commande d'un roi, d'une Église, d'un marchand ; mouvement artistique ; événement historique. *La Liberté guidant le peuple* de Delacroix (1830) se comprend avec les Trois Glorieuses, la révolution de juillet 1830.
 
+## 5. Analyser d'autres arts
+
+La méthode (identifier, décrire, analyser, interpréter) vaut pour tous les arts, mais le vocabulaire change.
+
+- **Sculpture** : ronde-bosse (on peut en faire le tour) ou bas-relief (sur un fond) ; matériau (marbre, bronze, bois) ; posture, mouvement, équilibre ; point de vue du spectateur.
+- **Photographie** : cadrage, angle, profondeur de champ, lumière, instant saisi, noir et blanc ou couleur ; mise en scène ou instantané.
+- **Musique** : instrumentation, tempo, nuances, mélodie, rythme, timbre ; forme (couplet-refrain, symphonie, opéra).
+- **Cinéma** : échelle des plans, mouvements de caméra, montage, son.
+
+Pour une œuvre musicale, on décrit ce qu'on entend avant d'interpréter : « un crescendo de tout l'orchestre » plutôt que « une musique angoissante ».
+
+## 6. Le vocabulaire de la peinture
+
+Quelques termes rendent une analyse plus précise :
+
+- **les plans** : premier plan, plan intermédiaire, arrière-plan ;
+- **la perspective** : linéaire (les lignes fuient vers un point), atmosphérique (les lointains bleuissent et s'estompent) ;
+- **la touche** : lisse (on ne voit pas le pinceau) ou visible, en virgules, en aplats ;
+- **les couleurs** : chaudes (rouge, orange, jaune) ou froides (bleu, vert), primaires, complémentaires (rouge et vert, bleu et orange, jaune et violet), dont le contraste fait vibrer l'image ;
+- **le clair-obscur** : fort contraste entre ombre et lumière, comme chez Caravage ou Rembrandt.
+
+Ces mots ne sont utiles que s'ils mènent à une interprétation : la touche visible des impressionnistes traduit la vibration de la lumière, le clair-obscur dramatise une scène.
+
 ## Exemple guidé
 
 Dans *La Liberté guidant le peuple*, la Liberté est au sommet d'un triangle formé par les corps. Effet ?

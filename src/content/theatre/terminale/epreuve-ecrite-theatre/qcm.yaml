@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Visionnés trois fois.
   revoir: cours
+- question: 'Une « poursuite » est :'
+  choix:
+  - un type de décor
+  - une musique enregistrée
+  - un projecteur qui suit un acteur
+  - une course de personnages
+  bonne: 2
+  explication: Elle isole un personnage dans la lumière.
+  revoir: cours
+- question: 'Dans le court essai, chaque terme technique doit être associé :'
+  choix:
+  - à une citation de Molière
+  - à un effet sur le spectateur ou le sens
+  - à une date
+  - au nom de l'éclairagiste
+  bonne: 1
+  explication: Une observation sans effet n'apporte rien.
+  revoir: cours

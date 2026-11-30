@@ -23,3 +23,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Identifier, décrire un détail, interpréter.</mark>
+- titre: Trouver une accroche
+  difficulte: 2
+  type: application
+  enonce: |
+    Propose une accroche pour le sujet « La nature est-elle un modèle pour l'artiste ? »
+  indice: Une œuvre précise.
+  etapes:
+  - type: methode
+    titre: Méthode
+    texte: Partir d'une œuvre ou d'une citation directement liée au sujet.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple : « En 1900, Hector Guimard dessine pour le métro de Paris des entrées de fonte qui imitent des tiges végétales : la nature y devient un répertoire de formes pour l''architecte. »</mark>'
+- titre: Définir les termes
+  difficulte: 3
+  type: methode
+  enonce: |
+    Pour le sujet « Viollet-le-Duc a-t-il trahi les monuments qu'il a restaurés ? », définis les termes clés.
+  indice: Restaurer, trahir.
+  etapes:
+  - type: methode
+    titre: Restaurer
+    texte: Intervenir sur un édifice pour le rendre à un état jugé correct.
+  - type: methode
+    titre: Trahir
+    texte: Être infidèle à l'état d'origine, à l'authenticité, ou à l'intention des bâtisseurs.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La tension oppose sauvegarde et fidélité à l'histoire.</mark>
+- titre: Une copie d'un seul art
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève traite le sujet « Paris capitale des arts » uniquement avec des tableaux. Quel est le risque et comment corriger ?
+  indice: Croiser les arts.
+  etapes:
+  - type: methode
+    titre: Risque
+    texte: 'Le devoir paraît incomplet : le programme et les sujets attendent plusieurs arts.'
+  - type: methode
+    titre: Correction
+    texte: Ajouter la musique (Stravinsky), la danse (Ballets russes, Joséphine Baker), l'architecture (Le Corbusier), la photographie (Man Ray).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il faut croiser au moins trois ou quatre arts.</mark>

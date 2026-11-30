@@ -23,3 +23,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Comment René Clair fait-il d'un enterrement une course folle qui tourne la mort en dérision ?</mark>
+- titre: Ligne de découpage
+  difficulte: 2
+  type: methode
+  enonce: |
+    Rédige une ligne de découpage technique pour un plan où un personnage découvre une lettre posée sur une table.
+  indice: Numéro, échelle, angle, mouvement, action, son, durée.
+  etapes:
+  - type: methode
+    titre: Contenu
+    texte: Tous les paramètres d'un plan doivent figurer.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple : « Plan 5 — plan rapproché, plongée, travelling avant lent — elle aperçoit la lettre et s''approche — tic-tac d''une horloge — 6 s. »</mark>'
+- titre: Une intention claire
+  difficulte: 2
+  type: application
+  enonce: |
+    Consigne : réécrire la scène de la piscine de *La Féline* du point de vue d'Irena. Formule une intention en une phrase.
+  indice: Effet principal sur le spectateur.
+  etapes:
+  - type: methode
+    titre: Méthode
+    texte: L'intention dit ce qu'on veut faire ressentir, en lien avec le changement demandé.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple : « Faire ressentir au spectateur le trouble d''Irena, partagée entre jalousie et peur d''elle-même, en ne montrant jamais clairement ce qu''elle devient. »</mark>'
+- titre: Linéaire ou composée ?
+  difficulte: 3
+  type: application
+  enonce: |
+    Pour analyser un extrait de 4 minutes construit en trois mouvements très nets, quel type d'analyse choisir ? Justifie.
+  indice: Structure de l'extrait.
+  etapes:
+  - type: methode
+    titre: Choix
+    texte: Une analyse linéaire peut suivre les trois mouvements, à condition que chacun porte une idée.
+  - type: methode
+    titre: Alternative
+    texte: Une analyse composée reste possible si l'on dégage deux ou trois idées transversales.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les deux sont acceptées ; la linéaire épouse ici la structure, mais chaque partie doit défendre une idée.</mark>

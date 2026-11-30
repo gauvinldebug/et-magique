@@ -23,3 +23,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Elles traduisent l'agitation et la violence du combat.</mark>
+- titre: Couleurs complémentaires
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi un peintre place-t-il un objet orange sur un fond bleu ?
+  indice: Contraste.
+  etapes:
+  - type: methode
+    titre: Notion
+    texte: 'Le bleu et l''orange sont complémentaires : côte à côte, ils s''intensifient mutuellement.'
+  - type: methode
+    titre: Effet
+    texte: L'objet ressort fortement et attire le regard.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour mettre l'objet en valeur par contraste.</mark>
+- titre: Décrire une musique
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève écrit : « La musique est triste. » Propose une description plus précise avant l'interprétation.
+  indice: Tempo, nuances, instruments.
+  etapes:
+  - type: methode
+    titre: Description
+    texte: Un tempo lent, des nuances douces, une mélodie au violoncelle dans le grave, en mode mineur.
+  - type: methode
+    titre: Interprétation
+    texte: Ces choix créent une impression de mélancolie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Décrire d'abord ce qu'on entend, puis interpréter.</mark>
+- titre: Lire un cartel
+  difficulte: 1
+  type: application
+  enonce: |
+    Voici un cartel : « Claude Monet, *Impression, soleil levant*, 1872, huile sur toile, 50 × 65 cm, musée Marmottan Monet, Paris. » Quelles informations donne-t-il ?
+  indice: Six informations.
+  etapes:
+  - type: methode
+    titre: Informations
+    texte: Auteur, titre, date, technique, dimensions, lieu de conservation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Monet, Impression, soleil levant, 1872, huile sur toile, 50 × 65 cm, musée Marmottan Monet.</mark>

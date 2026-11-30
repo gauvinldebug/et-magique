@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Hors des limites de l'image.
   revoir: cours
+- question: 'Une musique de film que les personnages n''entendent pas est un son :'
+  choix:
+  - 'off'
+  - in
+  - hors-champ
+  - direct
+  bonne: 0
+  explication: Elle n'appartient pas à l'univers de la scène.
+  revoir: cours
+- question: 'La règle des tiers consiste à :'
+  choix:
+  - filmer trois personnages
+  - faire trois prises
+  - couper le film en trois actes
+  - placer les éléments importants sur les lignes qui divisent l'image en trois
+  bonne: 3
+  explication: Elle donne une image équilibrée.
+  revoir: cours

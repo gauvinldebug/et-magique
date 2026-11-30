@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Des artistes étrangers à Montparnasse.
   revoir: cours
+- question: '*Guernica* a été présenté en 1937 :'
+  choix:
+  - au Salon d'automne
+  - à la Biennale de Venise
+  - au pavillon de l'Espagne républicaine à Paris
+  - au MoMA de New York
+  bonne: 2
+  explication: Exposition internationale de Paris.
+  revoir: cours
+- question: 'Le scandale des fauves a lieu au Salon d''automne de :'
+  choix:
+  - '1937'
+  - '1905'
+  - '1925'
+  - '1913'
+  bonne: 1
+  explication: Matisse, Derain, Vlaminck.
+  revoir: cours

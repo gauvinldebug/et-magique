@@ -23,3 +23,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>C'est un zoom.</mark>
+- titre: In, hors-champ ou off ?
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe : la musique qui accompagne le générique ; un téléphone qui sonne dans la pièce voisine ; un personnage qui parle face caméra ; la voix d'un narrateur qui raconte son enfance.
+  indice: Visible, dans la scène, hors de la scène.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: 'In : le personnage qui parle à l''écran. Hors-champ : le téléphone. Off : la musique du générique et la voix du narrateur.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un son in, un hors-champ, deux off.</mark>
+- titre: Le cadre dans le cadre
+  difficulte: 2
+  type: application
+  enonce: |
+    Un personnage est filmé à travers l'encadrement d'une fenêtre, enfermé dans ce rectangle. Quel effet ce choix peut-il produire ?
+  indice: Enfermement.
+  etapes:
+  - type: methode
+    titre: Effet
+    texte: Le personnage paraît prisonnier de sa situation ; le spectateur l'observe comme un voyeur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un sentiment d'enfermement ou d'observation.</mark>
+- titre: Analyser un plan complet
+  difficulte: 3
+  type: methode
+  enonce: |
+    Un gros plan, en légère contre-plongée, sur le visage d'une femme qui regarde hors cadre ; on entend des pas qui approchent. Analyse ce plan.
+  indice: Échelle, angle, son.
+  etapes:
+  - type: methode
+    titre: Échelle
+    texte: 'Gros plan : on lit l''émotion sur le visage.'
+  - type: methode
+    titre: Son
+    texte: Les pas hors-champ créent une menace invisible.
+  - type: methode
+    titre: Effet
+    texte: Le spectateur partage l'attente du personnage et imagine ce qui approche.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un plan de suspense fondé sur le visage et le son hors-champ.</mark>

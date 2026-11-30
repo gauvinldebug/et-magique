@@ -23,3 +23,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le Corbusier.</mark>
+- titre: Les objectifs d'Haussmann
+  difficulte: 2
+  type: application
+  enonce: |
+    Cite trois objectifs des travaux d'Haussmann à Paris.
+  indice: Hygiène, circulation, ordre.
+  etapes:
+  - type: methode
+    titre: Objectifs
+    texte: Améliorer l'hygiène (égouts, air, lumière) ; faciliter la circulation ; affirmer le prestige du régime et contrôler les quartiers populaires.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Hygiène, circulation et contrôle, au service du prestige impérial.</mark>
+- titre: Fer et verre
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi les gares du XIXe siècle sont-elles souvent construites en fer et en verre ?
+  indice: Grandes portées, lumière.
+  etapes:
+  - type: methode
+    titre: Raisons
+    texte: Le fer permet de couvrir de très grands espaces sans piliers intermédiaires ; le verre laisse entrer la lumière et évacuer la fumée des locomotives.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour couvrir de grands volumes lumineux, rapidement et à moindre coût.</mark>
+- titre: Lire un bâtiment
+  difficulte: 3
+  type: methode
+  enonce: |
+    Applique la méthode (fonction, structure et matériaux, langage des formes, rapport à la ville) à la tour Eiffel.
+  indice: Quatre questions.
+  etapes:
+  - type: methode
+    titre: Fonction
+    texte: Monument de l'Exposition universelle de 1889, symbole du progrès technique, puis antenne de radio.
+  - type: methode
+    titre: Structure
+    texte: Treillis de fer puddlé, assemblé par rivets, légère malgré sa hauteur.
+  - type: methode
+    titre: Formes et ville
+    texte: Une silhouette élancée, sans ornement classique, qui domine Paris et en devient l'emblème.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une prouesse technique devenue symbole de la ville.</mark>

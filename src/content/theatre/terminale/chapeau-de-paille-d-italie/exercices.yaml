@@ -23,3 +23,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>La répétition de son décalage fait rire et le rend attachant.</mark>
+- titre: Classer le comique
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe ces éléments par type de comique : « Mon gendre, tout est rompu ! » répété ; la noce qui prend la boutique pour la mairie ; Vézinet qui répond à côté ; Fadinard qui court d'un lieu à l'autre.
+  indice: Répétition, situation, caractère, geste.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: 'Répétition : la réplique de Nonancourt. Situation : la boutique prise pour la mairie. Caractère : la surdité de Vézinet. Geste : la course de Fadinard.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre sources du rire, souvent mêlées.</mark>
+- titre: Le mécanique plaqué sur du vivant
+  difficulte: 3
+  type: application
+  enonce: |
+    Explique comment la formule de Bergson éclaire le comportement de la noce.
+  indice: Des humains qui agissent comme une machine.
+  etapes:
+  - type: methode
+    titre: Formule
+    texte: On rit quand un être vivant se comporte de façon automatique, rigide.
+  - type: methode
+    titre: Application
+    texte: 'La noce suit Fadinard partout, sans réfléchir, reproduisant les mêmes gestes à chaque acte : elle devient une machine humaine.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La noce est drôle parce qu'elle fonctionne comme un mécanisme.</mark>
+- titre: Labiche ou Corsetti ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève écrit : « Labiche a imaginé une musique de jazz manouche pour accompagner la noce. » Corrige.
+  indice: Texte et mise en scène.
+  etapes:
+  - type: methode
+    titre: Correction
+    texte: Labiche a écrit des couplets à chanter sur des airs connus de son époque ; la musique jouée sur scène aux couleurs de jazz manouche et de rock est un choix de la mise en scène de Corsetti (2012).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il faut distinguer ce qui vient du texte et ce qui vient de la mise en scène.</mark>

@@ -59,6 +59,21 @@ Le correcteur évalue deux choses : as-tu **compris la consigne** et l'extrait d
 
 On répond à une **question**, pas à un thème. On s'appuie sur trois sources : ta connaissance de l'œuvre (des scènes précises, minutées si possible), ta connaissance du questionnement (par exemple « Art et industrie ») et les documents du corpus, qu'on cite et qu'on discute. Un plan en deux ou trois parties, avec une vraie progression, suffit.
 
+## 5. Rédiger une note d'intention
+
+Dans le sujet A, la note d'intention est le cœur de la copie. Elle suit en général quatre étapes :
+
+1. **reformuler la consigne** et dire ce qu'elle change par rapport à l'extrait d'origine (un nouveau point de vue, un nouveau genre, une autre époque) ;
+2. **énoncer une intention** claire : l'effet principal que tu veux produire sur le spectateur ;
+3. **décrire les choix de mise en scène** qui servent cette intention : cadrage, lumière, décor, jeu, montage, son ;
+4. **justifier** chaque choix en le reliant à l'intention et à l'œuvre d'origine.
+
+Le story-board ou le découpage technique accompagne la note. Pour chaque plan, on indique au minimum : le numéro, l'échelle, l'angle, le mouvement de caméra, une courte description de l'action, le son et une durée approximative.
+
+Un exemple de ligne de découpage : « Plan 3 — gros plan, légère plongée, fixe — Alice s'arrête et tend l'oreille — silence, puis un froissement de feuilles hors champ — 4 s. »
+
+Ce qui compte n'est pas la qualité du dessin, mais la **cohérence** entre l'intention et les moyens choisis.
+
 ## Exemple guidé
 
 Extrait de *La Féline* : la marche nocturne d'Alice dans Central Park.

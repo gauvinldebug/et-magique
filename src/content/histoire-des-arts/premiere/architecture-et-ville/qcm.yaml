@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Dessin au sol.
   revoir: cours
+- question: 'Les grands boulevards de Paris sont dus principalement à :'
+  choix:
+  - Louis XIV
+  - Viollet-le-Duc
+  - Haussmann, sous le Second Empire
+  - Le Corbusier
+  bonne: 2
+  explication: Travaux de 1853 à 1870.
+  revoir: cours
+- question: 'Le matériau qui a « libéré le plan » au XXe siècle est surtout :'
+  choix:
+  - le marbre
+  - le béton armé
+  - la pierre de taille
+  - le torchis
+  bonne: 1
+  explication: Les murs ne portent plus tout.
+  revoir: cours

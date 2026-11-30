@@ -53,6 +53,20 @@ Un débat revient : est-ce un « feuilleton » ou un « film » ? René, face au
 
 Le programme invite à rapprocher *Irma Vep* de *La Féline* : deux silhouettes noires et félines, et deux écritures fondées sur le caché et l'inconscient. Assayas le dit : le cinéma n'est pas la transparence où « on doit tout le temps tout comprendre ».
 
+## 6. Analyser la mise en abyme
+
+Pour analyser une séquence d'*Irma Vep*, il est utile de distinguer les **niveaux de fiction** :
+
+1. la **série d'Assayas** (2022), que nous regardons ;
+2. le **tournage** que la série raconte, dirigé par René Vidal ;
+3. le **remake des *Vampires*** tourné dans la fiction, avec ses scènes en noir et blanc ;
+4. le **feuilleton de Feuillade** (1915-1916), modèle lointain ;
+5. le **film de 1996**, souvenir qui hante René.
+
+À chaque scène, on se demande à quel niveau on se trouve et comment la série signale le passage d'un niveau à l'autre : le noir et blanc, le cadre d'un moniteur de contrôle, un « coupez ! », le regard caméra d'une actrice.
+
+Ces passages produisent un effet de **vertige** : le spectateur ne sait plus toujours s'il regarde la fiction ou les coulisses. C'est le cœur du projet : montrer que la frontière entre l'œuvre et sa fabrication, entre l'acteur et le personnage, est poreuse. Mira finit elle-même par se demander si elle joue Irma Vep ou si Irma Vep la transforme.
+
 ## Exemple guidé
 
 Analyse d'une scène d'essayage du costume d'Irma Vep.

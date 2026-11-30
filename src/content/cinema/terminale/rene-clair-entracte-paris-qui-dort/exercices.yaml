@@ -23,3 +23,54 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>La mort et le deuil deviennent une course comique : c''est la dérision dada envers les conventions.</mark>'
+- titre: Accéléré et ralenti
+  difficulte: 2
+  type: application
+  enonce: |
+    Explique techniquement comment on obtient un accéléré au temps du muet, et quel effet il produit dans la poursuite d'*Entr'acte*.
+  indice: Images par seconde.
+  etapes:
+  - type: methode
+    titre: Technique
+    texte: On tourne la manivelle plus lentement, donc on enregistre moins d'images par seconde ; projetées à vitesse normale, elles défilent trop vite.
+  - type: methode
+    titre: Effet
+    texte: Le cortège funèbre devient une course frénétique et comique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un ralentissement à la prise de vue qui produit une accélération à la projection.</mark>
+- titre: Le temps comme sujet
+  difficulte: 3
+  type: application
+  enonce: |
+    Montre que le temps est le sujet commun d'*Entr'acte* et de *Paris qui dort*.
+  indice: Accélérer, figer.
+  etapes:
+  - type: methode
+    titre: Entr'acte
+    texte: Le film accélère le monde jusqu'à la frénésie.
+  - type: methode
+    titre: Paris qui dort
+    texte: 'Le film l''arrête : la ville se fige.'
+  - type: methode
+    titre: Lien
+    texte: Les deux montrent le cinéma comme un art capable de maîtriser le temps.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Accélération et suspension : deux variations sur le pouvoir du cinéma sur le temps.</mark>'
+- titre: Dada ou surréaliste ?
+  difficulte: 2
+  type: application
+  enonce: |
+    Rattache chaque film à un mouvement en justifiant.
+  indice: Dérision, merveilleux.
+  etapes:
+  - type: methode
+    titre: Entr'acte
+    texte: 'Dada : dérision de la mort et des convenances, images sans logique.'
+  - type: methode
+    titre: Paris qui dort
+    texte: 'Plutôt proche du merveilleux surréaliste : une faille fantastique dans le réel.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Entr'acte dada, Paris qui dort plus surréaliste.</mark>
