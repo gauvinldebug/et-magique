@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>L'ovulation a eu lieu juste avant J16 ; la phase lutéale commence.</mark>
+- titre: Cycle ovarien
+  difficulte: 2
+  type: application
+  enonce: |
+    Décris les deux phases du cycle ovarien de part et d'autre de l'ovulation.
+  indice: Folliculaire, lutéale.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Phase folliculaire : un follicule mûrit et sécrète des œstrogènes. Après l''ovulation, phase lutéale : le corps jaune sécrète de la progestérone.</mark>'
+- titre: Règles
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi les règles surviennent-elles en l'absence de fécondation ?
+  indice: Chute hormonale.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le corps jaune dégénère, la progestérone et les œstrogènes chutent, et la muqueuse utérine se détache.</mark>
+- titre: Rétrocontrôle
+  difficulte: 3
+  type: bac
+  enonce: |
+    Explique pourquoi un sportif qui prend de la testostérone de synthèse peut voir diminuer sa propre production.
+  indice: Rétrocontrôle négatif.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le taux élevé de testostérone freine l''hypothalamus et l''hypophyse (rétrocontrôle négatif) : la LH chute et les testicules produisent moins de testostérone, voire moins de spermatozoïdes.</mark>'

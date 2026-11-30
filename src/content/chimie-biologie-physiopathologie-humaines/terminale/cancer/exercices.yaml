@@ -29,3 +29,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Vaccination HPV (prévention) ; frottis et test HPV (dépistage).</mark>
+- titre: Tumeur bénigne ou maligne
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne deux différences entre une tumeur bénigne et une tumeur maligne.
+  indice: Limites, métastases.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La tumeur bénigne est bien délimitée et ne forme pas de métastases ; la maligne envahit les tissus voisins et peut essaimer à distance.</mark>
+- titre: Facteurs de risque
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe en facteurs modifiables ou non : âge, tabac, exposition aux UV, antécédents familiaux, alcool.
+  indice: Ce qu'on peut changer.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Modifiables : tabac, UV, alcool. Non modifiables : âge, antécédents familiaux.</mark>'
+- titre: Vaccin HPV
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi la vaccination contre les papillomavirus est-elle recommandée chez les filles et les garçons entre 11 et 14 ans ?
+  indice: Avant l'exposition.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle protège avant les premiers contacts sexuels, période d'exposition au virus, et prévient plusieurs cancers (col de l'utérus, anus, gorge) chez les deux sexes.</mark>

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: –COOH en haut, R en bas, –NH₂ à gauche.
   revoir: cours
+- question: Une protéine est un enchaînement…
+  choix:
+  - d'acides aminés
+  - de glucose
+  - d'acides gras
+  - de nucléotides
+  bonne: 0
+  explication: Reliés par des liaisons peptidiques.
+  revoir: cours
+- question: La formation d'une liaison peptidique libère…
+  choix:
+  - du dioxygène
+  - du glucose
+  - un acide gras
+  - une molécule d'eau
+  bonne: 3
+  explication: C'est une condensation.
+  revoir: cours

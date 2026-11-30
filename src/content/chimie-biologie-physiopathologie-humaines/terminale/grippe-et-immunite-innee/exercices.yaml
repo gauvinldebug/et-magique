@@ -26,3 +26,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Œdème dû à la sortie de plasma ; rougeur due à la vasodilatation.</mark>
+- titre: Réaction inflammatoire
+  difficulte: 2
+  type: application
+  enonce: |
+    Cite les quatre signes de la réaction inflammatoire et leur cause commune.
+  indice: Rougeur, chaleur…
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rougeur, chaleur, gonflement et douleur, dus à la dilatation des vaisseaux et à l'afflux de plasma et de cellules immunitaires.</mark>
+- titre: Transmission de la grippe
+  difficulte: 2
+  type: application
+  enonce: |
+    Comment se transmet le virus de la grippe et quelle population est prioritaire pour la vaccination ?
+  indice: Voie respiratoire.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Par les gouttelettes et les mains contaminées ; la vaccination vise d'abord les plus de 65 ans, les malades chroniques, les femmes enceintes et les soignants.</mark>
+- titre: Fièvre
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi la fièvre est-elle considérée comme une réaction de défense ?
+  indice: Température et multiplication des agents pathogènes.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une température plus élevée ralentit la multiplication de nombreux agents pathogènes et stimule certaines cellules immunitaires.</mark>

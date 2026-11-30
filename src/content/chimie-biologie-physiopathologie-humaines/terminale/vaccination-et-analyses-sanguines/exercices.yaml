@@ -26,3 +26,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le virus est éliminé par la réponse secondaire avant l'apparition de la maladie.</mark>
+- titre: Principe du vaccin
+  difficulte: 2
+  type: application
+  enonce: |
+    Explique le principe de la vaccination.
+  indice: Mémoire immunitaire.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>On introduit un antigène inoffensif (agent atténué, inactivé ou fragment) qui déclenche une réponse immunitaire et la formation de cellules mémoire, prêtes à réagir vite lors d'une vraie infection.</mark>
+- titre: Immunité collective
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi se faire vacciner protège-t-il aussi les personnes qui ne peuvent pas l'être ?
+  indice: Circulation du pathogène.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Quand une grande partie de la population est immunisée, l''agent pathogène circule peu : les nourrissons et les personnes immunodéprimées sont moins exposées.</mark>'
+- titre: Lire une NFS
+  difficulte: 2
+  type: application
+  enonce: |
+    Une NFS montre 3,5 × 10¹² globules rouges/L (normale chez la femme : 4 à 5,4 × 10¹²/L) et une hémoglobine basse. Que suspecter ?
+  indice: Globules rouges bas.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une anémie ; il faudra en chercher la cause (carence en fer, saignement…).</mark>

@@ -29,3 +29,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>L''acide lactique possède un carbone asymétrique : il est chiral.</mark>'
+- titre: Groupes caractéristiques
+  difficulte: 1
+  type: application
+  enonce: |
+    Quels groupes caractéristiques portent tous les acides aminés ?
+  indice: Deux groupes sur le même carbone.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un groupe carboxyle (–COOH) et un groupe amine (–NH₂), portés par le même carbone.</mark>
+- titre: Nombre de liaisons peptidiques
+  difficulte: 2
+  type: application
+  enonce: |
+    Un peptide compte 12 acides aminés. Combien de liaisons peptidiques contient-il ? Combien de molécules d'eau ont été libérées lors de sa formation ?
+  indice: Une liaison entre deux acides aminés voisins.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>11 liaisons peptidiques et 11 molécules d'eau libérées.</mark>
+- titre: Dénaturation
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi une forte fièvre (au-delà de 41 °C) peut-elle être dangereuse pour les protéines de l'organisme ?
+  indice: Structure tridimensionnelle.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La chaleur rompt les liaisons faibles qui maintiennent la structure 3D des protéines : elles se dénaturent et perdent leur fonction (enzymes notamment).</mark>'

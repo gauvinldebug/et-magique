@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Elle comporte un faible risque de fausse couche.
   revoir: cours
+- question: La fécondation est la fusion…
+  choix:
+  - d'un spermatozoïde et d'un ovocyte
+  - de deux ovocytes
+  - de deux embryons
+  - d'un ovocyte et du placenta
+  bonne: 0
+  explication: Elle donne une cellule-œuf.
+  revoir: cours
+- question: Le placenta permet…
+  choix:
+  - la fabrication des spermatozoïdes
+  - la digestion
+  - la respiration de la mère
+  - les échanges entre la mère et le fœtus
+  bonne: 3
+  explication: Nutriments, dioxygène, déchets.
+  revoir: cours

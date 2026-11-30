@@ -29,3 +29,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>La boisson contient 120 mg/L de E129.</mark>
+- titre: Rôle des additifs
+  difficulte: 2
+  type: application
+  enonce: |
+    Associe chaque additif à son rôle : E300 (acide ascorbique), E330 (acide citrique), E412 (gomme guar), E150 (caramel).
+  indice: Antioxydant, acidifiant, épaississant, colorant.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>E300 : antioxydant. E330 : acidifiant. E412 : épaississant. E150 : colorant.</mark>'
+- titre: Dose journalière admissible
+  difficulte: 3
+  type: application
+  enonce: |
+    La DJA d'un édulcorant est de 40 mg par kg de masse corporelle et par jour. Une canette en contient 200 mg. Combien un adolescent de 50 kg peut-il en boire sans dépasser la DJA ?
+  indice: DJA × masse.
+  etapes:
+  - type: calcul
+    titre: Dose maximale
+    texte: 40 × 50 = 2 000 mg.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 000 / 200 = 10 canettes, ce qui reste très au-delà d'une consommation raisonnable pour le sucre ou la caféine.</mark>
+- titre: Naturel ou de synthèse
+  difficulte: 2
+  type: bac
+  enonce: |
+    Une molécule naturelle est-elle meilleure pour la santé que la même molécule de synthèse ?
+  indice: Identité chimique.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : une molécule identique a les mêmes propriétés, quelle que soit son origine. Seules les impuretés ou les autres substances présentes peuvent différer.</mark>'

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: 'Il est hydrophobe : il doit être emballé.'
   revoir: cours
+- question: Les oméga-3 sont des acides gras…
+  choix:
+  - trans uniquement
+  - sans carbone
+  - polyinsaturés
+  - saturés
+  bonne: 2
+  explication: Poissons gras, colza, noix.
+  revoir: cours
+- question: Les lipides sont…
+  choix:
+  - des sucres
+  - peu solubles dans l'eau
+  - très solubles dans l'eau
+  - des protéines
+  bonne: 1
+  explication: Hydrophobes.
+  revoir: cours

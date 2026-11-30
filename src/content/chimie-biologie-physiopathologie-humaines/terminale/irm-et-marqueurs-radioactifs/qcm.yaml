@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Le positon s'annihile avec un électron en deux rayons γ.
   revoir: cours
+- question: L'IRM repose sur le comportement…
+  choix:
+  - des noyaux d'hydrogène dans un champ magnétique
+  - des rayons X
+  - des ultrasons
+  - des électrons dans un tube
+  bonne: 0
+  explication: Résonance magnétique nucléaire.
+  revoir: cours
+- question: Un isotope radioactif utilisé comme traceur doit avoir…
+  choix:
+  - une demi-vie de plusieurs siècles
+  - aucune émission
+  - une masse énorme
+  - une demi-vie courte
+  bonne: 3
+  explication: Pour limiter l'exposition du patient.
+  revoir: cours

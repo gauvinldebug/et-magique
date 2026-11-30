@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il s'oxyde à la place des molécules de la peau.
   revoir: cours
+- question: La mélanine…
+  choix:
+  - est un parfum
+  - est un conservateur
+  - protège la peau en absorbant les UV
+  - provoque les coups de soleil
+  bonne: 2
+  explication: Pigment du bronzage.
+  revoir: cours
+- question: Les UV ont une longueur d'onde…
+  choix:
+  - de plusieurs mètres
+  - plus courte que la lumière visible
+  - plus longue que les infrarouges
+  - égale à celle du rouge
+  bonne: 1
+  explication: Moins de 400 nm.
+  revoir: cours

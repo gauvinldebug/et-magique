@@ -26,3 +26,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le pesticide et l'antibiotique sont des xénobiotiques.</mark>
+- titre: Élimination de l'alcool
+  difficulte: 2
+  type: application
+  enonce: |
+    L'organisme élimine environ 0,15 g/L d'alcool par heure. Combien de temps faut-il pour passer de 0,9 g/L à 0 ?
+  indice: Division.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,9 / 0,15 = 6 heures.</mark>
+- titre: Exemples de xénobiotiques
+  difficulte: 1
+  type: application
+  enonce: |
+    Cite trois xénobiotiques auxquels un adolescent peut être exposé.
+  indice: Substances étrangères.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Médicaments, alcool, nicotine (ou pesticides, additifs alimentaires).</mark>
+- titre: Rôle du foie
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi une consommation chronique d'alcool peut-elle conduire à une cirrhose ?
+  indice: Métabolisme hépatique.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le foie, qui métabolise l''alcool, est agressé en permanence : ses cellules meurent et sont remplacées par du tissu fibreux, ce qui détruit progressivement sa fonction.</mark>'

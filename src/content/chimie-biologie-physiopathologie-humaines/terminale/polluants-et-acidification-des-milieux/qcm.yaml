@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: SO₂ issu de la combustion du charbon et du fioul.
   revoir: cours
+- question: Un milieu de pH 5 est…
+  choix:
+  - basique
+  - salé
+  - acide
+  - neutre
+  bonne: 2
+  explication: pH inférieur à 7.
+  revoir: cours
+- question: La bioaccumulation désigne…
+  choix:
+  - la photosynthèse
+  - l'accumulation d'un polluant dans un organisme au cours du temps
+  - la reproduction des bactéries
+  - le recyclage
+  bonne: 1
+  explication: La bioamplification concerne la chaîne alimentaire.
+  revoir: cours

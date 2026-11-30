@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Ce sont les marqueurs du soi utilisés pour la compatibilité des greffes.
   revoir: cours
+- question: Les lymphocytes B se forment et mûrissent dans…
+  choix:
+  - la rate
+  - le foie
+  - la moelle osseuse
+  - le thymus
+  bonne: 2
+  explication: « B » comme bone marrow.
+  revoir: cours
+- question: Un traitement immunosuppresseur après une greffe sert à…
+  choix:
+  - augmenter la fièvre
+  - éviter le rejet
+  - accélérer la cicatrisation
+  - tuer les bactéries
+  bonne: 1
+  explication: Il diminue la réponse immunitaire.
+  revoir: cours

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Puis ingestion, digestion et rejet.
   revoir: cours
+- question: Les cellules phagocytaires sont notamment…
+  choix:
+  - les macrophages et les granulocytes neutrophiles
+  - les globules rouges
+  - les plaquettes
+  - les neurones
+  bonne: 0
+  explication: Elles ingèrent les éléments étrangers.
+  revoir: cours
+- question: La grippe est une infection…
+  choix:
+  - bactérienne
+  - parasitaire
+  - génétique
+  - virale
+  bonne: 3
+  explication: Virus influenza.
+  revoir: cours

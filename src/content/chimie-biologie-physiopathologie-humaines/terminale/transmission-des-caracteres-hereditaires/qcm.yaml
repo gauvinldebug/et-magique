@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Les allèles A et B s'expriment tous les deux.
   revoir: cours
+- question: Un allèle récessif s'exprime…
+  choix:
+  - seulement en double exemplaire
+  - toujours
+  - jamais
+  - seulement chez les garçons
+  bonne: 0
+  explication: Homozygotie.
+  revoir: cours
+- question: Le caryotype humain compte…
+  choix:
+  - 23 chromosomes
+  - 48 chromosomes
+  - 92 chromosomes
+  - 46 chromosomes
+  bonne: 3
+  explication: 23 paires.
+  revoir: cours

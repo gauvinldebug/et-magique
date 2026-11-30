@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>On suspecte une sténose (rétrécissement) de l'artère, par exemple par une plaque d'athérome.</mark>
+- titre: Profondeur d'un organe
+  difficulte: 3
+  type: application
+  enonce: |
+    En échographie, l'écho d'un organe revient 65 µs après l'émission. Calcule sa profondeur (v = 1 540 m/s dans les tissus).
+  indice: Aller-retour.
+  etapes:
+  - type: calcul
+    titre: Distance
+    texte: d = v × t / 2 = 1 540 × 65 × 10⁻⁶ / 2.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 5 cm.</mark>
+- titre: Protection contre les rayons X
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne deux mesures de radioprotection pour le personnel d'un service de radiologie.
+  indice: Distance, écran, durée.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Tablier ou paroi plombés (écran), éloignement et temps d'exposition réduit, avec un dosimètre pour suivre les doses.</mark>
+- titre: Gel d'échographie
+  difficulte: 2
+  type: bac
+  enonce: |
+    Pourquoi applique-t-on un gel entre la sonde et la peau lors d'une échographie ?
+  indice: Passage des ultrasons entre deux milieux.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''air réfléchit presque totalement les ultrasons : le gel supprime la couche d''air et permet aux ondes de pénétrer dans le corps.</mark>'

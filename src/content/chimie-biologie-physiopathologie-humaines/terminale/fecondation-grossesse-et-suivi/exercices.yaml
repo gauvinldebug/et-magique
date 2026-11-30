@@ -26,3 +26,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Mesures d'hygiène (viande bien cuite, légumes lavés, pas de litière) et sérologie chaque mois.</mark>
+- titre: Hormone de grossesse
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelle hormone détecte un test de grossesse et qui la produit ?
+  indice: Dès l'implantation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'hormone hCG, produite par l'embryon puis le placenta.</mark>
+- titre: Échanges placentaires
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi l'alcool consommé par la mère est-il dangereux pour le fœtus ?
+  indice: Le placenta laisse passer.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''alcool traverse le placenta et atteint le fœtus, dont le cerveau en développement est très sensible : risque de syndrome d''alcoolisation fœtale.</mark>'
+- titre: Calendrier
+  difficulte: 2
+  type: application
+  enonce: |
+    Combien d'échographies sont recommandées pendant une grossesse en France et vers quel moment ?
+  indice: Trimestres.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois, une par trimestre, vers 12, 22 et 32 semaines d'aménorrhée.</mark>

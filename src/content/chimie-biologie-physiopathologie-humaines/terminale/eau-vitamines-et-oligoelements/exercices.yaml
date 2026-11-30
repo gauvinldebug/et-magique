@@ -29,3 +29,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Environ 0,50 g/L, soit 50 mg pour 100 mL de jus.</mark>
+- titre: Besoins en eau
+  difficulte: 2
+  type: application
+  enonce: |
+    Un adulte perd environ 2,5 L d'eau par jour. Les aliments en apportent 1 L et le métabolisme 0,3 L. Combien doit-il boire ?
+  indice: Bilan entrées-sorties.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>2,5 − 1 − 0,3 = 1,2 L par jour.</mark>
+- titre: Carence en fer
+  difficulte: 2
+  type: application
+  enonce: |
+    Quel est le rôle du fer dans l'organisme et quelle est la conséquence d'une carence ?
+  indice: Hémoglobine.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il entre dans l'hémoglobine qui transporte le dioxygène ; sa carence provoque une anémie (fatigue, pâleur, essoufflement).</mark>
+- titre: Vitamine D
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi conseille-t-on souvent une supplémentation en vitamine D en hiver en France ?
+  indice: Synthèse cutanée.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La peau la fabrique sous l'effet des UVB ; en hiver, l'ensoleillement est faible et les apports alimentaires ne suffisent pas toujours.</mark>

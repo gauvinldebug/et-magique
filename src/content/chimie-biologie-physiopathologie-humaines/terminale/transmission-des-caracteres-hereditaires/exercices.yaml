@@ -26,3 +26,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Oui : probabilité 1/4 d''un enfant (O//O) du groupe O ; les autres sont AB, A ou B.</mark>'
+- titre: Échiquier de croisement
+  difficulte: 2
+  type: application
+  enonce: |
+    Deux parents hétérozygotes Aa pour un gène (A dominant). Donne les génotypes possibles des enfants et leurs proportions.
+  indice: Tableau de croisement.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>AA : 1/4, Aa : 1/2, aa : 1/4 ; 3/4 des enfants ont le phénotype dominant.</mark>'
+- titre: Groupe sanguin
+  difficulte: 3
+  type: application
+  enonce: |
+    Une mère de groupe A (génotype AO) et un père de groupe B (génotype BO). Quels groupes sanguins peuvent avoir leurs enfants ?
+  indice: A et B codominants, O récessif.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>AB, A, B ou O, chacun avec une probabilité de 1/4.</mark>
+- titre: Maladie liée à l'X
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi l'hémophilie touche-t-elle surtout les garçons ?
+  indice: Un seul chromosome X.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''allèle muté, récessif, est sur le chromosome X : un garçon (XY) qui le reçoit est malade, alors qu''une fille doit en recevoir deux pour l''être.</mark>'

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Les infections virales donnent plutôt une lymphocytose.
   revoir: cours
+- question: Un rappel de vaccin sert à…
+  choix:
+  - éliminer le vaccin
+  - changer de groupe sanguin
+  - entretenir la mémoire immunitaire
+  - soigner une infection en cours
+  bonne: 2
+  explication: Réponse secondaire.
+  revoir: cours
+- question: La sérologie recherche dans le sang…
+  choix:
+  - des vitamines
+  - des anticorps
+  - des globules rouges
+  - du glucose
+  bonne: 1
+  explication: Elle révèle un contact avec un agent pathogène.
+  revoir: cours

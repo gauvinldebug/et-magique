@@ -26,3 +26,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>La glycosurie entraîne une perte d''eau : c''est la polyurie.</mark>'
+- titre: Diagnostic
+  difficulte: 2
+  type: application
+  enonce: |
+    Une glycémie à jeun est mesurée à 1,35 g/L à deux reprises. Que conclure ?
+  indice: Seuil de 1,26 g/L.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Au-delà de 1,26 g/L à jeun à deux reprises, on diagnostique un diabète.</mark>
+- titre: Traitement du type 1
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi le diabète de type 1 se traite-t-il par injections d'insuline et non par comprimés ?
+  indice: Insuline détruite par la digestion, production absente.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le pancréas ne produit plus d''insuline : il faut l''apporter. Avalée, elle serait digérée comme une protéine, d''où les injections.</mark>'
+- titre: Complications
+  difficulte: 3
+  type: bac
+  enonce: |
+    Cite trois complications à long terme d'un diabète mal équilibré.
+  indice: Vaisseaux.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Atteinte des yeux (rétinopathie), des reins (néphropathie) et des nerfs (avec risque de plaies du pied), ainsi que des maladies cardiovasculaires.</mark>

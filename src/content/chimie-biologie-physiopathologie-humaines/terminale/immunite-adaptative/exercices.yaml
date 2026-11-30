@@ -26,3 +26,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>La destruction des T4 bloque les réponses humorale et cellulaire : ce sont les maladies opportunistes du sida.</mark>'
+- titre: Structure d'un anticorps
+  difficulte: 2
+  type: application
+  enonce: |
+    Décris la structure d'une immunoglobuline G.
+  indice: Chaînes lourdes et légères.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une molécule en Y formée de deux chaînes lourdes et deux chaînes légères, avec deux sites de fixation de l'antigène identiques aux extrémités des bras.</mark>
+- titre: Lymphocytes B et T
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne le rôle des lymphocytes B, T4 et T8.
+  indice: Anticorps, coordination, destruction.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>LB : deviennent plasmocytes et sécrètent des anticorps. LT4 : coordonnent la réponse en activant LB et LT8. LT8 : détruisent les cellules infectées.</mark>'
+- titre: Complexe immun
+  difficulte: 3
+  type: bac
+  enonce: |
+    Que devient un complexe antigène-anticorps ?
+  indice: Neutralisation puis élimination.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'antigène est neutralisé, puis le complexe est phagocyté par les macrophages.</mark>

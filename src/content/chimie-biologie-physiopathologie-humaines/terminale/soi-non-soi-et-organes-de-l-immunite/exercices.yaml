@@ -26,3 +26,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Primaires : thymus et moelle osseuse ; secondaires : rate, ganglion, amygdale.</mark>'
+- titre: Organes lymphoïdes
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe en organes lymphoïdes primaires ou secondaires : moelle osseuse, ganglions, thymus, rate.
+  indice: Production ou activation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Primaires : moelle osseuse, thymus. Secondaires : ganglions, rate.</mark>'
+- titre: Compatibilité de greffe
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi cherche-t-on un donneur dans la fratrie pour une greffe de moelle osseuse ?
+  indice: CMH hérité des parents.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les molécules du CMH (HLA) sont héritées des parents : un frère ou une sœur a une chance sur quatre d''être identique, ce qui limite le rejet.</mark>'
+- titre: Antigène
+  difficulte: 1
+  type: application
+  enonce: |
+    Définis un antigène.
+  indice: Reconnaissance par le système immunitaire.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une molécule reconnue comme étrangère par le système immunitaire et capable de déclencher une réponse.</mark>

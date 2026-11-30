@@ -29,3 +29,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Préférer une crème SPF 50+ avec logo UVA ; à défaut la SPF 30 avec logo, renouvelée toutes les deux heures, et éviter 12 h-16 h.</mark>
+- titre: Indice de protection
+  difficulte: 2
+  type: application
+  enonce: |
+    Une crème d'indice 50 bloque environ 98 % des UVB. Pourquoi faut-il quand même la renouveler toutes les deux heures ?
+  indice: Sueur, eau, frottements.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La crème s'élimine avec la sueur, la baignade et les frottements, et la quantité appliquée est souvent insuffisante.</mark>
+- titre: Émulsion
+  difficulte: 2
+  type: application
+  enonce: |
+    Une crème est une émulsion. Qu'est-ce que cela signifie et quel ingrédient la stabilise ?
+  indice: Eau et huile.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un mélange de deux liquides non miscibles (eau et huile) dispersés l'un dans l'autre, stabilisé par un émulsifiant.</mark>
+- titre: Peau et soleil
+  difficulte: 3
+  type: bac
+  enonce: |
+    Explique pourquoi les UVA, moins énergétiques que les UVB, contribuent tout de même au vieillissement de la peau.
+  indice: Profondeur de pénétration.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les UVA pénètrent plus profondément, jusqu'au derme, où ils altèrent le collagène et l'élastine ; ils favorisent aussi des cancers.</mark>

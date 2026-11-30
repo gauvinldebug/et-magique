@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Comme la sirène qui paraît plus aiguë quand elle s'approche.
   revoir: cours
+- question: L'échographie utilise…
+  choix:
+  - des rayons gamma
+  - un champ magnétique
+  - des ultrasons
+  - des rayons X
+  bonne: 2
+  explication: Sans rayonnement ionisant.
+  revoir: cours
+- question: Les rayons X sont…
+  choix:
+  - de la lumière visible
+  - des ondes électromagnétiques ionisantes
+  - des ondes sonores
+  - des particules de matière
+  bonne: 1
+  explication: D'où les précautions.
+  revoir: cours
