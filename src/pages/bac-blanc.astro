@@ -59,6 +59,7 @@ const videos = fiches.flatMap((f) => f.chapitres.filter((c) => c.youtube).map((c
             </li>
           ))}
         </ol>
+        <p class="bb-erreurs"><b>Spé maths</b> <a href="/10-erreurs/">La fiche des 10 erreurs qui coûtent des points, avec 10 exercices corrigés</a></p>
         <p class="bb-aide">Les dates du bac blanc changent d'un lycée à l'autre : décale le planning si le tien tombe plus tôt ou plus tard. <a href="/progression/">Ma progression</a> te montre les QCM à refaire.</p>
       </section>
 
@@ -95,6 +96,7 @@ const videos = fiches.flatMap((f) => f.chapitres.filter((c) => c.youtube).map((c
                   </ol>
                   <ul class="bb-actions">
                     <li><a href={`/${f.e.matiere}/${f.e.niveau}/hasard/`}>10 questions au hasard</a></li>
+                    {f.e.matiere === 'maths' && f.e.niveau === 'terminale' && <li><a href="/10-erreurs/">Les 10 erreurs à éviter</a></li>}
                     {f.annales && <li><a href={`/${f.e.matiere}/annales/`}>Sujets et annales</a></li>}
                     <li><a href={`/${f.e.matiere}/fiches/`}>Fiches à imprimer</a></li>
                   </ul>
@@ -144,3 +146,9 @@ const videos = fiches.flatMap((f) => f.chapitres.filter((c) => c.youtube).map((c
     });
   }
 </script>
+
+<style>
+  .bb-erreurs { margin: 16px 0 0; padding: 12px 14px; background: var(--jaune); color: var(--ink); border: 2px solid var(--ink); display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
+  .bb-erreurs b { text-transform: uppercase; font-size: .74rem; letter-spacing: .1em; }
+  .bb-erreurs a { color: var(--ink); font-weight: 700; }
+</style>

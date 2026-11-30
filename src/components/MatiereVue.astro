@@ -105,6 +105,7 @@ import Reprendre from './Reprendre.astro';
           <li><a href={`${base}/${niveau ?? ouvert}/hasard/`} data-mv-hasard>10 questions au hasard</a></li>
         )}
         <li><a href={`${base}/fiches/`}>Fiches à imprimer</a></li>
+        {m.slug === 'maths' && (!niveau || niveau === 'terminale') && <li><a href="/10-erreurs/">Les 10 erreurs en spé maths</a></li>}
         {(m.bac || aDesAnnales(m.slug)) && <li><a href={`${base}/annales/`}>{m.bac ? "Annales du bac" : "Annales"}</a></li>}
         {m.bac && <li><a href={`${base}/planning-bac/`}>Planning du bac par e‑mail</a></li>}
         {m.encart && <li><a href={m.encart.lien}>{m.encart.bouton}</a></li>}

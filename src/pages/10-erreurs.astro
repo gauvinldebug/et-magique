@@ -1,0 +1,132 @@
+---
+// Fiche « Les 10 erreurs qui coûtent des points en spé maths », annoncée dans la vidéo hors-série.
+// Données : src/data/dix-erreurs.ts. PDF : public/pdf/10-erreurs-spe-maths.pdf (scripts/pdf-10-erreurs.mjs).
+import Base from '../layouts/Base.astro';
+import Bandeau from '../components/Bandeau.astro';
+import ChaineAppel from '../components/ChaineAppel.astro';
+import { ERREURS } from '../data/dix-erreurs';
+import { mathTexte as m } from '../lib/math-texte';
+
+const lien = (slug: string) => '/maths/' + (slug.includes('/') ? slug : 'terminale/' + slug) + '/';
+const PDF = '/pdf/10-erreurs-spe-maths.pdf';
+---
+<Base titre="Les 10 erreurs qui coûtent des points en spé maths (Terminale)" description="La fiche des 10 erreurs les plus fréquentes en terminale spé maths : pourquoi c'est faux, le bon réflexe, et un exercice corrigé pour chacune. PDF gratuit." niveau="terminale">
+  <div class="page-feuille cahier">
+    <div class="feuille">
+      <Bandeau teinte="bleu">
+        <p class="de-sur">Terminale · Spécialité maths</p>
+        <h1>Les 10 erreurs qui coûtent des points en spé maths</h1>
+        <p>Pour chacune : pourquoi c'est faux, le bon réflexe, et un exercice corrigé pour t'entraîner.</p>
+      </Bandeau>
+
+      <header class="de-impr" aria-hidden="true">
+        <span class="de-impr-k">Terminale · Spécialité maths · astrolabcours.fr</span>
+        <span class="de-impr-t">Les 10 erreurs qui coûtent des points en spé maths</span>
+        <i class="de-rond"></i><i class="de-carre"></i>
+      </header>
+
+      <div class="de-actions no-print">
+        <a class="btn" href={PDF} download data-umami-event="pdf-10-erreurs">Télécharger la fiche en PDF</a>
+        <a class="btn ghost" href="#exercices">Aller aux exercices</a>
+        <a class="btn ghost" href="/bac-blanc/">Spécial bac blanc</a>
+      </div>
+
+      <section aria-labelledby="de-t-liste">
+        <h2 class="de-h2" id="de-t-liste">La liste à vérifier sur ta copie</h2>
+        <ol class="de-liste">
+          {ERREURS.map((e, i) => (
+            <li class="de-carte" id={`erreur-${i + 1}`}>
+              <span class="de-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+              <div class="de-corps">
+                <h3>{e.titre}</h3>
+                <p class="de-faux"><span class="de-tampon">Faux</span> <span set:html={m(e.faux)} /></p>
+                <p class="de-pq" set:html={m(e.pourquoi)} />
+                <p class="de-ok"><b>Le bon réflexe</b> <span set:html={m(e.reflexe)} /></p>
+                <p class="de-revoir no-print">À revoir : <a href={lien(e.chapitre.slug)}>{e.chapitre.nom}</a></p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section id="exercices" class="de-ex" aria-labelledby="de-t-ex">
+        <h2 class="de-h2" id="de-t-ex">10 exercices pour t'entraîner</h2>
+        <p class="de-aide no-print">Cherche d'abord sur une feuille, puis ouvre le corrigé.</p>
+        <ol class="de-exos">
+          {ERREURS.map((e, i) => (
+            <li>
+              <p class="de-enonce"><b>Exercice {i + 1}</b> <span class="de-lie">(erreur {i + 1})</span> <span set:html={m(e.exercice.enonce)} /></p>
+              <details class="de-corrige">
+                <summary>Voir le corrigé</summary>
+                <ol>{e.exercice.corrige.map((c) => <li set:html={m(c)} />)}</ol>
+              </details>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <div class="no-print">
+        <ChaineAppel evenement="chaine-10-erreurs" titre="Une vidéo par chapitre de terminale sur la chaîne. Abonne-toi." />
+      </div>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .de-sur { font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .8rem; margin: 0 0 6px; }
+  .de-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .de-h2 { font-family: var(--f-titre); font-size: clamp(1.4rem, 3vw, 1.9rem); line-height: 1.1; margin: 0 0 18px; letter-spacing: -.01em; }
+  .de-liste, .de-exos { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+  .de-carte { display: grid; grid-template-columns: 64px 1fr; border: 2px solid var(--ink); background: var(--papier); break-inside: avoid; }
+  .de-num { background: var(--jaune); color: var(--ink); font-family: var(--f-titre); font-weight: 800; font-size: 1.7rem; display: grid; place-items: center; border-right: 2px solid var(--ink); }
+  .de-corps { padding: 14px 16px; display: grid; gap: 8px; min-width: 0; }
+  .de-corps h3 { margin: 0; font-family: var(--f-titre); font-size: 1.2rem; line-height: 1.15; }
+  .de-corps p { margin: 0; }
+  .de-faux { text-decoration: line-through; text-decoration-color: #D7263D; text-decoration-thickness: 2px; overflow-x: auto; }
+  .de-tampon { display: inline-block; text-decoration: none; background: #D7263D; color: #fff; font-weight: 800; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; padding: 2px 8px; transform: rotate(-3deg); margin-right: 6px; }
+  .de-pq { color: var(--encre-2); }
+  .de-ok { background: color-mix(in srgb, var(--vert) 12%, transparent); border-left: 5px solid var(--vert); padding: 8px 12px; overflow-x: auto; }
+  .de-ok b { color: var(--vert); margin-right: 6px; }
+  .de-revoir { font-size: .9rem; }
+  .de-exos > li { border-top: 2px solid var(--ink); padding-top: 12px; break-inside: avoid; }
+  .de-enonce { margin: 0 0 8px; overflow-x: auto; }
+  .de-enonce b { background: var(--rose); color: var(--ink); padding: 1px 8px; margin-right: 4px; }
+  .de-lie { color: var(--encre-2); font-size: .85rem; }
+  .de-corrige summary { cursor: pointer; font-weight: 700; color: var(--bleu); }
+  .de-corrige ol { margin: 8px 0 0; padding-left: 1.3em; display: grid; gap: 4px; overflow-x: auto; }
+  .de-aide { margin: -8px 0 14px; color: var(--encre-2); }
+  .de-impr { display: none; }
+  @media (max-width: 520px) {
+    .de-carte { grid-template-columns: 46px 1fr; }
+    .de-num { font-size: 1.25rem; }
+    .de-corps { padding: 12px; }
+  }
+
+  @media print {
+    .de-impr { display: block; position: relative; overflow: hidden; background: var(--bleu); color: #fff; padding: 16px 20px 18px; margin-bottom: 10px; }
+    .de-impr-k { display: block; font-size: 9pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--jaune); position: relative; }
+    .de-impr-t { display: block; font-family: var(--f-titre); font-weight: 800; font-size: 22pt; line-height: 1.05; max-width: 78%; position: relative; }
+    .de-rond { position: absolute; right: -30px; top: -40px; width: 150px; height: 150px; border-radius: 50%; background: var(--jaune); }
+    .de-carre { position: absolute; right: 90px; bottom: -18px; width: 46px; height: 46px; background: var(--rose); transform: rotate(12deg); }
+    .feuille { gap: 14px !important; padding: 0 !important; }
+    .de-h2 { font-size: 15pt; margin-bottom: 8px; }
+    .de-liste { gap: 6px; }
+    .de-carte { grid-template-columns: 40px 1fr; border-width: 1.5px; }
+    .de-num { font-size: 13pt; }
+    .de-corps { padding: 6px 10px; gap: 3px; font-size: 9.5pt; }
+    .de-corps h3 { font-size: 11pt; }
+    .de-ok { padding: 4px 8px; }
+    .de-ex { break-before: page; }
+    .de-exos { gap: 8px; font-size: 10pt; }
+    .de-corrige summary { display: none; }
+    .de-corrige ol { margin-top: 2px; }
+    .de-corrige::before { content: "Corrigé"; font-weight: 700; color: var(--vert); font-size: 9pt; }
+  }
+</style>
+
+<script>
+  // À l'impression (et pour le PDF), tous les corrigés s'ouvrent.
+  const ouvrir = () => document.querySelectorAll<HTMLDetailsElement>('.de-corrige').forEach((d) => { d.open = true; });
+  window.addEventListener('beforeprint', ouvrir);
+  if (matchMedia('print').matches) ouvrir();
+</script>
