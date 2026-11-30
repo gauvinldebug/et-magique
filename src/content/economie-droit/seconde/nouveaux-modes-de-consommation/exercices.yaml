@@ -68,3 +68,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>L'évolution crée de la valeur, mais la déplace et pose des questions d'aménagement et de qualité de l'emploi.</mark>
+- titre: Économie collaborative
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne deux exemples d'économie collaborative et une limite.
+  indice: Partage entre particuliers.
+  etapes:
+  - type: methode
+    titre: Exemples
+    texte: Covoiturage, location de logement entre particuliers, revente d'objets d'occasion.
+  - type: methode
+    titre: Limite
+    texte: Concurrence avec les professionnels qui paient plus de charges.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Covoiturage et revente entre particuliers ; limite : concurrence déloyale possible.</mark>'

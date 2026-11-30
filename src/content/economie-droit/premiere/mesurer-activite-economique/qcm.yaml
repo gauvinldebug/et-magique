@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Activités non rémunérées exclues.
   revoir: cours
+- question: 'Le taux de chômage se calcule par rapport :'
+  choix:
+  - aux retraités
+  - aux salariés seulement
+  - à la population active
+  - à la population totale
+  bonne: 2
+  explication: Actifs = personnes en emploi + chômeurs.
+  revoir: cours

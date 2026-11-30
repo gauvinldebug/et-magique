@@ -65,3 +65,22 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Une PME de services aux entreprises, dans un secteur en tension.</mark>
+- titre: Les trois secteurs
+  difficulte: 1
+  type: application
+  enonce: |
+    Classe dans les secteurs primaire, secondaire ou tertiaire : une exploitation laitière, une usine de meubles, une banque, une pêcherie, un hôpital.
+  indice: Nature, transformation, services.
+  etapes:
+  - type: methode
+    titre: Primaire
+    texte: Exploitation laitière, pêcherie.
+  - type: methode
+    titre: Secondaire
+    texte: Usine de meubles.
+  - type: methode
+    titre: Tertiaire
+    texte: Banque, hôpital.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux primaires, un secondaire, deux tertiaires.</mark>

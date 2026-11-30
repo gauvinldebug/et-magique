@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: '<mark>Aucun indicateur ne suffit seul : il faut croiser croissance, développement et durabilité.</mark>'
+- titre: Taux de chômage
+  difficulte: 2
+  type: methode
+  enonce: |
+    Un pays compte 30 millions d'actifs, dont 2,1 millions de chômeurs. Calcule le taux de chômage.
+  indice: Chômeurs ÷ actifs.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 2,1 ÷ 30 × 100 = 7 %.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Taux de chômage : 7 %.</mark>'

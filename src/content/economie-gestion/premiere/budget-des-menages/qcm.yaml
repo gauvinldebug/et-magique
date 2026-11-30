@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Part d'un poste.
   revoir: cours
+- question: 'Un ménage gagne 2 000 € et consomme 1 800 €. Son taux d''épargne est de :'
+  choix:
+  - 10 %
+  - 20 %
+  - 90 %
+  - 200 €
+  bonne: 0
+  explication: 200 ÷ 2 000 = 10 %. Les 200 € sont le montant, pas le taux.
+  revoir: cours

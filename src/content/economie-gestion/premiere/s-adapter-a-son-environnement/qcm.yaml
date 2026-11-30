@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Au-delà du profit.
   revoir: cours
+- question: 'Dans une analyse SWOT, une menace est :'
+  choix:
+  - un atout interne
+  - un objectif
+  - un élément externe défavorable
+  - un défaut interne
+  bonne: 2
+  explication: Opportunités et menaces viennent de l'environnement.
+  revoir: cours

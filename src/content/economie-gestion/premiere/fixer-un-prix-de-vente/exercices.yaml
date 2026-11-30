@@ -71,3 +71,22 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Un prix couvrant largement le coût, justifié par une compétitivité hors prix.</mark>
+- titre: Calculer un taux de marque
+  difficulte: 2
+  type: methode
+  enonce: |
+    Un magasin achète une veste 40 € HT et la revend 64 € HT. Calcule la marge, le taux de marge et le taux de marque.
+  indice: 'Taux de marge : sur le coût d''achat. Taux de marque : sur le prix de vente.'
+  etapes:
+  - type: calcul
+    titre: Marge
+    texte: 64 − 40 = 24 €.
+  - type: calcul
+    titre: Taux de marge
+    texte: 24 ÷ 40 × 100 = 60 %.
+  - type: calcul
+    titre: Taux de marque
+    texte: 24 ÷ 64 × 100 = 37,5 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Marge 24 €, taux de marge 60 %, taux de marque 37,5 %.</mark>

@@ -68,3 +68,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Lina dépend de Marc, dans une structure fonctionnelle à trois niveaux.</mark>
+- titre: Lire un organigramme
+  difficulte: 2
+  type: application
+  enonce: |
+    Dans un garage, le chef d'atelier dirige trois mécaniciens et rend compte au gérant. La comptable dépend directement du gérant. Qui est le N+1 d'un mécanicien et de la comptable ?
+  indice: Remonter d'un niveau.
+  etapes:
+  - type: methode
+    titre: Mécanicien
+    texte: Son N+1 est le chef d'atelier.
+  - type: methode
+    titre: Comptable
+    texte: Son N+1 est le gérant.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chef d'atelier pour les mécaniciens, gérant pour la comptable.</mark>

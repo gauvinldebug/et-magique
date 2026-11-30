@@ -65,3 +65,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le circuit montre que la dépense des uns est le revenu des autres.</mark>
+- titre: Le rôle des banques
+  difficulte: 2
+  type: application
+  enonce: |
+    Explique en deux phrases le rôle des banques dans le circuit économique.
+  indice: Épargne et crédit.
+  etapes:
+  - type: methode
+    titre: Collecte
+    texte: Les banques reçoivent l'épargne des ménages.
+  - type: methode
+    titre: Financement
+    texte: Elles accordent des crédits aux entreprises et aux ménages qui ont besoin de financement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elles font le lien entre ceux qui épargnent et ceux qui empruntent.</mark>

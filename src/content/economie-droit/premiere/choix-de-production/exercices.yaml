@@ -62,3 +62,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>L'externalisation est intéressante si le cabinet offre un service fiable à un coût inférieur à un poste interne.</mark>
+- titre: Productivité
+  difficulte: 2
+  type: methode
+  enonce: |
+    Un atelier produit 1 200 pièces avec 4 salariés pendant une journée de 7 heures. Calcule la productivité horaire par salarié.
+  indice: Production ÷ heures de travail.
+  etapes:
+  - type: calcul
+    titre: Heures de travail
+    texte: 4 × 7 = 28 heures.
+  - type: calcul
+    titre: Productivité
+    texte: 1 200 ÷ 28 ≈ 42,9 pièces par heure.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 43 pièces par heure et par salarié.</mark>

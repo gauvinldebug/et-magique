@@ -74,3 +74,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le numérique crée de la valeur mais transforme les métiers et les lieux de travail.</mark>
+- titre: Impression 3D
+  difficulte: 2
+  type: application
+  enonce: |
+    Une entreprise de pièces détachées passe à l'impression 3D à la demande. Donne deux effets sur sa production.
+  indice: Stocks, personnalisation.
+  etapes:
+  - type: methode
+    titre: Stocks
+    texte: 'Elle n''a plus besoin de stocker toutes les pièces : elle les imprime à la commande.'
+  - type: methode
+    titre: Offre
+    texte: Elle peut fabriquer des pièces rares ou personnalisées.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Moins de stocks et une offre plus large.</mark>

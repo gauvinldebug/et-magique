@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Qualité, délais, service, marque.
   revoir: cours
+- question: 'Le taux de marque se calcule en divisant la marge par :'
+  choix:
+  - la TVA
+  - le prix de vente HT
+  - le coût d'achat
+  - le prix TTC
+  bonne: 1
+  explication: Le taux de marge, lui, divise par le coût d'achat.
+  revoir: cours

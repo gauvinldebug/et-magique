@@ -74,3 +74,19 @@ exercices:
   - type: conc
     titre: Solution
     texte: <mark>Lucas peut saisir le conseil de prud'hommes pour obtenir la requalification et les droits d'un salarié.</mark>
+- titre: Période d'essai
+  difficulte: 2
+  type: application
+  enonce: |
+    Un employé vient d'être embauché en CDI. Son employeur met fin au contrat après trois semaines sans lettre de licenciement. Est-ce possible ?
+  indice: Période d'essai.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Pendant la période d'essai, chacun peut rompre le contrat sans motif, en respectant un délai de prévenance.
+  - type: methode
+    titre: Application
+    texte: Si une période d'essai est prévue au contrat et n'est pas terminée, la rupture est possible.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Oui, s'il est encore en période d'essai prévue par écrit.</mark>

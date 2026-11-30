@@ -65,3 +65,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Un partage tourné vers le travail et l'investissement.</mark>
+- titre: Seuil de rentabilité
+  difficulte: 3
+  type: methode
+  enonce: |
+    Une boulangerie supporte 6 000 € de charges fixes par mois. Chaque baguette vendue 1,20 € lui coûte 0,45 € en charges variables. Combien doit-elle vendre de baguettes pour ne pas perdre d'argent ?
+  indice: Marge par baguette, puis charges fixes ÷ marge.
+  etapes:
+  - type: calcul
+    titre: Marge sur coût variable par baguette
+    texte: 1,20 − 0,45 = 0,75 €.
+  - type: calcul
+    titre: Nombre de baguettes
+    texte: 6 000 ÷ 0,75 = 8 000 baguettes.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>8 000 baguettes par mois : au-delà, la boulangerie fait du bénéfice.</mark>'

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Sans subordination.
   revoir: cours
+- question: 'La période d''essai doit être :'
+  choix:
+  - décidée oralement après l'embauche
+  - prévue par écrit dans le contrat
+  - toujours d'un an
+  - interdite en CDI
+  bonne: 1
+  explication: Elle ne se présume pas.
+  revoir: cours

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Concurrence des grandes plateformes.
   revoir: cours
+- question: 'Acheter un vêtement d''occasion relève :'
+  choix:
+  - du commerce équitable obligatoire
+  - de la publicité
+  - de l'économie circulaire
+  - de l'obsolescence programmée
+  bonne: 2
+  explication: Le produit a une seconde vie.
+  revoir: cours

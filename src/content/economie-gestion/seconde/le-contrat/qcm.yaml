@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Force obligatoire.
   revoir: cours
+- question: Parmi ces conditions, laquelle est nécessaire à la validité d'un contrat ?
+  choix:
+  - la présence d'un témoin
+  - la capacité de contracter
+  - un écrit signé chez un notaire
+  - un prix élevé
+  bonne: 1
+  explication: Consentement, capacité, contenu licite et certain.
+  revoir: cours

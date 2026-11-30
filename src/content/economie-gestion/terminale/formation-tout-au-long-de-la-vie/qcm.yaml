@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Il prépare un diplôme.
   revoir: cours
+- question: 'Le bilan de compétences permet :'
+  choix:
+  - de changer d'employeur
+  - de toucher une prime
+  - d'analyser ses compétences pour construire un projet
+  - d'obtenir un diplôme
+  bonne: 2
+  explication: Il aide à définir un projet professionnel.
+  revoir: cours

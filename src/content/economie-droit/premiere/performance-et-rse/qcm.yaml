@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Sanctionné comme pratique trompeuse.
   revoir: cours
+- question: 'Le chiffre d''affaires mesure surtout la performance :'
+  choix:
+  - économique
+  - sociale
+  - environnementale
+  - juridique
+  bonne: 0
+  explication: Les deux autres dimensions demandent d'autres indicateurs.
+  revoir: cours

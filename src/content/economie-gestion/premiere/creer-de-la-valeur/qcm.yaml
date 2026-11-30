@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Les banques reçoivent des intérêts.
   revoir: cours
+- question: 'Les charges fixes sont des charges qui :'
+  choix:
+  - disparaissent si l'entreprise vend plus
+  - sont payées par le client
+  - ne varient pas avec la quantité produite
+  - augmentent avec chaque produit vendu
+  bonne: 2
+  explication: Le loyer ou l'assurance restent les mêmes quel que soit le volume.
+  revoir: cours

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Le numérique facilite ce mode.
   revoir: cours
+- question: 'La cobotique désigne :'
+  choix:
+  - la cybersécurité
+  - la collaboration entre humains et robots
+  - le remplacement total des salariés
+  - la vente en ligne
+  bonne: 1
+  explication: Le robot assiste l'opérateur.
+  revoir: cours

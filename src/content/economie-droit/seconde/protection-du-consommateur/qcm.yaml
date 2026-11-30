@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Le professionnel connaît mieux le produit.
   revoir: cours
+- question: 'La DGCCRF est chargée :'
+  choix:
+  - de l'éducation
+  - du contrôle de la concurrence et de la protection des consommateurs
+  - de la collecte des impôts
+  - de la sécurité routière
+  bonne: 1
+  explication: Elle contrôle les pratiques commerciales.
+  revoir: cours

@@ -74,3 +74,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le choix dépend du délai, du coût et du risque.</mark>
+- titre: Sous-traiter ou produire ?
+  difficulte: 2
+  type: application
+  enonce: |
+    Une menuiserie hésite à confier la découpe de ses panneaux à un sous-traitant. Donne un avantage et un risque de ce choix.
+  indice: Coûts, dépendance.
+  etapes:
+  - type: methode
+    titre: Avantage
+    texte: Elle évite d'acheter une machine coûteuse et se concentre sur l'assemblage, son cœur de métier.
+  - type: methode
+    titre: Risque
+    texte: Elle dépend des délais et de la qualité du sous-traitant.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Moins d'investissement, mais une dépendance envers le sous-traitant.</mark>

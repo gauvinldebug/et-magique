@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Le fabricant reste propriétaire.
   revoir: cours
+- question: 'Un service se caractérise par le fait qu''il :'
+  choix:
+  - est toujours gratuit
+  - est un objet matériel
+  - est produit par l'État
+  - ne peut pas être stocké
+  bonne: 3
+  explication: Il est consommé au moment où il est produit.
+  revoir: cours
