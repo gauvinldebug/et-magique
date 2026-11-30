@@ -1,0 +1,26 @@
+---
+// Accueil : le bandeau « Spécial bac blanc de janvier », jusqu'au FIN_BAC_BLANC inclus.
+// Le site n'est pas forcément reconstruit à cette date : le navigateur le masque aussi après.
+import { FIN_BAC_BLANC } from '../data/bac-blanc';
+const actif = new Date().toISOString().slice(0, 10) <= FIN_BAC_BLANC;
+---
+{actif && (
+  <div class="wrap bba-wrap" data-bba-fin={FIN_BAC_BLANC}>
+    <a class="bba" href="/bac-blanc/" data-umami-event="bac-blanc-accueil">
+      <svg class="bba-deco" viewBox="0 0 200 120" aria-hidden="true"><circle cx="150" cy="40" r="62" fill="#2B2BD9" /><polygon points="60,130 100,58 140,130" fill="#F2E94E" /><rect x="168" y="86" width="26" height="26" fill="#1A1A40" /></svg>
+      <span class="bba-txt">
+        <small>Terminale et première</small>
+        <b>Spécial bac blanc de janvier</b>
+        <span>Le planning et les chapitres à revoir en priorité, épreuve par épreuve.</span>
+      </span>
+      <span class="bba-go">Voir le plan <i aria-hidden="true">→</i></span>
+    </a>
+  </div>
+)}
+<script>
+  document.querySelectorAll<HTMLElement>('[data-bba-fin]').forEach((e) => {
+    const d = new Date();
+    const auj = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    if (auj > e.dataset.bbaFin!) e.remove();
+  });
+</script>

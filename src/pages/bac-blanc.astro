@@ -1,0 +1,146 @@
+---
+// Spécial bac blanc de janvier : le planning, puis pour chaque épreuve les chapitres à revoir en priorité,
+// avec la vidéo, le QCM, les annales. Données : src/data/bac-blanc.ts.
+import Base from '../layouts/Base.astro';
+import Bandeau from '../components/Bandeau.astro';
+import ChaineAppel from '../components/ChaineAppel.astro';
+import { EPREUVES, PLANNING, type EpreuveBlanc } from '../data/bac-blanc';
+import { matiere as getMatiere, ABONNEMENT } from '../data/site';
+import { AFFICHES } from '../data/affiches';
+import { programmeNiveau, chapitresPublies } from '../lib/contenu';
+import { aDesAnnales } from '../lib/annales-autres';
+import { sujetsDuChapitre } from '../lib/annales';
+
+const publies = await chapitresPublies();
+const fiches = await Promise.all(EPREUVES.map(async (e) => {
+  const m = getMatiere(e.matiere)!;
+  const prog = await programmeNiveau(e.matiere, e.niveau);
+  const chapitres = e.chapitres
+    .map((slug) => prog.find((c) => c.slug === slug))
+    .filter((c): c is NonNullable<typeof c> => !!c && c.dispo)
+    .map((c) => {
+      const pub = publies.find((p) => p.matiere === e.matiere && p.niveau === e.niveau && p.slug === c.slug);
+      const bac = e.matiere === 'maths' && e.niveau === 'terminale' ? sujetsDuChapitre(c.slug).length : 0;
+      return { ...c, youtube: pub?.data.video.youtube as string | undefined, bac };
+    });
+  const aff = AFFICHES[e.matiere] ?? { fond: 'var(--ink)', txt: '#fff', forme: '' };
+  const annales = e.niveau === 'terminale' && (m.bac || aDesAnnales(e.matiere));
+  return { e, m, chapitres, aff, annales, id: `${e.matiere}-${e.niveau}` };
+}));
+const parNiveau = (n: EpreuveBlanc['niveau']) => fiches.filter((f) => f.e.niveau === n && f.chapitres.length);
+const videos = fiches.flatMap((f) => f.chapitres.filter((c) => c.youtube).map((c) => ({ ...c, f })));
+---
+<Base titre="Spécial bac blanc de janvier : planning et chapitres à réviser" description="Le planning de révision pour le bac blanc de janvier, les chapitres prioritaires de chaque spécialité, de la philo et du français, avec vidéos, QCM et annales. Gratuit, sans compte." actif="bac-blanc">
+  <div class="page-feuille cahier">
+    <div class="feuille">
+      <Bandeau teinte="rose">
+        <h1>Spécial bac blanc de janvier</h1>
+        <p>Le plan de révision semaine par semaine, et pour chaque épreuve les chapitres à revoir en premier. Gratuit, sans compte.</p>
+      </Bandeau>
+
+      <nav class="bb-nav" aria-label="Sur cette page">
+        <a href="#planning">Le planning</a>
+        <a href="#terminale">Terminale</a>
+        <a href="#premiere">Première</a>
+        {videos.length > 0 && <a href="#videos">Les vidéos</a>}
+      </nav>
+
+      <section class="bb-bloc" id="planning" aria-labelledby="bb-t-plan">
+        <h2 id="bb-t-plan">Le planning</h2>
+        <ol class="bb-plan">
+          {PLANNING.map((p, i) => (
+            <li>
+              <span class="bb-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+              <div>
+                <small>{p.quand}</small>
+                <b>{p.titre}</b>
+                <ul>{p.faire.map((f) => <li>{f}</li>)}</ul>
+              </div>
+            </li>
+          ))}
+        </ol>
+        <p class="bb-aide">Les dates du bac blanc changent d'un lycée à l'autre : décale le planning si le tien tombe plus tôt ou plus tard. <a href="/progression/">Ma progression</a> te montre les QCM à refaire.</p>
+      </section>
+
+      {[['terminale', 'Terminale', 'Les spécialités et la philosophie.'], ['premiere', 'Première', 'Le français et la nouvelle épreuve anticipée de maths.']].map(([niv, nom, sous]) => (
+        <section class="bb-bloc" id={niv} aria-labelledby={`bb-t-${niv}`}>
+          <h2 id={`bb-t-${niv}`}>{nom} <span class="bb-sous">{sous}</span></h2>
+          <div class="b-chips bb-chips">
+            {parNiveau(niv as EpreuveBlanc['niveau']).map((f) => <a class="b-chip" href={`#${f.id}`} data-bb-chip={f.e.matiere}>{f.m.nom}</a>)}
+          </div>
+          <div class="bb-epreuves" data-bb-liste>
+            {parNiveau(niv as EpreuveBlanc['niveau']).map((f) => (
+              <article class="bb-ep" id={f.id} data-bb-matiere={f.e.matiere} data-bb-niveau={f.e.niveau}>
+                <header class="bb-ep-tete" style={`--fond:${f.aff.fond};--txt:${f.aff.txt}`}>
+                  <div>
+                    <p class="bb-mien" hidden data-bb-mien>Ta spécialité</p>
+                    <h3>{f.e.epreuve}</h3>
+                  </div>
+                  <span class="bb-duree">{f.e.duree}</span>
+                </header>
+                <div class="bb-ep-corps">
+                  <p class="bb-format">{f.e.format}</p>
+                  <p class="bb-conseil"><b>Le conseil</b> {f.e.conseil}</p>
+                  <p class="k">À revoir en priorité</p>
+                  <ol class="bb-ch">
+                    {f.chapitres.map((c, i) => (
+                      <li>
+                        <a href={`/${f.e.matiere}/${f.e.niveau}/${c.slug}/`}>
+                          <em>{i + 1}</em><span>{c.titre}</span>
+                          {c.youtube && <small class="bb-v">Vidéo</small>}
+                          {c.bac > 0 && <small>{c.bac} sujet{c.bac > 1 ? 's' : ''} de bac</small>}
+                        </a>
+                      </li>
+                    ))}
+                  </ol>
+                  <ul class="bb-actions">
+                    <li><a href={`/${f.e.matiere}/${f.e.niveau}/hasard/`}>10 questions au hasard</a></li>
+                    {f.annales && <li><a href={`/${f.e.matiere}/annales/`}>Sujets et annales</a></li>}
+                    <li><a href={`/${f.e.matiere}/fiches/`}>Fiches à imprimer</a></li>
+                  </ul>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      ))}
+
+      {videos.length > 0 && (
+        <section class="bb-bloc" id="videos" aria-labelledby="bb-t-vid">
+          <h2 id="bb-t-vid">Les vidéos pour réviser</h2>
+          <ul class="bb-videos">
+            {videos.map((v) => (
+              <li>
+                <a href={`https://www.youtube.com/watch?v=${v.youtube}`} target="_blank" rel="noopener" data-umami-event="video-bac-blanc">
+                  <span class="bb-vimg"><img src={`https://i.ytimg.com/vi/${v.youtube}/mqdefault.jpg`} alt="" loading="lazy" referrerpolicy="no-referrer" /><i aria-hidden="true"></i></span>
+                  <b>{v.titre}</b>
+                  <small>{v.f.m.nom} · {v.f.e.niveau === 'terminale' ? 'Tle' : '1re'}</small>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p class="bb-abo"><a class="btn" href={ABONNEMENT} target="_blank" rel="noopener" data-umami-event="chaine-bac-blanc">S'abonner pour les prochaines vidéos</a></p>
+        </section>
+      )}
+
+      <ChaineAppel evenement="chaine-bac-blanc-bas" titre="Les vidéos des chapitres arrivent sur la chaîne. Abonne-toi." />
+    </div>
+  </div>
+</Base>
+
+<script>
+  import { lire } from '../scripts/profil';
+  // Les spécialités du profil passent en tête, avec la mention « Ta spécialité ».
+  const p = lire();
+  if (p?.specialites?.length) {
+    document.querySelectorAll<HTMLElement>('[data-bb-liste]').forEach((liste) => {
+      [...liste.querySelectorAll<HTMLElement>('[data-bb-matiere]')].reverse().forEach((a) => {
+        if (a.dataset.bbNiveau === 'terminale' && p.specialites.includes(a.dataset.bbMatiere!)) {
+          a.querySelector<HTMLElement>('[data-bb-mien]')!.hidden = false;
+          a.classList.add('mien');
+          liste.prepend(a);
+        }
+      });
+    });
+  }
+</script>
