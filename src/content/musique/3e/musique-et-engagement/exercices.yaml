@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>La musique donne l'élan d'une marche collective.</mark>
+- titre: Un hymne
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce qu'un hymne national ? Pourquoi est-il chanté lors des cérémonies et des compétitions ?
+  indice: Il représente une nation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un chant officiel qui symbolise un pays ; il rassemble et affirme l'appartenance commune.</mark>
+- titre: Le refrain qui rassemble
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi beaucoup de chansons engagées ont-elles un refrain court et simple ?
+  indice: Pense aux manifestations.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Pour être retenu et chanté par tous : le refrain devient un slogan collectif.</mark>'
+- titre: Analyser une chanson engagée
+  difficulte: 3
+  type: methode
+  enonce: |
+    Quelles étapes suivre pour analyser une chanson engagée ?
+  indice: Contexte, texte, musique, réception.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Situer le contexte, relever le message du texte, observer comment la musique le sert (voix, tempo, instruments), puis se demander comment la chanson a été reçue.</mark>

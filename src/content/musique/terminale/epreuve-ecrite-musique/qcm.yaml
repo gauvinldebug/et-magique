@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Un document à commenter.
   revoir: cours
+- question: Comparer efficacement, c'est…
+  choix:
+  - donner son préféré
+  - raconter la vie des compositeurs
+  - confronter les extraits paramètre par paramètre
+  - décrire l'un puis l'autre
+  bonne: 2
+  explication: Une phrase, deux œuvres.
+  revoir: cours
+- question: Un constat musical doit toujours mener à…
+  choix:
+  - une nuance
+  - un effet ou un sens
+  - une date
+  - un nom d'interprète
+  bonne: 1
+  explication: Décrire pour interpréter.
+  revoir: cours

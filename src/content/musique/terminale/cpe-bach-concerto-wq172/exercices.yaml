@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Une œuvre de transition.</mark>
+- titre: Soliste et orchestre
+  difficulte: 2
+  type: application
+  enonce: |
+    Dans un concerto, comment se partagent les rôles entre le soliste et l'orchestre ?
+  indice: Dialogue et alternance.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'orchestre expose et ponctue (ritournelles), le soliste développe et fait briller son instrument ; les deux dialoguent.</mark>
+- titre: Le style expressif
+  difficulte: 3
+  type: bac
+  enonce: |
+    C. P. E. Bach est associé à l'Empfindsamer Stil, le style « sensible ». Quels procédés peut-on s'attendre à entendre ?
+  indice: Surprises, contrastes.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Des contrastes soudains de nuances, des silences inattendus, des changements brusques de caractère, une mélodie très expressive.</mark>
+- titre: Entre deux époques
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi dit-on que C. P. E. Bach se situe entre la période baroque et la période classique ?
+  indice: Il est le fils de J.-S. Bach et influence Haydn.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il hérite de l'écriture baroque (basse continue) mais annonce le classicisme par des phrases plus courtes, des contrastes et une expressivité nouvelle.</mark>

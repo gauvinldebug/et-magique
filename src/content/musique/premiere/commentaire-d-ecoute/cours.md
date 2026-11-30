@@ -58,6 +58,19 @@ Chaque description doit mener à un effet. « Les cordes jouent en trémolo pian
 
 Un plan simple : introduction (effectif, genre, hypothèse de période), développement en deux ou trois parties (soit selon la forme, soit selon des axes comme « une musique de tension » puis « une libération »), conclusion qui répond à l'hypothèse.
 
+
+## 5. Les textures
+
+La **texture** décrit la façon dont les lignes musicales s'organisent ensemble.
+
+- **Monodie** : une seule ligne mélodique, sans accompagnement.
+- **Mélodie accompagnée** : une ligne principale soutenue par des accords.
+- **Homorythmie** : toutes les voix avancent avec le même rythme, en accords.
+- **Polyphonie en contrepoint** : plusieurs lignes indépendantes se superposent et s'imitent.
+- **Bourdon** : une note tenue sous la mélodie.
+
+Repérer la texture permet souvent de situer une œuvre et de décrire l'effet produit : clarté du texte en homorythmie, richesse et mouvement en contrepoint.
+
 ## Exemple guidé
 
 Extrait : voix de femme soliste, orchestre de cordes, mineur, tempo lent, ornements, clavecin.

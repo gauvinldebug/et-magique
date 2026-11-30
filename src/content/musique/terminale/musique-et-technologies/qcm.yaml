@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Un studio dans l'ordinateur.
   revoir: cours
+- question: Une guitare électrique a besoin…
+  choix:
+  - d'un amplificateur
+  - d'une caisse de résonance
+  - d'un archet
+  - d'une anche
+  bonne: 0
+  explication: Les micros captent la vibration des cordes.
+  revoir: cours
+- question: Réutiliser un extrait enregistré demande…
+  choix:
+  - aucune autorisation
+  - de le jouer en direct
+  - de changer de tempo
+  - l'autorisation des ayants droit
+  bonne: 3
+  explication: Le sample est soumis au droit d'auteur.
+  revoir: cours

@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Il faut accrocher tout de suite : le mode de diffusion modifie la forme.</mark>'
+- titre: Le magnétophone
+  difficulte: 2
+  type: application
+  enonce: |
+    En quoi l'enregistrement sur bande magnétique a-t-il changé le travail des musiciens ?
+  indice: On peut couper et recoller.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>On peut monter des prises, superposer des pistes, manipuler le son (ralentir, inverser) : le studio devient un instrument.</mark>'
+- titre: Acoustique ou électrique
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelle différence entre une guitare acoustique et une guitare électrique ?
+  indice: Où est amplifié le son ?
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'acoustique amplifie le son par sa caisse de résonance ; l'électrique capte la vibration des cordes avec des micros et l'envoie à un amplificateur, qui peut le transformer (effets).</mark>
+- titre: Le sample
+  difficulte: 3
+  type: bac
+  enonce: |
+    Un morceau de rap réutilise un extrait d'une chanson soul des années 1970. Quels enjeux artistiques et juridiques ?
+  indice: Création et droits d'auteur.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Artistiquement, le sample crée un dialogue entre deux époques ; juridiquement, il faut l'autorisation des ayants droit.</mark>

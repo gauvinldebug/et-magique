@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Cordes frappées.
   revoir: cours
+- question: La voix de femme la plus aiguë est…
+  choix:
+  - ténor
+  - basse
+  - soprano
+  - alto
+  bonne: 2
+  explication: Soprano, puis alto.
+  revoir: cours
+- question: Dans une flûte traversière, ce qui vibre est…
+  choix:
+  - une peau
+  - l'air
+  - une anche
+  - une corde
+  bonne: 1
+  explication: Le souffle sur le biseau.
+  revoir: cours

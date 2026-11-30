@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Changer de maison.
   revoir: cours
+- question: L'accord de sol majeur est formé de…
+  choix:
+  - sol, do, mi
+  - sol, la, si
+  - sol, si, ré
+  - sol, si bémol, ré
+  bonne: 2
+  explication: Fondamentale, tierce majeure, quinte.
+  revoir: cours
+- question: Une demi-cadence s'arrête sur…
+  choix:
+  - un silence
+  - la dominante
+  - la tonique
+  - la sous-dominante
+  bonne: 1
+  explication: Effet de suspension.
+  revoir: cours

@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Mélodie disjointe.</mark>
+- titre: La gamme de do
+  difficulte: 1
+  type: application
+  enonce: |
+    Écrire les notes de la gamme de do majeur, de do à do.
+  indice: Sans altération.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Do, ré, mi, fa, sol, la, si, do.</mark>
+- titre: Majeur ou mineur
+  difficulte: 2
+  type: application
+  enonce: |
+    Quel caractère associe-t-on souvent au mode majeur ? au mode mineur ? Pourquoi faut-il rester prudent ?
+  indice: C'est une tendance, pas une règle.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Majeur : lumineux, joyeux ; mineur : plus sombre ou mélancolique. Mais le tempo, le rythme et le timbre changent beaucoup l''effet.</mark>'
+- titre: Conjoint ou disjoint
+  difficulte: 2
+  type: application
+  enonce: |
+    Une mélodie avance par notes voisines (do, ré, mi, ré). Une autre saute (do, sol, mi, do aigu). Comment qualifier chacune ?
+  indice: 'Conjoint : par degrés voisins.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La première est conjointe, la seconde disjointe.</mark>

@@ -54,6 +54,21 @@ On entend la **basse continue**, le clavecin, des ornements et un rythme moteur 
 
 Les compositeurs cassent les règles : couleurs sonores de Debussy, rythmes violents de Stravinsky (*Le Sacre du printemps*, 1913), musique électronique. En parallèle naissent le **jazz**, le **rock**, puis le rap et l'électro, qui forment les musiques actuelles.
 
+
+## 5. Des repères pour situer une œuvre
+
+Pour reconnaître une période à l'écoute, on cherche des indices :
+
+| Indice | Période probable |
+|---|---|
+| Une seule voix, sans instrument, en latin | Moyen Âge (chant grégorien) |
+| Clavecin, basse continue, ornements | Baroque (1600-1750) |
+| Orchestre équilibré, phrases régulières, clarté | Classique (1750-1820) |
+| Grand orchestre, contrastes forts, émotions intenses | Romantique (XIXe siècle) |
+| Dissonances, sons nouveaux, instruments électroniques | XXe siècle et après |
+
+Ces repères aident à formuler une **hypothèse**, toujours justifiée par ce qu'on entend.
+
 ## Exemple guidé
 
 Un extrait fait entendre un clavecin, un violoncelle qui joue sans s'arrêter et des violons très ornés. Période ?

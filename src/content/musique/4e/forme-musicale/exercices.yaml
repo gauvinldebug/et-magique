@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Thème et variations : A A1 A2 A3.</mark>'
+- titre: Repérer un rondo
+  difficulte: 2
+  type: application
+  enonce: |
+    Un morceau suit le plan A B A C A D A. Quelle est sa forme ? Comment s'appellent A et les autres parties ?
+  indice: Ce qui revient, ce qui change.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Un rondo : A est le refrain, B, C et D sont les couplets.</mark>'
+- titre: Le pont
+  difficulte: 2
+  type: application
+  enonce: |
+    Dans une chanson, à quoi sert le pont ?
+  indice: Il arrive souvent vers les deux tiers.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il apporte une rupture (mélodie, harmonie ou ambiance différente) avant le retour du refrain, pour relancer l'écoute.</mark>
+- titre: Inventer une variation
+  difficulte: 3
+  type: methode
+  enonce: |
+    Comment varier le thème « Au clair de la lune » sans le rendre méconnaissable ? Donner trois procédés.
+  indice: Changer un paramètre à la fois.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Changer le rythme (plus rapide, pointé), le mode (en mineur), l'accompagnement ou l'instrument, ou ajouter des ornements.</mark>

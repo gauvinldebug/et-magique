@@ -52,6 +52,17 @@ Si un personnage allume une radio, la musique est **intradiégétique**. Si un o
 
 Parfois, la musique contredit volontairement l'image : une chanson joyeuse sur une scène violente. Ce décalage crée un malaise et pousse le spectateur à réfléchir.
 
+
+## 5. Le son du film : musique, bruitages, voix
+
+La bande-son d'un film mélange trois éléments :
+
+- les **dialogues** et les voix ;
+- les **bruitages** et ambiances sonores (pas, vent, circulation), souvent recréés en studio par des bruiteurs ;
+- la **musique**.
+
+Le mixage dose ces éléments. Parfois, la musique disparaît pour laisser place au **silence** ou à un seul bruit : ce contraste rend un moment plus fort. À l'inverse, une musique très présente peut couvrir les dialogues pour exprimer le trouble d'un personnage.
+
 ## Exemple guidé
 
 Une scène montre un couloir vide ; on entend des violons aigus tenus, très doux, puis un coup sourd. Quel est le rôle de la musique ?

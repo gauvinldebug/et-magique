@@ -52,6 +52,17 @@ En France, Pierre Schaeffer invente la **musique concrète** en 1948 à partir d
 
 Avec la **MAO**, un ordinateur remplace un studio entier : pistes, instruments virtuels, effets. Le **streaming** change l'écoute (des millions de titres disponibles) et la création (introductions courtes, morceaux pensés pour les playlists).
 
+
+## 5. Quelques repères
+
+- **1877** : Thomas Edison invente le phonographe, qui enregistre et restitue le son.
+- **Années 1930-1950** : apparition de la guitare électrique et du magnétophone à bande.
+- **1948** : Pierre Schaeffer invente la **musique concrète**, faite de sons enregistrés et transformés.
+- **Années 1980** : l'interface MIDI relie synthétiseurs et ordinateurs ; le CD diffuse le son numérique.
+- **Années 2000-2010** : MP3, puis **streaming**, qui devient le principal mode d'écoute.
+
+Chaque invention change à la fois la façon de **créer**, de **diffuser** et d'**écouter** la musique.
+
 ## Exemple guidé
 
 Un morceau de rap utilise une boucle de quatre secondes tirée d'un vieux disque de soul. Quelles technologies ?

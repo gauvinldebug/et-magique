@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Le son porte le message.
   revoir: cours
+- question: Un refrain court dans une chanson engagée sert à…
+  choix:
+  - cacher le message
+  - changer de tonalité
+  - être repris par tous
+  - raccourcir la chanson
+  bonne: 2
+  explication: Il devient un slogan.
+  revoir: cours
+- question: Un hymne national…
+  choix:
+  - est une chanson d'amour
+  - symbolise un pays
+  - est toujours instrumental
+  - change à chaque élection
+  bonne: 1
+  explication: Il rassemble la nation.
+  revoir: cours

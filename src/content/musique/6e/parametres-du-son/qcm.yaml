@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Intensité qui monte.
   revoir: cours
+- question: Piano, en musique, signifie…
+  choix:
+  - doux
+  - fort
+  - rapide
+  - lent
+  bonne: 0
+  explication: Une nuance douce.
+  revoir: cours
+- question: La hauteur d'un son distingue…
+  choix:
+  - le fort et le doux
+  - le long et le court
+  - deux instruments
+  - le grave et l'aigu
+  bonne: 3
+  explication: C'est la fréquence.
+  revoir: cours

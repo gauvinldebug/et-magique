@@ -54,6 +54,18 @@ La voix est un instrument : l'air venu des poumons fait vibrer les cordes vocale
 
 L'**orchestre symphonique** réunit les quatre familles, avec les cordes devant et les percussions au fond.
 
+
+## 5. L'orchestre symphonique
+
+Un orchestre symphonique réunit souvent plus de soixante musiciens, rangés par familles devant le chef :
+
+- **les cordes** (violons, altos, violoncelles, contrebasses), au premier rang : c'est la famille la plus nombreuse ;
+- **les bois** (flûtes, hautbois, clarinettes, bassons), au centre ;
+- **les cuivres** (cors, trompettes, trombones, tuba), derrière ;
+- **les percussions** (timbales, grosse caisse, cymbales…), au fond.
+
+Les instruments les plus sonores sont placés au fond pour ne pas couvrir les autres. Le **chef d'orchestre** donne le tempo, les départs et les nuances.
+
 ## Exemple guidé
 
 Classe la clarinette.
