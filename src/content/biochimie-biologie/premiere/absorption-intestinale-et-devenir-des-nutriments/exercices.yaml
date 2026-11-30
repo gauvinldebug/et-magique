@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Seuls les nutriments hydrosolubles empruntent la veine porte ; les lipides contournent le foie.</mark>
+- titre: Surface d'absorption
+  difficulte: 3
+  type: bac
+  enonce: |
+    Plis, villosités et microvillosités multiplient la surface de l'intestin grêle. Explique l'intérêt de cette organisation.
+  indice: Surface d'échange.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Plus la surface est grande, plus la quantité de nutriments absorbée par unité de temps est importante ; la paroi fine et la forte irrigation complètent cette efficacité.</mark>

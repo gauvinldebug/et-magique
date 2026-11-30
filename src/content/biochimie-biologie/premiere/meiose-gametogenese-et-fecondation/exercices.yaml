@@ -59,3 +59,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La réduction a lieu en méiose I ; la méiose II garde 23 chromosomes.</mark>
+- titre: Non-disjonction
+  difficulte: 3
+  type: bac
+  enonce: |
+    Expliquer comment une erreur de méiose peut conduire à une trisomie 21.
+  indice: Chromosomes qui ne se séparent pas.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Si les deux chromosomes 21 ne se séparent pas lors de la méiose, un gamète en reçoit deux ; après fécondation, la cellule-œuf en a trois.</mark>

@@ -53,3 +53,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>L'amidon est d'abord hydrolysé en glucose ; c'est le glucose, nutriment, qui est absorbé.</mark>
+- titre: Apport en protéines
+  difficulte: 2
+  type: application
+  enonce: |
+    Le besoin en protéines d'un adolescent est d'environ 0,9 g par kg et par jour. Quel est le besoin d'un élève de 60 kg ? Combien d'œufs (6 g de protéines chacun) faudrait-il pour le couvrir à eux seuls ?
+  indice: Multiplication puis division.
+  etapes:
+  - type: calcul
+    titre: Besoin
+    texte: 0,9 × 60 = 54 g.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>54 g, soit 9 œufs : d''où l''intérêt de varier les sources.</mark>'

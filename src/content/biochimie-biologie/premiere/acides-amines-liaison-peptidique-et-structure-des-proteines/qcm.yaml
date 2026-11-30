@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Liaisons faibles rompues.
   revoir: cours
+- question: La structure primaire d'une protéine est…
+  choix:
+  - son repliement en 3D
+  - l'association de plusieurs chaînes
+  - sa masse
+  - la séquence de ses acides aminés
+  bonne: 3
+  explication: Elle est codée par le gène.
+  revoir: cours

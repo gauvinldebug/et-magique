@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Moins d''ADH, moins d''aquaporines, donc moins d''eau réabsorbée : la diurèse augmente.</mark>'
+- titre: Déshydratation
+  difficulte: 2
+  type: application
+  enonce: |
+    Après une forte transpiration, comment évoluent la sécrétion d'ADH et le volume d'urine ?
+  indice: Économiser l'eau.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''osmolarité du plasma augmente, l''ADH est sécrétée davantage, les aquaporines s''insèrent dans les tubes collecteurs : l''urine est moins abondante et plus concentrée.</mark>'

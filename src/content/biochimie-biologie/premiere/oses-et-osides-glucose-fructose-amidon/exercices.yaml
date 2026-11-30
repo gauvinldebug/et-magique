@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>C''est un pentose : le ribose dont le carbone 2 porte un H à la place du –OH.</mark>'
+- titre: Hydrolyse du saccharose
+  difficulte: 2
+  type: application
+  enonce: |
+    Écris l'hydrolyse du saccharose et nomme les produits.
+  indice: Diholoside.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Saccharose + eau → glucose + fructose.</mark>

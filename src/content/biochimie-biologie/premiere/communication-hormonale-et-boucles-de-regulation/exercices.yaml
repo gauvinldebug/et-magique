@@ -50,3 +50,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Elle atteint toutes les cellules, mais seules celles qui portent son récepteur répondent.</mark>
+- titre: Hormone ou neurotransmetteur
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne deux différences entre communication hormonale et communication nerveuse.
+  indice: Vitesse, voie.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'hormone voyage par le sang et agit plus lentement mais durablement sur des cibles éloignées ; le message nerveux passe par les neurones, rapide et localisé.</mark>

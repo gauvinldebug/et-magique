@@ -50,3 +50,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La LH stimule la sécrétion de testostérone ; c'est la testostérone avec la FSH qui permet la spermatogenèse.</mark>
+- titre: Spermatogenèse
+  difficulte: 2
+  type: application
+  enonce: |
+    Où se déroule la spermatogenèse et quelles cellules la soutiennent ?
+  indice: Tubes séminifères.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Dans les tubes séminifères des testicules, soutenue par les cellules de Sertoli (les cellules de Leydig produisent la testostérone).</mark>

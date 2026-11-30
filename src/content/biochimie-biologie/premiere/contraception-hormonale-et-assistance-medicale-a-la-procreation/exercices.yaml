@@ -62,3 +62,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La pilule bloque l'ovulation et épaissit la glaire ; les saignements à l'arrêt ne sont pas de vraies règles.</mark>
+- titre: Implant
+  difficulte: 2
+  type: application
+  enonce: |
+    Un implant contraceptif libère un progestatif en continu. Donne deux de ses effets.
+  indice: Glaire, ovulation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il épaissit la glaire cervicale, qui bloque les spermatozoïdes, et freine l'ovulation.</mark>

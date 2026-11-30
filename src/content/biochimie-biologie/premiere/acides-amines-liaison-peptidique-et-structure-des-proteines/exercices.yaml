@@ -50,3 +50,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>L''enzyme est dénaturée : sa séquence est intacte, mais elle a perdu sa forme et donc sa fonction.</mark>'
+- titre: Niveaux de structure
+  difficulte: 2
+  type: application
+  enonce: |
+    Associe : enchaînement des acides aminés ; hélice α ; repliement 3D d'une chaîne ; association de plusieurs chaînes.
+  indice: Primaire à quaternaire.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Primaire, secondaire, tertiaire, quaternaire.</mark>

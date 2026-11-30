@@ -50,3 +50,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>46 chromosomes à deux chromatides, soit 92 chromatides.</mark>
+- titre: Durée du cycle
+  difficulte: 2
+  type: application
+  enonce: |
+    Dans une culture, 5 % des cellules sont en mitose. Le cycle dure 24 h. Estime la durée de la mitose.
+  indice: Proportion de temps.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,05 × 24 = 1,2 h, soit environ 1 h 12 min.</mark>

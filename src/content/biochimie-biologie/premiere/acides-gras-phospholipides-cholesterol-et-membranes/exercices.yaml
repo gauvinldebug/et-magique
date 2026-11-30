@@ -50,3 +50,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Depuis le COOH, la double liaison commence au carbone 9 : C18:1 Δ9.</mark>'
+- titre: Fluidité membranaire
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi une membrane riche en acides gras insaturés est-elle plus fluide ?
+  indice: Coudes des doubles liaisons.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les doubles liaisons cis créent des coudes qui empêchent les chaînes de s''empiler serré : les molécules bougent plus librement.</mark>'

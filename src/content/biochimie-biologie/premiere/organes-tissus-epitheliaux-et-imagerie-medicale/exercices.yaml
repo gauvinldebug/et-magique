@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le glucose n'entre dans le milieu intérieur qu'après avoir traversé les entérocytes.</mark>
+- titre: Types de tissus
+  difficulte: 2
+  type: application
+  enonce: |
+    Cite les quatre grands types de tissus et un exemple de chacun.
+  indice: Épithélial, conjonctif, musculaire, nerveux.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Épithélial : revêtement de l''intestin. Conjonctif : os ou sang. Musculaire : myocarde. Nerveux : moelle épinière.</mark>'

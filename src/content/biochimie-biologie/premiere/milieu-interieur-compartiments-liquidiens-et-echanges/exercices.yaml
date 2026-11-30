@@ -50,3 +50,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>C''est une diffusion facilitée : transporteur, mais pas d''énergie, sens du gradient.</mark>'
+- titre: Solutions et globules rouges
+  difficulte: 2
+  type: application
+  enonce: |
+    Que devient un globule rouge placé dans de l'eau pure ? Dans une solution très salée ?
+  indice: Osmose.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Dans l'eau pure, l'eau entre et il éclate (hémolyse) ; dans une solution très salée, l'eau sort et il se ratatine.</mark>

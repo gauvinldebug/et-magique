@@ -50,3 +50,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Faux : plus un fragment est riche en C≡G, plus sa température de dénaturation est élevée.</mark>'
+- titre: Composition en bases
+  difficulte: 2
+  type: application
+  enonce: |
+    Un ADN contient 30 % d'adénine. Calcule les pourcentages des autres bases.
+  indice: A = T et C = G.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>T : 30 %, C : 20 %, G : 20 %.</mark>'
