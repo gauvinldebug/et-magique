@@ -49,3 +49,16 @@ exercices:
   - type: conc
     titre: L'effet
     texte: '<mark>Freinés, ils ne déclenchent pas d''ovulation : sans ovocyte, pas de fécondation</mark>.'
+- titre: Le préservatif
+  difficulte: 2
+  type: methode
+  enonce: |
+    Parmi pilule, préservatif et implant, lequel protège à la fois d'une grossesse et des infections sexuellement transmissibles ?
+  indice: Contraception hormonale ou barrière ?
+  etapes:
+  - type: calcul
+    titre: Mode d'action
+    texte: Pilule et implant agissent par les hormones ; le préservatif fait barrière.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Seul le préservatif protège aussi des IST.</mark>

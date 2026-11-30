@@ -49,3 +49,16 @@ exercices:
   - type: conc
     titre: L'effet
     texte: <mark>Les résidus de luzerne enrichissent le sol en azote</mark>, que le blé utilise l'année suivante.
+- titre: Le bilan d'azote
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une parcelle de blé exporte 180 kg d'azote par hectare à la récolte. Le sol en fournit 60 kg/ha. Combien faut-il apporter d'engrais ? Que devient un excès ?
+  indice: Bilan entrées-sorties.
+  etapes:
+  - type: calcul
+    titre: Apport
+    texte: $180 - 60 = 120$ kg/ha.
+  - type: conc
+    titre: Réponse
+    texte: <mark>120 kg d'azote par hectare ; un excès est lessivé vers les nappes et les rivières (nitrates, eutrophisation).</mark>

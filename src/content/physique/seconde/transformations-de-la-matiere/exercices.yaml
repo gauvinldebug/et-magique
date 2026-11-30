@@ -69,3 +69,16 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>X est un électron, $Z = 54$, et la fission libère 2 neutrons</mark>, qui peuvent provoquer d'autres fissions.
+  - titre: Physique, chimique ou nucléaire ?
+    difficulte: 2
+    type: methode
+    enonce: |
+      Classer : l'eau qui gèle ; le fer qui rouille ; l'uranium 235 qui se fissionne dans un réacteur.
+    indice: 'Qu''est-ce qui change : l''état, les molécules, ou les noyaux ?'
+    etapes:
+    - type: calcul
+      titre: Classement
+      texte: 'Gel : physique. Rouille : chimique. Fission : nucléaire.'
+    - type: conc
+      titre: Réponse
+      texte: <mark>Physique, chimique, nucléaire.</mark>

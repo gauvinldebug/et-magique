@@ -69,3 +69,16 @@ exercices:
       - type: conc
         titre: La bouteille rigide
         texte: Le volume ne change pas, le nombre de molécules non plus, et la température est supposée constante. <mark>Les chocs sur les parois intérieures sont les mêmes, la pression de l'air intérieur ne change pas</mark>. Seule la paroi subit l'écart.
+  - titre: La loi de Mariotte
+    difficulte: 3
+    type: bac
+    enonce: |
+      Une seringue fermée contient 60 mL d'air à 1,0 bar. On pousse le piston jusqu'à 40 mL à température constante. Quelle est la nouvelle pression ?
+    indice: $P \times V$ reste constant.
+    etapes:
+    - type: calcul
+      titre: Calcul
+      texte: $P_2 = \frac{1{,}0 \times 60}{40} = 1{,}5$ bar.
+    - type: conc
+      titre: Réponse
+      texte: <mark>1,5 bar.</mark>

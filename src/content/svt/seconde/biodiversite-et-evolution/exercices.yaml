@@ -49,3 +49,16 @@ exercices:
   - type: conc
     titre: La petite population
     texte: '<mark>Dans une population de 10 individus, le hasard pèse beaucoup</mark> : un allèle peut disparaître en quelques générations.'
+- titre: La dérive génétique
+  difficulte: 3
+  type: bac
+  enonce: |
+    Dans une petite population de 10 individus, un allèle présent chez 2 individus disparaît en quelques générations, sans avantage ni désavantage. Comment l'expliquer ?
+  indice: Le hasard de la reproduction.
+  etapes:
+  - type: calcul
+    titre: Mécanisme
+    texte: Dans une petite population, le hasard de la transmission des allèles a un effet fort.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>C''est la dérive génétique : un allèle peut disparaître par hasard.</mark>'

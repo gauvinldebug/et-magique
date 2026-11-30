@@ -66,3 +66,16 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>La lampe contient du mercure</mark>. Toutes les raies sont entre 400 et 800 nm, donc visibles ; la raie à 405 nm est un violet très proche de l'ultraviolet.
+  - titre: La réfraction
+    difficulte: 3
+    type: bac
+    enonce: |
+      Un rayon passe de l'air ($n = 1{,}00$) au verre ($n = 1{,}50$) avec un angle d'incidence de 30°. Calculer l'angle de réfraction.
+    indice: 'Loi de Snell-Descartes : $n_1 \sin i_1 = n_2 \sin i_2$.'
+    etapes:
+    - type: calcul
+      titre: Sinus
+      texte: $\sin i_2 = \frac{1{,}00 \times \sin 30°}{1{,}50} = \frac{0{,}5}{1{,}5} \approx 0{,}333$.
+    - type: conc
+      titre: Réponse
+      texte: '<mark>$i_2 \approx 19{,}5°$ : le rayon se rapproche de la normale.</mark>'

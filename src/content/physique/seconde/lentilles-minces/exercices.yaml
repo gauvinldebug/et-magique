@@ -63,3 +63,16 @@ exercices:
       - type: conc
         titre: Objet proche
         texte: <mark>Le cristallin se bombe, sa distance focale diminue</mark>, et l'image revient sur la rétine. C'est l'accommodation.
+  - titre: L'image virtuelle
+    difficulte: 3
+    type: bac
+    enonce: |
+      Un objet est placé à 3 cm d'une loupe de distance focale 5 cm. Peut-on projeter l'image sur un écran ? Comment l'observe-t-on ?
+    indice: L'objet est entre la lentille et le foyer.
+    etapes:
+    - type: calcul
+      titre: Position
+      texte: L'objet est plus près que la distance focale.
+    - type: conc
+      titre: Réponse
+      texte: '<mark>L''image est virtuelle, droite et agrandie : on l''observe en regardant à travers la loupe, pas sur un écran.</mark>'

@@ -49,3 +49,19 @@ exercices:
   - type: conc
     titre: Le lien
     texte: '<mark>Le barrage retient ces sédiments : la plage n''est plus alimentée</mark>, alors que la mer continue de l''éroder. Elle recule.'
+- titre: Du granite au sable
+  difficulte: 3
+  type: bac
+  enonce: |
+    Expliquer comment un massif de granite peut donner du sable de quartz sur une plage.
+  indice: Altération, transport, sédimentation.
+  etapes:
+  - type: calcul
+    titre: Altération
+    texte: Les feldspaths et micas s'altèrent en argiles ; le quartz, très résistant, est libéré en grains.
+  - type: calcul
+    titre: Transport
+    texte: Les rivières transportent les grains jusqu'à la mer.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le sable est le résidu du granite, accumulé par sédimentation.</mark>

@@ -76,3 +76,19 @@ exercices:
       - type: conc
         titre: Comparaison
         texte: $F/P \approx 2 \times 10^{14}$. <mark>Le poids de l'électron est totalement négligeable</mark> devant la force électrique.
+  - titre: Le champ entre les plaques
+    difficulte: 3
+    type: bac
+    enonce: |
+      Deux plaques parallèles distantes de 2 cm sont soumises à une tension de 400 V. Calculer le champ électrique, puis la force sur un électron ($e = 1{,}6 \times 10^{-19}$ C).
+    indice: $E = U / d$, $F = eE$.
+    etapes:
+    - type: calcul
+      titre: Champ
+      texte: $E = 400 / 0{,}02 = 2 \times 10^4$ V/m.
+    - type: calcul
+      titre: Force
+      texte: $F = 1{,}6 \times 10^{-19} \times 2 \times 10^4 = 3{,}2 \times 10^{-15}$ N.
+    - type: conc
+      titre: Réponse
+      texte: <mark>$2 \times 10^4$ V/m et $3{,}2 \times 10^{-15}$ N, vers la plaque positive.</mark>

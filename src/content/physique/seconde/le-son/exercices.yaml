@@ -70,3 +70,19 @@ exercices:
       - type: conc
         titre: La distance
         texte: <mark>L'insecte est à environ 2 m</mark>, la moitié du trajet.
+  - titre: Le niveau sonore
+    difficulte: 3
+    type: bac
+    enonce: |
+      Un concert atteint 105 dB. Le seuil de danger est 85 dB. Pourquoi faut-il porter des bouchons ? Qu'est-ce qui change entre un son de 440 Hz et un son de 880 Hz ?
+    indice: Niveau sonore et fréquence.
+    etapes:
+    - type: calcul
+      titre: Danger
+      texte: '105 dB dépasse largement le seuil : risque de lésions irréversibles.'
+    - type: calcul
+      titre: Fréquence
+      texte: 880 Hz est plus aigu (l'octave supérieure).
+    - type: conc
+      titre: Réponse
+      texte: <mark>Se protéger au-delà de 85 dB ; doubler la fréquence rend le son plus aigu, pas plus fort.</mark>

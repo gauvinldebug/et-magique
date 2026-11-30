@@ -50,3 +50,16 @@ exercices:
   - type: conc
     titre: Forme et fonction
     texte: '<mark>Une grande surface permet d''absorber beaucoup de nutriments</mark> : la forme de la cellule est adaptée à sa fonction d''absorption.'
+- titre: La spécialisation
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une cellule de peau et un neurone d'une même personne ont le même ADN. Pourquoi sont-ils si différents ?
+  indice: Tous les gènes ne sont pas exprimés partout.
+  etapes:
+  - type: calcul
+    titre: Expression
+    texte: Chaque cellule n'exprime qu'une partie de ses gènes, selon son environnement.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Même ADN, mais des gènes exprimés différents : c''est la spécialisation cellulaire.</mark>'

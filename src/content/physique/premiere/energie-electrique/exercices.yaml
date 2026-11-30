@@ -71,3 +71,19 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>Rendement de 75 %, et un bobinage de 1,5 Ω</mark> qui chauffe le moteur.
+  - titre: Effet Joule dans un câble
+    difficulte: 3
+    type: bac
+    enonce: |
+      Un câble de résistance $0{,}5\ \Omega$ est parcouru par un courant de 10 A. Calculer la puissance perdue par effet Joule. Que devient-elle si l'intensité double ?
+    indice: $P = R I^2$.
+    etapes:
+    - type: calcul
+      titre: À 10 A
+      texte: $0{,}5 \times 10^2 = 50$ W.
+    - type: calcul
+      titre: À 20 A
+      texte: '$0{,}5 \times 20^2 = 200$ W : quatre fois plus.'
+    - type: conc
+      titre: Réponse
+      texte: '<mark>50 W, puis 200 W</mark> : c''est pourquoi on transporte l''électricité sous haute tension et faible intensité.'

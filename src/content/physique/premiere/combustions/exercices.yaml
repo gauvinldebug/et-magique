@@ -75,3 +75,19 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>Le signe est négatif, la réaction est exothermique</mark>. Heureusement pour la cuisinière.
+  - titre: Le CO₂ d'un trajet
+    difficulte: 3
+    type: bac
+    enonce: |
+      La combustion d'un litre d'essence libère environ 2,3 kg de $\mathrm{CO_2}$. Une voiture consomme 6 L aux 100 km. Quelle masse de $\mathrm{CO_2}$ pour un trajet de 250 km ?
+    indice: Calcule d'abord le volume d'essence.
+    etapes:
+    - type: calcul
+      titre: Essence
+      texte: $6 \times 2{,}5 = 15$ L.
+    - type: calcul
+      titre: CO₂
+      texte: $15 \times 2{,}3 = 34{,}5$ kg.
+    - type: conc
+      titre: Réponse
+      texte: <mark>Environ 35 kg de $\mathrm{CO_2}$.</mark>

@@ -72,3 +72,19 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>Environ 105 g/L, soit près de 6 morceaux de sucre par canette</mark>.
+  - titre: Préparer une solution
+    difficulte: 3
+    type: bac
+    enonce: |
+      On veut préparer 250 mL d'une solution de glucose à 20 g/L. Quelle masse de glucose peser ? Décrire le protocole.
+    indice: $m = C_m \times V$.
+    etapes:
+    - type: calcul
+      titre: Masse
+      texte: $m = 20 \times 0{,}250 = 5{,}0$ g.
+    - type: methode
+      titre: Protocole
+      texte: Peser 5,0 g, les introduire dans une fiole jaugée de 250 mL, dissoudre dans un peu d'eau, compléter jusqu'au trait de jauge, boucher et agiter.
+    - type: conc
+      titre: Réponse
+      texte: <mark>5,0 g de glucose, dans une fiole jaugée de 250 mL.</mark>

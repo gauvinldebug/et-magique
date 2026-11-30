@@ -70,3 +70,19 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>Au-delà de 300 minutes par mois, le forfait 2 est plus avantageux</mark>.
+  - titre: Le modèle exponentiel ou affine
+    difficulte: 3
+    type: bac
+    enonce: |
+      Une population passe de 1 000 à 1 100 en un an, puis à 1 210 l'année suivante. Le modèle est-il affine ou exponentiel ? Prévoir la population l'année d'après.
+    indice: Compare les différences et les quotients.
+    etapes:
+    - type: calcul
+      titre: Différences
+      texte: '100 puis 110 : pas constantes, donc pas affine.'
+    - type: calcul
+      titre: Quotients
+      texte: '$1\,100 / 1\,000 = 1{,}1$ et $1\,210 / 1\,100 = 1{,}1$ : constants.'
+    - type: conc
+      titre: Réponse
+      texte: '<mark>Modèle exponentiel de coefficient 1,1 ; prévision : $1\,210 \times 1{,}1 = 1\,331$.</mark>'

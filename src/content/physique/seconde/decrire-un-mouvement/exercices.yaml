@@ -69,3 +69,19 @@ exercices:
       - type: conc
         titre: Résultat
         texte: <mark>$v \approx 3{,}1 \times 10^{3}\ \mathrm{m \cdot s^{-1}}$, environ 11 000 km/h</mark>, alors qu'il paraît immobile vu du sol.
+  - titre: Le vecteur vitesse
+    difficulte: 3
+    type: bac
+    enonce: |
+      Sur une chronophotographie prise toutes les 0,04 s, un palet parcourt 1,2 cm entre deux positions, à l'échelle 1 cm pour 10 cm réels. Calculer sa vitesse et décrire le vecteur vitesse si le mouvement est rectiligne.
+    indice: Convertis la distance réelle.
+    etapes:
+    - type: calcul
+      titre: Distance réelle
+      texte: $1{,}2 \times 10 = 12$ cm $= 0{,}12$ m.
+    - type: calcul
+      titre: Vitesse
+      texte: $0{,}12 / 0{,}04 = 3$ m/s.
+    - type: conc
+      titre: Réponse
+      texte: <mark>3 m/s ; le vecteur vitesse suit la trajectoire, dans le sens du mouvement.</mark>

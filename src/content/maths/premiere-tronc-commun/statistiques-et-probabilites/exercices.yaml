@@ -72,3 +72,16 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>Seulement 39 % environ des tests positifs correspondent à un malade</mark>, car la maladie est rare.
+  - titre: Indépendance
+    difficulte: 3
+    type: bac
+    enonce: |
+      Dans un lycée, 40 % des élèves font du sport, 30 % jouent d'un instrument et 12 % font les deux. Les événements « sport » et « instrument » sont-ils indépendants ?
+    indice: Compare $P(S \cap I)$ et $P(S) \times P(I)$.
+    etapes:
+    - type: calcul
+      titre: Produit
+      texte: $0{,}4 \times 0{,}3 = 0{,}12$.
+    - type: conc
+      titre: Réponse
+      texte: '<mark>$P(S \cap I) = 0{,}12 = P(S) \times P(I)$ : ils sont indépendants.</mark>'
