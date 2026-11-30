@@ -52,6 +52,21 @@ Colonnes, frontons et coupoles reviennent sans cesse : le Panthéon de Paris s'i
 
 Les mythes antiques nourrissent la peinture (la *Naissance de Vénus* de Botticelli), le théâtre (*Antigone* de Jean Anouilh, 1944), le cinéma et les jeux vidéo. Chaque reprise transforme le mythe : l'*Antigone* d'Anouilh, jouée sous l'Occupation, pose la question de la résistance au pouvoir.
 
+## 5. Les mots latins dans les sciences et le droit
+
+Le latin reste une langue de travail dans plusieurs domaines :
+
+- en **biologie**, chaque espèce porte un nom en latin à deux mots (nomenclature de Linné, XVIIIe siècle) : *Homo sapiens*, *Canis lupus* (le loup), *Quercus robur* (le chêne pédonculé). Ce nom est le même dans toutes les langues ;
+- en **médecine** et **anatomie** : *cortex*, *sternum*, *in vitro* (« dans le verre »), *post mortem* ;
+- en **droit** : *habeas corpus* (« que tu aies le corps »), *de facto* (« de fait »), *de jure* (« de droit »), *nul n'est censé ignorer la loi* traduit *nemo censetur ignorare legem* ;
+- dans les **devises** : *Fluctuat nec mergitur* (« Il est battu par les flots mais ne sombre pas »), devise de Paris ; *E pluribus unum* (« De plusieurs, un seul ») sur les pièces américaines.
+
+## 6. Le calendrier et le temps
+
+Notre calendrier est romain. **Jules César** l'a réformé en 46 av. J.-C. (calendrier julien), avec des années de 365 jours et une année bissextile tous les quatre ans. Le pape Grégoire XIII l'a corrigé en 1582 (calendrier grégorien).
+
+Les noms des mois en gardent la trace : janvier vient de Janus, dieu des commencements ; mars de Mars ; juillet de Jules César ; août d'Auguste. Septembre à décembre gardent les numéros 7 à 10 d'un ancien calendrier qui commençait en mars.
+
 ## Exemple guidé
 
 Explique l'étymologie de « bibliothèque ».

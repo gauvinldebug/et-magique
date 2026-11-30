@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Accusatif.
   revoir: cours
+- question: 'Dans l''énoncé *rosa, ae, f.*, le « ae » est :'
+  choix:
+  - le datif
+  - le vocatif
+  - la terminaison du génitif
+  - le pluriel
+  bonne: 2
+  explication: Le génitif indique la déclinaison.
+  revoir: cours
+- question: 'L''asyndète est :'
+  choix:
+  - une comparaison
+  - l'absence de mots de liaison entre des termes
+  - la répétition d'un mot en début de phrase
+  - une question rhétorique
+  bonne: 1
+  explication: Veni, vidi, vici.
+  revoir: cours

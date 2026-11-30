@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Le nageur nage.
   revoir: cours
+- question: 'Un « 30-30 » est :'
+  choix:
+  - un fractionné alternant 30 s d'effort et 30 s de récupération
+  - une course de 30 km
+  - 30 minutes d'étirements
+  - un test de souplesse
+  bonne: 0
+  explication: Il améliore la VMA.
+  revoir: cours
+- question: 'La vitesse se travaille surtout par :'
+  choix:
+  - de longues courses lentes
+  - des étirements
+  - un jeûne
+  - des sprints courts avec une récupération complète
+  bonne: 3
+  explication: La qualité du sprint exige d'être reposé.
+  revoir: cours

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Intense, moins de deux minutes.
   revoir: cours
+- question: 'La VMA est :'
+  choix:
+  - la vitesse de course à laquelle la consommation d'oxygène est maximale
+  - la fréquence cardiaque de repos
+  - la vitesse maximale en sprint
+  - le temps de récupération
+  bonne: 0
+  explication: On l'estime par un test progressif.
+  revoir: cours
+- question: 'Les fibres musculaires lentes :'
+  choix:
+  - se contractent très vite et s'épuisent vite
+  - n'existent que chez les sprinteurs
+  - ne contiennent pas de mitochondries
+  - se fatiguent peu et utilisent surtout la filière aérobie
+  bonne: 3
+  explication: Elles dominent chez les coureurs de fond.
+  revoir: cours

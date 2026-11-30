@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Échanges utiles.
   revoir: cours
+- question: 'L''horizon A d''un sol est :'
+  choix:
+  - la litière de feuilles
+  - une couche d'argile pure
+  - sombre et riche en humus
+  - la roche-mère
+  bonne: 2
+  explication: C'est l'horizon le plus vivant.
+  revoir: cours
+- question: 'Un sol calcaire réagit à l''acide chlorhydrique dilué :'
+  choix:
+  - sans aucune réaction
+  - par une effervescence
+  - en changeant de couleur en bleu
+  - en devenant liquide
+  bonne: 1
+  explication: Le calcaire libère du CO₂.
+  revoir: cours

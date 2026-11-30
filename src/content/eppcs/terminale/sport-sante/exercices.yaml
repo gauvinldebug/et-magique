@@ -23,3 +23,51 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Santé et éthique.</mark>
+- titre: Calculer un IMC
+  difficulte: 2
+  type: methode
+  enonce: |
+    Un adulte mesure 1,75 m et pèse 70 kg. Calcule son IMC et interprète.
+  indice: Masse / taille².
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: IMC = 70 / 1,75² = 70 / 3,06 ≈ 22,9.
+  - type: methode
+    titre: Interprétation
+    texte: 'Entre 18,5 et 25 : corpulence normale.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>IMC ≈ 22,9, corpulence normale.</mark>
+- titre: Les limites de l'IMC
+  difficulte: 3
+  type: piege
+  enonce: |
+    Un rugbyman de 1,80 m pèse 100 kg. Son IMC vaut environ 30,9. Est-il en obésité ?
+  indice: Muscle et graisse.
+  etapes:
+  - type: methode
+    titre: Limite
+    texte: L'IMC ne distingue pas la masse musculaire de la masse grasse.
+  - type: methode
+    titre: Conclusion
+    texte: Un sportif très musclé peut avoir un IMC élevé sans excès de graisse ; il faut d'autres mesures (tour de taille, composition corporelle).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Pas forcément : l''IMC est trompeur chez les sportifs musclés.</mark>'
+- titre: Le sport sur ordonnance
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce que l'activité physique adaptée sur prescription médicale, et à qui s'adresse-t-elle ?
+  indice: Depuis 2016.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: Une activité physique prescrite par un médecin et encadrée par des professionnels formés.
+  - type: methode
+    titre: Public
+    texte: 'Des patients atteints de maladies chroniques : diabète, maladies cardiaques, cancers.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un outil de soin pour les malades chroniques.</mark>

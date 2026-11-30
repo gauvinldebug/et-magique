@@ -23,3 +23,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Réduire la charge et intégrer des jours de repos.</mark>
+- titre: Construire un 30-30
+  difficulte: 2
+  type: methode
+  enonce: |
+    Un élève a une VMA de 12 km/h. Quelle distance doit-il parcourir en 30 secondes à 100 % de sa VMA ?
+  indice: Convertir en m/s.
+  etapes:
+  - type: calcul
+    titre: Vitesse
+    texte: 12 km/h = 12 000 m / 3 600 s ≈ 3,33 m/s.
+  - type: calcul
+    titre: Distance
+    texte: 3,33 × 30 ≈ 100 m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 100 mètres en 30 secondes.</mark>
+- titre: Quelle qualité ?
+  difficulte: 1
+  type: application
+  enonce: |
+    Quelle qualité physique est surtout travaillée par : 6 sprints de 30 m avec 2 minutes de repos ; 40 minutes de course lente ; des pompes et des gainages ?
+  indice: Vitesse, endurance, force.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: 'Sprints : vitesse. Course lente : endurance. Pompes et gainage : force.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Vitesse, endurance, force.</mark>
+- titre: Fractionné tous les jours
+  difficulte: 3
+  type: piege
+  enonce: |
+    Un élève fait du fractionné intense tous les jours pour progresser plus vite. Que lui conseiller ?
+  indice: Récupération, surcompensation.
+  etapes:
+  - type: methode
+    titre: Problème
+    texte: 'Sans récupération, pas de surcompensation : la fatigue s''accumule, le risque de blessure augmente.'
+  - type: methode
+    titre: Conseil
+    texte: Une à deux séances de fractionné par semaine, entourées de séances faciles et de repos.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Réduire la fréquence et alterner avec la récupération.</mark>

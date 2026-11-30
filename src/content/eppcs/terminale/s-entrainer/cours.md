@@ -56,6 +56,22 @@ On fixe un **objectif** (une course dans dix semaines), on évalue son niveau de
 
 Le carnet d'entraînement note les séances, les sensations, la fréquence cardiaque, le sommeil. Une fatigue persistante, une baisse de performance ou des douleurs sont des signaux d'alerte : on réduit la charge.
 
+## 5. Les qualités physiques à développer
+
+On distingue plusieurs qualités physiques, qui demandent des méthodes différentes :
+
+- l'**endurance** : capacité à maintenir un effort longtemps. Elle se travaille par la course continue à intensité modérée et par le fractionné long ;
+- la **vitesse** : capacité à réaliser un mouvement le plus vite possible. On la travaille par des sprints courts avec une récupération complète ;
+- la **force** : capacité à vaincre une résistance. Elle se développe par la musculation (charges, poids du corps), avec un nombre de répétitions adapté à l'objectif ;
+- la **souplesse** : amplitude des mouvements. Étirements doux, réguliers, de préférence à distance des efforts intenses ;
+- la **coordination** : capacité à enchaîner des gestes précis. On la travaille par des exercices techniques répétés.
+
+## 6. Le fractionné
+
+Le **fractionné** (ou entraînement par intervalles) alterne des périodes d'effort intense et des périodes de récupération. Exemple : 10 fois 30 secondes à 100 % de VMA, séparées de 30 secondes de trottinement (« 30-30 »).
+
+Il permet de travailler longtemps à haute intensité, ce qui serait impossible en continu. Il améliore la VMA et la tolérance à l'effort. Mais il fatigue beaucoup : une ou deux séances par semaine suffisent, toujours après un échauffement complet.
+
 ## Exemple guidé
 
 Un élève veut améliorer son temps sur 3 km en huit semaines. Comment organiser sa semaine ?

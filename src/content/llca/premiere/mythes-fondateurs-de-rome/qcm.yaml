@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Valeur d'Énée.
   revoir: cours
+- question: 'Le dernier roi de Rome est :'
+  choix:
+  - Tarquin le Superbe
+  - Numa Pompilius
+  - Romulus
+  - Servius Tullius
+  bonne: 0
+  explication: Il est chassé en 509 av. J.-C.
+  revoir: cours
+- question: 'Un *exemplum* est :'
+  choix:
+  - un exercice de grammaire
+  - une loi
+  - une prière
+  - un récit qui sert de modèle moral
+  bonne: 3
+  explication: Les historiens romains en sont friands.
+  revoir: cours

@@ -23,3 +23,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Des facteurs sociaux, pas des limites physiques.</mark>
+- titre: Kathrine Switzer
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi la course de Kathrine Switzer au marathon de Boston en 1967 est-elle un symbole ?
+  indice: Interdiction.
+  etapes:
+  - type: methode
+    titre: Faits
+    texte: Le marathon était interdit aux femmes ; elle s'inscrit et court, un organisateur tente de l'arrêter.
+  - type: methode
+    titre: Portée
+    texte: Elle montre l'exclusion des femmes et ouvre la voie au marathon féminin, olympique en 1984.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un geste contre l'exclusion des femmes du sport.</mark>
+- titre: Naissance du paralympisme
+  difficulte: 2
+  type: application
+  enonce: |
+    Présente l'origine des Jeux paralympiques en trois dates.
+  indice: 1948, 1960.
+  etapes:
+  - type: methode
+    titre: Dates
+    texte: '1948 : compétitions de Ludwig Guttmann pour des vétérans blessés. 1960 : premiers Jeux paralympiques à Rome. Aujourd''hui : organisés après les Jeux olympiques, dans la même ville.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>De la rééducation des blessés de guerre à une compétition mondiale.</mark>
+- titre: Égalité à Paris 2024
+  difficulte: 3
+  type: application
+  enonce: |
+    Les Jeux de Paris 2024 ont réuni autant d'athlètes femmes que d'hommes. Cela signifie-t-il que l'égalité est atteinte dans le sport ?
+  indice: Autres indicateurs.
+  etapes:
+  - type: methode
+    titre: Progrès
+    texte: La parité des athlètes est une étape symbolique forte.
+  - type: methode
+    titre: Limites
+    texte: Écarts de salaires et de médiatisation, peu de femmes entraîneuses et dirigeantes, moins de pratique en club chez les adolescentes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un progrès réel, mais des inégalités persistent.</mark>

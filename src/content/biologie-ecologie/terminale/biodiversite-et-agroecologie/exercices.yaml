@@ -23,3 +23,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>La haie rend plusieurs services à la fois.</mark>
+- titre: Richesse ou abondance ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    Une parcelle A compte 3 espèces d'insectes avec 300 individus ; une parcelle B, 12 espèces avec 120 individus. Laquelle a la plus grande richesse spécifique ?
+  indice: Richesse = nombre d'espèces.
+  etapes:
+  - type: methode
+    titre: Comparaison
+    texte: 'A : 3 espèces ; B : 12 espèces.'
+  - type: methode
+    titre: Remarque
+    texte: A a plus d'individus, mais B est plus diversifiée.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La parcelle B.</mark>
+- titre: Les causes du déclin
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour chaque situation, identifie la cause de déclin : arrachage de haies ; frelon asiatique ; ruissellement de pesticides.
+  indice: Cinq grandes causes.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: 'Haies : destruction d''habitat. Frelon : espèce exotique envahissante. Pesticides : pollution.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Habitat, espèce envahissante, pollution.</mark>
+- titre: Trame verte
+  difficulte: 3
+  type: application
+  enonce: |
+    Pourquoi relier des bois isolés par des haies aide-t-il la biodiversité ?
+  indice: Fragmentation.
+  etapes:
+  - type: methode
+    titre: Problème
+    texte: 'Des populations isolées dans de petits bois s''affaiblissent : peu d''échanges, risque d''extinction locale.'
+  - type: methode
+    titre: Solution
+    texte: Les haies servent de corridors pour circuler, se nourrir et se reproduire.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elles reconnectent les habitats et réduisent la fragmentation.</mark>

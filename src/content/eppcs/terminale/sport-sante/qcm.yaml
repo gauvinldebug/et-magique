@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Mise à jour chaque année.
   revoir: cours
+- question: 'L''IMC se calcule par :'
+  choix:
+  - masse × taille
+  - masse / âge
+  - masse (kg) / taille (m)²
+  - taille / masse
+  bonne: 2
+  explication: 'Entre 18,5 et 25 : corpulence normale chez l''adulte.'
+  revoir: cours
+- question: 'Depuis 2016, un médecin peut prescrire :'
+  choix:
+  - une licence de club gratuite
+  - une activité physique adaptée
+  - des compléments dopants
+  - l'arrêt total du sport
+  bonne: 1
+  explication: Pour les patients atteints de maladies chroniques.
+  revoir: cours

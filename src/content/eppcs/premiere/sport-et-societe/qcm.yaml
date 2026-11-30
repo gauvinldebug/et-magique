@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Écoles anglaises.
   revoir: cours
+- question: 'Les premiers Jeux paralympiques ont eu lieu à :'
+  choix:
+  - Paris en 1924
+  - Londres en 2012
+  - Rome en 1960
+  - Athènes en 1896
+  bonne: 2
+  explication: Ils prolongent les compétitions de Guttmann.
+  revoir: cours
+- question: 'Le marathon féminin entre aux Jeux olympiques en :'
+  choix:
+  - '2024'
+  - '1984'
+  - '1900'
+  - '1948'
+  bonne: 1
+  explication: Jeux de Los Angeles.
+  revoir: cours

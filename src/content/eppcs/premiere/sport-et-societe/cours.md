@@ -52,6 +52,18 @@ La télévision transforme le sport en spectacle mondial : droits de diffusion, 
 
 Toutes les pratiques ne coûtent pas la même chose (football contre golf ou équitation). Les filles pratiquent encore moins en club que les garçons, surtout à l'adolescence. Le lieu de vie compte aussi : équipements plus rares dans certains territoires.
 
+## 5. Le sport et les femmes
+
+Les femmes ont longtemps été écartées du sport de compétition. Coubertin lui-même jugeait leur présence aux Jeux « inintéressante » et « inesthétique ». Elles entrent pourtant aux Jeux de Paris en 1900, dans quelques épreuves (tennis, golf). En 1967, Kathrine Switzer court le marathon de Boston, interdit aux femmes ; un organisateur tente de lui arracher son dossard. Le marathon féminin n'entre aux Jeux olympiques qu'en 1984.
+
+Les Jeux de Paris 2024 sont les premiers à avoir réuni autant d'athlètes femmes que d'hommes. Mais des inégalités demeurent : salaires et primes, place dans les médias, nombre de femmes entraîneuses ou dirigeantes de fédérations.
+
+## 6. Le sport, l'inclusion et le handicap
+
+Le **parasport** naît après la Seconde Guerre mondiale. Le médecin Ludwig Guttmann organise en 1948, en Angleterre, des compétitions pour des vétérans blessés à la moelle épinière. Les premiers **Jeux paralympiques** ont lieu à Rome en 1960. Aujourd'hui, ils se déroulent juste après les Jeux olympiques, dans la même ville.
+
+Le sport est aussi un outil d'**inclusion** : clubs de quartier, sport adapté, sport en prison ou à l'hôpital. Il crée du lien, mais seulement si l'accès est réel (équipements, coût, accompagnement).
+
 ## Exemple guidé
 
 Pourquoi le geste de Tommie Smith et John Carlos en 1968 a-t-il fait scandale ?

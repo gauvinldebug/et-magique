@@ -54,6 +54,28 @@ Une coccinelle et ses larves mangent des pucerons en grand nombre. Les **haies**
 
 Diversifier les cultures (rotations, associations), couvrir le sol, réduire les intrants chimiques, favoriser les auxiliaires, recycler la matière organique sur l'exploitation. Le but est de produire durablement en s'appuyant sur le vivant.
 
+## 5. Mesurer la biodiversité
+
+Pour savoir si une pratique agricole favorise la biodiversité, il faut la mesurer :
+
+- la **richesse spécifique** : nombre d'espèces observées sur une surface ;
+- l'**abondance** : nombre d'individus de chaque espèce ;
+- les **indicateurs biologiques** : certaines espèces renseignent sur l'état du milieu. Beaucoup de vers de terre indiquent un sol vivant ; la présence de certains papillons ou oiseaux des champs (alouette, perdrix) indique un paysage diversifié.
+
+Des protocoles participatifs permettent aux agriculteurs de compter eux-mêmes les vers de terre, les abeilles sauvages ou les invertébrés du sol, et de suivre l'évolution de leurs parcelles.
+
+## 6. Les menaces sur la biodiversité
+
+La biodiversité recule fortement. Les principales causes identifiées par les scientifiques sont :
+
+1. la **destruction et la fragmentation des habitats** (arrachage de haies, urbanisation) ;
+2. la **surexploitation** des espèces (pêche, chasse) ;
+3. les **pollutions** (pesticides, excès de nitrates) ;
+4. le **changement climatique** ;
+5. les **espèces exotiques envahissantes** (le frelon asiatique, par exemple).
+
+L'agroécologie agit surtout sur les causes 1 et 3, en restaurant des habitats et en réduisant les intrants. Les **trames vertes et bleues** reconnectent les milieux pour que les espèces puissent circuler.
+
 ## Exemple guidé
 
 Un maraîcher a des pucerons sur ses salades. Quelle réponse agroécologique ?

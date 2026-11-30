@@ -54,6 +54,22 @@ Des intrants mal dosés ont des effets : l'excès de nitrates ruisselle vers les
 
 Des pratiques rapprochent l'agrosystème du fonctionnement naturel : **rotation des cultures**, cultures de légumineuses qui fixent l'azote de l'air, **couverts végétaux** entre deux cultures, apports organiques, haies qui abritent des auxiliaires.
 
+## 5. Mesurer la productivité d'un agrosystème
+
+Pour comparer des systèmes agricoles, on utilise des indicateurs chiffrés :
+
+- le **rendement** : quantité récoltée par hectare. Un blé tendre en France donne en moyenne 6 à 8 tonnes par hectare, avec de fortes variations selon l'année et la conduite ;
+- le **bilan azoté** : différence entre l'azote apporté (engrais, fumier, fixation par les légumineuses) et l'azote exporté par la récolte. Un excédent important signale un risque de pertes vers l'eau ;
+- l'**efficacité énergétique** : rapport entre l'énergie contenue dans la récolte et l'énergie consommée pour la produire (carburant, fabrication des engrais, séchage). Les engrais azotés de synthèse demandent beaucoup d'énergie à fabriquer.
+
+Ces indicateurs montrent qu'un rendement élevé n'est pas toujours le signe d'un système efficace : il peut cacher une forte dépendance aux intrants.
+
+## 6. Élevage et cycles
+
+L'élevage est aussi un agrosystème. Les animaux transforment des végétaux (herbe, céréales) en lait, viande, œufs, avec des pertes importantes : il faut plusieurs kilogrammes de végétaux pour produire un kilogramme de viande, conformément à la règle de la perte d'énergie entre niveaux trophiques.
+
+En revanche, l'élevage peut **boucler les cycles** : le fumier rend au sol une partie de la matière exportée, et les prairies permanentes stockent du carbone et abritent une grande biodiversité. Associer cultures et élevage sur une même exploitation (**polyculture-élevage**) permet de limiter les achats d'engrais.
+
 ## Exemple guidé
 
 Un agriculteur cultive du blé plusieurs années de suite sans apport. Que se passe-t-il ?

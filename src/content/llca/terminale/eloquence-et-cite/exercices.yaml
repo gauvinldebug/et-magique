@@ -23,3 +23,51 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Les trois buts de l'orateur.</mark>
+- titre: Suasoire
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce qu'une suasoire ? Donne un exemple de sujet.
+  indice: Conseiller un personnage.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: Un exercice où l'élève conseille un personnage historique face à une décision.
+  - type: methode
+    titre: Exemple
+    texte: « César doit-il franchir le Rubicon ? »
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un discours de conseil sur une décision historique.</mark>
+- titre: Vir bonus dicendi peritus
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduis et explique la définition de l'orateur selon Caton, reprise par Quintilien.
+  indice: Morale et technique.
+  etapes:
+  - type: methode
+    titre: Traduction
+    texte: Un homme de bien, habile à parler.
+  - type: methode
+    titre: Sens
+    texte: La technique oratoire ne suffit pas ; elle doit servir un homme moralement bon.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'éloquence est inséparable de la vertu.</mark>
+- titre: Éloquence et liberté
+  difficulte: 3
+  type: application
+  enonce: |
+    Pourquoi Tacite pense-t-il que l'éloquence décline sous l'Empire ?
+  indice: Dialogue des orateurs.
+  etapes:
+  - type: methode
+    titre: Raison
+    texte: Les grandes décisions ne se prennent plus au Sénat ni devant le peuple, mais auprès de l'empereur.
+  - type: methode
+    titre: Idée
+    texte: La grande éloquence naît des débats libres et des crises ; la paix impériale la prive de son enjeu.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Sans liberté politique, l'éloquence perd sa raison d'être.</mark>

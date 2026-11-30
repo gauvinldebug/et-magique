@@ -55,6 +55,23 @@ Une chaîne alimentaire relie des maillons : herbe, criquet, musaraigne, chouett
 
 Les décomposeurs rendent au sol l'azote, le phosphore, le potassium contenus dans les cadavres et les feuilles. Les plantes les absorbent à nouveau. Le carbone circule aussi : absorbé par photosynthèse, rejeté par respiration.
 
+## 5. Les relations entre espèces
+
+En plus des relations alimentaires, les êtres vivants d'un écosystème entretiennent d'autres relations :
+
+- la **compétition** : deux espèces exploitent la même ressource (lumière, eau, nourriture). Les arbres d'une forêt se disputent la lumière ;
+- la **prédation** : un animal en tue un autre pour s'en nourrir ;
+- le **parasitisme** : un parasite vit aux dépens d'un hôte sans le tuer immédiatement (le gui sur un arbre, les tiques) ;
+- la **symbiose** ou le **mutualisme** : deux espèces tirent un bénéfice de leur association. Le lichen associe une algue et un champignon ; les abeilles butinent et pollinisent les fleurs.
+
+Ces relations régulent les populations : quand les proies sont nombreuses, les prédateurs se multiplient, puis les proies diminuent, et ainsi de suite.
+
+## 6. Un écosystème qui change : la succession écologique
+
+Un écosystème n'est pas figé. Sur un sol nu (après un incendie, une coulée de lave ou l'abandon d'un champ), les espèces s'installent dans un ordre prévisible : d'abord des **pionnières** (mousses, herbes), puis des buissons, puis des arbres à croissance rapide, et enfin une forêt stable, appelée **climax**. Ce processus s'appelle la **succession écologique**.
+
+Une **perturbation** (tempête, coupe, sécheresse) peut faire revenir l'écosystème à une étape antérieure. Sa capacité à se reconstituer s'appelle la **résilience** ; elle est d'autant plus grande que la biodiversité est riche.
+
 ## Exemple guidé
 
 Dans une prairie, on élimine tous les vers de terre. Conséquence ?

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Le reste se perd en chaleur.
   revoir: cours
+- question: 'Le lichen est un exemple :'
+  choix:
+  - de prédation
+  - de compétition
+  - de mutualisme entre une algue et un champignon
+  - de parasitisme
+  bonne: 2
+  explication: Les deux partenaires y gagnent.
+  revoir: cours
+- question: 'La résilience d''un écosystème désigne :'
+  choix:
+  - le nombre de prédateurs
+  - sa capacité à se reconstituer après une perturbation
+  - sa taille
+  - sa température
+  bonne: 1
+  explication: Elle augmente avec la biodiversité.
+  revoir: cours

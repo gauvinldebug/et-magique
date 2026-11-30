@@ -56,6 +56,21 @@ En 63 avant J.-C., Cicéron, consul, dénonce au Sénat la conjuration de Catili
 
 Questions rhétoriques, anaphores, gradations, antithèses, exclamations comme *O tempora, o mores !* (« Ô temps, ô mœurs ! »). Le rythme des phrases, travaillé, se remarque même à l'oral.
 
+## 5. La formation de l'orateur
+
+À Rome, le futur orateur suit un long apprentissage. Après l'école élémentaire, il étudie la grammaire et les poètes, puis entre chez le **rhéteur** vers quinze ans. Il s'y entraîne par des exercices :
+
+- les **suasoires** : conseiller un personnage historique face à une décision (« Hannibal doit-il marcher sur Rome ? ») ;
+- les **controverses** : plaider dans un procès fictif, souvent compliqué.
+
+Les plus doués complètent leur formation en Grèce, à Athènes ou à Rhodes, comme Cicéron. Ils assistent aussi aux procès pour observer les grands avocats.
+
+**Quintilien**, au Ier siècle ap. J.-C., écrit l'*Institution oratoire*, un traité complet de formation, de l'enfance à la maturité. Il reprend la définition de Caton : l'orateur est *vir bonus dicendi peritus*, « un homme de bien, habile à parler ». Pour lui, l'éloquence ne vaut rien sans la morale.
+
+## 6. La fin de l'éloquence politique
+
+Sous l'Empire, le pouvoir appartient à l'empereur : les grands débats politiques au Sénat perdent leur enjeu. L'éloquence se réfugie dans les tribunaux, les écoles et les déclamations d'apparat. Tacite, dans le *Dialogue des orateurs*, s'interroge : la grande éloquence ne naît-elle pas des crises et de la liberté ? Avec la paix impériale, elle s'est éteinte.
+
 ## Exemple guidé
 
 Quel effet produit l'ouverture de la première *Catilinaire* ?
