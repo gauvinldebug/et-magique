@@ -54,3 +54,25 @@ exercices:
   - type: conc
     titre: La fonction
     texte: "```python\ndef maxi(t):\n    if len(t) == 1:\n        return t[0]\n    m = len(t) // 2\n    return max(maxi(t[:m]), maxi(t[m:]))\n```"
+- titre: La puissance rapide
+  difficulte: 3
+  type: bac
+  enonce: |
+    Écrire une fonction récursive `puissance(x, n)` qui utilise $x^n = (x^{n/2})^2$ si $n$ est pair. Combien de multiplications pour $n = 1\,024$ ?
+  indice: On divise n par 2 à chaque appel.
+  etapes:
+  - type: calcul
+    titre: Le code
+    texte: |-
+      ```python
+      def puissance(x, n):
+          if n == 0:
+              return 1
+          p = puissance(x, n // 2)
+          if n % 2 == 0:
+              return p * p
+          return x * p * p
+      ```
+  - type: conc
+    titre: Coût
+    texte: '<mark>1 024 = $2^{10}$ : une dizaine d''appels au lieu de 1 023 multiplications.</mark>'

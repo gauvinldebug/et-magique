@@ -51,3 +51,16 @@ exercices:
   - type: conc
     titre: Une règle
     texte: <mark>C'est un interblocage.</mark> On l'évite par exemple en imposant à tous les processus de demander les ressources dans le même ordre (toujours R1 avant R2).
+- titre: L'ordonnancement par priorité
+  difficulte: 3
+  type: bac
+  enonce: |
+    Trois processus arrivent en même temps : P1 (durée 4, priorité 2), P2 (durée 2, priorité 1), P3 (durée 3, priorité 3). La priorité 1 est la plus forte. Dans quel ordre s'exécutent-ils et quand chacun se termine-t-il ?
+  indice: Sans interruption, le plus prioritaire d'abord.
+  etapes:
+  - type: calcul
+    titre: Ordre
+    texte: P2 (0 à 2), P1 (2 à 6), P3 (6 à 9).
+  - type: conc
+    titre: Réponse
+    texte: <mark>P2 finit à 2, P1 à 6, P3 à 9.</mark>

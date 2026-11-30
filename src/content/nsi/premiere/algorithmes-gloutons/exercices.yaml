@@ -54,3 +54,19 @@ exercices:
   - type: conc
     titre: La comparaison
     texte: '<mark>Glouton : 95.</mark> Les autres combinaisons possibles (A seul : 60 ; A avec rien d''autre, car 12 + 4 > 15) font moins : ici, le glouton est optimal.'
+- titre: Le glouton du voyageur
+  difficulte: 3
+  type: bac
+  enonce: |
+    Un livreur part de A et doit passer par B, C, D. Distances : AB = 2, AC = 4, AD = 7, BC = 3, BD = 5, CD = 1. Il va toujours vers la ville la plus proche non visitée. Quel trajet obtient-il, et est-il optimal ?
+  indice: Applique la règle à chaque étape, puis compare avec un autre ordre.
+  etapes:
+  - type: calcul
+    titre: Le glouton
+    texte: 'A → B (2) → C (3) → D (1) : longueur 6.'
+  - type: calcul
+    titre: Vérification
+    texte: 'A → C → D → B : 4 + 1 + 5 = 10 ; A → B → D → C : 2 + 5 + 1 = 8.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trajet A-B-C-D de longueur 6, ici optimal</mark>, mais un glouton ne garantit pas l'optimum en général.

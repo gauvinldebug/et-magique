@@ -80,3 +80,16 @@ exercices:
       UPDATE Film SET duree = 95 WHERE id = 3;
 
       ```'
+- titre: GROUP BY
+  difficulte: 3
+  type: bac
+  enonce: |
+    Table `Vente(id, produit, quantite)`. Écrire la requête qui donne, pour chaque produit, la quantité totale vendue, du plus vendu au moins vendu.
+  indice: Regroupe, additionne, trie.
+  etapes:
+  - type: calcul
+    titre: Requête
+    texte: '`SELECT produit, SUM(quantite) AS total FROM Vente GROUP BY produit ORDER BY total DESC;`'
+  - type: conc
+    titre: Réponse
+    texte: <mark>GROUP BY regroupe les lignes par produit, SUM additionne, ORDER BY … DESC trie.</mark>

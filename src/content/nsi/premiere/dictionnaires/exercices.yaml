@@ -54,3 +54,26 @@ exercices:
   - type: conc
     titre: La fonction
     texte: "```python\ndef inverser(d):\n    res = {}\n    for nom, classe in d.items():\n        if classe not in res:\n            res[classe] = []\n        res[classe].append(nom)\n    return res\n```"
+- titre: Compter les mots
+  difficulte: 3
+  type: bac
+  enonce: |
+    Écrire une fonction `frequences(texte)` qui renvoie un dictionnaire associant à chaque mot son nombre d'apparitions.
+  indice: Utilise `split()` puis teste si la clé existe.
+  etapes:
+  - type: calcul
+    titre: Le code
+    texte: |-
+      ```python
+      def frequences(texte):
+          d = {}
+          for mot in texte.split():
+              if mot in d:
+                  d[mot] = d[mot] + 1
+              else:
+                  d[mot] = 1
+          return d
+      ```
+  - type: conc
+    titre: Test
+    texte: '<mark>`frequences("le chat le chien")` donne `{''le'': 2, ''chat'': 1, ''chien'': 1}`.</mark>'

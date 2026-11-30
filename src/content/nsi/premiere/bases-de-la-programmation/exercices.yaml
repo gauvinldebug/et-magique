@@ -75,3 +75,24 @@ exercices:
   - type: conc
     titre: La terminaison
     texte: '<mark>`n` est un entier qui diminue strictement à chaque tour tant que n > 1</mark> : il finit par valoir 1, la boucle s''arrête.'
+- titre: Compter les voyelles
+  difficulte: 3
+  type: bac
+  enonce: |
+    Écrire une fonction `voyelles(mot)` qui renvoie le nombre de voyelles (a, e, i, o, u, y) d'une chaîne en minuscules.
+  indice: Parcours la chaîne et teste l'appartenance avec `in`.
+  etapes:
+  - type: calcul
+    titre: Le code
+    texte: |-
+      ```python
+      def voyelles(mot):
+          n = 0
+          for c in mot:
+              if c in "aeiouy":
+                  n = n + 1
+          return n
+      ```
+  - type: conc
+    titre: Test
+    texte: <mark>`voyelles("python")` renvoie 2 (y et o).</mark>

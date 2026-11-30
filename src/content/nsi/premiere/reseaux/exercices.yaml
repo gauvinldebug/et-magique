@@ -54,3 +54,19 @@ exercices:
   - type: conc
     titre: La suite
     texte: <mark>L'expéditeur reçoit l'accusé 0 et envoie M2 avec le bit 1.</mark>
+- titre: Le masque /26
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une machine a l'adresse 192.168.1.70/26. Quelle est l'adresse du réseau ? Combien de machines peut-il contenir ?
+  indice: 26 bits pour le réseau, 6 pour les machines.
+  etapes:
+  - type: calcul
+    titre: Réseau
+    texte: 'Le dernier octet 70 = 01000110 ; on garde les 2 premiers bits : 01000000 = 64. Réseau : 192.168.1.64.'
+  - type: calcul
+    titre: Machines
+    texte: $2^6 - 2 = 62$ (on retire l'adresse du réseau et celle de diffusion).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Réseau 192.168.1.64, 62 machines au maximum.</mark>

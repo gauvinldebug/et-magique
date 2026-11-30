@@ -54,3 +54,24 @@ exercices:
   - type: conc
     titre: Position 5
     texte: '<mark>CGAT : correspondance complète, le motif est trouvé en position 5</mark>, après seulement 3 alignements.'
+- titre: Compter les occurrences
+  difficulte: 3
+  type: bac
+  enonce: |
+    Adapter la recherche naïve pour compter toutes les occurrences (même chevauchantes) d'un motif dans un texte. Combien de fois « aa » apparaît-il dans « aaaa » ?
+  indice: Ne t'arrête pas à la première occurrence.
+  etapes:
+  - type: calcul
+    titre: Le code
+    texte: |-
+      ```python
+      def occurrences(motif, texte):
+          n = 0
+          for i in range(len(texte) - len(motif) + 1):
+              if texte[i:i + len(motif)] == motif:
+                  n = n + 1
+          return n
+      ```
+  - type: conc
+    titre: Réponse
+    texte: <mark>3 occurrences, aux positions 0, 1 et 2.</mark>

@@ -60,3 +60,19 @@ exercices:
   - type: conc
     titre: La réponse
     texte: <mark>−20 = 1110 1100.</mark>
+- titre: Addition binaire
+  difficulte: 3
+  type: bac
+  enonce: |
+    Calculer en binaire 1011 + 0110 et vérifier en décimal.
+  indice: 'Pose l''addition avec les retenues : 1 + 1 = 10.'
+  etapes:
+  - type: calcul
+    titre: Addition
+    texte: 1011 + 0110 = 10001.
+  - type: calcul
+    titre: Vérification
+    texte: 11 + 6 = 17, et 10001 vaut 16 + 1 = 17.
+  - type: conc
+    titre: Réponse
+    texte: <mark>10001 ; sur 4 bits, il y aurait dépassement de capacité.</mark>

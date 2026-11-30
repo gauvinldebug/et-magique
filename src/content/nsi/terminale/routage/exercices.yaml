@@ -54,3 +54,19 @@ exercices:
   - type: conc
     titre: La mise à jour
     texte: '<mark>R1 remplace sa route : N à distance 3, passerelle R2.</mark>'
+- titre: Le coût OSPF
+  difficulte: 3
+  type: bac
+  enonce: |
+    Le coût OSPF d'un lien vaut $\frac{10^8}{\text{débit en bit/s}}$. Calculer le coût d'un lien à 100 Mbit/s et d'un lien à 10 Mbit/s. Entre deux chemins A-B-C (deux liens à 100 Mbit/s) et A-C (un lien à 10 Mbit/s), lequel est choisi ?
+  indice: On additionne les coûts.
+  etapes:
+  - type: calcul
+    titre: Coûts
+    texte: '100 Mbit/s : $10^8 / 10^8 = 1$. 10 Mbit/s : $10^8 / 10^7 = 10$.'
+  - type: calcul
+    titre: Chemins
+    texte: 'A-B-C : 1 + 1 = 2. A-C : 10.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>OSPF choisit A-B-C, plus long en nombre de sauts mais plus rapide.</mark>

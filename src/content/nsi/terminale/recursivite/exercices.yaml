@@ -65,3 +65,24 @@ exercices:
   - type: conc
     titre: La terminaison
     texte: '<mark>`n // 10` est un entier positif strictement plus petit que `n` quand `n ≥ 10`</mark> : on atteint forcément le cas `n < 10`.'
+- titre: Le palindrome
+  difficulte: 3
+  type: bac
+  enonce: |
+    Écrire une fonction récursive `palindrome(s)` qui teste si une chaîne se lit de la même façon dans les deux sens.
+  indice: Compare le premier et le dernier caractère, puis recommence sur le milieu.
+  etapes:
+  - type: calcul
+    titre: Le code
+    texte: |-
+      ```python
+      def palindrome(s):
+          if len(s) <= 1:
+              return True
+          if s[0] != s[-1]:
+              return False
+          return palindrome(s[1:-1])
+      ```
+  - type: conc
+    titre: Test
+    texte: <mark>`palindrome("radar")` renvoie `True`, `palindrome("robot")` renvoie `False`.</mark>

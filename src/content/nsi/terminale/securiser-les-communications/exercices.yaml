@@ -57,3 +57,16 @@ exercices:
   - type: conc
     titre: La solution
     texte: <mark>L'asymétrique sert uniquement à échanger une clé symétrique</mark> ; tout le reste est chiffré en symétrique, rapide.
+- titre: Le certificat
+  difficulte: 3
+  type: bac
+  enonce: |
+    Quand un navigateur se connecte en HTTPS, comment sait-il que la clé publique reçue appartient bien au site visité ?
+  indice: Un tiers de confiance signe la clé.
+  etapes:
+  - type: calcul
+    titre: Le certificat
+    texte: Le serveur envoie un certificat signé par une autorité de certification reconnue par le navigateur.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le navigateur vérifie la signature de l''autorité : cela empêche une attaque de l''homme du milieu.</mark>'

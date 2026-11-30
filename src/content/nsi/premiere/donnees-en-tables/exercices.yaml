@@ -45,3 +45,23 @@ exercices:
   - type: conc
     titre: La fonction
     texte: "```python\ndef nb_par_quartier(table):\n    c = {}\n    for a in table:\n        q = a[\"quartier\"]\n        c[q] = c.get(q, 0) + 1\n    return c\n```"
+- titre: Fusionner deux tables
+  difficulte: 3
+  type: bac
+  enonce: |
+    On a `eleves = [{'id': 1, 'nom': 'Léa'}, {'id': 2, 'nom': 'Tom'}]` et `notes = [{'id': 1, 'note': 15}, {'id': 2, 'note': 12}]`. Construire la liste des dictionnaires `{'nom': ..., 'note': ...}`.
+  indice: Pour chaque élève, cherche la note de même `id`.
+  etapes:
+  - type: calcul
+    titre: Le code
+    texte: |-
+      ```python
+      fusion = []
+      for e in eleves:
+          for n in notes:
+              if e['id'] == n['id']:
+                  fusion.append({'nom': e['nom'], 'note': n['note']})
+      ```
+  - type: conc
+    titre: Résultat
+    texte: '<mark>`[{''nom'': ''Léa'', ''note'': 15}, {''nom'': ''Tom'', ''note'': 12}]`.</mark>'

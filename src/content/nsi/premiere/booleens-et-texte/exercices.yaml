@@ -51,3 +51,16 @@ exercices:
   - type: conc
     titre: Second cas
     texte: '<mark>`t[i]` est évalué en premier</mark> avec `i == len(t)` : IndexError. L''ordre des conditions compte.'
+- titre: Le code UTF-8
+  difficulte: 3
+  type: bac
+  enonce: |
+    Combien d'octets faut-il en UTF-8 pour coder « é » ? Et la lettre « e » ? Pourquoi un texte mal décodé affiche « Ã© » ?
+  indice: UTF-8 utilise 1 octet pour l'ASCII, 2 pour la plupart des lettres accentuées.
+  etapes:
+  - type: calcul
+    titre: Tailles
+    texte: '« e » : 1 octet. « é » : 2 octets.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les 2 octets de « é », lus comme deux caractères Latin-1, s'affichent « Ã© ».</mark>

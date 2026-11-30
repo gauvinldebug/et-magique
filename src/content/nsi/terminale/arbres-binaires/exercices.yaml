@@ -54,3 +54,22 @@ exercices:
   - type: conc
     titre: La fonction
     texte: "```python\ndef nb_feuilles(a):\n    if a is None:\n        return 0\n    if a.gauche is None and a.droit is None:\n        return 1\n    return nb_feuilles(a.gauche) + nb_feuilles(a.droit)\n```"
+- titre: Taille d'un arbre
+  difficulte: 3
+  type: bac
+  enonce: |
+    Écrire une fonction récursive `taille(a)` qui renvoie le nombre de nœuds d'un arbre binaire (`None` pour l'arbre vide).
+  indice: Taille = 1 + taille du sous-arbre gauche + taille du droit.
+  etapes:
+  - type: calcul
+    titre: Le code
+    texte: |-
+      ```python
+      def taille(a):
+          if a is None:
+              return 0
+          return 1 + taille(a.gauche) + taille(a.droit)
+      ```
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Chaque nœud est compté une fois : coût linéaire.</mark>'

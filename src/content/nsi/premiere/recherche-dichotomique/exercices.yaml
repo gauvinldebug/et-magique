@@ -54,3 +54,29 @@ exercices:
   - type: conc
     titre: La fonction
     texte: "```python\ndef premier_indice(t, x):\n    g, d = 0, len(t) - 1\n    res = -1\n    while g <= d:\n        m = (g + d) // 2\n        if t[m] == x:\n            res = m\n            d = m - 1\n        elif t[m] < x:\n            g = m + 1\n        else:\n            d = m - 1\n    return res\n```"
+- titre: Le code de la dichotomie
+  difficulte: 3
+  type: bac
+  enonce: |
+    Écrire une fonction `dicho(t, x)` qui renvoie un indice de `x` dans la liste triée `t`, ou `-1` s'il est absent.
+  indice: On garde deux bornes et on regarde le milieu.
+  etapes:
+  - type: calcul
+    titre: Le code
+    texte: |-
+      ```python
+      def dicho(t, x):
+          g, d = 0, len(t) - 1
+          while g <= d:
+              m = (g + d) // 2
+              if t[m] == x:
+                  return m
+              elif t[m] < x:
+                  g = m + 1
+              else:
+                  d = m - 1
+          return -1
+      ```
+  - type: conc
+    titre: Coût
+    texte: '<mark>Logarithmique : au plus une vingtaine d''étapes pour un million d''éléments.</mark>'
