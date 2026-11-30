@@ -63,6 +63,41 @@ Ces structures suivent la même logique que les hypothèses :
 - *If I had taken the bus, I wouldn't have been late.* (type 3, passé irréel)
 - On peut **mélanger** : *If I had studied medicine, I would be a doctor now.* (condition passée, conséquence présente)
 
+
+## Wish suivi de would : un souhait d'action
+
+*I wish + would + verbe* exprime l'envie que **quelqu'un d'autre** change de comportement, souvent avec agacement :
+
+- *I wish you **would stop** talking.* (J'aimerais que tu arrêtes de parler.)
+- *I wish it **would stop** raining.*
+
+On ne l'utilise pas pour soi-même : on dit *I wish I could swim*, pas *I wish I would swim*.
+
+## Le tableau des souhaits
+
+<div class="encadre">
+
+| Ce qu'on regrette | Forme | Exemple |
+|---|---|---|
+| une situation **présente** | *wish + prétérit* | *I wish I **had** a dog.* |
+| une capacité qu'on n'a pas | *wish + could* | *I wish I **could** fly.* |
+| un fait **passé** | *wish + pluperfect* | *I wish I **had studied**.* |
+| le comportement d'un autre | *wish + would* | *I wish he **would listen**.* |
+
+</div>
+
+## It's time, I'd rather, as if
+
+- ***It's (high) time*** + prétérit : il est grand temps. *It's time we **left**.*
+- ***I'd rather*** + sujet + prétérit : je préférerais que. *I'd rather you **didn't** smoke here.*
+- ***As if*** + prétérit : comme si. *He talks **as if** he **knew** everything.*
+
+Dans les trois cas, le prétérit ne parle pas du passé : il marque l'**irréel** ou le **souhait**.
+
+## En contexte
+
+> *Sometimes I **wish** I **lived** by the sea. If I **had** a house there, I **would** swim every morning. I **wish** I **hadn't moved** to the city. And I **wish** my neighbours **would** turn down their music.*
+
 ## Exemple guidé
 
 *I wish I lived by the sea. If only I had chosen a university in Brittany! Now it's time I made a decision about next year. My parents would rather I stayed near home, but I wish they would understand me. If I could choose, I would move tomorrow.*

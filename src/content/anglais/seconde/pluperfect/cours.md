@@ -58,6 +58,33 @@ Le sens est complètement différent.
 
 *By the time* (au moment où, le temps que) est un très bon déclencheur du pluperfect : *By the time the police arrived, the thieves had escaped.*
 
+
+## Prétérit ou pluperfect : la ligne du temps
+
+Imagine une ligne du temps du passé. Le **prétérit** place les événements du récit dans l'ordre. Le **pluperfect** fait un **retour en arrière** vers un moment encore plus ancien.
+
+- *When I **arrived**, the film **started**.* : j'arrive, puis le film commence (j'ai tout vu).
+- *When I **arrived**, the film **had started**.* : le film avait déjà commencé avant mon arrivée (j'ai raté le début).
+
+Un seul mot change, et le sens de la phrase aussi.
+
+## Le pluperfect en be + -ing
+
+Pour insister sur la **durée** d'une action avant un moment du passé, on utilise ***had been + V-ing*** :
+
+*She was tired because she **had been running** for an hour.* (Elle courait depuis une heure.)
+
+## Dans le discours rapporté
+
+Quand on rapporte au passé des paroles au prétérit ou au present perfect, ils passent souvent au pluperfect :
+
+- *"I **lost** my keys."* → *He said he **had lost** his keys.*
+- *"I **have finished**."* → *She said she **had finished**.*
+
+## En contexte
+
+> *By the time the police **arrived**, the thieves **had** already **left**. They **had broken** a window and **had taken** the jewels. The owner **had been sleeping** upstairs and **hadn't heard** anything.*
+
 ## Exemple guidé : raconter
 
 *It was the first day of the holidays. Emma had planned everything for weeks. She had booked the train, she had packed her bag the night before, and she had set two alarms. But when she arrived at the station, she realised she had left her ticket on the kitchen table.*

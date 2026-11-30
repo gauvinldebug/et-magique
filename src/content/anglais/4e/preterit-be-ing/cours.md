@@ -66,6 +66,35 @@ Les deux phrases racontent la même chose ; seul l'ordre change.
 
 Les verbes d'état (*know, like, want, understand*) restent au prétérit simple : *I knew the answer*, pas *I was knowing*.
 
+
+## L'arrière-plan d'un récit
+
+Dans une histoire, le prétérit en **be + -ing** plante le **décor** : ce qui était en train de se passer, la météo, l'ambiance. Le prétérit simple fait **avancer l'action**.
+
+> *It **was raining**. People **were hurrying** home and a dog **was barking** somewhere. Suddenly, a car **stopped** in front of me and a man **got out**.*
+
+Les trois premières phrases décrivent ; *stopped* et *got out* sont les événements.
+
+## Deux actions en même temps
+
+***While*** relie deux actions qui se déroulaient en même temps :
+
+*While I **was cooking**, my brother **was watching** TV.*
+
+## L'action interrompue
+
+Une action longue (be + -ing) est **coupée** par une action courte (prétérit simple) :
+
+*I **was having** a shower when the phone **rang**.*
+
+## Les verbes d'état
+
+Comme au présent, les verbes qui expriment un état (*know, like, want, believe, understand*) ne se mettent pas en be + -ing : on dit *I **knew** the answer*, jamais *I was knowing*.
+
+## En contexte
+
+> *Yesterday at 8 pm, I **was doing** my homework and my parents **were watching** a film. Suddenly, the lights **went out**. While we **were looking** for candles, my little brother **started** to cry.*
+
 ## Exemple guidé
 
 *Last Sunday, I was walking in the forest with my dog. The birds were singing and the sun was shining. Suddenly, my dog started to bark. While I was looking around, a deer jumped out of the trees and ran away. I took my phone, but it was too late!*

@@ -63,6 +63,38 @@ En anglais, la préposition se met souvent **à la fin** de la relative, surtout
 - possession → **whose** : *la fille dont le père est médecin* = *the girl whose father is a doctor* ;
 - verbe + *of* ou *about* → pronom + préposition à la fin : *le livre dont je t'ai parlé* = *the book I told you **about***.
 
+
+## Le tableau des pronoms relatifs
+
+<div class="encadre">
+
+| Antécédent | Sujet | Complément |
+|---|---|---|
+| personne | *who* (ou *that*) | *who, that*, ou rien |
+| chose, animal | *which* (ou *that*) | *which, that*, ou rien |
+| possession | *whose* + nom | *whose* + nom |
+| lieu | — | *where* |
+
+</div>
+
+## Repérer s'il est sujet ou complément
+
+Regarde ce qui suit le pronom :
+
+- s'il est suivi **directement d'un verbe**, il est **sujet** et on le garde : *the boy **who plays** the guitar* ;
+- s'il est suivi d'un **autre sujet**, il est **complément** et on peut l'enlever : *the boy **(who) I met***.
+
+## Ne pas répéter le complément
+
+En français comme en anglais, le pronom relatif **remplace** le complément. On ne le répète pas :
+
+- correct : *the book **which** I read* ;
+- faux : *the book which I read **it***.
+
+## En contexte
+
+> *Malala is a girl **who** fought for the right to go to school. The town **where** she lived was controlled by the Taliban. The book **which** she wrote became famous, and the prize **that** she received in 2014 made her the youngest Nobel winner.*
+
 ## Exemple guidé
 
 *Yesterday I met a boy who lives in my street. He has a sister whose name is Maya. She plays in a band that I really like. The song they played last week is the one I listen to all the time.*

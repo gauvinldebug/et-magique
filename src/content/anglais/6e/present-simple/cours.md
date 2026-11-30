@@ -63,6 +63,36 @@ En anglais, pour la négation et la question au présent simple, on a besoin d'u
 
 On le reconnaît souvent grâce aux **adverbes de fréquence** : *always* (toujours), *usually* (d'habitude), *often* (souvent), *sometimes* (parfois), *never* (jamais). Ils se placent **avant** le verbe : *I often play tennis.* Mais **après** *be* : *I'm always late.*
 
+
+## La terminaison de la 3e personne
+
+Avec ***he, she, it*** (ou un nom singulier), on ajoute **-s** au verbe :
+
+- cas général : *play → plays, read → reads* ;
+- après **s, sh, ch, x, o** : **-es**. *watch → watches, go → goes, do → does* ;
+- **consonne + y** : *study → studies*, mais *play → plays* ;
+- un seul irrégulier : ***have → has***.
+
+## Les adverbes de fréquence
+
+Ils disent **à quelle fréquence** on fait quelque chose, et se placent **avant le verbe** (mais **après be**) :
+
+<div class="encadre">
+
+| always | usually | often | sometimes | never |
+|---|---|---|---|---|
+| toujours | d'habitude | souvent | parfois | jamais |
+
+</div>
+
+*I **often** play football.* / *She is **always** late.*
+
+## En contexte
+
+> *My name is Leo. I **live** in Bristol. Every morning, I **get up** at seven and I **have** breakfast. My sister **goes** to the same school. She **doesn't like** maths, but she **loves** music. We **never** watch TV in the morning. **Do** you **walk** to school?*
+
+Remarque : *goes* et *doesn't like*, car le sujet est *she*.
+
 ## Exemple guidé
 
 *My sister Emma is fourteen. She gets up at 6:30 every morning. She doesn't like breakfast, so she only drinks orange juice. She goes to school by bike. Does she like school? Yes, she does!*

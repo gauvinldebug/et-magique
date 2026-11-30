@@ -65,6 +65,43 @@ Avec un mot interrogatif : *Where did you go? What did you eat?*
 
 </div>
 
+
+## Prononcer le -ed
+
+La terminaison **-ed** se prononce de trois façons :
+
+- **/t/** après un son sourd : *walked, watched, stopped* ;
+- **/d/** après un son sonore : *played, lived, opened* ;
+- **/ɪd/** après **t** ou **d**, ce qui ajoute une syllabe : *wanted, needed, visited*.
+
+On ne dit donc pas « walk-èd » mais « walkt ».
+
+## L'orthographe du -ed
+
+- verbe terminé par **-e** : on ajoute **-d**. *live → lived* ;
+- **consonne + y** : *study → studied*, mais *play → played* (voyelle + y) ;
+- verbe court consonne-voyelle-consonne : on **double**. *stop → stopped, plan → planned*.
+
+## Des verbes irréguliers à connaître par cœur
+
+<div class="encadre">
+
+| Base | Prétérit | Sens |
+|---|---|---|
+| go | went | aller |
+| have | had | avoir |
+| see | saw | voir |
+| eat | ate | manger |
+| buy | bought | acheter |
+| take | took | prendre |
+| come | came | venir |
+
+</div>
+
+## En contexte
+
+> *Last summer, I **went** to Scotland with my family. We **visited** Edinburgh and we **saw** the castle. I **bought** a kilt for my dad! On the last day, it **rained** all day, so we **didn't go** to the beach. **Did** you **go** on holiday?*
+
 ## Exemple guidé
 
 *Last Saturday, I visited the London Science Museum with my class. We arrived at ten. I really liked the space gallery: we watched a film about the first men on the Moon in 1969. We didn't stay for lunch because the museum was full. Did you visit it too?*

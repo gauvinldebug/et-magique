@@ -56,6 +56,34 @@ Les composés suivent la même règle : *something / anything / nothing ; somebo
 - **a little** + indénombrable : *a little sugar* (un peu de sucre).
 - Sans *a*, le sens devient négatif : *few friends* (peu d'amis, pas assez), *little time* (peu de temps).
 
+
+## Dénombrable ou indénombrable ?
+
+Tout le chapitre repose sur cette question : **peut-on compter la chose avec un nombre ?**
+
+<div class="encadre">
+
+| Dénombrables (on dit *two …*) | Indénombrables (pas de pluriel) |
+|---|---|
+| apples, friends, books, chairs | water, bread, money, information |
+| *How many …?* | *How much …?* |
+| *many, a few, few* | *much, a little, little* |
+
+</div>
+
+Attention aux faux amis : en anglais, ***information***, ***advice*** (des conseils), ***furniture*** (des meubles), ***news*** (les nouvelles) sont **indénombrables**. On ne dit jamais *an information* ni *advices*, mais *a piece of information*, *some advice*.
+
+## A few ou few ?
+
+- ***A few*** friends : quelques amis, c'est **positif** (j'en ai, ça suffit).
+- ***Few*** friends : peu d'amis, c'est **négatif** (presque pas).
+
+Même nuance entre ***a little*** et ***little***.
+
+## En contexte
+
+> *There are **a lot of** shops in my street, but there isn't **much** traffic. I have **a few** good friends here. We don't have **many** parks, so we spend **a little** time at the library. Do you have **any** questions? I can give you **some** advice.*
+
 ## Exemple guidé
 
 Préparer une fête : *We've got a lot of crisps but we haven't got any drinks. How many people are coming? About twenty, so we need some cola and some juice. There isn't much space in my room, but a few friends can sit on the bed. Is there any cake left? No, there's no cake, but there's a little chocolate.*

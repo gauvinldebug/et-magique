@@ -71,6 +71,35 @@ Après une préposition, on utilise **whom** (et non *who*) et **which** (et non
 
 *some of whom, most of which, none of whom* : *I have many friends, most of whom live abroad.* (dont la plupart)
 
+
+## Supprimer le pronom relatif
+
+À l'oral, on peut **omettre** le pronom relatif quand il est **complément** (suivi d'un autre sujet) :
+
+- *The film **(that)** we saw was great.* → *The film we saw was great.*
+- *The girl **(who)** I met is French.*
+
+On ne peut pas l'omettre quand il est **sujet** : *The man **who** lives here is a doctor.* Sans *who*, la phrase n'a plus de sens.
+
+## Where, when, why
+
+Les relatives peuvent aussi parler d'un lieu, d'un moment ou d'une raison :
+
+- *This is the town **where** I was born.*
+- *I remember the day **when** we met.*
+- *That's the reason **why** he left.*
+
+## La virgule change le sens
+
+- *My brother **who lives in Paris** is a nurse.* : sans virgule, la relative précise **lequel** de mes frères (j'en ai plusieurs).
+- *My brother, **who lives in Paris**, is a nurse.* : avec virgules, c'est une information en plus (je n'ai qu'un frère).
+
+Dans une relative **entre virgules**, on n'utilise jamais *that* et on ne supprime jamais le pronom.
+
+## En contexte
+
+> *Rosa Parks, **who** refused to give up her seat in 1955, became a symbol of the civil rights movement. The bus **where** it happened is now in a museum. The boycott **that** followed lasted more than a year, a period **during which** many people walked to work.*
+
 ## Exemple guidé
 
 *Dublin, which I visited last year, is a city where history is everywhere. What struck me most was Trinity College, in which the Book of Kells is kept. The guide, whose grandfather had fought in 1916, told us stories that I'll never forget.*

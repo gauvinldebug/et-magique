@@ -69,6 +69,36 @@ Certains verbes ne décrivent pas une action mais un **état** (ce qu'on pense, 
 
 *I want a pizza now*, et non *I'm wanting*. *I understand*, et non *I'm understanding*.
 
+
+## L'orthographe du -ing
+
+- On ajoute **-ing** : *play → playing*, *read → reading*.
+- Verbe terminé par un **-e muet** : on l'enlève. *dance → dancing*, *write → writing*.
+- Une voyelle entre deux consonnes, à la fin d'un verbe court : on **double** la consonne. *swim → swimming*, *run → running*, *sit → sitting*.
+- Terminé par **-ie** : *lie → lying*.
+
+## Les formes contractées
+
+À l'oral, on contracte presque toujours **be** :
+
+<div class="encadre">
+
+| Affirmatif | Négatif | Question |
+|---|---|---|
+| *I'm eating* | *I'm not eating* | *Am I eating?* |
+| *You're / We're / They're eating* | *You aren't eating* | *Are you eating?* |
+| *He's / She's / It's eating* | *He isn't eating* | *Is he eating?* |
+
+</div>
+
+## Décrire une image
+
+Le présent en **be + -ing** est l'outil parfait pour décrire une photo ou une scène : on dit ce qui se passe **sous nos yeux**.
+
+> *In this picture, it's a sunny day. A boy **is playing** with his dog. Two girls **are sitting** on a bench and they **are eating** ice creams. An old man **is reading** a newspaper. Nobody **is working**!*
+
+On commence souvent par *In this picture, I can see…*, puis on décrit les actions.
+
 ## Exemple guidé
 
 Décris cette scène : c'est dimanche au parc. *It's Sunday. The sun is shining. Some children are playing football. An old man is reading a newspaper on a bench. A dog is running after a ball. I'm eating an ice cream and I love it!*

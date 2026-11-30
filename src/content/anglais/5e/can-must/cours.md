@@ -67,6 +67,43 @@ Formes : *can* / **can't** (ou *cannot*, en un seul mot). Au passé : **could** 
 
 Ces deux formes ont un sens très différent, alors qu'en français on dit « tu ne dois pas » dans les deux cas.
 
+
+## Can au passé et au futur
+
+***Can*** n'a que deux formes : *can* (présent) et ***could*** (passé). Pour les autres temps, on utilise ***be able to*** :
+
+- *When I was five, I **could** swim.*
+- *Next year, I **will be able to** drive.*
+
+## Demander poliment
+
+- ***Can I*** open the window? (familier)
+- ***Could I*** open the window? (plus poli)
+- ***May I*** open the window? (très poli)
+
+Pour demander un service : *Can you / Could you help me, please?*
+
+## Le conseil : should
+
+***Should*** donne un **conseil**, moins fort que *must* : *You **should** go to bed earlier.* (Tu devrais.) Négation : *You **shouldn't** eat so many sweets.*
+
+## Le tableau des modaux
+
+<div class="encadre">
+
+| Modal | Sens | Négation |
+|---|---|---|
+| can | capacité, permission | can't : incapacité, interdiction |
+| must | obligation (venue de moi) | mustn't : interdiction |
+| have to | obligation (extérieure) | don't have to : pas obligé |
+| should | conseil | shouldn't : conseil de ne pas faire |
+
+</div>
+
+## En contexte
+
+> *At my school, we **must** wear a uniform and we **mustn't** use our phones in class. We **can** play football at lunchtime. We **don't have to** go to the library, but we **should** read more.*
+
 ## Exemple guidé
 
 Les règles d'un club de piscine : *You must take a shower before swimming. You mustn't run near the pool. Children under eight can't swim alone. You don't have to bring a towel: we can lend you one. Can you swim? Great, you can join us!*

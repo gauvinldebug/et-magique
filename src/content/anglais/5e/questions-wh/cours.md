@@ -65,6 +65,41 @@ Quand le mot interrogatif est le **sujet** de la phrase (il remplace la personne
 
 </div>
 
+
+## Les questions avec how
+
+***How*** se combine avec d'autres mots pour poser des questions précises :
+
+<div class="encadre">
+
+| Question | Sens | Exemple |
+|---|---|---|
+| *How old …?* | quel âge | *How old are you?* |
+| *How much …?* | combien (prix, quantité) | *How much is it?* |
+| *How many …?* | combien (nombre) | *How many brothers do you have?* |
+| *How often …?* | à quelle fréquence | *How often do you play tennis?* |
+| *How long …?* | combien de temps | *How long is the film?* |
+| *How far …?* | à quelle distance | *How far is the station?* |
+
+</div>
+
+## Who, whose, which, what
+
+- ***Who*** : qui (une personne). *Who is your teacher?*
+- ***Whose*** : à qui. *Whose bag is this?*
+- ***Which*** : lequel, quand on choisit parmi un petit nombre. *Which colour do you prefer, red or blue?*
+- ***What*** : que, quoi, quel, sans choix limité. *What is your favourite film?*
+
+## La préposition reste à la fin
+
+À l'oral, la préposition se place en **fin de question** :
+
+*Who are you talking **to**?* (À qui parles-tu ?) *Where do you come **from**?* (D'où viens-tu ?)
+
+## En contexte
+
+> *— **Where** do you live? — In Leeds. — **How long** have you lived there? — Three years. — **Who** do you live with? — My mum and my sister. — **What** do you do at the weekend? — I play football. — **How often** do you train? — Twice a week.*
+
 ## Exemple guidé
 
 Une interview pour le journal du collège :
