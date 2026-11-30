@@ -70,6 +70,18 @@ Le carnet accompagne l'élève partout : croquis sur le vif, collages, référen
 
 Les outils numériques (tablette, logiciels de dessin vectoriel ou matriciel, modélisation 3D) ne remplacent pas le dessin à la main : ils prennent souvent le relais pour mettre au propre, modifier, présenter. Le croquis à la main reste le moyen le plus rapide de penser une forme.
 
+
+## 7. Mesurer les proportions
+
+Un dessin d'observation rate souvent pour une raison simple : on dessine ce qu'on **croit** savoir de l'objet, pas ce qu'on **voit**. Une tasse « paraît » ronde, alors que son ouverture vue de biais est une ellipse aplatie. Quelques gestes permettent de corriger l'œil.
+
+1. **Le crayon tendu.** Bras tendu, un œil fermé, on vise l'objet avec le crayon. On reporte avec le pouce la hauteur d'une partie, puis on compare : « le pied fait deux fois la hauteur du réservoir ». On mesure des **rapports**, pas des centimètres.
+2. **Les verticales et les horizontales.** Le crayon tenu bien droit sert de fil à plomb : on voit si un bord penche, et de combien.
+3. **Les formes simples d'abord.** On place une silhouette générale (rectangle, cylindre, ellipse) avant les détails. Un détail juste sur une silhouette fausse reste faux.
+4. **La ligne d'horizon.** Elle est à la hauteur des yeux. Les ellipses situées au-dessous sont vues par-dessus et s'ouvrent ; celles au niveau des yeux se réduisent à un trait.
+
+Ce travail ne vise pas la photographie. Il donne une base juste sur laquelle on pourra ensuite **exagérer**, simplifier ou styliser en connaissance de cause.
+
 ## Exemple guidé
 
 On demande de proposer un porte-clés pour un musée de la mer.

@@ -84,6 +84,17 @@ Le commanditaire n'est pas toujours l'usager : une mairie commande des bancs pub
 
 La série prépare notamment au **diplôme national des métiers d'art et du design** (DN MADE), en trois ans, qui couvre tous ces champs, puis au diplôme supérieur des arts appliqués ou aux écoles supérieures d'art et de design.
 
+
+## 6. Quand design et métiers d'art travaillent ensemble
+
+L'opposition entre le designer « qui conçoit » et l'artisan « qui fabrique » est trop simple. Beaucoup de projets naissent de leur rencontre.
+
+- **Les manufactures.** Des institutions comme la Manufacture nationale de Sèvres invitent des artistes et des designers à créer des pièces que leurs artisans réalisent. Le savoir-faire ancien sert alors des formes nouvelles.
+- **Les maisons de luxe.** Elles s'appuient sur des ateliers (maroquinerie, broderie, plumasserie) et sur des designers qui renouvellent les modèles.
+- **Les petites séries.** Un designer peut dessiner un luminaire fabriqué par un verrier ou un dinandier, en quelques dizaines d'exemplaires.
+
+Dans ces collaborations, chacun apporte quelque chose : le designer un regard sur l'usage et le projet, l'artisan la connaissance intime de la matière, de ses limites et de ses possibilités. Un dessin qui ignore la matière est souvent irréalisable ; une technique sans projet tourne à la répétition.
+
 ## Exemple guidé
 
 Une commune veut équiper sa médiathèque d'un espace pour les adolescents. Identifie les champs mobilisés et les acteurs.

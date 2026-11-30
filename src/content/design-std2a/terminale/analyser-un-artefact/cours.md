@@ -77,6 +77,20 @@ L'analyse débouche sur une **interprétation** argumentée : quelle était l'in
 - Les croquis sont annotés, titrés et reliés au texte.
 - Une organisation claire : identification, description, analyse, interprétation, questionnement.
 
+
+## 7. Une analyse type : la chaise Panton
+
+Voici comment les dimensions s'articulent sur un objet connu, à refaire avec n'importe quel artefact.
+
+- **Identifier.** Chaise conçue par le designer danois Verner Panton à la fin des années 1950, produite en série à partir de 1967. Plastique moulé.
+- **Décrire.** Une seule courbe en S : dossier, assise et piétement forment une pièce continue, sans pieds séparés. Couleurs vives et unies.
+- **Dimension technique.** C'est l'une des premières chaises moulées d'un seul tenant en matière plastique. Il a fallu plusieurs années de recherche avec l'éditeur pour trouver un matériau assez résistant.
+- **Dimension fonctionnelle.** Le porte-à-faux (l'assise n'est soutenue que par l'arrière) donne un léger rebond ; les chaises s'empilent.
+- **Dimension sémantique.** Formes fluides, couleurs pop : la chaise exprime l'optimisme des années 1960, la confiance dans le plastique et dans la technique.
+- **Questionner.** Ce matériau qui incarnait la modernité pose aujourd'hui la question de la durabilité et du recyclage.
+
+On ne décrit pas pour décrire : chaque observation est reliée à une **dimension** et à une **époque**.
+
 ## Exemple guidé
 
 Artefact : une chaise empilable en plastique injecté d'une seule pièce, éditée en grande série depuis les années 2000, en plusieurs couleurs vives.
