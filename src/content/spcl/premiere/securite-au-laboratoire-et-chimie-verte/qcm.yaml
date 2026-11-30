@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Catalyse = moins de déchets.
   revoir: cours
+- question: Une mention de danger commence par…
+  choix:
+  - P
+  - D
+  - S
+  - H
+  bonne: 3
+  explication: Hazard statements.
+  revoir: cours

@@ -62,3 +62,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Revenir à un gain modéré et ajouter une action intégrale (correcteur PI).</mark>
+- titre: Erreur statique
+  difficulte: 2
+  type: application
+  enonce: |
+    Une régulation de niveau a une consigne de 50 cm ; le niveau se stabilise à 47 cm. Calcule l'erreur statique et propose une correction.
+  indice: Action intégrale.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>3 cm (6 %) ; ajouter une action intégrale (correcteur PI) annule l'erreur statique.</mark>

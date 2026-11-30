@@ -50,3 +50,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Environ 50 g/L.</mark>
+- titre: Angle limite
+  difficulte: 2
+  type: application
+  enonce: |
+    Calcule l'angle limite de réflexion totale pour un passage verre (n = 1,5) vers air.
+  indice: sin iₗ = n₂ / n₁.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>sin iₗ = 1/1,5 ≈ 0,667, iₗ ≈ 42°.</mark>

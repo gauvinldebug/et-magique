@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Plus forte pente.
   revoir: cours
+- question: Un indicateur coloré convient si…
+  choix:
+  - il est incolore
+  - il est rouge
+  - il réagit avec la soude
+  - sa zone de virage contient le pH à l'équivalence
+  bonne: 3
+  explication: Choix selon le saut de pH.
+  revoir: cours

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Référence au corps noir.
   revoir: cours
+- question: Le flux lumineux s'exprime en…
+  choix:
+  - lux
+  - candelas
+  - watts par mètre
+  - lumens
+  bonne: 3
+  explication: Le lux est un lumen par m².
+  revoir: cours

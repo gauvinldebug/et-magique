@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Le produit est probablement impur : il faut le recristalliser et refaire la mesure.</mark>'
+- titre: Rendement d'une synthèse
+  difficulte: 2
+  type: application
+  enonce: |
+    La masse théorique de produit est de 5,0 g ; on obtient 3,6 g. Calcule le rendement.
+  indice: m obtenue / m théorique.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>3,6 / 5,0 = 72 %.</mark>

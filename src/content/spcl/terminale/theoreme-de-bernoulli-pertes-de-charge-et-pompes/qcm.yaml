@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Dépression par un jet rapide.
   revoir: cours
+- question: Le théorème de Bernoulli traduit…
+  choix:
+  - la loi de Wien
+  - la conservation de l'énergie dans un fluide parfait
+  - la conservation de la masse seule
+  - la loi d'Ohm
+  bonne: 1
+  explication: Pression, vitesse, altitude.
+  revoir: cours

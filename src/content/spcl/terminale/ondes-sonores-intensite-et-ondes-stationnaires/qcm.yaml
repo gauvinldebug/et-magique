@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Un seul fuseau.
   revoir: cours
+- question: Un ventre d'onde stationnaire est un point…
+  choix:
+  - de fréquence nulle
+  - d'amplitude maximale
+  - immobile
+  - où l'onde disparaît
+  bonne: 1
+  explication: Les nœuds sont immobiles.
+  revoir: cours

@@ -62,3 +62,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>L'acide éthanoïque est bien plus acide (pKa 4,8 contre environ 16).</mark>
+- titre: Addition ou substitution
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe : CH₂=CH₂ + HBr → CH₃–CH₂Br ; CH₃–CH₂OH → CH₂=CH₂ + H₂O ; CH₃Cl + HO⁻ → CH₃OH + Cl⁻.
+  indice: Ce qui s'ajoute, part ou s'échange.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Addition, élimination, substitution.</mark>

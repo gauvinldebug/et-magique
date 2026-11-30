@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Effet aérosol.
   revoir: cours
+- question: Le second principe impose qu'un transfert thermique spontané va…
+  choix:
+  - nulle part
+  - du chaud vers le froid
+  - du froid vers le chaud
+  - dans les deux sens
+  bonne: 1
+  explication: Une pompe à chaleur a besoin de travail pour l'inverser.
+  revoir: cours

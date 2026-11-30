@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Oui ; il faut 100 pas.</mark>
+- titre: Résolution d'un moteur
+  difficulte: 2
+  type: application
+  enonce: |
+    Un moteur pas à pas fait 200 pas par tour. Quel est l'angle d'un pas ? Combien de pas pour tourner de 90° ?
+  indice: 360 / 200.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>1,8° par pas ; 50 pas pour 90°.</mark>

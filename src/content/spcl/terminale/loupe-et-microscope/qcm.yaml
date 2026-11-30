@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Produit.
   revoir: cours
+- question: Une loupe est…
+  choix:
+  - un miroir
+  - un prisme
+  - une lentille convergente
+  - une lentille divergente
+  bonne: 2
+  explication: Objet entre le foyer et la lentille.
+  revoir: cours

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: On revient dans la gamme.
   revoir: cours
+- question: L'absorbance est…
+  choix:
+  - en W
+  - sans unité
+  - en mol/L
+  - en nm
+  bonne: 1
+  explication: A = log(I₀/I).
+  revoir: cours

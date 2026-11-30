@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Environ 20 cm/s.</mark>
+- titre: Interfrange
+  difficulte: 2
+  type: application
+  enonce: |
+    Fentes d'Young : λ = 650 nm, a = 0,20 mm, D = 2,0 m. Calcule l'interfrange.
+  indice: i = λ D / a.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>i = 650 × 10⁻⁹ × 2,0 / 2,0 × 10⁻⁴ = 6,5 mm.</mark>

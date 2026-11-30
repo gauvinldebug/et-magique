@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Le rein est à 9 cm : il fallait diviser par 2.</mark>'
+- titre: Longueur d'onde
+  difficulte: 2
+  type: application
+  enonce: |
+    Une sonde émet à 5 MHz dans des tissus où v = 1 540 m/s. Calcule la longueur d'onde.
+  indice: λ = v / f.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>λ ≈ 0,31 mm.</mark>

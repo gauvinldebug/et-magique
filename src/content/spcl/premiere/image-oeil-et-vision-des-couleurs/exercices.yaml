@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Il faut l'accord de l'auteur et de chaque élève reconnaissable.</mark>
+- titre: Daltonisme
+  difficulte: 2
+  type: application
+  enonce: |
+    Une personne n'a pas de cônes sensibles au rouge. Comment perçoit-elle un objet rouge ?
+  indice: Absence d'un type de cône.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle le perçoit sombre ou le confond avec d'autres couleurs (vert, brun), car le signal « rouge » manque.</mark>

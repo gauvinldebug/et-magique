@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>L'acide méthanoïque.</mark>
+- titre: Concentration d'un vinaigre
+  difficulte: 3
+  type: application
+  enonce: |
+    On titre 10,0 mL de vinaigre dilué par de la soude à 0,10 mol/L ; VE = 12,0 mL. Calcule la concentration en acide éthanoïque.
+  indice: Proportions 1:1 à l'équivalence.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>C = 0,10 × 12,0 / 10,0 = 0,12 mol/L.</mark>

@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Amplification d''environ 9 : mesure près de dix fois plus fine.</mark>'
+- titre: Quantum d'un CAN 12 bits
+  difficulte: 2
+  type: application
+  enonce: |
+    Un CAN 12 bits travaille sur 0-3,3 V. Calcule son quantum.
+  indice: q = plage / 2ⁿ.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>3,3 / 4 096 ≈ 0,81 mV.</mark>

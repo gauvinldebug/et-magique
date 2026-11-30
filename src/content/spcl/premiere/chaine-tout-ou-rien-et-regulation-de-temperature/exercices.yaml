@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>La température est moins stable ; il faut un écart étroit, compatible avec l'usure du relais.</mark>
+- titre: Programmer un seuil
+  difficulte: 2
+  type: application
+  enonce: |
+    Écris la règle d'un thermostat avec hystérésis : chauffer sous 19 °C, arrêter au-dessus de 21 °C.
+  indice: Deux seuils.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Si T < 19 alors chauffage marche ; si T > 21 alors chauffage arrêt ; entre les deux, l'état reste inchangé.</mark>

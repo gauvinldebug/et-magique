@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: θ ≈ 1,22λ/D.
   revoir: cours
+- question: Une lunette afocale…
+  choix:
+  - n'a pas de lentille
+  - donne une image à l'infini d'un objet à l'infini
+  - n'a pas d'oculaire
+  - donne une image réelle sur un écran
+  bonne: 1
+  explication: Foyers confondus.
+  revoir: cours

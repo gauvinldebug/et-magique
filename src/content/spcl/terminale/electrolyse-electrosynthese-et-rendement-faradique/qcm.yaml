@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Électrons utilisés ailleurs.
   revoir: cours
+- question: Une électrolyse est une transformation…
+  choix:
+  - sans électron
+  - forcée par un générateur
+  - spontanée
+  - nucléaire
+  bonne: 1
+  explication: Inverse d'une pile.
+  revoir: cours

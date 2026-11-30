@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: 80 / 8.
   revoir: cours
+- question: La définition d'une image est…
+  choix:
+  - sa luminosité
+  - son format
+  - son nombre de pixels
+  - sa taille en cm
+  bonne: 2
+  explication: Par exemple 1 920 × 1 080.
+  revoir: cours

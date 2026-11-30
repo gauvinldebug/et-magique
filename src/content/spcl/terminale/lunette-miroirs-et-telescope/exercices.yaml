@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>×675 donnera une image sombre et floue ; pour les galaxies, il faut un grand diamètre.</mark>
+- titre: Lunette astronomique
+  difficulte: 2
+  type: application
+  enonce: |
+    Une lunette a un objectif de focale 900 mm et un oculaire de 10 mm. Calcule son grossissement.
+  indice: G = f₁ / f₂.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>G = 90.</mark>

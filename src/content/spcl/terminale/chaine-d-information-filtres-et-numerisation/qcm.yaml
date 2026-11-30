@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: 10^(−20/20).
   revoir: cours
+- question: Pour numériser un son jusqu'à 20 kHz, la fréquence d'échantillonnage doit être au moins de…
+  choix:
+  - 40 kHz
+  - 20 kHz
+  - 10 kHz
+  - 1 kHz
+  bonne: 0
+  explication: Critère de Shannon.
+  revoir: cours

@@ -59,3 +59,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>On remplace un ion très conducteur par un ion peu conducteur : σ baisse normalement.</mark>'
+- titre: Conductivité d'une solution
+  difficulte: 3
+  type: application
+  enonce: |
+    Calcule la conductivité d'une solution de chlorure de sodium à 1,0 mol/m³ (λNa⁺ = 5,0 mS·m²/mol, λCl⁻ = 7,6 mS·m²/mol).
+  indice: σ = Σ λᵢ [Xᵢ].
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>σ = (5,0 + 7,6) × 1,0 = 12,6 mS/m.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Critère de stabilité.
   revoir: cours
+- question: Un gain proportionnel élevé…
+  choix:
+  - n'a aucun effet
+  - réduit l'erreur mais peut rendre le système instable
+  - supprime toujours les oscillations
+  - ralentit la réponse
+  bonne: 1
+  explication: Compromis précision-stabilité.
+  revoir: cours

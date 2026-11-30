@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Limite entre les deux.
   revoir: cours
+- question: À la résonance, l'amplitude est…
+  choix:
+  - nulle
+  - constante
+  - négative
+  - maximale
+  bonne: 3
+  explication: Fréquence imposée proche de la fréquence propre.
+  revoir: cours

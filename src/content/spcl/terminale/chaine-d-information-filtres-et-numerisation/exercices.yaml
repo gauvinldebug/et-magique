@@ -50,3 +50,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le 100 Hz est un artefact (1 000 − 900) ; il faut échantillonner au-dessus de 1 800 Hz.</mark>
+- titre: Fréquence de coupure RC
+  difficulte: 2
+  type: application
+  enonce: |
+    Un filtre RC a R = 1,0 kΩ et C = 100 nF. Calcule la fréquence de coupure.
+  indice: fc = 1 / (2πRC).
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>fc = 1 / (2π × 10³ × 10⁻⁷) ≈ 1,6 kHz.</mark>

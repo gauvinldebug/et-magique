@@ -53,3 +53,16 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Aucune image réelle : il faut regarder à travers la lentille (effet loupe).</mark>'
+- titre: Position de l'image
+  difficulte: 3
+  type: application
+  enonce: |
+    Une lentille de vergence 10 δ donne l'image d'un objet situé 30 cm avant elle. Calcule la position de l'image et le grandissement.
+  indice: 1/OA' − 1/OA = V.
+  etapes:
+  - type: calcul
+    titre: Position
+    texte: 1/OA' = 10 + 1/(−0,30) ≈ 6,67 donc OA' = 0,15 m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Image 15 cm après la lentille ; γ = 0,15 / (−0,30) = −0,5.</mark>

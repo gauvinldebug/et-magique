@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Entraînement à la vapeur.
   revoir: cours
+- question: En RMN, des protons équivalents donnent…
+  choix:
+  - des signaux différents
+  - aucun signal
+  - un signal par atome de carbone
+  - un même signal
+  bonne: 3
+  explication: Même environnement.
+  revoir: cours

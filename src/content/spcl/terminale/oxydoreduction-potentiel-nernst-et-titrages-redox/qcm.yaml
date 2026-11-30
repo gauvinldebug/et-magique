@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Vitesse, pas thermodynamique.
   revoir: cours
+- question: Le permanganate sert d'indicateur de fin de titrage car…
+  choix:
+  - il précipite
+  - il change le pH
+  - il est violet et ses produits sont incolores
+  - il est incolore
+  bonne: 2
+  explication: Persistance de la teinte violette.
+  revoir: cours

@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>λ = 60 cm.</mark>
+- titre: Corde de guitare
+  difficulte: 3
+  type: application
+  enonce: |
+    Une corde de 65 cm vibre sur son fondamental à 110 Hz. Calcule la célérité de l'onde sur la corde.
+  indice: f₁ = v / 2L.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>v = 2 × 0,65 × 110 = 143 m/s.</mark>

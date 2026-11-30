@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Changement de pente.
   revoir: cours
+- question: La conductivité d'une solution ionique augmente…
+  choix:
+  - sans ions
+  - avec le volume
+  - avec la concentration en ions
+  - quand on dilue
+  bonne: 2
+  explication: Loi de Kohlrausch.
+  revoir: cours

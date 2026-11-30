@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: De l'ordre de 1/20 s.
   revoir: cours
+- question: La rétine contient…
+  choix:
+  - des pixels
+  - des cônes et des bâtonnets
+  - uniquement des cônes
+  - des lentilles
+  bonne: 1
+  explication: Les bâtonnets servent à la vision nocturne.
+  revoir: cours

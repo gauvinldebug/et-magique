@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Oui, réaction totale (K ≈ 10¹⁵·⁶) : le cuivre se couvre d''argent.</mark>'
+- titre: Titrage par le permanganate
+  difficulte: 3
+  type: application
+  enonce: |
+    On titre 10,0 mL de Fe²⁺ par MnO₄⁻ à 0,020 mol/L ; VE = 12,0 mL. Sachant que MnO₄⁻ + 5 Fe²⁺ + 8 H⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O, calcule [Fe²⁺].
+  indice: n(Fe²⁺) = 5 n(MnO₄⁻).
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>[Fe²⁺] = 5 × 0,020 × 12,0 / 10,0 = 0,12 mol/L.</mark>

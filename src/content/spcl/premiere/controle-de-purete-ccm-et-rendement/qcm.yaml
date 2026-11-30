@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Il s'épuise le premier.
   revoir: cours
+- question: En CCM, deux taches au même niveau que la référence indiquent…
+  choix:
+  - l'absence de produit
+  - que le produit contient l'espèce de référence
+  - une erreur
+  - un produit pur forcément
+  bonne: 1
+  explication: Même Rf.
+  revoir: cours

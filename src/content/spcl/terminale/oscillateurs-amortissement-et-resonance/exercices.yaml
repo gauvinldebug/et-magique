@@ -47,3 +47,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le diapason vibre à 300 Hz, avec une faible amplitude car loin de sa résonance.</mark>
+- titre: Pendule simple
+  difficulte: 2
+  type: application
+  enonce: |
+    Calcule la période d'un pendule de 1,0 m (g = 9,8 m/s²).
+  indice: T = 2π √(ℓ/g).
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>T = 2π √(1,0/9,8) ≈ 2,0 s.</mark>

@@ -62,3 +62,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>5,8 mL à la burette, ou 4,6 g pesés.</mark>
+- titre: Lavage d'une phase
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi lave-t-on une phase organique avec une solution d'hydrogénocarbonate de sodium après une estérification ?
+  indice: Éliminer l'acide.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour éliminer l'acide restant, qui réagit et passe en phase aqueuse sous forme d'ion carboxylate (avec dégagement de CO₂).</mark>

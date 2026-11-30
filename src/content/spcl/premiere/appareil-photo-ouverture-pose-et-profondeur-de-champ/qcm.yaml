@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Aucune information nouvelle.
   revoir: cours
+- question: Un temps de pose long risque de donner…
+  choix:
+  - une image floue si le sujet bouge
+  - une image plus nette
+  - des couleurs inversées
+  - une image noire
+  bonne: 0
+  explication: Flou de bougé.
+  revoir: cours

@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Les pigments suivent la synthèse soustractive : on obtient du vert, pas du blanc.</mark>'
+- titre: Couleur perçue
+  difficulte: 2
+  type: application
+  enonce: |
+    Un objet jaune est éclairé en lumière rouge. Quelle couleur paraît-il ?
+  indice: Il diffuse rouge et vert.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Rouge : il diffuse le rouge reçu.</mark>'

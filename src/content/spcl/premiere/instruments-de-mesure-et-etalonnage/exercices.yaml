@@ -59,3 +59,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Il faut diluer l'échantillon pour revenir dans la gamme, ou élargir la gamme.</mark>
+- titre: Courbe d'étalonnage
+  difficulte: 2
+  type: application
+  enonce: |
+    Un thermocouple donne 2,0 mV à 50 °C et 4,0 mV à 100 °C, de façon linéaire depuis 0. Quelle température pour 3,2 mV ?
+  indice: Proportionnalité.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>3,2 / 0,040 = 80 °C.</mark>

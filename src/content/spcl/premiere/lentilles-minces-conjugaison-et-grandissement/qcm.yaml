@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Objet entre F et O.
   revoir: cours
+- question: La vergence d'une lentille de focale 20 cm vaut…
+  choix:
+  - 0,2 δ
+  - 50 δ
+  - 5 δ
+  - 20 δ
+  bonne: 2
+  explication: V = 1/f' en mètres.
+  revoir: cours

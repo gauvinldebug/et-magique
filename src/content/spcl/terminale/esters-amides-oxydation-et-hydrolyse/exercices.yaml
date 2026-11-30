@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Anhydride éthanoïque ; sous-produit : acide éthanoïque.</mark>'
+- titre: Hydrolyse d'un ester
+  difficulte: 2
+  type: application
+  enonce: |
+    Écris les produits de l'hydrolyse de l'éthanoate d'éthyle.
+  indice: Inverse de l'estérification.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Acide éthanoïque et éthanol.</mark>

@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Elle ne crée rien : elle transfère de l''énergie prise dehors, grâce au travail fourni.</mark>'
+- titre: COP d'une pompe à chaleur
+  difficulte: 2
+  type: application
+  enonce: |
+    Une pompe à chaleur fournit 12 kWh de chaleur en consommant 3 kWh électriques. Calcule son COP et l'énergie prise à l'extérieur.
+  indice: COP = Q chaud / W.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>COP = 4 ; elle prélève 9 kWh à la source froide.</mark>

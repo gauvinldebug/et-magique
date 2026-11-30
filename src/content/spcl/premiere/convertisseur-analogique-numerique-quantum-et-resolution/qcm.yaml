@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Étaler le signal.
   revoir: cours
+- question: Un CAN de 12 bits distingue…
+  choix:
+  - 4 096 valeurs
+  - 1 024 valeurs
+  - 256 valeurs
+  - 12 valeurs
+  bonne: 0
+  explication: 2¹².
+  revoir: cours
