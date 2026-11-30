@@ -23,3 +23,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Stable, précis à 2 %, avec un dépassement notable : le gain est peut-être un peu fort.</mark>'
+- titre: Écart statique
+  difficulte: 2
+  type: application
+  enonce: |
+    Un chauffe-eau reçoit une consigne de 50 °C et se stabilise à 48 °C. Calcule l'écart statique en °C et en pourcentage. Comment l'annuler ?
+  indice: Consigne − valeur finale.
+  etapes:
+  - type: calcul
+    titre: Écart
+    texte: 50 − 48 = 2 °C, soit 2 / 50 = 4 %.
+  - type: methode
+    titre: Amélioration
+    texte: Ajouter une action intégrale au correcteur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 °C, soit 4 %, annulé par une action intégrale.</mark>
+- titre: Dépassement
+  difficulte: 2
+  type: methode
+  enonce: |
+    Un moteur reçoit une consigne de 100 rad/s. Sa vitesse monte jusqu'à 115 rad/s puis se stabilise à 100 rad/s. Calcule le dépassement.
+  indice: (max − final) / final.
+  etapes:
+  - type: calcul
+    titre: Dépassement
+    texte: (115 − 100) / 100 = 0,15, soit 15 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>15 % de dépassement, sans écart statique.</mark>
+- titre: Régulateur de vitesse
+  difficulte: 2
+  type: application
+  enonce: |
+    Dans le régulateur de vitesse d'une voiture, identifie la consigne, le capteur, l'actionneur et une perturbation.
+  indice: Boucle fermée.
+  etapes:
+  - type: methode
+    titre: Éléments
+    texte: 'Consigne : la vitesse choisie. Capteur : capteur de vitesse de roue. Actionneur : moteur (via l''injection ou le papillon). Perturbation : une montée ou le vent.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Vitesse choisie, capteur de roue, moteur, pente ou vent.</mark>

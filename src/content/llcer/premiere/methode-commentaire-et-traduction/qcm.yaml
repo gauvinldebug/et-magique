@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Pas de mot à mot.
   revoir: cours
+- question: '*I have lived here for ten years* se traduit par :'
+  choix:
+  - Je vivrai ici dix ans.
+  - J'habitais ici il y a dix ans.
+  - J'habite ici depuis dix ans.
+  - J'ai vécu ici pendant dix ans (et je suis parti).
+  bonne: 2
+  explication: 'Present perfect + for : action qui dure encore.'
+  revoir: cours
+- question: 'Le *free indirect speech* est :'
+  choix:
+  - un monologue à voix haute
+  - le discours indirect libre
+  - le dialogue théâtral
+  - la traduction mot à mot
+  bonne: 1
+  explication: On entend la voix du personnage sans guillemets ni verbe introducteur.
+  revoir: cours

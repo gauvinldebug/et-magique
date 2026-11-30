@@ -56,6 +56,40 @@ On lit tout le passage avant de commencer. On identifie les temps (le *preterite
 
 On relit en oubliant l'anglais : le français doit sonner naturel. Puis on vérifie qu'aucun mot n'a été oublié et que le niveau de langue est respecté.
 
+## 5. Analyser la langue : les outils du commentaire
+
+Pour éviter la paraphrase, il faut décrire **comment** le texte produit un effet. Quelques outils suffisent :
+
+- **Le lexique** : les champs lexicaux (*the semantic field of death*), les registres (formel, familier), les mots connotés.
+- **Les figures** : *simile* (comparaison avec *like* ou *as*), *metaphor*, *personification*, *alliteration*, *repetition*, *oxymoron*.
+- **La syntaxe** : phrases longues ou courtes, accumulation, questions rhétoriques.
+- **Le discours rapporté** : *direct speech*, *indirect speech*, *free indirect speech* (le discours indirect libre, où l'on entend la voix du personnage sans guillemets).
+- **Le temps** : retours en arrière (*flashback*), ellipses, ralentissements.
+
+Chaque remarque suit le même schéma : **procédé + citation + effet**. Par exemple : *The repetition of "alone" (l. 4 and 7) stresses the character's isolation.*
+
+## 6. Les pièges grammaticaux de la traduction
+
+Certaines structures anglaises n'ont pas d'équivalent direct :
+
+- le **present perfect** (*I have lived here for ten years*) se traduit par un présent français avec « depuis » : « j'habite ici depuis dix ans » ;
+- la **forme progressive** (*She was reading*) se traduit souvent par un imparfait, parfois par « être en train de » ;
+- le **passif** anglais est plus fréquent qu'en français : *He was told* se traduit volontiers par « on lui dit » ;
+- les **verbes à particule** (*to give up*, *to look after*) changent de sens selon la particule : il faut traduire le groupe entier ;
+- le **génitif** (*my mother's house*) se retourne : « la maison de ma mère ».
+
+Enfin, l'anglais utilise souvent un verbe précis là où le français emploie un verbe général et un complément : *He tiptoed into the room* devient « il entra dans la pièce sur la pointe des pieds » (on appelle cela un **chassé-croisé**).
+
+## 7. Un exemple de paragraphe de commentaire
+
+Voici comment rédiger un paragraphe complet, à partir d'un extrait imaginé où un personnage attend seul dans une gare la nuit :
+
+*The atmosphere of the scene is one of loneliness. First, the setting reinforces the character's isolation: the station is described as "empty" and "silent" (l. 3), and the only sound is "the ticking of the clock" (l. 5). This detail suggests that time passes slowly and painfully. Moreover, the narrator uses a third-person point of view focused on the character, so that the reader shares her anxiety. Finally, the short sentences at the end of the passage, such as "Nobody came." (l. 12), create a sense of disappointment.*
+
+On repère la structure : une **idée** en début de paragraphe (*topic sentence*), puis deux ou trois **arguments**, chacun appuyé sur une **citation courte** avec la ligne, et une **analyse** de l'effet. Les connecteurs (*first, moreover, finally*) guident le lecteur.
+
+Ce modèle vaut pour tous les paragraphes du commentaire. Une citation sans analyse ne rapporte rien ; une analyse sans citation n'est pas prouvée.
+
 ## Exemple guidé
 
 Traduire *He eventually realised that she had actually left.*

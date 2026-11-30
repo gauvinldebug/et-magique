@@ -23,3 +23,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Le système ne respecte pas l''exigence et le modèle surestime l''autonomie de plus de 10 % : il faut l''affiner.</mark>'
+- titre: Exigence ou solution ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    Classe : « autonomie d'au moins 60 km » ; « utiliser une batterie lithium-ion » ; « masse inférieure à 25 kg » ; « moteur dans le moyeu arrière ».
+  indice: Une exigence dit quoi, une solution dit comment.
+  etapes:
+  - type: methode
+    titre: Exigences
+    texte: Autonomie d'au moins 60 km ; masse inférieure à 25 kg.
+  - type: methode
+    titre: Solutions
+    texte: Batterie lithium-ion ; moteur dans le moyeu arrière.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux exigences mesurables, deux solutions techniques.</mark>
+- titre: Écart sur l'autonomie
+  difficulte: 2
+  type: methode
+  enonce: |
+    L'autonomie attendue est de 60 km. Les essais donnent 54 km. Calcule l'écart relatif et conclus.
+  indice: Écart = (mesuré − attendu) / attendu.
+  etapes:
+  - type: calcul
+    titre: Écart
+    texte: (54 − 60) / 60 = −0,10, soit −10 %.
+  - type: methode
+    titre: Conclusion
+    texte: 'L''exigence n''est pas respectée : il faut une batterie plus grande ou réduire la consommation.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>−10 % : exigence non satisfaite.</mark>'
+- titre: Les acteurs
+  difficulte: 1
+  type: application
+  enonce: |
+    Pour une porte de garage automatique, cite deux acteurs d'un diagramme de cas d'utilisation et ce qu'ils font.
+  indice: Personnes ou systèmes extérieurs.
+  etapes:
+  - type: methode
+    titre: Acteurs
+    texte: 'L''utilisateur : ouvrir ou fermer la porte avec la télécommande. Le technicien : régler et entretenir le système.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'utilisateur et le technicien, par exemple.</mark>

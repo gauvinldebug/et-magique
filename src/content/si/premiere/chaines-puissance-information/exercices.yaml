@@ -23,3 +23,54 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le moteur convertit l'électrique en mécanique.</mark>
+- titre: Chaîne d'un ascenseur
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pour un ascenseur, associe chaque élément à sa fonction : bouton d'appel, carte de commande, variateur, moteur, réducteur et poulie, capteur de position en cabine.
+  indice: Acquérir, traiter, communiquer ; alimenter, distribuer, convertir, transmettre.
+  etapes:
+  - type: methode
+    titre: Chaîne d'information
+    texte: 'Bouton d''appel et capteur de position : acquérir. Carte de commande : traiter et communiquer.'
+  - type: methode
+    titre: Chaîne de puissance
+    texte: 'Variateur : distribuer. Moteur : convertir. Réducteur et poulie : transmettre.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux capteurs et une carte pour l'information ; variateur, moteur et transmission pour la puissance.</mark>
+- titre: Logique ou analogique ?
+  difficulte: 2
+  type: application
+  enonce: |
+    Quel type de capteur choisir pour : détecter qu'une fenêtre est ouverte ; mesurer la température d'une pièce au degré près ; savoir si un objet est sur un tapis roulant ?
+  indice: Deux états ou une valeur.
+  etapes:
+  - type: methode
+    titre: Fenêtre
+    texte: 'Logique : ILS ou fin de course.'
+  - type: methode
+    titre: Température
+    texte: Analogique (thermistance) ou numérique.
+  - type: methode
+    titre: Objet sur tapis
+    texte: 'Logique : détecteur infrarouge.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Logique, analogique, logique.</mark>
+- titre: Le préactionneur ne convertit pas
+  difficulte: 3
+  type: piege
+  enonce: |
+    Un élève écrit : « Le variateur convertit l'énergie électrique en énergie mécanique. » Corrige.
+  indice: Distribuer ou convertir.
+  etapes:
+  - type: methode
+    titre: Rôle du variateur
+    texte: Il distribue et module l'énergie électrique envoyée au moteur, selon les ordres de la commande.
+  - type: methode
+    titre: Conversion
+    texte: C'est le moteur, actionneur, qui convertit l'énergie électrique en mécanique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le variateur distribue ; le moteur convertit.</mark>

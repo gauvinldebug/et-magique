@@ -23,3 +23,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>À 0,8 m de l'axe, de l'autre côté.</mark>
+- titre: La brouette
+  difficulte: 2
+  type: methode
+  enonce: |
+    Une brouette porte une charge de 600 N dont le centre de gravité est à 0,4 m de l'axe de la roue. Les poignées sont à 1,2 m de l'axe. Quelle force verticale faut-il exercer pour la soulever ? Quelle action supporte la roue ?
+  indice: Moments à l'axe de la roue, puis somme des forces.
+  etapes:
+  - type: calcul
+    titre: Moments en la roue
+    texte: F × 1,2 − 600 × 0,4 = 0, donc F = 240 / 1,2 = 200 N.
+  - type: calcul
+    titre: Somme des forces
+    texte: Roue + 200 − 600 = 0, donc la roue supporte 400 N.
+  - type: conc
+    titre: Réponse
+    texte: <mark>200 N aux poignées, 400 N sur la roue.</mark>
+- titre: Force inclinée
+  difficulte: 3
+  type: piege
+  enonce: |
+    On serre un écrou avec une clé de 30 cm en exerçant 100 N, mais la force fait un angle de 60° avec le manche. Quel est le moment de serrage ?
+  indice: Le bras de levier est la distance perpendiculaire.
+  etapes:
+  - type: calcul
+    titre: Bras de levier
+    texte: d = 0,30 × sin 60° ≈ 0,26 m.
+  - type: calcul
+    titre: Moment
+    texte: M = 100 × 0,26 ≈ 26 N·m.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Environ 26 N·m, et non 30 N·m : seule la composante perpendiculaire fait tourner.</mark>'
+- titre: Contrepoids d'une grue
+  difficulte: 2
+  type: application
+  enonce: |
+    Une grue porte une charge de 500 kg à 10 m de son mât. Quelle masse de contrepoids placer à 5 m de l'autre côté pour équilibrer ?
+  indice: g se simplifie.
+  etapes:
+  - type: calcul
+    titre: Équilibre des moments
+    texte: 500 × g × 10 = m × g × 5, donc m = 5 000 / 5 = 1 000 kg.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un contrepoids de 1 000 kg.</mark>

@@ -23,3 +23,54 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Swift dénonce l'indifférence envers les pauvres.</mark>
+- titre: Une chambre à soi
+  difficulte: 2
+  type: application
+  enonce: |
+    Explique l'argument de Virginia Woolf avec l'exemple de Judith Shakespeare.
+  indice: Conditions matérielles.
+  etapes:
+  - type: methode
+    titre: Argument
+    texte: 'Le talent ne suffit pas : pour créer, il faut de l''argent, du temps et un lieu à soi.'
+  - type: methode
+    titre: Exemple
+    texte: Judith, aussi douée que son frère, n'a ni éducation ni liberté ; son génie reste étouffé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'absence d'œuvres de femmes s'explique par leurs conditions de vie, pas par un manque de talent.</mark>
+- titre: Deeds, not words
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduis la devise des suffragettes et explique ce qu'elle révèle de leur stratégie.
+  indice: Action directe.
+  etapes:
+  - type: methode
+    titre: Traduction
+    texte: Des actes, pas des mots.
+  - type: methode
+    titre: Stratégie
+    texte: 'Les pétitions ne suffisant pas, elles choisissent l''action directe : manifestations, grèves de la faim, coups d''éclat.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une stratégie d'action, au-delà des discours.</mark>
+- titre: Commenter une photographie
+  difficulte: 3
+  type: methode
+  enonce: |
+    Quels éléments analyser pour commenter en anglais une photographie militante ?
+  indice: Grille d'analyse.
+  etapes:
+  - type: methode
+    titre: Contexte
+    texte: Date, lieu, événement.
+  - type: methode
+    titre: Composition
+    texte: Cadrage, regard, gestes, couleurs, légende.
+  - type: methode
+    titre: Portée
+    texte: Pourquoi l'image est devenue un symbole.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Contexte, composition et portée, comme pour un texte.</mark>

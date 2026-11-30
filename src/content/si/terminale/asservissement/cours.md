@@ -59,6 +59,27 @@ Le **temps de réponse à 5 %** est le temps au bout duquel la sortie reste dans
 
 Le plus simple : commande = K × écart. Plus K est grand, plus la réaction est forte : le système est plus rapide et l'écart final plus faible, mais le risque de **dépassement** et d'**oscillation** augmente. Le réglage est un compromis. D'autres correcteurs ajoutent une action **intégrale**, qui annule l'écart statique.
 
+## 4. Les actions proportionnelle, intégrale et dérivée
+
+Le correcteur le plus utilisé dans l'industrie est le **PID**, qui combine trois actions :
+
+- l'action **proportionnelle** (P) : la commande est proportionnelle à l'écart. Elle réagit vite, mais laisse souvent un écart statique ;
+- l'action **intégrale** (I) : la commande tient compte de l'écart accumulé dans le temps. Tant qu'un écart subsiste, même petit, la commande augmente. Elle **annule l'écart statique**, mais peut rendre le système plus lent et plus oscillant ;
+- l'action **dérivée** (D) : la commande tient compte de la vitesse de variation de l'écart. Elle anticipe et **amortit** les oscillations, mais elle est sensible au bruit des capteurs.
+
+Le réglage consiste à doser ces trois actions pour obtenir le meilleur compromis entre stabilité, précision et rapidité.
+
+## 5. Lire et chiffrer une réponse
+
+Face à une courbe de réponse à un échelon de consigne, on relève :
+
+- la **valeur finale** atteinte ;
+- l'**écart statique** : consigne − valeur finale, souvent en pourcentage de la consigne ;
+- le **dépassement** : (valeur maximale − valeur finale) / valeur finale, en pourcentage. Un dépassement nul signifie que la sortie monte sans dépasser ;
+- le **temps de réponse à 5 %**.
+
+Dans un **schéma-bloc**, chaque bloc transforme son entrée en sortie. Pour un bloc de **gain** K, sortie = K × entrée en régime établi. Un capteur qui délivre 0,1 V par °C a un gain de 0,1 V/°C. Les blocs en série se multiplient.
+
 ## Exemple guidé
 
 Un four reçoit une consigne de 200 °C. Il atteint 190 °C et s'y stabilise après 12 min. Il était passé à 95 % de sa valeur finale à 8 min et n'en est plus sorti.

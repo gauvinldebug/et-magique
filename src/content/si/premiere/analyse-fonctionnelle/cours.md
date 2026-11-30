@@ -60,6 +60,31 @@ L'ingénieur compare trois valeurs d'une même grandeur :
 
 L'**écart** entre attendu et mesuré dit si le système respecte le cahier des charges. L'écart entre mesuré et simulé dit si le **modèle** est fidèle. On l'exprime souvent en pourcentage : écart = (mesuré − simulé) / mesuré.
 
+## 4. Écrire un diagramme des exigences
+
+Le diagramme des exigences part d'une exigence générale et la décompose en exigences plus précises. Chaque exigence porte un identifiant (Id), un texte et, si possible, une valeur.
+
+Exemple pour un vélo à assistance électrique :
+
+- **1. Assister le cycliste** ;
+  - 1.1 Vitesse maximale assistée : 25 km/h (exigence réglementaire) ;
+  - 1.2 Autonomie : au moins 60 km sur parcours mixte ;
+- **2. Être utilisable par tous** ;
+  - 2.1 Masse : au plus 25 kg ;
+  - 2.2 Temps de recharge : moins de 5 h.
+
+Les liens précisent les relations : une exigence peut en **contenir** d'autres, ou être **satisfaite** par un bloc (la batterie satisfait l'exigence d'autonomie). Cela permet de savoir, si une exigence n'est pas respectée, quel élément modifier.
+
+## 5. La démarche de l'ingénieur
+
+Le développement d'un produit suit souvent un **cycle en V** :
+
+1. on descend la branche gauche du besoin vers la conception détaillée : analyse du besoin, exigences, architecture, conception des composants ;
+2. on fabrique ;
+3. on remonte la branche droite en vérifiant à chaque niveau : tests des composants, tests d'intégration, validation finale face au besoin.
+
+Chaque étape de la branche de droite répond à une étape de la branche de gauche. On parle de **vérification** (le système respecte-t-il les exigences ?) et de **validation** (répond-il au besoin réel de l'utilisateur ?). Un produit peut respecter toutes ses exigences et pourtant mal répondre au besoin si celles-ci étaient mal écrites.
+
 ## Exemple guidé
 
 Une porte de garage doit s'ouvrir en moins de 15 s. On mesure 17 s, la simulation donne 16 s.

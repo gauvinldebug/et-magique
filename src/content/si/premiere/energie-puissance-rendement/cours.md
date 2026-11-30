@@ -58,6 +58,29 @@ Un moteur électrique a souvent un rendement de 70 à 95 %, un réducteur à eng
 
 Avec une batterie d'énergie E et une puissance absorbée P, l'autonomie est t = E / P. Une batterie de 500 Wh qui alimente un moteur absorbant 250 W tient 2 h, si l'on néglige les autres consommations.
 
+## 4. Énergie potentielle et énergie cinétique
+
+Quand un système soulève une charge ou la met en mouvement, l'énergie fournie se retrouve sous deux formes mécaniques :
+
+- l'**énergie potentielle de pesanteur** : Ep = m × g × h. Soulever 100 kg de 3 m demande au moins 100 × 9,81 × 3 ≈ 2 943 J ;
+- l'**énergie cinétique** : Ec = ½ × m × v² en translation, Ec = ½ × J × ω² en rotation. Elle augmente avec le carré de la vitesse : doubler la vitesse multiplie l'énergie par quatre.
+
+Ces formules permettent de calculer la **puissance utile moyenne** d'un système : P = E / t. Un monte-charge qui élève 300 kg de 12 m en 20 s fournit une puissance utile moyenne de 300 × 9,81 × 12 / 20 ≈ 1 766 W.
+
+## 5. Le bilan énergétique d'une chaîne
+
+Un **bilan énergétique** représente, étape par étape, l'énergie entrante, l'énergie transmise et les pertes. On le dessine souvent sous forme de flèches dont la largeur est proportionnelle à l'énergie (diagramme de Sankey).
+
+Les pertes ont des origines différentes :
+
+- **effet Joule** dans les câbles et les bobinages (échauffement) ;
+- **frottements** dans les engrenages, les roulements, les guidages ;
+- **pertes magnétiques** dans les moteurs et transformateurs.
+
+Toutes finissent en **chaleur**. C'est pourquoi les moteurs et les batteries chauffent, et qu'il faut parfois les refroidir. Améliorer le rendement, c'est réduire ces pertes : câbles plus gros, roulements de meilleure qualité, moteurs plus efficaces.
+
+Le stockage d'énergie est souvent donné en **ampères-heures** pour une batterie. L'énergie vaut alors E = U × Q : une batterie de 36 V et 10 Ah stocke 360 Wh.
+
 ## Exemple guidé
 
 Un moteur absorbe 36 V × 8 A. Il entraîne un réducteur de rendement 0,9. En sortie, le couple vaut 40 N·m à 60 tr/min.

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Sur ordre.
   revoir: cours
+- question: 'Un capteur de fin de course fournit un signal :'
+  choix:
+  - logique (tout ou rien)
+  - analogique
+  - de puissance
+  - hydraulique
+  bonne: 0
+  explication: Il indique seulement si la position est atteinte.
+  revoir: cours
+- question: 'Un vérin pneumatique convertit :'
+  choix:
+  - l'énergie électrique en chaleur
+  - une rotation en information
+  - une translation en électricité
+  - l'énergie de l'air comprimé en translation
+  bonne: 3
+  explication: Il est rapide mais peu précis.
+  revoir: cours

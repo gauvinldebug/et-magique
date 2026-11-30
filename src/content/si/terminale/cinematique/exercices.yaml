@@ -23,3 +23,51 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>4 m au total.</mark>
+- titre: Vis à billes
+  difficulte: 2
+  type: application
+  enonce: |
+    Une vis de pas 5 mm est entraînée à 1 200 tr/min. Quelle est la vitesse de l'écrou en mm/s puis en m/s ?
+  indice: v = p × N / 60.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: v = 5 × 1 200 / 60 = 100 mm/s.
+  - type: calcul
+    titre: Conversion
+    texte: 100 mm/s = 0,1 m/s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,1 m/s.</mark>
+- titre: Train à deux étages
+  difficulte: 3
+  type: methode
+  enonce: |
+    Un réducteur comporte deux étages : 20 dents menantes sur 60 menées, puis 15 dents menantes sur 45 menées. Moteur à 1 800 tr/min. Vitesse de sortie ?
+  indice: Multiplier les rapports.
+  etapes:
+  - type: calcul
+    titre: Rapport global
+    texte: k = (20 / 60) × (15 / 45) = 1/3 × 1/3 = 1/9.
+  - type: calcul
+    titre: Vitesse de sortie
+    texte: 1 800 / 9 = 200 tr/min.
+  - type: conc
+    titre: Réponse
+    texte: <mark>200 tr/min.</mark>
+- titre: Accélération d'un portail
+  difficulte: 2
+  type: application
+  enonce: |
+    Un portail coulissant passe de 0 à 0,2 m/s en 0,5 s. Calcule l'accélération et la distance parcourue pendant cette phase.
+  indice: a = v / t ; d = ½ v t.
+  etapes:
+  - type: calcul
+    titre: Accélération
+    texte: a = 0,2 / 0,5 = 0,4 m/s².
+  - type: calcul
+    titre: Distance
+    texte: d = ½ × 0,2 × 0,5 = 0,05 m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,4 m/s² et 5 cm.</mark>

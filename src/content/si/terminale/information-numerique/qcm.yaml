@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Pour ne rien rater.
   revoir: cours
+- question: 'En code ASCII, le caractère « A » vaut :'
+  choix:
+  - '97'
+  - '41'
+  - '65'
+  - '1'
+  bonne: 2
+  explication: 65 en décimal, 0x41 en hexadécimal.
+  revoir: cours
+- question: 'Un signal MLI de 5 V avec un rapport cyclique de 50 % donne une tension moyenne de :'
+  choix:
+  - 10 V
+  - 2,5 V
+  - 5 V
+  - 0 V
+  bonne: 1
+  explication: U moy = α × U.
+  revoir: cours

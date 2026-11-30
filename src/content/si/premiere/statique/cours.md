@@ -62,6 +62,29 @@ En pratique, dans un problème plan, on écrit deux équations de forces (horizo
 
 On choisit le point de calcul des moments là où passent les forces inconnues : leur moment y est nul, ce qui simplifie le calcul.
 
+## 4. Modéliser les liaisons
+
+Un solide est relié à d'autres par des **liaisons**. Chaque liaison transmet certaines actions et pas d'autres. Dans un problème plan, on retient trois modèles :
+
+| Liaison | Exemple | Action transmise (liaison parfaite) |
+|---|---|---|
+| Appui ponctuel | une roue posée sur le sol | une force perpendiculaire au contact |
+| Pivot | une charnière, une articulation | une force qui passe par l'axe, de direction inconnue (deux composantes X et Y), pas de moment autour de l'axe |
+| Encastrement | une étagère vissée au mur | une force (X, Y) et un moment |
+
+Le mot **parfaite** signifie qu'on néglige les frottements. C'est pourquoi le moment d'une liaison pivot parfaite autour de son axe est nul : c'est ce qui permet de choisir son centre comme point de calcul des moments.
+
+Un câble ou un ressort tendu exerce une force dirigée selon sa propre direction. Un appui ponctuel ne peut que pousser, jamais tirer : si le calcul donne une force négative, le contact est perdu (la roue décolle).
+
+## 5. Les cas de deux et trois forces
+
+Deux cas particuliers permettent de résoudre vite, parfois graphiquement :
+
+- un solide soumis à **deux forces** est en équilibre si elles ont la même droite d'action, la même intensité et des sens opposés. Une bielle articulée à ses deux extrémités, sans charge entre les deux, travaille ainsi : l'effort est dirigé selon l'axe de la bielle ;
+- un solide soumis à **trois forces** non parallèles est en équilibre si leurs droites d'action sont **concourantes** (elles se coupent en un même point) et si leur somme vectorielle est nulle : on peut alors tracer un triangle des forces fermé.
+
+Ces règles servent à trouver une direction inconnue avant tout calcul.
+
 ## Exemple guidé
 
 Une barre horizontale, articulée en A, porte une charge de 200 N à 1,5 m de A. Un câble vertical la retient à 0,5 m de A. Effort dans le câble ?

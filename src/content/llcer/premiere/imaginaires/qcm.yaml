@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Contrôle de la pensée.
   revoir: cours
+- question: '*Strange Case of Dr Jekyll and Mr Hyde* (1886) est de :'
+  choix:
+  - Robert Louis Stevenson
+  - Oscar Wilde
+  - Bram Stoker
+  - Mary Shelley
+  bonne: 0
+  explication: Un récit du double dans le Londres victorien.
+  revoir: cours
+- question: '*The uncanny* désigne :'
+  choix:
+  - un monstre précis
+  - une utopie
+  - un jeu de mots
+  - le familier qui devient étrangement inquiétant
+  bonne: 3
+  explication: Notion analysée par Freud.
+  revoir: cours

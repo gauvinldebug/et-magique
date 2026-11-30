@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Énergie, information, matière.
   revoir: cours
+- question: '« Le vélo utilise un moteur dans le moyeu » est :'
+  choix:
+  - un acteur
+  - un cas d'utilisation
+  - une solution technique
+  - une exigence
+  bonne: 2
+  explication: Une exigence dit ce qui est attendu, pas comment l'obtenir.
+  revoir: cours
+- question: 'Dans un cycle en V, la validation vérifie que le produit :'
+  choix:
+  - coûte moins cher
+  - répond au besoin réel de l'utilisateur
+  - a été fabriqué rapidement
+  - contient tous les composants
+  bonne: 1
+  explication: La vérification contrôle les exigences, la validation le besoin.
+  revoir: cours

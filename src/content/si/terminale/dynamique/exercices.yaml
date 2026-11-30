@@ -23,3 +23,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>20 N·m.</mark>
+- titre: Chariot freiné
+  difficulte: 2
+  type: application
+  enonce: |
+    Un chariot de 50 kg est poussé avec 100 N. Les frottements valent 20 N. Calcule son accélération et sa vitesse après 3 s, départ arrêté.
+  indice: Σ F = m × a.
+  etapes:
+  - type: calcul
+    titre: Accélération
+    texte: a = (100 − 20) / 50 = 1,6 m/s².
+  - type: calcul
+    titre: Vitesse
+    texte: v = 1,6 × 3 = 4,8 m/s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1,6 m/s², puis 4,8 m/s au bout de 3 s.</mark>
+- titre: Lancer un volant d'inertie
+  difficulte: 3
+  type: methode
+  enonce: |
+    Un moteur exerce un couple de 10 N·m sur un volant de moment d'inertie 0,5 kg·m². Combien de temps pour atteindre 100 rad/s, frottements négligés ?
+  indice: α = C / J ; t = ω / α.
+  etapes:
+  - type: calcul
+    titre: Accélération angulaire
+    texte: α = 10 / 0,5 = 20 rad/s².
+  - type: calcul
+    titre: Durée
+    texte: t = 100 / 20 = 5 s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>5 secondes.</mark>
+- titre: Inertie ramenée
+  difficulte: 3
+  type: application
+  enonce: |
+    Une charge de moment d'inertie 2 kg·m² est entraînée par un moteur via un réducteur de rapport 1/10. Quelle inertie « voit » le moteur ?
+  indice: Diviser par le carré du rapport.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: J ramenée = 2 / 10² = 0,02 kg·m².
+  - type: conc
+    titre: Réponse
+    texte: '<mark>0,02 kg·m² : le réducteur rend la charge 100 fois plus facile à accélérer pour le moteur.</mark>'

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Un document à part entière.
   revoir: cours
+- question: '*In the foreground* signifie :'
+  choix:
+  - en gros plan
+  - dans la légende
+  - au premier plan
+  - à l'arrière-plan
+  bonne: 2
+  explication: 'Background : arrière-plan.'
+  revoir: cours
+- question: 'Dans la conclusion d''une synthèse, on :'
+  choix:
+  - donne seulement son avis personnel
+  - répond clairement à la question posée
+  - présente un nouveau document
+  - résume chaque document
+  bonne: 1
+  explication: On peut ensuite ouvrir vers une œuvre étudiée.
+  revoir: cours

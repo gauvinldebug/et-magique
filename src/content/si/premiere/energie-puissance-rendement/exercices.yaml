@@ -23,3 +23,54 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>2 heures, en négligeant les autres pertes.</mark>
+- titre: Le monte-charge
+  difficulte: 3
+  type: methode
+  enonce: |
+    Un monte-charge élève 300 kg de 12 m en 20 s. Son rendement global est de 0,75. Calcule l'énergie utile, la puissance utile et la puissance absorbée.
+  indice: Ep = m g h ; P = E / t ; P abs = P utile / η.
+  etapes:
+  - type: calcul
+    titre: Énergie utile
+    texte: Ep = 300 × 9,81 × 12 ≈ 35 316 J.
+  - type: calcul
+    titre: Puissance utile
+    texte: P = 35 316 / 20 ≈ 1 766 W.
+  - type: calcul
+    titre: Puissance absorbée
+    texte: 1 766 / 0,75 ≈ 2 355 W.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 35 kJ, 1,77 kW utiles, 2,36 kW absorbés.</mark>
+- titre: Batterie en ampères-heures
+  difficulte: 2
+  type: application
+  enonce: |
+    Une batterie de 36 V et 10 Ah alimente un moteur qui absorbe 180 W. Quelle autonomie ?
+  indice: E = U × Q, puis t = E / P.
+  etapes:
+  - type: calcul
+    titre: Énergie
+    texte: E = 36 × 10 = 360 Wh.
+  - type: calcul
+    titre: Autonomie
+    texte: t = 360 / 180 = 2 h.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 heures.</mark>
+- titre: Doubler la vitesse
+  difficulte: 2
+  type: piege
+  enonce: |
+    Une voiture de 1 000 kg passe de 50 km/h à 100 km/h. Son énergie cinétique double-t-elle ?
+  indice: Ec dépend de v².
+  etapes:
+  - type: calcul
+    titre: À 50 km/h
+    texte: v ≈ 13,9 m/s ; Ec = ½ × 1 000 × 13,9² ≈ 96 600 J.
+  - type: calcul
+    titre: À 100 km/h
+    texte: v ≈ 27,8 m/s ; Ec ≈ 386 400 J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle est multipliée par 4, pas par 2.</mark>

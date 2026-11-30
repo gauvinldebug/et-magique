@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: 1 W pendant 3 600 s.
   revoir: cours
+- question: 'L''énergie potentielle de 10 kg soulevés de 2 m vaut environ :'
+  choix:
+  - 98 J
+  - 2 000 J
+  - 196 J
+  - 20 J
+  bonne: 2
+  explication: Ep = 10 × 9,81 × 2.
+  revoir: cours
+- question: 'Une batterie de 12 V et 50 Ah stocke :'
+  choix:
+  - 50 Wh
+  - 600 Wh
+  - 62 Wh
+  - 4,2 Wh
+  bonne: 1
+  explication: E = U × Q.
+  revoir: cours
