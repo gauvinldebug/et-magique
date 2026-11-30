@@ -58,7 +58,7 @@ exercices:
   difficulte: 3
   type: bac
   enonce: |
-    Combien de chemins mènent du coin haut-gauche au coin bas-droit d'une grille de 3 × 3 cases en n'allant qu'à droite ou en bas ? Proposer un algorithme de programmation dynamique.
+    Sur une grille de 3 × 3 cases, combien de chemins mènent de la case en haut à gauche à la case en bas à droite, en passant d'une case à sa voisine de droite ou du dessous ? Proposer un algorithme de programmation dynamique.
   indice: Le nombre de chemins vers une case est la somme de ceux vers la case du dessus et celle de gauche.
   etapes:
   - type: calcul

@@ -29,7 +29,7 @@ exercices:
   difficulte: 2
   type: piege
   enonce: |
-    Ce code plante sur la ligne 4. Pourquoi ?
+    Ce code plante sur la ligne 3. Pourquoi ?
 
     ```python
     c = {}
