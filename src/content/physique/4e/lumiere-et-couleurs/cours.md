@@ -91,6 +91,17 @@ Regarde un écran de près avec une loupe : chaque point de l'image est fait de 
 
 C'est la **synthèse additive** : on ajoute des lumières. Elle explique qu'un écran puisse afficher du blanc sans aucune lumière blanche, et du jaune sans aucune lumière jaune. Tout est éteint : l'écran est noir.
 
+## Document : l'arc-en-ciel
+
+<figure class="document">
+<a href="/documents/physique/4e/lumiere-et-couleurs-1.webp"><img src="/documents/physique/4e/lumiere-et-couleurs-1.webp" width="960" height="744" alt="Un arc-en-ciel au-dessus de maisons, sur un ciel gris, avec un second arc plus pâle au-dessus" loading="lazy" decoding="async"></a>
+<figcaption><strong>Un double arc-en-ciel.</strong> <span class="credit">Photographie : Dnalor 01. <a href="https://creativecommons.org/licenses/by-sa/3.0/at/deed.en" target="_blank" rel="license noopener">CC BY-SA 3.0 at</a>, <a href="https://commons.wikimedia.org/wiki/File:Double_rainbow,_Graz,_Austria,_2010-05-30.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : on voit les couleurs dans l'ordre, du rouge à l'extérieur au violet à l'intérieur. Au-dessus, un second arc, plus pâle, montre les couleurs dans l'ordre inverse.
+
+**Ce qu'il faut comprendre** : l'arc-en-ciel apparaît quand le Soleil, dans le dos de l'observateur, éclaire un rideau de pluie. Chaque goutte d'eau se comporte comme un petit prisme : elle **décompose** la lumière blanche du Soleil en ses couleurs. Cela prouve que la lumière blanche est un mélange de lumières colorées. Le second arc vient des rayons qui se réfléchissent deux fois dans les gouttes.
+
 ## Exemple guidé
 
 Quelle couleur paraît une feuille verte éclairée en lumière blanche, en lumière verte, puis en lumière rouge ?

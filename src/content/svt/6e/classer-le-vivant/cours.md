@@ -63,6 +63,11 @@ Si deux espèces partagent beaucoup d'attributs, c'est qu'elles les ont hérité
 
 Sur un squelette de baleine, la nageoire avant contient un humérus, deux os de l'avant-bras et des os de doigts, comme notre bras. La baleine allaite ses petits, et a quelques poils à la naissance. Ce sont des attributs de mammifère.
 
+<figure class="document">
+<a href="/documents/svt/6e/classer-le-vivant-1.webp"><img src="/documents/svt/6e/classer-le-vivant-1.webp" width="960" height="718" alt="Squelette de baleine suspendu dans un musée : la nageoire avant montre un os du bras, deux os de l&#x27;avant-bras et de longs os de doigts" loading="lazy" decoding="async"></a>
+<figcaption><strong>La nageoire avant d'une baleine bleue.</strong> Squelette exposé à l'Académie des sciences de Californie, à San Francisco. On distingue les os du bras, de l'avant-bras et des doigts. <span class="credit">Photographie : BrokenSphere. <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="license noopener">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Blue_Whale_skeleton_CAS_left_lateral_flipper.JPG" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre cette observation** : l'apparence (la forme de poisson) trompe. Ce sont les attributs anatomiques qui révèlent la parenté. La baleine est un mammifère adapté à l'eau.
 
 

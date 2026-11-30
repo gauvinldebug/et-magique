@@ -68,6 +68,17 @@ Pour réduire ces écarts, l'UE consacre environ un tiers de son budget à la **
 
 **Ce que montre ce document** : l'UE est marquée par un gradient **centre-périphérie**. Les régions les plus pauvres reçoivent le plus d'aides. La carte permet de vérifier si les écarts se réduisent : c'est le cas pour plusieurs pays d'Europe de l'Est, beaucoup moins pour le sud de l'Italie.
 
+## Document : le Parlement européen
+
+<figure class="document">
+<a href="/documents/histoire/terminale/union-europeenne-1.webp"><img src="/documents/histoire/terminale/union-europeenne-1.webp" width="960" height="542" alt="L&#x27;hémicycle du Parlement européen à Strasbourg : des centaines de sièges disposés en demi-cercle face à la tribune, occupés par des députés" loading="lazy" decoding="async"></a>
+<figcaption><strong>L'hémicycle du Parlement européen à Strasbourg, en 2014.</strong> <span class="credit">Photographie : Diliff. <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="license noopener">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : les députés européens siègent en demi-cercle, regroupés non par pays mais par grandes familles politiques. Ils sont 720 depuis 2024, élus au suffrage universel direct dans chaque pays membre tous les cinq ans.
+
+**Ce qu'il faut comprendre** : le Parlement vote les lois européennes et le budget, avec le Conseil de l'Union, où siègent les ministres des États. L'Union combine donc une logique **fédérale** (des élus des citoyens européens) et une logique **intergouvernementale** (les États). Le siège à Strasbourg, ville frontière plusieurs fois disputée entre la France et l'Allemagne, est aussi un symbole de réconciliation.
+
 ## Les pièges
 
 - UE (27), zone euro (21) et espace Schengen ne recouvrent pas les mêmes pays.

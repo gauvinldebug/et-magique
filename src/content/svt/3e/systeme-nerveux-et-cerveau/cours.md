@@ -57,6 +57,11 @@ Le cerveau contient environ 86 milliards de neurones. Sa surface, le **cortex**,
 
 En 1861, le médecin français Paul Broca examine un patient qui comprend ce qu'on lui dit, mais ne peut prononcer qu'une seule syllabe, « tan ». À sa mort, Broca observe son cerveau : une zone de l'hémisphère gauche, à l'avant, est abîmée.
 
+<figure class="document">
+<a href="/documents/svt/3e/systeme-nerveux-et-cerveau-1.webp"><img src="/documents/svt/3e/systeme-nerveux-et-cerveau-1.webp" width="702" height="1000" alt="Photographie ancienne en médaillon : un homme aux favoris blancs, en costume sombre et nœud papillon" loading="lazy" decoding="async"></a>
+<figcaption><strong>Paul Broca (1824-1880).</strong> Photographie de Pierre Petit. Médecin et anthropologue, il fonde la Société d'anthropologie de Paris en 1859. <span class="credit">Pierre Petit. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Paul_Broca_by_Pierre_Petit.png" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : une partie précise du cerveau est nécessaire à la **production du langage**. Cette zone porte aujourd'hui le nom d'**aire de Broca**. C'est l'une des premières preuves que les fonctions du cerveau sont localisées, même si on sait aujourd'hui qu'elles fonctionnent en réseau.
 
 ## Protéger son système nerveux

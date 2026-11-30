@@ -54,6 +54,11 @@ Chez les animaux, le développement commence presque toujours par un **œuf**, f
 - **Le papillon** : œuf, **chenille** (qui mange et grandit en changeant plusieurs fois de peau : les mues), **chrysalide** (immobile, à l'intérieur le corps se réorganise entièrement), puis **papillon** adulte.
 - **La grenouille** : œuf, **têtard** qui respire par des branchies dans l'eau, puis les pattes arrière apparaissent, puis les pattes avant, la queue régresse, les poumons se forment : la **grenouille** adulte peut vivre hors de l'eau.
 
+<figure class="document">
+<a href="/documents/svt/6e/developpement-des-etres-vivants-1.webp"><img src="/documents/svt/6e/developpement-des-etres-vivants-1.webp" width="500" height="375" alt="Dessin en cinq étapes : un têtard sans pattes, un têtard avec pattes arrière, puis avec quatre pattes, une jeune grenouille à queue courte et une grenouille adulte" loading="lazy" decoding="async"></a>
+<figcaption><strong>La métamorphose de la grenouille.</strong> Gravure d'un dictionnaire allemand de la fin du XIXe siècle : de a (têtard) à e (grenouille adulte). <span class="credit">Meyers Konversations-Lexikon. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Metamorphosis_frog_Meyers.png" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## Observation : un élevage de têtards
 
 En classe, on peut élever des têtards dans un aquarium et les mesurer chaque semaine. On voit d'abord la taille augmenter (croissance), puis, en quelques semaines, les pattes arrière apparaître, puis les pattes avant, et la queue raccourcir.

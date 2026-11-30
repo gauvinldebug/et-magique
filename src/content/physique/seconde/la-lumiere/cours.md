@@ -80,6 +80,17 @@ La dispersion par un prisme vient de là : l'indice du verre dépend légèremen
 
 <div class="labo" data-labo="refraction"></div>
 
+## Document : le crayon « cassé »
+
+<figure class="document">
+<a href="/documents/physique/seconde/la-lumiere-1.webp"><img src="/documents/physique/seconde/la-lumiere-1.webp" width="697" height="1000" alt="Un crayon rouge plongé dans un verre d&#x27;eau paraît brisé à la surface de l&#x27;eau" loading="lazy" decoding="async"></a>
+<figcaption><strong>Un crayon dans un verre d'eau.</strong> <span class="credit">Photographie : Meganbeckett27. <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="license noopener">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Pencil_in_glass_of_water_showing_refraction_(cropped).JPG" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : le crayon est droit, mais il paraît cassé à la surface de l'eau, et la partie immergée semble décalée.
+
+**Ce qu'il faut comprendre** : la lumière venant de la partie immergée passe de l'eau à l'air. En changeant de milieu, elle change de direction : c'est la **réfraction**. Notre cerveau suppose que la lumière arrive en ligne droite, et place donc l'image du crayon ailleurs que là où il est. La loi de Snell-Descartes, n₁ sin i₁ = n₂ sin i₂, permet de calculer cette déviation.
+
 ## Exemple guidé
 
 Un rayon passe de l'air ($n_1 = 1{,}00$) à l'eau ($n_2 = 1{,}33$) avec un angle d'incidence de $40°$. Calcule l'angle de réfraction.

@@ -61,6 +61,11 @@ Lors d'un rapport sexuel, les spermatozoïdes remontent dans l'utérus jusqu'aux
 
 En 1677, le Hollandais Antoni van Leeuwenhoek, drapier et fabricant de microscopes, observe du sperme et y découvre des milliers de petits « animalcules » qui nagent avec une queue. Il décrit ce qu'on appellera plus tard les spermatozoïdes. L'ovule humain, lui, ne sera observé qu'en 1827 chez les mammifères.
 
+<figure class="document">
+<a href="/documents/svt/4e/puberte-et-reproduction-humaine-1.webp"><img src="/documents/svt/4e/puberte-et-reproduction-humaine-1.webp" width="844" height="1000" alt="Tableau : un homme en robe de chambre brune, aux longs cheveux bouclés, assis à une table avec un globe, des papiers et un petit instrument à la main" loading="lazy" decoding="async"></a>
+<figcaption><strong>Antoni van Leeuwenhoek, par Jan Verkolje, vers 1680.</strong> Rijksmuseum, Amsterdam. Ses microscopes, à une seule lentille, tenaient dans la main et grossissaient jusqu'à environ 250 fois. <span class="credit">Jan Verkolje, Rijksmuseum. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Anthonie_van_Leeuwenhoek_(1632-1723)._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : la reproduction a longtemps été mystérieuse, car ses acteurs sont microscopiques. Certains savants ont même cru qu'un petit humain tout formé se cachait dans le spermatozoïde. Il a fallu comprendre que l'enfant vient de la rencontre de **deux** cellules, l'une de chaque parent.
 
 ## Choisir et se protéger

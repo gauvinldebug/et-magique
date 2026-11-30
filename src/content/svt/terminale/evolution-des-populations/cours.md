@@ -72,6 +72,17 @@ Quand deux populations d'une même espèce sont **isolées** (barrière géograp
 
 Une espèce est donc une population d'individus qui peuvent se reproduire entre eux et dont les descendants sont fertiles. Cette définition a ses limites (bactéries, espèces fossiles, hybrides).
 
+## Document : la phalène du bouleau
+
+<figure class="document">
+<a href="/documents/svt/terminale/evolution-des-populations-1.webp"><img src="/documents/svt/terminale/evolution-des-populations-1.webp" width="500" height="374" alt="Deux papillons posés sur un tronc de bouleau clair : l&#x27;un gris pâle tacheté, presque invisible, l&#x27;autre noir, bien visible" loading="lazy" decoding="async"></a>
+<figcaption><strong>Les deux formes de la phalène du bouleau, Biston betularia, sur un tronc de bouleau.</strong> La forme claire (à droite) et la forme sombre (à gauche). <span class="credit">Photographie : Maarten Sanne. <a href="http://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="license noopener">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Lichte_en_zwarte_versie_berkenspanner.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : sur un tronc clair couvert de lichens, la forme pâle se confond avec l'écorce, alors que la forme sombre se voit de loin. Les deux formes appartiennent à la même espèce : elles diffèrent par un allèle d'un seul gène.
+
+**Ce qu'il faut comprendre** : dans l'Angleterre industrielle du XIXe siècle, la suie noircit les troncs. Les papillons clairs deviennent visibles et sont davantage mangés par les oiseaux : la fréquence de l'allèle sombre augmente, jusqu'à dépasser 90 % près de Manchester. Quand l'air redevient propre, au XXe siècle, la tendance s'inverse. C'est un exemple de **sélection naturelle** observée en quelques dizaines d'années : le milieu ne crée pas l'allèle, il trie ceux qui existent déjà.
+
 ## Exemple guidé
 
 Dans une population de 1 000 individus, on compte 360 $AA$, 480 $Aa$ et 160 $aa$. La population est-elle à l'équilibre de Hardy-Weinberg ?
