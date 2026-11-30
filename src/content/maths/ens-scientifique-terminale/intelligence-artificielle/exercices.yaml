@@ -77,3 +77,16 @@ exercices:
         titre: Conclusion
         texte: >-
           <mark>Seuil 1,5 pour ET, seuil 0,5 pour OU</mark> : en changeant seulement le seuil, le même neurone change de comportement.
+  - titre: Le surapprentissage
+    difficulte: 2
+    type: methode
+    enonce: |
+      Une IA réussit 100 % des cas d'entraînement mais 60 % des nouveaux cas. Que s'est-il passé ?
+    indice: Elle a appris par cœur.
+    etapes:
+    - type: methode
+      titre: Diagnostic
+      texte: 'Elle a mémorisé les exemples au lieu d''apprendre une règle générale : c''est le surapprentissage.'
+    - type: conc
+      titre: Conclusion
+      texte: <mark>Il faut l'évaluer sur des données qu'elle n'a jamais vues.</mark>

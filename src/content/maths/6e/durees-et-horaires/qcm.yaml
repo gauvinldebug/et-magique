@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: $60 \times 60$.
   revoir: cours
+- question: 'Un trajet part à 14 h 40 et dure 1 h 35. Il arrive à :'
+  choix:
+  - 16 h 05
+  - 15 h 15
+  - 16 h 15
+  - 15 h 75
+  bonne: 2
+  explication: 14 h 40 + 1 h = 15 h 40, puis + 35 min = 16 h 15.
+  revoir: cours

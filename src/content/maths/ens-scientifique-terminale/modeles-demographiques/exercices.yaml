@@ -72,3 +72,16 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>Selon le modèle, les ressources deviennent insuffisantes au bout de 31 ans</mark>.
+  - titre: Population dans 10 ans
+    difficulte: 2
+    type: application
+    enonce: |
+      Une population de $50\,000$ habitants croît de 2 % par an. Combien dans 10 ans ?
+    indice: $u_n = u_0 \times 1{,}02^n$.
+    etapes:
+    - type: calcul
+      titre: Calcul
+      texte: $50\,000 \times 1{,}02^{10} \approx 60\,950$.
+    - type: conc
+      titre: Conclusion
+      texte: <mark>Environ 61 000 habitants.</mark>

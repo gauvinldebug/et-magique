@@ -73,3 +73,19 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>B reçoit au plus 50 A, avec 5 900 W de pertes sur les deux lignes</mark>.
+  - titre: Pertes divisées
+    difficulte: 2
+    type: application
+    enonce: |
+      On multiplie la tension de transport par 10 à puissance égale. Par combien sont divisées les pertes Joule ?
+    indice: $P_J = RI^2$ et $I = P/U$.
+    etapes:
+    - type: calcul
+      titre: Intensité
+      texte: $I$ est divisée par 10.
+    - type: calcul
+      titre: Pertes
+      texte: $I^2$ est divisé par $100$.
+    - type: conc
+      titre: Conclusion
+      texte: <mark>Les pertes sont divisées par 100.</mark>

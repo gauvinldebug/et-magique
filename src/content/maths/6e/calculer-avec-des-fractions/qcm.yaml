@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: $1 = \frac{8}{8}$.
   revoir: cours
+- question: '$\frac{3}{4}$ de $20$ vaut :'
+  choix:
+  - $12$
+  - $16$
+  - $5$
+  - $15$
+  bonne: 3
+  explication: $20 \div 4 = 5$, puis $5 \times 3 = 15$.
+  revoir: cours

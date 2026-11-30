@@ -74,3 +74,16 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>Le café passe sous 40 °C au bout d'environ 12,5 minutes</mark>.
+  - titre: Une inéquation
+    difficulte: 2
+    type: application
+    enonce: |
+      Résous $e^{2x} > 5$.
+    indice: Applique $\ln$, croissante.
+    etapes:
+    - type: calcul
+      titre: Calcul
+      texte: $2x > \ln 5$, donc $x > \frac{\ln 5}{2} \approx 0{,}80$.
+    - type: conc
+      titre: Conclusion
+      texte: <mark>$x > \frac{\ln 5}{2}$.</mark>

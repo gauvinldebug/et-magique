@@ -68,3 +68,19 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>$\rho \approx 2\,700\ \text{kg/m}^3$</mark>, la valeur connue de l'aluminium.
+  - titre: La cubique à faces centrées
+    difficulte: 2
+    type: application
+    enonce: |
+      Compte le nombre d'atomes appartenant à une maille cubique à faces centrées.
+    indice: Un sommet compte pour 1/8, une face pour 1/2.
+    etapes:
+    - type: calcul
+      titre: Sommets
+      texte: $8 \times \frac{1}{8} = 1$.
+    - type: calcul
+      titre: Faces
+      texte: $6 \times \frac{1}{2} = 3$.
+    - type: conc
+      titre: Conclusion
+      texte: <mark>4 atomes par maille.</mark>

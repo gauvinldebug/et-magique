@@ -75,3 +75,16 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>Environ 20 100 utilisateurs au mois 10</mark>.
+  - titre: Utiliser la droite
+    difficulte: 1
+    type: application
+    enonce: |
+      La droite d'ajustement est $y = 2{,}5x + 10$. Estime $y$ pour $x = 8$.
+    indice: Remplace x.
+    etapes:
+    - type: calcul
+      titre: Calcul
+      texte: $2{,}5 \times 8 + 10 = 30$.
+    - type: conc
+      titre: Conclusion
+      texte: <mark>$y \approx 30$.</mark>

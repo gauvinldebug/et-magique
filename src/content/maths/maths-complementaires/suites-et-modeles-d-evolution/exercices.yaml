@@ -81,3 +81,16 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>$u_n$ tend vers 3 000 poissons</mark>.
+  - titre: Seuil avec une suite géométrique
+    difficulte: 2
+    type: application
+    enonce: |
+      Un capital de $1\,000$ € rapporte 5 % par an. Au bout de combien d'années dépasse-t-il $1\,500$ € ?
+    indice: Résous $1{,}05^n > 1{,}5$.
+    etapes:
+    - type: calcul
+      titre: Logarithme
+      texte: $n > \frac{\ln 1{,}5}{\ln 1{,}05} \approx 8{,}3$.
+    - type: conc
+      titre: Conclusion
+      texte: <mark>Au bout de 9 ans.</mark>

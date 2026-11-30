@@ -91,3 +91,19 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>L'état stable est 600 milliers en A et 300 milliers en B</mark>.
+  - titre: Inverse d'une matrice 2×2
+    difficulte: 2
+    type: application
+    enonce: |
+      Calcule l'inverse de $A = \begin{pmatrix} 2 & 1 \\ 5 & 3 \end{pmatrix}$.
+    indice: $\det A = ad - bc$.
+    etapes:
+    - type: calcul
+      titre: Déterminant
+      texte: $2 \times 3 - 1 \times 5 = 1$.
+    - type: calcul
+      titre: Inverse
+      texte: $A^{-1} = \begin{pmatrix} 3 & -1 \\ -5 & 2 \end{pmatrix}$.
+    - type: conc
+      titre: Conclusion
+      texte: <mark>$A^{-1} = \begin{pmatrix} 3 & -1 \\ -5 & 2 \end{pmatrix}$.</mark>

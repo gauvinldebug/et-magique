@@ -78,3 +78,19 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>Les solutions sont $(4 + 5k\,;5 + 7k)$, $k \in \mathbb{Z}$</mark>.
+  - titre: Appliquer Gauss
+    difficulte: 2
+    type: application
+    enonce: |
+      Résous $5x = 7y$ dans $\mathbb{Z}^2$.
+    indice: 5 et 7 sont premiers entre eux.
+    etapes:
+    - type: calcul
+      titre: Gauss
+      texte: '$7$ divise $5x$ et $\text{PGCD}(5\,;7) = 1$, donc $7$ divise $x$ : $x = 7k$.'
+    - type: calcul
+      titre: Retour
+      texte: $35k = 7y$, donc $y = 5k$.
+    - type: conc
+      titre: Conclusion
+      texte: '<mark>Solutions : $(7k\,;5k)$, $k \in \mathbb{Z}$.</mark>'

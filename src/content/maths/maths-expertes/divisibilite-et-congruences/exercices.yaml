@@ -75,3 +75,19 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>Aucun entier $x$ ne convient, l'équation n'a pas de solution</mark>.
+  - titre: Critère par 9
+    difficulte: 2
+    type: application
+    enonce: |
+      Montre que $10 \equiv 1\ [9]$ et déduis-en le reste de $4\,527$ modulo $9$.
+    indice: Somme des chiffres.
+    etapes:
+    - type: calcul
+      titre: Puissances
+      texte: $10^k \equiv 1\ [9]$, donc un nombre est congru à la somme de ses chiffres.
+    - type: calcul
+      titre: Calcul
+      texte: $4 + 5 + 2 + 7 = 18 \equiv 0\ [9]$.
+    - type: conc
+      titre: Conclusion
+      texte: <mark>$4\,527$ est divisible par 9.</mark>

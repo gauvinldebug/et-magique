@@ -77,3 +77,16 @@ exercices:
         titre: Conclusion
         texte: >-
           <mark>Le grand cercle fait gagner environ 400 km</mark> : c'est pour cela que les avions survolent des régions proches du pôle.
+  - titre: Longueur de l'équateur
+    difficulte: 1
+    type: application
+    enonce: |
+      Avec un rayon terrestre de $6\,371$ km, calcule la longueur de l'équateur.
+    indice: 'Périmètre d''un cercle : $2\pi R$.'
+    etapes:
+    - type: calcul
+      titre: Calcul
+      texte: $2 \times \pi \times 6\,371 \approx 40\,030$ km.
+    - type: conc
+      titre: Conclusion
+      texte: <mark>Environ 40 000 km.</mark>

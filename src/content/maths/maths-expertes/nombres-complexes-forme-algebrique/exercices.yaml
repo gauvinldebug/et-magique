@@ -78,3 +78,19 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>$Z$ est réel quand $z$ est réel, ou quand $\text{Re}(z) = \frac{1}{2}$</mark>.
+  - titre: Second degré à discriminant négatif
+    difficulte: 2
+    type: application
+    enonce: |
+      Résous $z^2 - 2z + 5 = 0$ dans $\mathbb{C}$.
+    indice: $\Delta < 0$.
+    etapes:
+    - type: calcul
+      titre: Discriminant
+      texte: $\Delta = 4 - 20 = -16$.
+    - type: calcul
+      titre: Solutions
+      texte: $z = \frac{2 \pm 4i}{2} = 1 \pm 2i$.
+    - type: conc
+      titre: Conclusion
+      texte: <mark>$z = 1 + 2i$ ou $z = 1 - 2i$.</mark>
