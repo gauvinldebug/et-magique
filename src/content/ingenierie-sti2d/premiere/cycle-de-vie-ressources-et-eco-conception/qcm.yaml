@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Séparer les matériaux.
   revoir: cours
+- question: L'éco-conception cherche à…
+  choix:
+  - augmenter la taille du produit
+  - supprimer les tests
+  - réduire les impacts environnementaux sur tout le cycle de vie
+  - réduire uniquement le prix
+  bonne: 2
+  explication: De l'extraction à la fin de vie.
+  revoir: cours
+- question: L'obsolescence programmée consiste à…
+  choix:
+  - allonger la garantie
+  - réduire volontairement la durée de vie d'un produit
+  - recycler un produit
+  - réparer un produit
+  bonne: 1
+  explication: Pratique interdite en France.
+  revoir: cours

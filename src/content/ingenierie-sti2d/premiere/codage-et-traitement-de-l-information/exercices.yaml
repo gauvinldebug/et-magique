@@ -44,3 +44,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>L'alarme ne sonne pas.</mark>
+- titre: Binaire en décimal
+  difficulte: 1
+  type: application
+  enonce: |
+    Convertis 1011 0110 en décimal et en hexadécimal.
+  indice: Poids des bits.
+  etapes:
+  - type: calcul
+    titre: Décimal
+    texte: 128 + 32 + 16 + 4 + 2 = 182.
+  - type: conc
+    titre: Réponse
+    texte: <mark>182, soit B6 en hexadécimal.</mark>
+- titre: Taille d'une image
+  difficulte: 2
+  type: application
+  enonce: |
+    Une image de 1 920 × 1 080 pixels est codée sur 24 bits par pixel, sans compression. Calcule sa taille en Mo.
+  indice: Pixels × octets par pixel.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 1 920 × 1 080 × 3 = 6 220 800 octets.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 6,2 Mo.</mark>

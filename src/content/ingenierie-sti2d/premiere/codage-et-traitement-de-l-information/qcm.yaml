@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Elle supprime des détails peu visibles.
   revoir: cours
+- question: 1 octet contient…
+  choix:
+  - 8 bits
+  - 4 bits
+  - 10 bits
+  - 16 bits
+  bonne: 0
+  explication: Il code 256 valeurs.
+  revoir: cours
+- question: Le code ASCII sert à…
+  choix:
+  - compresser des images
+  - chiffrer des mots de passe
+  - mesurer des températures
+  - coder des caractères
+  bonne: 3
+  explication: Une lettre = un nombre.
+  revoir: cours

@@ -44,3 +44,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Dépassement de 15 %, erreur statique nulle.</mark>
+- titre: Erreur statique
+  difficulte: 2
+  type: application
+  enonce: |
+    Un four est réglé à 200 °C. En régime établi, il se stabilise à 194 °C. Calcule l'erreur statique.
+  indice: Consigne − mesure.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>6 °C, soit 3 % de la consigne.</mark>
+- titre: Temps de réponse
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une température passe de 20 °C à 70 °C (valeur finale). À quelle température mesure-t-on le temps de réponse à 5 % ?
+  indice: 95 % de la variation.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 20 + 0,95 × 50 = 67,5 °C.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quand la température atteint 67,5 °C et y reste dans la bande de ±5 %.</mark>

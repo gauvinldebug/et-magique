@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Le système sur-réagit.
   revoir: cours
+- question: Un système en boucle ouverte…
+  choix:
+  - contient toujours un capteur de retour
+  - est toujours précis
+  - ne mesure pas le résultat pour corriger
+  - corrige en permanence
+  bonne: 2
+  explication: Pas de retour.
+  revoir: cours
+- question: Le correcteur d'un asservissement agit à partir…
+  choix:
+  - du prix
+  - de l'écart entre consigne et mesure
+  - de la seule consigne
+  - de la puissance
+  bonne: 1
+  explication: Il élabore la commande.
+  revoir: cours

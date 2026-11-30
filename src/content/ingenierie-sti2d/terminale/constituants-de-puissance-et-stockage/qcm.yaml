@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Frottement de roulement.
   revoir: cours
+- question: Un variateur de vitesse alimente…
+  choix:
+  - un moteur pour régler sa vitesse
+  - une batterie uniquement
+  - un capteur de lumière
+  - un réseau Wi-Fi
+  bonne: 0
+  explication: Il agit sur la fréquence ou la tension.
+  revoir: cours
+- question: Une batterie lithium-ion se caractérise par…
+  choix:
+  - une masse très élevée
+  - l'absence de tension
+  - une recharge impossible
+  - une forte énergie massique
+  bonne: 3
+  explication: D'où son usage dans les véhicules.
+  revoir: cours

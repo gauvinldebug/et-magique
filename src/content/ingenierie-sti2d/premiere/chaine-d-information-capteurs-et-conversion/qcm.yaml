@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il exécute le programme.
   revoir: cours
+- question: Un capteur logique (tout ou rien) délivre…
+  choix:
+  - deux états seulement
+  - une tension continue variable
+  - un signal sinusoïdal
+  - une image
+  bonne: 0
+  explication: Par exemple un fin de course.
+  revoir: cours
+- question: La fonction « acquérir » de la chaîne d'information est réalisée par…
+  choix:
+  - le moteur
+  - la batterie
+  - l'écran
+  - les capteurs
+  bonne: 3
+  explication: Ils prélèvent l'information.
+  revoir: cours

@@ -41,3 +41,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Fondations profondes sur pieux ancrés dans le calcaire.</mark>
+- titre: Charge sur un poteau
+  difficulte: 2
+  type: application
+  enonce: |
+    Une dalle de 5 m × 4 m supporte 6 kN/m² (poids propre et charges). Elle repose sur 4 poteaux identiques. Calcule la charge par poteau.
+  indice: Charge totale / 4.
+  etapes:
+  - type: calcul
+    titre: Totale
+    texte: 20 × 6 = 120 kN.
+  - type: conc
+    titre: Réponse
+    texte: <mark>30 kN par poteau.</mark>
+- titre: Surface de semelle
+  difficulte: 3
+  type: bac
+  enonce: |
+    Un poteau transmet 300 kN au sol, dont la contrainte admissible est 0,2 MPa. Calcule la surface minimale de la semelle.
+  indice: S = F / σ.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 300 000 / 200 000 = 1,5 m².
+  - type: conc
+    titre: Réponse
+    texte: <mark>1,5 m², par exemple 1,25 m × 1,25 m environ.</mark>

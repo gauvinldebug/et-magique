@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Outil de débogage.
   revoir: cours
+- question: Une fonction en programmation sert à…
+  choix:
+  - arrêter l'ordinateur
+  - dessiner un plan
+  - regrouper des instructions réutilisables
+  - stocker une seule valeur
+  bonne: 2
+  explication: On l'appelle par son nom.
+  revoir: cours
+- question: Une variable booléenne prend…
+  choix:
+  - une liste
+  - 'deux valeurs : vrai ou faux'
+  - n'importe quel nombre
+  - un texte
+  bonne: 1
+  explication: True ou False.
+  revoir: cours

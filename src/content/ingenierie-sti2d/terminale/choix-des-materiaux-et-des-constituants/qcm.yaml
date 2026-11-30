@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: 'Exemple : Raspberry Pi.'
   revoir: cours
+- question: Un matériau composite associe…
+  choix:
+  - uniquement des plastiques
+  - de l'eau et de l'air
+  - au moins deux matériaux aux propriétés complémentaires
+  - un seul métal
+  bonne: 2
+  explication: Fibres et matrice.
+  revoir: cours
+- question: La masse volumique s'exprime en…
+  choix:
+  - W/m
+  - kg/m³
+  - N/m²
+  - J/kg
+  bonne: 1
+  explication: Masse par volume.
+  revoir: cours

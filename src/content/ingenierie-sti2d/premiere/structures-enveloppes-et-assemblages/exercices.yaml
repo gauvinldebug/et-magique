@@ -47,3 +47,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Il faut trianguler la structure pour la contreventer.</mark>
+- titre: Isolation par l'extérieur
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne deux avantages de l'isolation par l'extérieur d'un bâtiment.
+  indice: Ponts thermiques, surface.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle supprime la plupart des ponts thermiques et ne réduit pas la surface habitable ; elle protège aussi la façade.</mark>
+- titre: Assemblage d'une étagère
+  difficulte: 2
+  type: bac
+  enonce: |
+    Pour une étagère en kit livrée à plat, choisis entre collage, soudure et vissage. Justifie.
+  indice: Démontable, simple.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le vissage : démontable, réalisable par l''utilisateur et compatible avec un transport à plat.</mark>'

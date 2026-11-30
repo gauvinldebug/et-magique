@@ -44,3 +44,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>k = 0,2 ; 600 tr/min ; c'est un réducteur car k < 1.</mark>
+- titre: Vitesse linéaire
+  difficulte: 2
+  type: application
+  enonce: |
+    Une roue de rayon 0,3 m tourne à 10 rad/s. Calcule la vitesse d'un point de sa périphérie.
+  indice: v = R ω.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>v = 0,3 × 10 = 3 m/s.</mark>
+- titre: Courroie
+  difficulte: 2
+  type: application
+  enonce: |
+    Une poulie motrice de 10 cm de diamètre tourne à 1 200 tr/min et entraîne par courroie une poulie de 30 cm. Calcule la vitesse de la seconde.
+  indice: Même vitesse linéaire de courroie.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>1 200 × 10 / 30 = 400 tr/min.</mark>

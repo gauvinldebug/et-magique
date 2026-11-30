@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il fonctionne en générateur.
   revoir: cours
+- question: Les pertes d'énergie d'un système se retrouvent surtout sous forme…
+  choix:
+  - thermique
+  - lumineuse
+  - chimique
+  - nucléaire
+  bonne: 0
+  explication: Échauffements, frottements.
+  revoir: cours
+- question: Un rendement de 0,75 signifie que…
+  choix:
+  - 25 % de l'énergie est utile
+  - le système produit de l'énergie
+  - il n'y a aucune perte
+  - 75 % de l'énergie reçue est utile
+  bonne: 3
+  explication: Le reste est perdu.
+  revoir: cours

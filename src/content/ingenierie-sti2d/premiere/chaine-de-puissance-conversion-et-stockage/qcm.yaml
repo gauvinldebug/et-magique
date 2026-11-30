@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Charges électriques.
   revoir: cours
+- question: Un hacheur convertit…
+  choix:
+  - de l'alternatif en continu
+  - de l'énergie mécanique en électrique
+  - une tension continue en tension continue réglable
+  - du continu en alternatif
+  bonne: 2
+  explication: Il module la tension moyenne.
+  revoir: cours
+- question: Un redresseur convertit…
+  choix:
+  - le son en image
+  - l'alternatif en continu
+  - le continu en alternatif
+  - la vitesse en couple
+  bonne: 1
+  explication: Pont de diodes.
+  revoir: cours

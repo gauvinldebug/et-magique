@@ -44,3 +44,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Quatre états reliés par ces cinq événements, avec retour à Attente pièce.</mark>
+- titre: Rapport cyclique
+  difficulte: 2
+  type: application
+  enonce: |
+    Un signal MLI a une période de 1 ms et reste à l'état haut 0,25 ms. Calcule le rapport cyclique et la tension moyenne sous 12 V.
+  indice: α = t_haut / T.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>α = 0,25 ; tension moyenne 0,25 × 12 = 3 V.</mark>
+- titre: Table de vérité
+  difficulte: 2
+  type: application
+  enonce: |
+    Une alarme sonne si la porte est ouverte (P = 1) ET si le système est armé (A = 1). Écris la table de vérité.
+  indice: Fonction ET.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>P=0,A=0 : 0 ; P=0,A=1 : 0 ; P=1,A=0 : 0 ; P=1,A=1 : 1.</mark>'

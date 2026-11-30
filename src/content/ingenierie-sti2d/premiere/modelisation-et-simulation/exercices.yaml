@@ -50,3 +50,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le pic peut disparaître de la courbe ; il faut un pas plus fin ou un solveur à pas variable.</mark>
+- titre: Écart modèle-réel
+  difficulte: 2
+  type: application
+  enonce: |
+    Une simulation prévoit 12 min d'autonomie pour un drone, les essais donnent 10 min. Calcule l'écart relatif et propose une cause.
+  indice: Écart / valeur mesurée.
+  etapes:
+  - type: calcul
+    titre: Écart
+    texte: (12 − 10) / 10 = 20 %.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>20 % : le modèle néglige sans doute le vent, le vieillissement de la batterie ou des frottements.</mark>'
+- titre: Paramètre à faire varier
+  difficulte: 2
+  type: bac
+  enonce: |
+    On simule un vélo électrique. Quel paramètre faire varier pour tester l'autonomie en montée, et que garder fixe ?
+  indice: Une seule variable à la fois.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Faire varier la pente ; garder la masse, la vitesse et l'assistance constantes pour isoler son effet.</mark>

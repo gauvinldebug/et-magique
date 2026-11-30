@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Elles croissent avec la distance à la fibre neutre.
   revoir: cours
+- question: 1 MPa correspond à…
+  choix:
+  - 1 N/mm²
+  - 1 N/m²
+  - 1 kN/m
+  - 1 J
+  bonne: 0
+  explication: Unité courante de contrainte.
+  revoir: cours
+- question: Dans le domaine élastique, une pièce déformée…
+  choix:
+  - reste déformée
+  - se rompt
+  - fond
+  - reprend sa forme quand la charge cesse
+  bonne: 3
+  explication: Au-delà, déformation plastique.
+  revoir: cours

@@ -50,3 +50,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Non : on supprime la concentration de contraintes et on resimule.</mark>'
+- titre: Coefficient de sécurité
+  difficulte: 2
+  type: application
+  enonce: |
+    Un acier a une limite élastique de 235 MPa. On impose un coefficient de sécurité de 2. Quelle contrainte maximale admettre ?
+  indice: Diviser la limite.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>235 / 2 = 117,5 MPa.</mark>
+- titre: Section minimale
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une tige doit supporter 10 000 N en traction avec une contrainte admissible de 100 MPa. Calcule la section minimale.
+  indice: S = F / σ.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: S = 10 000 / 100 = 100 mm².
+  - type: conc
+    titre: Réponse
+    texte: <mark>100 mm² (diamètre d'environ 11,3 mm).</mark>

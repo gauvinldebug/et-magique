@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: La validation porte sur le besoin.
   revoir: cours
+- question: Un prototype fonctionnel sert à…
+  choix:
+  - tester le fonctionnement avant la production
+  - vendre en grande série
+  - remplacer le cahier des charges
+  - décorer
+  bonne: 0
+  explication: Il permet de valider.
+  revoir: cours
+- question: L'usinage par commande numérique est un procédé…
+  choix:
+  - par ajout de matière
+  - de moulage
+  - de soudure
+  - par enlèvement de matière
+  bonne: 3
+  explication: L'impression 3D ajoute de la matière.
+  revoir: cours

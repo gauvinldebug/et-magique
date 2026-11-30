@@ -44,3 +44,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Deux classes seulement, reliées par une liaison pivot.</mark>
+- titre: Liaison glissière
+  difficulte: 1
+  type: application
+  enonce: |
+    Combien de degrés de liberté une liaison glissière laisse-t-elle ? Donne un exemple.
+  indice: Une translation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Un seul degré de liberté (une translation) : un tiroir dans son meuble.</mark>'
+- titre: Charnière de porte
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelle liaison modélise une charnière de porte ? Quels mouvements interdit-elle ?
+  indice: Rotation autour d'un axe.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une liaison pivot : elle autorise seulement la rotation autour de l''axe et interdit les trois translations et les deux autres rotations.</mark>'

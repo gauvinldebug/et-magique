@@ -41,3 +41,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Un module connecté de type ESP32 : Wi-Fi intégré, faible consommation, assez puissant.</mark>'
+- titre: Matrice de choix
+  difficulte: 2
+  type: application
+  enonce: |
+    Deux moteurs sont notés sur 5 : coût (poids 3) A = 4, B = 2 ; rendement (poids 2) A = 2, B = 5 ; masse (poids 1) A = 3, B = 4. Lequel choisir ?
+  indice: Somme des notes × poids.
+  etapes:
+  - type: calcul
+    titre: Scores
+    texte: 'A : 12 + 4 + 3 = 19. B : 6 + 10 + 4 = 20.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>B, de peu (20 contre 19).</mark>
+- titre: Masse d'une pièce
+  difficulte: 2
+  type: application
+  enonce: |
+    Une pièce de 200 cm³ peut être en acier (7,8 g/cm³) ou en aluminium (2,7 g/cm³). Calcule le gain de masse.
+  indice: m = ρ V.
+  etapes:
+  - type: calcul
+    titre: Masses
+    texte: 'Acier : 1 560 g. Aluminium : 540 g.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Gain de 1 020 g, soit environ 65 %.</mark>

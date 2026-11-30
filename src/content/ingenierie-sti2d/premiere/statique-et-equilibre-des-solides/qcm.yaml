@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: C'est une instabilité de compression.
   revoir: cours
+- question: Un solide soumis à deux forces est en équilibre si…
+  choix:
+  - elles ont la même direction et le même sens
+  - une seule est nulle
+  - les forces sont opposées et de même droite d'action
+  - elles sont perpendiculaires
+  bonne: 2
+  explication: Égales et opposées.
+  revoir: cours
+- question: Le moment d'une force est nul si…
+  choix:
+  - la force est verticale
+  - sa droite d'action passe par le point considéré
+  - la force est grande
+  - le bras de levier est long
+  bonne: 1
+  explication: Bras de levier nul.
+  revoir: cours

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: C'est un relevé de l'existant.
   revoir: cours
+- question: Une vue en coupe sert à…
+  choix:
+  - montrer l'intérieur d'un objet
+  - colorer l'objet
+  - réduire sa taille
+  - le chiffrer
+  bonne: 0
+  explication: Plan de coupe hachuré.
+  revoir: cours
+- question: Une contrainte géométrique dans une esquisse peut être…
+  choix:
+  - un prix
+  - un matériau
+  - une couleur
+  - un parallélisme
+  bonne: 3
+  explication: Elle fige la forme.
+  revoir: cours

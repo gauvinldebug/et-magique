@@ -44,3 +44,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>1 200 W utiles, rendement 60 % ; priorité à la pompe, qui perd le plus.</mark>
+- titre: Identifier les flux
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour une machine à café à capsules, donne un flux de matière, un flux d'énergie et un flux d'information.
+  indice: Entrées et sorties.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Matière : eau, capsule, café. Énergie : électricité, chaleur. Information : appui sur le bouton, voyant prêt.</mark>'
+- titre: Débit
+  difficulte: 2
+  type: application
+  enonce: |
+    Une pompe remplit une cuve de 1,2 m³ en 4 min. Calcule le débit en L/s.
+  indice: 1 m³ = 1 000 L.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>1 200 / 240 = 5 L/s.</mark>

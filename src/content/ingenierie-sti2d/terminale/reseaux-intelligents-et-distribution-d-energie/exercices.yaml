@@ -44,3 +44,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>35 % électrique mais 83 % global grâce à la chaleur récupérée.</mark>
+- titre: Autoconsommation
+  difficulte: 2
+  type: application
+  enonce: |
+    Une maison produit 4 000 kWh solaires par an et en consomme directement 2 800. Calcule le taux d'autoconsommation.
+  indice: Consommé sur place / produit.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 800 / 4 000 = 70 %.</mark>
+- titre: Effacement
+  difficulte: 3
+  type: bac
+  enonce: |
+    Expliquer comment un compteur communicant peut aider le réseau lors d'un pic de consommation en hiver.
+  indice: Décaler des usages.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il permet de décaler automatiquement certains usages (chauffe-eau, recharge de voiture) hors du pic, ce qui évite de démarrer des centrales de pointe.</mark>

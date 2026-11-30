@@ -44,3 +44,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Monomatériau marqué, assemblage démontable, pas de peinture ni d'inserts inséparables.</mark>
+- titre: Lire une ACV
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour une bouilloire : extraction et fabrication 15 kg CO₂e, transport 2, utilisation sur 5 ans 60, fin de vie 1. Quelle étape réduire en priorité ?
+  indice: La plus lourde.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''utilisation (60 sur 78 kg) : améliorer l''isolation pour chauffer moins longtemps.</mark>'
+- titre: Matériau recyclé
+  difficulte: 2
+  type: bac
+  enonce: |
+    Utiliser de l'aluminium recyclé demande environ 95 % d'énergie en moins que l'aluminium primaire. Quel intérêt pour l'éco-conception ?
+  indice: Énergie grise.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'énergie grise du produit baisse fortement, donc son impact carbone ; il faut aussi concevoir pour que l'aluminium soit récupérable en fin de vie.</mark>

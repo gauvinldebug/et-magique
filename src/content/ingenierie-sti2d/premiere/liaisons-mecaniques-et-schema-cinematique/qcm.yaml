@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Rotation et translation liées par le pas.
   revoir: cours
+- question: Une liaison encastrement laisse…
+  choix:
+  - aucun degré de liberté
+  - un degré
+  - trois degrés
+  - six degrés
+  bonne: 0
+  explication: Pièces solidaires.
+  revoir: cours
+- question: Une liaison rotule autorise…
+  choix:
+  - trois translations
+  - une rotation
+  - aucun mouvement
+  - trois rotations
+  bonne: 3
+  explication: Comme l'épaule.
+  revoir: cours

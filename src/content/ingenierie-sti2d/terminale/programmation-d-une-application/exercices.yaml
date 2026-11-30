@@ -44,3 +44,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Ajouter, tronquer à 5, moyenner, recommencer à chaque tour de boucle.</mark>
+- titre: Prévoir l'affichage
+  difficulte: 2
+  type: application
+  enonce: |
+    Que fait ce programme Python : `n = 0`, puis `while n < 10: n = n + 3`, puis `print(n)` ?
+  indice: Suivre la boucle.
+  etapes:
+  - type: calcul
+    titre: Valeurs
+    texte: n vaut 3, 6, 9, puis 12.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il affiche 12.</mark>
+- titre: Commander une LED
+  difficulte: 2
+  type: bac
+  enonce: |
+    Écris en pseudo-code : si la luminosité mesurée est inférieure à 300, allumer la LED, sinon l'éteindre ; répéter sans fin.
+  indice: Boucle infinie et condition.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Tant que vrai : lire luminosité ; si luminosité < 300 alors allumer LED sinon éteindre LED ; fin si ; fin tant que.</mark>'

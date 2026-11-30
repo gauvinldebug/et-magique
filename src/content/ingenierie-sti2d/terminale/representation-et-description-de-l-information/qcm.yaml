@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Lignes de vie et flèches de messages.
   revoir: cours
+- question: La fonction logique OU vaut 1 si…
+  choix:
+  - au moins une entrée vaut 1
+  - toutes les entrées valent 1
+  - aucune entrée ne vaut 1
+  - les entrées sont différentes
+  bonne: 0
+  explication: a + b.
+  revoir: cours
+- question: Un diagramme d'états décrit…
+  choix:
+  - les composants d'une carte
+  - le prix des pièces
+  - les flux d'eau
+  - les états d'un système et les transitions entre eux
+  bonne: 3
+  explication: Diagramme SysML de comportement.
+  revoir: cours
