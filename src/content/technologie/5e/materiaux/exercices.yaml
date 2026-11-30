@@ -51,3 +51,13 @@ exercices:
   - type: conc
     titre: Environnement
     texte: <mark>Le verre se recycle à l'infini et peut être consigné ; le PET se recycle moins bien. Le choix dépend du critère prioritaire.</mark>
+- titre: Un essai juste
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour comparer la résistance de trois baguettes (bois, plastique, aluminium), Léo utilise une baguette de 30 cm, une de 20 cm et une de 25 cm. Pourquoi son essai n'est-il pas juste ?
+  indice: Un seul facteur doit changer.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les longueurs sont différentes : il faut des baguettes de mêmes dimensions pour que seul le matériau change.</mark>'

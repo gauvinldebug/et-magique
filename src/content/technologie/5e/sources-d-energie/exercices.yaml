@@ -51,3 +51,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: '<mark>La LED consomme environ 7 fois moins : le filament perd l''essentiel en chaleur.</mark>'
+- titre: La facture du radiateur
+  difficulte: 2
+  type: application
+  enonce: |
+    Un radiateur de 1 500 W fonctionne 4 heures par jour pendant 30 jours. Calculer l'énergie consommée en kWh, puis le coût à 0,25 € le kWh.
+  indice: Convertis d'abord 1 500 W en kW.
+  etapes:
+  - type: calcul
+    titre: Énergie
+    texte: $1{,}5 \times 4 \times 30 = 180$ kWh.
+  - type: calcul
+    titre: Coût
+    texte: $180 \times 0{,}25 = 45$ €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>180 kWh, soit 45 €.</mark>

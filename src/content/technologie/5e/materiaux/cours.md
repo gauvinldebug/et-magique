@@ -55,6 +55,21 @@ Extraire, transformer, transporter un matériau consomme de l'énergie et des re
 
 </div>
 
+
+## Tester un matériau en classe
+
+Pour comparer des matériaux, on fait des **essais** simples, toujours dans les mêmes conditions pour que la comparaison soit juste.
+
+| Propriété | Essai possible |
+|---|---|
+| Dureté | Rayer l'échantillon avec un clou : est-il marqué ? |
+| Résistance à la flexion | Poser une baguette sur deux appuis et ajouter des masses au milieu |
+| Conductivité électrique | Insérer l'échantillon dans un circuit avec une pile et une lampe |
+| Conductivité thermique | Toucher des échantillons restés dans la même pièce |
+| Masse volumique | Peser l'échantillon et mesurer son volume |
+
+On note les résultats dans un tableau et on compare. Un seul essai ne suffit pas : on le répète pour vérifier.
+
 ## Exemple guidé : choisir le matériau d'une casserole
 
 1. **Fonctions** : contenir les aliments, transmettre la chaleur, résister au feu, se nettoyer facilement.

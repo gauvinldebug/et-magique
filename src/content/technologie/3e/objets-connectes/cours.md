@@ -60,6 +60,22 @@ Les objets connectés collectent des données personnelles : présence à la mai
 
 </div>
 
+
+## L'autonomie d'un objet connecté
+
+Beaucoup d'objets connectés fonctionnent sur **batterie** ou sur **pile**. Leur autonomie dépend de leur consommation.
+
+On l'estime avec la capacité de la batterie, en milliampères-heures (mAh), et le courant moyen consommé, en milliampères (mA) :
+$$\text{autonomie (h)} = \frac{\text{capacité (mAh)}}{\text{courant moyen (mA)}}.$$
+
+**Exemple.** Un capteur de jardin a une batterie de 2 000 mAh et consomme en moyenne 10 mA : il tient $2\,000 / 10 = 200$ heures, un peu plus de 8 jours.
+
+Pour tenir plus longtemps, les concepteurs :
+
+- mettent l'objet **en veille** la plupart du temps et ne le réveillent que pour mesurer ;
+- envoient les données **moins souvent** ;
+- choisissent une communication **basse consommation**.
+
 ## Étude de cas : le thermostat connecté
 
 <div class="etape o">

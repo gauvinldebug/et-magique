@@ -54,6 +54,19 @@ Un objet devient **obsolète** quand on le remplace alors qu'il pourrait encore 
 
 L'ordre d'efficacité : d'abord ne pas acheter ou garder plus longtemps, puis réparer et réemployer, enfin recycler. Le recyclage récupère une partie des matériaux mais consomme aussi de l'énergie.
 
+
+## Réparable ou non : l'indice de réparabilité
+
+Depuis 2021, en France, certains appareils (téléphones, ordinateurs portables, tondeuses…) portent une **note de réparabilité sur 10**. Elle tient compte de plusieurs critères :
+
+- la **documentation** : le fabricant explique-t-il comment démonter et réparer ?
+- le **démontage** : faut-il des outils spéciaux, les pièces sont-elles collées ou vissées ?
+- la **disponibilité des pièces détachées** et leur **prix** par rapport au prix de l'objet neuf.
+
+Pour certains produits, comme les téléviseurs et les lave-linge, cette note est remplacée peu à peu par un **indice de durabilité**, qui prend aussi en compte la solidité de l'objet.
+
+Ces notes donnent un critère de choix au moment de l'achat. Un objet qui se répare vit plus longtemps : c'est souvent le moyen le plus efficace de réduire son impact, car la fabrication pèse lourd dans le cycle de vie.
+
 ## Étude de cas : le jean
 
 <div class="etape o">

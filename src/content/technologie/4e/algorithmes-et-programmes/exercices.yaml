@@ -54,3 +54,16 @@ exercices:
   - type: conc
     titre: Batterie
     texte: <mark>Si batterie < 15 % alors rejoindre la base et arrêter la boucle.</mark>
+- titre: Le compteur qui déborde
+  difficulte: 3
+  type: application
+  enonce: |
+    Dans le compteur de visiteurs, on veut allumer un voyant rouge quand 200 personnes sont entrées. Où placer la condition dans le programme ?
+  indice: Il faut tester après chaque nouveau visiteur.
+  etapes:
+  - type: calcul
+    titre: Placement
+    texte: 'Dans la boucle, juste après « ajouter 1 à visiteurs » : si visiteurs = 200 (ou ≥ 200), alors allumer le voyant rouge.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La condition se place dans la boucle, après la mise à jour de la variable.</mark>

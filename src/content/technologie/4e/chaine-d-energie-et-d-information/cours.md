@@ -55,6 +55,23 @@ Dans un restaurant, le serveur **prend la commande**, la transmet à la cuisine,
 | convertir | moteur électrique |
 | transmettre | bras articulé |
 
+
+## Le rendement
+
+Dans la chaîne d'énergie, chaque conversion perd une partie de l'énergie, le plus souvent sous forme de **chaleur**. Un moteur électrique chauffe, une ampoule à filament chauffe beaucoup.
+
+<div class="encadre">
+
+Le **rendement** compare l'énergie utile à l'énergie reçue :
+$$\text{rendement} = \frac{\text{énergie utile}}{\text{énergie reçue}}.$$
+Il est toujours **inférieur à 1** (ou à 100 %).
+
+</div>
+
+**Exemple.** Un moteur reçoit 100 J d'énergie électrique et fournit 80 J d'énergie mécanique : son rendement est $80 / 100 = 0{,}8$, soit 80 %. Les 20 J restants sont perdus en chaleur.
+
+Améliorer le rendement, c'est consommer moins pour le même service : c'est l'un des leviers des objets plus économes.
+
 ## Exemple guidé : classer les composants
 
 Range chaque composant du portail dans la bonne fonction.

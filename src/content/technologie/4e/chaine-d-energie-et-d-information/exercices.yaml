@@ -51,3 +51,19 @@ exercices:
   - type: conc
     titre: Son utilité
     texte: '<mark>Il prévient les personnes autour que le portail bouge : c''est une sécurité.</mark>'
+- titre: Calculer un rendement
+  difficulte: 2
+  type: application
+  enonce: |
+    Une ampoule à filament reçoit 60 J et produit 3 J d'énergie lumineuse. Une LED reçoit 8 J pour la même lumière. Calculer le rendement de chacune.
+  indice: Rendement = énergie utile / énergie reçue.
+  etapes:
+  - type: calcul
+    titre: Filament
+    texte: $3 / 60 = 0{,}05$, soit 5 %.
+  - type: calcul
+    titre: LED
+    texte: $3 / 8 \approx 0{,}375$, soit environ 37,5 %.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La LED a un rendement bien meilleur : elle chauffe beaucoup moins.</mark>'

@@ -51,3 +51,13 @@ exercices:
   - type: conc
     titre: Choix
     texte: '<mark>Un seuil vers 250 : on allume si la mesure est inférieure à 250, avec une marge des deux côtés.</mark>'
+- titre: Entrées et sorties
+  difficulte: 1
+  type: application
+  enonce: |
+    Une carte programmable gère un arrosage automatique. Classer en entrée ou sortie : capteur d'humidité du sol, électrovanne, bouton marche, voyant.
+  indice: Les entrées informent la carte, les sorties agissent.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Entrées : capteur d''humidité, bouton. Sorties : électrovanne, voyant.</mark>'

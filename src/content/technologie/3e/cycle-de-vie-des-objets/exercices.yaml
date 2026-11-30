@@ -51,3 +51,16 @@ exercices:
   - type: conc
     titre: Énergie et durée
     texte: <mark>Une ampoule LED remplaçable et des pièces détachées disponibles.</mark>
+- titre: Lire un indice de réparabilité
+  difficulte: 2
+  type: application
+  enonce: |
+    Deux téléphones ont les mêmes performances. Le premier a un indice de réparabilité de 8,5/10, le second de 4/10. Lequel choisir pour réduire l'impact environnemental ? Pourquoi ?
+  indice: Quelle étape du cycle de vie pèse le plus pour un téléphone ?
+  etapes:
+  - type: her
+    titre: Raisonnement
+    texte: La fabrication pèse lourd. Un téléphone qu'on peut réparer facilement (écran, batterie) dure plus longtemps et retarde l'achat d'un neuf.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le premier : plus réparable, il vivra plus longtemps.</mark>'

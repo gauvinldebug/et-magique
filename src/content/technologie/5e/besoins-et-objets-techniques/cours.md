@@ -54,6 +54,19 @@ Exemple pour une gourde : contenance (critère) d'au moins 50 cl (niveau) ; mass
 
 Un objet évolue au fil du temps grâce aux progrès techniques (nouveaux matériaux, électronique), aux nouveaux besoins, aux modes, et aux contraintes d'environnement. On peut tracer sa **frise chronologique** : le téléphone fixe, puis le portable, puis le smartphone.
 
+
+## La bête à cornes
+
+Pour formuler le besoin, on utilise souvent un schéma appelé **bête à cornes**. Il pose trois questions :
+
+1. **À qui** rend-il service ? (l'utilisateur)
+2. **Sur quoi** agit-il ? (la matière ou l'élément sur lequel il agit)
+3. **Dans quel but** ? (la fonction d'usage)
+
+**Exemple : une trottinette.** Elle rend service à **une personne qui se déplace**. Elle agit sur **la personne elle-même**. Dans le but de **la déplacer plus vite qu'à pied, sur de courtes distances**.
+
+La réponse à la troisième question donne la **fonction d'usage**. On évite d'y nommer une solution : on écrit « se déplacer », pas « rouler sur deux roues ».
+
 ## Étude de cas : la trottinette
 
 <div class="etape o">

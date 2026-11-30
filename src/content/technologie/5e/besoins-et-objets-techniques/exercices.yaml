@@ -51,3 +51,13 @@ exercices:
   - type: conc
     titre: Smartphone
     texte: <mark>Le smartphone grâce aux écrans tactiles, aux processeurs miniaturisés et à Internet mobile.</mark>
+- titre: La bête à cornes d'un parapluie
+  difficulte: 1
+  type: application
+  enonce: |
+    Compléter la bête à cornes d'un parapluie : à qui rend-il service ? Sur quoi agit-il ? Dans quel but ?
+  indice: La fonction d'usage ne nomme pas de solution.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>À une personne ; il agit sur la pluie (et la personne) ; dans le but de protéger la personne de la pluie.</mark>

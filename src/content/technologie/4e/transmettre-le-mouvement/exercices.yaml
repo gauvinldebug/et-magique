@@ -51,3 +51,13 @@ exercices:
   - type: conc
     titre: Le fonctionnement
     texte: '<mark>Quand le pignon tourne, ses dents poussent celles de la crémaillère : le portail avance en ligne droite.</mark>'
+- titre: Réducteur ou multiplicateur
+  difficulte: 2
+  type: application
+  enonce: |
+    Un treuil doit soulever une lourde charge, un ventilateur doit faire tourner vite ses pales. Lequel a besoin d'un réducteur ? D'un multiplicateur ?
+  indice: Réduire la vitesse augmente la force.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Treuil : réducteur (force). Ventilateur : multiplicateur ou transmission directe (vitesse).</mark>'

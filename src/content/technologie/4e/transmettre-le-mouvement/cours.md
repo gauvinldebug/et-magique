@@ -57,6 +57,17 @@ Exemple : un plateau de 40 dents entraîne un pignon de 10 dents : $r = 4$. Un t
 - **Came** : une roue de forme irrégulière qui soulève une tige à chaque tour.
 - **Vis et écrou** : la vis tourne, l'écrou avance (étau, cric).
 
+
+## Vitesse ou force : il faut choisir
+
+Un système qui **réduit la vitesse** de rotation **augmente l'effort** qu'il peut transmettre, et inversement. On ne gagne pas sur les deux tableaux.
+
+- Sur un vélo, le petit plateau à l'avant avec le grand pignon à l'arrière fait tourner la roue moins vite : on monte une côte sans forcer.
+- Une perceuse ou un treuil utilisent des engrenages **réducteurs** : le moteur tourne vite, la sortie tourne lentement mais avec beaucoup de force.
+- À l'inverse, un engrenage **multiplicateur** fait tourner vite une hélice, mais avec peu de force.
+
+Quand on choisit un rapport de transmission, on se demande donc : l'objet a-t-il besoin de vitesse ou de force ?
+
 ## Exemple guidé : calculer un rapport
 
 Sur un vélo, le plateau avant a 48 dents et le pignon arrière 16 dents. Combien de tours fait la roue pour un tour de pédale ?
