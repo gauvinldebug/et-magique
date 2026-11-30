@@ -49,3 +49,16 @@ exercices:
   - type: conc
     titre: En µm
     texte: <mark>$0{,}06 \times 1\,000 = 60$ µm</mark>.
+- titre: La cellule d'oignon
+  difficulte: 3
+  type: methode
+  enonce: |
+    Au microscope, une cellule d'épiderme d'oignon mesure 40 mm sur l'écran avec un grossissement ×400. Quelle est sa taille réelle en micromètres ?
+  indice: Taille réelle = taille observée ÷ grossissement.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $40 \div 400 = 0{,}1$ mm.
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,1 mm, soit 100 µm.</mark>

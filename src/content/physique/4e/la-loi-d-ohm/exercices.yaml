@@ -68,3 +68,16 @@ exercices:
       - type: conc
         titre: La résistance
         texte: <mark>$R = U_R/I = 7{,}0/0{,}020 = 350\ \Omega$</mark>. On choisit la valeur du commerce la plus proche au-dessus, par exemple 390 Ω.
+  - titre: La caractéristique
+    difficulte: 3
+    type: methode
+    enonce: |
+      Pour un conducteur ohmique, on mesure : U = 2 V pour I = 0,02 A ; U = 4 V pour I = 0,04 A ; U = 6 V pour I = 0,06 A. Vérifier la loi d'Ohm et donner la résistance.
+    indice: Calcule $U \div I$ pour chaque mesure.
+    etapes:
+    - type: calcul
+      titre: Quotients
+      texte: $2 \div 0{,}02 = 100$ ; $4 \div 0{,}04 = 100$ ; $6 \div 0{,}06 = 100$.
+    - type: conc
+      titre: Réponse
+      texte: '<mark>U et I sont proportionnels : $R = 100\ \Omega$.</mark>'

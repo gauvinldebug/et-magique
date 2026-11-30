@@ -49,3 +49,19 @@ exercices:
   - type: conc
     titre: La fécondation
     texte: '<mark>Léa et Tom viennent de la rencontre de cellules reproductrices différentes</mark> : ils ont des combinaisons d''allèles différentes.'
+- titre: La mucoviscidose
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Deux parents en bonne santé ont un enfant atteint de mucoviscidose, maladie due à un allèle d'un gène. Comment est-ce possible ?
+  indice: Chaque parent donne un seul allèle de chaque gène.
+  etapes:
+  - type: calcul
+    titre: Les parents
+    texte: Chacun porte un allèle normal et un allèle de la maladie, sans être malade.
+  - type: calcul
+    titre: L'enfant
+    texte: Il a reçu l'allèle de la maladie de chacun de ses deux parents.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les parents sont porteurs sains ; l'enfant a hérité de deux allèles malades.</mark>

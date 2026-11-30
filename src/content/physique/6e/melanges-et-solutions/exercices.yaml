@@ -41,3 +41,29 @@ exercices:
       - type: conc
         titre: La bonne phrase
         texte: <mark>« Le sucre se dissout dans mon chocolat chaud »</mark>.
+  - titre: La boue
+    difficulte: 2
+    type: application
+    enonce: |
+      On mélange de la terre et de l'eau, puis on laisse reposer. Que se passe-t-il ? Comment obtenir une eau limpide ?
+    indice: Mélange homogène ou hétérogène ?
+    etapes:
+    - type: calcul
+      titre: Repos
+      texte: 'La terre se dépose au fond : c''est la décantation.'
+    - type: conc
+      titre: Réponse
+      texte: <mark>On décante, puis on filtre pour obtenir une eau limpide</mark>, mais pas forcément potable.
+  - titre: La saturation
+    difficulte: 3
+    type: methode
+    enonce: |
+      On ajoute du sel cuillère après cuillère dans 100 mL d'eau. Au bout d'un moment, le sel ne se dissout plus et se dépose au fond. Comment s'appelle cette solution ? Comment dissoudre plus de sel ?
+    indice: On ne peut pas dissoudre une quantité illimitée.
+    etapes:
+    - type: calcul
+      titre: Nom
+      texte: La solution est saturée.
+    - type: conc
+      titre: Réponse
+      texte: <mark>Solution saturée ; on ajoute de l'eau</mark> (ou on chauffe un peu) pour dissoudre davantage.

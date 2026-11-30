@@ -50,3 +50,19 @@ exercices:
   - type: conc
     titre: Le lien
     texte: '<mark>Le glacier fond plus vite qu''il ne se reforme</mark> : c''est un signe du réchauffement climatique.'
+- titre: La moyenne sur trente ans
+  difficulte: 3
+  type: methode
+  enonce: |
+    Un été est très froid dans une ville. Cela prouve-t-il que le réchauffement climatique n'existe pas ?
+  indice: Météo ou climat ?
+  etapes:
+  - type: calcul
+    titre: La météo
+    texte: Un été est un événement météorologique, de courte durée.
+  - type: calcul
+    titre: Le climat
+    texte: Le climat se mesure sur au moins trente ans, à l'échelle de la planète.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : une saison froide ne contredit pas une tendance mesurée sur des décennies.</mark>'

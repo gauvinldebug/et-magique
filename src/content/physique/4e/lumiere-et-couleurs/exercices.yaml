@@ -62,3 +62,16 @@ exercices:
         titre: Conclusion
         texte: >-
           <mark>La lumière est près d'un million de fois plus rapide que le son</mark> : l'éclair arrive presque instantanément, le tonnerre près de 9 secondes plus tard.
+  - titre: Le maillot sous la lumière rouge
+    difficulte: 3
+    type: methode
+    enonce: |
+      Un maillot vert est éclairé par une lumière rouge. De quelle couleur paraît-il ? Et un maillot blanc ?
+    indice: Un objet vert diffuse le vert et absorbe les autres couleurs.
+    etapes:
+    - type: calcul
+      titre: Maillot vert
+      texte: 'Il absorbe le rouge et ne reçoit pas de vert : il paraît noir.'
+    - type: conc
+      titre: Réponse
+      texte: <mark>Le maillot vert paraît noir, le blanc paraît rouge.</mark>

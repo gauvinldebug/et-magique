@@ -46,3 +46,16 @@ exercices:
   - type: conc
     titre: La réponse
     texte: <mark>Le chat est plus proche de la baleine</mark> que de la truite ou de l'aigle.
+- titre: La chauve-souris
+  difficulte: 3
+  type: methode
+  enonce: |
+    La chauve-souris vole comme un oiseau. Pourtant, elle a des poils et allaite ses petits. Dans quel groupe la classer ? Pourquoi ne pas tenir compte du vol ?
+  indice: On classe avec des attributs, pas avec ce que fait l'animal.
+  etapes:
+  - type: calcul
+    titre: Attributs
+    texte: 'Poils et mamelles : ce sont des attributs des mammifères.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>C''est un mammifère</mark> : le vol est un mode de vie, pas un attribut partagé avec les oiseaux (qui ont des plumes).'

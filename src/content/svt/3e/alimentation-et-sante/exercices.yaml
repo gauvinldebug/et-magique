@@ -50,3 +50,16 @@ exercices:
   - type: conc
     titre: L'augmentation
     texte: <mark>$3\,000 / 10\,000 = 0{,}30$, soit 30 % de plus</mark>.
+- titre: Le menu équilibré
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Un repas : frites, soda, beignet. Indiquer ce qui manque pour qu'il soit équilibré et proposer une modification.
+  indice: Pense aux groupes d'aliments.
+  etapes:
+  - type: calcul
+    titre: Ce qui manque
+    texte: Des légumes (fibres, vitamines), des protéines (viande, poisson, œuf ou légumineuses), de l'eau au lieu du soda.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Remplacer le soda par de l'eau, ajouter des légumes et une source de protéines</mark>, garder un fruit en dessert.

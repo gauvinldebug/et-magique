@@ -40,3 +40,29 @@ exercices:
       - type: conc
         titre: Ce qu'on voit
         texte: <mark>Ce sont de minuscules gouttes d'eau liquide</mark>, formées quand la vapeur rencontre l'air plus froid.
+  - titre: La seringue
+    difficulte: 2
+    type: application
+    enonce: |
+      On bouche une seringue pleine d'air et on appuie sur le piston : il s'enfonce. On recommence avec de l'eau : il ne bouge presque pas. Qu'est-ce que cela montre ?
+    indice: Pense à l'espace entre les particules.
+    etapes:
+    - type: calcul
+      titre: Air
+      texte: 'Le gaz se comprime : ses particules sont éloignées.'
+    - type: conc
+      titre: Réponse
+      texte: <mark>Un gaz est compressible, un liquide presque pas.</mark>
+  - titre: Le glaçon pesé
+    difficulte: 3
+    type: methode
+    enonce: |
+      Un glaçon de 20 g est placé dans un verre fermé sur une balance. Quand il a fondu, que va indiquer la balance ?
+    indice: La matière ne disparaît pas quand elle change d'état.
+    etapes:
+    - type: calcul
+      titre: Fusion
+      texte: Le glaçon devient de l'eau liquide, sans perte de matière.
+    - type: conc
+      titre: Réponse
+      texte: '<mark>La balance indique la même masse : la masse se conserve.</mark>'

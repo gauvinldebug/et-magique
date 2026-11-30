@@ -67,3 +67,19 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>19,6 A dépasse 16 A, le disjoncteur coupe le courant</mark>. Sans lui, les fils chaufferaient dangereusement.
+  - titre: La console en veille
+    difficulte: 3
+    type: brevet
+    enonce: |
+      Une console reste en veille 20 h par jour avec une puissance de 10 W. Quelle énergie consomme-t-elle en un an, et combien cela coûte-t-il à 0,25 € le kWh ?
+    indice: Convertis la puissance en kW.
+    etapes:
+    - type: calcul
+      titre: Par jour
+      texte: $0{,}010 \times 20 = 0{,}2$ kWh.
+    - type: calcul
+      titre: Par an
+      texte: $0{,}2 \times 365 = 73$ kWh.
+    - type: conc
+      titre: Réponse
+      texte: <mark>73 kWh, soit environ 18 € par an pour rien.</mark>

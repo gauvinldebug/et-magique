@@ -61,3 +61,19 @@ exercices:
       - type: conc
         titre: La précaution
         texte: <mark>Ne jamais regarder le Soleil à l'œil nu, utiliser des lunettes spéciales d'éclipse</mark>.
+  - titre: Le temps de la lumière
+    difficulte: 3
+    type: methode
+    enonce: |
+      La lumière du Soleil met environ 8 minutes à nous parvenir. Elle se propage à environ 300 000 km/s. Estimer la distance Terre-Soleil.
+    indice: Convertis 8 minutes en secondes.
+    etapes:
+    - type: calcul
+      titre: Durée
+      texte: $8 \times 60 = 480$ s.
+    - type: calcul
+      titre: Distance
+      texte: $300\,000 \times 480 = 144\,000\,000$ km.
+    - type: conc
+      titre: Réponse
+      texte: <mark>Environ 150 millions de km.</mark>

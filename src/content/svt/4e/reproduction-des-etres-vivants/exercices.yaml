@@ -49,3 +49,19 @@ exercices:
   - type: conc
     titre: La conséquence
     texte: <mark>Si un plant est sensible à la maladie, tous le sont</mark>. La reproduction sexuée, qui crée de la diversité, rend une population moins fragile.
+- titre: Le fraisier
+  difficulte: 3
+  type: methode
+  enonce: |
+    Un fraisier produit des fleurs et des fruits, mais aussi des stolons, longues tiges qui donnent de nouveaux plants. Quelle différence entre les deux modes de reproduction ?
+  indice: Y a-t-il fécondation ?
+  etapes:
+  - type: calcul
+    titre: Fleurs
+    texte: 'Reproduction sexuée : fécondation, graines, nouveaux plants différents.'
+  - type: calcul
+    titre: Stolons
+    texte: 'Reproduction asexuée : pas de fécondation, plants identiques au parent.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Sexuée par les fleurs, asexuée par les stolons.</mark>

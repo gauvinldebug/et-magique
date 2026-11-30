@@ -62,3 +62,19 @@ exercices:
         titre: La sécurité
         texte: >-
           <mark>Le secteur (230 V) est dangereux</mark> : le corps humain conduit le courant, on risque l'électrocution.
+  - titre: Schématiser
+    difficulte: 3
+    type: methode
+    enonce: |
+      Un circuit comporte une pile, un interrupteur fermé, une lampe et un moteur, tous en série. Que se passe-t-il si on dévisse la lampe ? Si on ouvre l'interrupteur ?
+    indice: Dans un circuit en série, il n'y a qu'une boucle.
+    etapes:
+    - type: calcul
+      titre: Lampe dévissée
+      texte: 'La boucle est ouverte : le moteur s''arrête.'
+    - type: calcul
+      titre: Interrupteur ouvert
+      texte: 'La boucle est aussi ouverte : tout s''arrête.'
+    - type: conc
+      titre: Réponse
+      texte: <mark>Dans les deux cas, plus rien ne fonctionne.</mark>

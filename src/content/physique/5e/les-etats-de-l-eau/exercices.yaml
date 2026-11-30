@@ -60,3 +60,16 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>Le nuage blanc est de l'eau liquide, pas de la vapeur</mark>.
+  - titre: Le palier
+    difficulte: 3
+    type: methode
+    enonce: |
+      On chauffe de la glace à −10 °C. La température monte jusqu'à 0 °C, reste à 0 °C pendant 5 minutes, puis remonte. Que se passe-t-il pendant le palier ?
+    indice: Pour un corps pur, la température reste constante pendant un changement d'état.
+    etapes:
+    - type: calcul
+      titre: Le palier
+      texte: 'La glace fond : solide et liquide coexistent.'
+    - type: conc
+      titre: Réponse
+      texte: <mark>C'est la fusion ; le palier à 0 °C montre que l'eau est un corps pur.</mark>

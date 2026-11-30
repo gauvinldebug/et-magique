@@ -49,3 +49,16 @@ exercices:
   - type: conc
     titre: L'explication
     texte: '<mark>En changeant les conditions du milieu, on a changé son peuplement</mark> : plus de ressources, plus d''espèces.'
+- titre: Le champ abandonné
+  difficulte: 3
+  type: methode
+  enonce: |
+    Un champ cultivé est abandonné. Que deviendra-t-il en quelques dizaines d'années si personne n'intervient ?
+  indice: Les êtres vivants colonisent peu à peu le milieu.
+  etapes:
+  - type: calcul
+    titre: Étapes
+    texte: D'abord des herbes, puis des buissons, enfin des arbres.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il deviendra peu à peu une forêt</mark>, colonisée par des graines apportées par le vent et les animaux.

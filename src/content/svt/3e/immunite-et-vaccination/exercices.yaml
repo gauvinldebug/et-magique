@@ -49,3 +49,19 @@ exercices:
   - type: conc
     titre: La protection collective
     texte: <mark>Les personnes autour de lui, vaccinées, ne tombent pas malades et ne lui transmettent pas le virus</mark>.
+- titre: L'antibiotique et le rhume
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Un élève enrhumé demande un antibiotique. Le médecin refuse. Pourquoi ?
+  indice: Qui cause le rhume ?
+  etapes:
+  - type: calcul
+    titre: La cause
+    texte: Le rhume est dû à un virus.
+  - type: calcul
+    titre: L'antibiotique
+    texte: Il agit sur les bactéries, pas sur les virus.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Inutile contre un virus</mark>, et son usage abusif rend les bactéries résistantes.

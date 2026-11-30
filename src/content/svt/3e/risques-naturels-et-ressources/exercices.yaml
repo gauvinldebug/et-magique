@@ -49,3 +49,16 @@ exercices:
   - type: conc
     titre: L'explication
     texte: '<mark>On a pêché plus vite que les morues ne se reproduisaient</mark> : la ressource s''est effondrée. Une ressource renouvelable peut s''épuiser si elle est surexploitée.'
+- titre: Construire en zone inondable
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Une commune veut construire un lotissement au bord d'une rivière qui déborde tous les dix ans. Identifier l'aléa, l'enjeu et proposer une mesure de prévention.
+  indice: Le risque naît de la rencontre d'un aléa et d'un enjeu.
+  etapes:
+  - type: calcul
+    titre: Aléa et enjeu
+    texte: 'Aléa : la crue. Enjeu : les maisons et leurs habitants.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ne pas construire dans la zone inondable</mark> (plan de prévention), ou laisser des zones naturelles où l'eau peut s'étaler.

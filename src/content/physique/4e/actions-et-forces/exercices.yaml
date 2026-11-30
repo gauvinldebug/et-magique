@@ -66,3 +66,16 @@ exercices:
       - type: conc
         titre: Les flèches
         texte: <mark>$8{,}0/2 = 4$ cm pour chacune</mark>, l'une vers le bas depuis le centre, l'autre vers le haut depuis la surface de contact.
+  - titre: Le skieur tiré
+    difficulte: 3
+    type: methode
+    enonce: |
+      Un skieur immobile est tiré par la perche d'un téléski. Faire la liste des actions qui s'exercent sur lui et préciser si elles sont de contact ou à distance.
+    indice: Commence par le diagramme objet-interaction.
+    etapes:
+    - type: calcul
+      titre: Actions
+      texte: La Terre (poids, à distance), la neige (contact), la perche (contact), l'air (contact, faible).
+    - type: conc
+      titre: Réponse
+      texte: <mark>Une action à distance, le poids, et trois actions de contact.</mark>

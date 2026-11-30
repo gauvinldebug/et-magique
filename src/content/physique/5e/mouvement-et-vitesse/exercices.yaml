@@ -61,3 +61,16 @@ exercices:
       - type: conc
         titre: L'heure de départ
         texte: <mark>À pied, au plus tard vers 7 h 31 ; à vélo, vers 7 h 50</mark>.
+  - titre: Le marathon
+    difficulte: 3
+    type: methode
+    enonce: |
+      Un coureur termine un marathon de 42,2 km en 3 h 30 min. Quelle est sa vitesse moyenne en km/h ?
+    indice: 3 h 30 min = 3,5 h.
+    etapes:
+    - type: calcul
+      titre: Vitesse
+      texte: $42{,}2 \div 3{,}5 \approx 12{,}1$ km/h.
+    - type: conc
+      titre: Réponse
+      texte: <mark>Environ 12 km/h.</mark>

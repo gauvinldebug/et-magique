@@ -40,3 +40,32 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>Mais il ne comprend pas l'information, SOS</mark>, car il ne connaît pas le code morse.
+  - titre: Le phare
+    difficulte: 2
+    type: application
+    enonce: |
+      Un phare émet un éclat lumineux toutes les 5 secondes. Quel est l'émetteur, le signal, le récepteur ? Quelle information transmet-il ?
+    indice: Chaque phare a son propre rythme.
+    etapes:
+    - type: calcul
+      titre: Éléments
+      texte: 'Émetteur : le phare. Signal : la lumière. Récepteur : l''œil du marin.'
+    - type: conc
+      titre: Réponse
+      texte: <mark>Le rythme des éclats permet au marin de reconnaître le phare</mark> et donc sa position.
+  - titre: Le code des bougies
+    difficulte: 3
+    type: methode
+    enonce: |
+      Deux amis conviennent d'un code : une lampe allumée veut dire « oui », éteinte « non ». Combien d'informations différentes peuvent-ils transmettre avec deux lampes ? Avec trois ?
+    indice: Compte toutes les combinaisons allumée ou éteinte.
+    etapes:
+    - type: calcul
+      titre: Deux lampes
+      texte: $2 \times 2 = 4$ combinaisons.
+    - type: calcul
+      titre: Trois lampes
+      texte: $2 \times 2 \times 2 = 8$ combinaisons.
+    - type: conc
+      titre: Réponse
+      texte: '<mark>4 puis 8 messages</mark> : c''est le principe du codage binaire des ordinateurs.'
