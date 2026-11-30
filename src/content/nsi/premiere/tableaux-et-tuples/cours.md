@@ -77,6 +77,51 @@ grille[1][1]   # ligne 1, colonne 1 : vaut 1
 
 <mark>`b = a` ne crée pas de nouveau tableau : `a` et `b` sont deux noms pour le même.</mark> Pour copier : `b = a.copy()`. Et pour une grille, `[[0] * 3] * 3` crée trois fois la **même** ligne : on écrit `[[0] * 3 for _ in range(3)]`.
 
+
+## Construire un tableau par compréhension
+
+Plutôt qu'une boucle avec `append`, on peut décrire le tableau en une ligne :
+
+```python
+carres = [n * n for n in range(10)]
+pairs = [x for x in t if x % 2 == 0]
+grille = [[0] * 3 for _ in range(3)]
+```
+
+La dernière ligne crée une grille 3 × 3 de zéros. Attention : `[[0] * 3] * 3` crée trois fois **la même** ligne, et modifier une case les modifie toutes.
+
+## Les parcours classiques
+
+```python
+def maximum(t):
+    m = t[0]
+    for x in t:
+        if x > m:
+            m = x
+    return m
+```
+
+Même schéma pour la somme, la moyenne, le minimum ou le comptage : une variable qu'on met à jour à chaque tour. Pour connaître la **position** de l'élément, on parcourt les indices avec `for i in range(len(t))`.
+
+## Le coût des opérations
+
+<div class="encadre">
+
+| Opération | Coût |
+|---|---|
+| `t[i]`, lire ou écrire une case | constant |
+| `t.append(x)`, ajouter à la fin | constant |
+| `x in t`, chercher un élément | proportionnel à la taille |
+| `t.insert(0, x)`, insérer au début | proportionnel à la taille |
+
+</div>
+
+Insérer au début oblige à décaler toutes les cases : sur un très grand tableau, c'est lent.
+
+## Tuple ou liste ?
+
+On utilise un **p-uplet** pour un enregistrement de taille fixe dont les parties ont un sens différent, `(nom, age, ville)`, et qui ne doit pas changer. On utilise une **liste** pour une collection d'éléments de même nature dont la taille varie.
+
 ## Exemple guidé
 
 Écrire une fonction qui renvoie à la fois la plus petite et la plus grande note d'un tableau non vide.

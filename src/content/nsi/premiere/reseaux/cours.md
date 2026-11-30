@@ -57,6 +57,25 @@ C'est la version la plus simple d'un protocole fiable. Chaque message porte un b
 On retient `exemple.fr`, pas `93.184.216.34`. Le **DNS** est l'annuaire qui traduit un nom de domaine en adresse IP.
 
 
+
+## Les adresses IP et le masque
+
+Une adresse **IPv4** compte 32 bits, écrits en 4 nombres de 0 à 255 : `192.168.1.25`. Une partie désigne le **réseau**, le reste la **machine** dans ce réseau. Le **masque** dit où passe la frontière :
+
+- avec `192.168.1.25/24`, les 24 premiers bits (`192.168.1`) désignent le réseau ;
+- les 8 bits restants laissent $2^8 = 256$ adresses, dont 254 utilisables pour des machines (la première désigne le réseau, la dernière sert à la diffusion).
+
+Deux machines dont la partie réseau est identique communiquent directement. Sinon, les paquets passent par un **routeur**.
+
+## Commutateur et routeur
+
+- Le **commutateur** (switch) relie les machines d'un même réseau local. Il transmet chaque trame au bon port grâce aux **adresses MAC**.
+- Le **routeur** relie des réseaux différents. Il lit l'adresse IP de destination et choisit vers quel réseau voisin envoyer le paquet.
+
+## Ce qui se passe quand une trame se perd
+
+Les réseaux ne sont pas fiables : un paquet peut être perdu ou abîmé. **TCP** numérote les paquets, et le destinataire envoie un **accusé de réception**. Si l'émetteur ne reçoit pas d'accusé au bout d'un certain délai, il **renvoie** le paquet. Le **protocole du bit alterné** en est la version la plus simple : un bit, 0 puis 1 puis 0, distingue chaque message du précédent, pour que le destinataire repère un doublon.
+
 ## Exemple guidé
 
 Trois machines ont pour adresses `192.168.1.17/24`, `192.168.1.200/24` et `192.168.2.5/24`. Lesquelles peuvent communiquer directement, sans routeur ?

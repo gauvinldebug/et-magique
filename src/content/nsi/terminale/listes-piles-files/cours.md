@@ -61,6 +61,55 @@ Une **file** (*First In, First Out*) offre `enfiler(x)` à l'arrière, `defiler(
 
 Chaque élément (un **maillon**) contient une valeur et un lien vers le maillon suivant. Ajouter en tête est immédiat ; accéder au 1000e élément oblige à suivre 1000 liens.
 
+
+## Implémenter une pile et une file en Python
+
+Une **pile** se fait simplement avec une liste Python, en ajoutant et en retirant **à la fin** :
+
+```python
+class Pile:
+    def __init__(self):
+        self.contenu = []
+    def est_vide(self):
+        return self.contenu == []
+    def empiler(self, x):
+        self.contenu.append(x)
+    def depiler(self):
+        return self.contenu.pop()
+```
+
+Pour une **file**, retirer au début d'une liste (`pop(0)`) oblige à décaler tous les éléments. Une astuce classique utilise **deux piles** : on empile les arrivées dans `entree` ; pour défiler, si `sortie` est vide, on y verse tout le contenu de `entree`, ce qui inverse l'ordre, puis on dépile `sortie`.
+
+## À quoi servent-elles
+
+<div class="encadre">
+
+| Structure | Exemples d'usage |
+|---|---|
+| **pile** | bouton « annuler » d'un éditeur, historique « précédent » du navigateur, pile d'appels des fonctions, vérification des parenthèses |
+| **file** | file d'impression, file d'attente des requêtes d'un serveur, parcours en largeur d'un graphe |
+
+</div>
+
+## Vérifier un parenthésage avec une pile
+
+On lit l'expression caractère par caractère. Une parenthèse ouvrante est **empilée** ; une fermante doit correspondre au sommet, qu'on **dépile**. À la fin, la pile doit être vide.
+
+```python
+def bien_parenthese(texte):
+    p = []
+    paires = {")": "(", "]": "["}
+    for c in texte:
+        if c in "([":
+            p.append(c)
+        elif c in ")]":
+            if p == [] or p.pop() != paires[c]:
+                return False
+    return p == []
+```
+
+`bien_parenthese("(a[b])")` renvoie `True`, `bien_parenthese("(a]")` renvoie `False`.
+
 ## Exemple guidé
 
 Vérifier qu'une expression est bien parenthésée, comme `(a[b]c)`, avec une pile.

@@ -51,6 +51,31 @@ $$
 
 Une liaison à 100 Mbit/s coûte 1, une liaison à 10 Mbit/s coûte 10. <mark>On additionne les coûts des liaisons et on prend la route de coût total minimal.</mark>
 
+
+## RIP en pratique : les tables se propagent
+
+Avec **RIP**, chaque routeur envoie régulièrement sa table à ses **voisins directs**. Un routeur qui reçoit une route ajoute 1 à la distance annoncée et la garde si elle est meilleure que ce qu'il connaissait.
+
+Exemple : A est relié à B, B est relié à C, et C est relié au réseau R.
+
+1. C annonce : « R est à distance 1 de moi ».
+2. B reçoit et note : « R, via C, distance 2 ».
+3. A reçoit la table de B et note : « R, via B, distance 3 ».
+
+RIP limite la distance à **15 sauts** ; 16 signifie « injoignable ». Il est simple, mais lent à réagir à une panne et il ne tient pas compte du débit des liaisons.
+
+## OSPF : calculer le coût
+
+Avec **OSPF**, chaque routeur connaît la **carte complète** du réseau et le **coût** de chaque liaison, calculé d'après le débit :
+
+$$\text{coût} = \dfrac{10^8}{\text{débit en bit/s}}$$
+
+Une liaison à 100 Mbit/s coûte 1, une liaison à 10 Mbit/s coûte 10. Chaque routeur calcule le chemin de **coût total minimal** (avec l'algorithme de Dijkstra). Un chemin qui traverse plus de routeurs peut donc être préféré, s'il emprunte des liaisons rapides.
+
+## Quand une liaison tombe
+
+Les protocoles de routage sont **dynamiques** : si une liaison tombe, les routeurs le détectent, mettent à jour leurs tables et trouvent un autre chemin. C'est ce qui rend Internet robuste : il n'existe pas un chemin unique entre deux machines.
+
 ## Exemple guidé
 
 Réseau : A relié à B (coût 1), B à D (coût 10), A à C (coût 1), C à D (coût 1), et A relié directement à D (coût 20). Quel chemin de A vers D avec RIP, puis avec OSPF ?

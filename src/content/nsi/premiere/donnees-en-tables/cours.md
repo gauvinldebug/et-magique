@@ -74,6 +74,44 @@ par_hauteur = sorted(table, key=lambda a: a["hauteur"], reverse=True)
 
 Si une seconde table donne la population de chaque quartier, on associe chaque arbre à son quartier en comparant la colonne commune `quartier` : c'est une **jointure**, comme en SQL.
 
+
+## Vérifier la cohérence d'une table
+
+Avant d'exploiter une table, on vérifie qu'elle est **propre** :
+
+- **les types** : une colonne « âge » lue dans un CSV contient des chaînes, qu'il faut convertir avec `int()` ;
+- **les valeurs manquantes** : une case vide donne la chaîne `""`, à repérer avant tout calcul ;
+- **les doublons** : la même personne peut apparaître deux fois ;
+- **les valeurs aberrantes** : un âge de 250 ans signale une erreur de saisie.
+
+```python
+def doublons(table, cle):
+    vus = set()
+    res = []
+    for ligne in table:
+        if ligne[cle] in vus:
+            res.append(ligne)
+        vus.add(ligne[cle])
+    return res
+```
+
+Cette fonction renvoie les lignes dont la valeur de la colonne `cle` a déjà été rencontrée.
+
+## Trier selon plusieurs critères
+
+La fonction `sorted` accepte une **clé de tri** : une fonction qui dit, pour chaque ligne, sur quoi comparer.
+
+```python
+par_ville = sorted(table, key=lambda l: l["ville"])
+par_age_decroissant = sorted(table, key=lambda l: int(l["age"]), reverse=True)
+```
+
+Le tri de Python est **stable** : deux lignes égales pour le critère gardent leur ordre d'origine. Pour trier par ville puis par nom, on trie d'abord par nom, puis par ville.
+
+## Fusionner : attention à la clé commune
+
+Pour fusionner deux tables, il faut une **colonne commune** qui identifie chaque ligne sans ambiguïté, comme un numéro d'élève. Fusionner sur le nom est risqué : deux élèves peuvent porter le même nom, et le résultat mélangerait leurs données.
+
 ## Exemple guidé
 
 La table `arbres` est une liste de dictionnaires lue depuis le CSV, avec les champs `espece`, `hauteur`, `quartier`. Trouver les platanes de plus de 20 m, triés du plus grand au plus petit.

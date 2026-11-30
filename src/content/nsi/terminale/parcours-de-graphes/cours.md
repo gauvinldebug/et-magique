@@ -72,6 +72,51 @@ Il sert à savoir si un chemin existe, à détecter un cycle ou à explorer un l
 | un chemin existe-t-il ? | l'un ou l'autre |
 | explorer à fond une branche, détecter un cycle | profondeur |
 
+
+## Représenter un graphe en Python
+
+On utilise souvent un **dictionnaire de listes d'adjacence** : à chaque sommet, on associe la liste de ses voisins.
+
+```python
+g = {"A": ["B", "C"], "B": ["A", "D"], "C": ["A", "D"], "D": ["B", "C", "E"], "E": ["D"]}
+```
+
+## Le parcours en largeur avec une file
+
+```python
+def largeur(g, depart):
+    vus = [depart]
+    file = [depart]
+    while file:
+        s = file.pop(0)
+        for v in g[s]:
+            if v not in vus:
+                vus.append(v)
+                file.append(v)
+    return vus
+```
+
+On visite le départ, puis tous ses voisins, puis les voisins des voisins : `largeur(g, "A")` donne `A, B, C, D, E`. La **file** garantit qu'on traite les sommets par distance croissante au départ. C'est pourquoi le parcours en largeur trouve le **plus court chemin en nombre d'arêtes**.
+
+## Le parcours en profondeur, en récursif
+
+```python
+def profondeur(g, s, vus=None):
+    if vus is None:
+        vus = []
+    vus.append(s)
+    for v in g[s]:
+        if v not in vus:
+            profondeur(g, v, vus)
+    return vus
+```
+
+On s'enfonce le plus loin possible, puis on revient en arrière. La pile d'appels joue le rôle d'une **pile**.
+
+## Détecter un cycle
+
+Pendant un parcours en profondeur d'un graphe non orienté, si l'on rencontre un sommet **déjà visité** qui n'est pas celui dont on vient, le graphe contient un **cycle**. C'est utile pour vérifier qu'un plan de tâches n'a pas de dépendances circulaires.
+
 ## Exemple guidé
 
 Graphe : `g = {"A": ["B", "C"], "B": ["D"], "C": ["D", "E"], "D": [], "E": []}`. Distance de A à chaque sommet par un parcours en largeur.

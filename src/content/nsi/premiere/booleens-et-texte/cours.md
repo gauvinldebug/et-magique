@@ -51,6 +51,50 @@ En Python, `and` et `or` sont **paresseux** : dans `a and b`, si `a` est faux, `
 
 En Python : `ord("A")` donne 65, `chr(233)` donne `"é"`, et `"é".encode("utf-8")` donne deux octets.
 
+
+## Les tables de vérité
+
+<div class="encadre">
+
+| `a` | `b` | `a and b` | `a or b` | `not a` |
+|---|---|---|---|---|
+| False | False | False | False | True |
+| False | True | False | True | True |
+| True | False | False | True | False |
+| True | True | True | True | False |
+
+</div>
+
+Le **ou exclusif** (`xor`, écrit `a != b` sur des booléens) vaut vrai quand **un seul** des deux est vrai.
+
+Deux lois utiles, dites **lois de De Morgan** :
+
+- `not (a and b)` équivaut à `(not a) or (not b)` ;
+- `not (a or b)` équivaut à `(not a) and (not b)`.
+
+## Une évaluation paresseuse
+
+Python évalue `and` et `or` **de gauche à droite** et s'arrête dès que le résultat est connu :
+
+```python
+if i < len(t) and t[i] > 0:
+```
+
+Si `i` dépasse la taille du tableau, la première condition est fausse : Python n'évalue pas `t[i]`, et il n'y a pas d'erreur. Dans l'ordre inverse, le programme planterait.
+
+## Trois encodages du texte
+
+- **ASCII** code 128 caractères sur 7 bits : lettres sans accent, chiffres, ponctuation. Le « A » vaut 65.
+- **ISO-8859-1** (Latin-1) utilise 8 bits pour ajouter 128 caractères, dont les lettres accentuées d'Europe de l'Ouest.
+- **Unicode** attribue un numéro à chaque caractère de toutes les écritures du monde, émojis compris. **UTF-8** l'encode sur 1 à 4 octets : les caractères ASCII gardent un seul octet, les accents en prennent deux.
+
+Quand un texte encodé en UTF-8 est lu comme du Latin-1, « é » devient « Ã© » : c'est le signe d'un mauvais encodage.
+
+```python
+ord("é")       # 233, son numéro Unicode
+"é".encode()   # b'\xc3\xa9' : 2 octets en UTF-8
+```
+
 ## Exemple guidé
 
 Un site accepte la connexion si `mdp_ok and not bloque`. Puis il enregistre le prénom « Léa ».

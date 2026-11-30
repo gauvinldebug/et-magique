@@ -65,6 +65,53 @@ Un script JavaScript s'exécute **dans le navigateur** (côté client) : il réa
 HTTPS, c'est HTTP chiffré : un espion sur le réseau voit qu'un échange a lieu, mais pas son contenu.
 
 
+
+## Lire une URL
+
+Une adresse web se découpe en morceaux :
+
+`https://www.exemple.fr:443/recherche?q=chat&page=2`
+
+- `https` : le **protocole** ;
+- `www.exemple.fr` : le **nom de domaine** du serveur, traduit en adresse IP par le DNS ;
+- `443` : le **port**, souvent omis ;
+- `/recherche` : le **chemin** de la ressource sur le serveur ;
+- `?q=chat&page=2` : les **paramètres**, des couples nom-valeur séparés par `&`.
+
+## Les formulaires
+
+Un formulaire HTML envoie les données saisies au serveur :
+
+```html
+<form action="/inscription" method="post">
+  <input type="text" name="pseudo">
+  <input type="password" name="mdp">
+  <button>Envoyer</button>
+</form>
+```
+
+- Avec `method="get"`, les données sont ajoutées à l'URL : visibles, enregistrées dans l'historique, pratiques pour une recherche.
+- Avec `method="post"`, elles voyagent dans le **corps** de la requête : on l'utilise pour un mot de passe ou un envoi volumineux. Sans HTTPS, elles restent tout de même lisibles sur le réseau.
+
+## Les codes de réponse
+
+Le serveur répond toujours avec un **code** :
+
+<div class="encadre">
+
+| Code | Sens |
+|---|---|
+| 200 | tout va bien |
+| 301 | la page a déménagé |
+| 404 | ressource introuvable |
+| 500 | erreur du serveur |
+
+</div>
+
+## JavaScript et les événements
+
+Le code **JavaScript** s'exécute dans le navigateur. Il réagit à des **événements** (clic, saisie, survol) sans recharger la page : vérifier qu'un champ est rempli avant l'envoi, afficher un menu. Le serveur ne voit rien de ce qui se passe avant l'envoi de la requête.
+
 ## Exemple guidé
 
 Une page contient ce formulaire. L'élève tape « tri fusion » et clique sur Rechercher. Que se passe-t-il ?

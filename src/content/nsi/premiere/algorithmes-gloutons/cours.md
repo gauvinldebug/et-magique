@@ -55,6 +55,34 @@ rendu(68, [50, 20, 10, 5, 2, 1])   # [50, 10, 5, 2, 1]
 
 Un sac supporte 10 kg. Objets : A (7 kg, valeur 42), B (5 kg, 30), C (5 kg, 30). Stratégie gloutonne : prendre d'abord les objets de meilleur rapport valeur/poids. Les trois ont un rapport de 6. Si on prend A en premier, il reste 3 kg : valeur totale 42. Mais B + C donnent 60.
 
+
+## Un glouton ne garantit pas la meilleure solution
+
+Un algorithme glouton fait, à chaque étape, le choix qui paraît le meilleur **sur le moment**, sans jamais revenir en arrière. C'est rapide, mais pas toujours optimal.
+
+Avec les pièces d'euro (1, 2, 5, 10, 20, 50…), le glouton donne toujours le minimum de pièces : on dit que ce **système est canonique**. Mais imagine un pays avec des pièces de 1, 3 et 4 :
+
+- pour rendre 6, le glouton prend 4, puis 1, puis 1 : **3 pièces** ;
+- la meilleure solution est 3 + 3 : **2 pièces**.
+
+Le glouton s'est piégé en prenant la plus grosse pièce trop tôt.
+
+## Pourquoi on les utilise quand même
+
+- Ils sont **simples** à écrire et **rapides** : un tri, puis un seul parcours.
+- Ils donnent souvent une solution **correcte**, parfois optimale.
+- Chercher la solution optimale peut demander d'essayer toutes les combinaisons, ce qui devient impossible : pour 50 objets, il y a $2^{50}$, plus d'un million de milliards, façons de remplir un sac.
+
+## Le choix du critère glouton
+
+Pour le sac à dos, plusieurs critères sont possibles : l'objet le plus précieux, le plus léger, ou celui qui a la meilleure **valeur par kilo**. Ce dernier est en général le plus efficace :
+
+```python
+objets.sort(key=lambda o: o[1] / o[0], reverse=True)  # (poids, valeur)
+```
+
+Il reste un glouton : il peut rater la meilleure combinaison. En terminale, la **programmation dynamique** permet de trouver la solution exacte.
+
 ## Exemple guidé
 
 Rendre 8 € avec des pièces de 1, 4 et 6 € en utilisant l'algorithme glouton.
