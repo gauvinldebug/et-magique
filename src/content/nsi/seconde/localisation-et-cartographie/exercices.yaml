@@ -51,3 +51,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>4 inconnues demandent 4 mesures, donc 4 satellites.</mark>
+- titre: Durée du signal
+  difficulte: 2
+  type: application
+  enonce: |
+    Un satellite GPS est à $20\,000$ km. Combien de temps met son signal (vitesse $300\,000$ km/s) ?
+  indice: t = d / v.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $20\,000 / 300\,000 \approx 0{,}067$ s.
+  - type: conc
+    titre: Conclusion
+    texte: '<mark>Environ 67 millisecondes : une erreur d''une microseconde fausse la position de 300 m.</mark>'

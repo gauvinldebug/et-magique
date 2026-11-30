@@ -49,3 +49,16 @@ exercices:
   - type: conc
     titre: La solution
     texte: '<mark>Deux couches tête-bêche</mark> : têtes vers l''eau de chaque côté, queues cachées au milieu. Cette organisation se forme toute seule dans l''eau.'
+- titre: Grossissement au microscope
+  difficulte: 2
+  type: application
+  enonce: |
+    Une cellule mesure $3$ cm sur une photo prise au grossissement $\times 1\,500$. Quelle est sa taille réelle ?
+  indice: Taille réelle = taille observée / grossissement.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $3 / 1\,500 = 0{,}002$ cm $= 20$ µm.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>20 µm, taille typique d'une cellule animale.</mark>

@@ -53,3 +53,16 @@ exercices:
   - type: conc
     titre: Les lieux
     texte: '<mark>L''or se forme lors d''événements violents</mark> : explosions d''étoiles massives (supernovas) et surtout collisions d''étoiles à neutrons, qui fournissent l''énergie et les neutrons nécessaires.'
+- titre: Composition d'un noyau
+  difficulte: 1
+  type: application
+  enonce: |
+    Donne le nombre de protons et de neutrons du noyau $^{56}_{26}\mathrm{Fe}$.
+  indice: A nucléons, Z protons.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $Z = 26$ protons, $N = 56 - 26 = 30$ neutrons.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>26 protons et 30 neutrons.</mark>

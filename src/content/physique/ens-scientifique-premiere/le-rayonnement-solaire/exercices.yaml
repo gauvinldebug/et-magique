@@ -56,3 +56,16 @@ exercices:
   - type: conc
     titre: Le commentaire
     texte: '<mark>Une fraction minuscule</mark> : même en 4,6 milliards d''années, le Soleil n''a perdu qu''environ 0,03 % de sa masse par rayonnement.'
+- titre: Loi de Wien
+  difficulte: 2
+  type: application
+  enonce: |
+    Une étoile a un pic d'émission à $\lambda_{max} = 400$ nm. Calcule sa température avec $\lambda_{max} \times T = 2{,}9 \times 10^{-3}$ m·K.
+  indice: Convertir en mètres.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $T = \frac{2{,}9 \times 10^{-3}}{400 \times 10^{-9}} \approx 7\,250$ K.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Environ 7 300 K, plus chaude que le Soleil.</mark>

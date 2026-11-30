@@ -50,3 +50,16 @@ exercices:
   - type: conc
     titre: Le bilan
     texte: <mark>Moins de 1 %</mark>. Le reste est réfléchi, transmis, ou part en chaleur et en évaporation de l'eau par les feuilles.
+- titre: Bilan de matière
+  difficulte: 2
+  type: methode
+  enonce: |
+    Un arbre de 5 tonnes a poussé dans un pot dont la terre n'a presque pas diminué. D'où vient sa matière ?
+  indice: Pense au gaz absorbé par les feuilles.
+  etapes:
+  - type: methode
+    titre: Raisonnement
+    texte: L'essentiel de la matière sèche est du carbone organique, fabriqué par photosynthèse à partir du CO₂ de l'air et de l'eau.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La matière de l'arbre vient surtout de l'air.</mark>

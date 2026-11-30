@@ -49,3 +49,19 @@ exercices:
   - type: conc
     titre: L'explication
     texte: '<mark>C''est la plasticité cérébrale</mark> : le cortex se réorganise avec l''expérience, et il est plus malléable chez l''enfant.'
+- titre: Calculer une dose de bruit
+  difficulte: 2
+  type: application
+  enonce: |
+    On peut s'exposer 8 h à 80 dB. Chaque hausse de 3 dB divise la durée par deux. Combien de temps à 89 dB ?
+  indice: Compte les hausses de 3 dB.
+  etapes:
+  - type: calcul
+    titre: Hausses
+    texte: 89 − 80 = 9 dB, soit 3 hausses de 3 dB.
+  - type: calcul
+    titre: Durée
+    texte: 8 h ÷ 2³ = 1 h.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>1 heure seulement à 89 dB.</mark>

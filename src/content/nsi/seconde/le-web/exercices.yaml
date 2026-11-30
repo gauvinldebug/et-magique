@@ -54,3 +54,16 @@ exercices:
   - type: conc
     titre: Afficher
     texte: <mark>Le serveur renvoie le fichier HTML (et les images, le CSS) ; le navigateur l'interprète et affiche la page.</mark>
+- titre: Lien hypertexte
+  difficulte: 1
+  type: application
+  enonce: |
+    Écris la balise HTML d'un lien vers https://astrolabcours.fr avec le texte « Cours ».
+  indice: Balise a, attribut href.
+  etapes:
+  - type: methode
+    titre: Code
+    texte: '`<a href="https://astrolabcours.fr">Cours</a>`'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La balise `a` crée un lien, `href` donne l'adresse.</mark>

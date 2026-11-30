@@ -49,3 +49,16 @@ exercices:
   - type: conc
     titre: L'explication
     texte: <mark>Les descendants de ces Sapiens sortis d'Afrique portent un peu d'ADN néandertalien</mark>. Les populations restées en Afrique n'ont pas rencontré Néandertal.
+- titre: Bipédie et squelette
+  difficulte: 2
+  type: application
+  enonce: |
+    Cite deux caractères du squelette liés à la bipédie.
+  indice: Crâne et bassin.
+  etapes:
+  - type: methode
+    titre: Caractères
+    texte: Trou occipital placé sous le crâne, bassin large et court, colonne en S, fémur oblique.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Ces caractères permettent de reconnaître un fossile bipède.</mark>

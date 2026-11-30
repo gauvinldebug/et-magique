@@ -53,3 +53,16 @@ exercices:
   - type: conc
     titre: Le commentaire
     texte: '<mark>Environ 25 %</mark> : le vent n''est pas toujours là, ni assez fort. Ce n''est pas un rendement, c''est la part du temps « équivalent » à pleine puissance.'
+- titre: Rendement global
+  difficulte: 2
+  type: application
+  enonce: |
+    Une centrale a une chaudière de rendement $0{,}9$, une turbine de $0{,}4$ et un alternateur de $0{,}98$. Calcule le rendement global.
+  indice: Les rendements se multiplient.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $0{,}9 \times 0{,}4 \times 0{,}98 \approx 0{,}35$.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Rendement global d'environ 35 %.</mark>

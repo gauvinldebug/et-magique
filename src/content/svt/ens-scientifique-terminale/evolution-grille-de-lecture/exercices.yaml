@@ -50,3 +50,16 @@ exercices:
   - type: conc
     titre: Une stratégie
     texte: <mark>Limiter l'usage, alterner des insecticides différents, combiner avec d'autres moyens</mark> (moustiquaires, assèchement des eaux stagnantes) pour ne pas exercer toujours la même sélection.
+- titre: La phalène du bouleau
+  difficulte: 2
+  type: application
+  enonce: |
+    Pendant la révolution industrielle, les phalènes sombres deviennent majoritaires près des villes. Explique.
+  indice: Prédateurs et camouflage.
+  etapes:
+  - type: methode
+    titre: Mécanisme
+    texte: 'Sur les troncs noircis par la suie, les formes sombres sont moins repérées par les oiseaux : elles survivent et se reproduisent davantage.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La sélection naturelle augmente la fréquence de l'allèle sombre.</mark>

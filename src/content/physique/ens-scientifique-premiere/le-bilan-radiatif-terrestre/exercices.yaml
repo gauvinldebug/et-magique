@@ -53,3 +53,19 @@ exercices:
   - type: conc
     titre: La rétroaction
     texte: '<mark>L''océan absorbe plus du double</mark> : il se réchauffe, ce qui fait fondre encore plus de glace. Le réchauffement s''entretient lui-même.'
+- titre: Albédo de la neige
+  difficulte: 2
+  type: application
+  enonce: |
+    Un sol enneigé reçoit $300$ W/m² et en réfléchit $240$. Calcule son albédo et la puissance absorbée.
+  indice: Albédo = réfléchi / reçu.
+  etapes:
+  - type: calcul
+    titre: Albédo
+    texte: $240 / 300 = 0{,}8$.
+  - type: calcul
+    titre: Absorbé
+    texte: $300 - 240 = 60$ W/m².
+  - type: conc
+    titre: Conclusion
+    texte: '<mark>Albédo 0,8 : la neige absorbe peu.</mark>'
