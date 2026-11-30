@@ -1,0 +1,158 @@
+---
+// « Ma progression » : tout ce que cet appareil a retenu (src/scripts/progression.ts), rien côté serveur.
+import Base from '../layouts/Base.astro';
+import Bandeau from '../components/Bandeau.astro';
+import { MATIERES } from '../data/site';
+const NOMS = Object.fromEntries(MATIERES.map((m) => [m.slug, m.nom]));
+---
+<Base titre="Ma progression" description="Tes chapitres lus, tes QCM et tes flashcards, enregistrés sur ton appareil. Sans compte." actif="progression" indexer={false}>
+  <div class="page-feuille cahier">
+    <div class="feuille">
+      <Bandeau teinte="jaune">
+        <h1>Ma progression</h1>
+        <p>Enregistrée sur cet appareil seulement. Pas de compte, rien n'est envoyé.</p>
+      </Bandeau>
+
+      <div class="pg" data-pg data-noms={JSON.stringify(NOMS)}>
+        <p class="pg-vide" data-pg-vide hidden>Rien pour l'instant. Ouvre un chapitre, lis le cours ou fais un QCM : tout s'affichera ici. <a href="/matieres/">Choisir une matière →</a></p>
+
+        <div data-pg-plein hidden>
+          <ul class="pg-chiffres">
+            <li class="pg-serie"><b data-c="serie">0</b><span data-c="serie-txt">jour d'affilée</span></li>
+            <li><b data-c="lus">0</b><span data-c="lus-txt">chapitres lus</span></li>
+            <li><b data-c="faits">0</b><span data-c="faits-txt">terminés</span></li>
+            <li><b data-c="qcm">0</b><span data-c="qcm-txt">QCM faits</span></li>
+          </ul>
+
+          <section class="pg-bloc" aria-labelledby="pg-t-cal">
+            <h2 id="pg-t-cal">Les 4 dernières semaines</h2>
+            <ol class="pg-cal" data-pg-cal aria-label="Jours où tu as travaillé"></ol>
+          </section>
+
+          <section class="pg-bloc" data-pg-revoir-bloc hidden aria-labelledby="pg-t-revoir">
+            <h2 id="pg-t-revoir">À revoir</h2>
+            <ul class="pg-revoir" data-pg-revoir></ul>
+          </section>
+
+          <section class="pg-bloc" aria-labelledby="pg-t-mat">
+            <h2 id="pg-t-mat">Chapitre par chapitre</h2>
+            <div data-pg-mats></div>
+          </section>
+
+          <p class="pg-effacer"><button type="button" class="pg-lien" data-pg-effacer>Effacer ma progression sur cet appareil</button></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</Base>
+
+<script>
+  import { lire, serie, jour, effacer } from '../scripts/progression';
+  type Item = { t: string; u: string; m?: string; s: string };
+  const racine = document.querySelector<HTMLElement>('[data-pg]');
+  if (racine) {
+    const NOMS: Record<string, string> = JSON.parse(racine.dataset.noms || '{}');
+    let items: Item[] = [];
+    const el = (tag: string, cls?: string, txt?: string) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+    const faitsDe = (mn: string): string[] => { try { return JSON.parse(localStorage.getItem('faits:' + mn) || '[]'); } catch { return []; } };
+
+    const remplir = () => {
+      const e = lire();
+      // Toutes les clés de chapitres connues : ouverts, lus, QCM, flashcards, terminés.
+      const cles = new Set<string>([...e.visites.map((v) => `${v.m}/${v.n}/${v.ch}`), ...Object.keys(e.lus), ...Object.keys(e.qcm), ...Object.keys(e.cartes)]);
+      let faits = 0;
+      try {
+        Object.keys(localStorage).filter((k) => k.startsWith('faits:')).forEach((k) => {
+          const mn = k.slice(6);
+          faitsDe(mn).forEach((ch) => { cles.add(`${mn}/${ch}`); faits++; });
+        });
+      } catch { /* rien */ }
+      const vide = !cles.size;
+      racine.querySelector<HTMLElement>('[data-pg-vide]')!.hidden = !vide;
+      racine.querySelector<HTMLElement>('[data-pg-plein]')!.hidden = vide;
+      if (vide) return;
+
+      const titre = (k: string) => items.find((i) => i.u === `/${k}/`)?.t ?? e.visites.find((v) => `${v.m}/${v.n}/${v.ch}` === k)?.t ?? k.split('/')[2].replace(/-/g, ' ');
+      const classe = (k: string) => items.find((i) => i.u === `/${k}/`)?.s.split(' · ').slice(1).join(' · ') ?? k.split('/')[1];
+      const set = (c: string, v: string) => { racine.querySelector(`[data-c="${c}"]`)!.textContent = v; };
+      const s = serie(e);
+      set('serie', String(s.jours));
+      set('serie-txt', s.jours > 1 ? "jours d'affilée" : "jour d'affilée");
+      const nl = Object.keys(e.lus).length;
+      set('lus', String(nl));
+      set('lus-txt', nl > 1 ? 'chapitres lus' : 'chapitre lu');
+      set('faits', String(faits));
+      set('faits-txt', faits > 1 ? 'chapitres terminés' : 'chapitre terminé');
+      const q = Object.values(e.qcm);
+      set('qcm', String(q.length));
+      set('qcm-txt', q.length ? `QCM fait${q.length > 1 ? 's' : ''}, ${Math.round((100 * q.reduce((a, x) => a + x.best / x.t, 0)) / q.length)} % de réussite` : 'QCM faits');
+
+      // Calendrier : 28 jours, aujourd'hui en dernier.
+      const cal = racine.querySelector<HTMLElement>('[data-pg-cal]')!;
+      cal.replaceChildren();
+      const jours = new Set(e.jours);
+      for (let i = 27; i >= 0; i--) {
+        const d = new Date(); d.setDate(d.getDate() - i);
+        const li = el('li');
+        const oui = jours.has(jour(d));
+        li.classList.toggle('oui', oui);
+        if (i === 0) li.classList.add('auj');
+        li.title = d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }) + (oui ? ' : travaillé' : '');
+        li.setAttribute('aria-label', li.title);
+        cal.append(li);
+      }
+
+      // À revoir : QCM sous 70 % et flashcards pas encore sues.
+      const revoir = racine.querySelector<HTMLElement>('[data-pg-revoir]')!;
+      revoir.replaceChildren();
+      const lignes: { k: string; quoi: string; href: string; at: number }[] = [];
+      for (const [k, r] of Object.entries(e.qcm)) if (r.best / r.t < 0.7) lignes.push({ k, quoi: `QCM : ${r.best}/${r.t}, refais-le`, href: `/${k}/qcm/`, at: r.at });
+      for (const [k, c] of Object.entries(e.cartes)) if (c.sues < c.t) lignes.push({ k, quoi: `${c.t - c.sues} flashcard${c.t - c.sues > 1 ? 's' : ''} à revoir`, href: `/${k}/flashcards/`, at: c.at });
+      lignes.sort((a, b) => b.at - a.at).slice(0, 8).forEach((l) => {
+        const a = el('a') as HTMLAnchorElement;
+        a.href = l.href;
+        a.append(el('small', '', `${NOMS[l.k.split('/')[0]] ?? ''} · ${classe(l.k)}`), el('b', '', titre(l.k)), el('span', 'pg-quoi', l.quoi));
+        const li = el('li'); li.append(a); revoir.append(li);
+      });
+      racine.querySelector<HTMLElement>('[data-pg-revoir-bloc]')!.hidden = !lignes.length;
+
+      // Chapitre par chapitre, groupé par matière (la plus récente d'abord).
+      const mats = racine.querySelector<HTMLElement>('[data-pg-mats]')!;
+      mats.replaceChildren();
+      const recence = (k: string) => Math.max(e.visites.find((v) => `${v.m}/${v.n}/${v.ch}` === k)?.at ?? 0, e.lus[k] ?? 0, e.qcm[k]?.at ?? 0, e.cartes[k]?.at ?? 0);
+      const parMat = new Map<string, string[]>();
+      [...cles].sort((a, b) => recence(b) - recence(a)).forEach((k) => { const m = k.split('/')[0]; parMat.set(m, [...(parMat.get(m) ?? []), k]); });
+      for (const [m, ks] of parMat) {
+        const sec = el('div', 'pg-mat');
+        const h = el('h3'); const lien = el('a', '', NOMS[m] ?? m) as HTMLAnchorElement; lien.href = `/${m}/`; h.append(lien);
+        const ul = el('ul', 'pg-ch');
+        ks.forEach((k) => {
+          const [mm, nn, ch] = k.split('/');
+          const fait = faitsDe(`${mm}/${nn}`).includes(ch);
+          const li = el('li');
+          const a = el('a') as HTMLAnchorElement; a.href = `/${k}/`;
+          a.append(el('b', '', titre(k)), el('small', '', classe(k)));
+          const tags = el('span', 'pg-tags');
+          if (fait) tags.append(el('i', 'ok', 'Terminé'));
+          else if (e.lus[k]) tags.append(el('i', 'lu', 'Lu'));
+          else tags.append(el('i', '', 'Ouvert'));
+          if (e.qcm[k]) tags.append(el('i', e.qcm[k].best / e.qcm[k].t >= 0.7 ? 'ok' : 'bof', `QCM ${e.qcm[k].best}/${e.qcm[k].t}`));
+          if (e.cartes[k]) tags.append(el('i', e.cartes[k].sues >= e.cartes[k].t ? 'ok' : 'bof', `Cartes ${e.cartes[k].sues}/${e.cartes[k].t}`));
+          li.append(a, tags);
+          ul.append(li);
+        });
+        sec.append(h, ul);
+        mats.append(sec);
+      }
+    };
+
+    remplir();
+    fetch('/recherche.json').then((r) => r.json()).then((j) => { items = j; remplir(); }).catch(() => {});
+    racine.querySelector('[data-pg-effacer]')!.addEventListener('click', () => {
+      const b = racine.querySelector<HTMLButtonElement>('[data-pg-effacer]')!;
+      if (b.dataset.sur) { effacer(); remplir(); delete b.dataset.sur; b.textContent = 'Effacer ma progression sur cet appareil'; return; }
+      b.dataset.sur = '1';
+      b.textContent = 'Sûr ? Clique encore pour tout effacer';
+    });
+  }
+</script>

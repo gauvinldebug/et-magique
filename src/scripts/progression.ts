@@ -4,15 +4,19 @@
 
 // m, n, ch : matière, classe, chapitre (slugs). mn, nn : leurs noms. t : titre. o : onglet ouvert. u : adresse.
 export type Visite = { m: string; n: string; ch: string; mn: string; nn: string; t: string; o: string; u: string; at: number };
-type Etat = { visites: Visite[]; lus: Record<string, number>; jours: string[] };
+export type ResultatQcm = { s: number; t: number; best: number; at: number };
+export type EtatCartes = { sues: number; t: number; at: number };
+type Etat = { visites: Visite[]; lus: Record<string, number>; jours: string[]; qcm: Record<string, ResultatQcm>; cartes: Record<string, EtatCartes> };
 
 const CLE = 'progression';
-const vide = (): Etat => ({ visites: [], lus: {}, jours: [] });
+const vide = (): Etat => ({ visites: [], lus: {}, jours: [], qcm: {}, cartes: {} });
 
 export function lire(): Etat {
   try {
     const e = JSON.parse(localStorage.getItem(CLE) || 'null');
-    return e && Array.isArray(e.visites) ? { ...vide(), ...e } : vide();
+    if (!e || !Array.isArray(e.visites)) return vide();
+    // Ignore les entrées incomplètes (une première version notait mal les pages QCM et flashcards).
+    return { ...vide(), ...e, visites: e.visites.filter((v: Visite) => v && v.m && v.n && v.ch && v.t) };
   } catch { return vide(); }
 }
 
@@ -65,3 +69,27 @@ export function derniereClasse(m?: string, e = lire()): string | undefined {
 }
 
 export const derniere = (m?: string, e = lire()) => e.visites.find((v) => !m || v.m === m);
+
+/** Le dernier score d'un QCM de chapitre (clé « matière/classe/chapitre ») et le meilleur. */
+export function noterQcm(k: string, s: number, t: number) {
+  if (k.split('/').length !== 3 || k.startsWith('hasard/')) return;
+  const e = lire();
+  e.qcm[k] = { s, t, best: Math.max(s, e.qcm[k]?.best ?? 0), at: Date.now() };
+  ecrire(e);
+}
+
+/** Où en sont les flashcards d'un chapitre : combien de cartes sues sur combien. */
+export function noterCartes(k: string, sues: number, t: number) {
+  const e = lire();
+  e.cartes[k] = { sues, t, at: Date.now() };
+  ecrire(e);
+}
+
+/** Tout effacer (bouton de la page « Ma progression »). */
+export function effacer() {
+  try {
+    localStorage.removeItem(CLE);
+    Object.keys(localStorage).filter((k) => /^(faits|qcm|cartes):/.test(k)).forEach((k) => localStorage.removeItem(k));
+  } catch { /* rien */ }
+  dispatchEvent(new Event('progression-change'));
+}
