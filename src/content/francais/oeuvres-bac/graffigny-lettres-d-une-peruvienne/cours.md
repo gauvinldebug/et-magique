@@ -47,6 +47,11 @@ Zilia, jeune princesse inca, est enlevée le jour de son mariage par les conquis
 
 Au début du roman, Zilia n'a ni papier ni plume. Elle écrit à Aza avec des **quipus**, les cordons noués que les Incas utilisaient pour garder des informations. Plus tard, en France, elle apprend la langue française et l'écriture alphabétique, et ses lettres changent : elle peut désormais nommer, analyser, juger.
 
+<figure class="document">
+<a href="/documents/francais/oeuvres-bac/graffigny-lettres-d-une-peruvienne-1.webp"><img src="/documents/francais/oeuvres-bac/graffigny-lettres-d-une-peruvienne-1.webp" width="753" height="1000" alt="Photographie en noir et blanc d&#x27;un quipu : une cordelette principale à laquelle pendent des dizaines de cordons couverts de nœuds" loading="lazy" decoding="async"></a>
+<figcaption><strong>Un quipu inca.</strong> Planche du livre de Leslie Leland Locke sur les quipus anciens, 1923. La position et la forme des nœuds codaient des nombres : récoltes, troupeaux, impôts. <span class="credit">Leslie Leland Locke, The Ancient Quipu. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:The_Ancient_Quipu_Plate_XXII.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : le roman raconte une **émancipation par l'écriture**. Zilia passe d'un langage qu'elle partage avec son peuple à une langue étrangère qu'elle conquiert. Cette langue lui sert ensuite à observer la France avec un regard neuf : elle s'étonne de l'importance donnée aux apparences, de l'argent, de l'éducation négligée des filles. Le **regard étranger** devient une arme critique, comme dans les *Lettres persanes* de Montesquieu.
 
 ## Le dénouement

@@ -78,6 +78,17 @@ Cette intégration est **fragilisée** :
 - par l'**individualisation** de la gestion des salariés et l'affaiblissement des collectifs de travail et des syndicats ;
 - par des formes d'emploi aux frontières du salariat.
 
+## Document : la chaîne de montage Ford
+
+<figure class="document">
+<a href="/documents/ses/terminale/mutations-du-travail-1.webp"><img src="/documents/ses/terminale/mutations-du-travail-1.webp" width="960" height="693" alt="Photographie en noir et blanc : dans une usine, des ouvriers alignés assemblent des pièces de moteur rondes, des magnétos, posées le long d&#x27;une chaîne" loading="lazy" decoding="async"></a>
+<figcaption><strong>La chaîne de montage de l'usine Ford de Highland Park, près de Detroit, en 1913.</strong> <span class="credit">Auteur inconnu. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Ford_assembly_line_-_1913_(restored).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : les ouvriers sont alignés le long de la chaîne. Ce n'est plus l'ouvrier qui se déplace vers la pièce, c'est la pièce qui avance vers lui. Chacun fait toujours le même geste, au rythme imposé par la chaîne.
+
+**Ce qu'il faut comprendre** : c'est le **fordisme** : le taylorisme (division des tâches, chronométrage) associé au travail à la chaîne et à la production de masse. Grâce à la chaîne, le temps de montage d'une Ford T passe de plus de 12 heures à environ 1 h 30. Le travail devient très productif, mais aussi répétitif et peu qualifié. Pour garder ses ouvriers, Ford double leur salaire en 1914, ce qui leur permet aussi d'acheter les voitures qu'ils fabriquent.
+
 ## Exemple guidé
 
 Données fictives : une entreprise de 1 000 salariés compte 850 CDI, 100 CDD et 50 intérimaires. Dans l'année, elle a embauché 300 personnes : 250 en CDD ou intérim, 50 en CDI.

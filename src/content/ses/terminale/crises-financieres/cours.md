@@ -77,6 +77,17 @@ Parce que la faillite d'une banque touche toute l'économie, les banques sont so
 
 Le risque de ces protections est l'**aléa moral** : une banque trop grande pour faire faillite (*too big to fail*) peut être tentée de prendre plus de risques, sachant qu'elle sera sauvée.
 
+## Document : le jeudi noir
+
+<figure class="document">
+<a href="/documents/ses/terminale/crises-financieres-1.webp"><img src="/documents/ses/terminale/crises-financieres-1.webp" width="500" height="713" alt="Photographie en noir et blanc prise d&#x27;en haut : une rue de New York bordée de hauts immeubles, noire de monde, avec des voitures bloquées au milieu de la foule" loading="lazy" decoding="async"></a>
+<figcaption><strong>La foule dans Wall Street, devant la Bourse de New York, fin octobre 1929.</strong> <span class="credit">Auteur inconnu. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Crowd_outside_nyse.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : le jeudi 24 octobre 1929, des milliers de personnes se pressent dans Wall Street, devant la Bourse. Les cours s'effondrent et beaucoup sont venus voir, inquiets, ce que valent encore leurs actions. Beaucoup les avaient achetées à crédit.
+
+**Ce qu'il faut comprendre** : la foule illustre le **comportement mimétique** : quand chacun voit les autres vendre, il vend aussi, ce qui fait encore baisser les prix. La bulle éclate. Ceux qui avaient emprunté pour acheter ne peuvent plus rembourser, les banques qui leur ont prêté font faillite, et la crise passe de la finance à l'**économie réelle** : moins de crédit, moins d'investissement, plus de chômage.
+
 ## Exemple guidé
 
 Une banque détient 100 milliards d'euros d'actifs (prêts, titres). Elle les finance avec 96 milliards de dettes (dépôts, emprunts) et 4 milliards de fonds propres.

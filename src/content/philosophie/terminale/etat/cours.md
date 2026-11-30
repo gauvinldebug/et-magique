@@ -74,6 +74,17 @@ L'État est donc ambivalent : il est la condition de la liberté civile, et il p
 
 **Ce que montre ce document** : Montesquieu ne compte pas sur la vertu des gouvernants. Il part d'une observation : le pouvoir tend toujours à s'étendre. La solution n'est pas morale mais institutionnelle : organiser l'État pour que les pouvoirs se limitent les uns les autres. Cette idée inspire les constitutions modernes, dont celle des États-Unis et l'article 16 de la Déclaration de 1789.
 
+## Document : le frontispice du Léviathan
+
+<figure class="document">
+<a href="/documents/philosophie/terminale/etat-1.webp"><img src="/documents/philosophie/terminale/etat-1.webp" width="627" height="1000" alt="Gravure : un géant couronné, tenant une épée et une crosse, domine une ville et des campagnes ; son corps est entièrement formé de petits personnages ; au-dessous, le titre du livre encadré de petites scènes" loading="lazy" decoding="async"></a>
+<figcaption><strong>Le frontispice du Léviathan de Hobbes, 1651.</strong> Gravure attribuée à Abraham Bosse. <span class="credit">Abraham Bosse, British Library. <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="license noopener">CC0</a>, <a href="https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Library.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : au-dessus d'un paysage calme, un souverain géant porte une couronne, une épée dans la main droite et une crosse d'évêque dans la gauche. Sous le titre, deux colonnes de petites scènes opposent les symboles du pouvoir civil (château, canon, bataille) et du pouvoir religieux (église, foudre, concile). Si l'on regarde de près, le corps du géant est fait de centaines de petits personnages tournés vers sa tête. En haut, une phrase latine tirée du livre de Job dit qu'aucune puissance sur terre ne peut lui être comparée.
+
+**Ce qu'il faut comprendre** : c'est l'image du **contrat social** selon Hobbes. Les individus, pour sortir de la guerre de tous contre tous, confient leur force à un souverain. L'État est donc fait des citoyens eux-mêmes : c'est un « homme artificiel », plus fort que chacun. L'épée symbolise le pouvoir civil, la crosse le pouvoir religieux, réunis dans une seule main. En échange de la paix et de la sécurité, chacun renonce à se faire justice lui-même.
+
 ## Exemple guidé
 
 Sujet : « L'État est-il l'ennemi de la liberté ? »

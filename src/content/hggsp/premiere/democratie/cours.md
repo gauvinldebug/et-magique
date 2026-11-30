@@ -91,6 +91,17 @@ L'Union européenne exige de ses membres le respect de la démocratie et de l'É
 
 **Ce que montre ce document** : la Constitution française reprend une formule du président américain Abraham Lincoln (discours de Gettysburg, 1863). Elle dit trois choses : le pouvoir vient du peuple (**du**), il est exercé par lui ou ses représentants (**par**), et il doit servir l'intérêt de tous (**pour**). C'est une définition de la démocratie, mais aussi un idéal auquel on peut confronter la réalité.
 
+## Document : la Déclaration de 1789
+
+<figure class="document">
+<a href="/documents/hggsp/premiere/democratie-1.webp"><img src="/documents/hggsp/premiere/democratie-1.webp" width="789" height="1000" alt="Tableau en forme de tables de la Loi : le texte de la Déclaration en deux colonnes, encadré par une femme qui tient des chaînes brisées et un ange ailé, sous un œil dans un triangle" loading="lazy" decoding="async"></a>
+<figcaption><strong>La Déclaration des droits de l'homme et du citoyen, peinte par Jean-Jacques Le Barbier vers 1789.</strong> Musée Carnavalet, Paris. <span class="credit">Jean-Jacques-François Le Barbier, musée Carnavalet. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Jean-Jacques_Le_Barbier_-_D%C3%A9claration_des_droits_de_l%27homme_et_du_citoyen_-_P708_-_Mus%C3%A9e_Carnavalet.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : le texte voté par l'Assemblée nationale en août 1789 est présenté comme les **tables de la Loi** de Moïse, gravées dans la pierre. À gauche, une femme qui représente la France brise ses chaînes ; à droite, un ange, figure de la Loi, montre le texte. En haut, l'œil dans un triangle rayonnant symbolise la Raison qui veille.
+
+**Ce qu'il faut comprendre** : la Déclaration fonde la démocratie représentative en France. Elle affirme que les hommes « naissent et demeurent libres et égaux en droits » (article 1) et que la souveraineté appartient à la **nation** (article 3). Le tableau la sacralise, comme un texte supérieur à tous les autres. Mais il faudra attendre 1848 pour le suffrage universel masculin et 1944 pour le vote des femmes : les principes vont plus vite que leur application.
+
 ## Exemple guidé
 
 Sujet : « La démocratie athénienne était-elle vraiment une démocratie ? »

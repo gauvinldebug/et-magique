@@ -46,6 +46,11 @@ Vingt-deux poèmes, de « Première soirée » à « Ma Bohème ». Beaucoup de 
 > « C'est un trou de verdure où chante une rivière »
 > <cite>Arthur Rimbaud, Le Dormeur du val, Cahier de Douai (1870)</cite>
 
+<figure class="document">
+<a href="/documents/francais/oeuvres-bac/rimbaud-cahier-de-douai-1.webp"><img src="/documents/francais/oeuvres-bac/rimbaud-cahier-de-douai-1.webp" width="766" height="1000" alt="Photographie en noir et blanc d&#x27;un jeune homme aux cheveux en bataille et au regard clair, en veste et cravate" loading="lazy" decoding="async"></a>
+<figcaption><strong>Arthur Rimbaud photographié par Étienne Carjat, 1872.</strong> Il a 17 ans. Le Cahier de Douai a été recopié deux ans plus tôt, à l'automne 1870. <span class="credit">Étienne Carjat. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Arthur_Rimbaud_by_Carjat_-_Mus%C3%A9e_Arthur_Rimbaud.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : le sonnet s'ouvre sur un paysage paisible, presque joyeux : la rivière « chante », la lumière ruisselle. Un jeune soldat semble dormir dans l'herbe. Tout le poème entretient cette illusion, avec quelques signes inquiétants (il est « pâle », il « a froid »). Le dernier vers révèle la vérité : « Il a deux trous rouges au côté droit. » Le soldat est mort. Écrit pendant la guerre de 1870, le poème dénonce la guerre par le **contraste** entre la nature vivante et le corps sans vie, et par une **chute** brutale. Le mot « trou » revient au début et à la fin : le « trou de verdure » devient les « trous rouges ».
 
 ## Le parcours : Émancipations créatrices

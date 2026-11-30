@@ -75,6 +75,11 @@ Reconnaître que nos connaissances sont provisoires et situées n'oblige pas à 
 >
 > <cite>René Descartes, *Discours de la méthode*, deuxième partie, 1637</cite>
 
+<figure class="document">
+<a href="/documents/philosophie/terminale/verite-1.webp"><img src="/documents/philosophie/terminale/verite-1.webp" width="762" height="1000" alt="Portrait peint d&#x27;un homme aux cheveux longs et à la moustache fine, en vêtement noir à col blanc" loading="lazy" decoding="async"></a>
+<figcaption><strong>René Descartes, par Frans Hals, 1649.</strong> Petit portrait peint peu avant le départ de Descartes pour la Suède, où il meurt l'année suivante. <span class="credit">Frans Hals, Statens Museum for Kunst, Copenhague. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Frans_I_Hals,_Ren%C3%A9_Descartes_1596-1650,_DEP7,_Statens_Museum_for_Kunst.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : Descartes donne la première des quatre règles de sa méthode. Deux ennemis du vrai : la **précipitation** (juger trop vite) et la **prévention** (les préjugés reçus). Le remède est de suspendre son jugement tant que l'évidence n'est pas atteinte. Le doute n'est pas un aveu d'échec : c'est un outil pour n'accepter que ce qui résiste.
 
 ## Exemple guidé

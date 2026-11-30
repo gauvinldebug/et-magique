@@ -123,6 +123,17 @@ except ValueError:
 
 On réserve `try` aux erreurs qu'on **sait** pouvoir arriver, comme une saisie de l'utilisateur. On ne l'utilise pas pour cacher un bug.
 
+## Document : le premier « bug »
+
+<figure class="document">
+<a href="/documents/nsi/terminale/modularite-et-mise-au-point-1.webp"><img src="/documents/nsi/terminale/modularite-et-mise-au-point-1.webp" width="960" height="759" alt="Page d&#x27;un cahier de bord de 1947 avec des notes manuscrites ; un papillon de nuit est scotché au milieu de la page" loading="lazy" decoding="async"></a>
+<figcaption><strong>Le cahier de bord de l'ordinateur Mark II, 9 septembre 1947.</strong> Conservé au musée national d'histoire américaine, Smithsonian. <span class="credit">US Naval Surface Warfare Center, Dahlgren. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:First_Computer_Bug,_1947.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : à l'université Harvard, l'équipe qui fait tourner le calculateur Mark II, à laquelle appartient Grace Hopper, cherche pourquoi la machine se trompe. Elle trouve un papillon de nuit coincé dans un relais. L'insecte est scotché dans le cahier, avec la mention « first actual case of bug being found » : premier vrai cas de « bug » trouvé.
+
+**Ce qu'il faut comprendre** : le mot *bug* (« insecte ») désignait déjà une panne chez les ingénieurs, d'où la blague. Depuis, chercher et corriger les erreurs d'un programme s'appelle le **débogage**. Aujourd'hui, les bugs ne viennent presque jamais d'un insecte, mais d'une erreur de logique : d'où l'intérêt de découper son code en fonctions courtes, de les spécifier et de les tester une par une.
+
 ## Exemple guidé
 
 Écrire une fonction `moyenne` spécifiée, testée, et qui signale clairement une mauvaise utilisation.
