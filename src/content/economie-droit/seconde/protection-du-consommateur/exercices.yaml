@@ -65,3 +65,19 @@ exercices:
   - type: conc
     titre: Solution
     texte: <mark>Hugo peut exiger le remplacement ou le remboursement, ou se rétracter dans les 14 jours.</mark>
+- titre: Démarchage à domicile
+  difficulte: 2
+  type: application
+  enonce: |
+    Un vendeur fait signer chez lui un contrat d'isolation à une personne âgée. Le lendemain, elle regrette. Que peut-elle faire ?
+  indice: Hors établissement.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Un contrat conclu hors établissement ouvre un délai de rétractation de 14 jours.
+  - type: methode
+    titre: Application
+    texte: Elle peut se rétracter sans motif ni frais.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Se rétracter dans les 14 jours.</mark>

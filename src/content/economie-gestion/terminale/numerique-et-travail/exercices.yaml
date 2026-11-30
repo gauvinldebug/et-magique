@@ -65,3 +65,19 @@ exercices:
   - type: conc
     titre: Solutions
     texte: '<mark>Négocier un accord ou rédiger une charte : plages sans messages, renvoi d''appels, formation des managers.</mark>'
+- titre: Travailleur des plateformes
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un livreur à vélo travaille via une application qui fixe ses tarifs, ses horaires et peut le sanctionner. Il est déclaré auto-entrepreneur. Que peut-il demander ?
+  indice: Lien de subordination.
+  etapes:
+  - type: methode
+    titre: Indice
+    texte: 'Ordres, contrôle et sanctions : c''est un lien de subordination.'
+  - type: methode
+    titre: Conséquence
+    texte: Il peut demander au conseil de prud'hommes la requalification en contrat de travail.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La requalification en salarié.</mark>

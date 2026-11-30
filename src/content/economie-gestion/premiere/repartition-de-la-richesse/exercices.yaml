@@ -62,3 +62,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Quatre risques couverts, surtout selon une logique d'assurance.</mark>
+- titre: Revenu primaire ou de transfert ?
+  difficulte: 1
+  type: application
+  enonce: |
+    Classe : un salaire, une pension de retraite, des intérêts d'un livret, une allocation chômage, le bénéfice d'un artisan.
+  indice: Revenus du travail ou du patrimoine, ou versés par la protection sociale.
+  etapes:
+  - type: methode
+    titre: Revenus primaires
+    texte: Salaire, bénéfice de l'artisan (travail), intérêts (patrimoine).
+  - type: methode
+    titre: Revenus de transfert
+    texte: Pension de retraite, allocation chômage.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois revenus primaires, deux revenus de transfert.</mark>

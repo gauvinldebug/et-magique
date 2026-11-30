@@ -71,3 +71,19 @@ exercices:
   - type: conc
     titre: Solution
     texte: <mark>Le client peut demander des dommages-intérêts, voire refuser de payer les flyers devenus inutiles.</mark>
+- titre: Conditions de validité
+  difficulte: 2
+  type: application
+  enonce: |
+    Un jeune de 15 ans achète seul une moto à 4 000 € à un particulier. Le contrat est-il valable ?
+  indice: Capacité.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Pour être valable, un contrat exige le consentement, la capacité et un contenu licite et certain.
+  - type: methode
+    titre: Application
+    texte: Un mineur non émancipé n'a pas la capacité de conclure seul un acte important.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le contrat peut être annulé : le mineur n''a pas la capacité.</mark>'

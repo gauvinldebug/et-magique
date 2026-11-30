@@ -62,3 +62,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le crédit et le loyer réduisent fortement la marge de manœuvre du couple.</mark>
+- titre: Épargne et taux d'épargne
+  difficulte: 2
+  type: methode
+  enonce: |
+    Un ménage dispose d'un revenu disponible de 2 800 € par mois. Il dépense 2 450 € en consommation. Calcule son épargne et son taux d'épargne.
+  indice: Épargne = revenu disponible − consommation.
+  etapes:
+  - type: calcul
+    titre: Épargne
+    texte: 2 800 − 2 450 = 350 €.
+  - type: calcul
+    titre: Taux d'épargne
+    texte: 350 ÷ 2 800 × 100 = 12,5 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>350 € d'épargne, soit un taux d'épargne de 12,5 %.</mark>

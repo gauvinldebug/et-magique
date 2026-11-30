@@ -71,3 +71,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>L'entreprise transforme une menace en opportunité.</mark>
+- titre: Analyse SWOT
+  difficulte: 2
+  type: application
+  enonce: |
+    Une petite pizzeria de centre-ville a une clientèle fidèle mais pas de site de commande. Une plateforme de livraison s'installe dans la ville. Classe ces éléments en forces, faiblesses, opportunités, menaces.
+  indice: 'Interne : forces et faiblesses. Externe : opportunités et menaces.'
+  etapes:
+  - type: methode
+    titre: Interne
+    texte: 'Force : clientèle fidèle. Faiblesse : pas de commande en ligne.'
+  - type: methode
+    titre: Externe
+    texte: La plateforme est une opportunité (nouveaux clients) et une menace (commissions, concurrence des autres restaurants).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La plateforme peut jouer dans les deux sens : tout dépend de la façon dont la pizzeria l''utilise.</mark>'

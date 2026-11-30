@@ -74,3 +74,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Une mesure qui combine emploi et développement durable sur le long terme.</mark>
+- titre: Politique de relance
+  difficulte: 2
+  type: application
+  enonce: |
+    Le gouvernement baisse la TVA et augmente les aides aux ménages pendant une crise. Quel est l'objectif et quel risque existe ?
+  indice: Demande, déficit.
+  etapes:
+  - type: methode
+    titre: Objectif
+    texte: Soutenir la consommation pour relancer la production et l'emploi.
+  - type: methode
+    titre: Risque
+    texte: Le déficit public et la dette augmentent.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Relancer la demande, au prix d'un déficit plus élevé.</mark>

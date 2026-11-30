@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Respect de la vie privée.
   revoir: cours
+- question: 'Le travail sur plateforme pose surtout la question :'
+  choix:
+  - de la durée des congés payés
+  - du lieu de vote
+  - du prix des téléphones
+  - du statut de travailleur indépendant ou salarié
+  bonne: 3
+  explication: Plusieurs décisions de justice ont requalifié des livreurs en salariés.
+  revoir: cours

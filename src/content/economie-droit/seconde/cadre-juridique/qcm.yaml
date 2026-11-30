@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Ordre judiciaire.
   revoir: cours
+- question: 'La jurisprudence est :'
+  choix:
+  - une loi votée par le Parlement
+  - un décret du gouvernement
+  - un contrat
+  - l'ensemble des décisions rendues par les tribunaux
+  bonne: 3
+  explication: Elle précise l'interprétation des textes.
+  revoir: cours

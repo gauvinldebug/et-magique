@@ -62,3 +62,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>L'entreprise adapte son offre à une demande devenue plus exigeante.</mark>
+- titre: Bien ou service ?
+  difficulte: 1
+  type: application
+  enonce: |
+    Classe : une coupe de cheveux, un vélo, une réparation de voiture, un pain, un cours de conduite.
+  indice: Un service ne se stocke pas.
+  etapes:
+  - type: methode
+    titre: Biens
+    texte: Vélo, pain.
+  - type: methode
+    titre: Services
+    texte: Coupe de cheveux, réparation, cours de conduite.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux biens, trois services.</mark>

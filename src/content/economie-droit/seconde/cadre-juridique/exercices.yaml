@@ -68,3 +68,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>La loi l'emporte sur le règlement intérieur.</mark>
+- titre: Sources du droit
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe : la Constitution, un décret, un arrêt de la Cour de cassation, une loi, un règlement européen.
+  indice: Écrites, jurisprudence.
+  etapes:
+  - type: methode
+    titre: Sources écrites
+    texte: Constitution, règlement européen, loi, décret.
+  - type: methode
+    titre: Jurisprudence
+    texte: Arrêt de la Cour de cassation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre sources écrites et une décision de jurisprudence.</mark>

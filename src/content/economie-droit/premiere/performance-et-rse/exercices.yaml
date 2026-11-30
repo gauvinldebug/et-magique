@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>La RSE doit couvrir toutes les dimensions, y compris les salariés.</mark>
+- titre: Performance sociale
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne deux indicateurs qui permettent de mesurer la performance sociale d'une entreprise.
+  indice: Salariés.
+  etapes:
+  - type: methode
+    titre: Indicateurs
+    texte: Le taux d'accidents du travail, le taux d'absentéisme (ou le nombre d'heures de formation, l'écart de salaire femmes-hommes).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Accidents du travail et absentéisme, par exemple.</mark>

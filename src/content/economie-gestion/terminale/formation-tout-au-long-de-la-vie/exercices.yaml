@@ -62,3 +62,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>La formation transforme une menace sur l'emploi en évolution professionnelle.</mark>
+- titre: Projet de transition professionnelle
+  difficulte: 2
+  type: application
+  enonce: |
+    Une salariée d'un supermarché veut devenir aide-soignante. Quel dispositif peut lui permettre de se former tout en gardant sa rémunération ?
+  indice: Ancien CIF.
+  etapes:
+  - type: methode
+    titre: Dispositif
+    texte: Le projet de transition professionnelle (PTP), financé par son CPF et pris en charge par Transitions Pro.
+  - type: methode
+    titre: Effet
+    texte: Elle s'absente de son poste pendant la formation et reste rémunérée.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le projet de transition professionnelle.</mark>

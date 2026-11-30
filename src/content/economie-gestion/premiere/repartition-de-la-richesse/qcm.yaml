@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Payée par tous les consommateurs.
   revoir: cours
+- question: 'Une allocation chômage est un revenu :'
+  choix:
+  - du travail
+  - du patrimoine
+  - mixte
+  - de transfert
+  bonne: 3
+  explication: Elle est versée par l'assurance chômage, sans contrepartie de travail présente.
+  revoir: cours

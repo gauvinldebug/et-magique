@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Mission de service public.
   revoir: cours
+- question: 'Le secteur qui emploie le plus de personnes en France est :'
+  choix:
+  - le primaire
+  - le secondaire
+  - l'agriculture
+  - le tertiaire
+  bonne: 3
+  explication: Les services, environ trois emplois sur quatre.
+  revoir: cours
