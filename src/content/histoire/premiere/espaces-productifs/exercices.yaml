@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les gains de productivité et l'externalisation vers les services expliquent aussi une grande partie de la baisse.</mark>
+- titre: Un avion produit en réseau
+  difficulte: 3
+  type: bac
+  enonce: |
+    Un Airbus est assemblé à Toulouse avec des éléments fabriqués en Allemagne, en Espagne, au Royaume-Uni et dans d'autres régions françaises. Que montre cet exemple sur les espaces productifs ?
+  indice: Pense aux flux et à la mondialisation.
+  etapes:
+  - type: her
+    titre: Analyse
+    texte: La production est fragmentée entre plusieurs sites reliés par des flux de pièces (transport spécialisé).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les espaces productifs fonctionnent en réseau, à l'échelle européenne et mondiale</mark> ; Toulouse est un pôle d'assemblage et de recherche.
+- titre: Qu'est-ce qu'un technopôle ?
+  difficulte: 2
+  type: application
+  enonce: |
+    Définir un technopôle et donner un exemple français.
+  indice: Recherche, entreprises, formation au même endroit.
+  etapes:
+  - type: init
+    titre: Définition
+    texte: Un espace qui rassemble des entreprises de haute technologie, des centres de recherche et des universités, pour favoriser l'innovation.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple : Sophia Antipolis, près de Nice, créé en 1969.</mark>'

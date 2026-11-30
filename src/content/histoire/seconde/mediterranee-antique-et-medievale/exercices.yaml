@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Aux croisades s'ajoutent des échanges commerciaux et culturels intenses, comme les traductions faites à Tolède.</mark>
+- titre: L'édit de Caracalla
+  difficulte: 3
+  type: bac
+  enonce: |
+    En 212, l'empereur Caracalla accorde la citoyenneté romaine à presque tous les hommes libres de l'Empire. Pourquoi est-ce important ?
+  indice: Avant, la citoyenneté était réservée à une minorité.
+  etapes:
+  - type: her
+    titre: Analyse
+    texte: La citoyenneté s'était déjà étendue progressivement ; l'édit l'étend à tout l'Empire.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''édit unifie juridiquement l''Empire</mark> : être Romain devient une appartenance politique, pas une origine.'
+- titre: La première croisade
+  difficulte: 2
+  type: bac
+  enonce: |
+    En 1095, le pape Urbain II appelle à la croisade. En 1099, les croisés prennent Jérusalem. Expliquer les motivations des croisés.
+  indice: Religion, mais pas seulement.
+  etapes:
+  - type: calcul
+    titre: Motivations
+    texte: Délivrer les lieux saints, obtenir le pardon des péchés, mais aussi conquérir des terres et du prestige.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La croisade mêle foi et ambitions</mark> ; elle crée les États latins d'Orient.

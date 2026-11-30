@@ -38,3 +38,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Ils laissent l''Allemagne humiliée et des minorités mécontentes : vingt ans plus tard, une nouvelle guerre éclate.</mark>'
+- titre: Verdun
+  difficulte: 2
+  type: bac
+  enonce: |
+    La bataille de Verdun dure de février à décembre 1916. Pourquoi est-elle devenue un symbole ?
+  indice: Pense aux pertes et au système de relève.
+  etapes:
+  - type: her
+    titre: Analyse
+    texte: Elle fait environ 300 000 morts français et allemands. Grâce au système de rotation, une grande partie de l'armée française y combat.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Verdun symbolise la guerre d'usure et la résistance française</mark>.
+- titre: Le génocide des Arméniens
+  difficulte: 3
+  type: bac
+  enonce: |
+    En 1915, le gouvernement de l'Empire ottoman organise l'extermination des Arméniens. Pourquoi parle-t-on de génocide ?
+  indice: Un génocide vise un groupe pour ce qu'il est.
+  etapes:
+  - type: init
+    titre: Les faits
+    texte: 'Déportations, massacres, marches de la mort dans le désert : environ 1,2 à 1,5 million de morts.'
+  - type: her
+    titre: La qualification
+    texte: Il s'agit d'une volonté planifiée de détruire un peuple en tant que tel.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est le premier génocide du XXe siècle</mark>, reconnu par la France en 2001.

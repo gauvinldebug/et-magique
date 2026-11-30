@@ -38,3 +38,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les agriculteurs sont une petite minorité ; la plupart des ruraux travaillent dans les services, l'industrie, ou en ville.</mark>
+- titre: Ce que compte l'Insee
+  difficulte: 2
+  type: bac
+  enonce: |
+    Depuis 2020, l'Insee définit le rural par la densité de population. Les communes rurales représentent près de 9 communes sur 10 et environ un tiers de la population. Que montrent ces chiffres ?
+  indice: Compare la part des communes et celle des habitants.
+  etapes:
+  - type: her
+    titre: Analyse
+    texte: Le rural occupe l'essentiel du territoire et rassemble une part importante des habitants.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les espaces ruraux ne sont pas des espaces vides</mark> : un Français sur trois y vit.'
+- titre: La périurbanisation
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une famille quitte un appartement en ville pour une maison dans un village à 25 km et travaille toujours en ville. Comment appelle-t-on ce phénomène ? Quels effets sur l'espace rural ?
+  indice: Pense aux trajets et au paysage.
+  etapes:
+  - type: init
+    titre: Définition
+    texte: La périurbanisation est l'extension de l'influence urbaine sur les campagnes autour des villes.
+  - type: her
+    titre: Effets
+    texte: Lotissements, artificialisation des terres agricoles, navettes quotidiennes en voiture, mais aussi regain de population et de services.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La périurbanisation fait des campagnes proches des espaces résidentiels liés à la ville.</mark>

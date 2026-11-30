@@ -38,3 +38,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les États membres gardent leur souveraineté en matière de défense, de fiscalité et de diplomatie ; l'UE n'exerce que des compétences partagées ou déléguées.</mark>
+- titre: Les élargissements
+  difficulte: 2
+  type: application
+  enonce: |
+    Retrouver le nombre de membres après chaque étape : 1957 ; 1973 ; 1986 ; 1995 ; 2004 ; 2013 ; 2020.
+  indice: On part de 6.
+  etapes:
+  - type: calcul
+    titre: Réponse
+    texte: 6 ; 9 ; 12 ; 15 ; 25 ; 28 ; 27 (départ du Royaume-Uni).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>De 6 à 27 membres : l''élargissement de 2004 est le plus important.</mark>'
+- titre: La zone euro
+  difficulte: 3
+  type: bac
+  enonce: |
+    L'euro est créé en 1999 et circule en pièces et billets depuis 2002. Tous les pays de l'UE l'utilisent-ils ? Quelle institution gère la monnaie ?
+  indice: Pense au Danemark ou à la Pologne.
+  etapes:
+  - type: calcul
+    titre: Membres
+    texte: 'Non : une vingtaine de pays seulement. Certains ne remplissent pas les critères, d''autres ne veulent pas en faire partie.'
+  - type: calcul
+    titre: Institution
+    texte: La Banque centrale européenne, à Francfort.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'euro est une monnaie partagée par une partie seulement de l'UE</mark>, gérée par la BCE.

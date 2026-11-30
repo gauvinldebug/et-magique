@@ -38,3 +38,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les littoraux concentrent la richesse ; l'intérieur et l'ouest restent bien plus pauvres.</mark>
+- titre: L'urbanisation accélérée
+  difficulte: 2
+  type: bac
+  enonce: |
+    Le taux d'urbanisation de la Chine passe d'environ 20 % en 1980 à plus de 60 % aujourd'hui. Expliquer cette évolution et une de ses conséquences.
+  indice: Qui quitte les campagnes, et pour aller où ?
+  etapes:
+  - type: her
+    titre: Explication
+    texte: L'industrialisation des villes, surtout littorales, attire des centaines de millions de ruraux venus chercher un emploi.
+  - type: her
+    titre: Conséquence
+    texte: Les villes s'étalent et se multiplient ; les migrants ruraux, privés du hukou urbain, ont un accès limité aux droits sociaux.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une urbanisation très rapide, portée par l'industrie, qui crée de fortes inégalités entre urbains et migrants.</mark>
+- titre: Rééquilibrer vers l'Ouest
+  difficulte: 3
+  type: bac
+  enonce: |
+    En 2000, la Chine lance une politique de « développement de l'Ouest ». Pourquoi ? Quels moyens emploie-t-elle ?
+  indice: Compare le littoral et l'intérieur.
+  etapes:
+  - type: init
+    titre: Le constat
+    texte: Le littoral concentre industries, ports et richesse ; l'intérieur et l'Ouest restent pauvres.
+  - type: her
+    titre: Les moyens
+    texte: Grands investissements dans les transports (routes, voies ferrées à grande vitesse), aides aux villes de l'intérieur comme Chongqing ou Chengdu.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'État cherche à réduire les inégalités régionales</mark>, mais l'écart avec le littoral reste important.

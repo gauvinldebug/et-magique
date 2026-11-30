@@ -38,3 +38,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>L'égalité des droits est acquise, mais les inégalités économiques et sociales restent très fortes.</mark>
+- titre: Un géant minier
+  difficulte: 2
+  type: bac
+  enonce: |
+    L'Afrique du Sud est le premier producteur mondial de platine et un grand producteur d'or et de charbon. Montrer que cette richesse est une force et une faiblesse.
+  indice: Que se passe-t-il quand les cours baissent ?
+  etapes:
+  - type: calcul
+    titre: Force
+    texte: Exportations, devises, industrie minière ancienne.
+  - type: calcul
+    titre: Faiblesse
+    texte: Dépendance aux cours mondiaux, emplois peu qualifiés, pollutions.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La richesse minière fonde la puissance sud-africaine mais la rend vulnérable.</mark>
+- titre: Les migrations régionales
+  difficulte: 3
+  type: bac
+  enonce: |
+    Des travailleurs du Mozambique, du Zimbabwe ou du Lesotho migrent vers l'Afrique du Sud. Expliquer ces flux et une tension qu'ils provoquent.
+  indice: Compare les niveaux de développement.
+  etapes:
+  - type: her
+    titre: Explication
+    texte: 'L''Afrique du Sud est la première économie de la région : mines, villes, emplois.'
+  - type: her
+    titre: Tension
+    texte: Le chômage élevé y entretient des violences xénophobes contre les migrants.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'Afrique du Sud est le pôle migratoire de l'Afrique australe</mark>, ce qui crée des tensions sociales.

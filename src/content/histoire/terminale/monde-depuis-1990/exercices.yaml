@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les conflits se multiplient et l'ONU est souvent impuissante (Rwanda, Srebrenica, Ukraine).</mark>
+- titre: Le 11 septembre 2001
+  difficulte: 2
+  type: bac
+  enonce: |
+    Quelles sont les conséquences des attentats du 11 septembre 2001 sur les relations internationales ?
+  indice: Pense aux guerres qui suivent.
+  etapes:
+  - type: calcul
+    titre: Conséquences
+    texte: 'Les États-Unis lancent une « guerre contre le terrorisme » : intervention en Afghanistan (2001), puis en Irak (2003).'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le terrorisme devient une menace majeure et la puissance américaine s'engage dans des guerres longues.</mark>
+- titre: Le traité de Maastricht
+  difficulte: 3
+  type: bac
+  enonce: |
+    Le traité de Maastricht (1992) crée l'Union européenne. Quelles sont ses grandes innovations ?
+  indice: Monnaie, citoyenneté, politique étrangère.
+  etapes:
+  - type: calcul
+    titre: Innovations
+    texte: Projet de monnaie unique, citoyenneté européenne, coopération en politique étrangère et en justice.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Maastricht fait passer la construction européenne d'une logique économique à une union politique.</mark>

@@ -38,3 +38,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La Terreur dure environ un an (1793-1794) ; avant et après, d'autres régimes se succèdent.</mark>
+- titre: La Déclaration de 1789
+  difficulte: 2
+  type: bac
+  enonce: |
+    Article 1 de la Déclaration des droits de l'homme et du citoyen (26 août 1789) : « Les hommes naissent et demeurent libres et égaux en droits. » Qu'est-ce que cela remet en cause ?
+  indice: Pense à la société d'ordres.
+  etapes:
+  - type: her
+    titre: Analyse
+    texte: La société d'ordres reposait sur l'inégalité et les privilèges selon la naissance.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''article 1 abolit le principe des privilèges</mark> : l''égalité en droits devient la règle.'
+- titre: Le Code civil
+  difficulte: 3
+  type: bac
+  enonce: |
+    Le Code civil est promulgué en 1804. Montrer qu'il conserve des acquis de la Révolution tout en restant inégalitaire.
+  indice: Pense à la propriété, à l'égalité et aux femmes.
+  etapes:
+  - type: calcul
+    titre: Acquis
+    texte: Égalité devant la loi, propriété, mariage civil, fin des privilèges.
+  - type: calcul
+    titre: Limites
+    texte: La femme mariée est soumise à son mari ; les ouvriers sont défavorisés face aux patrons.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le Code civil consolide la Révolution mais organise une société patriarcale.</mark>

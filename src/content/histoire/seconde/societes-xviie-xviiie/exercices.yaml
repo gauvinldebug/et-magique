@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les positions varient ; la critique existe mais reste minoritaire, et l'abolition n'arrive qu'en 1794 puis 1848.</mark>
+- titre: Le commerce triangulaire
+  difficulte: 2
+  type: bac
+  enonce: |
+    Décrire les trois étapes du commerce triangulaire au départ de Nantes ou de Bordeaux.
+  indice: Europe, Afrique, Amériques.
+  etapes:
+  - type: calcul
+    titre: Étapes
+    texte: Des navires partent d'Europe avec des marchandises, achètent des captifs en Afrique, les vendent comme esclaves en Amérique, et rapportent sucre, café, coton.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ce commerce enrichit les ports européens au prix de la traite de millions d'Africains.</mark>
+- titre: Le Code noir
+  difficulte: 3
+  type: bac
+  enonce: |
+    Le Code noir de 1685 réglemente l'esclavage dans les colonies françaises. Que révèle-t-il sur le statut des esclaves ?
+  indice: Comment le texte définit-il l'esclave ?
+  etapes:
+  - type: her
+    titre: Analyse
+    texte: L'esclave est considéré comme un bien meuble, qui appartient à son maître. Le texte prévoit des châtiments terribles.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le Code noir donne un cadre légal à la déshumanisation des esclaves.</mark>

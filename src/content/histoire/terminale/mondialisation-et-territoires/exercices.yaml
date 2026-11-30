@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les flux augmentent, mais les frontières se renforcent parfois (murs, contrôles, droits de douane).</mark>
+- titre: Les firmes transnationales
+  difficulte: 2
+  type: bac
+  enonce: |
+    Une firme transnationale conçoit ses produits aux États-Unis, les fait fabriquer en Asie et les vend dans le monde entier. Pourquoi cette organisation ?
+  indice: Chaque territoire offre un avantage.
+  etapes:
+  - type: her
+    titre: Analyse
+    texte: Elle profite de la main-d'œuvre qualifiée et des sièges dans les pays riches, et des coûts bas dans d'autres pays.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les FTN mettent les territoires en concurrence</mark> et organisent la production à l'échelle mondiale.
+- titre: Les métropoles mondiales
+  difficulte: 3
+  type: bac
+  enonce: |
+    New York, Londres, Tokyo et Paris sont des villes mondiales. Pourquoi concentrent-elles le pouvoir ?
+  indice: Finance, sièges, réseaux.
+  etapes:
+  - type: her
+    titre: Analyse
+    texte: Elles accueillent places financières, sièges d'entreprises, institutions, aéroports internationaux.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les villes mondiales sont les centres de commandement de la mondialisation.</mark>

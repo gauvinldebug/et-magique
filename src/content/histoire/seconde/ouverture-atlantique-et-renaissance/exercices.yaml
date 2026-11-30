@@ -38,3 +38,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Venise et Gênes restent prospères et l''Empire ottoman y domine : le basculement vers l''Atlantique se fait sur plus d''un siècle.</mark>'
+- titre: '1492'
+  difficulte: 2
+  type: bac
+  enonce: |
+    En 1492, Christophe Colomb atteint les Antilles. Que cherchait-il et quelles sont les conséquences pour les populations amérindiennes ?
+  indice: Il pensait arriver ailleurs.
+  etapes:
+  - type: calcul
+    titre: Le projet
+    texte: Atteindre les Indes par l'ouest pour le commerce des épices, au service des Rois catholiques.
+  - type: calcul
+    titre: Conséquences
+    texte: 'Conquête, travail forcé, épidémies : effondrement démographique des populations amérindiennes.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>1492 ouvre l'ère de la colonisation européenne de l'Amérique</mark>, au prix d'une catastrophe humaine.
+- titre: L'imprimerie
+  difficulte: 2
+  type: bac
+  enonce: |
+    Vers 1450, Gutenberg met au point l'imprimerie à caractères mobiles. Pourquoi est-ce une révolution ?
+  indice: Compare avec la copie manuscrite.
+  etapes:
+  - type: her
+    titre: Analyse
+    texte: Les livres sont produits plus vite et moins cher. Les idées des humanistes et de la Réforme circulent rapidement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'imprimerie diffuse le savoir et accélère les débats d'idées.</mark>

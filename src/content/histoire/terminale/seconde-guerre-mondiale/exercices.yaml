@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>C'est un projet idéologique, décidé et organisé par l'État nazi ; la guerre en a fourni le cadre.</mark>
+- titre: La conférence de Wannsee
+  difficulte: 3
+  type: bac
+  enonce: |
+    Le 20 janvier 1942, des responsables nazis se réunissent à Wannsee. Quel est l'objet de cette réunion ?
+  indice: La décision du génocide est déjà engagée, il s'agit de l'organiser.
+  etapes:
+  - type: her
+    titre: Analyse
+    texte: 'Coordonner entre les administrations la « solution finale » : la déportation et l''extermination des Juifs d''Europe.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Wannsee montre le caractère organisé et bureaucratique de la Shoah.</mark>
+- titre: Vichy et la collaboration
+  difficulte: 2
+  type: bac
+  enonce: |
+    En octobre 1940, Pétain rencontre Hitler à Montoire. Qu'est-ce que la collaboration d'État ?
+  indice: Une politique choisie, pas seulement imposée.
+  etapes:
+  - type: her
+    titre: Analyse
+    texte: 'Le régime de Vichy choisit de coopérer avec l''Allemagne : économie, police, lois antisémites, participation aux rafles (Vel'' d''Hiv, juillet 1942).'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La collaboration est une politique volontaire du régime de Vichy.</mark>

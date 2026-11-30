@@ -38,3 +38,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Clemenceau et d'autres s'y opposent, pour des raisons morales, économiques ou parce qu'ils privilégient la revanche contre l'Allemagne.</mark>
+- titre: La résistance d'Abd el-Kader
+  difficulte: 2
+  type: bac
+  enonce: |
+    La conquête de l'Algérie commence en 1830. Qui est Abd el-Kader et que montre sa résistance ?
+  indice: La conquête a-t-elle été rapide ?
+  etapes:
+  - type: calcul
+    titre: Le personnage
+    texte: Émir algérien, il mène la résistance contre l'armée française de 1832 à sa reddition en 1847.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Sa résistance montre que la conquête fut longue et violente</mark>, loin de l'image d'une colonisation pacifique.
+- titre: L'Exposition coloniale de 1931
+  difficulte: 3
+  type: bac
+  enonce: |
+    En 1931, Paris accueille l'Exposition coloniale internationale au bois de Vincennes. Quel est son but ? Que montre-t-elle de la place de l'empire dans la culture républicaine ?
+  indice: Qui vient la visiter, et pour voir quoi ?
+  etapes:
+  - type: her
+    titre: Le but
+    texte: Montrer la grandeur et l'unité de l'empire, justifier la colonisation comme œuvre de « civilisation ».
+  - type: her
+    titre: La place de l'empire
+    texte: 'Des millions de visiteurs découvrent pavillons et reconstitutions : l''empire fait partie de l''identité nationale.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'exposition est une propagande qui célèbre l'empire à son apogée</mark>, en présentant les colonisés de manière exotique et hiérarchisée.

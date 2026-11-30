@@ -38,3 +38,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La majorité est accueillie dans des pays voisins à revenu faible ou intermédiaire (Turquie, Iran, Ouganda…).</mark>
+- titre: Les transferts des migrants
+  difficulte: 3
+  type: bac
+  enonce: |
+    Les migrants envoient chaque année des sommes importantes à leur famille restée au pays. Quels sont les effets de ces transferts pour les pays de départ ?
+  indice: Pense aux familles et à l'économie nationale.
+  etapes:
+  - type: calcul
+    titre: Effets positifs
+    texte: Ils financent la consommation, l'éducation, la santé, parfois des petites entreprises.
+  - type: calcul
+    titre: Limite
+    texte: Ils rendent certains pays dépendants de l'émigration.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les transferts sont une ressource majeure pour de nombreux pays en développement.</mark>
+- titre: Qui est réfugié ?
+  difficulte: 2
+  type: application
+  enonce: |
+    Selon la convention de Genève (1951), qui peut obtenir le statut de réfugié ? Un migrant qui part chercher un emploi est-il réfugié ?
+  indice: Le critère est la persécution.
+  etapes:
+  - type: init
+    titre: Définition
+    texte: Une personne qui craint avec raison d'être persécutée du fait de sa race, de sa religion, de sa nationalité, de son appartenance à un groupe social ou de ses opinions politiques.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : le migrant économique n''entre pas dans cette définition.</mark>'

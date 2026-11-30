@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il faut former les jeunes et créer des emplois ; sinon, la jeunesse se heurte au chômage.</mark>
+- titre: L'IDH
+  difficulte: 2
+  type: application
+  enonce: |
+    L'indice de développement humain (IDH) combine trois critères. Les citer. Pourquoi est-il plus complet que le seul PIB par habitant ?
+  indice: Santé, éducation, niveau de vie.
+  etapes:
+  - type: calcul
+    titre: Critères
+    texte: L'espérance de vie, la durée de scolarisation, le revenu national brut par habitant.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'IDH mesure le développement humain, pas seulement la richesse.</mark>
+- titre: La transition démographique
+  difficulte: 3
+  type: bac
+  enonce: |
+    Décrire les étapes de la transition démographique.
+  indice: Natalité et mortalité ne baissent pas au même moment.
+  etapes:
+  - type: calcul
+    titre: Étapes
+    texte: 'Avant : natalité et mortalité fortes. Puis la mortalité baisse : forte croissance naturelle. Puis la natalité baisse à son tour. Après : natalité et mortalité faibles.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La transition fait passer d'un régime à fortes natalité et mortalité à un régime où elles sont faibles</mark>, avec une explosion démographique entre les deux.

@@ -38,3 +38,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>En géographie, l'environnement est le milieu en relation avec une société qui l'utilise et le transforme.</mark>
+- titre: Aléa et vulnérabilité
+  difficulte: 2
+  type: bac
+  enonce: |
+    Un même séisme fait peu de victimes dans un pays riche et beaucoup dans un pays pauvre. Expliquer avec les notions d'aléa et de vulnérabilité.
+  indice: Risque = aléa × vulnérabilité.
+  etapes:
+  - type: calcul
+    titre: Aléa
+    texte: Le séisme lui-même, de même intensité.
+  - type: calcul
+    titre: Vulnérabilité
+    texte: Constructions fragiles, secours limités, absence de prévention dans le pays pauvre.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le risque dépend autant de la société que de la nature.</mark>
+- titre: Le recul du trait de côte
+  difficulte: 3
+  type: bac
+  enonce: |
+    Sur la côte aquitaine, la dune et les falaises reculent. Présenter deux solutions et leurs limites.
+  indice: Défendre ou reculer ?
+  etapes:
+  - type: calcul
+    titre: Défendre
+    texte: 'Digues, enrochements : efficaces localement, mais coûteux et ils aggravent l''érosion ailleurs.'
+  - type: calcul
+    titre: Reculer
+    texte: 'Relocaliser les habitations (comme l''immeuble du Signal à Soulac-sur-Mer, évacué en 2014) : durable mais douloureux.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Face à l'érosion, la relocalisation progresse</mark>, car il est impossible de tout protéger.

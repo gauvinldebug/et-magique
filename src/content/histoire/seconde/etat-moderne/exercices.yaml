@@ -38,3 +38,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>C''est une monarchie parlementaire : le Parlement est élu par une petite minorité de propriétaires.</mark>'
+- titre: Versailles
+  difficulte: 2
+  type: bac
+  enonce: |
+    Louis XIV installe la cour à Versailles en 1682. En quoi le château est-il un instrument de la monarchie absolue ?
+  indice: Qui vit à Versailles, et sous les yeux de qui ?
+  etapes:
+  - type: her
+    titre: Analyse
+    texte: Le roi y tient les nobles près de lui, les occupe par l'étiquette et les faveurs, et les éloigne du pouvoir local.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Versailles met en scène la puissance du roi et domestique la noblesse.</mark>
+- titre: L'édit de Nantes
+  difficulte: 3
+  type: bac
+  enonce: |
+    En 1598, Henri IV signe l'édit de Nantes. Quel est son contenu ? Que devient-il sous Louis XIV ?
+  indice: Pense aux guerres de Religion.
+  etapes:
+  - type: calcul
+    titre: Contenu
+    texte: Liberté de conscience et liberté de culte limitée pour les protestants, places de sûreté.
+  - type: calcul
+    titre: Révocation
+    texte: 'Louis XIV le révoque en 1685 (édit de Fontainebleau) : beaucoup de protestants fuient le royaume.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'édit met fin aux guerres de Religion ; sa révocation affirme « un roi, une foi, une loi ».</mark>

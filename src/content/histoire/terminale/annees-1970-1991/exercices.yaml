@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le mur tombe en 1989 ; l'URSS est dissoute en décembre 1991.</mark>
+- titre: Les chocs pétroliers
+  difficulte: 2
+  type: bac
+  enonce: |
+    En 1973 et en 1979, le prix du pétrole augmente brutalement. Quelles conséquences pour les pays occidentaux ?
+  indice: Inflation et chômage ensemble.
+  etapes:
+  - type: calcul
+    titre: Conséquences
+    texte: 'Hausse des coûts, inflation, ralentissement de la croissance, montée du chômage : c''est la fin des Trente Glorieuses.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les chocs pétroliers ouvrent une période de crise et de stagflation.</mark>
+- titre: La chute du Mur
+  difficulte: 2
+  type: bac
+  enonce: |
+    Le 9 novembre 1989, le mur de Berlin s'ouvre. Pourquoi cet événement est-il si important ?
+  indice: Que symbolisait le Mur ?
+  etapes:
+  - type: her
+    titre: Analyse
+    texte: Le Mur symbolisait la division de l'Europe et la guerre froide. Sa chute annonce la fin des régimes communistes d'Europe de l'Est et la réunification allemande (1990).
+  - type: conc
+    titre: Réponse
+    texte: <mark>La chute du Mur marque la fin de la guerre froide en Europe</mark>, avant la disparition de l'URSS en 1991.

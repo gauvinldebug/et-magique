@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La navigation reste libre dans la ZEE ; seuls les eaux territoriales relèvent de la pleine souveraineté.</mark>
+- titre: La conteneurisation
+  difficulte: 2
+  type: bac
+  enonce: |
+    Expliquer pourquoi le conteneur a révolutionné le transport maritime.
+  indice: Charger, décharger, transférer.
+  etapes:
+  - type: her
+    titre: Analyse
+    texte: 'Boîte standardisée, il passe du navire au train ou au camion sans être ouvert : chargement rapide, coûts très bas.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le conteneur a fait chuter les coûts de transport et accéléré la mondialisation.</mark>
+- titre: Les câbles sous-marins
+  difficulte: 3
+  type: bac
+  enonce: |
+    L'essentiel des communications Internet intercontinentales passe par des câbles posés au fond des océans. Pourquoi sont-ils un enjeu stratégique ?
+  indice: Que se passe-t-il si un câble est coupé ?
+  etapes:
+  - type: her
+    titre: Enjeu
+    texte: Ils sont vitaux pour l'économie et les États. Ils peuvent être espionnés ou sabotés, et sont surtout posés par quelques grandes entreprises.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les fonds marins deviennent un espace de rivalités</mark>, au même titre que la surface.
