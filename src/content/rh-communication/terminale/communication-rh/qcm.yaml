@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il fait l'objet d'une négociation ou d'une charte.
   revoir: cours
+- question: La communication descendante va…
+  choix:
+  - de la direction vers les salariés
+  - des salariés vers la direction
+  - entre collègues du même niveau
+  - vers les clients
+  bonne: 0
+  explication: Notes de service, réunions d'information.
+  revoir: cours
+- question: Un livret d'accueil sert à…
+  choix:
+  - calculer les salaires
+  - licencier
+  - évaluer les fournisseurs
+  - faciliter l'intégration d'un nouveau salarié
+  bonne: 3
+  explication: Valeurs, organisation, contacts utiles.
+  revoir: cours

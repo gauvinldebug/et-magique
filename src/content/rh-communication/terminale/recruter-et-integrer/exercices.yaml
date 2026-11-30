@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Non : il en manque 4 ; à défaut, elle doit verser une contribution.</mark>'
+- titre: Recrutement interne ou externe
+  difficulte: 2
+  type: application
+  enonce: |
+    Compare recrutement interne et externe pour un poste de chef de rayon.
+  indice: Motivation, nouveauté, coût.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Interne : motive, rapide, moins cher, mais n''apporte pas d''idées nouvelles et libère un poste à pourvoir. Externe : compétences et regard neufs, mais coûteux et intégration plus longue.</mark>'
+- titre: Discrimination à l'embauche
+  difficulte: 3
+  type: application
+  enonce: |
+    Une annonce indique « jeune vendeur, 25 ans maximum ». Est-ce légal ?
+  indice: Critères interdits.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : l''âge et le sexe sont des critères de discrimination interdits. L''annonce doit décrire le poste et les compétences.</mark>'
+- titre: Coût d'un recrutement
+  difficulte: 2
+  type: application
+  enonce: |
+    Annonce 400 €, temps des entretiens 600 €, formation initiale 1 500 €, perte de productivité les premiers mois 2 000 €. Calcule le coût et indique pourquoi l'intégration compte.
+  indice: Somme.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 400 + 600 + 1 500 + 2 000 = 4 500 €.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>4 500 € : un départ rapide ferait perdre cet investissement, d''où l''importance de bien intégrer.</mark>'

@@ -23,3 +23,39 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>30 € contre 20 € : les réseaux sociaux sont moins chers pour mille contacts, mais il faut aussi vérifier que la cible touchée est la bonne.</mark>'
+- titre: Objectifs de communication
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe ces objectifs : faire connaître une nouvelle marque, donner une image écologique, pousser à acheter pendant les soldes.
+  indice: Cognitif, affectif, conatif.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Faire connaître : cognitif. Image écologique : affectif. Pousser à acheter : conatif.</mark>'
+- titre: Taux de transformation
+  difficulte: 2
+  type: application
+  enonce: |
+    Une publicité en ligne est vue 40 000 fois, génère 800 clics et 24 achats. Calcule le taux de clic et le taux de transformation.
+  indice: Clics / vues ; achats / clics.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Taux de clic : 800 / 40 000 = 2 %. Transformation : 24 / 800 = 3 %.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 % de clics, 3 % des visiteurs achètent.</mark>
+- titre: Choisir un influenceur
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une marque de baskets locale hésite entre une influenceuse à 2 millions d'abonnés généraliste et un sportif à 40 000 abonnés très engagés. Que conseilles-tu ?
+  indice: Cible, crédibilité, coût.
+  etapes:
+  - type: methode
+    titre: Démarche
+    texte: Comparer la cible touchée, la crédibilité sur le produit, le taux d'engagement et le coût.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le sportif : audience plus petite mais ciblée et engagée, discours crédible sur des baskets, coût bien plus faible.</mark>'

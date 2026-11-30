@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Ce sont des financements à très court terme.
   revoir: cours
+- question: Le besoin en fonds de roulement naît…
+  choix:
+  - du décalage entre décaissements et encaissements liés à l'activité
+  - des investissements
+  - du capital social
+  - des amortissements
+  bonne: 0
+  explication: Stocks + créances − dettes d'exploitation.
+  revoir: cours
+- question: Une trésorerie nette négative signifie…
+  choix:
+  - que l'entreprise est en faillite
+  - que le bénéfice est nul
+  - que le capital est trop élevé
+  - que le FRNG ne couvre pas le BFR
+  bonne: 3
+  explication: L'entreprise dépend alors des concours bancaires.
+  revoir: cours

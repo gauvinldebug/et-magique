@@ -23,3 +23,39 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>24 000 € de commission ; le site propre réduit la dépendance mais exige d'investir dans le trafic. Les deux peuvent se combiner.</mark>
+- titre: Commission d'une place de marché
+  difficulte: 2
+  type: application
+  enonce: |
+    Un artisan vend 300 bougies à 20 € sur une place de marché qui prélève 15 % de commission. Calcule la commission et le montant reçu.
+  indice: 15 % du chiffre d'affaires.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'CA : 6 000 €. Commission : 900 €. Reçu : 5 100 €.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>900 € de commission, 5 100 € pour l'artisan.</mark>
+- titre: Taux d'abandon de panier
+  difficulte: 2
+  type: application
+  enonce: |
+    Sur 1 000 paniers créés, 650 ne sont pas payés. Calcule le taux d'abandon et propose deux remèdes.
+  indice: Abandons / paniers créés.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 650 / 1 000 = 65 %.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>65 % : simplifier le paiement, afficher les frais de livraison dès le départ, relancer par e-mail.</mark>'
+- titre: Le magasin face au site
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une enseigne de jouets voit son trafic en magasin baisser. Propose trois usages du numérique en magasin pour le relancer.
+  indice: Phygital.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Bornes pour commander un article hors stock, retrait en magasin des commandes web, démonstrations de jouets annoncées sur les réseaux sociaux.</mark>

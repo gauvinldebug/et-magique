@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Le dividende est un signal.
   revoir: cours
+- question: Les réserves sont…
+  choix:
+  - des stocks
+  - de la trésorerie obligatoirement
+  - des bénéfices non distribués conservés dans l'entreprise
+  - des dettes
+  bonne: 2
+  explication: Elles augmentent les capitaux propres.
+  revoir: cours
+- question: La décision d'affectation du résultat appartient…
+  choix:
+  - aux salariés
+  - à l'assemblée des associés
+  - au comptable
+  - au fisc
+  bonne: 1
+  explication: Après approbation des comptes.
+  revoir: cours

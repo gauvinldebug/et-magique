@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>20 %, deux fois la moyenne du secteur : signe possible d''un problème de conditions de travail ou d''intégration, et coûts de recrutement élevés.</mark>'
+- titre: Taux de fréquence
+  difficulte: 3
+  type: application
+  enonce: |
+    Une entreprise a eu 6 accidents avec arrêt pour 400 000 heures travaillées. Calcule le taux de fréquence (accidents par million d'heures).
+  indice: Accidents × 1 000 000 / heures.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 6 × 1 000 000 / 400 000 = 15.
+  - type: conc
+    titre: Réponse
+    texte: <mark>15 accidents par million d'heures travaillées.</mark>
+- titre: Prévention
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe ces mesures en prévention collective ou individuelle : casque, garde-corps, formation aux gestes, ventilation, gants.
+  indice: Protège tout le monde ou une personne.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Collective : garde-corps, ventilation, formation. Individuelle : casque, gants.</mark>'
+- titre: Risques psychosociaux
+  difficulte: 3
+  type: bac
+  enonce: |
+    Dans un centre d'appels, le stress et les arrêts maladie augmentent. Propose trois mesures.
+  indice: Charge, autonomie, soutien.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Mieux répartir la charge d'appels, laisser des pauses réelles, former les managers à repérer le stress et prévoir un soutien (médecine du travail).</mark>

@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Bénéfice distribuable : 104 500 €.</mark>'
+- titre: Affecter un bénéfice
+  difficulte: 3
+  type: application
+  enonce: |
+    Bénéfice : 50 000 €. Capital : 200 000 €. Réserve légale actuelle : 18 000 €. Les associés décident 20 000 € de dividendes, le reste en réserves facultatives. Présente l'affectation.
+  indice: 'Réserve légale : 5 % du bénéfice jusqu''à 10 % du capital.'
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Réserve légale : 5 % × 50 000 = 2 500 €, plafonnée à 20 000 − 18 000 = 2 000 €. Dividendes : 20 000 €. Réserves facultatives : 50 000 − 2 000 − 20 000 = 28 000 €.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 000 € en réserve légale, 20 000 € de dividendes, 28 000 € en réserves facultatives.</mark>
+- titre: Report à nouveau
+  difficulte: 2
+  type: application
+  enonce: |
+    Une société a un report à nouveau débiteur de 8 000 € (pertes passées) et un bénéfice de 30 000 €. Que doit-elle faire en premier ?
+  indice: Apurer les pertes.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Imputer d''abord les 8 000 € de pertes : le bénéfice distribuable part de 22 000 € (avant réserve légale).</mark>'
+- titre: Distribuer ou garder
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une PME en croissance hésite à verser l'essentiel de son bénéfice aux associés. Présente les arguments des deux côtés.
+  indice: Rémunération, autofinancement.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Distribuer : récompense les associés et les fidélise. Garder : renforce les capitaux propres, finance les investissements sans emprunt et rassure les banques.</mark>'

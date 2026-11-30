@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>SaaS ; vérifier le lieu de stockage (Union européenne), la conformité RGPD, la portabilité des données, le coût de l'abonnement et la pérennité du fournisseur.</mark>
+- titre: Adresse IP et masque
+  difficulte: 3
+  type: application
+  enonce: |
+    Deux postes ont pour adresses 192.168.1.20 et 192.168.2.20 avec le masque 255.255.255.0. Peuvent-ils communiquer sans routeur ?
+  indice: Comparer les trois premiers octets.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : les réseaux sont 192.168.1.0 et 192.168.2.0, différents. Il faut un routeur.</mark>'
+- titre: Rôle des équipements
+  difficulte: 2
+  type: application
+  enonce: |
+    Associe : commutateur, routeur, pare-feu, point d'accès Wi-Fi.
+  indice: Relier, acheminer, filtrer, sans fil.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Commutateur : relie les postes d''un réseau local. Routeur : relie des réseaux différents. Pare-feu : filtre les échanges. Point d''accès : connecte les appareils sans fil.</mark>'
+- titre: Sauvegarde 3-2-1
+  difficulte: 3
+  type: bac
+  enonce: |
+    Explique la règle de sauvegarde 3-2-1 et pourquoi elle protège d'un rançongiciel.
+  indice: Copies, supports, hors site.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Trois copies des données, sur deux supports différents, dont une hors site (ou déconnectée) : si un rançongiciel chiffre le réseau, la copie isolée reste intacte.</mark>'

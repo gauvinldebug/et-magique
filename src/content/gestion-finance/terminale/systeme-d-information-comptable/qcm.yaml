@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Elle vérifie l'égalité débits = crédits.
   revoir: cours
+- question: Le rapprochement bancaire compare…
+  choix:
+  - le bilan et le compte de résultat
+  - les salaires et les ventes
+  - le compte banque de l'entreprise et le relevé de la banque
+  - deux factures
+  bonne: 2
+  explication: Il détecte les écarts et les oublis.
+  revoir: cours
+- question: Les comptes de classe 7 regroupent…
+  choix:
+  - les tiers
+  - les produits
+  - les charges
+  - les immobilisations
+  bonne: 1
+  explication: Ventes, subventions d'exploitation…
+  revoir: cours

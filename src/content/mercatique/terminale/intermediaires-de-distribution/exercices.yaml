@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Désintermédiation (vente directe) et réintermédiation (plateformes) ; l'hôtel cherche à pousser la réservation directe pour garder sa marge.</mark>
+- titre: Longueur du canal
+  difficulte: 2
+  type: application
+  enonce: |
+    Identifie le canal : (a) un vigneron vend au domaine ; (b) il vend à un caviste qui revend ; (c) il vend à un grossiste qui fournit des cavistes.
+  indice: Nombre d'intermédiaires.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>(a) canal ultra-court (direct), (b) canal court (un intermédiaire), (c) canal long (deux intermédiaires ou plus).</mark>
+- titre: Coefficient multiplicateur
+  difficulte: 3
+  type: application
+  enonce: |
+    Un producteur vend un pot de miel 5 € HT au distributeur, qui applique un coefficient multiplicateur de 1,8 sur le prix HT et vend TTC (TVA 5,5 %). Calcule le prix de vente TTC.
+  indice: Prix d'achat × coefficient, puis TVA.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Prix HT : 5 × 1,8 = 9 €. TTC : 9 × 1,055 ≈ 9,50 €.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 9,50 € TTC.</mark>
+- titre: Choisir la distribution sélective
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une marque de cosmétiques haut de gamme veut être présente en grande surface pour vendre plus. Analyse ce choix.
+  indice: Image, contrôle, volume.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Plus de volume, mais risque de dégrader l'image premium et de perdre le contrôle du conseil ; une distribution sélective (parfumeries, pharmacies) protège mieux la marque.</mark>

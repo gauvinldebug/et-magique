@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Elle risque une perte de confiance et des recrutements ratés ; elle doit d'abord améliorer l'organisation des horaires, puis communiquer sur des changements réels.</mark>
+- titre: Canal adapté
+  difficulte: 2
+  type: application
+  enonce: |
+    Choisis un canal pour chaque message : annoncer une réorganisation, rappeler la date des congés, accueillir un nouveau salarié.
+  indice: Importance et besoin d'échange.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Réorganisation : réunion en présence avec questions. Congés : affichage ou intranet. Accueil : entretien individuel et livret d''accueil.</mark>'
+- titre: Rumeur
+  difficulte: 3
+  type: application
+  enonce: |
+    Une rumeur de fermeture de site circule et la productivité chute. Que doit faire la direction ?
+  indice: Communiquer vite et vrai.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Communiquer rapidement et officiellement sur la situation réelle, en réunion, et ouvrir un temps de questions ; le silence nourrit la rumeur.</mark>
+- titre: Réseaux sociaux et salariés
+  difficulte: 3
+  type: bac
+  enonce: |
+    Un salarié critique son entreprise sur un réseau social public. Analyse la situation pour l'employeur.
+  indice: Liberté d'expression, abus, image.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le salarié garde sa liberté d'expression, mais des propos injurieux ou diffamatoires constituent un abus pouvant être sanctionné. L'employeur doit aussi comprendre le malaise exprimé et y répondre.</mark>

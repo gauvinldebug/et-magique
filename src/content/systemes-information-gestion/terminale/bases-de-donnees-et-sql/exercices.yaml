@@ -23,3 +23,42 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>SELECT designation, prix FROM PRODUIT WHERE prix > 50 ORDER BY prix DESC;</mark>
+- titre: Jointure
+  difficulte: 3
+  type: application
+  enonce: |
+    Avec PRODUIT (**refProduit**, designation, prix, #codeCategorie) et CATEGORIE (**codeCategorie**, libelle), écris la requête qui affiche la désignation de chaque produit et le libellé de sa catégorie.
+  indice: Relier les deux tables par la clé étrangère.
+  etapes:
+  - type: methode
+    titre: Requête
+    texte: '`SELECT designation, libelle FROM PRODUIT JOIN CATEGORIE ON PRODUIT.codeCategorie = CATEGORIE.codeCategorie;`'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La jointure associe chaque produit à sa catégorie grâce à codeCategorie.</mark>
+- titre: Compter par catégorie
+  difficulte: 3
+  type: application
+  enonce: |
+    Écris la requête qui affiche, pour chaque code catégorie, le nombre de produits et le prix moyen.
+  indice: GROUP BY avec COUNT et AVG.
+  etapes:
+  - type: methode
+    titre: Requête
+    texte: '`SELECT codeCategorie, COUNT(*), AVG(prix) FROM PRODUIT GROUP BY codeCategorie;`'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une ligne par catégorie, avec le nombre de produits et le prix moyen.</mark>
+- titre: Mettre à jour
+  difficulte: 2
+  type: application
+  enonce: |
+    Écris la requête qui augmente de 5 % le prix des produits de la catégorie « C2 ».
+  indice: UPDATE … SET … WHERE.
+  etapes:
+  - type: methode
+    titre: Requête
+    texte: '`UPDATE PRODUIT SET prix = prix * 1.05 WHERE codeCategorie = ''C2'';`'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Sans la clause WHERE, tous les prix augmenteraient.</mark>

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Adapté aux données massives.
   revoir: cours
+- question: La clause WHERE sert à…
+  choix:
+  - filtrer les lignes
+  - trier les résultats
+  - regrouper les lignes
+  - créer une table
+  bonne: 0
+  explication: ORDER BY trie, GROUP BY regroupe.
+  revoir: cours
+- question: Une clé étrangère…
+  choix:
+  - identifie chaque ligne de sa table
+  - chiffre les données
+  - supprime les doublons
+  - référence la clé primaire d'une autre table
+  bonne: 3
+  explication: Elle garantit l'intégrité référentielle.
+  revoir: cours

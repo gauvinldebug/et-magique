@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Seules les charges variables augmentent.
   revoir: cours
+- question: Le coût de revient comprend…
+  choix:
+  - tous les coûts jusqu'à la vente
+  - seulement les matières
+  - seulement les salaires
+  - le bénéfice
+  bonne: 0
+  explication: Production + distribution.
+  revoir: cours
+- question: Une charge indirecte…
+  choix:
+  - concerne un seul produit
+  - est toujours variable
+  - n'est jamais comptabilisée
+  - concerne plusieurs produits et doit être répartie
+  bonne: 3
+  explication: Loyer, entretien, direction.
+  revoir: cours

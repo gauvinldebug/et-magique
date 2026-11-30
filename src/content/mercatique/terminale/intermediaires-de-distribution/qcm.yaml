@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Comparateurs, places de marché.
   revoir: cours
+- question: Un grossiste…
+  choix:
+  - achète en gros pour revendre aux détaillants
+  - vend directement au consommateur
+  - fabrique les produits
+  - fixe les lois
+  bonne: 0
+  explication: Intermédiaire entre producteur et détaillant.
+  revoir: cours
+- question: La distribution intensive cherche…
+  choix:
+  - quelques points de vente choisis
+  - un seul distributeur
+  - à éviter la grande distribution
+  - la présence dans le maximum de points de vente
+  bonne: 3
+  explication: Typique des produits courants.
+  revoir: cours

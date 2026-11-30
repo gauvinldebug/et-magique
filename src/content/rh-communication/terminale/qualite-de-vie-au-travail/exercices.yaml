@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Écran externe à hauteur des yeux, siège réglable, poste perpendiculaire à la fenêtre ; l'organisation évite un arrêt de travail et gagne en efficacité.</mark>
+- titre: Heures supplémentaires
+  difficulte: 2
+  type: application
+  enonce: |
+    Un salarié payé 15 € de l'heure travaille 42 heures une semaine. Les 8 premières heures supplémentaires sont majorées de 25 %. Calcule sa paie brute de la semaine.
+  indice: 35 h normales + 7 h majorées.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: '35 × 15 = 525 €. 7 × 18,75 = 131,25 €. Total : 656,25 €.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>656,25 € brut.</mark>
+- titre: Télétravail
+  difficulte: 3
+  type: bac
+  enonce: |
+    Présente deux avantages et deux risques du télétravail, pour le salarié et pour l'entreprise.
+  indice: Temps, isolement, coûts.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Avantages : moins de trajets, bureaux moins chers. Risques : isolement du salarié, difficulté à séparer vie privée et travail (d''où le droit à la déconnexion).</mark>'
+- titre: Coûts cachés
+  difficulte: 2
+  type: application
+  enonce: |
+    Un atelier bruyant connaît beaucoup d'absences et de départs. Cite trois coûts cachés de cette situation.
+  indice: Ce qui n'apparaît pas directement.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Remplacements et heures supplémentaires, recrutements et formations des nouveaux, baisse de la qualité et retards.</mark>

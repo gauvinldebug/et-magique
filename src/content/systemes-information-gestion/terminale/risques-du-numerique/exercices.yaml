@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Non conforme au principe de minimisation : ne demander que l''e-mail (et éventuellement le prénom), recueillir le consentement et permettre le désabonnement.</mark>'
+- titre: Repérer un hameçonnage
+  difficulte: 2
+  type: application
+  enonce: |
+    Un e-mail « de la banque » demande de cliquer sous 24 h pour éviter un blocage de compte, avec une adresse d'envoi étrange. Liste les indices et la bonne réaction.
+  indice: Urgence, expéditeur, lien.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Indices : urgence, menace, expéditeur douteux, lien inconnu. Réaction : ne pas cliquer, vérifier en se connectant soi-même au site, signaler le message.</mark>'
+- titre: Disponibilité, intégrité, confidentialité
+  difficulte: 2
+  type: application
+  enonce: |
+    Quel critère de sécurité est atteint : (a) le site est en panne ; (b) un prix est modifié par un pirate ; (c) le fichier clients est publié en ligne ?
+  indice: DIC.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>(a) disponibilité, (b) intégrité, (c) confidentialité.</mark>
+- titre: Plan de réaction
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une PME découvre une fuite du fichier clients. Quelles sont ses obligations et les premières actions ?
+  indice: RGPD, 72 heures.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Contenir la fuite (couper l'accès, changer les mots de passe), notifier la CNIL dans les 72 heures, informer les clients si le risque est élevé, puis corriger la faille.</mark>

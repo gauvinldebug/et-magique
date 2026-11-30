@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Circuit court, engagement réciproque.
   revoir: cours
+- question: Le showrooming consiste à…
+  choix:
+  - essayer en magasin puis acheter en ligne
+  - chercher en ligne puis acheter en magasin
+  - acheter deux fois
+  - louer un magasin
+  bonne: 0
+  explication: L'inverse du ROPO.
+  revoir: cours
+- question: L'omnicanalité vise…
+  choix:
+  - un seul canal de vente
+  - la fermeture des magasins
+  - la suppression du site
+  - un parcours fluide entre tous les canaux
+  bonne: 3
+  explication: Le client passe d'un canal à l'autre sans rupture.
+  revoir: cours

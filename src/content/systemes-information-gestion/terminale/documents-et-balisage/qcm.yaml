@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Rôle des feuilles de style.
   revoir: cours
+- question: Un document XML est bien formé si…
+  choix:
+  - il fait moins d'une page
+  - il est en couleur
+  - ses balises sont correctement ouvertes, fermées et emboîtées
+  - il contient des images
+  bonne: 2
+  explication: Une seule racine, pas de chevauchement.
+  revoir: cours
+- question: Le format CSV stocke des données…
+  choix:
+  - uniquement en XML
+  - sous forme de valeurs séparées par un délimiteur
+  - sous forme d'images
+  - en code binaire chiffré
+  bonne: 1
+  explication: Une ligne par enregistrement.
+  revoir: cours

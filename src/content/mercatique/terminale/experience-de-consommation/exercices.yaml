@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Passage de la vente d''un bien à la vente de son usage (économie de la fonctionnalité) : coûts prévisibles pour le client, revenu récurrent et fidélisation pour le fabricant.</mark>'
+- titre: Les cinq sens
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour une boulangerie, propose une action de marketing sensoriel pour trois sens différents.
+  indice: Vue, odorat, ouïe, toucher, goût.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Odorat : odeur de pain chaud près de l''entrée. Goût : dégustation offerte. Vue : vitrine éclairée avec les produits du jour.</mark>'
+- titre: Mesurer la satisfaction
+  difficulte: 2
+  type: application
+  enonce: |
+    Sur 200 clients interrogés, 120 recommanderaient le magasin (notes 9-10), 50 sont neutres, 30 détracteurs (0 à 6). Calcule le NPS.
+  indice: '% promoteurs − % détracteurs.'
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 60 % − 15 % = 45.
+  - type: conc
+    titre: Réponse
+    texte: <mark>NPS de 45, un score plutôt bon.</mark>
+- titre: Location plutôt que vente
+  difficulte: 3
+  type: bac
+  enonce: |
+    Un fabricant de perceuses envisage de les louer à l'heure. Donne deux avantages pour le client et deux pour l'entreprise.
+  indice: Économie de la fonctionnalité.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Client : payer seulement l''usage, pas d''entretien. Entreprise : revenus réguliers, produits conçus pour durer et réparés, image responsable.</mark>'

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: D'où l'exigence éthique.
   revoir: cours
+- question: En Python, `elif` permet…
+  choix:
+  - de définir une fonction
+  - d'afficher un résultat
+  - de tester une autre condition si la précédente est fausse
+  - de répéter une instruction
+  bonne: 2
+  explication: Sinon si.
+  revoir: cours
+- question: Une variable sert à…
+  choix:
+  - chiffrer un fichier
+  - stocker une valeur pour la réutiliser
+  - afficher un message
+  - arrêter le programme
+  bonne: 1
+  explication: Elle porte un nom et une valeur.
+  revoir: cours

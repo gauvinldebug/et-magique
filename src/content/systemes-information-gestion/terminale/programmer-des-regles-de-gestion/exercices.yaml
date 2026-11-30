@@ -2,7 +2,7 @@ exercices:
 - titre: Prévoir un résultat
   difficulte: 1
   type: application
-  enonce: 'Que affiche ce programme ? `stock = 40` puis `for i in range(3): stock = stock - 12` puis `print(stock)`.'
+  enonce: 'Qu''affiche ce programme ? `stock = 40` puis `for i in range(3): stock = stock - 12` puis `print(stock)`.'
   indice: La boucle s'exécute 3 fois.
   etapes:
   - type: methode
@@ -23,3 +23,39 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>frais(49.99) donne 6.9 et frais(50) donne 0 : « dès 50 € » impose le signe >=.</mark>'
+- titre: Remise par palier
+  difficulte: 3
+  type: application
+  enonce: |
+    Règle : remise de 5 % dès 100 € d'achat, 10 % dès 500 €. Écris une fonction `remise(montant)` qui renvoie le montant de la remise et donne le résultat pour 80, 100 et 600.
+  indice: Tester d'abord le palier le plus haut.
+  etapes:
+  - type: methode
+    titre: Programme
+    texte: '`def remise(montant):` puis `if montant >= 500: return montant * 0.10`, `elif montant >= 100: return montant * 0.05`, `else: return 0`.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>remise(80) = 0 ; remise(100) = 5 ; remise(600) = 60.</mark>
+- titre: Boucle sur une liste
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'affiche `total = 0`, puis `for v in [120, 45, 300]: total = total + v`, puis `print(total / 3)` ?
+  indice: Somme puis moyenne.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Total : 465. 465 / 3 = 155.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>155.0</mark>
+- titre: Tester une règle
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pour la règle « livraison gratuite dès 50 € », quelles valeurs choisir pour tester le programme ? Justifie.
+  indice: Valeurs limites.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>49,99, 50 et 50,01 : les erreurs se cachent souvent à la limite (> au lieu de >=), plus une valeur courante comme 20 ou 80.</mark>'

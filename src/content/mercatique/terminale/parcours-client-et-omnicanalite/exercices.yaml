@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Circuit court gagnant-gagnant (revenu sûr, produits tracés), au prix d'un engagement réciproque et d'un choix limité.</mark>
+- titre: Points de contact
+  difficulte: 2
+  type: application
+  enonce: |
+    Décris quatre points de contact entre une cliente et une enseigne de sport, de l'idée d'achat à l'après-vente.
+  indice: Avant, pendant, après.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Publicité sur les réseaux, consultation du site, essai en magasin, e-mail de suivi avec avis à donner.</mark>
+- titre: Multicanal ou omnicanal
+  difficulte: 2
+  type: application
+  enonce: |
+    Une enseigne a un site et des magasins, mais un client ne peut pas rapporter en magasin un article acheté en ligne. Est-elle omnicanale ?
+  indice: Les canaux communiquent-ils ?
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non, elle est multicanale : les canaux existent mais ne sont pas reliés. L''omnicanalité suppose un parcours fluide d''un canal à l''autre.</mark>'
+- titre: Le showrooming
+  difficulte: 3
+  type: bac
+  enonce: |
+    Des clients essaient les chaussures en magasin puis les achètent moins cher en ligne. Propose une réponse à l'enseigne.
+  indice: Rendre l'achat sur place attractif.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Aligner les prix web et magasin, proposer la commande en magasin livrée gratuitement, offrir un service que le site ne donne pas (analyse de foulée).</mark>

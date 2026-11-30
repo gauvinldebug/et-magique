@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il mesure le critère de disponibilité.
   revoir: cours
+- question: Le coût total de possession comprend…
+  choix:
+  - l'achat, la maintenance, la formation et l'exploitation
+  - le seul prix d'achat
+  - le salaire du dirigeant
+  - la TVA uniquement
+  bonne: 0
+  explication: Il se calcule sur toute la durée d'utilisation.
+  revoir: cours
+- question: Un ticket d'incident sert à…
+  choix:
+  - payer un logiciel
+  - entrer dans les locaux
+  - réserver une salle
+  - suivre une demande d'assistance jusqu'à sa résolution
+  bonne: 3
+  explication: Il permet aussi de mesurer la performance.
+  revoir: cours

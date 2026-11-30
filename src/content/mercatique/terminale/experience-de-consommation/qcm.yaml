@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Location, abonnement, paiement à l'usage.
   revoir: cours
+- question: La théâtralisation du point de vente consiste à…
+  choix:
+  - fermer le magasin le dimanche
+  - supprimer les vendeurs
+  - mettre en scène le lieu pour créer une expérience
+  - baisser les prix
+  bonne: 2
+  explication: Décor, ambiance, animations.
+  revoir: cours
+- question: Un client satisfait est un client dont…
+  choix:
+  - l'achat est rapide
+  - l'expérience égale ou dépasse ses attentes
+  - le panier est le plus cher
+  - la carte de fidélité est pleine
+  bonne: 1
+  explication: La satisfaction compare attentes et vécu.
+  revoir: cours

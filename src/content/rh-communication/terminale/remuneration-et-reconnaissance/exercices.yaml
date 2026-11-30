@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>1 200 € d''abondement : le salarié double presque son épargne, l''entreprise fidélise avec un coût socialement avantageux.</mark>'
+- titre: Salaire variable
+  difficulte: 2
+  type: application
+  enonce: |
+    Un commercial touche 1 900 € fixes plus 3 % du chiffre d'affaires réalisé. Ce mois-ci, il vend pour 40 000 €. Calcule son salaire brut.
+  indice: Fixe + commission.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 1 900 + 0,03 × 40 000 = 3 100 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>3 100 € brut.</mark>
+- titre: Reconnaissance non financière
+  difficulte: 2
+  type: application
+  enonce: |
+    Propose trois formes de reconnaissance sans argent.
+  indice: Valoriser, responsabiliser.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Remercier publiquement, confier un projet valorisant, offrir de la souplesse dans les horaires.</mark>
+- titre: Égalité salariale
+  difficulte: 3
+  type: bac
+  enonce: |
+    L'index d'égalité d'une entreprise est de 70/100. Que risque-t-elle et que doit-elle faire ?
+  indice: Seuil de 75.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Sous 75, elle doit prendre des mesures de rattrapage dans les trois ans, sinon elle s'expose à une pénalité financière.</mark>

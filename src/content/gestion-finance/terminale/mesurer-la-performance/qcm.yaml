@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: L'emprunt rapporte plus qu'il ne coûte.
   revoir: cours
+- question: La capacité d'autofinancement représente…
+  choix:
+  - les dettes bancaires
+  - le chiffre d'affaires
+  - les ressources dégagées par l'activité
+  - le capital social
+  bonne: 2
+  explication: Elle finance investissements et remboursements.
+  revoir: cours
+- question: La rentabilité économique rapporte le résultat…
+  choix:
+  - au nombre de clients
+  - aux capitaux investis
+  - aux seuls capitaux propres
+  - aux salaires
+  bonne: 1
+  explication: Elle mesure l'efficacité de l'outil de production.
+  revoir: cours

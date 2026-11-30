@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: L'avis n'est pas contraignant.
   revoir: cours
+- question: Un accord d'entreprise est signé…
+  choix:
+  - par le préfet
+  - par chaque salarié
+  - par l'employeur et des syndicats représentatifs
+  - par le seul employeur
+  bonne: 2
+  explication: Il s'applique ensuite à tous.
+  revoir: cours
+- question: Le CSE est mis en place à partir de…
+  choix:
+  - 300 salariés
+  - 11 salariés
+  - 50 salariés
+  - 1 salarié
+  bonne: 1
+  explication: Ses missions s'élargissent à partir de 50.
+  revoir: cours

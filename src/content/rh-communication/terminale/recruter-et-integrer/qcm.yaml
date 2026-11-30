@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Sinon, une contribution est due.
   revoir: cours
+- question: Une fiche de poste décrit…
+  choix:
+  - les clients
+  - les fournisseurs
+  - les missions et compétences d'un poste
+  - le salaire de tous
+  bonne: 2
+  explication: Base de l'annonce de recrutement.
+  revoir: cours
+- question: L'âge est un critère…
+  choix:
+  - réservé aux cadres
+  - de discrimination interdit à l'embauche
+  - obligatoire dans une annonce
+  - libre
+  bonne: 1
+  explication: Sauf rares exceptions prévues par la loi.
+  revoir: cours

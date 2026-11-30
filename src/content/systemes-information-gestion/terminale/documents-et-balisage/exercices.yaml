@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Ajouter &lt;dateLivraison&gt;2026-03-15&lt;/dateLivraison&gt; ; le standard permet un traitement automatique, sans erreur de saisie.</mark>
+- titre: Lire du XML
+  difficulte: 2
+  type: application
+  enonce: |
+    Dans `<client id="C12"><nom>Martin</nom><ville>Lyon</ville></client>`, repère l'élément racine, ses éléments enfants et l'attribut.
+  indice: Balises et attributs.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Racine : client. Enfants : nom et ville. Attribut : id, de valeur C12.</mark>'
+- titre: Corriger un document
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi `<produit><nom>Lampe</produit></nom>` n'est-il pas bien formé ? Corrige-le.
+  indice: Les balises s'emboîtent.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les balises se chevauchent : il faut fermer nom avant produit, soit `<produit><nom>Lampe</nom></produit>`.</mark>'
+- titre: Format d'échange
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une PME envoie ses commandes à un transporteur sous forme de PDF ressaisis à la main. Que proposerais-tu ?
+  indice: Format structuré lisible par machine.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Un fichier structuré (XML, JSON ou CSV) échangé automatiquement : plus de ressaisie, moins d''erreurs et un traitement plus rapide.</mark>'

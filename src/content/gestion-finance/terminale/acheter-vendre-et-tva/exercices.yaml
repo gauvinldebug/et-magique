@@ -23,3 +23,39 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>5 000 € de TVA à décaisser.</mark>
+- titre: Facture avec remise
+  difficulte: 2
+  type: application
+  enonce: |
+    Prix catalogue : 2 000 € HT. Remise de 10 %, puis escompte de 2 % pour paiement comptant. TVA 20 %. Calcule le net à payer.
+  indice: Remise, puis escompte, puis TVA.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Après remise : 1 800 €. Après escompte : 1 764 €. TVA : 352,80 €. Net à payer : 2 116,80 €.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 116,80 € TTC.</mark>
+- titre: Enregistrer un achat
+  difficulte: 2
+  type: application
+  enonce: |
+    Une entreprise achète des marchandises 3 000 € HT, TVA 20 %, à crédit. Quels comptes sont débités et crédités ?
+  indice: Charge et TVA déductible au débit.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Débit 607 Achats de marchandises 3 000 € et 44566 TVA déductible 600 € ; crédit 401 Fournisseurs 3 600 €.</mark>
+- titre: TVA du mois
+  difficulte: 2
+  type: application
+  enonce: |
+    En avril : TVA collectée 18 400 €, TVA déductible sur achats 9 200 € et sur immobilisations 2 600 €. Calcule la TVA à décaisser.
+  indice: Collectée − déductible.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 18 400 − (9 200 + 2 600) = 6 600 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>6 600 € à verser à l'État.</mark>

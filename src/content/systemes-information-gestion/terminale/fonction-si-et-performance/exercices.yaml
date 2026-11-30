@@ -23,3 +23,39 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Recrutement : maîtrise et réactivité ; infogérance : expertise et continuité. Dans les deux cas, garder une personne capable de piloter le SI.</mark>'
+- titre: Taux de disponibilité
+  difficulte: 2
+  type: application
+  enonce: |
+    Un service en ligne devait fonctionner 720 heures dans le mois ; il a été indisponible 3,6 heures. Calcule le taux de disponibilité.
+  indice: Temps disponible / temps prévu.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: (720 − 3,6) / 720 = 99,5 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>99,5 %.</mark>
+- titre: Coût total de possession
+  difficulte: 3
+  type: application
+  enonce: |
+    Logiciel A : licence 6 000 € puis maintenance 1 000 € par an. Logiciel B : abonnement 2 200 € par an. Lequel est le moins cher sur 4 ans ?
+  indice: Tout compter sur la durée.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'A : 6 000 + 4 × 1 000 = 10 000 €. B : 4 × 2 200 = 8 800 €.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>B sur 4 ans (8 800 € contre 10 000 €). Les deux coûtent 11 000 € à 5 ans ; au-delà, A devient moins cher.</mark>
+- titre: Indicateurs du service informatique
+  difficulte: 2
+  type: application
+  enonce: |
+    Propose trois indicateurs pour mesurer la performance d'un service d'assistance informatique.
+  indice: Délai, résolution, satisfaction.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Délai moyen de prise en charge, taux de tickets résolus au premier contact, satisfaction des utilisateurs.</mark>

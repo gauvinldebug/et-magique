@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Exemple SMART : « Traiter les demandes clients sous 48 heures dans 90 % des cas d''ici le 30 juin. »</mark>'
+- titre: Entretien annuel
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne trois objectifs de l'entretien annuel d'évaluation.
+  indice: Bilan, objectifs, besoins.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Faire le bilan de l'année, fixer les objectifs suivants, repérer les besoins de formation.</mark>
+- titre: Biais d'évaluation
+  difficulte: 3
+  type: application
+  enonce: |
+    Une manageuse note très bien un salarié parce qu'il a réussi un projet en décembre, malgré une année moyenne. Nomme le biais et propose une parade.
+  indice: Effet de récence.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''effet de récence : la dernière impression écrase le reste. Parade : noter des faits tout au long de l''année et s''appuyer sur des critères écrits.</mark>'
+- titre: Évaluation à 360 degrés
+  difficulte: 3
+  type: bac
+  enonce: |
+    Présente l'évaluation à 360 degrés, un avantage et une limite.
+  indice: Plusieurs regards.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le salarié est évalué par son responsable, ses collègues, ses subordonnés et parfois des clients. Avantage : regard complet. Limite : lourd à organiser et risque de règlements de comptes.</mark>'
