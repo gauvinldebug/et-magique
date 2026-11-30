@@ -35,3 +35,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Tacite écrit sous Trajan et juge sévèrement les empereurs précédents ; il dénonce la perte de la liberté. Son récit est engagé.</mark>
+- titre: Auctoritas et potestas
+  difficulte: 3
+  type: application
+  enonce: |
+    Traduis et explique : *Post id tempus auctoritate omnibus praestiti, potestatis autem nihilo amplius habui quam ceteri.* (Auguste, Res gestae ; praesto : surpasser ; nihilo amplius : en rien davantage)
+  indice: Distinction autorité/pouvoir.
+  etapes:
+  - type: methode
+    titre: Traduction
+    texte: Après ce moment, je l'ai emporté sur tous en autorité, mais je n'ai pas eu plus de pouvoir que les autres.
+  - type: methode
+    titre: Sens
+    texte: 'Auguste se présente comme un simple citoyen supérieur par le prestige. En réalité, il concentre les pouvoirs : la formule masque la monarchie.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une présentation habile de son pouvoir personnel.</mark>
+- titre: Le choix de princeps
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi Auguste refuse-t-il le titre de *rex* et choisit-il celui de *princeps* ?
+  indice: Tarquin.
+  etapes:
+  - type: methode
+    titre: Explication
+    texte: Depuis l'expulsion de Tarquin le Superbe, le mot rex est odieux. Princeps, « le premier des citoyens », paraît modeste et respectueux de la République.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour ne pas paraître roi.</mark>

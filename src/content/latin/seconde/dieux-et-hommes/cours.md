@@ -72,6 +72,19 @@ Dans les *Métamorphoses*, achevées vers 8 ap. J.-C., **Ovide** raconte en vers
 
 Au livre VIII, **Jupiter** et **Mercure**, déguisés en voyageurs, demandent l'hospitalité dans un village de Phrygie. Toutes les portes se ferment, sauf celle d'un couple de vieillards pauvres, **Philémon et Baucis**, qui leur offrent tout ce qu'ils ont. Les dieux se révèlent, punissent le village en l'engloutissant sous les eaux, et changent la cabane en temple. Le couple demande à mourir ensemble : ils deviennent un **chêne** et un **tilleul** côte à côte. Le récit récompense la piété et l'hospitalité.
 
+## 5. Les prêtres et le calendrier religieux
+
+À Rome, les prêtres ne forment pas une caste à part : ce sont des citoyens, souvent des hommes politiques, qui exercent une charge religieuse en plus de leur carrière.
+
+- Le **grand pontife** (*pontifex maximus*) surveille l'ensemble du culte et le calendrier. César, puis Auguste et tous les empereurs ont porté ce titre. Le pape l'a repris plus tard (« pontife »).
+- Les **augures** observent le vol des oiseaux pour savoir si les dieux approuvent une décision (les *auspices*).
+- Les **haruspices**, d'origine étrusque, examinent les entrailles des animaux sacrifiés.
+- Les **vestales**, six prêtresses choisies enfants, entretiennent le feu sacré de Vesta pendant trente ans. Elles doivent rester vierges sous peine d'être enterrées vivantes.
+
+Le calendrier distingue les jours **fastes**, où l'on peut rendre la justice et réunir les assemblées, et les jours **néfastes**, où c'est interdit. De nombreuses fêtes rythment l'année : les *Saturnales* en décembre, avec échanges de cadeaux et inversion des rôles entre maîtres et esclaves ; les *Lupercales* en février.
+
+La religion romaine est donc d'abord publique et politique : prier, c'est aussi protéger la cité.
+
 ## Exemple guidé
 
 Question : que montrent les deux récits d'Ovide sur les dieux ?

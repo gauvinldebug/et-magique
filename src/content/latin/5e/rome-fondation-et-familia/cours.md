@@ -65,6 +65,20 @@ La **familia** réunit le père, son épouse, ses enfants, les épouses de ses f
 
 La maison des familles riches, la **domus**, s'organise autour de l'**atrium**, une salle ouverte au centre du toit qui recueille l'eau de pluie dans un bassin, l'*impluvium*. On y trouve l'autel des dieux protecteurs de la maison, les **Lares** et les **Pénates**. Les pauvres vivent dans des immeubles collectifs, les **insulae**, souvent bruyants et dangereux.
 
+## 5. Le nom d'un citoyen romain
+
+Un citoyen romain porte en général trois noms, les *tria nomina* :
+
+- le **prénom** (*praenomen*) : il en existe peu, comme *Marcus*, *Gaius*, *Lucius*, *Publius*. On l'abrège souvent : *M.*, *C.*, *L.*
+- le **nom de famille** (*nomen*) : il désigne la *gens*, le grand groupe familial. *Tullius*, *Julius*, *Cornelius*.
+- le **surnom** (*cognomen*) : à l'origine un sobriquet, souvent lié à un trait physique, puis transmis aux descendants. *Cicero* vient de *cicer*, le pois chiche.
+
+Ainsi *Marcus Tullius Cicero* est Marcus, de la famille des Tullii, de la branche des Cicerones. *Gaius Julius Caesar* appartient à la *gens Julia*.
+
+Les femmes ne portent en général que le nom de la famille au féminin : la fille de Cicéron s'appelle *Tullia*, la fille de César *Julia*. Si plusieurs sœurs existent, on les distingue par *Maior* (l'aînée) et *Minor* (la cadette), ou par un numéro.
+
+Les esclaves affranchis prennent le prénom et le nom de leur ancien maître, et gardent leur nom d'origine comme surnom : l'affranchi de Cicéron, Tiron, devient *Marcus Tullius Tiro*.
+
 ## Exemple guidé
 
 Question : pourquoi les Romains ont-ils gardé une légende où Romulus tue son frère ?

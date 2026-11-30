@@ -35,3 +35,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>« Si Cicéron vivait (aujourd'hui), il défendrait la République. »</mark>
+- titre: Comme si
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduis : *Milites pugnabant quasi victoria certa esset.* (certus, a, um : sûr)
+  indice: Quasi + subjonctif imparfait.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Quasi : comparaison imaginaire. Esset : subjonctif imparfait, concordance avec pugnabant.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les soldats combattaient comme si la victoire était certaine.</mark>
+- titre: Condition sans si
+  difficulte: 3
+  type: piege
+  enonce: |
+    Traduis : *Deo iuvante, vincemus.* (iuvo : aider)
+  indice: Ablatif absolu à valeur conditionnelle.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Deo iuvante : ablatif absolu. Vincemus au futur : la valeur est conditionnelle.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Si Dieu nous aide, nous vaincrons.</mark>

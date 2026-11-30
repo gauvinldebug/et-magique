@@ -74,6 +74,21 @@ Le participe est donné par le dictionnaire : *capio, is, ere, cepi, captum* don
 - Si l'agent est une **personne** : *a* ou *ab* + ablatif. *Urbs a Romanis capta est* : « la ville a été prise par les Romains ».
 - Si c'est une **chose** : ablatif seul, qu'on appelle complément de moyen. *Urbs igni deleta est* : « la ville a été détruite par le feu ».
 
+## 5. Les verbes déponents
+
+Certains verbes ont des **formes passives** mais un **sens actif**. On les appelle **déponents** (de *deponere*, « déposer » : ils ont « déposé » leurs formes actives).
+
+- *hortor, aris, ari, hortatus sum* : exhorter ;
+- *loquor, eris, i, locutus sum* : parler ;
+- *sequor, eris, i, secutus sum* : suivre ;
+- *proficiscor, eris, i, profectus sum* : partir ;
+- *morior, eris, i, mortuus sum* : mourir ;
+- *patior, eris, i, passus sum* : souffrir, supporter.
+
+*Milites sequuntur* ne veut pas dire « les soldats sont suivis » mais « les soldats suivent ». *Caesar profectus est* : « César partit ».
+
+On les reconnaît dans le dictionnaire : leur énoncé commence par une forme en *-or* et donne un parfait en *sum*. Dans un texte, si un verbe passif n'a pas de sens passif possible (*loquor*, « je suis parlé » n'existe pas), c'est sans doute un déponent. Leur participe parfait a un sens actif : *locutus*, « ayant parlé ». C'est le seul cas où le latin dispose d'un participe passé actif.
+
 ## Exemple guidé
 
 Mettre au passif : *Caesar Gallos vicit.* (vinco, is, ere, vici, victum : vaincre)

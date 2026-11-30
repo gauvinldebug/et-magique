@@ -68,6 +68,19 @@ L'Empire d'Orient, avec Constantinople pour capitale, dure jusqu'en 1453.
 - **Les villes et les routes** : beaucoup de villes de France ont une origine romaine, comme Lyon (*Lugdunum*) ou Nîmes (*Nemausus*).
 - **Les expressions latines** : *alibi*, *agenda*, *a priori*, *ad hoc*, *et cetera*.
 
+## 5. Vivre dans une ville de l'Empire
+
+Partout dans l'Empire, les villes romaines suivent le même plan et offrent les mêmes équipements :
+
+- le **forum**, place centrale avec les temples, la basilique (tribunal et lieu d'affaires) et la curie, où se réunit le conseil de la ville ;
+- les **thermes**, bains publics avec salle froide (*frigidarium*), tiède (*tepidarium*) et chaude (*caldarium*), lieux d'hygiène mais aussi de rencontre ;
+- l'**amphithéâtre** pour les combats de gladiateurs, comme les arènes de Nîmes, et le **théâtre** pour les comédies ;
+- les **aqueducs** qui apportent l'eau, comme le pont du Gard.
+
+Les villes sont reliées par des **voies romaines** pavées, utilisées par l'armée, les marchands et la poste impériale. Le latin s'impose dans l'administration et le commerce de l'Occident, tandis que le grec reste la langue de l'Orient.
+
+Ce modèle explique pourquoi on retrouve encore aujourd'hui, de l'Angleterre à la Syrie, des vestiges si semblables. En France, Nîmes, Arles, Orange, Lyon (*Lugdunum*) et Vaison-la-Romaine en conservent de nombreux exemples.
+
 ## Exemple guidé
 
 Question : pourquoi dit-on qu'Auguste a fondé l'Empire « sans le dire » ?

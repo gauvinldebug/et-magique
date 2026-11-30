@@ -73,6 +73,19 @@ Ainsi *templa* n'est pas un nom de la première déclinaison : c'est le pluriel 
 
 Quelques masculins ont un nominatif en **-er**. Certains gardent le *e* dans toute la déclinaison : *puer, pueri* (l'enfant), accusatif *puerum*. D'autres le perdent : *ager, agri* (le champ), accusatif *agrum*. C'est le **génitif** du dictionnaire qui te dit lequel des deux cas s'applique.
 
+## 5. Mélanger les deux premières déclinaisons
+
+Dans un texte, les noms de la 1re et de la 2e déclinaison se mélangent. La méthode reste la même : repérer le verbe, chercher le sujet au nominatif, puis analyser chaque nom à partir de sa terminaison et de sa déclinaison.
+
+Quelques terminaisons se ressemblent d'une déclinaison à l'autre, et c'est là que les erreurs arrivent :
+
+- *-um* : accusatif singulier masculin (*dominum*) ou nominatif-accusatif singulier neutre (*templum*), mais génitif pluriel à la 1re déclinaison n'existe pas sous cette forme (*rosarum*).
+- *-is* : datif et ablatif pluriels dans les deux déclinaisons (*rosis*, *dominis*).
+- *-i* : génitif singulier ou nominatif pluriel à la 2e (*domini*).
+- *-a* : nominatif singulier à la 1re (*rosa*), mais nominatif-accusatif pluriel au neutre de la 2e (*templa*).
+
+La parade est simple : **apprendre chaque nom avec son génitif** (*dominus, i* ; *templum, i* ; *rosa, ae*). Le génitif indique la déclinaison, le nominatif indique le genre pour les neutres. Avec ces deux formes, aucune terminaison ne reste ambiguë très longtemps.
+
 ## Exemple guidé
 
 Traduire : *Domini templa deorum vident.* (deus, i : le dieu ; vident : voient)

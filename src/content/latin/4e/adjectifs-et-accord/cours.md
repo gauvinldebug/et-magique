@@ -75,6 +75,19 @@ En latin, un adjectif peut être employé sans nom, comme un nom :
 - **Au masculin pluriel**, il désigne des personnes : *boni*, « les gens de bien » ; *Romani*, « les Romains ».
 - **Au neutre pluriel**, il désigne des choses : *bona*, « les biens » ; *multa*, « beaucoup de choses ».
 
+## 5. Les adjectifs possessifs et les adjectifs numéraux
+
+Les **adjectifs possessifs** se déclinent comme *bonus, a, um* ou comme *pulcher, chra, chrum* :
+
+- *meus, a, um* (mon), *tuus, a, um* (ton), *suus, a, um* (son, réfléchi) ;
+- *noster, tra, trum* (notre), *vester, tra, trum* (votre).
+
+Ils s'accordent avec l'objet possédé, pas avec le possesseur : *mater mea*, « ma mère » ; *patrem meum*, « mon père » (accusatif). Le vocatif de *meus* est irrégulier : *mi fili !*, « mon fils ! ».
+
+Les **adjectifs numéraux** : *unus, a, um* (un), *duo, duae, duo* (deux), *tres, tria* (trois) se déclinent. De *quattuor* (quatre) à *centum* (cent), ils sont invariables : *quinque* (5), *sex* (6), *septem* (7), *octo* (8), *novem* (9), *decem* (10). Les mois de septembre à décembre en gardent la trace : ils étaient le 7e, 8e, 9e et 10e mois de l'ancien calendrier romain, qui commençait en mars.
+
+Les **ordinaux** se déclinent comme *bonus* : *primus* (premier), *secundus* (deuxième), *tertius* (troisième), *decimus* (dixième).
+
 ## Exemple guidé
 
 Traduire : *Magnam Romani urbem fortibus militibus defenderunt.*

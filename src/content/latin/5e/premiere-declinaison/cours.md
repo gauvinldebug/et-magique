@@ -77,6 +77,19 @@ Avec l'ablatif : *in silva* (dans la forêt), *cum puella* (avec la jeune fille)
 
 Avec l'accusatif : *in silvam* (dans la forêt, avec mouvement : on y entre), *ad insulam* (vers l'île).
 
+## 5. Les fonctions de chaque cas
+
+Connaître le tableau ne suffit pas : il faut savoir à quoi sert chaque cas dans la phrase.
+
+- **Nominatif** : sujet du verbe ou attribut du sujet. *Puella cantat* : « la jeune fille chante ».
+- **Vocatif** : on interpelle quelqu'un. *Puella, veni !* : « jeune fille, viens ! ». À la 1re déclinaison, il a la même forme que le nominatif.
+- **Accusatif** : complément d'objet direct, ou après certaines prépositions de mouvement (*in*, *ad*). *Puella rosam amat* : « la jeune fille aime la rose ».
+- **Génitif** : complément du nom. *Rosa puellae* : « la rose de la jeune fille ».
+- **Datif** : complément d'attribution, à qui l'on donne ou dit. *Puellae rosam do* : « je donne une rose à la jeune fille ».
+- **Ablatif** : complément circonstanciel (moyen, lieu, manière), souvent après *in*, *cum*, *ex*, *a*. *In silva* : « dans la forêt ».
+
+Une même terminaison peut correspondre à plusieurs cas : *-ae* peut être un génitif singulier, un datif singulier ou un nominatif pluriel. Le verbe et le sens de la phrase permettent de choisir. Si le verbe est au pluriel et qu'aucun autre sujet n'apparaît, *puellae* est probablement le sujet.
+
 ## Exemple guidé
 
 Traduire : *Nautae puellis rosas dant.* (dant : donnent)

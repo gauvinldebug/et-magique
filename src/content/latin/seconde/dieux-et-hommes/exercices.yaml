@@ -35,3 +35,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La pietas romaine consiste à accomplir exactement les rites et ses devoirs envers les dieux, la patrie et la famille.</mark>
+- titre: Les prêtres
+  difficulte: 1
+  type: application
+  enonce: |
+    Associe chaque prêtre à son rôle : augure, haruspice, vestale, grand pontife.
+  indice: Oiseaux, entrailles, feu, calendrier.
+  etapes:
+  - type: methode
+    titre: Rôles
+    texte: 'Augure : le vol des oiseaux. Haruspice : les entrailles. Vestale : le feu de Vesta. Grand pontife : le culte et le calendrier.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre fonctions religieuses distinctes.</mark>
+- titre: Les Saturnales
+  difficulte: 2
+  type: application
+  enonce: |
+    Décris les Saturnales et ce qu'elles ont de surprenant.
+  indice: Décembre, cadeaux.
+  etapes:
+  - type: methode
+    titre: Description
+    texte: 'Fête de Saturne en décembre : banquets, cadeaux, jeux.'
+  - type: methode
+    titre: Surprise
+    texte: 'Les rôles s''inversent : les esclaves peuvent parler librement et sont parfois servis par leurs maîtres.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une fête de décembre où l'ordre social est renversé quelques jours.</mark>

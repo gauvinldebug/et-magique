@@ -35,3 +35,29 @@ exercices:
   - type: conc
     titre: Traduction
     texte: <mark>Les jeunes filles ont de belles roses.</mark>
+- titre: Accorder le possessif
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduis : « Je vois ta maison et nos amis. » (video : je vois ; domus, us, f. : la maison ; amicus, i : l'ami)
+  indice: Accord avec le nom, à l'accusatif.
+  etapes:
+  - type: methode
+    titre: Accord
+    texte: Domum tuam (accusatif féminin singulier) ; amicos nostros (accusatif masculin pluriel).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Video domum tuam et amicos nostros.</mark>
+- titre: Les mois
+  difficulte: 1
+  type: application
+  enonce: |
+    Pourquoi « octobre » est-il le dixième mois alors qu'il vient de *octo*, « huit » ?
+  indice: Le calendrier commençait en mars.
+  etapes:
+  - type: methode
+    titre: Explication
+    texte: 'L''ancien calendrier romain commençait en mars : octobre était le 8e mois. Le début de l''année a été déplacé en janvier, et le nom est resté.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le nom date d'un calendrier qui commençait en mars.</mark>

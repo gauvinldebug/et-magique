@@ -35,3 +35,38 @@ exercices:
   - type: conc
     titre: Traduction
     texte: <mark>Pendant que les Romains dormaient, les Gaulois escaladèrent le Capitole.</mark>
+- titre: Retrouver l'énoncé
+  difficulte: 2
+  type: application
+  enonce: |
+    À partir des formes *dixerunt*, *fecit* et *cucurrimus*, retrouve la 1re personne du présent et traduis.
+  indice: Cherche le radical du parfait.
+  etapes:
+  - type: methode
+    titre: Dixerunt
+    texte: 'Radical dix- : dico, dire. « Ils ont dit. »'
+  - type: methode
+    titre: Fecit
+    texte: 'Radical fec- : facio, faire. « Il a fait. »'
+  - type: methode
+    titre: Cucurrimus
+    texte: 'Radical cucurr- : curro, courir. « Nous avons couru. »'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Dico, facio, curro.</mark>
+- titre: Venit ou venit ?
+  difficulte: 3
+  type: piege
+  enonce: |
+    *Venit* peut être un présent ou un parfait. Comment le savoir ?
+  indice: La voyelle e.
+  etapes:
+  - type: methode
+    titre: Différence
+    texte: Au présent, le e est bref (venit) ; au parfait, il est long (vēnit). À l'écrit, sans les quantités, seul le contexte tranche.
+  - type: methode
+    titre: Indice
+    texte: Si les autres verbes du récit sont au parfait, venit l'est probablement aussi.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le contexte et la concordance avec les autres verbes permettent de trancher.</mark>

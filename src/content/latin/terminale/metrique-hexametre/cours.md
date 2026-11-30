@@ -83,6 +83,17 @@ La **césure** principale tombe le plus souvent après la première syllabe du t
 
 Le **distique élégiaque** associe un hexamètre et un **pentamètre**. Le pentamètre est fait de deux moitiés de deux pieds et demi chacune, séparées par une coupe fixe. C'est le vers de la poésie amoureuse (Catulle, Ovide, Properce) et de l'épigramme. Le célèbre *Odi et amo* de Catulle est un distique.
 
+## 5. Les effets de la métrique
+
+La métrique n'est pas seulement une technique : elle produit du sens.
+
+- **Rythme et sens** : une suite de dactyles (longue + deux brèves) rend le vers rapide, une suite de spondées (deux longues) le rend lent et lourd. Virgile décrit le galop des chevaux par des dactyles : *quadrupedante putrem sonitu quatit ungula campum*, « le sabot frappe d'un bruit de galop la plaine poudreuse ». À l'inverse, les spondées accompagnent l'effort, la douleur ou la majesté.
+- **La coupe** : une pause à l'intérieur du vers, le plus souvent après la première syllabe du troisième pied (coupe penthémimère). Elle met en relief le mot qui la précède ou la suit.
+- **Le rejet** : un mot important est repoussé au début du vers suivant, ce qui le met en valeur.
+- **Les sonorités** : l'allitération (répétition de consonnes) et l'assonance (de voyelles) imitent les sons. Dans le vers de Virgile ci-dessus, les sons *qu*, *t* et *p* font entendre les sabots.
+
+Pour un commentaire, on part toujours d'une scansion juste, puis on se demande ce que le rythme ajoute au sens. Une remarque métrique n'a d'intérêt que si elle éclaire le texte.
+
 ## Exemple guidé
 
 Scander : *Odi et amo. Quare id faciam, fortasse requiris.* (hexamètre)

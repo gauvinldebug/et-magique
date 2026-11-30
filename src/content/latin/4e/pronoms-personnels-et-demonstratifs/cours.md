@@ -84,6 +84,24 @@ Au pluriel : *ei (ii), eae, ea* ; *eos, eas, ea* ; *eorum, earum, eorum* ; *eis 
 
 Ces trois mots ont un génitif singulier en **-ius** (*huius*, *illius*, *ipsius*) et un datif en **-i** (*huic*, *illi*, *ipsi*).
 
+## 5. Ipse et idem
+
+Deux autres pronoms-adjectifs sont fréquents :
+
+- *ipse, ipsa, ipsum* : « lui-même, en personne ». Il insiste. *Caesar ipse venit* : « César en personne vient ». Il se décline comme *ille* (génitif *ipsius*, datif *ipsi*), sauf au neutre singulier *ipsum*.
+- *idem, eadem, idem* : « le même ». Il est formé sur *is, ea, id* avec la particule *-dem* : *eundem*, *eiusdem*, *eidem*. *Eodem die* : « le même jour ».
+
+Il ne faut pas confondre *ipse* et le réfléchi *se*. *Se* renvoie au sujet de la phrase et marque une fonction (COD, COI) : *Marcus se laudat*, « Marcus se loue ». *Ipse* insiste sur une personne, quelle que soit sa fonction : *Marcus ipse laudat*, « Marcus lui-même loue ».
+
+**Récapitulatif des démonstratifs :**
+
+| Pronom | Sens | Proche de |
+|---|---|---|
+| *hic, haec, hoc* | celui-ci | celui qui parle |
+| *iste, ista, istud* | celui-là (souvent péjoratif) | celui à qui l'on parle |
+| *ille, illa, illud* | celui-là, le célèbre | éloigné |
+| *is, ea, id* | il, ce | reprise d'un nom déjà cité |
+
 ## Exemple guidé
 
 Traduire : *Caesar milites suos laudat ; ei eum amant.*

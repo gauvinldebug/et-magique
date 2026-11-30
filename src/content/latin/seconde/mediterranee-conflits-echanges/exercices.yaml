@@ -35,3 +35,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Rome a aussi adopté la culture grecque et des cultes orientaux (Isis, Mithra) : les échanges vont dans les deux sens.</mark>'
+- titre: Le parcours d'Hannibal
+  difficulte: 2
+  type: application
+  enonce: |
+    Résume en quatre étapes datées la campagne d'Hannibal en Italie.
+  indice: 218, 216, 202.
+  etapes:
+  - type: methode
+    titre: Étapes
+    texte: '218 : passage des Alpes. 217 : victoire du lac Trasimène. 216 : victoire de Cannes. 202 : défaite à Zama face à Scipion.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Des Alpes à Zama, une guerre de seize ans.</mark>
+- titre: Le portrait de l'ennemi
+  difficulte: 3
+  type: application
+  enonce: |
+    Pourquoi un historien romain a-t-il intérêt à présenter Hannibal comme un très grand général ?
+  indice: Gloire du vainqueur.
+  etapes:
+  - type: methode
+    titre: Idée
+    texte: Plus l'ennemi est redoutable, plus la victoire finale de Rome paraît glorieuse.
+  - type: methode
+    titre: Nuance
+    texte: Le portrait insiste aussi sur sa perfidie, pour justifier Rome.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La grandeur d'Hannibal sert la gloire de Rome.</mark>

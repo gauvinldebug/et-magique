@@ -68,6 +68,18 @@ Les Romains décrivent les peuples qu'ils rencontrent. **César**, dans la *Guer
 
 Ces textes mêlent observation, curiosité et préjugés. Ils servent aussi à justifier la conquête.
 
+## 5. Les géographes et les récits de voyage
+
+Les Romains voyagent pour la guerre, le commerce, l'administration ou les études, et certains auteurs décrivent le monde qu'ils découvrent.
+
+**César**, dans la *Guerre des Gaules*, ouvre son récit par une description célèbre : *Gallia est omnis divisa in partes tres*, « la Gaule, dans son ensemble, est divisée en trois parties ». Il décrit les peuples, leurs mœurs, leurs druides. Son regard n'est pas neutre : il justifie la conquête.
+
+**Tacite**, dans la *Germanie* (98), décrit les peuples au-delà du Rhin. Il loue leur simplicité et leur courage, pour mieux critiquer la corruption de Rome. Dans la *Vie d'Agricola*, il prête à un chef breton une phrase restée célèbre sur la conquête romaine : *ubi solitudinem faciunt, pacem appellant*, « là où ils font un désert, ils disent qu'ils ont fait la paix ».
+
+**Pomponius Mela** et **Pline l'Ancien** rédigent des géographies du monde connu, de l'Atlantique à l'Inde.
+
+Le voyage est aussi un thème moral. Sénèque critique ceux qui voyagent pour fuir leurs soucis : *animum debes mutare, non caelum*, « c'est d'âme que tu dois changer, non de ciel ». Le vrai voyage, pour lui, est intérieur.
+
 ## Exemple guidé
 
 Traduire et analyser : *Arma virumque cano.* (arma, orum : les armes, les combats ; vir, viri : l'homme, le héros ; cano, is, ere : chanter)

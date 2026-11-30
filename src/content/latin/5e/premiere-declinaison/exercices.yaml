@@ -41,3 +41,32 @@ exercices:
   - type: conc
     titre: Traduction
     texte: <mark>Dans la forêt, le paysan donne de l'eau à la jeune fille.</mark>
+- titre: Le piège de -ae
+  difficulte: 3
+  type: piege
+  enonce: |
+    Traduis : *Puellae aquam dant.* puis *Nautae puellae rosam dat.*
+  indice: Regarde la personne du verbe.
+  etapes:
+  - type: methode
+    titre: Phrase 1
+    texte: 'Dant est au pluriel : puellae est sujet, nominatif pluriel. « Les jeunes filles donnent de l''eau. »'
+  - type: methode
+    titre: Phrase 2
+    texte: 'Dat est au singulier : nautae et puellae ne peuvent pas être tous deux sujets. Le sens donne : « La jeune fille donne une rose au marin » ou « Le marin donne une rose à la jeune fille ». Seul le contexte tranche.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La terminaison -ae a trois valeurs possibles : le verbe et le contexte décident.</mark>'
+- titre: Construire une phrase
+  difficulte: 2
+  type: application
+  enonce: |
+    Écris en latin : « La reine donne une couronne au poète. » (regina, ae : la reine ; corona, ae : la couronne ; poeta, ae : le poète ; dat : donne)
+  indice: Sujet au nominatif, COD à l'accusatif, attribution au datif.
+  etapes:
+  - type: methode
+    titre: Cas
+    texte: Regina (nominatif), coronam (accusatif), poetae (datif).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Regina poetae coronam dat.</mark>

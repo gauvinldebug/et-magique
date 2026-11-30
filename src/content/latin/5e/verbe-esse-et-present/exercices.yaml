@@ -38,3 +38,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Laeti est l''attribut du sujet au nominatif : « Les paysans sont joyeux ».</mark>'
+- titre: Former l'impératif
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne l'impératif singulier et pluriel de *canto, as, are* (chanter) et *venio, is, ire* (venir).
+  indice: Radical + -a/-ate, -i/-ite.
+  etapes:
+  - type: methode
+    titre: Canto
+    texte: Canta ! Cantate !
+  - type: methode
+    titre: Venio
+    texte: Veni ! Venite !
+  - type: conc
+    titre: Réponse
+    texte: <mark>Canta, cantate ; veni, venite.</mark>
+- titre: Possum
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduis : *Pueri bene legere possunt, sed scribere non possunt.* (bene : bien ; scribo, is, ere : écrire)
+  indice: Possunt + infinitif.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Possunt : 3e personne du pluriel de possum. Legere et scribere : infinitifs.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les enfants peuvent bien lire, mais ils ne peuvent pas écrire.</mark>

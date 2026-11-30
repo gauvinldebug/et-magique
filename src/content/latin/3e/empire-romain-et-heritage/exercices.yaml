@@ -35,3 +35,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>César était dictateur à vie. Le premier empereur est Auguste, à partir de 27 av. J.-C.</mark>
+- titre: Les thermes
+  difficulte: 2
+  type: application
+  enonce: |
+    Décris le parcours d'un baigneur dans les thermes et explique pourquoi ils comptent dans la vie sociale.
+  indice: Trois salles.
+  etapes:
+  - type: methode
+    titre: Parcours
+    texte: Vestiaire, puis caldarium (chaud), tepidarium (tiède) et frigidarium (froid).
+  - type: methode
+    titre: Rôle social
+    texte: On y fait du sport, on discute, on traite des affaires.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un lieu d'hygiène et de sociabilité.</mark>
+- titre: Patrimoine romain en France
+  difficulte: 1
+  type: application
+  enonce: |
+    Cite trois monuments romains visibles en France et leur fonction.
+  indice: Nîmes, Orange, Gard.
+  etapes:
+  - type: methode
+    titre: Exemples
+    texte: 'Arènes de Nîmes : amphithéâtre. Théâtre d''Orange : spectacles. Pont du Gard : aqueduc.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Arènes de Nîmes, théâtre d'Orange, pont du Gard.</mark>

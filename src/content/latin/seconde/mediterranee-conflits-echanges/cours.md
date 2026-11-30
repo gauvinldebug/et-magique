@@ -67,6 +67,16 @@ Les dieux voyagent aussi : la déesse égyptienne **Isis** ou le dieu perse **Mi
 
 Sous l'Empire, la Méditerranée est entièrement romaine. Le grec reste la langue commune de l'Orient, le latin celle de l'Occident. Un marchand peut aller de Gadès (Cadix) à Alexandrie avec la même monnaie, sous les mêmes lois.
 
+## 5. Hannibal, l'ennemi admiré
+
+Le Carthaginois **Hannibal** (247-183 av. J.-C.) est l'adversaire le plus redouté de Rome. Pendant la deuxième guerre punique, il part d'Espagne en 218 avec une armée et des éléphants, traverse les Pyrénées puis les Alpes en plein automne, et débouche en Italie.
+
+Il écrase les Romains à plusieurs reprises : au lac Trasimène (217), puis à **Cannes** en 216, où une armée romaine bien plus nombreuse est encerclée et anéantie. Cannes reste un modèle étudié dans les écoles militaires.
+
+Pourtant, Hannibal ne prend pas Rome. Ses alliés italiens sont moins nombreux que prévu, et Carthage lui envoie peu de renforts. Rome refuse de négocier, lève de nouvelles armées et applique la tactique d'usure de **Fabius Cunctator** (« le temporisateur »). Puis **Scipion** porte la guerre en Afrique et bat Hannibal à **Zama** en 202.
+
+Les historiens romains, comme Tite-Live, peignent Hannibal à la fois comme un ennemi cruel et perfide et comme un chef d'une endurance et d'une habileté exceptionnelles. Le portrait de l'ennemi sert aussi à grandir le vainqueur : avoir battu un tel adversaire fait la gloire de Rome. L'expression *Hannibal ad portas !* (« Hannibal est aux portes ! ») est restée pour dire un danger imminent.
+
 ## Exemple guidé
 
 Traduire et expliquer : *Graecia capta ferum victorem cepit.* (ferus, a, um : sauvage ; victor, oris : le vainqueur)

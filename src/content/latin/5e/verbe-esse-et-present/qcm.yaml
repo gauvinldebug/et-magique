@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Infinitif en -ire.
   revoir: cours
+- question: '*Noli clamare !* signifie :'
+  choix:
+  - Je ne crie pas.
+  - Ne crie pas !
+  - Crie !
+  - Il ne crie pas.
+  bonne: 1
+  explication: Noli + infinitif exprime la défense.
+  revoir: cours

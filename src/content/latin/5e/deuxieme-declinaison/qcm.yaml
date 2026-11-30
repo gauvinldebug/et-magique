@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Il perd le e.
   revoir: cours
+- question: 'Templa est :'
+  choix:
+  - un génitif singulier
+  - un ablatif singulier
+  - un nominatif ou accusatif pluriel neutre
+  - un nominatif singulier féminin
+  bonne: 2
+  explication: Les neutres pluriels se terminent par -a.
+  revoir: cours

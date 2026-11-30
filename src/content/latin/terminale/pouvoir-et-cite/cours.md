@@ -65,6 +65,20 @@ Le philosophe stoïcien **Sénèque** est le précepteur du jeune **Néron**. Ve
 
 Tous deux écrivent sous **Trajan** ou **Hadrien**, des empereurs qui se présentent comme meilleurs que leurs prédécesseurs. Leur noirceur envers Néron ou Domitien sert aussi à faire l'éloge du présent.
 
+## 5. Le vocabulaire politique romain
+
+Pour lire les textes sur le pouvoir, il faut maîtriser quelques mots dont le sens diffère du français :
+
+- *res publica* : l'État, la chose publique, quel que soit le régime. Auguste prétend avoir « rendu la *res publica* au Sénat et au peuple ».
+- *imperium* : le pouvoir de commandement militaire et judiciaire des magistrats supérieurs. Il donne le mot « empire », mais il existe déjà sous la République.
+- *auctoritas* : l'autorité morale, le prestige personnel. Auguste dit avoir dépassé tout le monde en *auctoritas*, mais pas en pouvoir légal (*potestas*).
+- *potestas* : le pouvoir légal d'un magistrat.
+- *princeps* : « le premier » des citoyens, titre modeste choisi par Auguste pour éviter celui de roi (*rex*), odieux aux Romains depuis Tarquin.
+- *libertas* : la liberté du citoyen, souvent opposée à la tyrannie (*dominatio*, *regnum*).
+- *clementia* : la clémence, vertu du chef qui pardonne. Elle suppose qu'il a le pouvoir de punir.
+
+Ces mots sont des armes politiques. Cicéron accuse Catilina de vouloir le *regnum* ; Auguste se présente comme le restaurateur de la *res publica* ; Tacite montre que la *libertas* a disparu sous les empereurs.
+
 ## Exemple guidé
 
 Traduire et commenter : *Quo usque tandem abutere, Catilina, patientia nostra ?* (quo usque : jusqu'où, jusqu'à quand ; tandem : enfin ; abutor + ablatif : abuser de)

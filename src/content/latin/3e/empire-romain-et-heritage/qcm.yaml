@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Augustus.
   revoir: cours
+- question: 'Le *frigidarium* est :'
+  choix:
+  - une salle du Sénat
+  - la salle froide des thermes
+  - la cuisine d'une maison
+  - un entrepôt de blé
+  bonne: 1
+  explication: 'Frigidus : froid.'
+  revoir: cours

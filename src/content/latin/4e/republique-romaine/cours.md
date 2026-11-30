@@ -68,6 +68,20 @@ Les citoyens se réunissent dans des assemblées, les **comices**, pour élire l
 
 Au début de la République, seuls les **patriciens**, membres des vieilles familles, peuvent être magistrats. Les **plébéiens**, la majorité des citoyens, luttent pendant près de deux siècles pour obtenir l'égalité. Ils obtiennent des **tribuns de la plèbe**, inviolables, qui peuvent s'opposer à une décision d'un magistrat en disant *veto*, « je m'oppose ». Ils obtiennent aussi des lois écrites, la **loi des Douze Tables**, vers le milieu du Ve siècle av. J.-C., puis l'accès au consulat au IVe siècle av. J.-C.
 
+## 5. Les magistratures en détail
+
+Chaque magistrature du *cursus honorum* a un rôle précis :
+
+- **Questeur** : gère le trésor public et les finances des armées. C'est la première étape, vers 30 ans.
+- **Édile** : s'occupe de la ville (marchés, rues, approvisionnement en blé) et organise les jeux. Cette fonction permet de se faire connaître du peuple.
+- **Préteur** : rend la justice. Après son année, il peut gouverner une province comme propréteur.
+- **Consul** : deux consuls dirigent l'État et commandent les armées. Chacun peut s'opposer à la décision de l'autre.
+- **Censeur** : élu tous les cinq ans pour dix-huit mois, il recense les citoyens et leurs biens, et dresse la liste des sénateurs.
+
+Trois principes limitent le pouvoir : l'**annualité** (un an seulement), la **collégialité** (au moins deux magistrats par fonction) et l'**intervalle** obligatoire avant de redevenir consul.
+
+Les magistratures ne sont pas payées. Seuls les riches peuvent les occuper, et les campagnes électorales coûtent cher. Le système est donc moins démocratique qu'il n'y paraît : l'élite contrôle les postes, même si le peuple vote.
+
 ## Exemple guidé
 
 Question : comment la République empêche-t-elle un homme de devenir roi ?

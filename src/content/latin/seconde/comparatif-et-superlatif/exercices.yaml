@@ -35,3 +35,32 @@ exercices:
   - type: conc
     titre: Traduction
     texte: <mark>« César était un chef très courageux. »</mark>
+- titre: Former l'adverbe
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne l'adverbe, son comparatif et son superlatif pour *acer, acris, acre* (vif) et *liber, era, erum* (libre).
+  indice: -iter ou -e.
+  etapes:
+  - type: methode
+    titre: Acer
+    texte: Acriter, acrius, acerrime.
+  - type: methode
+    titre: Liber
+    texte: Libere, liberius, liberrime.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Acriter, acrius, acerrime ; libere, liberius, liberrime.</mark>
+- titre: Quam + superlatif
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduis : *Milites quam fortissime pugnaverunt.*
+  indice: Quam + superlatif.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Fortissime : superlatif de l''adverbe. Quam : « le plus possible ».'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les soldats combattirent le plus courageusement possible.</mark>

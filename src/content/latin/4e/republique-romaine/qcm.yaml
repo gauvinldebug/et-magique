@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Nommés à vie.
   revoir: cours
+- question: 'La magistrature chargée du recensement est :'
+  choix:
+  - la questure
+  - l'édilité
+  - la préture
+  - la censure
+  bonne: 3
+  explication: Les censeurs dressent aussi la liste du Sénat.
+  revoir: cours

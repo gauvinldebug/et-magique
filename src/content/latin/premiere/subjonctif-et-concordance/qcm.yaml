@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Que dois-je faire ?
   revoir: cours
+- question: '*Quod* + subjonctif exprime :'
+  choix:
+  - une cause certaine pour l'auteur
+  - un but
+  - une condition
+  - une cause présentée comme l'avis de quelqu'un
+  bonne: 3
+  explication: Le subjonctif marque un point de vue rapporté.
+  revoir: cours

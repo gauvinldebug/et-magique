@@ -35,3 +35,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le vote se fait par groupes où les riches dominent, et seuls les riches exercent les magistratures. C'est une république aristocratique.</mark>
+- titre: Quelle magistrature ?
+  difficulte: 1
+  type: application
+  enonce: |
+    Qui fait quoi : organiser les jeux, rendre la justice, recenser les citoyens, gérer le trésor ?
+  indice: Quatre magistratures.
+  etapes:
+  - type: methode
+    titre: Réponse
+    texte: 'Jeux : édile. Justice : préteur. Recensement : censeur. Trésor : questeur.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Édile, préteur, censeur, questeur.</mark>
+- titre: Limiter le pouvoir
+  difficulte: 2
+  type: application
+  enonce: |
+    Explique comment les Romains ont cherché à empêcher le retour d'un roi.
+  indice: Trois principes.
+  etapes:
+  - type: methode
+    titre: Principes
+    texte: 'Annualité : un an de mandat. Collégialité : deux consuls qui peuvent se bloquer. Intervalle avant une réélection.'
+  - type: methode
+    titre: Exception
+    texte: En cas de crise grave, un dictateur est nommé, mais pour six mois au plus.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pouvoir court, partagé et contrôlé.</mark>

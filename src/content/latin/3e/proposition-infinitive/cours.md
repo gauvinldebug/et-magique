@@ -78,6 +78,16 @@ Quand le sujet de l'infinitive est le même que celui du verbe introducteur, on 
 3. Écrire « que » en français.
 4. Transformer l'accusatif en **sujet** et l'infinitif en **verbe conjugué**, au temps qui convient selon la concordance française.
 
+## 5. L'infinitive après les verbes de volonté et les expressions impersonnelles
+
+L'infinitive ne suit pas seulement les verbes « dire » et « penser ». On la trouve aussi :
+
+- après les **verbes de volonté** : *volo* (je veux), *nolo* (je ne veux pas), *iubeo* (j'ordonne), *veto* (j'interdis), *patior* (je permets). *Iubeo te venire* : « je t'ordonne de venir ». Ici, le français traduit souvent par « de » + infinitif ou « que » + subjonctif ;
+- après les **verbes de sentiment** : *gaudeo* (je me réjouis), *doleo* (je souffre). *Gaudeo te valere* : « je me réjouis que tu ailles bien » ;
+- après les **expressions impersonnelles** : *necesse est* (il est nécessaire), *constat* (il est établi), *apparet* (il est clair), *oportet* (il faut). *Constat Romanos fortes fuisse* : « il est établi que les Romains furent courageux ».
+
+Dans ces cas, le français ne met pas toujours « que » + indicatif. Il faut adapter : verbe de volonté + subjonctif ou infinitif, verbe de sentiment + subjonctif. La structure latine reste pourtant la même : sujet à l'accusatif, verbe à l'infinitif.
+
 ## Exemple guidé
 
 Traduire : *Nuntius narravit hostes urbem cepisse.* (nuntius, i : le messager ; narro, as, are : raconter)

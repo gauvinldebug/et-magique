@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Subjonctif présent.
   revoir: cours
+- question: '*Quasi* + subjonctif signifie :'
+  choix:
+  - comme si
+  - parce que
+  - bien que
+  - afin que
+  bonne: 0
+  explication: Comparaison imaginaire.
+  revoir: cours

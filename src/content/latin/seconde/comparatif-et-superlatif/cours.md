@@ -86,6 +86,24 @@ Le superlatif **relatif** est suivi d'un génitif ou de *ex* + ablatif : *altiss
 
 Ces formes ont laissé de nombreux mots en français : « optimiste », « pessimiste », « majeur », « mineur », « maximum », « minimum », « pluriel ».
 
+## 5. Les adverbes et leurs degrés
+
+L'adverbe se forme sur l'adjectif :
+
+- adjectifs de la 1re classe : radical + **-e**. *Liber* (libre) → *libere* (librement) ; *altus* → *alte* ;
+- adjectifs de la 2e classe : radical + **-iter**. *Fortis* → *fortiter* (courageusement) ; *celer* → *celeriter* (rapidement) ; *prudens* → *prudenter*.
+
+L'adverbe a lui aussi des degrés :
+
+- **comparatif** : la forme neutre du comparatif de l'adjectif, en *-ius*. *Fortius* : « plus courageusement » ;
+- **superlatif** : radical du superlatif + **-e**. *Fortissime* : « très courageusement ».
+
+Quelques adverbes irréguliers sont très fréquents : *bene, melius, optime* (bien, mieux, très bien) ; *male, peius, pessime* (mal, plus mal, très mal) ; *multum, plus, plurimum* (beaucoup, plus, le plus) ; *magis* (davantage) et *maxime* (surtout).
+
+Attention à *-ius* : *fortius* peut être un comparatif neutre de l'adjectif (« plus courageux ») ou un adverbe (« plus courageusement »). On regarde s'il s'accorde avec un nom neutre ou s'il porte sur un verbe.
+
+Enfin, *quam* + superlatif signifie « le plus possible » : *quam celerrime*, « le plus vite possible ».
+
 ## Exemple guidé
 
 Traduire : *Nulla urbs pulchrior est Roma ; Roma est urbium maxima.* (nullus, a, um : aucun)

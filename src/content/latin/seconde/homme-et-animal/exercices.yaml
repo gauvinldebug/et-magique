@@ -35,3 +35,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>C'est son neveu, Pline le Jeune, qui raconte dans une lettre la mort de son oncle lors de l'éruption de 79.</mark>
+- titre: Animaux et dieux
+  difficulte: 1
+  type: application
+  enonce: |
+    Associe : aigle, chouette, loup, et Mars, Minerve, Jupiter.
+  indice: Rome, la sagesse, le ciel.
+  etapes:
+  - type: methode
+    titre: Réponse
+    texte: 'Aigle : Jupiter. Chouette : Minerve. Loup : Mars (la louve de Romulus et Rémus, fils de Mars).'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Aigle-Jupiter, chouette-Minerve, loup-Mars.</mark>
+- titre: Les éléphants de Pompée
+  difficulte: 3
+  type: application
+  enonce: |
+    Pourquoi l'épisode des éléphants de 55 av. J.-C. rapporté par Cicéron est-il intéressant pour notre réflexion sur l'homme et l'animal ?
+  indice: Pitié de la foule.
+  etapes:
+  - type: methode
+    titre: Faits
+    texte: La foule, venue pour le spectacle, est émue par la souffrance des animaux.
+  - type: methode
+    titre: Enjeu
+    texte: Le texte montre une sensibilité à la souffrance animale et interroge la frontière entre l'homme et la bête.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il montre que la cruauté du spectacle a pu choquer les Romains eux-mêmes.</mark>

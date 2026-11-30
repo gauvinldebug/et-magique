@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Dans l'atrium.
   revoir: cours
+- question: 'Dans *Marcus Tullius Cicero*, le *cognomen* est :'
+  choix:
+  - Cicero
+  - Marcus
+  - Tullius
+  - Tullia
+  bonne: 0
+  explication: Le surnom, transmis dans la branche familiale.
+  revoir: cours

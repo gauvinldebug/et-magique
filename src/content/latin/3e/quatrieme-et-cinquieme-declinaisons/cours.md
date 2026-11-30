@@ -82,6 +82,22 @@ On s'aide du verbe, qui indique si le sujet est singulier ou pluriel, et du sens
 - *domum* : à la maison (avec mouvement, on y rentre) ;
 - *domo* : de la maison (on en sort).
 
+## 5. Les mots les plus fréquents et leurs expressions
+
+Ces deux déclinaisons contiennent peu de noms, mais certains sont très fréquents dans les textes :
+
+- 4e déclinaison : *exercitus* (l'armée), *senatus* (le Sénat), *manus* (la main, et aussi la troupe), *impetus* (l'attaque), *metus* (la crainte), *portus* (le port), *domus* (la maison), et le neutre *cornu* (la corne, l'aile d'une armée) ;
+- 5e déclinaison : *res* (la chose), *dies* (le jour), *spes* (l'espoir), *fides* (la confiance, la parole donnée), *acies* (la ligne de bataille), *facies* (le visage).
+
+*Res* est le mot latin le plus souple. Son sens dépend des mots qui l'accompagnent :
+
+- *res publica* : l'État ; *res militaris* : l'art militaire ;
+- *res gestae* : les exploits, les actions accomplies ;
+- *res adversae* : le malheur ; *res secundae* : le succès ;
+- *res novae* : la révolution (littéralement « les choses nouvelles »).
+
+Une bonne traduction ne garde donc jamais « chose » mécaniquement : elle cherche le mot français précis.
+
 ## Exemple guidé
 
 Traduire : *Exercitus Romanus multos dies in portu manebat.* (maneo, es, ere : rester)

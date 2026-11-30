@@ -41,3 +41,32 @@ exercices:
   - type: conc
     titre: Traduction
     texte: <mark>Les enfants donnent des cadeaux à leurs amis.</mark>
+- titre: Rosa ou templa ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    Analyse *templa* et *via* puis traduis : *Templa deorum in via sunt.* (templum, i : le temple ; deus, i : le dieu ; via, ae : la route)
+  indice: Templa est un neutre pluriel.
+  etapes:
+  - type: methode
+    titre: Templa
+    texte: 'Nominatif pluriel neutre de templum : sujet de sunt.'
+  - type: methode
+    titre: Via
+    texte: 'Ablatif singulier après in, sans mouvement : « sur la route ».'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les temples des dieux sont sur la route.</mark>
+- titre: Traduire une phrase mixte
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduis : *Dominus servis cibum et aquam dat.* (servus, i : l'esclave ; cibus, i : la nourriture)
+  indice: 'Servis : datif pluriel.'
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Dominus : sujet. Servis : datif pluriel. Cibum et aquam : COD.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le maître donne de la nourriture et de l'eau aux esclaves.</mark>

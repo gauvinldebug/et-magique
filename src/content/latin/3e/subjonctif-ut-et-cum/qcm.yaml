@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Cum historique.
   revoir: cours
+- question: '*Ut* + indicatif signifie :'
+  choix:
+  - afin de ne pas
+  - comme, lorsque
+  - pour que
+  - si bien que
+  bonne: 1
+  explication: Ce n'est qu'avec le subjonctif que ut exprime le but ou la conséquence.
+  revoir: cours

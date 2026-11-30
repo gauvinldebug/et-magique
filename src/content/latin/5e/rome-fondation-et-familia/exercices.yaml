@@ -35,3 +35,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>C'est la date traditionnelle. L'archéologie montre un regroupement progressif de villages à partir du VIIIe siècle av. J.-C.</mark>
+- titre: Analyser un nom
+  difficulte: 2
+  type: application
+  enonce: |
+    Analyse le nom *Publius Cornelius Scipio* et donne le nom probable de sa fille.
+  indice: Praenomen, nomen, cognomen.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Publius : prénom. Cornelius : nom de la gens Cornelia. Scipio : surnom de la branche.'
+  - type: methode
+    titre: Fille
+    texte: Elle porte le nom de famille au féminin.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Sa fille s'appelle Cornelia.</mark>
+- titre: Le pater familias
+  difficulte: 2
+  type: application
+  enonce: |
+    Explique en deux phrases le pouvoir du pater familias.
+  indice: Patria potestas.
+  etapes:
+  - type: methode
+    titre: Pouvoir
+    texte: Il exerce la patria potestas sur sa femme (selon le mariage), ses enfants, ses petits-enfants et ses esclaves.
+  - type: methode
+    titre: Durée
+    texte: Ce pouvoir dure jusqu'à sa mort, même sur des fils adultes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il est le chef de la familia, avec un pouvoir juridique très étendu et à vie.</mark>

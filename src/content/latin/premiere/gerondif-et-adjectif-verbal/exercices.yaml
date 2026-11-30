@@ -35,3 +35,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>« Nous devons défendre la patrie. »</mark>
+- titre: Les quatre buts
+  difficulte: 3
+  type: methode
+  enonce: |
+    Traduis et identifie la construction : *Legati venerunt auxilium petitum.* puis *Legati venerunt auxilii petendi causa.*
+  indice: Supin, adjectif verbal + causa.
+  etapes:
+  - type: methode
+    titre: Phrase 1
+    texte: 'Petitum : supin en -um après un verbe de mouvement.'
+  - type: methode
+    titre: Phrase 2
+    texte: 'Auxilii petendi causa : génitif + adjectif verbal + causa.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Dans les deux cas : « Les ambassadeurs vinrent demander de l''aide. »</mark>'
+- titre: Mirabile dictu
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduis : *Res facilis dictu, difficilis factu.*
+  indice: Supin en -u.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Dictu et factu : supins en -u après des adjectifs.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une chose facile à dire, difficile à faire.</mark>

@@ -77,6 +77,14 @@ Dans la phrase *Puella rosam amat* (« la jeune fille aime la rose »), *puella*
 
 Le latin n'a pas non plus d'**article** : *puella* peut se traduire par « la jeune fille » ou « une jeune fille », selon le contexte.
 
+## 5. Le latin dans le français d'aujourd'hui
+
+Environ huit mots français sur dix viennent du latin, directement ou par l'ancien français. Certains sont passés par la bouche du peuple pendant des siècles et se sont transformés : *aqua* a donné « eau », *caballus* a donné « cheval ». D'autres ont été repris plus tard par des savants, presque sans changement : *aquarium*, « aquatique ». C'est pourquoi le français a souvent deux mots issus de la même racine latine, un mot populaire et un mot savant : « eau » et « aquatique », « œil » et « oculaire », « mère » et « maternel ».
+
+Le latin vit aussi dans des expressions utilisées telles quelles : *et cetera* (« et les autres choses »), *a priori*, *curriculum vitae* (« le parcours de la vie »), *alibi* (« ailleurs »), *ad hoc*. Les sciences continuent de l'utiliser pour nommer les espèces : *Homo sapiens*, « l'homme qui sait ».
+
+Connaître le latin aide donc à comprendre le sens des mots français, à les écrire correctement et à deviner des mots inconnus. C'est l'un des premiers bénéfices de l'option, bien avant de traduire des textes.
+
 ## Exemple guidé
 
 Traduire : *Agricola puellam videt.* (agricola : le paysan ; puella : la jeune fille ; videt : voit)

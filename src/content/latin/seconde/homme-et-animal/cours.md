@@ -66,6 +66,16 @@ La Fontaine reprendra cette fable au XVIIe siècle : « La raison du plus fort e
 
 Au IIe siècle ap. J.-C., **Apulée** écrit les *Métamorphoses*, aussi appelées *L'Âne d'or*. Le héros, **Lucius**, curieux de magie, se frotte d'un mauvais onguent et devient âne. Il garde son esprit d'homme, mais subit les coups et la misère des bêtes de somme. À la fin, la déesse Isis lui rend sa forme humaine. Le roman fait voir le monde d'en bas, du point de vue de l'animal maltraité.
 
+## 5. Les animaux dans le spectacle et la religion
+
+Les Romains ne se contentent pas d'observer les animaux : ils les utilisent dans les rites et les spectacles.
+
+Dans la **religion**, l'animal est la victime du sacrifice. On choisit l'espèce selon le dieu : un taureau blanc pour Jupiter, une truie pour Cérès. Les entrailles sont ensuite examinées pour connaître la volonté divine. Certains animaux sont associés à un dieu : l'aigle à Jupiter, la chouette à Minerve, le loup à Mars. Les poulets sacrés accompagnent les armées : s'ils mangent avec appétit, le présage est bon.
+
+Dans les **jeux de l'amphithéâtre**, les *venationes* (chasses) mettent en scène des fauves venus de tout l'Empire : lions, panthères, ours, éléphants. Lors de l'inauguration du Colisée en 80, des milliers d'animaux auraient été tués. Ces spectacles montrent la puissance de Rome, capable de faire venir les bêtes des confins du monde connu.
+
+Quelques voix critiquent ces massacres. Cicéron rapporte qu'en 55 av. J.-C., la foule fut prise de pitié devant des éléphants blessés qui semblaient supplier. Sénèque condamne la cruauté des spectacles, qui rend les spectateurs eux-mêmes plus cruels. Le rapport à l'animal pose déjà la question de ce qui fait l'humanité de l'homme.
+
 ## Exemple guidé
 
 Question : pourquoi Phèdre utilise-t-il des animaux plutôt que des hommes ?

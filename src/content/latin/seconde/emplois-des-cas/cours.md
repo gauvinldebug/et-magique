@@ -76,6 +76,25 @@ Le moyen s'exprime **sans préposition** avec une chose, l'accompagnement **avec
 - **Durée** : *tres annos*, pendant trois ans.
 - **Noms de villes** : pas de préposition. *Romam*, à Rome (on y va) ; *Roma*, de Rome (on en vient) ; *Romae*, à Rome (on y est), au **locatif**. On a de même *domi*, à la maison.
 
+## 5. Les compléments de lieu en détail
+
+Le latin distingue quatre questions de lieu, et chacune a sa construction :
+
+| Question | Cas | Exemple |
+|---|---|---|
+| *Ubi ?* (où l'on est) | *in* + ablatif | *in urbe*, « dans la ville » |
+| *Quo ?* (où l'on va) | *in, ad* + accusatif | *in urbem*, « vers la ville » |
+| *Unde ?* (d'où l'on vient) | *ex, ab, de* + ablatif | *ex urbe*, « de la ville » |
+| *Qua ?* (par où l'on passe) | ablatif ou *per* + accusatif | *per agros*, « à travers les champs » |
+
+Les **noms de villes** et de petites îles s'emploient **sans préposition** :
+
+- *Romam ire* : aller à Rome (accusatif) ;
+- *Roma venire* : venir de Rome (ablatif) ;
+- *Romae esse* : être à Rome (**locatif**, cas ancien qui a la forme du génitif au singulier de la 1re et 2e déclinaisons, et de l'ablatif sinon : *Carthagine*, « à Carthage »).
+
+Les mots *domus* (maison) et *rus* (campagne) suivent la même règle : *domum*, « à la maison » (mouvement) ; *domi*, « à la maison » (sans mouvement) ; *rure* ou *ruri*, « à la campagne ».
+
 ## Exemple guidé
 
 Traduire : *Prima luce Caesar magno cum exercitu Roma profectus est ; Galli metu fugerunt.* (proficiscor, profectus sum : partir)

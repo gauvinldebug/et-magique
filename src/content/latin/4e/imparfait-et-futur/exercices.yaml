@@ -38,3 +38,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Mittam, mittes, mittet, mittemus, mittetis, mittent.</mark>
+- titre: Esse au futur
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduis : *Cras in urbe erimus, sed Marcus aberit.* (cras : demain)
+  indice: 'Erimus, aberit : futur.'
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Erimus : futur d''esse, 1re personne du pluriel. Aberit : futur d''absum, 3e personne du singulier.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Demain, nous serons en ville, mais Marcus sera absent.</mark>
+- titre: Le futur après si
+  difficulte: 3
+  type: piege
+  enonce: |
+    Traduis : *Si legeris, intelleges.* Pourquoi la traduction française n'utilise-t-elle pas deux futurs ?
+  indice: Legeris est ici un futur antérieur ; intelleges, un futur.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Le latin marque l'avenir dans les deux propositions.
+  - type: methode
+    titre: Français
+    texte: Après « si », le français emploie le présent.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Si tu lis, tu comprendras.</mark>
