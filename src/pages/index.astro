@@ -6,6 +6,7 @@ import Base from '../layouts/Base.astro';
 import Recherche from '../components/Recherche.astro';
 import DerniereVideo from '../components/DerniereVideo.astro';
 import Reprendre from '../components/Reprendre.astro';
+import BacBlancAccueil from '../components/BacBlancAccueil.astro';
 import Histoire from '../components/Histoire.astro';
 import Reseaux from '../components/Reseaux.astro';
 import DosPoster from '../components/DosPoster.astro';
@@ -54,6 +55,8 @@ const qr = abonnement ? await QRCode.toString(abonnement, { type: 'svg', margin:
       </div>
     </div>
   </header>
+
+  <BacBlancAccueil />
 
   {principale.youtube && (
     <section class="nv-accueil" aria-labelledby="t-nv">
