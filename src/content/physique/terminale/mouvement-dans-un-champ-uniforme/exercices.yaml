@@ -85,7 +85,7 @@ exercices:
       - type: calcul
         titre: On impose le panier
         texte: |
-          $3{,}05 = -\dfrac{9{,}8 \times 36}{2 v_0^2 \cos^2 50°} + 6{,}0 \tan 50° + 2{,}0$. Or $6{,}0\tan 50° \approx 7{,}15$, donc $\dfrac{352,8}{2 v_0^2 \times 0{,}413} \approx 6{,}10$.
+          $3{,}05 = -\dfrac{9{,}8 \times 36}{2 v_0^2 \cos^2 50°} + 6{,}0 \tan 50° + 2{,}0$. Or $6{,}0\tan 50° \approx 7{,}15$, donc $\dfrac{352{,}8}{2 v_0^2 \times 0{,}413} \approx 6{,}10$.
       - type: calcul
         titre: On isole v0
         texte: $v_0^2 \approx \dfrac{352{,}8}{2 \times 0{,}413 \times 6{,}10} \approx 70$, donc $v_0 \approx 8{,}4\ \mathrm{m \cdot s^{-1}}$.

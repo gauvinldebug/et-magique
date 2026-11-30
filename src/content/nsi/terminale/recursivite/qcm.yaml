@@ -48,8 +48,8 @@ questions:
   choix:
   - 1 024 appels
   - 512 appels
-  - 11 appels
+  - 12 appels
   - 2 appels
   bonne: 2
-  explication: 'On divise n par 2 à chaque fois : 1024 = 2¹⁰.'
+  explication: "On divise n par 2 à chaque fois : 1024 = 2¹⁰, donc 11 appels de 1024 à 1, plus l'appel final avec n = 0."
   revoir: cours

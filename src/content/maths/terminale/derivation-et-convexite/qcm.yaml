@@ -40,7 +40,7 @@ questions:
     revoir: exercices
 
   - question: Laquelle de ces inégalités est vraie pour tout réel $\corange{x}$ ?
-    choix: ['$\mathrm{e}^{\corange{x}} \le \corange{x} + 1$', '$\mathrm{e}^{\corange{x}} \ge \corange{x} + 1$', '$\mathrm{e}^{\corange{x}} \ge \corange{x} + 2$', '$\mathrm{e}^{\corange{x}} \ge 2\corange{x}$ seulement pour $\corange{x} > 0$']
+    choix: ['$\mathrm{e}^{\corange{x}} \le \corange{x} + 1$', '$\mathrm{e}^{\corange{x}} \ge \corange{x} + 1$', '$\mathrm{e}^{\corange{x}} \ge \corange{x} + 2$', '$\mathrm{e}^{\corange{x}} \ge 2\corange{x} + 1$']
     bonne: 1
     explication: L'exponentielle est convexe, sa courbe est au-dessus de sa tangente en 0, la droite $y = \corange{x} + 1$.
     revoir: cours
