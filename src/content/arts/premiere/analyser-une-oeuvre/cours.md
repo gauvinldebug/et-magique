@@ -56,6 +56,21 @@ On dit ce qu'on voit, sans interpréter : ce qui est représenté (ou non, si l'
 
 On propose un **sens**, appuyé sur les observations. On replace l'œuvre dans son époque, dans le parcours de l'artiste, dans un mouvement. On peut la comparer à une autre œuvre qui traite le même sujet autrement.
 
+
+## 5. Les mots pour analyser
+
+Un vocabulaire précis permet de dire ce qu'on voit.
+
+| Pour parler de… | Quelques mots |
+|---|---|
+| la composition | lignes de force, plans, symétrie, diagonale, cadrage, hors-champ |
+| la couleur | aplat, camaïeu, contraste, couleurs chaudes et froides, saturée, sourde |
+| la lumière | clair-obscur, contre-jour, source, ombre portée |
+| la matière | touche, empâtement, glacis, texture, trace |
+| l'espace | perspective, profondeur, échelle, ronde-bosse, in situ |
+
+Chaque mot doit servir une idée : on ne cite pas un procédé sans dire son effet.
+
 ## Exemple guidé
 
 Analyser *Impression, soleil levant* de Claude Monet (1872).

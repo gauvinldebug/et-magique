@@ -54,6 +54,20 @@ On regarde un bâtiment **par un angle**. Les lignes d'une façade partent vers 
 
 Au début du XXe siècle, les **cubistes**, comme Picasso et Braque, abandonnent le point de vue unique : ils montrent un objet sous plusieurs angles à la fois. D'autres artistes, comme **M. C. Escher**, jouent avec la perspective pour créer des espaces impossibles.
 
+
+## 5. Construire pas à pas
+
+Pour dessiner une rue en perspective à un point de fuite :
+
+1. Trace la **ligne d'horizon**, à la hauteur de tes yeux.
+2. Place un **point de fuite** sur cette ligne.
+3. Dessine les éléments vus de face (façades, fenêtres) avec des lignes **horizontales et verticales**.
+4. Relie leurs coins au point de fuite : ce sont les **fuyantes**.
+5. Les éléments qui s'éloignent (trottoirs, toits) suivent les fuyantes et **rapetissent**.
+6. Efface les traits de construction.
+
+Si tu places l'horizon très bas, la scène est vue en **contre-plongée** ; très haut, en **plongée**.
+
 ## Exemple guidé
 
 Dessiner un couloir en perspective à un point.

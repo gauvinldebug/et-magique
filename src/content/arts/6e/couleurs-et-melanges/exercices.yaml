@@ -23,3 +23,42 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Les couleurs froides et foncées créent une ambiance inquiétante.</mark>
+- titre: Les couleurs secondaires
+  difficulte: 1
+  type: application
+  enonce: |
+    En peinture, quelles couleurs obtient-on en mélangeant : a) jaune et cyan ; b) magenta et jaune ; c) cyan et magenta ?
+  indice: Ce sont les trois couleurs secondaires.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) vert ; b) rouge-orangé ; c) bleu-violet.</mark>
+- titre: Éclaircir et assombrir
+  difficulte: 2
+  type: application
+  enonce: |
+    Tu as peint un ciel bleu trop foncé. Comment l'éclaircir ? Comment obtenir un bleu plus sombre pour le bas du tableau ?
+  indice: On ajoute du blanc ou du noir, ou la complémentaire.
+  etapes:
+  - type: calcul
+    titre: Éclaircir
+    texte: 'Ajouter du blanc, petit à petit : on obtient une teinte plus claire.'
+  - type: calcul
+    titre: Assombrir
+    texte: Ajouter un peu de noir, ou un peu d'orange (la complémentaire) pour un bleu plus sourd.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Du blanc pour éclaircir, du noir ou la complémentaire pour assombrir, toujours par petites quantités.</mark>
+- titre: Le bleu de Klein
+  difficulte: 2
+  type: application
+  enonce: |
+    Yves Klein a peint de nombreux tableaux d'un seul bleu intense, l'IKB. Pourquoi une œuvre d'une seule couleur peut-elle faire effet ?
+  indice: Pense à la sensation, pas au sujet.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Sans dessin ni sujet, le spectateur est face à la couleur seule : son intensité, sa profondeur, la matière du pigment.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La couleur devient le sujet de l''œuvre : elle agit directement sur la sensation.</mark>'

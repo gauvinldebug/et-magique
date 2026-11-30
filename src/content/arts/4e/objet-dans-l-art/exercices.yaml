@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Il demande ce qui fait une œuvre : le travail de la main ou le choix de l''artiste et le regard du public.</mark>'
+- titre: La vanité
+  difficulte: 2
+  type: application
+  enonce: |
+    Dans une nature morte du XVIIe siècle, on voit un crâne, une bougie éteinte et un sablier. Quel message portent ces objets ?
+  indice: Ils parlent du temps.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>C''est une vanité : elle rappelle que la vie est courte et que la mort attend chacun.</mark>'
+- titre: Représenter ou présenter
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelle différence entre peindre une chaise et exposer une vraie chaise dans un musée ?
+  indice: Image ou objet réel ?
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Peindre, c'est représenter l'objet ; l'exposer, c'est le présenter tel quel, ce qui change son statut et pose la question de ce qu'est une œuvre.</mark>
+- titre: L'accumulation
+  difficulte: 3
+  type: application
+  enonce: |
+    Arman remplit des boîtes transparentes de dizaines d'objets identiques (cafetières, montres). Que produit cette accumulation ?
+  indice: Un objet seul, puis cent.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Répété, l'objet perd sa fonction et devient une forme ; la masse évoque la consommation et le gaspillage.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'accumulation transforme l'objet banal en motif et en critique de la société de consommation.</mark>

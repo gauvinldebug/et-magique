@@ -23,3 +23,39 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le point de vue crée le rapport de force.</mark>
+- titre: Les mots de la BD
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : a) le cadre qui contient une image ; b) la forme qui contient les paroles ; c) l'espace blanc entre deux images ; d) une page entière.
+  indice: Case, bulle, gouttière, planche.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) case ; b) bulle (ou phylactère) ; c) gouttière ; d) planche.</mark>
+- titre: Raconter en trois images
+  difficulte: 2
+  type: methode
+  enonce: |
+    Raconte en trois cases « un chat qui attrape un poisson » en changeant de plan à chaque case. Quels plans choisir ?
+  indice: Montre le lieu, l'action, le détail.
+  etapes:
+  - type: calcul
+    titre: Exemple
+    texte: 'Case 1 : plan d''ensemble, le chat près de l''aquarium. Case 2 : plan moyen, il plonge la patte. Case 3 : gros plan sur sa gueule avec le poisson.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Changer de plan rythme le récit et guide l'attention.</mark>
+- titre: Une seule image qui raconte
+  difficulte: 3
+  type: bac
+  enonce: |
+    Comment une peinture, qui est une seule image, peut-elle raconter une histoire ?
+  indice: Pense à l'instant choisi et aux indices.
+  etapes:
+  - type: methode
+    titre: Moyens
+    texte: Le peintre choisit l'instant le plus fort, place des indices de ce qui s'est passé avant et de ce qui va suivre, et guide le regard par la composition.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'image fixe raconte en condensant le récit dans un instant chargé d'indices.</mark>

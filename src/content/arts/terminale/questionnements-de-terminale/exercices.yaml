@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Un urinoir devient œuvre parce qu'il est exposé et signé.</mark>
+- titre: Monstration
+  difficulte: 2
+  type: application
+  enonce: |
+    Donner deux exemples de choix de monstration qui changent la perception d'une œuvre.
+  indice: Comment et où on la montre.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'éclairage (pénombre ou lumière crue), le socle ou l'absence de socle, l'accrochage, la présentation en ligne plutôt qu'en salle.</mark>
+- titre: Matière et matérialité
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelle différence entre la matière d'une œuvre et sa matérialité ?
+  indice: L'une se nomme, l'autre se perçoit.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La matière est ce dont l'œuvre est faite (bronze, toile) ; la matérialité est la façon dont cette matière se donne à percevoir (poids, texture, traces).</mark>
+- titre: Le projet de l'œuvre
+  difficulte: 3
+  type: methode
+  enonce: |
+    Pourquoi les croquis et les maquettes d'un artiste intéressent-ils autant que l'œuvre finale ?
+  indice: Ils montrent un chemin.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Ils montrent les choix, les hésitations, les abandons : ils permettent de comprendre l''œuvre comme un projet.</mark>'

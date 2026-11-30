@@ -56,6 +56,16 @@ Une image numérique est une grille de **pixels**, chacun codé par des nombres.
 
 Des artistes jouent avec cette question : ils mettent en scène des photos qui ressemblent à des souvenirs, ou fabriquent des paysages impossibles. Les images générées par intelligence artificielle posent aujourd'hui la même question avec plus de force : il faut apprendre à **douter** d'une image et à chercher sa source.
 
+
+## 5. Cadrer et composer
+
+Le photographe compose son image en choisissant ce qu'il garde dans le **cadre**.
+
+- La **règle des tiers** : on partage l'image en trois, horizontalement et verticalement, et on place le sujet sur une ligne ou une intersection. C'est un repère, pas une obligation.
+- Les **lignes directrices** (une route, une rambarde) guident le regard vers le sujet.
+- Le **point de vue** (plongée, contre-plongée) change le sens de l'image.
+- L'**instant** : pour une scène en mouvement, le photographe attend le moment le plus expressif.
+
 ## Exemple guidé
 
 Une photo montre une plage vide et paisible. Que peut-on se demander ?

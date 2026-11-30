@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le tableau est l'empreinte d'une action.</mark>
+- titre: Lisse ou épais
+  difficulte: 1
+  type: application
+  enonce: |
+    Classer : a) une peinture aux couches fines et transparentes ; b) une peinture appliquée en couche épaisse au couteau.
+  indice: Le second laisse un relief.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) surface lisse, glacis ; b) empâtement, surface en relief.</mark>
+- titre: L'outrenoir de Soulages
+  difficulte: 3
+  type: application
+  enonce: |
+    Pierre Soulages peint des toiles entièrement noires, striées par l'outil. Pourquoi parle-t-il d'« outrenoir » ?
+  indice: Regarde ce que fait la lumière sur les reliefs.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Les stries accrochent et reflètent la lumière : le noir devient lumineux et change selon la place du spectateur.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Au-delà du noir, c'est la lumière reflétée par la matière qui fait l'œuvre.</mark>
+- titre: Faire sans pinceau
+  difficulte: 2
+  type: methode
+  enonce: |
+    Propose trois façons de peindre sans pinceau et décris la trace obtenue.
+  indice: Pense à des outils détournés.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une carte de plastique pour racler (aplats striés), une ficelle trempée (lignes souples), un vaporisateur (nuage de gouttelettes).</mark>

@@ -51,6 +51,17 @@ On organise l'image en **plans** successifs. Le premier plan accroche le regard,
 
 Tous les artistes ne cherchent pas l'illusion. Les enluminures du Moyen Âge, les estampes japonaises ou les œuvres de Matisse jouent avec des espaces **aplatis**. Représenter l'espace, c'est aussi faire un choix.
 
+
+## 4. D'autres façons de montrer l'espace
+
+La perspective n'est pas la seule solution, et beaucoup d'artistes ont fait d'autres choix.
+
+- Dans les **estampes japonaises**, comme *La Grande Vague de Kanagawa* d'Hokusai (vers 1830), la profondeur vient surtout des **différences d'échelle** et des **superpositions** : le mont Fuji, minuscule, paraît très loin derrière la vague.
+- Au Moyen Âge, on représente souvent les personnages importants **plus grands**, quelle que soit leur place : la taille dit l'importance, pas la distance.
+- **Paul Cézanne**, à la fin du XIXe siècle, montre parfois un même objet vu de plusieurs côtés à la fois.
+
+Représenter l'espace, c'est donc toujours faire un **choix**, selon ce qu'on veut montrer.
+
 ## Exemple guidé
 
 Dessiner une rue avec trois arbres identiques.
