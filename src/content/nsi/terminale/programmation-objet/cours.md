@@ -63,6 +63,50 @@ print(c.solde)   # 70
 
 L'**interface** d'une classe, c'est ce qu'on a le droit d'utiliser : ici `deposer` et `retirer`. L'**implémentation**, c'est la façon dont c'est codé à l'intérieur. En passant par les méthodes plutôt qu'en modifiant `c.solde` directement, on garde les règles (pas de retrait supérieur au solde) : c'est l'**encapsulation**.
 
+
+## Une méthode spéciale : l'affichage
+
+Python appelle automatiquement certaines méthodes au nom entouré de doubles tirets bas. `__str__` définit ce qu'affiche `print` :
+
+```python
+class Point:
+    def __init__(self, x, y):
+        self.x = x
+        self.y = y
+    def __str__(self):
+        return f"({self.x}, {self.y})"
+    def distance(self, autre):
+        return ((self.x - autre.x) ** 2 + (self.y - autre.y) ** 2) ** 0.5
+
+a = Point(0, 0)
+b = Point(3, 4)
+print(b)             # (3, 4)
+a.distance(b)        # 5.0
+```
+
+Une méthode peut prendre **un autre objet** en paramètre : ici `distance` compare le point `self` au point `autre`.
+
+## Des objets qui contiennent des objets
+
+Un attribut peut être un autre objet ou une liste d'objets :
+
+```python
+class Classe:
+    def __init__(self, nom):
+        self.nom = nom
+        self.eleves = []
+    def ajouter(self, eleve):
+        self.eleves.append(eleve)
+    def effectif(self):
+        return len(self.eleves)
+```
+
+Chaque objet `Classe` gère sa propre liste. C'est ce qui rend la programmation objet pratique pour modéliser un jeu, une bibliothèque ou un réseau : chaque élément du monde réel devient un objet avec ses données et ses actions.
+
+## Attention au partage
+
+`b = a` ne copie pas l'objet : `a` et `b` désignent **le même objet**. Modifier `b.x` modifie aussi `a.x`. Pour avoir deux objets distincts, il faut en créer un nouveau avec le constructeur.
+
 ## Exemple guidé
 
 Écrire une classe `Personnage` qui peut subir des dégâts et dire s'il est encore en vie.

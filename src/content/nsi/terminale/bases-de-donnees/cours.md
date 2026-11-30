@@ -58,6 +58,37 @@ Le système vérifie trois règles :
 Un **système de gestion de bases de données** (SQLite, PostgreSQL, MySQL) stocke les tables, fait respecter les contraintes, gère les accès simultanés de nombreux utilisateurs et répond aux requêtes, écrites en SQL.
 
 
+
+## Le schéma relationnel
+
+On décrit une base par son **schéma** : le nom de chaque relation (table), ses attributs avec leur domaine, la **clé primaire** soulignée et les **clés étrangères** précédées d'un dièse. Exemple pour une bibliothèque :
+
+- Livre (<u>isbn</u> : texte, titre : texte, annee : entier, #id_auteur : entier)
+- Auteur (<u>id</u> : entier, nom : texte, prenom : texte)
+- Emprunt (<u>id_emprunt</u> : entier, #isbn : texte, #id_adherent : entier, date : date)
+
+## Pourquoi plusieurs tables
+
+On pourrait tout mettre dans une seule grande table, en répétant le nom de l'auteur sur chaque livre. Mais :
+
+- la **redondance** gaspille de la place ;
+- une **correction** doit être faite à plusieurs endroits, avec le risque d'en oublier ;
+- une **incohérence** apparaît si on écrit « Hugo » ici et « Victor Hugo » là.
+
+Séparer les informations en tables reliées par des clés évite ces problèmes : chaque information n'est écrite **qu'une fois**.
+
+## Les trois contraintes à vérifier
+
+<div class="encadre">
+
+- **Contrainte de domaine** : chaque valeur respecte le type de son attribut (une année est un entier).
+- **Contrainte de relation** : la clé primaire est unique et jamais vide.
+- **Contrainte de référence** : une clé étrangère désigne une ligne qui existe vraiment dans l'autre table.
+
+</div>
+
+Le SGBD vérifie ces contraintes à chaque modification et refuse celles qui les violent. Il gère aussi les **accès simultanés** : deux bibliothécaires qui enregistrent un emprunt au même moment ne doivent pas prêter le même exemplaire deux fois.
+
 ## Exemple guidé
 
 La table `Lecteur` contient les lecteurs 1, 2 et 3. La table `Livre` contient les livres 5 et 8. On essaie d'ajouter ces emprunts. Lesquels le SGBD accepte-t-il ?

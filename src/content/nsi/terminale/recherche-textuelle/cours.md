@@ -60,6 +60,35 @@ Pour le motif `CGAT` :
 <mark>Plus le motif est long et l'alphabet varié, plus les sauts sont grands</mark> : on lit souvent moins d'une lettre sur deux du texte.
 
 
+
+## Le coût de la recherche naïve
+
+Pour chercher un motif de longueur $m$ dans un texte de longueur $n$, la méthode naïve essaie chaque position de départ, soit environ $n$ positions, et compare jusqu'à $m$ caractères à chacune. Dans le pire cas, cela fait de l'ordre de $n \times m$ comparaisons. Pour un génome de 3 milliards de lettres et un motif de 20 lettres, c'est beaucoup.
+
+## L'idée de Boyer-Moore : comparer à l'envers et sauter
+
+Boyer-Moore compare le motif au texte **en partant de la fin du motif**. Quand un caractère ne correspond pas, on regarde le caractère du texte en face de la dernière lettre du motif :
+
+- s'il **n'apparaît pas** dans le motif, on peut décaler le motif de toute sa longueur, puisqu'aucune position intermédiaire ne peut convenir ;
+- s'il apparaît, on décale le motif pour aligner sa **dernière occurrence** dans le motif avec ce caractère.
+
+On précalcule ces décalages dans une **table des sauts**, une seule fois.
+
+```python
+def table_sauts(motif):
+    m = len(motif)
+    d = {}
+    for i in range(m - 1):
+        d[motif[i]] = m - 1 - i
+    return d
+```
+
+Pour le motif `"CHAT"`, la table donne `C : 3`, `H : 2`, `A : 1`, et toute autre lettre provoque un saut de 4.
+
+## Pourquoi c'est rapide
+
+Sur un texte ordinaire, la plupart des caractères du texte n'apparaissent pas dans le motif : l'algorithme avance par bonds de $m$ caractères. Plus le motif est **long**, plus les sauts sont grands, et plus la recherche est rapide. C'est l'inverse de l'intuition : chercher un long mot va plus vite que chercher un mot court.
+
 ## Exemple guidé
 
 Cherche le motif `CGAT` dans le texte `ACGTTCGATC` avec Horspool (positions numérotées à partir de 0).

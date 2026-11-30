@@ -64,6 +64,42 @@ abs((0.1 + 0.2) - 0.3) < 1e-9   # True
 
 Pour l'argent, on compte souvent en **centimes entiers** pour éviter tout arrondi.
 
+
+## Comment un flottant est rangé en mémoire
+
+Un flottant s'écrit comme en notation scientifique, mais en base 2 :
+
+$$x = (-1)^s \times m \times 2^e$$
+
+- $s$ est le **bit de signe** (0 pour positif, 1 pour négatif) ;
+- $m$ est la **mantisse**, un nombre entre 1 et 2 écrit en binaire ;
+- $e$ est l'**exposant**, un entier.
+
+Avec la norme **IEEE 754** en double précision (celle de Python), on utilise 64 bits : 1 pour le signe, 11 pour l'exposant, 52 pour la mantisse. Cela donne environ **15 à 16 chiffres significatifs** en décimal.
+
+Exemple : $6{,}5 = 110{,}1_2 = 1{,}101_2 \times 2^2$. Signe 0, exposant 2, mantisse $1{,}101_2$.
+
+## Les nombres qu'on ne peut pas écrire exactement
+
+En base 10, $\frac{1}{3}$ ne tombe pas juste : $0{,}333\ldots$ En base 2, c'est $\frac{1}{10}$ qui ne tombe pas juste : $0{,}1$ s'écrit $0{,}000110011001100\ldots_2$, sans fin. La machine coupe au 52e bit : elle range une valeur **très proche** de 0,1, mais pas 0,1.
+
+Conséquences :
+
+- `0.1 + 0.2 == 0.3` vaut `False` ;
+- l'addition n'est pas toujours **associative** : `(a + b) + c` et `a + (b + c)` peuvent différer ;
+- un très grand et un très petit nombre additionnés peuvent donner le grand nombre seul.
+
+## Comparer deux flottants
+
+On ne teste jamais l'égalité de deux flottants avec `==`. On vérifie qu'ils sont **assez proches** :
+
+```python
+def presque_egal(a, b, eps=1e-9):
+    return abs(a - b) < eps
+```
+
+Pour l'argent, on compte en **centimes entiers** : 0,10 € devient 10, et tous les calculs sont exacts.
+
 ## Exemple guidé
 
 Écris 0,375 en binaire, puis explique pourquoi 0,1 ne s'écrit pas exactement.
