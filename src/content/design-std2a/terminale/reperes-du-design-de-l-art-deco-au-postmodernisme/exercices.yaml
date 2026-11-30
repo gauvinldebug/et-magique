@@ -65,3 +65,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il est plus récent, mais il appartient au design pop, pas au modernisme.</mark>
+- titre: Memphis
+  difficulte: 3
+  type: bac
+  enonce: |
+    En 1981, Ettore Sottsass fonde à Milan le groupe Memphis. Décrire ses objets et dire contre quoi ils réagissent.
+  indice: Couleurs, motifs, formes.
+  etapes:
+  - type: methode
+    titre: Les objets
+    texte: Couleurs vives, stratifiés à motifs, formes géométriques assemblées de façon ludique, sans souci de discrétion.
+  - type: methode
+    titre: La réaction
+    texte: Contre le fonctionnalisme (« la forme suit la fonction ») et le bon goût moderniste.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Memphis incarne le postmodernisme</mark> : l''objet devient un signe, drôle et provocant.'

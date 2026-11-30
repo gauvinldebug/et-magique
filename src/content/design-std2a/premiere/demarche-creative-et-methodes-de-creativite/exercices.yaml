@@ -65,3 +65,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il faut reporter le jugement à la phase de convergence.</mark>
+- titre: Choisir entre trois pistes
+  difficulte: 3
+  type: methode
+  enonce: |
+    Pour un porte-manteau d'entrée, tu as trois pistes : A est très originale mais fragile ; B est solide et simple mais banale ; C est solide, peu encombrante et assez originale. Comment choisir de façon argumentée ?
+  indice: Reviens au cahier des charges et note chaque piste.
+  etapes:
+  - type: methode
+    titre: Méthode
+    texte: Lister les critères du cahier des charges (solidité, encombrement, originalité, coût), noter chaque piste de 1 à 3, comparer les totaux.
+  - type: methode
+    titre: Résultat
+    texte: C répond au plus grand nombre de critères ; on peut lui emprunter une idée de A pour l'enrichir.
+  - type: conc
+    titre: Réponse
+    texte: <mark>On converge à partir de critères explicites</mark>, pas d'une préférence personnelle.

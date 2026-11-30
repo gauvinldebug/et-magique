@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Un objet de série peut être durable s'il est bien conçu.</mark>
+- titre: Pièce unique, petite série, grande série
+  difficulte: 2
+  type: application
+  enonce: |
+    Classer : a) douze bols tournés à la main par une céramiste ; b) cinq cents lampes numérotées éditées par une galerie ; c) des millions de chaises de jardin en plastique injecté ; d) une table de salle à manger commandée sur mesure à un ébéniste.
+  indice: Combien d'exemplaires, et produits comment ?
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: a) petite série artisanale ; b) série limitée (édition) ; c) grande série industrielle ; d) pièce unique.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Pièce unique : d. Petite série : a. Série limitée : b. Grande série : c.</mark> Le nombre d''exemplaires change le procédé, le coût et le rapport à l''usager.'

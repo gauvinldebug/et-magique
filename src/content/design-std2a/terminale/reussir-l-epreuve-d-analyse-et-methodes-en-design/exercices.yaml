@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Elle doit analyser, croiser et répondre à toutes les consignes.</mark>
+- titre: Le croquis annoté
+  difficulte: 3
+  type: methode
+  enonce: |
+    Dans la copie, qu'est-ce qui distingue un croquis annoté efficace d'un simple dessin ?
+  indice: Le croquis sert à démontrer.
+  etapes:
+  - type: methode
+    titre: Critères
+    texte: Il isole un détail ou un principe, porte des annotations courtes reliées par des flèches, et répond à une idée de l'analyse.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Un croquis annoté est un argument dessiné</mark> : il doit faire comprendre quelque chose que le texte dit moins bien.'

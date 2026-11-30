@@ -68,3 +68,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La sécurité impose la lisibilité, pas l'harmonie décorative.</mark>
+- titre: Empattement ou linéale
+  difficulte: 2
+  type: application
+  enonce: |
+    Le Garamond a des empattements ; l'Helvetica (1957) est une linéale, sans empattements. Laquelle choisir pour une signalétique de gare ? Pour un roman imprimé ?
+  indice: Lisibilité de loin, confort de lecture longue.
+  etapes:
+  - type: methode
+    titre: Signalétique
+    texte: 'Une linéale : formes simples, lisibles de loin et rapidement.'
+  - type: methode
+    titre: Roman
+    texte: 'Un caractère à empattements : les empattements guident l''œil sur les lignes d''un long texte imprimé.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le choix du caractère dépend de la situation de lecture.</mark>

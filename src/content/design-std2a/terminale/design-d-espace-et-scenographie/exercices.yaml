@@ -59,3 +59,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Réduire le nombre de tables et respecter des passages d'au moins 90 cm.</mark>
+- titre: Penser l'accessibilité
+  difficulte: 3
+  type: bac
+  enonce: |
+    Tu aménages une boutique. Une personne en fauteuil roulant doit pouvoir circuler. Quelles dimensions de référence respecter ?
+  indice: Largeur de passage et espace pour faire demi-tour.
+  etapes:
+  - type: methode
+    titre: Repères
+    texte: Un cheminement d'au moins 1,40 m de large et un cercle de 1,50 m de diamètre pour tourner ; comptoir abaissé et absence de marche.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'accessibilité se pense dès le plan</mark> ; elle profite aussi aux poussettes, aux personnes âgées, à tous.

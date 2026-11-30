@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Ce n''est pas un design réussi : la fonction n''est pas remplie.</mark>'
+- titre: Métier d'art ou design ?
+  difficulte: 2
+  type: application
+  enonce: |
+    Classer : ébéniste, designer graphique, souffleur de verre, designer d'espace, brodeuse, designer d'objet.
+  indice: Le métier d'art maîtrise un savoir-faire sur une matière ; le designer conçoit un projet souvent produit par d'autres.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: 'Métiers d''art : ébéniste, souffleur de verre, brodeuse. Design : designer graphique, designer d''espace, designer d''objet.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les deux se rejoignent souvent</mark> : un designer collabore avec un artisan pour réaliser une pièce.'

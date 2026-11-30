@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>L''image naturelle ne suffit pas : le bilan dépend de tout le cycle de vie.</mark>'
+- titre: Le cycle de vie
+  difficulte: 2
+  type: application
+  enonce: |
+    Remettre dans l'ordre les étapes du cycle de vie d'un produit : usage, fin de vie, extraction des matières, transport et distribution, fabrication.
+  indice: Du berceau à la tombe.
+  etapes:
+  - type: methode
+    titre: Ordre
+    texte: Extraction des matières, fabrication, transport et distribution, usage, fin de vie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'éco-conception agit sur chaque étape</mark>, pas seulement sur le recyclage final.
