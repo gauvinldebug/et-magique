@@ -34,6 +34,12 @@ const NOMS = Object.fromEntries(MATIERES.map((m) => [m.slug, m.nom]));
             <ul class="pg-revoir" data-pg-revoir></ul>
           </section>
 
+          <section class="pg-bloc" data-pg-videos-bloc hidden aria-labelledby="pg-t-vid">
+            <h2 id="pg-t-vid">Les vidéos de tes chapitres</h2>
+            <ul class="pg-videos" data-pg-videos></ul>
+            <p class="pg-abo"><a href="https://www.youtube.com/channel/UChNsi3Kbyr6fey6cAJy6I5A?sub_confirmation=1" target="_blank" rel="noopener" data-umami-event="chaine-progression">S'abonner à la chaîne pour ne rater aucune vidéo →</a></p>
+          </section>
+
           <section class="pg-bloc" aria-labelledby="pg-t-mat">
             <h2 id="pg-t-mat">Chapitre par chapitre</h2>
             <div data-pg-mats></div>
@@ -47,7 +53,7 @@ const NOMS = Object.fromEntries(MATIERES.map((m) => [m.slug, m.nom]));
 </Base>
 
 <script>
-  import { lire, serie, jour, effacer } from '../scripts/progression';
+  import { lire, serie, jour, effacer, noterVideo } from '../scripts/progression';
   type Item = { t: string; u: string; m?: string; s: string };
   const racine = document.querySelector<HTMLElement>('[data-pg]');
   if (racine) {
@@ -116,6 +122,25 @@ const NOMS = Object.fromEntries(MATIERES.map((m) => [m.slug, m.nom]));
       });
       racine.querySelector<HTMLElement>('[data-pg-revoir-bloc]')!.hidden = !lignes.length;
 
+      // Les vidéos des chapitres ouverts : d'abord celles pas encore regardées.
+      const vids = racine.querySelector<HTMLElement>('[data-pg-videos]')!;
+      vids.replaceChildren();
+      const avecV = e.visites.filter((v) => v.v).sort((a, b) => Number(!!e.videos[`${a.m}/${a.n}/${a.ch}`]) - Number(!!e.videos[`${b.m}/${b.n}/${b.ch}`])).slice(0, 6);
+      avecV.forEach((v) => {
+        const k = `${v.m}/${v.n}/${v.ch}`;
+        const a = el('a') as HTMLAnchorElement;
+        a.href = `https://www.youtube.com/watch?v=${v.v}`; a.target = '_blank'; a.rel = 'noopener';
+        a.dataset.umamiEvent = 'video-progression';
+        const img = el('img') as HTMLImageElement;
+        img.src = `https://i.ytimg.com/vi/${v.v}/mqdefault.jpg`; img.alt = ''; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer';
+        const fig = el('span', 'pg-vimg'); fig.append(img, el('i'));
+        if (e.videos[k]) fig.append(el('em', '', 'Vue'));
+        a.append(fig, el('b', '', v.t), el('small', '', `${v.mn} · ${v.nn}`));
+        a.addEventListener('click', () => { noterVideo(k); });
+        const li = el('li'); li.append(a); vids.append(li);
+      });
+      racine.querySelector<HTMLElement>('[data-pg-videos-bloc]')!.hidden = !avecV.length;
+
       // Chapitre par chapitre, groupé par matière (la plus récente d'abord).
       const mats = racine.querySelector<HTMLElement>('[data-pg-mats]')!;
       mats.replaceChildren();
@@ -136,6 +161,7 @@ const NOMS = Object.fromEntries(MATIERES.map((m) => [m.slug, m.nom]));
           if (fait) tags.append(el('i', 'ok', 'Terminé'));
           else if (e.lus[k]) tags.append(el('i', 'lu', 'Lu'));
           else tags.append(el('i', '', 'Ouvert'));
+          if (e.videos[k]) tags.append(el('i', 'ok', 'Vidéo vue'));
           if (e.qcm[k]) tags.append(el('i', e.qcm[k].best / e.qcm[k].t >= 0.7 ? 'ok' : 'bof', `QCM ${e.qcm[k].best}/${e.qcm[k].t}`));
           if (e.cartes[k]) tags.append(el('i', e.cartes[k].sues >= e.cartes[k].t ? 'ok' : 'bof', `Cartes ${e.cartes[k].sues}/${e.cartes[k].t}`));
           li.append(a, tags);
