@@ -85,6 +85,11 @@ Ce plateau est une preuve indirecte du complexe enzyme-substrat : s'il n'y avait
 
 En 1752, René-Antoine Ferchault de Réaumur fait avaler à une buse de petits tubes de métal percés de trous, remplis de viande. L'oiseau les régurgite quelques heures plus tard. Le métal n'est pas écrasé, mais la viande à l'intérieur est en partie dissoute. Une génération plus tard, Lazzaro Spallanzani obtient la même digestion dans un récipient, avec du suc gastrique prélevé.
 
+<figure class="document">
+<a href="/documents/svt/premiere/enzymes-1.webp"><img src="/documents/svt/premiere/enzymes-1.webp" width="797" height="1000" alt="Gravure du XVIIIe siècle : portrait de Réaumur en perruque dans un cadre ovale" loading="lazy" decoding="async"></a>
+<figcaption><strong>René-Antoine Ferchault de Réaumur (1683-1757).</strong> Physicien et naturaliste français, connu aussi pour son échelle de température et ses travaux sur les insectes. <span class="credit">Gravure, Rijksmuseum. <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="license noopener">CC0</a>, <a href="https://commons.wikimedia.org/wiki/File:Portret_van_Ren%C3%A9-Antoine_Ferchault_de_R%C3%A9aumur,_RP-P-1910-6521.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : le tube protège la viande de tout broyage, et pourtant elle est digérée. La digestion est donc une transformation **chimique**, réalisée par une substance du suc gastrique. On sait aujourd'hui qu'il s'agit d'enzymes, comme la pepsine.
 
 ## Retour au problème

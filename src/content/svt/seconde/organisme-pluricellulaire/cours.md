@@ -52,6 +52,11 @@ Les cellules communiquent aussi entre elles, par contact ou par des messagers ch
 
 En 1962, John Gurdon prélève le noyau d'une cellule d'intestin de têtard de xénope, une grenouille. Il l'injecte dans un ovule dont il a détruit le noyau. Dans certains cas, l'ovule se développe en un têtard normal, puis en grenouille.
 
+<figure class="document">
+<a href="/documents/svt/seconde/organisme-pluricellulaire-1.webp"><img src="/documents/svt/seconde/organisme-pluricellulaire-1.webp" width="960" height="640" alt="Grenouille xénope au corps aplati, brune et tachetée, aux pattes arrière palmées" loading="lazy" decoding="async"></a>
+<figcaption><strong>Le xénope, Xenopus laevis.</strong> Grenouille africaine très utilisée en laboratoire : ses ovules sont gros, faciles à prélever et à manipuler. <span class="credit">Photographie : Brian Gratwicke. <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="license noopener">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Xenopus_laevis_02.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : le noyau d'une cellule spécialisée de l'intestin contient encore **toute l'information génétique** nécessaire pour fabriquer un organisme entier. La spécialisation ne fait pas perdre de gènes : elle choisit lesquels sont utilisés. Gurdon a reçu le prix Nobel de médecine en 2012 pour ce travail.
 
 

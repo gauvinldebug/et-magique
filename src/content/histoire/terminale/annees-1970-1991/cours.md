@@ -76,6 +76,11 @@ Conséquence : **stagflation**, c'est-à-dire stagnation de la croissance et for
 >
 > <cite>Robert Badinter, garde des Sceaux, Assemblée nationale, 17 septembre 1981</cite>
 
+<figure class="document">
+<a href="/documents/histoire/terminale/annees-1970-1991-1.webp"><img src="/documents/histoire/terminale/annees-1970-1991-1.webp" width="494" height="749" alt="Robert Badinter âgé, en manteau sombre et écharpe rouge, au milieu d&#x27;une foule" loading="lazy" decoding="async"></a>
+<figcaption><strong>Robert Badinter en 2007.</strong> Photographié lors d'une manifestation. Il a défendu l'abolition comme avocat, puis l'a fait voter comme ministre de la Justice. <span class="credit">Photographie : Denis (Paris). <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="license noopener">CC BY-SA 2.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Robert_Badinter,_2007_(cropped).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : l'abolition est l'une des premières grandes lois de l'alternance de 1981, alors qu'une majorité de Français y était encore favorable dans les sondages. Elle montre que la gauche au pouvoir transforme aussi la société par le droit, et place la France dans le mouvement européen d'abolition.
 
 ## Les pièges

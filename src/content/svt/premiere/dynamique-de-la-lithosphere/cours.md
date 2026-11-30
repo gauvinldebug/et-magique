@@ -72,6 +72,11 @@ En 1968, le navire de forage *Glomar Challenger* perce les sédiments du fond de
 | plus loin | de plus en plus anciens |
 | environ 1 300 km | environ 70 millions d'années |
 
+<figure class="document">
+<a href="/documents/svt/premiere/dynamique-de-la-lithosphere-1.webp"><img src="/documents/svt/premiere/dynamique-de-la-lithosphere-1.webp" width="500" height="397" alt="Photographie en noir et blanc du navire de forage Glomar Challenger, avec son haut derrick au milieu du pont" loading="lazy" decoding="async"></a>
+<figcaption><strong>Le Glomar Challenger.</strong> Navire de forage scientifique lancé en 1968. Son derrick permettait de descendre un train de tiges à plusieurs kilomètres de profondeur pour prélever les sédiments du fond. <span class="credit">Auteur inconnu. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:GlomarChallengerBW.JPG" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : l'âge du plancher augmente régulièrement avec la distance à la dorsale. Le fond de l'océan se forme à la dorsale et s'en éloigne : environ 1 300 km en 70 millions d'années, soit à peu près 2 cm par an de chaque côté.
 
 ## Retour au problème

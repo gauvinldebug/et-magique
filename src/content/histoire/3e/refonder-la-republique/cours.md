@@ -67,6 +67,11 @@ Mais le régime est **instable** : les gouvernements tombent souvent (plus de vi
 >
 > <cite>Article 17 de l'ordonnance du 21 avril 1944 portant organisation des pouvoirs publics en France après la Libération</cite>
 
+<figure class="document">
+<a href="/documents/histoire/3e/refonder-la-republique-1.webp"><img src="/documents/histoire/3e/refonder-la-republique-1.webp" width="558" height="1000" alt="Carte d&#x27;électeur pliante de 1945, de la commune de Pau, avec le nom de l&#x27;électeur et des cases pour les tampons de vote" loading="lazy" decoding="async"></a>
+<figcaption><strong>Une carte d'électeur de 1945.</strong> Carte délivrée à Pau, valable pour les élections jusqu'au 31 mars 1946. En 1945, les Françaises votent pour la première fois, aux municipales d'avril-mai puis aux législatives d'octobre. <span class="credit">Ministère de l'Intérieur (numérisation : Pinpin). <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="license noopener">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Carte_electeur_septembre_1945.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : en une phrase, l'ordonnance donne aux femmes le droit de **voter** (électrices) et d'**être élues** (éligibles). Elle est prise à Alger, par le gouvernement de la France libre, avant même la libération du territoire. Elle montre que la refondation de la République est préparée dans la Résistance.
 
 ## Les pièges

@@ -85,6 +85,11 @@ Thomas Hunt Morgan et son équipe croisent des drosophiles. Une femelle hétéro
 | gris, ailes vestigiales (recombiné) | environ 8,5 % |
 | noir, ailes longues (recombiné) | environ 8,5 % |
 
+<figure class="document">
+<a href="/documents/svt/terminale/origine-du-genotype-1.webp"><img src="/documents/svt/terminale/origine-du-genotype-1.webp" width="960" height="720" alt="Drosophile aux yeux blancs posée à côté des graduations d&#x27;une règle, ce qui donne sa taille : 2 à 3 mm" loading="lazy" decoding="async"></a>
+<figcaption><strong>Une drosophile aux yeux blancs.</strong> C'est un mâle aux yeux blancs, repéré en 1910, qui a lancé les travaux de Morgan sur la place des gènes dans les chromosomes. <span class="credit">Photographie : Paul Reynolds. <a href="https://creativecommons.org/licenses/by/2.5" target="_blank" rel="license noopener">CC BY 2.5</a>, <a href="https://commons.wikimedia.org/wiki/File:White-eyed_Drosophila.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : les deux phénotypes parentaux dominent, donc les deux gènes sont **liés**, sur le même chromosome. Les 17 % de recombinés viennent de crossing-over pendant la méiose de la femelle. Plus deux gènes sont éloignés sur le chromosome, plus ce pourcentage est élevé.
 
 ## Retour au problème

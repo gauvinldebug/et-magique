@@ -60,6 +60,11 @@ On place une plante aquatique, l'élodée, dans une enceinte remplie d'eau, avec
 | lumière | elle augmente |
 | obscurité | elle diminue lentement |
 
+<figure class="document">
+<a href="/documents/svt/seconde/metabolisme-cellulaire-1.webp"><img src="/documents/svt/seconde/metabolisme-cellulaire-1.webp" width="960" height="640" alt="Herbier d&#x27;élodée sous l&#x27;eau claire, au bord d&#x27;un étang" loading="lazy" decoding="async"></a>
+<figcaption><strong>Un herbier d'élodée du Canada dans un étang.</strong> Plante aquatique très utilisée en classe : ses feuilles fines, faites de deux couches de cellules, s'observent directement au microscope. <span class="credit">Photographie : Krzysztof Ziarnek. <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="license noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Elodea_canadensis_kz01.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : à la lumière, la photosynthèse produit plus de dioxygène que la respiration n'en consomme. À l'obscurité, la photosynthèse s'arrête, mais la respiration continue : la plante consomme du dioxygène, comme un animal. Une cellule chlorophyllienne fait donc les deux.
 
 

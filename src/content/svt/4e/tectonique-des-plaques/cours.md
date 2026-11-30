@@ -53,6 +53,11 @@ Une plaque peut porter un continent et un morceau d'océan. Les continents se d�
 
 En 1912, le météorologue allemand Alfred Wegener propose que les continents formaient autrefois un seul super-continent, qu'il appellera la **Pangée**, et qu'ils ont dérivé depuis. Il s'appuie sur la forme des côtes, les fossiles, les roches et les traces d'anciens glaciers. Mais il ne peut pas expliquer ce qui fait bouger les continents, et la plupart des géologues le rejettent. Il meurt en 1930 au Groenland, lors d'une expédition.
 
+<figure class="document">
+<a href="/documents/svt/4e/tectonique-des-plaques-1.webp"><img src="/documents/svt/4e/tectonique-des-plaques-1.webp" width="500" height="264" alt="Carte de Wegener montrant les continents réunis en un seul bloc, la Pangée" loading="lazy" decoding="async"></a>
+<figcaption><strong>La Pangée selon Wegener, 1929.</strong> Carte publiée par Wegener dans la dernière édition de son livre sur l'origine des continents et des océans : les côtes de l'Amérique du Sud et de l'Afrique s'emboîtent. <span class="credit">Alfred Wegener. <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="license noopener">CC0</a>, <a href="https://commons.wikimedia.org/wiki/File:Alfred_Wegener_-_Pangaea.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : une bonne idée ne suffit pas si l'on ne peut pas expliquer le **mécanisme**. Il faudra attendre les années 1960, avec l'exploration des fonds océaniques et la découverte des dorsales, pour que la **tectonique des plaques** soit acceptée. Wegener avait raison sur l'essentiel.
 
 

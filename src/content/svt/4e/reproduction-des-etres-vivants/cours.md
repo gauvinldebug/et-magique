@@ -73,6 +73,11 @@ La diversité des descendants est un atout : si le milieu change (une maladie, u
 
 Selon les grands rapports scientifiques internationaux, environ trois quarts des types de cultures alimentaires dépendent au moins en partie des animaux pollinisateurs, surtout des insectes. Pommes, cerises, courgettes, amandes, café, cacao en ont besoin. Or les populations d'abeilles et d'autres insectes déclinent, à cause des pesticides, de la perte de fleurs sauvages et du changement climatique.
 
+<figure class="document">
+<a href="/documents/svt/4e/reproduction-des-etres-vivants-1.webp"><img src="/documents/svt/4e/reproduction-des-etres-vivants-1.webp" width="960" height="640" alt="Abeille domestique posée au cœur d&#x27;une fleur jaune, les pattes couvertes de pollen" loading="lazy" decoding="async"></a>
+<figcaption><strong>Une abeille butine une fleur.</strong> En aspirant le nectar, l'abeille se couvre de pollen, qu'elle dépose ensuite sur la fleur suivante. <span class="credit">Parc national de Joshua Tree (NPS). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Honeybee_pollinating_brittlebush_(17031297487).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : la reproduction sexuée des plantes repose souvent sur des **relations avec des animaux**. Protéger les pollinisateurs, c'est protéger notre propre alimentation.
 
 ## Le milieu compte
