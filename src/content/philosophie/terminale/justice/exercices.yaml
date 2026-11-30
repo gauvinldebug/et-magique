@@ -38,3 +38,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Les lois racistes de l''apartheid étaient légales et injustes : la justice dépasse le droit positif.</mark>'
+- titre: La justice et la force
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pascal écrit : « La justice sans la force est impuissante ; la force sans la justice est tyrannique » (Pensées). Expliquer.
+  indice: Que manque-t-il à chacune ?
+  etapes:
+  - type: calcul
+    titre: Justice seule
+    texte: Une loi juste mais sans moyen de la faire respecter reste lettre morte.
+  - type: calcul
+    titre: Force seule
+    texte: Une force qui n'est pas juste devient oppression.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il faut mettre ensemble la justice et la force</mark>, faire que ce qui est juste soit fort et ce qui est fort soit juste.
+- titre: Distributive ou commutative
+  difficulte: 2
+  type: bac
+  enonce: |
+    Aristote distingue la justice distributive et la justice commutative (Éthique à Nicomaque, V). Classer : a) un prix équitable entre un vendeur et un acheteur ; b) des bourses selon les revenus ; c) une réparation égale au dommage causé ; d) des honneurs selon le mérite.
+  indice: La commutative est une égalité arithmétique ; la distributive, une égalité proportionnelle.
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Commutative : a et c. Distributive : b et d.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Commutative : échanges et réparations ; distributive : partage selon le mérite ou les besoins.</mark>'

@@ -51,3 +51,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Cueillir le jour, c''est ne pas sacrifier le présent à la crainte et à l''espoir, pas renoncer à réfléchir.</mark>'
+- titre: Nous ne vivons jamais
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pascal écrit : « Ainsi nous ne vivons jamais, mais nous espérons de vivre » (Pensées). Expliquer.
+  indice: À quel moment du temps pensons-nous le plus souvent ?
+  etapes:
+  - type: init
+    titre: Le constat
+    texte: Nous pensons au passé ou à l'avenir, presque jamais au présent, parce que le présent nous blesse souvent.
+  - type: her
+    titre: La conséquence
+    texte: 'Nous remettons le bonheur à plus tard : nous nous préparons à vivre sans vivre.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La fuite hors du présent nous empêche de vivre</mark> ; c'est une autre forme du divertissement.

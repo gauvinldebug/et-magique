@@ -38,3 +38,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Hume affirme l''inverse : la raison est l''esclave des passions ; elle sert des fins qu''elle ne choisit pas.</mark>'
+- titre: Les raisons du cœur
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pascal écrit : « Le cœur a ses raisons que la raison ne connaît point » (Pensées). S'agit-il de rejeter la raison ?
+  indice: Pascal est aussi mathématicien.
+  etapes:
+  - type: init
+    titre: Le cœur
+    texte: 'Chez Pascal, le cœur est une connaissance intuitive : nous savons sans démonstration que l''espace a trois dimensions, ou qu''il y a des nombres.'
+  - type: her
+    titre: Les limites
+    texte: 'La raison démontre à partir de principes qu''elle ne peut pas démontrer : elle s''appuie sur le cœur.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Pascal ne rejette pas la raison, il en montre les limites</mark> : elle n''est pas la seule source de connaissance.'
+- titre: Rien n'est sans raison
+  difficulte: 2
+  type: bac
+  enonce: |
+    Leibniz formule le principe de raison suffisante : rien n'arrive sans qu'il y ait une raison pour laquelle cela est ainsi plutôt qu'autrement. Montrer que la science repose sur ce principe.
+  indice: Que fait un chercheur face à un phénomène inexpliqué ?
+  etapes:
+  - type: init
+    titre: Le principe
+    texte: Tout fait a une cause ou une raison, même si nous ne la connaissons pas encore.
+  - type: her
+    titre: Application
+    texte: 'Le chercheur ne conclut jamais « c''est arrivé sans raison » : il cherche.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le principe de raison suffisante est le présupposé de toute recherche.</mark>

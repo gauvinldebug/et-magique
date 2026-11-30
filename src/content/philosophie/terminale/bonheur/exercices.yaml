@@ -38,3 +38,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Épicure prône la modération des désirs pour atteindre l'ataraxie, l'absence de trouble.</mark>
+- titre: Un idéal de l'imagination
+  difficulte: 3
+  type: bac
+  enonce: |
+    Kant affirme que le bonheur est « un idéal non de la raison, mais de l'imagination » (Fondements de la métaphysique des mœurs, 1785). Expliquer.
+  indice: Peut-on savoir à l'avance ce qui nous rendra heureux ?
+  etapes:
+  - type: init
+    titre: Le problème
+    texte: 'Tout le monde veut être heureux, mais personne ne sait dire exactement ce qu''il veut. Richesse, savoir, santé : chacun peut apporter des malheurs inattendus.'
+  - type: her
+    titre: Pourquoi l'imagination
+    texte: 'Le bonheur rassemble tous nos désirs futurs en une image, mais cette image n''a pas de contenu fixe : on ne peut pas en tirer de règle sûre.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le bonheur ne peut pas guider la morale</mark> : pour Kant, il faut agir par devoir, et chercher à mériter le bonheur plutôt qu''à le calculer.'
+- titre: Le divertissement
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pascal écrit : « Tout le malheur des hommes vient d'une seule chose, qui est de ne savoir pas demeurer en repos dans une chambre » (Pensées). Expliquer.
+  indice: Pourquoi fuyons-nous le repos ?
+  etapes:
+  - type: init
+    titre: Le constat
+    texte: 'Les hommes cherchent sans cesse l''agitation : jeux, chasse, affaires, guerre.'
+  - type: her
+    titre: L'explication
+    texte: 'Seuls et au repos, ils penseraient à leur condition : misère, mort. Le divertissement (se détourner) leur évite d''y penser.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le divertissement procure une fuite, pas un bonheur</mark> : pour Pascal, il cache notre malheur sans le guérir.'

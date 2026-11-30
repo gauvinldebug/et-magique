@@ -38,3 +38,41 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Chaque paragraphe doit défendre une idée ; l'auteur vient appuyer l'argument, pas le remplacer.</mark>
+- titre: Construire un plan
+  difficulte: 3
+  type: methode
+  enonce: |
+    Sujet : « Peut-on être libre sans les autres ? » Proposer un plan en trois parties avec, pour chaque partie, une idée directrice.
+  indice: Pars de la réponse spontanée, montre ses limites, puis dépasse l'opposition.
+  etapes:
+  - type: calcul
+    titre: Partie 1
+    texte: 'Oui, semble-t-il : les autres limitent ma liberté (contraintes, regards, lois).'
+  - type: calcul
+    titre: Partie 2
+    texte: 'Mais sans les autres je ne parle pas, je ne pense pas, je ne choisis pas : la liberté s''apprend et s''exerce avec eux.'
+  - type: calcul
+    titre: Partie 3
+    texte: La liberté véritable est une liberté partagée, garantie par des lois communes (Rousseau).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Un plan progressif : chaque partie répond aux limites de la précédente.</mark>'
+- titre: Rédiger l'introduction
+  difficulte: 3
+  type: methode
+  enonce: |
+    Sujet : « Le travail rend-il libre ? » Rédiger une introduction en quatre temps : accroche, définitions, problème, annonce du plan.
+  indice: Le problème naît d'une tension entre deux réponses possibles.
+  etapes:
+  - type: calcul
+    titre: Accroche
+    texte: On dit d'un travail pénible qu'il est une corvée ; pourtant on dit aussi qu'on « se réalise » dans son métier.
+  - type: calcul
+    titre: Définitions
+    texte: 'Travail : activité qui transforme la nature pour satisfaire des besoins. Libre : qui n''est pas soumis à une contrainte extérieure.'
+  - type: calcul
+    titre: Problème
+    texte: Le travail est une contrainte, mais il est peut-être aussi ce qui libère l'homme de la nature et de lui-même.
+  - type: conc
+    titre: Annonce
+    texte: <mark>Nous verrons d'abord que le travail asservit, puis qu'il émancipe, avant de chercher à quelles conditions il peut libérer.</mark>

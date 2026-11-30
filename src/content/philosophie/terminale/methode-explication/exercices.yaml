@@ -38,3 +38,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Définir « se faire », montrer ce que cela implique (responsabilité, liberté), donner un exemple.</mark>
+- titre: Découper le texte
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pour une explication de texte, à quoi sert le repérage des connecteurs logiques (« or », « donc », « mais », « en effet ») ? Comment l'utiliser pour découper le texte en parties ?
+  indice: Chaque connecteur marque un mouvement de l'argument.
+  etapes:
+  - type: calcul
+    titre: Rôle
+    texte: « Or » introduit une prémisse, « donc » une conclusion, « mais » une objection, « en effet » une justification.
+  - type: calcul
+    titre: Usage
+    texte: Les grands changements de mouvement (objection, conclusion) marquent souvent le passage d'une partie à l'autre.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le découpage suit la logique de l'argument, pas les paragraphes.</mark>
+- titre: Expliquer un exemple
+  difficulte: 3
+  type: methode
+  enonce: |
+    Un auteur illustre sa thèse par un exemple. Que faut-il faire de cet exemple dans l'explication ?
+  indice: Un exemple n'est jamais là par hasard.
+  etapes:
+  - type: calcul
+    titre: Ce qu'on fait
+    texte: Dire ce que l'exemple montre, pourquoi l'auteur l'a choisi, et ce qu'il prouve ou ne prouve pas.
+  - type: calcul
+    titre: Enrichir
+    texte: On peut proposer un autre exemple personnel qui illustre la même idée, ou qui en marque la limite.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Expliquer un exemple, c'est montrer sa fonction dans l'argument</mark>, pas le recopier.

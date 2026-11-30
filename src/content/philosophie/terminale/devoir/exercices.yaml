@@ -38,3 +38,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Non : il agit conformément au devoir, mais par intérêt, pas par devoir.</mark>'
+- titre: Mentir par humanité ?
+  difficulte: 3
+  type: bac
+  enonce: |
+    Un ami se cache chez toi. Un assassin frappe et demande s'il est là. As-tu le devoir de dire la vérité ? Présenter la position de Kant et l'objection de Benjamin Constant (1797).
+  indice: Kant refuse toute exception à l'interdiction de mentir.
+  etapes:
+  - type: init
+    titre: Kant
+    texte: 'Le mensonge ne peut pas être universalisé : si tout le monde mentait, plus personne ne se croirait. Le devoir de vérité vaut sans exception.'
+  - type: her
+    titre: Constant
+    texte: Dire la vérité n'est un devoir qu'envers ceux qui ont droit à la vérité. L'assassin n'y a pas droit.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le dilemme oppose une morale du principe (Kant) et une morale qui tient compte des conséquences et des personnes.</mark>
+- titre: La voix de la conscience
+  difficulte: 2
+  type: bac
+  enonce: |
+    Rousseau écrit dans l'Émile (1762) : « Conscience ! conscience ! instinct divin, immortelle et céleste voix. » Que veut-il dire du devoir ?
+  indice: Faut-il de longs raisonnements pour savoir que c'est mal de faire souffrir ?
+  etapes:
+  - type: init
+    titre: L'idée
+    texte: 'Le sentiment du bien et du mal est en nous avant tout raisonnement : la conscience juge spontanément.'
+  - type: her
+    titre: Limite
+    texte: Mais cette voix peut se tromper ou être étouffée par l'éducation et les intérêts.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour Rousseau, le devoir se sent avant de se démontrer.</mark>

@@ -38,3 +38,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>C''est ce que Sartre appelle la mauvaise foi : se décharger de sa liberté.</mark>'
+- titre: Pas maître dans sa maison
+  difficulte: 3
+  type: bac
+  enonce: |
+    Freud écrit que « le moi n'est pas maître dans sa propre maison » (Une difficulté de la psychanalyse, 1917). Expliquer cette « blessure » infligée à l'homme.
+  indice: Freud la compare aux découvertes de Copernic et de Darwin.
+  etapes:
+  - type: init
+    titre: Les blessures
+    texte: 'Copernic : la Terre n''est pas le centre du monde. Darwin : l''homme est un animal parmi d''autres. Freud : la conscience ne gouverne pas tout le psychisme.'
+  - type: her
+    titre: Le sens
+    texte: 'Des désirs refoulés agissent sans que nous le sachions : rêves, lapsus, symptômes.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'homme ne se connaît pas entièrement lui-même</mark> ; cela remet en question l'idée d'un sujet transparent à soi.
+- titre: La mauvaise foi
+  difficulte: 3
+  type: bac
+  enonce: |
+    Sartre critique l'inconscient freudien : il y voit une forme de « mauvaise foi ». Expliquer cette objection.
+  indice: Pour refouler, ne faut-il pas savoir ce qu'on refoule ?
+  etapes:
+  - type: init
+    titre: L'argument
+    texte: 'Le refoulement trie ce qui doit rester caché : il faut donc une forme de conscience pour le faire.'
+  - type: her
+    titre: La mauvaise foi
+    texte: Dire « c'est mon inconscient » serait se mentir à soi-même pour fuir sa liberté et sa responsabilité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour Sartre, nous sommes toujours responsables de nos actes</mark> ; l'inconscient peut servir d'excuse.
