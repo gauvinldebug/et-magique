@@ -44,3 +44,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: $C = 1{,}50 \times 10^{-3} / 0{,}0200 = $ <mark>0,0750 mol/L</mark>. La formule $C_aV_a = C_bV_b$ aurait donné le double, faux.
+- titre: Dilution
+  difficulte: 2
+  type: application
+  enonce: |
+    On veut 100 mL d'une solution à 0,10 mol/L à partir d'une solution à 1,0 mol/L. Quel volume prélever ?
+  indice: C1 V1 = C2 V2.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: V1 = 0,10 × 100 / 1,0 = 10 mL.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Prélever 10 mL et compléter à 100 mL.</mark>
+- titre: Un sel qui se dissout
+  difficulte: 1
+  type: application
+  enonce: |
+    Écris l'équation de dissolution du chlorure de sodium dans l'eau.
+  indice: Ions.
+  etapes:
+  - type: methode
+    titre: Équation
+    texte: NaCl(s) → Na⁺(aq) + Cl⁻(aq).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le solide se dissocie en ions hydratés.</mark>

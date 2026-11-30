@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Aliment.
   revoir: cours
+- question: 'Pour la plupart des parasites, une cuisson à cœur efficace dépasse :'
+  choix:
+  - 40 °C
+  - 0 °C
+  - 65 °C
+  - 30 °C
+  bonne: 2
+  explication: La chaleur détruit les larves.
+  revoir: cours

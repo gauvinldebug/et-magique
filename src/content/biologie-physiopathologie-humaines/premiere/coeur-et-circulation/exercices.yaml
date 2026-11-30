@@ -35,3 +35,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Hypertension artérielle, confirmée par plusieurs mesures.</mark>
+- titre: Grande et petite circulation
+  difficulte: 2
+  type: application
+  enonce: |
+    Décris le trajet du sang de l'oreillette droite jusqu'à l'aorte.
+  indice: Passe par les poumons.
+  etapes:
+  - type: methode
+    titre: Trajet
+    texte: Oreillette droite, ventricule droit, artère pulmonaire, poumons, veines pulmonaires, oreillette gauche, ventricule gauche, aorte.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le sang passe par la petite circulation avant de repartir dans la grande.</mark>
+- titre: Paroi du ventricule gauche
+  difficulte: 1
+  type: methode
+  enonce: |
+    Pourquoi la paroi du ventricule gauche est-elle plus épaisse que celle du droit ?
+  indice: Où envoie-t-il le sang ?
+  etapes:
+  - type: methode
+    titre: Explication
+    texte: Il propulse le sang dans tout l'organisme, contre une pression plus forte.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Structure adaptée à une fonction plus exigeante.</mark>

@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>On compare la lumière émise (lumens) et l'efficacité (lm/W), pas la puissance.</mark>
+- titre: Lampe LED ou halogène
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi remplacer des lampes halogènes par des LED en salle de restaurant ?
+  indice: Énergie et chaleur.
+  etapes:
+  - type: methode
+    titre: Arguments
+    texte: Les LED consomment beaucoup moins pour le même éclairement, chauffent peu et durent plus longtemps.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Économies d'énergie et de maintenance.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Esprit critique.
   revoir: cours
+- question: 'Un flexitarien :'
+  choix:
+  - mange cru
+  - réduit sa consommation de viande sans la supprimer
+  - ne mange que de la viande
+  - exclut tout produit animal
+  bonne: 1
+  explication: Il limite viande et poisson.
+  revoir: cours

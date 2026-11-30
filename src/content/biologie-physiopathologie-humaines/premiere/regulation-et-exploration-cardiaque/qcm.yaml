@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Le sympathique est activé.
   revoir: cours
+- question: 'L''onde P de l''ECG correspond :'
+  choix:
+  - à la fermeture des valves
+  - au repos
+  - à la dépolarisation des oreillettes
+  - à la repolarisation des ventricules
+  bonne: 2
+  explication: Elle précède le complexe QRS.
+  revoir: cours

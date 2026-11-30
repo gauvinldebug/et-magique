@@ -35,3 +35,32 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Diarrhée par eau non absorbée, amaigrissement et carences par nutriments non absorbés.</mark>
+- titre: Les villosités
+  difficulte: 2
+  type: application
+  enonce: |
+    Explique comment les villosités augmentent l'efficacité de l'absorption intestinale.
+  indice: Surface.
+  etapes:
+  - type: methode
+    titre: Structure
+    texte: Replis, villosités et microvillosités multiplient la surface d'échange (environ 200 m²).
+  - type: methode
+    titre: Vascularisation
+    texte: Un réseau de capillaires sous un épithélium très fin.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Grande surface, faible épaisseur, forte irrigation.</mark>
+- titre: Décomposer « gastrite »
+  difficulte: 1
+  type: application
+  enonce: |
+    Décompose le terme « gastrite » et donne son sens.
+  indice: Racine + suffixe.
+  etapes:
+  - type: methode
+    titre: Décomposition
+    texte: 'gastr- : estomac ; -ite : inflammation.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Inflammation de l'estomac.</mark>

@@ -41,3 +41,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Grande surface, paroi fine, riche vascularisation : les nutriments passent vite et en grande quantité.</mark>'
+- titre: Une enzyme spécifique
+  difficulte: 2
+  type: application
+  enonce: |
+    On met de l'amylase avec de l'amidon dans un tube, et avec des protéines dans un autre. Que se passe-t-il ?
+  indice: Spécificité de substrat.
+  etapes:
+  - type: methode
+    titre: Résultat
+    texte: L'amidon est hydrolysé en maltose ; les protéines ne sont pas modifiées.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''amylase n''agit que sur son substrat : l''amidon.</mark>'
+- titre: Le test à l'eau iodée
+  difficulte: 2
+  type: methode
+  enonce: |
+    Comment montrer que l'amylase a digéré l'amidon ?
+  indice: Couleur.
+  etapes:
+  - type: methode
+    titre: Méthode
+    texte: L'eau iodée devient bleu-noir en présence d'amidon. Après action de l'amylase, la coloration disparaît.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le test devient négatif : l''amidon a disparu.</mark>'

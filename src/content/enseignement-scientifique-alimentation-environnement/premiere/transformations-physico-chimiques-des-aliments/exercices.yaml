@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>L''eau bout, mais à une température plus basse : la cuisson est plus lente.</mark>'
+- titre: La caramélisation
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelle différence entre caramélisation et réaction de Maillard ?
+  indice: Que faut-il comme molécules ?
+  etapes:
+  - type: methode
+    titre: Différence
+    texte: 'Caramélisation : sucres seuls chauffés. Maillard : sucres et protéines (acides aminés).'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le caramel n'a besoin que de sucre, Maillard demande aussi des protéines.</mark>

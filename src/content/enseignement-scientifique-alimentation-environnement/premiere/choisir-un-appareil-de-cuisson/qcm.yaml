@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Rendement.
   revoir: cours
+- question: 'La plaque à induction ne chauffe qu''avec un récipient :'
+  choix:
+  - ferromagnétique
+  - en verre
+  - en cuivre pur
+  - en céramique
+  bonne: 0
+  explication: Le champ magnétique induit des courants dans le fond métallique.
+  revoir: cours

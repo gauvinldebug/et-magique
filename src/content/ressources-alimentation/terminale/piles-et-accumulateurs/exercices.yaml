@@ -41,3 +41,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: $m = 0{,}0187 \times 65{,}4 \approx$ <mark>1,2 g de zinc</mark>.
+- titre: Capacité d'une batterie
+  difficulte: 2
+  type: application
+  enonce: |
+    Une batterie de 2 Ah alimente un appareil qui consomme 0,5 A. Combien de temps ?
+  indice: Q = I × t.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: t = 2 / 0,5 = 4 h.
+  - type: conc
+    titre: Réponse
+    texte: <mark>4 heures.</mark>
+- titre: Oxydant ou réducteur ?
+  difficulte: 2
+  type: application
+  enonce: |
+    Dans Zn → Zn²⁺ + 2 e⁻, le zinc est-il oxydé ou réduit ?
+  indice: Perte d'électrons.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Perte d'électrons = oxydation ; le zinc est le réducteur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le zinc est oxydé.</mark>

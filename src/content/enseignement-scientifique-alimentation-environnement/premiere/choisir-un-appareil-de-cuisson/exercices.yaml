@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>La plaque fonctionne : c''est la casserole en aluminium qui n''est pas compatible.</mark>'
+- titre: Le rendement d'une plaque
+  difficulte: 2
+  type: application
+  enonce: |
+    Une plaque à induction reçoit 2 000 J et en transmet 1 800 J à la casserole. Calcule son rendement.
+  indice: Énergie utile / énergie reçue.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 1 800 / 2 000 = 0,9.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rendement de 90 %.</mark>

@@ -41,3 +41,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Vacciner, et renforcer la biosécurité (contrôle des entrées, isolement).</mark>
+- titre: Le rappel de vaccin
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi fait-on des rappels de vaccin ?
+  indice: Mémoire immunitaire.
+  etapes:
+  - type: methode
+    titre: Explication
+    texte: Chaque contact relance la production de cellules mémoire et d'anticorps.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La réponse secondaire devient plus rapide et plus forte.</mark>
+- titre: Antibiotique et virus
+  difficulte: 1
+  type: piege
+  enonce: |
+    « Je prends des antibiotiques contre la grippe. » Corrige.
+  indice: Cible des antibiotiques.
+  etapes:
+  - type: methode
+    titre: Correction
+    texte: Les antibiotiques agissent sur les bactéries, pas sur les virus.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Inutile contre la grippe, et cela favorise les résistances.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Adaptation.
   revoir: cours
+- question: 'L''hypertension est aggravée par un excès de :'
+  choix:
+  - vitamine C
+  - eau
+  - sel
+  - fibres
+  bonne: 2
+  explication: Le sodium retient l'eau.
+  revoir: cours

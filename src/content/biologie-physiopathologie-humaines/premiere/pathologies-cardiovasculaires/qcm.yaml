@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Il est posé après l'angioplastie.
   revoir: cours
+- question: 'L''hypertension artérielle se définit chez l''adulte à partir de :'
+  choix:
+  - 100/60 mmHg
+  - 120/80 mmHg
+  - 200/120 mmHg
+  - 140/90 mmHg
+  bonne: 3
+  explication: Mesures répétées au repos.
+  revoir: cours

@@ -41,3 +41,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: $\eta = 38 / 47{,}4 \approx$ <mark>0,80, soit 80 %</mark>.
+- titre: Le test du biuret
+  difficulte: 1
+  type: application
+  enonce: |
+    Quel test met en évidence les protéines et quel est le résultat positif ?
+  indice: Couleur.
+  etapes:
+  - type: methode
+    titre: Test
+    texte: 'Réactif du biuret : coloration violette en présence de protéines.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Violet = protéines présentes.</mark>
+- titre: Alcool ou acide ?
+  difficulte: 2
+  type: application
+  enonce: |
+    Nomme la famille de CH₃-CH₂-OH et de CH₃-COOH.
+  indice: Groupe caractéristique.
+  etapes:
+  - type: methode
+    titre: Familles
+    texte: '-OH : alcool (éthanol). -COOH : acide carboxylique (acide éthanoïque).'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Éthanol, alcool ; acide éthanoïque, acide carboxylique.</mark>

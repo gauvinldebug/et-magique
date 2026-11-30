@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le sucré se perçoit partout sur la langue.</mark>
+- titre: La texture
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne trois descripteurs de texture et un aliment pour chacun.
+  indice: Ce qu'on sent en bouche.
+  etapes:
+  - type: methode
+    titre: Exemples
+    texte: Croquant (pomme), fondant (chocolat), onctueux (crème), croustillant (chips).
+  - type: conc
+    titre: Réponse
+    texte: <mark>La texture est perçue par le toucher en bouche.</mark>

@@ -44,3 +44,32 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Tension × 10, pertes ÷ 100.</mark> D'où les transformateurs sur le réseau.
+- titre: Consommation d'un congélateur
+  difficulte: 2
+  type: application
+  enonce: |
+    Un congélateur de 150 W fonctionne 10 h par jour. Calcule son énergie consommée en un an (365 jours), en kWh.
+  indice: E = P × t.
+  etapes:
+  - type: calcul
+    titre: Par jour
+    texte: 0,150 kW × 10 h = 1,5 kWh.
+  - type: calcul
+    titre: Par an
+    texte: 1,5 × 365 ≈ 548 kWh.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 548 kWh par an.</mark>
+- titre: Loi d'Ohm
+  difficulte: 1
+  type: application
+  enonce: |
+    Une résistance de 100 Ω est traversée par 0,2 A. Quelle tension à ses bornes ?
+  indice: U = R × I.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: U = 100 × 0,2 = 20 V.
+  - type: conc
+    titre: Réponse
+    texte: <mark>U = 20 V.</mark>

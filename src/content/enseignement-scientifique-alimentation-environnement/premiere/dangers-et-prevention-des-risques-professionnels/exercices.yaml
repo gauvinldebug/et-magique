@@ -74,3 +74,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les gants complètent la prévention, ils ne la remplacent pas.</mark>
+- titre: Le pictogramme
+  difficulte: 2
+  type: application
+  enonce: |
+    Un bidon porte un pictogramme avec une main et une surface rongées. Que signifie-t-il et quelles protections porter ?
+  indice: Danger chimique.
+  etapes:
+  - type: methode
+    titre: Sens
+    texte: 'Produit corrosif : brûlures de la peau et des yeux.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Porter gants et lunettes, ne jamais mélanger avec un autre produit.</mark>

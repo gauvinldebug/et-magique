@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Baisse des œstrogènes.
   revoir: cours
+- question: 'L''échographie utilise :'
+  choix:
+  - un traceur radioactif
+  - des ultrasons
+  - des rayons X
+  - un champ magnétique
+  bonne: 1
+  explication: Sans danger, elle sert notamment en obstétrique.
+  revoir: cours
+- question: 'Une fracture ouverte :'
+  choix:
+  - perce la peau
+  - ne fait pas mal
+  - touche un ligament
+  - est une entorse
+  bonne: 0
+  explication: Risque infectieux élevé.
+  revoir: cours

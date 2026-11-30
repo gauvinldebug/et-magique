@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Nuance
     texte: <mark>Le riz n'a pas de goût sucré, mais il apporte beaucoup de glucides qui deviennent du glucose.</mark>
+- titre: Saturé ou insaturé ?
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi l'huile d'olive est-elle liquide et le beurre solide à température ambiante ?
+  indice: Doubles liaisons.
+  etapes:
+  - type: methode
+    titre: Explication
+    texte: L'huile contient surtout des acides gras insaturés (doubles liaisons, chaînes coudées) ; le beurre surtout des saturés.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les insaturés ont un point de fusion plus bas.</mark>

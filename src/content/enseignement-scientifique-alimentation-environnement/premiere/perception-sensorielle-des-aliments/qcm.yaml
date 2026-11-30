@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Chaîne sensitive.
   revoir: cours
+- question: 'Un jury d''analyse sensorielle doit :'
+  choix:
+  - fumer avant la séance
+  - goûter dans des conditions contrôlées
+  - connaître le prix du produit
+  - discuter avant de noter
+  bonne: 1
+  explication: On limite les biais.
+  revoir: cours

@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Un produit décongelé se garde au froid et se consomme rapidement, sans recongélation.</mark>
+- titre: La zone dangereuse
+  difficulte: 2
+  type: application
+  enonce: |
+    Entre quelles températures les bactéries se multiplient-elles le plus vite ? Quelle conséquence en cuisine ?
+  indice: Pense au refroidissement rapide.
+  etapes:
+  - type: methode
+    titre: Zone
+    texte: Environ entre +10 °C et +63 °C.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Il faut traverser vite cette zone : refroidir de 63 °C à 10 °C en moins de 2 h.</mark>'

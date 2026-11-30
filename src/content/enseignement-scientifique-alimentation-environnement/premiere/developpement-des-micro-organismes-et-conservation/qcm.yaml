@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Froid.
   revoir: cours
+- question: 'La pasteurisation :'
+  choix:
+  - se fait à -18 °C
+  - détruit la plupart des micro-organismes pathogènes
+  - détruit toutes les spores
+  - conserve sans limite
+  bonne: 1
+  explication: Le produit reste à conserver au froid.
+  revoir: cours

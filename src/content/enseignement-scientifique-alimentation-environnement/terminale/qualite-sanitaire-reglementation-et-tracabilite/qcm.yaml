@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Réception.
   revoir: cours
+- question: 'L''étiquetage DLC signifie :'
+  choix:
+  - date limite de consommation, à ne pas dépasser
+  - date de durabilité minimale
+  - date de livraison
+  - date de cuisson
+  bonne: 0
+  explication: Après la DLC, le produit est dangereux.
+  revoir: cours

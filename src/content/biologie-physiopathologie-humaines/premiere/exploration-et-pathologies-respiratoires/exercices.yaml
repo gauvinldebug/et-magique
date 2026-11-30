@@ -35,3 +35,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le sang transporte moins d'O₂ vers les muscles, qui manquent d'oxygène plus vite.</mark>
+- titre: Lire une spirométrie
+  difficulte: 2
+  type: application
+  enonce: |
+    Un patient a un VEMS de 1,8 L et une capacité vitale de 4 L. Calcule le rapport de Tiffeneau et interprète (normal au-dessus de 0,7).
+  indice: VEMS / CV.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 1,8 / 4 = 0,45.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>0,45 < 0,7 : syndrome obstructif, comme dans l''asthme ou la BPCO.</mark>'
+- titre: La BPCO
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelle est la principale cause de la BPCO et comment la prévenir ?
+  indice: Tabac.
+  etapes:
+  - type: methode
+    titre: Cause
+    texte: Le tabagisme, qui enflamme et rétrécit les bronches.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Arrêter de fumer et éviter les expositions professionnelles aux poussières.</mark>

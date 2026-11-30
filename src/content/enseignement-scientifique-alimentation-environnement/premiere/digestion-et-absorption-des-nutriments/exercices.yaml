@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>La bile n''est pas une enzyme : elle prépare le travail de la lipase.</mark>'
+- titre: Le rôle de l'estomac
+  difficulte: 2
+  type: application
+  enonce: |
+    Décris deux actions de l'estomac sur le bol alimentaire.
+  indice: Mécanique et chimique.
+  etapes:
+  - type: methode
+    titre: Actions
+    texte: Brassage mécanique par les muscles ; action chimique de l'acide et de la pepsine sur les protéines.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il malaxe et commence la digestion des protéines.</mark>

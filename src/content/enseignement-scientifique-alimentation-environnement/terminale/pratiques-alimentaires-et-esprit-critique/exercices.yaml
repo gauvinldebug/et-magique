@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Un plat végétarien doit être pensé comme un plat complet, pas comme une assiette amputée.</mark>
+- titre: Une affirmation à vérifier
+  difficulte: 2
+  type: methode
+  enonce: |
+    Un site affirme : « Le jus de citron détox le foie. » Comment vérifier ?
+  indice: Sources.
+  etapes:
+  - type: methode
+    titre: Méthode
+    texte: Chercher qui parle, s'il existe des études sérieuses, et ce qu'en disent les autorités de santé.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Aucune preuve : le foie élimine seul les toxines, le mot « détox » est un argument commercial.</mark>'

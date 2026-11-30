@@ -74,3 +74,16 @@ exercices:
   - type: conc
     titre: Nuance
     texte: <mark>Il faut en parler tôt au médecin du travail et adapter les gestes et le poste.</mark>
+- titre: Le plan de travail
+  difficulte: 2
+  type: application
+  enonce: |
+    Un commis de 1,85 m travaille sur un plan de travail bas. Quel risque et quelle solution ?
+  indice: Dos penché.
+  etapes:
+  - type: methode
+    titre: Risque
+    texte: Flexion du dos prolongée, douleurs lombaires.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rehausser le plan de travail ou utiliser un support pour travailler à hauteur des coudes.</mark>

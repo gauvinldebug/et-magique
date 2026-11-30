@@ -38,3 +38,32 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Eau, eau, pH, dioxygène, température.</mark>
+- titre: Calculer une croissance
+  difficulte: 2
+  type: application
+  enonce: |
+    Une bactérie se divise toutes les 20 min. Combien de bactéries à partir d'une seule après 2 h ?
+  indice: Nombre de divisions.
+  etapes:
+  - type: calcul
+    titre: Divisions
+    texte: 120 / 20 = 6.
+  - type: calcul
+    titre: Population
+    texte: 2⁶ = 64.
+  - type: conc
+    titre: Réponse
+    texte: <mark>64 bactéries.</mark>
+- titre: La chaîne du froid
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi la rupture de la chaîne du froid est-elle dangereuse même si on recongèle ensuite ?
+  indice: Le froid tue-t-il ?
+  etapes:
+  - type: methode
+    titre: Explication
+    texte: Le froid stoppe la multiplication mais ne tue pas les bactéries ; celles qui se sont multipliées restent.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La contamination acquise pendant la rupture persiste.</mark>

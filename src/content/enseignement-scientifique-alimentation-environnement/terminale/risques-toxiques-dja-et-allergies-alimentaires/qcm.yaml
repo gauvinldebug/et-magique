@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Contaminant de cuisson.
   revoir: cours
+- question: 'Le choc anaphylactique est :'
+  choix:
+  - une intolérance légère
+  - une indigestion
+  - une carence
+  - une réaction allergique grave et rapide
+  bonne: 3
+  explication: Il nécessite de l'adrénaline et les secours.
+  revoir: cours

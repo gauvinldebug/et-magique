@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Digestion.
   revoir: cours
+- question: 'L''amidon est :'
+  choix:
+  - un lipide
+  - une protéine
+  - une vitamine
+  - un polymère de glucose
+  bonne: 3
+  explication: Glucide complexe de réserve des végétaux.
+  revoir: cours

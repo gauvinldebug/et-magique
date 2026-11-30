@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Libéré dans la fente synaptique.
   revoir: cours
+- question: 'La myéline :'
+  choix:
+  - accélère la conduction de l'influx nerveux
+  - produit les hormones
+  - contracte le muscle
+  - forme l'os
+  bonne: 0
+  explication: Gaine isolante autour des axones.
+  revoir: cours
+- question: 'Un muscle squelettique se contracte grâce :'
+  choix:
+  - à la myéline
+  - au calcium osseux seulement
+  - au cartilage
+  - au glissement de l'actine et de la myosine
+  bonne: 3
+  explication: Les filaments glissent les uns sur les autres.
+  revoir: cours

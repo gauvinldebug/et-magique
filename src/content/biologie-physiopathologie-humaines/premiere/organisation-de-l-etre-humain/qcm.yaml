@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Siège de la respiration cellulaire.
   revoir: cours
+- question: 'Le noyau d''une cellule contient :'
+  choix:
+  - les ribosomes uniquement
+  - l'ADN
+  - l'hémoglobine
+  - le glycogène
+  bonne: 1
+  explication: Il porte l'information génétique.
+  revoir: cours
+- question: 'Le cœur est situé dans :'
+  choix:
+  - la cavité thoracique
+  - la cavité abdominale
+  - la cavité pelvienne
+  - la cavité crânienne
+  bonne: 0
+  explication: Dans le médiastin, entre les poumons.
+  revoir: cours

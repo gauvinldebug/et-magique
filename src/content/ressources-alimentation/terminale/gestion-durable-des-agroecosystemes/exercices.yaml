@@ -41,3 +41,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Il faut agir à l'échelle du bassin versant</mark>, avec les agriculteurs, les collectivités, le syndicat de rivière et les services de l'État.
+- titre: La lutte biologique
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne un exemple de lutte biologique contre un ravageur.
+  indice: Un auxiliaire.
+  etapes:
+  - type: methode
+    titre: Exemple
+    texte: Lâcher des coccinelles contre les pucerons, ou des trichogrammes contre la pyrale du maïs.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Utiliser un prédateur ou parasite naturel du ravageur.</mark>
+- titre: La haie
+  difficulte: 2
+  type: application
+  enonce: |
+    Cite trois services rendus par une haie dans un agroécosystème.
+  indice: Biodiversité, eau, vent.
+  etapes:
+  - type: methode
+    titre: Services
+    texte: Abri pour les auxiliaires, brise-vent, limitation de l'érosion et du ruissellement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Biodiversité, protection du sol et des cultures.</mark>

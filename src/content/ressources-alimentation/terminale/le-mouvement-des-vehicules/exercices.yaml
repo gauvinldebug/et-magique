@@ -44,3 +44,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>W = −192 kJ, F = 6 000 N</mark> ; l'énergie a été transférée thermiquement aux freins et à l'air.
+- titre: Énergie cinétique d'un tracteur
+  difficulte: 2
+  type: application
+  enonce: |
+    Un tracteur de 4 000 kg roule à 10 m/s. Calcule son énergie cinétique.
+  indice: Ec = ½ m v².
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 0,5 × 4 000 × 10² = 200 000 J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ec = 200 kJ.</mark>
+- titre: Convertir une vitesse
+  difficulte: 1
+  type: application
+  enonce: |
+    Convertis 72 km/h en m/s.
+  indice: Divise par 3,6.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 72 / 3,6 = 20 m/s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>20 m/s.</mark>
