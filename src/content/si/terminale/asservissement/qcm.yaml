@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Compromis.
   revoir: cours
+- question: 'L''action intégrale d''un correcteur permet surtout :'
+  choix:
+  - d'annuler l'écart statique
+  - de supprimer le capteur
+  - de réduire le prix
+  - d'augmenter le dépassement volontairement
+  bonne: 0
+  explication: Elle accumule l'écart tant qu'il existe.
+  revoir: cours
+- question: 'Le dépassement se calcule par :'
+  choix:
+  - consigne − valeur finale
+  - valeur finale / consigne
+  - temps de réponse / consigne
+  - (valeur max − valeur finale) / valeur finale
+  bonne: 3
+  explication: On l'exprime en pourcentage.
+  revoir: cours

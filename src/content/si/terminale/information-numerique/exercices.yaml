@@ -23,3 +23,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Environ 12,9 mV par pas et 2,58 V.</mark>
+- titre: Binaire et hexadécimal
+  difficulte: 2
+  type: application
+  enonce: |
+    Convertis 1010 1100 en hexadécimal puis en décimal.
+  indice: Grouper par 4 bits.
+  etapes:
+  - type: calcul
+    titre: Hexadécimal
+    texte: 1010 = A, 1100 = C, donc 0xAC.
+  - type: calcul
+    titre: Décimal
+    texte: A × 16 + C = 10 × 16 + 12 = 172.
+  - type: conc
+    titre: Réponse
+    texte: <mark>0xAC = 172.</mark>
+- titre: Rapport cyclique
+  difficulte: 2
+  type: application
+  enonce: |
+    Un moteur est alimenté en MLI sous 12 V. Quel rapport cyclique donne une tension moyenne de 9 V ?
+  indice: U moy = α × U.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: α = 9 / 12 = 0,75, soit 75 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un rapport cyclique de 75 %.</mark>
+- titre: Débit de données
+  difficulte: 3
+  type: methode
+  enonce: |
+    Une station météo lit 4 capteurs codés sur 12 bits, 10 fois par seconde. Quel débit minimal faut-il, en bits/s puis en octets/s ?
+  indice: Capteurs × bits × fréquence.
+  etapes:
+  - type: calcul
+    titre: Débit
+    texte: 4 × 12 × 10 = 480 bits/s.
+  - type: calcul
+    titre: Octets
+    texte: 480 / 8 = 60 octets/s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>480 bits/s, soit 60 octets/s, hors en-têtes de trame.</mark>

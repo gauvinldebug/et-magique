@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Conservation de la puissance.
   revoir: cours
+- question: 'Quand une vis de pas 5 mm fait un tour, l''écrou avance de :'
+  choix:
+  - 2π × 5 mm
+  - 1 mm
+  - 5 mm
+  - 5 cm
+  bonne: 2
+  explication: C'est la définition du pas.
+  revoir: cours
+- question: 'Passer de 0 à 2 m/s en 4 s correspond à une accélération de :'
+  choix:
+  - 4 m/s²
+  - 0,5 m/s²
+  - 8 m/s²
+  - 2 m/s²
+  bonne: 1
+  explication: a = 2 / 4.
+  revoir: cours

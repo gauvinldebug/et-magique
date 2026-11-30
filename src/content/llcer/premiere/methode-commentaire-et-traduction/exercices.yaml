@@ -23,3 +23,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>La problématique relie description et émotion.</mark>
+- titre: Present perfect
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduis : *She has been waiting for him since dawn.*
+  indice: Present perfect + since.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Present perfect progressif : l''action commencée dans le passé continue au moment présent.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle l'attend depuis l'aube.</mark>
+- titre: Chassé-croisé
+  difficulte: 3
+  type: methode
+  enonce: |
+    Traduis : *He swam across the river.* puis *She ran out of the house.*
+  indice: Le verbe anglais dit la manière, la particule la direction.
+  etapes:
+  - type: methode
+    titre: Méthode
+    texte: La particule (across, out) devient le verbe français ; le verbe anglais devient un complément de manière.
+  - type: methode
+    titre: Traductions
+    texte: Il traversa la rivière à la nage. Elle sortit de la maison en courant.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il traversa la rivière à la nage ; elle sortit de la maison en courant.</mark>
+- titre: Procédé, citation, effet
+  difficulte: 2
+  type: application
+  enonce: |
+    Rédige en anglais une phrase d'analyse à partir de : comparaison *her eyes were like frozen lakes* ; effet : froideur.
+  indice: Procédé + citation + effet.
+  etapes:
+  - type: methode
+    titre: Schéma
+    texte: Nommer le procédé, citer, expliquer l'effet.
+  - type: conc
+    titre: Réponse
+    texte: <mark>The simile "her eyes were like frozen lakes" suggests the character's coldness and distance.</mark>

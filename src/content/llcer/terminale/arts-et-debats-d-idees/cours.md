@@ -53,6 +53,45 @@ Billie Holiday chante *Strange Fruit* (1939) contre les lynchages. Bob Dylan éc
 
 Jonathan Swift, dans *A Modest Proposal* (1729), propose avec un sérieux glacial que les pauvres d'Irlande vendent leurs enfants comme nourriture. L'horreur de la proposition dénonce l'indifférence des puissants face à la misère.
 
+## 5. Femmes, voix et luttes
+
+Les débats d'idées passent aussi par la littérature et les arts consacrés aux droits des femmes.
+
+**Mary Wollstonecraft**, dans *A Vindication of the Rights of Woman* (1792), réclame une éducation égale pour les filles : si les femmes paraissent frivoles, c'est qu'on les a privées de raison par l'éducation. **Virginia Woolf**, dans *A Room of One's Own* (1929), affirme qu'une femme doit avoir « de l'argent et une chambre à soi » pour écrire. Elle imagine Judith, la sœur fictive de Shakespeare, aussi douée que lui mais condamnée au silence.
+
+Au XXe siècle, les **suffragettes** britanniques, menées par Emmeline Pankhurst, obtiennent le droit de vote en 1918 puis en 1928. Leur devise, *Deeds, not words* (« des actes, pas des mots »), montre que le combat se mène aussi hors des livres.
+
+Aujourd'hui, des autrices comme **Margaret Atwood** ou **Chimamanda Ngozi Adichie** (*We Should All Be Feminists*, 2014) prolongent ce débat.
+
+## 6. Analyser une œuvre engagée
+
+Pour commenter un document engagé (discours, chanson, affiche, photographie), on peut suivre une grille :
+
+1. **Le contexte** : quelle situation historique, quel combat ?
+2. **L'émetteur et le destinataire** : qui parle, à qui, depuis quelle position ?
+3. **Les procédés** : anaphore, appel à l'émotion (*pathos*), références partagées (Bible, textes fondateurs), ironie, symboles visuels.
+4. **La portée** : l'œuvre a-t-elle changé quelque chose ? Comment est-elle reçue aujourd'hui ?
+
+Une image se commente comme un texte : cadrage, couleurs, regard des personnages, légende. La photographie de Rosa Parks assise dans le bus, ou celle du *Black Power salute* aux Jeux de Mexico en 1968, sont devenues des symboles en partie grâce à leur composition.
+
+## 7. Repères chronologiques
+
+Pour situer un document engagé, quelques dates suffisent :
+
+- 1729 : *A Modest Proposal* de Swift ;
+- 1792 : *A Vindication of the Rights of Woman* de Wollstonecraft ;
+- 1852 : *Uncle Tom's Cabin* de Harriet Beecher Stowe, roman contre l'esclavage, immense succès ;
+- 1865 : abolition de l'esclavage aux États-Unis (13e amendement) ;
+- années 1920 : Harlem Renaissance ;
+- 1928 : droit de vote des femmes à égalité avec les hommes au Royaume-Uni ;
+- 1955 : Rosa Parks et le boycott des bus de Montgomery ;
+- 1963 : *I Have a Dream* ;
+- 1964 : *Civil Rights Act*, qui interdit la ségrégation ;
+- 1965 : *Voting Rights Act* ;
+- 2013 : naissance du mouvement *Black Lives Matter*.
+
+Ces repères montrent que l'art accompagne souvent les combats avant qu'ils n'aboutissent dans la loi. *Uncle Tom's Cabin* a contribué à rallier l'opinion du Nord à la cause abolitionniste ; Lincoln aurait accueilli son autrice en disant : « Voilà donc la petite femme qui a déclenché cette grande guerre. » L'anecdote est sans doute inventée, mais elle dit bien le pouvoir prêté à la littérature.
+
 ## Exemple guidé
 
 Pourquoi l'anaphore rend-elle *I Have a Dream* si puissant ?

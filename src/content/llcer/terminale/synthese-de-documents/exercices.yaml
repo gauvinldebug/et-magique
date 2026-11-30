@@ -23,3 +23,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Un axe qui croise les deux points de vue.</mark>
+- titre: Présenter le dossier
+  difficulte: 2
+  type: application
+  enonce: |
+    Rédige en anglais la phrase de présentation d'un dossier composé d'un extrait de *The Grapes of Wrath* (Steinbeck, 1939), d'une photographie de Dorothea Lange (1936) et d'un article de 2020 sur les migrants climatiques.
+  indice: Nature, auteur, date.
+  etapes:
+  - type: methode
+    titre: Structure
+    texte: The dossier is made up of + liste des documents avec nature, auteur, date.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>The dossier is made up of three documents: an extract from John Steinbeck''s novel The Grapes of Wrath (1939), a photograph by Dorothea Lange (1936) and a press article published in 2020 about climate migrants.</mark>'
+- titre: Décrire une image
+  difficulte: 1
+  type: application
+  enonce: |
+    Traduis : au premier plan, un gros plan, à l'arrière-plan, la légende.
+  indice: Vocabulaire de l'image.
+  etapes:
+  - type: methode
+    titre: Traductions
+    texte: In the foreground, a close-up, in the background, the caption.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Foreground, close-up, background, caption.</mark>
+- titre: Une seule idée par partie
+  difficulte: 3
+  type: piege
+  enonce: |
+    Un élève fait une partie par document. Pourquoi est-ce pénalisé et comment corriger ?
+  indice: Tissage.
+  etapes:
+  - type: methode
+    titre: Problème
+    texte: 'C''est une juxtaposition de résumés, pas une synthèse : aucun lien n''est construit.'
+  - type: methode
+    titre: Correction
+    texte: Organiser chaque partie autour d'une idée, et y confronter au moins deux documents.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque partie doit croiser plusieurs documents autour d'une idée.</mark>

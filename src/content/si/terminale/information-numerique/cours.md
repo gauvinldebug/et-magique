@@ -64,6 +64,21 @@ La conversion n'est pas continue : le CAN prend des mesures à une fréquence d'
 
 Un **protocole** fixe les règles de l'échange : format des trames, vitesse, adresse du destinataire, contrôle d'erreur.
 
+## 5. Coder des caractères et des nombres négatifs
+
+Un microcontrôleur manipule aussi du texte et des nombres signés.
+
+- Le code **ASCII** associe un nombre à chaque caractère : « A » vaut 65 (0x41), « a » vaut 97, « 0 » vaut 48. Un caractère occupe un octet. Le code **UTF-8** étend ce principe à tous les alphabets, avec 1 à 4 octets par caractère.
+- Les **entiers signés** utilisent le **complément à deux** : sur 8 bits, on code de −128 à +127. Le bit de poids fort indique le signe. Pour coder −5, on écrit 5 (0000 0101), on inverse les bits (1111 1010) et on ajoute 1 : 1111 1011.
+
+Quand un calcul dépasse la plage possible, on obtient un **débordement** : sur 8 bits non signés, 255 + 1 donne 0. Ce type d'erreur a causé de vraies pannes, comme l'échec du premier vol d'Ariane 5 en 1996.
+
+## 6. La MLI : du numérique vers l'analogique
+
+Pour commander la vitesse d'un moteur ou la luminosité d'une LED, un microcontrôleur utilise souvent la **MLI** (modulation de largeur d'impulsion, en anglais PWM). Il produit un signal carré qui alterne entre 0 et U à fréquence fixe. Le **rapport cyclique** α est la fraction du temps pendant laquelle le signal est à U.
+
+La tension moyenne vaut : U moy = α × U. Avec 12 V et α = 0,25, le moteur « voit » 3 V en moyenne. Le moteur, par son inertie, lisse ces impulsions. On peut aussi mesurer un débit de données : un système qui lit 8 capteurs sur 10 bits, 100 fois par seconde, produit 8 × 10 × 100 = 8 000 bits/s.
+
 ## Exemple guidé
 
 Un capteur de température donne 10 mV par °C. Il est relié à un CAN 10 bits sur 0-5 V. Le microcontrôleur lit N = 512.

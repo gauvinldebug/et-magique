@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: PFS.
   revoir: cours
+- question: 'Une liaison pivot parfaite transmet :'
+  choix:
+  - une force passant par l'axe, sans moment autour de l'axe
+  - uniquement un moment
+  - aucune action
+  - une force et un moment autour de l'axe
+  bonne: 0
+  explication: C'est pourquoi on calcule les moments au centre d'un pivot inconnu.
+  revoir: cours
+- question: 'Un solide soumis à trois forces non parallèles est en équilibre si leurs droites d''action sont :'
+  choix:
+  - parallèles
+  - de même intensité
+  - perpendiculaires
+  - concourantes et leur somme nulle
+  bonne: 3
+  explication: Le triangle des forces est fermé.
+  revoir: cours

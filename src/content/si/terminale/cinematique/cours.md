@@ -58,6 +58,28 @@ Pour un train d'engrenages simple : k = Z menant / Z mené, où Z est le nombre 
 
 Au rendement près, la puissance se conserve : si la vitesse est divisée par k, le couple est multiplié par k.
 
+## 4. Transformer une rotation en translation
+
+Beaucoup de systèmes doivent produire un mouvement rectiligne à partir d'un moteur qui tourne. Trois solutions sont courantes :
+
+- **Pignon-crémaillère** : un pignon de rayon R engrène sur une barre dentée. La crémaillère avance de v = R × ω. On le trouve dans les portails coulissants et les directions de voiture.
+- **Vis-écrou** : quand la vis fait un tour, l'écrou avance d'un **pas** p. La vitesse vaut v = p × N / 60, avec N en tr/min. Une vis de pas 4 mm tournant à 1 500 tr/min fait avancer l'écrou de 100 mm/s. Ce système est lent mais précis et peut fournir de grands efforts ; il est souvent **irréversible** (la charge ne peut pas faire tourner la vis).
+- **Tambour et câble** ou **poulie et courroie** : v = R × ω.
+
+Le choix dépend de la course, de la vitesse, de l'effort et de la précision nécessaires.
+
+## 5. Accélération et durée des phases
+
+Dans un profil trapèze, chaque phase se calcule séparément :
+
+- phase d'accélération : a = v / t ; distance = ½ × v × t (aire d'un triangle) ;
+- phase à vitesse constante : distance = v × t ;
+- phase de décélération : comme l'accélération, en sens inverse.
+
+Exemple : un chariot accélère de 0 à 1 m/s en 2 s, roule 6 s à 1 m/s, puis freine en 2 s. Distances : 1 m + 6 m + 1 m = 8 m. L'accélération vaut 0,5 m/s².
+
+En rotation, les mêmes formules s'appliquent avec ω (rad/s), α (rad/s²) et l'angle θ (rad). Pour convertir un angle en nombre de tours, on divise par 2π.
+
 ## Exemple guidé
 
 Un moteur tourne à 1 500 tr/min. Réducteur de rapport 1/25, puis tambour de rayon 0,08 m. Vitesse du câble ?

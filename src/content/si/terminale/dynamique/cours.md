@@ -59,6 +59,23 @@ C'est la phase d'accélération qui fixe le couple maximal du moteur.
 
 Dans une chaîne avec réducteur, l'inertie de la charge « vue » par le moteur est divisée par le carré du rapport de réduction. C'est l'une des raisons pour lesquelles on utilise des réducteurs : un petit moteur rapide peut entraîner une grosse charge lente.
 
+## 4. Les frottements
+
+Les frottements s'opposent toujours au mouvement. Deux modèles simples sont utilisés :
+
+- le **frottement sec** (loi de Coulomb) : entre deux solides qui glissent, la force tangentielle vaut T = f × N, où N est l'effort normal et f le coefficient de frottement (environ 0,1 pour de l'acier lubrifié, 0,6 à 0,8 pour un pneu sur route sèche) ;
+- le **frottement visqueux** : dans un fluide ou un palier lubrifié, l'effort est proportionnel à la vitesse. Il augmente quand on accélère.
+
+Dans le PFD, les frottements s'ajoutent au bilan avec un signe opposé au mouvement. Un chariot de 50 kg poussé avec 100 N et freiné par 20 N de frottements a une accélération a = (100 − 20) / 50 = 1,6 m/s².
+
+## 5. Énergie cinétique et freinage
+
+L'énergie cinétique accumulée pendant l'accélération doit être dissipée au freinage. Un véhicule de 1 000 kg à 10 m/s possède Ec = ½ × 1 000 × 10² = 50 000 J. Les freins la transforment en chaleur.
+
+Les systèmes modernes cherchent à **récupérer** cette énergie : un véhicule électrique utilise son moteur comme générateur pendant le freinage et recharge la batterie. Un ascenseur peut renvoyer de l'énergie au réseau quand il descend chargé.
+
+L'**inertie ramenée** permet aussi de calculer le temps d'accélération : pour un moteur de couple C entraînant une inertie totale J, α = C / J, et le temps pour atteindre ω vaut t = ω / α.
+
 ## Exemple guidé
 
 Monte-charge : m = 200 kg, accélération 0,5 m/s², tambour de rayon 0,1 m. Couple au tambour pendant l'accélération ?

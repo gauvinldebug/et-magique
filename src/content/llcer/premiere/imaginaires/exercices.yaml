@@ -23,3 +23,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Contrôler la langue, c'est contrôler la pensée.</mark>
+- titre: Le double
+  difficulte: 2
+  type: application
+  enonce: |
+    Explique en quelques lignes, en français puis en anglais, ce que représente Mr Hyde pour Dr Jekyll.
+  indice: Façade et refoulé.
+  etapes:
+  - type: methode
+    titre: Français
+    texte: 'Hyde est la part violente et cachée de Jekyll, libérée par la potion : le double révèle ce que la respectabilité victorienne refoule.'
+  - type: methode
+    titre: Anglais
+    texte: Hyde embodies Jekyll's hidden and violent side. He reveals what Victorian respectability represses.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Hyde est l'autre face de Jekyll, ce qu'il cache sous sa respectabilité.</mark>
+- titre: Lexique de la peur
+  difficulte: 1
+  type: application
+  enonce: |
+    Traduis : *dread*, *uncanny*, *eerie*, *to shiver*, *a haunted house*.
+  indice: Vocabulaire du gothique.
+  etapes:
+  - type: methode
+    titre: Traductions
+    texte: 'Dread : l''effroi. Uncanny : étrangement inquiétant. Eerie : sinistre, inquiétant. To shiver : frissonner. A haunted house : une maison hantée.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cinq mots utiles pour analyser l'atmosphère d'un texte.</mark>
+- titre: Utopie ou dystopie ?
+  difficulte: 3
+  type: piege
+  enonce: |
+    Un élève écrit : « 1984 est une utopie puisque le régime prétend créer une société parfaite. » Corrige.
+  indice: Point de vue du lecteur.
+  etapes:
+  - type: methode
+    titre: Distinction
+    texte: Le régime de Big Brother se présente comme idéal, mais le roman montre au lecteur une société d'oppression.
+  - type: methode
+    titre: Conclusion
+    texte: 'C''est le regard que l''œuvre porte sur cette société qui compte : 1984 est une dystopie, qui met en garde.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>1984 est une dystopie : l''utopie proclamée y devient un cauchemar.</mark>'

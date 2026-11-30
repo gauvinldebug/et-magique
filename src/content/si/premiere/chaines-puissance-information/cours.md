@@ -59,6 +59,29 @@ L'énergie change de forme : électrique dans la batterie, mécanique de rotatio
 
 Pour chaque flèche, on se demande ce qui circule : une information (signal faible, logique ou analogique) ou une énergie (puissance). On précise la **nature** de l'énergie et ses grandeurs : tension et courant pour l'électrique, couple et vitesse de rotation pour la rotation, force et vitesse pour la translation.
 
+## 4. Choisir un capteur
+
+Les capteurs se classent selon le signal qu'ils fournissent :
+
+- **logique** (tout ou rien) : deux états seulement. Un bouton-poussoir, un capteur de fin de course, un détecteur de présence infrarouge, un interrupteur à lame souple (ILS) déclenché par un aimant ;
+- **analogique** : une tension qui varie de façon continue avec la grandeur mesurée. Une thermistance, un potentiomètre qui mesure une position angulaire, une photorésistance ;
+- **numérique** : le capteur envoie directement une valeur codée par une liaison (I2C, série). Un capteur de température et d'humidité intégré, un accéléromètre de téléphone.
+
+Pour choisir, on se demande : quelle grandeur ? quelle plage de mesure ? quelle précision ? quel type d'entrée offre le microcontrôleur ? Pour savoir si une porte est fermée, un capteur logique suffit. Pour connaître la position exacte d'un vantail, il faut un capteur analogique ou un codeur.
+
+## 5. Les actionneurs courants
+
+| Actionneur | Énergie reçue | Action produite |
+|---|---|---|
+| Moteur à courant continu | électrique | rotation, vitesse réglable par la tension |
+| Moteur pas à pas | électrique (impulsions) | rotation par petits angles précis |
+| Servomoteur | électrique + consigne | position angulaire asservie |
+| Vérin pneumatique | air comprimé | translation rapide |
+| Vérin hydraulique | huile sous pression | translation avec de très grands efforts |
+| Résistance chauffante | électrique | chaleur |
+
+Le choix dépend de l'effort, de la vitesse, de la précision et de l'énergie disponible. Une imprimante 3D utilise des moteurs pas à pas pour la précision ; une pelleteuse, des vérins hydrauliques pour la force.
+
 ## Exemple guidé
 
 Décrire un store banne motorisé avec capteur de vent.

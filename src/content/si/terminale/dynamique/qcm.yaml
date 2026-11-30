@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Effort supplémentaire.
   revoir: cours
+- question: 'L''énergie cinétique d''une voiture de 1 000 kg à 10 m/s vaut :'
+  choix:
+  - 50 000 J
+  - 10 000 J
+  - 100 000 J
+  - 5 000 J
+  bonne: 0
+  explication: Ec = ½ m v².
+  revoir: cours
+- question: 'Avec un réducteur de rapport 1/5, l''inertie de la charge vue par le moteur est divisée par :'
+  choix:
+  - '5'
+  - '10'
+  - 2,5
+  - '25'
+  bonne: 3
+  explication: Elle est divisée par le carré du rapport.
+  revoir: cours
