@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il exploite une tension variable.
   revoir: cours
+- question: La puissance active s'exprime en…
+  choix:
+  - watts
+  - voltampères
+  - var
+  - joules
+  bonne: 0
+  explication: C'est la puissance réellement consommée.
+  revoir: cours
+- question: On transporte l'électricité en haute tension pour…
+  choix:
+  - augmenter le courant
+  - produire plus d'énergie
+  - éviter les transformateurs
+  - réduire les pertes par effet Joule
+  bonne: 3
+  explication: Pertes = R I².
+  revoir: cours

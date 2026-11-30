@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: C'est une onde mécanique.
   revoir: cours
+- question: La période d'une onde est…
+  choix:
+  - sa longueur
+  - son amplitude
+  - la durée d'un motif qui se répète
+  - sa vitesse
+  bonne: 2
+  explication: T = 1/f.
+  revoir: cours
+- question: Une onde de fréquence 50 Hz a une période de…
+  choix:
+  - 0,5 s
+  - 20 ms
+  - 50 s
+  - 2 ms
+  bonne: 1
+  explication: 1/50 = 0,02 s.
+  revoir: cours

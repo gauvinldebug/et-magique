@@ -44,3 +44,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Lithium-ion : 0,5 kg contre 2,9 kg, indispensable pour un engin volant.</mark>'
+- titre: Autonomie d'un vélo
+  difficulte: 2
+  type: application
+  enonce: |
+    Un vélo électrique a une batterie de 36 V et 14 Ah. Le moteur consomme en moyenne 250 W. Calcule l'autonomie.
+  indice: E = U × Q.
+  etapes:
+  - type: calcul
+    titre: Énergie
+    texte: 36 × 14 = 504 Wh.
+  - type: conc
+    titre: Réponse
+    texte: <mark>504 / 250 ≈ 2 h.</mark>
+- titre: Temps de recharge
+  difficulte: 2
+  type: bac
+  enonce: |
+    Une batterie de voiture de 60 kWh est rechargée sur une borne de 7 kW avec un rendement de 90 %. Combien de temps pour une charge complète ?
+  indice: Énergie à fournir = 60 / 0,9.
+  etapes:
+  - type: calcul
+    titre: Énergie à fournir
+    texte: 60 / 0,9 ≈ 66,7 kWh.
+  - type: conc
+    titre: Réponse
+    texte: <mark>66,7 / 7 ≈ 9,5 h.</mark>

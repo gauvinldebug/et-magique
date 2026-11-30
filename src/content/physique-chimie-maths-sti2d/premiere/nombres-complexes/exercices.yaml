@@ -44,3 +44,32 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>AB = 5.</mark>
+- titre: Forme algébrique
+  difficulte: 2
+  type: application
+  enonce: |
+    Calcule (2 + 3i)(1 − i) et (2 + 3i) + (4 − 5i).
+  indice: i² = −1.
+  etapes:
+  - type: calcul
+    titre: Produit
+    texte: 2 − 2i + 3i − 3i² = 2 + i + 3 = 5 + i.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Produit 5 + i, somme 6 − 2i.</mark>
+- titre: Impédance
+  difficulte: 3
+  type: bac
+  enonce: |
+    Un dipôle a pour impédance complexe Z = 30 + 40i (en ohms). Calcule son module et l'argument arrondi au degré.
+  indice: '|Z| = √(a² + b²), tan θ = b/a.'
+  etapes:
+  - type: calcul
+    titre: Module
+    texte: √(900 + 1 600) = 50 Ω.
+  - type: calcul
+    titre: Argument
+    texte: tan θ = 40/30 donc θ ≈ 53°.
+  - type: conc
+    titre: Réponse
+    texte: <mark>|Z| = 50 Ω, argument ≈ 53°.</mark>

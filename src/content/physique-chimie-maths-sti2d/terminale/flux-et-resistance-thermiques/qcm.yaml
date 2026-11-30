@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: R = e/(λS).
   revoir: cours
+- question: Pour isoler une maison, on choisit un matériau…
+  choix:
+  - de faible conductivité thermique
+  - de forte conductivité
+  - métallique
+  - le plus fin possible
+  bonne: 0
+  explication: λ petit.
+  revoir: cours
+- question: Le flux thermique va spontanément…
+  choix:
+  - du froid vers le chaud
+  - dans les deux sens également
+  - jamais à travers un mur
+  - du chaud vers le froid
+  bonne: 3
+  explication: Second principe.
+  revoir: cours

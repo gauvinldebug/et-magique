@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: E = Δm c².
   revoir: cours
+- question: Le becquerel correspond à…
+  choix:
+  - une énergie
+  - une masse
+  - une désintégration par seconde
+  - une dose reçue
+  bonne: 2
+  explication: Unité d'activité.
+  revoir: cours
+- question: La demi-vie d'un noyau radioactif est…
+  choix:
+  - son âge
+  - la durée au bout de laquelle la moitié des noyaux s'est désintégrée
+  - la moitié de sa durée de vie
+  - sa masse divisée par 2
+  bonne: 1
+  explication: Notée t½.
+  revoir: cours

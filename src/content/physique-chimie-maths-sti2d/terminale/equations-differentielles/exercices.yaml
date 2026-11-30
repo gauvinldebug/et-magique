@@ -44,3 +44,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>θ(t) = 20 + 70 e^(−0,1t) ; environ 12,5 minutes.</mark>
+- titre: Charge d'un condensateur
+  difficulte: 3
+  type: bac
+  enonce: |
+    La tension aux bornes d'un condensateur vérifie u' + 100u = 500, avec u(0) = 0. Résous et donne la valeur finale.
+  indice: y' = ay + b.
+  etapes:
+  - type: calcul
+    titre: Solution
+    texte: u(t) = 5 + k e^(−100t), et u(0) = 0 donne k = −5.
+  - type: conc
+    titre: Réponse
+    texte: <mark>u(t) = 5(1 − e^(−100t)), qui tend vers 5 V.</mark>
+- titre: Décroissance
+  difficulte: 2
+  type: application
+  enonce: |
+    Résous y' = −0,5y avec y(0) = 8, puis calcule y(2).
+  indice: y = C e^(−0,5t).
+  etapes:
+  - type: calcul
+    titre: Solution
+    texte: y(t) = 8 e^(−0,5t).
+  - type: conc
+    titre: Réponse
+    texte: <mark>y(2) = 8 e^(−1) ≈ 2,94.</mark>

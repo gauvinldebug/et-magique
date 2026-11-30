@@ -44,3 +44,32 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Non : il recevrait 0,81 W et serait détruit par échauffement.</mark>'
+- titre: Choisir une résistance
+  difficulte: 2
+  type: application
+  enonce: |
+    On veut un courant de 20 mA dans un résistor alimenté sous 5 V. Quelle résistance choisir ?
+  indice: R = U / I.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: R = 5 / 0,020 = 250 Ω.
+  - type: conc
+    titre: Réponse
+    texte: <mark>250 Ω.</mark>
+- titre: Énergie dissipée
+  difficulte: 2
+  type: application
+  enonce: |
+    Un résistor de 100 Ω est traversé par 0,5 A pendant 10 min. Calcule l'énergie dissipée par effet Joule.
+  indice: P = R I².
+  etapes:
+  - type: calcul
+    titre: Puissance
+    texte: P = 100 × 0,25 = 25 W.
+  - type: calcul
+    titre: Énergie
+    texte: E = 25 × 600 = 15 000 J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>15 kJ.</mark>

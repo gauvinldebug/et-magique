@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Une seule sinusoïde.
   revoir: cours
+- question: La hauteur d'un son est liée…
+  choix:
+  - à la fréquence du fondamental
+  - à l'amplitude
+  - au nombre d'harmoniques
+  - au timbre
+  bonne: 0
+  explication: Grave ou aigu.
+  revoir: cours
+- question: Un signal carré contient…
+  choix:
+  - une seule fréquence
+  - aucune fréquence
+  - uniquement des infrasons
+  - de nombreuses harmoniques
+  bonne: 3
+  explication: Contrairement à un signal sinusoïdal.
+  revoir: cours

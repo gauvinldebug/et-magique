@@ -44,3 +44,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>440 g de CO₂.</mark>
+- titre: Nommer un alcane
+  difficulte: 1
+  type: application
+  enonce: |
+    Donne la formule brute du propane (3 atomes de carbone) et du butane (4 atomes).
+  indice: CₙH₂ₙ₊₂.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Propane C₃H₈, butane C₄H₁₀.</mark>
+- titre: Combustion du méthane
+  difficulte: 2
+  type: application
+  enonce: |
+    Écris et ajuste l'équation de la combustion complète du méthane CH₄.
+  indice: Carbone, hydrogène, puis oxygène.
+  etapes:
+  - type: calcul
+    titre: Équation
+    texte: CH₄ + 2 O₂ → CO₂ + 2 H₂O.
+  - type: conc
+    titre: Réponse
+    texte: <mark>CH₄ + 2 O₂ → CO₂ + 2 H₂O.</mark>

@@ -44,3 +44,35 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>y(2) ≈ 0,83 (valeur exacte ln 2 ≈ 0,69 : le pas est trop grand).</mark>'
+- titre: Primitive avec condition
+  difficulte: 2
+  type: application
+  enonce: |
+    Trouve la primitive F de f(x) = 6x² − 4 telle que F(1) = 5.
+  indice: Ajouter une constante.
+  etapes:
+  - type: calcul
+    titre: Primitive
+    texte: F(x) = 2x³ − 4x + k.
+  - type: calcul
+    titre: Condition
+    texte: 2 − 4 + k = 5 donc k = 7.
+  - type: conc
+    titre: Réponse
+    texte: <mark>F(x) = 2x³ − 4x + 7.</mark>
+- titre: Euler pas à pas
+  difficulte: 3
+  type: application
+  enonce: |
+    On sait que y' = 2y et y(0) = 1. Avec un pas h = 0,1, calcule y(0,1) et y(0,2) par la méthode d'Euler.
+  indice: y_{k+1} = y_k + h × y'_k.
+  etapes:
+  - type: calcul
+    titre: Premier pas
+    texte: y(0,1) ≈ 1 + 0,1 × 2 = 1,2.
+  - type: calcul
+    titre: Second pas
+    texte: y(0,2) ≈ 1,2 + 0,1 × 2,4 = 1,44.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1,2 puis 1,44 (la valeur exacte est e^0,4 ≈ 1,49).</mark>

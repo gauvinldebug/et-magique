@@ -44,3 +44,32 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Couper la source de chaleur et étouffer avec un couvercle ou une couverture anti-feu.</mark>
+- titre: Chaudière au gaz
+  difficulte: 2
+  type: application
+  enonce: |
+    Le pouvoir calorifique du gaz naturel est d'environ 50 MJ/kg. Quelle énergie libère la combustion de 3 kg ? Convertis en kWh.
+  indice: 1 kWh = 3,6 MJ.
+  etapes:
+  - type: calcul
+    titre: Énergie
+    texte: E = 3 × 50 = 150 MJ.
+  - type: calcul
+    titre: Conversion
+    texte: 150 / 3,6 ≈ 41,7 kWh.
+  - type: conc
+    titre: Réponse
+    texte: <mark>150 MJ, soit environ 41,7 kWh.</mark>
+- titre: Masse de CO₂ émise
+  difficulte: 3
+  type: bac
+  enonce: |
+    La combustion de 1 mol de méthane (16 g) produit 1 mol de CO₂ (44 g). Quelle masse de CO₂ produit la combustion de 4 kg de méthane ?
+  indice: Proportionnalité.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 4 000 / 16 = 250 mol, donc 250 × 44 = 11 000 g.
+  - type: conc
+    titre: Réponse
+    texte: <mark>11 kg de CO₂.</mark>

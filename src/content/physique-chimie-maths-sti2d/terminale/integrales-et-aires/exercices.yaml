@@ -44,3 +44,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>L''intégrale vaut 0 mais l''aire vaut 1 : les deux parties se compensent dans l''intégrale.</mark>'
+- titre: Aire sous une parabole
+  difficulte: 2
+  type: application
+  enonce: |
+    Calcule l'aire entre la courbe de f(x) = x² + 1, l'axe des abscisses et les droites x = 0 et x = 3.
+  indice: Primitive x³/3 + x.
+  etapes:
+  - type: calcul
+    titre: Primitive
+    texte: F(x) = x³/3 + x.
+  - type: conc
+    titre: Réponse
+    texte: <mark>F(3) − F(0) = 9 + 3 = 12 unités d'aire.</mark>
+- titre: Énergie électrique
+  difficulte: 3
+  type: bac
+  enonce: |
+    Un appareil consomme une puissance P(t) = 200 + 100 sin(t) (en W, t en heures) entre t = 0 et t = π. Calcule l'énergie consommée.
+  indice: E = ∫ P dt.
+  etapes:
+  - type: calcul
+    titre: Intégrale
+    texte: '[200t − 100 cos t] de 0 à π = 200π + 100 + 100.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>200π + 200 ≈ 828 Wh.</mark>

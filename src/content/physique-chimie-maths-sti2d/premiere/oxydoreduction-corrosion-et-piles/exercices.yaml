@@ -44,3 +44,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Oxydation au zinc (borne −) ; électrons du zinc vers le cuivre ; borne + : cuivre.</mark>'
+- titre: Demi-équations
+  difficulte: 2
+  type: application
+  enonce: |
+    Écris les demi-équations des couples Cu²⁺/Cu et Zn²⁺/Zn, puis l'équation de la réaction entre Cu²⁺ et Zn.
+  indice: Électrons échangés.
+  etapes:
+  - type: calcul
+    titre: Demi-équations
+    texte: Cu²⁺ + 2 e⁻ = Cu ; Zn = Zn²⁺ + 2 e⁻.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cu²⁺ + Zn → Cu + Zn²⁺.</mark>
+- titre: Protéger une coque
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une coque de bateau en acier est équipée de blocs de zinc. Explique leur rôle.
+  indice: Le métal le plus réducteur s'oxyde.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le zinc, plus réducteur que le fer, s''oxyde à sa place : c''est une anode sacrificielle qu''on remplace régulièrement.</mark>'

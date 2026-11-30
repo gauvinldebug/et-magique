@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Guidée par réflexions.
   revoir: cours
+- question: Le Wi-Fi utilise des ondes…
+  choix:
+  - ultraviolettes
+  - gamma
+  - radio (micro-ondes)
+  - sonores
+  bonne: 2
+  explication: Autour de 2,4 et 5 GHz.
+  revoir: cours
+- question: Le débit binaire s'exprime en…
+  choix:
+  - décibels
+  - bits par seconde
+  - hertz
+  - mètres
+  bonne: 1
+  explication: bit/s.
+  revoir: cours

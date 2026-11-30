@@ -44,3 +44,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>A = 4 ln 2 = ln 16.</mark>
+- titre: Temps de demi-décroissance
+  difficulte: 3
+  type: application
+  enonce: |
+    Une grandeur évolue en N(t) = N₀ e^(−0,2t). Au bout de combien de temps est-elle divisée par 2 ?
+  indice: e^(−0,2t) = 0,5.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: t = ln 2 / 0,2 ≈ 3,47.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 3,47 unités de temps.</mark>
+- titre: Étudier ln
+  difficulte: 2
+  type: application
+  enonce: |
+    Calcule la dérivée de f(x) = x − ln x sur ]0 ; +∞[ et son minimum.
+  indice: f'(x) = 1 − 1/x.
+  etapes:
+  - type: calcul
+    titre: Annulation
+    texte: f'(x) = 0 pour x = 1, négative avant, positive après.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Minimum f(1) = 1.</mark>

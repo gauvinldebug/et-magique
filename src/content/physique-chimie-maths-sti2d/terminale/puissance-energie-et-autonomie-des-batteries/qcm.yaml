@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Réaction réversible.
   revoir: cours
+- question: L'énergie stockée dans une batterie se calcule par…
+  choix:
+  - tension × capacité
+  - tension / capacité
+  - puissance / temps
+  - capacité / tension
+  bonne: 0
+  explication: E (Wh) = U (V) × Q (Ah).
+  revoir: cours
+- question: 1 Wh vaut…
+  choix:
+  - 1 000 J
+  - 60 J
+  - 1 J
+  - 3 600 J
+  bonne: 3
+  explication: 1 W pendant 3 600 s.
+  revoir: cours

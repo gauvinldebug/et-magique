@@ -44,3 +44,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>La force de frottement vaut 900 N, vers le haut.</mark>
+- titre: Freinage
+  difficulte: 2
+  type: application
+  enonce: |
+    Une voiture passe de 25 m/s à 0 en 5 s. Calcule son accélération moyenne.
+  indice: a = Δv / Δt.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: a = (0 − 25) / 5 = −5 m/s².
+  - type: conc
+    titre: Réponse
+    texte: '<mark>−5 m/s² : elle décélère de 5 m/s chaque seconde.</mark>'
+- titre: Conversion
+  difficulte: 1
+  type: application
+  enonce: |
+    Convertis 90 km/h en m/s et 15 m/s en km/h.
+  indice: Diviser ou multiplier par 3,6.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>90 / 3,6 = 25 m/s ; 15 × 3,6 = 54 km/h.</mark>

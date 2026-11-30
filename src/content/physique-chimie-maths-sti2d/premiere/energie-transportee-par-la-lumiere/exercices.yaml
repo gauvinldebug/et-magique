@@ -29,3 +29,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Environ 6 × 10¹⁰ W/m², soit 60 millions de fois l''irradiance solaire : de quoi fondre le métal.</mark>'
+- titre: Panneau solaire
+  difficulte: 2
+  type: application
+  enonce: |
+    Un panneau de 1,6 m² reçoit une irradiance de 800 W/m². Son rendement est de 20 %. Calcule la puissance électrique fournie.
+  indice: P reçue = E × S.
+  etapes:
+  - type: calcul
+    titre: Reçue
+    texte: 800 × 1,6 = 1 280 W.
+  - type: calcul
+    titre: Électrique
+    texte: 0,20 × 1 280 = 256 W.
+  - type: conc
+    titre: Réponse
+    texte: <mark>256 W.</mark>
+- titre: Énergie produite dans la journée
+  difficulte: 3
+  type: bac
+  enonce: |
+    Le panneau précédent produit en moyenne 256 W pendant 5 h. Combien de panneaux faut-il pour couvrir une consommation de 4 kWh par jour ?
+  indice: E = P × t.
+  etapes:
+  - type: calcul
+    titre: Un panneau
+    texte: 256 × 5 = 1 280 Wh = 1,28 kWh.
+  - type: calcul
+    titre: Nombre
+    texte: 4 / 1,28 ≈ 3,1.
+  - type: conc
+    titre: Réponse
+    texte: <mark>4 panneaux.</mark>
+- titre: Lumière et distance
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi l'irradiance d'une lampe diminue-t-elle quand on s'en éloigne, alors que celle du Soleil est presque la même partout sur Terre ?
+  indice: Répartition sur une surface.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La puissance de la lampe se répartit sur une surface de plus en plus grande. Le Soleil est si loin que quelques kilomètres de plus ne changent presque rien.</mark>

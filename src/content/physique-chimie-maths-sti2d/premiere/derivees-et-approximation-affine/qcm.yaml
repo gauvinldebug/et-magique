@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Le signe de la dérivée donne le sens de variation.
   revoir: cours
+- question: La dérivée de f(x) = 1/x est…
+  choix:
+  - −1/x²
+  - 1/x²
+  - ln x
+  - x
+  bonne: 0
+  explication: Sur ]0 ; +∞[ comme sur ]−∞ ; 0[.
+  revoir: cours
+- question: L'approximation affine de f au voisinage de a est…
+  choix:
+  - f(a) × x
+  - f'(a)
+  - f(x) − f(a)
+  - f(a) + f'(a)(x − a)
+  bonne: 3
+  explication: C'est la tangente.
+  revoir: cours

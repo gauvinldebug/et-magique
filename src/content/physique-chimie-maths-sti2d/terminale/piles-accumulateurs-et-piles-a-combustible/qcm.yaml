@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: La réaction est réversible.
   revoir: cours
+- question: La capacité d'un accumulateur s'exprime en…
+  choix:
+  - watts
+  - ohms
+  - ampères-heures
+  - volts
+  bonne: 2
+  explication: Quantité d'électricité.
+  revoir: cours
+- question: À la cathode d'une pile a lieu…
+  choix:
+  - une fusion
+  - une réduction
+  - une oxydation
+  - une combustion
+  bonne: 1
+  explication: L'anode est le siège de l'oxydation.
+  revoir: cours

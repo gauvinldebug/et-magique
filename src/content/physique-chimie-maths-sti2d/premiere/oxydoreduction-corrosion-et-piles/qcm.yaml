@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Au moins 10,5 % de chrome.
   revoir: cours
+- question: Un oxydant…
+  choix:
+  - ne réagit jamais
+  - est toujours un métal
+  - capte des électrons
+  - cède des électrons
+  bonne: 2
+  explication: Il est réduit.
+  revoir: cours
+- question: Dans une pile, les électrons circulent dans le circuit extérieur…
+  choix:
+  - ils ne circulent pas
+  - de la borne − vers la borne +
+  - de la borne + vers la borne −
+  - dans les deux sens à la fois
+  bonne: 1
+  explication: Le courant va dans l'autre sens.
+  revoir: cours

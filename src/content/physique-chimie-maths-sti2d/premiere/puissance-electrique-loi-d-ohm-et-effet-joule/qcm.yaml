@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: I est divisée par 10 et les pertes dépendent de I².
   revoir: cours
+- question: La loi d'Ohm s'écrit…
+  choix:
+  - U = R × I
+  - U = R / I
+  - P = U / I
+  - I = U × R
+  bonne: 0
+  explication: Pour un conducteur ohmique.
+  revoir: cours
+- question: L'effet Joule est utile dans…
+  choix:
+  - un moteur
+  - un panneau solaire
+  - une fibre optique
+  - un radiateur électrique
+  bonne: 3
+  explication: Il transforme l'énergie électrique en chaleur.
+  revoir: cours

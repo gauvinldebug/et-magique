@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: On change le signe de la partie imaginaire.
   revoir: cours
+- question: i² vaut…
+  choix:
+  - i
+  - '0'
+  - −1
+  - '1'
+  bonne: 2
+  explication: Définition de i.
+  revoir: cours
+- question: Un nombre complexe de partie réelle nulle est…
+  choix:
+  - négatif
+  - imaginaire pur
+  - réel
+  - nul forcément
+  bonne: 1
+  explication: Par exemple 3i.
+  revoir: cours

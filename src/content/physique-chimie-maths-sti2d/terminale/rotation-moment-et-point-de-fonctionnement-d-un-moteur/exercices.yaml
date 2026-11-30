@@ -44,3 +44,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>P ≈ 3,0 kW et rendement ≈ 86 %.</mark>
+- titre: Conversion de vitesse
+  difficulte: 1
+  type: application
+  enonce: |
+    Un moteur tourne à 1 500 tr/min. Calcule sa vitesse angulaire en rad/s.
+  indice: ω = 2π n / 60.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>ω = 2π × 1 500 / 60 ≈ 157 rad/s.</mark>
+- titre: Couple utile
+  difficulte: 2
+  type: bac
+  enonce: |
+    Un moteur fournit une puissance mécanique de 3 kW à 157 rad/s. Calcule son couple utile.
+  indice: P = C × ω.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>C = 3 000 / 157 ≈ 19,1 N·m.</mark>

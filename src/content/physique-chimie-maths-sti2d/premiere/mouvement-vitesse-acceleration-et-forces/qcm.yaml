@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: P = m × g.
   revoir: cours
+- question: Un mouvement rectiligne uniforme a…
+  choix:
+  - une vitesse constante en ligne droite
+  - une accélération constante non nulle
+  - une trajectoire circulaire
+  - une vitesse nulle
+  bonne: 0
+  explication: Principe d'inertie.
+  revoir: cours
+- question: L'unité de l'accélération est…
+  choix:
+  - m/s
+  - N
+  - km/h
+  - m/s²
+  bonne: 3
+  explication: Variation de vitesse par seconde.
+  revoir: cours

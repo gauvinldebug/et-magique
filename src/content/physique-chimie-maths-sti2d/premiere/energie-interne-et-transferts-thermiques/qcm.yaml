@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Jusqu'à l'équilibre thermique.
   revoir: cours
+- question: La convection est un transfert…
+  choix:
+  - avec déplacement de matière
+  - par rayonnement uniquement
+  - dans le vide
+  - sans matière
+  bonne: 0
+  explication: Dans les fluides.
+  revoir: cours
+- question: L'énergie interne d'un corps augmente quand…
+  choix:
+  - il refroidit
+  - il perd de la masse
+  - il est immobile
+  - il reçoit de l'énergie thermique ou du travail
+  bonne: 3
+  explication: ΔU = W + Q.
+  revoir: cours

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Principe fondamental de l'hydrostatique.
   revoir: cours
+- question: La pression s'exprime en…
+  choix:
+  - pascals
+  - newtons
+  - joules
+  - watts
+  bonne: 0
+  explication: 1 Pa = 1 N/m².
+  revoir: cours
+- question: La pression dans un liquide augmente avec…
+  choix:
+  - la surface du récipient
+  - la forme du récipient
+  - la couleur du liquide
+  - la profondeur
+  bonne: 3
+  explication: Principe fondamental de la statique des fluides.
+  revoir: cours

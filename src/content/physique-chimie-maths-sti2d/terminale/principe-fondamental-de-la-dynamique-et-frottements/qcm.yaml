@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Frottement et poids se compensent.
   revoir: cours
+- question: Si la somme des forces est constante et non nulle, le mouvement est…
+  choix:
+  - circulaire
+  - immobile
+  - uniformément varié
+  - uniforme
+  bonne: 2
+  explication: Accélération constante.
+  revoir: cours
+- question: Une force de frottement s'oppose…
+  choix:
+  - à rien
+  - au mouvement
+  - au poids
+  - à la réaction du sol
+  bonne: 1
+  explication: Elle est dirigée en sens inverse de la vitesse.
+  revoir: cours

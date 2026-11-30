@@ -44,3 +44,32 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Conduction, convection, rayonnement.</mark>
+- titre: Capacité thermique
+  difficulte: 2
+  type: application
+  enonce: |
+    On chauffe 2 kg d'eau de 15 °C à 65 °C. Calcule l'énergie nécessaire (c = 4 180 J·kg⁻¹·K⁻¹).
+  indice: Q = m c ΔT.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: Q = 2 × 4 180 × 50 = 418 000 J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>418 kJ.</mark>
+- titre: Temps de chauffe
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une bouilloire de 2 000 W chauffe 1 L d'eau de 20 °C à 100 °C. Estime la durée de chauffe si toute l'énergie va dans l'eau.
+  indice: Q = m c ΔT puis t = Q / P.
+  etapes:
+  - type: calcul
+    titre: Énergie
+    texte: Q = 1 × 4 180 × 80 = 334 400 J.
+  - type: calcul
+    titre: Durée
+    texte: t = 334 400 / 2 000 ≈ 167 s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 2 min 47 s (un peu plus en réalité, à cause des pertes).</mark>

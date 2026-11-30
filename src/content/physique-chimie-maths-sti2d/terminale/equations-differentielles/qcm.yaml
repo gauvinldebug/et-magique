@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Elle rend la solution unique.
   revoir: cours
+- question: Les solutions de y' = −2y sont…
+  choix:
+  - y = −2x + C
+  - y = C x²
+  - y = C e^(−2x)
+  - y = C e^(2x)
+  bonne: 2
+  explication: C réel quelconque.
+  revoir: cours
+- question: La solution de y' = ay + b tend, si a < 0, vers…
+  choix:
+  - l'infini
+  - −b/a
+  - '0'
+  - b
+  bonne: 1
+  explication: La solution constante.
+  revoir: cours

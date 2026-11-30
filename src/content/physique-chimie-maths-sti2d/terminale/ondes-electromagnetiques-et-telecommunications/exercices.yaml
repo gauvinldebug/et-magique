@@ -29,3 +29,42 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Leurs spectres occupent des bandes distinctes ; le récepteur filtre la bande choisie et démodule pour retrouver le son.</mark>
+- titre: Taille d'une antenne
+  difficulte: 2
+  type: application
+  enonce: |
+    Une antenne demi-onde a une longueur égale à λ/2. Calcule sa longueur pour un signal de 900 MHz (c = 3 × 10⁸ m/s).
+  indice: λ = c / f.
+  etapes:
+  - type: calcul
+    titre: Longueur d'onde
+    texte: λ = 3 × 10⁸ / 9 × 10⁸ ≈ 0,33 m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 17 cm.</mark>
+- titre: Débit
+  difficulte: 2
+  type: application
+  enonce: |
+    Une connexion fibre a un débit de 1 Gbit/s. Combien de temps faut-il pour télécharger un fichier de 2 Go ?
+  indice: 1 octet = 8 bits.
+  etapes:
+  - type: calcul
+    titre: Bits
+    texte: 2 Go = 16 Gbit.
+  - type: conc
+    titre: Réponse
+    texte: <mark>16 s (sans compter les pertes).</mark>
+- titre: Atténuation
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une fibre atténue le signal de 0,2 dB/km. Quelle atténuation sur 50 km ? La puissance reçue est-elle divisée par 10 ?
+  indice: 10 dB correspond à une division par 10.
+  etapes:
+  - type: calcul
+    titre: Atténuation
+    texte: 0,2 × 50 = 10 dB.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>10 dB : oui, la puissance est divisée par 10.</mark>'
