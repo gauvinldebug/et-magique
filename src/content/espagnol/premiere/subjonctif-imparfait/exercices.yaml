@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le pedí que me ayudara.</mark>
+- titre: Former le subjonctif imparfait
+  difficulte: 2
+  type: application
+  enonce: |
+    Donner la forme en -ra : a) hablar (yo) ; b) tener (nosotros) ; c) ser (ellos).
+  indice: On part de la 3e personne du pluriel de l'indefinido.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) hablara ; b) tuviéramos ; c) fueran.</mark>
+- titre: La concordance
+  difficulte: 3
+  type: application
+  enonce: |
+    Traduire : Mes parents voulaient que je revienne tôt.
+  indice: 'Verbe principal au passé : subjonctif imparfait.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Mis padres querían que volviera temprano.</mark>

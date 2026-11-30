@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Barcelona está en Cataluña.</mark>
+- titre: Ser ou estar
+  difficulte: 2
+  type: application
+  enonce: |
+    Compléter : a) Mi madre ___ médica. b) Hoy ___ cansado. c) Madrid ___ en el centro de España. d) La fiesta ___ en mi casa.
+  indice: 'Lieu d''un événement : ser.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) es ; b) estoy ; c) está ; d) es.</mark>
+- titre: Listo
+  difficulte: 3
+  type: application
+  enonce: |
+    Traduire : a) Il est intelligent. b) Il est prêt.
+  indice: Listo change de sens avec ser et estar.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) Es listo. b) Está listo.</mark>

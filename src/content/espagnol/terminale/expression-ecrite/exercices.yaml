@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Es : je sais que c''est cher. Sea : même si c''est cher (je ne sais pas encore).</mark>'
+- titre: Exprimer son opinion
+  difficulte: 2
+  type: application
+  enonce: |
+    Donner trois façons d'introduire une opinion en espagnol, dont une suivie du subjonctif.
+  indice: Creo que… / No creo que…
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Creo que… ; En mi opinión… ; No creo que + subjonctif (No creo que sea fácil).</mark>
+- titre: Conclure
+  difficulte: 2
+  type: methode
+  enonce: |
+    Rédiger une conclusion de deux phrases sur le sujet « ¿Las redes sociales nos acercan? »
+  indice: En conclusión, para concluir.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple : En conclusión, las redes sociales nos permiten estar en contacto, pero no sustituyen las relaciones reales. Hay que usarlas con moderación.</mark>'

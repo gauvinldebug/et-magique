@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Gracias por el regalo.</mark>
+- titre: Por ou para
+  difficulte: 2
+  type: application
+  enonce: |
+    Compléter : a) Estudio ___ aprobar. b) Gracias ___ tu ayuda. c) Este regalo es ___ ti. d) Paseamos ___ el parque.
+  indice: But, cause, destinataire, lieu traversé.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) para ; b) por ; c) para ; d) por.</mark>
+- titre: Traduire avec por et para
+  difficulte: 3
+  type: application
+  enonce: |
+    Traduire : Je pars pour Madrid mardi ; je voyage en train et je l'ai acheté pour 50 euros.
+  indice: Destination, moyen, prix.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Salgo para Madrid el martes; viajo en tren y lo compré por 50 euros.</mark>

@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Si tuviera más tiempo, leería más.</mark>
+- titre: Irréel du présent
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : Si j'avais de l'argent, je voyagerais en Argentine.
+  indice: Si + subjonctif imparfait, conditionnel.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Si tuviera dinero, viajaría a Argentina.</mark>
+- titre: Trois degrés
+  difficulte: 3
+  type: application
+  enonce: |
+    Compléter avec la bonne forme : a) Si llueve, ___ (quedarse, nosotros) en casa. b) Si lloviera, ___ (quedarse) en casa. c) Si hubiera llovido, ___ (quedarse) en casa.
+  indice: Présent + futur ; subjonctif imparfait + conditionnel ; plus-que-parfait + conditionnel passé.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) nos quedaremos ; b) nos quedaríamos ; c) nos habríamos quedado.</mark>

@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Ajouter un exemple américain : les peuples autochtones (mapuches au Chili, mayas au Guatemala).</mark>'
+- titre: Rattacher un document
+  difficulte: 2
+  type: methode
+  enonce: |
+    Un document parle des fresques murales de Diego Rivera au Mexique. À quel axe le rattacher, et avec quelle problématique ?
+  indice: Art et pouvoir.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Axe « Art et pouvoir » : comment l''art mural a-t-il servi à raconter l''histoire du peuple mexicain et à défendre un projet politique ?</mark>'
+- titre: Vocabulaire de la mémoire
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : la mémoire, la dictature, les disparus, la transition démocratique.
+  indice: Axe « Territoire et mémoire ».
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>la memoria, la dictadura, los desaparecidos, la transición democrática.</mark>

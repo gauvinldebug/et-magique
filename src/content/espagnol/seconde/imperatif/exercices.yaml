@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>¡No comas tanto!</mark>
+- titre: Donner des ordres
+  difficulte: 1
+  type: application
+  enonce: |
+    Mettre à l'impératif (tú) : a) hablar ; b) comer ; c) venir ; d) hacer.
+  indice: Venir et hacer sont irréguliers.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) habla ; b) come ; c) ven ; d) haz.</mark>
+- titre: Interdire
+  difficulte: 2
+  type: application
+  enonce: |
+    Mettre à la forme négative (tú) : a) habla ; b) come ; c) ven.
+  indice: La défense utilise le subjonctif.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) no hables ; b) no comas ; c) no vengas.</mark>

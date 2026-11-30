@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Me gustan los videojuegos.</mark>
+- titre: Me gusta ou me gustan
+  difficulte: 1
+  type: application
+  enonce: |
+    Compléter avec gusta ou gustan : a) Me ___ el chocolate. b) Te ___ los perros. c) Nos ___ bailar.
+  indice: Le verbe s'accorde avec ce qui plaît.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) gusta ; b) gustan ; c) gusta (infinitif).</mark>
+- titre: Parler de ses goûts
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : J'adore la musique, mais je n'aime pas les films d'horreur. Et toi ?
+  indice: Encantar fonctionne comme gustar.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Me encanta la música, pero no me gustan las películas de terror. ¿Y a ti?</mark>

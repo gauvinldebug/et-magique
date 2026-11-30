@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Las fotos, las saqué ayer.</mark>
+- titre: Choisir le temps
+  difficulte: 2
+  type: application
+  enonce: |
+    Compléter (en Espagne) : a) Esta mañana ___ (desayunar, yo) pan. b) En 2015 ___ (viajar, nosotros) a Perú.
+  indice: Période non terminée ou terminée ?
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) he desayunado ; b) viajamos.</mark>
+- titre: Les participes irréguliers
+  difficulte: 2
+  type: application
+  enonce: |
+    Donner le participe passé de : hacer, decir, ver, escribir, volver.
+  indice: Ils sont irréguliers.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>hecho, dicho, visto, escrito, vuelto.</mark>
