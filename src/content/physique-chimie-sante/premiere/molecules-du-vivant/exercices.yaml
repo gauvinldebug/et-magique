@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le test distingue les deux isomères par leur fonction.</mark>
+- titre: Biuret
+  difficulte: 2
+  type: application
+  enonce: |
+    Quel test met en évidence les protéines et quel est le résultat positif ?
+  indice: Réactif de Biuret.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le test au biuret : coloration violette en présence de protéines.</mark>'
+- titre: Rôles des molécules
+  difficulte: 2
+  type: application
+  enonce: |
+    Associe : glycogène, triglycérides, hémoglobine, ADN.
+  indice: Réserve, transport, information.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Glycogène : réserve de glucose. Triglycérides : réserve d''énergie. Hémoglobine : transport du dioxygène. ADN : information génétique.</mark>'
+- titre: Acides gras essentiels
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi certains acides gras sont-ils dits essentiels ?
+  indice: Synthèse impossible.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''organisme ne sait pas les fabriquer : ils doivent être apportés par l''alimentation (oméga-3, oméga-6).</mark>'

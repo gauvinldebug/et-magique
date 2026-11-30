@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Gaz toxique jaune-vert.
   revoir: cours
+- question: L'eau de Javel ne doit jamais être mélangée…
+  choix:
+  - à de l'eau froide
+  - à de l'eau tiède
+  - à rien
+  - à un produit acide
+  bonne: 3
+  explication: Dégagement de dichlore toxique.
+  revoir: cours
+- question: Un réducteur est une espèce qui…
+  choix:
+  - capte des protons
+  - ne réagit pas
+  - cède des électrons
+  - capte des électrons
+  bonne: 2
+  explication: Il est oxydé.
+  revoir: cours

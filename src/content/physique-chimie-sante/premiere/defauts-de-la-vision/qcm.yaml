@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: On additionne.
   revoir: cours
+- question: L'œil myope voit flou…
+  choix:
+  - de près
+  - partout
+  - seulement la nuit
+  - de loin
+  bonne: 3
+  explication: Image formée avant la rétine.
+  revoir: cours
+- question: La vergence s'exprime en…
+  choix:
+  - lux
+  - hertz
+  - dioptries
+  - mètres
+  bonne: 2
+  explication: δ = m⁻¹.
+  revoir: cours

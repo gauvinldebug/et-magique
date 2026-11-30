@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Polyholoside.
   revoir: cours
+- question: Le glucose est…
+  choix:
+  - un polyholoside
+  - un lipide
+  - une protéine
+  - un ose
+  bonne: 3
+  explication: C₆H₁₂O₆.
+  revoir: cours
+- question: L'eau iodée prend une couleur bleu-noir en présence…
+  choix:
+  - de lipides
+  - de protéines
+  - d'amidon
+  - de glucose
+  bonne: 2
+  explication: Test caractéristique.
+  revoir: cours

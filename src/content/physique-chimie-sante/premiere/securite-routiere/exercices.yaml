@@ -23,3 +23,39 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Environ 48 m sur route sèche et 77 m sur route mouillée.</mark>
+- titre: Distance de réaction
+  difficulte: 2
+  type: application
+  enonce: |
+    Un conducteur roule à 90 km/h et met 1 s à réagir. Quelle distance parcourt-il avant de freiner ?
+  indice: Convertir en m/s.
+  etapes:
+  - type: calcul
+    titre: Vitesse
+    texte: 90 / 3,6 = 25 m/s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>25 m.</mark>
+- titre: Distance d'arrêt
+  difficulte: 3
+  type: application
+  enonce: |
+    À 90 km/h, la distance de freinage sur route sèche est d'environ 40 m. Calcule la distance d'arrêt avec un temps de réaction de 1 s, puis de 2 s (fatigue, téléphone).
+  indice: Réaction + freinage.
+  etapes:
+  - type: calcul
+    titre: 1 s
+    texte: 25 + 40 = 65 m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>65 m, puis 90 m avec 2 s de réaction.</mark>
+- titre: Ceinture de sécurité
+  difficulte: 2
+  type: bac
+  enonce: |
+    Pourquoi la ceinture réduit-elle la gravité des blessures lors d'un choc ?
+  indice: Énergie cinétique et durée du choc.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle retient le passager, répartit la force sur le bassin et le thorax et allonge un peu la durée de la décélération, ce qui réduit les forces subies.</mark>

@@ -35,3 +35,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Rinçage abondant et prolongé à l'eau, puis avis médical.</mark>
+- titre: pH et dilution
+  difficulte: 2
+  type: application
+  enonce: |
+    Une solution d'acide chlorhydrique a un pH de 2. On la dilue 100 fois. Quel est le nouveau pH ?
+  indice: Chaque dilution par 10 augmente le pH de 1.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>pH = 4.</mark>
+- titre: Pictogrammes
+  difficulte: 2
+  type: application
+  enonce: |
+    Un détartrant porte le pictogramme « corrosif ». Quelles protections utiliser et quel geste en cas de projection dans l'œil ?
+  indice: Équipement et rinçage.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Gants et lunettes ; en cas de projection, rincer abondamment à l'eau pendant au moins 15 minutes et consulter.</mark>

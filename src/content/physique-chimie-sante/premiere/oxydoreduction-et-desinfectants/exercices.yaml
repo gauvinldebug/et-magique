@@ -35,3 +35,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le mélange a dégagé du dichlore ; il faut aérer, sortir de la pièce et ne jamais mélanger ces produits.</mark>
+- titre: Eau oxygénée
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi l'eau oxygénée est-elle un antiseptique ?
+  indice: Pouvoir oxydant.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est un oxydant qui détruit les micro-organismes en oxydant leurs constituants.</mark>
+- titre: Désinfectant ou antiseptique
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe : eau de Javel sur un plan de travail, Bétadine sur une plaie, alcool à 70° sur la peau avant une piqûre.
+  indice: Inerte ou vivant.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Désinfectant : eau de Javel (surfaces). Antiseptiques : Bétadine, alcool à 70° (tissus vivants).</mark>'

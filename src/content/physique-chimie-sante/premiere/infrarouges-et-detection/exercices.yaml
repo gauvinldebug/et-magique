@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Seule une source plus chaude et mobile modifie le rayonnement reçu et déclenche la lampe.</mark>
+- titre: Thermomètre frontal
+  difficulte: 2
+  type: application
+  enonce: |
+    Comment un thermomètre frontal sans contact mesure-t-il la température ?
+  indice: Rayonnement infrarouge.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il capte le rayonnement infrarouge émis par la peau, dont l'intensité dépend de la température.</mark>
+- titre: Caméra thermique
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi une caméra thermique permet-elle de repérer des personnes la nuit ?
+  indice: Tout corps chaud émet.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le corps humain, plus chaud que l'environnement, émet davantage d'infrarouges ; la caméra les détecte même sans lumière visible.</mark>
+- titre: Conversion de température
+  difficulte: 1
+  type: application
+  enonce: |
+    Convertis 37 °C en kelvins et 300 K en degrés Celsius.
+  indice: T(K) = θ(°C) + 273.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>310 K et 27 °C.</mark>

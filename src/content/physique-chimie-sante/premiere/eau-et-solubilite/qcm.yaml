@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Elles fuient l'eau.
   revoir: cours
+- question: Une molécule hydrophile…
+  choix:
+  - est apolaire
+  - a de l'affinité pour l'eau
+  - fuit l'eau
+  - est toujours une graisse
+  bonne: 1
+  explication: Comme le sucre.
+  revoir: cours
+- question: L'eau est un solvant…
+  choix:
+  - polaire
+  - apolaire
+  - huileux
+  - gazeux à 20 °C
+  bonne: 0
+  explication: Molécule coudée et polarisée.
+  revoir: cours

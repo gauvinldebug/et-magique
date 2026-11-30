@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>K⁺ est fixé, NO₃⁻ est lessivé : d''où la pollution des nappes par les nitrates.</mark>'
+- titre: Lessivage des nitrates
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi les nitrates épandus en excès se retrouvent-ils dans les nappes phréatiques ?
+  indice: Charge des ions.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les nitrates sont des ions négatifs peu retenus par le complexe argilo-humique, lui-même chargé négativement : l''eau de pluie les entraîne vers les nappes.</mark>'
+- titre: Eutrophisation
+  difficulte: 3
+  type: bac
+  enonce: |
+    Explique l'eutrophisation d'un lac.
+  indice: Excès de nutriments.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un excès de nitrates et de phosphates fait proliférer les algues ; leur décomposition consomme le dioxygène de l'eau, et poissons et autres êtres vivants meurent.</mark>
+- titre: Économiser l'eau
+  difficulte: 1
+  type: application
+  enonce: |
+    Propose trois gestes pour économiser l'eau potable à la maison.
+  indice: Robinet, douche, récupération.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Fermer le robinet pendant le brossage des dents, préférer la douche au bain, récupérer l'eau de pluie pour le jardin.</mark>

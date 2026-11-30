@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Image virtuelle, droite et agrandie : la lentille joue le rôle de loupe.</mark>'
+- titre: Relation de conjugaison
+  difficulte: 3
+  type: application
+  enonce: |
+    Une lentille de distance focale 5 cm forme l'image d'un objet situé à 15 cm devant elle. Où se forme l'image ?
+  indice: 1/OA' − 1/OA = 1/f'.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 1/OA' = 1/5 + 1/(−15) = 2/15.
+  - type: conc
+    titre: Réponse
+    texte: <mark>OA' = 7,5 cm après la lentille.</mark>
+- titre: Accommodation
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi l'œil accommode-t-il pour voir un objet proche ?
+  indice: Distance cristallin-rétine fixe.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La distance entre le cristallin et la rétine est fixe : le cristallin se bombe pour devenir plus convergent et former une image nette sur la rétine.</mark>'
+- titre: Grandissement
+  difficulte: 2
+  type: application
+  enonce: |
+    Un objet de 2 cm donne une image renversée de 1 cm. Calcule le grandissement.
+  indice: γ = A'B' / AB.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>γ = −0,5 : l''image est renversée et deux fois plus petite.</mark>'

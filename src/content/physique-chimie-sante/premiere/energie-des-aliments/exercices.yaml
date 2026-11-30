@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>0,60 mol de O₂ ; 14,4 L de CO₂.</mark>
+- titre: Lire une étiquette
+  difficulte: 2
+  type: application
+  enonce: |
+    Une barre de 40 g contient 24 g de glucides, 6 g de lipides et 4 g de protéines. Calcule son apport énergétique (glucides et protéines : 17 kJ/g ; lipides : 38 kJ/g).
+  indice: Somme des apports.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 24 × 17 + 6 × 38 + 4 × 17 = 408 + 228 + 68.
+  - type: conc
+    titre: Réponse
+    texte: <mark>704 kJ.</mark>
+- titre: Respiration cellulaire
+  difficulte: 2
+  type: application
+  enonce: |
+    Écris l'équation de la respiration cellulaire du glucose.
+  indice: Avec le dioxygène.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O (et libération d'énergie).</mark>
+- titre: Crampes
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi un effort intense et prolongé sans échauffement peut-il provoquer des douleurs musculaires ?
+  indice: Filière anaérobie.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le muscle manque de dioxygène et utilise la filière anaérobie lactique : l''acidification du muscle contribue à la fatigue et aux douleurs.</mark>'

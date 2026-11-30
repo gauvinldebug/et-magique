@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Au-delà, il faut limiter la durée.
   revoir: cours
+- question: Le domaine audible par l'homme s'étend environ de…
+  choix:
+  - 20 Hz à 20 kHz
+  - 1 Hz à 100 Hz
+  - 20 kHz à 200 kHz
+  - 100 Hz à 1 kHz
+  bonne: 0
+  explication: Il se réduit avec l'âge.
+  revoir: cours
+- question: Le son a besoin, pour se propager…
+  choix:
+  - du vide
+  - de la lumière
+  - d'un champ magnétique
+  - d'un milieu matériel
+  bonne: 3
+  explication: Pas de son dans le vide.
+  revoir: cours

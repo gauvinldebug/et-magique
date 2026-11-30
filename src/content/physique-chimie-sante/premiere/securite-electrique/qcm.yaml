@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Définition.
   revoir: cours
+- question: Le fusible protège…
+  choix:
+  - les personnes contre l'humidité
+  - l'appareil contre la poussière
+  - rien
+  - l'installation contre les surintensités
+  bonne: 3
+  explication: Il fond si le courant est trop fort.
+  revoir: cours

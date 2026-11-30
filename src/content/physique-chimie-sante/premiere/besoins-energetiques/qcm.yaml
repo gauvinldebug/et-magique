@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: 'Exemple : la combustion.'
   revoir: cours
+- question: Le métabolisme de base représente…
+  choix:
+  - l'énergie du sport
+  - l'énergie des aliments
+  - la masse corporelle
+  - l'énergie dépensée au repos pour les fonctions vitales
+  bonne: 3
+  explication: La plus grande part de la dépense quotidienne.
+  revoir: cours
+- question: 1 kcal vaut environ…
+  choix:
+  - 1 000 kJ
+  - 0,24 kJ
+  - 4,18 kJ
+  - 1 kJ
+  bonne: 2
+  explication: Conversion à connaître.
+  revoir: cours

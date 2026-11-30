@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il ralentit les réflexes.
   revoir: cours
+- question: Sur route mouillée, la distance de freinage…
+  choix:
+  - ne change pas
+  - est nulle
+  - augmente
+  - diminue
+  bonne: 2
+  explication: L'adhérence diminue.
+  revoir: cours
+- question: Le temps de réaction moyen d'un conducteur attentif est d'environ…
+  choix:
+  - 1 minute
+  - 1 seconde
+  - 0,01 seconde
+  - 10 secondes
+  bonne: 1
+  explication: Il augmente avec la fatigue ou l'alcool.
+  revoir: cours

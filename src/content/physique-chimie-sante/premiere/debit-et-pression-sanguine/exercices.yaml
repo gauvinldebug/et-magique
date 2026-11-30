@@ -35,3 +35,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>140/90 mmHg, soit environ 18,6 et 12,0 kPa : seuil de l''hypertension.</mark>'
+- titre: Débit cardiaque
+  difficulte: 2
+  type: application
+  enonce: |
+    Le cœur éjecte 70 mL de sang par battement, 72 fois par minute. Calcule le débit cardiaque en L/min.
+  indice: Volume × fréquence.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>70 × 72 = 5 040 mL/min, soit environ 5 L/min.</mark>
+- titre: Vitesse du sang
+  difficulte: 3
+  type: application
+  enonce: |
+    Le débit dans l'aorte est de 5 L/min et sa section de 4 cm². Calcule la vitesse moyenne du sang en cm/s.
+  indice: D = v × S.
+  etapes:
+  - type: calcul
+    titre: Débit
+    texte: 5 L/min = 5 000 cm³ / 60 s ≈ 83 cm³/s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>v = 83 / 4 ≈ 21 cm/s.</mark>

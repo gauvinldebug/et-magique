@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Myopie, corrigée par des verres divergents.</mark>
+- titre: Hypermétropie
+  difficulte: 2
+  type: application
+  enonce: |
+    Un œil hypermétrope forme l'image d'un objet lointain après la rétine. Quel type de verre corrige ce défaut ?
+  indice: Rendre l'œil plus convergent.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un verre convergent (vergence positive).</mark>
+- titre: Vergence d'un verre
+  difficulte: 2
+  type: application
+  enonce: |
+    Une ordonnance indique −2,5 δ. Calcule la distance focale et le type de lentille.
+  indice: f = 1 / V.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>f = −0,40 m : lentille divergente, pour un œil myope.</mark>'
+- titre: Lunettes de lecture
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi une personne de 50 ans qui voyait bien de près a-t-elle besoin de lunettes pour lire ?
+  indice: Accommodation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Avec l''âge, le cristallin perd sa souplesse et l''œil accommode moins : c''est la presbytie, corrigée par des verres convergents pour la vision de près.</mark>'

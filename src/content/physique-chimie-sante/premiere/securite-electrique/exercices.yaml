@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>La terre et le différentiel coupent le circuit avant tout contact dangereux ; sans terre, l'utilisateur risque l'électrisation.</mark>
+- titre: Calibre d'un disjoncteur
+  difficulte: 2
+  type: application
+  enonce: |
+    Un radiateur de 2 000 W et un four de 2 500 W fonctionnent ensemble sous 230 V sur la même ligne protégée par un disjoncteur de 16 A. Le disjoncteur va-t-il déclencher ?
+  indice: I = P / U.
+  etapes:
+  - type: calcul
+    titre: Courant
+    texte: 4 500 / 230 ≈ 19,6 A.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Oui : 19,6 A dépasse 16 A, le disjoncteur coupe la ligne.</mark>'
+- titre: Gestes de secours
+  difficulte: 2
+  type: bac
+  enonce: |
+    Une personne est en contact avec un appareil électrique sous tension. Que faire en premier ?
+  indice: Se protéger.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Ne pas la toucher : couper le courant au tableau, puis alerter les secours (15, 18 ou 112) et pratiquer les gestes de premiers secours si besoin.</mark>'
+- titre: Salle de bains
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi les règles de sécurité électrique sont-elles plus strictes dans une salle de bains ?
+  indice: Eau et résistance du corps.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La peau mouillée diminue fortement la résistance du corps : le courant qui le traverserait en cas de contact serait plus intense et plus dangereux.</mark>'

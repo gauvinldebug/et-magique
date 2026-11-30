@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Mildiou, oïdium.
   revoir: cours
+- question: Une nappe phréatique est…
+  choix:
+  - un lac de surface
+  - une rivière
+  - un glacier
+  - une réserve d'eau souterraine
+  bonne: 3
+  explication: Alimentée par l'infiltration.
+  revoir: cours
+- question: Un engrais apporte surtout…
+  choix:
+  - du plastique
+  - du sable
+  - de l'azote, du phosphore et du potassium
+  - du sel de cuisine
+  bonne: 2
+  explication: Éléments NPK.
+  revoir: cours

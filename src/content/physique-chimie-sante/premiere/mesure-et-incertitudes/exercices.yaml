@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Trois chiffres significatifs dans chaque cas.</mark>
+- titre: Écriture d'un résultat
+  difficulte: 2
+  type: application
+  enonce: |
+    On mesure une masse de 12,437 g avec une incertitude-type de 0,02 g. Écris correctement le résultat.
+  indice: Même nombre de décimales que l'incertitude.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>m = 12,44 ± 0,02 g.</mark>
+- titre: Écart relatif
+  difficulte: 2
+  type: application
+  enonce: |
+    Une concentration mesurée vaut 0,098 mol/L ; la valeur de référence est 0,100 mol/L. Calcule l'écart relatif.
+  indice: '|mesure − référence| / référence.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,002 / 0,100 = 2 %.</mark>
+- titre: Erreur aléatoire ou systématique
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une balance mal tarée ajoute 0,5 g à chaque pesée. Est-ce une erreur aléatoire ou systématique ? Comment la corriger ?
+  indice: Toujours dans le même sens.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Systématique : elle décale toutes les mesures du même écart. On la corrige en tarant la balance (ou en retranchant 0,5 g).</mark>'

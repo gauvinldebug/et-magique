@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: La fiole est calibrée au trait de jauge.
   revoir: cours
+- question: La quantité de matière s'exprime en…
+  choix:
+  - g/L
+  - moles
+  - grammes
+  - litres
+  bonne: 1
+  explication: Symbole mol.
+  revoir: cours
+- question: La concentration en masse s'exprime en…
+  choix:
+  - g/L
+  - mol
+  - kg
+  - L/g
+  bonne: 0
+  explication: Masse de soluté par litre de solution.
+  revoir: cours

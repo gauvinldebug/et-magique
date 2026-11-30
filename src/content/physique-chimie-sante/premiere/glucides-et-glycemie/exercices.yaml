@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>L'hydrolyse enzymatique est rapide à la température du corps et bloquée par une forte chaleur.</mark>
+- titre: Index glycémique
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi conseille-t-on des féculents complets plutôt que du pain blanc à un diabétique ?
+  indice: Vitesse d'absorption.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les féculents complets ont un index glycémique plus bas : le glucose passe plus lentement dans le sang, ce qui évite les pics de glycémie.</mark>'
+- titre: Glucose ou saccharose
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe : glucose, saccharose, amidon, fructose, lactose.
+  indice: Oses, diholosides, polyholosides.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Oses : glucose, fructose. Diholosides : saccharose, lactose. Polyholoside : amidon.</mark>'
+- titre: Test à la liqueur de Fehling
+  difficulte: 3
+  type: bac
+  enonce: |
+    Un sirop donne un précipité rouge brique avec la liqueur de Fehling à chaud. Que peut-on conclure ?
+  indice: Sucres réducteurs.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il contient un sucre réducteur (glucose ou fructose par exemple).</mark>

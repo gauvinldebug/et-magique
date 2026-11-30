@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Seul l'enchaînement change.
   revoir: cours
+- question: L'éthanol appartient à la famille des…
+  choix:
+  - acides
+  - cétones
+  - amines
+  - alcools
+  bonne: 3
+  explication: Groupe –OH.
+  revoir: cours
+- question: Une chaîne carbonée saturée ne contient que…
+  choix:
+  - des cycles
+  - de l'oxygène
+  - des liaisons simples
+  - des liaisons doubles
+  bonne: 2
+  explication: Comme les alcanes.
+  revoir: cours
