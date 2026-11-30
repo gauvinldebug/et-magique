@@ -12,7 +12,7 @@ const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascrip
 const server = createServer(async (req, res) => {
   let p = join(DIST, decodeURIComponent(new URL(req.url, 'http://x').pathname));
   try { if ((await stat(p)).isDirectory()) p = join(p, 'index.html'); } catch { /* 404 */ }
-  try { res.writeHead(200, { 'content-type': types[extname(p)] ?? 'application/octet-stream' }); res.end(await readFile(p)); }
+  try { const buf = await readFile(p); res.writeHead(200, { 'content-type': types[extname(p)] ?? 'application/octet-stream' }); res.end(buf); }
   catch { res.writeHead(404); res.end(); }
 }).listen(4399);
 

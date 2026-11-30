@@ -62,6 +62,21 @@ L'atmosphère laisse passer la plus grande partie de la lumière visible du Sole
 
 <div class="labo" data-labo="bilan-radiatif"></div>
 
+
+## Les rétroactions
+
+Quand la température change, d'autres phénomènes se mettent en route et peuvent **amplifier** ou **freiner** ce changement. On parle de **rétroactions**.
+
+<div class="etape o">
+
+- **La glace et l'albédo** (rétroaction positive) : le réchauffement fait fondre la neige et la banquise. Les surfaces sombres découvertes, océan ou sol, absorbent davantage, ce qui réchauffe encore.
+- **La vapeur d'eau** (rétroaction positive) : un air plus chaud contient plus de vapeur d'eau, qui est elle-même un gaz à effet de serre.
+- **Le rayonnement** (rétroaction négative) : plus la Terre est chaude, plus elle rayonne vers l'espace. C'est ce qui ramène toujours le système vers un équilibre.
+
+</div>
+
+Une rétroaction positive ne fait pas « exploser » le climat : elle rend la réponse plus forte que ce que le seul effet du CO₂ aurait produit. C'est pourquoi les scientifiques étudient chacune avec soin dans les modèles climatiques.
+
 ## Exemple guidé
 
 Sans atmosphère, quelle serait la température moyenne de la Terre ? On utilise la loi de Stefan-Boltzmann : un corps à la température $T$ (en kelvins) rayonne $P = \sigma T^4$ par mètre carré, avec $\sigma = 5{,}67 \times 10^{-8}\ \mathrm{W \cdot m^{-2} \cdot K^{-4}}$.

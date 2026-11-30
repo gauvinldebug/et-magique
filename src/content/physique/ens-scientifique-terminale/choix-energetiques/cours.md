@@ -58,6 +58,22 @@ Le soleil ne brille pas la nuit, le vent ne souffle pas toujours. Pour suivre la
 
 Chaque choix pèse plusieurs critères à la fois : émissions, coût, sécurité d'approvisionnement, déchets, emprise au sol, acceptation par les habitants. La science fournit les chiffres ; la décision finale est un choix de société.
 
+
+## Le mix électrique français
+
+Le **mix électrique** est la répartition de la production d'électricité entre les différentes sources. En France, en 2024, il ressemble à peu près à ceci :
+
+| Source | Part de la production |
+|---|---|
+| nucléaire | environ deux tiers |
+| hydraulique | un peu plus de 10 % |
+| éolien et solaire | environ 13 % ensemble |
+| centrales à combustibles fossiles | moins de 5 % |
+
+C'est un mix **très peu carboné** : moins de 50 g de CO₂ par kWh en moyenne, contre plusieurs centaines dans les pays qui brûlent encore beaucoup de charbon ou de gaz.
+
+Attention à ne pas confondre **électricité** et **énergie** : l'électricité ne représente qu'environ un quart de l'énergie finale consommée en France. Le reste vient surtout du pétrole (transports) et du gaz (chauffage, industrie). Décarboner l'énergie, c'est donc aussi **électrifier** des usages : voitures électriques, pompes à chaleur.
+
 ## Exemple guidé
 
 Un foyer consomme 5 000 kWh d'électricité par an. Calcule ses émissions de CO₂ selon que cette électricité vient du charbon, du gaz, du photovoltaïque ou du nucléaire, avec les ordres de grandeur du tableau.

@@ -69,6 +69,20 @@ En 1783, Antoine Lavoisier et Pierre-Simon de Laplace placent un cochon d'Inde d
 
 **Ce que montre ce document** : pour une même quantité de gaz carbonique produite, l'animal et le charbon font fondre des quantités de glace comparables. Lavoisier conclut que la respiration est une **combustion lente** : l'organisme « brûle » ses aliments avec le dioxygène, et cela produit sa chaleur.
 
+
+## Le thermostat du cerveau
+
+La régulation de la température est commandée par une petite zone du cerveau, l'**hypothalamus**. Il reçoit les informations de capteurs situés dans la peau et dans le sang, et compare la température mesurée à une valeur de consigne, proche de 37 °C.
+
+<div class="etape o">
+
+- **S'il fait trop chaud** : les vaisseaux de la peau se dilatent (**vasodilatation**), le sang chaud passe près de la surface et perd sa chaleur ; la **sudation** augmente.
+- **S'il fait trop froid** : les vaisseaux de la peau se resserrent (**vasoconstriction**), ce qui limite les pertes ; les muscles se contractent en **frissons**, qui produisent de la chaleur.
+
+</div>
+
+La **fièvre** n'est pas une panne du thermostat : en cas d'infection, l'hypothalamus relève sa consigne, par exemple à 39 °C. Le corps se sent alors trop froid et frissonne, jusqu'à atteindre la nouvelle valeur. Quand la consigne redescend, on transpire pour évacuer le surplus.
+
 ## Retour au problème
 
 <mark>L'énergie vient des aliments, oxydés dans les cellules par la respiration</mark>. Au repos, le corps produit une puissance d'environ 100 W, autant qu'il en perd par rayonnement, convection et évaporation. Quand il fait froid, il produit plus (frissons) et perd moins (vaisseaux de la peau resserrés) ; quand il fait chaud, il transpire.
