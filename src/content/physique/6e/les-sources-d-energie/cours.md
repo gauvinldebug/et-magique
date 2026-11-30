@@ -77,6 +77,30 @@ On représente le trajet de l'énergie par une **chaîne d'énergie** : la sourc
 - Baisser un peu le chauffage et bien fermer les fenêtres.
 - Préférer la marche, le vélo ou les transports en commun pour les petits trajets.
 
+
+## La chaîne d'énergie
+
+Pour décrire un appareil, on dessine sa **chaîne d'énergie** : l'énergie **entre** sous une forme, l'appareil la **convertit**, et elle **ressort** sous une ou plusieurs autres formes.
+
+<div class="etape o">
+
+- **Lampe de poche** : énergie chimique (pile) → énergie électrique → lumière, et un peu de chaleur.
+- **Éolienne** : énergie du vent (mouvement) → énergie électrique.
+- **Panneau solaire** : lumière du Soleil → énergie électrique.
+- **Toi, à vélo** : énergie chimique des aliments → mouvement, et chaleur.
+
+</div>
+
+Dans chaque conversion, une partie de l'énergie part sous une forme **non souhaitée**, presque toujours en chaleur. Une ampoule à incandescence chauffait beaucoup et éclairait peu ; une lampe à DEL convertit bien plus d'énergie en lumière, c'est pour cela qu'elle consomme moins.
+
+## L'énergie ne disparaît pas
+
+L'énergie ne se crée pas et ne se détruit pas : elle **change de forme**. Quand on dit qu'on « consomme » de l'énergie, on la transforme en une forme qu'on ne sait plus utiliser, souvent une chaleur dispersée dans la pièce.
+
+## Le Soleil, à l'origine de presque tout
+
+Remonte n'importe quelle source : le bois vient d'arbres qui ont poussé grâce à la lumière du Soleil ; le pétrole et le charbon viennent d'êtres vivants enfouis il y a des millions d'années ; le vent naît des différences de température que le Soleil crée dans l'air ; la pluie qui remplit les barrages vient de l'eau évaporée par le Soleil. Seules quelques sources, comme l'uranium des centrales nucléaires ou la chaleur interne de la Terre, n'en dépendent pas.
+
 ## Exemple guidé
 
 Pour chaque objet, trouve la source d'énergie et la forme d'énergie utile.

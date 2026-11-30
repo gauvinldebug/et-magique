@@ -65,6 +65,37 @@ Sur un squelette de baleine, la nageoire avant contient un humérus, deux os de 
 
 **Ce que montre cette observation** : l'apparence (la forme de poisson) trompe. Ce sont les attributs anatomiques qui révèlent la parenté. La baleine est un mammifère adapté à l'eau.
 
+
+## Des attributs, pas des ressemblances vagues
+
+Pour classer, on ne se fie pas à l'aspect général ou au milieu de vie, mais à des **attributs** précis : des caractères qu'un être vivant **possède** (on ne classe jamais sur l'absence de quelque chose).
+
+<div class="encadre">
+
+| Attribut | Groupe qu'il définit |
+|---|---|
+| squelette interne avec colonne vertébrale | vertébrés |
+| quatre membres | tétrapodes |
+| poils et mamelles | mammifères |
+| plumes | oiseaux |
+| six pattes, corps en trois parties | insectes |
+
+</div>
+
+## Des groupes emboîtés
+
+Les groupes sont **emboîtés** comme des poupées russes : tous les mammifères sont des tétrapodes, tous les tétrapodes sont des vertébrés. Un être vivant appartient donc à plusieurs groupes à la fois.
+
+Le chat, par exemple, est un vertébré, un tétrapode et un mammifère. La baleine aussi : elle vit dans l'eau, mais elle a des mamelles et respire de l'air. Elle est plus proche du chat que du requin.
+
+## Ce que montre la classification
+
+Deux êtres vivants qui partagent beaucoup d'attributs sont **proches parents** : ils descendent d'un ancêtre commun récent. La classification ne décrit pas seulement des ressemblances, elle raconte une **histoire de parenté**.
+
+## Les pièges des groupes « faux »
+
+Les « poissons » ou les « animaux volants » ne sont pas de vrais groupes de classification : la chauve-souris (mammifère), le moineau (oiseau) et le papillon (insecte) volent tous, mais ce caractère est apparu séparément.
+
 ## Exemple guidé
 
 Classe : pigeon, chauve-souris, araignée.

@@ -64,6 +64,38 @@ La loi d'Ohm ne s'applique **qu'aux conducteurs ohmiques**. Une lampe ou une dio
 
 Une résistance traversée par un courant **chauffe**. C'est l'**effet Joule**. Il est utile dans un grille-pain, un radiateur, une bouilloire. Il est gênant dans les câbles, qui perdent de l'énergie et peuvent s'échauffer dangereusement.
 
+
+## Mesurer une résistance
+
+On peut mesurer directement une résistance avec un **ohmmètre**, c'est-à-dire un multimètre réglé sur la position $\Omega$.
+
+<div class="etape o">
+
+1. On **retire** le dipôle du circuit : un ohmmètre ne se branche jamais sur un circuit alimenté.
+2. On relie le dipôle aux bornes **COM** et **$\Omega$**.
+3. On choisit d'abord le **plus grand calibre**, puis on descend jusqu'à lire une valeur précise.
+
+</div>
+
+On peut aussi la retrouver par le calcul. On mesure la tension $U$ aux bornes du dipôle avec un voltmètre en dérivation, et l'intensité $I$ avec un ampèremètre en série, puis on calcule $R = \dfrac{U}{I}$.
+
+## Les unités et les multiples
+
+La résistance s'exprime en **ohms** ($\Omega$). Les valeurs courantes vont de quelques ohms à plusieurs millions d'ohms, d'où les multiples :
+
+| Notation | Nom | Valeur |
+|---|---|---|
+| $1\ \mathrm{k\Omega}$ | kiloohm | $1\,000\ \Omega$ |
+| $1\ \mathrm{M\Omega}$ | mégaohm | $1\,000\,000\ \Omega$ |
+
+Dans la loi d'Ohm, la tension doit être en **volts**, l'intensité en **ampères** et la résistance en **ohms**. Une intensité de $25\ \mathrm{mA}$ s'écrit donc $0{,}025\ \mathrm{A}$ avant tout calcul.
+
+## Une résistance pour protéger
+
+Pourquoi trouve-t-on une résistance devant chaque DEL d'un montage ? Une DEL supporte une intensité limitée, souvent une vingtaine de milliampères. Branchée seule sur une pile, elle laisserait passer trop de courant et grillerait. La résistance placée **en série** freine le courant et le ramène à une valeur sans danger : c'est une **résistance de protection**.
+
+Plus la résistance est grande, plus l'intensité est faible pour une même tension. On peut le voir directement dans la loi : $I = \dfrac{U}{R}$.
+
 ## Exemple guidé
 
 On veut alimenter une LED rouge avec une pile de 9 V. La LED supporte 2 V à ses bornes et un courant de 20 mA. Quelle résistance mettre en série ?

@@ -71,6 +71,23 @@ Une voiture qui parcourt 100 km en 2 heures roule en moyenne à $100 \div 2 = 50
 | voiture sur l'autoroute | 130 km/h |
 | avion de ligne | environ 900 km/h |
 
+
+## Le point de vue : le référentiel
+
+Assis dans un train qui roule, ton voisin est-il immobile ? **Par rapport au train**, oui : il ne change pas de place. **Par rapport au quai**, non : il file à 300 km/h avec le train.
+
+Un mouvement se décrit toujours **par rapport à un objet de référence**, que l'on appelle le **référentiel**. Changer de référentiel change la description :
+
+- pour le contrôleur qui marche dans l'allée, ton voisin recule ;
+- pour une vache dans le pré, il avance très vite ;
+- pour le train lui-même, il est immobile.
+
+Quand on ne précise rien, le référentiel est en général le **sol**, la Terre.
+
+## Suivre un point de l'objet
+
+On repère une trajectoire en notant les positions successives d'un **point** de l'objet, par exemple la valve d'une roue ou le centre d'un ballon. Deux points d'un même objet peuvent avoir des trajectoires différentes : le centre d'une roue de vélo avance en ligne droite, tandis que la valve décrit une courbe en forme d'arches.
+
 ## Exemple guidé
 
 Décris le mouvement d'une valve de roue de vélo quand le vélo roule, vue par deux personnes : le cycliste, et un piéton immobile sur le trottoir.

@@ -61,6 +61,30 @@ En 1928, Alexander Fleming retrouve une boîte de culture de staphylocoques cont
 
 **Ce que montre ce document** : la moisissure produit une substance qui diffuse dans la gélose et tue les bactéries. Fleming l'appelle **pénicilline**. Purifiée au début des années 1940, elle devient le premier antibiotique utilisé à grande échelle. Fleming avertit dès 1945 que les bactéries pourraient devenir résistantes si on l'utilise mal.
 
+
+## Le microbiote, un allié
+
+Notre intestin abrite environ **100 000 milliards** de bactéries, autant que de cellules humaines dans notre corps. Ce **microbiote** :
+
+- aide à **digérer** certaines fibres que nos enzymes ne savent pas dégrader ;
+- produit des **vitamines** ;
+- **occupe la place** et empêche les bactéries pathogènes de s'installer ;
+- participe à l'**éducation** du système immunitaire.
+
+Il se constitue dès la naissance et dépend de l'alimentation. Un traitement antibiotique le perturbe pendant plusieurs semaines.
+
+## Comment agit un antibiotique
+
+Un **antibiotique** tue les bactéries ou bloque leur multiplication, en s'attaquant à des structures que nos cellules n'ont pas, comme la paroi bactérienne. Il est **sans effet sur les virus** : c'est pourquoi on ne prend pas d'antibiotiques contre la grippe ou un rhume.
+
+## La sélection des bactéries résistantes
+
+Dans une population de bactéries, quelques-unes portent par hasard une **mutation** qui les rend résistantes. Quand on utilise un antibiotique, les sensibles meurent et les résistantes survivent et se multiplient : c'est une **sélection naturelle** en accéléré. Plus on utilise d'antibiotiques sans nécessité, plus on favorise ces résistantes.
+
+## La vaccination
+
+Un **vaccin** présente au système immunitaire un agent pathogène inoffensif, ou un morceau de celui-ci. L'organisme fabrique des **cellules mémoire**. En cas de vraie infection, la réponse est plus **rapide** et plus **forte**. Quand une grande partie de la population est vaccinée, le pathogène circule mal : même les personnes non vaccinées sont protégées, c'est l'**immunité collective**.
+
 ## Retour au problème
 
 <mark>Un microbe devient dangereux quand il se multiplie là où il ne devrait pas, ou produit des toxines.</mark> On s'en protège par l'hygiène, par la vaccination, qui prépare le système immunitaire, et par les antibiotiques contre les bactéries. Ces derniers doivent être utilisés seulement quand il le faut, sinon ils sélectionnent les bactéries résistantes.

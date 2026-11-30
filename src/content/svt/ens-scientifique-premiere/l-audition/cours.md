@@ -57,6 +57,33 @@ Un audiogramme mesure, pour chaque fréquence, le son le plus faible qu'une pers
 
 **Ce que montre ce document** : le bruit n'abîme pas l'oreille au hasard. Les cellules ciliées de la cochlée qui répondent aux fréquences autour de 4 000 Hz sont particulièrement vulnérables. Une fois détruites, elles ne repoussent pas : la perte est définitive.
 
+
+## L'oreille en trois parties
+
+<div class="encadre">
+
+| Partie | Éléments | Rôle |
+|---|---|---|
+| oreille externe | pavillon, conduit auditif | capter et canaliser le son |
+| oreille moyenne | tympan, osselets (marteau, enclume, étrier) | transmettre et amplifier la vibration |
+| oreille interne | cochlée | transformer la vibration en message nerveux |
+
+</div>
+
+## La cochlée, un analyseur de fréquences
+
+Dans la cochlée, des **cellules ciliées** sont alignées le long d'une membrane. Chaque zone de cette membrane vibre pour une fréquence précise : les **sons aigus** font vibrer la base de la cochlée, les **sons graves** son sommet. Les cellules ciliées de chaque zone transforment cette vibration en **message nerveux**, transmis au cerveau par le nerf auditif.
+
+L'oreille humaine perçoit les fréquences d'environ **20 Hz à 20 000 Hz**. Avec l'âge, la limite haute baisse.
+
+## Le cerveau construit le son perçu
+
+Le message nerveux arrive dans le **cortex auditif**. C'est là qu'un son devient une perception : reconnaître une voix, une note, un mot. L'imagerie cérébrale montre que des zones différentes s'activent pour la musique et pour le langage, et que l'apprentissage d'un instrument modifie ces zones : c'est la **plasticité cérébrale**.
+
+## Des cellules qui ne se renouvellent pas
+
+Les cellules ciliées sont **fragiles** et ne se régénèrent pas. Un son trop fort, ou trop longtemps, les détruit définitivement. Au-delà de 85 dB, l'exposition prolongée devient dangereuse ; un concert peut dépasser 105 dB. D'où l'intérêt des bouchons d'oreille et de la limitation du volume des écouteurs.
+
 ## Retour au problème
 
 <mark>La cochlée trie les sons par fréquence</mark>, chaque région répondant à certaines hauteurs, et les cellules ciliées transforment la vibration en message nerveux. Le cerveau analyse ces messages et isole la voix d'un ami dans le bruit. Un son trop fort casse les cils de ces cellules, et la perte ne se répare pas.

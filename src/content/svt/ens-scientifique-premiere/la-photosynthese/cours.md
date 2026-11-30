@@ -62,6 +62,26 @@ Dans la première moitié du XVIIe siècle, Jan Baptist Van Helmont plante une j
 
 **Ce que montre ce document** : la matière de l'arbre ne vient presque pas du sol. Van Helmont en conclut qu'elle vient de l'eau. Il se trompe à moitié : il ignore le rôle de l'air, que l'on découvrira au siècle suivant.
 
+
+## Où se passe la photosynthèse
+
+Elle a lieu dans les **chloroplastes**, présents surtout dans les cellules des feuilles. Le **dioxyde de carbone** entre par de petits orifices, les **stomates** ; l'**eau** monte des racines par la sève brute ; la **lumière** est captée par la chlorophylle.
+
+Les sucres produits circulent dans la **sève élaborée** vers les organes qui ne font pas de photosynthèse : racines, fruits, graines. Ils y sont utilisés pour respirer ou stockés, souvent sous forme d'**amidon** (pomme de terre, céréales).
+
+## La chlorophylle absorbe le rouge et le bleu
+
+On peut séparer les pigments d'une feuille par **chromatographie**. Leur **spectre d'absorption** montre que la chlorophylle absorbe surtout le **bleu** et le **rouge**, et peu le vert, qu'elle renvoie : c'est pourquoi les feuilles nous paraissent vertes.
+
+## Un rendement faible
+
+Seule une petite partie de l'énergie solaire reçue par une feuille, de l'ordre de **1 %**, est stockée dans la matière organique. Le reste est réfléchi, transmis ou perdu en chaleur, notamment pour évaporer l'eau.
+
+## La photosynthèse, à l'origine de presque toute l'énergie
+
+- La **biomasse** des végétaux nourrit les chaînes alimentaires : toute l'énergie des animaux vient, directement ou non, de la photosynthèse.
+- Les **combustibles fossiles** (charbon, pétrole, gaz) sont de la matière organique produite par photosynthèse il y a des millions d'années, enfouie et transformée. En les brûlant, on relâche en quelques siècles un carbone stocké pendant des millions d'années.
+
 ## Retour au problème
 
 <mark>La matière du chêne vient surtout du dioxyde de carbone de l'air</mark>, combiné à l'eau par la photosynthèse, grâce à l'énergie de la lumière. Le sol ne fournit que l'eau et quelques sels minéraux : c'est pour ça qu'il n'a presque pas diminué.

@@ -89,6 +89,37 @@ $$
 | TGV | 300 km/h, 83 m/s |
 | son dans l'air | 340 m/s |
 
+
+## Lire une chronophotographie
+
+Une chronophotographie ne sert pas qu'à reconnaître un mouvement : on peut y **mesurer** une vitesse.
+
+Un palet glisse sur la glace. Ses positions sont photographiées toutes les **0,5 s**, et sur l'image, deux positions successives sont séparées de **2 cm**. L'échelle indique que 1 cm sur l'image représente 0,5 m en réalité.
+
+<div class="etape o">
+
+1. **Distance réelle** entre deux positions : $2 \times 0{,}5 = 1\ \mathrm{m}$.
+2. **Durée** entre deux positions : $0{,}5\ \mathrm{s}$.
+3. **Vitesse** : $v = \dfrac{1}{0{,}5} = 2\ \mathrm{m/s}$.
+
+</div>
+
+Les écarts restent égaux d'une position à l'autre : le mouvement est uniforme, et cette vitesse vaut pour tout le trajet. Si les écarts changeaient, on calculerait une vitesse différente sur chaque intervalle.
+
+## Vitesse moyenne et vitesse instantanée
+
+La formule $v = \dfrac{d}{t}$ donne une **vitesse moyenne** : c'est la vitesse qu'il aurait fallu garder tout le long du trajet pour mettre le même temps. Un trajet de 120 km en 2 h donne $60\ \mathrm{km/h}$ de moyenne, même si la voiture a roulé à 110 sur l'autoroute et s'est arrêtée au péage.
+
+La **vitesse instantanée** est celle de l'objet à un instant précis : c'est elle qu'indique le compteur de la voiture ou le radar.
+
+## Calculer une distance ou une durée
+
+La même relation sert à retrouver les deux autres grandeurs :
+
+$$d = v \times t \qquad t = \dfrac{d}{v}$$
+
+Un cycliste roule 45 minutes à $20\ \mathrm{km/h}$. On convertit la durée en heures : $45\ \mathrm{min} = 0{,}75\ \mathrm{h}$. Distance : $d = 20 \times 0{,}75 = 15\ \mathrm{km}$.
+
 ## Exemple guidé
 
 Classe du plus rapide au plus lent : un coureur (100 m en 10 s), un cycliste (30 km/h), un escargot (3 mm/s).
