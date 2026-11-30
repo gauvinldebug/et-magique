@@ -66,6 +66,24 @@ Après un superlatif, « de » se dit **in** pour un lieu ou un groupe (*in the 
 - **Négation de l'égalité** : *not as … as*. *My phone is not as expensive as yours.* (moins cher que le tien)
 - **Infériorité** : *less* + adjectif + *than*, surtout avec les adjectifs longs. *This exercise is less difficult than the first one.*
 
+
+## L'orthographe des terminaisons
+
+- Adjectif court terminé par **-e** : on ajoute seulement -r / -st : *nice → nicer → the nicest*.
+- Une voyelle entre deux consonnes : on **double** la dernière consonne : *big → bigger → the biggest*, *hot → hotter*.
+- Terminé par **consonne + y** : le y devient i : *happy → happier → the happiest*, *easy → easier*.
+
+## Comparer à égalité et en moins
+
+- **Égalité** : *as + adjectif + as*. *Tom is **as tall as** his father.* À la forme négative : *not as tall as* (pas aussi grand que).
+- **Infériorité** : *less + adjectif + than*. *This film is **less interesting than** the book.* À l'oral, on préfère souvent *not as … as*.
+
+## En contexte
+
+> *My town is **smaller than** London, but it is **the friendliest** place I know. The weather is **worse than** in the south, and winter is **as long as** a bad film. But our park is **the most beautiful** park in the region.*
+
+Repère : *smaller* (adjectif court), *the friendliest* (y devient i), *worse* (irrégulier : bad, worse, the worst), *as long as* (égalité), *the most beautiful* (adjectif long).
+
 ## Exemple guidé
 
 Comparer trois villes : *London is bigger than Edinburgh, and it is more expensive. But Edinburgh is as beautiful as London, and it is less crowded. For me, the most beautiful city in the UK is Edinburgh, and the best moment of my trip was the view from the castle.*

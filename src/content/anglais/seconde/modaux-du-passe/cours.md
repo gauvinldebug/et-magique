@@ -61,6 +61,41 @@ Le français dit souvent « a dû », « aurait dû », « a pu », « aurait pu
 - « Il **a dû** partir tôt » = il a été obligé → *He had to leave early.*
 - « Il **aurait dû** partir tôt » = reproche → *He should have left early.*
 
+
+## La structure commune
+
+Tous ces modaux du passé suivent le même moule :
+
+$$\text{modal} + \textit{have} + \text{participe passé}$$
+
+*must have gone, can't have seen, should have told, could have won, might have forgotten.*
+
+Le modal garde son sens habituel ; c'est ***have + participe passé*** qui renvoie au passé.
+
+## Une échelle de certitude
+
+<div class="encadre">
+
+| Certitude | Forme | Exemple |
+|---|---|---|
+| presque sûr que oui | *must have* | *He **must have missed** the bus.* |
+| possible | *may / might / could have* | *She **might have forgotten**.* |
+| presque sûr que non | *can't / couldn't have* | *They **can't have finished** already.* |
+
+</div>
+
+Le contraire de *must have* n'est pas *mustn't have* mais ***can't have***.
+
+## Reproche, regret, occasion manquée
+
+- ***should have*** : il aurait fallu (et on ne l'a pas fait). *You **should have called** me.*
+- ***shouldn't have*** : il n'aurait pas fallu (et on l'a fait). *I **shouldn't have eaten** so much.*
+- ***could have*** : on aurait pu (mais ce n'est pas arrivé). *We **could have won** the match.*
+
+## En contexte
+
+> *The lights are off and nobody answers. They **must have gone** out. They **can't have gone** far: the car is still here. They **might have walked** to the park. I **should have phoned** before coming!*
+
 ## Exemple guidé
 
 Ton ami n'est pas venu à la soirée et ne répond pas. *He must have forgotten. Or he might have been ill. He can't have missed the message: I sent it three times! Anyway, he should have told us. I could have saved him some pizza.*

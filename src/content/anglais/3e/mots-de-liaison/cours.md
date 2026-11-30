@@ -53,6 +53,36 @@ Les mots de liaison sont les **panneaux de signalisation** d'un texte. Ils indiq
 |---|---|
 | *I stayed home because it was raining.* | *I stayed home because of the rain.* |
 
+
+## Une boîte à outils pour argumenter
+
+Pour un texte argumentatif ou une prise de parole, on organise ses idées en trois temps :
+
+<div class="encadre">
+
+| Étape | Mots utiles |
+|---|---|
+| introduire et énumérer | *First of all, To begin with, Secondly, Then, Moreover, What's more* |
+| opposer | *However, On the other hand, Although, Whereas, Yet* |
+| donner un exemple | *For example, For instance, such as* |
+| conclure | *To conclude, All in all, In the end, That's why* |
+
+</div>
+
+## Although, however, despite
+
+Ces trois mots expriment l'opposition, mais ne se construisent pas pareil :
+
+- ***Although*** + sujet + verbe : *Although it was raining, we went out.*
+- ***However***, en début de phrase, suivi d'une virgule : *It was raining. **However**, we went out.*
+- ***Despite*** + nom ou V-ing : *Despite the rain, we went out.* / *Despite being tired, she ran.*
+
+On ne dit jamais *despite of*.
+
+## En contexte
+
+> *Should teenagers have a smartphone? **First of all**, it is useful to stay in touch with parents. **Moreover**, it helps with homework. **However**, it can be addictive. **For instance**, some students spend five hours a day on social media. **To conclude**, smartphones are useful **as long as** we use them wisely.*
+
 ## Exemple guidé : un paragraphe d'opinion
 
 Sujet : *Should students wear a school uniform?*

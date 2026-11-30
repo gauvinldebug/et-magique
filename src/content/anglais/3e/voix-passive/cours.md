@@ -62,6 +62,42 @@ Le français utilise souvent **on** là où l'anglais met un passif.
 
 Remarque : avec les verbes à deux compléments (*give, offer, tell, show*), c'est souvent la **personne** qui devient sujet : *I was told the truth. She was offered a job.*
 
+
+## Le passif à tous les temps
+
+On garde le temps de la phrase active, mais on le porte sur **be**, suivi du participe passé :
+
+<div class="encadre">
+
+| Temps | Actif | Passif |
+|---|---|---|
+| présent | *They build houses.* | *Houses **are built**.* |
+| prétérit | *They built it in 1900.* | *It **was built** in 1900.* |
+| present perfect | *They have sold it.* | *It **has been sold**.* |
+| futur | *They will open it.* | *It **will be opened**.* |
+| be + -ing | *They are repairing it.* | *It **is being repaired**.* |
+
+</div>
+
+## By ou pas by ?
+
+On ajoute le complément avec ***by*** seulement s'il apporte une information utile :
+
+- *Hamlet **was written by** Shakespeare.* (l'auteur compte)
+- *My bike **was stolen**.* (on ne sait pas qui, inutile de dire *by someone*)
+
+## Les verbes à deux compléments
+
+Avec *give, offer, send, show, tell*, l'anglais met souvent la **personne** en sujet du passif :
+
+*They gave **Emma** a prize.* → ***Emma was given** a prize.* (On a donné un prix à Emma.)
+
+C'est impossible en français, d'où la traduction par « on ».
+
+## En contexte
+
+> *The Eiffel Tower **was built** for the 1889 World's Fair. At first, it **was criticised** by many artists. Today, it **is visited** by millions of tourists every year, and it **is being repainted** for the twentieth time.*
+
 ## Exemple guidé : un article de presse
 
 *A famous painting was stolen from the National Gallery last night. The alarm wasn't triggered. The thieves have not been found yet, but a car was seen near the museum at 2 am. The investigation is being led by Scotland Yard. A reward will be offered to anyone with information.*

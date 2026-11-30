@@ -66,6 +66,39 @@ On peut commencer par *if* ou par la principale. Si *if* est en premier, on met 
 - **as long as** : du moment que, à condition que.
 - **in case** : au cas où. *Take an umbrella in case it rains.*
 
+
+## Unless, as long as, in case
+
+D'autres mots que *if* introduisent une condition :
+
+- ***unless*** : à moins que, sauf si. *I'll go **unless** it rains.* (= if it doesn't rain)
+- ***as long as*** : à condition que. *You can borrow it **as long as** you bring it back.*
+- ***in case*** : au cas où. *Take an umbrella **in case** it rains.*
+
+Après ces mots aussi, on n'utilise **jamais will** dans la proposition de condition.
+
+## If I were you : donner un conseil
+
+Pour conseiller quelqu'un, on se met à sa place avec ***If I were you*** (et non *was* dans un anglais soigné) :
+
+*If I were you, I **would** talk to the teacher.* (À ta place, je parlerais au professeur.)
+
+## Les trois types en un tableau
+
+<div class="encadre">
+
+| Type | Condition | Conséquence | Sens |
+|---|---|---|---|
+| 1 | *if* + présent | *will* + verbe | possible, réel |
+| 2 | *if* + prétérit | *would* + verbe | imaginaire, peu probable |
+| 3 | *if* + pluperfect | *would have* + participe | passé, trop tard |
+
+</div>
+
+## En contexte
+
+> *If I **win** the competition tomorrow, I **will** celebrate with my friends. If I **were** rich, I **would** travel around the world. And if I **had trained** more last year, I **would have won** the final.*
+
 ## Exemple guidé
 
 *If I could live anywhere, I would choose Canada. I'd go hiking every weekend and I'd learn to ski. Last year, if I had saved more money, I would have visited Montreal. Maybe next summer: if I find a job, I'll buy a plane ticket.*

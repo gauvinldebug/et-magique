@@ -70,6 +70,43 @@ Au lieu de *All young people are addicted to their phones*, préfère :
 - Moyen : *I believe that…, In my view…*
 - Prudent : *I tend to think that…, I'm not entirely sure, but…*
 
+
+## Les adverbes pour moduler un jugement
+
+Dans un essai, on évite les affirmations trop tranchées. On place un adverbe devant l'adjectif ou le verbe :
+
+- renforcer : ***clearly, undoubtedly, definitely, obviously*** ;
+- atténuer : ***probably, arguably, perhaps, to some extent, somewhat*** ;
+- généraliser avec prudence : ***generally, in most cases, on the whole, tend to***.
+
+*Social media **tend to** isolate young people* est plus défendable que *Social media isolate young people*.
+
+## Concéder avant de réfuter
+
+Une bonne argumentation reconnaît d'abord l'idée adverse, puis la dépasse :
+
+1. **Concéder** : *Admittedly, … / It is true that … / Granted, …*
+2. **Réfuter** : *Nevertheless, … / Even so, … / That said, …*
+
+*Admittedly, video games can be addictive. **Nevertheless**, they also develop problem-solving skills.*
+
+## Exprimer son degré d'accord
+
+<div class="encadre">
+
+| Accord | Formule |
+|---|---|
+| total | *I fully agree that…* |
+| partiel | *I agree up to a point / to some extent* |
+| désaccord poli | *I'm not entirely convinced that…* |
+| désaccord net | *I strongly disagree with the idea that…* |
+
+</div>
+
+## En contexte
+
+> *It is **undoubtedly** true that technology has changed education. **Admittedly**, online courses are **often** cheaper and more flexible. **Nevertheless**, they **may** not suit every student, and I am **not entirely convinced** that a screen can replace a teacher.*
+
 ## Exemple guidé
 
 Question : *Will artificial intelligence replace teachers?*

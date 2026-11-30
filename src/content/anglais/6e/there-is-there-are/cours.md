@@ -56,6 +56,34 @@ Pour demander un nombre : **How many** + pluriel + *are there*? *How many studen
 
 </div>
 
+
+## Compter avec how many
+
+Pour demander une quantité, on utilise ***How many … are there?*** :
+
+- *How many students **are there** in your class? — **There are** twenty-six.*
+- *How many bedrooms **are there** in your house? — **There are** three.*
+
+## There is ou it is ?
+
+- ***There is*** annonce que quelque chose **existe** dans un lieu : *There is a cat in the garden.* (Il y a un chat.)
+- ***It is*** décrit une chose dont on **a déjà parlé** : *It is black and white.* (Il est noir et blanc.)
+
+On les enchaîne souvent : *There is a new shop in my street. **It's** a bakery.*
+
+## Au passé
+
+On met simplement **be** au prétérit :
+
+- *There **was** a castle here in 1500.*
+- *There **were** many people at the concert.*
+
+## En contexte
+
+> *Welcome to my bedroom! **There is** a bed next to the window, and **there is** a desk under the shelf. **There are** posters on the walls. **There isn't** a TV, but **there are** a lot of books. **Is there** a computer? Yes, **there is**: it's on the desk.*
+
+Remarque les prépositions de lieu : *next to, under, on*.
+
 ## Exemple guidé
 
 Décrire ta chambre : *My bedroom is small but I like it. There's a bed next to the window and there's a big poster on the wall. There are some books on the shelf. There isn't a TV, but there's a computer on my desk. Under the bed, there are a lot of shoes!*
