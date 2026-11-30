@@ -71,6 +71,40 @@ C'est une **moyenne** : le TGV ralentit en gare et accélère en ligne droite, m
 
 1 km/h, c'est 1 000 m en 3 600 s, soit $\dfrac{1}{3{,}6}$ m/s. Pour passer de m/s à km/h, on **multiplie par 3,6** ; dans l'autre sens, on **divise par 3,6**. Un piéton à 1,5 m/s marche à $1{,}5 \times 3{,}6 = 5{,}4$ km/h.
 
+
+## Reconnaître la proportionnalité sur un graphique
+
+Une situation est de proportionnalité si sa représentation graphique est une **droite qui passe par l'origine**.
+
+- Une droite qui ne passe pas par l'origine : pas de proportionnalité (un abonnement avec un forfait de départ).
+- Une courbe : pas de proportionnalité.
+
+## Vitesse, distance, durée
+
+$$v = \dfrac{d}{t} \qquad d = v \times t \qquad t = \dfrac{d}{v}$$
+
+Pour ne pas les confondre, on peut retenir le triangle : $d$ en haut, $v$ et $t$ en bas. On cache la grandeur cherchée : ce qui reste donne le calcul.
+
+## Les durées en heures et minutes
+
+Attention : 1 h 30 min ne vaut pas 1,30 h mais **1,5 h**, car 30 min est une demi-heure.
+
+<div class="encadre">
+
+| Minutes | 15 min | 20 min | 30 min | 45 min |
+|---|---|---|---|---|
+| Heures | 0,25 h | $\frac{1}{3}$ h | 0,5 h | 0,75 h |
+
+</div>
+
+Pour convertir des minutes en heures, on divise par 60 : $42\ \text{min} = \dfrac{42}{60} = 0{,}7$ h.
+
+## La vitesse moyenne
+
+Un cycliste fait 30 km en 1 h, puis 30 km en 2 h. Sa vitesse moyenne n'est pas la moyenne de 30 et 15 km/h : on divise la **distance totale** par la **durée totale**.
+
+$$v = \dfrac{60}{3} = 20\ \text{km/h}$$
+
 ## Exemple guidé
 
 Une cycliste roule à 18 km/h pendant 40 min. Quelle distance ?

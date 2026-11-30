@@ -65,6 +65,37 @@ Exemples : $+15\,\%$ donne $\corange{CM} = 1{,}15$ ; $-30\,\%$ donne $\corange{C
 
 <div class="labo" data-labo="evolution"></div>
 
+
+## Calculer le taux d'évolution
+
+Le **taux d'évolution** entre une valeur de départ $V_D$ et une valeur d'arrivée $V_A$ vaut :
+
+$$t = \dfrac{V_A - V_D}{V_D}$$
+
+On le donne souvent en pourcentage. Un loyer qui passe de 600 € à 630 € évolue de $\dfrac{30}{600} = 0{,}05$, soit **+5 %**. Un résultat négatif indique une baisse.
+
+## Retrouver une valeur de départ
+
+Après une remise de 30 %, un jean coûte 42 €. Quel était son prix ? Le prix a été multiplié par $0{,}7$ ; on **divise** donc par $0{,}7$ :
+
+$$V_D = \dfrac{42}{0{,}7} = 60\ \text{€}$$
+
+L'erreur classique est d'ajouter 30 % à 42 €, ce qui donne 54,60 € : faux, car les 30 % portaient sur 60 €.
+
+## Pourcentage de pourcentage
+
+« Augmenter de 10 % puis baisser de 10 % » ne ramène pas au point de départ :
+
+$$1{,}1 \times 0{,}9 = 0{,}99$$
+
+Le prix final a **baissé de 1 %**. Les pourcentages successifs ne s'additionnent pas : on **multiplie** les coefficients.
+
+## Une méthode pour tous les problèmes
+
+1. Identifier la valeur de **départ** et la valeur d'**arrivée**.
+2. Traduire chaque évolution par son **coefficient multiplicateur**.
+3. Multiplier les coefficients pour une évolution globale, ou diviser pour remonter le temps.
+
 ## Exemple guidé
 
 Une ville de 2 000 habitants gagne 10 % d'habitants deux années de suite. Quelle est l'évolution globale ? Et quelle baisse ramènerait ensuite à 2 000 ?

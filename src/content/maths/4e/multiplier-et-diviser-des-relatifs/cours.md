@@ -63,6 +63,37 @@ La règle des signes est **la même** pour le quotient : $(-20) \div 4 = -5$ ; $
 
 L'**inverse** d'un nombre $a$ non nul est le nombre qui, multiplié par $a$, donne 1. Il s'écrit $\dfrac{1}{a}$. L'inverse de $-4$ est $-\dfrac{1}{4}$ : un nombre et son inverse ont **le même signe**. Zéro n'a pas d'inverse. Ne confonds pas avec l'**opposé** : l'opposé de $-4$ est $4$.
 
+
+## Compter les signes moins
+
+Dans un produit de plusieurs nombres, on ne calcule pas les signes deux par deux : on **compte** les facteurs négatifs.
+
+- un nombre **pair** de facteurs négatifs : le produit est **positif** ;
+- un nombre **impair** : le produit est **négatif**.
+
+$$(-2) \times 3 \times (-1) \times (-5) = -30$$
+
+Trois facteurs négatifs, nombre impair : le résultat est négatif. On multiplie ensuite les distances à zéro : $2 \times 3 \times 1 \times 5 = 30$.
+
+## Puissances d'un nombre négatif
+
+- $(-3)^2 = (-3) \times (-3) = 9$ : un exposant **pair** donne un résultat positif.
+- $(-3)^3 = -27$ : un exposant **impair** garde le signe moins.
+
+Attention aux parenthèses : $-3^2$ signifie $-(3^2) = -9$, alors que $(-3)^2 = 9$. La calculatrice fait la même différence.
+
+## Les priorités avec des négatifs
+
+$$-4 + 3 \times (-2) = -4 + (-6) = -10$$
+
+On calcule d'abord le produit, puis l'addition, comme avec des nombres positifs.
+
+## Quotient et fraction
+
+Un quotient de deux nombres de **même signe** est positif, de **signes contraires** est négatif. Le signe moins d'une fraction peut se placer au numérateur, au dénominateur ou devant :
+
+$$\dfrac{-6}{3} = \dfrac{6}{-3} = -\dfrac{6}{3} = -2$$
+
 ## Exemple guidé
 
 Calcule $B = -3 + (-2) \times (-5) - 12 \div (-4)$.

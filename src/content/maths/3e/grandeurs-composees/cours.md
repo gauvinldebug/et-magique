@@ -63,6 +63,38 @@ On convertit **chaque unité séparément**, puis on recalcule.
 
 </div>
 
+
+## Convertir une vitesse
+
+Pour passer des km/h aux m/s, on convertit séparément les **kilomètres** et les **heures** :
+
+$$90\ \text{km/h} = \dfrac{90\,000\ \text{m}}{3\,600\ \text{s}} = 25\ \text{m/s}$$
+
+Raccourci : pour passer des km/h aux m/s, on **divise par 3,6** ; pour l'inverse, on **multiplie par 3,6**.
+
+## Le débit
+
+Le **débit** est une grandeur quotient : la quantité qui passe par unité de temps.
+
+$$D = \dfrac{V}{t}$$
+
+Un robinet qui remplit un seau de 12 L en 2 min a un débit de 6 L/min. Pour remplir une baignoire de 150 L, il faut $\dfrac{150}{6} = 25$ min.
+
+## L'énergie électrique : une grandeur produit
+
+L'énergie consommée par un appareil est le **produit** de sa puissance par la durée d'utilisation :
+
+$$E = P \times t$$
+
+Un radiateur de 2 000 W, soit 2 kW, qui fonctionne 3 h consomme $2 \times 3 = 6$ kWh. Le **kilowattheure** est l'unité des factures d'électricité.
+
+## Une méthode pour ne pas se tromper
+
+1. Écrire la **formule** avec les unités.
+2. **Convertir** les données dans des unités compatibles avant de calculer.
+3. Faire le calcul et **écrire l'unité** du résultat.
+4. Vérifier l'**ordre de grandeur** : une voiture ne roule pas à 3 000 km/h.
+
 ## Exemple guidé
 
 Une voiture consomme 6 L pour 100 km. Combien consomme-t-elle pour un trajet de 350 km, et combien cela coûte-t-il avec un carburant à 1,80 € le litre ?

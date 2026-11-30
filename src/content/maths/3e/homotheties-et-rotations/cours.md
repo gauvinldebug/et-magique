@@ -70,6 +70,41 @@ Dans un agrandissement ou une réduction de rapport $k$ :
 
 **Pourquoi ?** Un carré de côté 1 agrandi de rapport 2 devient un carré de côté 2 : on peut y ranger $2 \times 2 = 4$ petits carrés. Un cube de côté 2 contient $2 \times 2 \times 2 = 8$ petits cubes.
 
+
+## Construire l'image d'un point par une homothétie
+
+Pour l'homothétie de centre $O$ et de rapport $k$ :
+
+- si $k > 0$, l'image $M'$ est sur la demi-droite $[OM)$, avec $OM' = k \times OM$ ;
+- si $k < 0$, $M'$ est **de l'autre côté** de $O$, avec $OM' = \lvert k \rvert \times OM$.
+
+Avec $k = 2$, la figure est **agrandie** deux fois, du même côté. Avec $k = 0{,}5$, elle est **réduite** de moitié. Avec $k = -1$, c'est la symétrie de centre $O$.
+
+## Ce qui est conservé
+
+<div class="encadre">
+
+| Transformation | Longueurs | Angles | Forme |
+|---|---|---|---|
+| translation, rotation, symétrie | conservées | conservés | identique |
+| homothétie de rapport $k$ | multipliées par $\lvert k \rvert$ | conservés | même forme, autre taille |
+
+</div>
+
+## Agrandir et réduire
+
+Dans un agrandissement ou une réduction de rapport $k$ :
+
+- les **longueurs** sont multipliées par $k$ ;
+- les **aires** par $k^2$ ;
+- les **volumes** par $k^3$.
+
+Une maquette au $\dfrac{1}{100}$ d'un immeuble a des longueurs 100 fois plus petites, une surface de façade $100^2 = 10\,000$ fois plus petite, et un volume $100^3 = 1\,000\,000$ de fois plus petit.
+
+## Reconnaître une rotation
+
+Une rotation est définie par un **centre**, un **angle** et un **sens**. Pour la décrire sur un pavage ou une rosace, on repère le point fixe autour duquel tout tourne, puis on mesure l'angle entre un point et son image.
+
 ## Exemple guidé
 
 Une maquette de voiture est au $\dfrac{1}{20}$. Le réservoir de la vraie voiture contient 50 L. Que contiendrait celui de la maquette ?

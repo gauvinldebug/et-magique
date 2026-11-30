@@ -68,6 +68,42 @@ Prendre $t\,\%$ d'une quantité, c'est la multiplier par $\dfrac{t}{100}$.
 
 Sur une carte, les longueurs sont proportionnelles aux longueurs réelles. Une échelle de $\dfrac{1}{25\,000}$ signifie que 1 cm sur la carte représente 25 000 cm, soit 250 m, en réalité.
 
+
+## Le coefficient de proportionnalité
+
+Dans un tableau de proportionnalité, on passe d'une ligne à l'autre en multipliant toujours par le **même nombre**, le coefficient.
+
+<div class="encadre">
+
+| Masse de pommes (kg) | 1 | 2 | 5 | 3,5 |
+|---|---|---|---|---|
+| Prix (€) | 2,40 | 4,80 | 12 | 8,40 |
+
+</div>
+
+Le coefficient vaut 2,40 : c'est le **prix d'un kilogramme**. On l'obtient en divisant un prix par la masse correspondante.
+
+## Trois méthodes pour compléter un tableau
+
+- **Le passage à l'unité** : on calcule pour 1, puis on multiplie. 3 cahiers coûtent 4,50 €, donc 1 cahier coûte 1,50 € et 7 cahiers coûtent 10,50 €.
+- **Les propriétés de linéarité** : si 2 kg coûtent 4,80 € et 3 kg coûtent 7,20 €, alors 5 kg coûtent $4{,}80 + 7{,}20 = 12$ €.
+- **Le produit en croix**, qui marche toujours.
+
+## Appliquer un pourcentage
+
+Prendre 20 % d'une quantité, c'est la multiplier par $\dfrac{20}{100}$, c'est-à-dire par 0,2.
+
+- 20 % de 45 € : $45 \times 0{,}2 = 9$ €.
+- Quelques raccourcis : 50 %, c'est la moitié ; 25 %, le quart ; 10 %, on divise par 10.
+
+## Calculer un pourcentage
+
+Dans une classe de 25 élèves, 15 sont demi-pensionnaires. Le pourcentage est :
+
+$$\dfrac{15}{25} = 0{,}6 = \dfrac{60}{100}$$
+
+soit **60 %**. On divise la partie par le total, puis on multiplie par 100.
+
 ## Exemple guidé
 
 Sur une carte au $\dfrac{1}{25\,000}$, deux villages sont à 8 cm. Quelle distance réelle ?

@@ -63,6 +63,34 @@ Pour un cône : $V = \dfrac{1}{3} \times \cbleu{\pi r^2} \times \corange{h}$.
 
 C'est exactement le tiers du volume du prisme ou du cylindre de même base et de même hauteur.
 
+
+## Calculer une hauteur avec Pythagore
+
+Souvent, on connaît le **rayon** et la **génératrice** d'un cône (la longueur de son bord penché), mais pas sa hauteur. La hauteur, le rayon et la génératrice forment un **triangle rectangle** :
+
+$$h^2 + r^2 = g^2$$
+
+Un cône de rayon 3 cm et de génératrice 5 cm a pour hauteur $h = \sqrt{25 - 9} = 4$ cm.
+
+## Le volume en pratique
+
+$$V = \dfrac{\text{aire de la base} \times \text{hauteur}}{3}$$
+
+- Pyramide à base carrée de côté 6 cm et de hauteur 10 cm : $V = \dfrac{36 \times 10}{3} = 120\ \text{cm}^3$.
+- Cône de rayon 3 cm et de hauteur 4 cm : $V = \dfrac{\pi \times 9 \times 4}{3} = 12\pi \approx 37{,}7\ \text{cm}^3$.
+
+## Convertir les volumes
+
+Pour les volumes, on change d'unité de 3 rangs en 3 rangs :
+
+$$1\ \text{dm}^3 = 1\,000\ \text{cm}^3 = 1\ \text{L} \qquad 1\ \text{cm}^3 = 1\ \text{mL}$$
+
+Un cône de glace de $37{,}7\ \text{cm}^3$ contient donc environ 38 mL.
+
+## Comparer prisme et pyramide
+
+À base et hauteur égales, la pyramide a un volume **trois fois plus petit** que le prisme droit, et le cône trois fois plus petit que le cylindre. C'est l'expérience du sablier : il faut verser trois cônes pleins pour remplir le cylindre de même base et de même hauteur.
+
 ## Exemple guidé
 
 Une pyramide a pour base un rectangle de 6 cm sur 4 cm et une hauteur de 9 cm.

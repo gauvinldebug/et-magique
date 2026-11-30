@@ -81,6 +81,36 @@ $\cbleu{f}(\corange{x}) = \dfrac{1}{\corange{x}}$, définie sur $\mathbb{R}^* = 
 
 <div class="labo" data-labo="reference"></div>
 
+
+## Comparer avec les variations
+
+Les variations d'une fonction de référence permettent de **comparer** sans calculer.
+
+- La fonction carré est **croissante** sur $[0 ; +\infty[$ : si $0 \leq a < b$, alors $a^2 < b^2$. Ainsi $2{,}3^2 < 2{,}4^2$.
+- Elle est **décroissante** sur $]-\infty ; 0]$ : si $a < b \leq 0$, alors $a^2 > b^2$. Ainsi $(-3)^2 > (-2)^2$.
+- La fonction inverse est **décroissante** sur $]0 ; +\infty[$ : si $0 < a < b$, alors $\dfrac{1}{a} > \dfrac{1}{b}$.
+
+## Résoudre $x^2 = k$ et $x^2 < k$
+
+<div class="encadre">
+
+- Si $k > 0$ : $x^2 = k$ a **deux** solutions, $\sqrt{k}$ et $-\sqrt{k}$.
+- Si $k = 0$ : une seule solution, $0$.
+- Si $k < 0$ : **aucune** solution, car un carré est toujours positif.
+
+</div>
+
+Pour l'inéquation $x^2 < 9$, on lit sur la parabole : les $x$ dont le carré est inférieur à 9 sont ceux compris entre $-3$ et $3$. Solution : $]-3 ; 3[$.
+
+## Positions relatives
+
+Sur $[0 ; +\infty[$ :
+
+- si $0 \leq x \leq 1$ : $x^2 \leq x \leq \sqrt{x}$ ;
+- si $x \geq 1$ : $\sqrt{x} \leq x \leq x^2$.
+
+Exemple : pour $x = 0{,}25$, on a $x^2 = 0{,}0625$ et $\sqrt{x} = 0{,}5$. Élever au carré un nombre entre 0 et 1 le **rapetisse**.
+
 ## Exemple guidé
 
 On sait que $2 \leq x \leq 3$. Encadre $x^2$ et $\dfrac{1}{x}$, puis compare $(-3)^2$ et $(-2{,}5)^2$ sans calculer.
