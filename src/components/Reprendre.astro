@@ -1,0 +1,64 @@
+---
+// « Reprendre où j'en étais » : le dernier chapitre ouvert sur cet appareil, et la série de jours.
+// Rien ne s'affiche pour un nouveau visiteur. Données : src/scripts/progression.ts (localStorage).
+interface Props { matiere?: string; haut?: boolean }
+const { matiere, haut = false } = Astro.props;
+---
+<div class:list={['wrap rp-wrap', { 'rp-haut': haut }]} data-reprendre={matiere ?? ''} hidden>
+  <div class="rp">
+    <a class="rp-main" href="#" data-rp-lien>
+      <span class="rp-icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg></span>
+      <span class="rp-txt">
+        <small data-rp-sur>Reprendre où tu en étais</small>
+        <b data-rp-titre></b>
+      </span>
+      <span class="rp-fl" aria-hidden="true">→</span>
+    </a>
+    <p class="rp-serie" data-rp-serie hidden></p>
+  </div>
+  <ul class="rp-autres" data-rp-autres hidden></ul>
+</div>
+
+<script>
+  import { lire, serie } from '../scripts/progression';
+  document.querySelectorAll<HTMLElement>('[data-reprendre]').forEach((racine) => {
+    const remplir = () => {
+      const e = lire();
+      const m = racine.dataset.reprendre;
+      const vis = e.visites.filter((v) => !m || v.m === m);
+      racine.hidden = !vis.length;
+      if (!vis.length) return;
+      const v = vis[0];
+      const a = racine.querySelector<HTMLAnchorElement>('[data-rp-lien]')!;
+      a.href = v.u;
+      a.dataset.umamiEvent = 'reprendre';
+      racine.querySelector('[data-rp-sur]')!.textContent = `Reprendre · ${m ? '' : v.mn + ' '}${v.nn} · ${v.o}`;
+      racine.querySelector('[data-rp-titre]')!.textContent = v.t;
+      const s = serie(e);
+      const ps = racine.querySelector<HTMLElement>('[data-rp-serie]')!;
+      ps.hidden = s.jours < 2;
+      ps.innerHTML = '';
+      if (s.jours >= 2) {
+        const b = document.createElement('b'); b.textContent = String(s.jours);
+        ps.append(b, document.createTextNode(s.aujourdhui ? " jours d'affilée" : " jours d'affilée, continue aujourd'hui"));
+      }
+      const ul = racine.querySelector<HTMLElement>('[data-rp-autres]')!;
+      ul.replaceChildren();
+      for (const x of vis.slice(1, 3)) {
+        const li = document.createElement('li');
+        const l = document.createElement('a');
+        l.href = x.u;
+        l.textContent = x.t;
+        const sm = document.createElement('small');
+        sm.textContent = m ? x.nn : `${x.mn} ${x.nn}`;
+        l.prepend(sm);
+        li.append(l);
+        ul.append(li);
+      }
+      ul.hidden = !ul.children.length;
+    };
+    remplir();
+    addEventListener('progression-change', remplir);
+    addEventListener('pageshow', remplir);
+  });
+</script>

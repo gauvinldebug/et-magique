@@ -9,6 +9,7 @@ import Suivre from './Suivre.astro';
 import { MATIERES, NIVEAUX, niveauxDe, matiere as getMatiere, SITE } from '../data/site';
 import { AFFICHES } from '../data/affiches';
 import { menuMatiere } from '../lib/contenu';
+import { aDesAnnales } from '../lib/annales-autres';
 
 interface Props { matiere?: string; niveau?: string; actif?: string }
 const { matiere, niveau, actif } = Astro.props;
@@ -27,6 +28,7 @@ const etendue = (niveaux: string[] = PRINCIPAUX) => {
 const mini = (slug: string) => ({ fond: AFFICHES[slug]?.fond ?? 'var(--ink)', forme: AFFICHES[slug]?.forme ?? '' });
 const actives = MATIERES.filter((x) => x.active);
 const reviser = `${base}/fiches/`;
+const annales = !!m && (m.bac || aDesAnnales(m.slug));
 const groupes = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycle) => ({ cycle, niveaux: NIV.filter((n) => n.cycle === cycle) })).filter((g) => g.niveaux.length);
 ---
 <header class="b-tete" data-entete>
@@ -55,7 +57,7 @@ const groupes = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycl
     <nav class="b-nav" aria-label="Menu principal">
       {m && <button type="button" aria-expanded="false" aria-controls="mega" data-mega-btn>Chapitres <span class="chev"></span></button>}
       {m ? <a href={reviser} aria-current={actif === 'fiches' ? 'page' : undefined}>Réviser</a> : <a href="/maths/#defi">Défi du jour</a>}
-      {m?.bac && <a href={`${base}/annales/`} aria-current={actif === 'annales' ? 'page' : undefined}>Annales</a>}
+      {annales && <a href={`${base}/annales/`} aria-current={actif === 'annales' ? 'page' : undefined}>Annales</a>}
     </nav>
     <div class="b-rq"><Recherche id="rq-entete" placeholder={m ? `Chercher en ${m.nom.toLowerCase()}` : 'Chercher un chapitre'} compact matiere={m ? m.slug : 'toutes'} /></div>
     {yt && (
@@ -107,7 +109,6 @@ const groupes = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycl
 
 <div class="ph-menu b-menu" id="ph-menu" hidden data-ph-menu>
   <Recherche id="rq-menu" placeholder="Chercher un chapitre…" matiere={m ? m.slug : 'toutes'} />
-  <Suivre titre="Suis-nous sur les réseaux" clair source="menu" />
   {m && (
     <div>
       <div class="k" style="margin-bottom:8px">{m.nom} : ta classe</div>
@@ -121,9 +122,10 @@ const groupes = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycl
     <MatieresGroupes actuelle={m?.slug} />
     <a class="b-toutes ph-toutes" href="/matieres/">Toutes les matières, rangées par classe →</a>
   </div>
+  <Suivre titre="Suis-nous sur les réseaux" clair source="menu" />
   <div class="menu-links">
     {m && <a href={`${base}/fiches/`}><span>Fiches de révision <small>1 page par chapitre</small></span></a>}
-    {m?.bac && <a href={`${base}/annales/`}><span>Annales <small>sujets et corrigés</small></span></a>}
+    {annales && <a href={`${base}/annales/`}><span>Annales <small>sujets et corrigés</small></span></a>}
     {m?.bac && <a href={`${base}/planning-bac/`}><span>Planning du bac <small>un e‑mail par semaine</small></span></a>}
     <a href="/demandes/"><span>Nous écrire <small>un chapitre, une erreur, une question</small></span></a>
   </div>
