@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: La vérification, elle, compare aux spécifications.
   revoir: cours
+- question: Le diagramme des cas d'utilisation montre…
+  choix:
+  - les services rendus aux acteurs
+  - les composants électroniques
+  - les flux d'énergie
+  - la chronologie des messages
+  bonne: 0
+  explication: Vision externe du système.
+  revoir: cours
+- question: Un jalon est…
+  choix:
+  - une tâche longue
+  - un composant
+  - un budget
+  - un point de contrôle clé du projet
+  bonne: 3
+  explication: Revue de fin de phase.
+  revoir: cours

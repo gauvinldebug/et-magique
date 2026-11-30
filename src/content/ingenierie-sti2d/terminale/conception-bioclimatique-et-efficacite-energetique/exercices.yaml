@@ -41,3 +41,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Casquette dimensionnée et végétation caduque : protection l''été, apports l''hiver.</mark>'
+- titre: Déperditions d'un mur
+  difficulte: 2
+  type: application
+  enonce: |
+    Un mur de 20 m² a un coefficient U = 0,3 W·m⁻²·K⁻¹. Il fait 20 °C dedans et 0 °C dehors. Calcule les déperditions.
+  indice: Φ = U S ΔT.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,3 × 20 × 20 = 120 W.</mark>
+- titre: Inertie thermique
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi un mur épais en pierre garde-t-il une maison fraîche l'été ?
+  indice: Stockage et déphasage.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Sa forte inertie stocke la chaleur le jour et la restitue avec retard, la nuit : la température intérieure varie moins.</mark>'

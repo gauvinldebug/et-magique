@@ -47,3 +47,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>p = (L − 20)/3, soit environ 36,7 mm : la plaque se met à jour si L change.</mark>'
+- titre: Fonctions de base
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour modéliser un cylindre percé d'un trou centré, quelles opérations utiliser dans un logiciel de CAO ?
+  indice: Esquisse puis fonctions.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une esquisse de cercle extrudée, puis une esquisse de cercle plus petit en enlèvement de matière (ou une fonction perçage).</mark>
+- titre: Échelle
+  difficulte: 1
+  type: application
+  enonce: |
+    Sur un plan à l'échelle 1:50, un mur mesure 12 cm. Quelle est sa longueur réelle ?
+  indice: Multiplier par 50.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>12 × 50 = 600 cm = 6 m.</mark>

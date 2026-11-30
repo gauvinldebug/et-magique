@@ -44,3 +44,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Résultat impossible : il faut reprendre les mesures.</mark>'
+- titre: Pertes d'un moteur
+  difficulte: 2
+  type: application
+  enonce: |
+    Un moteur absorbe 2 kW et fournit 1,7 kW. Calcule le rendement et les pertes.
+  indice: η = Pu / Pa.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>η = 0,85 ; pertes = 300 W.</mark>
+- titre: Puissance à fournir
+  difficulte: 2
+  type: application
+  enonce: |
+    Une pompe doit fournir 900 W hydrauliques. Son rendement est de 0,6 et celui du moteur de 0,9. Quelle puissance électrique absorber ?
+  indice: Diviser par le rendement global.
+  etapes:
+  - type: calcul
+    titre: Global
+    texte: 0,6 × 0,9 = 0,54.
+  - type: conc
+    titre: Réponse
+    texte: <mark>900 / 0,54 ≈ 1 667 W.</mark>

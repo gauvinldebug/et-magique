@@ -44,3 +44,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Vérifié sur la vitesse, mais non validé : il manquait une exigence de masse dans le cahier des charges.</mark>'
+- titre: Cahier des charges fonctionnel
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour une lampe de bureau, rédige une exigence avec critère et niveau.
+  indice: Mesurable.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple : éclairer le plan de travail ; critère : éclairement ; niveau : au moins 500 lux à 40 cm.</mark>'
+- titre: Diagramme des exigences
+  difficulte: 2
+  type: application
+  enonce: |
+    Quel diagramme SysML représente les exigences d'un système, et à quoi sert-il ?
+  indice: SysML.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le diagramme des exigences : il liste et organise ce que le système doit satisfaire, avec leurs liens.</mark>'

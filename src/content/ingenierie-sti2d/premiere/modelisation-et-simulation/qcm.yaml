@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Seule la confrontation au réel valide le modèle.
   revoir: cours
+- question: Un modèle de simulation est…
+  choix:
+  - toujours exact
+  - inutile pour concevoir
+  - une représentation simplifiée du réel
+  - le système réel
+  bonne: 2
+  explication: Il faut le valider.
+  revoir: cours
+- question: Dans un modèle mécanique, la grandeur flux est…
+  choix:
+  - la tension
+  - la vitesse
+  - la force
+  - la masse
+  bonne: 1
+  explication: La force est la grandeur effort.
+  revoir: cours

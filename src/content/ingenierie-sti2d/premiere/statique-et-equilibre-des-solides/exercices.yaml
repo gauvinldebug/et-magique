@@ -44,3 +44,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Flambement ; on raidit ou on maintient latéralement le poteau.</mark>
+- titre: Poutre sur deux appuis
+  difficulte: 2
+  type: application
+  enonce: |
+    Une poutre de 4 m repose sur deux appuis à ses extrémités. Une charge de 1 200 N est posée au milieu. Calcule les réactions des appuis (poids de la poutre négligé).
+  indice: Symétrie.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>600 N sur chaque appui.</mark>
+- titre: Charge décentrée
+  difficulte: 3
+  type: application
+  enonce: |
+    Même poutre de 4 m, charge de 1 200 N posée à 1 m de l'appui A. Calcule les réactions.
+  indice: Moments par rapport à A.
+  etapes:
+  - type: calcul
+    titre: Moments en A
+    texte: R_B × 4 = 1 200 × 1 donc R_B = 300 N.
+  - type: conc
+    titre: Réponse
+    texte: <mark>R_B = 300 N et R_A = 900 N.</mark>

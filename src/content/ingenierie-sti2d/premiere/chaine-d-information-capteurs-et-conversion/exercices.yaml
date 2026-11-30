@@ -44,3 +44,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Logiques : fin de course, détecteur de fumée ; analogique : sonde ; numérique : codeur.</mark>'
+- titre: Résolution d'un capteur
+  difficulte: 2
+  type: application
+  enonce: |
+    Un capteur de température donne 0 à 5 V pour −20 °C à 80 °C. Il est relié à un CAN 10 bits sur 0-5 V. Calcule la plus petite variation de température détectable.
+  indice: 1 024 niveaux sur 100 °C.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 100 / 1 024 ≈ 0,098 °C.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 0,1 °C.</mark>
+- titre: Valeur lue
+  difficulte: 2
+  type: application
+  enonce: |
+    Un CAN 8 bits (0-5 V) renvoie la valeur 153. Quelle tension a-t-il mesurée ?
+  indice: Quantum = 5 / 256.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 153 × 5 / 256 ≈ 2,99 V.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 3 V.</mark>

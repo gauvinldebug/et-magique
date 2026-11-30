@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Internal Block Diagram.
   revoir: cours
+- question: Un flux d'information peut être…
+  choix:
+  - de la chaleur
+  - du sable
+  - un signal électrique d'un capteur
+  - de l'eau
+  bonne: 2
+  explication: Il porte une donnée.
+  revoir: cours
+- question: Un débit massique s'exprime en…
+  choix:
+  - L
+  - kg/s
+  - m/s
+  - W
+  bonne: 1
+  explication: Masse par unité de temps.
+  revoir: cours

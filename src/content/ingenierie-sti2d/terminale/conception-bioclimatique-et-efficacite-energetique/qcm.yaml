@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Le soleil d'hiver est bas, au sud.
   revoir: cours
+- question: Le coefficient U d'une paroi est d'autant plus faible que…
+  choix:
+  - la paroi est vitrée
+  - il fait chaud
+  - la paroi isole bien
+  - la paroi est fine
+  bonne: 2
+  explication: U = 1/R.
+  revoir: cours
+- question: Une ventilation double flux permet…
+  choix:
+  - de produire de l'électricité
+  - de récupérer la chaleur de l'air extrait
+  - de chauffer l'eau
+  - de supprimer l'aération
+  bonne: 1
+  explication: Échangeur thermique.
+  revoir: cours

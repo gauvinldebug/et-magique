@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Elle valorise la chaleur perdue.
   revoir: cours
+- question: Un smart grid est…
+  choix:
+  - une centrale nucléaire
+  - un compteur à aiguille
+  - un réseau électrique piloté grâce aux données
+  - un câble de grande taille
+  bonne: 2
+  explication: Production et consommation coordonnées.
+  revoir: cours
+- question: Les énergies solaire et éolienne sont dites…
+  choix:
+  - nucléaires
+  - intermittentes
+  - pilotables à la demande
+  - fossiles
+  bonne: 1
+  explication: Elles dépendent de la météo.
+  revoir: cours

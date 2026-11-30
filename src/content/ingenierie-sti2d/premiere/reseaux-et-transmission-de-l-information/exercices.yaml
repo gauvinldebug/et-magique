@@ -44,3 +44,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>TCP pour le firmware, UDP pour la visioconférence.</mark>
+- titre: Masque de sous-réseau
+  difficulte: 2
+  type: application
+  enonce: |
+    Un poste a l'adresse 192.168.10.37 avec le masque 255.255.255.0. Donne l'adresse du réseau et le nombre d'adresses utilisables pour des machines.
+  indice: 256 adresses moins 2.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Réseau 192.168.10.0 ; 254 adresses utilisables.</mark>
+- titre: Temps de transfert
+  difficulte: 2
+  type: application
+  enonce: |
+    Un capteur envoie 2 000 octets par une liaison à 9 600 bit/s. Combien de temps dure l'envoi (sans bits de contrôle) ?
+  indice: Convertir en bits.
+  etapes:
+  - type: calcul
+    titre: Bits
+    texte: 2 000 × 8 = 16 000 bits.
+  - type: conc
+    titre: Réponse
+    texte: <mark>16 000 / 9 600 ≈ 1,67 s.</mark>

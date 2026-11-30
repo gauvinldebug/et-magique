@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Avec accusés de réception.
   revoir: cours
+- question: Une liaison série envoie les bits…
+  choix:
+  - les uns après les autres
+  - tous en même temps
+  - par paquets de 64 bits
+  - sans horloge jamais
+  bonne: 0
+  explication: Sur un seul fil de données.
+  revoir: cours
+- question: Une communication half-duplex permet…
+  choix:
+  - d'échanger dans un seul sens
+  - d'échanger dans les deux sens en même temps
+  - aucun échange
+  - d'échanger dans les deux sens, mais pas en même temps
+  bonne: 3
+  explication: Comme un talkie-walkie.
+  revoir: cours

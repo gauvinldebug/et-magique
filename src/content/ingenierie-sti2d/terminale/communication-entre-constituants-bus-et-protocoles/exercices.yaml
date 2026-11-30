@@ -50,3 +50,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Bit 0 ; à la réception, la parité est fausse : une erreur est détectée, mais on ne sait pas quel bit corriger.</mark>'
+- titre: Durée d'une trame
+  difficulte: 2
+  type: application
+  enonce: |
+    Une liaison série à 115 200 bit/s envoie des trames 8N1 (10 bits par octet). Combien d'octets par seconde au maximum ?
+  indice: Diviser par 10.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>11 520 octets par seconde.</mark>
+- titre: Bus I²C
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi chaque composant d'un bus I²C a-t-il une adresse ?
+  indice: Plusieurs esclaves sur les mêmes fils.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Plusieurs composants partagent les deux mêmes fils : l''adresse permet au maître de désigner celui qui doit répondre.</mark>'

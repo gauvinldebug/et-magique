@@ -50,3 +50,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Supercondensateurs ; une batterie s'userait vite et accepterait mal ces pics.</mark>
+- titre: Couple moteur nécessaire
+  difficulte: 2
+  type: application
+  enonce: |
+    Une charge demande un couple de 40 N·m. Le réducteur a un rapport 1/10 et un rendement de 0,8. Quel couple doit fournir le moteur ?
+  indice: C_moteur = C_charge × r / η.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>40 × 0,1 / 0,8 = 5 N·m.</mark>
+- titre: Énergie d'un supercondensateur
+  difficulte: 3
+  type: application
+  enonce: |
+    Un supercondensateur de 100 F est chargé sous 2,7 V. Calcule l'énergie stockée.
+  indice: E = ½ C U².
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>½ × 100 × 2,7² ≈ 364 J.</mark>

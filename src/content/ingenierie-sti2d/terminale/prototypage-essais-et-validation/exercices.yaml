@@ -47,3 +47,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>20 % d''écart : on vérifie la masse et les rendements, puis on recale le modèle.</mark>'
+- titre: Temps d'impression
+  difficulte: 2
+  type: application
+  enonce: |
+    Une pièce imprimée en 3D a un volume de 30 cm³. L'imprimante dépose 10 cm³ par heure. Combien de temps dure l'impression et quelle masse de PLA faut-il (1,24 g/cm³) ?
+  indice: Volume / débit.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>3 h et 30 × 1,24 ≈ 37 g de PLA.</mark>
+- titre: Répéter un essai
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi répète-t-on une mesure plusieurs fois lors d'un essai ?
+  indice: Dispersion.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour estimer la dispersion des résultats, calculer une moyenne plus fiable et repérer une mesure aberrante.</mark>

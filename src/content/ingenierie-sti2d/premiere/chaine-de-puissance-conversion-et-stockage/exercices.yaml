@@ -44,3 +44,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>150 tr/min et 36 N·m.</mark>
+- titre: Rapport de réduction
+  difficulte: 2
+  type: application
+  enonce: |
+    Un moteur tourne à 3 000 tr/min et entraîne une roue via un réducteur de rapport 1/20. Calcule la vitesse de la roue.
+  indice: Multiplier par le rapport.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>3 000 / 20 = 150 tr/min.</mark>
+- titre: Choisir un stockage
+  difficulte: 3
+  type: bac
+  enonce: |
+    Un portail solaire doit stocker l'énergie de la journée pour quelques ouvertures le soir. Batterie ou supercondensateur ? Justifie.
+  indice: Énergie stockée et durée.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une batterie : elle stocke plus d''énergie sur plusieurs heures. Le supercondensateur convient aux pics de puissance très brefs.</mark>'

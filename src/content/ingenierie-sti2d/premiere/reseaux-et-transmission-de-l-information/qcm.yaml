@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Comme le téléphone.
   revoir: cours
+- question: Une adresse MAC identifie…
+  choix:
+  - un réseau entier
+  - un utilisateur
+  - une carte réseau
+  - un site web
+  bonne: 2
+  explication: Adresse physique.
+  revoir: cours
+- question: Le protocole DHCP sert à…
+  choix:
+  - envoyer des e-mails
+  - attribuer automatiquement une adresse IP
+  - traduire un nom de domaine
+  - chiffrer les données
+  bonne: 1
+  explication: Configuration automatique.
+  revoir: cours

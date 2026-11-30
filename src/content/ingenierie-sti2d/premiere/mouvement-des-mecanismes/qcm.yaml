@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: L'écrou avance d'un pas par tour.
   revoir: cours
+- question: Un mouvement de translation rectiligne…
+  choix:
+  - déplace tous les points selon des droites parallèles
+  - fait tourner le solide
+  - est forcément uniforme
+  - n'existe pas en mécanique
+  bonne: 0
+  explication: Comme un ascenseur.
+  revoir: cours
+- question: Un système pignon-crémaillère transforme…
+  choix:
+  - une translation en chaleur
+  - une tension en courant
+  - une rotation en rotation plus rapide
+  - une rotation en translation
+  bonne: 3
+  explication: Direction d'une voiture.
+  revoir: cours

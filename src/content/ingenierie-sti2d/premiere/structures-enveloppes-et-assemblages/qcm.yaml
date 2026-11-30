@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Le triangle est indéformable.
   revoir: cours
+- question: Une poutre travaille principalement…
+  choix:
+  - en flexion
+  - en torsion pure
+  - en traction uniquement
+  - sans effort
+  bonne: 0
+  explication: Elle porte des charges perpendiculaires.
+  revoir: cours
+- question: Un pont thermique est…
+  choix:
+  - un pont en métal
+  - un chauffage
+  - un isolant renforcé
+  - une zone où l'isolation est interrompue
+  bonne: 3
+  explication: Par exemple la jonction mur-plancher.
+  revoir: cours

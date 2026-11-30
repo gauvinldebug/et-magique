@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il stabilise la structure.
   revoir: cours
+- question: Un poteau travaille principalement…
+  choix:
+  - en torsion
+  - sans effort
+  - en compression
+  - en traction
+  bonne: 2
+  explication: Il descend les charges.
+  revoir: cours
+- question: La descente de charges consiste à…
+  choix:
+  - dessiner la façade
+  - suivre les efforts du toit jusqu'au sol
+  - calculer le prix
+  - choisir la peinture
+  bonne: 1
+  explication: Elle dimensionne porteurs et fondations.
+  revoir: cours

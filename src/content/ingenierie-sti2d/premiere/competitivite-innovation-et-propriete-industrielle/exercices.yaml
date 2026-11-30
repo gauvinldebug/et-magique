@@ -29,3 +29,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Brevet pour le mécanisme, dessin et modèle pour la forme, marque pour le nom.</mark>
+- titre: Coût d'un brevet
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi une PME peut-elle hésiter à déposer un brevet ? Propose une alternative.
+  indice: Coût, publication.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le dépôt et le maintien coûtent cher et l''invention devient publique. Alternative : garder le secret de fabrication, ou déposer seulement en France dans un premier temps.</mark>'
+- titre: Facteurs de compétitivité
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe ces atouts d'une trottinette électrique : prix bas, design reconnaissable, autonomie record, service après-vente rapide.
+  indice: Prix ou hors prix.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Compétitivité prix : prix bas. Compétitivité hors prix : design, autonomie, service après-vente.</mark>'
+- titre: Innovation incrémentale
+  difficulte: 3
+  type: bac
+  enonce: |
+    Un fabricant de perceuses remplace la batterie par une version plus légère. Une start-up propose une perceuse à ultrasons sans foret. Qualifie chaque innovation.
+  indice: Amélioration ou rupture.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Batterie plus légère : innovation incrémentale (amélioration). Perceuse sans foret : innovation de rupture (nouveau principe).</mark>'
