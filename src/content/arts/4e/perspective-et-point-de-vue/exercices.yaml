@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>La place de l'horizon fixe le point de vue du spectateur.</mark>
+- titre: Où sont les fuyantes ?
+  difficulte: 1
+  type: application
+  enonce: |
+    Dans un dessin de couloir en perspective à un point de fuite, vers où convergent les lignes du sol et du plafond ?
+  indice: Elles se rejoignent sur l'horizon.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Vers le point de fuite, placé sur la ligne d'horizon à hauteur des yeux.</mark>
+- titre: Plongée et contre-plongée
+  difficulte: 2
+  type: application
+  enonce: |
+    Tu dessines un immeuble vu d'en bas. Où places-tu la ligne d'horizon ? Quel effet ?
+  indice: Les yeux sont près du sol.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Très bas dans la feuille : vue en contre-plongée, l''immeuble paraît immense et écrasant.</mark>'
+- titre: Construire une boîte
+  difficulte: 3
+  type: methode
+  enonce: |
+    Décrire les étapes pour dessiner un cube en perspective à un point de fuite.
+  indice: Commence par la face avant.
+  etapes:
+  - type: calcul
+    titre: Étapes
+    texte: 1) Tracer la ligne d'horizon et le point de fuite. 2) Dessiner la face avant (un carré). 3) Relier chaque coin au point de fuite. 4) Tracer la face arrière parallèle à la face avant. 5) Effacer les traits de construction.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Face avant, fuyantes, face arrière : le cube semble s''enfoncer vers l''horizon.</mark>'

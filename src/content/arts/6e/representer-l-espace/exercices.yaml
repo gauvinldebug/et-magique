@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Conseil
     texte: <mark>Réduire le bateau, le placer près de l'horizon et simplifier ses détails.</mark>
+- titre: Premier plan, arrière-plan
+  difficulte: 1
+  type: application
+  enonce: |
+    Dans un paysage, où place-t-on : a) un arbre très proche ; b) des montagnes lointaines ; c) une maison au milieu ?
+  indice: Trois plans.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) premier plan ; b) arrière-plan ; c) second plan.</mark>
+- titre: Trois indices de profondeur
+  difficulte: 2
+  type: application
+  enonce: |
+    Donner trois moyens de donner l'impression qu'un objet est loin dans un dessin.
+  indice: Taille, position, couleur.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le dessiner plus petit, le placer plus haut près de l'horizon, utiliser des couleurs plus pâles et bleutées et moins de détails.</mark>
+- titre: La Grande Vague
+  difficulte: 3
+  type: application
+  enonce: |
+    Dans La Grande Vague de Kanagawa (vers 1830), Hokusai représente le mont Fuji tout petit, entre les creux de la vague. Que crée ce choix ?
+  indice: Compare la taille de la vague et celle de la montagne.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La vague au premier plan paraît gigantesque, la montagne pourtant immense paraît minuscule au loin.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le contraste d'échelle crée la profondeur et rend la vague menaçante.</mark>

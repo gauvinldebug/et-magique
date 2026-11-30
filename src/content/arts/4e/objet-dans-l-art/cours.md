@@ -55,6 +55,15 @@ Vers 1912, **Picasso** et **Braque** collent dans leurs tableaux du papier journ
 
 Plus tard, des artistes accumulent des objets (Arman remplit des vitrines d'objets identiques) ou les emballent, les compressent (César compresse des voitures). Chacun interroge notre rapport aux objets et à la consommation.
 
+
+## 5. La nature morte et la vanité
+
+Bien avant Duchamp, les peintres ont fait des objets le sujet principal de leurs tableaux : c'est la **nature morte**.
+
+Au XVIIe siècle, aux Pays-Bas et en France, une forme particulière se développe : la **vanité**. On y voit un crâne, une bougie qui s'éteint, un sablier, des fleurs fanées, des livres, des instruments de musique. Ces objets rappellent que la vie est **courte**, que les plaisirs et les richesses ne durent pas.
+
+L'objet n'est donc pas seulement représenté pour sa beauté : il porte un **message**. On retrouve cette idée chez des artistes contemporains qui utilisent de vrais objets pour parler de la mort, du temps ou de la consommation.
+
 ## Exemple guidé
 
 Pourquoi la *Tête de taureau* de Picasso nous surprend-elle ?

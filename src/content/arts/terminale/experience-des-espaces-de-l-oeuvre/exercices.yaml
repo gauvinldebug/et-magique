@@ -23,3 +23,39 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Dans les deux cas, le spectateur devient acteur de l'œuvre.</mark>
+- titre: Petit et grand
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi l'échelle monumentale d'une sculpture change-t-elle l'expérience du spectateur ?
+  indice: Ton corps devient une mesure.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le spectateur se sent petit, lève la tête, tourne autour ou passe dessous : son corps entier participe à l''expérience.</mark>'
+- titre: Espace réel, espace symbolique
+  difficulte: 3
+  type: bac
+  enonce: |
+    Maman de Louise Bourgeois est une araignée géante. Distinguer l'espace physique et l'espace symbolique de l'œuvre.
+  indice: Ce qu'on parcourt, ce qu'on comprend.
+  etapes:
+  - type: methode
+    titre: Physique
+    texte: On circule entre ses pattes, sous le corps qui porte des œufs.
+  - type: methode
+    titre: Symbolique
+    texte: L'araignée, tisserande et protectrice, évoque la mère de l'artiste et la mémoire familiale.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'œuvre se parcourt avec le corps et se comprend avec la mémoire.</mark>
+- titre: Œuvre et lieu
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi une sculpture installée dans un jardin n'est-elle pas perçue comme dans un musée ?
+  indice: Lumière, saisons, parcours.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le paysage, la lumière qui change, la végétation et le parcours de promenade font partie de l'expérience.</mark>

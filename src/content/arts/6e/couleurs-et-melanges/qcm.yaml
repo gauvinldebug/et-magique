@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Effet de profondeur.
   revoir: cours
+- question: Les trois couleurs primaires en peinture sont…
+  choix:
+  - cyan, magenta, jaune
+  - rouge, vert, bleu
+  - noir, blanc, gris
+  - orange, vert, violet
+  bonne: 0
+  explication: On ne peut pas les obtenir par mélange.
+  revoir: cours
+- question: Un monochrome est…
+  choix:
+  - une œuvre d'une seule couleur
+  - un dessin au crayon
+  - un mélange de complémentaires
+  - une photographie en couleur
+  bonne: 0
+  explication: Comme les monochromes bleus d'Yves Klein.
+  revoir: cours

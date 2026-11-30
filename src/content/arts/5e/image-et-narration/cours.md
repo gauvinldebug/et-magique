@@ -55,6 +55,18 @@ En bande dessinée, les **cases** se lisent dans un ordre. L'espace entre deux c
 
 Une seule image peut aussi raconter si elle montre un moment clé, juste avant ou juste après une action, et laisse le spectateur imaginer la suite.
 
+
+## 5. La bande dessinée
+
+La bande dessinée raconte par une **suite d'images**. Elle a son propre vocabulaire :
+
+- la **case** (ou vignette) est une image encadrée ;
+- la **bulle** (ou phylactère) contient les paroles, le **récitatif** la voix du narrateur ;
+- la **gouttière** est l'espace blanc entre les cases : le lecteur y imagine ce qui se passe entre deux images, c'est une **ellipse** ;
+- la **planche** est la page entière.
+
+L'auteur joue sur la **taille des cases** (une grande case pour un moment fort), sur les **plans** et les **points de vue**, comme au cinéma, et sur les **onomatopées** pour faire entendre les sons.
+
 ## Exemple guidé
 
 Raconter en trois cases : un chat voit un oiseau et bondit.

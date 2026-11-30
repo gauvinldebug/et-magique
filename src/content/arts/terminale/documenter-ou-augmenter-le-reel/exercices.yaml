@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Deux grands formats qui recomposent le réel avec des outils différents.</mark>
+- titre: Cadrer une vue
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour une vue de port destinée à documenter un lieu, quels choix de cadrage et de point de vue favorisent la précision ?
+  indice: Il faut tout voir.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un point de vue élevé et large, un cadrage qui embrasse l'ensemble, beaucoup de détails lisibles.</mark>
+- titre: La retouche numérique
+  difficulte: 3
+  type: bac
+  enonce: |
+    Gursky retouche ses photographies numériquement. Peut-on encore parler de document ?
+  indice: Une image peut être vraie sans être exacte.
+  etapes:
+  - type: methode
+    titre: Argument
+    texte: L'image n'est plus un enregistrement brut ; mais elle révèle une vérité sur le réel (l'abondance, la répétition).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Augmenter le réel peut servir à mieux le faire voir : le document devient une interprétation.</mark>'
+- titre: Une œuvre personnelle
+  difficulte: 3
+  type: methode
+  enonce: |
+    Propose une référence personnelle (une œuvre que tu connais) qui « augmente » le réel, et justifie en deux phrases.
+  indice: 'Cherche un procédé d''amplification : échelle, couleur, montage.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple : une photographie en très grand format, recadrée et saturée, qui amplifie un détail banal ; l''image transforme notre regard sur le réel.</mark>'

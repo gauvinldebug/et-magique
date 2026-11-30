@@ -56,6 +56,15 @@ Ces artistes veulent montrer que la peinture a ses propres moyens : la couleur, 
 
 Les ruptures ne font pas disparaître la figuration : au XXe siècle, beaucoup d'artistes reviennent à la représentation, mais en sachant qu'elle est un choix parmi d'autres.
 
+
+## 5. Rompre avec la tradition, en dialoguant avec elle
+
+Les ruptures se font souvent **à partir** des œuvres du passé.
+
+En 1863, Édouard Manet peint *Olympia*. Il reprend la composition de la *Vénus d'Urbin* de Titien (1538) : une femme nue allongée, une servante au fond. Mais il remplace la déesse par une femme de son temps, qui regarde le spectateur en face, peinte avec des aplats et une lumière crue. Le tableau fait scandale au Salon de 1865.
+
+Manet ne rejette pas la tradition : il la connaît et la cite pour mieux la bousculer. Beaucoup d'artistes du XXe siècle feront de même, en reprenant des chefs-d'œuvre pour les transformer.
+
 ## Exemple guidé
 
 Comparer une pomme peinte au XVIIe siècle et une pomme de Cézanne.

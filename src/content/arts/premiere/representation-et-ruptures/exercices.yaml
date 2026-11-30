@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>La valeur de l'œuvre tient à sa proposition, pas seulement à la difficulté technique.</mark>
+- titre: Olympia et la Vénus
+  difficulte: 3
+  type: bac
+  enonce: |
+    En 1863, Manet peint Olympia en reprenant la composition de la Vénus d'Urbin de Titien (1538). Pourquoi le tableau fait-il scandale ?
+  indice: Qui est représenté, et comment ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Manet remplace la déesse par une femme de son temps, qui regarde le spectateur en face ; le modelé est réduit, la lumière crue.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Manet reprend la tradition pour mieux la rompre : le sujet et la manière choquent.</mark>'
+- titre: Pourquoi rompre ?
+  difficulte: 2
+  type: application
+  enonce: |
+    Citer deux raisons qui poussent les artistes de la fin du XIXe et du début du XXe siècle à abandonner l'imitation fidèle du réel.
+  indice: Pense à une invention technique et à une ambition nouvelle.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La photographie enregistre le réel mieux que la peinture ; les artistes veulent exprimer des sensations, des idées, la couleur et la forme pour elles-mêmes.</mark>
+- titre: Situer dans le temps
+  difficulte: 2
+  type: application
+  enonce: |
+    Remettre dans l'ordre : premier tableau abstrait de Kandinsky ; Fontaine de Duchamp ; première exposition impressionniste ; Les Demoiselles d'Avignon de Picasso.
+  indice: 'Repères : 1874, 1907, vers 1910, 1917.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Exposition impressionniste (1874), Les Demoiselles d'Avignon (1907), abstraction de Kandinsky (vers 1910), Fontaine (1917).</mark>

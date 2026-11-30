@@ -56,6 +56,20 @@ Une œuvre **in situ** dialogue avec un lieu. En 1985, **Christo et Jeanne-Claud
 
 Les artistes du **land art**, à partir de la fin des années 1960, créent dans le paysage avec des pierres, de la terre, des feuilles. Beaucoup de ces œuvres sont **éphémères** : on les connaît par des photographies.
 
+
+## 5. Montrer une œuvre : l'exposition
+
+Une même œuvre n'est pas perçue de la même façon selon la manière dont on la présente. Le **commissaire d'exposition** choisit les œuvres, les rapproche et décide de leur place.
+
+Plusieurs choix comptent :
+
+- l'**accrochage** : la hauteur, l'espacement, l'ordre ;
+- le **socle** : il isole et met en valeur une sculpture, ou on le supprime pour la rapprocher du spectateur ;
+- la **lumière** : douce, dramatique, naturelle ;
+- le **parcours** : ce que le visiteur voit en premier, en dernier.
+
+Une **installation** va plus loin : l'œuvre occupe tout l'espace et le spectateur la traverse.
+
 ## Exemple guidé
 
 Pourquoi emballer un pont ?
