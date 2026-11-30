@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Accessibilité.
   revoir: cours
+- question: 'La hauteur standard d''un plan de travail de cuisine est d''environ :'
+  choix:
+  - 60 cm
+  - 90 cm
+  - 45 cm
+  - 1,40 m
+  bonne: 1
+  explication: Repère d'ergonomie.
+  revoir: cours

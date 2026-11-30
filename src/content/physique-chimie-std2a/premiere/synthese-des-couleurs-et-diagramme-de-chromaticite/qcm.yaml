@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Bord du spectre.
   revoir: cours
+- question: 'En synthèse soustractive, cyan + magenta + jaune donnent en théorie :'
+  choix:
+  - du rouge
+  - du noir
+  - du blanc
+  - du vert
+  bonne: 1
+  explication: Chaque filtre absorbe une partie de la lumière.
+  revoir: cours

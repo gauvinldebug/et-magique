@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Le son est réfléchi.
   revoir: cours
+- question: 'La masse volumique se calcule par :'
+  choix:
+  - ρ = V / m
+  - ρ = m × V
+  - ρ = m × g
+  - ρ = m / V
+  bonne: 3
+  explication: En kg/m³ ou g/cm³.
+  revoir: cours

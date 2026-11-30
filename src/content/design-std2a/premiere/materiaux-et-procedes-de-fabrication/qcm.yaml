@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Fin de vie.
   revoir: cours
+- question: 'Le thermoformage consiste à :'
+  choix:
+  - tisser des fibres
+  - chauffer une plaque de plastique puis la mouler sur une forme
+  - tourner du bois
+  - couler du métal fondu
+  bonne: 1
+  explication: Utilisé pour des emballages et coques.
+  revoir: cours

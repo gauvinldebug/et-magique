@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Notice.
   revoir: cours
+- question: 'Le géométral d''un objet regroupe :'
+  choix:
+  - une perspective à deux points de fuite
+  - un croquis d'ambiance
+  - une photographie
+  - des vues à plat (face, dessus, côté) cotées
+  bonne: 3
+  explication: Vues orthogonales, sans déformation.
+  revoir: cours

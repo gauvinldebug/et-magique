@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Mise au point.
   revoir: cours
+- question: 'Un objet placé entre le foyer et une lentille convergente donne :'
+  choix:
+  - une image réelle renversée
+  - aucune image
+  - une image réduite sur un écran
+  - une image virtuelle, droite et agrandie (effet loupe)
+  bonne: 3
+  explication: C'est le principe de la loupe.
+  revoir: cours

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Observation organisée.
   revoir: cours
+- question: 'Une source secondaire est :'
+  choix:
+  - un témoignage direct de l'époque
+  - une photographie prise par soi-même
+  - un document qui commente ou analyse une source première
+  - l'objet original lui-même
+  bonne: 2
+  explication: Un article critique sur une chaise est une source secondaire.
+  revoir: cours

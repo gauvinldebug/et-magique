@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Ford T.
   revoir: cours
+- question: 'Une petite série se situe entre :'
+  choix:
+  - la pièce unique et la grande série industrielle
+  - le croquis et le prototype
+  - la matière et la couleur
+  - la manufacture et l'usine automatisée uniquement
+  bonne: 0
+  explication: Quelques dizaines à quelques centaines d'exemplaires.
+  revoir: cours

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Haute température.
   revoir: cours
+- question: 'Le verre trempé est intéressant car :'
+  choix:
+  - il est plus résistant et se brise en petits morceaux peu coupants
+  - il est plus léger
+  - il conduit l'électricité
+  - il fond à basse température
+  bonne: 0
+  explication: Utilisé pour les vitres latérales de voiture.
+  revoir: cours

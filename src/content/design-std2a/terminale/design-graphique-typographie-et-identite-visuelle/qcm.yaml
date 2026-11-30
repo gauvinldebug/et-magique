@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Style suisse.
   revoir: cours
+- question: 'Le crénage désigne :'
+  choix:
+  - l'ajustement de l'espace entre deux lettres
+  - la taille du caractère
+  - la couleur du texte
+  - l'alignement des paragraphes
+  bonne: 0
+  explication: Il corrige des espaces visuellement irréguliers (AV, To).
+  revoir: cours

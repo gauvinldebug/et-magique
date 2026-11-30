@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Question.
   revoir: cours
+- question: 'Une carte mentale sert surtout à :'
+  choix:
+  - choisir un matériau
+  - organiser des idées autour d'un mot central
+  - coter un plan
+  - fabriquer un prototype
+  bonne: 1
+  explication: Elle favorise les associations d'idées.
+  revoir: cours
