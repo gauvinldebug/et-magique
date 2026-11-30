@@ -6,7 +6,7 @@
 export type Visite = { m: string; n: string; ch: string; mn: string; nn: string; t: string; o: string; u: string; v?: string; at: number };
 export type ResultatQcm = { s: number; t: number; best: number; at: number };
 export type EtatCartes = { sues: number; t: number; at: number };
-type Etat = { visites: Visite[]; lus: Record<string, number>; jours: string[]; qcm: Record<string, ResultatQcm>; cartes: Record<string, EtatCartes>; videos: Record<string, number> };
+type Etat = { visites: Visite[]; lus: Record<string, number>; jours: string[]; qcm: Record<string, ResultatQcm>; cartes: Record<string, EtatCartes>; videos: Record<string, number>; envoi?: { j: string; nb: number; at: number } };
 
 const CLE = 'progression';
 const vide = (): Etat => ({ visites: [], lus: {}, jours: [], qcm: {}, cartes: {}, videos: {} });
@@ -99,4 +99,43 @@ export function noterVideo(k: string) {
   const e = lire();
   e.videos[k] = Date.now();
   ecrire(e);
+}
+
+/**
+ * Statistiques anonymes pour /admin : un petit résumé (classe, matières, chapitres lus, scores de QCM,
+ * vidéos ouvertes) quand l'élève quitte la page, au plus 3 fois par jour et une fois par 20 minutes.
+ * Sans identifiant ni cookie. Pas d'envoi depuis un appareil exclu des statistiques (/admin).
+ */
+export function brancherBilan(classe?: string) {
+  const envoyer = () => {
+    if (document.visibilityState !== 'hidden') return;
+    try { if (localStorage.getItem('umami.disabled')) return; } catch { return; }
+    const e = lire();
+    const j = jour();
+    const env = e.envoi?.j === j ? e.envoi : { j, nb: 0, at: 0 };
+    const depuis = e.envoi?.at ?? 0;
+    if (env.nb >= 3 || (env.nb && Date.now() - env.at < 20 * 60_000)) return;
+    const recents = <T,>(o: Record<string, T>, at: (x: T) => number) => Object.entries(o).filter(([, x]) => at(x) > depuis).map(([k]) => k);
+    const lus = recents(e.lus, (x) => x);
+    const videos = recents(e.videos, (x) => x);
+    const qcm = Object.entries(e.qcm).filter(([, x]) => x.at > depuis).map(([k, x]) => [k, x.s, x.t]);
+    const compte = env.nb === 0;
+    if (!compte && !lus.length && !videos.length && !qcm.length) return;
+    const avant = e.jours.filter((x) => x < j);
+    const corps = {
+      compte,
+      nouveau: compte && !avant.length,
+      retour: compte && avant.length > 0,
+      serie: serie(e).jours,
+      classe: classe || e.visites[0]?.n,
+      matieres: [...new Set(e.visites.filter((v) => v.at > Date.now() - 86_400_000).map((v) => v.m))].slice(0, 6),
+      lus, videos, qcm,
+    };
+    try {
+      if (!navigator.sendBeacon?.('/api/bilan', JSON.stringify(corps))) return;
+    } catch { return; }
+    e.envoi = { j, nb: env.nb + 1, at: Date.now() };
+    ecrire(e);
+  };
+  document.addEventListener('visibilitychange', envoyer);
 }

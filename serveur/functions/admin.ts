@@ -1,5 +1,6 @@
 // API de l'espace admin (/admin). Protégée par ADMIN_PASSWORD.
 //   POST  /api/admin/connexion   { motDePasse } -> { jeton }
+//   GET   /api/admin/progression     les compteurs anonymes du suivi de progression, 30 derniers jours
 //   GET   /api/admin/demandes
 //   PATCH /api/admin/demandes    { id, statut?, titrePublic?, notePublique? }
 //   DELETE /api/admin/demandes?id=…
@@ -32,6 +33,17 @@ export default async (req: Request, ctx: Context) => {
   }
 
   if (!estAdmin(req)) return erreur('Non connecté.', 401);
+
+  if (route === 'progression' && req.method === 'GET') {
+    const s = store('stats');
+    const jours: { j: string; d: unknown }[] = [];
+    for (let i = 0; i < 30; i++) {
+      const j = new Date(Date.now() - i * 86_400_000).toISOString().slice(0, 10);
+      const d = await s.get(`jour:${j}`, { type: 'json' });
+      if (d) jours.push({ j, d });
+    }
+    return json({ ok: true, jours });
+  }
 
   if (route === 'demandes') {
     const s = store('demandes');
@@ -169,4 +181,4 @@ const TESTS: { id: string; nom: string; niveau: string; age: string; rendu: (o: 
   { id: 'test-bienvenue-parent', nom: 'Automatique : bienvenue (parent, moins de 15 ans)', niveau: '3e', age: 'moins15', rendu: bienvenue },
 ];
 
-export const config: Config = { path: ['/api/admin/connexion', '/api/admin/demandes', '/api/admin/inscriptions', '/api/admin/emails', '/api/admin/transfert'] };
+export const config: Config = { path: ['/api/admin/connexion', '/api/admin/progression', '/api/admin/demandes', '/api/admin/inscriptions', '/api/admin/emails', '/api/admin/transfert'] };

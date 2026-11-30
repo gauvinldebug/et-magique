@@ -127,7 +127,8 @@ const ld = { '@context': 'https://schema.org', '@graph': graphe };
   </div>
 </Base>
 <script>
-  import { noterVisite, marquerLu, noterVideo, lire as lireProg } from '../scripts/progression';
+  import { noterVisite, marquerLu, noterVideo, lire as lireProg, brancherBilan } from '../scripts/progression';
+  import { lire as lireProfil } from '../scripts/profil';
   // Suivi de progression (sur cet appareil seulement) : le chapitre ouvert, puis « lu »
   // quand l'élève arrive en bas de la page après un moment, ou reste 90 secondes dessus.
   const prog = document.querySelector<HTMLElement>('[data-suivi]');
@@ -136,6 +137,7 @@ const ld = { '@context': 'https://schema.org', '@graph': graphe };
     noterVisite({ m: d.m, n: d.n, ch: d.ch, mn: d.mn, nn: d.nn, t: d.t, o: d.o, u: location.pathname, v: d.v || undefined });
     // La vidéo : un clic vers YouTube (vignette de l'onglet Vidéo ou bandeau des autres onglets) la marque vue.
     const k = `${d.m}/${d.n}/${d.ch}`;
+    brancherBilan(lireProfil()?.classe);
     const montrerVu = () => document.querySelectorAll<HTMLElement>('[data-vu]').forEach((x) => (x.hidden = !lireProg().videos[k]));
     montrerVu();
     document.addEventListener('click', (ev) => {

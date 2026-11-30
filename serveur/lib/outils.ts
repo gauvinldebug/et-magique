@@ -6,7 +6,7 @@ import { createHmac, createHash, timingSafeEqual } from 'node:crypto';
 export type Config = { path?: string | string[] };
 export type Context = { ip?: string };
 
-export type NomStore = 'demandes' | 'inscriptions' | 'limites';
+export type NomStore = 'demandes' | 'inscriptions' | 'limites' | 'stats';
 
 /** Un magasin de clés et de valeurs, posé sur Cloudflare KV. */
 export interface Magasin {
