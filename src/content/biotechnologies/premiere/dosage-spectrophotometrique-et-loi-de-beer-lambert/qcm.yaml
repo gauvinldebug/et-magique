@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Dosage en point final.
   revoir: cours
+- question: La gamme d'étalonnage sert à…
+  choix:
+  - colorer les cellules
+  - relier l'absorbance à la concentration
+  - chauffer les tubes
+  - stériliser le matériel
+  bonne: 1
+  explication: Courbe A = f(c).
+  revoir: cours

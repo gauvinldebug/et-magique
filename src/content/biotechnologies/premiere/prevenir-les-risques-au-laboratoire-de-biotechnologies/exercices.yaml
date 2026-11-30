@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>C''est un DASRI : conteneur jaune, puis autoclave ou incinération.</mark>'
+- titre: Équipements de protection
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe : blouse, poste de sécurité microbiologique, gants, hotte chimique.
+  indice: Individuel ou collectif.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Individuels : blouse, gants. Collectifs : poste de sécurité microbiologique, hotte.</mark>'

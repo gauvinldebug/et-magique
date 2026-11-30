@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Enzyme détruite.
   revoir: cours
+- question: Un témoin positif contient…
+  choix:
+  - le réactif seul
+  - rien
+  - la molécule recherchée
+  - uniquement de l'eau
+  bonne: 2
+  explication: Il valide le réactif.
+  revoir: cours

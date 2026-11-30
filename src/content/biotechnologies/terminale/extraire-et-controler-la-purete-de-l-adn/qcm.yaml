@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Cuve de 1 cm.
   revoir: cours
+- question: Un rapport A260/A280 faible signale une contamination par…
+  choix:
+  - de l'eau
+  - des protéines
+  - de l'ARN
+  - du sel
+  bonne: 1
+  explication: Les protéines absorbent à 280 nm.
+  revoir: cours

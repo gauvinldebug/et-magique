@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Gènes accessibles.
   revoir: cours
+- question: Un nucléosome est formé…
+  choix:
+  - d'ARN seul
+  - de protéines membranaires
+  - de ribosomes
+  - d'ADN enroulé autour d'histones
+  bonne: 3
+  explication: Unité de la chromatine.
+  revoir: cours

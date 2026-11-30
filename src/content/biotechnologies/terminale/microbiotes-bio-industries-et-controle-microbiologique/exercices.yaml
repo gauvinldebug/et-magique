@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>C''est une corrélation : le lien de cause n''est pas démontré.</mark>'
+- titre: Probiotique
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce qu'un probiotique ? Donne un exemple.
+  indice: Micro-organismes vivants bénéfiques.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Des micro-organismes vivants qui, ingérés en quantité suffisante, ont un effet bénéfique sur la santé ; par exemple certains lactobacilles des yaourts.</mark>

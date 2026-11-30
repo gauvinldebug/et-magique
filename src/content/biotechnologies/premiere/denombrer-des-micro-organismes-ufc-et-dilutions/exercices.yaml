@@ -50,3 +50,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>N = 30 / 10⁻⁴ = 3,0 × 10⁵ UFC/mL.</mark>
+- titre: Dénombrement en profondeur
+  difficulte: 2
+  type: application
+  enonce: |
+    1 mL de la dilution 10⁻⁴ est ensemencé en profondeur ; on compte 85 colonies. Calcule la concentration du produit en UFC/mL.
+  indice: N = colonies / (V × dilution).
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>85 / (1 × 10⁻⁴) = 8,5 × 10⁵ UFC/mL.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Linéarité.
   revoir: cours
+- question: Le katal correspond à…
+  choix:
+  - 1 µmol par minute
+  - 1 g par litre
+  - 1 absorbance par minute
+  - 1 mol de substrat transformée par seconde
+  bonne: 3
+  explication: Unité SI.
+  revoir: cours

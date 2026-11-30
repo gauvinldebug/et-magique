@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Céréales, arachides.
   revoir: cours
+- question: En ELISA, l'enzyme du conjugué sert à…
+  choix:
+  - laver les puits
+  - chauffer la plaque
+  - révéler la présence du complexe par une réaction colorée
+  - fixer l'antigène
+  bonne: 2
+  explication: Par exemple la peroxydase.
+  revoir: cours

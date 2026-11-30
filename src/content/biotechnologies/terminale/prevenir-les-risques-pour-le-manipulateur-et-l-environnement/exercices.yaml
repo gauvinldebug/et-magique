@@ -62,3 +62,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Réduire le danger et protéger collectivement avant les EPI.</mark>
+- titre: Piqûre accidentelle
+  difficulte: 2
+  type: bac
+  enonce: |
+    Un élève se pique avec une aiguille ayant servi à une culture. Quelles sont les premières actions ?
+  indice: Nettoyer, désinfecter, déclarer.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Faire saigner légèrement sans frotter, laver à l'eau et au savon, désinfecter, prévenir le professeur et déclarer l'accident.</mark>

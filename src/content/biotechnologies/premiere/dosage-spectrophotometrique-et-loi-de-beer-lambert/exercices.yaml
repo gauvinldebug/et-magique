@@ -50,3 +50,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il faut diluer l'échantillon, refaire la mesure dans la gamme et multiplier par le facteur de dilution.</mark>
+- titre: Coefficient d'extinction
+  difficulte: 2
+  type: application
+  enonce: |
+    Le NADH a ε = 6 220 L·mol⁻¹·cm⁻¹ à 340 nm. Une solution (cuve de 1 cm) a une absorbance de 0,311. Calcule sa concentration.
+  indice: c = A / (ε ℓ).
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>c = 0,311 / 6 220 = 5,0 × 10⁻⁵ mol/L.</mark>

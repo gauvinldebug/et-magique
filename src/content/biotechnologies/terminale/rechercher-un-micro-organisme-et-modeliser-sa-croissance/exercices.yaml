@@ -59,3 +59,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>G est surestimé ; il faut le calculer sur la seule phase exponentielle.</mark>
+- titre: Temps de génération
+  difficulte: 3
+  type: application
+  enonce: |
+    Une population passe de 10⁴ à 1,6 × 10⁵ bactéries en 2 h en phase exponentielle. Calcule le nombre de générations et le temps de génération.
+  indice: N = N₀ × 2ⁿ.
+  etapes:
+  - type: calcul
+    titre: Générations
+    texte: 1,6 × 10⁵ / 10⁴ = 16 = 2⁴, donc 4 générations.
+  - type: conc
+    titre: Réponse
+    texte: <mark>G = 120 / 4 = 30 min.</mark>

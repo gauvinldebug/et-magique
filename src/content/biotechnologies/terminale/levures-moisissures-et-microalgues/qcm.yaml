@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Vit isolée.
   revoir: cours
+- question: Les levures sont…
+  choix:
+  - des algues
+  - des champignons unicellulaires eucaryotes
+  - des bactéries
+  - des virus
+  bonne: 1
+  explication: Saccharomyces cerevisiae.
+  revoir: cours

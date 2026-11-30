@@ -59,3 +59,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Le pH de fixation est mal choisi : il faut l''abaisser pour rendre la molécule cible positive.</mark>'
+- titre: Choisir le pH
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une protéine a un pHi de 5,0. On veut la fixer sur un échangeur d'anions. Quel pH de tampon choisir ?
+  indice: Elle doit être chargée négativement.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Un pH supérieur à 5,0 (par exemple 7) : la protéine est alors chargée négativement et se fixe sur l''échangeur d''anions.</mark>'

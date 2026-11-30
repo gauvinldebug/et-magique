@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Ishikawa.
   revoir: cours
+- question: Un CV faible indique…
+  choix:
+  - une mauvaise justesse
+  - une erreur systématique
+  - un biais
+  - une bonne fidélité
+  bonne: 3
+  explication: Dispersion relative faible.
+  revoir: cours

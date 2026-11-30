@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Rinçage prolongé.
   revoir: cours
+- question: Les déchets à risque infectieux sont…
+  choix:
+  - versés à l'évier
+  - recyclés directement
+  - autoclavés ou incinérés
+  - jetés à la poubelle ordinaire
+  bonne: 2
+  explication: Filière DASRI.
+  revoir: cours

@@ -59,3 +59,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le staphylocoque est Gram positif ; sans paroi, il ne retient plus le violet.</mark>
+- titre: Pénicilline et Gram
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi la pénicilline agit-elle mieux sur les bactéries Gram positif ?
+  indice: Paroi accessible.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle bloque la synthèse du peptidoglycane, épais et directement accessible chez les Gram positif ; chez les Gram négatif, la membrane externe en limite l'accès.</mark>

@@ -50,3 +50,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>On ne peut pas savoir si la différence vient du produit ou de la durée : il faut garder la même durée.</mark>'
+- titre: Biotechnologies rouges
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne un exemple de biotechnologie rouge, blanche et verte.
+  indice: Santé, industrie, agriculture.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Rouge : production d''insuline par des bactéries. Blanche : enzymes des lessives. Verte : plantes résistantes à la sécheresse.</mark>'

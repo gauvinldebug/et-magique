@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Des IgG seules indiquent une immunité, pas une rubéole en cours.</mark>
+- titre: Classes d'immunoglobulines
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelle classe d'anticorps traverse le placenta et protège le nouveau-né ? Laquelle est sécrétée dans le lait et les muqueuses ?
+  indice: IgG, IgA.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les IgG traversent le placenta ; les IgA protègent les muqueuses et passent dans le lait.</mark>

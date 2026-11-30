@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>C₁ × V₁ = C₂ × Véq : les volumes ne sont égaux que si les concentrations le sont.</mark>'
+- titre: Degré d'un vinaigre
+  difficulte: 3
+  type: application
+  enonce: |
+    Un vinaigre a une concentration en acide éthanoïque de 1,0 mol/L (M = 60 g/mol). Calcule sa concentration en g/L.
+  indice: Cm = C × M.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>60 g/L, soit environ 6 g pour 100 mL (vinaigre à 6°).</mark>

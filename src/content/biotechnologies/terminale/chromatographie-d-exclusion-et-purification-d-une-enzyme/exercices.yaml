@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>L''étape conserve l''enzyme mais ne la purifie pas : elle est inutile.</mark>'
+- titre: Facteur de purification
+  difficulte: 2
+  type: application
+  enonce: |
+    L'activité spécifique passe de 2 U/mg dans l'extrait brut à 50 U/mg après purification. Calcule le facteur de purification.
+  indice: Rapport des activités spécifiques.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>50 / 2 = 25.</mark>

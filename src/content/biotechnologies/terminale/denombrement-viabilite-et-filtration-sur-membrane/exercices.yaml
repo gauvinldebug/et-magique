@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Viabilité de 90 %.</mark>
+- titre: Eau de baignade
+  difficulte: 2
+  type: application
+  enonce: |
+    On filtre 100 mL d'eau et on compte 24 colonies d'E. coli. La limite est de 100 UFC/100 mL pour une qualité bonne. Conclure.
+  indice: Comparer.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>24 UFC/100 mL : sous la limite, l''eau est de bonne qualité pour ce critère.</mark>'

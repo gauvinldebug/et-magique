@@ -50,3 +50,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il faut représenter leur forme et leur groupement, sans noyau.</mark>
+- titre: Champ et mobilité
+  difficulte: 2
+  type: bac
+  enonce: |
+    À l'état frais, des bactéries traversent le champ dans tous les sens. Que conclure ? Comment distinguer de l'agitation brownienne ?
+  indice: Déplacement réel.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elles sont mobiles ; l'agitation brownienne est un tremblement sur place, sans déplacement d'un point à un autre.</mark>

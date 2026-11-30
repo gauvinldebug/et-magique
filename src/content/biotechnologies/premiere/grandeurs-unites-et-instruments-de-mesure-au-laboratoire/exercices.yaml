@@ -50,3 +50,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>On peut seulement dire que la concentration en plomb est inférieure à 0,1 mg/L.</mark>
+- titre: Conversions
+  difficulte: 1
+  type: application
+  enonce: |
+    Convertis : 250 µL en mL ; 0,5 g/L en mg/mL ; 37 °C en K.
+  indice: Préfixes.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,250 mL ; 0,5 mg/mL ; 310 K.</mark>

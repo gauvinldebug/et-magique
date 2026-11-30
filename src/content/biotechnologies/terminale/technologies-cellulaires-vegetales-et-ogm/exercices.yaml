@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les blés hybrides ne sont pas des OGM.</mark>
+- titre: Culture in vitro
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi la micropropagation donne-t-elle des plantes identiques à la plante mère ?
+  indice: Reproduction asexuée.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Elle multiplie des cellules par mitoses à partir d''un fragment de la plante mère : les plantes obtenues sont des clones.</mark>'

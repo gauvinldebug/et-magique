@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: NADP⁺ n'absorbe pas.
   revoir: cours
+- question: En point final, on mesure l'absorbance…
+  choix:
+  - au début de la réaction
+  - en continu pendant 1 min
+  - avant d'ajouter l'enzyme
+  - quand la réaction est terminée
+  bonne: 3
+  explication: Tout le substrat a réagi.
+  revoir: cours

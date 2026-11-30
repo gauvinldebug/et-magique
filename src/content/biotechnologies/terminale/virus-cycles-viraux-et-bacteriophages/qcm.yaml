@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Fragment emporté par erreur.
   revoir: cours
+- question: Un bactériophage infecte…
+  choix:
+  - des plantes uniquement
+  - des champignons
+  - des bactéries
+  - des cellules humaines
+  bonne: 2
+  explication: Virus des bactéries.
+  revoir: cours

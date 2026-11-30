@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Les résultats ne sont pas valides : il y a eu contamination.</mark>'
+- titre: Mix pour plusieurs tubes
+  difficulte: 2
+  type: application
+  enonce: |
+    Un tube de PCR demande 2 µL d'amorces. On prépare un mix pour 10 tubes plus 10 % de marge. Quel volume d'amorces ?
+  indice: 11 tubes.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 × 11 = 22 µL.</mark>

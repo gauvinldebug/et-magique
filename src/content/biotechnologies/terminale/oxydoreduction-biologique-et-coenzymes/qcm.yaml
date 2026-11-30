@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Pouvoir réducteur des synthèses.
   revoir: cours
+- question: Dans la chaîne respiratoire, les électrons vont…
+  choix:
+  - vers le glucose
+  - vers des couples de potentiel croissant jusqu'au dioxygène
+  - du dioxygène vers le NADH
+  - au hasard
+  bonne: 1
+  explication: Sens spontané.
+  revoir: cours

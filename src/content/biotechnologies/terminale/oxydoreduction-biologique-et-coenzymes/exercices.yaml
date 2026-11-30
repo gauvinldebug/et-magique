@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>O₂ est l''accepteur : la réaction est spontanée (ΔrG''° ≈ −220 kJ/mol de NADH).</mark>'
+- titre: Couple NAD⁺/NADH
+  difficulte: 2
+  type: application
+  enonce: |
+    Écris la demi-équation du couple NAD⁺/NADH.
+  indice: Deux électrons et un proton.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>NAD⁺ + 2 e⁻ + H⁺ = NADH.</mark>

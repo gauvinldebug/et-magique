@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le titre exagère un résultat préliminaire obtenu in vitro.</mark>
+- titre: Empreinte génétique
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi l'empreinte génétique est-elle utilisée en police scientifique ?
+  indice: Unicité.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Certaines régions de l''ADN varient beaucoup d''une personne à l''autre : leur profil identifie presque à coup sûr un individu (sauf vrais jumeaux).</mark>'

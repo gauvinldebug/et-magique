@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Il faut observer au microscope : pinceau pour Penicillium, vésicule pour Aspergillus.</mark>'
+- titre: Levure en panification
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi la pâte à pain lève-t-elle ?
+  indice: Fermentation alcoolique.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les levures fermentent les sucres et produisent du CO₂ qui forme des bulles dans la pâte (l'éthanol s'évapore à la cuisson).</mark>

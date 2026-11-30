@@ -59,3 +59,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>On ne compare pas les zones entre antibiotiques : on interprète chacune selon ses diamètres critiques.</mark>'
+- titre: Lire un antibiogramme
+  difficulte: 2
+  type: application
+  enonce: |
+    Le diamètre d'inhibition de l'amoxicilline est de 12 mm ; seuils : sensible si ≥ 19 mm, résistant si < 19 mm. Interpréter.
+  indice: Comparer aux seuils.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>12 mm < 19 mm : la souche est résistante à l''amoxicilline.</mark>'

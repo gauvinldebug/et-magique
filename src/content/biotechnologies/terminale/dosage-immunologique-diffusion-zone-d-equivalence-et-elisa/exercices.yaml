@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>L'échantillon est très peu contaminé.</mark>
+- titre: ELISA sandwich
+  difficulte: 2
+  type: application
+  enonce: |
+    Dans un ELISA sandwich, plus l'antigène est concentré, plus la coloration est…
+  indice: Nombre de conjugués fixés.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Intense : chaque antigène fixé retient un anticorps conjugué qui produit la couleur.</mark>'

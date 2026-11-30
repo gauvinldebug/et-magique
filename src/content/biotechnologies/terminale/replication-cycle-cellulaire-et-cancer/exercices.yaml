@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le brin tardif est synthétisé en 5'→3' par fragments d'Okazaki.</mark>
+- titre: Quantité d'ADN
+  difficulte: 2
+  type: application
+  enonce: |
+    Une cellule contient 6 pg d'ADN en G1. Combien en contient-elle en G2 ? et chaque cellule fille ?
+  indice: Réplication en phase S.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>12 pg en G2 ; 6 pg dans chaque cellule fille.</mark>

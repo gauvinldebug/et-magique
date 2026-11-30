@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Second mot.
   revoir: cours
+- question: Une bactérie Gram négatif apparaît…
+  choix:
+  - rose
+  - violette
+  - bleue
+  - verte
+  bonne: 0
+  explication: Contre-colorée par la safranine.
+  revoir: cours

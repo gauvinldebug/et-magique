@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Ce sont les bactéries Rhizobium, en symbiose dans les nodosités, qui fixent le diazote.</mark>
+- titre: Symbiose
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne un exemple de symbiose entre un micro-organisme et une plante, et ce que chacun y gagne.
+  indice: Fixation de l'azote.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Rhizobium et les légumineuses : la bactérie fixe l''azote de l''air pour la plante, qui lui fournit des sucres et un abri (nodosités).</mark>'

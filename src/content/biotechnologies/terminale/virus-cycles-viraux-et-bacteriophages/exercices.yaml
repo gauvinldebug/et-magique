@@ -59,3 +59,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Un antibiotique est sans effet sur un virus.</mark>
+- titre: Plages de lyse
+  difficulte: 2
+  type: application
+  enonce: |
+    Sur un tapis bactérien, on observe des zones claires après ajout de phages. Expliquer.
+  indice: Cycle lytique.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque plage correspond à une zone où les phages ont infecté et lysé les bactéries, de proche en proche.</mark>

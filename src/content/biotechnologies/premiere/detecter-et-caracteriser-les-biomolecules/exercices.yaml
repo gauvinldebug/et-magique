@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>On peut seulement conclure à la présence d'un sucre réducteur ; il faut un test spécifique pour le glucose.</mark>
+- titre: Lugol et amidon
+  difficulte: 1
+  type: application
+  enonce: |
+    Quel résultat attendre si l'on ajoute du lugol à une solution d'amidon ? et à une solution de glucose ?
+  indice: Coloration spécifique.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Amidon : coloration bleu-noir. Glucose : pas de changement (teinte jaune-orangé du lugol).</mark>'

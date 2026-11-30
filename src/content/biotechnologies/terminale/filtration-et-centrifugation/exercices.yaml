@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Il faut équilibrer en masse : les tubes ne sont pas équilibrés.</mark>'
+- titre: Accélération relative
+  difficulte: 3
+  type: application
+  enonce: |
+    Une centrifugeuse tourne à 3 000 tr/min avec un rayon de 10 cm. Calcule l'accélération relative (RCF = 1,12 × 10⁻⁵ × r(cm) × N²).
+  indice: Formule.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>1,12 × 10⁻⁵ × 10 × 9 × 10⁶ ≈ 1 000 g.</mark>

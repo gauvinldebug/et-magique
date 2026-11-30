@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Le milieu sélectionne sans identifier : il faut d''autres caractères pour conclure.</mark>'
+- titre: Facteur de croissance
+  difficulte: 2
+  type: application
+  enonce: |
+    Une bactérie ne pousse sur un milieu minimum que si l'on ajoute de la vitamine B12. Que conclure ?
+  indice: Ce qu'elle ne sait pas synthétiser.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La vitamine B12 est un facteur de croissance pour cette bactérie : elle ne sait pas la fabriquer.</mark>'

@@ -59,3 +59,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Corrélation due à la taille de la population, pas une causalité.</mark>
+- titre: Contenu en GC
+  difficulte: 2
+  type: application
+  enonce: |
+    Une amorce ATGCGCGATT compte combien de G et C ? Calcule son pourcentage GC.
+  indice: Compter.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>5 G ou C sur 10 bases : 50 % de GC.</mark>'

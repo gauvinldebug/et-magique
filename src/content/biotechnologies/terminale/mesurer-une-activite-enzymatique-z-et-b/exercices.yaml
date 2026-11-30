@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il faut un substrat en excès pour que la vitesse mesure réellement l'enzyme.</mark>
+- titre: Activité en katals
+  difficulte: 2
+  type: application
+  enonce: |
+    Une enzyme transforme 60 µmol de substrat par minute. Exprime son activité en U et en nkat.
+  indice: 1 U = 1 µmol/min ; 1 U ≈ 16,67 nkat.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>60 U, soit 1 000 nkat (1 µkat).</mark>

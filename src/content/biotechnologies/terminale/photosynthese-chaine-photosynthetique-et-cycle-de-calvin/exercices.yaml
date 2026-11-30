@@ -59,3 +59,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Les algues sont vivantes : elles respirent, et ne produisent plus d''O₂ faute de lumière.</mark>'
+- titre: Expérience à l'oxygène 18
+  difficulte: 3
+  type: bac
+  enonce: |
+    On fournit à des algues de l'eau marquée H₂¹⁸O. Le dioxygène dégagé est marqué. Que conclure ?
+  indice: Origine de O₂.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le dioxygène provient de la photolyse de l'eau, et non du CO₂.</mark>
