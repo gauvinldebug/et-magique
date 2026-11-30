@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il sert d'appui à la réflexion.
   revoir: cours
+- question: 'Dans un découpage technique, chaque plan indique notamment :'
+  choix:
+  - la date de sortie
+  - le nom du distributeur
+  - l'échelle, l'angle, le mouvement et le son
+  - le salaire des acteurs
+  bonne: 2
+  explication: Ce sont les paramètres du plan.
+  revoir: cours
+- question: 'La note d''intention doit avant tout :'
+  choix:
+  - être illustrée en couleur
+  - justifier les choix par une intention claire
+  - résumer le film entier
+  - raconter la vie du réalisateur
+  bonne: 1
+  explication: La cohérence compte plus que la qualité du dessin.
+  revoir: cours

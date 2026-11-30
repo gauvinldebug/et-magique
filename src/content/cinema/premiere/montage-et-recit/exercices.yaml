@@ -23,3 +23,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le sens vient de la juxtaposition des plans.</mark>
+- titre: Alterné ou parallèle ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un film montre une course-poursuite en ville, coupée par des plans d'un enfant qui attend son père au même moment. Est-ce un montage alterné ou parallèle ?
+  indice: Simultanéité.
+  etapes:
+  - type: methode
+    titre: Critère
+    texte: Les deux actions se déroulent en même temps et sont liées par l'histoire.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est un montage alterné.</mark>
+- titre: Le raccord regard
+  difficulte: 1
+  type: application
+  enonce: |
+    Explique comment un raccord regard construit une scène.
+  indice: Celui qui regarde, ce qu'il voit.
+  etapes:
+  - type: methode
+    titre: Principe
+    texte: 'Plan 1 : un personnage regarde hors champ. Plan 2 : ce qu''il voit. Le spectateur relie les deux et adopte son point de vue.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le montage nous place dans le regard du personnage.</mark>
+- titre: Effet du plan-séquence
+  difficulte: 3
+  type: application
+  enonce: |
+    Pourquoi un cinéaste choisit-il de filmer une scène de bataille en un seul plan-séquence plutôt qu'en plans courts ?
+  indice: Temps réel, immersion.
+  etapes:
+  - type: methode
+    titre: Effet
+    texte: Sans coupe, le spectateur vit la scène en temps réel, sans possibilité de souffler ; il est plongé dans le chaos avec les personnages.
+  - type: methode
+    titre: Contraste
+    texte: Des plans courts produiraient une énergie plus fragmentée, plus spectaculaire mais moins immersive.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour l'immersion et la tension continue.</mark>

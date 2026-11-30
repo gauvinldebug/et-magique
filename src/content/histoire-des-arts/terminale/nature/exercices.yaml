@@ -23,3 +23,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>L''homme minuscule au pied des montagnes : il fait partie de la nature.</mark>'
+- titre: Les trois questions
+  difficulte: 2
+  type: methode
+  enonce: |
+    Classe selon les trois questions du cours : *La Grande Touffe d'herbes* de Dürer ; *Spiral Jetty* de Smithson ; *Le Voyageur contemplant une mer de nuages* de Friedrich.
+  indice: Imiter, exprimer, transformer.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: 'Dürer : imiter. Friedrich : exprimer un sentiment. Smithson : transformer le paysage.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois rapports différents à la nature.</mark>
+- titre: Le jardin à la française
+  difficulte: 2
+  type: application
+  enonce: |
+    Que révèlent les jardins de Le Nôtre à Versailles sur le rapport entre le pouvoir et la nature au XVIIe siècle ?
+  indice: Géométrie, ordre.
+  etapes:
+  - type: methode
+    titre: Description
+    texte: Allées rectilignes, bassins géométriques, arbres taillés, perspective immense.
+  - type: methode
+    titre: Sens
+    texte: La nature est soumise à l'ordre et à la raison, image du pouvoir absolu du roi.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La nature domptée symbolise la puissance royale.</mark>
+- titre: Un jardin sec japonais
+  difficulte: 3
+  type: application
+  enonce: |
+    En quoi un jardin sec japonais propose-t-il un autre rapport à la nature que le jardin à la française ?
+  indice: Suggestion, méditation.
+  etapes:
+  - type: methode
+    titre: Description
+    texte: Des pierres et du sable ratissé figurent montagnes et eaux, sans plantes ni eau réelle.
+  - type: methode
+    titre: Comparaison
+    texte: Le jardin à la française impose la géométrie ; le jardin sec évoque la nature par la suggestion et invite à la méditation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Suggérer la nature plutôt que la dominer.</mark>

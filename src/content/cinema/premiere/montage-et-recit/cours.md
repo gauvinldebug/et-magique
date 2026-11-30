@@ -52,6 +52,25 @@ Dans les années 1920, le cinéaste soviétique Lev Koulechov aurait monté le m
 
 Des plans courts accélèrent (scènes d'action) ; des plans longs installent la durée et l'attente. Le **plan-séquence** refuse la coupe et plonge le spectateur dans le temps réel.
 
+## 5. Les grands types de montage
+
+Au-delà de la continuité, le montage peut organiser le récit de plusieurs façons :
+
+- le **montage alterné** : on passe d'une action à une autre qui se déroule **en même temps** ailleurs. C'est le procédé du sauvetage de dernière minute, mis au point par D. W. Griffith : la victime menacée, puis les sauveteurs qui accourent ;
+- le **montage parallèle** : on rapproche deux actions **sans lien de temps**, pour créer une comparaison. Dans *La Grève* (1925) d'Eisenstein, la répression des ouvriers est montée avec l'abattage d'un bœuf ;
+- le **plan-séquence** : une scène entière filmée en un seul plan, sans coupe. Il donne une impression de temps réel et de virtuosité ;
+- le **champ-contrechamp** : on alterne les plans de deux personnages qui se font face, pour un dialogue.
+
+## 6. Les raccords
+
+Pour que le spectateur ne remarque pas les coupes, le monteur utilise des **raccords** :
+
+- le **raccord dans le mouvement** : un geste commencé dans un plan se termine dans le suivant ;
+- le **raccord regard** : un personnage regarde hors champ, et le plan suivant montre ce qu'il voit ;
+- le **raccord dans l'axe** : on se rapproche du sujet en restant dans le même axe.
+
+À l'inverse, le **faux raccord** (une erreur de continuité, ou un choix volontaire) et le **jump cut** (coupe brutale dans un même plan, popularisée par Godard dans *À bout de souffle*, 1960) rendent le montage visible et créent un effet de rupture.
+
 ## Exemple guidé
 
 Une femme regarde par la fenêtre ; coupe ; une voiture s'arrête devant la maison. Quel raccord, quel effet ?

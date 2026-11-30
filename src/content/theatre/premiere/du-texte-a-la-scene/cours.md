@@ -54,6 +54,22 @@ Au théâtre, chaque réplique a deux destinataires : le personnage à qui l'on 
 
 Pour chaque réplique, on se demande : à qui je parle ? qu'est-ce que je veux obtenir ? qu'est-ce qui m'en empêche ? Ce qu'un personnage veut, son **objectif**, guide le jeu bien plus que le sens des mots seuls.
 
+## 5. Le personnage et ses relations
+
+Un personnage n'existe pas seul : il se définit par ce qu'il veut et par ses relations avec les autres. Pour préparer une scène, on peut dresser un **schéma des relations** : qui aime qui, qui dépend de qui, qui s'oppose à qui. Le **schéma actantiel** est un outil simple : un **sujet** poursuit un **objet** (ce qu'il désire), aidé par des **adjuvants** et gêné par des **opposants**.
+
+Dans *Le Malade imaginaire* de Molière, Argan (sujet) veut un médecin dans la famille (objet) ; il marie donc sa fille Angélique à Thomas Diafoirus. Toinette, la servante, et Béralde, le frère, sont des opposants à son projet et des adjuvants pour Angélique.
+
+Le **rapport de force** change souvent au cours d'une scène : celui qui domine au début peut perdre la main. Repérer ces renversements donne au jeu son énergie.
+
+## 6. Le silence, le rythme et le sous-texte
+
+Ce qui n'est pas dit compte autant que ce qui est dit. Le **sous-texte** est ce que le personnage pense ou ressent sans le formuler : un « Je vais bien » peut cacher une grande détresse. L'acteur doit jouer ce sous-texte par le regard, la voix, les pauses.
+
+Le **rythme** de la scène se travaille comme une musique : accélérations dans les disputes, ralentissements dans les aveux, silences qui font monter la tension. Chez Tchekhov ou Beckett, les silences sont écrits dans les didascalies : « Un temps. » Ils ne sont pas des vides, mais des moments de jeu intense.
+
+Lire un texte en vue de la scène, c'est donc chercher à la fois ce que disent les mots, ce qu'ils cachent, et à quelle vitesse ils doivent être dits.
+
 ## Exemple guidé
 
 Un valet dit en aparté : « Mon maître est amoureux, et il ne le sait pas encore. » Effet ?

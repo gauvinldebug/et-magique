@@ -23,3 +23,51 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le débat porte sur ce qu'on veut transmettre.</mark>
+- titre: Charte de Venise et Viollet-le-Duc
+  difficulte: 3
+  type: application
+  enonce: |
+    Compare la définition de la restauration de Viollet-le-Duc avec un principe de la Charte de Venise (1964).
+  indice: État idéal ou respect de l'histoire.
+  etapes:
+  - type: methode
+    titre: Viollet-le-Duc
+    texte: Rétablir un état complet, même s'il n'a jamais existé.
+  - type: methode
+    titre: Charte de Venise
+    texte: La restauration s'arrête là où commence l'hypothèse ; on respecte les ajouts de toutes les époques.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Deux conceptions opposées : recréer un idéal ou conserver l''histoire.</mark>'
+- titre: Carcassonne
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi la restauration de Carcassonne par Viollet-le-Duc est-elle discutée ?
+  indice: Toits pointus.
+  etapes:
+  - type: methode
+    titre: Choix
+    texte: Il couvre les tours de toits pointus en ardoise, inspirés du nord de la France.
+  - type: methode
+    titre: Critique
+    texte: 'Dans le Midi, les toits étaient plutôt plats et en tuiles : la restauration impose un modèle sans certitude historique.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il a restitué un état hypothétique, peut-être faux.</mark>
+- titre: La flèche reconstruite
+  difficulte: 2
+  type: application
+  enonce: |
+    Explique pourquoi la reconstruction de la flèche de Notre-Dame à l'identique est paradoxale.
+  indice: Une création du XIXe siècle.
+  etapes:
+  - type: methode
+    titre: Paradoxe
+    texte: On reconstruit fidèlement une flèche inventée par un architecte souvent critiqué pour ses inventions.
+  - type: methode
+    titre: Explication
+    texte: Son œuvre est devenue elle-même patrimoine.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le créateur d'hier est devenu le monument d'aujourd'hui.</mark>

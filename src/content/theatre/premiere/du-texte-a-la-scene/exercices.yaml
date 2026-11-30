@@ -23,3 +23,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>L'objectif et l'obstacle guident le jeu.</mark>
+- titre: Schéma actantiel
+  difficulte: 2
+  type: methode
+  enonce: |
+    Dans *Le Cid* de Corneille, Rodrigue doit venger l'honneur de son père en affrontant le père de Chimène, qu'il aime. Construis un schéma actantiel simple pour Rodrigue.
+  indice: Sujet, objet, adjuvants, opposants.
+  etapes:
+  - type: methode
+    titre: Sujet et objet
+    texte: Rodrigue veut à la fois l'honneur de sa famille et l'amour de Chimène.
+  - type: methode
+    titre: Adjuvants et opposants
+    texte: Son père Don Diègue le pousse à se venger (adjuvant pour l'honneur) ; le conflit d'honneur entre les familles s'oppose à son amour.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le schéma révèle le dilemme : deux objets incompatibles.</mark>'
+- titre: Jouer le sous-texte
+  difficulte: 2
+  type: application
+  enonce: |
+    Un personnage dit « Ce n'est rien, je suis juste fatigué » après avoir appris une mauvaise nouvelle. Propose deux façons de jouer le sous-texte.
+  indice: Ce qui est caché.
+  etapes:
+  - type: methode
+    titre: Propositions
+    texte: Un sourire forcé et un regard qui fuit ; une pause avant de répondre, la voix qui se brise sur le dernier mot.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le corps et la voix font entendre la détresse que les mots nient.</mark>
+- titre: Monologue ou tirade ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    Dans une scène, un personnage parle longuement à son rival, qui l'écoute sans répondre. Est-ce un monologue ?
+  indice: Qui est présent ?
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Le monologue suppose que le personnage est seul ou se parle à lui-même.
+  - type: methode
+    titre: Application
+    texte: 'Ici, il s''adresse à un autre personnage présent : c''est une tirade.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est une tirade, pas un monologue.</mark>

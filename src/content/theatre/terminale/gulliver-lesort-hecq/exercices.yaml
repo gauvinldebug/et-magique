@@ -23,3 +23,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Elles créent l'échelle et rendent les Lilliputiens vivants et comiques.</mark>
+- titre: Les moyens de l'échelle
+  difficulte: 2
+  type: application
+  enonce: |
+    Cite trois moyens scéniques qui permettent de faire paraître un personnage gigantesque et explique leur effet.
+  indice: Objets, marionnettes, jeu.
+  etapes:
+  - type: methode
+    titre: Moyens
+    texte: Des marionnettes minuscules autour de lui ; des accessoires réduits (maisons, arbres) ; des personnages qui lèvent la tête et crient pour lui parler.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La taille se construit par contraste, avec les objets, les marionnettes et le jeu.</mark>
+- titre: Swift et la satire
+  difficulte: 3
+  type: application
+  enonce: |
+    Explique ce que dénonce l'épisode de la guerre entre Lilliput et Blefuscu sur la manière de casser les œufs.
+  indice: Querelles politiques et religieuses.
+  etapes:
+  - type: methode
+    titre: Épisode
+    texte: Deux peuples se font la guerre pour savoir par quel bout il faut casser un œuf.
+  - type: methode
+    titre: Satire
+    texte: Swift se moque des querelles politiques et religieuses de son temps, aussi violentes que leur objet est dérisoire.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La futilité des conflits humains.</mark>
+- titre: Un spectacle pour enfants ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève affirme : « Gulliver est un spectacle pour enfants, il n'a pas de sens profond. » Réfute.
+  indice: Satire du pouvoir.
+  etapes:
+  - type: methode
+    titre: Réfutation
+    texte: 'Le spectacle s''adresse à tous les publics, mais garde la satire de Swift : l''empereur vaniteux, la guerre absurde, la jalousie de la cour.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le rire et l'émerveillement servent une critique du pouvoir.</mark>

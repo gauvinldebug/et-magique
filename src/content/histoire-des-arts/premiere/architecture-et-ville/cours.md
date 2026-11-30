@@ -55,6 +55,25 @@ Le château de Versailles déploie une façade immense et symétrique : l'ordre 
 
 Un bâtiment s'inscrit dans un lieu : il domine une place, s'aligne sur une rue, contraste avec son voisinage. La pyramide de verre du Louvre (Ieoh Ming Pei, 1989) dialogue avec le palais ancien par le contraste.
 
+## 5. La ville comme œuvre
+
+On peut analyser une ville entière comme une œuvre, avec ses choix et ses intentions.
+
+À Paris, sous le Second Empire, le préfet **Haussmann** transforme la ville (1853-1870) : il perce de grands boulevards rectilignes, aligne des immeubles de même hauteur en pierre de taille, crée des parcs (Buttes-Chaumont, bois de Boulogne) et un réseau d'égouts. Les objectifs sont multiples : hygiène, circulation, prestige, et contrôle des quartiers populaires où se dressaient les barricades. La ville devient un décor ordonné, qui reste la figure de Paris.
+
+Au XXe siècle, Le Corbusier imagine des villes de tours séparées par des espaces verts (*Plan Voisin*, 1925, jamais réalisé). Après 1950, les **grands ensembles** répondent à la crise du logement, avant d'être critiqués pour leur isolement.
+
+## 6. Architecture et matériaux nouveaux
+
+L'histoire de l'architecture est aussi celle des matériaux :
+
+- **le fer et la fonte** (XIXe siècle) permettent des structures légères et rapides : les gares, les halles de Baltard, la tour Eiffel (1889) ;
+- **le verre** associé au métal crée des espaces lumineux : le Crystal Palace de Londres (1851) ;
+- **le béton armé**, mis au point à la fin du XIXe siècle, libère le plan et la façade ; Auguste Perret l'utilise pour le théâtre des Champs-Élysées (1913) ;
+- aujourd'hui, le **bois** et les matériaux recyclés reviennent pour réduire l'impact environnemental.
+
+Chaque matériau nouveau ouvre des formes nouvelles. Analyser un bâtiment, c'est donc se demander ce que sa technique a rendu possible.
+
 ## Exemple guidé
 
 Pourquoi les cathédrales gothiques ont-elles de si grands vitraux ?

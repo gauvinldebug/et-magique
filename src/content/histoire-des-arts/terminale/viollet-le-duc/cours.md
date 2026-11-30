@@ -59,6 +59,19 @@ Viollet-le-Duc admire le gothique parce qu'il est **rationnel** : chaque éléme
 
 Après l'incendie, un débat oppose ceux qui voulaient une flèche contemporaine et ceux qui voulaient reconstruire **à l'identique**. C'est la seconde option qui l'a emporté : la flèche de Viollet-le-Duc a été reconstruite, et la cathédrale a rouvert en décembre 2024. Ses ajouts du XIXe siècle sont donc devenus eux-mêmes un patrimoine à protéger.
 
+## 6. Restaurer aujourd'hui : les règles actuelles
+
+Les idées de Viollet-le-Duc ont été largement critiquées au XXe siècle. La **Charte de Venise** (1964), texte international sur la conservation des monuments, fixe d'autres principes :
+
+- la restauration **s'arrête là où commence l'hypothèse** : on ne restitue pas un état inventé ;
+- les ajouts de toutes les époques doivent être respectés, car ils font partie de l'histoire du monument ;
+- les éléments neufs doivent être **distinguables** de l'ancien, tout en s'harmonisant avec lui ;
+- on privilégie l'**entretien** régulier, qui évite les grandes restaurations.
+
+Ces principes s'opposent presque point par point à la définition de Viollet-le-Duc, qui voulait rétablir « un état complet qui peut n'avoir jamais existé ».
+
+Pourtant, la reconstruction de la flèche de Notre-Dame à l'identique montre que la question n'est pas tranchée. On a choisi de restituer une création du XIXe siècle, désormais considérée comme une part de l'histoire de la cathédrale. Viollet-le-Duc, critiqué pour avoir inventé, est devenu lui-même un auteur que l'on restaure fidèlement.
+
 ## Exemple guidé
 
 Sujet : « Viollet-le-Duc, restaurateur ou créateur ? »

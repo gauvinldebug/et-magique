@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il se réveille en haut de la tour.
   revoir: cours
+- question: 'L''arrêt sur image consiste à :'
+  choix:
+  - répéter une même image pour figer le mouvement
+  - tourner plus vite
+  - superposer deux images
+  - couper le son
+  bonne: 0
+  explication: C'est la base de *Paris qui dort*.
+  revoir: cours
+- question: '*Entr''acte* (1924) a été conçu pour le ballet :'
+  choix:
+  - Le Sacre du printemps
+  - Parade
+  - Le Lac des cygnes
+  - Relâche
+  bonne: 3
+  explication: Ballet de Picabia pour les Ballets suédois.
+  revoir: cours

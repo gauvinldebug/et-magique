@@ -23,3 +23,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Elle est un partenaire de jeu de l'acteur.</mark>
+- titre: Suggérer la Lune
+  difficulte: 2
+  type: application
+  enonce: |
+    Sans décor ni effet spécial, comment le spectacle de Lazar peut-il faire « voir » l'arrivée du narrateur sur la Lune ?
+  indice: Parole, geste, musique, lumière.
+  etapes:
+  - type: methode
+    titre: Moyens
+    texte: La parole décrit ; le geste dessine l'envol et l'atterrissage ; la musique marque le passage d'un monde à l'autre ; la lumière change d'atmosphère.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Par la suggestion : le spectateur construit l''image.</mark>'
+- titre: Les idées de Cyrano
+  difficulte: 3
+  type: application
+  enonce: |
+    Pourquoi le texte de Cyrano était-il audacieux au XVIIe siècle ?
+  indice: Héliocentrisme, libertinage.
+  etapes:
+  - type: methode
+    titre: Idées
+    texte: Il défend que la Terre tourne autour du Soleil, que l'univers est peut-être infini, que l'homme n'est pas forcément le centre de la création.
+  - type: methode
+    titre: Contexte
+    texte: Ces idées contredisent l'enseignement de l'Église ; Galilée avait été condamné en 1633.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Sous la fantaisie, un texte libertin et scientifiquement audacieux.</mark>
+- titre: Cyrano ou Cyrano ?
+  difficulte: 1
+  type: piege
+  enonce: |
+    Un élève confond l'auteur de *L'Autre Monde* avec le héros de la pièce *Cyrano de Bergerac*. Explique la différence.
+  indice: Personne réelle et personnage.
+  etapes:
+  - type: methode
+    titre: Distinction
+    texte: Savinien de Cyrano de Bergerac (1619-1655) est un écrivain réel du XVIIe siècle. Edmond Rostand en a fait, en 1897, le héros romanesque de sa pièce.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'écrivain réel a inspiré un personnage de théâtre deux siècles plus tard.</mark>

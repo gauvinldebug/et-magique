@@ -49,6 +49,18 @@ Les deux films encadrent l'année 1924, celle où dada se transforme en surréal
 
 Ces films sont d'abord l'œuvre d'une **bande d'amis** : Picabia, Satie, Duchamp, Man Ray apparaissent à l'écran, et le tournage ressemble à un jeu. On y voit déjà les motifs de Clair : la **poursuite**, la brèche fantastique, la satire sociale, et surtout le **rythme**. La séquence des montagnes russes d'*Entr'acte* montre une leçon importante : pour donner une impression de désordre, il faut un montage parfaitement maîtrisé. Clair deviendra ensuite un cinéaste plus classique, ce qui pose la question finale du programme : avant-gardiste ou classique ?
 
+## 5. Les trucages du temps
+
+Les deux films reposent sur des trucages qui manipulent le **temps de l'image**. Les connaître permet une analyse précise :
+
+- **l'accéléré** : on tourne moins d'images par seconde que la vitesse de projection ; à l'écran, les mouvements deviennent rapides et saccadés, souvent comiques. C'est le moteur de la poursuite du corbillard dans *Entr'acte* ;
+- **le ralenti** : on tourne plus d'images par seconde ; les gestes deviennent lents et flottants. Dans *Entr'acte*, les sauts des personnes en deuil au ralenti produisent un effet absurde ;
+- **l'arrêt sur image** : on répète la même image, qui donne l'impression que le monde se fige. C'est la base de *Paris qui dort* ;
+- **la marche arrière** : on projette l'action à l'envers ;
+- **la surimpression** : deux images sont superposées, pour un effet de rêve ou d'apparition.
+
+Ces trucages existent depuis Méliès, mais René Clair les met au service d'une réflexion : le cinéma est l'art qui peut **maîtriser le temps**, l'accélérer, le suspendre, le renverser. C'est ce qui relie les deux films, malgré leurs différences de ton.
+
 ## Exemple guidé
 
 Analyse de la course derrière le corbillard dans *Entr'acte*.

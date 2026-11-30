@@ -23,3 +23,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>La pièce parle de l'hypocrisie sociale d'aujourd'hui.</mark>
+- titre: Cour et jardin
+  difficulte: 1
+  type: application
+  enonce: |
+    Depuis la salle, un acteur entre par la droite et sort par la gauche. Par quels côtés entre-t-il et sort-il ?
+  indice: Jardin à gauche, cour à droite, vus de la salle.
+  etapes:
+  - type: methode
+    titre: Réponse
+    texte: Il entre côté cour et sort côté jardin.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Entrée à cour, sortie à jardin.</mark>
+- titre: Brecht et la distanciation
+  difficulte: 3
+  type: application
+  enonce: |
+    Pourquoi Brecht montre-t-il au public les projecteurs et fait-il chanter les acteurs face à la salle ?
+  indice: Empêcher l'illusion.
+  etapes:
+  - type: methode
+    titre: But
+    texte: Rappeler au spectateur qu'il est au théâtre, pour qu'il ne s'identifie pas aveuglément aux personnages.
+  - type: methode
+    titre: Effet
+    texte: Le spectateur garde un regard critique sur la situation sociale montrée.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour provoquer la réflexion plutôt que l'identification.</mark>
+- titre: Lire un placement
+  difficulte: 2
+  type: application
+  enonce: |
+    Au début d'une scène, deux amants sont aux deux extrémités du plateau, puis l'un traverse lentement l'espace vers l'autre. Que traduit ce déplacement ?
+  indice: Distance et rapprochement.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: La distance de départ montre une séparation ou un conflit ; la traversée lente fait monter l'attente et dit la réconciliation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'espace raconte l'évolution de la relation.</mark>

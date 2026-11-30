@@ -53,6 +53,23 @@ L'**Exposition internationale des arts décoratifs** de 1925 donne son nom à l'
 
 La crise des années 1930, puis l'**Occupation** (1940-1944) brisent le laboratoire. Les nazis persécutent les artistes juifs et l'art qu'ils appellent « dégénéré ». Beaucoup s'exilent aux États-Unis : Breton, Ernst, Chagall, Mondrian, Léger. À New York, des musées (le MoMA, fondé en 1929), des collectionneurs et des galeries les accueillent. Après 1945, l'expressionnisme abstrait de **Jackson Pollock** fait de New York la nouvelle capitale des arts.
 
+## 6. Repères chronologiques pour le devoir
+
+Quelques dates permettent d'organiser une copie chronologique ou de situer une œuvre :
+
+- **1900** : Exposition universelle, inauguration de la première ligne de métro ;
+- **1905** : scandale des **fauves** au Salon d'automne (Matisse, Derain) ;
+- **1907** : *Les Demoiselles d'Avignon* de Picasso ;
+- **1909** : premiers Ballets russes à Paris ;
+- **1913** : *Le Sacre du printemps* ;
+- **1914-1918** : la Première Guerre mondiale disperse les avant-gardes ;
+- **1924** : *Manifeste du surréalisme* d'André Breton ;
+- **1925** : Exposition internationale des arts décoratifs (Art déco), *Revue nègre* ;
+- **1937** : Exposition internationale ; Picasso présente *Guernica* au pavillon de l'Espagne républicaine ;
+- **1940-1944** : Occupation, exils vers New York.
+
+*Guernica* est une œuvre clé pour la fin de la période : peinte à Paris par un Espagnol pour dénoncer le bombardement d'une ville basque par l'aviation allemande, elle montre que la capitale des arts est aussi un lieu d'engagement face à la montée des totalitarismes.
+
 ## Exemple guidé
 
 Sujet : « Pourquoi Paris attire-t-il les artistes étrangers ? »

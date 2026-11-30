@@ -68,6 +68,17 @@ Le spectacle a été créé au **Théâtre éphémère**, salle provisoire de la
 
 Pour l'épreuve, appuie-toi sur la captation : observe comment la musique, le rythme des entrées et sorties et le jeu très physique des comédiens rendent visible la mécanique de la poursuite.
 
+## 5. Analyser le comique de la pièce
+
+Pour le court essai, il est utile de classer les sources du rire en quatre types, et de montrer comment la mise en scène les rend visibles :
+
+- **comique de situation** : la noce prend la boutique de la modiste pour la mairie, le salon de la baronne pour le repas de noces. Le quiproquo fonctionne parce que le spectateur sait ce que les personnages ignorent ;
+- **comique de répétition** : le « Mon gendre, tout est rompu ! » de Nonancourt revient comme un refrain, tout comme ses chaussures trop serrées et son myrte en pot ;
+- **comique de caractère** : l'oncle Vézinet, sourd, répond toujours à côté ; Beauperthuis incarne le mari jaloux ;
+- **comique de geste** : les courses, les chutes, les entrées précipitées, que le jeu physique des comédiens amplifie.
+
+Le philosophe **Henri Bergson**, dans *Le Rire* (1900), explique que nous rions du « mécanique plaqué sur du vivant » : quand un être humain se comporte comme une machine. La noce qui suit Fadinard sans comprendre en est un parfait exemple. C'est une idée précieuse pour analyser la mécanique du vaudeville.
+
 ## Exemple guidé
 
 Question : comment la mise en scène rend-elle la noce envahissante ?

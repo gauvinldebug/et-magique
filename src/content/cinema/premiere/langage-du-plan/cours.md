@@ -55,6 +55,27 @@ La **plongée** filme d'en haut, la **contre-plongée** d'en bas. On associe sou
 
 Une grande profondeur de champ rend net du premier plan à l'arrière-plan : le spectateur explore l'image. Une faible profondeur isole un élément net sur un fond flou : le regard est dirigé.
 
+## 5. La composition du cadre
+
+Comme un peintre, le cinéaste **compose** son image. Quelques principes reviennent souvent :
+
+- la **règle des tiers** : on divise l'image en trois bandes horizontales et trois verticales ; placer un regard ou un horizon sur ces lignes donne une image plus équilibrée qu'au centre ;
+- les **lignes de force** : une route, une rangée d'arbres, un couloir guident le regard vers un point ;
+- le **décadrage** : couper un personnage au bord du cadre crée un malaise ou une tension ;
+- le **cadre dans le cadre** : une fenêtre, une porte, un miroir enferment le personnage, comme une prison.
+
+La **lumière** compose aussi l'image : un éclairage contrasté, avec des ombres fortes (clair-obscur), crée le mystère ; une lumière douce et diffuse rassure.
+
+## 6. Le son et le hors-champ
+
+Un plan n'est jamais seulement une image. Le son peut être :
+
+- **in** : sa source est visible dans le cadre (un personnage qui parle à l'écran) ;
+- **hors-champ** : sa source existe dans la scène mais n'est pas visible (des pas derrière une porte) ;
+- **off** : il n'appartient pas à l'univers des personnages (la musique de film, la voix du narrateur).
+
+Le son hors-champ est un puissant outil de suspense : il fait exister ce qu'on ne voit pas. L'imagination du spectateur complète l'image, souvent de manière plus inquiétante que si l'on montrait tout.
+
 ## Exemple guidé
 
 Un plan d'ensemble montre une silhouette minuscule dans un désert, filmée en plongée. Effet ?

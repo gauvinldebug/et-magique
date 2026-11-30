@@ -61,6 +61,18 @@ Le correcteur attend un **projet cohérent et justifié**. Une démarche simple 
 
 Un plan au sol (le plateau vu de dessus avec les déplacements) et un croquis de costume ou de décor rendent la proposition concrète. Ils doivent être lisibles et légendés.
 
+## 4. Le vocabulaire de l'analyse de spectacle
+
+Un court essai convaincant utilise un vocabulaire précis. Voici les mots les plus utiles, classés par domaine :
+
+- **espace** : plateau, scénographie, cour, jardin, lointain, face, rapport scène-salle, frontal, bifrontal, quadrifrontal ;
+- **jeu** : adresse au public, aparté, jeu physique, rythme, silence, posture, regard, choralité (le groupe qui agit ensemble) ;
+- **lumière** : plein feu, poursuite (projecteur qui suit un acteur), contre-jour, noir, découpe, ambiance chaude ou froide ;
+- **son** : musique de scène (jouée en direct) ou enregistrée, bruitage, silence ;
+- **costumes et accessoires** : époque, matière, couleur, accessoire signifiant.
+
+Chaque mot doit être associé à un **effet** : « la poursuite isole Fadinard au milieu de la noce et souligne sa solitude ». Un terme technique sans effet n'apporte rien au correcteur. À l'inverse, une interprétation sans observation précise paraît fragile. La bonne phrase d'analyse combine toujours les deux.
+
 ## Exemple guidé
 
 Sujet : proposer une mise en scène de l'arrivée de la noce chez la modiste, à l'acte II du *Chapeau de paille d'Italie*.

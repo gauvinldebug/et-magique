@@ -23,3 +23,42 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le jeu des acteurs et l'occupation de l'espace.</mark>
+- titre: Une phrase d'analyse
+  difficulte: 2
+  type: methode
+  enonce: |
+    Transforme cette remarque vague en phrase d'analyse : « Il y a de la lumière sur Fadinard. »
+  indice: Terme technique + effet.
+  etapes:
+  - type: methode
+    titre: Méthode
+    texte: Nommer le procédé, le situer précisément, dire son effet.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple : « Une poursuite isole Fadinard au centre du plateau pendant que la noce reste dans la pénombre : sa panique devient le cœur de la scène. »</mark>'
+- titre: Gérer le temps
+  difficulte: 2
+  type: application
+  enonce: |
+    L'épreuve dure 3 h 30. Propose une répartition du temps entre le court essai (8 points) et la proposition pour le plateau (12 points).
+  indice: Proportion des points.
+  etapes:
+  - type: methode
+    titre: Répartition
+    texte: Environ 1 h 15 pour les visionnages et l'essai, 2 h pour la proposition, 15 minutes de relecture.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Plus de temps pour la proposition, qui compte davantage.</mark>
+- titre: Croquis lisible
+  difficulte: 2
+  type: application
+  enonce: |
+    Que doit contenir un plan au sol utile dans la proposition pour le plateau ?
+  indice: Vu de dessus, légendé.
+  etapes:
+  - type: methode
+    titre: Contenu
+    texte: Le contour du plateau et la place du public ; les éléments de décor ; les entrées et sorties ; les déplacements des personnages par des flèches ; une légende.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un plan lisible, orienté et légendé.</mark>

@@ -60,6 +60,22 @@ Dans la composition, commence par identifier chaque document : nature, auteur, d
 
 Une bonne référence suit trois temps : **identifier** (auteur, titre, date, technique, lieu), **décrire** un élément précis (une composition, un matériau, un motif musical), **interpréter** ce que cela apporte à ton argument. Utilise le vocabulaire propre à chaque art : plan, perspective, matière, ornement, rythme, timbre, cadrage.
 
+## 6. Rédiger l'introduction
+
+L'introduction est la partie la plus lue par le correcteur. Elle comporte cinq éléments :
+
+1. **une accroche** : une œuvre précise, une date, une citation, liée au sujet ;
+2. **la définition des termes** du sujet, qui montre qu'on a compris ses limites ;
+3. **la reformulation** de la tension ou du paradoxe ;
+4. **la problématique**, sous forme de question claire ;
+5. **l'annonce du plan**, en une ou deux phrases.
+
+Exemple sur le sujet « Paris, capitale des arts : un mythe ? » :
+
+« En 1940, le critique Harold Rosenberg écrit que la chute de Paris a "fermé le laboratoire du XXe siècle". La formule suppose que Paris a bien été, pendant quarante ans, le centre de la création mondiale. Mais ce rayonnement doit-il tout à la ville elle-même, ou à des artistes venus d'ailleurs, et a-t-il vraiment duré jusqu'à la guerre ? Nous verrons d'abord ce qui a fait de Paris un lieu d'attraction unique, puis les limites et les fragilités de ce modèle, avant de montrer comment le mythe s'est construit et transmis. »
+
+Une introduction de dix à quinze lignes suffit. Mieux vaut une problématique simple et tenue jusqu'au bout qu'une question brillante abandonnée en cours de route.
+
 ## Exemple guidé
 
 Sujet : « Viollet-le-Duc a-t-il trahi les monuments qu'il a restaurés ? »

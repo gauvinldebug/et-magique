@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il peut aussi y avoir un document audiovisuel.
   revoir: cours
+- question: 'L''introduction d''une dissertation se termine par :'
+  choix:
+  - une liste d'œuvres
+  - une ouverture
+  - l'annonce du plan
+  - la conclusion
+  bonne: 2
+  explication: Après la problématique.
+  revoir: cours
+- question: 'Une bonne copie mobilise en général :'
+  choix:
+  - des œuvres sans date
+  - six à huit œuvres de natures variées
+  - une seule œuvre analysée longuement
+  - uniquement les documents fournis
+  bonne: 1
+  explication: Peinture, architecture, musique, cinéma, littérature.
+  revoir: cours

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Un arc complet autour de Mira.
   revoir: cours
+- question: 'Dans la série, le réalisateur fictif du remake s''appelle :'
+  choix:
+  - René Vidal
+  - Louis Feuillade
+  - Olivier Assayas
+  - Jacques Tourneur
+  bonne: 0
+  explication: Il est joué par Vincent Macaigne.
+  revoir: cours
+- question: 'Les scènes en noir et blanc de la série renvoient :'
+  choix:
+  - aux souvenirs d'enfance de Mira
+  - à un rêve
+  - aux actualités
+  - au remake des Vampires tourné dans la fiction
+  bonne: 3
+  explication: Elles recréent les images du muet.
+  revoir: cours

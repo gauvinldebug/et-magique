@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Un plateau nu suffit.
   revoir: cours
+- question: 'Vu depuis la salle, le côté jardin est :'
+  choix:
+  - au fond
+  - dans la salle
+  - à gauche
+  - à droite
+  bonne: 2
+  explication: Jardin = J = gauche, comme « Jésus-Christ ».
+  revoir: cours
+- question: 'La distanciation est une notion associée à :'
+  choix:
+  - Peter Brook
+  - Bertolt Brecht
+  - Stanislavski
+  - Molière
+  bonne: 1
+  explication: Le spectateur doit réfléchir plutôt que s'identifier.
+  revoir: cours

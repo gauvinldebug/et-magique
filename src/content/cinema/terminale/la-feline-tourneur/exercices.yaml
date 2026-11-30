@@ -23,3 +23,51 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Des codes européens sont importés et transformés dans un film de studio américain.</mark>
+- titre: Les trois temps du bus
+  difficulte: 2
+  type: methode
+  enonce: |
+    Décris les trois temps de la scène de Central Park en t'appuyant sur le schéma installation, montée, décharge.
+  indice: Silence, indices, choc.
+  etapes:
+  - type: methode
+    titre: Installation
+    texte: Alice rentre seule de nuit dans le parc.
+  - type: methode
+    titre: Montée
+    texte: 'Le montage alterne les deux femmes ; les pas d''Irena cessent : on imagine la transformation.'
+  - type: methode
+    titre: Décharge
+    texte: Le sifflement du bus surgit et fait sursauter.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une tension construite par le montage et le son, libérée par un faux choc.</mark>
+- titre: Peur et budget
+  difficulte: 2
+  type: application
+  enonce: |
+    En quoi le petit budget de *La Féline* a-t-il contribué à son style ?
+  indice: Ne pas montrer le monstre.
+  etapes:
+  - type: methode
+    titre: Contrainte
+    texte: Pas de moyens pour des maquillages ou des effets de monstre.
+  - type: methode
+    titre: Choix
+    texte: Tourneur et Lewton suggèrent la bête par l'ombre et le son, ce qui rend la peur plus forte.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La contrainte devient une esthétique de la suggestion.</mark>
+- titre: On voit Irena se transformer ?
+  difficulte: 1
+  type: piege
+  enonce: |
+    Un élève écrit : « Dans la scène de la piscine, on voit Irena se changer en panthère. » Corrige.
+  indice: Suggestion.
+  etapes:
+  - type: methode
+    titre: Correction
+    texte: 'On ne voit pas la transformation : on entend un grognement, on voit des ombres et des reflets. Le spectateur imagine la panthère.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La métamorphose n'est jamais montrée.</mark>

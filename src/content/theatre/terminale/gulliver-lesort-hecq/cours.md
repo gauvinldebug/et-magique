@@ -62,6 +62,18 @@ Les deux spectacles adaptent un récit de voyage imaginaire du passé, qui sert 
 
 Dans les deux cas, le voyage passe aussi par le **regard décalé** : le voyageur découvre une société qui ressemble à la nôtre en plus étrange, et nous fait rire de nous-mêmes.
 
+## 5. Analyser l'échelle sur un plateau
+
+Le spectacle pose une question de mise en scène très concrète : comment représenter des différences de taille avec des acteurs de taille normale ? Le théâtre dispose de plusieurs moyens, qu'il est utile de connaître pour l'analyse comme pour la proposition pour le plateau :
+
+- **les marionnettes**, de toutes tailles, qui permettent de multiplier les échelles ;
+- **les objets** : un accessoire géant à côté d'un acteur le fait paraître minuscule, et inversement ;
+- **la perspective** du décor, qui crée une illusion de profondeur ;
+- **le hors-champ théâtral** : on ne montre qu'une partie d'un géant (une main, un pied) ;
+- **le jeu** : la manière dont les personnages lèvent les yeux, crient pour se faire entendre, ou se déplacent avec précaution.
+
+Pour analyser un extrait, on peut se demander : qui paraît grand, qui paraît petit, et grâce à quoi ? L'effet est-il réaliste ou volontairement visible ? Dans *Gulliver*, le procédé reste visible : on voit les visages des acteurs au-dessus des petits corps. Ce n'est pas un défaut, c'est le principe du spectacle, qui fait rire et émerveille par sa fabrication assumée.
+
 ## Exemple guidé
 
 Question : comment le spectacle fait-il rire tout en critiquant le pouvoir ?
