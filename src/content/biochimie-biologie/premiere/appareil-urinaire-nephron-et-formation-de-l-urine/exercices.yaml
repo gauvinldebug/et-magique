@@ -50,3 +50,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le glucose est filtré, puis entièrement réabsorbé dans le tube proximal.</mark>
+- titre: Clairance
+  difficulte: 3
+  type: application
+  enonce: |
+    La créatinine plasmatique vaut 10 mg/L, urinaire 1 000 mg/L, avec un débit urinaire de 1,2 mL/min. Calcule la clairance de la créatinine.
+  indice: C = U × V / P.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 1 000 × 1,2 / 10 = 120 mL/min.
+  - type: conc
+    titre: Réponse
+    texte: <mark>120 mL/min, valeur normale du débit de filtration.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Sortie de substances.
   revoir: cours
+- question: 1 µm vaut…
+  choix:
+  - 10⁻² m
+  - 10⁻⁶ m
+  - 10⁻³ m
+  - 10⁻⁹ m
+  bonne: 1
+  explication: Micromètre.
+  revoir: cours

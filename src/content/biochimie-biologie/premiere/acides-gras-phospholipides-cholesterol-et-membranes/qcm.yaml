@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Pas de passage.
   revoir: cours
+- question: La notation C18:1 désigne un acide gras…
+  choix:
+  - saturé à 18 carbones
+  - à 18 hydrogènes
+  - à 18 carbones et une double liaison
+  - à 1 carbone et 18 doubles liaisons
+  bonne: 2
+  explication: 'Nombre de C : nombre de doubles liaisons.'
+  revoir: cours

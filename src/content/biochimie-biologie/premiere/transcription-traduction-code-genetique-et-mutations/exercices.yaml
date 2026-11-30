@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Le cadre de lecture est décalé : tous les acides aminés après la délétion changent, et un stop apparaît souvent plus tôt.</mark>'
+- titre: Décalage du cadre de lecture
+  difficulte: 3
+  type: bac
+  enonce: |
+    L'ARNm AUG GCU UAC GGA est muté par insertion d'un U après le premier codon. Écris le nouvel ARNm et explique la conséquence.
+  indice: Lecture par triplets.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>AUG UGC UUA CGG A… : tous les codons après l''insertion changent, la protéine est très différente et souvent non fonctionnelle.</mark>'

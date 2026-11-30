@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>L'amylase salivaire est inactivée dans l'estomac ; l'amylase pancréatique prend le relais dans l'intestin.</mark>
+- titre: pH optimal
+  difficulte: 2
+  type: application
+  enonce: |
+    La pepsine agit à pH 2, l'amylase pancréatique vers pH 7. Explique cette différence.
+  indice: Milieu de l'organe.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Chaque enzyme est adaptée au milieu où elle agit : l''estomac est très acide, l''intestin grêle est neutralisé par les sécrétions pancréatiques.</mark>'

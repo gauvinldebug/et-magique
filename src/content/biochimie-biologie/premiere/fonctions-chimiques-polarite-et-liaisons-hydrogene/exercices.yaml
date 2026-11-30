@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les têtes ionisées forment la surface de la sphère, au contact de l'eau ; les chaînes se regroupent au centre.</mark>
+- titre: Liaisons hydrogène de l'eau
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi l'eau a-t-elle une température d'ébullition élevée pour une si petite molécule ?
+  indice: Liaisons entre molécules.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ses molécules sont reliées par de nombreuses liaisons hydrogène qu'il faut rompre pour passer à l'état gazeux.</mark>

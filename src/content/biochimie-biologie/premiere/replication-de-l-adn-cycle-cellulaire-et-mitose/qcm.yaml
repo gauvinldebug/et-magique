@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Copie fidèle.
   revoir: cours
+- question: L'ADN polymérase…
+  choix:
+  - transporte le glucose
+  - synthétise un nouveau brin d'ADN
+  - découpe l'ARN
+  - fabrique des protéines
+  bonne: 1
+  explication: Enzyme de la réplication.
+  revoir: cours

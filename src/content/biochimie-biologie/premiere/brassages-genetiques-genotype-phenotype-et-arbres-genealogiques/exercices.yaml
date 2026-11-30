@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La probabilité reste 1/4 pour chaque enfant, quels que soient les précédents.</mark>
+- titre: Homozygote ou hétérozygote
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour un gène à deux allèles A (dominant) et a, donne les génotypes possibles d'un individu de phénotype dominant.
+  indice: Un ou deux A.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>(A//A) homozygote ou (A//a) hétérozygote.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Complémentaire du brin transcrit.
   revoir: cours
+- question: Le code génétique est dit redondant car…
+  choix:
+  - un codon code plusieurs acides aminés
+  - il change selon les espèces
+  - il n'a pas de codon stop
+  - plusieurs codons codent le même acide aminé
+  bonne: 3
+  explication: 64 codons pour 20 acides aminés.
+  revoir: cours

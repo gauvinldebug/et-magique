@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il exerce alors un rétrocontrôle positif qui provoque le pic de LH.</mark>
+- titre: Durée des phases
+  difficulte: 2
+  type: application
+  enonce: |
+    Dans un cycle de 32 jours, la phase lutéale dure 14 jours. Quel jour a lieu l'ovulation ?
+  indice: La phase lutéale est la plus constante.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Vers le 18e jour (32 − 14).</mark>

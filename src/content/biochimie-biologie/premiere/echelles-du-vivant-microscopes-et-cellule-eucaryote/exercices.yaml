@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>7 µm : l''élève a multiplié au lieu de diviser par 1,5.</mark>'
+- titre: Grossissement
+  difficulte: 2
+  type: application
+  enonce: |
+    Sur une photographie au grossissement × 1 000, une cellule mesure 20 mm. Calcule sa taille réelle.
+  indice: Taille réelle = taille mesurée / grossissement.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>20 / 1 000 = 0,020 mm = 20 µm.</mark>

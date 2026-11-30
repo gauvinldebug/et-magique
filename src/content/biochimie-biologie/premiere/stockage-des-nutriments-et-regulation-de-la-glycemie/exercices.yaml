@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Seul le foie libère du glucose dans le sang ; le glycogène musculaire sert au muscle pendant l'effort.</mark>
+- titre: Glycogénolyse
+  difficulte: 2
+  type: application
+  enonce: |
+    Pendant un jeûne de nuit, quelle voie maintient la glycémie et quelle hormone la déclenche ?
+  indice: Libération de glucose par le foie.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La glycogénolyse hépatique, déclenchée par le glucagon.</mark>

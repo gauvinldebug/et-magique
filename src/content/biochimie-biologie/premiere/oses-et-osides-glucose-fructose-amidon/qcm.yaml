@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Réserve animale.
   revoir: cours
+- question: Le fructose est…
+  choix:
+  - un aldose
+  - un diholoside
+  - un polyoside
+  - un cétose
+  bonne: 3
+  explication: Groupe cétone.
+  revoir: cours
