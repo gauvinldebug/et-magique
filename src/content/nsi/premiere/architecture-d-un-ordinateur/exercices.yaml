@@ -48,3 +48,16 @@ exercices:
   - type: conc
     titre: Les portes
     texte: <mark>S = a XOR b et R = a ET b.</mark>
+- titre: La porte XOR
+  difficulte: 3
+  type: bac
+  enonce: |
+    Écrire la table de vérité de la porte XOR (ou exclusif), puis l'exprimer avec AND, OR et NOT.
+  indice: XOR vaut 1 quand exactement une entrée vaut 1.
+  etapes:
+  - type: calcul
+    titre: Table
+    texte: 00 → 0 ; 01 → 1 ; 10 → 1 ; 11 → 0.
+  - type: conc
+    titre: Réponse
+    texte: <mark>a XOR b = (a AND NOT b) OR (NOT a AND b).</mark>

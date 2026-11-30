@@ -65,3 +65,28 @@ exercices:
   - type: conc
     titre: La classe
     texte: "```python\nclass Duree:\n    def __init__(self, h, m, s):\n        self.h, self.m, self.s = h, m, s\n\n    def en_secondes(self):\n        return 3600 * self.h + 60 * self.m + self.s\n\n    def ajouter(self, s):\n        t = self.en_secondes() + s\n        self.h = t // 3600\n        self.m = (t % 3600) // 60\n        self.s = t % 60\n```"
+- titre: Un compte bancaire
+  difficulte: 3
+  type: bac
+  enonce: |
+    Écrire une classe `Compte` avec un attribut `solde`, une méthode `deposer(montant)` et une méthode `retirer(montant)` qui refuse un retrait supérieur au solde.
+  indice: Le constructeur initialise le solde à 0.
+  etapes:
+  - type: calcul
+    titre: Le code
+    texte: |-
+      ```python
+      class Compte:
+          def __init__(self):
+              self.solde = 0
+          def deposer(self, montant):
+              self.solde = self.solde + montant
+          def retirer(self, montant):
+              if montant <= self.solde:
+                  self.solde = self.solde - montant
+                  return True
+              return False
+      ```
+  - type: conc
+    titre: Encapsulation
+    texte: <mark>Les méthodes contrôlent les changements du solde.</mark>

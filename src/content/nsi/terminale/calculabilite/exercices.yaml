@@ -54,3 +54,16 @@ exercices:
   - type: conc
     titre: (c)
     texte: '<mark>Indécidable</mark> : c''est exactement le problème de l''arrêt.'
+- titre: Le programme qui s'analyse
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi peut-on écrire un programme Python qui lit le code source d'un autre programme et compte ses lignes, mais pas un programme qui décide toujours s'il s'arrête ?
+  indice: Compter est mécanique ; prévoir l'arrêt mène à une contradiction.
+  etapes:
+  - type: calcul
+    titre: Compter
+    texte: Lire un texte et compter ses lignes se fait toujours en temps fini.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le problème de l''arrêt est indécidable</mark> : un tel programme, appliqué à un programme construit pour le contredire, aboutit à une absurdité (Turing, 1936).'

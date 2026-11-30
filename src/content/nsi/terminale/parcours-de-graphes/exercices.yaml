@@ -60,3 +60,28 @@ exercices:
   - type: conc
     titre: La fonction
     texte: "```python\nfrom collections import deque\n\ndef distances(g, depart):\n    dist = {depart: 0}\n    file = deque([depart])\n    while file:\n        s = file.popleft()\n        for v in g[s]:\n            if v not in dist:\n                dist[v] = dist[s] + 1\n                file.append(v)\n    return dist\n```"
+- titre: Détecter un chemin
+  difficulte: 3
+  type: bac
+  enonce: |
+    Écrire une fonction `chemin(g, a, b)` qui renvoie `True` s'il existe un chemin de `a` à `b`, par un parcours en profondeur.
+  indice: Garde un ensemble de sommets visités.
+  etapes:
+  - type: calcul
+    titre: Le code
+    texte: |-
+      ```python
+      def chemin(g, a, b, vus=None):
+          if vus is None:
+              vus = set()
+          if a == b:
+              return True
+          vus.add(a)
+          for v in g[a]:
+              if v not in vus and chemin(g, v, b, vus):
+                  return True
+          return False
+      ```
+  - type: conc
+    titre: Remarque
+    texte: <mark>L'ensemble `vus` évite de tourner en rond dans un cycle.</mark>

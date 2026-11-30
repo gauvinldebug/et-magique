@@ -69,3 +69,21 @@ exercices:
   - type: conc
     titre: La fonction
     texte: "```python\ndef demander_note():\n    while True:\n        try:\n            n = int(input(\"Note sur 20 : \"))\n            if 0 <= n <= 20:\n                return n\n            print(\"Entre 0 et 20.\")\n        except ValueError:\n            print(\"Il faut un nombre entier.\")\n```"
+- titre: L'assertion
+  difficulte: 3
+  type: bac
+  enonce: |
+    Ajouter à une fonction `moyenne(t)` une précondition qui empêche l'appel sur une liste vide, et expliquer ce qui se passe si on l'appelle avec `[]`.
+  indice: Utilise `assert`.
+  etapes:
+  - type: calcul
+    titre: Le code
+    texte: |-
+      ```python
+      def moyenne(t):
+          assert len(t) > 0, "liste vide"
+          return sum(t) / len(t)
+      ```
+  - type: conc
+    titre: Réponse
+    texte: <mark>Avec `[]`, une `AssertionError` « liste vide » est levée au lieu d'une division par zéro obscure.</mark>

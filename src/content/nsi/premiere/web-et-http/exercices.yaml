@@ -48,3 +48,16 @@ exercices:
   - type: conc
     titre: Côté serveur
     texte: '<mark>(b) et (d)</mark> : seuls le serveur et sa base de données connaissent les mots de passe et les commandes.'
+- titre: GET ou POST
+  difficulte: 3
+  type: bac
+  enonce: |
+    Un formulaire de connexion envoie un identifiant et un mot de passe. Pourquoi utiliser la méthode POST plutôt que GET ? Cela suffit-il à protéger le mot de passe ?
+  indice: Où apparaissent les données avec GET ?
+  etapes:
+  - type: calcul
+    titre: GET
+    texte: Les données s'affichent dans l'URL, l'historique et les journaux du serveur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>POST les place dans le corps de la requête, mais seul HTTPS les chiffre.</mark>

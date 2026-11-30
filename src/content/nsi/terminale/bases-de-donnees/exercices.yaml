@@ -54,3 +54,16 @@ exercices:
   - type: conc
     titre: (c)
     texte: '<mark>Contrainte de référence</mark> : des emprunts pointeraient vers un lecteur disparu.'
+- titre: La redondance
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une table unique `Emprunt(titre, auteur, nom_lecteur, adresse_lecteur, date)` répète l'adresse d'un lecteur à chaque emprunt. Quel problème cela pose-t-il ? Proposer un meilleur schéma.
+  indice: Pense aux mises à jour.
+  etapes:
+  - type: calcul
+    titre: Problème
+    texte: Si un lecteur déménage, il faut modifier toutes ses lignes ; un oubli crée des incohérences.
+  - type: conc
+    titre: Schéma
+    texte: '<mark>Livre(id_livre, titre, auteur), Lecteur(id_lecteur, nom, adresse), Emprunt(#id_livre, #id_lecteur, date).</mark>'

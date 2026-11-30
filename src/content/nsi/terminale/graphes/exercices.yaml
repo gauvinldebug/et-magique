@@ -51,3 +51,20 @@ exercices:
   - type: conc
     titre: La fonction
     texte: "```python\ndef ajouter_arete(g, a, b):\n    for s in (a, b):\n        if s not in g:\n            g[s] = []\n    if b not in g[a]:\n        g[a].append(b)\n    if a not in g[b]:\n        g[b].append(a)\n```"
+- titre: Le degré
+  difficulte: 3
+  type: bac
+  enonce: |
+    Écrire une fonction `degre(g, s)` qui renvoie le degré d'un sommet dans un graphe non orienté donné par un dictionnaire de listes d'adjacence. Vérifier que la somme des degrés est paire.
+  indice: Le degré est la longueur de la liste des voisins.
+  etapes:
+  - type: calcul
+    titre: Le code
+    texte: |-
+      ```python
+      def degre(g, s):
+          return len(g[s])
+      ```
+  - type: conc
+    titre: Propriété
+    texte: <mark>Chaque arête compte deux fois dans la somme des degrés, qui vaut donc le double du nombre d'arêtes.</mark>

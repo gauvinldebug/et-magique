@@ -70,3 +70,19 @@ exercices:
   - type: conc
     titre: Le calcul
     texte: <mark>f(2) = 6, puis f(6) = 18.</mark>
+- titre: Filtrer en fonctionnel
+  difficulte: 3
+  type: bac
+  enonce: |
+    Avec `filter` et une fonction anonyme, obtenir la liste des nombres pairs de `[3, 8, 5, 12, 7]`.
+  indice: '`lambda x: x % 2 == 0`.'
+  etapes:
+  - type: calcul
+    titre: Le code
+    texte: |-
+      ```python
+      pairs = list(filter(lambda x: x % 2 == 0, [3, 8, 5, 12, 7]))
+      ```
+  - type: conc
+    titre: Résultat
+    texte: <mark>`[8, 12]`, sans boucle ni variable modifiée.</mark>

@@ -54,3 +54,16 @@ exercices:
   - type: conc
     titre: La correction
     texte: <mark>Ramener chaque caractéristique entre 0 et 1</mark>, par exemple (valeur − min) / (max − min), avant de calculer les distances.
+- titre: Choisir k
+  difficulte: 3
+  type: bac
+  enonce: |
+    Avec k = 3, les trois plus proches voisins d'un point sont de classes A, A, B. Avec k = 5, ce sont A, A, B, B, B. Quelle classe prédire dans chaque cas ? Pourquoi choisit-on souvent k impair ?
+  indice: On prend la classe majoritaire.
+  etapes:
+  - type: calcul
+    titre: Prédictions
+    texte: 'k = 3 : A. k = 5 : B.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>A puis B : le résultat dépend de k ; un k impair évite les égalités entre deux classes.</mark>'

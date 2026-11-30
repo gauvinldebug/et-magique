@@ -61,3 +61,20 @@ exercices:
   - type: conc
     titre: La solution
     texte: <mark>Compter en centimes avec des entiers</mark> (10, 20…), qui sont exacts, et ne convertir en euros qu'à l'affichage.
+- titre: Comparer deux flottants
+  difficulte: 3
+  type: bac
+  enonce: |
+    Écrire une fonction `proches(a, b)` qui teste si deux flottants sont égaux à $10^{-9}$ près, et l'utiliser pour `0.1 + 0.2` et `0.3`.
+  indice: On compare la valeur absolue de la différence à une tolérance.
+  etapes:
+  - type: calcul
+    titre: Le code
+    texte: |-
+      ```python
+      def proches(a, b):
+          return abs(a - b) < 1e-9
+      ```
+  - type: conc
+    titre: Test
+    texte: <mark>`proches(0.1 + 0.2, 0.3)` renvoie `True`, alors que `0.1 + 0.2 == 0.3` renvoie `False`.</mark>

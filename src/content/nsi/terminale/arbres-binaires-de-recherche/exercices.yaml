@@ -54,3 +54,26 @@ exercices:
   - type: conc
     titre: Le coût
     texte: '<mark>Au plus la hauteur de l''arbre</mark> : environ $\log_2 n$ s''il est équilibré, $n$ s''il est filiforme.'
+- titre: Rechercher dans un ABR
+  difficulte: 3
+  type: bac
+  enonce: |
+    Écrire une fonction récursive `appartient(a, x)` pour un ABR représenté par des objets avec attributs `valeur`, `gauche`, `droit` (`None` pour l'arbre vide).
+  indice: Compare `x` à la racine pour choisir un seul sous-arbre.
+  etapes:
+  - type: calcul
+    titre: Le code
+    texte: |-
+      ```python
+      def appartient(a, x):
+          if a is None:
+              return False
+          if x == a.valeur:
+              return True
+          if x < a.valeur:
+              return appartient(a.gauche, x)
+          return appartient(a.droit, x)
+      ```
+  - type: conc
+    titre: Coût
+    texte: '<mark>Proportionnel à la hauteur de l''arbre : logarithmique s''il est équilibré.</mark>'

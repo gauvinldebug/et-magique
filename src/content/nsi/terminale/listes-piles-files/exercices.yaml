@@ -51,3 +51,26 @@ exercices:
   - type: conc
     titre: La fonction
     texte: "<mark>On obtient 1 puis 2 : c'est bien une file.</mark>\n\n```python\ndef defiler(entree, sortie):\n    if sortie == []:\n        while entree != []:\n            sortie.append(entree.pop())\n    return sortie.pop()\n```"
+- titre: Inverser une liste avec une pile
+  difficulte: 3
+  type: bac
+  enonce: |
+    Utiliser une pile (liste Python avec `append` et `pop`) pour renvoyer une chaîne à l'envers.
+  indice: Le dernier empilé est le premier dépilé.
+  etapes:
+  - type: calcul
+    titre: Le code
+    texte: |-
+      ```python
+      def inverse(s):
+          pile = []
+          for c in s:
+              pile.append(c)
+          r = ""
+          while pile:
+              r = r + pile.pop()
+          return r
+      ```
+  - type: conc
+    titre: Test
+    texte: <mark>`inverse("nsi")` renvoie `"isn"`.</mark>
