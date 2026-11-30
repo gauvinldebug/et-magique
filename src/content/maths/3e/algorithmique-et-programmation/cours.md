@@ -69,6 +69,21 @@ On peut créer son propre bloc, par exemple « carré (côté) », et l'utiliser
 
 On fait un **tableau de suivi** : une colonne par variable, une ligne par étape. On remplit au fur et à mesure, sans rien sauter.
 
+
+## Le hasard dans un script
+
+Scratch propose le bloc « nombre aléatoire entre 1 et 6 », qui renvoie un nombre entier choisi au hasard. Il permet de **simuler** une expérience aléatoire.
+
+<div class="etape o">
+
+1. Mettre la variable *six* à 0.
+2. Répéter 1 000 fois : si le nombre aléatoire entre 1 et 6 vaut 6, ajouter 1 à *six*.
+3. Dire *six* / 1 000.
+
+</div>
+
+Le lutin affiche une fréquence proche de $\frac{1}{6} \approx 0{,}167$. Plus on augmente le nombre de lancers, plus la fréquence se rapproche de la probabilité. En quelques secondes, l'ordinateur fait ce qu'il faudrait des heures pour faire à la main.
+
 ## Exemple guidé
 
 Script : mettre n à 1 ; mettre s à 0 ; répéter 4 fois [ajouter n à s ; ajouter 2 à n] ; dire s.

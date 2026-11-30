@@ -86,6 +86,17 @@ Diluer une solution, c'est lui ajouter de l'eau. Les ions sont plus dispersés.
 
 Les produits très acides ou très basiques sont **corrosifs** : lunettes, gants et blouse. Pour diluer un acide concentré, on verse toujours **l'acide dans l'eau**, jamais l'inverse, pour éviter les projections.
 
+
+## Exemple guidé
+
+On dispose d'une solution d'acide chlorhydrique de pH 2. On en prélève 10 mL que l'on verse dans 90 mL d'eau.
+
+1. **Le sens du mélange** : on verse l'acide dans l'eau, pas l'inverse, pour éviter les projections.
+2. **La solution est diluée** : les ions $\mathrm{H^+}$ sont dix fois plus dispersés dans 100 mL au lieu de 10 mL.
+3. **Le pH augmente** : la solution est moins acide. On mesure un pH d'environ 3.
+4. **La limite** : même en ajoutant beaucoup d'eau, le pH se rapproche de 7 sans jamais le dépasser. Une solution acide diluée reste acide.
+5. **Le test des ions** : quelques gouttes de nitrate d'argent donnent un précipité blanc, preuve que les ions chlorure $\mathrm{Cl^-}$ sont toujours présents.
+
 ## Les pièges
 
 - **Perdre** des électrons donne un ion **positif**.

@@ -67,6 +67,22 @@ Pendant un palier, on chauffe toujours, mais la température ne monte pas : l'é
 - La **masse** se conserve : 100 g de glace donnent 100 g d'eau liquide.
 - Le **volume** change : l'eau est une exception, elle **augmente** de volume en gelant (environ 10 %). C'est pour cela que la bouteille éclate au congélateur, et que les glaçons flottent.
 
+
+## Le cycle de l'eau
+
+Sur Terre, l'eau ne cesse de changer d'état et de se déplacer.
+
+<div class="etape o">
+
+- **Évaporation** : chauffée par le Soleil, l'eau des océans, des lacs et des sols devient vapeur, invisible.
+- **Condensation** : en altitude, l'air est froid ; la vapeur se transforme en minuscules gouttelettes qui forment les **nuages**.
+- **Précipitations** : les gouttelettes grossissent et tombent en pluie, ou en neige quand il fait très froid (solidification).
+- **Ruissellement et infiltration** : l'eau rejoint les rivières, les nappes souterraines, puis la mer.
+
+</div>
+
+La même eau circule ainsi depuis des milliards d'années : celle que tu bois a peut-être été un jour un flocon de neige ou la mer d'une autre époque. Un nuage n'est pas de la vapeur, mais de l'eau **liquide** en gouttelettes : la vapeur, elle, ne se voit pas.
+
 ## Exemple guidé
 
 On chauffe des glaçons sortis du congélateur (−10 °C) et on relève la température chaque minute.

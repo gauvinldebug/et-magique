@@ -70,6 +70,22 @@ Attention : à la 3e personne du singulier (*he, she, it*), *have* devient **has
 
 On peut aussi utiliser **have** seul, comme un verbe ordinaire, surtout en anglais américain : *I have a dog. Do you have a dog? I don't have a dog.*
 
+
+## Les formes courtes
+
+À l'oral et dans les messages, on utilise presque toujours les **formes contractées**.
+
+| Forme pleine | Forme courte |
+|---|---|
+| I am | I'm |
+| you are | you're |
+| he is | he's |
+| it is not | it isn't / it's not |
+| I have got | I've got |
+| she has got | she's got |
+
+Attention : **he's** peut vouloir dire *he is* ou *he has* (devant *got*). *He's tall* = he is tall. *He's got a dog* = he has got a dog. C'est la suite de la phrase qui permet de trancher.
+
 ## Exemple guidé
 
 Pour te présenter : *Hi! I'm Tom. I'm eleven and I'm from Lyon. I've got a brother and a cat. My cat's name is Pixel. It's black and white.*

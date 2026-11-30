@@ -66,6 +66,17 @@ Sans loups, les wapitis (de grands cerfs) se sont multipliés à Yellowstone. Il
 
 **Ce que montre ce document** : dans un réseau alimentaire, tout est lié. Un prédateur agit non seulement sur ses proies, mais aussi, indirectement, sur ce que mangent ses proies. Les scientifiques discutent encore de l'ampleur exacte de cet effet, mais le principe est solide.
 
+
+## Exemple guidé
+
+Dans une forêt : le chêne produit des glands ; les glands sont mangés par l'écureuil et le mulot ; le mulot est mangé par la chouette et le renard ; les feuilles mortes sont décomposées par les vers de terre et les champignons.
+
+1. **Le producteur** : le chêne, qui fabrique sa propre matière grâce à la lumière.
+2. **Une chaîne alimentaire** : chêne → mulot → chouette. La flèche signifie « est mangé par ».
+3. **Le réseau** : plusieurs chaînes se croisent, car le mulot est mangé par deux prédateurs.
+4. **Les décomposeurs** : vers de terre et champignons transforment les feuilles mortes en sels minéraux, que le chêne absorbe par ses racines.
+5. **Conclusion** : la matière circule en boucle dans l'écosystème.
+
 ## Retour au problème
 
 Chaîne : saule → wapiti → loup. <mark>En limitant les wapitis, le loup protège les jeunes arbres</mark> qu'ils mangeaient. Ajouter ou retirer un maillon change tout l'écosystème.

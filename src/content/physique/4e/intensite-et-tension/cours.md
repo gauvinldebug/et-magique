@@ -68,6 +68,21 @@ Les dipôles sont dans des branches différentes, reliées en deux points, les *
 
 Si un dipôle grille, les autres branches fonctionnent encore. C'est le montage des installations électriques des maisons.
 
+
+## Les valeurs nominales
+
+Sur le culot d'une lampe, on lit par exemple **6 V ; 0,1 A**. Ce sont ses **valeurs nominales** : la tension et l'intensité pour lesquelles elle fonctionne normalement.
+
+<div class="etape o">
+
+- **Sous-tension** : branchée sous 3 V, la lampe brille faiblement, ou pas du tout.
+- **Fonctionnement normal** : sous 6 V, elle brille correctement.
+- **Surtension** : sous 12 V, elle brille très fort, chauffe et finit par griller.
+
+</div>
+
+Pour choisir une pile, on regarde donc la tension nominale des appareils. Deux lampes de 6 V branchées **en série** sur une pile de 6 V se partagent la tension : chacune reçoit environ 3 V et brille faiblement. Branchées **en dérivation**, chacune reçoit les 6 V et brille normalement.
+
 ## Exemple guidé
 
 Deux lampes identiques sont branchées sur une pile de 6 V. On mesure l'intensité.

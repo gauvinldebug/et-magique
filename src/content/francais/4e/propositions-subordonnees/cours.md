@@ -74,6 +74,17 @@ Regarde le mot placé avant. S'il y a un **nom** que « que » reprend, c'est un
 
 **Ce que montre ce document** : deux verbes conjugués, « blanchit » et « partirai », donc deux propositions. « Je partirai » est la principale. « Où blanchit la campagne » est une subordonnée **relative** : elle commence par le pronom relatif « où » et complète le nom « heure ». On note aussi l'inversion du sujet (« blanchit la campagne ») : elle donne au vers sa musique.
 
+
+## La ponctuation des subordonnées
+
+La place de la virgule change parfois le sens.
+
+- **La relative déterminative** n'a pas de virgule : elle est indispensable pour savoir de qui l'on parle. *Les élèves qui ont fini peuvent sortir.* Seuls ceux qui ont fini sortent.
+- **La relative explicative** est entre virgules : on peut la supprimer. *Les élèves, qui ont fini, peuvent sortir.* Tous ont fini, et tous sortent.
+- **La circonstancielle placée en tête** de phrase est suivie d'une virgule : *Quand la cloche sonne, les élèves sortent.*
+
+À l'écrit, relis tes phrases longues et demande-toi si la subordonnée est indispensable ou si elle ajoute seulement une précision.
+
 ## Exemple guidé
 
 Analyse : « Quand la nuit tomba, l'homme que j'avais suivi entra dans une maison. »

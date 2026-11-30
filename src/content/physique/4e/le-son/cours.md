@@ -72,6 +72,20 @@ Le niveau sonore se mesure avec un **sonomètre**, en **décibels** (dB).
 
 Au-delà de 85 dB, l'oreille peut être abîmée **pour toujours** : acouphènes (sifflements), perte d'audition. Pour se protéger : s'éloigner des enceintes, faire des pauses, porter des bouchons d'oreilles, baisser le volume du casque.
 
+
+## Ce que l'oreille n'entend pas
+
+L'oreille humaine perçoit les sons dont la fréquence est comprise entre environ **20 Hz** et **20 000 Hz**.
+
+<div class="etape o">
+
+- En dessous de 20 Hz : les **infrasons**. Les éléphants les utilisent pour communiquer à plusieurs kilomètres ; les séismes et les volcans en produisent.
+- Au-dessus de 20 000 Hz : les **ultrasons**. Les chauves-souris et les dauphins s'en servent pour se repérer (écholocation) ; les médecins les utilisent pour les échographies.
+
+</div>
+
+Avec l'âge, l'oreille perd peu à peu les sons aigus : un adulte de 50 ans n'entend souvent plus au-delà de 12 000 Hz. C'est aussi pourquoi une exposition trop forte au bruit, qui abîme les cellules de l'oreille interne, doit être évitée dès le plus jeune âge.
+
 ## Exemple guidé
 
 Pendant un orage, tu vois l'éclair et tu entends le tonnerre 6 secondes plus tard. À quelle distance est l'orage ?

@@ -76,6 +76,18 @@ Dans une subordonnée de temps ou de condition qui parle du futur, l'anglais met
 *If it **rains**, we'll stay at home.*
 *As soon as she **gets** her results, she'll tell us.*
 
+
+## Exprimer l'intention avec d'autres verbes
+
+Pour parler de ses projets, on peut aussi utiliser des verbes suivis de **to + base verbale** :
+
+- *I **want to** become a vet.* : je veux devenir vétérinaire.
+- *I **would like to** visit London.* : j'aimerais visiter Londres.
+- *I **hope to** pass my exam.* : j'espère réussir mon examen.
+- *I **plan to** travel next summer.* : je prévois de voyager l'été prochain.
+
+Ces verbes sont utiles à l'écrit pour varier : dans une lettre sur tes projets d'avenir, alterne *will*, *be going to* et ces tournures plutôt que de répéter la même structure.
+
 ## Exemple guidé
 
 *This summer, I'm going to work in my uncle's café. I'm starting on July 1st. I think it will be hard but I'm sure I'll learn a lot. When I get my first salary, I'll buy a new bike.*
