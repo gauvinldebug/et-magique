@@ -23,3 +23,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le sol tassé perd sa fertilité.</mark>
+- titre: Lire un profil
+  difficulte: 2
+  type: application
+  enonce: |
+    Sur un profil, on observe de haut en bas : une couche de feuilles, une couche sombre pleine de racines, une couche orangée compacte, des cailloux de calcaire. Nomme les horizons.
+  indice: O, A, B, C.
+  etapes:
+  - type: methode
+    titre: Réponse
+    texte: 'Feuilles : O. Couche sombre : A. Couche orangée : B. Cailloux de calcaire : C, roche-mère altérée.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>O, A, B, C.</mark>
+- titre: Le test du boudin
+  difficulte: 2
+  type: application
+  enonce: |
+    Un élève roule de la terre humide : elle forme un boudin fin et souple qui ne se casse pas. Que peut-on dire de sa texture et de son comportement face à l'eau ?
+  indice: Argile.
+  etapes:
+  - type: methode
+    titre: Texture
+    texte: Le sol est riche en argile.
+  - type: methode
+    titre: Comportement
+    texte: Il retient bien l'eau, mais peut devenir collant et se tasser.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un sol argileux, qui retient l'eau.</mark>
+- titre: 4 pour 1000
+  difficulte: 3
+  type: application
+  enonce: |
+    Explique l'idée de l'initiative « 4 pour 1000 » et donne deux pratiques qui vont dans son sens.
+  indice: Carbone du sol.
+  etapes:
+  - type: methode
+    titre: Idée
+    texte: Augmenter chaque année d'environ 0,4 % le stock de carbone des sols pour compenser une partie des émissions de CO₂.
+  - type: methode
+    titre: Pratiques
+    texte: Couverts végétaux, apports de compost, haies, prairies.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Stocker plus de carbone dans les sols grâce à la matière organique.</mark>

@@ -54,6 +54,22 @@ Entorses, tendinites, fractures de fatigue : beaucoup de blessures viennent d'un
 
 Le dopage met la santé en danger (troubles cardiaques, hormonaux) et triche avec l'équité. L'Agence mondiale antidopage publie chaque année la liste des produits interdits. D'autres conduites sont risquées : régimes extrêmes, compléments non contrôlés, pratique malgré une blessure.
 
+## 5. Mesurer son activité et sa condition
+
+Quelques outils permettent à chacun de faire le point :
+
+- l'**IMC** (indice de masse corporelle) : masse en kg divisée par la taille en mètres au carré. Chez l'adulte, un IMC entre 18,5 et 25 correspond à une corpulence normale. Chez les jeunes, on utilise des courbes selon l'âge et le sexe. L'IMC ne distingue pas le muscle de la graisse : un sportif très musclé peut avoir un IMC élevé ;
+- le **nombre de pas** quotidiens, mesuré par un téléphone ou un podomètre ;
+- les **tests de condition physique** : souplesse, endurance (test navette), force (gainage).
+
+Ces mesures servent à se fixer des objectifs, pas à juger les personnes.
+
+## 6. Le sport sur ordonnance
+
+Depuis 2016, en France, un médecin peut **prescrire une activité physique adaptée** (APA) à des patients atteints de maladies chroniques (diabète, maladies cardiaques, cancers). Elle est encadrée par des professionnels formés, comme des enseignants en APA. Des études montrent qu'elle réduit la fatigue, améliore la qualité de vie et diminue certains risques de récidive.
+
+C'est la reconnaissance officielle que l'activité physique n'est pas seulement un loisir, mais un véritable outil de soin.
+
 ## Exemple guidé
 
 Un lycéen fait deux heures de basket par semaine, mais reste assis neuf heures par jour. Est-il actif ? Sédentaire ?

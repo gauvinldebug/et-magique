@@ -53,6 +53,26 @@ La ville nouvelle manque de femmes. Romulus organise des jeux, invite les Sabins
 
 Énée apporte la *pietas* et une origine prestigieuse ; Romulus apporte la force guerrière, mais aussi la violence d'un fratricide. Rome se voit à la fois pieuse et conquérante.
 
+## 5. Les rois de Rome et l'histoire légendaire
+
+Après Romulus, la tradition compte **sept rois** :
+
+1. Romulus, le fondateur guerrier ;
+2. Numa Pompilius, roi pacifique qui organise la religion ;
+3. Tullus Hostilius, roi guerrier (le combat des Horaces et des Curiaces) ;
+4. Ancus Marcius, qui fonde le port d'Ostie ;
+5. Tarquin l'Ancien, roi d'origine étrusque, grand bâtisseur ;
+6. Servius Tullius, qui organise les citoyens selon leur fortune ;
+7. Tarquin le Superbe, roi tyrannique.
+
+Selon Tite-Live, le fils de Tarquin le Superbe viole Lucrèce, une femme vertueuse, qui se donne la mort. Brutus soulève le peuple, chasse les rois et fonde la **République** en 509 av. J.-C. Le mot *rex* (roi) devient odieux aux Romains pour des siècles.
+
+## 6. Mythe et histoire
+
+Les historiens d'aujourd'hui confrontent ces récits à l'**archéologie**. On a retrouvé sur le Palatin des traces de cabanes du VIIIe siècle av. J.-C., ce qui correspond à peu près à la date traditionnelle. On sait aussi que Rome a été dominée par des rois étrusques au VIe siècle.
+
+Mais les récits de Tite-Live, écrits sept siècles plus tard, servent d'abord à donner des **exemples moraux** (*exempla*) : le courage, la fidélité, la vertu des ancêtres. Les mythes disent moins ce qui s'est passé que ce que les Romains voulaient être.
+
 ## Exemple guidé
 
 Pourquoi Virgile insiste-t-il sur Énée portant son père ?

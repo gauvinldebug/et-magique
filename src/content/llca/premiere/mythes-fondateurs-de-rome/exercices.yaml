@@ -23,3 +23,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le poème donne une origine divine à son pouvoir.</mark>
+- titre: Des rois à la République
+  difficulte: 2
+  type: application
+  enonce: |
+    Raconte en trois phrases comment, selon la tradition, Rome passe de la royauté à la République.
+  indice: Lucrèce, Brutus, 509.
+  etapes:
+  - type: methode
+    titre: Récit
+    texte: Le fils de Tarquin le Superbe outrage Lucrèce, qui se tue. Brutus soulève le peuple et chasse les rois. La République est fondée en 509 av. J.-C.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un crime du roi entraîne la chute de la royauté.</mark>
+- titre: Mythe et archéologie
+  difficulte: 3
+  type: application
+  enonce: |
+    Que confirme et que ne confirme pas l'archéologie des récits de fondation de Rome ?
+  indice: Cabanes du Palatin.
+  etapes:
+  - type: methode
+    titre: Confirmé
+    texte: Un habitat sur le Palatin vers le VIIIe siècle av. J.-C. ; une période de domination étrusque.
+  - type: methode
+    titre: Non confirmé
+    texte: 'L''existence de Romulus, de la louve ou d''Énée : ce sont des récits légendaires.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'archéologie confirme la date approximative, pas les héros.</mark>
+- titre: Exemplum
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi Tite-Live raconte-t-il l'histoire de Lucrèce ?
+  indice: Exemple moral.
+  etapes:
+  - type: methode
+    titre: But
+    texte: Donner un exemple de vertu et montrer la tyrannie des rois, pour justifier la République.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un exemplum moral et politique.</mark>

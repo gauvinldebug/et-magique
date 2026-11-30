@@ -52,6 +52,26 @@ On traduit d'abord littéralement, puis on rend un français correct et naturel.
 
 On situe le texte (auteur, œuvre, époque, genre), on dégage son idée principale, puis on analyse quelques procédés : place des mots (le latin met en valeur en début ou fin de phrase), répétitions, images. On relie enfin le texte à un thème ou à sa postérité.
 
+## 5. Le dictionnaire et les énoncés
+
+Le dictionnaire latin-français donne pour chaque mot un **énoncé** qui permet de le décliner ou de le conjuguer :
+
+- pour un **nom** : nominatif, génitif et genre. *Rosa, ae, f.* (1re déclinaison, féminin) ; *dominus, i, m.* (2e) ; *rex, regis, m.* (3e, radical *reg-*) ;
+- pour un **adjectif** : les formes du masculin, du féminin et du neutre. *Bonus, a, um* ; *fortis, e* ;
+- pour un **verbe** : les temps primitifs. *Amo, as, are, avi, atum* : présent, 2e personne, infinitif, parfait, supin.
+
+Pour trouver un mot dans le dictionnaire, il faut donc retrouver sa forme de base : *regis* se cherche à *rex* ; *ceperunt* à *capio*. C'est l'étape la plus difficile au début, d'où l'intérêt de bien connaître les déclinaisons et les radicaux.
+
+## 6. Un exemple de commentaire
+
+Texte : *Veni, vidi, vici* (« Je suis venu, j'ai vu, j'ai vaincu »), message de César au Sénat après une victoire éclair en 47 av. J.-C.
+
+- **Forme** : trois verbes au parfait, sans liaison (asyndète), de même longueur et de même sonorité initiale (allitération en *v*).
+- **Effet** : la rapidité de la phrase imite la rapidité de la victoire.
+- **Sens** : César se présente comme un chef d'une efficacité exceptionnelle ; la formule sert sa propagande.
+
+Le commentaire part toujours d'une observation précise de la langue latine.
+
 ## Exemple guidé
 
 Traduire *Lupa pueros invenit.*

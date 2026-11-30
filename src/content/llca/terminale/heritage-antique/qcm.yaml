@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Sous l'Occupation.
   revoir: cours
+- question: 'Le calendrier julien a été établi par :'
+  choix:
+  - Grégoire XIII
+  - Romulus
+  - Jules César
+  - Auguste
+  bonne: 2
+  explication: En 46 av. J.-C.
+  revoir: cours
+- question: '*De facto* signifie :'
+  choix:
+  - dans le verre
+  - de fait
+  - de droit
+  - après la mort
+  bonne: 1
+  explication: Opposé à de jure.
+  revoir: cours

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Fin avec force.
   revoir: cours
+- question: 'L''*Institution oratoire* est de :'
+  choix:
+  - Quintilien
+  - Cicéron
+  - Tacite
+  - César
+  bonne: 0
+  explication: Un traité de formation de l'orateur.
+  revoir: cours
+- question: 'Une controverse, chez le rhéteur, est :'
+  choix:
+  - un conseil à un personnage historique
+  - un poème
+  - une prière
+  - un plaidoyer dans un procès fictif
+  bonne: 3
+  explication: Exercice judiciaire.
+  revoir: cours

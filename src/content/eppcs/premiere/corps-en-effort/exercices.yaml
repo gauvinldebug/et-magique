@@ -23,3 +23,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Environ 204 bpm, ordre de grandeur.</mark>
+- titre: Courir à un pourcentage de VMA
+  difficulte: 2
+  type: methode
+  enonce: |
+    Un élève a une VMA de 14 km/h. À quelle vitesse doit-il courir pour une séance d'endurance à 65 % de sa VMA ? Et pour du fractionné à 95 % ?
+  indice: Pourcentage de la VMA.
+  etapes:
+  - type: calcul
+    titre: Endurance
+    texte: 14 × 0,65 ≈ 9,1 km/h.
+  - type: calcul
+    titre: Fractionné
+    texte: 14 × 0,95 ≈ 13,3 km/h.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 9 km/h en endurance, 13,3 km/h en fractionné.</mark>
+- titre: Fibres lentes ou rapides ?
+  difficulte: 2
+  type: application
+  enonce: |
+    Quel type de fibres domine chez un sprinteur et chez un cycliste de longue distance ? Justifie.
+  indice: Puissance ou endurance.
+  etapes:
+  - type: methode
+    titre: Sprinteur
+    texte: 'Fibres rapides : contraction puissante et brève.'
+  - type: methode
+    titre: Cycliste
+    texte: 'Fibres lentes : résistance à la fatigue, filière aérobie.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rapides pour le sprint, lentes pour l'endurance.</mark>
+- titre: Une seule filière ?
+  difficulte: 3
+  type: piege
+  enonce: |
+    « Pendant un match de football, seule la filière aérobie travaille. » Corrige.
+  indice: Chevauchement des filières.
+  etapes:
+  - type: methode
+    titre: Correction
+    texte: Le jeu alterne marche, course modérée (aérobie), sprints et sauts (alactique) et enchaînements intenses (lactique).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les trois filières se combinent selon les phases du match.</mark>

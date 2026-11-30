@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Gestion active.
   revoir: cours
+- question: 'La richesse spécifique d''un milieu est :'
+  choix:
+  - le nombre d'espèces présentes
+  - le nombre total d'individus
+  - la masse des végétaux
+  - la surface cultivée
+  bonne: 0
+  explication: L'abondance compte les individus.
+  revoir: cours
+- question: 'Le frelon asiatique est un exemple :'
+  choix:
+  - d'auxiliaire des cultures
+  - d'espèce pionnière
+  - de décomposeur
+  - d'espèce exotique envahissante
+  bonne: 3
+  explication: Il menace notamment les abeilles.
+  revoir: cours

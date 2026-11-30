@@ -23,3 +23,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Même sens ; le premier mot est mis en relief.</mark>
+- titre: Chercher dans le dictionnaire
+  difficulte: 2
+  type: application
+  enonce: |
+    Sous quelle forme chercher dans le dictionnaire : *regis*, *militibus*, *ceperunt* ?
+  indice: Forme de base.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: 'Regis : rex. Militibus : miles. Ceperunt : capio.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rex, miles, capio.</mark>
+- titre: Veni, vidi, vici
+  difficulte: 2
+  type: methode
+  enonce: |
+    Analyse la forme de *Veni, vidi, vici* et son effet.
+  indice: Asyndète, allitération.
+  etapes:
+  - type: methode
+    titre: Forme
+    texte: Trois parfaits brefs, juxtaposés sans liaison, avec la même initiale v.
+  - type: methode
+    titre: Effet
+    texte: Le rythme rapide imite la rapidité de la victoire.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une formule de propagande qui fait entendre la vitesse de César.</mark>
+- titre: Lire un énoncé
+  difficulte: 1
+  type: application
+  enonce: |
+    Que nous apprend l'énoncé *miles, militis, m.* ?
+  indice: Nominatif, génitif, genre.
+  etapes:
+  - type: methode
+    titre: Lecture
+    texte: Nominatif miles ; génitif militis, donc 3e déclinaison, radical milit- ; masculin.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un nom masculin de la 3e déclinaison, radical milit-.</mark>

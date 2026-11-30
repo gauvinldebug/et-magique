@@ -23,3 +23,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>On réduit les besoins en engrais azoté.</mark>
+- titre: Bilan azoté
+  difficulte: 2
+  type: methode
+  enonce: |
+    Une parcelle reçoit 160 kg d'azote par hectare (engrais) ; la récolte de blé en exporte 140 kg par hectare. Calcule le bilan azoté et interprète.
+  indice: Apports − exportations.
+  etapes:
+  - type: calcul
+    titre: Bilan
+    texte: 160 − 140 = +20 kg d'azote par hectare.
+  - type: methode
+    titre: Interprétation
+    texte: L'excédent risque d'être lessivé vers les nappes sous forme de nitrates.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Excédent de 20 kg/ha : un risque de pollution à surveiller.</mark>'
+- titre: Polyculture-élevage
+  difficulte: 2
+  type: application
+  enonce: |
+    Explique comment une exploitation de polyculture-élevage réduit sa dépendance aux engrais.
+  indice: Fumier.
+  etapes:
+  - type: methode
+    titre: Mécanisme
+    texte: Les animaux mangent les cultures et l'herbe ; leur fumier est épandu sur les champs et rend une partie des éléments minéraux.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le fumier recycle sur place une partie de la matière exportée.</mark>
+- titre: Un rendement élevé
+  difficulte: 3
+  type: piege
+  enonce: |
+    « Ce champ a le meilleur rendement de la région, c'est donc le système le plus durable. » Discute.
+  indice: Intrants, énergie.
+  etapes:
+  - type: methode
+    titre: Limite
+    texte: Le rendement ne dit rien des intrants consommés, de l'énergie dépensée ni des pollutions.
+  - type: methode
+    titre: Complément
+    texte: Il faut le comparer au bilan azoté et à l'efficacité énergétique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un fort rendement peut cacher une forte dépendance aux intrants.</mark>

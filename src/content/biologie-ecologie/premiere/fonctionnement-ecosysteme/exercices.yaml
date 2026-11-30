@@ -23,3 +23,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Environ 100 unités.</mark>
+- titre: Nommer la relation
+  difficulte: 2
+  type: application
+  enonce: |
+    Nomme la relation : le gui sur un pommier ; le renard et le lapin ; l'abeille et le pommier ; deux chênes voisins.
+  indice: Six types de relations.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: 'Gui-pommier : parasitisme. Renard-lapin : prédation. Abeille-pommier : mutualisme. Deux chênes : compétition pour la lumière.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Parasitisme, prédation, mutualisme, compétition.</mark>
+- titre: Après l'abandon d'un champ
+  difficulte: 2
+  type: application
+  enonce: |
+    Décris l'évolution d'un champ abandonné pendant cinquante ans.
+  indice: Succession écologique.
+  etapes:
+  - type: methode
+    titre: Étapes
+    texte: Herbes pionnières, puis ronces et arbustes, puis arbres à croissance rapide (bouleau, frêne), puis forêt plus stable (chêne).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une succession écologique vers la forêt.</mark>
+- titre: Énergie disponible
+  difficulte: 3
+  type: methode
+  enonce: |
+    Les végétaux d'une prairie fixent 10 000 kJ. En appliquant la règle des 10 %, combien d'énergie atteint le carnivore secondaire (3e maillon après les végétaux) ?
+  indice: Trois transferts.
+  etapes:
+  - type: calcul
+    titre: Herbivores
+    texte: 10 % de 10 000 = 1 000 kJ.
+  - type: calcul
+    titre: Carnivores primaires
+    texte: 100 kJ.
+  - type: calcul
+    titre: Carnivores secondaires
+    texte: 10 kJ.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Environ 10 kJ : c''est pourquoi les grands prédateurs sont rares.</mark>'

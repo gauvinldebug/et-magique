@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Fixation de l'azote de l'air.
   revoir: cours
+- question: 'Le bilan azoté compare :'
+  choix:
+  - l'azote apporté et l'azote exporté
+  - le rendement et le prix
+  - l'eau et le soleil
+  - les engrais et les pesticides
+  bonne: 0
+  explication: Un excédent signale un risque de fuite de nitrates.
+  revoir: cours
+- question: 'La polyculture-élevage permet surtout :'
+  choix:
+  - de supprimer toute récolte
+  - d'augmenter les pesticides
+  - de cultiver une seule espèce
+  - de recycler la matière grâce au fumier
+  bonne: 3
+  explication: Elle boucle en partie les cycles.
+  revoir: cours

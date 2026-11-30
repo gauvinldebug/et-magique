@@ -23,3 +23,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le mythe est relu à la lumière du présent.</mark>
+- titre: Nom d'espèce
+  difficulte: 2
+  type: application
+  enonce: |
+    Explique le nom *Homo sapiens* et l'intérêt d'un nom latin pour les espèces.
+  indice: Linné.
+  etapes:
+  - type: methode
+    titre: Sens
+    texte: 'Homo : l''homme (genre) ; sapiens : sage, qui sait (espèce).'
+  - type: methode
+    titre: Intérêt
+    texte: Le même nom est compris par les scientifiques de toutes les langues.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'homme qui sait ; un nom universel.</mark>
+- titre: Devise de Paris
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduis et commente la devise *Fluctuat nec mergitur*.
+  indice: Fluctuo, mergo.
+  etapes:
+  - type: methode
+    titre: Traduction
+    texte: Il est battu par les flots mais ne sombre pas.
+  - type: methode
+    titre: Sens
+    texte: 'Image du navire, symbole de Paris (lié à la corporation des marchands de l''eau) : la ville résiste aux épreuves.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une devise de résistance face aux crises.</mark>
+- titre: Juillet et août
+  difficulte: 1
+  type: application
+  enonce: |
+    D'où viennent les noms des mois de juillet et d'août ?
+  indice: Deux personnages.
+  etapes:
+  - type: methode
+    titre: Réponse
+    texte: Juillet honore Jules César ; août honore Auguste, le premier empereur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Jules César et Auguste.</mark>

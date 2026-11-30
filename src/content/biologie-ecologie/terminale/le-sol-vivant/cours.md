@@ -55,6 +55,27 @@ La **texture** dépend des particules : le sable laisse passer l'eau, l'argile l
 
 La fertilité vient des minéraux disponibles, de l'humus qui les retient, et de l'activité biologique. Le tassement par les engins, l'érosion sur sol nu et la baisse de matière organique dégradent le sol. Les couverts végétaux et les apports organiques le protègent.
 
+## 5. Observer un sol : le profil et les tests simples
+
+Sur le terrain, on creuse une **fosse pédologique** pour observer le **profil** du sol. On distingue en général :
+
+- l'horizon **O** : la litière, feuilles et débris en décomposition ;
+- l'horizon **A** : sombre, riche en humus et en êtres vivants ;
+- l'horizon **B** : plus clair, où s'accumulent argiles et oxydes de fer ;
+- l'horizon **C** : la roche-mère altérée.
+
+Quelques tests simples complètent l'observation :
+
+- le **test du boudin** : on humidifie la terre et on la roule entre les mains ; un boudin fin et solide indique beaucoup d'argile, une terre qui s'effrite indique du sable ;
+- le **test à l'acide** : quelques gouttes d'acide chlorhydrique dilué font mousser un sol calcaire ;
+- le **test de la bêche** : on prélève un bloc de terre pour observer les grumeaux, les racines, les galeries de vers.
+
+## 6. Le sol et le climat
+
+Le sol stocke plus de carbone que l'atmosphère et la végétation réunies. La matière organique (humus) en est la principale réserve. Augmenter un peu la teneur en carbone des sols agricoles permettrait de compenser une partie des émissions de CO₂ : c'est l'idée de l'initiative internationale « 4 pour 1000 », lancée par la France en 2015.
+
+Les prairies, les haies, les couverts végétaux et l'apport de matière organique augmentent ce stockage ; le labour profond et les sols laissés nus le réduisent.
+
 ## Exemple guidé
 
 Pourquoi un sol riche en vers de terre s'égoutte-t-il mieux après la pluie ?

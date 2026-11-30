@@ -55,6 +55,26 @@ Pendant l'effort, la **fréquence cardiaque** et la **fréquence respiratoire** 
 
 Après l'effort, le cœur ralentit progressivement. Plus on est entraîné, plus il revient vite au repos. Le sommeil, l'hydratation et l'alimentation permettent de reconstituer les réserves.
 
+## 5. Les fibres musculaires
+
+Les muscles sont composés de deux grands types de fibres :
+
+- les **fibres lentes** (type I) : rouges, riches en vaisseaux sanguins et en mitochondries, elles utilisent surtout la filière aérobie. Elles se fatiguent peu et dominent chez les marathoniens ;
+- les **fibres rapides** (type II) : plus claires, puissantes, elles se contractent vite mais se fatiguent rapidement. Elles dominent chez les sprinteurs et les sauteurs.
+
+La proportion de chaque type dépend en partie de la génétique, mais l'entraînement peut améliorer leurs capacités.
+
+## 6. Mesurer l'effort
+
+Plusieurs outils permettent de suivre l'intensité d'un effort :
+
+- la **fréquence cardiaque**, mesurée au poignet ou avec une ceinture ;
+- la **VMA** (vitesse maximale aérobie) : la vitesse de course à partir de laquelle la consommation d'oxygène est maximale. On l'estime par un test progressif, comme le test navette. On s'entraîne ensuite à un pourcentage de sa VMA : 60 à 70 % pour l'endurance, 90 à 100 % pour le fractionné ;
+- la **VO₂max** : le volume maximal d'oxygène que l'organisme peut consommer par minute ;
+- l'**échelle de perception de l'effort** : l'élève note de 1 à 10 la difficulté ressentie.
+
+Ces mesures permettent d'adapter l'entraînement à chacun, plutôt que d'imposer la même vitesse à tous.
+
 ## Exemple guidé
 
 Quelle filière domine dans un 1 500 mètres couru en 5 minutes ?
