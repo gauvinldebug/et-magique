@@ -65,6 +65,29 @@ Dès 1550, à **Valladolid**, le moine **Bartolomé de Las Casas** dénonce les 
 
 **Ce que montre ce document** : Léonard s'inspire de l'architecte romain Vitruve (Antiquité). Il place le corps humain au centre et cherche ses proportions idéales par l'observation et la géométrie. C'est l'esprit humaniste : l'homme comme mesure du monde.
 
+
+## Un monde atlantique se met en place
+
+Les grandes découvertes déplacent le centre de gravité de l'économie européenne de la Méditerranée vers l'Atlantique.
+
+<div class="etape o">
+
+- **Séville** reçoit le monopole du commerce avec l'Amérique espagnole : la Casa de Contratación, créée en 1503, contrôle navires et marchandises.
+- **L'argent d'Amérique**, extrait notamment à **Potosí** (dans l'actuelle Bolivie) à partir de 1545, afflue en Europe et finance les guerres des Habsbourg.
+- **Lisbonne** devient la capitale du commerce des épices venues par la route du cap de Bonne-Espérance ; **Anvers** sert de grand marché de redistribution en Europe du Nord.
+- **L'échange colombien** transforme les deux continents : maïs, pomme de terre, tomate, cacao et tabac arrivent en Europe ; chevaux, bœufs, blé et canne à sucre partent vers l'Amérique.
+
+</div>
+
+## Exemple guidé
+
+**Analyse de document** : un extrait de la *Très brève relation de la destruction des Indes* de Las Casas (1552), qui décrit les massacres et les travaux forcés imposés aux Amérindiens.
+
+1. **Présenter** : auteur (un dominicain espagnol qui a vécu aux Antilles), date, nature (un récit destiné au roi d'Espagne), contexte (la conquête).
+2. **Relever les informations** : violences des conquistadors, épuisement au travail dans les mines et les plantations, effondrement de la population.
+3. **Expliquer avec ses connaissances** : la chute démographique est aussi due aux maladies venues d'Europe, contre lesquelles les Amérindiens n'avaient aucune défense.
+4. **Prendre du recul** : Las Casas dénonce pour obtenir des réformes ; il exagère peut-être certains chiffres, mais son témoignage révèle un vrai débat, tranché en partie à Valladolid.
+
 ## Les pièges
 
 - Colomb n'a pas « découvert » l'Amérique pour ses habitants, qui y vivaient depuis des millénaires. On dit plutôt qu'il y est **arrivé**.

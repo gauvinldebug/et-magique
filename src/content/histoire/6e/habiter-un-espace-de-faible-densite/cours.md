@@ -59,6 +59,31 @@ Habiter un espace de faible densité, c'est vivre **loin** : loin des voisins, d
 - **Internet** et le **télétravail** permettent à certains de vivre à la campagne tout en travaillant pour une entreprise en ville.
 - **Les nouveaux habitants** : des citadins viennent s'installer pour une vie plus calme.
 
+
+## Comment on s'adapte
+
+Vivre dans un espace de faible densité oblige à s'organiser autrement.
+
+<div class="etape o">
+
+- **Se déplacer loin** : en Lozère, on fait souvent plus de trente minutes de voiture pour aller au collège, au supermarché ou chez le médecin. Dans le Grand Nord, la motoneige et l'avion remplacent la route.
+- **Partager les services** : une école peut regrouper les enfants de plusieurs villages, un bus de ramassage scolaire passe très tôt le matin.
+- **Utiliser les ressources du lieu** : l'eau des puits et des oasis dans le désert, l'herbe des plateaux pour les brebis, la pêche et la chasse dans le Grand Nord.
+- **Être connecté** : internet permet de suivre des cours à distance, de consulter un médecin en vidéo ou de vendre ses produits en ligne.
+
+</div>
+
+## Exemple guidé
+
+**Décrire un paysage à partir d'une photographie** : un village de Lozère sur le causse.
+
+1. **Le premier plan** : ce qu'on voit au plus près, des murets de pierre et une prairie avec des brebis.
+2. **Le second plan** : le village, une dizaine de maisons serrées autour de l'église.
+3. **L'arrière-plan** : un plateau immense, sans autre habitation visible.
+4. **Interpréter** : peu de maisons, beaucoup d'espace, c'est un espace de faible densité. L'élevage montre comment les habitants utilisent les ressources du lieu.
+
+On décrit toujours du plus proche au plus lointain, puis on explique ce que le paysage nous apprend.
+
 ## Les pièges
 
 - Faible densité ne veut pas dire « personne » : des habitants y vivent et s'y adaptent.

@@ -63,6 +63,30 @@ Depuis le XIXe siècle, la combustion du charbon, du pétrole et du gaz rejette 
 
 Les acteurs sont multiples : États, communes, ONG, entreprises, habitants. Leurs intérêts s'opposent parfois : protéger un littoral peut gêner un projet touristique.
 
+
+## Un exemple de gestion : l'eau en partage
+
+La ressource en eau montre bien que les intérêts s'opposent. En France, lors des sécheresses de plus en plus fréquentes, agriculteurs, industriels, habitants et défenseurs des milieux naturels se disputent une eau qui manque.
+
+<div class="etape o">
+
+- **Les agriculteurs** ont besoin d'irriguer leurs cultures, en particulier le maïs, en plein été.
+- **Les communes** doivent garantir l'eau potable aux habitants.
+- **Les associations** rappellent que les rivières et les zones humides doivent garder assez d'eau pour la faune et la flore.
+
+</div>
+
+Les **méga-bassines** des Deux-Sèvres, de grandes retenues remplies en hiver en pompant dans les nappes pour irriguer en été, ont provoqué de vifs affrontements à partir de 2022. Pour leurs défenseurs, elles sécurisent l'agriculture ; pour leurs opposants, elles privatisent une ressource commune au profit de quelques exploitations. Cet exemple montre qu'une solution technique ne règle pas un conflit d'usage.
+
+## Exemple guidé
+
+**Analyse d'un risque** : la tempête Xynthia de 2010.
+
+1. **Identifier l'aléa** : une tempête accompagnée d'une forte marée, qui fait monter la mer au-dessus des digues.
+2. **Identifier la vulnérabilité** : des maisons construites en zone basse, derrière des digues mal entretenues, des habitants peu informés du danger.
+3. **Mesurer le risque** : la rencontre des deux a fait des dizaines de victimes.
+4. **Proposer des réponses** : démolition de maisons dans les zones les plus dangereuses, renforcement des digues, plans de prévention des risques, alerte des populations.
+
 ## Les pièges
 
 - Ne pas confondre **aléa** et **risque** : le risque suppose des hommes exposés.

@@ -61,6 +61,29 @@ En **février 1848**, une révolution renverse Louis-Philippe. La **IIe Républi
 
 La révolution gagne l'Europe : Vienne, Berlin, Milan, Budapest. Partout, on réclame des constitutions et l'unité ou l'indépendance nationale. C'est le **printemps des peuples**. En 1849, les monarchies ont presque partout repris le contrôle, mais les idées ont progressé : le servage est aboli en Autriche, et les nationalismes allemand et italien sont lancés.
 
+
+## Les idées qui agitent l'Europe
+
+Trois grands courants nourrissent les révoltes de la période.
+
+<div class="etape o">
+
+- **Le libéralisme** réclame des constitutions, des parlements et les libertés individuelles. Il s'appuie sur la bourgeoisie, qui veut participer au pouvoir.
+- **Le romantisme**, mouvement artistique, exalte les sentiments, l'histoire nationale et la liberté. Byron meurt en Grèce en 1824 aux côtés des insurgés ; Victor Hugo et Delacroix célèbrent les peuples en lutte.
+- **Le socialisme** naît face à la misère ouvrière des débuts de l'industrialisation. En février 1848, Marx et Engels publient le *Manifeste du parti communiste*.
+
+</div>
+
+## L'échec de 1848 et son héritage
+
+Le printemps des peuples échoue presque partout.
+
+- **En France**, la fermeture des ateliers nationaux, qui employaient les chômeurs, provoque l'insurrection ouvrière de **juin 1848**, durement réprimée. En décembre, **Louis-Napoléon Bonaparte** est élu président au suffrage universel masculin ; par le coup d'État du **2 décembre 1851**, il met fin à la République et devient empereur l'année suivante.
+- **En Allemagne**, le parlement de Francfort propose la couronne d'une Allemagne unie au roi de Prusse, qui la refuse.
+- **En Autriche**, les révoltes de Vienne, de Hongrie et d'Italie du Nord sont écrasées par l'armée, aidée en Hongrie par la Russie.
+
+Mais l'héritage reste : le suffrage universel masculin et l'abolition de l'esclavage sont maintenus en France, et l'idée nationale aboutira aux unités italienne (1861) et allemande (1871).
+
 ## Document : *La Liberté guidant le peuple*
 
 <figure class="document">
