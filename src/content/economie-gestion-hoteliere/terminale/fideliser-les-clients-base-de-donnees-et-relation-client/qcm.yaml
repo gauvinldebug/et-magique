@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Relative.
   revoir: cours
+- question: 'Une clé primaire dans une table :'
+  choix:
+  - peut se répéter
+  - est facultative
+  - identifie chaque enregistrement de façon unique
+  - est toujours un nom
+  bonne: 2
+  explication: Par exemple un numéro client.
+  revoir: cours

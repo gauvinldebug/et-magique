@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Échelle.
   revoir: cours
+- question: 'Un vin rosé est obtenu le plus souvent :'
+  choix:
+  - par distillation
+  - par une macération courte de raisins noirs
+  - en mélangeant blanc et rouge en toute région
+  - avec des raisins blancs seulement
+  bonne: 1
+  explication: Le mélange n'est autorisé qu'en Champagne pour le rosé AOP.
+  revoir: cours

@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La 4e gamme se conserve au réfrigérateur, pas au congélateur.</mark>
+- titre: Conditionnement sous vide
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne deux intérêts du conditionnement sous vide.
+  indice: Air et conservation.
+  etapes:
+  - type: methode
+    titre: Intérêts
+    texte: Ralentit l'oxydation et la croissance des bactéries aérobies, permet la cuisson basse température.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Conservation prolongée et cuisson précise.</mark>

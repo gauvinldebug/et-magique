@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Dépense moyenne.
   revoir: cours
+- question: 'Le taux d''occupation se calcule par :'
+  choix:
+  - chambres occupées / chambres disponibles × 100
+  - clients / chambres
+  - CA / chambres
+  - nuitées / jours
+  bonne: 0
+  explication: C'est un indicateur de volume.
+  revoir: cours

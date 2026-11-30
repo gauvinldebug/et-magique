@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Démarche inversée.
   revoir: cours
+- question: 'Une stratégie de pénétration consiste à :'
+  choix:
+  - copier un concurrent
+  - fixer un prix bas pour gagner vite des clients
+  - fixer un prix très élevé
+  - ne pas afficher les prix
+  bonne: 1
+  explication: Elle vise la part de marché.
+  revoir: cours

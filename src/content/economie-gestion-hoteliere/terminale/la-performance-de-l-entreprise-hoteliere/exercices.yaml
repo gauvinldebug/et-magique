@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Pas forcément : la performance sociale médiocre menace sa pérennité.</mark>'
+- titre: Performance sociale
+  difficulte: 2
+  type: application
+  enonce: |
+    Cite deux indicateurs de performance sociale d'un hôtel.
+  indice: Personnel.
+  etapes:
+  - type: methode
+    titre: Indicateurs
+    texte: Taux de turn-over, absentéisme, nombre d'accidents du travail, heures de formation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ils mesurent le bien-être et la stabilité du personnel.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Droit.
   revoir: cours
+- question: 'Le taux de commission des OTA se situe souvent entre :'
+  choix:
+  - 0 %
+  - 15 et 25 %
+  - 1 et 2 %
+  - 50 et 60 %
+  bonne: 1
+  explication: C'est un coût important de distribution.
+  revoir: cours

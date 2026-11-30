@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Facturation.
   revoir: cours
+- question: 'Le rapport de gouvernante sert à :'
+  choix:
+  - commander les denrées
+  - noter les recettes
+  - informer la réception de l'état des chambres
+  - facturer le client
+  bonne: 2
+  explication: La réception sait quelles chambres sont prêtes.
+  revoir: cours

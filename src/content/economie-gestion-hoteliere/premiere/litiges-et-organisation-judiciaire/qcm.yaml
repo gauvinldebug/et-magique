@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Mode amiable.
   revoir: cours
+- question: 'La Cour de cassation :'
+  choix:
+  - est un tribunal de commerce
+  - vérifie l'application du droit, sans rejuger les faits
+  - juge les faits une troisième fois
+  - juge les crimes
+  bonne: 1
+  explication: Elle contrôle la conformité au droit.
+  revoir: cours

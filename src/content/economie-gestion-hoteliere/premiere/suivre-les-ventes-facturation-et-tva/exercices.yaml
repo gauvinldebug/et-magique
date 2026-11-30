@@ -59,3 +59,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le chiffre d'affaires hors taxes ne correspond ni au montant ni à la date des encaissements.</mark>
+- titre: Facture d'un séjour
+  difficulte: 2
+  type: application
+  enonce: |
+    Deux nuits à 90 € HT avec TVA à 10 %. Calcule le TTC.
+  indice: HT × 1,10.
+  etapes:
+  - type: calcul
+    titre: HT
+    texte: 2 × 90 = 180 €.
+  - type: calcul
+    titre: TTC
+    texte: 180 × 1,10 = 198 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>198 € TTC (hors taxe de séjour).</mark>

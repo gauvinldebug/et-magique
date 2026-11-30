@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Plus à couvrir.
   revoir: cours
+- question: 'La marge de sécurité est :'
+  choix:
+  - CA - seuil de rentabilité
+  - CF - CV
+  - seuil × 2
+  - CA / CF
+  bonne: 0
+  explication: Ce que le CA peut perdre avant les pertes.
+  revoir: cours

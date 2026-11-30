@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Ordre.
   revoir: cours
+- question: 'Le comté est une pâte :'
+  choix:
+  - molle à croûte fleurie
+  - persillée
+  - fraîche
+  - pressée cuite
+  bonne: 3
+  explication: Fromage du Jura au lait de vache.
+  revoir: cours

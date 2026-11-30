@@ -74,3 +74,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Pour un vin peu sucré, il faut proposer un brut ou un extra brut, pas un « sec ».</mark>
+- titre: Méthode traditionnelle
+  difficulte: 2
+  type: application
+  enonce: |
+    Décris la méthode traditionnelle d'élaboration d'un effervescent.
+  indice: Seconde fermentation.
+  etapes:
+  - type: methode
+    titre: Étapes
+    texte: Vin de base, tirage avec sucre et levures, seconde fermentation en bouteille, remuage, dégorgement, dosage.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La prise de mousse a lieu dans la bouteille.</mark>

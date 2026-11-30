@@ -65,3 +65,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>C'est l'AOP qui exige toutes les étapes dans l'aire, pas l'IGP.</mark>
+- titre: AOP ou IGP ?
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelle différence entre une AOP et une IGP ?
+  indice: Toutes les étapes ou une seule ?
+  etapes:
+  - type: methode
+    titre: AOP
+    texte: Toutes les étapes (production, transformation, élaboration) dans la zone.
+  - type: methode
+    titre: IGP
+    texte: Au moins une étape dans la zone.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'AOP est plus exigeante sur le lien au terroir.</mark>

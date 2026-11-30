@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>La crème doit être jetée : l''apparence ne prouve rien.</mark>'
+- titre: La décongélation
+  difficulte: 2
+  type: application
+  enonce: |
+    Comment décongeler un rôti en toute sécurité ?
+  indice: Jamais à température ambiante.
+  etapes:
+  - type: methode
+    titre: Méthode
+    texte: En chambre froide positive (0 à +3 °C), dans un bac, étiqueté, puis consommer rapidement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Décongeler au froid, jamais sur le plan de travail.</mark>

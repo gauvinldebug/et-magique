@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Indicateur.
   revoir: cours
+- question: 'Les charges sociales patronales :'
+  choix:
+  - n'existent pas
+  - s'ajoutent au salaire brut dans le coût employeur
+  - sont payées par le client
+  - sont déduites du salaire net
+  bonne: 1
+  explication: Elles financent la protection sociale.
+  revoir: cours

@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>On respecte la dose indiquée sur la fiche technique du produit.</mark>
+- titre: Le doggy bag
+  difficulte: 2
+  type: application
+  enonce: |
+    Que dit la loi sur le « gourmet bag » et quel intérêt ?
+  indice: Restes du client.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Depuis 2021, les restaurants doivent proposer un contenant pour emporter les restes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Réduire le gaspillage alimentaire.</mark>

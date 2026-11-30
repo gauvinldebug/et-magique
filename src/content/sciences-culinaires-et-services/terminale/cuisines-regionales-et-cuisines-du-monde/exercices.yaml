@@ -80,3 +80,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Soit respecter les produits et techniques, soit présenter le plat comme une interprétation, sans le mot « authentique ».</mark>
+- titre: Plats régionaux
+  difficulte: 1
+  type: application
+  enonce: |
+    Associe : bouillabaisse, choucroute, cassoulet, kouign-amann.
+  indice: Régions.
+  etapes:
+  - type: methode
+    titre: Association
+    texte: 'Bouillabaisse : Provence. Choucroute : Alsace. Cassoulet : Occitanie. Kouign-amann : Bretagne.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque plat reflète les produits de son terroir.</mark>

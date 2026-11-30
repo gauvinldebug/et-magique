@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Vice du consentement.
   revoir: cours
+- question: 'Le contrat d''hôtellerie est formé :'
+  choix:
+  - dès l'accord sur la chambre, les dates et le prix
+  - seulement à l'arrivée du client
+  - seulement au paiement
+  - par écrit signé obligatoirement
+  bonne: 0
+  explication: C'est un contrat consensuel.
+  revoir: cours

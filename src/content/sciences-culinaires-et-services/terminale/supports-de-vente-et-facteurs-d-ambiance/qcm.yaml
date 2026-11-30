@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Affichage.
   revoir: cours
+- question: 'L''éclairage tamisé tend à :'
+  choix:
+  - accélérer la rotation
+  - réduire le ticket moyen
+  - n'avoir aucun effet
+  - rendre le repas plus long et intime
+  bonne: 3
+  explication: Il crée une ambiance calme.
+  revoir: cours

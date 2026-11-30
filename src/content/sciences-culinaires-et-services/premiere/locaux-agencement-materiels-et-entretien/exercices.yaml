@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Acceptable seulement en marche en avant dans le temps, avec nettoyage après le passage.</mark>
+- titre: Le plan de nettoyage
+  difficulte: 2
+  type: application
+  enonce: |
+    Que doit contenir un plan de nettoyage et désinfection ?
+  indice: Qui, quoi, quand, comment.
+  etapes:
+  - type: methode
+    titre: Contenu
+    texte: Zone ou matériel, produit et dosage, fréquence, méthode, responsable, enregistrement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il organise et trace le nettoyage.</mark>

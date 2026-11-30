@@ -56,3 +56,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>La clause est inapplicable : le salarié a droit à cinq semaines.</mark>'
+- titre: Les avantages en nature
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce qu'un avantage en nature ? Donne un exemple en HCR.
+  indice: Non versé en argent.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: Un bien ou service fourni gratuitement ou à prix réduit par l'employeur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le repas pris sur place ou un logement de fonction.</mark>

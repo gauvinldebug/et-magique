@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le conseil doit partir des besoins du client ; c'est la fidélité qui fait le chiffre d'affaires durable.</mark>
+- titre: Vente additionnelle
+  difficulte: 2
+  type: application
+  enonce: |
+    Un client commande un plat sans dessert. Propose une phrase de vente additionnelle naturelle.
+  indice: Suggérer sans forcer.
+  etapes:
+  - type: methode
+    titre: Exemple
+    texte: « Notre tarte fine aux pommes sort du four, elle accompagne très bien un café. Je vous la garde ? »
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une suggestion précise, appétissante, qui laisse le choix.</mark>

@@ -71,3 +71,22 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il faut répartir selon le taux de choix observé dans l'historique des ventes.</mark>
+- titre: Commande selon le taux de choix
+  difficulte: 2
+  type: application
+  enonce: |
+    120 couverts prévus, un plat a un taux de choix de 30 %, portion 180 g net, rendement 80 %. Calcule le poids brut à commander.
+  indice: Net puis brut.
+  etapes:
+  - type: calcul
+    titre: Portions
+    texte: 120 × 0,30 = 36.
+  - type: calcul
+    titre: Net
+    texte: 36 × 0,180 = 6,48 kg.
+  - type: calcul
+    titre: Brut
+    texte: 6,48 / 0,80 = 8,1 kg.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 8,1 kg brut.</mark>

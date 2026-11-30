@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Saisonnalité.
   revoir: cours
+- question: 'Le logo AB garantit :'
+  choix:
+  - un produit local
+  - un prix bas
+  - une origine française
+  - un mode de production biologique
+  bonne: 3
+  explication: Pas d'engrais ni pesticides de synthèse.
+  revoir: cours

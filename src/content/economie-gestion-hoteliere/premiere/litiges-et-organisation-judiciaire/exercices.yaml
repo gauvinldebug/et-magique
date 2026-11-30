@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Non : la Cour de cassation juge le droit, pas les faits.</mark>'
+- titre: Client contre restaurant
+  difficulte: 2
+  type: application
+  enonce: |
+    Un client réclame 3 000 € à un restaurant après un dommage. Quel tribunal ?
+  indice: Litige civil entre particulier et professionnel.
+  etapes:
+  - type: methode
+    titre: Compétence
+    texte: Le tribunal judiciaire (pôle de proximité pour les petits montants) traite les litiges civils.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le tribunal judiciaire.</mark>

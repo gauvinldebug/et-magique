@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Organisation.
   revoir: cours
+- question: 'Le pâtissier dans une brigade est responsable :'
+  choix:
+  - des poissons
+  - des entrées froides
+  - des desserts et pâtes
+  - des sauces
+  bonne: 2
+  explication: Il prépare aussi pâtes de base.
+  revoir: cours

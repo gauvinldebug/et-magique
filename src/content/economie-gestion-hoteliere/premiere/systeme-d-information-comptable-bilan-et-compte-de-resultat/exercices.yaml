@@ -68,3 +68,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Ce n''est pas une erreur : bénéfice et trésorerie sont deux notions différentes.</mark>'
+- titre: Actif ou passif ?
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe au bilan : four, emprunt bancaire, stock de vins, capital.
+  indice: Emplois et ressources.
+  etapes:
+  - type: methode
+    titre: Actif
+    texte: Four, stock de vins.
+  - type: methode
+    titre: Passif
+    texte: Emprunt bancaire, capital.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ce qu'on possède à l'actif, ce qui finance au passif.</mark>

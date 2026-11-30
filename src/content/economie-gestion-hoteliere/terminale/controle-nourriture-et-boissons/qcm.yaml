@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Contrôle à l'arrivée.
   revoir: cours
+- question: 'Un ratio matière trop élevé peut révéler :'
+  choix:
+  - trop de clients
+  - une hausse des prix de vente
+  - une baisse des salaires
+  - des pertes, du gaspillage ou des vols
+  bonne: 3
+  explication: On compare avec le ratio théorique.
+  revoir: cours

@@ -62,3 +62,22 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Le coût réel est d''environ 8,57 €, et non 6 € : il faut raisonner sur le poids net.</mark>'
+- titre: Coût portion
+  difficulte: 2
+  type: application
+  enonce: |
+    Un filet de bœuf de 2 kg à 40 €/kg donne 1,6 kg net. Combien coûte une portion de 160 g ?
+  indice: Coût du kg net.
+  etapes:
+  - type: calcul
+    titre: Coût total
+    texte: 2 × 40 = 80 €.
+  - type: calcul
+    titre: Kg net
+    texte: 80 / 1,6 = 50 €/kg.
+  - type: calcul
+    titre: Portion
+    texte: 0,160 × 50 = 8 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>8 € par portion.</mark>

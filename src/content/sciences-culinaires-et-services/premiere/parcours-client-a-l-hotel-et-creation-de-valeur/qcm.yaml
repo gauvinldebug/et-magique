@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Parcours client.
   revoir: cours
+- question: 'Le no-show désigne :'
+  choix:
+  - une chambre libre
+  - un service gratuit
+  - un client VIP
+  - un client qui ne se présente pas sans annuler
+  bonne: 3
+  explication: L'hôtel peut alors facturer selon les conditions.
+  revoir: cours

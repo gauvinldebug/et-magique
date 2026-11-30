@@ -68,3 +68,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il faut répondre aux critiques et corriger les problèmes, pas tricher.</mark>
+- titre: Message et cible
+  difficulte: 2
+  type: methode
+  enonce: |
+    Un hôtel veut attirer des familles. Propose un message et un canal.
+  indice: Ce que veut une famille.
+  etapes:
+  - type: methode
+    titre: Message
+    texte: « Chambres familiales, gratuité pour les moins de 12 ans, aire de jeux. »
+  - type: methode
+    titre: Canal
+    texte: Réseaux sociaux et plateformes de voyages familiaux.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un message adapté à la cible sur un canal qu'elle utilise.</mark>

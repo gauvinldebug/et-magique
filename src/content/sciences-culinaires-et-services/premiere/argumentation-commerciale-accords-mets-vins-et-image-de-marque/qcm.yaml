@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Indicateur de vente.
   revoir: cours
+- question: 'Un accord par contraste associe :'
+  choix:
+  - des saveurs opposées qui s'équilibrent
+  - des saveurs identiques
+  - un vin et de l'eau
+  - deux vins
+  bonne: 0
+  explication: Par exemple roquefort et sauternes.
+  revoir: cours

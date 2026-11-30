@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les EPI complètent la prévention collective et la formation, ils ne la remplacent pas.</mark>
+- titre: Brûlure en cuisine
+  difficulte: 2
+  type: application
+  enonce: |
+    Propose trois mesures pour prévenir les brûlures en cuisine.
+  indice: Équipement et organisation.
+  etapes:
+  - type: methode
+    titre: Mesures
+    texte: Manches longues et vêtements adaptés, maniques sèches, annoncer « chaud derrière », poignées hors des passages.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Équiper et organiser les déplacements.</mark>

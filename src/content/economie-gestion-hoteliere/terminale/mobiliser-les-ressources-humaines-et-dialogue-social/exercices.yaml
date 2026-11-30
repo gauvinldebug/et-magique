@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>C'est un litige individuel, qui se règle aux prud'hommes ; la grève est collective et concertée.</mark>
+- titre: Motiver sans augmenter
+  difficulte: 2
+  type: methode
+  enonce: |
+    Propose trois leviers de motivation non financiers pour une équipe de salle.
+  indice: Reconnaissance, autonomie.
+  etapes:
+  - type: methode
+    titre: Leviers
+    texte: Reconnaissance du travail, plannings connus à l'avance, formation, autonomie, bonne ambiance.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La reconnaissance et des conditions de travail stables motivent.</mark>

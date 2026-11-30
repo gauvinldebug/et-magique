@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Non, sauf s'il prouve un procédé fautif (confusion, dénigrement, vente à perte…).</mark>
+- titre: La licence de débit de boissons
+  difficulte: 2
+  type: application
+  enonce: |
+    Un restaurant veut servir du vin avec les repas. Quelle licence lui faut-il ?
+  indice: Licence restaurant.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: La petite licence restaurant (ou licence restaurant) permet de servir de l'alcool pendant les repas, après permis d'exploitation.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une licence restaurant et le permis d'exploitation.</mark>

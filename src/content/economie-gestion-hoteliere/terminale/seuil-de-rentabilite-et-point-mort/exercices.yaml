@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Il faut diviser par le taux de MCV : SR = 450 000 €.</mark>'
+- titre: Calculer le seuil
+  difficulte: 2
+  type: application
+  enonce: |
+    Charges fixes 60 000 €, taux de MCV 40 %. Calcule le seuil de rentabilité.
+  indice: SR = CF / taux de MCV.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 60 000 / 0,40 = 150 000 €.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Seuil de rentabilité : 150 000 € de CA.</mark>'

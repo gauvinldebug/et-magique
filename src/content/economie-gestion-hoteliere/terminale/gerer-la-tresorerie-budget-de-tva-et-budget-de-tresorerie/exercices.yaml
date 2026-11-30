@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il faut retirer l'amortissement du budget de trésorerie.</mark>
+- titre: Solde de trésorerie
+  difficulte: 2
+  type: application
+  enonce: |
+    Trésorerie début 5 000 €, encaissements 40 000 €, décaissements 47 000 €. Calcule la trésorerie fin.
+  indice: Début + encaissements - décaissements.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 5 000 + 40 000 - 47 000 = -2 000 €.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Trésorerie négative de 2 000 € : prévoir un découvert ou décaler un paiement.</mark>'

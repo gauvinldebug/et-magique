@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Faux : responsabilités civile et pénale peuvent se cumuler.</mark>'
+- titre: Le sol glissant
+  difficulte: 2
+  type: application
+  enonce: |
+    Un client glisse sur un sol mouillé non signalé dans la salle. Qui est responsable ?
+  indice: Obligation de sécurité.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: Faute (absence de signalement), dommage (blessure), lien de causalité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le restaurant engage sa responsabilité et son assurance indemnise.</mark>

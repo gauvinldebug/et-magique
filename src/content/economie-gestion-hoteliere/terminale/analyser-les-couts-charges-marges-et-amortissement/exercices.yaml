@@ -65,3 +65,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Fermer le bar ferait perdre 18 000 € de marge : le résultat global baisserait.</mark>'
+- titre: Taux de marge sur coût variable
+  difficulte: 2
+  type: application
+  enonce: |
+    CA 200 000 €, charges variables 80 000 €. Calcule la MCV et son taux.
+  indice: MCV = CA - CV.
+  etapes:
+  - type: calcul
+    titre: MCV
+    texte: 200 000 - 80 000 = 120 000 €.
+  - type: calcul
+    titre: Taux
+    texte: 120 000 / 200 000 = 60 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>MCV de 120 000 €, taux de 60 %.</mark>

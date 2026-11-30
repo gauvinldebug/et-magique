@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>La satisfaction dépend de toute l''expérience : l''attente fait partie de la qualité perçue.</mark>'
+- titre: Gérer un plat renvoyé
+  difficulte: 2
+  type: application
+  enonce: |
+    Un client renvoie une viande trop cuite. Quelles étapes ?
+  indice: Écouter, agir, compenser.
+  etapes:
+  - type: methode
+    titre: Étapes
+    texte: S'excuser, reprendre le plat, faire refaire en priorité, prévenir le temps d'attente, proposer un geste.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Réactivité et écoute transforment l'incident.</mark>

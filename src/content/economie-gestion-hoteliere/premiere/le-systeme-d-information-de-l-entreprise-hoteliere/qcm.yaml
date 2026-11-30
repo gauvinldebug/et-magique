@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Concurrence.
   revoir: cours
+- question: 'Une donnée devient information quand :'
+  choix:
+  - elle est effacée
+  - elle est imprimée
+  - elle est traitée et mise en contexte
+  - elle est stockée
+  bonne: 2
+  explication: L'information aide à décider.
+  revoir: cours

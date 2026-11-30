@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Sécurité des aliments.
   revoir: cours
+- question: 'Une chambre froide négative est à :'
+  choix:
+  - 0 °C
+  - -18 °C ou moins
+  - +3 °C
+  - +10 °C
+  bonne: 1
+  explication: Pour les surgelés.
+  revoir: cours

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Obligation.
   revoir: cours
+- question: 'Un apéritif à base de vin est par exemple :'
+  choix:
+  - la vodka
+  - le cognac
+  - le vermouth
+  - le whisky
+  bonne: 2
+  explication: Vin aromatisé.
+  revoir: cours

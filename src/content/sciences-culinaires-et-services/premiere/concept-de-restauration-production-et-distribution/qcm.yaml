@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Comment le plat parvient au client.
   revoir: cours
+- question: 'La restauration rapide se caractérise par :'
+  choix:
+  - des prix élevés
+  - un service rapide et un ticket moyen bas
+  - un service à table long
+  - une carte très large
+  bonne: 1
+  explication: Le client consomme sur place ou emporte.
+  revoir: cours

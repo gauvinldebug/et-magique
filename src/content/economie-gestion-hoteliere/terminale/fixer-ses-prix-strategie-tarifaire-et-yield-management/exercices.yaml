@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Non : c''est une entente illégale, même entre petits établissements.</mark>'
+- titre: Prix psychologique
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce qu'un prix psychologique ?
+  indice: Ce que le client accepte.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: Prix que la majorité des clients juge acceptable, ni trop cher ni trop bas pour inspirer confiance.
+  - type: conc
+    titre: Réponse
+    texte: <mark>On l'obtient par enquête auprès des clients.</mark>

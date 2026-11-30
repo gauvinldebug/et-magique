@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Bénéfice ou perte.
   revoir: cours
+- question: 'Les comptes de classe 6 enregistrent :'
+  choix:
+  - les produits
+  - les immobilisations
+  - les capitaux
+  - les charges
+  bonne: 3
+  explication: 'Classe 7 : produits.'
+  revoir: cours

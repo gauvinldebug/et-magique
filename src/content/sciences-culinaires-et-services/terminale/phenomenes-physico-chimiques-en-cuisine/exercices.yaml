@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Les enzymes des fruits crus détruisent la gélatine : cuire les fruits ou changer de gélifiant.</mark>'
+- titre: Le blanc d'œuf en neige
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi les blancs montent-ils en neige ?
+  indice: Protéines et air.
+  etapes:
+  - type: methode
+    titre: Explication
+    texte: 'Le fouettage déplie les protéines, qui emprisonnent des bulles d''air : c''est une mousse.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une mousse stabilisée par les protéines.</mark>
