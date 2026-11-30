@@ -38,3 +38,26 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>He probably won't come.</mark>
+- titre: Les adverbes de degré
+  difficulte: 2
+  type: application
+  enonce: |
+    Classer du plus faible au plus fort : extremely, fairly, rather, a bit.
+  indice: Fairly reste positif et modéré.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a bit, fairly, rather, extremely.</mark> Rather a souvent une nuance de surprise ou de reproche.
+- titre: Nuancer une affirmation
+  difficulte: 3
+  type: application
+  enonce: |
+    Nuancer : « Video games make teenagers violent. » Proposer deux reformulations nuancées en anglais.
+  indice: Utilise un modal ou une expression de limitation.
+  etapes:
+  - type: calcul
+    titre: Exemples
+    texte: Some studies suggest that violent video games may increase aggressive behaviour. To some extent, it depends on how long teenagers play.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Modaux (may, might), « to some extent », « some » : on évite les généralités.</mark>'

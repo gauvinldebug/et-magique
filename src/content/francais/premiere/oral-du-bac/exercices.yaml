@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Donner une vraie raison et un passage précis : « J''ai été frappé par la scène finale, où… »</mark>'
+- titre: Gérer les 12 minutes
+  difficulte: 3
+  type: methode
+  enonce: |
+    Répartir les 12 minutes de la première partie de l'oral entre : la lecture, l'explication, la question de grammaire, l'introduction et la conclusion.
+  indice: L'explication occupe l'essentiel du temps.
+  etapes:
+  - type: calcul
+    titre: Exemple
+    texte: Introduction 1 minute, lecture 1 à 2 minutes, explication 7 à 8 minutes, conclusion 1 minute, grammaire 2 minutes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'explication doit rester la partie la plus longue.</mark>
+- titre: La question de grammaire
+  difficulte: 2
+  type: methode
+  enonce: |
+    Question : « Analysez la négation dans la phrase : Je ne veux plus te voir. » Comment répondre ?
+  indice: Identifier, puis expliquer l'effet.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: 'Négation partielle : ne… plus, qui porte sur le temps (l''action a eu lieu mais cesse).'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Identifier précisément, puis dire l''effet dans le texte : ici, une rupture définitive.</mark>'

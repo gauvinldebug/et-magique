@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Rarely have I seen such a beautiful place.</mark>
+- titre: Le do emphatique
+  difficulte: 2
+  type: application
+  enonce: |
+    Insister avec do, does ou did : a) I like your idea. b) She worked hard. c) He knows the answer.
+  indice: Do + base verbale, accentué à l'oral.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) I do like your idea. b) She did work hard. c) He does know the answer.</mark>
+- titre: So ou such
+  difficulte: 2
+  type: application
+  enonce: |
+    Compléter : a) It was ___ a boring film! b) The film was ___ boring! c) They are ___ nice people.
+  indice: So + adjectif ; such + groupe nominal.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) such ; b) so ; c) such.</mark>

@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Chaque partie doit avancer un argument qui répond au sujet ; l'œuvre fournit des exemples choisis, pas un récit complet.</mark>
+- titre: Formuler une problématique
+  difficulte: 3
+  type: methode
+  enonce: |
+    Sujet : « Le théâtre est-il fait pour être lu ? » Formuler une problématique.
+  indice: Mets en tension le texte et la représentation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple : le théâtre est-il d''abord un texte littéraire que l''on peut lire seul, ou ne prend-il tout son sens que dans la représentation ?</mark>'
+- titre: Rédiger une transition
+  difficulte: 2
+  type: methode
+  enonce: |
+    Rédiger une transition entre une partie « La poésie exprime les émotions du poète » et une partie « Mais elle parle aussi du monde ».
+  indice: Bilan de la partie précédente, puis question qui ouvre la suivante.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple : la poésie est bien le lieu de l''expression intime. Pourtant, ne parle-t-elle que du poète ? Bien des poèmes s''ouvrent au monde et à ses combats.</mark>'

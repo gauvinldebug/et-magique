@@ -38,3 +38,26 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Nature is important for humans.</mark>
+- titre: Les connecteurs
+  difficulte: 2
+  type: application
+  enonce: |
+    Compléter avec however, moreover, therefore, although : a) ___ it was raining, we went out. b) The film is long. ___, it is never boring. c) He didn't study. ___, he failed. d) The city is beautiful. ___, it is cheap.
+  indice: Concession, opposition, conséquence, addition.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) Although ; b) However ; c) Therefore ; d) Moreover.</mark>
+- titre: Écrire une conclusion
+  difficulte: 3
+  type: methode
+  enonce: |
+    Sujet : « Is social media good for teenagers? » Rédiger une conclusion de trois phrases en anglais.
+  indice: Résumer, répondre, ouvrir.
+  etapes:
+  - type: calcul
+    titre: Exemple
+    texte: To sum up, social media helps teenagers stay in touch and learn, but it can also harm their self-esteem. In my opinion, it is useful as long as it is used with moderation. Perhaps schools should teach students how to use it wisely.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une conclusion résume, prend position et ouvre</mark>, sans ajouter d'argument nouveau.

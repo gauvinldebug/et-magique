@@ -38,3 +38,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Elle lui reproche d''avoir hésité deux pas avant d''y monter : son amour aurait dû l''emporter immédiatement sur l''honneur.</mark>'
+- titre: Bâtir un plan de dissertation
+  difficulte: 3
+  type: bac
+  enonce: |
+    Sujet : « Le Chevalier de la charrette est-il un roman de l'amour plus que de l'aventure ? » Proposer un plan en trois parties, avec une idée directrice et un exemple tiré de l'œuvre pour chaque partie.
+  indice: Pars de l'idée du sujet, nuance-la, puis dépasse l'opposition.
+  etapes:
+  - type: calcul
+    titre: Partie 1
+    texte: 'L''aventure structure le roman : enlèvement de Guenièvre par Méléagant, épreuves, combats, pont de l''Épée.'
+  - type: calcul
+    titre: Partie 2
+    texte: 'Mais chaque aventure est motivée par l''amour : Lancelot monte dans la charrette d''infamie pour retrouver la reine.'
+  - type: calcul
+    titre: Partie 3
+    texte: 'L''aventure devient l''épreuve de l''amour : la valeur du chevalier se mesure à sa soumission à la dame, selon le code courtois.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un plan progressif, appuyé sur des passages précis de l'œuvre.</mark>
+- titre: Présenter l'œuvre à l'entretien
+  difficulte: 2
+  type: methode
+  enonce: |
+    À l'oral, l'examinateur te demande : « Présentez-moi l'œuvre que vous avez choisie. » Préparer une présentation de quatre ou cinq phrases.
+  indice: Auteur et date, sujet, ce qui t'a marqué, lien avec le parcours.
+  etapes:
+  - type: calcul
+    titre: Exemple
+    texte: 'Le Chevalier de la charrette est un roman en vers de Chrétien de Troyes, écrit vers 1180. Lancelot part délivrer la reine Guenièvre et accepte de monter dans une charrette d''infamie. J''ai été frappé par le reproche de la reine : il a hésité deux pas avant de monter. Cela montre, comme le dit le parcours, que le roman invente un amour qui exige tout du héros.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une présentation courte et personnelle : l''examinateur veut voir que tu as lu l''œuvre et que tu en penses quelque chose.</mark>'

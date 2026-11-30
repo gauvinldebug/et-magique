@@ -38,3 +38,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il faut une problématique et un exemple précis (Rosa Parks, 1955, le boycott des bus de Montgomery).</mark>
+- titre: Le vocabulaire d'un axe
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour l'axe « Citoyenneté et mondes virtuels », donner la traduction anglaise de : a) les réseaux sociaux ; b) la vie privée ; c) un lanceur d'alerte ; d) les fausses informations ; e) la surveillance.
+  indice: Ces mots reviennent dans presque tous les documents de l'axe.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) social media ; b) privacy ; c) a whistleblower ; d) fake news (ou disinformation) ; e) surveillance.</mark>
+- titre: Trois idées pour un axe
+  difficulte: 3
+  type: methode
+  enonce: |
+    Axe « Espace privé et espace public ». Sujet : « Should there be surveillance cameras everywhere in cities? » Trouver trois idées en anglais, dont une qui nuance.
+  indice: Un argument pour, un contre, une nuance.
+  etapes:
+  - type: calcul
+    titre: Pour
+    texte: Cameras can deter crime and help the police find suspects.
+  - type: calcul
+    titre: Contre
+    texte: 'They threaten our privacy: we are watched all the time.'
+  - type: calcul
+    titre: Nuance
+    texte: It depends on who controls the images and how long they are kept.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois idées courtes, avec une nuance finale, suffisent à construire une prise de parole.</mark>

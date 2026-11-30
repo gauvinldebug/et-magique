@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Une comédie peut contenir des scènes pathétiques ou satiriques : on identifie le registre de chaque passage.</mark>'
+- titre: Comparaison, métaphore, hyperbole
+  difficulte: 2
+  type: application
+  enonce: |
+    Identifier : a) Ses yeux sont comme deux étoiles. b) Cet homme est un lion. c) Je te l'ai dit mille fois.
+  indice: La comparaison a un outil de comparaison.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) comparaison ; b) métaphore ; c) hyperbole.</mark>
+- titre: Antithèse, oxymore, anaphore
+  difficulte: 3
+  type: application
+  enonce: |
+    Identifier : a) « Cette obscure clarté qui tombe des étoiles » (Corneille). b) « Rome, l'unique objet de mon ressentiment ! / Rome, à qui vient ton bras d'immoler mon amant ! » (Corneille). c) Il est riche, elle est pauvre.
+  indice: L'oxymore rapproche deux mots contraires dans un même groupe.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) oxymore ; b) anaphore ; c) antithèse.</mark>

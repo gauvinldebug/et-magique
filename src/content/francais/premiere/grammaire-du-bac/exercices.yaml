@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Tournure restrictive : la phrase est affirmative et limite la somme.</mark>'
+- titre: Interrogation totale ou partielle
+  difficulte: 2
+  type: application
+  enonce: |
+    Classer : a) Viendras-tu demain ? b) Où vas-tu ? c) Est-ce que tu as faim ? d) Qui a parlé ?
+  indice: On répond par oui ou non à une interrogation totale.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Totales : a et c. Partielles : b et d.</mark>'
+- titre: Valeur d'une circonstancielle
+  difficulte: 3
+  type: application
+  enonce: |
+    Donner la valeur de la subordonnée : a) Bien qu'il pleuve, nous sortons. b) Puisque tu es là, aide-moi. c) Il parle fort pour qu'on l'entende. d) Quand le soleil se lève, il part.
+  indice: Concession, cause, but, temps.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) concession ; b) cause ; c) but ; d) temps.</mark>

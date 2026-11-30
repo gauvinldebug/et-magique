@@ -38,3 +38,26 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>I hope you pass (ou will pass) your exam.</mark>
+- titre: If only
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : a) Si seulement j'avais plus de temps ! b) Si seulement je n'avais pas dit ça !
+  indice: Même règle que wish.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) If only I had more time! b) If only I hadn't said that!</mark>
+- titre: Les trois conditionnels
+  difficulte: 3
+  type: application
+  enonce: |
+    Compléter : a) If it rains, we ___ (stay) at home. b) If I won the lottery, I ___ (travel). c) If you had told me, I ___ (come).
+  indice: Réel, irréel du présent, irréel du passé.
+  etapes:
+  - type: calcul
+    titre: Réponses
+    texte: a) will stay ; b) would travel ; c) would have come.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Présent + will ; prétérit + would ; pluperfect + would have.</mark>

@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il faut reprendre directement les idées, à la place de l'auteur, avec la même énonciation.</mark>
+- titre: Repérer les connecteurs
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pour une contraction, pourquoi faut-il repérer les connecteurs logiques du texte ?
+  indice: Ils montrent la structure de l'argumentation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Ils révèlent le plan de l''auteur (thèse, objections, conclusion)</mark> : la contraction doit garder cet ordre.'
+- titre: L'introduction de l'essai
+  difficulte: 3
+  type: methode
+  enonce: |
+    Sujet : « Faut-il interdire les téléphones au lycée ? » Rédiger une introduction courte.
+  indice: Amorce, question, annonce.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple : le téléphone accompagne les élèves partout. Faut-il pour autant l''interdire au lycée ? Nous verrons ses inconvénients, puis ses usages utiles.</mark>'

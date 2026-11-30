@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>He called ten minutes ago.</mark>
+- titre: Since ou for
+  difficulte: 2
+  type: application
+  enonce: |
+    Compléter : a) I have lived here ___ 2020. b) She has worked here ___ three years. c) We have known him ___ we were children.
+  indice: For + durée ; since + point de départ.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) since ; b) for ; c) since.</mark>
+- titre: Ever, never, already, yet
+  difficulte: 2
+  type: application
+  enonce: |
+    Compléter : a) Have you ___ been to London? b) I have ___ seen this film, it's my third time. c) She hasn't finished ___. d) I have ___ eaten sushi, I don't know what it tastes like.
+  indice: Yet en fin de phrase négative ou interrogative.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) ever ; b) already ; c) yet ; d) never.</mark>

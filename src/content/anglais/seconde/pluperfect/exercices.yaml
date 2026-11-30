@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>They had gone home before the storm.</mark>
+- titre: Deux sens différents
+  difficulte: 3
+  type: application
+  enonce: |
+    Traduire et expliquer : a) When I arrived, the train left. b) When I arrived, the train had left.
+  indice: Quelle action vient en premier ?
+  etapes:
+  - type: calcul
+    titre: a
+    texte: 'Quand je suis arrivé, le train est parti : les deux actions se suivent.'
+  - type: calcul
+    titre: b
+    texte: 'Quand je suis arrivé, le train était déjà parti : il est parti avant.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le pluperfect marque une antériorité dans le passé.</mark>
+- titre: Le pluperfect continu
+  difficulte: 3
+  type: application
+  enonce: |
+    Traduire : a) Elle attendait depuis deux heures quand il est arrivé. b) Ils couraient depuis le matin.
+  indice: Had been + -ing pour une action qui durait jusqu'à un moment du passé.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) She had been waiting for two hours when he arrived. b) They had been running since the morning.</mark>

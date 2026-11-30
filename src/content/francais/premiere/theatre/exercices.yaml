@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le tragique, c'est un personnage pris dans un destin auquel il ne peut pas échapper, quoi qu'il fasse.</mark>
+- titre: Formes de répliques
+  difficulte: 2
+  type: application
+  enonce: |
+    Définir : a) la tirade ; b) le monologue ; c) la stichomythie ; d) l'aparté.
+  indice: Longueur, nombre de personnages, destinataire.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) longue réplique adressée à un autre personnage ; b) personnage seul en scène ; c) échange rapide de répliques d'un vers ; d) réplique que les autres personnages ne sont pas censés entendre.</mark>
+- titre: Les didascalies
+  difficulte: 2
+  type: application
+  enonce: |
+    À quoi servent les didascalies ? Pourquoi sont-elles importantes dans le théâtre contemporain ?
+  indice: Ce sont les indications qui ne sont pas des répliques.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elles indiquent décor, gestes, ton, déplacements</mark> ; au XXe siècle, elles deviennent plus nombreuses et précises (Beckett, Ionesco).

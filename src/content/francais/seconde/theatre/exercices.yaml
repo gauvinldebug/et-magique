@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Phèdre est tragique parce qu''une passion qu''elle n''a pas choisie la condamne : c''est la fatalité. Qu''elle nous fasse pitié relève du pathétique, qui s''y ajoute.</mark>'
+- titre: La scène d'exposition
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelles sont les fonctions de la scène d'exposition ?
+  indice: Elle ouvre la pièce.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Présenter les personnages, la situation, le lieu et le conflit, et donner envie de connaître la suite.</mark>
+- titre: Le quiproquo
+  difficulte: 2
+  type: application
+  enonce: |
+    Définir le quiproquo et dire quel effet il produit.
+  indice: Un personnage prend une chose ou une personne pour une autre.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Malentendu entre personnages, que le spectateur comprend</mark> : il produit le comique par la double énonciation.'

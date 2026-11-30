@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Put it on.</mark>
+- titre: Give up ou give in
+  difficulte: 3
+  type: application
+  enonce: |
+    Compléter avec give up ou give in : a) He finally ___ and let his son go to the party. b) Don't ___ ! You can do it. c) I've ___ sugar for a month.
+  indice: 'Give up : abandonner, renoncer ; give in : céder.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) gave in ; b) give up ; c) given up.</mark>
+- titre: Les sens de look
+  difficulte: 2
+  type: application
+  enonce: |
+    Compléter avec after, for, up, forward to : a) I'm looking ___ my keys. b) She looks ___ her little brother. c) Look this word ___ in the dictionary. d) I look ___ seeing you.
+  indice: Chercher, s'occuper de, chercher dans un dictionnaire, avoir hâte.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) for ; b) after ; c) up ; d) forward to.</mark>
