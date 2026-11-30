@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Un narrateur-témoin qui dit « je » peut décrire un autre personnage de l''extérieur, sans accès à ses pensées : point de vue externe sur ce personnage.</mark>'
+- titre: Imparfait ou passé simple
+  difficulte: 2
+  type: application
+  enonce: |
+    Dans « Il pleuvait. Soudain, la porte s'ouvrit. », quelle est la valeur de chaque temps ?
+  indice: Arrière-plan et premier plan.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Imparfait : décor, action d''arrière-plan. Passé simple : action de premier plan, soudaine.</mark>'
+- titre: Discours direct ou indirect
+  difficulte: 2
+  type: application
+  enonce: |
+    Transformer au discours indirect : Il dit : « Je partirai demain. »
+  indice: Changement de personne et de temps.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Il dit qu''il partira le lendemain</mark> (ou, au passé : il dit qu''il partirait le lendemain).'

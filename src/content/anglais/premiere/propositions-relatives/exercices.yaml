@@ -38,3 +38,26 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>I can't believe what he said.</mark>
+- titre: Whose
+  difficulte: 2
+  type: application
+  enonce: |
+    Relier avec whose : a) This is the girl. Her father is a pilot. b) I met a writer. His books are famous.
+  indice: Whose remplace un possessif (her, his, their).
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) This is the girl whose father is a pilot. b) I met a writer whose books are famous.</mark>
+- titre: Le relatif effacé
+  difficulte: 3
+  type: application
+  enonce: |
+    Dans quelles phrases peut-on supprimer le relatif ? a) The book that I read was great. b) The man who lives here is a doctor. c) The film which we saw was boring.
+  indice: On peut l'omettre quand il est complément, pas quand il est sujet.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: 'a) that est complément de read : on peut dire The book I read. b) who est sujet de lives : impossible. c) which est complément : The film we saw.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>a et c : relatif complément, supprimable ; b : relatif sujet, obligatoire.</mark>'

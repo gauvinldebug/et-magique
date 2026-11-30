@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>I look forward to hearing from you.</mark>
+- titre: Stop to ou stop -ing
+  difficulte: 3
+  type: application
+  enonce: |
+    Traduire et expliquer la différence : a) He stopped smoking. b) He stopped to smoke.
+  indice: L'un arrête l'action, l'autre s'arrête pour la faire.
+  etapes:
+  - type: calcul
+    titre: a
+    texte: 'Il a arrêté de fumer : l''action de fumer cesse.'
+  - type: calcul
+    titre: b
+    texte: 'Il s''est arrêté pour fumer : to exprime le but.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Stop + -ing : cesser ; stop + to : s''arrêter pour.</mark> Même logique avec remember et forget.'
+- titre: Après une préposition
+  difficulte: 2
+  type: piege
+  enonce: |
+    Corriger : a) I'm interested in learn Chinese. b) She left without say goodbye. c) Thank you for help me.
+  indice: Après une préposition, le verbe prend la forme -ing.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) interested in learning ; b) without saying ; c) Thank you for helping me.</mark>

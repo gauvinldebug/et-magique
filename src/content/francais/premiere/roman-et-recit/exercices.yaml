@@ -38,3 +38,26 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>C'est le chevalier Des Grieux, personnage et narrateur, qui raconte sa passion pour Manon.</mark>
+- titre: Les fonctions de l'incipit
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelles sont les deux grandes fonctions d'un incipit de roman ?
+  indice: Informer et donner envie de lire.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Informer (personnages, lieu, époque) et séduire le lecteur pour qu'il continue.</mark>
+- titre: Les fonctions de la description
+  difficulte: 3
+  type: application
+  enonce: |
+    Quelles fonctions peut avoir une description dans un roman ?
+  indice: Elle n'est pas seulement décorative.
+  etapes:
+  - type: calcul
+    titre: Fonctions
+    texte: Rendre le récit vraisemblable, créer une atmosphère, révéler un personnage, annoncer la suite, porter un symbole.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La description informe, crée une atmosphère et porte du sens.</mark>

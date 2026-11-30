@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>C''est l''esthétique baroque : instabilité, illusion, fuite du temps.</mark>'
+- titre: Le e muet
+  difficulte: 3
+  type: application
+  enonce: |
+    Compter les syllabes de « Mignonne, allons voir si la rose » (Ronsard).
+  indice: Le e muet s'élide devant une voyelle.
+  etapes:
+  - type: calcul
+    titre: Découpage
+    texte: 'Mi-gnon-n(e) al-lons-voir-si-la-ro-se : le e de « Mignonne » s''élide devant « allons » ; celui de « rose » en fin de vers ne compte pas.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>8 syllabes : un octosyllabe.</mark>'
+- titre: La richesse des rimes
+  difficulte: 2
+  type: application
+  enonce: |
+    Classer ces rimes en pauvre, suffisante ou riche : a) ami / parti ; b) chanté / bonté ; c) image / sage.
+  indice: Compte les sons communs.
+  etapes:
+  - type: calcul
+    titre: Analyse
+    texte: 'a) un seul son commun, [i] : pauvre. b) deux sons, [t] et [e] : suffisante. c) deux sons, [a] et [ʒ] : suffisante.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) pauvre ; b) suffisante ; c) suffisante.</mark> Une rime riche a au moins trois sons communs, comme « tendresse / caresse » ([r], [ɛ], [s]).

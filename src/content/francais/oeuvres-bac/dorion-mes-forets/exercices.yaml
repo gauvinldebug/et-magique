@@ -38,3 +38,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>L'inquiétude écologique est présente, mais le recueil est d'abord une méditation sur le temps, la mémoire et le lien entre soi et le vivant.</mark>
+- titre: Bâtir un plan de dissertation
+  difficulte: 3
+  type: bac
+  enonce: |
+    Sujet : « Dans Mes forêts, la nature est-elle seulement un décor ? » Proposer un plan en trois parties, avec une idée directrice et un exemple tiré de l'œuvre pour chaque partie.
+  indice: Pars de l'idée du sujet, nuance-la, puis dépasse l'opposition.
+  etapes:
+  - type: calcul
+    titre: Partie 1
+    texte: 'La forêt est d''abord décrite : arbres, saisons, lumière, sous-bois.'
+  - type: calcul
+    titre: Partie 2
+    texte: 'Mais elle devient un miroir intérieur : la poète y lit le temps qui passe, la mémoire, ses propres blessures.'
+  - type: calcul
+    titre: Partie 3
+    texte: 'Enfin, la forêt fragile appelle à la protéger : le recueil lie l''intime et le souci du vivant.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un plan progressif, appuyé sur des passages précis de l'œuvre.</mark>
+- titre: Présenter l'œuvre à l'entretien
+  difficulte: 2
+  type: methode
+  enonce: |
+    À l'oral, l'examinateur te demande : « Présentez-moi l'œuvre que vous avez choisie. » Préparer une présentation de quatre ou cinq phrases.
+  indice: Auteur et date, sujet, ce qui t'a marqué, lien avec le parcours.
+  etapes:
+  - type: calcul
+    titre: Exemple
+    texte: Mes forêts est un recueil d'Hélène Dorion, poète québécoise, paru en 2021. Elle écrit en vers libres, avec beaucoup de blancs sur la page. La forêt y est à la fois un paysage et un reflet de soi. Cela correspond au parcours, qui relie la nature et l'intime.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une présentation courte et personnelle : l''examinateur veut voir que tu as lu l''œuvre et que tu en penses quelque chose.</mark>'

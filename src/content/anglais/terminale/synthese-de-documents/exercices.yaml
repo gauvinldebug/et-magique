@@ -38,3 +38,26 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il faut organiser par idées et faire dialoguer les documents dans chaque paragraphe.</mark>
+- titre: Reformuler sans recopier
+  difficulte: 3
+  type: methode
+  enonce: |
+    Document : « Fast fashion produces huge amounts of waste. » Reformuler cette idée en anglais sans reprendre les mêmes mots.
+  indice: Change les noms et la structure.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple : Cheap clothes that are quickly thrown away create a lot of rubbish.</mark> Reformuler montre qu''on a compris.'
+- titre: Conclure une synthèse
+  difficulte: 3
+  type: methode
+  enonce: |
+    Pour une synthèse de trois documents sur le télétravail, que doit contenir la conclusion ?
+  indice: Rappelle ce que les documents ont en commun et ce qui les oppose.
+  etapes:
+  - type: calcul
+    titre: Contenu
+    texte: Une réponse à la problématique, un rappel du point commun et de la divergence principale entre les documents, éventuellement une ouverture.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La conclusion répond à la question en s'appuyant sur les documents</mark>, sans avis personnel s'il n'est pas demandé.

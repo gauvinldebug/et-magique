@@ -38,3 +38,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Le Menteur est une comédie : quiproquos, valet comique, dénouement heureux.</mark>'
+- titre: Bâtir un plan de dissertation
+  difficulte: 3
+  type: bac
+  enonce: |
+    Sujet : « Dans Le Menteur, le mensonge est-il seulement un ressort comique ? » Proposer un plan en trois parties, avec une idée directrice et un exemple tiré de l'œuvre pour chaque partie.
+  indice: Pars de l'idée du sujet, nuance-la, puis dépasse l'opposition.
+  etapes:
+  - type: calcul
+    titre: Partie 1
+    texte: 'Oui, d''abord : les inventions de Dorante créent quiproquos et rebondissements, et Cliton commente avec humour.'
+  - type: calcul
+    titre: Partie 2
+    texte: 'Mais le mensonge a des conséquences : il humilie Géronte, son père, et brouille les sentiments de Dorante, qui confond Clarice et Lucrèce.'
+  - type: calcul
+    titre: Partie 3
+    texte: 'Le mensonge révèle aussi un talent d''invention, presque celui d''un poète ou d''un dramaturge : Corneille fait réfléchir sur le théâtre lui-même.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un plan progressif, appuyé sur des passages précis de l'œuvre.</mark>
+- titre: Présenter l'œuvre à l'entretien
+  difficulte: 2
+  type: methode
+  enonce: |
+    À l'oral, l'examinateur te demande : « Présentez-moi l'œuvre que vous avez choisie. » Préparer une présentation de quatre ou cinq phrases.
+  indice: Auteur et date, sujet, ce qui t'a marqué, lien avec le parcours.
+  etapes:
+  - type: calcul
+    titre: Exemple
+    texte: Le Menteur est une comédie de Corneille de 1644, inspirée d'une pièce espagnole. Dorante, jeune homme arrivé à Paris, ment sans cesse pour briller. Ce qui m'a frappé, c'est le plaisir qu'il prend à inventer, comme un auteur. La pièce interroge donc, comme le parcours, le lien entre mensonge et comédie.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une présentation courte et personnelle : l''examinateur veut voir que tu as lu l''œuvre et que tu en penses quelque chose.</mark>'

@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>He had to leave early.</mark>
+- titre: Possibilité passée
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : a) Il aurait pu tomber. b) Elle a peut-être oublié. c) Ils ne peuvent pas être partis si tôt.
+  indice: Modal + have + participe passé.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) He could have fallen. b) She may (ou might) have forgotten. c) They can't have left so early.</mark>
+- titre: Needn't have ou didn't need to
+  difficulte: 3
+  type: application
+  enonce: |
+    Expliquer la différence : a) You needn't have bought bread. b) You didn't need to buy bread.
+  indice: L'action a-t-elle eu lieu ?
+  etapes:
+  - type: calcul
+    titre: a
+    texte: Tu as acheté du pain, mais c'était inutile.
+  - type: calcul
+    titre: b
+    texte: Ce n'était pas nécessaire ; on ne sait pas si tu en as acheté (souvent, non).
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Needn''t have : l''action inutile a été faite.</mark>'

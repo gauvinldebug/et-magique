@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Par exemple : « Comment ce texte fait-il partager au lecteur l''angoisse du narrateur ? »</mark>'
+- titre: Rédiger l'introduction
+  difficulte: 3
+  type: methode
+  enonce: |
+    Quelles sont les étapes d'une introduction de commentaire ? Les mettre dans l'ordre : a) annonce du plan ; b) présentation du texte (auteur, œuvre, date, situation) ; c) projet de lecture ; d) amorce.
+  indice: On part du général pour arriver au texte.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>d, b, c, a.</mark> L'introduction ne contient pas encore d'analyse.
+- titre: Annoncer un plan
+  difficulte: 2
+  type: methode
+  enonce: |
+    Projet de lecture : « Comment le poète transforme-t-il un paysage en tableau de son âme ? » Proposer deux axes de commentaire.
+  indice: Un axe sur le paysage, un sur ce qu'il exprime.
+  etapes:
+  - type: calcul
+    titre: Axe 1
+    texte: Un paysage décrit avec précision.
+  - type: calcul
+    titre: Axe 2
+    texte: Un paysage qui exprime les sentiments du poète.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux axes complémentaires qui répondent ensemble au projet de lecture.</mark>

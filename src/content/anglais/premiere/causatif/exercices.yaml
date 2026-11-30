@@ -38,3 +38,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>My mum made me clean the kitchen.</mark>
+- titre: Have something done
+  difficulte: 2
+  type: application
+  enonce: |
+    Transformer avec have + objet + participe passé : a) A mechanic repaired my car. b) A hairdresser cut her hair. c) Someone will paint our house.
+  indice: Le sujet fait faire l'action par quelqu'un d'autre.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) I had my car repaired. b) She had her hair cut. c) We will have our house painted.</mark>
+- titre: Get someone to do
+  difficulte: 3
+  type: application
+  enonce: |
+    Traduire : a) Elle a convaincu son frère de l'aider. b) J'ai réussi à faire démarrer la voiture. c) Il a fait rire toute la classe.
+  indice: Get + personne + to + verbe ; get + objet + -ing pour mettre en marche ; make + personne + verbe sans to.
+  etapes:
+  - type: calcul
+    titre: a
+    texte: She got her brother to help her.
+  - type: calcul
+    titre: b
+    texte: I got the car going (ou started).
+  - type: calcul
+    titre: c
+    texte: He made the whole class laugh.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Get + to : persuader ; make sans to : provoquer ou obliger.</mark>'

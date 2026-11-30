@@ -38,3 +38,26 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Voltaire se moque de cet optimisme : les malheurs du conte le démentent sans cesse.</mark>'
+- titre: Convaincre, persuader, délibérer
+  difficulte: 2
+  type: application
+  enonce: |
+    Associer : a) s'adresser à la raison par des arguments ; b) toucher les émotions ; c) peser le pour et le contre.
+  indice: Trois stratégies argumentatives.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) convaincre ; b) persuader ; c) délibérer.</mark>
+- titre: Le dialogue argumentatif
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi un auteur choisit-il parfois la forme du dialogue pour argumenter (par exemple Diderot dans le Supplément au voyage de Bougainville) ?
+  indice: Pense à la confrontation des points de vue.
+  etapes:
+  - type: her
+    titre: Avantages
+    texte: Le dialogue confronte plusieurs thèses, rend l'argumentation vivante et laisse le lecteur juger.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le dialogue fait réfléchir plutôt qu'il n'impose</mark> ; il permet aussi de prudemment faire porter des idées audacieuses par des personnages.

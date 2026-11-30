@@ -38,3 +38,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Ce sont des poèmes recopiés et confiés à Paul Demeny à l'automne 1870 ; ils ne sont pas publiés par Rimbaud sous ce titre.</mark>
+- titre: Bâtir un plan de dissertation
+  difficulte: 3
+  type: bac
+  enonce: |
+    Sujet : « Le Cahier de Douai est-il seulement un recueil de révolte ? » Proposer un plan en trois parties, avec une idée directrice et un exemple tiré de l'œuvre pour chaque partie.
+  indice: Pars de l'idée du sujet, nuance-la, puis dépasse l'opposition.
+  etapes:
+  - type: calcul
+    titre: Partie 1
+    texte: 'Révolte, oui : contre la guerre (Le Dormeur du val), contre l''ordre bourgeois et les puissants.'
+  - type: calcul
+    titre: Partie 2
+    texte: 'Mais aussi plaisir et liberté : la fugue, la bohème, la sensualité (Ma Bohème, Roman).'
+  - type: calcul
+    titre: Partie 3
+    texte: 'La révolte est surtout poétique : Rimbaud s''émancipe des modèles et des règles, en jouant avec le sonnet.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un plan progressif, appuyé sur des passages précis de l'œuvre.</mark>
+- titre: Présenter l'œuvre à l'entretien
+  difficulte: 2
+  type: methode
+  enonce: |
+    À l'oral, l'examinateur te demande : « Présentez-moi l'œuvre que vous avez choisie. » Préparer une présentation de quatre ou cinq phrases.
+  indice: Auteur et date, sujet, ce qui t'a marqué, lien avec le parcours.
+  etapes:
+  - type: calcul
+    titre: Exemple
+    texte: Le Cahier de Douai rassemble vingt-deux poèmes écrits par Rimbaud en 1870, à seize ans. Il y parle de fugue, de guerre, d'amour. J'aime Ma Bohème, où il se décrit en poète vagabond. Le parcours Émancipations créatrices montre un jeune poète qui se libère de tout, y compris des règles.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une présentation courte et personnelle : l''examinateur veut voir que tu as lu l''œuvre et que tu en penses quelque chose.</mark>'

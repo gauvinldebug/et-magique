@@ -38,3 +38,26 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Mieux vaut connaître à fond les quatre œuvres choisies par son professeur, avec leur parcours, en les ayant lues.</mark>
+- titre: Les deux épreuves
+  difficulte: 2
+  type: application
+  enonce: |
+    Compléter : l'écrit de français dure ___ heures et propose un ___ ou une ___. L'oral dure ___ minutes : une explication de texte avec une question de grammaire (___ minutes), puis un entretien sur l'œuvre choisie (___ minutes).
+  indice: L'oral est précédé de 30 minutes de préparation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>4 heures ; un commentaire ou une dissertation ; 20 minutes : 12 minutes puis 8 minutes.</mark>'
+- titre: Le récapitulatif
+  difficulte: 2
+  type: methode
+  enonce: |
+    À quoi sert le récapitulatif (liste des textes) remis à l'examinateur à l'oral ? Que doit-il contenir ?
+  indice: C'est la liste des textes étudiés en classe.
+  etapes:
+  - type: calcul
+    titre: Contenu
+    texte: Les textes étudiés en explication pour chaque objet d'étude et l'œuvre choisie par l'élève pour l'entretien.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''examinateur y choisit le texte à expliquer</mark> : tous les textes doivent donc être révisés.'

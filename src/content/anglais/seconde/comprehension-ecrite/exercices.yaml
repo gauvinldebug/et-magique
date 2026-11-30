@@ -38,3 +38,26 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>C'est une fille très raisonnable. (sensible en français = sensitive)</mark>
+- titre: L'idée principale
+  difficulte: 2
+  type: methode
+  enonce: |
+    Paragraphe : « Many teenagers say they feel tired at school. Scientists explain that their body clock changes during adolescence: they fall asleep later. Some schools in the US have decided to start classes later. » Résumer l'idée principale en une phrase en français.
+  indice: Repère le problème, l'explication et la solution.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les adolescents sont fatigués car leur horloge biologique se décale ; certaines écoles commencent donc plus tard.</mark>
+- titre: Repérer le point de vue
+  difficulte: 3
+  type: methode
+  enonce: |
+    Dans la phrase « Sadly, the government has once again ignored young people », quels mots montrent l'opinion de l'auteur ?
+  indice: Cherche les adverbes et les mots qui jugent.
+  etapes:
+  - type: calcul
+    titre: Indices
+    texte: « Sadly » exprime un regret ; « once again » suggère que ce n'est pas la première fois ; « ignored » est un verbe critique.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''auteur critique le gouvernement</mark> : il ne se contente pas d''informer.'

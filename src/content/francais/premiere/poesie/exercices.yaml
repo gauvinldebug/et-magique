@@ -38,3 +38,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Il faut montrer comment le texte rend cet ennui sensible : images d''enfermement, rythme lourd, ciel « bas et lourd » qui pèse « comme un couvercle ».</mark>'
+- titre: Le sonnet
+  difficulte: 2
+  type: application
+  enonce: |
+    Décrire la forme d'un sonnet.
+  indice: Quatorze vers.
+  etapes:
+  - type: calcul
+    titre: Forme
+    texte: Deux quatrains puis deux tercets, souvent en alexandrins ; le dernier vers est la chute.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>14 vers : deux quatrains et deux tercets.</mark>'
+- titre: Enjambement et rejet
+  difficulte: 3
+  type: application
+  enonce: |
+    Définir l'enjambement et le rejet. Quel effet peut produire un rejet ?
+  indice: Le rejet met un mot en valeur.
+  etapes:
+  - type: calcul
+    titre: Enjambement
+    texte: La phrase se poursuit sur le vers suivant sans pause.
+  - type: calcul
+    titre: Rejet
+    texte: Un mot court, rejeté au début du vers suivant, qui achève la phrase.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le rejet met en valeur le mot isolé</mark>, souvent pour surprendre ou insister.

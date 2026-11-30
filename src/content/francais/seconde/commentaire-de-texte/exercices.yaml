@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Axes
     texte: <mark>1. Une tempête décrite comme un monstre (personnifications, sons). 2. Le regard d'un enfant terrifié (point de vue interne, phrases courtes, exclamations).</mark>
+- titre: Citer correctement
+  difficulte: 2
+  type: methode
+  enonce: |
+    Corriger cette citation mal intégrée : « Le héros est triste. Citation : « je suis seul au monde » ligne 4. »
+  indice: Intègre la citation dans ta phrase, avec la ligne entre parenthèses.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple : le héros exprime sa solitude lorsqu''il affirme « je suis seul au monde » (l. 4).</mark>'
+- titre: Un champ lexical pour un axe
+  difficulte: 2
+  type: methode
+  enonce: |
+    Dans un texte, on relève : « nuit », « ombre », « noir », « tombe », « froid ». Quel champ lexical ? Quelle idée d'axe peut-on en tirer ?
+  indice: Ces mots évoquent ensemble une même atmosphère.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Champ lexical de l''obscurité et de la mort : axe possible, « une atmosphère funèbre ».</mark>'
