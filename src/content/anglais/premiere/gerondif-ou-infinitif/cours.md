@@ -52,7 +52,7 @@ Avec un **complément** : *want / ask / tell / expect + personne + to + base*. *
 <div class="etape o">
 
 - **stop** : *I stopped smoking* (j'ai arrêté de fumer) / *I stopped to smoke* (je me suis arrêté pour fumer).
-- **remember** : *I remember locking the door* (je me souviens de l'avoir fermée) / *Remember to lock the door* (pense à la fermer).
+- **remember** : *I remember locking the door* (je me souviens de l'avoir fermée à clé) / *Remember to lock the door* (pense à la fermer à clé).
 - **forget** : *I'll never forget meeting her* (souvenir) / *Don't forget to call* (ne pas oublier de faire).
 - **try** : *Try restarting your computer* (essaie, pour voir) / *I tried to open the window, but it was stuck* (j'ai fait l'effort).
 - **regret** : *I regret saying that* (je regrette de l'avoir dit) / *I regret to inform you* (j'ai le regret de vous informer).
