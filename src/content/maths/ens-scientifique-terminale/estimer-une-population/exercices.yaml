@@ -78,3 +78,16 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>Environ 600 grenouilles, entre 530 et 691 au niveau de confiance 95 %</mark>.
+  - titre: Intervalle de confiance
+    difficulte: 2
+    type: application
+    enonce: |
+      Sur $n = 100$ individus, la fréquence observée est $f = 0{,}3$. Donne l'intervalle $\left[f - \frac{1}{\sqrt n}\,;\,f + \frac{1}{\sqrt n}\right]$.
+    indice: $\sqrt{100} = 10$.
+    etapes:
+    - type: calcul
+      titre: Calcul
+      texte: $\frac{1}{10} = 0{,}1$ ; intervalle $[0{,}2\,;0{,}4]$.
+    - type: conc
+      titre: Conclusion
+      texte: <mark>La proportion est estimée entre 20 % et 40 %.</mark>

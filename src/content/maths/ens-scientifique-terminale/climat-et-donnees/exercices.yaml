@@ -79,3 +79,16 @@ exercices:
         titre: Conclusion
         texte: >-
           <mark>Environ +1,8 °C en 2050 et +2 °C vers 2060</mark>, si la tendance se poursuivait sans changement.
+  - titre: Le taux de CO₂
+    difficulte: 2
+    type: application
+    enonce: |
+      La concentration de CO₂ passe de $280$ ppm (1850) à $420$ ppm (2024). Calcule le taux d'évolution.
+    indice: (arrivée − départ) / départ.
+    etapes:
+    - type: calcul
+      titre: Calcul
+      texte: $\dfrac{420 - 280}{280} = 0{,}5$.
+    - type: conc
+      titre: Conclusion
+      texte: <mark>Hausse de 50 %.</mark>

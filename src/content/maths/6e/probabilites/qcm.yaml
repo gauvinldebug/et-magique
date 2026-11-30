@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Une probabilité est entre 0 et 1.
   revoir: cours
+- question: 'Dans un sac de 3 billes rouges et 1 bleue, la probabilité de tirer une bleue est :'
+  choix:
+  - $\frac{1}{3}$
+  - $\frac{3}{4}$
+  - $1$
+  - $\frac{1}{4}$
+  bonne: 3
+  explication: 1 bille bleue sur 4 billes en tout.
+  revoir: cours

@@ -77,3 +77,19 @@ exercices:
         titre: Conclusion
         texte: >-
           <mark>L'équilibre est atteint dès la deuxième génération ; la population réelle n'y est pas</mark>, signe d'unions non aléatoires ou de sélection.
+  - titre: Fréquence des porteurs
+    difficulte: 2
+    type: application
+    enonce: |
+      Une maladie récessive touche $1$ personne sur $10\,000$ ($q^2 = 0{,}0001$). Calcule la fréquence des porteurs sains $2pq$.
+    indice: $q = \sqrt{q^2}$.
+    etapes:
+    - type: calcul
+      titre: q et p
+      texte: $q = 0{,}01$, $p = 0{,}99$.
+    - type: calcul
+      titre: Porteurs
+      texte: $2 \times 0{,}99 \times 0{,}01 \approx 0{,}02$.
+    - type: conc
+      titre: Conclusion
+      texte: <mark>Environ 2 % de porteurs sains.</mark>

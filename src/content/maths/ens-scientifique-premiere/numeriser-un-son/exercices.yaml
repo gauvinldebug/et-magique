@@ -73,3 +73,16 @@ exercices:
         titre: Conclusion
         texte: >-
           <mark>Fréquences reproduites jusqu'à 4 kHz, appel de 2,4 Mo</mark>, et une musique privée de ses aigus.
+  - titre: Taille d'un fichier
+    difficulte: 2
+    type: application
+    enonce: |
+      Un son mono est échantillonné à $8\,000$ Hz sur $8$ bits. Quelle taille pour $10$ s, en octets ?
+    indice: 8 bits = 1 octet.
+    etapes:
+    - type: calcul
+      titre: Calcul
+      texte: $8\,000 \times 1 \times 10 = 80\,000$ octets.
+    - type: conc
+      titre: Conclusion
+      texte: <mark>80 000 octets, soit 80 ko.</mark>

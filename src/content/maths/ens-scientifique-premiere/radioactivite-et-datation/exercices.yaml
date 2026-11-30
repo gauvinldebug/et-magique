@@ -75,3 +75,19 @@ exercices:
         titre: Conclusion
         texte: >-
           <mark>L'os a entre 17 190 et 22 920 ans, environ 19 000 ans</mark>.
+  - titre: Le carbone 14
+    difficulte: 2
+    type: application
+    enonce: |
+      La demi-vie du carbone 14 est $5\,730$ ans. Un os contient $\frac{1}{8}$ de son carbone 14 initial. Quel est son âge ?
+    indice: $\frac{1}{8} = \left(\frac{1}{2}\right)^3$.
+    etapes:
+    - type: calcul
+      titre: Demi-vies
+      texte: 3 demi-vies.
+    - type: calcul
+      titre: Âge
+      texte: $3 \times 5\,730 = 17\,190$ ans.
+    - type: conc
+      titre: Conclusion
+      texte: <mark>Environ 17 000 ans.</mark>

@@ -77,3 +77,16 @@ exercices:
         titre: Conclusion
         texte: >-
           <mark>La quinte tempérée est trop basse d'environ 0,1 %</mark> : presque inaudible, et en échange toutes les tonalités sont jouables.
+  - titre: Une quinte au-dessus
+    difficulte: 1
+    type: application
+    enonce: |
+      Quelle est la fréquence de la note une quinte au-dessus de $440$ Hz (rapport $\frac{3}{2}$) ?
+    indice: Multiplie par 3/2.
+    etapes:
+    - type: calcul
+      titre: Calcul
+      texte: $440 \times \frac{3}{2} = 660$ Hz.
+    - type: conc
+      titre: Conclusion
+      texte: <mark>660 Hz.</mark>

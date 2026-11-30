@@ -71,3 +71,19 @@ exercices:
       - type: conc
         titre: Question 3
         texte: <mark>La propagation est la plus rapide au bout de 3 jours</mark>, puis elle ralentit.
+  - titre: Point d'inflexion
+    difficulte: 2
+    type: application
+    enonce: |
+      Soit $f(x) = x^3 - 3x^2$. Trouve le point d'inflexion.
+    indice: Annule $f''$.
+    etapes:
+    - type: calcul
+      titre: Dérivées
+      texte: $f'(x) = 3x^2 - 6x$, $f''(x) = 6x - 6$.
+    - type: calcul
+      titre: Signe
+      texte: $f''$ s'annule et change de signe en $x = 1$ ; $f(1) = -2$.
+    - type: conc
+      titre: Conclusion
+      texte: <mark>Point d'inflexion $(1\,;-2)$.</mark>

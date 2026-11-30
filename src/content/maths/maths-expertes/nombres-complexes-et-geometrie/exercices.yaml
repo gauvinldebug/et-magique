@@ -70,3 +70,16 @@ exercices:
       - type: conc
         titre: Question 2
         texte: <mark>$ABC$ est rectangle isocèle en $A$</mark>. $C$ s'obtient en faisant tourner $B$ d'un quart de tour autour de $A$.
+  - titre: Une rotation
+    difficulte: 2
+    type: application
+    enonce: |
+      Donne l'image de $z = 2$ par la rotation de centre $O$ et d'angle $\frac{\pi}{2}$.
+    indice: Multiplie par $e^{i\pi/2} = i$.
+    etapes:
+    - type: calcul
+      titre: Calcul
+      texte: $2 \times i = 2i$.
+    - type: conc
+      titre: Conclusion
+      texte: <mark>L'image est $2i$.</mark>

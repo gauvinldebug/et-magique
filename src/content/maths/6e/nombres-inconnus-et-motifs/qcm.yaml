@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: On ne garde que des barres égales.
   revoir: cours
+- question: 'Un nombre multiplié par 4 donne 36. Ce nombre est :'
+  choix:
+  - '144'
+  - '9'
+  - '32'
+  - '40'
+  bonne: 1
+  explication: 'On fait l''opération inverse : 36 ÷ 4 = 9.'
+  revoir: cours

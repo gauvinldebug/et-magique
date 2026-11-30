@@ -70,3 +70,16 @@ exercices:
       - type: conc
         titre: Question 3
         texte: <mark>$P(X \ge 1) = 1 - 0{,}2^5 = 0{,}99968$</mark>.
+  - titre: Loi binomiale
+    difficulte: 2
+    type: application
+    enonce: |
+      On lance 3 fois une pièce équilibrée. Calcule $P(X = 2)$, où $X$ compte les piles.
+    indice: $\binom{3}{2} p^2 (1-p)$.
+    etapes:
+    - type: calcul
+      titre: Calcul
+      texte: $\binom{3}{2} \times 0{,}5^2 \times 0{,}5 = 3 \times 0{,}125 = 0{,}375$.
+    - type: conc
+      titre: Conclusion
+      texte: <mark>$P(X = 2) = 0{,}375$.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Le petit triangle est plus petit.
   revoir: cours
+- question: 'Si $\dfrac{AM}{AB} = \dfrac{AN}{AC} = \dfrac{2}{5}$ et $AB = 10$, alors $AM$ vaut :'
+  choix:
+  - $4$
+  - $2$
+  - $5$
+  - $25$
+  bonne: 0
+  explication: $AM = \dfrac{2}{5} \times 10 = 4$.
+  revoir: cours
