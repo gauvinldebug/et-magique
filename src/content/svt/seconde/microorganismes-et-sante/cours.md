@@ -59,6 +59,11 @@ Quand une grande partie de la population est vaccinée, le pathogène circule ma
 
 En 1928, Alexander Fleming retrouve une boîte de culture de staphylocoques contaminée par une moisissure, *Penicillium*. Tout autour de la moisissure, une zone claire : les bactéries n'y ont pas poussé, ou ont été détruites. Plus loin, les colonies sont normales.
 
+<figure class="document">
+<a href="/documents/svt/seconde/microorganismes-et-sante-1.webp"><img src="/documents/svt/seconde/microorganismes-et-sante-1.webp" width="960" height="778" alt="Petit boîtier en laiton gravé « Penicillium mould, from Professor Alexander Fleming, 1935 », avec la culture visible derrière une vitre ronde" loading="lazy" decoding="async"></a>
+<figcaption><strong>Une culture de Penicillium offerte par Fleming en 1935.</strong> Fleming a conservé la souche de 1928 et en a envoyé des échantillons à d'autres chercheurs, comme celui-ci, donné à Douglas Macleod. <span class="credit">Science Museum, Londres. <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="license noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sample_of_penicillin_mould_presented_by_Alexander_Fleming_to_Douglas_Macleod,_1935_(9672239344).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : la moisissure produit une substance qui diffuse dans la gélose et tue les bactéries. Fleming l'appelle **pénicilline**. Purifiée au début des années 1940, elle devient le premier antibiotique utilisé à grande échelle. Fleming avertit dès 1945 que les bactéries pourraient devenir résistantes si on l'utilise mal.
 
 

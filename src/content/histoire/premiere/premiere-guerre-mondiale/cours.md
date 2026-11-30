@@ -69,6 +69,17 @@ Le **traité de Versailles** (28 juin 1919) est imposé à l'Allemagne sans nég
 
 Les empires allemand, austro-hongrois, russe et ottoman disparaissent ; de nouveaux États naissent (Pologne, Tchécoslovaquie, Yougoslavie). La **Société des Nations** (SDN) est créée pour éviter une nouvelle guerre.
 
+## Document : une tranchée près de Verdun
+
+<figure class="document">
+<a href="/documents/histoire/premiere/premiere-guerre-mondiale-1.webp"><img src="/documents/histoire/premiere/premiere-guerre-mondiale-1.webp" width="960" height="984" alt="Photographie en noir et blanc : des soldats français assis dans une tranchée étroite aux parois de terre, l&#x27;un torse nu en train de recoudre ses vêtements" loading="lazy" decoding="async"></a>
+<figcaption><strong>Soldats du 164e régiment d'infanterie dans une tranchée de première ligne, près de Verdun, 1916.</strong> Photographie de l'agence Rol, publiée sous le contrôle de la censure. <span class="credit">Agence Rol (Gallica, BnF). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Soldats_de_1%C3%A8re_ligne_du_164%C3%A8me_d%27infanterie_dans_une_tranch%C3%A9e_r%C3%A9gion_de_Verdun_1916_Agence_Rol_btv1b6951876f_1.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : quelques soldats attendent dans une tranchée creusée dans la terre, renforcée de planches. L'un raccommode ses vêtements, les autres discutent ou se reposent, le fusil à portée de main. Le numéro 164, celui du régiment, se lit sur le couvre-chef d'un soldat. La scène est calme : c'est l'essentiel de la vie au front, de longues heures d'attente entre deux bombardements ou deux attaques.
+
+**Ce qu'il faut comprendre** : à Verdun, de février à décembre 1916, Français et Allemands perdent au total environ 300 000 morts pour quelques kilomètres de terrain. La boue, le froid, les rats, les poux et la peur font partie du quotidien. Mais une photo de presse de 1916 ne montre pas tout : la censure interdit les images de cadavres ou de soldats découragés, pour ne pas briser le moral à l'arrière. Il faut donc la croiser avec d'autres sources, comme les lettres de poilus.
+
 ## Les pièges
 
 - L'**armistice** (11 novembre 1918) arrête les combats ; le **traité** (1919) fixe la paix. Ce sont deux choses différentes.

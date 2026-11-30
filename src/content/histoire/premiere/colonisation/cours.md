@@ -64,6 +64,17 @@ Les colonisés ne restent pas passifs : révoltes (Kabylie en 1871, Madagascar e
 
 L'empire est présenté comme une fierté nationale : cartes dans les salles de classe, publicités, et surtout l'**Exposition coloniale de 1931** à Vincennes, qui attire près de 8 millions de visiteurs. Des colonisés y sont parfois exposés dans des reconstitutions de villages, comme au zoo : ce sont les « **zoos humains** ».
 
+## Document : l'affiche de l'Exposition coloniale de 1931
+
+<figure class="document">
+<a href="/documents/histoire/premiere/colonisation-1.webp"><img src="/documents/histoire/premiere/colonisation-1.webp" width="755" height="1000" alt="Affiche de 1931 : les visages de quatre personnes de peuples colonisés, un homme coiffé d&#x27;un turban blanc, une femme, un homme noir et un enfant au chapeau conique, sous le titre « Exposition coloniale internationale, Paris 1931 » et le slogan « Le tour du monde en un jour »" loading="lazy" decoding="async"></a>
+<figcaption><strong>Affiche de l'Exposition coloniale internationale, par Victor Jean Desmeures, 1931.</strong> <span class="credit">Victor Jean Desmeures. <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="license noopener">CC0</a>, <a href="https://commons.wikimedia.org/wiki/File:Affiche_exposition_coloniale_internationale.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : l'affiche invite à visiter l'exposition organisée à Paris, au bois de Vincennes, de mai à novembre 1931. Elle rassemble les visages de quatre habitants des colonies, venus d'Afrique du Nord, d'Afrique noire et d'Asie. Le slogan promet « le tour du monde en un jour » : on y visite des pavillons et des reconstitutions de villages, comme une réplique du temple d'Angkor.
+
+**Ce qu'il faut comprendre** : l'exposition, qui attire des millions de visiteurs, sert à convaincre les Français que leur **empire** est une richesse et une fierté. Les peuples colonisés y sont présentés comme exotiques et pittoresques, jamais comme des égaux. C'est un outil de **propagande** : il célèbre la « mission civilisatrice » et passe sous silence la violence de la conquête, le travail forcé et les révoltes. Des opposants, comme les surréalistes et le Parti communiste, organisent d'ailleurs une contre-exposition.
+
 ## Les pièges
 
 - Ne pas confondre **colonie** et **protectorat** : dans un protectorat (Tunisie, Maroc), le souverain local reste en place, mais la France contrôle tout.

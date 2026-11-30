@@ -62,7 +62,10 @@ Les espaces **ouverts sur le monde** (métropoles, ports, technopôles, régions
 
 ## Document : le site d'Airbus à Toulouse
 
-> Une photographie aérienne montre, à Blagnac près de Toulouse, d'immenses halls d'assemblage blancs, une piste d'aéroport, des parkings, et des avions en cours de finition. À proximité, des entreprises sous-traitantes et des écoles d'ingénieurs.
+<figure class="document">
+<a href="/documents/histoire/3e/espaces-productifs-1.webp"><img src="/documents/histoire/3e/espaces-productifs-1.webp" width="960" height="703" alt="Vue aérienne de l&#x27;aéroport de Toulouse-Blagnac : une longue piste, de grands halls d&#x27;assemblage et des dizaines d&#x27;avions garés sur les parkings" loading="lazy" decoding="async"></a>
+<figcaption><strong>Le site d'Airbus à Toulouse-Blagnac.</strong> Vue d'avion. Le long de la piste, les halls d'assemblage, les parkings d'avions en finition et, autour, les entreprises sous-traitantes. <span class="credit">Photographie : Hynek Moravec. <a href="https://creativecommons.org/licenses/by/3.0" target="_blank" rel="license noopener">CC BY 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:TLS_factory_7413v.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
 
 **Ce que montre ce document** : l'aéronautique est un espace productif **mondialisé**. Des pièces fabriquées dans plusieurs pays européens arrivent à Toulouse pour l'assemblage final ; les avions sont vendus dans le monde entier. Le site rassemble industrie, recherche et formation : c'est un exemple de **pôle de compétitivité**.
 

@@ -62,6 +62,11 @@ Pour grandir et réparer les tissus, les cellules se divisent par **mitose**. Av
 
 En 1959, en France, Jérôme Lejeune, Marthe Gautier et Raymond Turpin publient leur observation du caryotype d'enfants porteurs de ce qu'on appelait alors le « mongolisme ». Ils comptent **47 chromosomes** au lieu de 46 : il y a **trois** chromosomes 21 au lieu de deux.
 
+<figure class="document">
+<a href="/documents/svt/3e/genetique-et-heredite-1.webp"><img src="/documents/svt/3e/genetique-et-heredite-1.webp" width="929" height="1000" alt="Schéma de caryotype : les chromosomes rangés par paires et par taille, avec trois chromosomes à la place 21" loading="lazy" decoding="async"></a>
+<figcaption><strong>Caryotype schématique d'une personne porteuse de trisomie 21.</strong> Les chromosomes sont rangés par paires, du plus grand au plus petit. À la place 21, il y en a trois au lieu de deux : 47 en tout. La dernière paire est XY chez un garçon, XX chez une fille. <span class="credit">National Human Genome Research Institute (NHGRI). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Down_Syndrome_Karyotype.png" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : c'est la première fois qu'une particularité du développement est reliée à une anomalie du **nombre** de chromosomes. Elle survient le plus souvent lors de la formation d'un gamète, quand une paire ne se sépare pas. L'expression « trisomie 21 » vient de là. Le rôle de Marthe Gautier, qui a réalisé les cultures cellulaires, a longtemps été oublié.
 
 ## Retour au problème

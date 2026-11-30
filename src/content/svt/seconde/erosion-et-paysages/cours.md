@@ -51,6 +51,11 @@ Les humains modifient les paysages : carrières, barrages qui retiennent les sé
 
 À Huelgoat, en Bretagne, ou au Sidobre, dans le Tarn, d'énormes boules de granite arrondies s'entassent dans les sous-bois. Autour d'elles, le sol est fait d'un sable grossier, l'**arène granitique**, où l'on reconnaît des grains de quartz intacts et des particules d'argile.
 
+<figure class="document">
+<a href="/documents/svt/seconde/erosion-et-paysages-1.webp"><img src="/documents/svt/seconde/erosion-et-paysages-1.webp" width="960" height="640" alt="Énormes blocs de granite arrondis, couverts de mousse, entassés dans un sous-bois" loading="lazy" decoding="async"></a>
+<figcaption><strong>Le chaos de Huelgoat, dans le Finistère.</strong> Les blocs arrondis sont les restes d'un massif de granite altéré le long de ses fissures, puis dégagé par l'eau qui a emporté l'arène. <span class="credit">Photographie : Kev22. <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="license noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Huelgoat_-_Chaos_01.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : l'eau s'infiltre dans les fissures du granite et attaque chimiquement certains minéraux, comme les feldspaths, qui se transforment en argile. Le quartz résiste. La roche se défait en sable le long des fissures, et les blocs s'arrondissent par les angles, attaqués de plusieurs côtés à la fois. L'eau de ruissellement emporte ensuite le sable : il ne reste que les boules.
 
 

@@ -69,6 +69,11 @@ La guerre froide se jouait à deux. Depuis 1991, d'autres joueurs s'assoient à 
 >
 > <cite>Résolution 678 du Conseil de sécurité de l'ONU, 29 novembre 1990</cite>
 
+<figure class="document">
+<a href="/documents/histoire/terminale/monde-depuis-1990-1.webp"><img src="/documents/histoire/terminale/monde-depuis-1990-1.webp" width="500" height="331" alt="Paysage désertique parsemé d&#x27;arbustes, avec à l&#x27;horizon plusieurs puits de pétrole en flammes sous d&#x27;épaisses fumées noires" loading="lazy" decoding="async"></a>
+<figcaption><strong>Puits de pétrole en feu au Koweït, 1991.</strong> En se retirant, l'armée irakienne incendie plus de 600 puits. Les derniers feux ne sont éteints qu'en novembre 1991. <span class="credit">Armée des États-Unis. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:BrennendeOelquellenKuwait1991.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : pour la première fois depuis la Corée, le Conseil de sécurité autorise l'usage de la force, parce que l'URSS ne bloque plus. La fin de la guerre froide semble permettre à l'ONU de jouer son rôle. En 2003, à l'inverse, les États-Unis attaquent l'Irak **sans** autorisation, ce qui montre les limites de ce « nouvel ordre ».
 
 ## Les pièges

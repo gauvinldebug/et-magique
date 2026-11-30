@@ -70,6 +70,11 @@ Dans les Vosges, la tourbière de la Grande Pile a accumulé des sédiments sans
 | glaciaire | graminées, armoises | steppe froide, presque sans arbres |
 | interglaciaire | chêne, noisetier, orme | forêt tempérée |
 
+<figure class="document">
+<a href="/documents/svt/terminale/climats-du-passe-1.webp"><img src="/documents/svt/terminale/climats-du-passe-1.webp" width="960" height="731" alt="Grains de pollen de formes variées, sphériques, épineux ou allongés, vus au microscope électronique et colorisés" loading="lazy" decoding="async"></a>
+<figcaption><strong>Des grains de pollen au microscope électronique.</strong> Images colorisées. Chaque espèce produit un pollen de forme reconnaissable, et sa paroi résiste des dizaines de milliers d'années dans la tourbe. <span class="credit">Dartmouth Electron Microscope Facility, Dartmouth College. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Misc_pollen_colorized.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : chaque plante a des exigences de température et d'humidité. En identifiant les pollens d'une couche, on reconstitue la végétation, donc le climat, de l'époque. Les forêts reviennent quand le climat se réchauffe et reculent quand il se refroidit.
 
 ## Retour au problème

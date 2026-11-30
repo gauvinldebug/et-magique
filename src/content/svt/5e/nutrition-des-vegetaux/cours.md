@@ -62,6 +62,11 @@ Expérience : on cache une partie d'une feuille avec un cache opaque, on laisse 
 
 Au XVIIe siècle, le médecin flamand Jan Baptist Van Helmont plante une jeune pousse de saule de 5 livres (environ 2 kg) dans un pot contenant 200 livres de terre séchée. Pendant cinq ans, il n'ajoute que de l'eau de pluie. Au bout de cinq ans, le saule pèse environ 169 livres. La terre, séchée et repesée, n'a perdu qu'environ 2 onces, soit une soixantaine de grammes.
 
+<figure class="document">
+<a href="/documents/svt/5e/nutrition-des-vegetaux-1.webp"><img src="/documents/svt/5e/nutrition-des-vegetaux-1.webp" width="601" height="1000" alt="Gravure ancienne représentant Jan Baptist Van Helmont" loading="lazy" decoding="async"></a>
+<figcaption><strong>Jan Baptist Van Helmont (1579-1644).</strong> Gravure de Robert Cooper. Médecin et chimiste, il a été l'un des premiers à peser avant et après une expérience. <span class="credit">Robert Cooper, gravure. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:John_Baptist_van_Helmont,_PA07845.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : la plante n'a pas « mangé » la terre. Van Helmont en conclut, à tort, que toute la matière venait de l'eau. On sait aujourd'hui que l'eau compte, mais que l'essentiel de la masse sèche vient du **dioxyde de carbone de l'air**, transformé par la photosynthèse. La petite perte de terre correspond aux sels minéraux.
 
 

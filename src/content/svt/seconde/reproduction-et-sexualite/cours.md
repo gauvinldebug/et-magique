@@ -65,6 +65,11 @@ La sexualité ne se réduit pas à la reproduction. Le plaisir fait intervenir l
 
 En 1849, Arnold Berthold castre de jeunes coqs. Ils ne développent pas de crête, ne chantent pas et ne se battent pas. Chez d'autres coqs castrés, il greffe un testicule ailleurs dans l'abdomen, sans le relier à aucun nerf. Ces coqs-là se développent normalement : crête, chant, comportement de coq.
 
+<figure class="document">
+<a href="/documents/svt/seconde/reproduction-et-sexualite-1.webp"><img src="/documents/svt/seconde/reproduction-et-sexualite-1.webp" width="960" height="743" alt="Coq au plumage roux et noir, avec une grande crête rouge et des barbillons" loading="lazy" decoding="async"></a>
+<figcaption><strong>Un coq adulte.</strong> La grande crête rouge, le chant et le comportement de combat sont les caractères que Berthold observait chez ses coqs. <span class="credit">Photographie : Sinikka Halme. <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="license noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Rooster_03.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : le testicule agit sur le corps **par le sang**, et non par les nerfs, puisque le testicule greffé n'a aucune connexion nerveuse. On sait aujourd'hui que cette substance est une hormone, la **testostérone**.
 
 ## Retour au problème

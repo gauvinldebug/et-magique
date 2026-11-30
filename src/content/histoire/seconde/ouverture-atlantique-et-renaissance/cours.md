@@ -88,6 +88,17 @@ Les grandes découvertes déplacent le centre de gravité de l'économie europé
 3. **Expliquer avec ses connaissances** : la chute démographique est aussi due aux maladies venues d'Europe, contre lesquelles les Amérindiens n'avaient aucune défense.
 4. **Prendre du recul** : Las Casas dénonce pour obtenir des réformes ; il exagère peut-être certains chiffres, mais son témoignage révèle un vrai débat, tranché en partie à Valladolid.
 
+## Document : le planisphère de Cantino
+
+<figure class="document">
+<a href="/documents/histoire/seconde/ouverture-atlantique-et-renaissance-1.webp"><img src="/documents/histoire/seconde/ouverture-atlantique-et-renaissance-1.webp" width="960" height="451" alt="Carte du monde de 1502 sur parchemin : l&#x27;Afrique et l&#x27;Europe très précises, la côte du Brésil et les Antilles à gauche, une ligne verticale qui coupe l&#x27;Atlantique" loading="lazy" decoding="async"></a>
+<figcaption><strong>Le planisphère de Cantino, 1502.</strong> Carte portugaise anonyme, conservée à Modène, en Italie. <span class="credit">Cartographe portugais anonyme (Bibliothèque Estense, Modène). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Cantino_planisphere_(1502).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : cette carte est copiée en secret à Lisbonne en 1502, puis emportée en Italie par Alberto Cantino, un agent du duc de Ferrare. Elle montre le monde tel que les Portugais le connaissent dix ans après le premier voyage de Colomb. Les côtes de l'Afrique, longées depuis des décennies, sont dessinées avec précision jusqu'à l'océan Indien. À l'ouest apparaissent les Antilles et un morceau du Brésil, atteint par Cabral en 1500. Une ligne verticale traverse l'Atlantique : c'est la limite fixée par le **traité de Tordesillas** de 1494.
+
+**Ce qu'il faut comprendre** : à l'ouest de cette ligne, les terres reviennent à la Castille, à l'est au Portugal. Deux royaumes se partagent ainsi un monde qu'ils connaissent à peine, sans consulter les peuples qui y vivent. La carte était un secret d'État, car elle donnait les routes vers les richesses. L'intérieur de l'Amérique, encore inconnu, reste vide.
+
 ## Les pièges
 
 - Colomb n'a pas « découvert » l'Amérique pour ses habitants, qui y vivaient depuis des millénaires. On dit plutôt qu'il y est **arrivé**.

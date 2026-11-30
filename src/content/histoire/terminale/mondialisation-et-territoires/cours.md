@@ -70,6 +70,11 @@ La mondialisation est critiquée : délocalisations, inégalités, pollution du 
 
 > Un schéma montre le parcours d'un smartphone : conception et design en Californie, puces fabriquées à Taïwan et en Corée du Sud, écran au Japon, métaux extraits en Afrique centrale et en Amérique du Sud, assemblage en Chine, puis vente dans le monde entier.
 
+<figure class="document">
+<a href="/documents/histoire/terminale/mondialisation-et-territoires-1.webp"><img src="/documents/histoire/terminale/mondialisation-et-territoires-1.webp" width="960" height="675" alt="Porte-conteneurs chargé de conteneurs de toutes les couleurs, vu d&#x27;avion en pleine mer" loading="lazy" decoding="async"></a>
+<figcaption><strong>Un porte-conteneurs à l'approche du port de Felixstowe, en Angleterre.</strong> Les pièces d'un smartphone et l'appareil fini voyagent dans ces boîtes standardisées. Les plus grands navires en portent plus de 20 000. <span class="credit">Photographie : John Fielding. <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="license noopener">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Port_of_Felixstowe_MSC_container_ship_(8658120615).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : la production est fragmentée en une **chaîne de valeur mondiale**. Chaque étape est placée là où elle coûte le moins ou rapporte le plus. La plus grande part de la valeur reste au centre (conception, marque) ; les étapes d'assemblage, en périphérie, rapportent peu.
 
 ## Les pièges

@@ -93,6 +93,17 @@ Le **suffrage universel masculin**, acquis depuis 1848, devient une habitude : l
 
 Chaque paragraphe commence par une idée, puis l'appuie sur une date ou un exemple précis.
 
+## Document : Jules Ferry, le père de l'école républicaine
+
+<figure class="document">
+<a href="/documents/histoire/4e/troisieme-republique-1.webp"><img src="/documents/histoire/4e/troisieme-republique-1.webp" width="791" height="1000" alt="Portrait peint d&#x27;un homme âgé aux favoris blancs, en costume sombre, sur fond brun" loading="lazy" decoding="async"></a>
+<figcaption><strong>Jules Ferry, par Léon Bonnat, 1888.</strong> <span class="credit">Léon Bonnat. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:JulesFerryBonnat.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : Jules Ferry est peint ici en 1888, cinq ans avant sa mort, par l'un des portraitistes officiels de la République. Ministre de l'Instruction publique puis président du Conseil, il fait voter les grandes lois scolaires : en 1881, l'école primaire devient **gratuite** ; en 1882, elle devient **obligatoire** pour les enfants de 6 à 13 ans et **laïque**, c'est-à-dire sans enseignement religieux.
+
+**Ce qu'il faut comprendre** : pour les républicains, l'école doit former des citoyens qui savent lire, compter et voter en connaissant leurs droits. Elle répand aussi le français et l'amour de la patrie. Mais Ferry est aussi le grand défenseur de la **colonisation** : en 1885, il affirme devant les députés que les « races supérieures » ont « un droit » et « un devoir » envers les « races inférieures ». Le même homme incarne donc les promesses de la République et ses limites.
+
 ## Les pièges
 
 - La IIIe République commence en **1870**, mais elle ne s'installe vraiment qu'à la fin des années 1870.

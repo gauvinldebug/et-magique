@@ -59,6 +59,11 @@ Depuis 1843, à Rothamsted, en Angleterre, on cultive du blé sur le même champ
 | sans engrais depuis 1843 | environ 1 tonne par hectare |
 | avec engrais azoté et minéral | plusieurs tonnes par hectare |
 
+<figure class="document">
+<a href="/documents/svt/seconde/agrosystemes-et-sols-1.webp"><img src="/documents/svt/seconde/agrosystemes-et-sols-1.webp" width="960" height="633" alt="Champ de blé découpé en bandes de couleurs et de hauteurs différentes" loading="lazy" decoding="async"></a>
+<figcaption><strong>Le champ de Broadbalk, à Rothamsted, en 1995.</strong> Chaque bande reçoit le même traitement depuis 1843. Les différences de couleur et de hauteur du blé se voient à l'œil nu. <span class="credit">Photographie : Mick Crawley. <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="license noopener">CC BY-SA 2.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Broadbalk_Experiment_at_Rothamsted_-_geograph.org.uk_-_4562679.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : sans apport, le rendement reste bas, car chaque récolte emporte l'azote et les minéraux contenus dans les grains. Le sol ne se recharge qu'avec la lente décomposition de ce qui reste au champ. Avec des engrais, on rend au sol ce que la récolte a exporté.
 
 ## Retour au problème
