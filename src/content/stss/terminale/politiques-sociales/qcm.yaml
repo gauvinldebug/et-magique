@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: 'Exemple : personnes handicapées.'
   revoir: cours
+- question: La MDPH est…
+  choix:
+  - la maison départementale des personnes handicapées
+  - un hôpital
+  - un ministère
+  - une mutuelle
+  bonne: 0
+  explication: Guichet unique créé en 2005.
+  revoir: cours
+- question: La loi SRU impose aux communes concernées…
+  choix:
+  - un hôpital
+  - une école de médecine
+  - des pistes cyclables
+  - un pourcentage de logements sociaux
+  bonne: 3
+  explication: Loi de 2000.
+  revoir: cours

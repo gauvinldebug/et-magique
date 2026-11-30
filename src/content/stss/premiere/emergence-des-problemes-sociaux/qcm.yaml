@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Situation instable.
   revoir: cours
+- question: Un problème social est reconnu quand…
+  choix:
+  - il fait l'objet d'une prise en charge par les pouvoirs publics
+  - une seule personne en souffre
+  - il n'est pas médiatisé
+  - il disparaît
+  bonne: 0
+  explication: Après mobilisation et mise à l'agenda.
+  revoir: cours
+- question: Le taux de pauvreté mesure…
+  choix:
+  - le nombre de chômeurs
+  - le revenu moyen
+  - le nombre de sans-abri
+  - la part de la population sous le seuil de pauvreté
+  bonne: 3
+  explication: En pourcentage.
+  revoir: cours

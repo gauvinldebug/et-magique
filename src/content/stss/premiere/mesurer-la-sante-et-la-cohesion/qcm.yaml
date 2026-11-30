@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Progression régulière.
   revoir: cours
+- question: La prévalence mesure…
+  choix:
+  - les décès
+  - les naissances
+  - le nombre total de cas à un moment donné
+  - les nouveaux cas sur une période
+  bonne: 2
+  explication: Cas anciens et nouveaux.
+  revoir: cours
+- question: Le taux de mortalité infantile concerne les décès…
+  choix:
+  - avant 18 ans
+  - avant un an
+  - avant cinq ans
+  - à la naissance seulement
+  bonne: 1
+  explication: Pour 1 000 naissances vivantes.
+  revoir: cours

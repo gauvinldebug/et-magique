@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Obligation à chaque mandat.
   revoir: cours
+- question: L'aide sociale à l'enfance relève…
+  choix:
+  - de l'Europe
+  - des entreprises
+  - du département
+  - de la commune
+  bonne: 2
+  explication: Protection de l'enfance.
+  revoir: cours
+- question: Un dispositif d'insertion vise…
+  choix:
+  - à réduire les impôts
+  - à aider une personne à retrouver une place dans la société
+  - à exclure
+  - à soigner uniquement
+  bonne: 1
+  explication: Emploi, logement, liens sociaux.
+  revoir: cours

@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>La prévention doit travailler sur les normes du groupe (pairs relais, alternatives festives) et pas seulement informer sur les risques.</mark>
+- titre: Liens sociaux
+  difficulte: 2
+  type: application
+  enonce: |
+    Selon Serge Paugam, cite les quatre types de liens sociaux et un exemple pour chacun.
+  indice: Filiation, participation élective, participation organique, citoyenneté.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Filiation : parents-enfants. Participation élective : amis, couple. Participation organique : travail. Citoyenneté : droits liés à la nationalité ou à la résidence.</mark>'
+- titre: Isolement des personnes âgées
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une étude montre que de nombreuses personnes âgées vivant seules n'ont pas de visite pendant plusieurs semaines. Analyse les conséquences sur leur santé.
+  indice: Santé physique, mentale, sociale.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'isolement affaiblit la santé mentale (dépression), physique (moins d'activité, alimentation négligée) et sociale ; il retarde aussi le repérage des problèmes de santé.</mark>
+- titre: Socialisation secondaire
+  difficulte: 1
+  type: application
+  enonce: |
+    Donne deux instances de socialisation secondaire.
+  indice: Après l'enfance.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le monde du travail, les associations (ou les groupes de pairs, les médias).</mark>

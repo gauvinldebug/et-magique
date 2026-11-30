@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le premier mesure l'effet sur le public, le second la réalisation du projet.</mark>
+- titre: Objectif SMART
+  difficulte: 2
+  type: application
+  enonce: |
+    Reformule en objectif opérationnel : « améliorer l'alimentation des élèves ».
+  indice: Mesurable, daté.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>D'ici juin, 60 % des élèves de seconde prennent un fruit au moins trois fois par semaine au self.</mark>
+- titre: Diagnostic
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelles informations rassembler pour le diagnostic d'un projet contre l'isolement des seniors dans une commune ?
+  indice: Données, acteurs, besoins.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le nombre de seniors vivant seuls, les ressources existantes (associations, CCAS), les besoins exprimés par les personnes concernées.</mark>
+- titre: Évaluation des résultats
+  difficulte: 3
+  type: bac
+  enonce: |
+    Distingue évaluation des résultats et évaluation du processus avec un exemple.
+  indice: Ce qui a changé ou comment on a fait.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Résultats : la consommation de fruits a-t-elle augmenté ? Processus : les ateliers ont-ils eu lieu comme prévu, avec qui, à quel coût ?</mark>'

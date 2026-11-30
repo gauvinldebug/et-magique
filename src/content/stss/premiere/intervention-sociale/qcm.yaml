@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Participation des usagers.
   revoir: cours
+- question: Le CCAS est un établissement…
+  choix:
+  - national d'emploi
+  - scolaire
+  - communal d'action sociale
+  - de soins hospitaliers
+  bonne: 2
+  explication: Centre communal d'action sociale.
+  revoir: cours
+- question: Le livret d'accueil d'un établissement social est…
+  choix:
+  - un document financier
+  - un outil obligatoire créé par la loi de 2002
+  - facultatif
+  - réservé aux salariés
+  bonne: 1
+  explication: Avec la charte et le contrat de séjour.
+  revoir: cours

@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le diagnostic garantit que le service répond à un besoin réel du territoire.</mark>
+- titre: Échelons de l'action sociale
+  difficulte: 2
+  type: application
+  enonce: |
+    Associe : département, commune (CCAS), État.
+  indice: Chef de file, proximité, cadre national.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Département : chef de file (RSA, aide sociale à l''enfance, APA). CCAS : aides de proximité. État : cadre national et hébergement d''urgence.</mark>'
+- titre: Évaluer un dispositif
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une épicerie solidaire veut évaluer son action. Propose trois indicateurs.
+  indice: Activité, résultats, satisfaction.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Nombre de familles accueillies, part du budget alimentaire économisé, taux de satisfaction des usagers (ou nombre de familles orientées vers d'autres droits).</mark>
+- titre: APA
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce que l'APA et qui la verse ?
+  indice: Personnes âgées.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'allocation personnalisée d'autonomie aide les personnes âgées de 60 ans et plus en perte d'autonomie ; elle est versée par le département.</mark>

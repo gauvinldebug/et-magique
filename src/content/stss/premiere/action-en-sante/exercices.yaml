@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le médecin informe et cherche à convaincre, mais ne peut pas opérer sans le consentement du patient.</mark>
+- titre: Niveaux de prévention
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe : vaccination contre la rougeole, dépistage du cancer colorectal, rééducation après un AVC.
+  indice: Avant, tôt, après la maladie.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Vaccination : prévention primaire. Dépistage : secondaire. Rééducation : tertiaire.</mark>'
+- titre: Éducation pour la santé
+  difficulte: 2
+  type: application
+  enonce: |
+    Un collège veut réduire la consommation de boissons sucrées. Propose deux actions d'éducation pour la santé.
+  indice: Informer et rendre capable.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un atelier où les élèves mesurent le sucre contenu dans les boissons, et l'installation de fontaines à eau avec une campagne d'affiches conçue par les élèves.</mark>
+- titre: Promotion de la santé
+  difficulte: 3
+  type: bac
+  enonce: |
+    Montre en quoi l'aménagement de pistes cyclables relève de la promotion de la santé et non seulement de la prévention.
+  indice: 'Charte d''Ottawa : environnement favorable.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il agit sur l'environnement pour rendre le choix sain plus facile pour tous (activité physique, moins de pollution), au lieu de viser seulement les comportements individuels.</mark>

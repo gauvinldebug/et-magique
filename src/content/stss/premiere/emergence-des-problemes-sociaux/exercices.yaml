@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>La mobilisation et la médiatisation ont transformé une situation ancienne en problème reconnu, avec une réponse juridique.</mark>
+- titre: Seuil de pauvreté
+  difficulte: 2
+  type: application
+  enonce: |
+    Le revenu médian est de 2 000 € par mois. Calcule le seuil de pauvreté à 60 %.
+  indice: 60 % du revenu médian.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>1 200 € par mois.</mark>
+- titre: Étapes d'émergence
+  difficulte: 3
+  type: application
+  enonce: |
+    Décris les étapes par lesquelles le mal-logement est devenu un problème social reconnu.
+  indice: Situation, mobilisation, reconnaissance, réponse.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une situation vécue par certains, la mobilisation d'acteurs (associations, médias), la reconnaissance par les pouvoirs publics, puis une réponse (loi DALO de 2007).</mark>
+- titre: Exclusion et précarité
+  difficulte: 2
+  type: application
+  enonce: |
+    Distingue précarité et exclusion à l'aide d'un exemple.
+  indice: Fragilité ou rupture.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La précarité est une fragilité (emploi en CDD, logement instable) qui peut mener à l'exclusion, rupture des liens sociaux (personne sans domicile isolée de sa famille).</mark>

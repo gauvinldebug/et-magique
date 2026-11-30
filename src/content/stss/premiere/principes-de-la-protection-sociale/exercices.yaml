@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le premier repose sur le travail et la contributivité, le second sur la citoyenneté et l'universalité.</mark>
+- titre: Logiques d'intervention
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe : allocations familiales (sans condition de cotisation), pension de retraite, RSA.
+  indice: Assurance, assistance, protection universelle.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Retraite : assurance. RSA : assistance. Allocations familiales : protection universelle.</mark>'
+- titre: Bismarck et Beveridge
+  difficulte: 3
+  type: application
+  enonce: |
+    Compare les modèles bismarckien et beveridgien selon le financement et les bénéficiaires.
+  indice: Cotisations ou impôt.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Bismarckien : financé par des cotisations, protège les travailleurs. Beveridgien : financé par l''impôt, protège tous les résidents avec des prestations uniformes.</mark>'
+- titre: Solidarité
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne un exemple de solidarité horizontale et de solidarité verticale.
+  indice: Entre bien-portants et malades, entre riches et pauvres.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Horizontale : les bien-portants paient pour les malades. Verticale : les prestations sous condition de ressources financées par les plus aisés.</mark>'

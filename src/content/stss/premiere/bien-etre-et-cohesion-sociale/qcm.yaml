@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Elle traduit une valeur.
   revoir: cours
+- question: Le bien-être social renvoie…
+  choix:
+  - à l'absence de maladie
+  - au niveau de diplôme
+  - à la qualité des relations et à l'intégration dans la société
+  - au seul revenu
+  bonne: 2
+  explication: Une des dimensions de la santé selon l'OMS.
+  revoir: cours
+- question: Une valeur est…
+  choix:
+  - un statut
+  - un idéal partagé qui oriente les comportements
+  - une règle écrite sanctionnée
+  - un revenu
+  bonne: 1
+  explication: Les normes en découlent.
+  revoir: cours

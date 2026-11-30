@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>La personne est informée, signe un contrat adapté et participe aux décisions collectives.</mark>
+- titre: Professionnels du social
+  difficulte: 2
+  type: application
+  enonce: |
+    Associe : assistant de service social, éducateur spécialisé, conseiller en économie sociale et familiale.
+  indice: Accès aux droits, accompagnement éducatif, vie quotidienne.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Assistant de service social : accès aux droits et accompagnement global. Éducateur spécialisé : accompagnement éducatif de personnes en difficulté. CESF : gestion du budget et de la vie quotidienne.</mark>'
+- titre: Intervention individuelle ou collective
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe : un entretien pour constituer un dossier RSA ; un atelier cuisine dans un centre social ; une action de quartier contre l'isolement.
+  indice: Une personne ou un groupe.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Individuelle : dossier RSA. Collectives : atelier cuisine, action de quartier.</mark>'
+- titre: Projet personnalisé
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi la loi de 2002 impose-t-elle un projet personnalisé à chaque usager d'un établissement social ?
+  indice: Usager acteur.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Pour que l''accompagnement réponde aux besoins et aux souhaits de la personne, qui participe à son élaboration : l''usager devient acteur de sa prise en charge.</mark>'
