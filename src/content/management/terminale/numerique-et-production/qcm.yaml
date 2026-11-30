@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Flèches numérotées dans l'ordre.
   revoir: cours
+- question: Un PGI repose sur…
+  choix:
+  - une base de données unique
+  - un tableur par service
+  - des fiches papier
+  - un seul ordinateur
+  bonne: 0
+  explication: Toute l'information est partagée.
+  revoir: cours
+- question: La dématérialisation consiste à…
+  choix:
+  - supprimer les données
+  - délocaliser la production
+  - vendre des machines
+  - remplacer les documents papier par des fichiers numériques
+  bonne: 3
+  explication: Factures, contrats…
+  revoir: cours

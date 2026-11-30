@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Sans contrepartie directe.
   revoir: cours
+- question: Un lanceur d'alerte…
+  choix:
+  - dirige une entreprise
+  - contrôle les comptes
+  - révèle de bonne foi une infraction ou une menace
+  - diffuse des rumeurs
+  bonne: 2
+  explication: La loi le protège.
+  revoir: cours
+- question: Le lobbying vise à…
+  choix:
+  - former les salariés
+  - influencer les décisions publiques
+  - vendre plus
+  - recruter
+  bonne: 1
+  explication: Il doit être transparent.
+  revoir: cours

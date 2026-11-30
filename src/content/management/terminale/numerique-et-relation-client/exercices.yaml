@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Gain de temps et simplicité ; garder un accueil ou une aide pour ceux qui ne sont pas à l'aise avec internet.</mark>
+- titre: Le processus d'achat
+  difficulte: 2
+  type: application
+  enonce: |
+    Remettre dans l'ordre : évaluation des offres, prise de conscience du besoin, achat, recherche d'informations, comportement après achat.
+  indice: Du besoin à l'avis.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Besoin, recherche d'informations, évaluation, achat, comportement après achat.</mark>
+- titre: Les avis en ligne
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi les avis clients sont-ils devenus importants dans la décision d'achat ?
+  indice: Confiance.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Ils réduisent l''incertitude : le client fait confiance à l''expérience d''autres consommateurs plus qu''à la publicité.</mark>'
+- titre: Omnicanal
+  difficulte: 3
+  type: application
+  enonce: |
+    Une enseigne permet de commander en ligne, de retirer en magasin et de retourner partout. Comment appelle-t-on cette stratégie ?
+  indice: Tous les canaux reliés.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une stratégie omnicanale : les canaux sont intégrés autour du client.</mark>'

@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Oui : 20 000 € de gain net par an, sans compter la meilleure qualité.</mark>'
+- titre: Le PGI
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'apporte un progiciel de gestion intégré (PGI) à une entreprise ?
+  indice: Une seule base de données.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une base de données commune à tous les services : l''information est saisie une fois, partagée en temps réel, sans ressaisie ni erreurs.</mark>'
+- titre: Le cloud
+  difficulte: 2
+  type: application
+  enonce: |
+    Citer un avantage et un risque de l'informatique en nuage.
+  indice: Accessibilité et dépendance.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Avantage : accès partout, pas de serveur à entretenir. Risque : dépendance au prestataire et sécurité des données.</mark>'
+- titre: Automatiser
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une entreprise automatise la saisie des factures. Quels effets sur le travail des comptables ?
+  indice: Tâches supprimées, tâches nouvelles.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Moins de saisie répétitive, plus de contrôle, d''analyse et de conseil : les compétences évoluent.</mark>'

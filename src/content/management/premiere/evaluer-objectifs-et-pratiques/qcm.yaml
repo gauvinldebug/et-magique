@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Mesures correctrices ou révision de l'objectif.
   revoir: cours
+- question: Un écart défavorable signifie que…
+  choix:
+  - le résultat est moins bon que l'objectif
+  - l'objectif est dépassé
+  - l'indicateur est faux
+  - le budget est équilibré
+  bonne: 0
+  explication: On cherche ses causes.
+  revoir: cours
+- question: Un indicateur doit pouvoir être comparé…
+  choix:
+  - uniquement avec l'année précédente
+  - à aucun autre
+  - au salaire du dirigeant
+  - dans le temps et dans l'espace
+  bonne: 3
+  explication: Pour juger une évolution.
+  revoir: cours

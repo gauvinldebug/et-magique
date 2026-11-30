@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Le groupe est devenu une organisation : structure, règles, durée et personnalité morale.</mark>'
+- titre: Intérêt individuel, intérêt collectif
+  difficulte: 2
+  type: application
+  enonce: |
+    Des voisins créent un jardin partagé. Citer un intérêt individuel et un intérêt collectif qui les poussent à agir ensemble.
+  indice: Ce que chacun gagne, ce que le groupe gagne.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Individuel : cultiver ses légumes à moindre coût. Collectif : embellir le quartier et créer du lien entre habitants.</mark>'
+- titre: Formaliser le groupe
+  difficulte: 2
+  type: application
+  enonce: |
+    Le jardin partagé grandit : il faut ouvrir un compte bancaire et signer une convention avec la mairie. Quelle forme juridique choisir et pourquoi ?
+  indice: Il faut une personnalité juridique.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une association déclarée (loi de 1901) : elle a la personnalité morale, peut ouvrir un compte et signer des contrats.</mark>'
+- titre: Les ressources d'une organisation
+  difficulte: 2
+  type: application
+  enonce: |
+    Classer en ressources humaines, financières, matérielles ou immatérielles : un brevet, des salariés, un local, un emprunt, une marque.
+  indice: Tangible ou non.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Humaines : salariés. Financières : emprunt. Matérielles : local. Immatérielles : brevet, marque.</mark>'

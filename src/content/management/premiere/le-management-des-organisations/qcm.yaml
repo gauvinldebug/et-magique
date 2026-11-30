@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: On ne gaspille pas.
   revoir: cours
+- question: Une décision opérationnelle…
+  choix:
+  - est prise par le conseil d'administration
+  - est irréversible
+  - engage le court terme et peu de ressources
+  - engage l'avenir de l'organisation
+  bonne: 2
+  explication: Elle relève de la gestion courante.
+  revoir: cours
+- question: L'efficacité mesure…
+  choix:
+  - la durée d'une réunion
+  - l'atteinte des objectifs
+  - le coût des ressources
+  - le nombre de salariés
+  bonne: 1
+  explication: L'efficience, elle, rapporte le résultat aux moyens.
+  revoir: cours

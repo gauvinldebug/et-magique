@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>C'est une démarche RSE, dimension environnementale, qui peut aussi améliorer son image.</mark>
+- titre: Partie prenante interne ou externe
+  difficulte: 1
+  type: application
+  enonce: |
+    Classer : salariés, clients, État, actionnaires, fournisseurs, dirigeants.
+  indice: Dans l'organisation ou en dehors.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Internes : salariés, dirigeants (et actionnaires, souvent classés internes). Externes : clients, État, fournisseurs.</mark>'
+- titre: La transition écologique
+  difficulte: 3
+  type: bac
+  enonce: |
+    Un transporteur doit réduire ses émissions. Proposer deux actions et une contrainte.
+  indice: Véhicules, organisation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Passer à des camions électriques ou au gaz, optimiser les tournées ; contrainte : coût élevé des véhicules et manque de bornes.</mark>'
+- titre: Le RGPD
+  difficulte: 2
+  type: application
+  enonce: |
+    Une boutique en ligne veut envoyer des publicités à ses clients. Que lui impose le RGPD ?
+  indice: Consentement.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Recueillir le consentement, informer sur l'usage des données, permettre de se désinscrire et de faire supprimer ses données.</mark>

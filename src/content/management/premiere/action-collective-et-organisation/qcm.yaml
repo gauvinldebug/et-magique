@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Elle peut contracter et ouvrir un compte.
   revoir: cours
+- question: Une organisation se distingue d'un simple groupe par…
+  choix:
+  - des objectifs communs, des ressources et une structure
+  - le nombre de membres
+  - l'absence de règles
+  - le profit
+  bonne: 0
+  explication: Elle est structurée.
+  revoir: cours
+- question: Un brevet est une ressource…
+  choix:
+  - humaine
+  - financière
+  - matérielle
+  - immatérielle
+  bonne: 3
+  explication: Il protège une invention.
+  revoir: cours

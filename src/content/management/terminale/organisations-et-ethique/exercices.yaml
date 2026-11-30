@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Écart d''environ 11 % : l''entreprise doit le publier dans son index et prendre des mesures de correction.</mark>'
+- titre: Lobbying
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce que le lobbying ? Pourquoi est-il encadré ?
+  indice: Influencer la décision publique.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Des actions pour influencer les décideurs publics ; il est encadré (registre des représentants d'intérêts) pour garantir la transparence.</mark>
+- titre: Lanceur d'alerte
+  difficulte: 2
+  type: application
+  enonce: |
+    Un salarié révèle une fraude de son entreprise. Comment la loi le protège-t-elle ?
+  indice: Statut de lanceur d'alerte.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le statut de lanceur d'alerte le protège contre le licenciement et les sanctions s'il agit de bonne foi.</mark>
+- titre: Code de déontologie
+  difficulte: 3
+  type: application
+  enonce: |
+    Quelle différence entre éthique et déontologie ?
+  indice: Valeurs ou règles d'une profession.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'éthique est une réflexion sur les valeurs ; la déontologie est l'ensemble des règles et devoirs propres à une profession (médecins, journalistes).</mark>

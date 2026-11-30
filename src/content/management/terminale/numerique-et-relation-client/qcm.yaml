@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Gestion de la relation client.
   revoir: cours
+- question: Un frein à l'achat est…
+  choix:
+  - un besoin
+  - une promotion
+  - une force qui retient le consommateur
+  - une motivation
+  bonne: 2
+  explication: Peur, prix, doute…
+  revoir: cours
+- question: Une stratégie omnicanale…
+  choix:
+  - supprime le service client
+  - relie tous les canaux autour du client
+  - n'utilise que le magasin
+  - n'utilise qu'Internet
+  bonne: 1
+  explication: Le client passe d'un canal à l'autre.
+  revoir: cours

@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Décentraliser les décisions d'assortiment, avec un reporting régulier à la direction.</mark>
+- titre: Rigide ou souple
+  difficulte: 2
+  type: application
+  enonce: |
+    Une chaîne de montage aux tâches parcellisées et une start-up où chacun change souvent de mission : quelle organisation pour chacune ?
+  indice: Taylorisme ou organisation flexible.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La première est rigide (taylorienne) ; la seconde est souple (polyvalence, adaptation).</mark>
+- titre: Enrichir les tâches
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelle différence entre élargir et enrichir les tâches ?
+  indice: Plus de tâches ou plus de responsabilités.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Élargir : ajouter des tâches de même niveau. Enrichir : ajouter des responsabilités (contrôle, organisation).</mark>'
+- titre: La standardisation
+  difficulte: 3
+  type: application
+  enonce: |
+    Dans un fast-food, chaque hamburger est préparé selon une fiche précise. Quel mécanisme de coordination ?
+  indice: Mintzberg.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La standardisation des procédés de travail.</mark>

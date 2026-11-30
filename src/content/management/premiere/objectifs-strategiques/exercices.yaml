@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Soignants et patients ; piste : économiser sur les achats et l''énergie, en associant les équipes, sans réduire les effectifs de soin.</mark>'
+- titre: SMART
+  difficulte: 2
+  type: application
+  enonce: |
+    Rendre SMART l'objectif : « Vendre plus. »
+  indice: Spécifique, mesurable, atteignable, réaliste, temporellement défini.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple : augmenter de 10 % les ventes en ligne d''ici le 31 décembre.</mark>'
+- titre: Finalité et objectif
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour une association d'aide aux devoirs, distinguer la finalité et un objectif.
+  indice: La finalité est la raison d'être.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Finalité : favoriser la réussite scolaire des enfants du quartier. Objectif : accueillir 40 élèves deux soirs par semaine dès septembre.</mark>'
+- titre: Intérêts divergents
+  difficulte: 3
+  type: bac
+  enonce: |
+    Les actionnaires veulent plus de dividendes, les salariés une hausse de salaire. Comment le manager peut-il rechercher un consensus ?
+  indice: Négocier, partager.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Dialoguer, partager la valeur (prime d'intéressement liée aux résultats), fixer des objectifs communs.</mark>

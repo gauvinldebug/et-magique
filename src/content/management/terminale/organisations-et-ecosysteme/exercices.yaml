@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Baisse des coûts ; pertes d'emplois et d'activité pour les sous-traitants et les commerces locaux.</mark>
+- titre: Choisir un lieu d'implantation
+  difficulte: 2
+  type: application
+  enonce: |
+    Citer trois critères pour implanter une usine.
+  indice: Coûts, main-d'œuvre, accès.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Coût du foncier, main-d'œuvre qualifiée disponible, proximité des transports et des clients (aides publiques éventuelles).</mark>
+- titre: Effets sur le territoire
+  difficulte: 3
+  type: application
+  enonce: |
+    Une grande usine s'installe dans une petite ville. Citer un effet positif et un effet négatif.
+  indice: Emploi et nuisances.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Positif : emplois et recettes fiscales. Négatif : trafic, pollution, dépendance de la ville à un seul employeur.</mark>'
+- titre: Relocaliser
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi certaines entreprises relocalisent-elles leur production en France ?
+  indice: Coûts cachés et image.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Hausse des coûts de transport et des salaires à l'étranger, délais et ruptures d'approvisionnement, image « fabriqué en France », aides publiques.</mark>

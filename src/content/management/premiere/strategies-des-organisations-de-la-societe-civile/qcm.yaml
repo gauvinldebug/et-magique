@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: C'est une condition de pérennité.
   revoir: cours
+- question: Une association peut réaliser des bénéfices…
+  choix:
+  - seulement si elle est publique
+  - pour les distribuer aux adhérents
+  - à condition de ne pas les partager entre ses membres
+  - jamais
+  bonne: 2
+  explication: Ils servent le projet.
+  revoir: cours
+- question: Le bénévolat est une ressource…
+  choix:
+  - fiscale
+  - humaine
+  - financière
+  - matérielle
+  bonne: 1
+  explication: Du temps donné.
+  revoir: cours

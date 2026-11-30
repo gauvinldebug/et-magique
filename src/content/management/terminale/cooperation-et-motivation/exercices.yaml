@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Externes : a et c. Internes : b et d.</mark>'
+- titre: Maslow
+  difficulte: 2
+  type: application
+  enonce: |
+    Selon Maslow, classer du plus fondamental au plus élevé : estime, sécurité, besoins physiologiques, accomplissement, appartenance.
+  indice: La pyramide.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Physiologiques, sécurité, appartenance, estime, accomplissement.</mark>
+- titre: Motivation intrinsèque
+  difficulte: 2
+  type: application
+  enonce: |
+    Classer en motivation intrinsèque ou extrinsèque : une prime, l'intérêt du travail, une promotion, la fierté du travail bien fait.
+  indice: Ce qui vient de l'activité elle-même.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Intrinsèques : intérêt du travail, fierté. Extrinsèques : prime, promotion.</mark>'
+- titre: Prévenir les risques psychosociaux
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une équipe se plaint de surcharge et de stress. Proposer deux actions de prévention.
+  indice: Organisation et dialogue.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Revoir la charge et les priorités, organiser des points réguliers d'écoute, former les managers et faire appel au médecin du travail si besoin.</mark>

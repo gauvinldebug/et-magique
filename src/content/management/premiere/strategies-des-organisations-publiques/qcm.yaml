@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: La mission reste publique.
   revoir: cours
+- question: Une gestion en régie signifie que…
+  choix:
+  - la collectivité gère elle-même le service
+  - une entreprise privée gère le service
+  - le service est supprimé
+  - les usagers gèrent le service
+  bonne: 0
+  explication: Gestion directe.
+  revoir: cours
+- question: Le principe de mutabilité (adaptabilité) impose…
+  choix:
+  - de ne jamais changer
+  - de fermer le dimanche
+  - de faire du profit
+  - d'adapter le service aux besoins
+  bonne: 3
+  explication: Il évolue avec la société.
+  revoir: cours

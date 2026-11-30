@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Par exemple : management par objectifs, outils sécurisés, temps collectifs réguliers.</mark>'
+- titre: Le télétravail
+  difficulte: 2
+  type: application
+  enonce: |
+    Citer un avantage et un risque du télétravail pour le salarié.
+  indice: Temps et isolement.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Avantage : moins de trajets, plus d''autonomie. Risque : isolement, difficulté à séparer vie professionnelle et personnelle.</mark>'
+- titre: Économie de la fonctionnalité
+  difficulte: 3
+  type: application
+  enonce: |
+    Un fabricant loue des pneus aux transporteurs et facture au kilomètre parcouru. Quel modèle ? Quel intérêt écologique ?
+  indice: Vendre l'usage.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Économie de la fonctionnalité : le fabricant a intérêt à produire des pneus durables et à les entretenir.</mark>'
+- titre: Le travail indépendant
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi le statut de micro-entrepreneur s'est-il développé avec les plateformes de livraison ?
+  indice: Simplicité et flexibilité.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il est simple à créer et permet de travailler à la demande ; mais il offre une protection sociale plus faible que le salariat.</mark>

@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Indicateur insuffisant : ajouter le taux d''erreurs, le délai d''attente et la satisfaction des usagers.</mark>'
+- titre: Taux de réalisation
+  difficulte: 2
+  type: application
+  enonce: |
+    Objectif : 500 adhérents. Résultat : 430. Calculer le taux de réalisation et l'écart.
+  indice: Réalisé / prévu.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>430 / 500 = 86 % ; écart de −70 adhérents, défavorable.</mark>
+- titre: Comparer dans le temps
+  difficulte: 2
+  type: application
+  enonce: |
+    Un chiffre d'affaires passe de 200 000 € à 230 000 €. Calculer le taux d'évolution.
+  indice: (Arrivée − départ) / départ.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>(230 000 − 200 000) / 200 000 = 15 %.</mark>
+- titre: Construire un tableau de bord
+  difficulte: 3
+  type: methode
+  enonce: |
+    Pour un restaurant, proposer quatre indicateurs d'un tableau de bord.
+  indice: 'Varie les domaines : ventes, clients, coûts, personnel.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Nombre de couverts par jour, ticket moyen, note de satisfaction en ligne, coût des matières premières en % du chiffre d'affaires.</mark>

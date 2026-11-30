@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Ils relèvent de la qualité de vie au travail.
   revoir: cours
+- question: Au sommet de la pyramide de Maslow se trouve…
+  choix:
+  - l'appartenance
+  - les besoins physiologiques
+  - l'accomplissement de soi
+  - la sécurité
+  bonne: 2
+  explication: Le besoin le plus élevé.
+  revoir: cours
+- question: Une prime est une motivation…
+  choix:
+  - involontaire
+  - extrinsèque
+  - intrinsèque
+  - sociale uniquement
+  bonne: 1
+  explication: Elle vient de l'extérieur de l'activité.
+  revoir: cours

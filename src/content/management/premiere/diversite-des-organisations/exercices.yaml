@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Tension entre mission de service public et maîtrise des coûts.</mark>
+- titre: Marchand ou non marchand
+  difficulte: 1
+  type: application
+  enonce: |
+    Classer : un cinéma privé, une école publique, une banque alimentaire associative, un club de sport privé.
+  indice: Vendu à un prix couvrant les coûts ou non.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Marchand : cinéma, club de sport privé. Non marchand : école publique, banque alimentaire.</mark>'
+- titre: Les sources de financement
+  difficulte: 2
+  type: application
+  enonce: |
+    Associer chaque organisation à sa principale source de financement : une entreprise, une commune, une association.
+  indice: Ventes, impôts, cotisations et subventions.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Entreprise : ventes. Commune : impôts locaux et dotations de l''État. Association : cotisations, dons et subventions.</mark>'
+- titre: L'économie sociale et solidaire
+  difficulte: 3
+  type: application
+  enonce: |
+    Qu'est-ce qui distingue une coopérative d'une entreprise classique ?
+  indice: Un associé, une voix.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les membres sont associés et décident selon le principe « une personne, une voix », quel que soit le capital apporté ; les bénéfices servent surtout au projet.</mark>

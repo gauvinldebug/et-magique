@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il sert à convaincre des financeurs.
   revoir: cours
+- question: La communication descendante va…
+  choix:
+  - entre collègues
+  - vers les clients
+  - de la direction vers les salariés
+  - des salariés vers la direction
+  bonne: 2
+  explication: Notes, consignes.
+  revoir: cours
+- question: Les médias gagnés sont…
+  choix:
+  - les affiches
+  - les reprises et avis obtenus sans payer
+  - les publicités achetées
+  - le site de l'entreprise
+  bonne: 1
+  explication: Bouche-à-oreille, articles.
+  revoir: cours

@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Par exemple : information claire, démarches dématérialisées et délais réduits.</mark>'
+- titre: Coût direct, coût indirect
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour une boulangerie qui fait du pain et des gâteaux, classer : la farine des baguettes, le loyer du local, le salaire du pâtissier, l'électricité.
+  indice: Directement affectable à un produit ?
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Directs : farine des baguettes (pain), salaire du pâtissier (gâteaux). Indirects : loyer, électricité.</mark>'
+- titre: La démarche qualité
+  difficulte: 2
+  type: application
+  enonce: |
+    Citer les quatre étapes de la roue de Deming.
+  indice: PDCA.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Planifier (Plan), réaliser (Do), vérifier (Check), améliorer (Act).</mark>
+- titre: Calculer une marge
+  difficulte: 3
+  type: application
+  enonce: |
+    Un produit est vendu 50 € ; son coût variable est de 30 €. Calculer la marge sur coût variable unitaire et pour 1 000 unités.
+  indice: Prix − coût variable.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>20 € par unité ; 20 000 € pour 1 000 unités.</mark>

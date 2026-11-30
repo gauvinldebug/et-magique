@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Avantage : rapidité et simplicité. Limite : dépendance à la fiabilité des données et difficulté à corriger.</mark>'
+- titre: La cybersécurité
+  difficulte: 2
+  type: application
+  enonce: |
+    Citer trois bonnes pratiques pour protéger les données d'une entreprise.
+  indice: Mots de passe, sauvegardes, formation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Mots de passe robustes et double authentification, sauvegardes régulières hors ligne, sensibilisation des salariés à l'hameçonnage.</mark>
+- titre: Les droits de la personne
+  difficulte: 2
+  type: application
+  enonce: |
+    Citer deux droits que le RGPD donne à une personne sur ses données.
+  indice: Accès, rectification…
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Droit d'accès, droit de rectification, droit à l'effacement, droit d'opposition (deux suffisent).</mark>
+- titre: L'algorithme et la décision
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une banque refuse un prêt sur décision d'un algorithme. Quelle question éthique se pose ?
+  indice: Transparence et biais.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La transparence et l'explication de la décision, le risque de biais discriminants, la possibilité d'un recours humain.</mark>
