@@ -70,6 +70,29 @@ La Suisse et la Norvège sont en tête avec plus de 0,96. Des pays d'Afrique com
 - **Scolariser** tous les enfants et créer des emplois pour les jeunes.
 - **Prendre soin des personnes âgées** dans les pays vieillissants.
 
+
+## Lire une pyramide des âges
+
+Une pyramide des âges est un graphique en barres horizontales : les **hommes** à gauche, les **femmes** à droite, les **âges** de bas en haut.
+
+<div class="etape o">
+
+- **Une base large** : beaucoup d'enfants, donc une forte natalité. La population est jeune et augmente.
+- **Un sommet étroit** : peu de personnes âgées, l'espérance de vie est encore faible.
+- **Une base rétrécie** et un sommet large : peu de naissances et beaucoup de personnes âgées. La population vieillit.
+- **Des creux** : ils rappellent un événement, comme les naissances manquantes pendant une guerre.
+
+</div>
+
+## Exemple guidé
+
+**Calculer et comparer** : au Niger, le taux de natalité est d'environ 45 pour 1 000 et le taux de mortalité d'environ 10 pour 1 000. Au Japon, la natalité est d'environ 6 pour 1 000 et la mortalité d'environ 13 pour 1 000.
+
+1. **L'accroissement naturel** est la différence entre natalité et mortalité.
+2. **Niger** : $45 - 10 = 35$ pour 1 000, soit une croissance d'environ 3,5 % par an. La population double en une vingtaine d'années.
+3. **Japon** : $6 - 13 = -7$ pour 1 000. Il meurt plus de personnes qu'il n'en naît : la population diminue.
+4. **Conclure** : les deux pays sont à des étapes opposées de la transition démographique.
+
 ## Les pièges
 
 - La population n'augmente pas parce que les gens font plus d'enfants qu'avant : c'est surtout parce qu'on **meurt moins**, et moins jeune.

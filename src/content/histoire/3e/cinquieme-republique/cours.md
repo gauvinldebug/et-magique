@@ -59,6 +59,32 @@ En **1962**, de Gaulle fait adopter par référendum l'**élection du président
 
 </div>
 
+
+## Comment une loi est votée
+
+Sous la Ve République, une loi suit un chemin précis entre le gouvernement et le Parlement.
+
+<div class="etape o">
+
+1. **Le texte est proposé** par le gouvernement (on parle de **projet de loi**) ou par des parlementaires (**proposition de loi**).
+2. **L'Assemblée nationale et le Sénat** l'examinent l'un après l'autre et peuvent le modifier par des amendements. Le texte fait des allers-retours entre les deux chambres : c'est la **navette parlementaire**.
+3. **En cas de désaccord** persistant, c'est l'Assemblée nationale, élue directement par les citoyens, qui a le dernier mot.
+4. **Le Conseil constitutionnel** peut être saisi pour vérifier que la loi respecte la Constitution.
+5. **Le président de la République promulgue** la loi, qui est publiée au Journal officiel et s'applique à tous.
+
+</div>
+
+Le gouvernement dispose aussi d'armes pour faire passer un texte, comme l'**article 49.3**, qui permet d'adopter une loi sans vote, sauf si les députés renversent le gouvernement par une motion de censure.
+
+## Exemple guidé
+
+**Question** : « Pourquoi dit-on que la Ve République renforce le pouvoir exécutif ? »
+
+1. **Rappeler le contexte** : sous la IVe République, les gouvernements tombaient sans cesse, ce qui empêchait de régler la crise algérienne.
+2. **Donner les preuves dans la Constitution** : le président nomme le Premier ministre, peut dissoudre l'Assemblée nationale, recourir au référendum et dispose de pouvoirs exceptionnels en cas de crise grave (article 16).
+3. **Ajouter la réforme de 1962** : élu au suffrage universel direct, le président tire sa légitimité de tous les citoyens.
+4. **Conclure** : le régime est plus stable, mais certains, comme Mitterrand en 1964, ont dénoncé un pouvoir trop personnel.
+
 ## Document : la Constitution de 1958
 
 > « La France est une République indivisible, laïque, démocratique et sociale. »

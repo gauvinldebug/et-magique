@@ -64,6 +64,31 @@ Conséquences :
 
 Dans une même aire urbaine, les écarts sont forts : quartiers aisés du centre ou de l'ouest parisien, quartiers populaires de certaines banlieues où le chômage est élevé. Les pouvoirs publics mènent une **politique de la ville** : rénovation des grands ensembles, nouvelles lignes de transport (tramway, Grand Paris Express), mixité sociale.
 
+
+## Les mobilités au quotidien
+
+Dans une aire urbaine, chaque jour, des millions de personnes se déplacent entre leur domicile, leur travail, l'école et les commerces.
+
+<div class="etape o">
+
+- **La voiture** reste le moyen le plus utilisé, surtout dans le périurbain où les transports en commun sont rares.
+- **Les transports en commun** (métro, tramway, bus, trains régionaux) sont développés dans les centres et les banlieues proches. Depuis les années 1990, de nombreuses villes ont réintroduit le **tramway**.
+- **Les mobilités douces** progressent : pistes cyclables, vélos en libre-service, zones piétonnes.
+
+</div>
+
+Pour limiter l'étalement et la pollution, les villes essaient de densifier autour des gares, de créer des parkings-relais à l'entrée des agglomérations et de développer le covoiturage.
+
+## Exemple guidé
+
+**Sujet de développement construit** : « Décrivez et expliquez l'organisation d'une aire urbaine française. »
+
+1. **Introduction** : la majorité des Français vivent dans une aire d'attraction d'une ville.
+2. **Décrire** : du centre vers la périphérie, le centre-ville ancien et cher, la banlieue dense, puis le périurbain de lotissements.
+3. **Expliquer** : la périurbanisation, depuis les années 1970, s'explique par le prix du terrain, le désir de maison individuelle et la voiture.
+4. **Montrer les conséquences** : mobilités pendulaires, étalement urbain, inégalités entre quartiers.
+5. **Conclure** avec un exemple précis, comme l'aire de Toulouse ou de Lyon.
+
 ## Document : la carte d'une aire urbaine
 
 > Une carte de l'aire d'attraction de Toulouse montre au centre une tache dense (la ville-centre), entourée d'une couronne de banlieue, puis d'un vaste espace de communes périurbaines qui s'étend à plus de 40 km, le long des autoroutes et des routes principales.

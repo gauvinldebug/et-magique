@@ -62,6 +62,30 @@ Les outre-mer présentent des contraintes particulières : **insularité** (sauf
 
 Un aménagement peut susciter des oppositions : l'aéroport de **Notre-Dame-des-Landes**, près de Nantes, a été abandonné en 2018 après des années de conflit. Les questions d'environnement, de coût et d'utilité se discutent.
 
+
+## Un exemple ultramarin : la Guyane
+
+La Guyane, en Amérique du Sud, est le plus grand département français, presque aussi vaste que le Portugal, mais compte moins de 300 000 habitants.
+
+<div class="etape o">
+
+- **Des contraintes** : une forêt amazonienne qui couvre plus de 90 % du territoire, peu de routes, des villages accessibles seulement en pirogue ou en avion.
+- **Une population jeune** qui augmente vite : il faut construire des écoles et des logements.
+- **Un atout majeur** : le **centre spatial de Kourou**, d'où partent les fusées européennes. Proche de l'équateur, il permet des lancements plus économes en carburant.
+- **Des enjeux environnementaux** : la protection de la forêt par le parc amazonien de Guyane, et la lutte contre l'orpaillage illégal, qui pollue les rivières au mercure.
+
+</div>
+
+## Exemple guidé
+
+**Sujet de développement construit** : « Montrez que l'aménagement cherche à réduire les inégalités entre les territoires français. »
+
+1. **Introduction** : définir l'aménagement et rappeler les inégalités (Paris et les métropoles face aux espaces ruraux et aux outre-mer).
+2. **Premier paragraphe, les acteurs** : l'État, les collectivités depuis la décentralisation, l'Union européenne.
+3. **Deuxième paragraphe, les actions** : LGV et autoroutes, fibre optique, Maisons France Services, aides aux outre-mer.
+4. **Troisième paragraphe, les limites** : un réseau toujours centré sur Paris, des conflits comme Notre-Dame-des-Landes.
+5. **Conclusion** : les inégalités reculent, mais ne disparaissent pas.
+
 ## Document : la carte des LGV
 
 > Une carte du réseau des lignes à grande vitesse montre des lignes qui partent de Paris vers Lille, Strasbourg, Lyon et Marseille, Bordeaux et Rennes, avec peu de liaisons directes entre les autres grandes villes.

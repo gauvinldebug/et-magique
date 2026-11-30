@@ -61,6 +61,19 @@ L'État, les Régions et l'Union européenne aident ces territoires :
 - **Maisons France Services** qui regroupent plusieurs services publics en un même lieu.
 - Aides à l'installation des médecins, déploiement de la fibre.
 
+
+## Exemple guidé
+
+**Sujet de développement construit** : « Montrez que les espaces de faible densité en France ont des atouts mais aussi des difficultés. »
+
+1. **Introduction** : définir l'espace de faible densité (moins de 30 habitants par km²) et le localiser, en citant la diagonale des faibles densités.
+2. **Premier paragraphe, les difficultés** : vieillissement, fermeture des services, déserts médicaux, isolement et dépendance à la voiture.
+3. **Deuxième paragraphe, les atouts** : agriculture de qualité, tourisme vert et de montagne, énergies renouvelables, cadre de vie qui attire les néo-ruraux.
+4. **Troisième paragraphe, les politiques** : parcs naturels, Maisons France Services, fibre optique, aides européennes.
+5. **Conclusion** : un renouveau réel, mais inégal, plus fort près des villes et dans les régions touristiques.
+
+Pour chaque idée, donne un **exemple localisé** : la Lozère, le Massif central, le Jura, les Alpes.
+
 ## Document : la carte des densités
 
 > Une carte de France des densités de population montre en couleur foncée l'Île-de-France, les régions lyonnaise, lilloise, marseillaise et les littoraux, et en couleur très claire une large bande allant du nord-est au sud-ouest du pays, ainsi que les massifs montagneux.

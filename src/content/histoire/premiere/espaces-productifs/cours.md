@@ -65,6 +65,31 @@ C'est pour cela que l'Ouest et le Sud attirent davantage que le Nord-Est, longte
 
 L'**État** (aides, infrastructures), les **régions** (développement économique), les **entreprises** (qui choisissent où s'installer) et l'**Union européenne** (fonds pour les régions en difficulté) agissent ensemble.
 
+
+## Les espaces agricoles
+
+L'agriculture n'occupe plus qu'environ 2 % des actifs, mais elle couvre plus de la moitié du territoire et reste un secteur exportateur.
+
+<div class="etape o">
+
+- **Le modèle productiviste**, encouragé par la **politique agricole commune** (PAC) européenne depuis 1962, a fait grimper les rendements grâce à la mécanisation, aux engrais et aux grandes exploitations. La **Beauce** et ses céréales en sont le symbole.
+- **La qualité** est une autre voie : les appellations d'origine (Champagne, Comté, Roquefort) valorisent un lien avec un terroir et se vendent dans le monde entier.
+- **Les circuits courts** et l'agriculture biologique progressent : vente à la ferme, marchés, paniers livrés aux citadins des métropoles proches.
+
+</div>
+
+Les espaces agricoles sont donc eux aussi de plus en plus **connectés** : aux marchés mondiaux pour les céréales et les vins, aux villes voisines pour les circuits courts.
+
+## Exemple guidé
+
+**Réaliser la légende d'un croquis** : « Les espaces productifs en France, entre mutations et dynamiques ».
+
+1. **Partie 1, des espaces productifs dynamiques** : métropoles et technopoles (cercles), régions industrielles de pointe comme Toulouse (figuré ponctuel), grands ports et axes logistiques (flèches et traits épais).
+2. **Partie 2, des espaces en reconversion** : anciennes régions industrielles du Nord et de la Lorraine (aplat de couleur claire), avec un exemple de reconversion (Louvre-Lens).
+3. **Partie 3, des espaces agricoles et touristiques** : grandes plaines céréalières (Bassin parisien), littoraux et montagnes touristiques.
+
+Chaque partie de la légende répond à une idée ; chaque figuré est choisi selon ce qu'il représente : un point pour un lieu, une ligne pour un axe, une surface pour une région.
+
 ## Les pièges
 
 - La désindustrialisation ne veut pas dire qu'il n'y a plus d'industrie : la France produit encore des avions, des voitures, des médicaments, mais avec moins d'ouvriers grâce à l'automatisation.

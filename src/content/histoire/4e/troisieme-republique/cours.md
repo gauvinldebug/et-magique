@@ -65,6 +65,34 @@ Ces crises montrent que la République est fragile, mais elle en sort renforcée
 
 Les **femmes** ne votent toujours pas. Dans les colonies, les populations colonisées n'ont pas les droits des citoyens. La République n'est donc pas encore pleinement égalitaire.
 
+
+## Faire aimer la République
+
+Voter des lois ne suffit pas : il faut que les Français se sentent républicains. La IIIe République installe des **symboles** partout dans le pays.
+
+<div class="etape o">
+
+- **Marianne**, figure féminine coiffée du bonnet phrygien, apparaît en buste dans les mairies, sur les pièces et les timbres.
+- **La devise** « Liberté, Égalité, Fraternité » est inscrite au fronton des bâtiments publics à partir de 1880.
+- **La mairie-école** : dans des milliers de villages, on construit un bâtiment qui réunit la mairie et l'école. La République est visible au cœur de chaque commune.
+- **Le service militaire** obligatoire mélange les jeunes de toutes les régions et de tous les milieux.
+
+</div>
+
+Le **suffrage universel masculin**, acquis depuis 1848, devient une habitude : les hommes votent régulièrement aux élections municipales et législatives. La République s'enracine en devenant une pratique quotidienne.
+
+## Exemple guidé
+
+**Sujet de brevet** : « Montrez que la République s'enracine en France entre 1870 et 1914. » On attend un **développement construit**, c'est-à-dire un texte organisé, pas une liste.
+
+1. **Introduction** : situer. *Après la défaite de Sedan, la République est proclamée le 4 septembre 1870. Fragile à ses débuts, elle s'installe durablement.*
+2. **Premier paragraphe, les lois** : libertés de presse et de réunion (1881), école gratuite, obligatoire et laïque (lois Ferry, 1881-1882), séparation des Églises et de l'État (1905).
+3. **Deuxième paragraphe, les symboles et l'école** : Marianne, 14 juillet, *Marseillaise*, instituteurs qui transmettent les valeurs républicaines.
+4. **Troisième paragraphe, les crises surmontées** : le boulangisme, l'affaire Dreyfus. La République en sort renforcée.
+5. **Conclusion** : nuancer. *Les femmes restent exclues du vote, et les colonisés n'ont pas les droits des citoyens.*
+
+Chaque paragraphe commence par une idée, puis l'appuie sur une date ou un exemple précis.
+
 ## Les pièges
 
 - La IIIe République commence en **1870**, mais elle ne s'installe vraiment qu'à la fin des années 1870.
