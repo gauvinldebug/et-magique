@@ -51,3 +51,19 @@ exercices:
   - type: conc
     titre: Conversion
     texte: <mark>3 000 cm = 30 m.</mark>
+- titre: Les soldes
+  difficulte: 3
+  type: methode
+  enonce: |
+    Un jean coûte 60 €. Il est soldé à −30 %. Quel est le nouveau prix ?
+  indice: Calcule 30 % de 60.
+  etapes:
+  - type: calcul
+    titre: Réduction
+    texte: $60 \times \frac{30}{100} = 18$ €.
+  - type: calcul
+    titre: Prix soldé
+    texte: $60 - 18 = 42$ €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>42 €.</mark> On peut aussi calculer directement $60 \times 0{,}7$.

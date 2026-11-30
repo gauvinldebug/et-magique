@@ -54,3 +54,19 @@ exercices:
   - type: conc
     titre: Supplémentaire
     texte: <mark>$180 - 35 = 145$°.</mark>
+- titre: Le Z
+  difficulte: 3
+  type: methode
+  enonce: |
+    Deux droites parallèles sont coupées par une sécante. Un des angles mesure 65°. Donner la mesure de l'angle alterne-interne associé et de l'angle qui lui est adjacent sur la même droite.
+  indice: Des angles alternes-internes formés par des parallèles ont la même mesure.
+  etapes:
+  - type: calcul
+    titre: Alterne-interne
+    texte: Il mesure aussi 65°.
+  - type: calcul
+    titre: Adjacent
+    texte: 'Les deux angles forment un angle plat : $180 - 65 = 115°$.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>65° et 115°.</mark>

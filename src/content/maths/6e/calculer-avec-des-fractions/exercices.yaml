@@ -80,3 +80,19 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le trajet mesure 20 km.</mark>
+- titre: La tablette de chocolat
+  difficulte: 3
+  type: methode
+  enonce: |
+    Une tablette a 24 carrés. Lou en mange $\frac{1}{3}$, puis Max $\frac{1}{4}$ de la tablette entière. Combien de carrés reste-t-il ?
+  indice: Calcule chaque part en carrés.
+  etapes:
+  - type: calcul
+    titre: Lou
+    texte: '$\frac{1}{3}$ de 24 : 8 carrés.'
+  - type: calcul
+    titre: Max
+    texte: '$\frac{1}{4}$ de 24 : 6 carrés.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>$24 - 8 - 6 = 10$ carrés.</mark>

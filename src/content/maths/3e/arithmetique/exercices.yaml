@@ -81,3 +81,22 @@ exercices:
         texte: >-
           <mark>105 boîtes, avec chacune 3 chocolats noirs et 2 au lait</mark>.
         note: 315 / 105 = 3 et 210 / 105 = 2
+  - titre: Le carrelage
+    difficulte: 3
+    type: brevet
+    enonce: |
+      Une pièce rectangulaire mesure 360 cm sur 270 cm. On veut la couvrir de carreaux carrés identiques, sans découpe, les plus grands possible. Quelle est la taille d'un carreau, et combien en faut-il ?
+    indice: Le côté doit diviser 360 et 270.
+    etapes:
+    - type: calcul
+      titre: Décompositions
+      texte: $360 = 2^3 \times 3^2 \times 5$ et $270 = 2 \times 3^3 \times 5$.
+    - type: calcul
+      titre: Plus grand diviseur commun
+      texte: $2 \times 3^2 \times 5 = 90$.
+    - type: calcul
+      titre: Nombre de carreaux
+      texte: $360 \div 90 = 4$ et $270 \div 90 = 3$, soit $4 \times 3 = 12$.
+    - type: conc
+      titre: Réponse
+      texte: <mark>Carreaux de 90 cm de côté, il en faut 12.</mark>

@@ -61,3 +61,19 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>$\widehat{zOt} = 116° \div 2 = 58°$</mark>.
+  - titre: Le compas des heures
+    difficulte: 3
+    type: methode
+    enonce: |
+      Quel angle forment les aiguilles d'une horloge à 3 h ? À 4 h ? À 6 h ?
+    indice: Entre deux nombres du cadran, il y a $360 \div 12 = 30°$.
+    etapes:
+    - type: calcul
+      titre: 3 h
+      texte: '3 intervalles : $90°$, angle droit.'
+    - type: calcul
+      titre: 4 h
+      texte: '4 intervalles : $120°$, angle obtus.'
+    - type: conc
+      titre: Réponse
+      texte: <mark>90°, 120° et 180° (angle plat).</mark>

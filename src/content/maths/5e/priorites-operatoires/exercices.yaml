@@ -73,3 +73,19 @@ exercices:
       - type: conc
         titre: Question 2
         texte: <mark>On lui rend 7 €</mark>.
+  - titre: Le ticket de caisse
+    difficulte: 3
+    type: methode
+    enonce: |
+      Écrire en un seul calcul puis calculer : 3 cahiers à 2,50 €, 2 stylos à 1,20 €, avec un bon de réduction de 2 €.
+    indice: Les multiplications passent avant l'addition.
+    etapes:
+    - type: calcul
+      titre: Expression
+      texte: $3 \times 2{,}5 + 2 \times 1{,}2 - 2$.
+    - type: calcul
+      titre: Calcul
+      texte: $7{,}5 + 2{,}4 - 2 = 7{,}9$.
+    - type: conc
+      titre: Réponse
+      texte: <mark>7,90 €.</mark>

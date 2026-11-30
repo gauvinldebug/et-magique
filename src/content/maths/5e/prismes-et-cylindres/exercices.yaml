@@ -51,3 +51,19 @@ exercices:
   - type: conc
     titre: Dimensions
     texte: <mark>Environ 12,6 cm sur 6 cm.</mark>
+- titre: Le tube de biscuits
+  difficulte: 3
+  type: methode
+  enonce: |
+    Un tube de biscuits est un cylindre de 3 cm de rayon et 20 cm de hauteur. Calculer son volume, puis l'aire de l'étiquette qui en fait le tour (sans les fonds).
+  indice: L'étiquette déroulée est un rectangle de longueur $2\pi r$.
+  etapes:
+  - type: calcul
+    titre: Volume
+    texte: $\pi \times 9 \times 20 = 180\pi \approx 565$ cm³.
+  - type: calcul
+    titre: Étiquette
+    texte: $2 \times \pi \times 3 \times 20 = 120\pi \approx 377$ cm².
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 565 cm³ et 377 cm².</mark>

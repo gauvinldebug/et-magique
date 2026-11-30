@@ -74,3 +74,22 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>On retombe toujours sur le nombre de départ</mark>, le magicien n'a rien à deviner.
+  - titre: Le périmètre
+    difficulte: 3
+    type: brevet
+    enonce: |
+      Un rectangle a pour longueur $2x + 3$ et pour largeur $x - 1$. Exprimer son périmètre et son aire en fonction de $x$, puis calculer pour $x = 4$.
+    indice: Périmètre $= 2 \times (L + \ell)$.
+    etapes:
+    - type: calcul
+      titre: Périmètre
+      texte: $2(2x + 3 + x - 1) = 2(3x + 2) = 6x + 4$.
+    - type: calcul
+      titre: Aire
+      texte: $(2x+3)(x-1) = 2x^2 - 2x + 3x - 3 = 2x^2 + x - 3$.
+    - type: calcul
+      titre: Pour $x = 4$
+      texte: 'Périmètre $28$, aire $32 + 4 - 3 = 33$. Vérification : $11 \times 3 = 33$.'
+    - type: conc
+      titre: Réponse
+      texte: '<mark>$P = 6x + 4$, $A = 2x^2 + x - 3$ ; pour $x = 4$ : 28 et 33.</mark>'

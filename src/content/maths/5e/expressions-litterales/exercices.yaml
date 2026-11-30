@@ -51,3 +51,19 @@ exercices:
   - type: conc
     titre: Développer
     texte: <mark>$C = 8y + 12$.</mark>
+- titre: Le cadre
+  difficulte: 3
+  type: methode
+  enonce: |
+    Un cadre carré a un côté de $c$ cm. On ajoute une bordure de 2 cm tout autour. Exprimer le périmètre du nouveau carré, puis le calculer pour $c = 10$.
+  indice: Le nouveau côté vaut $c + 4$.
+  etapes:
+  - type: calcul
+    titre: Nouveau côté
+    texte: $c + 2 + 2 = c + 4$.
+  - type: calcul
+    titre: Périmètre
+    texte: $4(c + 4) = 4c + 16$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>$4c + 16$, soit 56 cm pour $c = 10$.</mark>

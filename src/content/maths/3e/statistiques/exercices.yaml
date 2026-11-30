@@ -51,3 +51,19 @@ exercices:
   - type: conc
     titre: Dispersion
     texte: <mark>La 3eA est plus homogène ; en 3eB, les écarts entre coureurs sont bien plus grands.</mark>
+- titre: Les deux classes
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Classe A : moyenne 12, 20 élèves. Classe B : moyenne 9, 30 élèves. Quelle est la moyenne des 50 élèves ? Pourquoi n'est-ce pas 10,5 ?
+  indice: Calcule le total des notes.
+  etapes:
+  - type: calcul
+    titre: Totaux
+    texte: $12 \times 20 = 240$ et $9 \times 30 = 270$, soit 510.
+  - type: calcul
+    titre: Moyenne
+    texte: $510 \div 50 = 10{,}2$.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>10,2 : la classe B, plus nombreuse, pèse davantage.</mark> On ne fait pas la moyenne de deux moyennes d''effectifs différents.'

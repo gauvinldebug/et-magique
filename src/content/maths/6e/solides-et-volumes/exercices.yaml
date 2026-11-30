@@ -51,3 +51,16 @@ exercices:
   - type: conc
     titre: Arêtes et sommets
     texte: <mark>9 arêtes (3 + 3 + 3) et 6 sommets.</mark>
+- titre: Le cube de sucre
+  difficulte: 3
+  type: methode
+  enonce: |
+    Une boîte pavé droit mesure 10 cm sur 6 cm sur 4 cm. Combien de morceaux de sucre cubiques de 2 cm d'arête peut-on y ranger ?
+  indice: Compte combien de cubes tiennent dans chaque dimension.
+  etapes:
+  - type: calcul
+    titre: Par dimension
+    texte: $10 \div 2 = 5$, $6 \div 2 = 3$, $4 \div 2 = 2$.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>$5 \times 3 \times 2 = 30$ morceaux.</mark> Vérification : $240 \div 8 = 30$.'

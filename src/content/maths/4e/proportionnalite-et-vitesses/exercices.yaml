@@ -51,3 +51,22 @@ exercices:
   - type: conc
     titre: Vitesse
     texte: <mark>$120 \div 3 = 40$ km/h, et non 45 km/h.</mark>
+- titre: Le TGV et la voiture
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Paris-Lyon : 470 km en voiture à 94 km/h de moyenne, ou 2 h en TGV. Combien de temps gagne-t-on en train ? Quelle est la vitesse moyenne du TGV si la ligne fait 430 km ?
+  indice: $t = \frac{d}{v}$.
+  etapes:
+  - type: calcul
+    titre: Voiture
+    texte: $470 \div 94 = 5$ h.
+  - type: calcul
+    titre: Gain
+    texte: $5 - 2 = 3$ h.
+  - type: calcul
+    titre: Vitesse du TGV
+    texte: $430 \div 2 = 215$ km/h.
+  - type: conc
+    titre: Réponse
+    texte: <mark>3 h gagnées, TGV à 215 km/h de moyenne.</mark>

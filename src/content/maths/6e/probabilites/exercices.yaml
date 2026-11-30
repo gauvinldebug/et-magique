@@ -80,3 +80,16 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Probabilité de 25 % ; il faudrait 4 secteurs gagnants pour 50 %.</mark>
+- titre: Le dé truqué ?
+  difficulte: 3
+  type: methode
+  enonce: |
+    On lance un dé 60 fois et on obtient 6 trente fois. Est-ce surprenant ? Que peut-on penser du dé ?
+  indice: Sur 60 lancers, combien de 6 attend-on en moyenne ?
+  etapes:
+  - type: calcul
+    titre: Attendu
+    texte: Avec un dé équilibré, environ $60 \div 6 = 10$ fois.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>30 fois, c''est trois fois plus que prévu : le dé est probablement truqué.</mark> Pour en être sûr, il faudrait beaucoup plus de lancers.'

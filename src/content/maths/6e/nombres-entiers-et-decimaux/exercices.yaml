@@ -72,3 +72,16 @@ exercices:
       - type: conc
         titre: Question 2
         texte: <mark>Au dixième, $3{,}1$ (le 4 ne fait pas monter). Au millième, $3{,}142$ (le 5 fait monter)</mark>.
+  - titre: Le classement de la course
+    difficulte: 3
+    type: methode
+    enonce: |
+      Temps en secondes : Ana 12,7 ; Bo 12,07 ; Cy 12,17 ; Di 12,71. Ranger du plus rapide au plus lent.
+    indice: Compare chiffre par chiffre après la virgule.
+    etapes:
+    - type: calcul
+      titre: Comparaison
+      texte: 12,07 < 12,17 < 12,7 < 12,71.
+    - type: conc
+      titre: Réponse
+      texte: <mark>Bo, Cy, Ana, Di.</mark>

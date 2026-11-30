@@ -76,3 +76,16 @@ exercices:
         titre: Conclusion
         texte: >-
           $7\,140$ m² $= 71\,400\,000$ cm², divisé par $250\,000$ : <mark>285,6 cm²</mark>. Vérification, $21 \times 13{,}6 = 285{,}6$.
+  - titre: L'ombre du poteau
+    difficulte: 3
+    type: brevet
+    enonce: |
+      Un bâton de 1,5 m planté verticalement a une ombre de 2 m. Au même moment, un poteau voisin a une ombre de 12 m. Quelle est la hauteur du poteau ?
+    indice: 'Les rayons du soleil sont parallèles : on a une configuration de Thalès.'
+    etapes:
+    - type: calcul
+      titre: Rapport
+      texte: $\frac{h}{1{,}5} = \frac{12}{2} = 6$.
+    - type: conc
+      titre: Réponse
+      texte: <mark>$h = 6 \times 1{,}5 = 9$ m.</mark>

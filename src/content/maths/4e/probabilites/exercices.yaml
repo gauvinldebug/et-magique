@@ -72,3 +72,19 @@ exercices:
       - type: conc
         titre: Question 2
         texte: <mark>La fréquence de pile sera proche de 0,5</mark>, même si elle ne sera pas exactement 0,5.
+  - titre: Les chaussettes
+    difficulte: 3
+    type: methode
+    enonce: |
+      Un tiroir contient 6 chaussettes rouges, 4 bleues et 2 noires. On en tire une au hasard. Quelle est la probabilité qu'elle ne soit pas rouge ? Qu'elle soit bleue ou noire ?
+    indice: 'Total : 12 chaussettes.'
+    etapes:
+    - type: calcul
+      titre: Rouge
+      texte: $P(\text{rouge}) = \frac{6}{12} = \frac{1}{2}$.
+    - type: calcul
+      titre: Pas rouge
+      texte: $1 - \frac{1}{2} = \frac{1}{2}$.
+    - type: conc
+      titre: Réponse
+      texte: '<mark>$\frac{1}{2}$ dans les deux cas</mark> : « pas rouge » et « bleue ou noire » sont le même événement.'

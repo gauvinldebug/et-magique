@@ -70,3 +70,19 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>16 ; 7 ; programme inverse : −6 puis ÷4.</mark>'
+- titre: Le robot dans la grille
+  difficulte: 3
+  type: methode
+  enonce: |
+    Un robot est sur la case A1 d'une grille, tourné vers la droite. Il exécute : avancer de 3 cases, tourner à gauche, avancer de 2 cases. Sachant que « à gauche » le fait monter vers les lignes 2, 3…, sur quelle case arrive-t-il ?
+  indice: Suis le robot case par case.
+  etapes:
+  - type: calcul
+    titre: Première partie
+    texte: 'De A1, 3 cases vers la droite : D1.'
+  - type: calcul
+    titre: Seconde partie
+    texte: 'Il monte de 2 lignes : D3.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il arrive en D3.</mark>

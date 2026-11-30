@@ -68,3 +68,19 @@ exercices:
       - type: conc
         titre: Question 3
         texte: <mark>$2{,}5\text{ ha} = 25\,000\text{ m}^2$</mark>.
+  - titre: La pelouse
+    difficulte: 3
+    type: methode
+    enonce: |
+      Un jardin rectangulaire de 12 m sur 8 m contient un bassin carré de 3 m de côté. Quelle est l'aire de la pelouse autour du bassin ?
+    indice: Soustrais l'aire du bassin.
+    etapes:
+    - type: calcul
+      titre: Jardin
+      texte: $12 \times 8 = 96$ m².
+    - type: calcul
+      titre: Bassin
+      texte: $3 \times 3 = 9$ m².
+    - type: conc
+      titre: Réponse
+      texte: <mark>$96 - 9 = 87$ m².</mark>

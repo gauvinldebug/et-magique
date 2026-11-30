@@ -75,3 +75,16 @@ exercices:
         titre: Question 2
         texte: >-
           $150 - (-125) = 150 + 125 = 275$. <mark>275 m les séparent</mark>.
+  - titre: L'ascenseur
+    difficulte: 3
+    type: methode
+    enonce: |
+      Un ascenseur part du niveau −2 (parking), monte de 7 étages, descend de 3, puis descend encore de 4. À quel niveau arrive-t-il ?
+    indice: Écris une seule somme.
+    etapes:
+    - type: calcul
+      titre: Calcul
+      texte: $-2 + 7 - 3 - 4 = -2$.
+    - type: conc
+      titre: Réponse
+      texte: <mark>Il revient au niveau −2.</mark>

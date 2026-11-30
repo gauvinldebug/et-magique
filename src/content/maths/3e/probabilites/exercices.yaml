@@ -82,3 +82,19 @@ exercices:
         titre: Question 3
         texte: >-
           Somme 12 : seulement (6,6), donc $P = \frac{1}{36}$. <mark>Tom a tort, 7 est six fois plus probable que 12</mark>.
+  - titre: Le code à deux chiffres
+    difficulte: 3
+    type: brevet
+    enonce: |
+      Un cadenas a un code de deux chiffres, chacun de 0 à 9. Quelle est la probabilité de trouver le code du premier coup au hasard ? Et si l'on sait que les deux chiffres sont pairs ?
+    indice: Compte les codes possibles.
+    etapes:
+    - type: calcul
+      titre: Sans indice
+      texte: $10 \times 10 = 100$ codes, probabilité $\frac{1}{100}$.
+    - type: calcul
+      titre: Chiffres pairs
+      texte: '5 chiffres pairs (0, 2, 4, 6, 8) : $5 \times 5 = 25$ codes.'
+    - type: conc
+      titre: Réponse
+      texte: <mark>$\frac{1}{100}$, puis $\frac{1}{25}$ avec l'indice.</mark>

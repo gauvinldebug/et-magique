@@ -75,3 +75,19 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>Au-delà de 5 heures, la formule 2 est plus avantageuse</mark>. Pour 5 heures, les deux coûtent 12,50 €.
+  - titre: Deux tarifs de taxi
+    difficulte: 3
+    type: brevet
+    enonce: |
+      Taxi A : $f(x) = 2x + 4$ ; taxi B : $g(x) = 1{,}5x + 7$, où $x$ est la distance en km et le prix en euros. Pour quelle distance les deux prix sont-ils égaux ? Lequel choisir pour 10 km ?
+    indice: Résous $f(x) = g(x)$.
+    etapes:
+    - type: calcul
+      titre: Égalité
+      texte: $2x + 4 = 1{,}5x + 7$ donne $0{,}5x = 3$, soit $x = 6$.
+    - type: calcul
+      titre: Pour 10 km
+      texte: $f(10) = 24$ € et $g(10) = 22$ €.
+    - type: conc
+      titre: Réponse
+      texte: <mark>Prix égaux à 6 km ; pour 10 km, le taxi B est moins cher.</mark>
