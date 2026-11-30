@@ -7,6 +7,8 @@
 //   GET   /api/admin/inscriptions        (résumé)   ?format=csv (export)
 //   GET   /api/admin/emails              liste des e-mails prêts (annonces, plannings) et combien sont partis
 //   POST  /api/admin/emails  { id, test } test = envoi à BREVO_EXPEDITEUR seulement ; sinon envoi aux inscrits
+//   GET   /api/admin/ouvertures         ce qui est ouvert depuis l'admin (lu sur GitHub, branche main)
+//   POST  /api/admin/ouvertures { id, ouvrir } met en ligne ou referme une matière fermée (commit GitHub -> redéploiement)
 //   GET   /api/admin/transfert           toutes les données (demandes, inscrits, envois) pour changer d'hébergeur
 //   POST  /api/admin/transfert { source } recopie ici les données de l'ancien site (même ADMIN_SECRET des deux côtés)
 import type { Config, Context } from '../lib/outils';
@@ -15,6 +17,7 @@ import {
   toutesLesDemandes, cleDemande, reconstruireTableau, type Demande, type Statut,
 } from '../lib/outils';
 import { envoyer, lienDesinscription, emailConfirmation, expediteur as adresseExpediteur } from '../lib/emails';
+import { candidats } from '../../src/data/site';
 import { NEWSLETTERS, newsletter, bienvenue, type Inscrit, type Email } from '../lib/newsletters';
 
 const STATUTS: Statut[] = ['nouvelle', 'prevu', 'en-cours', 'fait', 'refusee'];
@@ -131,6 +134,45 @@ export default async (req: Request, ctx: Context) => {
   }
 
   // Changement d'hébergeur : on recopie les données une fois (déjà fait de Netlify vers Cloudflare le 28/11/2026).
+  if (route === 'ouvertures') {
+    // Le fichier src/data/ouvertures.json du dépôt, modifié par un commit (clé GITHUB_TOKEN, droit « Contents » en écriture
+    // sur ce seul dépôt). Cloudflare reconstruit le site à chaque commit sur main : la matière apparaît en quelques minutes.
+    const jeton = process.env.GITHUB_TOKEN;
+    const depot = process.env.GITHUB_DEPOT || 'gauvinldebug/et-magique';
+    const url = `https://api.github.com/repos/${depot}/contents/src/data/ouvertures.json`;
+    const entetes = { authorization: `Bearer ${jeton}`, accept: 'application/vnd.github+json', 'user-agent': 'astrolabcours-admin', 'x-github-api-version': '2022-11-28' };
+    if (!jeton) return erreur("GITHUB_TOKEN n'est pas configuré sur Cloudflare.", 500);
+    const lire = async () => {
+      const r = await fetch(`${url}?ref=main`, { headers: entetes });
+      if (!r.ok) throw new Error(`GitHub ${r.status}`);
+      const f = (await r.json()) as { sha: string; content: string };
+      const texte = new TextDecoder().decode(Uint8Array.from(atob(f.content.replace(/\n/g, '')), (c) => c.charCodeAt(0)));
+      return { sha: f.sha, ouvertes: ((JSON.parse(texte).ouvertes ?? []) as string[]).filter((x) => typeof x === 'string') };
+    };
+    try {
+      if (req.method === 'GET') return json({ ok: true, ouvertes: (await lire()).ouvertes });
+      if (req.method === 'POST') {
+        const b = await req.json();
+        const id = String(b.id ?? '');
+        const noms = candidats();
+        if (!noms[id]) return erreur('Matière inconnue', 404);
+        const { sha, ouvertes } = await lire();
+        const suivantes = b.ouvrir ? [...new Set([...ouvertes, id])] : ouvertes.filter((x) => x !== id);
+        if (suivantes.length === ouvertes.length && suivantes.every((x) => ouvertes.includes(x))) return json({ ok: true, ouvertes, inchange: true });
+        const contenu = JSON.stringify({ ouvertes: suivantes.sort() }, null, 2) + '\n';
+        const octets = new TextEncoder().encode(contenu);
+        const r = await fetch(url, {
+          method: 'PUT', headers: { ...entetes, 'content-type': 'application/json' },
+          body: JSON.stringify({ message: `Admin : ${b.ouvrir ? 'mettre en ligne' : 'refermer'} ${noms[id]}`, content: btoa(String.fromCharCode(...octets)), sha, branch: 'main' }),
+        });
+        if (!r.ok) return erreur(`GitHub a refusé la modification (${r.status}).`, 502);
+        return json({ ok: true, ouvertes: suivantes });
+      }
+    } catch (e) {
+      return erreur(`Lecture GitHub impossible : ${(e as Error).message}`, 502);
+    }
+  }
+
   if (route === 'transfert') {
     const NOMS: NomStore[] = ['demandes', 'inscriptions', 'limites'];
     const ephemere = /^(login|dem|ins|vote)\//; // compteurs anti-spam : inutile de les recopier

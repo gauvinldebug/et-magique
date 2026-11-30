@@ -1,3 +1,5 @@
+import ouvertures from './ouvertures.json';
+
 // Réglages généraux. Une matière = une chaîne YouTube = une section du site (/maths, /physique…).
 
 export const SITE = {
@@ -150,7 +152,8 @@ export const MATIERES: Matiere[] = [
 
 // Matières fermées pour l'instant : le contenu est écrit et reste dans le dépôt, mais le site ne le publie pas.
 // Les élèves les réclament (« Je le veux », /api/reclamer) et on ouvre les plus demandées en premier.
-// Pour ouvrir une matière : retirer son slug de FERMEES (ou sa voie de VOIES_FERMEES).
+// Pour ouvrir une matière : bouton « Mettre en ligne » dans /admin (onglet « Je le veux »), qui ajoute son id
+// à src/data/ouvertures.json par un commit GitHub ; le site se reconstruit tout seul. On peut aussi la retirer d'ici.
 export const VOIES_FERMEES = new Set<string>(['techno', 'pro', 'agricole']);
 export const FERMEES = new Set<string>([
   'theatre', 'danse', 'cirque', 'cinema', 'histoire-des-arts', 'biologie-ecologie', 'eppcs', 'llca',
@@ -164,16 +167,20 @@ export const OPTIONS_FERMEES: Record<string, { nom: string; niveaux: string[] }>
   'ens-scientifique': { nom: 'Enseignement scientifique', niveaux: ['maths', 'physique', 'svt'].flatMap((m) => [`${m}/ens-scientifique-premiere`, `${m}/ens-scientifique-terminale`]) },
   snt: { nom: 'SNT', niveaux: ['nsi/seconde'] },
 };
-const NIVEAUX_FERMES = new Set(Object.values(OPTIONS_FERMEES).flatMap((o) => o.niveaux));
+/** Ce qui a été ouvert depuis l'admin (matières ou options), malgré les listes ci-dessus. */
+export const OUVERTES = new Set<string>(ouvertures.ouvertes);
+const NIVEAUX_FERMES = new Set(Object.entries(OPTIONS_FERMEES).filter(([k]) => !OUVERTES.has(k)).flatMap(([, o]) => o.niveaux));
 /** Un niveau fermé d'une matière ouverte (« maths/maths-expertes »). */
 export const niveauFerme = (matiere: string, niveau: string) => NIVEAUX_FERMES.has(`${matiere}/${niveau}`);
-/** Tout ce qu'un élève peut réclamer : matières fermées et options fermées, id -> nom. */
-export const reclamables = (): Record<string, string> => ({
-  ...Object.fromEntries(MATIERES.filter((m) => m.ferme).map((m) => [m.slug, m.nom])),
+/** Tout ce qui peut être fermé puis ouvert depuis l'admin, id -> nom (ouvert ou non). */
+export const candidats = (): Record<string, string> => ({
+  ...Object.fromEntries(MATIERES.filter((m) => (m.voie && VOIES_FERMEES.has(m.voie)) || FERMEES.has(m.slug)).map((m) => [m.slug, m.nom])),
   ...Object.fromEntries(Object.entries(OPTIONS_FERMEES).map(([k, o]) => [k, o.nom])),
 });
+/** Tout ce qu'un élève peut réclamer aujourd'hui (fermé), id -> nom. */
+export const reclamables = (): Record<string, string> => Object.fromEntries(Object.entries(candidats()).filter(([k]) => !OUVERTES.has(k)));
 for (const m of MATIERES) {
-  if ((m.voie && VOIES_FERMEES.has(m.voie)) || FERMEES.has(m.slug)) { m.ferme = true; m.active = false; }
+  if (((m.voie && VOIES_FERMEES.has(m.voie)) || FERMEES.has(m.slug)) && !OUVERTES.has(m.slug)) { m.ferme = true; m.active = false; }
 }
 
 export const matiere = (slug: string) => MATIERES.find((m) => m.slug === slug);

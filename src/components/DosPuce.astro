@@ -2,12 +2,12 @@
 // Une matière en petite pastille (accueil, dossiers). Lien si href, sinon « Bientôt » grisé.
 // Une matière fermée (ferme dans site.ts) devient un bouton « Je le veux » avec le nombre d'élèves qui la réclament.
 import { AFFICHES } from '../data/affiches';
-import { matiere, OPTIONS_FERMEES } from '../data/site';
+import { matiere, OPTIONS_FERMEES, OUVERTES } from '../data/site';
 interface Props { slug: string; nom: string; href?: string; detail?: string; reclamer?: string; forme?: string }
 const { slug, nom, href, detail, reclamer, forme } = Astro.props;
 const x = AFFICHES[forme ?? slug];
 // reclamer : id d'une option fermée (« maths-expertes »), sinon la matière elle-même si elle est fermée.
-const id = reclamer && OPTIONS_FERMEES[reclamer] ? reclamer : !href && matiere(slug)?.ferme ? slug : undefined;
+const id = reclamer && OPTIONS_FERMEES[reclamer] && !OUVERTES.has(reclamer) ? reclamer : !href && matiere(slug)?.ferme ? slug : undefined;
 const reclamable = !href && !!id;
 const Tag = href ? 'a' : reclamable ? 'button' : 'span';
 ---
