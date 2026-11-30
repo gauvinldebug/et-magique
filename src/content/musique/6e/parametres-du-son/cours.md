@@ -53,6 +53,20 @@ Le timbre dépend du matériau et de la manière de produire le son : souffler, 
 
 </div>
 
+
+## 5. Écouter avec les quatre paramètres
+
+Pour décrire n'importe quel son ou extrait, on passe les quatre paramètres en revue, toujours dans le même ordre :
+
+| Paramètre | La question | Les mots |
+|---|---|---|
+| Hauteur | Grave ou aigu ? Ça monte ou ça descend ? | grave, médium, aigu ; ascendant, descendant |
+| Durée | Long ou court ? | tenu, bref, staccato, lié |
+| Intensité | Fort ou doux ? Ça change ? | piano, forte, crescendo, decrescendo |
+| Timbre | Quelle source ? Quelle couleur ? | voix, instrument ; brillant, sombre, métallique |
+
+**Exemple.** Le tonnerre d'un orage : grave, long, très fort puis decrescendo, timbre sourd et grondant.
+
 ## Exemple guidé
 
 Décris le premier son d'un morceau où une trompette joue une note aiguë, forte et longue.

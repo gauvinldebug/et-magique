@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Jazz, probablement des années 1940 à 1960.</mark>
+- titre: Homophonie ou polyphonie
+  difficulte: 2
+  type: application
+  enonce: |
+    Dans un chœur, toutes les voix chantent le même rythme sur des notes différentes. Dans un autre, chaque voix a sa mélodie propre. Comment qualifier ces textures ?
+  indice: Bloc d'accords ou lignes indépendantes.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La première est homorythmique (homophonie en accords) ; la seconde est une polyphonie en contrepoint.</mark>
+- titre: Situer un extrait
+  difficulte: 3
+  type: methode
+  enonce: |
+    Tu entends un clavecin, une basse continue, un tempo régulier et des ornements. Quelle époque proposer, avec quelle prudence ?
+  indice: Une hypothèse argumentée.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Probablement l''époque baroque (vers 1600-1750), en justifiant par le clavecin et la basse continue, et en restant prudent : une œuvre récente peut imiter ce style.</mark>'
+- titre: Les mots du timbre
+  difficulte: 2
+  type: application
+  enonce: |
+    Proposer quatre adjectifs pour décrire un timbre.
+  indice: Évite « beau ».
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemples : brillant, feutré, nasillard, soufflé, cuivré, métallique, chaud.</mark>'

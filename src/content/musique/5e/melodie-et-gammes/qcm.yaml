@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Notes voisines.
   revoir: cours
+- question: Une mélodie qui avance par grands sauts est…
+  choix:
+  - chromatique
+  - monodique
+  - disjointe
+  - conjointe
+  bonne: 2
+  explication: 'Conjoint : notes voisines.'
+  revoir: cours
+- question: La gamme de do majeur contient…
+  choix:
+  - deux dièses
+  - aucune altération
+  - un dièse
+  - un bémol
+  bonne: 1
+  explication: Do, ré, mi, fa, sol, la, si.
+  revoir: cours

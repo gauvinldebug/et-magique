@@ -54,6 +54,19 @@ On associe souvent le majeur à la clarté et le mineur à la mélancolie, mais 
 
 Une mélodie se découpe en **phrases**, comme un texte. Une phrase se termine souvent sur une note stable, la **tonique**, qui donne l'impression que la musique est arrivée.
 
+
+## 5. Tons et demi-tons
+
+Entre deux notes voisines de la gamme, l'écart n'est pas toujours le même. Sur un clavier, si une touche noire sépare deux touches blanches, l'écart est d'un **ton** ; sinon, c'est un **demi-ton**.
+
+Dans la gamme de do majeur, les demi-tons se trouvent entre **mi et fa** et entre **si et do** :
+
+do – ré – mi ‿ fa – sol – la – si ‿ do
+
+(– : un ton ; ‿ : un demi-ton)
+
+C'est cette suite d'écarts (ton, ton, demi-ton, ton, ton, ton, demi-ton) qui donne sa couleur au **mode majeur**. Les **altérations** (dièse ♯ qui monte d'un demi-ton, bémol ♭ qui descend d'un demi-ton) permettent de la reproduire à partir d'une autre note.
+
 ## Exemple guidé
 
 La mélodie fait do, ré, mi, ré, do. Est-elle conjointe ou disjointe ?

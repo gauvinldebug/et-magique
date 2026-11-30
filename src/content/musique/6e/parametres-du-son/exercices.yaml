@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Seule l'intensité change.</mark>
+- titre: Aigu ou grave
+  difficulte: 1
+  type: application
+  enonce: |
+    Classer du plus grave au plus aigu : un violon, une contrebasse, une flûte piccolo, un violoncelle.
+  indice: Plus l'instrument est grand, plus il est grave en général.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Contrebasse, violoncelle, violon, flûte piccolo.</mark>
+- titre: Les nuances
+  difficulte: 2
+  type: application
+  enonce: |
+    Remettre ces nuances de la plus douce à la plus forte : forte, piano, pianissimo, mezzo forte, fortissimo.
+  indice: Piano veut dire doux en italien.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>pianissimo (pp), piano (p), mezzo forte (mf), forte (f), fortissimo (ff).</mark>
+- titre: Même note, autre timbre
+  difficulte: 2
+  type: application
+  enonce: |
+    Une trompette et un violon jouent la même note, aussi fort et aussi longtemps. Qu'est-ce qui permet de les distinguer ?
+  indice: Un seul paramètre change.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le timbre, la « couleur » propre à chaque source sonore.</mark>

@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Il permet d'annoncer le personnage, même hors champ.</mark>
+- titre: Musique de suspense
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour une scène de suspense, quels choix musicaux ferais-tu ?
+  indice: Tempo, nuances, tenues.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Notes tenues ou répétées, nuances qui montent progressivement, sons graves, dissonances, silences soudains.</mark>
+- titre: Le bruitage
+  difficulte: 1
+  type: application
+  enonce: |
+    Quelle différence entre la musique d'un film et ses bruitages ?
+  indice: L'un est composé, l'autre imite des sons de la scène.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La musique crée une ambiance ou un sens ; les bruitages reproduisent les sons des actions (pas, portes, vent).</mark>
+- titre: Le silence
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi un réalisateur peut-il choisir de couper toute musique au moment le plus fort d'une scène ?
+  indice: Le contraste attire l'attention.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le silence crée un contraste brutal, isole l'action et rend le moment plus saisissant.</mark>

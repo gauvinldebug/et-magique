@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le graphisme montre le fonctionnement musical.</mark>
+- titre: Le rondeau
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce qu'un rondeau au Moyen Âge ?
+  indice: Une forme poétique et musicale avec refrain.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une forme fixe où un refrain revient à des places déterminées, entre des couplets.</mark>
+- titre: La partition-objet
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi certains compositeurs de la fin du XIVe siècle ont-ils écrit des partitions en forme de cœur ou de harpe ?
+  indice: La partition se regarde aussi.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La partition devient un objet visuel qui renforce le sens (l'amour, la musique) et montre la virtuosité de l'écriture, destinée à un public savant.</mark>
+- titre: Lire à rebours
+  difficulte: 3
+  type: application
+  enonce: |
+    Que signifie le titre de Machaut « Ma fin est mon commencement » pour la construction de la pièce ?
+  indice: Une voix se lit à l'envers.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une voix est la lecture à rebours d''une autre : la fin de l''une est le début de l''autre, comme une énigme.</mark>'

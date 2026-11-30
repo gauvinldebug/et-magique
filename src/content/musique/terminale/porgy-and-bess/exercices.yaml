@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le contraste des timbres est un axe de commentaire.</mark>
+- titre: Une berceuse
+  difficulte: 2
+  type: application
+  enonce: |
+    Summertime est une berceuse. Quels éléments musicaux attend-on d'une berceuse ?
+  indice: Pense à un enfant qu'on endort.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un tempo lent, un balancement régulier, une mélodie douce, des nuances retenues.</mark>
+- titre: L'arrangement de Gil Evans
+  difficulte: 3
+  type: bac
+  enonce: |
+    Dans l'album de Miles Davis et Gil Evans (1958-1959), la trompette remplace la voix des personnages. Qu'est-ce que cela change ?
+  indice: Sans texte, que reste-t-il ?
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La trompette porte l'émotion du personnage sans les mots ; l'orchestre de Gil Evans crée un écrin de timbres nouveaux (cors, tuba, flûtes).</mark>
+- titre: Opéra et jazz
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi Porgy and Bess se prête-t-il à une relecture jazz ?
+  indice: Gershwin s'inspire déjà de musiques afro-américaines.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Gershwin y intègre blues, spirituals et jazz : l''œuvre est déjà nourrie de ces musiques, que les jazzmen réinterprètent.</mark>'

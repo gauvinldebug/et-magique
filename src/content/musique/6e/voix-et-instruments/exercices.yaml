@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>On classe par mode de production du son.</mark>
+- titre: Les voix
+  difficulte: 1
+  type: application
+  enonce: |
+    Ranger de la plus aiguë à la plus grave : basse, soprano, ténor, alto.
+  indice: Deux voix de femme, deux voix d'homme.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Soprano, alto, ténor, basse.</mark>
+- titre: Comment le son est produit
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour chaque instrument, dire ce qui vibre : guitare, flûte traversière, tambour, trompette.
+  indice: Une corde, de l'air, une peau, les lèvres.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Guitare : les cordes pincées. Flûte : la colonne d''air (souffle sur un biseau). Tambour : la peau frappée. Trompette : les lèvres du musicien dans l''embouchure.</mark>'
+- titre: Orchestre symphonique
+  difficulte: 2
+  type: application
+  enonce: |
+    Citer les quatre familles d'instruments d'un orchestre symphonique avec un exemple pour chacune.
+  indice: Cordes, bois, cuivres, percussions.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cordes (violon), bois (clarinette), cuivres (cor), percussions (timbales).</mark>

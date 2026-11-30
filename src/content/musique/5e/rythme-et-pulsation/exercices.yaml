@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Mesure à 2 temps.</mark>
+- titre: Remplir une mesure
+  difficulte: 2
+  type: application
+  enonce: |
+    Dans une mesure à 4 temps, combien faut-il de croches pour remplir la mesure ? Et de blanches ?
+  indice: Une croche vaut un demi-temps, une blanche deux temps.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>8 croches ou 2 blanches.</mark>
+- titre: Lent ou rapide
+  difficulte: 1
+  type: application
+  enonce: |
+    Classer ces indications de tempo de la plus lente à la plus rapide : allegro, adagio, presto, andante.
+  indice: Adagio est lent, presto très rapide.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Adagio, andante, allegro, presto.</mark>
+- titre: Le contretemps
+  difficulte: 3
+  type: application
+  enonce: |
+    Que veut dire jouer « à contretemps » ? Dans quels styles l'entend-on souvent ?
+  indice: Entre les pulsations.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Jouer sur la partie faible, entre les pulsations ; on l'entend beaucoup dans le reggae, le ska et le jazz.</mark>

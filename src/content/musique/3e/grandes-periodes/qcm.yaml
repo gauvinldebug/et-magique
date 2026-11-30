@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: 'Poly : plusieurs.'
   revoir: cours
+- question: Bach appartient à la période…
+  choix:
+  - baroque
+  - classique
+  - romantique
+  - contemporaine
+  bonne: 0
+  explication: 1685-1750.
+  revoir: cours
+- question: Le chant grégorien est…
+  choix:
+  - polyphonique avec orchestre
+  - instrumental
+  - électronique
+  - monodique et a cappella
+  bonne: 3
+  explication: Une seule ligne, sans instruments.
+  revoir: cours

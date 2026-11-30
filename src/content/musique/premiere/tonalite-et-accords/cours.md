@@ -55,6 +55,18 @@ En do majeur : I = do-mi-sol, IV = fa-la-do, V = sol-si-ré. Le **V** contient l
 
 Un morceau peut changer de maison en cours de route : c'est la **modulation**. Beaucoup de chansons montent d'un ton pour le dernier refrain, ce qui donne une impression d'élan.
 
+
+## 5. Majeur et mineur dans un accord
+
+Un accord parfait superpose trois notes séparées par des tierces.
+
+- **Accord majeur** : une tierce majeure (2 tons) puis une tierce mineure (1 ton et demi). Exemple : do – mi – sol.
+- **Accord mineur** : une tierce mineure puis une tierce majeure. Exemple : la – do – mi.
+
+La quinte entre la première et la dernière note reste la même (3 tons et demi) : seule la **tierce** change, et c'est elle qui donne la couleur majeure ou mineure.
+
+En do majeur, les accords construits sur les degrés I, IV et V sont majeurs (do, fa, sol) ; ceux sur II, III et VI sont mineurs (ré, mi, la).
+
 ## Exemple guidé
 
 Une phrase en do majeur se termine sur sol-si-ré. Quelle cadence, quel effet ?
