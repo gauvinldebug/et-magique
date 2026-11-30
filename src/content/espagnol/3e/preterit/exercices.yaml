@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Ayer vi a Laura.</mark>
+- titre: Conjuguer au passé simple
+  difficulte: 2
+  type: application
+  enonce: |
+    Conjuguer à l'indefinido : a) comprar (yo) ; b) beber (él) ; c) ir (nosotros) ; d) tener (ellos).
+  indice: Ir et tener sont irréguliers.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) compré ; b) bebió ; c) fuimos ; d) tuvieron.</mark>
+- titre: Raconter une journée
+  difficulte: 3
+  type: methode
+  enonce: |
+    Traduire : Hier, je me suis levé tôt, j'ai pris le bus et je suis arrivé en retard.
+  indice: 'Ayer : action terminée, indefinido.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ayer me levanté temprano, tomé el autobús y llegué tarde.</mark>

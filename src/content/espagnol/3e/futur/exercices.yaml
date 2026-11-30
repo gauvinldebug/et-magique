@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Où peut bien être mon portable ?</mark>
+- titre: Conjuguer au futur
+  difficulte: 1
+  type: application
+  enonce: |
+    Conjuguer au futur : a) hablar (nosotros) ; b) tener (yo) ; c) hacer (ellos) ; d) poder (tú).
+  indice: Tener, hacer et poder ont un radical irrégulier.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) hablaremos ; b) tendré ; c) harán ; d) podrás.</mark>
+- titre: Imaginer l'avenir
+  difficulte: 3
+  type: methode
+  enonce: |
+    Écrire trois phrases au futur sur ta vie dans dix ans.
+  indice: Varie les verbes, dont un irrégulier.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple : Viviré en Madrid. Tendré un trabajo interesante. Haré muchos viajes por América Latina.</mark>'

@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Soy tan alto como mi padre.</mark>
+- titre: Traduire des comparaisons
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : a) Mon frère est plus grand que moi. b) Ce film est moins intéressant que le livre. c) Elle court aussi vite que toi.
+  indice: Más… que, menos… que, tan… como.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) Mi hermano es más alto que yo. b) Esta película es menos interesante que el libro. c) Ella corre tan rápido como tú.</mark>
+- titre: Mejor ou peor
+  difficulte: 2
+  type: application
+  enonce: |
+    Compléter avec mejor, peor, mayor ou menor : a) Mi abuela es ___ que mi madre (âge). b) Este restaurante es ___ que el otro, la comida es muy mala. c) Es el ___ jugador del equipo, marca todos los goles.
+  indice: Ce sont des comparatifs irréguliers.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) mayor ; b) peor ; c) mejor.</mark>

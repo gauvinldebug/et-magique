@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Como, bebo, vivo. Yo seulement pour insister.</mark>
+- titre: Les trois groupes
+  difficulte: 1
+  type: application
+  enonce: |
+    Conjuguer au présent : a) hablar (nosotros) ; b) comer (tú) ; c) vivir (ellos).
+  indice: -ar, -er, -ir.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) hablamos ; b) comes ; c) viven.</mark>
+- titre: Se présenter
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : J'habite à Lyon, j'étudie l'espagnol et je mange à la cantine.
+  indice: Pas de pronom sujet en espagnol.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Vivo en Lyon, estudio español y como en el comedor.</mark>

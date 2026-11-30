@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Se venden coches de segunda mano.</mark>
+- titre: Traduire « on »
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : a) On parle espagnol au Mexique. b) On m'a volé mon téléphone. c) On a bien mangé (nous).
+  indice: Se, 3e pers. du pluriel, nosotros.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) Se habla español en México. b) Me robaron el móvil. c) Hemos comido bien.</mark>
+- titre: Traduire « devenir »
+  difficulte: 3
+  type: application
+  enonce: |
+    Traduire : a) Il est devenu médecin. b) Elle est devenue rouge. c) Il est devenu fou.
+  indice: Hacerse, ponerse, volverse.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) Se hizo médico. b) Se puso roja. c) Se volvió loco.</mark>

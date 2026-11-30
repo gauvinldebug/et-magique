@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Estoy leyendo un libro.</mark>
+- titre: Former le gérondif
+  difficulte: 1
+  type: application
+  enonce: |
+    Donner le gérondif de : hablar, comer, vivir, dormir, decir.
+  indice: -ando, -iendo ; dormir et decir changent de voyelle.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>hablando, comiendo, viviendo, durmiendo, diciendo.</mark>
+- titre: En ce moment
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : a) Je suis en train de lire. b) Nous sommes en train de manger. c) Il pleut en ce moment.
+  indice: Estar + gérondif.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) Estoy leyendo. b) Estamos comiendo. c) Está lloviendo ahora.</mark>

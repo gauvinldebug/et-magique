@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Te llamaré cuando llegue.</mark>
+- titre: Futur ou habitude
+  difficulte: 2
+  type: application
+  enonce: |
+    Compléter : a) Cuando ___ (llegar, yo) a casa, siempre como. b) Cuando ___ (llegar, yo) a casa, te llamaré.
+  indice: 'Habitude : indicatif ; futur : subjonctif.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) llego ; b) llegue.</mark>
+- titre: Les autres conjonctions
+  difficulte: 3
+  type: application
+  enonce: |
+    Traduire : Je t'attendrai jusqu'à ce que tu arrives. Dès que je saurai, je te le dirai.
+  indice: Hasta que, en cuanto + subjonctif.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Te esperaré hasta que llegues. En cuanto lo sepa, te lo diré.</mark>

@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Mi abuelo era muy alto.</mark>
+- titre: Conjuguer à l'imparfait
+  difficulte: 1
+  type: application
+  enonce: |
+    Conjuguer à l'imparfait : a) jugar (yo) ; b) comer (nosotros) ; c) ir (ellos) ; d) ver (tú).
+  indice: Ir et ver font partie des trois irréguliers.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) jugaba ; b) comíamos ; c) iban ; d) veías.</mark>
+- titre: Décrire un souvenir
+  difficulte: 2
+  type: methode
+  enonce: |
+    Traduire : Quand j'étais petit, je vivais à la campagne. Chaque été, nous allions à la plage.
+  indice: 'Habitude et description : imparfait.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cuando era pequeño, vivía en el campo. Cada verano, íbamos a la playa.</mark>

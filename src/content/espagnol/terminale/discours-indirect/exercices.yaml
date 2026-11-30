@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Mi madre me dijo que ordenara mi cuarto.</mark>
+- titre: Rapporter au passé
+  difficulte: 2
+  type: application
+  enonce: |
+    Rapporter : Ana dijo: « Estoy cansada. »
+  indice: Le présent devient imparfait.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ana dijo que estaba cansada.</mark>
+- titre: Rapporter une question
+  difficulte: 3
+  type: application
+  enonce: |
+    Rapporter : Él me preguntó: « ¿Dónde vives? »
+  indice: Le mot interrogatif reste, le temps recule.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Él me preguntó dónde vivía.</mark>

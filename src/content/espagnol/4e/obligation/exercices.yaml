@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Tengo que salir.</mark>
+- titre: Tener que ou hay que
+  difficulte: 2
+  type: application
+  enonce: |
+    Compléter : a) Para aprobar, ___ estudiar. b) Yo ___ hacer los deberes. c) En la biblioteca, ___ hablar bajo.
+  indice: Personne précise ou règle générale ?
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) hay que ; b) tengo que ; c) hay que.</mark>
+- titre: Les règles du collège
+  difficulte: 2
+  type: methode
+  enonce: |
+    Écrire trois règles du collège avec hay que, no hay que et no se puede.
+  indice: Généralité.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple : Hay que llegar a la hora. No hay que correr en los pasillos. No se puede usar el móvil en clase.</mark>'

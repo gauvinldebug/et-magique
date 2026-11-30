@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Cuando tenga dinero, compraré una moto.</mark>
+- titre: Former le subjonctif
+  difficulte: 1
+  type: application
+  enonce: |
+    Donner le subjonctif présent : a) hablar (yo) ; b) comer (tú) ; c) tener (él) ; d) ir (nosotros).
+  indice: Échange des voyelles ; tener et ir sont irréguliers.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) hable ; b) comas ; c) tenga ; d) vayamos.</mark>
+- titre: Exprimer un souhait
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : Je veux que tu viennes. J'espère qu'il fera beau.
+  indice: 'Deux sujets différents : subjonctif.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quiero que vengas. Espero que haga buen tiempo.</mark>

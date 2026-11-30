@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Se lo explico (a Pedro).</mark>
+- titre: Remplacer par un pronom
+  difficulte: 2
+  type: application
+  enonce: |
+    Remplacer le complément : a) Compro el pan. b) Veo a mis amigas. c) Escribo una carta a mi abuela.
+  indice: Lo, las, le.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) Lo compro. b) Las veo. c) Le escribo una carta.</mark>
+- titre: Se lo
+  difficulte: 3
+  type: application
+  enonce: |
+    Remplacer les deux compléments : Doy el libro a Juan.
+  indice: Le devient se devant lo.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Se lo doy.</mark>

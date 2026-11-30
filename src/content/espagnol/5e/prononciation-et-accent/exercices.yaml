@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>¿Tú eres Pablo? Sí, y este es tu hermano.</mark>
+- titre: Où est l'accent tonique ?
+  difficulte: 2
+  type: application
+  enonce: |
+    Souligner la syllabe accentuée : casa, ciudad, árbol, canción.
+  indice: 'Voyelle, n ou s : avant-dernière ; sinon dernière ; l''accent écrit l''emporte.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>CA-sa, ciu-DAD, ÁR-bol, can-CIÓN.</mark>
+- titre: La jota
+  difficulte: 1
+  type: application
+  enonce: |
+    Comment se prononcent j et g devant e ou i, par exemple dans « jamón » et « gente » ?
+  indice: Un son raclé au fond de la gorge.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Comme une expiration rauque au fond de la gorge, un peu comme le « ch » allemand de « Bach ».</mark>

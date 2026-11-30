@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Nosotros podemos venir.</mark>
+- titre: E → ie, o → ue
+  difficulte: 1
+  type: application
+  enonce: |
+    Conjuguer au présent : a) querer (yo) ; b) dormir (tú) ; c) poder (nosotros) ; d) empezar (ellos).
+  indice: Pas de diphtongue avec nosotros et vosotros.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) quiero ; b) duermes ; c) podemos ; d) empiezan.</mark>
+- titre: Jugar
+  difficulte: 2
+  type: application
+  enonce: |
+    Conjuguer jugar au présent à toutes les personnes.
+  indice: u → ue.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>juego, juegas, juega, jugamos, jugáis, juegan.</mark>
