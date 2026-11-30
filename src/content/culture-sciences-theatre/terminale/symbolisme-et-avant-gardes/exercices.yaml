@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Artaud, qui a peu réalisé, a inspiré un théâtre du corps et de l'expérience.</mark>
+- titre: Maeterlinck
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne deux traits du théâtre symboliste de Maeterlinck.
+  indice: Personnages et atmosphère.
+  etapes:
+  - type: methode
+    titre: Traits
+    texte: Personnages flous, presque immobiles ; atmosphère de mystère et d'attente de la mort ; silences.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un théâtre de l'âme, du silence et du mystère.</mark>

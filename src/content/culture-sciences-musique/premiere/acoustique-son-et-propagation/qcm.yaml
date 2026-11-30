@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: 'Au-delà : ultrasons.'
   revoir: cours
+- question: 'Le son ne se propage pas :'
+  choix:
+  - dans le vide
+  - dans l'eau
+  - dans l'air
+  - dans l'acier
+  bonne: 0
+  explication: Il faut un milieu matériel qui vibre.
+  revoir: cours

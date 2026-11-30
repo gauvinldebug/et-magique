@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>4 s ; il faut presque tripler l'absorption par une correction acoustique.</mark>
+- titre: Trop de réverbération
+  difficulte: 2
+  type: methode
+  enonce: |
+    Une salle de cours très réverbérante rend la parole confuse. Propose deux solutions.
+  indice: Absorber le son.
+  etapes:
+  - type: methode
+    titre: Solutions
+    texte: Ajouter des matériaux absorbants (panneaux, rideaux, moquette) et casser les surfaces parallèles.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Absorber et diffuser pour réduire le temps de réverbération.</mark>

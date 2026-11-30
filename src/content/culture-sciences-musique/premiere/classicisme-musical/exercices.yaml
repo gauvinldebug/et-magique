@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>La musique devient un langage dramatique qui donne vie aux personnages.</mark>
+- titre: Le quatuor à cordes
+  difficulte: 2
+  type: application
+  enonce: |
+    Quels instruments forment un quatuor à cordes, et quel compositeur en est souvent dit le père ?
+  indice: Deux instruments sont en double.
+  etapes:
+  - type: methode
+    titre: Formation
+    texte: Deux violons, un alto, un violoncelle.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Haydn est souvent présenté comme le père du quatuor.</mark>

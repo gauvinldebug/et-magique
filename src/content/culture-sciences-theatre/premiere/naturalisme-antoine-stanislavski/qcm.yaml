@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Nora quitte son foyer.
   revoir: cours
+- question: 'Tchekhov est l''auteur de :'
+  choix:
+  - Ubu roi
+  - La Mouette
+  - Une maison de poupée
+  - Les Revenants
+  bonne: 1
+  explication: Créée au Théâtre d'Art de Moscou en 1898.
+  revoir: cours

@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le poème symphonique devient le portrait musical d'une nation.</mark>
+- titre: La musique à programme
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce qu'une musique à programme ? Donne un exemple.
+  indice: La musique raconte.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: Musique instrumentale qui suit un récit ou un sujet extra-musical.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Par exemple la Symphonie fantastique de Berlioz ou les poèmes symphoniques de Liszt.</mark>

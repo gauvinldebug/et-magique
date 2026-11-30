@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Debussy, 1894.
   revoir: cours
+- question: 'La famille des bois comprend :'
+  choix:
+  - flûte, hautbois, clarinette, basson
+  - trompette, cor, tuba
+  - violon, alto
+  - timbales, cymbales
+  bonne: 0
+  explication: La flûte, même en métal, est un bois.
+  revoir: cours

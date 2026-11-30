@@ -62,3 +62,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Une danse qui dénonce l'impuissance des diplomates et l'horreur de la guerre.</mark>
+- titre: Le poids du corps
+  difficulte: 2
+  type: methode
+  enonce: |
+    Compare le rapport au sol dans le ballet académique et chez Doris Humphrey.
+  indice: Pense à la notion de chute et récupération.
+  etapes:
+  - type: methode
+    titre: Ballet
+    texte: On cherche l'élévation, le sol est un appui qu'on fait oublier.
+  - type: methode
+    titre: Humphrey
+    texte: 'Fall and recovery : le corps cède au poids puis se rétablit, le déséquilibre devient moteur.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le ballet fuit la pesanteur, la danse moderne l'assume et en fait une source de mouvement.</mark>

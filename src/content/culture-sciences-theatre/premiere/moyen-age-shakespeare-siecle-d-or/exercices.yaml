@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Shakespeare offre une liberté que le théâtre contemporain recherche.</mark>
+- titre: La farce
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne deux caractéristiques de la farce médiévale.
+  indice: La Farce de maître Pathelin.
+  etapes:
+  - type: methode
+    titre: Traits
+    texte: Comique simple et physique, ruses et tromperies, personnages du quotidien.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un comique populaire fondé sur la tromperie.</mark>

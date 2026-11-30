@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Nocturnes, mazurkas, polonaises.
   revoir: cours
+- question: 'Le poème symphonique est associé à :'
+  choix:
+  - Haydn
+  - Monteverdi
+  - Bach
+  - Liszt
+  bonne: 3
+  explication: Liszt en invente le terme.
+  revoir: cours

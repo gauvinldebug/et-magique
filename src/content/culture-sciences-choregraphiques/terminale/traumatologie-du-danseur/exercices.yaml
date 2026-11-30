@@ -68,3 +68,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Agir sur la charge et sur la capacité du corps à l'encaisser.</mark>
+- titre: La tendinite d'Achille
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne une cause et une prévention de la tendinite d'Achille chez le danseur.
+  indice: Pointes, sauts, sol.
+  etapes:
+  - type: methode
+    titre: Cause
+    texte: Sauts répétés, sol trop dur, mollets raides.
+  - type: methode
+    titre: Prévention
+    texte: Renforcement excentrique, étirements, sol adapté, progressivité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Surcharge du tendon ; on prévient par renforcement et gestion de la charge.</mark>

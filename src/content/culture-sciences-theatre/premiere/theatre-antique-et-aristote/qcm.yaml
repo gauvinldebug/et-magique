@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: La méchanè.
   revoir: cours
+- question: 'Aristophane est un auteur de :'
+  choix:
+  - comédies
+  - tragédies
+  - drames satyriques uniquement
+  - poèmes épiques
+  bonne: 0
+  explication: Les Nuées, Lysistrata.
+  revoir: cours

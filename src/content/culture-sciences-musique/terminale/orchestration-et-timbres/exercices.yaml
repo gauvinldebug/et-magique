@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Les innovations de facture élargissent la palette de l'orchestrateur.</mark>
+- titre: Orchestrer un crescendo
+  difficulte: 2
+  type: methode
+  enonce: |
+    Comment l'orchestre peut-il produire un grand crescendo ?
+  indice: Nombre d'instruments et registres.
+  etapes:
+  - type: methode
+    titre: Moyens
+    texte: Ajouter progressivement des instruments, élargir les registres, ajouter cuivres et percussions.
+  - type: conc
+    titre: Réponse
+    texte: <mark>En accumulant les timbres et en jouant plus fort.</mark>

@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>La valeur se construit dans le temps et dans le débat, sans être arbitraire.</mark>
+- titre: Le chef-d'œuvre oublié
+  difficulte: 2
+  type: methode
+  enonce: |
+    Que montre la redécouverte de Bach au XIXe siècle sur la valeur d'une œuvre ?
+  indice: Mendelssohn, 1829.
+  etapes:
+  - type: methode
+    titre: Idée
+    texte: La valeur d'une œuvre dépend aussi de l'époque qui la reçoit.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le jugement change avec le temps : la valeur n''est pas fixée une fois pour toutes.</mark>'

@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le numérique élargit la diffusion ; la régulation décide si les créateurs en profitent.</mark>
+- titre: Calculer la fin des droits
+  difficulte: 2
+  type: application
+  enonce: |
+    Un compositeur meurt en 1960. En quelle année son œuvre entre-t-elle dans le domaine public en France ?
+  indice: 70 ans après la mort, au 1er janvier suivant.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 1960 + 70 = 2030 ; protection jusqu'au 31 décembre 2030.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le 1er janvier 2031.</mark>

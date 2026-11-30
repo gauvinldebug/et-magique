@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>La forme du texte indique la manière de le jouer.</mark>
+- titre: Le langage en crise
+  difficulte: 2
+  type: application
+  enonce: |
+    Comment La Cantatrice chauve montre-t-elle une crise du langage ?
+  indice: Les répliques ont-elles un sens ?
+  etapes:
+  - type: methode
+    titre: Procédés
+    texte: Phrases toutes faites, répétitions, dialogues qui tournent à vide jusqu'au non-sens final.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les mots ne permettent plus de communiquer.</mark>

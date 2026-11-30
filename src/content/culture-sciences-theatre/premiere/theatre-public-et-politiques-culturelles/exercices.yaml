@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Une démocratisation réelle mais inachevée, qui reste un combat.</mark>
+- titre: La décentralisation
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce que la décentralisation théâtrale ?
+  indice: Après 1945.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: Implantation de centres dramatiques en région pour que le théâtre ne soit plus réservé à Paris.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rapprocher le théâtre de tous les publics du territoire.</mark>

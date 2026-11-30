@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Vers 1745.
   revoir: cours
+- question: 'Les Zanni sont :'
+  choix:
+  - les amoureux
+  - les vieillards
+  - les capitaines
+  - les valets de la commedia dell'arte
+  bonne: 3
+  explication: Arlequin et Brighella en sont les plus connus.
+  revoir: cours

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Par la Révolution.
   revoir: cours
+- question: 'Le Mariage de Figaro est créé en :'
+  choix:
+  - '1734'
+  - '1830'
+  - '1664'
+  - '1784'
+  bonne: 3
+  explication: Après des années de censure.
+  revoir: cours

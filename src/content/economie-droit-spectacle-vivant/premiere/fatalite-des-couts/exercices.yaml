@@ -71,3 +71,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Une partie du secteur survivrait, mais la diversité et l'accès en dépendent.</mark>
+- titre: Gains de productivité
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi une usine automobile gagne-t-elle en productivité alors qu'une pièce de théâtre non ?
+  indice: Peut-on jouer Molière avec moins d'acteurs ?
+  etapes:
+  - type: methode
+    titre: Usine
+    texte: Machines et organisation permettent de produire plus avec moins de travail.
+  - type: methode
+    titre: Théâtre
+    texte: 'Le travail des artistes est le produit lui-même : même temps, même nombre d''acteurs.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le spectacle vivant ne peut pas remplacer le travail par des machines, ses coûts relatifs augmentent.</mark>

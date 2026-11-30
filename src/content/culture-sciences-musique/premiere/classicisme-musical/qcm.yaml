@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Le soliste brille sans l'orchestre.
   revoir: cours
+- question: 'Le pianoforte remplace peu à peu le clavecin car il permet :'
+  choix:
+  - d'imiter l'orgue
+  - de jouer piano et forte selon le toucher
+  - de jouer plus aigu
+  - de jouer sans pédale
+  bonne: 1
+  explication: Les cordes sont frappées par des marteaux, l'intensité varie avec le toucher.
+  revoir: cours

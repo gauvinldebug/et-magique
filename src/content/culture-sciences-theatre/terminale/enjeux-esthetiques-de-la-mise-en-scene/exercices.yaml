@@ -65,3 +65,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Une note d'intention relie une lecture de l'œuvre à des choix concrets.</mark>
+- titre: Actualiser un classique
+  difficulte: 2
+  type: methode
+  enonce: |
+    Donne un avantage et un risque à transposer une pièce classique à notre époque.
+  indice: Pense au public et au texte.
+  etapes:
+  - type: methode
+    titre: Avantage
+    texte: Rendre les enjeux proches du public actuel.
+  - type: methode
+    titre: Risque
+    texte: Créer des contradictions avec le texte ou réduire le sens.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'actualisation éclaire, à condition de rester cohérente.</mark>

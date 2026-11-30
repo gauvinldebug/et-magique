@@ -74,3 +74,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Petite structure de création, financée par les ventes et l'argent public.</mark>
+- titre: Producteur ou diffuseur ?
+  difficulte: 2
+  type: application
+  enonce: |
+    Une salle de concert achète un spectacle à une compagnie. Qui est producteur, qui est diffuseur ?
+  indice: Qui crée, qui programme ?
+  etapes:
+  - type: methode
+    titre: Rôles
+    texte: La compagnie produit (elle crée et emploie les artistes). La salle diffuse (elle accueille le public).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Compagnie productrice, salle diffuseuse.</mark>

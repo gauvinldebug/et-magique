@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Contenu dans la capsule articulaire.
   revoir: cours
+- question: 'Les ligaments relient :'
+  choix:
+  - un muscle à un os
+  - deux muscles
+  - un nerf à un muscle
+  - un os à un autre os
+  bonne: 3
+  explication: Le tendon relie le muscle à l'os.
+  revoir: cours

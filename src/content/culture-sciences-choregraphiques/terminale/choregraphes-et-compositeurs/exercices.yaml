@@ -71,3 +71,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Danse et musique minimalistes partagent un même principe de répétition évolutive.</mark>
+- titre: Commande ou rencontre ?
+  difficulte: 2
+  type: methode
+  enonce: |
+    Compare la relation Petipa-Tchaïkovski et la relation Cunningham-Cage.
+  indice: Qui décide quoi, et à quel moment ?
+  etapes:
+  - type: methode
+    titre: Petipa
+    texte: Petipa fixe un plan détaillé (durées, caractères), le compositeur écrit pour le ballet.
+  - type: methode
+    titre: Cunningham
+    texte: Danse et musique sont créées séparément et réunies à la première.
+  - type: conc
+    titre: Réponse
+    texte: <mark>D'une collaboration très dirigée à une indépendance revendiquée.</mark>

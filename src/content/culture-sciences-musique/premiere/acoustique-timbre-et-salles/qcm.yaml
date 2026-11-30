@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: T ≈ 0,16 V/A.
   revoir: cours
+- question: 'Le temps de réverbération est la durée pour que le niveau sonore baisse de :'
+  choix:
+  - 10 dB
+  - 3 dB
+  - 100 dB
+  - 60 dB
+  bonne: 3
+  explication: C'est la définition du TR60.
+  revoir: cours

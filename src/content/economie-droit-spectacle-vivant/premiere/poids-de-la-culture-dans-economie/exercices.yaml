@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>La subvention peut rapporter plus qu'elle ne coûte au territoire.</mark>
+- titre: Effets d'un festival
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne deux retombées économiques indirectes d'un festival pour une ville.
+  indice: Qui dépense de l'argent ?
+  etapes:
+  - type: methode
+    titre: Retombées
+    texte: Hôtels et restaurants remplis, commerces, transports, image de la ville.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les dépenses des festivaliers profitent à toute l'économie locale.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Au MoMA.
   revoir: cours
+- question: 'Rimini Protokoll travaille avec :'
+  choix:
+  - des clowns
+  - des experts du quotidien plutôt que des acteurs
+  - des marionnettes seulement
+  - des chanteurs d'opéra
+  bonne: 1
+  explication: Des non-professionnels racontent leur propre expérience.
+  revoir: cours

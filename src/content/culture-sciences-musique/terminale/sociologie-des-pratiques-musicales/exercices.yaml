@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Comparer les résultats avec l'enquête nationale, sans généraliser.</mark>
+- titre: L'éclectisme
+  difficulte: 2
+  type: application
+  enonce: |
+    Que signifie la notion d'éclectisme des goûts ?
+  indice: Les publics favorisés écoutent-ils un seul genre ?
+  etapes:
+  - type: methode
+    titre: Idée
+    texte: Les catégories favorisées écoutent des genres variés, savants et populaires.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le capital culturel se marque par la diversité plutôt que par un seul genre.</mark>

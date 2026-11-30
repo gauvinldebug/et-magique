@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Il supprime ce que l'oreille perçoit mal.
   revoir: cours
+- question: 'Une station audionumérique (DAW) sert à :'
+  choix:
+  - enregistrer, éditer et mixer sur ordinateur
+  - accorder un piano
+  - imprimer des partitions uniquement
+  - diffuser la radio
+  bonne: 0
+  explication: 'Exemples : Logic, Ableton, Reaper.'
+  revoir: cours

@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le XXe siècle rompt avec des règles, pas avec toute tradition.</mark>
+- titre: Minimalisme
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne deux caractéristiques de la musique répétitive américaine.
+  indice: Steve Reich, Philip Glass.
+  etapes:
+  - type: methode
+    titre: Traits
+    texte: Motifs courts répétés, transformations très progressives, pulsation régulière.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Répétition et évolution lente, sur une pulsation stable.</mark>

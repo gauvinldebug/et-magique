@@ -68,3 +68,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Chaque choix de caméra traduit une étape de la rencontre.</mark>
+- titre: Introduction de commentaire
+  difficulte: 3
+  type: bac
+  enonce: |
+    Rédige l'introduction d'un commentaire sur un extrait de May B de Maguy Marin.
+  indice: Présenter, problématiser, annoncer.
+  etapes:
+  - type: methode
+    titre: Présentation
+    texte: Pièce de 1981, inspirée de Beckett, dix interprètes au corps grimé, démarche traînante.
+  - type: methode
+    titre: Problématique
+    texte: Comment une danse faite de gestes pauvres peut-elle dire l'humanité ?
+  - type: conc
+    titre: Réponse
+    texte: <mark>Présentation de l'œuvre, question précise, annonce d'un plan en deux ou trois temps.</mark>

@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Une polyphonie au service du texte et du divertissement, typique de la Renaissance.</mark>
+- titre: Troubadours
+  difficulte: 2
+  type: application
+  enonce: |
+    Qui sont les troubadours et en quelle langue chantent-ils ?
+  indice: Sud de la France, XIIe siècle.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: Poètes-musiciens du sud de la France aux XIIe-XIIIe siècles, chantant l'amour courtois.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ils chantent en langue d'oc ; au nord, les trouvères en langue d'oïl.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Une œuvre n'est pas une marchandise comme les autres.
   revoir: cours
+- question: 'Le raï est originaire :'
+  choix:
+  - d'Inde
+  - de Cuba
+  - d'Algérie
+  - du Brésil
+  bonne: 2
+  explication: Né à Oran, popularisé par Khaled.
+  revoir: cours

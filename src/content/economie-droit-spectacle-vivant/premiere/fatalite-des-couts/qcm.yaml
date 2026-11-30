@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Plusieurs lieux partagent le coût de création.
   revoir: cours
+- question: 'Selon Baumol, sans aide extérieure, le spectacle vivant tend à :'
+  choix:
+  - disparaître immédiatement
+  - accumuler un déficit croissant
+  - devenir très rentable
+  - baisser ses prix
+  bonne: 1
+  explication: Les coûts salariaux montent plus vite que les recettes possibles.
+  revoir: cours

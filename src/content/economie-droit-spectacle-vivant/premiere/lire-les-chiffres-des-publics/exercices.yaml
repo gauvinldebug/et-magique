@@ -62,3 +62,19 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Effondrement, reprise, dépassement ; +22 % environ entre 2022 et 2024.</mark>
+- titre: Calculer une évolution
+  difficulte: 2
+  type: application
+  enonce: |
+    Une salle passe de 40 000 à 46 000 spectateurs. Calcule le taux de variation et le coefficient multiplicateur.
+  indice: (arrivée - départ) / départ.
+  etapes:
+  - type: calcul
+    titre: Taux
+    texte: (46 000 - 40 000) / 40 000 = 0,15 soit +15 %.
+  - type: calcul
+    titre: Coefficient
+    texte: 46 000 / 40 000 = 1,15.
+  - type: conc
+    titre: Réponse
+    texte: <mark>+15 %, coefficient 1,15.</mark>

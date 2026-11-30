@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Monter un classique, c'est trouver un équilibre entre fidélité au texte et regard contemporain.</mark>
+- titre: Le dénouement
+  difficulte: 2
+  type: application
+  enonce: |
+    Compare le dénouement de la comédie et celui de la tragédie classique.
+  indice: Mort ou mariage.
+  etapes:
+  - type: methode
+    titre: Comparaison
+    texte: 'Tragédie : la mort ou la ruine du héros. Comédie : le mariage et la réconciliation.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La tragédie finit mal, la comédie finit bien.</mark>

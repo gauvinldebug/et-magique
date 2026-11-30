@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Montrer comment musique et image construisent ensemble le sens de la séquence.</mark>
+- titre: Le thème du personnage
+  difficulte: 2
+  type: application
+  enonce: |
+    Comment un thème associé à un personnage aide-t-il le spectateur ?
+  indice: Pense au leitmotiv.
+  etapes:
+  - type: methode
+    titre: Fonction
+    texte: Le thème annonce le personnage, rappelle sa présence même hors champ, et évolue avec lui.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il crée une identité sonore et guide la compréhension.</mark>

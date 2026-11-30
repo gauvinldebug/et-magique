@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: '1948.'
   revoir: cours
+- question: 'La Bonne Âme du Se-Tchouan est de :'
+  choix:
+  - Ionesco
+  - Tchekhov
+  - Hugo
+  - Brecht
+  bonne: 3
+  explication: Parabole sur la bonté impossible.
+  revoir: cours

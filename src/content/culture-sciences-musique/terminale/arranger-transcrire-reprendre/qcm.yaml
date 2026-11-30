@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: '1994.'
   revoir: cours
+- question: 'Une transcription consiste à :'
+  choix:
+  - enregistrer une œuvre
+  - traduire les paroles
+  - adapter une œuvre pour un autre instrument
+  - écrire une nouvelle œuvre
+  bonne: 2
+  explication: Liszt transcrit des symphonies de Beethoven pour piano.
+  revoir: cours

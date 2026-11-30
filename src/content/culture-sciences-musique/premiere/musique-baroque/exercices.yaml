@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Un même art du contraste destiné à émouvoir le spectateur et l'auditeur.</mark>
+- titre: Le concerto grosso
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce qu'un concerto grosso ?
+  indice: Deux groupes s'opposent.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: Un petit groupe de solistes (concertino) dialogue avec l'orchestre (ripieno).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une alternance entre un petit groupe et le tutti, chez Corelli ou Haendel.</mark>

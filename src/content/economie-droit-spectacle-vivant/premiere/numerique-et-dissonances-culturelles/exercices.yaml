@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Lahire garde l'idée de goûts sociaux mais montre des individus plus mélangés.</mark>
+- titre: La bulle de recommandation
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi les algorithmes de recommandation peuvent-ils réduire la diversité des goûts ?
+  indice: Ils proposent ce qui ressemble…
+  etapes:
+  - type: methode
+    titre: Mécanisme
+    texte: Ils proposent des contenus proches de ce qu'on a déjà aimé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ils enferment dans ses habitudes, sauf si on cherche volontairement la découverte.</mark>

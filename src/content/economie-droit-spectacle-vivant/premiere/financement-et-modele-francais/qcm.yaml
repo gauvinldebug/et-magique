@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Elle est redistribuée au secteur musical.
   revoir: cours
+- question: 'Le mécénat d''entreprise ouvre droit en France à une réduction d''impôt de :'
+  choix:
+  - 60 % du don, dans une limite
+  - 100 % du don
+  - 10 % du don
+  - aucune réduction
+  bonne: 0
+  explication: Dispositif de la loi Aillagon.
+  revoir: cours

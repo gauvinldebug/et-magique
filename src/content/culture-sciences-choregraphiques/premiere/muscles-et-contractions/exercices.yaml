@@ -68,3 +68,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le gainage est la base qui rend le mouvement à la fois beau et sûr.</mark>
+- titre: Le relevé
+  difficulte: 2
+  type: application
+  enonce: |
+    Pendant un relevé sur demi-pointe puis la descente, quels types de contraction utilisent les mollets ?
+  indice: Le muscle raccourcit-il ou s'allonge-t-il ?
+  etapes:
+  - type: methode
+    titre: Montée
+    texte: 'Le triceps sural raccourcit : contraction concentrique.'
+  - type: methode
+    titre: Descente
+    texte: 'Il freine en s''allongeant : contraction excentrique.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Concentrique à la montée, excentrique à la descente.</mark>

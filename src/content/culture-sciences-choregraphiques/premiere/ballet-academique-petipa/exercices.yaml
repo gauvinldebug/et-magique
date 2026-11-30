@@ -59,3 +59,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Relire un classique, c'est en garder la force tout en questionnant ses codes.</mark>
+- titre: Le piège de la virtuosité
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève écrit : « Chez Petipa, la virtuosité sert seulement à épater le public. » Nuance cette affirmation.
+  indice: Pense à la place des variations dans la structure du ballet et au personnage.
+  etapes:
+  - type: methode
+    titre: Ce qui est juste
+    texte: Les variations et les fouettés mettent en valeur la technique de l'étoile, c'est un moment attendu.
+  - type: methode
+    titre: Ce qui manque
+    texte: 'La virtuosité est cadrée par une construction stricte (adage, variations, coda) et elle caractérise le rôle : Odile éblouit pour tromper Siegfried.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La virtuosité est spectaculaire, mais elle s'inscrit dans une architecture et sert le récit.</mark>

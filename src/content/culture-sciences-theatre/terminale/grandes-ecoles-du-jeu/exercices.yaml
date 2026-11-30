@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Combiner une approche intérieure et une approche corporelle enrichit le rôle.</mark>
+- titre: Le neutre de Lecoq
+  difficulte: 2
+  type: application
+  enonce: |
+    À quoi sert le masque neutre dans la pédagogie de Lecoq ?
+  indice: Avant d'exprimer.
+  etapes:
+  - type: methode
+    titre: But
+    texte: Retrouver un corps disponible, sans tics, à l'écoute de l'espace, avant de construire un personnage.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il met l'acteur en état de neutralité et de présence.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Il faut alors réduire la charge.
   revoir: cours
+- question: 'Le retour au calme sert à :'
+  choix:
+  - remplacer l'échauffement
+  - travailler la vitesse
+  - ramener progressivement le corps au repos
+  - augmenter la fréquence cardiaque
+  bonne: 2
+  explication: Il facilite la récupération.
+  revoir: cours

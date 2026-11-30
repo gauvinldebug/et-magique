@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Tous les langages convergent pour faire ressentir l'enfermement sans fin.</mark>
+- titre: Le son au théâtre
+  difficulte: 2
+  type: application
+  enonce: |
+    Cite trois fonctions du son dans un spectacle.
+  indice: Lieu, émotion, rythme.
+  etapes:
+  - type: methode
+    titre: Fonctions
+    texte: Situer un lieu (bruit de pluie), créer une émotion (musique), rythmer les changements (transitions).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Situer, émouvoir, rythmer.</mark>

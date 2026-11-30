@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Elle est pilotée en régie.
   revoir: cours
+- question: 'Une découverte est :'
+  choix:
+  - un espace visible au fond, au-delà d'une ouverture du décor
+  - une entrée en scène
+  - une révélation du texte
+  - un type de lumière
+  bonne: 0
+  explication: Elle donne de la profondeur.
+  revoir: cours

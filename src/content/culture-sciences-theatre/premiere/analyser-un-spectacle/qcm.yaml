@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Il est argumenté.
   revoir: cours
+- question: 'La première impression d''un spectacle :'
+  choix:
+  - se note puis se vérifie par l'analyse
+  - suffit à juger
+  - doit être cachée
+  - remplace la description
+  bonne: 0
+  explication: On part du ressenti, puis on cherche ce qui l'explique.
+  revoir: cours

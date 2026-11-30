@@ -62,3 +62,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>La danse de cour met en scène et organise le pouvoir du roi.</mark>
+- titre: La belle danse
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne deux caractéristiques de la belle danse française sous Louis XIV.
+  indice: Pense à la tenue du corps et à l'organisation dans l'espace.
+  etapes:
+  - type: methode
+    titre: Corps
+    texte: Port noble, maintien du buste, en-dehors naissant, pas mesurés.
+  - type: methode
+    titre: Espace
+    texte: Figures dessinées au sol, souvent symétriques, tournées vers le roi ou le public.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une danse noble et maîtrisée, dessinée dans l'espace et ordonnée autour du pouvoir.</mark>

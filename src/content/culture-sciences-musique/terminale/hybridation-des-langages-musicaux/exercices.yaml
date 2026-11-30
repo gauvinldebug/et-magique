@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>L'hybridation renouvelle la musique quand les langages se transforment vraiment l'un l'autre.</mark>
+- titre: Le jazz manouche
+  difficulte: 2
+  type: application
+  enonce: |
+    Quels langages se mêlent dans le jazz manouche de Django Reinhardt ?
+  indice: Origine du guitariste.
+  etapes:
+  - type: methode
+    titre: Mélange
+    texte: Jazz américain (swing) et traditions musicales tsiganes, avec la guitare comme soliste.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une fusion du swing et de la culture manouche.</mark>

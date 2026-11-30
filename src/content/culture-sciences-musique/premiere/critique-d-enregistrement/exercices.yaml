@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Une critique solide décrit avant de juger et justifie chaque jugement.</mark>
+- titre: Live ou studio ?
+  difficulte: 2
+  type: methode
+  enonce: |
+    Cite deux indices qui permettent de reconnaître un enregistrement en public.
+  indice: Écoute ce qui n'est pas la musique.
+  etapes:
+  - type: methode
+    titre: Indices
+    texte: Applaudissements, bruits de salle, réverbération naturelle, légères imperfections.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le public et l'acoustique de la salle trahissent le live.</mark>

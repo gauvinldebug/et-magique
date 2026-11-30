@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Profil diplômé, féminin, âgé ; élargir par l'éducation artistique et l'aller-vers.</mark>
+- titre: Le capital culturel
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce que le capital culturel selon Bourdieu ? Donne deux formes.
+  indice: Diplômes, objets, habitudes.
+  etapes:
+  - type: methode
+    titre: Formes
+    texte: Diplômes (forme institutionnalisée), livres et instruments (forme objectivée), goûts et savoirs intériorisés (forme incorporée).
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'ensemble des ressources culturelles d'un individu, transmises surtout par la famille et l'école.</mark>

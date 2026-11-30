@@ -59,3 +59,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>La structure musicale guide la composition, que la danse suive ou s'en écarte.</mark>
+- titre: Compter une phrase
+  difficulte: 2
+  type: application
+  enonce: |
+    Une phrase dansée dure 4 mesures à 4 temps, à 120 battements par minute. Combien de secondes dure-t-elle ?
+  indice: Compte d'abord les temps.
+  etapes:
+  - type: methode
+    titre: Temps
+    texte: 4 × 4 = 16 temps.
+  - type: methode
+    titre: Durée
+    texte: '120 temps par minute, donc 2 temps par seconde : 16 / 2 = 8 s.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La phrase dure 8 secondes.</mark>

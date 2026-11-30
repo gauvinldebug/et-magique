@@ -59,3 +59,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>L'emprunt enrichit quand il repose sur la connaissance et l'échange.</mark>
+- titre: Le kathakali
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce que le kathakali ?
+  indice: Inde du Sud.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: Théâtre dansé du Kerala, maquillages très codifiés, gestes des mains (mudras), récits épiques.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un théâtre total qui raconte des épopées par la danse et le geste.</mark>

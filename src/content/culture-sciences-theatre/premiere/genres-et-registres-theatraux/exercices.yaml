@@ -59,3 +59,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>La mise en scène peut faire entendre la part sombre d'une comédie sans trahir le texte.</mark>
+- titre: La tragi-comédie
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce qu'une tragi-comédie ?
+  indice: Sujet sérieux, fin…
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: Pièce au sujet sérieux, avec des personnages nobles en danger, mais qui finit bien.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un genre mixte du XVIIe siècle, comme Le Cid à l'origine.</mark>

@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le théâtre change la société en changeant la manière dont on la regarde et dont on en débat.</mark>
+- titre: Théâtre documentaire
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce que le théâtre documentaire ?
+  indice: Sources réelles.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: Un théâtre qui s'appuie sur des documents réels (archives, procès, témoignages).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il porte des faits réels sur scène pour les faire juger par le public.</mark>

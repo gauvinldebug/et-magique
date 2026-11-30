@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Les labels sont attribués par le ministère de la Culture.
   revoir: cours
+- question: 'Un festival est d''abord :'
+  choix:
+  - une société d'auteurs
+  - un syndicat
+  - un diffuseur
+  - un producteur de disques
+  bonne: 2
+  explication: Il programme des spectacles pour le public, même s'il coproduit parfois.
+  revoir: cours

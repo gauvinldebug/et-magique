@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Depuis 1970.
   revoir: cours
+- question: 'Un dispositif bi-frontal place le public :'
+  choix:
+  - tout autour
+  - devant seulement
+  - sur la scène
+  - de part et d'autre de la scène
+  bonne: 3
+  explication: Les spectateurs se voient en face.
+  revoir: cours

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Elle prolonge le spectacle mais l'expérience diffère.
   revoir: cours
+- question: 'Le numérique a surtout fait progresser :'
+  choix:
+  - la vente de partitions
+  - l'écoute de musique et le visionnage de vidéos
+  - la fréquentation des théâtres
+  - les cours de danse
+  bonne: 1
+  explication: Les usages d'écran se sont multipliés.
+  revoir: cours
