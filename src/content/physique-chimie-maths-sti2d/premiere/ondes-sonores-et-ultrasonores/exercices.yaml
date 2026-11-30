@@ -44,3 +44,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le niveau total est d'environ 73 dB.</mark>
+- titre: Additionner des niveaux
+  difficulte: 2
+  type: application
+  enonce: |
+    Une machine produit 80 dB. Quel est le niveau sonore de deux machines identiques ensemble ?
+  indice: Doubler l'intensité ajoute 3 dB.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 83 dB, et non 160 dB.</mark>
+- titre: Protection auditive
+  difficulte: 2
+  type: bac
+  enonce: |
+    Un ouvrier est exposé à 95 dB. Un casque atténue de 25 dB. Quel niveau perçoit-il et est-ce acceptable sachant que le seuil de danger est d'environ 85 dB ?
+  indice: Soustraire l'atténuation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>95 − 25 = 70 dB, sous le seuil de danger : le casque le protège.</mark>'

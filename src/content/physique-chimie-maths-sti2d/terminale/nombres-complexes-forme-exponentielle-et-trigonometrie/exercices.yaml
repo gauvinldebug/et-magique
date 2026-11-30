@@ -44,3 +44,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Valeur moyenne π ÷ 2π = 1/2.</mark>
+- titre: Passer en forme algébrique
+  difficulte: 2
+  type: application
+  enonce: |
+    Écris 4e^(iπ/3) sous forme algébrique.
+  indice: r(cos θ + i sin θ).
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>4(½ + i √3/2) = 2 + 2√3 i.</mark>
+- titre: Quotient
+  difficulte: 2
+  type: application
+  enonce: |
+    Calcule (6e^(iπ/2)) / (2e^(iπ/6)).
+  indice: Diviser les modules, soustraire les arguments.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>3e^(iπ/3).</mark>

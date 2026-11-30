@@ -44,3 +44,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Baryum ¹⁴¹₅₆Ba ; c'est une fission (un noyau lourd se casse).</mark>
+- titre: Activité restante
+  difficulte: 2
+  type: application
+  enonce: |
+    Une source a une activité de 8 000 Bq et une demi-vie de 6 h. Quelle est son activité au bout de 24 h ?
+  indice: Diviser par 2 à chaque demi-vie.
+  etapes:
+  - type: calcul
+    titre: Demi-vies
+    texte: 24 / 6 = 4.
+  - type: conc
+    titre: Réponse
+    texte: <mark>8 000 / 2⁴ = 500 Bq.</mark>
+- titre: Fission ou fusion
+  difficulte: 1
+  type: application
+  enonce: |
+    Classe : réaction dans les centrales nucléaires actuelles ; réaction au cœur du Soleil ; un noyau lourd se casse ; deux noyaux légers s'unissent.
+  indice: Casser ou unir.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Fission : centrales actuelles, noyau lourd qui se casse. Fusion : cœur du Soleil, noyaux légers qui s''unissent.</mark>'

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: C'est la vitesse de renouvellement qui compte.
   revoir: cours
+- question: Le rendement d'un convertisseur est toujours…
+  choix:
+  - égal à 1
+  - négatif
+  - inférieur à 1
+  - supérieur à 1
+  bonne: 2
+  explication: Il y a toujours des pertes.
+  revoir: cours
+- question: Une puissance s'exprime en…
+  choix:
+  - ampères
+  - watts
+  - joules
+  - kWh
+  bonne: 1
+  explication: 1 W = 1 J/s.
+  revoir: cours

@@ -44,3 +44,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>C'est le disjoncteur différentiel 30 mA qui protège les personnes ; le disjoncteur protège les câbles.</mark>
+- titre: Puissances
+  difficulte: 3
+  type: application
+  enonce: |
+    Un moteur alimenté sous 230 V absorbe 5 A avec un facteur de puissance de 0,8. Calcule les puissances apparente, active et réactive.
+  indice: S = U I, P = S cos φ, Q = S sin φ.
+  etapes:
+  - type: calcul
+    titre: Apparente et active
+    texte: S = 1 150 VA ; P = 920 W.
+  - type: calcul
+    titre: Réactive
+    texte: sin φ = 0,6 donc Q = 690 var.
+  - type: conc
+    titre: Réponse
+    texte: <mark>S = 1 150 VA, P = 920 W, Q = 690 var.</mark>
+- titre: Rapport de transformation
+  difficulte: 2
+  type: application
+  enonce: |
+    Un transformateur abaisse 230 V en 12 V. Le primaire a 1 150 spires. Combien de spires au secondaire ?
+  indice: U₂/U₁ = N₂/N₁.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>N₂ = 1 150 × 12 / 230 = 60 spires.</mark>

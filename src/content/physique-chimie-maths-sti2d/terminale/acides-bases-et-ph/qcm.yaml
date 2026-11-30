@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: La concentration en H₃O⁺ diminue.
   revoir: cours
+- question: Un acide est une espèce qui…
+  choix:
+  - cède un ion H⁺
+  - capte un ion H⁺
+  - cède un électron
+  - capte un électron
+  bonne: 0
+  explication: Définition de Brønsted.
+  revoir: cours
+- question: Diluer 10 fois une solution d'acide fort augmente son pH de…
+  choix:
+  - '10'
+  - 0,1
+  - rien
+  - '1'
+  bonne: 3
+  explication: '[H₃O⁺] est divisée par 10.'
+  revoir: cours

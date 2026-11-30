@@ -44,3 +44,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>L''aluminium : bon conducteur thermique, léger et facile à mettre en forme.</mark>'
+- titre: Masse volumique
+  difficulte: 2
+  type: application
+  enonce: |
+    Une pièce de 250 cm³ a une masse de 675 g. Calcule sa masse volumique et identifie le métal : aluminium 2,7 g/cm³, acier 7,8 g/cm³, cuivre 8,9 g/cm³.
+  indice: ρ = m / V.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 675 / 250 = 2,7 g/cm³.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Aluminium.</mark>
+- titre: Quantité de matière
+  difficulte: 2
+  type: application
+  enonce: |
+    Calcule la quantité de matière dans 90 g d'eau (M = 18 g/mol).
+  indice: n = m / M.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>n = 90 / 18 = 5 mol.</mark>

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Des électrons circulent entre les atomes.
   revoir: cours
+- question: Un matériau isolant thermique…
+  choix:
+  - conduit bien l'électricité
+  - est toujours métallique
+  - conduit mal la chaleur
+  - conduit bien la chaleur
+  bonne: 2
+  explication: Laine de verre, polystyrène.
+  revoir: cours
+- question: Un polymère est constitué…
+  choix:
+  - d'ions libres
+  - de longues chaînes de motifs répétés
+  - d'atomes isolés
+  - uniquement de métal
+  bonne: 1
+  explication: Plastiques, caoutchoucs.
+  revoir: cours

@@ -44,3 +44,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>220 Hz aussi ; les sons diffèrent par leur timbre, c'est-à-dire leurs harmoniques.</mark>
+- titre: Fondamental
+  difficulte: 2
+  type: application
+  enonce: |
+    Le spectre d'un son contient des raies à 220, 440, 660 et 880 Hz. Donne la fréquence du fondamental et la note entendue sachant que le la₃ est à 440 Hz.
+  indice: Plus petite fréquence.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Fondamental 220 Hz : c''est un la, une octave sous le la₃ (la₂).</mark>'
+- titre: Période d'un signal
+  difficulte: 1
+  type: application
+  enonce: |
+    Un signal périodique a un fondamental de 500 Hz. Calcule sa période et la fréquence de son harmonique de rang 3.
+  indice: T = 1/f ; fₙ = n f₁.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>T = 2 ms ; harmonique de rang 3 à 1 500 Hz.</mark>

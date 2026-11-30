@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Seules des forces conservatives travaillent.
   revoir: cours
+- question: L'énergie mécanique est la somme…
+  choix:
+  - de la masse et de la vitesse
+  - de deux forces
+  - de l'énergie cinétique et de l'énergie potentielle
+  - du travail et de la puissance
+  bonne: 2
+  explication: Em = Ec + Ep.
+  revoir: cours
+- question: Avec des frottements, l'énergie mécanique…
+  choix:
+  - devient négative
+  - diminue
+  - augmente
+  - reste constante
+  bonne: 1
+  explication: Une partie devient de la chaleur.
+  revoir: cours

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Hauteur du rectangle de même aire.
   revoir: cours
+- question: ∫ de 0 à 2 de 3 dx vaut…
+  choix:
+  - '2'
+  - '0'
+  - '6'
+  - '3'
+  bonne: 2
+  explication: Aire d'un rectangle 2 × 3.
+  revoir: cours
+- question: Si f est négative sur [a ; b], ∫ₐᵇ f est…
+  choix:
+  - non définie
+  - négative
+  - positive
+  - nulle
+  bonne: 1
+  explication: L'aire est alors comptée négativement.
+  revoir: cours

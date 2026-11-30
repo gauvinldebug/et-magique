@@ -44,3 +44,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>2,88 kWh par jour, soit 0,72 €.</mark>
+- titre: Résistance d'un isolant
+  difficulte: 2
+  type: application
+  enonce: |
+    Calcule la résistance thermique d'un panneau de laine de verre de 10 cm d'épaisseur, 2 m² de surface, de conductivité λ = 0,04 W·m⁻¹·K⁻¹.
+  indice: R = e / (λ S).
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: R = 0,10 / (0,04 × 2) = 1,25 K/W.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1,25 K/W.</mark>
+- titre: Flux à travers le panneau
+  difficulte: 2
+  type: application
+  enonce: |
+    Avec le panneau précédent, l'écart de température est de 20 °C. Calcule le flux thermique.
+  indice: Φ = ΔT / R.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Φ = 20 / 1,25 = 16 W.</mark>

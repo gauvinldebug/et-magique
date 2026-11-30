@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Contrairement au son.
   revoir: cours
+- question: La lumière se propage dans le vide à…
+  choix:
+  - 3 × 10⁸ m/s
+  - 340 m/s
+  - 3 × 10⁵ m/s
+  - elle ne se propage pas dans le vide
+  bonne: 0
+  explication: Vitesse de la lumière.
+  revoir: cours
+- question: Les infrarouges ont une longueur d'onde…
+  choix:
+  - plus petite que les ultraviolets
+  - égale à celle du rouge
+  - nulle
+  - plus grande que la lumière visible
+  bonne: 3
+  explication: Au-delà de 800 nm environ.
+  revoir: cours

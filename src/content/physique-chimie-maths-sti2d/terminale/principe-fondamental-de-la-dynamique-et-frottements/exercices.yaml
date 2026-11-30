@@ -44,3 +44,32 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>f = 75 N.</mark>
+- titre: Force de traction
+  difficulte: 2
+  type: application
+  enonce: |
+    Un chariot de 200 kg doit accélérer à 0,5 m/s². Les frottements valent 150 N. Quelle force de traction faut-il ?
+  indice: F − f = m a.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: F = 200 × 0,5 + 150 = 250 N.
+  - type: conc
+    titre: Réponse
+    texte: <mark>250 N.</mark>
+- titre: Distance de freinage
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une voiture de 1 000 kg roulant à 20 m/s freine avec une force constante de 8 000 N. Calcule la décélération et la distance d'arrêt.
+  indice: v² = 2 a d.
+  etapes:
+  - type: calcul
+    titre: Décélération
+    texte: a = 8 000 / 1 000 = 8 m/s².
+  - type: calcul
+    titre: Distance
+    texte: d = 20² / (2 × 8) = 25 m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>8 m/s² et 25 m.</mark>

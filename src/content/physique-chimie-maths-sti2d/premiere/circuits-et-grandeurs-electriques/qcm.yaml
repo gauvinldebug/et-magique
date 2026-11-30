@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il se comporte en générateur.
   revoir: cours
+- question: Un ampèremètre se branche…
+  choix:
+  - en série
+  - en dérivation
+  - aux bornes du générateur uniquement
+  - n'importe comment
+  bonne: 0
+  explication: Le courant doit le traverser.
+  revoir: cours
+- question: Dans un circuit en série, l'intensité…
+  choix:
+  - se partage
+  - est nulle
+  - double à chaque dipôle
+  - est la même partout
+  bonne: 3
+  explication: Une seule boucle.
+  revoir: cours

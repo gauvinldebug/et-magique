@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Asymptote horizontale y = 0.
   revoir: cours
+- question: e⁰ vaut…
+  choix:
+  - e
+  - il n'est pas défini
+  - '1'
+  - '0'
+  bonne: 2
+  explication: Valeur remarquable.
+  revoir: cours
+- question: La fonction exponentielle est…
+  choix:
+  - décroissante
+  - strictement positive
+  - parfois négative
+  - nulle en 0
+  bonne: 1
+  explication: Pour tout réel x, eˣ > 0.
+  revoir: cours

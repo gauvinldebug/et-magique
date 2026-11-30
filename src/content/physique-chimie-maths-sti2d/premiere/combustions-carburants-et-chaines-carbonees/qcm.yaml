@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: O₂ apparaît seul.
   revoir: cours
+- question: Une combustion incomplète peut produire…
+  choix:
+  - du dioxygène
+  - de l'azote pur
+  - du monoxyde de carbone
+  - uniquement de l'eau
+  bonne: 2
+  explication: Gaz toxique, inodore.
+  revoir: cours
+- question: Les biocarburants sont produits à partir…
+  choix:
+  - de l'uranium
+  - de la biomasse
+  - du pétrole
+  - du charbon
+  bonne: 1
+  explication: Colza, canne à sucre, déchets.
+  revoir: cours

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Entre 15 et 22 %.
   revoir: cours
+- question: La puissance lumineuse reçue par une surface est égale à…
+  choix:
+  - irradiance × surface
+  - irradiance / surface
+  - surface / irradiance
+  - irradiance + surface
+  bonne: 0
+  explication: P = E × S.
+  revoir: cours
+- question: Un panneau photovoltaïque convertit l'énergie lumineuse en énergie…
+  choix:
+  - thermique uniquement
+  - chimique
+  - mécanique
+  - électrique
+  bonne: 3
+  explication: Le capteur photothermique, lui, chauffe un fluide.
+  revoir: cours

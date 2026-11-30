@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il chauffe un fluide.
   revoir: cours
+- question: L'énergie d'un photon s'écrit…
+  choix:
+  - E = h × f
+  - E = m × c
+  - E = f / h
+  - E = h / f
+  bonne: 0
+  explication: h est la constante de Planck.
+  revoir: cours
+- question: Une cellule photovoltaïque est faite de…
+  choix:
+  - cuivre pur
+  - verre seul
+  - plastique
+  - matériau semi-conducteur
+  bonne: 3
+  explication: Souvent du silicium.
+  revoir: cours

@@ -44,3 +44,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Environ 3,4 bar absolus.</mark>
+- titre: Presse hydraulique
+  difficulte: 3
+  type: bac
+  enonce: |
+    Un vérin a deux pistons de surfaces 5 cm² et 500 cm². On exerce 200 N sur le petit. Quelle force s'exerce sur le grand ?
+  indice: La pression se transmet.
+  etapes:
+  - type: calcul
+    titre: Pression
+    texte: p = 200 / 5 × 10⁻⁴ = 4 × 10⁵ Pa.
+  - type: conc
+    titre: Réponse
+    texte: <mark>F = 4 × 10⁵ × 0,05 = 20 000 N.</mark>
+- titre: Pression d'un pneu
+  difficulte: 1
+  type: application
+  enonce: |
+    Un pneu est gonflé à 2,2 bar (pression relative). Quelle est la pression absolue si la pression atmosphérique vaut 1 bar ?
+  indice: Absolue = relative + atmosphérique.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>3,2 bar.</mark>

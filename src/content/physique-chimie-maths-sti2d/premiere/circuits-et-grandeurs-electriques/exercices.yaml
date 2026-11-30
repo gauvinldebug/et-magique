@@ -44,3 +44,35 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>T = 4 ms, f = 250 Hz, U_moy = 7,5 V.</mark>
+- titre: Loi des mailles
+  difficulte: 2
+  type: application
+  enonce: |
+    Un générateur de 12 V alimente en série une lampe et un résistor. La tension aux bornes de la lampe vaut 7,5 V. Calcule celle du résistor.
+  indice: Somme des tensions dans la maille.
+  etapes:
+  - type: calcul
+    titre: Loi
+    texte: U_G = U_L + U_R.
+  - type: calcul
+    titre: Calcul
+    texte: U_R = 12 − 7,5 = 4,5 V.
+  - type: conc
+    titre: Réponse
+    texte: <mark>4,5 V.</mark>
+- titre: Puissance reçue
+  difficulte: 2
+  type: bac
+  enonce: |
+    Un moteur alimenté sous 24 V est traversé par un courant de 2,5 A. Calcule la puissance reçue et l'énergie consommée en 2 h.
+  indice: P = U × I, E = P × t.
+  etapes:
+  - type: calcul
+    titre: Puissance
+    texte: P = 24 × 2,5 = 60 W.
+  - type: calcul
+    titre: Énergie
+    texte: E = 60 × 2 = 120 Wh = 0,12 kWh.
+  - type: conc
+    titre: Réponse
+    texte: <mark>60 W et 0,12 kWh.</mark>

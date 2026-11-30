@@ -44,3 +44,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Multipliée par environ 1,26, soit 26 % d'ions oxonium en plus.</mark>
+- titre: Concentration en ions
+  difficulte: 2
+  type: application
+  enonce: |
+    Une solution a un pH de 3. Calcule la concentration en ions H₃O⁺.
+  indice: '[H₃O⁺] = 10^(−pH).'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>10⁻³ mol/L.</mark>
+- titre: Acide, basique ou neutre
+  difficulte: 1
+  type: application
+  enonce: |
+    Classe à 25 °C : jus de citron (pH 2,5), eau pure (pH 7), eau de javel (pH 11,5), lait (pH 6,7).
+  indice: Comparer à 7.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Acides : citron, lait (légèrement). Neutre : eau pure. Basique : eau de javel.</mark>'

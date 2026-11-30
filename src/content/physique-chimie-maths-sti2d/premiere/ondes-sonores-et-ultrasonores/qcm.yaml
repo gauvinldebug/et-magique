@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: 'Aigu : fréquence élevée.'
   revoir: cours
+- question: Le niveau sonore s'exprime en…
+  choix:
+  - décibels
+  - hertz
+  - watts
+  - mètres
+  bonne: 0
+  explication: dB.
+  revoir: cours
+- question: Les infrasons ont une fréquence…
+  choix:
+  - supérieure à 20 kHz
+  - égale à 440 Hz
+  - comprise entre 1 et 2 kHz
+  - inférieure à 20 Hz
+  bonne: 3
+  explication: Inaudibles pour l'homme.
+  revoir: cours

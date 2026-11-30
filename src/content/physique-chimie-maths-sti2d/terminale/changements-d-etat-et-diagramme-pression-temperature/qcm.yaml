@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: La pression est plus faible.
   revoir: cours
+- question: La solidification est le passage…
+  choix:
+  - de l'état gazeux à l'état solide
+  - de l'état liquide à l'état gazeux
+  - de l'état liquide à l'état solide
+  - de l'état solide à l'état liquide
+  bonne: 2
+  explication: Inverse de la fusion.
+  revoir: cours
+- question: Pendant un changement d'état d'un corps pur, la température…
+  choix:
+  - oscille
+  - reste constante
+  - augmente toujours
+  - diminue toujours
+  bonne: 1
+  explication: À pression constante.
+  revoir: cours

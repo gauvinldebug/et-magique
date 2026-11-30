@@ -44,3 +44,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Environ 24 m/s (87 km/h) ; avec frottements, la vitesse sera plus faible car une partie de l'énergie devient chaleur.</mark>
+- titre: Vitesse en bas d'une pente
+  difficulte: 3
+  type: application
+  enonce: |
+    Un chariot de 50 kg part sans vitesse d'une hauteur de 5 m, sans frottement. Calcule sa vitesse en bas (g = 9,8 N/kg).
+  indice: Conservation de l'énergie mécanique.
+  etapes:
+  - type: calcul
+    titre: Énergie
+    texte: m g h = ½ m v² donc v = √(2 g h).
+  - type: calcul
+    titre: Calcul
+    texte: v = √(2 × 9,8 × 5) ≈ 9,9 m/s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 9,9 m/s.</mark>
+- titre: Énergie de position
+  difficulte: 1
+  type: application
+  enonce: |
+    Calcule l'énergie potentielle de pesanteur d'une charge de 200 kg levée à 12 m (g = 9,8 N/kg).
+  indice: Ep = m g h.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>200 × 9,8 × 12 = 23 520 J.</mark>

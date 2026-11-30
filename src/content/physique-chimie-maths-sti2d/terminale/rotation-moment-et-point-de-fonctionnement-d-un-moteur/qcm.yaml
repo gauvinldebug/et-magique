@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: 'Régime permanent : vitesse constante.'
   revoir: cours
+- question: Pour un moteur, P = C × ω relie…
+  choix:
+  - masse, accélération et force
+  - énergie, temps et débit
+  - puissance, couple et vitesse angulaire
+  - tension, courant et résistance
+  bonne: 2
+  explication: C en N·m, ω en rad/s.
+  revoir: cours
+- question: Le moment d'une force augmente si…
+  choix:
+  - la masse diminue
+  - le bras de levier augmente
+  - la force diminue
+  - la force passe par l'axe
+  bonne: 1
+  explication: M = F × d.
+  revoir: cours

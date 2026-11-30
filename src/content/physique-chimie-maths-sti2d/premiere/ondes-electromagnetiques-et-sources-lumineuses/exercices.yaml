@@ -29,3 +29,42 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Wi-Fi, infrarouge, UV, rayons X.</mark>
+- titre: Longueur d'onde
+  difficulte: 2
+  type: application
+  enonce: |
+    Une radio émet à 100 MHz. Calcule la longueur d'onde (c = 3 × 10⁸ m/s).
+  indice: λ = c / f.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: λ = 3 × 10⁸ / 1 × 10⁸ = 3 m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>3 m.</mark>
+- titre: Énergie d'un photon
+  difficulte: 3
+  type: application
+  enonce: |
+    Calcule l'énergie d'un photon de longueur d'onde 500 nm (h = 6,63 × 10⁻³⁴ J·s).
+  indice: E = hc / λ.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: E = 6,63 × 10⁻³⁴ × 3 × 10⁸ / 5 × 10⁻⁷ ≈ 3,98 × 10⁻¹⁹ J.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 4,0 × 10⁻¹⁹ J.</mark>
+- titre: Choisir un éclairage
+  difficulte: 2
+  type: bac
+  enonce: |
+    Une lampe à LED de 10 W éclaire autant qu'une lampe à incandescence de 75 W. Pourquoi ? Calcule l'économie sur 1 000 h.
+  indice: Pertes thermiques.
+  etapes:
+  - type: calcul
+    titre: Économie
+    texte: (75 − 10) × 1 000 = 65 000 Wh = 65 kWh.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La lampe à incandescence transforme surtout l'énergie en chaleur ; la LED économise 65 kWh en 1 000 h.</mark>

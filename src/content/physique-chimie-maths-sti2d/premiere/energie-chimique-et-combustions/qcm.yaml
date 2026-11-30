@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Énergie par kilogramme.
   revoir: cours
+- question: Le combustible dans une combustion est…
+  choix:
+  - l'eau produite
+  - le CO₂
+  - l'espèce qui brûle
+  - le dioxygène
+  bonne: 2
+  explication: Le comburant est le dioxygène.
+  revoir: cours
+- question: 1 kWh vaut…
+  choix:
+  - 1 MJ
+  - 3,6 MJ
+  - 1 000 J
+  - 3 600 kJ par minute
+  bonne: 1
+  explication: 1 000 W pendant 3 600 s.
+  revoir: cours

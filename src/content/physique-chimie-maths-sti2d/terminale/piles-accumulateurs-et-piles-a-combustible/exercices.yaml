@@ -44,3 +44,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Non : son bilan dépend de la production de l''hydrogène ; il n''est bas que si l''hydrogène vient d''une électrolyse alimentée par une électricité décarbonée.</mark>'
+- titre: Capacité d'une pile
+  difficulte: 2
+  type: application
+  enonce: |
+    Une pile débite 0,2 A pendant 10 h avant d'être usée. Calcule sa capacité en Ah et en coulombs.
+  indice: Q = I × t.
+  etapes:
+  - type: calcul
+    titre: Ah
+    texte: 0,2 × 10 = 2 Ah.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 Ah, soit 2 × 3 600 = 7 200 C.</mark>
+- titre: Pile à combustible
+  difficulte: 2
+  type: bac
+  enonce: |
+    Écris l'équation de fonctionnement d'une pile à combustible à hydrogène et cite un avantage et une limite.
+  indice: Réaction avec le dioxygène.
+  etapes:
+  - type: calcul
+    titre: Équation
+    texte: 2 H₂ + O₂ → 2 H₂O.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Avantage : elle ne rejette que de l''eau. Limite : l''hydrogène est souvent produit à partir de gaz fossile et se stocke difficilement.</mark>'

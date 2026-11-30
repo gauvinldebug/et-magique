@@ -44,3 +44,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>η = 836 ÷ 1 600 ≈ 52 %.</mark>
+- titre: Énergie en électronvolts
+  difficulte: 2
+  type: application
+  enonce: |
+    Un photon a une énergie de 3,2 × 10⁻¹⁹ J. Convertis en eV (1 eV = 1,6 × 10⁻¹⁹ J).
+  indice: Diviser.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 eV.</mark>
+- titre: Production annuelle
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une installation photovoltaïque de 3 kWc produit environ 1 100 kWh par kWc et par an. Le foyer consomme 4 500 kWh/an. Quelle part couvre-t-elle ?
+  indice: Production / consommation.
+  etapes:
+  - type: calcul
+    titre: Production
+    texte: 3 × 1 100 = 3 300 kWh.
+  - type: conc
+    titre: Réponse
+    texte: <mark>3 300 / 4 500 ≈ 73 %.</mark>

@@ -44,3 +44,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>La vapeur cède en plus son énergie de condensation, environ cinq fois l'énergie libérée par l'eau en refroidissant de 100 à 0 °C.</mark>
+- titre: Énergie de vaporisation
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelle énergie faut-il pour vaporiser 0,5 kg d'eau déjà à 100 °C ? (L_vap = 2 260 kJ/kg)
+  indice: Q = m × L.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,5 × 2 260 = 1 130 kJ.</mark>
+- titre: Cocotte-minute
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi les aliments cuisent-ils plus vite dans une cocotte-minute ?
+  indice: Pression et température d'ébullition.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La pression y est plus élevée : d''après le diagramme pression-température, l''eau y bout vers 120 °C au lieu de 100 °C, et la cuisson est plus rapide.</mark>'

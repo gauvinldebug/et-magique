@@ -44,3 +44,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Vague : mécanique transversale ; son : mécanique longitudinale ; lumière : électromagnétique.</mark>'
+- titre: Retard
+  difficulte: 2
+  type: application
+  enonce: |
+    Un son parcourt 1 020 m dans l'air (v = 340 m/s). Calcule le retard.
+  indice: t = d / v.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>t = 1 020 / 340 = 3 s.</mark>
+- titre: Fibre optique
+  difficulte: 2
+  type: bac
+  enonce: |
+    Un signal lumineux parcourt 100 km dans une fibre où la lumière va à 2 × 10⁸ m/s. Calcule la durée du trajet.
+  indice: Convertir en mètres.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: t = 1 × 10⁵ / 2 × 10⁸ = 5 × 10⁻⁴ s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,5 ms.</mark>

@@ -44,3 +44,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Soleil → rayonnement → panneau → électrique → batterie (chimique) ; pertes thermiques à chaque étape.</mark>
+- titre: Rendement global
+  difficulte: 2
+  type: application
+  enonce: |
+    Une chaîne comprend un moteur de rendement 0,9 et un réducteur de rendement 0,8. Le moteur reçoit 1 000 W. Calcule la puissance utile en sortie.
+  indice: Les rendements se multiplient.
+  etapes:
+  - type: calcul
+    titre: Rendement global
+    texte: η = 0,9 × 0,8 = 0,72.
+  - type: conc
+    titre: Réponse
+    texte: <mark>720 W.</mark>
+- titre: Facture d'un radiateur
+  difficulte: 2
+  type: bac
+  enonce: |
+    Un radiateur de 1 500 W fonctionne 6 h par jour pendant 30 jours. Le kWh coûte 0,25 €. Calcule le coût.
+  indice: E = P × t.
+  etapes:
+  - type: calcul
+    titre: Énergie
+    texte: 1,5 × 6 × 30 = 270 kWh.
+  - type: conc
+    titre: Réponse
+    texte: <mark>270 × 0,25 = 67,50 €.</mark>
