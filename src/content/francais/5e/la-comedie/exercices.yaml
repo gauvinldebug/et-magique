@@ -3,7 +3,7 @@ exercices:
   difficulte: 1
   type: application
   enonce: |
-    Scapin enferme son maître dans un sac et lui donne des coups de bâton. Quels comiques ?
+    Scapin enferme Géronte, le père de son maître, dans un sac et lui donne des coups de bâton. Quels comiques ?
   indice: Qu'est-ce qu'on voit ? Qu'est-ce qui est absurde ?
   etapes:
   - type: calcul
@@ -11,7 +11,7 @@ exercices:
     texte: 'Les coups de bâton : comique de gestes.'
   - type: conc
     titre: Situation
-    texte: '<mark>Le maître caché dans un sac, battu par son propre valet : comique de situation.</mark>'
+    texte: '<mark>Le vieux Géronte caché dans un sac, battu par un simple valet : comique de situation.</mark>'
 - titre: Le vocabulaire
   difficulte: 2
   type: methode

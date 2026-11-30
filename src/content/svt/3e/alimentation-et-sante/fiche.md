@@ -12,7 +12,7 @@ titre: "Alimentation, digestion et santé"
 
 <div class="etape o">
 
-Enzymes digestives : amidon → glucose, protéines → acides aminés, lipides → acides gras. Absorption dans l'intestin grêle (200 m²). Le sang distribue.
+Enzymes digestives : amidon → glucose, protéines → acides aminés, lipides → acides gras. Absorption dans l'intestin grêle (plusieurs dizaines de m² grâce aux villosités). Le sang distribue.
 
 </div>
 

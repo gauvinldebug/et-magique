@@ -54,7 +54,7 @@ exercices:
   difficulte: 3
   type: bac
   enonce: |
-    Un brin d'ADN porte la séquence ATG-GAA-TTC. Une mutation remplace le premier A du deuxième triplet par un T. Écrire la nouvelle séquence et expliquer la conséquence possible.
+    Un brin d'ADN porte la séquence ATG-GAA-TTC. Une mutation remplace la première base du deuxième triplet, un G, par un T. Écrire la nouvelle séquence et expliquer la conséquence possible.
   indice: Une mutation modifie la séquence de nucléotides.
   etapes:
   - type: calcul
