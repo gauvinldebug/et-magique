@@ -47,3 +47,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Les jeunes participent davantage aux manifestations, pétitions et engagements en ligne : leur engagement change de forme.</mark>'
+- titre: Anciens et nouveaux mouvements
+  difficulte: 3
+  type: bac
+  enonce: |
+    Classer ces mobilisations en mouvement « ancien » (centré sur le travail) ou « nouveau » (valeurs, identité, cadre de vie) : une grève pour les salaires ; une marche pour le climat ; une manifestation pour l'égalité femmes-hommes ; une grève contre une fermeture d'usine.
+  indice: Les nouveaux mouvements sociaux apparaissent surtout à partir des années 1970.
+  etapes:
+  - type: calcul
+    titre: Classement
+    texte: 'Anciens : grève pour les salaires, grève contre la fermeture. Nouveaux : marche pour le climat, égalité femmes-hommes.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les nouveaux mouvements portent sur des enjeux qualitatifs</mark> ; la frontière reste floue, car les conflits du travail n'ont pas disparu.

@@ -50,3 +50,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>L'obligation garde les bons risques dans le pot commun, ce qui permet des primes plus faibles pour tous.</mark>
+- titre: La sélection adverse
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une compagnie propose une assurance santé au même prix pour tous. Elle constate que ses clients sont surtout des personnes souvent malades. Expliquer ce phénomène et une solution possible.
+  indice: Qui a le plus intérêt à s'assurer quand le prix est le même pour tous ?
+  etapes:
+  - type: init
+    titre: L'asymétrie
+    texte: 'L''assuré connaît mieux son état de santé que l''assureur : l''information est asymétrique.'
+  - type: her
+    titre: Le mécanisme
+    texte: 'Pour les personnes en bonne santé, la prime est trop chère par rapport à leur risque : elles partent. Il ne reste que les risques élevés, ce qui oblige à relever la prime, et le phénomène s''aggrave.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est la sélection adverse (Akerlof).</mark> Une solution est de rendre l'assurance obligatoire pour tous, comme l'assurance maladie de la Sécurité sociale, ce qui mutualise bons et mauvais risques.

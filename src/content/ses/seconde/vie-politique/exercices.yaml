@@ -47,3 +47,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>L'élection donne une légitimité, pas un pouvoir sans limite.</mark>
+- titre: Majoritaire ou proportionnel
+  difficulte: 3
+  type: bac
+  enonce: |
+    Trois partis obtiennent 50 %, 30 % et 20 % des voix pour 10 sièges. Répartir les sièges à la proportionnelle. Avec un scrutin majoritaire où le premier prend tout, que se passe-t-il ?
+  indice: À la proportionnelle, les sièges suivent les pourcentages.
+  etapes:
+  - type: calcul
+    titre: Proportionnelle
+    texte: 5, 3 et 2 sièges.
+  - type: calcul
+    titre: Majoritaire
+    texte: Le premier parti obtient les 10 sièges.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La proportionnelle représente fidèlement les voix ; le majoritaire dégage des majorités nettes</mark> mais écarte les petits partis.

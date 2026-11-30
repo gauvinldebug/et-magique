@@ -47,3 +47,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Elle a contribué à éviter une guerre mondiale et à pacifier des conflits ; ses échecs viennent souvent du veto des grandes puissances.</mark>
+- titre: Le Conseil de sécurité
+  difficulte: 3
+  type: bac
+  enonce: |
+    Le Conseil de sécurité de l'ONU compte cinq membres permanents disposant d'un droit de veto. Les citer et expliquer pourquoi ce veto limite l'action de l'ONU.
+  indice: Les vainqueurs de 1945.
+  etapes:
+  - type: calcul
+    titre: Les membres
+    texte: États-Unis, Russie (à la place de l'URSS), Chine, Royaume-Uni, France.
+  - type: her
+    titre: La limite
+    texte: 'Un seul veto bloque une résolution : l''ONU ne peut pas agir contre un membre permanent ou son allié.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le veto reflète l'équilibre de 1945 et paralyse souvent le Conseil</mark>, d'où les projets de réforme.

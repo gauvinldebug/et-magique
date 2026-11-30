@@ -47,3 +47,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le dirigeant est contrôlé par le conseil et les actionnaires, et doit négocier avec les représentants des salariés.</mark>
+- titre: Les parties prenantes
+  difficulte: 2
+  type: bac
+  enonce: |
+    Une entreprise rentable envisage de fermer une usine pour délocaliser. Citer quatre parties prenantes et dire ce que chacune attend de la décision.
+  indice: Pense à ceux qui sont touchés par la décision, à l'intérieur et à l'extérieur de l'entreprise.
+  etapes:
+  - type: calcul
+    titre: Les acteurs
+    texte: 'Actionnaires : un profit plus élevé et des dividendes. Salariés : garder leur emploi. Fournisseurs locaux : garder leurs commandes. Collectivité locale : garder l''activité et les recettes fiscales.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les intérêts divergent : la gouvernance doit arbitrer entre ces parties prenantes</mark>, pas seulement entre dirigeants et actionnaires.'

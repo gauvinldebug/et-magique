@@ -47,3 +47,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le télétravail concerne surtout les cadres ; ouvriers, soignants, caissiers ne peuvent pas travailler à distance.</mark>
+- titre: La polarisation des emplois
+  difficulte: 3
+  type: bac
+  enonce: |
+    Le numérique supprime des emplois de bureau routiniers mais crée des emplois très qualifiés et des emplois de service peu qualifiés. Comment appelle-t-on ce phénomène ? Quelle conséquence ?
+  indice: Regarde ce qui se passe au milieu de l'échelle des qualifications.
+  etapes:
+  - type: init
+    titre: Définition
+    texte: 'La polarisation : les emplois se concentrent aux deux extrémités, le milieu diminue.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le numérique polarise l'emploi</mark>, ce qui peut accroître les inégalités de salaires et fragiliser les classes moyennes.

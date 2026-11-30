@@ -50,3 +50,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La hausse peut traduire une plus grande libération de la parole et un meilleur accueil des plaintes, pas forcément plus de faits.</mark>
+- titre: L'étiquetage
+  difficulte: 3
+  type: bac
+  enonce: |
+    Selon Howard Becker (Outsiders, 1963), « le déviant est celui auquel cette étiquette a été appliquée avec succès ». Expliquer cette phrase avec l'exemple d'un jeune repéré pour un petit vol.
+  indice: 'La déviance n''est pas seulement un acte : c''est aussi une réaction des autres.'
+  etapes:
+  - type: init
+    titre: L'idée
+    texte: Un acte ne devient déviant que lorsqu'un groupe le désigne comme tel. Des entrepreneurs de morale créent et font appliquer les normes.
+  - type: her
+    titre: La carrière
+    texte: Le jeune étiqueté « voleur » est traité comme tel par l'école, les voisins, la police. Il se rapproche d'autres jeunes étiquetés et finit par adopter cette identité.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''étiquette peut enfermer l''individu dans une carrière déviante</mark> : la réaction sociale renforce la déviance au lieu de la corriger.'

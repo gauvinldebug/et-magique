@@ -47,3 +47,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>La non-réponse est plus fréquente chez les moins diplômés, qui se sentent moins légitimes à donner un avis : c''est un fait social.</mark>'
+- titre: « L'opinion publique n'existe pas »
+  difficulte: 3
+  type: bac
+  enonce: |
+    En 1973, Pierre Bourdieu écrit « L'opinion publique n'existe pas ». Présenter deux critiques qu'il adresse aux sondages.
+  indice: Pense à ceux qui n'ont pas d'avis et à la façon dont la question est posée.
+  etapes:
+  - type: calcul
+    titre: Première critique
+    texte: Les sondages supposent que tout le monde a une opinion. Or certains n'en ont pas et répondent quand même, ou ne répondent pas (non-réponses inégales selon le milieu social).
+  - type: calcul
+    titre: Deuxième critique
+    texte: Ils supposent que toutes les opinions se valent, alors qu'elles n'ont pas le même poids, et que la question posée est pertinente pour tous.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour Bourdieu, le sondage fabrique une « opinion publique » plus qu'il ne la mesure.</mark>

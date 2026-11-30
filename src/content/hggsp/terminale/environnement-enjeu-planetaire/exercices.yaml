@@ -47,3 +47,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Presque tous les milieux ont été transformés ; il s'agit de gérer durablement les relations entre sociétés et milieux.</mark>
+- titre: Le GIEC
+  difficulte: 2
+  type: bac
+  enonce: |
+    Le GIEC est créé en 1988. Quel est son rôle ? Pourquoi ses rapports ont-ils un poids politique ?
+  indice: Il ne fait pas lui-même de recherche nouvelle.
+  etapes:
+  - type: calcul
+    titre: Rôle
+    texte: Il évalue et synthétise l'état des connaissances scientifiques sur le climat, dans des rapports réguliers.
+  - type: her
+    titre: Poids
+    texte: 'Ses résumés sont approuvés par les gouvernements : ils servent de base aux négociations internationales (COP).'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le GIEC fait le lien entre science et décision politique.</mark>

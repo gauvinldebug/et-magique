@@ -47,3 +47,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>On peut vivre seul et avoir beaucoup de relations ; l'isolement se mesure par le nombre de contacts.</mark>
+- titre: La force des liens faibles
+  difficulte: 3
+  type: bac
+  enonce: |
+    Le sociologue Mark Granovetter montre que l'on trouve souvent un emploi grâce à des connaissances lointaines plutôt que grâce à ses proches. Expliquer ce paradoxe.
+  indice: Ce que savent tes proches, tu le sais déjà souvent.
+  etapes:
+  - type: init
+    titre: Deux types de liens
+    texte: 'Liens forts : famille, amis proches, qui fréquentent les mêmes milieux. Liens faibles : connaissances, anciens collègues.'
+  - type: her
+    titre: L'explication
+    texte: Les liens faibles relient à d'autres réseaux. Ils apportent des informations nouvelles, par exemple une offre d'emploi que le cercle proche ne connaît pas.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les liens faibles élargissent l''accès à l''information</mark> : un réseau diversifié est une ressource, inégalement répartie selon les milieux sociaux.'

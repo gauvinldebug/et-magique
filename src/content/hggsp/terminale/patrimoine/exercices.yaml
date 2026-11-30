@@ -47,3 +47,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Il porte une identité et une mémoire, crée des emplois et attire des visiteurs : sa destruction le montre a contrario.</mark>'
+- titre: La convention de 1972
+  difficulte: 2
+  type: bac
+  enonce: |
+    En 1972, l'Unesco adopte la convention sur le patrimoine mondial. Que permet-elle ? Citer un avantage et un risque de l'inscription d'un site.
+  indice: Pense au tourisme.
+  etapes:
+  - type: calcul
+    titre: Ce qu'elle permet
+    texte: Inscrire des sites d'une valeur universelle exceptionnelle sur une liste et aider à leur protection.
+  - type: calcul
+    titre: Avantage et risque
+    texte: 'Avantage : protection et reconnaissance internationale. Risque : afflux touristique qui abîme le site (surtourisme).'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'inscription protège et valorise, mais crée aussi des pressions sur le site.</mark>

@@ -53,3 +53,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>La BCE fixe un taux unique pour la zone : c''est pourquoi les chocs asymétriques sont un défi.</mark>'
+- titre: La Commission et les fusions
+  difficulte: 3
+  type: bac
+  enonce: |
+    Deux grands fabricants européens veulent fusionner. La Commission européenne peut interdire l'opération. Pourquoi ? Quel argument opposent les partisans de la fusion ?
+  indice: Pense au pouvoir de marché et à la concurrence mondiale.
+  etapes:
+  - type: her
+    titre: Argument de la Commission
+    texte: Une fusion peut créer une position dominante et faire monter les prix pour les consommateurs.
+  - type: her
+    titre: Argument contraire
+    texte: Il faut des « champions européens » assez grands pour rivaliser avec les entreprises américaines et chinoises.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La politique de la concurrence protège le consommateur</mark>, mais elle est discutée au nom de la politique industrielle.

@@ -47,3 +47,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les États rivalisent par leurs satellites, leurs armes antisatellites et leurs entreprises, sans s'approprier de territoire.</mark>
+- titre: Le traité de l'espace
+  difficulte: 3
+  type: bac
+  enonce: |
+    Le traité de l'espace de 1967 interdit à un État de s'approprier la Lune ou un corps céleste. Pourquoi ce principe est-il aujourd'hui discuté ?
+  indice: Qui veut exploiter les ressources spatiales ?
+  etapes:
+  - type: calcul
+    titre: Le principe
+    texte: L'espace est libre d'accès et ne peut être approprié par aucun État ; les armes nucléaires y sont interdites.
+  - type: her
+    titre: Le débat
+    texte: Des États et des entreprises privées veulent exploiter les ressources (Lune, astéroïdes). Des lois nationales autorisent déjà l'appropriation des ressources extraites.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le traité date de la guerre froide et s'adapte mal à l'arrivée des acteurs privés.</mark>

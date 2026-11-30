@@ -47,3 +47,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il gagne en se spécialisant là où son désavantage est le plus faible.</mark>
+- titre: Les dotations factorielles
+  difficulte: 3
+  type: bac
+  enonce: |
+    Le pays A dispose de beaucoup de capital et de peu de travail ; le pays B de beaucoup de travail peu qualifié. Selon le modèle HOS, dans quelles productions chacun se spécialise-t-il ?
+  indice: Chaque pays exporte les biens qui utilisent intensivement le facteur qu'il a en abondance.
+  etapes:
+  - type: calcul
+    titre: Pays A
+    texte: Biens intensifs en capital (machines, chimie).
+  - type: calcul
+    titre: Pays B
+    texte: Biens intensifs en travail (textile, assemblage).
+  - type: conc
+    titre: Réponse
+    texte: <mark>La spécialisation suit les dotations factorielles</mark> ; le modèle explique mal le commerce entre pays semblables (commerce intrabranche).

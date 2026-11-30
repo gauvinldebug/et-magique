@@ -53,3 +53,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Une grande part de cette mobilité est structurelle ; les chances relatives restent très inégales.</mark>
+- titre: Mobilité structurelle
+  difficulte: 3
+  type: bac
+  enonce: |
+    Entre 1960 et 2000, le nombre d'agriculteurs s'effondre et celui des cadres augmente fortement. Expliquer pourquoi une partie de la mobilité observée est « structurelle ».
+  indice: Les fils d'agriculteurs pouvaient-ils tous rester agriculteurs ?
+  etapes:
+  - type: her
+    titre: Mécanisme
+    texte: 'La structure des emplois change : il y a moins de places d''agriculteurs et plus de places de cadres. Une partie des enfants doit forcément changer de position.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La mobilité structurelle est celle imposée par l'évolution des emplois</mark> ; elle ne signifie pas que la société est devenue plus fluide.

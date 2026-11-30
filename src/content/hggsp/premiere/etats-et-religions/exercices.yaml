@@ -47,3 +47,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La neutralité s'impose à l'État et à ses agents ; les citoyens sont libres d'exprimer leur foi, dans les limites de l'ordre public.</mark>
+- titre: Le Concordat de 1801
+  difficulte: 3
+  type: bac
+  enonce: |
+    Présenter le Concordat signé par Bonaparte et le pape. Pourquoi l'Alsace-Moselle connaît-elle encore aujourd'hui un régime particulier ?
+  indice: Ce territoire était allemand en 1905.
+  etapes:
+  - type: calcul
+    titre: Le Concordat
+    texte: Le catholicisme est reconnu comme la religion de la majorité des Français ; l'État nomme les évêques et rémunère le clergé.
+  - type: her
+    titre: L'exception
+    texte: 'En 1905, l''Alsace-Moselle est allemande : la loi de séparation ne s''y applique pas. Revenue à la France en 1918, elle garde le régime concordataire.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le Concordat organise un contrôle des cultes par l'État ; il survit en Alsace-Moselle.</mark>

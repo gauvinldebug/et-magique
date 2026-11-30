@@ -50,3 +50,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les écarts se sont déplacés vers les filières, les établissements et le supérieur sélectif.</mark>
+- titre: Les stratégies des familles
+  difficulte: 3
+  type: bac
+  enonce: |
+    Certaines familles choisissent avec soin l'établissement, les options rares ou les classes bilangues. Montrer que ces stratégies contribuent aux inégalités scolaires.
+  indice: Toutes les familles connaissent-elles les règles du jeu scolaire ?
+  etapes:
+  - type: her
+    titre: Inégale information
+    texte: Les familles diplômées connaissent les filières rentables et savent contourner la carte scolaire.
+  - type: her
+    titre: Effet
+    texte: Leurs enfants se retrouvent dans des classes plus favorables, ce qui renforce leurs chances de réussite.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les stratégies familiales, inégales selon le milieu, accentuent la ségrégation scolaire</mark>, à côté du capital culturel.

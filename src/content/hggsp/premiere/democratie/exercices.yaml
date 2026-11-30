@@ -47,3 +47,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Arrivé légalement, il a supprimé partis, presse libre et élections : la démocratie suppose aussi l''État de droit.</mark>'
+- titre: La démocratie athénienne
+  difficulte: 2
+  type: bac
+  enonce: |
+    À Athènes au Ve siècle avant J.-C., qui peut participer à l'Ecclésia ? Pourquoi parle-t-on d'une démocratie limitée ?
+  indice: Pense aux femmes, aux étrangers et aux esclaves.
+  etapes:
+  - type: calcul
+    titre: Les citoyens
+    texte: Seuls les hommes adultes, nés de parents athéniens, sont citoyens et votent.
+  - type: calcul
+    titre: Les exclus
+    texte: Les femmes, les métèques (étrangers) et les esclaves sont exclus.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une démocratie directe, mais réservée à une minorité de la population.</mark>

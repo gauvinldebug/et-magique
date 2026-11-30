@@ -50,3 +50,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>L'innovation aide, mais sans règles (prix du carbone, normes), les gains d'efficacité peuvent être annulés par une consommation accrue.</mark>
+- titre: Taux de croissance annuel moyen
+  difficulte: 3
+  type: bac
+  enonce: |
+    Le PIB d'un pays passe de 100 à 121 (en volume) en deux ans. Calculer le taux de croissance annuel moyen.
+  indice: Cherche $t$ tel que $(1 + t)^2 = 1{,}21$.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $\sqrt{1{,}21} = 1{,}1$ donc $t = 0{,}1$.
+  - type: piege
+    titre: Attention
+    texte: 'Ce n''est pas 21 / 2 = 10,5 % : les taux se multiplient, ils ne s''additionnent pas.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>10 % par an en moyenne.</mark>

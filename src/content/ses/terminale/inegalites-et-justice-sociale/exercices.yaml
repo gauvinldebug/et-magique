@@ -47,3 +47,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>C'est la thèse de Nozick ; pour Rawls ou les utilitaristes, la redistribution peut être exigée par la justice.</mark>
+- titre: Le coefficient de Gini
+  difficulte: 2
+  type: bac
+  enonce: |
+    Le coefficient de Gini du revenu disponible vaut environ 0,29 en France et environ 0,39 aux États-Unis (ordre de grandeur). Que signifient les valeurs 0 et 1 ? Comparer les deux pays.
+  indice: Plus il est proche de 1, plus la répartition est inégale.
+  etapes:
+  - type: calcul
+    titre: Bornes
+    texte: '0 : égalité parfaite, tous ont le même revenu. 1 : inégalité maximale, une seule personne a tout.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les revenus sont plus inégalement répartis aux États-Unis qu'en France.</mark>
