@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Indicateur social.
   revoir: cours
+- question: 'Le CSE est obligatoire à partir de :'
+  choix:
+  - 300 salariés
+  - 11 salariés
+  - 50 salariés
+  - 1 salarié
+  bonne: 1
+  explication: Seuil atteint pendant 12 mois consécutifs.
+  revoir: cours

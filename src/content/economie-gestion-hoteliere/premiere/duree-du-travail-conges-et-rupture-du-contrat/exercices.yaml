@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Non : la procédure de licenciement n''est pas respectée.</mark>'
+- titre: Le préavis de démission
+  difficulte: 2
+  type: application
+  enonce: |
+    Une serveuse en CDI démissionne. Doit-elle respecter un préavis ?
+  indice: Convention collective.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Oui, la durée est fixée par la convention collective HCR selon l'ancienneté et la catégorie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle doit effectuer son préavis, sauf dispense de l'employeur.</mark>

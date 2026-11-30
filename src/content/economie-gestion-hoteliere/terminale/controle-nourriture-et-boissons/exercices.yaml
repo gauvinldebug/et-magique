@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le vrai ratio se calcule sur la consommation, pas sur les achats.</mark>
+- titre: Ratio matière
+  difficulte: 2
+  type: application
+  enonce: |
+    Consommation de denrées 12 000 €, CA restauration HT 40 000 €. Calcule le ratio matière.
+  indice: Consommation / CA.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 12 000 / 40 000 = 30 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ratio matière de 30 %.</mark>

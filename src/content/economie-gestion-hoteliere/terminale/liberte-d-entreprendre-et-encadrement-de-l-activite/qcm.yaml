@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Démarche de l'exploitant.
   revoir: cours
+- question: 'Le permis d''exploitation est obtenu :'
+  choix:
+  - automatiquement
+  - à la mairie sans formation
+  - par tirage au sort
+  - après une formation obligatoire
+  bonne: 3
+  explication: Formation sur les droits et obligations de l'exploitant.
+  revoir: cours

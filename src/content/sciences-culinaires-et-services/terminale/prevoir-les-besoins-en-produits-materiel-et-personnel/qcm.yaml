@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Suivi.
   revoir: cours
+- question: 'La météo influence la prévision car :'
+  choix:
+  - elle change les prix
+  - elle n'a aucun effet
+  - elle fixe les salaires
+  - elle modifie la fréquentation et les choix
+  bonne: 3
+  explication: Terrasses, plats froids ou chauds.
+  revoir: cours

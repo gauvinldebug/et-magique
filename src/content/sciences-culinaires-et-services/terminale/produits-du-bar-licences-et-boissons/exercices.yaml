@@ -68,3 +68,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Pour servir sans repas, il faut une licence de débit de boissons (III ou IV).</mark>
+- titre: Coût d'un cocktail
+  difficulte: 2
+  type: application
+  enonce: |
+    Un cocktail utilise 4 cl de rhum à 0,50 €/cl et 2 € d'autres ingrédients. Il est vendu 12 € HT. Calcule le coefficient.
+  indice: PV / coût.
+  etapes:
+  - type: calcul
+    titre: Coût
+    texte: 4 × 0,50 + 2 = 4 €.
+  - type: calcul
+    titre: Coefficient
+    texte: 12 / 4 = 3.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Coefficient de 3.</mark>

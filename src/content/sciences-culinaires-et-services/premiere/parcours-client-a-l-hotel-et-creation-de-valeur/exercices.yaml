@@ -74,3 +74,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le départ est un moment de vérité aussi important que l'arrivée.</mark>
+- titre: Le check-in
+  difficulte: 2
+  type: application
+  enonce: |
+    Liste les étapes d'un accueil réussi à l'arrivée d'un client.
+  indice: Salutation, identité…
+  etapes:
+  - type: methode
+    titre: Étapes
+    texte: Saluer, retrouver la réservation, vérifier identité et paiement, présenter les services, remettre la clé, accompagner.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un accueil rapide, personnalisé et informatif.</mark>

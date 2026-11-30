@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Signe de qualité.
   revoir: cours
+- question: 'Le pad thaï est un plat de :'
+  choix:
+  - Thaïlande
+  - Japon
+  - Mexique
+  - Inde
+  bonne: 0
+  explication: Nouilles de riz sautées.
+  revoir: cours

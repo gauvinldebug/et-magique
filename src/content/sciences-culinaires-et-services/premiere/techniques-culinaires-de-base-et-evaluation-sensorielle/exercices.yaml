@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>C''est le travail de la pâte, pas le four : moins pétrir et laisser reposer.</mark>'
+- titre: Pocher
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce que pocher ? Donne un exemple.
+  indice: Liquide frémissant.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: Cuire dans un liquide frémissant, sans ébullition forte.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Œuf poché, poisson poché au court-bouillon.</mark>

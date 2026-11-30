@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Définition.
   revoir: cours
+- question: 'Un produit de saison :'
+  choix:
+  - est plus cher
+  - est surgelé
+  - consomme en général moins d'énergie pour être produit
+  - est toujours importé
+  bonne: 2
+  explication: Pas de serre chauffée ni de long transport.
+  revoir: cours

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Quantités.
   revoir: cours
+- question: 'L''annualisation du temps de travail permet :'
+  choix:
+  - de supprimer les congés
+  - de payer moins que le SMIC
+  - de travailler sans contrat
+  - de faire varier les horaires selon la saison
+  bonne: 3
+  explication: Utile dans un secteur saisonnier.
+  revoir: cours

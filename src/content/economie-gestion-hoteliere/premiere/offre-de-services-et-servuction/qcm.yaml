@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Le client participe.
   revoir: cours
+- question: 'L''intangibilité d''un service signifie :'
+  choix:
+  - qu'il est gratuit
+  - qu'il est stocké
+  - qu'il est toujours identique
+  - qu'on ne peut pas le toucher ni l'essayer avant
+  bonne: 3
+  explication: Le client achète une promesse.
+  revoir: cours

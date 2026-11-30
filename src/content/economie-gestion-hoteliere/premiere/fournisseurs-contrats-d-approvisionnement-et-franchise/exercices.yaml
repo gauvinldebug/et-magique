@@ -59,3 +59,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il doit agir contre l'hôtel franchisé, son véritable employeur.</mark>
+- titre: Choisir un fournisseur
+  difficulte: 2
+  type: methode
+  enonce: |
+    Cite quatre critères de choix d'un fournisseur de viande pour un restaurant.
+  indice: Pas seulement le prix.
+  etapes:
+  - type: methode
+    titre: Critères
+    texte: Prix, qualité et traçabilité, délais et fréquence de livraison, conditions de paiement, fiabilité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un bon fournisseur combine prix, qualité et fiabilité.</mark>

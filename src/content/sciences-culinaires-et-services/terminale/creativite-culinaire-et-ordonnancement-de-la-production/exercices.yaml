@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>On commence par la tâche qui demande un temps de repos et on place les autres en parallèle.</mark>
+- titre: Calcul à rebours
+  difficulte: 2
+  type: application
+  enonce: |
+    Un dessert doit être prêt à 12 h. Il demande 2 h de repos, 30 min de cuisson et 20 min de préparation. À quelle heure commencer ?
+  indice: Partir de l'heure de service.
+  etapes:
+  - type: calcul
+    titre: Durée totale
+    texte: 20 + 30 + 120 = 170 min = 2 h 50.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Commencer à 9 h 10.</mark>

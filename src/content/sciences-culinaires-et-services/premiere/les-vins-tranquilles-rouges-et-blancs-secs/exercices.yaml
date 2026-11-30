@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Faux : on peut faire du blanc avec des raisins noirs (« blanc de noirs »).</mark>'
+- titre: Lire une étiquette
+  difficulte: 2
+  type: application
+  enonce: |
+    Cite quatre mentions obligatoires sur une étiquette de vin.
+  indice: Volume, alcool…
+  etapes:
+  - type: methode
+    titre: Mentions
+    texte: Dénomination (AOP, IGP), volume, titre alcoométrique, nom de l'embouteilleur, pays d'origine, allergènes (sulfites).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ces mentions informent et protègent le consommateur.</mark>

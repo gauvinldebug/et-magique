@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Un bien est affecté.
   revoir: cours
+- question: 'Quand la BCE relève ses taux directeurs, les crédits deviennent :'
+  choix:
+  - gratuits
+  - moins chers
+  - interdits
+  - plus chers
+  bonne: 3
+  explication: Les banques répercutent la hausse.
+  revoir: cours

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Gestion des aléas.
   revoir: cours
+- question: 'Le personnel en contact fait partie :'
+  choix:
+  - du back-office uniquement
+  - des fournisseurs
+  - des concurrents
+  - de la servuction
+  bonne: 3
+  explication: Il coproduit le service avec le client.
+  revoir: cours

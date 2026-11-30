@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Toute demande particulière doit être écrite et confirmée.</mark>
+- titre: L'annonce en cuisine
+  difficulte: 2
+  type: application
+  enonce: |
+    À quoi sert l'annonce du chef de cuisine quand un bon arrive ?
+  indice: Toute la brigade entend.
+  etapes:
+  - type: methode
+    titre: Rôle
+    texte: Informer chaque poste des plats à préparer et synchroniser l'envoi.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Coordonner la brigade pour envoyer une table en même temps.</mark>

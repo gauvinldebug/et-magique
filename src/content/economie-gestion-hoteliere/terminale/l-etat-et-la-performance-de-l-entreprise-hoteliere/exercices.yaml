@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La réglementation est une contrainte, mais aussi une source de clientèle et d'image.</mark>
+- titre: Les aides à l'embauche
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne un exemple d'action de l'État pour favoriser l'emploi dans l'hôtellerie.
+  indice: Apprentissage.
+  etapes:
+  - type: methode
+    titre: Exemple
+    texte: Aides à l'embauche d'apprentis, formation financée, allègements de cotisations sur les bas salaires.
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'État agit sur le coût du travail et la formation.</mark>

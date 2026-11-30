@@ -56,3 +56,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le produit A, plus cher au litre, coûte 2,5 fois moins cher à l'usage.</mark>
+- titre: Linge en location
+  difficulte: 2
+  type: methode
+  enonce: |
+    Donne un avantage et un inconvénient de la location de linge.
+  indice: Stock et coût.
+  etapes:
+  - type: methode
+    titre: Avantage
+    texte: Pas d'investissement ni de buanderie, linge toujours en bon état.
+  - type: methode
+    titre: Inconvénient
+    texte: Dépendance au prestataire, coût à long terme.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Souplesse contre dépendance.</mark>

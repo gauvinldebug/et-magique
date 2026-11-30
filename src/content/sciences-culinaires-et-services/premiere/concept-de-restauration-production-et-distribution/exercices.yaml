@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Utiliser des produits prêts à l'emploi est un choix d'organisation, pas un défaut en soi.</mark>
+- titre: Restauration commerciale ou collective ?
+  difficulte: 1
+  type: application
+  enonce: |
+    Classe : cantine scolaire, brasserie, restaurant d'entreprise, food truck.
+  indice: But lucratif ou social ?
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: 'Collective : cantine, restaurant d''entreprise. Commerciale : brasserie, food truck.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La collective nourrit une collectivité, la commerciale vise le profit.</mark>

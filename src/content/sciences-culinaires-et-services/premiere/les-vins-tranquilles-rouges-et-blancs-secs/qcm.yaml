@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Température de service.
   revoir: cours
+- question: 'Le chardonnay est un cépage :'
+  choix:
+  - rosé
+  - effervescent uniquement
+  - blanc
+  - rouge
+  bonne: 2
+  explication: Cépage de Bourgogne et Champagne.
+  revoir: cours

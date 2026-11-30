@@ -56,3 +56,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Seules les quantités d'ingrédients se multiplient ; sel et cuisson s'ajustent.</mark>
+- titre: Passer de 4 à 10 portions
+  difficulte: 2
+  type: application
+  enonce: |
+    Une recette pour 4 utilise 300 g de farine. Combien pour 10 portions ?
+  indice: Coefficient 10/4.
+  etapes:
+  - type: calcul
+    titre: Coefficient
+    texte: 10 / 4 = 2,5.
+  - type: calcul
+    titre: Farine
+    texte: 300 × 2,5 = 750 g.
+  - type: conc
+    titre: Réponse
+    texte: <mark>750 g de farine.</mark>

@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Non : « pâte pressée cuite » désigne le chauffage du caillé, pas une cuisson au four.</mark>'
+- titre: Pâte persillée
+  difficulte: 2
+  type: application
+  enonce: |
+    Comment obtient-on les veines bleues d'un fromage persillé ?
+  indice: Moisissures et air.
+  etapes:
+  - type: methode
+    titre: Procédé
+    texte: On ensemence avec Penicillium roqueforti, puis on pique le fromage pour faire entrer l'air.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les moisissures se développent dans les cavités aérées.</mark>

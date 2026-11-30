@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le plat non consommé doit être jeté, pas refroidi une seconde fois.</mark>
+- titre: DLC d'un plat en liaison froide
+  difficulte: 2
+  type: application
+  enonce: |
+    Un plat cuisiné en liaison froide est produit le lundi. Sans étude de vieillissement, quelle DLC courante ?
+  indice: J+3.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: En général, jour de fabrication plus 3 jours.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Consommation jusqu'au jeudi.</mark>

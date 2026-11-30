@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Une carte trop longue dégrade fraîcheur et rentabilité ; mieux vaut une carte courte et une offre variable.</mark>
+- titre: Le menu
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelle différence entre une carte et un menu ?
+  indice: Choix et prix.
+  etapes:
+  - type: methode
+    titre: Différence
+    texte: 'Carte : choix libre, chaque plat a son prix. Menu : suite de plats à prix fixe, choix limité.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La carte laisse composer, le menu propose un ensemble.</mark>

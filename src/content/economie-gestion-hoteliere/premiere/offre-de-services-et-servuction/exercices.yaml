@@ -71,3 +71,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Offrir plus que ce que la cible attend coûte cher sans satisfaire davantage.</mark>
+- titre: Service de base et périphériques
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour un hôtel, distingue service de base et services périphériques.
+  indice: Ce qu'on vient chercher.
+  etapes:
+  - type: methode
+    titre: Base
+    texte: La nuitée dans une chambre.
+  - type: methode
+    titre: Périphériques
+    texte: Petit déjeuner, spa, parking, conciergerie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le service de base motive l'achat, les périphériques le complètent.</mark>

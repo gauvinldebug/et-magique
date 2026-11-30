@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le dressage doit respecter la photo de référence, mais être rapide et reproductible pendant le service.</mark>
+- titre: Descripteurs visuels
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne trois descripteurs visuels d'un plat.
+  indice: Ce qu'on voit.
+  etapes:
+  - type: methode
+    titre: Exemples
+    texte: Couleur (doré, vif), brillance (nappé, lustré), forme (géométrique, déstructurée), volume.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La vue donne la première impression.</mark>

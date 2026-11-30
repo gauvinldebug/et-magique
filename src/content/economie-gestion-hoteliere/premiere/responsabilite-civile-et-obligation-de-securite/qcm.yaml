@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Cause étrangère.
   revoir: cours
+- question: 'L''assurance responsabilité civile professionnelle couvre :'
+  choix:
+  - les amendes pénales
+  - les dommages causés aux tiers par l'activité
+  - les pertes de chiffre d'affaires
+  - le salaire du gérant
+  bonne: 1
+  explication: Elle indemnise les victimes.
+  revoir: cours

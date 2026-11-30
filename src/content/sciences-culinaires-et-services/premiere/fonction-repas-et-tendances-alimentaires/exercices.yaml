@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Mieux vaut intégrer une nouveauté ponctuelle et s'appuyer sur des tendances durables.</mark>
+- titre: La fonction sociale
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne un exemple de repas où la fonction sociale domine.
+  indice: Partager.
+  etapes:
+  - type: methode
+    titre: Exemple
+    texte: Un repas de mariage, un dîner de fête, un déjeuner d'affaires.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le repas sert d'abord à réunir et créer du lien.</mark>

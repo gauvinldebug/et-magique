@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Partie de l'activité confiée.
   revoir: cours
+- question: 'La redevance versée par un franchisé :'
+  choix:
+  - est un salaire
+  - est facultative
+  - rémunère l'usage de la marque et du savoir-faire
+  - est un impôt
+  bonne: 2
+  explication: Souvent un pourcentage du chiffre d'affaires.
+  revoir: cours

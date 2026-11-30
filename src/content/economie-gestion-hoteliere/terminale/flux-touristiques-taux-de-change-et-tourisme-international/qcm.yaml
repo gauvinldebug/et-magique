@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Au-delà du prix.
   revoir: cours
+- question: 'La France est :'
+  choix:
+  - l'une des premières destinations touristiques mondiales en arrivées
+  - une destination peu visitée
+  - hors de l'Europe
+  - sans tourisme international
+  bonne: 0
+  explication: Elle accueille près de 100 millions de touristes internationaux par an.
+  revoir: cours

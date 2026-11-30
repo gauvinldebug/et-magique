@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Remise en température.
   revoir: cours
+- question: 'La liaison froide négative stocke les plats à :'
+  choix:
+  - +10 °C
+  - -18 °C
+  - +3 °C
+  - +63 °C
+  bonne: 1
+  explication: Conservation plus longue.
+  revoir: cours

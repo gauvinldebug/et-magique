@@ -62,3 +62,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>La satisfaction ne crée pas automatiquement la fidélité : il faut fidéliser activement.</mark>'
+- titre: Programme de fidélité
+  difficulte: 2
+  type: methode
+  enonce: |
+    Donne deux avantages et un risque d'un programme de fidélité.
+  indice: Coût et données.
+  etapes:
+  - type: methode
+    titre: Avantages
+    texte: Clients qui reviennent, données sur leurs préférences.
+  - type: methode
+    titre: Risque
+    texte: Coût des récompenses, fidélité seulement aux avantages.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Utile s'il crée une vraie relation et pas seulement une remise.</mark>

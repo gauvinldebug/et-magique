@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Crème dérivée.
   revoir: cours
+- question: 'La pâte feuilletée lève grâce :'
+  choix:
+  - à la levure
+  - aux blancs montés
+  - au bicarbonate
+  - à la vapeur d'eau entre les couches de beurre
+  bonne: 3
+  explication: Le tourage crée les feuillets.
+  revoir: cours

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Collectée pour la commune.
   revoir: cours
+- question: 'Les boissons alcoolisées sont soumises à une TVA de :'
+  choix:
+  - 20 %
+  - 10 %
+  - 5,5 %
+  - 0 %
+  bonne: 0
+  explication: Taux normal.
+  revoir: cours

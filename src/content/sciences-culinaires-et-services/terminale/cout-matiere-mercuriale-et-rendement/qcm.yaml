@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Taux.
   revoir: cours
+- question: 'Le coefficient multiplicateur sert à passer :'
+  choix:
+  - du HT au TTC uniquement
+  - de la portion au kilo
+  - du coût matière au prix de vente
+  - du brut au net
+  bonne: 2
+  explication: Prix de vente = coût matière × coefficient.
+  revoir: cours

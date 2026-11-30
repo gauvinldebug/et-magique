@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>On parle à la personne elle-même, pas à son accompagnateur.</mark>
+- titre: Clientèle d'affaires
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne trois besoins d'un client d'affaires à l'hôtel.
+  indice: Travail, temps.
+  etapes:
+  - type: methode
+    titre: Besoins
+    texte: Wi-Fi rapide, bureau, petit déjeuner tôt, facturation au nom de l'entreprise, proximité des transports.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Efficacité et confort pour travailler.</mark>

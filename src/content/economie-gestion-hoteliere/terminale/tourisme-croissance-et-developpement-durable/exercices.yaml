@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Il y a croissance, mais pas forcément développement : celui-ci suppose l''amélioration des conditions de vie de tous.</mark>'
+- titre: L'écolabel
+  difficulte: 2
+  type: application
+  enonce: |
+    Quel intérêt pour un hôtel d'obtenir un écolabel ?
+  indice: Image et coûts.
+  etapes:
+  - type: methode
+    titre: Intérêts
+    texte: Image auprès des clients sensibles à l'environnement, économies d'eau et d'énergie.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un avantage commercial et des économies.</mark>

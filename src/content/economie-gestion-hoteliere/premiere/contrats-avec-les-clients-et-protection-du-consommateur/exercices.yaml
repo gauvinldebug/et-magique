@@ -59,3 +59,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>La clause est réputée non écrite : le client garde son recours.</mark>'
+- titre: La réservation en ligne
+  difficulte: 2
+  type: application
+  enonce: |
+    Un client réserve en ligne une chambre « non remboursable ». Il annule. Peut-il exiger un remboursement ?
+  indice: Conditions acceptées.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Les conditions de vente acceptées font partie du contrat ; le droit de rétractation de 14 jours ne s'applique pas à l'hébergement à date fixe.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Non, sauf geste commercial de l'hôtel.</mark>

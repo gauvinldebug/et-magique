@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Dressage.
   revoir: cours
+- question: 'Un test de classement demande :'
+  choix:
+  - de trouver l'échantillon différent
+  - de dire si on aime
+  - de deviner le prix
+  - d'ordonner des échantillons selon un critère
+  bonne: 3
+  explication: Par exemple du moins au plus sucré.
+  revoir: cours

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: 12 000 ÷ 4.
   revoir: cours
+- question: 'Les charges fixes :'
+  choix:
+  - n'existent pas en hôtellerie
+  - sont toujours nulles
+  - ne varient pas avec le niveau d'activité à court terme
+  - augmentent avec chaque client
+  bonne: 2
+  explication: Loyer, assurances, amortissements.
+  revoir: cours

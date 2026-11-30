@@ -59,3 +59,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>PMC = 90 € mais RevPAR = 54 €.</mark>
+- titre: Le prix moyen chambre
+  difficulte: 2
+  type: application
+  enonce: |
+    Un hôtel réalise 36 000 € HT de CA hébergement pour 450 chambres vendues. Calcule le prix moyen chambre.
+  indice: CA / chambres vendues.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 36 000 / 450 = 80 €.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Prix moyen chambre : 80 € HT.</mark>'

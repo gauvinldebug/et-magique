@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Place, froid, argent immobilisé.
   revoir: cours
+- question: 'Le stock de sécurité sert à :'
+  choix:
+  - payer les fournisseurs
+  - faire face à un retard de livraison ou à une hausse de consommation
+  - remplacer l'inventaire
+  - augmenter les ventes
+  bonne: 1
+  explication: Il évite la rupture.
+  revoir: cours

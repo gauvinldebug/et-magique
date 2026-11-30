@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Hébergement.
   revoir: cours
+- question: 'Un vin blanc sec se sert généralement à :'
+  choix:
+  - 0 °C
+  - 25 °C
+  - 8 à 12 °C
+  - 18 à 20 °C
+  bonne: 2
+  explication: Trop froid, il perd ses arômes.
+  revoir: cours

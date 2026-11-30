@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il doit développer ses ventes directes pour réduire coûts et dépendance.</mark>
+- titre: Le consentement
+  difficulte: 2
+  type: application
+  enonce: |
+    Un hôtel veut envoyer une newsletter à ses clients. Que doit-il obtenir ?
+  indice: RGPD.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Le consentement libre et explicite du client, avec possibilité de se désinscrire.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une case non cochée par défaut et un lien de désinscription.</mark>

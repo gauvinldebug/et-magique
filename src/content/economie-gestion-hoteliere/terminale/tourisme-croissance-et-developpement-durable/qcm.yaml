@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Nuisances non compensées.
   revoir: cours
+- question: 'Le tourisme durable cherche à :'
+  choix:
+  - maximiser le nombre de visiteurs
+  - supprimer le tourisme
+  - réserver le tourisme aux riches
+  - concilier activité économique, environnement et populations locales
+  bonne: 3
+  explication: 'Trois piliers : économique, social, environnemental.'
+  revoir: cours

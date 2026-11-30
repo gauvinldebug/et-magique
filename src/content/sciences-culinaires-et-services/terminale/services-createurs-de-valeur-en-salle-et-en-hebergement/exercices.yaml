@@ -71,3 +71,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>On ne verse jamais l'alcool depuis la bouteille au-dessus d'une source de chaleur.</mark>
+- titre: Le room service
+  difficulte: 2
+  type: methode
+  enonce: |
+    Donne un avantage et une contrainte du room service.
+  indice: Client et organisation.
+  etapes:
+  - type: methode
+    titre: Avantage
+    texte: Service personnalisé, chiffre d'affaires additionnel.
+  - type: methode
+    titre: Contrainte
+    texte: Personnel mobilisé, plats qui refroidissent, plateaux à récupérer.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Valeur ajoutée, mais organisation exigeante.</mark>

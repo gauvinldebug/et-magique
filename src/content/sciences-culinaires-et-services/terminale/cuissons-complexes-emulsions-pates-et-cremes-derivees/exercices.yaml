@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Dessécher la panade, doser les œufs et cuire jusqu'à ce que les choux soient bien secs.</mark>
+- titre: La sauce hollandaise
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi une hollandaise peut-elle tourner ?
+  indice: Température.
+  etapes:
+  - type: methode
+    titre: Cause
+    texte: Une température trop élevée coagule les jaunes ; trop de beurre trop vite casse l'émulsion.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il faut cuire doucement et incorporer le beurre progressivement.</mark>

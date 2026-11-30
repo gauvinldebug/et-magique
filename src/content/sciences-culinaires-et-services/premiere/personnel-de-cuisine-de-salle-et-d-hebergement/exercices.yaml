@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>L'extra est salarié de l'établissement, pas de l'agence.</mark>
+- titre: La brigade de salle
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe par ordre hiérarchique : commis, maître d'hôtel, chef de rang, directeur de restaurant.
+  indice: Du plus haut au plus bas.
+  etapes:
+  - type: methode
+    titre: Ordre
+    texte: Directeur de restaurant, maître d'hôtel, chef de rang, commis.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La hiérarchie organise les responsabilités en salle.</mark>

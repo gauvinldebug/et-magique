@@ -68,3 +68,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Les intérêts baissent : 3 000, 2 000 puis 1 000 €, soit 6 000 € au total.</mark>'
+- titre: Autofinancement
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne un avantage et un inconvénient de l'autofinancement.
+  indice: Argent de l'entreprise.
+  etapes:
+  - type: methode
+    titre: Avantage
+    texte: Pas d'intérêts ni de dépendance envers la banque.
+  - type: methode
+    titre: Inconvénient
+    texte: Ressources limitées, qui réduisent la trésorerie disponible.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Indépendance, mais capacité limitée.</mark>

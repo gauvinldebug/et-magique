@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Nuance
     texte: <mark>Une carte courte, renouvelée selon les saisons, est souvent plus rentable et plus rassurante.</mark>
+- titre: Matrice des plats
+  difficulte: 2
+  type: application
+  enonce: |
+    Un plat est peu vendu mais très rentable. Que faire ?
+  indice: Le mettre en valeur.
+  etapes:
+  - type: methode
+    titre: Actions
+    texte: Mieux le placer sur la carte, le faire suggérer par l'équipe, revoir son intitulé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le promouvoir pour augmenter ses ventes.</mark>

@@ -59,3 +59,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Le gain est trompeur : la productivité doit se lire avec la qualité du service.</mark>'
+- titre: Ratio de masse salariale
+  difficulte: 2
+  type: application
+  enonce: |
+    Masse salariale chargée 90 000 €, CA 300 000 €. Calcule le ratio.
+  indice: Masse / CA.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 90 000 / 300 000 = 30 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La masse salariale représente 30 % du CA.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Externalité.
   revoir: cours
+- question: 'Une externalité positive est :'
+  choix:
+  - une perte
+  - un effet bénéfique pour d'autres, sans paiement
+  - une taxe
+  - une subvention
+  bonne: 1
+  explication: Par exemple un hôtel qui attire des clients aux commerces voisins.
+  revoir: cours

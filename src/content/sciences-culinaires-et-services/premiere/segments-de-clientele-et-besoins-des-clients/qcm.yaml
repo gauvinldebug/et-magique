@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Définition.
   revoir: cours
+- question: 'La pyramide de Maslow classe :'
+  choix:
+  - les clients par âge
+  - les besoins humains par niveaux
+  - les vins
+  - les prix
+  bonne: 1
+  explication: Des besoins physiologiques à l'accomplissement.
+  revoir: cours

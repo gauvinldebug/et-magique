@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>L'hôte goûte en premier mais il est servi en dernier.</mark>
+- titre: Service au guéridon
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne deux avantages du service au guéridon pour un restaurant gastronomique.
+  indice: Spectacle et contact.
+  etapes:
+  - type: methode
+    titre: Avantages
+    texte: Mise en valeur du savoir-faire (découpe, flambage), contact avec le client, plat servi bien chaud.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il crée de la valeur et justifie un prix plus élevé.</mark>

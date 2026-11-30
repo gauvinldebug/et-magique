@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Charge calculée.
   revoir: cours
+- question: 'Un découvert bancaire est :'
+  choix:
+  - une subvention
+  - un apport en capital
+  - un crédit à court terme sur le compte
+  - un placement
+  bonne: 2
+  explication: Il coûte des agios.
+  revoir: cours

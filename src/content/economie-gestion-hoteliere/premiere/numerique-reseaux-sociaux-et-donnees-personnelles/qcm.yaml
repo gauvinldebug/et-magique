@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Identité numérique.
   revoir: cours
+- question: 'Le droit à l''effacement permet au client :'
+  choix:
+  - de demander la suppression de ses données
+  - d'effacer un avis négatif
+  - d'annuler sans frais
+  - de supprimer sa facture
+  bonne: 0
+  explication: Prévu par le RGPD.
+  revoir: cours

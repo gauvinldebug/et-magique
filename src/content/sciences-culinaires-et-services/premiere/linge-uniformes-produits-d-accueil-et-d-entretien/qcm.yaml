@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Relation client.
   revoir: cours
+- question: 'Les produits d''accueil désignent :'
+  choix:
+  - les produits ménagers
+  - les articles d'hygiène offerts en chambre
+  - les menus
+  - les uniformes
+  bonne: 1
+  explication: Savon, shampoing, etc.
+  revoir: cours

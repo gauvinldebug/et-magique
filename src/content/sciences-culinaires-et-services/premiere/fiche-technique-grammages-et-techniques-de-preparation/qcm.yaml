@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Taillage.
   revoir: cours
+- question: 'Une julienne est une taille en :'
+  choix:
+  - fins bâtonnets
+  - petits dés
+  - rondelles
+  - gros cubes
+  bonne: 0
+  explication: Environ 1 à 2 mm d'épaisseur.
+  revoir: cours

@@ -59,3 +59,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le net commercial est de 931,20 €, pas 930 €.</mark>
+- titre: Méthode FIFO
+  difficulte: 2
+  type: application
+  enonce: |
+    Que signifie la méthode FIFO et pourquoi convient-elle en cuisine ?
+  indice: Premier entré.
+  etapes:
+  - type: methode
+    titre: Sens
+    texte: 'First in, first out : premier entré, premier sorti.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle limite les pertes de produits périssables en utilisant d'abord les plus anciens.</mark>
