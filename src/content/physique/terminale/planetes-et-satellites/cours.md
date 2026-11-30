@@ -92,6 +92,17 @@ Un satellite **géostationnaire** reste immobile pour un observateur terrestre. 
 
 La troisième loi impose alors le rayon de l'orbite : $r \approx 42\,200$ km, soit une altitude d'environ 35 800 km.
 
+## Document : la Station spatiale internationale
+
+<figure class="document">
+<a href="/documents/physique/terminale/planetes-et-satellites-1.webp"><img src="/documents/physique/terminale/planetes-et-satellites-1.webp" width="960" height="639" alt="La Station spatiale internationale, avec ses grands panneaux solaires dorés, au-dessus de la Terre dont on voit le bord bleu" loading="lazy" decoding="async"></a>
+<figcaption><strong>La Station spatiale internationale, photographiée depuis la navette Atlantis en juillet 2011.</strong> Photo NASA prise lors du dernier vol d'une navette spatiale. <span class="credit">NASA. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:STS-135_final_flyaround_of_ISS_1.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : la Station spatiale internationale tourne autour de la Terre à environ 400 km d'altitude. Ses panneaux solaires couvrent la surface d'un terrain de football. Sous elle, on voit le bord bleuté de l'atmosphère.
+
+**Ce qu'il faut comprendre** : la station est un satellite. Elle tombe en permanence vers la Terre, mais elle va si vite, environ 28 000 km/h, qu'elle « rate » toujours le sol : c'est le boulet de Newton. Sa vitesse est fixée par son altitude, grâce à la relation v = √(GM/r). Elle fait le tour de la Terre en à peu près 1 h 30, soit environ 16 tours par jour. Les astronautes flottent non pas parce qu'il n'y a plus de pesanteur, mais parce qu'ils tombent en même temps que la station.
+
 ## Exemple guidé
 
 La Station spatiale internationale tourne à 400 km d'altitude. Calcule sa vitesse et sa période. Données : $G = 6{,}67 \times 10^{-11}\ \mathrm{SI}$, $M_T = 5{,}97 \times 10^{24}\ \mathrm{kg}$, $R_T = 6\,370\ \mathrm{km}$.

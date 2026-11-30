@@ -87,6 +87,17 @@ Trois familles à connaître :
 | 17 | halogènes | 7 | fluor, chlore, brome |
 | 18 | gaz nobles | 8 (2 pour l'hélium) | hélium, néon, argon |
 
+## Document : Ernest Rutherford
+
+<figure class="document">
+<a href="/documents/physique/seconde/l-atome-1.webp"><img src="/documents/physique/seconde/l-atome-1.webp" width="741" height="1000" alt="Photographie en noir et blanc d&#x27;un homme moustachu en costume trois-pièces, le regard tourné vers la droite" loading="lazy" decoding="async"></a>
+<figcaption><strong>Ernest Rutherford (1871-1937).</strong> Photographie de l'agence Bain, vers 1920. <span class="credit">Bain News Service (restauration : Bammesk). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Sir_Ernest_Rutherford_LCCN2014716719_-_restoration1.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : Ernest Rutherford, physicien né en Nouvelle-Zélande, dirige à Manchester une expérience célèbre, menée par Hans Geiger et Ernest Marsden à partir de 1909. Ils envoient des particules alpha, chargées positivement, sur une feuille d'or très fine. Presque toutes la traversent sans être déviées. Mais une sur plusieurs milliers rebondit, comme si elle avait heurté un obstacle.
+
+**Ce qu'il faut comprendre** : en 1911, Rutherford en conclut que l'atome est presque entièrement **vide**, et que sa masse et sa charge positive sont concentrées dans un **noyau** minuscule, autour duquel se trouvent les électrons. C'est l'image de la fourmi au milieu d'un stade. Rutherford avait déjà reçu le prix Nobel de chimie en 1908 pour ses travaux sur la radioactivité.
+
 ## Exemple guidé
 
 Le noyau de carbone 12 s'écrit $^{12}_{\ 6}\mathrm{C}$. Donne sa composition, sa configuration électronique et sa place dans le tableau périodique.

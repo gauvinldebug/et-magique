@@ -76,6 +76,17 @@ Avec un seul bit, on code 2 informations (oui ou non). Avec 2 bits, 4 combinaiso
 
 Un groupe de 8 bits, un **octet**, permet donc $2 \times 2 \times 2 \times 2 \times 2 \times 2 \times 2 \times 2 = 256$ combinaisons, assez pour coder toutes les lettres, les chiffres et les signes de ponctuation. Textes, photos, musiques, vidéos : tout ce que transmet ton téléphone est finalement une longue suite de 0 et de 1.
 
+## Document : le télégraphe de Chappe
+
+<figure class="document">
+<a href="/documents/physique/6e/signaux-et-informations-1.webp"><img src="/documents/physique/6e/signaux-et-informations-1.webp" width="500" height="679" alt="Gravure en couleurs : une tour ronde surmontée d&#x27;un mât avec de grands bras articulés, et des passants en habits de la fin du XVIIIe siècle qui la regardent" loading="lazy" decoding="async"></a>
+<figcaption><strong>Une tour du télégraphe de Chappe.</strong> Gravure du XIXe siècle. <span class="credit">Auteur inconnu. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Chappe_semaphore.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : en haut de la tour, un mât porte une grande barre et deux bras articulés. Un employé les manœuvre avec des poignées. Chaque position des bras correspond à un signe d'un code. Dans la tour suivante, à une dizaine de kilomètres, un guetteur observe à la longue-vue, recopie le signe et le répète pour la tour d'après.
+
+**Ce qu'il faut comprendre** : à partir de 1794, Claude Chappe relie Paris à Lille par une chaîne de tours. Un message traverse la France bien plus vite qu'à cheval. C'est un **signal lumineux** (on voit les bras), qui transporte une **information** grâce à un **code**. Mais il ne marche ni la nuit ni par temps de brouillard. Le télégraphe électrique le remplace au milieu du XIXe siècle.
+
 ## Exemple guidé
 
 Pour chaque situation, trouve l'émetteur, le signal et le récepteur.

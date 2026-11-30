@@ -86,6 +86,17 @@ Conséquences :
 - Deux points à la **même profondeur** dans le même liquide ont la **même pression**, quelle que soit la forme du récipient.
 - La surface libre d'un liquide au repos est **horizontale**, et le niveau est le même dans des vases reliés entre eux (vases communicants).
 
+## Document : l'expérience du Puy de Dôme
+
+<figure class="document">
+<a href="/documents/physique/premiere/statique-des-fluides-1.webp"><img src="/documents/physique/premiere/statique-des-fluides-1.webp" width="500" height="363" alt="Gravure : des hommes en habits du XVIIe siècle, au sommet d&#x27;une montagne, regardent un long tube de verre dressé à la verticale" loading="lazy" decoding="async"></a>
+<figcaption><strong>Florin Périer mesure la hauteur du mercure au sommet du Puy de Dôme, en 1648.</strong> Gravure de Yan Dargent pour un livre de Louis Figuier, 1867. <span class="credit">Yan Dargent, pour Louis Figuier. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Florin_P%C3%A9rier_measuring_the_mercury_level_in_a_Torricelli_barometer_near_the_top_of_the_Puy_de_D%C3%B4me.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : en 1648, Blaise Pascal demande à son beau-frère, Florin Périer, de monter au sommet du Puy de Dôme avec un tube de Torricelli : un tube de verre rempli de mercure, retourné dans une cuve de mercure. Au pied de la montagne, à Clermont, le mercure se maintient à environ 71 cm de haut. Au sommet, près de 1 000 m plus haut, il descend d'environ 8 cm.
+
+**Ce qu'il faut comprendre** : c'est le poids de l'air au-dessus de la cuve qui pousse le mercure dans le tube. En altitude, il y a moins d'air au-dessus, donc la pression est plus faible et la colonne plus basse. C'est la loi fondamentale de la statique des fluides appliquée à l'air : la pression diminue quand on monte. Le tube de Torricelli est le premier **baromètre**.
+
 ## Exemple guidé
 
 Quelle est la pression au fond d'une piscine de 4,0 m ? Puis un paquet de chips de 1,0 L, fermé au niveau de la mer ($1\,013\ \mathrm{hPa}$), monte en montagne où la pression vaut $800\ \mathrm{hPa}$. Quel volume prendrait l'air qu'il contient, à température constante ?

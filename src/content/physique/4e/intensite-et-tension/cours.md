@@ -83,6 +83,17 @@ Sur le culot d'une lampe, on lit par exemple **6 V ; 0,1 A**. Ce sont ses **vale
 
 Pour choisir une pile, on regarde donc la tension nominale des appareils. Deux lampes de 6 V branchées **en série** sur une pile de 6 V se partagent la tension : chacune reçoit environ 3 V et brille faiblement. Branchées **en dérivation**, chacune reçoit les 6 V et brille normalement.
 
+## Document : André-Marie Ampère
+
+<figure class="document">
+<a href="/documents/physique/4e/intensite-et-tension-1.webp"><img src="/documents/physique/4e/intensite-et-tension-1.webp" width="745" height="1000" alt="Gravure : portrait d&#x27;un homme aux cheveux mi-longs, en redingote et cravate" loading="lazy" decoding="async"></a>
+<figcaption><strong>André-Marie Ampère (1775-1836).</strong> Gravure de Georges Gorvel. <span class="credit">Georges Gorvel, gravure. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Andr%C3%A9-Marie_Amp%C3%A8re,_PA00379.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : André-Marie Ampère est un physicien et mathématicien français. En 1820, il apprend qu'un courant électrique fait dévier l'aiguille d'une boussole. En quelques semaines, il montre que deux fils parcourus par un courant s'attirent ou se repoussent selon le sens des courants.
+
+**Ce qu'il faut comprendre** : Ampère est l'un des premiers à bien distinguer deux grandeurs que l'on confondait : la **tension**, qui pousse les charges, et le **courant**, qui est leur circulation. C'est lui qui a imposé le mot « courant ». L'unité d'intensité du courant, l'**ampère** (A), porte son nom.
+
 ## Exemple guidé
 
 Deux lampes identiques sont branchées sur une pile de 6 V. On mesure l'intensité.
