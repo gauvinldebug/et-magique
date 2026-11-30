@@ -1676,9 +1676,47 @@ button.dos-puce.reclamer[aria-pressed="true"]:hover .rec-b { background: var(--e
 .rp-main:hover b { color: var(--accent); }
 .rp-serie { flex: none; margin: 0; display: flex; align-items: center; gap: 6px; padding: 10px 16px; background: var(--ink); color: #fff; font-size: .86rem; font-weight: 600; }
 .rp-serie b { font-family: var(--f-titre); font-size: 1.4rem; color: var(--jaune); }
-.rp-autres { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 8px; }
+.rp-bas { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 8px; }
+.rp-tout { margin-left: auto; font-size: .86rem; font-weight: 700; color: var(--encre); }
+.rp-autres { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 8px; }
 .rp-autres a { display: inline-flex; align-items: baseline; gap: 6px; padding: 6px 12px; border: 1px solid var(--trait); border-radius: 999px; font-size: .86rem; font-weight: 600; color: var(--encre); text-decoration: none; max-width: 100%; }
 .rp-autres a small { color: var(--encre-2); font-weight: 500; }
 @media (max-width: 520px) { .rp-serie { flex-basis: 100%; padding: 8px 14px; } }
 .mv-ch li.lu em { background: var(--jaune); box-shadow: inset 0 0 0 2px var(--ink); }
 .rp-wrap.rp-haut { margin-top: 12px; margin-bottom: 12px; }
+
+/* Page « Ma progression » */
+.pg { display: grid; gap: 28px; padding-top: 24px; }
+.pg-vide { font-size: 1.05rem; }
+.pg [data-pg-plein]:not([hidden]) { display: grid; gap: 32px; }
+.pg-chiffres { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.pg-chiffres li { display: grid; gap: 2px; padding: 14px 16px; border: 2px solid var(--ink); border-radius: 14px; background: var(--carte); }
+.pg-chiffres b { font-family: var(--f-titre); font-size: 2.2rem; line-height: 1; font-weight: 800; }
+.pg-chiffres span { font-size: .85rem; font-weight: 600; color: var(--encre-2); }
+.pg-chiffres .pg-serie { background: var(--ink); border-color: var(--ink); }
+.pg-chiffres .pg-serie b { color: var(--jaune); }
+.pg-chiffres .pg-serie span { color: #fff; }
+.pg-bloc h2 { font-size: 1.35rem; margin-bottom: 12px; }
+.pg-cal { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(14, minmax(0, 1fr)); gap: 5px; max-width: 520px; }
+.pg-cal li { aspect-ratio: 1; border-radius: 5px; background: var(--gris); }
+.pg-cal li.oui { background: var(--bleu); }
+.pg-cal li.auj { box-shadow: inset 0 0 0 2px var(--ink); }
+.pg-revoir, .pg-ch { list-style: none; margin: 0; padding: 0; display: grid; }
+.pg-revoir a { display: grid; gap: 2px; padding: 12px 14px; margin-bottom: 8px; border: 2px solid var(--ink); border-left-width: 8px; border-left-color: var(--rose); border-radius: 12px; color: var(--encre); text-decoration: none; }
+.pg-revoir small, .pg-ch small { font-size: .8rem; color: var(--encre-2); font-weight: 600; }
+.pg-revoir b { font-size: 1.02rem; }
+.pg-quoi { font-size: .88rem; font-weight: 700; color: var(--encre); }
+.pg-mat + .pg-mat { margin-top: 20px; }
+.pg-mat h3 { font-size: 1.1rem; margin-bottom: 4px; }
+.pg-mat h3 a { color: var(--encre); text-decoration: none; }
+.pg-ch li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; padding: 10px 0; border-bottom: 1px solid var(--trait); }
+.pg-ch a { display: grid; color: var(--encre); text-decoration: none; min-width: 0; }
+.pg-ch a b { font-weight: 700; }
+.pg-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.pg-tags i { font-style: normal; font-size: .76rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--trait); color: var(--encre-2); }
+.pg-tags i.lu { background: var(--jaune); border-color: var(--ink); color: #1A1A40; }
+.pg-tags i.ok { background: var(--ink); border-color: var(--ink); color: #fff; }
+.pg-tags i.bof { background: var(--rose); border-color: var(--ink); color: #1A1A40; }
+.pg-effacer { margin: 0; }
+.pg-lien { background: none; border: 0; padding: 0; font: inherit; font-size: .88rem; color: var(--encre-2); text-decoration: underline; cursor: pointer; }
+@media (max-width: 640px) { .pg-chiffres { grid-template-columns: repeat(2, minmax(0, 1fr)); } .pg-chiffres b { font-size: 1.8rem; } }

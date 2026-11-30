@@ -79,6 +79,7 @@ const chaine = CHAINE;
 </div>
 
 <script>
+  import { noterQcm } from '../scripts/progression';
   import { imageScore } from '../scripts/score-image';
   import { melangerChoix, bouton } from '../scripts/melange';
   const track = (e: string, d?: object) => (window as any).umami?.track(e, d);
@@ -138,6 +139,7 @@ const chaine = CHAINE;
         r === 1 ? 'Parfait. Tu maîtrises.' : r >= 0.7 ? 'Très bien. Revois les questions ratées et tu seras prêt.' : r >= 0.4 ? "C'est un début. Relis le cours, puis refais les exercices." : 'Pas de panique : revois la vidéo et le cours, puis réessaie.';
       const b = lire();
       if (!Number.isFinite(b) || score > b) ecrire(score);
+      noterQcm(root.dataset.qcm!, score, total);
       showBest();
       track(tirage ? 'hasard-termine' : 'qcm-termine', { score, total });
     };

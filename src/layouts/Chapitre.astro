@@ -105,7 +105,7 @@ const ld = { '@context': 'https://schema.org', '@graph': graphe };
         ) : (
           <a class="btn grand c-go" href={`/${matiere.slug}/${niveau.slug}/`}>Tous les chapitres de {niveau.nom} <span aria-hidden="true">→</span></a>
         )}
-        <span hidden data-prog data-m={matiere.slug} data-n={niveau.slug} data-ch={chapitre.slug} data-mn={matiere.nom} data-nn={niveau.court ?? niveau.nom} data-t={chapitre.data.court ?? chapitre.data.titre} data-o={onglets[i].titre}></span>
+        <span hidden data-suivi data-m={matiere.slug} data-n={niveau.slug} data-ch={chapitre.slug} data-mn={matiere.nom} data-nn={niveau.court ?? niveau.nom} data-t={chapitre.data.court ?? chapitre.data.titre} data-o={onglets[i].titre}></span>
         <div class="fini" hidden data-fini={`${matiere.slug}/${niveau.slug}`} data-ch={chapitre.slug}>
           <button type="button" class="fini-case" aria-pressed="false"><i aria-hidden="true"></i><span>J'ai terminé ce chapitre</span></button>
         </div>
@@ -123,7 +123,7 @@ const ld = { '@context': 'https://schema.org', '@graph': graphe };
   import { noterVisite, marquerLu } from '../scripts/progression';
   // Suivi de progression (sur cet appareil seulement) : le chapitre ouvert, puis « lu »
   // quand l'élève arrive en bas de la page après un moment, ou reste 90 secondes dessus.
-  const prog = document.querySelector<HTMLElement>('[data-prog]');
+  const prog = document.querySelector<HTMLElement>('[data-suivi]');
   if (prog) {
     const d = prog.dataset as Record<string, string>;
     noterVisite({ m: d.m, n: d.n, ch: d.ch, mn: d.mn, nn: d.nn, t: d.t, o: d.o, u: location.pathname });

@@ -61,6 +61,7 @@ const id = (t: string) => t.toLowerCase().replace(/[^a-z0-9à-ÿ]+/g, '').slice(
 </div>
 
 <script>
+  import { noterCartes } from '../scripts/progression';
   const track = (e: string, d?: object) => (window as any).umami?.track(e, d);
   const calme = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
   const melanger = <T,>(t: T[]) => { for (let i = t.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [t[i], t[j]] = [t[j], t[i]]; } return t; };
@@ -133,7 +134,7 @@ const id = (t: string) => t.toLowerCase().replace(/[^a-z0-9à-ÿ]+/g, '').slice(
       const c = cur(); if (!c || !c.classList.contains('retournee')) return;
       const premiere = !vues.has(c);
       vues.add(c);
-      if (premiere) { if (sait) sues.add(c.dataset.id!); else { sues.delete(c.dataset.id!); ratees.add(c); } ecrire([...sues]); }
+      if (premiere) { if (sait) sues.add(c.dataset.id!); else { sues.delete(c.dataset.id!); ratees.add(c); } ecrire([...sues]); noterCartes(root.dataset.fc!, cartes.filter((x) => sues.has(x.dataset.id!)).length, total); }
       if (!sait) ratees.add(c);
       const suite = () => {
         file.shift();
