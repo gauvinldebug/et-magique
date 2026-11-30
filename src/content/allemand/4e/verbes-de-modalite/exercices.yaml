@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Non : « je veux aller à Berlin ».</mark>'
+- titre: Choisir le modal
+  difficulte: 2
+  type: application
+  enonce: |
+    Compléter avec können, müssen ou dürfen : a) Hier ___ man nicht rauchen. b) Ich ___ gut schwimmen. c) Du ___ deine Hausaufgaben machen.
+  indice: Permission, capacité, obligation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) darf ; b) kann ; c) musst.</mark>
+- titre: Möchten
+  difficulte: 1
+  type: application
+  enonce: |
+    Traduire : Je voudrais un café, s'il vous plaît.
+  indice: Formule de politesse.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ich möchte einen Kaffee, bitte.</mark>

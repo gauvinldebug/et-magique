@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Als ich zehn Jahre alt war, wohnte ich in Köln.</mark>
+- titre: Dass
+  difficulte: 2
+  type: application
+  enonce: |
+    Relier avec dass : Ich weiß. Er kommt morgen.
+  indice: Le verbe conjugué va à la fin.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ich weiß, dass er morgen kommt.</mark>
+- titre: Wenn en tête
+  difficulte: 3
+  type: application
+  enonce: |
+    Traduire : Quand il pleut, je reste à la maison.
+  indice: 'Subordonnée en tête : verbe-virgule-verbe.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Wenn es regnet, bleibe ich zu Hause.</mark>

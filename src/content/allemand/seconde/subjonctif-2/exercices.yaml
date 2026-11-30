@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Wenn ich Zeit hätte, würde ich mitkommen.</mark>
+- titre: Würde + infinitif
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : Je voyagerais volontiers en Autriche.
+  indice: Würde + gern + infinitif.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ich würde gern nach Österreich reisen.</mark>
+- titre: Si j'étais riche
+  difficulte: 3
+  type: application
+  enonce: |
+    Traduire : Si j'avais du temps, j'apprendrais le piano.
+  indice: Hätte, würde… lernen.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Wenn ich Zeit hätte, würde ich Klavier lernen.</mark>

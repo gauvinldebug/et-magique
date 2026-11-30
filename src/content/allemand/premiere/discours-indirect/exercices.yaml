@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Sie sagt, ich solle mein Zimmer aufräumen.</mark>
+- titre: Le subjonctif I
+  difficulte: 2
+  type: application
+  enonce: |
+    Rapporter : Der Minister sagt: « Ich bin zufrieden. »
+  indice: 'Sein au subjonctif I : er sei.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Der Minister sagt, er sei zufrieden.</mark>
+- titre: Une question rapportée
+  difficulte: 3
+  type: application
+  enonce: |
+    Rapporter : Sie fragt: « Kommst du morgen? »
+  indice: 'Question fermée : ob.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Sie fragt, ob ich morgen komme (ou : komme, au subjonctif I).</mark>'

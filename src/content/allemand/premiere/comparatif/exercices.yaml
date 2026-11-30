@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Dieses Buch ist interessanter als der Film.</mark>
+- titre: Comparatifs irréguliers
+  difficulte: 2
+  type: application
+  enonce: |
+    Donner le comparatif et le superlatif : gut, viel, gern.
+  indice: Ils sont irréguliers.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>gut, besser, am besten ; viel, mehr, am meisten ; gern, lieber, am liebsten.</mark>
+- titre: Comparer deux villes
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : Berlin est plus grand que Munich, mais Munich est aussi beau que Berlin.
+  indice: Als et so… wie.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Berlin ist größer als München, aber München ist so schön wie Berlin.</mark>

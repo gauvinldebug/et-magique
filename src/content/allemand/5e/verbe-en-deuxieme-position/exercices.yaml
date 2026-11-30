@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Am Samstag gehen wir ins Kino.</mark>
+- titre: Mettre le verbe en 2e position
+  difficulte: 2
+  type: application
+  enonce: |
+    Commencer par le mot souligné : Ich spiele am Samstag Fußball. → Am Samstag…
+  indice: Le verbe reste en deuxième position.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Am Samstag spiele ich Fußball.</mark>
+- titre: Heute
+  difficulte: 1
+  type: application
+  enonce: |
+    Traduire : Aujourd'hui, je vais à l'école.
+  indice: Heute en tête.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Heute gehe ich in die Schule.</mark>

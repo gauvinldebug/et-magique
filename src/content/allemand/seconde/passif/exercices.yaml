@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Die Brücke ist 2010 gebaut worden.</mark>
+- titre: Former le passif
+  difficulte: 2
+  type: application
+  enonce: |
+    Mettre au passif présent : Man baut ein Haus.
+  indice: Werden + participe passé.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ein Haus wird gebaut.</mark>
+- titre: Le passif au passé
+  difficulte: 3
+  type: application
+  enonce: |
+    Mettre au passif prétérit : Man renovierte die Schule 2020.
+  indice: Wurde + participe.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Die Schule wurde 2020 renoviert.</mark>

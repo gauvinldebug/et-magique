@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Das Geschenk ist für dich.</mark>
+- titre: Wo ou wohin
+  difficulte: 2
+  type: application
+  enonce: |
+    Compléter avec l'article : a) Ich gehe in ___ Kino (das). b) Ich bin in ___ Kino.
+  indice: 'Mouvement : accusatif ; position : datif.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) in das (ins) Kino ; b) in dem (im) Kino.</mark>
+- titre: Toujours au datif
+  difficulte: 2
+  type: application
+  enonce: |
+    Compléter : a) mit ___ Bus (der) ; b) nach ___ Schule (die) ; c) bei ___ Oma (die).
+  indice: Mit, nach, bei + datif.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) mit dem Bus ; b) nach der Schule ; c) bei der Oma.</mark>

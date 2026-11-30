@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le mur tombe le 9 novembre 1989 ; la réunification a lieu le 3 octobre 1990.</mark>
+- titre: Rattacher un document
+  difficulte: 2
+  type: methode
+  enonce: |
+    Un document porte sur la chute du mur de Berlin en 1989. À quel axe le rattacher ? Proposer une problématique.
+  indice: Territoire et mémoire.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Axe « Territoire et mémoire » : comment la chute du Mur est-elle commémorée et que reste-t-il de la division dans l''Allemagne d''aujourd''hui ?</mark>'
+- titre: Vocabulaire
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : la réunification, la mémoire, la frontière, la liberté.
+  indice: Noms à apprendre avec l'article.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>die Wiedervereinigung, das Gedächtnis (ou die Erinnerung), die Grenze, die Freiheit.</mark>
