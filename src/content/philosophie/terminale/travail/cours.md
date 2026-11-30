@@ -76,6 +76,17 @@ Le sculpteur transforme un bloc de pierre en statue. Mais en taillant la pierre,
 
 **Ce que montre ce document** : le résultat de l'abeille peut être plus parfait que celui d'un architecte maladroit. Mais l'abeille suit son instinct, toujours de la même façon. L'architecte, même mauvais, a d'abord une **idée** : son travail réalise un projet qu'il a conçu et qu'il pourrait modifier. Le travail humain est conscient et libre, et c'est pour cela qu'il peut humaniser, ou aliéner quand on prive le travailleur de ce projet.
 
+## Document : la manufacture d'épingles
+
+<figure class="document">
+<a href="/documents/philosophie/terminale/travail-1.webp"><img src="/documents/philosophie/terminale/travail-1.webp" width="960" height="737" alt="Planche gravée de l&#x27;Encyclopédie : un atelier où plusieurs ouvriers, à des postes différents, réalisent chacun une étape de la fabrication des épingles ; en dessous, des outils dessinés un par un" loading="lazy" decoding="async"></a>
+<figcaption><strong>L'atelier de l'épinglier, planche de l'Encyclopédie de Diderot et d'Alembert, 1762.</strong> Dessin de Goussier, gravure de Defehrt. <span class="credit">Goussier (dessin) et Defehrt (gravure), Encyclopédie. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Defehrt_epinglier_pl2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : dans cet atelier, personne ne fabrique une épingle entière. Chaque ouvrier a son poste : dresser et couper le fil, l'aiguiser, préparer et poser la tête. Sous la scène, l'*Encyclopédie* dessine chaque outil avec précision, comme pour expliquer un savoir-faire à tous les lecteurs.
+
+**Ce qu'il faut comprendre** : c'est précisément cet exemple qu'Adam Smith reprend en 1776 pour montrer la force de la **division du travail** : à plusieurs, en se partageant les gestes, on produit beaucoup plus. Mais l'image soulève aussi la question de la partie 3 : un ouvrier qui répète le même geste toute la journée peut-il encore se reconnaître dans ce qu'il fait ? Marx parlera d'**aliénation**.
+
 ## Exemple guidé
 
 Sujet : « Le travail est-il seulement un moyen de gagner sa vie ? »

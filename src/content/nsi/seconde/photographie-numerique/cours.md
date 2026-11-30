@@ -57,6 +57,17 @@ Le téléphone ne se contente pas d'enregistrer : des algorithmes corrigent la l
 Chaque photo contient des **métadonnées EXIF** : date, heure, modèle d'appareil, réglages, et souvent les coordonnées GPS.
 
 
+## Document : la première image numérisée
+
+<figure class="document">
+<a href="/documents/nsi/seconde/photographie-numerique-1.webp"><img src="/documents/nsi/seconde/photographie-numerique-1.webp" width="821" height="1000" alt="Image en noir et blanc très pixellisée du visage d&#x27;un bébé" loading="lazy" decoding="async"></a>
+<figcaption><strong>La première image numérisée, 1957.</strong> Scan réalisé par Russell Kirsch au National Bureau of Standards, aux États-Unis. <span class="credit">Russell A. Kirsch, National Bureau of Standards. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:NBSFirstScanImage.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : en 1957, l'ingénieur Russell Kirsch passe une photo de son fils Walden, âgé de trois mois, dans le premier scanner, relié à l'ordinateur SEAC. L'image fait 176 pixels de côté, et chaque pixel est soit noir, soit blanc. On reconnaît pourtant un visage.
+
+**Ce qu'il faut comprendre** : c'est le principe de la **mosaïque** : une image numérique est un tableau de pixels, et chaque pixel est codé par des nombres. Ici, un seul bit par pixel (noir ou blanc). Un smartphone actuel prend des photos de plusieurs millions de pixels, chacun codé sur 3 octets (rouge, vert, bleu). Plus il y a de pixels et de nuances, plus l'image est fidèle, et plus elle est lourde.
+
 ## Exemple guidé
 
 Une photo fait $4\,000 \times 3\,000$ pixels. Combien pèse-t-elle sans compression ? En JPEG, elle pèse 3 Mo : quel est le taux de compression ? Quelle taille aura-t-elle imprimée à 300 ppp ?

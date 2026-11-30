@@ -77,6 +77,17 @@ La **convention de Montego Bay** (1982) découpe les mers : eaux territoriales (
 
 Les océans sont aussi les routes de la mondialisation : environ 80 % du commerce mondial en volume passe par la mer. Les **détroits** (Ormuz, Malacca, Bab el-Mandeb) sont des points stratégiques.
 
+## Document : un pas sur la Lune
+
+<figure class="document">
+<a href="/documents/hggsp/terminale/nouveaux-espaces-de-conquete-1.webp"><img src="/documents/hggsp/terminale/nouveaux-espaces-de-conquete-1.webp" width="960" height="968" alt="Empreinte nette d&#x27;une semelle de botte dans la poussière grise de la Lune" loading="lazy" decoding="async"></a>
+<figcaption><strong>L'empreinte de la botte de Buzz Aldrin sur la Lune, 20 juillet 1969.</strong> Photo NASA prise par Buzz Aldrin lors de la mission Apollo 11. <span class="credit">NASA, photographie de Buzz Aldrin. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Apollo_11_bootprint.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : Buzz Aldrin photographie l'empreinte de sa botte pour étudier la poussière lunaire, le régolithe. Comme il n'y a ni vent ni pluie sur la Lune, cette trace est sans doute encore là aujourd'hui.
+
+**Ce qu'il faut comprendre** : cette image est devenue un symbole. Pour les États-Unis, poser un homme sur la Lune avant l'URSS est une victoire de prestige dans la **guerre froide**, après le choc de Spoutnik en 1957 et de Gagarine en 1961. Mais le traité de l'espace de 1967 interdit à tout État de s'approprier la Lune. Aujourd'hui, avec le retour vers la Lune, la Chine, l'Inde et des entreprises privées, la question de l'exploitation de ses ressources revient.
+
 ## Exemple guidé
 
 Sujet : « L'espace est-il un bien commun ou un espace de rivalité ? »

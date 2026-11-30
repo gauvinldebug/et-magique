@@ -56,6 +56,17 @@ L'asymétrique est sûr mais lent ; le symétrique est rapide. HTTPS combine les
 
 Un attaquant peut se placer entre toi et le site et t'envoyer **sa** clé publique en se faisant passer pour le site. Le certificat sert à l'empêcher : il prouve que la clé publique appartient bien au site.
 
+## Document : la machine Enigma
+
+<figure class="document">
+<a href="/documents/nsi/terminale/securiser-les-communications-1.webp"><img src="/documents/nsi/terminale/securiser-les-communications-1.webp" width="960" height="640" alt="Machine Enigma dans sa boîte en bois : un clavier, des lampes marquées de lettres et, en haut, les fenêtres des rotors" loading="lazy" decoding="async"></a>
+<figcaption><strong>Une machine Enigma, utilisée par l'armée allemande pendant la Seconde Guerre mondiale.</strong> <span class="credit">Photographie : Rama. <a href="https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en" target="_blank" rel="license noopener">CC BY-SA 2.0 fr</a>, <a href="https://commons.wikimedia.org/wiki/File:Enigma-IMG_0487-black.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : quand on tape une lettre sur le clavier, un courant traverse les trois rotors et allume une autre lettre sur le tableau lumineux. Après chaque frappe, un rotor tourne : la même lettre n'est donc pas chiffrée deux fois de la même façon. Le réglage du jour (position des rotors, câbles à l'avant) est la **clé**.
+
+**Ce qu'il faut comprendre** : Enigma fait du **chiffrement symétrique** : l'expéditeur et le destinataire doivent avoir exactement le même réglage, distribué à l'avance dans des carnets. C'est le point faible de ce type de chiffrement : il faut partager la clé secrète. Des mathématiciens polonais, puis l'équipe d'Alan Turing en Angleterre, ont réussi à casser Enigma, en profitant aussi d'erreurs des opérateurs. Le chiffrement asymétrique, inventé dans les années 1970, résout justement le problème du partage de la clé.
+
 ## Exemple guidé
 
 Un exemple de chiffrement asymétrique avec de petits nombres (le principe de RSA). La clé publique est $(n, e) = (55, 3)$, la clé privée $d = 27$.

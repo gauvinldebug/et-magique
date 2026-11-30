@@ -1,5 +1,53 @@
 [
  {
+  "src": "/documents/francais/oeuvres-bac/graffigny-lettres-d-une-peruvienne-1.webp",
+  "cible": "francais/oeuvres-bac/graffigny-lettres-d-une-peruvienne",
+  "titre": "Un quipu inca",
+  "auteur": "Leslie Leland Locke, The Ancient Quipu",
+  "date": "1923",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Ancient_Quipu_Plate_XXII.jpg",
+  "largeur": 753,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/francais/oeuvres-bac/rimbaud-cahier-de-douai-1.webp",
+  "cible": "francais/oeuvres-bac/rimbaud-cahier-de-douai",
+  "titre": "Arthur Rimbaud",
+  "auteur": "Étienne Carjat",
+  "date": "1872",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Arthur_Rimbaud_by_Carjat_-_Mus%C3%A9e_Arthur_Rimbaud.jpg",
+  "largeur": 766,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/hggsp/premiere/democratie-1.webp",
+  "cible": "hggsp/premiere/democratie",
+  "titre": "La Déclaration des droits de l'homme et du citoyen",
+  "auteur": "Jean-Jacques-François Le Barbier, musée Carnavalet",
+  "date": "vers 1789",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Jean-Jacques_Le_Barbier_-_D%C3%A9claration_des_droits_de_l%27homme_et_du_citoyen_-_P708_-_Mus%C3%A9e_Carnavalet.jpg",
+  "largeur": 789,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/hggsp/terminale/nouveaux-espaces-de-conquete-1.webp",
+  "cible": "hggsp/terminale/nouveaux-espaces-de-conquete",
+  "titre": "Une empreinte de pas sur la Lune",
+  "auteur": "NASA, photographie de Buzz Aldrin",
+  "date": "1969",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Apollo_11_bootprint.jpg",
+  "largeur": 960,
+  "hauteur": 968
+ },
+ {
   "src": "/documents/histoire/3e/construction-europeenne-1.webp",
   "cible": "histoire/3e/construction-europeenne",
   "titre": "Signature du traité de la CECA, 1951",
@@ -768,6 +816,90 @@
   "hauteur": 756
  },
  {
+  "src": "/documents/nsi/seconde/photographie-numerique-1.webp",
+  "cible": "nsi/seconde/photographie-numerique",
+  "titre": "La première image numérisée",
+  "auteur": "Russell A. Kirsch, National Bureau of Standards",
+  "date": "1957",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:NBSFirstScanImage.jpg",
+  "largeur": 821,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/nsi/terminale/modularite-et-mise-au-point-1.webp",
+  "cible": "nsi/terminale/modularite-et-mise-au-point",
+  "titre": "Le premier bug",
+  "auteur": "US Naval Surface Warfare Center, Dahlgren",
+  "date": "1947",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:First_Computer_Bug,_1947.jpg",
+  "largeur": 960,
+  "hauteur": 759
+ },
+ {
+  "src": "/documents/nsi/terminale/securiser-les-communications-1.webp",
+  "cible": "nsi/terminale/securiser-les-communications",
+  "titre": "Une machine Enigma",
+  "auteur": "Photographie : Rama",
+  "date": "2011",
+  "licence": "CC BY-SA 2.0 fr",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Enigma-IMG_0487-black.jpg",
+  "largeur": 960,
+  "hauteur": 640
+ },
+ {
+  "src": "/documents/philosophie/terminale/etat-1.webp",
+  "cible": "philosophie/terminale/etat",
+  "titre": "Le frontispice du Léviathan",
+  "auteur": "Abraham Bosse, British Library",
+  "date": "1651",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Library.jpg",
+  "largeur": 627,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/philosophie/terminale/inconscient-1.webp",
+  "cible": "philosophie/terminale/inconscient",
+  "titre": "Sigmund Freud",
+  "auteur": "Max Halberstadt",
+  "date": "vers 1921",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt_(cropped).jpg",
+  "largeur": 735,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/philosophie/terminale/travail-1.webp",
+  "cible": "philosophie/terminale/travail",
+  "titre": "La fabrication des épingles",
+  "auteur": "Goussier (dessin) et Defehrt (gravure), Encyclopédie",
+  "date": "1762",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Defehrt_epinglier_pl2.jpg",
+  "largeur": 960,
+  "hauteur": 737
+ },
+ {
+  "src": "/documents/philosophie/terminale/verite-1.webp",
+  "cible": "philosophie/terminale/verite",
+  "titre": "René Descartes",
+  "auteur": "Frans Hals, Statens Museum for Kunst, Copenhague",
+  "date": "1649",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Frans_I_Hals,_Ren%C3%A9_Descartes_1596-1650,_DEP7,_Statens_Museum_for_Kunst.jpg",
+  "largeur": 762,
+  "hauteur": 1000
+ },
+ {
   "src": "/documents/physique/3e/gravitation-et-poids-1.webp",
   "cible": "physique/3e/gravitation-et-poids",
   "titre": "Lever de Terre, Apollo 8, 1968",
@@ -1018,6 +1150,30 @@
   "source": "https://commons.wikimedia.org/wiki/File:Maquina_vapor_Watt_ETSIIM.jpg",
   "largeur": 960,
   "hauteur": 712
+ },
+ {
+  "src": "/documents/ses/terminale/crises-financieres-1.webp",
+  "cible": "ses/terminale/crises-financieres",
+  "titre": "Devant la Bourse de New York, octobre 1929",
+  "auteur": "Auteur inconnu",
+  "date": "1929",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Crowd_outside_nyse.jpg",
+  "largeur": 500,
+  "hauteur": 713
+ },
+ {
+  "src": "/documents/ses/terminale/mutations-du-travail-1.webp",
+  "cible": "ses/terminale/mutations-du-travail",
+  "titre": "La chaîne de montage Ford, 1913",
+  "auteur": "Auteur inconnu",
+  "date": "1913",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Ford_assembly_line_-_1913_(restored).jpg",
+  "largeur": 960,
+  "hauteur": 693
  },
  {
   "src": "/documents/svt/3e/evolution-des-especes-1.webp",

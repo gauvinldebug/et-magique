@@ -76,6 +76,11 @@ Si l'inconscient existe, je ne choisis pas tous mes désirs. Mais je reste respo
 >
 > <cite>Sigmund Freud, « Une difficulté de la psychanalyse », 1917</cite>
 
+<figure class="document">
+<a href="/documents/philosophie/terminale/inconscient-1.webp"><img src="/documents/philosophie/terminale/inconscient-1.webp" width="735" height="1000" alt="Photographie en noir et blanc d&#x27;un homme âgé à la barbe blanche taillée, en costume, un cigare à la main" loading="lazy" decoding="async"></a>
+<figcaption><strong>Sigmund Freud vers 1921.</strong> Photographie de Max Halberstadt, son gendre. <span class="credit">Max Halberstadt. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt_(cropped).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : Freud ne dit pas que le moi n'existe pas, ni qu'il est impuissant. Il dit qu'il n'est pas **seul maître** : d'autres forces habitent la maison. L'image est celle d'un propriétaire qui découvre des occupants dont il ignorait la présence. C'est une humiliation pour l'orgueil humain, qui se croyait transparent à lui-même.
 
 ## Exemple guidé
