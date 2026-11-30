@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le séisme est un aléa ; le risque sismique existe quand il menace une population vulnérable.</mark>
+- titre: Le vocabulaire
+  difficulte: 1
+  type: application
+  enonce: |
+    Définir : aléa, vulnérabilité, risque.
+  indice: Trois mots liés.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Aléa : phénomène qui peut survenir. Vulnérabilité : fragilité des personnes et des biens. Risque : rencontre d''un aléa et d''une société vulnérable.</mark>'
+- titre: Inégaux face aux risques
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer pourquoi un même aléa fait plus de victimes dans un pays pauvre.
+  indice: Prévention et moyens.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Les pays riches ont des normes de construction, des alertes et des secours organisés.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Les pays pauvres ont des habitations fragiles et moins de moyens pour secourir.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le niveau de développement fait varier la vulnérabilité.</mark>

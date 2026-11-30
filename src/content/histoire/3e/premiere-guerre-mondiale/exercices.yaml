@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le 11 novembre 1918 est l'armistice (arrêt des combats) ; le traité de Versailles est signé en 1919.</mark>
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : 1914, 1916, 1917, 11 novembre 1918.
+  indice: Début, Verdun, entrée des États-Unis, armistice.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>1914 : début de la guerre. 1916 : bataille de Verdun. 1917 : entrée en guerre des États-Unis et révolutions russes. 11 novembre 1918 : armistice.</mark>'
+- titre: Le génocide arménien
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Montrer que la Première Guerre mondiale est aussi marquée par des violences contre les civils.
+  indice: 1915, Empire ottoman.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: En 1915, le gouvernement ottoman organise la déportation et le massacre des Arméniens.
+  - type: calcul
+    titre: Deuxième idée
+    texte: 'Environ 1,2 million d''Arméniens sont tués : c''est un génocide.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La guerre totale frappe aussi les civils, jusqu'à l'extermination d'un peuple.</mark>

@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>L'écriture naît pour noter des quantités et des impôts ; les récits viennent plus tard.</mark>
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: |
+    Situer l'invention de l'écriture : où et quand ?
+  indice: Mésopotamie.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Vers 3300 av. J.-C., en Mésopotamie (Sumer), avec l'écriture cunéiforme.</mark>
+- titre: Le pharaon
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer les pouvoirs du pharaon en Égypte.
+  indice: Roi et dieu.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Il est considéré comme un dieu vivant, intermédiaire entre les dieux et les hommes.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Il commande l'armée, fait construire des temples et lève des impôts grâce aux scribes.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le pharaon concentre tous les pouvoirs.</mark>

@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Une métropole concentre aussi des fonctions de commandement et rayonne au-delà de sa région.</mark>
+- titre: Le vocabulaire
+  difficulte: 1
+  type: application
+  enonce: |
+    Définir : métropole, quartier d'affaires, banlieue.
+  indice: Trois mots de la ville.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Métropole : grande ville qui concentre population, activités et pouvoirs. Quartier d''affaires : quartier de bureaux. Banlieue : communes urbanisées autour du centre.</mark>'
+- titre: Se déplacer dans une métropole
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer pourquoi les déplacements sont difficiles dans une métropole.
+  indice: Distances, foule.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Les habitants vivent souvent loin de leur travail.
+  - type: calcul
+    titre: Deuxième idée
+    texte: 'Des millions de personnes se déplacent aux mêmes heures : embouteillages et transports bondés.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Les métropoles développent métro, tramway et vélo pour améliorer les mobilités.</mark>

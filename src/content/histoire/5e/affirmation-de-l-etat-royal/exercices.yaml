@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Hugues Capet contrôle un petit domaine ; ses grands vassaux sont souvent plus puissants que lui.</mark>
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : 987, 1214, 1453.
+  indice: Capétiens, Bouvines, guerre de Cent Ans.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>987 : Hugues Capet devient roi. 1214 : victoire de Philippe Auguste à Bouvines. 1453 : fin de la guerre de Cent Ans.</mark>'
+- titre: Les moyens du roi
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Montrer comment les rois capétiens renforcent leur pouvoir.
+  indice: Territoire, administration, justice.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Ils agrandissent le domaine royal par la guerre et les mariages.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Ils créent des baillis, une justice royale et des impôts réguliers.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le roi s'impose peu à peu au-dessus des seigneurs.</mark>

@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Le littoral est la zone de contact terre-mer : ports, usines, villes, espaces naturels, et aussi plages.</mark>'
+- titre: Les activités
+  difficulte: 1
+  type: application
+  enonce: |
+    Citer quatre activités présentes sur les littoraux.
+  indice: Tourisme, port…
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Tourisme balnéaire, activités portuaires, pêche, industrie.</mark>
+- titre: Un littoral touristique
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Décrire et expliquer l'aménagement d'une station balnéaire.
+  indice: Plage, immeubles.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: On y trouve des plages, des immeubles, des hôtels, une marina.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Le soleil et la mer attirent les touristes, ce qui fait vivre commerces et restaurants.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le littoral est aménagé pour le tourisme, au risque de l'abîmer.</mark>

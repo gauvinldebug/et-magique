@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>L'agriculture (irrigation) utilise environ 70 % de l'eau douce prélevée.</mark>
+- titre: Le vocabulaire
+  difficulte: 1
+  type: application
+  enonce: |
+    Définir : ressource renouvelable, développement durable.
+  indice: Deux notions.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Ressource renouvelable : qui se reconstitue à l''échelle humaine (vent, soleil). Développement durable : développement qui répond aux besoins actuels sans compromettre ceux des générations futures.</mark>'
+- titre: L'eau, une ressource inégale
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer pourquoi l'accès à l'eau est inégal dans le monde.
+  indice: Climat et développement.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Les régions arides manquent d'eau naturellement.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Les pays pauvres manquent aussi de réseaux pour la rendre potable.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le climat et le développement expliquent les inégalités d'accès à l'eau.</mark>

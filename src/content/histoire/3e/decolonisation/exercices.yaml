@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Beaucoup d'indépendances sont négociées, comme celle de l'Inde ou de l'Afrique noire française en 1960.</mark>
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : 1947, 1954, 1962.
+  indice: Inde, Algérie.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>1947 : indépendance de l''Inde. 1954 : début de la guerre d''Algérie (et fin de la guerre d''Indochine). 1962 : accords d''Évian et indépendance de l''Algérie.</mark>'
+- titre: Deux chemins vers l'indépendance
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Comparer la décolonisation de l'Inde et celle de l'Algérie.
+  indice: Négociée ou par la guerre ?
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: L'Inde obtient son indépendance du Royaume-Uni en 1947 après une lutte surtout non violente menée par Gandhi.
+  - type: calcul
+    titre: Deuxième idée
+    texte: L'Algérie l'obtient en 1962 après huit ans d'une guerre très violente contre la France.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Les indépendances ont été obtenues par la négociation ou par la guerre</mark>, avec des conséquences durables.

@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Elle garantit la liberté de conscience et de culte ; elle sépare seulement l'État des Églises.</mark>
+- titre: Les lois républicaines
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : 1881, 1882, 1884, 1905.
+  indice: Presse, école, syndicats, laïcité.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>1881 : liberté de la presse. 1881-1882 : lois Ferry sur l''école. 1884 : syndicats autorisés. 1905 : séparation des Églises et de l''État.</mark>'
+- titre: L'école de la République
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer pourquoi l'école est au cœur du projet républicain.
+  indice: Former des citoyens.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Gratuite, obligatoire et laïque, l'école apprend à lire, écrire, compter à tous les enfants.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Les instituteurs transmettent la morale civique et l'attachement à la patrie.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>L'école forme des citoyens éclairés et fidèles à la République.</mark>

@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les protestants sont chrétiens ; ils contestent seulement l'Église catholique et le pape.</mark>
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : vers 1450, 1517, 1598.
+  indice: Imprimerie, Luther, édit de Nantes.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Vers 1450 : imprimerie de Gutenberg. 1517 : Luther publie ses 95 thèses. 1598 : édit de Nantes.</mark>'
+- titre: Les guerres de Religion
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer comment la France sort des guerres de Religion.
+  indice: Massacre et édit.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: De 1562 à 1598, catholiques et protestants s'affrontent ; en 1572, la Saint-Barthélemy fait des milliers de morts.
+  - type: calcul
+    titre: Deuxième idée
+    texte: En 1598, Henri IV signe l'édit de Nantes qui accorde la liberté de culte aux protestants sous conditions.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>L'édit de Nantes impose une paix fondée sur la tolérance.</mark>

@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La Suisse est en Europe mais n'est pas membre de l'UE (elle participe cependant à Schengen).</mark>
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : 1957, 1992, 2002, 2020.
+  indice: Traités, monnaie, sortie d'un pays.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>1957 : traité de Rome (CEE). 1992 : traité de Maastricht (Union européenne). 2002 : l''euro en pièces et billets. 2020 : sortie du Royaume-Uni (Brexit).</mark>'
+- titre: Pourquoi construire l'Europe ?
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer les raisons de la construction européenne après 1945.
+  indice: Paix, économie, guerre froide.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Après deux guerres mondiales, il faut rendre la guerre impossible entre la France et l'Allemagne.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Il faut aussi reconstruire l'économie et faire face à l'URSS pendant la guerre froide.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La construction européenne naît d'un projet de paix et de prospérité partagée.</mark>

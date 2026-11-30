@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Vichy adopte le statut des Juifs dès octobre 1940, de sa propre initiative, et sa police organise la rafle du Vél d'Hiv.</mark>
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : 18 juin 1940, 10 juillet 1940, 16-17 juillet 1942, 6 juin 1944.
+  indice: Appel, pleins pouvoirs, rafle, débarquement.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>18 juin 1940 : appel du général de Gaulle. 10 juillet 1940 : pleins pouvoirs à Pétain. 16-17 juillet 1942 : rafle du Vél d''Hiv. 6 juin 1944 : débarquement en Normandie.</mark>'
+- titre: Vichy et la Shoah
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Montrer que le régime de Vichy a participé à la persécution des Juifs.
+  indice: Lois et rafles.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Dès octobre 1940, Vichy adopte le statut des Juifs qui les exclut de nombreuses professions.
+  - type: calcul
+    titre: Deuxième idée
+    texte: La police française arrête des milliers de Juifs lors de rafles, comme celle du Vél d'Hiv, avant leur déportation.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Vichy a collaboré activement à la politique d'extermination nazie.</mark>

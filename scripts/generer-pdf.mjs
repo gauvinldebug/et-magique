@@ -27,10 +27,13 @@ const page = await browser.newPage();
 // FILTRE=terminale/limites-de-suites ne régénère que les chapitres dont le chemin contient ce texte
 // (plusieurs filtres séparés par des virgules).
 const filtres = process.env.FILTRE ? process.env.FILTRE.split(',') : null;
+// QUOI=exercices ne régénère que ce type de PDF (cours, fiche, exercices, séparés par des virgules).
+const quois = process.env.QUOI ? process.env.QUOI.split(',') : null;
 for (const [m, n, c] of chapitres) {
-  if (filtres && !filtres.some((f) => `${m}/${n}/${c}`.includes(f))) continue;
+  if (filtres && !filtres.some((f) => `${m}/${n}/${c}/`.includes(f))) continue;
   await mkdir(join('public/pdf', m, n), { recursive: true });
   for (const [quoi, chemin] of [['cours', 'cours/'], ['fiche', 'fiche/'], ['exercices', 'exercices/']]) {
+    if (quois && !quois.includes(quoi)) continue;
     const url = `http://localhost:4399/${m}/${n}/${c}/${chemin}`;
     const r = await page.goto(url, { waitUntil: 'networkidle' });
     if (!r || r.status() !== 200) continue;

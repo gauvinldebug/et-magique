@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>C'est Théodose, en 392, qui en fait la seule religion autorisée.</mark>
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : vers 1000 av. J.-C., début de notre ère, 313, 392.
+  indice: David, Jésus, Constantin, Théodose.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Vers 1000 av. J.-C. : royaume de David. Début de notre ère : vie de Jésus. 313 : édit de Milan (liberté de culte). 392 : le christianisme devient religion officielle.</mark>'
+- titre: La Bible
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer ce qu'est la Bible pour les juifs et pour les chrétiens.
+  indice: Ancien et Nouveau Testament.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Pour les juifs, la Bible hébraïque raconte l'histoire du peuple hébreu et son alliance avec Dieu.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Les chrétiens l'appellent Ancien Testament et y ajoutent le Nouveau Testament, centré sur Jésus.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Les deux religions partagent une partie de leurs textes sacrés.</mark>

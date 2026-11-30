@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il garde l'égalité civile mais supprime la liberté de la presse et les élections libres.</mark>
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : 1799, 1804, 1815.
+  indice: Coup d'État, sacre, Waterloo.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>1799 : coup d''État de Bonaparte. 1804 : sacre de Napoléon Ier et Code civil. 1815 : défaite de Waterloo.</mark>'
+- titre: Héritier ou fossoyeur de la Révolution ?
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Montrer que Napoléon conserve certains acquis de la Révolution mais en supprime d'autres.
+  indice: Égalité et libertés.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Il garde l'égalité devant la loi, inscrite dans le Code civil, et la fin des privilèges.
+  - type: calcul
+    titre: Deuxième idée
+    texte: 'Mais il supprime les libertés : censure, pouvoir personnel, rétablissement de l''esclavage en 1802.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Napoléon consolide une partie de la Révolution tout en installant un régime autoritaire.</mark>

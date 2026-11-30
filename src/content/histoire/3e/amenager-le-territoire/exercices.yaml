@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La Réunion est un département et une région français, et une région ultrapériphérique de l'Union européenne.</mark>
+- titre: Les acteurs
+  difficulte: 1
+  type: application
+  enonce: |
+    Citer trois acteurs de l'aménagement du territoire et un exemple d'action pour chacun.
+  indice: État, collectivités, Union européenne.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'État (lignes à grande vitesse), la Région (lycées, transports régionaux), l'Union européenne (fonds FEDER pour les régions en difficulté).</mark>
+- titre: Un conflit d'aménagement
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer pourquoi un aménagement comme un aéroport ou une autoroute peut provoquer des oppositions.
+  indice: Pense aux différents intérêts.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Les partisans y voient des emplois et un meilleur accès au territoire.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Les opposants dénoncent la destruction de terres agricoles et d'espaces naturels, le bruit, le coût.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>L'aménagement oppose des intérêts économiques, environnementaux et locaux</mark> ; l'exemple de Notre-Dame-des-Landes, abandonné en 2018, le montre.

@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le vassal est un noble qui reçoit un fief en échange de sa fidélité et de son aide militaire.</mark>
+- titre: Le vocabulaire
+  difficulte: 1
+  type: application
+  enonce: |
+    Définir : seigneurie, corvée, banalité.
+  indice: Trois mots de la société féodale.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Seigneurie : domaine d''un seigneur. Corvée : travail gratuit dû au seigneur. Banalité : taxe pour utiliser le moulin, le four ou le pressoir du seigneur.</mark>'
+- titre: Les progrès agricoles
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Montrer que les campagnes se transforment entre le XIe et le XIIIe siècle.
+  indice: Défrichements, outils.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Les paysans défrichent les forêts et créent de nouveaux villages.
+  - type: calcul
+    titre: Deuxième idée
+    texte: La charrue, le collier d'épaule et l'assolement triennal augmentent les récoltes.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La population augmente grâce à une meilleure production.</mark>

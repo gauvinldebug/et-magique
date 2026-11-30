@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le premier empereur est Auguste, en -27.</mark>
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : 753 av. J.-C., 509 av. J.-C., 27 av. J.-C.
+  indice: Fondation, République, Empire.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>753 av. J.-C. : fondation légendaire de Rome. 509 av. J.-C. : début de la République. 27 av. J.-C. : Auguste, premier empereur.</mark>'
+- titre: La paix romaine
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer ce qu'est la paix romaine.
+  indice: Ier et IIe siècles.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Aux Ier et IIe siècles, l'Empire connaît une longue période de stabilité.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Les routes, le commerce et les villes se développent dans tout l'Empire.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La paix romaine favorise la romanisation des peuples conquis.</mark>

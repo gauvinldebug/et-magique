@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les conflits indirects (Corée, Vietnam, Afghanistan) ont fait des millions de morts.</mark>
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : 1947, 1961, 1962, 1989.
+  indice: Doctrine, mur, crise, chute.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>1947 : début de la guerre froide (doctrines Truman et Jdanov). 1961 : construction du mur de Berlin. 1962 : crise de Cuba. 1989 : chute du mur de Berlin.</mark>'
+- titre: Berlin, symbole
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Montrer que Berlin est un symbole de la guerre froide.
+  indice: Blocus et mur.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: En 1948-1949, les Soviétiques bloquent Berlin-Ouest ; les Américains la ravitaillent par un pont aérien.
+  - type: calcul
+    titre: Deuxième idée
+    texte: En 1961, la RDA construit un mur qui coupe la ville en deux jusqu'en 1989.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Berlin incarne la division de l'Europe et du monde en deux blocs.</mark>

@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>C'est l'argument des colonisateurs ; la colonisation sert d'abord leurs intérêts économiques et politiques et repose sur la domination.</mark>
+- titre: Le vocabulaire
+  difficulte: 1
+  type: application
+  enonce: |
+    Définir : colonie, métropole, indigénat.
+  indice: Trois mots de la domination coloniale.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Colonie : territoire dominé par une puissance étrangère. Métropole : le pays colonisateur. Indigénat : statut qui privait les colonisés des droits des citoyens.</mark>'
+- titre: Le partage de l'Afrique
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer ce qui se décide à la conférence de Berlin (1884-1885).
+  indice: Les puissances européennes.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Les puissances européennes fixent des règles pour se partager l'Afrique.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Les Africains ne sont pas consultés ; les frontières sont tracées sans eux.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>L'Afrique est presque entièrement colonisée vers 1914.</mark>

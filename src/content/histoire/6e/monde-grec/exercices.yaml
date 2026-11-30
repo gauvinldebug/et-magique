@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Seuls les citoyens (hommes, libres, de parents athéniens) votaient : pas les femmes, ni les esclaves, ni les métèques.</mark>'
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : VIIIe siècle av. J.-C., 776 av. J.-C., Ve siècle av. J.-C.
+  indice: Homère, Jeux, Périclès.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>VIIIe siècle av. J.-C. : récits d''Homère. 776 av. J.-C. : premiers jeux Olympiques selon la tradition. Ve siècle av. J.-C. : Athènes de Périclès.</mark>'
+- titre: La démocratie athénienne
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer comment fonctionne la démocratie à Athènes.
+  indice: Ecclésia, citoyens.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Les citoyens se réunissent à l'Ecclésia pour voter les lois et décider de la guerre.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Mais les femmes, les esclaves et les étrangers (métèques) sont exclus.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>C'est le pouvoir du peuple, mais d'une minorité.</mark>

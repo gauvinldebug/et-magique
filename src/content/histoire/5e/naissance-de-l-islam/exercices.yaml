@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Musulman désigne une religion pratiquée par des peuples très variés ; arabe désigne une langue et une culture.</mark>
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : 622, 632, 762.
+  indice: Hégire, mort du Prophète, Bagdad.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>622 : l''hégire, départ de Muhammad pour Médine. 632 : mort du Prophète. 762 : fondation de Bagdad.</mark>'
+- titre: Les piliers de l'islam
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Citer et expliquer les cinq piliers de l'islam.
+  indice: Foi, prière, aumône, jeûne, pèlerinage.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: La profession de foi, les cinq prières quotidiennes, l'aumône aux pauvres.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Le jeûne du ramadan et le pèlerinage à La Mecque au moins une fois dans sa vie si on le peut.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Ces cinq obligations organisent la vie du croyant.</mark>

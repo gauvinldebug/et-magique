@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Ce modèle concerne surtout la bourgeoisie ; la majorité des femmes travaille dans les champs, les usines ou comme domestiques.</mark>
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : 1804, 1881-1882, 1944.
+  indice: Code civil, école, vote.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>1804 : Code civil, qui soumet l''épouse à son mari. 1881-1882 : école obligatoire pour les filles comme les garçons. 1944 : droit de vote des femmes.</mark>'
+- titre: Les ouvrières
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Montrer que les ouvrières subissent une double inégalité.
+  indice: Salaire et foyer.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: À l'usine, elles sont payées environ deux fois moins que les hommes.
+  - type: calcul
+    titre: Deuxième idée
+    texte: À la maison, elles assurent seules les tâches domestiques et l'éducation des enfants.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Elles sont dominées au travail et dans la famille</mark>, ce que dénoncent les premières féministes.

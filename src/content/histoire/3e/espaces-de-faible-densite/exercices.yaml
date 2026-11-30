@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Certaines perdent des habitants, d'autres en gagnent, notamment près des villes et dans les régions touristiques.</mark>
+- titre: La diagonale
+  difficulte: 1
+  type: application
+  enonce: |
+    Localiser la « diagonale des faibles densités » en citant deux régions qu'elle traverse.
+  indice: Du nord-est au sud-ouest.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle va des Ardennes aux Landes, en passant notamment par la Champagne, la Bourgogne et le Massif central.</mark>
+- titre: Les néo-ruraux
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer pourquoi certains citadins s'installent à la campagne.
+  indice: Cadre de vie, prix, numérique.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Le cadre de vie est plus calme et le logement moins cher qu'en ville.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Le télétravail et internet permettent de garder un emploi urbain.
+  - type: conc
+    titre: Conclusion
+    texte: '<mark>Le renouveau rural reste inégal</mark> : il profite surtout aux campagnes proches des villes ou attractives.'

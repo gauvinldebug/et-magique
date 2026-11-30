@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La France est une puissance d'influence mondiale, mais son poids économique et démographique reste bien inférieur à celui des États-Unis ou de la Chine.</mark>
+- titre: La place de la France
+  difficulte: 1
+  type: application
+  enonce: |
+    Donner trois éléments qui montrent l'influence de la France dans le monde.
+  indice: Diplomatie, armée, culture.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Membre permanent du Conseil de sécurité de l'ONU, puissance nucléaire, francophonie et rayonnement culturel.</mark>
+- titre: Les régions transfrontalières
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer ce que la proximité d'une frontière apporte à une région.
+  indice: Pense aux travailleurs frontaliers.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Des milliers d'habitants traversent chaque jour la frontière pour travailler, au Luxembourg ou en Suisse par exemple.
+  - type: calcul
+    titre: Deuxième idée
+    texte: L'Union européenne finance des projets communs de part et d'autre.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La frontière devient un lieu d'échanges plus qu'une barrière.</mark>
