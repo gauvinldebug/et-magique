@@ -35,3 +35,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Baudelaire travaille la forme avec rigueur ; l'émotion devient art par le travail.</mark>
+- titre: Beau ou sublime ?
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe selon Kant : un bouquet de fleurs harmonieux ; une tempête en haute mer ; un visage aux traits réguliers ; un volcan en éruption.
+  indice: Harmonie ou démesure.
+  etapes:
+  - type: methode
+    titre: Beau
+    texte: 'Bouquet, visage : harmonie des formes.'
+  - type: methode
+    titre: Sublime
+    texte: 'Tempête, volcan : la nature dépasse l''homme et le saisit.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux exemples de beau, deux de sublime.</mark>
+- titre: Le jugement de goût
+  difficulte: 3
+  type: application
+  enonce: |
+    Pourquoi dit-on, selon Kant, « c'est beau » et non « cela me plaît » ?
+  indice: Prétention à l'universel.
+  etapes:
+  - type: methode
+    titre: Distinction
+    texte: « Cela me plaît » exprime une préférence personnelle. « C'est beau » prétend que tout le monde devrait partager ce jugement.
+  - type: methode
+    titre: Paradoxe
+    texte: Le jugement est subjectif, mais il réclame l'accord des autres.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le jugement de goût est subjectif mais prétend à l'universalité.</mark>

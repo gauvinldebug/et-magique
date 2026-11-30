@@ -35,3 +35,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Apollinaire supprime la ponctuation mais garde souvent l'alexandrin et la rime ; sa modernité dialogue avec la tradition.</mark>
+- titre: Les deux Antigone
+  difficulte: 3
+  type: application
+  enonce: |
+    Pourquoi l'Antigone d'Anouilh, jouée en 1944, a-t-elle pris un sens nouveau par rapport à celle de Sophocle ?
+  indice: Contexte de l'Occupation.
+  etapes:
+  - type: methode
+    titre: Sophocle
+    texte: Conflit entre la loi divine et la loi de la cité.
+  - type: methode
+    titre: Anouilh
+    texte: Dans Paris occupé, le refus d'Antigone face à un pouvoir autoritaire évoque la résistance.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le même mythe parle autrement selon l'époque.</mark>
+- titre: Parodie ou pastiche ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève imite le style de La Fontaine pour raconter un match de football en vers. Est-ce une parodie ou un pastiche ?
+  indice: Intention comique.
+  etapes:
+  - type: methode
+    titre: Distinction
+    texte: Le pastiche imite un style pour lui-même ; la parodie l'imite pour produire un effet comique, souvent en décalage avec le sujet.
+  - type: methode
+    titre: Application
+    texte: Le décalage entre le style de la fable et le football crée le comique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Plutôt une parodie, car le décalage vise le rire.</mark>

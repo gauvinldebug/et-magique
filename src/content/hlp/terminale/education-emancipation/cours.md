@@ -65,6 +65,16 @@ Au XVIIe siècle déjà, Molière se moque, dans *L'École des femmes* (1662), d
 
 Le XIXe siècle raconte des formations. Dans *Les Années d'apprentissage de Wilhelm Meister* (1795-1796), Goethe fonde le modèle. En France, les héros de Balzac (Rastignac dans *Le Père Goriot*, 1835) et de Flaubert (Frédéric Moreau dans *L'Éducation sentimentale*, 1869) apprennent à leurs dépens les règles du monde. L'éducation n'est pas seulement scolaire : c'est l'expérience, les échecs, les rencontres qui forment.
 
+## 5. Éduquer contre la domination : l'école et ses limites
+
+Au XIXe et au XXe siècles, l'école devient obligatoire et gratuite. Les lois **Jules Ferry** (1881-1882) rendent l'instruction primaire obligatoire, gratuite et laïque. L'idée vient de Condorcet : un citoyen ne peut être libre s'il ne sait pas lire, compter et juger par lui-même.
+
+Pourtant, l'école émancipe-t-elle vraiment tout le monde ? Les sociologues **Pierre Bourdieu** et **Jean-Claude Passeron**, dans *Les Héritiers* (1964), montrent que les enfants des milieux cultivés réussissent mieux, parce que l'école valorise une culture qu'ils ont reçue chez eux. L'école peut alors **reproduire** les inégalités au lieu de les corriger.
+
+D'autres pédagogues cherchent à rendre l'élève acteur de son apprentissage. **Célestin Freinet** fait imprimer aux enfants leur propre journal. **Paulo Freire**, au Brésil, critique dans *Pédagogie des opprimés* (1968) l'enseignement « bancaire », où le maître dépose des savoirs dans des têtes vides. Il propose une éducation par le dialogue, qui part de la vie des élèves.
+
+Ces débats prolongent la question de Kant : l'éducation doit-elle transmettre des savoirs, ou apprendre à penser par soi-même ? Les deux semblent nécessaires : on ne pense pas librement à partir de rien.
+
 ## Exemple guidé
 
 Question : « Peut-on être éduqué à la liberté ? »

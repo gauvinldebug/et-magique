@@ -69,6 +69,21 @@ Au début du XXe siècle, les ruptures s'accélèrent.
 
 Les ruptures deviennent elles-mêmes des traditions : le vers libre est enseigné, le cubisme est au musée. Et beaucoup de créateurs réécrivent. Les mythes antiques sont repris par Giraudoux (*La guerre de Troie n'aura pas lieu*, 1935) ou Anouilh (*Antigone*, 1944), qui les transposent dans les inquiétudes de leur temps. La création est un dialogue entre les époques.
 
+## 5. Réécrire : l'intertextualité
+
+Créer, c'est souvent réécrire. Les œuvres dialoguent entre elles : on parle d'**intertextualité**.
+
+Le mythe d'**Antigone** en est un exemple. Sophocle met en scène au Ve siècle av. J.-C. la jeune femme qui enterre son frère malgré l'interdiction du roi Créon. En 1944, **Anouilh** reprend l'histoire dans Paris occupé : son Antigone dit non à un pouvoir qui exige l'obéissance, et le public y lit une allusion à la Résistance. Le mythe reste le même, mais son sens change avec l'époque.
+
+Les procédés de réécriture sont variés :
+
+- la **parodie** : imiter un texte sérieux pour en rire (Scarron réécrit l'*Énéide* en burlesque) ;
+- le **pastiche** : imiter un style pour montrer qu'on le maîtrise (Proust pastiche Balzac et Flaubert) ;
+- la **transposition** : déplacer une histoire dans un autre lieu ou un autre temps ;
+- la **citation** et l'**allusion**.
+
+Même les ruptures les plus radicales dialoguent avec le passé : Duchamp ne peut provoquer qu'en s'adressant à une tradition qu'il rejette. Le poète T. S. Eliot l'a résumé : aucun artiste n'a de sens seul, il se comprend par rapport aux morts qui l'ont précédé.
+
 ## Exemple guidé
 
 Question : « Créer, est-ce rompre avec le passé ? »

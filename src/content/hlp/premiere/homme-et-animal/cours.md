@@ -67,6 +67,16 @@ Le philosophe anglais **Bentham** formule la question décisive : il ne s'agit p
 
 La biologie a montré que de nombreux animaux ont des formes d'intelligence, de communication et d'émotion. En France, depuis 2015, le Code civil reconnaît que les animaux sont des **êtres vivants doués de sensibilité**. Les débats sur l'élevage intensif, l'expérimentation et la chasse prolongent les questions de Montaigne, Descartes et Voltaire.
 
+## 6. Rousseau : la pitié, propre à l'homme et à l'animal
+
+Dans le *Discours sur l'origine de l'inégalité* (1755), **Rousseau** propose une autre façon de penser le lien entre l'homme et l'animal. Il ne fonde pas leur différence sur la raison, mais sur la **liberté** et la **perfectibilité** : l'animal suit son instinct, l'homme peut choisir et se transformer, pour le meilleur comme pour le pire.
+
+En revanche, ce qui les rapproche, c'est la **pitié**, « une répugnance naturelle à voir périr ou souffrir tout être sensible ». Rousseau en tire une conséquence morale : si l'homme ne doit pas maltraiter l'animal, ce n'est pas parce que l'animal raisonne, mais parce qu'il **sent**.
+
+Cette idée annonce la pensée de Bentham et les débats actuels sur le bien-être animal. Elle s'oppose à la tradition cartésienne, pour qui l'animal est une machine.
+
+La question reste ouverte aujourd'hui. Les sciences montrent que certains animaux utilisent des outils, transmettent des savoir-faire et reconnaissent leur reflet. La frontière entre l'homme et l'animal se déplace au fil des découvertes. Elle invite à se demander non plus seulement ce que l'animal *est*, mais ce que nous lui *devons*.
+
 ## Exemple guidé
 
 Question : « La différence entre l'homme et l'animal est-elle de nature ou de degré ? »

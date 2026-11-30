@@ -35,3 +35,38 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>L'autorité justifie l'attention, mais il faut des raisons et un consensus de la communauté scientifique.</mark>
+- titre: Les trois autorités
+  difficulte: 2
+  type: application
+  enonce: |
+    Selon Weber, quel type d'autorité exercent : un arbitre de football, un roi de droit divin, un chef de parti populaire et fascinant ?
+  indice: Traditionnelle, légale, charismatique.
+  etapes:
+  - type: methode
+    titre: Arbitre
+    texte: 'Autorité légale-rationnelle : il applique un règlement en vertu de sa fonction.'
+  - type: methode
+    titre: Roi
+    texte: Autorité traditionnelle.
+  - type: methode
+    titre: Chef fascinant
+    texte: Autorité charismatique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Légale, traditionnelle, charismatique.</mark>
+- titre: Le nombre fait-il la vérité ?
+  difficulte: 3
+  type: piege
+  enonce: |
+    « Cette vidéo a 2 millions de vues, donc ce qu'elle dit est vrai. » Analyse ce raisonnement.
+  indice: Argument ad populum.
+  etapes:
+  - type: methode
+    titre: Identification
+    texte: 'C''est un argument du nombre : la popularité est prise pour une preuve.'
+  - type: methode
+    titre: Réfutation
+    texte: Le nombre de vues mesure l'audience, pas l'exactitude. Une rumeur peut être massivement partagée et fausse.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Un sophisme : la popularité ne prouve rien.</mark>'

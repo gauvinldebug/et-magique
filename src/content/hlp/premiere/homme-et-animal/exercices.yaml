@@ -35,3 +35,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Ils représentent des types humains : la fable parle des hommes et de la société.</mark>'
+- titre: Liberté et perfectibilité
+  difficulte: 2
+  type: application
+  enonce: |
+    Selon Rousseau, qu'est-ce qui distingue l'homme de l'animal ?
+  indice: Pas la raison.
+  etapes:
+  - type: methode
+    titre: Réponse
+    texte: La liberté de choisir et la perfectibilité, capacité à se transformer et à transformer son espèce.
+  - type: methode
+    titre: Nuance
+    texte: 'Cette perfectibilité est ambivalente : elle conduit aussi aux vices.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La liberté et la perfectibilité, non la raison.</mark>
+- titre: Sentir plutôt que penser
+  difficulte: 3
+  type: application
+  enonce: |
+    En quoi la position de Rousseau sur nos devoirs envers les animaux s'oppose-t-elle à celle de Descartes ?
+  indice: Sensibilité.
+  etapes:
+  - type: methode
+    titre: Descartes
+    texte: 'L''animal-machine ne pense pas et ne souffre pas vraiment : rien ne nous oblige envers lui.'
+  - type: methode
+    titre: Rousseau
+    texte: L'animal est un être sensible ; la pitié naturelle nous interdit de le faire souffrir inutilement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rousseau fonde le devoir sur la sensibilité, pas sur la raison.</mark>

@@ -63,6 +63,18 @@ La parole d'autorité peut libérer. L'**appel du 18 juin 1940** du général de
 
 Dans une démocratie, aucune parole n'est au-dessus de la critique : la liberté d'expression, la presse et le débat public permettent de contester ceux qui parlent du haut de l'estrade.
 
+## 5. L'autorité de la parole aujourd'hui
+
+À l'ère des réseaux sociaux, la question de l'autorité se pose autrement. Chacun peut parler à des milliers de personnes, sans diplôme ni fonction. Qui faut-il croire ?
+
+Les sociologues distinguent plusieurs sources d'autorité. **Max Weber** en décrit trois : l'autorité **traditionnelle** (on obéit parce qu'il en a toujours été ainsi, comme au roi), l'autorité **légale-rationnelle** (on obéit à une règle et à une fonction, comme au juge ou au professeur), et l'autorité **charismatique** (on suit une personne pour ses qualités exceptionnelles, comme un chef de mouvement).
+
+Les réseaux favorisent l'autorité charismatique : l'influenceur est suivi pour sa personnalité, pas pour sa compétence. Le nombre d'abonnés tient lieu de preuve, ce que les Anciens appelaient déjà l'argument du **nombre** (*ad populum*), un sophisme.
+
+Face à cela, l'autorité de l'**expert** est à la fois nécessaire et contestée. Hannah Arendt rappelait que l'autorité n'est ni la force ni la persuasion : elle repose sur une reconnaissance. Une parole a de l'autorité quand on lui fait confiance sans avoir besoin d'être contraint ni convaincu à chaque fois. Cette confiance se construit, et peut se perdre.
+
+Exercer son esprit critique, c'est donc se demander à chaque fois : d'où cette personne parle-t-elle, et pourquoi devrais-je la croire ?
+
 ## Exemple guidé
 
 Question : « Doit-on croire quelqu'un parce qu'il a de l'autorité ? »

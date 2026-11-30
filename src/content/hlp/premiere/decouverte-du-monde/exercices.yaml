@@ -35,3 +35,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Montaigne critique l'ethnocentrisme mais condamne la cruauté, d'où qu'elle vienne.</mark>
+- titre: Comment peut-on être Persan ?
+  difficulte: 2
+  type: application
+  enonce: |
+    Explique ce que dénonce la question « Comment peut-on être Persan ? » à la fin de la lettre 30 des Lettres persanes.
+  indice: Ethnocentrisme.
+  etapes:
+  - type: methode
+    titre: Situation
+    texte: Les Parisiens découvrent que l'inconnu est persan et s'en étonnent.
+  - type: methode
+    titre: Dénonciation
+    texte: 'Ils ne conçoivent pas qu''on puisse être différent d''eux : c''est l''ethnocentrisme.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'incapacité à accepter l'autre comme un être normal.</mark>
+- titre: Le regard éloigné
+  difficulte: 3
+  type: application
+  enonce: |
+    Pourquoi un auteur choisit-il de faire parler un étranger pour critiquer son propre pays ?
+  indice: Distance, censure.
+  etapes:
+  - type: methode
+    titre: Effet
+    texte: Le regard naïf rend visibles des absurdités que l'habitude cache.
+  - type: methode
+    titre: Prudence
+    texte: La critique est attribuée à un personnage fictif, ce qui protège l'auteur de la censure.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour décentrer le lecteur et se protéger.</mark>

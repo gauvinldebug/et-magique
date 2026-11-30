@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Hypocritès.
   revoir: cours
+- question: '*LTI, la langue du Troisième Reich* est un ouvrage de :'
+  choix:
+  - Primo Levi
+  - Hannah Arendt
+  - George Orwell
+  - Victor Klemperer
+  bonne: 3
+  explication: Un philologue analyse la langue nazie.
+  revoir: cours

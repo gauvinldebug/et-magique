@@ -35,3 +35,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La poésie amoureuse séduit en disant une vérité (le temps passe) ; seul le séducteur intéressé trompe.</mark>
+- titre: Les doses d'arsenic
+  difficulte: 3
+  type: application
+  enonce: |
+    Explique l'image de Klemperer : les mots sont « des doses infimes d'arsenic ».
+  indice: Poison lent, répétition.
+  etapes:
+  - type: methode
+    titre: Image
+    texte: L'arsenic agit à petites doses, sans qu'on le remarque, jusqu'à empoisonner.
+  - type: methode
+    titre: Sens
+    texte: Les mots de la propagande, répétés chaque jour, modifient peu à peu la pensée de ceux qui les emploient.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La langue peut être corrompue en douceur, et la pensée avec elle.</mark>
+- titre: Analyser un slogan
+  difficulte: 2
+  type: application
+  enonce: |
+    Analyse les procédés d'un slogan publicitaire du type : « Le goût de la liberté. »
+  indice: Émotion, valeur.
+  etapes:
+  - type: methode
+    titre: Procédé
+    texte: Le produit est associé à une valeur abstraite et positive, sans aucune information sur sa qualité.
+  - type: methode
+    titre: Effet
+    texte: Le consommateur achète une émotion plutôt qu'un objet.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Séduction par association de valeurs, sans argument.</mark>

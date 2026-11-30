@@ -61,6 +61,18 @@ La sensibilité est une **caisse de résonance**. Les événements du monde (un 
 
 Pour les romantiques, la sensibilité n'est pas une faiblesse : elle donne accès à des vérités que la raison seule ne saisit pas. Le poète perçoit les **correspondances** entre les choses (Baudelaire) et l'unité de la nature. Plus tard, **Proust**, dans *Du côté de chez Swann* (1913), montre comment une sensation, le goût d'une madeleine trempée dans du thé, fait resurgir tout un pan du passé : la **mémoire involontaire**. La sensation devient une voie d'accès à soi et au temps perdu.
 
+## 5. Sensibilité et art : l'émotion esthétique
+
+La sensibilité ne se limite pas aux sentiments intimes : elle est aussi au cœur de l'expérience de l'art.
+
+Au XVIIIe siècle, **Diderot**, dans ses *Salons*, commente les tableaux exposés à Paris. Il ne se contente pas de juger la technique : il décrit ce qu'il ressent, entre dans le tableau, imagine la scène. Il fonde ainsi la critique d'art moderne, qui part de l'émotion du spectateur.
+
+**Kant**, dans la *Critique de la faculté de juger* (1790), distingue le **beau**, qui plaît par l'harmonie des formes, et le **sublime**, qui saisit l'esprit face à ce qui le dépasse : l'océan déchaîné, la montagne, l'orage. Les peintres romantiques, comme **Caspar David Friedrich** avec son *Voyageur contemplant une mer de nuages* (1818), représentent cette expérience du sublime.
+
+Au XXe siècle, la musique, le cinéma ou la peinture abstraite cherchent à toucher directement la sensibilité, sans passer par un récit. **Kandinsky** compare les couleurs à des sons et veut que la peinture agisse sur l'âme comme la musique.
+
+L'émotion esthétique pose une question philosophique : est-elle purement personnelle, ou peut-on la partager et en discuter ? Kant répond que le jugement de goût, bien que subjectif, prétend à l'universalité : quand je dis « c'est beau », j'attends que les autres soient d'accord.
+
 ## Exemple guidé
 
 Question : « La sensibilité est-elle une faiblesse ? »
