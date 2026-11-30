@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il faut d'abord multiplier les croquis rapides, et soigner plus tard la piste retenue.</mark>
+- titre: Le croquis d'usage
+  difficulte: 2
+  type: methode
+  enonce: |
+    Tu dois montrer comment on utilise un ouvre-bocal. Que doit montrer ton croquis ?
+  indice: Un objet ne se comprend pas sans la main qui l'utilise.
+  etapes:
+  - type: methode
+    titre: Contenu
+    texte: La main et le geste (tourner, serrer), la position du bocal, une flèche de mouvement, deux ou trois annotations courtes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le croquis d'usage met en scène le corps et le geste</mark>, pas seulement l'objet seul.

@@ -71,3 +71,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Elle vient de Sullivan, avant la création du Bauhaus.</mark>
+- titre: Arts & Crafts
+  difficulte: 3
+  type: bac
+  enonce: |
+    Au milieu du XIXe siècle, William Morris lance en Angleterre le mouvement Arts & Crafts. Pourquoi, et que propose-t-il ?
+  indice: Pense à la qualité des objets industriels de l'époque.
+  etapes:
+  - type: methode
+    titre: Le constat
+    texte: Les objets produits en masse imitent mal les styles anciens et sont de qualité médiocre ; le travail ouvrier est déshumanisé.
+  - type: methode
+    titre: La proposition
+    texte: Revenir à l'artisanat, au travail bien fait, à des motifs inspirés de la nature, unir l'art et la vie quotidienne.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Arts & Crafts réagit contre l'industrie ; sa limite est le prix élevé de ses objets.</mark> Le Bauhaus reprendra l'idée d'unir art et artisanat, mais en acceptant la machine.

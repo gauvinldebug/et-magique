@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>C''est le contraste simultané : les gris sont identiques.</mark>'
+- titre: Les couleurs complémentaires
+  difficulte: 2
+  type: application
+  enonce: |
+    Sur le cercle chromatique des peintres, donner la complémentaire du rouge, du bleu et du jaune. Quel effet produit leur juxtaposition ?
+  indice: La complémentaire est en face sur le cercle.
+  etapes:
+  - type: methode
+    titre: Couples
+    texte: Rouge et vert ; bleu et orange ; jaune et violet.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Juxtaposées, deux complémentaires se renforcent : contraste maximal, effet vibrant.</mark> On s''en sert pour attirer l''œil sur un signal ou un détail.'

@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les métiers d'art transmettent et restaurent, mais créent aussi.</mark>
+- titre: Les trois armures
+  difficulte: 2
+  type: application
+  enonce: |
+    Associer chaque étoffe à son armure (toile, sergé, satin) : a) un jean ; b) un drap en percale ; c) une doublure brillante.
+  indice: Le sergé dessine des diagonales ; le satin est lisse et brillant.
+  etapes:
+  - type: methode
+    titre: Associations
+    texte: a) sergé (diagonales visibles du denim) ; b) toile (croisement le plus simple) ; c) satin.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Jean : sergé ; percale : toile ; doublure : satin.</mark> L''armure change l''aspect, la solidité et le tombé du tissu.'

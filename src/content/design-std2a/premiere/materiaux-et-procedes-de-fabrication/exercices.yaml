@@ -65,3 +65,22 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il faudrait un assemblage démontable (vis, emboîtement) pour qu'il soit vraiment recyclable.</mark>
+- titre: Un banc pour l'extérieur
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pour un banc public, comparer trois matériaux : le chêne, l'acier galvanisé et le polypropylène. Lequel choisir ?
+  indice: Pense aux intempéries, au vandalisme, au confort et à la fin de vie.
+  etapes:
+  - type: methode
+    titre: Chêne
+    texte: Chaleureux et agréable au toucher, durable s'il est traité, mais il demande de l'entretien.
+  - type: methode
+    titre: Acier galvanisé
+    texte: Très résistant à la corrosion et au vandalisme, mais froid en hiver et chaud en été.
+  - type: methode
+    titre: Polypropylène
+    texte: Léger, coloré, peu cher, mais il vieillit au soleil et paraît moins durable.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le choix dépend du lieu et de l''usage</mark> : une structure en acier avec une assise en bois associe solidité et confort.'

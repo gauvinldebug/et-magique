@@ -62,3 +62,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le cahier des charges doit exprimer des besoins et des contraintes, pas une forme.</mark>
+- titre: Tester un prototype
+  difficulte: 3
+  type: methode
+  enonce: |
+    Ton prototype de lampe de chevet en carton est prêt. Comment organiser un test avec des usagers ?
+  indice: Observer avant de demander.
+  etapes:
+  - type: methode
+    titre: Organisation
+    texte: Faire manipuler la lampe par trois ou quatre personnes, observer sans expliquer, noter les hésitations, puis poser quelques questions.
+  - type: methode
+    titre: Exploitation
+    texte: Relever les problèmes (interrupteur difficile à trouver, lumière éblouissante) et modifier le projet.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le test fait revenir le projet vers l''usager</mark> : il sert à corriger, pas à confirmer.'

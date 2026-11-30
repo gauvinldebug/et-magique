@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il faut retrouver la source primaire, identifier l'objet et créditer l'image.</mark>
+- titre: Légender une référence
+  difficulte: 2
+  type: methode
+  enonce: |
+    Tu colles dans ton carnet la photo d'une chaise trouvée sur un site de musée. Quelles informations doit contenir la légende ?
+  indice: Qui, quoi, quand, où, et d'où vient l'image.
+  etapes:
+  - type: methode
+    titre: Contenu
+    texte: Créateur, titre ou nom de l'objet, date, matériaux, éditeur ou lieu de conservation, source de l'image et date de consultation.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une référence sans légende ne sert à rien</mark> : la légende permet de la citer, de la retrouver et de la situer dans son époque.'

@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Remplacer le jugement par une analyse argumentée de la composition et de son effet.</mark>
+- titre: Replacer dans son contexte
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi faut-il toujours relever la date et le contexte de production d'un objet avant de l'analyser ?
+  indice: Un objet répond aux techniques et aux besoins de son temps.
+  etapes:
+  - type: methode
+    titre: Raisons
+    texte: Les matériaux et les procédés disponibles, les besoins et les goûts de l'époque, les courants artistiques expliquent beaucoup de choix.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le contexte évite les contresens</mark> : un objet « ancien » a pu être très innovant à sa création.'
