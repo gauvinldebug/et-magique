@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: A-t-on fait ce qui était prévu ?
   revoir: cours
+- question: Un objectif général…
+  choix:
+  - indique la finalité du projet
+  - est une action précise
+  - est un budget
+  - est un indicateur chiffré
+  bonne: 0
+  explication: Il se décline en objectifs spécifiques.
+  revoir: cours
+- question: Un partenaire d'un projet est…
+  choix:
+  - un usager uniquement
+  - un concurrent
+  - un financeur obligatoire
+  - un acteur qui apporte des ressources ou des compétences
+  bonne: 3
+  explication: Association, collectivité, professionnels.
+  revoir: cours

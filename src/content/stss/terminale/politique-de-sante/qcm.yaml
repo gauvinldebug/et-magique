@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Loi de 2002.
   revoir: cours
+- question: La Haute Autorité de santé…
+  choix:
+  - vote les lois
+  - gère les hôpitaux directement
+  - évalue les médicaments et les pratiques de soins
+  - rembourse les soins
+  bonne: 2
+  explication: Autorité indépendante.
+  revoir: cours
+- question: Santé publique France assure…
+  choix:
+  - la fabrication de vaccins
+  - la surveillance épidémiologique et la prévention
+  - le remboursement des soins
+  - la formation des médecins
+  bonne: 1
+  explication: Agence nationale.
+  revoir: cours

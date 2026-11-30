@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Fréquent, grave, coûteux et évitable : c''est une priorité de santé publique.</mark>'
+- titre: Santé perçue
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce que la santé perçue et pourquoi l'étudier en plus des données médicales ?
+  indice: Le point de vue de la personne.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>C'est l'état de santé tel que la personne le juge elle-même ; elle reflète le bien-être ressenti et prédit souvent le recours aux soins.</mark>
+- titre: Approche globale
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une personne diabétique a des résultats biologiques stables, mais vit seule et ne sort plus de chez elle. Est-elle en bonne santé selon l'OMS ?
+  indice: Trois dimensions.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non pleinement : son état physique est contrôlé, mais son bien-être mental et social est atteint ; la définition de l''OMS est globale.</mark>'
+- titre: Approche communautaire
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne un exemple d'approche communautaire en santé.
+  indice: Les habitants participent.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Des habitants d'un quartier construisent avec des soignants une action de dépistage et d'information adaptée à leur langue et à leurs habitudes.</mark>

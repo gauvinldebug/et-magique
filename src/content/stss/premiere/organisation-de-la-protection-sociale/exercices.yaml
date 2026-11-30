@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Complémentaire ; subsidiaire ; supplémentaire.</mark>
+- titre: Branches de la Sécurité sociale
+  difficulte: 2
+  type: application
+  enonce: |
+    Associe chaque risque à sa branche : maladie d'un salarié, naissance d'un enfant, départ à la retraite, accident sur un chantier.
+  indice: Maladie, famille, vieillesse, AT-MP.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Maladie : branche maladie. Naissance : famille. Retraite : vieillesse. Accident : accidents du travail et maladies professionnelles.</mark>'
+- titre: Financement
+  difficulte: 2
+  type: application
+  enonce: |
+    Cite trois sources de financement de la protection sociale.
+  indice: Cotisations, impôts.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les cotisations sociales, la CSG et les impôts et taxes affectés (et les contributions de l'État).</mark>
+- titre: Protection complémentaire
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi les mutuelles et assurances complémentaires sont-elles importantes en France ?
+  indice: Reste à charge.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La Sécurité sociale ne rembourse pas tout : les complémentaires couvrent une partie du ticket modérateur et des dépassements, ce qui limite le renoncement aux soins.</mark>'

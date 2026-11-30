@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Elle est soignée via la PASS, puis ses droits sont ouverts pour qu'elle accède durablement aux soins.</mark>
+- titre: Parcours de soins
+  difficulte: 2
+  type: application
+  enonce: |
+    Explique le parcours de soins coordonnés et l'intérêt pour le patient.
+  indice: Médecin traitant.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le patient consulte d'abord son médecin traitant, qui l'oriente vers un spécialiste si besoin ; il est mieux remboursé et son suivi est coordonné.</mark>
+- titre: Déserts médicaux
+  difficulte: 3
+  type: bac
+  enonce: |
+    Propose trois réponses aux déserts médicaux.
+  indice: Installation, organisation, numérique.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Maisons de santé pluriprofessionnelles, aides à l'installation des médecins, téléconsultation.</mark>
+- titre: Hôpital public ou clinique
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne une différence entre un hôpital public et une clinique privée à but lucratif.
+  indice: Statut, missions.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'hôpital public assure des missions de service public (urgences 24 h/24, accueil de tous) ; la clinique privée lucrative appartient à des actionnaires et peut pratiquer des dépassements d'honoraires.</mark>

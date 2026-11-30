@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Information non fiable en l''état : on ne la retient pas sans confirmation par une source reconnue.</mark>'
+- titre: Opérateurs booléens
+  difficulte: 2
+  type: application
+  enonce: |
+    Écris une requête pour trouver des documents sur le sommeil des adolescents, en excluant les nourrissons.
+  indice: ET, OU, SAUF.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>sommeil ET (adolescent OU lycéen) SAUF nourrisson.</mark>
+- titre: Citer une source
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi faut-il toujours noter l'auteur, la date et l'origine d'un document ?
+  indice: Vérifier et respecter.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour vérifier la fiabilité et l'actualité de l'information, permettre au lecteur de la retrouver et respecter le droit d'auteur.</mark>
+- titre: Source institutionnelle
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pour une étude sur le renoncement aux soins, classe ces sources de la plus à la moins fiable : un rapport de la DREES, un forum de discussion, un article de presse nationale citant l'INSEE.
+  indice: Producteur de l'information.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rapport DREES, puis article citant l'INSEE (source secondaire), enfin le forum (avis non vérifiés).</mark>

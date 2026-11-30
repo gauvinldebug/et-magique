@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Qui parle ?
   revoir: cours
+- question: L'INSEE produit…
+  choix:
+  - des statistiques publiques
+  - des médicaments
+  - des lois
+  - des diplômes
+  bonne: 0
+  explication: Institut national de la statistique.
+  revoir: cours
+- question: L'opérateur ET dans une requête…
+  choix:
+  - augmente le nombre de résultats
+  - exclut un mot
+  - n'a aucun effet
+  - réduit le nombre de résultats
+  bonne: 3
+  explication: Tous les mots doivent être présents.
+  revoir: cours

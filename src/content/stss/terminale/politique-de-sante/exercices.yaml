@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>La démocratie sanitaire donne aux usagers une voix à tous les échelons, de l'établissement à la région et à l'État.</mark>
+- titre: Acteurs nationaux
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne le rôle du ministère de la santé, de Santé publique France et de la Haute Autorité de santé.
+  indice: Décider, surveiller, évaluer.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Ministère : définit la politique. Santé publique France : surveillance et prévention. HAS : évalue les soins, médicaments et pratiques.</mark>'
+- titre: Plan national
+  difficulte: 3
+  type: bac
+  enonce: |
+    Un plan national vise à réduire le tabagisme. Donne trois types de mesures possibles.
+  indice: Prix, interdiction, aide.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Hausse du prix du tabac, interdiction de fumer dans les lieux publics, remboursement des substituts nicotiniques (et campagnes comme le Mois sans tabac).</mark>
+- titre: ONDAM
+  difficulte: 2
+  type: application
+  enonce: |
+    Qui vote l'ONDAM et à quoi sert-il ?
+  indice: Loi de financement de la Sécurité sociale.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le Parlement, chaque année ; il fixe un objectif de dépenses d'assurance maladie pour maîtriser leur évolution.</mark>

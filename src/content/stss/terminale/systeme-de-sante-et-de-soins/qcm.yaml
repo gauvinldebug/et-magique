@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Permanences d'accès aux soins de santé.
   revoir: cours
+- question: Les soins de premier recours sont assurés surtout par…
+  choix:
+  - les laboratoires
+  - les ARS
+  - les médecins généralistes
+  - les CHU uniquement
+  bonne: 2
+  explication: Proximité.
+  revoir: cours
+- question: La télémédecine permet…
+  choix:
+  - la suppression du médecin traitant
+  - des actes médicaux à distance
+  - la vente de médicaments en magasin
+  - la fermeture des hôpitaux
+  bonne: 1
+  explication: Téléconsultation, télésurveillance.
+  revoir: cours

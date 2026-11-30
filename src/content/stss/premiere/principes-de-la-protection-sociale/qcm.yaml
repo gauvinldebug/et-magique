@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Rapport de 1942.
   revoir: cours
+- question: La logique d'assurance repose sur…
+  choix:
+  - la charité
+  - le hasard
+  - le versement préalable de cotisations
+  - le besoin seul
+  bonne: 2
+  explication: Prestations contributives.
+  revoir: cours
+- question: L'ordonnance créant la Sécurité sociale a été signée en…
+  choix:
+  - '2002'
+  - '1945'
+  - '1958'
+  - '1981'
+  bonne: 1
+  explication: 4 octobre 1945.
+  revoir: cours

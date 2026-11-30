@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Ampleur, désorganisation et retentissement politique en font une crise, à l'origine du plan canicule.</mark>
+- titre: Déterminant ou facteur de protection
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe en facteur de risque ou de protection : tabagisme, activité physique régulière, isolement social, alimentation variée, chômage.
+  indice: Augmente ou réduit le risque.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Facteurs de risque : tabagisme, isolement social, chômage. Facteurs de protection : activité physique, alimentation variée.</mark>'
+- titre: Critères d'un problème de santé publique
+  difficulte: 3
+  type: bac
+  enonce: |
+    L'obésité est considérée comme un problème de santé publique. Justifie avec trois critères.
+  indice: Fréquence, gravité, coût, évitabilité.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle est fréquente (environ 17 % des adultes en France), grave (diabète, maladies cardiovasculaires), coûteuse pour la collectivité et en partie évitable par la prévention.</mark>
+- titre: Mortalité prématurée
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce que la mortalité prématurée et pourquoi l'étudie-t-on ?
+  indice: Avant 65 ans.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ce sont les décès avant 65 ans ; une part importante est évitable (tabac, alcool, accidents), d'où son intérêt pour orienter la prévention.</mark>

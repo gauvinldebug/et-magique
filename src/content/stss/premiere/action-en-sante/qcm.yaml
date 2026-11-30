@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Agences régionales de santé.
   revoir: cours
+- question: La prévention primaire vise à…
+  choix:
+  - éviter l'apparition de la maladie
+  - dépister la maladie tôt
+  - limiter les séquelles
+  - soigner les complications
+  bonne: 0
+  explication: Vaccination, hygiène.
+  revoir: cours
+- question: Le dépistage relève de la prévention…
+  choix:
+  - primaire
+  - tertiaire
+  - quaternaire
+  - secondaire
+  bonne: 3
+  explication: Détecter tôt pour mieux soigner.
+  revoir: cours

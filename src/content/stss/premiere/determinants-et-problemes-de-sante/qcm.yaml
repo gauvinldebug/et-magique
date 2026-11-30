@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Elle objective le problème.
   revoir: cours
+- question: Un déterminant de santé est…
+  choix:
+  - un médicament
+  - un professionnel de santé
+  - un facteur qui influence l'état de santé
+  - une maladie
+  bonne: 2
+  explication: Biologique, comportemental, social, environnemental.
+  revoir: cours
+- question: Une maladie chronique…
+  choix:
+  - touche seulement les enfants
+  - dure longtemps et évolue lentement
+  - guérit en quelques jours
+  - est toujours infectieuse
+  bonne: 1
+  explication: Diabète, asthme…
+  revoir: cours

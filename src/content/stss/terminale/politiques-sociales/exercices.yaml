@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>On est passé d'une logique d'assistance à une logique de droits et de participation.</mark>
+- titre: Politique du logement
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne deux exemples de mesures de la politique du logement.
+  indice: Aides, construction, droits.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les aides personnelles au logement (APL) et l'obligation de 25 % de logements sociaux dans certaines communes (loi SRU).</mark>
+- titre: Politique du handicap
+  difficulte: 3
+  type: bac
+  enonce: |
+    Présente deux apports de la loi du 11 février 2005.
+  indice: Compensation, accessibilité.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le droit à compensation du handicap (prestation de compensation) et l'obligation d'accessibilité ; elle crée aussi les MDPH.</mark>
+- titre: Évaluer une politique
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi évalue-t-on une politique sociale ?
+  indice: Efficacité, efficience.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour savoir si elle atteint ses objectifs, à quel coût, et l'ajuster ; c'est aussi rendre des comptes aux citoyens.</mark>

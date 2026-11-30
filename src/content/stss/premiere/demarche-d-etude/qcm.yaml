@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Contrôlé par la CNIL.
   revoir: cours
+- question: Une question fermée…
+  choix:
+  - propose des réponses à choisir
+  - laisse la personne répondre librement
+  - est interdite dans un questionnaire
+  - est toujours orientée
+  bonne: 0
+  explication: Facile à traiter statistiquement.
+  revoir: cours
+- question: Un échantillon représentatif…
+  choix:
+  - comprend toute la population
+  - est choisi au hasard sans règle
+  - ne compte que des volontaires
+  - reproduit les caractéristiques de la population étudiée
+  bonne: 3
+  explication: Par quotas ou tirage aléatoire.
+  revoir: cours

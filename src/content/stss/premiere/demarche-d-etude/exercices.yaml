@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Interroger 90 demi-pensionnaires et 60 externes pour respecter la structure du collège.</mark>
+- titre: Questionnaire ou entretien
+  difficulte: 2
+  type: application
+  enonce: |
+    On veut connaître la proportion de lycéens qui dorment moins de 7 h. Choisis une méthode et justifie.
+  indice: Mesurer une fréquence.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Un questionnaire (méthode quantitative) auprès d''un échantillon représentatif : il permet de chiffrer la proportion.</mark>'
+- titre: Rédiger une question
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi la question « Ne pensez-vous pas que le tabac est dangereux ? » est-elle mal formulée ? Propose une correction.
+  indice: Question orientée.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Elle induit la réponse. Correction : « Selon vous, le tabac présente-t-il un risque pour la santé ? Pas du tout / un peu / beaucoup ».</mark>'
+- titre: Biais d'échantillon
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une enquête sur l'accès aux soins est réalisée uniquement par Internet. Quel biais peut-elle introduire ?
+  indice: Qui n'est pas en ligne ?
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Elle exclut les personnes sans accès au numérique (souvent âgées ou précaires), qui sont justement celles qui ont le plus de difficultés d''accès aux soins : les résultats seront trop optimistes.</mark>'

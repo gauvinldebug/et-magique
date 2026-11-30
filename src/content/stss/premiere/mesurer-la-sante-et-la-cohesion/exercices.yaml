@@ -35,3 +35,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Les traitements allongent la survie : plus de malades présents, sans plus de nouveaux cas.</mark>'
+- titre: Taux de mortalité
+  difficulte: 2
+  type: application
+  enonce: |
+    Une région compte 2 millions d'habitants et 18 000 décès dans l'année. Calcule le taux brut de mortalité pour 1 000 habitants.
+  indice: Décès / population × 1 000.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 18 000 / 2 000 000 × 1 000 = 9.
+  - type: conc
+    titre: Réponse
+    texte: <mark>9 ‰.</mark>
+- titre: Espérance de vie sans incapacité
+  difficulte: 3
+  type: bac
+  enonce: |
+    L'espérance de vie à la naissance des femmes est de 85 ans, leur espérance de vie sans incapacité de 65 ans. Que signifie l'écart ?
+  indice: Années vécues avec limitation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>En moyenne, environ 20 ans sont vécus avec des incapacités : vivre longtemps ne signifie pas vivre longtemps en bonne santé.</mark>'
