@@ -5,6 +5,7 @@
 import Base from '../layouts/Base.astro';
 import Recherche from '../components/Recherche.astro';
 import DerniereVideo from '../components/DerniereVideo.astro';
+import Reprendre from '../components/Reprendre.astro';
 import Histoire from '../components/Histoire.astro';
 import Reseaux from '../components/Reseaux.astro';
 import DosPoster from '../components/DosPoster.astro';
@@ -33,6 +34,7 @@ const abonnement = principale.youtube ? `${principale.youtube}?sub_confirmation=
 const qr = abonnement ? await QRCode.toString(abonnement, { type: 'svg', margin: 1, errorCorrectionLevel: 'M', color: { dark: '#000000', light: '#FFFFFF' } }) : '';
 ---
 <Base titre={`${SITE.nom} : les cours de la 6e à la terminale, enfin clairs`} description={`${SITE.nom} : vidéos, cours, exercices corrigés et QCM gratuits, de la 6e à la terminale et pour le bac. Sans compte, sans publicité.`} actif="accueil">
+  <Reprendre haut />
   <header class="ah ah-accueil" data-scroll>
     <svg class="ah-formes" viewBox="0 0 800 760" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
       <circle class="f-rond" cx="540" cy="250" r="330" fill="#F2E94E" />

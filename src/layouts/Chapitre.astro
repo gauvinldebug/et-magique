@@ -105,6 +105,7 @@ const ld = { '@context': 'https://schema.org', '@graph': graphe };
         ) : (
           <a class="btn grand c-go" href={`/${matiere.slug}/${niveau.slug}/`}>Tous les chapitres de {niveau.nom} <span aria-hidden="true">→</span></a>
         )}
+        <span hidden data-prog data-m={matiere.slug} data-n={niveau.slug} data-ch={chapitre.slug} data-mn={matiere.nom} data-nn={niveau.court ?? niveau.nom} data-t={chapitre.data.court ?? chapitre.data.titre} data-o={onglets[i].titre}></span>
         <div class="fini" hidden data-fini={`${matiere.slug}/${niveau.slug}`} data-ch={chapitre.slug}>
           <button type="button" class="fini-case" aria-pressed="false"><i aria-hidden="true"></i><span>J'ai terminé ce chapitre</span></button>
         </div>
@@ -119,6 +120,19 @@ const ld = { '@context': 'https://schema.org', '@graph': graphe };
   </div>
 </Base>
 <script>
+  import { noterVisite, marquerLu } from '../scripts/progression';
+  // Suivi de progression (sur cet appareil seulement) : le chapitre ouvert, puis « lu »
+  // quand l'élève arrive en bas de la page après un moment, ou reste 90 secondes dessus.
+  const prog = document.querySelector<HTMLElement>('[data-prog]');
+  if (prog) {
+    const d = prog.dataset as Record<string, string>;
+    noterVisite({ m: d.m, n: d.n, ch: d.ch, mn: d.mn, nn: d.nn, t: d.t, o: d.o, u: location.pathname });
+    let vu = 0, bas = false, fait = false;
+    const lu = () => { if (fait) return; fait = true; if (marquerLu(d.m, d.n, d.ch)) (window as any).umami?.track('chapitre-lu', { matiere: d.m, classe: d.n }); };
+    const tic = setInterval(() => { if (document.visibilityState !== 'visible') return; vu += 5; if (vu >= 90 || (bas && vu >= 20)) { lu(); clearInterval(tic); } }, 5000);
+    const fin = document.querySelector('.c-suite');
+    if (fin) new IntersectionObserver((es, o) => { if (es.some((x) => x.isIntersecting)) { bas = true; o.disconnect(); } }).observe(fin);
+  }
   // Téléphone : l'onglet ouvert reste visible dans la rangée qui défile.
   const actif = document.querySelector<HTMLElement>('.c-onglets [aria-current="page"]');
   const rangee = actif?.parentElement;

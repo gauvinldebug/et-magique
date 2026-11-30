@@ -29,6 +29,7 @@ const COURBES: Record<string, string> = {
   physique: 'M480 300 Q 560 140 640 300 T 800 300 T 960 300',
 };
 const courbe = COURBES[m.slug] ?? 'M420 470 Q 760 -160 1240 380';
+import Reprendre from './Reprendre.astro';
 ---
 <section class="mv-hero" data-scroll style={`--fond:${a.fond};--txt:${a.txt}`}>
   <svg class="mv-deco" viewBox="0 0 1200 420" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
@@ -56,6 +57,8 @@ const courbe = COURBES[m.slug] ?? 'M420 470 Q 760 -160 1240 380';
     })}
   </div>
 </nav>
+
+<Reprendre matiere={m.slug} />
 
 <div class="wrap mv-corps" data-mv data-matiere={m.slug} data-fixe={niveau}>
   <div class="mv-listes">
@@ -123,6 +126,8 @@ const courbe = COURBES[m.slug] ?? 'M420 470 Q 760 -160 1240 380';
 
 <script>
   import { lire } from '../scripts/profil';
+  import { lire as lireProg, estLu, derniereClasse } from '../scripts/progression';
+  const prog = lireProg();
   const racine = document.querySelector<HTMLElement>('[data-mv]');
   if (racine) {
     const m = racine.dataset.matiere!;
@@ -130,13 +135,18 @@ const courbe = COURBES[m.slug] ?? 'M420 470 Q 760 -160 1240 380';
     racine.querySelectorAll<HTMLElement>('[data-faits]').forEach((ol) => {
       let faits: string[] = [];
       try { faits = JSON.parse(localStorage.getItem('faits:' + ol.dataset.faits) || '[]'); } catch { /* rien */ }
-      ol.querySelectorAll<HTMLElement>('li[data-c]').forEach((li) => li.classList.toggle('fait', faits.includes(li.dataset.c!)));
+      const [mm, nn] = ol.dataset.faits!.split('/');
+      ol.querySelectorAll<HTMLElement>('li[data-c]').forEach((li) => {
+        li.classList.toggle('fait', faits.includes(li.dataset.c!));
+        li.classList.toggle('lu', !li.classList.contains('fait') && estLu(mm, nn, li.dataset.c!, prog));
+      });
       const total = ol.querySelectorAll('li[data-c]').length;
       const n = ol.querySelectorAll('li.fait').length;
       const barre = racine.querySelector<HTMLElement>(`[data-mv-barre="${ol.dataset.faits}"]`);
       if (barre) barre.style.width = total ? `${(100 * n) / total}%` : '0';
       const compte = racine.querySelector<HTMLElement>(`[data-mv-compte="${ol.dataset.faits}"]`);
-      if (compte && n) compte.textContent = `${n} / ${total} faits`;
+      const l = ol.querySelectorAll('li.lu').length;
+      if (compte && (n || l)) compte.textContent = [l && `${l} lu${l > 1 ? 's' : ''}`, n && `${n} terminé${n > 1 ? 's' : ''}`].filter(Boolean).join(' · ') + ` sur ${total}`;
     });
     // Sur la page de la matière : ouvrir la classe du profil si elle a des chapitres.
     if (!racine.dataset.fixe) {
@@ -152,7 +162,9 @@ const courbe = COURBES[m.slug] ?? 'M420 470 Q 760 -160 1240 380';
       };
       const p = lire();
       const ouvert = listes.find((l) => !l.hidden)?.dataset.liste;
-      if (!(p && ouvrir(p.classe)) && ouvert) ouvrir(ouvert);
+      // Sinon la dernière classe ouverte dans cette matière sur cet appareil.
+      const recente = derniereClasse(m, prog);
+      if (!(p && ouvrir(p.classe)) && !(recente && ouvrir(recente)) && ouvert) ouvrir(ouvert);
     }
     // La classe ouverte reste visible dans la rangée des classes (téléphone).
     const actif = document.querySelector<HTMLElement>('[data-mv-chips] [aria-current], [data-mv-chips] [data-ouvert]');
