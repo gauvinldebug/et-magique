@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Apport en compte courant d'associé ou augmentation de capital souscrite par l'associé, plutôt qu'un nouvel emprunt.</mark>
+- titre: Annuités constantes
+  difficulte: 3
+  type: application
+  enonce: |
+    Emprunt de 30 000 € à 4 % sur 3 ans, annuités constantes de 10 810,46 €. Calcule les intérêts et l'amortissement de la première année.
+  indice: Intérêts = capital restant × taux.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Intérêts : 30 000 × 0,04 = 1 200 €. Amortissement : 10 810,46 − 1 200 = 9 610,46 €.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>1 200 € d'intérêts, 9 610,46 € de capital remboursé.</mark>
+- titre: Crédit-bail
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne un avantage et un inconvénient du crédit-bail pour financer un camion.
+  indice: Location avec option d'achat.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Avantage : pas d''apport, la trésorerie est préservée. Inconvénient : coût total souvent plus élevé qu''un achat, et le bien n''appartient pas à l''entreprise pendant le contrat.</mark>'
+- titre: Coût du financement
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une entreprise peut financer 100 000 € par un emprunt à 5 % ou par l'entrée d'un nouvel associé qui détiendra 30 % du capital. Compare.
+  indice: Coût, contrôle, remboursement.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Emprunt : coûte 5 000 € d''intérêts par an et doit être remboursé, mais les dirigeants gardent le contrôle. Nouvel associé : rien à rembourser, mais partage du pouvoir et des bénéfices futurs.</mark>'

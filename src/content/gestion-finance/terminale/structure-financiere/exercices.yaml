@@ -23,3 +23,42 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>60 jours ; à 45 jours, le BFR diminue de 22 500 € et la trésorerie augmente d'autant.</mark>
+- titre: FRNG, BFR, trésorerie
+  difficulte: 3
+  type: application
+  enonce: |
+    Ressources stables : 600 000 €. Emplois stables : 450 000 €. BFR : 120 000 €. Calcule le FRNG et la trésorerie nette.
+  indice: Trésorerie = FRNG − BFR.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'FRNG : 150 000 €. Trésorerie : 150 000 − 120 000 = 30 000 €.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>FRNG 150 000 €, trésorerie nette 30 000 €.</mark>
+- titre: Ratio d'autonomie
+  difficulte: 2
+  type: application
+  enonce: |
+    Capitaux propres : 300 000 €. Dettes financières : 450 000 €. Calcule le ratio d'autonomie financière (capitaux propres / dettes financières) et commente.
+  indice: 'Seuil souvent cité : 1.'
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 300 000 / 450 000 ≈ 0,67.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>0,67 : l''entreprise est assez dépendante des prêteurs ; une banque hésitera à prêter davantage.</mark>'
+- titre: Délai fournisseurs
+  difficulte: 2
+  type: application
+  enonce: |
+    Achats TTC de l'année : 360 000 €. Dettes fournisseurs : 45 000 €. Calcule le délai moyen de paiement des fournisseurs (année de 360 jours).
+  indice: Dettes / achats × 360.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 45 000 / 360 000 × 360 = 45 jours.
+  - type: conc
+    titre: Réponse
+    texte: <mark>45 jours.</mark>

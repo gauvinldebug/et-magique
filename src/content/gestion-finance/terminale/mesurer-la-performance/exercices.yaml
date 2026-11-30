@@ -23,3 +23,39 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>15 % et 25 % : la rentabilité financière dépasse l''économique, l''endettement a un effet de levier favorable.</mark>'
+- titre: Valeur ajoutée et EBE
+  difficulte: 3
+  type: application
+  enonce: |
+    Production : 500 000 €. Consommations intermédiaires : 200 000 €. Impôts et taxes : 10 000 €. Charges de personnel : 220 000 €. Calcule la VA et l'EBE.
+  indice: EBE = VA − impôts − personnel (+ subventions).
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'VA : 300 000 €. EBE : 300 000 − 10 000 − 220 000 = 70 000 €.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>VA 300 000 €, EBE 70 000 €.</mark>
+- titre: Rentabilité économique
+  difficulte: 2
+  type: application
+  enonce: |
+    Résultat d'exploitation : 60 000 €. Capitaux investis : 400 000 €. Calcule la rentabilité économique.
+  indice: Résultat / capitaux investis.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 60 000 / 400 000 = 15 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>15 %.</mark>
+- titre: Interpréter une CAF
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une entreprise a une CAF de 80 000 € et doit rembourser 90 000 € d'emprunts dans l'année. Qu'en conclure ?
+  indice: Capacité de remboursement.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Sa CAF ne couvre pas ses remboursements : elle devra puiser dans sa trésorerie ou emprunter à nouveau. Sa capacité de remboursement est fragile.</mark>'

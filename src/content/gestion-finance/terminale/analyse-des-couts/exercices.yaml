@@ -23,3 +23,39 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Oui : le résultat augmente de 3 000 €, à condition que les clients habituels ne réclament pas ce prix.</mark>'
+- titre: Seuil de rentabilité
+  difficulte: 2
+  type: application
+  enonce: |
+    Prix de vente unitaire : 60 €. Coût variable unitaire : 36 €. Charges fixes : 48 000 €. Calcule le seuil en quantités et en valeur.
+  indice: Taux de MCV.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'MCV unitaire : 24 €. SR : 48 000 / 24 = 2 000 unités, soit 120 000 €.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 000 unités, 120 000 € de chiffre d'affaires.</mark>
+- titre: Coût complet
+  difficulte: 2
+  type: application
+  enonce: |
+    Un produit consomme 20 € de matières, 15 € de main-d'œuvre directe et 2 heures-machine à 8 € l'heure. Calcule le coût de production unitaire.
+  indice: Charges directes + indirectes.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 20 + 15 + 2 × 8 = 51 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>51 € par unité.</mark>
+- titre: Coût variable ou coût complet
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi la méthode des coûts variables aide-t-elle mieux à décider d'arrêter un produit que le coût complet ?
+  indice: Les charges fixes communes restent.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>En coût complet, chaque produit supporte une part des charges fixes communes, qui ne disparaissent pas si on l'arrête. La marge sur coût variable (ou spécifique) montre ce que le produit apporte réellement.</mark>

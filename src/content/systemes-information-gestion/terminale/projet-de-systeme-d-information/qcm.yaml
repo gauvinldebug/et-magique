@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Avant la mise en service.
   revoir: cours
+- question: Le cahier des charges…
+  choix:
+  - décrit les besoins et contraintes du projet
+  - est la facture finale
+  - remplace la recette
+  - liste les salariés
+  bonne: 0
+  explication: Rédigé par la maîtrise d'ouvrage.
+  revoir: cours
+- question: Un jalon dans un projet est…
+  choix:
+  - une tâche annulée
+  - un budget
+  - un logiciel
+  - une étape clé qui marque un point de contrôle
+  bonne: 3
+  explication: Par exemple la fin d'une phase.
+  revoir: cours

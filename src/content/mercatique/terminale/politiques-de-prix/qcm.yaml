@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: 'Exemple : la presse gratuite.'
   revoir: cours
+- question: Une stratégie d'écrémage consiste à…
+  choix:
+  - lancer un produit à un prix élevé
+  - lancer un produit à bas prix
+  - baisser les prix des concurrents
+  - vendre à perte
+  bonne: 0
+  explication: Pour les produits innovants.
+  revoir: cours
+- question: Le prix psychologique est…
+  choix:
+  - le prix le plus bas
+  - le prix de revient
+  - le prix fixé par l'État
+  - le prix que le plus grand nombre de clients juge acceptable
+  bonne: 3
+  explication: Obtenu par enquête.
+  revoir: cours

@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Écart de 15 % : il doit être traité dans la négociation obligatoire sur l''égalité professionnelle entre femmes et hommes.</mark>'
+- titre: Acteurs du dialogue social
+  difficulte: 2
+  type: application
+  enonce: |
+    Présente le rôle du CSE et celui du délégué syndical.
+  indice: Représenter, négocier.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le CSE représente les salariés, est informé et consulté sur la marche de l'entreprise. Le délégué syndical négocie et signe les accords d'entreprise.</mark>
+- titre: Négociation annuelle
+  difficulte: 2
+  type: application
+  enonce: |
+    Cite deux thèmes de négociation obligatoire dans les entreprises qui ont un délégué syndical.
+  indice: Salaires, égalité.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les rémunérations (salaires, temps de travail) et l'égalité professionnelle femmes-hommes avec la qualité de vie au travail.</mark>
+- titre: Accord gagnant-gagnant
+  difficulte: 3
+  type: bac
+  enonce: |
+    La direction veut ouvrir le samedi ; les salariés refusent. Propose une issue négociée.
+  indice: Contreparties.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ouverture le samedi sur la base du volontariat, avec majoration de salaire et un jour de repos compensateur choisi en semaine.</mark>

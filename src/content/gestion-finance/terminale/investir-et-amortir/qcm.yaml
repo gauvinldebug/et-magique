@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Le bien a déjà été payé.
   revoir: cours
+- question: La valeur nette comptable est égale à…
+  choix:
+  - valeur d'origine − amortissements cumulés
+  - prix de vente
+  - annuité × durée
+  - capital − dettes
+  bonne: 0
+  explication: Elle baisse chaque année.
+  revoir: cours
+- question: L'amortissement traduit…
+  choix:
+  - un remboursement d'emprunt
+  - une augmentation de capital
+  - une dette fournisseur
+  - la perte de valeur d'un bien par l'usage et le temps
+  bonne: 3
+  explication: C'est une charge sans décaissement.
+  revoir: cours

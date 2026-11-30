@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Coût par lead 5 € ; 15 % des leads deviennent clients, soit un coût de 1 500 ÷ 45 ≈ 33,33 € par client.</mark>
+- titre: Taux de fidélité
+  difficulte: 2
+  type: application
+  enonce: |
+    Sur 2 000 clients en janvier, 1 400 ont racheté dans l'année. Calcule le taux de fidélité.
+  indice: Clients qui reviennent / clients initiaux.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 1 400 / 2 000 = 70 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>70 %.</mark>
+- titre: Répondre à un avis négatif
+  difficulte: 2
+  type: application
+  enonce: |
+    Un client publie : « Livraison en retard de dix jours, aucun message. » Rédige une réponse publique adaptée.
+  indice: Excuser, expliquer, proposer.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>« Bonjour, nous sommes désolés pour ce retard et ce silence. Un incident chez notre transporteur l'explique, sans l'excuser. Nous vous écrivons en privé pour vous proposer un geste commercial. »</mark>
+- titre: Programme de fidélité
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une librairie indépendante veut fidéliser sans baisser ses prix. Propose un programme cohérent.
+  indice: Avantages non monétaires.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une carte qui donne accès à des rencontres d'auteurs, des conseils personnalisés par e-mail selon les goûts, et un livre offert après dix achats.</mark>

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Software as a service.
   revoir: cours
+- question: Un routeur sert à…
+  choix:
+  - stocker des fichiers
+  - chiffrer un mot de passe
+  - relier des réseaux différents
+  - imprimer
+  bonne: 2
+  explication: Il achemine les paquets.
+  revoir: cours
+- question: Le protocole HTTPS…
+  choix:
+  - remplace l'adresse IP
+  - chiffre les échanges entre navigateur et site
+  - accélère la connexion
+  - supprime les publicités
+  bonne: 1
+  explication: Le cadenas dans la barre d'adresse.
+  revoir: cours

@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Dépassement de 20 heures (1 600 €) ; analyser la cause, réduire le périmètre ou renégocier le budget avant la fin.</mark>
+- titre: Maîtrise d'ouvrage et d'œuvre
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour la création d'un site de vente d'une librairie, qui est la maîtrise d'ouvrage et qui est la maîtrise d'œuvre ?
+  indice: Qui commande, qui réalise.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Maîtrise d''ouvrage : la librairie, qui exprime le besoin. Maîtrise d''œuvre : l''agence web qui conçoit et réalise le site.</mark>'
+- titre: Écart budgétaire
+  difficulte: 2
+  type: application
+  enonce: |
+    Budget prévu : 40 000 €. Coût réel à mi-projet : 26 000 € pour 50 % du travail réalisé. Calcule l'écart et commente.
+  indice: Coût prévu pour le travail fait.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Prévu pour 50 % : 20 000 €. Écart : 26 000 − 20 000 = 6 000 € de dépassement.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Dépassement de 6 000 € : à ce rythme, le projet coûterait environ 52 000 €.</mark>'
+- titre: Cahier des charges
+  difficulte: 3
+  type: bac
+  enonce: |
+    Cite quatre éléments d'un cahier des charges pour un nouveau logiciel de gestion des stocks.
+  indice: Besoin, contraintes, délais.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les objectifs et besoins fonctionnels, les contraintes techniques (compatibilité), le budget, le calendrier avec la date de recette.</mark>

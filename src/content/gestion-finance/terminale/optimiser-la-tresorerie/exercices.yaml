@@ -23,3 +23,39 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Problème structurel : il faut renforcer les ressources stables (emprunt à long terme, apport, mise en réserve), pas un découvert.</mark>'
+- titre: Budget de trésorerie
+  difficulte: 3
+  type: application
+  enonce: |
+    Trésorerie au 1er juin : 5 000 €. Encaissements de juin : 32 000 €. Décaissements : 30 000 € plus 9 000 € de remboursement d'emprunt. Calcule la trésorerie fin juin.
+  indice: Initiale + encaissements − décaissements.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 5 000 + 32 000 − 39 000 = −2 000 €.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>−2 000 € : il faut prévoir un découvert ou décaler une dépense.</mark>'
+- titre: Escompte commercial
+  difficulte: 2
+  type: application
+  enonce: |
+    Une entreprise remet à sa banque un effet de 10 000 € à échéance 60 jours. Taux d'escompte : 6 % par an (année de 360 jours). Calcule l'escompte.
+  indice: Valeur × taux × jours / 360.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 10 000 × 0,06 × 60 / 360 = 100 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>100 € d'escompte (hors commissions).</mark>
+- titre: Accélérer les encaissements
+  difficulte: 2
+  type: application
+  enonce: |
+    Propose trois moyens de réduire le besoin de trésorerie lié aux clients.
+  indice: Délais, incitations, cession.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Réduire les délais accordés, proposer un escompte pour paiement rapide, relancer systématiquement, ou recourir à l'affacturage.</mark>

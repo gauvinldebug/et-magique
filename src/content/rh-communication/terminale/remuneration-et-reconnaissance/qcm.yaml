@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il encourage l'épargne des salariés.
   revoir: cours
+- question: Le SMIC est…
+  choix:
+  - le salaire minimum légal
+  - le salaire moyen
+  - une prime
+  - une cotisation
+  bonne: 0
+  explication: Revalorisé au moins une fois par an.
+  revoir: cours
+- question: Une rémunération variable dépend…
+  choix:
+  - de l'âge
+  - du nombre d'enfants
+  - de la météo
+  - des résultats ou performances
+  bonne: 3
+  explication: Commissions, primes d'objectifs.
+  revoir: cours

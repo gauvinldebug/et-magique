@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il traduit l'état d'esprit des salariés.
   revoir: cours
+- question: Pendant une grève, le salarié…
+  choix:
+  - n'est pas payé pour les heures non travaillées
+  - est payé normalement
+  - est licencié
+  - perd ses congés
+  bonne: 0
+  explication: Le contrat est suspendu.
+  revoir: cours
+- question: Le conseil de prud'hommes juge…
+  choix:
+  - les crimes
+  - les conflits entre États
+  - les litiges entre commerçants
+  - les litiges individuels entre salariés et employeurs
+  bonne: 3
+  explication: Juridiction paritaire.
+  revoir: cours

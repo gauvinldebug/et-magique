@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: La plupart des attaques passent par un humain.
   revoir: cours
+- question: Un rançongiciel…
+  choix:
+  - chiffre les données et exige une rançon
+  - accélère l'ordinateur
+  - sauvegarde les fichiers
+  - bloque la publicité
+  bonne: 0
+  explication: Les sauvegardes isolées sont la meilleure parade.
+  revoir: cours
+- question: L'intégrité d'une donnée signifie…
+  choix:
+  - qu'elle est publique
+  - qu'elle est disponible 24 h sur 24
+  - qu'elle est chiffrée
+  - qu'elle n'a pas été modifiée sans autorisation
+  bonne: 3
+  explication: Un des trois critères DIC.
+  revoir: cours

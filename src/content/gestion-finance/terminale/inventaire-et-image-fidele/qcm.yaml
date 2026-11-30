@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Ce sont les comptes annuels.
   revoir: cours
+- question: Le principe d'indépendance des exercices impose…
+  choix:
+  - de ne pas faire d'inventaire
+  - de payer d'avance
+  - de rattacher à chaque exercice ses propres charges et produits
+  - de changer de méthode chaque année
+  bonne: 2
+  explication: D'où les charges constatées d'avance.
+  revoir: cours
+- question: L'inventaire physique des stocks consiste à…
+  choix:
+  - consulter le banquier
+  - compter réellement les marchandises
+  - lire les factures
+  - estimer au hasard
+  bonne: 1
+  explication: Il est comparé au stock comptable.
+  revoir: cours

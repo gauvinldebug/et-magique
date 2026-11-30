@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Personnalisation individuelle.
   revoir: cours
+- question: Une cible est…
+  choix:
+  - un produit
+  - un prix
+  - le groupe de clients que l'entreprise choisit de viser
+  - un concurrent
+  bonne: 2
+  explication: On la choisit après la segmentation.
+  revoir: cours
+- question: Le positionnement est…
+  choix:
+  - le nombre de magasins
+  - la place que l'offre occupe dans l'esprit du client
+  - l'emplacement en rayon
+  - le prix
+  bonne: 1
+  explication: Il doit être crédible et distinctif.
+  revoir: cours

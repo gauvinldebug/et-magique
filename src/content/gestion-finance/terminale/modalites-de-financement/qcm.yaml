@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: De nouveaux associés entrent.
   revoir: cours
+- question: Le crédit-bail est…
+  choix:
+  - une location avec option d'achat en fin de contrat
+  - un don
+  - une augmentation de capital
+  - une subvention
+  bonne: 0
+  explication: Aussi appelé leasing.
+  revoir: cours
+- question: Le financement participatif (crowdfunding) consiste à…
+  choix:
+  - emprunter à la banque centrale
+  - émettre de la monnaie
+  - vendre l'entreprise
+  - collecter des fonds auprès de nombreux particuliers
+  bonne: 3
+  explication: Via des plateformes en ligne.
+  revoir: cours

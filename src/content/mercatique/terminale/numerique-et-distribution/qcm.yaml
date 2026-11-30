@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Ce que l'écran ne permet pas.
   revoir: cours
+- question: Le drive piéton est un exemple…
+  choix:
+  - de publicité
+  - de vente par catalogue
+  - de lien entre commande en ligne et retrait physique
+  - de vente uniquement en magasin
+  bonne: 2
+  explication: Commande sur internet, retrait à pied.
+  revoir: cours
+- question: Le référencement naturel (SEO) vise…
+  choix:
+  - à envoyer des SMS
+  - à bien apparaître dans les résultats des moteurs sans payer
+  - à acheter des mots-clés
+  - à fermer le site
+  bonne: 1
+  explication: Le référencement payant s'appelle SEA.
+  revoir: cours

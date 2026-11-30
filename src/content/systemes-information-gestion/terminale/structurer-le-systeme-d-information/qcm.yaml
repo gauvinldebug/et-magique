@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: 'Exemple : dès réception du paiement.'
   revoir: cours
+- question: Un événement déclencheur…
+  choix:
+  - est toujours un paiement
+  - n'existe pas en gestion
+  - lance une activité du processus
+  - termine l'entreprise
+  bonne: 2
+  explication: Réception d'une commande, d'une facture…
+  revoir: cours
+- question: Le système d'information a pour fonction de…
+  choix:
+  - fixer les prix
+  - collecter, mémoriser, traiter et diffuser l'information
+  - fabriquer les produits
+  - remplacer la direction
+  bonne: 1
+  explication: Les quatre fonctions du SI.
+  revoir: cours

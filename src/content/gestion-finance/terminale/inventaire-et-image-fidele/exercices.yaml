@@ -23,3 +23,39 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>VNC 6 000 € ; plus-value de cession de 3 000 €.</mark>
+- titre: Dépréciation d'une créance
+  difficulte: 2
+  type: application
+  enonce: |
+    Un client doit 1 200 € TTC (TVA 20 %). On estime la perte probable à 40 %. Calcule la dépréciation.
+  indice: Sur le montant HT.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'HT : 1 000 €. Dépréciation : 400 €.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>400 €.</mark>
+- titre: Charge constatée d'avance
+  difficulte: 3
+  type: application
+  enonce: |
+    Le 1er octobre, une entreprise paie 1 200 € d'assurance pour un an. Au 31 décembre, quelle part concerne l'exercice suivant ?
+  indice: Indépendance des exercices.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Mois sur l''exercice suivant : 9. 1 200 × 9/12 = 900 €.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>900 € de charges constatées d'avance.</mark>
+- titre: Image fidèle
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi est-il interdit de surévaluer un stock pour embellir le résultat ?
+  indice: Principe de prudence, sincérité.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les comptes doivent donner une image fidèle : surévaluer le stock gonfle le résultat et trompe associés, banques et fisc. La prudence impose de ne pas anticiper des gains.</mark>'

@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>2 800 € du CPF + abondement de l''employeur de 1 200 € : cofinancement entre la salariée et l''entreprise.</mark>'
+- titre: Droits CPF
+  difficulte: 2
+  type: application
+  enonce: |
+    Un salarié à temps plein acquiert 500 € par an sur son CPF, dans la limite de 5 000 €. Il a 1 800 € et veut une formation à 3 000 €. Combien d'années doit-il attendre s'il ne veut rien payer ?
+  indice: Manque à combler.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Manque : 1 200 €. 1 200 / 500 = 2,4, donc 3 ans.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois ans, ou un abondement de l'employeur pour partir plus tôt.</mark>
+- titre: Gestion des compétences
+  difficulte: 3
+  type: application
+  enonce: |
+    Une entreprise de transport passe aux camions électriques. Quelles actions de gestion des compétences prévoir ?
+  indice: Anticiper.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Recenser les compétences actuelles, former les chauffeurs et les mécaniciens à l'électrique, recruter un spécialiste si besoin, et accompagner les postes qui disparaissent.</mark>
+- titre: VAE
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce que la validation des acquis de l'expérience et à qui sert-elle ?
+  indice: Diplôme par l'expérience.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle permet d'obtenir tout ou partie d'un diplôme grâce à son expérience professionnelle ou bénévole ; utile aux personnes compétentes sans diplôme.</mark>

@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>a) subvention croisée directe ; b) vente de données ; c) subvention croisée indirecte.</mark>
+- titre: Prix psychologique
+  difficulte: 3
+  type: application
+  enonce: |
+    Sur 100 personnes, le prix de 35 € est jugé acceptable par 62 personnes, 40 € par 70, 45 € par 48. Quel prix choisir ?
+  indice: Le plus grand nombre d'acheteurs potentiels.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>40 € : c''est le prix accepté par le plus de personnes (70 %).</mark>'
+- titre: Prix d'écrémage ou de pénétration
+  difficulte: 2
+  type: application
+  enonce: |
+    Un nouveau smartphone innovant sort à 1 300 € ; une nouvelle marque de pâtes sort 20 % moins cher que les concurrentes. Nomme chaque stratégie.
+  indice: Haut ou bas pour entrer.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Smartphone : écrémage. Pâtes : pénétration.</mark>'
+- titre: Freemium
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une application de musique est gratuite avec publicité et payante sans publicité. Explique ce modèle et comment il gagne de l'argent.
+  indice: Gratuit pour attirer, payant pour les options.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>C''est le freemium : la version gratuite attire beaucoup d''utilisateurs et rapporte par la publicité ; une partie passe à l''abonnement pour plus de confort.</mark>'

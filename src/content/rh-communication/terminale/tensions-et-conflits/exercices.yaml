@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Non : il faut revoir la répartition des clients ou introduire une part de prime collective pour supprimer la cause du conflit.</mark>'
+- titre: Conflit individuel ou collectif
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe : un salarié conteste son licenciement ; l'atelier fait grève pour les salaires ; deux collègues s'opposent sur un planning.
+  indice: Nombre de personnes et enjeu.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Individuels : contestation du licenciement, désaccord entre collègues. Collectif : grève de l''atelier.</mark>'
+- titre: Conciliation, médiation, arbitrage
+  difficulte: 3
+  type: application
+  enonce: |
+    Explique la différence entre ces trois modes de résolution.
+  indice: Rôle du tiers.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Conciliation : un tiers rapproche les parties. Médiation : il propose une solution qu''elles restent libres d''accepter. Arbitrage : il tranche et sa décision s''impose.</mark>'
+- titre: Coût d'une grève
+  difficulte: 2
+  type: application
+  enonce: |
+    Une grève de 3 jours touche 40 salariés payés 120 € brut par jour. Combien l'entreprise économise-t-elle en salaires et que perd-elle par ailleurs ?
+  indice: Pas de salaire pendant la grève.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 3 × 40 × 120 = 14 400 € non versés.
+  - type: conc
+    titre: Réponse
+    texte: <mark>14 400 € de salaires non versés, mais une production perdue, des clients mécontents et un climat social dégradé.</mark>

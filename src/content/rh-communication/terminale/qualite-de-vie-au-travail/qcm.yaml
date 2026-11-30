@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Ils n'apparaissent pas directement en comptabilité.
   revoir: cours
+- question: Le droit à la déconnexion protège…
+  choix:
+  - le temps de repos des salariés
+  - les ordinateurs
+  - les clients
+  - la messagerie
+  bonne: 0
+  explication: Ne pas répondre hors temps de travail.
+  revoir: cours
+- question: Les heures supplémentaires sont…
+  choix:
+  - les heures de pause
+  - les congés
+  - les heures de nuit uniquement
+  - les heures au-delà de la durée légale ou conventionnelle
+  bonne: 3
+  explication: Elles sont majorées.
+  revoir: cours

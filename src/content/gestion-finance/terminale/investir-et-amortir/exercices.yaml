@@ -23,3 +23,39 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>1 250 € en N, 5 000 € en N+1, VNC fin N+1 : 8 750 €.</mark>'
+- titre: Amortissement linéaire
+  difficulte: 2
+  type: application
+  enonce: |
+    Machine achetée 24 000 € HT le 1er janvier, durée d'utilisation 6 ans. Calcule l'annuité et la valeur nette comptable au bout de 2 ans.
+  indice: Annuité = valeur / durée.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 'Annuité : 4 000 €. VNC après 2 ans : 24 000 − 8 000 = 16 000 €.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>4 000 € par an, VNC de 16 000 €.</mark>
+- titre: Prorata temporis
+  difficulte: 3
+  type: application
+  enonce: |
+    Un véhicule de 18 000 € HT, amorti sur 5 ans, est mis en service le 1er avril. Calcule la dotation de la première année (exercice civil).
+  indice: 9 mois.
+  etapes:
+  - type: methode
+    titre: Calcul
+    texte: 18 000 / 5 = 3 600 € par an. 3 600 × 9/12 = 2 700 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 700 €.</mark>
+- titre: Charge ou immobilisation
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe : un ordinateur (1 200 €), une cartouche d'encre, un logiciel de gestion, des réparations courantes, un camion.
+  indice: Utilisation durable et valeur significative.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Immobilisations : ordinateur, logiciel, camion. Charges : cartouche d''encre, réparations courantes.</mark>'

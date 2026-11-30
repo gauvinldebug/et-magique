@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>a) confidentialité ; b) disponibilité ; c) traçabilité (et intégrité).</mark>
+- titre: Partie double
+  difficulte: 2
+  type: application
+  enonce: |
+    Une entreprise paie par virement une facture fournisseur de 1 500 €. Indique le compte débité et le compte crédité.
+  indice: Diminution d'une dette, diminution de la banque.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Débit 401 Fournisseurs 1 500 € ; crédit 512 Banque 1 500 €.</mark>
+- titre: Classes de comptes
+  difficulte: 2
+  type: application
+  enonce: |
+    Indique la classe de chaque compte : capital, matériel, stocks, clients, banque, achats, ventes.
+  indice: Classes 1 à 7.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Capital : 1. Matériel : 2. Stocks : 3. Clients : 4. Banque : 5. Achats : 6. Ventes : 7.</mark>'
+- titre: Contrôle par la balance
+  difficulte: 3
+  type: bac
+  enonce: |
+    La balance d'une entreprise est équilibrée, pourtant une facture a été enregistrée deux fois. Explique pourquoi la balance n'a rien détecté et comment repérer l'erreur.
+  indice: Débit et crédit doublés.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''écriture en double augmente débit et crédit du même montant : l''équilibre reste. Il faut rapprocher les comptes (relevé fournisseur, lettrage, rapprochement bancaire).</mark>'

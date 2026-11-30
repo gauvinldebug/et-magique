@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Positionnement clair, à soutenir par la composition, le conditionnement (labels, mentions), le design sobre et un prix cohérent.</mark>
+- titre: Segmenter
+  difficulte: 2
+  type: application
+  enonce: |
+    Propose deux critères de segmentation pour une salle de sport et un segment possible pour chacun.
+  indice: Sociodémographiques, comportementaux.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Âge : les plus de 60 ans. Comportement : les sportifs du matin avant le travail.</mark>'
+- titre: Positionnement perçu
+  difficulte: 3
+  type: application
+  enonce: |
+    Une marque de jus se veut « premium et naturelle », mais elle est vendue en promotion permanente dans des bouteilles plastiques. Analyse l'écart.
+  indice: Voulu et perçu.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le positionnement voulu est contredit par le prix et l''emballage : le client perçoit un produit ordinaire. Il faut aligner prix, emballage et distribution.</mark>'
+- titre: Personnalisation de masse
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une marque propose de graver son prénom sur une gourde. Explique en quoi c'est de la personnalisation de masse et son intérêt.
+  indice: Produit standard, petite variation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La gourde reste fabriquée en série, seule la gravure change : coût maîtrisé, et le client paie plus cher un objet qui lui semble unique.</mark>'

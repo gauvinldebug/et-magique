@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il repère les factures impayées.
   revoir: cours
+- question: La TVA collectée figure…
+  choix:
+  - sur les factures de vente
+  - sur les factures d'achat
+  - dans les salaires
+  - dans le capital
+  bonne: 0
+  explication: L'entreprise la reverse à l'État.
+  revoir: cours
+- question: Une remise est…
+  choix:
+  - une pénalité
+  - un impôt
+  - un emprunt
+  - une réduction de prix commerciale
+  bonne: 3
+  explication: Elle se calcule avant la TVA.
+  revoir: cours

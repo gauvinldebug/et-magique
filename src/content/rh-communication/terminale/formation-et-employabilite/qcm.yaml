@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Elle se cultive par la formation.
   revoir: cours
+- question: La mobilité horizontale correspond…
+  choix:
+  - à un licenciement
+  - à un départ à la retraite
+  - à un changement de poste de même niveau
+  - à une promotion
+  bonne: 2
+  explication: La promotion est une mobilité verticale.
+  revoir: cours
+- question: La VAE permet…
+  choix:
+  - de changer de contrat
+  - d'obtenir un diplôme grâce à son expérience
+  - de partir en vacances
+  - d'augmenter son salaire automatiquement
+  bonne: 1
+  explication: Validation des acquis de l'expérience.
+  revoir: cours

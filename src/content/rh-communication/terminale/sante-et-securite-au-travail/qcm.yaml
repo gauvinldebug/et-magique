@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Les cotisations dépendent en partie de la sinistralité.
   revoir: cours
+- question: Les risques psychosociaux comprennent…
+  choix:
+  - les incendies
+  - les vols
+  - le stress, le harcèlement et l'épuisement
+  - les seules chutes
+  bonne: 2
+  explication: Ils touchent la santé mentale.
+  revoir: cours
+- question: L'employeur a envers ses salariés…
+  choix:
+  - une obligation facultative
+  - une obligation de sécurité
+  - aucune obligation de santé
+  - un simple devoir moral
+  bonne: 1
+  explication: Il doit prévenir les risques.
+  revoir: cours

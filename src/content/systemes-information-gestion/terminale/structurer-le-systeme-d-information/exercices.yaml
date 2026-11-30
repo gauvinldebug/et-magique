@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Défauts de cohérence, de complétude et d''exactitude ; solutions : recherche de doublon avant création, champs obligatoires, contrôle du format (5 chiffres) à la saisie.</mark>'
+- titre: Acteurs d'un processus
+  difficulte: 2
+  type: application
+  enonce: |
+    Dans le traitement d'une commande en ligne, cite les acteurs internes et externes.
+  indice: Qui intervient ?
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Internes : service commercial, entrepôt, comptabilité. Externes : client, transporteur, banque.</mark>'
+- titre: Lire un processus
+  difficulte: 3
+  type: application
+  enonce: |
+    Une commande est saisie, le stock est vérifié ; si le produit manque, le client est prévenu, sinon le colis est préparé puis expédié et facturé. Identifie l'événement déclencheur, une condition et le résultat final.
+  indice: Début, choix, fin.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Déclencheur : la réception de la commande. Condition : produit en stock ou non. Résultat : commande expédiée et facturée (ou client prévenu).</mark>'
+- titre: Automatiser
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une agence immobilière saisit à la main les demandes reçues par e-mail. Propose une amélioration du SI et ses effets.
+  indice: Formulaire et base de données.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Un formulaire en ligne qui alimente directement la base clients : saisie supprimée, moins d''erreurs, réponse plus rapide et données exploitables pour le suivi.</mark>'

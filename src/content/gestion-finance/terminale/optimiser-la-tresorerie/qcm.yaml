@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: L'argent ne doit pas dormir.
   revoir: cours
+- question: L'affacturage consiste à…
+  choix:
+  - payer ses fournisseurs plus tôt
+  - emprunter sur 10 ans
+  - céder ses créances clients à un organisme
+  - acheter des actions
+  bonne: 2
+  explication: Le factor encaisse à la place de l'entreprise.
+  revoir: cours
+- question: Un découvert bancaire est…
+  choix:
+  - un placement
+  - un financement à court terme
+  - un apport en capital
+  - une subvention
+  bonne: 1
+  explication: Il coûte des agios.
+  revoir: cours
