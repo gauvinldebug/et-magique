@@ -65,6 +65,18 @@ La critique a salué la virtuosité et la liberté du spectacle, en particulier 
 
 Le programme associe *Hourvari* aux **jonglages**. Même si le jonglage n'est pas la discipline principale du spectacle, tu peux les relier : dans les portés, le voltigeur est lancé et rattrapé comme un objet jonglé ; la marionnette est un objet manipulé qui prend vie, comme dans la manipulation d'objets. Ces rapprochements peuvent nourrir un essai ou une proposition de création.
 
+## 6. Préparer l'épreuve sur Hourvari
+
+Pour mobiliser *Hourvari* dans l'essai ou dans la proposition de création, il est utile de préparer quelques **fiches de moments** : pour chaque grand moment (le fil, les portés, les apparitions de Guignol), noter ce que l'on voit, la discipline, le rapport au public sur la piste ronde, et la grande question qu'il éclaire (vrai et faux, vivant et inerte, transmission, désordre).
+
+On peut aussi préparer des **comparaisons** :
+
+- avec le **cirque traditionnel** : la piste ronde et la famille sont conservées, mais le spectacle refuse la simple succession de numéros ;
+- avec le **jonglage contemporain** : la manipulation d'objets (la marionnette) et le lancer de corps (la voltige) posent la même question du contrôle et de la perte de contrôle ;
+- avec le **théâtre** : la figure de Guignol vient du théâtre de marionnettes lyonnais du XIXe siècle, populaire et frondeur.
+
+Enfin, garder en tête que les **critiques sont partagées** : une copie peut discuter les forces et les limites du spectacle, à condition d'argumenter.
+
 ## Exemple guidé
 
 Question : comment *Hourvari* fait-il de la piste un lieu de transmission ?

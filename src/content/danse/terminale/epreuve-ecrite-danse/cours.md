@@ -56,6 +56,20 @@ Analyse chaque mot du sujet, puis formule une problématique. Construis deux ou 
 
 Identifie chaque document : nature, auteur, date, pièce concernée. Classe-les selon les idées qu'ils permettent de défendre. Pour une vidéo, prends des notes à chaque visionnage avec les quatre entrées du mouvement. Dans la copie, réponds au sujet en citant les documents au bon moment, et ajoute tes propres connaissances.
 
+## 4. Construire une introduction
+
+L'introduction du sujet général suit cinq étapes :
+
+1. une **accroche** : une pièce, une date, une citation de chorégraphe ;
+2. l'**analyse des termes** du sujet : chaque mot compte ;
+3. la **problématique** : la question qui pose le débat ;
+4. l'**annonce du plan** ;
+5. éventuellement, les **œuvres** qui seront mobilisées.
+
+Exemple pour « Le quotidien peut-il devenir danse ? » : « En 1966, Yvonne Rainer présente *Trio A*, une suite de gestes simples, sans virtuosité ni regard vers le public. Le quotidien désigne ce que l'on fait chaque jour sans y penser : marcher, s'asseoir, manger. La danse semble au contraire un art du geste exceptionnel. Peut-on alors transformer un geste banal en œuvre ? Nous verrons que la post-modern dance en a fait un projet, que Maguy Marin en a fait un regard sur le monde, mais que ce quotidien est toujours transformé par la composition. »
+
+Une introduction de dix à quinze lignes suffit. Elle donne au correcteur la direction de la copie : elle doit être soignée.
+
 ## Exemple guidé
 
 Sujet : « Le quotidien peut-il devenir danse ? »

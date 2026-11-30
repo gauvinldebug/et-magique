@@ -23,3 +23,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Les codes sont nés en France et ont gardé leurs noms.</mark>
+- titre: Le Sacre du printemps
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi *Le Sacre du printemps* (1913) a-t-il fait scandale ?
+  indice: Rupture avec le ballet.
+  etapes:
+  - type: methode
+    titre: Danse
+    texte: Nijinski impose des pieds en dedans, des sauts lourds, des corps tournés vers le sol, à l'opposé de l'élégance du ballet.
+  - type: methode
+    titre: Musique
+    texte: La partition de Stravinsky, aux rythmes violents, choque aussi le public.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une rupture radicale avec les codes du ballet.</mark>
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: |
+    Associe : Café Müller, Lamentation, Boléro, Rosas danst Rosas ; et Béjart, Bausch, Graham, De Keersmaeker.
+  indice: Quatre œuvres, quatre chorégraphes.
+  etapes:
+  - type: methode
+    titre: Réponses
+    texte: 'Café Müller : Bausch. Lamentation : Graham. Boléro : Béjart. Rosas danst Rosas : De Keersmaeker.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Bausch, Graham, Béjart, De Keersmaeker.</mark>
+- titre: Classique ou moderne ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    « La danse moderne a fait disparaître le ballet. » Discute.
+  indice: Coexistence.
+  etapes:
+  - type: methode
+    titre: Correction
+    texte: Le ballet continue d'être dansé et créé dans les grandes compagnies ; la danse moderne s'est ajoutée sans le remplacer.
+  - type: methode
+    titre: Dialogue
+    texte: Beaucoup de chorégraphes contemporains créent pour des ballets classiques.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les styles coexistent et dialoguent.</mark>

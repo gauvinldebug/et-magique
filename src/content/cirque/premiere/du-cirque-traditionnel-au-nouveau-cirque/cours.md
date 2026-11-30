@@ -52,6 +52,23 @@ Dans les années 1970-1980, en France notamment, des artistes venus du théâtre
 
 Aujourd'hui, les spectacles peuvent se jouer dans un théâtre ou dans la rue, avec une seule discipline approfondie. Le cirque dialogue avec la danse, le théâtre, les arts visuels, et interroge le corps, le risque et le collectif.
 
+## 5. Quelques compagnies et spectacles repères
+
+Le nouveau cirque français s'est construit avec quelques compagnies :
+
+- le **Cirque Plume** (1984), qui associe acrobaties, musique et poésie visuelle ;
+- **Archaos** (1986), qui introduit l'esthétique punk, les tronçonneuses et les motos sur la piste ;
+- **Zingaro** (1984), le théâtre équestre de Bartabas, qui fait du cheval un partenaire artistique ;
+- le **Cirque du Soleil** (Québec, 1984), qui fait du nouveau cirque un spectacle mondial à grand budget.
+
+En 1995, *Le Cri du caméléon*, mis en scène par Josef Nadj avec les élèves du CNAC, marque l'entrée du cirque dans les théâtres de danse.
+
+## 6. La question des animaux
+
+La place des animaux sauvages est l'un des grands débats du cirque. Les nouveaux cirques y ont renoncé dès les années 1970-1980. En France, une loi de 2021 prévoit l'**interdiction progressive** des animaux sauvages dans les cirques itinérants (spectacles interdits à partir de 2028, détention à partir de 2030). De nombreux pays européens l'ont précédée.
+
+Le cheval, animal domestique, garde une place particulière : il est à l'origine de la piste, et le théâtre équestre continue de créer avec lui.
+
 ## Exemple guidé
 
 Un spectacle sans animaux, sans Monsieur Loyal, où cinq acrobates racontent une histoire d'exil avec de la musique live. Courant ?

@@ -23,3 +23,51 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Par exemple l''art minimal : formes simples, refus de l''expression, comme Trio A.</mark>'
+- titre: Analyser les termes
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pour le sujet « La danse peut-elle se passer de virtuosité ? », analyse les termes clés.
+  indice: Virtuosité, se passer de.
+  etapes:
+  - type: methode
+    titre: Virtuosité
+    texte: 'Maîtrise technique exceptionnelle qui impressionne : sauts, tours, équilibres.'
+  - type: methode
+    titre: Se passer de
+    texte: Peut-on la supprimer sans que la danse perde sa valeur ?
+  - type: conc
+    titre: Réponse
+    texte: <mark>La tension oppose prouesse technique et sens du mouvement.</mark>
+- titre: Trouver des œuvres
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour le sujet « La danse peut-elle se passer de virtuosité ? », cite deux œuvres qui défendent l'idée que oui, et une qui montre la place de la virtuosité.
+  indice: Post-modern dance, ballet.
+  etapes:
+  - type: methode
+    titre: Oui
+    texte: Trio A d'Yvonne Rainer ; May B de Maguy Marin.
+  - type: methode
+    titre: Place de la virtuosité
+    texte: Le Lac des cygnes de Petipa, ou les portés de la danse classique.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rainer et Marin face au ballet classique.</mark>
+- titre: Construire un plan de dissertation
+  difficulte: 3
+  type: bac
+  enonce: |
+    Sujet : « La danse peut-elle se passer de musique ? » Propose un plan en deux ou trois parties, avec une œuvre par partie.
+  indice: Pense aux pièces dansées en silence et à celles où le corps devient lui-même source sonore.
+  etapes:
+  - type: methode
+    titre: Problématique
+    texte: Se demander si la musique est un support nécessaire ou un simple partenaire du mouvement.
+  - type: methode
+    titre: Plan possible
+    texte: 'I. Historiquement, la danse s''appuie sur la musique (ballet, bal). II. Au XXe siècle, Cunningham et Cage séparent les deux : la danse a son propre temps. III. Le silence fait entendre le corps (souffle, appuis), comme chez certains chorégraphes contemporains.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Un plan en trois temps : la musique comme cadre, l''indépendance de la danse, le corps comme musique.</mark>'

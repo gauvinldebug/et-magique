@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Liée à la marionnette.
   revoir: cours
+- question: '*Hourvari* est un spectacle de la compagnie :'
+  choix:
+  - Rasposo
+  - Zingaro
+  - Archaos
+  - Cirque Plume
+  bonne: 0
+  explication: Mis en scène par Marie Molliens.
+  revoir: cours
+- question: 'Guignol est à l''origine :'
+  choix:
+  - un clown blanc
+  - un acrobate russe
+  - un jongleur égyptien
+  - une marionnette du théâtre populaire lyonnais
+  bonne: 3
+  explication: Né au XIXe siècle à Lyon.
+  revoir: cours

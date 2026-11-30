@@ -63,6 +63,17 @@ Inspirée de l'univers de **Samuel Beckett**, *May B* réunit dix danseurs couve
 
 Elle relie souvent son travail à un engagement : la danse comme moyen de résister et de penser le monde, ce que montre le titre du film documentaire *Maguy Marin : l'urgence d'agir* (2019).
 
+## 5. Analyser une pièce de Maguy Marin
+
+Pour l'écrit, une grille simple permet d'analyser n'importe quelle pièce de Maguy Marin :
+
+1. **Le dispositif** : quel espace, quels objets, quelle lumière, quel son ? (le plateau nu et les valises de *May B*, les miroirs et le vent d'*Umwelt*, l'obscurité de *Salves*) ;
+2. **Les corps** : sont-ils virtuoses ou ordinaires, grimés, déformés, masqués ?
+3. **Les gestes** : quotidiens, répétés, accumulés ? Comment la répétition en change-t-elle le sens ?
+4. **Le rapport au spectateur** : la pièce cherche-t-elle à plaire, à déranger, à faire réfléchir ? Combien de temps dure-t-elle, et comment le public la supporte-t-il ?
+
+On termine par la question de l'**engagement** : qu'est-ce que la pièce dit du monde ? Chez Maguy Marin, la forme est toujours au service d'un regard critique sur la condition humaine, la norme ou la violence. La diversité des esthétiques n'empêche pas une grande cohérence de pensée.
+
 ## Exemple guidé
 
 Comparer *May B* et *Umwelt*.

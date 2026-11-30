@@ -23,3 +23,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>L'énergie.</mark>
+- titre: Le regard change tout
+  difficulte: 2
+  type: application
+  enonce: |
+    Un danseur tend le bras vers l'avant. Décris deux sens différents selon le regard.
+  indice: Regard vers quelqu'un, regard ailleurs.
+  etapes:
+  - type: methode
+    titre: Regard vers un partenaire
+    texte: Le geste devient un appel ou une offrande.
+  - type: methode
+    titre: Regard vers le sol
+    texte: Le geste paraît hésitant, ou résigné.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le regard oriente le sens du geste.</mark>
+- titre: Décrire avec Laban
+  difficulte: 3
+  type: methode
+  enonce: |
+    Décris selon Laban (poids, temps, espace, flux) le geste de chasser une mouche qui vous agace.
+  indice: Fort ou léger, soudain ou soutenu...
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Poids : plutôt léger. Temps : soudain. Espace : direct, vers la mouche. Flux : plutôt libre.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un geste léger, soudain et direct.</mark>
+- titre: Lent n'est pas doux
+  difficulte: 2
+  type: piege
+  enonce: |
+    Un élève écrit : « Le mouvement est lent, donc il est doux. » Corrige avec un contre-exemple.
+  indice: Temps et énergie sont indépendants.
+  etapes:
+  - type: methode
+    titre: Contre-exemple
+    texte: 'Pousser lentement un mur très lourd : le geste est lent mais fort et tendu.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La vitesse et l'énergie sont deux réglages différents.</mark>

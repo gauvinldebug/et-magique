@@ -63,6 +63,17 @@ Ces années sont celles de la **guerre du Vietnam**, du mouvement pour les **dro
 
 La post-modern dance vit au contact des artistes plasticiens et des musiciens. Les **happenings** d'Allan Kaprow mêlent art et vie. L'**art minimal** (Robert Morris, qui collabore avec Rainer ; Sol LeWitt) réduit les formes à l'essentiel, comme la danse réduit le geste. La **musique répétitive** (Philip Glass, Steve Reich) partage le goût de la répétition et de la lente transformation. Robert Rauschenberg participe aux spectacles de Judson.
 
+## 5. Analyser une pièce post-moderne
+
+Pour analyser une pièce de la post-modern dance, on peut se poser quatre questions :
+
+1. **Quelle est la règle ?** Beaucoup de pièces reposent sur une consigne simple : une tâche (porter un matelas), une accumulation, un parcours.
+2. **Quel corps ?** Ordinaire, habillé en vêtements de tous les jours, en baskets ; pas de recherche de grâce.
+3. **Quel lieu ?** Une église (la Judson Memorial Church), un toit, la façade d'un immeuble, un musée.
+4. **Quel rapport au spectateur ?** Le regard évite souvent le public ; il n'y a ni climax ni salut final.
+
+Ces questions permettent de comparer avec d'autres esthétiques. Chez Maguy Marin, on retrouve le geste ordinaire, mais avec une forte théâtralité et une émotion que la post-modern dance refusait. Chez Pina Bausch, le quotidien sert à exprimer les relations humaines. La post-modern dance, elle, cherche d'abord à interroger la définition même de la danse.
+
 ## Exemple guidé
 
 Analyse de *Trio A* de Rainer.

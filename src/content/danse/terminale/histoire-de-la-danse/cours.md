@@ -52,6 +52,22 @@ Au début du XXe siècle, Isadora Duncan danse pieds nus, en tunique, sur des mu
 
 Merce Cunningham sépare la danse de la musique et laisse le hasard organiser certaines pièces. Pina Bausch invente le **Tanztheater** (danse-théâtre), où les gestes du quotidien et la parole entrent en scène. Le **hip-hop**, né dans le Bronx dans les années 1970, arrive sur les scènes de théâtre à partir des années 1990.
 
+## 5. Quelques grandes figures du XXe siècle
+
+Pour nourrir une copie, il faut connaître quelques noms et une œuvre de chacun :
+
+- **Vaslav Nijinski** : *Le Sacre du printemps* (1913), avec les Ballets russes de Diaghilev, sur la musique de Stravinsky. Les pieds en dedans et les sauts lourds provoquent un scandale ;
+- **Martha Graham** : *Lamentation* (1930), une danseuse assise dans un tube de tissu exprime la douleur ;
+- **Merce Cunningham** : collaborations avec John Cage et les peintres Robert Rauschenberg ou Andy Warhol ;
+- **Maurice Béjart** : *Boléro* (1961), une danseuse ou un danseur sur une table ronde, entouré d'hommes ;
+- **Pina Bausch** : *Café Müller* (1978), des danseurs qui se heurtent aux chaises d'un café ;
+- **Anne Teresa De Keersmaeker** : *Rosas danst Rosas* (1983), des gestes quotidiens répétés avec une grande rigueur ;
+- **Angelin Preljocaj**, **Mourad Merzouki** (compagnie Käfig) : rencontres entre danse contemporaine et hip-hop.
+
+## 6. La danse et ses lieux
+
+La danse a changé de lieux au fil de son histoire : la cour du roi, l'opéra à l'italienne, les théâtres modernes, puis la rue, les musées, les friches industrielles. En France, à partir des années 1980, les **centres chorégraphiques nationaux** (CCN) sont créés pour soutenir la création. Les **festivals** (Montpellier Danse, la Biennale de la danse de Lyon) font découvrir la danse au grand public.
+
 ## Exemple guidé
 
 Une pièce montre des danseurs en vêtements de ville, qui répètent des gestes ordinaires, parlent au public et se heurtent les uns aux autres. Courant ?

@@ -69,6 +69,19 @@ Dans ces spectacles, la **chute** n'est plus un échec à cacher : elle peut êt
 
 Le jonglage parle du **temps** (le moment suspendu où l'objet est en l'air), du **risque** (la chute toujours possible), de la **maîtrise** et de sa perte. Il permet aussi de raconter le rapport de l'homme aux objets qui l'entourent : les maîtriser, s'en servir, en être débordé.
 
+## 6. Le siteswap : écrire le jonglage
+
+Le **siteswap** est une notation qui décrit une figure de jonglage par une suite de chiffres. Chaque chiffre indique la hauteur d'un lancer, mesurée en nombre de temps avant que l'objet soit relancé :
+
+- **3** : un lancer à hauteur normale dans la cascade à trois balles, qui passe d'une main à l'autre ;
+- **4** : un lancer plus haut qui revient dans la même main ;
+- **2** : on garde la balle dans la main ;
+- **0** : une main vide.
+
+La cascade s'écrit « 3 », la fontaine à quatre balles « 4 », et une figure comme « 441 » combine deux lancers hauts et une passe rapide. Une propriété simple : la **moyenne des chiffres** donne le nombre d'objets. Pour « 441 », (4 + 4 + 1) / 3 = 3 balles.
+
+Cette notation, inventée dans les années 1980, a permis aux jongleurs de découvrir de nouvelles figures par le calcul. Elle montre que le jonglage est aussi un art du rythme et de la structure, proche de la musique.
+
 ## Exemple guidé
 
 Comparer un numéro classique et une pièce contemporaine.

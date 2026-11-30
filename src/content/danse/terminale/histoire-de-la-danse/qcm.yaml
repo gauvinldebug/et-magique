@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Années 1970.
   revoir: cours
+- question: '*Café Müller* (1978) est une pièce de :'
+  choix:
+  - Merce Cunningham
+  - Maurice Béjart
+  - Pina Bausch
+  - Martha Graham
+  bonne: 2
+  explication: Des danseurs se heurtent aux chaises d'un café.
+  revoir: cours
+- question: '*Le Sacre du printemps* (1913) est chorégraphié par :'
+  choix:
+  - Pina Bausch
+  - Vaslav Nijinski
+  - Marius Petipa
+  - Isadora Duncan
+  bonne: 1
+  explication: Pour les Ballets russes de Diaghilev.
+  revoir: cours
