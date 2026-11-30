@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Elle modifie le résultat.
   revoir: cours
+- question: Une micropipette P200 prélève…
+  choix:
+  - jusqu'à 20 L
+  - jusqu'à 200 µL
+  - jusqu'à 200 mL
+  - exactement 2 mL
+  bonne: 1
+  explication: Volume maximal.
+  revoir: cours

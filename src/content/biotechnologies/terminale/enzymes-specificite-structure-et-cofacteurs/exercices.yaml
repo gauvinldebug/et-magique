@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le NAD⁺ est un coenzyme, pas une enzyme ; l'enzyme est la LDH.</mark>
+- titre: Site actif
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi une enzyme ne catalyse-t-elle qu'une réaction précise ?
+  indice: Complémentarité.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Son site actif a une forme et des acides aminés complémentaires d''un substrat précis : c''est la spécificité de substrat (et d''action).</mark>'

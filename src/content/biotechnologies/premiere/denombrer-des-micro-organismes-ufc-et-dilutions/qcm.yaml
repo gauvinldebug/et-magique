@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Volume total 10 mL.
   revoir: cours
+- question: Une dilution au 1/100 correspond à…
+  choix:
+  - 10²
+  - 10⁻¹
+  - 100 mL
+  - 10⁻²
+  bonne: 3
+  explication: Facteur de dilution 100.
+  revoir: cours

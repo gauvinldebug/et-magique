@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les puits doivent être côté cathode pour que l'ADN traverse le gel.</mark>
+- titre: Marqueur de taille
+  difficulte: 2
+  type: application
+  enonce: |
+    Sur un gel, un fragment migre entre les bandes de 500 et 1 000 pb du marqueur. Que peut-on dire de sa taille ?
+  indice: Comparer.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Sa taille est comprise entre 500 et 1 000 paires de bases ; une droite d'étalonnage (log taille / distance) permet de l'estimer plus précisément.</mark>

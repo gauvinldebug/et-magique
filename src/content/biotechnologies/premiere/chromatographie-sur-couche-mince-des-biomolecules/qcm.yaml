@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Coloration violette.
   revoir: cours
+- question: En CCM, la phase stationnaire est…
+  choix:
+  - la cuve
+  - la plaque de silice
+  - l'éluant
+  - le dépôt
+  bonne: 1
+  explication: L'éluant est la phase mobile.
+  revoir: cours

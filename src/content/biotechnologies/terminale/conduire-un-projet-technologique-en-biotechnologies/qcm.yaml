@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Absence de preuve.
   revoir: cours
+- question: Répéter un essai permet…
+  choix:
+  - d'éviter les témoins
+  - de changer d'hypothèse
+  - de gagner du temps
+  - d'évaluer la fidélité des résultats
+  bonne: 3
+  explication: Dispersion des mesures.
+  revoir: cours

@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Seules les 150 colonies blanches contiennent probablement le gène.</mark>
+- titre: Bouts cohésifs
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi coupe-t-on le plasmide et le gène avec la même enzyme de restriction ?
+  indice: Extrémités complémentaires.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les extrémités cohésives obtenues sont complémentaires et s'apparient ; la ligase les relie.</mark>

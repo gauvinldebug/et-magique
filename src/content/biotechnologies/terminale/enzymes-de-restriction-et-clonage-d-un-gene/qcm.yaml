@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Colle.
   revoir: cours
+- question: Une enzyme de restriction reconnaît…
+  choix:
+  - n'importe quelle séquence
+  - les protéines
+  - l'ARN uniquement
+  - une séquence palindromique spécifique
+  bonne: 3
+  explication: Comme GAATTC pour EcoRI.
+  revoir: cours

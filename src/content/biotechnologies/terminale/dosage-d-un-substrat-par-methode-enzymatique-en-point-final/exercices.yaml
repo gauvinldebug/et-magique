@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Le résultat n''est pas valable : il faut diluer et recommencer.</mark>'
+- titre: Calcul de concentration
+  difficulte: 3
+  type: application
+  enonce: |
+    Glucose : étalon à 1,0 g/L, absorbance 0,40 ; essai : 0,30. Calcule la glycémie.
+  indice: Proportionnalité.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,30 / 0,40 × 1,0 = 0,75 g/L.</mark>

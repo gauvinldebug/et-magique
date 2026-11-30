@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Rester dans la gamme.
   revoir: cours
+- question: Un étalon est…
+  choix:
+  - un échantillon inconnu
+  - un blanc
+  - un indicateur coloré
+  - une solution de concentration connue
+  bonne: 3
+  explication: Il sert à étalonner.
+  revoir: cours

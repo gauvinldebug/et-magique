@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Milieu synthétique.
   revoir: cours
+- question: Une bactérie aérobie stricte pousse en gélose profonde…
+  choix:
+  - pas du tout
+  - uniquement en surface
+  - dans tout le tube
+  - uniquement au fond
+  bonne: 1
+  explication: Elle a besoin de dioxygène.
+  revoir: cours

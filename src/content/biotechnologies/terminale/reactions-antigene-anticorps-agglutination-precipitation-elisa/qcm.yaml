@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Non-identité.
   revoir: cours
+- question: Une réaction de précipitation concerne…
+  choix:
+  - des lipides
+  - des antigènes solubles
+  - des cellules entières
+  - des virus uniquement
+  bonne: 1
+  explication: L'agglutination concerne les antigènes particulaires.
+  revoir: cours

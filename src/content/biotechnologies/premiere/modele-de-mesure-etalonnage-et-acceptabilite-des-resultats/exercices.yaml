@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Seul un étalon de contrôle permet de vérifier la justesse.</mark>
+- titre: Écart entre essais
+  difficulte: 2
+  type: application
+  enonce: |
+    Deux essais donnent 4,8 et 5,2 g/L. L'écart acceptable est de 0,5 g/L. Le résultat est-il acceptable ? Que rendre ?
+  indice: Comparer l'écart.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Écart de 0,4 g/L, acceptable ; on rend la moyenne, 5,0 g/L.</mark>

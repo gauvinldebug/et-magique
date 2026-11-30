@@ -59,3 +59,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>ΔrG''° = −16,7 kJ/mol : la réaction couplée est spontanée.</mark>'
+- titre: Couplage
+  difficulte: 2
+  type: application
+  enonce: |
+    Une réaction A → B a ΔrG'° = +14 kJ/mol. Elle est couplée à l'hydrolyse de l'ATP (−30,5 kJ/mol). Le couplage est-il favorable ?
+  indice: Additionner.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>ΔrG''° global = −16,5 kJ/mol < 0 : la réaction couplée est spontanée.</mark>'

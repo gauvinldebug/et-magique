@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Coloration des protéines.
   revoir: cours
+- question: L'ADN migre vers l'anode car il est…
+  choix:
+  - hydrophobe
+  - chargé négativement
+  - chargé positivement
+  - neutre
+  bonne: 1
+  explication: Groupements phosphate.
+  revoir: cours

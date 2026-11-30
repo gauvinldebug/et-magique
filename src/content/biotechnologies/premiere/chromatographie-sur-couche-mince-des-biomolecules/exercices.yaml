@@ -50,3 +50,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Le chromatogramme n''est pas exploitable : refaire avec des dépôts de 2 à 3 mm.</mark>'
+- titre: Front de solvant
+  difficulte: 2
+  type: application
+  enonce: |
+    Une tache migre de 3,0 cm et le front de solvant de 7,5 cm. Calcule le Rf.
+  indice: Distance tache / distance front.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rf = 3,0 / 7,5 = 0,40.</mark>

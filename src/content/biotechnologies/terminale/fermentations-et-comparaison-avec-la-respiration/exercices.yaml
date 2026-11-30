@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La fermentation lactique produit 2 ATP par glucose, tous issus de la glycolyse.</mark>
+- titre: Rendement en ATP
+  difficulte: 2
+  type: application
+  enonce: |
+    La fermentation donne 2 ATP par glucose, la respiration environ 30. Combien de glucose une levure doit-elle fermenter pour produire autant d'ATP qu'avec 1 glucose respiré ?
+  indice: Division.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 15 molécules de glucose.</mark>

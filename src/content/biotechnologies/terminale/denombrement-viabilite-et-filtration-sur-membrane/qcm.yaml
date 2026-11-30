@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: 0,1 mL étalé.
   revoir: cours
+- question: La filtration sur membrane convient aux échantillons…
+  choix:
+  - gazeux
+  - peu contaminés et liquides
+  - solides
+  - très concentrés
+  bonne: 1
+  explication: On concentre les bactéries sur le filtre.
+  revoir: cours

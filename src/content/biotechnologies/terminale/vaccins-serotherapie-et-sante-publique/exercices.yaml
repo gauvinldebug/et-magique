@@ -59,3 +59,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>La vaccination protège aussi les autres : elle maintient la protection collective.</mark>'
+- titre: Couverture vaccinale
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour stopper la rougeole, environ 95 % de la population doit être immunisée. Dans une école de 400 élèves, combien doivent l'être au minimum ?
+  indice: Pourcentage.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>380 élèves.</mark>

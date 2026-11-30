@@ -62,3 +62,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Très fidèle mais pas juste : erreur systématique de +0,31 mL à corriger.</mark>'
+- titre: Coefficient de variation
+  difficulte: 2
+  type: application
+  enonce: |
+    Une série a une moyenne de 50 mg/L et un écart-type de 1,5 mg/L. Calcule le coefficient de variation.
+  indice: CV = s / moyenne.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>CV = 3 %.</mark>

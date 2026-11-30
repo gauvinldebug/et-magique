@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Le résultat n''est pas valable : réisoler, vérifier la pureté et refaire la galerie.</mark>'
+- titre: Test oxydase
+  difficulte: 2
+  type: application
+  enonce: |
+    Une bactérie Gram négatif est oxydase positive. Peut-elle être une entérobactérie ?
+  indice: Les entérobactéries sont oxydase négative.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : les entérobactéries sont oxydase négative ; on oriente vers un autre groupe (Pseudomonas par exemple).</mark>'

@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les LTc détruisent les cellules infectées, pas les virus libres (rôle des anticorps).</mark>
+- titre: Cellule présentatrice
+  difficulte: 2
+  type: application
+  enonce: |
+    Quel est le rôle d'une cellule dendritique dans la réponse adaptative ?
+  indice: Présenter l'antigène.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle capte l'antigène, migre vers les ganglions et présente des peptides antigéniques sur ses molécules du CMH aux lymphocytes T.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Propriété intellectuelle.
   revoir: cours
+- question: BLAST sert à…
+  choix:
+  - compter des colonies
+  - mesurer un pH
+  - comparer une séquence à une banque de séquences
+  - colorer un gel
+  bonne: 2
+  explication: Alignement de séquences.
+  revoir: cours

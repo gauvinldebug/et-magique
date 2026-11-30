@@ -59,3 +59,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>O₂ est réduit en H₂O en fin de chaîne ; le CO₂ vient du glucose.</mark>
+- titre: Bilan global
+  difficulte: 2
+  type: application
+  enonce: |
+    Écris l'équation bilan de la respiration du glucose et indique où a lieu chaque grande étape.
+  indice: Cytoplasme, mitochondrie.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O ; glycolyse dans le cytoplasme, cycle de Krebs dans la matrice mitochondriale, chaîne respiratoire dans la membrane interne.</mark>

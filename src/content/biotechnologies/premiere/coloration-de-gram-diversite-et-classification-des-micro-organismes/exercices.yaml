@@ -47,3 +47,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le résultat est faux à cause d'un défaut de manipulation ; il faut refaire la coloration avec une décoloration courte et des témoins.</mark>
+- titre: Étapes de la coloration
+  difficulte: 2
+  type: application
+  enonce: |
+    Range dans l'ordre : décoloration à l'alcool, violet de gentiane, safranine, lugol.
+  indice: Coloration, mordançage, décoloration, contre-coloration.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Violet de gentiane, lugol, décoloration à l'alcool, safranine.</mark>

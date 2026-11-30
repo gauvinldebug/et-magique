@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Il faut un microscope électronique : seul il résout des détails de cette taille.</mark>'
+- titre: MET ou MEB
+  difficulte: 2
+  type: application
+  enonce: |
+    On veut voir l'intérieur d'une bactérie (ribosomes, membrane). Microscope électronique à transmission ou à balayage ?
+  indice: Coupe ou surface.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>À transmission (MET), sur coupe fine ; le MEB montre la surface en relief.</mark>

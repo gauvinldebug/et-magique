@@ -62,3 +62,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Garder la mesure, chercher une erreur réelle, et répéter l'essai.</mark>
+- titre: Planifier
+  difficulte: 2
+  type: application
+  enonce: |
+    Un projet vise à comparer l'efficacité de trois désinfectants. Propose une variable testée, une variable mesurée et deux paramètres fixés.
+  indice: Un seul facteur varie.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Testée : le désinfectant. Mesurée : le nombre d''UFC après traitement. Fixés : temps de contact, souche et inoculum.</mark>'

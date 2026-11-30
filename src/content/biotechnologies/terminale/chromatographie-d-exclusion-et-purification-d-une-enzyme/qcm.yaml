@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Localisation.
   revoir: cours
+- question: L'activité spécifique augmente au cours d'une purification car…
+  choix:
+  - on dilue
+  - on élimine les protéines contaminantes
+  - on ajoute de l'enzyme
+  - on chauffe
+  bonne: 1
+  explication: Plus d'activité par mg de protéine.
+  revoir: cours

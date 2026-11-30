@@ -59,3 +59,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>C''est l''effet hyperchrome : l''ADN s''est dénaturé.</mark>'
+- titre: Pourcentage de bases
+  difficulte: 2
+  type: application
+  enonce: |
+    Un ADN double brin contient 22 % de thymine. Calcule le pourcentage de guanine.
+  indice: A = T, C = G.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>A = 22 %, donc C + G = 56 % et G = 28 %.</mark>

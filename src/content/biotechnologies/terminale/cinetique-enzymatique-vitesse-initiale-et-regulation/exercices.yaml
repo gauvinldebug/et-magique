@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>vi = 0,12 mmol·L⁻¹·min⁻¹, mesurée au début.</mark>
+- titre: Km
+  difficulte: 3
+  type: application
+  enonce: |
+    Une enzyme a une vitesse maximale de 100 µmol/min. Avec [S] = Km, quelle est la vitesse initiale ?
+  indice: Définition de Km.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>50 µmol/min : Km est la concentration en substrat donnant la moitié de la vitesse maximale.</mark>'

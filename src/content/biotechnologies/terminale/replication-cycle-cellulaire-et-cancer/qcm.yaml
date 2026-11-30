@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Les cellules s'empilent.
   revoir: cours
+- question: Un oncogène est…
+  choix:
+  - un gène qui empêche toujours le cancer
+  - un virus
+  - un médicament
+  - un gène dont l'activation excessive favorise le cancer
+  bonne: 3
+  explication: Les gènes suppresseurs de tumeur freinent la division.
+  revoir: cours

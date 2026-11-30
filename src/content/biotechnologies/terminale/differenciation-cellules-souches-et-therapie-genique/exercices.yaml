@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Aucun gène n''est perdu : ils sont réprimés, et la reprogrammation le prouve.</mark>'
+- titre: Totipotence
+  difficulte: 2
+  type: application
+  enonce: |
+    Range de la plus à la moins large : cellule pluripotente, cellule totipotente, cellule multipotente.
+  indice: Nombre de types cellulaires possibles.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Totipotente, pluripotente, multipotente.</mark>

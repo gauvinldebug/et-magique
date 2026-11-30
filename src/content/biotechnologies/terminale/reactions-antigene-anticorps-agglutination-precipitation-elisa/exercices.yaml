@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>La série est invalide : il faut refaire l''ELISA.</mark>'
+- titre: Groupe AB
+  difficulte: 2
+  type: application
+  enonce: |
+    Un sang agglutine avec le sérum anti-A et avec le sérum anti-B. Quel est son groupe ?
+  indice: Antigènes présents.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Groupe AB (antigènes A et B présents).</mark>

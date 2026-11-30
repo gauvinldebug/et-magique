@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>La concentration est fausse : il faut tout recommencer.</mark>'
+- titre: Dilution en série
+  difficulte: 2
+  type: application
+  enonce: |
+    On réalise trois dilutions successives au 1/10. Quel est le facteur de dilution final ?
+  indice: Les facteurs se multiplient.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>1 000 (dilution 10⁻³).</mark>

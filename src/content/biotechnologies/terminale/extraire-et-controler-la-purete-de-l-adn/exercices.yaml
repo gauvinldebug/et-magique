@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>On ne peut juger ni de la pureté ni de l'intégrité à l'œil.</mark>
+- titre: Quantité d'ADN
+  difficulte: 2
+  type: application
+  enonce: |
+    Un extrait dilué au 1/10 a une absorbance de 0,25 à 260 nm (1 unité = 50 µg/mL). Calcule la concentration de l'extrait.
+  indice: Facteur de dilution.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,25 × 50 × 10 = 125 µg/mL.</mark>

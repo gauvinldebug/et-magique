@@ -47,3 +47,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La paillasse est désinfectée, pas stérile.</mark>
+- titre: Désinfecter ou stériliser
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour chaque situation, choisis désinfection ou stérilisation : la paillasse avant une manipulation ; un milieu de culture ; des pinces chirurgicales.
+  indice: Réduire ou détruire tout.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Paillasse : désinfection. Milieu de culture et pinces : stérilisation.</mark>'

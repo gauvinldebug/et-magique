@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Le test est trop précoce : il faut le refaire après la fenêtre sérologique, et consulter pour un éventuel TPE.</mark>'
+- titre: Prévention
+  difficulte: 2
+  type: application
+  enonce: |
+    Cite trois moyens de prévention de la transmission du VIH.
+  indice: Sexuelle, sanguine, materno-fœtale.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le préservatif, la PrEP (traitement préventif), le dépistage et le traitement des personnes infectées (charge virale indétectable, non transmissible).</mark>

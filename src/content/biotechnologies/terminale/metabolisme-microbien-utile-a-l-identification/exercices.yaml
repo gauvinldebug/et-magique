@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La bactérie a poussé sur les peptones ; elle n'utilise pas le glucide testé.</mark>
+- titre: Test de l'uréase
+  difficulte: 2
+  type: application
+  enonce: |
+    Sur milieu urée-indole, le milieu vire au rose-rouge. Que conclure ?
+  indice: Alcalinisation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La bactérie possède une uréase : l''urée hydrolysée libère de l''ammoniac qui alcalinise le milieu (virage du rouge de phénol).</mark>'

@@ -50,3 +50,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il faut confirmer par une coloration de Gram montrant un seul type de cellules.</mark>
+- titre: Méthode des quadrants
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi flambe-t-on (ou change-t-on) l'öse entre chaque quadrant lors d'un isolement ?
+  indice: Diluer l'inoculum.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour diminuer le nombre de bactéries déposées à chaque quadrant et obtenir des colonies isolées dans le dernier.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Mutation ou transfert.
   revoir: cours
+- question: Un agent bactéricide…
+  choix:
+  - ralentit seulement leur croissance
+  - les colore
+  - les nourrit
+  - tue les bactéries
+  bonne: 3
+  explication: 'Bactériostatique : arrête la croissance.'
+  revoir: cours

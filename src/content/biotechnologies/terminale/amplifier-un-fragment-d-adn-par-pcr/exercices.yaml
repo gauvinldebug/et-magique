@@ -56,3 +56,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>La série est invalide : refaire la PCR avec des réactifs neufs, en respectant la marche en avant.</mark>'
+- titre: Durée d'une PCR
+  difficulte: 2
+  type: application
+  enonce: |
+    Un cycle de PCR dure 2 min 30 s. Combien de temps pour 30 cycles ? Combien de copies théoriques à partir de 10 molécules ?
+  indice: 2ⁿ.
+  etapes:
+  - type: calcul
+    titre: Durée
+    texte: 30 × 2,5 = 75 min.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1 h 15 et 10 × 2³⁰ ≈ 1,1 × 10¹⁰ copies.</mark>

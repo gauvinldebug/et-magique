@@ -59,3 +59,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les sentinelles reconnaissent des motifs partagés par des groupes de microbes, pas une espèce précise.</mark>
+- titre: Barrières naturelles
+  difficulte: 2
+  type: application
+  enonce: |
+    Cite trois barrières naturelles contre les micro-organismes.
+  indice: Peau, muqueuses, sécrétions.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La peau, le mucus et les cils des voies respiratoires, l'acidité de l'estomac (ou le lysozyme des larmes).</mark>
