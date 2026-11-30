@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>les tableaux volés (qui ont été volés).</mark>
+- titre: Participe présent
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : un enfant qui pleure ; l'année prochaine (« qui vient »).
+  indice: Infinitif + d, puis terminaison de l'adjectif.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>ein weinendes Kind ; das kommende Jahr.</mark>
+- titre: Participe passé épithète
+  difficulte: 3
+  type: application
+  enonce: |
+    Traduire : la ville détruite ; un livre bien écrit.
+  indice: Le participe passé se décline comme un adjectif.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>die zerstörte Stadt ; ein gut geschriebenes Buch.</mark>

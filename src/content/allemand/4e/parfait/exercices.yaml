@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Ich bin nach Paris gefahren.</mark>
+- titre: Haben ou sein
+  difficulte: 2
+  type: application
+  enonce: |
+    Compléter : a) Ich ___ nach Berlin gefahren. b) Wir ___ Pizza gegessen. c) Er ___ spät aufgestanden.
+  indice: 'Déplacement ou changement d''état : sein.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) bin ; b) haben ; c) ist.</mark>
+- titre: Les participes
+  difficulte: 2
+  type: application
+  enonce: |
+    Donner le participe passé : spielen, sehen, kaufen, schreiben, besuchen.
+  indice: Besuchen n'a pas de ge-.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>gespielt, gesehen, gekauft, geschrieben, besucht.</mark>

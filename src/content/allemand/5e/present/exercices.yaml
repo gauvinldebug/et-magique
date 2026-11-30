@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Wir fahren nach Berlin.</mark>
+- titre: Conjuguer sein et haben
+  difficulte: 1
+  type: application
+  enonce: |
+    Conjuguer sein et haben avec ich, du, er.
+  indice: Verbes irréguliers.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>ich bin, du bist, er ist ; ich habe, du hast, er hat.</mark>
+- titre: Le changement de voyelle
+  difficulte: 2
+  type: application
+  enonce: |
+    Conjuguer avec du et er : fahren, lesen, essen.
+  indice: a → ä, e → ie, e → i.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>du fährst, er fährt ; du liest, er liest ; du isst, er isst.</mark>

@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Ich denke, dass Sport wichtig ist.</mark>
+- titre: Introduire un argument
+  difficulte: 2
+  type: application
+  enonce: |
+    Donner trois expressions pour structurer un texte argumentatif.
+  indice: Erstens, außerdem, zum Schluss.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Erstens… ; Außerdem… ; Zum Schluss… (ou : Einerseits… andererseits…).</mark>'
+- titre: Conclure
+  difficulte: 2
+  type: methode
+  enonce: |
+    Rédiger une conclusion de deux phrases : « Sollte man das Handy in der Schule verbieten? »
+  indice: Zusammenfassend…
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple : Zusammenfassend kann man sagen, dass das Handy nützlich sein kann. Man sollte es aber nur im Unterricht benutzen, wenn der Lehrer es erlaubt.</mark>'

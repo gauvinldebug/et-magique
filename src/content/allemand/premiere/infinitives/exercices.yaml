@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Ich muss arbeiten.</mark>
+- titre: Zu + infinitif
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : J'ai envie de voyager. Il est important d'apprendre les langues.
+  indice: Zu devant l'infinitif.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ich habe Lust zu reisen. Es ist wichtig, Sprachen zu lernen.</mark>
+- titre: Um… zu
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : J'apprends l'allemand pour travailler à Berlin.
+  indice: But, même sujet.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ich lerne Deutsch, um in Berlin zu arbeiten.</mark>

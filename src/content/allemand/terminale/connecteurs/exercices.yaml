@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>« Je viens donc ». Aussi = auch.</mark>
+- titre: Trotzdem
+  difficulte: 2
+  type: application
+  enonce: |
+    Relier avec trotzdem : Es regnet. Wir gehen spazieren.
+  indice: 'Trotzdem est un adverbe : il compte comme premier élément.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Es regnet, trotzdem gehen wir spazieren.</mark>
+- titre: Obwohl
+  difficulte: 3
+  type: application
+  enonce: |
+    Relier avec obwohl : Er ist müde. Er arbeitet weiter.
+  indice: Obwohl introduit une subordonnée.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Obwohl er müde ist, arbeitet er weiter.</mark>

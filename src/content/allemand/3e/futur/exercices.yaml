@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>« Elle va devenir médecin » : werden + nom = devenir.</mark>'
+- titre: Conjuguer werden
+  difficulte: 1
+  type: application
+  enonce: |
+    Conjuguer werden au présent à toutes les personnes.
+  indice: Attention à du et er.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie/Sie werden.</mark>
+- titre: Le futur
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : a) Je ferai mes devoirs demain. b) Nous partirons en Allemagne.
+  indice: Werden + infinitif en fin de phrase.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) Ich werde morgen meine Hausaufgaben machen. b) Wir werden nach Deutschland fahren.</mark>

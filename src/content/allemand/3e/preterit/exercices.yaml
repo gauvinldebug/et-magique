@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Gestern ging ich ins Kino.</mark>
+- titre: Verbes faibles
+  difficulte: 1
+  type: application
+  enonce: |
+    Mettre au prétérit : a) ich spiele ; b) wir machen ; c) er wohnt.
+  indice: Radical + -te.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) ich spielte ; b) wir machten ; c) er wohnte.</mark>
+- titre: Verbes forts
+  difficulte: 2
+  type: application
+  enonce: |
+    Mettre au prétérit : a) ich gehe ; b) er kommt ; c) wir sehen ; d) sie (elle) ist.
+  indice: Changement de voyelle, pas de -te.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) ich ging ; b) er kam ; c) wir sahen ; d) sie war.</mark>

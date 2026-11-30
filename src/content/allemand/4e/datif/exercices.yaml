@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Kannst du mir helfen?</mark>
+- titre: Les articles au datif
+  difficulte: 1
+  type: application
+  enonce: |
+    Mettre au datif : der Mann, die Frau, das Kind, die Kinder (pluriel).
+  indice: dem, der, dem, den + -n.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>dem Mann, der Frau, dem Kind, den Kindern.</mark>
+- titre: Le cadeau
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : Je donne un livre à mon frère.
+  indice: Le destinataire est au datif.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ich gebe meinem Bruder ein Buch.</mark>

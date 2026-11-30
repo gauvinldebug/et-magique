@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Der Junge, dem ich helfe, ist mein Bruder.</mark>
+- titre: Le pronom relatif
+  difficulte: 2
+  type: application
+  enonce: |
+    Relier : Das ist der Mann. Ich habe ihn gestern gesehen.
+  indice: Le relatif prend le genre de l'antécédent et le cas de sa fonction.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Das ist der Mann, den ich gestern gesehen habe.</mark>
+- titre: Au datif
+  difficulte: 3
+  type: application
+  enonce: |
+    Relier : Das ist die Freundin. Ich helfe ihr.
+  indice: Helfen + datif.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Das ist die Freundin, der ich helfe.</mark>

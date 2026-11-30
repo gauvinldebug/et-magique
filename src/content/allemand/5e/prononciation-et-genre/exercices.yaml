@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>die Sonne (féminin en allemand).</mark>
+- titre: Le genre des terminaisons
+  difficulte: 2
+  type: application
+  enonce: |
+    Donner l'article : Zeitung, Mädchen, Freiheit, Häuschen.
+  indice: '-ung et -heit : féminin ; -chen : neutre.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>die Zeitung, das Mädchen, die Freiheit, das Häuschen.</mark>
+- titre: Prononcer ei et ie
+  difficulte: 1
+  type: application
+  enonce: |
+    Comment se prononcent « mein » et « Liebe » ?
+  indice: On prononce la deuxième lettre.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>« ei » se dit [aï] (main) ; « ie » se dit [i] long (libe).</mark>

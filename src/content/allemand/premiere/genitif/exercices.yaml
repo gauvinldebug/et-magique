@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Das Büro des Direktors ist hier.</mark>
+- titre: Le génitif
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : a) la voiture de mon père ; b) le début du film.
+  indice: 'Masculin et neutre : -s.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) das Auto meines Vaters ; b) der Anfang des Films.</mark>
+- titre: Wegen et trotz
+  difficulte: 3
+  type: application
+  enonce: |
+    Traduire : À cause de la pluie, nous restons à la maison. Malgré le froid, il sort.
+  indice: Wegen, trotz + génitif.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Wegen des Regens bleiben wir zu Hause. Trotz der Kälte geht er hinaus.</mark>

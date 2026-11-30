@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Ich bin müde, weil ich früh aufstehe.</mark>
+- titre: La particule
+  difficulte: 1
+  type: application
+  enonce: |
+    Construire au présent : a) aufstehen (ich, um 7 Uhr) ; b) einkaufen (wir, heute).
+  indice: La particule va à la fin.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) Ich stehe um 7 Uhr auf. b) Wir kaufen heute ein.</mark>
+- titre: Avec un modal
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduire : Je dois ranger ma chambre (aufräumen).
+  indice: Le verbe séparable reste entier à l'infinitif.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ich muss mein Zimmer aufräumen.</mark>

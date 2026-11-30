@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Das ist ein Hund.</mark>
+- titre: Le complément d'objet
+  difficulte: 1
+  type: application
+  enonce: |
+    Compléter : Ich habe ___ Hund (ein), ___ Katze (eine) und ___ Pferd (ein).
+  indice: Seul le masculin change.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>einen Hund, eine Katze, ein Pferd.</mark>
+- titre: Kein
+  difficulte: 2
+  type: application
+  enonce: |
+    Mettre à la négation : Ich habe einen Bruder.
+  indice: Kein se décline comme ein.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ich habe keinen Bruder.</mark>
