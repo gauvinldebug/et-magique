@@ -49,3 +49,16 @@ exercices:
   - type: conc
     titre: La conséquence
     texte: '<mark>Les truites manquent de dioxygène</mark> : elles fuient vers des eaux plus fraîches ou meurent. L''eau chaude contient moins de dioxygène.'
+- titre: L'aquarium et la pompe
+  difficulte: 3
+  type: methode
+  enonce: |
+    Pourquoi installe-t-on une pompe qui fait des bulles dans un aquarium ? Que risquent les poissons sans elle si l'eau est chaude ?
+  indice: Les poissons prélèvent le dioxygène dissous.
+  etapes:
+  - type: calcul
+    titre: La pompe
+    texte: Les bulles enrichissent l'eau en dioxygène dissous.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une eau chaude contient moins de dioxygène</mark> : sans pompe, les poissons risquent l''asphyxie.'

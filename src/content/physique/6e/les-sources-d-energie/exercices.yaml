@@ -41,3 +41,29 @@ exercices:
         titre: Conclusion
         texte: >-
           <mark>L'électricité est renouvelable ou non selon la source qui l'a produite</mark> : vent et Soleil d'un côté, gaz et charbon de l'autre.
+  - titre: L'éolienne
+    difficulte: 2
+    type: application
+    enonce: |
+      Quelle est la source d'énergie d'une éolienne ? Est-elle renouvelable ? Sous quelle forme l'éolienne fournit-elle l'énergie ?
+    indice: Que fait tourner les pales ?
+    etapes:
+    - type: calcul
+      titre: Source
+      texte: Le vent, qui se renouvelle sans cesse.
+    - type: conc
+      titre: Réponse
+      texte: <mark>Le vent, source renouvelable ; l'éolienne fournit de l'énergie électrique.</mark>
+  - titre: La voiture à essence
+    difficulte: 3
+    type: methode
+    enonce: |
+      Écrire la chaîne d'énergie d'une voiture à essence. Pourquoi le moteur chauffe-t-il ?
+    indice: Entrée, convertisseur, sorties.
+    etapes:
+    - type: calcul
+      titre: Chaîne
+      texte: Énergie chimique (essence) → moteur → énergie de mouvement, et chaleur.
+    - type: conc
+      titre: Réponse
+      texte: '<mark>Une grande partie de l''énergie de l''essence part en chaleur</mark> : c''est pour cela que le moteur chauffe.'

@@ -40,3 +40,32 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>Les deux ont raison</mark>. Lina est immobile par rapport au manège, et elle tourne par rapport à sa mère.
+  - titre: La balle lancée
+    difficulte: 2
+    type: application
+    enonce: |
+      Un enfant lance une balle vers un ami. Quelle est la forme de la trajectoire de la balle ? Et celle d'une bille lâchée sans élan ?
+    indice: Rectiligne, circulaire ou curviligne ?
+    etapes:
+    - type: calcul
+      titre: Balle lancée
+      texte: 'Elle monte puis redescend en décrivant une courbe : trajectoire curviligne.'
+    - type: conc
+      titre: Réponse
+      texte: <mark>Curviligne pour la balle lancée, rectiligne pour la bille lâchée.</mark>
+  - titre: Le manège
+    difficulte: 3
+    type: methode
+    enonce: |
+      Sur un manège, Lina est assise sur un cheval de bois. Son père la regarde depuis le sol. Lina est-elle immobile ? Décrire sa trajectoire pour son père.
+    indice: Tout dépend de l'objet de référence.
+    etapes:
+    - type: calcul
+      titre: Par rapport au manège
+      texte: 'Lina ne bouge pas : elle reste sur son cheval.'
+    - type: calcul
+      titre: Par rapport au sol
+      texte: Elle tourne autour de l'axe du manège.
+    - type: conc
+      titre: Réponse
+      texte: <mark>Immobile par rapport au manège, en mouvement circulaire pour son père.</mark>

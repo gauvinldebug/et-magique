@@ -66,3 +66,16 @@ exercices:
         titre: Le calibre
         texte: >-
           <mark>L'intensité dépasse 200 mA : il faut passer à un calibre plus grand</mark>, par exemple 10 A.
+  - titre: La loi des nœuds
+    difficulte: 3
+    type: methode
+    enonce: |
+      Dans un circuit en dérivation, l'ampèremètre de la branche principale indique 0,45 A. La première lampe est traversée par 0,20 A. Quelle intensité traverse la seconde ?
+    indice: L'intensité dans la branche principale est la somme des intensités des branches.
+    etapes:
+    - type: calcul
+      titre: Loi des nœuds
+      texte: $I_2 = 0{,}45 - 0{,}20 = 0{,}25$ A.
+    - type: conc
+      titre: Réponse
+      texte: <mark>0,25 A.</mark>

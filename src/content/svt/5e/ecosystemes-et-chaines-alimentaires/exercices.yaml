@@ -49,3 +49,19 @@ exercices:
   - type: conc
     titre: L'effet
     texte: '<mark>Les loups limitent le nombre de cerfs, ce qui laisse les arbres repousser</mark> : retirer ou remettre un maillon change tout l''écosystème.'
+- titre: Le réseau de la mare
+  difficulte: 3
+  type: methode
+  enonce: |
+    Dans une mare : les algues sont mangées par les têtards et les escargots, les têtards par les libellules (larves) et les poissons, les poissons par le héron. Que se passe-t-il si les poissons disparaissent ?
+  indice: Cherche qui mange les poissons et qui est mangé par eux.
+  etapes:
+  - type: calcul
+    titre: Au-dessus
+    texte: Le héron perd une source de nourriture.
+  - type: calcul
+    titre: En dessous
+    texte: Les têtards, moins mangés, deviennent plus nombreux.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Toute la chaîne est perturbée</mark> : le héron manque de nourriture, les têtards se multiplient.'

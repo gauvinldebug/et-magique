@@ -60,3 +60,16 @@ exercices:
       - type: conc
         titre: Les gestes
         texte: <mark>Baisser le volume et faire des pauses régulières</mark>, ou limiter la durée d'écoute.
+  - titre: L'écho dans la montagne
+    difficulte: 3
+    type: methode
+    enonce: |
+      Un randonneur crie face à une falaise et entend l'écho 2 s plus tard. Le son se propage à 340 m/s dans l'air. À quelle distance est la falaise ?
+    indice: Le son fait l'aller et le retour.
+    etapes:
+    - type: calcul
+      titre: Distance parcourue
+      texte: $340 \times 2 = 680$ m.
+    - type: conc
+      titre: Réponse
+      texte: <mark>La falaise est à $680 \div 2 = 340$ m.</mark>

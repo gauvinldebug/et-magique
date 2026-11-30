@@ -49,3 +49,19 @@ exercices:
   - type: conc
     titre: L'explication
     texte: <mark>À cette époque, l'Amérique du Sud et l'Afrique étaient collées</mark> ; les continents se sont séparés ensuite. C'est un argument en faveur du mouvement des plaques.
+- titre: La vitesse de l'Atlantique
+  difficulte: 3
+  type: methode
+  enonce: |
+    L'Atlantique s'ouvre d'environ 2 cm par an. De combien s'est-il élargi depuis le voyage de Christophe Colomb en 1492 ?
+  indice: Calcule le nombre d'années.
+  etapes:
+  - type: calcul
+    titre: Années
+    texte: Environ $2026 - 1492 = 534$ ans.
+  - type: calcul
+    titre: Élargissement
+    texte: $534 \times 2 = 1\,068$ cm.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Environ 10 m</mark> : imperceptible pour nous, énorme sur des millions d''années.'

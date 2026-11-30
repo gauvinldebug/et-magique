@@ -49,3 +49,19 @@ exercices:
   - type: conc
     titre: L'avantage
     texte: <mark>Larves et adultes ne se font pas concurrence pour la nourriture</mark>.
+- titre: Mesurer la croissance
+  difficulte: 3
+  type: methode
+  enonce: |
+    Une plantule mesure 2 cm le lundi, 5 cm le jeudi et 11 cm le lundi suivant. A-t-elle poussé plus vite au début ou à la fin ?
+  indice: Calcule la croissance par jour pour chaque période.
+  etapes:
+  - type: calcul
+    titre: Lundi-jeudi
+    texte: '3 cm en 3 jours : 1 cm par jour.'
+  - type: calcul
+    titre: Jeudi-lundi
+    texte: '6 cm en 4 jours : 1,5 cm par jour.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Plus vite à la fin.</mark>

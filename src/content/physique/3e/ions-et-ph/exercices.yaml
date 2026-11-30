@@ -65,3 +65,16 @@ exercices:
       - type: conc
         titre: La sécurité
         texte: <mark>Le détartrant et la lessive</mark>, très acide et très basique, sont corrosifs pour la peau. Le soda est acide, mais beaucoup moins agressif.
+  - titre: Acide ou basique ?
+    difficulte: 3
+    type: brevet
+    enonce: |
+      On mesure le pH de trois solutions : jus de citron 2,5 ; eau du robinet 7,2 ; eau savonneuse 10. Classer chacune. Laquelle contient le plus d'ions $\mathrm{H^+}$ ?
+    indice: 'pH < 7 : acide ; pH > 7 : basique.'
+    etapes:
+    - type: calcul
+      titre: Classement
+      texte: Citron acide, eau du robinet presque neutre (légèrement basique), eau savonneuse basique.
+    - type: conc
+      titre: Réponse
+      texte: <mark>Le jus de citron, au pH le plus bas, contient le plus d'ions $\mathrm{H^+}$.</mark>

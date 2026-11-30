@@ -49,3 +49,16 @@ exercices:
   - type: conc
     titre: La température
     texte: <mark>La levure travaille bien à température douce, très peu au froid</mark>.
+- titre: Le fromage
+  difficulte: 3
+  type: methode
+  enonce: |
+    Comment passe-t-on du lait au fromage ? Quel est le rôle des micro-organismes ?
+  indice: Pense aux bactéries et aux moisissures.
+  etapes:
+  - type: calcul
+    titre: Transformation
+    texte: Des bactéries transforment le lait et le font cailler ; des moisissures participent à l'affinage de certains fromages.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les micro-organismes transforment le lait en fromage</mark> : ils sont utiles en alimentation.'

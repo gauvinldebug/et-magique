@@ -63,3 +63,19 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>Le bois flotte (0,90 < 1), l'aluminium coule (2,7 > 1)</mark>.
+  - titre: Le bouchon et la bille
+    difficulte: 3
+    type: methode
+    enonce: |
+      Un bouchon de 2 g occupe 8 cm³. Une bille d'acier de 31,6 g occupe 4 cm³. Calculer leurs masses volumiques et dire s'ils flottent sur l'eau.
+    indice: '$\rho = \frac{m}{V}$ ; l''eau : 1 g/cm³.'
+    etapes:
+    - type: calcul
+      titre: Bouchon
+      texte: $2 \div 8 = 0{,}25$ g/cm³.
+    - type: calcul
+      titre: Bille
+      texte: $31{,}6 \div 4 = 7{,}9$ g/cm³.
+    - type: conc
+      titre: Réponse
+      texte: <mark>Le bouchon flotte, la bille coule.</mark>

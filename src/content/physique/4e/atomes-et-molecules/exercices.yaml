@@ -61,3 +61,19 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>Un gaz se comprime, un liquide presque pas</mark>, à cause de l'espace entre les particules.
+  - titre: La combustion du méthane
+    difficulte: 3
+    type: methode
+    enonce: |
+      Dans l'équation $\mathrm{CH_4 + 2\,O_2 \rightarrow CO_2 + 2\,H_2O}$, compter les atomes de chaque sorte avant et après la flèche.
+    indice: N'oublie pas les nombres devant les formules.
+    etapes:
+    - type: calcul
+      titre: Avant
+      texte: 'C : 1 ; H : 4 ; O : 4.'
+    - type: calcul
+      titre: Après
+      texte: 'C : 1 ; H : 4 ; O : $2 + 2 = 4$.'
+    - type: conc
+      titre: Réponse
+      texte: '<mark>Les mêmes atomes en même nombre : l''équation est ajustée.</mark>'

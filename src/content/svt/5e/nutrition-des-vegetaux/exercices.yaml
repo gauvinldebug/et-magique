@@ -49,3 +49,16 @@ exercices:
   - type: conc
     titre: La conclusion
     texte: <mark>La masse vient de l'eau absorbée et du CO₂ de l'air</mark>, pas de la terre.
+- titre: La plante dans le noir
+  difficulte: 3
+  type: methode
+  enonce: |
+    On place une plante dans un placard pendant deux semaines, en l'arrosant. Elle jaunit et dépérit. Expliquer.
+  indice: De quoi la plante a-t-elle besoin pour fabriquer sa matière ?
+  etapes:
+  - type: calcul
+    titre: Le manque
+    texte: Sans lumière, la photosynthèse ne se fait pas.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Privée de lumière, la plante ne produit plus sa matière organique</mark> et utilise ses réserves jusqu'à dépérir.

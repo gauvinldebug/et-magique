@@ -65,3 +65,19 @@ exercices:
       - type: conc
         titre: L'obstacle à 80 m
         texte: <mark>Le conducteur attentif s'arrête 10 m avant, celui au téléphone percute l'obstacle</mark>, encore lancé.
+  - titre: Le vélo et le camion
+    difficulte: 3
+    type: brevet
+    enonce: |
+      Un cycliste de 80 kg (vélo compris) roule à 10 m/s. Un camion de 20 000 kg roule à 2 m/s. Lequel a la plus grande énergie cinétique ?
+    indice: $E_c = \frac{1}{2} m v^2$.
+    etapes:
+    - type: calcul
+      titre: Cycliste
+      texte: $\frac{1}{2} \times 80 \times 10^2 = 4\,000$ J.
+    - type: calcul
+      titre: Camion
+      texte: $\frac{1}{2} \times 20\,000 \times 2^2 = 40\,000$ J.
+    - type: conc
+      titre: Réponse
+      texte: '<mark>Le camion, dix fois plus</mark>, malgré sa vitesse plus faible : sa masse est 250 fois plus grande.'

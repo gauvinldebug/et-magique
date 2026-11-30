@@ -49,3 +49,16 @@ exercices:
   - type: conc
     titre: Le conseil
     texte: <mark>Zéro alcool, zéro tabac pendant la grossesse</mark>, car ils atteignent le fœtus.
+- titre: La pilule
+  difficulte: 3
+  type: methode
+  enonce: |
+    Comment agit la pilule contraceptive la plus courante ? Protège-t-elle des infections sexuellement transmissibles ?
+  indice: Elle contient des hormones.
+  etapes:
+  - type: calcul
+    titre: Action
+    texte: 'Ses hormones empêchent l''ovulation : pas d''ovule, pas de fécondation.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Elle bloque l''ovulation mais ne protège pas des IST</mark> : seul le préservatif le fait.'

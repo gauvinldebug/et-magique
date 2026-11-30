@@ -49,3 +49,19 @@ exercices:
   - type: conc
     titre: L'explication
     texte: '<mark>L''entraînement a rendu le cœur du cycliste plus fort</mark> : il éjecte plus de sang à chaque contraction, donc il peut battre moins souvent.'
+- titre: La fréquence cardiaque maximale
+  difficulte: 3
+  type: methode
+  enonce: |
+    On estime la fréquence cardiaque maximale par la formule $220 - \text{âge}$. Pour un élève de 14 ans, la calculer. Pendant une course, son cœur bat à 180 battements par minute : quel pourcentage de son maximum est-ce ?
+  indice: Calcule d'abord le maximum.
+  etapes:
+  - type: calcul
+    titre: Maximum
+    texte: $220 - 14 = 206$ battements par minute.
+  - type: calcul
+    titre: Pourcentage
+    texte: $\frac{180}{206} \approx 0{,}87$.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Environ 87 % de son maximum</mark> : un effort intense.'

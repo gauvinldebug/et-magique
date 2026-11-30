@@ -57,3 +57,19 @@ exercices:
       - type: conc
         titre: Le classement
         texte: <mark>Lune, Terre, Soleil, système solaire, Voie lactée, Univers observable</mark>.
+  - titre: Le voyage vers Proxima
+    difficulte: 3
+    type: brevet
+    enonce: |
+      L'étoile Proxima du Centaure est à environ 4,2 années-lumière. Une sonde actuelle voyage à environ 60 000 km/h. Sachant qu'une année-lumière vaut environ $9{,}5 \times 10^{12}$ km, combien d'années mettrait-elle ?
+    indice: Calcule la distance en km, puis la durée en heures.
+    etapes:
+    - type: calcul
+      titre: Distance
+      texte: $4{,}2 \times 9{,}5 \times 10^{12} \approx 4 \times 10^{13}$ km.
+    - type: calcul
+      titre: Durée
+      texte: $\frac{4 \times 10^{13}}{6 \times 10^4} \approx 6{,}7 \times 10^8$ h, soit environ $\frac{6{,}7 \times 10^8}{8\,760} \approx 76\,000$ ans.
+    - type: conc
+      titre: Réponse
+      texte: <mark>Environ 76 000 ans.</mark>

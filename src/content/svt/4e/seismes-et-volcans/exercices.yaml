@@ -49,3 +49,16 @@ exercices:
   - type: conc
     titre: La déduction
     texte: '<mark>Ces lignes correspondent à des zones actives</mark> : les limites des plaques. Le centre de l''Australie est au milieu d''une plaque, une zone calme.'
+- titre: Le temps des ondes
+  difficulte: 3
+  type: methode
+  enonce: |
+    Les ondes sismiques se propagent à environ 6 km/s. Une station est à 300 km de l'épicentre. Combien de temps après le séisme les ondes y arrivent-elles ?
+  indice: Durée = distance ÷ vitesse.
+  etapes:
+  - type: calcul
+    titre: Durée
+    texte: $300 \div 6 = 50$ s.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 50 secondes.</mark>

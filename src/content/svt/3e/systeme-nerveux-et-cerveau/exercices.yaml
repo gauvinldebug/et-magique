@@ -49,3 +49,19 @@ exercices:
   - type: conc
     titre: La douleur
     texte: '<mark>Le message de douleur arrive au cerveau un peu plus tard</mark> : la main est déjà retirée quand on prend conscience de la brûlure.'
+- titre: L'alcool au volant
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Le temps de réaction d'un conducteur passe de 1 s à 1,5 s après avoir bu. À 90 km/h (25 m/s), quelle distance supplémentaire parcourt-il avant de freiner ?
+  indice: Distance = vitesse × durée.
+  etapes:
+  - type: calcul
+    titre: Sans alcool
+    texte: $25 \times 1 = 25$ m.
+  - type: calcul
+    titre: Avec alcool
+    texte: $25 \times 1{,}5 = 37{,}5$ m.
+  - type: conc
+    titre: Réponse
+    texte: <mark>12,5 m de plus</mark>, parce que l'alcool ralentit le traitement des messages nerveux.

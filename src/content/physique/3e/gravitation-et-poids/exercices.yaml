@@ -66,3 +66,19 @@ exercices:
       - type: conc
         titre: Le coefficient
         texte: <mark>9,8 N/kg, l'intensité de la pesanteur terrestre $g$</mark>.
+  - titre: Sur Mars
+    difficulte: 3
+    type: brevet
+    enonce: |
+      Un rover a une masse de 900 kg. Calculer son poids sur Terre ($g = 9{,}8$ N/kg) et sur Mars ($g = 3{,}7$ N/kg). Sa masse change-t-elle ?
+    indice: $P = m \times g$.
+    etapes:
+    - type: calcul
+      titre: Sur Terre
+      texte: $900 \times 9{,}8 = 8\,820$ N.
+    - type: calcul
+      titre: Sur Mars
+      texte: $900 \times 3{,}7 = 3\,330$ N.
+    - type: conc
+      titre: Réponse
+      texte: <mark>8 820 N sur Terre, 3 330 N sur Mars ; la masse reste 900 kg.</mark>

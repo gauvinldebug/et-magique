@@ -64,3 +64,19 @@ exercices:
       - type: conc
         titre: En plein air
         texte: <mark>Dans un lieu fermé, le dioxygène manquerait et il se formerait du monoxyde de carbone</mark>, un gaz mortel.
+  - titre: La bougie sous le verre
+    difficulte: 3
+    type: methode
+    enonce: |
+      On recouvre une bougie allumée d'un verre retourné. Elle s'éteint au bout de quelques secondes. Expliquer pourquoi, puis indiquer comment montrer qu'il s'est formé du dioxyde de carbone.
+    indice: Une combustion a besoin de deux réactifs.
+    etapes:
+    - type: calcul
+      titre: Extinction
+      texte: 'Le dioxygène de l''air contenu dans le verre est consommé : la combustion s''arrête.'
+    - type: calcul
+      titre: Test
+      texte: 'On verse un peu d''eau de chaux dans le verre et on agite : elle se trouble.'
+    - type: conc
+      titre: Réponse
+      texte: <mark>Plus de dioxygène, plus de combustion ; l'eau de chaux troublée prouve la présence de $\mathrm{CO_2}$.</mark>

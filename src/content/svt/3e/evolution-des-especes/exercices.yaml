@@ -49,3 +49,19 @@ exercices:
   - type: conc
     titre: La sélection
     texte: '<mark>Seuls les résistants ont survécu et se sont reproduits</mark> : leurs descendants ont hérité de la résistance. C''est la sélection naturelle.'
+- titre: La phalène du bouleau
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Au XIXe siècle en Angleterre, les troncs noircis par la pollution des usines voient se multiplier les papillons phalènes de forme sombre, auparavant rares. Expliquer ce changement.
+  indice: Les oiseaux repèrent les papillons visibles.
+  etapes:
+  - type: calcul
+    titre: Avant
+    texte: Sur les troncs clairs, les formes claires sont cachées ; les sombres sont mangées.
+  - type: calcul
+    titre: Après
+    texte: 'Sur les troncs noirs, c''est l''inverse : les sombres survivent et se reproduisent davantage.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>C''est la sélection naturelle</mark> : le milieu favorise la forme la mieux camouflée.'

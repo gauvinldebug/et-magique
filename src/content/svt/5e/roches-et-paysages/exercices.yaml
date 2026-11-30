@@ -50,3 +50,16 @@ exercices:
   - type: conc
     titre: Le milieu
     texte: '<mark>Il y avait la mer</mark> : les coquillages marins le montrent. Le paysage a beaucoup changé depuis.'
+- titre: Le galet
+  difficulte: 3
+  type: methode
+  enonce: |
+    Pourquoi les cailloux d'une rivière sont-ils arrondis près de l'embouchure et anguleux près de la source ?
+  indice: Pense au transport par l'eau.
+  etapes:
+  - type: calcul
+    titre: Le transport
+    texte: Pendant leur trajet, les cailloux s'entrechoquent et frottent le fond.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Plus ils ont voyagé, plus leurs angles ont été usés</mark> : c''est l''érosion par le transport.'
