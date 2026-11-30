@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Le sens compte.
   revoir: cours
+- question: 'Un modèle affine convient quand les écarts successifs sont :'
+  choix:
+  - nuls
+  - toujours négatifs
+  - à peu près constants
+  - multipliés par un même nombre
+  bonne: 2
+  explication: Raison additive.
+  revoir: cours

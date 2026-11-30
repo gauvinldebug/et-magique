@@ -59,3 +59,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>90 h est fiable ; 270 h n'est qu'une indication.</mark>
+- titre: Point moyen
+  difficulte: 2
+  type: application
+  enonce: |
+    Heures de formation (x) : 2, 4, 6, 8. Pièces produites (y) : 30, 34, 40, 44. Calcule les coordonnées du point moyen.
+  indice: Moyennes.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>G(5 ; 37).</mark>

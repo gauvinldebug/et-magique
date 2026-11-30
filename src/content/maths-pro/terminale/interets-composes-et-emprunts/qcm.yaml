@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Total remboursé − capital.
   revoir: cours
+- question: 'À intérêts composés, les intérêts :'
+  choix:
+  - restent constants
+  - sont versés une seule fois
+  - n'existent pas
+  - s'ajoutent au capital et produisent eux-mêmes des intérêts
+  bonne: 3
+  explication: Suite géométrique.
+  revoir: cours

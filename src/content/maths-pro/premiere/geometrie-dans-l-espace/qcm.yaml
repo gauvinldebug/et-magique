@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Abscisse, ordonnée, altitude.
   revoir: cours
+- question: 'Le volume d''une boule de rayon R est :'
+  choix:
+  - 4 π R²
+  - 2 π R
+  - 4/3 π R³
+  - π R²
+  bonne: 2
+  explication: 4 π R² est son aire.
+  revoir: cours

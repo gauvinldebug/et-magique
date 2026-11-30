@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Offre 1 moins chère ; offre 2 plus douce pour la trésorerie au début.</mark>
+- titre: Première ligne d'un tableau
+  difficulte: 2
+  type: application
+  enonce: |
+    Emprunt de 12 000 € à 5 % par an, annuité constante 2 771,70 €. Calcule les intérêts, l'amortissement et le capital restant après la première année.
+  indice: Intérêts = capital × taux.
+  etapes:
+  - type: calcul
+    titre: Intérêts
+    texte: 12 000 × 0,05 = 600 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Amortissement 2 171,70 € ; capital restant 9 828,30 €.</mark>

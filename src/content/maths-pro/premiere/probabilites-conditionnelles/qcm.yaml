@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: 1 − 0,35.
   revoir: cours
+- question: 'P(A ∩ B) se calcule par :'
+  choix:
+  - P(A) × P_A(B)
+  - P(A) + P(B)
+  - P_A(B) / P(A)
+  - 1 − P(A)
+  bonne: 0
+  explication: Formule des probabilités composées.
+  revoir: cours

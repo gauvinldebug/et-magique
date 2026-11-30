@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Aucun point commun.
   revoir: cours
+- question: 'Pour f(x) = a(x − x₁)(x − x₂) avec a < 0, f est positive :'
+  choix:
+  - nulle part
+  - entre les racines
+  - à l'extérieur des racines
+  - partout
+  bonne: 1
+  explication: Signe de a à l'extérieur.
+  revoir: cours

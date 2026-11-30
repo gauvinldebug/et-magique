@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: '<mark>90 dB, puis environ 93 dB à deux : le casque est obligatoire dans les deux cas.</mark>'
+- titre: Temps de doublement
+  difficulte: 3
+  type: application
+  enonce: |
+    Un capital placé à 4 % par an double au bout de combien d'années ?
+  indice: 1,04^n = 2.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: n = log 2 / log 1,04 ≈ 17,7.
+  - type: conc
+    titre: Réponse
+    texte: <mark>18 ans.</mark>

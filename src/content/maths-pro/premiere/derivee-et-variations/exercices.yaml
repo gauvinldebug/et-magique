@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: '<mark>Le coût est minimal pour 20 meubles : 700 €.</mark>'
+- titre: Recette maximale
+  difficulte: 3
+  type: bac
+  enonce: |
+    La recette d'un atelier est R(x) = −2x² + 80x (en euros, x objets). Pour quel x est-elle maximale ?
+  indice: R'(x) = 0.
+  etapes:
+  - type: calcul
+    titre: Dérivée
+    texte: R'(x) = −4x + 80, nulle pour x = 20.
+  - type: conc
+    titre: Réponse
+    texte: <mark>20 objets, recette maximale R(20) = 800 €.</mark>

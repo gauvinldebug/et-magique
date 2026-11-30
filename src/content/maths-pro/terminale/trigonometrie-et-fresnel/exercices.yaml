@@ -68,3 +68,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>La tension dépasse 10 V pendant environ 6,7 ms par période, soit un tiers du temps.</mark>
+- titre: Valeur efficace
+  difficulte: 2
+  type: application
+  enonce: |
+    Une tension s'écrit u(t) = 325 sin(100πt). Calcule sa fréquence et sa valeur efficace.
+  indice: U = Umax / √2.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>f = 50 Hz ; U ≈ 230 V.</mark>

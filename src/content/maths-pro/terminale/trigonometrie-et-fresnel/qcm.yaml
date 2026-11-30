@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Un sinus reste entre −1 et 1.
   revoir: cours
+- question: 'La période de sin(ωt) est :'
+  choix:
+  - ω/2π
+  - ω
+  - 2π
+  - 2π/ω
+  bonne: 3
+  explication: T = 2π/ω.
+  revoir: cours

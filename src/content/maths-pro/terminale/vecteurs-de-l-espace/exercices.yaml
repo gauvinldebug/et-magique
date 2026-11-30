@@ -65,3 +65,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le câble doit être raccourci d'environ 12,95 m.</mark>
+- titre: Distance entre deux points
+  difficulte: 2
+  type: application
+  enonce: |
+    Calcule la distance entre A(1 ; 2 ; 3) et B(3 ; 5 ; 9).
+  indice: Norme de AB.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>AB(2 ; 3 ; 6), norme √(4 + 9 + 36) = 7.</mark>

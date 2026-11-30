@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Environ 193 bornes en 2027 ; plus de 300 en 2029 si la tendance se maintient.</mark>
+- titre: Modèle exponentiel
+  difficulte: 3
+  type: application
+  enonce: |
+    Un parc de bornes de recharge est modélisé par y = 120 × 1,25^x (x en années depuis 2024). Estime le parc en 2028.
+  indice: x = 4.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 120 × 1,25⁴ ≈ 293.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 293 bornes.</mark>

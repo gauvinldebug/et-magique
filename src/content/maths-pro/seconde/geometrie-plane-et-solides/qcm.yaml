@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: (MN) parallèle à (BC).
   revoir: cours
+- question: 'Le volume d''un pavé droit de 2 m × 3 m × 4 m vaut :'
+  choix:
+  - 9 m³
+  - 24 m²
+  - 52 m³
+  - 24 m³
+  bonne: 3
+  explication: Longueur × largeur × hauteur.
+  revoir: cours

@@ -65,3 +65,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Ajouter une constante déplace la courbe sans changer ses variations.</mark>
+- titre: Lire un tableau
+  difficulte: 1
+  type: application
+  enonce: |
+    x : 0, 1, 2, 3 ; f(x) : 5, 7, 9, 11. Donne f(2) et l'antécédent de 11. La fonction est-elle affine ?
+  indice: Écarts réguliers.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>f(2) = 9 ; antécédent de 11 : 3 ; oui, f(x) = 2x + 5.</mark>'

@@ -50,3 +50,13 @@ exercices:
   - type: conc
     titre: Réponse attendue
     texte: <mark>Une page claire qui permet, plus tard, de situer ce chapitre dans le parcours du personnage.</mark>
+- titre: Évolution d'un personnage
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour un personnage de roman lu en classe, explique comment repérer son évolution entre le début et la fin.
+  indice: Situation, valeurs, relations.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Comparer sa situation, ses relations et ses convictions au début et à la fin, et relever l'épreuve qui le transforme.</mark>

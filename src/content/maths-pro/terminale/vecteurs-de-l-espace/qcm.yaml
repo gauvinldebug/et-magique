@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: On ajoute coordonnée par coordonnée.
   revoir: cours
+- question: 'Deux vecteurs de l''espace sont colinéaires si :'
+  choix:
+  - leur somme est nulle
+  - ils sont orthogonaux
+  - leurs coordonnées sont proportionnelles
+  - ils ont la même norme
+  bonne: 2
+  explication: u = k v.
+  revoir: cours

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: La fonction inverse est décroissante.
   revoir: cours
+- question: 'La dérivée de f(x) = 5x − 3 est :'
+  choix:
+  - −3
+  - 5x
+  - '2'
+  - '5'
+  bonne: 3
+  explication: Fonction affine.
+  revoir: cours

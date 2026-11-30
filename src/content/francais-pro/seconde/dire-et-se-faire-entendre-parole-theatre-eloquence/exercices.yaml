@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Phrase finale possible
     texte: <mark>« Un lieu pour souffler, c'est un lycée où l'on travaille mieux. »</mark>
+- titre: Monologue et aparté
+  difficulte: 2
+  type: application
+  enonce: |
+    Distingue monologue et aparté.
+  indice: Seul ou non.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le monologue est prononcé par un personnage seul en scène ; l'aparté est une réplique que les autres personnages présents sont censés ne pas entendre.</mark>

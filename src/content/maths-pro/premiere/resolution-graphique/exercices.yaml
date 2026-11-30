@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>La pièce reste moins chaude que le four jusqu'à 15 minutes, où elle l'atteint (470 °C).</mark>
+- titre: Comparer deux tarifs
+  difficulte: 2
+  type: bac
+  enonce: |
+    Le tarif A est représenté par une droite passant par (0 ; 20) et (10 ; 70), le tarif B par une droite passant par l'origine et (10 ; 80). À partir de combien d'unités B devient-il plus cher ?
+  indice: Trouver les équations puis l'intersection.
+  etapes:
+  - type: calcul
+    titre: Équations
+    texte: 'A : y = 5x + 20. B : y = 8x.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>8x > 5x + 20 pour x > 6,67 : à partir de 7 unités, B est plus cher.</mark>'

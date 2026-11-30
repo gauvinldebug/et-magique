@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>48 € d'intérêt et 2 448 € après 8 mois ; 2 436 € après 180 jours.</mark>
+- titre: Prix TTC
+  difficulte: 2
+  type: application
+  enonce: |
+    Un article coûte 85 € HT. TVA 20 %. Calcule le prix TTC, puis le prix après une remise de 15 % sur le TTC.
+  indice: Coefficients 1,2 puis 0,85.
+  etapes:
+  - type: calcul
+    titre: TTC
+    texte: 85 × 1,2 = 102 €.
+  - type: conc
+    titre: Réponse
+    texte: <mark>102 € TTC, puis 86,70 € après remise.</mark>

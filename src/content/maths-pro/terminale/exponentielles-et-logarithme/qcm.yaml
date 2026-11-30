@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: x = 10⁻².
   revoir: cours
+- question: 'log(a × b) est égal à :'
+  choix:
+  - log a + log b
+  - log a × log b
+  - log(a + b)
+  - log a − log b
+  bonne: 0
+  explication: Propriété fondamentale.
+  revoir: cours

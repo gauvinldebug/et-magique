@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le pylône mesure 6,6 m.</mark>
+- titre: Périmètre d'un terrain
+  difficulte: 2
+  type: application
+  enonce: |
+    Un terrain rectangulaire mesure 24 m sur 18 m. Calcule son périmètre, son aire et sa diagonale.
+  indice: Pythagore.
+  etapes:
+  - type: calcul
+    titre: Diagonale
+    texte: √(24² + 18²) = √900.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Périmètre 84 m, aire 432 m², diagonale 30 m.</mark>

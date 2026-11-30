@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>5,2 % de non-conformes, dont environ 54 % de type B, alors que B ne représente que 40 % des joints.</mark>
+- titre: Arbre de production
+  difficulte: 2
+  type: application
+  enonce: |
+    Une usine a deux machines : A produit 60 % des pièces avec 3 % de défauts, B 40 % avec 5 %. Calcule la probabilité qu'une pièce soit défectueuse.
+  indice: Probabilités totales.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 0,6 × 0,03 + 0,4 × 0,05 = 0,018 + 0,020.
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,038, soit 3,8 %.</mark>

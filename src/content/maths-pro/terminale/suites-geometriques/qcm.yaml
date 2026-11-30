@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: 0 < q < 1.
   revoir: cours
+- question: 'Une suite géométrique de raison 1,03 modélise :'
+  choix:
+  - une hausse de 3 % par période
+  - une baisse de 3 %
+  - une hausse de 103 %
+  - une hausse de 3 unités
+  bonne: 0
+  explication: Coefficient multiplicateur.
+  revoir: cours

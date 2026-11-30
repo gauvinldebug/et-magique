@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: k < 0 inverse les variations.
   revoir: cours
+- question: 'Un antécédent de 4 par f(x) = x² est :'
+  choix:
+  - '4'
+  - '8'
+  - 2 ou −2
+  - '16'
+  bonne: 2
+  explication: x² = 4.
+  revoir: cours

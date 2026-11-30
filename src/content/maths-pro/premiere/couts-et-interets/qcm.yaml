@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: (300 + 300) / 100.
   revoir: cours
+- question: 'Le coût moyen se calcule par :'
+  choix:
+  - coût total / quantité
+  - coût total × quantité
+  - coût marginal + coût fixe
+  - prix − coût
+  bonne: 0
+  explication: Coût par unité produite.
+  revoir: cours

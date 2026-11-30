@@ -65,3 +65,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Moyenne d'environ 120,3 pièces ; 2 jours sous 100 ; 4 jours à 120 ou plus.</mark>
+- titre: Moyenne d'une liste
+  difficulte: 2
+  type: application
+  enonce: |
+    Écris une instruction qui calcule la moyenne de la liste L = [12, 15, 9, 14].
+  indice: sum et len.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>sum(L) / len(L), qui donne 12,5.</mark>

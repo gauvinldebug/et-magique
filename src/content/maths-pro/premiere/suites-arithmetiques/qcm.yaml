@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Lien avec les fonctions affines.
   revoir: cours
+- question: 'Une suite arithmétique de raison 0 est :'
+  choix:
+  - géométrique de raison 0
+  - constante
+  - croissante
+  - décroissante
+  bonne: 1
+  explication: Tous les termes sont égaux.
+  revoir: cours
