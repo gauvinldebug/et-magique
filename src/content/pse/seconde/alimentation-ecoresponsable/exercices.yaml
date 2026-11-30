@@ -71,3 +71,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le gaspillage se réduit en agissant à la fois sur l'organisation et sur les comportements.</mark>
+- titre: Empreinte carbone
+  difficulte: 2
+  type: application
+  enonce: |
+    Classe du plus au moins émetteur de gaz à effet de serre : 1 kg de bœuf, 1 kg de lentilles, 1 kg de poulet.
+  indice: Ruminants.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Bœuf, poulet, lentilles.</mark>

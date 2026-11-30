@@ -71,3 +71,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>L'épuration et la réduction des intrants protègent les milieux aquatiques.</mark>
+- titre: Économiser l'eau
+  difficulte: 2
+  type: application
+  enonce: |
+    Une douche de 10 min consomme 120 L. Combien d'eau économise-t-on par an en réduisant à 5 min chaque jour ?
+  indice: Moitié.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>60 L par jour, soit 21 900 L par an.</mark>

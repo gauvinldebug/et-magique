@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Réponse attendue
     texte: <mark>Les colonies participent largement aux deux guerres, et les peuples colonisés réclament ensuite davantage de droits, comme en 1943 et à Sétif en 1945.</mark>
+- titre: Verdun
+  difficulte: 2
+  type: application
+  enonce: |
+    Présente la bataille de Verdun en trois phrases : date, acteurs, bilan.
+  indice: '1916.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>De février à décembre 1916, Français et Allemands s'affrontent à Verdun dans une bataille d'usure. Environ 300 000 soldats y meurent. Elle symbolise l'enfer des tranchées.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Produits licites.
   revoir: cours
+- question: 'La nicotine est la substance qui crée :'
+  choix:
+  - le goudron
+  - le cancer directement
+  - le monoxyde de carbone
+  - la dépendance au tabac
+  bonne: 3
+  explication: Les goudrons sont cancérigènes.
+  revoir: cours

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Optimum autour de 37 °C.
   revoir: cours
+- question: 'Les plats cuisinés à l''avance doivent être refroidis :'
+  choix:
+  - jamais
+  - rapidement, de 63 °C à moins de 10 °C en moins de 2 h
+  - lentement à température ambiante
+  - au soleil
+  bonne: 1
+  explication: Refroidissement rapide.
+  revoir: cours

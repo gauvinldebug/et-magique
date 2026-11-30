@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Présente presque uniquement dans les produits animaux.
   revoir: cours
+- question: 'Les glucides complexes sont apportés surtout par :'
+  choix:
+  - l'huile
+  - la viande
+  - les sodas
+  - les féculents
+  bonne: 3
+  explication: Pain, pâtes, riz.
+  revoir: cours

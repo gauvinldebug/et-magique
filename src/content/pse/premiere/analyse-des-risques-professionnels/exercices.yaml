@@ -77,3 +77,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>La démarche conduit à des mesures hiérarchisées et justifiées.</mark>
+- titre: Approche par le risque
+  difficulte: 2
+  type: application
+  enonce: |
+    Dans un atelier de menuiserie, identifie un danger, une situation dangereuse et un dommage possible.
+  indice: Chaîne de l'accident.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Danger : la lame de scie. Situation : main près de la lame sans protecteur. Dommage : coupure grave ou amputation.</mark>'

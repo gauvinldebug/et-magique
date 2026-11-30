@@ -71,3 +71,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Une atteinte chronique se prévient en réduisant la charge avant d'apprendre à la porter.</mark>
+- titre: Port de charge
+  difficulte: 2
+  type: application
+  enonce: |
+    Décris trois gestes pour soulever une caisse en préservant son dos.
+  indice: Jambes, dos droit, proche.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Plier les jambes, garder le dos droit, tenir la charge près du corps (et ne pas tourner le buste en portant).</mark>

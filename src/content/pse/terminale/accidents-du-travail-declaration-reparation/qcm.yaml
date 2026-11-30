@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: La civile répare.
   revoir: cours
+- question: 'Les soins liés à un accident du travail sont pris en charge :'
+  choix:
+  - à 50 %
+  - pas du tout
+  - uniquement par la mutuelle
+  - à 100 % sans avance de frais
+  bonne: 3
+  explication: Grâce à la feuille d'accident.
+  revoir: cours

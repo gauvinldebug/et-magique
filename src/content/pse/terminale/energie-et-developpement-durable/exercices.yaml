@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Réduire la consommation combine choix collectifs et gestes quotidiens.</mark>
+- titre: Consommation d'un appareil
+  difficulte: 2
+  type: application
+  enonce: |
+    Un radiateur de 1 000 W fonctionne 5 h par jour pendant 120 jours. Le kWh coûte 0,25 €. Calcule le coût.
+  indice: E = P × t.
+  etapes:
+  - type: calcul
+    titre: Énergie
+    texte: 1 × 5 × 120 = 600 kWh.
+  - type: conc
+    titre: Réponse
+    texte: <mark>150 €.</mark>

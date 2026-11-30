@@ -68,3 +68,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Julie peut obtenir un rattrapage de salaire et des dommages et intérêts.</mark>
+- titre: Critères de discrimination
+  difficulte: 2
+  type: application
+  enonce: |
+    Cite quatre critères de discrimination interdits par la loi.
+  indice: Plus de 25 critères.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'origine, le sexe, l'âge, le handicap (ou la religion, l'orientation sexuelle, l'apparence physique…).</mark>

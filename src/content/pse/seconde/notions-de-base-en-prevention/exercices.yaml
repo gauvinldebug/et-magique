@@ -77,3 +77,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Chaque danger repéré est relié à une famille et à une mesure de prévention.</mark>
+- titre: Panneaux
+  difficulte: 2
+  type: application
+  enonce: |
+    Associe une forme et couleur à chaque type de panneau : obligation, interdiction, avertissement, secours.
+  indice: Codes couleur.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Obligation : rond bleu. Interdiction : rond rouge barré. Avertissement : triangle jaune. Secours : carré ou rectangle vert.</mark>'

@@ -77,3 +77,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Supprimer une protection engage lourdement l'employeur.</mark>
+- titre: Délais
+  difficulte: 2
+  type: application
+  enonce: |
+    Un salarié se blesse au travail. Quels sont ses délais et ceux de l'employeur pour déclarer l'accident ?
+  indice: 24 h et 48 h.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le salarié informe l'employeur dans les 24 heures ; l'employeur déclare à la CPAM dans les 48 heures.</mark>

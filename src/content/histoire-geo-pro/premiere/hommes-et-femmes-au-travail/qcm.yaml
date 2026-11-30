@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Elle met fin au travail forcé.
   revoir: cours
+- question: 'Le travail des enfants de moins de 8 ans est interdit en France en :'
+  choix:
+  - '1936'
+  - '1968'
+  - '1789'
+  - '1841'
+  bonne: 3
+  explication: Première loi sociale.
+  revoir: cours

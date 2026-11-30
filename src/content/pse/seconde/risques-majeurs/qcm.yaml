@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Consignes générales.
   revoir: cours
+- question: 'Le signal national d''alerte dure :'
+  choix:
+  - 10 secondes
+  - une heure
+  - il n'existe pas
+  - trois fois 1 min 41 s
+  bonne: 3
+  explication: Son montant et descendant.
+  revoir: cours

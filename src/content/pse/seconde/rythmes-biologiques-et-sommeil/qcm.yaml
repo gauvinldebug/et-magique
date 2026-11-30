@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Selon le Code du travail.
   revoir: cours
+- question: 'La lumière bleue des écrans le soir :'
+  choix:
+  - n'a aucun effet
+  - augmente la mélatonine
+  - retarde la sécrétion de mélatonine
+  - facilite l'endormissement
+  bonne: 2
+  explication: Elle décale l'horloge.
+  revoir: cours

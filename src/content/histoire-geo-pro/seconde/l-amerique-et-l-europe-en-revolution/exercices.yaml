@@ -59,3 +59,13 @@ exercices:
   - type: conc
     titre: Réponse attendue
     texte: <mark>Un récit ordonné qui montre le passage de la monarchie absolue à la République, avec dates et notions.</mark>
+- titre: Déclaration des droits
+  difficulte: 2
+  type: application
+  enonce: |
+    Cite deux principes de la Déclaration des droits de l'homme et du citoyen de 1789.
+  indice: Article 1.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les hommes naissent et demeurent libres et égaux en droits ; la souveraineté appartient à la nation (et la liberté d'expression).</mark>

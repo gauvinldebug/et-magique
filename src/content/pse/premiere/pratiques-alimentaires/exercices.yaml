@@ -68,3 +68,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Une pratique choisie peut être équilibrée si elle est bien organisée.</mark>
+- titre: Équilibre d'un repas
+  difficulte: 2
+  type: application
+  enonce: |
+    Complète ce repas pour le rendre équilibré : steak haché, frites.
+  indice: Groupes d'aliments.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ajouter des légumes (salade ou haricots verts), un produit laitier et un fruit, et boire de l'eau.</mark>

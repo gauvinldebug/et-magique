@@ -80,3 +80,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>La substitution est la mesure la plus efficace face à un produit très dangereux.</mark>
+- titre: Étiquetage
+  difficulte: 2
+  type: application
+  enonce: |
+    Que signifie le pictogramme flamme et quelles précautions prendre ?
+  indice: Inflammable.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Produit inflammable : le tenir loin des flammes et étincelles, le stocker dans un local ventilé, ne pas fumer à proximité.</mark>'

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Gratuit en pharmacie pour les moins de 26 ans.
   revoir: cours
+- question: 'La chlamydiose est une IST :'
+  choix:
+  - bactérienne
+  - virale
+  - parasitaire
+  - génétique
+  bonne: 0
+  explication: Elle se soigne par antibiotiques.
+  revoir: cours

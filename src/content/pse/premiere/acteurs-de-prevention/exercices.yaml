@@ -77,3 +77,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Chaque acteur agit pour comprendre l'accident et éviter qu'il se reproduise.</mark>
+- titre: Inspecteur du travail
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne deux pouvoirs de l'inspecteur du travail.
+  indice: Contrôle, sanction.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Entrer dans l'entreprise sans prévenir pour contrôler, dresser un procès-verbal (ou arrêter temporairement un chantier en cas de danger grave).</mark>

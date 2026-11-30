@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Issue et portée
     texte: <mark>L'URSS retire ses missiles, les États-Unis renoncent à envahir Cuba ; un « téléphone rouge » est installé pour éviter une nouvelle crise.</mark>
+- titre: Chute du mur
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi la chute du mur de Berlin (1989) est-elle un tournant ?
+  indice: Fin de la guerre froide.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle marque l'effondrement des régimes communistes d'Europe de l'Est, annonce la réunification allemande (1990) et la fin de l'URSS (1991).</mark>

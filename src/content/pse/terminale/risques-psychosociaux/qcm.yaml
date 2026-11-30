@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: L'une des six familles.
   revoir: cours
+- question: 'Le burn-out correspond à :'
+  choix:
+  - une blessure
+  - un congé
+  - un épuisement professionnel
+  - une maladie infectieuse
+  bonne: 2
+  explication: Syndrome d'épuisement.
+  revoir: cours

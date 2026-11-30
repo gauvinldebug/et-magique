@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Réponse attendue
     texte: <mark>Le même idéal du travail bien fait, dans des cadres différents.</mark>
+- titre: Tour de France
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce que le tour de France des compagnons ?
+  indice: Formation itinérante.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un parcours de ville en ville où le jeune compagnon apprend son métier auprès de différents maîtres, accueilli par la communauté compagnonnique.</mark>
