@@ -75,6 +75,27 @@ def rendu(pieces, somme):
 
 <mark>On essaie toutes les pièces pour chaque somme, mais chaque sous-somme n'est calculée qu'une fois.</mark>
 
+
+## Un autre exemple : compter les chemins dans une grille
+
+Un robot part du coin en haut à gauche d'une grille de $n$ lignes et $m$ colonnes. Il ne peut aller que **vers la droite** ou **vers le bas**. Combien de chemins mènent au coin en bas à droite ?
+
+**Les sous-problèmes.** Pour arriver dans la case $(i, j)$, le robot vient soit de la case au-dessus $(i-1, j)$, soit de la case à gauche $(i, j-1)$. Donc :
+$$\text{chemins}(i, j) = \text{chemins}(i-1, j) + \text{chemins}(i, j-1).$$
+
+Sur la première ligne et la première colonne, il n'y a qu'un seul chemin.
+
+```python
+def nb_chemins(n, m):
+    t = [[1] * m for _ in range(n)]
+    for i in range(1, n):
+        for j in range(1, m):
+            t[i][j] = t[i - 1][j] + t[i][j - 1]
+    return t[n - 1][m - 1]
+```
+
+Pour une grille $3 \times 3$, on trouve 6 chemins. La version récursive naïve recalculerait les mêmes cases des milliers de fois sur une grande grille ; le tableau calcule chaque case **une seule fois**, soit $n \times m$ opérations.
+
 ## Exemple guidé
 
 On monte un escalier de 5 marches, une ou deux marches à la fois. Combien y a-t-il de façons de monter ?

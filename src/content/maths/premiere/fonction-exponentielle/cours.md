@@ -92,6 +92,27 @@ Exemple : $\mathrm{e}^{2\corange{x} - 1} = \mathrm{e}^{\corange{x} + 3}$. Comme 
 
 Exemple : $\mathrm{e}^{\corange{x}^2} \ge \mathrm{e}^{4}$. On compare les exposants : $\corange{x}^2 \ge 4$, soit $\corange{x} \le -2$ ou $\corange{x} \ge 2$.
 
+
+## La courbe et sa tangente en 0
+
+La tangente à la courbe de $\exp$ au point d'abscisse $0$ a pour équation $y = \exp'(0)(x - 0) + \exp(0)$, c'est-à-dire
+$$y = x + 1.$$
+
+<div class="encadre">
+
+Pour tout réel $x$ : $\mathrm{e}^{x} \geqslant x + 1$. La courbe de l'exponentielle est **au-dessus** de sa tangente en $0$, et ne la touche qu'en ce point.
+
+</div>
+
+**Pourquoi ?** On étudie $g(x) = \mathrm{e}^{x} - x - 1$. Sa dérivée est $g'(x) = \mathrm{e}^{x} - 1$.
+
+- Si $x < 0$, $\mathrm{e}^{x} < 1$ donc $g'(x) < 0$ : $g$ est décroissante.
+- Si $x > 0$, $\mathrm{e}^{x} > 1$ donc $g'(x) > 0$ : $g$ est croissante.
+
+$g$ admet donc un minimum en $0$, qui vaut $g(0) = 1 - 0 - 1 = 0$. Ainsi $g(x) \geqslant 0$ pour tout $x$.
+
+**À quoi ça sert ?** Près de $0$, la courbe et la tangente sont presque confondues : $\mathrm{e}^{x} \approx 1 + x$ quand $x$ est petit. Par exemple $\mathrm{e}^{0{,}02} \approx 1{,}02$ (la calculatrice donne $1{,}0202\ldots$).
+
 ## Exemple guidé
 
 Étudie les variations de $f(\corange{x}) = (\corange{x} - 1)\mathrm{e}^{\corange{x}}$ sur $\mathbb{R}$.

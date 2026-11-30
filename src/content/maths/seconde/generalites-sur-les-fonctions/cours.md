@@ -66,6 +66,28 @@ On résume tout dans un **tableau de variations** : une flèche qui monte, une f
 
 Le **signe** de $\cbleu{f}$ : $\cbleu{f}(\corange{x}) > 0$ quand la courbe est au-dessus de l'axe des abscisses (au-dessus du niveau de la mer), négatif en dessous. On le résume dans un **tableau de signes**.
 
+
+## Fonctions paires et impaires
+
+Certaines courbes ont une symétrie qui se lit sur la formule.
+
+<div class="encadre">
+
+Soit $f$ définie sur un ensemble symétrique par rapport à $0$ (par exemple $\mathbb{R}$).
+
+- $f$ est **paire** si $f(-x) = f(x)$ pour tout $x$ : sa courbe est symétrique par rapport à l'**axe des ordonnées**.
+- $f$ est **impaire** si $f(-x) = -f(x)$ pour tout $x$ : sa courbe est symétrique par rapport à l'**origine** du repère.
+
+</div>
+
+**Exemples.**
+
+- $f(x) = x^2$ : $f(-x) = (-x)^2 = x^2 = f(x)$. Elle est paire.
+- $g(x) = x^3$ : $g(-x) = (-x)^3 = -x^3 = -g(x)$. Elle est impaire.
+- $h(x) = x^2 + x$ : $h(-1) = 0$ et $h(1) = 2$. On n'a ni $h(-1) = h(1)$, ni $h(-1) = -h(1)$ : elle n'est **ni paire ni impaire**. Un seul contre-exemple suffit.
+
+**À quoi ça sert ?** Si une fonction est paire ou impaire, il suffit de l'étudier pour $x \geqslant 0$ : l'autre moitié de la courbe s'obtient par symétrie.
+
 ## Exemple guidé
 
 Soit $f(x) = x^2 - 4x$ sur $[0\,;5]$. Calcule l'image de 1, trouve les antécédents de 0, puis décris les variations à partir d'un tableau de valeurs.

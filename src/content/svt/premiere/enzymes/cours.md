@@ -60,6 +60,27 @@ Le substrat se fixe dans le **site actif**, une petite poche formée par quelque
 
 Une cellule contient des milliers d'enzymes différentes, chacune catalysant une étape d'une chaîne de réactions (**métabolisme**). L'absence d'une seule enzyme, à cause d'une mutation, peut bloquer une chaîne entière : c'est le cas de nombreuses maladies métaboliques (phénylcétonurie, par exemple).
 
+
+## Mesurer une vitesse initiale
+
+On ne voit pas une enzyme travailler, mais on peut suivre la quantité de produit formé ou de réactif consommé.
+
+<div class="etape o">
+
+1. Dans une enceinte, on place une solution de glucose et une sonde à dioxygène reliée à un ordinateur (ExAO).
+2. On ajoute la glucose oxydase, une enzyme qui oxyde le glucose en consommant du dioxygène.
+3. La courbe de la concentration en dioxygène descend : la réaction a lieu.
+4. La **vitesse initiale** est la pente de la courbe au tout début, quand le substrat est encore abondant : on trace la tangente à l'origine et on lit sa pente.
+
+</div>
+
+En recommençant avec des concentrations de glucose croissantes, on observe :
+
+- d'abord, la vitesse initiale augmente avec la quantité de substrat ;
+- puis elle atteint un **plateau** : tous les sites actifs sont occupés, l'enzyme est **saturée**. Ajouter du substrat ne sert plus à rien.
+
+Ce plateau est une preuve indirecte du complexe enzyme-substrat : s'il n'y avait pas de site actif en nombre limité, la vitesse augmenterait sans fin.
+
 ## Document : la buse de Réaumur
 
 En 1752, René-Antoine Ferchault de Réaumur fait avaler à une buse de petits tubes de métal percés de trous, remplis de viande. L'oiseau les régurgite quelques heures plus tard. Le métal n'est pas écrasé, mais la viande à l'intérieur est en partie dissoute. Une génération plus tard, Lazzaro Spallanzani obtient la même digestion dans un récipient, avec du suc gastrique prélevé.

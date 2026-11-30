@@ -68,6 +68,17 @@ Les cellules dendritiques qui ont capturé un microbe partent ensuite vers les g
 
 L'ibuprofène et l'aspirine bloquent la fabrication des prostaglandines : ils réduisent douleur, fièvre et gonflement. Ils soulagent, mais ne détruisent pas le pathogène, et un usage inadapté peut freiner la défense.
 
+
+## Rapide, mais pas spécifique
+
+L'immunité innée a deux qualités et une limite.
+
+- **Elle est immédiate.** Les cellules et les molécules sont déjà là, prêtes : la réaction démarre en quelques minutes à quelques heures.
+- **Elle est très ancienne.** On la retrouve chez tous les animaux, et des mécanismes proches existent chez les plantes.
+- **Mais elle n'est pas spécifique.** Elle reconnaît des motifs communs à beaucoup de microbes, sans distinguer finement un virus de la grippe d'un autre virus. Et elle ne garde pas de mémoire : la deuxième rencontre avec le même microbe déclenche la même réponse que la première.
+
+Elle prépare pourtant la suite. Les **cellules dendritiques** qui ont capturé des fragments du pathogène quittent le tissu infecté et migrent vers les ganglions lymphatiques. Là, elles présentent ces fragments aux lymphocytes : c'est le point de départ de l'**immunité adaptative**, plus lente (plusieurs jours) mais spécifique et dotée de mémoire.
+
 ## Document : l'épine de Metchnikoff
 
 En 1882, Élie Metchnikoff observe au microscope des larves d'étoile de mer, transparentes. Il y plante une petite épine de rosier. Le lendemain, l'épine est entourée d'une masse de cellules mobiles, venues de tout le corps de la larve.
