@@ -60,6 +60,11 @@ Les **villes mondiales** (New York, Londres, Tokyo, Paris) dominent l'économie 
 
 **Document : une vue de La Défense depuis Paris.** Sur les photos prises depuis l'Arc de triomphe, on voit dans l'axe des Champs-Élysées une forêt de tours de verre, avec la Grande Arche au fond.
 
+<figure class="document">
+<a href="/documents/histoire/premiere/metropolisation-1.webp"><img src="/documents/histoire/premiere/metropolisation-1.webp" width="960" height="427" alt="Vue de Paris depuis l&#x27;Arc de triomphe : au loin, un groupe de tours de verre et la Grande Arche, au bout de l&#x27;avenue" loading="lazy" decoding="async"></a>
+<figcaption><strong>La Défense vue depuis l'Arc de triomphe, en 2023.</strong> <span class="credit">Photographie : Arthur Weidmann. <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="license noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:La_D%C3%A9fense_depuis_l%27Arc_de_Triomphe_Janvier_2023_(cropped).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : La Défense est le premier quartier d'affaires d'Europe par la surface de bureaux. Elle montre la fonction de commandement de Paris dans l'économie mondiale, à quelques kilomètres de quartiers bien plus pauvres.
 
 

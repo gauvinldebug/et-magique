@@ -67,6 +67,11 @@ Des désaccords sur la succession de Mahomet divisent les musulmans entre **sunn
 
 **Document : la salle de prière de la Grande Mosquée de Cordoue (VIIIe-Xe siècle).** Des centaines de colonnes soutiennent des arcs à deux étages, rayés de pierre blanche et de brique rouge, qui forment une véritable forêt de pierre.
 
+<figure class="document">
+<a href="/documents/histoire/5e/naissance-de-l-islam-2.webp"><img src="/documents/histoire/5e/naissance-de-l-islam-2.webp" width="960" height="594" alt="Salle de prière de la mosquée de Cordoue : une forêt de colonnes portant des arcs doubles rayés de rouge et de blanc" loading="lazy" decoding="async"></a>
+<figcaption><strong>La salle de prière de la Grande Mosquée de Cordoue.</strong> <span class="credit">Photographie : James Gordon. <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="license noopener">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Mosque_of_Cordoba.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : la mosquée est immense, ce qui montre la richesse et la puissance des califes de Cordoue. Les colonnes viennent en partie de bâtiments romains plus anciens : la civilisation musulmane réutilise l'héritage de l'Antiquité.
 
 ## Document : le dôme du Rocher

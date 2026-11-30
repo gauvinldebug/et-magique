@@ -60,6 +60,11 @@ L'**exode rural** vide une partie des campagnes. Les villes grandissent vite, av
 
 **Document : *La Gare Saint-Lazare*, Claude Monet, 1877.** Le tableau montre l'intérieur d'une gare parisienne, sous une grande verrière de fer et de verre. Une locomotive noire entre en crachant des nuages de vapeur bleus et blancs.
 
+<figure class="document">
+<a href="/documents/histoire/4e/revolution-industrielle-2.webp"><img src="/documents/histoire/4e/revolution-industrielle-2.webp" width="960" height="714" alt="Tableau de Monet : sous la verrière de la gare, une locomotive noire dans des nuages de vapeur bleue et blanche" loading="lazy" decoding="async"></a>
+<figcaption><strong>La Gare Saint-Lazare, Claude Monet, 1877.</strong> Musée d'Orsay, Paris. <span class="credit">Claude Monet, musée d'Orsay. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Saint-Lazare_Station_-_Google_Art_Project.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : la gare et la locomotive sont les symboles de l'industrie. Même les peintres s'intéressent à ce monde nouveau, fait de fer, de vitesse et de fumée.
 
 ## Document : La Forge de Menzel
