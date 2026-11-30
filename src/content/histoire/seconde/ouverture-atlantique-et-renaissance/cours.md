@@ -63,6 +63,11 @@ Dès 1550, à **Valladolid**, le moine **Bartolomé de Las Casas** dénonce les 
 
 **Document : *L'Homme de Vitruve*, Léonard de Vinci, vers 1490.** Ce dessin à l'encre montre un homme nu, bras et jambes écartés, inscrit à la fois dans un cercle et dans un carré, avec des notes sur les proportions du corps.
 
+<figure class="document">
+<a href="/documents/histoire/seconde/ouverture-atlantique-et-renaissance-2.webp"><img src="/documents/histoire/seconde/ouverture-atlantique-et-renaissance-2.webp" width="736" height="1000" alt="Dessin à l&#x27;encre sur papier jauni : un homme nu aux bras et jambes dans deux positions, inscrit dans un cercle et un carré, entouré d&#x27;écriture" loading="lazy" decoding="async"></a>
+<figcaption><strong>L'Homme de Vitruve, Léonard de Vinci, vers 1490.</strong> Gallerie dell'Accademia, Venise. Léonard écrit de droite à gauche, en miroir. <span class="credit">Léonard de Vinci (photographie : Luc Viatour). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : Léonard s'inspire de l'architecte romain Vitruve (Antiquité). Il place le corps humain au centre et cherche ses proportions idéales par l'observation et la géométrie. C'est l'esprit humaniste : l'homme comme mesure du monde.
 
 

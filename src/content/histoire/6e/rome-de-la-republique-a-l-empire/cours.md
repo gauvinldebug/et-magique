@@ -61,6 +61,11 @@ Dans les provinces conquises, comme la Gaule, les villes sont construites sur le
 
 **Document : le pont du Gard, près de Nîmes, construit vers 50 après J.-C.** Ce pont de pierre, haut de près de 50 mètres, a trois étages d'arches. Tout en haut, un canal transportait l'eau d'une source jusqu'à la ville de Nîmes, à environ 50 km.
 
+<figure class="document">
+<a href="/documents/histoire/6e/rome-de-la-republique-a-l-empire-2.webp"><img src="/documents/histoire/6e/rome-de-la-republique-a-l-empire-2.webp" width="960" height="583" alt="Le pont du Gard : un pont de pierre à trois étages d&#x27;arches au-dessus d&#x27;une rivière, le Gardon" loading="lazy" decoding="async"></a>
+<figcaption><strong>Le pont du Gard, sur le Gardon.</strong> <span class="credit">Photographie : Krzysztof Golik. <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="license noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Pont_du_Gard_(30).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : les Romains sont de grands ingénieurs. Ils apportent l'eau dans les villes pour les fontaines et les thermes. Cet ouvrage montre que la Gaule est devenue romaine : c'est la **romanisation**.
 
 ## Document : la statue d'Auguste

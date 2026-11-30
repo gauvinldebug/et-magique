@@ -61,6 +61,11 @@ En 2019, il y a eu environ **1,5 milliard** d'arrivées de touristes internation
 
 **Document : une photographie de la plage de Barcelone en été.** Le sable disparaît sous les serviettes et les parasols, et des immeubles d'hôtels bordent le front de mer.
 
+<figure class="document">
+<a href="/documents/histoire/4e/mobilites-humaines-2.webp"><img src="/documents/histoire/4e/mobilites-humaines-2.webp" width="960" height="720" alt="Plage bondée de baigneurs et de parasols colorés, avec deux grandes tours d&#x27;hôtel et de bureaux en arrière-plan" loading="lazy" decoding="async"></a>
+<figcaption><strong>La plage de la Barceloneta, à Barcelone, en juillet 2007.</strong> <span class="credit">Photographie : Otto Normalverbraucher. <a href="https://creativecommons.org/licenses/by-sa/2.0/at/deed.en" target="_blank" rel="license noopener">CC BY-SA 2.0 at</a>, <a href="https://commons.wikimedia.org/wiki/File:Barceloneta_2007.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : le tourisme de masse apporte de l'argent et des emplois, mais il crée aussi des problèmes : hausse des loyers, foule, pollution. À Barcelone, des habitants manifestent contre le **surtourisme**.
 
 ## Document : l'arrivée à Lampedusa

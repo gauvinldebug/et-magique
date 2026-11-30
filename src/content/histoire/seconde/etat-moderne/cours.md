@@ -50,6 +50,11 @@ Dans la maison France, **le père décide seul** et personne ne peut le contredi
 
 **Document : le portrait de Louis XIV en costume de sacre, par Hyacinthe Rigaud, 1701.** Le roi, debout, porte le grand manteau bleu fleurdelisé doublé d'hermine, avec la couronne, l'épée et le sceptre. Le décor est fait de colonnes et d'un rideau rouge.
 
+<figure class="document">
+<a href="/documents/histoire/seconde/etat-moderne-2.webp"><img src="/documents/histoire/seconde/etat-moderne-2.webp" width="717" height="1000" alt="Tableau : Louis XIV debout, en grand manteau bleu fleurdelisé doublé d&#x27;hermine, une main sur le sceptre, l&#x27;épée au côté, devant un rideau rouge" loading="lazy" decoding="async"></a>
+<figcaption><strong>Louis XIV en costume de sacre, Hyacinthe Rigaud, 1701.</strong> Musée du Louvre. <span class="credit">Hyacinthe Rigaud, musée du Louvre. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Louis_XIV_of_France_in_Coronation_Robes_(by_Hyacinthe_Rigaud)_-_Louvre_Museum.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : tout est fait pour montrer la puissance et le caractère sacré du roi. Ce portrait officiel est copié et envoyé dans le royaume : c'est un outil de **propagande**.
 
 ## L'Angleterre choisit une autre voie

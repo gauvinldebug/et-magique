@@ -58,6 +58,11 @@ Au **Ve siècle av. J.-C.**, Athènes est la cité la plus puissante. Elle inven
 
 **Document : le Parthénon, sur l'Acropole d'Athènes, construit entre 447 et 432 av. J.-C.** Ce grand temple de marbre blanc est entouré de 46 colonnes. Il se dresse au sommet de l'Acropole, une colline qui domine la ville. À l'intérieur se trouvait une statue géante d'Athéna, recouverte d'or et d'ivoire.
 
+<figure class="document">
+<a href="/documents/histoire/6e/monde-grec-2.webp"><img src="/documents/histoire/6e/monde-grec-2.webp" width="960" height="412" alt="La colline de l&#x27;Acropole, entourée de murailles, avec en haut les colonnes du Parthénon, en partie couvertes d&#x27;échafaudages" loading="lazy" decoding="async"></a>
+<figcaption><strong>Le Parthénon, au sommet de l'Acropole d'Athènes, en 2015.</strong> Le temple est en cours de restauration : on voit les échafaudages et une grue. <span class="credit">Photographie : Jebulon. <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="license noopener">CC0</a>, <a href="https://commons.wikimedia.org/wiki/File:Acropolis_Parthenon_Athens_Greece.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : le Parthénon est dédié à **Athéna**, protectrice de la cité, qui a donné son nom à Athènes. Construit sous Périclès, il montre la richesse et la fierté de la cité.
 
 ## Document : une amphore des Panathénées

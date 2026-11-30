@@ -48,7 +48,12 @@ Habiter un espace de faible densité, c'est vivre **loin** : loin des voisins, d
 - **Le Sahara** : des peuples **nomades**, comme les **Touaregs**, se déplacent avec leurs troupeaux. Les habitants sédentaires vivent dans des **oasis**, là où il y a de l'eau, et cultivent des palmiers dattiers.
 - **La Lozère**, en France : c'est le département le moins peuplé du pays, avec environ 77 000 habitants et une densité d'environ 15 hab./km².
 
-**Document : un village de Lozère, sur le causse.** Sur cette photographie, quelques maisons de pierre aux toits de lauzes sont regroupées autour d'un clocher, au milieu d'un immense plateau d'herbe, avec un troupeau de brebis. On ne voit aucune autre construction jusqu'à l'horizon.
+**Document : un village de Lozère, au pied du causse.** Quelques maisons de pierre se serrent au fond de la vallée, sous les falaises du causse Méjean, un haut plateau calcaire. Autour, des pentes d'herbe sèche et de buissons, et presque aucune autre construction.
+
+<figure class="document">
+<a href="/documents/histoire/6e/habiter-un-espace-de-faible-densite-1.webp"><img src="/documents/histoire/6e/habiter-un-espace-de-faible-densite-1.webp" width="960" height="720" alt="Petit village de maisons de pierre au fond d&#x27;une vallée, sous des falaises de calcaire, avec au premier plan une croix de pierre et des herbes sèches" loading="lazy" decoding="async"></a>
+<figcaption><strong>Fraissinet-de-Fourques, en Lozère.</strong> Le village est installé dans une vallée, au pied du causse Méjean. <span class="credit">Photographie : Yvesdebxl. <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="license noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Fraissinet_de_fourques.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
 
 **Ce que montre ce document** : l'espace est vaste et presque vide. L'**élevage** de brebis est une activité importante. Les habitants doivent faire de longs trajets en voiture pour aller au collège, chez le médecin ou au supermarché.
 

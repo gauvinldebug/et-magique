@@ -50,6 +50,11 @@ Une métropole ressemble à une **cible**. Au **centre**, le cœur : les bureaux
 
 **Document : le carrefour de Shibuya, à Tokyo (Japon).** Sur cette photographie, des centaines de piétons traversent en même temps un grand carrefour dans tous les sens, entourés d'immeubles couverts d'écrans géants et de publicités lumineuses.
 
+<figure class="document">
+<a href="/documents/histoire/6e/habiter-une-metropole-2.webp"><img src="/documents/histoire/6e/habiter-une-metropole-2.webp" width="960" height="640" alt="Le carrefour de Shibuya la nuit : des piétons en mouvement flou traversent devant des immeubles couverts d&#x27;écrans lumineux" loading="lazy" decoding="async"></a>
+<figcaption><strong>Le carrefour de Shibuya, à Tokyo, le soir.</strong> Photographie en pose longue : les piétons en mouvement apparaissent flous. <span class="credit">Photographie : Benh Lieu Song. <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="license noopener">CC BY-SA 2.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Tokyo_Shibuya_Scramble_Crossing_2018-10-09.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : l'agglomération de Tokyo est la plus peuplée du monde, avec environ 37 millions d'habitants. À certains moments, jusqu'à 3 000 personnes traversent ce carrefour à chaque feu vert. On y voit l'animation, la foule et la puissance économique d'une métropole.
 
 ## Des inégalités dans la métropole
