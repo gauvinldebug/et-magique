@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Das Wetter ist schön.</mark>
+- titre: Sans article
+  difficulte: 2
+  type: application
+  enonce: |
+    Complète : *Ich trinke gern heiß… Tee.* / *Sie kauft frisch… Brot.*
+  indice: Sans article, l'adjectif porte la marque de l'article défini.
+  etapes:
+  - type: methode
+    titre: Repère
+    texte: 'Tee est masculin, accusatif : der devient den, donc -en. Brot est neutre, accusatif : das, donc -es.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>heißen Tee ; frisches Brot.</mark>
+- titre: Au datif
+  difficulte: 2
+  type: application
+  enonce: |
+    Complète : *Er spielt mit dem klein… Kind.* / *Wir wohnen in einer groß… Stadt.*
+  indice: Après un article au datif, l'adjectif prend -en.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Au datif, après der/ein, la terminaison est toujours -en.
+  - type: conc
+    titre: Réponse
+    texte: <mark>dem kleinen Kind ; einer großen Stadt.</mark>
