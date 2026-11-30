@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: 'On divise par −4 : le sens change.'
   revoir: cours
+- question: La droite d'équation y = −2x + 5 est…
+  choix:
+  - décroissante
+  - croissante
+  - horizontale
+  - verticale
+  bonne: 0
+  explication: Son coefficient directeur est négatif.
+  revoir: cours
+- question: Développer (x + 3)² donne…
+  choix:
+  - x² + 9
+  - x² + 3x + 9
+  - 2x + 6
+  - x² + 6x + 9
+  bonne: 3
+  explication: Identité remarquable (a + b)².
+  revoir: cours

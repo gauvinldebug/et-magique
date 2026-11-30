@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: On passe par « aucun succès ».
   revoir: cours
+- question: Deux épreuves sont indépendantes si…
+  choix:
+  - elles ont lieu le même jour
+  - leurs probabilités sont nulles
+  - le résultat de l'une ne modifie pas les probabilités de l'autre
+  - elles ont le même résultat
+  bonne: 2
+  explication: 'Exemple : deux lancers de dé.'
+  revoir: cours
+- question: Une épreuve de Bernoulli a…
+  choix:
+  - une infinité d'issues
+  - 'deux issues : succès et échec'
+  - trois issues
+  - une seule issue
+  bonne: 1
+  explication: 'Paramètre p : probabilité du succès.'
+  revoir: cours

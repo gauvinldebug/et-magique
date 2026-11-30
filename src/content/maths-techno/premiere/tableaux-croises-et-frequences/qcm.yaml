@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Chaque case correspond à un couple de catégories.
   revoir: cours
+- question: La somme des fréquences marginales d'une ligne de totaux vaut…
+  choix:
+  - '1'
+  - '0'
+  - 100 effectifs
+  - la moyenne
+  bonne: 0
+  explication: Soit 100 %.
+  revoir: cours
+- question: Une fréquence conditionnelle se calcule en divisant par…
+  choix:
+  - l'effectif total toujours
+  - le nombre de colonnes
+  - '100'
+  - l'effectif de la sous-population de référence
+  bonne: 3
+  explication: « Parmi les… ».
+  revoir: cours

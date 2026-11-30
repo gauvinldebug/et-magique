@@ -26,3 +26,42 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Des échantillons d'environ 400 personnes.</mark>
+- titre: Loi d'une variable
+  difficulte: 2
+  type: application
+  enonce: |
+    On tire une carte : gain de 10 € si c'est un as (4 cartes sur 32), 2 € si c'est un cœur non-as (7 cartes), sinon perte de 1 €. Donne la loi du gain et son espérance.
+  indice: Somme des probabilités = 1.
+  etapes:
+  - type: calcul
+    titre: Loi
+    texte: $P(10) = \dfrac{4}{32}$, $P(2) = \dfrac{7}{32}$, $P(-1) = \dfrac{21}{32}$.
+  - type: calcul
+    titre: Espérance
+    texte: $\dfrac{40 + 14 - 21}{32} = \dfrac{33}{32} \approx 1{,}03$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 1,03 € de gain moyen par partie.</mark>
+- titre: Jeu équitable
+  difficulte: 3
+  type: application
+  enonce: |
+    Un jeu coûte une mise de m euros. On gagne 20 € avec une probabilité 0,1, rien sinon. Quelle mise rend le jeu équitable ?
+  indice: Espérance du gain net nulle.
+  etapes:
+  - type: calcul
+    titre: Espérance
+    texte: $0{,}1 \times 20 - m = 0$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>m = 2 €.</mark>
+- titre: Fluctuation
+  difficulte: 2
+  type: bac
+  enonce: |
+    Une pièce équilibrée lancée 100 fois donne 58 piles. Faut-il douter de l'équilibre ? On admet que 95 % des échantillons de taille 100 ont une fréquence entre 0,4 et 0,6.
+  indice: Comparer à l'intervalle.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : 0,58 est dans l''intervalle [0,4 ; 0,6], ce résultat est compatible avec une pièce équilibrée.</mark>'

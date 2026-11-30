@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: On se place dans la population A.
   revoir: cours
+- question: La somme des probabilités des branches issues d'un même nœud vaut…
+  choix:
+  - '1'
+  - '0'
+  - 0,5
+  - '2'
+  bonne: 0
+  explication: Elles décrivent toutes les issues possibles.
+  revoir: cours
+- question: P_A(B) se lit…
+  choix:
+  - probabilité de A sachant B
+  - probabilité de A et B
+  - probabilité de A ou B
+  - probabilité de B sachant A
+  bonne: 3
+  explication: La condition est en indice.
+  revoir: cours

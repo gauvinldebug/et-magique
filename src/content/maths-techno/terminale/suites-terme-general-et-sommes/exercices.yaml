@@ -29,3 +29,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Termes d'une suite géométrique de raison 2,5 (10 = √(4 × 25)), pas d'une suite arithmétique.</mark>
+- titre: Somme arithmétique
+  difficulte: 2
+  type: application
+  enonce: |
+    Une salle de spectacle a 20 sièges au premier rang et 2 de plus à chaque rang. Combien de sièges compte-t-elle sur 15 rangs ?
+  indice: Somme = nombre de termes × (premier + dernier) / 2.
+  etapes:
+  - type: calcul
+    titre: Dernier rang
+    texte: $20 + 14 \times 2 = 48$.
+  - type: calcul
+    titre: Somme
+    texte: $15 \times \dfrac{20 + 48}{2} = 510$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>510 sièges.</mark>
+- titre: Somme géométrique
+  difficulte: 3
+  type: application
+  enonce: |
+    On épargne 100 € le premier mois, puis 10 % de plus chaque mois. Combien a-t-on mis de côté en 12 mois ?
+  indice: $1 + q + \dots + q^{n-1} = \dfrac{1 - q^n}{1 - q}$.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $100 \times \dfrac{1{,}1^{12} - 1}{0{,}1} \approx 2\,138{,}43$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 2 138,43 €.</mark>
+- titre: Seuil
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une ville de 50 000 habitants perd 2 % par an. Au bout de combien d'années passe-t-elle sous 40 000 ?
+  indice: Tester les valeurs ou utiliser le logarithme.
+  etapes:
+  - type: calcul
+    titre: Équation
+    texte: $50\,000 \times 0{,}98^n < 40\,000 \iff 0{,}98^n < 0{,}8 \iff n > \dfrac{\log 0{,}8}{\log 0{,}98} \approx 11{,}05$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Au bout de 12 ans.</mark>

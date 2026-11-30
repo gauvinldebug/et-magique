@@ -29,3 +29,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Il faut une hausse de 60 %.</mark>
+- titre: Évolutions successives
+  difficulte: 2
+  type: application
+  enonce: |
+    Un prix augmente de 20 % puis baisse de 20 %. Calcule l'évolution globale.
+  indice: Multiplier les coefficients.
+  etapes:
+  - type: calcul
+    titre: Coefficient global
+    texte: $1{,}2 \times 0{,}8 = 0{,}96$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Baisse globale de 4 %.</mark>
+- titre: Indice
+  difficulte: 2
+  type: application
+  enonce: |
+    Le loyer moyen vaut 650 € en 2020 (indice 100) et 728 € en 2025. Calcule l'indice 2025.
+  indice: Proportionnalité.
+  etapes:
+  - type: calcul
+    titre: Indice
+    texte: $\dfrac{728}{650} \times 100 = 112$.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Indice 112 : hausse de 12 %.</mark>'
+- titre: Taux moyen
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une population passe de 20 000 à 24 200 habitants en 2 ans. Calcule le taux annuel moyen.
+  indice: Racine carrée du coefficient global.
+  etapes:
+  - type: calcul
+    titre: Global
+    texte: $\dfrac{24\,200}{20\,000} = 1{,}21$.
+  - type: calcul
+    titre: Moyen
+    texte: $\sqrt{1{,}21} = 1{,}1$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>+10 % par an en moyenne.</mark>

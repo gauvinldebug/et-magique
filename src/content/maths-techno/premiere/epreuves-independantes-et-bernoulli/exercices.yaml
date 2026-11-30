@@ -26,3 +26,42 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>P = 0,375.</mark>
+- titre: Au moins un succès
+  difficulte: 2
+  type: application
+  enonce: |
+    Un composant est défectueux avec une probabilité de 0,05. On en prélève 3, de façon indépendante. Calcule la probabilité qu'au moins un soit défectueux.
+  indice: Passer par l'événement contraire.
+  etapes:
+  - type: calcul
+    titre: Contraire
+    texte: $P(\text{aucun}) = 0{,}95^3 \approx 0{,}857$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>$1 - 0{,}857 \approx 0{,}143$.</mark>
+- titre: Épreuve de Bernoulli
+  difficulte: 1
+  type: application
+  enonce: |
+    On lance un dé équilibré et on appelle succès « obtenir 6 ». Donne le paramètre de cette épreuve de Bernoulli et la probabilité d'échec.
+  indice: Une issue sur six.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>$p = \dfrac{1}{6}$, échec avec probabilité $\dfrac{5}{6}$.</mark>
+- titre: Deux succès sur trois
+  difficulte: 3
+  type: application
+  enonce: |
+    Un tireur atteint la cible avec une probabilité de 0,7, tirs indépendants. Il tire 3 fois. Calcule la probabilité d'exactement 2 réussites.
+  indice: Trois chemins possibles.
+  etapes:
+  - type: calcul
+    titre: Un chemin
+    texte: $0{,}7 \times 0{,}7 \times 0{,}3 = 0{,}147$.
+  - type: calcul
+    titre: Trois chemins
+    texte: $3 \times 0{,}147 = 0{,}441$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,441.</mark>

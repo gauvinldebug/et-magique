@@ -29,3 +29,48 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>h décroît sur ]0 ; 2], croît sur [2 ; +∞[ ; minimum h(2) = 4.</mark>
+- titre: Résoudre avec l'inverse
+  difficulte: 1
+  type: application
+  enonce: |
+    Résous $\dfrac{1}{x} = 4$ puis $\dfrac{1}{x} < 2$ pour $x > 0$.
+  indice: Fonction décroissante sur les positifs.
+  etapes:
+  - type: calcul
+    titre: Équation
+    texte: $x = \dfrac{1}{4} = 0{,}25$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>$x = 0{,}25$ ; et $\dfrac{1}{x} < 2 \iff x > 0{,}5$.</mark>
+- titre: Dériver
+  difficulte: 2
+  type: application
+  enonce: |
+    Calcule la dérivée de $f(x) = 3x + \dfrac{12}{x}$ sur $]0\,;\,+\infty[$ et trouve où elle s'annule.
+  indice: $\left(\dfrac{1}{x}\right)' = -\dfrac{1}{x^2}$.
+  etapes:
+  - type: calcul
+    titre: Dérivée
+    texte: $f'(x) = 3 - \dfrac{12}{x^2}$.
+  - type: calcul
+    titre: Annulation
+    texte: $x^2 = 4$ donc $x = 2$.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>$f''(2) = 0$ : minimum $f(2) = 12$.</mark>'
+- titre: Coût moyen minimal
+  difficulte: 3
+  type: bac
+  enonce: |
+    Le coût moyen de fabrication de $x$ centaines d'objets est $C(x) = x + \dfrac{25}{x}$ (en euros, $x > 0$). Pour quelle production est-il minimal ?
+  indice: Étudier la dérivée.
+  etapes:
+  - type: calcul
+    titre: Dérivée
+    texte: $C'(x) = 1 - \dfrac{25}{x^2}$, nulle pour $x = 5$.
+  - type: calcul
+    titre: Minimum
+    texte: $C(5) = 5 + 5 = 10$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>500 objets, coût moyen de 10 €.</mark>

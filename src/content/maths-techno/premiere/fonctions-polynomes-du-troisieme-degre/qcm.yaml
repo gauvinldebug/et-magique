@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: On annule chaque facteur.
   revoir: cours
+- question: La racine cubique de −8 est…
+  choix:
+  - elle n'existe pas
+  - −4
+  - −2
+  - '2'
+  bonne: 2
+  explication: (−2)³ = −8.
+  revoir: cours
+- question: La fonction x ↦ x³ est…
+  choix:
+  - toujours positive
+  - croissante sur ℝ
+  - décroissante sur ℝ
+  - paire
+  bonne: 1
+  explication: Elle conserve l'ordre.
+  revoir: cours

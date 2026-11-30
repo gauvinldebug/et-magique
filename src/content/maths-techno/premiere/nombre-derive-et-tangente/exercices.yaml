@@ -26,3 +26,42 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>f'(1) = 2.</mark>
+- titre: Lire une tangente
+  difficulte: 2
+  type: application
+  enonce: |
+    La tangente à la courbe de $f$ en $A(2\,;\,5)$ passe par $B(4\,;\,9)$. Détermine $f'(2)$ et l'équation de la tangente.
+  indice: Le nombre dérivé est la pente de la tangente.
+  etapes:
+  - type: calcul
+    titre: Pente
+    texte: $f'(2) = \dfrac{9 - 5}{4 - 2} = 2$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>$f'(2) = 2$ et $y = 2x + 1$.</mark>
+- titre: Tangente à une parabole
+  difficulte: 3
+  type: methode
+  enonce: |
+    Soit $f(x) = x^2 + 1$. Donne l'équation de la tangente au point d'abscisse 3.
+  indice: $y = f'(a)(x - a) + f(a)$.
+  etapes:
+  - type: calcul
+    titre: Valeurs
+    texte: $f(3) = 10$ et $f'(x) = 2x$ donc $f'(3) = 6$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>$y = 6(x - 3) + 10 = 6x - 8$.</mark>
+- titre: Vitesse instantanée
+  difficulte: 2
+  type: bac
+  enonce: |
+    La distance parcourue par une voiture est $d(t) = 2t^2$ (en mètres, $t$ en secondes). Calcule sa vitesse à $t = 5$.
+  indice: Dériver la position.
+  etapes:
+  - type: calcul
+    titre: Dérivée
+    texte: $d'(t) = 4t$, donc $d'(5) = 20$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>20 m/s, soit 72 km/h.</mark>

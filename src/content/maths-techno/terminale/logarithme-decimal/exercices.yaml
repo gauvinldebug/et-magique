@@ -23,3 +23,39 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Partie entière 23 : 3⁵⁰ a 24 chiffres.</mark>'
+- titre: Échelle des décibels
+  difficulte: 3
+  type: application
+  enonce: |
+    Le niveau sonore vaut $L = 10 \log\left(\dfrac{I}{I_0}\right)$. Si l'intensité est multipliée par 100, de combien de décibels le niveau augmente-t-il ?
+  indice: $\log(100\,a) = 2 + \log(a)$.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $10 \times \log(100) = 10 \times 2 = 20$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>+20 dB.</mark>
+- titre: Résoudre une équation
+  difficulte: 2
+  type: application
+  enonce: |
+    Résous $1{,}05^n = 2$.
+  indice: Passer au logarithme.
+  etapes:
+  - type: calcul
+    titre: Logarithme
+    texte: $n = \dfrac{\log 2}{\log 1{,}05} \approx 14{,}2$.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Environ 14,2 : il faut 15 années entières pour doubler à 5 %.</mark>'
+- titre: Propriétés
+  difficulte: 1
+  type: application
+  enonce: |
+    Calcule $\log(1\,000)$, $\log(0{,}01)$ et $\log(2) + \log(50)$.
+  indice: $\log(10^n) = n$.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>$3$, $-2$ et $\log(100) = 2$.</mark>

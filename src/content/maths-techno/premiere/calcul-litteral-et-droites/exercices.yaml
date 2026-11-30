@@ -26,3 +26,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>S = ]−∞ ; 3].</mark>
+- titre: Équation de droite
+  difficulte: 2
+  type: application
+  enonce: |
+    Détermine l'équation réduite de la droite passant par $A(1\,;\,4)$ et $B(3\,;\,10)$.
+  indice: Coefficient directeur puis ordonnée à l'origine.
+  etapes:
+  - type: calcul
+    titre: Pente
+    texte: $m = \dfrac{10 - 4}{3 - 1} = 3$.
+  - type: calcul
+    titre: Ordonnée à l'origine
+    texte: $4 = 3 \times 1 + p$ donc $p = 1$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>$y = 3x + 1$.</mark>
+- titre: Développer et réduire
+  difficulte: 1
+  type: application
+  enonce: |
+    Développe et réduis $(2x - 3)(x + 4) - 2x^2$.
+  indice: Double distributivité.
+  etapes:
+  - type: calcul
+    titre: Développement
+    texte: $2x^2 + 8x - 3x - 12 - 2x^2$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>$5x - 12$.</mark>
+- titre: Tarifs comparés
+  difficulte: 3
+  type: bac
+  enonce: |
+    Location de vélo : tarif A à 2 € l'heure plus 6 € de caution non rendue, tarif B à 3,50 € l'heure. À partir de combien d'heures A est-il plus avantageux ?
+  indice: Résoudre une inéquation.
+  etapes:
+  - type: calcul
+    titre: Inéquation
+    texte: $2x + 6 < 3{,}5x \iff 6 < 1{,}5x \iff x > 4$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Au-delà de 4 heures, le tarif A est moins cher.</mark>

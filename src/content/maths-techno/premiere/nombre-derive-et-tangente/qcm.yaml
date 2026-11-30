@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Le taux est une vitesse moyenne, sa limite une vitesse instantanée.
   revoir: cours
+- question: Si f'(1) = −3, la tangente en 1…
+  choix:
+  - descend
+  - monte
+  - est horizontale
+  - est verticale
+  bonne: 0
+  explication: Son coefficient directeur est négatif.
+  revoir: cours
+- question: La tangente en a a pour coefficient directeur…
+  choix:
+  - f(a)
+  - a
+  - '0'
+  - f'(a)
+  bonne: 3
+  explication: C'est la définition du nombre dérivé.
+  revoir: cours

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: L'écart entre deux termes consécutifs est constant.
   revoir: cours
+- question: Une suite géométrique de raison 0,9 et de premier terme positif est…
+  choix:
+  - constante
+  - négative
+  - décroissante
+  - croissante
+  bonne: 2
+  explication: On perd 10 % à chaque étape.
+  revoir: cours
+- question: Dans une suite arithmétique, on passe d'un terme au suivant en…
+  choix:
+  - divisant par 2
+  - ajoutant la raison
+  - multipliant par la raison
+  - élevant au carré
+  bonne: 1
+  explication: Évolution en valeur absolue constante.
+  revoir: cours

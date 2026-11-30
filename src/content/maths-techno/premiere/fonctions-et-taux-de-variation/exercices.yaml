@@ -29,3 +29,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Vitesse moyenne de 24 km/h.</mark>
+- titre: Image et antécédent
+  difficulte: 1
+  type: application
+  enonce: |
+    Soit $f(x) = x^2 - 4$. Calcule $f(3)$ et trouve les antécédents de 0.
+  indice: Remplacer, puis résoudre.
+  etapes:
+  - type: calcul
+    titre: Image
+    texte: $f(3) = 9 - 4 = 5$.
+  - type: calcul
+    titre: Antécédents
+    texte: $x^2 = 4 \iff x = 2$ ou $x = -2$.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>$f(3) = 5$ ; antécédents de 0 : $-2$ et $2$.</mark>'
+- titre: Taux de variation d'un carré
+  difficulte: 2
+  type: application
+  enonce: |
+    Calcule le taux de variation de $f(x) = x^2$ entre 1 et 4, puis entre 4 et 7. Que remarques-tu ?
+  indice: $\dfrac{f(b) - f(a)}{b - a}$.
+  etapes:
+  - type: calcul
+    titre: Taux
+    texte: 'Entre 1 et 4 : $\dfrac{16 - 1}{3} = 5$. Entre 4 et 7 : $\dfrac{49 - 16}{3} = 11$.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le taux augmente : la fonction carré croît de plus en plus vite sur les positifs.</mark>'
+- titre: Lire une évolution
+  difficulte: 2
+  type: bac
+  enonce: |
+    La température d'un four passe de 20 °C à 200 °C en 12 minutes. Calcule le taux de variation moyen et interprète-le.
+  indice: Degrés par minute.
+  etapes:
+  - type: calcul
+    titre: Taux
+    texte: $\dfrac{200 - 20}{12} = 15$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>En moyenne, la température monte de 15 °C par minute.</mark>

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: 20 − 3 + 1.
   revoir: cours
+- question: Pour une suite géométrique de premier terme u(0) = 5 et de raison 2, u(4) vaut…
+  choix:
+  - '80'
+  - '40'
+  - '13'
+  - '32'
+  bonne: 0
+  explication: 5 × 2⁴ = 80.
+  revoir: cours
+- question: La somme 1 + 2 + 4 + … + 2⁹ vaut…
+  choix:
+  - 1 024
+  - '512'
+  - 2 048
+  - 1 023
+  bonne: 3
+  explication: 2¹⁰ − 1.
+  revoir: cours

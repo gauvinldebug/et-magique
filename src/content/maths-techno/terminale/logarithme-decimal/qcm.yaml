@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: On descend l'exposant avec le logarithme.
   revoir: cours
+- question: log(10ⁿ) vaut…
+  choix:
+  - 10n
+  - '1'
+  - n
+  - '10'
+  bonne: 2
+  explication: Définition du logarithme décimal.
+  revoir: cours
+- question: log(a × b) est égal à…
+  choix:
+  - log(a + b)
+  - log(a) + log(b)
+  - log(a) × log(b)
+  - log(a) − log(b)
+  bonne: 1
+  explication: Le logarithme transforme les produits en sommes.
+  revoir: cours

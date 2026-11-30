@@ -44,3 +44,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>A et B sont indépendants, et ils ne sont pas incompatibles.</mark>
+- titre: Formule des probabilités totales
+  difficulte: 2
+  type: application
+  enonce: |
+    Deux machines produisent 70 % et 30 % des pièces, avec 2 % et 5 % de défauts. Calcule la probabilité qu'une pièce soit défectueuse.
+  indice: Somme des chemins menant au défaut.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $0{,}7 \times 0{,}02 + 0{,}3 \times 0{,}05 = 0{,}014 + 0{,}015 = 0{,}029$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2,9 %.</mark>
+- titre: D'où vient le défaut ?
+  difficulte: 3
+  type: bac
+  enonce: |
+    Avec les données précédentes, une pièce est défectueuse. Quelle est la probabilité qu'elle vienne de la seconde machine ?
+  indice: Inverser le conditionnement.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $\dfrac{0{,}015}{0{,}029} \approx 0{,}517$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 51,7 %, alors que cette machine ne produit que 30 % des pièces.</mark>

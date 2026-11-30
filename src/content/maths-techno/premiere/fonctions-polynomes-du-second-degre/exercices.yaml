@@ -29,3 +29,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>f(x) = (x − 1)(x + 4).</mark>
+- titre: Forme factorisée
+  difficulte: 2
+  type: application
+  enonce: |
+    Soit $f(x) = 2(x - 1)(x - 5)$. Donne les racines, l'axe de symétrie et le minimum.
+  indice: L'axe est au milieu des racines.
+  etapes:
+  - type: calcul
+    titre: Axe
+    texte: $x = \dfrac{1 + 5}{2} = 3$.
+  - type: calcul
+    titre: Minimum
+    texte: $f(3) = 2 \times 2 \times (-2) = -8$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Racines 1 et 5, axe $x = 3$, minimum $-8$.</mark>
+- titre: Signe d'un trinôme
+  difficulte: 2
+  type: application
+  enonce: |
+    Étudie le signe de $f(x) = -(x + 2)(x - 4)$.
+  indice: Le coefficient devant est négatif.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>$f(x) \ge 0$ sur $[-2\,;\,4]$ et $f(x) < 0$ ailleurs (parabole tournée vers le bas).</mark>
+- titre: Hauteur d'un ballon
+  difficulte: 3
+  type: bac
+  enonce: |
+    La hauteur d'un ballon, en mètres, est $h(t) = -5t(t - 4)$ pour $t$ en secondes. Quand retombe-t-il au sol ? Quelle hauteur maximale atteint-il ?
+  indice: Racines puis sommet.
+  etapes:
+  - type: calcul
+    titre: Sol
+    texte: $h(t) = 0$ pour $t = 0$ et $t = 4$.
+  - type: calcul
+    titre: Sommet
+    texte: 'En $t = 2$ : $h(2) = -5 \times 2 \times (-2) = 20$.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il retombe au bout de 4 s, après avoir atteint 20 m.</mark>

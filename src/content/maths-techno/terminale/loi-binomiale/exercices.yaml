@@ -44,3 +44,32 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>P(X = 0) ≈ 0,542, P(X ≥ 1) ≈ 0,458, E(X) = 0,6 pièce défectueuse en moyenne.</mark>
+- titre: Calculer une probabilité
+  difficulte: 3
+  type: application
+  enonce: |
+    $X$ suit $\mathcal{B}(5\,;\,0{,}2)$. Calcule $P(X = 2)$.
+  indice: $\binom{5}{2} p^2 (1-p)^3$.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $10 \times 0{,}04 \times 0{,}512 = 0{,}2048$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,2048.</mark>
+- titre: Contrôle qualité
+  difficulte: 3
+  type: bac
+  enonce: |
+    5 % des pièces sont défectueuses. On en contrôle 20, de façon indépendante. $X$ compte les défectueuses. Donne la loi de $X$, son espérance et $P(X = 0)$.
+  indice: Répétition de 20 épreuves de Bernoulli.
+  etapes:
+  - type: calcul
+    titre: Loi
+    texte: $X$ suit $\mathcal{B}(20\,;\,0{,}05)$, $E(X) = 1$.
+  - type: calcul
+    titre: Aucune
+    texte: $P(X = 0) = 0{,}95^{20} \approx 0{,}358$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>En moyenne 1 pièce défectueuse ; 35,8 % de chances de n'en trouver aucune.</mark>
