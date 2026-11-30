@@ -35,3 +35,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Jonas demande d'évaluer les effets à long terme et de préserver la possibilité d'une vie humaine authentique.</mark>
+- titre: Apprendre à mourir
+  difficulte: 2
+  type: application
+  enonce: |
+    Explique comment Montaigne nuance l'idée que « philosopher, c'est apprendre à mourir ».
+  indice: Apprendre à vivre.
+  etapes:
+  - type: methode
+    titre: Idée antique
+    texte: La philosophie prépare à accepter la mort sans peur.
+  - type: methode
+    titre: Nuance
+    texte: À la fin de sa vie, Montaigne juge plus utile d'apprendre à vivre ; la nature nous apprendra à mourir le moment venu.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il déplace l'effort de la mort vers la vie.</mark>
+- titre: La valeur de la finitude
+  difficulte: 3
+  type: application
+  enonce: |
+    Pourquoi peut-on dire que la mort donne du prix à la vie ?
+  indice: Une vie sans fin.
+  etapes:
+  - type: methode
+    titre: Argument
+    texte: Parce que le temps est limité, nos choix comptent et chaque moment est unique.
+  - type: methode
+    titre: Contre-exemple imaginaire
+    texte: Un immortel pourrait tout remettre à plus tard ; rien ne serait urgent ni précieux.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La limite donne du sens et de la valeur aux choix.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Dialogue avec un Tahitien.
   revoir: cours
+- question: 'Les *Lettres persanes* (1721) sont de :'
+  choix:
+  - Diderot
+  - Rousseau
+  - Montesquieu
+  - Voltaire
+  bonne: 2
+  explication: Usbek et Rica découvrent la France.
+  revoir: cours

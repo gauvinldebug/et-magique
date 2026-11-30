@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Rabelais, Gargantua.
   revoir: cours
+- question: '*Micromégas* (1752) est un conte de :'
+  choix:
+  - Thomas More
+  - Voltaire
+  - Swift
+  - Cyrano de Bergerac
+  bonne: 1
+  explication: Un géant de Sirius visite la Terre.
+  revoir: cours

@@ -63,6 +63,16 @@ Dans « Le Corbeau et le Renard » (1668), le Renard flatte la voix du Corbeau p
 
 La **publicité** associe un produit à des images de bonheur, de jeunesse, de liberté. Les discours politiques utilisent des formules simples et des émotions fortes. Les réseaux sociaux mesurent la séduction par des « likes ». Les techniques changent, mais les mécanismes que décrivaient Molière et La Fontaine restent : flatter, promettre, jouer sur le désir.
 
+## 5. La publicité et la propagande : séduire les foules
+
+Au XXe siècle, la séduction de la parole change d'échelle. La radio, puis la télévision et Internet permettent de s'adresser à des millions de personnes en même temps.
+
+La **propagande** utilise les procédés de la rhétorique pour imposer une idéologie. Les régimes totalitaires répètent des slogans simples, désignent un ennemi, flattent l'orgueil national et jouent sur la peur. **Victor Klemperer**, philologue allemand, a étudié dans *LTI, la langue du Troisième Reich* (1947) comment le nazisme a transformé la langue : des mots répétés finissent par s'imposer « comme des doses infimes d'arsenic » qui agissent sans qu'on s'en aperçoive.
+
+La **publicité** séduit aussi, mais pour vendre. Elle associe un produit à une émotion (la liberté, le bonheur, la séduction) plutôt qu'à des arguments. Elle utilise la répétition, l'image, le slogan rythmé, la figure de la célébrité.
+
+Dans les deux cas, on retrouve ce que Platon reprochait aux sophistes : une parole qui cherche à persuader sans viser la vérité. Les antidotes restent les mêmes depuis l'Antiquité : connaître les procédés, distinguer l'argument de l'émotion, et se demander qui parle et dans quel intérêt.
+
 ## Exemple guidé
 
 Question : « Pourquoi se laisse-t-on séduire par la parole ? »

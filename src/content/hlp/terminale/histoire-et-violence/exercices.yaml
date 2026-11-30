@@ -35,3 +35,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le crime est monstrueux ; c'est son auteur qui est banal, ce qui rend le mal d'autant plus inquiétant.</mark>
+- titre: Amnistie et mémoire
+  difficulte: 3
+  type: application
+  enonce: |
+    Compare l'amnistie athénienne de 403 av. J.-C. et le devoir de mémoire après 1945.
+  indice: Oublier pour la paix, se souvenir pour la justice.
+  etapes:
+  - type: methode
+    titre: '403'
+    texte: On oublie volontairement les crimes pour réconcilier la cité.
+  - type: methode
+    titre: Après 1945
+    texte: On se souvient et on juge, pour rendre justice aux victimes et prévenir la répétition.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Deux réponses opposées au même problème : comment vivre ensemble après la violence.</mark>'
+- titre: Imprescriptible
+  difficulte: 2
+  type: application
+  enonce: |
+    Que signifie le caractère imprescriptible du crime contre l'humanité ?
+  indice: Prescription.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: La plupart des crimes ne peuvent plus être poursuivis après un certain délai (prescription).
+  - type: methode
+    titre: Exception
+    texte: Le crime contre l'humanité peut être jugé à tout moment, quel que soit le temps écoulé.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il peut toujours être poursuivi.</mark>

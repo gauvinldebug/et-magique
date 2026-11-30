@@ -62,6 +62,18 @@ La philosophe **Hannah Arendt**, juive allemande réfugiée aux États-Unis, ass
 
 Le philosophe **Theodor Adorno** a écrit qu'écrire un poème après Auschwitz était barbare. Pourtant, des poètes comme **Paul Celan**, avec « Fugue de mort », ont trouvé une langue pour dire la catastrophe. La littérature ne répare pas, mais elle **transmet**, elle donne des noms et des visages, et elle résiste à l'oubli et au négationnisme.
 
+## 5. Mémoire, oubli et justice
+
+Après les violences de masse, une question se pose : faut-il se souvenir ou oublier pour pouvoir vivre ensemble ?
+
+L'Antiquité connaissait l'**amnistie** (du grec *amnêstia*, « oubli ») : en 403 av. J.-C., après la guerre civile, les Athéniens jurèrent de ne plus rappeler les fautes passées. L'oubli servait la paix. L'édit de Nantes (1598), après les guerres de Religion, commence de même par ordonner que « la mémoire de toutes choses passées... demeurera éteinte ».
+
+Au XXe siècle, la réponse change. Après la Shoah, le **devoir de mémoire** s'impose : il faut se souvenir pour honorer les victimes et empêcher que cela recommence. Les procès de **Nuremberg** (1945-1946) jugent les dirigeants nazis et définissent le **crime contre l'humanité**, déclaré imprescriptible en France depuis 1964 : il ne peut jamais être oublié par la justice.
+
+Le philosophe **Paul Ricœur**, dans *La Mémoire, l'histoire, l'oubli* (2000), met en garde contre deux excès : l'oubli qui efface les victimes, et le trop-plein de mémoire qui entretient la vengeance. Il plaide pour une « juste mémoire ».
+
+La littérature joue ici un rôle particulier : elle donne un visage et une voix aux victimes, que les chiffres de l'histoire ne suffisent pas à faire exister.
+
 ## Exemple guidé
 
 Question : « La littérature peut-elle dire la violence de l'histoire ? »

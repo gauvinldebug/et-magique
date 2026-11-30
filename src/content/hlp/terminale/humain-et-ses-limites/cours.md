@@ -65,6 +65,18 @@ Le philosophe **Hans Jonas** publie *Le Principe responsabilité* en 1979. Il co
 
 Les **transhumanistes** veulent dépasser les limites biologiques : allonger radicalement la vie, augmenter les capacités par des implants, fusionner avec la machine. Leurs critiques répondent que la finitude fait partie de la condition humaine et lui donne son sens : sans limite, que vaudraient le temps, l'effort, l'attachement ? Ils s'inquiètent aussi des inégalités entre ceux qui pourront s'augmenter et les autres.
 
+## 6. Les limites du corps : vieillir, être malade, mourir
+
+L'humain se heurte aussi à des limites intimes : la maladie, la vieillesse et la mort.
+
+**Montaigne**, malade de la gravelle (des calculs rénaux), décrit dans les *Essais* ses douleurs et sa manière de les supporter. Il reprend l'idée antique selon laquelle « philosopher, c'est apprendre à mourir », puis la nuance : il vaut mieux apprendre à vivre, et laisser la nature s'occuper de la mort.
+
+**Simone de Beauvoir**, dans *Une mort très douce* (1964), raconte l'agonie de sa mère à l'hôpital. Le récit montre la souffrance, la dégradation du corps et la difficulté de parler de la mort. Dans *La Vieillesse* (1970), elle dénonce la manière dont la société met les personnes âgées à l'écart.
+
+La médecine moderne repousse ces limites : l'espérance de vie a doublé en deux siècles. Mais elle pose de nouvelles questions : jusqu'où prolonger une vie ? Que faire quand le soin devient acharnement ? Ces débats sur la **fin de vie** prolongent la réflexion antique sur la bonne mort.
+
+Accepter la **finitude** n'est pas forcément renoncer : pour beaucoup d'auteurs, c'est parce que la vie est limitée qu'elle a du prix. Une existence sans fin, comme celle des immortels imaginés par Borges, perdrait peut-être tout son sens.
+
 ## Exemple guidé
 
 Question : « Faut-il fixer des limites au progrès technique ? »

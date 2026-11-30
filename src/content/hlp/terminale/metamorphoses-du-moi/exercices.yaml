@@ -35,3 +35,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Pascal critique le moi qui se fait le centre de tout ; il analyse lui-même longuement la condition humaine.</mark>
+- titre: Extimité
+  difficulte: 2
+  type: application
+  enonce: |
+    Définis l'extimité et donne un exemple.
+  indice: Intime rendu public.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: Le fait de rendre publique une part de son intimité pour la faire reconnaître par les autres.
+  - type: methode
+    titre: Exemple
+    texte: Publier une story sur son humeur ou un moment privé, en attendant des réactions.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une intimité exposée pour être validée.</mark>
+- titre: Persona
+  difficulte: 3
+  type: application
+  enonce: |
+    Pourquoi le mot latin *persona* (le masque de théâtre) éclaire-t-il la question du moi sur les réseaux ?
+  indice: Masque, rôle.
+  etapes:
+  - type: methode
+    titre: Étymologie
+    texte: Persona désigne le masque de l'acteur, puis le rôle, puis la personne.
+  - type: methode
+    titre: Application
+    texte: Le profil en ligne est un rôle que l'on joue, une image choisie plus qu'un portrait fidèle.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Se montrer, c'est souvent jouer un rôle.</mark>

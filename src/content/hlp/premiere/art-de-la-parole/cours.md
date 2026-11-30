@@ -66,6 +66,18 @@ Il distingue aussi trois genres de discours : **judiciaire** (accuser ou défend
 
 **Quintilien** (Ier siècle ap. J.-C.), dans l'*Institution oratoire*, reprend la définition de Caton l'Ancien : l'orateur est un homme de bien habile à parler (*vir bonus dicendi peritus*). L'éloquence ne vaut que si elle est au service de la vertu. La rhétorique classique distingue cinq étapes : trouver les arguments (**invention**), les ordonner (**disposition**), les mettre en mots (**élocution**), les retenir (**mémoire**), les dire avec la voix et le geste (**action**).
 
+## 5. Les cinq étapes du discours
+
+La rhétorique antique découpe la fabrication d'un discours en cinq opérations, encore utiles pour préparer un exposé ou le grand oral :
+
+1. **L'invention** (*inventio*) : trouver les arguments, les exemples, les preuves.
+2. **La disposition** (*dispositio*) : les mettre en ordre. Le plan classique comprend l'exorde (capter l'attention), la narration (exposer les faits), la confirmation (prouver), la réfutation (répondre aux objections) et la péroraison (conclure en émouvant).
+3. **L'élocution** (*elocutio*) : choisir les mots et les figures de style.
+4. **La mémoire** (*memoria*) : apprendre le discours. Les Anciens associaient chaque partie à un lieu d'un bâtiment imaginaire qu'ils parcouraient en pensée.
+5. **L'action** (*actio*) : la voix, le geste, le regard. Démosthène, à qui l'on demandait quelle était la première qualité de l'orateur, aurait répondu trois fois : « l'action ».
+
+Ces cinq étapes montrent que l'éloquence est un travail, pas un don. Quintilien insiste sur l'entraînement et sur la lecture des grands auteurs. Elles rappellent aussi que bien parler suppose d'abord de bien penser : l'invention vient avant le style.
+
 ## Exemple guidé
 
 Question : « Faut-il se méfier des beaux parleurs ? »

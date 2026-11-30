@@ -60,6 +60,16 @@ Le protestant **Jean de Léry** séjourne au Brésil chez les **Tupinamba** en 1
 
 Au XVIIIe siècle, les voyages dans le Pacifique nourrissent la réflexion. **Diderot**, dans le *Supplément au voyage de Bougainville* (écrit en 1772), imagine un dialogue entre un Tahitien et un aumônier européen. Le Tahitien critique les interdits sexuels et la propriété des Européens, qui lui paraissent contraires à la nature. Le texte utilise la figure du **bon sauvage** pour critiquer la société européenne. Mais cette image reste une projection européenne : elle idéalise l'autre sans vraiment le connaître.
 
+## 4. Le regard de l'autre : Montesquieu et les Lettres persanes
+
+Au XVIIIe siècle, les écrivains inversent le procédé : au lieu de regarder les autres peuples, ils imaginent comment des étrangers regarderaient les Européens.
+
+Dans les **Lettres persanes** (1721), **Montesquieu** imagine deux Persans, Usbek et Rica, qui voyagent en France et écrivent à leurs amis. Ils s'étonnent de tout : de la mode qui change sans cesse, du pouvoir du roi qui fait croire à ses sujets que le papier vaut de l'argent, du pape, « une vieille idole qu'on encense par habitude ». Ce regard naïf révèle l'absurdité de coutumes que les Français ne voient plus.
+
+La lettre 30 se termine par une question célèbre. Rica, qui attire partout les curieux grâce à son costume, change d'habit et devient invisible. Quand on apprend qu'il est persan, on s'exclame : « Comment peut-on être Persan ? » La phrase dénonce l'**ethnocentrisme** : l'incapacité à imaginer qu'on puisse vivre autrement que soi.
+
+C'est le principe du **regard éloigné** : se mettre à la place de l'autre pour se voir soi-même de l'extérieur. Lévi-Strauss en fera, au XXe siècle, une méthode de l'anthropologie : « l'étude de l'homme exige qu'on apprenne d'abord à porter la vue au loin ».
+
 ## Exemple guidé
 
 Question : « Qu'est-ce qu'un barbare ? »

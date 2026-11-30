@@ -35,3 +35,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les sophistes ont fondé l'enseignement de l'argumentation ; Platon les critique parce qu'ils séparent l'art de parler de la recherche du vrai.</mark>
+- titre: Préparer un exorde
+  difficulte: 2
+  type: application
+  enonce: |
+    Tu dois défendre devant ta classe l'idée que la cantine devrait proposer un menu végétarien chaque jour. Rédige un exorde de trois phrases qui capte l'attention.
+  indice: Question, anecdote ou chiffre frappant.
+  etapes:
+  - type: methode
+    titre: Méthode
+    texte: Commencer par un fait ou une question qui concerne l'auditoire, puis annoncer la thèse.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple : « Combien d''entre vous ont déjà laissé leur plat presque intact ? Chaque jour, des kilos de viande finissent à la poubelle. Je vais vous montrer qu''un menu végétarien quotidien serait meilleur pour nous et pour la planète. »</mark>'
+- titre: Les cinq opérations
+  difficulte: 1
+  type: application
+  enonce: |
+    Classe ces actions dans les cinq étapes : choisir une métaphore ; répéter devant un miroir ; chercher des statistiques ; construire un plan ; apprendre par cœur.
+  indice: Inventio, dispositio, elocutio, memoria, actio.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: 'Statistiques : invention. Plan : disposition. Métaphore : élocution. Apprendre : mémoire. Répéter devant un miroir : action.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque action relève d'une étape distincte.</mark>

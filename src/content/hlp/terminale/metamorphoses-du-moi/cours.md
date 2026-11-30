@@ -66,6 +66,18 @@ Dans *À la recherche du temps perdu* (1913-1927), **Proust** montre que nous so
 
 Au XXe siècle, l'**autobiographie** se renouvelle. **Sartre**, dans *Les Mots* (1964), analyse son enfance avec ironie. Le mot **autofiction** est créé en 1977 par Serge Doubrovsky : on raconte sa vie en assumant une part d'invention, puisque la mémoire elle-même reconstruit.
 
+## 6. Le moi à l'ère des réseaux
+
+L'écriture de soi prend aujourd'hui de nouvelles formes. Les réseaux sociaux invitent chacun à se raconter en permanence : photos, stories, profils. On parle d'**extimité** (mot du psychanalyste Serge Tisseron) : le désir de rendre publique une part de son intimité pour la faire valider par les autres.
+
+Cette exposition rappelle certaines questions anciennes. Comme l'autoportrait de Montaigne, le profil construit une image de soi. Mais là où Montaigne prétendait se peindre « tout entier, et tout nu », le profil sélectionne, embellit et met en scène. Il ressemble davantage au **masque** (*persona* en latin, d'où « personne ») qu'au portrait sincère.
+
+Pascal dirait que nous vivons dans l'opinion des autres plutôt qu'en nous-mêmes. Rousseau, dans les *Confessions*, voulait au contraire se montrer avec ses fautes, au risque de déplaire.
+
+Le roman contemporain explore aussi ces métamorphoses. **Annie Ernaux**, prix Nobel 2022, écrit une autobiographie qui se veut « impersonnelle » : dans *Les Années* (2008), elle raconte sa vie en disant « elle » et « on », pour faire du moi le reflet d'une époque collective.
+
+Le moi apparaît ainsi moins comme une substance fixe que comme une construction, qui change selon les regards et les récits.
+
 ## Exemple guidé
 
 Question : « Peut-on se connaître soi-même ? »

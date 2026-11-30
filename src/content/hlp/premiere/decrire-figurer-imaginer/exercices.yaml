@@ -35,3 +35,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Toute carte est une représentation construite ; Mercator agrandit les hautes latitudes.</mark>
+- titre: Le changement d'échelle
+  difficulte: 2
+  type: application
+  enonce: |
+    Quel effet produit le changement d'échelle dans Micromégas ou les Voyages de Gulliver ?
+  indice: Grand et petit.
+  etapes:
+  - type: methode
+    titre: Procédé
+    texte: Vu par un géant, l'homme paraît minuscule ; ses guerres et ses querelles semblent dérisoires.
+  - type: methode
+    titre: Effet
+    texte: Le lecteur est invité à relativiser l'importance qu'il se donne.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il ridiculise l'orgueil humain.</mark>
+- titre: Imaginer pour critiquer
+  difficulte: 3
+  type: application
+  enonce: |
+    Pourquoi les auteurs du XVIIe et du XVIIIe siècle utilisent-ils des mondes imaginaires pour parler du leur ?
+  indice: Satire, censure, science.
+  etapes:
+  - type: methode
+    titre: Raisons
+    texte: Le décor imaginaire permet la satire sans attaquer directement le pouvoir ; il intègre les découvertes scientifiques qui décentrent l'homme.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La fiction permet de critiquer en se protégeant et de diffuser les idées nouvelles.</mark>

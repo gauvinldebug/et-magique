@@ -69,6 +69,18 @@ Les **cartes** se transforment avec les découvertes. Le cartographe **Mercator*
 
 Ces fictions utilisent un procédé commun : le **décentrement**. En plaçant le lecteur ailleurs, elles l'obligent à regarder sa propre société avec un œil neuf.
 
+## 4. Les voyages imaginaires et la science-fiction
+
+Après les grandes découvertes, les écrivains inventent des voyages vers des mondes qui n'existent pas, pour réfléchir au nôtre.
+
+**Cyrano de Bergerac**, dans *L'Autre Monde ou les États et Empires de la Lune* (1657), imagine un voyage vers la Lune. Les Sélénites y prennent le narrateur pour un animal. Le récit est une satire : il ridiculise la croyance que l'homme est le centre de l'univers, au moment où l'héliocentrisme s'impose.
+
+**Swift**, dans les *Voyages de Gulliver* (1726), envoie son héros chez des peuples minuscules (Lilliput), géants (Brobdingnag) ou chez des chevaux raisonnables (les Houyhnhnms). Chaque changement d'échelle montre l'orgueil humain sous un jour ridicule.
+
+**Voltaire**, dans *Micromégas* (1752), fait visiter la Terre à un géant venu de Sirius. Face à des humains minuscules qui se disputent sur des questions de métaphysique, il rit de leur prétention.
+
+Ces récits utilisent la science nouvelle (le télescope, le microscope, la pluralité des mondes) pour **relativiser** la place de l'homme. Ils annoncent la science-fiction, qui reprendra le même procédé : décrire un ailleurs pour interroger notre présent.
+
 ## Exemple guidé
 
 Question : « À quoi sert d'imaginer des mondes qui n'existent pas ? »
