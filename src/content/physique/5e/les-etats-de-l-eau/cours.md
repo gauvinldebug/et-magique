@@ -83,6 +83,17 @@ Sur Terre, l'eau ne cesse de changer d'état et de se déplacer.
 
 La même eau circule ainsi depuis des milliards d'années : celle que tu bois a peut-être été un jour un flocon de neige ou la mer d'une autre époque. Un nuage n'est pas de la vapeur, mais de l'eau **liquide** en gouttelettes : la vapeur, elle, ne se voit pas.
 
+## Document : un iceberg
+
+<figure class="document">
+<a href="/documents/physique/5e/les-etats-de-l-eau-1.webp"><img src="/documents/physique/5e/les-etats-de-l-eau-1.webp" width="960" height="814" alt="Un grand iceberg pris dans la banquise, sous un ciel étoilé au crépuscule" loading="lazy" decoding="async"></a>
+<figcaption><strong>Un iceberg dans la baie de North Star, au Groenland.</strong> <span class="credit">Jeremy Harbeck (NASA). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Iceberg_in_North_Star_Bay,_Greenland.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : un iceberg est un énorme bloc de glace d'eau douce, détaché d'un glacier. On n'en voit qu'une petite partie : environ 90 % de son volume est sous l'eau.
+
+**Ce qu'il faut comprendre** : la glace flotte parce que, pour une même masse, elle occupe un **volume plus grand** que l'eau liquide. Quand l'eau gèle, sa masse ne change pas, mais son volume augmente d'environ 10 %. C'est pour cela qu'une bouteille d'eau pleine éclate au congélateur. L'eau est une exception : pour la plupart des corps purs, le solide est plus dense que le liquide.
+
 ## Exemple guidé
 
 On chauffe des glaçons sortis du congélateur (−10 °C) et on relève la température chaque minute.

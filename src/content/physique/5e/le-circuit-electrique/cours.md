@@ -103,6 +103,17 @@ Par convention, le courant sort de la **borne +** du générateur, parcourt le c
 
 Certains dipôles fonctionnent quel que soit le sens du courant : une lampe brille dans les deux cas. D'autres sont **polarisés** : une **DEL** ne s'allume que si le courant la traverse dans le sens passant, et un **moteur** change de sens de rotation quand on inverse les bornes de la pile.
 
+## Document : la lampe d'Edison
+
+<figure class="document">
+<a href="/documents/physique/5e/le-circuit-electrique-1.webp"><img src="/documents/physique/5e/le-circuit-electrique-1.webp" width="667" height="1000" alt="Ampoule ancienne en verre soufflé sur un socle de bois, avec un fin filament à l&#x27;intérieur" loading="lazy" decoding="async"></a>
+<figcaption><strong>Une lampe à incandescence de Thomas Edison, 1879.</strong> Musée des sciences et de l'industrie de Chicago. <span class="credit">Photographie : Daderot. <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="license noopener">CC0</a>, <a href="https://commons.wikimedia.org/wiki/File:Demonstration_light_bulb,_stated_to_be_the_first_light_bulb_ever_lit_in_public,_1879,_from_Henry_Ford_collections_-_Museum_of_Science_and_Industry_(Chicago)_-_DSC06446.JPG" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : dans l'ampoule, un fin filament de carbone est relié à deux fils. On a retiré l'air de l'ampoule pour que le filament ne brûle pas.
+
+**Ce qu'il faut comprendre** : quand le circuit est fermé, le courant traverse le filament, qui chauffe jusqu'à briller. Fin 1879, Edison présente au public des lampes qui restent allumées des heures. Pour que la lampe s'allume, il faut un circuit fermé, avec un générateur et des fils conducteurs : c'est le circuit que tu étudies dans ce chapitre. Aujourd'hui, les lampes à incandescence ont été remplacées par des lampes à LED, qui consomment beaucoup moins.
+
 ## Exemple guidé
 
 On veut éclairer deux pièces avec une seule pile, de façon que chaque lampe puisse être éteinte sans éteindre l'autre.

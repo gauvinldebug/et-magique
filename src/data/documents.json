@@ -48,6 +48,18 @@
   "hauteur": 968
  },
  {
+  "src": "/documents/histoire/3e/amenager-le-territoire-1.webp",
+  "cible": "histoire/3e/amenager-le-territoire",
+  "titre": "Un TGV sur le viaduc de Cize-Bolozon",
+  "auteur": "Photographie : David Gubler (bahnbilder.ch)",
+  "date": "2011",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:SNCF_TGV_Duplex_Viaduc_de_Cize_-_Bolozon.jpg",
+  "largeur": 960,
+  "hauteur": 640
+ },
+ {
   "src": "/documents/histoire/3e/construction-europeenne-1.webp",
   "cible": "histoire/3e/construction-europeenne",
   "titre": "Signature du traité de la CECA, 1951",
@@ -936,6 +948,18 @@
   "hauteur": 756
  },
  {
+  "src": "/documents/histoire/terminale/union-europeenne-1.webp",
+  "cible": "histoire/terminale/union-europeenne",
+  "titre": "Le Parlement européen",
+  "auteur": "Photographie : Diliff",
+  "date": "2014",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg",
+  "largeur": 960,
+  "hauteur": 542
+ },
+ {
   "src": "/documents/nsi/seconde/photographie-numerique-1.webp",
   "cible": "nsi/seconde/photographie-numerique",
   "titre": "La première image numérisée",
@@ -1020,6 +1044,18 @@
   "hauteur": 1000
  },
  {
+  "src": "/documents/physique/3e/energie-cinetique-1.webp",
+  "cible": "physique/3e/energie-cinetique",
+  "titre": "Un crash-test",
+  "auteur": "Transport for NSW",
+  "date": "2019",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Crash-test-with-airbag-and-safty-belt.jpg",
+  "largeur": 960,
+  "hauteur": 651
+ },
+ {
   "src": "/documents/physique/3e/gravitation-et-poids-1.webp",
   "cible": "physique/3e/gravitation-et-poids",
   "titre": "Lever de Terre, Apollo 8, 1968",
@@ -1080,6 +1116,18 @@
   "hauteur": 1000
  },
  {
+  "src": "/documents/physique/4e/lumiere-et-couleurs-1.webp",
+  "cible": "physique/4e/lumiere-et-couleurs",
+  "titre": "Un double arc-en-ciel",
+  "auteur": "Photographie : Dnalor 01",
+  "date": "2010",
+  "licence": "CC BY-SA 3.0 at",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Double_rainbow,_Graz,_Austria,_2010-05-30.jpg",
+  "largeur": 960,
+  "hauteur": 744
+ },
+ {
   "src": "/documents/physique/4e/transformations-chimiques-1.webp",
   "cible": "physique/4e/transformations-chimiques",
   "titre": "Lavoisier et Marie-Anne Paulze",
@@ -1090,6 +1138,30 @@
   "source": "https://commons.wikimedia.org/wiki/File:Antoine-Laurent_Lavoisier_(1743%E2%80%931794)_and_His_Wife_(Marie-Anne-Pierrette_Paulze,_1758%E2%80%931836)_MET_DT1992.jpg",
   "largeur": 757,
   "hauteur": 1000
+ },
+ {
+  "src": "/documents/physique/5e/le-circuit-electrique-1.webp",
+  "cible": "physique/5e/le-circuit-electrique",
+  "titre": "Une lampe d'Edison",
+  "auteur": "Photographie : Daderot",
+  "date": "",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Demonstration_light_bulb,_stated_to_be_the_first_light_bulb_ever_lit_in_public,_1879,_from_Henry_Ford_collections_-_Museum_of_Science_and_Industry_(Chicago)_-_DSC06446.JPG",
+  "largeur": 667,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/physique/5e/les-etats-de-l-eau-1.webp",
+  "cible": "physique/5e/les-etats-de-l-eau",
+  "titre": "Un iceberg",
+  "auteur": "Jeremy Harbeck (NASA)",
+  "date": "2015",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Iceberg_in_North_Star_Bay,_Greenland.jpg",
+  "largeur": 960,
+  "hauteur": 814
  },
  {
   "src": "/documents/physique/6e/les-sources-d-energie-1.webp",
@@ -1140,6 +1212,18 @@
   "hauteur": 784
  },
  {
+  "src": "/documents/physique/premiere/combustions-1.webp",
+  "cible": "physique/premiere/combustions",
+  "titre": "La flamme d'une bougie",
+  "auteur": "Photographie : domdomegg",
+  "date": "2015",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Candle_flame_closeup.jpg",
+  "largeur": 960,
+  "hauteur": 638
+ },
+ {
   "src": "/documents/physique/premiere/statique-des-fluides-1.webp",
   "cible": "physique/premiere/statique-des-fluides",
   "titre": "L'expérience du Puy de Dôme",
@@ -1161,6 +1245,18 @@
   "licenceUrl": "",
   "source": "https://commons.wikimedia.org/wiki/File:Sir_Ernest_Rutherford_LCCN2014716719_-_restoration1.jpg",
   "largeur": 741,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/physique/seconde/la-lumiere-1.webp",
+  "cible": "physique/seconde/la-lumiere",
+  "titre": "Un crayon dans un verre d'eau",
+  "auteur": "Photographie : Meganbeckett27",
+  "date": "2013",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pencil_in_glass_of_water_showing_refraction_(cropped).JPG",
+  "largeur": 697,
   "hauteur": 1000
  },
  {
@@ -1344,6 +1440,18 @@
   "hauteur": 640
  },
  {
+  "src": "/documents/svt/3e/systeme-nerveux-et-cerveau-1.webp",
+  "cible": "svt/3e/systeme-nerveux-et-cerveau",
+  "titre": "Paul Broca",
+  "auteur": "Pierre Petit",
+  "date": "",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Paul_Broca_by_Pierre_Petit.png",
+  "largeur": 702,
+  "hauteur": 1000
+ },
+ {
   "src": "/documents/svt/4e/meteo-et-climat-1.webp",
   "cible": "svt/4e/meteo-et-climat",
   "titre": "La courbe de Keeling",
@@ -1354,6 +1462,18 @@
   "source": "https://commons.wikimedia.org/wiki/File:Keeling_Curve_up-to-date_-_MLO_record.png",
   "largeur": 960,
   "hauteur": 620
+ },
+ {
+  "src": "/documents/svt/4e/puberte-et-reproduction-humaine-1.webp",
+  "cible": "svt/4e/puberte-et-reproduction-humaine",
+  "titre": "Antoni van Leeuwenhoek",
+  "auteur": "Jan Verkolje, Rijksmuseum",
+  "date": "vers 1680",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Anthonie_van_Leeuwenhoek_(1632-1723)._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg",
+  "largeur": 844,
+  "hauteur": 1000
  },
  {
   "src": "/documents/svt/4e/reproduction-des-etres-vivants-1.webp",
@@ -1450,6 +1570,30 @@
   "source": "https://commons.wikimedia.org/wiki/File:Swan-necked_flask_used_by_Pasteur._Wellcome_M0012521.jpg",
   "largeur": 960,
   "hauteur": 690
+ },
+ {
+  "src": "/documents/svt/6e/classer-le-vivant-1.webp",
+  "cible": "svt/6e/classer-le-vivant",
+  "titre": "La nageoire d'une baleine bleue",
+  "auteur": "Photographie : BrokenSphere",
+  "date": "2009",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Blue_Whale_skeleton_CAS_left_lateral_flipper.JPG",
+  "largeur": 960,
+  "hauteur": 718
+ },
+ {
+  "src": "/documents/svt/6e/developpement-des-etres-vivants-1.webp",
+  "cible": "svt/6e/developpement-des-etres-vivants",
+  "titre": "La métamorphose de la grenouille",
+  "auteur": "Meyers Konversations-Lexikon",
+  "date": "1885-1890",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Metamorphosis_frog_Meyers.png",
+  "largeur": 500,
+  "hauteur": 375
  },
  {
   "src": "/documents/svt/ens-scientifique-terminale/atmosphere-et-vie-1.webp",
@@ -1630,6 +1774,18 @@
   "source": "https://commons.wikimedia.org/wiki/File:Misc_pollen_colorized.jpg",
   "largeur": 960,
   "hauteur": 731
+ },
+ {
+  "src": "/documents/svt/terminale/evolution-des-populations-1.webp",
+  "cible": "svt/terminale/evolution-des-populations",
+  "titre": "La phalène du bouleau",
+  "auteur": "Photographie : Maarten Sanne",
+  "date": "",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Lichte_en_zwarte_versie_berkenspanner.jpg",
+  "largeur": 500,
+  "hauteur": 374
  },
  {
   "src": "/documents/svt/terminale/le-temps-et-les-roches-1.webp",

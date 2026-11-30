@@ -101,6 +101,17 @@ Une mole de méthane pèse 16 g. On retrouve le pouvoir calorifique : $804 / 0{,
 
 Toute combustion d'un combustible carboné rejette du $\mathrm{CO_2}$, gaz à effet de serre. Brûler du pétrole, du gaz ou du charbon libère du carbone stocké sous terre depuis des millions d'années. Brûler de la biomasse (bois, biocarburant) rejette du carbone que la plante avait capté récemment, ce qui pèse moins sur le bilan, à condition de replanter.
 
+## Document : la flamme d'une bougie
+
+<figure class="document">
+<a href="/documents/physique/premiere/combustions-1.webp"><img src="/documents/physique/premiere/combustions-1.webp" width="960" height="638" alt="Gros plan sur la flamme d&#x27;une bougie : bleue à la base, jaune et brillante au-dessus" loading="lazy" decoding="async"></a>
+<figcaption><strong>La flamme d'une bougie.</strong> <span class="credit">Photographie : domdomegg. <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="license noopener">CC BY 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Candle_flame_closeup.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : la cire fond, monte dans la mèche et se vaporise. La flamme est bleue à la base, où la combustion est complète, et jaune au-dessus, où de minuscules grains de carbone, chauffés, brillent.
+
+**Ce qu'il faut comprendre** : la cire est un mélange d'alcanes, des molécules de carbone et d'hydrogène. En brûlant avec le dioxygène de l'air, elle donne du dioxyde de carbone et de l'eau, et libère de l'énergie : c'est une **combustion**. Quand le dioxygène manque, la combustion est incomplète et produit de la suie et du monoxyde de carbone, un gaz toxique. Michael Faraday a consacré en 1860 une série de conférences célèbres à la seule chimie d'une bougie.
+
 ## Exemple guidé
 
 Calcule l'énergie molaire de combustion de l'éthanol, $\mathrm{C_2H_6O} + 3\,\mathrm{O_2} \rightarrow 2\,\mathrm{CO_2} + 3\,\mathrm{H_2O}$, avec les énergies de liaison du tableau.

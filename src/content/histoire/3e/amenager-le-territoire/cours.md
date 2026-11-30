@@ -92,6 +92,17 @@ La Guyane, en Amérique du Sud, est le plus grand département français, presqu
 
 **Ce que montre ce document** : le réseau est **centré sur Paris**, comme les routes depuis le XVIIIe siècle et les chemins de fer depuis le XIXe. Il renforce le poids de la capitale. Les projets récents visent des liaisons transversales, par exemple entre Bordeaux et Toulouse.
 
+## Document : un TGV dans le Jura
+
+<figure class="document">
+<a href="/documents/histoire/3e/amenager-le-territoire-1.webp"><img src="/documents/histoire/3e/amenager-le-territoire-1.webp" width="960" height="640" alt="Un TGV bleu et blanc traverse un long viaduc de pierre aux arches régulières, au-dessus d&#x27;une rivière, dans une vallée boisée" loading="lazy" decoding="async"></a>
+<figcaption><strong>Un TGV sur le viaduc de Cize-Bolozon, dans l'Ain.</strong> <span class="credit">Photographie : David Gubler (bahnbilder.ch). <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="license noopener">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:SNCF_TGV_Duplex_Viaduc_de_Cize_-_Bolozon.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : le train traverse la vallée de l'Ain sur un viaduc de 1875, reconstruit après la Seconde Guerre mondiale. Il emprunte la ligne du Haut-Bugey, rénovée en 2010 pour raccourcir le trajet entre Paris et Genève.
+
+**Ce qu'il faut comprendre** : aménager le territoire, c'est aussi relier les régions entre elles et à l'étranger. La grande vitesse rapproche les métropoles, mais les villes sans gare TGV peuvent se sentir à l'écart. Le choix des tracés, très coûteux, fait souvent débat.
+
 ## Les pièges
 
 - L'aménagement n'est pas seulement l'affaire de l'État : depuis 1982, les collectivités jouent un rôle majeur.

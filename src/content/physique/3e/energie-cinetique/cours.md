@@ -72,6 +72,17 @@ $$
 
 Le temps de réaction s'allonge avec la fatigue, l'alcool, le téléphone. La distance de freinage s'allonge sur route mouillée, avec des pneus usés.
 
+## Document : un crash-test
+
+<figure class="document">
+<a href="/documents/physique/3e/energie-cinetique-1.webp"><img src="/documents/physique/3e/energie-cinetique-1.webp" width="960" height="651" alt="Voiture coupée en deux après un crash-test à 40 km/h : deux mannequins assis, retenus par la ceinture et l&#x27;airbag" loading="lazy" decoding="async"></a>
+<figcaption><strong>Un crash-test à 40 km/h.</strong> Essai réalisé par l'agence des transports de Nouvelle-Galles du Sud, en Australie. <span class="credit">Transport for NSW. <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="license noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Crash-test-with-airbag-and-safty-belt.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : la voiture a heurté un obstacle à 40 km/h. Les mannequins, bardés de capteurs, sont retenus par la ceinture et l'airbag. Les ingénieurs mesurent les forces qu'ils subissent.
+
+**Ce qu'il faut comprendre** : au moment du choc, toute l'énergie cinétique de la voiture et des passagers doit disparaître en une fraction de seconde : elle déforme la carrosserie et les corps. Comme Ec = ½mv², doubler la vitesse multiplie l'énergie par **quatre**. Un choc à 50 km/h équivaut à une chute d'environ 10 m, du haut d'un immeuble de trois étages. Voilà pourquoi quelques km/h de moins changent beaucoup les conséquences d'un accident.
+
 ## Exemple guidé
 
 Compare l'énergie cinétique d'une voiture de 1 000 kg à 50 km/h et à 60 km/h.
