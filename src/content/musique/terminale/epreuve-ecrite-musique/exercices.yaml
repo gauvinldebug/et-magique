@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Un paragraphe par entrée, qui compare vraiment.</mark>
+- titre: Prendre des notes
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pendant les écoutes, comment organiser sa prise de notes ?
+  indice: Un tableau par paramètre.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un tableau par moment de l'extrait, avec les paramètres (formation, tempo, nuances, mélodie, texture) et les minutages.</mark>
+- titre: Une comparaison efficace
+  difficulte: 3
+  type: methode
+  enonce: |
+    Comment éviter qu'une comparaison de deux extraits ne devienne deux descriptions séparées ?
+  indice: Une phrase, deux œuvres.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Comparer paramètre par paramètre dans chaque phrase (« alors que le premier… le second… ») et conclure sur ce que révèle la différence.</mark>
+- titre: Du constat à l'effet
+  difficulte: 2
+  type: piege
+  enonce: |
+    « Il y a des violons. » Que manque-t-il ?
+  indice: Comment, et pour quel effet ?
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Préciser le jeu et l''effet : les violons en trémolo aigu créent une tension.</mark>'

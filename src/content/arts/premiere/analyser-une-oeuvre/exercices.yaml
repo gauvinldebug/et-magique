@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Amélioration
     texte: <mark>« La gamme de gris et de bleus froids, et le personnage tête baissée dans un grand espace vide, créent une impression de solitude. »</mark>
+- titre: Décrire la composition
+  difficulte: 2
+  type: methode
+  enonce: |
+    Quels éléments relever pour décrire la composition d'un tableau ?
+  indice: Lignes, masses, regard.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les lignes de force, les masses et leur équilibre, le format, les plans, le parcours du regard, la place du sujet principal.</mark>
+- titre: Description ou analyse
+  difficulte: 2
+  type: piege
+  enonce: |
+    Une copie écrit : « Il y a du rouge en haut et du bleu en bas. » Comment transformer ce constat en analyse ?
+  indice: Dire l'effet et le sens.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Exemple : le rouge en haut attire d''abord le regard et crée une tension avec le bleu, plus calme, du bas.</mark>'
+- titre: Le cartel
+  difficulte: 1
+  type: application
+  enonce: |
+    Quelles informations trouve-t-on sur le cartel d'une œuvre au musée ?
+  indice: La petite étiquette à côté de l'œuvre.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'artiste, le titre, la date, la technique et le support, les dimensions, parfois le lieu de conservation ou le donateur.</mark>

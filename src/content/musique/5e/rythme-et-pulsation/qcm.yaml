@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: En BPM.
   revoir: cours
+- question: Une croche vaut…
+  choix:
+  - un demi-temps
+  - un temps
+  - deux temps
+  - quatre temps
+  bonne: 0
+  explication: Deux croches = une noire.
+  revoir: cours
+- question: Adagio indique un tempo…
+  choix:
+  - très rapide
+  - modéré et rapide
+  - irrégulier
+  - lent
+  bonne: 3
+  explication: Plus lent qu'andante.
+  revoir: cours

@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Cadence rompue, effet de surprise.</mark>
+- titre: L'accord de sol majeur
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelles notes forment l'accord parfait de sol majeur ?
+  indice: Fondamentale, tierce majeure, quinte juste.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Sol, si, ré.</mark>
+- titre: Majeur ou mineur
+  difficulte: 3
+  type: application
+  enonce: |
+    Quelle différence entre l'accord de la majeur (la, do dièse, mi) et l'accord de la mineur (la, do, mi) ?
+  indice: Regarde la tierce.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La tierce : majeure (deux tons) dans le premier, mineure (un ton et demi) dans le second.</mark>'
+- titre: La demi-cadence
+  difficulte: 3
+  type: application
+  enonce: |
+    Une phrase musicale s'arrête sur l'accord de dominante (V). Comment s'appelle cette cadence ? Quelle impression donne-t-elle ?
+  indice: Une question qui attend sa réponse.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une demi-cadence : elle donne une impression de suspension, d''attente.</mark>'

@@ -57,6 +57,21 @@ Dans une mesure à 4 temps : la **ronde** dure 4 temps, la **blanche** 2, la **n
 
 Un même rythme change de caractère selon le tempo. Une **syncope** déplace l'accent sur un temps faible : c'est ce qui donne son balancement au jazz ou au reggae.
 
+
+## 5. Le tempo et ses mots italiens
+
+Le **tempo** est la vitesse de la pulsation. Sur les partitions, on l'indique souvent en italien :
+
+| Indication | Caractère |
+|---|---|
+| Largo, adagio | lent |
+| Andante | allant, à l'allure de la marche |
+| Moderato | modéré |
+| Allegro | rapide, joyeux |
+| Presto | très rapide |
+
+On peut aussi l'indiquer en battements par minute : ♩ = 60 correspond à une pulsation par seconde. Un **accelerando** accélère, un **ritardando** ralentit.
+
 ## Exemple guidé
 
 Une musique fait « BOUM-tchak-tchak, BOUM-tchak-tchak ». Quelle mesure ?

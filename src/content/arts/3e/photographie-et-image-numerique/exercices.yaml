@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Une image se vérifie comme une information.</mark>
+- titre: La règle des tiers
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi conseille-t-on souvent de placer le sujet sur l'une des lignes qui partagent l'image en trois, plutôt qu'au centre ?
+  indice: Une image centrée paraît statique.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le sujet décentré crée une composition plus dynamique et laisse de l'espace autour ; mais c'est un repère, pas une règle obligatoire.</mark>
+- titre: Retouché ou non
+  difficulte: 2
+  type: application
+  enonce: |
+    Une publicité montre un mannequin à la peau parfaite. Quels indices peuvent faire penser à une retouche ?
+  indice: Regarde la peau, la lumière, les contours.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une peau sans aucun grain ni pore, des ombres incohérentes, des contours déformés autour du corps.</mark>
+- titre: Choisir un cadrage
+  difficulte: 2
+  type: methode
+  enonce: |
+    Tu photographies un ami qui saute dans une flaque. Quel cadrage et quel moment choisir ?
+  indice: Pense à l'instant décisif.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un cadrage serré sur le saut, au moment où les éclaboussures sont en l'air, en contre-plongée pour accentuer le saut.</mark>

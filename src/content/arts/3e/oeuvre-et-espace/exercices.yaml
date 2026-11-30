@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le spectateur devient acteur.</mark>
+- titre: L'installation
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce qu'une installation ? En quoi diffère-t-elle d'un tableau ?
+  indice: On ne la regarde pas de face seulement.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un dispositif d'éléments disposés dans un lieu, que le spectateur parcourt ; elle s'adresse au corps entier, pas seulement au regard frontal.</mark>
+- titre: L'accrochage
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pour exposer six travaux d'élèves dans le hall, que faut-il décider ?
+  indice: Hauteur, ordre, espacement, lumière.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La hauteur (environ celle des yeux), l'ordre et les rapprochements, l'espacement, l'éclairage et les cartels.</mark>
+- titre: Œuvre dans la nature
+  difficulte: 3
+  type: application
+  enonce: |
+    Une œuvre faite de feuilles et de branches disposées en forêt disparaît en quelques semaines. Pourquoi des artistes font-ils ce choix ?
+  indice: Que reste-t-il de l'œuvre ?
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: L'œuvre accepte le temps et la nature ; elle existe surtout par la photographie qui en garde la trace.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''éphémère fait partie du sens de l''œuvre : elle parle du cycle de la nature.</mark>'

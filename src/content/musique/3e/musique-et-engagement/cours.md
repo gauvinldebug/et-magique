@@ -52,6 +52,16 @@ Aux États-Unis, Billie Holiday chante *Strange Fruit* (1939) contre les lynchag
 
 Les régimes autoritaires surveillent la musique. Dans l'URSS de Staline, Chostakovitch est critiqué publiquement en 1936 et doit adapter son style. Sous le nazisme, des œuvres sont classées « musique dégénérée » et interdites.
 
+
+## 5. Quelques repères
+
+- **1792** : Rouget de Lisle écrit le *Chant de guerre pour l'armée du Rhin*, qui devient *La Marseillaise*, hymne national en 1879.
+- **1939** : Billie Holiday enregistre *Strange Fruit*, contre les lynchages dans le sud des États-Unis.
+- **Années 1960** : les *protest songs* accompagnent le mouvement des droits civiques et l'opposition à la guerre du Vietnam.
+- **1985-1986** : des concerts et des chansons caritatives mobilisent contre la famine (*Live Aid*) ou pour les plus pauvres (*Les Restos du cœur*).
+
+La musique engagée prend des formes variées : hymne, chanson à texte, rap, mais aussi œuvres instrumentales dont le titre ou le contexte porte le message.
+
 ## Méthode : analyser un message
 
 1. **Contexte** : qui, quand, contre quoi ?

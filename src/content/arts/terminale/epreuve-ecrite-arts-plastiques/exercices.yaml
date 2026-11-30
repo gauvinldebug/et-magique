@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Faire alterner vue d'ensemble et détail pour éprouver la profusion.</mark>
+- titre: Organiser son temps
+  difficulte: 2
+  type: methode
+  enonce: |
+    Comment répartir ton temps entre la lecture du corpus, la réflexion et la rédaction ?
+  indice: Ne néglige pas le brouillon.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un temps de lecture attentive et de notes, un brouillon avec le plan, la rédaction, et quelques minutes de relecture ; adapte selon la durée indiquée sur le sujet.</mark>
+- titre: Une phrase d'analyse
+  difficulte: 2
+  type: piege
+  enonce: |
+    « L'œuvre est très belle et me plaît beaucoup. » Pourquoi cette phrase n'apporte rien ? Reformule.
+  indice: Appuie-toi sur un élément visible.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Elle donne un goût sans argument. Reformulation : le contraste entre la matière brute et la forme lisse crée une tension qui retient le regard.</mark>'
+- titre: Relier deux œuvres
+  difficulte: 3
+  type: methode
+  enonce: |
+    Quels outils pour comparer deux œuvres du corpus ?
+  indice: Points communs puis différences, à partir d'une question.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Partir d'une question commune, relever les convergences (sujet, procédés), puis les divergences (échelle, matériaux, rapport au spectateur), et conclure sur ce que la comparaison révèle.</mark>

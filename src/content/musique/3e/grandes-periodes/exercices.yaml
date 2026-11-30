@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Période romantique.</mark>
+- titre: Associer compositeur et période
+  difficulte: 2
+  type: application
+  enonce: |
+    Associer : Bach, Mozart, Chopin, Debussy aux périodes baroque, classique, romantique, XXe siècle.
+  indice: 'Dates : 1685, 1756, 1810, 1862 (naissances).'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Bach : baroque. Mozart : classique. Chopin : romantique. Debussy : fin XIXe et début XXe siècle.</mark>'
+- titre: L'orchestre grandit
+  difficulte: 2
+  type: application
+  enonce: |
+    Comment l'orchestre évolue-t-il entre l'époque baroque et la fin du XIXe siècle ?
+  indice: Nombre et variété des instruments.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il passe de petits ensembles avec basse continue à de grands orchestres symphoniques, avec plus de cuivres, de bois et de percussions.</mark>
+- titre: Le grégorien
+  difficulte: 2
+  type: application
+  enonce: |
+    Le chant grégorien du Moyen Âge est monodique et a cappella. Que signifient ces deux mots ?
+  indice: Une seule ligne, aucun instrument.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Monodique : une seule ligne mélodique chantée par tous. A cappella : sans accompagnement instrumental.</mark>'

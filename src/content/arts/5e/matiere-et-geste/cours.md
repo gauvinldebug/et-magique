@@ -51,6 +51,17 @@ On peut peindre avec un pinceau, un couteau, une éponge, les doigts, un bâton.
 
 Une matière épaisse donne une impression d'énergie, de présence, parfois de violence. Une surface lisse donne une impression de calme, de précision, ou d'effacement de l'artiste. Le choix de la matière est un choix d'expression.
 
+
+## 4. Le geste qui se voit
+
+Dans certaines œuvres, on voit encore le mouvement de l'artiste.
+
+- **Vincent van Gogh** pose la peinture en **empâtements** et en touches visibles : on suit la direction de son pinceau.
+- **Jackson Pollock**, vers 1947-1950, pose la toile au sol et laisse **couler et projeter** la peinture en tournant autour : c'est le **dripping**.
+- **Pierre Soulages** peint à partir de 1979 des toiles entièrement noires, striées avec des outils qu'il fabrique : la lumière se reflète sur les reliefs. Il appelle cela l'**outrenoir**.
+
+Dans ces œuvres, la trace n'est pas cachée : elle fait partie de ce qu'on regarde.
+
 ## Exemple guidé
 
 Comparer un ciel peint en aplat lisse et un ciel peint en empâtements tourbillonnants.

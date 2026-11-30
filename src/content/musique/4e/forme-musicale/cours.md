@@ -53,6 +53,21 @@ Le refrain A revient plusieurs fois, séparé par des couplets différents : **A
 
 Le thème est exposé, puis transformé plusieurs fois : changement de rythme, de mode, d'instrument, d'ornements. Plan : **A A1 A2 A3**. Mozart a écrit des variations sur l'air de « Ah ! vous dirai-je, maman », le même que « Brille, brille, petite étoile ».
 
+
+## 5. La structure d'une chanson actuelle
+
+La plupart des chansons actuelles suivent un plan proche de celui-ci :
+
+1. **Introduction** instrumentale ;
+2. **Couplet 1**, puis souvent un **pré-refrain** qui fait monter la tension ;
+3. **Refrain**, la partie la plus mémorable ;
+4. **Couplet 2**, **refrain** ;
+5. **Pont** : une rupture (autre mélodie, autre harmonie) ;
+6. **Refrain** final, parfois répété ou modulé un ton plus haut ;
+7. **Coda** ou fondu.
+
+Pour repérer la forme d'un morceau, on note le minutage de chaque partie et on donne une lettre à chaque idée musicale.
+
 ## Exemple guidé
 
 Une pièce commence calme, devient rapide et agitée, puis reprend la musique calme du début. Forme ?

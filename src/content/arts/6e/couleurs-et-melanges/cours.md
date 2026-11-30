@@ -52,6 +52,17 @@ Deux complémentaires placées côte à côte se renforcent : c'est le **contras
 
 Un artiste choisit sa **gamme** pour créer une ambiance : calme, inquiétante, joyeuse.
 
+
+## 4. Des artistes de la couleur
+
+Certains artistes ont fait de la couleur le sujet même de leur travail.
+
+- **Henri Matisse**, à la fin de sa vie, découpe directement dans des papiers peints à la gouache : il « dessine dans la couleur ». Ses formes simples, en aplats vifs, se répondent par contrastes.
+- **Robert et Sonia Delaunay** juxtaposent des cercles de couleurs complémentaires : les couleurs semblent vibrer et tourner.
+- **Yves Klein** fait breveter en 1960 un bleu outremer intense, l'IKB, et peint des tableaux d'une seule couleur, les monochromes.
+
+Ces œuvres montrent qu'une couleur n'est pas seulement une teinte posée sur un dessin : elle peut produire, à elle seule, une sensation, un rythme ou une émotion.
+
 ## Exemple guidé
 
 Comment rendre une pomme rouge plus éclatante dans une nature morte ?
