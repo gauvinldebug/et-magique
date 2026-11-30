@@ -73,3 +73,16 @@ exercices:
         titre: Conclusion
         texte: <mark>Une somme des forces d'environ 160 N, dirigée vers le centre du virage</mark>. Elle vient du frottement des pneus sur la route.
         note: sur le verglas, pas de virage possible
+  - titre: La variation de vitesse
+    difficulte: 3
+    type: bac
+    enonce: |
+      Un objet de 2 kg subit une force constante de 6 N pendant 0,5 s. De combien varie sa vitesse ?
+    indice: $m \frac{\Delta \vec v}{\Delta t} \approx \Sigma \vec F$.
+    etapes:
+    - type: calcul
+      titre: Relation
+      texte: $\Delta v = \frac{F \Delta t}{m} = \frac{6 \times 0{,}5}{2}$.
+    - type: conc
+      titre: Réponse
+      texte: <mark>$\Delta v = 1{,}5$ m/s, dans le sens de la force.</mark>

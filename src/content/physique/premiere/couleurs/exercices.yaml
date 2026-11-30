@@ -74,3 +74,19 @@ exercices:
       - type: conc
         titre: À retenir
         texte: <mark>La bande blanche prend toujours la couleur de l'éclairage</mark>, les autres ne gardent que ce qu'elles savent renvoyer.
+  - titre: La couleur perçue
+    difficulte: 3
+    type: bac
+    enonce: |
+      Un objet absorbe le bleu et diffuse le rouge et le vert. De quelle couleur paraît-il en lumière blanche ? Et éclairé en lumière cyan ?
+    indice: Cyan = vert + bleu.
+    etapes:
+    - type: calcul
+      titre: Lumière blanche
+      texte: 'Il diffuse rouge et vert : il paraît jaune.'
+    - type: calcul
+      titre: Lumière cyan
+      texte: Il reçoit vert et bleu, absorbe le bleu, diffuse le vert.
+    - type: conc
+      titre: Réponse
+      texte: <mark>Jaune en lumière blanche, vert en lumière cyan.</mark>

@@ -73,3 +73,19 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>Même vitesse à l'arrivée</mark>. En réalité, le long toboggan frotte plus longtemps et l'enfant arrive un peu moins vite.
+  - titre: La chute libre
+    difficulte: 3
+    type: bac
+    enonce: |
+      Une bille est lâchée sans vitesse d'une hauteur de 5 m. En négligeant les frottements, quelle est sa vitesse en touchant le sol ? ($g = 9{,}8$ N/kg)
+    indice: L'énergie mécanique se conserve.
+    etapes:
+    - type: calcul
+      titre: Conservation
+      texte: $mgh = \frac{1}{2} m v^2$, donc $v = \sqrt{2gh}$.
+    - type: calcul
+      titre: Valeur
+      texte: $v = \sqrt{2 \times 9{,}8 \times 5} \approx 9{,}9$ m/s.
+    - type: conc
+      titre: Réponse
+      texte: <mark>Environ 9,9 m/s, quelle que soit la masse.</mark>

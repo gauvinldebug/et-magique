@@ -50,3 +50,16 @@ exercices:
   - type: conc
     titre: Le milieu
     texte: <mark>La même cellule, avec les mêmes gènes, change de voie selon la présence de dioxygène</mark>.
+- titre: La fermentation
+  difficulte: 3
+  type: bac
+  enonce: |
+    Des levures placées sans dioxygène dans du jus de raisin produisent de l'éthanol et du $\mathrm{CO_2}$. Comment s'appelle ce métabolisme ? Pourquoi produit-il moins d'énergie que la respiration ?
+  indice: Le glucose n'est pas complètement dégradé.
+  etapes:
+  - type: calcul
+    titre: Nom
+    texte: C'est la fermentation alcoolique.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le glucose est incomplètement dégradé : l''éthanol contient encore de l''énergie.</mark>'

@@ -77,3 +77,16 @@ exercices:
         titre: Rendement
         texte: <mark>$\eta = 0{,}070/0{,}10 = 0{,}70$, soit 70 %</mark>.
         note: on compare des moles, pas des grammes
+  - titre: Nommer un alcool
+    difficulte: 3
+    type: bac
+    enonce: |
+      Nommer la molécule $\mathrm{CH_3{-}CH(OH){-}CH_2{-}CH_3}$ et donner sa famille.
+    indice: Chaîne principale de 4 carbones, numérotée pour que le groupe OH ait le plus petit numéro.
+    etapes:
+    - type: calcul
+      titre: Chaîne
+      texte: '4 carbones : butane. Le OH est sur le carbone 2.'
+    - type: conc
+      titre: Réponse
+      texte: <mark>Butan-2-ol, un alcool.</mark>

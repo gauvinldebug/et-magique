@@ -50,3 +50,16 @@ exercices:
   - type: conc
     titre: L'histoire
     texte: <mark>Cette universalité suggère que tous les êtres vivants ont une origine commune</mark>.
+- titre: Une mutation
+  difficulte: 3
+  type: bac
+  enonce: |
+    Un brin d'ADN porte la séquence ATG-GAA-TTC. Une mutation remplace le premier A du deuxième triplet par un T. Écrire la nouvelle séquence et expliquer la conséquence possible.
+  indice: Une mutation modifie la séquence de nucléotides.
+  etapes:
+  - type: calcul
+    titre: Séquence
+    texte: ATG-TAA-TTC.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La séquence du gène change ; la protéine produite peut être modifiée, voire raccourcie</mark>, ce qui peut changer un caractère.

@@ -71,3 +71,19 @@ exercices:
       - type: conc
         titre: Question 3
         texte: <mark>`=B2*1,02`</mark>, recopiée vers le bas. On voit alors que B dépasse A au rang 33.
+  - titre: Le seuil
+    difficulte: 3
+    type: bac
+    enonce: |
+      Un capital de 2 000 € est placé à 3 % par an. On note $u_n$ le capital après $n$ années. Exprimer $u_n$ et trouver au bout de combien d'années il dépasse 2 500 €.
+    indice: Suite géométrique de raison 1,03. Calcule les termes à la calculatrice.
+    etapes:
+    - type: calcul
+      titre: Formule
+      texte: $u_n = 2\,000 \times 1{,}03^n$.
+    - type: calcul
+      titre: Essais
+      texte: $u_7 \approx 2\,459{,}75$ et $u_8 \approx 2\,533{,}54$.
+    - type: conc
+      titre: Réponse
+      texte: <mark>Au bout de 8 ans.</mark>

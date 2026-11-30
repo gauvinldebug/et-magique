@@ -68,3 +68,19 @@ exercices:
         titre: Qui bouge ?
         texte: >-
           <mark>La même force agit sur une masse énorme et sur une masse minuscule</mark>. La Terre est $3 \times 10^{25}$ fois plus massive : son déplacement est imperceptible.
+  - titre: Le parachutiste
+    difficulte: 3
+    type: bac
+    enonce: |
+      Un parachutiste descend à vitesse constante en ligne droite. Que peut-on dire des forces qui s'exercent sur lui ? Si sa masse vaut 80 kg, quelle est la force de frottement de l'air ?
+    indice: Principe d'inertie.
+    etapes:
+    - type: calcul
+      titre: Inertie
+      texte: 'Mouvement rectiligne uniforme : les forces se compensent.'
+    - type: calcul
+      titre: Valeur
+      texte: Frottement = poids $= 80 \times 9{,}8 = 784$ N, vers le haut.
+    - type: conc
+      titre: Réponse
+      texte: <mark>Les forces se compensent ; frottement de 784 N.</mark>

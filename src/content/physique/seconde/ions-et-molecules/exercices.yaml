@@ -66,3 +66,16 @@ exercices:
       - type: conc
         titre: Le bon ion
         texte: <mark>$\mathrm{S^{2-}}$</mark>, l'ion sulfure.
+  - titre: Le schéma de Lewis de l'eau
+    difficulte: 3
+    type: bac
+    enonce: |
+      Établir le schéma de Lewis de la molécule d'eau $\mathrm{H_2O}$ et justifier sa forme coudée.
+    indice: L'oxygène a 6 électrons de valence.
+    etapes:
+    - type: calcul
+      titre: Liaisons
+      texte: O forme 2 liaisons avec H et garde 2 doublets non liants.
+    - type: conc
+      titre: Réponse
+      texte: '<mark>Les deux doublets non liants repoussent les liaisons : la molécule est coudée.</mark>'

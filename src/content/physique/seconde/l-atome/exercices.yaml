@@ -61,3 +61,16 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>Ce sont deux éléments différents, carbone et azote</mark>, qui ont seulement le même nombre de nucléons.
+  - titre: Le nombre d'atomes
+    difficulte: 3
+    type: bac
+    enonce: |
+      Une bague en or pèse 4,0 g. La masse d'un atome d'or vaut $3{,}27 \times 10^{-25}$ kg. Combien d'atomes contient-elle ?
+    indice: Convertis la masse en kg.
+    etapes:
+    - type: calcul
+      titre: Division
+      texte: $N = \frac{4{,}0 \times 10^{-3}}{3{,}27 \times 10^{-25}} \approx 1{,}2 \times 10^{22}$.
+    - type: conc
+      titre: Réponse
+      texte: <mark>Environ $1{,}2 \times 10^{22}$ atomes.</mark>

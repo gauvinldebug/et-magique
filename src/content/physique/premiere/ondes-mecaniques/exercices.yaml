@@ -65,3 +65,19 @@ exercices:
       - type: conc
         titre: En phase ?
         texte: $48/24 = 2$, un nombre entier de longueurs d'onde. <mark>M et N vibrent en phase</mark>.
+  - titre: Longueur d'onde
+    difficulte: 3
+    type: bac
+    enonce: |
+      Une onde sonore de fréquence 440 Hz se propage dans l'air à 340 m/s. Calculer sa période et sa longueur d'onde.
+    indice: $T = 1/f$ et $\lambda = v T$.
+    etapes:
+    - type: calcul
+      titre: Période
+      texte: $T = 1/440 \approx 2{,}27 \times 10^{-3}$ s.
+    - type: calcul
+      titre: Longueur d'onde
+      texte: $\lambda = 340 / 440 \approx 0{,}77$ m.
+    - type: conc
+      titre: Réponse
+      texte: <mark>T ≈ 2,3 ms et λ ≈ 0,77 m.</mark>

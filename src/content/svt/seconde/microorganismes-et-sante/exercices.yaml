@@ -49,3 +49,16 @@ exercices:
   - type: conc
     titre: L'explication
     texte: '<mark>La place est libérée : une bactérie pathogène résistante peut s''installer</mark>, alors que le microbiote l''en empêchait.'
+- titre: Le microbiote
+  difficulte: 3
+  type: bac
+  enonce: |
+    Après un traitement antibiotique, certaines personnes ont des troubles digestifs. Pourquoi ?
+  indice: Les antibiotiques ne trient pas.
+  etapes:
+  - type: calcul
+    titre: Effet
+    texte: Ils détruisent aussi une partie des bactéries utiles de l'intestin.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le microbiote intestinal est déséquilibré</mark>, ce qui perturbe la digestion.

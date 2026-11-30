@@ -79,3 +79,19 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>L'atmosphère de l'étoile contient du sodium et de l'hydrogène</mark>, la transition du sodium vaut environ 2,11 eV.
+  - titre: La longueur d'onde d'une transition
+    difficulte: 3
+    type: bac
+    enonce: |
+      Un atome passe d'un niveau d'énergie $-1{,}51$ eV à $-3{,}40$ eV. Calculer l'énergie du photon émis et sa longueur d'onde ($h = 6{,}63 \times 10^{-34}$ J·s, $c = 3{,}00 \times 10^8$ m/s, 1 eV $= 1{,}60 \times 10^{-19}$ J).
+    indice: $\lambda = hc / E$.
+    etapes:
+    - type: calcul
+      titre: Énergie
+      texte: $E = 3{,}40 - 1{,}51 = 1{,}89$ eV $= 3{,}02 \times 10^{-19}$ J.
+    - type: calcul
+      titre: Longueur d'onde
+      texte: $\lambda = \frac{6{,}63 \times 10^{-34} \times 3{,}00 \times 10^8}{3{,}02 \times 10^{-19}} \approx 6{,}58 \times 10^{-7}$ m.
+    - type: conc
+      titre: Réponse
+      texte: '<mark>Environ 658 nm : la raie rouge de l''hydrogène.</mark>'

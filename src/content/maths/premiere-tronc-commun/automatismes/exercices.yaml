@@ -64,3 +64,16 @@ exercices:
         titre: Conclusion
         texte: >-
           <mark>$x = 15$ séances</mark>. Vérification : $45 + 7 = 52$.
+  - titre: Pourcentages successifs
+    difficulte: 3
+    type: bac
+    enonce: |
+      Un prix augmente de 20 % puis baisse de 20 %. Revient-il à sa valeur de départ ? Calculer l'évolution globale.
+    indice: Multiplie les coefficients multiplicateurs.
+    etapes:
+    - type: calcul
+      titre: Coefficients
+      texte: $1{,}2 \times 0{,}8 = 0{,}96$.
+    - type: conc
+      titre: Réponse
+      texte: '<mark>Non : le prix baisse globalement de 4 %.</mark>'

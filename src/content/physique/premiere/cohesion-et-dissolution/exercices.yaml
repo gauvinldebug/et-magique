@@ -79,3 +79,19 @@ exercices:
       - type: conc
         titre: Le lavage
         texte: Les chaînes carbonées pénètrent dans l'huile, les têtes restent dans l'eau. La goutte d'huile se retrouve enfermée dans une micelle, entourée de têtes chargées, <mark>et la micelle part avec l'eau de rinçage</mark>.
+  - titre: Concentration en ions
+    difficulte: 3
+    type: bac
+    enonce: |
+      On dissout 0,10 mol de chlorure de calcium $\mathrm{CaCl_2}$ dans 500 mL d'eau. Écrire l'équation de dissolution et calculer la concentration de chaque ion.
+    indice: Un $\mathrm{CaCl_2}$ libère un $\mathrm{Ca^{2+}}$ et deux $\mathrm{Cl^-}$.
+    etapes:
+    - type: calcul
+      titre: Équation
+      texte: $\mathrm{CaCl_2(s) \rightarrow Ca^{2+}(aq) + 2\,Cl^-(aq)}$.
+    - type: calcul
+      titre: Concentrations
+      texte: $[\mathrm{Ca^{2+}}] = 0{,}10 / 0{,}500 = 0{,}20$ mol/L ; $[\mathrm{Cl^-}] = 0{,}40$ mol/L.
+    - type: conc
+      titre: Réponse
+      texte: <mark>0,20 mol/L de $\mathrm{Ca^{2+}}$ et 0,40 mol/L de $\mathrm{Cl^-}$.</mark>

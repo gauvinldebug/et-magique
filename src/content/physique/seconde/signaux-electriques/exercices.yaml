@@ -67,3 +67,16 @@ exercices:
         titre: La règle de trois
         texte: >-
           <mark>La résistance ne varie pas proportionnellement à la température</mark> : la courbe d'étalonnage est courbée. Il faut tracer la courbe et lire dessus, ou faire plus de mesures.
+  - titre: La caractéristique d'un dipôle
+    difficulte: 3
+    type: bac
+    enonce: |
+      Pour un dipôle, U = 3,0 V quand I = 15 mA et U = 6,0 V quand I = 30 mA. Est-il ohmique ? Quelle est sa résistance ?
+    indice: Calcule $U/I$.
+    etapes:
+    - type: calcul
+      titre: Rapports
+      texte: $3{,}0 / 0{,}015 = 200$ ; $6{,}0 / 0{,}030 = 200$.
+    - type: conc
+      titre: Réponse
+      texte: <mark>Oui, $R = 200\ \Omega$.</mark>

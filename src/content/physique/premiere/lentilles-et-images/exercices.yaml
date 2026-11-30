@@ -73,3 +73,19 @@ exercices:
       - type: conc
         titre: La fatigue
         texte: Pour voir de près, les muscles doivent bomber le cristallin et le maintenir ainsi. <mark>L'effort est permanent, d'où la fatigue</mark>. Regarder au loin de temps en temps relâche ces muscles.
+  - titre: Le projecteur
+    difficulte: 3
+    type: bac
+    enonce: |
+      Un projecteur utilise une lentille de distance focale 10 cm. On veut une image nette sur un écran à 2 m de la lentille. Où placer la diapositive ? Quel est le grandissement ?
+    indice: 'Relation de conjugaison : $\frac{1}{\overline{OA''}} - \frac{1}{\overline{OA}} = \frac{1}{f''}$.'
+    etapes:
+    - type: calcul
+      titre: Position
+      texte: $\frac{1}{\overline{OA}} = \frac{1}{2} - \frac{1}{0{,}1} = -9{,}5$, donc $\overline{OA} \approx -0{,}105$ m.
+    - type: calcul
+      titre: Grandissement
+      texte: $\gamma = \frac{\overline{OA'}}{\overline{OA}} = \frac{2}{-0{,}105} \approx -19$.
+    - type: conc
+      titre: Réponse
+      texte: <mark>À environ 10,5 cm devant la lentille ; image renversée, 19 fois plus grande.</mark>
