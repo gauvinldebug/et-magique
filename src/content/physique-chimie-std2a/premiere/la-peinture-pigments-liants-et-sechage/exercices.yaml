@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Ce n''est pas une erreur : l''oxydation augmente la masse.</mark>'
+- titre: Pigment ou colorant
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelle différence entre un pigment et un colorant ? Lequel utilise-t-on dans une peinture à l'huile ?
+  indice: Pense à la solubilité dans le milieu.
+  etapes:
+  - type: calcul
+    titre: Différence
+    texte: 'Le pigment est insoluble : ce sont des grains en suspension dans le liant. Le colorant est soluble dans le milieu.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La peinture à l'huile utilise des pigments, dispersés dans l'huile.</mark> Les colorants servent plutôt aux teintures et aux encres.

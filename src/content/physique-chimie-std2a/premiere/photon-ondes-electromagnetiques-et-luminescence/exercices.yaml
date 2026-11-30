@@ -56,3 +56,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>C'est de la phosphorescence.</mark>
+- titre: Pourquoi les UV abîment les œuvres
+  difficulte: 3
+  type: bac
+  enonce: |
+    Comparer l'énergie d'un photon de 300 nm (UV) et d'un photon de 600 nm (orange), sachant que $E = \dfrac{hc}{\lambda}$. Pourquoi filtre-t-on les UV dans les musées ?
+  indice: L'énergie est inversement proportionnelle à la longueur d'onde.
+  etapes:
+  - type: calcul
+    titre: Comparaison
+    texte: La longueur d'onde est deux fois plus petite, donc l'énergie est deux fois plus grande.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les photons UV, plus énergétiques, cassent des liaisons chimiques</mark> : ils décolorent pigments, textiles et papiers.'

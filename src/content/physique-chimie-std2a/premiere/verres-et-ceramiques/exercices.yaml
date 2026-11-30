@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Non : la transparence ne dit rien de la structure, le verre est amorphe.</mark>'
+- titre: Le verre trempé
+  difficulte: 3
+  type: bac
+  enonce: |
+    Le verre trempé est chauffé puis refroidi brutalement en surface. Pourquoi est-il plus résistant ? Comment casse-t-il ?
+  indice: La surface se fige avant le cœur.
+  etapes:
+  - type: her
+    titre: Explication
+    texte: 'La surface refroidie d''abord se retrouve en compression : une fissure a du mal à s''y propager.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le verre trempé est plus résistant et casse en petits fragments peu coupants</mark>, d'où son usage pour les portes vitrées et les vitres latérales des voitures.

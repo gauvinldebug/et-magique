@@ -59,3 +59,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Un brun sombre : en peinture, les couleurs se soustraient.</mark>'
+- titre: Sous une lumière colorée
+  difficulte: 3
+  type: application
+  enonce: |
+    Un objet rouge (il diffuse le rouge et absorbe le reste) est éclairé par une lumière verte. De quelle couleur apparaît-il ?
+  indice: Il ne peut diffuser que ce qu'il reçoit.
+  etapes:
+  - type: her
+    titre: Raisonnement
+    texte: Il reçoit du vert, qu'il absorbe. Il ne diffuse rien.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il apparaît noir.</mark> C'est pourquoi l'éclairage d'une vitrine ou d'une scène change la perception des couleurs.

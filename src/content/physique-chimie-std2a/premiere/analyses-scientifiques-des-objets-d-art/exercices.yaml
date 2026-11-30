@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il faut l'infrarouge, pas l'UV.</mark>
+- titre: La réflectographie infrarouge
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi un tableau photographié en infrarouge peut-il révéler le dessin préparatoire caché sous la peinture ?
+  indice: Les couches de peinture et le dessin au carbone ne réagissent pas de la même façon aux infrarouges.
+  etapes:
+  - type: her
+    titre: Explication
+    texte: Beaucoup de couches picturales sont en partie transparentes aux infrarouges, qui les traversent et se réfléchissent sur la préparation claire. Le dessin au carbone, lui, absorbe les infrarouges et apparaît en sombre.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La réflectographie montre le dessin sous-jacent et les repentirs</mark>, sans toucher à l'œuvre.

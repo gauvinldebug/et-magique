@@ -59,3 +59,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La solution contient des ions $Fe^{3+}$.</mark>
+- titre: Écrire l'équation
+  difficulte: 3
+  type: bac
+  enonce: |
+    On plonge un clou en fer dans une solution de sulfate de cuivre : un dépôt rouge de cuivre apparaît. Écrire les demi-équations des couples $\mathrm{Cu^{2+}/Cu}$ et $\mathrm{Fe^{2+}/Fe}$, puis l'équation de la réaction.
+  indice: Le fer est oxydé, les ions cuivre sont réduits.
+  etapes:
+  - type: calcul
+    titre: Demi-équations
+    texte: $\mathrm{Cu^{2+} + 2e^- \rightarrow Cu}$ et $\mathrm{Fe \rightarrow Fe^{2+} + 2e^-}$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>$\mathrm{Cu^{2+} + Fe \rightarrow Cu + Fe^{2+}}$</mark>

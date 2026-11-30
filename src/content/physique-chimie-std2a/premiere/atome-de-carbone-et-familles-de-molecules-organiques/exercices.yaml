@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Non : c''est un amide (éthanamide), pas une amine.</mark>'
+- titre: De la semi-développée à la brute
+  difficulte: 2
+  type: application
+  enonce: |
+    Donner la formule brute de l'éthanol $\mathrm{CH_3{-}CH_2{-}OH}$ et sa famille.
+  indice: Compte chaque type d'atome.
+  etapes:
+  - type: calcul
+    titre: Comptage
+    texte: 2 C ; 3 + 2 + 1 = 6 H ; 1 O.
+  - type: conc
+    titre: Réponse
+    texte: <mark>$\mathrm{C_2H_6O}$, famille des alcools (groupe hydroxyle $-\mathrm{OH}$).</mark>

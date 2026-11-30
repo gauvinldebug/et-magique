@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Même lumière, mais la LED consomme sept fois moins.</mark>
+- titre: Éclairement et distance
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une petite lampe éclaire un plan de travail situé à 1 m avec un éclairement de 400 lx. On l'éloigne à 2 m. Que devient l'éclairement ?
+  indice: Pour une source ponctuelle, l'éclairement varie comme $\dfrac{1}{d^2}$.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 'La distance double, l''éclairement est divisé par $2^2 = 4$ : $400 / 4 = 100$ lx.'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>100 lx</mark> : éloigner une source fait vite chuter l''éclairement.'
