@@ -56,3 +56,16 @@ exercices:
   - type: conc
     titre: Le sens
     texte: '<mark>Environ 610 MWh récupérés</mark> : on perd un quart, mais on déplace de l''électricité produite quand on en a trop vers le moment où l''on en manque.'
+- titre: Énergie d'une douche
+  difficulte: 2
+  type: application
+  enonce: |
+    Chauffer $50$ L d'eau de $15$ à $40$ °C. Calcule l'énergie ($c = 4\,180$ J/(kg·°C)).
+  indice: $Q = m c \Delta T$.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $50 \times 4\,180 \times 25 = 5\,225\,000$ J $\approx 1{,}45$ kWh.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Environ 1,5 kWh par douche.</mark>

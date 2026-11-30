@@ -53,3 +53,16 @@ exercices:
   - type: conc
     titre: La différence
     texte: '<mark>Même hauteur, timbre différent</mark> : le diapason donne un son pur (110 Hz seul), la guitare un son composé avec ses harmoniques.'
+- titre: Longueur d'onde
+  difficulte: 1
+  type: application
+  enonce: |
+    Calcule la longueur d'onde d'un son de $680$ Hz dans l'air ($340$ m/s).
+  indice: $\lambda = v / f$.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $340 / 680 = 0{,}5$ m.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>λ = 50 cm.</mark>

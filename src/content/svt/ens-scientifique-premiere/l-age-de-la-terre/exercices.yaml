@@ -50,3 +50,16 @@ exercices:
   - type: conc
     titre: Les météorites
     texte: '<mark>Les météorites se sont formées en même temps que les planètes et n''ont pas été recyclées</mark> : leur âge radiochronologique donne celui du système solaire, donc de la Terre.'
+- titre: Âge par demi-vies
+  difficulte: 2
+  type: application
+  enonce: |
+    Un minéral a perdu les $\frac{3}{4}$ de son uranium 235 (demi-vie environ $700$ millions d'années). Quel âge ?
+  indice: Il reste $\frac{1}{4}$.
+  etapes:
+  - type: calcul
+    titre: Demi-vies
+    texte: '$\frac{1}{4} = \left(\frac{1}{2}\right)^2$ : 2 demi-vies.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Environ 1,4 milliard d'années.</mark>

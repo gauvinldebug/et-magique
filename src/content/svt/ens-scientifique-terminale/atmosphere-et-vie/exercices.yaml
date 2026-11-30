@@ -52,3 +52,16 @@ exercices:
   - type: conc
     titre: La conclusion
     texte: <mark>La vie n'a pu quitter l'eau qu'une fois la couche d'ozone formée</mark>, des centaines de millions d'années après la grande oxydation.
+- titre: Les fers rubanés
+  difficulte: 2
+  type: application
+  enonce: |
+    Que révèlent les formations de fer rubané datées d'environ 2,4 milliards d'années ?
+  indice: Le fer s'oxyde au contact du dioxygène.
+  etapes:
+  - type: methode
+    titre: Interprétation
+    texte: Le fer dissous dans l'océan s'est oxydé et a précipité grâce au dioxygène produit par les cyanobactéries.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Elles montrent l'apparition du dioxygène dans l'océan, avant son accumulation dans l'air.</mark>

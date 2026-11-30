@@ -53,3 +53,19 @@ exercices:
   - type: conc
     titre: La masse de sueur
     texte: <mark>$1{,}62 \times 10^{6} / 2\,400 \approx 675$ g</mark>, presque 0,7 L à boire pour compenser.
+- titre: Puissance et énergie d'une journée
+  difficulte: 2
+  type: application
+  enonce: |
+    Un adulte dégage en moyenne $100$ W. Quelle énergie en $24$ h, en kJ ?
+  indice: $E = P \times t$, avec $t$ en secondes.
+  etapes:
+  - type: calcul
+    titre: Durée
+    texte: $24 \times 3\,600 = 86\,400$ s.
+  - type: calcul
+    titre: Énergie
+    texte: $100 \times 86\,400 = 8\,640\,000$ J $\approx 8\,640$ kJ.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Environ 8 600 kJ, couverts par l'alimentation.</mark>

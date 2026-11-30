@@ -54,3 +54,16 @@ exercices:
   - type: conc
     titre: Réseau
     texte: <mark>Protéger le Wi-Fi et désactiver l'accès à distance s'il ne sert pas.</mark>
+- titre: Programme de thermostat
+  difficulte: 2
+  type: application
+  enonce: |
+    Écris en pseudo-code un thermostat qui allume le chauffage sous 19 °C et l'éteint au-dessus de 21 °C.
+  indice: Capteur, test, actionneur.
+  etapes:
+  - type: methode
+    titre: Pseudo-code
+    texte: 'Répéter : lire t ; si t < 19 alors allumer ; sinon si t > 21 alors éteindre.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Une boucle qui lit le capteur et commande l'actionneur.</mark>

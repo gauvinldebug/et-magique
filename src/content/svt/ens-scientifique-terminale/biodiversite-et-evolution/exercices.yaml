@@ -53,3 +53,16 @@ exercices:
   - type: conc
     titre: Les îles
     texte: <mark>Les espèces insulaires ont évolué sans ce prédateur</mark> et n'ont pas de défense ; leurs populations sont petites et ne peuvent pas se réfugier ailleurs.
+- titre: Capture-marquage-recapture
+  difficulte: 2
+  type: application
+  enonce: |
+    On marque 40 poissons. Plus tard, on en capture 50 dont 10 marqués. Estime la population.
+  indice: Proportion marquée identique.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $N = \frac{40 \times 50}{10} = 200$.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Environ 200 poissons.</mark>

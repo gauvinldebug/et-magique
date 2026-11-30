@@ -51,3 +51,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Sur un petit capteur, les photosites sont minuscules et captent peu de lumière : l''image est plus bruitée. La qualité dépend aussi du capteur, de l''objectif et des algorithmes.</mark>'
+- titre: Niveaux de gris
+  difficulte: 2
+  type: application
+  enonce: |
+    Combien de nuances possibles pour un pixel en niveaux de gris codé sur 8 bits ? Et pour une couleur RVB sur 3 × 8 bits ?
+  indice: 2 puissance le nombre de bits.
+  etapes:
+  - type: calcul
+    titre: Gris
+    texte: $2^8 = 256$ nuances.
+  - type: calcul
+    titre: RVB
+    texte: $256^3 = 16\,777\,216$ couleurs.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>256 gris, environ 16,8 millions de couleurs.</mark>
