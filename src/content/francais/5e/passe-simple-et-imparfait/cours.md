@@ -71,6 +71,34 @@ Il y a trois séries de terminaisons.
 
 **Ce que montre ce document** : tout est à l'imparfait (« était », « était folle »). Perrault pose le décor et présente les personnages, rien n'a encore commencé. Un peu plus loin, quand l'histoire démarre, le passé simple arrive : « Sa mère lui dit… ». L'imparfait installe, le passé simple lance l'action.
 
+
+## Les passés simples irréguliers à connaître
+
+| Infinitif | il / elle | ils / elles |
+|---|---|---|
+| avoir | eut | eurent |
+| être | fut | furent |
+| faire | fit | firent |
+| dire | dit | dirent |
+| voir | vit | virent |
+| mettre | mit | mirent |
+| pouvoir | put | purent |
+| savoir | sut | surent |
+| lire | lut | lurent |
+| vivre | vécut | vécurent |
+| naître | naquit | naquirent |
+| écrire | écrivit | écrivirent |
+
+## Ne pas confondre
+
+<div class="etape o">
+
+- **Je chantai / je chantais** : *-ai* au passé simple, *-ais* à l'imparfait. Pour choisir, remplace par *il* : *il chanta* (passé simple) ou *il chantait* (imparfait).
+- **Il finit, il dit, il prit** : au présent comme au passé simple, *il finit* s'écrit pareil. C'est le **temps du récit** qui décide : dans un récit au passé, c'est un passé simple.
+- **L'accent circonflexe** n'apparaît qu'aux personnes *nous* et *vous* : *nous chantâmes, vous finîtes*, et au subjonctif imparfait, que tu verras plus tard.
+
+</div>
+
 ## Exemple guidé
 
 Mets les verbes au bon temps : « Il (pleuvoir) depuis une heure. Soudain, quelqu'un (frapper) à la porte. Marie (se lever) et (ouvrir). »

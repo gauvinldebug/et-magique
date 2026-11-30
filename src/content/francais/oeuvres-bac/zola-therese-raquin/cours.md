@@ -60,6 +60,35 @@ L'anatomie étudie le corps en le disséquant. Zola dissèque la passion : dési
 
 </div>
 
+
+## Les personnages
+
+<div class="etape o">
+
+- **Thérèse** : élevée dans une chambre de malade, elle a appris à se taire et à cacher son tempérament ardent. Zola la décrit comme une nature nerveuse, longtemps étouffée.
+- **Laurent** : fils de paysan, paresseux, sanguin, il peint un peu et travaille dans un bureau. Il cherche d'abord le plaisir et le confort.
+- **Camille** : chétif, égoïste, choyé par sa mère. Sa faiblesse physique en fait une victime facile.
+- **Mme Raquin** : mère aimante et aveugle à ce qui se passe sous ses yeux. Paralysée et muette, elle devient le témoin impuissant et le juge silencieux.
+- **Les invités du jeudi** : Michaud, ancien commissaire, son fils Olivier, Suzanne et Grivet viennent jouer aux dominos. Leur bêtise tranquille rend l'atmosphère plus étouffante encore.
+
+</div>
+
+## Le corps, lieu du remords
+
+Zola refuse d'expliquer le remords par la conscience morale ou la religion. Chez lui, la culpabilité **s'inscrit dans le corps**. La morsure que Camille a laissée au cou de Laurent pendant la noyade le brûle et rougit. Laurent ne peut plus peindre que des visages qui ressemblent au noyé. La nuit de noces, les amants n'osent plus se toucher : le cadavre semble couché entre eux. Même le chat François, dont le regard fixe les terrifie, finit tué par Laurent.
+
+C'est le cœur du projet naturaliste : traiter les passions comme un médecin traite une maladie, en observant les symptômes.
+
+## Une scène clé : la phrase interrompue
+
+Lors d'une soirée du jeudi, Mme Raquin, paralysée, rassemble ses forces pour tracer avec son doigt sur la toile cirée : « Thérèse et Laurent ont… ». Sa main retombe avant la fin. Les invités, sans comprendre, terminent la phrase de travers. La scène montre toute la cruauté du roman : la vérité est là, à portée de main, et personne ne la voit.
+
+## Des textes pour éclairer le parcours
+
+- **Racine**, Phèdre (1677) : une passion coupable, vécue comme une maladie qui brûle le corps et mène à la mort.
+- **Madame de La Fayette**, La Princesse de Clèves (1678) : une analyse minutieuse de l'amour et de ses ravages intérieurs.
+- **Flaubert**, Madame Bovary (1857) : le désir d'une femme enfermée dans une vie étroite, observé avec une précision presque clinique.
+
 ## Pour la dissertation
 
 Sujets possibles :

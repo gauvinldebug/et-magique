@@ -69,6 +69,31 @@ Il exprime une hypothèse qui ne s'est **pas réalisée**. « Si j'avais su, je 
 
 **Ce que montre ce document** : Pascal imagine une histoire qui n'a pas eu lieu. « Aurait changé » est au **conditionnel passé** : l'hypothèse ne s'est pas réalisée. « S'il eût été » est une forme littéraire ancienne (subjonctif plus-que-parfait) ; aujourd'hui on dirait « s'il avait été ». L'idée : un petit détail, la beauté d'une reine qui a séduit César et Antoine, aurait pu changer toute l'histoire du monde. Le conditionnel est l'outil de cette réflexion.
 
+
+## Indicatif ou subjonctif après une conjonction ?
+
+Certaines conjonctions imposent le subjonctif, d'autres l'indicatif. On retient surtout celles qui expriment le **but**, la **concession** ou une action **pas encore réalisée** :
+
+| Conjonction | Mode | Exemple |
+|---|---|---|
+| pour que, afin que | subjonctif | pour qu'il **comprenne** |
+| bien que, quoique | subjonctif | bien qu'il **soit** tard |
+| avant que, jusqu'à ce que | subjonctif | avant qu'il **parte** |
+| parce que, puisque | indicatif | parce qu'il **est** tard |
+| pendant que, lorsque | indicatif | pendant qu'il **dort** |
+| après que | indicatif | après qu'il **est** parti |
+
+*Après que* se construit avec l'indicatif, car l'action a bien eu lieu : c'est une faute fréquente, même à l'oral.
+
+## Le conditionnel, futur du passé
+
+Le conditionnel ne sert pas qu'à l'hypothèse. Dans un récit au passé, il exprime une action **à venir par rapport au passé** :
+
+- *Il dit qu'il **viendra**.* (verbe principal au présent : futur)
+- *Il a dit qu'il **viendrait**.* (verbe principal au passé : conditionnel)
+
+C'est pourquoi on le rencontre très souvent dans les romans, au discours indirect.
+
 ## Exemple guidé
 
 Complète : « Il faut que tu (faire) tes devoirs. Si tu les faisais, tu (pouvoir) sortir. »

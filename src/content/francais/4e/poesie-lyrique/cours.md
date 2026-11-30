@@ -60,6 +60,26 @@ Un poème lyrique est un **journal intime mis en musique**. Le poète dit « je 
 
 **Ce que montre ce document** : le poète invite une jeune femme (« Mignonne ») à regarder une rose qui s'est ouverte (« déclose ») le matin. A-t-elle déjà perdu sa beauté le soir (« cette vêprée ») ? La rose est comparée à la jeune femme : même couleur, même « teint ». Plus loin dans le poème, la rose est fanée, et la leçon tombe : profitez de votre jeunesse, elle passera aussi vite. C'est le *carpe diem*, exprimé par une image de la nature.
 
+
+## La versification
+
+Le poème lyrique est souvent écrit en **vers** réguliers. Pour l'analyser, il faut savoir les mesurer.
+
+<div class="etape o">
+
+- **Compter les syllabes** : on compte les syllabes prononcées. Le *e* muet compte devant une consonne (*u-ne-fleur* : 3) mais ne compte pas devant une voyelle ni en fin de vers.
+- **Nommer le vers** : 12 syllabes, c'est un **alexandrin** ; 10, un **décasyllabe** ; 8, un **octosyllabe**.
+- **Repérer les rimes** : **plates** (AABB), **croisées** (ABAB), **embrassées** (ABBA).
+- **Nommer les strophes** : un groupe de 4 vers est un **quatrain**, de 3 vers un **tercet**.
+
+</div>
+
+## Le sonnet
+
+Le sonnet est la forme reine du lyrisme amoureux, venue d'Italie avec Pétrarque et adoptée par Ronsard et Louise Labé au XVIe siècle. Il compte **quatorze vers** : **deux quatrains** puis **deux tercets**.
+
+Les quatrains posent souvent une situation ou un sentiment ; les tercets le retournent ou le prolongent. Le dernier vers, la **chute**, est soigné : il surprend, résume ou frappe. Quand tu lis un sonnet, demande-toi toujours ce qui change entre les quatrains et les tercets.
+
 ## Exemple guidé
 
 Question : montre que ce passage de Ronsard est lyrique.

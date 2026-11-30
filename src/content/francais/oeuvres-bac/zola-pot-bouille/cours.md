@@ -58,6 +58,37 @@ Le romancier naturaliste observe et démonte la société comme un mécanisme. L
 
 </div>
 
+
+## Pourquoi ce titre ?
+
+Le **pot-bouille**, c'est la cuisine ordinaire d'un ménage, le plat mijoté de tous les jours. Zola annonce qu'il va montrer l'ordinaire de la bourgeoisie, ce qui mijote derrière les portes closes. Le titre est ironique : sous la vie bien rangée, la marmite bouillonne.
+
+## L'immeuble comme scène
+
+<div class="etape o">
+
+- **Le grand escalier**, avec son tapis et ses dorures, appartient aux maîtres. Il représente la façade respectable, celle que l'on montre.
+- **La cour de service** et l'escalier des domestiques sont l'envers du décor. Les bonnes y jettent les ordures et se racontent par les fenêtres les secrets des familles.
+- **Le concierge**, M. Gourd, veille sur la respectabilité de la maison : il chasse ce qui choque, mais ferme les yeux sur ce qui se fait discrètement.
+
+</div>
+
+Zola organise le roman comme une coupe verticale : on passe d'un étage à l'autre, d'une famille à l'autre, et partout la même hypocrisie se répète. L'immeuble devient une **image de la société** tout entière.
+
+## La satire et ses procédés
+
+- **Le contraste** entre les discours vertueux et les actes : les mêmes personnages condamnent le scandale et le pratiquent.
+- **L'ironie du narrateur**, qui rapporte sans commentaire les justifications les plus hypocrites.
+- **La caricature** : Mme Josserand, prête à tout pour caser ses filles, devient presque une figure de comédie.
+- **Le point de vue des domestiques**, qui voient tout et révèlent la vérité des maîtres.
+
+## Des textes pour éclairer le parcours
+
+- **La Bruyère**, Les Caractères (1688) : de brefs portraits qui démasquent les vices de la société de cour.
+- **Balzac**, Le Père Goriot (1835) : la pension Vauquer, organisée par étages selon la fortune des pensionnaires.
+- **Maupassant**, Bel-Ami (1885) : l'ascension d'un séducteur qui se sert des femmes et de la presse.
+- **Georges Perec**, La Vie mode d'emploi (1978) : un immeuble parisien dont on visite chaque appartement.
+
 ## Pour la dissertation
 
 Sujets possibles :

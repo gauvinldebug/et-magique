@@ -53,6 +53,31 @@ Le poème n'est pas une inspiration tombée du ciel : c'est un travail, avec des
 - « Le Carnet du bois de pins » : le plus long chantier, avec ses dates, ses reprises, ses doutes sur ce qui distingue vraiment un bois de pins.
 - « Le Mimosa » et « L'Œillet » : jeux sur les sons et le dictionnaire pour approcher une fleur.
 
+
+## Comment Ponge travaille
+
+<div class="etape o">
+
+- **Il date ses notes.** Le Carnet du bois de pins se lit comme un journal de chantier : chaque jour, Ponge reprend, corrige, recommence. Le lecteur voit le temps du travail.
+- **Il ouvre le dictionnaire.** Pour l'œillet ou le mimosa, il recopie des définitions du Littré, pèse l'origine des mots, compare les synonymes. Le mot juste se cherche dans la langue elle-même.
+- **Il joue avec les sons.** Le nom d'une chose lui semble parfois contenir déjà la chose : il écoute les sonorités, les décompose, les fait rimer.
+- **Il garde ce qui rate.** Les formules abandonnées restent sur la page, barrées ou commentées. Le texte final n'efface pas le brouillon.
+
+</div>
+
+Une formule de Ponge résume cette méthode : écrire, c'est tenir compte à la fois de la chose et des mots. Le poète doit être fidèle à l'objet, mais il ne dispose que du langage, avec ses habitudes et ses clichés. La « rage » naît de cet écart.
+
+## Un exemple de chantier : La Mounine
+
+Ponge veut dire un ciel de Provence aperçu un jour près d'un lieu-dit, la Mounine, non loin d'Aix-en-Provence. Le texte raconte ses tentatives successives : la première impression, les mots qui la trahissent, les retours en arrière. Le titre complet dit tout de la démarche : il s'agit d'une « note après coup », écrite pour retrouver une sensation déjà passée.
+
+## Des textes pour éclairer le parcours
+
+- **Boileau**, L'Art poétique (1674) : « Vingt fois sur le métier remettez votre ouvrage ». Déjà, l'écriture est un artisanat qui exige de reprendre sans cesse.
+- **Rimbaud**, « Alchimie du verbe », dans Une saison en enfer (1873) : le poète raconte ses propres expériences d'écriture et les juge avec sévérité.
+- **Valéry** observe que les dieux donnent gratuitement le premier vers, mais que le poète doit fabriquer le second. L'inspiration ouvre, le travail achève.
+- Les **manuscrits de Hugo ou de Flaubert**, couverts de ratures, montrent que les grands textes sont le résultat de centaines de corrections.
+
 ## Pour la dissertation
 
 Sujets possibles :
