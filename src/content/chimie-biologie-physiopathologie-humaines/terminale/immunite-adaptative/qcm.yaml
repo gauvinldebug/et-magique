@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: C'est le site de fixation de l'antigène.
   revoir: cours
+- question: Les lymphocytes T4 sont la cible…
+  choix:
+  - des antibiotiques
+  - des vaccins
+  - du VIH
+  - de la grippe uniquement
+  bonne: 2
+  explication: D'où l'immunodéficience.
+  revoir: cours
+- question: La réponse immunitaire adaptative est…
+  choix:
+  - réalisée par les globules rouges
+  - spécifique d'un antigène
+  - identique pour tous les agents
+  - immédiate
+  bonne: 1
+  explication: Elle met plusieurs jours à se mettre en place.
+  revoir: cours

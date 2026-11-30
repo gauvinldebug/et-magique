@@ -29,3 +29,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>500 MBq : l''activité baisse vite, il faut produire le fluor 18 près du lieu d''utilisation.</mark>'
+- titre: Décroissance d'un traceur
+  difficulte: 2
+  type: application
+  enonce: |
+    Le fluor 18 a une demi-vie de 110 min. Quelle fraction d'une dose reste-t-il au bout de 5 h 30 ?
+  indice: Nombre de demi-vies.
+  etapes:
+  - type: calcul
+    titre: Demi-vies
+    texte: 330 / 110 = 3.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1/8 de la dose initiale.</mark>
+- titre: IRM et contre-indications
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi demande-t-on à un patient s'il porte un pacemaker ou des objets métalliques avant une IRM ?
+  indice: Champ magnétique intense.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'IRM utilise un champ magnétique très intense qui peut déplacer ou chauffer les objets métalliques et dérégler un pacemaker.</mark>
+- titre: Choisir un examen
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi l'IRM est-elle préférée au scanner pour suivre une femme enceinte ou un enfant, quand c'est possible ?
+  indice: Rayonnements ionisants.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'IRM n'utilise pas de rayonnements ionisants, contrairement au scanner (rayons X), ce qui protège les tissus en croissance.</mark>

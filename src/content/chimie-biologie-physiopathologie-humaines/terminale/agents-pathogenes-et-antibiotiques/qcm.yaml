@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Absente à l'admission, apparue au cours du séjour.
   revoir: cours
+- question: Une bactérie est…
+  choix:
+  - une cellule humaine
+  - un champignon pluricellulaire
+  - un organisme unicellulaire sans noyau
+  - un virus
+  bonne: 2
+  explication: Procaryote.
+  revoir: cours
+- question: La résistance aux antibiotiques augmente surtout à cause…
+  choix:
+  - de la vitamine C
+  - de leur usage excessif ou inadapté
+  - des vaccins
+  - du lavage des mains
+  bonne: 1
+  explication: Sélection des bactéries résistantes.
+  revoir: cours

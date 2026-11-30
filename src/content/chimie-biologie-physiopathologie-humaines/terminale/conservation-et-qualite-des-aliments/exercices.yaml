@@ -35,3 +35,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Environ 25 µg de cadmium par jour.</mark>
+- titre: Chaîne du froid
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi ne faut-il pas recongeler un aliment décongelé ?
+  indice: Multiplication des micro-organismes.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pendant la décongélation, les micro-organismes se sont multipliés ; la congélation ne les tue pas, et l'aliment recongelé serait plus contaminé.</mark>
+- titre: Lire une date
+  difficulte: 2
+  type: application
+  enonce: |
+    Distingue la DLC (« à consommer jusqu'au ») et la DDM (« à consommer de préférence avant »).
+  indice: Sécurité ou qualité.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La DLC concerne la sécurité sanitaire (produits frais) : ne pas dépasser. La DDM concerne la qualité gustative : le produit reste consommable après.</mark>'

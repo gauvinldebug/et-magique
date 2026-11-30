@@ -29,3 +29,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Moins d''ions carbonate disponibles : les huîtres fabriquent moins bien leur coquille en CaCO₃.</mark>'
+- titre: pH d'une pluie
+  difficulte: 2
+  type: application
+  enonce: |
+    Une pluie a un pH de 4,6 ; une pluie normale a un pH d'environ 5,6. Combien de fois plus d'ions H₃O⁺ contient la pluie acide ?
+  indice: Un écart de 1 en pH = facteur 10.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>10 fois plus.</mark>
+- titre: Effets de l'acidification des océans
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi l'acidification des océans menace-t-elle les coraux et les coquillages ?
+  indice: Carbonate de calcium.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''acidité diminue la quantité d''ions carbonate disponibles et dissout le carbonate de calcium : coraux et coquillages ont du mal à construire leur squelette ou leur coquille.</mark>'
+- titre: Métaux lourds
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi conseille-t-on de limiter la consommation de grands poissons prédateurs (thon, espadon) aux femmes enceintes ?
+  indice: Bioaccumulation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le mercure s'accumule le long de la chaîne alimentaire et se concentre chez les grands prédateurs ; il est toxique pour le développement du fœtus.</mark>

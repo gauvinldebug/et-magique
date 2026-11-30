@@ -29,3 +29,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Filtration glomérulaire, réabsorption du glucose et de l'eau, concentration de l'urée.</mark>
+- titre: Filtration
+  difficulte: 2
+  type: application
+  enonce: |
+    Les reins filtrent environ 180 L de plasma par jour et produisent 1,5 L d'urine. Calcule la part réabsorbée.
+  indice: Différence.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: (180 − 1,5) / 180 ≈ 99,2 %.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Plus de 99 % du filtrat est réabsorbé.</mark>
+- titre: Glycosurie
+  difficulte: 3
+  type: bac
+  enonce: |
+    Normalement, l'urine ne contient pas de glucose. Pourquoi en trouve-t-on chez un diabétique mal équilibré ?
+  indice: Seuil rénal.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quand la glycémie dépasse le seuil rénal (environ 1,8 g/L), le néphron ne peut plus réabsorber tout le glucose filtré, qui passe dans l'urine.</mark>
+- titre: Insuffisance rénale
+  difficulte: 2
+  type: application
+  enonce: |
+    Quels examens sanguins révèlent une insuffisance rénale ?
+  indice: Déchets azotés.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'augmentation de la créatinine et de l'urée dans le sang (baisse du débit de filtration glomérulaire).</mark>

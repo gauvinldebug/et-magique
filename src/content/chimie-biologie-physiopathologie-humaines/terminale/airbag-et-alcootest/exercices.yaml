@@ -23,3 +23,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>L'éthanol est oxydé, l'ion dichromate est réduit.</mark>
+- titre: Quantité de gaz
+  difficulte: 2
+  type: application
+  enonce: |
+    Un airbag de 60 L doit être rempli de diazote. Quelle quantité de matière faut-il si le volume molaire vaut 24 L/mol ?
+  indice: n = V / Vm.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>60 / 24 = 2,5 mol de diazote.</mark>
+- titre: Alcoolémie
+  difficulte: 2
+  type: application
+  enonce: |
+    Un éthylomètre mesure 0,30 mg d'alcool par litre d'air expiré. Sachant que 1 mg/L d'air correspond à 2 g/L de sang, calcule l'alcoolémie. Ce conducteur expérimenté est-il en infraction ?
+  indice: 'Limite : 0,5 g/L de sang.'
+  etapes:
+  - type: calcul
+    titre: Conversion
+    texte: 0,30 × 2 = 0,60 g/L de sang.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>0,60 g/L : oui, il dépasse le seuil de 0,5 g/L.</mark>'
+- titre: Sécurité de l'airbag
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi le gonflement d'un airbag doit-il être très rapide (environ 30 ms) ?
+  indice: Durée d'un choc.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le choc et la projection du passager vers l''avant durent quelques dizaines de millisecondes : l''airbag doit être gonflé avant que la tête ne l''atteigne.</mark>'

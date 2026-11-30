@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Soit environ 3,9 à 6,1 mmol/L.
   revoir: cours
+- question: Le glycogène est stocké surtout dans…
+  choix:
+  - les os
+  - la peau
+  - le foie et les muscles
+  - le cerveau
+  bonne: 2
+  explication: Réserve de glucose.
+  revoir: cours
+- question: L'insuline est une hormone…
+  choix:
+  - sexuelle
+  - hypoglycémiante
+  - hyperglycémiante
+  - de croissance
+  bonne: 1
+  explication: Elle fait baisser la glycémie.
+  revoir: cours

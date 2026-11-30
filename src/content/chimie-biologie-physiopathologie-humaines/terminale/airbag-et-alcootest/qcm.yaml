@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: 0,2 g/L pour les jeunes conducteurs.
   revoir: cours
+- question: L'éthanol est oxydé dans l'éthylotest chimique par…
+  choix:
+  - le dichromate de potassium
+  - le dioxygène pur
+  - l'eau
+  - le glucose
+  bonne: 0
+  explication: Changement de couleur orange vers vert.
+  revoir: cours
+- question: Pour un jeune conducteur, le taux d'alcool maximal autorisé est de…
+  choix:
+  - 0,5 g/L
+  - 0,8 g/L
+  - 1 g/L
+  - 0,2 g/L de sang
+  bonne: 3
+  explication: Permis probatoire.
+  revoir: cours

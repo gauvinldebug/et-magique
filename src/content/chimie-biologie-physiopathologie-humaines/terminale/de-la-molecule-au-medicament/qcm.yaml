@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Moins de médicament ailleurs, donc moins d'effets indésirables.
   revoir: cours
+- question: Le principe actif est…
+  choix:
+  - la substance qui a l'effet thérapeutique
+  - un colorant
+  - l'emballage
+  - un excipient
+  bonne: 0
+  explication: Le reste forme les excipients.
+  revoir: cours
+- question: Avant sa mise sur le marché, un médicament doit obtenir…
+  choix:
+  - un brevet seulement
+  - un prix libre
+  - rien
+  - une autorisation de mise sur le marché (AMM)
+  bonne: 3
+  explication: Délivrée après les essais.
+  revoir: cours

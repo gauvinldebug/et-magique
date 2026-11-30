@@ -26,3 +26,36 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>L'arrêt précoce favorise la sélection de bactéries résistantes et la rechute.</mark>
+- titre: Antibiotique et virus
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi un antibiotique ne soigne-t-il pas une grippe ?
+  indice: Cible des antibiotiques.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les antibiotiques agissent sur des structures propres aux bactéries (paroi, ribosomes bactériens) ; la grippe est causée par un virus qui n'en possède pas.</mark>
+- titre: Croissance bactérienne
+  difficulte: 3
+  type: application
+  enonce: |
+    Une bactérie se divise toutes les 20 minutes. Partant d'une bactérie, combien y en a-t-il au bout de 3 heures ?
+  indice: Nombre de divisions.
+  etapes:
+  - type: calcul
+    titre: Divisions
+    texte: 180 / 20 = 9.
+  - type: conc
+    titre: Réponse
+    texte: <mark>2⁹ = 512 bactéries.</mark>
+- titre: Bon usage
+  difficulte: 2
+  type: bac
+  enonce: |
+    Donne trois règles de bon usage des antibiotiques.
+  indice: Prescription, durée, partage.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ne les prendre que sur prescription, respecter la dose et la durée du traitement, ne pas réutiliser ni partager un reste d'antibiotique.</mark>

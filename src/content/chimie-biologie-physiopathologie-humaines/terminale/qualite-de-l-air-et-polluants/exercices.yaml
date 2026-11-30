@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Intoxication au CO probable : aérer, sortir, appeler les secours, faire vérifier le poêle, installer un détecteur.</mark>'
+- titre: Particules fines
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi les particules PM2,5 sont-elles plus dangereuses que les PM10 ?
+  indice: Taille et pénétration.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Plus petites, elles pénètrent plus profondément, jusqu'aux alvéoles pulmonaires, et peuvent passer dans le sang.</mark>
+- titre: Air intérieur
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne trois gestes pour améliorer la qualité de l'air intérieur.
+  indice: Aérer, limiter les sources.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Aérer 10 minutes par jour, ne pas fumer à l'intérieur, limiter bougies, parfums d'intérieur et produits ménagers en aérosol.</mark>
+- titre: Monoxyde de carbone
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi le monoxyde de carbone est-il mortel ?
+  indice: Hémoglobine.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Il se fixe sur l''hémoglobine beaucoup plus fortement que le dioxygène : le sang ne transporte plus assez de dioxygène vers les organes.</mark>'

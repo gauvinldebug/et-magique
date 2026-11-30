@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Pas de maturation complète de follicule ni de pic de LH : pas d''ovulation.</mark>'
+- titre: Contraception d'urgence
+  difficulte: 2
+  type: application
+  enonce: |
+    Quand et comment utiliser une contraception d'urgence ?
+  indice: Après un rapport non protégé.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Après un rapport non ou mal protégé, le plus tôt possible : pilule d''urgence (jusqu''à 3 à 5 jours selon la molécule) ou stérilet au cuivre (jusqu''à 5 jours).</mark>'
+- titre: Causes d'infertilité
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne une cause d'infertilité féminine et une cause masculine.
+  indice: Ovulation, trompes, spermatozoïdes.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Féminine : trompes obstruées ou absence d''ovulation. Masculine : spermatozoïdes trop peu nombreux ou peu mobiles.</mark>'
+- titre: Stérilet au cuivre
+  difficulte: 3
+  type: bac
+  enonce: |
+    Le stérilet au cuivre ne contient pas d'hormone. Comment agit-il ?
+  indice: Effet sur les spermatozoïdes.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le cuivre est toxique pour les spermatozoïdes et empêche la fécondation ; il gêne aussi l'implantation.</mark>

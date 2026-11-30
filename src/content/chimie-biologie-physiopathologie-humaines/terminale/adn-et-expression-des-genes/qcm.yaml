@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Le codon GAG devient GUG.
   revoir: cours
+- question: La traduction a lieu…
+  choix:
+  - dans le cytoplasme, au niveau des ribosomes
+  - dans le noyau
+  - dans les mitochondries uniquement
+  - dans le sang
+  bonne: 0
+  explication: L'ARNm sort du noyau.
+  revoir: cours
+- question: Un codon est formé de…
+  choix:
+  - deux nucléotides
+  - un acide aminé
+  - quatre bases
+  - trois nucléotides
+  bonne: 3
+  explication: Il correspond à un acide aminé.
+  revoir: cours

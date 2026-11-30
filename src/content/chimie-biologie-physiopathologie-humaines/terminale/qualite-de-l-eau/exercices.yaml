@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>L'usine rejette probablement des ions ; il faut analyser lesquels et vérifier les normes.</mark>
+- titre: Dureté de l'eau
+  difficulte: 2
+  type: application
+  enonce: |
+    Quels ions sont responsables de la dureté de l'eau et quel est un inconvénient d'une eau très dure ?
+  indice: Calcaire.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les ions calcium et magnésium ; une eau très dure entartre les canalisations et les appareils.</mark>
+- titre: Potabilité
+  difficulte: 2
+  type: application
+  enonce: |
+    Une eau contient 60 mg/L de nitrates. La limite de potabilité est de 50 mg/L. Que conclure et quelle population est la plus exposée ?
+  indice: Comparer.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'eau n'est pas potable pour les nitrates ; les nourrissons et les femmes enceintes sont les plus sensibles.</mark>
+- titre: Traitement de l'eau
+  difficulte: 3
+  type: bac
+  enonce: |
+    Cite trois étapes du traitement d'une eau de rivière pour la rendre potable.
+  indice: Retenir, filtrer, désinfecter.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Dégrillage, floculation et décantation, filtration, puis désinfection (chlore ou ozone).</mark>

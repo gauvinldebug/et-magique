@@ -29,3 +29,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>18,4 g au maximum ; rendement d'environ 80 %.</mark>
+- titre: Formule d'un triglycéride
+  difficulte: 2
+  type: application
+  enonce: |
+    Un triglycéride est formé à partir de quelles molécules ? Combien de molécules d'eau sont libérées ?
+  indice: Estérification.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une molécule de glycérol et trois acides gras ; trois molécules d'eau sont libérées.</mark>
+- titre: Bon et mauvais cholestérol
+  difficulte: 2
+  type: application
+  enonce: |
+    Distingue LDL et HDL.
+  indice: Transport vers ou depuis les tissus.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les LDL transportent le cholestérol vers les tissus et favorisent les dépôts dans les artères (« mauvais ») ; les HDL le ramènent vers le foie (« bon »).</mark>
+- titre: Athérosclérose
+  difficulte: 3
+  type: bac
+  enonce: |
+    Explique comment un excès de LDL peut provoquer un infarctus.
+  indice: Plaque d'athérome.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le cholestérol se dépose dans la paroi des artères et forme une plaque qui rétrécit le vaisseau ; si elle se rompt, un caillot bouche une artère coronaire et le cœur n'est plus irrigué.</mark>

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Au-delà, il n'est plus conforme.
   revoir: cours
+- question: La pasteurisation consiste à…
+  choix:
+  - sécher au soleil
+  - ajouter du sel
+  - chauffer modérément pour détruire une partie des micro-organismes
+  - congeler
+  bonne: 2
+  explication: Puis conserver au froid.
+  revoir: cours
+- question: Le sel et le sucre conservent les aliments car ils…
+  choix:
+  - les acidifient toujours
+  - réduisent l'eau disponible pour les micro-organismes
+  - les colorent
+  - les chauffent
+  bonne: 1
+  explication: Salaison, confiture.
+  revoir: cours

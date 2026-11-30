@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Fixation en surface.
   revoir: cours
+- question: Le principal gaz de l'air est…
+  choix:
+  - le dioxyde de carbone
+  - l'argon
+  - le diazote
+  - le dioxygène
+  bonne: 2
+  explication: Environ 78 %.
+  revoir: cours
+- question: Un détecteur de monoxyde de carbone est utile car ce gaz est…
+  choix:
+  - inoffensif
+  - inodore et incolore
+  - très odorant
+  - coloré
+  bonne: 1
+  explication: Combustions incomplètes.
+  revoir: cours

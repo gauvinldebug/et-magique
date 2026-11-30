@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: La vaccination HPV le prévient.
   revoir: cours
+- question: Une cellule cancéreuse se caractérise par…
+  choix:
+  - une division incontrôlée
+  - une mort rapide
+  - l'absence d'ADN
+  - une taille nulle
+  bonne: 0
+  explication: Échappement aux contrôles.
+  revoir: cours
+- question: La chimiothérapie agit surtout sur…
+  choix:
+  - les os uniquement
+  - les virus
+  - les globules rouges seulement
+  - les cellules qui se divisent rapidement
+  bonne: 3
+  explication: D'où certains effets secondaires.
+  revoir: cours

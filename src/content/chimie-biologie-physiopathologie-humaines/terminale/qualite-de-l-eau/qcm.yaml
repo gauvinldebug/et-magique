@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Résines échangeuses d'ions.
   revoir: cours
+- question: Une eau potable…
+  choix:
+  - respecte des seuils de qualité microbiologique et chimique
+  - est forcément une eau de source
+  - est pure à 100 %
+  - ne contient aucun ion
+  bonne: 0
+  explication: Normes fixées par la réglementation.
+  revoir: cours
+- question: Le chlore ajouté à l'eau du robinet sert à…
+  choix:
+  - la colorer
+  - la sucrer
+  - la rendre dure
+  - la désinfecter
+  bonne: 3
+  explication: Il tue les micro-organismes.
+  revoir: cours

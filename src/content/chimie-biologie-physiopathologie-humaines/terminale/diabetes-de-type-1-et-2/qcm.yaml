@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: L'hérédité et l'âge comptent aussi.
   revoir: cours
+- question: L'hémoglobine glyquée (HbA1c) reflète…
+  choix:
+  - le cholestérol
+  - la tension artérielle
+  - la glycémie moyenne des 2 à 3 derniers mois
+  - la glycémie de l'instant
+  bonne: 2
+  explication: Suivi du diabète.
+  revoir: cours
+- question: Le diabète de type 2 est lié surtout…
+  choix:
+  - à un manque de sel
+  - à une résistance à l'insuline
+  - à l'absence totale d'insuline dès l'enfance
+  - à un virus
+  bonne: 1
+  explication: Souvent associé au surpoids.
+  revoir: cours

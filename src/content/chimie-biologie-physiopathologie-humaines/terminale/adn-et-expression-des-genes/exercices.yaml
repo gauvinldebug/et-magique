@@ -26,3 +26,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Deux chromatides avant la mitose, une seule dans chaque cellule fille.</mark>
+- titre: Brin complémentaire
+  difficulte: 1
+  type: application
+  enonce: |
+    Donne le brin complémentaire de l'ADN : ATG CCA TGA.
+  indice: A-T, C-G.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>TAC GGT ACT.</mark>
+- titre: Transcription
+  difficulte: 2
+  type: application
+  enonce: |
+    Le brin transcrit de l'ADN est TAC GGA CTT. Écris l'ARN messager.
+  indice: Dans l'ARN, U remplace T.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>AUG CCU GAA.</mark>
+- titre: Mutation silencieuse
+  difficulte: 3
+  type: bac
+  enonce: |
+    Le codon GAA (acide glutamique) devient GAG, qui code aussi l'acide glutamique. Quelle est la conséquence pour la protéine ?
+  indice: Code génétique redondant.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Aucune : la séquence d''acides aminés reste la même, c''est une mutation silencieuse, grâce à la redondance du code génétique.</mark>'

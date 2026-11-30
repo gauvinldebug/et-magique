@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: 'Neutralité électrique : deux ions chlorure pour un ion calcium.'
   revoir: cours
+- question: Une solution mère diluée 10 fois a une concentration…
+  choix:
+  - divisée par 10
+  - multipliée par 10
+  - inchangée
+  - nulle
+  bonne: 0
+  explication: Facteur de dilution.
+  revoir: cours
+- question: La couleur perçue d'une solution est…
+  choix:
+  - celle absorbée
+  - toujours bleue
+  - noire
+  - la couleur complémentaire de celle absorbée
+  bonne: 3
+  explication: Cercle chromatique.
+  revoir: cours

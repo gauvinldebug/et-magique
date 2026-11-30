@@ -29,3 +29,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Ciblage et moins d'effets indésirables ; mais traitement réservé à certaines tumeurs et coûteux.</mark>
+- titre: Générique
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce qu'un médicament générique ?
+  indice: Même principe actif.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une copie d''un médicament dont le brevet a expiré : même principe actif, même dosage, même efficacité, avec des excipients parfois différents, et moins cher.</mark>'
+- titre: Forme galénique
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi un même principe actif existe-t-il en comprimé, sirop et suppositoire ?
+  indice: Patient et voie d'administration.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour s'adapter au patient (enfant, personne qui vomit) et à la vitesse d'action recherchée.</mark>
+- titre: Essais cliniques
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi utilise-t-on un placebo et un double aveugle lors des essais cliniques ?
+  indice: Éviter les biais.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour mesurer l'effet réel du médicament en le comparant à un produit inactif, sans que patients ni médecins sachent qui reçoit quoi, ce qui évite les biais d'attente.</mark>

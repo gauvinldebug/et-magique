@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: 'Xénobiotique : substance étrangère au vivant.'
   revoir: cours
+- question: Un xénobiotique est…
+  choix:
+  - une substance étrangère à l'organisme
+  - une hormone humaine
+  - un globule blanc
+  - une vitamine produite par le corps
+  bonne: 0
+  explication: Médicaments, polluants…
+  revoir: cours
+- question: Les reins éliminent surtout les substances…
+  choix:
+  - liposolubles
+  - gazeuses
+  - solides
+  - hydrosolubles
+  bonne: 3
+  explication: Le foie rend certaines substances hydrosolubles.
+  revoir: cours

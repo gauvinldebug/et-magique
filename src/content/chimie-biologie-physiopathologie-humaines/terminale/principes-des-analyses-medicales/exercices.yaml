@@ -29,3 +29,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>8 mL par prise.</mark>
+- titre: Loi de Beer-Lambert
+  difficulte: 2
+  type: application
+  enonce: |
+    Une solution de concentration 0,10 mmol/L a une absorbance de 0,25. Quelle est la concentration d'une solution d'absorbance 0,40 ?
+  indice: Proportionnalité.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,40 / 0,25 × 0,10 = 0,16 mmol/L.</mark>
+- titre: Conversion d'unités
+  difficulte: 2
+  type: application
+  enonce: |
+    Une glycémie de 1,08 g/L correspond à quelle concentration en mmol/L ? (M(glucose) = 180 g/mol)
+  indice: c = Cm / M.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>1,08 / 180 = 0,006 mol/L = 6,0 mmol/L.</mark>
+- titre: Prélèvement
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi certaines analyses de sang doivent-elles être faites à jeun ?
+  indice: Repas et glycémie.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le repas modifie temporairement la glycémie et les lipides sanguins : à jeun, les valeurs sont comparables aux valeurs de référence.</mark>'

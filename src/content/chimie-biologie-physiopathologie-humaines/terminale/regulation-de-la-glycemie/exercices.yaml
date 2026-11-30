@@ -26,3 +26,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Le foie stocke du glycogène qu''il transforme en glucose : il est un organe de réserve.</mark>'
+- titre: Après un repas
+  difficulte: 2
+  type: application
+  enonce: |
+    Décris ce qui se passe hormonalement après un repas riche en glucides.
+  indice: Hausse de la glycémie.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La glycémie monte, le pancréas sécrète de l''insuline, qui fait entrer le glucose dans les cellules et le stocker en glycogène (foie, muscles) : la glycémie redescend.</mark>'
+- titre: Hypoglycémie
+  difficulte: 2
+  type: bac
+  enonce: |
+    Donne deux signes d'hypoglycémie et la conduite à tenir chez une personne consciente.
+  indice: Sucre rapide.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Sueurs, tremblements (ou faim, malaise) ; lui donner du sucre rapide (3 morceaux ou un jus de fruits), puis un aliment.</mark>
+- titre: Boucle de régulation
+  difficulte: 3
+  type: application
+  enonce: |
+    Identifie, dans la régulation de la glycémie, la variable réglée, le capteur et les effecteurs.
+  indice: Système réglé.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Variable : la glycémie. Capteurs : les cellules du pancréas (îlots de Langerhans). Effecteurs : le foie, les muscles et le tissu adipeux.</mark>'

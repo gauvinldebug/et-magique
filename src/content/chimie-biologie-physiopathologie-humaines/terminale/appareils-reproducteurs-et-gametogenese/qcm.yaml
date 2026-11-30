@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: L'embryon descend ensuite vers l'utérus.
   revoir: cours
+- question: Les ovocytes sont produits dans…
+  choix:
+  - les trompes
+  - le vagin
+  - les ovaires
+  - l'utérus
+  bonne: 2
+  explication: Libérés lors de l'ovulation.
+  revoir: cours
+- question: La méiose produit des cellules…
+  choix:
+  - sans chromosome
+  - haploïdes
+  - diploïdes
+  - à 92 chromosomes
+  bonne: 1
+  explication: n = 23.
+  revoir: cours

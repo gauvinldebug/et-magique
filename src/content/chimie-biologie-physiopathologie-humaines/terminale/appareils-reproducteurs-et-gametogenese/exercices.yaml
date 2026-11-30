@@ -26,3 +26,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Diploïde, haploïde, diploïde : la méiose et la fécondation alternent.</mark>'
+- titre: Méiose
+  difficulte: 2
+  type: application
+  enonce: |
+    Une cellule à 46 chromosomes subit une méiose. Combien de cellules obtient-on et combien de chromosomes chacune contient-elle ?
+  indice: Deux divisions.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre cellules à 23 chromosomes.</mark>
+- titre: Spermatogenèse et ovogenèse
+  difficulte: 3
+  type: application
+  enonce: |
+    Donne deux différences entre spermatogenèse et ovogenèse.
+  indice: Durée, nombre de gamètes.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La spermatogenèse est continue de la puberté à la fin de la vie et produit 4 spermatozoïdes par cellule ; l'ovogenèse est cyclique, s'arrête à la ménopause et donne un seul ovocyte par cellule.</mark>
+- titre: Trajet des spermatozoïdes
+  difficulte: 2
+  type: application
+  enonce: |
+    Cite dans l'ordre les organes traversés par les spermatozoïdes du testicule à l'extérieur.
+  indice: Voies génitales.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Testicule, épididyme, canal déférent, urètre.</mark>
