@@ -71,6 +71,20 @@ Le prétérit est une **boîte fermée** dans le passé. Le present perfect est 
 - *She has **been** to Rome* : elle y est allée et elle est revenue.
 - *She has **gone** to Rome* : elle y est partie et elle y est encore.
 
+
+## Present perfect ou prétérit ?
+
+Le choix dépend du lien avec le présent.
+
+| Prétérit | Present perfect |
+|---|---|
+| action finie, datée | action liée au présent |
+| *I lost my keys yesterday.* | *I've lost my keys.* (je ne les ai toujours pas) |
+| *He lived in Paris in 2020.* | *He has lived in Paris for five years.* (il y vit encore) |
+| *Did you see the film last night?* | *Have you ever seen this film?* |
+
+Un mot du passé daté (*yesterday, last week, in 2019, ago*) impose le **prétérit**. Un mot qui relie au présent (*ever, never, already, yet, just, for, since*) appelle le **present perfect**.
+
 ## Exemple guidé
 
 *I've always loved travelling. I've visited eight countries, but I've never been to Asia. My brother has just come back from Japan, and he's shown me hundreds of photos. I've wanted to go there since I was little. Have you ever been?*

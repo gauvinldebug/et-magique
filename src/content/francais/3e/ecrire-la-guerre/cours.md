@@ -62,6 +62,21 @@ Les livres d'histoire montrent la guerre **de loin** : des dates, des fronts, de
 
 La guerre est aussi dénoncée par la peinture. *Guernica* de Pablo Picasso (1937) représente le bombardement d'une ville espagnole : des corps déformés, une mère qui hurle avec son enfant mort, un cheval qui agonise, le tout en noir, blanc et gris. Pas de soldats victorieux : seulement des victimes.
 
+
+## Témoigner : les écrivains combattants
+
+Pendant la Première Guerre mondiale, de nombreux écrivains sont eux-mêmes au front. Leurs livres veulent dire la vérité des tranchées, loin des discours héroïques de la propagande.
+
+<div class="etape o">
+
+- **Henri Barbusse**, Le Feu (1916) : le quotidien d'une escouade, la boue, la peur, la mort, dans la langue des soldats.
+- **Maurice Genevoix**, Ceux de 14 : le récit précis de ses mois de combat jusqu'à sa blessure en 1915.
+- **Erich Maria Remarque**, À l'Ouest rien de nouveau (1929) : la même guerre vue par un jeune soldat allemand.
+
+</div>
+
+Ces œuvres montrent que la souffrance est la même des deux côtés du front. Le **témoignage** devient une arme contre la guerre : il fait voir au lecteur ce que les combattants ont vécu.
+
 ## Exemple guidé
 
 Question : comment ce passage de Candide dénonce-t-il la guerre ?

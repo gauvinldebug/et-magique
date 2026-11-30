@@ -73,6 +73,22 @@ Remarque : *must* a donc deux sens, obligation (*You must go*) et déduction (*H
 
 *Yesterday I had to stay at home.* (*musted* n'existe pas.)
 
+
+## Les modaux au passé
+
+Pour parler du passé avec un modal, on utilise **modal + have + participe passé**.
+
+<div class="etape o">
+
+- *He **must have forgotten**.* : il a dû oublier (je suis presque sûr).
+- *She **might have missed** the bus.* : elle a peut-être raté le bus.
+- *You **should have told** me.* : tu aurais dû me le dire (un reproche).
+- *They **can't have finished** already.* : ils ne peuvent pas avoir déjà fini (c'est impossible).
+
+</div>
+
+Ces formes servent beaucoup pour faire des **hypothèses** sur ce qui s'est passé, ou pour exprimer un **regret**. À l'oral, *should have* se prononce souvent *should've*.
+
 ## Exemple guidé
 
 Un ami t'écrit qu'il est malade avant un examen. Tu réponds : *You should rest and drink a lot of water. You mustn't go to school if you have a fever. You don't have to worry: you can take the exam next week. The teacher might give you extra time. You must be disappointed, but you'll be able to do it!*

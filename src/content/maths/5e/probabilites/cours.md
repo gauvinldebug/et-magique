@@ -63,6 +63,22 @@ Avec un dé, P(obtenir un 6) $= \dfrac{1}{6}$, donc P(ne pas obtenir de 6) $= 1 
 
 Si on répète l'expérience un très grand nombre de fois, la **fréquence** observée d'un événement se rapproche de sa probabilité. Sur 10 lancers de pièce, on peut avoir 7 « pile » ; sur 10 000, on sera très proche de 5 000. Ce rapprochement permet aussi d'**estimer** une probabilité qu'on ne sait pas calculer (une punaise qui tombe sur la pointe ou sur le dos).
 
+
+## Équiprobable ou pas ?
+
+On dit que les issues sont **équiprobables** quand elles ont toutes la même probabilité. C'est le cas d'un dé équilibré : chaque face a une chance sur six.
+
+Mais ce n'est pas toujours vrai.
+
+<div class="etape o">
+
+- **Une roue** partagée en un secteur rouge d'un demi-tour, un secteur bleu d'un quart et un vert d'un quart : rouge a une probabilité de $\frac{1}{2}$, bleu et vert de $\frac{1}{4}$ chacun.
+- **Un sac** de 3 billes rouges et 1 bleue : on a deux couleurs possibles, mais rouge a une probabilité de $\frac{3}{4}$, pas $\frac{1}{2}$.
+
+</div>
+
+La formule « nombre d'issues favorables sur nombre d'issues possibles » ne marche **que si les issues sont équiprobables**. Avec le sac, on compte les **billes** (4 issues équiprobables), pas les couleurs.
+
 ## Exemple guidé
 
 On tire une carte dans un jeu de 32 cartes. Quelle est la probabilité de tirer un roi ? Un cœur ?

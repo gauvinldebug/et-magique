@@ -75,6 +75,22 @@ Un objet éclairé **absorbe** certaines couleurs et **diffuse** les autres. Sa 
 
 Un objet **blanc** diffuse toutes les couleurs, un objet **noir** les absorbe toutes (c'est pour cela qu'un t-shirt noir chauffe au soleil).
 
+
+## La synthèse additive : les écrans
+
+Regarde un écran de près avec une loupe : chaque point de l'image est fait de trois minuscules lumières, **rouge**, **verte** et **bleue**. En les superposant, on obtient toutes les couleurs.
+
+<div class="etape o">
+
+- rouge + vert = **jaune** ;
+- rouge + bleu = **magenta** ;
+- vert + bleu = **cyan** ;
+- rouge + vert + bleu = **blanc**.
+
+</div>
+
+C'est la **synthèse additive** : on ajoute des lumières. Elle explique qu'un écran puisse afficher du blanc sans aucune lumière blanche, et du jaune sans aucune lumière jaune. Tout est éteint : l'écran est noir.
+
 ## Exemple guidé
 
 Quelle couleur paraît une feuille verte éclairée en lumière blanche, en lumière verte, puis en lumière rouge ?

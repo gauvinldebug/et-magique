@@ -58,6 +58,22 @@ Une égalité avec des lettres peut être **vraie pour certaines valeurs** et fa
 
 Pourquoi la distributivité marche-t-elle ? 3 sacs contenant chacun $x$ billes rouges et 2 billes bleues, c'est $3x$ billes rouges et 6 bleues.
 
+
+## D'un programme de calcul à une expression
+
+Un programme de calcul est une suite d'instructions. On peut le traduire par une expression littérale en appelant $x$ le nombre de départ.
+
+<div class="etape o">
+
+1. Choisir un nombre : $x$.
+2. Lui ajouter 3 : $x + 3$.
+3. Multiplier le résultat par 2 : $2(x + 3)$.
+4. Soustraire 6 : $2(x + 3) - 6$.
+
+</div>
+
+En réduisant : $2x + 6 - 6 = 2x$. Le programme revient simplement à **doubler** le nombre de départ. L'expression littérale permet de **prouver** ce que l'on constate sur quelques essais : quel que soit le nombre choisi, le résultat est son double.
+
 ## Exemple guidé
 
 Le périmètre d'un rectangle de longueur $L$ et de largeur $\ell$ est $2(L + \ell)$.

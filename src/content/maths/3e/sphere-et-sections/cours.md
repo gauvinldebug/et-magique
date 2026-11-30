@@ -60,6 +60,21 @@ Paris est environ à 49° N et 2° E. Les **méridiens** sont des demi-grands ce
 Si le plan est à la distance $d$ du centre $O$, la section est un cercle de centre $H$ et de rayon $\rho$. Le triangle $OHM$ est rectangle en $H$, donc par Pythagore :
 $$\rho^2 = r^2 - d^2$$
 
+
+## Agrandir une boule
+
+Si l'on multiplie le rayon d'une boule par un nombre $k$, que deviennent son aire et son volume ?
+
+<div class="etape o">
+
+- Les **longueurs** sont multipliées par $k$.
+- L'**aire** de la sphère, $4\pi r^2$, est multipliée par $k^2$.
+- Le **volume** de la boule, $\frac{4}{3}\pi r^3$, est multiplié par $k^3$.
+
+</div>
+
+Un ballon de rayon 10 cm a donc un volume $2^3 = 8$ fois plus grand qu'une balle de rayon 5 cm, alors que son rayon n'est que deux fois plus grand. C'est la même règle que pour tous les agrandissements : longueurs $\times k$, aires $\times k^2$, volumes $\times k^3$.
+
 ## Exemple guidé
 
 Une sphère de rayon 10 cm est coupée par un plan à 6 cm du centre.

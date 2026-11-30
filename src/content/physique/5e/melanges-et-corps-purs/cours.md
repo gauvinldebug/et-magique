@@ -68,6 +68,21 @@ Deux liquides sont **miscibles** s'ils se mélangent pour donner un mélange hom
 
 Un corps pur se reconnaît à ses températures de changement d'état constantes : l'eau pure gèle à 0 °C et bout à 100 °C.
 
+
+## La chromatographie
+
+Comment savoir si l'encre noire d'un feutre est un corps pur ou un mélange de colorants ? On réalise une **chromatographie**.
+
+<div class="etape o">
+
+1. On dépose une petite tache d'encre en bas d'une bande de papier filtre.
+2. On trempe le bas de la bande dans un peu d'eau, sans immerger la tache.
+3. L'eau monte dans le papier et entraîne les colorants, chacun à sa propre vitesse.
+
+</div>
+
+Au bout de quelques minutes, la tache noire s'est séparée en plusieurs taches colorées (bleu, jaune, rose…) : l'encre est un **mélange**. Une encre qui ne donne qu'une seule tache est un corps pur, ou un colorant unique. La même technique sert à vérifier les colorants alimentaires d'un bonbon.
+
 ## Exemple guidé
 
 Comment savoir si un liquide incolore est de l'eau pure ?

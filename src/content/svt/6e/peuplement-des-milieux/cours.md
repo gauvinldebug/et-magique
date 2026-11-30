@@ -57,6 +57,21 @@ Une classe compte les êtres vivants d'une mare en avril et en janvier. En avril
 
 **Ce que montre cette observation** : le peuplement **varie avec les saisons**. Les êtres vivants ne disparaissent pas : ils sont partis, cachés, endormis, ou présents sous forme d'œufs et de graines.
 
+
+## Coloniser un milieu : la dispersion
+
+Les végétaux ne se déplacent pas, et pourtant ils colonisent de nouveaux milieux. Ce sont leurs **graines** et leurs **fruits** qui voyagent.
+
+<div class="etape o">
+
+- **Le vent** emporte les graines légères ou munies d'ailes : aigrettes du pissenlit, ailettes de l'érable.
+- **Les animaux** transportent les fruits accrochés à leur pelage (bardane) ou mangent des fruits charnus et rejettent les graines plus loin dans leurs excréments (merises, mûres).
+- **L'eau** peut emporter des fruits qui flottent, comme la noix de coco.
+
+</div>
+
+Une graine ne germe que si elle tombe dans un milieu favorable : humidité, température, lumière. C'est ainsi qu'un terrain abandonné se couvre peu à peu de plantes venues d'ailleurs.
+
 ## Exemple guidé
 
 Pourquoi trouve-t-on des chênes en plaine mais pas au sommet du mont Blanc ?

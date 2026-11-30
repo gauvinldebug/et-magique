@@ -69,6 +69,21 @@ La **vapeur d'eau est invisible**. Le petit nuage blanc au-dessus d'une casserol
 
 Quand l'eau change d'état, sa **masse ne change pas** : 100 g de glace donnent 100 g d'eau. En revanche, la glace prend un peu plus de place que l'eau liquide : c'est pour cela que les glaçons flottent.
 
+
+## Mesurer une température
+
+La température se mesure avec un **thermomètre**, en **degrés Celsius** (°C).
+
+<div class="etape o">
+
+- On plonge le bout du thermomètre dans le liquide, sans toucher le fond ni les bords du récipient.
+- On attend que l'affichage ou la colonne se stabilise.
+- On lit la valeur, les yeux à la hauteur de la graduation.
+
+</div>
+
+Quelques repères : la glace fond à **0 °C**, l'eau bout à **100 °C** au niveau de la mer, le corps humain est à environ **37 °C**, une pièce chauffée à 19 ou 20 °C. Un thermomètre à alcool coloré ou un thermomètre électronique remplacent aujourd'hui les anciens thermomètres à mercure, interdits car ce métal est toxique.
+
 ## Exemple guidé
 
 Comment prouver que l'air est de la matière, alors qu'on ne le voit pas ?

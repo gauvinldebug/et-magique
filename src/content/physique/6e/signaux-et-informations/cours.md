@@ -67,6 +67,15 @@ La lumière va à environ **300 000 km par seconde** : elle arrive presque insta
 
 Le son a besoin d'air (ou d'eau, ou d'un solide) pour voyager. La lumière et les ondes radio, elles, traversent le vide de l'espace : c'est ainsi que les satellites communiquent avec la Terre.
 
+
+## Le code binaire
+
+Un ordinateur ne connaît que deux états : le courant passe ou ne passe pas. On les note **1** et **0**. Chaque chiffre s'appelle un **bit**.
+
+Avec un seul bit, on code 2 informations (oui ou non). Avec 2 bits, 4 combinaisons : 00, 01, 10, 11. Avec 3 bits, 8 combinaisons. À chaque bit ajouté, le nombre de combinaisons **double**.
+
+Un groupe de 8 bits, un **octet**, permet donc $2 \times 2 \times 2 \times 2 \times 2 \times 2 \times 2 \times 2 = 256$ combinaisons, assez pour coder toutes les lettres, les chiffres et les signes de ponctuation. Textes, photos, musiques, vidéos : tout ce que transmet ton téléphone est finalement une longue suite de 0 et de 1.
+
 ## Exemple guidé
 
 Pour chaque situation, trouve l'émetteur, le signal et le récepteur.
