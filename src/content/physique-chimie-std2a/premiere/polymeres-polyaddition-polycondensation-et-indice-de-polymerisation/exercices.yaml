@@ -56,3 +56,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Le motif est $–CH_2–CH_2–$ : même formule brute, mais plus de double liaison.</mark>'
+- titre: Le motif du PVC
+  difficulte: 2
+  type: application
+  enonce: |
+    Le chlorure de vinyle a pour formule $\mathrm{CH_2{=}CHCl}$. Écrire le motif du polychlorure de vinyle (PVC). De quel type de polymérisation s'agit-il ?
+  indice: La double liaison s'ouvre.
+  etapes:
+  - type: calcul
+    titre: Motif
+    texte: $\mathrm{-CH_2{-}CHCl-}$, répété $n$ fois.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Motif $\mathrm{-(CH_2{-}CHCl)_n-}$ : polyaddition, sans perte de petite molécule.</mark>'

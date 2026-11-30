@@ -62,3 +62,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Biosourcé ne veut pas dire biodégradable : il ne faut pas le jeter dans la nature.</mark>'
+- titre: Le code de recyclage
+  difficulte: 2
+  type: application
+  enonce: |
+    Associer chaque numéro du triangle de recyclage à son plastique : 1, 2, 3, 5, 6. Plastiques : PP, PET, PVC, PS, PEHD.
+  indice: Le 1 est celui des bouteilles d'eau.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>1 : PET ; 2 : PEHD ; 3 : PVC ; 5 : PP ; 6 : PS.</mark> Le code permet de trier les plastiques par famille.'

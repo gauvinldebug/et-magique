@@ -62,3 +62,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il s'oxyde, mais la passivation le protège.</mark>
+- titre: L'anode sacrificielle
+  difficulte: 3
+  type: bac
+  enonce: |
+    On fixe des blocs de zinc sur la coque en acier d'un bateau. Le zinc s'use, la coque est protégée. Expliquer.
+  indice: Le zinc est plus réducteur que le fer.
+  etapes:
+  - type: her
+    titre: Explication
+    texte: 'Le zinc s''oxyde à la place du fer : $\mathrm{Zn \rightarrow Zn^{2+} + 2e^-}$. Il cède ses électrons, le fer n''est pas attaqué.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le zinc est sacrifié pour protéger l'acier</mark> ; il faut le remplacer régulièrement.

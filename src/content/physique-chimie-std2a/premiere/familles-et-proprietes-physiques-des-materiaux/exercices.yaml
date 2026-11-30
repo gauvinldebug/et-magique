@@ -59,3 +59,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Non : épaissir isole du voisinage, mais seuls des matériaux absorbants réduisent l''écho.</mark>'
+- titre: Pourquoi le métal paraît froid
+  difficulte: 2
+  type: application
+  enonce: |
+    Dans une pièce à 20 °C, une poignée en métal paraît plus froide qu'une poignée en bois. Sont-elles à des températures différentes ?
+  indice: Pense à la conductivité thermique.
+  etapes:
+  - type: her
+    titre: Explication
+    texte: Elles sont à la même température. Le métal, bon conducteur thermique, évacue vite la chaleur de la main ; le bois, isolant, la retient.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La sensation de froid traduit la conductivité thermique, pas la température.</mark> C'est un critère de choix pour les objets qu'on touche.

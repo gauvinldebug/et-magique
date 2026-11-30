@@ -59,3 +59,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il faut éloigner l'objectif du capteur, c'est-à-dire augmenter le tirage.</mark>
+- titre: Le grandissement
+  difficulte: 3
+  type: bac
+  enonce: |
+    Une lentille de distance focale $f' = 50$ mm donne d'un objet situé à $\overline{OA} = -200$ mm une image en $\overline{OA'} \approx 66{,}7$ mm. Calculer le grandissement $\gamma = \dfrac{\overline{OA'}}{\overline{OA}}$ et décrire l'image.
+  indice: Le signe indique le sens de l'image.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $\gamma = \dfrac{66{,}7}{-200} \approx -0{,}33$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Image renversée, environ trois fois plus petite que l'objet</mark>, comme sur le capteur d'un appareil photo.

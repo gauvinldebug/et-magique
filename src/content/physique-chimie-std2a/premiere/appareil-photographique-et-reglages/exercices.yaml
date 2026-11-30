@@ -56,3 +56,19 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>L'œil accommode en changeant de focale, l'appareil en changeant de tirage.</mark>
+- titre: Flouter l'arrière-plan
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour un portrait avec un arrière-plan flou, faut-il choisir f/2 ou f/16 ? Comment compenser l'exposition ?
+  indice: Plus le nombre d'ouverture est petit, plus le diaphragme est ouvert et plus la profondeur de champ est faible.
+  etapes:
+  - type: calcul
+    titre: Ouverture
+    texte: 'f/2 : diaphragme grand ouvert, faible profondeur de champ, arrière-plan flou.'
+  - type: calcul
+    titre: Exposition
+    texte: 'Beaucoup de lumière entre : on raccourcit le temps de pose (ou on baisse la sensibilité ISO).'
+  - type: conc
+    titre: Réponse
+    texte: <mark>f/2, avec un temps de pose plus court.</mark>

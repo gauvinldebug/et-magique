@@ -62,3 +62,13 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>L''origine naturelle ne suffit pas : il faut comparer les impacts sur tout le cycle de vie.</mark>'
+- titre: Le matériau à mémoire de forme
+  difficulte: 2
+  type: application
+  enonce: |
+    Une monture de lunettes en alliage nickel-titane, tordue par accident, reprend sa forme. Comment appelle-t-on ce type de matériau ? Pourquoi est-il dit « intelligent » ?
+  indice: Il réagit à une sollicitation extérieure.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Un matériau à mémoire de forme : il retrouve sa forme initiale après déformation (sous l''effet de la température ou de sa superélasticité).</mark> On dit « intelligent » car il réagit de lui-même à son environnement.'

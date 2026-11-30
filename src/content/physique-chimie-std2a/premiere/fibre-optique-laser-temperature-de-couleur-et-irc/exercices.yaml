@@ -59,3 +59,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il faut choisir environ 2 700 à 3 000 K.</mark>
+- titre: L'angle limite
+  difficulte: 3
+  type: bac
+  enonce: |
+    Dans une fibre, le cœur a un indice $n_1 = 1{,}50$ et la gaine $n_2 = 1{,}40$. Calculer l'angle limite de réflexion totale, sachant que $\sin i_{\ell} = \dfrac{n_2}{n_1}$.
+  indice: La lumière reste piégée si l'angle d'incidence dépasse l'angle limite.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: $\sin i_{\ell} = \dfrac{1{,}40}{1{,}50} \approx 0{,}933$ donc $i_{\ell} \approx 69°$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Au-delà de 69° d'incidence, la lumière est totalement réfléchie et guidée dans le cœur.</mark>
