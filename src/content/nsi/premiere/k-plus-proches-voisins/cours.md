@@ -67,6 +67,28 @@ def knn(donnees, nouveau, k):
 <mark>Cet algorithme ne construit aucune règle : il compare simplement aux exemples.</mark> C'est une méthode d'**apprentissage automatique** : plus les exemples sont nombreux et fiables, meilleures sont les prédictions.
 
 
+
+## Normaliser les données
+
+Si on compare des élèves par leur taille en centimètres (de 150 à 190) et leur moyenne sur 20 (de 5 à 18), la distance est dominée par la taille : un écart de 10 cm pèse autant qu'un écart de 10 points de moyenne, qui est pourtant énorme. On **normalise** chaque caractéristique pour la ramener entre 0 et 1 :
+
+$$x' = \dfrac{x - x_{\min}}{x_{\max} - x_{\min}}$$
+
+Ainsi, chaque critère pèse autant dans le calcul de la distance.
+
+## Classer ou prédire une valeur
+
+- En **classification**, on prédit une **catégorie** : on prend la classe majoritaire parmi les $k$ voisins (espèce de fleur, chat ou chien, spam ou non).
+- En **régression**, on prédit un **nombre** : on prend la **moyenne** des valeurs des $k$ voisins (prix d'un appartement d'après les appartements semblables).
+
+## Évaluer l'algorithme
+
+On partage les données connues en deux : une partie pour **apprendre**, une partie pour **tester**. On classe les données de test comme si on ne connaissait pas leur réponse, puis on compte les bonnes prédictions. Ce **taux de réussite** permet de comparer plusieurs valeurs de $k$.
+
+## Le coût
+
+Pour classer un seul nouvel élément, il faut calculer sa distance à **toutes** les données connues, puis trier. Avec un million de données, cela fait un million de calculs pour chaque prédiction. L'algorithme est simple, mais lent sur de très grands jeux de données.
+
 ## Exemple guidé
 
 On connaît cinq chiens (taille en cm, poids en kg) : $(40, 10)$ beagle, $(42, 13)$ beagle, $(47, 16)$ cocker, $(55, 25)$ labrador, $(58, 30)$ labrador. Le nouveau chien mesure 45 cm et pèse 14 kg. On prend $k = 3$.

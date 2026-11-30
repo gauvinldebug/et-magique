@@ -70,6 +70,48 @@ On coupe en deux environ $\log_2 n$ fois, et à chaque niveau, les fusions trait
 Chercher une valeur dans un tableau trié, c'est aussi diviser pour régner : on compare au milieu et on ne garde qu'une moitié. Ici, il n'y a rien à combiner.
 
 
+
+## La fusion de deux listes triées
+
+Le cœur du tri fusion est la fonction qui fusionne deux listes **déjà triées** en une seule :
+
+```python
+def fusion(a, b):
+    res = []
+    i, j = 0, 0
+    while i < len(a) and j < len(b):
+        if a[i] <= b[j]:
+            res.append(a[i]); i += 1
+        else:
+            res.append(b[j]); j += 1
+    return res + a[i:] + b[j:]
+
+def tri_fusion(t):
+    if len(t) <= 1:
+        return t
+    m = len(t) // 2
+    return fusion(tri_fusion(t[:m]), tri_fusion(t[m:]))
+```
+
+À chaque tour, on prend le plus petit des deux éléments en tête. Quand une liste est épuisée, on ajoute le reste de l'autre.
+
+## Pourquoi $n \log_2 n$
+
+On coupe le tableau en deux, puis encore en deux… jusqu'à des morceaux d'un élément : il y a $\log_2 n$ niveaux de découpage. À chaque niveau, les fusions traitent en tout les $n$ éléments. D'où un coût de l'ordre de $n \log_2 n$.
+
+<div class="encadre">
+
+| $n$ | tri par insertion (pire cas, $\approx n^2$) | tri fusion ($\approx n \log_2 n$) |
+|---|---|---|
+| 1 000 | 1 000 000 | 10 000 |
+| 1 000 000 | $10^{12}$ | 20 000 000 |
+
+</div>
+
+## Un autre exemple : l'exponentiation rapide
+
+Pour calculer $x^n$, on utilise $x^n = (x^{n/2})^2$ si $n$ est pair, et $x^n = x \times x^{n-1}$ sinon. On divise le problème par deux à chaque étape : environ $\log_2 n$ multiplications au lieu de $n$. Pour $x^{1000}$, cela fait une vingtaine d'opérations au lieu de mille.
+
 ## Exemple guidé
 
 Déroule `tri_fusion([5, 2, 8, 1, 9, 3])`.

@@ -79,6 +79,39 @@ assert racine_entiere(16) == 4
 
 Un bon jeu de tests contient des cas courants **et** des cas limites (0, valeur exacte, valeur négative).
 
+
+## Documenter une fonction
+
+La **chaîne de documentation** (docstring) se place juste sous la ligne `def`. Elle dit ce que fait la fonction, ce qu'elle attend et ce qu'elle renvoie :
+
+```python
+def moyenne(notes):
+    """Renvoie la moyenne d'une liste de nombres non vide."""
+    assert len(notes) > 0, "liste vide"
+    return sum(notes) / len(notes)
+```
+
+`help(moyenne)` affiche cette documentation.
+
+## Préconditions et postconditions
+
+- Une **précondition** est ce qui doit être vrai **avant** l'appel : ici, la liste n'est pas vide.
+- Une **postcondition** est ce qui est garanti **après** : le résultat est compris entre le minimum et le maximum des notes.
+
+L'instruction `assert` vérifie une condition et arrête le programme avec un message si elle est fausse. On s'en sert pour repérer tôt une utilisation incorrecte, plutôt qu'une erreur incompréhensible plus loin.
+
+## Écrire des jeux de tests
+
+Un test compare le résultat obtenu au résultat attendu. On choisit des cas variés :
+
+```python
+assert moyenne([10, 20]) == 15
+assert moyenne([12]) == 12          # un seul élément
+assert moyenne([0, 0, 0]) == 0      # que des zéros
+```
+
+On pense aux **cas limites** : liste d'un seul élément, valeurs nulles ou négatives, très grands nombres. Un test qui passe ne prouve pas que la fonction est juste, mais un test qui échoue prouve qu'elle est fausse.
+
 ## Exemple guidé
 
 Écrire une fonction qui calcule la moyenne de trois notes, puis l'utiliser pour trois élèves.

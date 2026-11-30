@@ -73,6 +73,55 @@ UPDATE Lecteur SET adresse = '8 rue Basse' WHERE id_lecteur = 57;
 DELETE FROM Emprunt WHERE date < '2020-01-01';
 ```
 
+
+## Les clauses dans l'ordre
+
+Une requête de consultation suit toujours le même ordre :
+
+```sql
+SELECT colonnes
+FROM table
+JOIN autre_table ON condition
+WHERE condition_sur_les_lignes
+ORDER BY colonne DESC;
+```
+
+- `SELECT DISTINCT ville FROM Eleve;` supprime les doublons dans le résultat.
+- `WHERE` accepte `AND`, `OR`, `NOT`, les comparaisons et `LIKE` pour les motifs : `nom LIKE 'Ma%'` trouve les noms qui commencent par « Ma ».
+- `ORDER BY note DESC` trie par note décroissante.
+
+## Les fonctions d'agrégation
+
+Elles résument une colonne en une seule valeur : `COUNT(*)`, `SUM`, `AVG`, `MIN`, `MAX`.
+
+```sql
+SELECT AVG(note) FROM Resultat WHERE matiere = 'NSI';
+```
+
+Cette requête renvoie la moyenne de NSI de tous les élèves.
+
+## Une jointure pas à pas
+
+Avec deux tables `Eleve(id, nom)` et `Resultat(id_eleve, matiere, note)` :
+
+```sql
+SELECT Eleve.nom, Resultat.note
+FROM Eleve
+JOIN Resultat ON Eleve.id = Resultat.id_eleve
+WHERE Resultat.matiere = 'NSI';
+```
+
+La jointure associe chaque résultat à l'élève dont l'`id` correspond à `id_eleve`, la **clé étrangère**. Sans la condition `ON`, on obtiendrait toutes les combinaisons possibles, qui n'ont aucun sens.
+
+## Modifier : toujours avec WHERE
+
+```sql
+UPDATE Eleve SET ville = 'Brest' WHERE id = 12;
+DELETE FROM Resultat WHERE note IS NULL;
+```
+
+Un `UPDATE` ou un `DELETE` sans `WHERE` s'applique à **toutes les lignes** de la table. Le SGBD refuse en revanche une modification qui violerait une contrainte d'intégrité, comme supprimer un élève encore référencé par des résultats.
+
 ## Exemple guidé
 
 Tables : `Livre(id, titre, annee)`, `Lecteur(id, nom)`, `Emprunt(id_livre, id_lecteur, date)`. Qui a emprunté « Germinal » ?

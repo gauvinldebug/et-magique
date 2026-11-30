@@ -76,6 +76,52 @@ def hauteur(a):
 
 <mark>Les trois premiers sont récursifs ; le parcours en largeur utilise une file.</mark>
 
+
+## Compter les nœuds et les feuilles
+
+Toutes ces fonctions suivent le même schéma récursif : un cas de base pour l'arbre vide, puis un calcul à partir des deux sous-arbres.
+
+```python
+def taille(a):
+    if a is None:
+        return 0
+    return 1 + taille(a.gauche) + taille(a.droit)
+
+def nb_feuilles(a):
+    if a is None:
+        return 0
+    if a.gauche is None and a.droit is None:
+        return 1
+    return nb_feuilles(a.gauche) + nb_feuilles(a.droit)
+```
+
+## Taille et hauteur : un encadrement
+
+Pour un arbre binaire de hauteur $h$ (en comptant la racine comme hauteur 1) et de taille $n$ :
+
+$$h \leq n \leq 2^h - 1$$
+
+- l'arbre le plus « mince » est **filiforme** : un seul nœud par niveau, $n = h$ ;
+- l'arbre le plus « plein » est **complet** : tous les niveaux sont remplis, $n = 2^h - 1$.
+
+Avec 10 niveaux, un arbre peut donc contenir jusqu'à 1 023 nœuds. Inversement, ranger un million de nœuds demande au moins 20 niveaux.
+
+## Les trois parcours en profondeur
+
+Sur l'arbre de racine `A`, de fils gauche `B` (lui-même père de `D` et `E`) et de fils droit `C` :
+
+<div class="encadre">
+
+| Parcours | Règle | Résultat |
+|---|---|---|
+| **préfixe** | racine, gauche, droite | A B D E C |
+| **infixe** | gauche, racine, droite | D B E A C |
+| **suffixe** | gauche, droite, racine | D E B C A |
+
+</div>
+
+Le parcours **en largeur**, niveau par niveau, donne A B C D E. Il utilise une file.
+
 ## Exemple guidé
 
 Avec l'arbre `a` de l'expression $(3 + 4) \times 2$, écrire une fonction qui calcule sa valeur.

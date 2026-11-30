@@ -67,6 +67,47 @@ Pour $n = 1\,000$, on fait une vingtaine d'appels au lieu de mille multiplicatio
 Pour montrer qu'une fonction récursive termine, on trouve une quantité entière positive qui **diminue strictement** à chaque appel (ici $n$) : elle finit forcément par atteindre le cas de base.
 
 
+
+## Écrire une fonction récursive en trois questions
+
+1. **Quel est le cas de base ?** Le cas le plus simple, où l'on connaît la réponse sans appel récursif (liste vide, $n = 0$).
+2. **Comment réduire le problème ?** Le ramener à un problème **plus petit** du même type.
+3. **Comment combiner ?** Construire la réponse à partir de celle du problème plus petit.
+
+```python
+def somme(t):
+    if t == []:               # 1. cas de base
+        return 0
+    return t[0] + somme(t[1:])  # 2. réduire, 3. combiner
+```
+
+## Récursif ou itératif
+
+Toute fonction récursive peut s'écrire avec une boucle, et inversement. La version récursive est souvent plus **courte et plus proche de la définition** mathématique ; la version itérative consomme moins de mémoire, car elle n'empile pas d'appels.
+
+```python
+def fact_iter(n):
+    r = 1
+    for k in range(2, n + 1):
+        r = r * k
+    return r
+```
+
+## La limite de la pile d'appels
+
+Chaque appel en attente occupe de la place dans la **pile d'appels**. Python la limite à environ 1 000 appels : `somme` sur une liste de 10 000 éléments provoque une `RecursionError`. On préfère alors la version itérative.
+
+## Attention aux calculs répétés
+
+```python
+def fib(n):
+    if n < 2:
+        return n
+    return fib(n - 1) + fib(n - 2)
+```
+
+Pour calculer `fib(5)`, la fonction calcule `fib(3)` deux fois, `fib(2)` trois fois… Le nombre d'appels **explose** : `fib(40)` en demande des centaines de millions. La **mémoïsation**, vue avec la programmation dynamique, garde les résultats déjà calculés pour ne pas les refaire.
+
 ## Exemple guidé
 
 Écris une fonction récursive qui calcule la somme des chiffres d'un entier positif, puis déroule-la pour 2026.

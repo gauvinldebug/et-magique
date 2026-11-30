@@ -64,6 +64,35 @@ La quantité `d - g` est un entier qui **diminue strictement** à chaque tour (o
 
 <mark>Multiplier la taille par 1 000 n'ajoute qu'une dizaine d'étapes.</mark>
 
+
+## Prouver que l'algorithme est correct
+
+Pour être sûr que la dichotomie ne rate pas l'élément cherché, on utilise un **invariant** : une propriété vraie avant la boucle et qui reste vraie à chaque tour.
+
+Ici : *si la valeur cherchée est dans le tableau, elle se trouve entre les indices `g` et `d`.*
+
+- Au départ, `g = 0` et `d = len(t) - 1` : la zone couvre tout le tableau, l'invariant est vrai.
+- À chaque tour, on compare au milieu `m`. Si `t[m]` est trop petit, la valeur ne peut être qu'à droite : on pose `g = m + 1`. Si `t[m]` est trop grand, elle est à gauche : `d = m - 1`. L'invariant reste vrai, **parce que le tableau est trié**.
+- Quand la boucle s'arrête avec `g > d`, la zone est vide : la valeur n'est pas dans le tableau.
+
+## Prouver qu'elle se termine
+
+Une boucle `while` peut tourner indéfiniment. On montre qu'elle s'arrête avec un **variant** : une quantité entière positive qui diminue strictement à chaque tour. Ici, c'est la taille de la zone, `d - g + 1`. Elle est au moins divisée par deux à chaque tour, donc elle finit par devenir nulle.
+
+## Un ordre de grandeur
+
+<div class="encadre">
+
+| Taille du tableau | Séquentielle (pire cas) | Dichotomique (pire cas) |
+|---|---|---|
+| 1 000 | 1 000 comparaisons | 10 |
+| 1 000 000 | 1 000 000 | 20 |
+| 1 milliard | 1 milliard | 30 |
+
+</div>
+
+Doubler la taille du tableau n'ajoute qu'**une** comparaison à la dichotomie : son coût est **logarithmique**.
+
 ## Exemple guidé
 
 On cherche 23 dans le tableau trié `t = [2, 5, 8, 12, 16, 23, 38, 56, 72, 91]` (indices 0 à 9).

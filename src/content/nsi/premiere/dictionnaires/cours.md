@@ -71,6 +71,37 @@ compter("banane")   # {'b': 1, 'a': 2, 'n': 2, 'e': 1}
 
 <mark>Accéder à une valeur par sa clé est très rapide, même dans un dictionnaire d'un million d'entrées</mark>, alors qu'il faudrait parcourir un tableau.
 
+
+## Construire un dictionnaire en une ligne
+
+Comme pour les listes, on peut construire un dictionnaire **par compréhension** :
+
+```python
+carres = {n: n * n for n in range(5)}
+# {0: 0, 1: 1, 2: 4, 3: 9, 4: 16}
+admis = {nom: m for nom, m in moy.items() if m >= 10}
+```
+
+La seconde ligne filtre : on ne garde que les élèves dont la moyenne vaut au moins 10.
+
+## Pourquoi l'accès est si rapide
+
+Un dictionnaire Python est une **table de hachage**. Quand on écrit `tel["Sami"]`, Python calcule à partir de la clé un nombre, le **haché**, qui indique directement la case où ranger ou retrouver la valeur. Il n'y a pas de parcours : le temps d'accès ne dépend presque pas de la taille du dictionnaire. On dit que l'accès est en **temps constant**.
+
+C'est aussi pour cela qu'une clé doit être **non modifiable** : si on pouvait changer une liste après l'avoir rangée, son haché changerait et Python ne retrouverait plus la case.
+
+<div class="encadre">
+
+| Opération | Tableau (liste) | Dictionnaire |
+|---|---|---|
+| retrouver un élément par son nom | parcours, coût proportionnel à $n$ | direct, coût constant |
+| accéder par position | direct | impossible, il n'y a pas d'ordre d'indice |
+| tester l'appartenance avec `in` | parcours | direct |
+
+</div>
+
+On choisit un dictionnaire dès qu'on retrouve des informations **par un identifiant** (nom, numéro, mot) plutôt que par une position.
+
 ## Exemple guidé
 
 On a un dictionnaire des notes : `notes = {"Sami": [12, 15], "Léa": [17, 9, 14]}`. Écrire une fonction qui renvoie le dictionnaire des moyennes.

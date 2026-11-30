@@ -77,6 +77,52 @@ except ValueError:
     print("Il faut un nombre entier.")
 ```
 
+
+## Importer un module
+
+Un **module** est un fichier `.py` qui regroupe des fonctions. On l'utilise avec `import` :
+
+```python
+import math
+math.sqrt(16)            # 4.0
+
+from random import randint
+randint(1, 6)            # un entier entre 1 et 6
+```
+
+On peut créer son propre module : un fichier `outils.py` contenant des fonctions s'importe avec `import outils`. On découpe ainsi un projet en parties indépendantes, testées séparément et réutilisables.
+
+## Une API, c'est un contrat
+
+L'**interface** d'un module (son API) est la liste de ce qu'il propose, avec pour chaque fonction ses paramètres, ce qu'elle renvoie et ses conditions d'utilisation. L'utilisateur n'a pas besoin de connaître le code. On peut donc **changer l'implémentation** (rendre le code plus rapide) sans casser les programmes qui s'en servent, tant que l'interface reste la même.
+
+## Lire un message d'erreur
+
+```
+Traceback (most recent call last):
+  File "jeu.py", line 12, in <module>
+    score = points / nb_parties
+ZeroDivisionError: division by zero
+```
+
+On lit **de bas en haut** : le type d'erreur, puis la ligne fautive. Les erreurs les plus fréquentes :
+
+- `NameError` : variable mal orthographiée ou non définie ;
+- `TypeError` : opération entre types incompatibles, comme `"3" + 4` ;
+- `IndexError` : indice hors du tableau ;
+- `KeyError` : clé absente d'un dictionnaire.
+
+## Rattraper une erreur prévisible
+
+```python
+try:
+    age = int(input("Ton âge : "))
+except ValueError:
+    print("Il faut un nombre.")
+```
+
+On réserve `try` aux erreurs qu'on **sait** pouvoir arriver, comme une saisie de l'utilisateur. On ne l'utilise pas pour cacher un bug.
+
 ## Exemple guidé
 
 Écrire une fonction `moyenne` spécifiée, testée, et qui signale clairement une mauvaise utilisation.

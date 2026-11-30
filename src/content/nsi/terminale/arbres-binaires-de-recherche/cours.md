@@ -71,6 +71,41 @@ Gauche, racine, droit : on visite d'abord les plus petites valeurs, puis la raci
 
 Un arbre **équilibré** de $n$ nœuds a une hauteur proche de $\log_2 n$ : environ 20 pour un million de valeurs. Mais en insérant 1, 2, 3, 4… dans cet ordre, chaque valeur va à droite de la précédente : l'arbre est **filiforme**, de hauteur $n$.
 
+
+## Chercher, en Python
+
+On représente un nœud par un objet avec trois attributs : `valeur`, `gauche`, `droit` (`None` pour un sous-arbre vide).
+
+```python
+def appartient(arbre, x):
+    if arbre is None:
+        return False
+    if x == arbre.valeur:
+        return True
+    if x < arbre.valeur:
+        return appartient(arbre.gauche, x)
+    return appartient(arbre.droit, x)
+```
+
+À chaque nœud, on élimine **tout un sous-arbre**. Le nombre de comparaisons est au plus égal à la **hauteur** de l'arbre.
+
+## Le coût dépend de la forme
+
+<div class="encadre">
+
+| Forme de l'arbre (n nœuds) | Hauteur | Coût d'une recherche |
+|---|---|---|
+| équilibré | environ $\log_2 n$ | environ 20 comparaisons pour un million de nœuds |
+| filiforme | $n$ | jusqu'à un million de comparaisons |
+
+</div>
+
+Un arbre devient **filiforme** quand on insère des valeurs déjà triées : 1, puis 2, puis 3… chaque nouvelle valeur part à droite, et l'arbre n'est plus qu'une liste. Insérer les valeurs dans un ordre mélangé donne en général un arbre assez équilibré. Il existe des arbres qui se **rééquilibrent** seuls après chaque insertion (hors programme).
+
+## Le minimum et le maximum
+
+Le plus petit élément est tout **à gauche** : on descend à gauche tant qu'on peut. Le plus grand est tout à droite. Aucune comparaison avec les autres valeurs n'est nécessaire.
+
 ## Exemple guidé
 
 On insère dans un arbre vide, dans cet ordre : 8, 3, 10, 1, 6, 14, 4. Puis on cherche 4.
