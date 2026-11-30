@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Des populations vivent dans les oasis, pratiquent l'élevage nomade ou travaillent dans les mines et le tourisme.</mark>
+- titre: Les espaces de faible densité
+  difficulte: 1
+  type: application
+  enonce: |
+    Citer trois exemples d'espaces de faible densité dans le monde.
+  indice: Froid, aride, montagne.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le Grand Nord canadien, le Sahara, les hautes montagnes ou la Lozère en France.</mark>
+- titre: Vivre dans une oasis
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer comment on peut habiter le Sahara.
+  indice: Eau et adaptation.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Les oasis sont installées là où l'eau est disponible.
+  - type: calcul
+    titre: Deuxième idée
+    texte: On y cultive des palmiers dattiers, à l'ombre desquels poussent d'autres cultures.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Les habitants s'adaptent à la contrainte de la sécheresse.</mark>

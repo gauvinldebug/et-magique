@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Voltaire voulait un roi éclairé et tolérant, pas la fin de la monarchie ; ce sont ses idées qui seront reprises plus tard.</mark>
+- titre: Associer
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : Montesquieu, Voltaire, Rousseau, Diderot.
+  indice: Une idée ou une œuvre chacun.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Montesquieu : séparation des pouvoirs. Voltaire : tolérance. Rousseau : souveraineté du peuple. Diderot : l''Encyclopédie.</mark>'
+- titre: La diffusion des idées
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer comment les idées des Lumières se diffusent au XVIIIe siècle.
+  indice: Lieux et supports.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Les idées circulent dans les salons, les cafés, les académies.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Les livres et l'Encyclopédie se répandent malgré la censure.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Les Lumières touchent l'élite cultivée de toute l'Europe</mark> et préparent la Révolution.

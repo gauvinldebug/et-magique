@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La Chine, très peuplée, a fortement progressé ; le développement dépend surtout de la santé, l'éducation et l'économie.</mark>
+- titre: L'IDH
+  difficulte: 1
+  type: application
+  enonce: |
+    Quels sont les trois critères de l'IDH ?
+  indice: Santé, éducation, revenu.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Espérance de vie, durée de scolarisation, revenu par habitant.</mark>
+- titre: Le vieillissement
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Montrer que le vieillissement pose des défis aux pays riches.
+  indice: Retraites, santé.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: La part des personnes âgées augmente fortement au Japon ou en Europe.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Il faut financer les retraites et les soins avec moins d'actifs.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le vieillissement oblige à repenser le travail, la santé et la solidarité.</mark>

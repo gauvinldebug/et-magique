@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les pôles concentrent les richesses ; certaines régions restent en marge, et des inégalités apparaissent même dans les pays riches.</mark>
+- titre: Le vocabulaire
+  difficulte: 1
+  type: application
+  enonce: |
+    Définir : mondialisation, firme transnationale, conteneur.
+  indice: Trois mots clés.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Mondialisation : mise en relation des territoires par les échanges. Firme transnationale : entreprise implantée dans de nombreux pays. Conteneur : grande boîte standard qui facilite le transport maritime.</mark>'
+- titre: Les inégalités
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Montrer que la mondialisation crée des gagnants et des perdants.
+  indice: Territoires intégrés et marges.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Les métropoles et les grands ports sont au cœur des échanges.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Des régions industrielles anciennes ou des pays pauvres en restent à l'écart ou subissent la concurrence.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La mondialisation intègre inégalement les territoires.</mark>

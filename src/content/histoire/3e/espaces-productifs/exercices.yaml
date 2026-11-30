@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les industries anciennes ont décliné, mais des industries de pointe se développent ; l'industrie se transforme et se déplace.</mark>
+- titre: Les trois secteurs
+  difficulte: 1
+  type: application
+  enonce: |
+    Classer : un champ de blé, une usine automobile, un hôpital, une station de ski.
+  indice: Primaire, secondaire, tertiaire.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Champ : primaire. Usine : secondaire. Hôpital et station de ski : tertiaire.</mark>'
+- titre: Un espace industriel
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Décrire et expliquer le dynamisme de l'aéronautique à Toulouse.
+  indice: Entreprises, recherche, connexions.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Airbus et ses sous-traitants emploient des dizaines de milliers de personnes.
+  - type: calcul
+    titre: Deuxième idée
+    texte: La ville compte des écoles d'ingénieurs, des laboratoires et un aéroport international.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Toulouse réussit grâce à l'association de l'industrie, de la recherche et de la mondialisation.</mark>

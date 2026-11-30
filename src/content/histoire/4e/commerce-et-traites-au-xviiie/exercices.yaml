@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Aboli en 1794, rétabli par Bonaparte en 1802, aboli définitivement en 1848.</mark>
+- titre: Le commerce triangulaire
+  difficulte: 1
+  type: application
+  enonce: |
+    Indiquer ce que transportent les navires sur chaque côté du triangle.
+  indice: Europe, Afrique, Amérique.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Europe → Afrique : tissus, armes, alcool. Afrique → Amérique : captifs réduits en esclavage. Amérique → Europe : sucre, café, coton.</mark>'
+- titre: La vie d'un esclave
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Décrire les conditions de vie des esclaves dans les plantations des Antilles.
+  indice: Code noir, travail.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Le Code noir (1685) fait de l'esclave un bien meuble ; il peut être vendu et puni.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Les esclaves travaillent dans les champs de canne de l'aube à la nuit, sous la menace du fouet.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>L'esclavage repose sur une violence extrême</mark>, contre laquelle les esclaves résistent (fuite, révoltes).

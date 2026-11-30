@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>En 1848, seuls les hommes de plus de 21 ans votent ; les femmes obtiennent le droit de vote en 1944.</mark>
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : 1830, 1848, 1852.
+  indice: Révolution, suffrage universel, Empire.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>1830 : Trois Glorieuses, monarchie de Juillet. 1848 : suffrage universel masculin et abolition de l''esclavage. 1852 : Second Empire.</mark>'
+- titre: Le suffrage censitaire
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer pourquoi le suffrage censitaire est inégalitaire.
+  indice: Qui vote ?
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Seuls les hommes qui paient un impôt suffisant peuvent voter.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Moins de 250 000 électeurs sous la monarchie de Juillet, pour plus de 30 millions d'habitants.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le vote est réservé à une minorité riche.</mark>

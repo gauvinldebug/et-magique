@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>L'Amérique comptait des millions d'habitants et de grands empires ; 1492 marque le début de la conquête.</mark>
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : 1492, 1498, 1519-1522.
+  indice: Colomb, Gama, Magellan.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>1492 : Colomb atteint l''Amérique. 1498 : Vasco de Gama arrive en Inde. 1519-1522 : premier tour du monde (Magellan).</mark>'
+- titre: Les conséquences pour l'Amérique
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Montrer que la conquête bouleverse l'Amérique.
+  indice: Population, économie.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Les Amérindiens meurent en masse, à cause des violences et surtout des maladies européennes.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Les Européens imposent leur domination et organisent la traite des Africains.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La conquête est une catastrophe démographique pour l'Amérique.</mark>

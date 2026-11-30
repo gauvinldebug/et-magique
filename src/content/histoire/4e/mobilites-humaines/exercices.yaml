@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les flux Sud-Sud (vers le Golfe, entre pays africains) sont aussi importants ; la plupart des réfugiés restent dans les pays voisins.</mark>
+- titre: Le vocabulaire
+  difficulte: 1
+  type: application
+  enonce: |
+    Définir : migrant, réfugié, diaspora.
+  indice: Trois mots clés.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Migrant : personne qui s''installe dans un autre pays. Réfugié : personne qui fuit la guerre ou la persécution. Diaspora : communauté dispersée hors de son pays d''origine.</mark>'
+- titre: Le tourisme
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Montrer que le tourisme est aussi une mobilité mondiale.
+  indice: Chiffres et flux.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Plus d'un milliard de touristes internationaux voyagent chaque année.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Les flux partent surtout des pays riches, mais les pays émergents fournissent de plus en plus de touristes.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Le tourisme est une mobilité de masse, temporaire, liée à la mondialisation.</mark>

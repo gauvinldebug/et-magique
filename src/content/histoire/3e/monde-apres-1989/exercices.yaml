@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Les conflits se poursuivent : génocide au Rwanda, guerres d''Irak, guerre en Ukraine depuis 2022.</mark>'
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : 1991, 11 septembre 2001, 2022.
+  indice: URSS, attentats, Ukraine.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>1991 : disparition de l''URSS. 11 septembre 2001 : attentats aux États-Unis. 2022 : invasion de l''Ukraine par la Russie.</mark>'
+- titre: Un monde multipolaire
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer pourquoi on dit que le monde actuel est multipolaire.
+  indice: Plusieurs puissances.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Après 1991, les États-Unis semblent seuls au sommet.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Mais la Chine, l'Inde, la Russie ou l'Union européenne pèsent aussi, et les conflits se multiplient.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Plusieurs puissances se partagent et se disputent l'influence mondiale.</mark>

@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Lagos est une mégapole par la taille ; Londres est une métropole mondiale par ses fonctions financières et politiques.</mark>
+- titre: Les chiffres
+  difficulte: 1
+  type: application
+  enonce: |
+    Quelle part de la population mondiale vit en ville aujourd'hui ? Depuis quand est-elle majoritaire ?
+  indice: Plus de la moitié.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Plus de 55 % ; la population urbaine est devenue majoritaire vers 2007-2008.</mark>
+- titre: Les bidonvilles
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer pourquoi les bidonvilles se développent dans les villes des pays pauvres.
+  indice: Croissance rapide.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: L'exode rural et la croissance naturelle font grandir les villes très vite.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Les pouvoirs publics ne parviennent pas à construire assez de logements et de réseaux.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Une partie des citadins s'installe dans des quartiers précaires, sans eau ni électricité.</mark>

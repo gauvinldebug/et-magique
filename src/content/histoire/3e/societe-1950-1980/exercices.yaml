@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Des bidonvilles existent encore (Nanterre) et beaucoup d'immigrés et d'ouvriers vivent dans des conditions difficiles.</mark>
+- titre: Les Trente Glorieuses
+  difficulte: 1
+  type: application
+  enonce: |
+    Définir les Trente Glorieuses et donner deux signes de la société de consommation.
+  indice: 1945-1975.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Période de forte croissance de 1945 à 1975 ; voiture, télévision, réfrigérateur, supermarchés.</mark>
+- titre: Les droits des femmes
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Montrer l'évolution des droits des femmes entre 1960 et 1980.
+  indice: Contraception, IVG, travail.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: En 1965, une femme mariée peut travailler et ouvrir un compte sans l'accord de son mari ; en 1967, la loi Neuwirth autorise la contraception.
+  - type: calcul
+    titre: Deuxième idée
+    texte: En 1975, la loi Veil légalise l'IVG.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Les femmes conquièrent l'égalité juridique et la maîtrise de leur corps.</mark>

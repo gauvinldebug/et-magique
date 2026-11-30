@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>En 1789, on garde le roi ; la République est proclamée le 21 septembre 1792.</mark>
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : 14 juillet 1789, 26 août 1789, 1792, 1793.
+  indice: Bastille, Déclaration, République, exécution du roi.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>14 juillet 1789 : prise de la Bastille. 26 août 1789 : Déclaration des droits de l''homme et du citoyen. 1792 : proclamation de la République. 1793 : exécution de Louis XVI.</mark>'
+- titre: La fin de l'Ancien Régime
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Montrer qu'en 1789 la société d'ordres disparaît.
+  indice: Nuit du 4 août, Déclaration.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Dans la nuit du 4 août 1789, les privilèges sont abolis.
+  - type: calcul
+    titre: Deuxième idée
+    texte: La Déclaration proclame que les hommes naissent libres et égaux en droits.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La société d'ordres laisse place à une société d'individus égaux devant la loi.</mark>

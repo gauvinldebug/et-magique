@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le bourgeois est d'abord l'habitant d'un bourg, une ville ; certains sont riches, d'autres non.</mark>
+- titre: Le vocabulaire
+  difficulte: 1
+  type: application
+  enonce: |
+    Définir : clergé, dîme, bourgeois.
+  indice: Trois mots du Moyen Âge.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Clergé : ensemble des hommes d''Église. Dîme : impôt versé à l''Église. Bourgeois : habitant d''une ville, souvent marchand ou artisan.</mark>'
+- titre: Les foires de Champagne
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer le rôle des foires de Champagne aux XIIe et XIIIe siècles.
+  indice: Commerce européen.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Elles réunissent des marchands d'Italie et de Flandre plusieurs fois par an.
+  - type: calcul
+    titre: Deuxième idée
+    texte: On y échange draps, épices, soie, et on y développe les techniques de la banque.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Les foires montrent l'essor du commerce et des villes.</mark>

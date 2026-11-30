@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Henri IV signe l'édit en 1598 ; Louis XIV le révoque en 1685.</mark>
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : 1515, 1598, 1661, 1685.
+  indice: Marignan, Nantes, Louis XIV, révocation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>1515 : victoire de François Ier à Marignan. 1598 : édit de Nantes. 1661 : début du règne personnel de Louis XIV. 1685 : révocation de l''édit de Nantes.</mark>'
+- titre: Le roi-soleil
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer comment Louis XIV met en scène son pouvoir.
+  indice: Versailles, symboles.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Il fait de Versailles le cadre d'une vie de cour réglée autour de sa personne.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Il choisit le soleil comme emblème et commande peintures et statues à sa gloire.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>L'absolutisme passe par la mise en scène du roi.</mark>

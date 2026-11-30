@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>La banlieue est bâtie en continuité avec la ville-centre ; la couronne périurbaine est formée de communes séparées, souvent rurales.</mark>
+- titre: Les définitions
+  difficulte: 1
+  type: application
+  enonce: |
+    Définir : périurbanisation, mobilité pendulaire, étalement urbain.
+  indice: Trois notions du chapitre.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Périurbanisation : extension de la ville dans les campagnes autour d''elle. Mobilité pendulaire : trajet quotidien domicile-travail. Étalement urbain : avancée de la ville sur les terres agricoles.</mark>'
+- titre: Rédiger un paragraphe
+  difficulte: 3
+  type: brevet
+  enonce: |
+    En un paragraphe, expliquer pourquoi de nombreuses familles s'installent dans le périurbain et quelles en sont les conséquences.
+  indice: Causes, puis conséquences.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Les familles recherchent un terrain moins cher, une maison avec jardin et le calme.
+  - type: calcul
+    titre: Deuxième idée
+    texte: 'Elles dépendent de la voiture : embouteillages, pollution, terres agricoles grignotées.'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La périurbanisation répond à un désir de maison individuelle, mais elle allonge les trajets et consomme de l'espace.</mark>

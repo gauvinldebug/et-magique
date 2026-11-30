@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>En 1958, il est élu par un collège de grands électeurs ; le suffrage universel direct date de la réforme de 1962.</mark>
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer chaque date à un événement : 1958, 1962, 1981, 2000.
+  indice: Constitution, élection, alternance, quinquennat.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>1958 : Constitution de la Ve République. 1962 : élection du président au suffrage universel direct. 1981 : première alternance (Mitterrand). 2000 : référendum sur le quinquennat.</mark>'
+- titre: La cohabitation
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer ce qu'est une cohabitation et donner un exemple.
+  indice: Président et majorité de bords opposés.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Quand la majorité de l'Assemblée nationale est opposée au président, celui-ci doit nommer un Premier ministre de cette majorité.
+  - type: calcul
+    titre: Deuxième idée
+    texte: 'Exemple : de 1997 à 2002, le président Chirac (droite) gouverne avec le Premier ministre Jospin (gauche).'
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La cohabitation montre que les institutions s'adaptent même quand le pouvoir est partagé.</mark>

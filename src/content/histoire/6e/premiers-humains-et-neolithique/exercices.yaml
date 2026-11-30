@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Humains et chimpanzés ont des ancêtres communs : ce sont des cousins.</mark>'
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : 7 millions d'années, 300 000 ans, 10 000 ans av. J.-C.
+  indice: Toumaï, sapiens, Néolithique.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>7 millions d''années : Toumaï. 300 000 ans : premiers Homo sapiens. Vers 10 000 ans av. J.-C. : début du Néolithique au Proche-Orient.</mark>'
+- titre: La révolution néolithique
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer pourquoi on parle de « révolution » néolithique.
+  indice: Agriculture, élevage, village.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Les humains se mettent à cultiver et à élever des animaux.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Ils deviennent sédentaires et fondent des villages.
+  - type: conc
+    titre: Conclusion
+    texte: '<mark>Le mode de vie change profondément</mark> : c''est une révolution, même si elle dure des millénaires.'

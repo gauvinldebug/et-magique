@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Elle commence en Angleterre fin XVIIIe et se diffuse lentement en Europe pendant tout le XIXe siècle.</mark>
+- titre: Le vocabulaire
+  difficulte: 1
+  type: application
+  enonce: |
+    Définir : machine à vapeur, prolétariat, syndicat.
+  indice: Trois mots du XIXe siècle.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Machine à vapeur : machine qui utilise la vapeur pour produire un mouvement. Prolétariat : ensemble des ouvriers qui ne possèdent que leur force de travail. Syndicat : association de travailleurs qui défend leurs intérêts.</mark>'
+- titre: La ville industrielle
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Décrire les transformations des villes au XIXe siècle.
+  indice: Usines, quartiers.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Les villes grandissent avec l'arrivée des ruraux ; des quartiers ouvriers insalubres se construisent près des usines.
+  - type: calcul
+    titre: Deuxième idée
+    texte: La bourgeoisie habite des quartiers neufs ; à Paris, Haussmann perce de grands boulevards.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La ville industrielle sépare les classes sociales dans l'espace.</mark>

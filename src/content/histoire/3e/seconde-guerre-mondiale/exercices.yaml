@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>L'Allemagne capitule le 8 mai 1945 ; le Japon capitule le 2 septembre 1945 après Hiroshima et Nagasaki.</mark>
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : 1939, 1941, 1942-1943, 8 mai 1945, 6 et 9 août 1945.
+  indice: Début, Barbarossa et Pearl Harbor, Stalingrad, capitulation, bombes atomiques.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>1939 : invasion de la Pologne. 1941 : attaque de l''URSS et de Pearl Harbor. 1942-1943 : Stalingrad. 8 mai 1945 : capitulation allemande. 6 et 9 août 1945 : bombes atomiques sur Hiroshima et Nagasaki.</mark>'
+- titre: La Shoah
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer comment les nazis ont mis en œuvre le génocide des Juifs.
+  indice: Fusillades, centres de mise à mort.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: À l'Est, à partir de 1941, des unités mobiles fusillent les Juifs par centaines de milliers.
+  - type: calcul
+    titre: Deuxième idée
+    texte: À partir de 1942, des centres de mise à mort comme Auschwitz-Birkenau gazent les déportés.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Environ 6 millions de Juifs d'Europe ont été assassinés.</mark>

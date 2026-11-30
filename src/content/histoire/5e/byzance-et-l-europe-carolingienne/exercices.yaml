@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>L'Empire romain d'Orient (byzantin) continue jusqu'en 1453.</mark>
+- titre: Les repères
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer : 476, 800, 1054.
+  indice: Rome, Charlemagne, schisme.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>476 : fin de l''Empire romain d''Occident. 800 : couronnement de Charlemagne. 1054 : séparation des Églises d''Orient et d''Occident.</mark>'
+- titre: Constantinople
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer pourquoi Constantinople est une ville riche et puissante.
+  indice: Position et commerce.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Elle contrôle le passage entre la mer Noire et la Méditerranée, entre l'Europe et l'Asie.
+  - type: calcul
+    titre: Deuxième idée
+    texte: C'est la capitale de l'Empire byzantin, avec ses palais et Sainte-Sophie.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Constantinople est la plus grande ville chrétienne du Moyen Âge.</mark>

@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Le droit est accordé en avril 1944 ; elles votent pour la première fois en avril 1945.</mark>
+- titre: Les droits nouveaux
+  difficulte: 1
+  type: application
+  enonce: |
+    Citer trois réformes de la Libération (1944-1946).
+  indice: Vote, Sécurité sociale, nationalisations.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Droit de vote des femmes (1944, premier vote en 1945), création de la Sécurité sociale (1945), nationalisations (Renault, énergie, banques).</mark>
+- titre: Le programme du CNR
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer d'où viennent les réformes de la Libération.
+  indice: Pense à la Résistance.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Le Conseil national de la Résistance adopte en 1944 un programme pour reconstruire la France.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Il prévoit la démocratie restaurée, la protection sociale et la justice économique.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La République est refondée sur les idéaux de la Résistance.</mark>

@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>L'histoire (agriculture ancienne) et l'économie (villes, emplois) expliquent aussi le peuplement.</mark>
+- titre: Les foyers de peuplement
+  difficulte: 1
+  type: application
+  enonce: |
+    Citer les trois grands foyers de peuplement du monde.
+  indice: Deux en Asie, un en Europe.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'Asie de l'Est (Chine), l'Asie du Sud (Inde) et l'Europe.</mark>
+- titre: Les littoraux peuplés
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Expliquer pourquoi beaucoup d'humains vivent près des littoraux.
+  indice: Commerce, climat.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Les ports permettent le commerce avec le reste du monde.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Le climat y est souvent doux et les plaines facilitent l'installation.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>Les littoraux concentrent une part croissante de l'humanité.</mark>

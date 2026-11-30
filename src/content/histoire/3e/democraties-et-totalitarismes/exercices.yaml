@@ -38,3 +38,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il est nommé légalement chancelier par le président Hindenburg ; c'est ensuite qu'il détruit la démocratie.</mark>
+- titre: Les caractères d'un totalitarisme
+  difficulte: 1
+  type: application
+  enonce: |
+    Citer quatre caractères communs aux régimes totalitaires.
+  indice: Pense au parti, au chef, à la terreur.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un parti unique, le culte du chef, la propagande et l'embrigadement, la terreur policière.</mark>
+- titre: Le Front populaire
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Montrer que la France reste une démocratie dans les années 1930.
+  indice: Pense à 1936.
+  etapes:
+  - type: calcul
+    titre: Première idée
+    texte: Face à la crise et aux ligues d'extrême droite, les partis de gauche s'unissent et gagnent les élections de 1936.
+  - type: calcul
+    titre: Deuxième idée
+    texte: Le Front populaire accorde les congés payés et la semaine de 40 heures.
+  - type: conc
+    titre: Conclusion
+    texte: <mark>La démocratie française résiste et accorde de nouveaux droits.</mark>
