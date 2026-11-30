@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: En ligne, par téléphone ou auprès d'un délégué.
   revoir: cours
+- question: 'L''égalité salariale femmes-hommes impose :'
+  choix:
+  - aucune règle
+  - un salaire égal pour un travail de valeur égale
+  - le même salaire pour tous
+  - des salaires différents
+  bonne: 1
+  explication: Principe légal.
+  revoir: cours

@@ -65,3 +65,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Un effort professionnel qui demande hydratation, préparation et organisation du travail.</mark>
+- titre: Fréquence cardiaque maximale
+  difficulte: 2
+  type: application
+  enonce: |
+    Estime la fréquence cardiaque maximale d'un élève de 16 ans (220 − âge) et la zone d'endurance (60 à 80 %).
+  indice: Calcul simple.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>FC max ≈ 204 battements/min ; zone d'endurance entre 122 et 163 battements/min.</mark>

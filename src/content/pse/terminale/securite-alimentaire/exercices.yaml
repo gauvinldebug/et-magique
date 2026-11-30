@@ -65,3 +65,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>L'information sur les allergènes est une obligation et une question de vie.</mark>
+- titre: Marche en avant
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce que le principe de la marche en avant en cuisine ?
+  indice: Propre et sale ne se croisent pas.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les denrées progressent du plus sale (réception) au plus propre (service) sans retour en arrière, pour éviter les contaminations croisées.</mark>

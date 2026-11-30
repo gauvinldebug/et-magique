@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Elle fait baisser les hormones du stress.
   revoir: cours
+- question: 'Le stress chronique peut provoquer :'
+  choix:
+  - aucun effet
+  - des troubles du sommeil et de la fatigue
+  - une meilleure santé
+  - une baisse de la tension toujours
+  bonne: 1
+  explication: Épuisement.
+  revoir: cours

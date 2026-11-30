@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Elle détermine grave ou aigu.
   revoir: cours
+- question: 'Ajouter 3 dB revient à :'
+  choix:
+  - diviser l'intensité par 2
+  - ne rien changer
+  - doubler l'intensité sonore
+  - tripler le niveau
+  bonne: 2
+  explication: Échelle logarithmique.
+  revoir: cours

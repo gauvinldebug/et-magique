@@ -74,3 +74,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Elle peut agir sans risque pour son emploi ; l'employeur doit faire cesser les faits.</mark>
+- titre: Facteurs de RPS
+  difficulte: 2
+  type: application
+  enonce: |
+    Dans un centre d'appels, repère trois facteurs de risques psychosociaux.
+  indice: Charge, autonomie, relations.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cadence d'appels élevée, peu d'autonomie (scripts imposés), clients agressifs (ou contrôle permanent).</mark>

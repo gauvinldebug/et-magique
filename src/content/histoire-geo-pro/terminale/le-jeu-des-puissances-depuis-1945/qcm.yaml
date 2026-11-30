@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Deux ans après la chute du mur.
   revoir: cours
+- question: 'Le mur de Berlin est construit en :'
+  choix:
+  - '1945'
+  - '1989'
+  - '1949'
+  - '1961'
+  bonne: 3
+  explication: Pour empêcher les départs vers l'Ouest.
+  revoir: cours

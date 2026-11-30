@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Le régulateur peut avoir des questions.
   revoir: cours
+- question: 'Face à une victime qui ne respire pas, on :'
+  choix:
+  - attend
+  - la fait boire
+  - la met en PLS
+  - alerte et commence le massage cardiaque
+  bonne: 3
+  explication: Et on utilise un défibrillateur.
+  revoir: cours

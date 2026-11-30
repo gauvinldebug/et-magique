@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Interdiction de détruire les invendus consommables, dons aux associations.
   revoir: cours
+- question: 'Manger de saison permet :'
+  choix:
+  - de gaspiller
+  - d'éviter les fruits
+  - de réduire les transports et les serres chauffées
+  - de payer plus cher
+  bonne: 2
+  explication: Moins d'énergie.
+  revoir: cours

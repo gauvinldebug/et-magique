@@ -68,3 +68,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Une dérogation est possible mais strictement encadrée.</mark>
+- titre: Coût d'un accident
+  difficulte: 2
+  type: application
+  enonce: |
+    Cite deux coûts directs et deux coûts indirects d'un accident du travail pour l'entreprise.
+  indice: Visibles ou cachés.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Directs : hausse des cotisations AT-MP, indemnités. Indirects : remplacement du salarié, perte de production (ou dégradation de l''image).</mark>'

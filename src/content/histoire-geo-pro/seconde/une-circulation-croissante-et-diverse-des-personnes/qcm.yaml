@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: 'Exemples : Venise, Barcelone.'
   revoir: cours
+- question: 'Un touriste international est une personne qui :'
+  choix:
+  - passe au moins une nuit dans un autre pays
+  - change de nationalité
+  - travaille à l'étranger
+  - fuit une guerre
+  bonne: 0
+  explication: Définition de l'OMT.
+  revoir: cours

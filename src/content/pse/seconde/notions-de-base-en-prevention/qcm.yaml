@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: 'Ex. : port obligatoire des gants.'
   revoir: cours
+- question: 'La prévention cherche d''abord à :'
+  choix:
+  - supprimer le danger
+  - soigner les blessés
+  - punir
+  - assurer l'entreprise
+  bonne: 0
+  explication: Avant de protéger.
+  revoir: cours

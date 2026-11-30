@@ -62,3 +62,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le calcul donne une estimation ; seule une vraie contraception évite efficacement une grossesse.</mark>
+- titre: Préservatif
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne deux règles d'utilisation du préservatif.
+  indice: Date, unique.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Vérifier la date de péremption et la norme CE, en utiliser un nouveau à chaque rapport (et ne pas le combiner avec un autre).</mark>

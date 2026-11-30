@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Réponse attendue
     texte: <mark>Un travail souvent contraint, jusqu'à l'abolition du travail forcé par la loi Houphouët-Boigny en 1946.</mark>
+- titre: Le Front populaire
+  difficulte: 2
+  type: application
+  enonce: |
+    Cite trois conquêtes sociales des accords de Matignon de 1936.
+  indice: Congés, durée, salaires.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux semaines de congés payés, la semaine de 40 heures, les conventions collectives (et des hausses de salaires).</mark>

@@ -68,3 +68,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>La surdité due au bruit se prévient, elle ne se guérit pas.</mark>
+- titre: Protection auditive
+  difficulte: 2
+  type: application
+  enonce: |
+    Un ouvrier travaille dans un atelier à 90 dB. Propose une mesure collective et une mesure individuelle.
+  indice: Source, protection.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Collective : capoter ou éloigner les machines bruyantes. Individuelle : bouchons ou casque antibruit.</mark>'

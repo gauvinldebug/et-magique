@@ -71,3 +71,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Le DICRIM permet de connaître ses risques et d'anticiper les bons gestes.</mark>
+- titre: Inondation
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne trois consignes en cas d'alerte inondation.
+  indice: Monter, couper, écouter.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Monter dans les étages, couper gaz et électricité, écouter la radio et ne pas aller chercher ses enfants à l'école.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Paris et les grandes métropoles régionales.
   revoir: cours
+- question: 'Un éco-quartier cherche à :'
+  choix:
+  - construire uniquement des bureaux
+  - réduire l'impact environnemental du logement
+  - supprimer les espaces verts
+  - augmenter les trajets
+  bonne: 1
+  explication: Énergie, mobilités douces.
+  revoir: cours

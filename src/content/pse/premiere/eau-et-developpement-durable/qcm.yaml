@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Inscrit dans le Code de l'environnement.
   revoir: cours
+- question: 'Une station d''épuration traite :'
+  choix:
+  - les nappes
+  - les eaux usées
+  - l'eau potable avant consommation
+  - l'eau de mer
+  bonne: 1
+  explication: Avant rejet dans la nature.
+  revoir: cours

@@ -74,3 +74,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Agir vite, se faire dépister, protéger l'autre.</mark>
+- titre: Dépistage
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi se faire dépister même sans symptôme ?
+  indice: IST silencieuses.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Beaucoup d'IST ne donnent pas de symptôme au début mais peuvent être transmises et provoquer des complications (stérilité).</mark>

@@ -59,3 +59,13 @@ exercices:
   - type: conc
     titre: Réponse attendue
     texte: <mark>Nantes s'enrichit grâce au commerce colonial et à la traite atlantique, qui reposent sur l'esclavage.</mark>
+- titre: Christophe Colomb
+  difficulte: 2
+  type: application
+  enonce: |
+    Qui finance le voyage de Christophe Colomb en 1492 et que cherche-t-il ?
+  indice: Royaume d'Espagne.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les souverains d'Espagne ; il cherche une route vers les Indes par l'ouest et atteint les Antilles.</mark>

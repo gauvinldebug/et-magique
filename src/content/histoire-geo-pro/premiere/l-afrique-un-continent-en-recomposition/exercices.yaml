@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Réponse attendue
     texte: <mark>Un exemple de corridor qui recompose le territoire grâce à un nouvel acteur, la Chine.</mark>
+- titre: Croissance démographique
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi la croissance démographique de l'Afrique est-elle à la fois un atout et un défi ?
+  indice: Main-d'œuvre, besoins.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Atout : une population jeune et nombreuse, main-d''œuvre et marché. Défi : il faut créer des emplois, des écoles, des logements et des services de santé.</mark>'

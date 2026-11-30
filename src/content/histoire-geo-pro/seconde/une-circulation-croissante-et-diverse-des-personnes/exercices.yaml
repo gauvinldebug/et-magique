@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Réponse attendue
     texte: <mark>Le tourisme fait vivre la station mais exige un aménagement durable pour préserver ses ressources.</mark>
+- titre: Migrations et transferts
+  difficulte: 2
+  type: application
+  enonce: |
+    Que sont les transferts de fonds des migrants et pourquoi comptent-ils pour certains pays ?
+  indice: Argent envoyé.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'argent que les migrants envoient à leur famille ; pour certains pays, ces sommes dépassent l'aide au développement et font vivre de nombreux ménages.</mark>

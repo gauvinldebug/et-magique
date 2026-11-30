@@ -77,3 +77,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Vaccination, protections et hygiène se complètent.</mark>
+- titre: Visite de reprise
+  difficulte: 2
+  type: application
+  enonce: |
+    Quand a lieu une visite de reprise ?
+  indice: Après un arrêt.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Après certains arrêts de travail (maladie de plus de 60 jours, accident du travail d'au moins 30 jours, congé maternité), pour vérifier l'aptitude au poste.</mark>

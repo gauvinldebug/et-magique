@@ -68,3 +68,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Un stress chronique doit être traité à la fois par la personne et par l'organisation du travail.</mark>
+- titre: Gérer le stress
+  difficulte: 2
+  type: application
+  enonce: |
+    Propose trois actions pour réduire le stress avant un examen.
+  indice: Organisation, sommeil, détente.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Planifier les révisions, dormir suffisamment, pratiquer une activité physique ou de la respiration lente.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: On peut agir dessus.
   revoir: cours
+- question: 'La carte Vitale sert à :'
+  choix:
+  - transmettre les informations de remboursement
+  - payer en magasin
+  - voter
+  - voyager
+  bonne: 0
+  explication: Feuille de soins électronique.
+  revoir: cours

@@ -77,3 +77,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Agir sur le temps disponible et le matériel rend la bonne pratique possible.</mark>
+- titre: Arbre des causes
+  difficulte: 2
+  type: application
+  enonce: |
+    À quoi sert un arbre des causes après un accident ?
+  indice: Remonter les faits.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>À retrouver tous les faits qui ont conduit à l'accident, sans chercher de coupable, pour prévoir des mesures qui évitent qu'il se reproduise.</mark>

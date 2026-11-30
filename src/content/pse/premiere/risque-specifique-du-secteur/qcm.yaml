@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Substitution, premier niveau de prévention.
   revoir: cours
+- question: 'Le risque chimique peut provoquer :'
+  choix:
+  - des coupures seulement
+  - aucun dommage
+  - des brûlures, intoxications ou allergies
+  - uniquement des chutes
+  bonne: 2
+  explication: Selon la voie de pénétration.
+  revoir: cours

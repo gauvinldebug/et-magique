@@ -86,3 +86,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Une évacuation réussie repose sur une procédure connue et répétée.</mark>
+- titre: Position latérale de sécurité
+  difficulte: 2
+  type: application
+  enonce: |
+    Dans quel cas met-on une victime en position latérale de sécurité ?
+  indice: Inconscience, respiration.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Quand elle est inconsciente mais respire normalement : la PLS évite qu''elle s''étouffe avec sa langue ou des vomissements.</mark>'

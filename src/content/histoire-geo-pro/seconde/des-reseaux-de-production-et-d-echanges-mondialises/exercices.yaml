@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Réponse attendue
     texte: <mark>Un passage stratégique bloqué montre la fragilité d'une production qui dépend de flux maritimes continus.</mark>
+- titre: Conteneur
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi le conteneur a-t-il facilité la mondialisation ?
+  indice: Standardisation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Boîte standard qui passe du navire au camion ou au train sans être ouverte : le transport devient plus rapide, plus sûr et moins cher.</mark>'

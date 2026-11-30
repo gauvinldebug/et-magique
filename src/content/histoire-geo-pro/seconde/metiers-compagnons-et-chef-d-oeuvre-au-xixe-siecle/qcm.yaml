@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Le roman fait connaître ce monde.
   revoir: cours
+- question: 'La loi Le Chapelier (1791) interdit :'
+  choix:
+  - le compagnonnage pour toujours
+  - les corporations et coalitions ouvrières
+  - le travail des enfants
+  - les machines
+  bonne: 1
+  explication: Au nom de la liberté du travail.
+  revoir: cours

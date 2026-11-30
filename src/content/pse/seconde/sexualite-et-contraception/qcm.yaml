@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Loi de 2022.
   revoir: cours
+- question: 'La pilule contraceptive :'
+  choix:
+  - est un préservatif
+  - ne protège pas des IST
+  - protège du VIH
+  - s'utilise une fois par mois
+  bonne: 1
+  explication: Il faut un préservatif en plus.
+  revoir: cours

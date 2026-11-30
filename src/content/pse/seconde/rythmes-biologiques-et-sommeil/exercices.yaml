@@ -65,3 +65,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Un travailleur de nuit protégé par la loi, qui doit aussi adapter son hygiène de vie.</mark>
+- titre: Dette de sommeil
+  difficulte: 2
+  type: application
+  enonce: |
+    Un adolescent a besoin de 9 h de sommeil et dort 6 h 30 du lundi au vendredi. Calcule sa dette de sommeil sur la semaine.
+  indice: Différence × 5.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>2 h 30 × 5 = 12 h 30 de dette.</mark>

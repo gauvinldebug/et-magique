@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Réponse attendue
     texte: <mark>Un pilier de la démocratie sociale, adapté par de nouvelles solidarités (RMI, RSA, CMU) face aux crises.</mark>
+- titre: Mai 68
+  difficulte: 2
+  type: application
+  enonce: |
+    Présente Mai 68 en trois phrases.
+  indice: Étudiants, ouvriers, accords.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>En mai 1968, une révolte étudiante puis une grève générale paralysent la France. Les accords de Grenelle augmentent les salaires. Le mouvement transforme les mœurs et les rapports d'autorité.</mark>

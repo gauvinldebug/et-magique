@@ -77,3 +77,13 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: '<mark>L''alcool au travail met en danger : prévention individuelle et collective sont indispensables.</mark>'
+- titre: Dépendance
+  difficulte: 2
+  type: application
+  enonce: |
+    Distingue dépendance physique et dépendance psychique.
+  indice: Corps ou envie.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Physique : le corps réclame le produit, avec des symptômes de manque. Psychique : besoin irrépressible de consommer pour le plaisir ou soulager un mal-être.</mark>'
