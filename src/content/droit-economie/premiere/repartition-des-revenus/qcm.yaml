@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Ce qu'on peut consommer ou épargner.
   revoir: cours
+- question: Les prestations sociales sont des revenus…
+  choix:
+  - primaires
+  - du capital
+  - d'activité
+  - de transfert
+  bonne: 3
+  explication: Elles redistribuent.
+  revoir: cours
+- question: Le revenu primaire provient…
+  choix:
+  - de la participation à la production
+  - des allocations familiales
+  - des pensions de retraite
+  - du RSA
+  bonne: 0
+  explication: Salaires, profits, revenus de la propriété.
+  revoir: cours

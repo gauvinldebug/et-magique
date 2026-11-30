@@ -38,3 +38,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Un oligopole.</mark>
+- titre: Prix d'équilibre
+  difficulte: 2
+  type: application
+  enonce: |
+    À 10 €, la demande est de 500 unités et l'offre de 300. Le prix va-t-il monter ou baisser ?
+  indice: Excès de demande.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Monter : la demande dépasse l''offre, le prix augmente jusqu''à l''équilibre.</mark>'
+- titre: Élasticité croisée
+  difficulte: 3
+  type: application
+  enonce: |
+    Le prix du beurre augmente de 10 % et la demande de margarine de 5 %. Calculer l'élasticité croisée et interpréter.
+  indice: Variation de la demande d'un bien / variation du prix de l'autre.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>5 / 10 = 0,5 : positive, les deux biens sont substituables.</mark>'

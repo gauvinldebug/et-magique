@@ -35,3 +35,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le Conseil constitutionnel peut abroger la loi si elle est contraire à la Constitution.</mark>
+- titre: La hiérarchie des normes
+  difficulte: 2
+  type: application
+  enonce: |
+    Classer du plus élevé au moins élevé : un décret, la Constitution, une loi, un arrêté municipal.
+  indice: Pyramide de Kelsen.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Constitution, loi, décret, arrêté municipal.</mark>
+- titre: La jurisprudence
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce que la jurisprudence ? Pourquoi est-elle une source du droit ?
+  indice: Les décisions des juges.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'ensemble des décisions de justice ; les solutions de la Cour de cassation guident les juges et précisent l'interprétation des lois.</mark>

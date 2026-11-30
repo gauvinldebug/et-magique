@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Départ immédiat.
   revoir: cours
+- question: Une rupture conventionnelle est…
+  choix:
+  - un accord entre employeur et salarié
+  - une démission
+  - un licenciement pour faute
+  - une retraite
+  bonne: 0
+  explication: Homologuée par l'administration.
+  revoir: cours
+- question: La démission doit être…
+  choix:
+  - validée par l'inspection du travail
+  - toujours écrite devant témoin
+  - claire et non équivoque
+  - motivée par une faute de l'employeur
+  bonne: 2
+  explication: Elle exprime la volonté du salarié de partir.
+  revoir: cours

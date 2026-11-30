@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il limite une quantité, pas un prix.
   revoir: cours
+- question: Un droit de douane…
+  choix:
+  - subventionne les exportateurs étrangers
+  - est interdit
+  - renchérit les produits importés
+  - baisse le prix des importations
+  bonne: 2
+  explication: Il protège la production nationale.
+  revoir: cours
+- question: Le protectionnisme éducateur vise à…
+  choix:
+  - favoriser les importations
+  - protéger temporairement une industrie naissante
+  - fermer définitivement les frontières
+  - supprimer les droits de douane
+  bonne: 1
+  explication: Idée défendue par Friedrich List.
+  revoir: cours

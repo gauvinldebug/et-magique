@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Demande : a et d. Offre : b et c.</mark>'
+- titre: Politique de relance
+  difficulte: 2
+  type: application
+  enonce: |
+    Citer deux mesures d'une politique budgétaire de relance.
+  indice: Dépenses et impôts.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Augmenter les dépenses publiques (investissements) et baisser les impôts pour soutenir la demande.</mark>
+- titre: Limite de la relance
+  difficulte: 3
+  type: application
+  enonce: |
+    Pourquoi une relance budgétaire peut-elle avoir un effet limité dans une économie ouverte ?
+  indice: Les importations.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une partie de la demande supplémentaire se porte sur des produits importés : la relance profite en partie aux producteurs étrangers et creuse le déficit extérieur.</mark>'
+- titre: Politique monétaire
+  difficulte: 2
+  type: application
+  enonce: |
+    Qui conduit la politique monétaire dans la zone euro ? Avec quel outil principal ?
+  indice: Taux.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La Banque centrale européenne, en fixant ses taux directeurs.</mark>

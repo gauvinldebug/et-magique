@@ -35,3 +35,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>La clause est nulle : on ne peut pas renoncer par contrat à une règle d''ordre public.</mark>'
+- titre: Les caractères de la règle de droit
+  difficulte: 2
+  type: application
+  enonce: |
+    Citer trois caractères de la règle de droit.
+  indice: Elle s'applique à tous et est sanctionnée.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Générale, impersonnelle, obligatoire, coercitive (sanctionnée par l'État).</mark>
+- titre: Les fonctions du droit
+  difficulte: 2
+  type: application
+  enonce: |
+    Citer trois fonctions du droit dans la société.
+  indice: Organiser, protéger, pacifier.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Organiser la vie en société, protéger les personnes et les biens, régler les conflits de façon pacifique.</mark>

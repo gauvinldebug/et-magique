@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Prélèvements obligatoires / PIB × 100.
   revoir: cours
+- question: La fonction de stabilisation vise…
+  choix:
+  - à verser des aides
+  - à fixer les prix
+  - à régulariser la conjoncture
+  - à construire des routes
+  bonne: 2
+  explication: Musgrave.
+  revoir: cours
+- question: Le déficit public apparaît quand…
+  choix:
+  - la dette diminue
+  - les impôts augmentent
+  - les exportations baissent
+  - les dépenses publiques dépassent les recettes sur une année
+  bonne: 3
+  explication: Les déficits successifs alimentent la dette.
+  revoir: cours

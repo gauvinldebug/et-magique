@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>a) allocation ; b) redistribution ; c) stabilisation.</mark>
+- titre: Les fonctions de Musgrave
+  difficulte: 2
+  type: application
+  enonce: |
+    Associer : a) construire des routes ; b) verser le RSA ; c) baisser les impôts en récession.
+  indice: Allocation, redistribution, stabilisation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>a) allocation ; b) redistribution ; c) stabilisation.</mark>
+- titre: La dette publique
+  difficulte: 3
+  type: application
+  enonce: |
+    Quelle différence entre déficit public et dette publique ?
+  indice: Flux et stock.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le déficit est l'écart annuel entre dépenses et recettes (un flux) ; la dette est le cumul des emprunts non remboursés (un stock).</mark>
+- titre: Les entreprises publiques
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi l'État peut-il détenir des entreprises dans certains secteurs ?
+  indice: Stratégie, service public.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour garantir un service public, contrôler des secteurs stratégiques (énergie, défense) ou soutenir une activité.</mark>

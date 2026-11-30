@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>La clause est nulle.</mark>
+- titre: Le lien de subordination
+  difficulte: 2
+  type: application
+  enonce: |
+    Quels sont les trois pouvoirs de l'employeur qui caractérisent le lien de subordination ?
+  indice: Ordres, contrôle, sanction.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Donner des ordres et des directives, contrôler leur exécution, sanctionner les manquements.</mark>
+- titre: CDD
+  difficulte: 3
+  type: application
+  enonce: |
+    Une entreprise embauche en CDD pour remplacer un salarié en congé maternité. Est-ce possible ? Et pour un poste permanent ?
+  indice: Le CDD ne doit pas pourvoir durablement un emploi permanent.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Oui pour le remplacement d'un salarié absent ; non pour un emploi permanent, sinon le CDD peut être requalifié en CDI.</mark>
+- titre: La période d'essai
+  difficulte: 2
+  type: application
+  enonce: |
+    À quoi sert la période d'essai ?
+  indice: Évaluer de part et d'autre.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle permet à l'employeur d'évaluer les compétences du salarié et au salarié de vérifier que le poste lui convient ; chacun peut rompre plus facilement pendant cette période.</mark>

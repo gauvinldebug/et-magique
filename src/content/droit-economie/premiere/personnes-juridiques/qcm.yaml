@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: La curatelle assiste.
   revoir: cours
+- question: Une société acquiert la personnalité morale…
+  choix:
+  - au premier client
+  - au premier bénéfice
+  - à son immatriculation au RCS
+  - à la signature des statuts
+  bonne: 2
+  explication: Registre du commerce et des sociétés.
+  revoir: cours
+- question: La personnalité juridique d'une personne physique commence…
+  choix:
+  - à 16 ans
+  - à la naissance, si l'enfant est né vivant et viable
+  - à la majorité
+  - au mariage
+  bonne: 1
+  explication: Elle prend fin au décès.
+  revoir: cours

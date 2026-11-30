@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Indice de développement humain.
   revoir: cours
+- question: La valeur ajoutée se calcule par…
+  choix:
+  - chiffre d'affaires − consommations intermédiaires
+  - chiffre d'affaires − salaires
+  - profit + impôts
+  - production × prix
+  bonne: 0
+  explication: Richesse créée.
+  revoir: cours
+- question: Le PIB ne mesure pas…
+  choix:
+  - la production marchande
+  - les services publics
+  - la production des entreprises
+  - le travail domestique
+  bonne: 3
+  explication: C'est une limite du PIB.
+  revoir: cours

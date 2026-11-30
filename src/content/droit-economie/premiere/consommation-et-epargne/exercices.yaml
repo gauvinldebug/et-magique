@@ -35,3 +35,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Non, il baisse d'environ 2 %.</mark>
+- titre: Taux d'épargne
+  difficulte: 2
+  type: application
+  enonce: |
+    Un ménage a un revenu disponible de 2 500 € et consomme 2 200 €. Calculer son épargne et son taux d'épargne.
+  indice: Épargne / revenu disponible.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Épargne : 300 € ; taux d''épargne : 300 / 2 500 = 12 %.</mark>'
+- titre: L'épargne de précaution
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi les ménages épargnent-ils davantage en période d'incertitude ?
+  indice: Peur de l'avenir.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Ils craignent le chômage ou une baisse de revenu : ils mettent de côté pour faire face aux imprévus (épargne de précaution).</mark>'

@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Une résiliation, pour l'avenir.</mark>
+- titre: Mise en demeure
+  difficulte: 2
+  type: application
+  enonce: |
+    Un artisan ne termine pas les travaux promis. Quelle première démarche le client doit-il faire avant de demander une sanction ?
+  indice: Un écrit formel.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une mise en demeure (souvent par lettre recommandée) de s'exécuter dans un délai.</mark>
+- titre: L'exception d'inexécution
+  difficulte: 3
+  type: application
+  enonce: |
+    Un locataire refuse de payer son loyer tant que le chauffage n'est pas réparé en plein hiver. Peut-il invoquer l'exception d'inexécution ?
+  indice: Elle doit être proportionnée et l'inexécution suffisamment grave.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Seulement si l''inexécution est suffisamment grave (logement inhabitable) ; sinon il risque d''être lui-même en faute. Prudence : passer par le juge ou la consignation.</mark>'
+- titre: Force majeure
+  difficulte: 3
+  type: application
+  enonce: |
+    Quelles conditions pour qu'un événement soit un cas de force majeure ?
+  indice: Trois caractères.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il échappe au contrôle du débiteur, il était imprévisible lors de la conclusion du contrat et ses effets sont irrésistibles.</mark>

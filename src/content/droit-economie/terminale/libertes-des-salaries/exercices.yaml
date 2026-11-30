@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Une sanction disciplinaire, voire un licenciement.</mark>
+- titre: Vidéosurveillance
+  difficulte: 2
+  type: application
+  enonce: |
+    Un employeur installe des caméras qui filment en permanence un salarié à son poste. Est-ce licite ?
+  indice: Justifié et proportionné.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non en principe : la surveillance permanente d''un salarié est disproportionnée ; elle doit être justifiée et les salariés informés.</mark>'
+- titre: Le droit de grève
+  difficulte: 3
+  type: application
+  enonce: |
+    Quelles conditions pour qu'un arrêt de travail soit une grève licite dans le secteur privé ?
+  indice: Collective, totale, revendications professionnelles.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une cessation collective et totale du travail, pour des revendications professionnelles connues de l'employeur.</mark>
+- titre: Liberté religieuse
+  difficulte: 3
+  type: application
+  enonce: |
+    Un employeur privé peut-il interdire le port de signes religieux ?
+  indice: Règlement intérieur et neutralité.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Seulement si une clause de neutralité du règlement intérieur le prévoit, justifiée par la nature des tâches et proportionnée (par exemple pour des salariés en contact avec la clientèle).</mark>

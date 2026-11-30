@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>La pauvreté absolue recule, la pauvreté relative ne change pas.</mark>
+- titre: Le seuil de pauvreté
+  difficulte: 2
+  type: application
+  enonce: |
+    Le revenu médian est de 2 000 € par mois. Calculer le seuil de pauvreté à 60 %.
+  indice: 60 % du revenu médian.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>1 200 € par mois.</mark>
+- titre: Éducation et pauvreté
+  difficulte: 3
+  type: bac
+  enonce: |
+    Pourquoi l'éducation est-elle un levier de lutte contre la pauvreté ?
+  indice: Capital humain.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elle accroît les compétences et la productivité, facilite l'accès à l'emploi et aux revenus, et améliore la santé et la participation à la société.</mark>
+- titre: Pauvreté absolue
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce que la pauvreté absolue ?
+  indice: Seuil fixe.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ne pas disposer du minimum pour satisfaire ses besoins essentiels (la Banque mondiale fixe un seuil d'extrême pauvreté en dollars par jour).</mark>

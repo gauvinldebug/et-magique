@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Concept popularisé par Gary Becker.
   revoir: cours
+- question: En France, le seuil de pauvreté est souvent fixé à…
+  choix:
+  - 60 % du revenu médian
+  - 50 % du revenu moyen
+  - le SMIC
+  - 1 000 € pour tous
+  bonne: 0
+  explication: C'est une pauvreté relative.
+  revoir: cours
+- question: L'éducation lutte contre la pauvreté car elle…
+  choix:
+  - supprime les impôts
+  - réduit les salaires
+  - remplace la protection sociale
+  - accroît le capital humain
+  bonne: 3
+  explication: Compétences et emploi.
+  revoir: cours

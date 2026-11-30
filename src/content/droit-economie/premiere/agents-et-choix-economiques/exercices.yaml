@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>21 chaises.</mark>
+- titre: Les agents économiques
+  difficulte: 1
+  type: application
+  enonce: |
+    Associer chaque agent à sa fonction principale : ménages, entreprises, administrations publiques, institutions financières.
+  indice: Consommer, produire, redistribuer, financer.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Ménages : consommer. Entreprises : produire des biens et services marchands. Administrations : produire des services non marchands et redistribuer. Institutions financières : financer l''économie.</mark>'
+- titre: Biens rivaux
+  difficulte: 2
+  type: application
+  enonce: |
+    Un bien est rival si sa consommation par l'un empêche celle de l'autre. Classer : une pomme, l'éclairage public, un film en streaming, une place de concert.
+  indice: Peut-on le consommer à plusieurs en même temps ?
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Rivaux : pomme, place de concert. Non rivaux : éclairage public, film en streaming.</mark>'
+- titre: La rationalité limitée
+  difficulte: 3
+  type: application
+  enonce: |
+    Un consommateur choisit toujours la même marque de café par habitude, sans comparer les prix. Est-il rationnel ?
+  indice: Information et temps limités.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Sa rationalité est limitée : comparer coûte du temps et de l''information ; l''habitude est un raccourci raisonnable mais pas toujours optimal.</mark>'

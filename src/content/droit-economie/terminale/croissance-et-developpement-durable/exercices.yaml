@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Le bonus-malus écologique : il oriente la consommation vers les véhicules moins polluants.</mark>'
+- titre: Croissance extensive ou intensive
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelle différence entre croissance extensive et croissance intensive ?
+  indice: Plus de facteurs ou meilleure efficacité.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Extensive : augmentation des quantités de facteurs (plus de travail, plus de capital). Intensive : hausse de la productivité.</mark>'
+- titre: Le développement durable
+  difficulte: 3
+  type: application
+  enonce: |
+    Citer les trois piliers du développement durable.
+  indice: Rapport Brundtland, 1987.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Économique, social, environnemental.</mark>
+- titre: Innovation
+  difficulte: 2
+  type: application
+  enonce: |
+    Classer : un nouveau smartphone, une nouvelle chaîne de production automatisée, un nouveau mode de vente en ligne.
+  indice: Produit, procédé, organisation.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Produit : smartphone. Procédé : chaîne automatisée. Organisation (ou commercialisation) : vente en ligne.</mark>'

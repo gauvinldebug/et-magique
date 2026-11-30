@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il vient d'un manque de demande.
   revoir: cours
+- question: La formation des chômeurs est une politique…
+  choix:
+  - active
+  - passive
+  - monétaire
+  - commerciale
+  bonne: 0
+  explication: Elle agit sur l'employabilité.
+  revoir: cours
+- question: Les allègements de cotisations sur les bas salaires visent…
+  choix:
+  - à augmenter les salaires nets
+  - à financer les retraites
+  - à baisser la TVA
+  - à réduire le coût du travail peu qualifié
+  bonne: 3
+  explication: Pour favoriser l'embauche.
+  revoir: cours

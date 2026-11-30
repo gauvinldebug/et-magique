@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Un achat de 450 € dépasse probablement la vie courante : les parents peuvent demander l''annulation.</mark>'
+- titre: La personne morale
+  difficulte: 2
+  type: application
+  enonce: |
+    À partir de quand une société acquiert-elle la personnalité juridique ?
+  indice: Une formalité.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>À son immatriculation au registre du commerce et des sociétés.</mark>
+- titre: Le domicile
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi le domicile est-il un élément d'identification important ?
+  indice: Où joindre la personne.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il fixe le lieu où la personne peut être jointe, notamment pour recevoir des actes, et détermine souvent le tribunal compétent.</mark>
+- titre: Majeur protégé
+  difficulte: 3
+  type: application
+  enonce: |
+    Quelle mesure de protection pour un majeur qui a besoin d'être conseillé et contrôlé dans les actes importants, sans être représenté ?
+  indice: 'Trois mesures : sauvegarde, curatelle, tutelle.'
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>La curatelle.</mark>

@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Oui, par l'assurance du véhicule.</mark>
+- titre: Accident du travail
+  difficulte: 2
+  type: application
+  enonce: |
+    Un salarié se blesse sur son lieu de travail. Doit-il prouver une faute de l'employeur pour être indemnisé ?
+  indice: Régime spécial.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Non : l''indemnisation des accidents du travail est automatique (forfaitaire) par la Sécurité sociale, sans preuve de faute.</mark>'
+- titre: Produit défectueux
+  difficulte: 3
+  type: application
+  enonce: |
+    Un téléphone explose et blesse son utilisateur. Qui est responsable ? Que doit prouver la victime ?
+  indice: Responsabilité du producteur.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le producteur ; la victime doit prouver le dommage, le défaut du produit et le lien de causalité, sans avoir à prouver une faute.</mark>
+- titre: Assurance obligatoire
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi l'assurance responsabilité civile automobile est-elle obligatoire ?
+  indice: Protéger les victimes.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour que les victimes d'accidents de la circulation soient toujours indemnisées, même si le conducteur responsable est insolvable.</mark>
