@@ -35,3 +35,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Une échographie Doppler : un flux qui repart vers l''oreillette signe la fuite.</mark>'
+- titre: Calculer une fréquence sur un ECG
+  difficulte: 2
+  type: application
+  enonce: |
+    Sur un ECG, deux ondes R sont séparées de 0,8 s. Calcule la fréquence cardiaque.
+  indice: 60 / durée.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 60 / 0,8 = 75 battements par minute.
+  - type: conc
+    titre: Réponse
+    texte: <mark>75 bpm.</mark>
+- titre: Le système sympathique
+  difficulte: 2
+  type: application
+  enonce: |
+    Quel effet a le système nerveux sympathique sur le cœur ?
+  indice: Stress, effort.
+  etapes:
+  - type: methode
+    titre: Effet
+    texte: Il augmente la fréquence et la force des contractions.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Accélération cardiaque, à l'inverse du parasympathique.</mark>

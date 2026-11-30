@@ -35,3 +35,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>L'O₂ diffuse de l'alvéole vers le sang, le CO₂ du sang vers l'alvéole.</mark>
+- titre: Inspiration
+  difficulte: 2
+  type: application
+  enonce: |
+    Décris le rôle du diaphragme lors de l'inspiration.
+  indice: Volume du thorax.
+  etapes:
+  - type: methode
+    titre: Mécanisme
+    texte: Le diaphragme se contracte et s'abaisse, le volume du thorax augmente, la pression baisse, l'air entre.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La contraction du diaphragme fait entrer l'air.</mark>
+- titre: L'alvéole
+  difficulte: 1
+  type: methode
+  enonce: |
+    Donne deux caractéristiques des alvéoles favorables aux échanges gazeux.
+  indice: Surface, épaisseur.
+  etapes:
+  - type: methode
+    titre: Caractéristiques
+    texte: Très grande surface totale, paroi très fine, riche réseau de capillaires.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Grande surface et faible épaisseur.</mark>

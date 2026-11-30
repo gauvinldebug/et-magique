@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: hém(o) sang + ptysie crachat.
   revoir: cours
+- question: 'Une dyspnée est :'
+  choix:
+  - une respiration lente normale
+  - une infection
+  - une difficulté à respirer
+  - une toux sanglante
+  bonne: 2
+  explication: 'Préfixe dys- : difficulté ; -pnée : respiration.'
+  revoir: cours

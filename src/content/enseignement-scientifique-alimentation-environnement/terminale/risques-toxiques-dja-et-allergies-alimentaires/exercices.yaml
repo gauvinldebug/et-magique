@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Nuance
     texte: '<mark>Naturel ne veut pas dire sans danger : la toxicité peut être intrinsèque.</mark>'
+- titre: Les 14 allergènes
+  difficulte: 2
+  type: application
+  enonce: |
+    Cite cinq allergènes à déclarer obligatoirement au client.
+  indice: Liste européenne.
+  etapes:
+  - type: methode
+    titre: Exemples
+    texte: Gluten, arachides, lait, œufs, fruits à coque, poissons, crustacés, soja, céleri, moutarde, sésame, sulfites, lupin, mollusques.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Toute présence doit être signalée par écrit.</mark>

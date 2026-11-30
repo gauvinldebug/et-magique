@@ -23,3 +23,42 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>a) gastrite ; b) appendicectomie ; c) gastroscopie.</mark>
+- titre: Termes de l'appareil digestif
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne le sens de : hépatite, colectomie, gastroscopie.
+  indice: 'Racines : hépat-, col-, gastr-.'
+  etapes:
+  - type: methode
+    titre: Sens
+    texte: 'Hépatite : inflammation du foie. Colectomie : ablation du côlon. Gastroscopie : examen visuel de l''estomac.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Racine + suffixe donnent le sens.</mark>
+- titre: Préfixes opposés
+  difficulte: 1
+  type: application
+  enonce: |
+    Donne le sens de hyper- et hypo-, avec un exemple chacun.
+  indice: Plus ou moins.
+  etapes:
+  - type: methode
+    titre: Sens
+    texte: 'Hyper- : excès (hypertension). Hypo- : insuffisance (hypoglycémie).'
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Hyper : au-dessus, hypo : en dessous.</mark>'
+- titre: Construire un terme
+  difficulte: 2
+  type: application
+  enonce: |
+    Construis le terme qui signifie « douleur des articulations ».
+  indice: arthr- et -algie.
+  etapes:
+  - type: methode
+    titre: Construction
+    texte: arthr- (articulation) + -algie (douleur).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Arthralgie.</mark>

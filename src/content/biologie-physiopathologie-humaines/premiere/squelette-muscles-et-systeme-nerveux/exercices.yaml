@@ -23,3 +23,42 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le sarcomère raccourcit de 0,6 µm par glissement de l'actine sur la myosine, sans raccourcissement des filaments.</mark>
+- titre: Le réflexe myotatique
+  difficulte: 2
+  type: application
+  enonce: |
+    Décris les étapes du réflexe rotulien.
+  indice: Arc réflexe.
+  etapes:
+  - type: methode
+    titre: Étapes
+    texte: Étirement du quadriceps, récepteur, neurone sensitif, moelle épinière, neurone moteur, contraction du quadriceps.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un arc réflexe court, sans passer par le cerveau.</mark>
+- titre: La synapse
+  difficulte: 2
+  type: application
+  enonce: |
+    Explique comment le message nerveux passe d'un neurone à un autre.
+  indice: Neurotransmetteur.
+  etapes:
+  - type: methode
+    titre: Mécanisme
+    texte: Le message électrique déclenche la libération d'un neurotransmetteur, qui se fixe sur des récepteurs du neurone suivant.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La transmission synaptique est chimique.</mark>
+- titre: Os long
+  difficulte: 1
+  type: application
+  enonce: |
+    Nomme les parties d'un os long comme le fémur.
+  indice: Extrémités et corps.
+  etapes:
+  - type: methode
+    titre: Parties
+    texte: Deux épiphyses (extrémités), une diaphyse (corps), la moelle dans la cavité médullaire.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Épiphyses, diaphyse, cavité médullaire.</mark>

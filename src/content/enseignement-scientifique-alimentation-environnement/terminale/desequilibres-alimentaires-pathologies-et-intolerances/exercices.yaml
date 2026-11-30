@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Ce n''est pas une allergie : on peut proposer des fromages affinés ou des produits sans lactose.</mark>'
+- titre: Le diabète de type 2
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne deux facteurs favorisant le diabète de type 2 et une mesure alimentaire.
+  indice: Mode de vie.
+  etapes:
+  - type: methode
+    titre: Facteurs
+    texte: Surpoids, sédentarité, hérédité.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Limiter les sucres rapides, privilégier fibres et féculents complets, bouger.</mark>

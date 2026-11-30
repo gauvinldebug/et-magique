@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Performance.
   revoir: cours
+- question: 'Le flux lumineux se mesure en :'
+  choix:
+  - lux
+  - watts
+  - kelvins
+  - lumens
+  bonne: 3
+  explication: Le lux mesure l'éclairement reçu par une surface.
+  revoir: cours

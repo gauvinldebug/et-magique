@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il faut une chaleur douce, pas un four chaud, pour faire pousser une pâte.</mark>
+- titre: La pâte qui lève
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi la pâte à pain gonfle-t-elle ?
+  indice: Quel gaz ?
+  etapes:
+  - type: methode
+    titre: Explication
+    texte: Les levures fermentent les sucres et produisent du dioxyde de carbone, retenu par le réseau de gluten.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le CO2 piégé fait gonfler la pâte.</mark>

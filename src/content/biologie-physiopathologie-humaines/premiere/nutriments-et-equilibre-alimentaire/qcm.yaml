@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Le fer sert à fabriquer l'hémoglobine.
   revoir: cours
+- question: 'Les acides aminés essentiels :'
+  choix:
+  - sont fabriqués par le foie
+  - sont des glucides
+  - n'existent pas
+  - doivent être apportés par l'alimentation
+  bonne: 3
+  explication: L'organisme ne sait pas les synthétiser.
+  revoir: cours
+- question: 'Une glycémie normale à jeun est d''environ :'
+  choix:
+  - 0,1 g/L
+  - 5 g/L
+  - 1 g/L
+  - 10 g/L
+  bonne: 2
+  explication: Entre 0,7 et 1,1 g/L environ.
+  revoir: cours

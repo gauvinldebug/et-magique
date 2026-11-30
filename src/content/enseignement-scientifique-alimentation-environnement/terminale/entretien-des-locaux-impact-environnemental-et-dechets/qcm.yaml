@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Choix des produits.
   revoir: cours
+- question: 'La méthanisation transforme les biodéchets en :'
+  choix:
+  - électricité directement
+  - biogaz
+  - plastique
+  - eau potable
+  bonne: 1
+  explication: Le biogaz produit chaleur ou électricité.
+  revoir: cours

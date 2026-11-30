@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Analyse.
   revoir: cours
+- question: 'Une TIAC doit être déclarée :'
+  choix:
+  - aux clients
+  - à personne
+  - à l'ARS ou à la DDPP
+  - au maire seulement
+  bonne: 2
+  explication: Déclaration obligatoire aux autorités sanitaires.
+  revoir: cours

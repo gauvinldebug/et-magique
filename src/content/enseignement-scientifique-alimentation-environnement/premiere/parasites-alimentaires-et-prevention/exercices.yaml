@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>La fraîcheur ne protège pas des parasites : il faut congeler avant de servir cru.</mark>'
+- titre: Le ténia
+  difficulte: 2
+  type: application
+  enonce: |
+    Comment se contamine-t-on par le ténia du bœuf et comment l'éviter ?
+  indice: Viande peu cuite.
+  etapes:
+  - type: methode
+    titre: Contamination
+    texte: En mangeant de la viande de bœuf crue ou peu cuite contenant des larves.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Bien cuire la viande ou la congeler, et respecter les contrôles vétérinaires.</mark>

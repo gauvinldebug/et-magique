@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>On n''associe jamais deux produits : on les utilise séparément, selon la fiche technique.</mark>'
+- titre: Le temps de contact
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi faut-il respecter le temps de contact d'un désinfectant ?
+  indice: Le produit agit-il immédiatement ?
+  etapes:
+  - type: methode
+    titre: Explication
+    texte: Le produit a besoin d'un temps minimal pour détruire les micro-organismes.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rincer trop tôt rend la désinfection inefficace.</mark>

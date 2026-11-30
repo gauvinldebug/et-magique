@@ -77,3 +77,16 @@ exercices:
   - type: conc
     titre: Nuance
     texte: <mark>Viande rouge et boudin apportent un fer mieux absorbé ; côté végétal, on associe légumineuses et vitamine C.</mark>
+- titre: Besoin en eau
+  difficulte: 2
+  type: application
+  enonce: |
+    Un adulte perd environ 2,5 L d'eau par jour. Les aliments en apportent 1 L. Combien doit-il boire ?
+  indice: Bilan entrées-sorties.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 2,5 - 1 = 1,5 L (en négligeant l'eau produite par l'organisme).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Environ 1,5 L de boissons par jour.</mark>

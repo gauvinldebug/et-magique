@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Nuance
     texte: <mark>Mieux vaut un sommeil suffisant et régulier que des rattrapages ponctuels.</mark>
+- titre: Travail de nuit
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi le travail de nuit en hôtellerie perturbe-t-il la santé ?
+  indice: Horloge biologique.
+  etapes:
+  - type: methode
+    titre: Explication
+    texte: 'Il décale l''activité par rapport à l''horloge interne réglée par la lumière : sommeil moins réparateur, repas déréglés.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il désynchronise les rythmes biologiques.</mark>

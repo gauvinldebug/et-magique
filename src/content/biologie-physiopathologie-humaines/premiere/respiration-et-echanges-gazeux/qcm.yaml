@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Environ 70 %.
   revoir: cours
+- question: 'Le dioxygène passe de l''alvéole au sang par :'
+  choix:
+  - phagocytose
+  - diffusion
+  - transport actif
+  - filtration
+  bonne: 1
+  explication: Il va du plus concentré au moins concentré.
+  revoir: cours

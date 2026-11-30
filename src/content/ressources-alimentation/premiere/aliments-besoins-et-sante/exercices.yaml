@@ -41,3 +41,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Inès a une allergie ; Léo une intolérance au lactose.</mark>
+- titre: Le petit déjeuner sauté
+  difficulte: 2
+  type: methode
+  enonce: |
+    Un élève ne prend pas de petit déjeuner et a un coup de fatigue à 11 h. Explique.
+  indice: Glycémie.
+  etapes:
+  - type: methode
+    titre: Explication
+    texte: Après le jeûne de la nuit, sans apport, la glycémie baisse en fin de matinée ; le cerveau manque de glucose.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une hypoglycémie relative explique la fatigue.</mark>
+- titre: Le sucre caché
+  difficulte: 1
+  type: piege
+  enonce: |
+    « Je ne mange pas de sucre, je bois seulement du jus de fruits. » Corrige.
+  indice: Lis l'étiquette.
+  etapes:
+  - type: methode
+    titre: Correction
+    texte: Un verre de jus de fruits contient environ 20 g de sucres, autant qu'un soda.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le jus apporte des sucres simples, même sans sucre ajouté.</mark>

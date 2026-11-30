@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Principes.
   revoir: cours
+- question: 'Le document unique d''évaluation des risques est :'
+  choix:
+  - réservé aux usines
+  - rédigé par le client
+  - obligatoire dans toute entreprise
+  - facultatif
+  bonne: 2
+  explication: L'employeur doit y recenser les risques.
+  revoir: cours

@@ -41,3 +41,29 @@ exercices:
   - type: conc
     titre: Leviers
     texte: <mark>Alterner les modes d'action et favoriser la lutte biologique (coccinelles, haies)</mark> pour réduire la pression de sélection.
+- titre: Échiquier de croisement
+  difficulte: 2
+  type: application
+  enonce: |
+    On croise deux plantes hétérozygotes Aa (A dominant). Quelles proportions de phénotypes en descendance ?
+  indice: Échiquier 2×2.
+  etapes:
+  - type: methode
+    titre: Échiquier
+    texte: AA, Aa, Aa, aa.
+  - type: conc
+    titre: Réponse
+    texte: <mark>3/4 de phénotype [A], 1/4 de phénotype [a].</mark>
+- titre: Les races locales
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi conserver des races animales locales peu productives ?
+  indice: Réservoir de gènes.
+  etapes:
+  - type: methode
+    titre: Arguments
+    texte: Elles portent des allèles de résistance ou d'adaptation utiles demain.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Elles préservent la diversité génétique.</mark>

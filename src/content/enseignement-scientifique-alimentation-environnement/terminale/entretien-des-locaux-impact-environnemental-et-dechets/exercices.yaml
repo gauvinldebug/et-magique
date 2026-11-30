@@ -71,3 +71,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Les huiles usagées sont stockées dans un bidon et remises à un collecteur spécialisé.</mark>
+- titre: Biodéchets
+  difficulte: 2
+  type: application
+  enonce: |
+    Que doit faire un restaurant de ses biodéchets depuis 2024 ?
+  indice: Tri à la source.
+  etapes:
+  - type: methode
+    titre: Règle
+    texte: Les trier à la source pour qu'ils soient valorisés (compost, méthanisation).
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ils ne vont plus à la poubelle ordinaire.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Ordre des étapes.
   revoir: cours
+- question: 'Le bionettoyage associe :'
+  choix:
+  - seulement le séchage
+  - la cuisson
+  - nettoyage et désinfection
+  - seulement le rinçage
+  bonne: 2
+  explication: 'But : réduire la contamination des surfaces.'
+  revoir: cours

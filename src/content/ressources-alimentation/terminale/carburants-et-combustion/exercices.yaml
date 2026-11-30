@@ -44,3 +44,32 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Environ 52 kg de CO2 par jour, soit 2,6 kg par litre de gazole.</mark>
+- titre: Combustion du méthane
+  difficulte: 2
+  type: application
+  enonce: |
+    Équilibre la combustion complète du méthane CH₄ dans le dioxygène.
+  indice: 'Produits : CO₂ et H₂O.'
+  etapes:
+  - type: methode
+    titre: Équation
+    texte: CH₄ + 2 O₂ → CO₂ + 2 H₂O.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un méthane pour deux dioxygènes.</mark>
+- titre: Biocarburant neutre ?
+  difficulte: 2
+  type: methode
+  enonce: |
+    Un biocarburant est-il neutre en CO₂ ? Nuance.
+  indice: Cycle du carbone et culture.
+  etapes:
+  - type: methode
+    titre: Argument
+    texte: Le CO₂ émis a été capté par la plante en poussant.
+  - type: methode
+    titre: Limite
+    texte: La culture, les engrais et le transport émettent aussi des gaz à effet de serre.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il réduit le bilan, sans être totalement neutre.</mark>

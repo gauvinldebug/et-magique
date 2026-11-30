@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: '-rragie : hémorragie.'
   revoir: cours
+- question: 'Le glucose absorbé rejoint d''abord :'
+  choix:
+  - la lymphe
+  - les poumons
+  - le rein
+  - la veine porte puis le foie
+  bonne: 3
+  explication: Le foie stocke une partie du glucose en glycogène.
+  revoir: cours

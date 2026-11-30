@@ -35,3 +35,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Chaque mesure réduit un facteur qui favorise la formation de la plaque d'athérome.</mark>
+- titre: L'athérosclérose
+  difficulte: 2
+  type: application
+  enonce: |
+    Explique comment se forme une plaque d'athérome et sa conséquence.
+  indice: Paroi de l'artère.
+  etapes:
+  - type: methode
+    titre: Formation
+    texte: Dépôt de cholestérol et de cellules dans la paroi des artères, qui s'épaissit.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>La lumière se rétrécit : risque d''angor, d''infarctus ou d''AVC.</mark>'
+- titre: Facteurs de risque
+  difficulte: 1
+  type: application
+  enonce: |
+    Cite quatre facteurs de risque cardiovasculaire modifiables.
+  indice: Mode de vie.
+  etapes:
+  - type: methode
+    titre: Facteurs
+    texte: Tabac, hypertension, excès de cholestérol, sédentarité, diabète, surpoids.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ils peuvent être réduits par le mode de vie et les traitements.</mark>

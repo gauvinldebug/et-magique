@@ -23,3 +23,42 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>a) abdominale ; b) pelvienne ; c) thoracique ; d) rachidienne.</mark>
+- titre: Les plans de coupe
+  difficulte: 2
+  type: application
+  enonce: |
+    Nomme le plan qui sépare l'avant de l'arrière du corps, et celui qui sépare le haut du bas.
+  indice: Frontal, transversal, sagittal.
+  etapes:
+  - type: methode
+    titre: Plans
+    texte: 'Avant/arrière : plan frontal. Haut/bas : plan transversal.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Frontal, puis transversal.</mark>
+- titre: Les quatre tissus
+  difficulte: 1
+  type: application
+  enonce: |
+    Cite les quatre grands types de tissus du corps humain.
+  indice: Épithélial…
+  etapes:
+  - type: methode
+    titre: Liste
+    texte: Épithélial, conjonctif, musculaire, nerveux.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Quatre tissus fondamentaux.</mark>
+- titre: Du plus petit au plus grand
+  difficulte: 1
+  type: methode
+  enonce: |
+    Classe : organe, cellule, appareil, tissu, organisme.
+  indice: Niveaux d'organisation.
+  etapes:
+  - type: methode
+    titre: Ordre
+    texte: Cellule, tissu, organe, appareil, organisme.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Cellule < tissu < organe < appareil < organisme.</mark>

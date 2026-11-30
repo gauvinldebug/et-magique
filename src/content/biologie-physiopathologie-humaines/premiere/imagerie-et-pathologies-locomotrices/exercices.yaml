@@ -23,3 +23,45 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Premier patient : lésion dorsale ou lombaire (paraplégie) ; second : lésion cervicale (tétraplégie).</mark>'
+- titre: Radio ou IRM ?
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour une fracture du poignet puis pour une déchirure du ligament du genou, quel examen choisir ?
+  indice: Os ou tissus mous ?
+  etapes:
+  - type: methode
+    titre: Fracture
+    texte: 'Radiographie : les rayons X montrent bien les os.'
+  - type: methode
+    titre: Ligament
+    texte: 'IRM : elle montre les tissus mous.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Radio pour l'os, IRM pour le ligament.</mark>
+- titre: L'arthrose
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce que l'arthrose et quel facteur l'aggrave ?
+  indice: Cartilage.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: Usure du cartilage articulaire, douleurs et raideur.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le surpoids et l'âge aggravent l'usure des articulations porteuses.</mark>
+- titre: Les rayons X
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi limite-t-on le nombre de radiographies ?
+  indice: Rayonnements ionisants.
+  etapes:
+  - type: methode
+    titre: Explication
+    texte: 'Les rayons X sont ionisants : ils peuvent abîmer l''ADN des cellules.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>On limite les doses, surtout chez l'enfant et la femme enceinte.</mark>

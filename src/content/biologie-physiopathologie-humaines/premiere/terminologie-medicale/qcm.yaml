@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Hémorragie, rectorragie.
   revoir: cours
+- question: 'Le suffixe -tomie signifie :'
+  choix:
+  - inflammation
+  - douleur
+  - incision
+  - ablation
+  bonne: 2
+  explication: -ectomie = ablation, -tomie = incision.
+  revoir: cours
+- question: 'Brady- signifie :'
+  choix:
+  - absent
+  - lent
+  - rapide
+  - difficile
+  bonne: 1
+  explication: 'Bradycardie : cœur lent.'
+  revoir: cours

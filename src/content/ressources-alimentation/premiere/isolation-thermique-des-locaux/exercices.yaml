@@ -41,3 +41,29 @@ exercices:
   - type: conc
     titre: Doubler l'isolant
     texte: 'La résistance double à peu près : <mark>220 W puis environ 110 W, et environ 2,6 kWh par jour</mark>.'
+- titre: Additionner des résistances
+  difficulte: 2
+  type: application
+  enonce: |
+    Un mur a une résistance de 0,5 m²·K/W et on ajoute un isolant de 2,5 m²·K/W. Quelle résistance totale ?
+  indice: Couches en série.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 0,5 + 2,5 = 3 m²·K/W.
+  - type: conc
+    titre: Réponse
+    texte: <mark>R totale = 3 m²·K/W.</mark>
+- titre: Le pont thermique
+  difficulte: 2
+  type: application
+  enonce: |
+    Qu'est-ce qu'un pont thermique ? Donne un exemple.
+  indice: Zone de fuite.
+  etapes:
+  - type: methode
+    titre: Définition
+    texte: Zone où l'isolation est interrompue, où la chaleur s'échappe plus facilement.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Par exemple la jonction entre un mur et une dalle, ou un cadre de fenêtre.</mark>

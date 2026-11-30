@@ -44,3 +44,29 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>La plante respire tout le temps ; elle ne fait la photosynthèse qu'à la lumière.</mark>
+- titre: Rendement écologique
+  difficulte: 2
+  type: application
+  enonce: |
+    Des vaches consomment 10 000 kg de matière végétale et produisent 1 000 kg de biomasse. Calcule le rendement.
+  indice: Produit / consommé.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 1 000 / 10 000 = 0,10.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Rendement de 10 %, le reste est perdu en respiration et excréments.</mark>
+- titre: Exportation de matière
+  difficulte: 2
+  type: methode
+  enonce: |
+    Pourquoi un champ cultivé doit-il recevoir des apports d'engrais ?
+  indice: Récolte.
+  etapes:
+  - type: methode
+    titre: Explication
+    texte: La récolte exporte la matière et les éléments minéraux qui ne retournent pas au sol.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il faut compenser les exportations pour garder la fertilité.</mark>

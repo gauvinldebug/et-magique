@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Fréquence.
   revoir: cours
+- question: 'Une ventilation mécanique contrôlée (VMC) sert à :'
+  choix:
+  - chauffer les plats
+  - éclairer la salle
+  - réduire le bruit
+  - renouveler l'air des locaux
+  bonne: 3
+  explication: Elle évacue l'air vicié et l'humidité.
+  revoir: cours

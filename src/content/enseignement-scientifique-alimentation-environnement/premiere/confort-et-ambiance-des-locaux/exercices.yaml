@@ -65,3 +65,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>On ne sent pas le monoxyde de carbone : il faut des appareils entretenus, une ventilation et un détecteur.</mark>'
+- titre: Le confort thermique en salle
+  difficulte: 2
+  type: application
+  enonce: |
+    Cite trois paramètres qui influencent le confort thermique d'un client.
+  indice: Air, murs, mouvement.
+  etapes:
+  - type: methode
+    titre: Paramètres
+    texte: Température de l'air, humidité, vitesse de l'air (courants d'air), température des parois.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Température, humidité et mouvement de l'air.</mark>

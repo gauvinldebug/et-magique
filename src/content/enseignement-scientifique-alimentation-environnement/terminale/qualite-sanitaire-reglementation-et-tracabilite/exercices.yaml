@@ -68,3 +68,16 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Il faut refuser le produit, le noter sur le bon de livraison et prévenir le fournisseur.</mark>
+- titre: Le rappel de produit
+  difficulte: 2
+  type: application
+  enonce: |
+    Un fournisseur rappelle un lot de steaks contaminés. Que permet la traçabilité au restaurant ?
+  indice: Numéro de lot.
+  etapes:
+  - type: methode
+    titre: Rôle
+    texte: Retrouver si le lot a été reçu, où il est stocké, s'il a été servi et à qui.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Retirer vite les produits concernés et informer si besoin.</mark>

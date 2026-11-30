@@ -23,3 +23,42 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>770 kcal, dont environ 35 % apportés par les lipides, dans les recommandations.</mark>
+- titre: Énergie d'une portion
+  difficulte: 2
+  type: application
+  enonce: |
+    Une portion contient 30 g de glucides, 10 g de lipides et 5 g de protéines. Calcule son énergie (glucides et protéines 4 kcal/g, lipides 9 kcal/g).
+  indice: Additionne.
+  etapes:
+  - type: calcul
+    titre: Calcul
+    texte: 30×4 + 10×9 + 5×4 = 120 + 90 + 20 = 230 kcal.
+  - type: conc
+    titre: Réponse
+    texte: <mark>230 kcal.</mark>
+- titre: Carence en vitamine D
+  difficulte: 2
+  type: application
+  enonce: |
+    Quelle maladie provoque une carence en vitamine D chez l'enfant ? Comment la prévenir ?
+  indice: Os.
+  etapes:
+  - type: methode
+    titre: Maladie
+    texte: 'Le rachitisme : défaut de minéralisation des os.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Exposition au soleil, aliments riches (poissons gras) et supplémentation chez le nourrisson.</mark>
+- titre: Rôles des nutriments
+  difficulte: 1
+  type: application
+  enonce: |
+    Classe selon leur rôle principal : glucides, protéines, calcium, lipides.
+  indice: Énergétique, bâtisseur, fonctionnel.
+  etapes:
+  - type: methode
+    titre: Classement
+    texte: 'Énergétiques : glucides, lipides. Bâtisseurs : protéines, calcium.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Deux nutriments surtout énergétiques, deux surtout plastiques.</mark>
