@@ -75,6 +75,16 @@ Le poète **Horace** (65-8 av. J.-C.), ami de Virgile et protégé d'Auguste, es
 
 Les deux écoles s'accordent pourtant sur l'essentiel : le bonheur dépend de notre manière de juger les choses, et la philosophie est une médecine de l'âme.
 
+## 5. Le temps et la mort chez Sénèque
+
+Sénèque revient sans cesse sur le **temps**. La première *Lettre à Lucilius* s'ouvre sur un conseil : *Vindica te tibi*, « revendique-toi pour toi-même » : reprends possession de ton temps. Il remarque que nous perdons notre vie en occupations inutiles et que nous ne possédons vraiment que le présent.
+
+Dans *De la brièveté de la vie*, il affirme que la vie n'est pas courte, mais que nous la rendons courte en la gaspillant : *Non accepimus brevem vitam, sed fecimus*, « nous n'avons pas reçu une vie brève, nous l'avons rendue telle ».
+
+Pour le stoïcien, la **mort** n'est pas un mal. Elle est naturelle et inévitable, et nous mourons un peu chaque jour : *Cotidie morimur*. Méditer sur elle libère de la peur. Sénèque met cette doctrine en pratique : condamné par Néron en 65, il se donne la mort avec calme, selon le récit de Tacite.
+
+On peut comparer cette pensée avec l'épicurisme d'Horace. Les deux écoles invitent à profiter du présent, mais pour des raisons différentes : l'épicurien cherche le plaisir paisible, l'absence de trouble ; le stoïcien cherche la vertu et l'accord avec la raison. Montaigne, au XVIe siècle, s'inspirera largement des deux.
+
 ## Exemple guidé
 
 Traduire et commenter : *Vindica te tibi.* (vindico, as, are : revendiquer, libérer)

@@ -38,3 +38,32 @@ exercices:
   - type: conc
     titre: Traduction
     texte: <mark>Il vint avec ses amis ; comme ses amis étaient venus, il se réjouit.</mark>
+- titre: But ou conséquence ?
+  difficulte: 3
+  type: piege
+  enonce: |
+    Traduis : *Tam celeriter cucurrit ut hostes eum non caperent.* (celeriter : vite)
+  indice: Tam annonce la conséquence.
+  etapes:
+  - type: methode
+    titre: Indice
+    texte: 'Tam dans la principale et ut non : conséquence.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il courut si vite que les ennemis ne le prirent pas.</mark>
+- titre: Subjonctif indépendant
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduis : *Gaudeamus !* et *Quid dicam ?*
+  indice: Ordre, délibération.
+  etapes:
+  - type: methode
+    titre: Gaudeamus
+    texte: '1re personne du pluriel, ordre : « Réjouissons-nous ! »'
+  - type: methode
+    titre: Quid dicam
+    texte: 'Délibération : « Que dois-je dire ? »'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Réjouissons-nous ! Que dois-je dire ?</mark>

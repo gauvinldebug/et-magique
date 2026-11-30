@@ -35,3 +35,29 @@ exercices:
   - type: conc
     titre: Traduction
     texte: <mark>Marcus dit qu'il (lui-même) est malade ; Marcus dit qu'il (un autre) est malade.</mark>
+- titre: Après iubeo
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduis : *Consul milites castra movere iussit.* (castra, orum : le camp ; moveo : déplacer)
+  indice: Iubeo + infinitive.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Iussit : parfait de iubeo. Milites : sujet de movere. Castra : COD.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le consul ordonna aux soldats de lever le camp.</mark>
+- titre: Expression impersonnelle
+  difficulte: 3
+  type: application
+  enonce: |
+    Traduis : *Necesse est cives leges servare.* (lex, legis : la loi ; servo : respecter)
+  indice: Necesse est + infinitive.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Cives : sujet à l''accusatif. Servare : infinitif. Leges : COD.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il est nécessaire que les citoyens respectent les lois.</mark>

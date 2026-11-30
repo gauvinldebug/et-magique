@@ -75,6 +75,20 @@ Or Auguste veut restaurer la morale et a fait voter des lois sur le mariage et c
 
 Cette poésie dit quelque chose de nouveau : l'individu, ses sentiments, sa souffrance comptent. Elle s'oppose au *mos maiorum* et au programme moral d'Auguste. Elle sera lue et imitée jusqu'à la Renaissance et au-delà : Ronsard, Louise Labé, Apollinaire doivent beaucoup aux élégiaques latins.
 
+## 5. Les procédés de la poésie amoureuse
+
+Pour commenter un poème latin, il faut repérer quelques procédés récurrents :
+
+- l'**apostrophe** : le poète s'adresse directement à l'aimée, à un ami ou à lui-même. Catulle se parle : *Miser Catulle, desinas ineptire*, « malheureux Catulle, cesse de faire le fou » ;
+- l'**antithèse** : *Odi et amo*, deux verbes opposés dans un même vers, traduisent le déchirement ;
+- l'**hyperbole** : les baisers innombrables de Catulle à Lesbia (*Da mi basia mille, deinde centum*) ;
+- la **mythologie** : l'aimée est comparée à une déesse ou à une héroïne, ce qui l'élève au-dessus du réel ;
+- l'**ordre des mots** : le latin peut séparer un adjectif de son nom pour encadrer un vers (on parle d'**hyperbate**), ou placer un mot fort à la fin.
+
+Les élégiaques reprennent aussi des **motifs** : le *paraclausithyron* (l'amant devant la porte fermée de l'aimée), le *servitium amoris* (l'amour comme esclavage), la *militia amoris* (l'amour comme service militaire, *militat omnis amans*, « tout amant est un soldat », dit Ovide).
+
+Ces motifs seront repris par les poètes de la Renaissance, de Ronsard à Louise Labé.
+
 ## Exemple guidé
 
 Traduire et commenter : *Odi et amo.* (odi, odisse : haïr ; amo : aimer)

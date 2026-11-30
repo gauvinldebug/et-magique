@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Neutre singulier.
   revoir: cours
+- question: '*Mater mea* signifie :'
+  choix:
+  - mes mères
+  - la mère de moi seul
+  - mère, viens
+  - ma mère
+  bonne: 3
+  explication: Le possessif s'accorde avec mater, féminin singulier.
+  revoir: cours

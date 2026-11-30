@@ -35,3 +35,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Horace invite à goûter le présent avec mesure, sans compter sur un avenir incertain.</mark>
+- titre: La vie brève
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduis et explique : *Non accepimus brevem vitam, sed fecimus.* (Sénèque)
+  indice: 'Accipio : recevoir.'
+  etapes:
+  - type: methode
+    titre: Traduction
+    texte: Nous n'avons pas reçu une vie brève, mais nous l'avons faite telle.
+  - type: methode
+    titre: Sens
+    texte: La brièveté de la vie vient de notre manière de la gaspiller, pas de la nature.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Nous sommes responsables de l'usage de notre temps.</mark>
+- titre: Stoïciens et épicuriens face au présent
+  difficulte: 3
+  type: application
+  enonce: |
+    En quoi Sénèque et Horace se rejoignent-ils et en quoi diffèrent-ils sur le présent ?
+  indice: Vertu, plaisir.
+  etapes:
+  - type: methode
+    titre: Point commun
+    texte: Tous deux invitent à vivre le présent au lieu de dépendre de l'avenir.
+  - type: methode
+    titre: Différence
+    texte: Pour Horace (épicurien), le présent est le lieu d'un plaisir paisible ; pour Sénèque (stoïcien), celui de la vertu.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Même conseil, fondements différents.</mark>

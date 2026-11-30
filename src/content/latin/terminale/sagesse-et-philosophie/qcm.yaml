@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Conjuration de Pison.
   revoir: cours
+- question: '*Vindica te tibi* invite à :'
+  choix:
+  - voyager
+  - reprendre possession de son temps
+  - se venger de ses ennemis
+  - obéir à l'empereur
+  bonne: 1
+  explication: Premier conseil de la Lettre 1 à Lucilius.
+  revoir: cours

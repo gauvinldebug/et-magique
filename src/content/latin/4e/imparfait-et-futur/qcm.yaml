@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Imparfait de la 4e.
   revoir: cours
+- question: '*Poterant* signifie :'
+  choix:
+  - ils peuvent
+  - ils ont pu
+  - ils pouvaient
+  - ils pourront
+  bonne: 2
+  explication: 'Pot- + eram : imparfait de possum.'
+  revoir: cours

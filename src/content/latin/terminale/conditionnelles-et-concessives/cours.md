@@ -85,6 +85,24 @@ Dans la principale, on trouve souvent **tamen**, « cependant », qui confirme l
 3. Regarder le **temps** du subjonctif : présent (potentiel), imparfait (irréel du présent), plus-que-parfait (irréel du passé).
 4. Choisir en français le temps correspondant : présent ou futur, conditionnel présent, conditionnel passé.
 
+## 5. Les comparatives et le subjonctif d'hypothèse
+
+Les **subordonnées comparatives** utilisent souvent les mêmes mots que les conditionnelles :
+
+- *ut*, *sicut* + indicatif : « comme ». *Ut sementem feceris, ita metes* : « comme tu auras semé, tu récolteras » ;
+- *tam... quam* : « aussi... que » ; *idem... qui* : « le même que » ;
+- *quasi*, *tamquam*, *velut si* + **subjonctif** : « comme si ». *Loquitur quasi rex sit* : « il parle comme s'il était roi ».
+
+Le *quasi* est une comparaison **imaginaire** : elle combine comparaison et hypothèse, d'où le subjonctif. Le temps suit la concordance : subjonctif présent ou parfait après un temps principal, imparfait ou plus-que-parfait après un temps secondaire.
+
+On trouve aussi des **conditionnelles sans *si*** :
+
+- le participe : *Hoc faciens, peccabis*, « si tu fais cela, tu commettras une faute » ;
+- l'ablatif absolu : *Deo volente*, « si Dieu le veut » ;
+- deux propositions juxtaposées : *Roges, negabo*, « demande-le-moi, je dirai non » (= « si tu me le demandes »).
+
+Dans ces cas, c'est le sens qui révèle l'hypothèse. Il faut donc toujours se demander si une phrase pose une condition, même sans conjonction.
+
 ## Exemple guidé
 
 Traduire : *Si Hannibal post Cannas Romam petivisset, urbem fortasse cepisset.* (Cannae, arum : Cannes ; peto, petivi : marcher sur ; fortasse : peut-être)

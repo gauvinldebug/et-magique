@@ -87,6 +87,24 @@ On traduit souvent par une tournure active : « il faut détruire Carthage », �
 3. Avec *esse* et un datif : obligation.
 4. Avec *ad* ou *causa* : but.
 
+## 5. Le supin
+
+Le **supin** est une forme verbale rare mais fréquente dans quelques tournures. Il se forme sur le radical du participe parfait (la dernière forme de l'énoncé : *amatum*, *captum*, *dictum*).
+
+Il n'a que deux formes :
+
+- le supin en **-um**, après un verbe de **mouvement**, exprime le **but** : *Venerunt pacem petitum*, « ils sont venus demander la paix ». *Cubitum ire* : « aller se coucher » ;
+- le supin en **-u**, après certains adjectifs, exprime le **point de vue** : *mirabile dictu*, « étonnant à dire » ; *facile factu*, « facile à faire » ; *horribile visu*, « horrible à voir ».
+
+Le latin dispose donc de quatre moyens pour exprimer le but :
+
+1. *ut* + subjonctif : *venit ut pacem peteret* ;
+2. *ad* + gérondif ou adjectif verbal : *venit ad pacem petendam* ;
+3. génitif + *causa* : *venit pacis petendae causa* ;
+4. supin en -um : *venit pacem petitum*.
+
+Ils se traduisent tous par « pour » + infinitif ou « afin de ». Les reconnaître tous les quatre évite de chercher un sens compliqué là où il n'y a qu'un but.
+
 ## Exemple guidé
 
 Traduire : *Galli legatos miserunt pacis petendae causa ; quibus Caesar dixit : « Nihil vobis timendum est. »*

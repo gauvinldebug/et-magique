@@ -77,6 +77,27 @@ Les noms parisyllabiques, comme *civis, civis* (le citoyen) ou *navis, navis* (l
 
 **-es** peut être un nominatif, un vocatif ou un accusatif pluriel. **-is** est un génitif singulier, mais aussi un datif ou un ablatif pluriel de la 1re ou de la 2e déclinaison : *regis* et *rosis* ne sont pas du tout le même cas. **-e** peut être un ablatif singulier de la 3e, ou un vocatif de la 2e (*domine*). Il faut donc toujours savoir à quelle déclinaison appartient le mot avant de l'analyser.
 
+## 5. Les adjectifs de la 2e classe
+
+Beaucoup d'adjectifs se déclinent sur la 3e déclinaison. On les appelle adjectifs de la **2e classe**. Ils suivent le modèle des parisyllabiques, avec quelques particularités : ablatif singulier en **-i**, génitif pluriel en **-ium**, neutre pluriel en **-ia**.
+
+Il en existe trois types, selon le nombre de formes au nominatif :
+
+- **une forme** pour les trois genres : *felix, felicis* (heureux), *prudens, prudentis* (prudent) ;
+- **deux formes** : *fortis* (masculin et féminin), *forte* (neutre) ;
+- **trois formes** : *acer* (masculin), *acris* (féminin), *acre* (neutre), « vif ».
+
+| | Masc./Fém. | Neutre |
+|---|---|---|
+| Nom. sg | fortis | forte |
+| Acc. sg | fortem | forte |
+| Gén. sg | fortis | fortis |
+| Abl. sg | forti | forti |
+| Nom. pl | fortes | fortia |
+| Gén. pl | fortium | fortium |
+
+Un adjectif de la 2e classe peut accompagner un nom d'une autre déclinaison. *Puella fortis*, *dominus fortis*, *templum forte* : l'accord se fait en genre, nombre et cas, pas en terminaison. C'est une source fréquente d'erreurs.
+
 ## Exemple guidé
 
 Traduire : *Milites regis urbem defendunt.* (urbs, urbis, f. : la ville ; defendo, is, ere : défendre)

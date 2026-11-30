@@ -35,3 +35,32 @@ exercices:
   - type: conc
     titre: Traduction
     texte: <mark>Les ambassadeurs dirent que César les aiderait (eux, les ambassadeurs).</mark>
+- titre: Transformer un ordre
+  difficulte: 3
+  type: methode
+  enonce: |
+    Mets au discours indirect, après *Dux imperavit* : *« Milites, pontem rescindite ! »* (rescindo : couper)
+  indice: Ordre → subjonctif.
+  etapes:
+  - type: methode
+    titre: Transformation
+    texte: Le vocatif disparaît ; l'impératif devient un subjonctif imparfait (concordance après imperavit).
+  - type: methode
+    titre: Forme
+    texte: Dux militibus imperavit ut pontem rescinderent.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le chef ordonna aux soldats de couper le pont.</mark>
+- titre: Question rapportée
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduis : *Legati quaesiverunt cur Caesar in Galliam venisset.* (quaero : demander)
+  indice: 'Venisset : subjonctif plus-que-parfait.'
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Cur introduit une interrogative indirecte. Venisset : antériorité.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Les ambassadeurs demandèrent pourquoi César était venu en Gaule.</mark>

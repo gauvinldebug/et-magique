@@ -73,6 +73,22 @@ La 2e et la 3e conjugaison ont toutes deux un infinitif en *-ere*. On les distin
 
 Le présent latin se traduit en général par un présent français. *Puer legit* : « l'enfant lit » ou « l'enfant est en train de lire ». Quand le sujet est un nom, le verbe se met à la 3e personne : *Nautae navigant*, « les marins naviguent ».
 
+## 5. L'infinitif et l'impératif
+
+L'**infinitif présent** sert à identifier la conjugaison d'un verbe, et il est fréquent dans les textes :
+
+- 1re conjugaison : *amare* ; 2e : *monere* (e long) ; 3e : *legere* (e bref) ; 4e : *audire* ; 3e mixte : *capere*.
+- *Esse* : « être ». *Posse* (« pouvoir »), formé sur *esse* : *possum, potes, potest, possumus, potestis, possunt*.
+
+L'infinitif s'emploie après des verbes comme *volo* (« je veux »), *possum* (« je peux ») ou *debeo* (« je dois ») : *Legere possum*, « je peux lire ».
+
+L'**impératif présent** donne un ordre. Il se forme sur le radical :
+
+- singulier : *ama !* (aime), *mone !*, *lege !*, *audi !*
+- pluriel : *amate !*, *monete !*, *legite !*, *audite !*
+
+Quatre verbes ont un impératif singulier court à retenir : *dic* (dis), *duc* (conduis), *fac* (fais), *fer* (porte). La défense se dit avec *noli* ou *nolite* + infinitif : *Noli flere !*, « ne pleure pas ! ».
+
 ## Exemple guidé
 
 Traduire : *In templo deos laudamus.* (laudo, as, are : louer ; deus, i : le dieu)

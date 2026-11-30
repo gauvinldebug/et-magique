@@ -35,3 +35,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Athenas it.</mark>
+- titre: Où, d'où, vers où ?
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduis : *Ex Graecia Romam navigavit et Romae diu vixit.* (navigo : naviguer ; diu : longtemps)
+  indice: Romam, Romae.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Ex Graecia : provenance. Romam : direction sans préposition. Romae : locatif.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il navigua de Grèce à Rome et vécut longtemps à Rome.</mark>
+- titre: Domus et rus
+  difficulte: 2
+  type: piege
+  enonce: |
+    Traduis : *Domum redit, sed frater ruri manet.* (redeo : revenir ; maneo : rester)
+  indice: 'Domum : mouvement ; ruri : locatif.'
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Domum sans préposition : mouvement vers la maison. Ruri : sans mouvement, à la campagne.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il revient à la maison, mais son frère reste à la campagne.</mark>

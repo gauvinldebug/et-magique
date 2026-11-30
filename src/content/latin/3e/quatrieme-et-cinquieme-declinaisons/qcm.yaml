@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: 'Domum : avec mouvement vers.'
   revoir: cours
+- question: '*Spes* appartient à la :'
+  choix:
+  - 3e déclinaison
+  - 1re déclinaison
+  - 5e déclinaison
+  - 4e déclinaison
+  bonne: 2
+  explication: 'Spes, spei : l''espoir.'
+  revoir: cours

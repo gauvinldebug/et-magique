@@ -35,3 +35,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>« La ville ayant été prise, les ennemis s'enfuirent. »</mark>
+- titre: Choisir la nuance
+  difficulte: 3
+  type: methode
+  enonce: |
+    Traduis de deux façons : *Hostibus victis, Romani in castra redierunt.* (castra, orum : le camp ; redeo : revenir)
+  indice: 'Participe parfait : antériorité.'
+  etapes:
+  - type: methode
+    titre: Temps
+    texte: Après que les ennemis eurent été vaincus, les Romains revinrent au camp.
+  - type: methode
+    titre: Groupe nominal
+    texte: Après la victoire sur les ennemis, les Romains revinrent au camp.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Deux traductions correctes : la seconde est plus fluide.</mark>'
+- titre: Concession
+  difficulte: 3
+  type: application
+  enonce: |
+    Traduis : *Patre vetante, filius tamen profectus est.* (veto : interdire ; proficiscor, parfait profectus sum : partir)
+  indice: Tamen signale une opposition.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Patre vetante : ablatif absolu, participe présent. Tamen indique une concession.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Bien que son père le lui interdise, le fils partit pourtant.</mark>

@@ -35,3 +35,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>César observe, mais il écrit aussi pour justifier sa guerre et sa gloire. Son regard n'est pas neutre.</mark>
+- titre: Un désert appelé paix
+  difficulte: 3
+  type: application
+  enonce: |
+    Traduis et commente : *Ubi solitudinem faciunt, pacem appellant.* (Tacite, Agricola)
+  indice: Qui parle ?
+  etapes:
+  - type: methode
+    titre: Traduction
+    texte: Là où ils font un désert, ils l'appellent paix.
+  - type: methode
+    titre: Commentaire
+    texte: 'Tacite prête ces mots à un chef ennemi : la « paix romaine » est vue comme une destruction. Un historien romain donne ainsi la parole aux vaincus.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une critique de la conquête, placée dans la bouche d'un adversaire.</mark>
+- titre: Changer de ciel
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduis et explique : *Animum debes mutare, non caelum.* (Sénèque)
+  indice: 'Animus : l''âme ; caelum : le ciel, le climat.'
+  etapes:
+  - type: methode
+    titre: Traduction
+    texte: Tu dois changer d'âme, non de ciel.
+  - type: methode
+    titre: Sens
+    texte: Voyager ne sert à rien si l'on emporte ses défauts avec soi.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le vrai changement est intérieur.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Amamini.
   revoir: cours
+- question: '*Sequimur* signifie :'
+  choix:
+  - nous suivons
+  - nous sommes suivis
+  - nous suivions
+  - suivons !
+  bonne: 0
+  explication: 'Sequor est un déponent : forme passive, sens actif.'
+  revoir: cours

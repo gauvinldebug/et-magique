@@ -75,6 +75,27 @@ Ces temps marquent l'**antériorité** : une action achevée avant une autre, pa
 
 *Romani pugnabant* : « les Romains combattaient » (le combat dure, on ne dit pas s'il est fini). *Romani pugnaverunt* : « les Romains combattirent » (le combat est terminé). Dans un récit, l'imparfait pose le décor et le parfait fait avancer l'action.
 
+## 5. Lire un énoncé de dictionnaire
+
+Pour trouver le parfait d'un verbe, il faut lire son **énoncé complet** dans le dictionnaire. Il donne cinq formes :
+
+*capio, is, ere, cepi, captum* : prendre.
+
+- *capio* : 1re personne du singulier du présent ;
+- *is* : terminaison de la 2e personne (*capis*) ;
+- *ere* : terminaison de l'infinitif (*capere*), qui donne la conjugaison ;
+- *cepi* : 1re personne du parfait, qui donne le **radical du parfait** (*cep-*) ;
+- *captum* : supin, qui donne le radical du participe passé (*capt-*).
+
+Les radicaux du parfait se forment de plusieurs façons :
+
+- par un suffixe *-v-* ou *-u-* : *amo → amavi*, *moneo → monui* ;
+- par un *-s-* : *scribo → scripsi*, *dico → dixi* (*-cs-* s'écrit *-x-*) ;
+- par un allongement ou un changement de voyelle : *venio → veni*, *capio → cepi*, *facio → feci* ;
+- par un redoublement : *do → dedi*, *curro → cucurri*.
+
+Certains verbes changent complètement : *fero, fers, ferre, tuli, latum* (porter). Il faut les apprendre par cœur. C'est pourquoi on apprend toujours un verbe avec son énoncé entier.
+
 ## Exemple guidé
 
 Traduire : *Hostes venerunt ; milites oppidum reliquerant.* (venio, is, ire, veni : venir ; relinquo, is, ere, reliqui : abandonner ; oppidum, i : la ville fortifiée)

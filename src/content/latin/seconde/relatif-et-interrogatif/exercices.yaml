@@ -35,3 +35,29 @@ exercices:
   - type: conc
     titre: Traduction
     texte: <mark>« Penses-tu par hasard que César a été vaincu ? » (on attend non)</mark>
+- titre: Relatif sans antécédent
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduis : *Quod facere potes, hodie fac.* (hodie : aujourd'hui)
+  indice: 'Quod : « ce que ».'
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Quod sans antécédent : « ce que ». Fac : impératif de facio.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ce que tu peux faire, fais-le aujourd'hui.</mark>
+- titre: Relative de but
+  difficulte: 3
+  type: piege
+  enonce: |
+    Traduis : *Caesar exploratores misit qui iter cognoscerent.* (explorator : l'éclaireur ; iter : la route ; cognosco : reconnaître)
+  indice: Relative au subjonctif.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Cognoscerent : subjonctif imparfait. La relative exprime le but de l''envoi.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>César envoya des éclaireurs pour reconnaître la route.</mark>

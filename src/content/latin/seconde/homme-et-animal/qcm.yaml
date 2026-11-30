@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Mosaïque de Pompéi.
   revoir: cours
+- question: 'Les *venationes* sont :'
+  choix:
+  - des fables
+  - des chasses d'animaux dans l'amphithéâtre
+  - des courses de chars
+  - des sacrifices privés
+  bonne: 1
+  explication: Elles ont lieu le matin, avant les gladiateurs.
+  revoir: cours

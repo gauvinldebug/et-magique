@@ -35,3 +35,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>Ovide évoque un poème et une erreur. Le poème est sans doute l'Art d'aimer, mais l'erreur reste mystérieuse.</mark>
+- titre: Mille baisers
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduis et nomme le procédé : *Da mi basia mille, deinde centum.* (Catulle ; basium : le baiser ; deinde : ensuite)
+  indice: Nombres exagérés.
+  etapes:
+  - type: methode
+    titre: Traduction
+    texte: Donne-moi mille baisers, puis cent.
+  - type: methode
+    titre: Procédé
+    texte: 'Hyperbole : l''accumulation des nombres dit l''intensité du désir.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Une hyperbole de l'amour comblé.</mark>
+- titre: Militia amoris
+  difficulte: 3
+  type: application
+  enonce: |
+    Explique la formule d'Ovide *Militat omnis amans*.
+  indice: Amour et guerre.
+  etapes:
+  - type: methode
+    titre: Traduction
+    texte: Tout amant est un soldat.
+  - type: methode
+    titre: Sens
+    texte: 'L''amour exige les qualités du soldat : veilles, endurance, ruses, sièges devant la porte de l''aimée. Ovide détourne avec humour les valeurs militaires romaines.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'amour est présenté comme une campagne militaire.</mark>

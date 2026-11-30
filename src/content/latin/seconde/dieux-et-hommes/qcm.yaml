@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Divination.
   revoir: cours
+- question: 'Les vestales sont chargées :'
+  choix:
+  - d'observer les oiseaux
+  - de diriger les armées
+  - de voter les lois
+  - d'entretenir le feu sacré de Vesta
+  bonne: 3
+  explication: Six prêtresses, au service de Vesta pendant trente ans.
+  revoir: cours

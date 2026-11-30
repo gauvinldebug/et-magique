@@ -75,6 +75,24 @@ La traduction mot à mot (« la ville ayant été prise ») est lourde. On préf
 
 Le participe parfait indique une action **antérieure**, le participe présent une action **simultanée**.
 
+## 5. Traduire un participe : les choix possibles
+
+Un participe apposé ou un ablatif absolu peut se traduire de plusieurs façons. Le sens de la phrase décide de la nuance :
+
+- **participe français** : *Urbe capta*, « la ville ayant été prise » (correct mais lourd) ;
+- **subordonnée de temps** : « quand la ville eut été prise », « après la prise de la ville » ;
+- **subordonnée de cause** : « parce que la ville avait été prise » ;
+- **subordonnée de concession** : « bien que la ville ait été prise » ;
+- **groupe nominal** : « après la prise de la ville ».
+
+Le **temps du participe** indique le rapport avec le verbe principal :
+
+- participe **présent** : simultanéité. *Caesare dormiente*, « pendant que César dormait » ;
+- participe **parfait** : antériorité. *Urbe capta*, « une fois la ville prise » ;
+- participe **futur** : postériorité ou intention. *Moriturus*, « sur le point de mourir ».
+
+Une bonne traduction choisit le lien logique le plus naturel. Les mots *tamen* (pourtant) ou *ideo* (c'est pourquoi) dans la principale aident à repérer une concession ou une cause.
+
 ## Exemple guidé
 
 Traduire : *Hostibus victis, Romani in castra redierunt.* (hostis, is : l'ennemi ; vinco, is, ere, vici, victum ; castra, orum : le camp ; redeo : revenir)

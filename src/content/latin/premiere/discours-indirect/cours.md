@@ -77,6 +77,19 @@ Les pronoms de la 2e personne deviennent souvent *ille* ou *is*. Ainsi, *se* et 
 3. **Remettre les personnes** : *se* devient « il, lui » (celui qui parle).
 4. **Choisir** : soit garder le discours indirect en français (« il dit que… »), soit le rétablir au discours direct entre guillemets quand le texte est long.
 
+## 5. Les ordres et les questions au discours indirect
+
+Au discours indirect, chaque type de phrase se transforme différemment :
+
+- une **affirmation** devient une proposition **infinitive** : *« Romani vincent »* → *dixit Romanos victuros esse* ;
+- un **ordre** devient une proposition au **subjonctif**, parfois introduite par *ut* (ou *ne* pour une défense). *« Venite ! »* → *imperavit ut venirent* ou simplement *venirent* ;
+- une **question réelle** devient une **interrogative indirecte** au subjonctif : *« Cur fugitis ? »* → *quaesivit cur fugerent* ;
+- une **question rhétorique** (qui n'attend pas de réponse) se met souvent à l'**infinitive**, puisqu'elle équivaut à une affirmation.
+
+Le **temps du subjonctif** suit la concordance : après un verbe introducteur au passé, on emploie le subjonctif imparfait (simultanéité) ou plus-que-parfait (antériorité).
+
+Chez César et Tite-Live, les discours des chefs sont souvent rapportés ainsi, sur plusieurs phrases. Le verbe introducteur n'est donné qu'une fois, au début : tout ce qui suit dépend de lui. En traduisant, on peut rétablir le discours direct pour plus de vie, ou garder le style indirect avec « il déclara que... il ajouta que... ».
+
 ## Exemple guidé
 
 Traduire : *Ariovistus respondit se prius in Galliam venisse quam populum Romanum ; quid sibi vellet ?* (prius… quam : avant que ; volo, velle : vouloir)

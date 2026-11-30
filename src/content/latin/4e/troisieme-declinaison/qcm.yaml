@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Neutre pluriel en -a.
   revoir: cours
+- question: 'Le neutre pluriel de *fortis* est :'
+  choix:
+  - forta
+  - fortium
+  - fortia
+  - fortes
+  bonne: 2
+  explication: Les adjectifs de la 2e classe font leur neutre pluriel en -ia.
+  revoir: cours

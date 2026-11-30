@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Double question.
   revoir: cours
+- question: 'Au discours indirect, un ordre se met :'
+  choix:
+  - à l'indicatif
+  - au subjonctif
+  - à l'infinitif
+  - à l'impératif
+  bonne: 1
+  explication: Avec ou sans ut, ne pour la défense.
+  revoir: cours

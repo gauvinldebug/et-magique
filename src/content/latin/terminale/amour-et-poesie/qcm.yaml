@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Thème élégiaque.
   revoir: cours
+- question: '*Miser Catulle, desinas ineptire* est :'
+  choix:
+  - une description de Lesbia
+  - une apostrophe du poète à lui-même
+  - une prière à Vénus
+  - un discours au Sénat
+  bonne: 1
+  explication: Catulle se parle à lui-même.
+  revoir: cours

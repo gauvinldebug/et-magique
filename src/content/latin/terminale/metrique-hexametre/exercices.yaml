@@ -35,3 +35,32 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Après élision, il reste 15 syllabes, qui se répartissent en six pieds : dactyle, spondée, dactyle, spondée, dactyle, spondée.</mark>'
+- titre: Dactyles et galop
+  difficulte: 3
+  type: application
+  enonce: |
+    Le vers *quadrupedante putrem sonitu quatit ungula campum* commence par quatre dactyles. Quel effet Virgile cherche-t-il ?
+  indice: Rythme rapide, sons.
+  etapes:
+  - type: methode
+    titre: Rythme
+    texte: La succession de dactyles donne un rythme rapide et sautillant, comme un galop.
+  - type: methode
+    titre: Sons
+    texte: Les occlusives qu, t, p imitent le bruit des sabots.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le vers fait entendre le galop : c''est une harmonie imitative.</mark>'
+- titre: Spondées et lenteur
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi un poète choisit-il des spondées pour décrire l'effort d'un héros portant un fardeau ?
+  indice: Deux longues.
+  etapes:
+  - type: methode
+    titre: Explication
+    texte: Les spondées, faits de longues, ralentissent le vers et rendent sensible la lourdeur de l'effort.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le rythme lent imite la peine.</mark>

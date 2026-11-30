@@ -74,6 +74,23 @@ En tête de phrase, après un point, le relatif renvoie à ce qui précède. On 
   - **nonne** : on attend « oui ». *Nonne venis ?* Ne viens-tu pas ?
   - **num** : on attend « non ». *Num venis ?* Est-ce que par hasard tu viens ?
 
+## 5. Le relatif sans antécédent et les nuances au subjonctif
+
+Le relatif peut s'employer **sans antécédent exprimé**. Il faut alors en ajouter un en français :
+
+- *Qui bene amat, bene castigat* : « celui qui aime bien châtie bien » ;
+- *Quae dixit vera sunt* : « ce qu'il a dit est vrai » (*quae* : neutre pluriel, « les choses que »).
+
+On trouve souvent un antécédent placé après la relative, sous la forme d'un démonstratif : *Qui mentitur, is non creditur*, « celui qui ment, on ne le croit pas ».
+
+La relative peut aussi être au **subjonctif**. Elle prend alors une nuance circonstancielle :
+
+- **but** : *Legatos misit qui pacem peterent*, « il envoya des ambassadeurs pour demander la paix » ;
+- **conséquence** : *Nemo est tam fortis qui non timeat*, « personne n'est assez courageux pour ne pas avoir peur » ;
+- **cause** : *O fortunate adulescens, qui tuae virtutis Homerum praeconem inveneris !*, « heureux jeune homme, toi qui as trouvé en Homère le héraut de ta valeur ».
+
+Quand une relative est au subjonctif, on se demande donc toujours quel lien logique elle exprime.
+
 ## Exemple guidé
 
 Traduire : *Milites quos Caesar miserat urbem ceperunt.*

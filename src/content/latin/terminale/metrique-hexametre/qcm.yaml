@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Poésie amoureuse.
   revoir: cours
+- question: 'La coupe penthémimère se place :'
+  choix:
+  - à la fin du vers
+  - après le premier pied
+  - au milieu du sixième pied
+  - après la première syllabe du troisième pied
+  bonne: 3
+  explication: C'est la coupe principale de l'hexamètre.
+  revoir: cours

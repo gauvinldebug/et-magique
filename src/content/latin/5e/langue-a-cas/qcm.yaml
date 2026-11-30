@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Français, italien, espagnol, portugais, roumain.
   revoir: cours
+- question: 'Le mot français « eau » vient du latin :'
+  choix:
+  - aqua
+  - unda
+  - mare
+  - flumen
+  bonne: 0
+  explication: Aqua a donné « eau » par l'usage populaire et « aquatique » par la voie savante.
+  revoir: cours

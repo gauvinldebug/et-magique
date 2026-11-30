@@ -65,6 +65,18 @@ Vers 112 ap. J.-C., **Pline le Jeune**, gouverneur de Bithynie, en Asie Mineure,
 
 Ces textes montrent trois attitudes : l'explication par la nature (Lucrèce), l'examen critique qui garde les rites pour la cité (Cicéron), et la méfiance d'un administrateur face à une croyance qui refuse le culte civique (Pline). Le mot *superstitio* change de cible selon celui qui l'emploie.
 
+## 5. La science antique : entre observation et spéculation
+
+Les Romains héritent de la science grecque et la diffusent en latin. Leurs savants mêlent observation, raisonnement et tradition.
+
+**Pline l'Ancien** (23-79) rassemble dans son *Histoire naturelle* tout le savoir de son temps : astronomie, géographie, zoologie, botanique, médecine, minéraux. Il cite des centaines d'auteurs. Son œuvre mélange des observations exactes et des légendes (peuples sans tête, animaux fabuleux). Sa curiosité lui coûte la vie : il meurt en voulant observer de près l'éruption du Vésuve.
+
+**Sénèque**, dans ses *Questions naturelles*, cherche des explications rationnelles aux séismes, aux comètes ou à la crue du Nil. Il affirme que la science progresse : « un jour viendra où ce qui est caché aujourd'hui sera mis en lumière ».
+
+**Vitruve**, architecte, et **Celse**, auteur d'un traité de médecine, rédigent des ouvrages techniques qui seront lus jusqu'à la Renaissance.
+
+Ces textes posent une question encore actuelle : comment distinguer un savoir fondé d'une croyance ? L'épicurien Lucrèce répond par l'observation des phénomènes ; les stoïciens par la raison ; d'autres s'en remettent à la tradition ou aux présages. Le doute méthodique, que Cicéron pratique dans le *De divinatione*, est l'une des premières réponses critiques.
+
 ## Exemple guidé
 
 Traduire et commenter : *Tantum religio potuit suadere malorum.* (tantum : tant ; possum, potui : pouvoir ; suadeo, ere : conseiller ; malum, i : le mal, le crime)

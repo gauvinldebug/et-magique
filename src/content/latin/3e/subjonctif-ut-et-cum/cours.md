@@ -82,6 +82,22 @@ Avec le **même sujet**, on traduit par « pour » + infinitif : « nous travail
 
 *Cum* préposition, suivi de l'ablatif, signifie « avec » : *cum amicis*. Il ne faut pas le confondre avec la conjonction.
 
+## 5. Ut + indicatif et les autres emplois du subjonctif
+
+*Ut* change de sens selon le mode du verbe :
+
+- *ut* + **indicatif** : « comme » ou « lorsque ». *Ut dixi* : « comme je l'ai dit » ;
+- *ut* + **subjonctif** : but (« pour que »), conséquence (« si bien que »), ou complétive après un verbe de volonté (« que »).
+
+Pour distinguer le but et la conséquence, on cherche un mot annonciateur dans la principale : *tam* (tellement), *tantus* (si grand), *ita*, *sic* (ainsi), *adeo* (à tel point). S'il est présent, c'est une **conséquence**. *Tam fortis erat ut omnes eum timerent* : « il était si courageux que tous le craignaient ». La négation diffère aussi : but négatif = *ne* ; conséquence négative = *ut non*.
+
+Le subjonctif s'emploie aussi seul, dans une principale :
+
+- pour un **ordre** ou un souhait : *Eamus !*, « allons ! » ; *Vivat rex !*, « vive le roi ! » ;
+- pour une **délibération** : *Quid faciam ?*, « que dois-je faire ? ».
+
+Ces subjonctifs indépendants sont fréquents dans les discours et les dialogues.
+
 ## Exemple guidé
 
 Traduire : *Cum hostes appropinquarent, consul milites misit ut urbem defenderent.* (appropinquo, as, are : approcher ; mitto, is, ere, misi : envoyer)

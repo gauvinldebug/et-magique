@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Sans quam.
   revoir: cours
+- question: '*Melius* peut signifier :'
+  choix:
+  - mieux ou meilleur (neutre)
+  - très bien
+  - le meilleur
+  - mal
+  bonne: 0
+  explication: Comparatif de bonus (neutre) et de bene.
+  revoir: cours

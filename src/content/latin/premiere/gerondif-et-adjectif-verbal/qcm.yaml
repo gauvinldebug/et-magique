@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Pour prendre la ville.
   revoir: cours
+- question: '*Cubitum eo* signifie :'
+  choix:
+  - je vais me coucher
+  - je suis couché
+  - je me couche après
+  - je coucherai
+  bonne: 0
+  explication: Supin en -um après un verbe de mouvement.
+  revoir: cours

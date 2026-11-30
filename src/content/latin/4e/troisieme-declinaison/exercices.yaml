@@ -41,3 +41,35 @@ exercices:
   - type: conc
     titre: Traduction
     texte: <mark>Le consul donne des lois aux citoyens.</mark>
+- titre: Accorder fortis
+  difficulte: 2
+  type: application
+  enonce: |
+    Accorde *fortis* avec : *puellam*, *templa*, *militibus*.
+  indice: Genre, nombre, cas.
+  etapes:
+  - type: methode
+    titre: Puellam
+    texte: 'Accusatif féminin singulier : fortem.'
+  - type: methode
+    titre: Templa
+    texte: 'Neutre pluriel : fortia.'
+  - type: methode
+    titre: Militibus
+    texte: 'Datif ou ablatif pluriel : fortibus.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Puellam fortem, templa fortia, militibus fortibus.</mark>
+- titre: Le roi heureux
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduis : *Rex felix omnibus civibus dona dedit.* (omnis, e : tout ; donum, i : le cadeau)
+  indice: Felix s'accorde avec rex.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Rex felix : sujet. Omnibus civibus : datif pluriel. Dona : COD neutre pluriel.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le roi heureux donna des cadeaux à tous les citoyens.</mark>

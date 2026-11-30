@@ -35,3 +35,29 @@ exercices:
   - type: conc
     titre: Traduction
     texte: <mark>L'enfant est loué ; la jeune fille a été louée.</mark>
+- titre: Reconnaître un déponent
+  difficulte: 2
+  type: piege
+  enonce: |
+    Traduis : *Caesar milites hortatus est et profectus est.*
+  indice: Hortor et proficiscor sont déponents.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Hortatus est, profectus est : formes passives mais sens actif.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>César exhorta les soldats et partit.</mark>
+- titre: Participe actif
+  difficulte: 3
+  type: application
+  enonce: |
+    Traduis : *Haec locutus, consul discessit.* (discedo : s'en aller)
+  indice: 'Locutus : ayant parlé.'
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Locutus : participe parfait de loquor, sens actif. Haec : COD, « ces choses ».'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Après avoir dit ces mots, le consul s'en alla.</mark>

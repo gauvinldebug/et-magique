@@ -82,6 +82,24 @@ Le verbe *esse* fait *ero, eris, erit, erimus, eritis, erunt*.
 
 De même, *amabis* (tu aimeras) n'a rien à voir avec un datif pluriel en *-is* : le contexte et la nature du mot évitent l'erreur.
 
+## 5. Imparfait et futur d'esse et de possum
+
+*Esse* n'utilise pas le signe -ba- :
+
+- imparfait : *eram, eras, erat, eramus, eratis, erant* (j'étais...) ;
+- futur : *ero, eris, erit, erimus, eritis, erunt* (je serai...).
+
+*Possum* se forme sur *esse*, avec *pot-* devant une voyelle et *pos-* devant un s :
+
+- imparfait : *poteram, poteras, poterat...* (je pouvais) ;
+- futur : *potero, poteris, poterit...* (je pourrai).
+
+Les verbes composés d'*esse* suivent le même modèle : *absum* (être absent) donne *aberam*, *abero* ; *adsum* (être présent) donne *aderam*, *adero*.
+
+**Le sens de l'imparfait latin.** Comme en français, il décrit une action en cours ou habituelle dans le passé : *Romani saepe pugnabant*, « les Romains combattaient souvent ». Dans un récit, il sert au décor, tandis que le parfait raconte les actions principales.
+
+**Le sens du futur.** Il exprime une action à venir. En latin, il est plus strict qu'en français : après « si » ou « quand » portant sur l'avenir, le latin met le futur là où le français utilise un présent. *Si venies, gaudebo* : « si tu viens, je me réjouirai ».
+
 ## Exemple guidé
 
 Traduire : *Olim agricolae in agris laborabant ; mox nautae in mari navigabunt.* (olim : autrefois ; mox : bientôt ; navigo, as, are : naviguer)

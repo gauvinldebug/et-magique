@@ -35,3 +35,29 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>« Ne désespère pas ! » : c''est une défense.</mark>'
+- titre: Cum aux multiples sens
+  difficulte: 3
+  type: piege
+  enonce: |
+    Traduis : *Cum Romae esset, tamen de patria cogitabat.* (cogito de : penser à)
+  indice: Tamen indique la concession.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Cum + subjonctif imparfait. Tamen dans la principale : sens concessif.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Bien qu'il fût à Rome, il pensait pourtant à sa patrie.</mark>
+- titre: Quod + subjonctif
+  difficulte: 3
+  type: application
+  enonce: |
+    Traduis : *Socrates accusatus est quod iuventutem corrumperet.* (iuventus : la jeunesse ; corrumpo : corrompre)
+  indice: Cause présentée comme celle des accusateurs.
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Corrumperet : subjonctif. La cause est l''avis des accusateurs, pas un fait.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Socrate fut accusé sous prétexte qu'il corrompait la jeunesse.</mark>

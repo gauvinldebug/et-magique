@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Accusatif de durée.
   revoir: cours
+- question: '*Athenis* (Athenae, arum) dans *Athenis vivit* exprime :'
+  choix:
+  - le lieu d'où l'on vient
+  - le moyen
+  - le lieu où l'on est
+  - le lieu où l'on va
+  bonne: 2
+  explication: 'Pour un pluriel, le locatif a la forme de l''ablatif : « il vit à Athènes ».'
+  revoir: cours

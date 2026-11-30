@@ -41,3 +41,35 @@ exercices:
   - type: conc
     titre: Correction
     texte: <mark>« Auguste écrivit le récit de ses actions (ses exploits). »</mark>
+- titre: Traduire res
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduis sans employer le mot « chose » : *res gestae Augusti* ; *rebus adversis* ; *res novae*.
+  indice: Cherche le mot précis.
+  etapes:
+  - type: methode
+    titre: Res gestae Augusti
+    texte: Les exploits d'Auguste.
+  - type: methode
+    titre: Rebus adversis
+    texte: Dans le malheur.
+  - type: methode
+    titre: Res novae
+    texte: La révolution.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Res change de sens selon son contexte.</mark>
+- titre: Exercitus et acies
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduis : *Exercitus in acie stetit et impetum hostium sustinuit.* (sto, steti : se tenir ; sustineo : soutenir)
+  indice: 'Acie : ablatif ; impetum : accusatif de la 4e.'
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Exercitus : sujet. In acie : ablatif de lieu. Impetum : COD. Hostium : génitif pluriel.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>L'armée se tint en ligne de bataille et soutint l'attaque des ennemis.</mark>

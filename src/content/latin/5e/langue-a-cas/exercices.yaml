@@ -35,3 +35,41 @@ exercices:
   - type: conc
     titre: Correction
     texte: '<mark>Agricola est au nominatif, puellam à l''accusatif : « Le paysan voit la jeune fille ».</mark>'
+- titre: Mot populaire, mot savant
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour chaque mot latin, trouve un mot français populaire et un mot savant : *oculus* (œil), *mater* (mère), *digitus* (doigt).
+  indice: Le mot savant ressemble beaucoup au latin.
+  etapes:
+  - type: methode
+    titre: Oculus
+    texte: 'Populaire : œil. Savant : oculaire, oculiste.'
+  - type: methode
+    titre: Mater
+    texte: 'Populaire : mère. Savant : maternel, maternité.'
+  - type: methode
+    titre: Digitus
+    texte: 'Populaire : doigt. Savant : digital.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Chaque racine a donné un mot transformé par l'usage et un mot repris tel quel par les savants.</mark>
+- titre: Expressions latines
+  difficulte: 1
+  type: application
+  enonce: |
+    Explique le sens de : *alibi*, *curriculum vitae*, *et cetera*.
+  indice: Traduis mot à mot.
+  etapes:
+  - type: methode
+    titre: Alibi
+    texte: '« Ailleurs » : la preuve qu''on était ailleurs au moment des faits.'
+  - type: methode
+    titre: Curriculum vitae
+    texte: '« Le parcours de la vie » : le CV.'
+  - type: methode
+    titre: Et cetera
+    texte: « Et les autres choses ».
+  - type: conc
+    titre: Réponse
+    texte: <mark>Trois expressions latines encore utilisées telles quelles.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: 'In + accusatif : mouvement.'
   revoir: cours
+- question: 'Dans *Do rosam puellae*, *puellae* est au :'
+  choix:
+  - nominatif
+  - accusatif
+  - ablatif
+  - datif
+  bonne: 3
+  explication: 'On donne une rose à la jeune fille : complément d''attribution.'
+  revoir: cours

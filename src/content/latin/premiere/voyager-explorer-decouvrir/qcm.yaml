@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Enclitique.
   revoir: cours
+- question: '*Gallia est omnis divisa in partes tres* ouvre :'
+  choix:
+  - la Germanie de Tacite
+  - les Lettres de Pline
+  - la Guerre des Gaules de César
+  - l'Énéide de Virgile
+  bonne: 2
+  explication: La Gaule divisée en trois parties.
+  revoir: cours

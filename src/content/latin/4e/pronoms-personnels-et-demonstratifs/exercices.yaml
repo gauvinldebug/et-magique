@@ -35,3 +35,32 @@ exercices:
   - type: conc
     titre: Traduction
     texte: <mark>Ce livre-ci est bon, celui-là est mauvais.</mark>
+- titre: Ipse ou se ?
+  difficulte: 2
+  type: piege
+  enonce: |
+    Traduis : *Caesar ipse milites laudavit.* et *Caesar se laudavit.*
+  indice: Ipse insiste, se est réfléchi.
+  etapes:
+  - type: methode
+    titre: Phrase 1
+    texte: 'Ipse s''accorde avec Caesar : « César en personne loua les soldats ».'
+  - type: methode
+    titre: Phrase 2
+    texte: 'Se est COD et renvoie au sujet : « César se loua lui-même ».'
+  - type: conc
+    titre: Réponse
+    texte: <mark>Ipse met en relief ; se est complément et renvoie au sujet.</mark>
+- titre: Idem
+  difficulte: 2
+  type: application
+  enonce: |
+    Traduis : *Eodem anno eadem verba dixit.* (annus, i : l'année ; verbum, i : la parole)
+  indice: 'Eodem anno : ablatif de temps.'
+  etapes:
+  - type: methode
+    titre: Analyse
+    texte: 'Eodem anno : ablatif, « la même année ». Eadem verba : accusatif neutre pluriel.'
+  - type: conc
+    titre: Réponse
+    texte: <mark>La même année, il prononça les mêmes paroles.</mark>

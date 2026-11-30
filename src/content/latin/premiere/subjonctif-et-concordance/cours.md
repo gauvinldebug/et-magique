@@ -78,6 +78,18 @@ Dans une proposition de but, l'action est toujours envisagée après : on trouve
 
 On ne traduit pas le subjonctif latin par un subjonctif français à chaque fois. Le français utilise souvent l'**indicatif** (« ce que tu fais »), l'**infinitif** (« pour voir ») ou le **conditionnel**. Ce qui compte, c'est le rapport de temps : simultanéité ou antériorité, par rapport au verbe principal.
 
+## 5. Les subordonnées circonstancielles au subjonctif
+
+Beaucoup de subordonnées latines demandent le subjonctif, et donc la concordance des temps :
+
+- **but** : *ut, ne* + subjonctif ; *quo* + subjonctif quand la phrase contient un comparatif (*quo facilius*, « pour que plus facilement ») ;
+- **conséquence** : *ut, ut non* + subjonctif ;
+- **cause** : *cum* + subjonctif (« comme, puisque ») ; *quod, quia* + subjonctif quand la cause est présentée comme l'avis de quelqu'un d'autre ;
+- **concession** : *cum* + subjonctif (« bien que »), *quamvis* + subjonctif ;
+- **temps** : *cum* + subjonctif imparfait ou plus-que-parfait dans un récit (*cum historicum*) ; *dum, priusquam, antequam* + subjonctif quand l'action est envisagée ou attendue.
+
+Le cas de *quod* est fin. *Laudat Africanum quod Carthaginem delevit* : il le loue parce qu'il a détruit Carthage (fait présenté comme réel). *Laudat Africanum quod Carthaginem deleverit* : il le loue parce que, selon lui, il a détruit Carthage (cause présentée comme la pensée du sujet). Le subjonctif signale un point de vue, ce que le français rend par « parce que, disait-il » ou « sous prétexte que ».
+
 ## Exemple guidé
 
 Traduire : *Nuntius rogavit cur milites urbem reliquissent.* (cur : pourquoi ; relinquo, reliqui : abandonner)
