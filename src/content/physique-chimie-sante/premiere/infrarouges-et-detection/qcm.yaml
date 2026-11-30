@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Température absolue.
   revoir: cours
+- question: Plus un corps est chaud, plus la longueur d'onde de son maximum d'émission est…
+  choix:
+  - nulle
+  - courte
+  - longue
+  - constante
+  bonne: 1
+  explication: Loi de Wien.
+  revoir: cours
+- question: Les infrarouges sont…
+  choix:
+  - invisibles à l'œil humain
+  - visibles en rouge vif
+  - des ondes sonores
+  - des rayons X
+  bonne: 0
+  explication: Au-delà du rouge.
+  revoir: cours

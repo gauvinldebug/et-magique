@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: On compare l'écart à u.
   revoir: cours
+- question: Répéter des mesures permet de réduire…
+  choix:
+  - l'erreur systématique
+  - la valeur vraie
+  - la précision de l'instrument
+  - l'incertitude due au hasard
+  bonne: 3
+  explication: La moyenne est plus fiable.
+  revoir: cours
+- question: Une verrerie jaugée est…
+  choix:
+  - imprécise
+  - utilisée pour chauffer
+  - très précise pour un volume donné
+  - graduée tous les millilitres
+  bonne: 2
+  explication: Fiole ou pipette jaugée.
+  revoir: cours

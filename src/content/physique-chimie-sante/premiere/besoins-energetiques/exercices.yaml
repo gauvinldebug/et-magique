@@ -35,3 +35,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Conduction, convection, rayonnement.</mark>
+- titre: Dépense d'une activité
+  difficulte: 2
+  type: application
+  enonce: |
+    Une marche rapide consomme 300 kJ toutes les 10 minutes. Quelle énergie pour 45 minutes ? Convertis en kcal (1 kcal = 4,18 kJ).
+  indice: Proportionnalité.
+  etapes:
+  - type: calcul
+    titre: Énergie
+    texte: 300 × 4,5 = 1 350 kJ.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1 350 kJ, soit environ 323 kcal.</mark>
+- titre: Métabolisme de base
+  difficulte: 2
+  type: bac
+  enonce: |
+    Pourquoi une personne au repos complet dépense-t-elle quand même de l'énergie ?
+  indice: Fonctions vitales.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le métabolisme de base assure les fonctions vitales : respiration, battements du cœur, maintien de la température, activité du cerveau.</mark>'

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Il modifie la taille de la pupille.
   revoir: cours
+- question: Un rayon parallèle à l'axe optique ressort d'une lentille convergente…
+  choix:
+  - parallèle à l'axe
+  - en passant par le foyer image
+  - sans être dévié
+  - en passant par le centre optique
+  bonne: 1
+  explication: Construction des images.
+  revoir: cours
+- question: Dans l'œil, le cristallin joue le rôle…
+  choix:
+  - d'une lentille convergente
+  - d'un écran
+  - d'un diaphragme
+  - d'un miroir
+  bonne: 0
+  explication: La rétine est l'écran.
+  revoir: cours

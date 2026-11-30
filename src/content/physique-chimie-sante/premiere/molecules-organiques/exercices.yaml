@@ -35,3 +35,23 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Butan-1-ol et propan-2-ol.</mark>
+- titre: Formule semi-développée
+  difficulte: 2
+  type: application
+  enonce: |
+    Écris la formule semi-développée de l'éthanol et entoure son groupe caractéristique.
+  indice: Deux carbones.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>CH₃–CH₂–OH ; groupe hydroxyle –OH (famille des alcools).</mark>
+- titre: Famille chimique
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne la famille de : CH₃–COOH, CH₃–CHO, CH₃–CO–CH₃, CH₃–CH₂–NH₂.
+  indice: Groupes caractéristiques.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Acide carboxylique, aldéhyde, cétone, amine.</mark>

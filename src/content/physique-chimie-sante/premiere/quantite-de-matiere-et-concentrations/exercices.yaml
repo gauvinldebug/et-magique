@@ -35,3 +35,26 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>M = 60 g/mol.</mark>
+- titre: Perfusion de glucose
+  difficulte: 2
+  type: application
+  enonce: |
+    Une poche de 500 mL de glucose à 5 % contient 5 g de glucose pour 100 mL. Quelle masse de glucose reçoit le patient ?
+  indice: Proportionnalité.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>25 g de glucose.</mark>
+- titre: Concentration molaire
+  difficulte: 2
+  type: application
+  enonce: |
+    On dissout 5,85 g de chlorure de sodium (M = 58,5 g/mol) dans 1,0 L d'eau. Calcule la concentration molaire.
+  indice: n = m / M.
+  etapes:
+  - type: calcul
+    titre: Quantité
+    texte: n = 5,85 / 58,5 = 0,100 mol.
+  - type: conc
+    titre: Réponse
+    texte: <mark>C = 0,100 mol/L.</mark>

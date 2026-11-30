@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Presbyacousie : perte des aigus liée à l''âge, compensable par une prothèse réglée sur ces fréquences.</mark>'
+- titre: Distance et niveau sonore
+  difficulte: 2
+  type: application
+  enonce: |
+    Doubler la distance à une source diminue le niveau sonore d'environ 6 dB. À 1 m d'une enceinte, on mesure 100 dB. Estime le niveau à 4 m.
+  indice: Deux doublements.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>100 − 12 = 88 dB.</mark>
+- titre: Prévention
+  difficulte: 3
+  type: bac
+  enonce: |
+    Un concert diffuse 105 dB. Propose trois gestes pour protéger son audition.
+  indice: Distance, durée, protection.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>S'éloigner des enceintes, faire des pauses au calme, porter des bouchons d'oreille.</mark>
+- titre: Période et fréquence
+  difficulte: 1
+  type: application
+  enonce: |
+    Un son a une période de 2,5 ms. Calcule sa fréquence et dis s'il est audible.
+  indice: f = 1 / T.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>f = 400 Hz : audible (entre 20 Hz et 20 kHz).</mark>'

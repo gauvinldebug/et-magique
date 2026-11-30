@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: Elle cède des électrons.
   revoir: cours
+- question: Les protéines sont formées…
+  choix:
+  - de bases azotées seules
+  - d'acides aminés
+  - de glucose
+  - de glycérol
+  bonne: 1
+  explication: Liaisons peptidiques.
+  revoir: cours
+- question: Le test au Soudan III met en évidence…
+  choix:
+  - les lipides
+  - l'amidon
+  - les protéines
+  - le glucose
+  bonne: 0
+  explication: Coloration rouge orangé.
+  revoir: cours

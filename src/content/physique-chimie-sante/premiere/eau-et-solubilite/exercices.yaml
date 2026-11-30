@@ -23,3 +23,33 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Le glucose est hydrophile, l''huile hydrophobe : seule la première interagit avec l''eau polaire.</mark>'
+- titre: Polarité
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi l'huile ne se mélange-t-elle pas à l'eau ?
+  indice: Polaire ou apolaire.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>L''eau est polaire et forme des liaisons hydrogène ; les molécules d''huile, apolaires, ne peuvent pas s''y lier : les deux liquides restent séparés.</mark>'
+- titre: Action d'un savon
+  difficulte: 3
+  type: bac
+  enonce: |
+    Explique comment un savon élimine une tache de graisse.
+  indice: Molécule amphiphile.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les molécules de savon ont une tête hydrophile et une queue hydrophobe : les queues s''accrochent à la graisse, les têtes restent dans l''eau, et la graisse est emprisonnée dans des micelles emportées au rinçage.</mark>'
+- titre: Solubilité
+  difficulte: 2
+  type: application
+  enonce: |
+    La solubilité du sel est de 360 g/L à 20 °C. Peut-on dissoudre 100 g de sel dans 250 mL d'eau ?
+  indice: Calculer le maximum.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Maximum : 360 × 0,25 = 90 g. Non, 10 g resteront au fond.</mark>'

@@ -26,3 +26,21 @@ questions:
   bonne: 0
   explication: La hauteur modifie la pression.
   revoir: cours
+- question: Une tension artérielle notée 12/8 correspond à…
+  choix:
+  - 120 et 80 kPa
+  - 120 et 80 mmHg
+  - 12 et 8 bars
+  - 12 et 8 Pa
+  bonne: 1
+  explication: Systolique / diastolique en cmHg.
+  revoir: cours
+- question: Le débit volumique s'exprime en…
+  choix:
+  - m³/s
+  - m/s
+  - Pa
+  - kg
+  bonne: 0
+  explication: Volume par unité de temps.
+  revoir: cours
