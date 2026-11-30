@@ -51,3 +51,16 @@ exercices:
   - type: conc
     titre: Solution
     texte: <mark>$\ell = 9$ cm et longueur 18 cm.</mark>
+- titre: Le forfait
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Une salle de sport propose : formule A, 8 € la séance ; formule B, 60 € d'abonnement puis 3 € la séance. À partir de combien de séances la formule B est-elle strictement moins chère ?
+  indice: Écris l'inéquation $60 + 3x < 8x$.
+  etapes:
+  - type: calcul
+    titre: Inéquation
+    texte: $60 + 3x < 8x$ donne $60 < 5x$, soit $x > 12$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>À partir de 13 séances, la formule B est moins chère.</mark> À 12 séances, les deux coûtent 96 €.

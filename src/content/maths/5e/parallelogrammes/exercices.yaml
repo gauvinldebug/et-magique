@@ -54,3 +54,16 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>C'est un carré.</mark>
+- titre: Les diagonales
+  difficulte: 3
+  type: methode
+  enonce: |
+    ABCD est un parallélogramme de centre O. On sait que $AC = 10$ cm et $BD = 6$ cm. Calculer OA et OB. Si de plus $AC = BD$, quelle serait la nature de ABCD ?
+  indice: Les diagonales d'un parallélogramme se coupent en leur milieu.
+  etapes:
+  - type: calcul
+    titre: Moitiés
+    texte: $OA = 5$ cm et $OB = 3$ cm.
+  - type: conc
+    titre: Réponse
+    texte: <mark>OA = 5 cm, OB = 3 cm ; avec des diagonales de même longueur, ce serait un rectangle.</mark>

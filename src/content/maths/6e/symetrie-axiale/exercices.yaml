@@ -62,3 +62,16 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>$M'$ est 2 carreaux au-dessus de $P$</mark>. Le segment $[MM']$ coupe bien l'axe à angle droit, en son milieu.
+  - titre: Le point sur l'axe
+    difficulte: 3
+    type: methode
+    enonce: |
+      M est le symétrique de A par rapport à la droite (d), et A est à 3 cm de (d). Quelle est la distance AM ? Que se passe-t-il si A est sur (d) ?
+    indice: (d) est la médiatrice de [AM].
+    etapes:
+    - type: calcul
+      titre: Distance
+      texte: 'M est aussi à 3 cm de (d), de l''autre côté : $AM = 6$ cm.'
+    - type: conc
+      titre: Réponse
+      texte: <mark>AM = 6 cm ; si A est sur (d), il est son propre symétrique.</mark>

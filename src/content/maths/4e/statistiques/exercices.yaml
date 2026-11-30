@@ -57,3 +57,19 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: '<mark>La médiane décrit mieux un salaire habituel : la moyenne est tirée vers le haut par le salaire de 12 000 €.</mark>'
+- titre: La note manquante
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Léo a eu 11, 14 et 9 à trois contrôles de même coefficient. Quelle note doit-il avoir au quatrième pour obtenir 12 de moyenne ?
+  indice: La somme des quatre notes doit valoir $4 \times 12$.
+  etapes:
+  - type: calcul
+    titre: Somme visée
+    texte: $4 \times 12 = 48$.
+  - type: calcul
+    titre: Somme actuelle
+    texte: $11 + 14 + 9 = 34$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il lui faut $48 - 34 = 14$.</mark>

@@ -71,3 +71,19 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>C'est le centre du cercle qui passe par les trois maisons</mark>.
+  - titre: Construire ou pas
+    difficulte: 3
+    type: methode
+    enonce: |
+      Peut-on construire un triangle de côtés 3 cm, 5 cm et 9 cm ? Et 4 cm, 5 cm, 8 cm ?
+    indice: Le plus grand côté doit être plus petit que la somme des deux autres.
+    etapes:
+    - type: calcul
+      titre: Premier
+      texte: '$3 + 5 = 8 < 9$ : impossible.'
+    - type: calcul
+      titre: Second
+      texte: '$4 + 5 = 9 > 8$ : possible.'
+    - type: conc
+      titre: Réponse
+      texte: <mark>Le premier n'existe pas, le second oui.</mark>

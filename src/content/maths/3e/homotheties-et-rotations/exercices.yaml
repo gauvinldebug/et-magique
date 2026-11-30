@@ -51,3 +51,19 @@ exercices:
   - type: conc
     titre: Position
     texte: <mark>$A'$ est sur la droite $(OA)$, de l'autre côté de $O$, à 6 cm de $O$.</mark>
+- titre: La photo agrandie
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Une photo de 10 cm sur 15 cm est agrandie par une homothétie de rapport 2,5. Quelles sont ses nouvelles dimensions, et par combien son aire est-elle multipliée ?
+  indice: Les longueurs sont multipliées par $k$, les aires par $k^2$.
+  etapes:
+  - type: calcul
+    titre: Dimensions
+    texte: $10 \times 2{,}5 = 25$ cm et $15 \times 2{,}5 = 37{,}5$ cm.
+  - type: calcul
+    titre: Aire
+    texte: '$2{,}5^2 = 6{,}25$ : l''aire passe de 150 cm² à 937,5 cm².'
+  - type: conc
+    titre: Réponse
+    texte: <mark>25 cm sur 37,5 cm, aire multipliée par 6,25.</mark>

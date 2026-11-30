@@ -71,3 +71,19 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Enfant : 6 € ; adulte : 11,50 €.</mark>'
+- titre: La frise de triangles
+  difficulte: 3
+  type: methode
+  enonce: |
+    Avec des allumettes, on fait une frise de triangles accolés : 1 triangle demande 3 allumettes, 2 triangles 5, 3 triangles 7. Combien pour 10 triangles ? Pour $n$ triangles ?
+  indice: Chaque nouveau triangle ajoute 2 allumettes.
+  etapes:
+  - type: calcul
+    titre: 10 triangles
+    texte: $3 + 9 \times 2 = 21$.
+  - type: calcul
+    titre: Formule
+    texte: $2n + 1$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>21 allumettes ; $2n + 1$ pour $n$ triangles.</mark>

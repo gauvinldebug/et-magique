@@ -51,3 +51,16 @@ exercices:
   - type: conc
     titre: Emploi du temps
     texte: <mark>Diagramme circulaire.</mark>
+- titre: Le relevé de pluie
+  difficulte: 3
+  type: methode
+  enonce: |
+    Pluie en mm : janvier 60, février 45, mars 50, avril 70. Quel mois est le plus pluvieux ? Quel est le total ? Quel graphique choisir pour comparer les mois ?
+  indice: Lis les valeurs et additionne.
+  etapes:
+  - type: calcul
+    titre: Total
+    texte: $60 + 45 + 50 + 70 = 225$ mm.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Avril est le plus pluvieux ; total 225 mm ; un diagramme en barres.</mark>

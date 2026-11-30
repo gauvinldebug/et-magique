@@ -70,3 +70,16 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>Non, $\frac{1}{3}$ n'a pas d'écriture décimale exacte</mark>.
+  - titre: Placer sur une demi-droite
+    difficulte: 3
+    type: methode
+    enonce: |
+      Sur une demi-droite graduée où l'unité mesure 6 cm, où placer $\frac{1}{3}$, $\frac{5}{6}$ et $\frac{4}{3}$ ?
+    indice: Un tiers d'unité mesure 2 cm, un sixième 1 cm.
+    etapes:
+    - type: calcul
+      titre: Positions
+      texte: $\frac{1}{3}$ à 2 cm, $\frac{5}{6}$ à 5 cm, $\frac{4}{3}$ à 8 cm de l'origine.
+    - type: conc
+      titre: Réponse
+      texte: <mark>2 cm, 5 cm et 8 cm.</mark> $\frac{4}{3}$ dépasse l'unité.

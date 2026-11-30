@@ -69,3 +69,19 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>$d = \sqrt{8\,425} \approx 92$ cm. Le vendeur a tort</mark>.
+  - titre: L'échelle
+    difficulte: 3
+    type: brevet
+    enonce: |
+      Une échelle de 5 m est posée contre un mur vertical, son pied à 1,4 m du mur. À quelle hauteur touche-t-elle le mur ?
+    indice: L'échelle est l'hypoténuse.
+    etapes:
+    - type: calcul
+      titre: Pythagore
+      texte: $h^2 + 1{,}4^2 = 5^2$, donc $h^2 = 25 - 1{,}96 = 23{,}04$.
+    - type: calcul
+      titre: Racine
+      texte: $h = \sqrt{23{,}04} = 4{,}8$.
+    - type: conc
+      titre: Réponse
+      texte: <mark>Elle touche le mur à 4,8 m.</mark>

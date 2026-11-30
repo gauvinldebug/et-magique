@@ -65,3 +65,19 @@ exercices:
       - type: conc
         titre: Question 2
         texte: <mark>L'immeuble mesure environ $31{,}2 + 1{,}6 = 32{,}8$ m</mark>.
+  - titre: La rampe d'accès
+    difficulte: 3
+    type: brevet
+    enonce: |
+      Une rampe pour fauteuil roulant doit monter de 0,5 m. Sa pente ne doit pas dépasser un angle de 5° avec le sol. Quelle longueur minimale doit avoir la rampe ?
+    indice: La hauteur est le côté opposé à l'angle, la rampe est l'hypoténuse.
+    etapes:
+    - type: calcul
+      titre: Sinus
+      texte: $\sin 5° = \frac{0{,}5}{L}$, donc $L = \frac{0{,}5}{\sin 5°}$.
+    - type: calcul
+      titre: Valeur
+      texte: $L \approx \frac{0{,}5}{0{,}0872} \approx 5{,}74$ m.
+    - type: conc
+      titre: Réponse
+      texte: <mark>Au moins 5,74 m environ.</mark>

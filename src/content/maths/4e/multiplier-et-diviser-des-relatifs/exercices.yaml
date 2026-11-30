@@ -54,3 +54,19 @@ exercices:
   - type: conc
     titre: Fin
     texte: <mark>$B = -3 + 8 = 5$.</mark>
+- titre: La température moyenne
+  difficulte: 3
+  type: methode
+  enonce: |
+    Relevés d'une semaine en hiver : −4 ; −2 ; 1 ; −5 ; 3 ; −1 ; −6 °C. Calculer la moyenne.
+  indice: Additionne d'abord les positifs, puis les négatifs.
+  etapes:
+  - type: calcul
+    titre: Somme
+    texte: 'Positifs : 4. Négatifs : $-18$. Total : $-14$.'
+  - type: calcul
+    titre: Moyenne
+    texte: $-14 \div 7 = -2$.
+  - type: conc
+    titre: Réponse
+    texte: <mark>La moyenne est −2 °C.</mark>

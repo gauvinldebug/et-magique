@@ -54,3 +54,16 @@ exercices:
   - type: conc
     titre: Conclusion
     texte: <mark>Donc $(EF) \perp (CD)$.</mark>
+- titre: Le point sur deux cercles
+  difficulte: 3
+  type: methode
+  enonce: |
+    A et B sont à 6 cm l'un de l'autre. On cherche un point M à 4 cm de A et à 5 cm de B. Comment le construire, et combien de points conviennent ?
+  indice: Les points à 4 cm de A forment un cercle.
+  etapes:
+  - type: calcul
+    titre: Construction
+    texte: On trace le cercle de centre A et de rayon 4 cm, et celui de centre B et de rayon 5 cm.
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Les deux cercles se coupent en deux points : deux positions possibles pour M.</mark>'

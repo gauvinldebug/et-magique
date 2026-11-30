@@ -77,3 +77,16 @@ exercices:
         titre: En minutes
         texte: >-
           $500 \div 60 \approx 8{,}3$. <mark>La lumière du Soleil met environ 8 minutes et 20 secondes à nous parvenir</mark>.
+  - titre: Les octets
+    difficulte: 3
+    type: brevet
+    enonce: |
+      Un film pèse $4 \times 10^9$ octets. Une clé USB a une capacité de $6{,}4 \times 10^{10}$ octets. Combien de films peut-on y stocker ?
+    indice: Divise les nombres, puis les puissances de 10.
+    etapes:
+    - type: calcul
+      titre: Quotient
+      texte: $\frac{6{,}4 \times 10^{10}}{4 \times 10^9} = 1{,}6 \times 10^1 = 16$.
+    - type: conc
+      titre: Réponse
+      texte: <mark>16 films.</mark>

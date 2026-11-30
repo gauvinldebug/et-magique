@@ -72,3 +72,19 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>29 h 10 min de cours par semaine.</mark>
+- titre: Le film
+  difficulte: 3
+  type: methode
+  enonce: |
+    Un film commence à 20 h 45 et dure 2 h 25 min. À quelle heure se termine-t-il ?
+  indice: Ajoute d'abord les heures, puis les minutes.
+  etapes:
+  - type: calcul
+    titre: Heures
+    texte: 20 h 45 + 2 h = 22 h 45.
+  - type: calcul
+    titre: Minutes
+    texte: 22 h 45 + 25 min = 22 h 70 min, soit 23 h 10.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il se termine à 23 h 10.</mark>

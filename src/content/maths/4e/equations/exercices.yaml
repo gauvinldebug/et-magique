@@ -72,3 +72,19 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>Dans 16 ans</mark>. Emma aura 28 ans, sa mère 56 ans, le double.
+  - titre: Le partage
+    difficulte: 3
+    type: brevet
+    enonce: |
+      Trois amis se partagent 84 €. Bilal reçoit le double de Chloé, et Dan 12 € de plus que Chloé. Combien reçoit chacun ?
+    indice: Appelle $x$ la part de Chloé.
+    etapes:
+    - type: calcul
+      titre: Équation
+      texte: $x + 2x + (x + 12) = 84$, soit $4x + 12 = 84$.
+    - type: calcul
+      titre: Résolution
+      texte: $4x = 72$, $x = 18$.
+    - type: conc
+      titre: Réponse
+      texte: '<mark>Chloé 18 €, Bilal 36 €, Dan 30 €.</mark> Vérification : $18 + 36 + 30 = 84$.'

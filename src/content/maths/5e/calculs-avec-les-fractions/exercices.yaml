@@ -69,3 +69,19 @@ exercices:
       - type: conc
         titre: Question 2
         texte: <mark>$\frac{5}{12}$ de 60 € $= 60 \div 12 \times 5 = 25$ €</mark>.
+  - titre: La pizza partagée
+    difficulte: 3
+    type: methode
+    enonce: |
+      Anna mange $\frac{1}{4}$ d'une pizza, Ben $\frac{3}{8}$. Quelle fraction ont-ils mangée ensemble, et quelle fraction reste-t-il ?
+    indice: Mets au même dénominateur 8.
+    etapes:
+    - type: calcul
+      titre: Ensemble
+      texte: $\frac{2}{8} + \frac{3}{8} = \frac{5}{8}$.
+    - type: calcul
+      titre: Reste
+      texte: $1 - \frac{5}{8} = \frac{3}{8}$.
+    - type: conc
+      titre: Réponse
+      texte: <mark>$\frac{5}{8}$ mangés, $\frac{3}{8}$ restent.</mark>

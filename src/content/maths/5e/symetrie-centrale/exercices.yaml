@@ -62,3 +62,19 @@ exercices:
         titre: Question 3
         texte: >-
           <mark>Dans un parallélogramme, les côtés opposés ont la même longueur : $BD = AC$</mark>.
+  - titre: Le symétrique d'un segment
+    difficulte: 3
+    type: methode
+    enonce: |
+      Le segment [AB] mesure 4 cm. On construit son symétrique [A'B'] par rapport à un point O qui n'est pas sur la droite (AB). Que peut-on dire de A'B' et des droites (AB) et (A'B') ?
+    indice: Pense aux propriétés de la symétrie centrale.
+    etapes:
+    - type: calcul
+      titre: Longueur
+      texte: 'La symétrie centrale conserve les longueurs : $A''B'' = 4$ cm.'
+    - type: calcul
+      titre: Direction
+      texte: L'image d'une droite par une symétrie centrale est une droite parallèle.
+    - type: conc
+      titre: Réponse
+      texte: <mark>A'B' = 4 cm et (A'B') est parallèle à (AB)</mark> ; ABA'B' est un parallélogramme de centre O.

@@ -51,3 +51,16 @@ exercices:
   - type: conc
     titre: Pour 12
     texte: '<mark>12 est pair : il affiche 6.</mark>'
+- titre: Le compte à rebours
+  difficulte: 3
+  type: brevet
+  enonce: |
+    Un lutin exécute : « mettre n à 20 ; répéter jusqu'à ce que n < 0 : dire n, ajouter −3 à n ». Combien de nombres dit-il, et quel est le dernier ?
+  indice: Écris la liste des valeurs de n.
+  etapes:
+  - type: calcul
+    titre: Les valeurs
+    texte: 20 ; 17 ; 14 ; 11 ; 8 ; 5 ; 2, puis n vaut −1 et la boucle s'arrête.
+  - type: conc
+    titre: Réponse
+    texte: <mark>Il dit 7 nombres, le dernier est 2.</mark>

@@ -73,3 +73,19 @@ exercices:
       - type: conc
         titre: Question 2
         texte: <mark>$300\,000 \div 25\,000 = 12$ cm sur la carte</mark>.
+  - titre: La recette
+    difficulte: 3
+    type: methode
+    enonce: |
+      Pour 4 personnes, il faut 300 g de farine et 3 œufs. Quelles quantités pour 10 personnes ?
+    indice: Passe par une personne, ou multiplie par 2,5.
+    etapes:
+    - type: calcul
+      titre: Coefficient
+      texte: $10 \div 4 = 2{,}5$.
+    - type: calcul
+      titre: Quantités
+      texte: $300 \times 2{,}5 = 750$ g et $3 \times 2{,}5 = 7{,}5$ œufs.
+    - type: conc
+      titre: Réponse
+      texte: <mark>750 g de farine et 7 ou 8 œufs.</mark>

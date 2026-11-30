@@ -74,3 +74,22 @@ exercices:
       - type: conc
         titre: Question 3
         texte: <mark>Le maximum est 16 °C, atteint à 16 h</mark>.
+  - titre: Le seau qui se vide
+    difficulte: 3
+    type: methode
+    enonce: |
+      Un seau contient 12 L d'eau et perd 1,5 L par minute. On note $V(t)$ le volume restant après $t$ minutes. Exprimer $V(t)$, calculer $V(4)$ et dire quand le seau est vide.
+    indice: Le volume diminue de 1,5 L à chaque minute.
+    etapes:
+    - type: calcul
+      titre: Formule
+      texte: $V(t) = 12 - 1{,}5t$.
+    - type: calcul
+      titre: Image de 4
+      texte: $V(4) = 12 - 6 = 6$ L.
+    - type: calcul
+      titre: Seau vide
+      texte: $12 - 1{,}5t = 0$ donne $t = 8$.
+    - type: conc
+      titre: Réponse
+      texte: <mark>$V(4) = 6$ L ; vide au bout de 8 minutes.</mark>

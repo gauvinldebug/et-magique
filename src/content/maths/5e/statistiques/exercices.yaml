@@ -63,3 +63,19 @@ exercices:
       - type: conc
         titre: Conclusion
         texte: <mark>La moyenne est 11,5</mark>.
+  - titre: Le club de foot
+    difficulte: 3
+    type: methode
+    enonce: |
+      Âges des joueurs : 12 joueurs de 11 ans, 8 de 12 ans, 5 de 13 ans. Calculer l'âge moyen et la fréquence des joueurs de 12 ans en pourcentage.
+    indice: 'Effectif total : 25.'
+    etapes:
+    - type: calcul
+      titre: Moyenne
+      texte: $\frac{12 \times 11 + 8 \times 12 + 5 \times 13}{25} = \frac{132 + 96 + 65}{25} = \frac{293}{25} = 11{,}72$.
+    - type: calcul
+      titre: Fréquence
+      texte: $\frac{8}{25} = 0{,}32$.
+    - type: conc
+      titre: Réponse
+      texte: <mark>Âge moyen 11,72 ans ; 32 % ont 12 ans.</mark>
