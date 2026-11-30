@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Impulsions élargies.
   revoir: cours
+- question: La fibre optique est insensible…
+  choix:
+  - à la lumière
+  - aux courbures fortes
+  - à la température
+  - aux perturbations électromagnétiques
+  bonne: 3
+  explication: Transmission par la lumière.
+  revoir: cours

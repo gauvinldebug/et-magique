@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Adaptation d'impédance.
   revoir: cours
+- question: Une fréquence plus élevée en échographie donne…
+  choix:
+  - aucune image
+  - des rayons X
+  - une meilleure résolution mais moins de profondeur
+  - plus de profondeur
+  bonne: 2
+  explication: Compromis.
+  revoir: cours

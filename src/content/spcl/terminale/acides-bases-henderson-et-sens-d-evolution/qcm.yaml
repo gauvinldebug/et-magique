@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Dissociation favorisée.
   revoir: cours
+- question: Pour une réaction acide-base, K = 10^(pKa₂ − pKa₁) avec…
+  choix:
+  - les pKa additionnés
+  - le pH
+  - pKa₁ celui de l'acide qui réagit
+  - pKa₁ toujours le plus grand
+  bonne: 2
+  explication: 'K > 10⁴ : réaction quasi totale.'
+  revoir: cours

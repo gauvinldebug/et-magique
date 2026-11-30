@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Tampon phosphate avec [HPO₄²⁻]/[H₂PO₄⁻] ≈ 1,6.</mark>
+- titre: pH d'un tampon
+  difficulte: 2
+  type: application
+  enonce: |
+    Un tampon contient 0,20 mol/L d'ions éthanoate et 0,10 mol/L d'acide éthanoïque (pKa = 4,8). Calcule son pH.
+  indice: Henderson.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>pH = 4,8 + log(2) ≈ 5,1.</mark>

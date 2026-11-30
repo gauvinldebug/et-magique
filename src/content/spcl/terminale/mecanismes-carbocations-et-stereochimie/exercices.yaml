@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>On obtient un mélange racémique, inactif : le résultat est normal.</mark>'
+- titre: Pouvoir rotatoire
+  difficulte: 2
+  type: application
+  enonce: |
+    Loi de Biot : α = [α] ℓ c. Avec [α] = 52,7 °·dm⁻¹·g⁻¹·mL, ℓ = 2 dm et α = 10,5°, calcule c en g/mL.
+  indice: Isoler c.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>c = 10,5 / (52,7 × 2) ≈ 0,0996 g/mL, soit environ 100 g/L.</mark>

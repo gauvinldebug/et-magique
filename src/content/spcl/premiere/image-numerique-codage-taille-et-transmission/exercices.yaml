@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Utiliser le PNG, compressé sans perte, adapté aux schémas.</mark>
+- titre: Taille d'une photo
+  difficulte: 2
+  type: application
+  enonce: |
+    Une image de 4 000 × 3 000 pixels est codée en RVB 24 bits. Calcule sa taille non compressée en Mo.
+  indice: 3 octets par pixel.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>4 000 × 3 000 × 3 = 36 × 10⁶ octets, soit 36 Mo.</mark>

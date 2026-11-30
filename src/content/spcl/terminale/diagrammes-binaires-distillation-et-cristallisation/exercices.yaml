@@ -65,3 +65,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Aucun cristal ne se forme ; il faut évaporer une partie de l'eau ou partir d'une solution saturée.</mark>
+- titre: Lire un diagramme
+  difficulte: 2
+  type: application
+  enonce: |
+    Pour un mélange eau-éthanol, le diagramme montre que la vapeur est plus riche en éthanol que le liquide. Qu'obtient-on en tête de colonne de distillation ?
+  indice: Constituant le plus volatil.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Un distillat enrichi en éthanol, limité par l'azéotrope (environ 96 % en masse).</mark>

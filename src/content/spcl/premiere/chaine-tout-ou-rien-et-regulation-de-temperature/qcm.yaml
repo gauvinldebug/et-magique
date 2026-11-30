@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Le microcontrôleur compare des nombres.
   revoir: cours
+- question: Une régulation tout ou rien fait osciller la température…
+  choix:
+  - toujours au-dessus
+  - à zéro
+  - autour de la consigne
+  - jamais
+  bonne: 2
+  explication: Le chauffage s'allume et s'éteint.
+  revoir: cours

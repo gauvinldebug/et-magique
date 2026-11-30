@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>a ≈ 50 µm.</mark>
+- titre: Écart angulaire
+  difficulte: 2
+  type: application
+  enonce: |
+    Un laser de 633 nm traverse une fente de 0,10 mm. Calcule l'écart angulaire de diffraction (θ = λ / a).
+  indice: Radians.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>θ ≈ 6,3 × 10⁻³ rad.</mark>

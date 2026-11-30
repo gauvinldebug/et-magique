@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Statique des fluides.
   revoir: cours
+- question: La pression absolue au fond d'un lac est…
+  choix:
+  - égale à la pression atmosphérique
+  - la pression atmosphérique plus ρ g h
+  - ρ g h seulement
+  - nulle
+  bonne: 1
+  explication: Loi de la statique.
+  revoir: cours

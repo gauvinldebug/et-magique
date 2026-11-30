@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Φ = qm·L ≈ 23 kW.</mark>
+- titre: Flux à travers un mur
+  difficulte: 2
+  type: application
+  enonce: |
+    Un mur a une résistance thermique de 0,05 K/W. Il fait 20 °C dedans et 5 °C dehors. Calcule le flux.
+  indice: Φ = ΔT / R.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Φ = 15 / 0,05 = 300 W.</mark>

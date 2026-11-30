@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Procédé B, malgré un rendement plus faible.</mark>
+- titre: Substituer un solvant
+  difficulte: 2
+  type: bac
+  enonce: |
+    Un protocole utilise du dichlorométhane, toxique. Quelle démarche de chimie verte proposer ?
+  indice: Solvant moins dangereux.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Le remplacer par un solvant moins toxique et si possible biosourcé (acétate d'éthyle, éthanol), ou réduire les quantités utilisées.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Encres qui absorbent.
   revoir: cours
+- question: Un filtre jaune transmet…
+  choix:
+  - toutes les couleurs
+  - aucune couleur
+  - le rouge et le vert
+  - le bleu seul
+  bonne: 2
+  explication: Jaune = rouge + vert.
+  revoir: cours

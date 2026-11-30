@@ -53,3 +53,16 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>La puissance surfacique diminue en 1/d² par simple divergence.</mark>
+- titre: Atténuation en dB
+  difficulte: 2
+  type: application
+  enonce: |
+    Un signal de 10 mW traverse une fibre de 20 km atténuant de 0,5 dB/km. Quelle puissance reste-t-il ?
+  indice: 10 dB = division par 10.
+  etapes:
+  - type: calcul
+    titre: Atténuation
+    texte: 0,5 × 20 = 10 dB.
+  - type: conc
+    titre: Réponse
+    texte: <mark>1 mW.</mark>

@@ -50,3 +50,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>C'est un aldéhyde, une cétone ou un dérivé carbonylé, pas un alcool.</mark>
+- titre: Test des ions chlorure
+  difficulte: 1
+  type: application
+  enonce: |
+    Quel réactif met en évidence les ions chlorure et quel est le résultat ?
+  indice: Nitrate d'argent.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Le nitrate d''argent : précipité blanc qui noircit à la lumière.</mark>'

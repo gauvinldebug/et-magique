@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Tuyau plus large, plus court, moins de coudes.</mark>
+- titre: Vitesse de vidange
+  difficulte: 2
+  type: application
+  enonce: |
+    D'après Torricelli, l'eau sort d'un trou situé 1,25 m sous la surface à v = √(2gh). Calcule v (g = 10 m/s²).
+  indice: Application directe.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>v = √25 = 5 m/s.</mark>

@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: a ≲ λ.
   revoir: cours
+- question: La célérité d'une onde dépend…
+  choix:
+  - de la source seule
+  - de rien
+  - du milieu de propagation
+  - de l'amplitude
+  bonne: 2
+  explication: Corde, air, eau…
+  revoir: cours

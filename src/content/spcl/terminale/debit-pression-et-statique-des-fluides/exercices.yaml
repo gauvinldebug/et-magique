@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Environ 5,9 kN, le poids d'environ 600 kg.</mark>
+- titre: Vitesse dans un tuyau
+  difficulte: 2
+  type: application
+  enonce: |
+    Un débit de 0,6 L/s circule dans un tuyau de 2,0 cm² de section. Calcule la vitesse.
+  indice: v = Q / S.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>v = 6 × 10⁻⁴ / 2 × 10⁻⁴ = 3 m/s.</mark>

@@ -59,3 +59,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Balance fidèle mais pas juste : il faut la tarer ou l''étalonner.</mark>'
+- titre: Incertitude d'une lecture
+  difficulte: 2
+  type: application
+  enonce: |
+    Une règle est graduée au millimètre. Quelle est l'incertitude-type de type B sur une lecture (graduation / √12) ?
+  indice: Lecture simple.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>1 / √12 ≈ 0,29 mm.</mark>

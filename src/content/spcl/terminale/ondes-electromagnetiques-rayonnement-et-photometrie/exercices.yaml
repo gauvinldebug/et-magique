@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>En 2 ms seulement.</mark>
+- titre: Loi de Wien
+  difficulte: 2
+  type: application
+  enonce: |
+    Le Soleil a un maximum d'émission vers 500 nm. Estime sa température de surface (λmax T = 2,9 × 10⁻³ m·K).
+  indice: T = 2,9 × 10⁻³ / λmax.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>T ≈ 5 800 K.</mark>

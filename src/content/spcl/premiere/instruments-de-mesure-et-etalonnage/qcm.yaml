@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Pas d'extrapolation.
   revoir: cours
+- question: Étalonner un instrument consiste à…
+  choix:
+  - le comparer à des références connues
+  - le nettoyer
+  - le peindre
+  - l'éteindre
+  bonne: 0
+  explication: Courbe d'étalonnage.
+  revoir: cours

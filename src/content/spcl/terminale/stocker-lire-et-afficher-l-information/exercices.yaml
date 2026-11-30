@@ -50,3 +50,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le pixel s'éteint sous tension.</mark>
+- titre: Capacité et longueur d'onde
+  difficulte: 2
+  type: application
+  enonce: |
+    Le laser d'un DVD a λ = 650 nm, celui d'un Blu-ray 405 nm. Pourquoi le Blu-ray stocke-t-il plus ?
+  indice: Taille de la tache.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: '<mark>Une longueur d''onde plus courte donne une tache de diffraction plus petite : les creux peuvent être plus petits et plus serrés.</mark>'

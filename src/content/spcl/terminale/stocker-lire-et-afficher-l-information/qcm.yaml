@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Diffraction.
   revoir: cours
+- question: Un écran OLED…
+  choix:
+  - fonctionne sans électricité
+  - utilise des tubes cathodiques
+  - émet sa propre lumière pixel par pixel
+  - a besoin d'un rétroéclairage
+  bonne: 2
+  explication: Diodes organiques.
+  revoir: cours

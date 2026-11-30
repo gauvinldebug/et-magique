@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: Elle biaise la moyenne.
   revoir: cours
+- question: Une méthode juste donne…
+  choix:
+  - des valeurs très dispersées
+  - toujours la même valeur fausse
+  - aucune valeur
+  - une moyenne proche de la valeur vraie
+  bonne: 3
+  explication: Justesse ≠ fidélité.
+  revoir: cours

@@ -59,3 +59,16 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>L'objet est attaqué ; il fallait le relier à la borne −, pour en faire la cathode.</mark>
+- titre: Masse de cuivre déposée
+  difficulte: 3
+  type: application
+  enonce: |
+    Une électrolyse dépose du cuivre (Cu²⁺ + 2e⁻ → Cu) avec I = 2,0 A pendant 30 min. Calcule la masse déposée (F = 96 500 C/mol, M = 63,5 g/mol).
+  indice: n(Cu) = Q / (2F).
+  etapes:
+  - type: calcul
+    titre: Charge
+    texte: Q = 2,0 × 1 800 = 3 600 C.
+  - type: conc
+    titre: Réponse
+    texte: <mark>n = 3 600 / 193 000 ≈ 0,0187 mol, soit environ 1,18 g.</mark>

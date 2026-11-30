@@ -35,3 +35,12 @@ questions:
   bonne: 0
   explication: u(θ) = u(U)/s.
   revoir: cours
+- question: Le conditionneur d'un capteur sert à…
+  choix:
+  - alimenter un moteur
+  - afficher le résultat
+  - stocker les données
+  - transformer la grandeur du capteur en tension exploitable
+  bonne: 3
+  explication: Pont diviseur, amplificateur.
+  revoir: cours

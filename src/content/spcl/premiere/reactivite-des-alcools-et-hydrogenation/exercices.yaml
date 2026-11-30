@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Le 2-méthylbut-2-ène, plus substitué, est majoritaire.</mark>
+- titre: Classe d'un alcool
+  difficulte: 2
+  type: application
+  enonce: |
+    Donne la classe du propan-1-ol, du propan-2-ol et du 2-méthylpropan-2-ol.
+  indice: Nombre de carbones liés au C fonctionnel.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Primaire, secondaire, tertiaire.</mark>

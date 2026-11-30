@@ -50,3 +50,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>1,6 µm, près de quatre fois moins qu'un plein format.</mark>
+- titre: Temps de pose et flou
+  difficulte: 2
+  type: application
+  enonce: |
+    Un photographe veut figer un cycliste rapide. Doit-il choisir un temps de pose de 1/30 s ou de 1/1 000 s ? Quelle conséquence sur l'ouverture ?
+  indice: Le sujet bouge.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>1/1 000 s pour figer le mouvement ; il faut alors ouvrir davantage (petit nombre d'ouverture) ou monter la sensibilité pour garder une exposition correcte.</mark>

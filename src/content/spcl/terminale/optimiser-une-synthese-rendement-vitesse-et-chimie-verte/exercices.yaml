@@ -53,3 +53,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Promesse impossible : le rendement reste 67 % à l''équilibre, seule la durée diminue.</mark>'
+- titre: Excès de réactif
+  difficulte: 2
+  type: application
+  enonce: |
+    Pourquoi utilise-t-on un excès d'alcool lors d'une estérification ?
+  indice: Déplacer l'équilibre.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>Pour déplacer l'équilibre dans le sens de formation de l'ester et augmenter le rendement.</mark>

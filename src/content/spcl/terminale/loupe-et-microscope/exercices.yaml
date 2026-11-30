@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: '<mark>Impossible en lumière visible : il faut un microscope électronique ou à force atomique.</mark>'
+- titre: Grossissement total
+  difficulte: 1
+  type: application
+  enonce: |
+    Un microscope a un objectif ×100 et un oculaire ×15. Quel est son grossissement ?
+  indice: Produit.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>1 500.</mark>

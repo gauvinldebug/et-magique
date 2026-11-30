@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>Il faut tracer le spectre et travailler à λmax, vers 600 à 650 nm.</mark>
+- titre: Coefficient d'absorption
+  difficulte: 2
+  type: application
+  enonce: |
+    Une solution à 2,0 × 10⁻⁴ mol/L dans une cuve de 1,0 cm a une absorbance de 0,30. Calcule ε.
+  indice: A = ε ℓ c.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>ε = 0,30 / (1,0 × 2,0 × 10⁻⁴) = 1 500 L·mol⁻¹·cm⁻¹.</mark>

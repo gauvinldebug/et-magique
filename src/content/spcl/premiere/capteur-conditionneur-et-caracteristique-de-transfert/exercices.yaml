@@ -56,3 +56,13 @@ exercices:
   - type: conc
     titre: Réponse
     texte: <mark>P ≈ 1 011 hPa ; u(P) ≈ 4 hPa.</mark>
+- titre: Capteur linéaire
+  difficulte: 2
+  type: application
+  enonce: |
+    Un capteur de température délivre 10 mV/°C, avec 0 V à 0 °C. Quelle température correspond à 0,37 V ?
+  indice: Sensibilité.
+  etapes:
+  - type: conc
+    titre: Réponse
+    texte: <mark>0,37 / 0,010 = 37 °C.</mark>
