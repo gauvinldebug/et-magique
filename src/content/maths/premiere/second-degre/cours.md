@@ -78,6 +78,17 @@ Quand on connaît une racine évidente ($1$, $-1$, $2$…), on peut trouver l'au
 
 </div>
 
+## Document : Descartes résout une équation
+
+<figure class="document">
+<a href="/documents/maths/premiere/second-degre-1.webp"><img src="/documents/maths/premiere/second-degre-1.webp" width="960" height="670" alt="Page imprimée de La Géométrie de Descartes : un texte en français ancien, un cercle et un triangle rectangle, et la formule d&#x27;une solution avec une racine carrée" loading="lazy" decoding="async"></a>
+<figcaption><strong>Une page de La Géométrie de René Descartes, 1637.</strong> <span class="credit">René Descartes. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Descartes_(1637)_La_Geometrie_Livre_1.png" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : Descartes cherche une longueur inconnue $z$ qui vérifie une équation du second degré, du type $z^2 = az + b^2$. Il la construit avec une règle et un compas : un triangle rectangle et un cercle. Puis il donne le résultat sous forme de formule : $z = \frac{1}{2}a + \sqrt{\frac{1}{4}aa + bb}$.
+
+**Ce qu'il faut comprendre** : c'est l'une des premières fois qu'une solution d'équation du second degré s'écrit presque comme aujourd'hui, avec des lettres. Descartes note les inconnues avec les dernières lettres de l'alphabet ($x$, $y$, $z$) et les nombres connus avec les premières ($a$, $b$, $c$) : c'est encore notre habitude. Il ne garde ici que la solution positive, car pour lui une longueur ne peut pas être négative.
+
 ## Exemple guidé
 
 Résous $2\corange{x}^2 - 3\corange{x} - 2 \leq 0$.

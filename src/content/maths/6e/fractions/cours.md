@@ -101,6 +101,17 @@ Simplifier, c'est écrire une fraction égale avec des nombres **plus petits**. 
 
 Une fraction simplifiée représente **la même quantité** : $\frac{18}{24}$ d'une pizza, c'est exactement $\frac{3}{4}$ de cette pizza, avec des parts plus grosses.
 
+## Document : le papyrus Rhind
+
+<figure class="document">
+<a href="/documents/maths/6e/fractions-1.webp"><img src="/documents/maths/6e/fractions-1.webp" width="500" height="299" alt="Long papyrus jauni et abîmé, couvert d&#x27;écriture égyptienne et de petits schémas" loading="lazy" decoding="async"></a>
+<figcaption><strong>Une partie du papyrus Rhind, Égypte, vers 1550 avant notre ère.</strong> British Museum, Londres. <span class="credit">Auteur inconnu, British Museum. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Rhind_Mathematical_Papyrus.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : ce papyrus a été copié par un scribe nommé Ahmès. C'est un recueil de 84 problèmes de calcul avec leurs solutions : partager des pains entre des ouvriers, calculer l'aire d'un champ ou le volume d'un grenier.
+
+**Ce qu'il faut comprendre** : les Égyptiens utilisaient déjà des fractions, mais presque uniquement des fractions de numérateur 1, comme $\frac{1}{2}$, $\frac{1}{3}$ ou $\frac{1}{10}$. Pour écrire $\frac{2}{5}$, ils écrivaient $\frac{1}{3} + \frac{1}{15}$. Le papyrus contient une table qui donne ces décompositions. Les fractions sont nées d'un besoin très concret : partager équitablement.
+
 ## Exemple guidé
 
 Un réservoir de 60 L est rempli aux $\frac{2}{5}$. On ajoute 15 L. Le réservoir est-il plein à plus de la moitié ?
