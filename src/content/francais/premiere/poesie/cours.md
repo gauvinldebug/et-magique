@@ -55,6 +55,11 @@ Un peintre qui commence par des portraits très réalistes, puis passe à l'impr
 > « Je dis qu'il faut être voyant, se faire voyant. Le Poète se fait voyant par un long, immense et raisonné dérèglement de tous les sens. »
 > <cite>Arthur Rimbaud, lettre à Paul Demeny, 15 mai 1871</cite>
 
+<figure class="document">
+<a href="/documents/francais/premiere/poesie-1.webp"><img src="/documents/francais/premiere/poesie-1.webp" width="766" height="1000" alt="Photographie en noir et blanc, en ovale, d&#x27;un adolescent aux cheveux en désordre, regard lointain." loading="lazy" decoding="async"></a>
+<figcaption><strong>Arthur Rimbaud, photographie d'Étienne Carjat, 1872.</strong> Rimbaud a seize ans quand il écrit la lettre du Voyant et dix-sept sur ce portrait. Il cessera d'écrire de la poésie avant vingt et un ans. <span class="credit">Étienne Carjat. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Arthur_Rimbaud_by_Carjat_-_Mus%C3%A9e_Arthur_Rimbaud.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : à seize ans, Rimbaud expose un programme poétique. Le poète n'est plus celui qui exprime ses sentiments (ce que faisaient les romantiques), mais celui qui **voit** au-delà du réel. Pour cela, il doit bouleverser ses sens et ses habitudes de perception. Le paradoxe est fort : le dérèglement est « raisonné », c'est-à-dire voulu, travaillé. La gradation « long, immense et raisonné » souligne l'ampleur du projet. Cette lettre annonce la poésie moderne et le surréalisme.
 
 ## Expliquer un poème moderne

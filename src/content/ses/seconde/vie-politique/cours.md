@@ -81,6 +81,11 @@ Les **citoyens** votent, mais participent aussi autrement : manifestations, pét
 >
 > <cite>Montesquieu, *De l'esprit des lois*, 1748</cite>
 
+<figure class="document">
+<a href="/documents/ses/seconde/vie-politique-1.webp"><img src="/documents/ses/seconde/vie-politique-1.webp" width="834" height="1000" alt="Portrait de profil, dans un médaillon, d&#x27;un homme âgé drapé dans une étoffe jaune, avec l&#x27;inscription « C. de Montesquieu 1728 »." loading="lazy" decoding="async"></a>
+<figcaption><strong>Montesquieu, d'après une médaille de Jacques-Antoine Dassier.</strong> Magistrat à Bordeaux, Montesquieu a vu de près comment la justice et le pouvoir fonctionnent. Il voyage en Angleterre, dont il admire le partage des pouvoirs. <span class="credit">D'après Jacques-Antoine Dassier. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Montesquieu_-_Versailles_MV_2976.png" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : Montesquieu ne compte pas sur la vertu des gouvernants. Il compte sur l'**organisation** : « la disposition des choses ». Si les pouvoirs sont répartis entre des institutions distinctes, chacune peut freiner les autres. Un Parlement peut refuser une loi, un juge peut condamner un ministre, une Cour peut annuler une loi contraire à la Constitution.
 
 ## Exemple guidé

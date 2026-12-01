@@ -64,6 +64,11 @@ La mémoire est **sélective** : on oublie, on reconstruit, on embellit sans le 
 > « Je forme une entreprise qui n'eut jamais d'exemple et dont l'exécution n'aura point d'imitateur. Je veux montrer à mes semblables un homme dans toute la vérité de la nature ; et cet homme, ce sera moi. »
 > <cite>Jean-Jacques Rousseau, Les Confessions (écrites vers 1765-1770)</cite>
 
+<figure class="document">
+<a href="/documents/francais/3e/autobiographie-1.webp"><img src="/documents/francais/3e/autobiographie-1.webp" width="797" height="1000" alt="Portrait au pastel d&#x27;un homme souriant, en perruque grise et habit brun, foulard blanc au cou." loading="lazy" decoding="async"></a>
+<figcaption><strong>Jean-Jacques Rousseau, pastel de Maurice Quentin de La Tour, 1753.</strong> Ce portrait montre l'écrivain célèbre, admiré dans les salons. Les Confessions veulent montrer l'autre côté : l'homme entier, avec ses fautes. <span class="credit">Maurice Quentin de La Tour. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_WGA12360.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : Rousseau annonce un projet qu'il croit unique (« n'eut jamais d'exemple »). Il s'engage à dire la vérité (« toute la vérité de la nature ») : c'est un pacte autobiographique avant l'heure. La phrase finale, courte, met en valeur « moi ». Rousseau veut se montrer tel qu'il est, avec ses fautes. Il racontera par exemple qu'enfant, il a accusé une servante d'un vol qu'il avait commis.
 
 ## Exemple guidé

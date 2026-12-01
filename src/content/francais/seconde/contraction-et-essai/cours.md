@@ -60,6 +60,11 @@ Contracter, c'est faire **une valise pour un week-end** avec les affaires d'un m
 > « Chacun appelle barbarie ce qui n'est pas de son usage. »
 > <cite>Michel de Montaigne, Essais, livre I, chapitre 31, « Des cannibales » (1580)</cite>
 
+<figure class="document">
+<a href="/documents/francais/seconde/contraction-et-essai-1.webp"><img src="/documents/francais/seconde/contraction-et-essai-1.webp" width="500" height="645" alt="Portrait peint d&#x27;un homme chauve à barbiche, en fraise blanche et collier d&#x27;or, avec un blason en haut à gauche." loading="lazy" decoding="async"></a>
+<figcaption><strong>Michel de Montaigne, portrait anonyme, vers 1578.</strong> Montaigne a quitté ses fonctions de magistrat pour lire et écrire dans la tour de son château. Les Essais sont pourtant écrits à la première personne, comme une conversation avec le lecteur. <span class="credit">Portrait anonyme. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Montaigne-Dumonstier.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : Montaigne réfléchit aux peuples du Brésil que les Européens appellent « sauvages ». Sa phrase retourne le jugement : ce que nous appelons « barbare », c'est simplement ce qui est différent de nos habitudes. On pourrait en tirer un sujet d'essai : « Juge-t-on toujours les autres à partir de ses propres habitudes ? » Pour contracter ce chapitre, il faudrait garder cette thèse, l'opposition entre « sauvage » et « civilisé », et l'exemple des cruautés européennes que Montaigne donne pour montrer que nous ne sommes pas moins barbares.
 
 ## Exemple guidé
