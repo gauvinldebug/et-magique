@@ -18,7 +18,7 @@ titre: "Se former tout au long de la vie"
 | CPF | crédité en euros ; 500 €/an, plafond 5 000 € ; appartient à la personne |
 | VAE | diplôme grâce à l'expérience |
 | Alternance | apprentissage (16-29 ans), professionnalisation |
-| Employeur | entretien professionnel tous les 2 ans ; plan de développement des compétences |
+| Employeur | entretien de parcours professionnel tous les 4 ans ; plan de développement des compétences |
 | Accompagnement | bilan de compétences, conseil en évolution professionnelle |
 
 <div class="etape o">

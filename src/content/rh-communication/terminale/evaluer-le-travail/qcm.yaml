@@ -1,12 +1,12 @@
 questions:
-- question: L'entretien professionnel est obligatoire…
+- question: L'entretien de parcours professionnel est obligatoire…
   choix:
-  - tous les deux ans
+  - tous les quatre ans
   - tous les mois
   - une seule fois dans la carrière
   - seulement en cas de faute
   bonne: 0
-  explication: Avec un état des lieux tous les six ans.
+  explication: Depuis la loi de 2025 (avant, tous les deux ans), avec un état des lieux tous les huit ans.
   revoir: cours
 - question: Le bilan de compétences est…
   choix:

@@ -1,7 +1,7 @@
 ---
 titre: "Se former tout au long de la vie"
 court: "Se former toute sa vie"
-description: "Économie-droit, bac pro tertiaire, module 5 : compétences et qualifications, employabilité, enjeux de la formation pour l'individu et l'entreprise, formation initiale et continue, compte personnel de formation, validation des acquis de l'expérience, contrats d'apprentissage et de professionnalisation, e-learning, entretien professionnel, bilan de compétences et conseil en évolution professionnelle. Exercices corrigés. Économie-droit, terminale bac pro."
+description: "Économie-droit, bac pro tertiaire, module 5 : compétences et qualifications, employabilité, enjeux de la formation pour l'individu et l'entreprise, formation initiale et continue, compte personnel de formation, validation des acquis de l'expérience, contrats d'apprentissage et de professionnalisation, e-learning, entretien de parcours professionnel, bilan de compétences et conseil en évolution professionnelle. Exercices corrigés. Économie-droit, terminale bac pro."
 ordre: 3
 publie: 2026-11-28T23:03:00
 video:
@@ -44,7 +44,7 @@ Un diplôme est un point de départ. Au fil d'une carrière, certaines compéten
 | retrouver un emploi après un licenciement | respecter ses obligations légales |
 | obtenir une qualification reconnue | attirer des candidats |
 
-L'employeur a l'obligation d'**adapter** ses salariés à leur poste et de veiller à leur capacité à occuper un emploi. Il organise un **entretien professionnel** tous les deux ans pour faire le point sur les perspectives d'évolution, et met en œuvre un **plan de développement des compétences**.
+L'employeur a l'obligation d'**adapter** ses salariés à leur poste et de veiller à leur capacité à occuper un emploi. Il organise un **entretien de parcours professionnel** (ex-entretien professionnel) dans la première année puis tous les quatre ans pour faire le point sur les perspectives d'évolution, et met en œuvre un **plan de développement des compétences**.
 
 ## 2. Formation initiale et formation continue
 
@@ -84,7 +84,7 @@ Mélissa, 32 ans, titulaire d'un bac pro commerce, est vendeuse depuis dix ans. 
 2. **VAE** : son expérience de remplacement de la responsable peut lui permettre de valider tout ou partie d'un BTS management commercial.
 3. **CPF** : elle peut financer l'accompagnement ou des modules complémentaires.
 4. **Accompagnement** : un conseiller en évolution professionnelle l'aide à monter son dossier.
-5. **Employeur** : lors de son entretien professionnel, elle peut demander un financement complémentaire ou un aménagement de son temps de travail.
+5. **Employeur** : lors de son entretien de parcours professionnel, elle peut demander un financement complémentaire ou un aménagement de son temps de travail.
 
 ## Les pièges
 
