@@ -1380,6 +1380,66 @@
   "hauteur": 388
  },
  {
+  "src": "/documents/nsi/premiere/architecture-d-un-ordinateur-1.webp",
+  "cible": "nsi/premiere/architecture-d-un-ordinateur",
+  "titre": "L'ENIAC, vers 1947",
+  "auteur": "Armée des États-Unis",
+  "date": "vers 1947",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg",
+  "largeur": 960,
+  "hauteur": 734
+ },
+ {
+  "src": "/documents/nsi/premiere/booleens-et-texte-1.webp",
+  "cible": "nsi/premiere/booleens-et-texte",
+  "titre": "George Boole",
+  "auteur": "Gravure anonyme",
+  "date": "1865",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_George_Boole.png",
+  "largeur": 745,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/nsi/premiere/representation-des-entiers-1.webp",
+  "cible": "nsi/premiere/representation-des-entiers",
+  "titre": "Leibniz, l'arithmétique binaire, 1703",
+  "auteur": "Gottfried Wilhelm Leibniz",
+  "date": "1703",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Leibniz_binary_system_1703.png",
+  "largeur": 500,
+  "hauteur": 673
+ },
+ {
+  "src": "/documents/nsi/seconde/internet-1.webp",
+  "cible": "nsi/seconde/internet",
+  "titre": "La carte d'ARPANET en mars 1977",
+  "auteur": "ARPANET",
+  "date": "1977",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Arpanet_logical_map,_march_1977.png",
+  "largeur": 960,
+  "hauteur": 687
+ },
+ {
+  "src": "/documents/nsi/seconde/le-web-1.webp",
+  "cible": "nsi/seconde/le-web",
+  "titre": "Le premier serveur web, CERN",
+  "auteur": "Coolcaesar (Wikipédia en anglais)",
+  "date": "2005",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg",
+  "largeur": 960,
+  "hauteur": 720
+ },
+ {
   "src": "/documents/nsi/seconde/photographie-numerique-1.webp",
   "cible": "nsi/seconde/photographie-numerique",
   "titre": "La première image numérisée",
@@ -1678,6 +1738,18 @@
   "source": "https://commons.wikimedia.org/wiki/File:Candle_flame_closeup.jpg",
   "largeur": 960,
   "hauteur": 638
+ },
+ {
+  "src": "/documents/physique/premiere/interactions-et-champs-1.webp",
+  "cible": "physique/premiere/interactions-et-champs",
+  "titre": "Limaille de fer autour d'aimants",
+  "auteur": "Tangopaso",
+  "date": "",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Field_lines_around_magnets.jpg",
+  "largeur": 960,
+  "hauteur": 982
  },
  {
   "src": "/documents/physique/premiere/statique-des-fluides-1.webp",

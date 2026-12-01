@@ -76,6 +76,17 @@ Sur 8 bits : $5 = 0000\,0101$, inversé $1111\,1010$, plus 1 : $-5 = 1111\,1011$
 
 **Dépassement** : sur 8 bits signés, $100 + 100$ donne $1100\,1000$, que la machine lit comme $200 - 256 = -56$. Le résultat sort de l'intervalle $[-128\,;127]$.
 
+## Document : Leibniz et l'arithmétique binaire
+
+<figure class="document">
+<a href="/documents/nsi/premiere/representation-des-entiers-1.webp"><img src="/documents/nsi/premiere/representation-des-entiers-1.webp" width="500" height="673" alt="Page imprimée ancienne : à gauche, une colonne de nombres écrits avec des 0 et des 1 en face de 0, 1, 2, 3… ; à droite, des additions et multiplications en binaire." loading="lazy" decoding="async"></a>
+<figcaption><strong>« Explication de l'arithmétique binaire », Gottfried Wilhelm Leibniz, Mémoires de l'Académie royale des sciences, 1703.</strong> <span class="credit">Gottfried Wilhelm Leibniz. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Leibniz_binary_system_1703.png" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+En 1703, le philosophe et mathématicien allemand Leibniz publie à Paris un article sur une numération qui n'utilise que deux chiffres, 0 et 1.
+
+**Ce que montre ce document** : la colonne de gauche donne la table des nombres en binaire : 1, 10, 11, 100, 101… À droite, Leibniz montre que les opérations deviennent très simples : il n'y a plus de table de multiplication à apprendre. Il n'imagine pas l'ordinateur, mais deux siècles et demi plus tard, c'est exactement cette simplicité qui fait choisir la base 2 aux machines électroniques : un circuit n'a qu'à distinguer deux états.
+
 ## Les pièges
 
 - Lire les restes de haut en bas : on obtient le nombre à l'envers.
