@@ -72,6 +72,11 @@ Les végétaux ne se déplacent pas, et pourtant ils colonisent de nouveaux mili
 
 Une graine ne germe que si elle tombe dans un milieu favorable : humidité, température, lumière. C'est ainsi qu'un terrain abandonné se couvre peu à peu de plantes venues d'ailleurs.
 
+<figure class="document">
+<a href="/documents/svt/6e/peuplement-des-milieux-1.webp"><img src="/documents/svt/6e/peuplement-des-milieux-1.webp" width="960" height="637" alt="Photographie aérienne : un cône volcanique noir sort de la mer et lâche un énorme panache de vapeur blanche." loading="lazy" decoding="async"></a>
+<figcaption><strong>Naissance de l'île de Surtsey, au sud de l'Islande, novembre 1963.</strong> Une île neuve, sans aucun être vivant, sort de la mer en 1963. Les scientifiques l'étudient depuis. Les premières plantes arrivent dès 1965, par des graines portées par la mer ; puis les oiseaux apportent d'autres graines dans leurs plumes et leurs fientes. Le peuplement se fait entièrement par dispersion. <span class="credit">Howell Williams, NOAA. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Surtsey_eruption_1963.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## Exemple guidé
 
 Pourquoi trouve-t-on des chênes en plaine mais pas au sommet du mont Blanc ?
