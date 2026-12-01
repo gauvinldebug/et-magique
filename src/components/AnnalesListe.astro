@@ -20,6 +20,7 @@ const annees = [...new Set(annales.sujets.map((s) => s.annee))];
           <div class="sj-titre"><b>{s.examen} {a}</b><span class="sj-lieu">{s.titre}</span></div>
           <div class="sj-liens">
             <a class="btn ghost" href={s.sujet} target="_blank" rel="noopener" data-umami-event="annale-sujet">Sujet <span aria-hidden="true">↗</span></a>
+            {s.media && <a class="btn ghost" href={s.media} target="_blank" rel="noopener" data-umami-event="annale-media">Vidéo <span aria-hidden="true">↗</span></a>}
             {s.corrige && <a class="btn ghost" href={s.corrige} target="_blank" rel="noopener" data-umami-event="annale-corrige">Corrigé <span aria-hidden="true">↗</span></a>}
           </div>
         </li>

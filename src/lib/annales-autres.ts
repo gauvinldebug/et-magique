@@ -2,7 +2,7 @@
 // Rien n'est copié sur le site : seulement des liens, pour ne pas l'alourdir. Données : src/data/annales-autres.json.
 import data from '../data/annales-autres.json';
 
-export type SujetAutre = { annee: number; examen: string; titre: string; sujet: string; corrige?: string | null };
+export type SujetAutre = { annee: number; examen: string; titre: string; sujet: string; corrige?: string | null; media?: string };
 export type AnnalesMatiere = { intro: string; sources: { nom: string; page: string }[]; sujets: SujetAutre[] };
 
 const TOUTES = data as unknown as Record<string, AnnalesMatiere>;

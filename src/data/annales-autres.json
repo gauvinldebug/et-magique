@@ -1,6 +1,6 @@
 {
  "philosophie": {
-  "intro": "Les sujets de philosophie du bac général, session de métropole, avec un corrigé quand il existe.",
+  "intro": "Les sujets de philosophie du bac général : métropole et principaux centres à l'étranger, avec un corrigé quand il existe.",
   "sources": [
    {
     "nom": "sujetdebac.fr",
@@ -9,25 +9,39 @@
   ],
   "sujets": [
    {
-    "annee": 2022,
+    "annee": 2026,
     "examen": "Bac",
     "titre": "Métropole",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/philosophie-2022-metropole-sujet-officiel.pdf",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/philosophie-2026-metropole-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2026/philosophie-2026-metropole-corrige.pdf"
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Amérique du Nord",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/philosophie-2026-amerique-nord-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2026/philosophie-2026-amerique-nord-corrige.pdf"
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Centres étrangers",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/philosophie-2026-centres-etrangers-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2026/philosophie-2026-centres-etrangers-corrige.pdf"
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Asie",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/philosophie-2026-asie-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2026/philosophie-2026-asie-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Polynésie",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/philosophie-2026-polynesie-sujet-officiel.pdf",
     "corrige": null
-   },
-   {
-    "annee": 2023,
-    "examen": "Bac",
-    "titre": "Métropole",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/philosophie-2023-metropole-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/philosophie-2023-metropole-corrige.pdf"
-   },
-   {
-    "annee": 2024,
-    "examen": "Bac",
-    "titre": "Métropole",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/philosophie-2024-metropole-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/philosophie-2024-metropole-corrige.pdf"
    },
    {
     "annee": 2025,
@@ -37,16 +51,142 @@
     "corrige": "https://www.sujetdebac.fr/annales-pdf/2025/philosophie-2025-metropole-corrige.pdf"
    },
    {
-    "annee": 2026,
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Amérique du Nord",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/philosophie-2025-amerique-nord-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2025/philosophie-2025-amerique-nord-corrige.pdf"
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Centres étrangers",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/philosophie-2025-centres-etrangers-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2025/philosophie-2025-centres-etrangers-corrige.pdf"
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Asie",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/philosophie-2025-asie-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2025/philosophie-2025-asie-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Polynésie",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/philosophie-2025-polynesie-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2025/philosophie-2025-polynesie-corrige.pdf"
+   },
+   {
+    "annee": 2024,
     "examen": "Bac",
     "titre": "Métropole",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/philosophie-2026-metropole-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2026/philosophie-2026-metropole-corrige.pdf"
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/philosophie-2024-metropole-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/philosophie-2024-metropole-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Amérique du Nord",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/philosophie-2024-amerique-nord-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/philosophie-2024-amerique-nord-corrige.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Centres étrangers",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/philosophie-2024-centres-etrangers-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/philosophie-2024-centres-etrangers-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Asie",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/philosophie-2024-asie-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/philosophie-2024-asie-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Polynésie",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/philosophie-2024-polynesie-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/philosophie-2024-polynesie-corrige.pdf"
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Métropole",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/philosophie-2023-metropole-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/philosophie-2023-metropole-corrige.pdf"
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Amérique du Nord",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/philosophie-2023-amerique-nord-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/philosophie-2023-amerique-nord-corrige.pdf"
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Centres étrangers",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/philosophie-2023-centres-etrangers-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/philosophie-2023-centres-etrangers-corrige.pdf"
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Asie",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/philosophie-2023-asie-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Polynésie",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/philosophie-2023-polynesie-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/philosophie-2023-polynesie-corrige.pdf"
+   },
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Métropole",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/philosophie-2022-metropole-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Amérique du Nord",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/philosophie-2022-amerique-nord-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Centres étrangers",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/philosophie-2022-centres-etrangers-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Asie",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/philosophie-2022-asie-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Polynésie",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/philosophie-2022-polynesie-sujet-officiel.pdf",
+    "corrige": null
    }
   ]
  },
  "francais": {
-  "intro": "Les sujets de l'épreuve anticipée de français (voie générale), session de métropole, avec un corrigé quand il existe.",
+  "intro": "Les sujets de l'épreuve anticipée de français (voie générale) : métropole et principaux centres à l'étranger, avec un corrigé quand il existe.",
   "sources": [
    {
     "nom": "sujetdebac.fr",
@@ -55,25 +195,39 @@
   ],
   "sujets": [
    {
-    "annee": 2022,
+    "annee": 2026,
     "examen": "Bac de français",
     "titre": "Métropole",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/francais-premiere-2022-metropole-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2022/francais-premiere-2022-metropole-corrige-officiel.pdf"
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/francais-premiere-2026-metropole-sujet-officiel.pdf",
+    "corrige": null
    },
    {
-    "annee": 2023,
+    "annee": 2026,
     "examen": "Bac de français",
-    "titre": "Métropole",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/francais-premiere-2023-metropole-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/francais-premiere-2023-metropole-corrige-officiel.pdf"
+    "titre": "Amérique du Nord",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/francais-premiere-2026-amerique-nord-sujet-officiel.pdf",
+    "corrige": null
    },
    {
-    "annee": 2024,
+    "annee": 2026,
     "examen": "Bac de français",
-    "titre": "Métropole",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/francais-premiere-2024-metropole-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/francais-premiere-2024-metropole-corrige-officiel.pdf"
+    "titre": "Centres étrangers",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/francais-premiere-2026-centres-etrangers-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2026/francais-premiere-2026-centres-etrangers-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac de français",
+    "titre": "Asie",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/francais-premiere-2026-asie-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2026/francais-premiere-2026-asie-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac de français",
+    "titre": "Polynésie",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/francais-premiere-2026-polynesie-sujet-officiel.pdf",
+    "corrige": null
    },
    {
     "annee": 2025,
@@ -83,16 +237,142 @@
     "corrige": "https://www.sujetdebac.fr/annales-pdf/2025/francais-premiere-2025-metropole-corrige-officiel.pdf"
    },
    {
-    "annee": 2026,
+    "annee": 2025,
+    "examen": "Bac de français",
+    "titre": "Amérique du Nord",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/francais-premiere-2025-amerique-nord-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac de français",
+    "titre": "Centres étrangers",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/francais-premiere-2025-centres-etrangers-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2025/francais-premiere-2025-centres-etrangers-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac de français",
+    "titre": "Asie",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/francais-premiere-2025-asie-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac de français",
+    "titre": "Polynésie",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/francais-premiere-2025-polynesie-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
     "examen": "Bac de français",
     "titre": "Métropole",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/francais-premiere-2026-metropole-sujet-officiel.pdf",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/francais-premiere-2024-metropole-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/francais-premiere-2024-metropole-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac de français",
+    "titre": "Amérique du Nord",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/francais-premiere-2024-amerique-nord-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac de français",
+    "titre": "Centres étrangers",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/francais-premiere-2024-centres-etrangers-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/francais-premiere-2024-centres-etrangers-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac de français",
+    "titre": "Asie",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/francais-premiere-2024-asie-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/francais-premiere-2024-asie-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac de français",
+    "titre": "Polynésie",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/francais-premiere-2024-polynesie-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac de français",
+    "titre": "Métropole",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/francais-premiere-2023-metropole-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/francais-premiere-2023-metropole-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac de français",
+    "titre": "Amérique du Nord",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/francais-premiere-2023-amerique-nord-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/francais-premiere-2023-amerique-nord-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac de français",
+    "titre": "Centres étrangers",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/francais-premiere-2023-centres-etrangers-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/francais-premiere-2023-centres-etrangers-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac de français",
+    "titre": "Asie",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/francais-premiere-2023-asie-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac de français",
+    "titre": "Polynésie",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/francais-premiere-2023-polynesie-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2022,
+    "examen": "Bac de français",
+    "titre": "Métropole",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/francais-premiere-2022-metropole-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2022/francais-premiere-2022-metropole-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2022,
+    "examen": "Bac de français",
+    "titre": "Amérique du Nord",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/francais-premiere-2022-amerique-nord-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2022,
+    "examen": "Bac de français",
+    "titre": "Centres étrangers",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/francais-premiere-2022-centres-etrangers-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2022/francais-premiere-2022-centres-etrangers-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2022,
+    "examen": "Bac de français",
+    "titre": "Asie",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/francais-premiere-2022-asie-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2022,
+    "examen": "Bac de français",
+    "titre": "Polynésie",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/francais-premiere-2022-polynesie-sujet-officiel.pdf",
     "corrige": null
    }
   ]
  },
  "ses": {
-  "intro": "Les sujets de spécialité SES du bac, session de métropole (jour 1 et jour 2), avec un corrigé quand il existe.",
+  "intro": "Les sujets de spécialité SES du bac (jour 1 et jour 2) : métropole depuis 2022, et les principaux centres à l'étranger depuis 2024, avec un corrigé quand il existe.",
   "sources": [
    {
     "nom": "sujetdebac.fr",
@@ -101,46 +381,74 @@
   ],
   "sujets": [
    {
-    "annee": 2022,
+    "annee": 2026,
     "examen": "Bac",
     "titre": "Métropole, jour 1",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-eco-sociales-2022-metropole-1-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-eco-sociales-2022-metropole-1-corrige-officiel.pdf"
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-eco-sociales-2026-metropole-1-sujet-officiel.pdf",
+    "corrige": null
    },
    {
-    "annee": 2022,
+    "annee": 2026,
     "examen": "Bac",
     "titre": "Métropole, jour 2",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-eco-sociales-2022-metropole-2-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-eco-sociales-2022-metropole-2-corrige-officiel.pdf"
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-eco-sociales-2026-metropole-2-sujet-officiel.pdf",
+    "corrige": null
    },
    {
-    "annee": 2023,
+    "annee": 2026,
     "examen": "Bac",
-    "titre": "Métropole, jour 1",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-eco-sociales-2023-metropole-1-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-eco-sociales-2023-metropole-1-corrige.pdf"
+    "titre": "Amérique du Nord, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-eco-sociales-2026-amerique-nord-1-sujet-officiel.pdf",
+    "corrige": null
    },
    {
-    "annee": 2023,
+    "annee": 2026,
     "examen": "Bac",
-    "titre": "Métropole, jour 2",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-eco-sociales-2023-metropole-2-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-eco-sociales-2023-metropole-2-corrige-officiel.pdf"
+    "titre": "Amérique du Nord, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-eco-sociales-2026-amerique-nord-2-sujet-officiel.pdf",
+    "corrige": null
    },
    {
-    "annee": 2024,
+    "annee": 2026,
     "examen": "Bac",
-    "titre": "Métropole, jour 1",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-metropole-1-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-metropole-1-corrige-officiel.pdf"
+    "titre": "Centres étrangers, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-eco-sociales-2026-centres-etranger-1-sujet-officiel.pdf",
+    "corrige": null
    },
    {
-    "annee": 2024,
+    "annee": 2026,
     "examen": "Bac",
-    "titre": "Métropole, jour 2",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-metropole-2-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-metropole-2-corrige-officiel.pdf"
+    "titre": "Centres étrangers, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-eco-sociales-2026-centres-etranger-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Asie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-eco-sociales-2026-asie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Asie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-eco-sociales-2026-asie-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-eco-sociales-2026-polynesie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-eco-sociales-2026-polynesie-2-sujet-officiel.pdf",
+    "corrige": null
    },
    {
     "annee": 2025,
@@ -157,23 +465,163 @@
     "corrige": null
    },
    {
-    "annee": 2026,
+    "annee": 2025,
     "examen": "Bac",
-    "titre": "Métropole, jour 1",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-eco-sociales-2026-metropole-1-sujet-officiel.pdf",
+    "titre": "Amérique du Nord, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-sciences-eco-sociales-2025-amerique-nord-1-sujet-officiel.pdf",
     "corrige": null
    },
    {
-    "annee": 2026,
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Amérique du Nord, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-sciences-eco-sociales-2025-amerique-nord-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Centres étrangers, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-sciences-eco-sociales-2025-centres-etranger-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Centres étrangers, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-sciences-eco-sociales-2025-centres-etranger-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Asie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-sciences-eco-sociales-2025-asie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Asie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-sciences-eco-sociales-2025-asie-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-sciences-eco-sociales-2025-polynesie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-sciences-eco-sociales-2025-polynesie-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-metropole-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-metropole-1-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2024,
     "examen": "Bac",
     "titre": "Métropole, jour 2",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-eco-sociales-2026-metropole-2-sujet-officiel.pdf",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-metropole-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-metropole-2-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Amérique du Nord, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-amerique-nord-1-sujet-officiel.pdf",
     "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Amérique du Nord, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-amerique-nord-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Centres étrangers, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-centres-etranger-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-centres-etranger-1-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Centres étrangers, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-centres-etranger-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-centres-etranger-2-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Asie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-asie-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-asie-1-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Asie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-asie-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-asie-2-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-polynesie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-eco-sociales-2024-polynesie-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-eco-sociales-2023-metropole-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-eco-sociales-2023-metropole-1-corrige.pdf"
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-eco-sociales-2023-metropole-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-eco-sociales-2023-metropole-2-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-eco-sociales-2022-metropole-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-eco-sociales-2022-metropole-1-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-eco-sociales-2022-metropole-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-eco-sociales-2022-metropole-2-corrige-officiel.pdf"
    }
   ]
  },
  "hggsp": {
-  "intro": "Les sujets de spécialité HGGSP du bac, session de métropole (jour 1 et jour 2).",
+  "intro": "Les sujets de spécialité HGGSP du bac (jour 1 et jour 2) : métropole depuis 2022, et les principaux centres à l'étranger depuis 2024, avec un corrigé quand il existe.",
   "sources": [
    {
     "nom": "sujetdebac.fr",
@@ -182,45 +630,73 @@
   ],
   "sujets": [
    {
-    "annee": 2022,
+    "annee": 2026,
     "examen": "Bac",
     "titre": "Métropole, jour 1",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-hg-geopolitique-sciences-po-2022-metropole-1-sujet-officiel.pdf",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-hg-geopolitique-sciences-po-2026-metropole-1-sujet-officiel.pdf",
     "corrige": null
    },
    {
-    "annee": 2022,
+    "annee": 2026,
     "examen": "Bac",
     "titre": "Métropole, jour 2",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-hg-geopolitique-sciences-po-2022-metropole-2-sujet-officiel.pdf",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-hg-geopolitique-sciences-po-2026-metropole-2-sujet-officiel.pdf",
     "corrige": null
    },
    {
-    "annee": 2023,
+    "annee": 2026,
     "examen": "Bac",
-    "titre": "Métropole, jour 1",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-hg-geopolitique-sciences-po-2023-metropole-1-sujet-officiel.pdf",
+    "titre": "Amérique du Nord, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-hg-geopolitique-sciences-po-2026-amerique-nord-1-sujet-officiel.pdf",
     "corrige": null
    },
    {
-    "annee": 2023,
+    "annee": 2026,
     "examen": "Bac",
-    "titre": "Métropole, jour 2",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-hg-geopolitique-sciences-po-2023-metropole-2-sujet-officiel.pdf",
+    "titre": "Amérique du Nord, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-hg-geopolitique-sciences-po-2026-amerique-nord-2-sujet-officiel.pdf",
     "corrige": null
    },
    {
-    "annee": 2024,
+    "annee": 2026,
     "examen": "Bac",
-    "titre": "Métropole, jour 1",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-hg-geopolitique-sciences-po-2024-metropole-1-sujet-officiel.pdf",
+    "titre": "Centres étrangers, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-hg-geopolitique-sciences-po-2026-centres-etranger-1-sujet-officiel.pdf",
     "corrige": null
    },
    {
-    "annee": 2024,
+    "annee": 2026,
     "examen": "Bac",
-    "titre": "Métropole, jour 2",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-hg-geopolitique-sciences-po-2024-metropole-2-sujet-officiel.pdf",
+    "titre": "Centres étrangers, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-hg-geopolitique-sciences-po-2026-centres-etranger-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Asie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-hg-geopolitique-sciences-po-2026-asie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Asie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-hg-geopolitique-sciences-po-2026-asie-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-hg-geopolitique-sciences-po-2026-polynesie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-hg-geopolitique-sciences-po-2026-polynesie-2-sujet-officiel.pdf",
     "corrige": null
    },
    {
@@ -238,23 +714,163 @@
     "corrige": null
    },
    {
-    "annee": 2026,
+    "annee": 2025,
     "examen": "Bac",
-    "titre": "Métropole, jour 1",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-hg-geopolitique-sciences-po-2026-metropole-1-sujet-officiel.pdf",
+    "titre": "Amérique du Nord, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-hg-geopolitique-sciences-po-2025-amerique-nord-1-sujet-officiel.pdf",
     "corrige": null
    },
    {
-    "annee": 2026,
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Amérique du Nord, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-hg-geopolitique-sciences-po-2025-amerique-nord-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Centres étrangers, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-hg-geopolitique-sciences-po-2025-centres-etranger-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Centres étrangers, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-hg-geopolitique-sciences-po-2025-centres-etranger-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Asie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-hg-geopolitique-sciences-po-2025-asie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Asie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-hg-geopolitique-sciences-po-2025-asie-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-hg-geopolitique-sciences-po-2025-polynesie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-hg-geopolitique-sciences-po-2025-polynesie-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-hg-geopolitique-sciences-po-2024-metropole-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
     "examen": "Bac",
     "titre": "Métropole, jour 2",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-hg-geopolitique-sciences-po-2026-metropole-2-sujet-officiel.pdf",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-hg-geopolitique-sciences-po-2024-metropole-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Amérique du Nord, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-hg-geopolitique-sciences-po-2024-amerique-nord-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Amérique du Nord, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-hg-geopolitique-sciences-po-2024-amerique-nord-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Centres étrangers, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-hg-geopolitique-sciences-po-2024-centres-etranger-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Centres étrangers, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-hg-geopolitique-sciences-po-2024-centres-etranger-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Asie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-hg-geopolitique-sciences-po-2024-asie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Asie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-hg-geopolitique-sciences-po-2024-asie-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-hg-geopolitique-sciences-po-2024-polynesie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-hg-geopolitique-sciences-po-2024-polynesie-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-hg-geopolitique-sciences-po-2023-metropole-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-hg-geopolitique-sciences-po-2023-metropole-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-hg-geopolitique-sciences-po-2022-metropole-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-hg-geopolitique-sciences-po-2022-metropole-2-sujet-officiel.pdf",
     "corrige": null
    }
   ]
  },
  "physique": {
-  "intro": "Les sujets de spécialité physique-chimie du bac, session de métropole (jour 1 et jour 2), avec un corrigé quand il existe.",
+  "intro": "Les sujets de spécialité physique-chimie du bac (jour 1 et jour 2) : métropole depuis 2022, et les principaux centres à l'étranger depuis 2024, avec un corrigé quand il existe.",
   "sources": [
    {
     "nom": "sujetdebac.fr",
@@ -263,46 +879,74 @@
   ],
   "sujets": [
    {
-    "annee": 2022,
+    "annee": 2026,
     "examen": "Bac",
     "titre": "Métropole, jour 1",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-physique-chimie-2022-metropole-1-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2022/spe-physique-chimie-2022-metropole-1-corrige.pdf"
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-physique-chimie-2026-metropole-1-sujet-officiel.pdf",
+    "corrige": null
    },
    {
-    "annee": 2022,
+    "annee": 2026,
     "examen": "Bac",
     "titre": "Métropole, jour 2",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-physique-chimie-2022-metropole-2-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2022/spe-physique-chimie-2022-metropole-2-corrige.pdf"
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-physique-chimie-2026-metropole-2-sujet-officiel.pdf",
+    "corrige": null
    },
    {
-    "annee": 2023,
+    "annee": 2026,
     "examen": "Bac",
-    "titre": "Métropole, jour 1",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-physique-chimie-2023-metropole-1-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/spe-physique-chimie-2023-metropole-1-corrige.pdf"
+    "titre": "Amérique du Nord, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-physique-chimie-2026-amerique-nord-1-sujet-officiel.pdf",
+    "corrige": null
    },
    {
-    "annee": 2023,
+    "annee": 2026,
     "examen": "Bac",
-    "titre": "Métropole, jour 2",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-physique-chimie-2023-metropole-2-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/spe-physique-chimie-2023-metropole-2-corrige.pdf"
+    "titre": "Amérique du Nord, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-physique-chimie-2026-amerique-nord-2-sujet-officiel.pdf",
+    "corrige": null
    },
    {
-    "annee": 2024,
+    "annee": 2026,
     "examen": "Bac",
-    "titre": "Métropole, jour 1",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-metropole-1-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-metropole-1-corrige.pdf"
+    "titre": "Centres étrangers, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-physique-chimie-2026-centres-etranger-1-sujet-officiel.pdf",
+    "corrige": null
    },
    {
-    "annee": 2024,
+    "annee": 2026,
     "examen": "Bac",
-    "titre": "Métropole, jour 2",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-metropole-2-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-metropole-2-corrige.pdf"
+    "titre": "Centres étrangers, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-physique-chimie-2026-centres-etranger-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Asie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-physique-chimie-2026-asie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Asie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-physique-chimie-2026-asie-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-physique-chimie-2026-polynesie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-physique-chimie-2026-polynesie-2-sujet-officiel.pdf",
+    "corrige": null
    },
    {
     "annee": 2025,
@@ -319,23 +963,163 @@
     "corrige": "https://www.sujetdebac.fr/annales-pdf/2025/spe-physique-chimie-2025-metropole-2-corrige.pdf"
    },
    {
-    "annee": 2026,
+    "annee": 2025,
     "examen": "Bac",
-    "titre": "Métropole, jour 1",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-physique-chimie-2026-metropole-1-sujet-officiel.pdf",
+    "titre": "Amérique du Nord, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-physique-chimie-2025-amerique-nord-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2025/spe-physique-chimie-2025-amerique-nord-1-corrige.pdf"
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Amérique du Nord, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-physique-chimie-2025-amerique-nord-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2025/spe-physique-chimie-2025-amerique-nord-2-corrige.pdf"
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Centres étrangers, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-physique-chimie-2025-centres-etranger-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2025/spe-physique-chimie-2025-centres-etranger-1-corrige.pdf"
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Centres étrangers, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-physique-chimie-2025-centres-etranger-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2025/spe-physique-chimie-2025-centres-etranger-2-corrige.pdf"
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Asie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-physique-chimie-2025-asie-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2025/spe-physique-chimie-2025-asie-1-corrige.pdf"
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Asie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-physique-chimie-2025-asie-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2025/spe-physique-chimie-2025-asie-2-corrige.pdf"
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-physique-chimie-2025-polynesie-1-sujet-officiel.pdf",
     "corrige": null
    },
    {
-    "annee": 2026,
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-physique-chimie-2025-polynesie-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-metropole-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-metropole-1-corrige.pdf"
+   },
+   {
+    "annee": 2024,
     "examen": "Bac",
     "titre": "Métropole, jour 2",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-physique-chimie-2026-metropole-2-sujet-officiel.pdf",
-    "corrige": null
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-metropole-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-metropole-2-corrige.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Amérique du Nord, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-amerique-nord-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-amerique-nord-1-corrige.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Amérique du Nord, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-amerique-nord-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-amerique-nord-2-corrige.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Centres étrangers, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-centres-etranger-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-centres-etranger-1-corrige.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Centres étrangers, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-centres-etranger-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-centres-etranger-2-corrige.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Asie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-asie-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-asie-1-corrige.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Asie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-asie-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-asie-2-corrige.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-polynesie-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-polynesie-1-corrige.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-polynesie-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-physique-chimie-2024-polynesie-2-corrige.pdf"
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-physique-chimie-2023-metropole-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/spe-physique-chimie-2023-metropole-1-corrige.pdf"
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-physique-chimie-2023-metropole-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/spe-physique-chimie-2023-metropole-2-corrige.pdf"
+   },
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-physique-chimie-2022-metropole-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2022/spe-physique-chimie-2022-metropole-1-corrige.pdf"
+   },
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-physique-chimie-2022-metropole-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2022/spe-physique-chimie-2022-metropole-2-corrige.pdf"
    }
   ]
  },
  "svt": {
-  "intro": "Les sujets de spécialité SVT du bac, session de métropole (jour 1 et jour 2), avec leur corrigé.",
+  "intro": "Les sujets de spécialité SVT du bac (jour 1 et jour 2) : métropole depuis 2022, et les principaux centres à l'étranger depuis 2024, avec un corrigé quand il existe.",
   "sources": [
    {
     "nom": "sujetdebac.fr",
@@ -344,46 +1128,74 @@
   ],
   "sujets": [
    {
-    "annee": 2022,
+    "annee": 2026,
     "examen": "Bac",
     "titre": "Métropole, jour 1",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-vie-terre-2022-metropole-1-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-vie-terre-2022-metropole-1-corrige.pdf"
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-vie-terre-2026-metropole-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-vie-terre-2026-metropole-1-corrige.pdf"
    },
    {
-    "annee": 2022,
+    "annee": 2026,
     "examen": "Bac",
     "titre": "Métropole, jour 2",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-vie-terre-2022-metropole-2-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-vie-terre-2022-metropole-2-corrige.pdf"
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-vie-terre-2026-metropole-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-vie-terre-2026-metropole-2-corrige.pdf"
    },
    {
-    "annee": 2023,
+    "annee": 2026,
     "examen": "Bac",
-    "titre": "Métropole, jour 1",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-vie-terre-2023-metropole-1-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-vie-terre-2023-metropole-1-corrige.pdf"
+    "titre": "Amérique du Nord, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-vie-terre-2026-amerique-nord-1-sujet-officiel.pdf",
+    "corrige": null
    },
    {
-    "annee": 2023,
+    "annee": 2026,
     "examen": "Bac",
-    "titre": "Métropole, jour 2",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-vie-terre-2023-metropole-2-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-vie-terre-2023-metropole-2-corrige.pdf"
+    "titre": "Amérique du Nord, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-vie-terre-2026-amerique-nord-2-sujet-officiel.pdf",
+    "corrige": null
    },
    {
-    "annee": 2024,
+    "annee": 2026,
     "examen": "Bac",
-    "titre": "Métropole, jour 1",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-vie-terre-2024-metropole-1-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-vie-terre-2024-metropole-1-corrige.pdf"
+    "titre": "Centres étrangers, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-vie-terre-2026-centres-etranger-1-sujet-officiel.pdf",
+    "corrige": null
    },
    {
-    "annee": 2024,
+    "annee": 2026,
     "examen": "Bac",
-    "titre": "Métropole, jour 2",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-vie-terre-2024-metropole-2-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-vie-terre-2024-metropole-2-corrige.pdf"
+    "titre": "Centres étrangers, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-vie-terre-2026-centres-etranger-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Asie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-vie-terre-2026-asie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Asie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-vie-terre-2026-asie-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-vie-terre-2026-polynesie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-vie-terre-2026-polynesie-2-sujet-officiel.pdf",
+    "corrige": null
    },
    {
     "annee": 2025,
@@ -400,18 +1212,151 @@
     "corrige": "https://www.sujetdebac.fr/annales-pdf/2025/spe-sciences-vie-terre-2025-metropole-2-corrige.pdf"
    },
    {
-    "annee": 2026,
+    "annee": 2025,
     "examen": "Bac",
-    "titre": "Métropole, jour 1",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-vie-terre-2026-metropole-1-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-vie-terre-2026-metropole-1-corrige.pdf"
+    "titre": "Amérique du Nord, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-sciences-vie-terre-2025-amerique-nord-1-sujet-officiel.pdf",
+    "corrige": null
    },
    {
-    "annee": 2026,
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Amérique du Nord, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-sciences-vie-terre-2025-amerique-nord-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Centres étrangers, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-sciences-vie-terre-2025-centres-etranger-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Asie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-sciences-vie-terre-2025-asie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Asie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-sciences-vie-terre-2025-asie-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-sciences-vie-terre-2025-polynesie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-sciences-vie-terre-2025-polynesie-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-vie-terre-2024-metropole-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-vie-terre-2024-metropole-1-corrige.pdf"
+   },
+   {
+    "annee": 2024,
     "examen": "Bac",
     "titre": "Métropole, jour 2",
-    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-vie-terre-2026-metropole-2-sujet-officiel.pdf",
-    "corrige": "https://www.sujetdebac.fr/annales-pdf/2026/spe-sciences-vie-terre-2026-metropole-2-corrige.pdf"
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-vie-terre-2024-metropole-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-vie-terre-2024-metropole-2-corrige.pdf"
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Amérique du Nord, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-vie-terre-2024-amerique-nord-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Amérique du Nord, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-vie-terre-2024-amerique-nord-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Centres étrangers, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-vie-terre-2024-centres-etranger-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Centres étrangers, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-vie-terre-2024-centres-etranger-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Asie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-vie-terre-2024-asie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Asie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-vie-terre-2024-asie-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-vie-terre-2024-polynesie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-sciences-vie-terre-2024-polynesie-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-vie-terre-2023-metropole-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-vie-terre-2023-metropole-1-corrige.pdf"
+   },
+   {
+    "annee": 2023,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-vie-terre-2023-metropole-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2023/spe-sciences-vie-terre-2023-metropole-2-corrige.pdf"
+   },
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Métropole, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-vie-terre-2022-metropole-1-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-vie-terre-2022-metropole-1-corrige-officiel.pdf"
+   },
+   {
+    "annee": 2022,
+    "examen": "Bac",
+    "titre": "Métropole, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-vie-terre-2022-metropole-2-sujet-officiel.pdf",
+    "corrige": "https://www.sujetdebac.fr/annales-pdf/2022/spe-sciences-vie-terre-2022-metropole-2-corrige-officiel.pdf"
    }
   ]
  },
@@ -492,6 +1437,55 @@
     "examen": "Bac",
     "titre": "Métropole, jour 2",
     "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-numerique-informatique-2026-metropole-2-sujet-officiel.pdf",
+    "corrige": null
+   }
+  ]
+ },
+ "anglais": {
+  "intro": "Des sujets officiels d'évaluation commune d'anglais (compréhension de l'oral, de l'écrit et expression écrite). En terminale, la vidéo de compréhension de l'oral est fournie à part.",
+  "sources": [
+   {
+    "nom": "sujetdebac.fr",
+    "page": "https://www.sujetdebac.fr/annales/sujets-e3c/langues-vivantes-anglais/"
+   }
+  ],
+  "sujets": [
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Terminale, sujet officiel n° 1 (avec vidéo)",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/langues-vivantes-anglais/e3c-langues-vivantes-anglais-terminale-specimen-1-sujet-officiel.pdf",
+    "corrige": null,
+    "media": "https://www.sujetdebac.fr/sujets-e3c-pdf/langues-vivantes-anglais/e3c-langues-vivantes-anglais-terminale-specimen-1-sujet-video.mp4"
+   },
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Terminale, sujet officiel n° 2 (avec vidéo)",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/langues-vivantes-anglais/e3c-langues-vivantes-anglais-terminale-specimen-2-sujet-officiel.pdf",
+    "corrige": null,
+    "media": "https://www.sujetdebac.fr/sujets-e3c-pdf/langues-vivantes-anglais/e3c-langues-vivantes-anglais-terminale-specimen-2-sujet-video.mp4"
+   },
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Terminale, sujet officiel n° 3 (avec vidéo)",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/langues-vivantes-anglais/e3c-langues-vivantes-anglais-terminale-specimen-3-sujet-officiel-a.pdf",
+    "corrige": null,
+    "media": "https://www.sujetdebac.fr/sujets-e3c-pdf/langues-vivantes-anglais/e3c-langues-vivantes-anglais-terminale-specimen-3-sujet-video.mp4"
+   },
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Première, sujet officiel n° 1",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/langues-vivantes-anglais/e3c-langues-vivantes-anglais-premiere-t3-specimen-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Première, sujet officiel n° 2",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/langues-vivantes-anglais/e3c-langues-vivantes-anglais-premiere-t3-specimen-2-sujet-officiel.pdf",
     "corrige": null
    }
   ]
