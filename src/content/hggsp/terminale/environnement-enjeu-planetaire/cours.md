@@ -54,6 +54,11 @@ Aux **États-Unis**, la création du parc national de **Yellowstone** en 1872 in
 
 En 1962, la biologiste **Rachel Carson** publie *Printemps silencieux*, qui dénonce les effets des pesticides comme le DDT sur les oiseaux et la santé. Le livre a un écho considérable. En 1972, le **rapport Meadows**, commandé par le Club de Rome, intitulé *Les Limites à la croissance*, alerte sur les conséquences d'une croissance infinie dans un monde fini. La même année, la conférence de **Stockholm** est la première grande conférence de l'ONU sur l'environnement.
 
+<figure class="document">
+<a href="/documents/hggsp/terminale/environnement-enjeu-planetaire-1.webp"><img src="/documents/hggsp/terminale/environnement-enjeu-planetaire-1.webp" width="960" height="658" alt="Peinture dans un cadre doré : un canyon aux parois jaunes et blanches, une cascade au fond, des pins au premier plan." loading="lazy" decoding="async"></a>
+<figcaption><strong>The Grand Canyon of the Yellowstone, Thomas Moran, 1872.</strong> Moran accompagne l'expédition qui explore la région en 1871. Ses images aident à convaincre le Congrès de créer le parc en 1872, et le Congrès achète ce tableau la même année. La nature devient un paysage national à protéger. <span class="credit">Thomas Moran (Smithsonian American Art Museum). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Smithsonian-Moran-The_Grand_Canyon_of_the_Yellowstone-2283.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## 3. Le climat, un enjeu planétaire
 
 Le **GIEC**, créé en 1988, établit que le réchauffement actuel est dû aux activités humaines. La Terre s'est réchauffée d'environ 1,2 à 1,3 °C depuis l'ère préindustrielle. Les conséquences sont multiples : vagues de chaleur, sécheresses, montée du niveau des mers, perte de biodiversité.

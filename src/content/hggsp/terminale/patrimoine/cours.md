@@ -56,6 +56,11 @@ Après 1945, l'idée d'un **patrimoine de l'humanité** s'impose. En 1960, l'UNE
 
 Détruire le patrimoine, c'est attaquer l'**identité** d'un peuple et sa mémoire. C'est aussi un message adressé au monde. À l'inverse, la reconstruction est un acte politique : la vieille ville de Varsovie, détruite par les nazis, est reconstruite après 1945 ; le pont de Mostar, détruit en 1993 pendant la guerre de Bosnie, est rebâti en 2004.
 
+<figure class="document">
+<a href="/documents/hggsp/terminale/patrimoine-1.webp"><img src="/documents/hggsp/terminale/patrimoine-1.webp" width="960" height="792" alt="Deux photographies côte à côte : à gauche, une statue géante de Bouddha sculptée dans une falaise ; à droite, la même niche vide après sa destruction." loading="lazy" decoding="async"></a>
+<figcaption><strong>Le grand bouddha de Bamiyan en 1963 et la niche vide après 2001.</strong> La statue, haute d'environ 55 mètres, avait été taillée dans la falaise il y a près de 1 500 ans. Il ne reste que la niche. Le site est inscrit au patrimoine mondial en 2003, après sa destruction. <span class="credit">UNESCO/A. Lezine, Tsui et autres contributeurs de Wikimedia Commons. <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="license noopener">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Taller_Buddha_of_Bamiyan_before_and_after_destruction.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## 3. Valoriser le patrimoine
 
 Le patrimoine est une ressource économique : il attire des **touristes** et fait vivre des territoires. L'inscription à l'UNESCO est recherchée comme un label. Mais le **surtourisme** menace certains sites (Venise, Dubrovnik), qui limitent désormais l'accès.
