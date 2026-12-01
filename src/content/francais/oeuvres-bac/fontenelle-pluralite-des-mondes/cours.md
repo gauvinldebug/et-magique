@@ -46,6 +46,11 @@ Le livre est divisé en **soirs**. Chaque soir, la conversation avance : le Sole
 > « Je me figure toujours que la nature est un grand spectacle qui ressemble à celui de l'opéra. Du lieu où vous êtes à l'opéra, vous ne voyez pas le théâtre tout à fait comme il est. »
 > <cite>Fontenelle, Entretiens sur la pluralité des mondes, premier soir (1686)</cite>
 
+<figure class="document">
+<a href="/documents/francais/oeuvres-bac/fontenelle-pluralite-des-mondes-1.webp"><img src="/documents/francais/oeuvres-bac/fontenelle-pluralite-des-mondes-1.webp" width="500" height="780" alt="Gravure : un homme et une femme assis dans un jardin, la nuit, sous un grand schéma du système solaire avec le Soleil au centre et les planètes sur leurs orbites." loading="lazy" decoding="async"></a>
+<figcaption><strong>Frontispice d'une édition des Entretiens sur la pluralité des mondes.</strong> La scène résume le livre : un philosophe et une marquise dans un parc, le soir, et au-dessus d'eux le système de Copernic, avec le Soleil au centre. <span class="credit">Gravure anonyme. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Conversations_on_the_Plurality_of_Worlds_frontpiece.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : le philosophe explique l'astronomie à la marquise en partant de quelque chose qu'elle connaît, l'opéra de l'époque, avec ses machines cachées qui font voler les acteurs. Le spectateur voit Phaéton s'envoler, mais il ne voit pas les cordes et les contrepoids. Les savants sont ceux qui veulent voir les **machines** de la nature. La comparaison rend accessible une idée difficile : les apparences (le Soleil qui semble tourner autour de la Terre) ne disent pas la vérité. C'est le principe de la **vulgarisation** : expliquer la science sans jargon, par des images.
 
 ## Les soirs, un à un

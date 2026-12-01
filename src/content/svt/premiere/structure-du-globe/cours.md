@@ -67,6 +67,11 @@ Cette limite correspond à peu près à l'isotherme **1 300 °C**.
 
 En 1914, Beno Gutenberg étudie les enregistrements de nombreux séismes. Il remarque qu'entre environ 105° et 143° de distance angulaire du foyer, les sismographes ne reçoivent pas d'ondes P directes. Au-delà de 143°, elles réapparaissent, en retard.
 
+<figure class="document">
+<a href="/documents/svt/premiere/structure-du-globe-1.webp"><img src="/documents/svt/premiere/structure-du-globe-1.webp" width="685" height="1000" alt="Portrait photographique sépia d&#x27;une femme aux cheveux courts, en veste sombre et chemisier clair." loading="lazy" decoding="async"></a>
+<figcaption><strong>Inge Lehmann, sismologue danoise, en 1932.</strong> Quatre ans après ce portrait, elle publie l'article qui révèle la graine solide au centre du noyau. <span class="credit">Even Neuhaus. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Inge_Lehman.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : à une profondeur d'environ 2 900 km, les ondes P changent brusquement de vitesse et sont déviées. Les ondes S, qui ne traversent pas les liquides, disparaissent au-delà : le **noyau externe est liquide**. En 1936, Inge Lehmann détecte des ondes faibles dans la zone d'ombre et en déduit un **noyau interne solide**.
 
 ## Retour au problème
