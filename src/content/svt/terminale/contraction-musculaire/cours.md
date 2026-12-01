@@ -71,6 +71,11 @@ En 1954, deux équipes, celle d'Andrew Huxley et celle d'Hugh Huxley et Jean Han
 | bande I (filaments fins seuls) | raccourcit |
 | zone H (centre, filaments épais seuls) | raccourcit, peut disparaître |
 
+<figure class="document">
+<a href="/documents/svt/terminale/contraction-musculaire-1.webp"><img src="/documents/svt/terminale/contraction-musculaire-1.webp" width="960" height="703" alt="Image en noir et blanc au microscope électronique : des bandes claires et sombres répétées régulièrement, coupées par des lignes sombres transversales." loading="lazy" decoding="async"></a>
+<figcaption><strong>Muscle squelettique humain, microscope électronique à transmission.</strong> Chaque motif répété entre deux lignes sombres (les stries Z) est un sarcomère. Les bandes sombres sont les bandes A, les zones claires les bandes I. La traînée claire en diagonale est un capillaire. <span class="credit">Louisa Howard (Dartmouth College). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Human_skeletal_muscle_tissue_1_-_TEM.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : les filaments ne raccourcissent pas eux-mêmes. Les filaments fins **glissent** entre les filaments épais, vers le centre du sarcomère, et le chevauchement augmente.
 
 ## Retour au problème

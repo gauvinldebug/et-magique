@@ -56,6 +56,11 @@ Ces comportements peuvent **isoler** des populations (deux groupes d'oiseaux au 
 
 En Angleterre, dans les années 1920, le lait est livré à l'aube devant les portes, dans des bouteilles fermées par une capsule de métal. En 1921, près de Southampton, on observe des mésanges qui percent la capsule pour boire la crème. En 1949, les ornithologues James Fisher et Robert Hinde rassemblent les témoignages : le comportement s'est répandu dans des dizaines de villes, par foyers distincts qui s'étendent peu à peu.
 
+<figure class="document">
+<a href="/documents/svt/terminale/autres-mecanismes-de-diversite-1.webp"><img src="/documents/svt/terminale/autres-mecanismes-de-diversite-1.webp" width="960" height="795" alt="Photographie : une mésange bleue, perchée sur un nichoir en bois, nourrit un petit qui sort la tête par le trou." loading="lazy" decoding="async"></a>
+<figcaption><strong>Une mésange bleue nourrit son petit.</strong> Les jeunes mésanges apprennent beaucoup en regardant les adultes, ce qui explique qu'un comportement nouveau puisse se répandre si vite. <span class="credit">Daniel Schwen. <a href="http://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="license noopener">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Parus_caeruleus_feeding.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : le comportement se propage trop vite et de façon trop localisée pour venir d'une mutation. Les mésanges l'apprennent en observant leurs voisines : c'est une **transmission culturelle**, possible chez les animaux et pas seulement chez l'humain.
 
 

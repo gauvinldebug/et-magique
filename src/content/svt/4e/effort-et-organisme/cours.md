@@ -44,6 +44,11 @@ Le glucose est stocké dans le foie et les muscles ; le dioxygène, lui, n'est p
 
 Tout cela sert à **apporter plus de dioxygène et de glucose** aux muscles, et à **évacuer plus vite** le dioxyde de carbone.
 
+<figure class="document">
+<a href="/documents/svt/4e/effort-et-organisme-1.webp"><img src="/documents/svt/4e/effort-et-organisme-1.webp" width="960" height="743" alt="Photographie : trois coureurs en maillot et dossard courent dans une rue, l&#x27;un tient une gourde." loading="lazy" decoding="async"></a>
+<figcaption><strong>Coureurs au marathon de Berlin, 2015.</strong> Pendant plus de deux heures, leurs muscles consomment du dioxygène et du glucose sans interruption. Le cœur et la respiration s'accélèrent pour suivre, et ils boivent pour compenser l'eau perdue en transpirant. <span class="credit">Denis Barthel. <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="license noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Berlin-Marathon_2015_Runners_14.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## Le trajet du dioxygène
 
 1. L'air entre par le nez ou la bouche, descend la trachée et les bronches jusqu'aux **alvéoles pulmonaires**.
