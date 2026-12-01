@@ -63,6 +63,16 @@ La nomenclature de l'Insee, rénovée en 2020, distingue six groupes pour les ac
 
 </div>
 
+<figure class="document">
+<a href="/documents/ses/terminale/structure-sociale-1.webp"><img src="/documents/ses/terminale/structure-sociale-1.webp" width="697" height="1000" alt="Photographie ancienne : un homme âgé à barbe et cheveux blancs abondants, assis dans un fauteuil, en redingote." loading="lazy" decoding="async"></a>
+<figcaption><strong>Karl Marx (1818-1883), photographie de John Mayall, Londres, 1875.</strong> Marx écrit Le Capital à Londres, en observant l'industrie anglaise de son temps. Pour lui, la société se divise d'abord en deux classes opposées par la propriété des usines et des machines. <span class="credit">John Mayall. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Karl_Marx_001.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+<figure class="document">
+<a href="/documents/ses/terminale/structure-sociale-2.webp"><img src="/documents/ses/terminale/structure-sociale-2.webp" width="731" height="1000" alt="Photographie en noir et blanc d&#x27;un homme barbu au regard sévère, en costume sombre et col blanc." loading="lazy" decoding="async"></a>
+<figcaption><strong>Max Weber (1864-1920), photographie d'Ernst Gottmann, 1918.</strong> Weber est sociologue et économiste allemand, une génération après Marx. Il ajoute au revenu le prestige et le pouvoir : on peut être riche sans être respecté, ou influent sans être riche. <span class="credit">Ernst Gottmann. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Max_Weber,_1918.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## 4. Moyennisation ou persistance des classes ?
 
 Dans les années 1980, le sociologue **Henri Mendras** décrit une société en forme de **toupie** : une large classe moyenne au centre, des extrémités plus étroites. Les modes de vie se rapprochent (voiture, télévision, vacances), les conflits de classe s'apaisent.
