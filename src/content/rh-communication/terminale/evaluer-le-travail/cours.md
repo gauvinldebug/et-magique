@@ -1,12 +1,12 @@
 ---
 titre: "Peut-on tout évaluer dans le travail ?"
 court: "Évaluer le travail"
-description: "Ressources humaines et communication terminale STMG, thème 1.2 : modes d'évaluation professionnelle (résultats, compétences, potentiel), entretien annuel d'évaluation, entretien professionnel obligatoire tous les deux ans, état des lieux à six ans, bilan de compétences, objectivité de l'évaluation. Exercices corrigés. Ressources humaines et communication terminale STMG."
+description: "Ressources humaines et communication terminale STMG, thème 1.2 : modes d'évaluation professionnelle (résultats, compétences, potentiel), entretien annuel d'évaluation, entretien de parcours professionnel obligatoire tous les quatre ans, état des lieux à huit ans, bilan de compétences, objectivité de l'évaluation. Exercices corrigés. Ressources humaines et communication terminale STMG."
 ordre: 2
 publie: 2026-11-28T13:02:00
 video:
   youtube: ""
-piege: "**L'entretien professionnel n'est pas l'entretien d'évaluation.** L'entretien d'évaluation (ou entretien annuel) porte sur les **résultats** de l'année et n'est pas obligatoire. L'entretien professionnel, obligatoire **tous les deux ans**, porte sur les **perspectives d'évolution** du salarié (qualifications, formation, projet) et ne doit pas servir à juger son travail."
+piege: "**L'entretien de parcours professionnel n'est pas l'entretien d'évaluation.** L'entretien d'évaluation (ou entretien annuel) porte sur les **résultats** de l'année et n'est pas obligatoire. L'entretien de parcours professionnel, obligatoire **tous les quatre ans**, porte sur les **perspectives d'évolution** du salarié (qualifications, formation, projet) et ne doit pas servir à juger son travail."
 pdf:
   cours: /pdf/rh-communication/terminale/evaluer-le-travail-cours.pdf
   fiche: /pdf/rh-communication/terminale/evaluer-le-travail-fiche.pdf
@@ -16,7 +16,7 @@ suivant: formation-et-employabilite
 
 ## Ce que tu vas comprendre
 
-Évaluer le travail sert à piloter l'organisation, à reconnaître les efforts, à décider des formations et des promotions. Mais le travail ne se réduit pas toujours à des chiffres, et l'évaluation risque de glisser vers un jugement subjectif de la personne. Ce chapitre présente ce qu'on évalue (**résultats**, **compétences**, **potentiel**), les dispositifs (**entretien d'évaluation**, **entretien professionnel**, **bilan de compétences**) et les conditions d'une évaluation juste.
+Évaluer le travail sert à piloter l'organisation, à reconnaître les efforts, à décider des formations et des promotions. Mais le travail ne se réduit pas toujours à des chiffres, et l'évaluation risque de glisser vers un jugement subjectif de la personne. Ce chapitre présente ce qu'on évalue (**résultats**, **compétences**, **potentiel**), les dispositifs (**entretien d'évaluation**, **entretien de parcours professionnel**, **bilan de compétences**) et les conditions d'une évaluation juste.
 
 ## L'idée : le bulletin scolaire
 
@@ -28,7 +28,7 @@ Un bulletin donne des notes (les résultats), mais aussi des appréciations sur 
 
 - **Évaluation professionnelle** : appréciation du travail d'une personne, de ses compétences ou de son potentiel, selon des critères définis.
 - **Entretien d'évaluation** (entretien annuel) : échange entre le salarié et son responsable sur les résultats de l'année et les objectifs de la suivante. Facultatif.
-- **Entretien professionnel** : entretien obligatoire, tous les deux ans, consacré aux perspectives d'évolution professionnelle du salarié.
+- **Entretien de parcours professionnel** : entretien obligatoire, tous les quatre ans, consacré aux perspectives d'évolution professionnelle du salarié.
 - **Bilan de compétences** : démarche à l'initiative du salarié, menée par un organisme extérieur, pour analyser ses compétences et définir un projet professionnel.
 
 </div>
@@ -56,7 +56,7 @@ Certaines dimensions résistent à la mesure : l'entraide, la créativité, le t
 
 - **Le suivi régulier** : tableaux de bord, points d'équipe.
 - **L'entretien d'évaluation annuel** : bilan de l'année, fixation d'objectifs, souvent lié aux primes. Non obligatoire mais très répandu.
-- **L'entretien professionnel** : obligatoire tous les **deux ans** pour chaque salarié, et à son retour après certaines absences (congé maternité, longue maladie). Tous les **six ans**, un **état des lieux récapitulatif** vérifie que le salarié a bénéficié des entretiens et d'au moins une formation ou une progression.
+- **L'entretien de parcours professionnel** : il a remplacé l'entretien professionnel avec la loi du 24 octobre 2025. Il a lieu dans la première année suivant l'embauche, puis tous les **quatre ans** (il était tous les deux ans avant la réforme), et au retour après certaines absences (congé maternité, longue maladie). Tous les **huit ans**, un **état des lieux récapitulatif** vérifie que le salarié a bénéficié des entretiens et d'au moins une formation ou une progression.
 - **Le bilan de compétences** : demandé par le salarié lui-même, réalisé par un prestataire extérieur, confidentiel. Il peut être financé par le compte personnel de formation.
 
 </div>
@@ -84,6 +84,6 @@ Dans une agence bancaire, la conseillère Inès est évaluée uniquement sur le 
 
 ## Les pièges
 
-- Confondre entretien professionnel (perspectives, obligatoire) et entretien d'évaluation (résultats, facultatif).
+- Confondre entretien de parcours professionnel (perspectives, obligatoire) et entretien d'évaluation (résultats, facultatif).
 - Croire que le bilan de compétences est imposé par l'employeur.
 - Penser que tout ce qui compte se mesure.

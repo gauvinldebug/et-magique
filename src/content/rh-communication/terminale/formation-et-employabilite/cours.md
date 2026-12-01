@@ -44,7 +44,7 @@ Un téléphone sans mises à jour fonctionne encore quelques années, puis les a
 
 </div>
 
-Les besoins de formation sont repérés notamment lors de l'**entretien professionnel**.
+Les besoins de formation sont repérés notamment lors de l'**entretien de parcours professionnel**.
 
 ## 2. Une initiative partagée
 
