@@ -38,6 +38,11 @@ Une goutte d'huile tombée sur une nappe s'étend en cercles de plus en plus lar
 
 </div>
 
+<figure class="document">
+<a href="/documents/histoire/3e/aires-urbaines-1.webp"><img src="/documents/histoire/3e/aires-urbaines-1.webp" width="960" height="720" alt="Vue d&#x27;avion de Toulouse : la ville dense au bord de la Garonne, entourée d&#x27;espaces moins bâtis" loading="lazy" decoding="async"></a>
+<figcaption><strong>Vue aérienne de Toulouse</strong> Toulouse vue d'avion en 2015. Au centre, les immeubles serrés de la ville-centre le long de la Garonne. En s'éloignant, le bâti devient plus lâche : c'est la banlieue, puis le périurbain. Toulouse est l'une des aires urbaines qui grandissent le plus vite en France. <span class="credit">Handelsgeselschaft. <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="license noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_Toulouse.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## La périurbanisation
 
 Depuis les années 1970, beaucoup de familles quittent la ville pour s'installer dans le périurbain. Pourquoi ?

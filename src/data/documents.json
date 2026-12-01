@@ -468,6 +468,18 @@
   "hauteur": 792
  },
  {
+  "src": "/documents/histoire/3e/aires-urbaines-1.webp",
+  "cible": "histoire/3e/aires-urbaines",
+  "titre": "Vue aérienne de Toulouse",
+  "auteur": "Handelsgeselschaft",
+  "date": "2015",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_Toulouse.jpg",
+  "largeur": 960,
+  "hauteur": 720
+ },
+ {
   "src": "/documents/histoire/3e/amenager-le-territoire-1.webp",
   "cible": "histoire/3e/amenager-le-territoire",
   "titre": "Un TGV sur le viaduc de Cize-Bolozon",
@@ -526,6 +538,18 @@
   "source": "https://commons.wikimedia.org/wiki/File:Ludwig_HOHLWEIN_Bund_Deutscher_M%C3%A4del_in_der_Hitler_Jugend_BDM_Mitgliederwerbung_Hitler-Jugend_1933_Ansichtskarte_Propaganda_Drittes_Reich_Nazi_Germany_Picture_postcard_Public_Domain_No_known_copyright_627900-000013.jpg",
   "largeur": 713,
   "hauteur": 1000
+ },
+ {
+  "src": "/documents/histoire/3e/espaces-de-faible-densite-1.webp",
+  "cible": "histoire/3e/espaces-de-faible-densite",
+  "titre": "Le plateau de l'Aubrac",
+  "auteur": "Krzysztof Golik",
+  "date": "2017",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Aubrac_plateau_in_Massif_Central_01.jpg",
+  "largeur": 960,
+  "hauteur": 640
  },
  {
   "src": "/documents/histoire/3e/espaces-productifs-1.webp",
@@ -2602,6 +2626,18 @@
   "source": "https://commons.wikimedia.org/wiki/File:Huelgoat_-_Chaos_01.jpg",
   "largeur": 960,
   "hauteur": 640
+ },
+ {
+  "src": "/documents/svt/seconde/l-adn-1.webp",
+  "cible": "svt/seconde/l-adn",
+  "titre": "Pièces du modèle d'ADN de Watson et Crick, 1953",
+  "auteur": "Science Museum, Londres",
+  "date": "1953",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Template_from_Crick_and_Watson%E2%80%99s_DNA_molecular_model,_1953._(9660573227).jpg",
+  "largeur": 960,
+  "hauteur": 746
  },
  {
   "src": "/documents/svt/seconde/metabolisme-cellulaire-1.webp",
