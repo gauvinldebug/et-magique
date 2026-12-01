@@ -50,6 +50,11 @@ Pendant l'**exode rural** du XIXe siècle et des Trente Glorieuses, les habitant
 
 </div>
 
+<figure class="document">
+<a href="/documents/histoire/3e/espaces-de-faible-densite-1.webp"><img src="/documents/histoire/3e/espaces-de-faible-densite-1.webp" width="960" height="640" alt="Prairie clôturée du plateau de l&#x27;Aubrac, collines et ciel nuageux, sans aucune maison" loading="lazy" decoding="async"></a>
+<figcaption><strong>Le plateau de l'Aubrac, dans le Massif central</strong> Le plateau de l'Aubrac, entre Aveyron, Lozère et Cantal. Des prairies à perte de vue, des clôtures pour le bétail et presque aucune maison : c'est un espace de faible densité. L'élevage y produit une viande et un fromage sous label de qualité, et le tourisme vert attire les randonneurs. <span class="credit">Krzysztof Golik. <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="license noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Aubrac_plateau_in_Massif_Central_01.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## Un renouveau inégal
 
 Depuis les années 1990, de nombreuses communes rurales regagnent des habitants. Les **néo-ruraux** (citadins qui s'installent à la campagne), les retraités et, depuis 2020, des **télétravailleurs** cherchent un cadre de vie plus calme et un logement moins cher. Mais ce renouveau concerne surtout les espaces proches des villes, des littoraux ou bien desservis. Les espaces les plus isolés continuent parfois de perdre des habitants.

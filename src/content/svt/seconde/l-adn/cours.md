@@ -68,6 +68,11 @@ Les deux brins sont **complémentaires** : en face d'un A, il y a toujours un T 
 
 Cette complémentarité permet de **copier** l'ADN : lors de la réplication, avant la division d'une cellule, les deux brins se séparent et chacun sert de modèle pour fabriquer un nouveau brin. Chaque cellule fille reçoit ainsi une copie conforme de l'information génétique.
 
+<figure class="document">
+<a href="/documents/svt/seconde/l-adn-1.webp"><img src="/documents/svt/seconde/l-adn-1.webp" width="960" height="746" alt="Plaque de métal découpée portant la lettre A, une pièce du modèle d&#x27;ADN de 1953" loading="lazy" decoding="async"></a>
+<figcaption><strong>Une pièce du modèle d'ADN de Watson et Crick, 1953</strong> En 1953, James Watson et Francis Crick construisent à Cambridge une grande maquette de l'ADN avec des plaques de métal et des tiges. Chaque plaque représente une base. Celle-ci porte la lettre A, pour adénine. Leur modèle en double hélice s'appuie aussi sur les clichés aux rayons X de Rosalind Franklin. <span class="credit">Science Museum, Londres. <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="license noopener">CC BY-SA 2.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Template_from_Crick_and_Watson%E2%80%99s_DNA_molecular_model,_1953._(9660573227).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## Gène, allèle, chromosome
 
 <div class="encadre">
