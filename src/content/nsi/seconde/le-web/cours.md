@@ -30,6 +30,17 @@ Le **Web** (World Wide Web) a été inventé en 1989 au CERN par Tim Berners-Lee
 
 </div>
 
+## Document : le premier serveur web
+
+<figure class="document">
+<a href="/documents/nsi/seconde/le-web-1.webp"><img src="/documents/nsi/seconde/le-web-1.webp" width="960" height="720" alt="Photographie d&#x27;un ordinateur noir en forme de cube, à côté d&#x27;un écran et d&#x27;un clavier, avec une étiquette collée sur la machine." loading="lazy" decoding="async"></a>
+<figcaption><strong>L'ordinateur NeXT utilisé par Tim Berners-Lee au CERN, exposé au musée du CERN.</strong> <span class="credit">Coolcaesar (Wikipédia en anglais). <a href="http://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="license noopener">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+À la fin de 1990, au CERN, près de Genève, Tim Berners-Lee fait tourner sur cet ordinateur le premier serveur web et le premier navigateur. Une étiquette collée sur la machine demande de ne pas l'éteindre.
+
+**Ce que montre ce document** : le Web a commencé sur une seule machine. Si on l'éteignait, il n'y avait plus de Web. Aujourd'hui, les pages sont réparties sur des millions de serveurs, mais le principe est le même : un **serveur** attend les requêtes et renvoie des pages à des **clients**.
+
 ## L'adresse d'une page : l'URL
 
 Une **URL** indique où trouver une ressource. Dans `https://www.exemple.fr/sport/foot.html` :

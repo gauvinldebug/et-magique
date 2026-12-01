@@ -32,6 +32,17 @@ Imagine que tu envoies un meuble en kit par la poste. Tu le découpes en petits 
 
 Aucun ordinateur ne dirige Internet. Si un câble est coupé, les données passent par un autre chemin.
 
+## Document : ARPANET, l'ancêtre d'Internet
+
+<figure class="document">
+<a href="/documents/nsi/seconde/internet-1.webp"><img src="/documents/nsi/seconde/internet-1.webp" width="960" height="687" alt="Schéma : des dizaines de boîtes portant des noms d&#x27;universités et de centres de recherche américains, reliées par des lignes." loading="lazy" decoding="async"></a>
+<figcaption><strong>Carte logique du réseau ARPANET, mars 1977.</strong> <span class="credit">ARPANET. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Arpanet_logical_map,_march_1977.png" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+ARPANET est lancé en 1969 aux États-Unis avec quatre ordinateurs. Huit ans plus tard, il relie plusieurs dizaines de sites, presque tous des universités, des laboratoires et des centres militaires.
+
+**Ce que montre ce document** : il n'y a pas de centre. Chaque site est relié à plusieurs voisins, si bien qu'un message peut prendre plusieurs chemins. Si une ligne est coupée, les paquets passent ailleurs. C'est le principe qu'Internet a gardé : un **réseau de réseaux** sans chef d'orchestre.
+
 ## Les adresses IP
 
 Chaque machine connectée possède une **adresse IP**. En version 4, c'est une suite de 4 nombres entre 0 et 255, par exemple `192.168.1.12`. Il existe environ 4 milliards d'adresses IPv4, ce qui ne suffit plus : la version 6 (IPv6) utilise des adresses beaucoup plus longues.

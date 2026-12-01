@@ -86,6 +86,17 @@ Une ligne de champ est une courbe tangente au champ en chacun de ses points, ori
 - Autour d'une charge négative, elles **arrivent** sur la charge.
 - Autour de la Terre, les lignes du champ de gravitation pointent vers son centre.
 
+## Document : des lignes de champ qu'on peut voir
+
+<figure class="document">
+<a href="/documents/physique/premiere/interactions-et-champs-1.webp"><img src="/documents/physique/premiere/interactions-et-champs-1.webp" width="960" height="982" alt="Photographie ancienne : de la limaille de fer dessine des courbes serrées entre deux aimants posés sous une feuille." loading="lazy" decoding="async"></a>
+<figcaption><strong>Limaille de fer saupoudrée autour de deux aimants.</strong> <span class="credit">Tangopaso. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Field_lines_around_magnets.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+Chaque grain de limaille s'aimante et s'oriente comme une minuscule boussole, dans la direction du champ magnétique à l'endroit où il se trouve. Les grains s'alignent alors en chaînes.
+
+**Ce que montre ce document** : les chaînes de limaille dessinent les **lignes de champ**. Elles sont serrées près des pôles, où le champ est intense, et s'écartent plus loin, où il faiblit. C'est la même idée que pour les champs électrique et de gravitation : on ne voit pas le champ lui-même, mais on voit son effet sur des objets placés dedans.
+
 ## Le condensateur plan : un champ uniforme
 
 Deux plaques métalliques parallèles, distantes de $d$, reliées à une tension $U$. Entre les plaques, loin des bords, le champ est **uniforme** : même direction, même sens, même valeur partout.

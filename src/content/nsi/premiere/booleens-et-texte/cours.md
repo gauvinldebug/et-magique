@@ -41,6 +41,17 @@ Le **ou exclusif** (XOR) est vrai quand exactement un des deux est vrai.
 
 En Python, `and` et `or` sont **paresseux** : dans `a and b`, si `a` est faux, `b` n'est même pas évalué. C'est utile pour écrire `i < len(t) and t[i] > 0` sans risquer de sortir du tableau.
 
+## Document : George Boole
+
+<figure class="document">
+<a href="/documents/nsi/premiere/booleens-et-texte-1.webp"><img src="/documents/nsi/premiere/booleens-et-texte-1.webp" width="745" height="1000" alt="Gravure : portrait d&#x27;un homme aux cheveux bruns, en veste sombre et nœud de cravate." loading="lazy" decoding="async"></a>
+<figcaption><strong>George Boole (1815-1864), mathématicien anglais.</strong> <span class="credit">Gravure anonyme. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_George_Boole.png" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+En 1854, George Boole publie *Les Lois de la pensée*. Il y traite les raisonnements comme des calculs, avec des valeurs qui ne peuvent être que vraies ou fausses, et des opérations comme ET, OU, NON.
+
+**Ce que montre ce document** : le type `bool` porte son nom. Boole travaille sur la logique, pas sur les machines. Il faudra attendre 1937 pour que Claude Shannon montre que cette algèbre décrit exactement les circuits électriques à interrupteurs, et donc les futurs processeurs.
+
 ## Encoder le texte
 
 - **ASCII** (1963) : 128 caractères codés sur 7 bits, lettres anglaises sans accents. `A` = 65, `a` = 97, `0` = 48.
