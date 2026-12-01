@@ -83,7 +83,7 @@ import Reprendre from './Reprendre.astro';
               </li>
             ))}
           </ol>
-          {!niveau && liste.length > LIMITE && <a class="mv-tout" href={`${base}/${n.slug}/`}>Les {liste.length} chapitres de {n.nom} →</a>}
+          {!niveau && liste.length > LIMITE && <a class="mv-tout" href={`${base}/${n.slug}/`}>Les {liste.length} chapitres de {n.nom}</a>}
           {dispo.length === 0 && <p class="mv-vide">Les chapitres arrivent bientôt. <a href={`/demandes/?niveau=${n.slug}`}>Dis-nous lequel tu veux en premier.</a></p>}
         </section>
       );

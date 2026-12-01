@@ -106,11 +106,11 @@ const ld = { '@context': 'https://schema.org', '@graph': graphe };
       <section class="c-suite no-print" aria-label="Ensuite">
         <p class="k">Ensuite</p>
         {prochain ? (
-          <a class="btn grand c-go" href={prochain.href}>{{ video: '', cours: 'Lire le cours', exercices: 'Faire les exercices', qcm: 'Faire le QCM', flashcards: 'Réviser avec les flashcards' }[prochain.id]} <span aria-hidden="true">→</span></a>
+          <a class="btn grand c-go" href={prochain.href}>{{ video: '', cours: 'Lire le cours', exercices: 'Faire les exercices', qcm: 'Faire le QCM', flashcards: 'Réviser avec les flashcards' }[prochain.id]}</a>
         ) : apres ? (
           <a class="btn grand c-go" href={`/${matiere.slug}/${niveau.slug}/${apres.slug}/`}>Chapitre suivant : {apres.titre} <span aria-hidden="true">→</span></a>
         ) : (
-          <a class="btn grand c-go" href={`/${matiere.slug}/${niveau.slug}/`}>Tous les chapitres de {niveau.nom} <span aria-hidden="true">→</span></a>
+          <a class="btn grand c-go" href={`/${matiere.slug}/${niveau.slug}/`}>Tous les chapitres de {niveau.nom}</a>
         )}
         <span hidden data-suivi data-m={matiere.slug} data-n={niveau.slug} data-ch={chapitre.slug} data-mn={matiere.nom} data-nn={niveau.court ?? niveau.nom} data-t={chapitre.data.court ?? chapitre.data.titre} data-o={onglets[i].titre} data-v={v.youtube ?? ''}></span>
         <div class="fini" hidden data-fini={`${matiere.slug}/${niveau.slug}`} data-ch={chapitre.slug}>
