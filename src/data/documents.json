@@ -1,5 +1,17 @@
 [
  {
+  "src": "/documents/francais/oeuvres-bac/fontenelle-pluralite-des-mondes-1.webp",
+  "cible": "francais/oeuvres-bac/fontenelle-pluralite-des-mondes",
+  "titre": "Frontispice des Entretiens sur la pluralité des mondes",
+  "auteur": "Gravure anonyme",
+  "date": "",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Conversations_on_the_Plurality_of_Worlds_frontpiece.jpg",
+  "largeur": 500,
+  "hauteur": 780
+ },
+ {
   "src": "/documents/francais/oeuvres-bac/graffigny-lettres-d-une-peruvienne-1.webp",
   "cible": "francais/oeuvres-bac/graffigny-lettres-d-une-peruvienne",
   "titre": "Un quipu inca",
@@ -21,6 +33,18 @@
   "licenceUrl": "",
   "source": "https://commons.wikimedia.org/wiki/File:Arthur_Rimbaud_by_Carjat_-_Mus%C3%A9e_Arthur_Rimbaud.jpg",
   "largeur": 766,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/francais/oeuvres-bac/zola-pot-bouille-1.webp",
+  "cible": "francais/oeuvres-bac/zola-pot-bouille",
+  "titre": "Les cinq étages du monde parisien, Bertall, 1845",
+  "auteur": "Bertall",
+  "date": "1845",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Bertall_-_Cinq_%C3%A9tages_du_monde_parisien.jpg",
+  "largeur": 641,
   "hauteur": 1000
  },
  {
@@ -190,6 +214,18 @@
   "source": "https://commons.wikimedia.org/wiki/File:Birkenau,_Poland,_The_camps_main_gate.jpg",
   "largeur": 960,
   "hauteur": 628
+ },
+ {
+  "src": "/documents/histoire/3e/societe-1950-1980-1.webp",
+  "cible": "histoire/3e/societe-1950-1980",
+  "titre": "Simone Veil en 1984",
+  "auteur": "Rob Croes (Anefo, Nationaal Archief)",
+  "date": "1984",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Simone_Veil_(1984)_(cropped).jpg",
+  "largeur": 795,
+  "hauteur": 1000
  },
  {
   "src": "/documents/histoire/4e/colonisation-1.webp",
@@ -1128,6 +1164,18 @@
   "hauteur": 640
  },
  {
+  "src": "/documents/philosophie/terminale/conscience-1.webp",
+  "cible": "philosophie/terminale/conscience",
+  "titre": "Blaise Pascal",
+  "auteur": "Anonyme, d'après François II Quesnel",
+  "date": "vers 1690",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Blaise_Pascal_Versailles.JPG",
+  "largeur": 840,
+  "hauteur": 1000
+ },
+ {
   "src": "/documents/philosophie/terminale/etat-1.webp",
   "cible": "philosophie/terminale/etat",
   "titre": "Le frontispice du Léviathan",
@@ -1800,6 +1848,18 @@
   "hauteur": 689
  },
  {
+  "src": "/documents/svt/premiere/structure-du-globe-1.webp",
+  "cible": "svt/premiere/structure-du-globe",
+  "titre": "Inge Lehmann vers 1932",
+  "auteur": "Even Neuhaus",
+  "date": "1932",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Inge_Lehman.jpg",
+  "largeur": 685,
+  "hauteur": 1000
+ },
+ {
   "src": "/documents/svt/seconde/agrosystemes-et-sols-1.webp",
   "cible": "svt/seconde/agrosystemes-et-sols",
   "titre": "Le champ de Broadbalk",
@@ -1906,6 +1966,18 @@
   "source": "https://commons.wikimedia.org/wiki/File:Misc_pollen_colorized.jpg",
   "largeur": 960,
   "hauteur": 731
+ },
+ {
+  "src": "/documents/svt/terminale/complexification-des-genomes-1.webp",
+  "cible": "svt/terminale/complexification-des-genomes",
+  "titre": "Des mitochondries au microscope électronique",
+  "auteur": "Louisa Howard (Dartmouth College)",
+  "date": "",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Mitochondria,_mammalian_lung_-_TEM.jpg",
+  "largeur": 500,
+  "hauteur": 375
  },
  {
   "src": "/documents/svt/terminale/evolution-des-populations-1.webp",

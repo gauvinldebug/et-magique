@@ -75,6 +75,11 @@ En **1973**, puis en 1979, le prix du pétrole est multiplié brutalement : ce s
 >
 > <cite>Simone Veil, discours à l'Assemblée nationale, 26 novembre 1974</cite>
 
+<figure class="document">
+<a href="/documents/histoire/3e/societe-1950-1980-1.webp"><img src="/documents/histoire/3e/societe-1950-1980-1.webp" width="795" height="1000" alt="Photographie en noir et blanc d&#x27;une femme aux cheveux relevés, souriante, portant un foulard." loading="lazy" decoding="async"></a>
+<figcaption><strong>Simone Veil en 1984.</strong> Dix ans après son discours, Simone Veil est députée européenne. Elle a été la première présidente du Parlement européen élu au suffrage universel, de 1979 à 1982. <span class="credit">Rob Croes (Anefo, Nationaal Archief). <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="license noopener">CC0</a>, <a href="https://commons.wikimedia.org/wiki/File:Simone_Veil_(1984)_(cropped).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : en 1974, l'Assemblée compte moins de 2 % de femmes. Simone Veil souligne ce décalage : des hommes vont voter une loi qui concerne d'abord les femmes. Son discours montre à la fois les progrès de l'époque et tout ce qui reste à faire pour l'égalité politique.
 
 ## Les pièges

@@ -72,6 +72,11 @@ Avec les transferts horizontaux, l'histoire des génomes ne se dessine plus seul
 | Ribosomes | petits, de type bactérien | petits |
 | Division | par scission, indépendante | par scission |
 
+<figure class="document">
+<a href="/documents/svt/terminale/complexification-des-genomes-1.webp"><img src="/documents/svt/terminale/complexification-des-genomes-1.webp" width="500" height="375" alt="Image en noir et blanc au microscope électronique : deux mitochondries ovales, entourées d&#x27;une double membrane, avec des replis internes en lamelles." loading="lazy" decoding="async"></a>
+<figcaption><strong>Mitochondries d'une cellule de poumon de mammifère, microscope électronique à transmission.</strong> On voit la double membrane : l'enveloppe externe lisse, et la membrane interne repliée en crêtes. La barre d'échelle mesure 50 nm. <span class="credit">Louisa Howard (Dartmouth College). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Mitochondria,_mammalian_lung_-_TEM.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : les mitochondries ressemblent à des bactéries vivant dans nos cellules. Elles ont en plus une double membrane, comme si une bactérie avait été englobée par une autre cellule. Le séquençage a confirmé que leur ADN est apparenté à celui d'un groupe de bactéries actuelles.
 
 ## Retour au problème

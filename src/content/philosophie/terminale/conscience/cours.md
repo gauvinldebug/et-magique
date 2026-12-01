@@ -81,6 +81,11 @@ La conscience est donc une certitude d'**exister**, pas un savoir complet sur **
 >
 > <cite>Blaise Pascal, *Pensées*, publiées en 1670</cite>
 
+<figure class="document">
+<a href="/documents/philosophie/terminale/conscience-1.webp"><img src="/documents/philosophie/terminale/conscience-1.webp" width="840" height="1000" alt="Portrait peint d&#x27;un homme aux cheveux longs, en habit sombre à grand col blanc." loading="lazy" decoding="async"></a>
+<figcaption><strong>Blaise Pascal (1623-1662), copie d'un portrait de François II Quesnel.</strong> Mathématicien, physicien et philosophe, Pascal meurt à 39 ans. Les Pensées sont les notes qu'il laisse pour un livre inachevé. <span class="credit">Anonyme, d'après François II Quesnel. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Blaise_Pascal_Versailles.JPG" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : par son corps, l'homme est fragile, une goutte d'eau peut le tuer. Mais il **sait** qu'il meurt, alors que l'univers ne sait rien. La conscience ne nous protège de rien, elle ne nous rend pas plus forts. Elle fait pourtant notre **dignité** : savoir sa misère est déjà une forme de grandeur.
 
 ## Exemple guidé

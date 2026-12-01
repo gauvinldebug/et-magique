@@ -48,6 +48,11 @@ Un jeune homme ambitieux s'installe dans un bel immeuble parisien. Façade impec
 
 Octave Mouret, jeune homme ambitieux venu de Plassans, s'installe dans un immeuble bourgeois de la rue de Choiseul, à Paris. Le grand escalier est somptueux, ciré, silencieux : tout respire la respectabilité. Mais derrière, une **cour intérieure** donne sur les cuisines. Là, les bonnes se parlent par les fenêtres et déversent, avec les ordures, tous les secrets de leurs maîtres : adultères, dettes, mensonges.
 
+<figure class="document">
+<a href="/documents/francais/oeuvres-bac/zola-pot-bouille-1.webp"><img src="/documents/francais/oeuvres-bac/zola-pot-bouille-1.webp" width="641" height="1000" alt="Gravure en coupe d&#x27;un immeuble parisien sur cinq niveaux : boutique et loge au rez-de-chaussée, salon bourgeois au premier, ménages modestes plus haut, artistes et pauvres sous les toits." loading="lazy" decoding="async"></a>
+<figcaption><strong>Coupe d'une maison parisienne, Bertall, 1845.</strong> Près de quarante ans avant le roman, le caricaturiste Bertall montre déjà l'immeuble comme une société en coupe : plus on monte, plus on est pauvre. Zola reprend cette idée, mais il fait passer le regard par l'escalier et par la cour de service. <span class="credit">Bertall. <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="license noopener">CC0</a>, <a href="https://commons.wikimedia.org/wiki/File:Bertall_-_Cinq_%C3%A9tages_du_monde_parisien.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : l'immeuble est une **image de la société**. La façade et l'escalier représentent l'apparence bourgeoise ; la cour de service, ce qu'elle cache. Zola démonte l'hypocrisie : les familles honorables marchandent les mariages de leurs filles et trompent leurs conjoints, tout en méprisant les domestiques qui en savent tout. Le titre, « pot-bouille », désigne la cuisine ordinaire : c'est la vie quotidienne de la bourgeoisie, vue de près, et elle n'est pas belle.
 
 ## Le parcours : Dévoiler les rouages de la société
