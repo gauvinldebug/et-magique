@@ -53,6 +53,11 @@ Depuis le XIXe siècle, la combustion du charbon, du pétrole et du gaz rejette 
 
 **Document : la tempête Xynthia, février 2010.** Dans la nuit du 27 au 28 février 2010, une tempête pousse la mer au-dessus des digues de Vendée et de Charente-Maritime. À **La Faute-sur-Mer**, 29 personnes meurent noyées dans des maisons de plain-pied, construites dans une cuvette située sous le niveau des plus hautes mers.
 
+<figure class="document">
+<a href="/documents/histoire/seconde/environnements-fragiles-1.webp"><img src="/documents/histoire/seconde/environnements-fragiles-1.webp" width="892" height="1000" alt="Image satellite : une immense spirale de nuages blancs couvre la France et l&#x27;ouest de l&#x27;Europe ; l&#x27;Espagne et le nord de l&#x27;Afrique apparaissent en bas." loading="lazy" decoding="async"></a>
+<figcaption><strong>La tempête Xynthia vue par un satellite de la NASA, 28 février 2010.</strong> L'enroulement des nuages marque le centre de la dépression. L'aléa était connu et suivi par satellite : la catastrophe vient surtout de l'endroit où les maisons avaient été construites. <span class="credit">NASA. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Xynthia_2010-02-28_0603Z.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : l'aléa (la tempête et la montée de la mer) n'explique pas tout. La catastrophe vient aussi de la **vulnérabilité** : on avait autorisé des constructions en zone inondable, et les habitants ne connaissaient pas le danger. Après Xynthia, l'État a fait détruire plus de 1 500 maisons dans les zones les plus dangereuses.
 
 ## S'adapter et gérer

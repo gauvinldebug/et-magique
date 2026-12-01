@@ -28,6 +28,11 @@ En **mai 1958**, la guerre d'Algérie dure depuis quatre ans. À Alger, des part
 
 On fait appel au **général de Gaulle**, retiré de la vie politique depuis 1946. Il devient chef du gouvernement en juin 1958 et fait rédiger une nouvelle Constitution, adoptée par **référendum** le **28 septembre 1958** avec environ 80 % de oui. De Gaulle est élu président en décembre 1958.
 
+<figure class="document">
+<a href="/documents/histoire/3e/cinquieme-republique-1.webp"><img src="/documents/histoire/3e/cinquieme-republique-1.webp" width="694" height="1000" alt="Photographie en noir et blanc d&#x27;un homme âgé en costume sombre, les bras croisés, qui parle, le visage de profil." loading="lazy" decoding="async"></a>
+<figcaption><strong>Le général de Gaulle en mai 1958.</strong> De Gaulle a 67 ans. Il revient au pouvoir au moment de la crise d'Alger et pose ses conditions : une nouvelle Constitution, qui renforce le pouvoir exécutif. <span class="credit">Anefo (Nationaal Archief). <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="license noopener">CC0</a>, <a href="https://commons.wikimedia.org/wiki/File:Generaal_de_Gaulle,_Bestanddeelnr_909-5916_(cropped).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## Les institutions
 
 <div class="encadre">
