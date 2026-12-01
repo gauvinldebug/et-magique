@@ -65,7 +65,7 @@ const { matiere, niveaux, fixe } = Astro.props;
         <a class="dj-source" href="${q.h}">${q.t}</a>
         <p class="qtext">${q.q}</p>
         <div class="ans">${q.c.map((c, i) => `<button type="button" data-c="${i}"><span class="lt">${lettres[i]}</span><span>${c}</span></button>`).join('')}</div>
-        <div class="fb" data-fb hidden><b data-fb-titre></b><div>${q.e}</div><a href="${q.h}cours/">Revoir le chapitre →</a></div>
+        <div class="fb" data-fb hidden><b data-fb-titre></b><div>${q.e}</div><a href="${q.h}cours/">Revoir le chapitre</a></div>
         <p class="dj-fin" data-fin hidden></p>`;
       // Ordre des réponses mélangé, mais le même toute la journée pour cette question.
       melangerChoix(carte.querySelector<HTMLElement>('.ans')!, jour * 31 + [...cle].reduce((a, ch) => a * 33 + ch.charCodeAt(0), 7));

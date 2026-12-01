@@ -4,11 +4,11 @@
 // Sans JavaScript, ou si l'appareil demande moins d'animations, les quatre temps s'affichent
 // simplement l'un sous l'autre, chacun avec son dessin final.
 const temps = [
-  { k: 'Un chapitre', t: 'Ce que tu trouves dans chaque chapitre.', p: 'Une vidéo, le cours, des exercices corrigés et un QCM.' },
-  { k: '1. La vidéo', t: 'D\'abord, la vidéo.', p: 'Quelques minutes sur YouTube pour saisir l\'idée, avant les formules.' },
-  { k: '2. Le cours', t: 'Le cours complet, et une fiche pour réviser.', p: 'Les deux existent aussi en PDF, à imprimer.' },
-  { k: '3. Les exercices', t: 'Des exercices corrigés étape par étape.', p: 'Du plus simple jusqu\'au niveau du contrôle.' },
-  { k: '4. Le QCM', t: 'Deux minutes pour vérifier que c\'est acquis.', p: 'Gratuit, sans compte, sans publicité.' },
+  { t: 'Dans chaque chapitre, quatre choses pour comprendre puis réviser.', p: 'Une vidéo, le cours, des exercices corrigés et un QCM.' },
+  { t: 'On commence par la vidéo, quelques minutes pour saisir l\'idée.', p: 'Elle passe avant les formules, et tu la regardes sans quitter la page.' },
+  { t: 'Le cours complet, et une fiche pour réviser.', p: 'Les deux existent aussi en PDF, à imprimer.' },
+  { t: 'Des exercices corrigés étape par étape.', p: 'Des premiers exercices faciles jusqu\'au niveau du contrôle.' },
+  { t: 'Un QCM de deux minutes pour vérifier que c\'est acquis.', p: 'Gratuit, sans compte, sans publicité.' },
 ];
 ---
 <section class="hs" aria-label="Comment est construit un chapitre" data-histoire>
@@ -34,7 +34,6 @@ const temps = [
     <ol class="hs-textes">
       {temps.map((s, i) => (
         <li data-temps={i}>
-          <p class="hs-k">{s.k}</p>
           <h2>{s.t}</h2>
           <p>{s.p}</p>
         </li>

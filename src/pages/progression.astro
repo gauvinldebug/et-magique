@@ -14,7 +14,7 @@ const NOMS = Object.fromEntries(MATIERES.map((m) => [m.slug, m.nom]));
       </Bandeau>
 
       <div class="pg" data-pg data-noms={JSON.stringify(NOMS)}>
-        <p class="pg-vide" data-pg-vide hidden>Rien pour l'instant. Ouvre un chapitre, lis le cours ou fais un QCM : tout s'affichera ici. <a href="/matieres/">Choisir une matière →</a></p>
+        <p class="pg-vide" data-pg-vide hidden>Rien pour l'instant. Ouvre un chapitre, lis le cours ou fais un QCM : tout s'affichera ici. <a href="/matieres/">Choisir une matière</a></p>
 
         <div data-pg-plein hidden>
           <ul class="pg-chiffres">
@@ -37,7 +37,7 @@ const NOMS = Object.fromEntries(MATIERES.map((m) => [m.slug, m.nom]));
           <section class="pg-bloc" data-pg-videos-bloc hidden aria-labelledby="pg-t-vid">
             <h2 id="pg-t-vid">Les vidéos de tes chapitres</h2>
             <ul class="pg-videos" data-pg-videos></ul>
-            <p class="pg-abo"><a href="https://www.youtube.com/channel/UChNsi3Kbyr6fey6cAJy6I5A?sub_confirmation=1" target="_blank" rel="noopener" data-umami-event="chaine-progression">S'abonner à la chaîne pour ne rater aucune vidéo →</a></p>
+            <p class="pg-abo"><a href="https://www.youtube.com/channel/UChNsi3Kbyr6fey6cAJy6I5A?sub_confirmation=1" target="_blank" rel="noopener" data-umami-event="chaine-progression">S'abonner à la chaîne pour ne rater aucune vidéo</a></p>
           </section>
 
           <section class="pg-bloc" aria-labelledby="pg-t-mat">

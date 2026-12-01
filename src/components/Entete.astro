@@ -46,7 +46,7 @@ const groupes = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycl
         <nav aria-label="Matières" data-profil-groupe>
           <MatieresGroupes actuelle={m?.slug} />
           <div class="gbar-pied">
-            <a class="b-toutes" href="/matieres/">Toutes les matières ({MATIERES.length}) →</a>
+            <a class="b-toutes" href="/matieres/">Toutes les matières ({MATIERES.length})</a>
             <button type="button" class="perso-b petit" data-profil-ouvrir><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" /><circle cx="16" cy="7" r="2" /><circle cx="10" cy="17" r="2" /></svg><span data-profil-libelle>Personnaliser</span></button>
             <button type="button" class="perso-eff" data-profil-effacer hidden>Effacer les filtres</button>
             <button type="button" class="profil-tout-b" data-profil-tout hidden>Tout afficher</button>
@@ -86,7 +86,7 @@ const groupes = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycl
             <a class="mega-tete" href={`${base}/${n.slug}/`}>
               <b>{n.nom}</b>
               {n.sousTitre && <small>{n.sousTitre}</small>}
-              <span>{menu[n.slug].filter((c) => c.dispo).length} chapitres en ligne · voir la classe <i aria-hidden="true">→</i></span>
+              <span>{menu[n.slug].filter((c) => c.dispo).length} chapitres en ligne · voir la classe</span>
             </a>
             <ul>
               {menu[n.slug].map((c, i) => (
@@ -120,7 +120,7 @@ const groupes = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycl
   <div>
     <div class="k" style="margin-bottom:10px">Matières</div>
     <MatieresGroupes actuelle={m?.slug} />
-    <a class="b-toutes ph-toutes" href="/matieres/">Toutes les matières, rangées par classe →</a>
+    <a class="b-toutes ph-toutes" href="/matieres/">Toutes les matières, rangées par classe</a>
   </div>
   <Suivre titre="Suis-nous sur les réseaux" clair source="menu" />
   <div class="menu-links">

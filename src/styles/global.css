@@ -861,7 +861,6 @@ a.poster:hover { color: var(--txt); transform: translate(-4px, -4px); box-shadow
 .hs-scene { max-width: var(--maxw); margin: 0 auto; padding: clamp(56px, 8vw, 96px) max(16px, min(4vw, 56px)); }
 .hs-textes { list-style: none; margin: 0; padding: 0; display: grid; gap: 40px; }
 .hs-textes li { display: grid; gap: 10px; max-width: 560px; }
-.hs-k { font-weight: 700; color: var(--jaune); }
 .hs h2 { font-size: clamp(2.2rem, 4.6vw, 4.2rem); font-weight: 800; font-stretch: 75%; letter-spacing: -.035em; line-height: .92; color: #fff; }
 .hs-textes p:last-child { font-size: 1.1rem; line-height: 1.45; }
 .hs-svg, .hs-points { display: none; }
@@ -1459,7 +1458,6 @@ a.dos-puce:hover small { color: #1A1A40; }
 .mv-reviser { list-style: none; margin: 0; padding: 0; display: grid; }
 .mv-reviser a { display: flex; justify-content: space-between; padding: 9px 0; border-bottom: 1px solid var(--trait); color: var(--encre); font-weight: 700; text-decoration: none; }
 .mv-reviser li:last-child a { border-bottom: 0; }
-.mv-reviser a::after { content: "→"; }
 .mv-reviser a:hover { color: var(--accent); }
 .mv-aide { margin: 0; font-size: .9rem; color: var(--encre-2); }
 .mv-defi { margin-top: clamp(32px, 5vw, 56px); }
@@ -1801,7 +1799,6 @@ button.dos-puce.reclamer[aria-pressed="true"]:hover .rec-b { background: var(--e
 .bba { position: relative; overflow: hidden; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding: 18px 20px; border: 2px solid var(--ink); border-radius: 16px; background: var(--rose); color: #1A1A40; text-decoration: none; }
 .bba-deco { position: absolute; right: -10px; top: 0; height: 100%; width: auto; opacity: .9; pointer-events: none; }
 .bba-txt { position: relative; display: grid; gap: 2px; flex: 1 1 320px; min-width: 0; }
-.bba-txt small { font-size: .78rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; }
 .bba-txt b { font-family: var(--f-titre); font-size: clamp(1.5rem, 4.5vw, 2.1rem); font-weight: 800; line-height: 1; letter-spacing: -.02em; }
 .bba-txt > span { font-size: .95rem; font-weight: 500; max-width: 46ch; }
 .bba-go { position: relative; flex: none; padding: 10px 18px; border-radius: 999px; background: #1A1A40; color: #fff; font-weight: 800; font-size: .95rem; }

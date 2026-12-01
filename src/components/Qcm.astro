@@ -44,7 +44,7 @@ const chaine = CHAINE;
         <div class="fb" data-fb hidden>
           <b data-fb-titre></b>
           <div set:html={md(q.explication)} />
-          {q.revoir && <a href={q.revoir.href} data-fb-revoir hidden>{q.revoir.t} →</a>}
+          {q.revoir && <a href={q.revoir.href} data-fb-revoir hidden>{q.revoir.t}</a>}
         </div>
         <div style="display:flex;justify-content:flex-end"><button type="button" class="btn" data-suivante hidden>Question suivante →</button></div>
       </div>
