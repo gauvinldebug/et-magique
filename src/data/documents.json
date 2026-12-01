@@ -1128,6 +1128,18 @@
   "hauteur": 1000
  },
  {
+  "src": "/documents/histoire/premiere/espaces-productifs-1.webp",
+  "cible": "histoire/premiere/espaces-productifs",
+  "titre": "Les terrils jumeaux de Loos-en-Gohelle",
+  "auteur": "Pierre André Leclercq",
+  "date": "",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Loos-en-Gohelle_les_terrils_de_la_Fosse_n%C2%B0_11_-_19_(7).jpg",
+  "largeur": 960,
+  "hauteur": 720
+ },
+ {
   "src": "/documents/histoire/premiere/espaces-ruraux-1.webp",
   "cible": "histoire/premiere/espaces-ruraux",
   "titre": "Champs de blé en Beauce",
@@ -2580,6 +2592,18 @@
   "hauteur": 1000
  },
  {
+  "src": "/documents/svt/premiere/genetique-et-sante-1.webp",
+  "cible": "svt/premiere/genetique-et-sante",
+  "titre": "Un antibiogramme",
+  "auteur": "Graham Beards",
+  "date": "2020",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Antibiotic_sensitivity_test.jpg",
+  "largeur": 800,
+  "hauteur": 792
+ },
+ {
   "src": "/documents/svt/premiere/immunite-adaptative-1.webp",
   "cible": "svt/premiere/immunite-adaptative",
   "titre": "Jenner vaccine James Phipps, tableau d'Ernest Board",
@@ -2602,6 +2626,18 @@
   "source": "https://commons.wikimedia.org/wiki/File:Professeur_Metchnikoff,_portrait_du_scientifique_dans_un_laboratoire_de_recherche.jpg",
   "largeur": 960,
   "hauteur": 689
+ },
+ {
+  "src": "/documents/svt/premiere/mutations-et-variabilite-1.webp",
+  "cible": "svt/premiere/mutations-et-variabilite",
+  "titre": "Globules rouges en faucille",
+  "auteur": "Ed Uthman",
+  "date": "2011",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sickle_Cell_Anemia_(5610746554).jpg",
+  "largeur": 960,
+  "hauteur": 640
  },
  {
   "src": "/documents/svt/premiere/structure-du-globe-1.webp",

@@ -54,6 +54,11 @@ Dans une population de bactéries, des mutations aléatoires produisent parfois 
 
 Pour limiter le problème : n'utiliser les antibiotiques que quand ils sont utiles (pas contre un virus), suivre le traitement jusqu'au bout, limiter leur usage en élevage.
 
+<figure class="document">
+<a href="/documents/svt/premiere/genetique-et-sante-1.webp"><img src="/documents/svt/premiere/genetique-et-sante-1.webp" width="800" height="792" alt="Boîte de culture couverte de bactéries, avec des pastilles d&#x27;antibiotiques entourées de cercles clairs de tailles différentes" loading="lazy" decoding="async"></a>
+<figcaption><strong>Un antibiogramme</strong> Un antibiogramme. On étale des bactéries sur une gélose, puis on pose des pastilles imprégnées de différents antibiotiques. Autour d'une pastille efficace, les bactéries ne poussent pas : un cercle clair apparaît. Une petite zone, ou aucune, signale une résistance. Le médecin choisit ainsi l'antibiotique adapté. <span class="credit">Graham Beards. <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="license noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Antibiotic_sensitivity_test.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## Document : un arbre généalogique de mucoviscidose
 
 Dans une famille, deux parents en bonne santé ont trois enfants. L'un d'eux est atteint de mucoviscidose. Aucun des grands-parents n'était malade.

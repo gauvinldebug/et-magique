@@ -59,6 +59,11 @@ C'est pour cela que l'Ouest et le Sud attirent davantage que le Nord-Est, longte
 
 **Document : le Louvre-Lens.** En 2012, une antenne du musée du Louvre ouvre à **Lens**, sur le site d'une ancienne fosse de mine, au cœur de l'ancien bassin minier. La même année, le bassin minier est inscrit au patrimoine mondial de l'UNESCO.
 
+<figure class="document">
+<a href="/documents/histoire/premiere/espaces-productifs-1.webp"><img src="/documents/histoire/premiere/espaces-productifs-1.webp" width="960" height="720" alt="Un terril noir en forme de cône, un chemin qui grimpe jusqu&#x27;au sommet, et au loin le chevalement d&#x27;une ancienne fosse" loading="lazy" decoding="async"></a>
+<figcaption><strong>Les terrils de Loos-en-Gohelle</strong> Les terrils de Loos-en-Gohelle, près de Lens, comptent parmi les plus hauts d'Europe. Ces collines sont faites des déchets de l'extraction du charbon. Au fond à droite, le chevalement de la fosse 11/19, fermée en 1986. Le site, inscrit au patrimoine mondial avec le bassin minier, accueille aujourd'hui randonneurs et écoconstruction. <span class="credit">Pierre André Leclercq. <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="license noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Loos-en-Gohelle_les_terrils_de_la_Fosse_n%C2%B0_11_-_19_(7).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : un territoire touché par la désindustrialisation tente de se reconvertir par la culture et le tourisme, en faisant de son passé minier un patrimoine.
 
 ## Les acteurs
