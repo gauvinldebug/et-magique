@@ -44,6 +44,16 @@ Les axes forment une **carte** du monde anglophone, découpée en huit régions.
 
 </div>
 
+<figure class="document">
+<a href="/documents/anglais/premiere/axes-culturels-1.webp"><img src="/documents/anglais/premiere/axes-culturels-1.webp" width="500" height="617" alt="Photographie en noir et blanc : des immigrants avec valises et paniers montent un escalier, une femme porte un foulard blanc." loading="lazy" decoding="async"></a>
+<figcaption><strong>Climbing into America, Lewis Hine, Ellis Island, 1908.</strong> Un document pour l'axe Identités et échanges : des immigrants arrivent à Ellis Island, la porte d'entrée de New York. Hine les photographie pour montrer leur dignité, à une époque où beaucoup d'Américains se méfient d'eux. <span class="credit">Lewis Hine. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Climbing_into_America_Ellis_Island_by_Lewis_Hine.jpeg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+<figure class="document">
+<a href="/documents/anglais/premiere/axes-culturels-2.webp"><img src="/documents/anglais/premiere/axes-culturels-2.webp" width="500" height="389" alt="Photographie aérienne en noir et blanc : une foule immense entoure le long bassin du National Mall à Washington, avec l&#x27;obélisque au fond." loading="lazy" decoding="async"></a>
+<figcaption><strong>La Marche sur Washington, 28 août 1963.</strong> Un document pour l'axe Diversité et inclusion : environ 250 000 personnes rassemblées devant le Lincoln Memorial, le jour où Martin Luther King prononce « I Have a Dream ». <span class="credit">U.S. Information Agency. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:View_of_Crowd_at_1963_March_on_Washington.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## Utiliser un axe face à un document
 
 <div class="etape o">

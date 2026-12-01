@@ -99,6 +99,11 @@ Le présent en **be + -ing** est l'outil parfait pour décrire une photo ou une 
 
 On commence souvent par *In this picture, I can see…*, puis on décrit les actions.
 
+<figure class="document">
+<a href="/documents/anglais/6e/present-be-ing-1.webp"><img src="/documents/anglais/6e/present-be-ing-1.webp" width="960" height="697" alt="Peinture : une grande place de village remplie de dizaines d&#x27;enfants qui jouent à toutes sortes de jeux, cerceaux, saute-mouton, échasses, toupies." loading="lazy" decoding="async"></a>
+<figcaption><strong>Children's Games, Pieter Bruegel l'Ancien, 1560.</strong> À toi de décrire ce tableau avec le présent en be + -ing. Exemple : In this picture, I can see a lot of children. Some boys are rolling hoops, two girls are playing with dolls, a boy is walking on stilts… <span class="credit">Pieter Bruegel l'Ancien (Kunsthistorisches Museum, Vienne). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Children%E2%80%99s_Games_-_Google_Art_Project.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## Exemple guidé
 
 Décris cette scène : c'est dimanche au parc. *It's Sunday. The sun is shining. Some children are playing football. An old man is reading a newspaper on a bench. A dog is running after a ball. I'm eating an ice cream and I love it!*
