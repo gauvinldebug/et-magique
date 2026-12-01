@@ -77,6 +77,11 @@ Après les guerres de religion, **Locke** (*Lettre sur la tolérance*, 1689) sou
 >
 > <cite>Blaise Pascal, *Pensées*, publiées en 1670</cite>
 
+<figure class="document">
+<a href="/documents/philosophie/terminale/religion-1.webp"><img src="/documents/philosophie/terminale/religion-1.webp" width="500" height="777" alt="Fac-similé d&#x27;une page manuscrite : des lignes courtes et serrées, écrites à la main, avec des ratures et des mots soulignés." loading="lazy" decoding="async"></a>
+<figcaption><strong>Le Mémorial de Pascal, nuit du 23 novembre 1654 (fac-similé).</strong> Pascal note sur ce papier une expérience religieuse vécue dans la nuit. Il le coud dans la doublure de son vêtement et le garde sur lui jusqu'à sa mort. On le découvre après, par hasard. Ce n'est pas une démonstration, c'est le témoignage d'une certitude du cœur. <span class="credit">Blaise Pascal, fac-similé. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:M%C3%A9morial_de_Pascal_autographe_(Brunschwicg).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : Pascal, savant et croyant, ne cherche pas à prouver Dieu par des raisonnements. La foi est d'un autre ordre : une évidence intérieure, comme celle qui nous fait saisir les premiers principes. Elle n'est pas contraire à la raison, elle est au-delà. Le danger serait de vouloir tout ramener à la raison, ou au contraire de mépriser la raison au nom de la foi.
 
 ## Exemple guidé
