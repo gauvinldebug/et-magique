@@ -480,6 +480,18 @@
   "hauteur": 640
  },
  {
+  "src": "/documents/histoire/3e/cinquieme-republique-1.webp",
+  "cible": "histoire/3e/cinquieme-republique",
+  "titre": "Le général de Gaulle, 28 mai 1958",
+  "auteur": "Anefo (Nationaal Archief)",
+  "date": "1958",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Generaal_de_Gaulle,_Bestanddeelnr_909-5916_(cropped).jpg",
+  "largeur": 694,
+  "hauteur": 1000
+ },
+ {
   "src": "/documents/histoire/3e/construction-europeenne-1.webp",
   "cible": "histoire/3e/construction-europeenne",
   "titre": "Signature du traité de la CECA, 1951",
@@ -1185,6 +1197,18 @@
   "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
   "source": "https://commons.wikimedia.org/wiki/File:DurbanSign1989.jpg",
   "largeur": 587,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/histoire/seconde/environnements-fragiles-1.webp",
+  "cible": "histoire/seconde/environnements-fragiles",
+  "titre": "La tempête Xynthia vue par satellite, 28 février 2010",
+  "auteur": "NASA",
+  "date": "2010",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Xynthia_2010-02-28_0603Z.jpg",
+  "largeur": 892,
   "hauteur": 1000
  },
  {
@@ -2456,6 +2480,18 @@
   "licence": "CC BY-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Stromatolites_Hamlin_Pool,_Shark_Bay.jpg",
+  "largeur": 960,
+  "hauteur": 720
+ },
+ {
+  "src": "/documents/svt/premiere/divisions-cellulaires-1.webp",
+  "cible": "svt/premiere/divisions-cellulaires",
+  "titre": "Cellules de racine d'oignon en mitose",
+  "auteur": "Natalierussell77",
+  "date": "2023",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mitosis_in_Onion_Root_-_various_stages_(Metaphase_and_Telophase).jpg",
   "largeur": 960,
   "hauteur": 720
  },

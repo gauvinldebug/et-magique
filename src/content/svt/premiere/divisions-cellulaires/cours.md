@@ -62,6 +62,11 @@ Après la réplication, chaque chromosome est formé de **deux chromatides** ide
 
 Chaque cellule fille reçoit **le même nombre de chromosomes** que la cellule mère, à une chromatide. Toutes les cellules issues de mitoses successives forment un **clone**.
 
+<figure class="document">
+<a href="/documents/svt/premiere/divisions-cellulaires-1.webp"><img src="/documents/svt/premiere/divisions-cellulaires-1.webp" width="960" height="720" alt="Photographie au microscope de cellules rectangulaires colorées en bleu ; la plupart ont un noyau rond, quelques-unes montrent des chromosomes en bâtonnets ou en deux lots séparés." loading="lazy" decoding="async"></a>
+<figcaption><strong>Cellules de racine d'oignon observées au microscope optique.</strong> La pointe de la racine grandit vite, donc beaucoup de cellules s'y divisent. La plupart sont en interphase, avec un noyau rond. Certaines sont en pleine mitose : chromosomes condensés et visibles, puis séparés en deux lots aux deux pôles de la cellule. <span class="credit">Natalierussell77. <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="license noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Mitosis_in_Onion_Root_-_various_stages_(Metaphase_and_Telophase).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## Document : l'expérience de Meselson et Stahl
 
 En 1958, Matthew Meselson et Franklin Stahl cultivent des bactéries pendant plusieurs générations dans un milieu où l'azote est lourd (azote 15). Tout leur ADN devient lourd. Puis ils les transfèrent dans un milieu à azote normal (azote 14) et mesurent la densité de l'ADN après chaque division.
