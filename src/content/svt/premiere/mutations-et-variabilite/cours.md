@@ -50,6 +50,11 @@ Elle peut venir :
 
 <mark>Une mutation crée un nouvel allèle du gène.</mark>
 
+<figure class="document">
+<a href="/documents/svt/premiere/mutations-et-variabilite-1.webp"><img src="/documents/svt/premiere/mutations-et-variabilite-1.webp" width="960" height="640" alt="Frottis sanguin au microscope : globules rouges ronds et plusieurs globules allongés en forme de faucille" loading="lazy" decoding="async"></a>
+<figcaption><strong>Globules rouges d'une personne atteinte de drépanocytose</strong> Sang d'une personne atteinte de drépanocytose, au microscope. À côté des globules rouges ronds, certains sont allongés en faucille. La cause est une seule substitution dans le gène de l'hémoglobine : un nucléotide changé, un acide aminé changé (une valine à la place d'un acide glutamique), et l'hémoglobine forme des fibres qui déforment la cellule. <span class="credit">Ed Uthman. <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="license noopener">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sickle_Cell_Anemia_(5610746554).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## La réparation de l'ADN
 
 Les cellules possèdent des enzymes qui détectent et réparent la plupart des lésions de l'ADN. Si les dégâts sont trop nombreux, la cellule peut s'autodétruire. Chez les personnes atteintes de *xeroderma pigmentosum*, un système de réparation est défaillant : les UV provoquent de nombreux cancers de la peau.
