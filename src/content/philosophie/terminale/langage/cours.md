@@ -73,6 +73,11 @@ Ce pouvoir peut servir à manipuler. Dans le *Gorgias*, **Platon** reproche aux 
 >
 > <cite>Henri Bergson, *Le Rire*, 1900</cite>
 
+<figure class="document">
+<a href="/documents/philosophie/terminale/langage-1.webp"><img src="/documents/philosophie/terminale/langage-1.webp" width="750" height="1000" alt="Photographie en couleurs anciennes : une jeune femme en chemisier et turban bleus, debout, la main posée sur l&#x27;épaule d&#x27;un homme âgé assis." loading="lazy" decoding="async"></a>
+<figcaption><strong>Henri Bergson et sa fille Jeanne, autochrome d'Auguste Léon, 1917.</strong> Jeanne Bergson, sourde de naissance, devient sculptrice et peintre. Une façon de rappeler que la pensée ne passe pas seulement par les mots. <span class="credit">Auguste Léon (musée Albert-Kahn). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:1917_Henri_Bergson_and_daughter_Jeanne_Bergson.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : pour agir, nous avons besoin de reconnaître des catégories : une chaise, un arbre, de la colère. Les mots fixent ces catégories. Mais du coup, nous ne percevons plus ce chêne-ci, cette colère-ci, avec ce qu'ils ont d'unique. Le langage est utile, et il appauvrit notre perception. C'est pour Bergson ce que l'art vient corriger.
 
 ## Exemple guidé

@@ -81,6 +81,11 @@ En 1797, **Benjamin Constant** objecte à Kant : si un assassin te demande où s
 >
 > <cite>Jean-Jacques Rousseau, *Émile ou De l'éducation*, livre IV, 1762</cite>
 
+<figure class="document">
+<a href="/documents/philosophie/terminale/devoir-1.webp"><img src="/documents/philosophie/terminale/devoir-1.webp" width="770" height="1000" alt="Portrait peint d&#x27;un homme au regard direct, coiffé d&#x27;un bonnet de fourrure, vêtu d&#x27;un manteau bordé de fourrure." loading="lazy" decoding="async"></a>
+<figcaption><strong>Jean-Jacques Rousseau, portrait par Allan Ramsay, 1766.</strong> Rousseau pose ici dans l'habit arménien qu'il porte alors. L'Émile, publié quatre ans plus tôt, a été condamné et brûlé à Paris et à Genève ; Rousseau vit en exil. <span class="credit">Allan Ramsay (National Galleries of Scotland). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Allan_Ramsay_-_Jean-Jacques_Rousseau_(1712_-_1778)_-_Google_Art_Project_(cropped).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : pour Rousseau, le devoir ne vient pas d'abord de la société ni d'un raisonnement savant. Chacun porte en lui un **sentiment** du bien, plus sûr que les théories des philosophes. La conscience est un « instinct », mais un instinct d'un être « libre » : elle indique le bien sans forcer à le faire.
 
 ## Exemple guidé

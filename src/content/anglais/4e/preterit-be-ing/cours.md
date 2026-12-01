@@ -75,6 +75,11 @@ Dans une histoire, le prétérit en **be + -ing** plante le **décor** : ce qui 
 
 Les trois premières phrases décrivent ; *stopped* et *got out* sont les événements.
 
+<figure class="document">
+<a href="/documents/anglais/4e/preterit-be-ing-1.webp"><img src="/documents/anglais/4e/preterit-be-ing-1.webp" width="960" height="732" alt="Peinture : un carrefour pavé de Paris sous la pluie, des passants avec des parapluies ; au premier plan, un couple élégant marche sous un grand parapluie." loading="lazy" decoding="async"></a>
+<figcaption><strong>Rue de Paris, temps de pluie, Gustave Caillebotte, 1877.</strong> Plante le décor de ce tableau au prétérit en be + -ing, puis fais arriver un événement au prétérit simple. Exemple : It was raining. A couple was walking under a big umbrella and a man was crossing the street. Suddenly, a carriage stopped… <span class="credit">Gustave Caillebotte (Art Institute of Chicago). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_Jour_de_pluie_%C3%A0_Paris.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## Deux actions en même temps
 
 ***While*** relie deux actions qui se déroulaient en même temps :

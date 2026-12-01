@@ -78,6 +78,11 @@ L'art moderne s'est éloigné de l'imitation et souvent même du beau. Il cherch
 >
 > <cite>Henri Bergson, *Le Rire*, 1900</cite>
 
+<figure class="document">
+<a href="/documents/philosophie/terminale/art-1.webp"><img src="/documents/philosophie/terminale/art-1.webp" width="784" height="1000" alt="Photographie en noir et blanc d&#x27;un homme âgé au crâne dégarni, à la moustache fine, en col blanc." loading="lazy" decoding="async"></a>
+<figcaption><strong>Henri Bergson (1859-1941), photographie d'Henri Manuel.</strong> Bergson reçoit le prix Nobel de littérature en 1927, fait rare pour un philosophe. On le lisait pour ses idées, mais aussi pour la clarté de son style. <span class="credit">Henri Manuel. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Henri_Bergson_02.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : dans la vie ordinaire, nous percevons le monde à travers des catégories utiles et des mots généraux. L'art fait l'inverse : il nous rend la singularité des choses. L'œuvre n'invente pas un monde imaginaire, elle nous rend le monde réel que l'habitude nous cachait. L'artiste est celui qui voit mieux.
 
 ## Exemple guidé
