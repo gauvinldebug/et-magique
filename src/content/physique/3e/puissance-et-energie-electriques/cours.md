@@ -49,6 +49,11 @@ Chaque appareil porte une **puissance nominale**, celle qu'il reçoit quand il e
 | four | 2500 W |
 | radiateur | 1000 à 2000 W |
 
+<figure class="document">
+<a href="/documents/physique/3e/puissance-et-energie-electriques-1.webp"><img src="/documents/physique/3e/puissance-et-energie-electriques-1.webp" width="960" height="795" alt="Gravure : deux ampoules en verre en forme de poire, avec un filament en boucle, l&#x27;une séparée de sa douille, l&#x27;autre vissée dedans." loading="lazy" decoding="async"></a>
+<figcaption><strong>La lampe à incandescence d'Edison, gravure de 1883.</strong> Dans ces premières ampoules, un filament de carbone chauffé par le courant devient lumineux. La plus grande partie de l'énergie part en chaleur, pas en lumière. C'est pour cela qu'une lampe LED de 8 W éclaire à peu près autant qu'une ancienne ampoule de 60 W. <span class="credit">Gravure anonyme. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:The_Edison_Incandescent_Lamp_detached_from_and_screwed_in_socket.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## L'énergie électrique
 
 <div class="encadre">

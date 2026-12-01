@@ -56,6 +56,10 @@ Pour demander un nombre : **How many** + pluriel + *are there*? *How many studen
 
 </div>
 
+<figure class="document">
+<a href="/documents/anglais/6e/there-is-there-are-1.webp"><img src="/documents/anglais/6e/there-is-there-are-1.webp" width="960" height="753" alt="Peinture : une petite chambre aux murs bleus, avec un grand lit en bois, deux chaises, une table, une fenêtre et des tableaux au mur." loading="lazy" decoding="async"></a>
+<figcaption><strong>La Chambre, Vincent van Gogh, 1889.</strong> Décris la chambre du peintre. Exemple : There is a big bed on the right. There are two chairs. There is a window at the back, and there are pictures on the wall above the bed. Is there a carpet? No, there isn't. <span class="credit">Vincent van Gogh (Art Institute of Chicago). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Bedroom_-_1926.417_-_Art_Institute_of_Chicago.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
 
 ## Compter avec how many
 
