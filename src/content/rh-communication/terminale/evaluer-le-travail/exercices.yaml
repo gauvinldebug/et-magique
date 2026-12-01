@@ -2,7 +2,7 @@ exercices:
 - titre: Quel dispositif ?
   difficulte: 1
   type: application
-  enonce: 'Identifie le dispositif : a) un salarié veut changer de métier et demande lui-même un accompagnement extérieur confidentiel ; b) son responsable fait le point avec lui sur les objectifs de vente atteints cette année ; c) tous les deux ans, il échange avec les RH sur ses souhaits de formation.'
+  enonce: 'Identifie le dispositif : a) un salarié veut changer de métier et demande lui-même un accompagnement extérieur confidentiel ; b) son responsable fait le point avec lui sur les objectifs de vente atteints cette année ; c) tous les quatre ans, il échange avec les RH sur ses souhaits de formation.'
   indice: Initiative du salarié, résultats, perspectives.
   etapes:
   - type: methode
@@ -10,7 +10,7 @@ exercices:
     texte: a) initiative du salarié, organisme extérieur ; b) résultats de l'année ; c) perspectives d'évolution, rythme légal.
   - type: conc
     titre: Réponse
-    texte: <mark>a) bilan de compétences ; b) entretien d'évaluation ; c) entretien professionnel.</mark>
+    texte: <mark>a) bilan de compétences ; b) entretien d'évaluation ; c) entretien de parcours professionnel.</mark>
 - titre: Rédiger un objectif SMART
   difficulte: 2
   type: application

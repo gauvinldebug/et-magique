@@ -61,7 +61,7 @@ L'activité ne repose pas seulement sur les qualifications : la **personnalité*
   - primes, avantages en nature, plan d'épargne salariale.
 - **L'équité** : le salarié compare ce qu'il apporte et ce qu'il reçoit à ce que vivent ses collègues. Un sentiment d'injustice démotive, même avec un bon salaire. Les discriminations salariales (entre femmes et hommes notamment) sont interdites.
 - **La formation** : elle développe les compétences et montre au salarié qu'on investit en lui.
-- **La gestion de carrière** : perspectives d'évolution (commis, chef de partie, second, chef), mobilité dans un groupe, **entretien professionnel** tous les deux ans pour faire le point.
+- **La gestion de carrière** : perspectives d'évolution (commis, chef de partie, second, chef), mobilité dans un groupe, **entretien de parcours professionnel** tous les quatre ans pour faire le point.
 
 ## 4. Le climat social et le dialogue social
 

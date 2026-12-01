@@ -91,7 +91,7 @@ Une agglomération veut développer son réseau de transport en commun.
 
 1. **Finalité** : intérêt général (mobilité de tous, réduction de la pollution).
 2. **Choix du mode de gestion** : elle confie l'exploitation des bus et du tramway à une entreprise par **délégation de service public**.
-3. **Principes à respecter** : continuité (service même le dimanche), égalité (même tarif pour tous, tarifs sociaux), adaptabilité (nouvelles lignes vers les quartiers neufs).
+3. **Principes à respecter** : continuité (service même le dimanche), égalité (même tarif pour les usagers dans la même situation, tarifs sociaux possibles), adaptabilité (nouvelles lignes vers les quartiers neufs).
 4. **Contrôle** : l'agglomération fixe des objectifs de fréquentation et de ponctualité au délégataire ; la chambre régionale des comptes peut examiner ce contrat.
 
 ## Les pièges
