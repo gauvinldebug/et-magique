@@ -37,6 +37,12 @@ Chaque mouvement passe par **quatre boutons** qu'on peut régler : quelle partie
 
 On peut isoler une partie (une épaule seule), ou engager tout le corps. Les **appuis** (pieds, mains, dos au sol) changent l'équilibre. Le mouvement peut partir du centre et se propager vers les extrémités, ou l'inverse.
 
+Trois questions suffisent pour décrire le corps :
+
+- **Qu'est-ce qui bouge ?** Une partie isolée (la tête, une main) ou le corps entier. Une **isolation** attire l'œil sur un détail ; un engagement total donne une impression de puissance ou d'abandon.
+- **Sur quoi repose-t-il ?** Deux pieds, un seul, les mains, le dos. Moins il y a d'appuis, plus l'équilibre paraît fragile, et plus le spectateur sent le risque.
+- **D'où part le mouvement ?** Un geste qui naît du bassin et se propage jusqu'aux doigts paraît organique. Un geste qui part de la main et entraîne le reste du corps donne l'impression d'être tiré par une force extérieure.
+
 ## 2. L'espace
 
 <div class="etape o">
@@ -47,13 +53,32 @@ On peut isoler une partie (une épaule seule), ou engager tout le corps. Les **a
 
 </div>
 
+L'espace de la scène compte aussi. Vu de la salle, la gauche s'appelle le **jardin** et la droite la **cour**. Le devant de la scène, près du public, crée de la proximité ; le fond éloigne. Une diagonale qui traverse tout le plateau paraît longue et forte, un petit cercle dans un coin paraît intime ou enfermé. Enfin, on regarde l'**orientation** du danseur : face au public, de profil ou de dos. Danser de dos peut exprimer le retrait, le refus ou le mystère.
+
 ## 3. Le temps
 
 Un mouvement peut suivre la pulsation, la contredire, ou s'en passer. Les **suspensions** (un geste qui semble s'arrêter en l'air) et les **arrêts** donnent du relief, comme un silence en musique.
 
+On distingue la **vitesse** (lent, rapide) et la **variation** de vitesse : une accélération progressive fait monter la tension, un ralentissement installe le calme ou la fatigue. Le rapport à la musique se décrit aussi : le danseur peut marquer chaque temps, glisser entre les temps, ou garder son propre rythme pendant que la musique en suit un autre. Dans ce dernier cas, la danse et le son coexistent sans se commander, comme chez Merce Cunningham.
+
 ## 4. L'énergie
 
 Le théoricien Rudolf Laban, au XXe siècle, a décrit les qualités du mouvement par le poids (fort ou léger), le temps (soudain ou soutenu), l'espace (direct ou flexible) et le flux (contrôlé ou libre). Un coup de poing est fort, soudain et direct ; flotter est léger, soutenu et flexible.
+
+En combinant poids, temps et espace, Laban obtient **huit actions de base**, utiles pour trouver le mot juste :
+
+| Action | Poids | Temps | Espace |
+|---|---|---|---|
+| Frapper (coup de poing) | fort | soudain | direct |
+| Fouetter | fort | soudain | flexible |
+| Presser | fort | soutenu | direct |
+| Tordre | fort | soutenu | flexible |
+| Tapoter | léger | soudain | direct |
+| Épousseter | léger | soudain | flexible |
+| Glisser | léger | soutenu | direct |
+| Flotter | léger | soutenu | flexible |
+
+Pas besoin de réciter ce tableau : il sert à remplacer « il bouge les bras » par « il presse l'air vers le sol, lentement et avec force ».
 
 ## 5. Le regard et la relation
 
@@ -78,6 +103,18 @@ Décris un geste où le danseur s'effondre lentement au sol en relâchant tout l
 2. **Espace** : du niveau haut au sol.
 3. **Temps** : lent, soutenu.
 4. **Énergie** : relâchement, flux libre.
+
+On rédige ensuite une phrase qui relie la description à un effet : « Le danseur se laisse descendre lentement jusqu'au sol, sans retenir aucun membre : la chute, étirée dans le temps, ressemble plus à un abandon qu'à un accident. »
+
+## Deuxième exemple : passer du tableau à la rédaction
+
+Une danseuse marche vers le public, s'arrête net, puis secoue violemment les mains avant de repartir à reculons, très lentement.
+
+1. **Repérer le contraste** : marche régulière, arrêt, explosion des mains, retour lent. Le moment fort est le passage de l'immobilité à la saccade.
+2. **Nommer les réglages** : corps (isolation des mains), espace (avant puis arrière, face au public), temps (arrêt soudain, puis lenteur), énergie (forte et saccadée, puis contrôlée).
+3. **Interpréter avec prudence** : « Elle s'approche de nous comme pour parler, mais l'agitation de ses mains semble la trahir ; son recul lent ressemble à un renoncement. »
+
+On ne dit pas ce que la chorégraphe « a voulu dire » : on propose une lecture, appuyée sur ce qu'on a vu.
 
 ## Les pièges
 
