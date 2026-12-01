@@ -1,5 +1,77 @@
 [
  {
+  "src": "/documents/francais/3e/autobiographie-1.webp",
+  "cible": "francais/3e/autobiographie",
+  "titre": "Jean-Jacques Rousseau par Quentin de La Tour",
+  "auteur": "Maurice Quentin de La Tour",
+  "date": "1753",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_WGA12360.jpg",
+  "largeur": 797,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/francais/3e/ecrire-la-guerre-1.webp",
+  "cible": "francais/3e/ecrire-la-guerre",
+  "titre": "Voltaire par Largillière",
+  "auteur": "Atelier de Nicolas de Largillière (musée Carnavalet)",
+  "date": "vers 1718",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Nicolas_de_Largilli%C3%A8re_-_Portrait_de_Voltaire_(1694-1778)_en_1718_-_P208_-_mus%C3%A9e_Carnavalet.jpg",
+  "largeur": 805,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/francais/4e/informer-s-informer-1.webp",
+  "cible": "francais/4e/informer-s-informer",
+  "titre": "Orson Welles face à la presse, 31 octobre 1938",
+  "auteur": "Acme News Photos",
+  "date": "1938",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Orson_Welles_War_of_the_Worlds_1938.jpg",
+  "largeur": 960,
+  "hauteur": 729
+ },
+ {
+  "src": "/documents/francais/4e/nouvelle-realiste-1.webp",
+  "cible": "francais/4e/nouvelle-realiste",
+  "titre": "Guy de Maupassant par Nadar",
+  "auteur": "Atelier Nadar",
+  "date": "vers 1888",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Maupassant_par_Nadar.jpg",
+  "largeur": 710,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/francais/5e/heros-et-chevaliers-1.webp",
+  "cible": "francais/5e/heros-et-chevaliers",
+  "titre": "La mort de Roland, Jean Fouquet",
+  "auteur": "Jean Fouquet",
+  "date": "vers 1455-1460",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Mort_de_Roland.jpg",
+  "largeur": 960,
+  "hauteur": 782
+ },
+ {
+  "src": "/documents/francais/5e/la-comedie-1.webp",
+  "cible": "francais/5e/la-comedie",
+  "titre": "Molière par Pierre Mignard",
+  "auteur": "Pierre Mignard",
+  "date": "vers 1658",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Pierre_Mignard_-_Portrait_de_Jean-Baptiste_Poquelin_dit_Moli%C3%A8re_(1622-1673)_-_Google_Art_Project_(cropped).jpg",
+  "largeur": 882,
+  "hauteur": 1000
+ },
+ {
   "src": "/documents/francais/oeuvres-bac/fontenelle-pluralite-des-mondes-1.webp",
   "cible": "francais/oeuvres-bac/fontenelle-pluralite-des-mondes",
   "titre": "Frontispice des Entretiens sur la pluralité des mondes",
@@ -45,6 +117,66 @@
   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "source": "https://commons.wikimedia.org/wiki/File:Bertall_-_Cinq_%C3%A9tages_du_monde_parisien.jpg",
   "largeur": 641,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/francais/premiere/commentaire-1.webp",
+  "cible": "francais/premiere/commentaire",
+  "titre": "Charles Baudelaire par Étienne Carjat",
+  "auteur": "Étienne Carjat (Metropolitan Museum of Art)",
+  "date": "vers 1863",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Charles_Baudelaire_MET_DP109640.jpg",
+  "largeur": 790,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/francais/premiere/poesie-1.webp",
+  "cible": "francais/premiere/poesie",
+  "titre": "Arthur Rimbaud par Étienne Carjat",
+  "auteur": "Étienne Carjat",
+  "date": "1872",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Arthur_Rimbaud_by_Carjat_-_Mus%C3%A9e_Arthur_Rimbaud.jpg",
+  "largeur": 766,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/francais/seconde/contraction-et-essai-1.webp",
+  "cible": "francais/seconde/contraction-et-essai",
+  "titre": "Michel de Montaigne",
+  "auteur": "Portrait anonyme",
+  "date": "vers 1578",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Montaigne-Dumonstier.jpg",
+  "largeur": 500,
+  "hauteur": 645
+ },
+ {
+  "src": "/documents/francais/seconde/litterature-d-idees-et-presse-1.webp",
+  "cible": "francais/seconde/litterature-d-idees-et-presse",
+  "titre": "J'accuse… !, L'Aurore, 13 janvier 1898",
+  "auteur": "L'Aurore",
+  "date": "1898",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:J%E2%80%99accuse.jpg",
+  "largeur": 754,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/francais/seconde/poesie-du-moyen-age-au-xviiie-1.webp",
+  "cible": "francais/seconde/poesie-du-moyen-age-au-xviiie",
+  "titre": "Les pendus, édition Levet, 1489",
+  "auteur": "Pierre Levet, imprimeur",
+  "date": "1489",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:PendusVillon.jpg",
+  "largeur": 680,
   "hauteur": 1000
  },
  {
@@ -1200,6 +1332,18 @@
   "hauteur": 1000
  },
  {
+  "src": "/documents/philosophie/terminale/technique-1.webp",
+  "cible": "philosophie/terminale/technique",
+  "titre": "René Descartes par Frans Hals",
+  "auteur": "Frans Hals (Statens Museum for Kunst)",
+  "date": "1649",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Frans_I_Hals,_Ren%C3%A9_Descartes_1596-1650,_DEP7,_Statens_Museum_for_Kunst.jpg",
+  "largeur": 762,
+  "hauteur": 1000
+ },
+ {
   "src": "/documents/philosophie/terminale/travail-1.webp",
   "cible": "philosophie/terminale/travail",
   "titre": "La fabrication des épingles",
@@ -1546,6 +1690,30 @@
   "source": "https://commons.wikimedia.org/wiki/File:Maquina_vapor_Watt_ETSIIM.jpg",
   "largeur": 960,
   "hauteur": 712
+ },
+ {
+  "src": "/documents/ses/seconde/devenir-acteur-social-1.webp",
+  "cible": "ses/seconde/devenir-acteur-social",
+  "titre": "Émile Durkheim",
+  "auteur": "Photographe inconnu",
+  "date": "avant 1917",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:%C3%89mile_Durkheim.jpg",
+  "largeur": 736,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/ses/seconde/vie-politique-1.webp",
+  "cible": "ses/seconde/vie-politique",
+  "titre": "Montesquieu",
+  "auteur": "D'après Jacques-Antoine Dassier",
+  "date": "",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Montesquieu_-_Versailles_MV_2976.png",
+  "largeur": 834,
+  "hauteur": 1000
  },
  {
   "src": "/documents/ses/terminale/crises-financieres-1.webp",

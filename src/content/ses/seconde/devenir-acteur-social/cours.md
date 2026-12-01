@@ -82,6 +82,11 @@ Le sociologue **Bernard Lahire** a montré que chacun est socialisé par plusieu
 >
 > <cite>Émile Durkheim, *Éducation et sociologie*, 1922</cite>
 
+<figure class="document">
+<a href="/documents/ses/seconde/devenir-acteur-social-1.webp"><img src="/documents/ses/seconde/devenir-acteur-social-1.webp" width="736" height="1000" alt="Photographie en noir et blanc d&#x27;un homme barbu et chauve, assis, en costume sombre." loading="lazy" decoding="async"></a>
+<figcaption><strong>Émile Durkheim (1858-1917), l'un des fondateurs de la sociologie.</strong> Professeur à la Sorbonne, Durkheim forme aussi les futurs instituteurs. Pour lui, l'école de la République doit apprendre aux enfants à vivre ensemble. <span class="credit">Photographe inconnu. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:%C3%89mile_Durkheim.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : pour Durkheim, l'éducation ne sert pas seulement à transmettre des connaissances. Elle fait de l'enfant un membre de la société, en lui transmettant les valeurs communes dont la société a besoin pour tenir ensemble. Le mot **méthodique** souligne que l'école le fait de façon organisée, volontaire, contrairement à la socialisation diffuse de la vie quotidienne.
 
 ## Exemple guidé

@@ -59,6 +59,11 @@ Avec les progrès de l'imprimerie et de l'alphabétisation, le journal devient b
 > « Mon devoir est de parler, je ne veux pas être complice. »
 > <cite>Émile Zola, « J'accuse… ! », L'Aurore, 13 janvier 1898</cite>
 
+<figure class="document">
+<a href="/documents/francais/seconde/litterature-d-idees-et-presse-1.webp"><img src="/documents/francais/seconde/litterature-d-idees-et-presse-1.webp" width="754" height="1000" alt="Une de journal : sous le titre L&#x27;Aurore, en gros caractères, « J&#x27;Accuse...! Lettre au président de la République par Émile Zola »." loading="lazy" decoding="async"></a>
+<figcaption><strong>La une de L'Aurore, 13 janvier 1898.</strong> Le titre occupe toute la largeur de la page : c'est un choix de mise en page autant qu'un texte. Le journal vend ce jour-là plusieurs centaines de milliers d'exemplaires. <span class="credit">L'Aurore. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:J%E2%80%99accuse.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : en 1894, le capitaine Alfred Dreyfus, officier juif, est condamné pour trahison sur des preuves fausses. Zola publie une lettre ouverte au président de la République, à la une de *L'Aurore*. Cette phrase présente l'engagement comme un **devoir moral** : se taire, ce serait être « complice ». La lettre se termine par une série de paragraphes commençant tous par « J'accuse » (anaphore), qui nomment les responsables. Zola est condamné pour diffamation et doit s'exiler, mais son article relance l'affaire. Dreyfus sera réhabilité en 1906.
 
 ## L'argumentation aujourd'hui

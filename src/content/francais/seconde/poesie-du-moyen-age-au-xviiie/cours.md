@@ -67,6 +67,11 @@ Le siècle des Lumières préfère la prose pour argumenter. La poésie devient 
 > « Frères humains, qui après nous vivez, / N'ayez les cœurs contre nous endurcis, / Car, si pitié de nous pauvres avez, / Dieu en aura plus tôt de vous mercis. »
 > <cite>François Villon, L'Épitaphe Villon, dite Ballade des pendus (vers 1462), orthographe modernisée</cite>
 
+<figure class="document">
+<a href="/documents/francais/seconde/poesie-du-moyen-age-au-xviiie-1.webp"><img src="/documents/francais/seconde/poesie-du-moyen-age-au-xviiie-1.webp" width="680" height="1000" alt="Gravure sur bois : trois pendus côte à côte sous une potence." loading="lazy" decoding="async"></a>
+<figcaption><strong>Gravure de la première édition imprimée des poèmes de Villon, Pierre Levet, Paris, 1489.</strong> L'image accompagne la ballade dans l'édition de 1489. Ce sont les pendus eux-mêmes qui parlent dans le poème. <span class="credit">Pierre Levet, imprimeur. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:PendusVillon.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : ce sont des pendus qui parlent, se balançant au gibet. Ils s'adressent aux vivants par une **apostrophe** (« Frères humains »), et non pour les effrayer : pour leur demander pitié. L'argument est simple : si vous avez pitié de nous, Dieu aura pitié de vous. Le mot « Frères » rappelle que vivants et morts partagent la même condition. Villon, lui-même condamné à mort (sa peine sera commuée), écrit peut-être pour lui-même.
 
 ## Exemple guidé

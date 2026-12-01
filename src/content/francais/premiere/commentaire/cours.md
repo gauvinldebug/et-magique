@@ -71,6 +71,11 @@ Elle répond nettement à la problématique en reprenant le bilan des axes, puis
 > « Le Poète est semblable au prince des nuées / Qui hante la tempête et se rit de l'archer ; / Exilé sur le sol au milieu des huées, / Ses ailes de géant l'empêchent de marcher. »
 > <cite>Charles Baudelaire, L'Albatros, Les Fleurs du mal (édition de 1861)</cite>
 
+<figure class="document">
+<a href="/documents/francais/premiere/commentaire-1.webp"><img src="/documents/francais/premiere/commentaire-1.webp" width="790" height="1000" alt="Photographie ancienne d&#x27;un homme aux cheveux gris mi-longs, au regard dur, en veste sombre et nœud lavallière." loading="lazy" decoding="async"></a>
+<figcaption><strong>Charles Baudelaire, photographie d'Étienne Carjat, vers 1863.</strong> Quand Carjat le photographie, Baudelaire a été condamné pour Les Fleurs du mal (1857). L'albatros moqué par l'équipage, c'est aussi lui. <span class="credit">Étienne Carjat (Metropolitan Museum of Art). <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="license noopener">CC0</a>, <a href="https://commons.wikimedia.org/wiki/File:Charles_Baudelaire_MET_DP109640.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : c'est la dernière strophe. Après avoir raconté comment des marins capturent un albatros et se moquent de lui, Baudelaire révèle la **comparaison** : l'oiseau, c'est le poète. L'**antithèse** entre le ciel (« prince des nuées », « tempête ») et le sol (« exilé », « huées ») oppose sa grandeur dans l'art et son ridicule dans la société. Le dernier vers est un **paradoxe** : ce qui fait sa force, ses « ailes de géant », devient ce qui le handicape sur terre. Problématique possible : comment Baudelaire transforme-t-il une anecdote de voyage en image de la condition du poète ?
 
 ## Exemple guidé

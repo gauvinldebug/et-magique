@@ -63,6 +63,11 @@ Le chevalier traverse un monde où le surnaturel est partout : la fée **Viviane
 > « Roland est preux et Olivier est sage. »
 > <cite>La Chanson de Roland (vers 1100), traduction moderne</cite>
 
+<figure class="document">
+<a href="/documents/francais/5e/heros-et-chevaliers-1.webp"><img src="/documents/francais/5e/heros-et-chevaliers-1.webp" width="960" height="782" alt="Miniature médiévale : sur un champ de bataille couvert de morts, un chevalier est étendu au pied d&#x27;un rocher, son épée près de lui." loading="lazy" decoding="async"></a>
+<figcaption><strong>La mort de Roland à Roncevaux, miniature de Jean Fouquet, vers 1455-1460.</strong> Trois siècles après la Chanson de Roland, le peintre Jean Fouquet illustre encore sa mort pour les Grandes Chroniques de France. Le héros reste un modèle pour les chevaliers. <span class="credit">Jean Fouquet. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Mort_de_Roland.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : ce vers oppose deux compagnons. Roland est **preux**, courageux jusqu'à l'imprudence ; Olivier est **sage**, il réfléchit. Quand les Sarrasins attaquent, Olivier conseille de sonner du cor pour appeler Charlemagne ; Roland refuse par fierté. Il ne sonnera que trop tard. Le texte admire Roland, mais montre aussi le prix de son orgueil.
 
 ## Le rire au Moyen Âge

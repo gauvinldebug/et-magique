@@ -68,6 +68,11 @@ Pose-toi trois questions : **qui parle ?** (une source identifiable ?), **d'où 
 
 Le 30 octobre 1938, aux États-Unis, Orson Welles diffuse à la radio une adaptation du roman de H. G. Wells *La Guerre des mondes*. L'émission prend la forme de faux bulletins d'information annonçant une invasion martienne. Le lendemain, des journaux titrent sur une panique générale dans le pays.
 
+<figure class="document">
+<a href="/documents/francais/4e/informer-s-informer-1.webp"><img src="/documents/francais/4e/informer-s-informer-1.webp" width="960" height="729" alt="Photographie en noir et blanc : un jeune homme assis au milieu de journalistes qui prennent des notes." loading="lazy" decoding="async"></a>
+<figcaption><strong>Orson Welles répond aux journalistes, 31 octobre 1938.</strong> Le lendemain de l'émission, Welles s'explique devant la presse. La photo elle-même fait partie de l'histoire : ce sont les journaux qui ont fait de la panique un événement national. <span class="credit">Acme News Photos. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Orson_Welles_War_of_the_Worlds_1938.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : l'émission imitait la forme d'un journal, et certains auditeurs, arrivés en cours de route, l'ont prise pour vraie. Mais des historiens ont montré depuis que la « panique générale » avait été largement exagérée par la presse de l'époque. L'histoire contient donc deux leçons : la forme d'une information peut tromper, et un récit de panique peut lui-même être une information déformée.
 
 ## Exemple guidé

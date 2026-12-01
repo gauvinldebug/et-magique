@@ -55,6 +55,11 @@ Guy de **Maupassant** (1850-1893) a écrit plus de trois cents nouvelles. Élèv
 > « C'était une de ces jolies et charmantes filles, nées, comme par une erreur du destin, dans une famille d'employés. »
 > <cite>Guy de Maupassant, La Parure (1884), première phrase</cite>
 
+<figure class="document">
+<a href="/documents/francais/4e/nouvelle-realiste-1.webp"><img src="/documents/francais/4e/nouvelle-realiste-1.webp" width="710" height="1000" alt="Photographie sépia d&#x27;un homme à la grosse moustache, en costume et cravate claire." loading="lazy" decoding="async"></a>
+<figcaption><strong>Guy de Maupassant, photographie de l'atelier Nadar, vers 1888.</strong> Employé de ministère pendant des années, Maupassant connaît de près le monde des petits fonctionnaires, celui du mari de Mathilde Loisel. <span class="credit">Atelier Nadar. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Maupassant_par_Nadar.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : dès la première phrase, tout est posé. Mathilde est belle, mais née dans un milieu modeste, et elle le vit comme une « erreur du destin ». Le thème de la nouvelle est là : le décalage entre ses rêves et sa condition. Pour aller à un bal, elle emprunte une parure de diamants à une amie riche, la perd, et passe dix ans à travailler durement pour rembourser une parure de remplacement. À la fin, l'amie lui révèle que la sienne était fausse : elle valait au plus cinq cents francs. C'est la chute : dix ans de misère pour un bijou sans valeur.
 
 ## Comment se construit une chute

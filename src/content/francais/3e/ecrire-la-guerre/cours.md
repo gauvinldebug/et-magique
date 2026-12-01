@@ -56,6 +56,11 @@ Les livres d'histoire montrent la guerre **de loin** : des dates, des fronts, de
 > « Rien n'était si beau, si leste, si brillant, si bien ordonné que les deux armées. Les trompettes, les fifres, les hautbois, les tambours, les canons, formaient une harmonie telle qu'il n'y en eut jamais en enfer. »
 > <cite>Voltaire, Candide, chapitre 3 (1759)</cite>
 
+<figure class="document">
+<a href="/documents/francais/3e/ecrire-la-guerre-1.webp"><img src="/documents/francais/3e/ecrire-la-guerre-1.webp" width="805" height="1000" alt="Portrait peint d&#x27;un jeune homme en perruque, vêtu de sombre, dans un cadre ovale." loading="lazy" decoding="async"></a>
+<figcaption><strong>Voltaire vers 24 ans, portrait de l'atelier de Nicolas de Largillière, vers 1718.</strong> Quarante ans avant Candide, le jeune Voltaire sort de la Bastille, où l'ont conduit des vers satiriques. L'ironie restera son arme. <span class="credit">Atelier de Nicolas de Largillière (musée Carnavalet). <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="license noopener">CC0</a>, <a href="https://commons.wikimedia.org/wiki/File:Nicolas_de_Largilli%C3%A8re_-_Portrait_de_Voltaire_(1694-1778)_en_1718_-_P208_-_mus%C3%A9e_Carnavalet.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : Voltaire décrit une bataille comme un spectacle magnifique : « beau », « brillant », « harmonie ». Mais il glisse les « canons » au milieu des instruments de musique, et termine par « en enfer ». Le lecteur comprend l'**ironie** : cette belle harmonie est celle de la mort. Juste après, Voltaire compte les morts comme des chiffres, et appelle le massacre une « boucherie héroïque ». Deux siècles avant les tranchées, la dénonciation est déjà là.
 
 ## Dénoncer par l'image

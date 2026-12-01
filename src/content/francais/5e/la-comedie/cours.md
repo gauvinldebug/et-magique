@@ -67,6 +67,11 @@ Le schéma est presque toujours le même : un obstacle (le père), des amoureux,
 > « Au voleur ! au voleur ! à l'assassin ! au meurtrier ! Justice, juste Ciel ! je suis perdu, je suis assassiné, on m'a coupé la gorge, on m'a dérobé mon argent. »
 > <cite>Molière, L'Avare, acte IV, scène 7 (1668)</cite>
 
+<figure class="document">
+<a href="/documents/francais/5e/la-comedie-1.webp"><img src="/documents/francais/5e/la-comedie-1.webp" width="882" height="1000" alt="Portrait peint en ovale d&#x27;un homme aux longs cheveux bruns bouclés, vêtu d&#x27;un manteau." loading="lazy" decoding="async"></a>
+<figcaption><strong>Molière, portrait par Pierre Mignard, vers 1658.</strong> Molière est à la fois l'auteur, le chef de troupe et l'acteur principal. C'est lui qui joue Harpagon à la création de L'Avare, en 1668. <span class="credit">Pierre Mignard. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Pierre_Mignard_-_Portrait_de_Jean-Baptiste_Poquelin_dit_Moli%C3%A8re_(1622-1673)_-_Google_Art_Project_(cropped).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : on vient de voler la cassette d'Harpagon. Il crie comme si on l'avait tué : « assassiné », « on m'a coupé la gorge ». L'exagération montre que, pour lui, l'argent compte autant que la vie. C'est un comique de caractère (l'avarice) porté par un comique de mots (l'accumulation de cris). Sur scène, l'acteur court partout et finit par s'attraper lui-même le bras : le geste s'ajoute aux mots.
 
 ## Exemple guidé

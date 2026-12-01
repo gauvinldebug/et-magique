@@ -71,6 +71,11 @@ La technique n'est ni bonne ni mauvaise en elle-même. La question est de savoir
 >
 > <cite>René Descartes, *Discours de la méthode*, sixième partie, 1637</cite>
 
+<figure class="document">
+<a href="/documents/philosophie/terminale/technique-1.webp"><img src="/documents/philosophie/terminale/technique-1.webp" width="762" height="1000" alt="Portrait peint d&#x27;un homme aux cheveux longs et à la moustache fine, en vêtement noir à col blanc." loading="lazy" decoding="async"></a>
+<figcaption><strong>René Descartes, portrait par Frans Hals, 1649.</strong> Peint peu avant son départ pour la Suède, où il meurt en 1650. Descartes est aussi mathématicien et physicien : la science qu'il imagine doit servir à quelque chose. <span class="credit">Frans Hals (Statens Museum for Kunst). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Frans_I_Hals,_Ren%C3%A9_Descartes_1596-1650,_DEP7,_Statens_Museum_for_Kunst.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : Descartes lie la science et la technique : connaître les lois de la nature, c'est pouvoir s'en servir. Le petit mot « comme » est important : l'homme n'est pas le propriétaire de la nature, il peut seulement agir sur elle **comme s'il** l'était. Le projet visait le bien-être humain ; ses conséquences écologiques obligent aujourd'hui à le repenser.
 
 ## Exemple guidé
