@@ -70,6 +70,11 @@ Il donne l'impression d'entrer **dans la tête** du personnage. Les temps sont c
 > « Sire, répond l'Agneau, que Votre Majesté / Ne se mette pas en colère ; »
 > <cite>Jean de La Fontaine, Le Loup et l'Agneau (1668)</cite>
 
+<figure class="document">
+<a href="/documents/francais/4e/discours-rapporte-1.webp"><img src="/documents/francais/4e/discours-rapporte-1.webp" width="960" height="793" alt="Peinture : au bord d&#x27;un ruisseau, un loup s&#x27;avance vers un agneau qui boit." loading="lazy" decoding="async"></a>
+<figcaption><strong>Le Loup et l'Agneau, Jean-Baptiste Oudry.</strong> Oudry, peintre des chasses royales, a dessiné toutes les Fables pour une grande édition du XVIIIe siècle. Le décor est exactement celui de la fable : le courant, le loup en haut, l'agneau qui boit plus bas. <span class="credit">Jean-Baptiste Oudry. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Oudry_-_Le_loup_et_l%27agneau.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : c'est du discours direct, avec une incise, « répond l'Agneau », placée au milieu de la réplique, sujet inversé. L'Agneau parle avec une politesse extrême (« Sire », « Votre Majesté ») alors que le Loup va le dévorer. Le discours direct permet à La Fontaine de faire entendre ce contraste : les mots de l'agneau sont respectueux et raisonnables, mais ils ne le sauveront pas.
 
 ## Exemple guidé

@@ -50,6 +50,11 @@ Thérèse s'ennuie à mourir dans une mercerie obscure, mariée à son cousin ma
 > « Au bout de la rue Guénégaud, lorsqu'on vient des quais, on trouve le passage du Pont-Neuf, une sorte de corridor étroit et sombre qui va de la rue Mazarine à la rue de Seine. »
 > <cite>Émile Zola, Thérèse Raquin, chapitre 1 (1867)</cite>
 
+<figure class="document">
+<a href="/documents/francais/oeuvres-bac/zola-therese-raquin-1.webp"><img src="/documents/francais/oeuvres-bac/zola-therese-raquin-1.webp" width="500" height="549" alt="Gravure : un passage couvert, étroit et sombre, bordé de boutiques ; au fond, l&#x27;enseigne « Thérèse Raquin »." loading="lazy" decoding="async"></a>
+<figcaption><strong>Le passage du Pont-Neuf, gravure d'Horace Castelli pour une édition illustrée de 1883.</strong> Le graveur place l'enseigne de la mercerie au centre : le lecteur entre dans le roman comme dans le passage, par un couloir où la lumière arrive mal. <span class="credit">Horace Castelli. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Passage_du_Pont-Neuf_par_Castelli_(Th%C3%A9r%C3%A8se_Raquin,_1883).jpeg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : le roman s'ouvre comme un guide de Paris, avec des noms de rues réels : c'est la précision **réaliste**. Mais aussitôt, le lieu est qualifié d'« étroit et sombre ». La suite de la description parle de dalles humides, d'une lumière blafarde, de boutiques obscures : le passage ressemble à un tombeau. Pour Zola, le **milieu** agit sur les êtres : enfermée dans cet endroit, Thérèse étouffe, et son désir éclate avec d'autant plus de violence. Le décor annonce le drame.
 
 ## Le parcours : Anatomie des passions

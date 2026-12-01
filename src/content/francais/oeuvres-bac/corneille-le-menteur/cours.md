@@ -48,6 +48,11 @@ Dorante arrive à Paris et ment comme il respire : il se dit héros de guerre, i
 
 À l'acte I, scène 5, Dorante entend son ami Alcippe se plaindre : on lui a dit que sa fiancée a assisté la veille à une fête nocturne donnée sur la Seine. Dorante, qui vient d'arriver à Paris, prétend aussitôt que c'est lui qui a offert cette fête. Il la décrit avec un luxe de détails : des bateaux, des musiciens, un repas, des feux d'artifice. Tout est inventé.
 
+<figure class="document">
+<a href="/documents/francais/oeuvres-bac/corneille-le-menteur-1.webp"><img src="/documents/francais/oeuvres-bac/corneille-le-menteur-1.webp" width="625" height="1000" alt="Gravure : portrait d&#x27;un homme âgé en perruque dans un cadre ovale, entouré de masques de théâtre et de trompettes." loading="lazy" decoding="async"></a>
+<figcaption><strong>Pierre Corneille, gravure de Bernard Picart.</strong> Les masques et les trompettes rappellent que Corneille écrit à la fois des tragédies et des comédies. Le Menteur (1644) est la plus célèbre de ses comédies. <span class="credit">Bernard Picart (Rijksmuseum). <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="license noopener">CC BY 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Pierre_Corneille_PK-P-128.244.tiff" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : Dorante ne ment pas par intérêt, mais par **plaisir de l'invention**. Il improvise comme un poète, et le spectateur, qui sait la vérité, admire son talent tout en riant de l'effet produit : Alcippe, jaloux, devient furieux. Le mensonge est un **spectacle dans le spectacle**. Corneille interroge ainsi le théâtre lui-même : l'acteur aussi fait croire à ce qui n'existe pas.
 
 ## Les personnages

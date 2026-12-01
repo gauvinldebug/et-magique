@@ -58,6 +58,11 @@ Un poème lyrique est un **journal intime mis en musique**. Le poète dit « je 
 > « Mignonne, allons voir si la rose / Qui ce matin avait déclose / Sa robe de pourpre au soleil, / A point perdu cette vêprée / Les plis de sa robe pourprée, / Et son teint au vôtre pareil. »
 > <cite>Pierre de Ronsard, Ode à Cassandre (1553), orthographe modernisée</cite>
 
+<figure class="document">
+<a href="/documents/francais/4e/poesie-lyrique-1.webp"><img src="/documents/francais/4e/poesie-lyrique-1.webp" width="660" height="1000" alt="Dessin à la pierre noire d&#x27;un homme âgé à barbe courte, crâne dégarni, col montant." loading="lazy" decoding="async"></a>
+<figcaption><strong>Pierre de Ronsard, dessin de Benjamin Foulon, vers 1580-1585.</strong> Ronsard a une soixantaine d'années sur ce portrait. Le poète qui disait à Cassandre de cueillir sa jeunesse est devenu vieux à son tour, et il le dit dans ses derniers sonnets. <span class="credit">Benjamin Foulon. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Portrait_de_Ronsard_par_Benjamin_Foulon.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : le poète invite une jeune femme (« Mignonne ») à regarder une rose qui s'est ouverte (« déclose ») le matin. A-t-elle déjà perdu sa beauté le soir (« cette vêprée ») ? La rose est comparée à la jeune femme : même couleur, même « teint ». Plus loin dans le poème, la rose est fanée, et la leçon tombe : profitez de votre jeunesse, elle passera aussi vite. C'est le *carpe diem*, exprimé par une image de la nature.
 
 

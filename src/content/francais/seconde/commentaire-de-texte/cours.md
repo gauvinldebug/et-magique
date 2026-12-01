@@ -61,6 +61,11 @@ Le cœur du commentaire est le paragraphe :
 > « Les sanglots longs / Des violons / De l'automne / Blessent mon cœur / D'une langueur / Monotone. »
 > <cite>Paul Verlaine, Chanson d'automne, Poèmes saturniens (1866)</cite>
 
+<figure class="document">
+<a href="/documents/francais/seconde/commentaire-de-texte-1.webp"><img src="/documents/francais/seconde/commentaire-de-texte-1.webp" width="670" height="1000" alt="Photographie sépia d&#x27;un homme au crâne dégarni et à la barbe courte, en costume sombre." loading="lazy" decoding="async"></a>
+<figcaption><strong>Paul Verlaine, photographie d'Alcide Allevy, 1883.</strong> Chanson d'automne est écrite par un jeune homme de vingt-deux ans. La mélancolie du poème est un choix d'écriture, pas un souvenir de vieillesse. <span class="credit">Alcide Allevy. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Paul_Verlaine_-_photo_Alcide_Allevy.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : un commentaire partirait de l'écart entre la légèreté apparente (vers très courts, comme une chanson) et la tristesse du sens. Procédés : les **sonorités nasales** (« longs », « violons », « blessent mon cœur », « langueur », « monotone ») créent un son prolongé, comme une plainte. Les « violons » sont une **métaphore** du vent d'automne. Les « sanglots » **personnifient** le paysage. Le « je » lyrique apparaît dans « mon cœur ». Projet possible : comment Verlaine fait-il entendre la mélancolie par la musique même du poème ?
 
 ## Exemple guidé

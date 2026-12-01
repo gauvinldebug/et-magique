@@ -75,6 +75,11 @@ Au foot, si un joueur est blessé, on le remplace par quelqu'un qui joue au mêm
 > « Rien ne sert de courir ; il faut partir à point. »
 > <cite>Jean de La Fontaine, Le Lièvre et la Tortue (1668)</cite>
 
+<figure class="document">
+<a href="/documents/francais/3e/homophones-grammaticaux-1.webp"><img src="/documents/francais/3e/homophones-grammaticaux-1.webp" width="500" height="705" alt="Gravure : une tortue avance sur un chemin pendant qu&#x27;un lièvre traîne au loin." loading="lazy" decoding="async"></a>
+<figcaption><strong>Le Lièvre et la Tortue, gravure de Pierre Quentin Chedel d'après Jean-Baptiste Oudry.</strong> <span class="credit">Pierre Quentin Chedel d'après Jean-Baptiste Oudry. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Chedel-Oudry-La_Fontaine-Le_li%C3%A8vre_et_la_tortue.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : « à point » signifie « au bon moment ». Pourquoi « à » avec un accent ? Fais le test : « il faut partir avait point » n'a aucun sens. Ce n'est donc pas le verbe avoir, c'est la préposition **à**. Ce vers est un bon repère à retenir : la morale de la fable dit aussi qu'il vaut mieux être régulier et attentif, ce qui vaut aussi pour l'orthographe.
 
 ## Exemple guidé
