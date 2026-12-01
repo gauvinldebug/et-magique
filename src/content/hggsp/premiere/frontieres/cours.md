@@ -52,6 +52,11 @@ Une frontière fonctionne comme une **membrane** de cellule. Elle sépare l'int�
 
 Après 1945, l'Allemagne est divisée. Berlin, au cœur de la zone soviétique, est elle-même partagée. Pour arrêter la fuite de ses habitants vers l'Ouest, la RDA construit dans la nuit du 13 août 1961 un **mur** qui coupe la ville. Il devient le symbole du « rideau de fer » entre deux mondes. Plus d'une centaine de personnes meurent en tentant de le franchir. Sa chute, le **9 novembre 1989**, annonce la fin de la guerre froide et la réunification allemande en 1990.
 
+<figure class="document">
+<a href="/documents/hggsp/premiere/frontieres-1.webp"><img src="/documents/hggsp/premiere/frontieres-1.webp" width="960" height="665" alt="Photographie en noir et blanc : des ouvriers et des grues renforcent un mur de béton qui longe une rue, sous la surveillance de soldats." loading="lazy" decoding="async"></a>
+<figcaption><strong>Des ouvriers est-allemands renforcent le mur de Berlin, 20 novembre 1961.</strong> Trois mois après la nuit du 13 août, les barbelés du début sont remplacés par des blocs de béton. La frontière se durcit et se perfectionne pendant vingt-huit ans. <span class="credit">National Archives (États-Unis). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Berlin_Wall_1961-11-20.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## 3. Les frontières maritimes
 
 La **convention des Nations unies sur le droit de la mer**, signée à **Montego Bay** en 1982, découpe les océans : eaux territoriales (12 milles), zone économique exclusive (200 milles), haute mer au-delà. Grâce à ses territoires d'outre-mer, la France possède l'une des plus grandes ZEE du monde, d'environ 10 millions de km². Ces frontières en mer suscitent des conflits, par exemple en mer de Chine méridionale, où la Chine revendique la quasi-totalité de l'espace.

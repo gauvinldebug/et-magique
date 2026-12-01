@@ -56,6 +56,11 @@ La **guerre de Trente Ans** (1618-1648) ravage le Saint-Empire. Elle mêle confl
 
 Le « système westphalien », fondé sur des États souverains qui négocient entre eux, structure les relations internationales jusqu'au XXe siècle.
 
+<figure class="document">
+<a href="/documents/hggsp/terminale/guerre-et-paix-1.webp"><img src="/documents/hggsp/terminale/guerre-et-paix-1.webp" width="960" height="733" alt="Peinture : dans une grande salle, une foule de diplomates en noir lève la main droite pour prêter serment autour d&#x27;une table couverte de documents." loading="lazy" decoding="async"></a>
+<figcaption><strong>La ratification du traité de Münster, Gerard ter Borch, 1648.</strong> Le 15 mai 1648, à Münster, les représentants de l'Espagne et des Provinces-Unies jurent la paix. Ce traité fait partie des traités de Westphalie. Le peintre était présent et a représenté chacun des diplomates. <span class="credit">Gerard ter Borch (National Gallery, Londres). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:The_Ratification_of_the_Treaty_of_Munster,_Gerard_Ter_Borch_(1648).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## 3. L'ONU et la sécurité collective
 
 Après les deux guerres mondiales, l'**Organisation des Nations unies** est créée en 1945. Sa Charte interdit le recours à la force, sauf légitime défense ou décision du **Conseil de sécurité**. Celui-ci compte cinq membres permanents (États-Unis, Russie, Chine, Royaume-Uni, France) qui disposent d'un **droit de veto**, et dix membres élus.

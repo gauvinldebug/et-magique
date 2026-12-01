@@ -54,6 +54,11 @@ Aristote avait déjà remarqué que la monnaie sert de commune mesure entre des 
 
 La monnaie a pris des formes successives : monnaie marchandise (bétail, sel), monnaie métallique (or, argent), billets convertibles en or, puis billets non convertibles. Aujourd'hui, la monnaie **scripturale** représente la plus grande partie de la masse monétaire : les billets et pièces n'en sont qu'une petite part. La monnaie est **dématérialisée** : une carte bancaire n'est pas de la monnaie, c'est un instrument qui permet de faire circuler la monnaie scripturale.
 
+<figure class="document">
+<a href="/documents/ses/premiere/monnaie-et-creation-monetaire-1.webp"><img src="/documents/ses/premiere/monnaie-et-creation-monetaire-1.webp" width="960" height="878" alt="Photographie de quatre petites pièces dorées, irrégulières, dont deux portent une tête de lion." loading="lazy" decoding="async"></a>
+<figcaption><strong>Pièces en électrum frappées en Lydie (actuelle Turquie), VIe siècle avant J.-C.</strong> Ce sont parmi les plus anciennes pièces connues. L'électrum est un mélange naturel d'or et d'argent. La tête de lion est la marque du roi : elle garantit le poids et la valeur du métal. La confiance passe déjà par une autorité qui garantit la monnaie. <span class="credit">Photographie : brewbooks. <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="license noopener">CC BY-SA 2.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Lydian_electrum_Lion_coins_-_Flickr_-_brewbooks.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## 3. Qui crée la monnaie ?
 
 <div class="encadre">
