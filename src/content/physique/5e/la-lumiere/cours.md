@@ -70,6 +70,11 @@ La Lune ne produit pas de lumière : elle est éclairée par le Soleil, qui illu
 
 Il ne faut **jamais regarder le Soleil directement**, même pendant une éclipse : on risque des brûlures définitives de la rétine. On utilise des lunettes spéciales d'éclipse.
 
+<figure class="document">
+<a href="/documents/physique/5e/la-lumiere-1.webp"><img src="/documents/physique/5e/la-lumiere-1.webp" width="960" height="640" alt="Photographie : un disque noir entouré d&#x27;un halo blanc lumineux sur un ciel noir." loading="lazy" decoding="async"></a>
+<figcaption><strong>Éclipse totale de Soleil aux États-Unis, 21 août 2017.</strong> La Lune, objet opaque, se place exactement entre le Soleil et la Terre. Elle cache le disque du Soleil ; on ne voit plus que la couronne, la lumière de son atmosphère. Ne jamais regarder une éclipse sans lunettes spéciales. <span class="credit">NASA, Carla Thomas. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:2017_Total_Solar_Eclipse_(AFRC2017-0233-008).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## Exemple guidé
 
 Un bâton vertical de 1 m projette une ombre de 1,5 m. Au même moment, l'ombre d'un arbre mesure 12 m. Quelle est la hauteur de l'arbre ?

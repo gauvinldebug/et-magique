@@ -104,6 +104,11 @@ C'est impossible en français, d'où la traduction par « on ».
 
 Dans cet article, l'important est le **tableau** et l'**enquête**, pas qui a agi : le passif est naturel.
 
+<figure class="document">
+<a href="/documents/anglais/3e/voix-passive-1.webp"><img src="/documents/anglais/3e/voix-passive-1.webp" width="500" height="693" alt="Photographie ancienne en noir et blanc : un mur de musée avec quatre crochets vides entre deux tableaux encadrés." loading="lazy" decoding="async"></a>
+<figcaption><strong>Au Louvre, la place vide de la Joconde, août 1911.</strong> Une vraie affaire à raconter au passif : The Mona Lisa was stolen from the Louvre on 21 August 1911. The painting was found in Florence in 1913, and the thief was arrested. Ce qui compte, c'est le tableau : il est le sujet de chaque phrase. <span class="credit">Photographe inconnu. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Mona_Lisa_stolen-1911.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## Les pièges
 
 - Ne pas oublier **be** : *The car was repaired*, pas *The car repaired* (qui voudrait dire « la voiture a réparé »).
