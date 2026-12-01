@@ -56,6 +56,11 @@ Une scène de théâtre est une **partie de cartes jouée devant deux publics**.
 > « On est souvent trompé en amour, souvent blessé et souvent malheureux ; mais on aime, et quand on est sur le bord de sa tombe, on se retourne pour regarder en arrière ; et on se dit : J'ai souffert souvent, je me suis trompé quelquefois, mais j'ai aimé. »
 > <cite>Alfred de Musset, On ne badine pas avec l'amour, acte II, scène 5 (1834)</cite>
 
+<figure class="document">
+<a href="/documents/francais/premiere/theatre-1.webp"><img src="/documents/francais/premiere/theatre-1.webp" width="704" height="1000" alt="Dessin rehaussé de couleurs : un homme barbu en redingote, assis, une canne à la main." loading="lazy" decoding="async"></a>
+<figcaption><strong>Alfred de Musset, portrait par Alexandre Bida.</strong> Musset publie On ne badine pas avec l'amour à vingt-trois ans, juste après sa rupture avec George Sand. Ses pièces sont alors écrites pour être lues, pas jouées. <span class="credit">Alexandre Bida (Cleveland Museum of Art). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Alexandre_Bida_(French,_1823-1895)_-_Portrait_of_Alfred_de_Musset_(1810-1857)_-_2019.62_-_Cleveland_Museum_of_Art.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : Perdican répond à Camille, qui refuse l'amour par peur d'être trahie. La phrase est construite en deux temps : une **accumulation** de souffrances (« trompé », « blessé », « malheureux », avec l'anaphore de « souvent »), puis le retournement par « mais on aime ». La fin rejoue cette structure à la première personne : « mais j'ai aimé ». Le registre est lyrique, mais la pièce est un drame : ce jeu d'orgueil entre deux jeunes gens finira par la mort de Rosette, la jeune paysanne que Perdican a utilisée pour rendre Camille jalouse. Le titre prend alors tout son sens.
 
 ## Exemple guidé

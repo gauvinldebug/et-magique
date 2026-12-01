@@ -72,6 +72,11 @@ Regarde le mot placé avant. S'il y a un **nom** que « que » reprend, c'est un
 > « Demain, dès l'aube, à l'heure où blanchit la campagne, / Je partirai. »
 > <cite>Victor Hugo, Les Contemplations (1856)</cite>
 
+<figure class="document">
+<a href="/documents/francais/4e/propositions-subordonnees-1.webp"><img src="/documents/francais/4e/propositions-subordonnees-1.webp" width="813" height="1000" alt="Photographie d&#x27;un vieil homme à barbe blanche, assis, les mains posées sur les genoux." loading="lazy" decoding="async"></a>
+<figcaption><strong>Victor Hugo, photographie d'Étienne Carjat, 1876.</strong> Le poème « Demain, dès l'aube… » est écrit en 1847, pour la tombe de sa fille Léopoldine, morte noyée en 1843. <span class="credit">Étienne Carjat. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : deux verbes conjugués, « blanchit » et « partirai », donc deux propositions. « Je partirai » est la principale. « Où blanchit la campagne » est une subordonnée **relative** : elle commence par le pronom relatif « où » et complète le nom « heure ». On note aussi l'inversion du sujet (« blanchit la campagne ») : elle donne au vers sa musique.
 
 

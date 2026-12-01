@@ -24,6 +24,30 @@
   "hauteur": 1000
  },
  {
+  "src": "/documents/francais/3e/homophones-grammaticaux-1.webp",
+  "cible": "francais/3e/homophones-grammaticaux",
+  "titre": "Le Lièvre et la Tortue, gravure d'après Oudry",
+  "auteur": "Pierre Quentin Chedel d'après Jean-Baptiste Oudry",
+  "date": "",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Chedel-Oudry-La_Fontaine-Le_li%C3%A8vre_et_la_tortue.jpg",
+  "largeur": 500,
+  "hauteur": 705
+ },
+ {
+  "src": "/documents/francais/4e/discours-rapporte-1.webp",
+  "cible": "francais/4e/discours-rapporte",
+  "titre": "Le Loup et l'Agneau, Jean-Baptiste Oudry",
+  "auteur": "Jean-Baptiste Oudry",
+  "date": "",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Oudry_-_Le_loup_et_l%27agneau.jpg",
+  "largeur": 960,
+  "hauteur": 793
+ },
+ {
   "src": "/documents/francais/4e/informer-s-informer-1.webp",
   "cible": "francais/4e/informer-s-informer",
   "titre": "Orson Welles face à la presse, 31 octobre 1938",
@@ -48,6 +72,30 @@
   "hauteur": 1000
  },
  {
+  "src": "/documents/francais/4e/poesie-lyrique-1.webp",
+  "cible": "francais/4e/poesie-lyrique",
+  "titre": "Pierre de Ronsard",
+  "auteur": "Benjamin Foulon",
+  "date": "vers 1580-1585",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Portrait_de_Ronsard_par_Benjamin_Foulon.jpg",
+  "largeur": 660,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/francais/4e/propositions-subordonnees-1.webp",
+  "cible": "francais/4e/propositions-subordonnees",
+  "titre": "Victor Hugo par Étienne Carjat",
+  "auteur": "Étienne Carjat",
+  "date": "1876",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg",
+  "largeur": 813,
+  "hauteur": 1000
+ },
+ {
   "src": "/documents/francais/5e/heros-et-chevaliers-1.webp",
   "cible": "francais/5e/heros-et-chevaliers",
   "titre": "La mort de Roland, Jean Fouquet",
@@ -69,6 +117,18 @@
   "licenceUrl": "",
   "source": "https://commons.wikimedia.org/wiki/File:Pierre_Mignard_-_Portrait_de_Jean-Baptiste_Poquelin_dit_Moli%C3%A8re_(1622-1673)_-_Google_Art_Project_(cropped).jpg",
   "largeur": 882,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/francais/oeuvres-bac/corneille-le-menteur-1.webp",
+  "cible": "francais/oeuvres-bac/corneille-le-menteur",
+  "titre": "Pierre Corneille",
+  "auteur": "Bernard Picart (Rijksmuseum)",
+  "date": "",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Pierre_Corneille_PK-P-128.244.tiff",
+  "largeur": 625,
   "hauteur": 1000
  },
  {
@@ -120,6 +180,18 @@
   "hauteur": 1000
  },
  {
+  "src": "/documents/francais/oeuvres-bac/zola-therese-raquin-1.webp",
+  "cible": "francais/oeuvres-bac/zola-therese-raquin",
+  "titre": "Le passage du Pont-Neuf, Horace Castelli, 1883",
+  "auteur": "Horace Castelli",
+  "date": "1883",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Passage_du_Pont-Neuf_par_Castelli_(Th%C3%A9r%C3%A8se_Raquin,_1883).jpeg",
+  "largeur": 500,
+  "hauteur": 549
+ },
+ {
   "src": "/documents/francais/premiere/commentaire-1.webp",
   "cible": "francais/premiere/commentaire",
   "titre": "Charles Baudelaire par Étienne Carjat",
@@ -141,6 +213,42 @@
   "licenceUrl": "",
   "source": "https://commons.wikimedia.org/wiki/File:Arthur_Rimbaud_by_Carjat_-_Mus%C3%A9e_Arthur_Rimbaud.jpg",
   "largeur": 766,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/francais/premiere/roman-et-recit-1.webp",
+  "cible": "francais/premiere/roman-et-recit",
+  "titre": "Le passage du Pont-Neuf, Eugène Atget",
+  "auteur": "Eugène Atget",
+  "date": "avant 1912",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Passage_du_Pont-Neuf_(Atget).jpg",
+  "largeur": 830,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/francais/premiere/theatre-1.webp",
+  "cible": "francais/premiere/theatre",
+  "titre": "Alfred de Musset",
+  "auteur": "Alexandre Bida (Cleveland Museum of Art)",
+  "date": "",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Alexandre_Bida_(French,_1823-1895)_-_Portrait_of_Alfred_de_Musset_(1810-1857)_-_2019.62_-_Cleveland_Museum_of_Art.jpg",
+  "largeur": 704,
+  "hauteur": 1000
+ },
+ {
+  "src": "/documents/francais/seconde/commentaire-de-texte-1.webp",
+  "cible": "francais/seconde/commentaire-de-texte",
+  "titre": "Paul Verlaine",
+  "auteur": "Alcide Allevy",
+  "date": "1883",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Paul_Verlaine_-_photo_Alcide_Allevy.jpg",
+  "largeur": 670,
   "hauteur": 1000
  },
  {
@@ -178,6 +286,18 @@
   "source": "https://commons.wikimedia.org/wiki/File:PendusVillon.jpg",
   "largeur": 680,
   "hauteur": 1000
+ },
+ {
+  "src": "/documents/francais/seconde/theatre-1.webp",
+  "cible": "francais/seconde/theatre",
+  "titre": "Jean Racine",
+  "auteur": "D'après Jean-Baptiste Santerre (musée Condé)",
+  "date": "",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Jean_Racine_d%27apr%C3%A8s_Santerre_-_Mus%C3%A9e_Cond%C3%A9.jpeg",
+  "largeur": 500,
+  "hauteur": 589
  },
  {
   "src": "/documents/hggsp/premiere/democratie-1.webp",
@@ -1330,6 +1450,18 @@
   "source": "https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt_(cropped).jpg",
   "largeur": 735,
   "hauteur": 1000
+ },
+ {
+  "src": "/documents/philosophie/terminale/raison-1.webp",
+  "cible": "philosophie/terminale/raison",
+  "titre": "Manuscrit des Pensées de Pascal",
+  "auteur": "Photographie : ActuaLitté",
+  "date": "",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pens%C3%A9es,_Pascal,_Manuscrit_autographe,_entre_1656_et_1662,_BnF,_Manuscrits_-_Exposition_Blaise_Pascal_%C3%A0_la_Biblioth%C3%A8que_nationale_de_France.jpg",
+  "largeur": 960,
+  "hauteur": 640
  },
  {
   "src": "/documents/philosophie/terminale/technique-1.webp",

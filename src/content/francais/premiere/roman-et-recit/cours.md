@@ -58,6 +58,11 @@ Chaque époque déplace la caméra. Le roman médiéval filme des héros de loin
 > « J'ai voulu étudier des tempéraments et non des caractères. »
 > <cite>Émile Zola, préface de la deuxième édition de Thérèse Raquin (1868)</cite>
 
+<figure class="document">
+<a href="/documents/francais/premiere/roman-et-recit-1.webp"><img src="/documents/francais/premiere/roman-et-recit-1.webp" width="830" height="1000" alt="Photographie ancienne d&#x27;un passage couvert vide, avec une verrière et des vitrines de chaque côté." loading="lazy" decoding="async"></a>
+<figcaption><strong>Le passage du Pont-Neuf, photographie d'Eugène Atget, avant 1912.</strong> Le lieu du roman existait vraiment. Atget le photographie peu avant sa démolition en 1912. Zola n'invente pas le décor, il l'observe : c'est la méthode naturaliste. <span class="credit">Eugène Atget. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Passage_du_Pont-Neuf_(Atget).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : Zola répond aux critiques qui ont trouvé son roman immoral. Il oppose deux mots. Un **caractère** est une personnalité morale, avec une conscience et des choix. Un **tempérament** est un ensemble de nerfs et de sang, déterminé par le corps. Zola observe ses personnages comme un médecin : Thérèse et Laurent tuent le mari, puis sont rongés par le remords, non par morale, mais par une sorte de maladie nerveuse. C'est l'idée de départ du **naturalisme**.
 
 ## Exemple guidé

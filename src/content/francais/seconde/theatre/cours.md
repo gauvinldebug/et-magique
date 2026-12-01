@@ -63,6 +63,11 @@ Les auteurs classiques s'inspirent d'Aristote et fixent des règles :
 > « Je le vis, je rougis, je pâlis à sa vue ; / Un trouble s'éleva dans mon âme éperdue. »
 > <cite>Jean Racine, Phèdre, acte I, scène 3 (1677)</cite>
 
+<figure class="document">
+<a href="/documents/francais/seconde/theatre-1.webp"><img src="/documents/francais/seconde/theatre-1.webp" width="500" height="589" alt="Portrait peint d&#x27;un homme en grande perruque bouclée, vêtu d&#x27;un manteau rouge." loading="lazy" decoding="async"></a>
+<figcaption><strong>Jean Racine, d'après Jean-Baptiste Santerre.</strong> Phèdre est sa dernière tragédie profane. Après 1677, Racine devient historiographe du roi et n'écrit plus pour le théâtre que deux pièces religieuses, Esther et Athalie. <span class="credit">D'après Jean-Baptiste Santerre (musée Condé). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Jean_Racine_d%27apr%C3%A8s_Santerre_-_Mus%C3%A9e_Cond%C3%A9.jpeg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : Phèdre avoue à sa confidente Œnone qu'elle aime Hippolyte, le fils de son mari. Le premier vers est une **gradation** de trois verbes courts au passé simple : le coup de foudre est immédiat et physique (« rougis », « pâlis »). Le rythme rapide imite le choc. Le spectateur, par la double énonciation, comprend avant tous les autres personnages que cet amour interdit mène à la catastrophe : c'est le **tragique**.
 
 ## Exemple guidé

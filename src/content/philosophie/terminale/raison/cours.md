@@ -78,6 +78,11 @@ La raison n'est pas l'ennemie des sentiments : elle aide à les comprendre et à
 >
 > <cite>Blaise Pascal, *Pensées*, publiées en 1670</cite>
 
+<figure class="document">
+<a href="/documents/philosophie/terminale/raison-1.webp"><img src="/documents/philosophie/terminale/raison-1.webp" width="960" height="640" alt="Photographie d&#x27;un grand registre ouvert, couvert de notes manuscrites serrées et raturées." loading="lazy" decoding="async"></a>
+<figcaption><strong>Le manuscrit des Pensées, Bibliothèque nationale de France.</strong> Pascal notait ses pensées sur des feuilles volantes. Après sa mort, elles ont été collées dans ce registre. Le livre est un projet inachevé, que les éditeurs ont dû mettre en ordre. <span class="credit">Photographie : ActuaLitté. <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="license noopener">CC BY-SA 2.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Pens%C3%A9es,_Pascal,_Manuscrit_autographe,_entre_1656_et_1662,_BnF,_Manuscrits_-_Exposition_Blaise_Pascal_%C3%A0_la_Biblioth%C3%A8que_nationale_de_France.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 **Ce que montre ce document** : Pascal, mathématicien, ne méprise pas la raison. Il remarque que toute démonstration part de principes qui ne se démontrent pas. On les saisit par une intuition immédiate, qu'il appelle le « cœur ». Le sceptique qui exige qu'on prouve tout réclame l'impossible. La raison a besoin d'un point d'appui qu'elle ne fournit pas elle-même.
 
 ## Exemple guidé
