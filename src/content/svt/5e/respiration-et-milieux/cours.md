@@ -53,6 +53,11 @@ Tous ces organes ont un point commun : une **grande surface d'échange**, **fine
 
 Les **branchies** sont faites de lamelles fines qui flottent dans l'eau. Hors de l'eau, elles se collent les unes aux autres et la surface d'échange s'effondre : le poisson s'asphyxie.
 
+<figure class="document">
+<a href="/documents/svt/5e/respiration-et-milieux-1.webp"><img src="/documents/svt/5e/respiration-et-milieux-1.webp" width="960" height="438" alt="Branchies de poisson posées sur une table : deux arcs rouges couverts de fines lamelles serrées" loading="lazy" decoding="async"></a>
+<figcaption><strong>Les branchies d'un poisson</strong> Les branchies d'un poisson, sorties de l'animal. Chaque arc porte des centaines de lamelles très fines, rouges parce qu'elles sont parcourues de vaisseaux sanguins. Cette grande surface au contact de l'eau permet de prélever le dioxygène dissous. Hors de l'eau, les lamelles se collent et l'échange ne se fait plus. <span class="credit">Krishna satya 333. <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="license noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Fish_gills.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## Le dioxygène dans l'eau
 
 Un litre d'air contient environ 210 mL de dioxygène ; un litre d'eau, quelques millilitres seulement. Et plus l'eau est **chaude**, moins elle en contient. C'est pourquoi les poissons souffrent en été dans les rivières chaudes et peu profondes, et viennent respirer en surface.
