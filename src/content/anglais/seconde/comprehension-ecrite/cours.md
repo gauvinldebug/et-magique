@@ -32,6 +32,11 @@ Face à un texte, tu es un **enquêteur** sur une scène. Tu n'as pas tous les �
 
 </div>
 
+<figure class="document">
+<a href="/documents/anglais/seconde/comprehension-ecrite-1.webp"><img src="/documents/anglais/seconde/comprehension-ecrite-1.webp" width="767" height="1000" alt="Une de journal : The New York Times, avec un grand titre sur le naufrage du Titanic, une photo du paquebot et un portrait du capitaine." loading="lazy" decoding="async"></a>
+<figcaption><strong>The New York Times, 16 avril 1912.</strong> Avant de lire une ligne, observe : le titre (Titanic sinks four hours after hitting iceberg), la date, la photo du paquebot et celle du capitaine. Tu sais déjà de quoi parle l'article, ce qui rend la lecture bien plus facile. <span class="credit">The New York Times. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Titanic-NYT.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## Étape 2 : première lecture, les grandes lignes
 
 Lis le texte en entier **sans t'arrêter** sur les mots inconnus. Puis réponds aux questions de base : **Who? What? Where? When? Why?** Qui sont les personnages ou les acteurs ? Que se passe-t-il ? Où et quand ? Pour quelle raison ?

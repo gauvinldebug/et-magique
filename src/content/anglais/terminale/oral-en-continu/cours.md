@@ -53,6 +53,11 @@ Parler en continu, c'est faire **visiter une maison** à quelqu'un. Tu annonces 
 - **Description** pour une image : *In the foreground* (au premier plan), *in the background* (à l'arrière-plan), *on the left / right, in the centre*.
 - **Interprétation** : *The artist seems to criticise… This picture shows that… It reminds me of…*
 
+<figure class="document">
+<a href="/documents/anglais/terminale/oral-en-continu-1.webp"><img src="/documents/anglais/terminale/oral-en-continu-1.webp" width="811" height="1000" alt="Photographie en noir et blanc : une femme au visage inquiet, la main contre le menton, entourée de deux enfants qui cachent leur visage contre ses épaules." loading="lazy" decoding="async"></a>
+<figcaption><strong>Migrant Mother, Dorothea Lange, Nipomo (Californie), 1936.</strong> Entraîne-toi sur cette photo. Nature et source : This is a photograph taken by Dorothea Lange in 1936, during the Great Depression. Description : In the foreground, a mother is looking into the distance; two children are hiding their faces on her shoulders. Interprétation : The photographer wants to show the poverty of farm workers. <span class="credit">Dorothea Lange. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Dorothea_Lange%E2%80%99s_1936_photograph_%E2%80%9CMigrant_Mother%E2%80%9D.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## Gagner du temps et rester fluide
 
 Quand tu cherches un mot, ne te tais pas et ne passe pas au français. Utilise des **mots de remplissage** naturels : *Well…, Let me think…, What I mean is…, How can I put it?* Si tu ne trouves pas un mot, **contourne-le** : *It's a kind of…, It's something you use to…*
