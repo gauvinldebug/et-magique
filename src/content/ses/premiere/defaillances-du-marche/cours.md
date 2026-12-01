@@ -41,6 +41,11 @@ L'**usine au bord de la rivière** fait payer à d'autres une partie de son coû
 
 Avec une **externalité négative**, le coût pour la société dépasse le coût pour le producteur : le marché produit **trop**. Avec une **externalité positive**, le bénéfice pour la société dépasse le bénéfice privé : le marché produit **trop peu**. Quand je me fais vacciner, je protège aussi les autres, mais je ne tiens compte que de mon intérêt.
 
+<figure class="document">
+<a href="/documents/ses/premiere/defaillances-du-marche-1.webp"><img src="/documents/ses/premiere/defaillances-du-marche-1.webp" width="500" height="473" alt="La colonne Nelson à Londres, à peine visible dans un brouillard gris épais, décembre 1952" loading="lazy" decoding="async"></a>
+<figcaption><strong>Le grand smog de Londres, 1952</strong> Londres, décembre 1952 : la fumée du charbon brûlé dans les foyers et les usines se mêle au brouillard pendant cinq jours. On estime aujourd'hui que ce « grand smog » a causé au moins 4 000 morts sur le moment, et sans doute bien davantage. Aucun pollueur n'a payé pour ces dégâts : c'est une externalité négative. Le Parlement vote en 1956 une loi sur la qualité de l'air. <span class="credit">N T Stobbs. <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="license noopener">CC BY-SA 2.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Nelson%27s_Column_during_the_Great_Smog_of_1952.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## 2. Biens collectifs et biens communs
 
 <div class="etape o">
