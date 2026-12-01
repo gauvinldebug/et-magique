@@ -76,6 +76,17 @@ Repère bien l'**hypoténuse** avant d'écrire l'égalité : c'est le côté en 
 
 Souvent, la racine carrée ne tombe pas juste. Si $BC^2 = 50$, alors $BC = \sqrt{50}$ : c'est la **valeur exacte**. La calculatrice donne $7{,}0710678\ldots$ : on écrit $BC \approx 7{,}07$ cm, **arrondi au centième**. On garde la valeur exacte le plus longtemps possible et on n'arrondit qu'à la fin.
 
+## Document : la tablette Plimpton 322
+
+<figure class="document">
+<a href="/documents/maths/4e/theoreme-de-pythagore-1.webp"><img src="/documents/maths/4e/theoreme-de-pythagore-1.webp" width="960" height="665" alt="Tablette d&#x27;argile rectangulaire, cassée sur le bord gauche, couverte de colonnes de signes cunéiformes" loading="lazy" decoding="async"></a>
+<figcaption><strong>La tablette Plimpton 322, Babylone, vers 1800 avant notre ère.</strong> Université Columbia, New York. <span class="credit">Auteur inconnu, université Columbia. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Plimpton_322.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : cette petite tablette d'argile, écrite en signes cunéiformes, contient un tableau de quatre colonnes de nombres, écrits en base 60. Les chercheurs y ont reconnu des listes de nombres entiers liés aux triangles rectangles, comme 119, 120 et 169 : on a bien $119^2 + 120^2 = 169^2$.
+
+**Ce qu'il faut comprendre** : les scribes babyloniens connaissaient la relation entre les côtés d'un triangle rectangle **plus de mille ans avant Pythagore**, qui vivait vers 500 avant notre ère. On ne sait pas exactement à quoi servait cette tablette : table de calcul, exercices pour élèves ? Mais elle montre que le « théorème de Pythagore » a été découvert et utilisé bien avant d'être démontré par les Grecs.
+
 ## Exemple guidé
 
 Le triangle $RST$ a pour côtés $RS = 8$ cm, $ST = 17$ cm et $RT = 15$ cm. Est-il rectangle ?

@@ -84,6 +84,17 @@ Donc $|x - 3| \le 2$ veut dire « $x$ est à moins de 2 de 3 », soit $x \in [1\
 
 Exemple : $\sqrt{50} = \sqrt{25 \times 2} = 5\sqrt{2}$.
 
+## Document : la tablette YBC 7289
+
+<figure class="document">
+<a href="/documents/maths/seconde/ensembles-de-nombres-1.webp"><img src="/documents/maths/seconde/ensembles-de-nombres-1.webp" width="721" height="1000" alt="Petite tablette d&#x27;argile ronde, photographiée des deux côtés : sur une face, un carré et ses diagonales tracés, avec des signes cunéiformes" loading="lazy" decoding="async"></a>
+<figcaption><strong>La tablette YBC 7289, Babylone, vers 1800-1600 avant notre ère.</strong> Yale Peabody Museum, université Yale. <span class="credit">Photographie : A. Urcia, Yale Peabody Museum. <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="license noopener">CC0</a>, <a href="https://commons.wikimedia.org/wiki/File:YBC-7289-OBV-REV.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : sur cette tablette de la taille d'une paume, un élève scribe a dessiné un carré et ses deux diagonales. Le long d'une diagonale, il a écrit en base 60 un nombre qui vaut environ $1{,}414213$.
+
+**Ce qu'il faut comprendre** : c'est une valeur approchée de $\sqrt{2}$, la longueur de la diagonale d'un carré de côté 1, juste à un millionième près. Les Babyloniens savaient donc calculer des racines carrées avec une grande précision. Mais une valeur approchée n'est pas la valeur exacte : $\sqrt{2}$ est un nombre **irrationnel**, son écriture décimale ne s'arrête jamais et ne se répète jamais. Il faudra attendre les Grecs pour qu'on le démontre.
+
 ## Exemple guidé
 
 Écris avec des intervalles l'ensemble des réels $x$ tels que $|x - 3| \leq 2$, puis son intersection avec $]4\,;8]$.

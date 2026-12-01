@@ -81,6 +81,17 @@ $-2x < 6$ : on divise par $-2$, donc $x > -3$. On représente les solutions sur 
 4. **Vérifie** et **réponds** par une phrase.
 
 
+## Document : le livre d'al-Khwârizmî
+
+<figure class="document">
+<a href="/documents/maths/3e/equations-et-inequations-1.webp"><img src="/documents/maths/3e/equations-et-inequations-1.webp" width="960" height="693" alt="Double page d&#x27;un manuscrit arabe ancien, couverte d&#x27;écriture à l&#x27;encre noire et rouge, avec en bas deux figures géométriques faites de carrés et de rectangles" loading="lazy" decoding="async"></a>
+<figcaption><strong>Une double page du traité d'algèbre d'al-Khwârizmî.</strong> Copie conservée à la Bibliothèque bodléienne d'Oxford. <span class="credit">Al-Khwârizmî, Bibliothèque bodléienne (MS. Huntington 214). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Bodleian_MS._Huntington_214_roll332_frame36.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : vers 820, à Bagdad, le savant persan Muhammad al-Khwârizmî écrit un traité pour résoudre les problèmes de partage, d'héritage ou de commerce. Il n'utilise aucune lettre ni aucun symbole : tout est écrit en phrases. Par exemple : « un carré et dix racines égalent trente-neuf ». Les figures en bas des pages, faites de carrés et de rectangles, servent à justifier ses méthodes par la géométrie.
+
+**Ce qu'il faut comprendre** : le titre de son livre contient le mot *al-jabr*, qui désigne l'opération consistant à faire passer un terme de l'autre côté du signe égal en le « remettant » : c'est l'origine du mot **algèbre**. Et son nom, déformé en latin, a donné le mot **algorithme**. Les méthodes que tu utilises pour résoudre une équation (ajouter ou soustraire la même quantité des deux côtés) sont déjà là, mais il a fallu attendre le XVIe et le XVIIe siècle pour qu'on les écrive avec des lettres comme $x$.
+
 ## Exemple guidé
 
 Résous l'inéquation $5 - 2x \ge 3x - 10$ et représente les solutions sur une droite graduée.

@@ -113,6 +113,17 @@ $g$ admet donc un minimum en $0$, qui vaut $g(0) = 1 - 0 - 1 = 0$. Ainsi $g(x) \
 
 **À quoi ça sert ?** Près de $0$, la courbe et la tangente sont presque confondues : $\mathrm{e}^{x} \approx 1 + x$ quand $x$ est petit. Par exemple $\mathrm{e}^{0{,}02} \approx 1{,}02$ (la calculatrice donne $1{,}0202\ldots$).
 
+## Document : Leonhard Euler
+
+<figure class="document">
+<a href="/documents/maths/premiere/fonction-exponentielle-1.webp"><img src="/documents/maths/premiere/fonction-exponentielle-1.webp" width="774" height="1000" alt="Portrait peint d&#x27;un homme coiffé d&#x27;un turban de tissu, en robe de chambre rayée bleue" loading="lazy" decoding="async"></a>
+<figcaption><strong>Leonhard Euler, par Jakob Emanuel Handmann, 1753.</strong> Kunstmuseum, Bâle. <span class="credit">Jakob Emanuel Handmann, Kunstmuseum Basel. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Leonhard_Euler_-_Jakob_Emanuel_Handmann_(Kunstmuseum_Basel).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : le mathématicien suisse Leonhard Euler (1707-1783) est l'un des plus grands de l'histoire. Il a écrit plus de 800 articles et livres, même après être devenu presque aveugle.
+
+**Ce qu'il faut comprendre** : c'est Euler qui popularise la lettre $e$ pour désigner le nombre $e \approx 2{,}718$, base de la fonction exponentielle. Il montre que ce nombre apparaît naturellement dans les calculs d'intérêts composés et dans la limite de $\left(1 + \frac{1}{n}\right)^n$ quand $n$ devient très grand. Il étudie aussi la fonction $\exp$, qui est égale à sa propre dérivée. Beaucoup des notations que tu utilises viennent de lui : $f(x)$, $e$, $\pi$, $i$.
+
 ## Exemple guidé
 
 Étudie les variations de $f(\corange{x}) = (\corange{x} - 1)\mathrm{e}^{\corange{x}}$ sur $\mathbb{R}$.

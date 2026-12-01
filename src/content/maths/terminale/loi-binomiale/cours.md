@@ -99,6 +99,17 @@ $$
 
 Il faut donc <mark>au moins 6 lancers</mark>. Attention : $\ln 0{,}3 < 0$, le sens de l'inégalité change quand on divise.
 
+## Document : la planche de Galton
+
+<figure class="document">
+<a href="/documents/maths/terminale/loi-binomiale-1.webp"><img src="/documents/maths/terminale/loi-binomiale-1.webp" width="500" height="388" alt="Trois schémas d&#x27;une boîte verticale : des billes tombent à travers des rangées de clous et s&#x27;empilent dans des compartiments en bas" loading="lazy" decoding="async"></a>
+<figcaption><strong>La planche de Galton, schémas de Francis Galton, 1889.</strong> Extrait de son livre Natural Inheritance. <span class="credit">Francis Galton. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Quincunx_(Galton_Box)_-_Galton_1889_diagram.png" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : des billes tombent du haut de la planche. À chaque clou, une bille part à gauche ou à droite, avec la même probabilité. En bas, elles s'accumulent dans des compartiments. Le tas forme une **cloche** : beaucoup de billes au milieu, très peu sur les bords.
+
+**Ce qu'il faut comprendre** : chaque rebond est une épreuve de Bernoulli de paramètre $\frac{1}{2}$. Le compartiment où arrive une bille dépend du nombre de fois où elle est partie à droite : c'est une variable aléatoire qui suit une **loi binomiale** $\mathcal{B}(n\,;\,\frac{1}{2})$, où $n$ est le nombre de rangées de clous. Il est rare d'aller toujours du même côté, et fréquent d'équilibrer gauche et droite : d'où la forme en cloche.
+
 ## Exemple guidé
 
 Un QCM a 10 questions, chacune avec 4 réponses dont une seule juste. Un élève répond au hasard. $X$ est le nombre de bonnes réponses.

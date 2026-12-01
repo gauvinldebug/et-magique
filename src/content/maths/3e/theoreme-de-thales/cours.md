@@ -76,6 +76,17 @@ Si $k > 1$ c'est un agrandissement, si $0 < k < 1$ une réduction.
 
 Pour la réciproque, on vérifie aussi que les points sont **dans le même ordre** sur les deux droites : $M$ entre $A$ et $B$ et $N$ entre $A$ et $C$, ou bien $A$ entre $M$ et $B$ et $A$ entre $N$ et $C$. Sinon, l'égalité des rapports ne prouve rien.
 
+## Document : la grande pyramide
+
+<figure class="document">
+<a href="/documents/maths/3e/theoreme-de-thales-1.webp"><img src="/documents/maths/3e/theoreme-de-thales-1.webp" width="960" height="600" alt="La grande pyramide de Gizeh sous un ciel bleu, avec des cavaliers à chameau au premier plan" loading="lazy" decoding="async"></a>
+<figcaption><strong>La pyramide de Khéops, à Gizeh, en Égypte.</strong> <span class="credit">Photographie : kallerna. <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="license noopener">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : la pyramide de Khéops, construite vers 2560 avant notre ère, mesurait à l'origine environ 146 m de haut. Les chameaux au premier plan donnent l'échelle.
+
+**Ce qu'il faut comprendre** : selon les auteurs grecs, Thalès de Milet aurait mesuré sa hauteur sans y monter, vers 600 avant notre ère. Il plante un bâton verticalement et attend le moment où l'ombre du bâton est égale à sa hauteur. À cet instant, l'ombre de la pyramide est aussi égale à sa hauteur, car les rayons du Soleil sont parallèles : les deux triangles formés par l'objet, son ombre et le rayon sont **proportionnels**. C'est exactement la situation du théorème de Thalès. L'histoire est peut-être une légende, mais la méthode est juste.
+
 ## Exemple guidé
 
 Les droites $(BM)$ et $(CN)$ se coupent en $A$, avec $A$ entre $B$ et $M$ et entre $C$ et $N$ (configuration papillon). On donne $AB = 6$, $AM = 4$, $AC = 7{,}5$ et $AN = 5$. Les droites $(BC)$ et $(MN)$ sont-elles parallèles ?

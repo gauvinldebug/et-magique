@@ -103,6 +103,17 @@ La relation de Pascal permet de construire le **triangle de Pascal**, ligne apr�
 | oui | non | arrangements | $\frac{n!}{(n-k)!}$ |
 | non | non | combinaisons | $\binom{n}{k}$ |
 
+## Document : le triangle de Yang Hui
+
+<figure class="document">
+<a href="/documents/maths/terminale/denombrement-1.webp"><img src="/documents/maths/terminale/denombrement-1.webp" width="500" height="778" alt="Page d&#x27;un livre chinois ancien : un triangle de nombres écrits en caractères chinois, reliés par des traits" loading="lazy" decoding="async"></a>
+<figcaption><strong>Le triangle arithmétique dans un traité chinois de Zhu Shijie, 1303.</strong> En Chine, on l'appelle « triangle de Yang Hui », du nom d'un mathématicien du XIIIe siècle. <span class="credit">Zhu Shijie, Siyuan yujian. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Yanghui_triangle.gif" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : les nombres sont disposés en triangle. Sur les bords, il n'y a que des 1. Chaque nombre à l'intérieur est la somme des deux nombres situés juste au-dessus de lui.
+
+**Ce qu'il faut comprendre** : c'est le triangle que l'on appelle en France **triangle de Pascal**, d'après le traité que Blaise Pascal lui consacre en 1654. Mais il était connu bien avant, en Chine, en Inde et dans le monde arabe. Le nombre placé à la ligne $n$ et à la colonne $k$ est le coefficient binomial $\binom{n}{k}$ : le nombre de façons de choisir $k$ objets parmi $n$. La règle de construction du triangle est la **relation de Pascal**.
+
 ## Exemple guidé
 
 Une classe compte 30 élèves, 12 filles et 18 garçons. Combien de façons d'élire un délégué et un suppléant ? De former un groupe de 3 ? Un groupe de 3 avec au moins une fille ?

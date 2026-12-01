@@ -56,6 +56,17 @@ $$\sigma = \sqrt{\dfrac{n_1(x_1 - \cbleu{\bar{x}})^2 + \dots + n_p(x_p - \cbleu{
 
 On associe la médiane avec l'écart interquartile (peu sensibles aux valeurs extrêmes), et la moyenne avec l'écart-type. En pratique, l'écart-type se calcule à la calculatrice ou au tableur.
 
+## Document : le diagramme de Florence Nightingale
+
+<figure class="document">
+<a href="/documents/maths/seconde/statistiques-1.webp"><img src="/documents/maths/seconde/statistiques-1.webp" width="960" height="525" alt="Deux diagrammes circulaires découpés en secteurs de couleur bleue, rose et noire, de tailles différentes, avec un titre en anglais" loading="lazy" decoding="async"></a>
+<figcaption><strong>Le diagramme des causes de mortalité dans l'armée d'Orient, Florence Nightingale, 1858.</strong> <span class="credit">Florence Nightingale. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Nightingale-mortality.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : pendant la guerre de Crimée (1853-1856), l'infirmière anglaise Florence Nightingale compte, mois par mois, les soldats morts dans les hôpitaux militaires. Chaque secteur représente un mois. La surface en **bleu** correspond aux morts de maladies évitables (choléra, typhus, dysenterie), en **rose** aux morts de blessures, en **noir** aux autres causes.
+
+**Ce qu'il faut comprendre** : le bleu écrase tout le reste : bien plus de soldats meurent de la saleté des hôpitaux que des combats. Ce graphique frappe les responsables politiques et pousse à améliorer l'hygiène. Florence Nightingale montre qu'une statistique bien présentée peut changer des décisions. Elle devient en 1858 la première femme membre de la Société royale de statistique britannique.
+
 ## Exemple guidé
 
 Notes d'un groupe de 10 élèves : 8 (2 élèves), 10 (3 élèves), 12 (4 élèves), 15 (1 élève). Calcule la moyenne, la médiane et les quartiles.

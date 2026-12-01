@@ -114,6 +114,17 @@ Autrement dit, face à une puissance de $\corange{x}$, <mark>le logarithme perd 
 
 Une dernière limite, qui vient du nombre dérivé de $\ln$ en 1 : $\lim\limits_{\corange{x} \to 0} \dfrac{\ln(1 + \corange{x})}{\corange{x}} = 1$.
 
+## Document : le livre de Napier
+
+<figure class="document">
+<a href="/documents/maths/terminale/logarithme-neperien-1.webp"><img src="/documents/maths/terminale/logarithme-neperien-1.webp" width="721" height="1000" alt="Page de titre gravée d&#x27;un livre ancien en latin, avec un cadre décoré : « Mirifici Logarithmorum Canonis descriptio », Édimbourg, 1614" loading="lazy" decoding="async"></a>
+<figcaption><strong>Page de titre du livre de John Napier, Édimbourg, 1614.</strong> Son titre latin signifie « Description de la merveilleuse règle des logarithmes ». <span class="credit">John Napier. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Mirifici_Logarithmorum_canonis_Descriptio.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
+**Ce que montre ce document** : en 1614, le mathématicien écossais John Napier, que l'on appelle Neper en français, publie le premier livre sur les logarithmes. Il contient surtout des tables : de longues colonnes de nombres calculés à la main pendant une vingtaine d'années.
+
+**Ce qu'il faut comprendre** : l'idée géniale est de transformer les **produits** en **sommes**, ce que dit la propriété $\ln(a \times b) = \ln a + \ln b$. Pour multiplier deux grands nombres, on cherche leurs logarithmes dans la table, on les additionne, puis on retrouve le résultat. Pour les astronomes et les navigateurs, qui faisaient des calculs énormes, c'était un gain de temps immense. Le logarithme de Napier n'est pas exactement le logarithme népérien d'aujourd'hui, mais c'est en son honneur que $\ln$ porte ce nom.
+
 ## Exemple guidé
 
 Résous l'inéquation $\ln(2\corange{x} - 1) \leq \ln(\corange{x} + 3)$, puis l'équation $3\mathrm{e}^{2\corange{x}} = 12$.
