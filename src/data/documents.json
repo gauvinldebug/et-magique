@@ -312,6 +312,30 @@
   "hauteur": 1000
  },
  {
+  "src": "/documents/hggsp/premiere/frontieres-1.webp",
+  "cible": "hggsp/premiere/frontieres",
+  "titre": "Le mur de Berlin, novembre 1961",
+  "auteur": "National Archives (États-Unis)",
+  "date": "1961",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Berlin_Wall_1961-11-20.jpg",
+  "largeur": 960,
+  "hauteur": 665
+ },
+ {
+  "src": "/documents/hggsp/terminale/guerre-et-paix-1.webp",
+  "cible": "hggsp/terminale/guerre-et-paix",
+  "titre": "La ratification du traité de Münster, Gerard ter Borch, 1648",
+  "auteur": "Gerard ter Borch (National Gallery, Londres)",
+  "date": "1648",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Ratification_of_the_Treaty_of_Munster,_Gerard_Ter_Borch_(1648).jpg",
+  "largeur": 960,
+  "hauteur": 733
+ },
+ {
   "src": "/documents/hggsp/terminale/nouveaux-espaces-de-conquete-1.webp",
   "cible": "hggsp/terminale/nouveaux-espaces-de-conquete",
   "titre": "Une empreinte de pas sur la Lune",
@@ -1896,6 +1920,18 @@
   "hauteur": 712
  },
  {
+  "src": "/documents/ses/premiere/monnaie-et-creation-monetaire-1.webp",
+  "cible": "ses/premiere/monnaie-et-creation-monetaire",
+  "titre": "Pièces lydiennes en électrum",
+  "auteur": "Photographie : brewbooks",
+  "date": "",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lydian_electrum_Lion_coins_-_Flickr_-_brewbooks.jpg",
+  "largeur": 960,
+  "hauteur": 878
+ },
+ {
   "src": "/documents/ses/seconde/devenir-acteur-social-1.webp",
   "cible": "ses/seconde/devenir-acteur-social",
   "titre": "Émile Durkheim",
@@ -1920,6 +1956,18 @@
   "hauteur": 1000
  },
  {
+  "src": "/documents/ses/terminale/commerce-international-1.webp",
+  "cible": "ses/terminale/commerce-international",
+  "titre": "David Ricardo par Thomas Phillips",
+  "auteur": "Thomas Phillips",
+  "date": "1821",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_David_Ricardo_by_Thomas_Phillips.jpg",
+  "largeur": 500,
+  "hauteur": 645
+ },
+ {
   "src": "/documents/ses/terminale/crises-financieres-1.webp",
   "cible": "ses/terminale/crises-financieres",
   "titre": "Devant la Bourse de New York, octobre 1929",
@@ -1930,6 +1978,18 @@
   "source": "https://commons.wikimedia.org/wiki/File:Crowd_outside_nyse.jpg",
   "largeur": 500,
   "hauteur": 713
+ },
+ {
+  "src": "/documents/ses/terminale/lutter-contre-le-chomage-1.webp",
+  "cible": "ses/terminale/lutter-contre-le-chomage",
+  "titre": "White Angel Breadline, Dorothea Lange, 1932",
+  "auteur": "Dorothea Lange",
+  "date": "1932",
+  "licence": "Domaine public",
+  "licenceUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:White_Angel_Breadline,_San_Francisco,_1932,_by_Dorothea_Lange,_4.jpg",
+  "largeur": 753,
+  "hauteur": 1000
  },
  {
   "src": "/documents/ses/terminale/mutations-du-travail-1.webp",

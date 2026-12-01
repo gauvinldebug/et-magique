@@ -44,6 +44,11 @@ En France, le taux de chômage se situe autour de 7 % ces dernières années, ap
 
 Pour **John Maynard Keynes** (*Théorie générale*, 1936), les entreprises embauchent en fonction de la **demande anticipée**. Si les ménages consomment moins et les entreprises investissent moins, la production baisse, et le chômage augmente. Baisser les salaires peut aggraver la situation : les salariés consomment encore moins. Le marché ne se rétablit pas seul.
 
+<figure class="document">
+<a href="/documents/ses/terminale/lutter-contre-le-chomage-1.webp"><img src="/documents/ses/terminale/lutter-contre-le-chomage-1.webp" width="753" height="1000" alt="Photographie en noir et blanc : un homme âgé, un gobelet à la main, attend dos à la foule, appuyé contre une barrière, au milieu d&#x27;hommes en chapeau qui font la queue." loading="lazy" decoding="async"></a>
+<figcaption><strong>White Angel Breadline, Dorothea Lange, San Francisco, 1932.</strong> Une file d'attente pour une soupe populaire pendant la Grande Dépression. En 1933, un actif américain sur quatre est au chômage. C'est cette crise qui pousse Keynes à expliquer le chômage par une demande insuffisante. <span class="credit">Dorothea Lange. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:White_Angel_Breadline,_San_Francisco,_1932,_by_Dorothea_Lange,_4.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## 2. Le chômage structurel
 
 <div class="etape o">

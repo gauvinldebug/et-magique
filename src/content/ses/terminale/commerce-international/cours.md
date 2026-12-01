@@ -42,6 +42,11 @@ Une **avocate** tape plus vite que sa **secrétaire**. Elle est meilleure dans l
 
 **David Ricardo** (1817) prend l'exemple de l'Angleterre et du Portugal, qui produisent du drap et du vin. Le Portugal est plus efficace dans les deux productions. Pourtant, si chaque pays se spécialise dans la production où son avantage relatif est le plus grand, ou son désavantage le plus faible, la production totale augmente, et les deux pays gagnent à l'échange (voir l'exemple guidé).
 
+<figure class="document">
+<a href="/documents/ses/terminale/commerce-international-1.webp"><img src="/documents/ses/terminale/commerce-international-1.webp" width="500" height="645" alt="Portrait peint d&#x27;un homme aux cheveux courts, en habit sombre et col blanc, tenant un papier." loading="lazy" decoding="async"></a>
+<figcaption><strong>David Ricardo, portrait par Thomas Phillips, 1821.</strong> Ricardo a fait fortune à la Bourse de Londres avant de devenir économiste et député. Il défend le libre-échange contre les droits de douane sur le blé, qui protègent les grands propriétaires anglais. <span class="credit">Thomas Phillips. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_David_Ricardo_by_Thomas_Phillips.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+
 ## 2. Les dotations factorielles
 
 Les économistes suédois **Heckscher et Ohlin**, puis **Samuelson**, expliquent les avantages comparatifs par les **dotations factorielles**. Un pays riche en travail peu qualifié a intérêt à se spécialiser dans des productions qui en utilisent beaucoup (textile, assemblage). Un pays riche en capital et en travail qualifié se spécialise dans les productions qui en demandent (aéronautique, pharmacie).
