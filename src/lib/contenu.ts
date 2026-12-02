@@ -93,3 +93,22 @@ export async function derniereVideo(matiere: string) {
   const c = chapitres.sort((a, b) => t(b.data.video.date ?? b.data.publie) - t(a.data.video.date ?? a.data.publie))[0];
   return c ? { id: c.data.video.youtube as string, titre: c.data.titre as string, date: String(c.data.video.date ?? c.data.publie), chapitre: c } : undefined;
 }
+
+/** Pour un chapitre sans vidéo : la vidéo d'un chapitre voisin (même matière, même classe, sinon classe d'à côté),
+ *  la plus proche dans l'ordre du programme. Rien si aucune n'est assez proche pour être utile. */
+export async function videoProche(matiere: string, niveau: string, slug: string) {
+  const rang = (n: string) => NIVEAUX.findIndex((x) => x.slug === n);
+  const ordre = (n: string, s: string) => {
+    const i = (PROGRAMME[matiere]?.[n] ?? []).findIndex((c) => c.slug === s);
+    return i < 0 ? 99 : i;
+  };
+  const ici = ordre(niveau, slug);
+  const candidats = (await chapitresPublies())
+    .filter((c) => c.matiere === matiere && c.data.video.youtube && !(c.niveau === niveau && c.slug === slug))
+    .map((c) => ({ c, ecartNiveau: Math.abs(rang(c.niveau) - rang(niveau)), ecart: Math.abs(ordre(c.niveau, c.slug) - ici) }))
+    .filter((x) => x.ecartNiveau <= 1 && rang(niveau) >= 0)
+    .sort((a, b) => a.ecartNiveau - b.ecartNiveau || a.ecart - b.ecart);
+  const p = candidats[0]?.c;
+  if (!p) return undefined;
+  return { id: p.data.video.youtube as string, titre: (p.data.court ?? p.data.titre) as string, niveau: p.niveau, autreClasse: p.niveau !== niveau, href: `/${p.matiere}/${p.niveau}/${p.slug}/` };
+}

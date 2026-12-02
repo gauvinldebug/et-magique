@@ -2,10 +2,10 @@
 import Base from './Base.astro';
 import EnteteImpression from '../components/EnteteImpression.astro';
 import ChaineAppel from '../components/ChaineAppel.astro';
-import { programmeNiveau } from '../lib/contenu';
+import { programmeNiveau, videoProche } from '../lib/contenu';
 import { existe } from '../lib/fichiers';
 import type { ChapitreProps } from '../lib/routes';
-import { nomDans } from '../data/site';
+import { nomDans, niveauDe } from '../data/site';
 import { AFFICHES } from '../data/affiches';
 
 type Onglet = 'video' | 'cours' | 'exercices' | 'qcm' | 'flashcards';
@@ -63,6 +63,9 @@ if (onglet === 'video' && v.youtube && v.date) graphe.push({ '@type': 'VideoObje
 // Le bandeau du chapitre : l'aplat et la forme de la matière (charte Affiche).
 const aff = AFFICHES[matiere.slug] ?? { fond: 'var(--ink)', txt: '#fff', forme: '' };
 const duree = chapitre.data.video?.duree;
+// Chapitre sans vidéo : on propose celle du chapitre le plus proche (même classe, sinon classe voisine).
+const proche = v.youtube ? undefined : await videoProche(matiere.slug, niveau.slug, chapitre.slug);
+const procheClasse = proche?.autreClasse ? niveauDe(matiere.slug, proche.niveau)?.nom : undefined;
 const infos = [duree && `${duree} de vidéo`, exercices.length && `${exercices.length} exercices corrigés`, qcm.length && `QCM de ${qcm.length} questions`].filter(Boolean) as string[];
 const ld = { '@context': 'https://schema.org', '@graph': graphe };
 ---
@@ -100,6 +103,12 @@ const ld = { '@context': 'https://schema.org', '@graph': graphe };
           <span class="c-vmini-img"><img src={`https://i.ytimg.com/vi/${v.youtube}/mqdefault.jpg`} alt="" loading="lazy" referrerpolicy="no-referrer" /><i aria-hidden="true"></i></span>
           <span class="c-vmini-txt"><small>La vidéo du chapitre{duree ? ` · ${duree}` : ''}</small><b>Regarder sur YouTube</b></span>
           <span class="c-vmini-vu" data-vu hidden>Vue</span>
+        </a>
+      )}
+      {onglet !== 'video' && proche && (
+        <a class="c-vmini c-vmini-proche no-print" href={`https://www.youtube.com/watch?v=${proche.id}`} target="_blank" rel="noopener" data-umami-event="video-proche">
+          <span class="c-vmini-img"><img src={`https://i.ytimg.com/vi/${proche.id}/mqdefault.jpg`} alt="" loading="lazy" referrerpolicy="no-referrer" /><i aria-hidden="true"></i></span>
+          <span class="c-vmini-txt"><small>Pas encore de vidéo ici. La plus proche :</small><b>{proche.titre}{procheClasse ? ` (${procheClasse})` : ''}</b></span>
         </a>
       )}
       <slot />
