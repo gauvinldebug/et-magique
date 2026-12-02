@@ -6,9 +6,15 @@ import Bandeau from '../components/Bandeau.astro';
 import ChaineAppel from '../components/ChaineAppel.astro';
 import { ERREURS } from '../data/dix-erreurs';
 import { mathTexte as m } from '../lib/math-texte';
+import { videosChaine } from '../lib/youtube';
 
 const lien = (slug: string) => '/maths/' + (slug.includes('/') ? slug : 'terminale/' + slug) + '/';
 const PDF = '/pdf/10-erreurs-spe-maths.pdf';
+// La vidéo hors-série, retrouvée dans le flux de la chaîne par son titre (rien ne s'affiche tant qu'elle n'y est pas).
+// Début de chaque erreur dans la vidéo, en secondes (chapitres de la description YouTube).
+const DEBUTS = [24, 51, 73, 99, 124, 140, 161, 185, 202, 220];
+const video = (await videosChaine('maths')).find((v) => /10 erreurs/i.test(v.titre));
+const yt = (t?: number) => video && `https://www.youtube.com/watch?v=${video.id}${t ? `&t=${t}s` : ''}`;
 ---
 <Base titre="Les 10 erreurs qui coûtent des points en spé maths (Terminale)" description="La fiche des 10 erreurs les plus fréquentes en terminale spé maths : pourquoi c'est faux, le bon réflexe, et un exercice corrigé pour chacune. PDF gratuit." niveau="terminale">
   <div class="page-feuille cahier">
@@ -26,7 +32,8 @@ const PDF = '/pdf/10-erreurs-spe-maths.pdf';
       </header>
 
       <div class="de-actions no-print">
-        <a class="btn" href={PDF} download data-umami-event="pdf-10-erreurs">Télécharger la fiche en PDF</a>
+        {video && <a class="btn" href={yt()} target="_blank" rel="noopener" data-umami-event="video-10-erreurs">Regarder la vidéo (5 min)</a>}
+        <a class={video ? 'btn ghost' : 'btn'} href={PDF} download data-umami-event="pdf-10-erreurs">Télécharger la fiche en PDF</a>
         <a class="btn ghost" href="#exercices">Aller aux exercices</a>
         <a class="btn ghost" href="/bac-blanc/">Spécial bac blanc</a>
       </div>
@@ -42,7 +49,7 @@ const PDF = '/pdf/10-erreurs-spe-maths.pdf';
                 <p class="de-faux"><span class="de-tampon">Faux</span> <span set:html={m(e.faux)} /></p>
                 <p class="de-pq" set:html={m(e.pourquoi)} />
                 <p class="de-ok"><b>Le bon réflexe</b> <span set:html={m(e.reflexe)} /></p>
-                <p class="de-revoir no-print">À revoir : <a href={lien(e.chapitre.slug)}>{e.chapitre.nom}</a></p>
+                <p class="de-revoir no-print">À revoir : <a href={lien(e.chapitre.slug)}>{e.chapitre.nom}</a>{video && <> · <a href={yt(DEBUTS[i])} target="_blank" rel="noopener" data-umami-event="video-10-erreurs-passage">l'explication en vidéo (20 s)</a></>}</p>
               </div>
             </li>
           ))}

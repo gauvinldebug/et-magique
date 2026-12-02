@@ -3,9 +3,13 @@ import Chapitre from '../../../../layouts/Chapitre.astro';
 import Video from '../../../../components/Video.astro';
 import Abonne from '../../../../components/Abonne.astro';
 import { cheminsChapitres } from '../../../../lib/routes';
+import { videoProche } from '../../../../lib/contenu';
+import { niveauDe } from '../../../../data/site';
 export const getStaticPaths = cheminsChapitres;
 const p = Astro.props;
 const { video } = p.chapitre.data;
+const proche = video.youtube ? undefined : await videoProche(p.matiere.slug, p.niveau.slug, p.chapitre.slug);
+const procheClasse = proche?.autreClasse ? niveauDe(p.matiere.slug, proche.niveau)?.nom : undefined;
 // Les time codes restent dans la description YouTube : sur le site, un clic sur la vidéo suffit.
 ---
 <Chapitre {...p} onglet="video">
@@ -13,5 +17,11 @@ const { video } = p.chapitre.data;
     <Video youtube={video.youtube} titre={p.chapitre.data.titre} matiere={p.matiere.slug} niveau={p.niveau.slug} chapitre={p.chapitre.slug} court={p.chapitre.data.court} />
     <p class="c-desc">{p.chapitre.data.description}</p>
     <Abonne matiere={p.matiere.slug} sortie={!!video.youtube} />
+    {proche && (
+      <a class="c-vmini c-vmini-proche" href={`https://www.youtube.com/watch?v=${proche.id}`} target="_blank" rel="noopener" data-umami-event="video-proche">
+        <span class="c-vmini-img"><img src={`https://i.ytimg.com/vi/${proche.id}/mqdefault.jpg`} alt="" loading="lazy" referrerpolicy="no-referrer" /><i aria-hidden="true"></i></span>
+        <span class="c-vmini-txt"><small>En attendant, la vidéo la plus proche :</small><b>{proche.titre}{procheClasse ? ` (${procheClasse})` : ''}</b></span>
+      </a>
+    )}
   </div>
 </Chapitre>

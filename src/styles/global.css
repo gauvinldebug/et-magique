@@ -1730,6 +1730,9 @@ button.dos-puce.reclamer[aria-pressed="true"]:hover .rec-b { background: var(--e
 .c-vmini-txt b { font-size: 1rem; font-weight: 800; }
 .c-vmini-vu { margin-left: auto; font-size: .74rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: #1A1A40; color: #fff; }
 .c-vmini:hover { box-shadow: 4px 4px 0 var(--ink); }
+.c-vmini-proche { background: var(--papier, #fff); color: var(--ink); }
+.c-video .c-vmini-proche { margin: 16px 0 0; }
+.c-vmini-txt b { overflow-wrap: anywhere; }
 .pg-videos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .pg-videos a { display: grid; gap: 4px; color: var(--encre); text-decoration: none; }
 .pg-vimg { position: relative; display: block; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; border: 2px solid var(--ink); background: #1A1A40; }
