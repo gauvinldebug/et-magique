@@ -95,6 +95,20 @@ $$
 
 C'est une inégalité qui revient souvent au bac.
 
+## Dans la vraie vie : « l'épidémie ralentit »
+
+Pendant une épidémie, on lit souvent : « les cas augmentent encore, mais moins vite ». C'est une phrase sur la **convexité**.
+
+On note $N(t)$ le nombre total de personnes touchées au jour $t$. La courbe a souvent une forme de S.
+
+1. **Au début, $N$ est convexe** : $N' > 0$ et $N'$ augmente. Chaque jour, il y a plus de nouveaux cas que la veille : l'épidémie **accélère**.
+2. **Ensuite, $N$ devient concave** : $N' > 0$ mais $N'$ diminue. Le total continue de grimper, mais il y a chaque jour moins de nouveaux cas : l'épidémie **ralentit**.
+3. **Entre les deux, le point d'inflexion** : c'est le jour où $N'$ est maximale, c'est-à-dire le **pic des nouveaux cas**. Les épidémiologistes le guettent, car c'est le signe que le pire est passé.
+
+Un exemple de modèle : $N(t) = \dfrac{10\,000}{1 + 99\,\mathrm{e}^{-0{,}5t}}$. On peut montrer que son point d'inflexion est atteint quand $99\,\mathrm{e}^{-0{,}5t} = 1$, soit $t = \dfrac{\ln 99}{0{,}5} \approx 9{,}2$ jours. À ce moment, $N = 5\,000$ : la moitié des cas sont déjà là.
+
+Attention aux phrases trompeuses : « la hausse ralentit » ne veut pas dire « ça baisse ». La dérivée reste positive : c'est la dérivée seconde qui est devenue négative.
+
 ## Exemple guidé
 
 Étudie la convexité de $\cbleu{f}(\corange{x}) = \mathrm{e}^{-\corange{x}^2}$ sur $\mathbb{R}$.

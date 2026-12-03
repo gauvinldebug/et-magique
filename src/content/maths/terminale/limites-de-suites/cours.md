@@ -119,6 +119,24 @@ $$
 
 $v$ est géométrique de raison $\frac{1}{3}$ et $v_0 = -1$, donc $v_{\corange{n}} = -\left(\frac{1}{3}\right)^{\corange{n}}$ et $\un = 3 - \left(\frac{1}{3}\right)^{\corange{n}}$. Comme $-1 < \frac{1}{3} < 1$, $\left(\frac{1}{3}\right)^{\corange{n}} \to 0$, donc <mark>$\lim \un = 3$</mark>.
 
+## Dans la vraie vie : la dose de médicament qui se stabilise
+
+Un patient prend 10 mg d'un médicament chaque matin. En 24 heures, son corps en élimine 30 %. On note $u_{\corange{n}}$ la quantité dans le sang juste après la prise du jour $\corange{n}$, avec $u_0 = 10$.
+
+<div class="encadre">
+
+Chaque jour, il reste 70 % de la veille, puis on ajoute 10 mg : $u_{\corange{n}+1} = 0{,}7\,u_{\corange{n}} + 10$.
+
+</div>
+
+C'est exactement la même forme que notre suite $\unn = \frac{1}{3}\,\un + 2$.
+
+1. **Les premiers jours** : $u_1 = 17$ ; $u_2 = 21{,}9$ ; $u_3 \approx 25{,}3$ ; $u_4 \approx 27{,}7$. La quantité monte, mais de moins en moins vite.
+2. **La valeur d'équilibre** : on cherche $\ell$ tel que $\ell = 0{,}7\,\ell + 10$, donc $0{,}3\,\ell = 10$ et $\ell = \frac{100}{3} \approx 33{,}3$ mg. C'est la quantité pour laquelle ce qui est éliminé chaque jour (30 % de 33,3, soit 10 mg) compense exactement la dose.
+3. **La preuve de la limite** : la suite $v_{\corange{n}} = u_{\corange{n}} - \frac{100}{3}$ vérifie $v_{\corange{n}+1} = 0{,}7\,v_{\corange{n}}$. Elle est géométrique de raison $0{,}7$, avec $0 < 0{,}7 < 1$, donc $v_{\corange{n}} \to 0$ et $u_{\corange{n}} \to \frac{100}{3}$.
+
+Au bout de 10 jours, $u_{10} \approx 32{,}7$ mg : on est déjà à 98 % de l'équilibre. Voilà pourquoi un traitement met souvent quelques jours avant d'agir pleinement, et pourquoi certains médecins prescrivent une **dose de charge** au début : une première dose plus forte pour atteindre l'équilibre tout de suite. La limite n'est pas qu'un calcul : c'est la quantité que le corps garde **sur la durée**.
+
 ## Exemple guidé
 
 Trouve la limite de $u_n = \dfrac{3n^2 + 1}{n^2 + n}$ et de $v_n = \dfrac{(-1)^n}{n}$.

@@ -88,6 +88,25 @@ Quand $\corange{n}$ devient très grand :
 
 Les limites seront étudiées en détail en Terminale, dans le chapitre [Limites de suites](/maths/terminale/limites-de-suites/cours/).
 
+## Dans la vraie vie : le livret où l'on ajoute de l'argent
+
+Sur un autre livret, à 3 % cette fois, Léa place 1 000 € et **ajoute 100 €** chaque année. À la fin de chaque année, deux choses se passent : la banque multiplie le capital par $1{,}03$ (la photocopieuse), puis Léa verse 100 € (une marche d'escalier).
+
+<div class="encadre">
+
+$u_0 = 1\,000$ et, pour tout $\corange{n}$, $u_{\corange{n}+1} = 1{,}03\,u_{\corange{n}} + 100$.
+
+</div>
+
+1. **On calcule pas à pas** : $u_1 = 1{,}03 \times 1\,000 + 100 = 1\,130$ ; $u_2 = 1{,}03 \times 1\,130 + 100 = 1\,263{,}90$ ; $u_3 \approx 1\,401{,}82$.
+2. **Ce n'est ni un escalier ni une photocopieuse** : les écarts ($130$, puis $133{,}90$, puis $137{,}92$) ne sont pas constants, et les quotients non plus. Les deux machines travaillent ensemble.
+3. **Le résultat** : au bout de 10 ans, $u_{10} \approx 2\,490$ €. Sans les versements, elle aurait seulement $1\,000 \times 1{,}03^{10} \approx 1\,344$ €. Elle a versé 1 000 €, et ces versements lui ont rapporté en plus environ 146 € d'intérêts.
+
+La même formule « multiplier, puis ajouter » décrit beaucoup de situations réelles :
+
+- un **crédit** : on emprunte 10 000 € à 0,5 % par mois et on rembourse 200 € par mois. Le capital restant dû suit $c_{\corange{n}+1} = 1{,}005\,c_{\corange{n}} - 200$ : $9\,850$ € après un mois, $9\,699{,}25$ € après deux. Il faut 58 mois pour tout rembourser, soit environ 11 536 € au total ;
+- un **médicament** : chaque jour, le corps en élimine une partie (on multiplie par un nombre plus petit que 1), puis le patient reprend une dose (on ajoute). En Terminale, tu verras que la quantité dans le sang se stabilise : c'est ce que montre le chapitre [Limites de suites](/maths/terminale/limites-de-suites/cours/).
+
 ## Exemple guidé
 
 $(u_n)$ est arithmétique avec $u_0 = 5$ et une raison 3. $(v_n)$ est géométrique avec $v_0 = 2$ et une raison 3. Calcule $u_{10}$, $v_5$, puis la somme des premiers termes.

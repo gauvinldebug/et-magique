@@ -111,6 +111,19 @@ Exemple : $-1 \le \cos \corange{x} \le 1$, donc pour $\corange{x} > 0$, $-\frac{
 
 <div class="labo" data-labo="gendarmes"></div>
 
+## Dans la vraie vie : le parachutiste et le coût moyen
+
+**Le parachutiste.** En chute libre, la vitesse d'un parachutiste (en m/s) au bout de $t$ secondes est à peu près $v(t) = 50\left(1 - \mathrm{e}^{-0{,}2t}\right)$.
+
+1. **Quand $t \to +\infty$** : $-0{,}2t \to -\infty$, donc $\mathrm{e}^{-0{,}2t} \to 0$ et $v(t) \to 50$.
+2. **Le sens** : la droite $y = 50$ est une **asymptote horizontale**. La vitesse s'approche de 50 m/s (180 km/h) sans jamais la dépasser : c'est la **vitesse limite**, atteinte quand le frottement de l'air compense le poids.
+3. **Les valeurs** : $v(10) \approx 43{,}2$ m/s, $v(20) \approx 49{,}1$ m/s. Au bout de 20 secondes, la différence avec la limite ne se voit presque plus.
+
+**Le coût moyen.** Une entreprise dépense 500 € de frais fixes, plus 2 € par objet fabriqué. Pour $x$ objets, le coût moyen par objet est $C(x) = \dfrac{2x + 500}{x} = 2 + \dfrac{500}{x}$.
+
+- Quand $x \to +\infty$, $\frac{500}{x} \to 0$, donc $C(x) \to 2$ : plus on produit, plus les frais fixes se partagent, et le coût par objet se rapproche de 2 €.
+- Quand $x \to 0^+$, $C(x) \to +\infty$ : fabriquer un seul objet coûte 502 €. C'est une **asymptote verticale** en $x = 0$.
+
 ## Exemple guidé
 
 Étudie les limites de $f(\corange{x}) = \dfrac{2\corange{x} + 1}{\corange{x} - 3}$ en $+\infty$ et en 3.

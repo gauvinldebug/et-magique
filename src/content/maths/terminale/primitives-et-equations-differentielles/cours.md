@@ -82,6 +82,22 @@ La fonction constante $-\frac{b}{a}$ est la **solution d'équilibre** : si on pa
 
 <div class="labo" data-labo="eq-diff"></div>
 
+## Dans la vraie vie : le café qui refroidit
+
+Un café à 80 °C est posé dans une pièce à 20 °C. Plus il est chaud par rapport à la pièce, plus il refroidit vite : sa vitesse de refroidissement est proportionnelle à l'écart de température. C'est la **loi de Newton**. Avec $t$ en minutes, on peut prendre :
+
+<div class="encadre">
+
+$T'(t) = -0{,}1\,\big(T(t) - 20\big)$, soit $T' = -0{,}1\,T + 2$, avec $T(0) = 80$.
+
+</div>
+
+1. **Reconnaître la forme** : c'est $y' = ay + b$ avec $a = -0{,}1$ et $b = 2$. La solution d'équilibre est $-\frac{b}{a} = 20$ : la température de la pièce. Logique : un café à 20 °C ne bouge plus.
+2. **Les solutions** : $T(t) = C\,\mathrm{e}^{-0{,}1t} + 20$. Avec $T(0) = 80$, on trouve $C = 60$, donc $T(t) = 60\,\mathrm{e}^{-0{,}1t} + 20$.
+3. **Quand peut-on le boire ?** À 50 °C : $60\,\mathrm{e}^{-0{,}1t} = 30$, donc $\mathrm{e}^{-0{,}1t} = 0{,}5$ et $t = 10 \ln 2 \approx 6{,}9$ minutes.
+
+Le même modèle sert aux médecins légistes, qui estiment l'heure d'un décès à partir de la température du corps, et aux ingénieurs qui calculent combien de temps un plat met à refroidir dans un frigo.
+
 ## Exemple guidé
 
 Résous l'équation différentielle $y' = -2y + 6$ avec la condition $y(0) = 1$.
