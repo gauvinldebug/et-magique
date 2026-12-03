@@ -4,7 +4,7 @@ import { cheminsMatieresBac } from '../../../../lib/matieres-paths';
 export const getStaticPaths = cheminsMatieresBac;
 const { matiere } = Astro.props;
 ---
-<Base titre="Inscription confirmée" matiere={matiere.slug} indexer={false}>
+<Base titre="Inscription confirmée" matiere={matiere.slug} indexer={false} actif="planning">
   <div class="page-feuille cahier"><div class="feuille">
     <h1>C'est confirmé <mark>!</mark></h1>
     <p>Le premier planning arrive dans ta boîte la semaine prochaine. En attendant, commence par un chapitre.</p>

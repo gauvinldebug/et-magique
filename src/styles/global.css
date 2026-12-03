@@ -1807,3 +1807,40 @@ button.dos-puce.reclamer[aria-pressed="true"]:hover .rec-b { background: var(--e
 .bba-go { position: relative; flex: none; padding: 10px 18px; border-radius: 999px; background: #1A1A40; color: #fff; font-weight: 800; font-size: .95rem; }
 .bba:hover .bba-go { background: var(--jaune); color: #1A1A40; }
 @media (max-width: 520px) { .bba-deco { top: auto; bottom: -14px; right: -18px; height: 70px; } }
+
+/* Inscription aux e-mails (components/Newsletter.astro) : pied de page sombre et affiche bleue de l'accueil. */
+.nl { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 16px 40px; align-items: center; }
+.nl-t { margin: 0 0 6px; font-family: var(--f-titre); font-weight: 800; letter-spacing: -.02em; line-height: 1.05; }
+.nl-txt p { margin: 0; font-size: .95rem; line-height: 1.45; }
+.nl-form { display: grid; gap: 10px; min-width: 0; }
+.nl-ligne { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 8px; }
+.nl-ligne input, .nl-ligne select { font: inherit; font-size: 1rem; height: 48px; min-width: 0; padding: 0 14px; border: 2px solid #fff; border-radius: 0; background: #fff; color: var(--ink); }
+.nl-ligne select { padding-right: 10px; }
+.nl-ligne input, .nl-ligne select { border-radius: var(--r-ctrl); padding-left: 18px; }
+.nl-ligne input:focus, .nl-ligne select:focus { outline: 3px solid var(--jaune); outline-offset: 0; }
+.nl-ligne .btn { height: 48px; font-size: 1rem; padding: 0 22px; }
+.nl-check { display: grid; grid-template-columns: 20px 1fr; gap: 10px; align-items: start; font-size: .9rem; line-height: 1.35; cursor: pointer; }
+.nl-check input { margin: 1px 0 0; width: 18px; height: 18px; accent-color: var(--jaune); }
+.nl-aide { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0; font-size: .82rem; line-height: 1.4; }
+.nl-aide a, .nl-lien { color: inherit; opacity: .85; text-decoration: underline; text-underline-offset: 2px; }
+.nl-lien { background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
+.nl-aide [data-nl-parent] { flex-basis: 100%; order: -1; }
+.nl-retour { margin: 0; color: var(--ink); }
+.nl-vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.nl-pied { padding: 28px 0 24px; border-bottom: 1px solid rgba(255, 255, 255, .18); color: #fff; }
+.nl-pied .nl-t { font-size: 1.15rem; }
+.nl-pied .nl-txt p { color: rgba(255, 255, 255, .8); }
+.nl-accueil { overflow: hidden; isolation: isolate; margin-top: clamp(28px, 4vw, 48px); padding: clamp(28px, 5vw, 56px); padding-right: clamp(28px, 16vw, 220px); background: var(--bleu); color: #fff; border-radius: 4px; }
+.nl-accueil .nl-t { font-size: clamp(1.9rem, 4.2vw, 3rem); max-width: 14ch; }
+.nl-accueil .nl-ligne input, .nl-accueil .nl-ligne select { border-color: var(--ink); }
+.nl-formes { position: absolute; right: 0; bottom: 0; width: 34%; height: 100%; z-index: -1; pointer-events: none; }
+@media (max-width: 900px) {
+  .nl { grid-template-columns: 1fr; }
+  .nl-accueil { padding-right: clamp(28px, 5vw, 56px); padding-bottom: 120px; }
+  .nl-formes { width: 60%; height: 120px; }
+}
+@media (max-width: 560px) {
+  .nl-ligne { grid-template-columns: minmax(0, 1fr) auto; }
+  .nl-ligne input { grid-column: 1 / -1; }
+  .nl-ligne select { width: 100%; }
+}

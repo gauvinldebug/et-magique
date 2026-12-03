@@ -16,7 +16,7 @@ export type Email = { sujet: string; html: string };
 
 const bonjour = (i: Inscrit) => p(i.prenom ? `Bonjour ${esc(i.prenom)},` : 'Bonjour,');
 const parent = (i: Inscrit) => i.age === 'moins15';
-const raison = 'Tu reçois cet e-mail parce que cette adresse est inscrite au planning de révision d’Astrolab Cours.';
+const raison = 'Tu reçois cet e-mail parce que cette adresse est inscrite aux e-mails d’Astrolab Cours.';
 
 /** Chapitres déjà en ligne, par niveau (à compléter à chaque nouveau chapitre). */
 export const EN_LIGNE: Record<string, { titre: string; chemin: string }[]> = {
@@ -45,7 +45,7 @@ export function bienvenue(origine: string, i: Inscrit): Email {
 
   const corps =
     bonjour(i) +
-    p(`C'est confirmé : ton inscription au planning de révision d'Astrolab Cours est validée. ${surligne('Bienvenue.')}`) +
+    p(`C'est confirmé : ton inscription aux e-mails d'Astrolab Cours est validée. ${surligne('Bienvenue.')}`) +
     pourParent +
     titre('Ce qui va se passer') +
     liste([

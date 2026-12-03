@@ -116,16 +116,16 @@ export function emailConfirmation(origine: string, p0: { cle: string; prenom: st
   const lien = `${origine}/api/confirmer?c=${p0.cle}&s=${signer(p0.cle)}`;
   const bonjour = p0.prenom ? `Bonjour ${esc(p0.prenom)},` : 'Bonjour,';
   const pour = p0.moins15
-    ? `Tu as inscrit ton enfant au planning de révision d'Astrolab Cours. Comme il a moins de 15 ans, ${surligne('ton accord est nécessaire')} : clique sur le bouton pour le confirmer.`
-    : `Tu viens de demander le planning de révision d'Astrolab Cours. Il reste ${surligne('une seule étape')} : confirmer ton adresse.`;
+    ? `Tu as inscrit ton enfant aux e-mails d'Astrolab Cours (nouvelles vidéos, nouveaux chapitres et planning de révision). Comme il a moins de 15 ans, ${surligne('ton accord est nécessaire')} : clique sur le bouton pour le confirmer.`
+    : `Tu viens de t'inscrire aux e-mails d'Astrolab Cours : les nouvelles vidéos, les nouveaux chapitres et le planning de révision. Il reste ${surligne('une seule étape')} : confirmer ton adresse.`;
   const corps =
     p(bonjour) +
     p(pour) +
     `<p style="margin:6px 0 22px">${bouton('Je confirme mon inscription', lien)}</p>` +
     p("Si tu n'as rien demandé, ignore cet e-mail : tu ne recevras rien d'autre.", `font-size:14px;color:${C.gris}`);
   return {
-    sujet: 'Confirme ton inscription au planning de révision',
-    html: gabarit({ preheader: 'Un clic pour confirmer, et le planning arrive chaque semaine.', corps, origine, sansAbonnement: true }),
+    sujet: "Confirme ton inscription aux e-mails d'Astrolab Cours",
+    html: gabarit({ preheader: 'Un clic pour confirmer ton adresse, et c’est bon.', corps, origine, sansAbonnement: true }),
   };
 }
 
