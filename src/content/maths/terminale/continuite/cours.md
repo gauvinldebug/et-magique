@@ -62,6 +62,16 @@ Le corollaire marche aussi sur un intervalle ouvert ou infini, en remplaçant $\
 
 <div class="labo" data-labo="tvi"></div>
 
+## Dans la vraie vie : le thermomètre et le timbre
+
+Le théorème des valeurs intermédiaires dit une chose que tout le monde sent sans la formuler.
+
+- **Le thermomètre.** À 8 h, il fait 12 °C ; à 14 h, il fait 25 °C. La température varie **sans sauter** : elle est continue. Donc, à un moment entre 8 h et 14 h, il a fait **exactement** 20 °C, même si personne ne l'a vu. On ne sait pas quand, mais on sait que ce moment existe.
+- **Le randonneur.** Il part d'un refuge à 1 200 m et arrive au sommet à 2 400 m. Il est forcément passé par 2 000 m, quel que soit le chemin, même s'il est redescendu un peu en route. S'il est redescendu, il a pu passer plusieurs fois par 2 000 m : le théorème garantit **au moins** un passage, pas un seul. C'est la stricte monotonie qui donne l'unicité.
+- **Le contre-exemple : le prix d'un timbre.** Le tarif d'une lettre dépend de son poids, et il change **par paliers** : jusqu'à 20 g, un prix ; juste au-dessus, un prix plus élevé, sans passer par les valeurs intermédiaires. La fonction « poids $\mapsto$ prix » n'est pas continue, et le théorème ne s'applique pas : certains prix ne sont atteints par aucun poids.
+
+Retiens l'image : une fonction continue ne peut pas aller d'une valeur à une autre **sans passer par toutes celles du milieu**.
+
 ## Exemple guidé
 
 Montre que l'équation $\mathrm{e}^{\corange{x}} + \corange{x} = 0$ a une unique solution $\alpha$ sur $[-1\,;0]$, puis encadre-la à $0{,}1$ près.
