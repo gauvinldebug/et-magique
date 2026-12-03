@@ -91,6 +91,18 @@ Exemple : $b = 5$, $c = 3$, $\hat{A} = 60°$. Alors $a^2 = 25 + 9 - 2 \times 5 \
 
 Le dernier résultat dit que, vu depuis n'importe quel point du cercle, un diamètre est vu sous un **angle droit**.
 
+## Dans la vraie vie : tirer une valise
+
+En physique, quand une force $\vec{F}$ déplace un objet de A à B, elle fournit un **travail** $W = \vec{F} \cdot \overrightarrow{AB}$, en joules. C'est exactement un produit scalaire, et l'image de la lampe et de l'ombre prend tout son sens.
+
+Tu tires une valise à roulettes sur 100 m, avec une force de 50 N, la poignée inclinée à 60° par rapport au sol.
+
+1. **La formule avec l'angle** : $W = \|\vec{F}\| \times AB \times \cos 60° = 50 \times 100 \times 0{,}5 = 2\,500$ J.
+2. **L'ombre** : seule la partie de la force **dans le sens du déplacement** fait avancer la valise. Ici, cette ombre vaut $50 \times \cos 60° = 25$ N. Le reste de ta force tire la valise vers le haut, ce qui ne la fait pas avancer.
+3. **Le cas extrême** : si tu portes un sac à bout de bras en marchant à plat, ta force est verticale et le déplacement horizontal. L'angle vaut 90°, $\cos 90° = 0$ : le travail est nul. Tes bras se fatiguent, mais pour le physicien, la force ne travaille pas.
+
+Retiens : le produit scalaire mesure **la part d'un vecteur qui va dans la direction de l'autre**. C'est cette part qui compte pour faire avancer la valise.
+
 ## Exemple guidé
 
 On donne $A(1\,;2)$, $B(4\,;3)$ et $C(0\,;5)$. Montre que le triangle $ABC$ est rectangle en $A$, puis donne une équation de son cercle circonscrit.
