@@ -111,6 +111,19 @@ Sur $[0 ; +\infty[$ :
 
 Exemple : pour $x = 0{,}25$, on a $x^2 = 0{,}0625$ et $\sqrt{x} = 0{,}5$. Élever au carré un nombre entre 0 et 1 le **rapetisse**.
 
+## Dans la vraie vie : vitesse, freinage et temps de trajet
+
+Deux fonctions de référence expliquent des règles de la route qu'on retient souvent sans les comprendre.
+
+**La fonction carré et le freinage.** Sur route sèche, une règle simple donne la distance de freinage en mètres : $d(v) = \left(\frac{v}{10}\right)^2$, avec $v$ en km/h. À 50 km/h, $d = 25$ m ; à 100 km/h, $d = 100$ m. La vitesse double, la distance est **multipliée par 4**, car $(2v)^2 = 4v^2$. C'est la silhouette de la parabole : elle grimpe de plus en plus vite.
+
+**La fonction inverse et le temps de trajet.** Pour faire 100 km à la vitesse $v$, il faut $t(v) = \dfrac{100}{v}$ heures.
+
+- De 50 à 60 km/h, on gagne $\frac{100}{50} - \frac{100}{60} \approx 0{,}333$ h, soit **20 minutes**.
+- De 120 à 130 km/h, on gagne $\frac{100}{120} - \frac{100}{130} \approx 0{,}064$ h, soit **moins de 4 minutes**.
+
+La courbe de la fonction inverse s'aplatit : plus on roule vite, moins chaque km/h en plus fait gagner de temps. Mais la distance de freinage, elle, continue de grimper de plus en plus vite. Les deux courbes mises côte à côte disent tout : rouler plus vite rapporte de moins en moins, et coûte de plus en plus.
+
 ## Exemple guidé
 
 On sait que $2 \leq x \leq 3$. Encadre $x^2$ et $\dfrac{1}{x}$, puis compare $(-3)^2$ et $(-2{,}5)^2$ sans calculer.

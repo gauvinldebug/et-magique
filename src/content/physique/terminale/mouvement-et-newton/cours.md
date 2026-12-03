@@ -96,6 +96,15 @@ La deuxième loi est le pont entre les causes (les forces) et le mouvement (l'ac
 3. écrire $\sum \vec{F} = m\vec{a}$ et projeter sur les axes ;
 4. intégrer deux fois avec les conditions initiales.
 
+## Dans la vraie vie : pourquoi la ceinture et l'airbag sauvent
+
+Une voiture roule à 50 km/h, soit environ $13{,}9$ m/s, et percute un mur. Le passager, de masse 70 kg, doit passer de $13{,}9$ m/s à 0. La deuxième loi de Newton dit que la force qu'il subit vaut $F = m\,a$, avec une accélération moyenne $a = \dfrac{\Delta v}{\Delta t}$. Tout dépend donc de la **durée** de l'arrêt.
+
+1. **Sans ceinture**, sa tête heurte le tableau de bord et s'arrête en environ $0{,}01$ s : $F = 70 \times \dfrac{13{,}9}{0{,}01} \approx 97\,000$ N, l'équivalent du poids de près de 10 tonnes.
+2. **Avec ceinture et airbag**, qui s'étirent et s'écrasent, l'arrêt dure environ $0{,}1$ s : $F = 70 \times \dfrac{13{,}9}{0{,}1} \approx 9\,700$ N, dix fois moins.
+
+La variation de vitesse est la même dans les deux cas : on ne peut pas l'éviter. Ce qu'on peut changer, c'est le temps sur lequel elle se fait. C'est aussi pour cela que les voitures modernes ont un avant qui se déforme, que les tapis de gymnastique sont épais et qu'on plie les jambes en atterrissant d'un saut.
+
 ## Exemple guidé
 
 Un mobile de 0,50 kg se déplace en ligne droite selon $x(t) = 2t^2 + 3t$ (en mètres). Calcule sa vitesse, son accélération et la force totale. Puis une voiture prend un virage de rayon 50 m à 20 m/s constants : que vaut son accélération ?

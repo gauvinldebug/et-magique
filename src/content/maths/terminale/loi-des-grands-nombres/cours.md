@@ -105,6 +105,16 @@ Quand la chorale devient immense, la probabilité d'entendre une note éloignée
 
 <div class="labo" data-labo="grands-nombres"></div>
 
+## Dans la vraie vie : sondages et casinos
+
+**Pourquoi 1 000 personnes suffisent pour un sondage.** On interroge $n = 1\,000$ personnes au hasard, et on note $M$ la proportion de « oui » dans l'échantillon. La vraie proportion dans la population est $p$. L'inégalité de concentration donne, pour un écart $\delta$ :
+
+$P(|M - p| \ge \delta) \le \dfrac{p(1-p)}{n\,\delta^2} \le \dfrac{1}{4n\,\delta^2}$, car $p(1-p)$ ne dépasse jamais $\frac{1}{4}$.
+
+Avec $n = 1\,000$ et $\delta = 0{,}05$ : $\dfrac{1}{4 \times 1\,000 \times 0{,}0025} = 0{,}1$. Il y a donc au moins 90 % de chances que le sondage tombe à moins de 5 points de la vérité. Et cette borne **ne dépend pas de la taille du pays** : que la population compte un million ou soixante-huit millions de personnes, 1 000 sondés au hasard suffisent pour cette précision. Ce qui compte, c'est que l'échantillon soit vraiment tiré au hasard. (En pratique, les instituts obtiennent environ 3 points de marge avec des outils plus fins, vus après le bac.)
+
+**Pourquoi le casino gagne toujours.** À la roulette, en misant 1 € sur une couleur, le gain moyen du joueur est de $-\frac{1}{37}$ € par partie. Sur une soirée, un joueur peut gagner. Mais le casino reçoit des millions de mises : d'après la loi des grands nombres, son gain moyen par euro misé se rapproche de $\frac{1}{37}$. Sur 1 million d'euros misés, il gagne environ 27 000 €, presque à coup sûr. Les assurances fonctionnent pareil : elles ne savent pas qui aura un accident, mais sur des millions de contrats, le coût moyen est presque certain.
+
 ## Exemple guidé
 
 Combien de lancers de dé faut-il pour que la moyenne $M_n$ s'écarte de 3,5 d'au moins 0,1 avec une probabilité au plus 0,05 ?

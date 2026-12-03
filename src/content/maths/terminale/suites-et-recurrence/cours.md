@@ -98,6 +98,14 @@ On a transformé l'hypothèse pas à pas, jusqu'à faire apparaître la formule 
 - Elle est **majorée par 3** si, pour tout $\corange{n}$, $\un \le 3$.
 - Une suite croissante et majorée **converge**. On verra vers quoi dans le chapitre sur les limites.
 
+## Pourquoi démontrer : vérifier ne suffit pas
+
+On pourrait se dire : « J'ai vérifié les 10 premiers termes, c'est bon. » Le mathématicien Leonhard Euler a remarqué que la formule $n^2 + n + 41$ donne un **nombre premier** pour $n = 0$ (41), $n = 1$ (43), $n = 2$ (47), $n = 3$ (53)… et cela continue jusqu'à $n = 39$. Quarante vérifications réussies d'affilée.
+
+Pourtant, pour $n = 40$ : $40^2 + 40 + 41 = 1\,681 = 41 \times 41$. Ce n'est pas un nombre premier.
+
+Voilà pourquoi on ne peut pas conclure « pour tout $\corange{n}$ » à partir d'exemples, même nombreux. La récurrence règle le problème : l'initialisation fait tomber le premier domino, l'hérédité prouve que **chaque** domino fait tomber le suivant, et alors aucun ne peut rester debout, même le millionième. C'est la même exigence que pour un pont ou un logiciel de pilotage : on ne se contente pas d'avoir essayé quelques cas.
+
 ## Exemple guidé
 
 La suite $(u_n)$ est définie par $u_0 = 0$ et $u_{n+1} = 2u_n + 1$. Montre que $u_n = 2^n - 1$ pour tout entier naturel $n$.

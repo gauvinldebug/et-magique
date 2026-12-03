@@ -71,6 +71,18 @@ $$
 
 En pratique : un premier titrage rapide pour encadrer $V_E$, puis un titrage précis, goutte à goutte, près de l'équivalence.
 
+## Dans la vraie vie : gonfler un airbag
+
+Lors d'un choc, un airbag doit se gonfler en quelques centièmes de seconde. Les premiers airbags utilisaient une réaction qui produit un gaz, le diazote, à partir d'un solide, l'azoture de sodium : $2\,\mathrm{NaN_3(s)} \rightarrow 2\,\mathrm{Na(s)} + 3\,\mathrm{N_2(g)}$. Les ingénieurs devaient savoir **exactement** quelle masse de solide mettre pour obtenir le bon volume de gaz : c'est un calcul d'avancement.
+
+Prenons 130 g d'azoture de sodium ($M = 65$ g/mol).
+
+1. **Quantité de réactif** : $n = \dfrac{130}{65} = 2{,}0$ mol.
+2. **Avancement maximal** : le réactif disparaît quand $2{,}0 - 2x_{\max} = 0$, donc $x_{\max} = 1{,}0$ mol.
+3. **Gaz produit** : $n(\mathrm{N_2}) = 3x_{\max} = 3{,}0$ mol. À température ambiante, une mole de gaz occupe environ 24 L, soit environ **72 L** de diazote : de quoi gonfler un airbag de conducteur.
+
+Trop peu de solide, et l'airbag reste mou ; trop, et il éclate. Le sodium formé étant dangereux, on ajoutait d'autres réactifs pour le neutraliser, dosés eux aussi grâce au tableau d'avancement. Les airbags récents utilisent d'autres composés, mais le calcul est le même.
+
 ## Exemple guidé
 
 On brûle $0{,}20\ \mathrm{mol}$ de méthane avec $0{,}30\ \mathrm{mol}$ de dioxygène : $\mathrm{CH_4} + 2\,\mathrm{O_2} \rightarrow \mathrm{CO_2} + 2\,\mathrm{H_2O}$. Quel réactif s'épuise, et que reste-t-il ?
