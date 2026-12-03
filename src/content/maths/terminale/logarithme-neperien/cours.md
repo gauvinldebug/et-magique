@@ -125,6 +125,16 @@ Une dernière limite, qui vient du nombre dérivé de $\ln$ en 1 : $\lim\limits_
 
 **Ce qu'il faut comprendre** : l'idée géniale est de transformer les **produits** en **sommes**, ce que dit la propriété $\ln(a \times b) = \ln a + \ln b$. Pour multiplier deux grands nombres, on cherche leurs logarithmes dans la table, on les additionne, puis on retrouve le résultat. Pour les astronomes et les navigateurs, qui faisaient des calculs énormes, c'était un gain de temps immense. Le logarithme de Napier n'est pas exactement le logarithme népérien d'aujourd'hui, mais c'est en son honneur que $\ln$ porte ce nom.
 
+## Dans la vraie vie : les décibels
+
+Le bruit se mesure en **décibels** (dB). L'oreille perçoit des intensités sonores qui vont de 1 à plus de mille milliards : impossible de les placer sur une échelle ordinaire. On utilise donc un logarithme, qui transforme les multiplications en additions. Avec $\log(x) = \dfrac{\ln x}{\ln 10}$, le niveau sonore est $L = 10 \log\left(\dfrac{I}{I_0}\right)$, où $I$ est l'intensité du son et $I_0$ le plus petit son audible.
+
+1. **Deux scooters au lieu d'un** : l'intensité double. Le niveau augmente de $10 \log 2 = 10 \times \frac{\ln 2}{\ln 10} \approx 3$ dB. Un scooter à 80 dB, deux scooters à 83 dB, et non 160 dB.
+2. **Dix scooters** : l'intensité est multipliée par 10, le niveau augmente de $10 \log 10 = 10$ dB, soit 90 dB.
+3. **La conséquence pour la santé** : chaque fois qu'on ajoute 3 dB, l'intensité double. C'est pourquoi les règles de prévention divisent environ par deux la durée d'exposition sans risque à chaque hausse de 3 dB : 8 heures à 85 dB, environ 4 heures à 88 dB, environ 2 heures à 91 dB.
+
+C'est la propriété $\ln(ab) = \ln a + \ln b$ au travail : multiplier l'intensité revient à **ajouter** des décibels. Le pH en chimie et la magnitude des séismes suivent la même logique.
+
 ## Exemple guidé
 
 Résous l'inéquation $\ln(2\corange{x} - 1) \leq \ln(\corange{x} + 3)$, puis l'équation $3\mathrm{e}^{2\corange{x}} = 12$.

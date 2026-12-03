@@ -83,6 +83,16 @@ $$\det(\vec{u}, \vec{v}) = xy' - x'y = 0.$$
 
 Applications : $A$, $B$, $C$ sont **alignés** si et seulement si $\vec{AB}$ et $\vec{AC}$ sont colinéaires. Les droites $(AB)$ et $(CD)$ sont **parallèles** si et seulement si $\vec{AB}$ et $\vec{CD}$ sont colinéaires.
 
+## Dans la vraie vie : l'avion et le vent
+
+Un avion vole à 200 km/h par rapport à l'air, cap plein nord. Un vent souffle d'ouest en est à 50 km/h. Où va-t-il vraiment ? On place l'est sur l'axe des abscisses et le nord sur l'axe des ordonnées.
+
+1. **Les deux vecteurs** : la vitesse de l'avion dans l'air est $\vec{a}\begin{pmatrix} 0 \\ 200 \end{pmatrix}$, celle du vent est $\vec{v}\begin{pmatrix} 50 \\ 0 \end{pmatrix}$.
+2. **Le déplacement réel, c'est la somme** : $\vec{a} + \vec{v}\begin{pmatrix} 50 \\ 200 \end{pmatrix}$. L'avion avance vers le nord, mais il dérive vers l'est, comme le palet poussé de côté.
+3. **Sa vitesse par rapport au sol** : $\sqrt{50^2 + 200^2} \approx 206$ km/h.
+
+Pour aller vraiment plein nord, le pilote doit viser un peu à l'ouest, pour que le vent compense : il choisit $\vec{a}\begin{pmatrix} -50 \\ y \end{pmatrix}$ avec $\sqrt{50^2 + y^2} = 200$, soit $y \approx 193{,}6$. La somme vaut alors $\begin{pmatrix} 0 \\ 193{,}6 \end{pmatrix}$ : l'avion file droit vers le nord, mais un peu moins vite. Les pilotes, les marins et les nageurs qui traversent une rivière font exactement ce calcul.
+
 ## Exemple guidé
 
 On donne $A(2\,;1)$, $B(5\,;3)$ et $C(4\,;6)$. Trouve les coordonnées de $D$ pour que $ABCD$ soit un parallélogramme.

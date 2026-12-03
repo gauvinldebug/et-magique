@@ -76,6 +76,16 @@ Le **taux d'avancement final** $\tau = \dfrac{x_f}{x_{\max}}$ dit si la transfor
 
 Ordre de grandeur utile : si $K > 10^4$, la transformation peut généralement être considérée comme **totale** ; si $K < 10^{-4}$, elle est très peu avancée. Entre les deux, on a un équilibre avec des quantités notables de réactifs et de produits. Ce critère reste indicatif, $\tau$ dépend aussi des quantités initiales.
 
+## Dans la vraie vie : le souffle court en montagne
+
+Dans le sang, l'hémoglobine (Hb) transporte le dioxygène dissous grâce à un équilibre : $\mathrm{Hb} + \mathrm{O_2} \rightleftharpoons \mathrm{HbO_2}$. Son quotient de réaction est $Q_r = \dfrac{[\mathrm{HbO_2}]}{[\mathrm{Hb}]\,[\mathrm{O_2}]}$ (concentrations divisées par $c^\circ$).
+
+1. **Au niveau de la mer**, le système est à l'équilibre : $Q_r = K$.
+2. **À 3 000 m d'altitude**, l'air contient moins de dioxygène, donc $[\mathrm{O_2}]$ diminue dans le sang. Le dénominateur baisse, $Q_r$ augmente et devient **plus grand que $K$**.
+3. **Le critère d'évolution** : quand $Q_r > K$, le système évolue dans le **sens inverse**. Une partie du $\mathrm{HbO_2}$ se dissocie : le sang transporte moins de dioxygène. C'est l'essoufflement et la fatigue des premiers jours en altitude.
+
+Au bout de quelques semaines, l'organisme fabrique davantage d'hémoglobine. $[\mathrm{Hb}]$ augmente, $Q_r$ redevient plus petit que $K$, et l'équilibre se déplace dans le **sens direct** : plus de $\mathrm{HbO_2}$ se forme. C'est l'acclimatation, et c'est pour cela que certains sportifs s'entraînent en altitude.
+
 ## Exemple guidé
 
 On mélange 1,0 mol d'acide éthanoïque et 1,0 mol d'éthanol : $\text{acide} + \text{alcool} \rightleftharpoons \text{ester} + \text{eau}$, avec $K = 4{,}0$. Dans quel sens évolue le système ? Quel avancement à l'équilibre ? Puis on ajoute 1,0 mol d'eau.

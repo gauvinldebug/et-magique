@@ -98,6 +98,16 @@ Leurs courbes sont des vagues qui se répètent tous les $2\pi$ : c'est le fil q
 
 Pour résoudre $\cos \corange{x} = \frac{1}{2}$ dans $]-\pi\,;\pi]$ : on place $\frac{1}{2}$ sur l'axe des abscisses, on trace la verticale, elle coupe le cercle en **deux** points, ceux de $\frac{\pi}{3}$ et $-\frac{\pi}{3}$. Les solutions sont <mark>$-\frac{\pi}{3}$ et $\frac{\pi}{3}$</mark>.
 
+## Dans la vraie vie : pourquoi le radian est l'unité naturelle
+
+La roue d'un vélo a un rayon de 35 cm. Quand elle tourne d'un angle $\theta$, le vélo avance de la longueur de l'arc parcouru par le pneu.
+
+1. **Avec le radian** : un arc de cercle de rayon $r$ et d'angle $\theta$ (en radians) mesure **$r \times \theta$**. Pour $\theta = 1$ radian, le vélo avance de 35 cm : un radian, c'est l'angle qui « déroule » exactement un rayon.
+2. **Un tour complet** : $\theta = 2\pi$, le vélo avance de $2\pi \times 0{,}35 \approx 2{,}20$ m. C'est le calcul que fait un compteur de vélo : il compte les tours de roue et les multiplie par cette longueur. 1 000 tours, environ 2,2 km.
+3. **Avec les degrés** : la même formule devient $r \times \theta \times \frac{\pi}{180}$. Le facteur $\frac{\pi}{180}$ traîne partout.
+
+Le radian n'est pas une complication inventée pour le lycée : c'est l'unité qui relie directement l'angle à la distance parcourue sur le cercle. C'est pour cela que toute la suite (les fonctions cosinus et sinus, leurs dérivées en Terminale) s'écrit simplement en radians.
+
 ## Exemple guidé
 
 Trouve la mesure principale de $\dfrac{17\pi}{4}$, puis calcule $\cos\dfrac{5\pi}{6}$ et $\sin\dfrac{5\pi}{6}$.
