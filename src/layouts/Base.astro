@@ -71,7 +71,7 @@ const pleinTitre = titre.toLowerCase().includes(SITE.nom.toLowerCase()) ? titre 
     <main id="contenu" data-pagefind-body={indexer ? '' : undefined}>
       <slot />
     </main>
-    {!sansEntete && <Pied />}
+    {!sansEntete && <Pied sansNewsletter={Astro.url.pathname === '/' || actif === 'planning'} />}
     <script>
       import { brancherLecteurs } from '../scripts/lecteur';
       brancherLecteurs();

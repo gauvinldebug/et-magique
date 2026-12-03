@@ -10,6 +10,7 @@ import BacBlancAccueil from '../components/BacBlancAccueil.astro';
 import Histoire from '../components/Histoire.astro';
 import Reseaux from '../components/Reseaux.astro';
 import DosPoster from '../components/DosPoster.astro';
+import Newsletter from '../components/Newsletter.astro';
 import QRCode from 'qrcode';
 import { MATIERES, SITE } from '../data/site';
 import { chapitresPublies } from '../lib/contenu';
@@ -123,6 +124,8 @@ const qr = abonnement ? await QRCode.toString(abonnement, { type: 'svg', margin:
           </figure>
         </section>
       )}
+
+      <Newsletter variante="accueil" />
     </div>
   </div>
 </Base>

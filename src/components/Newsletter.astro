@@ -1,0 +1,93 @@
+---
+// Inscription aux e-mails (Brevo, double confirmation) : le planning de révision et les nouvelles vidéos.
+// Deux habits : « pied » (bande sombre du pied de page, sur toutes les pages) et « accueil » (affiche bleue).
+// Même envoi que la page planning-bac : POST /api/inscription (serveur/functions/inscription.ts).
+interface Props { variante?: 'pied' | 'accueil' }
+const { variante = 'pied' } = Astro.props;
+const id = `nl-${variante}`;
+---
+<section class:list={['nl', `nl-${variante}`]} aria-labelledby={`${id}-t`}>
+  {variante === 'accueil' && (
+    <svg class="nl-formes" viewBox="0 0 400 300" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+      <circle cx="340" cy="60" r="110" fill="#F2E94E" />
+      <polygon points="230,300 300,180 370,300" fill="#FF7AA8" />
+    </svg>
+  )}
+  <div class="nl-txt">
+    <h2 class="nl-t" id={`${id}-t`}>{variante === 'accueil' ? 'Les nouveaux cours dans ta boîte mail.' : 'Reçois les nouveaux cours par e‑mail'}</h2>
+    <p>Une vidéo qui sort, un chapitre mis en ligne, et le planning de révision de ton examen. C'est gratuit, et tu te désinscris en un clic.</p>
+  </div>
+  <form class="nl-form" data-nl novalidate>
+    <div class="nl-ligne">
+      <label class="nl-vh" for={`${id}-email`} data-nl-email-label>Ton e‑mail</label>
+      <input id={`${id}-email`} name="email" type="email" required autocomplete="email" placeholder="Ton e‑mail" />
+      <label class="nl-vh" for={`${id}-niveau`}>Ta classe</label>
+      <select id={`${id}-niveau`} name="niveau">
+        <option value="terminale">Terminale</option>
+        <option value="premiere">Première</option>
+        <option value="3e">3e</option>
+        <option value="autre" selected>Autre classe</option>
+      </select>
+      <button type="submit" class="btn jaune">Je m'inscris</button>
+    </div>
+    <label class="nl-check"><input type="checkbox" name="accord" /><span data-nl-accord>J'ai 15 ans ou plus et j'accepte de recevoir ces e‑mails.</span></label>
+    <p class="nl-aide">
+      <button type="button" class="nl-lien" data-nl-age aria-pressed="false">Moins de 15 ans ?</button>
+      <span data-nl-parent hidden>Avant 15 ans, la loi demande l'accord d'un parent : c'est lui qui s'inscrit avec son adresse.</span>
+      <a href="/confidentialite/">Ce qu'on fait de ton adresse</a>
+    </p>
+    <input class="hp" type="text" name="site" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    <p class="nl-retour" data-nl-retour hidden role="status"></p>
+  </form>
+</section>
+
+<script>
+  import { lire } from '../scripts/profil';
+  const CLASSE: Record<string, string> = { terminale: 'terminale', premiere: 'premiere', '3e': '3e' };
+  document.querySelectorAll<HTMLFormElement>('[data-nl]').forEach((f) => {
+    const classe = lire()?.classe;
+    const sel = f.elements.namedItem('niveau') as HTMLSelectElement;
+    if (classe) sel.value = CLASSE[classe] ?? 'autre';
+    const bAge = f.querySelector<HTMLButtonElement>('[data-nl-age]')!;
+    const parent = f.querySelector<HTMLElement>('[data-nl-parent]')!;
+    const accord = f.querySelector<HTMLElement>('[data-nl-accord]')!;
+    const email = f.elements.namedItem('email') as HTMLInputElement;
+    const lblEmail = f.querySelector<HTMLElement>('[data-nl-email-label]')!;
+    let moins15 = false;
+    const maj = () => {
+      bAge.setAttribute('aria-pressed', String(moins15));
+      bAge.textContent = moins15 ? "J'ai 15 ans ou plus" : 'Moins de 15 ans ?';
+      parent.hidden = !moins15;
+      email.placeholder = lblEmail.textContent = moins15 ? "L'e‑mail d'un parent" : 'Ton e‑mail';
+      accord.textContent = moins15
+        ? "Je suis le parent (ou responsable légal) et j'accepte que mon enfant reçoive ces e‑mails à cette adresse."
+        : "J'ai 15 ans ou plus et j'accepte de recevoir ces e‑mails.";
+    };
+    bAge.addEventListener('click', () => { moins15 = !moins15; maj(); });
+    f.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const out = f.querySelector<HTMLElement>('[data-nl-retour]')!;
+      const btn = f.querySelector<HTMLButtonElement>('button[type=submit]')!;
+      const d = new FormData(f);
+      const corps = {
+        email: String(d.get('email') || ''), niveau: String(d.get('niveau') || 'autre'), site: String(d.get('site') || ''),
+        age: moins15 ? 'moins15' : '15plus', accord: d.get('accord') === 'on',
+      };
+      const dire = (ok: boolean, t: string) => { out.hidden = false; out.className = `nl-retour ${ok ? 'msg-ok' : 'msg-err'}`; out.textContent = t; };
+      if (!email.value.includes('@')) { dire(false, "L'e‑mail n'a pas l'air valide."); email.focus(); return; }
+      if (!corps.accord) { dire(false, moins15 ? "Il faut cocher la case d'accord du parent." : 'Coche la case pour accepter de recevoir les e‑mails.'); return; }
+      btn.disabled = true;
+      try {
+        const r = await fetch('/api/inscription', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(corps) });
+        const j = await r.json();
+        if (j.ok) {
+          dire(true, "C'est presque fini : ouvre l'e‑mail de confirmation et clique sur le lien.");
+          f.reset(); if (classe) sel.value = CLASSE[classe] ?? 'autre';
+          (window as any).umami?.track('inscription-newsletter', { endroit: f.closest('.nl-accueil') ? 'accueil' : 'pied' });
+        } else dire(false, j.erreur || "L'inscription n'a pas marché, réessaie plus tard.");
+      } catch {
+        dire(false, 'Le serveur ne répond pas. Réessaie dans un instant.');
+      } finally { btn.disabled = false; }
+    });
+  });
+</script>
