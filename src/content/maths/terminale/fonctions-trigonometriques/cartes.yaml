@@ -1,0 +1,19 @@
+cartes:
+  - recto: "Dérivées de $\\cos$ et de $\\sin$"
+    verso: "$(\\cos x)' = -\\sin x$ et $(\\sin x)' = \\cos x$."
+    type: Formule
+  - recto: "Dérivée de $\\cos(ax + b)$ et de $\\sin(ax + b)$"
+    verso: "$(\\cos(ax + b))' = -a\\sin(ax + b)$ et $(\\sin(ax + b))' = a\\cos(ax + b)$."
+    type: Formule
+  - recto: "Parité de $\\cos$ et de $\\sin$"
+    verso: "$\\cos$ est **paire** : $\\cos(-x) = \\cos x$. $\\sin$ est **impaire** : $\\sin(-x) = -\\sin x$."
+    type: Propriété
+  - recto: "Période des fonctions $\\cos$ et $\\sin$"
+    verso: "$2\\pi$ : $\\cos(x + 2\\pi) = \\cos x$ et $\\sin(x + 2\\pi) = \\sin x$. On étudie donc sur un intervalle de longueur $2\\pi$, souvent $[-\\pi\\,;\\pi]$."
+    type: Propriété
+  - recto: "$\\lim\\limits_{x \\to 0} \\dfrac{\\sin x}{x}$"
+    verso: "$1$. C'est le nombre dérivé de $\\sin$ en 0, qui vaut $\\cos 0 = 1$."
+    type: Limite
+  - recto: "Résoudre $\\cos x = \\cos a$ et $\\sin x = \\sin a$"
+    verso: "$\\cos x = \\cos a \\iff x = a + 2k\\pi$ ou $x = -a + 2k\\pi$. $\\sin x = \\sin a \\iff x = a + 2k\\pi$ ou $x = \\pi - a + 2k\\pi$ ($k$ entier)."
+    type: Méthode

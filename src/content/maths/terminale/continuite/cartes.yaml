@@ -1,0 +1,19 @@
+cartes:
+  - recto: "Que dit le théorème des valeurs intermédiaires (TVI) ?"
+    verso: "Si $f$ est continue sur $[a\\,;b]$ et si $k$ est compris entre $f(a)$ et $f(b)$, alors l'équation $f(x) = k$ a **au moins une** solution dans $[a\\,;b]$."
+    type: Théorème
+  - recto: "Que faut-il ajouter au TVI pour avoir une solution **unique** ?"
+    verso: "La **stricte monotonie** de $f$ sur $[a\\,;b]$ (corollaire du TVI)."
+    type: Théorème
+  - recto: "Une fonction dérivable est-elle toujours continue ? Et l'inverse ?"
+    verso: "Dérivable implique continue. La réciproque est fausse : $x \\mapsto |x|$ est continue en 0 mais pas dérivable en 0."
+    type: Piège
+  - recto: "Les quatre phrases de la rédaction type bac pour « $f(x) = k$ a une unique solution »"
+    verso: "1. $f$ est continue sur $[a\\,;b]$. 2. $f$ est strictement monotone sur $[a\\,;b]$. 3. $k$ est compris entre $f(a)$ et $f(b)$. 4. D'après le corollaire du TVI, l'équation a une unique solution $\\alpha$."
+    type: Méthode
+  - recto: "Comment encadrer la solution $\\alpha$ à $10^{-2}$ près ?"
+    verso: "Par **balayage** (tableau de valeurs au pas de 0,1 puis 0,01, on repère le changement de signe) ou par **dichotomie** (on coupe l'intervalle en deux et on garde la moitié où le signe change)."
+    type: Méthode
+  - recto: "Si $u_{n+1} = f(u_n)$ et $u_n \\to \\ell$, que peut-on dire de $\\ell$ ?"
+    verso: "Si $f$ est continue en $\\ell$, alors $f(\\ell) = \\ell$ : la limite est un **point fixe** de $f$."
+    type: Théorème

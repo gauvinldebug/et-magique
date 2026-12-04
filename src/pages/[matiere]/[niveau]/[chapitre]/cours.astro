@@ -33,6 +33,12 @@ const { pdf, piege, video } = p.chapitre.data;
         </div>
       )}
       <article class="prose"><Content /></article>
+      {video.youtube && (
+        <a class="cours-video-fin no-print" href={`https://www.youtube.com/watch?v=${video.youtube}`} target="_blank" rel="noopener" data-umami-event="video-fin-cours">
+          <b>Revoir ce chapitre en vidéo sur YouTube</b>
+          <small>L'essentiel en une dizaine de minutes, pour le fixer avant les exercices.</small>
+        </a>
+      )}
     </div>
     <aside class="side" style="position:sticky;top:80px">
       {existe(pdf.cours) && <a class="dl" href={pdf.cours} download data-umami-event="cours-pdf"><span class="ic">PDF</span><div><b>Le cours en PDF</b><small>à imprimer ou garder</small></div></a>}
@@ -76,3 +82,9 @@ const { pdf, piege, video } = p.chapitre.data;
     maj();
   }
 </script>
+<style>
+  .cours-video-fin { display: grid; gap: 4px; margin: 28px 0 8px; padding: 14px 16px; border: 2px solid var(--encre); border-radius: 10px; text-decoration: none; color: inherit; }
+  .cours-video-fin b { font-size: 1.02rem; }
+  .cours-video-fin small { color: var(--encre-2, #555); }
+  .cours-video-fin:hover { background: rgba(242, 233, 78, .35); }
+</style>
