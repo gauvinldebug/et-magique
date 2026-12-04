@@ -87,7 +87,7 @@ export function gabarit(o: { preheader: string; corps: string; origine: string; 
   ${pied}<br>
   Astrolab Cours, gratuit et sans publicité. Tous droits réservés.
   ${o.raison ? `<br>${o.raison}` : ''}
-  ${o.desinscription ? `<br><a href="${o.desinscription}" style="color:${C.gris}">Me désinscrire</a> (un clic suffit)` : ''}
+  ${o.desinscription ? `<br><a href="${o.desinscription}" style="color:${C.gris}">Se désinscrire</a>` : ''}
 </td></tr></table></td></tr></table></body></html>`;
 }
 

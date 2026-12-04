@@ -12,7 +12,7 @@ const { matiere } = Astro.props;
           <h1>Ton planning de travail, <mark>chaque semaine</mark> jusqu'à l'épreuve</h1>
           <p>Un e‑mail par semaine avec les chapitres à revoir, la vidéo à regarder et les exercices à faire. Le dernier mois, deux e‑mails par semaine.</p>
           <ul class="prose" style="padding-left:22px">
-            <li>Gratuit, et tu te désinscris en un clic.</li>
+            <li>Gratuit.</li>
             <li>Ton e‑mail sert seulement à t'envoyer le planning. Il n'est jamais revendu ni partagé.</li>
             <li>Bac, et bientôt brevet.</li>
           </ul>
@@ -32,7 +32,7 @@ const { matiere } = Astro.props;
           <div><label for="i-niveau">Examen préparé</label>
             <select id="i-niveau" name="niveau"><option value="terminale">Bac, terminale (spécialité maths)</option><option value="premiere">Bac, première (épreuve anticipée)</option><option value="3e">Brevet, 3e</option><option value="autre">Autre</option></select>
           </div>
-          <label class="check"><input type="checkbox" name="accord" /><span data-accord>J'accepte de recevoir le planning par e‑mail. Je peux me désinscrire à tout moment.</span></label>
+          <label class="check"><input type="checkbox" name="accord" /><span data-accord>J'accepte de recevoir le planning par e‑mail.</span></label>
           <input class="hp" type="text" name="site" tabindex="-1" autocomplete="off" aria-hidden="true" />
           <button type="submit" class="btn jaune">Recevoir mon planning</button>
           <p class="aide">Tu recevras un e‑mail pour confirmer ton adresse. <a href="/confidentialite/">Ce qu'on fait de tes données</a></p>
@@ -54,8 +54,8 @@ const { matiere } = Astro.props;
       parent.hidden = !moins;
       lbl.textContent = moins ? "L'e‑mail d'un parent" : 'Ton e‑mail';
       acc.textContent = moins
-        ? "Je suis le parent (ou responsable légal) et j'accepte que mon enfant reçoive le planning à cette adresse. Désinscription à tout moment."
-        : "J'accepte de recevoir le planning par e‑mail. Je peux me désinscrire à tout moment.";
+        ? "Je suis le parent (ou responsable légal) et j'accepte que mon enfant reçoive le planning à cette adresse."
+        : "J'accepte de recevoir le planning par e‑mail.";
     };
     f.querySelectorAll('input[name="age"]').forEach((r) => r.addEventListener('change', maj));
     f.addEventListener('submit', async (e) => {
