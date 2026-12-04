@@ -79,6 +79,16 @@ En 1958, Matthew Meselson et Franklin Stahl cultivent des bactéries pendant plu
 
 **Ce que montre ce document** : après une division, chaque molécule contient un brin ancien (lourd) et un brin neuf (léger). La réplication est **semi-conservative** : chaque brin sert de modèle pour fabriquer son complémentaire.
 
+## Dans la vraie vie : pourquoi une chimiothérapie fait tomber les cheveux
+
+Une cellule cancéreuse est une cellule qui se divise **sans contrôle** : le cycle cellulaire s'emballe, et les mitoses s'enchaînent. Beaucoup de traitements de chimiothérapie visent donc la division elle-même. Certains empêchent la réplication de l'ADN ; d'autres bloquent la mitose, par exemple en empêchant les chromosomes de se séparer correctement.
+
+1. **La cible** : ces médicaments touchent les cellules qui se divisent **souvent**. Les cellules cancéreuses en font partie.
+2. **Le problème** : elles ne sont pas les seules. Les cellules à la racine des cheveux, celles qui tapissent l'intestin, et celles de la moelle osseuse qui fabriquent les globules se divisent elles aussi très souvent.
+3. **Les effets** : chute des cheveux, troubles digestifs, fatigue et baisse des défenses immunitaires. Ce sont précisément les tissus où les mitoses sont nombreuses.
+
+Les cheveux repoussent après le traitement, car les cellules souches de ces tissus reprennent leurs divisions normales. Connaître le cycle cellulaire permet de comprendre à la fois comment le traitement agit et pourquoi il a ces effets.
+
 ## Retour au problème
 
 <mark>Chaque brin de l'ADN sert de modèle</mark> : la cellule obtient deux molécules identiques à l'original, une par cellule fille. Des enzymes relisent et corrigent la copie, puis la mitose répartit exactement un exemplaire de chaque chromosome dans chacune des deux cellules.

@@ -84,6 +84,14 @@ avec l'éclairement énergétique $E$ en $\mathrm{W \cdot m^{-2}}$ et la surface
 
 Le rendement des panneaux courants est de l'ordre de 15 à 22 %. Une cellule a une **caractéristique** $I = f(U)$ ; le point où le produit $U \times I$ est maximal est le **point de puissance maximale**.
 
+## Dans la vraie vie : pourquoi on attrape des coups de soleil aux UV, pas devant un radiateur
+
+Devant un radiateur ou un feu de cheminée, ta peau reçoit beaucoup d'énergie, sous forme d'infrarouge, pendant des heures. Elle chauffe, mais elle ne bronze pas et ne brûle pas comme au soleil. Au contraire, quelques dizaines de minutes d'ultraviolets suffisent à provoquer un coup de soleil. Le modèle du photon explique ce paradoxe.
+
+1. **L'énergie d'un photon** : $E = \dfrac{hc}{\lambda}$. Pour un ultraviolet de 300 nm, $E \approx 4{,}1$ eV. Pour une lumière rouge de 650 nm, $E \approx 1{,}9$ eV. Pour un infrarouge de 1 000 nm, $E \approx 1{,}2$ eV.
+2. **Le seuil** : pour abîmer une molécule de l'ADN, il faut une énergie de l'ordre de plusieurs électronvolts **apportée d'un coup**, par un seul photon. Comme pour la plaque de zinc, ce n'est pas la quantité totale de lumière qui compte, mais l'énergie de **chaque** photon.
+3. **La conclusion** : des milliards de photons infrarouges ne font que chauffer la peau. Un seul photon ultraviolet peut casser une liaison dans l'ADN. C'est pour cela que les crèmes solaires filtrent les UV, et que les UV restent dangereux par temps frais ou nuageux, quand on ne sent pas la chaleur.
+
 ## Exemple guidé
 
 On éclaire la plaque de zinc ($W = 4{,}3\ \mathrm{eV}$) avec un ultraviolet de 250 nm, puis avec une lumière rouge de 650 nm. Que se passe-t-il ?
