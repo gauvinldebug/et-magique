@@ -1,0 +1,22 @@
+cartes:
+  - recto: "Quand une variable $X$ suit-elle une loi binomiale $\\mathcal{B}(n\\,;p)$ ?"
+    verso: "On répète $n$ fois, de façon **identique et indépendante**, une épreuve à deux issues, avec une probabilité de succès $p$, et $X$ compte le nombre de succès."
+    type: Définition
+  - recto: "$P(X = k)$ pour $X \\sim \\mathcal{B}(n\\,;p)$"
+    verso: "$P(X = k) = \\binom{n}{k}\\,p^k(1 - p)^{n - k}$"
+    type: Formule
+  - recto: "Espérance et variance d'une loi $\\mathcal{B}(n\\,;p)$"
+    verso: "$E(X) = np$ et $V(X) = np(1 - p)$, donc $\\sigma(X) = \\sqrt{np(1 - p)}$."
+    type: Formule
+  - recto: "Comment calculer $P(X \\ge 1)$ rapidement ?"
+    verso: "Par l'événement contraire : $P(X \\ge 1) = 1 - P(X = 0) = 1 - (1 - p)^n$."
+    type: Méthode
+  - recto: "$P(X \\ge k)$ avec la calculatrice"
+    verso: "$P(X \\ge k) = 1 - P(X \\le k - 1)$, et **pas** $1 - P(X \\le k)$."
+    type: Piège
+  - recto: "Trouver le plus petit $n$ tel que $1 - (1 - p)^n \\ge s$"
+    verso: "$(1 - p)^n \\le 1 - s \\iff n \\ge \\dfrac{\\ln(1 - s)}{\\ln(1 - p)}$ : on change le sens car $\\ln(1 - p) < 0$."
+    type: Méthode
+  - recto: "Un tirage **sans remise** donne-t-il une loi binomiale ?"
+    verso: "Non : les épreuves ne sont plus indépendantes. On l'assimile à une binomiale seulement si la population est très grande devant l'échantillon."
+    type: Piège
