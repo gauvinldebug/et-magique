@@ -83,6 +83,16 @@ Une espèce est donc une population d'individus qui peuvent se reproduire entre 
 
 **Ce qu'il faut comprendre** : dans l'Angleterre industrielle du XIXe siècle, la suie noircit les troncs. Les papillons clairs deviennent visibles et sont davantage mangés par les oiseaux : la fréquence de l'allèle sombre augmente, jusqu'à dépasser 90 % près de Manchester. Quand l'air redevient propre, au XXe siècle, la tendance s'inverse. C'est un exemple de **sélection naturelle** observée en quelques dizaines d'années : le milieu ne crée pas l'allèle, il trie ceux qui existent déjà.
 
+## Dans la vraie vie : la mucoviscidose et les porteurs sains
+
+La mucoviscidose est une maladie génétique due à un allèle **récessif** : il faut en avoir deux copies pour être malade. En France, elle touche environ un nouveau-né sur 4 500. Combien de personnes portent l'allèle sans le savoir ? Le modèle de Hardy-Weinberg permet de l'estimer.
+
+1. **La fréquence des malades** : les malades sont homozygotes récessifs, donc $q^2 = \dfrac{1}{4\,500}$.
+2. **La fréquence de l'allèle** : $q = \sqrt{\dfrac{1}{4\,500}} \approx 0{,}015$, puis $p = 1 - q \approx 0{,}985$.
+3. **Les porteurs sains** (hétérozygotes) : $2pq \approx 2 \times 0{,}985 \times 0{,}015 \approx 0{,}029$, soit environ **une personne sur 34**.
+
+Le résultat surprend : la maladie est rare, mais l'allèle ne l'est pas. Environ 3 % de la population le porte, sans aucun symptôme. Un allèle récessif « se cache » chez les hétérozygotes, et la sélection naturelle a beaucoup de mal à l'éliminer. C'est pourquoi on propose un dépistage aux couples dont la famille compte un malade : deux porteurs sains ont, à chaque grossesse, un risque sur quatre d'avoir un enfant atteint.
+
 ## Exemple guidé
 
 Dans une population de 1 000 individus, on compte 360 $AA$, 480 $Aa$ et 160 $aa$. La population est-elle à l'équilibre de Hardy-Weinberg ?

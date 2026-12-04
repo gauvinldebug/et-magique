@@ -95,6 +95,16 @@ Exemple : $\sqrt{50} = \sqrt{25 \times 2} = 5\sqrt{2}$.
 
 **Ce qu'il faut comprendre** : c'est une valeur approchée de $\sqrt{2}$, la longueur de la diagonale d'un carré de côté 1, juste à un millionième près. Les Babyloniens savaient donc calculer des racines carrées avec une grande précision. Mais une valeur approchée n'est pas la valeur exacte : $\sqrt{2}$ est un nombre **irrationnel**, son écriture décimale ne s'arrête jamais et ne se répète jamais. Il faudra attendre les Grecs pour qu'on le démontre.
 
+## Dans la vraie vie : pourquoi une feuille A4 mesure 21 × 29,7 cm
+
+Plie une feuille A4 en deux : tu obtiens une feuille A5, qui a **exactement la même forme**, en plus petit. Replie-la : du A6, toujours la même forme. Ce n'est pas un hasard, et c'est un nombre irrationnel qui le permet.
+
+1. **La condition** : on appelle $L$ la longueur et $\ell$ la largeur. Le rapport des côtés est $r = \frac{L}{\ell}$. Après pliage, la nouvelle feuille a pour longueur $\ell$ et pour largeur $\frac{L}{2}$, donc pour rapport $\dfrac{\ell}{L/2} = \dfrac{2}{r}$.
+2. **Garder la même forme** : il faut $\dfrac{2}{r} = r$, soit $r^2 = 2$, donc $r = \sqrt{2} \approx 1{,}414$.
+3. **Vérification** : $\dfrac{29{,}7}{21} \approx 1{,}414$. Le format A4 est construit sur $\sqrt{2}$.
+
+Comme $\sqrt{2}$ n'est pas un décimal, aucune feuille réelle n'a exactement ce rapport : les dimensions sont arrondies au millimètre. Le format A0 mesure 841 mm sur 1 189 mm, ce qui fait une aire d'environ 1 m². Grâce à $\sqrt{2}$, une imprimante peut agrandir un A4 en A3 sans rien couper ni laisser de bande blanche : elle multiplie les longueurs par $\sqrt{2} \approx 1{,}41$, ce qui double l'aire.
+
 ## Exemple guidé
 
 Écris avec des intervalles l'ensemble des réels $x$ tels que $|x - 3| \leq 2$, puis son intersection avec $]4\,;8]$.
