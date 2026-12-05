@@ -110,6 +110,23 @@ Il faut donc <mark>au moins 6 lancers</mark>. Attention : $\ln 0{,}3 < 0$, le se
 
 **Ce qu'il faut comprendre** : chaque rebond est une épreuve de Bernoulli de paramètre $\frac{1}{2}$. Le compartiment où arrive une bille dépend du nombre de fois où elle est partie à droite : c'est une variable aléatoire qui suit une **loi binomiale** $\mathcal{B}(n\,;\,\frac{1}{2})$, où $n$ est le nombre de rangées de clous. Il est rare d'aller toujours du même côté, et fréquent d'équilibrer gauche et droite : d'où la forme en cloche.
 
+## Dans la vraie vie : pourquoi les compagnies aériennes vendent trop de billets
+
+Sur un vol, une partie des passagers ne se présente jamais à l'embarquement. Pour ne pas voler avec des sièges vides, les compagnies vendent plus de billets que de places : c'est la **surréservation**, et la loi binomiale permet de mesurer le risque.
+
+Un avion a 100 places. On suppose que chaque passager se présente avec une probabilité de 0,95, indépendamment des autres. La compagnie vend $n$ billets, et $X$ compte les passagers présents : $X$ suit la loi $\mathcal{B}(n\,;0{,}95)$. Le problème arrive quand $X > 100$.
+
+| Billets vendus $n$ | Passagers présents en moyenne $E(X)$ | $P(X > 100)$ |
+|---|---|---|
+| 101 | 95,95 | environ 0,006 |
+| 102 | 96,9 | environ 0,034 |
+| 103 | 97,85 | environ 0,107 |
+| 104 | 98,8 | environ 0,231 |
+
+Si la compagnie accepte au plus 5 % de risque de laisser quelqu'un à terre, elle peut vendre <mark>102 billets</mark>, pas un de plus : à 103, le risque dépasse 10 %. C'est exactement la démarche de « Chercher un seuil », faite à la calculatrice. Remarque que l'espérance seule (98,8 passagers pour 104 billets, sous les 100 places) ne suffisait pas à voir le danger.
+
+Le modèle a ses limites : une famille qui voyage ensemble ne se présente pas de façon indépendante. Les vraies compagnies affinent leurs calculs avec leurs données, mais l'idée est la même.
+
 ## Exemple guidé
 
 Un QCM a 10 questions, chacune avec 4 réponses dont une seule juste. Un élève répond au hasard. $X$ est le nombre de bonnes réponses.
