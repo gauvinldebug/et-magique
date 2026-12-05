@@ -89,6 +89,26 @@ Exemple : $\cos \corange{x} = \frac{1}{2}$ sur $]-\pi\,;\pi]$. Comme $\frac{1}{2
 
 Le **cercle trigonométrique** est le meilleur outil pour ne rien oublier : place la valeur sur l'axe, trace la droite, et lis les deux points d'intersection.
 
+## Dans la vraie vie : à quelle heure le bateau peut sortir du port
+
+La marée monte et descend à peu près toutes les 12 h 25. Dans un port, on modélise la hauteur d'eau (en mètres), $t$ heures après la pleine mer, par :
+
+$$
+h(t) = 4 + 3\cos\left(\frac{\pi t}{6{,}2}\right)
+$$
+
+La période vaut $\frac{2\pi}{\pi / 6{,}2} = 12{,}4$ heures. À la pleine mer ($t = 0$), $h = 7$ m ; à la basse mer ($t = 6{,}2$), $h = 1$ m.
+
+Un voilier a besoin d'au moins 2,5 m d'eau pour sortir. Quand est-il bloqué ?
+
+1. **L'inéquation** : $h(t) \ge 2{,}5 \iff \cos\left(\frac{\pi t}{6{,}2}\right) \ge -\frac{1}{2}$.
+2. **Le cercle trigonométrique** : sur un tour, $[0\,;2\pi]$, $\cos X \ge -\frac{1}{2}$ pour $X \le \frac{2\pi}{3}$ ou $X \ge \frac{4\pi}{3}$.
+3. **Le retour au temps** : $\frac{\pi t}{6{,}2} = \frac{2\pi}{3}$ donne $t = \frac{2 \times 6{,}2}{3} \approx 4{,}13$ h, soit 4 h 08. Et $\frac{\pi t}{6{,}2} = \frac{4\pi}{3}$ donne $t \approx 8{,}27$ h, soit 8 h 16.
+
+Si la pleine mer est à 7 h 00, le voilier reste à quai <mark>de 11 h 08 à 15 h 16</mark>. Le lendemain, tout est décalé d'environ 50 minutes, parce que deux marées durent un peu plus de 24 heures.
+
+Les vraies marées ne sont pas un cosinus parfait, mais elles en sont assez proches pour que les marins utilisent une règle tirée de ce modèle : la « règle des douzièmes », qui dit comment l'eau monte heure par heure.
+
 ## Exemple guidé
 
 Étudie $f(\corange{x}) = \cos(2\corange{x})$ sur $[0\,;\pi]$, puis résous $f(\corange{x}) = \frac{1}{2}$ sur cet intervalle.

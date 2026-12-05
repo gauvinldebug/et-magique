@@ -114,6 +114,23 @@ La relation de Pascal permet de construire le **triangle de Pascal**, ligne apr�
 
 **Ce qu'il faut comprendre** : c'est le triangle que l'on appelle en France **triangle de Pascal**, d'après le traité que Blaise Pascal lui consacre en 1654. Mais il était connu bien avant, en Chine, en Inde et dans le monde arabe. Le nombre placé à la ligne $n$ et à la colonne $k$ est le coefficient binomial $\binom{n}{k}$ : le nombre de façons de choisir $k$ objets parmi $n$. La règle de construction du triangle est la **relation de Pascal**.
 
+## Dans la vraie vie : pourquoi un long mot de passe vaut mieux qu'un compliqué
+
+Un pirate qui a récupéré une base de mots de passe chiffrés peut en essayer des milliards par seconde. Pour un mot de passe tiré **au hasard**, la seule protection est le nombre de possibilités. Et ce nombre, c'est un $k$-uplet : $n^k$, avec $n$ caractères possibles et $k$ caractères de long.
+
+On prend un ordre de grandeur de $10^{10}$ essais par seconde.
+
+| Mot de passe | Possibilités | Temps pour tout essayer |
+|---|---|---|
+| 8 minuscules | $26^8 \approx 2{,}1 \times 10^{11}$ | environ 21 secondes |
+| 8 caractères variés (majuscules, chiffres, symboles : 94 au choix) | $94^8 \approx 6{,}1 \times 10^{15}$ | environ 7 jours |
+| 12 minuscules | $26^{12} \approx 9{,}5 \times 10^{16}$ | environ 110 jours |
+| 16 minuscules | $26^{16} \approx 4{,}4 \times 10^{22}$ | plus de 100 000 ans |
+
+La leçon se lit dans la formule $n^k$ : la variété des caractères est dans la **base**, la longueur est dans l'**exposant**. Ajouter des caractères fait bien plus que compliquer ceux qu'on a déjà. Attention, tout cela suppose un tirage au hasard : un mot du dictionnaire ou une date de naissance tombe en une fraction de seconde, quelle que soit sa longueur.
+
+Le même calcul explique le code PIN de ta carte SIM : $10^4 = 10\,000$ codes possibles, c'est très peu. Ce qui le protège, c'est le blocage au bout de 3 erreurs : un voleur qui tente au hasard n'a que $\frac{3}{10\,000}$ de chances de tomber juste.
+
 ## Exemple guidé
 
 Une classe compte 30 élèves, 12 filles et 18 garçons. Combien de façons d'élire un délégué et un suppléant ? De former un groupe de 3 ? Un groupe de 3 avec au moins une fille ?
