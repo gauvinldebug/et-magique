@@ -97,6 +97,19 @@ Exemple : le plan passant par $A(1\,;0\,;2)$ et de vecteur normal $\vec{n}(2\,;-
 
 Le **projeté orthogonal** d'un point $M$ sur un plan $\mathcal{P}$ est le point $H$ de $\mathcal{P}$ tel que $\overrightarrow{MH}$ est colinéaire au vecteur normal. C'est l'endroit où tombe le drone s'il descend à la verticale du mât. La distance de $M$ au plan, c'est $MH$ : c'est la plus courte distance entre $M$ et un point du plan.
 
+## Dans la vraie vie : comment un jeu vidéo sait ce que tu vois
+
+Dans un jeu en 3D, l'écran est fait de pixels. Pour chacun, l'ordinateur lance un **rayon** depuis l'œil du joueur et cherche le premier objet qu'il touche : c'est ce qu'il dessine à cet endroit. Chaque rayon est une droite donnée par une représentation paramétrique, chaque mur ou sol est un plan. Ce chapitre est exactement le calcul que fait la carte graphique, des millions de fois par seconde.
+
+L'œil est en $E(0\,;0\,;3)$, le rayon part dans la direction $\vec{u}\begin{pmatrix} 2 \\ 1 \\ -1 \end{pmatrix}$. Il y a un mur d'équation $x = 4$ et le sol d'équation $z = 0$.
+
+1. **Le rayon** : $M(t) = (2t\,;\ t\,;\ 3 - t)$, avec $t \ge 0$ (on ne regarde que devant soi).
+2. **Le mur** : $2t = 4$ donne $t = 2$, au point $(4\,;2\,;1)$.
+3. **Le sol** : $3 - t = 0$ donne $t = 3$, au point $(6\,;3\,;0)$.
+4. **Le premier touché** : le plus petit $t$ gagne. Le rayon atteint le mur ($t = 2$) avant le sol ($t = 3$) : ce pixel montre le mur, à 1 mètre du sol.
+
+Le produit scalaire sert ensuite à l'éclairage : plus le rayon de lumière arrive perpendiculairement à une surface, donc plus il est proche de son vecteur normal, plus elle paraît éclairée. Les ombres se calculent de la même façon : un point est à l'ombre si le rayon qui va de lui vers la lampe touche un objet en chemin.
+
 ## Exemple guidé
 
 On donne $A(1\,;0\,;2)$, $B(3\,;1\,;0)$ et le plan $\mathcal{P}$ d'équation $x + y + z - 6 = 0$. Trouve le point où la droite $(AB)$ traverse $\mathcal{P}$.

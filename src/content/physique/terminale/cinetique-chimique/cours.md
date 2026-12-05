@@ -95,6 +95,16 @@ L'équation de réaction donne le bilan. En réalité, la transformation passe s
 
 Pour décrire un acte élémentaire, on utilise des **flèches courbes** : chacune va d'un **doublet d'électrons** (doublet non liant ou liaison) d'un site **donneur** (riche en électrons) vers un site **accepteur** (pauvre en électrons). Elle représente la formation ou la rupture d'une liaison.
 
+## Dans la vraie vie : le réfrigérateur et l'autocuiseur
+
+Un aliment qui se gâte, c'est une suite de transformations chimiques, menées en partie par des bactéries et leurs enzymes. Le réfrigérateur ne les arrête pas : il les **ralentit**, en jouant sur le facteur cinétique le plus simple, la température.
+
+1. **L'ordre de grandeur** : pour beaucoup de transformations, la vitesse est à peu près **doublée** quand la température augmente de 10 °C (c'est une règle approchée, pas une loi exacte).
+2. **Au réfrigérateur** : entre 24 °C dans la cuisine et 4 °C dans le frigo, il y a 20 °C d'écart, donc une vitesse divisée par environ $2 \times 2 = 4$. Un aliment qui tient deux jours sur la table en tient environ huit au frais. Au congélateur, à $-18$ °C, les transformations deviennent si lentes que la conservation se compte en mois.
+3. **Dans l'autocuiseur** : c'est l'inverse. Sous pression, l'eau bout à environ 120 °C au lieu de 100 °C. Les transformations de la cuisson vont environ $2 \times 2 = 4$ fois plus vite, et le plat cuit en bien moins de temps.
+
+La catalyse se voit aussi dans la vie courante : le pot catalytique d'une voiture transforme les gaz polluants en gaz moins nocifs grâce à des métaux comme le platine, qui ne sont pas consommés. Et les enzymes de ta salive, des catalyseurs biologiques, découpent l'amidon du pain en quelques secondes au lieu de plusieurs semaines.
+
 ## Exemple guidé
 
 Un réactif disparaît selon une loi d'ordre 1, avec $[\mathrm{R}]_0 = 0{,}080\ \mathrm{mol/L}$ et un temps de demi-réaction de 20 min. Combien en reste-t-il au bout d'une heure ? Que vaut $k$ ?

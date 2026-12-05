@@ -83,6 +83,18 @@ Exemple : $3 - 2\corange{x} \ge 7 \iff -2\corange{x} \ge 4 \iff \corange{x} \le 
 
 Pour une inéquation produit, comme $(\corange{x} - 1)(\corange{x} + 3) > 0$, on fait un **tableau de signes** : une ligne par facteur, et la règle des signes.
 
+## Dans la vraie vie : les identités remarquables pour calculer de tête
+
+Les identités remarquables ne servent pas qu'aux exercices : ce sont des raccourcis de calcul mental, utilisés bien avant les calculatrices.
+
+- **$31 \times 29$** : c'est $(30 + 1)(30 - 1) = 30^2 - 1^2 = 900 - 1 = 899$.
+- **$52^2$** : c'est $(50 + 2)^2 = 2\,500 + 2 \times 50 \times 2 + 4 = 2\,704$.
+- **$98^2$** : c'est $(100 - 2)^2 = 10\,000 - 400 + 4 = 9\,604$.
+
+Le principe est toujours le même : on écrit le nombre difficile comme un nombre rond plus ou moins un petit écart, et la formule fait le reste.
+
+Le calcul littéral sert aussi à **prouver** une astuce au lieu de la croire sur parole. Pour mettre au carré un nombre qui finit par 5, on dit souvent : « multiplie le nombre de dizaines par le suivant, et colle 25 au bout » ($35^2$ : $3 \times 4 = 12$, donc $1\,225$). Pourquoi ça marche ? Un tel nombre s'écrit $10n + 5$, et $(10n + 5)^2 = 100n^2 + 100n + 25 = 100\,n(n + 1) + 25$. Le calcul littéral transforme un « truc » en résultat démontré, valable pour tous les nombres.
+
 ## Exemple guidé
 
 Résoudre $(\corange{x} + 1)(\corange{x} - 2) = 2(\corange{x} + 1)$.
