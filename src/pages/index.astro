@@ -1,5 +1,6 @@
 ---
-// astrolabcours.fr : l'accueil. Le grand titre animé, la nouvelle vidéo, l'histoire qui défile (un chapitre
+// astrolabcours.fr : l'accueil. Le grand titre animé (toujours en premier), « Reprendre » pour qui revient,
+// la nouvelle vidéo, l'histoire qui défile (un chapitre
 // en quatre temps), puis « Tu es en » et les affiches des matières de cette classe, et la chaîne.
 // Toutes les matières, rangées par dossiers, sont sur /matieres/.
 import Base from '../layouts/Base.astro';
@@ -36,7 +37,6 @@ const abonnement = principale.youtube ? `${principale.youtube}?sub_confirmation=
 const qr = abonnement ? await QRCode.toString(abonnement, { type: 'svg', margin: 1, errorCorrectionLevel: 'M', color: { dark: '#000000', light: '#FFFFFF' } }) : '';
 ---
 <Base titre={`${SITE.nom} : les cours de la 6e à la terminale, enfin clairs`} description={`${SITE.nom} : vidéos, cours, exercices corrigés et QCM gratuits, de la 6e à la terminale et pour le bac. Sans compte, sans publicité.`} actif="accueil">
-  <Reprendre haut />
   <header class="ah ah-accueil" data-scroll>
     <svg class="ah-formes" viewBox="0 0 800 760" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
       <circle class="f-rond" cx="540" cy="250" r="330" fill="#F2E94E" />
@@ -56,6 +56,8 @@ const qr = abonnement ? await QRCode.toString(abonnement, { type: 'svg', margin:
       </div>
     </div>
   </header>
+
+  <Reprendre accueil />
 
   <BacBlancAccueil />
 

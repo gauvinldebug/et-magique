@@ -1,10 +1,11 @@
 ---
 // « Reprendre où j'en étais » : le dernier chapitre ouvert sur cet appareil, et la série de jours.
 // Rien ne s'affiche pour un nouveau visiteur. Données : src/scripts/progression.ts (localStorage).
-interface Props { matiere?: string; haut?: boolean }
-const { matiere, haut = false } = Astro.props;
+// accueil : sous le grand titre, une seule carte (sans les raccourcis des autres chapitres).
+interface Props { matiere?: string; accueil?: boolean }
+const { matiere, accueil = false } = Astro.props;
 ---
-<div class:list={['wrap rp-wrap', { 'rp-haut': haut }]} data-reprendre={matiere ?? ''} hidden>
+<div class:list={['wrap rp-wrap', { 'rp-accueil': accueil }]} data-reprendre={matiere ?? ''} hidden>
   <div class="rp">
     <a class="rp-main" href="#" data-rp-lien>
       <span class="rp-icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg></span>
@@ -15,11 +16,14 @@ const { matiere, haut = false } = Astro.props;
       <span class="rp-fl" aria-hidden="true">→</span>
     </a>
     <p class="rp-serie" data-rp-serie hidden></p>
+    {accueil && <a class="rp-tout rp-tout-in" href="/progression/">Ma progression</a>}
   </div>
-  <div class="rp-bas">
-    <ul class="rp-autres" data-rp-autres hidden></ul>
-    <a class="rp-tout" href="/progression/">Ma progression</a>
-  </div>
+  {!accueil && (
+    <div class="rp-bas">
+      <ul class="rp-autres" data-rp-autres hidden></ul>
+      <a class="rp-tout" href="/progression/">Ma progression</a>
+    </div>
+  )}
 </div>
 
 <script>
@@ -45,7 +49,8 @@ const { matiere, haut = false } = Astro.props;
         const b = document.createElement('b'); b.textContent = String(s.jours);
         ps.append(b, document.createTextNode(s.aujourdhui ? " jours d'affilée" : " jours d'affilée, continue aujourd'hui"));
       }
-      const ul = racine.querySelector<HTMLElement>('[data-rp-autres]')!;
+      const ul = racine.querySelector<HTMLElement>('[data-rp-autres]');
+      if (!ul) return;
       ul.replaceChildren();
       for (const x of vis.slice(1, 3)) {
         const li = document.createElement('li');
