@@ -14,7 +14,7 @@ export interface Magasin {
   get(cle: string, o: { type: 'text' }): Promise<string | null>;
   get(cle: string, o: { type: 'json' }): Promise<any>;
   set(cle: string, valeur: string): Promise<unknown>;
-  setJSON(cle: string, valeur: unknown): Promise<unknown>;
+  setJSON(cle: string, valeur: unknown, o?: { expirationTtl?: number }): Promise<unknown>;
   delete(cle: string): Promise<unknown>;
   list(o?: { prefix?: string }): Promise<{ blobs: { key: string }[] }>;
 }
@@ -22,7 +22,7 @@ export interface Magasin {
 /** Espace KV de Cloudflare (renseigné à chaque requête par cloudflare/adaptateur.ts). */
 export interface EspaceKV {
   get(cle: string, type?: 'text' | 'json'): Promise<any>;
-  put(cle: string, valeur: string): Promise<void>;
+  put(cle: string, valeur: string, o?: { expirationTtl?: number }): Promise<void>;
   delete(cle: string): Promise<void>;
   list(o: { prefix?: string; cursor?: string }): Promise<{ keys: { name: string }[]; list_complete: boolean; cursor?: string }>;
 }
@@ -35,7 +35,7 @@ function magasinKV(espace: EspaceKV, nom: NomStore): Magasin {
   return {
     get: (cle: string, o?: { type: 'text' | 'json' }) => espace.get(p + cle, o?.type === 'json' ? 'json' : 'text'),
     set: (cle, valeur) => espace.put(p + cle, valeur),
-    setJSON: (cle, valeur) => espace.put(p + cle, JSON.stringify(valeur)),
+    setJSON: (cle, valeur, o) => espace.put(p + cle, JSON.stringify(valeur), o),
     delete: (cle) => espace.delete(p + cle),
     async list(o) {
       const blobs: { key: string }[] = [];

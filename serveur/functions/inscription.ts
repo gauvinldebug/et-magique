@@ -24,9 +24,14 @@ export default async (req: Request, ctx: Context) => {
   const prenom = nettoyer(b.prenom, 40);
 
   const cle = createHash('sha256').update(email).digest('hex').slice(0, 32);
-  await store('inscriptions').setJSON(cle, {
+  const s = store('inscriptions');
+  // Déjà inscrit et confirmé : on ne touche à rien (personne ne peut remettre l'inscription d'un autre « à confirmer »).
+  const existant = (await s.get(cle, { type: 'json' })) as Record<string, string> | null;
+  if (existant?.statut === 'confirme') return json({ ok: true });
+  // Sans clic sur le lien de confirmation, l'adresse est effacée toute seule au bout de 30 jours (RGPD).
+  await s.setJSON(cle, {
     email, prenom, niveau, age, date: new Date().toISOString(), statut: 'a-confirmer',
-  });
+  }, { expirationTtl: 30 * 86_400 });
 
   // E-mail de confirmation (double opt-in) : l'inscription ne compte qu'après le clic.
   const envoye = await envoyerConfirmation(req, { cle, email, prenom, moins15: age === 'moins15' });

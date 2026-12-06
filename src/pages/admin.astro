@@ -233,7 +233,7 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
     box.innerHTML = liste.length ? liste.map((d) => `
       <div class="irow" data-id="${d.id}">
         <span class="ty2 ${d.type}">${esc(d.type)}</span>
-        <div><p>${esc(d.message)}</p><div class="meta">n° ${d.id} · ${esc(d.niveau)} · ${new Date(d.date).toLocaleString('fr-FR')}${d.votes > 1 ? ` · ${d.votes} élèves` : ''}${d.page ? ` · <a href="${esc(d.page)}">${esc(d.page)}</a>` : ''}${d.email ? ` · <a href="mailto:${esc(d.email)}">${esc(d.email)}</a>` : ''}</div></div>
+        <div><p>${esc(d.message)}</p><div class="meta">n° ${d.id} · ${esc(d.niveau)} · ${new Date(d.date).toLocaleString('fr-FR')}${d.votes > 1 ? ` · ${d.votes} élèves` : ''}${d.page ? ` · ${/^\/(?!\/)/.test(d.page) ? `<a href="${esc(d.page)}">${esc(d.page)}</a>` : esc(d.page)}` : ''}${d.email ? ` · <a href="mailto:${esc(d.email)}">${esc(d.email)}</a>` : ''}</div></div>
         <select aria-label="Statut" data-statut>${STATUTS.map(([v, t]) => `<option value="${v}" ${v === d.statut ? 'selected' : ''}>${t}</option>`).join('')}</select>
         ${d.type === 'chapitre' ? `<div class="ctrl"><input data-titre placeholder="Titre public, ex. « Limites de suites (Tle) »" value="${esc(d.titrePublic ?? '')}" maxlength="80"><input data-note placeholder="Note publique, ex. « en décembre »" value="${esc(d.notePublique ?? '')}" maxlength="60"><button type="button" class="btn" data-save>Enregistrer</button></div>` : ''}
       </div>`).join('') : '<p class="fnote">Rien ici.</p>';
