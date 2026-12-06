@@ -69,6 +69,31 @@ Dans les années 1960, on fournit pendant quelques minutes à des cellules un pr
 
 **Ce que montre ce document** : l'ARN est fabriqué dans le noyau, au contact de l'ADN, puis il en sort et passe dans le cytoplasme. C'est l'**ARN messager**, la copie de travail d'un gène.
 
+## Exemple guidé : de l'ADN à la protéine
+
+Voici le début d'un gène. Le brin transcrit est celui qui sert de modèle à l'ARN polymérase.
+
+| Brin | Séquence |
+|---|---|
+| brin non transcrit | ATG GCT TGG AAA TAG |
+| brin transcrit | TAC CGA ACC TTT ATC |
+
+1. **Transcription** : l'ARNm est complémentaire du brin transcrit. En face de T on place A, en face de A on place **U**, en face de C on place G, en face de G on place C. On obtient : **AUG GCU UGG AAA UAG**. Remarque : c'est la même séquence que le brin non transcrit, avec U à la place de T. C'est une bonne façon de vérifier.
+2. **Découpage en codons** : on part du codon initiateur AUG et on lit trois par trois, sans sauter ni chevaucher de lettre.
+3. **Traduction** avec le tableau du code génétique : AUG donne la méthionine, GCU l'alanine, UGG le tryptophane, AAA la lysine, et UAG est un codon stop : la lecture s'arrête.
+4. **Résultat** : un enchaînement de quatre acides aminés, Met-Ala-Trp-Lys.
+
+## Quand la séquence change : les mutations
+
+Une **mutation** modifie un ou plusieurs nucléotides de l'ADN. Ses effets sur la protéine dépendent de l'endroit et de la nature du changement. Reprenons l'exemple, avec les codons de l'ARNm :
+
+- **Mutation silencieuse** : GCU devient GCC. GCC code aussi l'alanine : la protéine ne change pas. C'est la redondance du code génétique.
+- **Mutation faux-sens** : un acide aminé est remplacé par un autre. C'est ce qui se passe dans la **drépanocytose** : dans le gène de la bêta-globine, le codon GAG (acide glutamique) devient GUG (valine). Un seul acide aminé change sur près de 150, et pourtant l'hémoglobine forme des fibres qui déforment les globules rouges en faucille.
+- **Mutation non-sens** : UGG devient UGA, un codon stop. La protéine est raccourcie et souvent inactive.
+- **Décalage du cadre de lecture** : si un nucléotide est ajouté ou supprimé, tous les codons suivants sont lus de travers. La suite de la protéine est entièrement modifiée.
+
+<mark>Une seule lettre changée dans l'ADN peut suffire à changer le phénotype</mark>, à l'échelle moléculaire (la protéine), cellulaire (le globule rouge) et macroscopique (l'anémie).
+
 ## Retour au problème
 
 L'ADN reste dans le noyau comme un livre qu'on ne prête pas. <mark>La cellule en recopie un passage, l'ARN messager</mark>, qui sort dans le cytoplasme ; les ribosomes le lisent et assemblent la protéine. Une cellule de l'œil et une cellule du muscle ont le même ADN, mais ne transcrivent pas les mêmes gènes.

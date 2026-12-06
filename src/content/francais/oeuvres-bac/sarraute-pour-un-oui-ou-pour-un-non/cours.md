@@ -50,6 +50,18 @@ Toute la pièce part d'une phrase minuscule. Un jour, H.2 a raconté un succès 
 
 **Ce que montre ce document** : Sarraute fait d'un détail de langage le sujet d'un drame. Les mots eux-mêmes sont aimables, c'est le **ton** qui blesse. C'est ce qu'elle appelle les **tropismes** : des mouvements intérieurs infimes, presque imperceptibles, qui se produisent sous la surface des conversations. Sur scène, ces mouvements deviennent visibles. Les deux amis essaient de s'expliquer, appellent des voisins comme témoins, mais chaque nouvelle phrase relance la dispute. Le titre le dit : on se brouille « pour un oui ou pour un non ».
 
+## Comment la pièce est écrite
+
+Pour analyser un extrait, il faut savoir repérer les outils de Sarraute. Ils sont peu nombreux, mais ils reviennent sans cesse.
+
+- **Les points de suspension** : la phrase s'interrompt, hésite, reprend. Ils montrent un personnage qui cherche ses mots, ou qui n'ose pas dire ce qu'il pense.
+- **La reprise des mots de l'autre** : un personnage répète un mot de son ami pour le retourner contre lui. La dispute avance ainsi, mot contre mot.
+- **Les répliques courtes** : les échanges vont vite, comme un match. Quand l'un se lance dans une longue tirade, c'est souvent qu'il se dévoile.
+- **Des didascalies rares** : presque rien n'est dit des gestes ou du décor. Tout passe par la parole. C'est logique pour une pièce écrite d'abord pour la radio, où l'on n'a que des voix.
+- **Des personnages sans nom** : H1 et H2 pourraient être n'importe qui. Le spectateur se reconnaît d'autant plus facilement dans ces deux amis.
+
+<mark>Chez Sarraute, l'action, c'est la parole elle-même</mark> : un mot prononcé ou refusé fait avancer le conflit autant qu'un coup de théâtre.
+
 ## Le parcours : Théâtre et dispute
 
 <div class="etape o">
@@ -66,6 +78,14 @@ Sujets possibles :
 - « Le théâtre de Sarraute est-il un théâtre sans action ? »
 
 Pistes : la cause est minuscule, mais elle révèle des failles profondes ; il n'y a pas d'action extérieure, mais la parole agit, elle blesse et transforme les personnages.
+
+Un plan possible pour le premier sujet :
+
+1. **Oui, la dispute paraît dérisoire** : la cause est infime (une intonation), les personnages eux-mêmes le savent, et l'appel à des voisins comme arbitres rend la situation comique.
+2. **Mais ce rien révèle des blessures réelles** : sous la phrase anodine se cachent la condescendance, la jalousie, le sentiment d'être jugé. Les tropismes rendent visible ce que la politesse cache.
+3. **Finalement, la dispute dit l'essentiel** : deux façons de vivre s'affrontent, et la question du langage devient une question de vérité. Ce qui semblait dérisoire touche à ce qui compte le plus dans une amitié.
+
+Pour enrichir la copie, compare avec d'autres disputes de théâtre : dans *Le Misanthrope* de Molière, Alceste et Philinte se querellent dès la première scène sur la sincérité et la politesse, une question très proche de celle de Sarraute ; dans *La Dispute* de Marivaux (1744), toute la pièce est une expérience pour trancher un débat.
 
 ## Pour l'oral
 
