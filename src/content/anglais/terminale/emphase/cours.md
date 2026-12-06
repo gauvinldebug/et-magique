@@ -65,11 +65,37 @@ Autres déclencheurs : *seldom, rarely* (rarement), *little* (peu), *no sooner�
 - **Le pronom réfléchi** d'insistance : *I did it myself. The president himself came.*
 - **La répétition** rhétorique, typique des discours : *"We shall fight on the beaches, we shall fight on the landing grounds…"* (Winston Churchill, discours du 4 juin 1940).
 
+## L'emphase à l'oral : l'accent tonique
+
+À l'oral, on peut insister sans changer un seul mot, simplement en **accentuant** le mot important. Le sens de la phrase change selon le mot accentué :
+
+- ***I*** *didn't say he stole the money.* (Ce n'est pas moi qui l'ai dit.)
+- *I didn't say* ***he*** *stole the money.* (J'ai dit que quelqu'un d'autre l'avait volé.)
+- *I didn't say he stole the* ***money***. (Il a volé autre chose.)
+
+À l'écrit, on rend cet accent avec l'italique ou, justement, avec une phrase clivée : *It wasn't me who said it.*
+
+## So ou such ?
+
+- **so** + adjectif ou adverbe : *The film was so long. She speaks so fast.*
+- **such** + (a / an) + nom, avec ou sans adjectif : *It was such a long film. They are such nice people.*
+
+Les deux introduisent souvent une conséquence avec **that** : *It was so cold that the lake froze. It was such a cold night that the lake froze.*
+
 ## Exemple guidé
 
 Dans un discours pour une association écologiste : *What we need is action, not words. Never before have so many species disappeared so quickly. It is our generation that will be judged. We do care about the planet, and we will prove it.*
 
 Quatre procédés en quatre phrases : *what* clivé, inversion après *never*, *it is … that*, *do* d'insistance.
+
+**À ton tour.** Réécris chaque phrase pour mettre en valeur l'élément en gras.
+
+1. *I need* **a holiday**. (avec *What*)
+2. **Marie** *found the solution.* (avec *It was … who*)
+3. *I have* **rarely** *heard such a beautiful voice.* (avec inversion)
+4. *I locked the door, I promise!* (avec l'auxiliaire d'insistance)
+
+Corrigé : 1. *What I need is a holiday.* 2. *It was Marie who found the solution.* 3. *Rarely have I heard such a beautiful voice.* 4. *I did lock the door, I promise!*
 
 ## Les pièges
 
