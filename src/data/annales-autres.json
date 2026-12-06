@@ -1361,7 +1361,7 @@
   ]
  },
  "nsi": {
-  "intro": "Les sujets de spécialité NSI du bac, session de métropole (jour 1 et jour 2).",
+  "intro": "Les sujets de spécialité NSI du bac (jour 1 et jour 2) : métropole depuis 2022, et les principaux centres à l'étranger depuis 2024.",
   "sources": [
    {
     "nom": "sujetdebac.fr",
@@ -1438,6 +1438,174 @@
     "titre": "Métropole, jour 2",
     "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-numerique-informatique-2026-metropole-2-sujet-officiel.pdf",
     "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Amérique du Nord, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-numerique-informatique-2026-amerique-nord-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Amérique du Nord, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-numerique-informatique-2026-amerique-nord-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Asie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-numerique-informatique-2026-asie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Asie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-numerique-informatique-2026-asie-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Centres étrangers, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-numerique-informatique-2026-centres-etranger-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Centres étrangers, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-numerique-informatique-2026-centres-etranger-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-numerique-informatique-2026-polynesie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2026,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2026/spe-numerique-informatique-2026-polynesie-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Amérique du Nord, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-numerique-informatique-2025-amerique-nord-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Amérique du Nord, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-numerique-informatique-2025-amerique-nord-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Asie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-numerique-informatique-2025-asie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Asie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-numerique-informatique-2025-asie-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Centres étrangers, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-numerique-informatique-2025-centres-etranger-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Centres étrangers, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-numerique-informatique-2025-centres-etranger-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-numerique-informatique-2025-polynesie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2025,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2025/spe-numerique-informatique-2025-polynesie-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Amérique du Nord, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-numerique-informatique-2024-amerique-nord-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Amérique du Nord, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-numerique-informatique-2024-amerique-nord-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Asie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-numerique-informatique-2024-asie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Asie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-numerique-informatique-2024-asie-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Centres étrangers, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-numerique-informatique-2024-centres-etranger-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Centres étrangers, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-numerique-informatique-2024-centres-etranger-2-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 1",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-numerique-informatique-2024-polynesie-1-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2024,
+    "examen": "Bac",
+    "titre": "Polynésie, jour 2",
+    "sujet": "https://www.sujetdebac.fr/annales-pdf/2024/spe-numerique-informatique-2024-polynesie-2-sujet-officiel.pdf",
+    "corrige": null
    }
   ]
  },
@@ -1486,6 +1654,157 @@
     "examen": "Évaluation commune",
     "titre": "Première, sujet officiel n° 2",
     "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/langues-vivantes-anglais/e3c-langues-vivantes-anglais-premiere-t3-specimen-2-sujet-officiel.pdf",
+    "corrige": null
+   }
+  ]
+ },
+ "histoire": {
+  "intro": "L'histoire-géographie du lycée est notée en contrôle continu. Ces sujets officiels de la banque nationale (2020-2021) gardent le format des évaluations en classe : une question problématisée, puis une analyse de documents. Le titre donne les deux thèmes du sujet.",
+  "sources": [
+   {
+    "nom": "sujetdebac.fr",
+    "page": "https://www.sujetdebac.fr/annales/sujets-e3c/histoire-geographie-general/"
+   }
+  ],
+  "sujets": [
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Première : espaces ruraux multifonctionnels ; la IIIe République s'enracine",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/histoire-geographie-general/e3c-histoire-geographie-general-premiere-02432-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Première : espaces ruraux multifonctionnels ; Saigon et la domination coloniale",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/histoire-geographie-general/e3c-histoire-geographie-general-premiere-02437-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Première : étalement urbain et espaces ruraux ; le « suicide de l'Europe »",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/histoire-geographie-general/e3c-histoire-geographie-general-premiere-02447-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Première : la Chine et la mondialisation ; l'industrialisation vue par l'école",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/histoire-geographie-general/e3c-histoire-geographie-general-premiere-02499-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Première : aménager les espaces ruraux français ; la société industrielle de Schneider",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/histoire-geographie-general/e3c-histoire-geographie-general-premiere-02531-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Première : l'agriculture dans les espaces ruraux français ; l'entrée en guerre en 1914",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/histoire-geographie-general/e3c-histoire-geographie-general-premiere-02543-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Première : espaces ruraux multifonctionnels ; le génocide des Arméniens",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/histoire-geographie-general/e3c-histoire-geographie-general-premiere-02444-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Première : espaces ruraux multifonctionnels ; les femmes dans la Grande Guerre",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/histoire-geographie-general/e3c-histoire-geographie-general-premiere-02445-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Première : espaces ruraux multifonctionnels ; le traité de Versailles",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/histoire-geographie-general/e3c-histoire-geographie-general-premiere-02446-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Terminale : les points de passage maritimes ; le Front populaire face à la crise",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/histoire-geographie-general/e3c-histoire-geographie-general-terminale-05509-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Terminale : les points de passage maritimes ; de Gaulle veut continuer la guerre",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/histoire-geographie-general/e3c-histoire-geographie-general-terminale-05512-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Terminale : les points de passage maritimes ; la Chine conteste l'ordre mondial",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/histoire-geographie-general/e3c-histoire-geographie-general-terminale-05514-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Terminale : les points de passage maritimes ; les droits des femmes depuis 1970",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/histoire-geographie-general/e3c-histoire-geographie-general-terminale-05520-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Terminale : l'inégale intégration à la mondialisation ; l'embrigadement totalitaire",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/histoire-geographie-general/e3c-histoire-geographie-general-terminale-05561-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Terminale : le rayonnement de la France ; la décolonisation et les nouveaux acteurs",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/histoire-geographie-general/e3c-histoire-geographie-general-terminale-05601-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Terminale : les politiques de cohésion de l'UE ; 1989, un tournant",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/histoire-geographie-general/e3c-histoire-geographie-general-terminale-05627-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Terminale : la crise de 1929 dans le monde ; les ressources du golfe de Guinée",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/histoire-geographie-general/e3c-histoire-geographie-general-terminale-05655-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Terminale : le régime de Vichy ; la France, puissance maritime",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/histoire-geographie-general/e3c-histoire-geographie-general-terminale-05692-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Terminale : l'Europe entre deux blocs (1945-1949) ; la coopération régionale en Afrique",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/histoire-geographie-general/e3c-histoire-geographie-general-terminale-05705-sujet-officiel.pdf",
+    "corrige": null
+   },
+   {
+    "annee": 2021,
+    "examen": "Évaluation commune",
+    "titre": "Terminale : la disparition de l'URSS ; le bassin du Maroni",
+    "sujet": "https://www.sujetdebac.fr/sujets-e3c-pdf/histoire-geographie-general/e3c-histoire-geographie-general-terminale-05770-sujet-officiel.pdf",
     "corrige": null
    }
   ]
