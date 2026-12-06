@@ -1,7 +1,7 @@
 ---
 // astrolabcours.fr : l'accueil. Le grand titre animé, toujours en premier. Ensuite, deux ordres :
 // - première visite : l'histoire qui défile, les matières, la nouvelle vidéo, le bac blanc ;
-// - habitué (html.habitue) : « Reprendre », les matières, la nouvelle vidéo, le bac blanc, puis l'histoire.
+// - habitué (html.habitue, deuxième visite) : « Reprendre », les matières, la nouvelle vidéo, le bac blanc, puis l'histoire.
 // La fin ne change pas : défi, chaîne, newsletter. Les affiches des matières suivent la classe choisie (« Tu es en »).
 // Toutes les matières, rangées par dossiers, sont sur /matieres/.
 import Base from '../layouts/Base.astro';
@@ -59,9 +59,15 @@ const qr = abonnement ? await QRCode.toString(abonnement, { type: 'svg', margin:
   </header>
 
   <script is:inline>
-    // Habitué (un chapitre déjà ouvert sur cet appareil) : on va droit à « Reprendre » et aux matières,
-    // l'histoire qui défile passe après. Lu avant l'affichage pour que rien ne saute.
-    try { var e = JSON.parse(localStorage.getItem('progression') || 'null'); if (e && e.visites && e.visites.length) document.documentElement.classList.add('habitue'); } catch (_) {}
+    // Habitué (deuxième visite, ou un chapitre déjà ouvert sur cet appareil) : même contenu, autre ordre.
+    // « Reprendre » et les matières d'abord, l'histoire qui défile après. Lu avant l'affichage pour que rien ne saute.
+    // Une visite compte comme « deuxième » si la première date de plus de 30 minutes (un simple rechargement ne compte pas).
+    try {
+      var e = JSON.parse(localStorage.getItem('progression') || 'null');
+      var v = +localStorage.getItem('premiere-visite') || 0;
+      if (!v) localStorage.setItem('premiere-visite', String(Date.now()));
+      if ((e && e.visites && e.visites.length) || (v && Date.now() - v > 18e5)) document.documentElement.classList.add('habitue');
+    } catch (_) {}
   </script>
   <div class="acc-flux">
   <Reprendre accueil />
