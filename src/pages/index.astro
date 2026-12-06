@@ -1,7 +1,8 @@
 ---
-// astrolabcours.fr : l'accueil. Le grand titre animé (toujours en premier), « Reprendre » pour qui revient,
-// la nouvelle vidéo, l'histoire qui défile (un chapitre
-// en quatre temps), puis « Tu es en » et les affiches des matières de cette classe, et la chaîne.
+// astrolabcours.fr : l'accueil. Le grand titre animé, toujours en premier. Ensuite, deux ordres :
+// - première visite : l'histoire qui défile, les matières, la nouvelle vidéo, le bac blanc ;
+// - habitué (html.habitue) : « Reprendre », les matières, la nouvelle vidéo, le bac blanc, puis l'histoire.
+// La fin ne change pas : défi, chaîne, newsletter. Les affiches des matières suivent la classe choisie (« Tu es en »).
 // Toutes les matières, rangées par dossiers, sont sur /matieres/.
 import Base from '../layouts/Base.astro';
 import Recherche from '../components/Recherche.astro';
@@ -57,25 +58,17 @@ const qr = abonnement ? await QRCode.toString(abonnement, { type: 'svg', margin:
     </div>
   </header>
 
+  <script is:inline>
+    // Habitué (un chapitre déjà ouvert sur cet appareil) : on va droit à « Reprendre » et aux matières,
+    // l'histoire qui défile passe après. Lu avant l'affichage pour que rien ne saute.
+    try { var e = JSON.parse(localStorage.getItem('progression') || 'null'); if (e && e.visites && e.visites.length) document.documentElement.classList.add('habitue'); } catch (_) {}
+  </script>
+  <div class="acc-flux">
   <Reprendre accueil />
-
-  <BacBlancAccueil />
-
-  {principale.youtube && (
-    <section class="nv-accueil" aria-labelledby="t-nv">
-      <div class="wrap">
-        <div class="h-video-tete">
-          <p class="profil-k" id="t-nv">Nouvelle vidéo</p>
-          <a class="ca-abo" href={abonnement} target="_blank" rel="noopener" data-umami-event="chaine-accueil">S'abonner à la chaîne</a>
-        </div>
-        <DerniereVideo matiere={principale.slug} />
-      </div>
-    </section>
-  )}
 
   <Histoire />
 
-  <div class="portail-p">
+  <div class="portail-p acc-mat">
     <div class="wrap">
       <section class="bloc h-mat" id="matieres" aria-labelledby="t-mat" data-accueil>
         <h2 id="t-mat"><span data-titre-mat>Choisis ta matière.</span></h2>
@@ -93,6 +86,26 @@ const qr = abonnement ? await QRCode.toString(abonnement, { type: 'svg', margin:
         <p class="h-vide" hidden data-vide>Pas encore de matière en ligne pour cette classe. <a href="/demandes/">Dis-nous ce que tu veux en premier.</a></p>
         <a class="b-plus" href="/matieres/">Toutes les matières ({MATIERES.length}), collège, lycée, spécialités</a>
       </section>
+    </div>
+  </div>
+
+  {principale.youtube && (
+    <section class="nv-accueil" aria-labelledby="t-nv">
+      <div class="wrap">
+        <div class="h-video-tete">
+          <p class="profil-k" id="t-nv">Nouvelle vidéo</p>
+          <a class="ca-abo" href={abonnement} target="_blank" rel="noopener" data-umami-event="chaine-accueil">S'abonner à la chaîne</a>
+        </div>
+        <DerniereVideo matiere={principale.slug} />
+      </div>
+    </section>
+  )}
+
+  <BacBlancAccueil />
+  </div>
+
+  <div class="portail-p">
+    <div class="wrap">
 
       <section class="h-duo" aria-label="Chaque jour">
         <a class="b-carte rose h-defi" href="/maths/#defi" data-defi-lien>
