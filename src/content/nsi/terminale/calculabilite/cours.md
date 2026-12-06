@@ -26,6 +26,28 @@ Imagine un détecteur qui prédit toujours ce que tu vas faire. Tu décides de f
 
 Un programme est un texte : on peut le donner en entrée à un autre programme. C'est ce que font un compilateur, un interpréteur Python ou un antivirus, qui lisent du code.
 
+En Python, une fonction est elle-même une valeur : on peut la passer à une autre fonction, qui l'exécute ou l'examine.
+
+```python
+def appliquer_deux_fois(f, x):
+    return f(f(x))
+
+def double(n):
+    return 2 * n
+
+appliquer_deux_fois(double, 5)   # 20
+```
+
+On peut aller plus loin et lire le **texte** d'un programme. Le module `inspect` donne le code source d'une fonction sous forme de chaîne de caractères :
+
+```python
+import inspect
+code = inspect.getsource(double)
+print(code.count("\n"))   # nombre de lignes : 2
+```
+
+<mark>Un programme peut donc recevoir un autre programme en entrée, le lire, le transformer ou le lancer.</mark> Rien n'empêche même de donner un programme à lui-même : c'est exactement ce qu'utilise la démonstration qui suit.
+
 ## Le problème de l'arrêt
 
 <div class="encadre">
@@ -52,6 +74,8 @@ Que fait `paradoxe(paradoxe)` ?
 
 <mark>Dans les deux cas, c'est absurde : la fonction `arret` ne peut pas exister.</mark>
 
+Pourquoi passer `prog` à lui-même dans `arret(prog, prog)` ? Parce que c'est la seule façon de fabriquer un programme qui « interroge le détecteur sur lui-même », comme dans l'image du début. La démonstration n'utilise rien d'autre que l'hypothèse « `arret` existe » : c'est un **raisonnement par l'absurde**. L'hypothèse mène à une contradiction, donc elle est fausse.
+
 ## Décidable, indécidable
 
 Un problème est **décidable** s'il existe un algorithme qui répond correctement oui ou non pour toute entrée, en un temps fini. « Ce nombre est-il premier ? » est décidable. Le problème de l'arrêt est **indécidable**.
@@ -59,6 +83,31 @@ Un problème est **décidable** s'il existe un algorithme qui répond correcteme
 ## Ce qu'est un calcul
 
 En 1936, Alan Turing décrit une machine abstraite très simple : un ruban de cases, une tête de lecture, une table de règles. La **thèse de Church-Turing** affirme que tout ce qui est calculable par un algorithme l'est par une machine de Turing. Ton ordinateur, aussi puissant soit-il, ne calcule rien de plus : il calcule plus vite.
+
+### Une machine de Turing qui ajoute 1
+
+Voici une machine qui ajoute 1 à un nombre écrit en binaire. Le ruban contient `1011` (onze) et la tête démarre sur le dernier chiffre, à droite. Elle n'a qu'une règle en deux cas :
+
+- si elle lit **1**, elle écrit **0** et se déplace d'une case à gauche (c'est la retenue) ;
+- si elle lit **0** ou une case vide, elle écrit **1** et s'arrête.
+
+1. Elle lit le dernier 1 : elle écrit 0, va à gauche. Ruban : `1010`.
+2. Elle lit 1 : elle écrit 0, va à gauche. Ruban : `1000`.
+3. Elle lit 0 : elle écrit 1 et s'arrête. Ruban : `1100`, c'est-à-dire douze.
+
+C'est rudimentaire, et pourtant c'est le point de Turing : <mark>un calcul, c'est une suite de petites étapes mécaniques</mark> (lire, écrire, se déplacer, changer d'état). Tout algorithme peut être découpé ainsi.
+
+## D'autres problèmes indécidables
+
+Le problème de l'arrêt n'est pas une curiosité isolée. Beaucoup de questions sur le comportement des programmes s'y ramènent :
+
+- **L'antivirus parfait** : savoir si un programme quelconque finira par effectuer une action dangereuse est indécidable. Les antivirus réels cherchent des signatures connues et des comportements suspects, avec des oublis et des fausses alertes.
+- **L'équivalence** : savoir si deux programmes quelconques renvoient toujours le même résultat est indécidable. On ne peut que les tester sur des entrées, ou prouver l'équivalence au cas par cas.
+- **Le code mort** : savoir si une ligne d'un programme sera un jour exécutée est indécidable en général.
+
+## Calculable ne veut pas dire faisable
+
+Un problème peut être décidable et rester hors de portée en pratique. Tester tous les mots de passe de 16 lettres minuscules, c'est $26^{16}$ essais : l'algorithme existe et finit en un temps fini, mais il faudrait des milliers de siècles. La **calculabilité** demande « est-ce possible, même en y mettant le temps ? » ; la **complexité** demande « combien de temps cela prend-il ? ». Ce sont deux questions différentes.
 
 ## Exemple guidé
 
