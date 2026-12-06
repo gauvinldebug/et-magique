@@ -1859,3 +1859,9 @@ button.dos-puce.reclamer[aria-pressed="true"]:hover .rec-b { background: var(--e
   .nl-ligne input { grid-column: 1 / -1; }
   .nl-ligne select { width: 100%; }
 }
+
+/* Accueil : l'ordre des blocs selon le visiteur (voir src/pages/index.astro) */
+.acc-flux { display: flex; flex-direction: column; }
+.habitue .acc-flux > .hs { order: 9; }
+.acc-mat > .wrap { padding-bottom: clamp(48px, 6vw, 80px); }
+.acc-flux > .bba-wrap { margin-bottom: clamp(40px, 6vw, 72px); }
