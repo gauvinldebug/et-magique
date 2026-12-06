@@ -335,9 +335,22 @@ export class Plan {
     const fin = () => { actif = false; g.classList.remove('tenu'); };
     g.addEventListener('pointerup', fin);
     g.addEventListener('pointercancel', fin);
+    // Au clavier : les flèches déplacent le point (petit pas, grand pas avec Maj).
+    let px = 0, py = 0;
+    g.addEventListener('keydown', (ev) => {
+      const d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[ev.key];
+      if (!d) return;
+      ev.preventDefault();
+      const pas = this.W / (ev.shiftKey ? 10 : 60), x = px, y = py;
+      // si la figure arrondit la position (grille), on allonge le pas jusqu'à ce que le point bouge
+      for (const k of [1, 2, 4, 8]) {
+        bouge(this.invX(x + d[0] * pas * k), this.invY(y + d[1] * pas * k));
+        if (Math.abs(px - x) + Math.abs(py - y) > .5) break;
+      }
+    });
     return {
       g,
-      place: (x: number, y: number) => { g.setAttribute('transform', `translate(${this.X(x).toFixed(1)} ${this.Y(y).toFixed(1)})`); },
+      place: (x: number, y: number) => { px = this.X(x); py = this.Y(y); g.setAttribute('transform', `translate(${px.toFixed(1)} ${py.toFixed(1)})`); },
     };
   }
 }

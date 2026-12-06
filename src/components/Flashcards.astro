@@ -99,9 +99,11 @@ const id = (t: string) => t.toLowerCase().replace(/[^a-z0-9à-ÿ]+/g, '').slice(
     };
 
     const lancer = (liste: HTMLElement[]) => {
+      const depuisFin = fin.contains(document.activeElement);
       serie = liste; file = [...liste]; vues = new Set(); ratees = new Set();
       fin.hidden = true; pile.hidden = actions.hidden = clavier.hidden = top.hidden = false;
       afficher();
+      if (depuisFin) voir.focus({ preventScroll: true });
     };
 
     // Le retournement se fait en deux moitiés : la carte pivote jusqu'à la tranche (90°), on change de face
@@ -115,7 +117,10 @@ const id = (t: string) => t.toLowerCase().replace(/[^a-z0-9à-ÿ]+/g, '').slice(
         c.classList.toggle('retournee', oui);
         c.querySelector('.fc-verso')!.setAttribute('aria-hidden', String(!oui));
         c.querySelector('.fc-recto')!.setAttribute('aria-hidden', String(oui));
+        const auClavier = actions.contains(document.activeElement);
         voir.hidden = oui; choix.hidden = !oui;
+        // Le bouton utilisé disparaît : on passe au bouton qui le remplace.
+        if (auClavier) (oui ? $<HTMLElement>('[data-oui]') : voir).focus({ preventScroll: true });
       };
       const el = c.querySelector<HTMLElement>('.fc-in')!;
       if (calme() || !el.animate) return poser();
@@ -141,6 +146,8 @@ const id = (t: string) => t.toLowerCase().replace(/[^a-z0-9à-ÿ]+/g, '').slice(
         // À revoir : la carte revient trois cartes plus loin (ou à la fin).
         if (!sait) file.splice(Math.min(3, file.length), 0, c);
         if (file.length) afficher(); else terminer();
+        const f = document.activeElement as HTMLElement | null;
+        if (!f || f === document.body || !f.offsetParent) (file.length ? voir : fin.querySelector<HTMLElement>('button:not([hidden]), a[href]'))?.focus({ preventScroll: true });
         // Sur téléphone, la nouvelle carte doit être en vue.
         if (root.getBoundingClientRect().top < 120) root.scrollIntoView({ block: 'start', behavior: calme() ? 'auto' : 'smooth' });
       };
