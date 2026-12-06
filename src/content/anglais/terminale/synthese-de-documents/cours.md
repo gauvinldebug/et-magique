@@ -35,6 +35,16 @@ Imagine plusieurs **témoins** d'un même événement. Chacun l'a vu sous un ang
 
 Fais un petit tableau au brouillon, une colonne par document.
 
+### Décrire un document qui n'est pas un texte
+
+Un dessin de presse, une photo ou un graphique se présentent avec des tournures précises.
+
+- **Le dessin de presse** : *This cartoon by… was published in… In the foreground / In the background, we can see… The caption reads… The cartoonist makes fun of… / criticizes…*
+- **La photo** : *This photograph shows… It was taken in… The contrast between… and… is striking.*
+- **Le graphique** : *This chart shows the evolution of… between 2010 and 2020. The number of… rose sharply / fell slightly / remained stable. It peaked at… in…*
+
+Un graphique se lit en deux temps : d'abord ce qu'il mesure (quoi, où, quand, quelle unité), ensuite la tendance générale, et enfin un ou deux chiffres précis. Inutile de citer tous les chiffres.
+
 ## Étape 2 : trouver le fil commun
 
 Cherche le **thème commun** et formule une **problématique** qui relie tous les documents, souvent rattachée à un axe : *How do these documents show the impact of social media on democracy?*
@@ -78,6 +88,12 @@ Trois documents sur le travail à distance : un article sur les gains de product
 Problématique : *Is remote work a real improvement for workers?*
 Partie 1 : les avantages (article + graphique : temps gagné, moins de transports).
 Partie 2 : les limites (dessin + article : isolement, frontière floue entre vie privée et travail).
+
+Voici à quoi ressemble un paragraphe rédigé de la partie 1. Les documents dialoguent dans chaque phrase :
+
+*First of all, remote work seems to make workers' lives easier. According to the article (document A), employees who work from home are more productive, as they are interrupted less often. The chart (document C) confirms this trend from another angle: the number of daily commutes fell by almost a third between 2019 and 2022, which means more free time for workers. Both documents therefore suggest that remote work saves time and energy.*
+
+On repère la structure : une **idée** en première phrase, un document qui l'**illustre**, un second qui la **confirme ou la nuance**, une phrase qui **conclut**. Chaque partie se construit ainsi, paragraphe après paragraphe.
 
 ## Les pièges
 

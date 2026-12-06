@@ -70,9 +70,42 @@ Verbe + particule + préposition, toujours inséparables :
 
 *The study was carried out in 2020. It turned out that…* Ces verbes sont précieux dans un essai.
 
+## Le registre : à l'oral ou dans un essai ?
+
+Les phrasal verbs appartiennent surtout à la langue **courante**. Dans un essai ou une lettre formelle, on peut souvent les remplacer par un verbe d'un seul mot, plus soutenu, et souvent proche du français :
+
+| Courant | Soutenu |
+|---|---|
+| find out | discover |
+| put off | postpone (reporter) |
+| go up | increase |
+| look into | investigate |
+| put up with | tolerate |
+| come back | return |
+
+Il ne s'agit pas de les bannir de l'écrit : *carry out*, *point out* ou *deal with* sont parfaitement à leur place dans un essai. Mais varier les deux registres montre que tu maîtrises la langue.
+
+## Comment les apprendre
+
+Une liste alphabétique s'oublie vite. Il vaut mieux les apprendre **par thème**, dans une phrase complète :
+
+- **Les relations** : *get on with* (bien s'entendre), *fall out with* (se fâcher avec), *make up* (se réconcilier), *break up* (rompre).
+- **Le travail et les études** : *hand in* (rendre un devoir), *fill in* (remplir un formulaire), *drop out* (abandonner ses études), *take on* (embaucher, accepter une tâche).
+- **Les voyages** : *set off* (partir), *check in* (s'enregistrer), *pick up* (passer prendre quelqu'un), *get on / get off* (monter dans / descendre d'un bus ou d'un train).
+
 ## Exemple guidé
 
 *When I was growing up, my grandmother looked after me every Wednesday. She brought me up with stories about the war. Last year, I found out that she had kept a diary. I couldn't put it down! Now I'm looking forward to setting up a blog to share it.*
+
+Repère chaque phrasal verb et son sens : *growing up* (grandir), *looked after* (s'occuper de), *brought me up* (m'a élevé, verbe séparable avec un pronom au milieu), *found out* (découvrir), *put it down* (le poser, ici : arrêter de le lire), *looking forward to setting up* (avoir hâte de créer : *to* est suivi de la forme en -ing).
+
+**À ton tour.** Remplace les mots entre parenthèses par un phrasal verb, au bon temps :
+
+1. *The concert was (reporté) because of the storm.*
+2. *I need to (découvrir) what time the train leaves.*
+3. *Can you (éteindre) the TV? Thanks, (l'éteindre) now.*
+
+Corrigé : 1. *was put off* ; 2. *find out* ; 3. *turn off the TV*, puis *turn it off now* (pronom entre le verbe et la particule).
 
 ## Les pièges
 
