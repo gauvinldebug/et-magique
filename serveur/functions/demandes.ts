@@ -4,6 +4,9 @@ import { store, json, erreur, empreinte, limiter, nettoyer, emailValide, cleDema
 
 const TYPES = ['chapitre', 'erreur', 'question', 'autre'] as const;
 
+// La page d'où vient la demande : seulement une adresse du site (« /maths/… »), jamais un lien externe ou « javascript: ».
+const cheminInterne = (p: string) => (/^\/(?!\/)[^\s"'<>]*$/.test(p) ? p : undefined);
+
 export default async (req: Request, ctx: Context) => {
   if (req.method !== 'POST') return erreur('Méthode non autorisée', 405);
   let body: Record<string, unknown>;
@@ -29,7 +32,7 @@ export default async (req: Request, ctx: Context) => {
     type,
     niveau: nettoyer(body.niveau, 40),
     message,
-    page: nettoyer(body.page, 300) || undefined,
+    page: cheminInterne(nettoyer(body.page, 300)),
     email: email || undefined,
     date: new Date().toISOString(),
     statut: 'nouvelle',

@@ -11,12 +11,11 @@ export default async (req: Request) => {
   const s = store('inscriptions');
   const ins = valide ? ((await s.get(c, { type: 'json' })) as Record<string, string> | null) : null;
   if (ins && ins.statut !== 'desinscrit') {
-    ins.statut = 'desinscrit';
-    ins.desinscrit = new Date().toISOString();
-    await s.setJSON(c, ins);
     if (process.env.BREVO_LIST_ID) {
       await brevo(`contacts/${encodeURIComponent(ins.email)}`, { unlinkListIds: [Number(process.env.BREVO_LIST_ID)] }, 'PUT');
     }
+    // RGPD : on efface l'adresse et le prénom, on ne garde que le statut (pour le compteur de l'admin).
+    await s.setJSON(c, { statut: 'desinscrit', niveau: ins.niveau, desinscrit: new Date().toISOString() });
   }
   if (req.method === 'POST') return new Response(null, { status: ins ? 200 : 400 });
   return Response.redirect(`${u.origin}/desinscription/${ins ? '' : '?lien=invalide'}`, 302);
