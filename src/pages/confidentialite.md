@@ -15,7 +15,7 @@ Tant que tu ne cliques pas sur une vidéo, rien n'est chargé depuis YouTube. Au
 
 ## Ta progression sur cet appareil
 
-Les chapitres lus, tes réponses aux QCM, tes flashcards et ton profil (classe, matières) restent dans le navigateur de ton appareil. Le site ne reçoit qu'un résumé anonyme, sans identifiant ni adresse IP, qui sert à compter par exemple combien d'élèves ont lu un chapitre. Pour les effacer, il suffit de vider les données du site dans ton navigateur.
+Les chapitres lus, tes réponses aux QCM, tes flashcards et ton profil (classe, matières), ainsi que la date de ta première visite (pour changer l'ordre de l'accueil quand tu reviens), restent dans le navigateur de ton appareil. Le site ne reçoit qu'un résumé anonyme, sans identifiant ni adresse IP, qui sert à compter par exemple combien d'élèves ont lu un chapitre. Pour les effacer, il suffit de vider les données du site dans ton navigateur.
 
 ## Le planning de révision par e-mail
 
