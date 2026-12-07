@@ -3,9 +3,16 @@
 // La page est publique mais vide : tout passe par l'API, protégée par ADMIN_PASSWORD.
 import Base from '../layouts/Base.astro';
 import Logo from '../components/Logo.astro';
-import { candidats, MATIERES } from '../data/site';
-// Tout ce qui peut être fermé ou mis en ligne depuis l'onglet « Je le veux ».
+import { candidats, MATIERES, OPTIONS_FERMEES } from '../data/site';
+// Tout ce qui peut être fermé ou mis en ligne depuis l'admin (onglets « Je le veux » et « Matières »).
 const nomsFermees = JSON.stringify(candidats());
+// Rangement de l'onglet « Matières » : voie, option, ou spécialité fermée.
+const NOMS_GROUPES: Record<string, string> = { techno: 'Voie technologique', pro: 'Voie professionnelle', agricole: 'Voie agricole' };
+const groupes = JSON.stringify(Object.fromEntries(Object.keys(candidats()).map((k) => {
+  if (OPTIONS_FERMEES[k]) return [k, 'Options des matières principales'];
+  const v = MATIERES.find((m) => m.slug === k)?.voie;
+  return [k, v ? NOMS_GROUPES[v] : 'Autres matières et langues'];
+})));
 const nomsTous = JSON.stringify(Object.fromEntries(MATIERES.map((m) => [m.slug, m.nom])));
 // Lien de partage du tableau Umami, affiché seulement ici. Une variable de build peut le remplacer.
 const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umami.is/share/ow8UCB6RHK69Ahgx';
@@ -15,7 +22,7 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
     // Dès l'ouverture de /admin, cet appareil n'est plus compté dans Umami (méthode officielle : umami.disabled).
     try { if (localStorage.getItem('umami.compter') !== '1') localStorage.setItem('umami.disabled', '1'); } catch (e) { /* rien */ }
   </script>
-  <div class="adm" data-noms-fermees={nomsFermees} data-noms-tous={nomsTous}>
+  <div class="adm" data-noms-fermees={nomsFermees} data-groupes={groupes} data-noms-tous={nomsTous}>
     <div class="adm-top wrap">
       <Logo />
       <span class="adm-badge">Admin</span>
@@ -33,6 +40,7 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
       <div class="wrap adm-tabs" role="tablist">
         <button type="button" role="tab" aria-selected="true" data-tab="dem">Demandes <span class="cnt" data-cnt></span></button>
         <button type="button" role="tab" aria-selected="false" data-tab="veux">Je le veux <span class="cnt" data-cnt-veux></span></button>
+        <button type="button" role="tab" aria-selected="false" data-tab="mat">Matières</button>
         <button type="button" role="tab" aria-selected="false" data-tab="stats">Statistiques</button>
         <button type="button" role="tab" aria-selected="false" data-tab="prog">Progression</button>
         <button type="button" role="tab" aria-selected="false" data-tab="ins">Inscriptions</button>
@@ -54,7 +62,15 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
       <section class="wrap adm-body" data-panel="veux" hidden>
         <div class="tiles" data-veux-total></div>
         <ol class="veux" data-reclamees></ol>
-        <p class="fnote">Les matières et options fermées demandées au moins une fois, de la plus réclamée à la moins réclamée. Un élève compte une fois par matière et peut retirer sa demande. « Mettre en ligne » ouvre la matière sur le site en 3 à 5 minutes ; « Refermer » fait l'inverse.</p>
+        <h3 class="adm-h3" data-veux-faites-titre hidden>Déjà en ligne</h3>
+        <ol class="veux" data-reclamees-faites></ol>
+        <p class="fnote">Les matières et options fermées demandées au moins une fois, de la plus réclamée à la moins réclamée. Un élève compte une fois par matière et peut retirer sa demande. Une matière mise en ligne ne compte plus dans la pastille et passe dans « Déjà en ligne ». « Mettre en ligne » ouvre la matière sur le site en 3 à 5 minutes ; « Refermer » fait l'inverse. Toutes les matières sont dans l'onglet « Matières ».</p>
+      </section>
+
+      <section class="wrap adm-body" data-panel="mat" hidden>
+        <div class="tiles" data-mat-total></div>
+        <div data-mat-liste></div>
+        <p class="fnote">Toutes les matières et options qui peuvent être fermées, demandées ou non. Les 10 matières principales (maths, physique-chimie, SVT, NSI, français, histoire-géo, anglais, philosophie, SES, HGGSP) sont toujours en ligne et n'apparaissent pas ici. Un changement arrive sur le site en 3 à 5 minutes.</p>
       </section>
 
       <section class="wrap adm-body" data-panel="prog" hidden>
@@ -253,29 +269,13 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
   }
 
   const NOMS_MATIERES: Record<string, string> = JSON.parse(document.querySelector<HTMLElement>('[data-noms-fermees]')?.dataset.nomsFermees || '{}');
-  async function chargerReclamees() {
-    const box = document.querySelector<HTMLElement>('[data-reclamees]')!;
-    const r = await (await fetch('/api/reclamer', { cache: 'no-store' })).json();
-    const c: Record<string, number> = r.compteurs ?? {};
-    const dates: Record<string, string> = r.dates ?? {};
-    let ouvertes: string[] = [];
-    try { ouvertes = (await (await api('/api/admin/ouvertures')).json()).ouvertes ?? []; } catch { /* GitHub injoignable : boutons quand même */ }
-    const liste = Object.keys(NOMS_MATIERES).map((k) => [k, c[k] ?? 0] as [string, number]).sort((a, b) => b[1] - a[1] || NOMS_MATIERES[a[0]].localeCompare(NOMS_MATIERES[b[0]]));
-    const total = liste.reduce((t, [, n]) => t + n, 0);
-    const max = Math.max(1, ...liste.map(([, n]) => n));
-    const derniere = Object.values(dates).sort().pop();
-    document.querySelector<HTMLElement>('[data-cnt-veux]')!.textContent = total ? String(total) : '';
-    document.querySelector<HTMLElement>('[data-veux-total]')!.innerHTML =
-      `<div class="tile"><small>Demandes</small><b>${total}</b></div><div class="tile"><small>Matières demandées</small><b>${liste.filter(([, n]) => n > 0).length}</b></div>` +
-      (derniere ? `<div class="tile"><small>Dernière demande</small><b style="font-size:1rem">${esc(new Date(derniere).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' }))}</b></div>` : '');
-    // Les matières demandées au moins une fois, et celles déjà mises en ligne depuis l'admin.
-    box.innerHTML = liste.filter(([k, n]) => n > 0 || ouvertes.includes(k)).map(([k, n]) => {
-      const ouvert = ouvertes.includes(k);
-      return `
+  const GROUPES: Record<string, string> = JSON.parse(document.querySelector<HTMLElement>('[data-groupes]')?.dataset.groupes || '{}');
+  // Une ligne de matière avec son bouton Mettre en ligne / Refermer (onglets « Je le veux » et « Matières »).
+  function ligneMatiere(k: string, ouvert: boolean, n: number | null, max: number, date?: string) {
+    return `
       <li data-id="${esc(k)}" class="${ouvert ? 'ouvert' : ''}">
-        <span class="veux-nom">${esc(NOMS_MATIERES[k])}${dates[k] ? `<small>dernière demande le ${esc(new Date(dates[k]).toLocaleDateString('fr-FR'))}</small>` : ''}</span>
-        <b>${n}</b>
-        <span class="veux-barre" style="--p:${(n / max) * 100}%"></span>
+        <span class="veux-nom">${esc(NOMS_MATIERES[k])}${date ? `<small>dernière demande le ${esc(new Date(date).toLocaleDateString('fr-FR'))}</small>` : ''}</span>
+        ${n === null ? '' : `<b>${n}</b><span class="veux-barre" style="--p:${(n / max) * 100}%"></span>`}
         <span class="veux-actions">
           ${ouvert
             ? '<span class="veux-etat">En ligne</span><button type="button" class="btn ghost petit" data-basculer="0">Refermer</button>'
@@ -283,8 +283,9 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
         </span>
         <p class="veux-msg" data-msg hidden></p>
       </li>`;
-    }).join('') || '<li class="zero"><span class="veux-nom">Aucune demande pour l\'instant.</span></li>';
-    box.querySelectorAll<HTMLButtonElement>('[data-basculer]').forEach((b) => b.addEventListener('click', async () => {
+  }
+  function brancherBoutons(racine: HTMLElement) {
+    racine.querySelectorAll<HTMLButtonElement>('[data-basculer]').forEach((b) => b.addEventListener('click', async () => {
       const li = b.closest<HTMLElement>('li')!;
       const ouvrir = b.dataset.basculer === '1';
       // Deux temps : un premier appui demande confirmation.
@@ -297,12 +298,50 @@ const umamiShare = import.meta.env.PUBLIC_UMAMI_SHARE_URL || 'https://cloud.umam
         const j = await r.json();
         if (!j.ok) throw new Error(j.erreur || j.message || 'Erreur');
         msg.textContent = ouvrir ? 'C\'est parti : la matière sera en ligne dans 3 à 5 minutes, le temps que le site se reconstruise.' : 'C\'est noté : la matière sera refermée dans 3 à 5 minutes.';
-        setTimeout(() => chargerReclamees().catch(() => {}), 1500);
+        setTimeout(() => chargerReclamees().catch(() => {}), 2500);
       } catch (e) {
         msg.textContent = `Impossible pour l'instant : ${(e as Error).message}`;
         b.disabled = false; delete b.dataset.confirme; b.textContent = ouvrir ? 'Mettre en ligne' : 'Refermer';
       }
     }));
+  }
+  async function chargerReclamees() {
+    const box = document.querySelector<HTMLElement>('[data-reclamees]')!;
+    const boxFaites = document.querySelector<HTMLElement>('[data-reclamees-faites]')!;
+    const r = await (await fetch('/api/reclamer', { cache: 'no-store' })).json();
+    const c: Record<string, number> = r.compteurs ?? {};
+    const dates: Record<string, string> = r.dates ?? {};
+    let ouvertes: string[] = [];
+    try { ouvertes = (await (await api('/api/admin/ouvertures')).json()).ouvertes ?? []; } catch { /* GitHub injoignable : boutons quand même */ }
+    const liste = Object.keys(NOMS_MATIERES).map((k) => [k, c[k] ?? 0] as [string, number]).sort((a, b) => b[1] - a[1] || NOMS_MATIERES[a[0]].localeCompare(NOMS_MATIERES[b[0]]));
+    // En attente = demandées et encore fermées. Seules elles comptent dans la pastille.
+    const attente = liste.filter(([k, n]) => n > 0 && !ouvertes.includes(k));
+    const faites = liste.filter(([k, n]) => n > 0 && ouvertes.includes(k));
+    const total = attente.reduce((t, [, n]) => t + n, 0);
+    const max = Math.max(1, ...liste.map(([, n]) => n));
+    const derniere = attente.map(([k]) => dates[k]).filter(Boolean).sort().pop();
+    document.querySelector<HTMLElement>('[data-cnt-veux]')!.textContent = total ? String(total) : '';
+    document.querySelector<HTMLElement>('[data-veux-total]')!.innerHTML =
+      `<div class="tile"><small>Demandes en attente</small><b>${total}</b></div><div class="tile"><small>Matières en attente</small><b>${attente.length}</b></div><div class="tile"><small>Demandées et en ligne</small><b>${faites.length}</b></div>` +
+      (derniere ? `<div class="tile"><small>Dernière demande en attente</small><b style="font-size:1rem">${esc(new Date(derniere).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' }))}</b></div>` : '');
+    box.innerHTML = attente.map(([k, n]) => ligneMatiere(k, false, n, max, dates[k])).join('')
+      || '<li class="zero"><span class="veux-nom">Aucune demande en attente. Tout ce qui a été demandé est en ligne.</span></li>';
+    boxFaites.innerHTML = faites.map(([k, n]) => ligneMatiere(k, true, n, max, dates[k])).join('');
+    document.querySelector<HTMLElement>('[data-veux-faites-titre]')!.hidden = !faites.length;
+    // Onglet « Matières » : tout, rangé par voie, ouvert ou fermé, demandé ou non.
+    const parGroupe = new Map<string, string[]>();
+    for (const k of Object.keys(NOMS_MATIERES).sort((a, b) => NOMS_MATIERES[a].localeCompare(NOMS_MATIERES[b]))) {
+      const g = GROUPES[k] ?? 'Autres matières et langues';
+      parGroupe.set(g, [...(parGroupe.get(g) ?? []), k]);
+    }
+    const nbOuvertes = Object.keys(NOMS_MATIERES).filter((k) => ouvertes.includes(k)).length;
+    document.querySelector<HTMLElement>('[data-mat-total]')!.innerHTML =
+      `<div class="tile"><small>En ligne</small><b>${nbOuvertes}</b></div><div class="tile"><small>Fermées</small><b>${Object.keys(NOMS_MATIERES).length - nbOuvertes}</b></div>`;
+    const mat = document.querySelector<HTMLElement>('[data-mat-liste]')!;
+    mat.innerHTML = [...parGroupe.entries()].map(([g, ks]) => `
+      <h3 class="adm-h3">${esc(g)} <small class="fnote">${ks.filter((k) => ouvertes.includes(k)).length} en ligne sur ${ks.length}</small></h3>
+      <ol class="veux">${ks.map((k) => ligneMatiere(k, ouvertes.includes(k), null, max)).join('')}</ol>`).join('');
+    brancherBoutons(box); brancherBoutons(boxFaites); brancherBoutons(mat);
   }
 
   async function charger() {
