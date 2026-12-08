@@ -78,6 +78,16 @@ Les doublets d'électrons autour d'un atome central se repoussent : ils s'écart
 
 L'eau, coudée, est polaire : les deux $\delta^+$ des hydrogènes sont du même côté. Le dioxyde de carbone, linéaire, est apolaire : les deux tirs à la corde sont égaux et opposés. On verra au [chapitre suivant](/physique/premiere/cohesion-et-dissolution/cours/) pourquoi cette différence change tout pour dissoudre.
 
+## Dans la vraie vie : pourquoi le four à micro-ondes chauffe l'eau
+
+Un four à micro-ondes ne chauffe pas l'air ni l'assiette : il chauffe surtout l'**eau** contenue dans les aliments. La raison est la polarité de la molécule d'eau.
+
+1. **Le four crée un champ électrique** qui change de sens environ 5 milliards de fois par seconde (sa fréquence est de 2,45 GHz).
+2. **La molécule d'eau est polaire** : son côté oxygène porte une charge partielle $\delta^-$, ses deux hydrogènes des charges $\delta^+$. Placée dans un champ électrique, elle tend à s'orienter, comme une boussole dans un champ magnétique.
+3. **Le champ s'inverse sans arrêt** : les molécules d'eau tournent dans un sens, puis dans l'autre, et frottent contre leurs voisines. Cette agitation désordonnée, c'est de l'énergie thermique : l'aliment chauffe.
+
+La structure de la molécule explique aussi ce qui ne chauffe pas. Une assiette en verre ou en céramique ne contient pas d'eau : elle tiède seulement au contact de l'aliment. Et la **glace** chauffe mal, parce que ses molécules sont bloquées dans le cristal et ne peuvent presque plus tourner. C'est pour cela que le mode « décongélation » alterne chauffe et pause : les parties déjà fondues chauffent très vite, et la pause laisse la chaleur se répartir jusqu'aux parties encore gelées.
+
 ## Exemple guidé
 
 Établis le schéma de Lewis de l'ammoniac $\mathrm{NH_3}$, puis prévois sa géométrie et sa polarité.
