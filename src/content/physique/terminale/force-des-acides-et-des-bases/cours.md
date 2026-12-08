@@ -121,6 +121,18 @@ Un **indicateur coloré** est un couple dont l'acide et la base n'ont pas la mê
 
 Un mélange d'un acide faible et de sa base conjuguée en quantités proches a un pH voisin de son $\mathrm{p}K_A$. Ce pH **varie peu** quand on ajoute un peu d'acide, un peu de base, ou quand on dilue modérément : c'est une <span class="o">solution tampon</span>. Le sang est tamponné autour de 7,4, ce qui est vital.
 
+## Dans la vraie vie : le pH du sang, réglé au dixième près
+
+Le pH du sang reste entre 7,35 et 7,45. En dessous de 7 ou au-dessus de 7,8, la vie est en danger, parce que les enzymes ne fonctionnent plus. Le principal tampon du sang est le couple $\mathrm{CO_2, H_2O} / \mathrm{HCO_3^-}$ (dioxyde de carbone dissous et ion hydrogénocarbonate), de $\mathrm{p}K_A = 6{,}1$ à 37 °C.
+
+1. **La relation** : $\mathrm{pH} = \mathrm{p}K_A + \log\left(\dfrac{[\mathrm{HCO_3^-}]}{[\mathrm{CO_2}]}\right)$.
+2. **Le calcul** : à pH 7,4, $\log\left(\dfrac{[\mathrm{HCO_3^-}]}{[\mathrm{CO_2}]}\right) = 7{,}4 - 6{,}1 = 1{,}3$, donc $\dfrac{[\mathrm{HCO_3^-}]}{[\mathrm{CO_2}]} = 10^{1{,}3} \approx 20$.
+3. **La lecture** : dans le sang, la forme basique est environ 20 fois plus abondante que la forme acide. C'est logique sur le diagramme de prédominance : pH 7,4 est nettement au-dessus du $\mathrm{p}K_A$.
+
+Ce tampon a pourtant un pH loin de son $\mathrm{p}K_A$. S'il fonctionne aussi bien, c'est que le corps règle les deux concentrations en permanence : les **poumons** rejettent le $\mathrm{CO_2}$ et les reins ajustent les ions $\mathrm{HCO_3^-}$.
+
+Pendant un effort intense, les muscles produisent de l'acide lactique. Les ions $\mathrm{HCO_3^-}$ captent les ions $\mathrm{H_3O^+}$ libérés, ce qui produit du $\mathrm{CO_2}$ : tu respires plus vite pour l'évacuer. À l'inverse, en cas de crise d'angoisse, on respire trop vite, on rejette trop de $\mathrm{CO_2}$, le rapport augmente et le pH monte : c'est l'une des causes des fourmillements dans les doigts.
+
 ## Exemple guidé
 
 Une solution d'acide éthanoïque à $c = 1{,}0 \times 10^{-2}\ \mathrm{mol/L}$ a un pH de 3,4. Calcule le taux d'avancement final et le $\mathrm{p}K_a$ du couple.

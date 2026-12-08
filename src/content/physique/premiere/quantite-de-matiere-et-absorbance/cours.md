@@ -75,6 +75,16 @@ L'absorbance est **proportionnelle** à la concentration de l'espèce colorée.
 
 <div class="labo" data-labo="beer"></div>
 
+## Dans la vraie vie : le sirop de menthe et la prise de sang
+
+Un verre de sirop de menthe montre la loi de Beer-Lambert sans aucun appareil. L'étiquette conseille 1 volume de sirop pour 7 volumes d'eau : la boisson contient 8 fois moins de colorant par litre que le sirop pur. Son absorbance, proportionnelle à la concentration, est donc **divisée par 8**, et le vert paraît beaucoup plus clair.
+
+L'absorbance dépend aussi de l'**épaisseur** de solution que la lumière traverse : elle est proportionnelle à cette longueur. Le même sirop dilué paraît plus foncé quand on regarde le verre par le dessus, à travers 10 cm de liquide, que de côté, à travers 6 cm. C'est pour cela qu'au laboratoire les mesures se font toujours dans des cuves de même épaisseur, en général 1 cm.
+
+Ce calcul explique aussi une précaution des laboratoires. Si le sirop dilué a une absorbance de 0,30 dans une cuve de 1 cm, le sirop pur aurait une absorbance de $8 \times 0{,}30 = 2{,}4$ : il laisserait passer moins de 1 % de la lumière, trop peu pour une mesure fiable. Une solution trop concentrée se **dilue** avant d'être mesurée, puis on multiplie le résultat par le facteur de dilution.
+
+C'est exactement ainsi qu'un laboratoire d'analyses médicales mesure la glycémie dans une prise de sang. Le glucose ne se voit pas, alors on lui fait subir une réaction qui fabrique une espèce **colorée**, en quantité proportionnelle au glucose. Le spectrophotomètre mesure l'absorbance, et une droite d'étalonnage tracée avec des solutions de glucose connues donne la concentration.
+
 ## Exemple guidé
 
 Une recette demande $0{,}050\ \mathrm{mol}$ d'éthanol liquide ($M = 46\ \mathrm{g/mol}$, masse volumique $0{,}79\ \mathrm{g/mL}$). Quel volume prélever ? Puis une solution colorée a une absorbance de 0,30 ; une solution étalon à $2{,}0 \times 10^{-3}\ \mathrm{mol/L}$ donne 0,40. Quelle est sa concentration ?

@@ -63,6 +63,18 @@ Vers 100 km de profondeur (variable), les ondes ralentissent légèrement : c'es
 
 Cette limite correspond à peu près à l'isotherme **1 300 °C**.
 
+## Dans la vraie vie : l'alerte sismique sur le téléphone
+
+Les ondes P et S ne servent pas qu'à sonder le globe. Leur différence de vitesse est utilisée tous les jours pour localiser les séismes, et même pour prévenir la population quelques secondes avant les secousses.
+
+Près de la surface, les ondes P vont à environ 6 km/s et les ondes S à environ 3,5 km/s. Pour une ville à 100 km de l'épicentre :
+
+1. **Les ondes P** arrivent au bout de $\dfrac{100}{6} \approx 17$ secondes. Elles secouent peu.
+2. **Les ondes S** arrivent au bout de $\dfrac{100}{3{,}5} \approx 29$ secondes. Avec les ondes de surface qui les suivent, ce sont elles qui font le plus de dégâts.
+3. **L'écart** est d'environ 12 secondes. C'est le temps d'avance dont disposent les systèmes d'alerte : des capteurs proches de l'épicentre détectent les ondes P, et un message part sur les téléphones à la vitesse de la radio, bien plus vite que les ondes. Le Japon utilise un tel système depuis 2007 : 12 secondes suffisent pour arrêter un train ou se mettre à l'abri sous une table.
+
+Le même écart sert à **localiser** un séisme. Plus la station est loin, plus le retard des ondes S sur les ondes P est grand : chaque seconde de retard correspond à environ 8 km de distance. Une station qui mesure 20 secondes d'écart est donc à environ 160 km de l'épicentre. Avec trois stations, on trace trois cercles autour d'elles : l'épicentre est au point où ils se croisent.
+
 ## Document : la zone d'ombre de Gutenberg
 
 En 1914, Beno Gutenberg étudie les enregistrements de nombreux séismes. Il remarque qu'entre environ 105° et 143° de distance angulaire du foyer, les sismographes ne reçoivent pas d'ondes P directes. Au-delà de 143°, elles réapparaissent, en retard.
