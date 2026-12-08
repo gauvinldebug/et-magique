@@ -8,8 +8,12 @@ export async function getStaticPaths() {
 }
 const { matiere, niveau } = Astro.props;
 const liste = await programmeNiveau(matiere.slug, niveau.slug);
+// Titre pour Google : « Maths Terminale : cours, exercices corrigés et QCM ».
+const classe = /^(\d+e|Seconde|Première|Terminale)/.test(niveau.nom);
+const nomSeo = classe ? `${matiere.nom} ${niveau.nom}` : niveau.nom.toLowerCase().includes(matiere.nom.toLowerCase()) ? niveau.nom : `${matiere.nom} : ${niveau.nom}`;
+const h1 = classe ? `${matiere.nom} en ${niveau.nom}` : nomSeo;
 const nbDispo = liste.filter((c) => c.dispo).length;
 ---
-<Base titre={`${matiere.nom} en ${niveau.nom} : tous les chapitres`} description={`Les chapitres de ${nomDans(matiere.slug)} de ${niveau.nom}${niveau.sousTitre ? ` (${niveau.sousTitre})` : ''} : vidéos, cours, exercices corrigés et QCM gratuits.`} matiere={matiere.slug} niveau={niveau.slug} actif="niveau">
-  <MatiereVue matiere={matiere} niveau={niveau.slug} h1={`${matiere.nom} en ${niveau.nom}`} chapeau={nbDispo === 0 ? 'Les chapitres arrivent bientôt.' : nbDispo === liste.length ? `Les ${nbDispo} chapitres du programme, tous en ligne. Vidéo, cours, exercices corrigés et QCM.` : `${nbDispo} chapitre${nbDispo > 1 ? 's' : ''} en ligne sur ${liste.length}, les autres arrivent.`} />
+<Base titre={`${nomSeo} : cours, exercices corrigés et QCM`} description={`Tous les chapitres de ${classe ? `${nomDans(matiere.slug)} en ${niveau.nom}` : nomSeo}${niveau.sousTitre ? ` (${niveau.sousTitre})` : ''} : vidéos, cours complets, exercices corrigés pas à pas et QCM. Gratuit, sans compte, sans publicité.`} matiere={matiere.slug} niveau={niveau.slug} actif="niveau">
+  <MatiereVue matiere={matiere} niveau={niveau.slug} h1={h1} chapeau={nbDispo === 0 ? 'Les chapitres arrivent bientôt.' : nbDispo === liste.length ? `Les ${nbDispo} chapitres du programme, tous en ligne. Vidéo, cours, exercices corrigés et QCM.` : `${nbDispo} chapitre${nbDispo > 1 ? 's' : ''} en ligne sur ${liste.length}, les autres arrivent.`} />
 </Base>

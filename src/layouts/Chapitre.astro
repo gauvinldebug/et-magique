@@ -30,7 +30,8 @@ const avant = programme.slice(0, Math.max(rang, 0)).reverse().find((c) => c.disp
 const apres = rang >= 0 ? programme.slice(rang + 1).find((c) => c.dispo) : undefined;
 const prochain = onglets[i + 1];
 // Titres pensés pour la recherche : ce que l'élève tape (« limites de suites exercices corrigés terminale »).
-const niveauTxt = matiere.slug === 'maths' ? niveau.nom : `${niveau.nom} ${nomDans(matiere.slug)}`;
+// « maths Terminale » : le mot que l'élève tape dans Google (sauf si le niveau le contient déjà).
+const niveauTxt = matiere.slug === 'maths' ? (/maths/i.test(niveau.nom) ? niveau.nom : `maths ${niveau.nom}`) : `${niveau.nom} ${nomDans(matiere.slug)}`;
 const titresSeo: Record<Onglet, string> = {
   video: `${chapitre.data.titre} : cours en vidéo, ${niveauTxt}`,
   cours: `${chapitre.data.titre} : cours de ${niveauTxt}`,
@@ -39,6 +40,16 @@ const titresSeo: Record<Onglet, string> = {
   flashcards: `${chapitre.data.court} : flashcards de révision, ${niveauTxt}`,
 };
 const titre = titrePage ?? titresSeo[onglet];
+// Une description propre à chaque onglet (sinon Google voit cinq pages identiques).
+const desc = chapitre.data.description;
+const descriptionsSeo: Record<Onglet, string> = {
+  video: desc,
+  cours: `Cours de ${niveauTxt}, à lire en entier. ${desc}`,
+  exercices: `${exercices.length} exercices corrigés pas à pas sur le chapitre « ${chapitre.data.court} », ${niveauTxt}. Énoncés type contrôle et bac, correction détaillée. Gratuit, sans compte.`,
+  qcm: `QCM de ${qcm.length} questions sur le chapitre « ${chapitre.data.court} », ${niveauTxt}, avec la correction expliquée pour chaque réponse. Gratuit, sans compte.`,
+  flashcards: `Flashcards pour réviser le chapitre « ${chapitre.data.court} » en ${niveauTxt} : définitions, formules et méthodes à retenir. Gratuit, sans compte.`,
+};
+const descriptionPage = descriptionsSeo[onglet];
 // Données structurées : fil d'Ariane, ressource pédagogique, quiz, vidéo.
 const site = Astro.site ?? new URL('https://astrolabcours.fr');
 const abs = (h: string) => new URL(h, site).href;
@@ -69,7 +80,7 @@ const procheClasse = proche?.autreClasse ? niveauDe(matiere.slug, proche.niveau)
 const infos = [duree && `${duree} de vidéo`, exercices.length && `${exercices.length} exercices corrigés`, qcm.length && `QCM de ${qcm.length} questions`].filter(Boolean) as string[];
 const ld = { '@context': 'https://schema.org', '@graph': graphe };
 ---
-<Base titre={titre} description={chapitre.data.description} matiere={matiere.slug} niveau={niveau.slug}>
+<Base titre={titre} description={descriptionPage} matiere={matiere.slug} niveau={niveau.slug}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   <div class="page-feuille cahier">
     <header class="c-tete no-print" data-scroll style={`--fond:${aff.fond};--txt:${aff.txt};--num:${aff.txt === '#fff' ? '#F2E94E' : aff.txt}`}>
