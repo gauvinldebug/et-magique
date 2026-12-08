@@ -499,6 +499,11 @@ a:hover { color: var(--accent); }
 .evitement { position: fixed; left: 12px; top: 12px; z-index: 1000; padding: 10px 16px; background: var(--jaune); color: #1A1A40; border: 2px solid #1A1A40; box-shadow: 4px 4px 0 #1A1A40; font-weight: 800; text-decoration: none; transform: translateY(-200%); }
 .evitement:focus { transform: none; outline: none; color: #1A1A40; }
 main:focus { outline: none; }
+.aide-clavier { position: fixed; left: 20px; bottom: 20px; z-index: 900; max-width: 440px; display: grid; gap: 6px; padding: 14px 18px; background: #1A1A40; color: #fff; border: 2px solid #1A1A40; box-shadow: 6px 6px 0 var(--jaune); font-size: .9rem; line-height: 1.6; transition: opacity .5s var(--ease), transform .5s var(--ease); }
+.aide-clavier b { font-family: var(--f-titre); font-stretch: 75%; font-size: 1.1rem; color: var(--jaune); }
+.aide-clavier kbd { display: inline-block; min-width: 1.6em; margin: 0 2px; padding: 0 6px; border: 1.5px solid #fff; border-radius: 4px; font: inherit; font-size: .8rem; font-weight: 700; text-align: center; line-height: 1.5; }
+.aide-clavier.part { opacity: 0; transform: translateY(12px); }
+@media print { .aide-clavier { display: none; } }
 /* Sur les aplats foncés, l'anneau passe au jaune ; sur les aplats de matière, il prend la couleur du texte. */
 .b-pied :focus-visible, .ca :focus-visible, .nl :focus-visible, .ah :focus-visible { outline-color: var(--jaune); }
 .mv-hero :focus-visible, .c-tete :focus-visible, .m-hero :focus-visible, .bandeau :focus-visible { outline-color: var(--txt, var(--jaune)); }
