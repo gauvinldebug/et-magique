@@ -27,7 +27,7 @@ const n = [...adresse].reduce((s, c) => s + c.charCodeAt(0), 0) % 3;
   </svg>
   <div class="txt">
     <p class="type"><span>{niveauNom}</span><span>{type}</span></p>
-    <h1>{titre}</h1>
+    <p class="titre-impr">{titre}</p>
   </div>
   <p class="marque"><b>{marque(matiere)}</b> · {SITE.domaine}</p>
 </header>
