@@ -2,7 +2,6 @@
 // - Dans une liste ou une grille de liens (matières, chapitres, onglets, fiches…), les flèches déplacent
 //   le focus : gauche/droite vers le voisin, haut/bas vers la ligne du dessus ou du dessous.
 // - Espace ouvre un lien, comme Entrée.
-// - La première fois que le site voit quelqu'un naviguer au clavier, un petit rappel des touches s'affiche.
 // Les composants qui gèrent déjà leurs flèches (menus, onglets, flashcards, encadrés) ne sont pas touchés.
 
 const FOCUSABLE = 'a[href], button:not([disabled])';
@@ -44,7 +43,7 @@ export function brancherClavier() {
   const racine = document.documentElement;
 
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Tab' || e.key.startsWith('Arrow')) { racine.classList.add('clavier'); rappel(); }
+    if (e.key === 'Tab' || e.key.startsWith('Arrow')) racine.classList.add('clavier');
     if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey) return;
     const el = document.activeElement as HTMLElement | null;
     if (!el || el === document.body || el.closest(A_EVITER)) return;
@@ -63,16 +62,3 @@ export function brancherClavier() {
   document.addEventListener('mousedown', () => racine.classList.remove('clavier'));
 }
 
-function rappel() {
-  try {
-    if (localStorage.getItem('aide-clavier') || innerWidth < 900) return;
-    localStorage.setItem('aide-clavier', '1');
-  } catch { return; }
-  const d = document.createElement('div');
-  d.className = 'aide-clavier';
-  d.setAttribute('role', 'status');
-  d.innerHTML = '<b>Au clavier</b> <span><kbd>Tab</kbd> avance, <kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd> se déplacent dans les listes, <kbd>Espace</kbd> ou <kbd>Entrée</kbd> ouvre, <kbd>Échap</kbd> ferme.</span>';
-  document.body.append(d);
-  setTimeout(() => d.classList.add('part'), 9000);
-  setTimeout(() => d.remove(), 9600);
-}
