@@ -159,6 +159,16 @@ const groupes = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycl
 </nav>
 
 <script>
+  // Flèches haut/bas entre les liens d'une liste ouverte (en plus de Tab).
+  const fleches = (e: KeyboardEvent, zone: HTMLElement) => {
+    if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+    const liens = [...zone.querySelectorAll<HTMLElement>('a[href], summary, button:not([hidden])')].filter((x) => x.offsetParent);
+    const i = liens.indexOf(document.activeElement as HTMLElement);
+    if (i < 0) return;
+    e.preventDefault();
+    liens[(i + (e.key === 'ArrowDown' ? 1 : -1) + liens.length) % liens.length].focus();
+  };
+
   // Liste des matières
   document.querySelectorAll<HTMLElement>('[data-gbar]').forEach((racine) => {
     const bouton = racine.querySelector<HTMLButtonElement>('[data-gbar-bouton]')!;
@@ -172,6 +182,9 @@ const groupes = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycl
     panneau.querySelector('[data-profil-ouvrir]')?.addEventListener('click', () => ouvrir(false));
     document.addEventListener('click', (e) => { if (!panneau.hidden && !racine.contains(e.target as Node)) ouvrir(false); });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !panneau.hidden) { ouvrir(false); bouton.focus(); } });
+    // Au clavier : quitter la liste avec Tab la referme.
+    racine.addEventListener('focusout', (e) => { if (!panneau.hidden && e.relatedTarget && !racine.contains(e.relatedTarget as Node)) ouvrir(false); });
+    panneau.addEventListener('keydown', (e) => fleches(e, panneau));
   });
 
   // Menu « Chapitres » (ordinateur)
@@ -182,18 +195,51 @@ const groupes = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycl
     megaBtn.setAttribute('aria-expanded', String(open));
     mega.hidden = !open;
   };
-  megaBtn?.addEventListener('click', () => setMega(mega!.hidden));
-  document.querySelectorAll<HTMLButtonElement>('[data-lvl]').forEach((tab) => {
-    const show = () => {
-      document.querySelectorAll('[data-lvl]').forEach((t) => t.setAttribute('aria-selected', String(t === tab)));
-      document.querySelectorAll<HTMLElement>('.mega-list').forEach((p) => (p.hidden = p.id !== `lp-${tab.dataset.lvl}`));
-    };
-    tab.addEventListener('click', show);
-    tab.addEventListener('mouseenter', show);
+  megaBtn?.addEventListener('click', (e) => {
+    const ouvre = mega!.hidden;
+    setMega(ouvre);
+    // Ouvert au clavier (Entrée, Espace) : on entre dans le menu, sur la classe affichée.
+    if (ouvre && e.detail === 0) mega!.querySelector<HTMLElement>('[data-lvl][aria-selected="true"]')?.focus();
+  });
+  const onglets = [...document.querySelectorAll<HTMLButtonElement>('[data-lvl]')];
+  const montrer = (tab: HTMLButtonElement) => {
+    onglets.forEach((t) => { const oui = t === tab; t.setAttribute('aria-selected', String(oui)); t.tabIndex = oui ? 0 : -1; });
+    document.querySelectorAll<HTMLElement>('.mega-list').forEach((p) => (p.hidden = p.id !== `lp-${tab.dataset.lvl}`));
+  };
+  onglets.forEach((tab, i) => {
+    tab.tabIndex = tab.getAttribute('aria-selected') === 'true' ? 0 : -1;
+    tab.addEventListener('click', () => montrer(tab));
+    tab.addEventListener('mouseenter', () => montrer(tab));
+    // Flèches haut/bas (la colonne des classes), Début/Fin ; Tab passe aux chapitres.
+    tab.addEventListener('keydown', (e) => {
+      const j = e.key === 'ArrowDown' || e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowUp' || e.key === 'ArrowLeft' ? i - 1 : e.key === 'Home' ? 0 : e.key === 'End' ? onglets.length - 1 : null;
+      if (j === null) return;
+      e.preventDefault();
+      const cible = onglets[(j + onglets.length) % onglets.length];
+      montrer(cible); cible.focus();
+    });
   });
   document.addEventListener('click', (e) => {
     const t = e.target as Node;
     if (mega && !mega.hidden && !mega.contains(t) && !megaBtn?.contains(t)) setMega(false);
+  });
+  // Quitter le menu avec Tab le referme.
+  mega?.addEventListener('focusout', (e) => {
+    const t = e.relatedTarget as Node | null;
+    if (t && !mega.contains(t) && !megaBtn?.contains(t)) setMega(false);
+  });
+  mega?.addEventListener('keydown', (e) => {
+    const cible = e.target as HTMLElement;
+    if (cible.closest('.mega-list')) fleches(e, cible.closest('.mega-list')!);
+    if (e.key !== 'Tab' || !megaBtn) return;
+    // Le menu est placé après la barre dans la page : Tab et Maj+Tab le relient au bouton « Chapitres ».
+    const liens = [...mega.querySelectorAll<HTMLElement>('[data-lvl][tabindex="0"], .mega-list:not([hidden]) a[href]')];
+    if (e.shiftKey && cible === liens[0]) { e.preventDefault(); megaBtn.focus(); }
+    else if (!e.shiftKey && cible === liens[liens.length - 1]) {
+      const suivants = [...document.querySelectorAll<HTMLElement>('.b-ligne a[href], .b-ligne button, .b-ligne input')].filter((x) => x.offsetParent);
+      const apres = suivants[suivants.indexOf(megaBtn) + 1];
+      if (apres) { e.preventDefault(); setMega(false); apres.focus(); }
+    }
   });
 
   // Menu plein écran (téléphone)
@@ -210,9 +256,17 @@ const groupes = ['Collège', 'Lycée', 'Options', 'Ens. scientifique'].map((cycl
     document.body.style.overflow = open ? 'hidden' : '';
   };
   burger?.addEventListener('click', () => setPh(phMenu!.hidden));
+  phMenu?.addEventListener('focusout', (e) => {
+    const t = e.relatedTarget as Node | null;
+    if (t && !phMenu.contains(t) && !burger?.contains(t)) setPh(false);
+  });
 
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') { setMega(false); setPh(false); }
+    if (e.key === 'Escape') {
+      const el = document.activeElement;
+      if (mega && !mega.hidden) { setMega(false); if (mega.contains(el)) megaBtn?.focus(); }
+      if (phMenu && !phMenu.hidden) { setPh(false); if (phMenu.contains(el)) burger?.focus(); }
+    }
     const el = e.target as HTMLElement;
     if (e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test(el.tagName) && !el.isContentEditable) {
       e.preventDefault();

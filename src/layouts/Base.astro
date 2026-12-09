@@ -66,15 +66,17 @@ const pleinTitre = titre.toLowerCase().includes(SITE.nom.toLowerCase()) ? titre 
     <slot name="head" />
   </head>
   <body>
-    <a class="sr-only" href="#contenu">Aller au contenu</a>
+    <a class="evitement" href="#contenu">Aller au contenu</a>
     {!sansEntete && <Entete matiere={Astro.props.matiere} niveau={niveau} actif={actif} />}
-    <main id="contenu" data-pagefind-body={indexer ? '' : undefined}>
+    <main id="contenu" tabindex="-1" data-pagefind-body={indexer ? '' : undefined}>
       <slot />
     </main>
     {!sansEntete && <Pied sansNewsletter={Astro.url.pathname === '/' || actif === 'planning'} />}
     <script>
       import { brancherLecteurs } from '../scripts/lecteur';
       brancherLecteurs();
+      import { brancherClavier } from '../scripts/clavier';
+      brancherClavier();
     </script>
     <script>
       // Défilement : les blocs apparaissent quand on arrive dessus, les formes des affiches bougent avec la page.
@@ -92,6 +94,12 @@ const pleinTitre = titre.toLowerCase().includes(SITE.nom.toLowerCase()) ? titre 
           if (freres.length > 1 && !el.parentElement?.matches('.prose')) el.style.setProperty('--i', String(Math.min(freres.indexOf(el), 8)));
           el.classList.add('rv');
           vu.observe(el);
+        });
+        // Au clavier, un bloc pas encore apparu se montre tout de suite quand on arrive dedans avec Tab.
+        document.addEventListener('focusin', (e) => {
+          for (let el = (e.target as HTMLElement).closest?.('.rv'); el; el = el.parentElement?.closest('.rv') ?? null) {
+            el.classList.add('vu'); vu.unobserve(el);
+          }
         });
         document.querySelectorAll<HTMLElement>('.prose mark').forEach((m) => { m.classList.add('sur'); vu.observe(m); });
         const zones = new Set<HTMLElement>();

@@ -91,19 +91,26 @@ const types = { application: 'Application', methode: 'Méthode', bac: 'Type bac'
         count.textContent = shown === 0 ? `${steps.length} étapes` : `${shown} sur ${steps.length}`;
       }
     };
+    // Quand le bouton utilisé disparaît (dernière étape), le focus passe sur la correction au lieu de se perdre.
+    const garderFocus = (cible: HTMLElement) => {
+      if (document.activeElement && (document.activeElement as HTMLElement).offsetParent) return;
+      cible.tabIndex = -1; cible.focus({ preventScroll: true });
+    };
     next.addEventListener('click', () => {
       shown++;
       const s = steps[shown - 1];
       s.classList.add('just');
       update();
+      garderFocus(s);
       if (shown === 1) track('exercice-ouvert', { exercice: exo.dataset.exo });
     });
-    all.addEventListener('click', () => { shown = steps.length; update(); track('correction-entiere', { exercice: exo.dataset.exo }); });
+    all.addEventListener('click', () => { shown = steps.length; update(); garderFocus(steps[0]); track('correction-entiere', { exercice: exo.dataset.exo }); });
     exo.querySelector('[data-hint]')?.addEventListener('click', (e) => {
       const box = exo.querySelector<HTMLElement>('[data-indice]');
       if (box) box.hidden = false;
       track('indice-exercice', { exercice: exo.dataset.exo });
       (e.currentTarget as HTMLElement).hidden = true;
+      if (box) garderFocus(box);
     });
   });
 </script>

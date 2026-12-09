@@ -172,6 +172,8 @@ const chaine = CHAINE;
         if (cur >= total) terminer();
         go(cur);
         root.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        // Au clavier, on garde la main : première réponse de la question suivante, ou le score.
+        (cur >= total ? fin.querySelector<HTMLElement>('button, a[href]') : qs[cur].querySelector<HTMLElement>('[data-c]'))?.focus({ preventScroll: true });
       });
     });
 
@@ -185,6 +187,7 @@ const chaine = CHAINE;
       });
       melangerTout(); tirer(); libelles(); go(0);
       root.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      qs[0].querySelector<HTMLElement>('[data-c]')?.focus({ preventScroll: true });
     });
 
     root.querySelector<HTMLButtonElement>('[data-partager]')!.addEventListener('click', async (ev) => {
