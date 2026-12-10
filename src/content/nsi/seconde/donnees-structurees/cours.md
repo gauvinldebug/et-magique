@@ -45,11 +45,17 @@ Les Misérables;Hugo;1862
 L'Étranger;Camus;1942
 ```
 
+Ce format a un grand avantage : n'importe quel programme sait le lire, du tableur au langage Python, et il passera encore dans vingt ans. Mais il ne contient que du texte. C'est au programme de comprendre que `1862` est un nombre et non un mot, et un petit défaut suffit à fausser les calculs : une date écrite `12/03/2024` sur une ligne et `2024-03-12` sur une autre, une virgule utilisée à la fois comme séparateur et dans un nombre décimal. Avant d'exploiter une table, on vérifie donc qu'elle est **homogène** : même format pour toutes les valeurs d'une colonne, pas de doublons, pas de cases vides oubliées.
+
 ## Trier, filtrer, croiser
 
-- **Trier** : ranger les lignes selon un descripteur (par année croissante).
-- **Filtrer** : ne garder que les lignes qui vérifient une condition (les livres d'avant 1900).
-- **Croiser** : rapprocher deux tables qui partagent un descripteur. Croiser des données apparemment anodines peut permettre d'identifier une personne.
+Trois opérations suffisent pour répondre à la plupart des questions que l'on pose à une table.
+
+- **Trier**, c'est ranger les lignes selon un descripteur : par année croissante, par nom dans l'ordre alphabétique. Le tri ne supprime rien, il change seulement l'ordre, ce qui permet de trouver vite le plus ancien ou le plus grand.
+- **Filtrer**, c'est ne garder que les lignes qui vérifient une condition : les livres parus avant 1900, les élèves absents le lundi. On peut combiner plusieurs conditions (avant 1900 **et** écrits par Hugo).
+- **Croiser**, c'est rapprocher deux tables qui partagent un descripteur. Avec une table des élèves (nom, classe) et une table des notes (nom, matière, note), le descripteur commun `nom` permet de connaître les notes de toute une classe.
+
+<mark>Croiser des données apparemment anodines peut permettre d'identifier une personne.</mark> Une chercheuse américaine, Latanya Sweeney, a montré vers l'an 2000 que la date de naissance, le sexe et le code postal suffisent à identifier une grande majorité des habitants des États-Unis. Un fichier médical « anonyme », dont on a seulement retiré les noms, peut ainsi être recoupé avec une liste électorale qui contient les mêmes trois informations. C'est pourquoi la loi encadre strictement le croisement de fichiers contenant des données personnelles.
 
 ## Les métadonnées
 
@@ -58,6 +64,8 @@ L'Étranger;Camus;1942
 Les **métadonnées** sont des données qui décrivent d'autres données : la date et le lieu d'une photo, l'auteur d'un document, la taille d'un fichier.
 
 </div>
+
+Elles sont très utiles pour ranger et retrouver : c'est grâce à elles que ton téléphone classe les photos par date et par lieu. Mais elles voyagent avec le fichier, souvent sans qu'on le sache. Une photo prise avec un téléphone peut contenir les **coordonnées GPS** de l'endroit exact où elle a été prise. Publiée telle quelle, une photo prise dans ta chambre peut révéler ton adresse. La plupart des réseaux sociaux effacent ces informations à la publication, mais pas toutes les applications : un fichier envoyé par message ou par mail les garde en général.
 
 ## Où sont stockées les données ?
 

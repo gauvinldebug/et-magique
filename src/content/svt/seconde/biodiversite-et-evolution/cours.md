@@ -36,7 +36,11 @@ Ces trois niveaux changent au cours du temps. Les fossiles montrent que la plupa
 
 ## Des parentés entre espèces
 
-Les espèces partagent des caractères hérités d'**ancêtres communs**. Plus deux espèces partagent de caractères hérités, plus elles sont proches. On les représente par un **arbre de parenté**.
+Les espèces partagent des caractères hérités d'**ancêtres communs**. Le chat, le lézard et toi avez une colonne vertébrale et quatre membres : ce n'est pas une coïncidence, c'est l'héritage d'un ancêtre commun qui possédait déjà ces caractères. En revanche, seuls le chat et toi avez des poils et des mamelles : vous les tenez d'un ancêtre commun plus récent, que le lézard ne partage pas.
+
+<mark>Plus deux espèces partagent de caractères hérités d'un ancêtre commun, plus elles sont proches.</mark> On représente ces relations par un **arbre de parenté** : les espèces actuelles sont au bout des branches, et chaque point de séparation (un nœud) représente un ancêtre commun, avec les caractères nouveaux qui sont apparus chez lui.
+
+Un arbre de parenté ne dit pas qu'une espèce descend d'une autre espèce actuelle. L'humain ne descend pas du chimpanzé : les deux ont un ancêtre commun, ni humain ni chimpanzé, qui vivait il y a environ 7 millions d'années.
 
 ## Ce qui fait changer les populations
 
@@ -50,6 +54,22 @@ Les **mutations** créent de nouveaux allèles, au hasard. Ensuite, la fréquenc
 </div>
 
 <mark>Les papillons n'ont pas changé de couleur : ce sont les sombres, déjà présents, qui ont été moins mangés par les oiseaux et ont eu plus de descendants.</mark>
+
+**La dérive en exemple.** Imagine une population de 20 fleurs, dont 10 rouges et 10 blanches, sur une petite île. Un éboulement détruit par hasard 8 fleurs blanches : la génération suivante sera surtout rouge, sans que le rouge apporte le moindre avantage. Dans une population de 20 000 fleurs, un accident de ce genre ne changerait presque rien. C'est pourquoi la dérive est surtout forte dans les **petites populations**.
+
+## Exemple guidé
+
+**Énoncé.** On compare quatre animaux : la truite, le lézard, le chat et l'humain. Tous ont une colonne vertébrale. Le lézard, le chat et l'humain ont quatre membres. Seuls le chat et l'humain ont des poils et des mamelles. Quelles sont les deux espèces les plus proches ? Construis l'arbre de parenté.
+
+**Étape 1 : faire le tableau.** On note, pour chaque espèce, la présence ou l'absence de chaque caractère. Le caractère « colonne vertébrale » est partagé par tous ; « quatre membres » par trois espèces ; « poils et mamelles » par deux.
+
+**Étape 2 : regrouper.** Le groupe le plus restreint qui partage un caractère est {chat, humain} : ce sont les plus proches parents, avec un ancêtre commun exclusif qui avait déjà poils et mamelles.
+
+**Étape 3 : emboîter.** On ajoute le lézard, qui partage avec eux les quatre membres : on obtient le groupe {lézard, chat, humain}. Puis la truite, qui partage seulement la colonne vertébrale.
+
+**Étape 4 : lire l'arbre.** Sur l'arbre, la truite se sépare en premier, puis le lézard, puis le chat et l'humain se séparent en dernier. Chaque nœud porte le caractère apparu chez l'ancêtre commun : colonne vertébrale, puis quatre membres, puis poils et mamelles.
+
+**Le piège à éviter** : on ne dit pas « l'humain descend du chat » ni « le chat est plus évolué que le lézard ». Les quatre espèces actuelles sont toutes au bout de branches, après la même durée d'évolution.
 
 ## Qu'est-ce qu'une espèce ?
 
