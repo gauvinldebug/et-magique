@@ -62,23 +62,16 @@ $$
 E = P \times t
 $$
 
-- $P$ en W et $t$ en secondes : $E$ en **joules** (J).
-- $P$ en kW et $t$ en heures : $E$ en **kilowattheures** (kWh).
+| Puissance | Durée | Énergie |
+|---|---|---|
+| watts (W) | secondes (s) | joules (J) |
+| kilowatts (kW) | heures (h) | kilowattheures (kWh) |
 
-$1\ \mathrm{kWh} = 1000\ \mathrm{W} \times 3600\ \mathrm{s} = 3{,}6 \times 10^{6}\ \mathrm{J}$.
+$1\ \mathrm{kWh} = 1\,000\ \mathrm{W} \times 3\,600\ \mathrm{s} = 3{,}6 \times 10^{6}\ \mathrm{J}$.
 
 </div>
 
-Le fournisseur d'électricité facture en kWh. Le **compteur** mesure l'énergie consommée dans le logement.
-
-## La surcharge et la sécurité
-
-Dans une maison, les appareils sont branchés **en dérivation** : ils reçoivent tous 230 V, et leurs intensités **s'additionnent** dans le fil principal.
-
-Si on branche trop d'appareils sur la même prise multiple, l'intensité devient trop grande, les fils **chauffent** : c'est la **surcharge**, qui peut provoquer un incendie. Le **disjoncteur** (ou le fusible) coupe le courant quand l'intensité dépasse une valeur maximale, par exemple 16 A.
-
-Pour trouver l'intensité dans un appareil : $I = \dfrac{P}{U}$.
-
+L'énergie, c'est la puissance multipliée par la durée de fonctionnement : c'est la quantité d'eau dans la baignoire. Le **joule** est l'unité du système international, mais il est minuscule : un four de 2 000 W en consomme 2 000 chaque seconde. Les fournisseurs d'électricité facturent donc en **kilowattheures**, et le **compteur** du logement mesure l'énergie consommée dans cette unité. Une ampoule LED de 10 W allumée 100 heures consomme 1 kWh, autant qu'un four de 2 000 W en une demi-heure.
 
 ## Lire une plaque signalétique
 
@@ -94,16 +87,13 @@ Sous chaque appareil électrique, une petite étiquette donne ses **valeurs nomi
 
 On en déduit l'intensité qui le traverse : $I = \dfrac{P}{U} = \dfrac{1\,800}{230} \approx 7{,}8\ \mathrm{A}$.
 
-## Deux unités pour l'énergie
+## La surcharge et la sécurité
 
-L'énergie se calcule avec $E = P \times t$, et l'unité dépend des unités choisies :
+Dans une maison, les appareils sont branchés **en dérivation** : ils reçoivent tous 230 V, et leurs intensités **s'additionnent** dans le fil principal.
 
-| Puissance | Durée | Énergie |
-|---|---|---|
-| watts (W) | secondes (s) | joules (J) |
-| kilowatts (kW) | heures (h) | kilowattheures (kWh) |
+Si on branche trop d'appareils sur la même prise multiple, l'intensité devient trop grande, les fils **chauffent** : c'est la **surcharge**, qui peut provoquer un incendie. Le **disjoncteur** (ou le fusible) coupe le courant quand l'intensité dépasse une valeur maximale, par exemple 16 A.
 
-Le **joule** est l'unité du système international, mais il est minuscule : un four de 2 000 W en consomme 2 000 chaque seconde. Les fournisseurs d'électricité facturent donc en **kilowattheures**. On retient : $1\ \mathrm{kWh} = 1\,000\ \mathrm{W} \times 3\,600\ \mathrm{s} = 3\,600\,000\ \mathrm{J}$.
+C'est pour cela qu'on évite de brancher un radiateur et un four sur la même multiprise : $\dfrac{2\,000 + 2\,500}{230} \approx 19{,}6$ A, plus que les 16 A d'une prise ordinaire.
 
 ## Calculer le coût
 

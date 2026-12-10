@@ -35,17 +35,21 @@ Le pétrole, le gaz et le charbon sont le garde-manger : ils se sont formés en 
 |---|---|
 | pétrole | Soleil |
 | gaz naturel | vent |
-| charbon | eau qui coule (rivières, barrages, marées) |
-| uranium (centrales nucléaires) | bois et déchets végétaux (biomasse) |
+| charbon | eau qui coule (rivières, marées) |
+| uranium (centrales nucléaires) | bois (biomasse) |
 | | chaleur de la Terre (géothermie) |
 
 </div>
 
-Le pétrole, le gaz et le charbon sont des combustibles **fossiles** : en brûlant, ils rejettent du dioxyde de carbone, qui renforce l'effet de serre et réchauffe le climat.
+Le pétrole, le gaz et le charbon sont des combustibles **fossiles** : ils viennent d'êtres vivants enfouis il y a des millions d'années. En brûlant, ils rejettent du dioxyde de carbone, qui renforce l'effet de serre et réchauffe le climat. Le bois est renouvelable à condition de replanter les arbres qu'on coupe.
+
+## Le Soleil, à l'origine de presque tout
+
+Remonte n'importe quelle source : le bois vient d'arbres qui ont poussé grâce à la lumière du Soleil ; le pétrole et le charbon viennent d'êtres vivants qui, eux aussi, dépendaient du Soleil ; le vent naît des différences de température que le Soleil crée dans l'air ; la pluie qui remplit les barrages vient de l'eau évaporée par le Soleil. Seules quelques sources, comme l'uranium des centrales nucléaires ou la chaleur interne de la Terre, n'en dépendent pas.
 
 ## Les formes d'énergie
 
-L'énergie peut prendre plusieurs formes :
+Une source fournit de l'énergie, qui peut prendre plusieurs **formes** :
 
 - énergie **thermique** (la chaleur) ;
 - énergie **électrique** ;
@@ -53,53 +57,23 @@ L'énergie peut prendre plusieurs formes :
 - énergie **de mouvement** (une éolienne qui tourne, une voiture qui roule) ;
 - énergie **chimique** (stockée dans les aliments, l'essence, les piles).
 
-## Convertir l'énergie
-
-<div class="etape o">
-
-Un **convertisseur** transforme une forme d'énergie en une autre.
-
-- Une **éolienne** : énergie de mouvement du vent → énergie électrique.
-- Un **panneau solaire** : énergie lumineuse → énergie électrique.
-- Une **lampe** : énergie électrique → énergie lumineuse (et un peu de chaleur).
-- Un **moteur électrique** : énergie électrique → énergie de mouvement.
-
-</div>
-
-On représente le trajet de l'énergie par une **chaîne d'énergie** : la source, puis les convertisseurs, puis l'usage. Exemple : vent → éolienne → électricité → lampe → lumière.
-
-À chaque conversion, une partie de l'énergie est « perdue », le plus souvent en chaleur. Une ampoule à incandescence chauffe beaucoup, une LED beaucoup moins : elle gaspille moins.
-
-## Économiser l'énergie
-
-- Éteindre la lumière en quittant une pièce.
-- Ne pas laisser les appareils en veille.
-- Baisser un peu le chauffage et bien fermer les fenêtres.
-- Préférer la marche, le vélo ou les transports en commun pour les petits trajets.
-
+Attention : l'électricité n'est pas une source, c'est une forme d'énergie. Elle est fabriquée à partir d'une source, dans une centrale, un panneau solaire ou une éolienne.
 
 ## La chaîne d'énergie
 
-Pour décrire un appareil, on dessine sa **chaîne d'énergie** : l'énergie **entre** sous une forme, l'appareil la **convertit**, et elle **ressort** sous une ou plusieurs autres formes.
+Un **convertisseur** transforme une forme d'énergie en une autre. Pour décrire un appareil, on dessine sa **chaîne d'énergie** : l'énergie **entre** sous une forme, l'appareil la **convertit**, et elle **ressort** sous une ou plusieurs autres formes.
 
-<div class="etape o">
-
-- **Lampe de poche** : énergie chimique (pile) → énergie électrique → lumière, et un peu de chaleur.
-- **Éolienne** : énergie du vent (mouvement) → énergie électrique.
-- **Panneau solaire** : lumière du Soleil → énergie électrique.
+- **Éolienne** : énergie de mouvement du vent → énergie électrique.
+- **Panneau solaire** : énergie lumineuse → énergie électrique.
+- **Lampe de poche** : énergie chimique de la pile → énergie électrique → lumière, et un peu de chaleur.
+- **Moteur électrique** : énergie électrique → énergie de mouvement.
 - **Toi, à vélo** : énergie chimique des aliments → mouvement, et chaleur.
 
-</div>
-
-Dans chaque conversion, une partie de l'énergie part sous une forme **non souhaitée**, presque toujours en chaleur. Une ampoule à incandescence chauffait beaucoup et éclairait peu ; une lampe à DEL convertit bien plus d'énergie en lumière, c'est pour cela qu'elle consomme moins.
+À chaque conversion, une partie de l'énergie part sous une forme **non souhaitée**, presque toujours en chaleur. Une ampoule à incandescence chauffait beaucoup et éclairait peu ; une lampe à DEL convertit bien plus d'énergie en lumière : c'est pour cela qu'elle consomme moins pour éclairer autant.
 
 ## L'énergie ne disparaît pas
 
-L'énergie ne se crée pas et ne se détruit pas : elle **change de forme**. Quand on dit qu'on « consomme » de l'énergie, on la transforme en une forme qu'on ne sait plus utiliser, souvent une chaleur dispersée dans la pièce.
-
-## Le Soleil, à l'origine de presque tout
-
-Remonte n'importe quelle source : le bois vient d'arbres qui ont poussé grâce à la lumière du Soleil ; le pétrole et le charbon viennent d'êtres vivants enfouis il y a des millions d'années ; le vent naît des différences de température que le Soleil crée dans l'air ; la pluie qui remplit les barrages vient de l'eau évaporée par le Soleil. Seules quelques sources, comme l'uranium des centrales nucléaires ou la chaleur interne de la Terre, n'en dépendent pas.
+L'énergie ne se crée pas et ne se détruit pas : elle **change de forme**. Quand on dit qu'on « consomme » de l'énergie, on la transforme en une forme qu'on ne sait plus utiliser, souvent une chaleur dispersée dans la pièce. C'est pour cela qu'il faut sans cesse en fournir à nouveau.
 
 ## Document : un parc éolien en mer
 
@@ -111,6 +85,15 @@ Remonte n'importe quelle source : le bois vient d'arbres qui ont poussé grâce 
 **Ce que montre ce document** : une vingtaine d'éoliennes sont installées en mer, sur un haut-fond, en arc de cercle. Le vent fait tourner leurs pales. En mer, le vent souffle plus fort et plus régulièrement que sur terre.
 
 **Ce qu'il faut comprendre** : le vent est une source d'énergie **renouvelable** : il ne s'épuise pas, car il est sans cesse produit par le Soleil qui chauffe l'air de façon inégale. L'éolienne convertit l'énergie de mouvement du vent en énergie électrique. Mais elle ne produit que quand il y a du vent : il faut donc d'autres sources pour prendre le relais.
+
+## Économiser l'énergie
+
+Puisque chaque usage demande de puiser dans une source, économiser l'énergie, c'est ménager les sources et le climat :
+
+- éteindre la lumière en quittant une pièce ;
+- ne pas laisser les appareils en veille ;
+- baisser un peu le chauffage et bien fermer les fenêtres ;
+- préférer la marche, le vélo ou les transports en commun pour les petits trajets.
 
 ## Exemple guidé
 
