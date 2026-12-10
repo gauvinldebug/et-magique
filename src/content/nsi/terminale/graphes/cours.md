@@ -36,6 +36,12 @@ Un **graphe** est formé de **sommets** reliés par des **arêtes**.
 
 </div>
 
+**Orienté ou non ?** Tout dépend de la nature du lien. Sur un réseau où l'amitié est réciproque, si A est ami avec B, B est ami avec A : le graphe est **non orienté**. Sur un réseau où l'on « suit » des comptes, A peut suivre B sans que B suive A : le graphe est **orienté**. De même, un plan de rues avec des sens interdits est un graphe orienté.
+
+**Pondéré ou non ?** Pour savoir seulement si deux villes sont reliées, l'arête suffit. Pour trouver le trajet le plus court, il faut connaître la longueur de chaque route : on place un **poids** sur chaque arête. C'est ce que font les protocoles de routage étudiés dans le chapitre sur les réseaux, où le poids est un coût lié au débit de la liaison.
+
+**Connexe.** Un graphe non orienté est **connexe** quand on peut aller de n'importe quel sommet à n'importe quel autre en suivant des arêtes. Un réseau informatique doit être connexe, sinon certaines machines ne peuvent pas communiquer.
+
 ## Matrice d'adjacence
 
 Les sommets sont numérotés de 0 à $n - 1$. La case $(i, j)$ vaut 1 s'il y a une arête de $i$ vers $j$, 0 sinon.
@@ -60,6 +66,31 @@ g = {
 len(g["A"])   # degré de A : 2
 ```
 
+## Graphes orientés et pondérés en Python
+
+Les deux représentations s'adaptent sans difficulté.
+
+Pour un graphe **orienté**, on n'écrit l'arc que dans un sens. La matrice n'est alors plus symétrique en général, et dans la liste d'adjacence, `g["A"]` contient seulement les sommets vers lesquels part une flèche depuis A.
+
+```python
+suit = {
+    "A": ["B"],      # A suit B
+    "B": [],         # B ne suit personne
+    "C": ["A", "B"],
+}
+```
+
+Pour un graphe **pondéré**, la matrice contient le poids au lieu de 1 (et une valeur spéciale, souvent l'infini, quand il n'y a pas d'arête). Dans la liste d'adjacence, on associe à chaque voisin son poids, par exemple avec un dictionnaire de dictionnaires :
+
+```python
+routes = {
+    "Lyon":   {"Paris": 465, "Marseille": 315},
+    "Paris":  {"Lyon": 465},
+    "Marseille": {"Lyon": 315},
+}
+routes["Lyon"]["Paris"]   # 465 km
+```
+
 ## Laquelle choisir ?
 
 | | Matrice | Liste d'adjacence |
@@ -67,8 +98,11 @@ len(g["A"])   # degré de A : 2
 | savoir si A et B sont reliés | immédiat | parcourir les voisins de A |
 | mémoire | $n^2$ cases | proportionnelle au nombre d'arêtes |
 
-<mark>Pour un grand graphe avec peu de liens (un réseau social), la liste d'adjacence est bien plus économe.</mark>
+La **matrice** répond instantanément à la question « A et B sont-ils reliés ? » : il suffit de lire la case `M[a][b]`. En revanche, elle réserve une case pour **chaque couple** de sommets, même quand ils ne sont pas reliés. Avec 1 000 sommets, cela fait un million de cases.
 
+La **liste d'adjacence** ne stocke que les liens qui existent. Pour savoir si A et B sont voisins, il faut parcourir les voisins de A, ce qui est plus lent si A en a beaucoup. Mais pour énumérer les voisins d'un sommet, ce que font tous les parcours de graphe, elle est idéale : on les a directement, sans parcourir une ligne pleine de zéros.
+
+<mark>Pour un grand graphe avec peu de liens (un réseau social), la liste d'adjacence est bien plus économe.</mark> Chaque personne a quelques centaines d'amis, pas des millions : une matrice serait remplie presque uniquement de zéros.
 
 ## Une propriété utile : la somme des degrés
 
@@ -118,7 +152,7 @@ g = {"A": ["B", "C"],
 
 ## Retour au problème
 
-<mark>Les sommets sont les personnes, les villes ou les pages, les arêtes sont les liens.</mark> Avec cette représentation, chercher un chemin ou un cycle devient un parcours du graphe.
+<mark>Les sommets sont les personnes, les villes ou les pages, les arêtes sont les liens.</mark> Selon le problème, on choisit un graphe orienté ou non, pondéré ou non, puis une représentation : la matrice si l'on teste souvent l'existence d'un lien dans un petit graphe, la liste d'adjacence pour un grand graphe peu relié. Une fois le graphe en mémoire, chercher un chemin ou détecter un cycle devient un **parcours** du graphe, en largeur ou en profondeur : c'est l'objet du chapitre suivant.
 
 ## Les pièges
 

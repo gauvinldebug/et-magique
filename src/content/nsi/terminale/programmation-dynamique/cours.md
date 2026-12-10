@@ -75,6 +75,13 @@ def rendu(pieces, somme):
 
 <mark>On essaie toutes les pièces pour chaque somme, mais chaque sous-somme n'est calculée qu'une fois.</mark>
 
+**Suivons le tableau à la main.** On remplit `nb` de 0 à 12. Pour les sommes de 1 à 5, seule la pièce de 1 est utilisable : `nb[s] = s`. Pour 6, on peut prendre une pièce de 6 et il reste 0 : `nb[6] = nb[0] + 1 = 1`. Les sommes de 7 à 9 valent alors 2, 3 et 4 (une pièce de 6 plus des pièces de 1). Pour 10, la pièce de 10 donne `nb[10] = 1`. Pour 11 : avec la pièce de 10, il reste 1, d'où `nb[1] + 1 = 2`. Enfin pour 12, on compare trois possibilités :
+
+- avec une pièce de 1, il reste 11 : `nb[11] + 1 = 3` ;
+- avec une pièce de 6, il reste 6 : `nb[6] + 1 = 2` ;
+- avec une pièce de 10, il reste 2 : `nb[2] + 1 = 3`.
+
+Le minimum est 2 : c'est bien 6 + 6. Le glouton s'est trompé parce qu'il a choisi la pièce de 10 sans regarder ce qu'il restait ensuite ; la programmation dynamique, elle, compare toutes les dernières pièces possibles en s'appuyant sur des résultats déjà sûrs.
 
 ## Un autre exemple : compter les chemins dans une grille
 
@@ -95,6 +102,15 @@ def nb_chemins(n, m):
 ```
 
 Pour une grille $3 \times 3$, on trouve 6 chemins. La version récursive naïve recalculerait les mêmes cases des milliers de fois sur une grande grille ; le tableau calcule chaque case **une seule fois**, soit $n \times m$ opérations.
+
+## Reconnaître un problème de programmation dynamique
+
+Deux signes doivent être réunis.
+
+1. **La solution se construit à partir de solutions de sous-problèmes plus petits.** Le meilleur rendu pour 12 s'obtient à partir du meilleur rendu pour 11, 6 ou 2. Le nombre de chemins vers une case s'obtient à partir des deux cases voisines. On écrit cette relation sous forme d'une formule, comme $F_n = F_{n-1} + F_{n-2}$ : c'est le cœur du travail.
+2. **Les mêmes sous-problèmes reviennent plusieurs fois.** C'est ce qui distingue la programmation dynamique de « diviser pour régner ». Dans le tri fusion, les deux moitiés d'un tableau sont indépendantes : on ne les recalcule jamais. Dans Fibonacci, $F_{38}$ sert à la fois pour $F_{40}$ et pour $F_{39}$ : sans mémoire, on le recalcule.
+
+Une fois la relation trouvée, il reste à choisir entre la version **descendante** (récursive avec mémo, proche de la formule) et la version **ascendante** (boucle qui remplit un tableau dans l'ordre, sans risque de dépasser la limite de récursion de Python).
 
 ## Exemple guidé
 

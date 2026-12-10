@@ -42,12 +42,18 @@ Ton corps est équipé d'un réseau de téléphones. Les capteurs (yeux, peau, o
 
 </div>
 
-Le message nerveux peut circuler à plus de 100 m/s dans certaines fibres. Entre deux neurones, il passe par une **synapse**, où des molécules chimiques, les **neurotransmetteurs**, prennent le relais.
+Le message nerveux peut circuler à plus de 100 m/s dans certaines fibres. Pourtant, entre la vue de la balle et le geste, il se passe environ deux dixièmes de seconde. Pourquoi ? Parce que le message ne fait pas un trajet d'un seul tenant : il passe d'un neurone à l'autre, et à chaque passage il doit franchir une **synapse**.
+
+Une synapse est une zone de contact entre deux neurones, séparés par un espace minuscule. Le message électrique ne peut pas sauter cet espace. À l'extrémité du premier neurone, il déclenche la libération de molécules chimiques, les **neurotransmetteurs**, qui traversent l'espace et se fixent sur le neurone suivant, où elles font naître un nouveau message électrique. Ce relais chimique prend un peu de temps, et surtout il peut être perturbé par des substances qui imitent ou bloquent les neurotransmetteurs.
 
 ## Réflexe et mouvement volontaire
 
-- Un **réflexe** est une réponse **automatique, rapide et involontaire**. Quand le médecin tape sous ton genou avec un marteau, ta jambe se lève toute seule : le message va jusqu'à la **moelle épinière**, qui renvoie directement l'ordre au muscle, sans passer par le cerveau.
-- Un **mouvement volontaire** est décidé par le **cerveau**. Il est plus lent, mais adaptable.
+Tous les mouvements ne passent pas par le même chemin.
+
+- Un **réflexe** est une réponse **automatique, rapide et involontaire**. Quand le médecin tape sous ton genou avec un marteau, ta jambe se lève toute seule : le message va jusqu'à la **moelle épinière**, qui renvoie directement l'ordre au muscle, sans passer par le cerveau. Le trajet est court et comporte très peu de synapses, d'où la rapidité. Retirer sa main d'une plaque brûlante fonctionne de la même façon : la main part avant même que tu aies senti la douleur, qui arrive au cerveau un instant plus tard.
+- Un **mouvement volontaire** est décidé par le **cerveau**. Le message monte jusqu'au cortex, qui analyse la situation et choisit la réponse, puis redescend par la moelle épinière vers les muscles. Le trajet est plus long et passe par beaucoup plus de synapses : c'est plus lent, mais adaptable. Pour attraper la balle, tu dois estimer sa trajectoire et placer ta main au bon endroit, ce qu'aucun réflexe ne sait faire.
+
+Le réflexe protège, le mouvement volontaire permet d'agir avec précision. Avec l'entraînement, un geste volontaire répété des milliers de fois devient plus rapide et plus sûr : c'est ce que fait un gardien de but.
 
 ## Le cerveau
 
@@ -73,11 +79,15 @@ En 1861, le médecin français Paul Broca examine un patient qui comprend ce qu'
 
 ## Exemple guidé : le test de la règle
 
-Un camarade lâche une règle sans prévenir, tu dois la rattraper. Elle a parcouru 20 cm avant que tu la saisisses. Que mesure-t-on ?
+**Énoncé (type brevet).** Un camarade lâche une règle sans prévenir, tu dois la rattraper entre le pouce et l'index. Elle a parcouru 20 cm avant que tu la saisisses. Après une nuit de quatre heures de sommeil, la même expérience donne 30 cm. Explique ces résultats.
 
-1. Le temps entre le moment où tu **vois** la règle partir et celui où tes doigts se **ferment** : c'est le **temps de réaction**.
-2. Une chute de 20 cm correspond à environ 0,2 seconde.
-3. Si on refait le test après une nuit trop courte, la règle tombe souvent plus bas.
+**Étape 1 : décrire le trajet du message.** L'œil (récepteur) capte le départ de la règle et produit un message nerveux. Le nerf optique le conduit au cerveau (centre nerveux), qui commande la fermeture des doigts. Un message part par la moelle épinière et un nerf moteur jusqu'aux muscles de la main, qui se contractent.
+
+**Étape 2 : relier la distance au temps.** Plus le trajet du message prend de temps, plus la règle tombe longtemps, donc loin. Une chute de 20 cm correspond à environ 0,2 seconde : c'est le **temps de réaction**.
+
+**Étape 3 : interpréter la différence.** Après une nuit trop courte, la règle tombe de 30 cm : le temps de réaction a augmenté. Le manque de sommeil diminue l'attention et ralentit le travail du cerveau, qui met plus longtemps à analyser l'information et à commander le geste.
+
+**Étape 4 : conclure.** Il s'agit d'un mouvement **volontaire**, qui passe par le cerveau ; c'est pourquoi il est sensible à la fatigue. La même expérience après avoir consommé de l'alcool donnerait aussi une chute plus longue : c'est la raison pour laquelle fatigue et alcool sont si dangereux au volant, où un retard de quelques dixièmes de seconde se traduit par plusieurs mètres parcourus avant de freiner.
 
 ## Retour au problème
 
