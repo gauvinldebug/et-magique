@@ -20,43 +20,17 @@ Un chêne de plusieurs tonnes est né d'un gland de quelques grammes. D'où vien
 
 ## L'idée : la cuisine solaire
 
-Une feuille est une petite cuisine qui marche à l'énergie solaire. Ses ingrédients : l'eau et les sels minéraux montés depuis les racines, et le dioxyde de carbone pris dans l'air. Avec la lumière comme cuisinière, elle fabrique sa propre nourriture : de la matière organique.
+Une feuille est une petite cuisine qui marche à l'énergie solaire. Ses ingrédients : l'eau et les sels minéraux montés depuis les racines, et le dioxyde de carbone pris dans l'air. Avec la lumière comme source d'énergie, elle fabrique sa propre nourriture : de la matière organique.
 
 <div class="encadre">
 
 **Matière minérale** : eau, sels minéraux, dioxyde de carbone. Elle ne vient pas d'un être vivant.
+
 **Matière organique** : matière fabriquée par les êtres vivants (sucres, amidon, protéines, graisses).
+
 **Photosynthèse** : fabrication de matière organique par les parties vertes de la plante, à partir de matière minérale, grâce à la lumière. Elle rejette du dioxygène.
 
 </div>
-
-## Ce dont la plante a besoin
-
-<div class="etape o">
-
-- **De l'eau**, puisée dans le sol par les **poils absorbants** des racines.
-- **Des sels minéraux** (azote, phosphore, potassium), dissous dans l'eau du sol. Ce sont eux qu'on apporte avec les engrais.
-- **Du dioxyde de carbone**, pris dans l'air par de minuscules orifices des feuilles, les **stomates**.
-- **De la lumière**, captée par la **chlorophylle** des chloroplastes.
-
-</div>
-
-Une plante vert pâle et chétive manque souvent de lumière ou de sels minéraux.
-
-## Le trajet des ingrédients
-
-- L'eau et les sels minéraux forment la **sève brute**. Elle monte des racines jusqu'aux feuilles par des vaisseaux.
-- Dans les feuilles, la photosynthèse fabrique des sucres. Ils partent dans la **sève élaborée**, qui les distribue à toute la plante : racines, fruits, graines, où ils sont stockés sous forme d'**amidon**.
-
-## Le test de l'amidon
-
-<div class="encadre">
-
-L'**eau iodée** colore l'amidon en **bleu-noir**.
-
-</div>
-
-Expérience : on cache une partie d'une feuille avec un cache opaque, on laisse la plante au soleil, puis on décolore la feuille et on la plonge dans l'eau iodée. Seule la partie éclairée devient bleu-noir : **sans lumière, pas d'amidon**. Avec une feuille panachée (vert et blanc), seules les zones vertes se colorent : **sans chlorophylle, pas d'amidon**.
 
 ## Document : le saule de Van Helmont
 
@@ -69,40 +43,49 @@ Au XVIIe siècle, le médecin flamand Jan Baptist Van Helmont plante une jeune p
 
 **Ce que montre ce document** : la plante n'a pas « mangé » la terre. Van Helmont en conclut, à tort, que toute la matière venait de l'eau. On sait aujourd'hui que l'eau compte, mais que l'essentiel de la masse sèche vient du **dioxyde de carbone de l'air**, transformé par la photosynthèse. La petite perte de terre correspond aux sels minéraux.
 
-
 ## Les besoins d'une plante verte
 
-Pour fabriquer sa propre matière, une plante verte a besoin de :
+Pour fabriquer sa propre matière, une plante verte a besoin de quatre choses :
 
-- **lumière**, captée par les feuilles ;
-- **dioxyde de carbone**, prélevé dans l'air par les feuilles ;
-- **eau** et **sels minéraux**, puisés dans le sol par les racines.
+- **de l'eau**, puisée dans le sol par les **poils absorbants** des racines ;
+- **des sels minéraux** (azote, phosphore, potassium), dissous dans l'eau du sol ;
+- **du dioxyde de carbone**, pris dans l'air par de minuscules orifices des feuilles, les **stomates** ;
+- **de la lumière**, captée par la **chlorophylle**, le pigment vert des feuilles.
 
-On dit qu'elle est **autotrophe** : elle produit sa matière organique à partir de matière minérale. Les animaux, eux, sont **hétérotrophes** : ils doivent manger d'autres êtres vivants.
+On dit que la plante est **autotrophe** : elle produit sa matière organique à partir de matière minérale. Les animaux, eux, sont **hétérotrophes** : ils doivent manger d'autres êtres vivants. Une plante vert pâle et chétive manque souvent de lumière ou de sels minéraux.
 
-## Le trajet de l'eau
+## Le trajet de l'eau et des sucres
 
-L'eau entre par les **poils absorbants** des racines, monte dans les **vaisseaux** de la tige (c'est la **sève brute**, eau et sels minéraux), puis s'évapore en partie par les feuilles. On le montre en plaçant une tige de céleri dans de l'eau colorée : les vaisseaux se colorent en quelques heures.
+L'eau entre par les poils absorbants des racines. Avec les sels minéraux dissous, elle forme la **sève brute**, qui monte jusqu'aux feuilles dans des **vaisseaux**. Une partie de cette eau s'évapore ensuite par les stomates des feuilles, ce qui aspire la sève vers le haut. On le montre en plaçant une tige de céleri dans de l'eau colorée : en quelques heures, les vaisseaux se colorent jusqu'aux feuilles.
 
-## Une expérience à interpréter
+Dans les feuilles, la photosynthèse fabrique des sucres. Ils partent dans la **sève élaborée**, qui les distribue à toute la plante : racines, tiges, fruits, graines. Ils y servent à grandir, ou sont stockés sous forme d'**amidon**, comme dans la pomme de terre ou le grain de blé.
 
-On place une plante à l'obscurité pendant deux jours, puis on couvre une partie d'une feuille avec du papier aluminium et on l'expose à la lumière. Le test à l'**eau iodée** colore en bleu-noir les zones contenant de l'**amidon**.
+## Le test de l'amidon
+
+<div class="encadre">
+
+L'**eau iodée** colore l'amidon en **bleu-noir**. Sans amidon, elle reste jaune-orangé.
+
+</div>
+
+Expérience : on place une plante à l'obscurité pendant deux jours, pour qu'elle épuise ses réserves d'amidon. Puis on couvre une partie d'une feuille avec du papier aluminium et on l'expose à la lumière. On décolore ensuite la feuille dans l'alcool chaud et on la plonge dans l'eau iodée.
 
 - La partie éclairée devient bleu-noir : elle a fabriqué de l'amidon.
-- La partie cachée reste jaune-orangé : sans lumière, pas de production.
+- La partie cachée reste jaune-orangé : <mark>sans lumière, pas de production de matière organique.</mark>
 
-Conclusion : la plante n'a fabriqué de matière organique **qu'à la lumière**.
+Avec une feuille panachée, verte et blanche, seules les zones vertes se colorent : sans chlorophylle, pas d'amidon non plus.
 
 ## Les engrais
 
-Les sels minéraux (azote, phosphore, potassium) sont indispensables à la croissance. Les **engrais** en apportent quand le sol en manque, mais en excès, ils sont emportés par la pluie et polluent les rivières.
+Les sels minéraux sont indispensables à la croissance, mais une récolte les emporte avec elle. Les **engrais** en apportent quand le sol en manque. En excès, ils sont entraînés par la pluie et polluent les rivières, où ils font proliférer les algues.
 
 ## Retour au problème
 
-<mark>La matière du chêne vient surtout de l'air et de l'eau</mark>, transformés grâce à la lumière. Le sol fournit l'eau et une petite quantité de sels minéraux, indispensables mais légers.
+<mark>La matière du chêne vient surtout de l'air et de l'eau</mark>, transformés grâce à la lumière par la photosynthèse. Le sol fournit l'eau et une petite quantité de sels minéraux, indispensables mais légers : c'est pour cela que la terre du pot de Van Helmont n'a presque pas diminué.
 
 ## Les pièges
 
 - Une plante ne se nourrit pas de terre.
 - Seules les parties vertes font la photosynthèse.
+- Sève brute vers le haut (eau et sels minéraux), sève élaborée partout (sucres).
 - La plante respire aussi, jour et nuit : elle consomme du dioxygène comme les animaux.
