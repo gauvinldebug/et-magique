@@ -89,6 +89,20 @@ Les atomes de carbone de ton corps et l'oxygène que tu respires ont été fabri
 
 **Ce qu'il faut comprendre.** La lumière des galaxies les plus lointaines a voyagé pendant plus de **13 milliards d'années** avant d'arriver jusqu'à nous : on les voit telles qu'elles étaient peu après la naissance de l'Univers. Regarder loin, c'est donc regarder dans le **passé**. Et comme cette petite zone n'a rien de particulier, on en déduit que l'Univers observable contient des centaines de milliards de galaxies.
 
+## Exemple guidé
+
+**1. Retrouver la valeur de l'année-lumière.** La lumière parcourt 300 000 km chaque seconde. Une année compte $365{,}25 \times 24 \times 3\,600 \approx 31\,557\,600$ secondes. Distance parcourue en un an : $300\,000 \times 31\,557\,600 \approx 9{,}5 \times 10^{12}$ km. C'est bien la valeur de l'année-lumière : près de dix mille milliards de kilomètres.
+
+**2. Combien de temps met la lumière du Soleil ?** On utilise $t = \dfrac{d}{v}$ avec $d = 150\,000\,000$ km et $v = 300\,000$ km/s : $t = \dfrac{150\,000\,000}{300\,000} = 500$ s, soit 8 minutes et 20 secondes. Si le Soleil s'éteignait, nous ne le verrions qu'au bout de 8 minutes.
+
+**3. Ce qu'on voit d'Andromède.** La galaxie d'Andromède est à 2,5 millions d'années-lumière. <mark>La lumière qui nous en arrive ce soir est partie il y a 2,5 millions d'années</mark>, quand les premiers humains du genre *Homo* commençaient à peine à apparaître sur Terre.
+
+Attention aux unités : on garde des kilomètres et des km/s ensemble, ou des mètres et des m/s, mais on ne les mélange pas.
+
+## Retour au problème
+
+La lumière d'une étoile met des années, voire des milliers d'années, à nous parvenir. Ce que nous voyons ce soir, c'est la lumière partie il y a longtemps : <mark>nous voyons l'étoile telle qu'elle était, pas telle qu'elle est</mark>. Si elle s'est éteinte entre-temps, sa dernière lumière continue de voyager vers nous, et nous la voyons encore briller.
+
 ## Les pièges
 
 - L'**année-lumière** est une **distance**.
