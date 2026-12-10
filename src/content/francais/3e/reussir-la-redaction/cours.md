@@ -51,12 +51,18 @@ Prévois environ **15 minutes de brouillon** (idées et plan, pas de texte entie
 - **Utilise les bons temps** : passé simple pour les actions, imparfait pour le décor.
 - **Exprime des émotions** : ce que ressent le personnage, pas seulement ce qu'il fait.
 
+Ce qui fait la différence, c'est le **détail concret**. Compare : « Il avait peur. » et « Ses mains tremblaient tellement qu'il dut s'y reprendre à trois fois pour tourner la clé. » La seconde phrase ne dit pas le mot « peur », mais le lecteur la ressent. Montre les émotions par des gestes, des sensations, des pensées, plutôt que de les nommer.
+
+Pour le dialogue, n'oublie pas la ponctuation : deux-points et guillemets pour ouvrir, tiret à chaque changement de personne qui parle, et des verbes de parole variés (*murmura*, *répliqua*, *s'écria*) plutôt que « dit » à chaque ligne.
+
 ## Le sujet de réflexion
 
 - **Introduction** : amène le sujet, pose la question, annonce le plan.
 - **Développement** : deux ou trois parties, chacune avec un argument, une explication et un **exemple précis** (un livre lu, un film, un fait réel).
 - **Conclusion** : réponds clairement à la question et ouvre sur une idée proche.
 - **Connecteurs logiques** : d'abord, de plus, en revanche, ainsi, en conclusion.
+
+Chaque paragraphe du développement suit le même modèle, à retenir : **une idée** (l'argument), **une explication** (pourquoi c'est vrai), **un exemple précis** (titre, auteur, situation), puis une phrase qui **revient à la question**. On va à la ligne à chaque nouvel argument, avec un alinéa, pour que le correcteur voie le plan.
 
 ## Document : un sujet de réflexion type
 
@@ -66,11 +72,17 @@ Prends un sujet de ce type : « Selon vous, la lecture permet-elle de mieux comp
 
 ## Exemple guidé
 
-Plan possible pour ce sujet :
+Plan possible pour le sujet sur la lecture :
 
 1. **Oui, la lecture fait vivre d'autres vies** : on entre dans les pensées d'un personnage (exemple : *Si c'est un homme* de Primo Levi).
 2. **Elle fait découvrir d'autres cultures et d'autres époques** : un roman de Jules Verne ou de Maupassant.
 3. **Mais elle ne remplace pas la rencontre réelle** : lire ne suffit pas, il faut aussi écouter.
+
+**Introduction rédigée** : « On dit souvent que les livres ouvrent l'esprit. Mais un livre peut-il vraiment nous aider à comprendre des personnes très différentes de nous ? Nous verrons d'abord que la lecture nous fait vivre d'autres existences, puis qu'elle nous fait découvrir d'autres cultures, avant de montrer qu'elle ne remplace pas la rencontre réelle. »
+
+**Premier paragraphe rédigé** : « Tout d'abord, la lecture permet de se mettre à la place d'un autre. En effet, un récit à la première personne nous fait entrer dans les pensées du narrateur, et nous ressentons ce qu'il a vécu. Par exemple, dans *Si c'est un homme*, Primo Levi raconte sa déportation à Auschwitz : en lisant la faim, le froid et l'humiliation qu'il décrit, on comprend de l'intérieur une expérience qu'on n'a pas vécue. Ainsi, le livre nous rapproche d'une personne que nous n'aurions jamais rencontrée. »
+
+Repère la structure : connecteur (*Tout d'abord*), idée, explication (*En effet*), exemple précis (*Par exemple*), retour à la question (*Ainsi*).
 
 ## Relire
 
