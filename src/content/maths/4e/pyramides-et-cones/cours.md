@@ -45,7 +45,13 @@ Un **cône de révolution** est obtenu en faisant tourner un triangle rectangle 
 
 </div>
 
-La hauteur relie le sommet au centre du disque de base. La génératrice, la hauteur et le rayon forment un triangle rectangle : on peut donc utiliser le **théorème de Pythagore** pour calculer l'une à partir des deux autres.
+La hauteur relie le sommet au centre du disque de base. Attention à ne pas la confondre avec la génératrice, qui est le bord penché du cône : la génératrice est toujours plus longue que la hauteur.
+
+La hauteur, le rayon et la génératrice forment un **triangle rectangle**, l'angle droit étant au centre de la base. Le théorème de Pythagore donne donc :
+
+$$h^2 + r^2 = g^2$$
+
+C'est très utile, car on mesure facilement le rayon et la génératrice d'un cône (on pose une règle sur son bord), mais pas sa hauteur, cachée à l'intérieur. Par exemple, un cône de rayon 3 cm et de génératrice 5 cm a pour hauteur $h = \sqrt{25 - 9} = \sqrt{16} = 4$ cm.
 
 ## Le patron
 
@@ -61,23 +67,14 @@ Pour un cône : $V = \dfrac{1}{3} \times \cbleu{\pi r^2} \times \corange{h}$.
 
 </div>
 
-C'est exactement le tiers du volume du prisme ou du cylindre de même base et de même hauteur.
+C'est exactement le tiers du volume du prisme ou du cylindre de même base et de même hauteur : c'est l'expérience du sablier. Le prisme se calcule avec « aire de la base × hauteur » ; pour la pyramide, on fait le même calcul puis on divise par 3. On peut d'ailleurs écrire la formule sous la forme $V = \dfrac{\text{aire de la base} \times \text{hauteur}}{3}$, souvent plus pratique pour calculer.
 
+Deux exemples :
 
-## Calculer une hauteur avec Pythagore
+- Une pyramide à base carrée de côté 6 cm et de hauteur 10 cm : l'aire de la base vaut $6^2 = 36$ cm², donc $V = \dfrac{36 \times 10}{3} = 120\ \text{cm}^3$. Le pavé de même base et même hauteur ferait 360 cm³.
+- Le cône de rayon 3 cm et de hauteur 4 cm vu plus haut : $V = \dfrac{\pi \times 3^2 \times 4}{3} = 12\pi \approx 37{,}7\ \text{cm}^3$.
 
-Souvent, on connaît le **rayon** et la **génératrice** d'un cône (la longueur de son bord penché), mais pas sa hauteur. La hauteur, le rayon et la génératrice forment un **triangle rectangle** :
-
-$$h^2 + r^2 = g^2$$
-
-Un cône de rayon 3 cm et de génératrice 5 cm a pour hauteur $h = \sqrt{25 - 9} = 4$ cm.
-
-## Le volume en pratique
-
-$$V = \dfrac{\text{aire de la base} \times \text{hauteur}}{3}$$
-
-- Pyramide à base carrée de côté 6 cm et de hauteur 10 cm : $V = \dfrac{36 \times 10}{3} = 120\ \text{cm}^3$.
-- Cône de rayon 3 cm et de hauteur 4 cm : $V = \dfrac{\pi \times 9 \times 4}{3} = 12\pi \approx 37{,}7\ \text{cm}^3$.
+Garde la valeur exacte avec $\pi$ jusqu'au bout et n'arrondis qu'à la fin, sinon les erreurs d'arrondi s'accumulent.
 
 ## Convertir les volumes
 
@@ -86,10 +83,6 @@ Pour les volumes, on change d'unité de 3 rangs en 3 rangs :
 $$1\ \text{dm}^3 = 1\,000\ \text{cm}^3 = 1\ \text{L} \qquad 1\ \text{cm}^3 = 1\ \text{mL}$$
 
 Un cône de glace de $37{,}7\ \text{cm}^3$ contient donc environ 38 mL.
-
-## Comparer prisme et pyramide
-
-À base et hauteur égales, la pyramide a un volume **trois fois plus petit** que le prisme droit, et le cône trois fois plus petit que le cylindre. C'est l'expérience du sablier : il faut verser trois cônes pleins pour remplir le cylindre de même base et de même hauteur.
 
 ## Exemple guidé
 
