@@ -16,36 +16,28 @@ suivant: agrosystemes-et-sols
 
 ## Le problème
 
-Les Alpes sont de hautes montagnes jeunes, aux sommets pointus. Le Massif central, plus ancien, a des sommets arrondis. Pourquoi les vieilles montagnes sont-elles plus basses et plus douces ?
+Les Alpes sont de hautes montagnes jeunes, aux sommets pointus. Le Massif central, plus ancien, a des sommets arrondis et culmine à moins de 1 900 m. Pourquoi les vieilles montagnes sont-elles plus basses et plus douces, et où est passée la roche qui manque ?
 
 ## L'idée : le château de sable
 
-Un château de sable sur la plage, c'est une montagne en miniature. Le vent le sèche et le fragilise, la vague arrache des grains, le courant les emporte et les dépose plus loin en une couche plate. Le château s'abaisse, ses angles s'arrondissent. Une montagne vit la même chose, en des millions d'années.
+Un château de sable sur la plage, c'est une montagne en miniature. Le vent le sèche et le fragilise, la vague arrache des grains, le courant les emporte et les dépose plus loin en une couche plate. Le château s'abaisse, ses angles s'arrondissent, et le sable se retrouve ailleurs. Une montagne vit la même chose, en des millions d'années.
 
-## Altération, érosion, transport, sédimentation
+## Du relief au sédiment : quatre étapes
 
 <div class="encadre">
 
-1. **Altération** : la roche se dégrade sur place, par l'eau, le gel, les êtres vivants.
+1. **Altération** : la roche se dégrade sur place.
 2. **Érosion** : les débris sont arrachés.
 3. **Transport** : par l'eau, le vent, les glaciers.
 4. **Sédimentation** : les débris se déposent en couches, dans les bassins (lacs, mers).
 
 </div>
 
-Exemple : le **granite**, une roche magmatique, est fait de cristaux de quartz, feldspath et mica. L'eau altère les feldspaths et les micas en argile ; le quartz, très résistant, reste en grains : c'est l'**arène granitique**, un sable grossier.
+L'**altération** a plusieurs causes. L'eau qui gèle dans les fissures augmente de volume et les élargit, jusqu'à faire éclater la roche : c'est la **gélifraction**. L'eau de pluie, légèrement acide, dissout certains minéraux comme le calcaire, ou transforme chimiquement les feldspaths et les micas du granite en argile. Les racines des plantes écartent elles aussi les fissures.
 
-## Des sédiments aux roches
+Exemple : le **granite**, une roche magmatique, est fait de cristaux de quartz, de feldspath et de mica. L'eau altère les feldspaths et les micas en argile ; le quartz, très résistant, reste en grains. On obtient l'**arène granitique**, un sable grossier.
 
-Les sédiments déposés s'empilent. Avec le temps et l'enfouissement, ils se tassent et se cimentent : ils deviennent des **roches sédimentaires** (grès à partir de sable, argilite à partir d'argile, calcaire à partir de coquilles). <mark>Les couches les plus basses sont, en général, les plus anciennes.</mark>
-
-## L'eau, actrice principale
-
-L'eau altère les minéraux, transporte les débris et dépose les sédiments. La forme d'une vallée raconte son histoire : en V pour une rivière, en U pour un ancien glacier.
-
-## Les humains et les paysages
-
-Les humains modifient les paysages : carrières, barrages qui retiennent les sédiments, sols mis à nu qui s'érodent plus vite. Ils utilisent aussi les ressources sédimentaires : sable et graviers pour le béton, argile pour les briques. Le sable est la ressource la plus extraite au monde après l'eau.
+L'**érosion** et le **transport** sont surtout l'affaire de l'eau : ruissellement, torrents, rivières. Le vent et les glaciers agissent aussi. La forme d'une vallée raconte son histoire : en V quand une rivière l'a creusée, en U quand un ancien glacier l'a rabotée.
 
 ## Document : les chaos granitiques
 
@@ -58,25 +50,25 @@ Les humains modifient les paysages : carrières, barrages qui retiennent les sé
 
 **Ce que montre ce document** : l'eau s'infiltre dans les fissures du granite et attaque chimiquement certains minéraux, comme les feldspaths, qui se transforment en argile. Le quartz résiste. La roche se défait en sable le long des fissures, et les blocs s'arrondissent par les angles, attaqués de plusieurs côtés à la fois. L'eau de ruissellement emporte ensuite le sable : il ne reste que les boules.
 
-
-## Du relief au sédiment : quatre étapes
-
-1. **Altération** : la roche se dégrade sur place. L'eau qui gèle dans les fissures les élargit (gélifraction) ; l'eau de pluie, légèrement acide, dissout certains minéraux comme le calcaire ou transforme les feldspaths du granite en argile.
-2. **Érosion** : les morceaux sont arrachés par l'eau, le vent ou la glace.
-3. **Transport** : les rivières emportent les particules. Plus le courant est **rapide**, plus il transporte de gros éléments.
-4. **Sédimentation** : quand le courant ralentit, à l'embouchure d'un fleuve, dans un lac ou en mer, les particules se déposent, les plus grosses d'abord.
-
 ## Le tri des sédiments
+
+Plus le courant est **rapide**, plus il peut transporter de gros éléments. Quand il ralentit, il dépose d'abord les plus gros, puis les plus fins. Les sédiments sont donc **triés** le long d'un cours d'eau :
 
 <div class="encadre">
 
 | Vitesse de l'eau | Ce qui se dépose |
 |---|---|
-| torrent rapide | blocs et galets restent, sables emportés |
+| torrent rapide | blocs et galets |
 | rivière de plaine | sables |
-| estuaire, lac calme | argiles et limons très fins |
+| estuaire, lac calme | argiles et limons |
 
 </div>
+
+Au cours du transport, les éléments s'entrechoquent et frottent sur le fond : ils s'arrondissent et rapetissent. Un galet rond a voyagé longtemps ; un caillou anguleux vient d'être arraché.
+
+## Des sédiments aux roches
+
+Les sédiments déposés s'empilent en couches. Avec le temps et l'enfouissement, ils se tassent, l'eau est chassée, et des minéraux précipitent entre les grains et les cimentent : ils deviennent des **roches sédimentaires**. Le sable devient du grès, l'argile de l'argilite, les coquilles accumulées du calcaire. <mark>Les couches les plus basses sont, en général, les plus anciennes</mark>, puisqu'elles se sont déposées les premières.
 
 ## L'action humaine
 
@@ -87,15 +79,16 @@ L'être humain modifie fortement ces processus :
 - la **déforestation** et les sols laissés nus augmentent l'érosion par la pluie ;
 - les **digues** et enrochements protègent localement une côte, mais déplacent souvent le problème plus loin.
 
-Le sable est aujourd'hui l'une des ressources les plus exploitées au monde, pour le béton et le verre.
+Les humains utilisent aussi les ressources sédimentaires : sable et graviers pour le béton et le verre, argile pour les briques. Le sable est la ressource la plus extraite au monde après l'eau, et il se renouvelle bien trop lentement pour suivre ce rythme.
 
 ## Retour au problème
 
-<mark>Le Massif central a subi l'érosion pendant des centaines de millions d'années</mark> : la chaîne qui l'a formé date d'environ 300 millions d'années, et elle était sans doute aussi haute que les Alpes. Altération, érosion et transport l'ont usée et arrondie. Les Alpes, beaucoup plus jeunes, n'ont pas encore eu ce temps.
+<mark>Le Massif central a subi l'érosion pendant des centaines de millions d'années</mark> : la chaîne qui l'a formé date d'environ 300 millions d'années, et elle était sans doute aussi haute que les Alpes. Altération, érosion et transport l'ont usée et arrondie ; ses débris sont aujourd'hui des couches de sédiments dans les bassins voisins. Les Alpes, beaucoup plus jeunes, n'ont pas encore eu ce temps.
 
 ## Les pièges
 
 - Altération sur place, érosion qui emporte.
 - Le quartz résiste ; ce sont les feldspaths et les micas qui s'altèrent.
+- Un courant rapide transporte les gros éléments ; il ne les dépose que quand il ralentit.
 - Une roche sédimentaire se forme à partir de débris d'autres roches ou d'êtres vivants.
 - Les paysages changent lentement, mais ils changent tout le temps.
