@@ -77,6 +77,18 @@ Dans les Vosges, la tourbière de la Grande Pile a accumulé des sédiments sans
 
 **Ce que montre ce document** : chaque plante a des exigences de température et d'humidité. En identifiant les pollens d'une couche, on reconstitue la végétation, donc le climat, de l'époque. Les forêts reviennent quand le climat se réchauffe et reculent quand il se refroidit.
 
+## Exemple guidé : croiser deux archives
+
+On dispose de deux enregistrements couvrant les 150 000 dernières années : le $\delta^{18}\mathrm{O}$ de la glace d'un forage en Antarctique, et le $\delta^{18}\mathrm{O}$ des coquilles de foraminifères dans un sédiment de l'Atlantique. Il y a 20 000 ans, le premier est à son **minimum**, le second à son **maximum**. Que peut-on en conclure ?
+
+1. **Lire la glace** : un $\delta^{18}\mathrm{O}$ bas dans la glace signifie que la neige s'est formée par temps froid. Il faisait donc très froid en Antarctique.
+2. **Lire les foraminifères** : un $\delta^{18}\mathrm{O}$ haut dans les carbonates marins signifie que l'océan était enrichi en oxygène 18, parce que l'oxygène 16, plus léger, s'évapore plus facilement et était stocké dans d'immenses calottes de glace.
+3. **Croiser** : les deux archives, très éloignées et de nature différente, indiquent la même chose. Les variations sont **opposées** en apparence, mais traduisent le même phénomène.
+4. **Conclure** : <mark>il y a 20 000 ans, la Terre traversait un maximum glaciaire</mark>, avec de grandes calottes sur les continents et un niveau marin plus bas.
+5. **Compléter avec les bulles d'air** : à la même époque, le CO₂ était d'environ 180 ppm, contre 280 ppm avant l'ère industrielle et plus de 420 ppm aujourd'hui. Les valeurs actuelles sont sans équivalent dans les 800 000 ans enregistrés par les glaces.
+
+La méthode attendue au bac : lire chaque indice avec sa règle d'interprétation, puis montrer que des indices indépendants **convergent**.
+
 ## Retour au problème
 
 Sans thermomètre, <mark>on lit le climat dans des archives naturelles</mark> : les pollens, le $\delta^{18}\mathrm{O}$ des glaces et des coquilles, les bulles d'air piégées, les roches glaciaires abandonnées loin des glaciers actuels. Pour des temps très anciens, comme le Crétacé sans glace, on utilise les fossiles et les roches sédimentaires.

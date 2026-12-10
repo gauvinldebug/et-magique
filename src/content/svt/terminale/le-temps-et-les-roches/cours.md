@@ -82,6 +82,19 @@ En 1788, le géologue écossais James Hutton emmène deux amis en bateau jusqu'�
 
 **Ce que montre ce document** : les couches du bas se sont déposées à plat, puis ont été basculées par une formation de montagne, puis érodées jusqu'à former une surface plane. Ensuite seulement, de nouvelles couches se sont déposées dessus. Cela demande un temps immense. L'un des compagnons de Hutton écrira que « l'esprit semblait pris de vertige à regarder si loin dans l'abîme du temps ».
 
+## Exemple guidé : dater un granite par l'isochrone
+
+On analyse quatre minéraux d'un même granite. Les points $\left(\dfrac{^{87}\mathrm{Rb}}{^{86}\mathrm{Sr}}\,;\dfrac{^{87}\mathrm{Sr}}{^{86}\mathrm{Sr}}\right)$ sont alignés sur une droite de coefficient directeur $a = 0{,}0142$. La demi-vie du rubidium 87 est de 49 milliards d'années. Quel est l'âge du granite ?
+
+1. **Vérifier l'alignement** : les points sont alignés, donc les minéraux se sont formés en même temps et le système est resté fermé. On peut dater.
+2. **Calculer $\lambda$** : $\lambda = \dfrac{\ln 2}{49 \times 10^{9}} \approx 1{,}41 \times 10^{-11}$ par an.
+3. **Appliquer la formule** : $t = \dfrac{\ln(1 + 0{,}0142)}{1{,}41 \times 10^{-11}} \approx 1{,}0 \times 10^{9}$ ans.
+4. **Conclure** : <mark>le granite a cristallisé il y a environ un milliard d'années</mark>. L'ordonnée à l'origine de la droite donne le rapport isotopique du strontium au moment de la cristallisation, qu'on n'a pas besoin de connaître à l'avance : c'est tout l'intérêt de la méthode.
+
+**Choisir le bon chronomètre.** Le carbone 14, avec sa demi-vie de 5 730 ans, serait inutilisable ici : au bout d'un milliard d'années, il n'en resterait plus un atome mesurable. On choisit un élément dont la demi-vie est du même ordre de grandeur que l'âge recherché, ou plus grande.
+
+**Combiner les deux datations.** Si ce granite recoupe une série de couches sédimentaires, le principe de recoupement dit que ces couches sont plus anciennes que lui : elles ont plus d'un milliard d'années. La datation absolue d'une roche magmatique donne ainsi un âge à toute une partie de la coupe.
+
 ## Retour au problème
 
 <mark>Les principes de datation relative donnent l'ordre des événements</mark> : une couche est plus jeune que celle qu'elle recouvre, un filon est plus jeune que les roches qu'il traverse, et les fossiles permettent de comparer des affleurements éloignés. Les âges en millions d'années viennent de la radioactivité, par exemple avec la méthode rubidium-strontium.

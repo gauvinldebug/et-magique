@@ -79,6 +79,23 @@ Avec les transferts horizontaux, l'histoire des génomes ne se dessine plus seul
 
 **Ce que montre ce document** : les mitochondries ressemblent à des bactéries vivant dans nos cellules. Elles ont en plus une double membrane, comme si une bactérie avait été englobée par une autre cellule. Le séquençage a confirmé que leur ADN est apparenté à celui d'un groupe de bactéries actuelles.
 
+## Exemple guidé : identifier un mode de transfert
+
+On dispose de deux souches de bactéries : la souche A résiste à l'ampicilline, la souche B à la tétracycline. Aucune ne résiste aux deux. On réalise trois cultures puis on étale chacune sur un milieu contenant **les deux** antibiotiques.
+
+| Culture | Colonies sur les deux antibiotiques |
+|---|---|
+| A et B mélangées | oui |
+| A et B séparées par un filtre qui laisse passer l'ADN mais pas les bactéries | non |
+| A et B mélangées, avec une enzyme qui détruit l'ADN libre | oui |
+
+1. **Le mélange** : des bactéries résistantes aux deux antibiotiques apparaissent. Elles ont acquis un gène de résistance venu de l'autre souche, sans reproduction entre elles : c'est un **transfert horizontal**.
+2. **Le filtre** : sans contact entre bactéries, aucun transfert. L'ADN libre qui traverse le filtre ne suffit pas.
+3. **L'enzyme** : détruire l'ADN libre n'empêche pas le transfert. Ce n'est donc pas une transformation.
+4. **Conclusion** : <mark>le transfert exige un contact direct entre bactéries : c'est une conjugaison</mark>, probablement par échange d'un plasmide portant le gène de résistance.
+
+C'est la démarche attendue au bac : chaque expérience élimine une hypothèse, et la conclusion découle de l'ensemble.
+
 ## Retour au problème
 
 <mark>Le génome s'enrichit aussi par des apports extérieurs</mark>. Une bactérie peut recevoir d'une autre un plasmide portant un gène de résistance : c'est un transfert horizontal, sans mutation. Il y a plus d'un milliard d'années, une cellule a englobé une bactérie qui est devenue la mitochondrie : c'est une endosymbiose.
