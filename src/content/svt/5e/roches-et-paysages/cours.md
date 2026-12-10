@@ -55,6 +55,18 @@ Chaque roche donne un paysage différent, car elle ne résiste pas de la même f
 - le **calcaire**, dissous par l'eau, forme des gorges, des grottes et des falaises ;
 - l'**argile**, tendre et imperméable, forme des plaines et des vallées humides.
 
+## Exemple guidé
+
+**Énoncé.** Une rivière descend d'une montagne et se jette dans un lac. Près de la source, on trouve de gros galets dans son lit ; au milieu de la plaine, du sable ; au fond du lac, une boue très fine. Explique cette répartition.
+
+**Étape 1 : relier la vitesse au transport.** Plus l'eau coule vite, plus elle a de force, et plus elle peut emporter de gros débris. En montagne, la pente est forte et le courant rapide : l'eau peut déplacer des galets.
+
+**Étape 2 : suivre le ralentissement.** Dans la plaine, la pente diminue et le courant ralentit : l'eau n'a plus la force de porter les galets, qui sont restés en amont ; elle ne transporte plus que du sable. Arrivée dans le lac, l'eau devient presque immobile : seules les particules les plus fines, la boue, ont été portées jusque-là, et elles se déposent lentement au fond.
+
+**Étape 3 : conclure.** Les débris sont **triés par taille** pendant le transport : les plus gros se déposent les premiers, les plus fins vont le plus loin. Dans des millions d'années, les galets cimentés pourront former une roche appelée conglomérat, le sable deviendra du grès, et la boue du lac de l'argile.
+
+**Ce qu'il faut retenir pour un autre exercice** : quand on trouve une couche de roche faite de gros débris, on sait qu'elle s'est déposée dans une eau rapide ; une couche très fine indique une eau calme. Les roches gardent ainsi la mémoire du milieu où elles se sont formées.
+
 ## Document : le Grand Canyon
 
 Aux États-Unis, le fleuve Colorado coule au fond d'une gorge longue d'environ 450 km et profonde de plus de 1 500 m. Sur les parois, on voit des dizaines de couches de roches de couleurs différentes, empilées comme les pages d'un livre. Le fleuve a creusé cette gorge en quelques millions d'années.
