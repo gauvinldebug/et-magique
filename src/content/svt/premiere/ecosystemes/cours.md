@@ -36,7 +36,14 @@ Un **écosystème** est l'ensemble formé par un milieu de vie (le **biotope** :
 
 </div>
 
-Les interactions entre êtres vivants : **prédation**, **compétition** (pour la lumière, l'eau, un territoire), **parasitisme**, **symbiose** (mycorhizes, pollinisation).
+Une mare, une forêt, une prairie ou un récif de corail sont des écosystèmes. Leur taille varie énormément, mais on y retrouve toujours ces deux composantes et, surtout, les **relations** qui les relient. Ce sont ces relations qui font qu'un écosystème est plus qu'une simple liste d'espèces.
+
+Les êtres vivants interagissent avec le milieu : les racines des arbres retiennent le sol, les vers de terre l'aèrent, la forêt garde l'humidité. Ils interagissent aussi entre eux :
+
+- la **prédation** : le renard mange le lapin, et régule ainsi sa population ;
+- la **compétition** : des plantes voisines se disputent la lumière et l'eau, des oiseaux un territoire ;
+- le **parasitisme** : un organisme vit aux dépens d'un autre (le gui sur un arbre, la tique sur un chevreuil) ;
+- la **symbiose** et les **mutualismes**, où les deux partenaires gagnent : les **mycorhizes** (association entre racines et champignons, qui échangent sucres contre eau et sels minéraux) ou la **pollinisation** (l'insecte se nourrit de nectar et transporte le pollen).
 
 ## Énergie et matière
 
@@ -44,23 +51,31 @@ Les interactions entre êtres vivants : **prédation**, **compétition** (pour l
 - Les **consommateurs** se nourrissent d'autres êtres vivants : herbivores, carnivores. L'ensemble forme un **réseau trophique**.
 - Les **décomposeurs** transforment la matière organique morte en matière minérale.
 
-<mark>À chaque niveau trophique, environ 90 % de l'énergie est perdue</mark> (respiration, chaleur, déchets non consommés). C'est pourquoi les chaînes alimentaires dépassent rarement cinq maillons.
+<mark>À chaque niveau trophique, environ 90 % de l'énergie est perdue</mark> : elle sert à la respiration de l'organisme et finit en chaleur, ou reste dans les parties non mangées (bois, os, déchets). Seuls 10 % environ passent au niveau suivant. Si les plantes d'une prairie stockent 10 000 kJ, les herbivores qui les mangent n'en récupèrent qu'environ 1 000, leurs prédateurs environ 100, et un superprédateur environ 10. C'est pourquoi les chaînes alimentaires dépassent rarement cinq maillons, et pourquoi les grands carnivores sont toujours peu nombreux.
 
-La matière, elle, est **recyclée** : le carbone, l'azote, le phosphore passent du sol aux plantes, aux animaux, puis retournent au sol.
+L'énergie forme donc un **flux** : elle entre sous forme de lumière, traverse l'écosystème et en sort sous forme de chaleur. Il faut sans cesse un nouvel apport du Soleil.
+
+La matière, elle, est **recyclée** et forme un **cycle**. Prenons le carbone : les plantes captent le CO₂ de l'air par photosynthèse et en font de la matière organique ; les animaux la mangent ; tous rejettent du CO₂ en respirant ; à leur mort, les décomposeurs dégradent leurs restes et libèrent à nouveau du CO₂ et des sels minéraux. L'azote et le phosphore suivent des cycles du même genre, entre le sol, les plantes et les animaux. Sans décomposeurs, la matière s'accumulerait sous forme de cadavres et de feuilles mortes, et le sol s'appauvrirait.
 
 ## Dynamique et résilience
 
-Un écosystème évolue sans cesse (saisons, successions après un incendie). Il peut supporter des perturbations et revenir à un état proche de l'état initial : c'est sa **résilience**. Une perturbation trop forte ou trop durable (déforestation, pollution, espèce invasive) peut le faire basculer vers un autre état, souvent plus pauvre.
+Un écosystème n'est jamais figé. Il change avec les saisons, et il évolue sur des années. Après un incendie, par exemple, des plantes pionnières (herbes, ronces) recolonisent d'abord le sol nu, puis des arbustes, puis des arbres qui finissent par reformer une forêt : c'est une **succession écologique**.
+
+Un écosystème peut supporter des perturbations et revenir à un état proche de l'état initial : c'est sa **résilience**. Une forêt variée, avec beaucoup d'espèces, est en général plus résiliente : si une espèce disparaît, d'autres peuvent jouer un rôle proche.
+
+Mais une perturbation trop forte ou trop durable peut faire basculer l'écosystème vers un autre état, souvent plus pauvre et difficile à inverser. Une forêt tropicale défrichée peut devenir une savane ; un lac qui reçoit trop d'engrais agricoles se couvre d'algues qui privent l'eau d'oxygène, et les poissons meurent. Les principales menaces sont la destruction des milieux, la pollution, le changement climatique, la surexploitation et les **espèces invasives**.
 
 ## Les services écosystémiques
 
-Les humains tirent des écosystèmes des **services** :
+Les humains tirent des écosystèmes de nombreux bénéfices, appelés **services écosystémiques** :
 
-- d'**approvisionnement** : nourriture, bois, eau potable, médicaments ;
-- de **régulation** : pollinisation, épuration de l'eau, stockage du carbone, protection contre l'érosion et les crues ;
-- **culturels** : loisirs, paysages.
+- d'**approvisionnement** : nourriture, bois, eau potable, fibres, médicaments ;
+- de **régulation** : pollinisation des cultures, épuration de l'eau par les zones humides, stockage du carbone par les forêts et les océans, protection contre l'érosion et les crues ;
+- **culturels** : loisirs, paysages, inspiration, valeur spirituelle.
 
-Une **gestion durable** (agroécologie, aires protégées, corridors écologiques) cherche à utiliser ces services sans détruire l'écosystème qui les rend.
+Beaucoup de ces services sont invisibles tant qu'ils fonctionnent. La pollinisation par les insectes, par exemple, conditionne une grande partie des fruits et légumes que nous mangeons ; sa disparition obligerait à polliniser à la main, comme cela se fait déjà dans certaines régions de Chine où les abeilles ont disparu.
+
+Une **gestion durable** cherche à utiliser ces services sans détruire l'écosystème qui les rend : agroécologie (haies, rotation des cultures, moins de pesticides), aires protégées, **corridors écologiques** qui relient les milieux pour que les espèces puissent circuler. L'idée est de traiter l'écosystème comme un capital dont on consomme les intérêts, pas le capital lui-même.
 
 ## Document : les loups de Yellowstone
 
