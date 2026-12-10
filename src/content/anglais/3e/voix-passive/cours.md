@@ -51,7 +51,7 @@ Le temps de la phrase est porté par **be** ; le participe ne change pas.
 
 </div>
 
-On n'ajoute *by* + auteur que si l'information est utile : *The window was broken* suffit, sauf si on veut dire *by a ball*.
+On n'ajoute *by* + auteur que si l'information est utile. *Hamlet was written by Shakespeare* : l'auteur compte, on le garde. *My bike was stolen* : on ne sait pas qui, inutile d'écrire *by someone*. *The window was broken* suffit, sauf si l'on veut préciser *by a ball*.
 
 ## Traduire « on »
 
@@ -60,39 +60,7 @@ Le français utilise souvent **on** là où l'anglais met un passif.
 *On m'a offert un livre.* → *I was given a book.*
 *On dit que…* → *It is said that…* ou *People say that…*
 
-Remarque : avec les verbes à deux compléments (*give, offer, tell, show*), c'est souvent la **personne** qui devient sujet : *I was told the truth. She was offered a job.*
-
-
-## Le passif à tous les temps
-
-On garde le temps de la phrase active, mais on le porte sur **be**, suivi du participe passé :
-
-<div class="encadre">
-
-| Temps | Actif | Passif |
-|---|---|---|
-| présent | *They build houses.* | *Houses **are built**.* |
-| prétérit | *They built it in 1900.* | *It **was built** in 1900.* |
-| present perfect | *They have sold it.* | *It **has been sold**.* |
-| futur | *They will open it.* | *It **will be opened**.* |
-| be + -ing | *They are repairing it.* | *It **is being repaired**.* |
-
-</div>
-
-## By ou pas by ?
-
-On ajoute le complément avec ***by*** seulement s'il apporte une information utile :
-
-- *Hamlet **was written by** Shakespeare.* (l'auteur compte)
-- *My bike **was stolen**.* (on ne sait pas qui, inutile de dire *by someone*)
-
-## Les verbes à deux compléments
-
-Avec *give, offer, send, show, tell*, l'anglais met souvent la **personne** en sujet du passif :
-
-*They gave **Emma** a prize.* → ***Emma was given** a prize.* (On a donné un prix à Emma.)
-
-C'est impossible en français, d'où la traduction par « on ».
+**Les verbes à deux compléments.** Avec *give, offer, send, show, tell*, l'anglais met souvent la **personne** en sujet du passif : *They gave Emma a prize* devient ***Emma was given** a prize*. Mot à mot, « Emma a été donnée un prix » n'a aucun sens en français : on traduit par « on a donné un prix à Emma ». De même : *I was told the truth* (on m'a dit la vérité), *She was offered a job* (on lui a proposé un poste).
 
 ## En contexte
 

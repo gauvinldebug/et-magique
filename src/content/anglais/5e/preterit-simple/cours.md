@@ -35,7 +35,7 @@ Une action au prétérit, c'est une **boîte fermée** et rangée dans le passé
 
 </div>
 
-La prononciation du **-ed** change : [t] après un son sourd (*walked*, *watched*), [d] après un son sonore (*played*, *lived*), et [ɪd] après *t* ou *d* (*wanted*, *decided*).
+Attention, le **-ed** ne se prononce pas toujours de la même façon (voir plus bas).
 
 ## Dire non et poser une question : did
 
@@ -65,7 +65,6 @@ Avec un mot interrogatif : *Where did you go? What did you eat?*
 
 </div>
 
-
 ## Prononcer le -ed
 
 La terminaison **-ed** se prononce de trois façons :
@@ -75,12 +74,6 @@ La terminaison **-ed** se prononce de trois façons :
 - **/ɪd/** après **t** ou **d**, ce qui ajoute une syllabe : *wanted, needed, visited*.
 
 On ne dit donc pas « walk-èd » mais « walkt ».
-
-## L'orthographe du -ed
-
-- verbe terminé par **-e** : on ajoute **-d**. *live → lived* ;
-- **consonne + y** : *study → studied*, mais *play → played* (voyelle + y) ;
-- verbe court consonne-voyelle-consonne : on **double**. *stop → stopped, plan → planned*.
 
 ## Des verbes irréguliers à connaître par cœur
 

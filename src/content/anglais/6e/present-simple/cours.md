@@ -61,21 +61,7 @@ En anglais, pour la négation et la question au présent simple, on a besoin d'u
 - Les **vérités générales** : *Water boils at 100 °C. The sun rises in the east.*
 - Les **horaires** : *The bus leaves at 8.*
 
-On le reconnaît souvent grâce aux **adverbes de fréquence** : *always* (toujours), *usually* (d'habitude), *often* (souvent), *sometimes* (parfois), *never* (jamais). Ils se placent **avant** le verbe : *I often play tennis.* Mais **après** *be* : *I'm always late.*
-
-
-## La terminaison de la 3e personne
-
-Avec ***he, she, it*** (ou un nom singulier), on ajoute **-s** au verbe :
-
-- cas général : *play → plays, read → reads* ;
-- après **s, sh, ch, x, o** : **-es**. *watch → watches, go → goes, do → does* ;
-- **consonne + y** : *study → studies*, mais *play → plays* ;
-- un seul irrégulier : ***have → has***.
-
-## Les adverbes de fréquence
-
-Ils disent **à quelle fréquence** on fait quelque chose, et se placent **avant le verbe** (mais **après be**) :
+On le reconnaît souvent grâce aux **adverbes de fréquence**, qui disent à quelle fréquence on fait quelque chose :
 
 <div class="encadre">
 
@@ -85,7 +71,7 @@ Ils disent **à quelle fréquence** on fait quelque chose, et se placent **avant
 
 </div>
 
-*I **often** play football.* / *She is **always** late.*
+Ils se placent **avant** le verbe : *I often play tennis.* Mais **après** *be* : *I'm always late.* Avec *never*, la phrase est déjà négative : *I never eat meat*, sans *don't*.
 
 ## En contexte
 
