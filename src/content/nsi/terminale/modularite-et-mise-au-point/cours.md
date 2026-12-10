@@ -15,11 +15,11 @@ pdf:
 
 ## Le problème
 
-Un programme de 3 000 lignes dans un seul fichier, sans fonctions : impossible de trouver une erreur, de le partager entre plusieurs développeurs ou d'en réutiliser un morceau. Comment construire un gros programme qui reste fiable ?
+Un programme de 3 000 lignes dans un seul fichier, sans fonctions : impossible de trouver une erreur, de le partager entre plusieurs développeurs ou d'en réutiliser un morceau dans un autre projet. Chaque correction risque d'en casser autre chose, sans que personne s'en aperçoive. Comment construire un gros programme qui reste fiable ?
 
 ## L'idée : les briques standard
 
-Avec des briques de construction aux attaches standard, tu assembles une maison sans savoir comment chaque brique a été fabriquée. Il suffit que chacune respecte sa forme. En programmation, une brique est une fonction ou un module, et sa forme, c'est sa **spécification**.
+Avec des briques de construction aux attaches standard, tu assembles une maison sans savoir comment chaque brique a été fabriquée. Il suffit que chacune respecte sa forme. Et si une brique est abîmée, tu la remplaces par une autre de même forme sans démolir la maison. En programmation, une brique est une fonction ou un module, et sa forme, c'est sa **spécification**.
 
 ## Découper en fonctions et en modules
 
@@ -30,6 +30,8 @@ Avec des briques de construction aux attaches standard, tu assembles une maison 
 - On l'utilise avec `import`.
 
 </div>
+
+Une fonction courte, qui fait une seule chose, se comprend, se teste et se corrige facilement. Quand une fonction dépasse une vingtaine de lignes ou fait plusieurs choses à la fois, c'est souvent le signe qu'il faut la découper.
 
 ```python
 # fichier geometrie.py
@@ -46,11 +48,27 @@ import geometrie
 print(geometrie.aire_disque(2))
 ```
 
-L'ensemble des fonctions qu'un module met à disposition, avec leur documentation, forme son **API** (interface de programmation). On peut s'en servir sans lire son code.
+## Importer un module
+
+Python fournit de nombreux modules prêts à l'emploi, la **bibliothèque standard**. Il existe deux façons de les importer :
+
+```python
+import math
+math.sqrt(16)            # 4.0
+
+from random import randint
+randint(1, 6)            # un entier entre 1 et 6
+```
+
+Avec `import math`, on écrit le nom du module devant chaque fonction : on sait toujours d'où elle vient. Avec `from random import randint`, on utilise directement `randint`, mais attention à ne pas créer soi-même une fonction du même nom. Son propre module s'importe de la même façon : un fichier `outils.py` placé dans le même dossier s'importe avec `import outils`. On découpe ainsi un projet en parties indépendantes, testées séparément et réutilisables.
+
+## Une API, c'est un contrat
+
+L'ensemble des fonctions qu'un module met à disposition, avec pour chacune ses paramètres, ce qu'elle renvoie et ses conditions d'utilisation, forme son **API** (interface de programmation). L'utilisateur n'a pas besoin de lire le code : `help(math.sqrt)` lui suffit. C'est un contrat entre celui qui écrit le module et celui qui s'en sert. On peut donc **changer l'implémentation**, par exemple rendre le code plus rapide, sans casser les programmes qui l'utilisent, tant que l'interface reste la même.
 
 ## Spécifier
 
-La **docstring** (entre triples guillemets, juste sous `def`) dit ce que fait la fonction, ce qu'elle attend (**préconditions**) et ce qu'elle garantit (**postconditions**).
+La **docstring** (entre triples guillemets, juste sous `def`) est la spécification de la fonction. Elle dit ce que fait la fonction, ce qu'elle attend (les **préconditions**, par exemple « r >= 0 ») et ce qu'elle garantit (les **postconditions**, par exemple « le résultat est positif »). Écrire la spécification avant le code oblige à se demander ce que la fonction doit faire dans tous les cas, y compris les cas bizarres.
 
 ## Tester
 
@@ -64,37 +82,7 @@ assert moyenne([10, 20]) == 15
 assert moyenne([7]) == 7
 ```
 
-`assert condition` ne fait rien si la condition est vraie, et arrête le programme avec une `AssertionError` sinon. <mark>On écrit les tests avant ou pendant le code, en pensant aux cas limites.</mark>
-
-## Gérer les erreurs
-
-Quand une erreur est prévisible (saisie incorrecte, fichier absent), on la traite au lieu de laisser le programme planter :
-
-```python
-try:
-    age = int(input("Âge : "))
-except ValueError:
-    print("Il faut un nombre entier.")
-```
-
-
-## Importer un module
-
-Un **module** est un fichier `.py` qui regroupe des fonctions. On l'utilise avec `import` :
-
-```python
-import math
-math.sqrt(16)            # 4.0
-
-from random import randint
-randint(1, 6)            # un entier entre 1 et 6
-```
-
-On peut créer son propre module : un fichier `outils.py` contenant des fonctions s'importe avec `import outils`. On découpe ainsi un projet en parties indépendantes, testées séparément et réutilisables.
-
-## Une API, c'est un contrat
-
-L'**interface** d'un module (son API) est la liste de ce qu'il propose, avec pour chaque fonction ses paramètres, ce qu'elle renvoie et ses conditions d'utilisation. L'utilisateur n'a pas besoin de connaître le code. On peut donc **changer l'implémentation** (rendre le code plus rapide) sans casser les programmes qui s'en servent, tant que l'interface reste la même.
+`assert condition` ne fait rien si la condition est vraie, et arrête le programme avec une `AssertionError` sinon. <mark>On écrit les tests avant ou pendant le code, en pensant aux cas limites</mark> : liste d'un seul élément, liste vide, zéro, valeurs négatives. Les tests servent surtout plus tard : après chaque modification, on les relance, et un test qui échoue signale tout de suite une **régression**, c'est-à-dire quelque chose qui marchait et qui ne marche plus.
 
 ## Lire un message d'erreur
 
@@ -105,23 +93,27 @@ Traceback (most recent call last):
 ZeroDivisionError: division by zero
 ```
 
-On lit **de bas en haut** : le type d'erreur, puis la ligne fautive. Les erreurs les plus fréquentes :
+On lit **de bas en haut** : la dernière ligne donne le type d'erreur et son explication, juste au-dessus se trouve la ligne fautive avec son numéro. Ici, `nb_parties` valait 0. Les erreurs les plus fréquentes :
 
 - `NameError` : variable mal orthographiée ou non définie ;
 - `TypeError` : opération entre types incompatibles, comme `"3" + 4` ;
 - `IndexError` : indice hors du tableau ;
 - `KeyError` : clé absente d'un dictionnaire.
 
-## Rattraper une erreur prévisible
+## Gérer les erreurs prévisibles
+
+Certaines erreurs ne viennent pas d'un bug, mais de l'extérieur : un utilisateur qui tape « seize » au lieu de 16, un fichier absent. On les traite au lieu de laisser le programme planter :
 
 ```python
 try:
     age = int(input("Ton âge : "))
 except ValueError:
-    print("Il faut un nombre.")
+    print("Il faut un nombre entier.")
 ```
 
-On réserve `try` aux erreurs qu'on **sait** pouvoir arriver, comme une saisie de l'utilisateur. On ne l'utilise pas pour cacher un bug.
+Python essaie le bloc `try`. Si une `ValueError` se produit, il exécute le bloc `except` au lieu de s'arrêter. On réserve `try` aux erreurs qu'on **sait** pouvoir arriver, et on précise toujours le type d'erreur attendu. Un `except` utilisé pour cacher un bug ne fait que le rendre plus difficile à trouver.
+
+Inversement, une fonction peut **lever** elle-même une erreur avec `raise` quand on l'utilise mal, ce qui donne un message clair à celui qui l'appelle.
 
 ## Document : le premier « bug »
 
@@ -136,9 +128,10 @@ On réserve `try` aux erreurs qu'on **sait** pouvoir arriver, comme une saisie d
 
 ## Exemple guidé
 
-Écrire une fonction `moyenne` spécifiée, testée, et qui signale clairement une mauvaise utilisation.
+Écris une fonction `moyenne` spécifiée, testée, et qui signale clairement une mauvaise utilisation, puis range-la dans un module.
 
 ```python
+# fichier stats.py
 def moyenne(notes):
     """Renvoie la moyenne d'une liste non vide de nombres."""
     if len(notes) == 0:
@@ -151,16 +144,17 @@ assert moyenne([12]) == 12
 
 1. **La docstring** dit ce que la fonction attend et ce qu'elle renvoie : quelqu'un d'autre peut l'utiliser sans lire le code.
 2. **Les assertions** testent un cas normal et un cas limite (une seule note). Si on modifie la fonction plus tard, elles signalent tout de suite une régression.
-3. **Le cas interdit** (liste vide) lève une erreur explicite, plutôt qu'un `ZeroDivisionError` obscur au milieu d'un autre calcul.
-
-Rangée dans un fichier `stats.py`, la fonction s'importe ailleurs avec `from stats import moyenne`.
+3. **Le cas interdit** (liste vide) lève une `ValueError` explicite, plutôt qu'un `ZeroDivisionError` obscur au milieu d'un autre calcul.
+4. **Le module** : dans un autre fichier, `from stats import moyenne` suffit pour s'en servir, et un appelant prudent peut rattraper l'erreur avec `try` et `except ValueError`.
+5. **Conclusion** : <mark>une brique fiable a une spécification, des tests et des erreurs claires.</mark>
 
 ## Retour au problème
 
-<mark>Les 3 000 lignes deviennent des modules de fonctions courtes, chacune spécifiée et testée.</mark> Une erreur se cherche dans une fonction précise, et chaque développeur travaille sur son module.
+<mark>Les 3 000 lignes deviennent des modules de fonctions courtes, chacune spécifiée et testée.</mark> Une erreur se cherche dans une fonction précise, chaque développeur travaille sur son module en respectant les API des autres, et les tests relancés à chaque modification signalent ce qui a été cassé.
 
 ## Les pièges
 
 - Ne tester que des cas « normaux » : les erreurs se cachent dans les cas limites.
 - Comparer des flottants avec `==` dans un test : `0.1 + 0.2 == 0.3` est faux.
 - Un `except` sans type d'erreur attrape tout, même les fautes de frappe : préciser l'erreur attendue.
+- Lire un message d'erreur de haut en bas : l'information utile est en bas.
