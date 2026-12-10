@@ -20,9 +20,7 @@ L'épreuve propose un extrait inconnu, écouté plusieurs fois. Il faut en tirer
 
 ## L'idée : l'enquêteur
 
-Le commentaire est une **enquête**. On relève des indices précis (ce qu'on entend), on les classe, puis on en tire une hypothèse (la période, le genre, l'intention du compositeur). Aucun indice, aucune conclusion.
-
-## Les mots du sujet
+Le commentaire est une **enquête**. On relève des indices précis (ce qu'on entend), on les classe, puis on en tire une hypothèse (la période, le genre, l'intention du compositeur). Aucun indice, aucune conclusion ; mais aussi : aucun indice sans conclusion.
 
 <div class="encadre">
 
@@ -35,52 +33,57 @@ Le commentaire est une **enquête**. On relève des indices précis (ce qu'on en
 
 ## 1. Première écoute : la carte
 
-On ne note que le grand plan : où sont les changements ? Combien de parties ? On repère les moments clés avec le minutage (« 0'45 : entrée du chœur »).
+À la première écoute, on ne cherche pas les détails. On se laisse porter et on note seulement le grand plan : où sont les changements ? Combien de parties ? Quel caractère général ? On repère les moments clés avec le **minutage** (« 0'45 : entrée du chœur »), qui servira à citer précisément l'extrait dans le commentaire.
 
 ## 2. Écoutes suivantes : les indices
 
-On passe en revue les paramètres un par un.
+On passe en revue les paramètres un par un, en consacrant si possible une écoute à chacun.
 
 <div class="etape o">
 
 - **Effectif** : quels instruments, quelles voix, quel rôle (soliste, accompagnement).
-- **Mélodie** : conjointe ou disjointe, mode majeur ou mineur.
+- **Mélodie** : conjointe (notes voisines) ou disjointe (sauts), mode majeur ou mineur.
 - **Rythme et tempo** : pulsation régulière, syncopes, accélérations.
 - **Texture et nuances** : épaisseur du son, crescendos, contrastes.
 
 </div>
 
+La **texture** mérite une attention particulière, car elle aide à situer l'œuvre :
+
+- **monodie** : une seule ligne mélodique, sans accompagnement (chant grégorien) ;
+- **mélodie accompagnée** : une ligne principale soutenue par des accords (une chanson, un air classique) ;
+- **homorythmie** : toutes les voix avancent avec le même rythme, en accords, ce qui rend le texte très clair (un choral) ;
+- **polyphonie en contrepoint** : plusieurs lignes indépendantes se superposent et s'imitent (une fugue de Bach) ;
+- **bourdon** : une note tenue sous la mélodie (cornemuse, musiques traditionnelles).
+
 ## 3. Interpréter
 
-Chaque description doit mener à un effet. « Les cordes jouent en trémolo pianissimo » devient « les cordes en trémolo très doux créent une attente inquiète ». On relie ensuite les indices à un **contexte** : période, genre (opéra, musique de film, jazz), fonction.
+Chaque description doit mener à un **effet**. « Les cordes jouent en trémolo pianissimo » devient « les cordes en trémolo très doux créent une attente inquiète ». C'est la différence entre un relevé et un commentaire.
+
+On relie ensuite les indices à un **contexte** : période, genre (opéra, musique de film, jazz), fonction (religieuse, de danse, de concert). L'hypothèse se formule avec prudence (« il pourrait s'agir de… »), mais toujours avec ses preuves.
 
 ## 4. Organiser
 
-Un plan simple : introduction (effectif, genre, hypothèse de période), développement en deux ou trois parties (soit selon la forme, soit selon des axes comme « une musique de tension » puis « une libération »), conclusion qui répond à l'hypothèse.
+Un plan simple suffit :
 
-
-## 5. Les textures
-
-La **texture** décrit la façon dont les lignes musicales s'organisent ensemble.
-
-- **Monodie** : une seule ligne mélodique, sans accompagnement.
-- **Mélodie accompagnée** : une ligne principale soutenue par des accords.
-- **Homorythmie** : toutes les voix avancent avec le même rythme, en accords.
-- **Polyphonie en contrepoint** : plusieurs lignes indépendantes se superposent et s'imitent.
-- **Bourdon** : une note tenue sous la mélodie.
-
-Repérer la texture permet souvent de situer une œuvre et de décrire l'effet produit : clarté du texte en homorythmie, richesse et mouvement en contrepoint.
+- **introduction** : effectif, genre, hypothèse de période, et une question qui guide le commentaire (comment cette musique exprime-t-elle la douleur ?) ;
+- **développement** en deux ou trois parties, soit en suivant la forme du morceau, soit selon des axes (« une musique de tension », puis « une libération ») ;
+- **conclusion** : réponse à la question, retour sur l'hypothèse, éventuellement une ouverture vers une autre œuvre.
 
 ## Exemple guidé
 
-Extrait : voix de femme soliste, orchestre de cordes, mineur, tempo lent, ornements, clavecin.
+**L'extrait.** Une voix de femme soliste chante lentement, en mode mineur, accompagnée par des cordes et un clavecin. Sous le chant, la basse répète sans cesse la même formule descendante. À 2'10, la voix monte dans l'aigu sur des notes longues, puis l'orchestre termine seul.
 
-1. **Indices** : soliste, cordes, clavecin, ornements, lent, mineur.
-2. **Hypothèse** : air d'opéra ou de cantate baroque, de caractère douloureux.
-3. **Effet** : la lenteur et le mineur expriment une plainte, un lamento.
+**Étape 1 : relever les indices.** Soliste féminine ; cordes et clavecin ; basse continue qui répète un motif descendant (une **basse obstinée**) ; tempo lent ; mineur ; sommet aigu à 2'10.
+
+**Étape 2 : formuler l'hypothèse.** Clavecin, basse continue et basse obstinée orientent vers la **période baroque** (1600-1750). Une voix soliste avec orchestre évoque un air d'opéra. On pense par exemple à la *Lamentation de Didon* de Purcell (1689).
+
+**Étape 3 : interpréter.** La lenteur et le mineur installent la tristesse. La basse qui descend sans fin, toujours la même, fait entendre une chute inévitable, comme un destin auquel on n'échappe pas. Le sommet aigu à 2'10 est le cri de la plainte, avant que l'orchestre seul ne prolonge le deuil.
+
+**Paragraphe rédigé.** *Dès les premières mesures, la basse obstinée descendante, répétée sans changement sous la voix, installe l'idée d'une fatalité. Le tempo lent et le mode mineur renforcent ce caractère douloureux, tandis que la voix, accompagnée par les cordes et le clavecin, monte à 2'10 vers l'aigu sur des notes longues : c'est le sommet expressif de la plainte. Ces procédés, typiques du lamento baroque, font de cet air l'expression d'une douleur sans issue.*
 
 ## Les pièges
 
-- Lister sans interpréter.
+- Lister sans interpréter : chaque indice doit mener à un effet.
 - Avancer une période sans indice.
 - Oublier le minutage pour situer ce qu'on décrit.

@@ -19,9 +19,7 @@ pdf:
 
 ## L'idée : l'escalier
 
-Les notes sont rangées comme les **marches d'un escalier** : do, ré, mi, fa, sol, la, si, puis on retrouve do une marche plus haut. Une mélodie est un chemin dans cet escalier : on monte, on descend, on saute des marches, on s'arrête.
-
-## Les mots du sujet
+Les notes sont rangées comme les **marches d'un escalier** : do, ré, mi, fa, sol, la, si, puis on retrouve do une marche plus haut. Une mélodie est un chemin dans cet escalier : on monte, on descend, on saute des marches, on s'arrête. Deux mélodies peuvent utiliser les mêmes marches sans prendre le même chemin, ni au même rythme.
 
 <div class="encadre">
 
@@ -34,30 +32,20 @@ Les notes sont rangées comme les **marches d'un escalier** : do, ré, mi, fa, s
 
 ## 1. Les notes et la portée
 
-La **clé de sol** placée au début de la portée indique que la note sur la deuxième ligne en partant du bas est un sol. Plus la note est haute sur la portée, plus elle est aiguë.
+On écrit les notes sur une **portée** de cinq lignes, sur les lignes ou dans les espaces entre elles. Plus la note est placée haut, plus elle est aiguë. La **clé** placée au début indique quelle note se trouve où : avec la **clé de sol**, la note sur la deuxième ligne en partant du bas est un sol. À partir de ce repère, on retrouve toutes les autres en comptant les marches.
 
 ## 2. Les intervalles
 
-De do à ré, on monte d'une **seconde** ; de do à mi, d'une **tierce** ; de do à sol, d'une **quinte** ; de do au do suivant, d'une **octave**. Une mélodie **conjointe** avance par petites marches ; une mélodie **disjointe** fait de grands sauts.
+L'**intervalle** est la distance entre deux notes, comptée en incluant les deux notes. De do à ré, on monte d'une **seconde** (deux notes) ; de do à mi, d'une **tierce** ; de do à fa, d'une **quarte** ; de do à sol, d'une **quinte** ; de do au do suivant, d'une **octave** (huit notes).
 
-## 3. Majeur et mineur
+Les intervalles donnent son allure à une mélodie :
 
-<div class="etape o">
+- une mélodie **conjointe** avance par petites marches, des secondes : elle est facile à chanter, souple, comme une conversation ;
+- une mélodie **disjointe** fait de grands sauts : elle paraît plus énergique ou plus spectaculaire, et elle est plus difficile à chanter juste.
 
-Entre les marches, les écarts ne sont pas tous égaux : il y a des tons et des demi-tons. La **gamme majeure** (do ré mi fa sol la si do) suit le schéma ton, ton, demi-ton, ton, ton, ton, demi-ton. La **gamme mineure** change cet ordre, notamment avec une tierce plus petite.
+## 3. Tons et demi-tons : majeur et mineur
 
-</div>
-
-On associe souvent le majeur à la clarté et le mineur à la mélancolie, mais ce n'est qu'une tendance.
-
-## 4. La phrase musicale
-
-Une mélodie se découpe en **phrases**, comme un texte. Une phrase se termine souvent sur une note stable, la **tonique**, qui donne l'impression que la musique est arrivée.
-
-
-## 5. Tons et demi-tons
-
-Entre deux notes voisines de la gamme, l'écart n'est pas toujours le même. Sur un clavier, si une touche noire sépare deux touches blanches, l'écart est d'un **ton** ; sinon, c'est un **demi-ton**.
+Entre deux marches voisines, l'écart n'est pas toujours le même. Sur un clavier, si une touche noire sépare deux touches blanches, l'écart est d'un **ton** ; sinon, c'est un **demi-ton**, le plus petit écart de la musique occidentale.
 
 Dans la gamme de do majeur, les demi-tons se trouvent entre **mi et fa** et entre **si et do** :
 
@@ -65,17 +53,34 @@ do – ré – mi ‿ fa – sol – la – si ‿ do
 
 (– : un ton ; ‿ : un demi-ton)
 
-C'est cette suite d'écarts (ton, ton, demi-ton, ton, ton, ton, demi-ton) qui donne sa couleur au **mode majeur**. Les **altérations** (dièse ♯ qui monte d'un demi-ton, bémol ♭ qui descend d'un demi-ton) permettent de la reproduire à partir d'une autre note.
+<div class="etape o">
+
+C'est cette suite d'écarts, ton, ton, demi-ton, ton, ton, ton, demi-ton, qui donne sa couleur à la **gamme majeure**. La **gamme mineure** change cet ordre : la troisième marche est plus basse d'un demi-ton, ce qui donne une tierce plus petite.
+
+</div>
+
+On peut construire une gamme majeure à partir de n'importe quelle note, à condition de respecter la même suite d'écarts. Pour cela, on utilise des **altérations** : le **dièse** (♯) monte une note d'un demi-ton, le **bémol** (♭) la descend d'un demi-ton.
+
+On associe souvent le majeur à la clarté et le mineur à la mélancolie, mais ce n'est qu'une tendance : il existe des danses joyeuses en mineur et des chansons tristes en majeur. Le tempo, le rythme et l'interprétation comptent autant.
+
+## 4. La phrase musicale
+
+Une mélodie se découpe en **phrases**, comme un texte. On les sent en chantant : ce sont les endroits où l'on respire. Une phrase se termine souvent sur une note stable, la **tonique** (do dans la gamme de do), qui donne l'impression que la musique est arrivée. Une phrase qui s'arrête ailleurs, par exemple sur sol, laisse une impression de question, et la phrase suivante apporte la réponse.
 
 ## Exemple guidé
 
-La mélodie fait do, ré, mi, ré, do. Est-elle conjointe ou disjointe ?
+**Énoncé.** Le début d'« Au clair de la lune » fait : do, do, do, ré, mi, ré, do, mi, ré, ré, do. Décris cette mélodie.
 
-1. **Mesurer chaque écart** : do-ré, ré-mi, mi-ré, ré-do, toujours une seconde.
-2. **Conclusion** : mélodie conjointe, qui avance marche par marche.
+**Étape 1 : mesurer les écarts.** Do-do : on reste sur la même note. Do-ré, ré-mi, mi-ré, ré-do : des secondes, une marche à la fois. Do-mi : une tierce, le seul petit saut. Puis mi-ré, ré-ré, ré-do : des secondes et une note répétée.
+
+**Étape 2 : conclure sur le mouvement.** Presque tous les écarts sont des secondes : la mélodie est **conjointe**. Elle reste dans un petit espace, de do à mi, trois marches seulement. C'est ce qui la rend si facile à chanter pour un enfant.
+
+**Étape 3 : la fin des phrases.** Les paroles « Au clair de la lune » (do, do, do, ré, mi, ré) s'arrêtent sur ré, une note instable : c'est la question. « Mon ami Pierrot » (do, mi, ré, ré, do) se termine sur do, la tonique : on a l'impression d'être arrivé, c'est la réponse.
+
+**Conclusion.** C'est une mélodie conjointe, dans un espace très resserré, organisée en question et réponse. Ces trois caractères expliquent qu'on la retienne dès la première écoute.
 
 ## Les pièges
 
 - Croire que mineur veut toujours dire triste.
-- Confondre la position sur la portée et l'intensité.
+- Confondre la position sur la portée (hauteur) et l'intensité.
 - Oublier que la gamme recommence à l'octave.

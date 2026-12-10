@@ -19,9 +19,7 @@ Coupe le son d'une scène de film d'horreur : elle fait beaucoup moins peur. Pou
 
 ## L'idée : le narrateur invisible
 
-La musique de film est un **narrateur invisible**. Elle ne parle pas, mais elle souffle au spectateur ce qu'il doit ressentir, ce qui va arriver, ou qui est en train d'entrer.
-
-## Les mots du sujet
+La musique de film est un **narrateur invisible**. Elle ne parle pas, mais elle souffle au spectateur ce qu'il doit ressentir, ce qui va arriver, ou qui est en train d'entrer. On la remarque rarement, et c'est justement pour cela qu'elle agit si fort.
 
 <div class="encadre">
 
@@ -34,45 +32,55 @@ La musique de film est un **narrateur invisible**. Elle ne parle pas, mais elle 
 
 ## 1. Créer une ambiance
 
-Le compositeur joue sur tous les paramètres. Des cordes graves et lentes installent une tension ; des cuivres puissants donnent du souffle à une scène héroïque ; un piano seul et doux crée l'intimité.
+Le compositeur joue sur tous les paramètres du son, et chacun a des effets connus :
+
+- la **hauteur** : des notes graves inquiètent ou donnent du poids, des notes aiguës tenues créent une tension fragile ;
+- le **tempo** : une musique lente installe le calme ou la tristesse, une musique rapide l'action ;
+- le **timbre** : des cordes graves pour la tension, des cuivres puissants pour l'héroïsme, un piano seul pour l'intimité ;
+- les **nuances** : un crescendo fait monter l'attente, un coup brusque et fort fait sursauter.
 
 ## 2. Le leitmotiv
 
-L'idée vient de l'opéra, avec Richard Wagner au XIXe siècle. Au cinéma, deux notes graves répétées de plus en plus vite suffisent à annoncer le requin dans *Les Dents de la mer* (musique de John Williams, 1975), même quand il reste invisible.
+L'idée vient de l'opéra : au XIXe siècle, Richard Wagner associe à chaque personnage ou idée un court thème musical, qui revient et se transforme au fil de l'histoire. Le cinéma l'a repris. Dans *Les Dents de la mer* (1975), John Williams associe au requin deux notes graves répétées de plus en plus vite : elles suffisent à annoncer sa présence, même quand il reste invisible. Dans *Star Wars*, la *Marche impériale* annonce Dark Vador avant même qu'il apparaisse.
+
+Le leitmotiv permet aussi de raconter sans images : quand le thème d'un personnage revient doucement, au piano, alors qu'il est absent, le spectateur pense à lui.
 
 ## 3. Dans la scène ou hors de la scène
 
 <div class="etape o">
 
-Si un personnage allume une radio, la musique est **intradiégétique**. Si un orchestre joue pendant une poursuite sans que personne ne l'entende dans le film, elle est **extradiégétique**. Certains films passent de l'une à l'autre pour surprendre.
+Si un personnage allume une radio, la musique est **intradiégétique** : elle fait partie du monde du film. Si un orchestre joue pendant une poursuite sans que personne ne l'entende dans le film, elle est **extradiégétique**. Certains films passent de l'une à l'autre pour surprendre.
 
 </div>
 
+Un exemple fréquent : une chanson sort d'un autoradio dans la voiture du héros, puis le son s'élargit, devient plus riche, et continue sur les plans suivants alors que la voiture n'est plus là. La musique est passée du monde du personnage à celui du spectateur.
+
 ## 4. Le contrepoint
 
-Parfois, la musique contredit volontairement l'image : une chanson joyeuse sur une scène violente. Ce décalage crée un malaise et pousse le spectateur à réfléchir.
-
+Parfois, la musique contredit volontairement l'image : une chanson joyeuse sur une scène violente, une valse légère pendant une catastrophe. Ce décalage, appelé **contrepoint**, crée un malaise et pousse le spectateur à réfléchir. Dans *Orange mécanique* (1971), Stanley Kubrick fait chanter *Singin' in the Rain* à son personnage pendant une agression : la gaieté de la chanson rend la scène encore plus glaçante.
 
 ## 5. Le son du film : musique, bruitages, voix
 
-La bande-son d'un film mélange trois éléments :
+La bande-son d'un film mélange trois éléments : les **dialogues**, les **bruitages** et ambiances (pas, vent, circulation), souvent recréés en studio par des bruiteurs, et la **musique**. Le mixage dose ces éléments.
 
-- les **dialogues** et les voix ;
-- les **bruitages** et ambiances sonores (pas, vent, circulation), souvent recréés en studio par des bruiteurs ;
-- la **musique**.
-
-Le mixage dose ces éléments. Parfois, la musique disparaît pour laisser place au **silence** ou à un seul bruit : ce contraste rend un moment plus fort. À l'inverse, une musique très présente peut couvrir les dialogues pour exprimer le trouble d'un personnage.
+Parfois, la musique disparaît pour laisser place au **silence** ou à un seul bruit : ce contraste rend un moment plus fort, comme une respiration retenue. À l'inverse, une musique très présente peut couvrir les dialogues pour exprimer le trouble d'un personnage.
 
 ## Exemple guidé
 
-Une scène montre un couloir vide ; on entend des violons aigus tenus, très doux, puis un coup sourd. Quel est le rôle de la musique ?
+**Énoncé.** Une scène montre un couloir vide, filmé lentement. On entend des violons aigus tenus, très doux, qui durent longtemps, puis un coup sourd et fort de percussions. Décris la musique et explique son rôle.
 
-1. **Paramètres** : aigu, tenu, doux, puis un choc.
-2. **Effet** : la tension monte alors que rien ne se passe à l'image.
-3. **Rôle** : annoncer un danger, préparer la peur.
+**Étape 1 : décrire avec les paramètres.** Hauteur : aiguë. Durée : notes tenues. Nuance : pianissimo, puis un fortissimo soudain. Timbre : violons, puis percussions graves.
+
+**Étape 2 : relier à l'image.** À l'image, rien ne se passe : un couloir vide. Pourtant, les notes aiguës tenues créent une tension, comme un fil sur le point de casser. La musique annonce ce que l'image ne montre pas encore.
+
+**Étape 3 : le rôle du coup final.** Le contraste brutal entre le très doux et le très fort provoque un sursaut : le spectateur a peur avant même de voir quoi que ce soit.
+
+**Étape 4 : situer la musique.** Les personnages ne l'entendent pas : elle est **extradiégétique**, adressée au spectateur seul.
+
+**Conclusion rédigée.** *La musique, extradiégétique, crée la peur à elle seule : les violons aigus et tenus, très doux, installent une tension dans un plan où rien ne se passe, puis le coup brutal des percussions fait sursauter. Elle annonce un danger que l'image ne montre pas.*
 
 ## Les pièges
 
-- Dire seulement « la musique accompagne l'image ».
+- Dire seulement « la musique accompagne l'image » sans expliquer comment.
 - Confondre bruitage et musique.
 - Oublier de citer les paramètres du son pour justifier.
