@@ -63,11 +63,20 @@ Dans chaque paire, on retrouve l'idée de départ : **-ing** pour ce qui a eu li
 
 ## Les verbes qui acceptent les deux sans changer de sens
 
-*begin, start, continue* : *It started raining / It started to rain.* Avec *like, love, hate*, les deux sont possibles ; *would like* est toujours suivi de *to*.
+*begin, start, continue* : *It started raining / It started to rain.* Le sens est le même.
+
+Avec *like, love, hate*, les deux sont possibles, avec une nuance légère : *I like swimming* parle du plaisir de l'activité en général, *I like to swim in the morning* d'une habitude qu'on choisit. Mais *would like*, *would love* et *would hate* sont **toujours** suivis de *to*, puisqu'ils expriment un souhait tourné vers l'avenir : *I'd like to visit Dublin.*
 
 ## Exemple guidé
 
 *I've always enjoyed travelling, so last year I decided to spend a month in Ireland. I managed to find a job in a café. I'll never forget meeting my colleagues on the first day. Now I'm looking forward to going back, and I've promised to visit them next summer.*
+
+Reprenons chaque choix :
+
+1. *enjoyed travelling* : *enjoy* est toujours suivi de **-ing** ; le voyage est une expérience vécue.
+2. *decided to spend*, *managed to find*, *promised to visit* : décider, réussir à, promettre visent une action qui vient après : **to + base**.
+3. *never forget meeting* : c'est un **souvenir**, la rencontre a eu lieu, donc **-ing**. Comparer avec *Don't forget to meet them*, une action encore à faire.
+4. *looking forward to going* : ici *to* est une **préposition**, donc le verbe qui suit est en **-ing**. C'est l'erreur la plus fréquente des copies.
 
 ## Les pièges
 

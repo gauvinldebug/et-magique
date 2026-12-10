@@ -35,6 +35,10 @@ On ne peut pas empêcher la pluie. Mais si on sait qu'il va pleuvoir, on prend u
 
 Un séisme dans un désert vide n'est pas un risque ; le même séisme sous une grande ville en est un.
 
+Pour mesurer l'aléa sismique, on utilise la **magnitude**, qui indique l'énergie libérée. Quand la magnitude augmente de 1, l'énergie est multipliée par environ 30. Entre Haïti (7,0) et le Chili (8,8), il y a 1,8 point d'écart : l'énergie était environ 500 fois plus grande au Chili. Pourtant, le bilan humain a été bien plus lourd en Haïti. La force du phénomène ne suffit donc pas à expliquer la catastrophe.
+
+La France n'est pas à l'abri. Les Antilles sont exposées aux séismes, aux cyclones et aux volcans : en 1902, l'éruption de la montagne Pelée, en Martinique, a détruit la ville de Saint-Pierre et tué près de 28 000 personnes. En métropole, l'aléa le plus fréquent est l'**inondation**, qui touche des milliers de communes.
+
 ## Réduire le risque
 
 <div class="etape o">
@@ -48,14 +52,17 @@ Un séisme dans un désert vide n'est pas un risque ; le même séisme sous une 
 
 ## Les ressources naturelles
 
-Les sociétés humaines exploitent des **ressources** : l'eau, les sols, les roches, le bois, les poissons, les énergies fossiles (charbon, pétrole, gaz).
+Les sociétés humaines exploitent des **ressources** : l'eau, les sols, les roches, le bois, les poissons, les métaux, les énergies fossiles (charbon, pétrole, gaz).
 
-- Certaines sont **renouvelables** à l'échelle humaine (le bois si on replante, l'eau si on ne la pollue pas).
-- D'autres sont **non renouvelables** : le pétrole et le charbon se sont formés en des millions d'années ; une fois consommés, ils ne reviennent pas.
+Certaines sont **renouvelables** à l'échelle humaine : elles se reconstituent en quelques années ou dizaines d'années. Le bois repousse si on replante, les poissons se reproduisent si on ne les pêche pas trop, l'eau des nappes souterraines se recharge avec les pluies. Mais ce renouvellement a une vitesse : si l'on prélève plus vite que la ressource ne se reconstitue, elle s'épuise quand même. C'est ce qui arrive à certaines nappes trop pompées pour l'irrigation, ou à des espèces de poissons surpêchées.
+
+D'autres sont **non renouvelables** : le pétrole, le gaz et le charbon se sont formés à partir de restes d'êtres vivants, en des millions d'années. Les métaux et les roches se forment aussi sur des temps géologiques. Une fois consommées, ces ressources ne reviennent pas à l'échelle d'une vie humaine.
 
 ## Les impacts et les choix
 
-Exploiter une ressource a des **conséquences** : déforestation, épuisement des nappes d'eau, pollution, émissions de gaz à effet de serre, perte de biodiversité. Gérer durablement, c'est prélever sans épuiser, réduire les déchets, recycler, préserver les sols agricoles. Ces choix sont à la fois scientifiques, économiques et politiques.
+Exploiter une ressource a des **conséquences** : déforestation, épuisement des nappes d'eau, pollution des sols et des rivières, émissions de gaz à effet de serre quand on brûle des combustibles fossiles, perte de biodiversité.
+
+**Gérer durablement**, c'est répondre aux besoins d'aujourd'hui sans compromettre ceux des générations futures. Concrètement : prélever sans épuiser (quotas de pêche, gestion des forêts), économiser l'eau, recycler les métaux, réduire les déchets, préserver les sols agricoles, remplacer les énergies fossiles par des énergies renouvelables. Ces choix sont à la fois **scientifiques** (connaître la ressource), **économiques** (ce que cela coûte) et **politiques** (qui décide, et au profit de qui).
 
 ## Document : Haïti et le Chili en 2010
 
@@ -67,6 +74,16 @@ Le 12 janvier 2010, près de Port-au-Prince, la capitale d'Haïti, un séisme de
 </figure>
 
 **Ce que montre ce document** : l'aléa était plus fort au Chili, mais la **vulnérabilité** y était beaucoup plus faible. La gravité d'une catastrophe dépend autant de la préparation de la société que de la force du phénomène. La pauvreté accroît la vulnérabilité.
+
+## Exemple guidé : analyser un risque
+
+Une commune construit un nouveau quartier au bord d'une rivière qui déborde environ une fois tous les dix ans. Identifie l'aléa, les enjeux, la vulnérabilité, puis propose des mesures.
+
+1. **L'aléa** : la crue de la rivière, assez fréquente (une fois tous les dix ans en moyenne).
+2. **Les enjeux** : les habitants du nouveau quartier, leurs maisons, les routes, l'école.
+3. **La vulnérabilité** : des maisons de plain-pied en zone inondable, sans alerte prévue, sont très vulnérables.
+4. **Les mesures** : ne pas construire dans la zone la plus basse, surélever les habitations, prévoir un système d'alerte et un plan d'évacuation, conserver des prairies inondables en amont pour ralentir l'eau.
+5. **Conclusion** : <mark>on ne supprime pas l'aléa, mais on peut réduire les enjeux exposés et leur vulnérabilité</mark>, donc le risque.
 
 ## Retour au problème
 

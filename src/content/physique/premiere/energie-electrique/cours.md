@@ -43,6 +43,8 @@ $I$ en ampères ($\mathrm{A}$), $Q$ en coulombs ($\mathrm{C}$), $\Delta t$ en se
 
 Dans les métaux, les porteurs de charge sont des **électrons**, qui circulent en sens inverse du sens conventionnel du courant. Dans les solutions, ce sont des **ions**. Chaque électron porte la charge $-e$, avec $e = 1{,}6 \times 10^{-19}\ \mathrm{C}$.
 
+Cette charge est minuscule, il faut donc un nombre énorme d'électrons pour faire un courant ordinaire. Un courant de 1 A transporte 1 C par seconde, soit $\dfrac{1}{1{,}6 \times 10^{-19}} \approx 6{,}3 \times 10^{18}$ électrons par seconde. Pourtant, chaque électron avance très lentement dans le fil, de l'ordre du millimètre par seconde : c'est leur nombre, pas leur vitesse, qui fait l'intensité.
+
 ## La source réelle de tension
 
 Une pile n'est pas parfaite. On la modélise par une source idéale de tension $E$ (la force électromotrice, sa tension à vide) en série avec une petite résistance interne $r$.
@@ -86,6 +88,8 @@ P_J = R\,I^2
 $$
 
 C'est utile dans un radiateur ou une bouilloire, gênant partout ailleurs : dans les câbles, dans les moteurs, dans les chargeurs.
+
+La formule montre que les pertes croissent comme le **carré** de l'intensité : doubler le courant multiplie les pertes par 4. C'est pour cela que l'électricité est transportée sous très haute tension (jusqu'à 400 000 V en France). Pour une même puissance $P = UI$, une tension 100 fois plus grande permet une intensité 100 fois plus petite, donc des pertes dans les câbles $100^2 = 10\,000$ fois plus faibles.
 
 ## Bilan et rendement d'un convertisseur
 
