@@ -58,7 +58,23 @@ Les services représentent environ trois quarts des emplois en France. Ils se co
 
 ## Gagnants et perdants
 
-Les espaces **ouverts sur le monde** (métropoles, ports, technopôles, régions frontalières) profitent de la mondialisation. Les espaces **plus isolés** ou spécialisés dans des industries anciennes ont plus de difficultés. L'État et les Régions aident à la reconversion et à l'innovation.
+Les espaces **ouverts sur le monde** profitent de la mondialisation : les métropoles, qui concentrent les sièges d'entreprises, les universités et les aéroports ; les ports, porte d'entrée des marchandises ; les technopôles, où l'on invente les produits de demain ; les régions frontalières, reliées aux économies voisines.
+
+Les espaces **plus isolés**, ou spécialisés dans des industries anciennes, ont plus de difficultés : quand une usine ferme dans une petite ville, ce sont aussi les commerces, les écoles et les services qui souffrent, et les jeunes partent. Certains espaces ruraux, en revanche, attirent par leur qualité de vie, le tourisme ou des productions agricoles de qualité.
+
+L'État, les Régions et l'Union européenne aident à la **reconversion** (formation, nouvelles entreprises) et à l'**innovation** (pôles de compétitivité, aides à la recherche). Le Louvre-Lens, installé sur un ancien carreau de mine, est un exemple de reconversion par la culture.
+
+## Exemple guidé : un développement construit
+
+Sujet de brevet : « Montrez que les espaces productifs français se transforment sous l'effet de la mondialisation. »
+
+1. **Introduction** : un espace productif sert à produire des richesses ; depuis les années 1970, la mondialisation a profondément changé leur carte.
+2. **Premier temps, des espaces en déclin** : dans le Nord et en Lorraine, la concurrence des pays à bas salaires a fait fermer mines et usines ; ces régions se reconvertissent.
+3. **Deuxième temps, des espaces dynamiques** : l'aéronautique à Toulouse, les technopôles comme Sophia-Antipolis, les zones industrialo-portuaires du Havre ou de Marseille-Fos sont tournés vers le monde.
+4. **Troisième temps, les services et le tourisme** : La Défense, quartier d'affaires d'envergure européenne ; la France, premier pays touristique du monde.
+5. **Conclusion** : <mark>la mondialisation fait gagner les espaces ouverts et innovants et fragilise les espaces industriels anciens</mark>.
+
+Un bon développement construit cite des lieux précis : chaque idée doit pouvoir se placer sur une carte.
 
 ## Document : le site d'Airbus à Toulouse
 

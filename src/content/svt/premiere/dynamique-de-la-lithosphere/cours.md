@@ -62,6 +62,8 @@ Sous Hawaï, un panache de manteau chaud remonte d'un point **fixe**. La plaque 
 
 Les plaques sont la partie supérieure, rigide, d'une **convection** du manteau : la chaleur interne (désintégration radioactive, chaleur initiale) s'évacue. Le moteur principal est la **traction** de la plaque plongeante, plus dense, dans les zones de subduction.
 
+Pourquoi la plaque plonge-t-elle ? En s'éloignant de la dorsale, la lithosphère océanique refroidit pendant des dizaines de millions d'années. Elle devient plus épaisse et plus dense, jusqu'à être plus dense que l'asthénosphère sur laquelle elle repose. Elle s'enfonce alors comme un radeau trop chargé, et tire derrière elle le reste de la plaque. Les dorsales, elles, ne « poussent » presque pas : elles laissent surtout remonter le manteau là où les plaques s'écartent.
+
 ## Document : les forages de l'Atlantique Sud
 
 En 1968, le navire de forage *Glomar Challenger* perce les sédiments du fond de l'Atlantique Sud, à différentes distances de la dorsale. Les chercheurs datent les sédiments les plus profonds de chaque forage, posés directement sur le basalte.
@@ -78,6 +80,18 @@ En 1968, le navire de forage *Glomar Challenger* perce les sédiments du fond de
 </figure>
 
 **Ce que montre ce document** : l'âge du plancher augmente régulièrement avec la distance à la dorsale. Le fond de l'océan se forme à la dorsale et s'en éloigne : environ 1 300 km en 70 millions d'années, soit à peu près 2 cm par an de chaque côté.
+
+## Exemple guidé : calculer une vitesse d'expansion
+
+Dans l'Atlantique Sud, un basalte situé à 1 300 km de la dorsale a environ 70 millions d'années. Calcule la vitesse d'expansion en cm par an.
+
+1. **La formule** : vitesse = distance à la dorsale / âge de la roche.
+2. **Convertir la distance** : 1 300 km = 1 300 000 m = 130 000 000 cm, soit $1{,}3 \times 10^{8}$ cm.
+3. **Convertir l'âge** : 70 millions d'années = $7 \times 10^{7}$ ans.
+4. **Calculer** : $\dfrac{1{,}3 \times 10^{8}}{7 \times 10^{7}} \approx 1{,}9$ cm par an.
+5. **Interpréter** : <mark>c'est la vitesse d'éloignement d'un côté de la dorsale</mark>. Les deux plaques s'écartant symétriquement, l'océan s'ouvre d'environ 2 × 1,9 ≈ 3,8 cm par an au total. Attention à bien lire ce que demande l'énoncé : la vitesse d'une plaque, ou la vitesse d'ouverture de l'océan.
+
+Le même calcul marche avec un point chaud : on divise la distance entre deux îles par la différence de leurs âges, et on obtient la vitesse de la plaque qui passe au-dessus.
 
 ## Retour au problème
 

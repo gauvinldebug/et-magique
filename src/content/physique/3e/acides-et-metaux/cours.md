@@ -79,12 +79,15 @@ L'acide chlorhydrique réagit aussi avec le zinc (qui donne des ions $\mathrm{Zn
 
 ## Exemple guidé
 
-On verse de l'acide chlorhydrique sur de la poudre de fer dans un tube. Que se passe-t-il, et comment identifier le gaz produit ?
+On remplace le fer par de la grenaille de **zinc**. Des bulles se forment et le zinc diminue. Écris l'équation de la réaction, prévois l'évolution du pH, et indique comment vérifier les produits.
 
-1. **Observation** : des bulles se forment, le fer disparaît peu à peu, la solution devient verdâtre.
-2. **Test du gaz** : on approche une allumette enflammée de l'ouverture du tube. Une petite détonation retentit : c'est le **dihydrogène**.
-3. **Test de la solution** : quelques gouttes de soude font apparaître un précipité vert, signe des ions fer II.
-4. **Bilan** : fer + acide chlorhydrique → ions fer II + dihydrogène (+ ions chlorure, spectateurs).
+1. **Les réactifs** : le zinc $\mathrm{Zn}$ et les ions hydrogène $\mathrm{H^+}$ de l'acide. Les ions chlorure restent spectateurs, comme avec le fer.
+2. **Les produits** : le zinc passe en solution sous forme d'ions $\mathrm{Zn^{2+}}$ (il perd deux électrons, comme le fer), et les ions $\mathrm{H^+}$ deviennent du dihydrogène.
+3. **L'équation** : $\mathrm{Zn} + 2\,\mathrm{H^+} \longrightarrow \mathrm{Zn^{2+}} + \mathrm{H_2}$. Vérification : 1 atome de zinc et 2 atomes d'hydrogène de chaque côté ; charges $+2$ de chaque côté.
+4. **Le pH** : les ions $\mathrm{H^+}$ sont consommés, la solution devient moins acide, le pH **augmente**.
+5. **Les tests** : l'allumette enflammée provoque une détonation (dihydrogène) ; quelques gouttes de soude donnent un précipité **blanc**, caractéristique des ions zinc (et non vert comme pour le fer II).
+
+Le raisonnement est le même pour tous les métaux attaqués : le métal devient un ion positif, l'acide perd ses ions $\mathrm{H^+}$, et du dihydrogène se dégage.
 
 ## Retour au problème
 
