@@ -16,38 +16,11 @@ suivant: meteo-et-climat
 
 ## Le problème
 
-L'Amérique du Sud et l'Afrique s'emboîtent comme deux pièces de puzzle. On trouve les mêmes fossiles des deux côtés de l'Atlantique. Les continents ont-ils été collés ? Et bougent-ils encore ?
+L'Amérique du Sud et l'Afrique s'emboîtent comme deux pièces de puzzle. On trouve les mêmes fossiles des deux côtés de l'Atlantique. Les continents ont-ils été collés ? Et bougent-ils encore aujourd'hui ?
 
 ## L'idée : la banquise qui dérive
 
-Imagine une banquise découpée en grandes dalles. Elles glissent lentement, se séparent à certains endroits, se cognent à d'autres. Là où elles s'écartent, l'eau gèle et forme de la nouvelle glace ; là où elles se cognent, elles s'empilent. La surface de la Terre est faite de dalles semblables : les **plaques**.
-
-## Les plaques
-
-<div class="encadre">
-
-La surface de la Terre est découpée en une douzaine de grandes **plaques lithosphériques**, rigides, épaisses d'environ 100 km. Elles se déplacent lentement, de **quelques centimètres par an**, sur une couche plus profonde qui se déforme très lentement.
-
-</div>
-
-Une plaque peut porter un continent et un morceau d'océan. Les continents se déplacent avec elle, comme des passagers sur un radeau.
-
-## Trois types de limites
-
-<div class="etape o">
-
-- **Divergence** : deux plaques s'écartent. Du magma remonte et forme un nouveau fond océanique. C'est le cas au milieu de l'Atlantique, le long d'une immense chaîne sous-marine, la **dorsale**. L'Islande en est un morceau émergé.
-- **Convergence** : deux plaques se rapprochent. L'une peut plonger sous l'autre (**subduction**), ce qui provoque séismes et volcans explosifs (Japon, Andes). Si deux continents se heurtent, c'est la **collision** et une montagne se forme (Himalaya, Alpes).
-- **Coulissage** : deux plaques glissent l'une contre l'autre, en provoquant des séismes (faille de San Andreas, en Californie).
-
-</div>
-
-## Les preuves
-
-- **La forme des côtes** : l'Afrique et l'Amérique du Sud s'emboîtent.
-- **Les fossiles** : le *Mesosaurus*, petit reptile d'eau douce, se trouve à la fois au Brésil et en Afrique australe. Il ne pouvait pas traverser un océan.
-- **Les roches** : des chaînes de montagnes anciennes se prolongent d'un continent à l'autre.
-- **Les mesures GPS** : aujourd'hui, des satellites mesurent directement le mouvement. L'Atlantique s'élargit d'environ 2 à 3 cm par an, à peu près la vitesse de pousse d'un ongle.
+Imagine une banquise découpée en grandes dalles. Elles glissent lentement, se séparent à certains endroits, se cognent à d'autres. Là où elles s'écartent, l'eau gèle et forme de la nouvelle glace ; là où elles se cognent, elles s'empilent ou l'une passe sous l'autre. La surface de la Terre est faite de dalles semblables : les **plaques**.
 
 ## Document : l'hypothèse de Wegener
 
@@ -60,42 +33,47 @@ En 1912, le météorologue allemand Alfred Wegener propose que les continents fo
 
 **Ce que montre ce document** : une bonne idée ne suffit pas si l'on ne peut pas expliquer le **mécanisme**. Il faudra attendre les années 1960, avec l'exploration des fonds océaniques et la découverte des dorsales, pour que la **tectonique des plaques** soit acceptée. Wegener avait raison sur l'essentiel.
 
-
 ## Une Terre en couches
 
 Sous nos pieds, la Terre est formée de couches :
 
-- la **lithosphère** rigide, épaisse d'environ 100 km, comprend la croûte et le haut du manteau. Elle est découpée en une douzaine de **plaques** ;
-- en dessous, l'**asthénosphère**, plus chaude, se déforme lentement, comme de la pâte.
-
-Les plaques lithosphériques glissent sur l'asthénosphère, à des vitesses de **quelques centimètres par an**, soit à peu près la vitesse de pousse des ongles.
-
-## Que se passe-t-il aux limites ?
+- la **lithosphère**, rigide, épaisse d'environ 100 km, comprend la croûte et le haut du manteau ;
+- en dessous, l'**asthénosphère**, plus chaude, est solide mais se déforme très lentement, comme de la pâte à modeler.
 
 <div class="encadre">
 
-| Limite | Mouvement | Ce qu'on y trouve | Exemple |
-|---|---|---|---|
-| divergente | les plaques s'écartent | dorsale océanique, volcanisme, nouvelle croûte | Islande |
-| convergente | les plaques se rapprochent | subduction, volcans explosifs, chaînes de montagnes | Andes, Himalaya |
-| coulissante | les plaques glissent côte à côte | séismes | faille de San Andreas |
+La lithosphère est découpée en une douzaine de grandes **plaques lithosphériques**. Elles glissent sur l'asthénosphère, de **quelques centimètres par an**.
 
 </div>
 
+Une plaque peut porter un continent et un morceau d'océan : ce ne sont donc pas les continents seuls qui bougent, mais les plaques entières, avec les continents dessus comme des passagers sur un radeau. Quelques centimètres par an, c'est à peu près la vitesse de pousse d'un ongle. Mais en 100 millions d'années, cela fait des milliers de kilomètres.
+
+## Que se passe-t-il aux limites ?
+
+C'est aux frontières entre plaques que tout se passe. On distingue trois types de limites :
+
+- **Divergence** : deux plaques s'écartent. Du magma remonte et forme un nouveau fond océanique. C'est le cas au milieu de l'Atlantique, le long d'une immense chaîne de montagnes sous-marine, la **dorsale**. L'Islande en est un morceau émergé, coupé en deux par cette limite.
+- **Convergence** : deux plaques se rapprochent. L'une peut plonger sous l'autre, c'est la **subduction**, qui provoque des séismes et des volcans explosifs (Japon, Andes). Si deux continents se heurtent, aucun ne plonge : c'est la **collision**, et une chaîne de montagnes se forme (Himalaya, Alpes).
+- **Coulissage** : deux plaques glissent l'une contre l'autre. Elles se bloquent, puis se débloquent d'un coup, ce qui provoque des séismes (faille de San Andreas, en Californie).
+
 ## Séismes et volcans dessinent les plaques
 
-Si on place sur une carte du monde tous les séismes et tous les volcans actifs, ils ne sont pas répartis au hasard : ils forment des **bandes étroites** qui dessinent les limites des plaques. La « ceinture de feu » du Pacifique en est l'exemple le plus spectaculaire.
+Si on place sur une carte du monde tous les séismes et tous les volcans actifs, ils ne sont pas répartis au hasard : ils forment des **bandes étroites** qui dessinent les limites des plaques. À l'intérieur d'une plaque, comme en France métropolitaine, ils sont rares et en général faibles. La « ceinture de feu » du Pacifique, une suite de zones de subduction tout autour de cet océan, en est l'exemple le plus spectaculaire.
 
-## Mesurer le mouvement
+## Les preuves
 
-Aujourd'hui, des balises **GPS** fixées au sol mesurent directement le déplacement des plaques, au millimètre près. L'Atlantique s'élargit d'environ 2 cm par an : l'Europe et l'Amérique s'éloignent.
+- **La forme des côtes** : l'Afrique et l'Amérique du Sud s'emboîtent.
+- **Les fossiles** : le *Mesosaurus*, petit reptile d'eau douce, se trouve à la fois au Brésil et en Afrique australe. Il ne pouvait pas traverser un océan : les deux terres étaient donc réunies à son époque.
+- **Les roches** : des chaînes de montagnes anciennes se prolongent d'un continent à l'autre.
+- **Les mesures GPS** : aujourd'hui, des balises fixées au sol mesurent directement le déplacement des plaques, au millimètre près. L'Atlantique s'élargit d'environ 2 à 3 cm par an : l'Europe et l'Amérique s'éloignent.
 
 ## Retour au problème
 
-<mark>Oui, les continents ont été réunis</mark>, il y a environ 200 millions d'années, et ils bougent encore aujourd'hui. L'Atlantique est né de leur écartement, et continue de s'élargir.
+<mark>Oui, les continents ont été réunis</mark>, dans la Pangée, il y a environ 200 millions d'années, et ils bougent encore aujourd'hui. L'Atlantique est né de leur écartement au niveau de la dorsale, et continue de s'élargir de quelques centimètres chaque année.
 
 ## Les pièges
 
 - Ce ne sont pas les continents seuls qui bougent, mais les plaques entières.
+- L'asthénosphère n'est pas liquide : elle se déforme lentement.
 - Quelques centimètres par an, c'est peu, mais énorme sur des millions d'années.
 - Les séismes et volcans sont concentrés aux limites de plaques, pas au hasard.
