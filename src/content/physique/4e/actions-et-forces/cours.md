@@ -34,11 +34,25 @@ Une **action mécanique** est exercée par un objet, l'**acteur**, sur un autre 
 
 </div>
 
+Pour décrire une action, on commence toujours par nommer les deux objets : « la main (acteur) pousse le chariot (receveur) ». La Terre attire une pomme sans la toucher, un aimant attire un trombone même à travers une feuille de papier : ce sont des actions à distance.
+
+Une action peut aussi être **localisée**, quand elle s'exerce en un point, comme le fil accroché au seau, ou **répartie**, quand elle s'exerce sur toute une surface ou tout un volume, comme le vent sur une voile ou l'attraction de la Terre sur chaque morceau de l'objet. Pour la représenter, on la ramène à un seul point, le point d'application.
+
+## Les effets d'une action
+
+Comment savoir qu'une action s'exerce ? On le voit à ses **effets** :
+
+- elle peut **mettre en mouvement** un objet immobile (le footballeur frappe le ballon) ;
+- elle peut **modifier un mouvement** : le ralentir, l'accélérer ou changer sa direction (le gardien dévie le ballon) ;
+- elle peut **déformer** un objet (la balle de tennis s'écrase sur la raquette, le ressort s'allonge).
+
+Un objet peut subir des actions sans qu'aucun effet ne se voie : un livre posé sur la table est attiré par la Terre et retenu par la table. Les deux actions se compensent, le livre reste immobile.
+
 ## Le diagramme objet-interaction
 
 Pour faire le bilan des actions sur un objet, on dessine un **diagramme objet-interaction** : l'objet étudié au centre, dans une bulle, et chaque objet qui agit sur lui dans une autre bulle. On relie par un trait **plein** pour une action de contact, **pointillé** pour une action à distance.
 
-Exemple, une lampe suspendue à un fil : la lampe est reliée au fil (trait plein) et à la Terre (pointillés).
+Exemple, une lampe suspendue à un fil : la lampe est reliée au fil (trait plein) et à la Terre (pointillés). Ce schéma évite d'oublier une action, en particulier le poids, qu'on ne voit pas.
 
 ## La force
 
@@ -55,11 +69,11 @@ Une action mécanique est modélisée par une **force**, qui a quatre caractéri
 
 On la représente par une **flèche** :
 
-- qui **part** du point d'application ;
+- qui **part** du point d'application, sur le receveur ;
 - qui suit la direction et le sens ;
 - dont la **longueur** est proportionnelle à la valeur, selon une **échelle** choisie (par exemple 1 cm pour 2 N).
 
-On note la force par une lettre surmontée d'une flèche : $\vec{F}$, $\vec{P}$ pour le poids.
+On note la force par une lettre surmontée d'une flèche : $\vec{F}$, ou $\vec{P}$ pour le poids. Avec l'échelle 1 cm pour 2 N, une force de 6 N se dessine par une flèche de 3 cm.
 
 ## Quelques forces courantes
 
@@ -69,37 +83,13 @@ On note la force par une lettre surmontée d'une flèche : $\vec{F}$, $\vec{P}$ 
 | fil tendu | point d'attache | le long du fil, vers le fil |
 | support (table, sol) | surface de contact | perpendiculaire, vers l'objet |
 
-Un objet immobile soumis à deux forces : les deux forces ont la même direction, la même valeur, des sens opposés. Elles se **compensent**.
-
-
-## Action de contact, action à distance
-
-Une action mécanique s'exerce toujours **entre deux objets** : un **acteur**, qui agit, et un **receveur**, qui subit l'action. Pour la décrire, on commence toujours par nommer les deux.
-
-<div class="etape o">
-
-- **Action de contact** : les deux objets se touchent. La main qui pousse un chariot, la corde qui tire un seau, le sol qui retient tes pieds.
-- **Action à distance** : aucun contact n'est nécessaire. La Terre attire une pomme qui tombe, un aimant attire un trombone à travers une feuille de papier.
-
-</div>
-
-Une action peut aussi être **localisée** (elle s'exerce en un point, comme le fil accroché au seau) ou **répartie** (elle s'exerce sur toute une surface ou tout un volume, comme le vent sur une voile ou le poids sur tout l'objet). Pour la représenter, on la ramène à un seul point, le point d'application.
-
-## Les effets d'une action
-
-Comment savoir qu'une action s'exerce ? On le voit à ses **effets** :
-
-- elle peut **mettre en mouvement** un objet immobile (le footballeur frappe le ballon) ;
-- elle peut **modifier un mouvement** : le ralentir, l'accélérer ou changer sa direction (le gardien dévie le ballon) ;
-- elle peut **déformer** un objet (la balle de tennis s'écrase sur la raquette, le ressort s'allonge).
-
-Un objet peut subir des actions sans qu'aucun effet ne se voie : un livre posé sur la table est attiré par la Terre et retenu par la table. Les deux actions se compensent, le livre reste immobile.
+Un objet immobile soumis à deux forces : les deux forces ont la même direction, la même valeur et des sens opposés. On dit qu'elles se **compensent**.
 
 ## Le principe des actions réciproques
 
 Quand A agit sur B, **B agit aussi sur A**, en même temps, avec la même valeur et dans le sens opposé. Quand tu pousses un mur, le mur te repousse : c'est pour cela que tu recules sur des patins à roulettes. Dans le tir à la corde, chaque équipe tire sur la corde et la corde tire sur chaque équipe.
 
-Ces deux actions ne s'annulent pas, car elles ne s'exercent **pas sur le même objet**.
+Ces deux actions ne se compensent pas, car elles ne s'exercent **pas sur le même objet** : l'une agit sur le mur, l'autre sur toi.
 
 ## Exemple guidé
 
