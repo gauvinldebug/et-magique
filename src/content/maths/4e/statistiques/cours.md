@@ -41,7 +41,19 @@ $$\bar{x} = \frac{\cbleu{n_1} x_1 + \cbleu{n_2} x_2 + \dots}{\cbleu{n_1} + \cble
 
 </div>
 
-La moyenne est sensible aux **valeurs extrêmes** : dans une entreprise où neuf salariés gagnent 1 800 € et le patron 20 000 €, la moyenne est 3 620 €, alors que presque personne ne gagne autant.
+Quand les données sont regroupées dans un **tableau d'effectifs**, on ne recopie pas chaque valeur : on multiplie chaque valeur par son effectif.
+
+<div class="encadre">
+
+| Note | 8 | 10 | 12 | 15 |
+|---|---|---|---|---|
+| Effectif | 2 | 5 | 4 | 1 |
+
+</div>
+
+$$\text{moyenne} = \dfrac{8 \times 2 + 10 \times 5 + 12 \times 4 + 15 \times 1}{2 + 5 + 4 + 1} = \dfrac{129}{12} = 10{,}75$$
+
+C'est une **moyenne pondérée** : chaque valeur pèse selon son effectif, comme un coefficient au bulletin.
 
 ## La médiane
 
@@ -59,41 +71,15 @@ La **médiane** partage la série, **rangée dans l'ordre croissant**, en deux g
 
 </div>
 
-Dans l'entreprise, la médiane est 1 800 € : elle résiste aux valeurs extrêmes.
+Pour le tableau de notes ci-dessus, $N = 12$ est pair : on regarde les 6e et 7e valeurs. Les 2 premières valent 8, les 5 suivantes valent 10 (rangs 3 à 7). Les 6e et 7e valent donc 10 : **la médiane est 10**.
+
+## Moyenne ou médiane ?
+
+La moyenne est **sensible aux valeurs extrêmes** ; la médiane non. Dans l'entreprise où neuf salariés gagnent 1 800 € et le patron 20 000 €, la moyenne vaut 3 620 €, alors que la médiane reste à 1 800 €. La médiane décrit mieux ce que gagne un salarié ordinaire ; la moyenne, elle, sert à connaître le total (la masse salariale est 10 fois la moyenne).
 
 ## L'étendue
 
 L'**étendue** est la différence entre la plus grande et la plus petite valeur. Elle mesure la **dispersion** : deux classes peuvent avoir la même moyenne, l'une avec des notes toutes proches de 10, l'autre avec des 2 et des 18.
-
-
-## Calculer une moyenne à partir d'un tableau
-
-Quand les données sont regroupées dans un tableau d'effectifs, on ne recopie pas chaque valeur : on multiplie chaque valeur par son effectif.
-
-<div class="encadre">
-
-| Note | 8 | 10 | 12 | 15 |
-|---|---|---|---|---|
-| Effectif | 2 | 5 | 4 | 1 |
-
-</div>
-
-$$\text{moyenne} = \dfrac{8 \times 2 + 10 \times 5 + 12 \times 4 + 15 \times 1}{2 + 5 + 4 + 1} = \dfrac{129}{12} = 10{,}75$$
-
-C'est une **moyenne pondérée** : chaque valeur pèse selon son effectif, comme un coefficient au bulletin.
-
-## Trouver la médiane pas à pas
-
-1. On **range** les valeurs dans l'ordre croissant.
-2. On compte l'effectif total $N$.
-3. Si $N$ est **impair**, la médiane est la valeur du milieu, au rang $\dfrac{N+1}{2}$.
-4. Si $N$ est **pair**, on prend la moyenne des deux valeurs du milieu, aux rangs $\dfrac{N}{2}$ et $\dfrac{N}{2} + 1$.
-
-Pour le tableau ci-dessus, $N = 12$ : on regarde les 6e et 7e valeurs. Les 2 premières valent 8, les 5 suivantes 10 (rangs 3 à 7). Les 6e et 7e valent donc 10 : **la médiane est 10**.
-
-## Moyenne ou médiane ?
-
-La moyenne est **sensible aux valeurs extrêmes** ; la médiane non. Dans une entreprise de 10 salariés gagnant 1 800 € et un patron à 20 000 €, la moyenne dépasse 3 200 € alors que la médiane reste à 1 800 €, plus représentative de ce que gagne un salarié.
 
 ## Exemple guidé
 

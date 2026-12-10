@@ -33,6 +33,8 @@ $$\frac{a}{\corange{d}} + \frac{b}{\corange{d}} = \frac{a + b}{\corange{d}}$$
 
 </div>
 
+Pour trouver le dénominateur commun de 6 et 4, on cherche un **multiple commun** : on parcourt les multiples de 6 (6, 12, 18…) jusqu'à tomber sur un multiple de 4. C'est 12.
+
 Exemple : $\dfrac{5}{6} - \dfrac{3}{4} = \dfrac{10}{12} - \dfrac{9}{12} = \dfrac{1}{12}$. Le dénominateur commun de 6 et 4 est 12, pas 24 (24 marche aussi, mais oblige à simplifier ensuite).
 
 Un entier est une fraction de dénominateur 1 : $2 + \dfrac{3}{5} = \dfrac{10}{5} + \dfrac{3}{5} = \dfrac{13}{5}$.
@@ -48,7 +50,11 @@ $$\frac{a}{b} \times \frac{c}{d} = \frac{a \times c}{b \times d}$$
 
 **Pourquoi ?** Un tiers de trois quarts : on coupe chacun des quarts en trois. La pizza est alors coupée en 12 parts, et on en prend 3 : $\dfrac{1}{3} \times \dfrac{3}{4} = \dfrac{3}{12} = \dfrac{1}{4}$. « Prendre une fraction de » se traduit donc par une multiplication.
 
-**Astuce** : simplifie **avant** de multiplier. $\dfrac{4}{9} \times \dfrac{3}{8} = \dfrac{4 \times 3}{9 \times 8} = \dfrac{\cancel{4} \times \cancel{3}}{3 \times \cancel{3} \times 2 \times \cancel{4}} = \dfrac{1}{6}$.
+De même, « prendre $\dfrac{3}{5}$ de 40 », c'est calculer $\dfrac{3}{5} \times 40 = 24$.
+
+**Simplifier avant de multiplier.** Une fraction est **irréductible** quand on ne peut plus la simplifier, c'est-à-dire diviser son numérateur et son dénominateur par un même nombre : $\dfrac{18}{24} = \dfrac{18 \div 6}{24 \div 6} = \dfrac{3}{4}$. Dans un produit, on décompose et on simplifie **avant** de multiplier, pour garder des petits nombres :
+
+$$\dfrac{6}{35} \times \dfrac{14}{9} = \dfrac{2 \times \cancel{3} \times 2 \times \cancel{7}}{5 \times \cancel{7} \times \cancel{3} \times 3} = \dfrac{4}{15}$$
 
 ## Diviser
 
@@ -62,6 +68,8 @@ $$\frac{a}{b} \div \frac{c}{d} = \frac{a}{b} \times \frac{d}{c}$$
 
 **Pourquoi ?** Diviser 3 par $\dfrac{1}{4}$, c'est chercher combien de quarts il y a dans 3 : il y en a 12, soit $3 \times 4$.
 
+Exemple : $\dfrac{3}{4} \div \dfrac{5}{2} = \dfrac{3}{4} \times \dfrac{2}{5} = \dfrac{6}{20} = \dfrac{3}{10}$.
+
 ## Avec des signes
 
 Les règles des signes s'appliquent : $-\dfrac{2}{3} \times \dfrac{3}{5} = -\dfrac{6}{15} = -\dfrac{2}{5}$. Et $\dfrac{-a}{b} = \dfrac{a}{-b} = -\dfrac{a}{b}$.
@@ -69,35 +77,6 @@ Les règles des signes s'appliquent : $-\dfrac{2}{3} \times \dfrac{3}{5} = -\dfr
 ## Les priorités
 
 Comme avec les entiers : parenthèses, puis multiplications et divisions, puis additions et soustractions.
-
-
-## Simplifier avant de calculer
-
-Une fraction est **irréductible** quand on ne peut plus la simplifier. Pour simplifier, on divise le numérateur et le dénominateur par un même nombre :
-
-$$\dfrac{18}{24} = \dfrac{18 \div 6}{24 \div 6} = \dfrac{3}{4}$$
-
-Dans un produit, on simplifie **avant** de multiplier, pour garder des petits nombres :
-
-$$\dfrac{6}{35} \times \dfrac{14}{9} = \dfrac{2 \times 3 \times 2 \times 7}{5 \times 7 \times 3 \times 3} = \dfrac{4}{15}$$
-
-## Trouver le dénominateur commun
-
-Pour additionner $\dfrac{5}{6} + \dfrac{3}{4}$, on cherche un **multiple commun** à 6 et 4. Le plus petit est 12 :
-
-$$\dfrac{5}{6} + \dfrac{3}{4} = \dfrac{10}{12} + \dfrac{9}{12} = \dfrac{19}{12}$$
-
-Multiplier simplement les deux dénominateurs (24) marche aussi, mais donne des nombres plus grands à simplifier ensuite.
-
-## Prendre une fraction d'une quantité
-
-« Prendre $\dfrac{3}{5}$ de 40 », c'est multiplier : $\dfrac{3}{5} \times 40 = 24$. Et « les $\dfrac{2}{3}$ des $\dfrac{3}{4}$ d'un gâteau » représentent $\dfrac{2}{3} \times \dfrac{3}{4} = \dfrac{1}{2}$ du gâteau.
-
-## Diviser par une fraction
-
-Diviser par une fraction, c'est multiplier par son **inverse** :
-
-$$\dfrac{3}{4} \div \dfrac{5}{2} = \dfrac{3}{4} \times \dfrac{2}{5} = \dfrac{6}{20} = \dfrac{3}{10}$$
 
 ## Exemple guidé
 

@@ -47,6 +47,8 @@ Si un quadrilatère est un parallélogramme, alors :
 
 </div>
 
+Par exemple, si un angle mesure 70°, ses deux voisins mesurent $180 - 70 = 110°$, et l'angle opposé mesure 70°.
+
 ## Reconnaître un parallélogramme
 
 Pour prouver qu'un quadrilatère est un parallélogramme, il suffit de montrer **une** des propriétés suivantes :
@@ -56,28 +58,6 @@ Pour prouver qu'un quadrilatère est un parallélogramme, il suffit de montrer *
 - ses côtés opposés ont la même longueur deux à deux (s'il n'est pas croisé) ;
 - deux côtés opposés sont parallèles **et** de même longueur.
 
-## Les parallélogrammes particuliers
-
-| Figure | Propriété en plus |
-|---|---|
-| Rectangle | un angle droit |
-| Losange | deux côtés consécutifs égaux |
-| Carré | rectangle et losange |
-
-Le **rectangle** a des diagonales de même longueur ; le **losange** a des diagonales perpendiculaires ; le **carré** cumule tout.
-
-## L'aire
-
-<div class="encadre">
-
-$$\mathcal{A} = \cbleu{b} \times \corange{h}$$
-où $b$ est la longueur d'un côté (la base) et $h$ la **hauteur** relative à ce côté : la distance entre ce côté et le côté opposé, mesurée perpendiculairement.
-
-</div>
-
-Pourquoi ? On découpe un triangle d'un côté et on le recolle de l'autre : on obtient un rectangle de mêmes base et hauteur.
-
-
 ## Rédiger une démonstration
 
 Pour démontrer qu'un quadrilatère est un parallélogramme, on écrit trois phrases :
@@ -86,7 +66,7 @@ Pour démontrer qu'un quadrilatère est un parallélogramme, on écrit trois phr
 2. **La propriété utilisée** : « Or, si les diagonales d'un quadrilatère se coupent en leur milieu, alors c'est un parallélogramme. »
 3. **La conclusion** : « Donc $ABCD$ est un parallélogramme. »
 
-## Les propriétés en un tableau
+## Les parallélogrammes particuliers
 
 <div class="encadre">
 
@@ -99,15 +79,22 @@ Pour démontrer qu'un quadrilatère est un parallélogramme, on écrit trois phr
 
 </div>
 
-Le carré est à la fois un rectangle et un losange : il a toutes leurs propriétés.
-
-## Les angles consécutifs
-
-Dans un parallélogramme, deux angles **consécutifs** (qui se suivent) sont **supplémentaires** : leur somme vaut 180°. Si un angle mesure 70°, ses voisins mesurent 110°, et l'angle opposé 70°.
+Pour reconnaître ces figures, il suffit d'une propriété en plus de celles du parallélogramme : un parallélogramme qui a **un angle droit** est un rectangle ; un parallélogramme qui a **deux côtés consécutifs égaux** est un losange. Le carré est à la fois un rectangle et un losange : il a toutes leurs propriétés.
 
 ## Construire un parallélogramme
 
 Avec trois sommets $A$, $B$, $C$ connus, on place $D$ de deux façons : en traçant la parallèle à $(AB)$ passant par $C$ et la parallèle à $(BC)$ passant par $A$, ou au compas, en reportant $AB$ depuis $C$ et $BC$ depuis $A$.
+
+## L'aire
+
+<div class="encadre">
+
+$$\mathcal{A} = \cbleu{b} \times \corange{h}$$
+où $b$ est la longueur d'un côté (la base) et $h$ la **hauteur** relative à ce côté : la distance entre ce côté et le côté opposé, mesurée perpendiculairement.
+
+</div>
+
+Pourquoi ? On découpe un triangle d'un côté et on le recolle de l'autre : on obtient un rectangle de mêmes base et hauteur.
 
 ## Exemple guidé
 
