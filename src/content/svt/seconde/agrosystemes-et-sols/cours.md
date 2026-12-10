@@ -32,7 +32,11 @@ Un **agrosystème** est un écosystème géré par les humains pour produire. On
 
 ## Le sol
 
-Le sol se forme lentement, sur des milliers d'années, par l'altération de la roche et la décomposition de la matière organique. Il contient des minéraux, de la matière organique (humus), de l'eau, de l'air, et une foule d'êtres vivants : vers de terre, champignons, bactéries. <mark>Un sol fertile est un sol vivant.</mark>
+Le sol est la couche meuble, épaisse de quelques dizaines de centimètres à quelques mètres, qui recouvre la roche. Il se forme très lentement, sur des milliers d'années, par deux processus qui se combinent : l'**altération** de la roche du dessous, qui se fragmente et libère des minéraux, et la **décomposition** de la matière organique qui tombe dessus (feuilles, racines, cadavres, excréments), qui donne l'**humus**.
+
+Il contient donc des minéraux, de la matière organique, de l'eau, de l'air, et une foule d'êtres vivants. Une poignée de terre fertile abrite des milliards de bactéries et des kilomètres de filaments de champignons. Les vers de terre creusent des galeries qui aèrent le sol et laissent pénétrer l'eau ; les champignons et les bactéries décomposent la matière morte et libèrent les éléments minéraux que les plantes absorbent.
+
+<mark>Un sol fertile est un sol vivant.</mark> Un labour trop profond, un sol laissé nu, ou l'excès de certains produits réduisent cette vie, et avec elle la capacité du sol à nourrir les cultures. Comme le sol se forme beaucoup plus lentement qu'il ne disparaît par érosion, on le considère comme une ressource **non renouvelable** à l'échelle humaine.
 
 ## L'azote, un exemple de cycle
 
@@ -49,6 +53,18 @@ Les plantes ont besoin d'azote, qu'elles prennent dans le sol sous forme de nitr
 Trop d'engrais : les nitrates en excès partent vers les rivières et favorisent la prolifération d'algues. Les pesticides peuvent toucher des espèces non visées, comme les pollinisateurs. Le sol nu s'érode.
 
 Pistes plus durables : rotation des cultures, couverts végétaux entre deux récoltes, haies, apport de matière organique, lutte biologique contre les ravageurs.
+
+## Exemple guidé
+
+**Énoncé.** Un agriculteur cultive du blé deux années de suite sur la même parcelle, avec la même dose d'engrais. Sur une parcelle voisine, il a semé de la luzerne la première année, puis du blé la deuxième, avec moins d'engrais. Le rendement en blé de la deuxième année est presque le même sur les deux parcelles. Explique.
+
+**Étape 1 : identifier le facteur limitant.** Le blé a besoin d'azote, qu'il prélève dans le sol sous forme de nitrates. Chaque récolte de blé exporte une partie de cet azote, d'où la nécessité des engrais.
+
+**Étape 2 : comprendre le rôle de la luzerne.** La luzerne est une légumineuse : ses racines hébergent des bactéries qui fixent l'azote de l'air. Quand on la fauche ou qu'on l'enfouit, ses racines et ses restes se décomposent et libèrent cet azote dans le sol.
+
+**Étape 3 : relier.** Après la luzerne, le sol contient plus d'azote disponible. Le blé de la deuxième année y trouve une partie de ce dont il a besoin : il faut donc moins d'engrais pour un rendement comparable.
+
+**Conclusion.** La **rotation des cultures** avec une légumineuse remplace une partie des engrais minéraux par de l'azote tiré gratuitement de l'air. L'agriculteur économise de l'argent, et moins de nitrates en excès risquent de partir vers les rivières.
 
 ## Document : l'essai de Broadbalk
 

@@ -60,6 +60,20 @@ Pour conserver, on empêche les microorganismes de se développer, ou on les tue
 - **Le séchage**, le **salage**, le **sucrage** : sans eau disponible, les microbes ne se multiplient pas.
 - **L'emballage sous vide** prive de dioxygène.
 
+## Exemple guidé
+
+**L'expérience.** On prépare trois pots identiques de lait mélangé à une cuillère de yaourt nature, qui apporte les bactéries. Le premier est placé au réfrigérateur (4 °C), le deuxième dans une yaourtière (40 °C), le troisième est d'abord chauffé à ébullition (100 °C) puis mis dans la yaourtière. Huit heures plus tard, seul le deuxième pot est devenu un yaourt épais.
+
+**Étape 1 : repérer ce qui change.** Les trois pots ont le même contenu au départ. Une seule chose diffère : la température. C'est donc elle qui explique les résultats.
+
+**Étape 2 : interpréter chaque pot.**
+
+- Au réfrigérateur, il fait trop froid : les bactéries sont vivantes mais presque inactives, elles ne transforment pas le lait à temps.
+- À 40 °C, les bactéries sont dans de bonnes conditions : elles se multiplient et transforment le lactose en acide lactique, ce qui épaissit le lait.
+- Chauffées à 100 °C, les bactéries ont été tuées : même placées ensuite à 40 °C, elles ne peuvent plus rien transformer.
+
+**Étape 3 : conclure.** La fabrication du yaourt est l'œuvre de **microorganismes vivants**, qui ont besoin d'une température adaptée. C'est aussi ce qui explique la conservation des aliments : le froid ralentit les microbes, la forte chaleur les tue.
+
 ## Document : l'expérience de Pasteur
 
 Vers 1860, Louis Pasteur remplit des flacons de bouillon et étire leur col en forme de **col de cygne**. Il fait bouillir le bouillon pour tuer les microbes. L'air peut entrer, mais les poussières restent piégées dans la courbe du col. Le bouillon reste limpide pendant des mois. S'il casse le col, le bouillon se trouble en quelques jours.
