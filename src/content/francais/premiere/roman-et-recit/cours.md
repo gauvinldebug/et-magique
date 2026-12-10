@@ -40,18 +40,25 @@ Chaque époque déplace la caméra. Le roman médiéval filme des héros de loin
 - **XVIIIe** : roman épistolaire, roman libertin, conte philosophique. Le genre gagne en liberté et en audace.
 - **XIXe** : le grand siècle du roman. Balzac (*La Comédie humaine*), Stendhal, Flaubert, Zola (*Les Rougon-Macquart*). Le personnage incarne une classe sociale.
 - **XXe** : Proust (*À la recherche du temps perdu*), Camus, Céline, le Nouveau Roman (Nathalie Sarraute, Alain Robbe-Grillet) qui conteste le personnage et l'intrigue.
-- **XXIe** : roman de soi, roman de l'histoire, voix venues de toute la francophonie (Simone Schwarz-Bart, Maryse Condé, Alain Mabanckou).
+- **Fin du XXe et XXIe** : voix venues de toute la francophonie (Simone Schwarz-Bart, *Pluie et vent sur Télumée Miracle*, 1972 ; Maryse Condé ; Alain Mabanckou), récits de soi et romans qui revisitent l'histoire.
 
 </div>
 
 ## Les outils d'analyse
 
-- **La narration** : qui raconte ? à quelle personne ? le narrateur juge-t-il ?
-- **La focalisation** : que sait le narrateur, à travers quels yeux voit-on ?
-- **Le temps** : ordre (analepse, prolepse), vitesse (scène, sommaire, ellipse, pause).
-- **Le personnage** : comment il est présenté, ce qu'il désire, comment il évolue.
-- **La description** : elle n'est jamais gratuite, elle caractérise, annonce, crée une atmosphère.
-- **Le discours rapporté** : direct, indirect, indirect libre (très fréquent chez Flaubert, il fait entendre la pensée du personnage dans la voix du narrateur).
+Analyser un extrait de roman, c'est se demander **comment** il raconte, pas seulement **ce qu'**il raconte. Six outils suffisent pour presque tous les textes.
+
+**La narration : qui raconte ?** Le narrateur peut être un personnage de l'histoire qui dit « je » (Meursault dans *L'Étranger* de Camus), ou une voix extérieure qui dit « il ». Regarde aussi s'il **juge** : Balzac commente sans cesse ses personnages et explique au lecteur ce qu'il faut en penser ; Flaubert s'efface et laisse le lecteur conclure.
+
+**La focalisation : à travers quels yeux voit-on ?** En **focalisation zéro**, le narrateur sait tout, même ce que pensent tous les personnages, même l'avenir. En **focalisation interne**, on ne voit que ce que voit un personnage, avec ses erreurs et ses émotions. En **focalisation externe**, on voit les gestes de l'extérieur, comme une caméra, sans accès aux pensées. Le changement de focalisation est souvent ce qui crée le suspense ou l'émotion.
+
+**Le temps du récit.** L'ordre peut être bousculé : une **analepse** revient en arrière, une **prolepse** annonce la suite. La vitesse varie : une **scène** raconte presque en temps réel (un dialogue), un **sommaire** résume des années en une phrase, une **ellipse** saute une période, une **pause** arrête l'action pour décrire. Repérer ces variations montre ce que le romancier juge important.
+
+**Le personnage.** Comment est-il présenté (portrait physique, nom, milieu social) ? Que désire-t-il ? Qu'est-ce qui lui résiste ? Chez Balzac et Zola, il incarne souvent un milieu ; au XXe siècle, il peut devenir flou, sans nom ni visage.
+
+**La description.** Elle n'est jamais là pour décorer. Elle **caractérise** (la pension Vauquer annonce la misère de ceux qui y vivent dans *Le Père Goriot*), elle **annonce** la suite, ou elle **crée une atmosphère**.
+
+**Le discours rapporté.** Le discours **direct** cite les paroles entre guillemets ; l'**indirect** les intègre dans une subordonnée (« elle dit qu'elle partirait ») ; l'**indirect libre** fait entendre la pensée du personnage dans la voix du narrateur, sans verbe introducteur : « Elle partirait demain. Comment avait-elle pu rester si longtemps ? » Flaubert en fait un grand usage dans *Madame Bovary* : on ne sait plus très bien qui parle, et c'est voulu.
 
 ## Document : la préface de Thérèse Raquin
 
@@ -67,11 +74,15 @@ Chaque époque déplace la caméra. Le roman médiéval filme des héros de loin
 
 ## Exemple guidé
 
-Question : comment le personnage évolue-t-il entre Balzac et Sarraute ?
+**Question.** Comment le personnage de roman évolue-t-il entre Balzac et Sarraute ? Réponds en un paragraphe argumenté.
 
-1. Chez Balzac, le personnage a un nom, un portrait détaillé, une fortune, une place dans la société.
-2. Chez Sarraute, il perd souvent son nom et son portrait : ce qui compte, ce sont les mouvements infimes de la conscience, qu'elle appelle les « tropismes ». Dans son théâtre, *Pour un oui ou pour un non* oppose simplement H.1 et H.2.
-3. Le roman est passé de la description du monde à l'exploration de l'intérieur.
+**Étape 1 : partir de Balzac.** Dans *La Comédie humaine*, le personnage a un nom, un âge, un portrait détaillé, une fortune et une place précise dans la société. Le père Goriot est un ancien vermicellier enrichi, ruiné par l'amour de ses filles. Le lecteur sait tout de lui, parce que le narrateur omniscient le lui dit.
+
+**Étape 2 : arriver à Sarraute.** Pour Nathalie Sarraute, cette précision est un leurre : elle cache ce qui se passe vraiment en nous. Ses personnages perdent souvent leur nom et leur portrait. Ce qui l'intéresse, ce sont les mouvements infimes de la conscience, à peine perceptibles, qu'elle appelle les « tropismes ». Dans sa pièce *Pour un oui ou pour un non*, les deux personnages s'appellent simplement H.1 et H.2.
+
+**Étape 3 : expliquer le changement.** Entre les deux, le monde a changé : la psychanalyse a montré que l'on ne se connaît pas soi-même, et les guerres ont ébranlé la confiance dans un récit qui explique tout. Le roman ne prétend plus décrire le monde de l'extérieur, il explore l'intérieur.
+
+**Paragraphe rédigé.** *Le personnage de roman a profondément changé entre le XIXe et le XXe siècle. Chez Balzac, il est solidement construit : le père Goriot a un nom, un passé, une fortune, et le narrateur omniscient nous livre tout de lui. Nathalie Sarraute rompt avec ce modèle : ses personnages perdent nom et visage, comme H.1 et H.2 dans* Pour un oui ou pour un non*, car ce qui compte pour elle, ce sont les « tropismes », ces mouvements infimes de la conscience. Le roman est ainsi passé de la peinture de la société à l'exploration de l'intérieur.*
 
 ## Les pièges
 
