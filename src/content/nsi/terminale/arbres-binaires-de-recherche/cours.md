@@ -16,11 +16,11 @@ suivant: graphes
 
 ## Le problème
 
-Un annuaire contient un million de noms. Les parcourir un à un pour en trouver un est trop long. Un tableau trié permet la dichotomie, mais insérer un nouveau nom oblige à tout décaler. Peut-on chercher vite et insérer vite ?
+Un annuaire contient un million de noms. Les parcourir un à un pour en trouver un seul peut demander un million de comparaisons. Un tableau trié permet la recherche dichotomique, une vingtaine de comparaisons seulement, mais insérer un nouveau nom oblige à décaler tous ceux qui viennent après lui : jusqu'à un million de déplacements. Peut-on à la fois chercher vite et insérer vite ?
 
 ## L'idée : plus grand ou plus petit
 
-Dans le jeu « je pense à un nombre », chaque réponse « plus grand » ou « plus petit » élimine la moitié des possibilités. Un arbre binaire de recherche range les valeurs pour qu'à chaque nœud, on se pose cette question et qu'on ne descende que d'un côté.
+Dans le jeu « je pense à un nombre entre 1 et 100 », chaque réponse « plus grand » ou « plus petit » élimine une partie des possibilités. Avec une bonne stratégie, sept questions suffisent. Un arbre binaire de recherche range les valeurs pour qu'à chaque nœud, on se pose exactement cette question : la valeur cherchée est-elle plus petite ou plus grande que celle du nœud ? Selon la réponse, on descend à gauche ou à droite, et on oublie tout le reste de l'arbre.
 
 ## La propriété d'ordre
 
@@ -33,7 +33,23 @@ Un **arbre binaire de recherche** (ABR) est un arbre binaire où, pour chaque n�
 
 </div>
 
-## Chercher
+La propriété porte sur **tout** le sous-arbre, pas seulement sur les deux fils. Prenons une racine 8, un fils gauche 3 et, à droite de ce 3, la valeur 12. Chaque nœud est bien placé par rapport à son père (12 > 3), mais 12 se trouve dans le sous-arbre gauche de 8 alors qu'il est plus grand que 8 : ce n'est pas un ABR. Une recherche de 12 descendrait à droite de 8 et ne le trouverait jamais.
+
+## Représenter un nœud
+
+On représente un nœud par un objet à trois attributs : `valeur`, `gauche` et `droit`. Un sous-arbre vide vaut `None`.
+
+```python
+class Noeud:
+    def __init__(self, valeur):
+        self.valeur = valeur
+        self.gauche = None
+        self.droit = None
+```
+
+## Chercher une valeur
+
+On part de la racine. Si l'arbre est vide, la valeur n'y est pas. Si la valeur du nœud est celle qu'on cherche, on a trouvé. Sinon, on descend du seul côté où elle peut se trouver.
 
 ```python
 def appartient(a, x):
@@ -46,11 +62,11 @@ def appartient(a, x):
     return appartient(a.droit, x)
 ```
 
-On ne descend que dans un seul sous-arbre : <mark>le nombre de comparaisons est au plus la hauteur de l'arbre.</mark>
+À chaque nœud, on élimine **tout un sous-arbre** sans le regarder. On suit donc un seul chemin de la racine vers le bas : <mark>le nombre de comparaisons est au plus égal à la hauteur de l'arbre.</mark>
 
-## Insérer
+## Insérer une valeur
 
-On descend comme pour chercher, et on place la nouvelle valeur à l'endroit vide où l'on arrive : elle devient une feuille.
+Pour insérer, on descend exactement comme pour chercher. Quand on arrive à une place vide (`None`), c'est là que la nouvelle valeur doit aller : elle devient une feuille. Aucun autre nœud ne bouge.
 
 ```python
 def inserer(a, x):
@@ -63,66 +79,49 @@ def inserer(a, x):
     return a
 ```
 
-## Le parcours infixe trie
-
-Gauche, racine, droit : on visite d'abord les plus petites valeurs, puis la racine, puis les plus grandes. Le parcours infixe d'un ABR donne les valeurs **dans l'ordre croissant**.
-
-## Équilibré ou filiforme
-
-Un arbre **équilibré** de $n$ nœuds a une hauteur proche de $\log_2 n$ : environ 20 pour un million de valeurs. Mais en insérant 1, 2, 3, 4… dans cet ordre, chaque valeur va à droite de la précédente : l'arbre est **filiforme**, de hauteur $n$.
-
-
-## Chercher, en Python
-
-On représente un nœud par un objet avec trois attributs : `valeur`, `gauche`, `droit` (`None` pour un sous-arbre vide).
-
-```python
-def appartient(arbre, x):
-    if arbre is None:
-        return False
-    if x == arbre.valeur:
-        return True
-    if x < arbre.valeur:
-        return appartient(arbre.gauche, x)
-    return appartient(arbre.droit, x)
-```
-
-À chaque nœud, on élimine **tout un sous-arbre**. Le nombre de comparaisons est au plus égal à la **hauteur** de l'arbre.
-
-## Le coût dépend de la forme
-
-<div class="encadre">
-
-| Forme de l'arbre (n nœuds) | Hauteur | Coût d'une recherche |
-|---|---|---|
-| équilibré | environ $\log_2 n$ | environ 20 comparaisons pour un million de nœuds |
-| filiforme | $n$ | jusqu'à un million de comparaisons |
-
-</div>
-
-Un arbre devient **filiforme** quand on insère des valeurs déjà triées : 1, puis 2, puis 3… chaque nouvelle valeur part à droite, et l'arbre n'est plus qu'une liste. Insérer les valeurs dans un ordre mélangé donne en général un arbre assez équilibré. Il existe des arbres qui se **rééquilibrent** seuls après chaque insertion (hors programme).
+La fonction renvoie l'arbre, ce qui permet d'écrire `racine = inserer(racine, 7)`, y compris quand l'arbre de départ est vide. C'est la grande différence avec le tableau trié : insérer ne demande aucun décalage, seulement la descente jusqu'à la bonne place.
 
 ## Le minimum et le maximum
 
-Le plus petit élément est tout **à gauche** : on descend à gauche tant qu'on peut. Le plus grand est tout à droite. Aucune comparaison avec les autres valeurs n'est nécessaire.
+Le plus petit élément est tout **à gauche** : depuis la racine, on descend à gauche tant qu'il existe un fils gauche. Le dernier nœud atteint est le minimum. Il n'est pas forcément une feuille : il peut avoir un fils droit. De même, le plus grand est tout à droite. Aucune comparaison avec les autres valeurs n'est nécessaire, la forme de l'arbre fait le travail.
+
+## Le parcours infixe trie
+
+Le parcours infixe visite le sous-arbre gauche, puis la racine, puis le sous-arbre droit. Dans un ABR, tout ce qui est à gauche est plus petit que la racine, et tout ce qui est à droite est plus grand. Le parcours infixe d'un ABR donne donc les valeurs **dans l'ordre croissant**. C'est aussi un bon test : si le parcours infixe d'un arbre n'est pas trié, ce n'est pas un ABR.
+
+## Le coût dépend de la forme
+
+Tout repose sur la hauteur. Un arbre **équilibré** de $n$ nœuds a une hauteur proche de $\log_2 n$ : environ 20 pour un million de valeurs, car $2^{20}$ dépasse le million. Mais la forme de l'arbre dépend de l'ordre d'insertion. Si l'on insère 1, puis 2, puis 3, puis 4… chaque nouvelle valeur est plus grande que toutes les autres et part à droite de la précédente : l'arbre est **filiforme**, ce n'est plus qu'une liste, de hauteur $n$.
+
+<div class="encadre">
+
+| Forme ($n$ nœuds) | Hauteur | Recherche dans un million |
+|---|---|---|
+| équilibré | ≈ $\log_2 n$ | ≈ 20 comparaisons |
+| filiforme | $n$ | jusqu'à un million |
+
+</div>
+
+Insérer les valeurs dans un ordre mélangé donne en général un arbre assez équilibré. Il existe aussi des arbres qui se **rééquilibrent** seuls après chaque insertion, en faisant tourner quelques nœuds : ils garantissent une hauteur en $\log_2 n$ (ils sont hors programme).
 
 ## Exemple guidé
 
-On insère dans un arbre vide, dans cet ordre : 8, 3, 10, 1, 6, 14, 4. Puis on cherche 4.
+On insère dans un arbre vide, dans cet ordre : 8, 3, 10, 1, 6, 14, 4. Puis on cherche 4, puis 7.
 
-1. **8** devient la racine. **3** < 8 : à gauche. **10** > 8 : à droite.
-2. **1** : plus petit que 8, puis que 3, il va à gauche de 3. **6** : à gauche de 8, à droite de 3.
-3. **14** : à droite de 8, puis de 10. **4** : gauche de 8, droite de 3, gauche de 6.
-4. **Chercher 4** : 4 < 8 on descend à gauche, 4 > 3 à droite, 4 < 6 à gauche, trouvé. Quatre comparaisons, au lieu de sept en lisant tout.
-
-Le parcours infixe (gauche, racine, droite) donne 1, 3, 4, 6, 8, 10, 14 : la liste triée.
+1. **8** devient la racine. **3** < 8 : il va à gauche. **10** > 8 : il va à droite.
+2. **1** est plus petit que 8, puis que 3 : il va à gauche de 3. **6** : plus petit que 8, plus grand que 3, il va à droite de 3.
+3. **14** : à droite de 8, puis à droite de 10. **4** : à gauche de 8, à droite de 3, à gauche de 6.
+4. **Chercher 4** : 4 < 8, on descend à gauche ; 4 > 3, à droite ; 4 < 6, à gauche ; trouvé. Quatre comparaisons, au lieu de sept en lisant toutes les valeurs.
+5. **Chercher 7** : 7 < 8 à gauche, 7 > 3 à droite, 7 > 6 à droite… place vide : 7 n'est pas dans l'arbre. C'est d'ailleurs à cette place qu'on l'insérerait.
+6. **Conclusion** : la hauteur de l'arbre est 4 (en comptant les nœuds du chemin le plus long, 8, 3, 6, 4), et <mark>le parcours infixe donne 1, 3, 4, 6, 8, 10, 14 : la liste triée.</mark>
 
 ## Retour au problème
 
-Dans un arbre équilibré d'un million de noms, la hauteur est d'environ 20. <mark>Chercher ou insérer coûte une vingtaine de comparaisons</mark>, sans rien décaler : on ajoute juste une feuille au bon endroit.
+Dans un arbre équilibré d'un million de noms, la hauteur est d'environ 20. <mark>Chercher ou insérer coûte une vingtaine de comparaisons</mark>, sans rien décaler : on ajoute juste une feuille au bon endroit. À condition d'éviter d'insérer les noms déjà triés, ce qui rendrait l'arbre filiforme.
 
 ## Les pièges
 
-- La propriété porte sur **tout** le sous-arbre, pas seulement sur les fils directs.
-- Insérer des valeurs triées donne un arbre filiforme, donc lent.
-- La plus petite valeur est tout en bas à gauche, pas forcément une feuille quelconque.
+- La propriété d'ordre porte sur **tout** le sous-arbre, pas seulement sur les fils directs.
+- Insérer des valeurs déjà triées donne un arbre filiforme : la recherche redevient aussi lente que dans une liste.
+- Le minimum est le nœud le plus à gauche, pas forcément une feuille.
+- Vérifie la convention de hauteur de l'énoncé : selon les sujets, un arbre réduit à sa racine a une hauteur de 1 ou de 0.
