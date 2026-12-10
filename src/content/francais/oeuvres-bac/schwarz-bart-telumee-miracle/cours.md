@@ -18,31 +18,38 @@ suivant: zola-therese-raquin
 
 Une vieille femme de Guadeloupe raconte sa vie : son enfance auprès de sa grand-mère, son grand amour, la misère, les coups, les champs de canne. Elle a tout traversé sans se laisser abattre. On l'appelle désormais Télumée Miracle.
 
-## Le contexte
+Le titre résume le roman. La **pluie** et le **vent**, ce sont les épreuves qui s'abattent sur une vie. **Miracle**, c'est le surnom que lui donne le village à la fin : le miracle, c'est d'être restée debout.
 
-<div class="encadre">
+## L'autrice et le contexte
 
-- **Simone Schwarz-Bart** (1938-2023), écrivaine guadeloupéenne.
-- Le roman paraît en **1972**.
-- Il se déroule en Guadeloupe, dans la première moitié du XXe siècle, quelques générations après l'abolition de l'esclavage (1848). Le souvenir de l'esclavage pèse encore.
+**Simone Schwarz-Bart** (1938-2023) est une écrivaine guadeloupéenne. Elle a écrit plusieurs livres avec son mari, l'écrivain André Schwarz-Bart. *Pluie et vent sur Télumée Miracle* paraît en **1972**.
 
-</div>
+Le roman se déroule en Guadeloupe, dans la première moitié du XXe siècle, quelques générations après l'**abolition de l'esclavage** (1848). Les personnages sont libres, mais pauvres, et travaillent souvent dans les champs de canne à sucre qui appartiennent aux descendants des anciens maîtres. Le souvenir de l'esclavage pèse encore : dans le travail, dans les corps, dans la façon dont certains se méprisent eux-mêmes.
+
+Le roman donne une place littéraire à des vies qui en avaient rarement eu : celles de femmes noires et pauvres des Antilles, racontées de l'intérieur, avec leur propre voix.
 
 ## L'histoire
 
-- Télumée appartient à une lignée de femmes fortes, les **Lougandor**.
-- Elle grandit auprès de sa grand-mère **Reine Sans Nom**, qui lui transmet sa sagesse.
-- Elle vit un grand amour avec **Élie**, qui sombre dans le désespoir et la violence.
-- Elle travaille dans les champs de canne, connaît la pauvreté, puis trouve un compagnon, Amboise, mort lors d'une grève.
-- Vieille, elle est respectée par tout le village.
+Le roman a deux parties. Dans la première, Télumée présente « les siens » : les femmes de sa lignée, les **Lougandor**, et surtout sa grand-mère. Dans la seconde, elle raconte sa propre vie.
+
+- Télumée appartient à une lignée de femmes fortes, qui ont toutes connu le malheur sans s'y soumettre.
+- Enfant, elle est confiée à sa grand-mère **Reine Sans Nom**, qui l'élève dans un village pauvre et lui transmet sa sagesse : accepter que la vie frappe, et ne jamais se laisser détruire.
+- Elle vit un grand amour avec **Élie**. Mais la misère et l'humiliation font sombrer Élie dans le désespoir, l'alcool et la violence. Il la bat, puis la chasse.
+- Télumée travaille dans les champs de canne, connaît la pauvreté et la solitude, frôle la folie, puis se relève.
+- Elle trouve un compagnon, **Amboise**, homme doux et engagé, qui meurt lors d'une grève des ouvriers de la canne.
+- Vieille, elle est respectée par tout le village, qui l'appelle Télumée Miracle. Elle raconte son histoire, au seuil de la mort, sans amertume.
 
 ## Les grands thèmes
 
-- **La transmission entre femmes** : chaque génération apprend à la suivante à tenir.
-- **Le malheur et la résistance** : pluie et vent, les épreuves de la vie, auxquelles on oppose la dignité.
-- **La mémoire de l'esclavage** : présente dans les corps, le travail, les relations.
-- **La nature antillaise** : mornes, rivières, végétation, saisons.
-- **La langue** : un français nourri de créole, de proverbes, d'images, qui fait entendre la voix orale.
+**La transmission entre femmes.** Chaque génération apprend à la suivante à tenir. Reine Sans Nom transmet à Télumée ce qu'elle a reçu de sa propre mère : non pas des biens, mais une manière de vivre. Les hommes du roman, abîmés par l'histoire, sont souvent plus fragiles ; ce sont les femmes qui portent la lignée.
+
+**Le malheur et la résistance.** Le roman ne cache rien des épreuves : coups, misère, deuils. Mais il ne les raconte pas sur le ton de la plainte. La réponse au malheur est la **dignité** : tenir debout, garder sa fierté, continuer à aimer la vie. C'est une forme de résistance silencieuse.
+
+**La mémoire de l'esclavage.** On n'en parle pas toujours directement, mais elle est partout : dans le travail de la canne, dans la pauvreté héritée, dans la violence que les hommes humiliés retournent contre les femmes. Le roman montre comment une histoire collective marque des vies individuelles.
+
+**La nature antillaise.** Mornes, rivières, arbres, pluies, saisons : la nature est très présente et toujours chargée de sens. Les images tirées de la nature servent à dire les sentiments.
+
+**La langue.** Le français du roman est nourri de **créole**, de proverbes, d'images et du rythme de la parole des conteurs. On entend une voix qui raconte, plus qu'un texte écrit. C'est une manière de faire entrer dans la littérature française une culture de tradition orale.
 
 ## Document : la première phrase
 
@@ -61,24 +68,22 @@ Une vieille femme de Guadeloupe raconte sa vie : son enfance auprès de sa grand
 
 ## Le parcours : Tisser les mémoires, habiter le monde
 
-<div class="etape o">
+Raconter, c'est tisser ensemble les vies de plusieurs générations et trouver sa place dans le monde. Télumée ne raconte pas seulement sa vie : en commençant par ses aïeules, elle montre qu'une existence se comprend à partir de celles qui l'ont précédée. Et elle montre comment on peut **habiter** un monde dur, pauvre, marqué par l'histoire, sans renoncer à le trouver beau.
 
-Raconter, c'est tisser ensemble les vies de plusieurs générations et trouver sa place dans le monde. Le parcours invite à lire d'autres récits de mémoire et de transmission, en particulier dans les littératures francophones.
-
-</div>
+Le parcours invite à lire d'autres récits de mémoire et de transmission, en particulier dans les littératures francophones, où la question de la mémoire collective (colonisation, esclavage, exil) est souvent centrale.
 
 ## Pour la dissertation
 
 Sujets possibles :
 
-- « Pluie et vent sur Télumée Miracle est-il le récit d'une vie ou celui de toute une communauté ? »
+- « *Pluie et vent sur Télumée Miracle* est-il le récit d'une vie ou celui de toute une communauté ? »
 - « Le roman peut-il faire entendre une voix qu'on n'écoutait pas ? »
 
-Pistes : la narratrice parle à la première personne, mais sa voix porte celle de ses aïeules et du village ; le roman donne une place littéraire à des vies de femmes pauvres et noires, longtemps absentes des livres.
+Pistes pour le premier sujet. C'est bien le récit d'une vie, à la première personne, avec ses amours et ses épreuves. Mais la voix de Télumée porte celle de ses aïeules, du village et de toute une société marquée par l'esclavage. On peut conclure que l'histoire individuelle sert à raconter l'histoire collective : c'est en devenant la mémoire des siens que Télumée devient « Miracle ».
 
 ## Pour l'oral
 
-Pour un extrait, sois attentif à la voix : oralité, proverbes, images tirées de la nature, rythme des phrases. Montre comment le style transforme la souffrance en dignité.
+Pour un extrait, sois attentif à la **voix** : oralité, proverbes, images tirées de la nature, rythme des phrases. Rappelle que la narratrice est âgée et raconte après coup : elle juge les événements avec le recul d'une vie. Montre comment le style transforme la souffrance en dignité.
 
 ## Les pièges
 
