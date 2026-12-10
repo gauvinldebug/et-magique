@@ -35,6 +35,8 @@ La **proportion** d'une partie $A$ dans un ensemble $E$ est $p = \frac{n_A}{n_E}
 
 </div>
 
+Quand on prend une partie d'une partie, les proportions se **multiplient**. Dans un lycée, 60 % des élèves sont des filles, et 30 % des filles font du sport en club. La proportion de filles sportives parmi tous les élèves est $0{,}6 \times 0{,}3 = 0{,}18$, soit 18 %. On ne les additionne surtout pas : 90 % n'aurait aucun sens.
+
 ## Évolutions
 
 <div class="encadre">
@@ -48,29 +50,9 @@ Une quantité passe de $V_D$ (départ) à $V_A$ (arrivée).
 
 </div>
 
-**Indice base 100** : l'indice d'une valeur $V$ par rapport à une valeur de référence $V_0$ est $I = 100 \times \frac{V}{V_0}$. Un indice de 116 signifie une hausse de 16 % depuis la référence.
+**Évolutions successives identiques.** Trois hausses de $5\,\%$ d'affilée donnent un coefficient $1{,}05^3 \approx 1{,}158$, soit une hausse d'environ $15{,}8\,\%$, et non de $15\,\%$. Chaque hausse porte sur un prix qui a déjà augmenté.
 
-
-## Évolutions successives identiques
-
-Trois hausses de $5\,\%$ d'affilée donnent un coefficient $1{,}05^3 \approx 1{,}158$, soit une hausse d'environ $15{,}8\,\%$, et non de $15\,\%$. Chaque hausse porte sur un prix qui a déjà augmenté : les pourcentages ne s'additionnent pas.
-
-
-## Proportion de proportion
-
-Quand on prend une partie d'une partie, les proportions se **multiplient**. Dans un lycée, 60 % des élèves sont des filles, et 30 % des filles font du sport en club. La proportion de filles sportives parmi tous les élèves est :
-
-$$0{,}6 \times 0{,}3 = 0{,}18 \text{, soit } 18\ \%$$
-
-## Évolution réciproque
-
-Un prix augmente de 25 % : il est multiplié par $1{,}25$. Pour revenir au prix de départ, il faut le multiplier par $\dfrac{1}{1{,}25} = 0{,}8$, c'est-à-dire le **baisser de 20 %**, et non de 25 %.
-
-<div class="encadre">
-
-$$\text{coefficient réciproque} = \dfrac{1}{\text{coefficient}}$$
-
-</div>
+**Évolution réciproque.** Un prix augmente de 25 % : il est multiplié par $1{,}25$. Pour revenir au prix de départ, il faut le multiplier par $\dfrac{1}{1{,}25} = 0{,}8$, c'est-à-dire le **baisser de 20 %**, et non de 25 %. La baisse porte sur un prix plus élevé, donc un pourcentage plus petit suffit.
 
 ## Taux d'évolution moyen
 
@@ -82,7 +64,11 @@ Le taux moyen est d'environ **14,9 %** par période, et non 15 %.
 
 ## Indices
 
-Pour comparer des évolutions, on fixe une année de **base 100**. Si un prix passe de 80 € à 92 €, son indice passe de 100 à $100 \times \dfrac{92}{80} = 115$ : il a augmenté de 15 %.
+Pour comparer des évolutions, on fixe une valeur de référence, souvent une année, à laquelle on donne l'indice **100**. L'indice d'une valeur $V$ par rapport à la valeur de référence $V_0$ est :
+
+$$I = 100 \times \frac{V}{V_0}$$
+
+Si un prix passe de 80 € à 92 €, son indice passe de 100 à $100 \times \dfrac{92}{80} = 115$ : il a augmenté de 15 %. L'intérêt est de pouvoir comparer d'un coup d'œil des grandeurs d'ordres très différents, comme le prix d'une baguette et celui d'une voiture : un indice de 116 signifie toujours une hausse de 16 % depuis la référence.
 
 ## Exemple guidé
 

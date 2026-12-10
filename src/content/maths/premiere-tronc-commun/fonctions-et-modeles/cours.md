@@ -35,6 +35,8 @@ La **courbe** de $f$ est l'ensemble des points $(x\,;f(x))$. Résoudre $f(x) = k
 
 </div>
 
+Avec le taxi A, le prix d'une course de $x$ kilomètres est $A(x) = 1{,}5x + 4$. L'**image** de 10 est $A(10) = 15 + 4 = 19$ : dix kilomètres coûtent 19 €. Dans l'autre sens, chercher un **antécédent** de 16, c'est chercher la distance qui coûte 16 € : $1{,}5x + 4 = 16$ donne $x = 8$ km. Calculer une image, c'est remplacer ; chercher un antécédent, c'est résoudre une équation (ou lire le graphique).
+
 ## Fonctions affines
 
 <div class="encadre">
@@ -47,6 +49,10 @@ $f(x) = ax + b$. Sa courbe est une **droite**.
 
 </div>
 
+Le coefficient directeur a toujours une **unité** et un sens concret : ici, des euros par kilomètre. C'est ce qu'on ajoute à chaque fois que $x$ augmente de 1. L'ordonnée à l'origine est la valeur au départ, quand $x = 0$. Une fonction affine avec $b = 0$, comme celle du taxi B, est **linéaire** : elle traduit une situation de proportionnalité.
+
+**Retrouver la formule à partir de deux points.** Si l'on connaît deux points de la droite, on calcule d'abord $a$ avec la formule ci-dessus (écart des ordonnées divisé par écart des abscisses), puis $b$ en remplaçant l'un des points dans $f(x) = ax + b$. L'exemple guidé applique cette méthode.
+
 ## Fonctions carré et inverse
 
 <div class="encadre">
@@ -56,13 +62,10 @@ $f(x) = ax + b$. Sa courbe est une **droite**.
 
 </div>
 
+Ces deux fonctions ne sont **pas** affines : leur courbe n'est pas une droite, et ce qu'elles ajoutent à chaque pas n'est pas constant.
 
-## Trouver une fonction affine à partir de deux points
-
-Si on connaît deux points de la droite, on retrouve $f(x) = ax + b$ en deux temps :
-
-1. le **coefficient directeur** $a$ avec la formule $\frac{f(x_2) - f(x_1)}{x_2 - x_1}$ ;
-2. l'**ordonnée à l'origine** $b$ en remplaçant un des points dans $f(x) = ax + b$.
+- **La distance de freinage** d'une voiture est à peu près proportionnelle au **carré** de la vitesse. Si la vitesse double, la distance de freinage est multipliée par $2^2 = 4$, et pas par 2. C'est pour cela qu'un petit excès de vitesse a de grandes conséquences.
+- **Le temps de trajet** pour 120 km vaut $\dfrac{120}{v}$ heures : 2 h à 60 km/h, 1 h à 120 km/h. Doubler la vitesse **divise** le temps par 2. Plus on va vite, moins on gagne : passer de 60 à 90 km/h fait gagner 40 minutes, passer de 90 à 120 km/h n'en fait gagner que 20.
 
 ## Résoudre graphiquement une inéquation
 

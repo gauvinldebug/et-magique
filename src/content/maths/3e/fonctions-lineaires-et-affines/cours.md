@@ -54,6 +54,8 @@ Sa représentation graphique est une **droite qui passe par l'origine**.
 
 </div>
 
+On la reconnaît dans toutes les situations de proportionnalité : un prix au kilo, une conversion d'unités, un pourcentage. Par exemple, appliquer une hausse de 20 %, c'est multiplier par $1{,}2$ : c'est la fonction linéaire $x \mapsto 1{,}2x$.
+
 ## Fonctions affines
 
 <div class="encadre">
@@ -70,21 +72,13 @@ Pour deux nombres $x_1 \ne x_2$ : $a = \dfrac{\cbleu{f}(x_2) - \cbleu{f}(x_1)}{x
 
 Une fonction linéaire est une fonction affine avec $b = 0$. Une fonction **constante** ($a = 0$) est aussi affine : sa droite est horizontale.
 
+Une fonction affine décrit une grandeur qui part d'une valeur fixe $b$ et augmente **régulièrement** de $a$ à chaque unité : un abonnement plus un prix par séance, un taxi avec sa prise en charge, un réservoir qui se vide de la même quantité chaque heure (alors $a$ est négatif).
+
 **Tracer la droite** : deux points suffisent. On calcule deux images, on place les points, on trace.
 
+**Lire $a$ sur le graphique** : on part d'un point de la droite, on avance de **1** vers la droite et on regarde de combien on monte (ou on descend) pour retrouver la droite. Ce nombre est $a$.
 
-## Lire le coefficient sur le graphique
-
-Le coefficient $a$ se lit en partant d'un point de la droite : quand on avance de **1** vers la droite, on monte de $a$ (ou on descend si $a$ est négatif). Si $a > 0$, la droite monte ; si $a < 0$, elle descend ; si $a = 0$, elle est horizontale.
-
-À partir de deux points $A(x_A\,;\,y_A)$ et $B(x_B\,;\,y_B)$ de la droite, on calcule :
-$$a = \frac{y_B - y_A}{x_B - x_A}.$$
-
-## Linéaire et proportionnalité, affine et augmentation régulière
-
-Une fonction **linéaire** traduit une situation de **proportionnalité** : prix au kilo, conversion d'unités, pourcentage. Appliquer une hausse de 20 %, c'est multiplier par $1{,}2$ : c'est la fonction linéaire $x \mapsto 1{,}2x$.
-
-Une fonction **affine** traduit une grandeur qui part d'une valeur fixe $b$ et augmente **régulièrement** de $a$ à chaque unité : abonnement plus prix à l'unité, réservoir qui se vide, taxi avec prise en charge.
+**Calculer $a$ et $b$ à partir de deux points.** La droite passe par $A(1\,;5)$ et $B(4\,;11)$. Quand $x$ augmente de $4 - 1 = 3$, l'image augmente de $11 - 5 = 6$, donc $a = \dfrac{6}{3} = 2$. Puis, comme $f(1) = 5$, on écrit $2 \times 1 + b = 5$, d'où $b = 3$. La fonction est $f(x) = 2x + 3$, et on vérifie : $f(4) = 8 + 3 = 11$.
 
 ## Exemple guidé
 
