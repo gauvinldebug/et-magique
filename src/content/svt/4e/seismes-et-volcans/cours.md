@@ -60,6 +60,26 @@ En refroidissant, la lave forme des roches **volcaniques** comme le basalte.
 
 Les séismes et les volcans ne sont pas répartis au hasard : ils se concentrent en **bandes étroites** autour du globe. La plus célèbre est la « **ceinture de feu** » qui fait le tour de l'océan Pacifique : Japon, Indonésie, Chili, Californie. Ces bandes correspondent aux limites des **plaques tectoniques**.
 
+La surface de la Terre est découpée en une douzaine de grandes plaques rigides, qui se déplacent lentement, de quelques centimètres par an, à peu près la vitesse à laquelle poussent tes ongles. À leurs frontières, elles frottent, se rapprochent ou s'écartent :
+
+- là où deux plaques **s'écartent**, au milieu des océans, du magma remonte et forme une longue chaîne de volcans sous-marins (l'Islande en est un morceau émergé) ;
+- là où deux plaques **se rapprochent**, l'une plonge sous l'autre : les roches se bloquent puis cassent (séismes), et une partie fond en profondeur, ce qui alimente des volcans explosifs (Japon, Andes) ;
+- là où deux plaques **glissent** l'une contre l'autre, comme en Californie, les séismes sont fréquents mais il y a peu de volcans.
+
+Au milieu d'une plaque, loin des frontières, séismes et volcans sont rares. C'est le cas de la plus grande partie de la France métropolitaine.
+
+## Exemple guidé
+
+**Énoncé.** Deux séismes ont la même magnitude, 6,5. Le premier se produit sous une ville, à faible profondeur ; le second au milieu de l'océan, loin des côtes. Lequel aura la plus forte intensité ? Pourquoi ?
+
+**Étape 1 : distinguer les deux mesures.** La magnitude mesure l'énergie libérée au foyer : elle est la même pour les deux séismes. L'intensité mesure les dégâts observés en un lieu : elle dépend de l'endroit où l'on se trouve.
+
+**Étape 2 : raisonner sur la distance.** Les ondes sismiques s'affaiblissent en s'éloignant du foyer. Sous la ville, elles arrivent presque intactes ; au milieu de l'océan, elles sont très atténuées quand elles atteignent la côte.
+
+**Étape 3 : penser aux constructions.** L'intensité dépend aussi de ce qu'il y a en surface : des bâtiments anciens ou non adaptés s'effondrent plus facilement.
+
+**Conclusion.** Le séisme sous la ville aura une intensité beaucoup plus forte, alors que les deux ont libéré la même énergie. C'est pourquoi on retient deux nombres pour un séisme : un seul pour sa puissance, et plusieurs, un par lieu, pour ses effets.
+
 ## Document : l'éruption du Vésuve en 79
 
 En 79 après J.-C., le Vésuve, en Italie, entre en éruption. Pline le Jeune, qui observe la scène depuis la baie de Naples, décrit dans deux lettres à l'historien Tacite un immense nuage qui monte au-dessus du volcan et s'étale comme la cime d'un pin parasol. Son oncle, Pline l'Ancien, meurt en tentant de secourir des habitants. Les villes de Pompéi et d'Herculanum sont ensevelies sous les cendres et les nuées ardentes.
