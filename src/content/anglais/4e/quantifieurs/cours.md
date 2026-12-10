@@ -54,8 +54,7 @@ Les composés suivent la même règle : *something / anything / nothing ; somebo
 
 - **a few** + dénombrable pluriel : *a few friends* (quelques amis).
 - **a little** + indénombrable : *a little sugar* (un peu de sucre).
-- Sans *a*, le sens devient négatif : *few friends* (peu d'amis, pas assez), *little time* (peu de temps).
-
+- Sans *a*, le sens devient **négatif** : *few friends* (peu d'amis, presque pas), *little time* (peu de temps, pas assez). Comparer : *I have a few friends here* (j'en ai quelques-uns, ça va) et *I have few friends here* (je me sens un peu seul). Un petit mot, *a*, et tout le ton de la phrase change.
 
 ## Dénombrable ou indénombrable ?
 
@@ -72,13 +71,6 @@ Tout le chapitre repose sur cette question : **peut-on compter la chose avec un 
 </div>
 
 Attention aux faux amis : en anglais, ***information***, ***advice*** (des conseils), ***furniture*** (des meubles), ***news*** (les nouvelles) sont **indénombrables**. On ne dit jamais *an information* ni *advices*, mais *a piece of information*, *some advice*.
-
-## A few ou few ?
-
-- ***A few*** friends : quelques amis, c'est **positif** (j'en ai, ça suffit).
-- ***Few*** friends : peu d'amis, c'est **négatif** (presque pas).
-
-Même nuance entre ***a little*** et ***little***.
 
 ## En contexte
 

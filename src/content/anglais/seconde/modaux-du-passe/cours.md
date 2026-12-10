@@ -30,6 +30,16 @@ Les modaux du passé, ce sont des **lunettes** pour regarder ce qui s'est passé
 
 </div>
 
+## La structure commune
+
+Tous ces modaux du passé suivent le même moule :
+
+$$\text{modal} + \textit{have} + \text{participe passé}$$
+
+*must have gone, can't have seen, should have told, could have won, might have forgotten.*
+
+Le modal garde son sens habituel ; c'est ***have + participe passé*** qui renvoie au passé.
+
 ## La déduction sur le passé
 
 | Modal | Degré de certitude | Exemple |
@@ -38,6 +48,8 @@ Les modaux du passé, ce sont des **lunettes** pour regarder ce qui s'est passé
 | **may have** | possible | *She may have missed the train.* |
 | **might / could have** | possible, moins sûr | *He might have got lost.* |
 | **can't / couldn't have** | presque impossible | *She can't have seen me: I was hidden.* |
+
+On part toujours d'un **indice** présent (le sol mouillé, le silence d'un ami) pour faire une hypothèse sur ce qui s'est passé avant. Attention : le contraire de *must have* n'est pas *mustn't have* mais ***can't have*** : *He can't have missed the bus, I saw him get on.*
 
 ## Le jugement : reproche et regret
 
@@ -60,37 +72,6 @@ Le français dit souvent « a dû », « aurait dû », « a pu », « aurait pu
 - « Il **a dû** partir tôt » = probablement (déduction) → *He must have left early.*
 - « Il **a dû** partir tôt » = il a été obligé → *He had to leave early.*
 - « Il **aurait dû** partir tôt » = reproche → *He should have left early.*
-
-
-## La structure commune
-
-Tous ces modaux du passé suivent le même moule :
-
-$$\text{modal} + \textit{have} + \text{participe passé}$$
-
-*must have gone, can't have seen, should have told, could have won, might have forgotten.*
-
-Le modal garde son sens habituel ; c'est ***have + participe passé*** qui renvoie au passé.
-
-## Une échelle de certitude
-
-<div class="encadre">
-
-| Certitude | Forme | Exemple |
-|---|---|---|
-| presque sûr que oui | *must have* | *He **must have missed** the bus.* |
-| possible | *may / might / could have* | *She **might have forgotten**.* |
-| presque sûr que non | *can't / couldn't have* | *They **can't have finished** already.* |
-
-</div>
-
-Le contraire de *must have* n'est pas *mustn't have* mais ***can't have***.
-
-## Reproche, regret, occasion manquée
-
-- ***should have*** : il aurait fallu (et on ne l'a pas fait). *You **should have called** me.*
-- ***shouldn't have*** : il n'aurait pas fallu (et on l'a fait). *I **shouldn't have eaten** so much.*
-- ***could have*** : on aurait pu (mais ce n'est pas arrivé). *We **could have won** the match.*
 
 ## En contexte
 

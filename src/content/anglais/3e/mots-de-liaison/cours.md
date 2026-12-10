@@ -53,22 +53,6 @@ Les mots de liaison sont les **panneaux de signalisation** d'un texte. Ils indiq
 |---|---|
 | *I stayed home because it was raining.* | *I stayed home because of the rain.* |
 
-
-## Une boîte à outils pour argumenter
-
-Pour un texte argumentatif ou une prise de parole, on organise ses idées en trois temps :
-
-<div class="encadre">
-
-| Étape | Mots utiles |
-|---|---|
-| introduire et énumérer | *First of all, To begin with, Secondly, Then, Moreover, What's more* |
-| opposer | *However, On the other hand, Although, Whereas, Yet* |
-| donner un exemple | *For example, For instance, such as* |
-| conclure | *To conclude, All in all, In the end, That's why* |
-
-</div>
-
 ## Although, however, despite
 
 Ces trois mots expriment l'opposition, mais ne se construisent pas pareil :

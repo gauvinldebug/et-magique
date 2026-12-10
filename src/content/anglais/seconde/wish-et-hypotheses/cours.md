@@ -56,13 +56,14 @@ Avec *be*, on utilise souvent **were** à toutes les personnes : *I wish I were 
 
 </div>
 
+Dans tous ces cas, le prétérit ne parle pas du passé : il marque l'**irréel** ou le **souhait**. C'est le même « passé de distance » qu'après *wish* et *if*.
+
 ## Le lien avec les phrases en if
 
 Ces structures suivent la même logique que les hypothèses :
 - *If I had a car, I would drive to work.* (type 2, présent imaginaire)
 - *If I had taken the bus, I wouldn't have been late.* (type 3, passé irréel)
 - On peut **mélanger** : *If I had studied medicine, I would be a doctor now.* (condition passée, conséquence présente)
-
 
 ## Wish suivi de would : un souhait d'action
 
@@ -85,14 +86,6 @@ On ne l'utilise pas pour soi-même : on dit *I wish I could swim*, pas *I wish I
 | le comportement d'un autre | *wish + would* | *I wish he **would listen**.* |
 
 </div>
-
-## It's time, I'd rather, as if
-
-- ***It's (high) time*** + prétérit : il est grand temps. *It's time we **left**.*
-- ***I'd rather*** + sujet + prétérit : je préférerais que. *I'd rather you **didn't** smoke here.*
-- ***As if*** + prétérit : comme si. *He talks **as if** he **knew** everything.*
-
-Dans les trois cas, le prétérit ne parle pas du passé : il marque l'**irréel** ou le **souhait**.
 
 ## En contexte
 

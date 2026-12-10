@@ -35,6 +35,22 @@ Une relative peut jouer deux rôles très différents.
 
 *The book (that) I'm reading is great.* / *Hamlet, which Shakespeare wrote around 1600, is a tragedy.*
 
+La différence n'est pas qu'une affaire de ponctuation, elle change le sens :
+
+- *My brother **who lives in Paris** is a nurse.* : sans virgule, la relative précise **lequel** de mes frères (j'en ai plusieurs).
+- *My brother, **who lives in Paris**, is a nurse.* : avec virgules, c'est une information en plus (je n'ai qu'un frère).
+
+Dans une relative **entre virgules**, on n'utilise jamais *that* et on ne supprime jamais le pronom.
+
+## Supprimer le pronom relatif
+
+À l'oral, on peut **omettre** le pronom relatif quand il est **complément** (suivi d'un autre sujet) :
+
+- *The film **(that)** we saw was great.* → *The film we saw was great.*
+- *The girl **(who)** I met is French.*
+
+On ne peut pas l'omettre quand il est **sujet** : *The man **who** lives here is a doctor.* Sans *who*, la phrase n'a plus de sens.
+
 ## Which pour reprendre toute une phrase
 
 Dans une appositive, *which* peut reprendre **toute la proposition précédente** : *He passed his driving test, which surprised everyone.* (ce qui a surpris tout le monde)
@@ -70,31 +86,6 @@ Après une préposition, on utilise **whom** (et non *who*) et **which** (et non
 ## Les quantifiés
 
 *some of whom, most of which, none of whom* : *I have many friends, most of whom live abroad.* (dont la plupart)
-
-
-## Supprimer le pronom relatif
-
-À l'oral, on peut **omettre** le pronom relatif quand il est **complément** (suivi d'un autre sujet) :
-
-- *The film **(that)** we saw was great.* → *The film we saw was great.*
-- *The girl **(who)** I met is French.*
-
-On ne peut pas l'omettre quand il est **sujet** : *The man **who** lives here is a doctor.* Sans *who*, la phrase n'a plus de sens.
-
-## Where, when, why
-
-Les relatives peuvent aussi parler d'un lieu, d'un moment ou d'une raison :
-
-- *This is the town **where** I was born.*
-- *I remember the day **when** we met.*
-- *That's the reason **why** he left.*
-
-## La virgule change le sens
-
-- *My brother **who lives in Paris** is a nurse.* : sans virgule, la relative précise **lequel** de mes frères (j'en ai plusieurs).
-- *My brother, **who lives in Paris**, is a nurse.* : avec virgules, c'est une information en plus (je n'ai qu'un frère).
-
-Dans une relative **entre virgules**, on n'utilise jamais *that* et on ne supprime jamais le pronom.
 
 ## En contexte
 

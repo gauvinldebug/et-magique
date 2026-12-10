@@ -66,29 +66,6 @@ L'ordre est toujours : **have / get + objet + participe passé**. *I had cut my 
 | Je l'ai convaincu de venir. | I got him to come. |
 | On m'a fait attendre. | I was made to wait. |
 
-
-## Make ou let : obliger ou permettre
-
-- ***make*** + personne + verbe : obliger à faire. *My parents **make me do** my homework.*
-- ***let*** + personne + verbe : laisser faire, permettre. *They **let me go** out on Saturdays.*
-
-Ces deux verbes sont suivis de la **base verbale sans to**. Au passif, *make* reprend *to* : *I **was made to** wait.*
-
-## Get + personne + to
-
-***get someone to do*** : convaincre ou amener quelqu'un à faire quelque chose, souvent avec un effort.
-
-*I finally **got my brother to help** me.* (J'ai fini par convaincre mon frère de m'aider.)
-
-## Have something done : un service
-
-On fait faire quelque chose **par un professionnel** :
-
-- *I **had my hair cut**.* (Je me suis fait couper les cheveux.)
-- *We're **having our kitchen painted**.*
-
-Cette structure sert aussi pour un événement **subi** : *He **had his phone stolen**.* (Il s'est fait voler son téléphone.)
-
 ## En contexte
 
 > *When I was a child, my parents never **let me stay** up late. They **made me eat** vegetables every day. Now I'm older, I **get my little sister to tidy** her room, and last week I **had my bike repaired** at the shop.*
