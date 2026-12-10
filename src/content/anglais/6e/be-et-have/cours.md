@@ -73,18 +73,9 @@ On peut aussi utiliser **have** seul, comme un verbe ordinaire, surtout en angla
 
 ## Les formes courtes
 
-À l'oral et dans les messages, on utilise presque toujours les **formes contractées**.
+Les formes contractées existent aussi avec *have got* : *I have got* devient **I've got**, *she has got* devient **she's got**, *they have got* devient **they've got**.
 
-| Forme pleine | Forme courte |
-|---|---|
-| I am | I'm |
-| you are | you're |
-| he is | he's |
-| it is not | it isn't / it's not |
-| I have got | I've got |
-| she has got | she's got |
-
-Attention : **he's** peut vouloir dire *he is* ou *he has* (devant *got*). *He's tall* = he is tall. *He's got a dog* = he has got a dog. C'est la suite de la phrase qui permet de trancher.
+Attention : **he's** peut alors vouloir dire *he is* ou *he has* (devant *got*). *He's tall* = he is tall. *He's got a dog* = he has got a dog. C'est la suite de la phrase qui permet de trancher : si *got* suit, c'est *has*.
 
 ## Exemple guidé
 

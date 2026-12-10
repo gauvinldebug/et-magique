@@ -16,36 +16,58 @@ suivant: fontenelle-pluralite-des-mondes
 
 ## En deux mots
 
-Comment un seul homme peut-il dominer des millions de personnes qui pourraient le renverser d'un geste ? La Boétie répond : parce qu'elles le veulent bien. Le pouvoir du tyran vient de ceux qui lui obéissent.
+Comment un seul homme peut-il dominer des millions de personnes qui pourraient le renverser d'un geste ? La Boétie répond : parce qu'elles le veulent bien. Le pouvoir du tyran ne vient pas de sa force, il vient de ceux qui lui obéissent. Il suffirait qu'ils cessent d'obéir pour qu'il tombe.
 
-## Le contexte
+Le texte est court, mais il a traversé les siècles parce qu'il pose une question qui reste actuelle : pourquoi accepte-t-on d'être dominé ?
 
-<div class="encadre">
+## L'auteur et le contexte
 
-- **Étienne de La Boétie** (1530-1563), magistrat à Bordeaux, grand ami de **Montaigne** qui en parle dans les Essais.
-- Il écrit ce discours très jeune, vers **18 ans**, vers 1548.
-- Le texte circule en manuscrit, puis est publié après sa mort, au moment des guerres de Religion, par les protestants qui y voient une arme contre le roi.
+**Étienne de La Boétie** (1530-1563) est né à Sarlat, dans le Périgord. Brillant juriste, il devient conseiller au parlement de Bordeaux, c'est-à-dire magistrat. Il meurt à trente-deux ans, de maladie.
 
-</div>
+Il écrit le *Discours* très jeune, vers 1548, à dix-huit ans environ selon son ami **Montaigne**. Leur amitié est restée célèbre : Montaigne l'évoque dans les *Essais* avec la formule « Parce que c'était lui, parce que c'était moi. » C'est grâce à lui que l'on connaît une partie de la vie de La Boétie.
+
+Le texte circule d'abord en copies manuscrites. Il est publié après la mort de son auteur, dans les années 1570, en pleines **guerres de Religion** : des protestants s'en emparent et en font une arme contre le pouvoir royal, sous le titre de *Contr'un* (contre un seul). La Boétie, lui, ne visait pas un roi précis. Il réfléchit à tout pouvoir tyrannique, à partir d'exemples tirés de l'Antiquité, comme le faisaient les **humanistes** de son temps.
 
 ## La thèse
 
-La **servitude** (l'état d'esclave) est **volontaire** : les peuples se soumettent eux-mêmes. La liberté est naturelle à l'homme ; ce qui est étrange, c'est qu'il y renonce.
+La **servitude** (l'état d'esclave, de sujet soumis) est **volontaire** : les peuples se soumettent eux-mêmes. C'est un paradoxe, et La Boétie le présente comme un scandale. Les hommes sont nés libres ; la liberté est leur état naturel, même les animaux se débattent quand on les met en cage. Ce qui est étrange, ce n'est donc pas que certains peuples soient libres, c'est que tant d'autres aient renoncé à l'être.
 
-## Les explications
+La Boétie distingue trois sortes de tyrans : ceux qui sont **élus** par le peuple, ceux qui prennent le pouvoir **par les armes** et ceux qui en **héritent**. Mais tous fonctionnent de la même façon : aucun ne tient sans l'obéissance de ceux qu'il domine.
 
-- **L'habitude** : on naît dans la servitude, on ne connaît rien d'autre, on la croit naturelle.
-- **Les divertissements** : jeux, spectacles, fêtes, banquets endorment les peuples (les tyrans de l'Antiquité les utilisaient).
-- **La religion et le prestige** : les tyrans se donnent une aura sacrée.
-- **La chaîne des complices** : quelques proches du tyran tiennent d'autres hommes, qui en tiennent d'autres, jusqu'à des milliers. Chacun obéit pour dominer à son tour.
+## Pourquoi les peuples obéissent
+
+La Boétie cherche les causes de cette servitude. Il en trouve quatre, qui se renforcent les unes les autres.
+
+**L'habitude.** On naît dans la servitude, on ne connaît rien d'autre, on finit par la croire naturelle. Les enfants nés sous le joug ne regrettent pas une liberté qu'ils n'ont jamais connue. C'est la cause la plus forte : la coutume fait accepter ce qui devrait révolter.
+
+**Les divertissements.** Les tyrans endorment les peuples avec des jeux, des spectacles, des fêtes et des banquets. La Boétie cite l'exemple de Cyrus, roi des Perses, qui aurait soumis les Lydiens en leur ouvrant des tavernes, des maisons de jeu et des théâtres. Le plaisir détourne de la liberté : on ne se révolte pas quand on s'amuse.
+
+**Le prestige et la religion.** Les tyrans se donnent une aura sacrée, s'entourent de mystère, se montrent rarement. Le peuple finit par les croire d'une autre nature que lui.
+
+**La chaîne des complices.** C'est l'idée la plus originale du texte. Le tyran n'est pas seul : quelques proches le soutiennent, qui tiennent sous eux quelques centaines d'hommes, qui en tiennent à leur tour des milliers. Chacun obéit à celui du dessus pour dominer celui du dessous. Le pouvoir tyrannique est une **pyramide d'intérêts**, et chaque complice est lui-même un esclave qui se croit maître.
 
 ## Le remède
 
 <div class="etape o">
 
-« Soyez résolus de ne servir plus, et vous voilà libres. » Pas besoin de frapper le tyran : il suffit de ne plus le soutenir, et il s'effondre comme un colosse dont on retire la base.
+« Soyez résolus de ne servir plus, et vous voilà libres. »
 
 </div>
+
+La solution de La Boétie est d'une simplicité déroutante. Pas besoin de frapper le tyran, ni même de le combattre : il suffit de **cesser de le soutenir**. Il le compare à un colosse dont on retire la base et qui s'effondre sous son propre poids, ou à un feu qui s'éteint quand on cesse de l'alimenter en bois.
+
+Ce n'est donc pas un appel à la violence, mais un appel au **refus**. La Boétie ajoute que certains hommes gardent malgré tout le souvenir de la liberté : ceux qui ont l'esprit bien formé par les livres et le savoir. Ce sont eux que les tyrans craignent, et c'est pourquoi ils se méfient de l'instruction. Il termine sur l'**amitié** : elle ne peut exister qu'entre égaux et gens de bien, jamais entre le tyran et ses complices, qui se craignent et se trahissent.
+
+## Une argumentation qui interroge
+
+La Boétie ne démontre pas froidement : il **s'étonne**, et il veut que son lecteur s'étonne avec lui.
+
+- **Les questions rhétoriques** se multiplient : comment un seul homme peut-il tenir des millions d'autres ?
+- **Les exemples tirés de l'Antiquité** donnent du poids à la thèse : Cyrus et les Lydiens, les tyrans grecs et romains.
+- **Les comparaisons avec les animaux** frappent l'imagination : même les bêtes résistent à la captivité, alors que les hommes l'acceptent.
+- **L'adresse directe** au peuple, à la deuxième personne (« vous »), transforme l'analyse en appel.
+
+Le texte s'ouvre sur une citation d'Ulysse chez Homère, qui affirme qu'il est bon d'avoir un seul maître. La Boétie la retourne aussitôt : avoir un maître, quel qu'il soit, est déjà un malheur, puisqu'il peut être méchant quand il le voudra.
 
 ## Document : un tyran n'est qu'un homme
 
@@ -56,49 +78,27 @@ La **servitude** (l'état d'esclave) est **volontaire** : les peuples se soumett
 
 ## Le parcours : « Défendre » et « entretenir » la liberté
 
-La liberté ne se gagne pas une fois pour toutes : il faut la défendre contre ce qui la menace et l'entretenir par l'éducation, l'amitié, l'esprit critique. Le parcours rapproche La Boétie d'autres textes qui réfléchissent au pouvoir et à la liberté (humanistes, Lumières).
-
-
-## L'auteur et l'œuvre
-
-<div class="etape o">
-
-- **Étienne de La Boétie** (1530-1563), magistrat au parlement de Bordeaux, écrit le Discours très jeune, vers l'âge de dix-huit ans selon son ami Montaigne.
-- Il meurt à trente-deux ans. **Montaigne**, qui l'admirait, évoque leur amitié dans les Essais : « Parce que c'était lui, parce que c'était moi. »
-- Le texte circule d'abord en copies manuscrites. Il est publié après la mort de l'auteur, dans les années 1570, par des protestants qui y voient une arme contre le pouvoir royal.
-
-</div>
-
-## Une argumentation qui interroge
-
-La Boétie ne démontre pas froidement : il **s'étonne**, et il veut que son lecteur s'étonne avec lui.
-
-- **Les questions rhétoriques** se multiplient : comment un seul homme peut-il tenir des millions d'autres ?
-- **Les exemples tirés de l'Antiquité** donnent du poids à la thèse : Cyrus, roi des Perses, aurait soumis les Lydiens en leur ouvrant des tavernes, des maisons de jeu et des spectacles.
-- **Les comparaisons avec les animaux** frappent l'imagination : même les bêtes résistent à la captivité, alors que les hommes l'acceptent.
-- **L'adresse directe** au peuple, à la deuxième personne, transforme l'analyse en appel.
-
-Le texte s'ouvre sur une citation d'Ulysse chez Homère, qui affirme qu'il est bon d'avoir un seul maître. La Boétie la retourne aussitôt : avoir un maître, quel qu'il soit, est déjà un malheur.
+Le parcours associé à l'œuvre invite à lire La Boétie avec d'autres textes qui réfléchissent au pouvoir et à la liberté. Les deux verbes du titre comptent. **Défendre** la liberté, c'est la protéger contre ce qui la menace : la tyrannie, mais aussi la peur et l'indifférence. **L'entretenir**, c'est la faire vivre au quotidien, comme on entretient un feu : par l'éducation, l'esprit critique, l'amitié. La Boétie montre que la liberté ne se gagne pas une fois pour toutes : elle se perd dès qu'on cesse d'y tenir.
 
 ## Des textes pour éclairer le parcours
 
-- **Rousseau**, Du contrat social (1762) : « L'homme est né libre, et partout il est dans les fers. »
-- **Montesquieu**, De l'esprit des lois (1748) : pour éviter le despotisme, il faut que « le pouvoir arrête le pouvoir ».
-- **Victor Hugo**, Les Châtiments (1853) : le poète en exil refuse de se soumettre à Napoléon III.
-- **George Orwell**, 1984 (1949) : un pouvoir qui obtient l'obéissance en contrôlant les esprits et le langage.
+- **Montesquieu**, *De l'esprit des lois* (1748) : pour éviter le despotisme, il faut que « le pouvoir arrête le pouvoir ».
+- **Rousseau**, *Du contrat social* (1762) : « L'homme est né libre, et partout il est dans les fers. » Même étonnement que La Boétie.
+- **Victor Hugo**, *Les Châtiments* (1853) : le poète en exil refuse de se soumettre à Napoléon III et appelle le peuple à se réveiller.
+- **George Orwell**, *1984* (1949) : un pouvoir qui obtient l'obéissance en contrôlant les esprits et le langage, version moderne de l'habitude et de la chaîne des complices.
 
 ## Pour la dissertation
 
 Sujets possibles :
 
 - « La Boétie se contente-t-il de dénoncer ? »
-- « Selon vous, le Discours de la servitude volontaire est-il un texte pessimiste ? »
+- « Selon vous, le *Discours de la servitude volontaire* est-il un texte pessimiste ? »
 
-Pistes : constat sévère sur les peuples, mais confiance dans la nature humaine et dans l'amitié ; le texte cherche à réveiller le lecteur, ce qui est un acte d'espoir.
+Pistes pour le second sujet. On peut d'abord montrer que le constat est sévère : les peuples sont complices de leur malheur, l'habitude et le plaisir les endorment. Mais le texte repose sur une confiance profonde dans la nature humaine, faite pour la liberté, et dans l'amitié. Surtout, écrire pour réveiller le lecteur est un acte d'espoir : si la servitude est volontaire, la liberté l'est aussi.
 
 ## Pour l'oral
 
-Repère les procédés de l'argumentation : questions rhétoriques, apostrophes au peuple, exemples antiques, images (le colosse, le feu qu'on cesse d'alimenter). Montre comment l'indignation sert à convaincre.
+Repère les procédés de l'argumentation : questions rhétoriques, apostrophes au peuple, exemples antiques, images (le colosse sans base, le feu qu'on cesse d'alimenter). Montre comment l'**indignation** sert à convaincre : La Boétie ne cherche pas seulement à expliquer, il veut faire honte au lecteur de sa soumission pour le pousser à réagir.
 
 ## Les pièges
 
