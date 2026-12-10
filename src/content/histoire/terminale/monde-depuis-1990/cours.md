@@ -63,6 +63,20 @@ La guerre froide se jouait à deux. Depuis 1991, d'autres joueurs s'assoient à 
 
 </div>
 
+## Exemple guidé : construire une composition
+
+Sujet : « Les nouvelles formes de conflictualité depuis 1991. »
+
+1. **Analyser le sujet** : « nouvelles » invite à comparer avec la guerre froide, où l'affrontement opposait deux blocs par alliés interposés. « Depuis 1991 » fixe le début : la disparition de l'URSS.
+2. **Problématique** : en quoi les conflits de l'après-guerre froide diffèrent-ils de ceux de l'affrontement Est-Ouest, et pourquoi la paix espérée en 1991 ne s'est-elle pas installée ?
+3. **Plan chronologique et thématique** :
+   - I. Les années 1990 : un « nouvel ordre mondial » vite contredit (guerre du Golfe sous mandat de l'ONU, mais guerres civiles en ex-Yougoslavie et génocide des Tutsi au Rwanda) ;
+   - II. Depuis 2001 : le terrorisme mondialisé et ses réponses (11 septembre, Afghanistan, Irak sans mandat, État islamique, attentats en France) ;
+   - III. Le retour des rivalités de puissance (montée de la Chine, Russie de la Géorgie à l'invasion de l'Ukraine en 2022).
+4. **Conclusion** : <mark>la conflictualité ne disparaît pas avec la guerre froide, elle change de forme</mark> : acteurs non étatiques, guerres civiles, puis retour des guerres entre États.
+
+Chaque partie doit contenir des dates, des lieux et des acteurs précis : c'est ce qui distingue une composition d'une dissertation générale.
+
 ## Document : la résolution 678 de l'ONU
 
 > Le Conseil de sécurité « autorise les États Membres qui coopèrent avec le Gouvernement koweïtien […] à user de tous les moyens nécessaires » pour faire appliquer ses résolutions.

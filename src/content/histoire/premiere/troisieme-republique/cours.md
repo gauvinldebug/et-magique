@@ -70,6 +70,16 @@ La République affronte l'Église catholique, souvent hostile à elle. La **loi 
 - Les **ouvriers** vivent souvent dans des conditions dures ; les grèves sont parfois réprimées dans le sang (Fourmies, 1891).
 - Dans les **colonies**, les populations n'ont pas les droits des citoyens.
 
+## Exemple guidé : répondre à une question problématisée
+
+Question : « Comment la IIIe République s'enracine-t-elle en France entre 1870 et 1914 ? »
+
+1. **Comprendre la question** : « s'enracine » suppose qu'au départ la République est fragile. Il faut montrer comment elle devient durable, et dans quels domaines.
+2. **Premier temps, une République installée de justesse** : proclamée le 4 septembre 1870, elle n'est adoptée qu'à une voix de majorité en 1875, par une Assemblée monarchiste. En 1879, les républicains contrôlent toutes les institutions.
+3. **Deuxième temps, une République qui se fait aimer** : symboles (Marseillaise, 14 Juillet, Marianne), libertés (presse et réunion en 1881, syndicats en 1884), école gratuite, laïque et obligatoire de Jules Ferry, qui forme des citoyens. La loi de 1905 sépare les Églises et l'État.
+4. **Troisième temps, une République qui résiste aux crises** : boulangisme, Panama, affaire Dreyfus. La victoire des dreyfusards renforce l'attachement aux droits de l'homme.
+5. **Conclure en nuançant** : <mark>en 1914, la République est acceptée par la majorité des Français</mark>, mais elle exclut encore les femmes du vote et refuse la citoyenneté aux peuples colonisés.
+
 ## Document : « J'accuse…! »
 > « Mon devoir est de parler, je ne veux pas être complice. »
 >

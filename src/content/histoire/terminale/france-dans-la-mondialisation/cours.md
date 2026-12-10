@@ -67,6 +67,20 @@ Grâce à ses territoires ultramarins, la France est présente sur tous les océ
 
 </div>
 
+## Exemple guidé : un sujet de composition
+
+Sujet : « La France, une puissance moyenne dans la mondialisation ? »
+
+1. **Analyser le sujet** : le point d'interrogation invite à nuancer. « Puissance moyenne » : ni grande puissance comme les États-Unis ou la Chine, ni pays secondaire.
+2. **Problématique** : quels atouts permettent à la France de rester une puissance mondiale, et quelles faiblesses limitent son rang ?
+3. **Plan** :
+   - I. Des atouts réels : firmes mondiales (luxe, aéronautique, énergie), attractivité, premier pays touristique, agriculture exportatrice, outre-mer et deuxième ZEE du monde ;
+   - II. Des faiblesses qui la fragilisent : désindustrialisation, déficit commercial, dépendances révélées en 2020 ;
+   - III. Une puissance d'influence qui passe aussi par l'UE et la francophonie : siège permanent au Conseil de sécurité, culture, langue, rôle moteur dans l'Union.
+4. **Conclusion** : <mark>la France reste une puissance d'envergure mondiale, mais d'influence plus que de domination</mark>, et elle pèse surtout à travers l'Union européenne.
+
+Pense à intégrer un **croquis** ou un schéma si le sujet s'y prête : un axe Seine, les métropoles, les outre-mer sur un planisphère.
+
 ## Document : l'axe Seine
 
 <figure class="document">
