@@ -16,11 +16,11 @@ suivant: langage-sql
 
 ## Le problème
 
-Une bibliothèque note dans un seul grand tableau chaque emprunt avec le titre, l'auteur et l'adresse de l'emprunteur. Quand un lecteur déménage, il faut corriger son adresse sur des dizaines de lignes, et on finit par en oublier. Comment organiser les données pour éviter ces doublons ?
+Une bibliothèque note dans un seul grand tableau chaque emprunt avec le titre du livre, son auteur, le nom et l'adresse de l'emprunteur. Quand un lecteur déménage, il faut corriger son adresse sur des dizaines de lignes, et on finit par en oublier une. Un jour, le même auteur est écrit « Hugo » sur une ligne et « Victor Hugo » sur une autre, et une recherche par auteur rate la moitié des livres. Comment organiser les données pour que chaque information ne soit écrite qu'une seule fois, et que la base reste cohérente ?
 
 ## L'idée : les fichiers de la bibliothèque
 
-Une vraie bibliothèque a plusieurs fichiers : un pour les livres, un pour les lecteurs, un pour les emprunts. Une fiche d'emprunt ne recopie pas l'adresse du lecteur : elle donne seulement son numéro de carte. Pour retrouver l'adresse, on va voir dans le fichier des lecteurs.
+Une bibliothèque bien tenue a plusieurs fichiers : un pour les livres, un pour les lecteurs, un pour les emprunts. Une fiche d'emprunt ne recopie pas l'adresse du lecteur : elle donne seulement son numéro de carte. Pour retrouver l'adresse, on va voir dans le fichier des lecteurs. Si le lecteur déménage, on corrige une seule fiche, et tous ses emprunts suivent. C'est exactement le principe du **modèle relationnel**.
 
 ## Le vocabulaire
 
@@ -33,51 +33,32 @@ Une vraie bibliothèque a plusieurs fichiers : un pour les livres, un pour les l
 
 </div>
 
+Dans la table `Lecteur`, la ligne `(2, "Martin", "4 rue des Lilas")` est un n-uplet. L'attribut `nom` a pour domaine le texte, l'attribut `id_lecteur` les entiers.
+
 ## Les clés
 
-<mark>Une **clé primaire** identifie chaque ligne de façon unique.</mark> On la souligne dans le schéma. Une **clé étrangère** est un attribut qui fait référence à la clé primaire d'une autre table.
+<mark>Une **clé primaire** identifie chaque ligne de façon unique.</mark> On la souligne dans le schéma. Deux lecteurs peuvent s'appeler Martin ou habiter à la même adresse, mais ils n'auront jamais le même numéro : le nom ne peut donc pas servir de clé primaire, un numéro attribué par la bibliothèque le peut.
 
-- `Livre(`<u>`id_livre`</u>`, titre, auteur, annee)`
-- `Lecteur(`<u>`id_lecteur`</u>`, nom, adresse)`
-- `Emprunt(`<u>`id_emprunt`</u>`, #id_livre, #id_lecteur, date)`
+Une **clé étrangère** est un attribut qui fait référence à la clé primaire d'une autre table. On la note avec un dièse `#`. Voici le **schéma relationnel** de la bibliothèque :
 
-Le `#` signale les clés étrangères : un emprunt pointe vers un livre et vers un lecteur. L'adresse n'est écrite qu'une fois, dans `Lecteur`.
+- Livre (<u>id_livre</u> : entier, titre : texte, annee : entier, #id_auteur : entier)
+- Auteur (<u>id_auteur</u> : entier, nom : texte, prenom : texte)
+- Lecteur (<u>id_lecteur</u> : entier, nom : texte, adresse : texte)
+- Emprunt (<u>id_emprunt</u> : entier, #id_livre : entier, #id_lecteur : entier, date : date)
 
-## Les contraintes d'intégrité
-
-Le système vérifie trois règles :
-
-| Contrainte | Exemple refusé |
-|---|---|
-| de domaine | une année égale à « bleu » |
-| de relation (clé primaire unique et non vide) | deux lecteurs avec le même `id_lecteur` |
-| de référence (clé étrangère existante) | un emprunt pour un lecteur qui n'existe pas |
-
-## Le SGBD
-
-Un **système de gestion de bases de données** (SQLite, PostgreSQL, MySQL) stocke les tables, fait respecter les contraintes, gère les accès simultanés de nombreux utilisateurs et répond aux requêtes, écrites en SQL.
-
-
-
-## Le schéma relationnel
-
-On décrit une base par son **schéma** : le nom de chaque relation (table), ses attributs avec leur domaine, la **clé primaire** soulignée et les **clés étrangères** précédées d'un dièse. Exemple pour une bibliothèque :
-
-- Livre (<u>isbn</u> : texte, titre : texte, annee : entier, #id_auteur : entier)
-- Auteur (<u>id</u> : entier, nom : texte, prenom : texte)
-- Emprunt (<u>id_emprunt</u> : entier, #isbn : texte, #id_adherent : entier, date : date)
+Un emprunt pointe vers un livre et vers un lecteur ; un livre pointe vers son auteur. L'adresse n'est écrite qu'une fois, dans `Lecteur`, et le nom de l'auteur qu'une fois, dans `Auteur`.
 
 ## Pourquoi plusieurs tables
 
-On pourrait tout mettre dans une seule grande table, en répétant le nom de l'auteur sur chaque livre. Mais :
+On pourrait tout mettre dans une seule grande table. Mais :
 
-- la **redondance** gaspille de la place ;
+- la **redondance** gaspille de la place : le nom de l'auteur est répété sur chacun de ses livres ;
 - une **correction** doit être faite à plusieurs endroits, avec le risque d'en oublier ;
-- une **incohérence** apparaît si on écrit « Hugo » ici et « Victor Hugo » là.
+- une **incohérence** apparaît dès qu'une même information est écrite de deux façons.
 
-Séparer les informations en tables reliées par des clés évite ces problèmes : chaque information n'est écrite **qu'une fois**.
+Séparer les informations en tables reliées par des clés évite ces trois problèmes. Le prix à payer : pour afficher un emprunt avec le nom du lecteur, il faut aller chercher dans deux tables. C'est ce que font les **jointures** du langage SQL, vues dans le chapitre suivant.
 
-## Les trois contraintes à vérifier
+## Les contraintes d'intégrité
 
 <div class="encadre">
 
@@ -87,13 +68,17 @@ Séparer les informations en tables reliées par des clés évite ces problèmes
 
 </div>
 
-Le SGBD vérifie ces contraintes à chaque modification et refuse celles qui les violent. Il gère aussi les **accès simultanés** : deux bibliothécaires qui enregistrent un emprunt au même moment ne doivent pas prêter le même exemplaire deux fois.
+Ces règles empêchent la base de contenir des absurdités : une année égale à « bleu », deux lecteurs avec le même numéro, un emprunt fait par un lecteur qui n'existe pas. La contrainte de référence agit aussi dans l'autre sens : on ne peut pas supprimer un lecteur tant qu'un emprunt fait référence à lui, sinon cet emprunt pointerait dans le vide.
+
+## Le SGBD
+
+Un **système de gestion de bases de données** (SQLite, PostgreSQL, MySQL) est le logiciel qui stocke les tables. Il vérifie les contraintes d'intégrité à chaque modification et refuse celles qui les violent. Il répond aux requêtes écrites en SQL. Il gère les **accès simultanés** : deux bibliothécaires qui enregistrent un emprunt au même instant ne doivent pas prêter le même exemplaire deux fois. Il gère aussi les **droits** (qui peut lire, qui peut modifier) et la **sauvegarde** des données en cas de panne.
 
 ## Exemple guidé
 
 La table `Lecteur` contient les lecteurs 1, 2 et 3. La table `Livre` contient les livres 5 et 8. On essaie d'ajouter ces emprunts. Lesquels le SGBD accepte-t-il ?
 
-| id_emprunt | id_livre | id_lecteur | date |
+| id | livre | lecteur | date |
 |---|---|---|---|
 | 17 | 5 | 2 | 2026-11-29 |
 | 17 | 8 | 1 | 2026-11-29 |
@@ -104,10 +89,15 @@ La table `Lecteur` contient les lecteurs 1, 2 et 3. La table `Livre` contient le
 2. **Ligne 2** : la clé primaire 17 est déjà prise : refusée (**contrainte de relation**).
 3. **Ligne 3** : le lecteur 99 n'existe pas : refusée (**contrainte de référence**).
 4. **Ligne 4** : « trente » n'est pas une date : refusée (**contrainte de domaine**).
-5. **Conclusion** : <mark>seule la première ligne entre dans la base</mark>. C'est exactement le rôle du SGBD : la base reste cohérente, même si on tente d'y mettre n'importe quoi.
+5. **Conclusion** : <mark>seule la première ligne entre dans la base</mark>. La base reste cohérente, même si on tente d'y mettre n'importe quoi.
+
+## Retour au problème
+
+Avec une table `Lecteur` à part, l'adresse d'un lecteur n'est écrite qu'une fois : un déménagement se corrige sur une seule ligne. Avec une table `Auteur`, « Hugo » et « Victor Hugo » ne peuvent plus coexister. <mark>Les clés relient les tables, et le SGBD veille à ce que ces liens restent valides.</mark>
 
 ## Les pièges
 
 - Choisir comme clé primaire un attribut qui peut se répéter (nom, date).
 - Recopier une information dans plusieurs tables : elle finira par être incohérente.
 - Supprimer une ligne référencée par une clé étrangère : le SGBD le refuse.
+- Confondre la clé étrangère (qui pointe ailleurs) et la clé primaire (qui identifie la ligne).
