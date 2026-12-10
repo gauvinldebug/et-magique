@@ -32,7 +32,9 @@ $f(x)$ est l'**image** de $x$ par $f$. Si $f(x) = y$, on dit que $x$ est **un an
 
 </div>
 
-Un nombre a **une seule** image, mais peut avoir **zéro, un ou plusieurs** antécédents.
+Calculer une image, c'est partir de $x$ et calculer $f(x)$. Chercher un antécédent, c'est la **question inverse** : on connaît le résultat et on cherche le nombre de départ, c'est-à-dire un $x$ tel que $f(x) = y$.
+
+Un nombre a **une seule** image, mais peut avoir **zéro, un ou plusieurs** antécédents. Avec $f(x) = x^2$, le nombre 9 a deux antécédents, 3 et $-3$, et $-4$ n'en a aucun, car un carré n'est jamais négatif.
 
 ## Trois façons de donner une fonction
 
@@ -60,7 +62,7 @@ Ici, 1 a deux antécédents : 2 et $-2$.
 |---|---|---|---|---|
 | $f(x)$ | $1$ | $-3$ | $1$ | $6$ |
 
-Un tableur peut le remplir automatiquement : on écrit la formule une fois, puis on l'étire.
+Dans un tableur, on écrit les valeurs de $x$ dans la colonne A, puis la formule `=A2^2-3` dans la cellule B2, qu'on étire vers le bas : on obtient d'un coup le tableau de valeurs.
 
 ## La courbe représentative
 
@@ -73,21 +75,6 @@ La **courbe** de $f$ est l'ensemble des points de coordonnées $(x\,;\,f(x))$. L
 - **Lire une image** : on part de $x$ sur l'axe horizontal, on monte jusqu'à la courbe, on lit l'ordonnée.
 - **Lire des antécédents** : on part de $y$ sur l'axe vertical, on va horizontalement jusqu'à la courbe (elle peut être coupée plusieurs fois), on lit les abscisses.
 
-
-## Antécédent : la question inverse
-
-- L'**image** de 3 par $f$, c'est $f(3)$ : on part de 3 et on calcule.
-- Un **antécédent** de 5 par $f$, c'est un nombre $x$ tel que $f(x) = 5$ : on connaît le résultat et on cherche le nombre de départ.
-
-Un nombre a **une seule image**, mais il peut avoir **plusieurs antécédents**, ou aucun. Avec $f(x) = x^2$, le nombre 9 a deux antécédents, 3 et $-3$, et $-4$ n'en a aucun.
-
-## Lire un graphique
-
-Sur la courbe d'une fonction, chaque point a pour coordonnées $(x ; f(x))$.
-
-- Pour lire l'**image** de 2 : on part de 2 sur l'axe horizontal, on monte jusqu'à la courbe, puis on lit l'ordonnée.
-- Pour lire les **antécédents** de 4 : on part de 4 sur l'axe vertical, on trace une ligne horizontale, et on lit les abscisses des points où elle coupe la courbe.
-
 ## Le vocabulaire en un tableau
 
 <div class="encadre">
@@ -99,10 +86,6 @@ Sur la courbe d'une fonction, chaque point a pour coordonnées $(x ; f(x))$.
 | point $A(2 ; 7)$ sur la courbe | | 7 est l'image de 2, 2 un antécédent de 7 |
 
 </div>
-
-## Avec un tableur
-
-Dans une feuille de calcul, on écrit les valeurs de $x$ dans la colonne A, puis la formule `=3*A2+1` dans la cellule B2, qu'on étire vers le bas. On obtient d'un coup le **tableau de valeurs** de la fonction.
 
 ## Exemple guidé
 

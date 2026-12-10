@@ -30,7 +30,10 @@ Deux grandeurs sont proportionnelles si et seulement si leur représentation gra
 
 </div>
 
-Si la droite ne passe pas par l'origine (un abonnement de 10 € plus 2 € par film), ou si ce n'est pas une droite, il n'y a pas proportionnalité.
+Deux cas ne sont **pas** de la proportionnalité :
+
+- une droite qui ne passe pas par l'origine, comme un abonnement de 10 € plus 2 € par film : 0 film coûte déjà 10 € ;
+- une courbe : doubler l'une des grandeurs ne double pas l'autre.
 
 ## La quatrième proportionnelle
 
@@ -63,27 +66,9 @@ La vitesse s'exprime en km/h (kilomètres par heure) ou en m/s (mètres par seco
 
 </div>
 
-C'est une **moyenne** : le TGV ralentit en gare et accélère en ligne droite, mais on fait comme s'il roulait toujours à la même vitesse.
+Pour ne pas confondre les trois formules, on peut retenir le triangle : $d$ en haut, $v$ et $t$ en bas. On cache la grandeur cherchée, ce qui reste donne le calcul.
 
-**Attention aux durées** : 1 h 30 min $= 1{,}5$ h, et non 1,30 h. 1 h 15 min $= 1{,}25$ h ; 20 min $= \dfrac{1}{3}$ h.
-
-## Convertir une vitesse
-
-1 km/h, c'est 1 000 m en 3 600 s, soit $\dfrac{1}{3{,}6}$ m/s. Pour passer de m/s à km/h, on **multiplie par 3,6** ; dans l'autre sens, on **divise par 3,6**. Un piéton à 1,5 m/s marche à $1{,}5 \times 3{,}6 = 5{,}4$ km/h.
-
-
-## Reconnaître la proportionnalité sur un graphique
-
-Une situation est de proportionnalité si sa représentation graphique est une **droite qui passe par l'origine**.
-
-- Une droite qui ne passe pas par l'origine : pas de proportionnalité (un abonnement avec un forfait de départ).
-- Une courbe : pas de proportionnalité.
-
-## Vitesse, distance, durée
-
-$$v = \dfrac{d}{t} \qquad d = v \times t \qquad t = \dfrac{d}{v}$$
-
-Pour ne pas les confondre, on peut retenir le triangle : $d$ en haut, $v$ et $t$ en bas. On cache la grandeur cherchée : ce qui reste donne le calcul.
+C'est une **moyenne** : le TGV ralentit en gare et accélère en ligne droite, mais on fait comme s'il roulait toujours à la même vitesse. Sur un trajet en plusieurs étapes, on divise donc la **distance totale** par la **durée totale**. Un cycliste fait 30 km en 1 h, puis 30 km en 2 h : sa vitesse moyenne n'est pas la moyenne de 30 et 15 km/h, mais $v = \dfrac{60}{3} = 20$ km/h.
 
 ## Les durées en heures et minutes
 
@@ -91,19 +76,17 @@ Attention : 1 h 30 min ne vaut pas 1,30 h mais **1,5 h**, car 30 min est une dem
 
 <div class="encadre">
 
-| Minutes | 15 min | 20 min | 30 min | 45 min |
+| Minutes | 15 | 20 | 30 | 45 |
 |---|---|---|---|---|
-| Heures | 0,25 h | $\frac{1}{3}$ h | 0,5 h | 0,75 h |
+| Heures | 0,25 | $\frac{1}{3}$ | 0,5 | 0,75 |
 
 </div>
 
 Pour convertir des minutes en heures, on divise par 60 : $42\ \text{min} = \dfrac{42}{60} = 0{,}7$ h.
 
-## La vitesse moyenne
+## Convertir une vitesse
 
-Un cycliste fait 30 km en 1 h, puis 30 km en 2 h. Sa vitesse moyenne n'est pas la moyenne de 30 et 15 km/h : on divise la **distance totale** par la **durée totale**.
-
-$$v = \dfrac{60}{3} = 20\ \text{km/h}$$
+1 km/h, c'est 1 000 m en 3 600 s, soit $\dfrac{1}{3{,}6}$ m/s. Pour passer de m/s à km/h, on **multiplie par 3,6** ; dans l'autre sens, on **divise par 3,6**. Un piéton à 1,5 m/s marche à $1{,}5 \times 3{,}6 = 5{,}4$ km/h.
 
 ## Exemple guidé
 
