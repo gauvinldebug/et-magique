@@ -78,6 +78,17 @@ En 1954, deux équipes, celle d'Andrew Huxley et celle d'Hugh Huxley et Jean Han
 
 **Ce que montre ce document** : les filaments ne raccourcissent pas eux-mêmes. Les filaments fins **glissent** entre les filaments épais, vers le centre du sarcomère, et le chevauchement augmente.
 
+## Exemple guidé : interpréter des mesures de sarcomère
+
+On mesure un sarcomère au repos puis contracté. Au repos : sarcomère 2,5 µm, bande A 1,6 µm, bande I 0,9 µm, zone H 0,5 µm. Contracté : sarcomère 2,0 µm, bande A 1,6 µm, bande I 0,4 µm, zone H 0 µm. Montre que ces mesures confirment le modèle du glissement.
+
+1. **Ce qui ne change pas** : la bande A, qui correspond à la longueur des filaments épais de myosine, reste à 1,6 µm. La myosine ne raccourcit pas.
+2. **Les filaments fins** : chaque filament d'actine part d'une strie Z. Au repos, la partie sans myosine de part et d'autre (la bande I) mesure 0,9 µm en tout. Le sarcomère vaut bien A + I = 1,6 + 0,9 = 2,5 µm. Contracté : 1,6 + 0,4 = 2,0 µm. Seule la partie où l'actine est seule a diminué.
+3. **Le centre** : la zone H, où il n'y a que de la myosine, passe de 0,5 µm à 0. Les filaments d'actine venus des deux stries Z se sont avancés jusqu'à se rejoindre au centre.
+4. **Conclusion** : <mark>le raccourcissement du sarcomère (0,5 µm) vient entièrement du glissement de l'actine vers le centre</mark>, chaque côté ayant avancé de 0,25 µm. Aucun filament n'a changé de longueur.
+
+À l'échelle du muscle, ce petit raccourcissement de 20 % se répète dans les milliers de sarcomères placés bout à bout : un biceps raccourcit ainsi de plusieurs centimètres.
+
 ## Retour au problème
 
 <mark>La cellule se raccourcit parce que des milliers de sarcomères raccourcissent en même temps</mark>, par glissement des filaments d'actine le long de la myosine. Chaque mouvement de myosine consomme de l'ATP. Le sprinteur le régénère vite par des voies sans dioxygène, le marathonien par la respiration, plus lente mais durable.
