@@ -43,17 +43,25 @@ Le passage de l'un à l'autre est ce qui fait la richesse du genre : l'auteur re
 
 ## Les genres voisins
 
-- **Les mémoires** : l'auteur raconte surtout les événements historiques dont il a été témoin.
-- **Le journal intime** : écrit au jour le jour, sans recul.
-- **Le roman autobiographique** : inspiré de la vie de l'auteur, mais les noms changent et il n'y a pas d'engagement à dire vrai.
-- **L'autoportrait** : description de soi, sans récit chronologique.
+L'autobiographie a des voisins qui lui ressemblent. Pour les distinguer, pose-toi deux questions : **de quoi parle surtout le texte** (de soi ou des événements ?) et **l'auteur s'engage-t-il à dire vrai ?**
+
+- **Les mémoires** racontent aussi une vie réelle, mais l'auteur s'y présente surtout comme **témoin de l'Histoire**. Le général de Gaulle, dans ses *Mémoires de guerre*, parle moins de son enfance que de la France entre 1940 et 1946.
+- **Le journal intime** est écrit **au jour le jour**, sans savoir ce qui va arriver. Il n'a pas le recul de l'autobiographie. Le *Journal* d'Anne Frank, tenu de 1942 à 1944 dans une cachette d'Amsterdam, en est l'exemple le plus connu.
+- **Le roman autobiographique** s'inspire de la vie de l'auteur, mais les noms changent et l'auteur garde le droit d'inventer : il n'y a pas de pacte. Le lecteur ne sait pas où s'arrête le vrai.
+- **L'autoportrait** décrit ce qu'on est, sans suivre l'ordre d'une vie. Montaigne, dans ses *Essais*, se peint par petites touches, au fil des sujets.
+
+Un même livre peut emprunter à plusieurs genres : un récit d'enfance peut glisser vers le témoignage historique quand l'enfance a traversé une guerre.
 
 ## Pourquoi se raconter ?
 
-- **Se comprendre** : chercher dans l'enfance l'origine de ce qu'on est.
-- **Se justifier** : répondre à des critiques.
-- **Témoigner** : transmettre une expérience (la guerre, la déportation, l'exil).
-- **Garder une trace** : sauver les souvenirs et les personnes disparues.
+Écrire sa vie prend des années et expose aux regards. Les écrivains ont donc toujours une raison, souvent plusieurs.
+
+- **Se comprendre.** L'adulte cherche dans l'enfance l'origine de ce qu'il est devenu : une peur, une passion, une blessure. Écrire oblige à mettre de l'ordre dans des souvenirs dispersés, et ce travail fait apparaître des liens qu'on ne voyait pas.
+- **Se justifier.** Rousseau écrit *Les Confessions* alors qu'il est attaqué de toutes parts : il veut que le lecteur le juge sur l'homme entier, fautes comprises, plutôt que sur les rumeurs.
+- **Témoigner.** Quand on a vécu un événement extrême, la guerre, la déportation, l'exil, raconter devient un devoir envers ceux qui ne sont plus là. Primo Levi écrit *Si c'est un homme* pour que le monde sache ce qu'était Auschwitz.
+- **Garder une trace.** L'écriture sauve de l'oubli des personnes et des lieux disparus : une grand-mère, une maison, un village. Le livre devient une sorte de tombeau, au sens ancien d'hommage.
+
+Au brevet, quand une question demande « pourquoi l'auteur écrit-il ce texte ? », cherche ces intentions dans les indices du texte : un verbe comme « comprendre », une adresse au lecteur, l'évocation d'un mort.
 
 ## Les limites
 
@@ -73,11 +81,17 @@ La mémoire est **sélective** : on oublie, on reconstruit, on embellit sans le 
 
 ## Exemple guidé
 
-Question : repère les deux « je » dans cette phrase : « J'avais huit ans et je croyais que la mer finissait à l'horizon ; je souris encore de cette naïveté. »
+**Question (type brevet).** « J'avais huit ans et je croyais que la mer finissait à l'horizon ; je souris encore de cette naïveté. » Montre que cette phrase fait entendre deux voix différentes, et dis ce que cela apporte.
 
-1. « J'avais », « je croyais » : imparfait, c'est l'enfant, le je narré.
-2. « Je souris encore » : présent, c'est l'adulte qui commente, le je narrant.
-3. « Naïveté » est un jugement de l'adulte sur l'enfant.
+**Étape 1 : repérer les temps.** « J'avais », « je croyais » sont à l'**imparfait** : ils racontent le passé. « Je souris encore » est au **présent** : il renvoie au moment où l'auteur écrit.
+
+**Étape 2 : nommer les deux « je ».** Le premier est l'enfant de huit ans, le **je narré**, qui vit la scène. Le second est l'adulte qui écrit, le **je narrant**, qui la regarde de loin.
+
+**Étape 3 : repérer le jugement.** Le mot « naïveté » est un jugement : l'enfant ne se trouvait pas naïf, c'est l'adulte qui le pense. L'adverbe « encore » montre que le souvenir le touche toujours.
+
+**Étape 4 : dire l'effet.** Le lecteur voit la scène avec les yeux de l'enfant, puis avec le recul de l'adulte. Le ton n'est pas moqueur, il est tendre : l'adulte sourit de l'enfant qu'il a été.
+
+**Réponse rédigée.** *Cette phrase fait entendre deux voix. L'imparfait (« j'avais », « je croyais ») fait revivre l'enfant de huit ans, tandis que le présent (« je souris encore ») fait entendre l'adulte qui écrit. Le mot « naïveté » est le jugement de l'adulte sur l'enfant, mais ce jugement est tendre, comme le montre le verbe « sourire ». Ce double regard est propre à l'autobiographie : l'auteur revit son passé tout en le comprenant mieux.*
 
 ## Les pièges
 

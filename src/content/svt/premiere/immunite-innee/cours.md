@@ -30,7 +30,14 @@ Les renforts spécialisés, ce sera l'immunité adaptative (chapitre suivant).
 
 ## Les barrières
 
-Avant même la réaction, des **barrières** empêchent l'entrée des microbes : la peau, les muqueuses et leur mucus, les cils des bronches, l'acidité de l'estomac, les larmes et la salive (qui contiennent des enzymes antibactériennes), le microbiote qui occupe la place.
+Avant même la réaction, des **barrières** empêchent l'entrée des microbes. Elles agissent en permanence, sans qu'on s'en rende compte.
+
+- **La peau** est une barrière physique : ses couches superficielles sont faites de cellules mortes, serrées et imperméables, que les microbes ne traversent pas tant qu'elle est intacte. C'est pour cela qu'une simple écorchure suffit à ouvrir la porte.
+- **Les muqueuses** (bouche, nez, bronches, intestin) sont plus fragiles, mais couvertes de **mucus**, un liquide collant qui piège les particules. Dans les bronches, des **cils** battent sans arrêt et remontent ce mucus vers la gorge, où il est avalé.
+- **Des barrières chimiques** complètent le tout : l'acidité de l'estomac tue une grande partie des microbes avalés, et les larmes et la salive contiennent une enzyme, le **lysozyme**, qui attaque la paroi des bactéries.
+- **Le microbiote**, l'ensemble des bactéries inoffensives qui vivent sur la peau et dans l'intestin, occupe la place et consomme les ressources : un microbe pathogène a du mal à s'installer.
+
+Ces barrières ne reconnaissent rien de particulier : elles arrêtent indistinctement tout ce qui essaie d'entrer. Quand elles sont franchies, la réaction inflammatoire prend le relais.
 
 ## La réaction inflammatoire
 
@@ -62,12 +69,11 @@ Les médiateurs **attirent** aussi d'autres cellules immunitaires du sang (granu
 3. Digestion par des enzymes.
 4. Rejet des débris.
 
-Les cellules dendritiques qui ont capturé un microbe partent ensuite vers les ganglions lymphatiques : elles **déclenchent l'immunité adaptative**.
+Tout se passe à l'intérieur du phagocyte : le microbe, enfermé dans sa vésicule, ne peut plus nuire pendant qu'il est détruit. Un seul macrophage peut ainsi éliminer des dizaines de bactéries avant de mourir lui-même. Le **pus** qui se forme parfois dans une plaie est fait en grande partie de phagocytes morts et de débris de microbes : c'est la trace du combat.
 
 ## Les médicaments anti-inflammatoires
 
 L'ibuprofène et l'aspirine bloquent la fabrication des prostaglandines : ils réduisent douleur, fièvre et gonflement. Ils soulagent, mais ne détruisent pas le pathogène, et un usage inadapté peut freiner la défense.
-
 
 ## Rapide, mais pas spécifique
 
@@ -78,6 +84,18 @@ L'immunité innée a deux qualités et une limite.
 - **Mais elle n'est pas spécifique.** Elle reconnaît des motifs communs à beaucoup de microbes, sans distinguer finement un virus de la grippe d'un autre virus. Et elle ne garde pas de mémoire : la deuxième rencontre avec le même microbe déclenche la même réponse que la première.
 
 Elle prépare pourtant la suite. Les **cellules dendritiques** qui ont capturé des fragments du pathogène quittent le tissu infecté et migrent vers les ganglions lymphatiques. Là, elles présentent ces fragments aux lymphocytes : c'est le point de départ de l'**immunité adaptative**, plus lente (plusieurs jours) mais spécifique et dotée de mémoire.
+
+## Exemple guidé
+
+**Énoncé.** Un élève s'est coupé au doigt. Le lendemain, la plaie est rouge, chaude et un peu gonflée. Il affirme : « Je vais prendre un anti-inflammatoire tout de suite, comme ça je guérirai plus vite. » Explique pourquoi son raisonnement est en partie faux.
+
+**Étape 1 : interpréter les signes.** Rougeur, chaleur et gonflement sont les signes de la **réaction inflammatoire**. Ils montrent que les cellules sentinelles ont détecté des microbes et libéré des médiateurs chimiques : les vaisseaux se dilatent, le plasma et les phagocytes sortent du sang vers la plaie.
+
+**Étape 2 : relier ces signes à la défense.** Cette dilatation des vaisseaux est justement ce qui permet aux granulocytes et aux monocytes d'arriver sur place et de phagocyter les microbes. Le gonflement et la rougeur ne sont donc pas le problème : ils sont la conséquence d'une défense qui fonctionne.
+
+**Étape 3 : ce que fait le médicament.** Un anti-inflammatoire bloque la fabrication des prostaglandines. Il diminue la douleur et le gonflement, ce qui est confortable, mais il ne tue aucun microbe. Pris sans raison, il peut même freiner l'arrivée des cellules de défense.
+
+**Conclusion.** L'anti-inflammatoire soulage, il ne fait pas guérir plus vite. Pour une petite plaie, le geste utile est de la nettoyer pour retirer les microbes, puis de laisser l'immunité innée travailler. On consulte si la rougeur s'étend, si la fièvre apparaît ou si la plaie ne s'améliore pas après quelques jours : c'est le signe que la défense innée n'a pas suffi.
 
 ## Document : l'épine de Metchnikoff
 

@@ -65,6 +65,22 @@ Les axes forment une **carte** du monde anglophone, découpée en huit régions.
 
 </div>
 
+## Exemple guidé
+
+**Le document.** On te donne la photographie de Lewis Hine, *Climbing into America* (1908), présentée plus haut, avec la consigne : *Present the document and say what it reveals about immigration to the United States.*
+
+**Étape 1 : identifier.** Avant de parler de l'axe, on dit ce qu'on voit, en anglais simple et précis. *This is a black and white photograph taken by Lewis Hine in 1908 at Ellis Island. It shows immigrants climbing a staircase, carrying suitcases and baskets.* Nature du document, auteur, date, lieu, sujet : cinq informations en deux phrases.
+
+**Étape 2 : décrire ce qui compte.** On ne décrit pas tout, on choisit les détails qui portent un sens. *The people are tired but determined. The woman in the foreground is wearing a headscarf, which suggests she comes from Eastern or Southern Europe. The staircase is a symbol: they are literally climbing into a new life.*
+
+**Étape 3 : rattacher à l'axe.** *This document can be linked to the theme "Identities and Exchanges", because it shows the arrival of people who will build a new identity in America while keeping their own heritage.*
+
+**Étape 4 : poser une problématique.** C'est elle qui transforme une description en réflexion. *We may wonder how a photograph can change the way a society looks at newcomers.*
+
+**Étape 5 : répondre avec un exemple.** *At the time, many Americans were suspicious of immigrants. Hine wanted to show their dignity: he photographed them as individuals, not as a crowd. More than 12 million people passed through Ellis Island between 1892 and 1954, and their descendants now make up a large part of the American population.*
+
+**Pourquoi ça marche** : chaque étape s'appuie sur la précédente. On part du concret (ce que montre l'image), on monte vers l'idée (l'axe et la problématique), et on termine par un fait précis (le chiffre d'Ellis Island) qui prouve qu'on connaît le contexte. Le même schéma fonctionne pour un texte, une affiche ou un extrait vidéo.
+
 ## Vocabulaire utile
 
 - *identity, heritage* (héritage), *roots* (racines), *to belong* (appartenir)

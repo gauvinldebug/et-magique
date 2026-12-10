@@ -59,13 +59,37 @@ On prépare deux tubes d'empois d'amidon, à 37 °C. Dans le premier, on ajoute 
 
 ## Les besoins
 
-- Le corps a besoin d'**énergie** (glucides, lipides), de **matériaux de construction** (protéines), d'eau, de vitamines, de sels minéraux et de **fibres**.
-- Une alimentation **équilibrée** évite les carences et les excès. L'excès de sucre, de graisse et de sel favorise l'obésité, le diabète de type 2 et les maladies cardiovasculaires.
-- L'activité physique fait partie de l'équilibre : elle consomme l'énergie apportée.
+Le corps a besoin de l'alimentation pour deux raisons différentes, qu'il faut bien distinguer.
+
+- **De l'énergie.** Chaque cellule consomme en permanence de l'énergie : pour faire battre le cœur, contracter les muscles, maintenir la température du corps à 37 °C, faire fonctionner le cerveau. Cette énergie vient surtout des **glucides** (pain, pâtes, riz, fruits) et des **lipides** (beurre, huile, fromage). Les glucides sont le carburant rapide, les lipides la réserve.
+- **Des matériaux.** Le corps se construit et se répare sans cesse : la peau se renouvelle, une plaie cicatrise, un adolescent grandit. Les **protéines** (viande, poisson, œufs, légumineuses, produits laitiers) fournissent les acides aminés qui servent de briques. Le **calcium** des produits laitiers sert à construire les os.
+
+S'y ajoutent l'**eau** (plus de la moitié de la masse du corps), les **vitamines** et les **sels minéraux**, nécessaires en petite quantité mais indispensables, et les **fibres**, qui ne passent pas dans le sang mais facilitent le transit et nourrissent le microbiote.
+
+Les besoins **varient** selon la personne : un adolescent en pleine croissance, un sportif ou un ouvrier du bâtiment dépensent plus d'énergie qu'une personne âgée sédentaire. Une alimentation est **équilibrée** quand les apports couvrent les besoins, sans manque ni excès.
+
+- Un **manque** durable provoque des **carences** : manque de fer et fatigue (anémie), manque de vitamine C et scorbut chez les marins d'autrefois.
+- Un **excès** répété de sucre, de graisses et de sel, surtout sans activité physique, favorise l'obésité, le diabète de type 2 et les maladies cardiovasculaires. L'énergie apportée en trop et non dépensée est stockée sous forme de graisse.
+
+L'activité physique fait donc partie de l'équilibre : elle consomme l'énergie apportée et entretient le cœur et les muscles.
 
 ## Le microbiote
 
 L'intestin héberge des milliers de milliards de bactéries, à peu près autant que le corps compte de cellules : c'est le **microbiote intestinal**. Ces bactéries digèrent des fibres que nous ne savons pas digérer, produisent des vitamines et protègent contre des microbes dangereux. Une alimentation variée, riche en fibres (légumes, fruits, céréales complètes), le nourrit. Les antibiotiques peuvent le perturber.
+
+## Exemple guidé
+
+**Énoncé (type brevet).** Après une opération, une personne a perdu une grande partie de son intestin grêle. Elle mange autant qu'avant, pourtant elle maigrit et se sent fatiguée. Explique ce constat à l'aide de tes connaissances.
+
+**Étape 1 : repérer ce qui a changé.** L'estomac, la bouche et le gros intestin sont intacts. Seul l'intestin grêle a été raccourci. Il faut donc se demander quel est son rôle.
+
+**Étape 2 : mobiliser les connaissances.** L'intestin grêle est l'organe où la digestion se termine et surtout où se fait l'**absorption** : les nutriments traversent sa paroi pour passer dans le sang. Sa très grande surface, due aux villosités, rend ce passage efficace.
+
+**Étape 3 : relier.** Avec un intestin grêle plus court, la surface d'échange est beaucoup plus petite. Une partie des nutriments n'a pas le temps de passer dans le sang : elle continue vers le gros intestin et part dans les selles.
+
+**Étape 4 : conclure sur la santé.** Les cellules reçoivent moins de glucose, de lipides et d'acides aminés. Elles manquent d'énergie (fatigue), et le corps puise dans ses réserves de graisse (amaigrissement). Ce n'est pas la quantité mangée qui compte, c'est la quantité **absorbée**.
+
+**Ce qu'on attend dans la réponse** : le vocabulaire précis (absorption, nutriments, surface d'échange) et un lien logique entre l'organe touché, son rôle et la conséquence pour le corps.
 
 ## Retour au problème
 
