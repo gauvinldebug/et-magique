@@ -54,6 +54,8 @@ Hausse de $t\,\%$ : $\corange{CM} = 1 + \frac{t}{100}$. Baisse de $t\,\%$ : $\co
 
 Exemples : $+15\,\%$ donne $\corange{CM} = 1{,}15$ ; $-30\,\%$ donne $\corange{CM} = 0{,}7$ ; $+100\,\%$ donne $\corange{CM} = 2$ (on double).
 
+Le taux se calcule toujours par rapport à la valeur de **départ**. Un loyer qui passe de 600 € à 630 € évolue de $t = \dfrac{630 - 600}{600} = \dfrac{30}{600} = 0{,}05$, soit **+5 %**, et son coefficient multiplicateur est $1{,}05$. Un taux négatif indique une baisse.
+
 ## Évolutions successives et réciproque
 
 <div class="encadre">
@@ -63,32 +65,15 @@ Exemples : $+15\,\%$ donne $\corange{CM} = 1{,}15$ ; $-30\,\%$ donne $\corange{C
 
 </div>
 
-<div class="labo" data-labo="evolution"></div>
+**Les pourcentages successifs ne s'additionnent pas.** Augmenter de 10 % puis baisser de 10 % donne $1{,}1 \times 0{,}9 = 0{,}99$ : le prix final a **baissé de 1 %**. La baisse s'applique à un prix déjà augmenté, donc elle enlève un peu plus que ce que la hausse avait ajouté.
 
-
-## Calculer le taux d'évolution
-
-Le **taux d'évolution** entre une valeur de départ $V_D$ et une valeur d'arrivée $V_A$ vaut :
-
-$$t = \dfrac{V_A - V_D}{V_D}$$
-
-On le donne souvent en pourcentage. Un loyer qui passe de 600 € à 630 € évolue de $\dfrac{30}{600} = 0{,}05$, soit **+5 %**. Un résultat négatif indique une baisse.
-
-## Retrouver une valeur de départ
-
-Après une remise de 30 %, un jean coûte 42 €. Quel était son prix ? Le prix a été multiplié par $0{,}7$ ; on **divise** donc par $0{,}7$ :
+**Retrouver une valeur de départ.** Après une remise de 30 %, un jean coûte 42 €. Le prix a été multiplié par $0{,}7$ ; pour remonter le temps, on **divise** donc par $0{,}7$ :
 
 $$V_D = \dfrac{42}{0{,}7} = 60\ \text{€}$$
 
-L'erreur classique est d'ajouter 30 % à 42 €, ce qui donne 54,60 € : faux, car les 30 % portaient sur 60 €.
+L'erreur classique est d'ajouter 30 % à 42 €, ce qui donne 54,60 € : faux, car les 30 % portaient sur 60 €, pas sur 42 €.
 
-## Pourcentage de pourcentage
-
-« Augmenter de 10 % puis baisser de 10 % » ne ramène pas au point de départ :
-
-$$1{,}1 \times 0{,}9 = 0{,}99$$
-
-Le prix final a **baissé de 1 %**. Les pourcentages successifs ne s'additionnent pas : on **multiplie** les coefficients.
+<div class="labo" data-labo="evolution"></div>
 
 ## Une méthode pour tous les problèmes
 
