@@ -21,8 +21,6 @@ Une feuille est plate. Pourtant, un dessin peut donner l'impression qu'un paysag
 
 Imagine que ta feuille est une **fenêtre** ouverte sur le monde. Ce qui est contre la vitre est grand et net ; ce qui est au loin est petit, flou et plus pâle. Dessiner l'espace, c'est reproduire ce que l'œil voit à travers cette fenêtre.
 
-## Les mots du sujet
-
 <div class="encadre">
 
 - **Plans** : premier plan (le plus proche), plan moyen, arrière-plan (le plus loin).
@@ -32,6 +30,8 @@ Imagine que ta feuille est une **fenêtre** ouverte sur le monde. Ce qui est con
 </div>
 
 ## 1. Les indices de profondeur
+
+Notre œil devine les distances grâce à des indices, et le dessinateur peut les reproduire un par un.
 
 <div class="etape o">
 
@@ -43,33 +43,35 @@ Imagine que ta feuille est une **fenêtre** ouverte sur le monde. Ce qui est con
 
 </div>
 
+Le dernier indice s'explique par l'air lui-même : entre l'œil et une montagne lointaine, il y a des kilomètres d'air chargé de poussières et d'humidité, qui voile les couleurs et les détails. Léonard de Vinci a beaucoup utilisé cette **perspective atmosphérique** : derrière *La Joconde*, le paysage se perd dans une brume bleutée.
+
 ## 2. Les plans
 
-On organise l'image en **plans** successifs. Le premier plan accroche le regard, l'arrière-plan donne la profondeur. Beaucoup de paysages peints guident l'œil d'un plan à l'autre, par un chemin ou une rivière.
+On organise l'image en **plans** successifs, comme les décors d'un théâtre. Le **premier plan** accroche le regard, le **plan moyen** porte souvent le sujet, l'**arrière-plan** donne la profondeur. Beaucoup de paysages peints guident l'œil d'un plan à l'autre par une ligne : un chemin, une rivière, une rangée d'arbres qui s'enfonce vers l'horizon.
 
-## 3. D'autres choix possibles
+## 3. D'autres façons de montrer l'espace
 
-Tous les artistes ne cherchent pas l'illusion. Les enluminures du Moyen Âge, les estampes japonaises ou les œuvres de Matisse jouent avec des espaces **aplatis**. Représenter l'espace, c'est aussi faire un choix.
-
-
-## 4. D'autres façons de montrer l'espace
-
-La perspective n'est pas la seule solution, et beaucoup d'artistes ont fait d'autres choix.
+Tous les artistes ne cherchent pas l'illusion, et beaucoup ont fait d'autres choix, tout aussi volontaires.
 
 - Dans les **estampes japonaises**, comme *La Grande Vague de Kanagawa* d'Hokusai (vers 1830), la profondeur vient surtout des **différences d'échelle** et des **superpositions** : le mont Fuji, minuscule, paraît très loin derrière la vague.
-- Au Moyen Âge, on représente souvent les personnages importants **plus grands**, quelle que soit leur place : la taille dit l'importance, pas la distance.
-- **Paul Cézanne**, à la fin du XIXe siècle, montre parfois un même objet vu de plusieurs côtés à la fois.
+- Au Moyen Âge, dans les enluminures, on représente souvent les personnages importants **plus grands**, quelle que soit leur place : la taille dit l'importance, pas la distance. Les fonds dorés suppriment l'espace pour évoquer un monde sacré.
+- **Paul Cézanne**, à la fin du XIXe siècle, montre parfois un même objet vu de plusieurs côtés à la fois, et **Matisse** aplatit l'espace en grandes surfaces de couleur.
 
 Représenter l'espace, c'est donc toujours faire un **choix**, selon ce qu'on veut montrer.
 
 ## Exemple guidé
 
-Dessiner une rue avec trois arbres identiques.
+**Énoncé.** Tu dois dessiner une rue bordée de trois arbres identiques, plantés à des distances différentes. Comment faire comprendre qu'ils ont la même taille mais ne sont pas à la même distance ?
 
-1. **Premier arbre** : grand, en bas de la feuille, très détaillé.
-2. **Deuxième** : plus petit, plus haut, moins détaillé.
-3. **Troisième** : petit, près de la ligne d'horizon, plus pâle.
-4. **Effet** : l'œil lit trois arbres de même taille, placés à des distances différentes.
+**Étape 1 : placer l'horizon.** On trace une ligne d'horizon assez haut sur la feuille : c'est là que la rue semble disparaître.
+
+**Étape 2 : le premier arbre.** Il est le plus proche : on le dessine grand, en bas de la feuille, avec beaucoup de détails (écorce, feuilles une à une) et des couleurs franches.
+
+**Étape 3 : le deuxième.** Plus petit, placé plus haut, avec moins de détails : on suggère le feuillage en masses plutôt qu'en feuilles.
+
+**Étape 4 : le troisième.** Petit, tout près de la ligne d'horizon, simplifié en une silhouette, avec un vert plus pâle et légèrement bleuté.
+
+**Conclusion.** L'œil comprend que les trois arbres sont identiques mais éloignés, grâce à quatre indices combinés : taille, position, détails et couleur. Plus on en combine, plus l'illusion est forte.
 
 ## Les pièges
 

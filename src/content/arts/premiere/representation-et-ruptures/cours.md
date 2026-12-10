@@ -21,8 +21,6 @@ Pendant des siècles, un bon peintre était celui qui imitait le mieux la réali
 
 La peinture classique tendait un **miroir** au monde. Les artistes modernes ont brisé ce miroir en morceaux : chaque morceau montre autre chose, une lumière, une émotion, une forme pure.
 
-## Les mots du sujet
-
 <div class="encadre">
 
 - **Mimesis** : imitation de la réalité.
@@ -35,9 +33,17 @@ La peinture classique tendait un **miroir** au monde. Les artistes modernes ont 
 
 ## 1. La photographie change la donne
 
-À partir du XIXe siècle, la photographie reproduit le réel mieux que la main. La peinture doit chercher autre chose que l'imitation exacte.
+Depuis la Renaissance, la peinture européenne repose sur l'idéal de la **mimesis** : la perspective, le modelé des volumes, les détails minutieux visent à donner l'illusion du réel. L'Académie des beaux-arts enseigne ces règles et juge les artistes au Salon.
 
-## 2. Quatre ruptures
+À partir de 1839, la **photographie** reproduit le réel plus vite et plus exactement que la main. La peinture est obligée de se poser une question nouvelle : si elle n'est plus la meilleure pour imiter, à quoi sert-elle ? Les ruptures de la fin du XIXe siècle sont autant de réponses.
+
+## 2. Rompre en dialoguant avec la tradition
+
+Les ruptures se font souvent **à partir** des œuvres du passé. En 1863, Édouard Manet peint *Olympia*. Il reprend la composition de la *Vénus d'Urbin* de Titien (1538) : une femme nue allongée, une servante au fond. Mais il remplace la déesse par une femme de son temps, qui regarde le spectateur en face, peinte avec des aplats et une lumière crue, sans modelé flatteur. Le tableau fait scandale au Salon de 1865.
+
+Manet ne rejette pas la tradition : il la connaît et la cite pour mieux la bousculer. Beaucoup d'artistes du XXe siècle feront de même, en reprenant des chefs-d'œuvre pour les transformer.
+
+## 3. Quatre ruptures
 
 <div class="etape o">
 
@@ -48,30 +54,27 @@ La peinture classique tendait un **miroir** au monde. Les artistes modernes ont 
 
 </div>
 
-## 3. Pourquoi rompre ?
+Chacune libère un élément de la peinture. L'impressionnisme libère la **touche** et la lumière ; le fauvisme libère la **couleur**, qui n'a plus à être vraie mais expressive ; le cubisme libère la **forme** et le point de vue ; l'abstraction libère la peinture du **sujet** lui-même. Entre ces étapes, **Cézanne** joue un rôle de passeur : il simplifie les objets en volumes géométriques et montre parfois une table sous plusieurs angles, ce qui inspirera directement les cubistes.
 
-Ces artistes veulent montrer que la peinture a ses propres moyens : la couleur, la forme, la ligne, la matière. Kandinsky compare la peinture à la musique : une couleur peut toucher comme un son, sans rien représenter.
+## 4. Pourquoi rompre ?
 
-## 4. Après les ruptures
+Ces artistes veulent montrer que la peinture a ses propres moyens : la couleur, la forme, la ligne, la matière. Kandinsky compare la peinture à la musique : une couleur peut toucher comme un son, sans rien représenter. Un tableau n'est plus une fenêtre sur le monde, c'est d'abord une surface couverte de couleurs, comme le disait le peintre Maurice Denis dès 1890.
 
-Les ruptures ne font pas disparaître la figuration : au XXe siècle, beaucoup d'artistes reviennent à la représentation, mais en sachant qu'elle est un choix parmi d'autres.
+## 5. Après les ruptures
 
-
-## 5. Rompre avec la tradition, en dialoguant avec elle
-
-Les ruptures se font souvent **à partir** des œuvres du passé.
-
-En 1863, Édouard Manet peint *Olympia*. Il reprend la composition de la *Vénus d'Urbin* de Titien (1538) : une femme nue allongée, une servante au fond. Mais il remplace la déesse par une femme de son temps, qui regarde le spectateur en face, peinte avec des aplats et une lumière crue. Le tableau fait scandale au Salon de 1865.
-
-Manet ne rejette pas la tradition : il la connaît et la cite pour mieux la bousculer. Beaucoup d'artistes du XXe siècle feront de même, en reprenant des chefs-d'œuvre pour les transformer.
+Les ruptures ne font pas disparaître la figuration : au XXe siècle, beaucoup d'artistes reviennent à la représentation, mais en sachant qu'elle est un choix parmi d'autres. Peindre un visage ressemblant devient une décision, plus une obligation.
 
 ## Exemple guidé
 
-Comparer une pomme peinte au XVIIe siècle et une pomme de Cézanne.
+**Énoncé.** Compare une nature morte hollandaise du XVIIe siècle représentant une pomme et une nature morte aux pommes de Cézanne (fin du XIXe siècle). En quoi Cézanne rompt-il avec la tradition ?
 
-1. **XVIIe siècle** : volume rendu par le modelé, reflet, illusion parfaite.
-2. **Cézanne** : formes simplifiées, contours appuyés, plusieurs points de vue sur la table.
-3. **Conclusion** : Cézanne cherche la structure des choses, pas leur apparence exacte. Il prépare le cubisme.
+**Étape 1 : la nature morte du XVIIe siècle.** La pomme est rendue avec un modelé subtil : dégradés d'ombre et de lumière, reflet brillant, peau tachetée. La perspective de la table est cohérente. Le spectateur pourrait croire la toucher : c'est l'**illusion**.
+
+**Étape 2 : la pomme de Cézanne.** Les formes sont simplifiées, presque des sphères. Les contours sont appuyés, la couleur posée par touches parallèles qui construisent le volume. La table semble basculer : on voit son plateau d'en haut et le pichet de côté, comme si le peintre avait tourné autour.
+
+**Étape 3 : le sens de la rupture.** Cézanne ne cherche plus l'apparence exacte, mais la **structure** des choses, leur solidité. Il accepte de déformer l'espace pour mieux montrer chaque objet.
+
+**Conclusion.** Avec le même sujet modeste, Cézanne transforme le rôle de la peinture : elle ne copie plus, elle construit. En multipliant les points de vue, il ouvre la voie au cubisme de Picasso et Braque.
 
 ## Les pièges
 

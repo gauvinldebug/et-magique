@@ -20,25 +20,25 @@ Les rails d'une voie ferrée sont parallèles. Pourtant, quand on les regarde, i
 
 ## L'idée : les rails
 
-Les **rails** qui se rejoignent à l'horizon sont toute la perspective linéaire : des lignes parallèles en réalité, qui convergent vers un point sur la ligne d'horizon. Ce point, c'est le **point de fuite**.
-
-## Les mots du sujet
+Les **rails** qui se rejoignent à l'horizon résument toute la perspective linéaire : des lignes parallèles en réalité, qui convergent vers un point sur la ligne d'horizon. Ce point, c'est le **point de fuite**.
 
 <div class="encadre">
 
 - **Ligne d'horizon** : ligne à hauteur des yeux de celui qui regarde.
 - **Point de fuite** : point de l'horizon où convergent les lignes qui s'éloignent.
-- **Lignes de fuite** : lignes qui partent vers le point de fuite.
+- **Lignes de fuite** (ou fuyantes) : lignes qui partent vers le point de fuite.
 
 </div>
 
 ## 1. Perspective à un point de fuite
 
-On regarde une rue ou un couloir de face. Toutes les lignes qui s'éloignent (bords des trottoirs, toits, fenêtres) partent vers **un seul point**, au centre de l'horizon. Les lignes verticales restent verticales, les horizontales de face restent horizontales.
+On regarde une rue ou un couloir **de face**. Toutes les lignes qui s'éloignent de nous (bords des trottoirs, lignes des toits, rangées de fenêtres) partent vers **un seul point**, au centre de l'horizon. Les lignes verticales restent verticales, et les lignes horizontales des façades vues de face restent horizontales.
+
+La place de la ligne d'horizon change le point de vue. Placée très bas sur la feuille, elle met le spectateur à ras du sol, en **contre-plongée** : les bâtiments paraissent immenses. Placée très haut, elle donne une vue d'en haut, en **plongée**.
 
 ## 2. Perspective à deux points de fuite
 
-On regarde un bâtiment **par un angle**. Les lignes d'une façade partent vers un point à gauche, celles de l'autre façade vers un point à droite, tous deux sur l'horizon.
+On regarde un bâtiment **par un angle**. On voit alors deux façades, qui s'éloignent chacune dans une direction : les lignes de l'une partent vers un point de fuite à gauche, celles de l'autre vers un point de fuite à droite, tous deux sur la même ligne d'horizon. Les verticales restent verticales. Cette perspective donne une image plus dynamique, souvent utilisée pour dessiner des bâtiments ou des objets.
 
 ## 3. Une invention de la Renaissance
 
@@ -50,32 +50,27 @@ On regarde un bâtiment **par un angle**. Les lignes d'une façade partent vers 
 
 </div>
 
+Cette méthode change la peinture européenne pour quatre siècles. Elle donne une illusion de profondeur très convaincante, mais elle impose aussi un **point de vue unique** : celui d'un spectateur immobile, à une place précise. Dans *La Cène* de Léonard de Vinci, toutes les lignes du plafond et des murs convergent vers la tête du Christ : la perspective sert aussi à diriger le regard vers le personnage principal.
+
 ## 4. Remettre la perspective en question
 
-Au début du XXe siècle, les **cubistes**, comme Picasso et Braque, abandonnent le point de vue unique : ils montrent un objet sous plusieurs angles à la fois. D'autres artistes, comme **M. C. Escher**, jouent avec la perspective pour créer des espaces impossibles.
-
-
-## 5. Construire pas à pas
-
-Pour dessiner une rue en perspective à un point de fuite :
-
-1. Trace la **ligne d'horizon**, à la hauteur de tes yeux.
-2. Place un **point de fuite** sur cette ligne.
-3. Dessine les éléments vus de face (façades, fenêtres) avec des lignes **horizontales et verticales**.
-4. Relie leurs coins au point de fuite : ce sont les **fuyantes**.
-5. Les éléments qui s'éloignent (trottoirs, toits) suivent les fuyantes et **rapetissent**.
-6. Efface les traits de construction.
-
-Si tu places l'horizon très bas, la scène est vue en **contre-plongée** ; très haut, en **plongée**.
+Au début du XXe siècle, les **cubistes**, comme Picasso et Braque, abandonnent le point de vue unique : ils montrent un objet sous plusieurs angles à la fois, comme si l'on tournait autour. D'autres artistes, comme **M. C. Escher**, utilisent la perspective avec une telle rigueur qu'ils créent des espaces impossibles : des escaliers qui montent sans fin, des cascades qui remontent. La perspective apparaît alors pour ce qu'elle est : une convention, pas la seule vérité.
 
 ## Exemple guidé
 
-Dessiner un couloir en perspective à un point.
+**Énoncé.** Dessine un couloir vu de face en perspective à un point de fuite, avec une porte sur le mur de droite.
 
-1. **Tracer l'horizon** à hauteur des yeux.
-2. **Placer le point de fuite** au centre.
-3. **Dessiner le fond** du couloir, un petit rectangle autour du point.
-4. **Relier les coins** du rectangle aux coins de la feuille : murs, sol et plafond apparaissent.
+**Étape 1 : l'horizon.** On trace une ligne horizontale à mi-hauteur de la feuille : c'est la hauteur des yeux.
+
+**Étape 2 : le point de fuite.** On le place au centre de cette ligne, puisqu'on regarde le couloir de face.
+
+**Étape 3 : le fond du couloir.** On dessine un petit rectangle autour du point de fuite : c'est le mur du fond, vu de face, donc avec des lignes horizontales et verticales.
+
+**Étape 4 : les murs, le sol, le plafond.** On relie les quatre coins du rectangle aux quatre coins de la feuille. Ces quatre fuyantes passent toutes par le point de fuite si on les prolonge.
+
+**Étape 5 : la porte.** Ses côtés verticaux restent verticaux ; ses bords haut et bas suivent des fuyantes vers le point de fuite. Le côté le plus proche de nous est donc plus haut que le côté le plus éloigné.
+
+**Conclusion.** On efface les traits de construction : le couloir semble s'enfoncer dans la feuille. Toute la profondeur vient d'une seule règle, les lignes qui s'éloignent convergent vers le point de fuite.
 
 ## Les pièges
 
