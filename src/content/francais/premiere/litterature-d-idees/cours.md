@@ -50,11 +50,15 @@ L'intérêt de l'argumentation indirecte : elle **plaît** et elle **protège**.
 
 ## Les armes du texte
 
-- **L'ironie** : dire le contraire de ce qu'on pense, pour que le lecteur le découvre lui-même.
-- **Le regard étranger** : un personnage naïf ou venu d'ailleurs rend étrange ce qui nous semble normal.
-- **L'exemple frappant**, l'anecdote.
-- **L'interpellation** du lecteur, la question rhétorique.
-- **La maxime** : formule brève et générale, facile à retenir.
+**L'ironie** consiste à dire le contraire de ce qu'on pense, de façon que le lecteur découvre lui-même le vrai sens. Dans *De l'esprit des lois* (1748), Montesquieu fait semblant de justifier l'esclavage avec des arguments si absurdes (« Ceux dont il s'agit sont noirs depuis les pieds jusqu'à la tête ») que le lecteur ne peut que les rejeter. L'ironie est efficace parce qu'elle oblige le lecteur à réfléchir : il devient complice de l'auteur.
+
+**Le regard étranger** : un personnage naïf ou venu d'ailleurs décrit nos coutumes sans les comprendre, et les rend soudain étranges. Dans les *Lettres persanes*, les Parisiens qui s'étonnent devant Rica demandent : « Comment peut-on être Persan ? » La question se retourne contre eux : on pourrait tout aussi bien demander comment on peut être Parisien. Candide joue le même rôle : sa naïveté révèle l'absurdité du monde.
+
+**L'exemple frappant** et l'anecdote rendent une idée concrète et marquent la mémoire. Voltaire fonde son *Traité sur la tolérance* sur une affaire réelle, celle de Jean Calas, protestant injustement condamné et exécuté à Toulouse en 1762.
+
+**L'interpellation** du lecteur et la **question rhétorique** l'impliquent directement : il ne peut plus rester spectateur.
+
+**La maxime** est une formule brève et générale, facile à retenir, qui frappe comme un proverbe. « La raison du plus fort est toujours la meilleure » ouvre « Le Loup et l'Agneau » de La Fontaine : la fable va montrer, avec amertume, que c'est vrai dans les faits, même si c'est injuste.
 
 ## Document : La Boétie
 
@@ -67,9 +71,12 @@ L'intérêt de l'argumentation indirecte : elle **plaît** et elle **protège**.
 
 Question : pourquoi Voltaire choisit-il un conte, *Candide*, pour critiquer l'optimisme ?
 
-1. Le récit fait vivre au héros des catastrophes (guerre, tremblement de terre, esclavage).
-2. Chaque malheur contredit la formule de Pangloss, « tout est au mieux ».
-3. Le lecteur tire lui-même la leçon, par l'ironie, sans traité abstrait.
+1. **La thèse visée** : certains philosophes de son temps affirment que nous vivons dans « le meilleur des mondes possibles », que tout mal a sa raison d'être. Le précepteur Pangloss répète sans cesse que « tout est au mieux ».
+2. **Le récit comme démonstration** : Voltaire fait vivre à son héros une suite de catastrophes : la guerre, le tremblement de terre de Lisbonne, l'esclavage. Chaque malheur contredit la formule de Pangloss, sans que Voltaire ait besoin de la réfuter lui-même.
+3. **L'ironie** : Pangloss continue à justifier l'injustifiable, ce qui le rend ridicule. Le lecteur rit, puis comprend.
+4. **L'avantage du conte** : il **plaît** (aventures, rebondissements, humour) et il **protège** (Voltaire publie anonymement et peut nier l'intention). Surtout, il fait trouver la leçon au lecteur au lieu de la lui imposer.
+
+Conclusion à rédiger : <mark>la fiction transforme une thèse abstraite en expérience vécue</mark>, et le lecteur, qui a suivi Candide, finit par partager son doute.
 
 ## Les pièges
 

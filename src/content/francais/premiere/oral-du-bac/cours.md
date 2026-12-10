@@ -65,15 +65,21 @@ Présente l'œuvre choisie en deux ou trois minutes : pourquoi tu l'as choisie, 
 
 **Ce que montre ce document** : voici comment on pourrait introduire l'explication. Rimbaud a seize ans, il fugue. L'imparfait « je m'en allais » installe une errance qui dure. Les « poches crevées » disent la pauvreté, mais « idéal » transforme ce manteau usé en objet poétique, presque immatériel. Projet de lecture possible : comment Rimbaud fait-il de sa fugue misérable une aventure poétique ? Premier mouvement : la marche libre ; deuxième : le poète et la nature ; troisième : la création, avec l'image finale des lacets tirés comme des lyres.
 
-## Exemple guidé
+## Exemple guidé : expliquer un premier mouvement
 
-Pour préparer chaque texte du descriptif, fais une fiche :
+Voici comment on pourrait expliquer le premier quatrain de « Ma Bohème », en suivant l'ordre du texte et en reliant chaque remarque au projet de lecture (comment Rimbaud fait-il de sa fugue misérable une aventure poétique ?).
 
-1. Situation de l'extrait et projet de lecture.
-2. Mouvements avec les lignes.
-3. Trois à cinq citations analysées par mouvement.
-4. Une question de grammaire possible, déjà traitée.
-5. Une ouverture.
+> « Je m'en allais, les poings dans mes poches crevées ; / Mon paletot aussi devenait idéal ; / J'allais sous le ciel, Muse ! et j'étais ton féal ; / Oh ! là ! là ! que d'amours splendides j'ai rêvées ! »
+
+1. **Vers 1** : l'imparfait « je m'en allais » installe une marche qui dure, sans but précis. Les « poings dans [les] poches » donnent une attitude désinvolte, presque provocante ; les poches « crevées » rappellent la pauvreté du jeune fugueur.
+2. **Vers 2** : le mot « idéal » est à double sens. Le manteau est si usé qu'il n'existe presque plus, il devient une idée ; mais il devient aussi idéal au sens poétique. La misère se transforme en rêve.
+3. **Vers 3** : l'**apostrophe** « Muse ! » et le mot « féal », qui désigne au Moyen Âge le vassal fidèle à son seigneur, font du poète un chevalier au service de la poésie. Le registre est noble.
+4. **Vers 4** : l'interjection familière « Oh ! là ! là ! » casse brutalement ce registre noble. Rimbaud se moque gentiment de lui-même et de ses grands rêves d'amour.
+5. **Bilan du mouvement** : <mark>dès le premier quatrain, la pauvreté est transfigurée par l'imagination, avec un humour qui évite la grandiloquence</mark>. On peut alors passer au deuxième mouvement.
+
+Repère la méthode : à chaque étape, une **citation**, un **procédé nommé**, un **effet** expliqué, et un lien avec le projet de lecture.
+
+**Préparer l'année.** Pour chaque texte du descriptif, prépare une fiche : situation de l'extrait et projet de lecture ; mouvements avec les numéros de lignes ; trois à cinq citations analysées par mouvement ; une question de grammaire possible, déjà traitée ; une ouverture. Le jour de l'oral, tu n'auras que trente minutes : ce travail fait en amont te permet de les consacrer à la réflexion plutôt qu'à la découverte du texte.
 
 ## Les pièges
 
