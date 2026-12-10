@@ -70,6 +70,15 @@ Sujet : *Sollte man in der Stadt auf das Auto verzichten?*
 
 *Heutzutage gibt es in vielen Städten zu viel Verkehr. Deshalb fragen sich immer mehr Menschen, ob man auf das Auto verzichten sollte. Einerseits ist die Luft in den Städten oft schlecht, weil zu viele Autos fahren. Außerdem gibt es mit Bussen, Straßenbahnen und Fahrrädern gute Alternativen. Andererseits brauchen viele Menschen ihr Auto, um zur Arbeit zu kommen. Meiner Meinung nach sollten die Städte den öffentlichen Verkehr stärker fördern.*
 
+**Pourquoi ce début fonctionne.**
+
+- **L'introduction** part d'un constat (*Heutzutage gibt es … zu viel Verkehr*), puis reformule le sujet sous forme de question indirecte (*ob man auf das Auto verzichten sollte*), avec le verbe à la fin.
+- **Les arguments** sont annoncés par des connecteurs : *Einerseits*, *Außerdem*, *Andererseits*. Après chacun, le verbe conjugué vient en deuxième position.
+- **Les explications** utilisent des subordonnées : *weil zu viele Autos fahren*, verbe à la fin ; *um zur Arbeit zu kommen*, infinitive de but.
+- **L'avis personnel** est clairement signalé : *Meiner Meinung nach sollten…*, avec un subjonctif II de politesse (*sollten*), plus nuancé que *müssen*.
+
+Pour compléter, il resterait un exemple concret (une ville qui a limité les voitures) et une conclusion qui répond nettement à la question.
+
 ## Les pièges
 
 - *Meiner Meinung nach das ist wichtig* est faux : **Meiner Meinung nach ist das wichtig**.

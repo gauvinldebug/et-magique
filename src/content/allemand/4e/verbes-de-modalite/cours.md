@@ -77,6 +77,17 @@ La particularité : au **singulier**, la voyelle change souvent, et *ich* et *er
 
 Le règlement d'une auberge de jeunesse : *Hier darf man nicht rauchen. Man muss vor 22 Uhr zurück sein. Man kann in der Küche kochen, aber man soll danach alles sauber machen. Möchten Sie ein Zimmer reservieren? Sie müssen nicht im Voraus bezahlen.*
 
+**Ce qu'il faut remarquer.**
+
+- *darf man nicht rauchen* : *dürfen* à la forme négative exprime l'**interdiction**.
+- *Man muss … zurück sein* : *müssen*, l'**obligation**.
+- *Man kann … kochen* : *können*, la **possibilité**.
+- *man soll … sauber machen* : *sollen*, une consigne venant de quelqu'un d'autre (le règlement).
+- *Möchten Sie … reservieren?* : *möchten*, le **souhait** poli.
+- *Sie müssen nicht … bezahlen* : attention, *nicht müssen* signifie « ne pas être obligé », pas « ne pas devoir ». Pour interdire, on dit *nicht dürfen*.
+
+Dans chaque phrase, le verbe de modalité est conjugué en deuxième position, et l'infinitif part **à la fin**.
+
 ## Les pièges
 
 - *Er kannt* est faux : **er kann** (comme *ich*).

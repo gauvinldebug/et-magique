@@ -82,6 +82,16 @@ L'allemand utilise souvent le **présent** pour parler du futur, avec un mot de 
 
 *Ich heiße Max und bin dreizehn Jahre alt. Ich wohne in Hamburg. Mein Bruder Paul liest gern Comics und spricht gut Englisch. Wir spielen oft zusammen Fußball. Am Wochenende fährt meine Familie ans Meer. Und du? Was machst du gern?*
 
+**Ce qu'il faut remarquer.**
+
+- *Ich heiße, ich wohne* : verbes réguliers, terminaison *-e* à *ich*.
+- *bin* : le verbe *sein*, irrégulier, à connaître par cœur.
+- *liest, spricht, fährt* : verbes forts qui changent de voyelle aux 2e et 3e personnes du singulier : *lesen → er liest*, *sprechen → er spricht*, *fahren → er fährt*.
+- *Wir spielen* : terminaison *-en* à *wir*, identique à l'infinitif.
+- *Was machst du gern?* : terminaison *-st* à *du*, et *gern* pour dire qu'on aime faire quelque chose.
+
+Remarque aussi l'ordre des mots : dans *Am Wochenende fährt meine Familie ans Meer*, le complément de temps est en tête, donc le verbe reste en deuxième position et le sujet passe après lui.
+
 ## Les pièges
 
 - *Du sprechst* est faux : **du sprichst** (e → i).

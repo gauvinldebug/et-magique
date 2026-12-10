@@ -72,6 +72,17 @@ Le comparatif et le superlatif placés devant un nom se déclinent comme tout ad
 
 *Hamburg ist die zweitgrößte Stadt Deutschlands. Sie ist kleiner als Berlin, aber größer als München. Das Wetter ist nicht so warm wie in Süddeutschland, aber im Sommer wird es immer heißer. Am liebsten gehe ich an den Hafen: Für mich ist er der schönste Ort der Stadt.*
 
+**Ce qu'il faut remarquer.**
+
+- *die zweitgrößte Stadt* : superlatif épithète, avec l'inflexion (*groß → größt-*) et la terminaison de l'adjectif ; *zweit-* signifie « deuxième plus grande ».
+- *kleiner als Berlin, größer als München* : comparatif de supériorité avec *als* ; *groß* prend un *Umlaut*.
+- *nicht so warm wie* : comparaison d'égalité niée, avec *so … wie*.
+- *immer heißer* : *immer* + comparatif exprime une progression (de plus en plus chaud).
+- *am liebsten* : superlatif irrégulier de *gern* (*gern, lieber, am liebsten*).
+- *der schönste Ort* : superlatif épithète, qui s'accorde avec *der Ort*.
+
+Retiens l'opposition clé : **als** après un comparatif (plus… que), **wie** pour l'égalité (aussi… que).
+
 ## Les pièges
 
 - *Mehr groß* est faux : **größer**.

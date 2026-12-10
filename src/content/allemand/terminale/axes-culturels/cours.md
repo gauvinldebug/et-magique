@@ -55,6 +55,20 @@ Une **problématique** relie le document à l'axe : *Inwiefern kann Kunst Macht 
 
 </div>
 
+## Exemple guidé
+
+**Le document.** On te présente une photographie du Mémorial aux Juifs assassinés d'Europe, à Berlin : un champ de plus de 2 700 blocs de béton gris, inauguré en 2005 près de la porte de Brandebourg. Consigne : *Stelle das Dokument vor und erkläre, was es zeigt.*
+
+**Étape 1 : identifier.** *Das Foto zeigt das Denkmal für die ermordeten Juden Europas in Berlin. Es wurde 2005 eröffnet und liegt im Zentrum der Stadt, in der Nähe des Brandenburger Tors.*
+
+**Étape 2 : décrire ce qui compte.** *Man sieht viele graue Betonblöcke in verschiedenen Höhen. Zwischen den Blöcken gibt es schmale Wege. Es gibt keine Namen und keine Bilder.*
+
+**Étape 3 : rattacher à l'axe.** *Dieses Dokument passt zur Achse „Territorium und Gedächtnis“, denn ein Ort im Herzen der Hauptstadt erinnert an die Verbrechen des Nationalsozialismus.*
+
+**Étape 4 : poser une problématique et répondre.** *Wie kann ein Ort an die Vergangenheit erinnern?* *Wenn man durch die Blöcke geht, fühlt man sich allein und verloren: Der Besucher soll die Angst und die Einsamkeit der Opfer spüren. Deutschland hat beschlossen, dieses Denkmal mitten in Berlin zu bauen: Das Land stellt sich seiner Geschichte.*
+
+**Pourquoi ça marche** : on part du concret, on monte vers l'axe et la problématique, et on finit par une idée précise sur le rapport de l'Allemagne à sa mémoire. Le même schéma s'applique à un texte, une affiche ou une vidéo.
+
 ## Vocabulaire utile
 
 *die Identität, die Herkunft* (l'origine), *die Erinnerung* (le souvenir), *das Denkmal* (le monument), *die Teilung* (la division), *die Wiedervereinigung* (la réunification), *die Vergangenheitsbewältigung* (le travail sur le passé), *die Gleichberechtigung* (l'égalité des droits), *die Umwelt* (l'environnement), *kritisieren, anprangern* (dénoncer).

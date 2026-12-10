@@ -75,6 +75,17 @@ Pour **préciser** ou **insister**, on ajoute *a* + personne devant : *A mí me 
 
 *Me encanta el verano. Me gusta mucho nadar en el mar y me gustan los helados de fresa. A mi hermano no le gusta la playa: prefiere la montaña. A mis padres les gusta viajar. ¿Y a ti? ¿Qué te gusta hacer en vacaciones?*
 
+**Ce qu'il faut remarquer.**
+
+- *Me encanta el verano* : *encantar* se construit comme *gustar*, au singulier car *el verano* est singulier.
+- *Me gusta mucho nadar* : avec un infinitif, *gusta* reste au singulier.
+- *me gustan los helados* : *gustan* au pluriel, car ce qui plaît (*los helados*) est pluriel. Ce n'est pas *yo* qui commande l'accord, c'est la chose aimée.
+- *A mi hermano no le gusta* : on précise la personne avec *a* + nom, et on garde le pronom *le*.
+- *A mis padres les gusta* : *les* pour « à eux ».
+- *¿Qué te gusta hacer?* : *te* pour « à toi ».
+
+Le plus simple est de penser à la tournure française « ça me plaît » : le sujet est la chose qui plaît, et la personne est un complément.
+
 ## Les pièges
 
 - *Yo gusto el chocolate* est faux : **Me gusta el chocolate**.

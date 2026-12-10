@@ -71,6 +71,16 @@ Le passif traduit souvent le « on » français : *On a volé ma voiture* → *M
 
 *In der Nacht zu Samstag wurde in einem Museum in Dresden ein wertvolles Gemälde gestohlen. Die Alarmanlage wurde vorher ausgeschaltet. Bisher ist niemand verhaftet worden. Das Museum wird bis Montag geschlossen. Zeugen werden gebeten, sich bei der Polizei zu melden.*
 
+**Ce qu'il faut remarquer.**
+
+- *wurde … gestohlen* : passif au prétérit, *werden* au prétérit + participe passé. On ne sait pas qui a volé : le passif permet de ne pas nommer l'auteur.
+- *wurde … ausgeschaltet* : même construction ; le verbe séparable garde sa particule dans le participe (*aus-ge-schaltet*).
+- *ist … verhaftet worden* : passif au parfait, avec *sein* et la forme *worden* (et non *geworden*).
+- *wird … geschlossen* : passif au présent, pour un état décidé.
+- *Zeugen werden gebeten* : passif au présent, typique des appels officiels.
+
+La presse utilise beaucoup le passif, parce que ce qui compte est l'**événement** et non son auteur, souvent inconnu. C'est pourquoi on le retrouve dans presque tous les faits divers.
+
 ## Les pièges
 
 - *Ist repariert geworden* est faux au passif : **ist repariert worden**.
