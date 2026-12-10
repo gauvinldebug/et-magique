@@ -19,9 +19,7 @@ Pendant des siècles, une musique n'existait qu'au moment où on la jouait. Aujo
 
 ## L'idée : la mémoire du son
 
-Chaque invention a donné au son une **mémoire** nouvelle : on peut le fixer, le transformer, le copier, le diffuser. Et chaque fois, les musiciens ont inventé de nouvelles façons de créer avec.
-
-## Les mots du sujet
+Chaque invention a donné au son une **mémoire** nouvelle : on peut le fixer, le transformer, le copier, le diffuser. Et chaque fois, les musiciens ont inventé de nouvelles façons de créer avec. La technologie n'est pas un simple outil de diffusion : elle change ce qu'on compose.
 
 <div class="encadre">
 
@@ -34,45 +32,48 @@ Chaque invention a donné au son une **mémoire** nouvelle : on peut le fixer, l
 
 ## 1. Fixer le son
 
-Thomas Edison invente le phonographe en 1877. Le disque, puis la bande magnétique, permettent de réécouter et de diffuser. Avec la bande, on peut couper, coller, superposer plusieurs pistes : le **studio** devient un instrument.
+En 1877, Thomas Edison invente le **phonographe**, qui grave les vibrations du son sur un cylindre et peut les restituer. Pour la première fois, on peut réécouter une interprétation, la transporter, la vendre. Le disque, puis la radio dans les années 1920, font connaître un musicien bien au-delà de sa ville.
+
+Le **magnétophone à bande**, qui se répand après la Seconde Guerre mondiale, change la création elle-même : on peut couper la bande, la coller, la passer à l'envers, superposer plusieurs pistes enregistrées séparément. Le **studio** devient un instrument. Dans les années 1960, les Beatles enregistrent des morceaux impossibles à jouer tels quels sur scène, construits piste après piste.
 
 ## 2. Amplifier et électrifier
 
-La guitare électrique et l'amplificateur changent le son du blues et donnent naissance au rock dans les années 1950. La saturation, d'abord un défaut, devient un effet recherché.
+Dans les années 1930 à 1950, la **guitare électrique** et l'amplificateur permettent à la guitare de rivaliser en volume avec une batterie et des cuivres. Le blues de Chicago s'électrifie, et le rock naît dans les années 1950. La **saturation**, ce son « sale » obtenu en poussant l'amplificateur au-delà de ses limites, est d'abord un défaut ; elle devient un effet recherché, signature du rock puis du métal.
 
 ## 3. Fabriquer et prélever
 
 <div class="etape o">
 
-En France, Pierre Schaeffer invente la **musique concrète** en 1948 à partir de sons enregistrés (trains, objets). Le **synthétiseur** se répand dans les années 1970. L'**échantillonneur** permet ensuite au hip-hop et à l'électro de construire des morceaux à partir de boucles et de samples.
+En France, Pierre Schaeffer invente la **musique concrète** en 1948 à partir de sons enregistrés (trains, objets) puis transformés. Le **synthétiseur** se répand dans les années 1970. L'**échantillonneur** permet ensuite au hip-hop et à l'électro de construire des morceaux à partir de boucles et de samples.
 
 </div>
 
+Ces trois inventions changent la notion même de son musical. Avec la musique concrète, n'importe quel bruit peut devenir musique. Avec le synthétiseur, on ne se contente plus d'imiter les instruments : on fabrique des timbres qui n'existaient pas. Dans les années 1980, la norme **MIDI** permet de relier synthétiseurs et ordinateurs : un clavier peut piloter n'importe quel son.
+
+L'échantillonnage pose aussi une question nouvelle : celle des **droits**. Un extrait de disque appartient à ses auteurs et à son producteur. Utiliser un sample dans un morceau diffusé suppose en principe d'obtenir une autorisation et souvent de partager les revenus.
+
 ## 4. Composer et diffuser aujourd'hui
 
-Avec la **MAO**, un ordinateur remplace un studio entier : pistes, instruments virtuels, effets. Le **streaming** change l'écoute (des millions de titres disponibles) et la création (introductions courtes, morceaux pensés pour les playlists).
+Avec la **MAO**, un ordinateur portable remplace un studio entier : enregistrement de dizaines de pistes, instruments virtuels, effets, mixage. Le coût de la création s'effondre, et des artistes connus ont commencé dans leur chambre.
 
-
-## 5. Quelques repères
-
-- **1877** : Thomas Edison invente le phonographe, qui enregistre et restitue le son.
-- **Années 1930-1950** : apparition de la guitare électrique et du magnétophone à bande.
-- **1948** : Pierre Schaeffer invente la **musique concrète**, faite de sons enregistrés et transformés.
-- **Années 1980** : l'interface MIDI relie synthétiseurs et ordinateurs ; le CD diffuse le son numérique.
-- **Années 2000-2010** : MP3, puis **streaming**, qui devient le principal mode d'écoute.
-
-Chaque invention change à la fois la façon de **créer**, de **diffuser** et d'**écouter** la musique.
+La diffusion a suivi le même chemin : le CD dans les années 1980, le fichier MP3 vers 2000, puis le **streaming**, devenu le principal mode d'écoute dans les années 2010. Le streaming change à son tour la création : comme une écoute n'est rémunérée qu'au-delà de quelques secondes, les introductions raccourcissent et le refrain arrive plus tôt ; les morceaux sont pensés pour entrer dans des playlists.
 
 ## Exemple guidé
 
-Un morceau de rap utilise une boucle de quatre secondes tirée d'un vieux disque de soul. Quelles technologies ?
+**Énoncé.** Un morceau de rap utilise une boucle de quatre secondes tirée d'un disque de soul des années 1970, sur laquelle un rappeur pose sa voix. Quelles technologies rendent ce morceau possible, et quelle question soulève-t-il ?
 
-1. **Enregistrement** : la soul a été fixée sur disque.
-2. **Échantillonnage** : la boucle est prélevée et répétée.
-3. **MAO** : la boucle est calée sur un rythme de batterie programmé.
+**Étape 1 : l'enregistrement.** La soul a été fixée sur disque il y a cinquante ans. Sans enregistrement, cette interprétation précise aurait disparu.
+
+**Étape 2 : l'échantillonnage.** Le producteur prélève quatre secondes du disque avec un échantillonneur et les répète en boucle : un fragment devient la base harmonique et rythmique d'un nouveau morceau.
+
+**Étape 3 : la MAO.** La boucle est calée sur une batterie programmée, la voix est enregistrée sur une autre piste, et l'ensemble est mixé sur ordinateur.
+
+**Étape 4 : la question soulevée.** Le morceau est une création nouvelle, mais il repose sur le travail d'autres musiciens : il faut obtenir leur autorisation. Le sample pose ainsi la question de la frontière entre emprunt, hommage et copie.
+
+**Conclusion.** Trois technologies successives, enregistrement, échantillonnage et MAO, rendent possible une musique faite de musique, typique du hip-hop.
 
 ## Les pièges
 
 - Croire qu'un sample est libre de droits.
 - Présenter la technologie sans son effet sur la création.
-- Oublier que la musique concrète précède le synthétiseur.
+- Oublier que la musique concrète (1948) précède la diffusion des synthétiseurs.

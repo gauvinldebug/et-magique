@@ -19,9 +19,7 @@ Pourquoi a-t-on l'impression qu'une chanson est « finie » sur son dernier acco
 
 ## L'idée : la maison et le voyage
 
-Dans une **tonalité**, un accord est la **maison** : la tonique. Les autres accords sont des étapes du voyage. Certains éloignent, d'autres ramènent. La musique tonale joue avec ce désir de rentrer.
-
-## Les mots du sujet
+Dans une **tonalité**, un accord est la **maison** : la tonique. Les autres accords sont des étapes du voyage. Certains éloignent, d'autres ramènent. La musique tonale, celle de Bach comme celle de la pop, joue avec ce désir de rentrer : elle crée une attente, puis la satisfait, ou la déçoit exprès.
 
 <div class="encadre">
 
@@ -34,49 +32,58 @@ Dans une **tonalité**, un accord est la **maison** : la tonique. Les autres acc
 
 ## 1. Les accords parfaits
 
-On empile une note, sa tierce et sa quinte. Do-mi-sol est un accord parfait **majeur** (tierce majeure en bas) ; la-do-mi est un accord parfait **mineur** (tierce mineure en bas).
+Un accord parfait superpose trois notes séparées par des **tierces** : on prend une note (la fondamentale), on saute une note de la gamme, on prend la suivante, et ainsi de suite. Sur do, on obtient do-mi-sol.
+
+Deux sortes de tierces existent, et c'est leur ordre qui fait la couleur de l'accord :
+
+- **accord majeur** : une tierce majeure (2 tons) puis une tierce mineure (1 ton et demi). Exemple : do-mi-sol, qui sonne lumineux, stable ;
+- **accord mineur** : une tierce mineure puis une tierce majeure. Exemple : la-do-mi, qui sonne plus sombre ou mélancolique.
+
+Dans les deux cas, la **quinte** entre la première et la dernière note est la même (3 tons et demi) : seule la tierce du bas change, et c'est elle qui décide de la couleur.
 
 ## 2. Les fonctions des degrés
 
-En do majeur : I = do-mi-sol, IV = fa-la-do, V = sol-si-ré. Le **V** contient la **sensible** (si), une note à un demi-ton sous la tonique, qui « tire » vers do. C'est elle qui crée la tension.
+On peut construire un accord parfait sur chaque note de la gamme. En do majeur, les accords sur les degrés I, IV et V sont majeurs (do, fa, sol) ; ceux sur II, III et VI sont mineurs (ré, mi, la).
+
+Tous n'ont pas le même rôle :
+
+- **I** (do-mi-sol), la **tonique**, est l'accord de repos, la maison ;
+- **V** (sol-si-ré), la **dominante**, est l'accord de tension. Il contient la **sensible** (si), une note placée un demi-ton sous la tonique, qui « tire » vers do comme un aimant. Quand on entend V, l'oreille attend I ;
+- **IV** (fa-la-do), la **sous-dominante**, prépare souvent la dominante : il éloigne de la maison sans créer autant de tension.
+
+Beaucoup de chansons tiennent sur ces trois accords, enchaînés en boucle : I, IV, V, I.
 
 ## 3. Les cadences
 
+Une phrase musicale se termine comme une phrase écrite : par un point, une virgule ou un point de suspension. Ce sont les **cadences**.
+
 <div class="etape o">
 
-- **Cadence parfaite** (V → I) : effet de point final.
+- **Cadence parfaite** (V → I) : la tension se résout sur la maison, effet de point final.
 - **Demi-cadence** (on s'arrête sur V) : effet de virgule, la phrase attend une suite.
-- **Cadence plagale** (IV → I) : conclusion plus douce, souvent appelée cadence « amen ».
-- **Cadence rompue** (V → VI) : on attend I, on obtient autre chose, effet de surprise.
+- **Cadence plagale** (IV → I) : conclusion plus douce, souvent appelée cadence « amen » car elle termine de nombreux chants religieux.
+- **Cadence rompue** (V → VI) : on attend I, on obtient autre chose, effet de surprise qui relance la musique.
 
 </div>
 
 ## 4. La modulation
 
-Un morceau peut changer de maison en cours de route : c'est la **modulation**. Beaucoup de chansons montent d'un ton pour le dernier refrain, ce qui donne une impression d'élan.
-
-
-## 5. Majeur et mineur dans un accord
-
-Un accord parfait superpose trois notes séparées par des tierces.
-
-- **Accord majeur** : une tierce majeure (2 tons) puis une tierce mineure (1 ton et demi). Exemple : do – mi – sol.
-- **Accord mineur** : une tierce mineure puis une tierce majeure. Exemple : la – do – mi.
-
-La quinte entre la première et la dernière note reste la même (3 tons et demi) : seule la **tierce** change, et c'est elle qui donne la couleur majeure ou mineure.
-
-En do majeur, les accords construits sur les degrés I, IV et V sont majeurs (do, fa, sol) ; ceux sur II, III et VI sont mineurs (ré, mi, la).
+Un morceau peut changer de maison en cours de route : c'est la **modulation**. Le nouveau centre devient la tonique, avec sa propre dominante. Dans une sonate classique, la modulation vers la tonalité de la dominante crée un éloignement, et le retour à la tonalité de départ en fin de morceau donne le sentiment de la conclusion. Dans la pop, beaucoup de chansons montent d'un ton pour le dernier refrain : tout recommence un cran plus haut, ce qui donne une impression d'élan.
 
 ## Exemple guidé
 
-Une phrase en do majeur se termine sur sol-si-ré. Quelle cadence, quel effet ?
+**Énoncé.** Une mélodie en do majeur est découpée en deux phrases. La première se termine sur l'accord sol-si-ré. La seconde se termine par l'enchaînement sol-si-ré puis do-mi-sol. Identifie les deux cadences et explique l'effet.
 
-1. **Identifier l'accord** : sol-si-ré = V.
-2. **Situation** : la phrase s'arrête sur la dominante.
-3. **Conclusion** : demi-cadence, effet suspensif.
+**Étape 1 : nommer les accords.** En do majeur, sol-si-ré est construit sur le cinquième degré : c'est V, la dominante. Do-mi-sol est I, la tonique.
+
+**Étape 2 : la première phrase.** Elle s'arrête sur V : c'est une **demi-cadence**. La sensible (si) n'a pas été résolue, l'oreille reste en attente, comme après une question.
+
+**Étape 3 : la seconde phrase.** Elle enchaîne V puis I : c'est une **cadence parfaite**. Le si monte au do, la tension se résout, on entend un point final.
+
+**Conclusion.** Les deux phrases se répondent comme une question et sa réponse : la demi-cadence ouvre, la cadence parfaite ferme. Ce schéma, très fréquent à l'époque classique, explique pourquoi une chanson arrêtée sur la dominante paraît inachevée.
 
 ## Les pièges
 
-- Croire que V est l'accord de repos.
+- Croire que V est l'accord de repos : c'est l'accord de tension.
 - Oublier la sensible dans l'explication de la tension.
-- Confondre cadence rompue et demi-cadence.
+- Confondre cadence rompue (V → VI) et demi-cadence (arrêt sur V).

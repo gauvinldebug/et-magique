@@ -20,26 +20,34 @@ Une chanson de trois minutes ou une symphonie de quarante : comment l'auditeur s
 
 ## L'idée : le plan de la maison
 
-Un morceau est construit comme une **maison** : il a des pièces, et on passe de l'une à l'autre selon un plan. On note chaque partie par une lettre : A, B, C. Quand une partie revient, on remet la même lettre.
-
-## Les mots du sujet
+Un morceau est construit comme une **maison** : il a des pièces, et on passe de l'une à l'autre selon un plan. On note chaque partie par une lettre : A, B, C. Quand une partie revient, on remet la même lettre. Le compositeur, comme l'architecte, équilibre deux besoins : la **répétition**, qui permet de reconnaître et de se repérer, et le **contraste**, qui évite l'ennui.
 
 <div class="encadre">
 
 - **Forme** : plan d'un morceau, l'ordre de ses parties.
-- **Thème** : idée musicale principale, qu'on reconnaît.
-- **Introduction** et **coda** : début et fin, hors du plan principal.
-- **Pont** : passage de transition entre deux parties.
+- **Thème** : idée musicale principale, qu'on reconnaît quand elle revient.
+- **Introduction** et **coda** : début et fin, en dehors du plan principal.
+- **Pont** : passage de transition ou de rupture entre deux parties.
 
 </div>
 
-## 1. Couplet-refrain
+## 1. Couplet-refrain : la forme des chansons
 
-C'est la forme de la plupart des chansons. Le **refrain** revient avec les mêmes paroles et la même mélodie ; les **couplets** gardent la mélodie mais changent les paroles. Plan possible : intro, couplet, refrain, couplet, refrain, pont, refrain.
+C'est la forme de la plupart des chansons, de la chanson traditionnelle à la pop. Le **refrain** revient avec les mêmes paroles et la même mélodie : c'est la partie qu'on retient, celle que le public reprend en concert. Les **couplets** gardent en général la même mélodie entre eux, mais changent de paroles : ils font avancer l'histoire.
+
+Les chansons actuelles suivent souvent un plan proche de celui-ci :
+
+1. une **introduction** instrumentale ;
+2. le **couplet 1**, puis souvent un **pré-refrain** qui fait monter la tension ;
+3. le **refrain** ;
+4. le **couplet 2** et le **refrain** ;
+5. un **pont** : une rupture, avec une autre mélodie ou une autre harmonie, pour relancer l'intérêt ;
+6. le **refrain final**, parfois répété ou chanté un ton plus haut pour donner une impression d'élan ;
+7. une **coda** ou un fondu qui baisse progressivement le volume.
 
 ## 2. La forme ABA
 
-Une partie A, une partie B contrastée (autre tempo, autre caractère), puis le retour de A. Le retour rassure l'oreille après le contraste. On la trouve dans les menuets et beaucoup d'airs d'opéra.
+Une partie A, une partie B contrastée (autre tempo, autre caractère, autre tonalité), puis le retour de A. Le retour rassure l'oreille après le contraste : on retrouve un terrain connu, mais on l'écoute autrement, puisqu'on sait d'où l'on revient. Cette forme est très ancienne et se trouve dans les menuets de l'époque classique et dans beaucoup d'airs d'opéra baroque, où le chanteur ornait librement la reprise de A pour montrer sa virtuosité.
 
 ## 3. Le rondo
 
@@ -49,36 +57,34 @@ Le refrain A revient plusieurs fois, séparé par des couplets différents : **A
 
 </div>
 
+Le rondo ressemble au couplet-refrain, mais à l'envers de la chanson : ici, ce sont les épisodes entre les refrains qui changent à chaque fois de musique, et le refrain est souvent la partie la plus vive.
+
 ## 4. Thème et variations
 
-Le thème est exposé, puis transformé plusieurs fois : changement de rythme, de mode, d'instrument, d'ornements. Plan : **A A1 A2 A3**. Mozart a écrit des variations sur l'air de « Ah ! vous dirai-je, maman », le même que « Brille, brille, petite étoile ».
+Le thème est exposé simplement, puis transformé plusieurs fois : changement de rythme, de mode (de majeur à mineur), d'instrument, d'ornements, de tempo. Plan : **A A1 A2 A3**. L'auditeur s'amuse à reconnaître le thème sous ses déguisements. Mozart a écrit douze variations sur l'air de « Ah ! vous dirai-je, maman », le même que « Brille, brille, petite étoile » : la mélodie, connue de tous, devient tour à tour légère, sombre, virtuose.
 
+## 5. Repérer la forme à l'écoute
 
-## 5. La structure d'une chanson actuelle
+Pour trouver la forme d'un morceau, on procède comme un enquêteur :
 
-La plupart des chansons actuelles suivent un plan proche de celui-ci :
-
-1. **Introduction** instrumentale ;
-2. **Couplet 1**, puis souvent un **pré-refrain** qui fait monter la tension ;
-3. **Refrain**, la partie la plus mémorable ;
-4. **Couplet 2**, **refrain** ;
-5. **Pont** : une rupture (autre mélodie, autre harmonie) ;
-6. **Refrain** final, parfois répété ou modulé un ton plus haut ;
-7. **Coda** ou fondu.
-
-Pour repérer la forme d'un morceau, on note le minutage de chaque partie et on donne une lettre à chaque idée musicale.
+1. on écoute une première fois en notant le **minutage** de chaque changement (nouvelle mélodie, nouvel instrument, changement de tempo) ;
+2. on donne une **lettre** à chaque idée musicale nouvelle, et on réutilise la même lettre quand une idée revient ;
+3. on lit le plan obtenu et on le compare aux formes connues.
 
 ## Exemple guidé
 
-Une pièce commence calme, devient rapide et agitée, puis reprend la musique calme du début. Forme ?
+**Énoncé.** Une pièce pour piano dure trois minutes. De 0:00 à 1:00, une mélodie calme et lente. De 1:00 à 2:00, une partie rapide et agitée, avec une autre mélodie. De 2:00 à 3:00, la mélodie calme du début revient, avec quelques notes ajoutées. Quelle est la forme ?
 
-1. **Partie calme** : A.
-2. **Partie agitée, nouvelle** : B.
-3. **Retour du début** : A.
-4. **Conclusion** : forme ABA.
+**Étape 1 : nommer la première partie.** La mélodie calme est la première idée : A.
+
+**Étape 2 : la deuxième partie.** Nouvelle mélodie, nouveau tempo, nouveau caractère : c'est une idée nouvelle, B. Le contraste est fort.
+
+**Étape 3 : la troisième partie.** On reconnaît la mélodie du début : on remet la lettre A. Les notes ajoutées sont des ornements, pas une nouvelle idée. On peut écrire A' pour signaler cette légère variation.
+
+**Conclusion.** Le plan est A B A' : c'est une **forme ABA**, avec un retour orné. Le contraste du milieu met en valeur le retour au calme.
 
 ## Les pièges
 
 - Donner une nouvelle lettre à une partie qui revient.
-- Confondre couplet et refrain.
+- Confondre couplet et refrain : c'est le refrain qui garde ses paroles.
 - Compter l'introduction comme une partie A.
