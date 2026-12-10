@@ -32,6 +32,8 @@ On utilise **be** conjugué au présent + le verbe avec **-ing**.
 | She's sleeping. | She isn't sleeping. | Is she sleeping? |
 | They're playing. | They aren't playing. | Are they playing? |
 
+À l'oral, on contracte presque toujours *be* : *I'm, you're, he's, she's, it's, we're, they're*, et à la négation *isn't, aren't* (mais *I'm not*, car « amn't » n'existe pas). Les formes longues (*I am reading*) servent surtout à l'écrit soutenu ou pour insister.
+
 <div class="encadre">
 
 **Les règles du -ing** :
@@ -68,28 +70,6 @@ Pour choisir, pose-toi la question : **est-ce que c'est une habitude, ou est-ce 
 Certains verbes ne décrivent pas une action mais un **état** (ce qu'on pense, ce qu'on aime, ce qu'on possède). Ils restent au présent simple, même maintenant : *like, love, hate, want, know, understand, believe, need*.
 
 *I want a pizza now*, et non *I'm wanting*. *I understand*, et non *I'm understanding*.
-
-
-## L'orthographe du -ing
-
-- On ajoute **-ing** : *play → playing*, *read → reading*.
-- Verbe terminé par un **-e muet** : on l'enlève. *dance → dancing*, *write → writing*.
-- Une voyelle entre deux consonnes, à la fin d'un verbe court : on **double** la consonne. *swim → swimming*, *run → running*, *sit → sitting*.
-- Terminé par **-ie** : *lie → lying*.
-
-## Les formes contractées
-
-À l'oral, on contracte presque toujours **be** :
-
-<div class="encadre">
-
-| Affirmatif | Négatif | Question |
-|---|---|---|
-| *I'm eating* | *I'm not eating* | *Am I eating?* |
-| *You're / We're / They're eating* | *You aren't eating* | *Are you eating?* |
-| *He's / She's / It's eating* | *He isn't eating* | *Is he eating?* |
-
-</div>
 
 ## Décrire une image
 

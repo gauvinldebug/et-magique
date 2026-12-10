@@ -66,7 +66,6 @@ L'ordre est toujours : **possesseur + 's + objet**. Le mot *the* devant l'objet 
 
 Le génitif s'utilise surtout avec les **personnes** et les **animaux**. Pour les objets, on utilise plutôt *of* : *the door of the house*, *the end of the film*.
 
-
 ## Prononcer le -s du pluriel
 
 Le -s final se prononce de trois façons :
@@ -76,16 +75,6 @@ Le -s final se prononce de trois façons :
 - **/ɪz/** après s, sh, ch, x, z, ce qui ajoute une syllabe : *buses, dishes, boxes, watches*.
 
 C'est la même règle que pour le -s du présent : *he watches* /ɪz/.
-
-## Le génitif avec plusieurs possesseurs
-
-- Pluriel en **-s** : on ajoute seulement l'apostrophe. *My parents**'** car* (la voiture de mes parents).
-- Pluriel irrégulier : on ajoute **'s**. *The children**'s** toys*.
-- Deux possesseurs d'une même chose : le 's sur le **dernier** seulement. *Tom and Lily**'s** house* (leur maison commune).
-
-## 's ou of ?
-
-On emploie le **génitif 's** surtout avec des **personnes** et des animaux : *my sister's room, the cat's bowl*. Avec des **objets**, on utilise plutôt ***of*** : *the door **of** the house*, *the end **of** the film*.
 
 ## En contexte
 

@@ -34,11 +34,9 @@ Une question avec un mot interrogatif, c'est une **question normale** (avec *do,
 | **Which** | lequel, quel (choix limité) | *Which colour do you prefer, red or blue?* |
 | **Whose** | à qui | *Whose bag is this?* |
 
-**How** se combine avec d'autres mots :
-- *How old* : quel âge. *How old are you?*
-- *How many* + pluriel : combien. *How many brothers have you got?*
-- *How much* + indénombrable : combien. *How much is it?* (Combien ça coûte ?)
-- *How often* : à quelle fréquence. *How long* : combien de temps.
+**Which ou what ?** *Which* sert à choisir parmi un petit nombre de possibilités connues : *Which colour do you prefer, red or blue?* *What* s'emploie quand le choix est ouvert : *What is your favourite film?*
+
+**How** se combine avec d'autres mots pour des questions plus précises (voir plus bas).
 
 ## L'ordre des mots
 
@@ -65,7 +63,6 @@ Quand le mot interrogatif est le **sujet** de la phrase (il remplace la personne
 
 </div>
 
-
 ## Les questions avec how
 
 ***How*** se combine avec d'autres mots pour poser des questions précises :
@@ -82,13 +79,6 @@ Quand le mot interrogatif est le **sujet** de la phrase (il remplace la personne
 | *How far …?* | à quelle distance | *How far is the station?* |
 
 </div>
-
-## Who, whose, which, what
-
-- ***Who*** : qui (une personne). *Who is your teacher?*
-- ***Whose*** : à qui. *Whose bag is this?*
-- ***Which*** : lequel, quand on choisit parmi un petit nombre. *Which colour do you prefer, red or blue?*
-- ***What*** : que, quoi, quel, sans choix limité. *What is your favourite film?*
 
 ## La préposition reste à la fin
 

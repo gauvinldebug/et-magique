@@ -44,7 +44,7 @@ Dans un récit, il y a le **décor** (ce qui était en train de se passer) et l'
 - **Une action en cours à un moment précis du passé** : *At 8 pm yesterday, I was having dinner.* (À 20 h hier, j'étais en train de dîner.)
 - **Une action interrompue** : *I was taking a shower when the phone rang.* Le prétérit simple (*rang*) coupe l'action en cours.
 - **Deux actions en même temps**, avec *while* (pendant que) : *While Mum was cooking, Dad was watching TV.*
-- **Le décor d'une histoire** : *It was a dark night. The wind was blowing and the rain was falling…*
+- **Le décor d'une histoire** : la météo, l'ambiance, ce qui se passait autour (voir plus bas).
 
 </div>
 
@@ -64,10 +64,9 @@ Les deux phrases racontent la même chose ; seul l'ordre change.
 | Événements qui **se suivent** | Action **interrompue** ou décor |
 | *She opened the door and went out.* | *She was opening the door when…* |
 
-Les verbes d'état (*know, like, want, understand*) restent au prétérit simple : *I knew the answer*, pas *I was knowing*.
+Les verbes d'état (*know, like, want, believe, understand*) restent au prétérit simple, comme au présent : ils décrivent un état, pas une action qu'on regarde se dérouler. On dit *I knew the answer*, jamais *I was knowing*.
 
-
-## L'arrière-plan d'un récit
+## Raconter : l'arrière-plan et l'action
 
 Dans une histoire, le prétérit en **be + -ing** plante le **décor** : ce qui était en train de se passer, la météo, l'ambiance. Le prétérit simple fait **avancer l'action**.
 
@@ -79,22 +78,6 @@ Les trois premières phrases décrivent ; *stopped* et *got out* sont les évén
 <a href="/documents/anglais/4e/preterit-be-ing-1.webp"><img src="/documents/anglais/4e/preterit-be-ing-1.webp" width="960" height="732" alt="Peinture : un carrefour pavé de Paris sous la pluie, des passants avec des parapluies ; au premier plan, un couple élégant marche sous un grand parapluie." loading="lazy" decoding="async"></a>
 <figcaption><strong>Rue de Paris, temps de pluie, Gustave Caillebotte, 1877.</strong> Plante le décor de ce tableau au prétérit en be + -ing, puis fais arriver un événement au prétérit simple. Exemple : It was raining. A couple was walking under a big umbrella and a man was crossing the street. Suddenly, a carriage stopped… <span class="credit">Gustave Caillebotte (Art Institute of Chicago). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_Jour_de_pluie_%C3%A0_Paris.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
 </figure>
-
-## Deux actions en même temps
-
-***While*** relie deux actions qui se déroulaient en même temps :
-
-*While I **was cooking**, my brother **was watching** TV.*
-
-## L'action interrompue
-
-Une action longue (be + -ing) est **coupée** par une action courte (prétérit simple) :
-
-*I **was having** a shower when the phone **rang**.*
-
-## Les verbes d'état
-
-Comme au présent, les verbes qui expriment un état (*know, like, want, believe, understand*) ne se mettent pas en be + -ing : on dit *I **knew** the answer*, jamais *I was knowing*.
 
 ## En contexte
 

@@ -36,10 +36,12 @@ Un adjectif **court** est assez petit pour qu'on lui ajoute une **terminaison** 
 | court | adjectif + **-er than** | *Tom is taller than Sam.* |
 | long | **more** + adjectif + **than** | *This book is more interesting than the film.* |
 
-Règles d'orthographe des adjectifs courts :
-- *-e* final : on ajoute *-r* : *large → larger, nice → nicer* ;
-- consonne seule après voyelle courte : on la double : *big → bigger, hot → hotter* ;
-- *-y* devient *-ier* : *happy → happier, easy → easier*.
+Règles d'orthographe des adjectifs courts, valables aussi pour le superlatif en *-est* :
+- *-e* final : on ajoute seulement *-r* / *-st* : *nice → nicer → the nicest* ;
+- une voyelle entre deux consonnes : on double la dernière : *big → bigger → the biggest, hot → hotter* ;
+- consonne + *y* : le *y* devient *i* : *happy → happier → the happiest, easy → easier*.
+
+Un adjectif est « court » s'il a une syllabe (*tall, big*), ou deux syllabes et finit par *-y* (*happy, easy*). Les autres sont « longs » (*interesting, beautiful, expensive*).
 
 ## Le superlatif
 
@@ -64,19 +66,7 @@ Après un superlatif, « de » se dit **in** pour un lieu ou un groupe (*in the 
 
 - **Égalité** : **as** + adjectif + **as**. *Lucy is as tall as her brother.* (aussi grande que)
 - **Négation de l'égalité** : *not as … as*. *My phone is not as expensive as yours.* (moins cher que le tien)
-- **Infériorité** : *less* + adjectif + *than*, surtout avec les adjectifs longs. *This exercise is less difficult than the first one.*
-
-
-## L'orthographe des terminaisons
-
-- Adjectif court terminé par **-e** : on ajoute seulement -r / -st : *nice → nicer → the nicest*.
-- Une voyelle entre deux consonnes : on **double** la dernière consonne : *big → bigger → the biggest*, *hot → hotter*.
-- Terminé par **consonne + y** : le y devient i : *happy → happier → the happiest*, *easy → easier*.
-
-## Comparer à égalité et en moins
-
-- **Égalité** : *as + adjectif + as*. *Tom is **as tall as** his father.* À la forme négative : *not as tall as* (pas aussi grand que).
-- **Infériorité** : *less + adjectif + than*. *This film is **less interesting than** the book.* À l'oral, on préfère souvent *not as … as*.
+- **Infériorité** : *less* + adjectif + *than*, surtout avec les adjectifs longs. *This exercise is less difficult than the first one.* À l'oral, on préfère souvent *not as … as* : *This exercise isn't as difficult as the first one.*
 
 ## En contexte
 
