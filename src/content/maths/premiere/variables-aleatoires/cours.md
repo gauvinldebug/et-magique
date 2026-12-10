@@ -103,3 +103,18 @@ Une urne contient 5 boules : 1 rouge (on gagne 10 €), 2 vertes (on gagne 2 €
 4. **L'écart type** : $\sigma(X) = \sqrt{22{,}64} \approx 4{,}76$ €.
 
 Le jeu est favorable au joueur : <mark>il gagne 1,60 € par partie en moyenne</mark>. Mais l'écart type élevé dit que les gains varient beaucoup d'une partie à l'autre.
+
+## Retour au problème
+
+Pour le stand du forain, le gain net $X$ a pour espérance $E(X) = -\frac{1}{3}$. <mark>En moyenne, le joueur perd environ 33 centimes par partie.</mark> Sur une seule partie, tout peut arriver, et un joueur chanceux repartira avec 6 € de bénéfice. Mais sur une journée de 300 parties, le forain peut compter gagner environ $300 \times \frac{1}{3} = 100$ €. Il ne joue pas : il encaisse la moyenne.
+
+Faut-il jouer ? Si l'on joue pour gagner de l'argent, non : le jeu est défavorable. Si l'on joue pour s'amuser, on sait au moins ce que coûte l'amusement : 33 centimes par partie en moyenne.
+
+## Les pièges
+
+- **Oublier la mise** : la variable aléatoire est ici le gain **net**. Un 6 rapporte 8 €, mais avec une mise de 2 €, le gain net est de 6 €.
+- **Vérifier que la somme des probabilités vaut 1** avant tout calcul : c'est le meilleur moyen de repérer une valeur oubliée.
+- **Confondre $V(X)$ et $\sigma(X)$** : la variance est dans une unité au carré (des euros au carré), l'écart type dans la même unité que $X$.
+- **Croire que l'espérance est une valeur que $X$ peut prendre** : ici $E(X) = -\frac13$, alors que $X$ ne vaut jamais $-0{,}33$. C'est une moyenne sur un grand nombre de parties.
+- **Mal appliquer la transformation affine** : $V(aX + b) = a^2 V(X)$, le $b$ disparaît et le $a$ est au carré.
+
