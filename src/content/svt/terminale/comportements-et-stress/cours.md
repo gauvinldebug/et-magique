@@ -38,7 +38,11 @@ Un **agent stresseur** (danger, examen, douleur) perçu par le cerveau déclench
 
 </div>
 
-Le but : fournir rapidement de l'énergie aux muscles et au cerveau, pour fuir ou faire face.
+Le **système nerveux sympathique** est la partie du système nerveux qui prépare l'organisme à l'action, sans que nous le décidions. Il agit en quelques secondes : c'est pour cela qu'on a le cœur qui bat avant même d'avoir réfléchi au danger.
+
+Chaque effet a une utilité. Le cœur qui accélère et la pression qui monte envoient plus de sang aux muscles. Les bronches dilatées font entrer plus d'air, donc plus de dioxygène. Le glucose libéré dans le sang fournit le carburant. La digestion, elle, est mise en pause : ce n'est pas le moment. Le cortisol prend ensuite le relais pour maintenir la glycémie élevée pendant des dizaines de minutes.
+
+Le but : fournir rapidement de l'énergie aux muscles et au cerveau, pour fuir ou faire face. Face à un prédateur, cette réponse sauvait la vie. Face à un oral, elle aide à être concentré et réactif : un stress modéré améliore souvent la performance. C'est une capacité d'**adaptation** de l'organisme, appelée **adaptabilité**.
 
 ## L'axe du cortisol et son rétrocontrôle
 
@@ -55,10 +59,21 @@ Quand l'agent stresseur persiste, le cortisol reste élevé. Les neurones de l'h
 
 Conséquences possibles : troubles du sommeil et de la mémoire, anxiété, dépression, défenses immunitaires affaiblies, hypertension.
 
+Hans Selye, le pionnier de l'étude du stress, décrivait trois phases : l'**alarme** (réponse rapide), la **résistance** (l'organisme tient grâce au cortisol) et, si l'agression dure trop, l'**épuisement**, quand la réponse elle-même devient nocive. Le stress chronique correspond à cette dernière phase.
+
 ## Faire face
 
-- **Médicaments** : anxiolytiques (benzodiazépines), qui renforcent l'action d'un neurotransmetteur inhibiteur, le GABA. Ils ont des effets secondaires et un risque de dépendance.
-- **Approches non médicamenteuses** : activité physique, sommeil, relaxation et respiration, méditation, soutien social. Elles améliorent la régulation du stress, grâce à la plasticité cérébrale.
+**Les médicaments.** Les anxiolytiques les plus connus, les **benzodiazépines**, se fixent sur les récepteurs d'un neurotransmetteur **inhibiteur**, le **GABA**. Ils renforcent son effet : les neurones deviennent moins excitables, ce qui calme l'anxiété. Mais ils ont des effets secondaires (somnolence, troubles de la mémoire) et un risque de **dépendance** : on ne les prend que sur une courte durée, sur prescription.
+
+**Les approches non médicamenteuses.** L'activité physique régulière, un sommeil suffisant, la relaxation, les exercices de respiration lente, la méditation et le soutien des proches améliorent la régulation du stress. Elles agissent grâce à la **plasticité cérébrale** : le cerveau se modifie avec l'expérience, et ces pratiques renforcent les circuits qui freinent la réponse au stress. Une respiration lente, par exemple, active le système parasympathique, qui ralentit le cœur.
+
+## Exemple guidé : tester le rétrocontrôle
+
+Chez un patient, on veut savoir si le frein du cortisol fonctionne. Le soir, on lui donne de la **dexaméthasone**, une molécule qui agit comme le cortisol. Le lendemain matin, on mesure son cortisol.
+
+1. **Si le rétrocontrôle fonctionne** : le cerveau « croit » que le cortisol est élevé, il freine l'axe hypothalamus, hypophyse, corticosurrénale. Le cortisol du matin est **bas**.
+2. **Si le rétrocontrôle est affaibli**, comme dans certains cas de stress chronique ou de dépression : le frein agit mal, et le cortisol du matin reste **élevé** malgré la dexaméthasone.
+3. **Conclusion** : <mark>une sécrétion qui ne diminue pas quand on imite l'hormone révèle un rétrocontrôle négatif défaillant.</mark> C'est le raisonnement attendu au bac face à un graphique d'hormone : comparer avec et sans le signal, puis conclure sur la boucle de régulation.
 
 ## Document : les rats de Selye
 
