@@ -4,6 +4,7 @@ import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
 import sitemap from '@astrojs/sitemap';
 import { katexOptions } from './src/lib/katex-options.mjs';
+import { rehypeParties } from './src/lib/rehype-parties.mjs';
 
 // Adresse publique du site (canonique, sitemap) : variable SITE_URL (à mettre dans Cloudflare,
 // https://astrolabcours.fr une fois le domaine branché).
@@ -18,7 +19,7 @@ export default defineConfig({
   prefetch: { prefetchAll: true, defaultStrategy: 'hover' },
   markdown: {
     remarkPlugins: [remarkMath],
-    rehypePlugins: [[rehypeKatex, katexOptions]],
+    rehypePlugins: [[rehypeKatex, katexOptions], rehypeParties],
     // code coloré, clair ou sombre selon le thème du site
     shikiConfig: { themes: { light: 'github-light', dark: 'github-dark' }, defaultColor: false },
   },

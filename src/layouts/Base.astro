@@ -1,5 +1,7 @@
 ---
 import '@fontsource-variable/bricolage-grotesque/wdth.css';
+// La police du site (titres et texte), demandée dès le début de la page pour que le texte ne saute pas.
+import policeLatin from '@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-wdth-normal.woff2?url';
 import 'katex/dist/katex.min.css';
 import '../styles/global.css';
 import '../styles/impression.css';
@@ -44,6 +46,25 @@ const pleinTitre = titre.toLowerCase().includes(SITE.nom.toLowerCase()) ? titre 
     <title>{pleinTitre}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    <link rel="preload" href={policeLatin} as="font" type="font/woff2" crossorigin />
+    <script is:inline>
+      // Sur téléphone (pas de survol), Chrome prépare la page suivante dès que l'élève vise un lien.
+      // Sur ordinateur, le préchargement au survol d'Astro s'en occupe déjà (astro.config.mjs).
+      if (matchMedia('(hover: none)').matches && HTMLScriptElement.supports && HTMLScriptElement.supports('speculationrules')) {
+        const s = document.createElement('script');
+        s.type = 'speculationrules';
+        s.textContent = JSON.stringify({ prefetch: [{ eagerness: 'moderate', where: { and: [
+          { href_matches: '/*' },
+          { not: { href_matches: '/api/*' } },
+          { not: { href_matches: '/admin' } }, { not: { href_matches: '/admin/*' } },
+          { not: { href_matches: '/r/*' } }, { not: { href_matches: '/qr/*' } },
+          { not: { href_matches: '/desinscription' } }, { not: { href_matches: '/desinscription/*' } },
+          { not: { href_matches: '/*.pdf' } },
+          { not: { selector_matches: '[download], [target=_blank], [data-astro-prefetch=false]' } },
+        ] } }] });
+        document.head.append(s);
+      }
+    </script>
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />

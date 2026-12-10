@@ -244,6 +244,11 @@ mark, .hl { background: linear-gradient(transparent 52%, var(--surligneur) 52%, 
 /* Cours écrit (Markdown) */
 .prose { display: grid; gap: 20px; max-width: 72ch; }
 .prose > * { margin: 0; }
+.prose > .partie { display: grid; gap: 20px; min-width: 0; }
+.partie > * { margin: 0; }
+/* Parties d'un cours encore loin de l'écran : le navigateur ne les dessine qu'à l'approche (la 1re reste normale). */
+.prose > .partie ~ .partie { content-visibility: auto; contain-intrinsic-size: auto none auto 900px; }
+@media print { .prose > .partie ~ .partie { content-visibility: visible; } }
 .prose ul, .prose ol { padding-left: 22px; display: grid; gap: 0; }
 .prose table { border-collapse: collapse; font-size: .92rem; background: var(--carte); }
 .prose th, .prose td { border: 1px solid var(--trait); padding: 9px 12px 10px; text-align: left; line-height: 20px; }
