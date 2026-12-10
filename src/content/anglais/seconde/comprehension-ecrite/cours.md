@@ -72,8 +72,23 @@ Expressions utiles : *The text deals with… It focuses on… The main idea is t
 
 ## Exemple guidé
 
-Prends un titre d'article de ce type, dans un quotidien britannique : *"Teenagers are sleeping less than ever, study finds"*.
-Avant même de lire, tu sais : c'est un **article de presse**, récent, sur le **sommeil des adolescents**, qui présente les résultats d'une **étude** (*study finds*). Pendant la lecture, tu cherches : qui a mené l'étude, combien d'heures dorment les ados, pourquoi (écrans ? stress ?) et quelles conséquences.
+Voici un court texte d'entraînement, écrit sur le modèle d'un article de presse.
+
+> **Teenagers are sleeping less than ever, study finds**
+>
+> British teenagers now sleep on average less than seven hours a night, according to researchers who surveyed 5,000 students aged 13 to 17. Most of them admitted using their phones in bed. "Screens are not the only problem," says one of the authors. "Homework and early school start times also play a part." However, some parents remain sceptical. "My son is just lazy," one mother said.
+
+**Étape 1 : observer.** Le titre suit le schéma typique de la presse : un constat, puis *study finds* (« selon une étude »). On sait avant de lire qu'il s'agit d'un **article informatif** qui rapporte des résultats scientifiques.
+
+**Étape 2 : les grandes lignes.** *Who?* Des adolescents britanniques, des chercheurs, des parents. *What?* Ils dorment moins de sept heures par nuit. *Why?* Les écrans, mais aussi les devoirs et les cours qui commencent tôt.
+
+**Étape 3 : les mots inconnus.** *Surveyed* : le contexte (*5,000 students*) indique une enquête auprès de nombreuses personnes ; « interroger, sonder ». *Sceptical* est transparent : « sceptique ». *Admitted* ressemble à « admettre », et c'est bien le sens : avouer.
+
+**Étape 4 : les points de vue.** Le texte fait entendre trois voix. Les chercheurs (*says one of the authors*) nuancent : *Screens are not the only problem*. Le connecteur *However* annonce une opposition : certains parents ne sont pas convaincus. Le journaliste, lui, ne donne pas son avis : il rapporte. Attribuer la phrase *My son is just lazy* au journaliste serait un contresens.
+
+**Étape 5 : le compte rendu.** *This is a newspaper article about a study on teenagers' sleep. According to researchers, British teenagers sleep less than seven hours a night. Phones are partly to blame, but the authors also mention homework and early school hours. However, some parents think the real problem is laziness. The article raises the question of who is responsible for teenagers' lack of sleep.*
+
+**Ce qu'il faut retenir** : on n'a pas eu besoin de tout traduire. Le titre, les noms, les chiffres, les guillemets et un seul connecteur (*However*) ont suffi pour reconstruire le sens et distinguer les points de vue.
 
 ## Les pièges
 
