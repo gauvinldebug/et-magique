@@ -16,13 +16,15 @@ suivant: algorithmes-de-tri
 
 ## Le problème
 
-Un programme de 200 lignes recopie trois fois le même calcul de moyenne. Il y a une erreur dedans : il faut la corriger à trois endroits, et on en oublie un. Comment écrire un morceau de code une fois et s'en servir partout ?
+Un programme de 200 lignes recopie trois fois le même calcul de moyenne. Il y a une erreur dedans : il faut la corriger à trois endroits, et on en oublie un. Pire, personne ne sait plus exactement ce que ce calcul attend comme données. Comment écrire un morceau de code une seule fois, s'en servir partout, et être sûr qu'il fait bien ce qu'on croit ?
 
 ## L'idée : la machine à café
 
-Une machine à café prend des entrées (des pièces, un choix de boisson) et rend une sortie (un gobelet). Tu n'as pas besoin de savoir comment elle marche à l'intérieur, seulement ce qu'elle attend et ce qu'elle donne. Une **fonction**, c'est cette machine.
+Une machine à café prend des entrées (des pièces, un choix de boisson) et rend une sortie (un gobelet). Tu n'as pas besoin de savoir comment elle marche à l'intérieur, seulement ce qu'elle attend et ce qu'elle donne. Une **fonction**, c'est cette machine. L'étiquette collée dessus, « pièces de 10, 20 et 50 centimes uniquement », c'est sa **documentation**.
 
 ## Les briques de base
+
+Avant les fonctions, quatre instructions suffisent à écrire la plupart des programmes :
 
 ```python
 age = 16                    # affectation
@@ -37,7 +39,7 @@ while n > 1:                # boucle non bornée
     n = n // 2
 ```
 
-`for` répète un nombre connu de fois ; `while` répète tant qu'une condition est vraie.
+L'**affectation** range une valeur dans une variable. La **condition** choisit entre deux blocs selon qu'un test est vrai ou faux. En Python, c'est l'**indentation** (le décalage vers la droite) qui indique quelles lignes font partie du bloc. La boucle `for` répète un nombre de fois connu à l'avance ; la boucle `while` répète tant qu'une condition est vraie, sans savoir combien de tours il faudra. Ici, `n` passe de 100 à 50, 25, 12, 6, 3, puis 1 : six tours.
 
 ## Définir une fonction
 
@@ -53,19 +55,52 @@ def moyenne(a, b):
 
 </div>
 
-On l'appelle avec des **arguments** : `m = moyenne(12, 15)` donne 13.5.
+On l'appelle avec des **arguments** : `m = moyenne(12, 15)` donne 13.5. Au moment de l'appel, `a` prend la valeur 12 et `b` la valeur 15. Les paramètres sont des noms provisoires : ils n'existent qu'à l'intérieur de la fonction, pendant l'appel.
 
 ## return n'est pas print
 
-<mark>`return` donne le résultat au programme, `print` l'affiche seulement à l'écran.</mark> Une fonction sans `return` renvoie `None`.
+<mark>`return` donne le résultat au programme, `print` l'affiche seulement à l'écran.</mark> Avec `print`, tu vois bien 13.5 s'afficher, mais le programme ne peut rien en faire : `moyenne(12, 15) + 1` provoquerait une erreur, car une fonction sans `return` renvoie `None`. Avec `return`, le résultat peut être stocké, comparé, réutilisé dans un autre calcul.
 
-## Spécifier et tester
+## Documenter une fonction
 
-La **docstring** dit ce que fait la fonction. Une **précondition** dit ce qu'elle exige de ses entrées ; on peut la vérifier avec `assert` :
+La **chaîne de documentation** (docstring) se place juste sous la ligne `def`, entre triples guillemets. Elle dit ce que fait la fonction, ce qu'elle attend et ce qu'elle renvoie :
+
+```python
+def moyenne_liste(notes):
+    """Renvoie la moyenne d'une liste de nombres non vide."""
+    assert len(notes) > 0, "liste vide"
+    return sum(notes) / len(notes)
+```
+
+`help(moyenne_liste)` affiche cette documentation. C'est l'étiquette de la machine à café : quelqu'un qui veut utiliser la fonction n'a pas à lire son code.
+
+## Préconditions, postconditions et assert
+
+- Une **précondition** est ce qui doit être vrai **avant** l'appel : ici, la liste n'est pas vide.
+- Une **postcondition** est ce que la fonction garantit **après** : le résultat est compris entre la plus petite et la plus grande note.
+
+L'instruction `assert condition, "message"` vérifie une condition et arrête le programme avec ce message si elle est fausse. Sans elle, `moyenne_liste([])` provoquerait une division par zéro, une erreur plus difficile à comprendre. On repère ainsi tôt une utilisation incorrecte, au lieu de la découvrir loin dans le programme.
+
+## Écrire des jeux de tests
+
+Un test compare le résultat obtenu au résultat attendu. On le fait aussi avec `assert` :
+
+```python
+assert moyenne_liste([10, 20]) == 15
+assert moyenne_liste([12]) == 12          # un seul élément
+assert moyenne_liste([0, 0, 0]) == 0      # que des zéros
+```
+
+On choisit des cas courants **et** des **cas limites** : liste d'un seul élément, valeurs nulles ou négatives, très grands nombres, valeur exactement sur une frontière. Un test qui passe ne prouve pas que la fonction est juste, mais un test qui échoue prouve qu'elle est fausse. Plus les tests sont variés, plus on a de chances d'attraper une erreur.
+
+## Exemple guidé
+
+Écris une fonction qui renvoie la partie entière de la racine carrée d'un entier positif, avec sa documentation, une précondition et des tests.
 
 ```python
 def racine_entiere(n):
-    """Renvoie le plus grand entier r tel que r * r <= n. n est un entier positif."""
+    """Renvoie le plus grand entier r tel que r * r <= n.
+    n est un entier positif."""
     assert n >= 0, "n doit être positif"
     r = 0
     while (r + 1) * (r + 1) <= n:
@@ -77,68 +112,20 @@ assert racine_entiere(0) == 0
 assert racine_entiere(16) == 4
 ```
 
-Un bon jeu de tests contient des cas courants **et** des cas limites (0, valeur exacte, valeur négative).
-
-
-## Documenter une fonction
-
-La **chaîne de documentation** (docstring) se place juste sous la ligne `def`. Elle dit ce que fait la fonction, ce qu'elle attend et ce qu'elle renvoie :
-
-```python
-def moyenne(notes):
-    """Renvoie la moyenne d'une liste de nombres non vide."""
-    assert len(notes) > 0, "liste vide"
-    return sum(notes) / len(notes)
-```
-
-`help(moyenne)` affiche cette documentation.
-
-## Préconditions et postconditions
-
-- Une **précondition** est ce qui doit être vrai **avant** l'appel : ici, la liste n'est pas vide.
-- Une **postcondition** est ce qui est garanti **après** : le résultat est compris entre le minimum et le maximum des notes.
-
-L'instruction `assert` vérifie une condition et arrête le programme avec un message si elle est fausse. On s'en sert pour repérer tôt une utilisation incorrecte, plutôt qu'une erreur incompréhensible plus loin.
-
-## Écrire des jeux de tests
-
-Un test compare le résultat obtenu au résultat attendu. On choisit des cas variés :
-
-```python
-assert moyenne([10, 20]) == 15
-assert moyenne([12]) == 12          # un seul élément
-assert moyenne([0, 0, 0]) == 0      # que des zéros
-```
-
-On pense aux **cas limites** : liste d'un seul élément, valeurs nulles ou négatives, très grands nombres. Un test qui passe ne prouve pas que la fonction est juste, mais un test qui échoue prouve qu'elle est fausse.
-
-## Exemple guidé
-
-Écrire une fonction qui calcule la moyenne de trois notes, puis l'utiliser pour trois élèves.
-
-```python
-def moyenne3(a, b, c):
-    """Renvoie la moyenne des nombres a, b et c."""
-    return (a + b + c) / 3
-
-assert moyenne3(10, 12, 14) == 12
-
-m1 = moyenne3(12, 15, 9)    # 12.0
-m2 = moyenne3(8, 11, 14)    # 11.0
-m3 = moyenne3(17, 13, 15)   # 15.0
-```
-
-1. **Définir** : `a`, `b`, `c` sont les paramètres, des noms provisoires pour les valeurs qu'on donnera.
-2. **Renvoyer** : `return` rend le résultat au programme, qui peut le stocker ou le réutiliser. Un `print` l'afficherait seulement.
-3. **Tester** : l'assertion vérifie un cas dont on connaît la réponse.
-4. **Appeler** : chaque appel remplace les paramètres par les vraies notes.
+1. **Documenter** : la docstring dit ce qu'on renvoie et ce qu'on attend, un entier positif.
+2. **Vérifier la précondition** : `assert n >= 0` arrête le programme si on appelle `racine_entiere(-5)`.
+3. **La boucle** : tant que $(r + 1)^2 \le n$, on peut augmenter $r$. Pour $n = 10$ : $1 \le 10$, $4 \le 10$, $9 \le 10$, puis $16 > 10$, on s'arrête avec $r = 3$.
+4. **Tester** : un cas courant (10), un cas limite (0) et un carré parfait (16), là où une erreur de `<` à la place de `<=` se verrait.
+5. **Conclusion** : <mark>`racine_entiere(10)` renvoie 3</mark>, et les trois tests passent sans message.
 
 ## Retour au problème
 
-<mark>Le calcul n'est écrit qu'une fois.</mark> Si on y trouve une erreur, par exemple une division par 2 au lieu de 3, on la corrige dans la fonction et les trois appels sont réparés d'un coup.
+<mark>Le calcul n'est écrit qu'une fois.</mark> Si on y trouve une erreur, on la corrige dans la fonction et tous les appels sont réparés d'un coup. La docstring dit à chacun comment s'en servir, l'assertion bloque les mauvaises utilisations, et les tests vérifient à chaque modification que rien n'a été cassé.
 
 ## Les pièges
 
 - Confondre `=` (affectation) et `==` (comparaison).
-- Afficher au lieu de renvoyer.
+- Afficher avec `print` au lieu de renvoyer avec `return`.
 - Une boucle `while` dont la condition ne devient jamais fausse : boucle infinie.
+- Oublier que `return` termine la fonction : les lignes placées après ne s'exécutent pas.
+- Croire qu'un test qui passe prouve que la fonction est juste.
