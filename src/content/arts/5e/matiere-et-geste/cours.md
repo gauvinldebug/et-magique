@@ -22,8 +22,6 @@ Deux tableaux peuvent représenter le même ciel étoilé, l'un lisse comme une 
 
 Une trace de peinture est comme une **empreinte de pas** dans la neige : elle garde la mémoire du geste qui l'a faite, sa vitesse, sa force, sa direction. En regardant la matière, on devine le corps de l'artiste au travail.
 
-## Les mots du sujet
-
 <div class="encadre">
 
 - **Matérialité** : caractère matériel de l'œuvre (matières, supports, textures).
@@ -35,40 +33,41 @@ Une trace de peinture est comme une **empreinte de pas** dans la neige : elle ga
 
 ## 1. Des matières et des outils
 
-On peut peindre avec un pinceau, un couteau, une éponge, les doigts, un bâton. On peut mélanger la peinture avec du sable, coller du papier, gratter, déchirer. Chaque outil et chaque matière produit une trace différente.
+On peut peindre avec un pinceau, un couteau, une éponge, les doigts, un bâton. On peut mélanger la peinture avec du sable, coller du papier, gratter, déchirer, superposer des couches. Chaque outil et chaque matière produit une trace différente : le pinceau fin permet le détail, le couteau étale des plaques nettes, l'éponge donne des textures irrégulières.
 
-## 2. Des artistes de la matière
+Le **support** compte aussi : une toile tendue, un carton, une planche de bois, un mur ne reçoivent pas la peinture de la même façon. Pendant des siècles, les peintres ont cherché à faire oublier la matière, avec des surfaces lisses où l'on ne voit pas le pinceau. À partir de la fin du XIXe siècle, beaucoup d'artistes décident au contraire de la montrer.
 
-<div class="etape o">
-
-- **Vincent van Gogh** (fin du XIXe siècle) pose une peinture épaisse en touches visibles : le ciel de *La Nuit étoilée* semble bouger.
-- **Jackson Pollock**, aux États-Unis vers 1950, pose la toile au sol et fait couler ou projeter la peinture (*dripping*). Le tableau devient la trace d'une danse autour de la toile.
-- **Pierre Soulages** travaille le noir en épaisseur et en stries : la lumière se reflète dans la matière.
-
-</div>
-
-## 3. Ce que produit la matière
-
-Une matière épaisse donne une impression d'énergie, de présence, parfois de violence. Une surface lisse donne une impression de calme, de précision, ou d'effacement de l'artiste. Le choix de la matière est un choix d'expression.
-
-
-## 4. Le geste qui se voit
+## 2. Le geste qui se voit
 
 Dans certaines œuvres, on voit encore le mouvement de l'artiste.
 
-- **Vincent van Gogh** pose la peinture en **empâtements** et en touches visibles : on suit la direction de son pinceau.
-- **Jackson Pollock**, vers 1947-1950, pose la toile au sol et laisse **couler et projeter** la peinture en tournant autour : c'est le **dripping**.
-- **Pierre Soulages** peint à partir de 1979 des toiles entièrement noires, striées avec des outils qu'il fabrique : la lumière se reflète sur les reliefs. Il appelle cela l'**outrenoir**.
+<div class="etape o">
 
-Dans ces œuvres, la trace n'est pas cachée : elle fait partie de ce qu'on regarde.
+- **Vincent van Gogh**, à la fin du XIXe siècle, pose la peinture en **empâtements** et en touches visibles : dans *La Nuit étoilée* (1889), on suit la direction de son pinceau, et le ciel semble tourbillonner.
+- **Jackson Pollock**, aux États-Unis vers 1947-1950, pose la toile au sol et laisse **couler et projeter** la peinture en tournant autour : c'est le **dripping**. Le tableau devient la trace d'une sorte de danse.
+- **Pierre Soulages** peint à partir de 1979 des toiles entièrement noires, striées avec des outils qu'il fabrique : la lumière se reflète sur les reliefs et change selon l'endroit d'où l'on regarde. Il appelle cela l'**outrenoir**.
+
+</div>
+
+Dans ces œuvres, la trace n'est pas cachée : elle fait partie de ce qu'on regarde, et souvent de ce que l'œuvre veut dire.
+
+## 3. Ce que produit la matière
+
+La matière agit sur le spectateur avant même qu'il identifie le sujet. Une matière épaisse, des touches rapides donnent une impression d'**énergie**, de présence, parfois de violence ou d'urgence. Une surface lisse, sans trace, donne une impression de **calme**, de précision, ou d'effacement de l'artiste derrière son sujet.
+
+Le choix de la matière est donc un choix d'expression, au même titre que le choix des couleurs ou du cadrage. C'est aussi pourquoi une reproduction photographique, plate, trahit souvent une œuvre : elle écrase les reliefs que l'on voit au musée.
 
 ## Exemple guidé
 
-Comparer un ciel peint en aplat lisse et un ciel peint en empâtements tourbillonnants.
+**Énoncé.** Deux élèves peignent le même ciel nocturne. Le premier pose un bleu foncé en aplat parfaitement lisse, avec de petites étoiles nettes. Le second étale la peinture au couteau, en couches épaisses qui tournent autour des étoiles. Compare l'effet des deux œuvres.
 
-1. **Aplat lisse** : calme, immobile, effacement du geste.
-2. **Empâtements** : mouvement, énergie, présence de l'artiste.
-3. **Conclusion** : avec le même sujet, la matière change l'émotion.
+**Étape 1 : décrire la matière.** Premier ciel : surface lisse, couleur uniforme, aucune trace d'outil. Second ciel : empâtements, relief, traces du couteau qui suivent des courbes.
+
+**Étape 2 : décrire le geste.** Dans le premier, le geste s'efface : on ne sait pas comment l'élève a peint. Dans le second, on devine des mouvements amples et rapides, un bras qui tourne.
+
+**Étape 3 : en déduire l'effet.** Le premier ciel est calme, immobile, presque silencieux. Le second semble bouger, comme agité par le vent : il exprime une émotion, une inquiétude ou une exaltation, à la manière de Van Gogh.
+
+**Conclusion.** Avec le même sujet et les mêmes couleurs, la matière et le geste changent complètement l'émotion. Décrire une œuvre, ce n'est donc pas seulement dire ce qu'elle représente, mais aussi comment elle est faite.
 
 ## Les pièges
 

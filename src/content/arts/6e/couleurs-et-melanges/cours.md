@@ -22,8 +22,6 @@ Avec trois tubes de peinture, peut-on obtenir presque toutes les couleurs ? Et p
 
 Les couleurs se mélangent comme les ingrédients d'une **recette**. Trois ingrédients de base, les primaires, permettent de cuisiner toutes les autres. Mais le goût dépend aussi de ce qu'on sert à côté : une couleur change selon ses voisines.
 
-## Les mots du sujet
-
 <div class="encadre">
 
 - **Primaires** : couleurs qu'on ne peut pas obtenir par mélange (cyan, magenta, jaune).
@@ -35,11 +33,15 @@ Les couleurs se mélangent comme les ingrédients d'une **recette**. Trois ingr�
 
 ## 1. Le cercle chromatique
 
-On place les primaires et les secondaires sur un cercle. Chaque secondaire se trouve entre les deux primaires qui la composent : le vert entre le jaune et le cyan, l'orange entre le jaune et le magenta, le violet entre le magenta et le cyan.
+Pour s'y retrouver, on range les couleurs sur un **cercle**. Les trois primaires y sont placées à égale distance, et chaque secondaire se trouve entre les deux primaires qui la composent : le vert entre le jaune et le cyan, l'orange entre le jaune et le magenta, le violet entre le magenta et le cyan.
+
+Entre ces six couleurs, on peut ajouter toutes les étapes intermédiaires : un vert tirant sur le jaune, un orange presque rouge. En faisant varier les proportions du mélange, on obtient des centaines de teintes. Le blanc et le noir ne font pas partie du cercle : ils servent à éclaircir ou à assombrir une couleur, ce qui crée ses **nuances**.
 
 ## 2. Couleurs complémentaires et contraste
 
-Deux complémentaires placées côte à côte se renforcent : c'est le **contraste**. Les peintres l'utilisent pour attirer le regard. Mélangées ensemble, au contraire, elles se ternissent et donnent un gris ou un brun.
+Deux couleurs placées face à face sur le cercle sont **complémentaires** : chacune contient ce qui manque à l'autre. Le vert est fait de jaune et de cyan, il ne contient pas de magenta : sa complémentaire est le magenta, ou le rouge.
+
+Posées côte à côte, deux complémentaires se renforcent : chacune paraît plus vive. C'est le **contraste** des complémentaires, que les peintres utilisent pour attirer le regard sur un point précis du tableau. Mélangées ensemble, au contraire, elles s'annulent en partie et donnent un gris ou un brun terne. C'est une erreur fréquente quand on veut « foncer » une couleur.
 
 ## 3. Couleurs chaudes et froides
 
@@ -50,8 +52,7 @@ Deux complémentaires placées côte à côte se renforcent : c'est le **contras
 
 </div>
 
-Un artiste choisit sa **gamme** pour créer une ambiance : calme, inquiétante, joyeuse.
-
+Un artiste choisit sa **gamme** de couleurs pour créer une ambiance : une gamme chaude pour la joie, l'énergie ou l'étouffement d'un été brûlant ; une gamme froide pour le calme, la tristesse ou le mystère. Picasso, au début du XXe siècle, a peint pendant quelques années presque uniquement en bleu, des personnages pauvres et solitaires : on parle de sa « période bleue ».
 
 ## 4. Des artistes de la couleur
 
@@ -65,11 +66,15 @@ Ces œuvres montrent qu'une couleur n'est pas seulement une teinte posée sur un
 
 ## Exemple guidé
 
-Comment rendre une pomme rouge plus éclatante dans une nature morte ?
+**Énoncé.** Tu peins une nature morte avec une pomme rouge au centre. Elle paraît terne. Comment la rendre plus éclatante, sans changer sa couleur ?
 
-1. **Repérer la complémentaire** du rouge : le vert.
-2. **Placer du vert** autour, en fond ou en feuillage.
-3. **Effet** : le contraste fait vibrer le rouge, qui attire le regard.
+**Étape 1 : chercher la complémentaire.** Sur le cercle, la couleur opposée au rouge est le vert.
+
+**Étape 2 : l'utiliser autour.** On place du vert à côté de la pomme : une feuille, une nappe, un fond vert. On évite surtout de mélanger du vert dans le rouge, ce qui le salirait.
+
+**Étape 3 : jouer sur le chaud et le froid.** Le rouge est chaud et semble avancer ; un fond vert ou bleu, froid, semble reculer. La pomme se détache encore mieux.
+
+**Conclusion.** Sans toucher à la pomme, on a changé sa perception : le contraste des complémentaires la fait vibrer, et l'opposition chaud-froid la met au premier plan. C'est la preuve qu'une couleur dépend de ses voisines.
 
 ## Les pièges
 
