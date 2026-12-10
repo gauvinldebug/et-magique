@@ -62,6 +62,10 @@ Un oculaire × 10 et un objectif × 40 donnent un grossissement × 400.
 
 On prépare une **lame** : un fragment très fin, une goutte d'eau, parfois un colorant (le bleu de méthylène colore le noyau), et une lamelle par-dessus. On commence toujours par le plus faible grossissement.
 
+**Pourquoi commencer petit ?** À faible grossissement, on voit une grande partie de la lame : il est facile de trouver une zone intéressante. Quand on passe à un grossissement plus fort, l'image est plus détaillée mais on ne voit plus qu'un tout petit morceau de la préparation, comme si l'on regardait par le trou d'une serrure. Si l'on part directement du fort grossissement, on cherche au hasard.
+
+**Quelle taille ?** La plupart des cellules mesurent entre 10 et 100 micromètres. Un micromètre, c'est un millième de millimètre : il faudrait mettre environ cent cellules de ta joue bout à bout pour faire un millimètre. C'est pourquoi on ne les voit pas à l'œil nu, et pourquoi il a fallu attendre l'invention du microscope, au XVIIe siècle, pour les découvrir.
+
 ## Document : les « cellules » de Robert Hooke
 
 En 1665, le savant anglais Robert Hooke observe une fine tranche de **liège** avec un microscope qu'il a construit. Il voit de petites cases vides, serrées les unes contre les autres, comme les alvéoles d'une ruche. Il les appelle *cells*, « petites chambres », dans son livre *Micrographia*.
@@ -75,11 +79,15 @@ En 1665, le savant anglais Robert Hooke observe une fine tranche de **liège** a
 
 ## Exemple guidé
 
-Au microscope, tu observes des cellules rectangulaires, avec une paroi épaisse et de petits grains verts. D'où viennent-elles ?
+**Énoncé.** Tu observes deux préparations au microscope. Sur la première, des cellules rectangulaires, bien alignées, entourées d'un contour épais, avec de nombreux petits grains verts. Sur la seconde, des cellules arrondies, aux contours irréguliers, sans grains verts, avec un noyau coloré en bleu. L'oculaire porte l'indication × 10 et l'objectif × 40. Identifie chaque préparation et calcule le grossissement.
 
-1. Paroi : c'est une cellule végétale.
-2. Grains verts : ce sont des chloroplastes.
-3. Conclusion : elles viennent d'une partie verte d'une plante, par exemple une feuille d'élodée.
+**Étape 1 : chercher les caractères communs.** Dans les deux cas, on voit des cellules avec une membrane, un cytoplasme et un noyau : ce sont bien des êtres vivants faits de cellules.
+
+**Étape 2 : chercher ce qui distingue.** La première préparation a un contour épais et rigide, qui donne la forme rectangulaire : c'est une **paroi**, donc une cellule **végétale**. Les grains verts sont des **chloroplastes** : elle vient d'une partie verte de la plante, par exemple une feuille d'élodée. La seconde n'a ni paroi ni chloroplastes, et sa forme est souple : c'est une cellule **animale**, par exemple une cellule de l'intérieur de la joue, colorée au bleu de méthylène.
+
+**Étape 3 : calculer le grossissement.** On multiplie : 10 × 40 = 400. L'image est grossie 400 fois.
+
+**Conclusion rédigée.** *La première préparation montre des cellules végétales d'une partie verte, car elles possèdent une paroi et des chloroplastes. La seconde montre des cellules animales, sans paroi ni chloroplastes. Les deux sont observées au grossissement × 400.*
 
 ## Retour au problème
 

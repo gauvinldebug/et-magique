@@ -45,13 +45,21 @@ Dans les grands réseaux sociaux, deux personnes prises au hasard sont reliées 
 
 </div>
 
+L'idée vient d'une expérience du psychologue américain Stanley Milgram, en 1967. Il confie des lettres à des habitants du Nebraska, avec une consigne : les faire parvenir à un inconnu de Boston, à plus de 2 000 km, en les transmettant seulement à quelqu'un qu'ils connaissent personnellement et qui leur semble plus proche du destinataire. Beaucoup de lettres se perdent, mais celles qui arrivent sont passées en moyenne par environ six personnes. D'où l'expression « six degrés de séparation ».
+
+Sur un réseau social numérique, où chacun a des centaines de contacts, la chaîne est encore plus courte. En 2016, Facebook a calculé qu'entre deux de ses utilisateurs pris au hasard, il y avait en moyenne trois intermédiaires et demi. C'est pourquoi une publication peut toucher des millions de personnes en quelques heures : il suffit qu'elle soit partagée à chaque étape.
+
 ## Le modèle économique
 
 L'inscription est gratuite. Le réseau gagne de l'argent en vendant des espaces publicitaires ciblés. Plus tu restes, plus il montre de publicités, et plus il connaît tes goûts, plus il les vend cher.
 
 ## Les algorithmes de recommandation
 
-L'algorithme choisit ce que tu vois à partir de ce que tu as aimé, regardé jusqu'au bout, partagé, et de ce qu'ont aimé des personnes proches de toi. Il peut t'enfermer dans une **bulle** où tu ne vois plus que des contenus qui vont dans ton sens.
+L'algorithme choisit ce que tu vois à partir de **traces** : ce que tu as aimé, regardé jusqu'au bout ou revu, partagé, commenté, et même le temps passé sur une vidéo avant de la faire défiler. Il compare aussi ton comportement à celui de millions d'autres utilisateurs : si des personnes qui ont aimé les mêmes vidéos que toi ont aussi aimé une autre, il te la propose.
+
+Son objectif n'est pas de t'informer ni de te rendre service : c'est de te faire **rester**, puisque le temps passé rapporte de la publicité. Il favorise donc ce qui retient l'attention, souvent ce qui surprend, choque ou met en colère.
+
+Cela peut t'enfermer dans une **bulle de filtres** : à force de te montrer ce qui va dans ton sens, l'algorithme fait disparaître les autres points de vue de ton fil, et tu finis par croire que tout le monde pense comme toi. Pour en sortir, on peut suivre volontairement des sources variées, chercher l'information soi-même plutôt que l'attendre du fil, et se demander, devant une vidéo, pourquoi elle m'est proposée à moi.
 
 ## Identité numérique et cyberharcèlement
 

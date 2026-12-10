@@ -30,6 +30,8 @@ Le **Web** (World Wide Web) a été inventé en 1989 au CERN par Tim Berners-Lee
 
 </div>
 
+On confond souvent le Web et Internet, mais ce ne sont pas la même chose. **Internet** est le réseau mondial qui relie les machines entre elles : les câbles, les routeurs, les règles d'acheminement des paquets. Il existait avant le Web, dès les années 1970 et 1980. Le **Web** est l'un des services qui utilisent ce réseau, comme le courrier électronique, les jeux en ligne ou la visioconférence. Une comparaison : Internet est le réseau routier, le Web est l'un des services de livraison qui y circulent.
+
 ## Document : le premier serveur web
 
 <figure class="document">
@@ -69,12 +71,19 @@ Ton navigateur est le **client**. Il envoie une **requête** au **serveur** qui 
 
 ## Les moteurs de recherche
 
-Un moteur de recherche parcourt le Web avec des robots qui suivent les liens, range les pages dans un index, puis classe les résultats selon leur pertinence et leur popularité. Les liens qui pointent vers une page comptent dans ce classement.
+Personne ne connaît l'adresse de toutes les pages du Web : il y en a des milliards. Un moteur de recherche résout ce problème en trois temps.
+
+1. **Explorer.** Des programmes appelés robots parcourent le Web en continu : ils ouvrent une page, notent tous ses liens, les suivent, et recommencent.
+2. **Indexer.** Pour chaque page visitée, le moteur enregistre les mots qu'elle contient dans un immense **index**, comme celui à la fin d'un livre : pour chaque mot, la liste des pages où il apparaît.
+3. **Classer.** Quand tu tapes une recherche, le moteur trouve dans l'index les pages qui contiennent tes mots, puis les ordonne. Il tient compte de la **pertinence** (les mots sont-ils dans le titre ? souvent ?) et de la **popularité** : une page vers laquelle pointent beaucoup de liens, surtout depuis des sites eux-mêmes reconnus, est jugée plus fiable.
+
+Le classement n'est donc pas neutre : il résulte de choix faits par l'entreprise qui gère le moteur, et les premiers résultats ne sont pas forcément les plus vrais. Une partie d'entre eux sont d'ailleurs des publicités payées.
 
 ## Les cookies
 
-Un **cookie** est un petit fichier déposé par un site sur ton appareil. Il peut servir à garder ton panier ou ta connexion, mais aussi à te suivre pour la publicité. En Europe, le site doit te demander ton accord.
+Un **cookie** est un petit fichier texte déposé par un site sur ton appareil, que ton navigateur renvoie au site à chaque visite. Le protocole HTTP n'a pas de mémoire : sans cookie, le site ne saurait pas que tu es la même personne d'une page à l'autre.
 
+Certains cookies sont donc utiles : ils gardent ton panier, ta langue ou ta connexion. D'autres, déposés par des entreprises publicitaires présentes sur de nombreux sites, permettent de **suivre** ta navigation d'un site à l'autre et de dresser un profil de tes centres d'intérêt. En Europe, le site doit te demander ton accord avant de déposer ces cookies de suivi, et refuser doit être aussi simple qu'accepter.
 
 ## Exemple guidé
 
