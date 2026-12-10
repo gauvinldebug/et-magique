@@ -63,7 +63,6 @@ En anglais, la préposition se met souvent **à la fin** de la relative, surtout
 - possession → **whose** : *la fille dont le père est médecin* = *the girl whose father is a doctor* ;
 - verbe + *of* ou *about* → pronom + préposition à la fin : *le livre dont je t'ai parlé* = *the book I told you **about***.
 
-
 ## Le tableau des pronoms relatifs
 
 <div class="encadre">
@@ -76,13 +75,6 @@ En anglais, la préposition se met souvent **à la fin** de la relative, surtout
 | lieu | — | *where* |
 
 </div>
-
-## Repérer s'il est sujet ou complément
-
-Regarde ce qui suit le pronom :
-
-- s'il est suivi **directement d'un verbe**, il est **sujet** et on le garde : *the boy **who plays** the guitar* ;
-- s'il est suivi d'un **autre sujet**, il est **complément** et on peut l'enlever : *the boy **(who) I met***.
 
 ## Ne pas répéter le complément
 

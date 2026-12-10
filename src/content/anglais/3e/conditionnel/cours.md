@@ -38,11 +38,11 @@ Contraction : **'d**. Négation : **wouldn't**.
 
 ## Les trois types de phrases en if
 
-| Type | Avec if | Principale |
-|---|---|---|
-| 1 | présent | will + base |
-| 2 | prétérit | would + base |
-| 3 | had + participe | would have + participe |
+| Type | Avec if | Principale | Sens |
+|---|---|---|---|
+| 1 | présent | will + base | possible |
+| 2 | prétérit | would + base | imaginaire |
+| 3 | had + participe | would have + participe | trop tard |
 
 <div class="etape o">
 
@@ -60,13 +60,6 @@ Contraction : **'d**. Négation : **wouldn't**.
 
 On peut commencer par *if* ou par la principale. Si *if* est en premier, on met une **virgule** : *If it rains, we'll stay inside. / We'll stay inside if it rains.*
 
-## Les autres mots de condition
-
-- **unless** = *if… not* (à moins que) : *You won't pass unless you work.* (si tu ne travailles pas)
-- **as long as** : du moment que, à condition que.
-- **in case** : au cas où. *Take an umbrella in case it rains.*
-
-
 ## Unless, as long as, in case
 
 D'autres mots que *if* introduisent une condition :
@@ -82,18 +75,6 @@ Après ces mots aussi, on n'utilise **jamais will** dans la proposition de condi
 Pour conseiller quelqu'un, on se met à sa place avec ***If I were you*** (et non *was* dans un anglais soigné) :
 
 *If I were you, I **would** talk to the teacher.* (À ta place, je parlerais au professeur.)
-
-## Les trois types en un tableau
-
-<div class="encadre">
-
-| Type | Condition | Conséquence | Sens |
-|---|---|---|---|
-| 1 | *if* + présent | *will* + verbe | possible, réel |
-| 2 | *if* + prétérit | *would* + verbe | imaginaire, peu probable |
-| 3 | *if* + pluperfect | *would have* + participe | passé, trop tard |
-
-</div>
 
 ## En contexte
 

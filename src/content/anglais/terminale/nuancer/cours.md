@@ -56,6 +56,8 @@ Attention à l'ordre : *He will probably come* mais *He probably won't come* (*p
 
 </div>
 
+Une bonne argumentation se fait en deux temps. On **concède** d'abord l'idée adverse (*Admittedly, … / It is true that … / Granted, …*), puis on la **réfute** avec un connecteur fort (*Nevertheless, … / Even so, … / That said, …*). *Admittedly, video games can be addictive. **Nevertheless**, they also develop problem-solving skills.* Le correcteur y voit un esprit qui pèse les arguments au lieu d'asséner une opinion.
+
 ## Éviter les généralisations
 
 Au lieu de *All young people are addicted to their phones*, préfère :
@@ -70,7 +72,6 @@ Au lieu de *All young people are addicted to their phones*, préfère :
 - Moyen : *I believe that…, In my view…*
 - Prudent : *I tend to think that…, I'm not entirely sure, but…*
 
-
 ## Les adverbes pour moduler un jugement
 
 Dans un essai, on évite les affirmations trop tranchées. On place un adverbe devant l'adjectif ou le verbe :
@@ -80,15 +81,6 @@ Dans un essai, on évite les affirmations trop tranchées. On place un adverbe d
 - généraliser avec prudence : ***generally, in most cases, on the whole, tend to***.
 
 *Social media **tend to** isolate young people* est plus défendable que *Social media isolate young people*.
-
-## Concéder avant de réfuter
-
-Une bonne argumentation reconnaît d'abord l'idée adverse, puis la dépasse :
-
-1. **Concéder** : *Admittedly, … / It is true that … / Granted, …*
-2. **Réfuter** : *Nevertheless, … / Even so, … / That said, …*
-
-*Admittedly, video games can be addictive. **Nevertheless**, they also develop problem-solving skills.*
 
 ## Exprimer son degré d'accord
 
