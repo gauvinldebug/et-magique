@@ -58,6 +58,21 @@ Les caractères dépendent aussi souvent de **plusieurs gènes** et de l'**envir
 
 Pour grandir et réparer les tissus, les cellules se divisent par **mitose**. Avant de se diviser, la cellule **copie** ses chromosomes ; puis elle sépare les copies en deux cellules filles. Chaque cellule fille reçoit **exactement les mêmes 46 chromosomes** que la cellule mère. Toutes les cellules d'un individu ont donc la même information génétique.
 
+## Exemple guidé : prévoir un groupe sanguin
+
+La mère est de groupe A et porte les allèles A et O. Le père est de groupe B et porte les allèles B et O. Quels groupes sanguins peuvent avoir leurs enfants ?
+
+1. **Les gamètes** : chaque parent transmet un seul allèle de la paire, au hasard. La mère donne A ou O ; le père donne B ou O.
+2. **Les combinaisons possibles** : A et B, A et O, O et B, O et O. Chacune a une chance sur quatre.
+3. **Les groupes** : l'allèle O ne s'exprime pas face à A ou B (A et B sont dominants sur O), mais A et B s'expriment tous les deux quand ils sont ensemble. On obtient donc :
+   - A et B : groupe **AB** ;
+   - A et O : groupe **A** ;
+   - B et O : groupe **B** ;
+   - O et O : groupe **O**.
+4. **Conclusion** : <mark>ces parents de groupes A et B peuvent avoir des enfants des quatre groupes</mark>. Un enfant de groupe O n'a rien d'étonnant : il a simplement reçu l'allèle O de chacun de ses parents.
+
+C'est le même raisonnement pour tous les caractères : on écrit les allèles de chaque parent, on fait toutes les combinaisons de gamètes, puis on se demande quel allèle s'exprime.
+
 ## Document : la découverte de la trisomie 21
 
 En 1959, en France, Jérôme Lejeune, Marthe Gautier et Raymond Turpin publient leur observation du caryotype d'enfants porteurs de ce qu'on appelait alors le « mongolisme ». Ils comptent **47 chromosomes** au lieu de 46 : il y a **trois** chromosomes 21 au lieu de deux.
