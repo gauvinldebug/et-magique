@@ -73,6 +73,14 @@ Après **cuando** pour parler du futur, l'espagnol n'utilise **pas** le futur, m
 
 *Dentro de diez años, tendré veinticinco años. Viviré en una gran ciudad, quizás Buenos Aires. Trabajaré como periodista y podré viajar por todo el mundo. Tendré un perro y saldré a correr cada mañana. ¿Y tú? ¿Cómo será tu vida?*
 
+**Ce qu'il faut remarquer.**
+
+- *tendré, podré, saldré* : trois irréguliers, avec un radical modifié (*tendr-, podr-, saldr-*) mais les terminaisons habituelles.
+- *viviré, trabajaré* : verbes réguliers, l'infinitif entier plus la terminaison, avec l'accent écrit.
+- *¿Cómo será tu vida?* : le futur de *ser*, régulier (*ser* + *-á*).
+
+Le texte projette une vie lointaine et incertaine (*dentro de diez años, quizás*) : c'est le domaine du futur simple. Pour un projet de ce soir, on aurait plutôt dit *voy a salir*.
+
 ## Les pièges
 
 - *Teneré* et *poderé* n'existent pas : **tendré**, **podré**.

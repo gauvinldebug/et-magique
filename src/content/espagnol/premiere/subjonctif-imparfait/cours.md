@@ -71,6 +71,16 @@ Il existe une seconde forme en **-se** (*hablase, comiese*), de même sens, plus
 
 Tous les verbes principaux sont au passé (*querían, pedían, soñaba*) ou au conditionnel (*gustaría*) : le subjonctif est à l'imparfait.
 
+**Le raisonnement, verbe par verbe.**
+
+- *querían que estudiara* : le verbe principal exprime une volonté au passé (imparfait), donc subjonctif imparfait. *Estudiara* vient de *estudiaron*, moins *-ron*, plus *-ra*.
+- *me pedían que sacara… y que no saliera* : demande au passé ; *saliera* vient de *salieron*.
+- *soñaba con que me dejaran* : souhait au passé.
+- *me gustaría que comprendieran* : le conditionnel entraîne lui aussi le subjonctif imparfait, même si l'on parle d'aujourd'hui.
+- *hice bien* : ici, pas de subjonctif, car le narrateur affirme un fait réel.
+
+La règle de concordance est mécanique : verbe principal au passé ou au conditionnel, subjonctif à l'imparfait.
+
 ## Les pièges
 
 - *Quería que vengas* est faux : avec un verbe au passé, **vinieras**.

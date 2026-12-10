@@ -65,6 +65,14 @@ Cette distinction est surtout respectée en **Espagne** (sauf dans certaines ré
 
 *Este verano* (période qui vient de se terminer mais que l'on considère encore comme proche) → perfecto ; *el verano pasado* → indefinido.
 
+**Le raisonnement.** La question à se poser n'est pas « l'action est-elle terminée ? », car toutes les actions de ce texte le sont, mais « la **période** dans laquelle elle se situe est-elle terminée pour celui qui parle ? ».
+
+- *Este verano ha sido, he conocido, he aprendido* : la personne parle d'un été qui vient de finir et qu'elle vit encore comme proche, presque présent : *perfecto*.
+- *El verano pasado me quedé, no hice* : l'été dernier est une période close, coupée du présent : *indefinido*.
+- *¿Has viajado este año?* : l'année en cours n'est pas finie : *perfecto*.
+
+Les marqueurs de temps aident beaucoup : *hoy, esta semana, este año, nunca, ya* appellent le *perfecto* ; *ayer, el año pasado, en 2020, hace dos días* appellent l'*indefinido*.
+
 ## Les pièges
 
 - *Ayer he comido* est incorrect en Espagne : avec *ayer*, **indefinido** : *ayer comí*.

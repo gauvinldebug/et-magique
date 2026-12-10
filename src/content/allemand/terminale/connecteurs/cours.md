@@ -61,6 +61,16 @@ Ils expriment la même idée, mais pas avec la même construction :
 
 *Viele Jugendliche verbringen täglich mehrere Stunden in sozialen Netzwerken. Einerseits können sie dort mit Freunden in Kontakt bleiben, außerdem finden sie viele Informationen. Andererseits ist die Gefahr groß, abhängig zu werden, weil die Apps genau dafür gemacht sind. Obwohl die meisten das wissen, verbringen sie trotzdem viel Zeit online. Deshalb sollte man schon in der Schule darüber sprechen.*
 
+**Ce qu'il faut remarquer.**
+
+- *Einerseits können sie* et *Andererseits ist* : adverbes de liaison qui comptent comme premier élément, donc verbe conjugué juste après.
+- *außerdem finden sie* : même famille, même inversion.
+- *weil die Apps genau dafür gemacht sind* : conjonction de subordination, verbe conjugué rejeté à la fin.
+- *Obwohl die meisten das wissen, verbringen sie trotzdem* : la subordonnée avec *obwohl* occupe la 1re place, donc le verbe principal suit immédiatement ; *trotzdem* renforce la concession.
+- *Deshalb sollte man* : adverbe de conséquence, inversion.
+
+Le paragraphe suit un plan clair, avantages, inconvénients, conclusion, et chaque étape est signalée par un connecteur : c'est ce qui rend une argumentation facile à suivre.
+
 ## Les pièges
 
 - *Deshalb ich bleibe* est faux : adverbe en tête, inversion : **deshalb bleibe ich**.

@@ -58,6 +58,17 @@ pdf:
 
 *En mi pueblo, se vive tranquilamente y se conoce a todo el mundo. El año pasado nos robaron el coche y todos se pusieron muy nerviosos. Mi vecino, que era tímido, se volvió desconfiado. Su hijo, en cambio, se hizo policía y llegó a ser comisario.*
 
+**Le raisonnement, phrase par phrase.**
+
+- *se vive tranquilamente, se conoce a todo el mundo* : « on » désigne les gens en général, sans exclure le narrateur : tournure en *se*.
+- *nos robaron el coche* : « on nous a volé la voiture ». « On » désigne des voleurs inconnus, qui n'incluent pas le narrateur : 3e personne du pluriel.
+- *se pusieron muy nerviosos* : « devenir » pour un changement d'humeur passager : *ponerse*.
+- *se volvió desconfiado* : changement de caractère profond et durable : *volverse*.
+- *se hizo policía* : changement par un choix ou un effort (une profession) : *hacerse*.
+- *llegó a ser comisario* : aboutissement d'un long parcours : *llegar a ser*.
+
+Avant de traduire « on » ou « devenir », il faut toujours se demander **qui** est derrière le « on » et **quel type** de changement exprime « devenir ».
+
 ## Les pièges
 
 - *On m'a volé* ne se dit pas *se me robó* : **me robaron**.

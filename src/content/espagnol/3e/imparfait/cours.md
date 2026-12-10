@@ -69,6 +69,15 @@ Quand un film commence, on voit d'abord le **décor** : il faisait nuit, il pleu
 
 Tout est au décor et aux habitudes : *tenía, vivía, era, iba, jugábamos, contaba*.
 
+**Ce qu'il faut remarquer.**
+
+- *tenía, vivía* : verbes en *-er* et *-ir*, terminaison *-ía* avec accent.
+- *era* et *iba* : deux des trois irréguliers (*ser*, *ir*).
+- *jugábamos* : verbe en *-ar* à la personne *nosotros*, avec l'accent sur *-ábamos*.
+- *todos los días, por las tardes* : ces expressions annoncent une **habitude**, ce qui appelle l'imparfait.
+
+Si l'on ajoutait un événement unique (*un día, mi abuelo me regaló una bicicleta*), il serait au passé simple : l'imparfait pose le décor, le passé simple fait avancer l'histoire.
+
 ## Les pièges
 
 - *Íbamos* et *éramos* portent un **accent écrit**.

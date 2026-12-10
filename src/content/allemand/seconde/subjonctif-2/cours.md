@@ -74,6 +74,16 @@ Pour un irréel dans le passé (« si j'avais su, je serais venu ») : **hätte 
 
 *Wenn ich ein Jahr frei hätte, würde ich um die Welt reisen. Ich würde zuerst nach Neuseeland fliegen, denn dort könnte ich wandern und surfen. Es wäre toll, wenn mein bester Freund mitkommen könnte. Letztes Jahr hätte ich die Chance gehabt, aber ich hatte kein Geld.*
 
+**Ce qu'il faut remarquer.**
+
+- *Wenn ich ein Jahr frei hätte* : condition irréelle (je n'ai pas cette année libre), avec la forme propre *hätte* ; le verbe conjugué est à la fin de la subordonnée.
+- *würde ich… reisen* : conséquence avec *würde* + infinitif, la forme la plus courante.
+- *könnte, wäre* : pour les modaux, *sein* et *haben*, on emploie les formes propres plutôt que *würde*.
+- *hätte ich die Chance gehabt* : subjonctif II **passé**, pour un regret qui ne peut plus se réaliser.
+- *ich hatte kein Geld* : retour à la réalité, à l'indicatif (prétérit).
+
+Le texte glisse de l'imaginaire (subjonctif II) au réel (indicatif) : c'est ce contraste que l'on attend dans une expression écrite sur un rêve ou un regret.
+
 ## Les pièges
 
 - *Wenn ich würde haben* est lourd : dis **wenn ich hätte**.

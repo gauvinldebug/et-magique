@@ -64,6 +64,16 @@ Avec les adverbes : *bien → mejor*, *mal → peor* : *Cantas mejor que yo.*
 
 Comparer deux villes : *Barcelona es más grande que Valencia, pero Valencia es menos cara. Las playas de Valencia son tan bonitas como las de Barcelona. Para mí, la mejor ciudad de España es Valencia: ¡la paella es riquísima!*
 
+**Ce qu'il faut remarquer.**
+
+- *más grande que* : supériorité, avec *que* devant le second élément.
+- *menos cara* : infériorité ; *cara* s'accorde avec *Valencia*, féminin.
+- *tan bonitas como* : égalité avec un adjectif, donc *tan… como* ; *bonitas* s'accorde avec *las playas*.
+- *la mejor ciudad de España* : superlatif relatif avec l'irrégulier *mejor* (et non *más buena*), et *de* pour le groupe de comparaison.
+- *riquísima* : superlatif absolu de *rica*, avec le changement d'orthographe *c → qu* pour garder le son [k].
+
+En un seul petit texte, on a utilisé les trois comparatifs et les deux superlatifs : c'est exactement ce qu'on attend dans une expression écrite qui compare deux lieux.
+
 ## Les pièges
 
 - *Más bueno* se dit **mejor**, *más malo* se dit **peor**.

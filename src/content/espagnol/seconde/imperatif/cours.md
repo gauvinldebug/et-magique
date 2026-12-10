@@ -74,6 +74,16 @@ Une phrase pour les retenir : *Di, haz, ve, pon, sal, sé, ten, ven.*
 
 Une recette : *Corta las patatas en rodajas. Pon aceite en la sartén y caliéntalo. Añade las patatas y remuévelas para que no se quemen. Después, bate los huevos, mézclalos con las patatas y espera cinco minutos. ¡No te olvides de la sal!*
 
+**Ce qu'il faut remarquer.**
+
+- *Corta, añade, bate, mezcla, espera* : impératifs réguliers à *tú*, identiques à la 3e personne du présent.
+- *Pon* : un des huit irréguliers à *tú* (*poner → pon*).
+- *caliéntalo, remuévelas, mézclalos* : à l'impératif positif, le pronom se **colle** à la fin du verbe, et un accent écrit apparaît pour garder l'accent tonique à sa place.
+- *¡No te olvides!* : à l'impératif négatif, on utilise le **subjonctif** (*olvides*) et le pronom passe **devant** le verbe.
+- *para que no se quemen* : *para que* entraîne le subjonctif, comme on le verra plus tard.
+
+La recette est un bon exercice : tous les verbes sont des ordres, positifs ou négatifs, souvent avec un pronom.
+
 ## Les pièges
 
 - *No habla* est faux pour une défense : **No hables** (subjonctif).

@@ -61,6 +61,15 @@ Dans une **question** (directe ou indirecte), *cuándo* porte un accent et se co
 
 Passé (*era*), habitude (*veo*), futur (*termine, tenga, conozca*) : trois situations, trois modes.
 
+**Le raisonnement, phrase par phrase.**
+
+- *Cuando era pequeña, quería* : un fait réel passé, à l'indicatif (imparfait).
+- *Cuando veo las estrellas, pienso* : une habitude, quelque chose qui arrive régulièrement et qui est réel : indicatif présent.
+- *cuando termine el bachillerato, estudiaré* : la fin du bac n'a **pas encore eu lieu** : subjonctif présent après *cuando*, et futur dans la principale. Le français dit ici « quand j'aurai fini », avec un futur : c'est une source d'erreur fréquente.
+- *En cuanto tenga* et *hasta que conozca* : même logique avec d'autres conjonctions de temps.
+
+La règle tient en une question : l'action introduite par *cuando* est-elle déjà réelle (passée ou habituelle) ou encore à venir ? Réelle, indicatif ; à venir, subjonctif.
+
 ## Les pièges
 
 - *Cuando llegarás* est faux : **cuando llegues**.
