@@ -20,44 +20,43 @@ La chauve-souris vole, comme le pigeon. La baleine nage, comme le requin. Pourta
 
 ## L'idée : les boîtes dans des boîtes
 
-Imagine une grande boîte « animaux ». Dedans, une boîte plus petite « animaux avec un squelette intérieur ». Dedans encore, une boîte « animaux avec des poils ». Chaque boîte rassemble ceux qui partagent un même **attribut** (un caractère). Plus deux animaux sont dans les mêmes petites boîtes, plus ils sont parents.
+Imagine une grande boîte « animaux ». Dedans, une boîte plus petite « animaux avec un squelette intérieur ». Dedans encore, une boîte « animaux avec des poils ». Chaque boîte rassemble ceux qui partagent un même **attribut**, un caractère. Plus deux animaux sont dans les mêmes petites boîtes, plus ils sont parents.
 
 <div class="encadre">
 
 **Espèce** : ensemble d'êtres vivants qui se ressemblent et peuvent se reproduire entre eux en donnant des descendants eux-mêmes féconds.
+
 **Attribut** : caractère que l'on **possède** (des poils, des plumes, un squelette, des mamelles).
+
 **Groupe** : ensemble d'espèces qui partagent un ou plusieurs attributs.
 
 </div>
 
 ## Trier n'est pas classer
 
-**Trier**, c'est ranger selon un critère choisi, souvent pratique : les animaux qui volent, ceux qui nagent, ceux qui sont dangereux. Le tri change selon la personne.
+**Trier**, c'est ranger selon un critère choisi, souvent pratique : les animaux qui volent, ceux qui nagent, ceux qui sont dangereux. Le tri change selon la personne qui le fait.
 
 **Classer**, en sciences, c'est regrouper les êtres vivants selon les **attributs qu'ils possèdent**, observés sur leur corps. Deux règles :
 
-<div class="etape o">
+- On ne tient compte que de ce que l'animal **a**, jamais de ce qu'il **n'a pas** : « sans pattes » n'est pas un attribut.
+- On ne classe pas selon ce qu'il **fait** (voler, nager) ni selon l'endroit où il vit.
 
-- On ne tient compte que de ce que l'animal **a**, jamais de ce qu'il **n'a pas** (« sans pattes » n'est pas un attribut).
-- On ne classe pas selon ce qu'il **fait** (voler, nager) ni selon où il vit.
+## Des groupes emboîtés
+
+<div class="encadre">
+
+| Attribut | Groupe qu'il définit |
+|---|---|
+| squelette interne et colonne vertébrale | vertébrés |
+| quatre membres | tétrapodes |
+| poils et mamelles | mammifères |
+| plumes | oiseaux |
+| squelette externe, pattes articulées | arthropodes |
+| six pattes, corps en trois parties | insectes |
 
 </div>
 
-## Quelques groupes
-
-| Groupe | Attribut partagé |
-|---|---|
-| Vertébrés | squelette intérieur avec colonne vertébrale |
-| Tétrapodes | quatre membres |
-| Mammifères | poils et mamelles |
-| Oiseaux | plumes |
-| Arthropodes | squelette extérieur, pattes articulées |
-
-Les groupes s'emboîtent : un chat est un mammifère, donc un tétrapode, donc un vertébré.
-
-## Ce que dit la classification
-
-Si deux espèces partagent beaucoup d'attributs, c'est qu'elles les ont hérités d'un **ancêtre commun**. La classification montre donc des **liens de parenté**. Le chat est plus proche de la baleine (poils, mamelles) que la baleine ne l'est du requin. Les membres de la baleine sont devenus des nageoires, mais ses os de nageoire ressemblent à ceux d'une main.
+Les groupes sont **emboîtés** comme des poupées russes : tous les mammifères sont des tétrapodes, tous les tétrapodes sont des vertébrés. Un être vivant appartient donc à plusieurs groupes à la fois. Le chat est un vertébré, un tétrapode et un mammifère. La baleine aussi : elle vit dans l'eau, mais elle a des mamelles et respire de l'air. De même, tous les insectes sont des arthropodes, mais l'araignée, arthropode à huit pattes, n'est pas un insecte.
 
 ## Observation : la nageoire de la baleine
 
@@ -70,44 +69,22 @@ Sur un squelette de baleine, la nageoire avant contient un humérus, deux os de 
 
 **Ce que montre cette observation** : l'apparence (la forme de poisson) trompe. Ce sont les attributs anatomiques qui révèlent la parenté. La baleine est un mammifère adapté à l'eau.
 
-
-## Des attributs, pas des ressemblances vagues
-
-Pour classer, on ne se fie pas à l'aspect général ou au milieu de vie, mais à des **attributs** précis : des caractères qu'un être vivant **possède** (on ne classe jamais sur l'absence de quelque chose).
-
-<div class="encadre">
-
-| Attribut | Groupe qu'il définit |
-|---|---|
-| squelette interne avec colonne vertébrale | vertébrés |
-| quatre membres | tétrapodes |
-| poils et mamelles | mammifères |
-| plumes | oiseaux |
-| six pattes, corps en trois parties | insectes |
-
-</div>
-
-## Des groupes emboîtés
-
-Les groupes sont **emboîtés** comme des poupées russes : tous les mammifères sont des tétrapodes, tous les tétrapodes sont des vertébrés. Un être vivant appartient donc à plusieurs groupes à la fois.
-
-Le chat, par exemple, est un vertébré, un tétrapode et un mammifère. La baleine aussi : elle vit dans l'eau, mais elle a des mamelles et respire de l'air. Elle est plus proche du chat que du requin.
-
 ## Ce que montre la classification
 
-Deux êtres vivants qui partagent beaucoup d'attributs sont **proches parents** : ils descendent d'un ancêtre commun récent. La classification ne décrit pas seulement des ressemblances, elle raconte une **histoire de parenté**.
+Si deux espèces partagent beaucoup d'attributs, c'est qu'elles les ont hérités d'un **ancêtre commun**. La classification ne décrit donc pas seulement des ressemblances : elle montre des **liens de parenté**. Le chat est plus proche de la baleine (poils, mamelles) que la baleine ne l'est du requin. Les membres avant de la baleine sont devenus des nageoires, mais ils ont gardé les os d'un bras.
 
 ## Les pièges des groupes « faux »
 
-Les « poissons » ou les « animaux volants » ne sont pas de vrais groupes de classification : la chauve-souris (mammifère), le moineau (oiseau) et le papillon (insecte) volent tous, mais ce caractère est apparu séparément.
+Les « animaux volants » ne forment pas un vrai groupe de classification. La chauve-souris (mammifère), le moineau (oiseau) et le papillon (insecte) volent tous, mais leurs ailes sont construites très différemment : ce caractère est apparu séparément dans chaque lignée. De la même façon, « les animaux aquatiques » mélangent des poissons, des mammifères comme la baleine et des mollusques comme la pieuvre.
 
 ## Exemple guidé
 
-Classe : pigeon, chauve-souris, araignée.
+Classe le pigeon, la chauve-souris et l'araignée.
 
-1. Squelette intérieur ? Pigeon, chauve-souris : vertébrés. L'araignée a un squelette extérieur et des pattes articulées : arthropode.
-2. Plumes ? Seul le pigeon : oiseau.
-3. Poils et mamelles ? La chauve-souris : mammifère.
+1. **Squelette intérieur ?** Le pigeon et la chauve-souris en ont un : ce sont des vertébrés. L'araignée a un squelette extérieur et des pattes articulées : c'est un arthropode.
+2. **Plumes ?** Seul le pigeon : c'est un oiseau.
+3. **Poils et mamelles ?** La chauve-souris : c'est un mammifère.
+4. **Conclusion** : <mark>la chauve-souris est plus proche du chat que du pigeon</mark>, même si elle vole comme lui.
 
 ## Retour au problème
 
