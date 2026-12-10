@@ -55,6 +55,20 @@ Une **problématique** la formule à partir du document : *¿En qué medida el a
 
 </div>
 
+## Exemple guidé
+
+**Le document.** On te présente une reproduction de *Guernica*, peint par Pablo Picasso en 1937, avec la consigne : *Presenta el documento y explica su mensaje.*
+
+**Étape 1 : identifier.** *Es un cuadro de Pablo Picasso, pintado en 1937, durante la guerra civil española. Representa el bombardeo de la ciudad vasca de Guernica por la aviación alemana, aliada de Franco.*
+
+**Étape 2 : décrire ce qui compte.** *El cuadro es enorme y está pintado en blanco, negro y gris, como una foto de periódico. Vemos a una madre que grita con su hijo muerto en brazos, un caballo herido, un soldado roto en el suelo y casas en llamas.*
+
+**Étape 3 : rattacher à l'axe.** *Este documento se relaciona con el eje « Arte y poder », porque un artista utiliza su obra para denunciar la violencia de un poder militar.*
+
+**Étape 4 : poser une problématique et répondre.** *¿Puede una obra de arte luchar contra la guerra?* *Picasso no muestra a los aviones sino a las víctimas: quiere que el espectador sienta el dolor. El cuadro se convirtió en un símbolo universal contra la guerra; Picasso no quiso que llegara a España mientras no volviera la democracia, y solo llegó en 1981.*
+
+**Pourquoi ça marche** : on part du concret (ce que montre le tableau), on monte vers l'axe et la problématique, et on finit par un fait précis qui prouve qu'on connaît le contexte. Le même schéma s'applique à un texte, une affiche ou une vidéo.
+
 ## Vocabulaire utile
 
 *la identidad, las raíces* (les racines), *denunciar, reivindicar* (revendiquer), *la memoria histórica, los desaparecidos, la dictadura, la desigualdad, los pueblos indígenas, la frontera, la emigración, el exilio.*

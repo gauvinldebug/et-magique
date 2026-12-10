@@ -66,6 +66,18 @@ suivant: traduire-on
 
 *Mañana salgo para Lima por motivos de trabajo. Voy a viajar por toda la costa durante una semana. He comprado un billete por 600 euros. Antes de irme, tengo que terminar un informe para mi jefe. ¡Por suerte, mi hermano cuidará de mi gato! Para mí, viajar es lo mejor del mundo.*
 
+**Le raisonnement, emploi par emploi.**
+
+- *salgo para Lima* : la **destination**, le point d'arrivée : *para*.
+- *por motivos de trabajo* : la **cause**, ce qui pousse à partir : *por*.
+- *viajar por toda la costa* : le **lieu traversé**, on se déplace à travers : *por*.
+- *por 600 euros* : l'**échange**, le prix payé contre quelque chose : *por*.
+- *un informe para mi jefe* : le **destinataire** : *para*.
+- *Por suerte* : expression figée (heureusement).
+- *Para mí* : le **point de vue**, « selon moi » : *para*.
+
+Une image aide à choisir : *para* regarde vers l'avant, vers un but, une destination, un destinataire ; *por* regarde vers l'origine ou le chemin, une cause, un passage, un échange.
+
 ## Les pièges
 
 - « Merci pour » se dit **gracias por**, jamais *gracias para*.

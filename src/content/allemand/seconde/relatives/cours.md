@@ -69,6 +69,16 @@ La préposition se place **devant** le pronom, et c'est elle qui impose le cas :
 
 *Berlin ist eine Stadt, die ich sehr liebe. Mein Cousin, der dort studiert, hat mir die Stadt gezeigt. Die Mauer, die die Stadt bis 1989 teilte, ist heute fast verschwunden. Wir haben ein Museum besucht, dessen Ausstellung über die DDR sehr interessant war. Die Leute, mit denen ich gesprochen habe, waren sehr freundlich.*
 
+**Ce qu'il faut remarquer.**
+
+- *eine Stadt, die ich liebe* : *die* reprend *Stadt* (féminin) et est **complément** de *liebe* : accusatif féminin, *die*. Le verbe conjugué part à la fin.
+- *Mein Cousin, der dort studiert* : *der* est **sujet** : nominatif masculin.
+- *Die Mauer, die die Stadt … teilte* : le premier *die* est le pronom relatif sujet, le second l'article de *Stadt*.
+- *ein Museum, dessen Ausstellung* : *dessen* exprime la possession (dont l'exposition), pour un antécédent masculin ou neutre.
+- *Die Leute, mit denen ich gesprochen habe* : la préposition *mit* se place **devant** le relatif, qui prend le cas qu'elle impose (datif pluriel : *denen*).
+
+Pour choisir le pronom, deux questions : quel est le **genre et le nombre** de l'antécédent ? Quelle est la **fonction** du pronom dans la relative ?
+
 ## Les pièges
 
 - *Der Mann, den dort steht* est faux : le pronom est sujet, **der**.

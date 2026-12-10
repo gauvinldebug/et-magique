@@ -69,6 +69,16 @@ L'adjectif après un article prend **-en** au génitif : *die Farbe des alten Ha
 
 *Berlin ist die Hauptstadt Deutschlands. Während des Kalten Krieges war die Stadt geteilt. Die Mauer, ein Symbol der Teilung Europas, fiel am 9. November 1989. Trotz der vielen Veränderungen erinnern heute noch Reste der Mauer an diese Zeit. Wegen ihrer Geschichte zieht die Stadt viele Touristen an.*
 
+**Ce qu'il faut remarquer.**
+
+- *die Hauptstadt Deutschlands* : avec un nom propre de pays, le génitif se forme simplement par un *-s*, placé après le nom qu'il complète.
+- *während des Kalten Krieges* : *während* est suivi du génitif ; nom masculin, donc *des* et *-es* à la fin du nom.
+- *ein Symbol der Teilung Europas* : *der* est ici l'article génitif féminin (*die Teilung*), et *Europas* un second génitif.
+- *trotz der vielen Veränderungen* : *trotz* + génitif pluriel, article *der*.
+- *wegen ihrer Geschichte* : *wegen* + génitif, possessif féminin *ihrer*.
+
+Le génitif est surtout utilisé à l'écrit et dans la langue soutenue. À l'oral, on entend souvent *von* + datif (*die Hauptstadt von Deutschland*) ou *wegen* + datif, mais dans une copie de lycée, le génitif est attendu.
+
 ## Les pièges
 
 - *Das Auto des Vater* est faux : il faut le **-s** : *des Vaters*.

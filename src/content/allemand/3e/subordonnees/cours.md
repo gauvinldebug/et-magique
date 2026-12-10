@@ -73,6 +73,15 @@ En allemand, une subordonnée est **toujours** séparée de la principale par un
 
 *Ich lerne Deutsch, weil ich später in Österreich studieren möchte. Als ich zwölf war, habe ich Wien besucht. Wenn ich an diese Reise denke, bin ich immer noch begeistert. Meine Lehrerin sagt, dass ich gute Fortschritte mache.*
 
+**Ce qu'il faut remarquer.**
+
+- *weil ich später in Österreich studieren möchte* : après *weil*, le verbe conjugué (*möchte*) est rejeté **tout à la fin**, après l'infinitif.
+- *Als ich zwölf war, habe ich Wien besucht* : *als* pour un événement unique du passé. La subordonnée est placée en tête : elle occupe la première place, donc le verbe de la principale (*habe*) vient juste après la virgule.
+- *Wenn ich an diese Reise denke, bin ich…* : *wenn* pour une situation qui se répète (chaque fois que), même construction verbe-virgule-verbe.
+- *dass ich gute Fortschritte mache* : *dass*, verbe à la fin.
+
+La règle à retenir : dans une subordonnée, le verbe conjugué est à la fin ; si la phrase commence par la subordonnée, les deux verbes se retrouvent face à face de part et d'autre de la virgule.
+
 ## Les pièges
 
 - *…, weil ich bin krank* est faux : **weil ich krank bin**.
