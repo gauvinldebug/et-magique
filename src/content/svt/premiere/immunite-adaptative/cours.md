@@ -39,6 +39,8 @@ Les **lymphocytes B** et **T** portent chacun un **récepteur** unique, capable 
 
 </div>
 
+Comment avoir des millions de récepteurs différents avec un nombre limité de gènes ? Pendant la formation de chaque lymphocyte, dans la moelle osseuse ou le thymus, des morceaux de gènes sont **recombinés au hasard**, un peu comme on tire des pièces de plusieurs tas pour fabriquer une clé. Chaque lymphocyte obtient ainsi un récepteur unique. Ceux dont le récepteur reconnaît les molécules de notre propre corps sont éliminés : c'est ce qui évite, normalement, que le système immunitaire nous attaque.
+
 ## Les étapes de la réponse
 
 1. **Présentation** : les cellules dendritiques apportent les antigènes du microbe aux ganglions lymphatiques.
@@ -58,6 +60,17 @@ Les **lymphocytes B** et **T** portent chacun un **récepteur** unique, capable 
 Un **vaccin** provoque ce premier contact sans la maladie, avec un antigène rendu inoffensif (microbe tué ou atténué, protéine, ARN messager qui fait fabriquer une protéine du virus). Les **rappels** renforcent la mémoire.
 
 Quand une grande partie de la population est vaccinée, le microbe circule mal : même les personnes non vaccinées (nourrissons, malades) sont protégées. C'est l'**immunité de groupe**.
+
+## Exemple guidé : réponse primaire et réponse secondaire
+
+On mesure la quantité d'anticorps dans le sang d'une souris après deux injections du même antigène, à un mois d'intervalle.
+
+1. **Après la première injection** : les anticorps n'apparaissent qu'au bout d'une semaine environ et culminent vers deux semaines, à un niveau modeste. C'est la **réponse primaire** : il a fallu sélectionner les rares lymphocytes B compatibles, puis les multiplier.
+2. **Après la deuxième injection** : les anticorps apparaissent en deux ou trois jours et atteignent un niveau bien plus élevé, souvent dix à cent fois plus, qui se maintient plus longtemps. C'est la **réponse secondaire**.
+3. **Explication** : <mark>les lymphocytes mémoire formés lors du premier contact sont plus nombreux et réagissent plus vite</mark>. La phase de sélection est presque supprimée.
+4. **Contrôle** : si la deuxième injection contient un antigène **différent**, on obtient une nouvelle réponse primaire. La mémoire est donc **spécifique**.
+
+C'est exactement le principe du vaccin et de ses rappels.
 
 ## Document : l'expérience de Jenner
 

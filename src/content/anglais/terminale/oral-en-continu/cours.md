@@ -77,6 +77,14 @@ Quand tu cherches un mot, ne te tais pas et ne passe pas au français. Utilise d
 
 *Today I'm going to talk about a photograph by Dorothea Lange called "Migrant Mother", taken in 1936 in California. It shows a poor woman with her children during the Great Depression. This document can be linked to the theme "Art and Power", because it raises the question of whether a photograph can change politics. First, I will describe the picture, then I'll explain its context, and finally I'll discuss its impact.*
 
+Pourquoi cette introduction fonctionne : elle donne la **nature** du document, son **auteur**, sa **date** et son **lieu** dès la première phrase ; elle le relie à un **axe** du programme ; elle pose une **question** ; elle annonce un **plan en trois temps** avec *first, then, finally*. L'auditeur sait où il va.
+
+La suite pourrait être :
+
+*Let's start with the description. In the foreground, a woman is staring into the distance with a worried look. Two children are hiding their faces on her shoulders, so we cannot see them. Now, let's move on to the context. In the 1930s, thousands of farm workers lost everything and travelled to California to find work. This photograph was published in a newspaper and the government sent food to the camp. To sum up, this picture shows that art can have political power: one image made people aware of a whole social crisis.*
+
+Repère les **transitions** : *Let's start with*, *Now, let's move on to*, *To sum up*. Ce sont elles qui rendent l'oral facile à suivre, même avec un vocabulaire simple.
+
 ## Les pièges
 
 - Lire ses notes donne un ton monotone : garde seulement des **mots-clés**.

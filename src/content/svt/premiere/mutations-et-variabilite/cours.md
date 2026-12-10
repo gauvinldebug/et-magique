@@ -78,6 +78,15 @@ On étale des levures *ade2*, qui forment des colonies rouges, sur plusieurs bo�
 
 **Ce que montre ce document** : les UV tuent une partie des levures et en font muter d'autres. Les colonies blanches portent une nouvelle mutation, transmise à toutes leurs cellules filles. Plus l'exposition est longue, plus l'ADN est endommagé.
 
+## Exemple guidé : lire l'effet d'une mutation
+
+Voici le début d'un ARN messager, lu codon par codon : AUG GCU UGG AAA. Avec le code génétique, il donne la séquence Met, Ala, Trp, Lys. Que devient la protéine après chacune de ces mutations ?
+
+1. **Substitution silencieuse** : GCU devient GCC. GCC code aussi l'alanine : la protéine est **inchangée**. Le code génétique est redondant, plusieurs codons codent le même acide aminé.
+2. **Substitution qui crée un codon stop** : UGG devient UGA. UGA est un codon **stop** : la traduction s'arrête après Met, Ala. La protéine est **tronquée** et probablement non fonctionnelle.
+3. **Délétion** : on supprime le G de GCU. La lecture se fait toujours par trois, à partir du début : AUG CUU GGA AA… La séquence devient Met, Leu, Gly… Tous les acides aminés qui suivent sont changés : c'est le **décalage du cadre de lecture**.
+4. **Conclusion** : <mark>l'effet d'une mutation dépend de sa nature et de sa place</mark>, pas seulement du nombre de nucléotides touchés. Une seule lettre supprimée peut être plus grave qu'une lettre remplacée.
+
 ## Retour au problème
 
 <mark>Les mutations viennent d'erreurs de copie rares et d'agents qui abîment l'ADN</mark>, comme les UV ou certaines substances. La plupart sont réparées. Celles qui restent peuvent dérégler une cellule, d'où le danger, ou créer un nouvel allèle transmis à la descendance si elles touchent les cellules reproductrices : c'est la source de la diversité.
