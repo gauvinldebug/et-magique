@@ -66,6 +66,18 @@ L'espagnol aime **répéter** le COI : *Le doy el regalo a mi madre.* (Littéral
 
 *¿Has visto la última película de Almodóvar? – Sí, la vi el sábado. – ¿Me la recomiendas? – Claro, tienes que verla. Si quieres, te presto el DVD. Mi hermano me lo regaló. Dámelo mañana cuando lo hayas visto.*
 
+**Ce qu'il faut remarquer.**
+
+- *la vi* : *la* remplace *la película*, complément direct féminin ; il se place devant le verbe conjugué.
+- *¿Me la recomiendas?* : deux pronoms, indirect (*me*) puis direct (*la*), toujours dans cet ordre.
+- *tienes que verla* : avec un infinitif, le pronom se colle à la fin.
+- *te presto* : *te*, complément indirect (à toi).
+- *me lo regaló* : indirect *me* puis direct *lo* (*el DVD*).
+- *Dámelo* : impératif positif, les deux pronoms se collent au verbe, avec un accent écrit.
+- *cuando lo hayas visto* : le pronom reste devant l'auxiliaire.
+
+Le dialogue évite toutes les répétitions de *la película* et *el DVD* : c'est à cela que servent les pronoms.
+
 ## Les pièges
 
 - *Le lo doy* est faux : **Se lo doy**.

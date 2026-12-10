@@ -67,6 +67,16 @@ En allemand, beaucoup de verbes et d'expressions sont suivis d'un infinitif pré
 
 *Ich habe vor, nach dem Abitur ein Jahr in Wien zu verbringen. Um die Sprache besser zu lernen, möchte ich bei einer Familie wohnen. Meine Eltern sparen Geld, damit ich die Reise bezahlen kann. Es ist nicht leicht, eine Wohnung zu finden, aber ich habe Lust, es zu versuchen.*
 
+**Ce qu'il faut remarquer.**
+
+- *Ich habe vor, … zu verbringen* : *vorhaben* (projeter) est suivi d'une infinitive avec *zu* ; la virgule sépare l'infinitive, et *zu* + infinitif est à la fin.
+- *Um die Sprache besser zu lernen* : but exprimé par *um … zu*, possible parce que le sujet est le même dans les deux propositions (*ich*).
+- *damit ich die Reise bezahlen kann* : but exprimé par *damit*, obligatoire ici car les sujets sont différents (*meine Eltern* sparen, *ich* bezahle).
+- *Es ist nicht leicht, eine Wohnung zu finden* : infinitive après une expression impersonnelle.
+- *Lust haben, es zu versuchen* : infinitive après un nom.
+
+La question clé pour le but : le sujet est-il le même ? Oui, *um … zu* ; non, *damit*.
+
 ## Les pièges
 
 - *Ich kann zu schwimmen* est faux : pas de *zu* après un modal.

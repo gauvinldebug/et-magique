@@ -72,6 +72,15 @@ L'espagnol a aussi un **futur simple** (*viajaré*, je voyagerai), que tu verras
 
 Projets de vacances : *El mes que viene, mi familia y yo vamos a ir a México. Vamos a visitar la capital y después vamos a pasar una semana en la playa de Cancún. Mi hermano va a aprender a bucear. Yo voy a hacer muchas fotos. ¿Y tú, qué vas a hacer?*
 
+**Ce qu'il faut remarquer.**
+
+- Chaque projet suit la même structure : *ir* conjugué + *a* + infinitif (*vamos a ir, va a aprender, voy a hacer*).
+- *vamos a ir* : « aller aller » n'est pas une faute, c'est le futur proche du verbe *ir*.
+- *el mes que viene* : l'expression de temps place le projet dans un avenir proche et décidé.
+- *¿Qué vas a hacer?* : la question se forme sans inversion, avec le point d'interrogation renversé au début.
+
+Pour enrichir ce texte, on peut ajouter des pronoms : *Voy a hacer muchas fotos y voy a enviarlas a mis amigos* (ou *las voy a enviar*).
+
 ## Les pièges
 
 - *Voy comer* est faux : n'oublie pas le **a** : *Voy a comer*.

@@ -70,6 +70,14 @@ Dans une subordonnée, *werden* passe **à la fin**, après l'infinitif : *Ich g
 
 *Nach dem Abitur werde ich ein Jahr in Kanada verbringen. Ich werde in einem Café arbeiten und Englisch lernen. Meine Eltern werden mich im Sommer besuchen. Ich glaube, dass diese Erfahrung mein Leben verändern wird.*
 
+**Ce qu'il faut remarquer.**
+
+- *werde ich… verbringen* : *werden* conjugué en 2e position, l'infinitif à la fin de la proposition. L'inversion sujet-verbe vient de *Nach dem Abitur* placé en tête.
+- *Meine Eltern werden mich… besuchen* : même construction à la 3e personne du pluriel.
+- *dass diese Erfahrung mein Leben verändern wird* : dans une subordonnée, *werden* conjugué part tout à la fin, **après** l'infinitif.
+
+Le texte parle d'un avenir lointain et de projets : le futur avec *werden* est naturel. Pour « demain je vais au cinéma », l'allemand se contenterait souvent du présent : *Morgen gehe ich ins Kino*.
+
 ## Les pièges
 
 - *Er werdet* est faux : **er wird**.

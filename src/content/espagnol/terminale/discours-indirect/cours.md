@@ -66,6 +66,16 @@ Verbes utiles : *pedir* (demander de), *decir* (dire de), *ordenar, aconsejar* (
 Discours direct : *"Mañana voy a Toledo. ¿Quieres venir? Llámame esta noche."* (dit hier par Clara)
 Discours indirect : *Clara me dijo que al día siguiente iba a Toledo. Me preguntó si quería ir y me pidió que la llamara aquella noche.*
 
+**Ce qui a changé, et pourquoi.**
+
+- *Mañana → al día siguiente* : on rapporte les paroles un autre jour, « demain » n'a plus le même sens.
+- *voy → iba* : verbe introducteur au passé (*dijo*), le présent recule à l'imparfait.
+- *¿Quieres venir? → me preguntó si quería ir* : la question totale est introduite par *si* ; *venir* devient *ir*, car le déplacement est vu depuis un autre lieu.
+- *Llámame → me pidió que la llamara* : l'ordre devient *pedir que* + subjonctif imparfait (concordance au passé), et le pronom *me* devient *la* (Clara).
+- *esta noche → aquella noche* : le démonstratif s'éloigne.
+
+On le voit : passer au discours indirect, ce n'est pas seulement changer les temps, c'est aussi adapter les personnes, les lieux et les repères de temps.
+
 ## Les pièges
 
 - *Me dijo que vengo* est faux : **que viniera** (ordre) ou **que vendría** (information future).

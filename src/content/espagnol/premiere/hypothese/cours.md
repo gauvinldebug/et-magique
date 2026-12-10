@@ -67,6 +67,10 @@ En français, après « si », on met l'**imparfait de l'indicatif** : « si j'a
 
 On passe de l'irréel présent (*pudiera… elegiría*), à l'irréel passé (*hubiera ahorrado… habría podido*), au possible (*encuentro… iré*).
 
+**Former le subjonctif imparfait.** On part de la 3e personne du pluriel du passé simple, on enlève *-ron* et on ajoute *-ra, -ras, -ra, -ramos, -rais, -ran* : *tuvieron → tuviera*, *pudieron → pudiera*, *vivieron → viviera*, *fueron → fuera*. Tous les irréguliers du passé simple se retrouvent donc au subjonctif imparfait, ce qui explique *pudiera* et *fuera*. Le chapitre sur le subjonctif imparfait détaille cette formation.
+
+**Pour s'entraîner**, on peut transformer une même idée selon les trois degrés : *Si tengo dinero, viajo* (c'est possible) ; *Si tuviera dinero, viajaría* (je n'en ai pas, j'imagine) ; *Si hubiera tenido dinero, habría viajado* (c'est trop tard). Seule la réalité de la condition change, et avec elle les temps.
+
 ## Les pièges
 
 - *Si tendría* est faux : **si tuviera**.

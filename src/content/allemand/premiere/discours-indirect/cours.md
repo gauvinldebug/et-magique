@@ -66,6 +66,10 @@ Quand la forme du subjonctif I est **identique** à l'indicatif (souvent au plur
 
 Chaque verbe au subjonctif (*habe, werde, sei, hätten, könne*) rappelle que ce sont les paroles du maire.
 
+**Pour aller plus loin.** Dans *Die Bürger hätten lange darauf gewartet*, le subjonctif I serait *haben*, identique à l'indicatif : on le remplace donc par le subjonctif II *hätten* pour que le lecteur voie bien qu'il s'agit de paroles rapportées. De même, *ob die Kosten steigen würden* : *steigen* au subjonctif I se confondrait avec l'indicatif, d'où *würden*.
+
+Le journaliste n'affirme rien lui-même : grâce au subjonctif, il signale à chaque phrase que l'information vient du maire. C'est une marque de **prudence** et d'honnêteté propre à la presse allemande.
+
 ## Les pièges
 
 - *Er sagt, er ist müde* n'est pas faux à l'oral, mais à l'écrit, préfère **er sei müde**.

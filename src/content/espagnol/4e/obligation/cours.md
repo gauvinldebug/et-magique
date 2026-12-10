@@ -72,6 +72,16 @@ Il correspond au « il faut » impersonnel français, sans sujet précis.
 
 Le règlement d'un camp de vacances : *En el campamento hay que levantarse a las ocho. Todos tenemos que ayudar a preparar la comida. Está prohibido usar el móvil por la noche. Si estás cansado, deberías hablar con un monitor. Y no tienes que llevar sábanas: el campamento las da.*
 
+**Ce qu'il faut remarquer.**
+
+- *Hay que levantarse* : la règle vaut pour **tout le monde** au camp, sans sujet précis, donc *hay que*, invariable.
+- *Todos tenemos que ayudar* : ici le sujet est précis (*todos*, nous tous), donc *tener que*, conjugué à la personne *nosotros*.
+- *Está prohibido usar* : une interdiction formelle, comme sur un panneau.
+- *Deberías hablar* : ce n'est pas une obligation mais un **conseil**, d'où le conditionnel, plus doux.
+- *No tienes que llevar* : **absence** d'obligation (tu n'es pas obligé), à ne pas confondre avec une interdiction. Pour interdire, on aurait dit *no hay que* ou *está prohibido*.
+
+Le choix de la tournure dépend toujours de la même question : qui est concerné, et s'agit-il d'une obligation, d'un conseil ou d'une interdiction ?
+
 ## Les pièges
 
 - *Tengo de estudiar* est faux : **tengo que**.

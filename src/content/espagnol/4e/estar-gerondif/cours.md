@@ -75,6 +75,16 @@ Les pronoms (*me, te, lo, la, se…*) peuvent se placer **avant estar** ou **col
 
 Il est 18 h, chez Marta : *Mi madre está cocinando, mi padre está leyendo el periódico y mi hermano está jugando a la consola. Yo estoy haciendo los deberes, pero estoy pensando en el partido de esta noche. ¡Y el perro está durmiendo en el sofá!*
 
+**Ce qu'il faut remarquer.**
+
+- *cocinando, jugando, pensando* : verbes en *-ar*, gérondif en *-ando*.
+- *leyendo* : *leer* a un radical terminé par une voyelle, d'où *-yendo*.
+- *haciendo* : verbe en *-er*, gérondif en *-iendo*.
+- *durmiendo* : *dormir* change sa voyelle *o → u* au gérondif.
+- Seul *estar* se conjugue (*está, estoy*) : le gérondif ne change jamais.
+
+Le texte décrit une scène **à un instant précis**, 18 heures : c'est exactement l'usage de *estar* + gérondif, comme si l'on décrivait une photo prise à ce moment-là.
+
 ## Les pièges
 
 - *Estoy comendo* est faux : **comiendo** (-iendo pour -er et -ir).

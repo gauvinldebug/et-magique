@@ -66,6 +66,10 @@ Certains préfixes ne se séparent **jamais** : **be-, emp-, ent-, er-, ge-, mis
 
 Repère chaque verbe et sa particule : *stehe… auf, ziehe… an, fährt… ab, kaufe… ein, sehe… fern, angerufen, mitkommen*.
 
+**Ce qu'il faut remarquer.** Au présent, dans une principale, le verbe conjugué est en 2e position et la particule part à la **fin** : *Ich stehe… auf*. Au parfait, la particule se soude au participe, avec *ge* au milieu : *angerufen* (*an* + *ge* + *rufen*). Avec un verbe de modalité, l'infinitif reste en un seul mot à la fin : *Sie will… mitkommen*.
+
+On reconnaît un verbe séparable à sa particule accentuée à l'oral (**auf**stehen, **an**rufen), qui a souvent un sens de direction (*ab* : départ, *mit* : avec, *ein* : vers l'intérieur). Les préfixes *be-, ver-, er-* ne se séparent jamais : *Ich verstehe*, pas *Ich stehe… ver*.
+
 ## Les pièges
 
 - *Ich aufstehe* est faux en phrase principale : **Ich stehe auf**.
