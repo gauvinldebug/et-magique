@@ -33,6 +33,8 @@ La France est comme une **maison dans un quartier** : elle a ses propres règles
 
 </div>
 
+L'Union européenne compte aujourd'hui **27 États**. Elle ne remplace pas la France : elle prend des décisions dans les domaines que les États lui ont confiés (marché commun, agriculture, commerce, environnement, concurrence). La **Commission européenne** propose les lois ; le **Parlement européen**, élu par les citoyens, et le **Conseil de l'UE**, où siègent les ministres des États, les votent ensemble. Les Français participent donc aux décisions, par leurs députés européens et par leur gouvernement.
+
 ## L'UE transforme le territoire français
 
 <div class="etape o">
@@ -60,7 +62,21 @@ La France rayonne au-delà de l'Europe :
 
 ## Les limites
 
-La France pèse moins qu'avant face aux États-Unis ou à la Chine. Son influence passe de plus en plus par l'UE. Son modèle et ses interventions sont parfois critiqués, notamment en Afrique.
+La France pèse moins qu'avant face aux États-Unis ou à la Chine, dont l'économie et la population sont bien plus grandes. Son influence passe de plus en plus par l'UE : c'est ensemble que les Européens négocient des accords commerciaux ou des règles sur le numérique.
+
+Son modèle et ses interventions sont parfois critiqués, notamment en Afrique, où la présence militaire française a été contestée et s'est réduite. Enfin, l'intégration européenne divise aussi les Français : certains y voient une protection et une chance, d'autres une perte de souveraineté.
+
+## Exemple guidé : un développement construit
+
+Sujet de brevet : « Montrez que l'Union européenne transforme le territoire français. »
+
+1. **Introduction** : la France est un pays fondateur de l'UE depuis 1957 ; l'Union agit sur son territoire de plusieurs façons.
+2. **Premier argument, les frontières** : les frontières intérieures sont ouvertes (espace Schengen) ; des centaines de milliers de travailleurs frontaliers vont chaque jour au Luxembourg, en Suisse ou en Allemagne ; des espaces transfrontaliers comme l'Eurométropole Lille-Kortrijk-Tournai se forment.
+3. **Deuxième argument, les transports** : tunnel sous la Manche, LGV vers Bruxelles et Londres, corridors européens financés par l'UE.
+4. **Troisième argument, les aides** : la PAC soutient les agriculteurs, les fonds régionaux financent des équipements.
+5. **Conclusion** : <mark>le territoire français s'ouvre sur ses voisins et se transforme grâce aux politiques européennes</mark>.
+
+Chaque argument est appuyé par un exemple précis et localisé : c'est ce que le correcteur attend.
 
 ## Document : la ZEE française
 
