@@ -61,22 +61,34 @@ Chaque paragraphe commence par une **phrase d'idée** qui annonce ce qu'il va di
 
 ## Étape 5 : se relire
 
-<div class="etape o">
+Garde cinq minutes à la fin. Une relecture efficace ne consiste pas à tout relire vaguement, mais à chercher **un type d'erreur à la fois**, en partant de celles qui coûtent le plus de points.
 
-- Les **accords** : le *-s* de la 3e personne, *people are*.
-- Les **temps** : present perfect avec *since / for*, prétérit avec une date.
-- L'**ordre des mots** dans les questions.
-- Les **faux amis** et les mots traduits du français.
+- **Les accords.** Le *-s* de la troisième personne du singulier au présent : ~~*he think*~~ → *he thinks*. *People* est un pluriel : ~~*people is*~~ → *people are*. *Information* et *advice* sont indénombrables : ~~*informations*~~ → *information*.
+- **Les temps.** Une date passée appelle le prétérit : ~~*I have visited London in 2023*~~ → *I visited London in 2023*. Une action qui dure jusqu'à maintenant appelle le present perfect : ~~*I live here since 2020*~~ → *I have lived here since 2020*.
+- **L'ordre des mots.** Dans une question, l'auxiliaire vient avant le sujet : *Why do teenagers use social media?* Mais pas dans une question indirecte : *I wonder why teenagers use social media.*
+- **Les faux amis et le calque du français.** *Actually* veut dire « en fait », pas « actuellement » (*currently*). On ne dit pas ~~*I am agree*~~ mais *I agree*, ni ~~*it depends of*~~ mais *it depends on*.
 
-</div>
+Si tu repères souvent la même erreur dans tes copies corrigées, note-la et cherche-la en priorité : chacun a ses fautes habituelles.
 
-## Exemple guidé : une introduction et un paragraphe
+## Exemple guidé : du sujet à la conclusion
 
 Sujet : *Should cars be banned from city centres?*
 
 *Every day, millions of cars fill the streets of our cities, causing pollution and noise. Some cities, such as Oslo, have already removed most cars from their centre. Should all cities follow this example? First, I will show the benefits of such a decision, then its limits.*
 
 *To begin with, banning cars would greatly improve air quality. Traffic is one of the main sources of air pollution in cities. What's more, streets without cars are quieter and safer for pedestrians and cyclists. For instance, after Oslo transformed many parking spaces into cycle lanes and benches, the city centre became more pleasant and lively.*
+
+**Pourquoi ce début fonctionne.** L'introduction part d'un constat concret (les embouteillages), cite un exemple réel (Oslo), pose la question du sujet avec ses propres mots, puis annonce le plan en une phrase. Le paragraphe commence par une **phrase d'idée** (*banning cars would greatly improve air quality*), l'explique, ajoute un second argument avec *What's more*, et termine par un exemple introduit par *For instance*. C'est exactement le schéma argument, explication, exemple.
+
+Le second paragraphe présente les limites, introduit par un connecteur d'opposition :
+
+*However, such a ban would not suit everyone. Elderly or disabled people, as well as those who live in the suburbs, often depend on their cars. Moreover, shops in the city centre may lose customers if access becomes too difficult. This is why many cities prefer to limit traffic rather than ban it completely, for example with low-emission zones.*
+
+Et la conclusion répond clairement, sans recopier ce qui précède :
+
+*To conclude, removing cars from city centres has real benefits for health and quality of life, but it must be done gradually and with good public transport. In my opinion, the solution is not to ban cars overnight but to make other options more attractive.*
+
+**À retenir** : la conclusion donne un **avis nuancé** et justifié. Le correcteur ne note pas ton opinion, il note la clarté avec laquelle tu la défends.
 
 ## Les pièges
 
