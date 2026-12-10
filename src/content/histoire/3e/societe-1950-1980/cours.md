@@ -69,6 +69,18 @@ En **mai 1968**, des étudiants manifestent à Paris contre une société jugée
 
 En **1973**, puis en 1979, le prix du pétrole est multiplié brutalement : ce sont les **chocs pétroliers**. La croissance ralentit, des usines ferment (sidérurgie, textile, mines), le **chômage** augmente et devient durable.
 
+## Exemple guidé : un développement construit
+
+Sujet de brevet : « Montrez que la société française change profondément entre 1950 et 1980. »
+
+1. **Introduction** : après la Seconde Guerre mondiale, la France connaît trente années de forte croissance, les Trente Glorieuses, qui transforment la vie quotidienne.
+2. **Premier argument, l'enrichissement et la consommation** : les salaires augmentent, les ménages s'équipent (réfrigérateur, télévision, voiture), les supermarchés se multiplient.
+3. **Deuxième argument, une société qui se transforme** : exode rural, urbanisation et grands ensembles, baby-boom, montée des classes moyennes et des employés.
+4. **Troisième argument, de nouvelles libertés** : Mai 1968 conteste l'autorité ; les femmes obtiennent la contraception (loi Neuwirth, 1967) et le droit à l'IVG (loi Veil, 1975).
+5. **Conclusion** : <mark>en trente ans, la France devient une société urbaine, de consommation, plus jeune et plus libre</mark>, avant que les chocs pétroliers des années 1970 n'ouvrent une période de chômage.
+
+Chaque argument s'appuie sur des exemples datés : c'est ce que le correcteur vérifie en premier.
+
 ## Document : le discours de Simone Veil
 
 > « Je voudrais tout d'abord vous faire partager une conviction de femme. Je m'excuse de le faire devant cette Assemblée presque exclusivement composée d'hommes. »
