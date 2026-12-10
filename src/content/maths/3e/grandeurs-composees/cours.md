@@ -47,30 +47,9 @@ Une **grandeur produit** est obtenue en **multipliant** deux grandeurs. Son unit
 
 </div>
 
-- **L'énergie électrique** : puissance × durée, en wattheures (Wh) ou kilowattheures (kWh). Un appareil de 1 000 W qui fonctionne une heure consomme 1 kWh.
+- **L'énergie électrique** : $E = P \times t$, puissance × durée, en wattheures (Wh) ou kilowattheures (kWh). Un radiateur de 2 000 W, soit 2 kW, qui fonctionne 3 h consomme $2 \times 3 = 6$ kWh. Le kilowattheure est l'unité des factures d'électricité.
 - **Les aires et volumes** : m × m = m², m × m × m = m³.
 - Dans les transports, le **passager-kilomètre** mesure un passager transporté sur un kilomètre.
-
-## Convertir
-
-On convertit **chaque unité séparément**, puis on recalcule.
-
-<div class="etape o">
-
-- **De km/h en m/s** : $90 \text{ km/h} = \dfrac{90\,000 \text{ m}}{3\,600 \text{ s}} = 25$ m/s. Raccourci : diviser par 3,6.
-- **De g/cm³ en kg/m³** : 1 g/cm³ $= \dfrac{0{,}001 \text{ kg}}{0{,}000\,001 \text{ m}^3} = 1\,000$ kg/m³. C'est la masse volumique de l'eau.
-- **De L/min en L/h** : on multiplie par 60, car il y a 60 minutes dans une heure.
-
-</div>
-
-
-## Convertir une vitesse
-
-Pour passer des km/h aux m/s, on convertit séparément les **kilomètres** et les **heures** :
-
-$$90\ \text{km/h} = \dfrac{90\,000\ \text{m}}{3\,600\ \text{s}} = 25\ \text{m/s}$$
-
-Raccourci : pour passer des km/h aux m/s, on **divise par 3,6** ; pour l'inverse, on **multiplie par 3,6**.
 
 ## Le débit
 
@@ -80,13 +59,17 @@ $$D = \dfrac{V}{t}$$
 
 Un robinet qui remplit un seau de 12 L en 2 min a un débit de 6 L/min. Pour remplir une baignoire de 150 L, il faut $\dfrac{150}{6} = 25$ min.
 
-## L'énergie électrique : une grandeur produit
+## Convertir
 
-L'énergie consommée par un appareil est le **produit** de sa puissance par la durée d'utilisation :
+On convertit **chaque unité séparément**, puis on recalcule.
 
-$$E = P \times t$$
+<div class="etape o">
 
-Un radiateur de 2 000 W, soit 2 kW, qui fonctionne 3 h consomme $2 \times 3 = 6$ kWh. Le **kilowattheure** est l'unité des factures d'électricité.
+- **De km/h en m/s** : $90 \text{ km/h} = \dfrac{90\,000 \text{ m}}{3\,600 \text{ s}} = 25$ m/s. Raccourci : pour passer des km/h aux m/s, on **divise par 3,6** ; pour l'inverse, on **multiplie par 3,6**.
+- **De g/cm³ en kg/m³** : 1 g/cm³ $= \dfrac{0{,}001 \text{ kg}}{0{,}000\,001 \text{ m}^3} = 1\,000$ kg/m³. C'est la masse volumique de l'eau.
+- **De L/min en L/h** : on multiplie par 60, car il y a 60 minutes dans une heure.
+
+</div>
 
 ## Une méthode pour ne pas se tromper
 

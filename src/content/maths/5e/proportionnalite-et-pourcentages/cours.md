@@ -38,21 +38,27 @@ Dans un tableau, on divise chaque nombre de la deuxième ligne par celui de la p
 
 $250 \div 4 = 62{,}5$ ; $500 \div 8 = 62{,}5$ ; $625 \div 10 = 62{,}5$. Le coefficient est 62,5.
 
-Contre-exemple : l'âge et la taille d'un enfant ne sont pas proportionnels. À 2 ans on ne mesure pas la moitié de sa taille à 4 ans.
+Le coefficient n'est pas un nombre quelconque : il a presque toujours un sens concret. Ici, 62,5 g, c'est la **farine par personne**. De même, si 1 kg de pommes coûte 2,40 €, alors 2 kg coûtent 4,80 €, 5 kg coûtent 12 € et 3,5 kg coûtent $3{,}5 \times 2{,}40 = 8{,}40$ € : le coefficient 2,40 est le **prix d'un kilogramme**. On l'obtient en divisant un prix par la masse correspondante.
+
+Contre-exemple : l'âge et la taille d'un enfant ne sont pas proportionnels. À 2 ans, on ne mesure pas la moitié de sa taille à 4 ans. Pour le montrer, un seul quotient différent des autres suffit.
 
 ## Calculer une quatrième proportionnelle
 
+Quand on connaît trois nombres d'un tableau de proportionnalité, on peut trouver le quatrième. Il y a plusieurs façons de faire, et toutes donnent le même résultat : choisis la plus simple selon les nombres.
+
 <div class="etape o">
 
-- **Le passage à l'unité** : 4 personnes, 250 g ; donc 1 personne, $250 \div 4 = 62{,}5$ g ; donc 10 personnes, $62{,}5 \times 10 = 625$ g.
-- **Le coefficient** : on multiplie le nombre de personnes par 62,5.
-- **Les propriétés de linéarité** : 10 personnes, c'est 8 + 2 personnes, donc $500 + 125 = 625$ g. Ou bien 10, c'est $4 \times 2{,}5$, donc $250 \times 2{,}5 = 625$ g.
+- **Le passage à l'unité** : 4 personnes, 250 g ; donc 1 personne, $250 \div 4 = 62{,}5$ g ; donc 10 personnes, $62{,}5 \times 10 = 625$ g. Autre exemple : 3 cahiers coûtent 4,50 €, donc 1 cahier coûte 1,50 € et 7 cahiers coûtent 10,50 €.
+- **Le coefficient** : on multiplie directement le nombre de personnes par 62,5.
+- **Les propriétés de linéarité** : 10 personnes, c'est 8 + 2 personnes, donc $500 + 125 = 625$ g (on **additionne** les colonnes). Ou bien 10, c'est $4 \times 2{,}5$, donc $250 \times 2{,}5 = 625$ g (on **multiplie** une colonne).
 
 </div>
 
-Le produit en croix, que tu verras en 4e, est une quatrième méthode.
+Le passage à l'unité marche toujours. La linéarité est souvent la plus rapide de tête quand les nombres s'y prêtent. Le produit en croix, que tu verras en 4e, est une quatrième méthode.
 
 ## Les pourcentages
+
+Un pourcentage est une proportion écrite « sur 100 » : 15 %, c'est 15 pour 100, c'est-à-dire $\dfrac{15}{100}$.
 
 <div class="encadre">
 
@@ -60,49 +66,19 @@ Prendre $t\,\%$ d'une quantité, c'est la multiplier par $\dfrac{t}{100}$.
 
 </div>
 
-- 15 % de 2 € : $2 \times \dfrac{15}{100} = 0{,}30$ €.
-- Une **réduction** de 15 % : on enlève 15 % du prix. Une **augmentation** de 15 % : on les ajoute.
-- **Calculer un pourcentage** : 6 élèves sur 24 font du judo, soit $\dfrac{6}{24} = 0{,}25 = 25\,\%$.
+**Appliquer un pourcentage.** 20 % de 45 €, c'est $45 \times \dfrac{20}{100} = 45 \times 0{,}2 = 9$ €. Et 15 % de 2 €, c'est $2 \times 0{,}15 = 0{,}30$ €. Quelques raccourcis à connaître pour le calcul mental : 50 %, c'est la moitié ; 25 %, le quart ; 10 %, on divise par 10 ; 1 %, on divise par 100.
+
+**Réduction et augmentation.** Une réduction de 15 % : on calcule 15 % du prix, puis on l'**enlève**. Une augmentation de 15 % : on calcule 15 % du prix, puis on l'**ajoute**.
+
+**Calculer un pourcentage.** Dans une classe de 25 élèves, 15 sont demi-pensionnaires. On divise la partie par le total :
+
+$$\dfrac{15}{25} = 0{,}6 = \dfrac{60}{100}$$
+
+soit **60 %**. De même, 6 élèves sur 24 font du judo : $\dfrac{6}{24} = 0{,}25$, soit 25 %. Le pourcentage permet de comparer des groupes de tailles différentes : 60 % d'une classe de 25 et 60 % d'un collège de 500, c'est la même proportion.
 
 ## Les échelles
 
 Sur une carte, les longueurs sont proportionnelles aux longueurs réelles. Une échelle de $\dfrac{1}{25\,000}$ signifie que 1 cm sur la carte représente 25 000 cm, soit 250 m, en réalité.
-
-
-## Le coefficient de proportionnalité
-
-Dans un tableau de proportionnalité, on passe d'une ligne à l'autre en multipliant toujours par le **même nombre**, le coefficient.
-
-<div class="encadre">
-
-| Masse de pommes (kg) | 1 | 2 | 5 | 3,5 |
-|---|---|---|---|---|
-| Prix (€) | 2,40 | 4,80 | 12 | 8,40 |
-
-</div>
-
-Le coefficient vaut 2,40 : c'est le **prix d'un kilogramme**. On l'obtient en divisant un prix par la masse correspondante.
-
-## Trois méthodes pour compléter un tableau
-
-- **Le passage à l'unité** : on calcule pour 1, puis on multiplie. 3 cahiers coûtent 4,50 €, donc 1 cahier coûte 1,50 € et 7 cahiers coûtent 10,50 €.
-- **Les propriétés de linéarité** : si 2 kg coûtent 4,80 € et 3 kg coûtent 7,20 €, alors 5 kg coûtent $4{,}80 + 7{,}20 = 12$ €.
-- **Le produit en croix**, qui marche toujours.
-
-## Appliquer un pourcentage
-
-Prendre 20 % d'une quantité, c'est la multiplier par $\dfrac{20}{100}$, c'est-à-dire par 0,2.
-
-- 20 % de 45 € : $45 \times 0{,}2 = 9$ €.
-- Quelques raccourcis : 50 %, c'est la moitié ; 25 %, le quart ; 10 %, on divise par 10.
-
-## Calculer un pourcentage
-
-Dans une classe de 25 élèves, 15 sont demi-pensionnaires. Le pourcentage est :
-
-$$\dfrac{15}{25} = 0{,}6 = \dfrac{60}{100}$$
-
-soit **60 %**. On divise la partie par le total, puis on multiplie par 100.
 
 ## Exemple guidé
 
