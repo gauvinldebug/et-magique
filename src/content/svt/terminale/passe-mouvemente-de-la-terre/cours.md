@@ -55,6 +55,23 @@ Quand tout l'océan a disparu, les deux continents se rencontrent. La croûte co
 - **Chevauchements** et **nappes de charriage** : des ensembles de roches glissent sur des dizaines de kilomètres et s'empilent.
 - **Racine crustale** : la croûte s'épaissit jusqu'à 50 ou 70 km sous la chaîne (contre 30 km en moyenne).
 
+## Après la collision : une chaîne qui s'use
+
+Une chaîne de montagnes ne grandit pas indéfiniment. Dès qu'elle se soulève, l'**érosion** l'attaque : le gel, la pluie, les glaciers et les rivières arrachent des débris qui s'accumulent dans les plaines et les mers voisines. Au fil des dizaines de millions d'années, les reliefs s'abaissent et s'arrondissent. Le Massif central ou le Massif armoricain sont les restes, très usés, d'une chaîne aussi haute que les Alpes, formée il y a plus de 300 millions d'années.
+
+Ces vieilles chaînes gardent pourtant les mêmes indices que les jeunes : plis, failles inverses, roches métamorphiques, parfois des ophiolites. C'est grâce à eux qu'on reconnaît une ancienne collision, même là où il n'y a plus de montagne.
+
+## Exemple guidé : reconstituer l'histoire d'une chaîne
+
+Dans une chaîne de montagnes, un géologue observe trois indices : (a) des couches de calcaire plissées et des failles inverses ; (b) un affleurement de basaltes en coussins posés sur des gabbros et des péridotites ; (c) des roches contenant de la glaucophane et, ailleurs, du grenat et de la jadéite. Reconstitue l'histoire de la région, dans l'ordre.
+
+1. **Les basaltes en coussins sur gabbros et péridotites** forment une ophiolite : il existait autrefois un **océan**, donc un continent s'était d'abord fracturé et écarté (rifting, puis dorsale).
+2. **La glaucophane, puis le grenat et la jadéite** indiquent un métamorphisme de haute pression et basse température : la lithosphère océanique a plongé en profondeur, par **subduction**. L'océan s'est refermé.
+3. **Les plis et les failles inverses** traduisent une compression : une fois l'océan disparu, deux continents se sont rencontrés, c'est la **collision**.
+4. **Conclusion** : <mark>ouverture d'un océan, fermeture par subduction, puis collision</mark>. Les roches de haute pression et l'ophiolite ont été remontées et charriées pendant la collision, ce qui permet de les observer aujourd'hui en surface.
+
+On raisonne toujours ainsi : chaque indice correspond à une étape, et c'est l'ordre logique des étapes qui donne l'histoire.
+
 ## Document : le massif du Chenaillet
 
 Près de Montgenèvre, dans les Hautes-Alpes, le massif du Chenaillet présente, de bas en haut : des péridotites transformées en serpentinites, des gabbros, puis des basaltes en coussins, ces boules typiques d'une lave refroidie brutalement dans l'eau.
