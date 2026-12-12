@@ -96,6 +96,18 @@ Un vélo démarre d'un feu ($x_0 = 0$, $v_0 = 0$) avec une accélération consta
 3. **Par Euler** avec $\Delta t = 1$ s, en utilisant la vitesse au début de chaque pas : $x(1) = 0$, $x(2) = 1{,}2$, $x(3) = 3{,}6$, $x(4) = 7{,}2$, $x(5) = 12$ m.
 4. **Comparaison** : Euler donne 12 m au lieu de 15 m ; avec $\Delta t = 0{,}1$ s, on trouverait environ 14,7 m. Plus le pas est petit, plus on se rapproche de la valeur exacte.
 
+## Deuxième exemple guidé, commenté
+
+Une voiture roule à 20 m/s (72 km/h) et freine avec une accélération constante de $-5{,}0$ m/s².
+
+1. **Durée du freinage** : $v(t) = 20 - 5{,}0\,t$ s'annule pour $t = 4{,}0$ s.
+2. **Distance** : $x(t) = 20t - 2{,}5\,t^2$, donc $x(4{,}0) = 80 - 40 = 40$ m.
+3. **Vérification** : sur une figure vitesse-temps, la distance est l'aire du triangle de base 4,0 s et de hauteur 20 m/s : $\dfrac{4{,}0 \times 20}{2} = 40$ m.
+
+*Commentaire* : le signe de l'accélération dit tout. Opposé à celui de la vitesse, il indique un freinage. La vérification par l'aire sous la courbe de vitesse est une bonne habitude : elle ne demande aucune formule et attrape les erreurs de signe.
+
+*Ce que ça change sur la route* : à cela s'ajoute la distance parcourue pendant le temps de réaction (environ 1 s, donc 20 m de plus). À 72 km/h, il faut environ 60 m pour s'arrêter. À vitesse doublée, la distance de freinage est multipliée par quatre.
+
 ## Les pièges
 
 - Oublier de préciser le référentiel.

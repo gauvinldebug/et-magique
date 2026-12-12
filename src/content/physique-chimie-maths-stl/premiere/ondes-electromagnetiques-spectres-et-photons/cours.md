@@ -81,6 +81,16 @@ Une lampe au sodium émet une raie jaune intense à $\lambda = 589$ nm.
 3. **En électronvolts** : $\dfrac{3{,}38 \times 10^{-19}}{1{,}60 \times 10^{-19}} \approx 2{,}1$ eV.
 4. **Interprétation** : l'atome de sodium possède deux niveaux d'énergie séparés de 2,1 eV ; une flamme jaune orangé trahit la présence de sodium (sel de cuisine).
 
+## Deuxième exemple guidé, commenté
+
+**a) La raie rouge de l'hydrogène.** Une lampe à hydrogène émet une raie à 656 nm. L'énergie du photon vaut $E = \dfrac{hc}{\lambda} = \dfrac{6{,}63 \times 10^{-34} \times 3{,}00 \times 10^8}{656 \times 10^{-9}} \approx 3{,}03 \times 10^{-19}$ J, soit environ 1,89 eV.
+
+*Commentaire* : cette valeur correspond exactement à l'écart entre deux niveaux d'énergie de l'atome d'hydrogène. Chaque raie d'un spectre est la signature d'une transition entre deux niveaux, et chaque élément a son propre jeu de niveaux : c'est un code-barres.
+
+**b) Lire le spectre d'une étoile.** La lumière d'une étoile donne un spectre continu traversé de raies **noires**. On y retrouve des raies noires à 656 nm, et à d'autres longueurs d'onde propres à l'hydrogène.
+
+*Commentaire* : les gaz de l'atmosphère de l'étoile absorbent exactement les longueurs d'onde qu'ils seraient capables d'émettre. Une raie noire à 656 nm prouve donc la présence d'hydrogène, à des années-lumière de distance. C'est ainsi qu'on a découvert l'hélium dans le Soleil avant de le trouver sur Terre.
+
 ## Les pièges
 
 - Croire que les ondes électromagnétiques ont besoin d'un milieu.

@@ -77,6 +77,18 @@ On suit la décomposition de l'eau oxygénée : $[\text{H}_2\text{O}_2]$ vaut 0,
 3. **Vitesse moyenne vers 0 min** (entre 0 et 5 min) : $\dfrac{0{,}80 - 0{,}57}{5} = 0{,}046$ mol·L⁻¹·min⁻¹ : la vitesse diminue au cours du temps.
 4. **Durée** : au bout de quelques $t_{1/2}$ (30 à 40 min), il reste très peu d'eau oxygénée.
 
+## Deuxième exemple guidé, commenté
+
+On reprend la décomposition de l'eau oxygénée de l'exemple précédent ($t_{1/2} = 10$ min à 20 °C), et on modifie une seule condition à la fois.
+
+1. **On ajoute quelques gouttes d'ions fer(III)**, un catalyseur : on mesure $t_{1/2} \approx 2$ min. La réaction est environ cinq fois plus rapide, et les ions fer(III) se retrouvent intacts à la fin.
+2. **On chauffe à 40 °C sans catalyseur** : le temps de demi-réaction diminue lui aussi nettement.
+3. **On part d'une solution deux fois plus diluée** : la vitesse initiale est plus faible, car les molécules se rencontrent moins souvent.
+
+*Commentaire* : la méthode expérimentale consiste à ne changer **qu'un facteur à la fois**. Si l'on chauffait et ajoutait le catalyseur en même temps, on ne saurait pas lequel a agi. Le temps de demi-réaction est une mesure commode pour comparer les essais, parce qu'il se lit directement sur la courbe.
+
+*Dans la vie courante* : l'eau oxygénée mousse sur une plaie parce qu'une enzyme du sang, la catalase, catalyse cette même décomposition. Au réfrigérateur, au contraire, les réactions de dégradation des aliments ralentissent.
+
 ## Les pièges
 
 - Oublier le signe moins pour la vitesse de disparition.

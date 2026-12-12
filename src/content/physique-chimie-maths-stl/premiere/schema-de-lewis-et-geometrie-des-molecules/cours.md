@@ -75,6 +75,18 @@ Prévoir la géométrie du méthanal CH₂O (C central).
 3. **Octets** : on place 3 doublets non liants sur O ; C n'a que 6 électrons. On transforme un doublet de O en liaison : C=O. O garde 2 doublets non liants.
 4. **VSEPR** : autour de C, trois atomes liés, aucun doublet non liant : AX₃, **triangulaire plane**, angles proches de 120°.
 
+## Deuxième exemple guidé, commenté
+
+Prévois la géométrie de l'ammoniac $\text{NH}_3$ et compare-la à celle du méthanal.
+
+1. **Électrons de valence** : N (5) + 3 H (3) = 8, soit 4 doublets.
+2. **Schéma de Lewis** : trois doublets liants N–H, il reste un doublet, placé sur l'azote qui a alors son octet.
+3. **VSEPR** : autour de N, trois atomes liés et un doublet non liant : AX₃E₁. Les quatre doublets se répartissent en tétraèdre, mais on ne « voit » que les trois atomes : la molécule est **pyramidale**, avec des angles d'environ 107°.
+
+*Commentaire* : le méthanal (AX₃) et l'ammoniac (AX₃E₁) ont tous deux trois atomes autour de l'atome central, et pourtant leurs formes diffèrent. Le doublet non liant, invisible dans la formule brute, prend de la place et repousse les liaisons. C'est l'erreur classique : oublier les doublets non liants dans le décompte VSEPR.
+
+*Même logique pour l'eau* : AX₂E₂, quatre doublets dont deux non liants, molécule **coudée** (environ 104,5°). Cette forme coudée la rend polaire, ce qui explique sa capacité à dissoudre les sels.
+
 ## Les pièges
 
 - Compter une double liaison comme deux X dans AXₙEₘ.
