@@ -79,12 +79,26 @@ Un entier $p \ge 2$ est **premier** s'il a exactement deux diviseurs, 1 et $p$. 
 
 Exemple : $3^6 \equiv 1\ [7]$, donc les puissances de 3 modulo 7 tournent avec une période qui divise 6.
 
-
 ## Inverse modulo n
 
 Grâce à Bézout, si $\text{PGCD}(a\,;n) = 1$, il existe $u$ et $v$ avec $au + nv = 1$, donc $au \equiv 1\ [n]$ : $u$ est un **inverse de $a$ modulo $n$**.
 
 Avec $7 \times 5 - 2 \times 17 = 1$ (trouvé plus haut), on lit $7 \times 5 \equiv 1\ [17]$ : l'inverse de 7 modulo 17 est 5. C'est ce qui permet de résoudre $7x \equiv 3\ [17]$ : $x \equiv 15\ [17]$, et de **déchiffrer** un codage affine.
+
+## Dans la vraie vie : le chiffrement qui protège ta carte bancaire
+
+Quand tu paies en ligne, ton numéro de carte voyage chiffré. Un des systèmes les plus utilisés, le **RSA**, repose entièrement sur ce chapitre. Voici une version miniature, avec de petits nombres.
+
+On choisit deux nombres premiers, $p = 3$ et $q = 11$. On calcule $n = 3 \times 11 = 33$ et $(p - 1)(q - 1) = 2 \times 10 = 20$. On choisit $e = 3$, premier avec 20. La **clé publique**, que tout le monde peut connaître, est le couple $(33\,;3)$.
+
+Pour la **clé secrète**, il faut un $d$ tel que $3d \equiv 1\ [20]$, c'est-à-dire l'inverse de 3 modulo 20. Il existe parce que $\mathrm{PGCD}(3\,;20) = 1$ (Bézout), et on le trouve avec l'égalité $3 \times 7 - 20 \times 1 = 1$. Donc $d = 7$.
+
+- **Chiffrer** le message $m = 4$ : $c \equiv 4^3 = 64 \equiv 31\ [33]$. On envoie 31.
+- **Déchiffrer** : $31^7$ modulo 33. Astuce : $31 \equiv -2\ [33]$, donc $31^7 \equiv (-2)^7 = -128$. Et $-128 + 4 \times 33 = 4$. On retrouve bien $m = 4$.
+
+Pourquoi ça retombe juste ? Parce que $3 \times 7 = 21 = 20 + 1$. Le petit théorème de Fermat, appliqué modulo 3 et modulo 11, donne $m^{21} \equiv m$ pour chacun des deux, et le théorème de Gauss permet de recoller : $m^{21} \equiv m\ [33]$.
+
+Toute la sécurité tient dans une difficulté : pour trouver $d$, il faut connaître $p$ et $q$. Avec 33, n'importe qui trouve $3 \times 11$. Mais les vraies clés utilisent un $n$ de plus de 600 chiffres, et personne ne sait aujourd'hui retrouver ses deux facteurs premiers en un temps raisonnable.
 
 ## Exemple guidé
 

@@ -82,7 +82,6 @@ Pour $a\corange{z}^2 + b\corange{z} + c = 0$ avec $a$, $b$, $c$ **réels** et $\
 
 </div>
 
-
 ## Formule du binôme
 
 Les règles de calcul de $\mathbb{R}$ restent vraies dans $\mathbb{C}$, y compris la **formule du binôme** :
@@ -106,6 +105,24 @@ Soit $P$ un polynôme à coefficients complexes et $a$ un nombre complexe.
 </div>
 
 En pratique, on cherche une **racine évidente** (souvent $1$, $-1$, $2$, $i$…), on factorise, puis on résout l'équation du second degré qui reste.
+
+## Dans la vraie vie : les électriciens calculent avec des complexes
+
+En courant alternatif, une résistance, une bobine et un condensateur ne freinent pas le courant de la même façon : la bobine et le condensateur le décalent dans le temps. Les ingénieurs ont trouvé une astuce : représenter chaque composant par un nombre complexe, son **impédance**. Ils écrivent $j$ au lieu de $i$, parce que $i$ désigne déjà l'intensité.
+
+Dans un circuit en série, les impédances s'additionnent, comme des complexes sous forme algébrique. Prenons une résistance de 30 Ω, une bobine d'impédance $60j$ et un condensateur d'impédance $-20j$ :
+
+$$
+Z = 30 + 60j - 20j = 30 + 40j
+$$
+
+La partie réelle (30) vient de la résistance, la partie imaginaire (40) de la bobine et du condensateur, qui se compensent en partie. Ce qui freine vraiment le courant, c'est la longueur du point $(30\,;40)$ :
+
+$$
+\sqrt{30^2 + 40^2} = \sqrt{2\,500} = 50\ \Omega
+$$
+
+Branché sur le secteur (230 V), le circuit est traversé par un courant de $\frac{230}{50} = 4{,}6$ A. Sans les complexes, il faudrait manipuler des sinus et des cosinus décalés à chaque étape. Avec eux, on additionne, et le calcul tient en deux lignes.
 
 ## Exemple guidé
 
