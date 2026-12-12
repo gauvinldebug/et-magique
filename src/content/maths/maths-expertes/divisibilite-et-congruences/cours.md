@@ -67,7 +67,6 @@ On peut donc **remplacer un nombre par son reste** dans les sommes, les produits
 
 **Tableau de congruences** : pour étudier les restes de $x^2$ modulo 5, on teste les 5 restes possibles de $x$ : $0, 1, 2, 3, 4$ donnent $0, 1, 4, 4, 1$. Un carré n'est donc jamais congru à 2 ou 3 modulo 5.
 
-
 ## Les critères de divisibilité, enfin expliqués
 
 Les congruences justifient les critères vus au collège.
@@ -84,6 +83,20 @@ x \equiv 10 \equiv 3\ [7].
 $$
 
 Vérification : $3 \times 3 = 9 \equiv 2\ [7]$. Les solutions sont les entiers $x = 3 + 7k$, $k \in \mathbb{Z}$.
+
+## Dans la vraie vie : le dernier chiffre du code-barres
+
+Retourne un livre : sous le code-barres, il y a 13 chiffres. Les 12 premiers identifient le livre, le **treizième** ne sert qu'à détecter les erreurs de lecture. C'est une congruence modulo 10.
+
+La règle : on multiplie les chiffres de rang impair par 1 et ceux de rang pair par 3, puis on additionne. Le dernier chiffre est choisi pour que le total, lui compris, soit $\equiv 0\ [10]$.
+
+Prenons le code 978207036002, suivi de sa clé. Les chiffres de rang impair (9, 8, 0, 0, 6, 0) donnent $23$. Ceux de rang pair (7, 2, 7, 3, 0, 2) donnent $21$, multiplié par 3 : $63$. La somme pondérée vaut $23 + 63 = 86$.
+
+Comme $86 \equiv 6\ [10]$, il faut ajouter 4 pour tomber sur un multiple de 10 : la clé est **4**, et le code complet est 9782070360024.
+
+Pourquoi ça marche ? Si la caisse lit mal **un** chiffre, $d$ devient $d'$, et la somme change de $d' - d$ ou de $3(d' - d)$. Or $d' - d$ est entre $-9$ et $9$ sans être nul, donc il n'est pas divisible par 10. Et $3(d' - d)$ non plus, car 3 et 10 n'ont pas de diviseur commun : si 10 divisait $3(d'-d)$, il diviserait $d' - d$. Le total n'est plus $\equiv 0\ [10]$ et la caisse bipe une erreur. Par exemple, si le 8 est lu comme un 3, la somme devient $81 + 4 = 85 \not\equiv 0\ [10]$.
+
+Si deux chiffres voisins $a$ et $b$ sont inversés, la somme change de $2(a - b)$ ou $2(b - a)$, ce qui est divisible par 10 seulement si $a - b \equiv 0\ [5]$. Le code repère donc presque toutes les inversions, sauf celles de deux chiffres qui diffèrent de 5, comme 0 et 5. Ton numéro de sécurité sociale et ton IBAN utilisent la même idée, avec des restes modulo 97.
 
 ## Exemple guidé
 

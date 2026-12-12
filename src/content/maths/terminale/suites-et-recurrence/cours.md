@@ -106,6 +106,25 @@ Pourtant, pour $n = 40$ : $40^2 + 40 + 41 = 1\,681 = 41 \times 41$. Ce n'est pas
 
 Voilà pourquoi on ne peut pas conclure « pour tout $\corange{n}$ » à partir d'exemples, même nombreux. La récurrence règle le problème : l'initialisation fait tomber le premier domino, l'hérédité prouve que **chaque** domino fait tomber le suivant, et alors aucun ne peut rester debout, même le millionième. C'est la même exigence que pour un pont ou un logiciel de pilotage : on ne se contente pas d'avoir essayé quelques cas.
 
+## Dans la vraie vie : une dose de médicament qui ne déborde jamais
+
+La suite du début n'a pas été choisie au hasard. Imagine un traitement : un comprimé de 2 mg par jour. En 24 heures, l'organisme élimine les deux tiers de ce qu'il y a dans le sang, donc il en reste un tiers, puis on reprend un comprimé. Si $\un$ est la quantité (en mg) juste après la prise du jour $\corange{n}$, on a exactement $\uz = 2$ et $\unn = \frac{1}{3}\,\un + 2$.
+
+Supposons qu'au-dessus de 3 mg le médicament devienne dangereux. Le médecin veut savoir une chose : si le patient suit ce traitement pendant des mois, la quantité peut-elle un jour dépasser 3 mg ?
+
+| Jour $\corange{n}$ | $\un$ (mg) |
+|---|---|
+| 0 | 2 |
+| 1 | 2,67 |
+| 2 | 2,89 |
+| 3 | 2,96 |
+| 4 | 2,99 |
+| 5 | 2,996 |
+
+Le tableau monte, et se rapproche de 3. Mais un tableau de 5 jours ne dit rien du jour 300. La récurrence de l'exemple rédigé, elle, prouve que $\un \le 3$ **pour tout** $\corange{n}$ : le traitement peut durer aussi longtemps qu'on veut, la quantité restera toujours sous le seuil. C'est une garantie, pas une impression.
+
+Les informaticiens font la même chose avec les programmes. Pour prouver qu'une boucle fait ce qu'elle doit, on montre qu'une propriété est vraie avant le premier tour, puis que si elle est vraie avant un tour, elle l'est encore après : c'est un **invariant de boucle**, et c'est une récurrence déguisée.
+
 ## Exemple guidé
 
 La suite $(u_n)$ est définie par $u_0 = 0$ et $u_{n+1} = 2u_n + 1$. Montre que $u_n = 2^n - 1$ pour tout entier naturel $n$.

@@ -73,7 +73,6 @@ Exemple : les racines cubiques de l'unité sont $1$, $j = e^{2i\pi/3}$ et $j^2$,
 - **Angle orienté** : $(\overrightarrow{AB}, \overrightarrow{AC}) = \arg\left(\dfrac{z_C - z_A}{z_B - z_A}\right)$.
 - $\dfrac{z_C - z_A}{z_B - z_A}$ réel $\iff A$, $B$, $C$ alignés ; imaginaire pur $\iff (AB) \perp (AC)$.
 
-
 ## Formules d'Euler
 
 <div class="encadre">
@@ -97,6 +96,24 @@ $$
 Multiplier par $e^{i\theta}$ fait **tourner** le point d'un angle $\theta$ autour de $O$, sans changer sa distance à $O$. Multiplier par $i = e^{i\pi/2}$ fait un quart de tour direct.
 
 Plus généralement, si $\dfrac{z_C - z_A}{z_B - z_A} = e^{i\theta}$, alors $C$ est l'image de $B$ par la rotation de centre $A$ et d'angle $\theta$ : $AC = AB$ et $(\overrightarrow{AB}, \overrightarrow{AC}) = \theta$.
+
+## Dans la vraie vie : guider un bras robotisé
+
+Un bras robotisé sur une chaîne de montage, ou un personnage de jeu vidéo qui lève le bras, pose la même question : où arrive la main quand on tourne les articulations ? Les complexes y répondent, parce que multiplier par $e^{i\theta}$, c'est tourner.
+
+Prenons un bras à deux segments, fixé à l'origine. Le premier segment mesure 3 et fait un angle de $\frac{\pi}{3}$ avec l'horizontale. Le second mesure 2 et tourne encore de $\frac{\pi}{6}$ par rapport au premier, donc il fait un angle de $\frac{\pi}{3} + \frac{\pi}{6} = \frac{\pi}{2}$ avec l'horizontale. La position de la main est la somme des deux segments :
+
+$$
+z = 3\,e^{i\pi/3} + 2\,e^{i\pi/2} = 3\left(\frac{1}{2} + i\,\frac{\sqrt{3}}{2}\right) + 2i
+$$
+
+$$
+z = \frac{3}{2} + i\left(\frac{3\sqrt{3}}{2} + 2\right)
+$$
+
+Soit environ $1{,}5 + 4{,}6\,i$ : la main est à 1,5 vers la droite et 4,6 vers le haut. Les angles s'ajoutent dans les exposants, les segments s'ajoutent comme des complexes : c'est exactement $e^{ia} \times e^{ib} = e^{i(a+b)}$ au travail.
+
+Les logiciels de jeu vidéo et de retouche photo font pareil pour faire pivoter une image : chaque pixel $z$ devient $e^{i\theta}z$. Pour un quart de tour, le pixel $(4\,;2)$ part en $i(4 + 2i) = -2 + 4i$, c'est-à-dire au point $(-2\,;4)$.
 
 ## Exemple guidé
 
