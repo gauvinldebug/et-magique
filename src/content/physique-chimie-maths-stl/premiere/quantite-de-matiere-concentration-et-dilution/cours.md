@@ -94,6 +94,20 @@ On veut 100,0 mL de solution de glucose à $c = 0{,}050$ mol/L, puis 50,0 mL d'u
 3. **Facteur de dilution** : $F = \dfrac{0{,}050}{0{,}010} = 5$.
 4. **Volume à prélever** : $\dfrac{50{,}0}{5} = 10{,}0$ mL, à la pipette jaugée, dans une fiole de 50,0 mL.
 
+## Deuxième exemple guidé, commenté
+
+**a) Un liquide.** On prélève 10,0 mL d'éthanol (masse volumique 0,79 g/mL, $M = 46$ g/mol). Quelle quantité de matière ?
+
+On passe par la masse : $m = \rho \times V = 0{,}79 \times 10{,}0 = 7{,}9$ g, puis $n = \dfrac{m}{M} = \dfrac{7{,}9}{46} \approx 0{,}17$ mol. *Commentaire* : pour un liquide, on mesure un volume, mais la formule $n = \dfrac{m}{M}$ demande une masse. La masse volumique fait le lien.
+
+**b) Choisir sa verrerie.** On dispose d'une solution mère de sulfate de cuivre à 0,20 mol/L et on veut une solution fille à 0,050 mol/L.
+
+1. **Facteur de dilution** : $F = \dfrac{0{,}20}{0{,}050} = 4$.
+2. **Premier essai** : avec une fiole de 250,0 mL, il faudrait prélever $\dfrac{250{,}0}{4} = 62{,}5$ mL. Aucune pipette jaugée n'a ce volume.
+3. **Meilleur choix** : une fiole de 100,0 mL et une pipette jaugée de 25,0 mL. On a bien $\dfrac{100{,}0}{25{,}0} = 4$.
+
+*Commentaire* : en travaux pratiques, le calcul ne suffit pas, il faut un couple pipette-fiole qui existe au laboratoire. On cherche donc une fiole dont le volume, divisé par $F$, tombe sur une pipette disponible (5, 10, 20, 25 ou 50 mL). C'est ce choix qui garantit la précision de la solution.
+
 ## Les pièges
 
 - Oublier de convertir les mL en L.

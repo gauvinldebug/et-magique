@@ -75,6 +75,24 @@ Une mini-centrale compte 12 panneaux de 1,7 m² de rendement 20 %. L'irradiance 
 2. **Puissance électrique** : $0{,}20 \times 16\,320 \approx 3\,260$ W.
 3. **Énergie produite** : $3{,}26 \text{ kW} \times 5 \text{ h} \approx 16{,}3$ kWh.
 
+## Deuxième exemple guidé, commenté
+
+**a) Un pointeur laser plus « fort » que le Soleil.** Un pointeur de 5 mW éclaire une tache de 1 mm de rayon. Son irradiance vaut :
+
+$$
+E = \frac{P}{\pi r^2} = \frac{5 \times 10^{-3}}{\pi \times (10^{-3})^2} \approx 1\,600 \text{ W/m}^2
+$$
+
+*Commentaire* : c'est plus que le Soleil en plein été (environ 1 000 W/m²), avec une puissance totale minuscule. Le danger ne vient pas de la puissance mais de la **concentration** : toute l'énergie arrive sur une surface très petite. Et l'œil, qui focalise encore le faisceau sur la rétine, multiplie cette irradiance.
+
+**b) L'effet de l'inclinaison.** Un panneau de 1,7 m² et de rendement 20 % reçoit un rayonnement de 1 000 W/m², mais les rayons font un angle de 40° avec la perpendiculaire au panneau.
+
+1. **Puissance lumineuse captée** : $P_{lum} = 1\,000 \times 1{,}7 \times \cos 40° \approx 1\,300$ W.
+2. **Puissance électrique** : $0{,}20 \times 1\,300 = 260$ W.
+3. **Comparaison** : face au Soleil, il fournirait $0{,}20 \times 1\,700 = 340$ W, soit environ 30 % de plus.
+
+*Commentaire* : la surface « vue » par les rayons rétrécit quand le panneau s'incline, comme une feuille qu'on tourne devant une lampe. C'est pour cela que certaines centrales utilisent des **suiveurs solaires** qui orientent les panneaux au fil de la journée.
+
 ## Les pièges
 
 - Confondre puissance (W) et irradiance (W/m²).

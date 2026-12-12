@@ -82,6 +82,17 @@ La concentration d'un colorant qui se décolore est suivie par spectrophotométr
 3. **Prévision** à 15 min : $[\text{A}] = 4{,}0 \times 10^{-5} \times e^{-0{,}23 \times 15} \approx 1{,}3 \times 10^{-6}$ mol/L (5 demi-réactions : $4{,}0 \times 10^{-5}/32 = 1{,}25 \times 10^{-6}$).
 4. **Contrôle** : le tracé de $\ln[\text{A}]$ en fonction de $t$ est une droite de pente −0,23 min⁻¹.
 
+## Deuxième exemple guidé, commenté
+
+Une réaction d'ordre 0 consomme un réactif de concentration initiale $[\text{A}]_0 = 0{,}050$ mol/L avec $k = 0{,}0020$ mol·L⁻¹·min⁻¹.
+
+1. **Loi** : $[\text{A}] = [\text{A}]_0 - kt = 0{,}050 - 0{,}0020\,t$, une fonction affine décroissante.
+2. **Disparition totale** : $[\text{A}] = 0$ pour $t = \dfrac{0{,}050}{0{,}0020} = 25$ min.
+3. **Première demi-réaction** : $[\text{A}] = 0{,}025$ pour $t = 12{,}5$ min.
+4. **Deuxième** : passer de 0,025 à 0,0125 mol/L ne prend que 6,25 min.
+
+*Commentaire* : c'est le critère qui distingue les deux ordres. À l'ordre 1, chaque demi-réaction dure le même temps, quelle que soit la concentration de départ. À l'ordre 0, la vitesse est constante en mol/L par minute : il faut deux fois moins de temps pour consommer la moitié d'une quantité deux fois plus petite. Sur des mesures réelles, on teste les deux : si $[\text{A}]$ en fonction de $t$ donne une droite, c'est l'ordre 0 ; si c'est $\ln[\text{A}]$, c'est l'ordre 1.
+
 ## Les pièges
 
 - Confondre la pente de $[\text{A}](t)$ (ordre 0) et celle de $\ln[\text{A}](t)$ (ordre 1).

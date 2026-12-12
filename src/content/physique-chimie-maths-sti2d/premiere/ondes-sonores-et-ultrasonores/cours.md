@@ -75,6 +75,18 @@ Un capteur de recul émet un ultrason et reçoit l'écho après 5,0 ms. Une mach
 2. **Deux machines** : l'intensité double, le niveau passe à $85 + 3 = 88$ dB.
 3. **Conséquence** : au-delà de 85 dB, il faut porter des protections.
 
+## Deuxième exemple guidé, commenté
+
+**a) L'échographie.** Dans le corps humain, les ultrasons se propagent à environ 1 540 m/s. Un écho revient 65 µs après l'émission. À quelle profondeur se trouve l'organe qui l'a renvoyé ?
+
+L'onde fait l'aller et le retour : $d = \dfrac{v \times \Delta t}{2} = \dfrac{1\,540 \times 65 \times 10^{-6}}{2} \approx 0{,}050$ m, soit 5 cm.
+
+*Commentaire* : on utilise la célérité **dans le milieu traversé**, pas celle dans l'air (340 m/s), qui donnerait une profondeur fausse. L'échographe mesure des milliers d'échos par seconde à différentes profondeurs pour construire une image.
+
+**b) S'éloigner d'une machine.** Une machine produit 90 dB à 1 m. Si le son se répartit dans toutes les directions, l'intensité est divisée par 100 quand la distance est multipliée par 10. Le niveau perd alors $10\log(100) = 20$ dB : à 10 m, il reste 70 dB.
+
+*Commentaire* : s'éloigner est une protection efficace, mais limitée. Il faut multiplier la distance par 10 pour gagner 20 dB. Dans un atelier, où le son se réfléchit sur les murs, le gain est encore plus faible : d'où les casques et les cabines insonorisées.
+
 ## Les pièges
 
 - Additionner des décibels.

@@ -78,6 +78,22 @@ Un skieur de 80 kg est tiré par un remonte-pente sur une piste de 400 m qui mon
 2. **Durée** : $400 \div 2 = 200$ s.
 3. **Puissance moyenne minimale** (sans frottement) : $78\,500 \div 200 \approx 392$ W. Avec les frottements de la neige, il en faut davantage.
 
+## Deuxième exemple guidé, commenté
+
+**a) Freiner un tramway.** Un tramway de 40 tonnes roule à 54 km/h et s'arrête sur 75 m. Quelle force de freinage moyenne faut-il ?
+
+1. **Conversion** : $54 \text{ km/h} = \dfrac{54}{3{,}6} = 15$ m/s, et $40 \text{ t} = 40\,000$ kg.
+2. **Énergie cinétique** : $E_c = \dfrac{1}{2} \times 40\,000 \times 15^2 = 4\,500\,000$ J, soit 4,5 MJ.
+3. **Théorème** : à l'arrêt, $E_c = 0$. La variation vaut $-4{,}5$ MJ et elle est égale au travail de la force de freinage, résistant : $-F \times 75$. Donc $F = \dfrac{4\,500\,000}{75} = 60\,000$ N.
+
+*Commentaire* : ces 4,5 MJ ne disparaissent pas. Avec des freins à friction, ils chauffent les disques. Les tramways modernes font fonctionner leurs moteurs en générateurs pendant le freinage et renvoient une partie de cette énergie sur la ligne : c'est le **freinage récupératif**.
+
+**b) Le bas de la descente.** Un wagonnet de montagnes russes part sans vitesse d'un sommet à 20 m. Sans frottement, quelle est sa vitesse en bas ?
+
+L'énergie mécanique se conserve : toute l'énergie potentielle $mgh$ devient cinétique $\dfrac{1}{2}mv^2$. La masse se simplifie : $v = \sqrt{2gh} = \sqrt{2 \times 9{,}81 \times 20} \approx 19{,}8$ m/s, environ 71 km/h.
+
+*Commentaire* : la masse n'intervient pas, un wagon vide et un wagon plein arrivent à la même vitesse. En réalité, les frottements dissipent une partie de l'énergie : la vitesse mesurée est un peu plus faible, et c'est l'écart qui permet d'évaluer l'énergie perdue.
+
 ## Les pièges
 
 - Oublier le carré dans $\dfrac{1}{2} m v^2$, ou laisser la vitesse en km/h.

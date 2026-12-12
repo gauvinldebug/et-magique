@@ -89,6 +89,18 @@ Une petite centrale hydroélectrique reçoit chaque seconde 2,0 m³ d'eau (2 000
 3. **Puissance électrique** : $0{,}86 \times 980 \approx 847$ kW.
 4. **Puissance dissipée** : $980 - 847 = 133$ kW, sous forme de transferts thermiques (frottements, effet Joule).
 
+## Deuxième exemple guidé, commenté
+
+Une bouilloire de 2 000 W chauffe 1,0 L d'eau de 20 °C à 100 °C en 3 minutes. Quel est son rendement ? (Capacité thermique massique de l'eau : $c = 4\,180$ J·kg⁻¹·K⁻¹.)
+
+1. **Chaîne** : énergie électrique → résistance → énergie thermique reçue par l'eau, avec des pertes vers l'air et la paroi.
+2. **Énergie utile** : $Q = m\,c\,\Delta\theta = 1{,}0 \times 4\,180 \times 80 = 334\,400$ J.
+3. **Énergie reçue** : $E = P \times \Delta t = 2\,000 \times 180 = 360\,000$ J.
+4. **Rendement** : $\eta = \dfrac{334\,400}{360\,000} \approx 0{,}93$, soit 93 %.
+5. **Pertes** : $360\,000 - 334\,400 = 25\,600$ J, partis chauffer la bouilloire elle-même et l'air de la cuisine.
+
+*Commentaire* : la conservation de l'énergie garantit que rien ne disparaît. Le rendement ne dit pas que l'énergie est « détruite », il dit quelle part arrive là où on la veut. Ici, le rendement est élevé parce que la résistance est plongée dans l'eau ; une casserole sur une plaque électrique ferait nettement moins bien.
+
 ## Les pièges
 
 - Dire que l'énergie a été « détruite ».

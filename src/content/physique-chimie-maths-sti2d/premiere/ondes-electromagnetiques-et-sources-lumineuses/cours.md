@@ -74,6 +74,20 @@ Une radio FM émet à 100 MHz ; une lumière rouge a une longueur d'onde de 650 
 2. **Lumière rouge** : $f = \dfrac{3{,}00 \times 10^8}{650 \times 10^{-9}} \approx 4{,}6 \times 10^{14}$ Hz.
 3. **Bilan** : la lumière a une fréquence près de 5 millions de fois plus grande et une longueur d'onde près de 5 millions de fois plus petite.
 
+## Deuxième exemple guidé, commenté
+
+**a) Le Wi-Fi et le four.** Un routeur Wi-Fi émet à 2,4 GHz. Sa longueur d'onde vaut $\lambda = \dfrac{3{,}00 \times 10^8}{2{,}4 \times 10^9} = 0{,}125$ m, soit 12,5 cm. Un four à micro-ondes fonctionne à 2,45 GHz, une fréquence très proche.
+
+*Commentaire* : ce sont bien des ondes du même domaine, mais pas de la même **puissance** : environ 0,1 W pour le routeur, près de 1 000 W enfermés dans la cage métallique du four. La fréquence dit le type d'onde ; c'est la puissance reçue qui décide de l'effet (chauffer ou transmettre des données).
+
+**b) Ranger trois rayonnements.** Une radiographie utilise des rayons X de longueur d'onde 0,1 nm ; une lampe à bronzer émet à 350 nm ; une télécommande à 950 nm.
+
+1. **Fréquence des X** : $f = \dfrac{3{,}00 \times 10^8}{0{,}1 \times 10^{-9}} = 3 \times 10^{18}$ Hz.
+2. **Classement par énergie** : plus la longueur d'onde est courte, plus la fréquence et l'énergie sont grandes. Ordre décroissant : X, puis UV (350 nm), puis IR (950 nm).
+3. **Conséquence** : seuls les X sont ionisants parmi les trois ; les UV demandent une protection de la peau et des yeux ; l'IR de la télécommande est sans danger.
+
+*Commentaire* : on ne compare jamais des longueurs d'onde sans les mettre dans la même unité. Ici, tout était en nanomètres ; si l'une était donnée en micromètres, il faudrait convertir d'abord.
+
 ## Les pièges
 
 - Croire que plus la longueur d'onde est grande, plus la fréquence est grande.

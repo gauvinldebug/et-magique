@@ -69,6 +69,17 @@ L'acide lactique CH₃–CH(OH)–COOH se forme dans les muscles. Est-il chiral 
 3. **Conclusion** : avec un seul C*, la molécule est chirale et existe sous deux énantiomères.
 4. **Dessin** : on place OH vers l'avant et H vers l'arrière ; l'énantiomère s'obtient en échangeant OH et H.
 
+## Deuxième exemple guidé, commenté
+
+Le butan-2-ol $\text{CH}_3\text{–CH(OH)–CH}_2\text{–CH}_3$ et le propan-2-ol $\text{CH}_3\text{–CH(OH)–CH}_3$ sont-ils chiraux ?
+
+1. **Butan-2-ol** : le deuxième carbone porte H, OH, $\text{CH}_3$ et $\text{CH}_2\text{–CH}_3$. Les quatre groupes sont différents : c'est un carbone asymétrique, la molécule est chirale.
+2. **Propan-2-ol** : le carbone central porte H, OH et **deux** groupes $\text{CH}_3$. Deux groupes identiques : pas de carbone asymétrique, la molécule est superposable à son image dans un miroir.
+
+*Commentaire* : on compare les **groupes entiers**, pas seulement le premier atome. Dans le butan-2-ol, $\text{CH}_3$ et $\text{CH}_2\text{CH}_3$ commencent tous deux par un carbone, mais ils sont différents. Inversement, une molécule n'a pas besoin d'être grosse pour être chirale : le butan-2-ol n'a que quatre carbones.
+
+*Méthode rapide* : on écarte d'emblée les carbones qui portent une double liaison, ou deux hydrogènes ($\text{CH}_2$), ou trois ($\text{CH}_3$). Ils ne peuvent pas être asymétriques. Il reste peu de candidats à examiner.
+
 ## Les pièges
 
 - Ne regarder que l'atome lié au carbone : CH₃ et CH₂CH₃ commencent tous deux par C mais sont différents.

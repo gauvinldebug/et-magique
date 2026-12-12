@@ -83,6 +83,19 @@ Un mur de 10 m² est fait de 20 cm de béton ($\lambda = 1{,}5$) recouvert de 10
 2. **Laine** : $R_2 = \dfrac{0{,}10}{0{,}04 \times 10} = 0{,}25$ K/W.
 3. **Flux** : $\Phi = \dfrac{20}{0{,}0133 + 0{,}25} \approx 76$ W. Sans isolant, $\dfrac{20}{0{,}0133} \approx 1\,500$ W : vingt fois plus.
 
+## Deuxième exemple guidé, commenté
+
+Une fenêtre de 2 m² a un double vitrage : deux vitres de 4 mm ($\lambda = 1{,}0$) séparées par 16 mm d'air immobile ($\lambda = 0{,}025$). Il fait 20 °C dedans et 0 °C dehors.
+
+1. **Chaque vitre** : $R_v = \dfrac{0{,}004}{1{,}0 \times 2} = 0{,}002$ K/W.
+2. **Lame d'air** : $R_a = \dfrac{0{,}016}{0{,}025 \times 2} = 0{,}32$ K/W.
+3. **Total** (couches successives) : $R = 0{,}002 + 0{,}32 + 0{,}002 = 0{,}324$ K/W.
+4. **Flux** : $\Phi = \dfrac{20}{0{,}324} \approx 62$ W, soit environ 1,5 kWh perdus par jour à travers cette fenêtre.
+
+*Commentaire* : les deux vitres ne pèsent presque rien dans le total, c'est la **lame d'air** qui apporte 99 % de la résistance. Le verre sert surtout à emprisonner l'air et à l'empêcher de circuler. C'est aussi pourquoi on remplace parfois l'air par de l'argon, encore moins conducteur.
+
+*Limite du modèle* : ce calcul ne tient pas compte des échanges à la surface des vitres (convection et rayonnement), qui ajoutent une résistance supplémentaire. Le flux réel est donc un peu plus faible, mais la conclusion sur le rôle de la lame d'air reste vraie.
+
 ## Les pièges
 
 - Oublier de convertir l'épaisseur en mètres.
