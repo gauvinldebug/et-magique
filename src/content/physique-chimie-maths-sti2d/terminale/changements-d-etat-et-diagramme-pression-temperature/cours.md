@@ -72,6 +72,16 @@ Quelle énergie faut-il pour transformer 1,0 kg de glace à −10 °C en vapeur 
 3. **Eau de 0 à 100 °C** : $1 \times 4{,}18 \times 100 = 418$ kJ.
 4. **Vaporisation** : $1 \times 2\,260 = 2\,260$ kJ. Total : environ **3 030 kJ**, dont les trois quarts pour la seule vaporisation.
 
+## Deuxième exemple guidé, commenté
+
+**a) Pourquoi la transpiration rafraîchit.** Pendant un effort, une personne évapore 0,50 L de sueur (0,50 kg). En prenant l'énergie de vaporisation de l'eau, l'énergie prélevée au corps vaut environ $0{,}50 \times 2\,260 = 1\,130$ kJ.
+
+*Commentaire* : pour s'évaporer, l'eau doit recevoir de l'énergie, qu'elle prend à la peau. C'est le même principe qui fait fonctionner un réfrigérateur : un fluide s'y vaporise et prélève de l'énergie à l'intérieur, puis se condense à l'arrière et la rejette dans la cuisine.
+
+**b) Cuire des pâtes en montagne.** Au sommet du mont Blanc, la pression est d'environ 0,5 bar ; à 3 000 m, environ 0,7 bar. Sur le diagramme $(P, T)$, la courbe de vaporisation montre qu'à 0,7 bar l'eau bout vers 90 °C.
+
+*Commentaire* : l'eau bout plus tôt, mais elle est moins chaude, et les pâtes cuisent plus lentement. À l'inverse, un autocuiseur augmente la pression (environ 2 bar) : l'eau ne bout qu'autour de 120 °C, et la cuisson est plus rapide. Dans les deux cas, on lit le diagramme de la même façon : on fixe la pression et on cherche la température sur la courbe.
+
 ## Les pièges
 
 - Annoncer une température d'ébullition sans préciser la pression.

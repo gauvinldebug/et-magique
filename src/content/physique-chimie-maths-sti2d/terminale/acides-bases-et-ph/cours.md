@@ -93,6 +93,20 @@ Une solution a un pH de 3,0. On la dilue 100 fois. On suppose l'acide fort.
 2. **Après dilution** : $1{,}0 \times 10^{-5}$ mol/L.
 3. **Nouveau pH** : $-\log(10^{-5}) = 5{,}0$. Elle reste acide.
 
+## Deuxième exemple guidé, commenté
+
+**a) Pourquoi une dilution par 10 fait gagner 1 unité de pH.** Pour un acide fort, diluer 10 fois divise $[\text{H}_3\text{O}^+]$ par 10. Or $\text{pH} = -\log[\text{H}_3\text{O}^+]$ et $\log\left(\dfrac{c}{10}\right) = \log c - 1$. Le pH augmente donc exactement de 1. Dans l'exemple précédent, une dilution par 100 l'a fait passer de 3 à 5.
+
+*Commentaire* : la dilution rapproche le pH de 7 sans jamais le dépasser. Une solution acide reste acide, même très diluée : on ne « neutralise » pas un acide en ajoutant de l'eau, il faut une base.
+
+**b) Neutraliser un acide.** Quel volume de soude à 0,050 mol/L faut-il pour neutraliser 20,0 mL d'acide chlorhydrique à 0,10 mol/L ?
+
+1. **Réaction** : $\text{H}_3\text{O}^+ + \text{HO}^- \longrightarrow 2\,\text{H}_2\text{O}$, mole pour mole.
+2. **Acide** : $n = 0{,}10 \times 0{,}0200 = 2{,}0 \times 10^{-3}$ mol.
+3. **Soude** : il en faut autant, donc $V = \dfrac{2{,}0 \times 10^{-3}}{0{,}050} = 0{,}040$ L, soit 40,0 mL.
+
+*Commentaire* : la soude est deux fois moins concentrée, il en faut donc deux fois plus en volume. Ce raisonnement en quantités de matière est celui du **dosage**, utilisé au laboratoire et en contrôle qualité (eau, vin, produits ménagers).
+
 ## Les pièges
 
 - Croire qu'un pH de 4 est « deux fois plus acide » qu'un pH de 8 : l'écart est un facteur $10^4$.

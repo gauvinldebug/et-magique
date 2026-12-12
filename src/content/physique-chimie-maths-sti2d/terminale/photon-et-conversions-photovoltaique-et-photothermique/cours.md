@@ -79,6 +79,17 @@ Un photon a une longueur d'onde de 500 nm. Un panneau de 1,6 m² reçoit 1 000 W
 2. **Puissance électrique** : $32 \times 9{,}0 = 288$ W.
 3. **Rendement** : $\dfrac{288}{1\,000 \times 1{,}6} = 0{,}18$, soit 18 %.
 
+## Deuxième exemple guidé, commenté
+
+Le silicium d'une cellule photovoltaïque a besoin d'au moins 1,1 eV par photon pour libérer un électron utile ($1 \text{ eV} = 1{,}6 \times 10^{-19}$ J).
+
+1. **Longueur d'onde maximale** : $\lambda_{max} = \dfrac{hc}{E} = \dfrac{6{,}63 \times 10^{-34} \times 3{,}00 \times 10^8}{1{,}1 \times 1{,}6 \times 10^{-19}} \approx 1{,}13 \times 10^{-6}$ m, soit 1 130 nm. Les photons infrarouges de plus grande longueur d'onde ne servent à rien.
+2. **Un photon ultraviolet** de 300 nm transporte $\dfrac{hc}{\lambda} \approx 4{,}1$ eV. Il libère un électron, mais l'excédent, environ 3 eV, part en chaleur.
+
+*Commentaire* : ces deux pertes expliquent pourquoi le rendement d'un panneau ne dépasse pas 20 à 25 %. Les photons trop « faibles » ne sont pas convertis du tout, et les photons trop « forts » ne sont convertis qu'en partie. C'est la **quantification** de l'énergie lumineuse qui impose cette limite, pas un défaut de fabrication.
+
+*Lien avec le photothermique* : un capteur solaire thermique, lui, absorbe tous les photons et les convertit en chaleur. Son rendement peut dépasser 60 %, mais il produit de l'eau chaude, pas de l'électricité.
+
 ## Les pièges
 
 - Croire qu'une lumière plus intense a des photons plus énergétiques.

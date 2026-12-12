@@ -84,6 +84,18 @@ La caractéristique d'un moteur est une droite : $C_m = 20$ N·m à l'arrêt et 
 2. **Point de fonctionnement** : $20 - \dfrac{N}{150} = 8$ donne $N = 1\,800$ tr/min.
 3. **Puissance** : $\omega = \dfrac{2\pi \times 1\,800}{60} \approx 188{,}5$ rad/s ; $P = 8 \times 188{,}5 \approx 1\,510$ W.
 
+## Deuxième exemple guidé, commenté
+
+Le moteur d'une perceuse fournit 600 W à 3 000 tr/min. Quel couple exerce-t-il ? Et si un réducteur fait tourner le foret à 300 tr/min, avec la même puissance ?
+
+1. **Vitesse angulaire** : $\omega = \dfrac{2\pi \times 3\,000}{60} \approx 314$ rad/s.
+2. **Couple** : $C = \dfrac{P}{\omega} = \dfrac{600}{314} \approx 1{,}9$ N·m.
+3. **Après réduction** : $\omega' \approx 31{,}4$ rad/s, donc $C' = \dfrac{600}{31{,}4} \approx 19$ N·m, dix fois plus.
+
+*Commentaire* : à puissance égale, un réducteur **échange de la vitesse contre du couple**. C'est le principe des vitesses d'un vélo : en montée, un petit plateau fait tourner la roue moins vite mais avec plus de force. Pour visser ou percer du béton, on veut du couple ; pour percer du bois tendre, de la vitesse.
+
+*En réalité*, le réducteur a des pertes (engrenages, frottements) : la puissance à la sortie est un peu inférieure à 600 W, et le couple un peu inférieur à 19 N·m.
+
 ## Les pièges
 
 - Utiliser $N$ en tr/min dans $P = C\omega$ sans convertir.

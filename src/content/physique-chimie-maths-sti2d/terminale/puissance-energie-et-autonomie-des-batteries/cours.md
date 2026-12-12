@@ -91,6 +91,18 @@ Un vélo électrique a une batterie de 36 V et 14 Ah. Le moteur consomme en moye
 2. **Énergie utilisable** : $0{,}80 \times 504 \approx 403$ Wh, dont $0{,}90 \times 403 \approx 363$ Wh arrivent au moteur.
 3. **Durée** : $\dfrac{363}{250} \approx 1{,}45$ h, soit environ **1 h 27** ; à 20 km/h, environ 29 km d'autonomie.
 
+## Deuxième exemple guidé, commenté
+
+Une voiture électrique a une batterie de 60 kWh et consomme 15 kWh aux 100 km.
+
+1. **Autonomie** : $\dfrac{60}{15} \times 100 = 400$ km, en conditions moyennes.
+2. **Recharge sur une borne de 7 kW** avec un rendement de charge de 90 % : la batterie reçoit $0{,}90 \times 7 = 6{,}3$ kW, donc il faut $\dfrac{60}{6{,}3} \approx 9{,}5$ h pour une charge complète.
+3. **Sur une borne rapide de 50 kW** (même rendement) : $\dfrac{60}{45} \approx 1{,}3$ h.
+
+*Commentaire* : la durée de recharge dépend de la **puissance** de la borne, l'autonomie dépend de l'**énergie** stockée. Confondre kW et kWh mène à des calculs absurdes : on dit « une borne de 7 kW » (un débit) et « une batterie de 60 kWh » (une réserve), comme un robinet et un réservoir.
+
+*En réalité*, la consommation dépend fortement de la vitesse et de la température : sur autoroute en hiver, elle peut dépasser 20 kWh aux 100 km, et l'autonomie tombe sous 300 km. Les recharges rapides ralentissent aussi au-delà de 80 % pour protéger la batterie.
+
 ## Les pièges
 
 - Confondre capacité (Ah) et énergie (Wh).

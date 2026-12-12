@@ -87,6 +87,18 @@ Un tramway de 40 t accélère de 0 à 50 km/h en 20 s, en ligne droite horizonta
 2. **PFD** : $F_{\text{moteur}} - f = m a$, donc $F_{\text{moteur}} = 40\,000 \times 0{,}69 + 4\,000 \approx 31\,600$ N.
 3. **Interprétation** : environ 32 kN de force motrice, dont 4 kN servent seulement à compenser les frottements.
 
+## Deuxième exemple guidé, commenté
+
+**a) Chute libre.** Une pierre est lâchée sans vitesse du haut d'une falaise de 45 m. On néglige les frottements de l'air.
+
+Le PFD donne $a = g$, donc $v = gt$ et $z = \dfrac{1}{2}gt^2$ (axe vers le bas). La pierre touche l'eau quand $\dfrac{1}{2} \times 9{,}81 \times t^2 = 45$, soit $t = \sqrt{\dfrac{90}{9{,}81}} \approx 3{,}0$ s, à la vitesse $v \approx 9{,}81 \times 3{,}0 \approx 30$ m/s.
+
+*Commentaire* : la masse ne figure nulle part. Sans frottements, une pierre et un caillou tombent ensemble. Avec l'air, une feuille tombe beaucoup plus lentement : la différence vient des frottements, pas de la masse.
+
+**b) Pousser une caisse.** On pousse une caisse de 50 kg avec une force horizontale de 200 N ; le frottement du sol vaut 150 N.
+
+Selon l'axe du mouvement : $F - f = ma$, donc $a = \dfrac{200 - 150}{50} = 1{,}0$ m/s². *Commentaire* : seule la **différence** entre la poussée et le frottement accélère la caisse. Si l'on poussait avec 150 N exactement, la caisse avancerait à vitesse constante (si elle était déjà lancée), ce qui est cohérent avec le principe d'inertie.
+
 ## Les pièges
 
 - Écrire $\sum F = m v$.
