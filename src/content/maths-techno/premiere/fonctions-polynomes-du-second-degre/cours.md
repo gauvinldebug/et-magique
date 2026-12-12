@@ -82,6 +82,18 @@ Un ballon lancé suit la trajectoire $h(x) = -0{,}2(x - 0)(x - 20)$, où $x$ est
 2. **Axe de symétrie** : $x = \dfrac{0 + 20}{2} = 10$.
 3. **Hauteur maximale** : $h(10) = -0{,}2 \times 10 \times (-10) = 20$ m. Comme $a = -0{,}2 < 0$, c'est bien un maximum.
 
+## Deuxième exemple guidé, commenté
+
+Une entreprise fabrique entre 0 et 50 objets par jour. Son bénéfice, en euros, est $B(x) = -2(x - 5)(x - 45)$.
+
+1. **Racines** : $B(x) = 0$ pour $x = 5$ ou $x = 45$. Ce sont les quantités où l'entreprise ne gagne ni ne perd rien.
+2. **Signe** : $a = -2 < 0$, la parabole est tournée vers le bas. $B(x)$ est donc **positif entre les racines** et négatif à l'extérieur. L'entreprise est rentable pour une production comprise entre 5 et 45 objets.
+3. **Maximum** : il est atteint sur l'axe de symétrie, au milieu des racines, $x = \dfrac{5 + 45}{2} = 25$. Le bénéfice maximal vaut $B(25) = -2 \times 20 \times (-20) = 800$ €.
+
+*Commentaire* : la forme factorisée donne tout sans développer. Les racines se lisent directement, le signe se déduit du signe de $a$, et le sommet est au milieu des racines. Si on développait ($B(x) = -2x^2 + 100x - 450$), on perdrait ces informations.
+
+*Pourquoi le bénéfice baisse-t-il après 25 objets ?* Dans ce modèle, produire davantage oblige à baisser les prix ou à payer des heures supplémentaires : chaque objet en plus rapporte moins qu'il ne coûte.
+
 ## Les pièges
 
 - Lire les racines avec le mauvais signe.

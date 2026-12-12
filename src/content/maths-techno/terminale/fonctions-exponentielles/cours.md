@@ -90,6 +90,16 @@ La concentration d'un médicament est $C(t) = 12 \times 0{,}75^t$ (mg/L, $t$ en 
 2. **Variations** : $k = 12 > 0$ et $0 < 0{,}75 < 1$ : la fonction est **décroissante**.
 3. **Interprétation** : la concentration baisse de 25 % par heure.
 
+## Deuxième exemple guidé, commenté
+
+Un smartphone acheté 800 € perd 30 % de sa valeur chaque année. Sa valeur au bout de $x$ années est modélisée par $V(x) = 800 \times 0{,}7^x$.
+
+1. **Variations** : $k = 800 > 0$ et $0 < 0{,}7 < 1$, donc $V$ est décroissante. Le téléphone perd de la valeur, de plus en plus lentement en euros.
+2. **Au bout d'un an et demi** : $V(1{,}5) = 800 \times 0{,}7^{1{,}5} \approx 469$ €. *Commentaire* : la suite géométrique ne donnait que les valeurs aux années entières ; la fonction exponentielle donne aussi les instants intermédiaires.
+3. **Taux mensuel équivalent** : on cherche $t$ tel que $(1 + t)^{12} = 0{,}7$, soit $1 + t = 0{,}7^{\frac{1}{12}} \approx 0{,}9707$. La valeur baisse d'environ **2,9 % par mois**.
+
+*Commentaire* : on ne divise pas 30 % par 12, ce qui donnerait 2,5 % par mois. Les baisses mensuelles se **multiplient** : douze baisses de 2,5 % donnent $0{,}975^{12} \approx 0{,}74$, soit seulement −26 % sur l'année. Pour retrouver −30 %, il faut un taux mensuel un peu plus fort.
+
 ## Les pièges
 
 - Faire la moyenne des pourcentages au lieu de prendre la racine $n$-ième.

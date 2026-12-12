@@ -109,6 +109,23 @@ Un club compte 250 adhérents en 2025 et gagne 18 adhérents par an. Combien en 
 2. **Terme** : $u(15) = 250 + 15 \times 18 = 520$ adhérents.
 3. **Somme** : de $u(0)$ à $u(15)$, 16 termes : $16 \times \dfrac{250 + 520}{2} = 6\,160$ cotisations.
 
+## Deuxième exemple guidé, commenté
+
+On propose à une salariée deux contrats sur 10 ans, avec un premier salaire mensuel de 1 800 €.
+
+- **Contrat A** : augmentation de 27 € par an (suite arithmétique, $r = 27$).
+- **Contrat B** : augmentation de 1,5 % par an (suite géométrique, $q = 1{,}015$).
+
+Compare la somme des salaires mensuels de la première à la dixième année.
+
+1. **Contrat A** : dix termes, de 1 800 à $1\,800 + 9 \times 27 = 2\,043$. Somme : $10 \times \dfrac{1\,800 + 2\,043}{2} = 19\,215$ €.
+2. **Contrat B** : dix termes, de premier terme 1 800 et de raison 1,015. Somme : $1\,800 \times \dfrac{1 - 1{,}015^{10}}{1 - 1{,}015} \approx 19\,265$ €.
+3. **Conclusion** : le contrat B rapporte environ 50 € de plus sur la période.
+
+*Commentaire* : la première année, 1,5 % de 1 800 € font exactement 27 € : les deux contrats démarrent pareil. Mais l'augmentation en pourcentage s'applique à un salaire qui grandit, alors que l'augmentation fixe reste de 27 €. Sur 10 ans, l'écart est petit ; sur 30 ans, il deviendrait très net. C'est toute la différence entre croissance linéaire et croissance exponentielle.
+
+*Méthode* : pour chaque somme, compte d'abord le **nombre de termes** (ici 10, de l'année 1 à l'année 10). C'est l'erreur la plus fréquente.
+
 ## Les pièges
 
 - Se tromper d'une unité dans le nombre de termes.

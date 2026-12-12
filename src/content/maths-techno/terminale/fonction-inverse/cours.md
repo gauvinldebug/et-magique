@@ -91,6 +91,20 @@ Pour parcourir 300 km, le temps de trajet est $t(v) = \dfrac{300}{v}$ (heures, $
 2. **Valeurs** : $t(100) = 3$ h ; $t(120) = 2{,}5$ h.
 3. **Gain** : **30 minutes**, au prix d'une consommation et d'un risque plus élevés.
 
+## Deuxième exemple guidé, commenté
+
+Un atelier a 2 000 € de frais fixes par mois (loyer, machines) et chaque objet fabriqué coûte 5 € de matière. Pour $q$ objets, le coût total est $C(q) = 2\,000 + 5q$ et le **coût moyen** par objet est :
+
+$$
+C_M(q) = \frac{C(q)}{q} = 5 + \frac{2\,000}{q}
+$$
+
+1. **Valeurs** : pour 100 objets, $C_M = 5 + 20 = 25$ € par objet ; pour 400 objets, $C_M = 5 + 5 = 10$ €.
+2. **Variations** : la dérivée de $\dfrac{2\,000}{q}$ est $-\dfrac{2\,000}{q^2}$, toujours négative. Le coût moyen **diminue** quand la production augmente.
+3. **Limite** : quand $q$ devient très grand, $\dfrac{2\,000}{q}$ se rapproche de 0, et $C_M$ se rapproche de 5 € sans jamais l'atteindre. La droite $y = 5$ est une **asymptote**.
+
+*Commentaire* : les frais fixes sont « partagés » entre tous les objets, comme une pizza entre de plus en plus de convives. Chaque part diminue, mais le coût de la matière, lui, ne se partage pas : le coût moyen ne peut pas descendre sous 5 €. C'est l'explication mathématique des **économies d'échelle**.
+
 ## Les pièges
 
 - Dire que la fonction inverse est décroissante sur tout son ensemble de définition.

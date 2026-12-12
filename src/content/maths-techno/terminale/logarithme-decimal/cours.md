@@ -91,6 +91,20 @@ Un placement à 4 % par an. Au bout de combien d'années complètes un capital d
 2. **Logarithme** : $n \log(1{,}04) > \log(1{,}6)$ ; $\log(1{,}04) > 0$, donc $n > \dfrac{\log 1{,}6}{\log 1{,}04} \approx 11{,}98$.
 3. **Conclusion** : au bout de **12 ans**.
 
+## Deuxième exemple guidé, commenté
+
+**a) Combien de temps pour doubler ?** Une population augmente de 2 % par an. Au bout de combien d'années aura-t-elle doublé ?
+
+On résout $1{,}02^n \geq 2$. Le logarithme conserve l'ordre : $n\log(1{,}02) \geq \log 2$. Comme $\log(1{,}02) > 0$, on divise sans changer le sens : $n \geq \dfrac{\log 2}{\log 1{,}02} \approx 35{,}003$.
+
+Le plus petit entier qui convient est donc **36**. *Commentaire* : arrondir à 35 serait une erreur, et on peut le vérifier à la calculatrice : $1{,}02^{35} \approx 1{,}9999$, encore juste en dessous de 2. Quand la question porte sur un nombre d'années complètes, on prend toujours l'entier **au-dessus** du quotient trouvé.
+
+**b) Comparer deux acidités.** Un jus de citron a un pH de 2,4, l'eau pure un pH de 7. Combien de fois la concentration en ions $H_3O^+$ est-elle plus grande dans le citron ?
+
+La différence de pH vaut $7 - 2{,}4 = 4{,}6$. Chaque unité de pH correspond à un facteur 10, donc le rapport vaut $10^{4{,}6} \approx 40\,000$.
+
+*Commentaire* : sur une échelle logarithmique, une **différence** se traduit par un **rapport**. C'est la propriété $\log(a) - \log(b) = \log\left(\dfrac{a}{b}\right)$ qui le dit. Un écart de 4,6 « seulement » sur l'échelle du pH cache un facteur 40 000 sur les concentrations.
+
 ## Les pièges
 
 - Écrire $\log(a + b) = \log(a) + \log(b)$.

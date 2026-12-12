@@ -94,6 +94,20 @@ Dans le tableau ci-dessus, on choisit une personne au hasard. Calculer $P(T)$, p
 2. **Sachant $\bar{T}$** : population de référence 9 410 ; malades parmi eux 5.
 3. **$P_{\bar{T}}(M)$** : $\dfrac{5}{9\,410} \approx 0{,}0005$ ; un test négatif est très rassurant.
 
+## Deuxième exemple guidé, commenté
+
+Un magasin interroge 400 clients. 240 ont la carte de fidélité ; parmi eux, 180 se disent satisfaits. Parmi les 160 clients sans carte, 80 se disent satisfaits. On note $C$ « avoir la carte » et $S$ « être satisfait ».
+
+1. **Tableau** : on complète les totaux. Satisfaits : $180 + 80 = 260$ ; non satisfaits : $400 - 260 = 140$.
+2. **Probabilité simple** : $P(S) = \dfrac{260}{400} = 0{,}65$.
+3. **Sachant $C$** : on ne regarde que les 240 porteurs de carte. $P_C(S) = \dfrac{180}{240} = 0{,}75$.
+4. **Sachant $\bar{C}$** : $P_{\bar{C}}(S) = \dfrac{80}{160} = 0{,}5$.
+5. **Dans l'autre sens** : parmi les 260 satisfaits, combien ont la carte ? $P_S(C) = \dfrac{180}{260} \approx 0{,}69$.
+
+*Commentaire* : $P_C(S) = 0{,}75$ et $P_S(C) \approx 0{,}69$ ne sont pas égales, parce que la population de référence change : 240 personnes dans un cas, 260 dans l'autre. Avant chaque calcul, demande-toi « parmi qui ? ». La réponse est le dénominateur.
+
+*Interprétation* : les porteurs de carte sont plus souvent satisfaits (75 % contre 50 %). Attention, cela ne prouve pas que la carte **rend** satisfait : il se peut que ce soient les clients déjà contents qui prennent la carte.
+
 ## Les pièges
 
 - Confondre $P_A(B)$ et $P(A \cap B)$ : le dénominateur n'est pas le même.
