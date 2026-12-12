@@ -81,6 +81,22 @@ Sujet : *¿Las redes sociales favorecen la participación política de los jóve
 
 *Hoy en día, casi todos los jóvenes usan las redes sociales. Algunos piensan que solo sirven para entretenerse; sin embargo, también pueden ser un espacio de debate. En primer lugar, las redes permiten informarse y organizarse rápidamente: es el caso del movimiento 15-M, que nació en Madrid en 2011. No obstante, es necesario que los jóvenes aprendan a distinguir la información de las noticias falsas.*
 
+## Ce qui fait la qualité de ce début
+
+- **Une accroche simple et vraie** : *Hoy en día, casi todos los jóvenes usan las redes sociales.* Elle situe le sujet sans grande phrase creuse.
+- **Le débat posé tout de suite** : *Algunos piensan que… ; sin embargo…* Deux points de vue sont annoncés, ce qui montre au correcteur que la réponse sera nuancée.
+- **Des connecteurs qui structurent** : *en primer lugar* ouvre le premier argument, *no obstante* introduit une limite. On voit le plan sans qu'il soit écrit en titres.
+- **Un exemple précis** : le mouvement *15-M*, né à Madrid en 2011, est un fait vérifiable lié au monde hispanique. Un exemple daté vaut mieux que « beaucoup de jeunes ».
+- **Une structure enrichie** : *es necesario que los jóvenes aprendan* emploie le subjonctif après une expression de nécessité. C'est le genre de tournure qui fait gagner des points en langue.
+
+## Comment continuer
+
+Le paragraphe suivant développe un deuxième argument, puis la conclusion répond clairement à la question. Par exemple :
+
+*En segundo lugar, las redes dan voz a quienes no la tenían: cualquier joven puede publicar su opinión y recibir respuestas. Por último, hay que reconocer que un «me gusta» no basta para cambiar las cosas; la participación real exige también votar y comprometerse. En conclusión, las redes sociales pueden favorecer la participación política de los jóvenes, siempre que se utilicen con espíritu crítico.*
+
+*Commentaire* : la conclusion reprend les mots du sujet (*favorecer la participación política*) et donne une réponse nuancée, introduite par *siempre que* + subjonctif (« à condition que »). Reprendre les termes de la question est le moyen le plus sûr de montrer qu'on y a répondu.
+
 ## Les pièges
 
 - Penser en français puis traduire mot à mot : écris des phrases simples directement en espagnol.

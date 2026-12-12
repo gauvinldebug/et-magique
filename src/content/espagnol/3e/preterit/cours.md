@@ -72,6 +72,26 @@ Pour garder le même son à *yo* : *buscar → busqué, llegar → llegué, empe
 
 Événements : *fuimos, llegamos, visitamos, comimos, perdió, encontró*. Décor : *hacía, había*.
 
+## Ce qu'il faut remarquer dans l'exemple
+
+- *fuimos* : c'est *ir* (aller), pas *ser*, car le texte parle d'un déplacement vers Barcelone. Le contexte tranche.
+- *llegamos, visitamos* : à la personne *nosotros*, le passé simple des verbes en *-ar* a la même forme que le présent. Ce sont *el verano pasado* et *un lunes* qui indiquent le passé.
+- *comimos* : verbe en *-er*, terminaison *-imos*.
+- *perdió, encontró* : 3e personne, avec l'accent écrit sur la dernière syllabe. Sans accent, *perdio* ne serait pas de l'espagnol correct.
+- *hacía, había* : à l'imparfait, car ils décrivent l'ambiance (la chaleur, la foule) et non une action qui fait avancer l'histoire.
+
+Le texte alterne donc les deux temps exactement comme un film : un décor posé à l'imparfait, puis une suite d'actions au passé simple.
+
+## À toi : mets les verbes au passé simple
+
+1. *Ayer (yo, llegar) tarde al instituto.*
+2. *El sábado mis amigos (hacer) una fiesta.*
+3. *Anoche mi hermano (dormir) diez horas.*
+4. *¿(Tú, leer) el libro?*
+5. *En 2019 nosotros (estar) en México.*
+
+**Corrigé expliqué.** 1. *llegué* : le *g* devient *gu* pour garder le son dur devant *e*. 2. *hicieron* : *hacer* est irrégulier (*hic-*). 3. *durmió* : verbe en *-ir* à diphtongue, le *o* devient *u* à la 3e personne. 4. *leíste* : accent sur le *í* pour bien prononcer deux syllabes. 5. *estuvimos* : radical irrégulier *estuv-*, sans accent.
+
 ## Les pièges
 
 - *Hablo* (présent) / *habló* (passé) : l'accent change le temps.
