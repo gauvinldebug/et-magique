@@ -85,6 +85,19 @@ On veut protéger une canalisation en acier enterrée. Parmi le cuivre, le zinc 
 2. **Condition** : elle doit être **plus réductrice** que le fer.
 3. **Choix** : le **zinc**. Le cuivre, au contraire, accélérerait la corrosion du fer.
 
+## Deuxième exemple guidé, commenté
+
+Une pile est formée d'une lame de zinc plongée dans une solution d'ions $\text{Zn}^{2+}$ et d'une lame de cuivre plongée dans une solution d'ions $\text{Cu}^{2+}$, reliées par un pont salin. Le zinc est plus réducteur que le cuivre.
+
+1. **Au zinc** (pôle −) : le zinc s'oxyde, il perd des électrons : $\text{Zn} \longrightarrow \text{Zn}^{2+} + 2e^-$.
+2. **Au cuivre** (pôle +) : les ions cuivre se réduisent, ils gagnent ces électrons : $\text{Cu}^{2+} + 2e^- \longrightarrow \text{Cu}$.
+3. **Bilan** : $\text{Zn} + \text{Cu}^{2+} \longrightarrow \text{Zn}^{2+} + \text{Cu}$.
+4. **Circuit extérieur** : les électrons vont du zinc vers le cuivre par les fils ; le courant électrique, par convention, circule dans l'autre sens.
+
+*Commentaire* : la pile sépare les deux demi-réactions pour forcer les électrons à passer par le circuit, où ils font fonctionner un appareil. Si l'on plongeait directement le zinc dans la solution de cuivre, la même réaction aurait lieu, mais l'énergie partirait en chaleur. Au fil du temps, la lame de zinc s'amincit : la pile est usée quand un réactif est épuisé.
+
+*Lien avec la corrosion* : c'est exactement ce qui arrive à l'anode sacrificielle de l'exemple précédent. Le zinc, plus réducteur, s'oxyde et « donne » ses électrons à la place du fer.
+
 ## Les pièges
 
 - Inverser oxydation et réduction.

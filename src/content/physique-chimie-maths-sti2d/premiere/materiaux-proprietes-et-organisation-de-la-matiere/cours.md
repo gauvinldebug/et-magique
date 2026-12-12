@@ -83,6 +83,19 @@ On cherche un matériau pour le boîtier d'une prise électrique : isolant élec
 2. **Comparer** verre et céramique (isolants mais fragiles) aux plastiques (isolants, résistants, bon marché).
 3. **Choisir** un plastique technique avec retardateur de flamme (type polycarbonate ou polyamide chargé).
 
+## Deuxième exemple guidé, commenté
+
+**a) Alléger un cadre de vélo.** Un cadre utilise 1,0 dm³ de métal. Masses volumiques : acier 7,8 kg/dm³, aluminium 2,7 kg/dm³.
+
+Avec $m = \rho \times V$ : 7,8 kg en acier, 2,7 kg en aluminium. *Commentaire* : l'aluminium est presque trois fois plus léger à volume égal. Mais il est moins rigide : un cadre en aluminium utilise des tubes plus gros pour compenser. Le choix d'un matériau est toujours un **compromis** entre plusieurs propriétés, jamais une seule.
+
+**b) La concentration du sérum physiologique.** Il contient 9,0 g de chlorure de sodium (NaCl, $M = 58{,}5$ g/mol) par litre.
+
+1. **Concentration en masse** : $C_m = 9{,}0$ g/L.
+2. **Concentration en quantité de matière** : $c = \dfrac{C_m}{M} = \dfrac{9{,}0}{58{,}5} \approx 0{,}15$ mol/L.
+
+*Commentaire* : les deux grandeurs décrivent la même solution. Le pharmacien parle en g/L, le chimiste en mol/L parce qu'il compte les entités qui réagissent. On passe de l'une à l'autre en divisant par la masse molaire.
+
 ## Les pièges
 
 - Croire qu'un matériau parfait existe.

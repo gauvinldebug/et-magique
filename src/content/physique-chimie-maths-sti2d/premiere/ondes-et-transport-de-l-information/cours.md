@@ -74,6 +74,18 @@ Une antenne Wi-Fi émet à la fréquence de 2,4 GHz. Quelle est la longueur d'on
 1. **Longueur d'onde** : $\lambda = \dfrac{3{,}00 \times 10^8}{2{,}4 \times 10^9} = 0{,}125$ m, soit 12,5 cm.
 2. **Durée** : $\Delta t = \dfrac{30}{3{,}00 \times 10^8} = 1{,}0 \times 10^{-7}$ s, soit 0,1 microseconde.
 
+## Deuxième exemple guidé, commenté
+
+**a) L'orage.** Tu vois un éclair, puis tu entends le tonnerre 3,0 s plus tard. À quelle distance est l'orage ?
+
+La lumière arrive presque instantanément ; le son voyage à environ 340 m/s. Distance : $d = 340 \times 3{,}0 \approx 1\,000$ m. *Commentaire* : c'est la règle « 3 secondes par kilomètre ». Elle marche parce que les deux ondes partent ensemble mais n'ont pas du tout la même célérité.
+
+**b) Le satellite géostationnaire.** Un signal de télévision monte vers un satellite à 36 000 km d'altitude et redescend. Quel retard ?
+
+Trajet total : 72 000 km, soit $7{,}2 \times 10^7$ m, à $3{,}00 \times 10^8$ m/s : $\Delta t = 0{,}24$ s.
+
+*Commentaire* : un quart de seconde, c'est négligeable pour regarder un film, mais gênant pour une conversation ou un jeu en ligne. C'est pourquoi on préfère la fibre optique ou des satellites en orbite basse (quelques centaines de kilomètres) quand il faut une réponse rapide. La célérité de l'onde, même énorme, fixe une limite que la technologie ne peut pas dépasser.
+
 ## Les pièges
 
 - Croire que l'onde transporte la matière.

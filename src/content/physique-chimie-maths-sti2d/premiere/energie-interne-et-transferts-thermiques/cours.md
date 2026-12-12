@@ -78,6 +78,18 @@ Un ballon d'eau chaude de 200 L chauffe l'eau de 15 °C à 60 °C. Sa résistanc
 2. **Énergie** : $Q = 200 \times 4\,180 \times 45 = 3{,}76 \times 10^7$ J.
 3. **Durée** : $\Delta t = \dfrac{Q}{P} = \dfrac{3{,}76 \times 10^7}{3\,000} \approx 12\,540$ s, soit environ **3 h 30**.
 
+## Deuxième exemple guidé, commenté
+
+On veut un bain de 100 L à 40 °C en mélangeant de l'eau chaude à 60 °C et de l'eau froide à 15 °C. Quels volumes faut-il ? (On néglige les pertes.)
+
+1. **Principe** : l'énergie cédée par l'eau chaude est reçue par l'eau froide. Avec $Q = mc\Delta\theta$ et la même valeur de $c$ des deux côtés : $m_{ch} \times (60 - 40) = m_{fr} \times (40 - 15)$, soit $20\,m_{ch} = 25\,m_{fr}$.
+2. **Total** : $m_{ch} + m_{fr} = 100$ kg.
+3. **Résolution** : $m_{fr} = 0{,}8\,m_{ch}$, donc $1{,}8\,m_{ch} = 100$ et $m_{ch} \approx 55{,}6$ kg. Il faut environ 56 L d'eau chaude et 44 L d'eau froide.
+
+*Commentaire* : l'énergie passe **spontanément** du corps chaud vers le corps froid, jamais l'inverse, et le mélange s'arrête à une température intermédiaire. La capacité thermique $c$ se simplifie parce que c'est la même eau des deux côtés. Avec deux matériaux différents (un bloc de métal plongé dans l'eau), il faudrait garder les deux valeurs de $c$.
+
+*En réalité*, la baignoire et l'air absorbent un peu d'énergie : il faut un peu plus d'eau chaude que prévu, ce que chacun a déjà constaté.
+
 ## Les pièges
 
 - Utiliser $mc\Delta\theta$ pendant un changement d'état : la température ne varie pas, on utilise $mL$.

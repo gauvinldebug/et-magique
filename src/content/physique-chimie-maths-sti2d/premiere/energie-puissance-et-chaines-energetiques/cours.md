@@ -88,6 +88,20 @@ Un moteur électrique de treuil reçoit une puissance électrique de 1,5 kW et f
 2. **Énergie reçue** : $1{,}5 \text{ kW} \times \dfrac{1}{3} \text{ h} = 0{,}5$ kWh, soit $1{,}8 \times 10^6$ J.
 3. **Énergie perdue** : $0{,}5 - 0{,}4 = 0{,}1$ kWh, dissipée en chaleur.
 
+## Deuxième exemple guidé, commenté
+
+**a) Le coût d'une cuisson.** Un four de 2,5 kW fonctionne 1 h 30. Le kilowattheure coûte 0,25 €.
+
+L'énergie vaut $E = P \times \Delta t = 2{,}5 \times 1{,}5 = 3{,}75$ kWh, soit un coût de $3{,}75 \times 0{,}25 \approx 0{,}94$ €. *Commentaire* : on garde la puissance en kW et la durée en heures pour obtenir directement des kWh, l'unité de la facture. Passer par les joules serait juste, mais inutilement long.
+
+**b) La veille, petite puissance, grande durée.** Une box internet consomme 10 W en permanence, toute l'année.
+
+1. **Durée** : $24 \times 365 = 8\,760$ h.
+2. **Énergie** : $10 \times 8\,760 = 87\,600$ Wh, soit 87,6 kWh.
+3. **Coût** : $87{,}6 \times 0{,}25 \approx 22$ € par an.
+
+*Commentaire* : la box consomme 250 fois moins de puissance que le four, mais elle fonctionne 5 800 fois plus longtemps. Au bout de l'année, elle coûte plus cher que beaucoup de cuissons. L'énergie, c'est **puissance × durée** : une petite puissance peut coûter cher si elle dure.
+
 ## Les pièges
 
 - Confondre puissance (W) et énergie (J ou kWh).
