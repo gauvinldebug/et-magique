@@ -5,7 +5,8 @@ description: Le dénombrement expliqué avec un vestiaire, un podium et une poig
 ordre: 11
 publie: 2026-11-22T20:21:00
 video:
-  youtube: ""
+  youtube: "Arz5j-SnKI4"
+  sortie: "2026-12-17T17:00:00Z"
 piege: "**L'ordre compte-t-il ?** Un podium (1er, 2e, 3e) n'est pas une poignée de cartes. Si l'ordre compte, ce sont des arrangements ; s'il ne compte pas, des combinaisons. Se tromper donne un résultat $k!$ fois trop grand ou trop petit."
 pdf:
   cours: /pdf/maths/terminale/denombrement-cours.pdf

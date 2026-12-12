@@ -5,7 +5,8 @@ description: La dérivation des fonctions composées et la convexité expliquée
 ordre: 5
 publie: 2026-11-22T20:02:00
 video:
-  youtube: ""
+  youtube: "-8mE5yO2Rt8"
+  sortie: "2026-12-09T17:00:00Z"
 piege: "**Convexe ne veut pas dire croissante.** La convexité, c'est le sens du volant ($\\cbleu{f}''$), pas la pente ($\\cbleu{f}'$). $\\corange{x}^2$ est convexe sur tout $\\mathbb{R}$, et pourtant elle descend sur $]-\\infty\\,;0]$."
 pdf:
   cours: /pdf/maths/terminale/derivation-et-convexite-cours.pdf

@@ -5,7 +5,8 @@ description: Les sommes de variables aléatoires, l'inégalité de Bienaymé-Tch
 ordre: 13
 publie: 2026-11-22T20:23:00
 video:
-  youtube: ""
+  youtube: "tB12Z2IOkLg"
+  sortie: "2026-12-19T17:00:00Z"
 piege: "**Les variances ne s'additionnent que si les variables sont indépendantes.** $E(X + Y) = E(X) + E(Y)$ est toujours vrai. Mais $V(X + Y) = V(X) + V(Y)$ exige l'indépendance. Et $V(aX) = a^2V(X)$, avec un carré."
 pdf:
   cours: /pdf/maths/terminale/loi-des-grands-nombres-cours.pdf

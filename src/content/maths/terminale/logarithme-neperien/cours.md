@@ -5,7 +5,8 @@ description: Le logarithme népérien expliqué comme le chemin retour de l'expo
 ordre: 6
 publie: 2026-11-22T20:03:00
 video:
-  youtube: ""
+  youtube: "eZyGtUgfCpM"
+  sortie: "2026-12-10T17:00:00Z"
 piege: "**Le logarithme ne transforme pas une somme.** $\\ln(a + b)$ n'est **pas** $\\ln a + \\ln b$. C'est le **produit** qui devient une somme : $\\ln(a \\times b) = \\ln a + \\ln b$."
 pdf:
   cours: /pdf/maths/terminale/logarithme-neperien-cours.pdf

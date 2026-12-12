@@ -5,7 +5,8 @@ description: La loi binomiale expliquée avec une planche de Galton, l'épreuve 
 ordre: 12
 publie: 2026-11-22T20:22:00
 video:
-  youtube: ""
+  youtube: "9-RqzKRFBOU"
+  sortie: "2026-12-18T17:00:00Z"
 piege: "**Pas de binomiale sans indépendance.** Tirer 5 boules **sans remise** n'est pas un schéma de Bernoulli : la probabilité change à chaque tirage. Il faut des épreuves identiques et indépendantes (tirages **avec remise**, ou population très grande)."
 pdf:
   cours: /pdf/maths/terminale/loi-binomiale-cours.pdf
