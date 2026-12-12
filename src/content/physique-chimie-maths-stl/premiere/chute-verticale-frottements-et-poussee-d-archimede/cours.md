@@ -101,6 +101,17 @@ Une bille d'acier de rayon $r = 1{,}0$ mm ($\rho = 7\,800$ kg/m³) tombe dans du
 3. **Viscosité** : $\eta = \dfrac{2{,}69 \times 10^{-4}}{6\pi \times 1{,}0 \times 10^{-3} \times 0{,}020} \approx 0{,}71$ Pa·s.
 4. **Comparaison** : la valeur tabulée pour le glycérol à 25 °C est d'environ 0,9 Pa·s ; l'écart peut venir de la température ou des parois de l'éprouvette.
 
+## Deuxième exemple guidé, commenté
+
+Un bouchon de liège de 10 cm³ ($\rho = 240$ kg/m³) est maintenu au fond d'un bassin, puis lâché.
+
+1. **Poids** : $P = \rho_{liège} \times V \times g = 240 \times 1{,}0 \times 10^{-5} \times 9{,}8 \approx 0{,}024$ N.
+2. **Poussée d'Archimède** (totalement immergé) : $\Pi = \rho_{eau} \times V \times g = 1\,000 \times 1{,}0 \times 10^{-5} \times 9{,}8 \approx 0{,}098$ N.
+3. **Bilan** : la poussée l'emporte, la résultante est dirigée vers le haut : le bouchon remonte.
+4. **À la surface** : il s'arrête quand la poussée, due à la seule partie immergée, égale son poids. La fraction immergée vaut alors $\dfrac{240}{1\,000} = 24\,\%$.
+
+*Commentaire* : on compare toujours la masse volumique de l'objet à celle du fluide. Plus dense que le fluide, il coule (la bille d'acier dans le glycérol) ; moins dense, il flotte. C'est pour la même raison que 90 % d'un iceberg est sous l'eau : la glace a une masse volumique proche de 90 % de celle de l'eau de mer.
+
 ## Les pièges
 
 - Croire qu'un objet lourd tombe plus vite dans le vide.

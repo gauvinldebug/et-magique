@@ -95,6 +95,18 @@ Cinq élèves mesurent la masse volumique d'un éthanol : 0,786 ; 0,791 ; 0,789 
 3. **Écriture** : $\rho = 0{,}7880$ g/mL avec $u = 0{,}0013$ g/mL.
 4. **Comparaison** : $z = \dfrac{|0{,}7880 - 0{,}789|}{0{,}0013} \approx 0{,}8 \le 2$ : le résultat est compatible avec la référence.
 
+## Deuxième exemple guidé, commenté
+
+On lit un volume sur une burette graduée tous les 0,1 mL : le ménisque est à 12,4 mL. On ne fait qu'une seule mesure.
+
+1. **Type d'incertitude** : une seule mesure, pas de série statistique : c'est une évaluation de **type B**.
+2. **Incertitude-type** : pour une lecture sur une graduation $g$, on prend $u = \dfrac{g}{\sqrt{12}} = \dfrac{0{,}1}{\sqrt{12}} \approx 0{,}03$ mL.
+3. **Écriture** : $V = 12{,}40$ mL avec $u(V) = 0{,}03$ mL.
+
+*Commentaire* : on écrit le résultat avec le même nombre de décimales que l'incertitude. « 12,4 mL » ne dit pas assez, « 12,4000 mL » prétend une précision qui n'existe pas. L'incertitude se garde avec **un ou deux chiffres significatifs**.
+
+*Type A ou type B ?* Si cinq élèves lisaient chacun leur burette, on calculerait l'écart-type de leurs valeurs : type A. Avec une seule lecture, on s'appuie sur la qualité de l'instrument : type B. Dans les deux cas, le but est le même, dire honnêtement de combien le résultat peut s'écarter de la vraie valeur.
+
 ## Les pièges
 
 - Confondre fidélité et justesse.

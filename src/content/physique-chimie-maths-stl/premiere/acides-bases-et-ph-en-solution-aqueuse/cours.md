@@ -97,6 +97,20 @@ On mesure le pH de deux solutions à $c = 1{,}0 \times 10^{-2}$ mol/L : acide ch
 2. **Acide chlorhydrique** : pH = 2,0 : **fort**, réaction totale.
 3. **Acide éthanoïque** : $[\text{H}_3\text{O}^+] = 10^{-3{,}4} \approx 4 \times 10^{-4}$ mol/L, bien moins que $10^{-2}$ : **faible**, seulement 4 % des molécules ont réagi.
 
+## Deuxième exemple guidé, commenté
+
+**a) Le pH d'une base.** Quel est le pH d'une solution d'hydroxyde de sodium (soude) à $1{,}0 \times 10^{-2}$ mol/L, base forte, à 25 °C ?
+
+1. **Ions hydroxyde** : la base est forte, donc $[\text{HO}^-] = 1{,}0 \times 10^{-2}$ mol/L.
+2. **Autoprotolyse** : $[\text{H}_3\text{O}^+] \times [\text{HO}^-] = 1{,}0 \times 10^{-14}$, donc $[\text{H}_3\text{O}^+] = 1{,}0 \times 10^{-12}$ mol/L.
+3. **pH** : $-\log(10^{-12}) = 12{,}0$.
+
+*Commentaire* : on ne calcule jamais directement un pH à partir de $[\text{HO}^-]$. On passe par le produit ionique de l'eau, qui relie toujours les deux concentrations. Plus il y a d'ions hydroxyde, moins il reste d'ions oxonium, et plus le pH est élevé.
+
+**b) Diluer un acide fort ou un acide faible.** On dilue 10 fois l'acide chlorhydrique de l'exemple précédent : son pH passe de 2,0 à 3,0, exactement une unité. Pour l'acide éthanoïque, le pH n'augmente que d'environ 0,5.
+
+*Commentaire* : l'acide faible « se défend » contre la dilution, car en solution plus diluée une plus grande proportion de ses molécules réagit avec l'eau. Mesurer le pH avant et après une dilution par 10 est donc un moyen simple de savoir si un acide est fort ou faible.
+
 ## Les pièges
 
 - Confondre fort et concentré.

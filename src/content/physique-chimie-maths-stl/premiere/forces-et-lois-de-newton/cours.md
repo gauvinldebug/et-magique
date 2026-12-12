@@ -79,6 +79,18 @@ Un chariot de laboratoire de 2,0 kg roule sur un rail horizontal. Une ficelle le
 3. **Horizontal** : $\sum F_x = 3{,}0 - 0{,}6 = 2{,}4$ N.
 4. **Accélération** : $a = \dfrac{2{,}4}{2{,}0} = 1{,}2$ m/s² ; au bout de 2,0 s, le chariot parti du repos roule à 2,4 m/s.
 
+## Deuxième exemple guidé, commenté
+
+Deux patineurs immobiles sur la glace, de 60 kg et 40 kg, se poussent mutuellement avec leurs mains. Chacun exerce sur l'autre une force de 120 N pendant le contact. On néglige les frottements.
+
+1. **Troisième loi** : la force du premier sur le second et celle du second sur le premier ont la même valeur (120 N), la même direction, et des sens opposés.
+2. **Seconde loi pour chacun** : $a_1 = \dfrac{120}{60} = 2{,}0$ m/s² et $a_2 = \dfrac{120}{40} = 3{,}0$ m/s².
+3. **Conclusion** : ils partent en sens opposés, et le plus léger s'éloigne plus vite.
+
+*Commentaire* : les deux forces sont égales, mais elles s'appliquent à **deux objets différents**, c'est pourquoi elles ne s'annulent pas. Une erreur courante est de les additionner dans le bilan d'un seul patineur. Dans un bilan, on ne garde que les forces exercées **sur** le système étudié.
+
+*Ailleurs* : c'est la troisième loi qui fait avancer une fusée (elle pousse les gaz vers l'arrière, les gaz la poussent vers l'avant) et un nageur (il pousse l'eau vers l'arrière).
+
 ## Les pièges
 
 - Inclure dans le bilan une force exercée **par** le système.

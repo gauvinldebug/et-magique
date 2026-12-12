@@ -83,6 +83,17 @@ Classer par température d'ébullition croissante : éthane CH₃–CH₃, méth
 3. **Méthanol** : groupe O–H, liaisons hydrogène.
 4. **Classement** : éthane (−89 °C) < butane (−1 °C) < méthanol (65 °C).
 
+## Deuxième exemple guidé, commenté
+
+L'eau $\text{H}_2\text{O}$ ($M = 18$ g/mol) bout à 100 °C. Le sulfure d'hydrogène $\text{H}_2\text{S}$ ($M = 34$ g/mol), de forme semblable, bout à −60 °C. Pourquoi un tel écart ?
+
+1. **Taille** : $\text{H}_2\text{S}$ est plus lourd. Avec les seules interactions de Van der Waals, il devrait bouillir à une température plus élevée que l'eau.
+2. **Électronégativité** : l'oxygène est beaucoup plus électronégatif que le soufre. Les liaisons O–H sont très polarisées, les liaisons S–H très peu.
+3. **Liaisons hydrogène** : entre molécules d'eau, l'hydrogène d'une molécule est attiré par un doublet non liant de l'oxygène d'une voisine. Ces liaisons hydrogène n'existent pratiquement pas dans $\text{H}_2\text{S}$.
+4. **Conclusion** : il faut beaucoup plus d'énergie pour séparer les molécules d'eau, d'où une ébullition 160 °C plus haut.
+
+*Commentaire* : sans liaisons hydrogène, l'eau serait un gaz à température ambiante, et la vie telle qu'on la connaît n'existerait pas. Pour comparer des températures d'ébullition, on cherche d'abord s'il existe des liaisons hydrogène, puis on compare la taille des molécules.
+
 ## Les pièges
 
 - Confondre liaison hydrogène (entre molécules) et liaison covalente O–H (dans la molécule).

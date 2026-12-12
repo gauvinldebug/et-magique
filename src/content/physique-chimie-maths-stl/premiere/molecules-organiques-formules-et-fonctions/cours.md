@@ -80,6 +80,16 @@ Trouver les isomères de formule C₃H₈O qui sont des alcools ou des éthers.
 3. **Éther** : CH₃–O–CH₂–CH₃, méthoxyéthane (isomère de fonction des deux alcools).
 4. **Contrôle** : les trois ont 3 C, 8 H et 1 O.
 
+## Deuxième exemple guidé, commenté
+
+Nomme les trois molécules suivantes.
+
+1. $\text{CH}_3\text{–CH}_2\text{–COOH}$ : groupe carboxyle, chaîne de 3 carbones (le carbone du groupe compte). C'est l'**acide propanoïque**.
+2. $\text{CH}_3\text{–CO–CH}_2\text{–CH}_3$ : groupe carbonyle au milieu de la chaîne, donc une cétone, sur une chaîne de 4 carbones, en position 2. C'est la **butan-2-one** (butanone).
+3. $\text{HO–CH}_2\text{–CH(CH}_3\text{)–CH}_2\text{–CH}_3$ : on cherche la chaîne la plus longue **contenant le carbone qui porte OH**. Elle a 4 carbones ; on numérote depuis ce carbone (C1). Le groupe $\text{CH}_3$ est en position 2. C'est le **2-méthylbutan-1-ol**.
+
+*Commentaire* : la méthode est toujours la même. On repère d'abord le groupe caractéristique, qui donne la terminaison (*-ol*, *-one*, *-oïque*). On choisit ensuite la chaîne principale qui le contient, puis on numérote pour lui donner le plus petit numéro possible. Les ramifications viennent en dernier, en préfixe.
+
 ## Les pièges
 
 - Confondre aldéhyde (C=O en bout) et cétone (C=O dans la chaîne).

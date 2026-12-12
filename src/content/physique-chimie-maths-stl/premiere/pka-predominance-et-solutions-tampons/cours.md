@@ -86,6 +86,17 @@ On veut un tampon à pH 4,8 pour une expérience d'enzymologie.
 3. **Vérification** : quantités égales d'acide et de base, donc pH = pKa = 4,8.
 4. **Comportement** : quelques gouttes d'acide chlorhydrique ne font baisser le pH que de quelques centièmes, alors que dans l'eau pure il chuterait de plusieurs unités.
 
+## Deuxième exemple guidé, commenté
+
+Sous quelle forme se trouve l'acide éthanoïque (pKa = 4,8) dans le vinaigre (pH ≈ 2,9) et dans le sang (pH = 7,4) ?
+
+1. **Vinaigre** : pH < pKa, donc la forme acide $\text{CH}_3\text{COOH}$ prédomine.
+2. **Sang** : pH > pKa, donc la forme basique $\text{CH}_3\text{COO}^-$ prédomine. Le pH dépasse le pKa de 2,6 unités ; on peut montrer que la base est alors environ $10^{2{,}6} \approx 400$ fois plus abondante que l'acide.
+
+*Commentaire* : le diagramme de prédominance se lit sans calcul : on place le pH sur l'axe, et on regarde de quel côté du pKa il tombe. Plus il s'en éloigne, plus une forme écrase l'autre. Au contraire, quand pH = pKa, les deux formes sont en quantités égales, et c'est là que le mélange résiste le mieux aux ajouts d'acide ou de base : c'est le principe du tampon de l'exemple précédent.
+
+*Pourquoi c'est important en biologie* : la forme d'une molécule (chargée ou non) change sa solubilité et sa capacité à traverser les membranes. Un médicament acide ne sera pas absorbé de la même façon dans l'estomac (très acide) et dans l'intestin (presque neutre).
+
 ## Les pièges
 
 - Croire que l'acide disparaît dès que le pH dépasse le pKa.

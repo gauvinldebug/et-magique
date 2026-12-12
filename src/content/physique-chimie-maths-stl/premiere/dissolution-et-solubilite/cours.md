@@ -74,6 +74,18 @@ La solubilité du sulfate de cuivre anhydre CuSO₄ ($M = 159{,}6$ g/mol) est d'
 3. **Concentration** de la solution : $c = \dfrac{10{,}0 / 159{,}6}{0{,}0500} \approx 1{,}25$ mol/L.
 4. **Ions** : $\text{CuSO}_4(s) \longrightarrow \text{Cu}^{2+}(aq) + \text{SO}_4^{2-}(aq)$, chacun à 1,25 mol/L.
 
+## Deuxième exemple guidé, commenté
+
+**Pourquoi le savon enlève-t-il les taches de gras ?**
+
+1. **Le problème** : l'huile est formée de longues chaînes carbonées **hydrophobes**. Elle ne se dissout pas dans l'eau, qui est polaire : « qui se ressemble s'assemble ».
+2. **La molécule de savon** est **amphiphile** : une longue queue carbonée hydrophobe, et une tête ionique ($\text{–COO}^-$) hydrophile.
+3. **Le mécanisme** : les queues s'enfoncent dans la goutte d'huile, les têtes restent tournées vers l'eau. La goutte se retrouve entourée d'une couche de têtes chargées : c'est une **micelle**, qui reste dispersée dans l'eau et part au rinçage.
+
+*Commentaire* : le savon ne « dissout » pas vraiment l'huile, il l'**enrobe** pour la rendre compatible avec l'eau. Le même principe explique l'action de la bile dans la digestion des graisses, et celle des tensioactifs dans les lessives.
+
+*Lien avec le pH* : en milieu très acide, la tête $\text{–COO}^-$ devient $\text{–COOH}$, beaucoup moins hydrophile. Le savon perd alors son efficacité : c'est un exemple de l'influence du pH sur la solubilité.
+
 ## Les pièges
 
 - Confondre dissolution (le solide se disperse) et fusion (le solide devient liquide par chauffage).

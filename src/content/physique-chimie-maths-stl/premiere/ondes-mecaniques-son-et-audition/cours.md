@@ -99,6 +99,18 @@ Un capteur à ultrasons de 40 kHz mesure un aller-retour de 5,8 ms dans l'air ($
 3. **Longueur d'onde** : $\lambda = \dfrac{340}{40\,000} = 8{,}5$ mm.
 4. **Intérêt** : ces ultrasons sont inaudibles (40 kHz > 20 kHz) et leur petite longueur d'onde permet de détecter des objets de quelques centimètres.
 
+## Deuxième exemple guidé, commenté
+
+**a) La note la.** Un diapason émet un la à 440 Hz dans l'air ($v = 340$ m/s). Sa longueur d'onde vaut $\lambda = \dfrac{v}{f} = \dfrac{340}{440} \approx 0{,}77$ m.
+
+*Commentaire* : le son audible a des longueurs d'onde de l'ordre du mètre, comparables aux obstacles du quotidien. C'est pourquoi on entend une personne derrière un mur ou une porte entrouverte : le son contourne les obstacles, alors que la lumière, de longueur d'onde bien plus petite, ne le fait pas.
+
+**b) Un concert.** Le niveau sonore près des enceintes atteint 100 dB ; on admet qu'au-delà de 85 dB, une exposition prolongée abîme l'oreille. Combien de fois l'intensité sonore est-elle plus grande ?
+
+Un écart de 15 dB correspond à un facteur $10^{15/10} = 10^{1{,}5} \approx 32$ sur l'intensité.
+
+*Commentaire* : l'oreille perçoit le son sur une échelle logarithmique. Quinze décibels « seulement » représentent une intensité 32 fois plus grande. C'est pour cela que la durée d'exposition sans danger diminue très vite avec le niveau, et que les bouchons d'oreille en concert ne sont pas un luxe.
+
 ## Les pièges
 
 - Oublier de diviser par 2 l'aller-retour.
