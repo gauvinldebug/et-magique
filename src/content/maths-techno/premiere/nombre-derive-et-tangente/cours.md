@@ -92,6 +92,17 @@ Une balle lâchée parcourt $d(t) = 4{,}9t^2$ mètres en $t$ secondes. Quelle es
 2. **Limite** : quand $h$ tend vers 0, le taux tend vers $4{,}9 \times 4 = 19{,}6$.
 3. **Conclusion** : $d'(2) = 19{,}6$ ; la vitesse instantanée est de **19,6 m/s**.
 
+## Deuxième exemple guidé, commenté
+
+Soit $f(x) = x^2$. Détermine l'équation de la tangente au point d'abscisse 3, puis utilise-la pour estimer $3{,}1^2$.
+
+1. **Taux de variation** entre 3 et $3 + h$ : $\dfrac{(3 + h)^2 - 9}{h} = \dfrac{6h + h^2}{h} = 6 + h$.
+2. **Nombre dérivé** : quand $h$ tend vers 0, le taux tend vers 6. Donc $f'(3) = 6$.
+3. **Tangente** : elle passe par $(3 ; 9)$ avec un coefficient directeur 6. Son équation est $y = f'(3)(x - 3) + f(3) = 6(x - 3) + 9 = 6x - 9$.
+4. **Estimation** : pour $x = 3{,}1$, la tangente donne $6 \times 3{,}1 - 9 = 9{,}6$. La valeur exacte est $3{,}1^2 = 9{,}61$.
+
+*Commentaire* : près du point de contact, la courbe et sa tangente se confondent presque, d'où l'idée du zoom. L'écart (0,01) est minuscule à 3,1 ; il grandirait si on s'éloignait : à $x = 4$, la tangente donne 15 au lieu de 16. La tangente est une **bonne approximation locale**, pas une approximation partout.
+
 ## Les pièges
 
 - Confondre $f(a)$ (ordonnée) et $f'(a)$ (pente).

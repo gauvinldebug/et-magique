@@ -88,6 +88,18 @@ Résoudre $f(x) \ge 0$ pour $f(x) = -(x + 2)(x - 1)(x - 4)$.
 2. **Signe** : avec $a = -1 < 0$, $f$ est positive tout à gauche, puis change de signe à chaque racine : $+$ sur $]-\infty ; -2[$, $-$ sur $]-2 ; 1[$, $+$ sur $]1 ; 4[$, $-$ sur $]4 ; +\infty[$.
 3. **Solutions** : $S = ]-\infty ; -2] \cup [1 ; 4]$, en incluant les racines puisque l'inégalité est large.
 
+## Deuxième exemple guidé, commenté
+
+**a) Retrouver un côté à partir d'un volume.** Une boîte cubique doit contenir 50 cm³. Quelle est la longueur de son arête ?
+
+On résout $x^3 = 50$. La solution est la racine cubique : $x = 50^{\frac{1}{3}} \approx 3{,}68$ cm. *Vérification* : $3{,}68^3 \approx 49{,}8$, très proche de 50.
+
+**b) Doubler le volume.** On veut une boîte cubique deux fois plus grande en volume. Faut-il doubler l'arête ?
+
+Si l'arête est multipliée par $k$, le volume est multiplié par $k^3$. On veut $k^3 = 2$, donc $k = 2^{\frac{1}{3}} \approx 1{,}26$. Il suffit d'augmenter l'arête d'environ **26 %**.
+
+*Commentaire* : doubler l'arête multiplierait le volume par $2^3 = 8$. C'est une erreur courante dans la vie quotidienne : une casserole deux fois plus large (et deux fois plus haute) contient huit fois plus, pas deux fois plus. Les longueurs, les aires et les volumes ne réagissent pas de la même façon à un agrandissement.
+
 ## Les pièges
 
 - Donner deux solutions à $x^3 = c$.

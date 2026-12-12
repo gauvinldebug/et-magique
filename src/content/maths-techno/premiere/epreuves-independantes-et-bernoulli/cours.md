@@ -86,6 +86,17 @@ Une machine produit des pièces défectueuses avec une probabilité de 0,05, ind
 2. **Aucune** : un seul chemin, $0{,}95^4 \approx 0{,}815$.
 3. **Au moins une** : $1 - 0{,}815 = 0{,}185$, soit environ **18,5 %**.
 
+## Deuxième exemple guidé, commenté
+
+Un élève répond au hasard aux 3 questions d'un QCM ; chaque question a 4 réponses dont une seule juste. On note $B$ « bonne réponse », avec $p = 0{,}25$.
+
+1. **Les trois justes** : un seul chemin, $0{,}25^3 \approx 0{,}016$, soit environ 1,6 %.
+2. **Aucune juste** : $0{,}75^3 \approx 0{,}422$.
+3. **Exactement une juste** : trois chemins ($B\bar{B}\bar{B}$, $\bar{B}B\bar{B}$, $\bar{B}\bar{B}B$), chacun de probabilité $0{,}25 \times 0{,}75^2$. Donc $3 \times 0{,}25 \times 0{,}5625 \approx 0{,}422$.
+4. **Au moins une juste** : événement contraire de « aucune », $1 - 0{,}422 = 0{,}578$.
+
+*Commentaire* : pour « exactement une », l'erreur classique est d'oublier qu'il y a **plusieurs chemins**. La bonne réponse peut être la première, la deuxième ou la troisième. On compte les chemins, puis on multiplie par la probabilité d'un chemin. Pour « au moins une », l'événement contraire est presque toujours le plus rapide.
+
 ## Les pièges
 
 - Additionner les probabilités le long d'un chemin au lieu de les multiplier.

@@ -90,6 +90,21 @@ Le prix d'un abonnement augmente de 8 % une année puis baisse de 5 % l'année s
 2. **Global** : $1{,}08 \times 0{,}95 = 1{,}026$, soit **+2,6 %**.
 3. **Prix final** : $250 \times 1{,}026 = 256{,}50$ €.
 
+## Deuxième exemple guidé, commenté
+
+**a) Revenir au point de départ.** Une action perd 20 %. Quelle hausse faut-il pour qu'elle retrouve sa valeur ?
+
+Le coefficient de la baisse est 0,8. Pour revenir à la valeur initiale, il faut un coefficient $c$ tel que $0{,}8 \times c = 1$, soit $c = \dfrac{1}{0{,}8} = 1{,}25$ : une hausse de **25 %**, pas de 20 %.
+
+*Commentaire* : la hausse s'applique à une valeur plus petite que celle de départ. Il faut donc un pourcentage plus grand pour « rattraper » le même montant en euros. Avec 100 € : la baisse fait perdre 20 €, il reste 80 €, et 20 € représentent 25 % de 80 €.
+
+**b) Lire des indices.** Le prix d'un panier a pour indice 100 en 2020, 109 en 2022 et 118,5 en 2024.
+
+- Entre 2020 et 2024 : l'indice passe de 100 à 118,5, soit **+18,5 %**. Avec la base 100, l'évolution se lit directement.
+- Entre 2022 et 2024 : l'indice gagne 9,5 **points**, mais l'évolution vaut $\dfrac{118{,}5}{109} \approx 1{,}087$, soit environ **+8,7 %**.
+
+*Commentaire* : un écart en points n'est un pourcentage que si l'on part de la base 100. Dès qu'on compare deux années qui ne sont pas l'année de base, on calcule le quotient des indices.
+
 ## Les pièges
 
 - Additionner des pourcentages successifs.

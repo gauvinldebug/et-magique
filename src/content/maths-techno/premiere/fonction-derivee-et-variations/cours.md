@@ -102,6 +102,19 @@ Une entreprise fabrique $q$ objets (entre 0 et 50) ; son bénéfice est $B(q) = 
 2. **Signe** : $B'(q) = 0$ pour $q = 30$ ; $B'(q) > 0$ avant, $< 0$ après.
 3. **Conclusion** : $B$ est maximal pour **30 objets** ; $B(30) = -1\,800 + 3\,600 - 1\,000 = 800$ €.
 
+## Deuxième exemple guidé, commenté
+
+Étudie les variations de $f(x) = x^3 - 12x + 1$ sur $[-3 ; 3]$ et donne son maximum et son minimum.
+
+1. **Dérivée** : $f'(x) = 3x^2 - 12$.
+2. **Factorisation** : $3x^2 - 12 = 3(x^2 - 4) = 3(x - 2)(x + 2)$. Les racines sont $-2$ et $2$.
+3. **Signe** : un polynôme du second degré avec $a = 3 > 0$ est positif à l'extérieur de ses racines et négatif entre elles.
+4. **Variations** : $f$ croît sur $[-3 ; -2]$, décroît sur $[-2 ; 2]$, croît sur $[2 ; 3]$.
+5. **Valeurs** : $f(-3) = 10$, $f(-2) = 17$, $f(2) = -15$, $f(3) = -8$.
+6. **Conclusion** : sur $[-3 ; 3]$, le maximum vaut 17 (en $x = -2$) et le minimum vaut $-15$ (en $x = 2$).
+
+*Commentaire* : pour trouver le maximum sur un intervalle, on compare les extremums trouvés **et** les valeurs aux bornes. Ici les bornes ne gagnent pas, mais sur un intervalle plus large, comme $[-3 ; 5]$, la valeur $f(5) = 66$ deviendrait le maximum.
+
 ## Les pièges
 
 - Dériver $x^3$ en $3x$ au lieu de $3x^2$.

@@ -103,6 +103,19 @@ Dans une usine, 60 % des pièces viennent de la machine $A$ et 40 % de la machin
 4. **Inversion** : la pièce est défectueuse ; probabilité qu'elle vienne de $A$ : $P_D(A) = \dfrac{0{,}018}{0{,}038} \approx 0{,}47$.
 5. **Indépendance** : $P_A(D) = 0{,}03 \neq P(D) = 0{,}038$ : $A$ et $D$ ne sont pas indépendants.
 
+## Deuxième exemple guidé, commenté
+
+**a) Un arbre et son inversion.** Dans un magasin, 70 % des clients paient par carte ($C$). Parmi eux, 20 % dépensent plus de 50 € ($G$) ; parmi les autres, 10 %.
+
+1. **Probabilités totales** : $P(G) = 0{,}7 \times 0{,}2 + 0{,}3 \times 0{,}1 = 0{,}14 + 0{,}03 = 0{,}17$.
+2. **Inversion** : un client a dépensé plus de 50 € ; probabilité qu'il ait payé par carte : $P_G(C) = \dfrac{0{,}14}{0{,}17} \approx 0{,}82$.
+
+*Commentaire* : l'arbre donne directement $P_C(G)$, mais la question demande $P_G(C)$. On passe de l'une à l'autre en divisant la probabilité du chemin $C \cap G$ par $P(G)$. Écrire la question en toutes lettres (« sachant qu'il a dépensé plus de 50 € ») évite de confondre les deux.
+
+**b) Tester l'indépendance.** Dans un lycée, 30 % des élèves font partie d'un club sportif ($S$), 40 % sont en STMG ($M$), et 12 % sont à la fois en STMG et au club. On compare $P(S \cap M) = 0{,}12$ et $P(S) \times P(M) = 0{,}3 \times 0{,}4 = 0{,}12$ : ils sont égaux, les événements sont **indépendants**.
+
+*Commentaire* : concrètement, la proportion de sportifs est la même chez les STMG ($\dfrac{0{,}12}{0{,}4} = 30\,\%$) que dans tout le lycée. Savoir qu'un élève est en STMG ne change rien à la probabilité qu'il soit au club.
+
 ## Les pièges
 
 - Confondre $P_A(B)$, $P_B(A)$ et $P(A \cap B)$.
