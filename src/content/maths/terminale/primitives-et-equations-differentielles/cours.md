@@ -5,7 +5,8 @@ description: Les primitives et les équations différentielles y' = ay + b expli
 ordre: 8
 publie: 2026-11-22T20:11:00
 video:
-  youtube: ""
+  youtube: "6aOwH4_n4Fk"
+  sortie: "2026-12-13T17:00:00Z"
 piege: "**Une primitive, pas la primitive.** Si $F$ est une primitive de $f$, alors $F + C$ en est une aussi, pour toute constante $C$. Sans condition initiale, il ne faut jamais oublier le « $+ C$ »."
 pdf:
   cours: /pdf/maths/terminale/primitives-et-equations-differentielles-cours.pdf

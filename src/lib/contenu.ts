@@ -14,8 +14,12 @@ async function charger() {
     (await getCollection('chapitres')).filter((c) => { const [m, n] = c.id.split('/'); return laMatiere(m)?.active !== false && !niveauFerme(m, n); }).map(async (c) => {
       const [matiere, niveau, slug] = c.id.split('/');
       // La vidéo YouTube : écrite dans cours.md, ou trouvée toute seule dans le flux de la chaîne.
-      const v = await videoDuChapitre(matiere, niveau, slug, c.data.court, c.data.video.youtube || undefined);
-      const data = { ...c.data, video: { ...c.data.video, youtube: v.id, date: c.data.video.sortie ?? v.date } };
+      // Une vidéo programmée (sortie dans le futur au moment de la construction) reste masquée jusqu'à sa date :
+      // la page la retrouvera seule une fois publique (/api/video), sans lien vers une vidéo encore privée.
+      const sortie = c.data.video.sortie;
+      const future = !!sortie && new Date(sortie).getTime() > Date.now();
+      const v = await videoDuChapitre(matiere, niveau, slug, c.data.court, future ? undefined : c.data.video.youtube || undefined);
+      const data = { ...c.data, video: { ...c.data.video, youtube: v.id, date: (future ? undefined : sortie) ?? v.date } };
       return { ...c, data, matiere, niveau, slug };
     }),
   );

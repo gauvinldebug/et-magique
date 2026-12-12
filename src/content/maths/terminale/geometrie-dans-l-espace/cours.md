@@ -5,7 +5,8 @@ description: Les vecteurs, droites et plans de l'espace expliqués avec un drone
 ordre: 10
 publie: 2026-11-22T20:20:00
 video:
-  youtube: ""
+  youtube: "9ILLMFpSLsM"
+  sortie: "2026-12-15T17:00:00Z"
 piege: "**Un vecteur normal n'est pas un vecteur directeur.** Le plan d'équation $2x - y + 3z = 5$ a pour vecteur **normal** $\\vec{n}(2\\,;-1\\,;3)$ : ce vecteur est perpendiculaire au plan, il ne le parcourt pas."
 pdf:
   cours: /pdf/maths/terminale/geometrie-dans-l-espace-cours.pdf

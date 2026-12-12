@@ -5,7 +5,8 @@ description: L'intégrale expliquée avec le compteur kilométrique d'une voitur
 ordre: 9
 publie: 2026-11-22T20:12:00
 video:
-  youtube: ""
+  youtube: "i6OViV4Bp1Q"
+  sortie: "2026-12-14T17:00:00Z"
 piege: "**Une intégrale n'est pas toujours une aire.** Quand la fonction est négative, l'intégrale compte l'aire **en négatif**. Pour une aire entre une courbe et l'axe, il faut découper là où la fonction change de signe."
 pdf:
   cours: /pdf/maths/terminale/integration-cours.pdf
