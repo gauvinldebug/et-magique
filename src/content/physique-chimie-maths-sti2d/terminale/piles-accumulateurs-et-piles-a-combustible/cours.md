@@ -76,6 +76,18 @@ Une pile à combustible délivre 50 A pendant 1 h. Quelle masse de dihydrogène 
 2. **Électrons** : $n(e^-) = \dfrac{180\,000}{96\,500} \approx 1{,}87$ mol.
 3. **Dihydrogène** : 2 électrons par H₂, donc $n(\text{H}_2) \approx 0{,}93$ mol, soit $m \approx 1{,}9$ g.
 
+## Deuxième exemple guidé, commenté
+
+La batterie d'un téléphone affiche 4 000 mAh sous 3,8 V. Quelle charge et quelle énergie stocke-t-elle ?
+
+1. **Charge** : $4\,000 \text{ mAh} = 4{,}0 \text{ Ah}$, soit $Q = 4{,}0 \times 3\,600 = 14\,400$ C.
+2. **Énergie** : $E = Q \times U = 14\,400 \times 3{,}8 \approx 54\,700$ J, soit $4{,}0 \times 3{,}8 = 15{,}2$ Wh.
+3. **Recharge** : avec un courant de 2,0 A, il faut au moins $\dfrac{4{,}0}{2{,}0} = 2$ h, un peu plus en réalité car la charge ralentit en fin de cycle.
+
+*Commentaire* : les milliampères-heures mesurent une **charge électrique**, pas une énergie. Deux batteries de même capacité en mAh mais de tensions différentes ne stockent pas la même énergie. Pour comparer un téléphone et un ordinateur, il faut passer en wattheures.
+
+*Pourquoi elle se recharge* : dans un accumulateur, les réactions d'oxydoréduction de la décharge sont **réversibles**. Le chargeur impose un courant en sens inverse et force les réactions à revenir en arrière. Une pile ordinaire n'a pas cette propriété : forcer un courant dans une pile peut la faire chauffer ou fuir.
+
 ## Les pièges
 
 - Croire que la borne + change de signe pendant la charge.

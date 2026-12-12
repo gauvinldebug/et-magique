@@ -75,6 +75,17 @@ Un vérin hydraulique de garage a un petit piston de 2 cm² et un grand piston d
 2. **Rapport des surfaces** : $\dfrac{400}{2} = 200$ ; force nécessaire $\dfrac{11\,800}{200} = 59$ N.
 3. **Pression** : $\dfrac{11\,800}{400 \times 10^{-4}} \approx 2{,}95 \times 10^5$ Pa, soit environ 3 bar relatifs.
 
+## Deuxième exemple guidé, commenté
+
+Un plongeur descend à 20 m de profondeur en mer (on prend $\rho = 1\,000$ kg/m³). La pression atmosphérique vaut 1 013 hPa.
+
+1. **Principe fondamental** : $p = p_{atm} + \rho\,g\,h = 101\,300 + 1\,000 \times 9{,}81 \times 20 \approx 297\,500$ Pa, soit environ 3 bar.
+2. **Sur la vitre du masque** (environ 0,05 m²) : la différence de pression entre l'eau et l'air du masque, s'il n'était pas équilibré, serait $\rho g h \approx 196\,000$ Pa. La force correspondante vaudrait $196\,000 \times 0{,}05 \approx 9\,800$ N, l'équivalent d'une tonne.
+
+*Commentaire* : la pression augmente d'environ 1 bar tous les 10 m d'eau, quelle que soit la forme du récipient ou de l'océan. C'est pourquoi les plongeurs soufflent dans leur masque et se « compensent » les oreilles en descendant : ils équilibrent la pression de l'air intérieur avec celle de l'eau. Sans cela, la différence de pression ferait mal, voire blesserait.
+
+*Ce qui compte, c'est la hauteur* : un tuyau d'arrosage vertical de 20 m rempli d'eau exerce la même pression à sa base que l'océan à 20 m, alors qu'il contient incomparablement moins d'eau.
+
 ## Les pièges
 
 - Oublier de convertir les cm² en m² ($1 \text{ cm}^2 = 10^{-4}$ m²).
