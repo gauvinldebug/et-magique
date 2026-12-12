@@ -6,12 +6,14 @@ import AnnalesListe from '../../../components/AnnalesListe.astro';
 import { cheminsAnnales } from '../../../lib/matieres-paths';
 import { annalesDe } from '../../../lib/annales-autres';
 import { sujetsBac, chapitresAnnales, THEMES, SOURCE_ANNALES } from '../../../lib/annales';
+import { bacsBlancs as listeBB } from '../../../data/videos-bac-blanc';
 export const getStaticPaths = cheminsAnnales;
 const { matiere } = Astro.props;
 const autres = matiere.bac ? undefined : annalesDe(matiere.slug);
 const corrigesMaison = (await getCollection('annales')).filter((a) => a.data.matiere === matiere.slug).sort((a, b) => b.data.annee - a.data.annee);
 const annees = [...new Set(sujetsBac.map((s) => s.annee))];
 const chapitres = chapitresAnnales();
+const bacsBlancs = matiere.slug === 'maths' ? listeBB() : [];
 ---
 {autres ? (
 <Base titre={`Annales de ${matiere.nom.toLowerCase()} : sujets et corrigés`} description={`${autres.intro} Sujets officiels à télécharger gratuitement.`} matiere={matiere.slug} actif="annales">
@@ -34,6 +36,23 @@ const chapitres = chapitresAnnales();
         <button type="button" aria-pressed="true" data-ch="">Tous</button>
         {chapitres.map((c) => <button type="button" aria-pressed="false" data-ch={c.slug}>{c.titre}</button>)}
       </div>
+
+      {bacsBlancs.length > 0 && (
+        <section class="annee" data-annee data-bb-bloc aria-labelledby="t-bb" hidden={bacsBlancs.every((v) => v.prevu)}>
+          <h2 id="t-bb">Bacs blancs corrigés en vidéo</h2>
+          <p>Un sujet type bac, puis sa correction pas à pas. Mets la vidéo en pause après chaque question et cherche d'abord par toi-même.</p>
+          <ul class="sujets">
+            {bacsBlancs.map((v) => (
+              <li data-chapitres={v.chapitres.join(' ')} hidden={v.prevu} data-bb-sortie={v.prevu ? v.sortie : undefined} data-bb-v={v.prevu ? v.youtube : undefined}>
+                <div class="sj-titre"><b>Bac blanc {String(v.numero).padStart(2, '0')} : {v.titre}</b></div>
+                <div class="sj-liens">
+                  <a class="btn ghost" href={v.prevu ? undefined : `https://www.youtube.com/watch?v=${v.youtube}`} data-bb-lien target="_blank" rel="noopener" data-umami-event="annale-bac-blanc-video">Vidéo <span aria-hidden="true">↗</span></a>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {annees.map((a) => (
         <section class="annee" data-annee>
@@ -93,6 +112,8 @@ const chapitres = chapitresAnnales();
 </style>
 
 <script>
+  import { revelerBacsBlancs } from '../../../data/videos-bac-blanc';
+  revelerBacsBlancs();
   const boutons = [...document.querySelectorAll<HTMLButtonElement>('[data-filtres] button')];
   const appliquer = (ch: string) => {
     boutons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.ch === ch)));
@@ -100,7 +121,7 @@ const chapitres = chapitresAnnales();
     document.querySelectorAll<HTMLElement>('[data-annee]').forEach((sec) => {
       let n = 0;
       sec.querySelectorAll<HTMLElement>('li[data-chapitres]').forEach((li) => {
-        const ok = !ch || li.dataset.chapitres!.split(' ').includes(ch);
+        const ok = !li.dataset.bbSortie && (!ch || li.dataset.chapitres!.split(' ').includes(ch));
         li.hidden = !ok;
         if (ok) n++;
         li.querySelectorAll<HTMLElement>('.th').forEach((t) => t.classList.toggle('off', !!ch && !t.dataset.ch!.split(' ').includes(ch)));
