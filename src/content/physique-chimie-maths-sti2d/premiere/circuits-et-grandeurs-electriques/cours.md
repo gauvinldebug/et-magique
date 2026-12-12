@@ -91,6 +91,23 @@ Un circuit : un générateur de tension $u_G = 12$ V alimente une lampe en séri
 2. **Nœud** : $i = i_1 + i_2$, donc $i_2 = 0{,}6 - 0{,}25 = 0{,}35$ A.
 3. **Puissance de la lampe** : $7{,}5 \times 0{,}6 = 4{,}5$ W reçus (convention récepteur, $p > 0$).
 
+## Deuxième exemple guidé, commenté
+
+**a) La tension du secteur.** La prise délivre une tension sinusoïdale de valeur efficace 230 V et de fréquence 50 Hz.
+
+1. **Période** : $T = \dfrac{1}{f} = \dfrac{1}{50} = 0{,}020$ s, soit 20 ms.
+2. **Valeur maximale** : $U_{max} = U_{eff} \times \sqrt{2} = 230 \times \sqrt{2} \approx 325$ V.
+
+*Commentaire* : la tension n'est jamais « bloquée » à 230 V : elle oscille entre $-325$ V et $+325$ V, cinquante fois par seconde. La valeur efficace de 230 V est celle d'une tension continue qui chaufferait un radiateur de la même façon. C'est pourquoi un multimètre en position « AC » affiche 230 V.
+
+**b) La multiprise surchargée.** Sur une multiprise de 16 A, on branche une bouilloire de 2 000 W, un radiateur de 2 000 W et un fer à repasser de 1 500 W.
+
+1. **Puissance totale** : les appareils sont en **parallèle**, leurs puissances s'ajoutent : 5 500 W.
+2. **Intensité** dans le câble de la multiprise : $I = \dfrac{5\,500}{230} \approx 23{,}9$ A.
+3. **Conclusion** : c'est bien plus que les 16 A admis. Le câble chauffe, et c'est un risque d'incendie.
+
+*Commentaire* : c'est la loi des nœuds en action : toutes les intensités des branches se rejoignent dans le fil principal. Chaque appareil, pris seul, est sans danger ; c'est leur somme qui pose problème. Le disjoncteur du tableau électrique est justement calibré pour couper avant que les câbles ne surchauffent.
+
 ## Les pièges
 
 - Brancher un ampèremètre en dérivation : on le met en série.

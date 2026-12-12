@@ -83,6 +83,18 @@ Une cartouche de camping contient 190 g de butane ($PC \approx 46$ MJ/kg). Quell
 3. **Énergie par litre** : $4{,}18 \times 80 = 334{,}4$ kJ.
 4. **Volume** : $3\,500 \div 334{,}4 \approx 10{,}5$ litres.
 
+## Deuxième exemple guidé, commenté
+
+Une maison a besoin de 15 000 kWh de chaleur par an. Elle est chauffée par un poêle à granulés de bois de rendement 90 %. Le pouvoir calorifique des granulés est d'environ 17 MJ/kg. Quelle masse faut-il par an ?
+
+1. **Conversion** : $15\,000 \text{ kWh} = 15\,000 \times 3{,}6 \times 10^6 = 5{,}4 \times 10^{10}$ J.
+2. **Énergie à libérer** : le poêle n'en transmet que 90 %, il faut donc brûler de quoi libérer $\dfrac{5{,}4 \times 10^{10}}{0{,}90} = 6{,}0 \times 10^{10}$ J.
+3. **Masse** : $\dfrac{6{,}0 \times 10^{10}}{1{,}7 \times 10^7} \approx 3\,500$ kg, soit environ 3,5 tonnes.
+
+*Commentaire* : le rendement s'applique **dans le bon sens** : comme une partie de l'énergie se perd (fumées, cendres), il faut brûler plus que ce dont la maison a besoin. Multiplier par 0,90 au lieu de diviser donnerait une masse trop faible, et un hiver froid.
+
+*Et le CO₂ ?* La combustion du bois rejette autant de CO₂ que celle d'un combustible fossile pour la même énergie. On le considère pourtant comme renouvelable, parce que les arbres replantés absorbent ce CO₂ en poussant. Ce bilan n'est favorable que si la forêt est gérée durablement.
+
 ## Les pièges
 
 - Dire qu'une réaction exothermique « augmente l'énergie du système ».
