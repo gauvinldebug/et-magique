@@ -33,11 +33,16 @@ Deux engrenages emboîtés : le premier tourne, il entraîne le second. Si le pr
 
 ## 1. Identifier une composée
 
-- $\sqrt{3x + 1}$ : $u(x) = 3x + 1$, puis $v(X) = \sqrt{X}$.
-- $e^{-x^2}$ : $u(x) = -x^2$, puis $v(X) = e^X$.
-- $\cos(\omega t + \varphi)$ : $u(t) = \omega t + \varphi$, puis $v(X) = \cos X$.
+Une composée se reconnaît à une question simple : **quel calcul fais-tu en premier** quand tu évalues la fonction pour une valeur de $x$ ? Ce premier calcul, c'est la fonction intérieure $u$ ; ce que tu fais ensuite sur le résultat, c'est la fonction extérieure $v$.
 
-Attention : en général $v \circ u \neq u \circ v$.
+- $\sqrt{3x + 1}$ : pour $x = 5$, tu calcules d'abord $3 \times 5 + 1 = 16$, puis $\sqrt{16} = 4$. Donc $u(x) = 3x + 1$ et $v(X) = \sqrt{X}$.
+- $e^{-x^2}$ : d'abord $-x^2$, puis l'exponentielle. $u(x) = -x^2$, $v(X) = e^X$.
+- $\cos(\omega t + \varphi)$ : d'abord $\omega t + \varphi$ (la **phase**), puis le cosinus. $u(t) = \omega t + \varphi$, $v(X) = \cos X$.
+- $(2x + 1)^5$ : d'abord $2x + 1$, puis la puissance 5.
+
+L'ordre compte : avec $u(x) = x + 1$ et $v(X) = X^2$, on a $v \circ u(x) = (x + 1)^2$ mais $u \circ v(x) = x^2 + 1$, deux fonctions différentes. En général $v \circ u \neq u \circ v$.
+
+Attention aussi au **domaine** : $\ln(1 - x)$ n'existe que si $1 - x > 0$, c'est-à-dire $x < 1$. La fonction intérieure doit toujours donner une valeur où la fonction extérieure est définie.
 
 ## 2. La dérivée d'une composée
 
@@ -82,6 +87,32 @@ Dérive $f(t) = 5\sin(100\pi t)$ et trouve une primitive de $g(x) = (3x - 2)^4$.
 1. **Dérivée** : $u = 100\pi t$, $u' = 100\pi$ : $f'(t) = 500\pi \cos(100\pi t)$.
 2. **Primitive** : $g = f(3x - 2)$ avec $f(X) = X^4$, $F(X) = \dfrac{X^5}{5}$ ; donc $G(x) = \dfrac{1}{3} \times \dfrac{(3x - 2)^5}{5} = \dfrac{(3x - 2)^5}{15}$.
 3. **Vérification** : $G'(x) = \dfrac{5 \times 3 (3x - 2)^4}{15} = (3x - 2)^4$.
+
+## Deuxième exemple guidé, commenté
+
+**a) Dérive $f(x) = \sqrt{1 + x^2}$.**
+
+La racine carrée n'est pas dans le tableau des cas usuels : on applique directement la formule générale. Ici $u(x) = 1 + x^2$, donc $u'(x) = 2x$, et $v(X) = \sqrt{X}$, donc $v'(X) = \dfrac{1}{2\sqrt{X}}$.
+
+$$
+f'(x) = u'(x) \times v'\big(u(x)\big) = 2x \times \frac{1}{2\sqrt{1 + x^2}} = \frac{x}{\sqrt{1 + x^2}}
+$$
+
+*Commentaire* : le réflexe est d'écrire d'abord « $u = \dots$, $u' = \dots$ » sur la copie. C'est ce qui évite d'oublier le facteur $2x$, l'erreur la plus fréquente du chapitre.
+
+**b) Trouve une primitive de $g(x) = 3x\,e^{-x^2}$.**
+
+On cherche une forme $u'e^u$. L'exponentielle contient $u(x) = -x^2$, dont la dérivée est $u'(x) = -2x$. Le facteur devant n'est pas $-2x$ mais $3x$ : on compense la constante.
+
+$$
+3x\,e^{-x^2} = -\frac{3}{2} \times (-2x)\,e^{-x^2} = -\frac{3}{2}\,u'\,e^u \qquad \text{donc} \qquad G(x) = -\frac{3}{2}\,e^{-x^2}
+$$
+
+*Vérification* : $G'(x) = -\dfrac{3}{2} \times (-2x)\,e^{-x^2} = 3x\,e^{-x^2}$. On retrouve bien $g$.
+
+*Commentaire* : on peut toujours ajuster une **constante** multiplicative, jamais une **variable**. Une primitive de $e^{-x^2}$ seule (sans le $x$ devant) ne s'obtient pas par cette méthode, et elle n'est d'ailleurs pas au programme.
+
+**c) Application physique.** Une tension vaut $u(t) = 10\cos(100\pi t)$. L'intensité dans un condensateur de capacité $C$ est $i = C\,\dfrac{du}{dt}$. Avec la formule de $\cos u$ : $\dfrac{du}{dt} = -10 \times 100\pi \sin(100\pi t) = -1\,000\pi \sin(100\pi t)$. Le facteur $100\pi$, qui vient de la fonction intérieure, explique pourquoi l'intensité augmente avec la fréquence.
 
 ## Les pièges
 

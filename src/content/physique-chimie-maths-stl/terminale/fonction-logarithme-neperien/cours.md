@@ -54,6 +54,18 @@ $$
 
 La dernière permet de « faire descendre » un exposant.
 
+## Pourquoi ces propriétés sont vraies
+
+Elles viennent toutes de celles de l'exponentielle. Prenons $\ln(ab)$. Par définition, c'est le nombre dont l'exponentielle vaut $ab$. Or :
+
+$$
+e^{\ln a + \ln b} = e^{\ln a} \times e^{\ln b} = a \times b
+$$
+
+Le nombre $\ln a + \ln b$ a donc pour exponentielle $ab$ : c'est $\ln(ab)$. Le logarithme **transforme les produits en sommes**, exactement comme l'exponentielle transforme les sommes en produits. On en déduit les autres : $\ln(a^n) = \ln(a \times a \times \dots \times a) = n\ln a$, et $\ln\left(\dfrac{a}{b}\right) + \ln b = \ln a$.
+
+C'est cette propriété qui rend le logarithme si utile en physique : une grandeur qui **double** voit son logarithme **augmenter** d'une quantité fixe ($\ln 2 \approx 0{,}69$), quelle que soit sa valeur de départ. Les échelles en décibels et le pH reposent sur cette idée.
+
 ## 3. Courbe, limites, dérivée
 
 $$
@@ -84,6 +96,24 @@ Résous $3e^{0{,}2x} - 1 = 11$, puis étudie $f(x) = x - \ln x$ sur $]0 ; +\inft
 1. **Équation** : $e^{0{,}2x} = 4$, donc $0{,}2x = \ln 4$ et $x = 5\ln 4 \approx 6{,}93$.
 2. **Dérivée de $f$** : $f'(x) = 1 - \dfrac{1}{x} = \dfrac{x - 1}{x}$.
 3. **Variations** : négative sur $]0 ; 1[$, positive après : minimum $f(1) = 1$.
+
+## Deuxième exemple guidé, commenté
+
+**a) Décharge d'un condensateur.** La tension vaut $u(t) = 12\,e^{-t/\tau}$ avec $\tau = 2$ ms. Au bout de combien de temps descend-elle à 3 V ?
+
+On isole l'exponentielle : $e^{-t/\tau} = \dfrac{3}{12} = 0{,}25$. On applique $\ln$ aux deux membres, ce qui est permis car les deux sont positifs : $-\dfrac{t}{\tau} = \ln 0{,}25 = -\ln 4$. Donc $t = \tau \ln 4 \approx 2 \times 1{,}386 \approx 2{,}77$ ms.
+
+*Commentaire* : la méthode est toujours la même. On isole d'abord l'exponentielle seule d'un côté, **ensuite** seulement on prend le logarithme. Prendre le logarithme de $12\,e^{-t/\tau} - 3$ ne mène nulle part, car $\ln$ ne se distribue pas sur une différence.
+
+**b) Deux haut-parleurs.** Un haut-parleur produit un niveau de 70 dB. On en ajoute un second identique : l'intensité sonore double. Le nouveau niveau vaut :
+
+$$
+L' = 10\log\frac{2I}{I_0} = 10\log 2 + 10\log\frac{I}{I_0} \approx 3 + 70 = 73 \text{ dB}
+$$
+
+*Commentaire* : doubler l'intensité n'ajoute que 3 dB, et non 70. C'est la propriété $\log(ab) = \log a + \log b$ qui le montre en une ligne.
+
+**c) Inéquation.** Pour quelles durées a-t-on $e^{-0{,}5t} < 0{,}01$ ? On applique $\ln$, qui est croissante et conserve donc le sens : $-0{,}5t < \ln 0{,}01$. On divise par $-0{,}5$, négatif, ce qui **change le sens** : $t > -2\ln 0{,}01 = 2\ln 100 \approx 9{,}2$.
 
 ## Les pièges
 

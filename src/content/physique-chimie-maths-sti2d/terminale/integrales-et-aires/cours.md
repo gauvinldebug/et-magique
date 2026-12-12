@@ -90,6 +90,28 @@ La puissance d'un appareil vaut $p(t) = 200 + 30t$ (en W, $t$ en heures) entre 0
 2. **Énergie** : $\displaystyle\int_0^4 p(t)\,dt = 800 + 240 = 1\,040$ Wh.
 3. **Puissance moyenne** : $\dfrac{1\,040}{4} = 260$ W.
 
+## Deuxième exemple guidé, commenté
+
+**a) Une arche de sinusoïde.** Calcule $\displaystyle\int_0^{\pi} \sin x\,dx$ et la valeur moyenne de $\sin$ sur $[0 ; \pi]$.
+
+Une primitive de $\sin$ est $-\cos$. Donc :
+
+$$
+\int_0^{\pi} \sin x\,dx = \big[-\cos x\big]_0^{\pi} = -\cos\pi - (-\cos 0) = 1 + 1 = 2
+$$
+
+La valeur moyenne vaut $\dfrac{2}{\pi} \approx 0{,}64$. *Commentaire* : sur une demi-période, une sinusoïde d'amplitude 1 « vaut en moyenne » 0,64. C'est ce nombre qui apparaît quand on calcule la valeur moyenne d'une tension redressée.
+
+**b) Et sur une période entière ?** $\displaystyle\int_0^{2\pi} \sin x\,dx = \big[-\cos x\big]_0^{2\pi} = -1 + 1 = 0$. L'aire au-dessus de l'axe (entre 0 et $\pi$) et celle en dessous (entre $\pi$ et $2\pi$) sont égales et se compensent. Une tension alternative a une **valeur moyenne nulle**, ce qui ne veut pas dire qu'elle ne transporte pas d'énergie : l'énergie dépend de $u^2$, toujours positif.
+
+**c) Distance parcourue.** Un véhicule freine avec une vitesse $v(t) = 20 - 4t$ (m/s) jusqu'à l'arrêt. Il s'arrête quand $v = 0$, soit $t = 5$ s. La distance de freinage est l'aire sous la courbe de la vitesse :
+
+$$
+d = \int_0^5 (20 - 4t)\,dt = \big[20t - 2t^2\big]_0^5 = 100 - 50 = 50 \text{ m}
+$$
+
+*Vérification* : la courbe est une droite, l'aire est celle d'un triangle de base 5 et de hauteur 20, soit $\dfrac{5 \times 20}{2} = 50$. Quand une figure simple existe, elle permet de contrôler le calcul.
+
 ## Les pièges
 
 - Confondre intégrale et aire quand la fonction est négative.

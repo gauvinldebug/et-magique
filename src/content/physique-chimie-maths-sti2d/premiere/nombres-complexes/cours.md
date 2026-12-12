@@ -34,6 +34,14 @@ Un nombre réel est un point sur une droite. Un nombre complexe est un point dan
 
 </div>
 
+## Pourquoi inventer un nombre dont le carré vaut −1 ?
+
+Aucun réel n'a un carré négatif : l'équation $x^2 = -1$ n'a pas de solution dans $\mathbb{R}$. Au XVIe siècle, des mathématiciens italiens ont pourtant remarqué qu'en faisant **comme si** une telle racine existait, leurs calculs aboutissaient à des résultats réels justes. Le nombre $i$ est né de cette astuce, et on s'est aperçu ensuite qu'il avait une interprétation géométrique très simple : multiplier par $i$, c'est **tourner d'un quart de tour**.
+
+Vérifie-le : le point d'affixe 1 est sur l'axe horizontal. $1 \times i = i$ est sur l'axe vertical, un quart de tour plus loin. $i \times i = -1$ est encore un quart de tour plus loin, de l'autre côté. Deux quarts de tour font un demi-tour, ce qui retourne le nombre : c'est le sens de $i^2 = -1$.
+
+En électricité, la lettre $i$ désigne déjà l'intensité : les électriciens notent donc ce nombre $j$. Les calculs sont identiques.
+
 ## 1. Calculs en forme algébrique
 
 On calcule comme avec des expressions littérales, en remplaçant $i^2$ par $-1$.
@@ -84,6 +92,21 @@ $$
 1. **Module** : $r = \sqrt{1 + 3} = 2$.
 2. **Argument** : $\cos\theta = \dfrac{1}{2}$ et $\sin\theta = \dfrac{\sqrt{3}}{2}$, donc $\theta = \dfrac{\pi}{3}$.
 3. **Forme** : $z = 2\left(\cos\dfrac{\pi}{3} + i \sin\dfrac{\pi}{3}\right)$.
+
+## Deuxième exemple guidé, commenté
+
+**a) Un quotient qui se simplifie.** Calcule $z = \dfrac{1 + i}{1 - i}$, puis son module.
+
+On multiplie par le conjugué du dénominateur : $z = \dfrac{(1 + i)(1 + i)}{(1 - i)(1 + i)} = \dfrac{1 + 2i + i^2}{1 + 1} = \dfrac{2i}{2} = i$.
+
+Module : $|z| = 1$. *Vérification avec les propriétés* : $|1 + i| = |1 - i| = \sqrt{2}$, donc $\left|\dfrac{1 + i}{1 - i}\right| = \dfrac{\sqrt{2}}{\sqrt{2}} = 1$. Les deux méthodes concordent.
+
+**b) Impédance d'un circuit.** Une bobine en série avec une résistance a pour impédance complexe $Z = R + jL\omega$, avec $R = 30\ \Omega$ et $L\omega = 40\ \Omega$.
+
+1. **Module** : $|Z| = \sqrt{30^2 + 40^2} = 50\ \Omega$. Sous une tension efficace de 230 V, l'intensité efficace vaut $\dfrac{230}{50} = 4{,}6$ A.
+2. **Argument** : $\cos\theta = \dfrac{30}{50} = 0{,}6$ et $\sin\theta = 0{,}8 > 0$, donc $\theta \approx 53°$. C'est le **déphasage** entre la tension et l'intensité.
+
+*Commentaire* : un seul nombre complexe contient deux informations physiques. Le module donne le rapport des amplitudes, l'argument donne le décalage dans le temps. C'est exactement pour cela que les complexes sont au programme de STI2D.
 
 ## Les pièges
 

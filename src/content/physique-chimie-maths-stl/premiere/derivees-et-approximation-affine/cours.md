@@ -98,6 +98,29 @@ Un mobile a pour position $x(t) = 0{,}2 \sin(10t)$ (en m). Calcule sa vitesse et
 2. **Maximum** : $\cos$ vaut au plus 1, donc $v_{max} = 2$ m/s.
 3. **Instant** : atteinte quand $10t = 0$, soit au passage par la position centrale.
 
+## Deuxième exemple guidé, commenté
+
+**a) Étudier une fonction polynôme.** Étudie $f(x) = x^3 - 3x$ sur $[-2 ; 2]$.
+
+1. **Dérivée** : $f'(x) = 3x^2 - 3 = 3(x^2 - 1) = 3(x - 1)(x + 1)$.
+2. **Signe** : le produit $(x - 1)(x + 1)$ est positif à l'extérieur des racines $-1$ et $1$, négatif entre elles.
+3. **Variations** : $f$ croît sur $[-2 ; -1]$, décroît sur $[-1 ; 1]$, croît sur $[1 ; 2]$.
+4. **Extremums** : $f(-1) = -1 + 3 = 2$ (maximum local) et $f(1) = 1 - 3 = -2$ (minimum local). Aux bornes, $f(-2) = -2$ et $f(2) = 2$.
+
+*Commentaire* : factoriser la dérivée est presque toujours la bonne idée. Un produit de facteurs simples se lit dans un tableau de signes, alors qu'une somme ne se lit pas.
+
+**b) Approximation affine en physique.** Le rayon d'un disque métallique de 100 mm augmente de 0,2 mm en chauffant. De combien augmente sa surface $S = \pi r^2$ ?
+
+La dérivée de $S$ par rapport à $r$ est $\dfrac{dS}{dr} = 2\pi r$. Pour une petite variation :
+
+$$
+\Delta S \approx 2\pi r \times \Delta r = 2\pi \times 100 \times 0{,}2 \approx 126 \text{ mm}^2
+$$
+
+*Commentaire* : on n'a pas besoin de recalculer les deux surfaces et de les soustraire. Le nombre dérivé donne directement la **sensibilité** de $S$ à une variation de $r$. C'est ainsi qu'on estime l'effet d'une incertitude de mesure sur un résultat.
+
+**c) Lire une dérivée sur un graphique.** Le nombre dérivé en $x_0$ est la **pente** de la tangente. Sur une courbe de position $x(t)$, une tangente raide signifie une vitesse élevée ; une tangente horizontale, un arrêt instantané (le mobile fait demi-tour, par exemple).
+
 ## Les pièges
 
 - Écrire $(uv)' = u'v'$.

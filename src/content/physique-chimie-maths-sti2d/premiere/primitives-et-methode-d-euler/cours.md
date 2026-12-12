@@ -99,6 +99,23 @@ Méthode d'Euler pour $y' = \dfrac{1}{1 + t^2}$, $y(0) = 0$, avec un pas $h = 0{
 3. **Pas 2** : $y_2 = 0{,}5 + 0{,}5 \times 0{,}8 = 0{,}9$ ; $t_2 = 1$.
 4. **Comparaison** : la valeur exacte est $\dfrac{\pi}{4} \approx 0{,}785$ ; avec un pas plus fin, on s'en rapproche.
 
+## Deuxième exemple guidé, commenté
+
+Une balle est lancée verticalement vers le haut depuis 1,5 m, à 5 m/s. Son accélération vaut $a(t) = -9{,}8$ m/s² (axe vers le haut). Quelle hauteur maximale atteint-elle ?
+
+1. **Vitesse** : $v$ est une primitive de $a$ : $v(t) = -9{,}8t + C_1$. Avec $v(0) = 5$, on obtient $C_1 = 5$, donc $v(t) = -9{,}8t + 5$.
+2. **Position** : $z$ est une primitive de $v$ : $z(t) = -4{,}9t^2 + 5t + C_2$. Avec $z(0) = 1{,}5$, $C_2 = 1{,}5$.
+3. **Sommet** : la balle monte tant que $v > 0$ et s'arrête de monter quand $v = 0$, soit $t = \dfrac{5}{9{,}8} \approx 0{,}51$ s.
+4. **Hauteur** : $z(0{,}51) \approx -4{,}9 \times 0{,}26 + 5 \times 0{,}51 + 1{,}5 \approx 2{,}78$ m.
+
+*Commentaire* : il y a **deux** constantes, une par primitive, et chacune est fixée par une condition initiale différente (la vitesse de départ, puis la hauteur de départ). Les oublier revient à faire partir toutes les balles du sol et à l'arrêt.
+
+## Pourquoi Euler fonctionne, et quand il se trompe
+
+La méthode d'Euler remplace, sur chaque petit pas, la courbe par sa tangente. Tant que la courbe est presque droite à l'échelle du pas, l'erreur est faible. Mais elle **s'accumule** : chaque point est calculé à partir du précédent, déjà légèrement faux.
+
+Dans l'exemple guidé avec $h = 0{,}5$, on obtient 0,9 au lieu de 0,785 : l'écart est de 0,115. En prenant $h = 0{,}1$ (dix pas au lieu de deux), on trouve environ 0,81, et l'écart tombe vers 0,025. Diviser le pas par 5 a divisé l'erreur par environ 5 : pour Euler, l'erreur est à peu près **proportionnelle au pas**. C'est pourquoi on le programme en Python, qui fait sans peine des milliers de pas.
+
 ## Les pièges
 
 - Oublier la constante d'intégration.

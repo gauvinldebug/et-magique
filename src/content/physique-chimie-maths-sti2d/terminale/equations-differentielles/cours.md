@@ -91,6 +91,27 @@ Résous $y' = -2y + 6$ avec $y(0) = 1$.
 2. **Solution générale** : $y(x) = Ce^{-2x} + 3$.
 3. **Condition initiale** : $C + 3 = 1$, donc $C = -2$. **Solution** : $y(x) = 3 - 2e^{-2x}$, qui tend vers 3.
 
+## Lire une solution : régime transitoire et régime permanent
+
+Pour $a < 0$, la solution $y(x) = C\,e^{ax} - \dfrac{b}{a}$ a deux morceaux qui jouent des rôles différents.
+
+- Le terme $C\,e^{ax}$ tend vers 0 : c'est le **régime transitoire**, qui dépend du point de départ et finit par disparaître.
+- La constante $-\dfrac{b}{a}$ reste : c'est le **régime permanent**, la valeur vers laquelle le système se stabilise, quel que soit son départ.
+
+La **constante de temps** $\tau = \dfrac{1}{|a|}$ donne l'échelle de durée. Au bout de $\tau$, le transitoire est divisé par $e$ (il reste 37 % de l'écart initial) ; au bout de $5\tau$, il reste moins de 1 %. Les physiciens considèrent alors que le régime permanent est atteint.
+
+## Deuxième exemple guidé, commenté
+
+Un café à 80 °C refroidit dans une pièce à 20 °C. Sa température suit $\theta' = -0{,}1(\theta - 20)$, avec $t$ en minutes.
+
+1. **Mise en forme** : $\theta' = -0{,}1\theta + 2$, du type $y' = ay + b$ avec $a = -0{,}1$ et $b = 2$.
+2. **Solution constante** : $-0{,}1\theta + 2 = 0$ donne $\theta = 20$ °C. C'est la température de la pièce, ce qui est rassurant : un café à 20 °C ne bouge plus.
+3. **Solution générale** : $\theta(t) = C\,e^{-0{,}1t} + 20$.
+4. **Condition initiale** : $\theta(0) = 80$ donne $C = 60$, donc $\theta(t) = 20 + 60\,e^{-0{,}1t}$.
+5. **Quand est-il à 50 °C ?** $60\,e^{-0{,}1t} = 30$, soit $e^{-0{,}1t} = 0{,}5$ et $t = 10\ln 2 \approx 6{,}9$ minutes.
+
+*Commentaire* : à chaque étape, on vérifie que le résultat a un sens physique. La solution constante est la température extérieure, la constante $C = 60$ est l'écart de départ, et $\tau = 10$ minutes fixe la durée du refroidissement. Si l'un de ces nombres paraît absurde, c'est qu'une erreur de signe s'est glissée.
+
 ## Les pièges
 
 - Oublier la constante $C$ ou la fixer trop tôt.

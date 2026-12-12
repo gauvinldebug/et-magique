@@ -98,6 +98,26 @@ Dans un repère orthonormé, $A(1 ; 2)$, $B(4 ; 3)$, $C(2 ; 5)$. Le triangle est
 2. **Produit scalaire** : $3 \times 1 + 1 \times 3 = 6 \neq 0$ : pas rectangle en $A$.
 3. **Normes** : $\sqrt{10}$ chacune. $\cos\theta = \dfrac{6}{10} = 0{,}6$, donc $\theta \approx 53{,}1°$.
 
+## Deuxième exemple guidé, commenté
+
+**a) Le travail d'une force.** Tu tires une valise avec une force de 50 N, la poignée faisant un angle de 30° avec le sol, sur 20 m. Le travail de ta force est le produit scalaire de la force et du déplacement :
+
+$$
+W = \vec{F} \cdot \overrightarrow{AB} = 50 \times 20 \times \cos 30° \approx 866 \text{ J}
+$$
+
+*Commentaire* : si tu tirais parallèlement au sol, le travail serait $50 \times 20 = 1\,000$ J. L'angle fait « perdre » une partie de ta force, celle qui soulève la valise au lieu de la faire avancer. Le poids, vertical, fait un angle de 90° avec le déplacement horizontal : son travail est nul.
+
+**b) Al-Kashi.** Dans un triangle, $AC = 5$, $AB = 8$ et l'angle en $A$ vaut 60°. Calcule $BC$.
+
+$$
+BC^2 = 5^2 + 8^2 - 2 \times 5 \times 8 \times \cos 60° = 25 + 64 - 40 = 49 \qquad \text{donc} \qquad BC = 7
+$$
+
+*Commentaire* : Pythagore ne s'applique pas, le triangle n'est pas rectangle. Al-Kashi le remplace dès qu'on connaît deux côtés et l'angle compris entre eux.
+
+**c) Choisir la bonne formule.** Avec des coordonnées, on prend $xx' + yy'$. Avec des longueurs et un angle, on prend $\|\vec{u}\| \times \|\vec{v}\| \times \cos\theta$. Avec une figure pleine d'angles droits (carré, rectangle), la projection est souvent la plus rapide. Les trois donnent le même nombre : savoir passer de l'une à l'autre permet de calculer un angle inconnu.
+
 ## Les pièges
 
 - Croire que le résultat est un vecteur.
