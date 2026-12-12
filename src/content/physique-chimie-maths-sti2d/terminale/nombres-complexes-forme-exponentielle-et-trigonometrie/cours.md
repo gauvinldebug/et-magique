@@ -92,6 +92,22 @@ Pour le point $M$ d'affixe $z$ :
 2. **Argument** : $\cos\theta = \dfrac{\sqrt{3}}{2}$, $\sin\theta = -\dfrac{1}{2}$, donc $\theta = -\dfrac{\pi}{6}$ : $z = 2e^{-i\pi/6}$.
 3. **Puissance** : $z^3 = 8e^{-i\pi/2} = -8i$.
 
+## Deuxième exemple guidé, commenté
+
+**a) Additionner deux signaux.** Écris $s(t) = 3\cos(\omega t) + 4\sin(\omega t)$ sous la forme $A\cos(\omega t + \varphi)$.
+
+1. **Amplitude** : $A = \sqrt{3^2 + 4^2} = 5$.
+2. **Phase** : $\cos\varphi = \dfrac{3}{5} = 0{,}6$ et $\sin\varphi = -\dfrac{4}{5} = -0{,}8$. Le sinus est négatif : $\varphi \approx -0{,}93$ rad, soit environ $-53°$.
+3. **Résultat** : $s(t) = 5\cos(\omega t - 0{,}93)$.
+
+*Commentaire* : l'amplitude obtenue (5) est **plus petite** que la somme des amplitudes (3 + 4 = 7). Deux signaux décalés ne s'additionnent pas comme des nombres : leurs maximums n'arrivent pas au même instant. Les flèches de longueur 3 et 4, perpendiculaires, donnent une flèche de longueur 5, comme dans un triangle rectangle.
+
+**b) Une rotation.** Le point $M$ d'affixe $z = 2 + 2i$ tourne de $\dfrac{\pi}{2}$ autour de $O$. Son image a pour affixe $e^{i\pi/2}z = i(2 + 2i) = 2i + 2i^2 = -2 + 2i$.
+
+*Vérification* : $|-2 + 2i| = \sqrt{8} = |z|$, la distance à $O$ est conservée, comme il se doit pour une rotation.
+
+**c) Une puissance.** Calcule $(1 + i)^8$. Développer serait long ; avec la forme exponentielle, $1 + i = \sqrt{2}\,e^{i\pi/4}$, donc $(1 + i)^8 = (\sqrt{2})^8\,e^{i 8\pi/4} = 16\,e^{2i\pi} = 16$. La forme exponentielle transforme les puissances en simples multiplications d'arguments.
+
 ## Les pièges
 
 - Additionner les modules d'un produit.

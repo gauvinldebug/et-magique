@@ -90,6 +90,23 @@ La tension aux bornes d'un condensateur qui se charge est $u(t) = 12\left(1 - e^
 2. **Limite** : $e^{-2t} \to 0$ quand $t \to +\infty$, donc $u(t) \to 12$ V.
 3. **À $t = 5\tau = 2{,}5$ s** : $u = 12(1 - e^{-5}) \approx 11{,}92$ V, soit 99 % de la valeur finale.
 
+## Deuxième exemple guidé, commenté
+
+**Étudie $f(x) = x\,e^{-x}$ sur $[0 ; +\infty[$.** Cette forme décrit par exemple une impulsion qui monte puis s'éteint.
+
+1. **Dérivée** : c'est un produit, avec $u = x$ ($u' = 1$) et $v = e^{-x}$ ($v' = -e^{-x}$). Donc $f'(x) = e^{-x} - x\,e^{-x} = (1 - x)\,e^{-x}$.
+2. **Signe** : $e^{-x} > 0$, donc $f'(x)$ a le signe de $1 - x$ : positive avant 1, négative après.
+3. **Variations** : $f$ croît sur $[0 ; 1]$, décroît sur $[1 ; +\infty[$. Maximum : $f(1) = e^{-1} \approx 0{,}37$.
+4. **Limite en $+\infty$** : c'est le cas $x^n e^{-x}$ avec $n = 1$. Par croissances comparées, $f(x) \to 0$.
+
+*Commentaire* : la factorisation par l'exponentielle est le geste clé. Elle transforme une étude difficile en l'étude du signe d'un polynôme, puisque l'exponentielle ne change jamais de signe.
+
+## Reconnaître une exponentielle dans des mesures
+
+Une grandeur suit une loi $y = A\,e^{kt}$ si, sur des intervalles de temps **égaux**, elle est multipliée par un **même facteur**. En effet $\dfrac{A\,e^{k(t + \Delta t)}}{A\,e^{kt}} = e^{k\Delta t}$, qui ne dépend pas de $t$.
+
+Exemple : un objet chaud a un écart de 60 °C avec la pièce, puis 30 °C après 10 minutes, puis 15 °C après 20 minutes. L'écart est divisé par 2 toutes les 10 minutes : c'est une décroissance exponentielle, avec $e^{10k} = 0{,}5$. Le logarithme népérien, vu dans le chapitre suivant, donne $k = -\dfrac{\ln 2}{10} \approx -0{,}069$ par minute.
+
 ## Les pièges
 
 - Écrire $e^a + e^b = e^{a+b}$.
