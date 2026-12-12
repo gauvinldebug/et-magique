@@ -10,6 +10,7 @@ import { AFFICHES } from '../data/affiches';
 import { programmeNiveau, chapitresPublies } from '../lib/contenu';
 import { aDesAnnales } from '../lib/annales-autres';
 import { sujetsDuChapitre } from '../lib/annales';
+import { bacsBlancs as listeBB } from '../data/videos-bac-blanc';
 
 const publies = await chapitresPublies();
 const fiches = await Promise.all(EPREUVES.map(async (e) => {
@@ -28,6 +29,7 @@ const fiches = await Promise.all(EPREUVES.map(async (e) => {
   return { e, m, chapitres, aff, annales, id: `${e.matiere}-${e.niveau}` };
 }));
 const parNiveau = (n: EpreuveBlanc['niveau']) => fiches.filter((f) => f.e.niveau === n && f.chapitres.length);
+const bacsBlancs = listeBB();
 const videos = fiches.flatMap((f) => f.chapitres.filter((c) => c.youtube).map((c) => ({ ...c, f })));
 ---
 <Base titre="Spécial bac blanc de janvier : planning et chapitres à réviser" description="Le planning de révision pour le bac blanc de janvier, les chapitres prioritaires de chaque spécialité, de la philo et du français, avec vidéos, QCM et annales. Gratuit, sans compte." actif="bac-blanc">
@@ -42,7 +44,7 @@ const videos = fiches.flatMap((f) => f.chapitres.filter((c) => c.youtube).map((c
         <a href="#planning">Le planning</a>
         <a href="#terminale">Terminale</a>
         <a href="#premiere">Première</a>
-        {videos.length > 0 && <a href="#videos">Les vidéos</a>}
+        {(videos.length > 0 || bacsBlancs.length > 0) && <a href="#videos">Les vidéos</a>}
       </nav>
 
       <section class="bb-bloc" id="planning" aria-labelledby="bb-t-plan">
@@ -107,10 +109,19 @@ const videos = fiches.flatMap((f) => f.chapitres.filter((c) => c.youtube).map((c
         </section>
       ))}
 
-      {videos.length > 0 && (
+      {(videos.length > 0 || bacsBlancs.length > 0) && (
         <section class="bb-bloc" id="videos" aria-labelledby="bb-t-vid">
           <h2 id="bb-t-vid">Les vidéos pour réviser</h2>
           <ul class="bb-videos">
+            {bacsBlancs.map((v) => (
+              <li hidden={v.prevu} data-bb-sortie={v.prevu ? v.sortie : undefined} data-bb-v={v.prevu ? v.youtube : undefined}>
+                <a href={v.prevu ? undefined : `https://www.youtube.com/watch?v=${v.youtube}`} data-bb-lien target="_blank" rel="noopener" data-umami-event="video-bac-blanc">
+                  <span class="bb-vimg"><img src={v.prevu ? undefined : `https://i.ytimg.com/vi/${v.youtube}/mqdefault.jpg`} data-bb-img alt="" loading="lazy" referrerpolicy="no-referrer" /><i aria-hidden="true"></i></span>
+                  <b>Bac blanc {String(v.numero).padStart(2, '0')} : {v.titre}</b>
+                  <small>Maths · Tle · sujet corrigé</small>
+                </a>
+              </li>
+            ))}
             {videos.map((v) => (
               <li>
                 <a href={`https://www.youtube.com/watch?v=${v.youtube}`} target="_blank" rel="noopener" data-umami-event="video-bac-blanc">
@@ -132,6 +143,8 @@ const videos = fiches.flatMap((f) => f.chapitres.filter((c) => c.youtube).map((c
 
 <script>
   import { lire } from '../scripts/profil';
+  import { revelerBacsBlancs } from '../data/videos-bac-blanc';
+  revelerBacsBlancs();
   // Les spécialités du profil passent en tête, avec la mention « Ta spécialité ».
   const p = lire();
   if (p?.specialites?.length) {
