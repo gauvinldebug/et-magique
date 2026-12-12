@@ -79,6 +79,25 @@ La particule va **à la fin** de la phrase, comme au présent : *aufstehen → E
 
 Repère les verbes faibles (*wohnte, wartete*), forts (*ging, sah, lief*) et *war, hatte*.
 
+## Ce qu'il faut remarquer dans l'exemple
+
+- *war, hatte* : les prétérits de *sein* et *haben*, les deux plus fréquents. On les emploie au prétérit même à l'oral.
+- *wohnte, wartete* : verbes faibles, radical + *-te*. *Warten* prend un *e* de liaison (*wartete*) parce que son radical finit par *-t*.
+- *ging, sah, lief* : verbes forts. Le radical change (*gehen → ging, sehen → sah, laufen → lief*) et il n'y a pas de *-te* : ces formes s'apprennent par cœur.
+- *Eines Tages, plötzlich* : ces mots de récit placent le verbe en 2e position, juste après eux (*Plötzlich sah es…*).
+
+Le conte est entièrement au prétérit, le temps de l'écrit et du récit. Si l'enfant racontait la même histoire à une amie à l'oral, elle dirait plutôt *Ich bin in den Wald gegangen* (parfait).
+
+## À toi : mets les verbes au prétérit
+
+1. *Gestern (gehen) ich ins Kino.*
+2. *Wir (spielen) den ganzen Nachmittag Fußball.*
+3. *Er (kommen) sehr spät nach Hause.*
+4. *Sie (haben, elle) keine Zeit.*
+5. *Der Zug (abfahren) um acht Uhr.*
+
+**Corrigé expliqué.** 1. *ging* : verbe fort, et inversion après *Gestern*. 2. *spielten* : verbe faible, *-te* + terminaison *-n* du pluriel. 3. *kam* : verbe fort, à apprendre. 4. *hatte* : *haben* au prétérit. 5. *fuhr… ab* : verbe séparable et fort ; au prétérit, la particule part à la fin comme au présent.
+
 ## Les pièges
 
 - *Er gingte* est faux : verbe fort, **er ging**.

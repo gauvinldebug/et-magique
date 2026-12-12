@@ -69,6 +69,21 @@ Le participe peut être précédé de compléments :
 *Die am Montag von der Bundesregierung vorgestellten Pläne sollen die stark gestiegenen Energiepreise senken. Die besonders betroffenen Familien erhalten eine monatlich ausgezahlte Hilfe.*
 Déplié : « Les projets présentés lundi par le gouvernement fédéral doivent faire baisser les prix de l'énergie, qui ont fortement augmenté. Les familles particulièrement touchées reçoivent une aide versée chaque mois. »
 
+## La méthode appliquée à l'exemple
+
+L'extrait contient quatre groupes participiaux. On les met entre crochets pour les voir :
+
+*Die [am Montag von der Bundesregierung vorgestellten] Pläne sollen die [stark gestiegenen] Energiepreise senken. Die [besonders betroffenen] Familien erhalten eine [monatlich ausgezahlte] Hilfe.*
+
+1. **Die … Pläne** : l'article *die* attend un nom pluriel ; on saute jusqu'à *Pläne*. Le participe *vorgestellten* (de *vorstellen*, présenter) a un sens passif : « les projets **qui ont été présentés** ». Les compléments *am Montag* et *von der Bundesregierung* se lisent ensuite : quand et par qui.
+2. **die … Energiepreise** : *gestiegen* vient de *steigen*, qui se conjugue avec *sein*. Pour ces verbes, le participe II n'a **pas** de sens passif mais un sens **accompli** : « les prix **qui ont augmenté** », pas « qui ont été augmentés ».
+3. **Die … Familien** : *betroffen* (de *betreffen*, toucher) : « les familles **particulièrement touchées** ».
+4. **eine … Hilfe** : *ausgezahlt* (de *auszahlen*, verser) : « une aide **versée chaque mois** ».
+
+*Commentaire* : la presse allemande utilise ces groupes pour condenser l'information. En français, on les déplie presque toujours en relative ou en participe placé **après** le nom. Le piège est de traduire mot à mot dans l'ordre allemand, ce qui donne une phrase illisible.
+
+**À toi.** Traduis *die von vielen Schülern gelesenen Bücher* et *das laut lachende Kind*. **Corrigé** : « les livres lus par beaucoup d'élèves » (participe II, sens passif) ; « l'enfant qui rit aux éclats » (participe I, action en cours, sens actif).
+
 ## Les pièges
 
 - Ne pas oublier la **déclinaison** : *der lachende Mann*, *ein lachender Mann*.
