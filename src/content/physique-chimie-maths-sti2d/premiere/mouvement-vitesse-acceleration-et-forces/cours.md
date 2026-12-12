@@ -89,6 +89,24 @@ Une cabine d'ascenseur de 600 kg monte à vitesse constante. Quelle est la force
 2. **Bilan** : poids $P = 600 \times 9{,}81 \approx 5\,890$ N vers le bas, tension du câble $T$ vers le haut.
 3. **Uniforme** : $\vec{T} + \vec{P} = \vec{0}$, donc $T \approx 5\,890$ N.
 
+## Deuxième exemple guidé, commenté
+
+**a) L'ascenseur qui démarre.** Pendant les 3 premières secondes, la position de la cabine est $x(t) = 0{,}5t^2$.
+
+1. **Vitesse** : $v(t) = x'(t) = t$. À $t = 3$ s, $v = 3$ m/s.
+2. **Accélération** : $a(t) = v'(t) = 1$ m/s², constante et du même signe que $v$ : le mouvement est accéléré.
+3. **Forces** : la vitesse change, donc les forces ne se compensent plus. La cabine accélère vers le haut : la tension du câble est **plus grande** que le poids. Le calcul exact ($T = m(g + a)$) se fait avec la deuxième loi de Newton, en terminale.
+
+*Commentaire* : c'est ce que tu ressens dans un ascenseur qui démarre vers le haut, l'impression d'être plus lourd. Une fois la vitesse constante atteinte, la tension redevient égale au poids et la sensation disparaît.
+
+**b) Un ressort à l'équilibre.** On suspend une masse de 0,50 kg à un ressort de raideur 200 N/m. De combien s'allonge-t-il ?
+
+1. **Bilan** : le poids ($P = 0{,}50 \times 9{,}81 \approx 4{,}9$ N, vers le bas) et la force du ressort (vers le haut).
+2. **Équilibre** : les forces se compensent, donc $k \times \Delta\ell = P$.
+3. **Allongement** : $\Delta\ell = \dfrac{4{,}9}{200} \approx 0{,}025$ m, soit 2,5 cm.
+
+*Commentaire* : c'est le principe du dynamomètre et du pèse-bagage. L'allongement est proportionnel au poids, donc on peut graduer le ressort directement en newtons ou en kilogrammes.
+
 ## Les pièges
 
 - Oublier de préciser le référentiel.

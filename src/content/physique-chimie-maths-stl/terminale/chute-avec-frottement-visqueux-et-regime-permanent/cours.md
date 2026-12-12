@@ -91,6 +91,17 @@ Une bille de masse $m = 4{,}0$ g tombe dans une huile. Le frottement a pour coef
 3. **Vitesse à 0,10 s** ($2\tau$) : $0{,}40 \times (1 - e^{-2}) \approx 0{,}35$ m/s.
 4. **Régime permanent** atteint vers $5\tau = 0{,}25$ s : la mise en régime est très rapide.
 
+## Deuxième exemple guidé, commenté
+
+On modélise la chute d'un parachutiste de 80 kg (équipement compris) par un frottement $f = kv$, en négligeant la poussée d'Archimède de l'air.
+
+1. **Sans parachute** ($k = 16$ kg/s) : vitesse limite $v_\ell = \dfrac{mg}{k} = \dfrac{80 \times 9{,}8}{16} = 49$ m/s, environ 176 km/h. Temps caractéristique $\tau = \dfrac{m}{k} = 5$ s : la vitesse limite est pratiquement atteinte au bout de 25 s.
+2. **Parachute ouvert** ($k = 160$ kg/s) : $v_\ell = 4{,}9$ m/s, environ 18 km/h, et $\tau = 0{,}5$ s.
+
+*Commentaire* : multiplier le coefficient de frottement par 10 divise la vitesse limite par 10 **et** raccourcit la mise en régime. Avec le parachute, la nouvelle vitesse limite est atteinte en quelques secondes, ce qui permet un atterrissage comparable à un saut de 1 m de haut.
+
+*Limite du modèle* : dans l'air et à grande vitesse, le frottement est plutôt proportionnel à $v^2$. Le modèle linéaire donne les bons ordres de grandeur, mais pas la forme exacte de la courbe. Dans un liquide visqueux avec une petite bille, comme dans l'exemple précédent, il est en revanche très fidèle.
+
 ## Les pièges
 
 - Oublier la poussée d'Archimède dans le bilan.

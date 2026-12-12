@@ -78,6 +78,21 @@ Une rallonge de résistance totale 0,4 Ω alimente un radiateur de 2 300 W sous 
 2. **Pertes dans la rallonge** : $P_J = 0{,}4 \times 10^2 = 40$ W.
 3. **Énergie perdue** en 5 h : $40 \times 5 = 200$ Wh, soit $0{,}2$ kWh, qui chauffent le câble : il ne faut jamais enrouler une rallonge très chargée.
 
+## Deuxième exemple guidé, commenté
+
+**a) Ne pas griller un résistor.** Un résistor de 100 Ω supporte au plus 0,25 W. Quelle intensité et quelle tension maximales peut-on lui appliquer ?
+
+De $P = RI^2$ : $I_{max} = \sqrt{\dfrac{0{,}25}{100}} = 0{,}05$ A, soit 50 mA. Puis $U_{max} = R \times I_{max} = 100 \times 0{,}05 = 5$ V. *Vérification* : $U \times I = 5 \times 0{,}05 = 0{,}25$ W.
+
+*Commentaire* : sous 12 V, ce résistor recevrait $\dfrac{12^2}{100} = 1{,}44$ W, presque six fois trop. Il chaufferait jusqu'à se détériorer. Lire la puissance admissible fait partie du choix d'un composant, au même titre que sa résistance.
+
+**b) Le transport en haute tension, chiffré.** On transporte 1 MW sur une ligne de résistance 5 Ω.
+
+- **Sous 20 000 V** : $I = \dfrac{10^6}{20\,000} = 50$ A ; pertes $5 \times 50^2 = 12\,500$ W, soit 1,25 % de la puissance.
+- **Sous 400 000 V** : $I = 2{,}5$ A ; pertes $5 \times 2{,}5^2 \approx 31$ W.
+
+*Commentaire* : la tension est multipliée par 20, les pertes sont divisées par $20^2 = 400$. Le carré dans $RI^2$ explique tout : c'est l'intensité qui chauffe les câbles, et à puissance égale, une tension élevée permet une intensité faible.
+
 ## Les pièges
 
 - Appliquer $u = Ri$ à une diode ou une lampe.

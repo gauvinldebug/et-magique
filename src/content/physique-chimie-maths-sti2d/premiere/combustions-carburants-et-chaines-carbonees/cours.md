@@ -78,6 +78,22 @@ Une voiture brûle 1,0 kg d'octane $\text{C}_8\text{H}_{18}$ ($M = 114$ g/mol). 
 3. **CO₂** : 8 fois plus, soit $70{,}2$ mol ; masse $70{,}2 \times 44 \approx 3\,090$ g.
 4. **Conclusion** : brûler 1 kg d'essence rejette environ **3,1 kg** de CO₂, car chaque carbone capte deux oxygènes de l'air.
 
+## Deuxième exemple guidé, commenté
+
+On fait brûler 2,0 mol de méthane $\text{CH}_4$ avec seulement 3,0 mol de dioxygène. L'équation de combustion complète est :
+
+$$
+\text{CH}_4 + 2\,\text{O}_2 \longrightarrow \text{CO}_2 + 2\,\text{H}_2\text{O}
+$$
+
+1. **Besoin en dioxygène** : pour brûler 2,0 mol de méthane, il faudrait $2 \times 2{,}0 = 4{,}0$ mol de $\text{O}_2$. On n'en a que 3,0 : le dioxygène est le **réactif limitant**.
+2. **Méthane consommé** : 3,0 mol de $\text{O}_2$ brûlent $\dfrac{3{,}0}{2} = 1{,}5$ mol de méthane. Il en reste $2{,}0 - 1{,}5 = 0{,}5$ mol.
+3. **Produits** : 1,5 mol de $\text{CO}_2$ et 3,0 mol d'eau.
+
+*Commentaire* : on compare toujours les quantités **divisées par leurs coefficients** : $\dfrac{2{,}0}{1} = 2{,}0$ pour le méthane, $\dfrac{3{,}0}{2} = 1{,}5$ pour le dioxygène. Le plus petit quotient désigne le limitant. Comparer directement 2,0 et 3,0 ferait croire, à tort, que le méthane manque.
+
+*Dans la réalité*, un manque de dioxygène ne donne pas seulement un reste de méthane : la combustion devient **incomplète** et produit du monoxyde de carbone (CO), un gaz toxique et inodore. C'est pourquoi les chaudières et chauffe-eau doivent être ventilés et entretenus.
+
 ## Les pièges
 
 - Ajuster l'oxygène en premier.

@@ -76,6 +76,17 @@ Une cycliste et son vélo (70 kg au total) passent de 0 à 8,0 m/s en 10 s sur u
 3. **Puissance à vitesse constante** : $P = 15 \times 8{,}0 = 120$ W.
 4. **Comparaison** : un cycliste amateur fournit 100 à 200 W en continu : les ordres de grandeur sont cohérents.
 
+## Deuxième exemple guidé, commenté
+
+**a) La distance de freinage.** Une voiture de 1 200 kg roule à 90 km/h. Ses freins exercent une force constante de 6 000 N. Sur quelle distance s'arrête-t-elle ? Et à 50 km/h ?
+
+1. **À 90 km/h** ($v = 25$ m/s) : $E_c = \dfrac{1}{2} \times 1\,200 \times 25^2 = 375\,000$ J. À l'arrêt, $E_c = 0$. Le théorème donne $0 - 375\,000 = -6\,000 \times d$, donc $d = 62{,}5$ m.
+2. **À 50 km/h** ($v \approx 13{,}9$ m/s) : $E_c \approx 115\,700$ J, donc $d \approx 19{,}3$ m.
+
+*Commentaire* : la vitesse est multipliée par 1,8, mais la distance de freinage par plus de 3. C'est le carré de $\dfrac{1}{2}mv^2$ : l'énergie à dissiper, et donc la distance, augmente comme le carré de la vitesse. C'est la raison physique des limitations de vitesse près des écoles.
+
+**b) La puissance d'une accélération.** La même voiture passe de 0 à 100 km/h en 10 s. Son énergie cinétique finale vaut environ $463\,000$ J, donc la puissance moyenne minimale est $\dfrac{463\,000}{10} \approx 46$ kW. *Commentaire* : en pratique, le moteur doit fournir davantage, car une partie de l'énergie part en frottements et en chaleur dans le moteur lui-même.
+
 ## Les pièges
 
 - Oublier le carré dans $E_c$.

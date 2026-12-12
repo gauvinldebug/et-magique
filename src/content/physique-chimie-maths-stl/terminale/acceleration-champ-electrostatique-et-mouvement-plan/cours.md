@@ -82,6 +82,17 @@ Un ballon est lancé depuis le sol avec $v_0 = 10$ m/s sous un angle de 45° ($g
 3. **Retour au sol** : $y = 0$ pour $t = 2 \times 0{,}72 = 1{,}44$ s.
 4. **Portée** : $x = 7{,}07 \times 1{,}44 \approx 10{,}2$ m.
 
+## Deuxième exemple guidé, commenté
+
+Un électron, initialement presque immobile, est accéléré entre deux plaques parallèles distantes de 2,0 cm, soumises à une tension de 1 000 V. ($e = 1{,}6 \times 10^{-19}$ C, $m = 9{,}11 \times 10^{-31}$ kg.)
+
+1. **Champ** : $E = \dfrac{U}{d} = \dfrac{1\,000}{0{,}020} = 5{,}0 \times 10^4$ V/m.
+2. **Force** : $F = eE = 1{,}6 \times 10^{-19} \times 5{,}0 \times 10^4 = 8{,}0 \times 10^{-15}$ N.
+3. **Accélération** : $a = \dfrac{F}{m} \approx 8{,}8 \times 10^{15}$ m/s². Elle est constante : le mouvement est rectiligne uniformément accéléré.
+4. **Vitesse à la sortie** : avec $v^2 = 2ad$, $v = \sqrt{2 \times 8{,}8 \times 10^{15} \times 0{,}020} \approx 1{,}9 \times 10^7$ m/s.
+
+*Commentaire* : l'accélération est environ $10^{15}$ fois plus grande que $g$. Le poids de l'électron est donc totalement négligeable devant la force électrique, et c'est ce qui justifie de ne garder que $\vec F = q\vec E$ dans le bilan. La vitesse obtenue vaut environ 6 % de celle de la lumière : on reste dans le domaine où la mécanique de Newton s'applique encore bien.
+
 ## Les pièges
 
 - Faire agir le poids sur la composante horizontale.
