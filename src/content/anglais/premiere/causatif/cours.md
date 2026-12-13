@@ -72,7 +72,17 @@ L'ordre est toujours : **have / get + objet + participe passé**. *I had cut my 
 
 ## Exemple guidé
 
-*When I was a child, my parents never let me stay up late, and they made me eat vegetables every day. Now I'm eighteen, they let me do what I want. Last week I had my hair dyed blue. My dad wasn't happy, but I finally got him to admit it looked cool.*
+Lis ce court texte, puis repère chaque causatif, dis qui tient la télécommande et traduis.
+
+> *When I was a child, my parents never **let me stay** up late, and they **made me eat** vegetables every day. Now I'm eighteen, they **let me do** what I want. Last week I **had my hair dyed** blue. My dad wasn't happy, but I finally **got him to admit** it looked cool.*
+
+1. ***let me stay*** : les parents autorisent (ou ici, n'autorisent pas). *let* + personne + base verbale, sans *to*. Traduction : « mes parents ne me laissaient jamais veiller tard ».
+2. ***made me eat*** : les parents obligent. *make* + personne + base. Traduction : « ils me faisaient manger des légumes ». Remarque que *made* est au prétérit, mais *eat* reste à la base verbale : seul le verbe causatif se conjugue.
+3. ***let me do*** : de nouveau une permission, au présent cette fois : « ils me laissent faire ce que je veux ».
+4. ***had my hair dyed*** : construction *have* + objet + participe passé. La personne qui parle n'a pas teint ses cheveux elle-même, c'est un coiffeur qui l'a fait. Traduction : « je me suis fait teindre les cheveux en bleu ». Avec *I dyed my hair*, elle l'aurait fait seule.
+5. ***got him to admit*** : il a fallu convaincre. *get* + personne + **to** + base. Traduction : « j'ai fini par lui faire admettre que c'était cool ».
+
+Ce qu'il faut retenir de cet exemple : en français, tout passe par « faire » ou « laisser ». En anglais, il faut choisir le verbe selon la nuance (obliger, permettre, faire faire un service, convaincre), puis appliquer la bonne construction, avec ou sans *to*.
 
 ## Les pièges
 

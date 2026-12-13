@@ -63,7 +63,6 @@ print(c.solde)   # 70
 
 L'**interface** d'une classe, c'est ce qu'on a le droit d'utiliser : ici `deposer` et `retirer`. L'**implémentation**, c'est la façon dont c'est codé à l'intérieur. En passant par les méthodes plutôt qu'en modifiant `c.solde` directement, on garde les règles (pas de retrait supérieur au solde) : c'est l'**encapsulation**.
 
-
 ## Une méthode spéciale : l'affichage
 
 Python appelle automatiquement certaines méthodes au nom entouré de doubles tirets bas. `__str__` définit ce qu'affiche `print` :
@@ -132,6 +131,42 @@ hero.est_vivant()  # True
 1. `__init__` crée les attributs de **chaque** objet : Ana a sa propre vie, distincte de celle des autres.
 2. `subir` modifie l'objet sur lequel on l'appelle, grâce à `self`. Le `max` empêche la vie de passer sous zéro.
 3. Le reste du jeu appelle `subir` et `est_vivant` sans toucher directement à `vie` : c'est l'interface.
+
+## Deuxième exemple guidé, commenté : une horloge
+
+On veut une classe `Horloge` qui garde une heure et des minutes, sait avancer d'un certain nombre de minutes, s'affiche joliment et se compare à une autre horloge.
+
+```python
+class Horloge:
+    def __init__(self, h, m):
+        self.h = h
+        self.m = m
+
+    def __str__(self):
+        return f"{self.h:02d}:{self.m:02d}"
+
+    def avancer(self, minutes):
+        total = self.h * 60 + self.m + minutes
+        self.h = (total // 60) % 24
+        self.m = total % 60
+
+    def avant(self, autre):
+        return (self.h, self.m) < (autre.h, autre.m)
+
+depart = Horloge(22, 50)
+arrivee = Horloge(22, 50)
+arrivee.avancer(95)
+print(arrivee)              # 00:25
+arrivee.avant(depart)       # True
+```
+
+1. **Le constructeur** range les deux nombres dans l'objet. `depart` et `arrivee` sont deux objets distincts, créés chacun par un appel à `Horloge(...)`, même s'ils ont la même heure au départ.
+   *Commentaire : si on avait écrit `arrivee = depart`, avancer `arrivee` aurait aussi avancé `depart`, car ce serait le même objet.*
+2. **`avancer`** convertit tout en minutes, ajoute, puis revient en heures et minutes avec `//` et `%`. Le `% 24` fait repasser l'heure à 0 après minuit : 22 h 50 plus 95 minutes donne 00 h 25.
+   *Commentaire : convertir dans une seule unité, calculer, puis reconvertir est une méthode qui évite tous les cas particuliers (59 minutes, 23 heures…).*
+3. **`__str__`** renvoie une chaîne ; c'est `print` qui l'affiche. Le format `02d` ajoute un zéro devant les nombres à un chiffre : `00:25` et pas `0:25`.
+4. **`avant`** prend un autre objet en paramètre et compare les couples `(h, m)` : Python compare d'abord les heures, puis les minutes en cas d'égalité.
+   *Commentaire : le résultat `True` est logique pour l'objet, mais trompeur pour un humain, puisque 00 h 25 arrive après 22 h 50 le soir même. Une classe ne modélise que ce qu'on y a mis : pour gérer les jours, il faudrait un attribut de plus. C'est le genre de remarque qu'on attend dans une question « critique ce modèle ».*
 
 ## Retour au problème
 
