@@ -89,6 +89,27 @@ const pleinTitre = titre.toLowerCase().includes(SITE.nom.toLowerCase()) ? titre 
     {!indexer && <meta name="robots" content="noindex" />}
     {umamiId && <script defer src={umamiSrc} data-website-id={umamiId} data-domains={`astrolabcours.fr,www.astrolabcours.fr,et-magique.etmagique.workers.dev,${site.host}`}></script>}
     <slot name="head" />
+    <script is:inline>
+      // Arrivée par un QR code imprimé (flyers et affiches : ?utm_source=flyer|affiche&utm_medium=papier).
+      // Le tableau Umami partagé ne montre pas les UTM : on envoie un événement « arrivee-papier-<source> »,
+      // une seule fois par visite, dès que le script Umami est chargé.
+      (function () {
+        try {
+          var q = new URLSearchParams(location.search);
+          if (q.get('utm_medium') !== 'papier') return;
+          var src = (q.get('utm_source') || 'inconnu').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 20) || 'inconnu';
+          if (sessionStorage.getItem('arrivee-papier')) return;
+          var essais = 0;
+          var t = setInterval(function () {
+            if (window.umami && window.umami.track) {
+              clearInterval(t);
+              window.umami.track('arrivee-papier-' + src, { source: src });
+              try { sessionStorage.setItem('arrivee-papier', src); } catch (e) {}
+            } else if (++essais > 40) clearInterval(t);
+          }, 250);
+        } catch (e) { /* rien */ }
+      })();
+    </script>
   </head>
   <body>
     <a class="evitement" href="#contenu">Aller au contenu</a>
