@@ -70,7 +70,6 @@ Tout calcul est construit avec des **portes logiques**, réalisées par des tran
 
 <mark>En combinant des portes, on fabrique un additionneur, puis toute l'UAL.</mark> Un demi-additionneur de deux bits donne la somme `a XOR b` et la retenue `a ET b`.
 
-
 ## Exemple guidé
 
 La mémoire contient la valeur 7 à l'adresse 10. Que contient l'adresse 11 après ce programme ?
@@ -94,6 +93,24 @@ On suit l'exécution instruction par instruction, en notant les registres :
 | `STORE R1, 11` | 19 | 7 | 19 |
 
 <mark>L'adresse 11 contient 19</mark>, c'est-à-dire $7 + 5 + 7$. Le processeur n'a fait que des opérations minuscules, mais dans l'ordre, une par cycle.
+
+## Deuxième exemple guidé, commenté : additionner avec des portes
+
+Comment un processeur fait-il une addition, alors qu'il ne connaît que des portes logiques ? On commence par additionner deux bits $A$ et $B$ : c'est le **demi-additionneur**.
+
+| $A$ | $B$ | Somme $S$ | Retenue $R$ |
+|---|---|---|---|
+| 0 | 0 | 0 | 0 |
+| 0 | 1 | 1 | 0 |
+| 1 | 0 | 1 | 0 |
+| 1 | 1 | 0 | 1 |
+
+1. **La dernière ligne** : en binaire, $1 + 1 = 10$. On écrit 0 et on retient 1.
+   *Commentaire : c'est exactement comme $5 + 5 = 10$ en décimal, où l'on pose 0 et retient 1.*
+2. **La colonne $S$** vaut 1 quand un seul des deux bits vaut 1 : c'est la table du **OU exclusif**, $S = A \oplus B$ (`XOR`).
+3. **La colonne $R$** vaut 1 seulement quand les deux bits valent 1 : c'est la table du **ET**, $R = A \cdot B$ (`AND`).
+4. **Le circuit** : une porte XOR et une porte ET, branchées sur les mêmes entrées, suffisent à additionner deux bits.
+   *Commentaire : pour additionner des octets, on enchaîne huit additionneurs, chacun recevant la retenue du précédent. Toute l'unité de calcul du processeur est construite ainsi, à partir de portes très simples répétées des millions de fois.*
 
 ## Document : l'ENIAC, un ordinateur sans programme enregistré
 

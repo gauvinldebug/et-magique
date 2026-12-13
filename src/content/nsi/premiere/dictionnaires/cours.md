@@ -71,7 +71,6 @@ compter("banane")   # {'b': 1, 'a': 2, 'n': 2, 'e': 1}
 
 <mark>Accéder à une valeur par sa clé est très rapide, même dans un dictionnaire d'un million d'entrées</mark>, alors qu'il faudrait parcourir un tableau.
 
-
 ## Construire un dictionnaire en une ligne
 
 Comme pour les listes, on peut construire un dictionnaire **par compréhension** :
@@ -120,6 +119,35 @@ moyennes(notes)
 1. On parcourt les **couples** avec `.items()` : on a la clé et la valeur à chaque tour.
 2. On crée une nouvelle entrée dans `res` pour chaque nom.
 3. Pour trouver le meilleur élève, on parcourt `res` en gardant la clé de plus grande valeur.
+
+## Deuxième exemple guidé, commenté : le mot le plus fréquent
+
+On veut trouver le mot qui revient le plus souvent dans une phrase. C'est le travail de base d'un moteur de recherche ou d'un correcteur qui repère les répétitions.
+
+```python
+def plus_frequent(mots):
+    compte = {}
+    for m in mots:
+        if m in compte:
+            compte[m] = compte[m] + 1
+        else:
+            compte[m] = 1
+    meilleur = None
+    for m, n in compte.items():
+        if meilleur is None or n > compte[meilleur]:
+            meilleur = m
+    return meilleur
+
+phrase = "le chat et le chien et le loup"
+plus_frequent(phrase.split())   # 'le'
+```
+
+1. **Compter** : on parcourt la liste des mots. Si le mot est déjà une clé, on ajoute 1 à sa valeur ; sinon, on crée la clé avec la valeur 1. À la fin, `compte` vaut `{'le': 3, 'chat': 1, 'et': 2, 'chien': 1, 'loup': 1}`.
+   *Commentaire : écrire `compte[m] = compte[m] + 1` sans le test ferait planter le programme au premier mot, avec une erreur `KeyError`, car la clé n'existe pas encore.*
+2. **Chercher le maximum** : on parcourt les couples avec `.items()` et on garde la clé dont la valeur est la plus grande. `meilleur` vaut `None` au départ, pour que le premier mot soit toujours pris.
+   *Commentaire : c'est le même algorithme que la recherche du maximum dans une liste, sauf qu'on garde la clé et pas seulement la valeur.*
+3. **Le coût** : chaque test `m in compte` et chaque accès `compte[m]` est quasi immédiat, quelle que soit la taille du dictionnaire. Le programme fait donc un seul passage sur les mots, puis un sur les mots différents.
+   *Commentaire : avec une liste de couples `[mot, nombre]`, il faudrait chercher le mot dans toute la liste à chaque fois : beaucoup plus lent sur un livre entier.*
 
 ## Retour au problème
 
