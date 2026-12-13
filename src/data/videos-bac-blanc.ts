@@ -15,7 +15,7 @@ export type VideoBacBlanc = {
 export const VIDEOS_BAC_BLANC: VideoBacBlanc[] = [
   { numero: 1, youtube: 'axCOnMdEj2w', titre: 'La méthode pour gagner des points', sortie: '2026-12-01T17:00:00Z', chapitres: [] },
   { numero: 2, youtube: 'E2qxirLsKnU', titre: 'Suites et récurrence', sortie: '2026-12-20T17:00:00Z', chapitres: ['suites-et-recurrence', 'limites-de-suites'] },
-  { numero: 3, youtube: 'lLA_R49OJRA', titre: 'Fonction exponentielle', sortie: '2026-12-12T17:00:00Z', chapitres: ['derivation-et-convexite', 'limites-de-fonctions'] },
+  { numero: 3, youtube: 'lLA_R49OJRA', titre: 'Fonction exponentielle', sortie: '2026-12-23T17:00:00Z', chapitres: ['derivation-et-convexite', 'limites-de-fonctions'] },
   { numero: 4, youtube: 'hvxnWJEDOOs', titre: "Géométrie dans l'espace", sortie: '2026-12-16T17:00:00Z', chapitres: ['geometrie-dans-l-espace'] },
 ];
 
