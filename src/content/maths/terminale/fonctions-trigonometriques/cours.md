@@ -6,7 +6,7 @@ ordre: 7
 publie: 2026-11-22T20:10:00
 video:
   youtube: "BmTTpJs6D8k"
-  sortie: "2026-12-11T17:00:00Z"
+  sortie: "2026-12-13T17:00:00Z"
 piege: "**La dérivée de cos prend un signe moins.** $(\\cos \\corange{x})' = -\\sin \\corange{x}$, mais $(\\sin \\corange{x})' = \\cos \\corange{x}$, sans signe moins. Et pour $\\cos(a\\corange{x} + b)$, ne pas oublier le facteur $a$."
 pdf:
   cours: /pdf/maths/terminale/fonctions-trigonometriques-cours.pdf
