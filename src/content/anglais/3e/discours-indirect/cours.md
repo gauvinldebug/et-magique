@@ -83,8 +83,28 @@ On utilise **tell / ask + personne + to + base** (ou *not to* pour un ordre nég
 
 ## Exemple guidé
 
+On part de trois phrases au discours direct et on les rapporte une par une.
+
 *"I'm going to Ireland tomorrow," Lisa said. "Have you ever been there? Don't forget to call me!"*
-→ *Lisa said she was going to Ireland the next day. She asked me if I had ever been there, and she told me not to forget to call her.*
+
+1. **L'affirmation** : *"I'm going to Ireland tomorrow."*
+   - Le verbe introducteur est au passé (*said*), donc les temps reculent : *am going* devient *was going*.
+   - Le pronom change de point de vue : *I* (Lisa) devient *she*.
+   - Le mot de temps change aussi : *tomorrow* devient *the next day*, puisque ce « demain » n'est plus celui du moment où l'on parle.
+   - Résultat : *Lisa said (that) she was going to Ireland the next day.*
+2. **La question** : *"Have you ever been there?"*
+   - C'est une question fermée (réponse oui ou non) : on l'introduit par *asked* + ***if***.
+   - L'ordre redevient celui d'une phrase affirmative : sujet puis verbe, sans point d'interrogation.
+   - Le temps recule : *have been* devient *had been*. *You* devient *I*, puisque c'est à moi qu'elle parlait.
+   - Résultat : *She asked me if I had ever been there.*
+3. **L'ordre** : *"Don't forget to call me!"*
+   - Un ordre se rapporte avec *told* + personne + ***to*** + base verbale. À la forme négative : ***not to***.
+   - *Me* (Lisa) devient *her*.
+   - Résultat : *She told me not to forget to call her.*
+
+Texte final : *Lisa said she was going to Ireland the next day. She asked me if I had ever been there, and she told me not to forget to call her.*
+
+Méthode à retenir : pour chaque phrase, pose-toi trois questions dans l'ordre. Quel type de phrase (affirmation, question, ordre) ? Quel verbe introducteur (*said*, *asked*, *told*) ? Qu'est-ce qui recule ou change (temps, pronoms, mots de temps et de lieu) ?
 
 ## Les pièges
 

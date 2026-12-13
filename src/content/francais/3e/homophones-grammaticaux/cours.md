@@ -91,6 +91,19 @@ Complète : « Les élèves (ont/on) rangé (leur/leurs) affaires (et/est) (ce/s
 3. « et puis » marche : **et**.
 4. Devant un verbe, « ils **se** sont assis » (je **me** suis assis) : **se**.
 
+## Deuxième exemple, commenté
+
+Complète : « Il (s'est/c'est) aperçu que (ces/ses) amis l'attendaient (ou/où) ils s'étaient donné rendez-vous, mais (quel/qu'elle) surprise : (leur/leurs) voiture était en panne ! »
+
+1. **s'est** : on peut mettre la phrase à l'imparfait, « il s'était aperçu ». C'est le verbe *s'apercevoir*, conjugué avec le pronom *se*. « C'est » voudrait dire « cela est », ce qui n'a pas de sens ici.
+   *Commentaire : devant un participe passé, « s'est » est presque toujours la bonne réponse, car « c'est » est suivi d'un nom, d'un adjectif ou d'un pronom.*
+2. **ses** : on peut dire « les amis à lui ». Ce sont **ses** amis. « Ces » montrerait des amis qu'on désigne du doigt.
+3. **où** : il s'agit d'un lieu, le lieu du rendez-vous. On ne peut pas remplacer par « ou bien ».
+4. **quelle** : on ne peut pas remplacer par « qu'il » (« qu'il surprise » ne veut rien dire). C'est le déterminant exclamatif, accordé avec *surprise*, féminin singulier : **quelle**.
+   *Commentaire : le test « qu'il » permet de reconnaître « qu'elle » (que + elle). S'il échoue, c'est « quel », « quelle », « quels » ou « quelles », à accorder.*
+5. **leur** : devant le nom *voiture*, au singulier (ils ont une seule voiture). Le déterminant reste au singulier.
+   *Commentaire : « leur » devant un verbe est un pronom et ne prend jamais de s (« je leur parle »). Devant un nom, il s'accorde avec ce nom.*
+
 ## Les pièges
 
 - Fais toujours le test à voix basse : la mémoire visuelle trompe.

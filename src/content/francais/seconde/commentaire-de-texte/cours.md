@@ -70,12 +70,23 @@ Le cœur du commentaire est le paragraphe :
 
 ## Exemple guidé
 
-Rédige un paragraphe sur ce passage :
+On rédige un paragraphe d'analyse complet sur le début de « Chanson d'automne ». D'abord, on prépare les quatre éléments au brouillon :
 
-1. Idée : le poème fait entendre la tristesse avant de la dire.
-2. Citation : « Les sanglots longs / Des violons ».
-3. Procédé : assonance en « on » et métaphore des violons.
-4. Interprétation : le son traînant imite le vent et une plainte humaine, et le paysage devient le miroir de l'âme du poète.
+1. **Idée** : le poème fait entendre la tristesse avant de la dire.
+2. **Citation** : « Les sanglots longs / Des violons / De l'automne ».
+3. **Procédés** : l'assonance en « on », les vers très courts, la métaphore des violons.
+4. **Interprétation** : le son traînant imite le vent et une plainte humaine ; le paysage devient le miroir de l'âme du poète.
+
+Puis on rédige, en reliant les éléments par des phrases :
+
+> Dès les premiers vers, Verlaine fait entendre la mélancolie avant même de la nommer. Dans « Les sanglots longs / Des violons / De l'automne », l'assonance en « on », répétée trois fois, produit un son grave et prolongé qui imite la plainte d'un instrument. Le vent d'automne devient ainsi une musique, grâce à la métaphore des « violons », et cette musique est triste, puisqu'elle « sanglote ». Les vers très courts, de quatre syllabes, ralentissent la lecture et donnent l'impression d'une voix qui s'essouffle. Le paysage n'est donc pas décrit pour lui-même : il exprime d'emblée l'état d'âme du poète, ce que confirme la suite de la strophe, où ces sons « blessent [son] cœur / D'une langueur / Monotone ».
+
+Ce qui fait la qualité de ce paragraphe :
+
+- **Il commence par l'idée**, pas par la citation : le lecteur sait tout de suite ce qu'on démontre.
+- **Chaque citation est courte et intégrée** dans une phrase, entre guillemets, avec le « / » pour marquer le passage au vers suivant.
+- **Chaque procédé est nommé puis interprété** : dire « il y a une assonance » ne rapporte rien ; dire ce qu'elle produit rapporte des points.
+- **La dernière phrase revient à l'idée** et l'approfondit : le paysage reflète l'âme.
 
 ## Les pièges
 
