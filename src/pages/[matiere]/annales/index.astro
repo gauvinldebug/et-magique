@@ -40,7 +40,7 @@ const bacsBlancs = matiere.slug === 'maths' ? listeBB() : [];
       {bacsBlancs.length > 0 && (
         <section class="annee" data-annee data-bb-bloc aria-labelledby="t-bb" hidden={bacsBlancs.every((v) => v.prevu)}>
           <h2 id="t-bb">Bacs blancs corrigés en vidéo</h2>
-          <p>Un sujet type bac, puis sa correction pas à pas. Mets la vidéo en pause après chaque question et cherche d'abord par toi-même.</p>
+          <p>La méthode pour l'épreuve, puis des sujets type bac corrigés pas à pas. Mets la vidéo en pause après chaque question et cherche d'abord par toi-même.</p>
           <ul class="sujets">
             {bacsBlancs.map((v) => (
               <li data-chapitres={v.chapitres.join(' ')} hidden={v.prevu} data-bb-sortie={v.prevu ? v.sortie : undefined} data-bb-v={v.prevu ? v.youtube : undefined}>
