@@ -82,6 +82,31 @@ Question : « Analysez la proposition subordonnée dans : Je me demande si tu vi
 3. Fonction : COD de « me demande ».
 4. Sens : interrogation totale (la réponse serait oui ou non).
 
+## Deuxième exemple, commenté : une complétive et une interrogation
+
+Question : « Analysez la syntaxe de la phrase : Vois-tu, je sais que tu m'attends. » (Victor Hugo, « Demain, dès l'aube… », *Les Contemplations*, 1856)
+
+Ce que tu dis à l'oral, presque mot pour mot :
+
+1. « La phrase contient une proposition principale, *je sais*, et une proposition subordonnée qui va de *que* à *attends*. »
+2. « *Que tu m'attends* est une proposition subordonnée **conjonctive complétive**, introduite par la conjonction de subordination *que*. Elle est **COD** du verbe *sais* : on sait quoi ? que tu m'attends. »
+3. « *Vois-tu* est une **interrogation totale directe**, construite par inversion du sujet. Mais elle n'attend pas de réponse : c'est une incise, une façon de s'adresser à quelqu'un. »
+4. « Effet : le poète parle à sa fille morte comme si elle était vivante et l'attendait. La complétive exprime une certitude, *je sais*, là où on attendrait un doute. »
+
+*Commentaire : le test « on sait quoi ? » permet de trouver la fonction COD. Et le « que » n'a pas d'antécédent : ce n'est donc pas un pronom relatif, mais une conjonction.*
+
+## Troisième exemple, commenté : une relative
+
+Question : « Analysez la proposition subordonnée dans ces vers : Souvent, pour s'amuser, les hommes d'équipage / Prennent des albatros, vastes oiseaux des mers, / Qui suivent, indolents compagnons de voyage, / Le navire glissant sur les gouffres amers. » (Charles Baudelaire, « L'Albatros », *Les Fleurs du mal*, 1861)
+
+1. **Délimiter** : de « Qui » à « amers ».
+2. **Nature** : proposition subordonnée **relative**, introduite par le pronom relatif *qui*.
+3. **Antécédent** : *albatros*. *Qui* reprend ce nom et il est sujet du verbe *suivent*.
+4. **Fonction** : complément de l'antécédent *albatros*.
+5. **Effet** : la relative occupe deux vers entiers et décrit les oiseaux en liberté, qui suivent le navire de leur plein gré. Elle prépare le contraste avec la suite du poème, où ils sont capturés et maladroits sur le pont.
+
+*Commentaire : ne confonds pas le sujet du verbe de la relative (« qui ») et l'antécédent (« albatros »). Et dis toujours un mot de l'effet : la question de grammaire n'est pas un exercice coupé du texte.*
+
 ## Les pièges
 
 - « Que » pronom relatif (il a un antécédent) contre « que » conjonction (il n'en a pas).
