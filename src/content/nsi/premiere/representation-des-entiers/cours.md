@@ -62,7 +62,6 @@ Sur $n$ bits, on code les entiers de $-2^{n-1}$ à $2^{n-1} - 1$. Pour écrire $
 
 Sur 8 bits : $5 = 0000\,0101$, inversé $1111\,1010$, plus 1 : $-5 = 1111\,1011$. Le bit de gauche vaut 1 pour les négatifs. Et $5 + (-5)$ donne bien $0000\,0000$ (la retenue finale est perdue).
 
-
 ## Exemple guidé
 
 Écris 200 en binaire et en hexadécimal, puis $-100$ en complément à deux sur 8 bits.
@@ -75,6 +74,19 @@ Sur 8 bits : $5 = 0000\,0101$, inversé $1111\,1010$, plus 1 : $-5 = 1111\,1011$
 6. **Conclusion** : <mark>$200 = 1100\,1000_2 = \mathrm{C8}_{16}$ et $-100 = 1001\,1100$ sur 8 bits</mark>.
 
 **Dépassement** : sur 8 bits signés, $100 + 100$ donne $1100\,1000$, que la machine lit comme $200 - 256 = -56$. Le résultat sort de l'intervalle $[-128\,;127]$.
+
+## Deuxième exemple guidé, commenté : décoder
+
+Cette fois, on part du codage. Que vaut l'octet $1111\,0110$ lu comme un entier signé (complément à deux) ? Et quelle couleur code `#2A9DFF` en HTML ?
+
+1. **Le signe** : le bit de gauche vaut 1, donc l'entier est **négatif**.
+   *Commentaire : en complément à deux sur 8 bits, les octets qui commencent par 1 codent les entiers de $-128$ à $-1$.*
+2. **Première méthode** : on lit l'octet comme un entier positif, $128 + 64 + 32 + 16 + 4 + 2 = 246$, puis on retire 256 : $246 - 256 = -10$.
+3. **Deuxième méthode, pour vérifier** : on inverse les bits, $0000\,1001$, puis on ajoute 1 : $0000\,1010 = 10$. L'entier est donc $-10$.
+   *Commentaire : l'opération « inverser puis ajouter 1 » marche dans les deux sens. Deux méthodes qui donnent le même résultat, c'est la meilleure vérification.*
+4. **La couleur** : `#2A9DFF` se coupe en trois octets, rouge `2A`, vert `9D`, bleu `FF`. En décimal : $2 \times 16 + 10 = 42$, puis $9 \times 16 + 13 = 157$, puis $15 \times 16 + 15 = 255$.
+5. **Conclusion** : <mark>l'octet vaut $-10$, et la couleur est (42, 157, 255)</mark>, beaucoup de bleu, un peu de vert, peu de rouge : un bleu ciel.
+   *Commentaire : chaque chiffre hexadécimal correspond exactement à 4 bits. C'est pour cela qu'on écrit les couleurs et les adresses mémoire en base 16 : c'est court et la conversion vers le binaire se fait de tête.*
 
 ## Document : Leibniz et l'arithmétique binaire
 
