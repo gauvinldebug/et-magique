@@ -69,7 +69,20 @@ Très souvent, une conversation **commence** au present perfect (on introduit le
 
 *I've always wanted to visit Scotland, and last summer I finally went there. I stayed in Edinburgh for a week. Since then, I've read a lot about Scottish history and I've started learning a few words of Gaelic. Have you ever been?*
 
-Repère la bascule : *I've always wanted* (expérience reliée au présent) → *I went, I stayed* (dates) → *Since then, I've read* (de ce moment jusqu'à maintenant).
+On justifie chaque temps, un par un :
+
+1. ***I've always wanted*** : present perfect. L'envie a commencé dans le passé et dure encore aujourd'hui. *Always* appelle souvent ce temps quand il couvre toute une vie jusqu'à maintenant.
+2. ***last summer I finally went*** : prétérit. *Last summer* est une date passée, terminée : la boîte est fermée. Avec un repère comme *last*, *ago*, *in 2023* ou *yesterday*, le present perfect est impossible.
+3. ***I stayed in Edinburgh for a week*** : prétérit, car on est toujours dans le séjour de l'été dernier. *For a week* ne suffit pas à imposer le present perfect : la semaine est finie.
+4. ***Since then, I've read*** : present perfect. *Since then* crée un pont entre ce moment passé et aujourd'hui.
+5. ***Have you ever been?*** : present perfect. On interroge sur une expérience de vie, sans date.
+
+**À toi, puis la correction commentée.** Mets le verbe au bon temps : *I (lose) my keys. I can't get in!* puis *I (lose) my keys yesterday, but I found them.*
+
+- *I've lost my keys. I can't get in!* : la conséquence est présente : impossible d'entrer maintenant.
+- *I lost my keys yesterday, but I found them.* : *yesterday* ferme la boîte, et l'histoire est terminée puisque je les ai retrouvées.
+
+Même verbe, deux temps : ce n'est pas l'action qui décide, c'est le lien avec le présent.
 
 ## Les pièges
 
