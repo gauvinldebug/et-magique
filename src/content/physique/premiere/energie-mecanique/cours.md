@@ -109,6 +109,19 @@ Un skateur de 50 kg part sans vitesse du haut d'une rampe de 3,0 m. On néglige 
 
 La masse disparaît du calcul de la vitesse : sans frottements, un skateur léger et un lourd arrivent en bas à la même vitesse.
 
+## Deuxième exemple guidé, commenté : la distance de freinage
+
+Une voiture de 1 000 kg roule à 50 km/h. Le conducteur freine : la route exerce sur les pneus une force de frottement constante de 7 000 N, opposée au mouvement. Quelle distance la voiture parcourt-elle avant de s'arrêter ? Et à 100 km/h ?
+
+1. **La vitesse en m/s** : $50\ \mathrm{km/h} = \frac{50}{3{,}6} \approx 13{,}9\ \mathrm{m/s}$.
+   *Commentaire : dans $E_c$, la vitesse est toujours en m/s. Avec des km/h, le résultat serait faux d'un facteur 13.*
+2. **L'énergie cinétique au départ** : $E_c = \frac{1}{2} \times 1\,000 \times 13{,}9^2 \approx 96\,500\ \mathrm{J}$. À l'arrivée, la voiture est arrêtée : $E_c = 0$.
+3. **Le théorème de l'énergie cinétique** : $\Delta E_c = W(\vec{f})$. La force est opposée au déplacement $d$, donc son travail est $-f \times d$. Le poids et la réaction de la route sont perpendiculaires au déplacement et ne travaillent pas. On écrit : $0 - 96\,500 = -7\,000 \times d$.
+   *Commentaire : c'est le bon outil ici, puisqu'on connaît une force et qu'on cherche une distance, sans s'intéresser à la durée.*
+4. **La distance** : $d = \frac{96\,500}{7\,000} \approx 14\ \mathrm{m}$.
+5. **À 100 km/h** : la vitesse double, donc l'énergie cinétique est multipliée par 4, et la distance aussi : environ 55 m.
+   *Commentaire : c'est la raison physique des limitations de vitesse près des écoles. Rouler deux fois plus vite, c'est quatre fois plus de distance pour s'arrêter, sans compter le temps de réaction.*
+
 ## Retour au problème
 
 <mark>L'énergie potentielle se transforme en énergie cinétique, puis l'inverse.</mark> Ce qui se perd à chaque aller-retour part en chaleur à cause des frottements des roues et de l'air : l'énergie mécanique diminue, et il remonte un peu moins haut.

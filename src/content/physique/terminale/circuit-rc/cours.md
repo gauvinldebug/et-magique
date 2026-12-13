@@ -68,6 +68,32 @@ On vérifie : à $t = 0$, $u_C = 0$ (condensateur vide) ; quand $t \to +\infty$,
 
 <mark>Le condensateur est considéré comme chargé au bout de $5\tau$</mark>, où $u_C \approx 0{,}99\,E$.
 
+## D'où vient la solution, et l'énergie stockée
+
+L'équation $RC\,\frac{\mathrm{d}u_C}{\mathrm{d}t} + u_C = E$ est une équation différentielle du type que tu as vu en maths, $y' = ay + b$. En divisant par $RC = \tau$, elle s'écrit :
+
+$$
+\frac{\mathrm{d}u_C}{\mathrm{d}t} = -\frac{1}{\tau}\,u_C + \frac{E}{\tau}
+$$
+
+Ses solutions sont de la forme $u_C(t) = K\,\mathrm{e}^{-t/\tau} + E$, où $K$ est une constante. Pour la trouver, on utilise la **condition initiale** : le condensateur est vide au départ, donc $u_C(0) = 0$, soit $K + E = 0$ et $K = -E$. On retrouve $u_C(t) = E\left(1 - \mathrm{e}^{-t/\tau}\right)$.
+
+Au bac, on te demande souvent seulement de **vérifier** qu'une expression donnée est solution. On dérive : $\frac{\mathrm{d}u_C}{\mathrm{d}t} = \frac{E}{\tau}\,\mathrm{e}^{-t/\tau}$. On remplace dans le membre de gauche : $\tau \times \frac{E}{\tau}\,\mathrm{e}^{-t/\tau} + E - E\,\mathrm{e}^{-t/\tau} = E$. On trouve bien $E$ : l'expression est solution.
+
+Un condensateur chargé sous la tension $u_C$ stocke une **énergie** :
+
+<div class="encadre">
+
+$$
+\mathcal{E} = \frac{1}{2}\,C\,u_C^2
+$$
+
+avec $\mathcal{E}$ en joules, $C$ en farads et $u_C$ en volts.
+
+</div>
+
+Comme la tension est au carré, doubler la tension multiplie l'énergie par 4. C'est pour cela que les appareils qui doivent libérer beaucoup d'énergie, comme un flash ou un défibrillateur, chargent leur condensateur sous une tension élevée.
+
 ## La décharge
 
 Le condensateur chargé sous la tension $E$ se décharge dans la résistance (le générateur est retiré du circuit). La loi des mailles donne $RC\,\frac{\mathrm{d}u_C}{\mathrm{d}t} + u_C = 0$, d'où
@@ -94,6 +120,19 @@ Un condensateur de $C = 100\ \mu\mathrm{F}$, initialement déchargé, se charge 
 4. **L'énergie stockée** : $\mathcal{E} = \frac{1}{2}CE^2 = \frac{1}{2} \times 100 \times 10^{-6} \times 5{,}0^2 = 1{,}25 \times 10^{-3}\ \mathrm{J}$.
 
 Pour charger plus vite, on diminue $R$ ou $C$ : le réservoir est plus petit, ou le tuyau plus large.
+
+## Deuxième exemple guidé, commenté
+
+Un défibrillateur charge un condensateur de $C = 150\ \mu\mathrm{F}$ sous $U = 1\,600\ \mathrm{V}$, puis le décharge dans le thorax du patient, assimilé à une résistance $R = 50\ \Omega$. Ces valeurs donnent un ordre de grandeur réaliste. Calcule l'énergie stockée, la constante de temps de la décharge, l'intensité au début, et la part de l'énergie délivrée au bout de $\tau$.
+
+1. **L'énergie stockée** : $\mathcal{E} = \frac{1}{2}CU^2 = \frac{1}{2} \times 150 \times 10^{-6} \times 1\,600^2 = 192\ \mathrm{J}$.
+   *Commentaire : on convertit les microfarads en farads avant tout calcul. Le carré porte sur la tension seulement.*
+2. **La constante de temps** : $\tau = RC = 50 \times 150 \times 10^{-6} = 7{,}5 \times 10^{-3}\ \mathrm{s}$, soit 7,5 ms. La décharge est pratiquement finie au bout de $5\tau \approx 38\ \mathrm{ms}$.
+   *Commentaire : c'est la faible résistance qui rend la décharge si brève. Avec le même condensateur et $R = 10\ \mathrm{k\Omega}$, il faudrait 1,5 s.*
+3. **L'intensité au début** : la tension du condensateur ne saute pas, elle vaut encore $1\,600\ \mathrm{V}$, donc $i(0) = \frac{U}{R} = \frac{1\,600}{50} = 32\ \mathrm{A}$.
+   *Commentaire : l'intensité, elle, peut sauter brusquement. Avant la décharge, elle était nulle.*
+4. **L'énergie délivrée au bout de $\tau$** : la tension est tombée à $U\,\mathrm{e}^{-1} \approx 0{,}37\,U$. L'énergie restante est proportionnelle au carré de la tension : $0{,}37^2 \approx 0{,}14$, soit 14 % de l'énergie de départ. Le condensateur a donc déjà délivré environ **86 %** de son énergie.
+   *Commentaire : à $\tau$, il reste 37 % de la tension mais seulement 14 % de l'énergie. Ne confonds pas les deux.*
 
 ## Retour au problème
 

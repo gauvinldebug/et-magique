@@ -102,6 +102,18 @@ La lampe au sodium émet une raie à $\lambda = 589\ \mathrm{nm}$. Calcule l'én
 3. **En électronvolts** : $\dfrac{3{,}38 \times 10^{-19}}{1{,}60 \times 10^{-19}} \approx 2{,}11\ \mathrm{eV}$.
 4. **La transition** : dans l'atome de sodium, le niveau fondamental est à $-5{,}14\ \mathrm{eV}$ et le premier niveau excité à $-3{,}03\ \mathrm{eV}$. L'écart vaut exactement $2{,}11\ \mathrm{eV}$.
 
+## Deuxième exemple guidé, commenté : absorbé ou pas ?
+
+Un atome d'hydrogène est au niveau $E_2 = -3{,}40\ \mathrm{eV}$. On lui envoie deux photons, l'un de $2{,}55\ \mathrm{eV}$, l'autre de $2{,}00\ \mathrm{eV}$. Lesquels peut-il absorber ? Données : $E_3 = -1{,}51\ \mathrm{eV}$, $E_4 = -0{,}85\ \mathrm{eV}$.
+
+1. **Les marches possibles depuis $E_2$** : vers $E_3$, $E_3 - E_2 = -1{,}51 - (-3{,}40) = 1{,}89\ \mathrm{eV}$. Vers $E_4$, $E_4 - E_2 = -0{,}85 - (-3{,}40) = 2{,}55\ \mathrm{eV}$.
+   *Commentaire : avec des niveaux négatifs, on soustrait avec soin. Une marche vers le haut donne toujours un écart positif.*
+2. **Le photon de 2,55 eV** correspond exactement à la marche $E_2 \to E_4$ : il est **absorbé**, et l'atome monte au niveau 4.
+3. **Le photon de 2,00 eV** ne correspond à aucune marche : il est plus grand que 1,89 eV et plus petit que 2,55 eV. Il n'est **pas absorbé** et traverse le gaz.
+   *Commentaire : l'atome ne prend pas « une partie » du photon. C'est tout ou rien, comme une marche d'escalier qu'on ne peut pas monter à moitié.*
+4. **La longueur d'onde du photon absorbé** : $\lambda = \dfrac{hc}{E} = \dfrac{6{,}63 \times 10^{-34} \times 3{,}00 \times 10^8}{2{,}55 \times 1{,}60 \times 10^{-19}} \approx 4{,}88 \times 10^{-7}\ \mathrm{m}$, soit environ 488 nm, dans le bleu-vert.
+   *Commentaire : c'est à cette longueur d'onde qu'apparaît une raie noire dans le spectre d'absorption de l'hydrogène. En émission, l'hydrogène qui redescend de $E_4$ à $E_2$ émet une raie colorée exactement au même endroit.*
+
 ## Retour au problème
 
 <mark>L'électron ne peut descendre que d'une marche précise de l'escalier</mark> : le photon émis a toujours la même énergie, donc la même couleur. Chaque élément a son propre escalier, et donc ses propres raies : un spectre est la signature d'un atome.
