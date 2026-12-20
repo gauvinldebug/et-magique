@@ -22,19 +22,15 @@ const raison = 'Tu reçois cet e-mail parce que cette adresse est inscrite aux e
 /** Chapitres déjà en ligne, par niveau (à compléter à chaque nouveau chapitre). */
 export const EN_LIGNE: Record<string, { titre: string; chemin: string }[]> = {
   terminale: [
-    { titre: 'Suites et récurrence', chemin: '/maths/terminale/suites-et-recurrence/' },
-    { titre: 'Limites de suites', chemin: '/maths/terminale/limites-de-suites/' },
-    { titre: 'Limites de fonctions', chemin: '/maths/terminale/limites-de-fonctions/' },
-    { titre: 'Continuité et TVI', chemin: '/maths/terminale/continuite/' },
-    { titre: 'Dérivation et convexité', chemin: '/maths/terminale/derivation-et-convexite/' },
-    { titre: 'Logarithme népérien', chemin: '/maths/terminale/logarithme-neperien/' },
-    { titre: 'Fonctions trigonométriques', chemin: '/maths/terminale/fonctions-trigonometriques/' },
-    { titre: 'Primitives et équations différentielles', chemin: '/maths/terminale/primitives-et-equations-differentielles/' },
-    { titre: 'Intégration', chemin: '/maths/terminale/integration/' },
-    { titre: 'Géométrie dans l’espace', chemin: '/maths/terminale/geometrie-dans-l-espace/' },
-    { titre: 'Dénombrement', chemin: '/maths/terminale/denombrement/' },
-    { titre: 'Loi binomiale', chemin: '/maths/terminale/loi-binomiale/' },
-    { titre: 'Loi des grands nombres', chemin: '/maths/terminale/loi-des-grands-nombres/' },
+    { titre: 'Maths (spécialité), avec les vidéos', chemin: '/maths/terminale/' },
+    { titre: 'Physique-chimie', chemin: '/physique/terminale/' },
+    { titre: 'SVT', chemin: '/svt/terminale/' },
+    { titre: 'NSI', chemin: '/nsi/terminale/' },
+    { titre: 'SES', chemin: '/ses/terminale/' },
+    { titre: 'HGGSP', chemin: '/hggsp/terminale/' },
+    { titre: 'Philosophie', chemin: '/philosophie/terminale/' },
+    { titre: 'Histoire-géo', chemin: '/histoire/terminale/' },
+    { titre: 'Anglais', chemin: '/anglais/terminale/' },
   ],
 };
 
@@ -69,8 +65,9 @@ export function bienvenue(origine: string, i: Inscrit): Email {
     : '';
   const commencer = chapitres.length
     ? titre('Pour commencer dès maintenant') +
-      p(`Les chapitres de ${NOM_NIVEAU[i.niveau]} déjà en ligne, chacun avec le cours, des exercices corrigés, un QCM et une fiche à imprimer (et presque tous avec leur vidéo) :`) +
-      liste(chapitres.map((c) => `<a href="${origine}${c.chemin}" style="color:#2B2BD9;font-weight:700">${c.titre}</a>`))
+      p(`Les cours de ${NOM_NIVEAU[i.niveau]} déjà en ligne, matière par matière. Chaque chapitre a le cours complet, des exercices corrigés, un QCM et une fiche à imprimer :`) +
+      liste(chapitres.map((c) => `<a href="${origine}${c.chemin}" style="color:#2B2BD9;font-weight:700">${c.titre}</a>`)) +
+      p(`Une autre matière ou une série technologique ? ${lien(`${origine}/matieres/`, 'Toutes les matières sont ici')}.`)
     : titre('Pour commencer') +
       p(`Les chapitres de ton niveau arrivent au fur et à mesure, et on te prévient par e-mail. En attendant, tu peux demander en priorité le chapitre qui te pose le plus problème :`) +
       `<p style="margin:0 0 18px">${bouton('Demander un chapitre', `${origine}/demandes/`, false)}</p>`;
@@ -174,65 +171,69 @@ export const NEWSLETTERS: Newsletter[] = [
   {
     id: 'terminale-par-ou-commencer',
     type: 'annonce',
-    nom: 'Terminale : toutes les vidéos de spé maths, par où commencer',
+    nom: 'Terminale : tout ce qui est en ligne, matière par matière',
     niveaux: ['terminale'],
     pret: true,
     rendu: (origine, i) => {
       const ch = (slug: string, onglet = '') => `${origine}/maths/terminale/${slug}/${onglet}`;
       const dispo = TLE_VIDEOS.filter((v) => sortie(v.sortie));
-      const bientot = TLE_VIDEOS.filter((v) => !sortie(v.sortie));
+      const matieres = EN_LIGNE.terminale.map((m) => lien(`${origine}${m.chemin}`, m.titre));
       const corps =
         bonjour(i) +
-        p(`Les vidéos de spé maths de terminale sont presque toutes en ligne : ${surligne(`${dispo.length} chapitres, une dizaine de minutes chacun`)}, dans l'ordre du programme. Voici comment t'en servir sans te noyer.`) +
-        titre('La règle') +
-        p(`Une vidéo, puis le QCM du chapitre. Moins de 7 sur 10 : c'est un chapitre à reprendre (cours, fiche, exercices). Sinon, tu passes au suivant.`) +
-        titre('Les vidéos, dans l’ordre du programme') +
+        p(`Tous les cours de terminale sont sur le site : ${surligne('chaque spécialité, la philo et le tronc commun')}. Pour chaque chapitre, le cours complet, des exercices corrigés, un QCM et une fiche à imprimer. Voici comment t'en servir sans te noyer.`) +
+        titre('Tes matières') +
+        liste(matieres) +
+        p(`Tu es en voie technologique (STMG, STI2D, ST2S…) ou tu as une autre spécialité ? ${lien(`${origine}/matieres/`, 'Toutes les matières sont ici')}.`) +
+        titre('La règle, dans toutes les matières') +
+        p(`Le QCM du chapitre d'abord. Moins de 7 sur 10 : tu reprends le cours, la fiche et les exercices. Sinon, tu passes au chapitre suivant.`) +
+        titre('Tu fais spé maths ? Les vidéos') +
+        p(`En maths, ${dispo.length} chapitres ont déjà leur vidéo d'une dizaine de minutes, dans l'ordre du programme :`) +
         liste(dispo.map((v) => `${lien(yt(v.youtube), v.titre)} (${v.duree}), puis ${lien(ch(v.slug, 'qcm/'), 'le QCM')}`)) +
-        (bientot.length ? p(`Bientôt : ${bientot.map((v) => v.titre.toLowerCase()).join(', ')}. Le cours complet est déjà sur le site.`) : '') +
-        p(`Pas encore de vidéo pour ${lien(ch('continuite'), 'continuité et TVI')}, mais le cours, les exercices corrigés et le QCM sont en ligne.`) +
         titre('Un bac blanc en janvier ?') +
-        p(`La page spéciale te donne le planning semaine par semaine et les chapitres à revoir en premier, dans chaque spécialité et en philo.`) +
+        p(`La page spéciale te donne le planning semaine par semaine et, pour chaque spécialité et la philo, les chapitres à revoir en premier.`) +
         `<p style="margin:0 0 22px">${bouton('Spécial bac blanc', `${origine}/bac-blanc/`)}</p>` +
         titre('Le piège de la révision') +
-        piege(`Regarder une vidéo, ce n'est pas encore réviser. Ce qui fait rester un chapitre, c'est <b>se tromper au QCM puis comprendre pourquoi</b>. Le QCM d'abord, même si tu as l'impression de ne rien savoir.`) +
+        piege(`Relire son cours, ce n'est pas encore réviser. Ce qui fait rester un chapitre, c'est <b>se tromper au QCM puis comprendre pourquoi</b>. Le QCM d'abord, même si tu as l'impression de ne rien savoir.`) +
+        titre('Une question pour toi') +
+        p(`Quelles sont tes deux spécialités ? Réponds simplement à cet e-mail : ça nous aide à choisir les prochaines vidéos.`) +
         p(`Bon courage,<br>Astrolab Cours`);
       return {
-        sujet: 'Toute la spé maths de terminale en vidéo : par où commencer',
-        html: gabarit({ preheader: `${dispo.length} vidéos de 10 minutes, et la règle pour savoir quoi revoir en premier.`, corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
+        sujet: 'Terminale : tout ce qui est en ligne pour toi, matière par matière',
+        html: gabarit({ preheader: 'Les cours de chaque spécialité, la règle pour savoir quoi revoir, et les vidéos de maths.', corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
       };
     },
   },
   {
     id: 'planning-terminale-vacances-noel-2026',
     type: 'planning',
-    nom: 'Planning terminale : vacances de Noël, objectif bac blanc',
+    nom: 'Planning terminale : vacances de Noël, objectif bac blanc (toutes spécialités)',
     niveaux: ['terminale'],
     pret: true,
     rendu: (origine, i) => {
       const ch = (slug: string, onglet = '') => `${origine}/maths/terminale/${slug}/${onglet}`;
       const bb = VIDEOS_BAC_BLANC.filter((v) => v.numero > 1 && sortie(v.sortie)).sort((a, b) => a.numero - b.numero);
       const corrections = bb.length
-        ? ` Pour voir une correction complète pas à pas : ${bb.map((v) => lien(yt(v.youtube), `bac blanc ${String(v.numero).padStart(2, '0')}, ${v.titre.toLowerCase()}`)).join(' ; ')}.`
+        ? ` En spé maths, pour voir une correction complète pas à pas : ${bb.map((v) => lien(yt(v.youtube), `bac blanc ${String(v.numero).padStart(2, '0')}, ${v.titre.toLowerCase()}`)).join(' ; ')}.`
         : '';
       const corps =
         bonjour(i) +
-        p(`Le bac blanc de janvier tombe juste après les vacances. Pas besoin d'y passer tes vacances : ${surligne('six séances d’une heure en deux semaines')} suffisent pour arriver prêt en spé maths. Le reste du temps, repose-toi, ça compte aussi.`) +
+        p(`Le bac blanc de janvier tombe juste après les vacances. Pas besoin d'y passer tes vacances : ${surligne('six séances d’une heure en deux semaines')} suffisent pour arriver prêt dans tes deux spécialités. Le reste du temps, repose-toi, ça compte aussi.`) +
         titre('Semaine 1 (21 au 27 décembre) : faire le point') +
         etape('1', 'Le diagnostic (1 h)',
-          `Fais les QCM des chapitres qui tombent le plus : ${lien(ch('suites-et-recurrence', 'qcm/'), 'suites')}, ${lien(ch('limites-de-fonctions', 'qcm/'), 'limites de fonctions')}, ${lien(ch('derivation-et-convexite', 'qcm/'), 'convexité')}, ${lien(ch('logarithme-neperien', 'qcm/'), 'logarithme')}. Note ton score. Sous 7 sur 10, le chapitre est prioritaire.`) +
+          `Sur ${lien(`${origine}/bac-blanc/#terminale`, 'la page Spécial bac blanc')}, prends la liste des chapitres qui tombent dans chacune de tes spécialités et fais leurs QCM. Note ton score. Sous 7 sur 10, le chapitre est prioritaire. En spé maths, commence par ${lien(ch('suites-et-recurrence', 'qcm/'), 'suites')}, ${lien(ch('limites-de-fonctions', 'qcm/'), 'limites de fonctions')}, ${lien(ch('derivation-et-convexite', 'qcm/'), 'convexité')} et ${lien(ch('logarithme-neperien', 'qcm/'), 'logarithme')}.`) +
         etape('2', 'Reprendre le chapitre le plus raté (1 h)',
-          `Sa vidéo, puis sa fiche, puis les exercices 1 à 3. Refais le QCM à la fin : tu dois gagner au moins deux points.`) +
-        etape('3', 'Le deuxième chapitre le plus raté (1 h)', `Même méthode.`) +
+          `Son cours, puis sa fiche, puis les exercices 1 à 3 (en maths, commence par la vidéo). Refais le QCM à la fin : tu dois gagner au moins deux points.`) +
+        etape('3', 'Le chapitre le plus raté de ton autre spécialité (1 h)', `Même méthode.`) +
         titre('Semaine 2 (28 décembre au 3 janvier) : un vrai sujet') +
         etape('4', 'La méthode (1 h)',
-          `Regarde ${lien(yt('axCOnMdEj2w'), 'Bac blanc 01 : la méthode pour gagner des points')}, puis lis ${lien(`${origine}/10-erreurs/`, 'la fiche des 10 erreurs')} qui coûtent le plus de points.`) +
+          `Pour chacune de tes épreuves, lis sur ${lien(`${origine}/bac-blanc/#terminale`, 'la page Spécial bac blanc')} ce qui tombe et l'erreur à éviter. En spé maths, regarde aussi ${lien(yt('axCOnMdEj2w'), 'Bac blanc 01 : la méthode pour gagner des points')} et ${lien(`${origine}/10-erreurs/`, 'la fiche des 10 erreurs')}.`) +
         etape('5', 'Un exercice de bac en conditions réelles (1 h)',
-          `Choisis dans ${lien(`${origine}/maths/annales/`, 'les annales')} un exercice sur un de tes chapitres prioritaires. Chrono, sans le cours, téléphone dans une autre pièce.`) +
+          `Choisis dans les annales de ta spécialité (${lien(`${origine}/maths/annales/`, 'maths')}, ${lien(`${origine}/physique/annales/`, 'physique-chimie')}, ${lien(`${origine}/svt/annales/`, 'SVT')}…) un exercice sur un de tes chapitres prioritaires. Chrono, sans le cours, téléphone dans une autre pièce.`) +
         etape('6', 'La correction (1 h)',
           `Corrige-toi avec le corrigé et note chaque erreur dans la marge de ton cahier. C'est ta liste pour la semaine du bac blanc.${corrections}`) +
         titre('Le point méthode') +
         piege(`Une démarche bien rédigée rapporte des points, même quand le résultat final est faux. Si tu bloques à la fin d'une question, <b>écris ce que tu sais faire</b> et passe à la suivante.`) +
-        p(`Ton bac blanc est plus tard ? Garde ce plan et décale-le. Tout le planning, matière par matière, est sur ${lien(`${origine}/bac-blanc/`, 'la page Spécial bac blanc')}.`) +
+        p(`Et la philo ? La page Spécial bac blanc te dit quoi revoir, avec la méthode de la dissertation et de l'explication de texte. Ton bac blanc est plus tard ? Garde ce plan et décale-le.`) +
         p(`Bonnes vacances,<br>Astrolab Cours`);
       return {
         sujet: 'Vacances de Noël : ton plan pour le bac blanc, en six séances',
