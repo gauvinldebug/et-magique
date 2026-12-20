@@ -9,6 +9,7 @@
 // n'est jamais envoyé deux fois à la même personne.
 //
 // Règles d'écriture : tutoiement, phrases courtes, pas d'emoji, un seul bouton principal.
+import { VIDEOS_BAC_BLANC } from '../../src/data/videos-bac-blanc';
 import { esc, gabarit, p, titre, liste, etape, piege, bouton, surligne, lienDesinscription } from './emails';
 
 export type Inscrit = { cle: string; email: string; prenom: string; niveau: string; age: string };
@@ -23,8 +24,39 @@ export const EN_LIGNE: Record<string, { titre: string; chemin: string }[]> = {
   terminale: [
     { titre: 'Suites et récurrence', chemin: '/maths/terminale/suites-et-recurrence/' },
     { titre: 'Limites de suites', chemin: '/maths/terminale/limites-de-suites/' },
+    { titre: 'Limites de fonctions', chemin: '/maths/terminale/limites-de-fonctions/' },
+    { titre: 'Continuité et TVI', chemin: '/maths/terminale/continuite/' },
+    { titre: 'Dérivation et convexité', chemin: '/maths/terminale/derivation-et-convexite/' },
+    { titre: 'Logarithme népérien', chemin: '/maths/terminale/logarithme-neperien/' },
+    { titre: 'Fonctions trigonométriques', chemin: '/maths/terminale/fonctions-trigonometriques/' },
+    { titre: 'Primitives et équations différentielles', chemin: '/maths/terminale/primitives-et-equations-differentielles/' },
+    { titre: 'Intégration', chemin: '/maths/terminale/integration/' },
+    { titre: 'Géométrie dans l’espace', chemin: '/maths/terminale/geometrie-dans-l-espace/' },
+    { titre: 'Dénombrement', chemin: '/maths/terminale/denombrement/' },
+    { titre: 'Loi binomiale', chemin: '/maths/terminale/loi-binomiale/' },
+    { titre: 'Loi des grands nombres', chemin: '/maths/terminale/loi-des-grands-nombres/' },
   ],
 };
+
+/** Vidéos de Tle spé maths, dans l'ordre du programme. `sortie` = heure de mise en ligne sur YouTube :
+ *  avant cette heure, la vidéo n'apparaît dans aucun e-mail (les e-mails sont rendus au moment de l'envoi). */
+const TLE_VIDEOS: { slug: string; titre: string; youtube: string; duree: string; sortie: string }[] = [
+  { slug: 'suites-et-recurrence', titre: 'Raisonnement par récurrence', youtube: 'HrNc7dBiWTQ', duree: '7 min', sortie: '2026-11-22T17:00:00Z' },
+  { slug: 'limites-de-suites', titre: 'Limites de suites', youtube: 'bEQsALZIYrY', duree: '10 min', sortie: '2026-11-22T17:00:00Z' },
+  { slug: 'limites-de-fonctions', titre: 'Limites de fonctions', youtube: 'OcgItt1ebY8', duree: '10 min', sortie: '2026-11-28T17:00:00Z' },
+  { slug: 'derivation-et-convexite', titre: 'Convexité et points d’inflexion', youtube: '-8mE5yO2Rt8', duree: '11 min', sortie: '2026-12-09T17:00:00Z' },
+  { slug: 'logarithme-neperien', titre: 'Logarithme népérien', youtube: 'eZyGtUgfCpM', duree: '10 min', sortie: '2026-12-11T17:00:00Z' },
+  { slug: 'fonctions-trigonometriques', titre: 'Fonctions trigonométriques', youtube: 'BmTTpJs6D8k', duree: '10 min', sortie: '2026-12-13T17:00:00Z' },
+  { slug: 'primitives-et-equations-differentielles', titre: 'Primitives et équations différentielles', youtube: '6aOwH4_n4Fk', duree: '10 min', sortie: '2026-12-22T17:00:00Z' },
+  { slug: 'integration', titre: 'Intégration', youtube: 'i6OViV4Bp1Q', duree: '9 min', sortie: '2026-12-14T17:00:00Z' },
+  { slug: 'geometrie-dans-l-espace', titre: 'Géométrie dans l’espace', youtube: '9ILLMFpSLsM', duree: '10 min', sortie: '2026-12-15T17:00:00Z' },
+  { slug: 'denombrement', titre: 'Dénombrement', youtube: 'Arz5j-SnKI4', duree: '9 min', sortie: '2026-12-17T17:00:00Z' },
+  { slug: 'loi-binomiale', titre: 'Loi binomiale', youtube: '9-RqzKRFBOU', duree: '10 min', sortie: '2026-12-18T17:00:00Z' },
+  { slug: 'loi-des-grands-nombres', titre: 'Loi des grands nombres', youtube: 'tB12Z2IOkLg', duree: '9 min', sortie: '2026-12-19T17:00:00Z' },
+];
+const sortie = (iso: string) => Date.now() >= new Date(iso).getTime();
+const yt = (id: string) => `https://www.youtube.com/watch?v=${id}`;
+const lien = (href: string, t: string) => `<a href="${href}" style="color:#2B2BD9;font-weight:700">${t}</a>`;
 
 const NOM_NIVEAU: Record<string, string> = { terminale: 'terminale', premiere: 'première', '3e': '3e' };
 
@@ -37,31 +69,30 @@ export function bienvenue(origine: string, i: Inscrit): Email {
     : '';
   const commencer = chapitres.length
     ? titre('Pour commencer dès maintenant') +
-      p(`Les chapitres de ${NOM_NIVEAU[i.niveau]} déjà en ligne, chacun avec sa vidéo, le cours, des exercices corrigés, un QCM et une fiche à imprimer :`) +
+      p(`Les chapitres de ${NOM_NIVEAU[i.niveau]} déjà en ligne, chacun avec le cours, des exercices corrigés, un QCM et une fiche à imprimer (et presque tous avec leur vidéo) :`) +
       liste(chapitres.map((c) => `<a href="${origine}${c.chemin}" style="color:#2B2BD9;font-weight:700">${c.titre}</a>`))
     : titre('Pour commencer') +
-      p(`Les premiers chapitres de ${NOM_NIVEAU[i.niveau] ?? 'ton niveau'} sont en préparation. Ton planning démarre dès qu'ils sont en ligne, et on te prévient par e-mail. En attendant, tu peux demander en priorité le chapitre qui pose le plus problème :`) +
+      p(`Les chapitres de ton niveau arrivent au fur et à mesure, et on te prévient par e-mail. En attendant, tu peux demander en priorité le chapitre qui te pose le plus problème :`) +
       `<p style="margin:0 0 18px">${bouton('Demander un chapitre', `${origine}/demandes/`, false)}</p>`;
 
   const corps =
     bonjour(i) +
     p(`C'est confirmé : ton inscription aux e-mails d'Astrolab Cours est validée. ${surligne('Bienvenue.')}`) +
     pourParent +
-    titre('Ce qui va se passer') +
+    titre('Ce que tu vas recevoir') +
     liste([
-      `<b>Chaque lundi</b>, un e-mail avec le planning de la semaine : le chapitre à revoir, la vidéo à regarder, les exercices à faire. Environ 1&nbsp;h&nbsp;30 de travail, en trois séances courtes.`,
-      `<b>Le dernier mois avant l'épreuve</b>, deux e-mails par semaine.`,
-      `<b>Quand une vidéo sort</b>, un court e-mail pour te prévenir.`,
+      `<b>Avant chaque grande échéance</b> (bac blanc, bac), un planning de révision : les chapitres à revoir, les vidéos à regarder, les exercices à faire, en séances courtes.`,
+      `<b>Quand une vidéo sort</b>, un court e-mail avec le piège à éviter dans le chapitre.`,
     ]) +
     p(`Tout est gratuit, et ça le restera.`) +
     commencer +
     titre('Une astuce') +
     p(`Ajoute cette adresse à tes contacts. Sinon, le planning risque de finir dans les spams, et c'est le seul endroit où il ne sert à rien.`) +
-    p(`À lundi,<br>Astrolab Cours`);
+    p(`À bientôt,<br>Astrolab Cours`);
 
   return {
-    sujet: "C'est confirmé : ton planning arrive chaque lundi",
-    html: gabarit({ preheader: 'Ce qui va se passer, et par quoi commencer dès aujourd’hui.', corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
+    sujet: "C'est confirmé : bienvenue sur Astrolab Cours",
+    html: gabarit({ preheader: 'Ce que tu vas recevoir, et par quoi commencer dès aujourd’hui.', corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
   };
 }
 
@@ -136,6 +167,107 @@ export const NEWSLETTERS: Newsletter[] = [
       return {
         sujet: 'Ton planning de la semaine : les suites',
         html: gabarit({ preheader: '3 séances de 30 minutes pour consolider les suites.', corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
+      };
+    },
+  },
+  /* ---------- Décembre 2026 : relance des e-mails de terminale (nouveaux inscrits compris) ---------- */
+  {
+    id: 'terminale-par-ou-commencer',
+    type: 'annonce',
+    nom: 'Terminale : toutes les vidéos de spé maths, par où commencer',
+    niveaux: ['terminale'],
+    pret: true,
+    rendu: (origine, i) => {
+      const ch = (slug: string, onglet = '') => `${origine}/maths/terminale/${slug}/${onglet}`;
+      const dispo = TLE_VIDEOS.filter((v) => sortie(v.sortie));
+      const bientot = TLE_VIDEOS.filter((v) => !sortie(v.sortie));
+      const corps =
+        bonjour(i) +
+        p(`Les vidéos de spé maths de terminale sont presque toutes en ligne : ${surligne(`${dispo.length} chapitres, une dizaine de minutes chacun`)}, dans l'ordre du programme. Voici comment t'en servir sans te noyer.`) +
+        titre('La règle') +
+        p(`Une vidéo, puis le QCM du chapitre. Moins de 7 sur 10 : c'est un chapitre à reprendre (cours, fiche, exercices). Sinon, tu passes au suivant.`) +
+        titre('Les vidéos, dans l’ordre du programme') +
+        liste(dispo.map((v) => `${lien(yt(v.youtube), v.titre)} (${v.duree}), puis ${lien(ch(v.slug, 'qcm/'), 'le QCM')}`)) +
+        (bientot.length ? p(`Bientôt : ${bientot.map((v) => v.titre.toLowerCase()).join(', ')}. Le cours complet est déjà sur le site.`) : '') +
+        p(`Pas encore de vidéo pour ${lien(ch('continuite'), 'continuité et TVI')}, mais le cours, les exercices corrigés et le QCM sont en ligne.`) +
+        titre('Un bac blanc en janvier ?') +
+        p(`La page spéciale te donne le planning semaine par semaine et les chapitres à revoir en premier, dans chaque spécialité et en philo.`) +
+        `<p style="margin:0 0 22px">${bouton('Spécial bac blanc', `${origine}/bac-blanc/`)}</p>` +
+        titre('Le piège de la révision') +
+        piege(`Regarder une vidéo, ce n'est pas encore réviser. Ce qui fait rester un chapitre, c'est <b>se tromper au QCM puis comprendre pourquoi</b>. Le QCM d'abord, même si tu as l'impression de ne rien savoir.`) +
+        p(`Bon courage,<br>Astrolab Cours`);
+      return {
+        sujet: 'Toute la spé maths de terminale en vidéo : par où commencer',
+        html: gabarit({ preheader: `${dispo.length} vidéos de 10 minutes, et la règle pour savoir quoi revoir en premier.`, corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
+      };
+    },
+  },
+  {
+    id: 'planning-terminale-vacances-noel-2026',
+    type: 'planning',
+    nom: 'Planning terminale : vacances de Noël, objectif bac blanc',
+    niveaux: ['terminale'],
+    pret: true,
+    rendu: (origine, i) => {
+      const ch = (slug: string, onglet = '') => `${origine}/maths/terminale/${slug}/${onglet}`;
+      const bb = VIDEOS_BAC_BLANC.filter((v) => v.numero > 1 && sortie(v.sortie)).sort((a, b) => a.numero - b.numero);
+      const corrections = bb.length
+        ? ` Pour voir une correction complète pas à pas : ${bb.map((v) => lien(yt(v.youtube), `bac blanc ${String(v.numero).padStart(2, '0')}, ${v.titre.toLowerCase()}`)).join(' ; ')}.`
+        : '';
+      const corps =
+        bonjour(i) +
+        p(`Le bac blanc de janvier tombe juste après les vacances. Pas besoin d'y passer tes vacances : ${surligne('six séances d’une heure en deux semaines')} suffisent pour arriver prêt en spé maths. Le reste du temps, repose-toi, ça compte aussi.`) +
+        titre('Semaine 1 (21 au 27 décembre) : faire le point') +
+        etape('1', 'Le diagnostic (1 h)',
+          `Fais les QCM des chapitres qui tombent le plus : ${lien(ch('suites-et-recurrence', 'qcm/'), 'suites')}, ${lien(ch('limites-de-fonctions', 'qcm/'), 'limites de fonctions')}, ${lien(ch('derivation-et-convexite', 'qcm/'), 'convexité')}, ${lien(ch('logarithme-neperien', 'qcm/'), 'logarithme')}. Note ton score. Sous 7 sur 10, le chapitre est prioritaire.`) +
+        etape('2', 'Reprendre le chapitre le plus raté (1 h)',
+          `Sa vidéo, puis sa fiche, puis les exercices 1 à 3. Refais le QCM à la fin : tu dois gagner au moins deux points.`) +
+        etape('3', 'Le deuxième chapitre le plus raté (1 h)', `Même méthode.`) +
+        titre('Semaine 2 (28 décembre au 3 janvier) : un vrai sujet') +
+        etape('4', 'La méthode (1 h)',
+          `Regarde ${lien(yt('axCOnMdEj2w'), 'Bac blanc 01 : la méthode pour gagner des points')}, puis lis ${lien(`${origine}/10-erreurs/`, 'la fiche des 10 erreurs')} qui coûtent le plus de points.`) +
+        etape('5', 'Un exercice de bac en conditions réelles (1 h)',
+          `Choisis dans ${lien(`${origine}/maths/annales/`, 'les annales')} un exercice sur un de tes chapitres prioritaires. Chrono, sans le cours, téléphone dans une autre pièce.`) +
+        etape('6', 'La correction (1 h)',
+          `Corrige-toi avec le corrigé et note chaque erreur dans la marge de ton cahier. C'est ta liste pour la semaine du bac blanc.${corrections}`) +
+        titre('Le point méthode') +
+        piege(`Une démarche bien rédigée rapporte des points, même quand le résultat final est faux. Si tu bloques à la fin d'une question, <b>écris ce que tu sais faire</b> et passe à la suivante.`) +
+        p(`Ton bac blanc est plus tard ? Garde ce plan et décale-le. Tout le planning, matière par matière, est sur ${lien(`${origine}/bac-blanc/`, 'la page Spécial bac blanc')}.`) +
+        p(`Bonnes vacances,<br>Astrolab Cours`);
+      return {
+        sujet: 'Vacances de Noël : ton plan pour le bac blanc, en six séances',
+        html: gabarit({ preheader: 'Une heure par séance, trois par semaine. Le reste du temps, repos.', corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
+      };
+    },
+  },
+  {
+    id: 'annonce-terminale-primitives',
+    type: 'annonce',
+    nom: 'Nouvelle vidéo : Primitives et équations différentielles (terminale)',
+    niveaux: ['terminale', 'autre'],
+    get pret() { return sortie('2026-12-22T17:00:00Z'); },
+    attente: 'La vidéo sort sur YouTube le mardi 22 décembre à 18 h : l’e-mail pourra partir à partir de là.',
+    rendu: (origine, i) => {
+      const chapitre = `${origine}/maths/terminale/primitives-et-equations-differentielles/`;
+      const corps =
+        bonjour(i) +
+        p(`La vidéo sur les ${surligne('primitives et équations différentielles')} est en ligne. L'idée de départ : un compteur de vitesse. Connaître la vitesse ne suffit pas pour savoir où tu es, il faut aussi savoir d'où tu pars. C'est tout le chapitre, et c'est d'où vient le fameux + C.`) +
+        titre('En 10 minutes') +
+        liste([
+          'le tableau des primitives et les formes composées ;',
+          'résoudre y’ = ay et y’ = ay + b avec une condition initiale ;',
+          'un exercice type bac : un café à 80 °C dans une pièce à 20 °C, quand passe-t-il sous 40 °C ?',
+          'les pièges classiques, et un exercice à faire toi-même avec sa correction.',
+        ]) +
+        `<p style="margin:6px 0 22px">${bouton('Regarder la vidéo', yt('6aOwH4_n4Fk'))}</p>` +
+        titre('Le piège du chapitre') +
+        piege(`Une primitive de e<sup>3x</sup>, ce n'est pas e<sup>3x</sup>. Dérive pour vérifier : tu obtiens 3e<sup>3x</sup>, trois fois trop. La bonne réponse est <b>(1/3) e<sup>3x</sup></b>. Le réflexe qui sauve : toujours dériver ta primitive avant de passer à la suite.`) +
+        p(`Sur le site, tu trouves aussi le cours, les exercices corrigés, le QCM et la fiche à imprimer.`) +
+        `<p style="margin:0 0 22px">${bouton('Ouvrir le chapitre', chapitre, false)}</p>` +
+        p(`Bon visionnage,<br>Astrolab Cours`);
+      return {
+        sujet: 'Nouvelle vidéo : primitives et équations différentielles',
+        html: gabarit({ preheader: 'Un compteur de vitesse, un café qui refroidit, et le + C ne s’oublie plus.', corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
       };
     },
   },
