@@ -1,0 +1,170 @@
+[
+[
+"p18-primitive-exp",
+"00_R0",
+"Une primitive de e puissance deux x, c'est e puissance deux x. Vrai ou faux ? Faux. Vérifie en dérivant. La dérivée de e puissance deux x, c'est deux fois e puissance deux x. Il y a un deux de trop. Il faut diviser par deux : une primitive de e puissance deux x, c'est e puissance deux x, sur deux.",
+16,
+0
+],
+[
+"p18-primitive-exp",
+"00_R1",
+"Une primitive de e puissance deux x, c'est e puissance deux x. Vrai ou faux ? Faux. Vérifie en dérivant. La dérivée de e puissance deux x, c'est deux fois e puissance deux x. Il y a un deux de trop. Il faut diviser par deux : une primitive de e puissance deux x, c'est e puissance deux x, sur deux.",
+16,
+1
+],
+[
+"p18-primitive-exp",
+"00_L0",
+"Une primitive de e puissance deux x, c'est e puissance deux x. Vrai ou faux ? Faux. Vérifie en dérivant. La dérivée de e puissance deux x, c'est deux fois e puissance deux x. Il y a un deux de trop. Il faut diviser par deux : une primitive de e puissance deux x, c'est e puissance deux x, sur deux.",
+0,
+0
+],
+[
+"p18-primitive-exp",
+"00_L1",
+"Une primitive de e puissance deux x, c'est e puissance deux x. Vrai ou faux ? Faux. Vérifie en dérivant. La dérivée de e puissance deux x, c'est deux fois e puissance deux x. Il y a un deux de trop. Il faut diviser par deux : une primitive de e puissance deux x, c'est e puissance deux x, sur deux.",
+0,
+1
+],
+[
+"p18-limite-exp",
+"00_R0",
+"Quand x tend vers moins l'infini, e puissance x tend vers moins l'infini. Vrai ou faux ? Faux. Une exponentielle est toujours positive. Teste : e puissance moins dix, c'est un sur e puissance dix. Presque zéro. Quand x tend vers moins l'infini, e puissance x tend vers zéro.",
+16,
+0
+],
+[
+"p18-limite-exp",
+"00_R1",
+"Quand x tend vers moins l'infini, e puissance x tend vers moins l'infini. Vrai ou faux ? Faux. Une exponentielle est toujours positive. Teste : e puissance moins dix, c'est un sur e puissance dix. Presque zéro. Quand x tend vers moins l'infini, e puissance x tend vers zéro.",
+16,
+1
+],
+[
+"p18-limite-exp",
+"00_L0",
+"Quand x tend vers moins l'infini, e puissance x tend vers moins l'infini. Vrai ou faux ? Faux. Une exponentielle est toujours positive. Teste : e puissance moins dix, c'est un sur e puissance dix. Presque zéro. Quand x tend vers moins l'infini, e puissance x tend vers zéro.",
+0,
+0
+],
+[
+"p18-limite-exp",
+"00_L1",
+"Quand x tend vers moins l'infini, e puissance x tend vers moins l'infini. Vrai ou faux ? Faux. Une exponentielle est toujours positive. Teste : e puissance moins dix, c'est un sur e puissance dix. Presque zéro. Quand x tend vers moins l'infini, e puissance x tend vers zéro.",
+0,
+1
+],
+[
+"p18-ln-un",
+"00_R0",
+"L N de un, ça fait un. Vrai ou faux ? Faux. L N de un, c'est l'exposant qu'il faut mettre sur e pour obtenir un. Or, e puissance zéro, ça fait un. Donc L N de un, ça fait zéro. Celui qui vaut un, c'est L N de e.",
+16,
+0
+],
+[
+"p18-ln-un",
+"00_R1",
+"L N de un, ça fait un. Vrai ou faux ? Faux. L N de un, c'est l'exposant qu'il faut mettre sur e pour obtenir un. Or, e puissance zéro, ça fait un. Donc L N de un, ça fait zéro. Celui qui vaut un, c'est L N de e.",
+16,
+1
+],
+[
+"p18-ln-un",
+"00_L0",
+"L N de un, ça fait un. Vrai ou faux ? Faux. L N de un, c'est l'exposant qu'il faut mettre sur e pour obtenir un. Or, e puissance zéro, ça fait un. Donc L N de un, ça fait zéro. Celui qui vaut un, c'est L N de e.",
+0,
+0
+],
+[
+"p18-ln-un",
+"00_L1",
+"L N de un, ça fait un. Vrai ou faux ? Faux. L N de un, c'est l'exposant qu'il faut mettre sur e pour obtenir un. Or, e puissance zéro, ça fait un. Donc L N de un, ça fait zéro. Celui qui vaut un, c'est L N de e.",
+0,
+1
+],
+[
+"p18-derivee-ln-2x",
+"00_R0",
+"La dérivée de L N de deux x, c'est un sur deux x. Vrai ou faux ? Faux. C'est L N de u : sa dérivée, c'est u prime sur u. Ici, u prime vaut deux. Deux sur deux x, ça se simplifie. La dérivée de L N de deux x, c'est un sur x.",
+16,
+0
+],
+[
+"p18-derivee-ln-2x",
+"00_R1",
+"La dérivée de L N de deux x, c'est un sur deux x. Vrai ou faux ? Faux. C'est L N de u : sa dérivée, c'est u prime sur u. Ici, u prime vaut deux. Deux sur deux x, ça se simplifie. La dérivée de L N de deux x, c'est un sur x.",
+16,
+1
+],
+[
+"p18-derivee-ln-2x",
+"00_L0",
+"La dérivée de L N de deux x, c'est un sur deux x. Vrai ou faux ? Faux. C'est L N de u : sa dérivée, c'est u prime sur u. Ici, u prime vaut deux. Deux sur deux x, ça se simplifie. La dérivée de L N de deux x, c'est un sur x.",
+0,
+0
+],
+[
+"p18-derivee-ln-2x",
+"00_L1",
+"La dérivée de L N de deux x, c'est un sur deux x. Vrai ou faux ? Faux. C'est L N de u : sa dérivée, c'est u prime sur u. Ici, u prime vaut deux. Deux sur deux x, ça se simplifie. La dérivée de L N de deux x, c'est un sur x.",
+0,
+1
+],
+[
+"p18-croissance-comparee",
+"00_R0",
+"Quand x tend vers plus l'infini, x fois e puissance moins x tend vers plus l'infini. Vrai ou faux ? Faux. C'est x divisé par e puissance x. Et l'exponentielle grandit beaucoup plus vite que x. Pour x égale dix : dix, divisé par vingt-deux mille. La limite, c'est zéro.",
+16,
+0
+],
+[
+"p18-croissance-comparee",
+"00_R1",
+"Quand x tend vers plus l'infini, x fois e puissance moins x tend vers plus l'infini. Vrai ou faux ? Faux. C'est x divisé par e puissance x. Et l'exponentielle grandit beaucoup plus vite que x. Pour x égale dix : dix, divisé par vingt-deux mille. La limite, c'est zéro.",
+16,
+1
+],
+[
+"p18-croissance-comparee",
+"00_L0",
+"Quand x tend vers plus l'infini, x fois e puissance moins x tend vers plus l'infini. Vrai ou faux ? Faux. C'est x divisé par e puissance x. Et l'exponentielle grandit beaucoup plus vite que x. Pour x égale dix : dix, divisé par vingt-deux mille. La limite, c'est zéro.",
+0,
+0
+],
+[
+"p18-croissance-comparee",
+"00_L1",
+"Quand x tend vers plus l'infini, x fois e puissance moins x tend vers plus l'infini. Vrai ou faux ? Faux. C'est x divisé par e puissance x. Et l'exponentielle grandit beaucoup plus vite que x. Pour x égale dix : dix, divisé par vingt-deux mille. La limite, c'est zéro.",
+0,
+1
+],
+[
+"p18-integrale-exp",
+"00_R0",
+"L'intégrale de zéro à un de e puissance x, ça fait e. Vrai ou faux ? Faux. Une primitive de e puissance x, c'est e puissance x. Entre zéro et un, ça donne e, moins e puissance zéro. Or, e puissance zéro, ça fait un, pas zéro. L'intégrale de zéro à un de e puissance x, ça fait e moins un.",
+16,
+0
+],
+[
+"p18-integrale-exp",
+"00_R1",
+"L'intégrale de zéro à un de e puissance x, ça fait e. Vrai ou faux ? Faux. Une primitive de e puissance x, c'est e puissance x. Entre zéro et un, ça donne e, moins e puissance zéro. Or, e puissance zéro, ça fait un, pas zéro. L'intégrale de zéro à un de e puissance x, ça fait e moins un.",
+16,
+1
+],
+[
+"p18-integrale-exp",
+"00_L0",
+"L'intégrale de zéro à un de e puissance x, ça fait e. Vrai ou faux ? Faux. Une primitive de e puissance x, c'est e puissance x. Entre zéro et un, ça donne e, moins e puissance zéro. Or, e puissance zéro, ça fait un, pas zéro. L'intégrale de zéro à un de e puissance x, ça fait e moins un.",
+0,
+0
+],
+[
+"p18-integrale-exp",
+"00_L1",
+"L'intégrale de zéro à un de e puissance x, ça fait e. Vrai ou faux ? Faux. Une primitive de e puissance x, c'est e puissance x. Entre zéro et un, ça donne e, moins e puissance zéro. Or, e puissance zéro, ça fait un, pas zéro. L'intégrale de zéro à un de e puissance x, ça fait e moins un.",
+0,
+1
+]
+]
