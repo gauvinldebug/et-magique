@@ -1,0 +1,14 @@
+{
+ "p23-tvi": [
+  "Ce matin, il faisait moins deux degrés. À midi, huit degrés. Alors forcément, à un moment, il a fait exactement zéro. La température ne saute pas : elle passe par toutes les valeurs.",
+  "C'est le théorème des valeurs intermédiaires. Une fonction continue qui va de moins deux à huit prend toutes les valeurs entre les deux. Donc l'équation f de x égale zéro a une solution. Et si la fonction ne fait que monter, il n'y en a qu'une seule. Tout ça se lit sur un thermomètre."
+ ],
+ "p23-convexite": [
+  "Verse de l'eau sur une courbe. Si elle garde l'eau, comme un bol, la fonction est convexe. Si l'eau coule sur les côtés, comme un bol retourné, elle est concave.",
+  "Au bac, tu le vois avec la dérivée seconde : positive, c'est convexe ; négative, c'est concave. Et le point où le bol se retourne, c'est le point d'inflexion. Exemple : x au cube. Bol retourné avant zéro, bol à l'endroit après. Point d'inflexion en zéro. Convexe ou concave ? Verse de l'eau."
+ ],
+ "p23-binomiale": [
+  "Un joueur tire dix lancers francs. Il en réussit sept sur dix, d'habitude. Quelle chance qu'il en marque exactement huit ? Il faut trois choses.",
+  "Huit réussites : zéro virgule sept, puissance huit. Deux ratés : zéro virgule trois, puissance deux. Et le nombre de façons de placer les deux ratés parmi les dix tirs : quarante-cinq. Tu multiplies les trois : environ vingt-trois pour cent. C'est ça, la loi binomiale : on répète le même tir, et on compte les réussites."
+ ]
+}
