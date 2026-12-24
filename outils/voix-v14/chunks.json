@@ -1,226 +1,226 @@
 [
-[
-"radar",
-"00_R0",
-"Ce radar ne mesure pas la distance que tu as faite. Il mesure à quelle vitesse elle change, à cet instant précis. Ça, c'est une dérivée. La distance, c'est f. La vitesse au moment du flash, c'est f prime. Si la voiture accélère, f prime grandit. Si elle freine, f prime diminue.",
-16,
-0
-],
-[
-"radar",
-"00_R1",
-"Ce radar ne mesure pas la distance que tu as faite. Il mesure à quelle vitesse elle change, à cet instant précis. Ça, c'est une dérivée. La distance, c'est f. La vitesse au moment du flash, c'est f prime. Si la voiture accélère, f prime grandit. Si elle freine, f prime diminue.",
-16,
-1
-],
-[
-"radar",
-"00_L0",
-"Ce radar ne mesure pas la distance que tu as faite. Il mesure à quelle vitesse elle change, à cet instant précis. Ça, c'est une dérivée. La distance, c'est f. La vitesse au moment du flash, c'est f prime. Si la voiture accélère, f prime grandit. Si elle freine, f prime diminue.",
-0,
-0
-],
-[
-"radar",
-"00_L1",
-"Ce radar ne mesure pas la distance que tu as faite. Il mesure à quelle vitesse elle change, à cet instant précis. Ça, c'est une dérivée. La distance, c'est f. La vitesse au moment du flash, c'est f prime. Si la voiture accélère, f prime grandit. Si elle freine, f prime diminue.",
-0,
-1
-],
-[
-"radar",
-"01_R0",
-"Et si elle est arrêtée, f prime vaut zéro, la courbe est plate. fr. Une dérivée, c'est le radar de ta fonction.",
-16,
-0
-],
-[
-"radar",
-"01_R1",
-"Et si elle est arrêtée, f prime vaut zéro, la courbe est plate. fr. Une dérivée, c'est le radar de ta fonction.",
-16,
-1
-],
-[
-"radar",
-"01_L0",
-"Et si elle est arrêtée, f prime vaut zéro, la courbe est plate. fr. Une dérivée, c'est le radar de ta fonction.",
-0,
-0
-],
-[
-"radar",
-"01_L1",
-"Et si elle est arrêtée, f prime vaut zéro, la courbe est plate. fr. Une dérivée, c'est le radar de ta fonction.",
-0,
-1
-],
-[
-"compteur",
-"00_R0",
-"Tu roules une heure à des vitesses qui changent tout le temps. Combien de kilomètres as-tu faits ? Ton compteur le sait. Il additionne, à chaque instant, un tout petit bout de vitesse fois un tout petit bout de temps. Ça, c'est une intégrale, l'aire sous la courbe de la vitesse. fr.",
-16,
-0
-],
-[
-"compteur",
-"00_R1",
-"Tu roules une heure à des vitesses qui changent tout le temps. Combien de kilomètres as-tu faits ? Ton compteur le sait. Il additionne, à chaque instant, un tout petit bout de vitesse fois un tout petit bout de temps. Ça, c'est une intégrale, l'aire sous la courbe de la vitesse. fr.",
-16,
-1
-],
-[
-"compteur",
-"00_L0",
-"Tu roules une heure à des vitesses qui changent tout le temps. Combien de kilomètres as-tu faits ? Ton compteur le sait. Il additionne, à chaque instant, un tout petit bout de vitesse fois un tout petit bout de temps. Ça, c'est une intégrale, l'aire sous la courbe de la vitesse. fr.",
-0,
-0
-],
-[
-"compteur",
-"00_L1",
-"Tu roules une heure à des vitesses qui changent tout le temps. Combien de kilomètres as-tu faits ? Ton compteur le sait. Il additionne, à chaque instant, un tout petit bout de vitesse fois un tout petit bout de temps. Ça, c'est une intégrale, l'aire sous la courbe de la vitesse. fr.",
-0,
-1
-],
-[
-"compteur",
-"01_R0",
-"La vitesse, c'est la dérivée de la distance. Et la distance, c'est l'intégrale de la vitesse.",
-16,
-0
-],
-[
-"compteur",
-"01_R1",
-"La vitesse, c'est la dérivée de la distance. Et la distance, c'est l'intégrale de la vitesse.",
-16,
-1
-],
-[
-"compteur",
-"01_L0",
-"La vitesse, c'est la dérivée de la distance. Et la distance, c'est l'intégrale de la vitesse.",
-0,
-0
-],
-[
-"compteur",
-"01_L1",
-"La vitesse, c'est la dérivée de la distance. Et la distance, c'est l'intégrale de la vitesse.",
-0,
-1
-],
-[
-"velo",
-"00_R0",
-"Sur cette route, tu descends puis tu remontes. La route fait un creux, et la pente augmente tout le temps. En maths, on dit que la fonction est convexe, f seconde est positive. Sur la bosse, c'est l'inverse. La pente diminue, la fonction est concave.",
-16,
-0
-],
-[
-"velo",
-"00_R1",
-"Sur cette route, tu descends puis tu remontes. La route fait un creux, et la pente augmente tout le temps. En maths, on dit que la fonction est convexe, f seconde est positive. Sur la bosse, c'est l'inverse. La pente diminue, la fonction est concave.",
-16,
-1
-],
-[
-"velo",
-"00_L0",
-"Sur cette route, tu descends puis tu remontes. La route fait un creux, et la pente augmente tout le temps. En maths, on dit que la fonction est convexe, f seconde est positive. Sur la bosse, c'est l'inverse. La pente diminue, la fonction est concave.",
-0,
-0
-],
-[
-"velo",
-"00_L1",
-"Sur cette route, tu descends puis tu remontes. La route fait un creux, et la pente augmente tout le temps. En maths, on dit que la fonction est convexe, f seconde est positive. Sur la bosse, c'est l'inverse. La pente diminue, la fonction est concave.",
-0,
-1
-],
-[
-"velo",
-"01_R0",
-"Et l'endroit où le creux devient bosse, c'est le point d'inflexion. fr. Regarde la route, elle te donne le signe de f seconde.",
-16,
-0
-],
-[
-"velo",
-"01_R1",
-"Et l'endroit où le creux devient bosse, c'est le point d'inflexion. fr. Regarde la route, elle te donne le signe de f seconde.",
-16,
-1
-],
-[
-"velo",
-"01_L0",
-"Et l'endroit où le creux devient bosse, c'est le point d'inflexion. fr. Regarde la route, elle te donne le signe de f seconde.",
-0,
-0
-],
-[
-"velo",
-"01_L1",
-"Et l'endroit où le creux devient bosse, c'est le point d'inflexion. fr. Regarde la route, elle te donne le signe de f seconde.",
-0,
-1
-],
-[
-"zeros",
-"00_R0",
-"Combien de zéros dans mille ? Trois. Dans un million ? Six. Compter les zéros, c'est déjà prendre un logarithme, celui en base dix. Et quand tu multiplies cent par mille, les zéros s'additionnent. Deux plus trois, cinq. C'est toute l'idée. Le logarithme transforme les multiplications en additions.",
-16,
-0
-],
-[
-"zeros",
-"00_R1",
-"Combien de zéros dans mille ? Trois. Dans un million ? Six. Compter les zéros, c'est déjà prendre un logarithme, celui en base dix. Et quand tu multiplies cent par mille, les zéros s'additionnent. Deux plus trois, cinq. C'est toute l'idée. Le logarithme transforme les multiplications en additions.",
-16,
-1
-],
-[
-"zeros",
-"00_L0",
-"Combien de zéros dans mille ? Trois. Dans un million ? Six. Compter les zéros, c'est déjà prendre un logarithme, celui en base dix. Et quand tu multiplies cent par mille, les zéros s'additionnent. Deux plus trois, cinq. C'est toute l'idée. Le logarithme transforme les multiplications en additions.",
-0,
-0
-],
-[
-"zeros",
-"00_L1",
-"Combien de zéros dans mille ? Trois. Dans un million ? Six. Compter les zéros, c'est déjà prendre un logarithme, celui en base dix. Et quand tu multiplies cent par mille, les zéros s'additionnent. Deux plus trois, cinq. C'est toute l'idée. Le logarithme transforme les multiplications en additions.",
-0,
-1
-],
-[
-"zeros",
-"01_R0",
-"fr. L N fait pareil, avec e à la place de dix.",
-16,
-0
-],
-[
-"zeros",
-"01_R1",
-"fr. L N fait pareil, avec e à la place de dix.",
-16,
-1
-],
-[
-"zeros",
-"01_L0",
-"fr. L N fait pareil, avec e à la place de dix.",
-0,
-0
-],
-[
-"zeros",
-"01_L1",
-"fr. L N fait pareil, avec e à la place de dix.",
-0,
-1
-]
+ [
+  "radar",
+  "00_R0",
+  "Ce radar ne mesure pas la distance que tu as faite. Il mesure à quelle vitesse elle change, à cet instant précis. Ça, c'est une dérivée. La distance, c'est f. La vitesse au moment du flash, c'est f prime. Si la voiture accélère, f prime grandit. Si elle freine, f prime diminue.",
+  16,
+  0
+ ],
+ [
+  "radar",
+  "00_R1",
+  "Ce radar ne mesure pas la distance que tu as faite. Il mesure à quelle vitesse elle change, à cet instant précis. Ça, c'est une dérivée. La distance, c'est f. La vitesse au moment du flash, c'est f prime. Si la voiture accélère, f prime grandit. Si elle freine, f prime diminue.",
+  16,
+  1
+ ],
+ [
+  "radar",
+  "00_L0",
+  "Ce radar ne mesure pas la distance que tu as faite. Il mesure à quelle vitesse elle change, à cet instant précis. Ça, c'est une dérivée. La distance, c'est f. La vitesse au moment du flash, c'est f prime. Si la voiture accélère, f prime grandit. Si elle freine, f prime diminue.",
+  0,
+  0
+ ],
+ [
+  "radar",
+  "00_L1",
+  "Ce radar ne mesure pas la distance que tu as faite. Il mesure à quelle vitesse elle change, à cet instant précis. Ça, c'est une dérivée. La distance, c'est f. La vitesse au moment du flash, c'est f prime. Si la voiture accélère, f prime grandit. Si elle freine, f prime diminue.",
+  0,
+  1
+ ],
+ [
+  "radar",
+  "01_R0",
+  "Et si elle est arrêtée, f prime vaut zéro, la courbe est plate. Le cours complet est sur astrolabcours.fr. Une dérivée, c'est le radar de ta fonction.",
+  16,
+  0
+ ],
+ [
+  "radar",
+  "01_R1",
+  "Et si elle est arrêtée, f prime vaut zéro, la courbe est plate. Le cours complet est sur astrolabcours.fr. Une dérivée, c'est le radar de ta fonction.",
+  16,
+  1
+ ],
+ [
+  "radar",
+  "01_L0",
+  "Et si elle est arrêtée, f prime vaut zéro, la courbe est plate. Le cours complet est sur astrolabcours.fr. Une dérivée, c'est le radar de ta fonction.",
+  0,
+  0
+ ],
+ [
+  "radar",
+  "01_L1",
+  "Et si elle est arrêtée, f prime vaut zéro, la courbe est plate. Le cours complet est sur astrolabcours.fr. Une dérivée, c'est le radar de ta fonction.",
+  0,
+  1
+ ],
+ [
+  "compteur",
+  "00_R0",
+  "Tu roules une heure à des vitesses qui changent tout le temps. Combien de kilomètres as-tu faits ? Ton compteur le sait. Il additionne, à chaque instant, un tout petit bout de vitesse fois un tout petit bout de temps. Ça, c'est une intégrale, l'aire sous la courbe de la vitesse.",
+  16,
+  0
+ ],
+ [
+  "compteur",
+  "00_R1",
+  "Tu roules une heure à des vitesses qui changent tout le temps. Combien de kilomètres as-tu faits ? Ton compteur le sait. Il additionne, à chaque instant, un tout petit bout de vitesse fois un tout petit bout de temps. Ça, c'est une intégrale, l'aire sous la courbe de la vitesse.",
+  16,
+  1
+ ],
+ [
+  "compteur",
+  "00_L0",
+  "Tu roules une heure à des vitesses qui changent tout le temps. Combien de kilomètres as-tu faits ? Ton compteur le sait. Il additionne, à chaque instant, un tout petit bout de vitesse fois un tout petit bout de temps. Ça, c'est une intégrale, l'aire sous la courbe de la vitesse.",
+  0,
+  0
+ ],
+ [
+  "compteur",
+  "00_L1",
+  "Tu roules une heure à des vitesses qui changent tout le temps. Combien de kilomètres as-tu faits ? Ton compteur le sait. Il additionne, à chaque instant, un tout petit bout de vitesse fois un tout petit bout de temps. Ça, c'est une intégrale, l'aire sous la courbe de la vitesse.",
+  0,
+  1
+ ],
+ [
+  "compteur",
+  "01_R0",
+  "Le cours complet est sur astrolabcours.fr. La vitesse, c'est la dérivée de la distance. Et la distance, c'est l'intégrale de la vitesse.",
+  16,
+  0
+ ],
+ [
+  "compteur",
+  "01_R1",
+  "Le cours complet est sur astrolabcours.fr. La vitesse, c'est la dérivée de la distance. Et la distance, c'est l'intégrale de la vitesse.",
+  16,
+  1
+ ],
+ [
+  "compteur",
+  "01_L0",
+  "Le cours complet est sur astrolabcours.fr. La vitesse, c'est la dérivée de la distance. Et la distance, c'est l'intégrale de la vitesse.",
+  0,
+  0
+ ],
+ [
+  "compteur",
+  "01_L1",
+  "Le cours complet est sur astrolabcours.fr. La vitesse, c'est la dérivée de la distance. Et la distance, c'est l'intégrale de la vitesse.",
+  0,
+  1
+ ],
+ [
+  "velo",
+  "00_R0",
+  "Sur cette route, tu descends puis tu remontes. La route fait un creux, et la pente augmente tout le temps. En maths, on dit que la fonction est convexe, f seconde est positive. Sur la bosse, c'est l'inverse. La pente diminue, la fonction est concave.",
+  16,
+  0
+ ],
+ [
+  "velo",
+  "00_R1",
+  "Sur cette route, tu descends puis tu remontes. La route fait un creux, et la pente augmente tout le temps. En maths, on dit que la fonction est convexe, f seconde est positive. Sur la bosse, c'est l'inverse. La pente diminue, la fonction est concave.",
+  16,
+  1
+ ],
+ [
+  "velo",
+  "00_L0",
+  "Sur cette route, tu descends puis tu remontes. La route fait un creux, et la pente augmente tout le temps. En maths, on dit que la fonction est convexe, f seconde est positive. Sur la bosse, c'est l'inverse. La pente diminue, la fonction est concave.",
+  0,
+  0
+ ],
+ [
+  "velo",
+  "00_L1",
+  "Sur cette route, tu descends puis tu remontes. La route fait un creux, et la pente augmente tout le temps. En maths, on dit que la fonction est convexe, f seconde est positive. Sur la bosse, c'est l'inverse. La pente diminue, la fonction est concave.",
+  0,
+  1
+ ],
+ [
+  "velo",
+  "01_R0",
+  "Et l'endroit où le creux devient bosse, c'est le point d'inflexion. Le cours complet est sur astrolabcours.fr. Regarde la route, elle te donne le signe de f seconde.",
+  16,
+  0
+ ],
+ [
+  "velo",
+  "01_R1",
+  "Et l'endroit où le creux devient bosse, c'est le point d'inflexion. Le cours complet est sur astrolabcours.fr. Regarde la route, elle te donne le signe de f seconde.",
+  16,
+  1
+ ],
+ [
+  "velo",
+  "01_L0",
+  "Et l'endroit où le creux devient bosse, c'est le point d'inflexion. Le cours complet est sur astrolabcours.fr. Regarde la route, elle te donne le signe de f seconde.",
+  0,
+  0
+ ],
+ [
+  "velo",
+  "01_L1",
+  "Et l'endroit où le creux devient bosse, c'est le point d'inflexion. Le cours complet est sur astrolabcours.fr. Regarde la route, elle te donne le signe de f seconde.",
+  0,
+  1
+ ],
+ [
+  "zeros",
+  "00_R0",
+  "Combien de zéros dans mille ? Trois. Dans un million ? Six. Compter les zéros, c'est déjà prendre un logarithme, celui en base dix. Et quand tu multiplies cent par mille, les zéros s'additionnent. Deux plus trois, cinq. C'est toute l'idée. Le logarithme transforme les multiplications en additions.",
+  16,
+  0
+ ],
+ [
+  "zeros",
+  "00_R1",
+  "Combien de zéros dans mille ? Trois. Dans un million ? Six. Compter les zéros, c'est déjà prendre un logarithme, celui en base dix. Et quand tu multiplies cent par mille, les zéros s'additionnent. Deux plus trois, cinq. C'est toute l'idée. Le logarithme transforme les multiplications en additions.",
+  16,
+  1
+ ],
+ [
+  "zeros",
+  "00_L0",
+  "Combien de zéros dans mille ? Trois. Dans un million ? Six. Compter les zéros, c'est déjà prendre un logarithme, celui en base dix. Et quand tu multiplies cent par mille, les zéros s'additionnent. Deux plus trois, cinq. C'est toute l'idée. Le logarithme transforme les multiplications en additions.",
+  0,
+  0
+ ],
+ [
+  "zeros",
+  "00_L1",
+  "Combien de zéros dans mille ? Trois. Dans un million ? Six. Compter les zéros, c'est déjà prendre un logarithme, celui en base dix. Et quand tu multiplies cent par mille, les zéros s'additionnent. Deux plus trois, cinq. C'est toute l'idée. Le logarithme transforme les multiplications en additions.",
+  0,
+  1
+ ],
+ [
+  "zeros",
+  "01_R0",
+  "Le cours complet est sur astrolabcours.fr. L N fait pareil, avec e à la place de dix.",
+  16,
+  0
+ ],
+ [
+  "zeros",
+  "01_R1",
+  "Le cours complet est sur astrolabcours.fr. L N fait pareil, avec e à la place de dix.",
+  16,
+  1
+ ],
+ [
+  "zeros",
+  "01_L0",
+  "Le cours complet est sur astrolabcours.fr. L N fait pareil, avec e à la place de dix.",
+  0,
+  0
+ ],
+ [
+  "zeros",
+  "01_L1",
+  "Le cours complet est sur astrolabcours.fr. L N fait pareil, avec e à la place de dix.",
+  0,
+  1
+ ]
 ]
