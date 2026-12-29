@@ -30,64 +30,95 @@ export async function brevo(chemin: string, corps: unknown, method = 'POST') {
   return { ok: r.ok, status: r.status, texte: r.ok ? '' : await r.text() };
 }
 
-/* ---------- Gabarit commun : DA Affiche d'Astrolab Cours (bleu, nuit, jaune, rose) ---------- */
+/* ---------- Gabarit commun : DA Affiche d'Astrolab Cours ----------
+ * Chaque e-mail s'ouvre sur une affiche (image de public/mails/, faite par scripts/generer-mails.mjs), puis du vrai texte.
+ * Les messageries n'acceptent que des tableaux et des styles en ligne : pas de flex, pas de SVG.
+ * Notre police ne s'affiche que dans Apple Mail ; ailleurs, Arial gras prend le relais. */
 
-export const C = { encre: '#1A1A40', gris: '#55557A', bleu: '#2B2BD9', marge: '#2B2BD9', rose: '#FF7AA8', trait: '#D9D9E6', jaune: '#F2E94E', fond: '#F1F1F7', piege: '#BF3434', vert: '#127C59' };
+export const C = { encre: '#1A1A40', gris: '#55557A', bleu: '#2B2BD9', rose: '#FF7AA8', trait: '#D9D9E6', jaune: '#F2E94E', fond: '#E6E6F2' };
+const F_TITRE = "font-family:Bricolage,'Arial Narrow',Arial,Helvetica,sans-serif;font-stretch:75%;font-weight:800;letter-spacing:-.01em";
+const table = (style = '') => `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;${style}">`;
 
 /** Mot surligné en jaune, comme sur le site. */
-export const surligne = (t: string) => `<span style="background:${C.jaune};padding:0 3px;border-radius:3px">${t}</span>`;
-export const bouton = (texte: string, href: string, jaune = true) =>
-  `<a href="${href}" style="display:inline-block;background:${jaune ? C.jaune : '#fff'};color:${C.encre};font-weight:700;text-decoration:none;padding:12px 22px;border-radius:999px;border:2px solid ${jaune ? C.jaune : C.encre}">${texte}</a>`;
-export const p = (html: string, style = '') => `<p style="margin:0 0 16px;line-height:1.55;${style}">${html}</p>`;
-export const titre = (html: string) => `<p style="margin:26px 0 10px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:${C.marge}">${html}</p>`;
+export const surligne = (t: string) => `<span style="background:${C.jaune};color:${C.encre};padding:0 3px">${t}</span>`;
+export const lien = (href: string, t: string) => `<a href="${href}" style="color:${C.bleu};font-weight:700">${t}</a>`;
+/** Bouton principal (jaune cerné d'encre) ou secondaire (blanc). */
+export const bouton = (texte: string, href: string, principal = true) =>
+  `<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:4px 0 26px"><tr><td style="background:${principal ? C.jaune : '#ffffff'};border:3px solid ${C.encre};border-radius:999px"><a href="${href}" style="display:block;padding:14px 28px;font-size:18px;line-height:1.2;font-weight:700;color:${C.encre};text-decoration:none">${texte}</a></td></tr></table>`;
+export const p = (html: string, style = '') => `<p style="margin:0 0 18px;line-height:1.55;${style}">${html}</p>`;
+export const titre = (html: string) => `<h2 style="margin:34px 0 12px;font-size:28px;line-height:1.08;color:${C.encre};${F_TITRE}">${html}</h2>`;
 export const liste = (items: string[]) =>
-  `<table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 16px">${items
-    .map((i) => `<tr><td valign="top" style="padding:0 10px 8px 0;color:${C.marge};font-weight:700">&ndash;</td><td style="padding:0 0 8px;line-height:1.5">${i}</td></tr>`)
+  `${table('margin:0 0 20px')}${items
+    .map((i) => `<tr><td valign="top" width="24" style="padding:8px 0 0"><div style="width:10px;height:10px;background:${C.bleu};font-size:0;line-height:0">&nbsp;</div></td><td style="padding:0 0 10px;line-height:1.5">${i}</td></tr>`)
     .join('')}</table>`;
-/** Encadré « séance » : numéro dans la marge, comme les étapes du cahier. */
+/** Une séance du planning : son numéro sur un carré jaune, comme sur l'affiche. */
 export const etape = (n: string, titreHtml: string, corps: string) =>
-  `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 14px"><tr>
-    <td valign="top" width="34" style="font-size:22px;font-weight:800;color:${C.bleu};line-height:1.2">${n}</td>
-    <td style="border:1px solid ${C.trait};border-radius:4px;padding:12px 14px;line-height:1.5"><b>${titreHtml}</b><br>${corps}</td></tr></table>`;
-export const piege = (html: string) =>
-  `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:6px 0 18px"><tr><td style="background:#FBEEEE;border-left:4px solid ${C.piege};border-radius:4px;padding:12px 14px;line-height:1.5">${html}</td></tr></table>`;
+  `${table('margin:0 0 22px')}<tr>
+    <td valign="top" width="60"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="44" height="44" align="center" style="background:${C.jaune};color:${C.encre};font-size:28px;line-height:44px;${F_TITRE}">${n}</td></tr></table></td>
+    <td valign="top" style="line-height:1.5"><b style="display:block;font-size:18px;line-height:1.3;padding:2px 0 4px">${titreHtml}</b>${corps}</td></tr></table>`;
+/** Le piège ou le point méthode : un aplat rose, avec son titre. */
+export const piege = (titreHtml: string, html: string) =>
+  `${table('margin:30px 0 28px')}<tr><td style="background:${C.rose};color:${C.encre};padding:24px 24px 26px;line-height:1.5"><p style="margin:0 0 8px;font-size:28px;line-height:1.08;${F_TITRE}">${titreHtml}</p>${html}</td></tr></table>`;
+
+/** Grille de cellules de même largeur, qui reste en colonnes sur téléphone. */
+const grille = (cellules: string[], cols: number) => {
+  let lignes = '';
+  for (let i = 0; i < cellules.length; i += cols) {
+    const rang = cellules.slice(i, i + cols);
+    while (rang.length < cols) rang.push('');
+    lignes += `<tr>${rang.map((c) => `<td valign="top" width="${(100 / cols).toFixed(2)}%" style="padding:4px">${c}</td>`).join('')}</tr>`;
+  }
+  // Les 4 px de marge des cellules sont rattrapés par un tableau un peu plus large que le texte.
+  return `<div style="margin:0 -4px 22px">${table()}${lignes}</table></div>`;
+};
+/** Les matières en petites affiches, aux couleurs du site. */
+export const matieres = (origine: string, items: { titre: string; chemin: string }[]) =>
+  grille(items.map((m) => `<a href="${origine}${m.chemin}" style="color:${C.bleu};font-weight:700"><img src="${origine}/mails/matiere-${m.chemin.split('/')[1]}.png" width="176" alt="${esc(m.titre)}" style="display:block;width:100%;height:auto;border:0"></a>`), 3);
+/** Les vidéos avec leur miniature YouTube. */
+export const videos = (origine: string, items: { slug: string; titre: string; href: string; duree: string; qcm: string }[]) =>
+  grille(items.map((v) => `<a href="${v.href}" style="color:${C.encre};text-decoration:none;font-weight:700"><img src="${origine}/mails/video-${v.slug}.jpg" width="268" alt="" style="display:block;width:100%;height:auto;border:0;margin:0 0 8px">${v.titre}</a><p style="margin:2px 0 14px;font-size:15px;color:${C.gris}">${v.duree}, puis ${lien(v.qcm, 'le QCM')}</p>`), 2);
 
 /** Bloc « Abonne-toi à la chaîne » : la chaîne YouTube est la priorité, il est dans chaque e-mail sauf la confirmation. */
-export const abonneToi = () =>
-  `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:10px 0 18px"><tr><td style="background:${C.encre};border-radius:4px;padding:20px 22px;color:#fff;line-height:1.5">
-    <p style="margin:0 0 6px;font-size:18px;font-weight:800;color:${C.jaune}">Abonne-toi à la chaîne YouTube</p>
-    <p style="margin:0 0 16px;color:#fff">C'est là que chaque vidéo sort en premier. Un clic, et tu ne rates plus aucun chapitre. C'est aussi ce qui nous permet de continuer à tout faire gratuitement.</p>
-    <a href="${RESEAUX.abonnement}" style="display:inline-block;background:${C.jaune};color:${C.encre};font-weight:800;text-decoration:none;padding:12px 22px;border-radius:999px">S'abonner à la chaîne</a>
-  </td></tr></table>`;
+const abonneToi = () =>
+  `<tr><td class="marge" style="background:${C.bleu};padding:34px 32px 12px;color:#ffffff;line-height:1.5">
+    <p style="margin:0 0 10px;font-size:34px;line-height:1;color:${C.jaune};${F_TITRE}">Abonne-toi à la chaîne YouTube</p>
+    <p style="margin:0 0 20px;color:#ffffff">C'est là que chaque vidéo sort en premier. Un clic, et tu ne rates plus aucun chapitre. C'est aussi ce qui nous permet de continuer à tout faire gratuitement.</p>
+    ${bouton("S'abonner à la chaîne", RESEAUX.abonnement)}
+  </td></tr>`;
 
-export function gabarit(o: { preheader: string; corps: string; origine: string; desinscription?: string; raison?: string; sansAbonnement?: boolean }) {
+/** L'affiche en tête d'e-mail. `alt` porte le titre pour ceux qui n'affichent pas les images ; `fond` continue sous le logo. */
+export type Affiche = { image: string; alt: string; fond: string; clair?: boolean; href?: string };
+
+export function gabarit(o: { preheader: string; affiche: Affiche; corps: string; origine: string; desinscription?: string; raison?: string; sansAbonnement?: boolean }) {
   const site = o.origine.replace(/^https?:\/\//, '');
-  const pied = [
-    `<a href="${RESEAUX.youtube}" style="color:${C.gris}">YouTube</a>`,
-    `<a href="${RESEAUX.instagram}" style="color:${C.gris}">Instagram</a>`,
-    RESEAUX.tiktok && `<a href="${RESEAUX.tiktok}" style="color:${C.gris}">TikTok</a>`,
-    `<a href="${o.origine}/" style="color:${C.gris}">${site}</a>`,
-  ].filter(Boolean).join(' &middot; ');
-  return `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"></head>
-<body style="margin:0;background:${C.fond};font-family:Arial,Helvetica,sans-serif;color:${C.encre};font-size:16px">
+  const a = o.affiche;
+  const texte = a.clair ? C.encre : '#ffffff';
+  const lienPied = (href: string, t: string) => `<a href="${href}" style="color:#ffffff;font-weight:700;white-space:nowrap">${t}</a>`;
+  const pied = [lienPied(RESEAUX.youtube, 'YouTube'), lienPied(RESEAUX.instagram, 'Instagram'), lienPied(RESEAUX.tiktok, 'TikTok'), lienPied(`${o.origine}/`, site)].join(' &nbsp; ');
+  const image = `<img src="${o.origine}/mails/${a.image}" width="600" alt="${esc(a.alt)}" style="display:block;width:100%;height:auto;border:0;color:${texte};font-size:40px;line-height:1.05;font-weight:800">`;
+  return `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>${esc(a.alt)}</title>
+<style>@font-face{font-family:Bricolage;src:url(${o.origine}/mails/bricolage.woff2) format("woff2");font-weight:200 800;font-stretch:75% 100%}</style>
+<style>@media (max-width:480px){.marge{padding-left:20px!important;padding-right:20px!important}.bord{padding:0!important}}</style></head>
+<body style="margin:0;padding:0;background:${C.fond};font-family:Arial,Helvetica,sans-serif;color:${C.encre};font-size:17px;-webkit-text-size-adjust:100%">
 <div style="display:none;max-height:0;overflow:hidden;opacity:0">${esc(o.preheader)}</div>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:28px 12px">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#fff;border:1px solid ${C.trait};border-radius:4px">
-<tr><td style="background:${C.bleu};padding:16px 26px;border-radius:4px 4px 0 0">
-  <a href="${o.origine}/" style="text-decoration:none"><table role="presentation" cellpadding="0" cellspacing="0"><tr>
-    <td style="padding-right:12px"><img src="${o.origine}/logo-512.png" width="44" height="44" alt="" style="display:block;border:0;border-radius:4px"></td>
-    <td style="font-size:22px;font-weight:800;color:#fff;letter-spacing:-.01em">Astrolab <span style="color:${C.jaune}">Cours</span></td>
+${table()}<tr><td align="center" class="bord" style="padding:28px 12px">
+${table('max-width:600px;background:#ffffff')}
+<tr><td class="marge" style="background:${a.fond};padding:20px 32px 16px">
+  <a href="${o.origine}/" style="text-decoration:none"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+    <td style="padding-right:12px"><img src="${o.origine}/logo-512.png" width="44" height="44" alt="" style="display:block;border:0"></td>
+    <td style="font-size:25px;line-height:1;color:${texte};${F_TITRE}">Astrolab Cours</td>
   </tr></table></a>
 </td></tr>
-<tr><td style="padding:26px 26px 8px">
-  ${o.corps}
-  ${o.sansAbonnement ? '' : abonneToi()}
+<tr><td style="background:${a.fond}">${a.href ? `<a href="${a.href}" style="text-decoration:none">${image}</a>` : image}</td></tr>
+<tr><td class="marge" style="padding:32px 32px 18px">
+  ${o.corps.replace(/ ([?!:;»])/g, '&nbsp;$1')}
 </td></tr>
-<tr><td style="padding:8px 26px 24px;border-top:1px solid ${C.trait};font-size:13px;color:${C.gris};line-height:1.6">
+${o.sansAbonnement ? '' : abonneToi()}
+<tr><td class="marge" style="background:${C.encre};padding:24px 32px 28px;font-size:14px;color:#C9C9E0;line-height:1.7">
   ${pied}<br>
   Astrolab Cours, gratuit et sans publicité. Tous droits réservés.
   ${o.raison ? `<br>${o.raison}` : ''}
-  ${o.desinscription ? `<br><a href="${o.desinscription}" style="color:${C.gris}">Se désinscrire</a>` : ''}
+  ${o.desinscription ? `<br><a href="${o.desinscription}" style="color:#C9C9E0">Se désinscrire</a>` : ''}
 </td></tr></table></td></tr></table></body></html>`;
 }
 
@@ -113,7 +144,7 @@ export async function envoyer(m: { email: string; sujet: string; html: string; t
 /* ---------- E-mail 1 : confirmation de l'adresse (double opt-in) ---------- */
 
 export function emailConfirmation(origine: string, p0: { cle: string; prenom: string; moins15: boolean }) {
-  const lien = `${origine}/api/confirmer?c=${p0.cle}&s=${signer(p0.cle)}`;
+  const url = `${origine}/api/confirmer?c=${p0.cle}&s=${signer(p0.cle)}`;
   const bonjour = p0.prenom ? `Bonjour ${esc(p0.prenom)},` : 'Bonjour,';
   const pour = p0.moins15
     ? `Tu as inscrit ton enfant aux e-mails d'Astrolab Cours (nouvelles vidéos, nouveaux chapitres et planning de révision). Comme il a moins de 15 ans, ${surligne('ton accord est nécessaire')} : clique sur le bouton pour le confirmer.`
@@ -121,11 +152,11 @@ export function emailConfirmation(origine: string, p0: { cle: string; prenom: st
   const corps =
     p(bonjour) +
     p(pour) +
-    `<p style="margin:6px 0 22px">${bouton('Je confirme mon inscription', lien)}</p>` +
-    p("Si tu n'as rien demandé, ignore cet e-mail : tu ne recevras rien d'autre.", `font-size:14px;color:${C.gris}`);
+    bouton('Je confirme mon inscription', url) +
+    p("Si tu n'as rien demandé, ignore cet e-mail : tu ne recevras rien d'autre.", `margin:0 0 14px;font-size:15px;color:${C.gris}`);
   return {
     sujet: "Confirme ton inscription aux e-mails d'Astrolab Cours",
-    html: gabarit({ preheader: 'Un clic pour confirmer ton adresse, et c’est bon.', corps, origine, sansAbonnement: true }),
+    html: gabarit({ preheader: 'Un clic pour confirmer ton adresse, et c’est bon.', affiche: { image: 'affiche-confirmation.png', alt: 'Plus qu’un clic.', fond: C.jaune, clair: true }, corps, origine, sansAbonnement: true }),
   };
 }
 
