@@ -76,6 +76,21 @@ await dessine('affiche-planning-semaine.png', 600, 260, B,
   svg(600, 260, jours(1, [0, 2, 4], 32, 8, 69)) +
   `<h1 style="color:#fff;font-size:76px">Cette semaine,<br>les suites.</h1>`);
 
+// Feux d'artifice en rayons : les couleurs de la charte sur fond de nuit.
+const feu = (cx, cy, r0, r1, n, coul, ep) => Array.from({ length: n }, (_, i) => {
+  const a = (i / n) * 2 * Math.PI, c = Math.cos(a), s = Math.sin(a), r = i % 2 ? r1 * 0.72 : r1;
+  return `<line x1="${cx + c * r0}" y1="${cy + s * r0}" x2="${cx + c * r}" y2="${cy + s * r}" stroke="${coul}" stroke-width="${ep}"/>`;
+}).join('');
+await dessine('affiche-fetes.png', 600, 360, E,
+  svg(600, 360, feu(455, 118, 30, 118, 20, J, 9) + `<circle cx="455" cy="118" r="17" fill="${R}"/>` + feu(262, 62, 14, 54, 14, R, 6) + feu(560, 296, 16, 62, 14, '#6A6AFF', 7) + feu(70, 40, 9, 34, 12, '#6A6AFF', 5)) +
+  `<h1 style="color:#fff;font-size:86px">Belles fêtes<br>de fin d’année.</h1>`);
+
+// Le zéro de 2027 est le disque de l'astrolabe.
+await dessine('affiche-bonne-annee.png', 600, 380, J,
+  `<div class="x" style="left:32px;top:0;font-size:74px;line-height:1;letter-spacing:-.025em;color:${E}">Bonne année</div>
+   <svg class="x" style="left:0;top:84px" width="600" height="296" viewBox="0 0 600 296"><g font-family="Brico" font-weight="800" font-stretch="75%" font-size="330" fill="${B}"><text x="22" y="266">2</text><text x="338" y="266">2</text><text x="470" y="266">7</text></g>
+   <circle cx="249" cy="150" r="88" fill="${R}"/><circle cx="249" cy="150" r="30" fill="${J}"/></svg>`);
+
 /* ---------- Tuiles des matières (3 par ligne) ---------- */
 const TUILES = { maths: 'Maths', physique: 'Physique-chimie', svt: 'SVT', nsi: 'NSI', ses: 'SES', hggsp: 'HGGSP', philosophie: 'Philo', histoire: 'Histoire-géo', anglais: 'Anglais' };
 for (const [slug, nom] of Object.entries(TUILES)) {
