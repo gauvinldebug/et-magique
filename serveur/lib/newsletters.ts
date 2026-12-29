@@ -109,6 +109,10 @@ export type Newsletter = {
 
 const LIMITES_VIDEO = 'https://www.youtube.com/watch?v=bEQsALZIYrY'; // lien YouTube de la vidéo « Limites de suites », publiée le 22/11
 
+/** Tous les niveaux du formulaire d'inscription. */
+const TOUS = ['terminale', 'premiere', '3e', 'autre'];
+const NOUVEL_AN = '2026-12-31T23:00:00Z'; // minuit à Paris
+
 export const NEWSLETTERS: Newsletter[] = [
   {
     id: 'annonce-terminale-limites-de-suites',
@@ -264,6 +268,54 @@ export const NEWSLETTERS: Newsletter[] = [
       return {
         sujet: 'Nouvelle vidéo : primitives et équations différentielles',
         html: gabarit({ preheader: 'Un compteur de vitesse, un café qui refroidit, et le + C ne s’oublie plus.', affiche: afficheVideo('primitives-et-equations-differentielles', 'Nouvelle vidéo : primitives et équations différentielles', yt('6aOwH4_n4Fk')), corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
+      };
+    },
+  },
+  /* ---------- Vœux, pour tous les niveaux ---------- */
+  {
+    id: 'voeux-fetes-2026',
+    type: 'annonce',
+    nom: 'Vœux : belles fêtes de fin d’année (tous les niveaux)',
+    niveaux: TOUS,
+    get pret() { return !sortie(NOUVEL_AN); },
+    attente: 'La nouvelle année a commencé : envoie plutôt « Bonne année 2027 ».',
+    rendu: (origine, i) => {
+      const corps =
+        bonjour(i) +
+        p(`L'année se termine, et on voulait te dire ${surligne('merci')}. Merci de nous lire, de regarder les vidéos et de nous faire confiance pour ${parent(i) ? 'accompagner ton enfant' : 'tes révisions'}.`) +
+        p(parent(i)
+          ? `Pas de devoirs dans cet e-mail. D'ici la rentrée, laisse ton enfant souffler : dormir, voir ses amis, ne penser à rien. Le repos aide aussi à retenir.`
+          : `Pas de devoirs dans cet e-mail. Dors, vois tes amis, ferme tes cahiers quelques jours. Le repos aide aussi à retenir.`) +
+        p(`Les cours, eux, ne bougent pas : ils t'attendent sur le site, gratuits, pour le jour où tu en auras besoin.`) +
+        p(`Passe de belles fêtes, et à l'année prochaine,<br>Astrolab Cours`);
+      return {
+        sujet: 'Belles fêtes de fin d’année',
+        html: gabarit({ preheader: 'Un merci, et pas de devoirs.', affiche: { image: 'affiche-fetes.png', alt: 'Belles fêtes de fin d’année.', fond: C.encre }, corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
+      };
+    },
+  },
+  {
+    id: 'voeux-bonne-annee-2027',
+    type: 'annonce',
+    nom: 'Vœux : bonne année 2027 (tous les niveaux)',
+    niveaux: TOUS,
+    get pret() { return sortie(NOUVEL_AN); },
+    attente: 'À envoyer à partir du 1er janvier.',
+    rendu: (origine, i) => {
+      const examen = ({ terminale: 'le bac', premiere: 'les épreuves anticipées du bac', '3e': 'le brevet' } as Record<string, string>)[i.niveau];
+      const corps =
+        bonjour(i) +
+        p(`Astrolab Cours te souhaite une ${surligne('très belle année 2027')} : la santé, de bons moments${examen ? `, et ${examen} ${parent(i) ? 'réussi pour ton enfant' : 'dans la poche'}` : ''}.`) +
+        titre('Une résolution facile à tenir') +
+        p(parent(i)
+          ? `Un QCM par semaine, pas plus. Dix questions sur un chapitre vu en classe : ton enfant voit tout de suite ce qui est acquis et ce qu'il faut revoir.`
+          : `Un QCM par semaine, pas plus. Dix questions sur un chapitre vu en classe : tu vois tout de suite ce que tu sais et ce qu'il faut revoir.`) +
+        bouton('Choisir une matière', `${origine}/matieres/`) +
+        p(`Rien ne presse : la résolution peut commencer à la rentrée.`) +
+        p(`Bonne année,<br>Astrolab Cours`);
+      return {
+        sujet: 'Bonne année 2027',
+        html: gabarit({ preheader: 'Nos vœux, et une résolution facile à tenir.', affiche: { image: 'affiche-bonne-annee.png', alt: 'Bonne année 2027', fond: C.jaune, clair: true }, corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
       };
     },
   },
