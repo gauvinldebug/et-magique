@@ -10,7 +10,7 @@
 //
 // Règles d'écriture : tutoiement, phrases courtes, pas d'emoji, un seul bouton principal.
 import { VIDEOS_BAC_BLANC } from '../../src/data/videos-bac-blanc';
-import { esc, gabarit, p, titre, liste, etape, piege, bouton, surligne, lienDesinscription } from './emails';
+import { C, esc, gabarit, p, titre, liste, etape, piege, bouton, lien, matieres, videos, surligne, lienDesinscription, type Affiche } from './emails';
 
 export type Inscrit = { cle: string; email: string; prenom: string; niveau: string; age: string };
 export type Email = { sujet: string; html: string };
@@ -52,7 +52,9 @@ const TLE_VIDEOS: { slug: string; titre: string; youtube: string; duree: string;
 ];
 const sortie = (iso: string) => Date.now() >= new Date(iso).getTime();
 const yt = (id: string) => `https://www.youtube.com/watch?v=${id}`;
-const lien = (href: string, t: string) => `<a href="${href}" style="color:#2B2BD9;font-weight:700">${t}</a>`;
+
+/** En-tête d'une annonce : la miniature de la vidéo (public/mails/video-<slug>.jpg), cliquable. */
+const afficheVideo = (slug: string, alt: string, href: string): Affiche => ({ image: `video-${slug}.jpg`, alt, fond: C.bleu, href });
 
 const NOM_NIVEAU: Record<string, string> = { terminale: 'terminale', premiere: 'première', '3e': '3e' };
 
@@ -66,15 +68,15 @@ export function bienvenue(origine: string, i: Inscrit): Email {
   const commencer = chapitres.length
     ? titre('Pour commencer dès maintenant') +
       p(`Les cours de ${NOM_NIVEAU[i.niveau]} déjà en ligne, matière par matière. Chaque chapitre a le cours complet, des exercices corrigés, un QCM et une fiche à imprimer :`) +
-      liste(chapitres.map((c) => `<a href="${origine}${c.chemin}" style="color:#2B2BD9;font-weight:700">${c.titre}</a>`)) +
+      matieres(origine, chapitres) +
       p(`Une autre matière ou une série technologique ? ${lien(`${origine}/matieres/`, 'Toutes les matières sont ici')}.`)
     : titre('Pour commencer') +
       p(`Les chapitres de ton niveau arrivent au fur et à mesure, et on te prévient par e-mail. En attendant, tu peux demander en priorité le chapitre qui te pose le plus problème :`) +
-      `<p style="margin:0 0 18px">${bouton('Demander un chapitre', `${origine}/demandes/`, false)}</p>`;
+      bouton('Demander un chapitre', `${origine}/demandes/`, false);
 
   const corps =
     bonjour(i) +
-    p(`C'est confirmé : ton inscription aux e-mails d'Astrolab Cours est validée. ${surligne('Bienvenue.')}`) +
+    p(`C'est confirmé : ton inscription aux e-mails d'Astrolab Cours est ${surligne('validée')}.`) +
     pourParent +
     titre('Ce que tu vas recevoir') +
     liste([
@@ -89,7 +91,7 @@ export function bienvenue(origine: string, i: Inscrit): Email {
 
   return {
     sujet: "C'est confirmé : bienvenue sur Astrolab Cours",
-    html: gabarit({ preheader: 'Ce que tu vas recevoir, et par quoi commencer dès aujourd’hui.', corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
+    html: gabarit({ preheader: 'Ce que tu vas recevoir, et par quoi commencer dès aujourd’hui.', affiche: { image: 'affiche-bienvenue.png', alt: 'Bienvenue.', fond: C.bleu }, corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
   };
 }
 
@@ -127,15 +129,14 @@ export const NEWSLETTERS: Newsletter[] = [
           'le théorème des gendarmes et la limite monotone ;',
           'un exercice type bac corrigé pas à pas.',
         ]) +
-        `<p style="margin:6px 0 22px">${bouton('Regarder la vidéo', LIMITES_VIDEO || chapitre)}</p>` +
-        titre('Le piège du chapitre') +
-        piege(`«&nbsp;Croissante et majorée par 5&nbsp;» ne veut pas dire «&nbsp;tend vers 5&nbsp;». La suite converge, oui, mais vers une limite qui peut être plus petite que 5. <b>La barrière n'est pas le drapeau.</b>`) +
+        bouton('Regarder la vidéo', LIMITES_VIDEO || chapitre) +
+        piege('Le piège du chapitre', `«&nbsp;Croissante et majorée par 5&nbsp;» ne veut pas dire «&nbsp;tend vers 5&nbsp;». La suite converge, oui, mais vers une limite qui peut être plus petite que 5. <b>La barrière n'est pas le drapeau.</b>`) +
         p(`Sur le site, tu trouves aussi le cours, 8 exercices corrigés, un QCM de 10 questions et la fiche à imprimer.`) +
-        `<p style="margin:0 0 22px">${bouton('Ouvrir le chapitre', chapitre, false)}</p>` +
+        bouton('Ouvrir le chapitre', chapitre, false) +
         p(`Bon visionnage,<br>Astrolab Cours`);
       return {
         sujet: 'Nouvelle vidéo : les limites de suites',
-        html: gabarit({ preheader: 'Une fourmi, un drapeau, et les formes indéterminées deviennent claires.', corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
+        html: gabarit({ preheader: 'Une fourmi, un drapeau, et les formes indéterminées deviennent claires.', affiche: afficheVideo('limites-de-suites', 'Nouvelle vidéo : limites de suites', LIMITES_VIDEO), corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
       };
     },
   },
@@ -147,23 +148,21 @@ export const NEWSLETTERS: Newsletter[] = [
     pret: true,
     rendu: (origine, i) => {
       const ch = (slug: string, onglet = '') => `${origine}/maths/terminale/${slug}/${onglet}`;
-      const a = (href: string, t: string) => `<a href="${href}" style="color:#2B2BD9;font-weight:700">${t}</a>`;
       const corps =
         bonjour(i) +
         p(`Voici ton premier planning. Le principe : ${surligne('1&nbsp;h&nbsp;30 dans la semaine, en trois séances de 30 minutes')}, plutôt qu'un marathon la veille du contrôle. Cette semaine, on consolide les suites, la base de tout le début d'année.`) +
         titre('Ta semaine') +
         etape('1', 'Suites et récurrence (30 min)',
-          `Regarde la ${a(ch('suites-et-recurrence'), 'vidéo')} (6 min), puis relis la ${a(ch('suites-et-recurrence', 'fiche/'), 'fiche')}. Objectif : savoir rédiger les trois étapes d'une récurrence sans regarder.`) +
+          `Regarde la ${lien(ch('suites-et-recurrence'), 'vidéo')} (6 min), puis relis la ${lien(ch('suites-et-recurrence', 'fiche/'), 'fiche')}. Objectif : savoir rédiger les trois étapes d'une récurrence sans regarder.`) +
         etape('2', 'Limites de suites (30 min)',
-          `Regarde la ${a(ch('limites-de-suites'), 'vidéo')} (10 min), puis fais les ${a(ch('limites-de-suites', 'exercices/'), 'exercices 1 à 3')} : opérations et formes indéterminées.`) +
+          `Regarde la ${lien(ch('limites-de-suites'), 'vidéo')} (10 min), puis fais les ${lien(ch('limites-de-suites', 'exercices/'), 'exercices 1 à 3')} : opérations et formes indéterminées.`) +
         etape('3', 'Le test (30 min)',
-          `Fais le QCM ${a(ch('suites-et-recurrence', 'qcm/'), 'Suites et récurrence')} et le QCM ${a(ch('limites-de-suites', 'qcm/'), 'Limites de suites')}, puis l'${a(ch('limites-de-suites', 'exercices/'), 'exercice 5')} (les gendarmes). Chaque question ratée, tu la notes dans la marge de ton cahier : c'est ta liste de la semaine prochaine.`) +
-        titre('Le point méthode') +
-        piege(`Une forme indéterminée n'est pas une réponse. Si tu écris «&nbsp;∞&nbsp;−&nbsp;∞&nbsp;», c'est le signal pour <b>factoriser par le terme le plus fort</b>, pas pour conclure.`) +
+          `Fais le QCM ${lien(ch('suites-et-recurrence', 'qcm/'), 'Suites et récurrence')} et le QCM ${lien(ch('limites-de-suites', 'qcm/'), 'Limites de suites')}, puis l'${lien(ch('limites-de-suites', 'exercices/'), 'exercice 5')} (les gendarmes). Chaque question ratée, tu la notes dans la marge de ton cahier : c'est ta liste de la semaine prochaine.`) +
+        piege('Le point méthode', `Une forme indéterminée n'est pas une réponse. Si tu écris «&nbsp;∞&nbsp;−&nbsp;∞&nbsp;», c'est le signal pour <b>factoriser par le terme le plus fort</b>, pas pour conclure.`) +
         p(`Bonne semaine,<br>Astrolab Cours`);
       return {
         sujet: 'Ton planning de la semaine : les suites',
-        html: gabarit({ preheader: '3 séances de 30 minutes pour consolider les suites.', corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
+        html: gabarit({ preheader: '3 séances de 30 minutes pour consolider les suites.', affiche: { image: 'affiche-planning-semaine.png', alt: 'Cette semaine, les suites.', fond: C.bleu }, corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
       };
     },
   },
@@ -177,29 +176,27 @@ export const NEWSLETTERS: Newsletter[] = [
     rendu: (origine, i) => {
       const ch = (slug: string, onglet = '') => `${origine}/maths/terminale/${slug}/${onglet}`;
       const dispo = TLE_VIDEOS.filter((v) => sortie(v.sortie));
-      const matieres = EN_LIGNE.terminale.map((m) => lien(`${origine}${m.chemin}`, m.titre));
       const corps =
         bonjour(i) +
         p(`Tous les cours de terminale sont sur le site : ${surligne('chaque spécialité, la philo et le tronc commun')}. Pour chaque chapitre, le cours complet, des exercices corrigés, un QCM et une fiche à imprimer. Voici comment t'en servir sans te noyer.`) +
         titre('Tes matières') +
-        liste(matieres) +
+        matieres(origine, EN_LIGNE.terminale) +
         p(`Tu es en voie technologique (STMG, STI2D, ST2S…) ou tu as une autre spécialité ? ${lien(`${origine}/matieres/`, 'Toutes les matières sont ici')}.`) +
         titre('La règle, dans toutes les matières') +
         p(`Le QCM du chapitre d'abord. Moins de 7 sur 10 : tu reprends le cours, la fiche et les exercices. Sinon, tu passes au chapitre suivant.`) +
         titre('Tu fais spé maths ? Les vidéos') +
         p(`En maths, ${dispo.length} chapitres ont déjà leur vidéo d'une dizaine de minutes, dans l'ordre du programme :`) +
-        liste(dispo.map((v) => `${lien(yt(v.youtube), v.titre)} (${v.duree}), puis ${lien(ch(v.slug, 'qcm/'), 'le QCM')}`)) +
+        videos(origine, dispo.map((v) => ({ slug: v.slug, titre: v.titre, href: yt(v.youtube), duree: v.duree, qcm: ch(v.slug, 'qcm/') }))) +
         titre('Un bac blanc en janvier ?') +
         p(`La page spéciale te donne le planning semaine par semaine et, pour chaque spécialité et la philo, les chapitres à revoir en premier.`) +
-        `<p style="margin:0 0 22px">${bouton('Spécial bac blanc', `${origine}/bac-blanc/`)}</p>` +
-        titre('Le piège de la révision') +
-        piege(`Relire son cours, ce n'est pas encore réviser. Ce qui fait rester un chapitre, c'est <b>se tromper au QCM puis comprendre pourquoi</b>. Le QCM d'abord, même si tu as l'impression de ne rien savoir.`) +
+        bouton('Spécial bac blanc', `${origine}/bac-blanc/`) +
+        piege('Le piège de la révision', `Relire son cours, ce n'est pas encore réviser. Ce qui fait rester un chapitre, c'est <b>se tromper au QCM puis comprendre pourquoi</b>. Le QCM d'abord, même si tu as l'impression de ne rien savoir.`) +
         titre('Une question pour toi') +
         p(`Quelles sont tes deux spécialités ? Réponds simplement à cet e-mail : ça nous aide à choisir les prochaines vidéos.`) +
         p(`Bon courage,<br>Astrolab Cours`);
       return {
         sujet: 'Terminale : tout ce qui est en ligne pour toi, matière par matière',
-        html: gabarit({ preheader: 'Les cours de chaque spécialité, la règle pour savoir quoi revoir, et les vidéos de maths.', corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
+        html: gabarit({ preheader: 'Les cours de chaque spécialité, la règle pour savoir quoi revoir, et les vidéos de maths.', affiche: { image: 'affiche-terminale.png', alt: 'Toute la terminale, au même endroit.', fond: C.rose, clair: true }, corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
       };
     },
   },
@@ -231,13 +228,12 @@ export const NEWSLETTERS: Newsletter[] = [
           `Choisis dans les annales de ta spécialité (${lien(`${origine}/maths/annales/`, 'maths')}, ${lien(`${origine}/physique/annales/`, 'physique-chimie')}, ${lien(`${origine}/svt/annales/`, 'SVT')}…) un exercice sur un de tes chapitres prioritaires. Chrono, sans le cours, téléphone dans une autre pièce.`) +
         etape('6', 'La correction (1 h)',
           `Corrige-toi avec le corrigé et note chaque erreur dans la marge de ton cahier. C'est ta liste pour la semaine du bac blanc.${corrections}`) +
-        titre('Le point méthode') +
-        piege(`Une démarche bien rédigée rapporte des points, même quand le résultat final est faux. Si tu bloques à la fin d'une question, <b>écris ce que tu sais faire</b> et passe à la suivante.`) +
+        piege('Le point méthode', `Une démarche bien rédigée rapporte des points, même quand le résultat final est faux. Si tu bloques à la fin d'une question, <b>écris ce que tu sais faire</b> et passe à la suivante.`) +
         p(`Et la philo ? La page Spécial bac blanc te dit quoi revoir, avec la méthode de la dissertation et de l'explication de texte. Ton bac blanc est plus tard ? Garde ce plan et décale-le.`) +
         p(`Bonnes vacances,<br>Astrolab Cours`);
       return {
         sujet: 'Vacances de Noël : ton plan pour le bac blanc, en six séances',
-        html: gabarit({ preheader: 'Une heure par séance, trois par semaine. Le reste du temps, repos.', corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
+        html: gabarit({ preheader: 'Une heure par séance, trois par semaine. Le reste du temps, repos.', affiche: { image: 'affiche-planning-noel.png', alt: 'Six séances pour ton bac blanc.', fond: C.bleu }, corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
       };
     },
   },
@@ -260,15 +256,14 @@ export const NEWSLETTERS: Newsletter[] = [
           'un exercice type bac : un café à 80 °C dans une pièce à 20 °C, quand passe-t-il sous 40 °C ?',
           'les pièges classiques, et un exercice à faire toi-même avec sa correction.',
         ]) +
-        `<p style="margin:6px 0 22px">${bouton('Regarder la vidéo', yt('6aOwH4_n4Fk'))}</p>` +
-        titre('Le piège du chapitre') +
-        piege(`Une primitive de e<sup>3x</sup>, ce n'est pas e<sup>3x</sup>. Dérive pour vérifier : tu obtiens 3e<sup>3x</sup>, trois fois trop. La bonne réponse est <b>(1/3) e<sup>3x</sup></b>. Le réflexe qui sauve : toujours dériver ta primitive avant de passer à la suite.`) +
+        bouton('Regarder la vidéo', yt('6aOwH4_n4Fk')) +
+        piege('Le piège du chapitre', `Une primitive de e<sup>3x</sup>, ce n'est pas e<sup>3x</sup>. Dérive pour vérifier : tu obtiens 3e<sup>3x</sup>, trois fois trop. La bonne réponse est <b>(1/3) e<sup>3x</sup></b>. Le réflexe qui sauve : toujours dériver ta primitive avant de passer à la suite.`) +
         p(`Sur le site, tu trouves aussi le cours, les exercices corrigés, le QCM et la fiche à imprimer.`) +
-        `<p style="margin:0 0 22px">${bouton('Ouvrir le chapitre', chapitre, false)}</p>` +
+        bouton('Ouvrir le chapitre', chapitre, false) +
         p(`Bon visionnage,<br>Astrolab Cours`);
       return {
         sujet: 'Nouvelle vidéo : primitives et équations différentielles',
-        html: gabarit({ preheader: 'Un compteur de vitesse, un café qui refroidit, et le + C ne s’oublie plus.', corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
+        html: gabarit({ preheader: 'Un compteur de vitesse, un café qui refroidit, et le + C ne s’oublie plus.', affiche: afficheVideo('primitives-et-equations-differentielles', 'Nouvelle vidéo : primitives et équations différentielles', yt('6aOwH4_n4Fk')), corps, origine, desinscription: lienDesinscription(origine, i.cle), raison }),
       };
     },
   },

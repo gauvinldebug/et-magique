@@ -9,3 +9,7 @@
 
 /admin/*
   X-Robots-Tag: noindex
+
+# Police des e-mails : chargée depuis la messagerie (Apple Mail), donc depuis un autre domaine.
+/mails/*
+  Access-Control-Allow-Origin: *
